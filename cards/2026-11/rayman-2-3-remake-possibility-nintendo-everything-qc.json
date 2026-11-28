@@ -1,6 +1,6 @@
 {
  "name": "rayman-2-3-remake-possibility-nintendo-everything",
- "out": "cards/2026-11/rayman-2-3-remake-possibility-nintendo-everything-reel-v1.mp4",
+ "out": "cards/2026-11/rayman-2-3-remake-possibility-nintendo-everything-reel-v2.mp4",
  "verdict": "pass",
  "warnings": [
   {
@@ -241,6 +241,12 @@
   },
   {
    "kind": "text",
+   "slot": "line 1",
+   "step": "a",
+   "why": "3.5 s of 4.5 s: shot 2 lengthened by 1.09 s"
+  },
+  {
+   "kind": "text",
    "slot": "line 4",
    "step": "a",
    "why": "5.4 s of 5.5 s: shot 12 lengthened by 0.17 s"
@@ -249,83 +255,42 @@
    "kind": "sound",
    "slot": "reel",
    "step": "b",
-   "why": "audio split not applied (music only 28.6% of the track (< 40.0%)) on a trailer track under 15 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or our "
+   "why": "audio split not applied (music only 28.5% of the track (< 40.0%)) on a trailer track under 15 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or our "
   }
  ],
- "job_to_pass_min": 16.3,
- "at": "2026-11-28T22:27:28Z",
+ "job_to_pass_min": 11.4,
+ "at": "2026-11-28T22:43:50Z",
  "findings": [],
  "notes": [
   "first frame: shot 0 rayman-legends-retold-bts-dynamite-level-reveal-trailer.mp4 starts at 0.0 s, the video at 3.02 s; its first 3.02 s are lost",
-  "length 32.1 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "length 33.2 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
   "source quality: shot 1 rayman-legends-retold-bts-dynamite-level-reveal-trailer.mp4 at 3.07 for 2.28 s, enlarged 2.35x: block ratio median 0.96, peak 1.04 (ok)",
   "source quality: shot 3 rayman-legends-retold-bts-dynamite-level-reveal-trailer.mp4 at 107.14 for 2.27 s, enlarged 2.35x: block ratio median 1.05, peak 1.2 (ok)",
   "source quality: shot 11 rayman-legends-retold-bts-dynamite-level-reveal-trailer.mp4 at 8.31 for 2.21 s, enlarged 2.35x: block ratio median 1.08, peak 1.15 (ok)",
   "source quality: shot 12 rayman-legends-retold-bts-dynamite-level-reveal-trailer.mp4 at 13.24 for 2.63 s, enlarged 2.35x: block ratio median 1.07, peak 1.1 (ok)",
-  "render_job: audio split: not applied, audio as rendered; reason music only 28.6% of the track (< 40.0%); music_pct 28.6; leak_pct 3.6; cache {'hit': 0, 'miss': 5}; separate_secs 15.6; secs 20.9",
-  "render_job: lifeless: {\"score\": 5.3, \"still_share\": 0.034, \"longest_still\": 0.9, \"cuts_per_10s\": 8.44, \"held_under_text\": 0.0, \"secs\": 32.0, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}",
+  "render_job: audio split: not applied, audio as rendered; reason music only 28.5% of the track (< 40.0%); music_pct 28.5; leak_pct 3.4; cache {'hit': 3, 'miss': 2}; separate_secs 4.6; secs 9.9",
+  "render_job: lifeless: {\"score\": 5.2, \"still_share\": 0.033, \"longest_still\": 0.9, \"cuts_per_10s\": 8.46, \"held_under_text\": 0.0, \"secs\": 33.1, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}",
   "estimate: headline: 27 characters on one line with a Latin name: about 22 fit; cut or rebreak (estimate; the server font check is final)",
   "estimate: headline: 24 characters on one line with a Latin name: about 22 fit; cut or rebreak (estimate; the server font check is final)"
  ],
  "autofixed": [
   {
-   "where": "lines 1-7",
-   "rule": "lines",
-   "what": "line 2 does not fit two visual lines at 54 px: cut again as 5 full sentences or clauses across the same shots (23 Nov 2026)",
-   "before": [
-    "قال المخرج الإبداعي للعبة Rayman",
-    "لعبة Legends Retold، Loic Gounon، لموقع نينتيندو إفريثينغ (Nintendo Everything)",
-    "إن إعادة إصدار Rayman 2 أو Rayman 3",
-    "بنسخة مطورة أو ريميك احتمال وارد يومًا ما",
-    "لكنه أوضح أنه لا يوجد شيء مخطط حاليًا،",
-    "وأن الفريق سيراقب ردود فعل الجمهور على Retold",
-    "وأضاف أنه من محبي Rayman 2"
-   ],
-   "after": [
-    "قال المخرج الإبداعي\nللعبة Rayman لعبة Legends",
-    "Retold، Loic Gounon، لموقع\nنينتيندو إفريثينغ (Nintendo Everything)",
-    "إن إعادة إصدار Rayman 2\nأو Rayman 3 بنسخة مطورة أو ريميك",
-    "احتمال وارد يومًا ما لكنه أوضح أنه\nلا يوجد شيء مخطط حاليًا، وأن الفريق",
-    "سيراقب ردود فعل الجمهور على Retold\nوأضاف أنه من محبي Rayman 2"
-   ]
-  },
-  {
-   "where": "lines",
+   "where": "line 2",
    "rule": "text",
-   "what": "«Legends» moved down so the line opens on an Arabic word",
-   "before": "قال المخرج الإبداعي\nللعبة Rayman لعبة Legends",
-   "after": "قال المخرج الإبداعي\nللعبة Rayman لعبة"
-  },
-  {
-   "where": "lines",
-   "rule": "text",
-   "what": "«Legends» moved down so the line opens on an Arabic word",
-   "before": "Retold، Loic Gounon، لموقع\nنينتيندو إفريثينغ (Nintendo Everything)",
-   "after": "Legends Retold، Loic Gounon، لموقع\nنينتيندو إفريثينغ (Nintendo Everything)"
+   "what": "a Latin-only line joined to the line before",
+   "before": "لموقع نينتيندو إفريثينغ\n(Nintendo Everything)",
+   "after": "لموقع نينتيندو إفريثينغ (Nintendo Everything)"
   },
   {
    "where": "line 2",
    "rule": "text",
-   "what": "the Arabic word «لموقع» moved to the front of the line",
-   "before": "Legends Retold، Loic Gounon، لموقع\nنينتيندو إفريثينغ (Nintendo Everything)",
-   "after": "لموقع Legends Retold، Loic Gounon،\nنينتيندو إفريثينغ (Nintendo Everything)"
-  },
-  {
-   "where": "credit 1",
-   "rule": "credit_width",
-   "what": "set one line at 40 px (was 40 px, too wide for the safe zone)",
-   "before": {
-    "text": "المصدر: موقع نينتيندو إفريثينغ (Nintendo Everything)،\nولقطات من يوبيسوفت (Ubisoft)",
-    "size": 40
-   },
-   "after": {
-    "text": "المصدر: Nintendo Everything · اللقطات: Ubisoft",
-    "size": 40
-   }
+   "what": "wider than the safe zone at 48 px: rewrapped",
+   "before": "لموقع نينتيندو إفريثينغ (Nintendo Everything)",
+   "after": "لموقع\nنينتيندو إفريثينغ (Nintendo Everything)"
   }
  ],
- "job_sha": "8d0d1942fe5abcb1b894d68478cd734515be50d7",
- "dispatches": 2,
+ "job_sha": "810bec90d407bd2911d66638e039d43e9e9cafab",
+ "dispatches": 3,
  "source_summary": {
   "min_height": 1080,
   "max_zoom": 2.35,
@@ -339,7 +304,7 @@
   "cards/2026-11/rayman-2-3-remake-possibility-nintendo-everything-look-3.jpg"
  ],
  "person_shown": true,
- "sound": "trailer-music (ladder b: audio split not applied (music only 28.6% of the track (< 40.0%)) on a trailer track under 15 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or our bed.)",
+ "sound": "trailer-music (ladder b: audio split not applied (music only 28.5% of the track (< 40.0%)) on a trailer track under 15 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or our bed.)",
  "shot_read": {
   "secs": 0.4,
   "files": {
@@ -359,15 +324,14 @@
  },
  "job_path": "jobs/done/rayman-2-3-remake-possibility-nintendo-everything.json",
  "stage_minutes": {
-  "queue": 4.93,
-  "setup": 0.37,
-  "fetch": 0.22,
+  "queue": 0.02,
+  "setup": 0.18,
+  "fetch": 0.2,
   "shots": 3.12,
-  "checks": 0.56,
-  "render": 4.98,
-  "after": 1.4,
-  "upload": 0.1,
-  "job": 10.28
+  "checks": 0.58,
+  "render": 5.05,
+  "after": 1.45,
+  "job": 10.4
  },
  "job_after_autofix": {
   "name": "rayman-2-3-remake-possibility-nintendo-everything",
@@ -379,7 +343,7 @@
   "skin_why": "genre platformer: its kit is not built yet (skins.KITS scifi, fantasy)",
   "built_by": "server-slip",
   "render_lane": "server",
-  "out": "cards/2026-11/rayman-2-3-remake-possibility-nintendo-everything-reel-v1.mp4",
+  "out": "cards/2026-11/rayman-2-3-remake-possibility-nintendo-everything-reel-v2.mp4",
   "split_fallback": "ladder",
   "footage": [
    {
@@ -493,7 +457,7 @@
     2,
     [
      [
-      "قال المخرج الإبداعي\nللعبة Rayman لعبة",
+      "قال المخرج الإبداعي Loic Gounon\nمن Rayman Legends Retold",
       {
        "size": 48
       }
@@ -505,7 +469,7 @@
     6,
     [
      [
-      "لموقع Legends Retold، Loic Gounon،\nنينتيندو إفريثينغ (Nintendo Everything)",
+      "لموقع\nنينتيندو إفريثينغ (Nintendo Everything)",
       {
        "size": 48
       }
@@ -654,6 +618,10 @@
    13,
    14,
    15
-  ]
+  ],
+  "rerender": {
+   "reason": "unclear_text",
+   "note": "Re-split caption lines 1 and 2 so the game name and the speaker are not broken across lines"
+  }
  }
 }
