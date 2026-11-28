@@ -1,0 +1,22 @@
+{
+ "story": "2026-11-28-rayman-2-3-remake-possibility-nintendo-everything",
+ "out": "cards/2026-11/rayman-2-3-remake-possibility-nintendo-everything-reel-v1.mp4",
+ "verdict": "fix",
+ "reason": "unclear_text",
+ "fix": "Re-split caption lines 1 and 2 so the game name and the speaker are not broken across lines",
+ "reasons": [
+  "facts true to the Nintendo Everything interview",
+  "opening captions garbled for an Arab reader"
+ ],
+ "job_patch": {
+  "lines": [
+   [1, 2, [["قال المخرج الإبداعي Loic Gounon\nمن Rayman Legends Retold", {"size": 48}]]],
+   [3, 6, [["لموقع نينتيندو إفريثينغ\n(Nintendo Everything)", {"size": 48}]]],
+   [7, 9, [["إن إعادة إصدار Rayman 2\nأو Rayman 3 بنسخة مطورة أو ريميك", {"size": 48}]]],
+   [10, 12, [["احتمال وارد يومًا ما لكنه أوضح أنه\nلا يوجد شيء مخطط حاليًا، وأن الفريق", {"size": 48}]]],
+   [13, 15, [["سيراقب ردود فعل الجمهور على Retold\nوأضاف أنه من محبي Rayman 2", {"size": 48}]]]
+  ]
+ },
+ "at": "2026-11-28T22:30:00Z",
+ "by": "director-p2"
+}
