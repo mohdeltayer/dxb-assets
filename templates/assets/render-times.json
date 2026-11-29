@@ -185314,5 +185314,100 @@
   "sound": "trailer-music (ladder b: audio split not applied (music only 28.5% of the track (< 40.0%)) on a trailer track under 15 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or our bed.)",
   "footage": true,
   "upload_secs": 5.0
+ },
+ {
+  "name": "gran-turismo-7-spec-iv-part-2-dec-10-yamauchi-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-11-29T14:21Z",
+  "stages": {
+   "checks": 0.2,
+   "montage": 17.6,
+   "text": 19.4,
+   "audio": 0.0,
+   "outro": 17.2
+  },
+  "total": 54.3,
+  "lane": "runner",
+  "queued_at": "2026-11-29T14:20Z",
+  "finished_at": "2026-11-29T14:21Z",
+  "render_min": 0.91,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "gran-turismo-7-spec-iv-part-2-dec-10-yamauchi-newart-0.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 1,
+    "file": "gran-turismo-7-spec-iv-part-2-dec-10-yamauchi-newart-1.jpg",
+    "still": true,
+    "zoom": 2.13
+   },
+   {
+    "shot": 2,
+    "file": "gran-turismo-7-spec-iv-part-2-dec-10-yamauchi-newart-0.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 3,
+    "file": "gran-turismo-7-spec-iv-part-2-dec-10-yamauchi-newart-1.jpg",
+    "still": true,
+    "zoom": 2.13
+   }
+  ],
+  "source_summary": {
+   "min_height": null,
+   "max_zoom": 2.13,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "lifeless": {
+   "score": 3.5,
+   "still_share": 0.0,
+   "longest_still": 0.0,
+   "cuts_per_10s": 1.92,
+   "held_under_text": 0.0,
+   "secs": 10.4,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 1.5,
+   "shots": 5.4,
+   "checks": 4.2,
+   "render": 54.5,
+   "after": 6.5
+  },
+  "softgate": {
+   "warnings": 7,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": "reel",
+     "step": "b",
+     "why": "trailer news: official stills of the new content (2 from https://playfront.de/en/gran-turismo-7-spec-iv-teil-2-erscheint-am-10-dezember-mit-sieben-neuen-autos, https://www.gran-turismo.com/us/news/00_5621263.html) in place of older footage: gran-turismo-7-spec-iv-part-2-dec-10-yamauchi-ps-1.mp4 2021"
+    }
+   ]
+  },
+  "runner": "actions",
+  "cores": 4,
+  "job_secs": 72,
+  "mem_total_mb": 15983,
+  "mem_start_mb": 1494,
+  "peak_mem_mb": 2698,
+  "disk_total_mb": 147813,
+  "disk_start_mb": 61372,
+  "peak_disk_mb": 62134,
+  "min_disk_free_mb": 85663,
+  "setup_min": 0.53,
+  "story": "gran-turismo-7-spec-iv-part-2-dec-10-yamauchi"
  }
 ]
