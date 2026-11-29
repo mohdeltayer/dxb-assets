@@ -1,0 +1,126 @@
+{
+ "name": "bellwright-horses-free-update-dec-7-games-press",
+ "out": "cards/2026-11/bellwright-horses-free-update-dec-7-games-press-reel-v2.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "new trailer",
+   "detail": "older footage carries trailer news, credited as the base game: bellwright-horses-free-update-dec-7-games-press-bellwright-summer-2026.mp4 2026-06-10 (steam upload stamp), bellwright-horses-free-update-dec-7-games-press-bellwright-trailer-maiden-voyage.mp4 2025-12-03 (steam upload stamp), bellwright-horses-free-update-dec-7-games-press-bellwright-maiden-voyage-available-now.mp4 2025-12-09 (steam upload stamp)"
+  },
+  {
+   "stage": "shot gate",
+   "detail": "shot 0 (bellwright-horses-free-update-dec-7-games-press-bellwright-summer-2026.mp4 34.41 s): no character, creature, face or vehicle inside the 9:16 window (ground, sky or wall); re-aim or another stretch (crop fix) subject_empty",
+   "shot": 0
+  },
+  {
+   "stage": "headline",
+   "detail": "headline too long for 2 lines at 72 px; set at 68 px on 2 lines (cut it to a few words next time): الخيول تصل إلى Bellwright\nفي تحديث مجاني يوم 7 ديسمبر"
+  },
+  {
+   "stage": "credit",
+   "detail": "source line ladder: «بيان صحفي من الاستوديو عبر Games Press‏  ·  ‏29 نوفمبر 2026» -> «المصدر: بيان صحفي من الاستوديو عبر Games Press» at 32 px (drawn pixels inside x 96 to 910)"
+  },
+  {
+   "stage": "headline",
+   "detail": "headline too long for 2 lines at 72 px; set at 68 px on 2 lines (cut it to a few words next time): الخيول تصل إلى Bellwright\nفي تحديث مجاني يوم 7 ديسمبر"
+  },
+  {
+   "stage": "credit",
+   "detail": "source line ladder: «بيان صحفي من الاستوديو عبر Games Press‏  ·  ‏29 نوفمبر 2026» -> «المصدر: بيان صحفي من الاستوديو عبر Games Press» at 32 px (drawn pixels inside x 96 to 910)"
+  },
+  {
+   "stage": "credit",
+   "detail": "credit ladder step 6 (two lines): «المصدر: بيان صحفي من الاستوديو عبر Games Press · اللقطات: من اللعبة الأساسية لا من العرض الجديد» -> «المصدر: بيان صحفي من الاستوديو عبر Games Press / اللقطات: من اللعبة الأساسية لا من العرض الجديد» at 34 px"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": "reel",
+   "step": "c",
+   "why": "trailer news: no new trailer or official still reachable; older footage stays, credited as the base game: bellwright-horses-free-update-dec-7-games-press-bellwright-summer-2026.mp4 2026-06-10 (steam upload stamp), bellwright-horses-free-update-dec-7-games-press-bellwright-trailer-maiden-voyage.mp4 2"
+  },
+  {
+   "kind": "picture",
+   "slot": 0,
+   "step": "a",
+   "why": "drift: kept as a crop, check waived"
+  },
+  {
+   "kind": "picture",
+   "slot": "reel",
+   "step": "b",
+   "why": "showcase layout, 16:9 fallback: the subject leaves or is cut by the 9:16 window"
+  },
+  {
+   "kind": "picture",
+   "slot": 2,
+   "step": "a",
+   "why": "bellwright-horses-free-update-dec-7-games-press-bellwright-summer-2026.mp4 at 79.21 s: moved off a repeated moment (respread)"
+  },
+  {
+   "kind": "picture",
+   "slot": 3,
+   "step": "a",
+   "why": "bellwright-horses-free-update-dec-7-games-press-bellwright-summer-2026.mp4 at 59.15 s: moved off a repeated moment (respread)"
+  },
+  {
+   "kind": "picture",
+   "slot": 4,
+   "step": "a",
+   "why": "bellwright-horses-free-update-dec-7-games-press-bellwright-summer-2026.mp4 at 15.01 s: moved off a repeated moment (respread)"
+  },
+  {
+   "kind": "picture",
+   "slot": 5,
+   "step": "a",
+   "why": "bellwright-horses-free-update-dec-7-games-press-bellwright-summer-2026.mp4 at 47.11 s: moved off a repeated moment (respread)"
+  },
+  {
+   "kind": "sound",
+   "slot": "reel",
+   "step": "d",
+   "why": "audio split not applied (music stem not clean (leftover 6.6% > 5.0%)) on a trailer track under 5 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or o"
+  }
+ ],
+ "job_to_pass_min": 6.4,
+ "at": "2026-11-29T19:15:04Z",
+ "findings": [],
+ "notes": [
+  "length 12.8 s before the end card (target 12 to 20 s)",
+  "render_job: audio split: not applied, audio as rendered; reason music stem not clean (leftover 6.6% > 5.0%); music_pct 29.4; leak_pct 6.6; cache {'hit': 0, 'miss': 6}; separate_secs 6.9; secs 9.2",
+  "render_job: audio split fallback: our bed (audio split not applied (music stem not clean (leftover 6.6% > 5.0%)) on a trailer track under 5 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or our bed.); bed:neon",
+  "render_job: lifeless: {\"score\": 19.9, \"still_share\": 0.323, \"longest_still\": 1.1, \"cuts_per_10s\": 2.36, \"held_under_text\": 0.0, \"secs\": 12.7, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}",
+  "estimate: headline: 25 characters on one line with a Latin name: about 22 fit; cut or rebreak (estimate; the server font check is final)",
+  "estimate: headline: 27 characters on one line with a Latin name: about 22 fit; cut or rebreak (estimate; the server font check is final)"
+ ],
+ "autofixed": [],
+ "job_sha": "3bdf20c36404dc16689e466b9e741c4ab92329b7",
+ "dispatches": 3,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 1.78,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-11/bellwright-horses-free-update-dec-7-games-press-look-1.jpg",
+  "cards/2026-11/bellwright-horses-free-update-dec-7-games-press-look-2.jpg",
+  "cards/2026-11/bellwright-horses-free-update-dec-7-games-press-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:neon (trailer sound refused: music stem not clean (leftover 6.6% > 5.0%))",
+ "shot_read": null,
+ "job_path": "jobs/done/bellwright-horses-free-update-dec-7-games-press.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.17,
+  "fetch": 0.78,
+  "shots": 1.13,
+  "checks": 1.07,
+  "render": 1.49,
+  "after": 0.58,
+  "job": 5.05
+ }
+}
