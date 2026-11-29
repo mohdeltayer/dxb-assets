@@ -381,7 +381,10 @@ file; No rejection 2]
   the bank floor is 6 ready evergreen pieces (buffer_target); Mohammad is pushed when fewer than 2 Reels are scheduled
   ahead in Publer (08:00 to 24:00 Dubai). Breaking news may break the spacing. Strongest non-urgent
   Reels go to Thursday 17:00 to 21:00 and Friday 19:00 to 22:00 Dubai. Round the clock: verified news posts at night too.
-  [Constant coverage; Overnight cadence; cadence]
+  Never ask Mohammad for a time (29 Nov 2026): the cadence decides. A finished Reel takes the next free slot; when the
+  slots ahead are taken it goes in between two posts, at least 15 minutes from each. A submit cut off (worker restart,
+  time passed) is retried on the next run at the next free slot, never parked. No card or digest says "needs a time
+  from you". [Constant coverage; Overnight cadence; cadence]
 - **After each slot** check all three posts read Published. Instagram gets the full-quality file (on "download failed"
   retry the same file once before a smaller copy). Captions stop at 2200 characters on Instagram, 500 on Threads; before
   reusing a caption, check its last line starts with #ألعاب. Trial Reels for pilots only, never news. Not used: RSS

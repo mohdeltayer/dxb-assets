@@ -568,6 +568,11 @@ as any change to a rule (Mohammad, 13 Oct 2026, review priority 1).
     per-template and card-led caps give way; no third in a row, no two in a
     row on one game or publisher and reports one in three still hold); ask
     each time. CLAUDE.md, "Constant coverage".
+  - Never ask him for a time (29 Nov 2026): the cadence decides. A
+    finished Reel takes the next free slot; when the slots ahead are taken
+    it goes in between two posts, at least 15 minutes from each. A cut-off
+    submit is retried on the next run at the next free slot, never parked.
+    No card or digest says "needs a time from you". CLAUDE.md, Cadence.
   - Silence rule (batches he asks for outside a slot): no reply 30 minutes
     before the first time counts as a go.
 - **Breaking lane:**
