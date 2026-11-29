@@ -1,0 +1,235 @@
+{
+ "name": "alien-isolation-2-cant-kill-alien-pc-gamer",
+ "out": "cards/2026-11/alien-isolation-2-cant-kill-alien-pc-gamer-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "source quality",
+   "detail": "source quality:\n  alien-isolation-2-cant-kill-alien-pc-gamer-newart-1.jpg: a still enlarged 2.8x to fill 9:16; find a larger image or name the copies checked in lowres_ok\n  alien-isolation-2-cant-kill-alien-pc-gamer-newart-1.jpg: a still enlarged 2.8x to fill 9:16; find a larger image or name the copies checked in lowres_ok"
+  },
+  {
+   "stage": "still zoom",
+   "detail": "alien-isolation-2-cant-kill-alien-pc-gamer-newart-1.jpg: a still enlarged 2.8x to fill 9:16; find a larger image or name the copies checked in lowres_ok"
+  },
+  {
+   "stage": "still zoom",
+   "detail": "alien-isolation-2-cant-kill-alien-pc-gamer-newart-1.jpg: a still enlarged 2.8x to fill 9:16; find a larger image or name the copies checked in lowres_ok"
+  },
+  {
+   "stage": "credit",
+   "detail": "credit ladder step 5 (smaller type): «المصدر: PC Gamer · اللقطات: صورة رسمية للمحتوى الجديد» -> «المصدر: PC Gamer · اللقطات: صورة رسمية للمحتوى الجديد» at 36 px"
+  },
+  {
+   "stage": "length",
+   "detail": "length 11.0 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them; under 12 s fails: add a beat of footage"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 1,
+   "step": "a",
+   "why": "alien-isolation-2-cant-kill-alien-pc-gamer-reveal-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+  },
+  {
+   "kind": "picture",
+   "slot": 2,
+   "step": "a",
+   "why": "alien-isolation-2-cant-kill-alien-pc-gamer-reveal-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+  },
+  {
+   "kind": "picture",
+   "slot": 3,
+   "step": "a",
+   "why": "alien-isolation-2-cant-kill-alien-pc-gamer-reveal-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+  },
+  {
+   "kind": "picture",
+   "slot": "reel",
+   "step": "b",
+   "why": "trailer news: official stills of the new content (2 from https://www.pcgamer.com/games/horror/no-you-wont-be-able-to-kill-the-alien-in-alien-isolation-2-you-cant-escape-you-cant-kill-it/) in place of older footage: alien-isolation-2-cant-kill-alien-pc-gamer-reveal-trailer.mp4 2026-06-03 (steam uploa"
+  }
+ ],
+ "job_to_pass_min": 17.6,
+ "at": "2026-11-29T14:33:19Z",
+ "findings": [],
+ "notes": [
+  "first frame: shot 0 alien-isolation-2-cant-kill-alien-pc-gamer-reveal-trailer.mp4 starts at 0.0 s, the video at 3.02 s; its first 3.02 s are lost",
+  "length 11.0 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
+  "render_job: lifeless: {\"score\": 15.0, \"still_share\": 0.0, \"longest_still\": 0.0, \"cuts_per_10s\": 0.0, \"held_under_text\": 0.0, \"secs\": 11.0, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+ ],
+ "autofixed": [
+  {
+   "where": "credit 1",
+   "rule": "credit_width",
+   "what": "set one line at 38 px (was 40 px, too wide for the safe zone)",
+   "before": {
+    "text": "المصدر: موقع بي سي غيمر (PC Gamer)،\nولقطات من صفحة اللعبة على Steam",
+    "size": 40
+   },
+   "after": {
+    "text": "المصدر: PC Gamer · اللقطات: صفحة اللعبة على Steam",
+    "size": 38
+   }
+  }
+ ],
+ "job_sha": "8ccfa2038552445d9d3c62abe2c6366d0868d35a",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": null,
+  "max_zoom": 2.84,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-11/alien-isolation-2-cant-kill-alien-pc-gamer-look-1.jpg",
+  "cards/2026-11/alien-isolation-2-cant-kill-alien-pc-gamer-look-2.jpg",
+  "cards/2026-11/alien-isolation-2-cant-kill-alien-pc-gamer-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:neon_c (trailer news with no new trailer reachable: official stills of the new content)",
+ "shot_read": null,
+ "job_path": "jobs/done/alien-isolation-2-cant-kill-alien-pc-gamer.json",
+ "stage_minutes": {
+  "queue": 15.28,
+  "setup": 0.17,
+  "fetch": 0.24,
+  "shots": 0.12,
+  "checks": 0.05,
+  "render": 0.73,
+  "after": 0.11,
+  "job": 1.27
+ },
+ "job_after_autofix": {
+  "name": "alien-isolation-2-cant-kill-alien-pc-gamer",
+  "story": "2026-11-29-alien-isolation-2-cant-kill-alien-pc-gamer",
+  "footage_source": "steam:4665290",
+  "kind_news": "reveal",
+  "story_class": "trailer",
+  "story_class_why": "kind reveal",
+  "skin_why": "genre horror: its kit is not built yet (skins.KITS scifi, fantasy)",
+  "built_by": "server-slip",
+  "render_lane": "server",
+  "out": "cards/2026-11/alien-isolation-2-cant-kill-alien-pc-gamer-reel-v1.mp4",
+  "split_fallback": "ladder",
+  "footage": [
+   {
+    "file": "alien-isolation-2-cant-kill-alien-pc-gamer-reveal-trailer.mp4",
+    "steam": 4665290,
+    "trailer": "Reveal Trailer",
+    "start": 0,
+    "seconds": 120,
+    "trailer_id": "4665290"
+   }
+  ],
+  "shots": [
+   [
+    "alien-isolation-2-cant-kill-alien-pc-gamer-reveal-trailer.mp4",
+    0.0,
+    3.8,
+    null
+   ],
+   [
+    "alien-isolation-2-cant-kill-alien-pc-gamer-reveal-trailer.mp4",
+    0.0,
+    2.71,
+    null
+   ],
+   [
+    "alien-isolation-2-cant-kill-alien-pc-gamer-reveal-trailer.mp4",
+    0.0,
+    2.71,
+    null
+   ],
+   [
+    "alien-isolation-2-cant-kill-alien-pc-gamer-reveal-trailer.mp4",
+    0.0,
+    3.0,
+    null
+   ]
+  ],
+  "lines": [
+   [
+    1,
+    2,
+    [
+     [
+      "وجاء في عنوان التقرير: «لا\nيمكنك الهرب منه ولا قتله»",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    3,
+    "المصدر: PC Gamer · اللقطات: صفحة اللعبة على Steam",
+    {
+     "size": 38,
+     "band": true
+    }
+   ]
+  ],
+  "spoken": "ذكر موقع بي سي غيمر (PC Gamer) أنه لن يكون بمقدور اللاعبين قتل الكائن في لعبة Alien: Isolation 2. وجاء في عنوان التقرير: «لا يمكنك الهرب منه ولا قتله».",
+  "headline": "لن تستطيع قتل الكائن\nفي Alien: Isolation 2",
+  "label": "تقرير",
+  "game": "Alien: Isolation 2",
+  "game_short": "Alien: Isolation 2",
+  "game_key": "alien isolation ii",
+  "genre": [
+   "horror"
+  ],
+  "texts": {
+   "instagram": "ذكر موقع بي سي غيمر (PC Gamer) أنه لن يكون بمقدور اللاعبين قتل الكائن في لعبة Alien: Isolation 2.\n\nوجاء في عنوان التقرير: «لا يمكنك الهرب منه ولا قتله».\n\nاللقطات من صفحة اللعبة على Steam.\n\nالمصدر: موقع بي سي غيمر (PC Gamer).\n\n#ألعاب #أخبار_الألعاب #AlienIsolation2 #Steam",
+   "x": "تقرير: ذكر موقع بي سي غيمر (PC Gamer) أنه لن يكون بمقدور اللاعبين قتل الكائن في Alien: Isolation 2. المصدر: بي سي غيمر.",
+   "threads": "تقرير: ذكر موقع بي سي غيمر (PC Gamer) أنه لن يكون بمقدور اللاعبين قتل الكائن في Alien: Isolation 2.\n\nوجاء في عنوان التقرير: «لا يمكنك الهرب منه ولا قتله».\n\nالمصدر: موقع بي سي غيمر"
+  },
+  "source": "موقع بي سي غيمر (PC Gamer)، ولقطات من صفحة اللعبة على Steam",
+  "date": "29 Nov 2026",
+  "theme": "cold",
+  "style": null,
+  "template": "trailer",
+  "skin": "house",
+  "cut": false,
+  "track": [
+   "alien-isolation-2-cant-kill-alien-pc-gamer-reveal-trailer.mp4",
+   0.0
+  ],
+  "track_from_first_shot": true,
+  "angle": {
+   "why_now": "PC Gamer reported on 29 Nov 2026 that players will not be able to kill the alien in Alien: Isolation 2.",
+   "what_it_means_here": "The sequel from Creative Assembly keeps the original's rule that the creature cannot be beaten; only the headline is confirmed."
+  },
+  "decision_log": {
+   "source": "server slip build (adv-20261117-server-news-line-editor-model Phase 1)",
+   "template": "trailer: kind reveal",
+   "skin": "house: genre horror: its kit is not built yet (skins.KITS scifi, fantasy)",
+   "footage": "alien-isolation-2-cant-kill-alien-pc-gamer-reveal-trailer.mp4 from the resolver (steam:4665290)",
+   "shots": "server-picked clean stretches in source order (autoshots)",
+   "music": "the trailer's own sound from the first shot (sound ladder: split, music only, franchise theme, our bed)"
+  },
+  "reel_check": {
+   "source read and first report noted": "yes: PC Gamer, No, you won't be able to kill the alien in Alien Isolation 2, 29 Nov 2026 01:22Z (headline and Steam news hub only, body not readable) (https://www.pcgamer.com/games/horror/no-you-wont-be-able-to-kill-the-alien-in-alien-isolation-2-you-cant-escape-you-cant-kill-it/); first report: PC Gamer 29 Nov 2026 01:22Z",
+   "not already posted (ledger find)": "yes: ledger.py find recorded in the story file at build",
+   "angle before lines": "yes: angle in the slip",
+   "one spoken paragraph, lines cut from it in order": "yes: slip.beats() keeps every word in order; the text check confirms it",
+   "names match names-ar": "yes: slip.name_flags() run; flags listed on the result for the editor",
+   "release verbs and house rules": "yes: slip.problems() (Arabic first, no em dash, Western digits, hashtags only on Instagram)",
+   "footage first, official": "yes: steam 4665290 from the resolver, decode clean",
+   "credit on every clip": "yes: one credit over every shot",
+   "sound": "yes: trailer sound from the first shot, split per shot on the server",
+   "picture matches the lines": "n/a: shots are picked by the server; the editor reviews the look frames at the ticket"
+  },
+  "shots_auto": [
+   0,
+   1,
+   2,
+   3
+  ]
+ }
+}

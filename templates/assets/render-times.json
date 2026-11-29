@@ -185989,5 +185989,123 @@
   "setup_min": 0.55,
   "story": "gran-turismo-7-spec-iv-part-2-dec-10-yamauchi",
   "upload_secs": 12.0
+ },
+ {
+  "name": "alien-isolation-2-cant-kill-alien-pc-gamer-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-11-29T14:33Z",
+  "stages": {
+   "checks": 0.3,
+   "montage": 19.2,
+   "text": 15.2,
+   "audio": 0.0,
+   "outro": 9.4
+  },
+  "total": 44.0,
+  "lane": "selfhosted",
+  "queued_at": "2026-11-29T14:32Z",
+  "finished_at": "2026-11-29T14:33Z",
+  "render_min": 0.73,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "alien-isolation-2-cant-kill-alien-pc-gamer-newart-0.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 1,
+    "file": "alien-isolation-2-cant-kill-alien-pc-gamer-newart-1.jpg",
+    "still": true,
+    "zoom": 2.84
+   },
+   {
+    "shot": 2,
+    "file": "alien-isolation-2-cant-kill-alien-pc-gamer-newart-0.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 3,
+    "file": "alien-isolation-2-cant-kill-alien-pc-gamer-newart-1.jpg",
+    "still": true,
+    "zoom": 2.84
+   }
+  ],
+  "source_summary": {
+   "min_height": null,
+   "max_zoom": 2.84,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "lifeless": {
+   "score": 15.0,
+   "still_share": 0.0,
+   "longest_still": 0.0,
+   "cuts_per_10s": 0.0,
+   "held_under_text": 0.0,
+   "secs": 11.0,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 14.3,
+   "shots": 7.0,
+   "checks": 2.8,
+   "render": 44.2,
+   "after": 6.5
+  },
+  "softgate": {
+   "warnings": 4,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 1,
+     "step": "a",
+     "why": "alien-isolation-2-cant-kill-alien-pc-gamer-reveal-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 2,
+     "step": "a",
+     "why": "alien-isolation-2-cant-kill-alien-pc-gamer-reveal-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 3,
+     "step": "a",
+     "why": "alien-isolation-2-cant-kill-alien-pc-gamer-reveal-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+    },
+    {
+     "kind": "picture",
+     "slot": "reel",
+     "step": "b",
+     "why": "trailer news: official stills of the new content (2 from https://www.pcgamer.com/games/horror/no-you-wont-be-able-to-kill-the-alien-in-alien-isolation-2-you-cant-escape-you-cant-kill-it/) in place of older footage: alien-isolation-2-cant-kill-alien-pc-gamer-reveal-trailer.mp4 2026-06-03 (steam uploa"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 76,
+  "queue_wait_secs": 917,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1146,
+  "peak_mem_mb": 2066,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 85046,
+  "peak_disk_mb": 85945,
+  "min_disk_free_mb": 160161,
+  "setup_min": 0.17,
+  "story": "alien-isolation-2-cant-kill-alien-pc-gamer",
+  "job_sha": "8ccfa2038552445d9d3c62abe2c6366d0868d35a",
+  "dispatches": 1,
+  "sound": "bed:neon_c (trailer news with no new trailer reachable: official stills of the new content)",
+  "footage": true
  }
 ]
