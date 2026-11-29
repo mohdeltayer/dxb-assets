@@ -185706,5 +185706,166 @@
   "dispatches": 1,
   "sound": "trailer",
   "footage": true
+ },
+ {
+  "name": "runescape-jagex-security-breach-jagex-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-11-29T14:24Z",
+  "stages": {
+   "checks": 1.3,
+   "montage": 60.5,
+   "text": 114.8,
+   "audio": 0.0,
+   "outro": 50.5
+  },
+  "total": 227.1,
+  "lane": "runner",
+  "queued_at": "2026-11-29T14:21Z",
+  "finished_at": "2026-11-29T14:24Z",
+  "render_min": 3.79,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "runescape-jagex-security-breach-jagex-newart-0.jpg",
+    "still": true,
+    "zoom": 3.06
+   },
+   {
+    "shot": 1,
+    "file": "runescape-jagex-security-breach-jagex-newart-1.jpg",
+    "still": true,
+    "zoom": 1.6
+   },
+   {
+    "shot": 2,
+    "file": "runescape-jagex-security-breach-jagex-newart-2.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 3,
+    "file": "runescape-jagex-security-breach-jagex-newart-0.jpg",
+    "still": true,
+    "zoom": 3.06
+   },
+   {
+    "shot": 4,
+    "file": "runescape-jagex-security-breach-jagex-newart-1.jpg",
+    "still": true,
+    "zoom": 1.6
+   },
+   {
+    "shot": 5,
+    "file": "runescape-jagex-security-breach-jagex-newart-2.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 6,
+    "file": "runescape-jagex-security-breach-jagex-newart-0.jpg",
+    "still": true,
+    "zoom": 3.06
+   },
+   {
+    "shot": 7,
+    "file": "runescape-jagex-security-breach-jagex-newart-1.jpg",
+    "still": true,
+    "zoom": 1.6
+   },
+   {
+    "shot": 8,
+    "file": "runescape-jagex-security-breach-jagex-newart-2.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 9,
+    "file": "runescape-jagex-security-breach-jagex-newart-0.jpg",
+    "still": true,
+    "zoom": 3.06
+   },
+   {
+    "shot": 10,
+    "file": "runescape-jagex-security-breach-jagex-newart-1.jpg",
+    "still": true,
+    "zoom": 1.6
+   },
+   {
+    "shot": 11,
+    "file": "runescape-jagex-security-breach-jagex-newart-2.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 12,
+    "file": "runescape-jagex-security-breach-jagex-newart-0.jpg",
+    "still": true,
+    "zoom": 3.06
+   },
+   {
+    "shot": 13,
+    "file": "runescape-jagex-security-breach-jagex-newart-1.jpg",
+    "still": true,
+    "zoom": 1.6
+   },
+   {
+    "shot": 14,
+    "file": "runescape-jagex-security-breach-jagex-newart-2.jpg",
+    "still": true,
+    "zoom": 1.78
+   }
+  ],
+  "source_summary": {
+   "min_height": null,
+   "max_zoom": 3.06,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "lifeless": {
+   "score": 0.0,
+   "still_share": 0.0,
+   "longest_still": 0.0,
+   "cuts_per_10s": 3.54,
+   "held_under_text": 0.0,
+   "secs": 31.1,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 8.3,
+   "shots": 8.5,
+   "checks": 9.2,
+   "render": 227.3,
+   "after": 18.4
+  },
+  "softgate": {
+   "warnings": 8,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": "reel",
+     "step": "b",
+     "why": "trailer news: official stills of the new content (3 from https://secure.runescape.com/m=news/november-28th-downtime?oldschool=1, https://www.pcgamesn.com/old-school-runescape/osrs-data-breach-november-2026) in place of older footage: runescape-jagex-security-breach-jagex-explore-the-world-of-gielino"
+    }
+   ]
+  },
+  "runner": "actions",
+  "cores": 4,
+  "job_secs": 272,
+  "mem_total_mb": 15983,
+  "mem_start_mb": 1175,
+  "peak_mem_mb": 4618,
+  "disk_total_mb": 147813,
+  "disk_start_mb": 61255,
+  "peak_disk_mb": 63548,
+  "min_disk_free_mb": 84249,
+  "setup_min": 0.55,
+  "story": "runescape-jagex-security-breach-jagex"
  }
 ]
