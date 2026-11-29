@@ -186108,5 +186108,166 @@
   "sound": "bed:neon_c (trailer news with no new trailer reachable: official stills of the new content)",
   "footage": true,
   "upload_secs": 5.0
+ },
+ {
+  "name": "gran-turismo-7-spec-iv-part-2-dec-10-yamauchi-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-11-29T14:33Z",
+  "stages": {
+   "checks": 3.1,
+   "montage": 21.1,
+   "text": 11.6,
+   "audio": 0.3,
+   "outro": 15.0
+  },
+  "total": 51.0,
+  "lane": "runner",
+  "queued_at": "2026-11-29T14:33Z",
+  "finished_at": "2026-11-29T14:33Z",
+  "render_min": 0.85,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "gran-turismo-7-spec-iv-part-2-dec-10-yamauchi-ps-1.mp4",
+    "start": 1.01,
+    "width": 3840,
+    "height": 1560,
+    "fps": 30.0,
+    "mbps": 3.68,
+    "rows": 1560,
+    "zoom": 1.23,
+    "lowbit": true
+   },
+   {
+    "shot": 1,
+    "file": "gran-turismo-7-spec-iv-part-2-dec-10-yamauchi-ps-1.mp4",
+    "start": 7.21,
+    "width": 3840,
+    "height": 1560,
+    "fps": 30.0,
+    "mbps": 3.68,
+    "rows": 1560,
+    "zoom": 1.23,
+    "lowbit": true
+   },
+   {
+    "shot": 2,
+    "file": "gran-turismo-7-spec-iv-part-2-dec-10-yamauchi-ps-1.mp4",
+    "start": 4.69,
+    "width": 3840,
+    "height": 1560,
+    "fps": 30.0,
+    "mbps": 3.68,
+    "rows": 1560,
+    "zoom": 1.23,
+    "lowbit": true
+   },
+   {
+    "shot": 3,
+    "file": "gran-turismo-7-spec-iv-part-2-dec-10-yamauchi-ps-1.mp4",
+    "start": 5.94,
+    "width": 3840,
+    "height": 1560,
+    "fps": 30.0,
+    "mbps": 3.68,
+    "rows": 1560,
+    "zoom": 1.23,
+    "lowbit": true
+   }
+  ],
+  "source_summary": {
+   "min_height": 1560,
+   "max_zoom": 1.23,
+   "lowbit_shots": 4
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": true,
+   "tool": "cocktail-fork",
+   "clean": true,
+   "separate_secs": 1.8,
+   "audio_secs": 12.5,
+   "music_pct": 0.0,
+   "leak_pct": 0.0,
+   "thresholds": {
+    "leak_max_pct": 5.0,
+    "music_min_pct": 40.0
+   },
+   "cache": {
+    "hit": 2,
+    "miss": 0
+   },
+   "effects_shots": 0,
+   "mix_secs": 0.3,
+   "secs": 2.5,
+   "ladder": "b",
+   "step_a": {
+    "applied": false,
+    "tool": "cocktail-fork",
+    "clean": false,
+    "separate_secs": 3.8,
+    "audio_secs": 12.5,
+    "music_pct": 0.0,
+    "leak_pct": 0.0,
+    "thresholds": {
+     "leak_max_pct": 5.0,
+     "music_min_pct": 40.0
+    },
+    "cache": {
+     "hit": 0,
+     "miss": 2
+    },
+    "reason": "music only 0.0% of the track (< 40.0%)",
+    "secs": 5.9
+   }
+  },
+  "lifeless": {
+   "score": 83.7,
+   "still_share": 0.971,
+   "longest_still": 10.1,
+   "cuts_per_10s": 0.0,
+   "held_under_text": 0.0,
+   "secs": 10.4,
+   "storybook": false,
+   "mode": "report-only",
+   "over": true
+  },
+  "pipeline": {
+   "fetch": 1.6,
+   "shots": 11.8,
+   "checks": 15.9,
+   "render": 64.0,
+   "after": 25.3
+  },
+  "softgate": {
+   "warnings": 4,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 1,
+     "step": "a",
+     "why": "gran-turismo-7-spec-iv-part-2-dec-10-yamauchi-ps-1.mp4 at 7.21 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "sound",
+     "slot": "reel",
+     "step": "b",
+     "why": "audio split not applied (music only 0.0% of the track (< 40.0%)) on a trailer track under 3 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or our be"
+    }
+   ]
+  },
+  "runner": "actions",
+  "cores": 4,
+  "job_secs": 118,
+  "mem_total_mb": 15700,
+  "mem_start_mb": 1266,
+  "peak_mem_mb": 2432,
+  "disk_total_mb": 147813,
+  "disk_start_mb": 57767,
+  "peak_disk_mb": 58247,
+  "min_disk_free_mb": 89550,
+  "setup_min": 1.13,
+  "story": "gran-turismo-7-spec-iv-part-2-dec-10-yamauchi"
  }
 ]
