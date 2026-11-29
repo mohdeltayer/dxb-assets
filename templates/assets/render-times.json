@@ -187948,5 +187948,176 @@
   "setup_min": 0.48,
   "story": "atlas-conquest-free-steam-playtest-games-press",
   "upload_secs": 7.0
+ },
+ {
+  "name": "powerwash-sim-2-barbie-pack-switch-2-delay-nintendo-everything-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-11-29T20:19Z",
+  "stages": {
+   "checks": 3.9,
+   "montage": 40.8,
+   "text": 27.9,
+   "audio": 0.8,
+   "outro": 34.0
+  },
+  "total": 107.3,
+  "lane": "runner",
+  "queued_at": "2026-11-29T20:18Z",
+  "finished_at": "2026-11-29T20:19Z",
+  "render_min": 1.79,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "powerwash-sim-2-barbie-pack-switch-2-delay-nintendo-everythi-powerwash-simulator-2-barbie-pack-announce-trailer.mp4",
+    "start": 22.3,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.58,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 1,
+    "file": "powerwash-sim-2-barbie-pack-switch-2-delay-nintendo-everythi-powerwash-simulator-2-launch-trailer.mp4",
+    "start": 2.27,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.71,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "powerwash-sim-2-barbie-pack-switch-2-delay-nintendo-everythi-powerwash-simulator-2-launch-trailer.mp4",
+    "start": 27.37,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.71,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "powerwash-sim-2-barbie-pack-switch-2-delay-nintendo-everythi-powerwash-simulator-2-launch-trailer.mp4",
+    "start": 55.56,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.71,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 4,
+    "file": "powerwash-sim-2-barbie-pack-switch-2-delay-nintendo-everythi-powerwash-simulator-2-launch-trailer.mp4",
+    "start": 75.35,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.71,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 1.78,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": true,
+   "tool": "cocktail-fork",
+   "clean": true,
+   "separate_secs": 11.5,
+   "audio_secs": 30.3,
+   "music_pct": 66.7,
+   "leak_pct": 0.1,
+   "thresholds": {
+    "leak_max_pct": 5.0,
+    "music_min_pct": 40.0
+   },
+   "cache": {
+    "hit": 0,
+    "miss": 6
+   },
+   "effects_shots": 5,
+   "mix_secs": 3.9,
+   "secs": 16.0
+  },
+  "lifeless": {
+   "score": 1.9,
+   "still_share": 0.009,
+   "longest_still": 0.1,
+   "cuts_per_10s": 7.14,
+   "held_under_text": 0.071,
+   "secs": 11.2,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 43.0,
+   "shots": 148.4,
+   "checks": 156.2,
+   "render": 136.3,
+   "after": 36.8
+  },
+  "softgate": {
+   "warnings": 7,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 1,
+     "step": "a",
+     "why": "powerwash-sim-2-barbie-pack-switch-2-delay-nintendo-everythi-powerwash-simulator-2-launch-trailer.mp4: shot ended before the first video frame (2.22 s); moved to 2.27 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 2,
+     "step": "a",
+     "why": "powerwash-sim-2-barbie-pack-switch-2-delay-nintendo-everythi-powerwash-simulator-2-launch-trailer.mp4: shot ended before the first video frame (2.22 s); moved to 2.27 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 2,
+     "step": "a",
+     "why": "powerwash-sim-2-barbie-pack-switch-2-delay-nintendo-everythi-powerwash-simulator-2-launch-trailer.mp4 at 27.37 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "a",
+     "why": "blocked (end slate): moved to powerwash-sim-2-barbie-pack-switch-2-delay-nintendo-everythi-powerwash-simulator-2-launch-trailer.mp4 at 75.35 s (evenly spaced)"
+    },
+    {
+     "kind": "text",
+     "slot": "reel",
+     "step": "a",
+     "why": "soft shade under line group(s) [1]: bright footage behind them"
+    }
+   ]
+  },
+  "runner": "actions",
+  "cores": 4,
+  "job_secs": 520,
+  "mem_total_mb": 15983,
+  "mem_start_mb": 1644,
+  "peak_mem_mb": 2679,
+  "disk_total_mb": 147813,
+  "disk_start_mb": 61372,
+  "peak_disk_mb": 63292,
+  "min_disk_free_mb": 84505,
+  "setup_min": 0.48,
+  "story": "powerwash-sim-2-barbie-pack-switch-2-delay-nintendo-everything"
  }
 ]
