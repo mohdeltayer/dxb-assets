@@ -1,0 +1,417 @@
+{
+ "name": "desktop-mate-street-fighter-6-zangief-juri-dlc-dec-3-denfaminicogamer",
+ "out": "cards/2026-11/desktop-mate-street-fighter-6-zangief-juri-dlc-dec-3-denfaminicogamer-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "content",
+   "detail": "shot 2 at 51.90 s: float() argument must be a string or a real number, not 'NoneType'"
+  },
+  {
+   "stage": "content",
+   "detail": "shot 2 at 52.47 s: float() argument must be a string or a real number, not 'NoneType'"
+  },
+  {
+   "stage": "content",
+   "detail": "shot 3 at 19.20 s: float() argument must be a string or a real number, not 'NoneType'"
+  },
+  {
+   "stage": "content",
+   "detail": "shot 3 at 20.29 s: float() argument must be a string or a real number, not 'NoneType'"
+  },
+  {
+   "stage": "content",
+   "detail": "shot 4 at 44.14 s: float() argument must be a string or a real number, not 'NoneType'"
+  },
+  {
+   "stage": "content",
+   "detail": "shot 4 at 44.88 s: float() argument must be a string or a real number, not 'NoneType'"
+  },
+  {
+   "stage": "content",
+   "detail": "shot 5 at 11.61 s: float() argument must be a string or a real number, not 'NoneType'"
+  },
+  {
+   "stage": "content",
+   "detail": "shot 5 at 12.35 s: float() argument must be a string or a real number, not 'NoneType'"
+  },
+  {
+   "stage": "content",
+   "detail": "shot 6 at 26.62 s: float() argument must be a string or a real number, not 'NoneType'"
+  },
+  {
+   "stage": "content",
+   "detail": "shot 6 at 27.36 s: float() argument must be a string or a real number, not 'NoneType'"
+  },
+  {
+   "stage": "content",
+   "detail": "shot 7 at 39.14 s: float() argument must be a string or a real number, not 'NoneType'"
+  },
+  {
+   "stage": "content",
+   "detail": "shot 7 at 39.88 s: float() argument must be a string or a real number, not 'NoneType'"
+  },
+  {
+   "stage": "credit",
+   "detail": "source line ladder: «موقع دينفامي نيكو غيمر (Denfaminicogamer)‏  ·  ‏26 نوفمبر 2026» -> «المصدر: Denfaminicogamer‏  ·  ‏26 نوفمبر 2026» at 32 px (drawn pixels inside x 96 to 910)"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 2,
+   "step": "a",
+   "why": "desktop-mate-street-fighter-6-zangief-juri-dlc-dec-3-denfami-yuzuki-yukari-kizuna-akari-combo-action-pv.mp4 at 51.34 s: moved off a repeated moment (respread)"
+  },
+  {
+   "kind": "picture",
+   "slot": 3,
+   "step": "a",
+   "why": "desktop-mate-street-fighter-6-zangief-juri-dlc-dec-3-denfami-yuzuki-yukari-kizuna-akari-combo-action-pv.mp4 at 18.1 s: moved off a repeated moment (respread)"
+  },
+  {
+   "kind": "picture",
+   "slot": 4,
+   "step": "a",
+   "why": "desktop-mate-street-fighter-6-zangief-juri-dlc-dec-3-denfami-yuzuki-yukari-kizuna-akari-combo-action-pv.mp4 at 43.41 s: moved off a repeated moment (respread)"
+  },
+  {
+   "kind": "picture",
+   "slot": 5,
+   "step": "a",
+   "why": "desktop-mate-street-fighter-6-zangief-juri-dlc-dec-3-denfami-yuzuki-yukari-kizuna-akari-combo-action-pv.mp4 at 10.88 s: moved off a repeated moment (respread)"
+  },
+  {
+   "kind": "picture",
+   "slot": 6,
+   "step": "a",
+   "why": "desktop-mate-street-fighter-6-zangief-juri-dlc-dec-3-denfami-yuzuki-yukari-kizuna-akari-combo-action-pv.mp4 at 25.89 s: moved off a repeated moment (respread)"
+  },
+  {
+   "kind": "picture",
+   "slot": 7,
+   "step": "a",
+   "why": "desktop-mate-street-fighter-6-zangief-juri-dlc-dec-3-denfami-yuzuki-yukari-kizuna-akari-combo-action-pv.mp4 at 38.41 s: moved off a repeated moment (respread)"
+  },
+  {
+   "kind": "text",
+   "slot": "reel",
+   "step": "a",
+   "why": "soft shade under line group(s) [0, 1, 2]: bright footage behind them"
+  },
+  {
+   "kind": "text",
+   "slot": "line 1",
+   "step": "a",
+   "why": "2.3 s of 4.4 s: shot 2 lengthened by 2.13 s"
+  },
+  {
+   "kind": "sound",
+   "slot": "reel",
+   "step": "d",
+   "why": "audio split not applied (music stem not clean (leftover 8.3% > 5.0%)) on a trailer track under 7 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or o"
+  }
+ ],
+ "job_to_pass_min": 111.6,
+ "at": "2026-11-29T23:15:55Z",
+ "findings": [],
+ "notes": [
+  "length 18.6 s before the end card (target 12 to 20 s)",
+  "render_job: audio split: not applied, audio as rendered; reason music stem not clean (leftover 8.3% > 5.0%); music_pct 24.5; leak_pct 8.3; cache {'hit': 0, 'miss': 3}; separate_secs 9.8; secs 12.9",
+  "render_job: audio split fallback: our bed (audio split not applied (music stem not clean (leftover 8.3% > 5.0%)) on a trailer track under 7 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or our bed.); bed:neon_d",
+  "render_job: lifeless: {\"score\": 15.6, \"still_share\": 0.205, \"longest_still\": 1.5, \"cuts_per_10s\": 4.86, \"held_under_text\": 0.005, \"secs\": 18.5, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}",
+  "estimate: headline: 23 characters on one line with a Latin name: about 22 fit; cut or rebreak (estimate; the server font check is final)"
+ ],
+ "autofixed": [
+  {
+   "where": "shot 0",
+   "rule": "subject_text_cut",
+   "what": "focus [[0.0, 0.28]] to 0.5: re-aimed (crop fix, 26 Nov 2026)",
+   "before": [
+    "desktop-mate-street-fighter-6-zangief-juri-dlc-dec-3-denfami-yuzuki-yukari-kizuna-akari-combo-action-pv.mp4",
+    33.11,
+    3.8,
+    [
+     [
+      0.0,
+      0.28
+     ]
+    ]
+   ],
+   "after": [
+    "desktop-mate-street-fighter-6-zangief-juri-dlc-dec-3-denfami-yuzuki-yukari-kizuna-akari-combo-action-pv.mp4",
+    33.11,
+    3.8,
+    0.5
+   ]
+  },
+  {
+   "where": "shot 1",
+   "rule": "subject_text_cut",
+   "what": "focus [[0.0, 0.163]] to 0.3: re-aimed (crop fix, 26 Nov 2026)",
+   "before": [
+    "desktop-mate-street-fighter-6-zangief-juri-dlc-dec-3-denfami-yuzuki-yukari-kizuna-akari-combo-action-pv.mp4",
+    3.07,
+    1.69,
+    [
+     [
+      0.0,
+      0.163
+     ]
+    ]
+   ],
+   "after": [
+    "desktop-mate-street-fighter-6-zangief-juri-dlc-dec-3-denfami-yuzuki-yukari-kizuna-akari-combo-action-pv.mp4",
+    3.07,
+    1.69,
+    0.3
+   ]
+  }
+ ],
+ "job_sha": "6ac4182b1b922fb865160c42254de2c5056df03a",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 1.78,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-11/desktop-mate-street-fighter-6-zangief-juri-dlc-dec-3-denfaminicogamer-look-1.jpg",
+  "cards/2026-11/desktop-mate-street-fighter-6-zangief-juri-dlc-dec-3-denfaminicogamer-look-2.jpg",
+  "cards/2026-11/desktop-mate-street-fighter-6-zangief-juri-dlc-dec-3-denfaminicogamer-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:neon_d (trailer sound refused: music stem not clean (leftover 8.3% > 5.0%))",
+ "shot_read": null,
+ "job_path": "jobs/done/desktop-mate-street-fighter-6-zangief-juri-dlc-dec-3-denfaminicogamer.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.17,
+  "fetch": 0.49,
+  "shots": 0.8,
+  "checks": 1.09,
+  "render": 2.26,
+  "after": 0.67,
+  "job": 5.32
+ },
+ "job_after_autofix": {
+  "name": "desktop-mate-street-fighter-6-zangief-juri-dlc-dec-3-denfaminicogamer",
+  "story": "2026-11-26-desktop-mate-street-fighter-6-zangief-juri-dlc-dec-3-denfaminicogamer",
+  "footage_source": "steam:3301060",
+  "kind_news": "date",
+  "story_class": "trailer",
+  "story_class_why": "kind date",
+  "skin_why": "genre fighting: its kit is not built yet (skins.KITS scifi, fantasy)",
+  "built_by": "server-slip",
+  "render_lane": "server",
+  "out": "cards/2026-11/desktop-mate-street-fighter-6-zangief-juri-dlc-dec-3-denfaminicogamer-reel-v1.mp4",
+  "split_fallback": "ladder",
+  "footage": [
+   {
+    "file": "desktop-mate-street-fighter-6-zangief-juri-dlc-dec-3-denfami-yuzuki-yukari-kizuna-akari-combo-action-pv.mp4",
+    "steam": 3301060,
+    "trailer": "Yuzuki Yukari & Kizuna Akari Combo Action PV",
+    "start": 0,
+    "seconds": 120,
+    "trailer_id": "3301060"
+   },
+   {
+    "file": "desktop-mate-street-fighter-6-zangief-juri-dlc-dec-3-denfami-moricalliope-dlc-pv-en.mp4",
+    "steam": 3301060,
+    "trailer": "MoriCalliope_DLC_PV_EN",
+    "start": 0,
+    "seconds": 120,
+    "trailer_id": "3301060"
+   },
+   {
+    "file": "desktop-mate-street-fighter-6-zangief-juri-dlc-dec-3-denfami-ryu-chun-li-dlc-pv-en.mp4",
+    "steam": 3301060,
+    "trailer": "RYU_CHUN-LI_DLC_PV_EN",
+    "start": 0,
+    "seconds": 120,
+    "trailer_id": "3301060"
+   }
+  ],
+  "shots": [
+   [
+    "desktop-mate-street-fighter-6-zangief-juri-dlc-dec-3-denfami-yuzuki-yukari-kizuna-akari-combo-action-pv.mp4",
+    33.11,
+    3.8,
+    0.5
+   ],
+   [
+    "desktop-mate-street-fighter-6-zangief-juri-dlc-dec-3-denfami-yuzuki-yukari-kizuna-akari-combo-action-pv.mp4",
+    3.07,
+    1.69,
+    0.3
+   ],
+   [
+    "desktop-mate-street-fighter-6-zangief-juri-dlc-dec-3-denfami-yuzuki-yukari-kizuna-akari-combo-action-pv.mp4",
+    3.07,
+    1.69,
+    [
+     [
+      0.0,
+      0.163
+     ]
+    ]
+   ],
+   [
+    "desktop-mate-street-fighter-6-zangief-juri-dlc-dec-3-denfami-yuzuki-yukari-kizuna-akari-combo-action-pv.mp4",
+    3.07,
+    3.29,
+    [
+     [
+      0.0,
+      0.642
+     ]
+    ]
+   ],
+   [
+    "desktop-mate-street-fighter-6-zangief-juri-dlc-dec-3-denfami-yuzuki-yukari-kizuna-akari-combo-action-pv.mp4",
+    3.07,
+    2.2,
+    [
+     [
+      0.0,
+      0.642
+     ]
+    ]
+   ],
+   [
+    "desktop-mate-street-fighter-6-zangief-juri-dlc-dec-3-denfami-yuzuki-yukari-kizuna-akari-combo-action-pv.mp4",
+    3.07,
+    2.2,
+    [
+     [
+      0.0,
+      0.642
+     ]
+    ]
+   ],
+   [
+    "desktop-mate-street-fighter-6-zangief-juri-dlc-dec-3-denfami-yuzuki-yukari-kizuna-akari-combo-action-pv.mp4",
+    3.07,
+    2.2,
+    [
+     [
+      0.0,
+      0.642
+     ]
+    ]
+   ],
+   [
+    "desktop-mate-street-fighter-6-zangief-juri-dlc-dec-3-denfami-yuzuki-yukari-kizuna-akari-combo-action-pv.mp4",
+    3.07,
+    2.2,
+    [
+     [
+      0.0,
+      0.642
+     ]
+    ]
+   ]
+  ],
+  "lines": [
+   [
+    1,
+    2,
+    [
+     [
+      "وتضيف كل حزمة حركة خاصة تضرب\nنوافذ سطح المكتب، فزانغيف",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    3,
+    5,
+    [
+     [
+      "يرميها بضربة اللاريات المزدوجة\nوجولي ترفعها بركلة إلى الأعلى",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    6,
+    7,
+    [
+     [
+      "وسعر كل حزمة 2200 ين ياباني",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    7,
+    "المصدر: Denfaminicogamer · اللقطات: Capcom",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ],
+  "spoken": "ذكر موقع دينفامي نيكو غيمر (Denfaminicogamer) أن لعبة Desktop Mate ستحصل على حزمتين جديدتين تضيفان زانغيف وجولي من Street Fighter 6 في 3 ديسمبر على Steam. وتضيف كل حزمة حركة خاصة تضرب نوافذ سطح المكتب، فزانغيف يرميها بضربة اللاريات المزدوجة وجولي ترفعها بركلة إلى الأعلى. وسعر كل حزمة 2200 ين ياباني.",
+  "headline": "زانغيف وجولي\nينضمان إلى Desktop Mate",
+  "label": "تقرير",
+  "game": "Desktop Mate",
+  "game_short": "Desktop Mate",
+  "game_key": "desktop mate",
+  "genre": [
+   "fighting"
+  ],
+  "texts": {
+   "instagram": "تقرير: زانغيف وجولي من Street Fighter 6 ينضمان إلى لعبة Desktop Mate\n\nذكر موقع دينفامي نيكو غيمر (Denfaminicogamer) أن لعبة Desktop Mate ستحصل على حزمتين جديدتين تضيفان زانغيف وجولي من Street Fighter 6 في 3 ديسمبر على Steam.\n\nوتضيف كل حزمة حركة خاصة تضرب نوافذ سطح المكتب، فزانغيف يرميها بضربة اللاريات المزدوجة وجولي ترفعها بركلة إلى الأعلى.\n\nوسعر كل حزمة 2200 ين ياباني.\n\nاللقطات من صفحة اللعبة على Steam.\n\nالمصدر: موقع دينفامي نيكو غيمر.\n\n#ألعاب #أخبار_الألعاب #DesktopMate #StreetFighter6",
+   "x": "تقرير: ذكر موقع دينفامي نيكو غيمر (Denfaminicogamer) أن زانغيف وجولي من Street Fighter 6 سينضمان إلى لعبة Desktop Mate في 3 ديسمبر، وتضرب كل شخصية نوافذ سطح المكتب بحركتها الخاصة. المصدر: دينفامي نيكو غيمر.",
+   "threads": "تقرير: ذكر موقع دينفامي نيكو غيمر (Denfaminicogamer) أن زانغيف وجولي من Street Fighter 6 سينضمان إلى لعبة Desktop Mate في 3 ديسمبر على Steam.\n\nوتضرب كل شخصية نوافذ سطح المكتب بحركتها الخاصة.\n\nالمصدر: موقع دينفامي نيكو غيمر"
+  },
+  "source": "موقع دينفامي نيكو غيمر (Denfaminicogamer)، ولقطات من كابكوم (Capcom)",
+  "date": "26 Nov 2026",
+  "theme": "cold",
+  "style": null,
+  "template": "trailer",
+  "skin": "house",
+  "cut": false,
+  "track": [
+   "desktop-mate-street-fighter-6-zangief-juri-dlc-dec-3-denfami-yuzuki-yukari-kizuna-akari-combo-action-pv.mp4",
+   33.11
+  ],
+  "track_from_first_shot": true,
+  "angle": {
+   "why_now": "Denfaminicogamer reports Desktop Mate will release Zangief and Juri from Street Fighter 6 as two DLC packs on 3 Dec, after the Ryu and Chun-Li packs.",
+   "what_it_means_here": "Each character has a move that throws or kicks the windows on your desktop: Zangief's double lariat, Juri's kick upward."
+  },
+  "decision_log": {
+   "source": "server slip build (adv-20261117-server-news-line-editor-model Phase 1)",
+   "template": "trailer: kind date",
+   "skin": "house: genre fighting: its kit is not built yet (skins.KITS scifi, fantasy)",
+   "footage": "desktop-mate-street-fighter-6-zangief-juri-dlc-dec-3-denfami-yuzuki-yukari-kizuna-akari-combo-action-pv.mp4 from the resolver (steam:3301060)",
+   "shots": "server-picked clean stretches in source order (autoshots)",
+   "music": "the trailer's own sound from the first shot (sound ladder: split, music only, franchise theme, our bed)"
+  },
+  "reel_check": {
+   "source read and first report noted": "yes: Denfaminicogamer (JP), 26 Nov 2026: Desktop Mate Street Fighter 6 Zangief and Juri DLC, Dec 3 (https://news.denfaminicogamer.jp/news/2611262p); first report: Denfaminicogamer 26 Nov 2026 08:00Z",
+   "not already posted (ledger find)": "yes: ledger.py find recorded in the story file at build",
+   "angle before lines": "yes: angle in the slip",
+   "one spoken paragraph, lines cut from it in order": "yes: slip.beats() keeps every word in order; the text check confirms it",
+   "names match names-ar": "yes: slip.name_flags() run; flags listed on the result for the editor",
+   "release verbs and house rules": "yes: slip.problems() (Arabic first, no em dash, Western digits, hashtags only on Instagram)",
+   "footage first, official": "yes: steam 3301060 from the resolver, decode clean",
+   "credit on every clip": "yes: one credit over every shot",
+   "sound": "yes: trailer sound from the first shot, split per shot on the server",
+   "picture matches the lines": "n/a: shots are picked by the server; the editor reviews the look frames at the ticket"
+  }
+ }
+}
