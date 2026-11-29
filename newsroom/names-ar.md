@@ -105,6 +105,7 @@ Status: **Approved** (Mohammad, in the glossary or on a card) · **In use** (con
 | Arrowhead | أروهيد | Proposed 3 Nov |
 | Jagex | جاجكس | Approved 4 Oct (on-screen bracket example) |
 | Polyphony Digital | بوليفوني ديجيتال | In use 29 Nov 2026 (CLAUDE.md Reel bracket example of 4 Oct; GT7 Spec IV part 2 Reel) |
+| Supermassive Games | سوبرماسيف غيمز | Proposed 29 Nov 2026 (Supermassive horror job listing Reel) |
 | Remedy | ريميدي | In use |
 | Insomniac Games | إنسومنياك | Proposed 14 Nov (QSSR Reel), flagged for Mohammad |
 | Embark Studios | إمبارك | Proposed 14 Nov (QSSR Reel), flagged for Mohammad |
