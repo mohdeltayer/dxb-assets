@@ -104,6 +104,7 @@ Status: **Approved** (Mohammad, in the glossary or on a card) · **In use** (con
 | Arkane | أركين | In use |
 | Arrowhead | أروهيد | Proposed 3 Nov |
 | Jagex | جاجكس | Approved 4 Oct (on-screen bracket example) |
+| Polyphony Digital | بوليفوني ديجيتال | In use 29 Nov 2026 (CLAUDE.md Reel bracket example of 4 Oct; GT7 Spec IV part 2 Reel) |
 | Remedy | ريميدي | In use |
 | Insomniac Games | إنسومنياك | Proposed 14 Nov (QSSR Reel), flagged for Mohammad |
 | Embark Studios | إمبارك | Proposed 14 Nov (QSSR Reel), flagged for Mohammad |
@@ -185,6 +186,7 @@ Status: **Approved** (Mohammad, in the glossary or on a card) · **In use** (con
 ### People (role word at first mention)
 | Latin | Arabic | Role used | Status |
 |---|---|---|---|
+| Kazunori Yamauchi | كازونوري ياماوتشي | منتج سلسلة Gran Turismo | In use 29 Nov 2026 (GT7 Spec IV part 2 Reel: «منتج سلسلة Gran Turismo كازونوري ياماوتشي (Kazunori Yamauchi)») |
 | Hideo Kojima | هيديو كوجيما | المنتج التنفيذي / مبتكر | In use |
 | Shigeru Miyamoto | شيغيرو مياموتو | مبتكر Mario وZelda | In use |
 | Eiji Aonuma | إيجي أونوما | المنتج | In use |
