@@ -1,16 +1,38 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-11-29T16:52:09Z",
- "seq": 997,
+ "generated_at": "2026-11-29T17:10:08Z",
+ "seq": 998,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 26019,
+   "source": "Xbox (YouTube)",
+   "source_kind": "youtube",
+   "title": "Subnautica 2 | Tar Trek Update Trailer",
+   "url": "https://www.youtube.com/watch?v=1Q5_RvonEho",
+   "published": "2026-11-29T17:00Z",
+   "first_seen": "2026-11-29T17:10:04Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i2.ytimg.com/vi/1Q5_RvonEho/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=1Q5_RvonEho"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 998
+  }
+ ],
  "recent": [],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-11-29T16:50:04Z",
+  "last_poll_at": "2026-11-29T17:10:04Z",
   "sources_enabled": 101,
-  "sources_ok": 101,
+  "sources_ok": 100,
   "sources_failing": 0,
   "failed": []
  }
