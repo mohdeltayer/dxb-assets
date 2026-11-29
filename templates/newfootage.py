@@ -46,9 +46,11 @@ def _get(url, timeout=30, head=False):
 
 def about_new(job):
     """True for a story about a new trailer, DLC, expansion, update or reveal."""
-    if str(job.get('kind_news') or '').lower() in KINDS or str(job.get('story_class') or '') == 'trailer' \
-            and str(job.get('kind_news') or '').lower() in KINDS:
+    kn = str(job.get('kind_news') or '').lower()
+    if kn in KINDS:
         return True
+    if kn:                      # a named kind outside the set (breach, report, results...): the words never override it
+        return False            # (29 Nov 2026: «ربما كشف» in a breach story swapped Jagex footage for "new content" stills)
     t = ' '.join(str(job.get(k) or '') for k in ('headline', 'spoken'))
     return any(w.lower() in t.lower() for w in WORDS)
 

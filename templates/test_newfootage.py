@@ -58,5 +58,16 @@ class Fix(unittest.TestCase):
         self.assertEqual(j['shots'][0][0], 'old.mp4')
 
 
+class KindGate(unittest.TestCase):
+    def test_breach_words_do_not_trigger(self):
+        import newfootage as NF
+        j = {'kind_news': 'breach', 'headline': 'x', 'spoken': 'أكدت الشركة وصولًا ربما كشف عناوين البريد'}
+        self.assertFalse(NF.about_new(j))
+
+    def test_no_kind_uses_words(self):
+        import newfootage as NF
+        self.assertTrue(NF.about_new({'headline': 'توسعة جديدة', 'spoken': ''}))
+
+
 if __name__ == '__main__':
     unittest.main()
