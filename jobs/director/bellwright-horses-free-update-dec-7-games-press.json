@@ -1,0 +1,27 @@
+{
+ "story": "2026-11-29-bellwright-horses-free-update-dec-7-games-press",
+ "out": "cards/2026-11/bellwright-horses-free-update-dec-7-games-press-reel-v1.mp4",
+ "verdict": "fix",
+ "reason": "unclear_text",
+ "fix": "Change the credit line's second half to «اللقطات: من صفحة اللعبة على Steam»; the old wording (base game vs new showcase) is unsupported and confusing.",
+ "reasons": [
+  "headline, lines and source true against the Games Press release",
+  "credit line 'من اللعبة الأساسية لا من العرض الجديد' unsupported and unclear to an Arab reader",
+  "no graphic content"
+ ],
+ "job_patch": {
+  "credits": [
+   [
+    0,
+    5,
+    "المصدر: بيان صحفي من الاستوديو عبر Games Press · اللقطات: من صفحة اللعبة على Steam",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ]
+ },
+ "at": "2026-11-29T18:40:00Z",
+ "by": "director-p2"
+}
