@@ -1,12 +1,26 @@
 {
  "id": "2026-11-29-john-romero-quake-deserves-love-pc-gamer",
- "state": "failed",
- "problems": [
-  "grammar_review missing: run the arabic-grammar-review stage on headline, spoken (the lines are cut from it), credit, instagram, x and threads, apply every required edit to the slip, then record \"grammar_review\": {\"by\": \"arabic-grammar-review\", \"at\": \"<ISO time>\", \"required_edits\": <n applied>, \"texts_sha\": \"<python3 templates/slip.py grammar-sha <slip>>\"}"
+ "state": "built",
+ "problems": [],
+ "flags": [
+  "ledger: earlier stories on this game: 2026-09-24-quake-champions-paid (an update or a duplicate? the editor decides)"
  ],
- "flags": [],
- "at": "2026-11-29T15:09:41Z",
- "run": "46276790215",
+ "at": "2026-11-29T15:11:02Z",
+ "footage": {
+  "name": "Quake Launch Trailer EN",
+  "width": 1920,
+  "height": 1080,
+  "fps": 59.94,
+  "mbps": 5.64,
+  "rows": 886,
+  "duration": 99.43,
+  "decode_clean": true
+ },
+ "job": "jobs/live/john-romero-quake-deserves-love-pc-gamer.json",
+ "story": "newsroom/stories/2026-11-29-john-romero-quake-deserves-love-pc-gamer.json",
+ "lines": 4,
+ "shots": 11,
+ "run": "46276924737",
  "lane": "live",
- "build_secs": 13
+ "build_secs": 84
 }
