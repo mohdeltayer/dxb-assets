@@ -64,6 +64,11 @@ class KindGate(unittest.TestCase):
         j = {'kind_news': 'breach', 'headline': 'x', 'spoken': 'أكدت الشركة وصولًا ربما كشف عناوين البريد'}
         self.assertFalse(NF.about_new(j))
 
+    def test_default_reveal_needs_words(self):
+        import newfootage as NF
+        self.assertFalse(NF.about_new({'kind_news': 'reveal', 'headline': 'لعبة رعب لم تُعلن بعد', 'spoken': 'إعلان توظيف'}))
+        self.assertTrue(NF.about_new({'kind_news': 'reveal', 'headline': 'العرض الدعائي الأول', 'spoken': ''}))
+
     def test_no_kind_uses_words(self):
         import newfootage as NF
         self.assertTrue(NF.about_new({'headline': 'توسعة جديدة', 'spoken': ''}))

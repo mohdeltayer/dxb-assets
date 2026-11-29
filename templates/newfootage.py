@@ -47,9 +47,11 @@ def _get(url, timeout=30, head=False):
 def about_new(job):
     """True for a story about a new trailer, DLC, expansion, update or reveal."""
     kn = str(job.get('kind_news') or '').lower()
-    if kn in KINDS:
+    if kn in KINDS and kn != 'reveal':
         return True
-    if kn:                      # a named kind outside the set (breach, report, results...): the words never override it
+    # 'reveal' is also the slip lane's default for a label with no kind (تقرير, رسمي, جديد), so on its own it proves
+    # nothing: the words decide (29 Nov 2026: a job-listing report had its footage swapped for the listing page).
+    if kn and kn != 'reveal':   # a named kind outside the set (breach, report, results...): the words never override it
         return False            # (29 Nov 2026: «ربما كشف» in a breach story swapped Jagex footage for "new content" stills)
     t = ' '.join(str(job.get(k) or '') for k in ('headline', 'spoken'))
     return any(w.lower() in t.lower() for w in WORDS)
