@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-11-29T08:52:06Z",
- "seq": 989,
+ "generated_at": "2026-11-29T09:52:06Z",
+ "seq": 990,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [],
  "recent": [
@@ -26,35 +26,16 @@
    ],
    "breaking_source": true,
    "breaking_seq": 969
-  },
-  {
-   "id": 25543,
-   "source": "PlayStation (YouTube)",
-   "source_kind": "youtube",
-   "title": "The Eminence in Shadow: Phantom Echoes - Release Date Announcement Trailer | PS5 Games",
-   "url": "https://www.youtube.com/watch?v=F6-8-Re1pCw",
-   "published": "2026-11-28T09:00Z",
-   "first_seen": "2026-11-28T09:10:04Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i3.ytimg.com/vi/F6-8-Re1pCw/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=F6-8-Re1pCw"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 964
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-11-29T08:50:14Z",
+  "last_poll_at": "2026-11-29T09:50:14Z",
   "sources_enabled": 101,
-  "sources_ok": 101,
-  "sources_failing": 0,
-  "failed": []
+  "sources_ok": 100,
+  "sources_failing": 1,
+  "failed": [
+   "Games Press (timeout, 2x)"
+  ]
  }
 }
