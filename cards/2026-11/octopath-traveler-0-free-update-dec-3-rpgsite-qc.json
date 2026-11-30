@@ -1,6 +1,6 @@
 {
  "name": "octopath-traveler-0-free-update-dec-3-rpgsite",
- "out": "cards/2026-11/octopath-traveler-0-free-update-dec-3-rpgsite-reel-v1.mp4",
+ "out": "cards/2026-11/octopath-traveler-0-free-update-dec-3-rpgsite-reel-v2.mp4",
  "verdict": "pass",
  "warnings": [
   {
@@ -66,10 +66,16 @@
    "slot": "reel",
    "step": "b",
    "why": "trailer news: official stills of the new content (1 from https://www.rpgsite.net/news/21831-octopath-traveler-0-december-new-update-release-date-patch-details-super-boss-elliot) in place of older footage: octopath-traveler-0-free-update-dec-3-rpgsite-esrb-launch.mp4 2015-10-20 (steam upload stamp), "
+  },
+  {
+   "kind": "text",
+   "slot": "line 1",
+   "step": "a",
+   "why": "4.3 s of 4.5 s: shot 2 lengthened by 0.31 s"
   }
  ],
- "job_to_pass_min": 3.9,
- "at": "2026-11-30T07:13:02Z",
+ "job_to_pass_min": 3.7,
+ "at": "2026-11-30T07:26:06Z",
  "findings": [],
  "notes": [
   "first frame: shot 0 octopath-traveler-0-free-update-dec-3-rpgsite-esrb-launch.mp4 starts at 0.0 s, the video at 2.35 s; its first 2.35 s are lost",
@@ -79,13 +85,13 @@
   "first frame: shot 4 octopath-traveler-0-free-update-dec-3-rpgsite-esrb-launch.mp4 starts at 0.0 s, the video at 2.35 s; its first 2.35 s are lost",
   "first frame: shot 7 octopath-traveler-0-free-update-dec-3-rpgsite-esrb-launch.mp4 starts at 0.0 s, the video at 2.35 s; its first 2.35 s are lost",
   "first frame: shot 8 octopath-traveler-0-free-update-dec-3-rpgsite-esrb-launch.mp4 starts at 0.0 s, the video at 2.35 s; its first 2.35 s are lost",
-  "length 20.3 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "length 20.6 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
   "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
-  "render_job: lifeless: {\"score\": 0.0, \"still_share\": 0.0, \"longest_still\": 0.0, \"cuts_per_10s\": 3.47, \"held_under_text\": 0.0, \"secs\": 20.2, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+  "render_job: lifeless: {\"score\": 0.0, \"still_share\": 0.0, \"longest_still\": 0.0, \"cuts_per_10s\": 3.9, \"held_under_text\": 0.0, \"secs\": 20.5, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
  ],
  "autofixed": [],
- "job_sha": "5f71aa06484aac65ffd687880356ab2793bcbba8",
- "dispatches": 2,
+ "job_sha": "2d804bab7d641a5f503e74d4e97528fc4ea10f28",
+ "dispatches": 3,
  "source_summary": {
   "min_height": null,
   "max_zoom": 2.4,
@@ -99,18 +105,17 @@
   "cards/2026-11/octopath-traveler-0-free-update-dec-3-rpgsite-look-3.jpg"
  ],
  "person_shown": "n/a",
- "sound": "bed:neon_b (trailer news with no new trailer reachable: official stills of the new content)",
+ "sound": "bed:neon_e (trailer news with no new trailer reachable: official stills of the new content)",
  "shot_read": null,
  "job_path": "jobs/done/octopath-traveler-0-free-update-dec-3-rpgsite.json",
  "stage_minutes": {
-  "queue": 0.02,
-  "setup": 0.18,
-  "fetch": 0.29,
+  "queue": 0.03,
+  "setup": 0.17,
+  "fetch": 0.28,
   "shots": 0.2,
-  "checks": 0.09,
-  "render": 1.98,
+  "checks": 0.1,
+  "render": 2.03,
   "after": 0.2,
-  "upload": 0.1,
-  "job": 2.75
+  "job": 2.82
  }
 }
