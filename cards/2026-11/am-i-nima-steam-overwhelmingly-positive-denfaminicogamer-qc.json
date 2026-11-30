@@ -1,6 +1,6 @@
 {
  "name": "am-i-nima-steam-overwhelmingly-positive-denfaminicogamer",
- "out": "cards/2026-11/am-i-nima-steam-overwhelmingly-positive-denfaminicogamer-reel-v1.mp4",
+ "out": "cards/2026-11/am-i-nima-steam-overwhelmingly-positive-denfaminicogamer-reel-v2.mp4",
  "verdict": "pass",
  "warnings": [
   {
@@ -10,7 +10,7 @@
   },
   {
    "stage": "headline",
-   "detail": "headline too long for 2 lines at 72 px; set at 72 px on 3 lines (cut it to a few words next time): لعبة Am I Nima تحصد «إيجابية للغاية» على Steam\nمراجعة 1035 في يومين"
+   "detail": "headline too long for 2 lines at 72 px; set at 72 px on 3 lines (cut it to a few words next time): لعبة Am I Nima تحصد «إيجابية للغاية» على Steam\nبـ 1035 مراجعة في يومين"
   },
   {
    "stage": "credit",
@@ -18,48 +18,6 @@
   }
  ],
  "ladder": [
-  {
-   "kind": "picture",
-   "slot": 2,
-   "step": "a",
-   "why": "am-i-nima-steam-overwhelmingly-positive-denfaminicogamer-launch-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
-  },
-  {
-   "kind": "picture",
-   "slot": 3,
-   "step": "a",
-   "why": "am-i-nima-steam-overwhelmingly-positive-denfaminicogamer-launch-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
-  },
-  {
-   "kind": "picture",
-   "slot": 4,
-   "step": "a",
-   "why": "am-i-nima-steam-overwhelmingly-positive-denfaminicogamer-launch-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
-  },
-  {
-   "kind": "picture",
-   "slot": 5,
-   "step": "a",
-   "why": "am-i-nima-steam-overwhelmingly-positive-denfaminicogamer-launch-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
-  },
-  {
-   "kind": "picture",
-   "slot": 6,
-   "step": "a",
-   "why": "am-i-nima-steam-overwhelmingly-positive-denfaminicogamer-launch-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
-  },
-  {
-   "kind": "picture",
-   "slot": 7,
-   "step": "a",
-   "why": "am-i-nima-steam-overwhelmingly-positive-denfaminicogamer-launch-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
-  },
-  {
-   "kind": "picture",
-   "slot": 8,
-   "step": "a",
-   "why": "am-i-nima-steam-overwhelmingly-positive-denfaminicogamer-launch-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
-  },
   {
    "kind": "picture",
    "slot": 2,
@@ -109,26 +67,35 @@
    "why": "audio split not applied (music only 32.1% of the track (< 40.0%)) on a trailer track under 7 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or our b"
   }
  ],
- "job_to_pass_min": 7.2,
- "at": "2026-11-30T01:17:59Z",
+ "job_to_pass_min": 6.3,
+ "at": "2026-11-30T01:28:37Z",
  "findings": [],
  "notes": [
-  "first frame: shot 0 am-i-nima-steam-overwhelmingly-positive-denfaminicogamer-launch-trailer.mp4 starts at 0.0 s, the video at 3.02 s; its first 3.02 s are lost",
   "length 21.4 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
-  "render_job: audio split: not applied, audio as rendered; reason music only 32.1% of the track (< 40.0%); music_pct 32.1; leak_pct 2.7; cache {'hit': 0, 'miss': 3}; separate_secs 12.7; secs 16.1",
+  "render_job: audio split: not applied, audio as rendered; reason music only 32.1% of the track (< 40.0%); music_pct 32.1; leak_pct 2.7; cache {'hit': 3, 'miss': 0}; separate_secs 2.2; secs 3.0",
   "smear check: exempt 2.06 to 8.26 s (our own cards)",
-  "render_job: lifeless: {\"score\": 19.8, \"still_share\": 0.268, \"longest_still\": 1.8, \"cuts_per_10s\": 3.29, \"held_under_text\": 0.014, \"secs\": 21.3, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}",
-  "estimate: headline: 46 characters on one line with a Latin name: about 22 fit; cut or rebreak (estimate; the server font check is final)"
+  "render_job: lifeless: {\"score\": 19.8, \"still_share\": 0.268, \"longest_still\": 1.8, \"cuts_per_10s\": 2.82, \"held_under_text\": 0.014, \"secs\": 21.3, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}",
+  "estimate: headline: 46 characters on one line with a Latin name: about 22 fit; cut or rebreak (estimate; the server font check is final)",
+  "estimate: headline: 23 characters on one line with a Latin name: about 22 fit; cut or rebreak (estimate; the server font check is final)"
  ],
  "autofixed": [
   {
-   "where": "shot 0",
-   "rule": "auto_shots",
-   "what": "am-i-nima-steam-overwhelmingly-positive-denfaminicogamer-launch-trailer.mp4 at 20.65 s for 3.5 s, focus 0.493 (shortened from 3.8 s: no free clean stretch that long)"
+   "where": "headline",
+   "rule": "text",
+   "what": "space after a glued prefix",
+   "before": "Am I Nima تحصد «إيجابية للغاية» على Steam\nبـ1035 مراجعة في يومين",
+   "after": "Am I Nima تحصد «إيجابية للغاية» على Steam\nبـ 1035 مراجعة في يومين"
+  },
+  {
+   "where": "headline",
+   "rule": "text",
+   "what": "«لعبة» put before the game name",
+   "before": "Am I Nima تحصد «إيجابية للغاية» على Steam\nبـ 1035 مراجعة في يومين",
+   "after": "لعبة Am I Nima تحصد «إيجابية للغاية» على Steam\nبـ 1035 مراجعة في يومين"
   }
  ],
- "job_sha": "a222b99503c581914c0bcf1d23a49e62855a6e8c",
- "dispatches": 2,
+ "job_sha": "73638db9d12effb924bb8a255cfff0c62aff1c4d",
+ "dispatches": 3,
  "source_summary": {
   "min_height": 1080,
   "max_zoom": 1.78,
@@ -143,46 +110,17 @@
  ],
  "person_shown": "n/a",
  "sound": "trailer-music (ladder b: audio split not applied (music only 32.1% of the track (< 40.0%)) on a trailer track under 7 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or our bed.)",
- "shot_read": {
-  "secs": 37.6,
-  "files": {
-   "am-i-nima-steam-overwhelmingly-positive-denfaminicogamer-launch-trailer.mp4": {
-    "secs": 22.7,
-    "cached": false,
-    "stages": {
-     "decode": 7.6,
-     "autofocus": 22.4,
-     "ocr": 22.4,
-     "smear": 22.4,
-     "scenes": 22.7
-    },
-    "incomplete": null
-   },
-   "am-i-nima-steam-overwhelmingly-positive-denfaminicogamer-release-date-announcement-trailer.mp4": {
-    "secs": 14.9,
-    "cached": false,
-    "stages": {
-     "decode": 5.2,
-     "autofocus": 14.7,
-     "ocr": 14.7,
-     "smear": 14.7,
-     "scenes": 14.9
-    },
-    "incomplete": null
-   }
-  }
- },
+ "shot_read": null,
  "job_path": "jobs/done/am-i-nima-steam-overwhelmingly-positive-denfaminicogamer.json",
  "stage_minutes": {
   "queue": 0.03,
   "setup": 0.15,
-  "fetch": 0.22,
-  "shots": 1.26,
-  "checks": 1.48,
-  "render": 2.4,
-  "after": 0.59,
-  "upload": 0.08,
-  "job": 5.95
+  "fetch": 0.19,
+  "shots": 0.92,
+  "checks": 1.17,
+  "render": 2.25,
+  "after": 0.61,
+  "job": 5.13
  },
  "job_after_autofix": {
   "name": "am-i-nima-steam-overwhelmingly-positive-denfaminicogamer",
@@ -194,7 +132,7 @@
   "skin_why": "genre adventure: its kit is not built yet (skins.KITS scifi, fantasy)",
   "built_by": "server-slip",
   "render_lane": "server",
-  "out": "cards/2026-11/am-i-nima-steam-overwhelmingly-positive-denfaminicogamer-reel-v1.mp4",
+  "out": "cards/2026-11/am-i-nima-steam-overwhelmingly-positive-denfaminicogamer-reel-v2.mp4",
   "split_fallback": "ladder",
   "footage": [
    {
@@ -325,7 +263,7 @@
    ]
   ],
   "spoken": "ذكر موقع دينفامي نيكو غيمر (Denfaminicogamer) أن لعبة Am I Nima حصلت على تقييم «إيجابية للغاية» على Steam بعد يومين من صدورها، بـ 1035 مراجعة منها 98 بالمئة إيجابية. وبلغ عدد إضافاتها إلى قوائم الأمنيات 275 ألفًا قبل الإطلاق. وفي اللعبة تحاول فتاة محتجزة في قبو إقناع أمها عبر جمع الكلمات ودمجها، وهي تتناول موضوعات للبالغين.",
-  "headline": "لعبة Am I Nima تحصد «إيجابية للغاية» على Steam\nمراجعة 1035 في يومين",
+  "headline": "لعبة Am I Nima تحصد «إيجابية للغاية» على Steam\nبـ 1035 مراجعة في يومين",
   "label": "تقرير",
   "game": "Am I Nima",
   "game_short": "Am I Nima",
@@ -379,14 +317,18 @@
     "file": "am-i-nima-steam-overwhelmingly-positive-denfaminicogamer-gfx-figure.png",
     "kind": "fact",
     "value": "1035",
-    "label": "التقييم",
-    "note": "مراجعة"
+    "label": "المراجعات",
+    "note": "مراجعة على Steam"
    }
   ],
   "ground_footage": [
    "am-i-nima-steam-overwhelmingly-positive-denfaminicogamer-launch-trailer.mp4",
    4.0,
    60.0
-  ]
+  ],
+  "rerender": {
+   "reason": "factual_error",
+   "note": "Relabel the number card to «المراجعات» with note «مراجعة على Steam», and rewrite the headline second line as «بـ1035 مراجعة في يومين» (shorter, which also clears the 3-line headline warning)."
+  }
  }
 }

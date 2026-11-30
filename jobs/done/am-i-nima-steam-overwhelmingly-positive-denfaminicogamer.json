@@ -8,7 +8,7 @@
  "skin_why": "genre adventure: its kit is not built yet (skins.KITS scifi, fantasy)",
  "built_by": "server-slip",
  "render_lane": "server",
- "out": "cards/2026-11/am-i-nima-steam-overwhelmingly-positive-denfaminicogamer-reel-v1.mp4",
+ "out": "cards/2026-11/am-i-nima-steam-overwhelmingly-positive-denfaminicogamer-reel-v2.mp4",
  "split_fallback": "ladder",
  "footage": [
   {
@@ -139,7 +139,7 @@
   ]
  ],
  "spoken": "ذكر موقع دينفامي نيكو غيمر (Denfaminicogamer) أن لعبة Am I Nima حصلت على تقييم «إيجابية للغاية» على Steam بعد يومين من صدورها، بـ 1035 مراجعة منها 98 بالمئة إيجابية. وبلغ عدد إضافاتها إلى قوائم الأمنيات 275 ألفًا قبل الإطلاق. وفي اللعبة تحاول فتاة محتجزة في قبو إقناع أمها عبر جمع الكلمات ودمجها، وهي تتناول موضوعات للبالغين.",
- "headline": "لعبة Am I Nima تحصد «إيجابية للغاية» على Steam\nمراجعة 1035 في يومين",
+ "headline": "لعبة Am I Nima تحصد «إيجابية للغاية» على Steam\nبـ 1035 مراجعة في يومين",
  "label": "تقرير",
  "game": "Am I Nima",
  "game_short": "Am I Nima",
@@ -193,13 +193,17 @@
    "file": "am-i-nima-steam-overwhelmingly-positive-denfaminicogamer-gfx-figure.png",
    "kind": "fact",
    "value": "1035",
-   "label": "التقييم",
-   "note": "مراجعة"
+   "label": "المراجعات",
+   "note": "مراجعة على Steam"
   }
  ],
  "ground_footage": [
   "am-i-nima-steam-overwhelmingly-positive-denfaminicogamer-launch-trailer.mp4",
   4.0,
   60.0
- ]
+ ],
+ "rerender": {
+  "reason": "factual_error",
+  "note": "Relabel the number card to «المراجعات» with note «مراجعة على Steam», and rewrite the headline second line as «بـ1035 مراجعة في يومين» (shorter, which also clears the 3-line headline warning)."
+ }
 }
