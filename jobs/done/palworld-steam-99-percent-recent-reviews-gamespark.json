@@ -8,7 +8,7 @@
  "skin_why": "genre survival: its kit is not built yet (skins.KITS scifi, fantasy)",
  "built_by": "server-slip",
  "render_lane": "server",
- "out": "cards/2026-11/palworld-steam-99-percent-recent-reviews-gamespark-reel-v1.mp4",
+ "out": "cards/2026-11/palworld-steam-99-percent-recent-reviews-gamespark-reel-v2.mp4",
  "split_fallback": "ladder",
  "footage": [
   {
@@ -272,7 +272,7 @@
   ]
  ],
  "spoken": "ذكر موقع غيم سبارك (Game*Spark) أن 99 بالمئة من مراجعات لعبة Palworld على Steam خلال آخر 30 يومًا إيجابية. ونشر الرقم على X John Buckley، رئيس قسم النشر في شركة بوكيت بير (Pocketpair). وقد يرتبط ذلك بترشيحات جوائز Steam لعام 2026، إذ دعت الشركة اللاعبين إلى ترشيح اللعبة لجائزة «خمس دقائق أخرى فقط». ومن المنتظر وصول التحديث 1.1 «Side by Side» هذا الشتاء.",
- "headline": "مراجعات Palworld الأخيرة\nبالمئة 99 إيجابية",
+ "headline": "مراجعات Palworld الأخيرة 99\nبالمئة إيجابية",
  "label": "تقرير",
  "game": "Palworld",
  "game_short": "Palworld",
@@ -327,8 +327,8 @@
    "file": "palworld-steam-99-percent-recent-reviews-gamespark-gfx-figure.png",
    "kind": "fact",
    "value": "99",
-   "label": "اللاعبون",
-   "note": "بالمئة"
+   "label": "المراجعات الإيجابية",
+   "note": "بالمئة، آخر 30 يومًا"
   }
  ],
  "ground_footage": [
@@ -338,5 +338,9 @@
  ],
  "names_to_review": [
   "John Buckley"
- ]
+ ],
+ "rerender": {
+  "reason": "factual_error",
+  "note": "The 99 figure card is labelled «اللاعبون» (players), but the source says 99% of Palworld's Steam reviews over the last 30 days are positive; relabel it as reviews, and write the headline as 99% not «ب"
+ }
 }
