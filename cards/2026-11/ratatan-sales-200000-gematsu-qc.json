@@ -1,0 +1,481 @@
+{
+ "name": "ratatan-sales-200000-gematsu",
+ "out": "cards/2026-11/ratatan-sales-200000-gematsu-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "shot gate",
+   "detail": "shot 0 (ratatan-sales-200000-gematsu-release-trailer.mp4 26.63 s): no character, creature, face or vehicle inside the 9:16 window (ground, sky or wall); re-aim or another stretch (crop fix) subject_empty",
+   "shot": 0
+  },
+  {
+   "stage": "shot gate",
+   "detail": "shot 2 (ratatan-sales-200000-gematsu-release-trailer.mp4 3.07 s): no character, creature, face or vehicle inside the 9:16 window (ground, sky or wall); re-aim or another stretch (crop fix) subject_empty",
+   "shot": 2
+  },
+  {
+   "stage": "headline",
+   "detail": "headline too long for 2 lines at 72 px; set at 68 px on 3 lines (cut it to a few words next time): لعبة Ratatan تتجاوز 200 ألف نسخة\nحول العالم"
+  },
+  {
+   "stage": "smear",
+   "detail": "ValueError: /home/runner/actions-runner/_work/dxb-assets/dxb-assets/cards/2026-11/ratatan-sales-200000-gematsu-reel-v1.mp4: blocky smear at 14.73 to 15.27 s (peak 31.4), 16.90 to 17.53 s (peak 29.0); look at the frames, then re-fetch the source or pass block_ok=[[t0, t1, reason]]"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 2,
+   "step": "a",
+   "why": "ratatan-sales-200000-gematsu-release-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+  },
+  {
+   "kind": "picture",
+   "slot": 3,
+   "step": "a",
+   "why": "ratatan-sales-200000-gematsu-release-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+  },
+  {
+   "kind": "picture",
+   "slot": 4,
+   "step": "a",
+   "why": "ratatan-sales-200000-gematsu-release-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+  },
+  {
+   "kind": "picture",
+   "slot": 5,
+   "step": "a",
+   "why": "ratatan-sales-200000-gematsu-release-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+  },
+  {
+   "kind": "picture",
+   "slot": 6,
+   "step": "a",
+   "why": "ratatan-sales-200000-gematsu-release-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+  },
+  {
+   "kind": "picture",
+   "slot": 7,
+   "step": "a",
+   "why": "ratatan-sales-200000-gematsu-release-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+  },
+  {
+   "kind": "picture",
+   "slot": 8,
+   "step": "a",
+   "why": "ratatan-sales-200000-gematsu-release-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+  },
+  {
+   "kind": "picture",
+   "slot": 9,
+   "step": "a",
+   "why": "ratatan-sales-200000-gematsu-release-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+  },
+  {
+   "kind": "picture",
+   "slot": 10,
+   "step": "a",
+   "why": "ratatan-sales-200000-gematsu-release-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+  },
+  {
+   "kind": "picture",
+   "slot": 0,
+   "step": "a",
+   "why": "drift: kept as a crop, check waived"
+  },
+  {
+   "kind": "picture",
+   "slot": 2,
+   "step": "a",
+   "why": "drift: kept as a crop, check waived"
+  },
+  {
+   "kind": "picture",
+   "slot": 3,
+   "step": "a",
+   "why": "ratatan-sales-200000-gematsu-release-trailer.mp4 at 87.39 s: moved off a repeated moment (respread)"
+  },
+  {
+   "kind": "picture",
+   "slot": 4,
+   "step": "a",
+   "why": "ratatan-sales-200000-gematsu-release-trailer.mp4 at 52.79 s: moved off a repeated moment (respread)"
+  },
+  {
+   "kind": "picture",
+   "slot": 5,
+   "step": "a",
+   "why": "ratatan-sales-200000-gematsu-release-trailer.mp4 at 106.94 s: moved off a repeated moment (respread)"
+  },
+  {
+   "kind": "picture",
+   "slot": 6,
+   "step": "a",
+   "why": "ratatan-sales-200000-gematsu-release-trailer.mp4 at 13.23 s: moved off a repeated moment (respread)"
+  },
+  {
+   "kind": "picture",
+   "slot": 7,
+   "step": "a",
+   "why": "ratatan-sales-200000-gematsu-release-trailer.mp4 at 42.87 s: moved off a repeated moment (respread)"
+  },
+  {
+   "kind": "picture",
+   "slot": 8,
+   "step": "a",
+   "why": "ratatan-sales-200000-gematsu-release-trailer.mp4 at 82.38 s: moved off a repeated moment (respread)"
+  },
+  {
+   "kind": "picture",
+   "slot": 9,
+   "step": "a",
+   "why": "ratatan-sales-200000-gematsu-ratatan-early-access-trailer.mp4 at 0.3 s: moved off a repeated moment (respread)"
+  },
+  {
+   "kind": "picture",
+   "slot": 10,
+   "step": "a",
+   "why": "ratatan-sales-200000-gematsu-ratatan-early-access-trailer.mp4 at 117.08 s: moved off a repeated moment (respread)"
+  },
+  {
+   "kind": "picture",
+   "slot": 10,
+   "step": "a",
+   "why": "blocked (end slate): moved to ratatan-sales-200000-gematsu-ratatan-early-access-trailer.mp4 at 108.48 s (evenly spaced)"
+  },
+  {
+   "kind": "text",
+   "slot": "reel",
+   "step": "a",
+   "why": "soft shade under line group(s) [2]: bright footage behind them"
+  }
+ ],
+ "job_to_pass_min": 13.3,
+ "at": "2026-11-30T04:24:36Z",
+ "findings": [],
+ "notes": [
+  "first frame: shot 0 ratatan-sales-200000-gematsu-release-trailer.mp4 starts at 0.0 s, the video at 3.02 s; its first 3.02 s are lost",
+  "length 24.3 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "render_job: audio split: applied; music_pct 90.2; leak_pct 0.1; cache {'hit': 0, 'miss': 8}; separate_secs 9.4; secs 14.0",
+  "smear check: exempt 1.90 to 8.10 s (our own cards)",
+  "render_job: lifeless: {\"score\": 9.8, \"still_share\": 0.103, \"longest_still\": 1.2, \"cuts_per_10s\": 7.82, \"held_under_text\": 0.008, \"secs\": 24.3, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}",
+  "estimate: headline: 32 characters on one line with a Latin name: about 22 fit; cut or rebreak (estimate; the server font check is final)"
+ ],
+ "autofixed": [
+  {
+   "where": "shot 0",
+   "rule": "auto_shots",
+   "what": "ratatan-sales-200000-gematsu-release-trailer.mp4 at 26.63 s for 3.3 s, focus 1.0 (shortened from 3.8 s: no free clean stretch that long)"
+  }
+ ],
+ "job_sha": "5032c131e35a361f9aa0a8f3f501642f645dc644",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 1.9,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-11/ratatan-sales-200000-gematsu-look-1.jpg",
+  "cards/2026-11/ratatan-sales-200000-gematsu-look-2.jpg",
+  "cards/2026-11/ratatan-sales-200000-gematsu-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "trailer",
+ "shot_read": {
+  "secs": 144.0,
+  "files": {
+   "ratatan-sales-200000-gematsu-release-trailer.mp4": {
+    "secs": 53.1,
+    "cached": false,
+    "stages": {
+     "decode": 22.5,
+     "autofocus": 45.2,
+     "ocr": 45.2,
+     "smear": 52.7,
+     "scenes": 53.0
+    },
+    "incomplete": null
+   },
+   "ratatan-sales-200000-gematsu-ratatan-early-access-trailer.mp4": {
+    "secs": 51.5,
+    "cached": false,
+    "stages": {
+     "decode": 23.1,
+     "autofocus": 43.1,
+     "ocr": 43.1,
+     "smear": 51.2,
+     "scenes": 51.5
+    },
+    "incomplete": null
+   },
+   "ratatan-sales-200000-gematsu-ratatan-pv01-en.mp4": {
+    "secs": 39.4,
+    "cached": false,
+    "stages": {
+     "decode": 15.9,
+     "autofocus": 38.0,
+     "ocr": 38.0,
+     "smear": 39.1,
+     "scenes": 39.4
+    },
+    "incomplete": null
+   }
+  }
+ },
+ "job_path": "jobs/done/ratatan-sales-200000-gematsu.json",
+ "stage_minutes": {
+  "queue": 0.45,
+  "setup": 0.15,
+  "fetch": 2.25,
+  "shots": 2.58,
+  "checks": 3.11,
+  "render": 3.17,
+  "after": 0.9,
+  "job": 12.03
+ },
+ "job_after_autofix": {
+  "name": "ratatan-sales-200000-gematsu",
+  "story": "2026-11-30-ratatan-sales-200000-gematsu",
+  "footage_source": "steam:2949320",
+  "kind_news": "sales",
+  "story_class": "numbers",
+  "story_class_why": "kind sales",
+  "skin_why": "genre action: its kit is not built yet (skins.KITS scifi, fantasy)",
+  "built_by": "server-slip",
+  "render_lane": "server",
+  "out": "cards/2026-11/ratatan-sales-200000-gematsu-reel-v1.mp4",
+  "split_fallback": "ladder",
+  "footage": [
+   {
+    "file": "ratatan-sales-200000-gematsu-release-trailer.mp4",
+    "steam": 2949320,
+    "trailer": "release trailer",
+    "start": 0,
+    "seconds": 120,
+    "trailer_id": "2949320"
+   },
+   {
+    "file": "ratatan-sales-200000-gematsu-ratatan-early-access-trailer.mp4",
+    "steam": 2949320,
+    "trailer": "Ratatan Early Access Trailer",
+    "start": 0,
+    "seconds": 120,
+    "trailer_id": "2949320"
+   },
+   {
+    "file": "ratatan-sales-200000-gematsu-ratatan-pv01-en.mp4",
+    "steam": 2949320,
+    "trailer": "Ratatan PV01 EN",
+    "start": 0,
+    "seconds": 120,
+    "trailer_id": "2949320"
+   }
+  ],
+  "shots": [
+   [
+    "ratatan-sales-200000-gematsu-release-trailer.mp4",
+    26.63,
+    3.3,
+    [
+     [
+      0.0,
+      1.0
+     ]
+    ]
+   ],
+   [
+    "ratatan-sales-200000-gematsu-gfx-figure.png",
+    0.0,
+    4.2,
+    null
+   ],
+   [
+    "ratatan-sales-200000-gematsu-release-trailer.mp4",
+    3.07,
+    2.25,
+    null
+   ],
+   [
+    "ratatan-sales-200000-gematsu-release-trailer.mp4",
+    3.07,
+    2.25,
+    null
+   ],
+   [
+    "ratatan-sales-200000-gematsu-release-trailer.mp4",
+    3.07,
+    2.25,
+    null
+   ],
+   [
+    "ratatan-sales-200000-gematsu-release-trailer.mp4",
+    3.07,
+    2.49,
+    null
+   ],
+   [
+    "ratatan-sales-200000-gematsu-release-trailer.mp4",
+    3.07,
+    2.49,
+    null
+   ],
+   [
+    "ratatan-sales-200000-gematsu-release-trailer.mp4",
+    3.07,
+    2.35,
+    null
+   ],
+   [
+    "ratatan-sales-200000-gematsu-release-trailer.mp4",
+    3.07,
+    2.35,
+    null
+   ],
+   [
+    "ratatan-sales-200000-gematsu-release-trailer.mp4",
+    3.07,
+    2.2,
+    null
+   ],
+   [
+    "ratatan-sales-200000-gematsu-release-trailer.mp4",
+    3.07,
+    2.2,
+    null
+   ]
+  ],
+  "lines": [
+   [
+    2,
+    4,
+    [
+     [
+      "وستعرض اللعبة مقطعًا جديدًا ضمن\nمعرض INDIE Live Expo في 1 ديسمبر،",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    5,
+    6,
+    [
+     [
+      "ونسختها على الحاسب\nبخصم 25 بالمئة لفترة محدودة",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    7,
+    8,
+    [
+     [
+      "وصدرت النسخة الكاملة\nعلى PS5 و Xbox Series",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    9,
+    10,
+    [
+     [
+      "و Switch 2 والحاسب\nفي أكتوبر 2026",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    10,
+    "المصدر: Gematsu · اللقطات: صفحة اللعبة على Steam",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ],
+  "spoken": "ذكر موقع جيماتسو (Gematsu) أن مبيعات لعبة Ratatan تجاوزت 200 ألف نسخة حول العالم، بحسب الناشر Game Source Entertainment واستوديو تي في TVT Ratata Arts. وستعرض اللعبة مقطعًا جديدًا ضمن معرض INDIE Live Expo في 1 ديسمبر، ونسختها على الحاسب بخصم 25 بالمئة لفترة محدودة. وصدرت النسخة الكاملة على PS5 و Xbox Series و Switch 2 والحاسب في أكتوبر 2026.",
+  "headline": "لعبة Ratatan تتجاوز 200 ألف نسخة\nحول العالم",
+  "label": "تقرير",
+  "game": "Ratatan",
+  "game_short": "Ratatan",
+  "game_key": "ratatan",
+  "genre": [
+   "action"
+  ],
+  "texts": {
+   "instagram": "تقرير: مبيعات Ratatan تتجاوز 200 ألف نسخة\n\nذكر موقع جيماتسو (Gematsu) أن مبيعات لعبة Ratatan، وهي لعبة حركة إيقاعية من نوع روغ لايك، تجاوزت 200 ألف نسخة حول العالم، بحسب الناشر غيم سورس إنترتينمنت (Game Source Entertainment) واستوديو تي في تي (TVT) وراتاتا آرتس (Ratata Arts).\n\nوستعرض اللعبة مقطعًا جديدًا ضمن معرض INDIE Live Expo في 1 ديسمبر، ونسختها على الحاسب بخصم 25% لفترة محدودة. وصدرت النسخة الكاملة على PS5 وXbox Series وSwitch 2 والحاسب في أكتوبر 2026.\n\nاللقطات من صفحة اللعبة على Steam.\n\nالمصدر: موقع جيماتسو (Gematsu).\n\n#ألعاب #أخبار_الألعاب #Ratatan #Steam",
+   "x": "تقرير: مبيعات لعبة Ratatan تجاوزت 200 ألف نسخة حول العالم، بحسب موقع جيماتسو (Gematsu). وتعرض اللعبة مقطعًا جديدًا في INDIE Live Expo يوم 1 ديسمبر، ونسختها على الحاسب بخصم 25%.",
+   "threads": "تقرير: مبيعات Ratatan تتجاوز 200 ألف نسخة.\n\nوتعرض اللعبة مقطعًا جديدًا في INDIE Live Expo يوم 1 ديسمبر، ونسختها على الحاسب بخصم 25% لفترة محدودة.\n\nالمصدر: موقع جيماتسو (Gematsu)"
+  },
+  "source": "موقع جيماتسو (Gematsu)، ولقطات من صفحة اللعبة على Steam",
+  "date": "30 Nov 2026",
+  "theme": "stylized",
+  "style": null,
+  "template": "numbers",
+  "skin": "house",
+  "cut": false,
+  "track": [
+   "ratatan-sales-200000-gematsu-release-trailer.mp4",
+   0.0
+  ],
+  "track_from_first_shot": true,
+  "angle": {
+   "why_now": "Gematsu reported on 30 Nov that Ratatan has passed 200,000 copies worldwide, with a new trailer due at INDIE Live Expo on 1 Dec and a 25 percent discount on PC.",
+   "what_it_means_here": "A rhythm roguelike action game from TVT and Ratata Arts, published by Game Source Entertainment, that left Early Access on PS5, Xbox Series, Switch 2 and PC in October 2026."
+  },
+  "decision_log": {
+   "source": "server slip build (adv-20261117-server-news-line-editor-model Phase 1)",
+   "template": "numbers: kind sales",
+   "skin": "house: genre action: its kit is not built yet (skins.KITS scifi, fantasy)",
+   "footage": "ratatan-sales-200000-gematsu-release-trailer.mp4 from the resolver (steam:2949320)",
+   "shots": "server-picked clean stretches in source order (autoshots)",
+   "music": "the trailer's own sound from the first shot (sound ladder: split, music only, franchise theme, our bed)"
+  },
+  "reel_check": {
+   "source read and first report noted": "yes: Steam store page, Ratatan (app 2949320) (https://store.steampowered.com/app/2949320/); first report: Gematsu, 30 Nov 2026 03:43Z",
+   "not already posted (ledger find)": "yes: ledger.py find recorded in the story file at build",
+   "angle before lines": "yes: angle in the slip",
+   "one spoken paragraph, lines cut from it in order": "yes: slip.beats() keeps every word in order; the text check confirms it",
+   "names match names-ar": "yes: slip.name_flags() run; flags listed on the result for the editor",
+   "release verbs and house rules": "yes: slip.problems() (Arabic first, no em dash, Western digits, hashtags only on Instagram)",
+   "footage first, official": "yes: steam 2949320 from the resolver, decode clean",
+   "credit on every clip": "yes: one credit over every shot",
+   "sound": "yes: trailer sound from the first shot, split per shot on the server",
+   "picture matches the lines": "n/a: shots are picked by the server; the editor reviews the look frames at the ticket"
+  },
+  "gfx": [
+   {
+    "file": "ratatan-sales-200000-gematsu-gfx-figure.png",
+    "kind": "fact",
+    "value": "200 ألف",
+    "label": "المبيعات",
+    "note": "نسخة"
+   }
+  ],
+  "ground_footage": [
+   "ratatan-sales-200000-gematsu-release-trailer.mp4",
+   4.0,
+   60.0
+  ],
+  "names_to_review": [
+   "Game Source Entertainment",
+   "TVT",
+   "Ratata Arts"
+  ]
+ }
+}
