@@ -1,10 +1,48 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-11-30T16:52:09Z",
- "seq": 1026,
+ "generated_at": "2026-11-30T17:00:17Z",
+ "seq": 1027,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 26711,
+   "source": "Xbox Wire",
+   "source_kind": "official",
+   "title": "How Hela: of Mice & Magic Turns Its Open World into a Playground",
+   "url": "https://news.xbox.com/en-us/2026/11/30/hela-of-mice-and-magic-open-world-playground/",
+   "published": "2026-11-30T17:00Z",
+   "first_seen": "2026-11-30T17:00:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/11/First-Asset-2681cb228349128e1a5d.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/11/Gliding-63709618b2fe82e7ce4e.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/11/Skateboard-e1e429ee19b04f526d65.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/11/Co-op-01df937a6bd2e375e7b6.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/11/Creativity-0fdfe7decf02f5fc297c.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://store-images.s-microsoft.com/image/apps.37680.13695455777746470.b5065f12-4f24-419f-8748-b2862b4eb30c.3be8773f-10df-4d40-a088-e321a9b99f87?w=400&h=600"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1027
+  }
+ ],
  "recent": [
   {
    "id": 26613,
@@ -130,9 +168,9 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-11-30T16:50:04Z",
+  "last_poll_at": "2026-11-30T17:00:14Z",
   "sources_enabled": 101,
-  "sources_ok": 101,
+  "sources_ok": 100,
   "sources_failing": 0,
   "failed": []
  }
