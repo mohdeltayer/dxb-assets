@@ -195131,5 +195131,205 @@
   "sound": "trailer",
   "footage": true,
   "upload_secs": 17.0
+ },
+ {
+  "name": "rdr2-steam-record-105000-vgc-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-11-30T13:21Z",
+  "stages": {
+   "checks": 7.8,
+   "montage": 28.7,
+   "text": 22.7,
+   "audio": 0.9,
+   "outro": 14.1
+  },
+  "total": 74.2,
+  "lane": "selfhosted",
+  "queued_at": "2026-11-30T13:20Z",
+  "finished_at": "2026-11-30T13:21Z",
+  "render_min": 1.24,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "rdr2-steam-record-105000-vgc-rdr2-60-fps-trailer-us.mp4",
+    "start": 29.95,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.56,
+    "rows": 864,
+    "zoom": 2.22,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "rdr2-steam-record-105000-vgc-rdr2-60-fps-trailer-us.mp4",
+    "start": 2.55,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.56,
+    "rows": 864,
+    "zoom": 2.22,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "rdr2-steam-record-105000-vgc-rdr2-60-fps-trailer-us.mp4",
+    "start": 42.91,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.56,
+    "rows": 864,
+    "zoom": 2.22,
+    "lowbit": false
+   },
+   {
+    "shot": 4,
+    "file": "rdr2-steam-record-105000-vgc-rdr2-60-fps-trailer-us.mp4",
+    "start": 16.91,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.56,
+    "rows": 864,
+    "zoom": 2.22,
+    "lowbit": false
+   },
+   {
+    "shot": 5,
+    "file": "rdr2-steam-record-105000-vgc-rdr2-60-fps-trailer-us.mp4",
+    "start": 7.54,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.56,
+    "rows": 864,
+    "zoom": 2.22,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 2.22,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": true,
+   "tool": "cocktail-fork",
+   "clean": true,
+   "separate_secs": 7.4,
+   "audio_secs": 31.6,
+   "music_pct": 76.4,
+   "leak_pct": 1.4,
+   "thresholds": {
+    "leak_max_pct": 5.0,
+    "music_min_pct": 40.0
+   },
+   "cache": {
+    "hit": 0,
+    "miss": 4
+   },
+   "effects_shots": 5,
+   "mix_secs": 2.9,
+   "secs": 11.3
+  },
+  "lifeless": {
+   "score": 19.4,
+   "still_share": 0.2,
+   "longest_still": 2.5,
+   "cuts_per_10s": 4.52,
+   "held_under_text": 0.0,
+   "secs": 15.5,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 16.2,
+   "shots": 325.8,
+   "checks": 8.4,
+   "render": 137.7,
+   "after": 30.2
+  },
+  "softgate": {
+   "warnings": 8,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 2,
+     "step": "a",
+     "why": "rdr2-steam-record-105000-vgc-rdr2-60-fps-trailer-us.mp4: shot ended before the first video frame (2.50 s); moved to 2.55 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 3,
+     "step": "a",
+     "why": "rdr2-steam-record-105000-vgc-rdr2-60-fps-trailer-us.mp4: shot ended before the first video frame (2.50 s); moved to 2.55 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "a",
+     "why": "rdr2-steam-record-105000-vgc-rdr2-60-fps-trailer-us.mp4: shot ended before the first video frame (2.50 s); moved to 2.55 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 5,
+     "step": "a",
+     "why": "rdr2-steam-record-105000-vgc-rdr2-60-fps-trailer-us.mp4: shot ended before the first video frame (2.50 s); moved to 2.55 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 0,
+     "step": "a",
+     "why": "rdr2-steam-record-105000-vgc-rdr2-60-fps-trailer-us.mp4 at 29.95 s for 3.8 s: no clean stretch read, evenly spaced crop"
+    },
+    {
+     "kind": "picture",
+     "slot": "reel",
+     "step": "a",
+     "why": "scan cap: 1 automatic slot(s) from the library or evenly spaced"
+    },
+    {
+     "kind": "picture",
+     "slot": 3,
+     "step": "a",
+     "why": "rdr2-steam-record-105000-vgc-rdr2-60-fps-trailer-us.mp4 at 42.91 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "a",
+     "why": "rdr2-steam-record-105000-vgc-rdr2-60-fps-trailer-us.mp4 at 16.91 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "picture",
+     "slot": 5,
+     "step": "a",
+     "why": "rdr2-steam-record-105000-vgc-rdr2-60-fps-trailer-us.mp4 at 7.54 s: moved off a repeated moment (respread)"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 519,
+  "queue_wait_secs": 2,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1184,
+  "peak_mem_mb": 3311,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 94826,
+  "peak_disk_mb": 96843,
+  "min_disk_free_mb": 149263,
+  "setup_min": 0.17,
+  "story": "rdr2-steam-record-105000-vgc",
+  "job_sha": "0816535c97798cf3b7e030f20f055b5a988642a3",
+  "dispatches": 1,
+  "sound": "trailer",
+  "footage": true
  }
 ]
