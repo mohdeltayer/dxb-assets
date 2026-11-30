@@ -1,0 +1,27 @@
+{
+ "story": "2026-11-30-where-winds-meet-jiangnan-dec-25-playstation-blog",
+ "out": "cards/2026-11/where-winds-meet-jiangnan-dec-25-playstation-blog-reel-v1.mp4",
+ "verdict": "fix",
+ "reason": "factual_error",
+ "fix": "Credit line named Sony as the footage source; the footage is the game's own Steam trailer. Change to «المصدر: مدونة PlayStation الرسمية · اللقطات: صفحة اللعبة على Steam».",
+ "reasons": [
+  "other on-screen lines true against PlayStation Blog",
+  "clear to an Arab reader",
+  "shot 5 blood close-up is CG, not treated as graphic"
+ ],
+ "job_patch": {
+  "credits": [
+   [
+    0,
+    5,
+    "المصدر: مدونة PlayStation الرسمية · اللقطات: صفحة اللعبة على Steam",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ]
+ },
+ "at": "2026-11-30T15:26:06Z",
+ "by": "director-p2"
+}
