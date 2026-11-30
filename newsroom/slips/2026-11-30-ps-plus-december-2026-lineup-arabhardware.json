@@ -1,33 +1,14 @@
 {
  "id": "2026-11-30-ps-plus-december-2026-lineup-arabhardware",
- "state": "built",
- "problems": [],
+ "state": "failed",
+ "problems": [
+  "grammar_review is for other texts (a text changed after the review): run the arabic-grammar-review stage on headline, spoken (the lines are cut from it), credit, instagram, x and threads, apply every required edit to the slip, then record \"grammar_review\": {\"by\": \"arabic-grammar-review\", \"at\": \"<ISO time>\", \"required_edits\": <n applied>, \"texts_sha\": \"<python3 templates/slip.py grammar-sha <slip>>\"}"
+ ],
  "flags": [
-  "slip texts fixed mechanically: spoken",
-  "name not in names-ar: «عرب هاردوير (Arabhardware)» (credit); add it there as Proposed",
-  "text fixed mechanically: headline: game name put in the headline; spoken: names not in names-ar written in Latin: Arabhardware",
-  "warning: text: spoken: 4 sentences: the paragraph is 2 to 3 sentences, each ending on a full stop",
-  "ledger: earlier stories on this game: 2026-10-10-sparking-zero-year-two, 2026-10-22-dragon-ball-xenoverse-3-second-half-2027, 2026-10-25-dragon-ball-xenoverse-2-10th-anniversary, 2026-11-26-ps-plus-december-2026-monthly-games-playstation-blog (an update or a duplicate? the editor decides)"
+  "slip texts fixed mechanically: spoken"
  ],
- "at": "2026-11-30T08:19:29Z",
- "footage": {
-  "name": "Dragon Ball Xenoverse 2 – Launch Trailer  (ESRB)",
-  "width": 1920,
-  "height": 1080,
-  "fps": 59.94,
-  "mbps": 5.4,
-  "rows": 1080,
-  "duration": 101.97,
-  "decode_clean": true
- },
- "names_to_review": [
-  "Arabhardware"
- ],
- "job": "jobs/live/ps-plus-december-2026-lineup-arabhardware.json",
- "story": "newsroom/stories/2026-11-30-ps-plus-december-2026-lineup-arabhardware.json",
- "lines": 5,
- "shots": 11,
- "run": "46380661533",
+ "at": "2026-11-30T09:08:48Z",
+ "run": "46387754755",
  "lane": "live",
- "build_secs": 53
+ "build_secs": 13
 }
