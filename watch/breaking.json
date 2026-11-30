@@ -1,10 +1,33 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-11-30T17:15:18Z",
- "seq": 1028,
+ "generated_at": "2026-11-30T17:25:19Z",
+ "seq": 1029,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 26745,
+   "source": "PlayStation (YouTube)",
+   "source_kind": "youtube",
+   "title": "MX vs ATV Legends - ClubMX Pack Trailer | PS5 & PS4 Games",
+   "url": "https://www.youtube.com/watch?v=DSRanlkH38Y",
+   "published": "2026-11-30T17:15Z",
+   "first_seen": "2026-11-30T17:25:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i1.ytimg.com/vi/DSRanlkH38Y/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=DSRanlkH38Y"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1029
+  }
+ ],
+ "recent": [
   {
    "id": 26740,
    "source": "PlayStation (YouTube)",
@@ -25,9 +48,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1028
-  }
- ],
- "recent": [
+  },
   {
    "id": 26711,
    "source": "Xbox Wire",
@@ -168,7 +189,7 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-11-30T17:15:14Z",
+  "last_poll_at": "2026-11-30T17:25:14Z",
   "sources_enabled": 101,
   "sources_ok": 100,
   "sources_failing": 0,
