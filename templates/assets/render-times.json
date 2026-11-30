@@ -199992,5 +199992,145 @@
   "sound": "trailer-music (ladder b: audio split not applied (music only 31.7% of the track (< 40.0%)) on a trailer track under 9 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or our bed.)",
   "footage": true,
   "upload_secs": 6.0
+ },
+ {
+  "name": "pixel-hero-scramble-plus-steam-switch-gamespark-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-11-30T23:18Z",
+  "stages": {
+   "checks": 2.0,
+   "montage": 16.5,
+   "text": 15.6,
+   "audio": 0.3,
+   "outro": 14.8
+  },
+  "total": 49.2,
+  "lane": "runner",
+  "queued_at": "2026-11-30T23:17Z",
+  "finished_at": "2026-11-30T23:18Z",
+  "render_min": 0.82,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "pixel-hero-scramble-plus-steam-switch-gamespark-outnowpv.mp4",
+    "start": 10.99,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97,
+    "mbps": 5.49,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 1,
+    "file": "pixel-hero-scramble-plus-steam-switch-gamespark-outnowpv.mp4",
+    "start": 28.29,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97,
+    "mbps": 5.49,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "pixel-hero-scramble-plus-steam-switch-gamespark-outnowpv.mp4",
+    "start": 35.47,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97,
+    "mbps": 5.49,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "pixel-hero-scramble-plus-steam-switch-gamespark-outnowpv.mp4",
+    "start": 56.63,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97,
+    "mbps": 5.49,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 4,
+    "file": "pixel-hero-scramble-plus-steam-switch-gamespark-outnowpv.mp4",
+    "start": 75.8,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97,
+    "mbps": 5.49,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 1.78,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": true,
+   "tool": "cocktail-fork",
+   "clean": true,
+   "separate_secs": 9.1,
+   "audio_secs": 38.6,
+   "music_pct": 94.7,
+   "leak_pct": 0.0,
+   "thresholds": {
+    "leak_max_pct": 5.0,
+    "music_min_pct": 40.0
+   },
+   "cache": {
+    "hit": 0,
+    "miss": 4
+   },
+   "effects_shots": 5,
+   "mix_secs": 2.9,
+   "secs": 12.6
+  },
+  "lifeless": {
+   "score": 16.1,
+   "still_share": 0.194,
+   "longest_still": 0.4,
+   "cuts_per_10s": 1.55,
+   "held_under_text": 0.0,
+   "secs": 12.9,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 19.7,
+   "shots": 78.8,
+   "checks": 76.8,
+   "render": 61.9,
+   "after": 26.7
+  },
+  "softgate": {
+   "warnings": 3,
+   "ladder": []
+  },
+  "runner": "actions",
+  "cores": 4,
+  "job_secs": 264,
+  "mem_total_mb": 15983,
+  "mem_start_mb": 1398,
+  "peak_mem_mb": 2835,
+  "disk_total_mb": 147813,
+  "disk_start_mb": 61374,
+  "peak_disk_mb": 62368,
+  "min_disk_free_mb": 85428,
+  "setup_min": 0.57,
+  "story": "pixel-hero-scramble-plus-steam-switch-gamespark"
  }
 ]
