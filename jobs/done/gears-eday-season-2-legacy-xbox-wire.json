@@ -8,7 +8,7 @@
  "skin_why": "genre shooter: its kit is not built yet (skins.KITS scifi, fantasy)",
  "built_by": "server-slip",
  "render_lane": "server",
- "out": "cards/2026-11/gears-eday-season-2-legacy-xbox-wire-reel-v1.mp4",
+ "out": "cards/2026-11/gears-eday-season-2-legacy-xbox-wire-reel-v2.mp4",
  "split_fallback": "ladder",
  "footage": [
   {
@@ -134,47 +134,11 @@
  ],
  "lines": [
   [
-   1,
-   2,
-   [
-    [
-     "ويعيد الموسم Cole\nو Baird، ويضيف",
-     {
-      "size": 54
-     }
-    ]
-   ]
-  ],
-  [
-   3,
-   4,
-   [
-    [
-     "فئة Bulwark وخريطة Octus District\nإلى Horde Siege",
-     {
-      "size": 54
-     }
-    ]
-   ]
-  ],
-  [
-   5,
-   6,
-   [
-    [
-     "وتعود خريطتا Raven Down\nو War Machine،",
-     {
-      "size": 54
-     }
-    ]
-   ]
-  ],
-  [
    7,
    8,
    [
     [
-     "ويصبح Wingman دائمًا",
+     "ويصبح طور Wingman دائمًا",
      {
       "size": 54
      }
@@ -193,7 +157,7 @@
    }
   ]
  ],
- "spoken": "أعلن استوديو The Coalition عبر إكس بوكس واير (Xbox Wire) أن الموسم الثاني «Legacy» يصل غدًا إلى Gears of War: E-Day احتفالًا بمرور 20 عامًا على السلسلة. ويعيد الموسم Cole و Baird، ويضيف فئة Bulwark وخريطة Octus District إلى Horde Siege. وتعود خريطتا Raven Down و War Machine، ويصبح Wingman دائمًا.",
+ "spoken": "أعلن استوديو The Coalition عبر إكس بوكس واير (Xbox Wire) أن الموسم الثاني «Legacy» يصل غدًا إلى Gears of War: E-Day احتفالًا بمرور 20 عامًا على السلسلة. ويعيد الموسم Cole و Baird، ويضيف فئة Bulwark وخريطة Octus District إلى Horde Siege. وتعود خريطتا Raven Down و War Machine، ويصبح طور Wingman دائمًا.",
  "headline": "الموسم الثاني من\nلعبة Gears of War: E-Day غدًا",
  "label": "رسمي",
  "game": "Gears of War: E-Day",
@@ -245,5 +209,9 @@
  },
  "names_to_review": [
   "The Coalition"
- ]
+ ],
+ "rerender": {
+  "reason": "unclear_text",
+  "note": "Name Wingman as a mode (طور) in the last line and the spoken line; it is a bare Latin name an Arab reader cannot place."
+ }
 }
