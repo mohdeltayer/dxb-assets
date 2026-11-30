@@ -1,32 +1,14 @@
 {
  "id": "2026-11-30-team-cherry-presents-label-gamingonlinux",
- "state": "built",
- "problems": [],
+ "state": "failed",
+ "problems": [
+  "footage: footage_pick 1: the resolver gave 1 videos (steam:5571470; 1 found)"
+ ],
  "flags": [
-  "name not in names-ar: «غيمنغ أون لينكس (GamingOnLinux)» (credit); add it there as Proposed",
-  "text fixed mechanically: headline: game name put in the headline; spoken: names not in names-ar written in Latin: GamingOnLinux",
-  "warning: text: line 1: «GamingOnLinux» is not in newsroom/names-ar.md: add it there (Arabic form agreed) before the render, or, for a game, write it in Latin letters only",
-  "warning: text: line 1: these words are not in the paragraph: لينكس; the lines, read in order, are the spoken paragraph (a word may be left out, none added): rewrite the line from the paragraph, or the paragraph to carry it"
+  "name not in names-ar: «غيمنغ أون لينكس (GamingOnLinux)» (credit); add it there as Proposed"
  ],
- "at": "2026-11-30T10:10:51Z",
- "footage": {
-  "name": "Blokkan: Secret of the Walking City - Reveal Trailer",
-  "width": 1920,
-  "height": 1080,
-  "fps": 60.0,
-  "mbps": 5.52,
-  "rows": 1080,
-  "duration": 62.1,
-  "decode_clean": true
- },
- "names_to_review": [
-  "GamingOnLinux"
- ],
- "job": "jobs/live/team-cherry-presents-label-gamingonlinux.json",
- "story": "newsroom/stories/2026-11-30-team-cherry-presents-label-gamingonlinux.json",
- "lines": 7,
- "shots": 18,
- "run": "46397505975",
+ "at": "2026-11-30T10:28:09Z",
+ "run": "46400216332",
  "lane": "live",
- "build_secs": 22
+ "build_secs": 37
 }
