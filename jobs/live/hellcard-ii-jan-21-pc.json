@@ -31,57 +31,97 @@
  "shots": [
   [
    "hellcard-ii-jan-21-pc-hellcard-ii-trailer.mp4",
-   "auto",
+   8.33,
    3.8,
-   null
+   [
+    [
+     0.0,
+     0.295
+    ]
+   ]
   ],
   [
    "hellcard-ii-jan-21-pc-hellcard-ii-trailer.mp4",
-   "auto",
+   12.13,
    2.6,
-   null
+   [
+    [
+     0.0,
+     0.295
+    ]
+   ]
   ],
   [
    "hellcard-ii-jan-21-pc-hellcard-ii-trailer.mp4",
-   "auto",
+   14.73,
    2.6,
-   null
+   [
+    [
+     0.0,
+     0.295
+    ]
+   ]
   ],
   [
    "hellcard-ii-jan-21-pc-hellcard-ii-trailer.mp4",
-   "auto",
+   19.73,
    2.21,
-   null
+   [
+    [
+     0.0,
+     0.435
+    ]
+   ]
   ],
   [
-   "hellcard-ii-jan-21-pc-hellcard-ii-trailer.mp4",
-   "auto",
+   "hellcard-ii-jan-21-pc-hellcard-ii-annoucement-trailer.mp4",
+   14.89,
    2.21,
-   null
+   [
+    [
+     0.0,
+     0.421
+    ]
+   ]
   ],
   [
-   "hellcard-ii-jan-21-pc-hellcard-ii-trailer.mp4",
-   "auto",
+   "hellcard-ii-jan-21-pc-hellcard-ii-annoucement-trailer.mp4",
+   8.55,
    2.35,
-   null
+   [
+    [
+     0.0,
+     0.421
+    ]
+   ]
   ],
   [
-   "hellcard-ii-jan-21-pc-hellcard-ii-trailer.mp4",
-   "auto",
+   "hellcard-ii-jan-21-pc-hellcard-ii-annoucement-trailer.mp4",
+   14.9,
    2.35,
-   null
+   [
+    [
+     0.0,
+     0.421
+    ]
+   ]
+  ],
+  [
+   "hellcard-ii-jan-21-pc-hellcard-ii-annoucement-trailer.mp4",
+   27.66,
+   2.09,
+   0.44
   ],
   [
    "hellcard-ii-jan-21-pc-hellcard-ii-trailer.mp4",
-   "auto",
+   13.88,
    2.2,
-   null
-  ],
-  [
-   "hellcard-ii-jan-21-pc-hellcard-ii-trailer.mp4",
-   "auto",
-   2.2,
-   null
+   [
+    [
+     0.0,
+     0.413
+    ]
+   ]
   ]
  ],
  "lines": [
@@ -168,7 +208,7 @@
  "cut": false,
  "track": [
   "hellcard-ii-jan-21-pc-hellcard-ii-trailer.mp4",
-  0.0
+  8.33
  ],
  "track_from_first_shot": true,
  "angle": {
@@ -194,5 +234,21 @@
   "credit on every clip": "yes: one credit over every shot",
   "sound": "yes: trailer sound from the first shot, split per shot on the server",
   "picture matches the lines": "n/a: shots are picked by the server; the editor reviews the look frames at the ticket"
- }
+ },
+ "cut_ok": [
+  [
+   "hellcard-ii-jan-21-pc-hellcard-ii-trailer.mp4",
+   13.88,
+   "never refuse: no clean stretch read, evenly spaced fallback"
+  ]
+ ],
+ "drift_ok": [
+  [
+   "hellcard-ii-jan-21-pc-hellcard-ii-trailer.mp4",
+   13.88,
+   "never refuse: no clean stretch read, evenly spaced fallback"
+  ]
+ ],
+ "layout": "showcase",
+ "showcase_reason": "the trailer clashes with our text in a 9:16 crop: the shot scan found no clean stretch for 1 slot(s) (16:9 fallback, Mohammad 20 Nov 2026)"
 }
