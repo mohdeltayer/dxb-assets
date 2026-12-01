@@ -208258,5 +208258,177 @@
   "sound": "bed:neon (trailer news with no new trailer reachable: official stills of the new content)",
   "footage": true,
   "upload_secs": 7.0
+ },
+ {
+  "name": "kirby-world-beyond-mar-4-switch-2-nintendo-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-01T15:18Z",
+  "stages": {
+   "checks": 6.1,
+   "montage": 28.1,
+   "text": 42.7,
+   "audio": 0.5,
+   "outro": 36.5
+  },
+  "total": 114.0,
+  "lane": "runner",
+  "queued_at": "2026-12-01T15:16Z",
+  "finished_at": "2026-12-01T15:18Z",
+  "render_min": 1.9,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "kirby-world-beyond-nintendo-1.mp4",
+    "start": 6.0,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 2.74,
+    "rows": 720,
+    "zoom": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 1,
+    "file": "kirby-world-beyond-nintendo-1.mp4",
+    "start": 36.0,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 2.74,
+    "rows": 720,
+    "zoom": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 2,
+    "file": "kirby-world-beyond-nintendo-1.mp4",
+    "start": 60.0,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 2.74,
+    "rows": 720,
+    "zoom": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 3,
+    "file": "kirby-world-beyond-nintendo-1.mp4",
+    "start": 84.0,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 2.74,
+    "rows": 720,
+    "zoom": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 4,
+    "file": "kirby-world-beyond-nintendo-1.mp4",
+    "start": 102.0,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 2.74,
+    "rows": 720,
+    "zoom": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 5,
+    "file": "kirby-world-beyond-nintendo-1.mp4",
+    "start": 145.22,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 2.74,
+    "rows": 720,
+    "zoom": 2.67,
+    "lowbit": true
+   }
+  ],
+  "source_summary": {
+   "min_height": 720,
+   "max_zoom": 2.67,
+   "lowbit_shots": 6
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "tool": "cocktail-fork",
+   "clean": false,
+   "separate_secs": 16.6,
+   "audio_secs": 46.9,
+   "music_pct": 45.7,
+   "leak_pct": 5.2,
+   "thresholds": {
+    "leak_max_pct": 5.0,
+    "music_min_pct": 40.0
+   },
+   "cache": {
+    "hit": 0,
+    "miss": 7
+   },
+   "reason": "music stem not clean (leftover 5.2% > 5.0%)",
+   "secs": 22.8,
+   "ladder": "d",
+   "fallback": "bed:neon"
+  },
+  "lifeless": {
+   "score": 13.9,
+   "still_share": 0.133,
+   "longest_still": 1.9,
+   "cuts_per_10s": 2.76,
+   "held_under_text": 0.0,
+   "secs": 18.1,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 9.5,
+   "shots": 59.0,
+   "checks": 61.6,
+   "render": 137.8,
+   "after": 39.8
+  },
+  "softgate": {
+   "warnings": 5,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": "reel",
+     "step": "b",
+     "why": "showcase layout, 16:9 fallback: stylised art: the person, vehicle and animal detector cannot frame its characters (crop fix, 26 Nov 2026)"
+    },
+    {
+     "kind": "text",
+     "slot": "reel",
+     "step": "a",
+     "why": "soft shade under line group(s) [0, 1]: bright footage behind them"
+    },
+    {
+     "kind": "sound",
+     "slot": "reel",
+     "step": "d",
+     "why": "audio split not applied (music stem not clean (leftover 5.2% > 5.0%)) on a trailer track under 5 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or o"
+    }
+   ]
+  },
+  "runner": "actions",
+  "cores": 4,
+  "job_secs": 308,
+  "mem_total_mb": 15983,
+  "mem_start_mb": 1563,
+  "peak_mem_mb": 2898,
+  "disk_total_mb": 147813,
+  "disk_start_mb": 61375,
+  "peak_disk_mb": 62486,
+  "min_disk_free_mb": 85311,
+  "setup_min": 0.63,
+  "story": "kirby-world-beyond-mar-4-switch-2-nintendo"
  }
 ]

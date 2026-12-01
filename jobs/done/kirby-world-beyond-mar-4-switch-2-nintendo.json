@@ -17,78 +17,62 @@
   [
    "kirby-world-beyond-nintendo-1.mp4",
    6.0,
-   3.4,
-   0.5
+   3.5,
+   0.33
   ],
   [
    "kirby-world-beyond-nintendo-1.mp4",
    36.0,
-   3.4,
+   3.1,
    0.5
   ],
   [
    "kirby-world-beyond-nintendo-1.mp4",
    60.0,
-   3.4,
+   2.09,
    0.5
   ],
   [
    "kirby-world-beyond-nintendo-1.mp4",
    84.0,
-   3.4,
+   4.71,
    0.5
   ],
   [
    "kirby-world-beyond-nintendo-1.mp4",
    102.0,
-   3.4,
+   4.62,
    0.5
   ],
   [
    "kirby-world-beyond-nintendo-1.mp4",
-   144.0,
-   3.4,
+   145.22,
+   2.18,
    0.5
   ]
  ],
  "lines": [
   [
    1,
-   1,
-   [
-    [
-     "Kirby في عالم\nثلاثي الأبعاد",
-     {}
-    ]
-   ]
-  ],
-  [
    2,
+   [
+    [
+     "لعبة Kirby في عالم ثلاثي\nالأبعاد يستخدم فيها قدرات",
+     {
+      "size": 54
+     }
+    ]
+   ]
+  ],
+  [
    3,
-   [
-    [
-     "يستخدم فيها\nقدرات النسخ",
-     {}
-    ]
-   ]
-  ],
-  [
-   4,
-   4,
-   [
-    [
-     "وتصدر في\n4 مارس 2027",
-     {}
-    ]
-   ]
-  ],
-  [
-   5,
    5,
    [
     [
-     "والحجز المسبق\nمفتوح الآن",
-     {}
+     "النسخ وتصدر في 4 مارس 2027 والحجز\nالمسبق مفتوح الآن",
+     {
+      "size": 54
+     }
     ]
    ]
   ]
@@ -174,5 +158,7 @@
   "picture matches the lines": "yes: gameplay Kirby shots; the date line sits over the closing shots"
  },
  "note": "Weak source: the only official copy is 1280x720 (Nintendo US store gallery); crop fill with lowres_ok. picture: Kirby and the World Beyond gameplay, not among the last 5 Reels.",
- "built_by": "production-2-subagent"
+ "built_by": "production-2-subagent",
+ "layout": "showcase",
+ "showcase_reason": "the trailer clashes with our text in a 9:16 crop: stylised art: the person, vehicle and animal detector cannot frame its characters (crop fix, 26 Nov 2026) (16:9 fallback, Mohammad 20 Nov 2026)"
 }
