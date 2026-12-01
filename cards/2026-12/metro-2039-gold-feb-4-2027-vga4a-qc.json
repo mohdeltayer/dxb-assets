@@ -1,0 +1,104 @@
+{
+ "name": "metro-2039-gold-feb-4-2027-vga4a",
+ "out": "cards/2026-12/metro-2039-gold-feb-4-2027-vga4a-reel-v2.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "shot gate",
+   "detail": "shot 2 (metro-2039-gold-feb-4-2027-vga4a-metro-2039-renegade-gameplay-trailer.mp4 49.28 s): no character, creature, face or vehicle inside the 9:16 window (ground, sky or wall); re-aim or another stretch (crop fix) subject_empty",
+   "shot": 2
+  },
+  {
+   "stage": "shot gate",
+   "detail": "shot 4 (metro-2039-gold-feb-4-2027-vga4a-metro-2039-renegade-gameplay-trailer.mp4 91.25 s): no character, creature, face or vehicle inside the 9:16 window (ground, sky or wall); re-aim or another stretch (crop fix) subject_empty",
+   "shot": 4
+  },
+  {
+   "stage": "headline",
+   "detail": "headline too long for 2 lines at 72 px; set at 64 px on 2 lines (cut it to a few words next time): لعبة Metro 2039\nأصبحت ذهبية، أي جاهزة للتصنيع"
+  },
+  {
+   "stage": "line size",
+   "detail": "56 px too wide for 'على PS5 وعلى Xbox Series وعلى PC،'; 52 px"
+  },
+  {
+   "stage": "headline",
+   "detail": "headline too long for 2 lines at 72 px; set at 64 px on 2 lines (cut it to a few words next time): لعبة Metro 2039\nأصبحت ذهبية، أي جاهزة للتصنيع"
+  },
+  {
+   "stage": "line size",
+   "detail": "56 px too wide for 'على PS5 وعلى Xbox Series وعلى PC،'; 52 px"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 2,
+   "step": "a",
+   "why": "drift: kept as a crop, check waived"
+  },
+  {
+   "kind": "picture",
+   "slot": 4,
+   "step": "a",
+   "why": "drift: kept as a crop, check waived"
+  },
+  {
+   "kind": "picture",
+   "slot": "reel",
+   "step": "b",
+   "why": "showcase layout, 16:9 fallback: the subject leaves or is cut by the 9:16 window"
+  },
+  {
+   "kind": "picture",
+   "slot": 5,
+   "step": "a",
+   "why": "blocked (end slate): moved to metro-2039-gold-feb-4-2027-vga4a-metro-2039-renegade-gameplay-trailer.mp4 at 103.79 s (evenly spaced)"
+  },
+  {
+   "kind": "sound",
+   "slot": "reel",
+   "step": "d",
+   "why": "audio split not applied (music stem not clean (leftover 37.0% > 5.0%)) on a trailer track under 5 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or "
+  }
+ ],
+ "job_to_pass_min": 6.3,
+ "at": "2026-12-01T21:33:49Z",
+ "findings": [],
+ "notes": [
+  "length 12.8 s before the end card (target 12 to 20 s)",
+  "render_job: audio split: not applied, audio as rendered; reason music stem not clean (leftover 37.0% > 5.0%); music_pct 16.8; leak_pct 37.0; cache {'hit': 0, 'miss': 5}; separate_secs 7.6; secs 10.4",
+  "render_job: audio split fallback: our bed (audio split not applied (music stem not clean (leftover 37.0% > 5.0%)) on a trailer track under 5 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or our bed.); bed:neon_d",
+  "render_job: lifeless: {\"score\": 32.1, \"still_share\": 0.205, \"longest_still\": 1.9, \"cuts_per_10s\": 0.0, \"held_under_text\": 0.0, \"secs\": 12.7, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}",
+  "estimate: headline: 29 characters on one line with a Latin name: about 22 fit; cut or rebreak (estimate; the server font check is final)"
+ ],
+ "autofixed": [],
+ "job_sha": "563bf0e9247bdd8171c9952dc784ef8c05e03ef4",
+ "dispatches": 3,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 1.78,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/metro-2039-gold-feb-4-2027-vga4a-look-1.jpg",
+  "cards/2026-12/metro-2039-gold-feb-4-2027-vga4a-look-2.jpg",
+  "cards/2026-12/metro-2039-gold-feb-4-2027-vga4a-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:neon_d (trailer sound refused: music stem not clean (leftover 37.0% > 5.0%))",
+ "shot_read": null,
+ "job_path": "jobs/done/metro-2039-gold-feb-4-2027-vga4a.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.17,
+  "fetch": 0.95,
+  "shots": 1.1,
+  "checks": 1.15,
+  "render": 1.2,
+  "after": 0.59,
+  "job": 5.0
+ }
+}
