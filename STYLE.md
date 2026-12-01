@@ -1045,6 +1045,15 @@ server fixes, every slot on the picture start, were written back to main) and it
   three lines at 60 px is shortened (platform and source words first, then the news word and the game name). Em dashes,
   Arabic-Indic digits, flipping signs and hashtags on X and Threads are fixed by the server.
 
+## New default Reel layout (Mohammad, 1 Dec 2026; samples first, default after his look)
+
+- Trailer and footage Reels open on a 2 s full-screen card: the news kind in large type over the game, on a frame of the
+  news itself cropped to its subject. It is the grid cover.
+- Then the trailer at 16:9, full width, uncropped, its own sound. Chip and headline above for the whole Reel; below it the
+  story as whole sentences, two to three lines a block, each up long enough to read; source and credit under it.
+- Bands are designed (house indigo or the game's skin colours with the wave lines), never a blurred copy of the clip.
+- Crop checks apply to the opening card only. Numbers, people and list templates keep their layouts.
+
 ## People plate: a name or no plate (Mohammad, 1 Dec 2026)
 
 - A people plate always names the person: photo + name + role, or name + role as a text plate. Never a role alone,

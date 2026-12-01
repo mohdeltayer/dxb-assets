@@ -223,6 +223,22 @@ never a refusal; the Reel ships.
    fix naming the new trailer's official source.
 [Trailer news, 28 Nov 2026]
 
+**New default Reel layout: opening card, then the trailer at 16:9** (Mohammad, 1 Dec 2026: 9:16 cropping is hit and
+miss). Replaces "fill is the default, band is the exception" (7 Nov) for trailer and footage Reels once Mohammad has
+looked at the three samples on the board; until then it is opt-in per job and nothing else changes.
+1. Opening card, about 2 s, full screen 9:16 (`templates/opener.py`, job key `"opener"`): the news kind in large type
+   over the game («عرض جديد / Professor Layton», «موعد الإصدار»، «تحديث مجاني»، «تأجيل»، «متوفر الآن»، «تقرير»), on a frame
+   of the news itself (the new trailer or the item the story is about), cropped 9:16 to its subject; never generic or
+   unrelated art. Its first frame is the grid cover. Sound: the trailer's own, running on into the Reel.
+2. Then the trailer at 16:9, full width, uncropped, in the middle, its own sound (the showcase box). Above it the chip and
+   headline for the whole Reel. Below it the story as whole sentences, two to three full lines a block, each block up long
+   enough to read once (`"story_blocks": true`, `"showcase_rows": 3`); the source and credit line under the text.
+3. The bands are designed: house indigo or the game's skin colours with the wave lines (`"showcase_bg": "flat"`); never a
+   blurred copy of the clip. Everything inside the safe zone (x 96 to 910, y 285 to 1480).
+4. Kept: the end card, chips, Arabic-first lines, the content and shot rules. The crop checks (half face, cut text,
+   subject) apply to the opening card only.
+5. Numbers, people and list templates keep their own layouts for now. [New default layout, 1 Dec 2026]
+
 **People plate: a name or no plate** (Mohammad, 1 Dec 2026, after the Atlus / Persona 3 Reel showed a plate with only
 «المنتج», no name and no photo). Autofix only (`templates/personfix.py`), never a refusal; every decision is printed
 (`personfix: case ...`) and kept in the job as `person_fix`.
