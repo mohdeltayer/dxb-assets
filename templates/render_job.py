@@ -416,6 +416,22 @@ def story_blocks(job):
         else:
             head, tail = ' '.join(ls[:2]), ' '.join(ls[2:])
         todo[:0] = [head, tail]
+    k = 0                                         # a block of one line joins a neighbour when the two fit in three
+    while k < len(blocks):
+        if blocks[k].count('\n') == 0 and len(blocks) > 1:
+            for j in ([k - 1, k + 1] if k else [k + 1]):
+                if 0 <= j < len(blocks):
+                    a, b = (blocks[j], blocks[k]) if j < k else (blocks[k], blocks[j])
+                    both = _block_lines(a.replace('\n', ' ') + ' ' + b.replace('\n', ' '))
+                    if len(both) <= 3:
+                        blocks[min(j, k)] = '\n'.join(both)
+                        del blocks[max(j, k)]
+                        k = max(0, min(j, k) - 1)
+                        break
+            else:
+                k += 1
+            continue
+        k += 1
     shots = job.get('shots') or []
     n, m = len(blocks), len(shots)
     if not n or not m:

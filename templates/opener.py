@@ -201,8 +201,8 @@ def build(job, upath, video, resolved=None):
     opt = job['opener'] if isinstance(job.get('opener'), dict) else {}
     secs = float(opt.get('secs') or SECS)
     shots = [list(s) for s in (resolved or job.get('shots') or []) if isinstance(s, (list, tuple)) and len(s) > 2
-             and str(s[0]).lower().endswith(('.mp4', '.mov', '.mkv', '.webm', '.m4v'))
-             and isinstance(s[1], (int, float))]
+             and (str(s[0]).lower().endswith(('.mp4', '.mov', '.mkv', '.webm', '.m4v')) and isinstance(s[1], (int, float))
+                  or str(s[0]).lower().endswith(('.jpg', '.jpeg', '.png', '.webp')) and '-gfx-' not in str(s[0]))]
     if not shots:
         raise ValueError('opener: no footage shot to take the card picture from')
     v, a = _probe(video)
@@ -216,7 +216,8 @@ def build(job, upath, video, resolved=None):
         for i, sh in enumerate(shots[:6]):
             src, focus = os.path.join(upath, sh[0]), _focus(job, sh, opt)
             fr = f'{tmp}/f{i}.png'
-            subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-y', '-ss', f'{float(sh[1]) + 0.5:.2f}', '-i', src,
+            still = src.lower().endswith(('.jpg', '.jpeg', '.png', '.webp'))
+            subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-y'] + ([] if still else ['-ss', f'{float(sh[1] or 0) + 0.5:.2f}']) + ['-i', src,
                             '-frames:v', '1', '-vf', f"scale=-2:{H},crop={W}:{H}:'(iw-{W})*{focus:.3f}':0", fr],
                            capture_output=True)
             if not os.path.exists(fr):
@@ -232,17 +233,25 @@ def build(job, upath, video, resolved=None):
         if strength > 1.0:                          # bright or busy behind the text: a stronger shadow
             png, box = card_png(job, opt, f'{tmp}/card.png', strength=min(strength, 1.9))
         src = os.path.join(upath, sh[0])
+        ar = int(a['sample_rate']) if a else 48000
+        ch = int(a.get('channels') or 2) if a else 2
         track = job.get('track')
-        a_src, a_at = src, float(sh[1])
+        a_src, a_at = src, float(sh[1] or 0.0)
         if isinstance(track, (list, tuple)) and len(track) > 1 and isinstance(track[1], (int, float)) and track[1] >= secs:
             a_src, a_at = os.path.join(upath, track[0]), float(track[1]) - secs   # runs on into the Reel's track
         vf = (f"[0:v]scale=-2:{H}:flags=lanczos,crop={W}:{H}:'(iw-{W})*{focus:.3f}':0,setsar=1,"
               f"fps={fps:.3f},format=yuv420p[bg];[bg][1:v]overlay=0:0[v]")
-        ar = int(a['sample_rate']) if a else 48000
-        ch = int(a.get('channels') or 2) if a else 2
         af = f"[2:a]aresample={ar},aformat=channel_layouts={'stereo' if ch == 2 else 'mono'},afade=t=in:d=0.3[a]"
-        cmd = ['ffmpeg', '-nostdin', '-y', '-v', 'error', '-ss', f'{float(sh[1]):.3f}', '-t', f'{secs:.3f}', '-i', src,
-               '-loop', '1', '-t', f'{secs:.3f}', '-i', png, '-ss', f'{a_at:.3f}', '-t', f'{secs:.3f}', '-i', a_src,
+        still = src.lower().endswith(('.jpg', '.jpeg', '.png', '.webp'))
+        if still:                                   # an official still of the news: a slow push-in for the two seconds
+            vf = vf.replace('[0:v]', f"[0:v]zoompan=z='1+0.02*on/{int(secs * fps)}':d={int(secs * fps)}:s=3840x2160:fps={fps:.3f},", 1)
+            a_src, a_at = (a_src, a_at) if a_src != src else (None, 0.0)
+        vin = (['-loop', '1', '-t', f'{secs:.3f}', '-i', src] if still else
+               ['-ss', f'{float(sh[1]):.3f}', '-t', f'{secs:.3f}', '-i', src])
+        ain = (['-ss', f'{a_at:.3f}', '-t', f'{secs:.3f}', '-i', a_src] if a_src else
+               ['-f', 'lavfi', '-t', f'{secs:.3f}', '-i', f'anullsrc=r={ar}:cl=stereo'])
+        cmd = ['ffmpeg', '-nostdin', '-y', '-v', 'error', *vin,
+               '-loop', '1', '-t', f'{secs:.3f}', '-i', png, *ain,
                '-filter_complex', vf + ';' + af, '-map', '[v]', '-map', '[a]', '-t', f'{secs:.3f}',
                '-c:v', 'libx264', *reel.FINAL_ENC, '-pix_fmt', v.get('pix_fmt') or 'yuv420p', '-r', f'{fps:.3f}',
                '-video_track_timescale', str(int(v.get('time_base', '1/15360').split('/')[1])),
