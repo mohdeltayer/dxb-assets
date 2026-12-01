@@ -1,10 +1,23 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-01T12:52:06Z",
- "seq": 1062,
+ "generated_at": "2026-12-01T13:05:18Z",
+ "seq": 1063,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 27607,
+   "source": "PlayStation Blog",
+   "source_kind": "official",
+   "title": "PlayStation Blog Game of the Year Awards 2026: nominees announced, voting polls open",
+   "url": "https://blog.playstation.com/2026/12/01/playstation-blog-game-of-the-year-awards-2026-nominees-announced-voting-polls-open/",
+   "published": "2026-12-01T13:00Z",
+   "first_seen": "2026-12-01T13:05:15Z",
+   "media": [],
+   "breaking_source": true,
+   "breaking_seq": 1063
+  }
+ ],
  "recent": [
   {
    "id": 27396,
@@ -425,7 +438,7 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-01T12:50:15Z",
+  "last_poll_at": "2026-12-01T13:05:15Z",
   "sources_enabled": 101,
   "sources_ok": 100,
   "sources_failing": 0,
