@@ -195,12 +195,12 @@ def _probe(video):
     return v, a
 
 
-def build(job, upath, video):
+def build(job, upath, video, resolved=None):
     """Join the opening card ahead of the finished Reel `video` (in place). Returns a note for the log."""
     import reel
     opt = job['opener'] if isinstance(job.get('opener'), dict) else {}
     secs = float(opt.get('secs') or SECS)
-    shots = [s for s in job.get('shots') or [] if isinstance(s, list) and len(s) > 2
+    shots = [list(s) for s in (resolved or job.get('shots') or []) if isinstance(s, (list, tuple)) and len(s) > 2
              and str(s[0]).lower().endswith(('.mp4', '.mov', '.mkv', '.webm', '.m4v'))
              and isinstance(s[1], (int, float))]
     if not shots:

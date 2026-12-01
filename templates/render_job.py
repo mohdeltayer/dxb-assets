@@ -378,28 +378,51 @@ def strip_items(job):
     return [(l, tuple(v) if isinstance(v, list) else v) for l, v in job['strip']]
 
 
+def _block_lines(text, size=None):
+    """`text` wrapped at the showcase line size with the real font, rebroken so no line opens on a Latin word or a digit
+    (the word before moves down); returns the visual lines."""
+    from PIL import Image, ImageDraw
+    size = size or reel.SHOW_LINE[0]
+    f = reel.A.F('Bold', size)
+    probe = ImageDraw.Draw(Image.new('L', (reel.W, reel.H)))
+    lines = [ln.split() for ln in reel.G._wrap(probe, text, f, reel.W - reel.R - reel.L)]
+    latin = lambda w: bool(re.match(r'[A-Za-z0-9(«"]', w.lstrip('«"')))
+    for i in range(1, len(lines)):
+        while lines[i] and latin(lines[i][0]) and len(lines[i - 1]) > 1:
+            lines[i].insert(0, lines[i - 1].pop())
+    return [' '.join(x) for x in lines if x]
+
+
 def story_blocks(job):
     """The new default layout's story text (Mohammad, 1 Dec 2026): the spoken paragraph as whole sentences, two to three
-    full lines a block (a sentence over three lines is cut at a comma near its middle), each block over its share of the
-    shots and on screen long enough to read once (reel.read_secs; the block's last shot grows when it is short)."""
+    full lines a block (a block over three lines is cut at the comma nearest its middle, else after its second line),
+    every line opening on an Arabic word, each block over its share of the shots and on screen long enough to read once
+    (reel.read_secs; the block's last shot grows when it is short)."""
     sp = re.sub(r'\s+', ' ', str(job.get('spoken') or '')).strip()
     if not sp:
         return
-    sents = [x.strip() for x in re.split(r'(?<=[.!؟?])\s+', sp) if x.strip()]
+    todo = [x.strip() for x in re.split(r'(?<=[.!؟?])\s+', sp) if x.strip()]
     blocks = []
-    for t in sents:
-        if len(t) > 120 and '،' in t:            # about three lines at 56 px
-            cut = min((m.start() for m in re.finditer('،', t)), key=lambda i: abs(i - len(t) / 2))
-            blocks += [t[:cut + 1].strip(), t[cut + 1:].strip()]
+    while todo:
+        t = todo.pop(0)
+        ls = _block_lines(t)
+        if len(ls) <= 3:
+            blocks.append('\n'.join(ls))
+            continue
+        commas = [m.start() for m in re.finditer('،', t) if 15 < m.start() < len(t) - 15]
+        if commas:
+            cut = min(commas, key=lambda i: abs(i - len(t) / 2))
+            head, tail = t[:cut + 1].strip(), t[cut + 1:].strip()
         else:
-            blocks.append(t)
+            head, tail = ' '.join(ls[:2]), ' '.join(ls[2:])
+        todo[:0] = [head, tail]
     shots = job.get('shots') or []
     n, m = len(blocks), len(shots)
     if not n or not m:
         return
-    if m < n:                                    # fewer shots than blocks: merge the last blocks
-        blocks = blocks[:m - 1] + [' '.join(blocks[m - 1:])]
-        n = m
+    if m < n:                                    # fewer shots than blocks: the last shots carry two blocks' time
+        shots += [list(shots[-1]) for _ in range(n - m)]
+        m = n
     groups = []
     for k, t in enumerate(blocks):
         a, b = k * m // n, (k + 1) * m // n - 1
@@ -409,7 +432,8 @@ def story_blocks(job):
             shots[b][2] = round(float(shots[b][2]) + need - have, 2)
         groups.append([a, b, [[t, {}]]])
     job['lines'] = groups
-    print(f'render_job: story blocks: {len(groups)} whole-sentence block(s) over {m} shots', flush=True)
+    print(f'render_job: story blocks: {len(groups)} block(s) of whole sentences over {m} shots: '
+          + ' | '.join(g[2][0][0].replace('\n', ' / ') for g in groups), flush=True)
 
 
 def place(job):
@@ -2144,7 +2168,8 @@ def run(job, draft=False):
     style = look(job)
     snd, snd_label = sound_for(job, out, draft)
     print(f'render_job: sound: {snd_label}', flush=True)
-    done = reel.reel(shots(job, draft), job['headline'], job['label'], place(job), job['source'], job['date'], out,
+    shot_list = shots(job, draft)
+    done = reel.reel(shot_list, job['headline'], job['label'], place(job), job['source'], job['date'], out,
                      theme=job['theme'], style=style, sound=snd, country=job.get('country'),
                      head_size=job.get('head_size', reel.HEAD_SIZE), draft=draft, track=tup(job.get('track')), cut=job.get('cut', False),
                      credits=[tuple(c) for c in job['credits']] if job.get('credits') else None,
@@ -2176,7 +2201,7 @@ def run(job, draft=False):
     if job.get('opener') and not draft:         # the opening card of the new default layout (Mohammad, 1 Dec 2026)
         import opener as OP
         import softgate as SG_
-        note = SG_.guarded('opener', OP.build, job, C.U, video)
+        note = SG_.guarded('opener', OP.build, job, C.U, video, shot_list)
         print(f'render_job: opener: {note or "not joined (see warnings)"}', flush=True)
     stem = os.path.splitext(out)[0]
     base = re.sub(r'-reel-v\d+$', '', stem)   # matches the workflow's ${stem%-reel-v*}, so v2 and later commit too
