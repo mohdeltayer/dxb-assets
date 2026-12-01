@@ -211860,5 +211860,290 @@
   "sound": "bed:neon_c (trailer sound refused: music stem not clean (leftover 14.5% > 5.0%))",
   "footage": true,
   "upload_secs": 5.0
+ },
+ {
+  "name": "stink-buddies-steam-jan-13-2027-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-01T23:25Z",
+  "stages": {
+   "checks": 5.7,
+   "montage": 52.0,
+   "text": 62.9,
+   "audio": 1.6,
+   "outro": 62.3
+  },
+  "total": 184.5,
+  "lane": "runner",
+  "queued_at": "2026-12-01T23:22Z",
+  "finished_at": "2026-12-01T23:25Z",
+  "render_min": 3.08,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "stink-buddies-steam-jan-13-2027-stink-buddies-announcement-trailer.mp4",
+    "start": 7.51,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97,
+    "mbps": 5.72,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 1,
+    "file": "stink-buddies-steam-jan-13-2027-stink-buddies-announcement-trailer.mp4",
+    "start": 16.25,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97,
+    "mbps": 5.72,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "stink-buddies-steam-jan-13-2027-stink-buddies-announcement-trailer.mp4",
+    "start": 26.88,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97,
+    "mbps": 5.72,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "stink-buddies-steam-jan-13-2027-stink-buddies-announcement-trailer.mp4",
+    "start": 2.71,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97,
+    "mbps": 5.72,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 4,
+    "file": "stink-buddies-steam-jan-13-2027-stink-buddies-announcement-trailer.mp4",
+    "start": 34.01,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97,
+    "mbps": 5.72,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 5,
+    "file": "stink-buddies-steam-jan-13-2027-stink-buddies-announcement-trailer.mp4",
+    "start": 40.65,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97,
+    "mbps": 5.72,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 6,
+    "file": "stink-buddies-steam-jan-13-2027-stink-buddies-announcement-trailer.mp4",
+    "start": 31.63,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97,
+    "mbps": 5.72,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 7,
+    "file": "stink-buddies-steam-jan-13-2027-stink-buddies-announcement-trailer.mp4",
+    "start": 37.56,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97,
+    "mbps": 5.72,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 8,
+    "file": "stink-buddies-steam-jan-13-2027-stink-buddies-announcement-trailer.mp4",
+    "start": 44.21,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97,
+    "mbps": 5.72,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 1.78,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": true,
+   "tool": "cocktail-fork",
+   "clean": true,
+   "separate_secs": 16.4,
+   "audio_secs": 46.2,
+   "music_pct": 98.7,
+   "leak_pct": 0.0,
+   "thresholds": {
+    "leak_max_pct": 5.0,
+    "music_min_pct": 40.0
+   },
+   "cache": {
+    "hit": 0,
+    "miss": 2
+   },
+   "effects_shots": 9,
+   "mix_secs": 7.0,
+   "secs": 23.9
+  },
+  "lifeless": {
+   "score": 0.0,
+   "still_share": 0.0,
+   "longest_still": 0.0,
+   "cuts_per_10s": 3.94,
+   "held_under_text": 0.0,
+   "secs": 20.3,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 20.6,
+   "shots": 192.1,
+   "checks": 35.8,
+   "render": 261.2,
+   "after": 67.3
+  },
+  "softgate": {
+   "warnings": 20,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 3,
+     "step": "a",
+     "why": "stink-buddies-steam-jan-13-2027-stink-buddies-announcement-trailer.mp4: shot ended before the first video frame (2.66 s); moved to 2.71 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "a",
+     "why": "stink-buddies-steam-jan-13-2027-stink-buddies-announcement-trailer.mp4: shot ended before the first video frame (2.66 s); moved to 2.71 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 5,
+     "step": "a",
+     "why": "stink-buddies-steam-jan-13-2027-stink-buddies-announcement-trailer.mp4: shot ended before the first video frame (2.66 s); moved to 2.71 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 6,
+     "step": "a",
+     "why": "stink-buddies-steam-jan-13-2027-stink-buddies-announcement-trailer.mp4: shot ended before the first video frame (2.66 s); moved to 2.71 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 0,
+     "step": "a",
+     "why": "stink-buddies-steam-jan-13-2027-stink-buddies-announcement-trailer.mp4 at 7.51 s for 3.8 s: no clean stretch read, evenly spaced crop"
+    },
+    {
+     "kind": "picture",
+     "slot": 1,
+     "step": "a",
+     "why": "stink-buddies-steam-jan-13-2027-stink-buddies-announcement-trailer.mp4 at 16.25 s for 2.78 s: no clean stretch read, evenly spaced crop"
+    },
+    {
+     "kind": "picture",
+     "slot": 2,
+     "step": "a",
+     "why": "stink-buddies-steam-jan-13-2027-stink-buddies-announcement-trailer.mp4 at 26.88 s for 2.78 s: no clean stretch read, evenly spaced crop"
+    },
+    {
+     "kind": "picture",
+     "slot": 7,
+     "step": "a",
+     "why": "stink-buddies-steam-jan-13-2027-stink-buddies-announcement-trailer.mp4 at 37.56 s for 2.71 s: no clean stretch read, evenly spaced crop"
+    },
+    {
+     "kind": "picture",
+     "slot": 8,
+     "step": "a",
+     "why": "stink-buddies-steam-jan-13-2027-stink-buddies-announcement-trailer.mp4 at 44.21 s for 2.71 s: no clean stretch read, evenly spaced crop"
+    },
+    {
+     "kind": "picture",
+     "slot": "reel",
+     "step": "a",
+     "why": "fill, not band: the shot scan found no clean stretch before its cap, but the source fills 9:16 at up to 2x; crop kept"
+    },
+    {
+     "kind": "picture",
+     "slot": "reel",
+     "step": "a",
+     "why": "scan cap: 5 automatic slot(s) from the library or evenly spaced"
+    },
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "a",
+     "why": "stink-buddies-steam-jan-13-2027-stink-buddies-announcement-trailer.mp4 at 34.01 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "picture",
+     "slot": 5,
+     "step": "a",
+     "why": "stink-buddies-steam-jan-13-2027-stink-buddies-announcement-trailer.mp4 at 40.65 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "picture",
+     "slot": 6,
+     "step": "a",
+     "why": "stink-buddies-steam-jan-13-2027-stink-buddies-announcement-trailer.mp4 at 53.94 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "picture",
+     "slot": 6,
+     "step": "a",
+     "why": "blocked (end slate): moved to stink-buddies-steam-jan-13-2027-stink-buddies-announcement-trailer.mp4 at 31.63 s (evenly spaced)"
+    },
+    {
+     "kind": "text",
+     "slot": "reel",
+     "step": "a",
+     "why": "soft shade under line group(s) [0, 2]: bright footage behind them"
+    }
+   ]
+  },
+  "runner": "actions",
+  "cores": 4,
+  "job_secs": 578,
+  "mem_total_mb": 15983,
+  "mem_start_mb": 1479,
+  "peak_mem_mb": 3454,
+  "disk_total_mb": 147813,
+  "disk_start_mb": 61376,
+  "peak_disk_mb": 65077,
+  "min_disk_free_mb": 82720,
+  "setup_min": 0.57,
+  "story": "stink-buddies-steam-jan-13-2027"
  }
 ]
