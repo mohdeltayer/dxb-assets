@@ -423,3 +423,8 @@ the full Arabic then Latin form. Add a row when a long name first needs one.
 | Capcom Co., Ltd. | Capcom |
 | Funcore Games (Worst Class Ever developer on Steam) | فانكور غيمز (Funcore Games) | Proposed 22 Nov 2026 (Worst Class Ever 1 million Reel; Latin in brackets at first mention) |
 | TweakTown | تويك تاون | Proposed 29 Nov 2026 (GTA outside the US Reel; flagged for Mohammad) |
+
+### Added 1 Dec 2026 (ASTERCORD Reel)
+| Furyu | فوريو | الشركة الناشرة (role word «شركة» at first mention) | Added 1 Dec 2026; flagged for Mohammad |
+| Jin Haganeya (鋼屋ジン) | جين هاغانيا | كاتب القصة، كاتب Demonbane | Added 1 Dec 2026; flagged for Mohammad |
+| soulslike | سولزلايك | term | Added 1 Dec 2026; flagged for Mohammad |
