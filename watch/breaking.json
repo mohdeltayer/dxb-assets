@@ -1,10 +1,33 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-01T16:05:29Z",
- "seq": 1078,
+ "generated_at": "2026-12-01T16:15:09Z",
+ "seq": 1079,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 27917,
+   "source": "PlayStation (YouTube)",
+   "source_kind": "youtube",
+   "title": "John Carpenter’s Toxic Commando - Cataclysm Update | PS5 Games",
+   "url": "https://www.youtube.com/watch?v=CMOWdXwD1Oo",
+   "published": "2026-12-01T16:00Z",
+   "first_seen": "2026-12-01T16:15:04Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i4.ytimg.com/vi/CMOWdXwD1Oo/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=CMOWdXwD1Oo"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1079
+  }
+ ],
+ "recent": [
   {
    "id": 27883,
    "source": "PlayStation Blog",
@@ -16,9 +39,7 @@
    "media": [],
    "breaking_source": true,
    "breaking_seq": 1078
-  }
- ],
- "recent": [
+  },
   {
    "id": 27873,
    "source": "Xbox Wire",
@@ -772,7 +793,7 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-01T16:05:14Z",
+  "last_poll_at": "2026-12-01T16:15:04Z",
   "sources_enabled": 101,
   "sources_ok": 100,
   "sources_failing": 1,
