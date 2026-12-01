@@ -209908,5 +209908,207 @@
   "sound": "trailer",
   "footage": true,
   "upload_secs": 11.0
+ },
+ {
+  "name": "minecraft-dungeons-ii-humblers-awaken-out-today-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-01T18:18Z",
+  "stages": {
+   "checks": 2.9,
+   "montage": 20.8,
+   "text": 20.9,
+   "audio": 0.3,
+   "outro": 26.6
+  },
+  "total": 71.5,
+  "lane": "runner",
+  "queued_at": "2026-12-01T18:17Z",
+  "finished_at": "2026-12-01T18:18Z",
+  "render_min": 1.19,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "minecraft-dungeons-ii-humblers-awaken-out-today-minecraft-dungeons-ii-reveal-trailer.mp4",
+    "start": 20.89,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24.0,
+    "mbps": 5.5,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 1,
+    "file": "minecraft-dungeons-ii-humblers-awaken-out-today-minecraft-dungeons-ii-reveal-trailer.mp4",
+    "start": 3.07,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24.0,
+    "mbps": 5.5,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "minecraft-dungeons-ii-humblers-awaken-out-today-minecraft-dungeons-ii-reveal-trailer.mp4",
+    "start": 100.03,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24.0,
+    "mbps": 5.5,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "minecraft-dungeons-ii-humblers-awaken-out-today-minecraft-dungeons-ii-reveal-trailer.mp4",
+    "start": 58.66,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24.0,
+    "mbps": 5.5,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 4,
+    "file": "minecraft-dungeons-ii-humblers-awaken-out-today-minecraft-dungeons-ii-reveal-trailer.mp4",
+    "start": 40.23,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24.0,
+    "mbps": 5.5,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 1.78,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "tool": "cocktail-fork",
+   "clean": false,
+   "separate_secs": 12.1,
+   "audio_secs": 30.3,
+   "music_pct": 9.8,
+   "leak_pct": 11.3,
+   "thresholds": {
+    "leak_max_pct": 5.0,
+    "music_min_pct": 40.0
+   },
+   "cache": {
+    "hit": 0,
+    "miss": 6
+   },
+   "reason": "music stem not clean (leftover 11.3% > 5.0%)",
+   "secs": 16.3,
+   "ladder": "d",
+   "fallback": "bed:neon_b"
+  },
+  "lifeless": {
+   "score": 12.3,
+   "still_share": 0.134,
+   "longest_still": 1.5,
+   "cuts_per_10s": 4.46,
+   "held_under_text": 0.0,
+   "secs": 11.2,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 49.5,
+   "shots": 56.2,
+   "checks": 52.4,
+   "render": 107.3,
+   "after": 32.5
+  },
+  "softgate": {
+   "warnings": 3,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 1,
+     "step": "a",
+     "why": "minecraft-dungeons-ii-humblers-awaken-out-today-minecraft-dungeons-ii-reveal-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 2,
+     "step": "a",
+     "why": "minecraft-dungeons-ii-humblers-awaken-out-today-minecraft-dungeons-ii-reveal-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 3,
+     "step": "a",
+     "why": "minecraft-dungeons-ii-humblers-awaken-out-today-minecraft-dungeons-ii-reveal-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "a",
+     "why": "minecraft-dungeons-ii-humblers-awaken-out-today-minecraft-dungeons-ii-reveal-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+    },
+    {
+     "kind": "picture",
+     "slot": "reel",
+     "step": "a",
+     "why": "trailer news: the new trailer (minecraft-dungeons-ii-humblers-awaken-out-today-minecraft-dungeons-ii-reveal-trailer.mp4) in place of older footage: minecraft-dungeons-ii-humblers-awaken-out-today-minecraft-dungeons-ii-official-gameplay-trailer.mp4 2025-07-30 (steam upload stamp), minecraft-dungeons-"
+    },
+    {
+     "kind": "picture",
+     "slot": "reel",
+     "step": "b",
+     "why": "showcase layout, 16:9 fallback: stylised art: the person, vehicle and animal detector cannot frame its characters (crop fix, 26 Nov 2026)"
+    },
+    {
+     "kind": "picture",
+     "slot": 2,
+     "step": "a",
+     "why": "minecraft-dungeons-ii-humblers-awaken-out-today-minecraft-dungeons-ii-reveal-trailer.mp4 at 100.03 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "picture",
+     "slot": 3,
+     "step": "a",
+     "why": "minecraft-dungeons-ii-humblers-awaken-out-today-minecraft-dungeons-ii-reveal-trailer.mp4 at 58.66 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "a",
+     "why": "minecraft-dungeons-ii-humblers-awaken-out-today-minecraft-dungeons-ii-reveal-trailer.mp4 at 40.23 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "sound",
+     "slot": "reel",
+     "step": "d",
+     "why": "audio split not applied (music stem not clean (leftover 11.3% > 5.0%)) on a trailer track under 4 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or "
+    }
+   ]
+  },
+  "runner": "actions",
+  "cores": 4,
+  "job_secs": 298,
+  "mem_total_mb": 15983,
+  "mem_start_mb": 1391,
+  "peak_mem_mb": 2589,
+  "disk_total_mb": 147813,
+  "disk_start_mb": 61375,
+  "peak_disk_mb": 62111,
+  "min_disk_free_mb": 85686,
+  "setup_min": 0.57,
+  "story": "minecraft-dungeons-ii-humblers-awaken-out-today"
  }
 ]
