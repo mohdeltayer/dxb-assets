@@ -402,12 +402,17 @@ def story_blocks(job):
     if not sp:
         return
     todo = [x.strip() for x in re.split(r'(?<=[.!؟?])\s+', sp) if x.strip()]
-    blocks = []
+    blocks, sizes = [], {}
     while todo:
         t = todo.pop(0)
         ls = _block_lines(t)
         if len(ls) <= 3:
             blocks.append('\n'.join(ls))
+            continue
+        small = next((z for z in (52, 48) if len(_block_lines(t, z)) <= 3), None)
+        if small:                                # a sentence one line too long steps its type down, never cut mid-phrase
+            blocks.append('\n'.join(_block_lines(t, small)))
+            sizes[blocks[-1]] = small
             continue
         good = [m.start() for m in re.finditer('،', t)
                 if len(_block_lines(t[:m.start() + 1])) >= 2 and 2 <= len(_block_lines(t[m.start() + 1:])) <= 3]
@@ -448,7 +453,7 @@ def story_blocks(job):
         have = sum(float(sh[2]) for sh in shots[a:b + 1] if isinstance(sh, list) and len(sh) > 2)
         if have < need and isinstance(shots[b], list):
             shots[b][2] = round(float(shots[b][2]) + need - have, 2)
-        groups.append([a, b, [[t, {}]]])
+        groups.append([a, b, [[t, {'show_size': sizes[t]} if t in sizes else {}]]])
     job['lines'] = groups
     print(f'render_job: story blocks: {len(groups)} block(s) of whole sentences over {m} shots: '
           + ' | '.join(g[2][0][0].replace('\n', ' / ') for g in groups), flush=True)

@@ -2428,10 +2428,11 @@ def reel(shots, headline, label, lines, source, date, out, theme='stylized', sou
             global SHOW_BG
             SHOW_BG = 'blur' if showcase_bg == 'blur' else 'flat'
             print(f'showcase: picture box {bw}x{bh} at y {by}, fit {showcase_fit} ({show})', flush=True)
-            drop = ('top', 'lift', 'size', 'step', 'shade')
+            drop = ('top', 'lift', 'size', 'step', 'shade', 'show_size')
             lines = sorted(lines, key=lambda x: x[1])
             lines = [(t, (min(a, SHOW_FIRST) if k == 0 else a), (lines[k + 1][1] if k + 1 < len(lines) else end),
-                      {**{q: v for q, v in kw.items() if q not in drop}, 'size': SHOW_LINE[0], 'step': SHOW_LINE[1], 'lift': lift})
+                      {**{q: v for q, v in kw.items() if q not in drop}, 'size': kw.get('show_size') or SHOW_LINE[0],
+                       'step': round((kw.get('show_size') or SHOW_LINE[0]) * SHOW_LINE[1] / SHOW_LINE[0]), 'lift': lift})
                      for k, (t, a, z, kw) in enumerate(lines)]
         if read_check and not voice:
             check_reading(lines, end)

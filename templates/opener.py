@@ -76,6 +76,7 @@ SIZES = {'kind': (132, 120, 108, 96, 86), 'game': (80, 74, 68, 62, 56), 'fact': 
 SRC_Y = 1466                  # the source line's baseline, just above the safe floor (1480)
 STEP = {'kind': 34, 'game': 22, 'fact': 26}   # gap under each row
 LUMA_OK, BUSY_OK, LUMA_SWAP = 150, 62, 190    # behind the text: mean luma and its spread; over LUMA_SWAP try another frame
+LUMA_DARK = 28                                # a frame darker than this (a black scene, a fade) is not the cover: try another
 
 
 def game_line(job, opt):
@@ -224,11 +225,12 @@ def build(job, upath, video, resolved=None):
                 continue
             mean, spread = frame_score(fr, box)
             picks.append((i, sh, focus, mean, spread))
-            if mean <= LUMA_SWAP:
+            if LUMA_DARK <= mean <= LUMA_SWAP:
                 break
         if not picks:
             raise ValueError('opener: no frame could be read')
-        i, sh, focus, mean, spread = next((p for p in picks if p[3] <= LUMA_SWAP), min(picks, key=lambda p: p[3]))
+        i, sh, focus, mean, spread = next((p for p in picks if LUMA_DARK <= p[3] <= LUMA_SWAP),
+                                          min(picks, key=lambda p: abs(p[3] - (LUMA_DARK + LUMA_OK) / 2)))
         strength = 1.0 + max(0.0, (mean - LUMA_OK) / 60) + max(0.0, (spread - BUSY_OK) / 60)
         if strength > 1.0:                          # bright or busy behind the text: a stronger shadow
             png, box = card_png(job, opt, f'{tmp}/card.png', strength=min(strength, 1.9))
