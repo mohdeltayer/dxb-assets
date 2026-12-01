@@ -208431,5 +208431,159 @@
   "setup_min": 0.63,
   "story": "kirby-world-beyond-mar-4-switch-2-nintendo",
   "upload_secs": 8.0
+ },
+ {
+  "name": "helldivers-2-essential-warbond-dec-8-ps-blog-reel-v2.mp4",
+  "profile": "standard",
+  "at": "2026-12-01T15:26Z",
+  "stages": {
+   "checks": 1.2,
+   "montage": 49.1,
+   "text": 54.7,
+   "audio": 0.0,
+   "outro": 22.1
+  },
+  "total": 127.1,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-01T15:24Z",
+  "finished_at": "2026-12-01T15:26Z",
+  "render_min": 2.12,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "helldivers-2-essential-warbond-dec-8-ps-blog-newart-0.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 1,
+    "file": "helldivers-2-essential-warbond-dec-8-ps-blog-newart-0.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 2,
+    "file": "helldivers-2-essential-warbond-dec-8-ps-blog-newart-0.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 3,
+    "file": "helldivers-2-essential-warbond-dec-8-ps-blog-newart-0.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 4,
+    "file": "helldivers-2-essential-warbond-dec-8-ps-blog-newart-0.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 5,
+    "file": "helldivers-2-essential-warbond-dec-8-ps-blog-newart-0.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 6,
+    "file": "helldivers-2-essential-warbond-dec-8-ps-blog-newart-0.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 7,
+    "file": "helldivers-2-essential-warbond-dec-8-ps-blog-newart-0.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 8,
+    "file": "helldivers-2-essential-warbond-dec-8-ps-blog-newart-0.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 9,
+    "file": "helldivers-2-essential-warbond-dec-8-ps-blog-newart-0.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 10,
+    "file": "helldivers-2-essential-warbond-dec-8-ps-blog-newart-0.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 11,
+    "file": "helldivers-2-essential-warbond-dec-8-ps-blog-newart-0.jpg",
+    "still": true,
+    "zoom": 1.78
+   }
+  ],
+  "source_summary": {
+   "min_height": null,
+   "max_zoom": 1.78,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "lifeless": {
+   "score": 12.7,
+   "still_share": 0.0,
+   "longest_still": 0.0,
+   "cuts_per_10s": 0.39,
+   "held_under_text": 0.0,
+   "secs": 25.9,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 19.1,
+   "shots": 19.8,
+   "checks": 6.0,
+   "render": 127.5,
+   "after": 16.0
+  },
+  "softgate": {
+   "warnings": 1,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": "reel",
+     "step": "b",
+     "why": "trailer news: official stills of the new content (1 from https://blog.playstation.com/2026/12/01/helldivers-2-announces-new-essential-warbond-helldrivers-out-dec-8/) in place of older footage: helldivers-2-essential-warbond-dec-8-ps-blog-launch-trailer-us-en.mp4 2025-06-21 (steam upload stamp), hell"
+    },
+    {
+     "kind": "text",
+     "slot": "line 4",
+     "step": "a",
+     "why": "5.8 s of 6.1 s: shot 9 lengthened by 0.46 s"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 188,
+  "queue_wait_secs": 2,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1326,
+  "peak_mem_mb": 3972,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 98482,
+  "peak_disk_mb": 100728,
+  "min_disk_free_mb": 145378,
+  "setup_min": 0.2,
+  "story": "helldivers-2-essential-warbond-dec-8-ps-blog",
+  "job_sha": "f7713308cb241285651409083fed9784d60991f8",
+  "dispatches": 2,
+  "sound": "bed:neon_d (trailer news with no new trailer reachable: official stills of the new content)",
+  "footage": true
  }
 ]
