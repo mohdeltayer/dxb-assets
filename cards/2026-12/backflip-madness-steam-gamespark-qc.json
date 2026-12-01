@@ -1,0 +1,627 @@
+{
+ "name": "backflip-madness-steam-gamespark",
+ "out": "cards/2026-12/backflip-madness-steam-gamespark-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "content",
+   "detail": "shot 0 at 3.69 s: float() argument must be a string or a real number, not 'NoneType'"
+  },
+  {
+   "stage": "content",
+   "detail": "shot 0 at 4.95 s: float() argument must be a string or a real number, not 'NoneType'"
+  },
+  {
+   "stage": "content",
+   "detail": "shot 2 at 7.24 s: float() argument must be a string or a real number, not 'NoneType'"
+  },
+  {
+   "stage": "content",
+   "detail": "shot 2 at 7.79 s: float() argument must be a string or a real number, not 'NoneType'"
+  },
+  {
+   "stage": "content",
+   "detail": "shot 3 at 9.23 s: float() argument must be a string or a real number, not 'NoneType'"
+  },
+  {
+   "stage": "content",
+   "detail": "shot 3 at 9.78 s: float() argument must be a string or a real number, not 'NoneType'"
+  },
+  {
+   "stage": "content",
+   "detail": "shot 4 at 0.86 s: float() argument must be a string or a real number, not 'NoneType'"
+  },
+  {
+   "stage": "content",
+   "detail": "shot 4 at 1.41 s: float() argument must be a string or a real number, not 'NoneType'"
+  },
+  {
+   "stage": "content",
+   "detail": "shot 5 at 18.58 s: float() argument must be a string or a real number, not 'NoneType'"
+  },
+  {
+   "stage": "content",
+   "detail": "shot 5 at 19.13 s: float() argument must be a string or a real number, not 'NoneType'"
+  },
+  {
+   "stage": "source quality",
+   "detail": "source quality:\n  under 960 rows of picture: backflip-madness-steam-gamespark-trailer.mp4 at 2.42 (720 rows, enlarged 2.67x), backflip-madness-steam-gamespark-trailer.mp4 at 0.3 (720 rows, enlarged 2.67x), backflip-madness-steam-gamespark-trailer.mp4 at 18.02 (720 rows, enlarged 2.67x); find a 4K or unletterboxed copy, or name the copies checked in lowres_ok (\"IGN, Nintendo store, publisher press site, Steam: none above 720p\")"
+  },
+  {
+   "stage": "rows",
+   "detail": "backflip-madness-steam-gamespark-trailer.mp4: only 720 rows of picture (bars cut), enlarged 2.7x; find a 4K or unletterboxed copy, or name the copies checked in lowres_ok (\"IGN, Nintendo store, publisher press site, Steam: none above 720p\")"
+  },
+  {
+   "stage": "rows",
+   "detail": "backflip-madness-steam-gamespark-trailer.mp4: only 720 rows of picture (bars cut), enlarged 2.7x; find a 4K or unletterboxed copy, or name the copies checked in lowres_ok (\"IGN, Nintendo store, publisher press site, Steam: none above 720p\")"
+  },
+  {
+   "stage": "rows",
+   "detail": "backflip-madness-steam-gamespark-trailer.mp4: only 720 rows of picture (bars cut), enlarged 2.7x; find a 4K or unletterboxed copy, or name the copies checked in lowres_ok (\"IGN, Nintendo store, publisher press site, Steam: none above 720p\")"
+  },
+  {
+   "stage": "length",
+   "detail": "length 11.8 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them; under 12 s fails: add a beat of footage"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 1,
+   "step": "a",
+   "why": "backflip-madness-steam-gamespark-arctic-level.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+  },
+  {
+   "kind": "picture",
+   "slot": 2,
+   "step": "a",
+   "why": "backflip-madness-steam-gamespark-arctic-level.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+  },
+  {
+   "kind": "picture",
+   "slot": 3,
+   "step": "a",
+   "why": "backflip-madness-steam-gamespark-arctic-level.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+  },
+  {
+   "kind": "picture",
+   "slot": 4,
+   "step": "a",
+   "why": "backflip-madness-steam-gamespark-arctic-level.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+  },
+  {
+   "kind": "picture",
+   "slot": 5,
+   "step": "a",
+   "why": "backflip-madness-steam-gamespark-arctic-level.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+  },
+  {
+   "kind": "picture",
+   "slot": 2,
+   "step": "a",
+   "why": "backflip-madness-steam-gamespark-arctic-level.mp4 at 6.68 s: moved off a repeated moment (respread)"
+  },
+  {
+   "kind": "picture",
+   "slot": 3,
+   "step": "a",
+   "why": "backflip-madness-steam-gamespark-arctic-level.mp4 at 8.67 s: moved off a repeated moment (respread)"
+  },
+  {
+   "kind": "picture",
+   "slot": 4,
+   "step": "a",
+   "why": "backflip-madness-steam-gamespark-trailer.mp4 at 0.3 s: moved off a repeated moment (respread)"
+  },
+  {
+   "kind": "picture",
+   "slot": 5,
+   "step": "a",
+   "why": "backflip-madness-steam-gamespark-trailer.mp4 at 18.02 s: moved off a repeated moment (respread)"
+  },
+  {
+   "kind": "picture",
+   "slot": 0,
+   "step": "b",
+   "why": "blocked (end slate): moved to backflip-madness-steam-gamespark-trailer.mp4 at 2.42 s (evenly spaced)"
+  },
+  {
+   "kind": "text",
+   "slot": "reel",
+   "step": "a",
+   "why": "soft shade under line group(s) [0]: bright footage behind them"
+  },
+  {
+   "kind": "text",
+   "slot": "line 1",
+   "step": "a",
+   "why": "3.6 s of 4.8 s: shot 3 lengthened by 1.33 s"
+  },
+  {
+   "kind": "text",
+   "slot": "line 2",
+   "step": "a",
+   "why": "2.7 s of 2.9 s: shot 5 lengthened by 0.34 s"
+  },
+  {
+   "kind": "sound",
+   "slot": "reel",
+   "step": "d",
+   "why": "audio split not applied (music stem not clean (leftover 37.9% > 5.0%)) on a trailer track under 5 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or "
+  }
+ ],
+ "job_to_pass_min": 6.6,
+ "at": "2026-12-01T07:21:27Z",
+ "findings": [],
+ "notes": [
+  "first frame: shot 0 backflip-madness-steam-gamespark-arctic-level.mp4 starts at 0.0 s, the video at 3.02 s; its first 3.02 s are lost",
+  "length 11.8 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "source quality: backflip-madness-steam-gamespark-trailer.mp4: low bitrate 2.7 Mbps (floor 3.0 Mbps for 1280x720 at 30 fps) (lowbit)",
+  "source quality: shot 0 backflip-madness-steam-gamespark-trailer.mp4 at 2.42 for 3.8 s, enlarged 2.67x: block ratio median 1.07, peak 1.25 (ok)",
+  "source quality: shot 4 backflip-madness-steam-gamespark-trailer.mp4 at 0.3 for 1.67 s, enlarged 2.67x: block ratio median 1.19, peak 1.3 (ok)",
+  "source quality: shot 5 backflip-madness-steam-gamespark-trailer.mp4 at 18.02 for 2.01 s, enlarged 2.67x: block ratio median 1.08, peak 1.26 (ok)",
+  "render_job: audio split: not applied, audio as rendered; reason music stem not clean (leftover 37.9% > 5.0%); music_pct 1.6; leak_pct 37.9; cache {'hit': 0, 'miss': 3}; separate_secs 6.9; secs 9.5",
+  "render_job: audio split fallback: our bed (audio split not applied (music stem not clean (leftover 37.9% > 5.0%)) on a trailer track under 5 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or our bed.); bed:neon_d",
+  "render_job: lifeless: {\"score\": 0.0, \"still_share\": 0.0, \"longest_still\": 0.0, \"cuts_per_10s\": 6.78, \"held_under_text\": 0.0, \"secs\": 11.8, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+ ],
+ "autofixed": [
+  {
+   "where": "shot 0",
+   "rule": "auto_shots",
+   "what": "backflip-madness-steam-gamespark-arctic-level.mp4 at 10.80 s for 3.8 s, focus 0.5"
+  },
+  {
+   "where": "shot 1",
+   "rule": "shot_timing",
+   "what": "trimmed to 1.67 s, the clean part before the scene cut at 4.78 s",
+   "before": [
+    "backflip-madness-steam-gamespark-arctic-level.mp4",
+    3.07,
+    2.2,
+    [
+     [
+      0.0,
+      0.463
+     ],
+     [
+      1.71,
+      0.344
+     ]
+    ]
+   ],
+   "after": [
+    "backflip-madness-steam-gamespark-arctic-level.mp4",
+    3.07,
+    1.67,
+    [
+     [
+      0.0,
+      0.463
+     ],
+     [
+      1.71,
+      0.344
+     ]
+    ]
+   ]
+  },
+  {
+   "where": "shot 1",
+   "rule": "fill",
+   "what": "0.53 s shorter in all: no neighbouring shot stays clean with the time"
+  },
+  {
+   "where": "shot 2",
+   "rule": "shot_timing",
+   "what": "trimmed to 1.67 s, the clean part before the scene cut at 4.78 s",
+   "before": [
+    "backflip-madness-steam-gamespark-arctic-level.mp4",
+    3.07,
+    2.2,
+    [
+     [
+      0.0,
+      0.463
+     ],
+     [
+      1.71,
+      0.344
+     ]
+    ]
+   ],
+   "after": [
+    "backflip-madness-steam-gamespark-arctic-level.mp4",
+    3.07,
+    1.67,
+    [
+     [
+      0.0,
+      0.463
+     ],
+     [
+      1.71,
+      0.344
+     ]
+    ]
+   ]
+  },
+  {
+   "where": "shot 2",
+   "rule": "fill",
+   "what": "0.53 s shorter in all: no neighbouring shot stays clean with the time"
+  },
+  {
+   "where": "shot 3",
+   "rule": "shot_timing",
+   "what": "trimmed to 1.67 s, the clean part before the scene cut at 4.78 s",
+   "before": [
+    "backflip-madness-steam-gamespark-arctic-level.mp4",
+    3.07,
+    2.2,
+    [
+     [
+      0.0,
+      0.463
+     ],
+     [
+      1.71,
+      0.344
+     ]
+    ]
+   ],
+   "after": [
+    "backflip-madness-steam-gamespark-arctic-level.mp4",
+    3.07,
+    1.67,
+    [
+     [
+      0.0,
+      0.463
+     ],
+     [
+      1.71,
+      0.344
+     ]
+    ]
+   ]
+  },
+  {
+   "where": "shot 3",
+   "rule": "fill",
+   "what": "0.53 s shorter in all: no neighbouring shot stays clean with the time"
+  },
+  {
+   "where": "shot 4",
+   "rule": "shot_timing",
+   "what": "trimmed to 1.67 s, the clean part before the scene cut at 4.78 s",
+   "before": [
+    "backflip-madness-steam-gamespark-arctic-level.mp4",
+    3.07,
+    2.2,
+    [
+     [
+      0.0,
+      0.463
+     ],
+     [
+      1.71,
+      0.344
+     ]
+    ]
+   ],
+   "after": [
+    "backflip-madness-steam-gamespark-arctic-level.mp4",
+    3.07,
+    1.67,
+    [
+     [
+      0.0,
+      0.463
+     ],
+     [
+      1.71,
+      0.344
+     ]
+    ]
+   ]
+  },
+  {
+   "where": "shot 4",
+   "rule": "fill",
+   "what": "0.53 s shorter in all: no neighbouring shot stays clean with the time"
+  },
+  {
+   "where": "shot 5",
+   "rule": "shot_timing",
+   "what": "trimmed to 1.67 s, the clean part before the scene cut at 4.78 s",
+   "before": [
+    "backflip-madness-steam-gamespark-arctic-level.mp4",
+    3.07,
+    2.2,
+    [
+     [
+      0.0,
+      0.463
+     ],
+     [
+      1.71,
+      0.344
+     ]
+    ]
+   ],
+   "after": [
+    "backflip-madness-steam-gamespark-arctic-level.mp4",
+    3.07,
+    1.67,
+    [
+     [
+      0.0,
+      0.463
+     ],
+     [
+      1.71,
+      0.344
+     ]
+    ]
+   ]
+  },
+  {
+   "where": "shot 5",
+   "rule": "fill",
+   "what": "0.53 s shorter in all: no neighbouring shot stays clean with the time"
+  }
+ ],
+ "job_sha": "2e5d369b6959c88147d1ddef4530af543197947d",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 720,
+  "max_zoom": 2.67,
+  "lowbit_shots": 3
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/backflip-madness-steam-gamespark-look-1.jpg",
+  "cards/2026-12/backflip-madness-steam-gamespark-look-2.jpg",
+  "cards/2026-12/backflip-madness-steam-gamespark-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:neon_d (trailer sound refused: music stem not clean (leftover 37.9% > 5.0%))",
+ "shot_read": {
+  "secs": 12.0,
+  "files": {
+   "backflip-madness-steam-gamespark-arctic-level.mp4": {
+    "secs": 11.6,
+    "cached": false,
+    "stages": {
+     "decode": 4.5,
+     "autofocus": 11.4,
+     "ocr": 11.4,
+     "smear": 11.4,
+     "scenes": 11.5
+    },
+    "incomplete": null
+   }
+  }
+ },
+ "job_path": "jobs/done/backflip-madness-steam-gamespark.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.18,
+  "fetch": 0.16,
+  "shots": 1.7,
+  "checks": 1.9,
+  "render": 1.51,
+  "after": 0.45,
+  "job": 5.72
+ },
+ "job_after_autofix": {
+  "name": "backflip-madness-steam-gamespark",
+  "story": "2026-12-01-backflip-madness-steam-gamespark",
+  "footage_source": "steam:4251210",
+  "kind_news": "release",
+  "story_class": "trailer",
+  "story_class_why": "kind release",
+  "skin_why": "genre sports: its kit is not built yet (skins.KITS scifi, fantasy)",
+  "built_by": "server-slip",
+  "render_lane": "server",
+  "out": "cards/2026-12/backflip-madness-steam-gamespark-reel-v1.mp4",
+  "split_fallback": "ladder",
+  "footage": [
+   {
+    "file": "backflip-madness-steam-gamespark-arctic-level.mp4",
+    "steam": 4251210,
+    "trailer": "Arctic Level",
+    "start": 0,
+    "seconds": 120,
+    "trailer_id": "4251210"
+   },
+   {
+    "file": "backflip-madness-steam-gamespark-trailer.mp4",
+    "steam": 4251210,
+    "trailer": "Trailer",
+    "start": 0,
+    "seconds": 120,
+    "trailer_id": "4251210"
+   }
+  ],
+  "shots": [
+   [
+    "backflip-madness-steam-gamespark-arctic-level.mp4",
+    10.8,
+    3.8,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "backflip-madness-steam-gamespark-arctic-level.mp4",
+    3.07,
+    1.67,
+    [
+     [
+      0.0,
+      0.463
+     ],
+     [
+      1.71,
+      0.344
+     ]
+    ]
+   ],
+   [
+    "backflip-madness-steam-gamespark-arctic-level.mp4",
+    3.07,
+    1.67,
+    [
+     [
+      0.0,
+      0.463
+     ],
+     [
+      1.71,
+      0.344
+     ]
+    ]
+   ],
+   [
+    "backflip-madness-steam-gamespark-arctic-level.mp4",
+    3.07,
+    1.67,
+    [
+     [
+      0.0,
+      0.463
+     ],
+     [
+      1.71,
+      0.344
+     ]
+    ]
+   ],
+   [
+    "backflip-madness-steam-gamespark-arctic-level.mp4",
+    3.07,
+    1.67,
+    [
+     [
+      0.0,
+      0.463
+     ],
+     [
+      1.71,
+      0.344
+     ]
+    ]
+   ],
+   [
+    "backflip-madness-steam-gamespark-arctic-level.mp4",
+    3.07,
+    1.67,
+    [
+     [
+      0.0,
+      0.463
+     ],
+     [
+      1.71,
+      0.344
+     ]
+    ]
+   ]
+  ],
+  "lines": [
+   [
+    1,
+    3,
+    [
+     [
+      "وتضم النسخة 9 مراحل كلاسيكية\nومرحلتين جديدتين بطابع المصانع،",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    4,
+    5,
+    [
+     [
+      "مع مرحلتين إضافيتين\nقبل نهاية 2026",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    5,
+    "المصدر: Game*Spark · اللقطات: صفحة اللعبة على Steam",
+    {
+     "size": 36,
+     "band": true
+    }
+   ]
+  ],
+  "spoken": "ذكر موقع غيم سبارك (Game*Spark) أن لعبة Backflip Madness صدرت على Steam، وهي لعبة قفزات خلفية أصدرها استوديو Gamesoul Studio على الهواتف عام 2012. وتضم النسخة 9 مراحل كلاسيكية ومرحلتين جديدتين بطابع المصانع، مع مرحلتين إضافيتين قبل نهاية 2026.",
+  "headline": "لعبة Backflip Madness\nصدرت على Steam",
+  "label": "تقرير",
+  "game": "Backflip Madness",
+  "game_short": "Backflip Madness",
+  "game_key": "backflip madness",
+  "genre": [
+   "sports"
+  ],
+  "texts": {
+   "instagram": "تقرير: Backflip Madness تصدر على Steam مع مرحلتين جديدتين\n\nذكر موقع غيم سبارك (Game*Spark) أن اللعبة، التي أصدرها استوديو غيم سول (Gamesoul Studio) على الهواتف عام 2012، وصلت إلى Steam بـ9 مراحل كلاسيكية ومرحلتين جديدتين بطابع المصانع.\n\nومن المقرر إضافة مرحلتين أخريين قبل نهاية 2026.\n\nاللقطات من صفحة اللعبة على Steam.\n\nالمصدر: موقع غيم سبارك (Game*Spark).\n\n#ألعاب #أخبار_الألعاب #BackflipMadness #Steam",
+   "x": "تقرير: لعبة القفزات الخلفية Backflip Madness صدرت على Steam بمرحلتين جديدتين بطابع المصانع، بحسب موقع غيم سبارك (Game*Spark).",
+   "threads": "تقرير: Backflip Madness صدرت على Steam.\n\nمراحل 9 كلاسيكية ومرحلتان جديدتان بطابع المصانع، ومرحلتان أخريان قبل نهاية 2026.\n\nالمصدر: موقع غيم سبارك (Game*Spark)"
+  },
+  "source": "موقع غيم سبارك (Game*Spark)، ولقطات من صفحة اللعبة على Steam",
+  "date": "1 Dec 2026",
+  "theme": "playful",
+  "style": null,
+  "template": "trailer",
+  "skin": "house",
+  "cut": false,
+  "track": [
+   "backflip-madness-steam-gamespark-arctic-level.mp4",
+   10.8
+  ],
+  "track_from_first_shot": true,
+  "angle": {
+   "why_now": "Game*Spark reported on 1 Dec 2026 that Backflip Madness (Gamesoul Studio, mobile 2012) is out on Steam with 9 classic and 2 new stages.",
+   "what_it_means_here": "A 2012 mobile backflip stunt game now on Steam with two new factory stages and two more planned this year."
+  },
+  "decision_log": {
+   "source": "server slip build (adv-20261117-server-news-line-editor-model Phase 1)",
+   "template": "trailer: kind release",
+   "skin": "house: genre sports: its kit is not built yet (skins.KITS scifi, fantasy)",
+   "footage": "backflip-madness-steam-gamespark-arctic-level.mp4 from the resolver (steam:4251210)",
+   "shots": "server-picked clean stretches in source order (autoshots)",
+   "music": "the trailer's own sound from the first shot (sound ladder: split, music only, franchise theme, our bed)"
+  },
+  "reel_check": {
+   "source read and first report noted": "yes: Steam store page, Backflip Madness (app 4251210) (https://store.steampowered.com/app/4251210/); first report: Game*Spark, 1 Dec 2026 06:30Z",
+   "not already posted (ledger find)": "yes: ledger.py find recorded in the story file at build",
+   "angle before lines": "yes: angle in the slip",
+   "one spoken paragraph, lines cut from it in order": "yes: slip.beats() keeps every word in order; the text check confirms it",
+   "names match names-ar": "yes: slip.name_flags() run; flags listed on the result for the editor",
+   "release verbs and house rules": "yes: slip.problems() (Arabic first, no em dash, Western digits, hashtags only on Instagram)",
+   "footage first, official": "yes: steam 4251210 from the resolver, decode clean",
+   "credit on every clip": "yes: one credit over every shot",
+   "sound": "yes: trailer sound from the first shot, split per shot on the server",
+   "picture matches the lines": "n/a: shots are picked by the server; the editor reviews the look frames at the ticket"
+  },
+  "names_to_review": [
+   "Gamesoul Studio"
+  ]
+ }
+}
