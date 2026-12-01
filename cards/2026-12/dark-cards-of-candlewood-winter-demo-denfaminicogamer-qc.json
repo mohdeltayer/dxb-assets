@@ -1,0 +1,290 @@
+{
+ "name": "dark-cards-of-candlewood-winter-demo-denfaminicogamer",
+ "out": "cards/2026-12/dark-cards-of-candlewood-winter-demo-denfaminicogamer-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "content",
+   "detail": "shot 2 at 73.11 s: float() argument must be a string or a real number, not 'NoneType'"
+  },
+  {
+   "stage": "content",
+   "detail": "shot 2 at 73.94 s: float() argument must be a string or a real number, not 'NoneType'"
+  },
+  {
+   "stage": "content",
+   "detail": "shot 3 at 51.36 s: float() argument must be a string or a real number, not 'NoneType'"
+  },
+  {
+   "stage": "content",
+   "detail": "shot 3 at 52.18 s: float() argument must be a string or a real number, not 'NoneType'"
+  },
+  {
+   "stage": "content",
+   "detail": "shot 4 at 18.70 s: float() argument must be a string or a real number, not 'NoneType'"
+  },
+  {
+   "stage": "content",
+   "detail": "shot 4 at 19.52 s: float() argument must be a string or a real number, not 'NoneType'"
+  },
+  {
+   "stage": "credit",
+   "detail": "source line ladder: «موقع دينفامي نيكو غيمر (Denfaminicogamer)‏  ·  ‏1 ديسمبر 2026» -> «المصدر: Denfaminicogamer‏  ·  ‏1 ديسمبر 2026» at 32 px (drawn pixels inside x 96 to 910)"
+  },
+  {
+   "stage": "length",
+   "detail": "length 11.6 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them; under 12 s fails: add a beat of footage"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 1,
+   "step": "a",
+   "why": "dark-cards-of-candlewood-winter-demo-denfaminicogamer-reveal-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+  },
+  {
+   "kind": "picture",
+   "slot": 2,
+   "step": "a",
+   "why": "dark-cards-of-candlewood-winter-demo-denfaminicogamer-reveal-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+  },
+  {
+   "kind": "picture",
+   "slot": 3,
+   "step": "a",
+   "why": "dark-cards-of-candlewood-winter-demo-denfaminicogamer-reveal-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+  },
+  {
+   "kind": "picture",
+   "slot": 4,
+   "step": "a",
+   "why": "dark-cards-of-candlewood-winter-demo-denfaminicogamer-reveal-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+  },
+  {
+   "kind": "picture",
+   "slot": 2,
+   "step": "a",
+   "why": "dark-cards-of-candlewood-winter-demo-denfaminicogamer-reveal-trailer.mp4 at 72.28 s: moved off a repeated moment (respread)"
+  },
+  {
+   "kind": "picture",
+   "slot": 3,
+   "step": "a",
+   "why": "dark-cards-of-candlewood-winter-demo-denfaminicogamer-reveal-trailer.mp4 at 50.54 s: moved off a repeated moment (respread)"
+  },
+  {
+   "kind": "picture",
+   "slot": 4,
+   "step": "a",
+   "why": "dark-cards-of-candlewood-winter-demo-denfaminicogamer-reveal-trailer.mp4 at 17.88 s: moved off a repeated moment (respread)"
+  }
+ ],
+ "job_to_pass_min": 6.3,
+ "at": "2026-12-01T10:17:41Z",
+ "findings": [],
+ "notes": [
+  "first frame: shot 0 dark-cards-of-candlewood-winter-demo-denfaminicogamer-reveal-trailer.mp4 starts at 0.0 s, the video at 3.02 s; its first 3.02 s are lost",
+  "length 11.6 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "render_job: audio split: applied; music_pct 85.7; leak_pct 0.0; cache {'hit': 0, 'miss': 6}; separate_secs 7.8; secs 11.4",
+  "render_job: lifeless: {\"score\": 5.9, \"still_share\": 0.087, \"longest_still\": 0.3, \"cuts_per_10s\": 6.09, \"held_under_text\": 0.052, \"secs\": 11.5, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+ ],
+ "autofixed": [
+  {
+   "where": "shot 0",
+   "rule": "auto_shots",
+   "what": "dark-cards-of-candlewood-winter-demo-denfaminicogamer-reveal-trailer.mp4 at 28.21 s for 3.3 s, focus 0.022 (shortened from 3.8 s: no free clean stretch that long)"
+  }
+ ],
+ "job_sha": "263cde47b7fb9be749ee8b6e88a1cd3d5834b54e",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 1.78,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/dark-cards-of-candlewood-winter-demo-denfaminicogamer-look-1.jpg",
+  "cards/2026-12/dark-cards-of-candlewood-winter-demo-denfaminicogamer-look-2.jpg",
+  "cards/2026-12/dark-cards-of-candlewood-winter-demo-denfaminicogamer-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "trailer",
+ "shot_read": {
+  "secs": 41.7,
+  "files": {
+   "dark-cards-of-candlewood-winter-demo-denfaminicogamer-reveal-trailer.mp4": {
+    "secs": 41.7,
+    "cached": false,
+    "stages": {
+     "decode": 18.3,
+     "autofocus": 34.5,
+     "ocr": 34.5,
+     "smear": 41.4,
+     "scenes": 41.6
+    },
+    "incomplete": null
+   }
+  }
+ },
+ "job_path": "jobs/done/dark-cards-of-candlewood-winter-demo-denfaminicogamer.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.17,
+  "fetch": 0.78,
+  "shots": 0.85,
+  "checks": 1.16,
+  "render": 1.72,
+  "after": 0.54,
+  "job": 5.05
+ },
+ "job_after_autofix": {
+  "name": "dark-cards-of-candlewood-winter-demo-denfaminicogamer",
+  "story": "2026-12-01-dark-cards-of-candlewood-winter-demo-denfaminicogamer",
+  "footage_source": "steam:3732830",
+  "kind_news": "date",
+  "story_class": "trailer",
+  "story_class_why": "kind date",
+  "skin_why": "genre rpg",
+  "built_by": "server-slip",
+  "render_lane": "server",
+  "out": "cards/2026-12/dark-cards-of-candlewood-winter-demo-denfaminicogamer-reel-v1.mp4",
+  "split_fallback": "ladder",
+  "footage": [
+   {
+    "file": "dark-cards-of-candlewood-winter-demo-denfaminicogamer-reveal-trailer.mp4",
+    "steam": 3732830,
+    "trailer": "Reveal Trailer",
+    "start": 0,
+    "seconds": 120,
+    "trailer_id": "3732830"
+   }
+  ],
+  "shots": [
+   [
+    "dark-cards-of-candlewood-winter-demo-denfaminicogamer-reveal-trailer.mp4",
+    28.21,
+    3.3,
+    [
+     [
+      0.0,
+      0.022
+     ]
+    ]
+   ],
+   [
+    "dark-cards-of-candlewood-winter-demo-denfaminicogamer-reveal-trailer.mp4",
+    3.07,
+    2.49,
+    null
+   ],
+   [
+    "dark-cards-of-candlewood-winter-demo-denfaminicogamer-reveal-trailer.mp4",
+    3.07,
+    2.49,
+    null
+   ],
+   [
+    "dark-cards-of-candlewood-winter-demo-denfaminicogamer-reveal-trailer.mp4",
+    3.07,
+    2.46,
+    null
+   ],
+   [
+    "dark-cards-of-candlewood-winter-demo-denfaminicogamer-reveal-trailer.mp4",
+    3.07,
+    2.46,
+    null
+   ]
+  ],
+  "lines": [
+   [
+    1,
+    2,
+    [
+     [
+      "وهي لعبة أدوار تجمع\nبين البطاقات القابلة للجمع",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    3,
+    4,
+    [
+     [
+      "وقتال الفرق على طريقة\nألعاب الأدوار اليابانية",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    4,
+    "المصدر: Denfaminicogamer · اللقطات: صفحة اللعبة على Steam",
+    {
+     "size": 32,
+     "band": true
+    }
+   ]
+  ],
+  "spoken": "ذكر موقع دينفامي نيكو غيمر (Denfaminicogamer) أن نسخة تجريبية شتوية من لعبة Dark Cards of Candlewood ستتوفر ابتداءً من 2 ديسمبر. وهي لعبة أدوار تجمع بين البطاقات القابلة للجمع وقتال الفرق على طريقة ألعاب الأدوار اليابانية.",
+  "headline": "نسخة تجريبية شتوية\nمن Candlewood",
+  "label": "تقرير",
+  "game": "Dark Cards of Candlewood",
+  "game_short": "Candlewood",
+  "game_key": "dark cards of candlewood",
+  "genre": [
+   "rpg"
+  ],
+  "texts": {
+   "instagram": "تقرير: نسخة تجريبية شتوية من Dark Cards of Candlewood تبدأ في 2 ديسمبر\n\nذكر موقع دينفامي نيكو غيمر (Denfaminicogamer) أن نسخة تجريبية شتوية من اللعبة ستتوفر ابتداءً من 2 ديسمبر.\n\nوهي لعبة أدوار تجمع بين البطاقات القابلة للجمع وقتال الفرق على طريقة ألعاب الأدوار اليابانية.\n\nاللقطات من صفحة اللعبة على Steam.\n\nالمصدر: موقع دينفامي نيكو غيمر (Denfaminicogamer).\n\n#ألعاب #أخبار_الألعاب #CardGame #Steam",
+   "x": "تقرير: نسخة تجريبية شتوية من لعبة Dark Cards of Candlewood تتوفر ابتداءً من 2 ديسمبر، بحسب موقع دينفامي نيكو غيمر (Denfaminicogamer).",
+   "threads": "تقرير: نسخة تجريبية شتوية من Dark Cards of Candlewood تتوفر ابتداءً من 2 ديسمبر.\n\nلعبة أدوار تجمع بين البطاقات القابلة للجمع وقتال الفرق.\n\nالمصدر: موقع دينفامي نيكو غيمر (Denfaminicogamer)"
+  },
+  "source": "موقع دينفامي نيكو غيمر (Denfaminicogamer)، ولقطات من صفحة اللعبة على Steam",
+  "date": "1 Dec 2026",
+  "theme": "gold",
+  "style": null,
+  "template": "trailer",
+  "skin": "fantasy",
+  "cut": false,
+  "track": [
+   "dark-cards-of-candlewood-winter-demo-denfaminicogamer-reveal-trailer.mp4",
+   0.0
+  ],
+  "track_from_first_shot": true,
+  "angle": {
+   "why_now": "Denfaminicogamer reported on 1 Dec 2026 that the winter demo of Dark Cards of Candlewood arrives on 2 Dec.",
+   "what_it_means_here": "A free demo of a card-collecting RPG with JRPG party combat, starting tomorrow."
+  },
+  "decision_log": {
+   "source": "server slip build (adv-20261117-server-news-line-editor-model Phase 1)",
+   "template": "trailer: kind date",
+   "skin": "fantasy: genre rpg",
+   "footage": "dark-cards-of-candlewood-winter-demo-denfaminicogamer-reveal-trailer.mp4 from the resolver (steam:3732830)",
+   "shots": "server-picked clean stretches in source order (autoshots)",
+   "music": "the trailer's own sound from the first shot (sound ladder: split, music only, franchise theme, our bed)"
+  },
+  "reel_check": {
+   "source read and first report noted": "yes: Steam store page, Dark Cards of Candlewood (app 3732830) (https://store.steampowered.com/app/3732830/); first report: Denfaminicogamer, 1 Dec 2026 08:00Z",
+   "not already posted (ledger find)": "yes: ledger.py find recorded in the story file at build",
+   "angle before lines": "yes: angle in the slip",
+   "one spoken paragraph, lines cut from it in order": "yes: slip.beats() keeps every word in order; the text check confirms it",
+   "names match names-ar": "yes: slip.name_flags() run; flags listed on the result for the editor",
+   "release verbs and house rules": "yes: slip.problems() (Arabic first, no em dash, Western digits, hashtags only on Instagram)",
+   "footage first, official": "yes: steam 3732830 from the resolver, decode clean",
+   "credit on every clip": "yes: one credit over every shot",
+   "sound": "yes: trailer sound from the first shot, split per shot on the server",
+   "picture matches the lines": "n/a: shots are picked by the server; the editor reviews the look frames at the ticket"
+  }
+ }
+}
