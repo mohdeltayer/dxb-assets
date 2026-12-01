@@ -1,10 +1,32 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-01T14:52:09Z",
- "seq": 1071,
+ "generated_at": "2026-12-01T15:15:21Z",
+ "seq": 1072,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 27817,
+   "source": "PlayStation (YouTube)",
+   "source_kind": "youtube",
+   "title": "PlayStation x Doja Cat",
+   "url": "https://www.youtube.com/watch?v=yLHvj0XM2yQ",
+   "published": "2026-12-01T15:00Z",
+   "first_seen": "2026-12-01T15:15:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i2.ytimg.com/vi/yLHvj0XM2yQ/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=yLHvj0XM2yQ"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1072
+  }
+ ],
  "recent": [
   {
    "id": 27737,
@@ -588,74 +610,16 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1027
-  },
-  {
-   "id": 26613,
-   "source": "PlayStation (YouTube)",
-   "source_kind": "youtube",
-   "title": "Where Winds Meet: Beyond - Jiangnan Expansion Announcement Trailer | PS5 Games",
-   "url": "https://www.youtube.com/watch?v=kI9IT2QJX7A",
-   "published": "2026-11-30T15:00Z",
-   "first_seen": "2026-11-30T15:15:04Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i4.ytimg.com/vi/kI9IT2QJX7A/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=kI9IT2QJX7A"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1024
-  },
-  {
-   "id": 26595,
-   "source": "PlayStation Blog",
-   "source_kind": "official",
-   "title": "Where Winds Meet’s Jiangnan expansion launches Dec 25",
-   "url": "https://blog.playstation.com/2026/11/30/where-winds-meets-jiangnan-expansion-launches-dec-25/",
-   "published": "2026-11-30T15:00Z",
-   "first_seen": "2026-11-30T15:05:04Z",
-   "media": [
-    {
-     "type": "video",
-     "url": "https://blog.playstation.com/uploads/2048/11/2c157c5ae722af81b5168a1518100169e2f562c5.mp4"
-    },
-    {
-     "type": "video",
-     "url": "https://blog.playstation.com/uploads/2048/11/c6037d388150ba647be630a5903c90e37888bb40.mp4"
-    },
-    {
-     "type": "image",
-     "url": "https://blog.playstation.com/content/themes/playstation-2018/images/placeholder.svg"
-    },
-    {
-     "type": "image",
-     "url": "https://live.staticflickr.com/65535/55670308700_86996e0640_k.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://live.staticflickr.com/65535/55668894712_9eceaf1f6b_k.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://live.staticflickr.com/65535/55670308710_2a9872cb5f_4k.jpg"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1023
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-01T14:50:14Z",
+  "last_poll_at": "2026-12-01T15:15:14Z",
   "sources_enabled": 101,
   "sources_ok": 99,
   "sources_failing": 1,
   "failed": [
-   "Manga Productions (ValueError: no items found, page changed?, 2x)"
+   "Manga Productions (ValueError: no items found, page changed?, 3x)"
   ]
  }
 }
