@@ -1,0 +1,341 @@
+{
+ "name": "clear-the-snow-steam-launch",
+ "out": "cards/2026-12/clear-the-snow-steam-launch-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "shot gate",
+   "detail": "shot 0 (clear-the-snow-steam-launch-trailer-lear-the-snow.mp4 14.45 s): no character, creature, face or vehicle inside the 9:16 window (ground, sky or wall); re-aim or another stretch (crop fix) subject_empty",
+   "shot": 0
+  },
+  {
+   "stage": "shot gate",
+   "detail": "shot 2 (clear-the-snow-steam-launch-release-trailer.mp4 42.48 s): no character, creature, face or vehicle inside the 9:16 window (ground, sky or wall); re-aim or another stretch (crop fix) subject_empty",
+   "shot": 2
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 0,
+   "step": "a",
+   "why": "drift: kept as a crop, check waived"
+  },
+  {
+   "kind": "picture",
+   "slot": 2,
+   "step": "a",
+   "why": "drift: kept as a crop, check waived"
+  },
+  {
+   "kind": "picture",
+   "slot": "reel",
+   "step": "b",
+   "why": "showcase layout, 16:9 fallback: the subject leaves or is cut by the 9:16 window"
+  },
+  {
+   "kind": "picture",
+   "slot": 3,
+   "step": "a",
+   "why": "blocked (end slate): moved to clear-the-snow-steam-launch-release-trailer.mp4 at 65.67 s (evenly spaced)"
+  }
+ ],
+ "job_to_pass_min": 16.4,
+ "at": "2026-12-01T12:28:49Z",
+ "findings": [],
+ "notes": [
+  "first frame: shot 0 clear-the-snow-steam-launch-release-trailer.mp4 starts at 0.0 s, the video at 1.52 s; its first 1.52 s are lost",
+  "first frame: shot 1 clear-the-snow-steam-launch-release-trailer.mp4 starts at 0.0 s, the video at 1.52 s; its first 1.52 s are lost",
+  "first frame: shot 2 clear-the-snow-steam-launch-release-trailer.mp4 starts at 0.0 s, the video at 1.52 s; its first 1.52 s are lost",
+  "first frame: shot 3 clear-the-snow-steam-launch-release-trailer.mp4 starts at 0.0 s, the video at 1.52 s; its first 1.52 s are lost",
+  "first frame: shot 4 clear-the-snow-steam-launch-release-trailer.mp4 starts at 0.0 s, the video at 1.52 s; its first 1.52 s are lost",
+  "length 12.0 s before the end card (target 12 to 20 s)",
+  "render_job: audio split: applied; music_pct 92.2; leak_pct 0.0; cache {'hit': 0, 'miss': 6}; separate_secs 9.0; secs 13.0",
+  "render_job: lifeless: {\"score\": 11.6, \"still_share\": 0.175, \"longest_still\": 0.9, \"cuts_per_10s\": 2.5, \"held_under_text\": 0.0, \"secs\": 12.0, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+ ],
+ "autofixed": [
+  {
+   "where": "shot 1",
+   "rule": "auto_shots",
+   "what": "clear-the-snow-steam-launch-release-trailer.mp4 at 30.15 s for 2.2 s, focus 0.583"
+  },
+  {
+   "where": "shot 2",
+   "rule": "auto_shots",
+   "what": "clear-the-snow-steam-launch-release-trailer.mp4 at 42.48 s for 2.2 s, focus 0.586"
+  },
+  {
+   "where": "shot 3",
+   "rule": "auto_shots",
+   "what": "clear-the-snow-steam-launch-release-trailer.mp4 at 74.65 s for 2.7 s, focus 0.415"
+  },
+  {
+   "where": "shot 0",
+   "rule": "auto_shots",
+   "what": "clear-the-snow-steam-launch-trailer-lear-the-snow.mp4 at 14.45 s for 3.8 s, focus 0.48 (nothing free in clear-the-snow-steam-launch-release-trailer.mp4)"
+  },
+  {
+   "where": "shot 4",
+   "rule": "auto_shots",
+   "what": "clear-the-snow-steam-launch-trailer-lear-the-snow.mp4 at 33.62 s for 2.7 s, focus 0.737 (nothing free in clear-the-snow-steam-launch-release-trailer.mp4)"
+  },
+  {
+   "where": "shot 4",
+   "rule": "subject_drift",
+   "what": "moved from 33.62 to 33.12 s, the nearest stretch of the same source with the subject inside",
+   "before": [
+    "clear-the-snow-steam-launch-trailer-lear-the-snow.mp4",
+    33.62,
+    2.71,
+    [
+     [
+      0.0,
+      0.737
+     ]
+    ]
+   ],
+   "after": [
+    "clear-the-snow-steam-launch-trailer-lear-the-snow.mp4",
+    33.12,
+    2.71,
+    [
+     [
+      0.0,
+      0.737
+     ]
+    ]
+   ]
+  }
+ ],
+ "job_sha": "551116adec19585571fe0bdb59793b6282afb0bd",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 1.78,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/clear-the-snow-steam-launch-look-1.jpg",
+  "cards/2026-12/clear-the-snow-steam-launch-look-2.jpg",
+  "cards/2026-12/clear-the-snow-steam-launch-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "trailer",
+ "shot_read": {
+  "secs": 49.4,
+  "files": {
+   "clear-the-snow-steam-launch-release-trailer.mp4": {
+    "secs": 24.6,
+    "cached": false,
+    "stages": {
+     "decode": 12.2,
+     "autofocus": 24.3,
+     "ocr": 24.3,
+     "smear": 24.3,
+     "scenes": 24.5
+    },
+    "incomplete": null
+   },
+   "clear-the-snow-steam-launch-trailer-lear-the-snow.mp4": {
+    "secs": 24.9,
+    "cached": false,
+    "stages": {
+     "decode": 9.3,
+     "autofocus": 24.6,
+     "ocr": 24.6,
+     "smear": 24.6,
+     "scenes": 24.9
+    },
+    "incomplete": null
+   }
+  }
+ },
+ "job_path": "jobs/done/clear-the-snow-steam-launch.json",
+ "stage_minutes": {
+  "queue": 9.0,
+  "setup": 0.18,
+  "fetch": 0.34,
+  "shots": 2.21,
+  "checks": 2.22,
+  "render": 1.11,
+  "after": 0.53,
+  "job": 6.42
+ },
+ "job_after_autofix": {
+  "name": "clear-the-snow-steam-launch",
+  "story": "2026-12-01-clear-the-snow-steam-launch",
+  "footage_source": "steam:3601810",
+  "kind_news": "release",
+  "story_class": "trailer",
+  "story_class_why": "kind release",
+  "skin_why": "genre simulation: its kit is not built yet (skins.KITS scifi, fantasy)",
+  "built_by": "server-slip",
+  "render_lane": "server",
+  "out": "cards/2026-12/clear-the-snow-steam-launch-reel-v1.mp4",
+  "split_fallback": "ladder",
+  "footage": [
+   {
+    "file": "clear-the-snow-steam-launch-release-trailer.mp4",
+    "steam": 3601810,
+    "trailer": "Release Trailer",
+    "start": 0,
+    "seconds": 120,
+    "trailer_id": "3601810"
+   },
+   {
+    "file": "clear-the-snow-steam-launch-trailer-lear-the-snow.mp4",
+    "steam": 3601810,
+    "trailer": "Trailer Сlear the Snow",
+    "start": 0,
+    "seconds": 120,
+    "trailer_id": "3601810"
+   }
+  ],
+  "shots": [
+   [
+    "clear-the-snow-steam-launch-trailer-lear-the-snow.mp4",
+    14.45,
+    3.8,
+    [
+     [
+      0.0,
+      0.48
+     ]
+    ]
+   ],
+   [
+    "clear-the-snow-steam-launch-release-trailer.mp4",
+    30.15,
+    2.2,
+    [
+     [
+      0.0,
+      0.583
+     ]
+    ]
+   ],
+   [
+    "clear-the-snow-steam-launch-release-trailer.mp4",
+    42.48,
+    2.2,
+    [
+     [
+      0.0,
+      0.586
+     ]
+    ]
+   ],
+   [
+    "clear-the-snow-steam-launch-release-trailer.mp4",
+    74.65,
+    2.71,
+    [
+     [
+      0.0,
+      0.415
+     ]
+    ]
+   ],
+   [
+    "clear-the-snow-steam-launch-trailer-lear-the-snow.mp4",
+    33.12,
+    2.71,
+    [
+     [
+      0.0,
+      0.737
+     ]
+    ]
+   ]
+  ],
+  "lines": [
+   [
+    1,
+    2,
+    [
+     [
+      "وتستطيع ترقية معداتك",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    3,
+    4,
+    [
+     [
+      "وسعرها 5.59 دولارات بعد خصم\nالإطلاق البالغ 20 بالمئة",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    4,
+    "المصدر: صفحة اللعبة على Steam",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ],
+  "spoken": "صدرت لعبة Clear the Snow على Steam، وهي لعبة تعاونية يزيل فيها حتى أربعة لاعبين الثلوج عن المدينة بالمجارف وآلات نفخ الثلج والمعدات الثقيلة. وتستطيع ترقية معداتك. وسعرها 5.59 دولارات بعد خصم الإطلاق البالغ 20 بالمئة.",
+  "headline": "لعبة Clear the Snow\nصدرت على Steam",
+  "label": "متوفر الآن",
+  "game": "Clear the Snow",
+  "game_short": "Clear the Snow",
+  "game_key": "clear the snow",
+  "genre": [
+   "simulation"
+  ],
+  "texts": {
+   "instagram": "متوفر الآن: Clear the Snow على Steam\n\nصدرت اللعبة التعاونية من استوديو غاردن أوف دريمز (Garden of Dreams)، ويزيل فيها حتى أربعة لاعبين الثلوج عن المدينة بالمجارف وآلات نفخ الثلج والمعدات الثقيلة.\n\nوسعرها 5.59 دولارات بعد خصم الإطلاق البالغ 20 بالمئة.\n\nاللقطات من صفحة اللعبة على Steam.\n\nالمصدر: صفحة اللعبة على Steam.\n\n#ألعاب #أخبار_الألعاب #ClearTheSnow #Steam",
+   "x": "متوفر الآن: Clear the Snow على Steam، لعبة تعاونية يزيل فيها حتى أربعة لاعبين الثلوج عن المدينة. سعرها 5.59 دولارات بخصم الإطلاق. المصدر: صفحة اللعبة على Steam.",
+   "threads": "متوفر الآن: Clear the Snow على Steam.\n\nلعبة تعاونية لإزالة الثلوج مع أصدقائك، وسعرها 5.59 دولارات بخصم الإطلاق.\n\nالمصدر: صفحة اللعبة على Steam"
+  },
+  "source": "صفحة اللعبة على Steam",
+  "date": "30 Nov 2026",
+  "theme": "stylized",
+  "style": null,
+  "template": "trailer",
+  "skin": "house",
+  "cut": false,
+  "track": [
+   "clear-the-snow-steam-launch-trailer-lear-the-snow.mp4",
+   14.45
+  ],
+  "track_from_first_shot": true,
+  "angle": {
+   "why_now": "Clear the Snow, a co-op snow-clearing game by Garden of Dreams, launched on Steam on 30 Nov 2026 at a 20 percent launch discount.",
+   "what_it_means_here": "Up to four players clear a city of snow with shovels, snow blowers and heavy machinery, and upgrade their gear."
+  },
+  "decision_log": {
+   "source": "server slip build (adv-20261117-server-news-line-editor-model Phase 1)",
+   "template": "trailer: kind release",
+   "skin": "house: genre simulation: its kit is not built yet (skins.KITS scifi, fantasy)",
+   "footage": "clear-the-snow-steam-launch-release-trailer.mp4 from the resolver (steam:3601810)",
+   "shots": "server-picked clean stretches in source order (autoshots)",
+   "music": "the trailer's own sound from the first shot (sound ladder: split, music only, franchise theme, our bed)"
+  },
+  "reel_check": {
+   "source read and first report noted": "yes: Steam store page, Clear the Snow (app 3601810): released 30 Nov 2026, 20% launch discount; 4Gamer report 1 Dec 2026 (https://store.steampowered.com/app/3601810/); first report: Steam store page and 4Gamer, 1 Dec 2026 10:48Z",
+   "not already posted (ledger find)": "yes: ledger.py find recorded in the story file at build",
+   "angle before lines": "yes: angle in the slip",
+   "one spoken paragraph, lines cut from it in order": "yes: slip.beats() keeps every word in order; the text check confirms it",
+   "names match names-ar": "yes: slip.name_flags() run; flags listed on the result for the editor",
+   "release verbs and house rules": "yes: slip.problems() (Arabic first, no em dash, Western digits, hashtags only on Instagram)",
+   "footage first, official": "yes: steam 3601810 from the resolver, decode clean",
+   "credit on every clip": "yes: one credit over every shot",
+   "sound": "yes: trailer sound from the first shot, split per shot on the server",
+   "picture matches the lines": "n/a: shots are picked by the server; the editor reviews the look frames at the ticket"
+  }
+ }
+}
