@@ -226,10 +226,16 @@ never a refusal; the Reel ships.
 **New default Reel layout: opening card, then the trailer at 16:9** (Mohammad, 1 Dec 2026: 9:16 cropping is hit and
 miss). Replaces "fill is the default, band is the exception" (7 Nov) for trailer and footage Reels once Mohammad has
 looked at the three samples on the board; until then it is opt-in per job and nothing else changes.
-1. Opening card, about 2 s, full screen 9:16 (`templates/opener.py`, job key `"opener"`): the news kind in large type
-   over the game («عرض جديد / Professor Layton», «موعد الإصدار»، «تحديث مجاني»، «تأجيل»، «متوفر الآن»، «تقرير»), on a frame
-   of the news itself (the new trailer or the item the story is about), cropped 9:16 to its subject; never generic or
-   unrelated art. Its first frame is the grid cover. Sound: the trailer's own, running on into the Reel.
+1. Opening card, about 2 s (`templates/opener.py`, job key `"opener"`; final look, Mohammad, 1 Dec 2026, after two
+   mockups): a frame of the news itself (the new trailer or the item the story is about) fills the whole 9:16 screen edge
+   to edge, cropped to its subject; never generic or unrelated art, and no solid indigo ground or band over it. The text
+   sits straight on the picture in our colours: the news-kind line large in the theme accent («عرض جديد»، «موعد الإصدار»،
+   «تحديث مجاني»، «تأجيل»، «متوفر الآن»، «تقرير»), the game and the key fact in ink white under it («من Professor Layton»،
+   «للعبة Xenoblade Chronicles 3»، «على Switch في 17 ديسمبر»), the chip in azure, the play mark and a short source line;
+   only a soft dark shadow and a light gradient behind the text. Every line opens on an Arabic word; all text inside the
+   3:4 grid window and clear of the Reels icon corner. Before the encode the frame behind the text is measured (mean
+   brightness and spread): a bright or busy frame gets a stronger shadow, and one too bright moves to another frame from
+   the same trailer. The first frame is the grid cover; the sound is the trailer's own, running on into the Reel.
 2. Then the trailer at 16:9, full width, uncropped, in the middle, its own sound (the showcase box). Above it the chip and
    headline for the whole Reel. Below it the story as whole sentences, two to three full lines a block, each block up long
    enough to read once (`"story_blocks": true`, `"showcase_rows": 3`); the source and credit line under the text.

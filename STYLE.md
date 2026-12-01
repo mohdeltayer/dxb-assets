@@ -1047,8 +1047,11 @@ server fixes, every slot on the picture start, were written back to main) and it
 
 ## New default Reel layout (Mohammad, 1 Dec 2026; samples first, default after his look)
 
-- Trailer and footage Reels open on a 2 s full-screen card: the news kind in large type over the game, on a frame of the
-  news itself cropped to its subject. It is the grid cover.
+- Trailer and footage Reels open on a 2 s card: a frame of the news itself fills the screen edge to edge (no band over it);
+  on it, in our colours, the news kind large in the theme accent, «للعبة …» or «من …» and the key fact in white, the azure
+  chip, the play mark and a short source line, with only a soft shadow behind the text. Inside the 3:4 grid window, clear
+  of the Reels icon corner; a frame too bright or busy behind the text gets a stronger shadow or another frame. It is the
+  grid cover.
 - Then the trailer at 16:9, full width, uncropped, its own sound. Chip and headline above for the whole Reel; below it the
   story as whole sentences, two to three lines a block, each up long enough to read; source and credit under it.
 - Bands are designed (house indigo or the game's skin colours with the wave lines), never a blurred copy of the clip.
