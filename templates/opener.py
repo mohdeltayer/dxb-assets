@@ -257,10 +257,12 @@ def build(job, upath, video, resolved=None):
                '-video_track_timescale', str(int(v.get('time_base', '1/15360').split('/')[1])),
                '-c:a', 'aac', '-b:a', '192k', '-ar', str(ar), '-ac', str(ch), f'{tmp}/opener.mp4']
         subprocess.run(cmd, check=True)
-        lst = f'{tmp}/list.txt'
-        open(lst, 'w').write(f"file '{tmp}/opener.mp4'\nfile '{os.path.abspath(video)}'\n")
-        subprocess.run(['ffmpeg', '-nostdin', '-y', '-v', 'error', '-f', 'concat', '-safe', '0', '-i', lst, '-c', 'copy',
-                        '-movflags', '+faststart', f'{tmp}/joined.mp4'], check=True)
+        # joined with the concat filter, one encode: a stream-copy join wrote non-monotonic timestamps (Dead Ride, 1 Dec)
+        subprocess.run(['ffmpeg', '-nostdin', '-y', '-v', 'error', '-i', f'{tmp}/opener.mp4', '-i', os.path.abspath(video),
+                        '-filter_complex', f'[0:v]fps={fps:.3f},setsar=1[v0];[1:v]fps={fps:.3f},setsar=1[v1];'
+                        f'[0:a]aresample={ar}[a0];[1:a]aresample={ar}[a1];[v0][a0][v1][a1]concat=n=2:v=1:a=1[v][a]',
+                        '-map', '[v]', '-map', '[a]', '-c:v', 'libx264', *reel.FINAL_ENC, '-pix_fmt', 'yuv420p',
+                        '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', f'{tmp}/joined.mp4'], check=True)
         shutil.move(f'{tmp}/joined.mp4', video)
     finally:
         shutil.rmtree(tmp, ignore_errors=True)

@@ -409,12 +409,14 @@ def story_blocks(job):
         if len(ls) <= 3:
             blocks.append('\n'.join(ls))
             continue
-        commas = [m.start() for m in re.finditer('،', t) if 15 < m.start() < len(t) - 15]
-        if commas:
-            cut = min(commas, key=lambda i: abs(i - len(t) / 2))
+        good = [m.start() for m in re.finditer('،', t)
+                if len(_block_lines(t[:m.start() + 1])) >= 2 and 2 <= len(_block_lines(t[m.start() + 1:])) <= 3]
+        if good:                                 # a comma that leaves two full lines either side
+            cut = min(good, key=lambda i: abs(i - len(t) / 2))
             head, tail = t[:cut + 1].strip(), t[cut + 1:].strip()
-        else:
-            head, tail = ' '.join(ls[:2]), ' '.join(ls[2:])
+        else:                                    # else the lines split evenly (2 + 2, 2 + 3)
+            half = len(ls) // 2
+            head, tail = ' '.join(ls[:half]), ' '.join(ls[half:])
         todo[:0] = [head, tail]
     k = 0                                         # a block of one line joins a neighbour when the two fit in three
     while k < len(blocks):
@@ -2185,7 +2187,12 @@ def run(job, draft=False):
     snd, snd_label = sound_for(job, out, draft)
     print(f'render_job: sound: {snd_label}', flush=True)
     shot_list = shots(job, draft)
-    done = reel.reel(shot_list, job['headline'], job['label'], place(job), job['source'], job['date'], out,
+    new_layout = int(job.get('showcase_rows') or 2) >= 3 and job.get('layout') == 'showcase'
+    if new_layout:                              # the opening card is the grid tile, so the body's chip row needs no drop
+        keep_top = reel.HEAD_TOP                # for the Reels icon: the full-width trailer fits (1 Dec 2026)
+        reel.HEAD_TOP = keep_top - reel.CHIP_DROP
+    try:
+      done = reel.reel(shot_list, job['headline'], job['label'], place(job), job['source'], job['date'], out,
                      theme=job['theme'], style=style, sound=snd, country=job.get('country'),
                      head_size=job.get('head_size', reel.HEAD_SIZE), draft=draft, track=tup(job.get('track')), cut=job.get('cut', False),
                      credits=[tuple(c) for c in job['credits']] if job.get('credits') else None,
@@ -2197,6 +2204,9 @@ def run(job, draft=False):
                      page=page_moves(job, _starts(job)[0]) if job.get('page_motion') else None,   # storybook (B8)
                      showcase=showcase_of(job), showcase_fit=job.get('showcase_fit'), showcase_bg=job.get('showcase_bg', 'blur'),   # trailer at its own width between the bands (9 Nov 2026)
                      showcase_rows=int(job.get('showcase_rows') or 2))   # 3: whole-sentence story blocks (1 Dec 2026)
+    finally:
+        if new_layout:
+            reel.HEAD_TOP = keep_top
     video = done[0] if isinstance(done, (list, tuple)) else done
     if job.get('persist') and not draft:
         persist_overlay(job, video, out)
