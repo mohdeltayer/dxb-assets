@@ -1,6 +1,6 @@
 {
  "name": "monster-hunter-wilds-ps5-coupon-80-off-famitsu",
- "out": "cards/2026-12/monster-hunter-wilds-ps5-coupon-80-off-famitsu-reel-v1.mp4",
+ "out": "cards/2026-12/monster-hunter-wilds-ps5-coupon-80-off-famitsu-reel-v2.mp4",
  "verdict": "pass",
  "warnings": [
   {
@@ -15,7 +15,7 @@
   },
   {
    "stage": "headline",
-   "detail": "headline too long for 2 lines at 72 px; set at 68 px on 2 lines (cut it to a few words next time): خصم 80 بالمئة على\nلعبة Monster Hunter Wilds"
+   "detail": "headline too long for 2 lines at 72 px; set at 68 px on 3 lines (cut it to a few words next time): لعبة Monster Hunter Wilds\nكوبون خصم 80 بالمئة\nلمشتري PS5 في اليابان"
   },
   {
    "stage": "length",
@@ -23,18 +23,6 @@
   }
  ],
  "ladder": [
-  {
-   "kind": "picture",
-   "slot": 2,
-   "step": "a",
-   "why": "monster-hunter-wilds-ps5-coupon-80-off-famitsu-08-mhwilds-tu4-5-multi-en-us-esrb-1080p.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
-  },
-  {
-   "kind": "picture",
-   "slot": 3,
-   "step": "a",
-   "why": "monster-hunter-wilds-ps5-coupon-80-off-famitsu-08-mhwilds-tu4-5-multi-en-us-esrb-1080p.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
-  },
   {
    "kind": "picture",
    "slot": 0,
@@ -60,26 +48,27 @@
    "why": "audio split not applied (music only 35.0% of the track (< 40.0%)) on a trailer track under 2 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or our b"
   }
  ],
- "job_to_pass_min": 12.4,
- "at": "2026-12-01T05:24:14Z",
+ "job_to_pass_min": 3.9,
+ "at": "2026-12-01T05:51:18Z",
  "findings": [],
  "notes": [
-  "first frame: shot 0 monster-hunter-wilds-ps5-coupon-80-off-famitsu-08-mhwilds-tu4-5-multi-en-us-esrb-1080p.mp4 starts at 0.0 s, the video at 3.02 s; its first 3.02 s are lost",
   "length 11.2 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
-  "render_job: audio split: not applied, audio as rendered; reason music only 35.0% of the track (< 40.0%); music_pct 35.0; leak_pct 4.0; cache {'hit': 0, 'miss': 4}; separate_secs 4.8; secs 7.0",
+  "render_job: audio split: not applied, audio as rendered; reason music only 35.0% of the track (< 40.0%); music_pct 35.0; leak_pct 4.0; cache {'hit': 4, 'miss': 0}; separate_secs 2.6; secs 3.6",
   "smear check: exempt 2.40 to 8.60 s (our own cards)",
-  "render_job: lifeless: {\"score\": 12.3, \"still_share\": 0.153, \"longest_still\": 1.3, \"cuts_per_10s\": 8.11, \"held_under_text\": 0.0, \"secs\": 11.1, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}",
-  "estimate: headline: 25 characters on one line with a Latin name: about 22 fit; cut or rebreak (estimate; the server font check is final)"
+  "render_job: lifeless: {\"score\": 12.7, \"still_share\": 0.162, \"longest_still\": 1.3, \"cuts_per_10s\": 8.11, \"held_under_text\": 0.0, \"secs\": 11.1, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}",
+  "estimate: headline: 3 lines: the live path sets three lines at 60 px (estimate)"
  ],
  "autofixed": [
   {
-   "where": "shot 0",
-   "rule": "auto_shots",
-   "what": "monster-hunter-wilds-ps5-coupon-80-off-famitsu-08-mhwilds-tu4-5-multi-en-us-esrb-1080p.mp4 at 16.00 s for 3.8 s, focus 0.527"
+   "where": "headline",
+   "rule": "text",
+   "what": "game name put in the headline",
+   "before": "كوبون خصم 80 بالمئة\nلمشتري PS5 في اليابان",
+   "after": "لعبة Monster Hunter Wilds\nكوبون خصم 80 بالمئة\nلمشتري PS5 في اليابان"
   }
  ],
- "job_sha": "86d454d81e9b3005068845f4bfd6e39fc3b221a3",
- "dispatches": 2,
+ "job_sha": "312ef03b973afe63cc8b35be35f206f205bb602d",
+ "dispatches": 3,
  "source_summary": {
   "min_height": 1080,
   "max_zoom": 1.78,
@@ -94,34 +83,17 @@
  ],
  "person_shown": "n/a",
  "sound": "trailer-music (ladder b: audio split not applied (music only 35.0% of the track (< 40.0%)) on a trailer track under 2 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or our bed.)",
- "shot_read": {
-  "secs": 39.7,
-  "files": {
-   "monster-hunter-wilds-ps5-coupon-80-off-famitsu-08-mhwilds-tu4-5-multi-en-us-esrb-1080p.mp4": {
-    "secs": 39.3,
-    "cached": false,
-    "stages": {
-     "decode": 13.8,
-     "autofocus": 38.9,
-     "ocr": 38.9,
-     "smear": 38.9,
-     "scenes": 39.2
-    },
-    "incomplete": null
-   }
-  }
- },
+ "shot_read": null,
  "job_path": "jobs/done/monster-hunter-wilds-ps5-coupon-80-off-famitsu.json",
  "stage_minutes": {
-  "queue": 6.7,
+  "queue": 0.03,
   "setup": 0.17,
-  "fetch": 1.67,
-  "shots": 0.71,
-  "checks": 0.79,
-  "render": 1.22,
+  "fetch": 0.47,
+  "shots": 0.36,
+  "checks": 0.46,
+  "render": 1.23,
   "after": 0.35,
-  "upload": 0.1,
-  "job": 4.73
+  "job": 2.88
  },
  "job_after_autofix": {
   "name": "monster-hunter-wilds-ps5-coupon-80-off-famitsu",
@@ -133,7 +105,7 @@
   "skin_why": "genre action: its kit is not built yet (skins.KITS scifi, fantasy)",
   "built_by": "server-slip",
   "render_lane": "server",
-  "out": "cards/2026-12/monster-hunter-wilds-ps5-coupon-80-off-famitsu-reel-v1.mp4",
+  "out": "cards/2026-12/monster-hunter-wilds-ps5-coupon-80-off-famitsu-reel-v2.mp4",
   "split_fallback": "ladder",
   "footage": [
    {
@@ -218,7 +190,7 @@
    ]
   ],
   "spoken": "ذكر موقع فاميتسو أن سوني ستطلق في اليابان في 3 ديسمبر حملة تمنح كوبون خصم بنسبة 80 بالمئة على نسخة Monster Hunter Wilds الرقمية على PS5 لمن يشتري جهاز PS5 أو PlayStation Portal. وتستمر الحملة حتى 10 يناير.",
-  "headline": "خصم 80 بالمئة على\nلعبة Monster Hunter Wilds",
+  "headline": "لعبة Monster Hunter Wilds\nكوبون خصم 80 بالمئة\nلمشتري PS5 في اليابان",
   "label": "تقرير",
   "game": "Monster Hunter Wilds",
   "game_short": "Monster Hunter Wilds",
@@ -272,7 +244,7 @@
     "file": "monster-hunter-wilds-ps5-coupon-80-off-famitsu-gfx-figure.png",
     "kind": "fact",
     "value": "80",
-    "label": "المبيعات",
+    "label": "كوبون خصم لمشتري PS5 في اليابان",
     "note": "بالمئة"
    }
   ],
@@ -280,6 +252,10 @@
    "monster-hunter-wilds-ps5-coupon-80-off-famitsu-08-mhwilds-tu4-5-multi-en-us-esrb-1080p.mp4",
    4.0,
    60.0
-  ]
+  ],
+  "rerender": {
+   "reason": "factual_error",
+   "note": "Figure card labels 80 as المبيعات (sales); it is a coupon discount for PS5/PS Portal buyers in Japan, and the headline hides that limit."
+  }
  }
 }
