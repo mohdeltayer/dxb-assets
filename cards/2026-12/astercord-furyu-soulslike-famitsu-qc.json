@@ -1,0 +1,211 @@
+{
+ "name": "astercord-furyu-soulslike-famitsu",
+ "out": "cards/2026-12/astercord-furyu-soulslike-famitsu-reel-v2.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "shot scan",
+   "detail": "footage scan stopped at its cap (180 s); shots as written, automatic slots from the footage library or evenly spaced"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 1,
+   "step": "a",
+   "why": "astercord-announcement.mp4: shot ended before the first video frame (2.69 s); moved to 2.74 s"
+  },
+  {
+   "kind": "picture",
+   "slot": 2,
+   "step": "a",
+   "why": "astercord-announcement.mp4: shot ended before the first video frame (2.69 s); moved to 2.74 s"
+  },
+  {
+   "kind": "picture",
+   "slot": 3,
+   "step": "a",
+   "why": "astercord-announcement.mp4: shot ended before the first video frame (2.69 s); moved to 2.74 s"
+  },
+  {
+   "kind": "picture",
+   "slot": 4,
+   "step": "a",
+   "why": "astercord-announcement.mp4: shot ended before the first video frame (2.69 s); moved to 2.74 s"
+  },
+  {
+   "kind": "picture",
+   "slot": 5,
+   "step": "a",
+   "why": "astercord-announcement.mp4: shot ended before the first video frame (2.69 s); moved to 2.74 s"
+  },
+  {
+   "kind": "picture",
+   "slot": 6,
+   "step": "a",
+   "why": "astercord-announcement.mp4: shot ended before the first video frame (2.69 s); moved to 2.74 s"
+  },
+  {
+   "kind": "picture",
+   "slot": 7,
+   "step": "a",
+   "why": "astercord-announcement.mp4: shot ended before the first video frame (2.69 s); moved to 2.74 s"
+  },
+  {
+   "kind": "picture",
+   "slot": 8,
+   "step": "a",
+   "why": "astercord-announcement.mp4: shot ended before the first video frame (2.69 s); moved to 2.74 s"
+  },
+  {
+   "kind": "picture",
+   "slot": 0,
+   "step": "a",
+   "why": "astercord-announcement.mp4 at 44.79 s for 3.8 s: no clean stretch read, evenly spaced crop"
+  },
+  {
+   "kind": "picture",
+   "slot": "reel",
+   "step": "b",
+   "why": "showcase layout, 16:9 fallback: the shot scan found no clean stretch before its cap"
+  },
+  {
+   "kind": "picture",
+   "slot": "reel",
+   "step": "a",
+   "why": "scan cap: 1 automatic slot(s) from the library or evenly spaced"
+  },
+  {
+   "kind": "picture",
+   "slot": 2,
+   "step": "a",
+   "why": "astercord-announcement.mp4 at 75.86 s: moved off a repeated moment (respread)"
+  },
+  {
+   "kind": "picture",
+   "slot": 3,
+   "step": "a",
+   "why": "astercord-announcement.mp4 at 24.89 s: moved off a repeated moment (respread)"
+  },
+  {
+   "kind": "picture",
+   "slot": 4,
+   "step": "a",
+   "why": "astercord-announcement.mp4 at 61.29 s: moved off a repeated moment (respread)"
+  },
+  {
+   "kind": "picture",
+   "slot": 5,
+   "step": "a",
+   "why": "astercord-announcement.mp4 at 13.96 s: moved off a repeated moment (respread)"
+  },
+  {
+   "kind": "picture",
+   "slot": 6,
+   "step": "a",
+   "why": "astercord-announcement.mp4 at 68.58 s: moved off a repeated moment (respread)"
+  },
+  {
+   "kind": "picture",
+   "slot": 7,
+   "step": "a",
+   "why": "astercord-announcement.mp4 at 54.01 s: moved off a repeated moment (respread)"
+  },
+  {
+   "kind": "picture",
+   "slot": 8,
+   "step": "a",
+   "why": "astercord-announcement.mp4 at 39.45 s: moved off a repeated moment (respread)"
+  },
+  {
+   "kind": "text",
+   "slot": "reel",
+   "step": "a",
+   "why": "soft shade under line group(s) [0]: bright footage behind them"
+  },
+  {
+   "kind": "text",
+   "slot": "line 1",
+   "step": "a",
+   "why": "1.5 s of 3.1 s: shot 1 lengthened by 1.69 s"
+  },
+  {
+   "kind": "text",
+   "slot": "line 2",
+   "step": "a",
+   "why": "1.5 s of 2.2 s: shot 2 lengthened by 0.75 s"
+  },
+  {
+   "kind": "text",
+   "slot": "line 3",
+   "step": "a",
+   "why": "3.4 s of 4.6 s: shot 4 lengthened by 1.39 s"
+  },
+  {
+   "kind": "text",
+   "slot": "line 4",
+   "step": "a",
+   "why": "3.4 s of 4.0 s: shot 6 lengthened by 0.75 s"
+  },
+  {
+   "kind": "text",
+   "slot": "line 5",
+   "step": "a",
+   "why": "3.8 s of 4.6 s: shot 8 lengthened by 0.92 s"
+  }
+ ],
+ "job_to_pass_min": 8.4,
+ "at": "2026-12-01T15:50:49Z",
+ "findings": [],
+ "notes": [
+  "first frame: shot 0 astercord-announcement.mp4 starts at 0.0 s, the video at 2.69 s; its first 2.69 s are lost",
+  "length 23.7 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "render_job: audio split: applied; music_pct 62.7; leak_pct 0.1; cache {'hit': 0, 'miss': 5}; separate_secs 9.7; secs 14.5",
+  "render_job: lifeless: {\"score\": 15.1, \"still_share\": 0.178, \"longest_still\": 1.7, \"cuts_per_10s\": 4.24, \"held_under_text\": 0.0, \"secs\": 23.6, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+ ],
+ "autofixed": [],
+ "job_sha": "c4c7caaee1b8fb3b2d4c871dfa1c147a4a9a17e2",
+ "dispatches": 3,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 2.35,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/astercord-furyu-soulslike-famitsu-look-1.jpg",
+  "cards/2026-12/astercord-furyu-soulslike-famitsu-look-2.jpg",
+  "cards/2026-12/astercord-furyu-soulslike-famitsu-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "trailer",
+ "shot_read": {
+  "secs": 29.5,
+  "files": {
+   "astercord-announcement.mp4": {
+    "secs": 29.1,
+    "cached": false,
+    "stages": {
+     "decode": 11.3,
+     "autofocus": 27.6,
+     "ocr": 27.6,
+     "smear": 28.4,
+     "scenes": 29.0
+    },
+    "incomplete": null
+   }
+  }
+ },
+ "job_path": "jobs/done/astercord-furyu-soulslike-famitsu.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.2,
+  "fetch": 0.19,
+  "shots": 3.14,
+  "checks": 0.34,
+  "render": 2.85,
+  "after": 0.88,
+  "job": 7.42
+ }
+}
