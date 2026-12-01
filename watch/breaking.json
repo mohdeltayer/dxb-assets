@@ -1,10 +1,66 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-01T17:00:18Z",
- "seq": 1081,
+ "generated_at": "2026-12-01T17:10:18Z",
+ "seq": 1082,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 27986,
+   "source": "Nintendo US",
+   "source_kind": "page",
+   "title": "12/01/26 See a boulder side of Kirby in the latest trailer for Kirby and the World Beyond Something strange is happening on Planet Popstar. It’ll be up to Kirby",
+   "url": "https://www.nintendo.com/us/whatsnew/see-a-boulder-side-of-kirby-in-the-latest-trailer-for-kirby-and-the-world-beyond/",
+   "published": null,
+   "first_seen": "2026-12-01T17:10:14Z",
+   "media": [],
+   "breaking_source": true,
+   "breaking_seq": 1082
+  },
+  {
+   "id": 27988,
+   "source": "PlayStation (YouTube)",
+   "source_kind": "youtube",
+   "title": "Warhounds - Announcement Trailer | PS5 Games",
+   "url": "https://www.youtube.com/watch?v=iC5lxpj5w_E",
+   "published": "2026-12-01T17:00Z",
+   "first_seen": "2026-12-01T17:10:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i2.ytimg.com/vi/iC5lxpj5w_E/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=iC5lxpj5w_E"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1082
+  },
+  {
+   "id": 27989,
+   "source": "Xbox (YouTube)",
+   "source_kind": "youtube",
+   "title": "Agent Spider Gameplay Trailer | Invincible VS",
+   "url": "https://www.youtube.com/watch?v=AiWkCJMvTwY",
+   "published": "2026-12-01T17:00Z",
+   "first_seen": "2026-12-01T17:10:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i2.ytimg.com/vi/AiWkCJMvTwY/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=AiWkCJMvTwY"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1082
+  }
+ ],
+ "recent": [
   {
    "id": 27967,
    "source": "Xbox Wire",
@@ -29,9 +85,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1081
-  }
- ],
- "recent": [
+  },
   {
    "id": 27917,
    "source": "PlayStation (YouTube)",
@@ -781,7 +835,7 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-01T17:00:14Z",
+  "last_poll_at": "2026-12-01T17:10:14Z",
   "sources_enabled": 101,
   "sources_ok": 101,
   "sources_failing": 0,
