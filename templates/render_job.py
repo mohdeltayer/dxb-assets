@@ -2052,6 +2052,9 @@ def run(job, draft=False):
         raise SystemExit(f'render_job: fact flag in the brief: {SG_.fact_flag(job)}')
     reel.CLEAN_MAP = job.get('clean_map')       # pre-render map (templates/prerender.py); None changes nothing
     quality(job)
+    if job.get('person'):                       # people plate fix (1 Dec 2026): a name or no plate, before the photo is fetched
+        import personfix as PF
+        SG_.guarded('person plate', PF.fix, job)
     for item in job.get('footage', []):
         fetch(item)
     gfx(job)

@@ -225,8 +225,16 @@ def person(slip):
                 who = re.sub(r'^(?:غادرت|غادر|قال|قالت|أكد|أكدت|انضم|انضمت|أن|إن)\s+', '', mb.group(1).strip())
                 if who and re.match(r'[\u0621-\u064A]', who) and who.split()[0] not in ('أن', 'إن', 'التي', 'الذي'):
                     return {'name': who, 'role': role}
-            return {'name': role, 'role': ''}
-    return None
+            break                       # a role with no name next to it: look for the person the story names (below)
+        else:
+            continue
+        break
+    import personfix as PF              # people plate fix (Mohammad, 1 Dec 2026): never a role-only plate
+    found = PF.find(text, list(slip.get('companies') or []) + [slip.get('game'), slip.get('game_short')])
+    if found:                           # «كازوهيسا وادا (Kazuhisa Wada)، المنتج الإبداعي...»
+        p = found[0]
+        return {'name': PF.house(p), 'role': PF.role_after(text, p['latin']), 'latin': p['latin']}
+    return None                         # no name: no plate; the story's line carries the role
 
 
 # ---------------------------------------------------------------------------------------------- skin by genre

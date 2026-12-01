@@ -66,6 +66,11 @@ def _note(where, rule, what, before=None, after=None):
 def text(job, font=True):
     """Text fixes in place. Returns the list of changes made."""
     n0 = len(LOG)
+    if job.get('person'):                          # people plate fix (Mohammad, 1 Dec 2026): never a role-only plate,
+        import personfix as PF                     # fail-safe on every job, autofix on or off
+        before = json.dumps(job.get('person'), ensure_ascii=False)
+        for c in PF.fix(job):
+            _note('person', 'person', c, before, json.dumps(job.get('person'), ensure_ascii=False))
     if job.get('kind') != 'famitsu':               # drip-fed lines cut again as sentences, every template, breaking
         import linecut as LC                       # included (Mohammad, 23 Nov 2026)
         for c in LC.merge_job(job):
