@@ -1,10 +1,33 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-01T18:00:41Z",
- "seq": 1087,
+ "generated_at": "2026-12-01T18:10:18Z",
+ "seq": 1088,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 28061,
+   "source": "Nintendo of America (YouTube)",
+   "source_kind": "youtube",
+   "title": "Bluey's Happy Snaps – Christmas Update Trailer – Nintendo Switch 2",
+   "url": "https://www.youtube.com/watch?v=aQve3I79ctk",
+   "published": "2026-12-01T18:00Z",
+   "first_seen": "2026-12-01T18:10:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i2.ytimg.com/vi/aQve3I79ctk/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=aQve3I79ctk"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1088
+  }
+ ],
+ "recent": [
   {
    "id": 28034,
    "source": "Xbox Wire",
@@ -33,9 +56,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1087
-  }
- ],
- "recent": [
+  },
   {
    "id": 28033,
    "source": "PlayStation (YouTube)",
@@ -839,7 +860,7 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-01T18:00:14Z",
+  "last_poll_at": "2026-12-01T18:10:14Z",
   "sources_enabled": 101,
   "sources_ok": 99,
   "sources_failing": 0,
