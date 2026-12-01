@@ -205828,5 +205828,339 @@
   "sound": "trailer-music (ladder b: audio split not applied (music only 12.6% of the track (< 40.0%)) on a trailer track under 6 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or our bed.)",
   "footage": true,
   "upload_secs": 13.0
+ },
+ {
+  "name": "hela-of-mice-and-magic-launch-steam-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-01T11:32Z",
+  "stages": {
+   "checks": 6.9,
+   "montage": 36.8,
+   "text": 35.2,
+   "audio": 0.8,
+   "outro": 15.5
+  },
+  "total": 95.3,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-01T11:30Z",
+  "finished_at": "2026-12-01T11:32Z",
+  "render_min": 1.59,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "hela-of-mice-and-magic-launch-steam-narrative-trailer.mp4",
+    "start": 60.52,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24.0,
+    "mbps": 5.84,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 1,
+    "file": "hela-of-mice-and-magic-launch-steam-narrative-trailer.mp4",
+    "start": 3.07,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24.0,
+    "mbps": 5.84,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "hela-of-mice-and-magic-launch-steam-narrative-trailer.mp4",
+    "start": 106.49,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24.0,
+    "mbps": 5.84,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "hela-of-mice-and-magic-launch-steam-narrative-trailer.mp4",
+    "start": 32.94,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24.0,
+    "mbps": 5.84,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 4,
+    "file": "hela-of-mice-and-magic-launch-steam-narrative-trailer.mp4",
+    "start": 82.22,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24.0,
+    "mbps": 5.84,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 5,
+    "file": "hela-of-mice-and-magic-launch-steam-narrative-trailer.mp4",
+    "start": 18.15,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24.0,
+    "mbps": 5.84,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 6,
+    "file": "hela-of-mice-and-magic-launch-steam-narrative-trailer.mp4",
+    "start": 72.27,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24.0,
+    "mbps": 5.84,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 7,
+    "file": "hela-of-mice-and-magic-launch-steam-narrative-trailer.mp4",
+    "start": 42.74,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24.0,
+    "mbps": 5.84,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 8,
+    "file": "hela-of-mice-and-magic-launch-steam-narrative-trailer.mp4",
+    "start": 91.9,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24.0,
+    "mbps": 5.84,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 9,
+    "file": "hela-of-mice-and-magic-launch-steam-narrative-trailer.mp4",
+    "start": 52.55,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24.0,
+    "mbps": 5.84,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 1.78,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": true,
+   "tool": "cocktail-fork",
+   "clean": true,
+   "separate_secs": 3.8,
+   "audio_secs": 60.2,
+   "music_pct": 27.7,
+   "leak_pct": 0.7,
+   "thresholds": {
+    "leak_max_pct": 5.0,
+    "music_min_pct": 40.0
+   },
+   "cache": {
+    "hit": 8,
+    "miss": 0
+   },
+   "effects_shots": 0,
+   "mix_secs": 1.3,
+   "secs": 6.1,
+   "ladder": "b",
+   "step_a": {
+    "applied": false,
+    "tool": "cocktail-fork",
+    "clean": false,
+    "separate_secs": 11.9,
+    "audio_secs": 60.2,
+    "music_pct": 27.7,
+    "leak_pct": 0.7,
+    "thresholds": {
+     "leak_max_pct": 5.0,
+     "music_min_pct": 40.0
+    },
+    "cache": {
+     "hit": 0,
+     "miss": 8
+    },
+    "reason": "music only 27.7% of the track (< 40.0%)",
+    "secs": 16.4
+   }
+  },
+  "lifeless": {
+   "score": 27.7,
+   "still_share": 0.153,
+   "longest_still": 1.4,
+   "cuts_per_10s": 0.0,
+   "held_under_text": 0.0,
+   "secs": 21.5,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 33.2,
+   "shots": 132.4,
+   "checks": 139.6,
+   "render": 176.5,
+   "after": 59.6
+  },
+  "softgate": {
+   "warnings": 0,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 1,
+     "step": "a",
+     "why": "hela-of-mice-and-magic-launch-steam-narrative-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 2,
+     "step": "a",
+     "why": "hela-of-mice-and-magic-launch-steam-narrative-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 3,
+     "step": "a",
+     "why": "hela-of-mice-and-magic-launch-steam-narrative-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "a",
+     "why": "hela-of-mice-and-magic-launch-steam-narrative-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 5,
+     "step": "a",
+     "why": "hela-of-mice-and-magic-launch-steam-narrative-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 6,
+     "step": "a",
+     "why": "hela-of-mice-and-magic-launch-steam-narrative-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 7,
+     "step": "a",
+     "why": "hela-of-mice-and-magic-launch-steam-narrative-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 8,
+     "step": "a",
+     "why": "hela-of-mice-and-magic-launch-steam-narrative-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 9,
+     "step": "a",
+     "why": "hela-of-mice-and-magic-launch-steam-narrative-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 2,
+     "step": "a",
+     "why": "hela-of-mice-and-magic-launch-steam-narrative-trailer.mp4 at 106.49 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "picture",
+     "slot": 3,
+     "step": "a",
+     "why": "hela-of-mice-and-magic-launch-steam-narrative-trailer.mp4 at 32.94 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "a",
+     "why": "hela-of-mice-and-magic-launch-steam-narrative-trailer.mp4 at 82.22 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "picture",
+     "slot": 5,
+     "step": "a",
+     "why": "hela-of-mice-and-magic-launch-steam-narrative-trailer.mp4 at 18.15 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "picture",
+     "slot": 6,
+     "step": "a",
+     "why": "hela-of-mice-and-magic-launch-steam-narrative-trailer.mp4 at 72.27 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "picture",
+     "slot": 7,
+     "step": "a",
+     "why": "hela-of-mice-and-magic-launch-steam-narrative-trailer.mp4 at 42.74 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "picture",
+     "slot": 8,
+     "step": "a",
+     "why": "hela-of-mice-and-magic-launch-steam-narrative-trailer.mp4 at 91.9 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "picture",
+     "slot": 9,
+     "step": "a",
+     "why": "hela-of-mice-and-magic-launch-steam-narrative-trailer.mp4 at 52.55 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "sound",
+     "slot": "reel",
+     "step": "b",
+     "why": "audio split not applied (music only 27.7% of the track (< 40.0%)) on a trailer track under 9 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or our b"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 541,
+  "queue_wait_secs": 649,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1176,
+  "peak_mem_mb": 2700,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 96150,
+  "peak_disk_mb": 97325,
+  "min_disk_free_mb": 148781,
+  "setup_min": 0.22,
+  "story": "hela-of-mice-and-magic-launch-steam",
+  "job_sha": "4775611d605adf0dbadaf8d4b2e39b0ff3c20f02",
+  "dispatches": 1,
+  "sound": "trailer-music (ladder b: audio split not applied (music only 27.7% of the track (< 40.0%)) on a trailer track under 9 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or our bed.)",
+  "footage": true
  }
 ]

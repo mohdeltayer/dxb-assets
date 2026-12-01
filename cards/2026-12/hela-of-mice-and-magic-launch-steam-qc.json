@@ -1,0 +1,473 @@
+{
+ "name": "hela-of-mice-and-magic-launch-steam",
+ "out": "cards/2026-12/hela-of-mice-and-magic-launch-steam-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "shot gate",
+   "detail": "shot 1 (hela-of-mice-and-magic-launch-steam-narrative-trailer.mp4 3.07 s): no character, creature, face or vehicle inside the 9:16 window (ground, sky or wall); re-aim or another stretch (crop fix) subject_empty",
+   "shot": 1
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 1,
+   "step": "a",
+   "why": "hela-of-mice-and-magic-launch-steam-narrative-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+  },
+  {
+   "kind": "picture",
+   "slot": 2,
+   "step": "a",
+   "why": "hela-of-mice-and-magic-launch-steam-narrative-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+  },
+  {
+   "kind": "picture",
+   "slot": 3,
+   "step": "a",
+   "why": "hela-of-mice-and-magic-launch-steam-narrative-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+  },
+  {
+   "kind": "picture",
+   "slot": 4,
+   "step": "a",
+   "why": "hela-of-mice-and-magic-launch-steam-narrative-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+  },
+  {
+   "kind": "picture",
+   "slot": 5,
+   "step": "a",
+   "why": "hela-of-mice-and-magic-launch-steam-narrative-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+  },
+  {
+   "kind": "picture",
+   "slot": 6,
+   "step": "a",
+   "why": "hela-of-mice-and-magic-launch-steam-narrative-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+  },
+  {
+   "kind": "picture",
+   "slot": 7,
+   "step": "a",
+   "why": "hela-of-mice-and-magic-launch-steam-narrative-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+  },
+  {
+   "kind": "picture",
+   "slot": 8,
+   "step": "a",
+   "why": "hela-of-mice-and-magic-launch-steam-narrative-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+  },
+  {
+   "kind": "picture",
+   "slot": 9,
+   "step": "a",
+   "why": "hela-of-mice-and-magic-launch-steam-narrative-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+  },
+  {
+   "kind": "picture",
+   "slot": 1,
+   "step": "a",
+   "why": "drift: kept as a crop, check waived"
+  },
+  {
+   "kind": "picture",
+   "slot": "reel",
+   "step": "b",
+   "why": "showcase layout, 16:9 fallback: the subject leaves or is cut by the 9:16 window"
+  },
+  {
+   "kind": "picture",
+   "slot": 2,
+   "step": "a",
+   "why": "hela-of-mice-and-magic-launch-steam-narrative-trailer.mp4 at 106.49 s: moved off a repeated moment (respread)"
+  },
+  {
+   "kind": "picture",
+   "slot": 3,
+   "step": "a",
+   "why": "hela-of-mice-and-magic-launch-steam-narrative-trailer.mp4 at 32.94 s: moved off a repeated moment (respread)"
+  },
+  {
+   "kind": "picture",
+   "slot": 4,
+   "step": "a",
+   "why": "hela-of-mice-and-magic-launch-steam-narrative-trailer.mp4 at 82.22 s: moved off a repeated moment (respread)"
+  },
+  {
+   "kind": "picture",
+   "slot": 5,
+   "step": "a",
+   "why": "hela-of-mice-and-magic-launch-steam-narrative-trailer.mp4 at 18.15 s: moved off a repeated moment (respread)"
+  },
+  {
+   "kind": "picture",
+   "slot": 6,
+   "step": "a",
+   "why": "hela-of-mice-and-magic-launch-steam-narrative-trailer.mp4 at 72.27 s: moved off a repeated moment (respread)"
+  },
+  {
+   "kind": "picture",
+   "slot": 7,
+   "step": "a",
+   "why": "hela-of-mice-and-magic-launch-steam-narrative-trailer.mp4 at 42.74 s: moved off a repeated moment (respread)"
+  },
+  {
+   "kind": "picture",
+   "slot": 8,
+   "step": "a",
+   "why": "hela-of-mice-and-magic-launch-steam-narrative-trailer.mp4 at 91.9 s: moved off a repeated moment (respread)"
+  },
+  {
+   "kind": "picture",
+   "slot": 9,
+   "step": "a",
+   "why": "hela-of-mice-and-magic-launch-steam-narrative-trailer.mp4 at 52.55 s: moved off a repeated moment (respread)"
+  },
+  {
+   "kind": "sound",
+   "slot": "reel",
+   "step": "b",
+   "why": "audio split not applied (music only 27.7% of the track (< 40.0%)) on a trailer track under 9 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or our b"
+  }
+ ],
+ "job_to_pass_min": 21.0,
+ "at": "2026-12-01T11:33:40Z",
+ "findings": [],
+ "notes": [
+  "first frame: shot 0 hela-of-mice-and-magic-launch-steam-narrative-trailer.mp4 starts at 0.0 s, the video at 3.02 s; its first 3.02 s are lost",
+  "length 21.5 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "render_job: audio split: not applied, audio as rendered; reason music only 27.7% of the track (< 40.0%); music_pct 27.7; leak_pct 0.7; cache {'hit': 0, 'miss': 8}; separate_secs 11.9; secs 16.4",
+  "render_job: lifeless: {\"score\": 27.7, \"still_share\": 0.153, \"longest_still\": 1.4, \"cuts_per_10s\": 0.0, \"held_under_text\": 0.0, \"secs\": 21.5, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+ ],
+ "autofixed": [
+  {
+   "where": "shot 0",
+   "rule": "auto_shots",
+   "what": "hela-of-mice-and-magic-launch-steam-narrative-trailer.mp4 at 60.52 s for 3.8 s, focus 0.0"
+  },
+  {
+   "where": "shot 0",
+   "rule": "subject_cut",
+   "what": "focus [[0.0, 0.0]] to 0.2: the subject stays inside the window",
+   "before": [
+    "hela-of-mice-and-magic-launch-steam-narrative-trailer.mp4",
+    60.52,
+    3.8,
+    [
+     [
+      0.0,
+      0.0
+     ]
+    ]
+   ],
+   "after": [
+    "hela-of-mice-and-magic-launch-steam-narrative-trailer.mp4",
+    60.52,
+    3.8,
+    0.2
+   ]
+  }
+ ],
+ "job_sha": "4775611d605adf0dbadaf8d4b2e39b0ff3c20f02",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 1.78,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/hela-of-mice-and-magic-launch-steam-look-1.jpg",
+  "cards/2026-12/hela-of-mice-and-magic-launch-steam-look-2.jpg",
+  "cards/2026-12/hela-of-mice-and-magic-launch-steam-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "trailer-music (ladder b: audio split not applied (music only 27.7% of the track (< 40.0%)) on a trailer track under 9 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or our bed.)",
+ "shot_read": {
+  "secs": 34.5,
+  "files": {
+   "hela-of-mice-and-magic-launch-steam-narrative-trailer.mp4": {
+    "secs": 34.0,
+    "cached": false,
+    "stages": {
+     "decode": 13.2,
+     "autofocus": 27.0,
+     "ocr": 28.0,
+     "smear": 33.8,
+     "scenes": 33.9
+    },
+    "incomplete": null
+   }
+  }
+ },
+ "job_path": "jobs/done/hela-of-mice-and-magic-launch-steam.json",
+ "stage_minutes": {
+  "queue": 10.82,
+  "setup": 0.22,
+  "fetch": 0.55,
+  "shots": 2.21,
+  "checks": 2.44,
+  "render": 2.83,
+  "after": 0.99,
+  "job": 9.02
+ },
+ "job_after_autofix": {
+  "name": "hela-of-mice-and-magic-launch-steam",
+  "story": "2026-12-01-hela-of-mice-and-magic-launch-steam",
+  "footage_source": "steam:3161310",
+  "kind_news": "release",
+  "story_class": "trailer",
+  "story_class_why": "kind release",
+  "skin_why": "genre adventure: its kit is not built yet (skins.KITS scifi, fantasy)",
+  "built_by": "server-slip",
+  "render_lane": "server",
+  "out": "cards/2026-12/hela-of-mice-and-magic-launch-steam-reel-v1.mp4",
+  "split_fallback": "ladder",
+  "footage": [
+   {
+    "file": "hela-of-mice-and-magic-launch-steam-narrative-trailer.mp4",
+    "steam": 3161310,
+    "trailer": "Narrative Trailer",
+    "start": 0,
+    "seconds": 120,
+    "trailer_id": "3161310"
+   },
+   {
+    "file": "hela-of-mice-and-magic-launch-steam-launch-trailer.mp4",
+    "steam": 3161310,
+    "trailer": "Launch Trailer",
+    "start": 0,
+    "seconds": 120,
+    "trailer_id": "3161310"
+   },
+   {
+    "file": "hela-of-mice-and-magic-launch-steam-adventure-trailer.mp4",
+    "steam": 3161310,
+    "trailer": "Adventure Trailer",
+    "start": 0,
+    "seconds": 120,
+    "trailer_id": "3161310"
+   }
+  ],
+  "shots": [
+   [
+    "hela-of-mice-and-magic-launch-steam-narrative-trailer.mp4",
+    60.52,
+    3.8,
+    0.2
+   ],
+   [
+    "hela-of-mice-and-magic-launch-steam-narrative-trailer.mp4",
+    3.07,
+    2.6,
+    [
+     [
+      0.0,
+      0.497
+     ]
+    ]
+   ],
+   [
+    "hela-of-mice-and-magic-launch-steam-narrative-trailer.mp4",
+    3.07,
+    2.6,
+    [
+     [
+      0.0,
+      0.497
+     ]
+    ]
+   ],
+   [
+    "hela-of-mice-and-magic-launch-steam-narrative-trailer.mp4",
+    3.07,
+    2.2,
+    [
+     [
+      0.0,
+      0.497
+     ]
+    ]
+   ],
+   [
+    "hela-of-mice-and-magic-launch-steam-narrative-trailer.mp4",
+    3.07,
+    2.2,
+    [
+     [
+      0.0,
+      0.497
+     ]
+    ]
+   ],
+   [
+    "hela-of-mice-and-magic-launch-steam-narrative-trailer.mp4",
+    3.07,
+    2.2,
+    [
+     [
+      0.0,
+      0.497
+     ]
+    ]
+   ],
+   [
+    "hela-of-mice-and-magic-launch-steam-narrative-trailer.mp4",
+    3.07,
+    2.35,
+    [
+     [
+      0.0,
+      0.478
+     ]
+    ]
+   ],
+   [
+    "hela-of-mice-and-magic-launch-steam-narrative-trailer.mp4",
+    3.07,
+    2.35,
+    [
+     [
+      0.0,
+      0.478
+     ]
+    ]
+   ],
+   [
+    "hela-of-mice-and-magic-launch-steam-narrative-trailer.mp4",
+    3.07,
+    2.42,
+    [
+     [
+      0.0,
+      0.464
+     ]
+    ]
+   ],
+   [
+    "hela-of-mice-and-magic-launch-steam-narrative-trailer.mp4",
+    3.07,
+    2.42,
+    [
+     [
+      0.0,
+      0.464
+     ]
+    ]
+   ]
+  ],
+  "lines": [
+   [
+    1,
+    2,
+    [
+     [
+      "وهي مغامرة تعاونية ثلاثية\nالأبعاد تقود فيها فأرًا",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    3,
+    5,
+    [
+     [
+      "صغيرًا في عالم مستوحى من شمال\nالسويد، وتحل فيها الألغاز",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    6,
+    7,
+    [
+     [
+      "وذكر موقع غيم\nسبارك (Game*Spark) أن اللعبة",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    8,
+    9,
+    [
+     [
+      "تجاوزت مليونًا ونصف\nالمليون في قوائم الرغبات",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    9,
+    "المصدر: صفحة اللعبة على Steam",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ],
+  "spoken": "صدرت لعبة Hela: of Mice & Magic اليوم على Steam بسعر 25.49 دولارًا. وهي مغامرة تعاونية ثلاثية الأبعاد تقود فيها فأرًا صغيرًا في عالم مستوحى من شمال السويد، وتحل فيها الألغاز. وذكر موقع غيم سبارك (Game*Spark) أن اللعبة تجاوزت مليونًا ونصف المليون في قوائم الرغبات.",
+  "headline": "لعبة Hela\nصدرت الآن",
+  "label": "متوفر الآن",
+  "game": "Hela: of Mice & Magic",
+  "game_short": "Hela",
+  "game_key": "hela of mice magic",
+  "genre": [
+   "adventure"
+  ],
+  "texts": {
+   "instagram": "متوفر الآن: Hela: of Mice & Magic على Steam\n\nصدرت المغامرة التعاونية ثلاثية الأبعاد التي تقود فيها فأرًا صغيرًا في عالم مستوحى من شمال السويد، وسعرها 25.49 دولارًا.\n\nوذكر موقع غيم سبارك (Game*Spark) أنها تجاوزت مليونًا ونصف المليون في قوائم الرغبات.\n\nاللقطات من صفحة اللعبة على Steam.\n\nالمصدر: صفحة اللعبة على Steam.\n\n#ألعاب #أخبار_الألعاب #Hela #Steam",
+   "x": "متوفر الآن: صدرت Hela: of Mice & Magic على Steam بسعر 25.49 دولارًا، وهي مغامرة تعاونية تقود فيها فأرًا صغيرًا في عالم مستوحى من شمال السويد. المصدر: صفحة اللعبة على Steam.",
+   "threads": "متوفر الآن: Hela: of Mice & Magic على Steam.\n\nمغامرة تعاونية تقود فيها فأرًا صغيرًا، وسعرها 25.49 دولارًا.\n\nالمصدر: صفحة اللعبة على Steam"
+  },
+  "source": "صفحة اللعبة على Steam",
+  "date": "1 Dec 2026",
+  "theme": "emerald",
+  "style": null,
+  "template": "trailer",
+  "skin": "house",
+  "cut": false,
+  "track": [
+   "hela-of-mice-and-magic-launch-steam-narrative-trailer.mp4",
+   60.52
+  ],
+  "track_from_first_shot": true,
+  "angle": {
+   "why_now": "Hela: of Mice & Magic launched on Steam on 1 Dec 2026 at $25.49.",
+   "what_it_means_here": "A 3D co-op open-world adventure where you play a small mouse, inspired by northern Sweden; Game*Spark notes over 1.5 million wishlists."
+  },
+  "decision_log": {
+   "source": "server slip build (adv-20261117-server-news-line-editor-model Phase 1)",
+   "template": "trailer: kind release",
+   "skin": "house: genre adventure: its kit is not built yet (skins.KITS scifi, fantasy)",
+   "footage": "hela-of-mice-and-magic-launch-steam-narrative-trailer.mp4 from the resolver (steam:3161310)",
+   "shots": "server-picked clean stretches in source order (autoshots)",
+   "music": "the trailer's own sound from the first shot (sound ladder: split, music only, franchise theme, our bed)"
+  },
+  "reel_check": {
+   "source read and first report noted": "yes: Steam store page, Hela: of Mice & Magic (app 3161310): released 1 Dec 2026, $25.49 (https://store.steampowered.com/app/3161310/); first report: Steam store page and Game*Spark, 1 Dec 2026 10:05Z",
+   "not already posted (ledger find)": "yes: ledger.py find recorded in the story file at build",
+   "angle before lines": "yes: angle in the slip",
+   "one spoken paragraph, lines cut from it in order": "yes: slip.beats() keeps every word in order; the text check confirms it",
+   "names match names-ar": "yes: slip.name_flags() run; flags listed on the result for the editor",
+   "release verbs and house rules": "yes: slip.problems() (Arabic first, no em dash, Western digits, hashtags only on Instagram)",
+   "footage first, official": "yes: steam 3161310 from the resolver, decode clean",
+   "credit on every clip": "yes: one credit over every shot",
+   "sound": "yes: trailer sound from the first shot, split per shot on the server",
+   "picture matches the lines": "n/a: shots are picked by the server; the editor reviews the look frames at the ticket"
+  }
+ }
+}
