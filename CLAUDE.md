@@ -223,6 +223,19 @@ never a refusal; the Reel ships.
    fix naming the new trailer's official source.
 [Trailer news, 28 Nov 2026]
 
+**People plate: a name or no plate** (Mohammad, 1 Dec 2026, after the Atlus / Persona 3 Reel showed a plate with only
+«المنتج», no name and no photo). Autofix only (`templates/personfix.py`), never a refusal; every decision is printed
+(`personfix: case ...`) and kept in the job as `person_fix`.
+1. The plate needs a name. An empty name, a bare role word, or text that is not a person the story names is replaced by
+   the person the story quotes, in the house form «Arabic (Latin)» (names-ar's Arabic where it lists them); the role row
+   takes the story's own role phrase («المنتج الإبداعي والمخرج الرئيسي»).
+2. Never a role-only plate, never an empty photo box: photo + name + role; no photo = name + role as a text plate (the
+   name card); no name found = no plate at all, and the story's line carries the role.
+3. The person goes into `templates/assets/people.json` with an official photo when one exists (the company's press page);
+   with none, the entry is pending with what was searched, so the next story about them gets the name card.
+4. It runs at slip time (`storykind.person` reads «Arabic (Latin)» beside a role word), in the text step (`autofix.text`,
+   on every job, autofix on or off) and at render start. [People plate, 1 Dec 2026]
+
 **Shot rules: nothing intimate, the shot matches the line, fill not band** (Mohammad, 27 Nov 2026). Autofixes only:
 none refuses, holds or delays a Reel, and none adds a stop; the four hard stops stay the only ones.
 1. Content: Reels are for a general Gulf audience. A kiss is fine; anything more intimate is not (kissing in a shower

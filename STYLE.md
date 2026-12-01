@@ -1045,6 +1045,14 @@ server fixes, every slot on the picture start, were written back to main) and it
   three lines at 60 px is shortened (platform and source words first, then the news word and the game name). Em dashes,
   Arabic-Indic digits, flipping signs and hashtags on X and Threads are fixed by the server.
 
+## People plate: a name or no plate (Mohammad, 1 Dec 2026)
+
+- A people plate always names the person: photo + name + role, or name + role as a text plate. Never a role alone,
+  never an empty photo box.
+- An empty or role-only name is filled from the person the story quotes, «Arabic (Latin)»; no name in the story means no
+  plate, and the line carries the role. Autofix only (`templates/personfix.py`), printed as `personfix: case ...`.
+- New people go into `templates/assets/people.json` with an official photo from the company's press page when one exists.
+
 ## Trailer news shows the new trailer (Mohammad, 28 Nov 2026; docs/history.md "Trailer news")
 
 Case: the Hollow Knight: Silksong Sea of Sorrow Reel ran the base game's old Steam trailers; viewers wrote "you showed
