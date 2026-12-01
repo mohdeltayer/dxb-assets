@@ -211319,5 +211319,171 @@
   "sound": "trailer-music (ladder b: audio split not applied (music only 5.3% of the track (< 40.0%)) on a trailer track under 6 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or our bed.)",
   "footage": true,
   "upload_secs": 5.0
+ },
+ {
+  "name": "metro-2039-gold-feb-4-2027-vga4a-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-01T21:20Z",
+  "stages": {
+   "checks": 2.7,
+   "montage": 25.9,
+   "text": 12.8,
+   "audio": 0.2,
+   "outro": 20.3
+  },
+  "total": 61.9,
+  "lane": "runner",
+  "queued_at": "2026-12-01T21:19Z",
+  "finished_at": "2026-12-01T21:20Z",
+  "render_min": 1.03,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "metro-2039-gold-feb-4-2027-vga4a-metro-2039-renegade-gameplay-trailer.mp4",
+    "start": 20.72,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.66,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 1,
+    "file": "metro-2039-gold-feb-4-2027-vga4a-metro-2039-renegade-gameplay-trailer.mp4",
+    "start": 33.3,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.66,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "metro-2039-gold-feb-4-2027-vga4a-metro-2039-renegade-gameplay-trailer.mp4",
+    "start": 49.28,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.66,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "metro-2039-gold-feb-4-2027-vga4a-metro-2039-renegade-gameplay-trailer.mp4",
+    "start": 53.43,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.66,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 4,
+    "file": "metro-2039-gold-feb-4-2027-vga4a-metro-2039-renegade-gameplay-trailer.mp4",
+    "start": 91.25,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.66,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 5,
+    "file": "metro-2039-gold-feb-4-2027-vga4a-metro-2039-renegade-gameplay-trailer.mp4",
+    "start": 104.1,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.66,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 1.78,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "tool": "cocktail-fork",
+   "clean": false,
+   "separate_secs": 7.0,
+   "audio_secs": 33.5,
+   "music_pct": 15.0,
+   "leak_pct": 45.3,
+   "thresholds": {
+    "leak_max_pct": 5.0,
+    "music_min_pct": 40.0
+   },
+   "cache": {
+    "hit": 0,
+    "miss": 5
+   },
+   "reason": "music stem not clean (leftover 45.3% > 5.0%)",
+   "secs": 9.3,
+   "ladder": "d",
+   "fallback": "bed:neon"
+  },
+  "lifeless": {
+   "score": 35.2,
+   "still_share": 0.244,
+   "longest_still": 2.2,
+   "cuts_per_10s": 0.0,
+   "held_under_text": 0.0,
+   "secs": 12.7,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 72.2,
+   "shots": 49.4,
+   "checks": 55.0,
+   "render": 76.6,
+   "after": 26.1
+  },
+  "softgate": {
+   "warnings": 3,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 5,
+     "step": "a",
+     "why": "blocked (end slate): moved to metro-2039-gold-feb-4-2027-vga4a-metro-2039-renegade-gameplay-trailer.mp4 at 104.1 s (evenly spaced)"
+    },
+    {
+     "kind": "sound",
+     "slot": "reel",
+     "step": "d",
+     "why": "audio split not applied (music stem not clean (leftover 45.3% > 5.0%)) on a trailer track under 5 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or "
+    }
+   ]
+  },
+  "runner": "actions",
+  "cores": 4,
+  "job_secs": 280,
+  "mem_total_mb": 15700,
+  "mem_start_mb": 1651,
+  "peak_mem_mb": 2579,
+  "disk_total_mb": 147813,
+  "disk_start_mb": 58631,
+  "peak_disk_mb": 59529,
+  "min_disk_free_mb": 88268,
+  "setup_min": 3.45,
+  "story": "metro-2039-gold-feb-4-2027-vga4a"
  }
 ]
