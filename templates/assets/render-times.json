@@ -206881,5 +206881,278 @@
   "sound": "bed:neon_b (trailer sound refused: music stem not clean (leftover 6.7% > 5.0%))",
   "footage": true,
   "upload_secs": 11.0
+ },
+ {
+  "name": "dead-ride-reveal-steam-reel-v2.mp4",
+  "profile": "standard",
+  "at": "2026-12-01T13:50Z",
+  "stages": {
+   "checks": 5.6,
+   "montage": 50.3,
+   "text": 39.8,
+   "audio": 1.3,
+   "outro": 18.3
+  },
+  "total": 115.2,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-01T13:48Z",
+  "finished_at": "2026-12-01T13:50Z",
+  "render_min": 1.92,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "dead-ride-reveal-steam-reveal-trailer.mp4",
+    "start": 5.55,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.53,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 1,
+    "file": "dead-ride-reveal-steam-reveal-trailer.mp4",
+    "start": 10.31,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.53,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "dead-ride-reveal-steam-reveal-trailer.mp4",
+    "start": 16.98,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.53,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "dead-ride-reveal-steam-reveal-trailer.mp4",
+    "start": 23.51,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.53,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 4,
+    "file": "dead-ride-reveal-steam-reveal-trailer.mp4",
+    "start": 30.14,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.53,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 5,
+    "file": "dead-ride-reveal-steam-reveal-trailer.mp4",
+    "start": 37.05,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.53,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 6,
+    "file": "dead-ride-reveal-steam-reveal-trailer.mp4",
+    "start": 43.73,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.53,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 7,
+    "file": "dead-ride-reveal-steam-reveal-trailer.mp4",
+    "start": 50.42,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.53,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 8,
+    "file": "dead-ride-reveal-steam-reveal-trailer.mp4",
+    "start": 47.1,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.53,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 1.78,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "tool": "cocktail-fork",
+   "clean": false,
+   "separate_secs": 2.6,
+   "audio_secs": 49.1,
+   "music_pct": 23.9,
+   "leak_pct": 6.7,
+   "thresholds": {
+    "leak_max_pct": 5.0,
+    "music_min_pct": 40.0
+   },
+   "cache": {
+    "hit": 2,
+    "miss": 0
+   },
+   "reason": "music stem not clean (leftover 6.7% > 5.0%)",
+   "secs": 3.7,
+   "ladder": "d",
+   "fallback": "bed:neon_e"
+  },
+  "lifeless": {
+   "score": 2.0,
+   "still_share": 0.021,
+   "longest_still": 0.2,
+   "cuts_per_10s": 8.29,
+   "held_under_text": 0.016,
+   "secs": 19.3,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 7.9,
+   "shots": 195.8,
+   "checks": 31.0,
+   "render": 185.4,
+   "after": 53.4
+  },
+  "softgate": {
+   "warnings": 21,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": "reel",
+     "step": "c",
+     "why": "trailer news: no new trailer or official still reachable; older footage stays, credited as the base game: dead-ride-reveal-steam-reveal-trailer.mp4 2026-11-16 (steam upload stamp)"
+    },
+    {
+     "kind": "picture",
+     "slot": 0,
+     "step": "a",
+     "why": "dead-ride-reveal-steam-reveal-trailer.mp4 at 5.55 s for 3.8 s: no clean stretch read, evenly spaced crop"
+    },
+    {
+     "kind": "picture",
+     "slot": 1,
+     "step": "a",
+     "why": "dead-ride-reveal-steam-reveal-trailer.mp4 at 10.31 s for 2.31 s: no clean stretch read, evenly spaced crop"
+    },
+    {
+     "kind": "picture",
+     "slot": 2,
+     "step": "a",
+     "why": "dead-ride-reveal-steam-reveal-trailer.mp4 at 16.98 s for 2.31 s: no clean stretch read, evenly spaced crop"
+    },
+    {
+     "kind": "picture",
+     "slot": 3,
+     "step": "a",
+     "why": "dead-ride-reveal-steam-reveal-trailer.mp4 at 23.51 s for 2.67 s: no clean stretch read, evenly spaced crop"
+    },
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "a",
+     "why": "dead-ride-reveal-steam-reveal-trailer.mp4 at 30.14 s for 2.67 s: no clean stretch read, evenly spaced crop"
+    },
+    {
+     "kind": "picture",
+     "slot": 5,
+     "step": "a",
+     "why": "dead-ride-reveal-steam-reveal-trailer.mp4 at 37.05 s for 2.21 s: no clean stretch read, evenly spaced crop"
+    },
+    {
+     "kind": "picture",
+     "slot": 6,
+     "step": "a",
+     "why": "dead-ride-reveal-steam-reveal-trailer.mp4 at 43.73 s for 2.21 s: no clean stretch read, evenly spaced crop"
+    },
+    {
+     "kind": "picture",
+     "slot": 7,
+     "step": "a",
+     "why": "dead-ride-reveal-steam-reveal-trailer.mp4 at 50.42 s for 2.2 s: no clean stretch read, evenly spaced crop"
+    },
+    {
+     "kind": "picture",
+     "slot": 8,
+     "step": "a",
+     "why": "dead-ride-reveal-steam-reveal-trailer.mp4 at 47.1 s for 2.2 s: no clean stretch read, evenly spaced crop"
+    },
+    {
+     "kind": "picture",
+     "slot": "reel",
+     "step": "a",
+     "why": "fill, not band: the shot scan found no clean stretch before its cap, but the source fills 9:16 at up to 2x; crop kept"
+    },
+    {
+     "kind": "picture",
+     "slot": "reel",
+     "step": "a",
+     "why": "scan cap: 9 automatic slot(s) from the library or evenly spaced"
+    },
+    {
+     "kind": "sound",
+     "slot": "reel",
+     "step": "d",
+     "why": "audio split not applied (music stem not clean (leftover 6.7% > 5.0%)) on a trailer track under 8 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or o"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 475,
+  "queue_wait_secs": 2,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1210,
+  "peak_mem_mb": 2685,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 97283,
+  "peak_disk_mb": 100212,
+  "min_disk_free_mb": 145894,
+  "setup_min": 0.22,
+  "story": "dead-ride-reveal-steam",
+  "job_sha": "e6753fd4e4026002db4f1964ea17622d9b706485",
+  "dispatches": 2,
+  "sound": "bed:neon_e (trailer sound refused: music stem not clean (leftover 6.7% > 5.0%))",
+  "footage": true
  }
 ]
