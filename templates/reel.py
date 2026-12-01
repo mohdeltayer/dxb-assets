@@ -2290,7 +2290,7 @@ def reel(shots, headline, label, lines, source, date, out, theme='stylized', sou
          country=None, head_secs=3.5, vivid=True, style=None, voice=None, duck_db=18,
          lowres_ok=False, read_check=True, track=None, draft=False, head_size=HEAD_SIZE, cut=False, credits=None, strip=None,
          products=None, template=None, tribute=False, reveal=None, profile=None, pace_ok=False, skin=None,
-         person=None, blocky_ok=None, apart=None, page=None, showcase=None, showcase_fit=None, showcase_bg='blur'):
+         person=None, blocky_ok=None, apart=None, page=None, showcase=None, showcase_fit=None, showcase_bg='blur', showcase_rows=2):
     """`showcase`: the reason this Reel takes the showcase layout (showcase_reason; see SHOWCASE above): the footage
     uncropped in a box between the bands, the headline up for the whole Reel, the lines, `strip` (as key facts) and the
     credits as text in the bottom band, the lines back to back so no band is ever empty. Cards, products, person
@@ -2370,7 +2370,7 @@ def reel(shots, headline, label, lines, source, date, out, theme='stylized', sou
             return reel(shots, headline, label, lines, source, date, out, theme, sound, country, head_secs, vivid,
                         style, voice, duck_db, lowres_ok, read_check, track, draft, head_size, credits=credits, strip=strip,
                         products=products, template=template, tribute=tribute, reveal=reveal, profile=profile, pace_ok=pace_ok,
-                        skin=skin, person=person, blocky_ok=blocky_ok, apart=apart, page=page, showcase=showcase, showcase_fit=showcase_fit, showcase_bg=showcase_bg)
+                        skin=skin, person=person, blocky_ok=blocky_ok, apart=apart, page=page, showcase=showcase, showcase_fit=showcase_fit, showcase_bg=showcase_bg, showcase_rows=showcase_rows)
         finally:
             X = keep
     global FINISH
@@ -2380,7 +2380,7 @@ def reel(shots, headline, label, lines, source, date, out, theme='stylized', sou
             return reel(shots, headline, label, lines, source, date, out, theme, sound, country, head_secs, vivid,
                         style, voice, duck_db, lowres_ok, read_check, track, draft, head_size, cut, credits=credits, strip=strip,
                         products=products, template=template, tribute=tribute, reveal=reveal, profile=profile, pace_ok=pace_ok,
-                        skin=skin, person=person, blocky_ok=blocky_ok, apart=apart, page=page, showcase=showcase, showcase_fit=showcase_fit, showcase_bg=showcase_bg)
+                        skin=skin, person=person, blocky_ok=blocky_ok, apart=apart, page=page, showcase=showcase, showcase_fit=showcase_fit, showcase_bg=showcase_bg, showcase_rows=showcase_rows)
         finally:
             FINISH = keep_f
     if profile and not PROFILES[profile].get('music', True) and isinstance(track, (tuple, list)) and len(track) > 2:
@@ -2416,12 +2416,12 @@ def reel(shots, headline, label, lines, source, date, out, theme='stylized', sou
                        theme=theme, meta_path=f'{tmp}/probe-meta.png', skin=skin)
             try:                               # Mohammad, 9 Nov 2026 evening: wide is the default; a two-line headline
                 fit_used = showcase_fit or 'wide'   # that leaves no room for it falls back to the fitted box
-                bx, by, bw, bh, lift = showcase_box(HEAD_GEOM['end'], bool(strip), fit=fit_used)
+                bx, by, bw, bh, lift = showcase_box(HEAD_GEOM['end'], bool(strip), rows=showcase_rows, fit=fit_used)
             except ValueError:
                 if showcase_fit:
                     raise
                 fit_used = 'fit'
-                bx, by, bw, bh, lift = showcase_box(HEAD_GEOM['end'], bool(strip), fit='fit')
+                bx, by, bw, bh, lift = showcase_box(HEAD_GEOM['end'], bool(strip), rows=showcase_rows, fit='fit')
                 print('showcase: the headline needs two lines, so the fitted box (cut it to one line for the wide one)', flush=True)
             showcase_fit = fit_used
             SHOWCASE = (bx, by, bw, bh)
@@ -2492,7 +2492,8 @@ def reel(shots, headline, label, lines, source, date, out, theme='stylized', sou
     if apart and apart.get('chip') and os.path.exists(os.path.join(apart['dir'], 'chip.json')):
         kept.append(dict(json.load(open(os.path.join(apart['dir'], 'chip.json'))), what='chip',
                          png=os.path.join(apart['dir'], 'chip.png'), segs=[[0.0, head_secs, 0.2]]))
-    if vivid and style == 'frame' and not skin:   # the bottom waves stay for the whole clip
+    if vivid and not skin and (style == 'frame' or (show and showcase_bg != 'blur')):   # the bottom waves stay for the whole
+        # clip; the flat showcase's bottom band is designed, never bare (new default layout, Mohammad, 1 Dec 2026)
         layers.insert(0, (frame_layer(f'{tmp}/frame.png', theme, sum(map(ord, out))), 0, end))
     if MARK_PERSIST:                        # the play mark, small and half transparent, for the whole Reel (14 Oct 2026)
         layers.insert(0, (mark_layer(f'{tmp}/mark.png'), 0, end))

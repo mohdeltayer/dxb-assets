@@ -378,6 +378,40 @@ def strip_items(job):
     return [(l, tuple(v) if isinstance(v, list) else v) for l, v in job['strip']]
 
 
+def story_blocks(job):
+    """The new default layout's story text (Mohammad, 1 Dec 2026): the spoken paragraph as whole sentences, two to three
+    full lines a block (a sentence over three lines is cut at a comma near its middle), each block over its share of the
+    shots and on screen long enough to read once (reel.read_secs; the block's last shot grows when it is short)."""
+    sp = re.sub(r'\s+', ' ', str(job.get('spoken') or '')).strip()
+    if not sp:
+        return
+    sents = [x.strip() for x in re.split(r'(?<=[.!؟?])\s+', sp) if x.strip()]
+    blocks = []
+    for t in sents:
+        if len(t) > 120 and '،' in t:            # about three lines at 56 px
+            cut = min((m.start() for m in re.finditer('،', t)), key=lambda i: abs(i - len(t) / 2))
+            blocks += [t[:cut + 1].strip(), t[cut + 1:].strip()]
+        else:
+            blocks.append(t)
+    shots = job.get('shots') or []
+    n, m = len(blocks), len(shots)
+    if not n or not m:
+        return
+    if m < n:                                    # fewer shots than blocks: merge the last blocks
+        blocks = blocks[:m - 1] + [' '.join(blocks[m - 1:])]
+        n = m
+    groups = []
+    for k, t in enumerate(blocks):
+        a, b = k * m // n, (k + 1) * m // n - 1
+        need = reel.read_secs(t) + 0.3
+        have = sum(float(sh[2]) for sh in shots[a:b + 1] if isinstance(sh, list) and len(sh) > 2)
+        if have < need and isinstance(shots[b], list):
+            shots[b][2] = round(float(shots[b][2]) + need - have, 2)
+        groups.append([a, b, [[t, {}]]])
+    job['lines'] = groups
+    print(f'render_job: story blocks: {len(groups)} whole-sentence block(s) over {m} shots', flush=True)
+
+
 def place(job):
     return reel.by_shot([(a, b, [tuple(x) if isinstance(x, list) else x for x in texts]) for a, b, texts in job['lines']],
                         first=0.0 if job.get('layout') == 'showcase' else 3.6)
@@ -2105,6 +2139,8 @@ def run(job, draft=False):
         import designpass as DP
         DP_apart = DP.apart_spec(dp_plan, DP_folder)
     tup = lambda v: v if v is None or isinstance(v, str) else tuple(tuple(x) if isinstance(x, list) else x for x in v)
+    if job.get('story_blocks'):                 # new default layout: whole-sentence blocks under the 16:9 picture (1 Dec 2026)
+        story_blocks(job)
     style = look(job)
     snd, snd_label = sound_for(job, out, draft)
     print(f'render_job: sound: {snd_label}', flush=True)
@@ -2118,7 +2154,8 @@ def run(job, draft=False):
                      blocky_ok=job.get('blocky_ok'), apart=DP_apart, profile=profile_of(job),
                      reveal=job.get('reveal'),   # word-by-word reveal on the key line (story-beat twist, 28 Oct 2026)
                      page=page_moves(job, _starts(job)[0]) if job.get('page_motion') else None,   # storybook (B8)
-                     showcase=showcase_of(job), showcase_fit=job.get('showcase_fit'), showcase_bg=job.get('showcase_bg', 'blur'))   # trailer at its own width between the bands (9 Nov 2026)
+                     showcase=showcase_of(job), showcase_fit=job.get('showcase_fit'), showcase_bg=job.get('showcase_bg', 'blur'),   # trailer at its own width between the bands (9 Nov 2026)
+                     showcase_rows=int(job.get('showcase_rows') or 2))   # 3: whole-sentence story blocks (1 Dec 2026)
     video = done[0] if isinstance(done, (list, tuple)) else done
     if job.get('persist') and not draft:
         persist_overlay(job, video, out)
@@ -2136,6 +2173,11 @@ def run(job, draft=False):
                                                       ensure_ascii=False), flush=True)
     if job.get('intro') is not None and not draft:
         intro(job, video)                       # after the sound is final, before the checks read the file
+    if job.get('opener') and not draft:         # the opening card of the new default layout (Mohammad, 1 Dec 2026)
+        import opener as OP
+        import softgate as SG_
+        note = SG_.guarded('opener', OP.build, job, C.U, video)
+        print(f'render_job: opener: {note or "not joined (see warnings)"}', flush=True)
     stem = os.path.splitext(out)[0]
     base = re.sub(r'-reel-v\d+$', '', stem)   # matches the workflow's ${stem%-reel-v*}, so v2 and later commit too
     t_render = time.time()
