@@ -211658,5 +211658,206 @@
   "sound": "bed:neon_d (trailer sound refused: music stem not clean (leftover 37.0% > 5.0%))",
   "footage": true,
   "upload_secs": 5.0
+ },
+ {
+  "name": "kingdom-two-crowns-pharaoh-lands-dlc-steam-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-01T23:19Z",
+  "stages": {
+   "checks": 4.7,
+   "montage": 37.3,
+   "text": 21.3,
+   "audio": 0.6,
+   "outro": 10.7
+  },
+  "total": 74.6,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-01T23:17Z",
+  "finished_at": "2026-12-01T23:19Z",
+  "render_min": 1.24,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "kingdom-two-crowns-pharaoh-lands-dlc-steam-kingdom-anniversary-2025-en.mp4",
+    "start": 37.07,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.68,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 1,
+    "file": "kingdom-two-crowns-pharaoh-lands-dlc-steam-kingdom-anniversary-2025-en.mp4",
+    "start": 8.51,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.68,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "kingdom-two-crowns-pharaoh-lands-dlc-steam-kingdom-anniversary-2025-en.mp4",
+    "start": 1.21,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.68,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "kingdom-two-crowns-pharaoh-lands-dlc-steam-kingdom-anniversary-2025-en.mp4",
+    "start": 74.92,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.68,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 4,
+    "file": "kingdom-two-crowns-pharaoh-lands-dlc-steam-build-explore-conquer-defend.mp4",
+    "start": 19.58,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.66,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 5,
+    "file": "kingdom-two-crowns-pharaoh-lands-dlc-steam-build-explore-conquer-defend.mp4",
+    "start": 6.88,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.66,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 6,
+    "file": "kingdom-two-crowns-pharaoh-lands-dlc-steam-build-explore-conquer-defend.mp4",
+    "start": 16.36,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.66,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 7,
+    "file": "kingdom-two-crowns-pharaoh-lands-dlc-steam-this-is-kingdom-two-crowns.mp4",
+    "start": 17.08,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.68,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 1.78,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "tool": "cocktail-fork",
+   "clean": false,
+   "separate_secs": 8.6,
+   "audio_secs": 51.5,
+   "music_pct": 27.6,
+   "leak_pct": 14.5,
+   "thresholds": {
+    "leak_max_pct": 5.0,
+    "music_min_pct": 40.0
+   },
+   "cache": {
+    "hit": 0,
+    "miss": 7
+   },
+   "reason": "music stem not clean (leftover 14.5% > 5.0%)",
+   "secs": 11.1,
+   "ladder": "d",
+   "fallback": "bed:neon_c"
+  },
+  "lifeless": {
+   "score": 24.8,
+   "still_share": 0.201,
+   "longest_still": 1.0,
+   "cuts_per_10s": 0.57,
+   "held_under_text": 0.0,
+   "secs": 17.4,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 26.9,
+   "shots": 152.5,
+   "checks": 150.3,
+   "render": 92.9,
+   "after": 40.9
+  },
+  "softgate": {
+   "warnings": 2,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": "reel",
+     "step": "a",
+     "why": "trailer news: the new trailer (kingdom-two-crowns-pharaoh-lands-dlc-steam-kingdom-anniversary-2025-en.mp4) in place of older footage: kingdom-two-crowns-pharaoh-lands-dlc-steam-build-explore-conquer-defend.mp4 2026-08-26 (steam upload stamp), kingdom-two-crowns-pharaoh-lands-dlc-steam-this-is-kingdo"
+    },
+    {
+     "kind": "picture",
+     "slot": 6,
+     "step": "a",
+     "why": "blocked (end slate): moved to kingdom-two-crowns-pharaoh-lands-dlc-steam-build-explore-conquer-defend.mp4 at 16.36 s (evenly spaced)"
+    },
+    {
+     "kind": "sound",
+     "slot": "reel",
+     "step": "d",
+     "why": "audio split not applied (music stem not clean (leftover 14.5% > 5.0%)) on a trailer track under 7 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or "
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 464,
+  "queue_wait_secs": 2,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1247,
+  "peak_mem_mb": 2706,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 99801,
+  "peak_disk_mb": 101020,
+  "min_disk_free_mb": 145086,
+  "setup_min": 0.17,
+  "story": "kingdom-two-crowns-pharaoh-lands-dlc-steam",
+  "job_sha": "e6ff837ae0a8750925eadbafd48798f2a1a9cf7c",
+  "dispatches": 1,
+  "sound": "bed:neon_c (trailer sound refused: music stem not clean (leftover 14.5% > 5.0%))",
+  "footage": true
  }
 ]
