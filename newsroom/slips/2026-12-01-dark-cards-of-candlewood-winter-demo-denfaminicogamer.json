@@ -1,14 +1,26 @@
 {
  "id": "2026-12-01-dark-cards-of-candlewood-winter-demo-denfaminicogamer",
- "state": "failed",
- "problems": [
-  "grammar_review missing: run the arabic-grammar-review stage on headline, spoken (the lines are cut from it), credit, instagram, x and threads, apply every required edit to the slip, then record \"grammar_review\": {\"by\": \"arabic-grammar-review\", \"at\": \"<ISO time>\", \"required_edits\": <n applied>, \"texts_sha\": \"<python3 templates/slip.py grammar-sha <slip>>\"}"
- ],
+ "state": "built",
+ "problems": [],
  "flags": [
-  "slip texts fixed mechanically: headline"
+  "ledger: earlier stories on this game: 2026-10-24-aonuma-chevalier-arts-lettres-paris, 2026-10-25-mass-effect-universe-timelines-toutain, 2026-11-08-game-pass-essential-xbox-25th-nov-15, 2026-11-11-skyrim-turns-15 (an update or a duplicate? the editor decides)"
  ],
- "at": "2026-12-01T09:13:20Z",
- "run": "46614248612",
+ "at": "2026-12-01T10:10:38Z",
+ "footage": {
+  "name": "Reveal Trailer",
+  "width": 1920,
+  "height": 1080,
+  "fps": 60.0,
+  "mbps": 5.7,
+  "rows": 1068,
+  "duration": 90.02,
+  "decode_clean": true
+ },
+ "job": "jobs/live/dark-cards-of-candlewood-winter-demo-denfaminicogamer.json",
+ "story": "newsroom/stories/2026-12-01-dark-cards-of-candlewood-winter-demo-denfaminicogamer.json",
+ "lines": 2,
+ "shots": 5,
+ "run": "46623879884",
  "lane": "live",
- "build_secs": 16
+ "build_secs": 54
 }
