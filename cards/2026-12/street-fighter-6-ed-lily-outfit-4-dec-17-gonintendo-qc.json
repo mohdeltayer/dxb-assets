@@ -1,0 +1,342 @@
+{
+ "name": "street-fighter-6-ed-lily-outfit-4-dec-17-gonintendo",
+ "out": "cards/2026-12/street-fighter-6-ed-lily-outfit-4-dec-17-gonintendo-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "shot scan",
+   "detail": "footage scan stopped at its cap (300 s); shots as written, automatic slots from the footage library or evenly spaced"
+  },
+  {
+   "stage": "content",
+   "detail": "shot 0 at 15.10 s: float() argument must be a string or a real number, not 'NoneType'"
+  },
+  {
+   "stage": "content",
+   "detail": "shot 0 at 16.36 s: float() argument must be a string or a real number, not 'NoneType'"
+  },
+  {
+   "stage": "content",
+   "detail": "shot 1 at 36.10 s: float() argument must be a string or a real number, not 'NoneType'"
+  },
+  {
+   "stage": "content",
+   "detail": "shot 1 at 36.84 s: float() argument must be a string or a real number, not 'NoneType'"
+  },
+  {
+   "stage": "content",
+   "detail": "shot 2 at 59.48 s: float() argument must be a string or a real number, not 'NoneType'"
+  },
+  {
+   "stage": "content",
+   "detail": "shot 2 at 60.22 s: float() argument must be a string or a real number, not 'NoneType'"
+  },
+  {
+   "stage": "content",
+   "detail": "shot 3 at 84.72 s: float() argument must be a string or a real number, not 'NoneType'"
+  },
+  {
+   "stage": "content",
+   "detail": "shot 3 at 85.58 s: float() argument must be a string or a real number, not 'NoneType'"
+  },
+  {
+   "stage": "content",
+   "detail": "shot 4 at 106.02 s: float() argument must be a string or a real number, not 'NoneType'"
+  },
+  {
+   "stage": "content",
+   "detail": "shot 4 at 106.88 s: float() argument must be a string or a real number, not 'NoneType'"
+  },
+  {
+   "stage": "length",
+   "detail": "length 11.8 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them; under 12 s fails: add a beat of footage"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 0,
+   "step": "a",
+   "why": "street-fighter-6-ed-lily-outfit-4-dec-17-gonintendo-sf6-arjun-gameplaytrailer-multi-en-esrb-hd-steam.mp4 at 13.83 s for 3.8 s: no clean stretch read, evenly spaced crop"
+  },
+  {
+   "kind": "picture",
+   "slot": 1,
+   "step": "a",
+   "why": "street-fighter-6-ed-lily-outfit-4-dec-17-gonintendo-sf6-arjun-gameplaytrailer-multi-en-esrb-hd-steam.mp4 at 35.37 s for 2.2 s: no clean stretch read, evenly spaced crop"
+  },
+  {
+   "kind": "picture",
+   "slot": 2,
+   "step": "a",
+   "why": "street-fighter-6-ed-lily-outfit-4-dec-17-gonintendo-sf6-arjun-gameplaytrailer-multi-en-esrb-hd-steam.mp4 at 58.75 s for 2.2 s: no clean stretch read, evenly spaced crop"
+  },
+  {
+   "kind": "picture",
+   "slot": 3,
+   "step": "a",
+   "why": "street-fighter-6-ed-lily-outfit-4-dec-17-gonintendo-sf6-arjun-gameplaytrailer-multi-en-esrb-hd-steam.mp4 at 83.85 s for 2.6 s: no clean stretch read, evenly spaced crop"
+  },
+  {
+   "kind": "picture",
+   "slot": 4,
+   "step": "a",
+   "why": "street-fighter-6-ed-lily-outfit-4-dec-17-gonintendo-sf6-arjun-gameplaytrailer-multi-en-esrb-hd-steam.mp4 at 105.15 s for 2.6 s: no clean stretch read, evenly spaced crop"
+  },
+  {
+   "kind": "picture",
+   "slot": "reel",
+   "step": "a",
+   "why": "fill, not band: the shot scan found no clean stretch before its cap, but the source fills 9:16 at up to 2x; crop kept"
+  },
+  {
+   "kind": "picture",
+   "slot": "reel",
+   "step": "a",
+   "why": "scan cap: 5 automatic slot(s) from the library or evenly spaced"
+  },
+  {
+   "kind": "sound",
+   "slot": "reel",
+   "step": "b",
+   "why": "audio split not applied (music only 31.1% of the track (< 40.0%)) on a trailer track under 4 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or our b"
+  }
+ ],
+ "job_to_pass_min": 17.2,
+ "at": "2026-12-01T02:28:46Z",
+ "findings": [],
+ "notes": [
+  "first frame: shot 0 street-fighter-6-ed-lily-outfit-4-dec-17-gonintendo-sf6-arjun-gameplaytrailer-multi-en-esrb-hd-steam.mp4 starts at 0.0 s, the video at 2.02 s; its first 2.02 s are lost",
+  "first frame: shot 1 street-fighter-6-ed-lily-outfit-4-dec-17-gonintendo-sf6-arjun-gameplaytrailer-multi-en-esrb-hd-steam.mp4 starts at 0.0 s, the video at 2.02 s; its first 2.02 s are lost",
+  "first frame: shot 2 street-fighter-6-ed-lily-outfit-4-dec-17-gonintendo-sf6-arjun-gameplaytrailer-multi-en-esrb-hd-steam.mp4 starts at 0.0 s, the video at 2.02 s; its first 2.02 s are lost",
+  "first frame: shot 3 street-fighter-6-ed-lily-outfit-4-dec-17-gonintendo-sf6-arjun-gameplaytrailer-multi-en-esrb-hd-steam.mp4 starts at 0.0 s, the video at 2.02 s; its first 2.02 s are lost",
+  "first frame: shot 4 street-fighter-6-ed-lily-outfit-4-dec-17-gonintendo-sf6-arjun-gameplaytrailer-multi-en-esrb-hd-steam.mp4 starts at 0.0 s, the video at 2.02 s; its first 2.02 s are lost",
+  "length 11.8 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "render_job: audio split: not applied, audio as rendered; reason music only 31.1% of the track (< 40.0%); music_pct 31.1; leak_pct 4.9; cache {'hit': 0, 'miss': 6}; separate_secs 6.9; secs 9.1",
+  "render_job: lifeless: {\"score\": 12.8, \"still_share\": 0.137, \"longest_still\": 1.6, \"cuts_per_10s\": 5.98, \"held_under_text\": 0.0, \"secs\": 11.7, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+ ],
+ "autofixed": [
+  {
+   "where": "credit 1",
+   "rule": "credit_width",
+   "what": "set one line at 36 px (was 40 px, too wide for the safe zone)",
+   "before": {
+    "text": "المصدر: موقع جو نينتيندو (GoNintendo)،\nولقطات من صفحة اللعبة على Steam",
+    "size": 40
+   },
+   "after": {
+    "text": "المصدر: GoNintendo · اللقطات: صفحة اللعبة على Steam",
+    "size": 36
+   }
+  }
+ ],
+ "job_sha": "2bbf101d1ad168154ae7fb7edc13deb407c0c72b",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 1.78,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/street-fighter-6-ed-lily-outfit-4-dec-17-gonintendo-look-1.jpg",
+  "cards/2026-12/street-fighter-6-ed-lily-outfit-4-dec-17-gonintendo-look-2.jpg",
+  "cards/2026-12/street-fighter-6-ed-lily-outfit-4-dec-17-gonintendo-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "trailer-music (ladder b: audio split not applied (music only 31.1% of the track (< 40.0%)) on a trailer track under 4 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or our bed.)",
+ "shot_read": {
+  "secs": 57.3,
+  "files": {
+   "street-fighter-6-ed-lily-outfit-4-dec-17-gonintendo-sf6-arjun-gameplaytrailer-multi-en-esrb-hd-steam.mp4": {
+    "secs": 56.8,
+    "cached": false,
+    "stages": {
+     "decode": 24.9,
+     "autofocus": 46.1,
+     "ocr": 46.1,
+     "smear": 56.3,
+     "scenes": 56.7
+    },
+    "incomplete": null
+   }
+  }
+ },
+ "job_path": "jobs/done/street-fighter-6-ed-lily-outfit-4-dec-17-gonintendo.json",
+ "stage_minutes": {
+  "queue": 7.43,
+  "setup": 0.17,
+  "fetch": 0.79,
+  "shots": 5.38,
+  "checks": 0.35,
+  "render": 1.77,
+  "after": 0.59,
+  "job": 8.87
+ },
+ "job_after_autofix": {
+  "name": "street-fighter-6-ed-lily-outfit-4-dec-17-gonintendo",
+  "story": "2026-12-01-street-fighter-6-ed-lily-outfit-4-dec-17-gonintendo",
+  "footage_source": "steam:1364780",
+  "kind_news": "date",
+  "story_class": "trailer",
+  "story_class_why": "kind date",
+  "skin_why": "genre fighting: its kit is not built yet (skins.KITS scifi, fantasy)",
+  "built_by": "server-slip",
+  "render_lane": "server",
+  "out": "cards/2026-12/street-fighter-6-ed-lily-outfit-4-dec-17-gonintendo-reel-v1.mp4",
+  "split_fallback": "ladder",
+  "footage": [
+   {
+    "file": "street-fighter-6-ed-lily-outfit-4-dec-17-gonintendo-sf6-arjun-gameplaytrailer-multi-en-esrb-hd-steam.mp4",
+    "steam": 1364780,
+    "trailer": "SF6_ARJUN_Gameplaytrailer_Multi_EN_ESRB_HD_Steam",
+    "start": 0,
+    "seconds": 120,
+    "trailer_id": "1364780"
+   },
+   {
+    "file": "street-fighter-6-ed-lily-outfit-4-dec-17-gonintendo-sf6-yasmine-gameplaytrailer-multi-en-esrb-hd-steam.mp4",
+    "steam": 1364780,
+    "trailer": "SF6_YASMINE_Gameplaytrailer_Multi_EN_ESRB_HD_Steam",
+    "start": 0,
+    "seconds": 120,
+    "trailer_id": "1364780"
+   },
+   {
+    "file": "street-fighter-6-ed-lily-outfit-4-dec-17-gonintendo-sf6-outfit4-viper-en-esrb-hd-steam.mp4",
+    "steam": 1364780,
+    "trailer": "SF6_Outfit4_Viper_EN_ESRB_HD_Steam",
+    "start": 0,
+    "seconds": 120,
+    "trailer_id": "1364780"
+   }
+  ],
+  "shots": [
+   [
+    "street-fighter-6-ed-lily-outfit-4-dec-17-gonintendo-sf6-arjun-gameplaytrailer-multi-en-esrb-hd-steam.mp4",
+    0.0,
+    3.8,
+    null
+   ],
+   [
+    "street-fighter-6-ed-lily-outfit-4-dec-17-gonintendo-sf6-arjun-gameplaytrailer-multi-en-esrb-hd-steam.mp4",
+    0.0,
+    2.2,
+    null
+   ],
+   [
+    "street-fighter-6-ed-lily-outfit-4-dec-17-gonintendo-sf6-arjun-gameplaytrailer-multi-en-esrb-hd-steam.mp4",
+    0.0,
+    2.2,
+    null
+   ],
+   [
+    "street-fighter-6-ed-lily-outfit-4-dec-17-gonintendo-sf6-arjun-gameplaytrailer-multi-en-esrb-hd-steam.mp4",
+    0.0,
+    2.6,
+    null
+   ],
+   [
+    "street-fighter-6-ed-lily-outfit-4-dec-17-gonintendo-sf6-arjun-gameplaytrailer-multi-en-esrb-hd-steam.mp4",
+    0.0,
+    2.6,
+    null
+   ]
+  ],
+  "lines": [
+   [
+    1,
+    2,
+    [
+     [
+      "ويحمل الزي عنوان «عطلة\nعلى الشاطئ»",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    3,
+    4,
+    [
+     [
+      "وقد ظهر له عرض دعائي\nعلى قناة PlayStation الرسمية",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    4,
+    "المصدر: GoNintendo · اللقطات: صفحة اللعبة على Steam",
+    {
+     "size": 36,
+     "band": true
+    }
+   ]
+  ],
+  "spoken": "ذكر موقع جو نينتيندو أن الزي الرابع لشخصيتي Ed و Lily سيصدر في Street Fighter 6 في 17 ديسمبر. ويحمل الزي عنوان «عطلة على الشاطئ». وقد ظهر له عرض دعائي على قناة PlayStation الرسمية.",
+  "headline": "زي جديد لـ Ed و Lily\nفي Street Fighter 6",
+  "label": "تقرير",
+  "game": "Street Fighter 6",
+  "game_short": "Street Fighter 6",
+  "game_key": "street fighter vi",
+  "genre": [
+   "fighting"
+  ],
+  "texts": {
+   "instagram": "تقرير: زي جديد لـ Ed وLily في Street Fighter 6 يصدر في 17 ديسمبر\n\nذكر موقع جو نينتيندو (GoNintendo) أن الزي الرابع لشخصيتي Ed وLily سيصدر في 17 ديسمبر، وأنه يحمل عنوان «عطلة على الشاطئ».\n\nوقد ظهر له عرض دعائي على قناة PlayStation الرسمية.\n\nاللقطات من صفحة اللعبة على Steam.\n\nالمصدر: موقع جو نينتيندو (GoNintendo).\n\n#ألعاب #أخبار_الألعاب #StreetFighter6 #Capcom",
+   "x": "تقرير: الزي الرابع لشخصيتي Ed وLily يصدر في Street Fighter 6 في 17 ديسمبر بعنوان «عطلة على الشاطئ»، بحسب موقع جو نينتيندو (GoNintendo).",
+   "threads": "تقرير: زي جديد لـ Ed وLily في Street Fighter 6 في 17 ديسمبر.\n\nيحمل عنوان «عطلة على الشاطئ» وظهر له عرض دعائي على قناة PlayStation.\n\nالمصدر: موقع جو نينتيندو (GoNintendo)"
+  },
+  "source": "موقع جو نينتيندو (GoNintendo)، ولقطات من صفحة اللعبة على Steam",
+  "date": "17 Dec 2026",
+  "theme": "gold",
+  "style": null,
+  "template": "trailer",
+  "skin": "house",
+  "cut": false,
+  "track": [
+   "street-fighter-6-ed-lily-outfit-4-dec-17-gonintendo-sf6-arjun-gameplaytrailer-multi-en-esrb-hd-steam.mp4",
+   0.0
+  ],
+  "track_from_first_shot": true,
+  "angle": {
+   "why_now": "GoNintendo reported on 30 Nov 2026 that Outfit 4 for Ed and Lily launches on Dec 17; PlayStation posted the showcase trailer on 1 Dec.",
+   "what_it_means_here": "A new cosmetic set for two Street Fighter 6 characters, a big fighting series with a loyal Arab audience."
+  },
+  "decision_log": {
+   "source": "server slip build (adv-20261117-server-news-line-editor-model Phase 1)",
+   "template": "trailer: kind date",
+   "skin": "house: genre fighting: its kit is not built yet (skins.KITS scifi, fantasy)",
+   "footage": "street-fighter-6-ed-lily-outfit-4-dec-17-gonintendo-sf6-arjun-gameplaytrailer-multi-en-esrb-hd-steam.mp4 from the resolver (steam:1364780)",
+   "shots": "server-picked clean stretches in source order (autoshots)",
+   "music": "the trailer's own sound from the first shot (sound ladder: split, music only, franchise theme, our bed)"
+  },
+  "reel_check": {
+   "source read and first report noted": "yes: Steam store page, Street Fighter 6 (app 1364780) (https://store.steampowered.com/app/1364780/); first report: GoNintendo, 30 Nov 2026; PlayStation trailer 1 Dec 2026 01:00Z",
+   "not already posted (ledger find)": "yes: ledger.py find recorded in the story file at build",
+   "angle before lines": "yes: angle in the slip",
+   "one spoken paragraph, lines cut from it in order": "yes: slip.beats() keeps every word in order; the text check confirms it",
+   "names match names-ar": "yes: slip.name_flags() run; flags listed on the result for the editor",
+   "release verbs and house rules": "yes: slip.problems() (Arabic first, no em dash, Western digits, hashtags only on Instagram)",
+   "footage first, official": "yes: steam 1364780 from the resolver, decode clean",
+   "credit on every clip": "yes: one credit over every shot",
+   "sound": "yes: trailer sound from the first shot, split per shot on the server",
+   "picture matches the lines": "n/a: shots are picked by the server; the editor reviews the look frames at the ticket"
+  },
+  "shots_auto": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ }
+}
