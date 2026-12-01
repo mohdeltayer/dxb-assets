@@ -1,14 +1,26 @@
 {
  "id": "2026-12-02-stink-buddies-steam-jan-13-2027",
- "state": "failed",
- "problems": [
-  "footage: no decode-clean official video from the footage source (steam:4509370; 1 found)"
- ],
+ "state": "built",
+ "problems": [],
  "flags": [
   "slip texts fixed mechanically: x, threads"
  ],
- "at": "2026-12-01T23:13:20Z",
- "run": "46767582550",
+ "at": "2026-12-01T23:15:13Z",
+ "footage": {
+  "name": "Stink Buddies - Announcement Trailer",
+  "width": 1920,
+  "height": 1080,
+  "fps": 29.97,
+  "mbps": 5.72,
+  "rows": 1080,
+  "duration": 57.18,
+  "decode_clean": true
+ },
+ "job": "jobs/live/stink-buddies-steam-jan-13-2027.json",
+ "story": "newsroom/stories/2026-12-02-stink-buddies-steam-jan-13-2027.json",
+ "lines": 4,
+ "shots": 9,
+ "run": "46767661311",
  "lane": "live",
- "build_secs": 108
+ "build_secs": 42
 }
