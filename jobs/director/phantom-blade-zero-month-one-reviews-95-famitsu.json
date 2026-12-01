@@ -1,0 +1,8 @@
+{"story": "2026-12-01-phantom-blade-zero-month-one-reviews-95-famitsu",
+ "out": "cards/2026-12/phantom-blade-zero-month-one-reviews-95-famitsu-reel-v1.mp4",
+ "verdict": "fix",
+ "reason": "factual_error",
+ "fix": "The figure card read 'التقييم 95' (a score out of 100) while the source says 95 percent of Steam reviews are positive; relabel it as a positive-review rate.",
+ "reasons": ["subtitles, headline and credit true against the slip and Famitsu", "figure card label read as a score, not a positive rate", "no graphic content beyond stylized action"],
+ "job_patch": {"gfx": [{"file": "phantom-blade-zero-month-one-reviews-95-famitsu-gfx-figure.png", "kind": "fact", "value": "95%", "label": "تقييمات إيجابية على Steam"}]},
+ "at": "2026-12-01T06:30:00Z", "by": "director-p2"}
