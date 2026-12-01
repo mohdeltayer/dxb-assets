@@ -1,10 +1,40 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-01T17:52:01Z",
- "seq": 1086,
+ "generated_at": "2026-12-01T18:00:41Z",
+ "seq": 1087,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 28034,
+   "source": "Xbox Wire",
+   "source_kind": "official",
+   "title": "Marathon: The Art of Symbiosis",
+   "url": "https://news.xbox.com/en-us/2026/12/01/marathon-the-art-of-symbiosis/",
+   "published": "2026-12-01T18:00Z",
+   "first_seen": "2026-12-01T18:00:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/11/image-8511020fb57b63778f69.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/11/image-9-624ea23ad828d4d0b9b0.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/11/image-10-999a866c11d34620ed66.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://store-images.s-microsoft.com/image/apps.42496.14127061896385485.4ca65223-bc93-4cae-b18a-92e0b802ad57.1b4b79d7-1274-483c-8c4d-180e4ba544d9?w=400&h=600"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1087
+  }
+ ],
  "recent": [
   {
    "id": 28033,
@@ -809,9 +839,9 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-01T17:50:10Z",
+  "last_poll_at": "2026-12-01T18:00:14Z",
   "sources_enabled": 101,
-  "sources_ok": 101,
+  "sources_ok": 99,
   "sources_failing": 0,
   "failed": []
  }
