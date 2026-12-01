@@ -1,19 +1,51 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-01T17:10:18Z",
- "seq": 1082,
+ "generated_at": "2026-12-01T17:25:08Z",
+ "seq": 1083,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
   {
-   "id": 27986,
-   "source": "Nintendo US",
-   "source_kind": "page",
-   "title": "12/01/26 See a boulder side of Kirby in the latest trailer for Kirby and the World Beyond Something strange is happening on Planet Popstar. It’ll be up to Kirby",
-   "url": "https://www.nintendo.com/us/whatsnew/see-a-boulder-side-of-kirby-in-the-latest-trailer-for-kirby-and-the-world-beyond/",
-   "published": null,
+   "id": 27991,
+   "source": "PlayStation (YouTube)",
+   "source_kind": "youtube",
+   "title": "Invincible VS - Agent Spider Gameplay Trailer | PS5 Games",
+   "url": "https://www.youtube.com/watch?v=WOCA2A8C854",
+   "published": "2026-12-01T17:15Z",
+   "first_seen": "2026-12-01T17:25:05Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i4.ytimg.com/vi/WOCA2A8C854/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=WOCA2A8C854"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1083
+  }
+ ],
+ "recent": [
+  {
+   "id": 27989,
+   "source": "Xbox (YouTube)",
+   "source_kind": "youtube",
+   "title": "Agent Spider Gameplay Trailer | Invincible VS",
+   "url": "https://www.youtube.com/watch?v=AiWkCJMvTwY",
+   "published": "2026-12-01T17:00Z",
    "first_seen": "2026-12-01T17:10:14Z",
-   "media": [],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i2.ytimg.com/vi/AiWkCJMvTwY/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=AiWkCJMvTwY"
+    }
+   ],
    "breaking_source": true,
    "breaking_seq": 1082
   },
@@ -39,28 +71,17 @@
    "breaking_seq": 1082
   },
   {
-   "id": 27989,
-   "source": "Xbox (YouTube)",
-   "source_kind": "youtube",
-   "title": "Agent Spider Gameplay Trailer | Invincible VS",
-   "url": "https://www.youtube.com/watch?v=AiWkCJMvTwY",
-   "published": "2026-12-01T17:00Z",
+   "id": 27986,
+   "source": "Nintendo US",
+   "source_kind": "page",
+   "title": "12/01/26 See a boulder side of Kirby in the latest trailer for Kirby and the World Beyond Something strange is happening on Planet Popstar. It’ll be up to Kirby",
+   "url": "https://www.nintendo.com/us/whatsnew/see-a-boulder-side-of-kirby-in-the-latest-trailer-for-kirby-and-the-world-beyond/",
+   "published": null,
    "first_seen": "2026-12-01T17:10:14Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i2.ytimg.com/vi/AiWkCJMvTwY/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=AiWkCJMvTwY"
-    }
-   ],
+   "media": [],
    "breaking_source": true,
    "breaking_seq": 1082
-  }
- ],
- "recent": [
+  },
   {
    "id": 27967,
    "source": "Xbox Wire",
@@ -810,32 +831,11 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1029
-  },
-  {
-   "id": 26740,
-   "source": "PlayStation (YouTube)",
-   "source_kind": "youtube",
-   "title": "Rayman Legends Retold - \"One More Time\" Musical Map Trailer | PS5 Games",
-   "url": "https://www.youtube.com/watch?v=TnWO6HJwpK4",
-   "published": "2026-11-30T17:00Z",
-   "first_seen": "2026-11-30T17:15:14Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i1.ytimg.com/vi/TnWO6HJwpK4/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=TnWO6HJwpK4"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1028
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-01T17:10:14Z",
+  "last_poll_at": "2026-12-01T17:25:05Z",
   "sources_enabled": 101,
   "sources_ok": 101,
   "sources_failing": 0,
