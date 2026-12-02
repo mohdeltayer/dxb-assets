@@ -215421,5 +215421,229 @@
   "sound": "bed:neon_c (trailer sound refused: music stem not clean (leftover 35.2% > 5.0%))",
   "footage": true,
   "upload_secs": 6.0
+ },
+ {
+  "name": "marvel-cosmic-invasion-2-million-players-gonintendo-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-02T08:40Z",
+  "stages": {
+   "checks": 3.4,
+   "montage": 37.5,
+   "text": 27.7,
+   "audio": 1.3,
+   "outro": 25.6
+  },
+  "total": 95.5,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-02T08:38Z",
+  "finished_at": "2026-12-02T08:40Z",
+  "render_min": 1.59,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "marvel-cosmic-invasion-2-million-players-gonintendo-launch-trailer.mp4",
+    "start": 6.72,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.54,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "marvel-cosmic-invasion-2-million-players-gonintendo-launch-trailer.mp4",
+    "start": 19.91,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.54,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "marvel-cosmic-invasion-2-million-players-gonintendo-launch-trailer.mp4",
+    "start": 34.98,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.54,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 4,
+    "file": "marvel-cosmic-invasion-2-million-players-gonintendo-launch-trailer.mp4",
+    "start": 48.06,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.54,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 5,
+    "file": "marvel-cosmic-invasion-2-million-players-gonintendo-launch-trailer.mp4",
+    "start": 61.13,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.54,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 6,
+    "file": "marvel-cosmic-invasion-2-million-players-gonintendo-launch-trailer.mp4",
+    "start": 72.2,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.54,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 7,
+    "file": "marvel-cosmic-invasion-2-million-players-gonintendo-launch-trailer.mp4",
+    "start": 79.28,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.54,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 1.78,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": true,
+   "tool": "cocktail-fork",
+   "clean": true,
+   "separate_secs": 8.8,
+   "audio_secs": 44.3,
+   "music_pct": 74.1,
+   "leak_pct": 0.5,
+   "thresholds": {
+    "leak_max_pct": 5.0,
+    "music_min_pct": 40.0
+   },
+   "cache": {
+    "hit": 0,
+    "miss": 6
+   },
+   "effects_shots": 7,
+   "mix_secs": 4.1,
+   "secs": 14.0
+  },
+  "lifeless": {
+   "score": 6.9,
+   "still_share": 0.044,
+   "longest_still": 0.5,
+   "cuts_per_10s": 9.84,
+   "held_under_text": 0.191,
+   "secs": 18.3,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 74.1,
+   "shots": 320.1,
+   "checks": 6.5,
+   "render": 178.4,
+   "after": 41.5
+  },
+  "softgate": {
+   "warnings": 2,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 0,
+     "step": "a",
+     "why": "marvel-cosmic-invasion-2-million-players-gonintendo-launch-trailer.mp4 at 6.72 s for 3.8 s: no clean stretch read, evenly spaced crop"
+    },
+    {
+     "kind": "picture",
+     "slot": 2,
+     "step": "a",
+     "why": "marvel-cosmic-invasion-2-million-players-gonintendo-launch-trailer.mp4 at 19.91 s for 2.2 s: no clean stretch read, evenly spaced crop"
+    },
+    {
+     "kind": "picture",
+     "slot": 3,
+     "step": "a",
+     "why": "marvel-cosmic-invasion-2-million-players-gonintendo-launch-trailer.mp4 at 34.98 s for 2.2 s: no clean stretch read, evenly spaced crop"
+    },
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "a",
+     "why": "marvel-cosmic-invasion-2-million-players-gonintendo-launch-trailer.mp4 at 48.06 s for 2.2 s: no clean stretch read, evenly spaced crop"
+    },
+    {
+     "kind": "picture",
+     "slot": 5,
+     "step": "a",
+     "why": "marvel-cosmic-invasion-2-million-players-gonintendo-launch-trailer.mp4 at 61.13 s for 2.2 s: no clean stretch read, evenly spaced crop"
+    },
+    {
+     "kind": "picture",
+     "slot": 6,
+     "step": "a",
+     "why": "marvel-cosmic-invasion-2-million-players-gonintendo-launch-trailer.mp4 at 72.2 s for 2.2 s: no clean stretch read, evenly spaced crop"
+    },
+    {
+     "kind": "picture",
+     "slot": 7,
+     "step": "a",
+     "why": "marvel-cosmic-invasion-2-million-players-gonintendo-launch-trailer.mp4 at 79.28 s for 2.2 s: no clean stretch read, evenly spaced crop"
+    },
+    {
+     "kind": "picture",
+     "slot": "reel",
+     "step": "a",
+     "why": "fill, not band: the shot scan found no clean stretch before its cap, but the source fills 9:16 at up to 2x; crop kept"
+    },
+    {
+     "kind": "picture",
+     "slot": "reel",
+     "step": "a",
+     "why": "scan cap: 7 automatic slot(s) from the library or evenly spaced"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 621,
+  "queue_wait_secs": 1094,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1249,
+  "peak_mem_mb": 3364,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 100030,
+  "peak_disk_mb": 102613,
+  "min_disk_free_mb": 143493,
+  "setup_min": 0.2,
+  "story": "marvel-cosmic-invasion-2-million-players-gonintendo",
+  "job_sha": "d49f66a4ca0f4127bd384244f21ba2501c65d408",
+  "dispatches": 1,
+  "sound": "trailer",
+  "footage": true
  }
 ]
