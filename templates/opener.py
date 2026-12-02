@@ -49,6 +49,51 @@ def kind_text(job):
     return label or 'خبر جديد'
 
 
+REPORT_LABELS = ('تقرير', 'شائعة', 'تسريب')
+STATS_KINDS = ('sales', 'results', 'numbers', 'famitsu', 'record', 'records', 'milestone', 'players', 'charts')
+DIGEST_KINDS = ('recap', 'list', 'weekly', 'leaving', 'awards', 'roundup', 'digest')
+LAUNCH_KINDS = ('release', 'launch', 'out_now', 'date', 'reveal', 'trailer', 'teaser')
+REGIONAL_KINDS = ('arabic', 'regional', 'guide')
+
+
+def flavour(job):
+    """The sonic.py flavour for the opening jingle and the end card (Mohammad, 2 Dec 2026), the same four-note motif in
+    every one: عاجل breaking; تقرير / شائعة / تسريب the calm neon_c, so a report never sounds like a confirmed launch;
+    retro and on-this-day retro; regional and Arabic-support guides hijaz; numbers, sales, Famitsu and records stats;
+    recaps and lists digest; out now, release date, new trailer and reveal launch; رسمي, updates and anything unmapped
+    the everyday neon."""
+    label = str(job.get('label') or '')
+    kinds = {str(job.get(k) or '').lower() for k in ('kind', 'kind_news')}
+    tpl = str(job.get('template') or '')
+    if label == 'عاجل' or 'breaking' in kinds or job.get('profile') == 'breaking':
+        return 'breaking'
+    if label in REPORT_LABELS:
+        return 'neon_c'
+    if label == 'في مثل هذا اليوم' or tpl == 'retro' or job.get('sound') == 'retro' or kinds & {'retro', 'anniversary'}:
+        return 'retro'
+    if label == 'بالعربية' or job.get('arabic') or kinds & set(REGIONAL_KINDS):
+        return 'hijaz'
+    if label in ('أرقام', 'إحصائيات', 'إنجاز') or tpl in ('numbers', 'reviewscores') or kinds & set(STATS_KINDS):
+        return 'stats'
+    if tpl == 'list' or kinds & set(DIGEST_KINDS):
+        return 'digest'
+    if label in ('متوفر الآن', 'متاح الآن', 'صدر') or kinds & set(LAUNCH_KINDS) or \
+            kind_text(job) in ('متوفر الآن', 'موعد الإصدار', 'عرض جديد'):
+        return 'launch'
+    return 'neon'
+
+
+def jingle_wav(style, secs, tmp):
+    """The flavour's jingle cut to the card's length with a short fade, so it ends with the card."""
+    import sonic
+    full = os.path.join(tmp, f'jingle-{style}.wav')
+    sonic.jingle(style, full)
+    cut = os.path.join(tmp, f'jingle-{style}-{secs:.2f}.wav')
+    subprocess.run(['ffmpeg', '-nostdin', '-y', '-v', 'error', '-i', full, '-t', f'{secs:.3f}',
+                    '-af', f'afade=t=out:st={max(0.0, secs - 0.3):.3f}:d=0.3', cut], check=True)
+    return cut
+
+
 def game_text(job):
     return str(job.get('game_short') or job.get('game') or '').strip()
 
@@ -237,17 +282,14 @@ def build(job, upath, video, resolved=None):
         src = os.path.join(upath, sh[0])
         ar = int(a['sample_rate']) if a else 48000
         ch = int(a.get('channels') or 2) if a else 2
-        track = job.get('track')
-        a_src, a_at = src, float(sh[1] or 0.0)
-        if isinstance(track, (list, tuple)) and len(track) > 1 and isinstance(track[1], (int, float)) and track[1] >= secs:
-            a_src, a_at = os.path.join(upath, track[0]), float(track[1]) - secs   # runs on into the Reel's track
+        style = job.get('jingle') or flavour(job)   # the opening jingle by news kind (Mohammad, 2 Dec 2026)
+        a_src, a_at = jingle_wav(style, secs, tmp), 0.0
         vf = (f"[0:v]scale=-2:{H}:flags=lanczos,crop={W}:{H}:'(iw-{W})*{focus:.3f}':0,setsar=1,"
               f"fps={fps:.3f},format=yuv420p[bg];[bg][1:v]overlay=0:0[v]")
-        af = f"[2:a]aresample={ar},aformat=channel_layouts={'stereo' if ch == 2 else 'mono'},afade=t=in:d=0.3[a]"
+        af = f"[2:a]aresample={ar},aformat=channel_layouts={'stereo' if ch == 2 else 'mono'}[a]"
         still = src.lower().endswith(('.jpg', '.jpeg', '.png', '.webp'))
         if still:                                   # an official still of the news: a slow push-in for the two seconds
             vf = vf.replace('[0:v]', f"[0:v]zoompan=z='1+0.02*on/{int(secs * fps)}':d={int(secs * fps)}:s=3840x2160:fps={fps:.3f},", 1)
-            a_src, a_at = (a_src, a_at) if a_src != src else (None, 0.0)
         vin = (['-loop', '1', '-t', f'{secs:.3f}', '-i', src] if still else
                ['-ss', f'{float(sh[1] or 0):.3f}', '-t', f'{secs:.3f}', '-i', src])
         ain = (['-ss', f'{a_at:.3f}', '-t', f'{secs:.3f}', '-i', a_src] if a_src else
@@ -269,7 +311,7 @@ def build(job, upath, video, resolved=None):
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
     tried = ', '.join(f'shot {p[0]} luma {p[3]:.0f}/{p[4]:.0f}' for p in picks)
-    return (f'opening card «{kind_text(job) if not opt.get("text") else opt["text"]}» on {sh[0]} at {float(sh[1] or 0):.2f} s, '
+    return (f'opening card «{kind_text(job) if not opt.get("text") else opt["text"]}», jingle {style}, on {sh[0]} at {float(sh[1] or 0):.2f} s, '
             f'focus {focus:.2f}; behind the text luma {mean:.0f}, spread {spread:.0f}, shadow x{min(strength, 1.9):.2f} '
             f'(tried {tried})')
 

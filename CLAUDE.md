@@ -249,6 +249,15 @@ inserts, breaking and عاجل, Famitsu, series episodes; `"new_layout": false` 
    subject) apply to the opening card only.
 5. Numbers, people and list templates keep their own layouts for now. [New default layout, 1 Dec 2026]
 
+
+**Opening jingle by news kind** (Mohammad, 2 Dec 2026). The 2 s opening card plays a sonic.py jingle chosen by the news
+kind (`opener.flavour`), the same four-note motif in every one, cut to the card's length with a 0.3 s fade: عاجل
+breaking; متوفر الآن, موعد الإصدار, new trailer and reveal launch; رسمي and updates neon; numbers, sales, Famitsu and
+records stats; تقرير, شائعة and تسريب the calmer neon_c (its jingle slowed to 0.22 s a note), so a report never sounds
+like a confirmed launch; retro and on-this-day retro; regional and Arabic-support guides hijaz; recaps and lists digest;
+anything unmapped neon. One flavour per Reel: the end card and, on a Reel with no trailer sound, the bed under the body
+take the same flavour (`job["jingle"]`, `reel(sound_fixed=True)`, no everyday-bed rotation). Reels without an opening
+card (numbers, people, list, breaking, Famitsu, series) keep their end-card flavour as before.
 **Stills: no pan, one push-in, cut to change** (Mohammad, 1 Dec 2026, after the Helldivers 2 Warbond Reel: one still kept
 panning left and right and made him dizzy). Autofix only, never a refusal.
 1. A still never pans back and forth and never reverses. Its only motion: none, or one slow push-in of 2 to 4% over the

@@ -342,7 +342,9 @@ def sound_for(job, out, draft=False):
         voiced = bool(job.get('speech_ok') or job.get('speech_keep'))
         return job.get('sound'), 'trailer-voiced' if voiced else 'trailer'
     named = job.get('sound')
-    if job.get('tribute'):
+    if job.get('jingle'):                       # the opening jingle's flavour carries the bed too (2 Dec 2026)
+        pick = job['jingle']
+    elif job.get('tribute'):
         pick = named or 'neon_c'
     elif _G.SOUNDS.get(job.get('label')):
         pick = _G.SOUNDS[job['label']]
@@ -2227,6 +2229,10 @@ def run(job, draft=False):
         SG_.guarded('person plate', PF.fix, job)
     if SG_.soft(job):
         SG_.guarded('new layout', default_layout, job)   # the new default layout on every lane (2 Dec 2026)
+    if job.get('opener') and not draft:          # one flavour per Reel: opening jingle, bed and end card (2 Dec 2026)
+        import opener as OP_
+        job['jingle'] = job['sound'] = OP_.flavour(job)
+        print(f"render_job: jingle: {job['jingle']} (opening card, bed and end card)", flush=True)
     for item in job.get('footage', []):
         fetch(item)
     gfx(job)
@@ -2289,7 +2295,7 @@ def run(job, draft=False):
         reel.HEAD_TOP = keep_top - reel.CHIP_DROP
     try:
       done = reel.reel(shot_list, job['headline'], job['label'], place(job), job['source'], job['date'], out,
-                     theme=job['theme'], style=style, sound=snd, country=job.get('country'),
+                     theme=job['theme'], style=style, sound=snd, sound_fixed=bool(job.get('jingle')), country=job.get('country'),
                      head_size=job.get('head_size', reel.HEAD_SIZE), draft=draft, track=tup(job.get('track')), cut=job.get('cut', False),
                      credits=[tuple(c) for c in job['credits']] if job.get('credits') else None,
                      strip=strip_items(job) if job.get('strip') else None,

@@ -2297,7 +2297,8 @@ def reel(shots, headline, label, lines, source, date, out, theme='stylized', sou
          country=None, head_secs=3.5, vivid=True, style=None, voice=None, duck_db=18,
          lowres_ok=False, read_check=True, track=None, draft=False, head_size=HEAD_SIZE, cut=False, credits=None, strip=None,
          products=None, template=None, tribute=False, reveal=None, profile=None, pace_ok=False, skin=None,
-         person=None, blocky_ok=None, apart=None, page=None, showcase=None, showcase_fit=None, showcase_bg='blur', showcase_rows=2):
+         person=None, blocky_ok=None, apart=None, page=None, showcase=None, showcase_fit=None, showcase_bg='blur', showcase_rows=2,
+         sound_fixed=False):
     """`showcase`: the reason this Reel takes the showcase layout (showcase_reason; see SHOWCASE above): the footage
     uncropped in a box between the bands, the headline up for the whole Reel, the lines, `strip` (as key facts) and the
     credits as text in the bottom band, the lines back to back so no band is ever empty. Cards, products, person
@@ -2377,7 +2378,7 @@ def reel(shots, headline, label, lines, source, date, out, theme='stylized', sou
             return reel(shots, headline, label, lines, source, date, out, theme, sound, country, head_secs, vivid,
                         style, voice, duck_db, lowres_ok, read_check, track, draft, head_size, credits=credits, strip=strip,
                         products=products, template=template, tribute=tribute, reveal=reveal, profile=profile, pace_ok=pace_ok,
-                        skin=skin, person=person, blocky_ok=blocky_ok, apart=apart, page=page, showcase=showcase, showcase_fit=showcase_fit, showcase_bg=showcase_bg, showcase_rows=showcase_rows)
+                        skin=skin, person=person, blocky_ok=blocky_ok, apart=apart, page=page, showcase=showcase, showcase_fit=showcase_fit, showcase_bg=showcase_bg, showcase_rows=showcase_rows, sound_fixed=sound_fixed)
         finally:
             X = keep
     global FINISH
@@ -2387,7 +2388,7 @@ def reel(shots, headline, label, lines, source, date, out, theme='stylized', sou
             return reel(shots, headline, label, lines, source, date, out, theme, sound, country, head_secs, vivid,
                         style, voice, duck_db, lowres_ok, read_check, track, draft, head_size, cut, credits=credits, strip=strip,
                         products=products, template=template, tribute=tribute, reveal=reveal, profile=profile, pace_ok=pace_ok,
-                        skin=skin, person=person, blocky_ok=blocky_ok, apart=apart, page=page, showcase=showcase, showcase_fit=showcase_fit, showcase_bg=showcase_bg, showcase_rows=showcase_rows)
+                        skin=skin, person=person, blocky_ok=blocky_ok, apart=apart, page=page, showcase=showcase, showcase_fit=showcase_fit, showcase_bg=showcase_bg, showcase_rows=showcase_rows, sound_fixed=sound_fixed)
         finally:
             FINISH = keep_f
     if profile and not PROFILES[profile].get('music', True) and isinstance(track, (tuple, list)) and len(track) > 2:
@@ -2629,7 +2630,9 @@ def reel(shots, headline, label, lines, source, date, out, theme='stylized', sou
         return done, starts, end
     sound = sound or G.SOUNDS.get(label, 'neon')
     bed = None                             # clips with no sound rotate the everyday bed; the jingle stays
-    if sound == 'neon':
+    if sound_fixed:                        # one flavour per Reel (opening jingle, 2 Dec 2026): outro's bed of `sound`
+        pass
+    elif sound == 'neon':
         bed = outro.evolving_bed(sonic.rotate(os.path.basename(out)), end)
     elif sound in sonic.EVERYDAY:              # a named everyday bed (the tribute's calm neon_c)
         bed = outro.evolving_bed(sound, end)

@@ -103,7 +103,7 @@ FLAVOURS = {
                       lead='marimba', arp='marimba', bpm=100, step=0.16, drums='light',
                       pattern=[0, 2, 1, 3, 2, 0, 3, 1]),
     'neon_c':    dict(NEON, prog=[['D3', 'F#3', 'A3', 'C#4'], ['G2', 'B2', 'D3', 'F#3']],
-                      lead='vibes', arp='vibes', bpm=84, step=0.16, rate=4,
+                      lead='vibes', arp='vibes', bpm=84, step=0.22, rate=4,   # step 0.22: the calmer jingle for reports (2 Dec 2026)
                       pattern=[0, 2, 3, 1]),
     'neon_d':    dict(NEON, prog=[['D3', 'F#3', 'A3', 'D4'], ['E3', 'G3', 'B3', 'E4'],
                                   ['G2', 'B2', 'D3', 'G3'], ['A2', 'C#3', 'E3', 'A3']],

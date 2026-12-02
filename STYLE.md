@@ -1144,3 +1144,10 @@ server fixes what it finds:
 The showcase covers the whole Reel (the layout's bands carry the headline and lines), not one shot. Autofixes, never
 refusals; a long shot no trim could fix is a warning. A shot checked by eye can be waived with
 `"frame_ok": [[file, start, reason]]`. [Crop fix, 26 Nov 2026]
+
+## Opening jingle by news kind (Mohammad, 2 Dec 2026)
+
+- The opening card's sound is a jingle in the story's flavour, cut to 2 s: عاجل breaking; out now, release date, new
+  trailer, reveal launch; رسمي and updates neon; numbers, sales, Famitsu, records stats; تقرير, شائعة, تسريب the calm
+  neon_c (slower); retro and on-this-day retro; regional and Arabic-support guides hijaz; recaps and lists digest; else neon.
+- One flavour per Reel: the end card (and a body bed, when there is no trailer sound) uses the same flavour.
