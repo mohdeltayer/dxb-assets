@@ -1,10 +1,23 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-02T12:52:07Z",
- "seq": 1118,
+ "generated_at": "2026-12-02T13:00:11Z",
+ "seq": 1119,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 28818,
+   "source": "PlayStation Blog",
+   "source_kind": "official",
+   "title": "How the design of Queen’s Domain created a vast, secret-filled world",
+   "url": "https://blog.playstation.com/2026/12/02/how-the-design-of-queens-domain-created-a-vast-secret-filled-world/",
+   "published": "2026-12-02T13:00Z",
+   "first_seen": "2026-12-02T13:00:05Z",
+   "media": [],
+   "breaking_source": true,
+   "breaking_seq": 1119
+  }
+ ],
  "recent": [
   {
    "id": 28638,
@@ -829,7 +842,7 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-02T12:50:15Z",
+  "last_poll_at": "2026-12-02T13:00:05Z",
   "sources_enabled": 101,
   "sources_ok": 100,
   "sources_failing": 0,
