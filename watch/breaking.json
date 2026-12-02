@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-02T20:52:05Z",
- "seq": 1141,
+ "generated_at": "2026-12-02T21:52:09Z",
+ "seq": 1142,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [],
  "recent": [
@@ -494,12 +494,10 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-02T20:50:04Z",
+  "last_poll_at": "2026-12-02T21:50:14Z",
   "sources_enabled": 101,
-  "sources_ok": 100,
-  "sources_failing": 1,
-  "failed": [
-   "Manga Productions (ValueError: no items found, page changed?, 5x)"
-  ]
+  "sources_ok": 101,
+  "sources_failing": 0,
+  "failed": []
  }
 }
