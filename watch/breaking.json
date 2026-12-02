@@ -1,10 +1,33 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-02T19:00:07Z",
- "seq": 1136,
+ "generated_at": "2026-12-02T19:15:09Z",
+ "seq": 1137,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 29245,
+   "source": "PlayStation (YouTube)",
+   "source_kind": "youtube",
+   "title": "Go Slimey Go! - Gameplay Trailer | PS5 & PS4 Games",
+   "url": "https://www.youtube.com/watch?v=KfU7Wb0UopQ",
+   "published": "2026-12-02T19:00Z",
+   "first_seen": "2026-12-02T19:15:04Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i4.ytimg.com/vi/KfU7Wb0UopQ/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=KfU7Wb0UopQ"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1137
+  }
+ ],
+ "recent": [
   {
    "id": 29228,
    "source": "Xbox Wire",
@@ -21,9 +44,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1136
-  }
- ],
- "recent": [
+  },
   {
    "id": 29155,
    "source": "Xbox Wire",
@@ -466,23 +487,11 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1093
-  },
-  {
-   "id": 28120,
-   "source": "Xbox Wire",
-   "source_kind": "official",
-   "title": "Happy Holidays From EA Play!",
-   "url": "https://news.xbox.com/en-us/2026/12/01/ea-play-december/",
-   "published": "2026-12-01T19:00Z",
-   "first_seen": "2026-12-01T19:00:14Z",
-   "media": [],
-   "breaking_source": true,
-   "breaking_seq": 1092
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-02T19:00:05Z",
+  "last_poll_at": "2026-12-02T19:15:04Z",
   "sources_enabled": 101,
   "sources_ok": 100,
   "sources_failing": 1,
