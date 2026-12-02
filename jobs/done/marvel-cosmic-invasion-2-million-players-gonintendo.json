@@ -8,7 +8,7 @@
  "skin_why": "genre action: its kit is not built yet (skins.KITS scifi, fantasy)",
  "built_by": "server-slip",
  "render_lane": "server",
- "out": "cards/2026-12/marvel-cosmic-invasion-2-million-players-gonintendo-reel-v1.mp4",
+ "out": "cards/2026-12/marvel-cosmic-invasion-2-million-players-gonintendo-reel-v2.mp4",
  "split_fallback": "ladder",
  "footage": [
   {
@@ -124,7 +124,7 @@
   ]
  ],
  "spoken": "ذكر موقع GoNintendo أن الناشر Dotemu أعلن وصول MARVEL Cosmic Invasion إلى مليوني لاعب على جميع المنصات. وكان الناشر قد أعلن سابقًا بلوغ مليون ونصف المليون لاعب. وتحظى اللعبة بتقييم إيجابي جدًا على Steam بنسبة 88 بالمئة.",
- "headline": "مليون 2 لاعب\nفي MARVEL Cosmic Invasion",
+ "headline": "مليوني لاعب\nفي MARVEL Cosmic Invasion",
  "label": "تقرير",
  "game": "MARVEL Cosmic Invasion",
  "game_short": null,
@@ -175,11 +175,11 @@
  },
  "gfx": [
   {
-   "file": "marvel-cosmic-invasion-2-million-players-gonintendo-gfx-figure.png",
    "kind": "fact",
    "value": "2",
    "label": "اللاعبون",
-   "note": "لاعب"
+   "note": "مليون لاعب",
+   "file": "marvel-cosmic-invasion-2-million-players-gonintendo-gfx-figure.png"
   }
  ],
  "ground_footage": [
@@ -195,5 +195,9 @@
   5,
   6,
   7
- ]
+ ],
+ "rerender": {
+  "reason": "unclear_text",
+  "note": "Headline and stat card read as \"million 2 players\"; say «مليوني لاعب» and put «مليون لاعب» under the 2."
+ }
 }
