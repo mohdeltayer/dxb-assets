@@ -1983,9 +1983,12 @@ def bed_under(job, video, why):
     import tracksplit as TS
     import sonic as _S
     import outro as _O
-    pick = _S.rotate(os.path.basename(job['out']))
-    if os.environ.get('RUNNER_TEMP'):
-        json.dump([os.path.basename(job['out']), pick], open(os.path.join(os.environ['RUNNER_TEMP'], 'bed.json'), 'w'))
+    if job.get('jingle'):                       # one flavour per Reel: the opening jingle's flavour (2 Dec 2026)
+        pick = job['jingle']
+    else:
+        pick = _S.rotate(os.path.basename(job['out']))
+        if os.environ.get('RUNNER_TEMP'):
+            json.dump([os.path.basename(job['out']), pick], open(os.path.join(os.environ['RUNNER_TEMP'], 'bed.json'), 'w'))
     total = TS._dur(video)
     body = max(0.5, total - TS.CARD)
     old = TS._audio(video, 0, total)
