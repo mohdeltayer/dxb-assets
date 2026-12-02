@@ -410,6 +410,22 @@ def _block_fit(text):
     return _block_lines(text), False
 
 
+def _arabic_cut(t):
+    """(head, tail) of `t` cut at the word boundary nearest its middle where the tail opens on an Arabic word (not a
+    Latin word, a digit, a bracket or a glued prefix such as «لـ»); (t, '') when there is no such boundary."""
+    w = t.split()
+    ar = lambda x: bool(re.match('[\u0621-\u064A]', x.lstrip('«"(')) and not x.endswith('ـ'))
+    ok = [k for k in range(1, len(w)) if ar(w[k])]
+    if not ok:
+        return t, ''
+    half = len(t) / 2
+    near = lambda k: abs(len(' '.join(w[:k])) - half)
+    joint = lambda k: w[k - 1].endswith(('،', ',', '؛')) or (w[k].startswith('و') and len(w[k]) > 2)
+    good = [k for k in ok if joint(k) and near(k) <= len(t) * 0.3]   # a comma or «و» close enough to the middle
+    k = min(good or ok, key=near)
+    return ' '.join(w[:k]), ' '.join(w[k:])
+
+
 def story_blocks(job):
     """The new default layout's story text (Mohammad, 1 Dec 2026): the spoken paragraph as whole sentences, two to three
     full lines a block (a block over three lines is cut at the comma nearest its middle, else after its second line),
@@ -433,13 +449,16 @@ def story_blocks(job):
             SG_.warn('story blocks', f'sentence too wide at 32 px, left off screen: {t[:80]}')
             continue
         good = [m.start() for m in re.finditer('،', t)
-                if len(_block_lines(t[:m.start() + 1])) >= 2 and 2 <= len(_block_lines(t[m.start() + 1:])) <= 3]
+                if re.match('[\u0621-\u064A]', t[m.start() + 1:].strip())   # the second part opens on an Arabic word
+                and len(_block_lines(t[:m.start() + 1])) >= 2 and 2 <= len(_block_lines(t[m.start() + 1:])) <= 3]
         if good:                                 # a comma that leaves two full lines either side
             cut = min(good, key=lambda i: abs(i - len(t) / 2))
             head, tail = t[:cut + 1].strip(), t[cut + 1:].strip()
-        else:                                    # else the lines split evenly (2 + 2, 2 + 3)
-            half = len(ls) // 2
-            head, tail = ' '.join(ls[:half]), ' '.join(ls[half:])
+        else:                                    # else split near the middle, the second part opening on an Arabic word
+            head, tail = _arabic_cut(t)          # never inside a Latin name (Ace Combat 8, 2 Dec: «Shilage التي ظهرت»)
+        if not tail:                             # no Arabic boundary to cut at: the sentence stays whole
+            blocks.append('\n'.join(ls))
+            continue
         todo[:0] = [x for x in (head, tail) if x]
     k = 0                                         # a block of one line joins a neighbour when the two fit in three
     while k < len(blocks):
