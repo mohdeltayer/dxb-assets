@@ -1,10 +1,33 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-02T13:00:11Z",
- "seq": 1119,
+ "generated_at": "2026-12-02T13:15:18Z",
+ "seq": 1120,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 28833,
+   "source": "PlayStation (YouTube)",
+   "source_kind": "youtube",
+   "title": "Luma Island - Launch Trailer | PS5 Games",
+   "url": "https://www.youtube.com/watch?v=rFhYLd_fWM8",
+   "published": "2026-12-02T13:00Z",
+   "first_seen": "2026-12-02T13:15:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i3.ytimg.com/vi/rFhYLd_fWM8/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=rFhYLd_fWM8"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1120
+  }
+ ],
+ "recent": [
   {
    "id": 28818,
    "source": "PlayStation Blog",
@@ -16,9 +39,7 @@
    "media": [],
    "breaking_source": true,
    "breaking_seq": 1119
-  }
- ],
- "recent": [
+  },
   {
    "id": 28638,
    "source": "PlayStation (YouTube)",
@@ -805,46 +826,13 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1065
-  },
-  {
-   "id": 27632,
-   "source": "PlayStation (YouTube)",
-   "source_kind": "youtube",
-   "title": "Helldivers 2 - Helldrivers Essential Warbond | PS5 & PC Games",
-   "url": "https://www.youtube.com/watch?v=YRwaUm5d4RM",
-   "published": "2026-12-01T13:00Z",
-   "first_seen": "2026-12-01T13:15:14Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i2.ytimg.com/vi/YRwaUm5d4RM/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=YRwaUm5d4RM"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1064
-  },
-  {
-   "id": 27607,
-   "source": "PlayStation Blog",
-   "source_kind": "official",
-   "title": "PlayStation Blog Game of the Year Awards 2026: nominees announced, voting polls open",
-   "url": "https://blog.playstation.com/2026/12/01/playstation-blog-game-of-the-year-awards-2026-nominees-announced-voting-polls-open/",
-   "published": "2026-12-01T13:00Z",
-   "first_seen": "2026-12-01T13:05:15Z",
-   "media": [],
-   "breaking_source": true,
-   "breaking_seq": 1063
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-02T13:00:05Z",
+  "last_poll_at": "2026-12-02T13:15:14Z",
   "sources_enabled": 101,
-  "sources_ok": 100,
+  "sources_ok": 101,
   "sources_failing": 0,
   "failed": []
  }
