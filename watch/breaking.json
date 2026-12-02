@@ -1,10 +1,11 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-02T14:10:08Z",
- "seq": 1122,
+ "generated_at": "2026-12-02T14:52:06Z",
+ "seq": 1123,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [
+ "items": [],
+ "recent": [
   {
    "id": 28866,
    "source": "PlayStation (YouTube)",
@@ -25,9 +26,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1122
-  }
- ],
- "recent": [
+  },
   {
    "id": 28833,
    "source": "PlayStation (YouTube)",
@@ -655,77 +654,16 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1072
-  },
-  {
-   "id": 27737,
-   "source": "Nintendo of America (YouTube)",
-   "source_kind": "youtube",
-   "title": "Kirby and the World Beyond – Pre-Order Trailer – Nintendo Switch 2",
-   "url": "https://www.youtube.com/watch?v=o0PrjF7u8ow",
-   "published": "2026-12-01T14:00Z",
-   "first_seen": "2026-12-01T14:15:14Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i4.ytimg.com/vi/o0PrjF7u8ow/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=o0PrjF7u8ow"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1070
-  },
-  {
-   "id": 27711,
-   "source": "Xbox (YouTube)",
-   "source_kind": "youtube",
-   "title": "🐪 Kingdom Two Crowns: Pharaoh Lands | Release trailer☀️",
-   "url": "https://www.youtube.com/watch?v=XjBoue-uCi0",
-   "published": "2026-12-01T14:00Z",
-   "first_seen": "2026-12-01T14:10:15Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i1.ytimg.com/vi/XjBoue-uCi0/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=XjBoue-uCi0"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1069
-  },
-  {
-   "id": 27710,
-   "source": "PlayStation (YouTube)",
-   "source_kind": "youtube",
-   "title": "The Dark Queen of Mortholme - Announcement Trailer | PS5 Games",
-   "url": "https://www.youtube.com/watch?v=L1xtxXf9HGE",
-   "published": "2026-12-01T13:45Z",
-   "first_seen": "2026-12-01T14:10:15Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i1.ytimg.com/vi/L1xtxXf9HGE/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=L1xtxXf9HGE"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1069
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-02T14:10:04Z",
+  "last_poll_at": "2026-12-02T14:50:04Z",
   "sources_enabled": 101,
   "sources_ok": 98,
-  "sources_failing": 0,
-  "failed": []
+  "sources_failing": 1,
+  "failed": [
+   "Manga Productions (ValueError: no items found, page changed?, 2x)"
+  ]
  }
 }
