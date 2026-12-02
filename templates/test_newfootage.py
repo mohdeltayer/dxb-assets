@@ -45,10 +45,22 @@ class Fix(unittest.TestCase):
         NF.stills = lambda job, story, upath, n=3: [('x-newart-0.jpg', 'https://example.com/a')]
         steps = []
         self.assertEqual(NF.fix(j, '/tmp', None, None, lambda *a: steps.append(a)), 'b')
-        self.assertTrue(all(sh[0] == 'x-newart-0.jpg' and sh[1] is None for sh in j['shots']))
+        # stills motion fix (1 Dec 2026): the still once, 3 s, one fixed focus (no pan), then the game's own trailer
+        self.assertEqual(j['shots'][0], ['x-newart-0.jpg', None, 3.0, 0.5])
+        self.assertEqual(sum(1 for sh in j['shots'] if sh[0] == 'x-newart-0.jpg'), 1)
+        self.assertTrue(all(sh[0] == 'old.mp4' for sh in j['shots'][1:]))
         self.assertIn('صورة رسمية للمحتوى الجديد', j['credits'][0][2])
         self.assertTrue(j['credits'][0][2].startswith('المصدر: Famitsu'))
-        self.assertIsNone(j['track'])
+        self.assertIn('من اللعبة الأساسية', j['credits'][-1][2])
+        self.assertEqual(j['track'], ['old.mp4', 3.0])
+
+    def test_stills_only_no_footage_left(self):
+        j = self.job()
+        NF.stills = lambda job, story, upath, n=3: [('x-newart-0.jpg', 'u'), ('x-newart-1.jpg', 'u')]
+        j['shots'] = [['old.mp4', 3.0, 3.8, None]]
+        NF.fix(j, '/tmp', None, None)
+        self.assertEqual([sh[0] for sh in j['shots']][:2], ['x-newart-0.jpg', 'x-newart-1.jpg'])
+        self.assertTrue(all(not isinstance(sh[3], (list, tuple)) for sh in j['shots'] if sh[0].endswith('.jpg')))
 
     def test_old_named(self):
         j = self.job()

@@ -223,6 +223,47 @@ never a refusal; the Reel ships.
    fix naming the new trailer's official source.
 [Trailer news, 28 Nov 2026]
 
+**New default Reel layout: opening card, then the trailer at 16:9** (Mohammad, 1 Dec 2026: 9:16 cropping is hit and
+miss). Replaces "fill is the default, band is the exception" (7 Nov) for trailer and footage Reels. Default on every
+lane from 2 Dec 2026 (Mohammad: no sample review; he reviews in Publer and the first three live Reels are the samples):
+`render_job.default_layout` gives every footage-led job the layout, opening card, flat bands, whole-sentence blocks
+(`showcase_rows` 3, `story_blocks`) and head 76, before the footage is fetched. Kept out: numbers, people, list, debate
+and card-led templates, jobs with cards, person windows, products, the storybook page, the design pass, tribute or
+inserts, breaking and عاجل, Famitsu, series episodes; `"new_layout": false` opts one job out.
+1. Opening card, about 2 s (`templates/opener.py`, job key `"opener"`; final look, Mohammad, 1 Dec 2026, after two
+   mockups): a frame of the news itself (the new trailer or the item the story is about) fills the whole 9:16 screen edge
+   to edge, cropped to its subject; never generic or unrelated art, and no solid indigo ground or band over it. The text
+   sits straight on the picture in our colours: the news-kind line large in the theme accent («عرض جديد»، «موعد الإصدار»،
+   «تحديث مجاني»، «تأجيل»، «متوفر الآن»، «تقرير»), the game and the key fact in ink white under it («من Professor Layton»،
+   «للعبة Xenoblade Chronicles 3»، «على Switch في 17 ديسمبر»), the chip in azure, the play mark and a short source line;
+   only a soft dark shadow and a light gradient behind the text. Every line opens on an Arabic word; all text inside the
+   3:4 grid window and clear of the Reels icon corner. Before the encode the frame behind the text is measured (mean
+   brightness and spread): a bright or busy frame gets a stronger shadow, and one too bright moves to another frame from
+   the same trailer. The first frame is the grid cover; the sound is the trailer's own, running on into the Reel.
+2. Then the trailer at 16:9, full width, uncropped, in the middle, its own sound (the showcase box). Above it the chip and
+   headline for the whole Reel. Below it the story as whole sentences, two to three full lines a block, each block up long
+   enough to read once (`"story_blocks": true`, `"showcase_rows": 3`); the source and credit line under the text.
+3. The bands are designed: house indigo or the game's skin colours with the wave lines (`"showcase_bg": "flat"`); never a
+   blurred copy of the clip. Everything inside the safe zone (x 96 to 910, y 285 to 1480).
+4. Kept: the end card, chips, Arabic-first lines, the content and shot rules. The crop checks (half face, cut text,
+   subject) apply to the opening card only.
+5. Numbers, people and list templates keep their own layouts for now. [New default layout, 1 Dec 2026]
+
+**Stills: no pan, one push-in, cut to change** (Mohammad, 1 Dec 2026, after the Helldivers 2 Warbond Reel: one still kept
+panning left and right and made him dizzy). Autofix only, never a refusal.
+1. A still never pans back and forth and never reverses. Its only motion: none, or one slow push-in of 2 to 4% over the
+   whole shot, in one direction (`reel.STILL_PUSH`, 3%; `reel.montage` makes a (from, to) focus one fixed crop at its
+   middle, on every lane). The showcase box shows a still uncropped and still.
+2. The picture changes by cutting to the next still, 3 s each (`newfootage.STILL_SECS`), never by moving across one; a
+   still is not repeated over the Reel.
+3. The cause was the trailer-news fallback (28 Nov): one official still on every shot with alternating 0.42 and 0.58
+   pans. Now each official still of the new content is used once for 3 s, then the Reel runs on the game's own official
+   trailers (motion), credited as the base game, never presented as the new trailer.
+4. Before stills, motion in the usual order: the new trailer from the official source, a video file on the story's
+   official pages (`newfootage.page_videos`: og:video, video tags, mp4 and m3u8 links), the game's other official
+   trailers, the publisher's clips, the store page video. A trailer that is on YouTube only is named in the ladder and
+   not fetched (no sign-in downloads). [Stills motion, 1 Dec 2026]
+
 **People plate: a name or no plate** (Mohammad, 1 Dec 2026, after the Atlus / Persona 3 Reel showed a plate with only
 «المنتج», no name and no photo). Autofix only (`templates/personfix.py`), never a refusal; every decision is printed
 (`personfix: case ...`) and kept in the job as `person_fix`.

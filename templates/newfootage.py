@@ -27,6 +27,7 @@ import urllib.request
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
+STILL_SECS = 3.0           # each official still holds 3 s, then cuts (1 Dec 2026)
 STALE_DAYS = 3             # footage more than this many days older than the story is not the new trailer
 MIN_W = 1000               # an official still narrower than this is not used
 VIDEO = ('.mp4', '.mov', '.mkv', '.webm', '.m4v')
@@ -150,6 +151,23 @@ def _og_images(url):
     return out
 
 
+def page_videos(url):
+    """([direct video URLs], [YouTube ids]) an official page carries: og:video, <video>/<source> files, .mp4/.m3u8 links."""
+    try:
+        _h, body = _get(url)
+    except Exception:                                       # noqa: BLE001
+        return [], []
+    html = body.decode('utf-8', 'ignore')
+    vids = []
+    for m in re.finditer(r'(?:og:video(?::url|:secure_url)?["\'][^>]*content=["\']|<(?:video|source)[^>]+src=["\']|["\'])'
+                         r'(https?://[^"\'\s>]+\.(?:mp4|m3u8)(?:\?[^"\'\s>]*)?)', html, re.I):
+        v = m.group(1).replace('&amp;', '&')
+        if v not in vids:
+            vids.append(v)
+    ids = sorted(set(re.findall(r'(?:youtube\.com/(?:watch\?v=|embed/)|youtu\.be/)([A-Za-z0-9_-]{11})', html)))
+    return vids, ids
+
+
 def _sources(job, story):
     """Official pages first, then outlets; never the base game's store page (its art is the old game)."""
     srcs = list((story or {}).get('sources') or [])
@@ -214,6 +232,27 @@ def fix(job, upath, story=None, fetch=None, ladder=None, warn=None):
         except Exception as e:                              # noqa: BLE001
             if warn:
                 warn('new trailer', f'{type(e).__name__}: {e}')
+    yt = []
+    if not fresh and fetch:                                  # a2. the story's official pages: a video file they carry
+        for url, role, _n in _sources(job, story):
+            if role not in ('primary', 'official'):
+                continue
+            vids, ids = page_videos(url)
+            yt += ids
+            for v in vids[:1]:
+                item = {'file': f"{job['name']}-page-{len(fresh)}.mp4", 'url': v, 'published': str(sd)}
+                try:
+                    fetch(item)
+                    job['footage'].append(item)
+                    fresh.append(item['file'])
+                except Exception as e:                       # noqa: BLE001
+                    if warn:
+                        warn('page video', f'{type(e).__name__}: {e}')
+            if fresh:
+                break
+    if yt and not fresh and ladder:
+        ladder('picture', 'reel', 'a', 'trailer news: the new trailer is on YouTube only (' + ', '.join(sorted(set(yt))[:3])
+               + '); no sign-in downloads, so it cannot be fetched')
     if fresh:
         k = 0
         for i, sh in enumerate(job.get('shots') or []):
@@ -232,24 +271,51 @@ def fix(job, upath, story=None, fetch=None, ladder=None, warn=None):
     except Exception as e:                                  # noqa: BLE001
         if warn:
             warn('new stills', f'{type(e).__name__}: {e}')
-    if imgs:                                                # b. official stills of the new content, slow pan
-        k = 0
-        for i, sh in enumerate(job.get('shots') or []):
-            if isinstance(sh, list) and sh and sh[0] in oldf:
-                f = imgs[k % len(imgs)][0]
-                sh[:] = [f, None, float(sh[2]), [0.42, 0.58] if k % 2 == 0 else [0.58, 0.42]]
-                k += 1
-        job['footage'] = [it for it in job.get('footage') or [] if it.get('file') not in oldf] + \
+    if imgs:                                                # b. official stills of the new content, then motion
+        shots = [sh for sh in job.get('shots') or [] if isinstance(sh, list) and sh]
+        motion = [sh for sh in shots if sh[0] in oldf]
+        # Stills motion fix (Mohammad, 1 Dec 2026): each still once, STILL_SECS, no pan (reel.montage gives it one push-in);
+        # the picture changes by cutting, and the rest of the Reel runs on the game's own official trailers (motion
+        # before more stills), credited as the base game, never presented as the new trailer.
+        lead = [[f, None, STILL_SECS, 0.5] for f, _u in imgs]
+        if motion:
+            total = sum(float(sh[2]) for sh in motion)
+            spare = max(0.0, total - STILL_SECS * len(lead))
+            keep, acc = [], 0.0
+            for sh in motion:
+                if acc >= spare - 0.5:
+                    break
+                keep.append([sh[0], 'auto', float(sh[2]), None])   # the server picks clean stretches for these
+                acc += float(sh[2])
+            job['shots'] = lead + keep
+        else:
+            job['shots'] = lead
+        job['footage'] = [it for it in job.get('footage') or [] if it.get('file') not in oldf or motion] + \
             [{'file': f, 'note': f'official still of the new content, from {u}'} for f, u in imgs]
-        job.pop('shots_auto', None)
-        job['track'] = None
-        job['bed_reason'] = 'trailer news with no new trailer reachable: official stills of the new content'
+        job['shots_auto'] = []
+        import autoshots as AS
+        AS.expand(job)
+        if not motion:
+            job['track'] = None
+            job['bed_reason'] = 'trailer news with no new trailer reachable: official stills of the new content'
         job['stylised'] = False                             # stills fill the frame; no detector step for them
         job['showcase_fallback'] = False
-        _credit(job, CREDIT_STILL)
+        n = len(lead)
+        base = next((re.split(r'\s*[·\n]\s*(?:ال)?لقطات\s*:', c[2])[0].strip() for c in job.get('credits') or []
+                     if len(c) > 2 and isinstance(c[2], str)), '')
+        opt = next((c[3] for c in job.get('credits') or [] if len(c) > 3), {})
+        cr = [[0, n - 1, f'{base} · {CREDIT_STILL}' if base else CREDIT_STILL, opt]]
+        if len(job['shots']) > n:
+            cr.append([n, len(job['shots']) - 1, f'{base} · {CREDIT_OLD}' if base else CREDIT_OLD, opt])
+        job['credits'] = cr
+        if job.get('lines'):                                # line groups stay inside the new shot range
+            last = len(job['shots']) - 1
+            job['lines'] = [[min(g[0], last), min(g[1], last)] + list(g[2:]) for g in job['lines']]
         if ladder:
-            ladder('picture', 'reel', 'b', f'trailer news: official stills of the new content ({len(imgs)} from '
-                   f'{", ".join(sorted({u for _f, u in imgs}))}) in place of older footage: {why}')
+            ladder('picture', 'reel', 'b', f'trailer news: {n} official still(s) of the new content ({STILL_SECS:.0f} s each, '
+                   f'push-in only) from {", ".join(sorted({u for _f, u in imgs}))}, then '
+                   + (f'{len(job["shots"]) - n} shot(s) of the game\'s own trailers credited as the base game'
+                      if len(job['shots']) > n else 'no motion left') + f'; older footage: {why}')
         return 'b'
     _credit(job, CREDIT_OLD)                                # c. the old footage, named as what it is
     if ladder:

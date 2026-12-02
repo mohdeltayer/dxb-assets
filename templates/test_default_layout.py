@@ -1,0 +1,38 @@
+"""New default Reel layout on every lane (Mohammad, 1 and 2 Dec 2026)."""
+import os
+import sys
+import unittest
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import render_job as R   # noqa: E402
+
+S = [['a.mp4', 10.0, 3.0, None]]
+
+
+class Default(unittest.TestCase):
+    def test_trailer_job_takes_it(self):
+        j = {'template': 'trailer', 'shots': S, 'spoken': 'جملة.'}
+        self.assertTrue(R.default_layout(j))
+        self.assertEqual((j['layout'], j['showcase_bg'], j['showcase_rows']), ('showcase', 'flat', 3))
+        self.assertTrue(j['story_blocks'])
+        self.assertEqual(j['opener'], {})
+
+    def test_existing_showcase_upgraded_reason_kept(self):
+        j = {'template': 'trailer', 'shots': S, 'layout': 'showcase', 'showcase_reason': 'the trailer itself is the news',
+             'showcase_bg': 'blur'}
+        self.assertTrue(R.default_layout(j))
+        self.assertEqual(j['showcase_reason'], 'the trailer itself is the news')
+        self.assertEqual(j['showcase_bg'], 'flat')
+
+    def test_kept_out(self):
+        for extra in ({'template': 'numbers'}, {'template': 'people'}, {'template': 'list'}, {'kind': 'breaking'},
+                      {'kind': 'famitsu'}, {'label': 'عاجل'}, {'gfx': [{}]}, {'person': [[None, 'x', 'y', 0, 3, {}]]},
+                      {'intro': {'series': 'ocarina'}}, {'new_layout': False}, {'layout': 'band'},
+                      {'profile': 'breaking'}):
+            j = dict({'template': 'trailer', 'shots': S}, **extra)
+            self.assertFalse(R.default_layout(j), extra)
+            self.assertNotEqual(j.get('showcase_rows'), 3, extra)
+
+
+if __name__ == '__main__':
+    unittest.main()

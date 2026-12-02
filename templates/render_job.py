@@ -378,6 +378,87 @@ def strip_items(job):
     return [(l, tuple(v) if isinstance(v, list) else v) for l, v in job['strip']]
 
 
+def _block_lines(text, size=None):
+    """`text` wrapped at the showcase line size with the real font, rebroken so no line opens on a Latin word or a digit
+    (the word before moves down); returns the visual lines."""
+    from PIL import Image, ImageDraw
+    size = size or reel.SHOW_LINE[0]
+    f = reel.A.F('Bold', size)
+    probe = ImageDraw.Draw(Image.new('L', (reel.W, reel.H)))
+    lines = [ln.split() for ln in reel.G._wrap(probe, text, f, reel.W - reel.R - reel.L)]
+    latin = lambda w: bool(re.match(r'[A-Za-z0-9(«"]', w.lstrip('«"')))
+    for i in range(1, len(lines)):
+        while lines[i] and latin(lines[i][0]) and len(lines[i - 1]) > 1:
+            lines[i].insert(0, lines[i - 1].pop())
+    return [' '.join(x) for x in lines if x]
+
+
+def story_blocks(job):
+    """The new default layout's story text (Mohammad, 1 Dec 2026): the spoken paragraph as whole sentences, two to three
+    full lines a block (a block over three lines is cut at the comma nearest its middle, else after its second line),
+    every line opening on an Arabic word, each block over its share of the shots and on screen long enough to read once
+    (reel.read_secs; the block's last shot grows when it is short)."""
+    sp = re.sub(r'\s+', ' ', str(job.get('spoken') or '')).strip()
+    if not sp:
+        return
+    todo = [x.strip() for x in re.split(r'(?<=[.!؟?])\s+', sp) if x.strip()]
+    blocks, sizes = [], {}
+    while todo:
+        t = todo.pop(0)
+        ls = _block_lines(t)
+        if len(ls) <= 3:
+            blocks.append('\n'.join(ls))
+            continue
+        small = next((z for z in (52, 48) if len(_block_lines(t, z)) <= 3), None)
+        if small:                                # a sentence one line too long steps its type down, never cut mid-phrase
+            blocks.append('\n'.join(_block_lines(t, small)))
+            sizes[blocks[-1]] = small
+            continue
+        good = [m.start() for m in re.finditer('،', t)
+                if len(_block_lines(t[:m.start() + 1])) >= 2 and 2 <= len(_block_lines(t[m.start() + 1:])) <= 3]
+        if good:                                 # a comma that leaves two full lines either side
+            cut = min(good, key=lambda i: abs(i - len(t) / 2))
+            head, tail = t[:cut + 1].strip(), t[cut + 1:].strip()
+        else:                                    # else the lines split evenly (2 + 2, 2 + 3)
+            half = len(ls) // 2
+            head, tail = ' '.join(ls[:half]), ' '.join(ls[half:])
+        todo[:0] = [head, tail]
+    k = 0                                         # a block of one line joins a neighbour when the two fit in three
+    while k < len(blocks):
+        if blocks[k].count('\n') == 0 and len(blocks) > 1:
+            for j in ([k - 1, k + 1] if k else [k + 1]):
+                if 0 <= j < len(blocks):
+                    a, b = (blocks[j], blocks[k]) if j < k else (blocks[k], blocks[j])
+                    both = _block_lines(a.replace('\n', ' ') + ' ' + b.replace('\n', ' '))
+                    if len(both) <= 3:
+                        blocks[min(j, k)] = '\n'.join(both)
+                        del blocks[max(j, k)]
+                        k = max(0, min(j, k) - 1)
+                        break
+            else:
+                k += 1
+            continue
+        k += 1
+    shots = job.get('shots') or []
+    n, m = len(blocks), len(shots)
+    if not n or not m:
+        return
+    if m < n:                                    # fewer shots than blocks: the last shots carry two blocks' time
+        shots += [list(shots[-1]) for _ in range(n - m)]
+        m = n
+    groups = []
+    for k, t in enumerate(blocks):
+        a, b = k * m // n, (k + 1) * m // n - 1
+        need = reel.read_secs(t) + 0.3
+        have = sum(float(sh[2]) for sh in shots[a:b + 1] if isinstance(sh, list) and len(sh) > 2)
+        if have < need and isinstance(shots[b], list):
+            shots[b][2] = round(float(shots[b][2]) + need - have, 2)
+        groups.append([a, b, [[t, {'show_size': sizes[t]} if t in sizes else {}]]])
+    job['lines'] = groups
+    print(f'render_job: story blocks: {len(groups)} block(s) of whole sentences over {m} shots: '
+          + ' | '.join(g[2][0][0].replace('\n', ' / ') for g in groups), flush=True)
+
+
 def place(job):
     return reel.by_shot([(a, b, [tuple(x) if isinstance(x, list) else x for x in texts]) for a, b, texts in job['lines']],
                         first=0.0 if job.get('layout') == 'showcase' else 3.6)
@@ -470,6 +551,38 @@ def showcase_of(job):
         why = 'the source fails the quality gate in a full-frame crop (picture ladder step b, set by the server)'
         SG_.warn('showcase', f'{e}; the server named the reason itself: {why}')
         return reel.showcase_reason(why)
+
+
+NEW_LAYOUT_OUT = ('people', 'debate')          # with softgate.SHOWCASE_OUT: numbers, list and card-led keep their layouts
+
+
+def default_layout(job):
+    """The new default Reel layout on every lane (Mohammad, 1 and 2 Dec 2026): a 2 s opening card, then the trailer at
+    16:9 full width with chip and headline above and whole-sentence blocks below, on the flat designed bands. Applied to
+    footage-led jobs only; numbers, people, list and card-led templates, breaking, Famitsu, series episodes and anything
+    the showcase cannot draw keep their own layout, and "new_layout": false opts a job out. Returns True when applied."""
+    import softgate as SG_
+    if not isinstance(job, dict) or job.get('new_layout') is False or not job.get('shots'):
+        return False
+    if job.get('kind') in ('breaking', 'famitsu') or profile_of(job) == 'breaking' or job.get('label') == 'عاجل':
+        return False
+    if series(job) or job.get('intro') or job.get('series'):
+        return False
+    if job.get('template') in SG_.SHOWCASE_OUT + NEW_LAYOUT_OUT or any(job.get(k) for k in SG_.SHOWCASE_BLOCKERS):
+        return False
+    if job.get('layout') not in (None, 'showcase'):
+        return False
+    job['layout'] = 'showcase'
+    job.setdefault('showcase_reason', 'new default layout: opening card, then the trailer at 16:9 with the text in the '
+                                      'bands (Mohammad, 1 Dec 2026)')
+    job['showcase_bg'] = 'flat'
+    job['showcase_rows'] = 3
+    if job.get('spoken'):
+        job['story_blocks'] = True
+    job.setdefault('opener', {})
+    job.setdefault('head_size', 76)
+    print('render_job: layout: new default (opening card + 16:9 trailer with text)', flush=True)
+    return True
 
 
 def series(job):
@@ -2055,6 +2168,8 @@ def run(job, draft=False):
     if job.get('person'):                       # people plate fix (1 Dec 2026): a name or no plate, before the photo is fetched
         import personfix as PF
         SG_.guarded('person plate', PF.fix, job)
+    if SG_.soft(job):
+        SG_.guarded('new layout', default_layout, job)   # the new default layout on every lane (2 Dec 2026)
     for item in job.get('footage', []):
         fetch(item)
     gfx(job)
@@ -2105,10 +2220,18 @@ def run(job, draft=False):
         import designpass as DP
         DP_apart = DP.apart_spec(dp_plan, DP_folder)
     tup = lambda v: v if v is None or isinstance(v, str) else tuple(tuple(x) if isinstance(x, list) else x for x in v)
+    if job.get('story_blocks'):                 # new default layout: whole-sentence blocks under the 16:9 picture (1 Dec 2026)
+        story_blocks(job)
     style = look(job)
     snd, snd_label = sound_for(job, out, draft)
     print(f'render_job: sound: {snd_label}', flush=True)
-    done = reel.reel(shots(job, draft), job['headline'], job['label'], place(job), job['source'], job['date'], out,
+    shot_list = shots(job, draft)
+    new_layout = int(job.get('showcase_rows') or 2) >= 3 and job.get('layout') == 'showcase'
+    if new_layout:                              # the opening card is the grid tile, so the body's chip row needs no drop
+        keep_top = reel.HEAD_TOP                # for the Reels icon: the full-width trailer fits (1 Dec 2026)
+        reel.HEAD_TOP = keep_top - reel.CHIP_DROP
+    try:
+      done = reel.reel(shot_list, job['headline'], job['label'], place(job), job['source'], job['date'], out,
                      theme=job['theme'], style=style, sound=snd, country=job.get('country'),
                      head_size=job.get('head_size', reel.HEAD_SIZE), draft=draft, track=tup(job.get('track')), cut=job.get('cut', False),
                      credits=[tuple(c) for c in job['credits']] if job.get('credits') else None,
@@ -2118,7 +2241,11 @@ def run(job, draft=False):
                      blocky_ok=job.get('blocky_ok'), apart=DP_apart, profile=profile_of(job),
                      reveal=job.get('reveal'),   # word-by-word reveal on the key line (story-beat twist, 28 Oct 2026)
                      page=page_moves(job, _starts(job)[0]) if job.get('page_motion') else None,   # storybook (B8)
-                     showcase=showcase_of(job), showcase_fit=job.get('showcase_fit'), showcase_bg=job.get('showcase_bg', 'blur'))   # trailer at its own width between the bands (9 Nov 2026)
+                     showcase=showcase_of(job), showcase_fit=job.get('showcase_fit'), showcase_bg=job.get('showcase_bg', 'blur'),   # trailer at its own width between the bands (9 Nov 2026)
+                     showcase_rows=int(job.get('showcase_rows') or 2))   # 3: whole-sentence story blocks (1 Dec 2026)
+    finally:
+        if new_layout:
+            reel.HEAD_TOP = keep_top
     video = done[0] if isinstance(done, (list, tuple)) else done
     if job.get('persist') and not draft:
         persist_overlay(job, video, out)
@@ -2136,6 +2263,11 @@ def run(job, draft=False):
                                                       ensure_ascii=False), flush=True)
     if job.get('intro') is not None and not draft:
         intro(job, video)                       # after the sound is final, before the checks read the file
+    if job.get('opener') and not draft:         # the opening card of the new default layout (Mohammad, 1 Dec 2026)
+        import opener as OP
+        import softgate as SG_
+        note = SG_.guarded('opener', OP.build, job, C.U, video, shot_list)
+        print(f'render_job: opener: {note or "not joined (see warnings)"}', flush=True)
     stem = os.path.splitext(out)[0]
     base = re.sub(r'-reel-v\d+$', '', stem)   # matches the workflow's ${stem%-reel-v*}, so v2 and later commit too
     t_render = time.time()

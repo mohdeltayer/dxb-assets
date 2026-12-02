@@ -43,6 +43,7 @@ SKIN_STING = False                       # the kits' sting at the first line is 
 TRANSITION = 'fade'                       # the xfade between shots; a game skin swaps it for its own (advisor, 20 Oct 2026)
 SYM = Image.open(os.path.join(os.path.dirname(__file__), 'assets', 'dirham-symbol-mask.png')).convert('L')
 STILL = ('.jpg', '.jpeg', '.png', '.webp')
+STILL_PUSH = 0.03          # a still's only motion: one push-in of 3% over the shot (2 to 4% allowed; 1 Dec 2026)
 
 
 def _arabic(ch):
@@ -1720,9 +1721,15 @@ def montage(shots, out, lowres_ok=False, fast=False):
             if SHOWCASE:                           # the showcase: the still uncropped in the box, on the flat ground
                 fc.append(f"[{i}:v]{_show_pad('', '', _still_finish(f))},fps=30,settb=AVTB,setsar=1,format=yuv420p[v{i}]")
                 continue
-            sw, sh = W * SUB, H * SUB              # pan at 4x, scale down last (18 Oct 2026: whole-pixel pans judder)
+            # Stills motion fix (Mohammad, 1 Dec 2026, after the Helldivers 2 Warbond Reel made him dizzy): a still never
+            # pans and never reverses; one fixed crop at the focus (the middle of a (from, to) pair) and one slow push-in
+            # of STILL_PUSH over the whole shot, in one direction, at 4x and scaled down last (whole-pixel moves judder).
+            sw, sh = W * SUB, H * SUB
+            c = (float(a) + float(b)) / 2
+            n_f = max(1, int(round(float(d) * 30)))
             fc.append(f'[{i}:v]scale={sw}:{sh}:force_original_aspect_ratio=increase:flags=lanczos,'
-                      f"crop={sw}:{sh}:x='(iw-{sw})*({a}+({b}-{a})*t/{d})':y='(ih-{sh})/2',"
+                      f"crop={sw}:{sh}:x='(iw-{sw})*{c:.3f}':y='(ih-{sh})/2',"
+                      f"zoompan=z='1+{STILL_PUSH}*on/{n_f}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s={sw}x{sh}:fps=30,"
                       f'scale={W}:{H}:flags=lanczos{_still_finish(f)},'
                       f'fps=30,settb=AVTB,setsar=1,format=yuv420p[v{i}]')
         elif f.startswith((CACHE + '/', STILLS + '/')):   # already the finished picture at 1080x1920, exactly d long (cache, or stills_clips push-ins)
@@ -2290,7 +2297,7 @@ def reel(shots, headline, label, lines, source, date, out, theme='stylized', sou
          country=None, head_secs=3.5, vivid=True, style=None, voice=None, duck_db=18,
          lowres_ok=False, read_check=True, track=None, draft=False, head_size=HEAD_SIZE, cut=False, credits=None, strip=None,
          products=None, template=None, tribute=False, reveal=None, profile=None, pace_ok=False, skin=None,
-         person=None, blocky_ok=None, apart=None, page=None, showcase=None, showcase_fit=None, showcase_bg='blur'):
+         person=None, blocky_ok=None, apart=None, page=None, showcase=None, showcase_fit=None, showcase_bg='blur', showcase_rows=2):
     """`showcase`: the reason this Reel takes the showcase layout (showcase_reason; see SHOWCASE above): the footage
     uncropped in a box between the bands, the headline up for the whole Reel, the lines, `strip` (as key facts) and the
     credits as text in the bottom band, the lines back to back so no band is ever empty. Cards, products, person
@@ -2370,7 +2377,7 @@ def reel(shots, headline, label, lines, source, date, out, theme='stylized', sou
             return reel(shots, headline, label, lines, source, date, out, theme, sound, country, head_secs, vivid,
                         style, voice, duck_db, lowres_ok, read_check, track, draft, head_size, credits=credits, strip=strip,
                         products=products, template=template, tribute=tribute, reveal=reveal, profile=profile, pace_ok=pace_ok,
-                        skin=skin, person=person, blocky_ok=blocky_ok, apart=apart, page=page, showcase=showcase, showcase_fit=showcase_fit, showcase_bg=showcase_bg)
+                        skin=skin, person=person, blocky_ok=blocky_ok, apart=apart, page=page, showcase=showcase, showcase_fit=showcase_fit, showcase_bg=showcase_bg, showcase_rows=showcase_rows)
         finally:
             X = keep
     global FINISH
@@ -2380,7 +2387,7 @@ def reel(shots, headline, label, lines, source, date, out, theme='stylized', sou
             return reel(shots, headline, label, lines, source, date, out, theme, sound, country, head_secs, vivid,
                         style, voice, duck_db, lowres_ok, read_check, track, draft, head_size, cut, credits=credits, strip=strip,
                         products=products, template=template, tribute=tribute, reveal=reveal, profile=profile, pace_ok=pace_ok,
-                        skin=skin, person=person, blocky_ok=blocky_ok, apart=apart, page=page, showcase=showcase, showcase_fit=showcase_fit, showcase_bg=showcase_bg)
+                        skin=skin, person=person, blocky_ok=blocky_ok, apart=apart, page=page, showcase=showcase, showcase_fit=showcase_fit, showcase_bg=showcase_bg, showcase_rows=showcase_rows)
         finally:
             FINISH = keep_f
     if profile and not PROFILES[profile].get('music', True) and isinstance(track, (tuple, list)) and len(track) > 2:
@@ -2416,22 +2423,23 @@ def reel(shots, headline, label, lines, source, date, out, theme='stylized', sou
                        theme=theme, meta_path=f'{tmp}/probe-meta.png', skin=skin)
             try:                               # Mohammad, 9 Nov 2026 evening: wide is the default; a two-line headline
                 fit_used = showcase_fit or 'wide'   # that leaves no room for it falls back to the fitted box
-                bx, by, bw, bh, lift = showcase_box(HEAD_GEOM['end'], bool(strip), fit=fit_used)
+                bx, by, bw, bh, lift = showcase_box(HEAD_GEOM['end'], bool(strip), rows=showcase_rows, fit=fit_used)
             except ValueError:
                 if showcase_fit:
                     raise
                 fit_used = 'fit'
-                bx, by, bw, bh, lift = showcase_box(HEAD_GEOM['end'], bool(strip), fit='fit')
+                bx, by, bw, bh, lift = showcase_box(HEAD_GEOM['end'], bool(strip), rows=showcase_rows, fit='fit')
                 print('showcase: the headline needs two lines, so the fitted box (cut it to one line for the wide one)', flush=True)
             showcase_fit = fit_used
             SHOWCASE = (bx, by, bw, bh)
             global SHOW_BG
             SHOW_BG = 'blur' if showcase_bg == 'blur' else 'flat'
             print(f'showcase: picture box {bw}x{bh} at y {by}, fit {showcase_fit} ({show})', flush=True)
-            drop = ('top', 'lift', 'size', 'step', 'shade')
+            drop = ('top', 'lift', 'size', 'step', 'shade', 'show_size')
             lines = sorted(lines, key=lambda x: x[1])
             lines = [(t, (min(a, SHOW_FIRST) if k == 0 else a), (lines[k + 1][1] if k + 1 < len(lines) else end),
-                      {**{q: v for q, v in kw.items() if q not in drop}, 'size': SHOW_LINE[0], 'step': SHOW_LINE[1], 'lift': lift})
+                      {**{q: v for q, v in kw.items() if q not in drop}, 'size': kw.get('show_size') or SHOW_LINE[0],
+                       'step': round((kw.get('show_size') or SHOW_LINE[0]) * SHOW_LINE[1] / SHOW_LINE[0]), 'lift': lift})
                      for k, (t, a, z, kw) in enumerate(lines)]
         if read_check and not voice:
             check_reading(lines, end)
@@ -2492,7 +2500,8 @@ def reel(shots, headline, label, lines, source, date, out, theme='stylized', sou
     if apart and apart.get('chip') and os.path.exists(os.path.join(apart['dir'], 'chip.json')):
         kept.append(dict(json.load(open(os.path.join(apart['dir'], 'chip.json'))), what='chip',
                          png=os.path.join(apart['dir'], 'chip.png'), segs=[[0.0, head_secs, 0.2]]))
-    if vivid and style == 'frame' and not skin:   # the bottom waves stay for the whole clip
+    if vivid and not skin and (style == 'frame' or (show and showcase_bg != 'blur')):   # the bottom waves stay for the whole
+        # clip; the flat showcase's bottom band is designed, never bare (new default layout, Mohammad, 1 Dec 2026)
         layers.insert(0, (frame_layer(f'{tmp}/frame.png', theme, sum(map(ord, out))), 0, end))
     if MARK_PERSIST:                        # the play mark, small and half transparent, for the whole Reel (14 Oct 2026)
         layers.insert(0, (mark_layer(f'{tmp}/mark.png'), 0, end))

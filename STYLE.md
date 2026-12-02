@@ -1045,6 +1045,30 @@ server fixes, every slot on the picture start, were written back to main) and it
   three lines at 60 px is shortened (platform and source words first, then the news word and the game name). Em dashes,
   Arabic-Indic digits, flipping signs and hashtags on X and Threads are fixed by the server.
 
+## New default Reel layout (Mohammad, 1 Dec 2026; default on every lane from 2 Dec 2026)
+
+- Every footage-led job takes it automatically (`render_job.default_layout`); numbers, people, list, debate, card-led,
+  breaking, Famitsu and series episodes keep their own; `"new_layout": false` opts out. The first three live Reels are
+  Mohammad's samples, reviewed in Publer.
+
+- Trailer and footage Reels open on a 2 s card: a frame of the news itself fills the screen edge to edge (no band over it);
+  on it, in our colours, the news kind large in the theme accent, «للعبة …» or «من …» and the key fact in white, the azure
+  chip, the play mark and a short source line, with only a soft shadow behind the text. Inside the 3:4 grid window, clear
+  of the Reels icon corner; a frame too bright or busy behind the text gets a stronger shadow or another frame. It is the
+  grid cover.
+- Then the trailer at 16:9, full width, uncropped, its own sound. Chip and headline above for the whole Reel; below it the
+  story as whole sentences, two to three lines a block, each up long enough to read; source and credit under it.
+- Bands are designed (house indigo or the game's skin colours with the wave lines), never a blurred copy of the clip.
+- Crop checks apply to the opening card only. Numbers, people and list templates keep their layouts.
+
+## Stills: no pan, one push-in, cut to change (Mohammad, 1 Dec 2026)
+
+- A still never pans and never reverses: no motion, or one slow push-in of 2 to 4% over the shot.
+- The picture changes by cutting to the next still (3 s each), never by moving across one; no still repeats over a Reel.
+- Before stills, motion: the new trailer, a video on the story's official pages, the game's other official trailers, the
+  publisher's clips, the store page video. Trailer news with only stills of the new content uses each once, then the
+  game's own trailers credited as the base game.
+
 ## People plate: a name or no plate (Mohammad, 1 Dec 2026)
 
 - A people plate always names the person: photo + name + role, or name + role as a text plate. Never a role alone,
