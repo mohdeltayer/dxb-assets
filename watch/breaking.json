@@ -1,10 +1,24 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-02T16:15:18Z",
- "seq": 1128,
+ "generated_at": "2026-12-02T16:40:15Z",
+ "seq": 1129,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 29070,
+   "source": "Nintendo US",
+   "source_kind": "page",
+   "title": "12/02/26 Gifting a Nintendo Switch 2 system? Check out these tips! Surprising your family with a Nintendo Switch™ 2 system this season? Nice! There are a few th",
+   "url": "https://www.nintendo.com/us/whatsnew/gifting-a-nintendo-switch-2-system-check-out-these-tips/",
+   "published": null,
+   "first_seen": "2026-12-02T16:40:14Z",
+   "media": [],
+   "breaking_source": true,
+   "breaking_seq": 1129
+  }
+ ],
+ "recent": [
   {
    "id": 29041,
    "source": "Xbox (YouTube)",
@@ -25,9 +39,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1128
-  }
- ],
- "recent": [
+  },
   {
    "id": 29036,
    "source": "Nintendo US",
@@ -562,7 +574,7 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-02T16:15:14Z",
+  "last_poll_at": "2026-12-02T16:40:14Z",
   "sources_enabled": 101,
   "sources_ok": 100,
   "sources_failing": 1,
