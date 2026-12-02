@@ -3,24 +3,21 @@
  "out": "cards/2026-12/marvel-cosmic-invasion-2-million-players-gonintendo-reel-v1.mp4",
  "verdict": "fix",
  "reasons": [
-  {
-   "reason": "unclear_text",
-   "fix": "Headline renders as 'مليون 2 لاعب' (reads million, 2, players) and the stat card shows a bare '2 / لاعب' (2 players); use 'مليوني لاعب' in the headline and 'مليون لاعب' under the 2.",
-   "job_patch": {
-    "headline": "مليوني لاعب\nفي MARVEL Cosmic Invasion",
-    "gfx": [
-     {
-      "kind": "fact",
-      "value": "2",
-      "label": "اللاعبون",
-      "note": "مليون لاعب"
-     }
-    ]
-   }
-  }
+  "Headline and stat card read as 'million 2 players'; facts true against GoNintendo, no gore"
  ],
  "at": "2026-12-02T08:42:50Z",
  "by": "director-p2",
  "reason": "unclear_text",
- "fix": "Headline and stat card read as \"million 2 players\"; say «مليوني لاعب» and put «مليون لاعب» under the 2."
+ "fix": "Headline and stat card read as \"million 2 players\"; say «مليوني لاعب» and put «مليون لاعب» under the 2.",
+ "job_patch": {
+  "headline": "مليوني لاعب\nفي MARVEL Cosmic Invasion",
+  "gfx": [
+   {
+    "kind": "fact",
+    "value": "2",
+    "label": "اللاعبون",
+    "note": "مليون لاعب"
+   }
+  ]
+ }
 }
