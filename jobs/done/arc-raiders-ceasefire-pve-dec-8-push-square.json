@@ -8,7 +8,7 @@
  "skin_why": "genre shooter: its kit is not built yet (skins.KITS scifi, fantasy)",
  "built_by": "server-slip",
  "render_lane": "server",
- "out": "cards/2026-12/arc-raiders-ceasefire-pve-dec-8-push-square-reel-v1.mp4",
+ "out": "cards/2026-12/arc-raiders-ceasefire-pve-dec-8-push-square-reel-v2.mp4",
  "split_fallback": "ladder",
  "footage": [
   {
@@ -148,7 +148,7 @@
   ]
  ],
  "spoken": "ذكر موقع Push Square أن استوديو Embark سيضيف إلى ARC Raiders وضع PvE دائمًا باسم Ceasefire في 8 ديسمبر. يلغي الوضع القتال بين اللاعبين، ويبقى التحدي مع آلات ARC وجمع الغنائم. وجاء القرار بعد أن طلب 86 بالمئة من المشاركين في استبيان التجربة أن يصبح PvE خيارًا دائمًا.",
- "headline": "وضع PvE دائم\nقادم إلى ARC Raiders",
+ "headline": "وضع PvE دائم بلا قتال بين اللاعبين\nقادم إلى ARC Raiders",
  "label": "تقرير",
  "game": "ARC Raiders",
  "game_short": null,
@@ -207,5 +207,9 @@
   6,
   7,
   8
- ]
+ ],
+ "rerender": {
+  "reason": "unclear_text",
+  "note": "Rewrite the headline so it says in Arabic what PvE means (no fighting between players) while keeping the PvE term."
+ }
 }
