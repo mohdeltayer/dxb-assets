@@ -662,6 +662,7 @@ as any change to a rule (Mohammad, 13 Oct 2026, review priority 1).
 - Metacritic and OpenCritic only from `reviewscores.py`, read within 180 minutes of the render, read time on the card.
 - No % sign after a number on screen: «100 بالمئة». No user scores unless they are the story.
 - Spec: `notes/review-scores-template.md`.
+- Slip lane (2 Dec 2026): «التقييمات» + `review_scores` {mc, oc, spread 4 to 6, high, low}; the build reads the totals itself.
 
 ## YouTube lane (trial from 17 Oct 2026)
 

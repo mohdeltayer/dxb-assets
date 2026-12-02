@@ -321,7 +321,9 @@ charts, player counts, results) take the numbers template, a figure card countin
 after the hook; people (interview, quote, hire, departure) take the people template; debate takes hook and fact, one
 view per beat, the question last; reveal, date, delay, update, deal, free release and launch take trailer. Unclear: a
 trailer Reel. Review roundups of one game take `reviewscores` (numbers fetched by `templates/reviewscores.py`, never
-typed; totals read within 180 minutes). Editions and bundles take `edition`. T0 takes the simplest template. Formats and
+typed; totals read within 180 minutes; on the slip lane from 2 Dec 2026: label «التقييمات» plus a `review_scores` block
+with `mc`, `oc`, 4 to 6 `spread` rows and `high` and `low` verdicts, format in `templates/slip.py` review_problems;
+the build reads both aggregators and leaves the totals card out when the read fails). Editions and bundles take `edition`. T0 takes the simplest template. Formats and
 caps: `templates/formats.py` (no template a third time in a row, card-led at most two in six, four per template per
 Dubai day; the gap rule may override caps only on Mohammad's word). [Audit of 21 Nov 1; Review-scores; formats]
 
