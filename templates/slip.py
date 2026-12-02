@@ -39,13 +39,15 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 
-LABELS = ('جديد', 'رسمي', 'تقرير', 'تسريب', 'شائعة', 'متوفر الآن', 'تأجيل', 'السعر', 'تحديث', 'نظرة أولى', 'دليل')
+LABELS = ('جديد', 'رسمي', 'تقرير', 'تسريب', 'شائعة', 'متوفر الآن', 'تأجيل', 'السعر', 'تحديث', 'نظرة أولى', 'دليل',
+          'التقييمات')   # التقييمات: a review roundup on the reviewscores template (2 Dec 2026)
 # دليل (25 Nov 2026, the evergreen bank): an evergreen piece. Its job carries post_kind evergreen, so the server step never
 # schedules it on its own; it goes to Publer as a draft labelled kind:evergreen for a stalled news lane.
-NEEDS_PRIMARY = ('جديد', 'رسمي', 'متوفر الآن', 'تأجيل', 'السعر', 'تحديث', 'دليل')
+NEEDS_PRIMARY = ('جديد', 'رسمي', 'متوفر الآن', 'تأجيل', 'السعر', 'تحديث', 'دليل', 'التقييمات')
 REPORT_LABELS = ('تقرير', 'تسريب')
 KIND_OF_LABEL = {'متوفر الآن': 'launch', 'تأجيل': 'delay', 'السعر': 'price', 'تحديث': 'update', 'نظرة أولى': 'reveal',
-                 'دليل': 'reveal'}
+                 'دليل': 'reveal', 'التقييمات': 'reviews'}
+REVIEW_CARD_SECS = {'scores': 4.6, 'verdict': 4.4, 'totals': 4.2}   # reviewscores cards on the slip lane (2 Dec 2026)
 REQUIRED = ('id', 'label', 'sources', 'first_report', 'credit', 'footage', 'headline', 'spoken', 'instagram', 'x',
             'threads', 'tier', 'expires')
 GRAMMAR_FIELDS = ('headline', 'spoken', 'credit', 'instagram', 'x', 'threads')   # the texts the grammar stage reviews
@@ -487,8 +489,11 @@ PERSON_SECS = 3.5         # the people template's photo window is open on frame 
 def shape(slip):
     """The story kind, template and skin the server picks for this slip (audit 21 Nov 2026, items 1 and 3)."""
     import storykind as SK
-    cls, why = SK.classify(slip)
     skin, skin_why = SK.skin_for(slip.get('genre'), slip.get('game'), slip.get('kind'), slip.get('label'))
+    if slip.get('review_scores'):                # a review roundup: the reviewscores template (2 Dec 2026)
+        return {'class': 'reviews', 'template': 'reviewscores', 'skin': skin, 'skin_why': skin_why,
+                'why': 'the slip carries review scores (adv-20261104-review-scores-template, on the slip lane 2 Dec 2026)'}
+    cls, why = SK.classify(slip)
     out = {'class': cls, 'template': SK.TEMPLATE_OF[cls], 'why': why, 'skin': skin, 'skin_why': skin_why}
     if cls == 'numbers':
         out['figure'] = SK.figure(slip)
@@ -523,6 +528,80 @@ def split_role(name, role):
     return n, r
 
 
+def review_problems(slip):
+    """What a review-roundup slip must carry (the reviewscores template): the aggregator pages, 4 to 6 outlets each with
+    its score as printed and the review date, and a high and a low verdict with the reviewer and short quotes (15 words
+    at most in Arabic, the original wording kept in "en")."""
+    rs = slip.get('review_scores')
+    if not rs:
+        return []
+    out = []
+    if not rs.get('mc') or not rs.get('oc'):
+        out.append('review_scores: "mc" (Metacritic slug) and "oc" (OpenCritic "<id>/<slug>") are required; the build '
+                   'reads the totals from both pages (never typed by hand)')
+    sp = rs.get('spread') or []
+    if not 4 <= len(sp) <= 6:
+        out.append(f'review_scores.spread: 4 to 6 outlets ({len(sp)} given)')
+    for r in sp:
+        if not (r.get('outlet') and r.get('score') and r.get('date')):
+            out.append(f"review_scores.spread row {r.get('outlet')}: outlet, score as printed and date are required")
+    for side in ('high', 'low'):
+        v = rs.get(side)
+        if not v:
+            out.append(f'review_scores.{side}: a verdict card (outlet, reviewer, score, positive, negative) is required')
+            continue
+        for k in ('outlet', 'reviewer', 'score'):
+            if not v.get(k):
+                out.append(f'review_scores.{side}.{k} is required')
+        for q in ('positive', 'negative'):
+            qq = v.get(q) or {}
+            if not qq.get('ar'):
+                out.append(f'review_scores.{side}.{q}.ar is required (a faithful excerpt, 15 words at most)')
+            elif len(qq['ar'].split()) > 15:
+                out.append(f'review_scores.{side}.{q}.ar is {len(qq["ar"].split())} words (15 at most)')
+            if qq and not qq.get('en') and not v.get('arabic_source'):
+                out.append(f'review_scores.{side}.{q}.en: keep the original wording for the translation check')
+    return out
+
+
+def review_cards(slip, name, totals):
+    """(gfx cards, the job's review_scores block, flags) for a review roundup: the spread, the high and the low verdict,
+    and the totals read from Metacritic and OpenCritic by the build (none when the read failed: the card is left out)."""
+    rs = slip['review_scores']
+    flags = []
+    gfx = [{'file': f'{name}-rs-gfx-spread.png', 'kind': 'scores', 'title': rs.get('title') or 'تقييمات المواقع',
+            'rows': [{'outlet': r['outlet'], 'score': r['score'], 'date': r['date']} for r in rs['spread']]}]
+    verdicts = []
+    for side, note in (('high', 'أعلى تقييم حتى الآن'), ('low', 'أدنى تقييم حتى الآن')):
+        v = rs[side]
+        gfx.append({'file': f'{name}-rs-gfx-{side}.png', 'kind': 'verdict', 'outlet': v['outlet'],
+                    'reviewer': v['reviewer'], 'score': v['score'], 'score_note': v.get('score_note') or note,
+                    'positive': v['positive']['ar'], 'negative': v['negative']['ar']})
+        verdicts.append({'outlet': v['outlet'], 'reviewer': v['reviewer'], 'score': v['score'],
+                         'positive': v['positive'], 'negative': v['negative'],
+                         **({'arabic_source': True} if v.get('arabic_source') else {})})
+    block = {'mc': rs['mc'], 'oc': rs['oc'], 'spread': rs['spread'], 'verdicts': verdicts}
+    if totals:
+        mc, oc = totals.get('metacritic') or {}, totals.get('opencritic') or {}
+        block.update(totals_read_at=totals['read_at'],
+                     metacritic={'score': mc.get('score'), 'reviews': mc.get('reviews'), 'url': mc.get('url')},
+                     opencritic={'average': oc.get('top_critic_average'), 'recommended': oc.get('percent_recommended'),
+                                 'critics': oc.get('top_critic_reviews'), 'reviews': oc.get('reviews'), 'url': oc.get('url')})
+        if mc.get('score') is not None and oc.get('top_critic_average') is not None:
+            import reviewscores as RS
+            day, hm = RS.dubai(totals['read_at'])
+            gfx.append({'file': f'{name}-rs-gfx-totals.png', 'kind': 'totals',
+                        'metacritic': {'score': mc['score'], 'reviews': mc.get('reviews')},
+                        'opencritic': {'average': oc['top_critic_average'], 'recommended': oc.get('percent_recommended'),
+                                       'critics': oc.get('top_critic_reviews')},
+                        'read': f'حتى الساعة {hm} بتوقيت الإمارات\nيوم {day}'})
+        else:
+            flags.append('review totals: an aggregator has no score yet; the totals card is left out')
+    else:
+        flags.append('review totals: the Metacritic and OpenCritic read failed; the totals card is left out')
+    return gfx, block, flags
+
+
 def job_from(slip, foot, lane='live', theme=None, spare=()):
     """The job, ready for the render: the template the story kind picks (numbers, people, debate or trailer), the
     skin its genre picks, server-picked shots, lines cut from the spoken paragraph."""
@@ -545,6 +624,13 @@ def job_from(slip, foot, lane='live', theme=None, spare=()):
             card['note'] = fig['note']
         gfx.append(card)
         shots.append([card['file'], 0.0, CARD_SECS, None])
+    review_block = None
+    if kind['class'] == 'reviews':              # the spread, the high and low verdicts, the totals, after the hook
+        rg, review_block, rflags = review_cards(slip, name, slip.get('_review_totals'))
+        gfx += rg
+        line_flags += rflags
+        for c in rg:
+            shots.append([c['file'], 0.0, REVIEW_CARD_SECS[c['kind']], None])
     lines = []
     for b, size in cut_lines:                       # one line stays up across the shots its reading time needs
         a = len(shots)
@@ -587,6 +673,10 @@ def job_from(slip, foot, lane='live', theme=None, spare=()):
     if gfx:
         job['gfx'] = gfx
         job['ground_footage'] = [f, 4.0, 60.0]   # the calmest stretch of the trailer behind the card, moving
+    if review_block:
+        job['review_scores'] = review_block
+        job['label'] = 'التقييمات'
+        job['kind_news'] = 'reviews'
     if kind['class'] == 'person':
         p = dict(kind['person'])
         photo = f'{name}-person.jpg'
@@ -686,7 +776,7 @@ def build(slip, lane='live', resolve=True, root=ROOT, now=None):
     hard, soft = split_problems(problems(slip, now, reviewed=reviewed))
     if fixed_fields:
         res['flags'].append('slip texts fixed mechanically: ' + ', '.join(fixed_fields))
-    res['problems'] = hard
+    res['problems'] = hard + review_problems(slip)
     if res['problems']:
         return res
     res['flags'] = res['flags'] + name_flags(slip) + [f'warning: {x}' for x in soft]
@@ -738,6 +828,19 @@ def build(slip, lane='live', resolve=True, root=ROOT, now=None):
     else:
         foot = {'file': f'{name}-trailer.mp4', 'url': 'https://example.invalid/test.mp4'}
         spare = []
+    if slip.get('review_scores') and resolve:     # the totals from the aggregators' own pages, at build time
+        try:
+            import reviewscores as RS
+            import tempfile
+            out = os.path.join(tempfile.mkdtemp(prefix='reviews-'), 'totals.json')
+            slip = dict(slip, _review_totals=RS.fetch(slip['review_scores']['mc'], slip['review_scores']['oc'],
+                                                      fresh=True, out=out))
+            t = slip['_review_totals']
+            res['flags'].append(f"review totals read {t['read_at']}: Metacritic {t['metacritic'].get('score')} "
+                                f"({t['metacritic'].get('reviews')} reviews), OpenCritic top critic "
+                                f"{t['opencritic'].get('top_critic_average')}")
+        except Exception as e:                    # noqa: BLE001  the Reel still builds, without the totals card
+            res['flags'].append(f'review totals not read: {type(e).__name__}: {e}')
     job = job_from(slip, foot, lane, spare=spare)
     import textrules as TR
     job, fixed = TR.fix(job)                        # the same mechanical fixes the render applies (glued prefix, signs)
