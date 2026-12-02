@@ -1,10 +1,32 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-02T22:52:10Z",
- "seq": 1143,
+ "generated_at": "2026-12-02T22:55:09Z",
+ "seq": 1144,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 29371,
+   "source": "Xbox (YouTube)",
+   "source_kind": "youtube",
+   "title": "State of Decay 3 Early Access Release Date Reveal Trailer",
+   "url": "https://www.youtube.com/watch?v=f0eA9zfwrRA",
+   "published": "2026-12-02T22:41Z",
+   "first_seen": "2026-12-02T22:55:04Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i3.ytimg.com/vi/f0eA9zfwrRA/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=f0eA9zfwrRA"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1144
+  }
+ ],
  "recent": [
   {
    "id": 29306,
@@ -465,7 +487,7 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-02T22:50:14Z",
+  "last_poll_at": "2026-12-02T22:55:04Z",
   "sources_enabled": 101,
   "sources_ok": 101,
   "sources_failing": 0,
