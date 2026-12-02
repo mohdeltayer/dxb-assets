@@ -1,10 +1,32 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-02T16:52:10Z",
- "seq": 1130,
+ "generated_at": "2026-12-02T17:15:08Z",
+ "seq": 1131,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 29109,
+   "source": "PlayStation (YouTube)",
+   "source_kind": "youtube",
+   "title": "State of Decay 3 - Community is Survival Trailer | PS5 Games",
+   "url": "https://www.youtube.com/watch?v=xG8AOhaPNBc",
+   "published": "2026-12-02T17:00Z",
+   "first_seen": "2026-12-02T17:15:04Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i1.ytimg.com/vi/xG8AOhaPNBc/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=xG8AOhaPNBc"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1131
+  }
+ ],
  "recent": [
   {
    "id": 29070,
@@ -490,90 +512,11 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1083
-  },
-  {
-   "id": 27989,
-   "source": "Xbox (YouTube)",
-   "source_kind": "youtube",
-   "title": "Agent Spider Gameplay Trailer | Invincible VS",
-   "url": "https://www.youtube.com/watch?v=AiWkCJMvTwY",
-   "published": "2026-12-01T17:00Z",
-   "first_seen": "2026-12-01T17:10:14Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i2.ytimg.com/vi/AiWkCJMvTwY/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=AiWkCJMvTwY"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1082
-  },
-  {
-   "id": 27988,
-   "source": "PlayStation (YouTube)",
-   "source_kind": "youtube",
-   "title": "Warhounds - Announcement Trailer | PS5 Games",
-   "url": "https://www.youtube.com/watch?v=iC5lxpj5w_E",
-   "published": "2026-12-01T17:00Z",
-   "first_seen": "2026-12-01T17:10:14Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i2.ytimg.com/vi/iC5lxpj5w_E/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=iC5lxpj5w_E"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1082
-  },
-  {
-   "id": 27986,
-   "source": "Nintendo US",
-   "source_kind": "page",
-   "title": "12/01/26 See a boulder side of Kirby in the latest trailer for Kirby and the World Beyond Something strange is happening on Planet Popstar. It’ll be up to Kirby",
-   "url": "https://www.nintendo.com/us/whatsnew/see-a-boulder-side-of-kirby-in-the-latest-trailer-for-kirby-and-the-world-beyond/",
-   "published": null,
-   "first_seen": "2026-12-01T17:10:14Z",
-   "media": [],
-   "breaking_source": true,
-   "breaking_seq": 1082
-  },
-  {
-   "id": 27967,
-   "source": "Xbox Wire",
-   "source_kind": "official",
-   "title": "Coming to XBOX Game Pass: There Are No Ghosts at the Grand, Schedule I, Doki Doki Literature Club Plus!, and More",
-   "url": "https://news.xbox.com/en-us/2026/12/01/xbox-game-pass-december-2026-wave-1/",
-   "published": "2026-12-01T17:00Z",
-   "first_seen": "2026-12-01T17:00:14Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/NoGhostsAtTheGrand_KeyArt_1920x1080_GP-163ba1e7d419947b4032.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Schedule1_ALT_TitledHeroArt_1920x1080-fcd2435956be80440da6.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/DokiDokiLCP_Titled-Hero-Art_1920x1080-41d64d1677a5329d6fb1.jpg"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1081
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-02T16:50:05Z",
+  "last_poll_at": "2026-12-02T17:15:04Z",
   "sources_enabled": 101,
   "sources_ok": 100,
   "sources_failing": 1,
