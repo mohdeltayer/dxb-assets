@@ -8,7 +8,7 @@
  "skin_why": "genre action: its kit is not built yet (skins.KITS scifi, fantasy)",
  "built_by": "server-slip",
  "render_lane": "server",
- "out": "cards/2026-12/gta-6-pc-port-github-takedown-7000-gamesradar-reel-v1.mp4",
+ "out": "cards/2026-12/gta-6-pc-port-github-takedown-7000-gamesradar-reel-v2.mp4",
  "split_fallback": "ladder",
  "footage": [
   {
@@ -93,7 +93,7 @@
   ]
  ],
  "spoken": "ذكر موقع غيمز رادار (GamesRadar) أن شركة تيك-تو إنتراكتيف (Take-Two Interactive) أزالت أكثر من 7000 مشروع غير رسمي لتشغيل GTA VI على الكمبيوتر. وأشارت الشركة في إشعارات الإزالة إلى إصدار تجاري للعبة. ولم تعلن روكستار (Rockstar Games) حتى الآن نسخة رسمية للكمبيوتر.",
- "headline": "لعبة Grand Theft Auto VI\nإزالة أكثر من 7000 مشروع\nغير رسمي لـ GTA VI على الكمبيوتر",
+ "headline": "لعبة Grand Theft Auto VI\nإزالة مشاريع GTA VI\nغير الرسمية للكمبيوتر",
  "label": "تقرير",
  "game": "Grand Theft Auto VI",
  "game_short": null,
@@ -149,5 +149,9 @@
   3,
   4,
   5
- ]
+ ],
+ "rerender": {
+  "reason": "unclear_text",
+  "note": "Headline line 3 shows 'لـ' next to Latin GTA VI as a stray 'J' glyph visible the whole Reel; reword to 'لتشغيل' and isolate the Latin name, as other jobs do."
+ }
 }
