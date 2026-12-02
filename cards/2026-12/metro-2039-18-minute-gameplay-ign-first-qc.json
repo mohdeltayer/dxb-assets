@@ -1,6 +1,6 @@
 {
  "name": "metro-2039-18-minute-gameplay-ign-first",
- "out": "cards/2026-12/metro-2039-18-minute-gameplay-ign-first-reel-v1.mp4",
+ "out": "cards/2026-12/metro-2039-18-minute-gameplay-ign-first-reel-v2.mp4",
  "verdict": "pass",
  "warnings": [
   {
@@ -174,18 +174,18 @@
    "why": "audio split not applied (music stem not clean (leftover 19.3% > 5.0%)) on a trailer track under 10 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or"
   }
  ],
- "job_to_pass_min": 11.4,
- "at": "2026-12-02T16:46:47Z",
+ "job_to_pass_min": 19.8,
+ "at": "2026-12-02T17:03:54Z",
  "findings": [],
  "notes": [
   "first frame: shot 0 metro-2039-gold-feb-4-2027-vga4a-metro-2039-renegade-gameplay-trailer.mp4 starts at 0.0 s, the video at 3.02 s; its first 3.02 s are lost",
   "length 23.0 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
-  "render_job: audio split: not applied, audio as rendered; reason music stem not clean (leftover 19.3% > 5.0%); music_pct 30.0; leak_pct 19.3; cache {'hit': 7, 'miss': 0}; separate_secs 3.2; secs 4.3",
+  "render_job: audio split: not applied, audio as rendered; reason music stem not clean (leftover 19.3% > 5.0%); music_pct 30.0; leak_pct 19.3; cache {'hit': 7, 'miss': 0}; separate_secs 3.0; secs 4.1",
   "render_job: audio split fallback: our bed (audio split not applied (music stem not clean (leftover 19.3% > 5.0%)) on a trailer track under 10 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or our bed.); bed:neon_c",
   "render_job: lifeless: {\"score\": 35.1, \"still_share\": 0.378, \"longest_still\": 1.9, \"cuts_per_10s\": 0.8, \"held_under_text\": 0.0, \"secs\": 24.9, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
  ],
  "autofixed": [],
- "job_sha": "6c075770d0a2e9aee6c3bdd79c84e358ef91b143",
+ "job_sha": "78936ee444ee1612ac604a820a8055bb9aee41b1",
  "dispatches": 3,
  "source_summary": {
   "min_height": 1080,
@@ -220,14 +220,13 @@
  },
  "job_path": "jobs/done/metro-2039-18-minute-gameplay-ign-first.json",
  "stage_minutes": {
-  "queue": 0.03,
-  "setup": 0.18,
-  "fetch": 0.56,
-  "shots": 5.23,
-  "checks": 0.5,
-  "render": 2.8,
-  "after": 1.09,
-  "upload": 0.33,
-  "job": 10.2
+  "queue": 8.1,
+  "setup": 0.17,
+  "fetch": 0.55,
+  "shots": 5.25,
+  "checks": 0.53,
+  "render": 2.86,
+  "after": 1.08,
+  "job": 10.28
  }
 }
