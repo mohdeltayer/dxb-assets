@@ -223,6 +223,21 @@ never a refusal; the Reel ships.
    fix naming the new trailer's official source.
 [Trailer news, 28 Nov 2026]
 
+**Stills: no pan, one push-in, cut to change** (Mohammad, 1 Dec 2026, after the Helldivers 2 Warbond Reel: one still kept
+panning left and right and made him dizzy). Autofix only, never a refusal.
+1. A still never pans back and forth and never reverses. Its only motion: none, or one slow push-in of 2 to 4% over the
+   whole shot, in one direction (`reel.STILL_PUSH`, 3%; `reel.montage` makes a (from, to) focus one fixed crop at its
+   middle, on every lane). The showcase box shows a still uncropped and still.
+2. The picture changes by cutting to the next still, 3 s each (`newfootage.STILL_SECS`), never by moving across one; a
+   still is not repeated over the Reel.
+3. The cause was the trailer-news fallback (28 Nov): one official still on every shot with alternating 0.42 and 0.58
+   pans. Now each official still of the new content is used once for 3 s, then the Reel runs on the game's own official
+   trailers (motion), credited as the base game, never presented as the new trailer.
+4. Before stills, motion in the usual order: the new trailer from the official source, a video file on the story's
+   official pages (`newfootage.page_videos`: og:video, video tags, mp4 and m3u8 links), the game's other official
+   trailers, the publisher's clips, the store page video. A trailer that is on YouTube only is named in the ladder and
+   not fetched (no sign-in downloads). [Stills motion, 1 Dec 2026]
+
 **People plate: a name or no plate** (Mohammad, 1 Dec 2026, after the Atlus / Persona 3 Reel showed a plate with only
 «المنتج», no name and no photo). Autofix only (`templates/personfix.py`), never a refusal; every decision is printed
 (`personfix: case ...`) and kept in the job as `person_fix`.

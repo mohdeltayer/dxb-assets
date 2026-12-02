@@ -1045,6 +1045,14 @@ server fixes, every slot on the picture start, were written back to main) and it
   three lines at 60 px is shortened (platform and source words first, then the news word and the game name). Em dashes,
   Arabic-Indic digits, flipping signs and hashtags on X and Threads are fixed by the server.
 
+## Stills: no pan, one push-in, cut to change (Mohammad, 1 Dec 2026)
+
+- A still never pans and never reverses: no motion, or one slow push-in of 2 to 4% over the shot.
+- The picture changes by cutting to the next still (3 s each), never by moving across one; no still repeats over a Reel.
+- Before stills, motion: the new trailer, a video on the story's official pages, the game's other official trailers, the
+  publisher's clips, the store page video. Trailer news with only stills of the new content uses each once, then the
+  game's own trailers credited as the base game.
+
 ## People plate: a name or no plate (Mohammad, 1 Dec 2026)
 
 - A people plate always names the person: photo + name + role, or name + role as a text plate. Never a role alone,
