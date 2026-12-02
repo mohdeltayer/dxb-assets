@@ -650,6 +650,30 @@ def person_window(job, shot_list, draft=False):
     print(f"render_job: person: {name} in the 16:9 window on shot {k} ({'photo' if photo else 'name card'})", flush=True)
 
 
+REVIEW_WORDS = re.compile(r'ميتاكريتيك|أوبن كريتيك|Metacritic|OpenCritic|مراجعات|مراجعة|التقييمات|تقييمات النقاد')
+
+
+def is_review(job):
+    """A review piece (scores, a roundup or one outlet's review), whatever template builds it."""
+    kinds = {str(job.get(k) or '').lower() for k in ('kind', 'kind_news', 'story_class')}
+    if job.get('template') == 'reviewscores' or kinds & {'reviews', 'review', 'scores'}:
+        return True
+    return bool(REVIEW_WORDS.search(' '.join(str(job.get(k) or '') for k in ('headline', 'spoken'))))
+
+
+def piece_label(job):
+    """The chip the viewer sees matches the kind of piece (Mohammad, 2 Dec 2026): a review roundup or review carries
+    «التقييمات», never «تقرير» (the Rayman Legends Retold reviews Reel went out as a numbers Reel chipped «تقرير»).
+    Breaking (عاجل) is never changed. Returns the label applied, or None."""
+    if job.get('label') in ('عاجل', 'التقييمات') or not is_review(job):
+        return None
+    old = job.get('label')
+    job['label'] = 'التقييمات'
+    job['label_was'] = old
+    print(f'render_job: chip: التقييمات (a review piece; the job said {old})', flush=True)
+    return 'التقييمات'
+
+
 def designed_opener(job, video):
     """The opening card ahead of a designed piece rendered outside run() (Famitsu weekly, the T0 breaking card): its
     jingle flavour (opener.flavour), the picture from the job's shots or, with none, a still of the Reel itself. A
@@ -2298,6 +2322,7 @@ def run(job, draft=False):
         SG_.guarded('person plate', PF.fix, job)
     if SG_.soft(job):
         SG_.guarded('new layout', default_layout, job)   # the new default layout on every lane (2 Dec 2026)
+    SG_.guarded('chip', piece_label, job)        # the chip matches the kind of piece (2 Dec 2026)
     if job.get('opener') and not draft:          # one flavour per Reel: opening jingle, bed and end card (2 Dec 2026)
         import opener as OP_
         job['jingle'] = job['sound'] = OP_.flavour(job)

@@ -84,7 +84,8 @@ def flavour(job):
         return 'retro'
     if label == 'بالعربية' or job.get('arabic') or kinds & set(REGIONAL_KINDS):
         return 'hijaz'
-    if label in ('أرقام', 'إحصائيات', 'إنجاز') or tpl in ('numbers', 'reviewscores') or kinds & set(STATS_KINDS):
+    if label in ('أرقام', 'إحصائيات', 'إنجاز', 'التقييمات') or tpl in ('numbers', 'reviewscores') or \
+            kinds & set(STATS_KINDS):
         return 'stats'
     if tpl == 'list' or kinds & set(DIGEST_KINDS):
         return 'digest'

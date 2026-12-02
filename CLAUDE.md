@@ -261,6 +261,10 @@ insert) are dropped in the new layout. 3. Pieces designed full-screen keep their
 (`render_job.designed`): Famitsu weekly, series episodes and the spotlights (Ocarina, GTA VI, the storybook), retro and
 on-this-day, editions with product cut-outs, the tribute variant and the T0 breaking card; with no footage shot the
 opening card takes a still of the Reel itself. "new_layout": false keeps a job's old body (the opening card stays).
+4. The chip matches the kind of piece, whatever template builds it (`render_job.piece_label`): a review roundup or a
+review (template reviewscores, kind reviews or scores, or Metacritic, OpenCritic or «مراجعة» in the headline or spoken
+text) carries «التقييمات», never «تقرير», on the chip and the opening card («التقييمات» then «للعبة <game>»), with the
+stats jingle; عاجل is never changed. Captions for these open with «التقييمات:».
 
 **Opening jingle by news kind** (Mohammad, 2 Dec 2026). The 2 s opening card plays a sonic.py jingle chosen by the news
 kind (`opener.flavour`), the same four-note motif in every one, cut to the card's length with a 0.3 s fade: عاجل

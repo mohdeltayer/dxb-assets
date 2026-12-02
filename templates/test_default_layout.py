@@ -51,6 +51,22 @@ class Default(unittest.TestCase):
         self.assertFalse(R.default_layout(j))
         self.assertTrue(j['opener'])
 
+
+class Chip(unittest.TestCase):
+    def test_review_piece_is_taqyimat(self):       # Rayman Legends Retold reviews, 2 Dec 2026
+        j = {'label': 'تقرير', 'template': 'numbers', 'kind_news': 'reviews', 'headline': 'تنال 82 على ميتاكريتيك'}
+        self.assertEqual(R.piece_label(j), 'التقييمات')
+        self.assertEqual(j['label'], 'التقييمات')
+
+    def test_text_alone_is_enough(self):
+        j = {'label': 'تقرير', 'template': 'trailer', 'headline': 'مراجعة Dawn of War IV'}
+        self.assertEqual(R.piece_label(j), 'التقييمات')
+
+    def test_breaking_and_other_news_untouched(self):
+        self.assertIsNone(R.piece_label({'label': 'عاجل', 'kind_news': 'reviews'}))
+        self.assertIsNone(R.piece_label({'label': 'رسمي', 'headline': 'تصدر اللعبة في مارس'}))
+
+
 class Cut(unittest.TestCase):
     def test_never_inside_a_latin_name(self):     # Ace Combat 8, 2 Dec 2026
         t = ('يضيف التحديث طائرات جديدة ومهمات جديدة وبطاقة موسم جديدة، وتتيح البطاقة المميزة طائرة Mihaly A. Shilage '

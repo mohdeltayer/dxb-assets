@@ -1161,3 +1161,5 @@ refusals; a long shot no trim could fix is a warning. A shot checked by eye can 
   the window over the game's trailer; a person's photo and name plate sit in the window.
 - Designed full-screen pieces keep their body, with the opening card: Famitsu weekly, series and spotlights (Ocarina, GTA
   VI, storybook), retro and on this day, editions, tribute, the T0 breaking card.
+- The chip matches the kind of piece, whatever template builds it: review roundups and reviews carry «التقييمات», never
+  «تقرير», on the chip, the opening card and the caption's first word.
