@@ -126,6 +126,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 import cards as C, reel, numgfx as NG, trailer, decodecheck as DC, cardgfx as CG, breaking as BK   # noqa: E402
+import showbox as SB   # noqa: E402  our cards and the person plate in the 16:9 window (2 Dec 2026)
 
 UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36'
 
@@ -265,7 +266,10 @@ def shots(job, draft=False, build=True):
     rows = clean_nudge(job, job['shots'])
     for i, (f, start, secs, fo) in enumerate(rows):
         if f.endswith('.png') and '-gfx-' in f:
-            clip = f"{NG.SUB}/{job['name']}-{i}.mp4"
+            box16 = job.get('layout') == 'showcase' and int(job.get('showcase_rows') or 2) >= 3
+            clip = f"{SB.SUB}/{job['name']}-{i}.mp4" if box16 else f"{NG.SUB}/{job['name']}-{i}.mp4"
+            if box16:                             # the new layout: the card in the 16:9 window, the trailer behind it
+                reel.NOBARS.add(clip)
             if build:
                 os.makedirs(C.U + NG.SUB, exist_ok=True)
                 gf = job.get('ground_footage')    # [file, start]: the game's own trailer behind the card (advisor, 20 Oct 2026)
@@ -281,6 +285,13 @@ def shots(job, draft=False, build=True):
                     gf = [gf[0], seek - t]
                 gs = job.get('ground_still')      # the game's key art behind the card, blurred and dimmed (9 Nov 2026)
                 src = card_stages(job, f, secs)   # the figure counts up, rows come in (on in numbers and list, 12 Nov 2026)
+                if box16:                         # (Mohammad, 2 Dec 2026: the cards sit in the same 16:9 window)
+                    os.makedirs(C.U + SB.SUB, exist_ok=True)
+                    SB.card16(src, secs, C.U + clip, footage=(C.U + gf[0], float(gf[1]) + t) if gf else None,
+                              theme=job.get('ground_theme', job['theme']))
+                    out.append((clip, 0.0, secs, 0.5))
+                    t += secs - reel.X
+                    continue
                 NG.slide(src, secs, job.get('ground_theme', job['theme']), C.U + clip,
                          seed=sum(map(ord, job['name'])), t0=t, fast=draft,
                          footage=(C.U + gf[0], gf[1]) if gf else None,
@@ -611,25 +622,75 @@ def showcase_of(job):
         return reel.showcase_reason(why)
 
 
-NEW_LAYOUT_OUT = ('people', 'debate')          # with softgate.SHOWCASE_OUT: numbers, list and card-led keep their layouts
+DESIGNED = ('storybeat', 'retro', 'edition')    # pieces designed full-screen: they keep their body, take the opening card
+DESIGN_KEYS = ('frame', 'kit', 'insert')        # the design pass and inserts draw full-screen: off in the new layout
+
+
+def person_window(job, shot_list, draft=False):
+    """The new layout's people story (Mohammad, 2 Dec 2026): the first footage shot is rebuilt as a 16:9 clip with the
+    person's photo (or the name card alone) and the name plate in the window, the footage still playing; job['person']
+    is then cleared, since the showcase draws no 9:16 person window."""
+    p = list(job['person'][0]) + [None] * 6
+    photo, name, role, opts = p[0], p[1], p[2], p[5] or {}
+    k = next((i for i, sh in enumerate(shot_list) if not str(sh[0]).lower().endswith(tuple(reel.STILL))
+              and not reel._ours(str(sh[0])) and isinstance(sh[1], (int, float))), None)
+    if k is None:
+        raise ValueError('person window: no footage shot to lay the plate on')
+    f, st, secs, fo = shot_list[k]
+    clip = f"{SB.SUB}/{job['name']}-person.mp4"
+    if not draft:
+        os.makedirs(C.U + SB.SUB, exist_ok=True)
+    SB.person16(C.U + f, st, secs, C.U + clip, C.U + photo if photo else None, name, role, credit=opts.get('credit'),
+                focus=opts.get('focus'))
+    reel.NOBARS.add(clip)
+    shot_list[k] = (clip, 0.0, secs, 0.5)
+    job['person_window'] = {'shot': k, 'photo': bool(photo), 'name': name, 'photo_file': photo,
+                            'focus_x': float((opts.get('focus') or (0.5, 0.4))[0])}
+    job.pop('person', None)
+    print(f"render_job: person: {name} in the 16:9 window on shot {k} ({'photo' if photo else 'name card'})", flush=True)
+
+
+def designed_opener(job, video):
+    """The opening card ahead of a designed piece rendered outside run() (Famitsu weekly, the T0 breaking card): its
+    jingle flavour (opener.flavour), the picture from the job's shots or, with none, a still of the Reel itself. A
+    failure leaves the Reel as rendered (templates never refuse)."""
+    import opener as OP
+    try:
+        job['jingle'] = OP.flavour(job)
+        note = OP.build(job, C.U, video, [s for s in job.get('shots') or [] if isinstance(s, (list, tuple))])
+        print(f'render_job: opener: {note}', flush=True)
+    except Exception as e:                      # noqa: BLE001
+        print(f'render_job: opener not joined: {type(e).__name__}: {e}', flush=True)
+
+
+def designed(job):
+    """True for a piece designed full-screen on purpose (Mohammad, 2 Dec 2026): Famitsu weekly, the series episodes
+    (the Ocarina and GTA VI spotlights, the storybook), retro on-this-day, editions with product cut-outs, the tribute
+    variant and the T0 breaking card. These keep their body and still open on the opening card."""
+    return bool(job.get('kind') in ('famitsu', 'breaking') or series(job) or job.get('intro') or job.get('series')
+                or job.get('template') in DESIGNED or job.get('label') == 'في مثل هذا اليوم' or job.get('products')
+                or job.get('tribute') or job.get('page_motion'))
 
 
 def default_layout(job):
-    """The new default Reel layout on every lane (Mohammad, 1 and 2 Dec 2026): a 2 s opening card, then the trailer at
-    16:9 full width with chip and headline above and whole-sentence blocks below, on the flat designed bands. Applied to
-    footage-led jobs only; numbers, people, list and card-led templates, breaking, Famitsu, series episodes and anything
-    the showcase cannot draw keep their own layout, and "new_layout": false opts a job out. Returns True when applied."""
-    import softgate as SG_
-    if not isinstance(job, dict) or job.get('new_layout') is False or not job.get('shots'):
+    """The new layout on every template (Mohammad, 1 and 2 Dec 2026): a 2 s opening card (a still frame of the news, the
+    news kind and the game, the chip, the source and the jingle for its kind), then the footage at 16:9 uncropped in the
+    middle, the headline above, 2 to 3 full lines below, on the flat bands. Numbers, reviews, list, explainer and quote
+    cards sit in the 16:9 window over the game's trailer (showbox.card16); a people story's photo and name plate sit in
+    the window (showbox.person16). Designed full-screen pieces (designed()) keep their body and get the opening card
+    only. "new_layout": false opts a job out of the body change (the opening card stays). Returns True when the body
+    takes the layout."""
+    if not isinstance(job, dict):
         return False
-    if job.get('kind') in ('breaking', 'famitsu') or profile_of(job) == 'breaking' or job.get('label') == 'عاجل':
-        return False
-    if series(job) or job.get('intro') or job.get('series'):
-        return False
-    if job.get('template') in SG_.SHOWCASE_OUT + NEW_LAYOUT_OUT or any(job.get(k) for k in SG_.SHOWCASE_BLOCKERS):
+    if not job.get('opener'):
+        job['opener'] = {'auto': True}           # every Reel opens on the opening card, the cover (2 Dec 2026)
+    if job.get('new_layout') is False or not job.get('shots') or designed(job):
         return False
     if job.get('layout') not in (None, 'showcase'):
         return False
+    dropped = [k for k in DESIGN_KEYS if job.get(k)]
+    for k in dropped:                            # full-screen overlays have no place in the 16:9 window
+        job.pop(k, None)
     job['layout'] = 'showcase'
     job.setdefault('showcase_reason', 'new default layout: opening card, then the trailer at 16:9 with the text in the '
                                       'bands (Mohammad, 1 Dec 2026)')
@@ -637,10 +698,9 @@ def default_layout(job):
     job['showcase_rows'] = 3
     if job.get('spoken'):
         job['story_blocks'] = True
-    if not job.get('opener'):
-        job['opener'] = {'auto': True}           # a non-empty dict, so run() builds the card
     job.setdefault('head_size', 76)
-    print('render_job: layout: new default (opening card + 16:9 trailer with text)', flush=True)
+    print('render_job: layout: new default (opening card + 16:9 window with text)'
+          + (f'; dropped {", ".join(dropped)} (full-screen overlays)' if dropped else ''), flush=True)
     return True
 
 
@@ -1857,7 +1917,10 @@ def famitsu(job, draft=False):
     video = SF.reel(rows, job['week_label'], job['date'], out, hardware=job.get('hardware', ()), draft=draft,
                     lowres_ok=job.get('lowres_ok', False), **extra)[0]
     base = re.sub(r'-reel-v\d+$', '', os.path.splitext(out)[0])
-    if not draft:
+    if not draft:                               # every Reel opens on the opening card, Famitsu included (2 Dec 2026)
+        if not job.get('opener'):
+            job['opener'] = {'auto': True, 'game': 'مبيعات اليابان الأسبوعية'}
+        designed_opener(job, video)
         DC.check(video, [w for w in job.get('block_ok', []) if len(w) == 3])
         DC.dense_strip(video, base + '-dense.jpg')
         reel.strip(video, base + '-strip.jpg')
@@ -2129,7 +2192,10 @@ def breaking(job, draft=False):
     video = BK.render(job, out, draft=draft)
     stem = os.path.splitext(out)[0]
     base = re.sub(r'-reel-v\d+$', '', stem)
-    if not draft:
+    if not draft:                               # the breaking card opens on the opening card too (2 Dec 2026)
+        if not job.get('opener'):
+            job['opener'] = {'auto': True}
+        designed_opener(job, video)
         DC.check(video, [])                    # decode errors and the blocky-smear flag on the Reel that ships
         DC.dense_strip(video, base + '-dense.jpg')
         reel.strip(video, base + '-strip.jpg')
@@ -2296,6 +2362,8 @@ def run(job, draft=False):
     if new_layout:                              # the opening card is the grid tile, so the body's chip row needs no drop
         keep_top = reel.HEAD_TOP                # for the Reels icon: the full-width trailer fits (1 Dec 2026)
         reel.HEAD_TOP = keep_top - reel.CHIP_DROP
+        if job.get('person'):                   # people: the photo and name plate in the 16:9 window (2 Dec 2026)
+            SG_.guarded('person in the window', person_window, job, shot_list, draft)
     try:
       done = reel.reel(shot_list, job['headline'], job['label'], place(job), job['source'], job['date'], out,
                      theme=job['theme'], style=style, sound=snd, sound_fixed=bool(job.get('jingle')), country=job.get('country'),

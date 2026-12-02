@@ -1117,7 +1117,7 @@ GRADE = 'eq=contrast=1.04:saturation=1.06,noise=alls=3:allf=t'
 
 
 def _ours(f):
-    return f.startswith('numbers/')
+    return f.startswith(('numbers/', 'showcards/'))   # showcards: our cards and plates in the 16:9 window (2 Dec 2026)
 
 
 MAX_ZOOM = 2.0      # most a shot may be enlarged to fill 9:16 (Mohammad, 12 Oct 2026: image quality;
@@ -2360,7 +2360,7 @@ def reel(shots, headline, label, lines, source, date, out, theme='stylized', sou
     if show and (products or person or page or apart or tribute):
         raise ValueError('showcase: products, person windows, the storybook page, the design pass and the tribute '
                          'variant are not part of the layout')
-    if show and any(_ours(sh[0]) or sh[0].startswith(STILLS + '/') for sh in shots):
+    if show and any((_ours(sh[0]) and not sh[0].startswith('showcards/')) or sh[0].startswith(STILLS + '/') for sh in shots):
         raise ValueError('showcase: our cards and pre-cut stills clips are not part of the layout; the key facts go in '
                          'the bottom band (strip=) and the footage or official stills play in the box')
     if label == 'عاجل':                    # عاجل is a skin on any template (advisor, 14 Oct 2026): crimson and the breaking bed

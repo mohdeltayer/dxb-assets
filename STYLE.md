@@ -1152,3 +1152,12 @@ refusals; a long shot no trim could fix is a warning. A shot checked by eye can 
   trailer, reveal launch; رسمي and updates neon; numbers, sales, Famitsu, records stats; تقرير, شائعة, تسريب the calm
   neon_c (slower); retro and on-this-day retro; regional and Arabic-support guides hijaz; recaps and lists digest; else neon.
 - One flavour per Reel: the end card (and a body bed, when there is no trailer sound) uses the same flavour.
+
+## New layout on every template (Mohammad, 2 Dec 2026)
+
+- Every Reel opens on the opening card (the cover): a still frame of the news, the news kind large with the game
+  («التقييمات»، «أرقام»، «مقابلة»، «قائمة»), chip, source, the jingle for its kind.
+- Body: the 16:9 window, headline above, 2 to 3 full lines below. Numbers, reviews, list, explainer and quote cards sit in
+  the window over the game's trailer; a person's photo and name plate sit in the window.
+- Designed full-screen pieces keep their body, with the opening card: Famitsu weekly, series and spotlights (Ocarina, GTA
+  VI, storybook), retro and on this day, editions, tribute, the T0 breaking card.

@@ -24,16 +24,32 @@ class Default(unittest.TestCase):
         self.assertEqual(j['showcase_reason'], 'the trailer itself is the news')
         self.assertEqual(j['showcase_bg'], 'flat')
 
-    def test_kept_out(self):
-        for extra in ({'template': 'numbers'}, {'template': 'people'}, {'template': 'list'}, {'kind': 'breaking'},
-                      {'kind': 'famitsu'}, {'label': 'عاجل'}, {'gfx': [{}]}, {'person': [[None, 'x', 'y', 0, 3, {}]]},
-                      {'intro': {'series': 'ocarina'}}, {'new_layout': False}, {'layout': 'band'},
-                      {'profile': 'breaking'}):
+    def test_card_and_people_templates_take_it(self):    # 2 Dec 2026: no exemption for numbers, people, list
+        for extra in ({'template': 'numbers', 'gfx': [{}]}, {'template': 'people', 'person': [[None, 'x', 'y', 0, 3, {}]]},
+                      {'template': 'list'}, {'template': 'reviewscores'}, {'template': 'quote'}):
+            j = dict({'template': 'trailer', 'shots': S}, **extra)
+            self.assertTrue(R.default_layout(j), extra)
+            self.assertEqual(j['showcase_rows'], 3, extra)
+
+    def test_design_pass_dropped(self):
+        j = {'template': 'trailer', 'shots': S, 'kit': ['chip'], 'frame': {'shot': 1}}
+        self.assertTrue(R.default_layout(j))
+        self.assertNotIn('kit', j)
+        self.assertNotIn('frame', j)
+
+    def test_designed_pieces_keep_body_get_opener(self):
+        for extra in ({'kind': 'famitsu'}, {'kind': 'breaking'}, {'intro': {'series': 'ocarina'}},
+                      {'template': 'storybeat'}, {'template': 'retro'}, {'label': 'في مثل هذا اليوم'},
+                      {'products': [['a.png', 'x', '']]}, {'tribute': True}):
             j = dict({'template': 'trailer', 'shots': S}, **extra)
             self.assertFalse(R.default_layout(j), extra)
             self.assertNotEqual(j.get('showcase_rows'), 3, extra)
+            self.assertTrue(j.get('opener'), extra)
 
-
+    def test_opt_out_keeps_opener(self):
+        j = {'template': 'trailer', 'shots': S, 'new_layout': False}
+        self.assertFalse(R.default_layout(j))
+        self.assertTrue(j['opener'])
 
 class Cut(unittest.TestCase):
     def test_never_inside_a_latin_name(self):     # Ace Combat 8, 2 Dec 2026

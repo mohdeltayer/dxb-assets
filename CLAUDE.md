@@ -250,6 +250,18 @@ inserts, breaking and عاجل, Famitsu, series episodes; `"new_layout": false` 
 5. Numbers, people and list templates keep their own layouts for now. [New default layout, 1 Dec 2026]
 
 
+**New layout on every template** (Mohammad, 2 Dec 2026, after the Rayman Legends Retold reviews Reel went out in the
+old look). No exemption for numbers, people, list, reviews, explainer or quote. 1. Every Reel opens on the opening card,
+the cover: a still frame of the news (2% push-in), the news kind large with the game («التقييمات»، «أرقام»، «مقابلة»،
+«قائمة», then «للعبة …»), the chip, the source and its jingle. 2. The body is the 16:9 window: footage uncropped, headline
+above, 2 to 3 full lines below. Our cards (numbers, reviews, list, explainer, quote) sit in the window over the game's
+trailer, dimmed, the count-up kept (`showbox.card16`); a people story's photo and name plate sit in the window on the
+first footage shot (`showbox.person16`) and the opening card takes the photo. The design pass and inserts (frame, kit,
+insert) are dropped in the new layout. 3. Pieces designed full-screen keep their body and still get the opening card
+(`render_job.designed`): Famitsu weekly, series episodes and the spotlights (Ocarina, GTA VI, the storybook), retro and
+on-this-day, editions with product cut-outs, the tribute variant and the T0 breaking card; with no footage shot the
+opening card takes a still of the Reel itself. "new_layout": false keeps a job's old body (the opening card stays).
+
 **Opening jingle by news kind** (Mohammad, 2 Dec 2026). The 2 s opening card plays a sonic.py jingle chosen by the news
 kind (`opener.flavour`), the same four-note motif in every one, cut to the card's length with a 0.3 s fade: عاجل
 breaking; متوفر الآن, موعد الإصدار, new trailer and reveal launch; رسمي and updates neon; numbers, sales, Famitsu and

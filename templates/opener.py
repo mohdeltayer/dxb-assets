@@ -32,8 +32,19 @@ def kind_text(job):
     label = str(job.get('label') or '')
     kind = str(job.get('kind_news') or '').lower()
     text = ' '.join(str(job.get(k) or '') for k in ('headline', 'spoken'))
-    if label in ('متوفر الآن', 'تأجيل', 'تقرير', 'تسريب', 'شائعة'):
+    tpl = str(job.get('template') or '')
+    kinds = {str(job.get(k) or '').lower() for k in ('kind', 'kind_news')}
+    if label in ('متوفر الآن', 'تأجيل', 'تقرير', 'تسريب', 'شائعة', 'التقييمات', 'في مثل هذا اليوم', 'عاجل'):
         return label
+    if tpl == 'reviewscores' or 'reviews' in kinds:   # the new layout on every template (2 Dec 2026)
+        return 'التقييمات'
+    if tpl == 'numbers' or label in ('أرقام', 'إحصائيات') or kinds & {'sales', 'results', 'numbers', 'famitsu', 'players',
+                                                                        'charts', 'record', 'records', 'milestone'}:
+        return 'أرقام'
+    if tpl in ('people', 'quote') or kinds & {'interview', 'quote', 'cast'}:
+        return 'مقابلة' if kinds & {'interview', 'quote'} or tpl == 'quote' else (label or 'خبر جديد')
+    if tpl == 'list' or kinds & {'recap', 'list', 'weekly', 'leaving', 'awards', 'roundup'}:
+        return 'قائمة'
     if kind in ('delay',):
         return 'تأجيل'
     if kind in ('release', 'launch', 'out_now'):
@@ -67,7 +78,7 @@ def flavour(job):
     tpl = str(job.get('template') or '')
     if label == 'عاجل' or 'breaking' in kinds or job.get('profile') == 'breaking':
         return 'breaking'
-    if label in REPORT_LABELS:
+    if label in REPORT_LABELS or job.get('tribute'):   # a tribute opens as calmly as it ends
         return 'neon_c'
     if label == 'في مثل هذا اليوم' or tpl == 'retro' or job.get('sound') == 'retro' or kinds & {'retro', 'anniversary'}:
         return 'retro'
@@ -247,10 +258,14 @@ def build(job, upath, video, resolved=None):
     opt = job['opener'] if isinstance(job.get('opener'), dict) else {}
     secs = float(opt.get('secs') or SECS)
     shots = [list(s) for s in (resolved or job.get('shots') or []) if isinstance(s, (list, tuple)) and len(s) > 2
+             and not str(s[0]).startswith(('showcards/', 'numbers/'))   # never one of our cards (2 Dec 2026)
              and (str(s[0]).lower().endswith(('.mp4', '.mov', '.mkv', '.webm', '.m4v')) and isinstance(s[1], (int, float))
                   or str(s[0]).lower().endswith(('.jpg', '.jpeg', '.png', '.webp')) and '-gfx-' not in str(s[0]))]
-    if not shots:
-        raise ValueError('opener: no footage shot to take the card picture from')
+    pw = job.get('person_window') or {}
+    if pw.get('photo_file'):                        # a people story opens on the person's photo (2 Dec 2026)
+        shots.insert(0, [pw['photo_file'], None, secs, pw.get('focus_x', 0.5)])
+    if not shots:                                   # a designed piece with no footage shots (Famitsu, the breaking card):
+        shots = [['__reel__', t, secs, 0.5] for t in (2.5, 5.0, 8.0)]   # a still of the Reel itself (2 Dec 2026)
     v, a = _probe(video)
     num, den = (v.get('r_frame_rate') or '30/1').split('/')
     fps = float(num) / float(den or 1)
@@ -260,11 +275,13 @@ def build(job, upath, video, resolved=None):
         png, box = card_png(job, opt, f'{tmp}/card.png')
         picks = []                                  # readability check: the frame behind the text, shot by shot
         for i, sh in enumerate(shots[:6]):
-            src, focus = os.path.join(upath, sh[0]), _focus(job, sh, opt)
+            src = os.path.abspath(video) if sh[0] == '__reel__' else os.path.join(upath, sh[0])
+            focus = 0.5 if sh[0] == '__reel__' else _focus(job, sh, opt)
             fr = f'{tmp}/f{i}.png'
             still = src.lower().endswith(('.jpg', '.jpeg', '.png', '.webp'))
             subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-y'] + ([] if still else ['-ss', f'{float(sh[1] or 0) + 0.5:.2f}']) + ['-i', src,
-                            '-frames:v', '1', '-vf', f"scale=-2:{H},crop={W}:{H}:'(iw-{W})*{focus:.3f}':0", fr],
+                            '-frames:v', '1', '-vf', f"scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,"
+                            f"crop={W}:{H}:'(iw-{W})*{focus:.3f}':'(ih-{H})*0.3'", fr],
                            capture_output=True)
             if not os.path.exists(fr):
                 continue
@@ -279,19 +296,17 @@ def build(job, upath, video, resolved=None):
         strength = 1.0 + max(0.0, (mean - LUMA_OK) / 60) + max(0.0, (spread - BUSY_OK) / 60)
         if strength > 1.0:                          # bright or busy behind the text: a stronger shadow
             png, box = card_png(job, opt, f'{tmp}/card.png', strength=min(strength, 1.9))
-        src = os.path.join(upath, sh[0])
+        frame = f'{tmp}/f{i}.png'                   # the opening card is a still frame of the news (2 Dec 2026)
         ar = int(a['sample_rate']) if a else 48000
         ch = int(a.get('channels') or 2) if a else 2
         style = job.get('jingle') or flavour(job)   # the opening jingle by news kind (Mohammad, 2 Dec 2026)
         a_src, a_at = jingle_wav(style, secs, tmp), 0.0
-        vf = (f"[0:v]scale=-2:{H}:flags=lanczos,crop={W}:{H}:'(iw-{W})*{focus:.3f}':0,setsar=1,"
-              f"fps={fps:.3f},format=yuv420p[bg];[bg][1:v]overlay=0:0[v]")
+        n_f = max(1, int(round(secs * fps)))       # one slow 2% push-in, at 4x and scaled down (no judder)
+        vf = (f"[0:v]scale={W * 4}:{H * 4}:flags=lanczos,zoompan=z='1+0.02*on/{n_f}':x='iw/2-(iw/zoom/2)':"
+              f"y='ih/2-(ih/zoom/2)':d=1:s={W * 4}x{H * 4}:fps={fps:.3f},scale={W}:{H}:flags=lanczos,setsar=1,"
+              f"format=yuv420p[bg];[bg][1:v]overlay=0:0[v]")
         af = f"[2:a]aresample={ar},aformat=channel_layouts={'stereo' if ch == 2 else 'mono'}[a]"
-        still = src.lower().endswith(('.jpg', '.jpeg', '.png', '.webp'))
-        if still:                                   # an official still of the news: a slow push-in for the two seconds
-            vf = vf.replace('[0:v]', f"[0:v]zoompan=z='1+0.02*on/{int(secs * fps)}':d={int(secs * fps)}:s=3840x2160:fps={fps:.3f},", 1)
-        vin = (['-loop', '1', '-t', f'{secs:.3f}', '-i', src] if still else
-               ['-ss', f'{float(sh[1] or 0):.3f}', '-t', f'{secs:.3f}', '-i', src])
+        vin = ['-loop', '1', '-framerate', f'{fps:.3f}', '-t', f'{secs:.3f}', '-i', frame]
         ain = (['-ss', f'{a_at:.3f}', '-t', f'{secs:.3f}', '-i', a_src] if a_src else
                ['-f', 'lavfi', '-t', f'{secs:.3f}', '-i', f'anullsrc=r={ar}:cl=stereo'])
         cmd = ['ffmpeg', '-nostdin', '-y', '-v', 'error', *vin,
