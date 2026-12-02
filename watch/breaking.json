@@ -1,10 +1,32 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-02T08:52:10Z",
- "seq": 1110,
+ "generated_at": "2026-12-02T09:30:18Z",
+ "seq": 1111,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 28597,
+   "source": "PlayStation (YouTube)",
+   "source_kind": "youtube",
+   "title": "Mirth Island - Gameplay Release Date Trailer | PS5 Games",
+   "url": "https://www.youtube.com/watch?v=M84S7KAIuDI",
+   "published": "2026-12-02T09:15Z",
+   "first_seen": "2026-12-02T09:30:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i2.ytimg.com/vi/M84S7KAIuDI/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=M84S7KAIuDI"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1111
+  }
+ ],
  "recent": [
   {
    "id": 28331,
@@ -783,32 +805,11 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1058
-  },
-  {
-   "id": 27357,
-   "source": "PlayStation (YouTube)",
-   "source_kind": "youtube",
-   "title": "CleanSheet Soccer 2 - Christmas Trailer | PS VR2 Games",
-   "url": "https://www.youtube.com/watch?v=HoEKQfZiYY0",
-   "published": "2026-12-01T09:00Z",
-   "first_seen": "2026-12-01T09:30:14Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i1.ytimg.com/vi/HoEKQfZiYY0/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=HoEKQfZiYY0"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1056
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-02T08:50:14Z",
+  "last_poll_at": "2026-12-02T09:30:14Z",
   "sources_enabled": 101,
   "sources_ok": 101,
   "sources_failing": 0,
