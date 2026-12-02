@@ -213870,5 +213870,207 @@
   "sound": "trailer",
   "footage": true,
   "upload_secs": 5.0
+ },
+ {
+  "name": "hordeguard-playtest-2-steam-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-02T05:20Z",
+  "stages": {
+   "checks": 6.9,
+   "montage": 42.7,
+   "text": 84.7,
+   "audio": 0.5,
+   "outro": 30.9
+  },
+  "total": 165.7,
+  "lane": "runner",
+  "queued_at": "2026-12-02T05:18Z",
+  "finished_at": "2026-12-02T05:20Z",
+  "render_min": 2.76,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "hordeguard-playtest-2-steam-newart-0.jpg",
+    "still": true,
+    "zoom": 3.05
+   },
+   {
+    "shot": 1,
+    "file": "hordeguard-playtest-2-steam-commented-gameplay-trailer.mp4",
+    "start": 9.45,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.82,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "hordeguard-playtest-2-steam-commented-gameplay-trailer.mp4",
+    "start": 17.73,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.82,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "hordeguard-playtest-2-steam-commented-gameplay-trailer.mp4",
+    "start": 4.21,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.82,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 4,
+    "file": "hordeguard-playtest-2-steam-playtest2-announcement-en.mp4",
+    "start": 2.35,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97,
+    "mbps": 5.81,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 5,
+    "file": "hordeguard-playtest-2-steam-commented-gameplay-trailer.mp4",
+    "start": 13.25,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.82,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 6,
+    "file": "hordeguard-playtest-2-steam-commented-gameplay-trailer.mp4",
+    "start": 23.28,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.82,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 7,
+    "file": "hordeguard-playtest-2-steam-commented-gameplay-trailer.mp4",
+    "start": 26.41,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.82,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 8,
+    "file": "hordeguard-playtest-2-steam-commented-gameplay-trailer.mp4",
+    "start": 59.35,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.82,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 3.05,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "tool": "cocktail-fork",
+   "clean": false,
+   "separate_secs": 14.4,
+   "audio_secs": 38.3,
+   "music_pct": 0.1,
+   "leak_pct": 91.4,
+   "thresholds": {
+    "leak_max_pct": 5.0,
+    "music_min_pct": 40.0
+   },
+   "cache": {
+    "hit": 0,
+    "miss": 4
+   },
+   "reason": "music stem not clean (leftover 91.4% > 5.0%)",
+   "secs": 23.3,
+   "ladder": "d",
+   "fallback": "bed:neon"
+  },
+  "lifeless": {
+   "score": 49.9,
+   "still_share": 0.554,
+   "longest_still": 3.0,
+   "cuts_per_10s": 0.41,
+   "held_under_text": 0.0,
+   "secs": 24.2,
+   "storybook": false,
+   "mode": "report-only",
+   "over": true
+  },
+  "pipeline": {
+   "fetch": 75.2,
+   "shots": 137.5,
+   "checks": 126.0,
+   "render": 210.0,
+   "after": 62.1
+  },
+  "softgate": {
+   "warnings": 6,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": "reel",
+     "step": "b",
+     "why": "trailer news: 1 official still(s) of the new content (3 s each, push-in only) from https://www.4gamer.net/, then 8 shot(s) of the game's own trailers credited as the base game; older footage: hordeguard-playtest-2-steam-commented-gameplay-trailer.mp4 2026-09-02 (steam upload stamp), hordeguard-playt"
+    },
+    {
+     "kind": "text",
+     "slot": "reel",
+     "step": "a",
+     "why": "soft shade under line group(s) [2]: bright footage behind them"
+    },
+    {
+     "kind": "sound",
+     "slot": "reel",
+     "step": "d",
+     "why": "audio split not applied (music stem not clean (leftover 91.4% > 5.0%)) on a trailer track under 8 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or "
+    }
+   ]
+  },
+  "runner": "actions",
+  "cores": 4,
+  "job_secs": 611,
+  "mem_total_mb": 15983,
+  "mem_start_mb": 1527,
+  "peak_mem_mb": 3408,
+  "disk_total_mb": 147813,
+  "disk_start_mb": 61376,
+  "peak_disk_mb": 62664,
+  "min_disk_free_mb": 85133,
+  "setup_min": 0.55,
+  "story": "hordeguard-playtest-2-steam"
  }
 ]

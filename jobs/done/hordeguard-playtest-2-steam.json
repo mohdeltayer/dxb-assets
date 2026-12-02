@@ -34,62 +34,101 @@
    "start": 0,
    "seconds": 120,
    "trailer_id": "3618000"
+  },
+  {
+   "file": "hordeguard-playtest-2-steam-newart-0.jpg",
+   "note": "official still of the new content, from https://www.4gamer.net/"
   }
  ],
  "shots": [
   [
+   "hordeguard-playtest-2-steam-newart-0.jpg",
+   null,
+   3.0,
+   0.5
+  ],
+  [
    "hordeguard-playtest-2-steam-commented-gameplay-trailer.mp4",
-   "auto",
+   9.45,
    3.8,
-   null
+   [
+    [
+     0.0,
+     0.523
+    ]
+   ]
   ],
   [
    "hordeguard-playtest-2-steam-commented-gameplay-trailer.mp4",
-   "auto",
+   17.73,
    2.25,
-   null
+   [
+    [
+     0.0,
+     0.506
+    ]
+   ]
   ],
   [
    "hordeguard-playtest-2-steam-commented-gameplay-trailer.mp4",
-   "auto",
+   4.21,
    2.25,
-   null
+   [
+    [
+     0.0,
+     0.523
+    ]
+   ]
   ],
   [
-   "hordeguard-playtest-2-steam-commented-gameplay-trailer.mp4",
-   "auto",
+   "hordeguard-playtest-2-steam-playtest2-announcement-en.mp4",
+   2.35,
    2.25,
-   null
+   0.27
   ],
   [
    "hordeguard-playtest-2-steam-commented-gameplay-trailer.mp4",
-   "auto",
-   2.25,
-   null
+   13.25,
+   2.21,
+   [
+    [
+     0.0,
+     0.523
+    ]
+   ]
   ],
   [
    "hordeguard-playtest-2-steam-commented-gameplay-trailer.mp4",
-   "auto",
-   2.25,
-   null
+   23.28,
+   2.13,
+   [
+    [
+     0.0,
+     0.506
+    ]
+   ]
   ],
   [
    "hordeguard-playtest-2-steam-commented-gameplay-trailer.mp4",
-   "auto",
-   2.25,
-   null
+   26.41,
+   2.07,
+   [
+    [
+     0.0,
+     0.506
+    ]
+   ]
   ],
   [
    "hordeguard-playtest-2-steam-commented-gameplay-trailer.mp4",
-   "auto",
+   59.35,
    2.49,
-   null
-  ],
-  [
-   "hordeguard-playtest-2-steam-commented-gameplay-trailer.mp4",
-   "auto",
-   2.49,
-   null
+   [
+    [
+     0.0,
+     0.44
+    ]
+   ]
   ]
  ],
  "lines": [
@@ -133,8 +172,17 @@
  "credits": [
   [
    0,
+   0,
+   "المصدر: صفحة اللعبة على Steam · اللقطات: صورة رسمية للمحتوى الجديد",
+   {
+    "size": 40,
+    "band": true
+   }
+  ],
+  [
+   1,
    8,
-   "المصدر: صفحة اللعبة على Steam",
+   "المصدر: صفحة اللعبة على Steam · اللقطات: من اللعبة الأساسية لا من العرض الجديد",
    {
     "size": 40,
     "band": true
@@ -164,7 +212,7 @@
  "cut": false,
  "track": [
   "hordeguard-playtest-2-steam-commented-gameplay-trailer.mp4",
-  0.0
+  9.45
  ],
  "track_from_first_shot": true,
  "angle": {
@@ -190,5 +238,30 @@
   "credit on every clip": "yes: one credit over every shot",
   "sound": "yes: trailer sound from the first shot, split per shot on the server",
   "picture matches the lines": "n/a: shots are picked by the server; the editor reviews the look frames at the ticket"
- }
+ },
+ "layout": "showcase",
+ "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+ "showcase_bg": "flat",
+ "showcase_rows": 3,
+ "story_blocks": true,
+ "opener": {
+  "auto": true
+ },
+ "head_size": 76,
+ "stylised": false,
+ "showcase_fallback": false,
+ "cut_ok": [
+  [
+   "hordeguard-playtest-2-steam-commented-gameplay-trailer.mp4",
+   59.35,
+   "never refuse: no clean stretch read, evenly spaced fallback"
+  ]
+ ],
+ "drift_ok": [
+  [
+   "hordeguard-playtest-2-steam-commented-gameplay-trailer.mp4",
+   59.35,
+   "never refuse: no clean stretch read, evenly spaced fallback"
+  ]
+ ]
 }
