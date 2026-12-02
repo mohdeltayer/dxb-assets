@@ -1,10 +1,28 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-02T18:52:06Z",
- "seq": 1135,
+ "generated_at": "2026-12-02T19:00:07Z",
+ "seq": 1136,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 29228,
+   "source": "Xbox Wire",
+   "source_kind": "official",
+   "title": "Making It Easier to Build and Ship Games on XBOX",
+   "url": "https://news.xbox.com/en-us/2026/12/02/making-easier-build-and-ship-games-xbox/",
+   "published": "2026-12-02T19:00Z",
+   "first_seen": "2026-12-02T19:00:05Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Deploy-CLI-only@2x-7735cadfc03970f34f66.png"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1136
+  }
+ ],
  "recent": [
   {
    "id": 29155,
@@ -464,7 +482,7 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-02T18:50:04Z",
+  "last_poll_at": "2026-12-02T19:00:05Z",
   "sources_enabled": 101,
   "sources_ok": 100,
   "sources_failing": 1,
