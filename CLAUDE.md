@@ -264,7 +264,8 @@ opening card takes a still of the Reel itself. "new_layout": false keeps a job's
 4. The chip matches the kind of piece, whatever template builds it (`render_job.piece_label`): a review roundup or a
 review (template reviewscores, kind reviews or scores, or Metacritic, OpenCritic or «مراجعة» in the headline or spoken
 text) carries «التقييمات», never «تقرير», on the chip and the opening card («التقييمات» then «للعبة <game>»), with the
-stats jingle; عاجل is never changed. Captions for these open with «التقييمات:».
+stats jingle; an interview piece (a people or quote story with the person speaking or interviewed) carries the
+INTERVIEW chip «حوار» and the opening card says «مقابلة»; عاجل is never changed. Captions open with the same word.
 
 **Opening jingle by news kind** (Mohammad, 2 Dec 2026). The 2 s opening card plays a sonic.py jingle chosen by the news
 kind (`opener.flavour`), the same four-note motif in every one, cut to the card's length with a 0.3 s fade: عاجل

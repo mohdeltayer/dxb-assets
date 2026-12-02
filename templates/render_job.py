@@ -661,17 +661,32 @@ def is_review(job):
     return bool(REVIEW_WORDS.search(' '.join(str(job.get(k) or '') for k in ('headline', 'spoken'))))
 
 
+SPEAK_WORDS = re.compile(r'\bقال|قالت|صرح|صرّح|أوضح|أكد|في مقابلة|في حوار|لموقع|مقابلة|حوار|interview', re.I)
+
+
+def is_interview(job):
+    """An interview piece: a people or quote story whose text has the person speaking or interviewed."""
+    kinds = {str(job.get(k) or '').lower() for k in ('kind', 'kind_news', 'story_class')}
+    if not (job.get('template') in ('people', 'quote') or kinds & {'interview', 'quote', 'person'}):
+        return False
+    return bool(SPEAK_WORDS.search(' '.join(str(job.get(k) or '') for k in ('headline', 'spoken'))))
+
+
 def piece_label(job):
     """The chip the viewer sees matches the kind of piece (Mohammad, 2 Dec 2026): a review roundup or review carries
     «التقييمات», never «تقرير» (the Rayman Legends Retold reviews Reel went out as a numbers Reel chipped «تقرير»).
     Breaking (عاجل) is never changed. Returns the label applied, or None."""
-    if job.get('label') in ('عاجل', 'التقييمات') or not is_review(job):
+    if job.get('label') in ('عاجل', 'التقييمات', 'حوار'):
+        return None
+    chip = 'التقييمات' if is_review(job) else 'حوار' if is_interview(job) else None   # حوار: the INTERVIEW chip
+    if not chip:
         return None
     old = job.get('label')
-    job['label'] = 'التقييمات'
+    job['label'] = chip
     job['label_was'] = old
-    print(f'render_job: chip: التقييمات (a review piece; the job said {old})', flush=True)
-    return 'التقييمات'
+    print(f'render_job: chip: {chip} ({"a review" if chip == "التقييمات" else "an interview"} piece; the job said {old})',
+          flush=True)
+    return chip
 
 
 def designed_opener(job, video):

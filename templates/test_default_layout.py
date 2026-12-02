@@ -62,6 +62,16 @@ class Chip(unittest.TestCase):
         j = {'label': 'تقرير', 'template': 'trailer', 'headline': 'مراجعة Dawn of War IV'}
         self.assertEqual(R.piece_label(j), 'التقييمات')
 
+    def test_interview_is_hiwar(self):              # Persona 3 / Wada, 2 Dec 2026
+        j = {'label': 'تقرير', 'template': 'people', 'kind_news': 'person',
+             'spoken': 'قال كازوهيسا وادا لموقع آي جي إن إن الحديث كان دائرًا.'}
+        self.assertEqual(R.piece_label(j), 'حوار')
+        import opener as O
+        self.assertEqual(O.kind_text(j), 'مقابلة')
+
+    def test_hire_without_speech_untouched(self):
+        self.assertIsNone(R.piece_label({'label': 'رسمي', 'template': 'people', 'spoken': 'عُيّن رئيسًا للاستوديو.'}))
+
     def test_breaking_and_other_news_untouched(self):
         self.assertIsNone(R.piece_label({'label': 'عاجل', 'kind_news': 'reviews'}))
         self.assertIsNone(R.piece_label({'label': 'رسمي', 'headline': 'تصدر اللعبة في مارس'}))

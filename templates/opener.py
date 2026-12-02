@@ -34,6 +34,8 @@ def kind_text(job):
     text = ' '.join(str(job.get(k) or '') for k in ('headline', 'spoken'))
     tpl = str(job.get('template') or '')
     kinds = {str(job.get(k) or '').lower() for k in ('kind', 'kind_news')}
+    if label == 'حوار':                              # the interview chip; the card says «مقابلة» (Mohammad, 2 Dec 2026)
+        return 'مقابلة'
     if label in ('متوفر الآن', 'تأجيل', 'تقرير', 'تسريب', 'شائعة', 'التقييمات', 'في مثل هذا اليوم', 'عاجل'):
         return label
     if tpl == 'reviewscores' or 'reviews' in kinds:   # the new layout on every template (2 Dec 2026)

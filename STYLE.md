@@ -1163,3 +1163,4 @@ refusals; a long shot no trim could fix is a warning. A shot checked by eye can 
   VI, storybook), retro and on this day, editions, tribute, the T0 breaking card.
 - The chip matches the kind of piece, whatever template builds it: review roundups and reviews carry «التقييمات», never
   «تقرير», on the chip, the opening card and the caption's first word.
+- Interview pieces carry the chip «حوار»; the opening card reads «مقابلة».
