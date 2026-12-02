@@ -393,6 +393,23 @@ def _block_lines(text, size=None):
     return [' '.join(x) for x in lines if x]
 
 
+BLOCK_SIZES = (None, 52, 48, 44, 40, 36, 32)   # a long Latin name steps the block down, never under 32 px (2 Dec 2026)
+
+
+def _block_fit(text):
+    """(lines, size) for the first size at which `text` wraps to three lines or fewer that all fit the safe width with
+    the real font (size None is the default line size); (lines at the default size, None) when no size fits."""
+    from PIL import Image, ImageDraw
+    probe = ImageDraw.Draw(Image.new('L', (reel.W, reel.H)))
+    room = reel.W - reel.R - reel.L
+    for z in BLOCK_SIZES:
+        ls = _block_lines(text, z)
+        f = reel.A.F('Bold', z or reel.SHOW_LINE[0])
+        if len(ls) <= 3 and all(probe.textlength(x, font=f, **reel.G.AR) <= room for x in ls):
+            return ls, z
+    return _block_lines(text), False
+
+
 def story_blocks(job):
     """The new default layout's story text (Mohammad, 1 Dec 2026): the spoken paragraph as whole sentences, two to three
     full lines a block (a block over three lines is cut at the comma nearest its middle, else after its second line),
@@ -405,14 +422,15 @@ def story_blocks(job):
     blocks, sizes = [], {}
     while todo:
         t = todo.pop(0)
-        ls = _block_lines(t)
-        if len(ls) <= 3:
+        ls, z = _block_fit(t)
+        if z is not False:                       # fits in three lines, stepping the type down for a long name
             blocks.append('\n'.join(ls))
+            if z:
+                sizes[blocks[-1]] = z
             continue
-        small = next((z for z in (52, 48) if len(_block_lines(t, z)) <= 3), None)
-        if small:                                # a sentence one line too long steps its type down, never cut mid-phrase
-            blocks.append('\n'.join(_block_lines(t, small)))
-            sizes[blocks[-1]] = small
+        if len(ls) < 2 or len(t.split()) < 4:    # a name too wide at every size and no room to cut: the headline names it
+            import softgate as SG_
+            SG_.warn('story blocks', f'sentence too wide at 32 px, left off screen: {t[:80]}')
             continue
         good = [m.start() for m in re.finditer('،', t)
                 if len(_block_lines(t[:m.start() + 1])) >= 2 and 2 <= len(_block_lines(t[m.start() + 1:])) <= 3]
@@ -422,16 +440,18 @@ def story_blocks(job):
         else:                                    # else the lines split evenly (2 + 2, 2 + 3)
             half = len(ls) // 2
             head, tail = ' '.join(ls[:half]), ' '.join(ls[half:])
-        todo[:0] = [head, tail]
+        todo[:0] = [x for x in (head, tail) if x]
     k = 0                                         # a block of one line joins a neighbour when the two fit in three
     while k < len(blocks):
         if blocks[k].count('\n') == 0 and len(blocks) > 1:
             for j in ([k - 1, k + 1] if k else [k + 1]):
                 if 0 <= j < len(blocks):
                     a, b = (blocks[j], blocks[k]) if j < k else (blocks[k], blocks[j])
-                    both = _block_lines(a.replace('\n', ' ') + ' ' + b.replace('\n', ' '))
-                    if len(both) <= 3:
+                    both, z = _block_fit(a.replace('\n', ' ') + ' ' + b.replace('\n', ' '))
+                    if z is not False and z == sizes.get(a, sizes.get(b)):   # merge only at the size both already had
                         blocks[min(j, k)] = '\n'.join(both)
+                        if z:
+                            sizes[blocks[min(j, k)]] = z
                         del blocks[max(j, k)]
                         k = max(0, min(j, k) - 1)
                         break
