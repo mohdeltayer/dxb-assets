@@ -1,0 +1,462 @@
+{
+ "name": "scrapscrap-steam-launch",
+ "out": "cards/2026-12/scrapscrap-steam-launch-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "reading",
+   "detail": "lines too fast to read; add related footage or move the line:\n  \"تلعب فيها دور روبوت تُرك خلف البشر لتنظيف…\" 8.3s of 8.7s"
+  },
+  {
+   "stage": "pace",
+   "detail": "pace: nothing changes for 4.7 s at 11.8 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
+  },
+  {
+   "stage": "line count",
+   "detail": "3 lines; keep a sentence to 2 over the strip: تلعب فيها دور روبوت تُرك خلف البشر لتنظيف\nالأرض، فتفكك الخردة قطعة قطعة وتحولها إلى\nأدوات وتحسينات وروبوتات مساعدة."
+  },
+  {
+   "stage": "line count",
+   "detail": "3 lines; keep a sentence to 2 over the strip: وتتيح اللعب منفردًا أو مع صديقين،\nوسعرها 6.39 دولارًا مع\nخصم 20 بالمئة."
+  },
+  {
+   "stage": "line count",
+   "detail": "3 lines; keep a sentence to 2 over the strip: تلعب فيها دور روبوت تُرك خلف البشر لتنظيف\nالأرض، فتفكك الخردة قطعة قطعة وتحولها إلى\nأدوات وتحسينات وروبوتات مساعدة."
+  },
+  {
+   "stage": "line count",
+   "detail": "3 lines; keep a sentence to 2 over the strip: وتتيح اللعب منفردًا أو مع صديقين،\nوسعرها 6.39 دولارًا مع\nخصم 20 بالمئة."
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 0,
+   "step": "a",
+   "why": "blocked (end slate): moved to scrapscrap-steam-launch-gameplay-trailer.mp4 at 63.39 s (evenly spaced)"
+  }
+ ],
+ "job_to_pass_min": 6.7,
+ "at": "2026-12-02T07:17:39Z",
+ "findings": [],
+ "notes": [
+  "first frame: shot 0 scrapscrap-steam-launch-gameplay-trailer.mp4 starts at 0.0 s, the video at 2.06 s; its first 2.06 s are lost",
+  "first frame: shot 1 scrapscrap-steam-launch-gameplay-trailer.mp4 starts at 0.0 s, the video at 2.06 s; its first 2.06 s are lost",
+  "first frame: shot 2 scrapscrap-steam-launch-gameplay-trailer.mp4 starts at 0.0 s, the video at 2.06 s; its first 2.06 s are lost",
+  "first frame: shot 3 scrapscrap-steam-launch-gameplay-trailer.mp4 starts at 0.0 s, the video at 2.06 s; its first 2.06 s are lost",
+  "first frame: shot 4 scrapscrap-steam-launch-gameplay-trailer.mp4 starts at 0.0 s, the video at 2.06 s; its first 2.06 s are lost",
+  "first frame: shot 5 scrapscrap-steam-launch-gameplay-trailer.mp4 starts at 0.0 s, the video at 2.06 s; its first 2.06 s are lost",
+  "first frame: shot 6 scrapscrap-steam-launch-gameplay-trailer.mp4 starts at 0.0 s, the video at 2.06 s; its first 2.06 s are lost",
+  "first frame: shot 7 scrapscrap-steam-launch-gameplay-trailer.mp4 starts at 0.0 s, the video at 2.06 s; its first 2.06 s are lost",
+  "first frame: shot 8 scrapscrap-steam-launch-gameplay-trailer.mp4 starts at 0.0 s, the video at 2.06 s; its first 2.06 s are lost",
+  "first frame: shot 9 scrapscrap-steam-launch-gameplay-trailer.mp4 starts at 0.0 s, the video at 2.06 s; its first 2.06 s are lost",
+  "length 24.1 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "pace: nothing changes for 4.7 s at 11.8 (change every 4 s)",
+  "render_job: audio split: applied; music_pct 63.8; leak_pct 1.0; cache {'hit': 0, 'miss': 3}; separate_secs 12.0; secs 17.0",
+  "render_job: lifeless: {\"score\": 14.5, \"still_share\": 0.05, \"longest_still\": 1.0, \"cuts_per_10s\": 1.15, \"held_under_text\": 0.0, \"secs\": 26.0, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+ ],
+ "autofixed": [
+  {
+   "where": "shot 0",
+   "rule": "auto_shots",
+   "what": "scrapscrap-steam-launch-gameplay-trailer.mp4 at 66.88 s for 3.8 s, focus 0.466"
+  },
+  {
+   "where": "shot 1",
+   "rule": "auto_shots",
+   "what": "scrapscrap-steam-launch-gameplay-trailer.mp4 at 16.66 s for 2.8 s, focus 0.157"
+  },
+  {
+   "where": "shot 2",
+   "rule": "auto_shots",
+   "what": "scrapscrap-steam-launch-gameplay-trailer.mp4 at 30.38 s for 2.8 s, focus 0.674"
+  },
+  {
+   "where": "shot 3",
+   "rule": "auto_shots",
+   "what": "scrapscrap-steam-launch-gameplay-trailer.mp4 at 49.90 s for 2.2 s, focus 0.165"
+  },
+  {
+   "where": "shot 4",
+   "rule": "auto_shots",
+   "what": "scrapscrap-steam-launch-gameplay-trailer.mp4 at 54.84 s for 2.2 s, focus 0.253"
+  },
+  {
+   "where": "shot 5",
+   "rule": "auto_shots",
+   "what": "scrapscrap-steam-launch-gameplay-trailer.mp4 at 57.51 s for 2.2 s, focus 0.099"
+  },
+  {
+   "where": "shot 6",
+   "rule": "auto_shots",
+   "what": "scrapscrap-steam-launch-gameplay-trailer.mp4 at 25.88 s for 2.2 s, focus 0.252"
+  },
+  {
+   "where": "shot 7",
+   "rule": "auto_shots",
+   "what": "scrapscrap-steam-launch-gameplay-trailer.mp4 at 28.18 s for 2.2 s, focus 0.081"
+  },
+  {
+   "where": "shot 8",
+   "rule": "auto_shots",
+   "what": "scrapscrap-steam-launch-gameplay-trailer.mp4 at 23.17 s for 2.2 s, focus 0.946"
+  },
+  {
+   "where": "shot 9",
+   "rule": "auto_shots",
+   "what": "scrapscrap-steam-launch-gameplay-trailer.mp4 at 11.88 s for 2.2 s, focus 0.157"
+  },
+  {
+   "where": "shot 5",
+   "rule": "subject_drift",
+   "what": "moved from 57.51 to 58.01 s, the nearest stretch of the same source with the subject inside",
+   "before": [
+    "scrapscrap-steam-launch-gameplay-trailer.mp4",
+    57.51,
+    2.2,
+    [
+     [
+      0.0,
+      0.099
+     ]
+    ]
+   ],
+   "after": [
+    "scrapscrap-steam-launch-gameplay-trailer.mp4",
+    58.01,
+    2.2,
+    [
+     [
+      0.0,
+      0.099
+     ]
+    ]
+   ]
+  },
+  {
+   "where": "shot 6",
+   "rule": "subject_drift",
+   "what": "moved from 25.88 to 24.88 s, the nearest stretch of the same source with the subject inside",
+   "before": [
+    "scrapscrap-steam-launch-gameplay-trailer.mp4",
+    25.88,
+    2.2,
+    [
+     [
+      0.0,
+      0.252
+     ]
+    ]
+   ],
+   "after": [
+    "scrapscrap-steam-launch-gameplay-trailer.mp4",
+    24.88,
+    2.2,
+    [
+     [
+      0.0,
+      0.252
+     ]
+    ]
+   ]
+  }
+ ],
+ "job_sha": "bc3249b6b4addd9f0189bbee1a9d77e209560397",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 1.78,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/scrapscrap-steam-launch-look-1.jpg",
+  "cards/2026-12/scrapscrap-steam-launch-look-2.jpg",
+  "cards/2026-12/scrapscrap-steam-launch-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "trailer",
+ "shot_read": {
+  "secs": 27.3,
+  "files": {
+   "scrapscrap-steam-launch-gameplay-trailer.mp4": {
+    "secs": 26.8,
+    "cached": false,
+    "stages": {
+     "decode": 9.7,
+     "autofocus": 26.5,
+     "ocr": 26.5,
+     "smear": 26.5,
+     "scenes": 26.8
+    },
+    "incomplete": null
+   }
+  }
+ },
+ "job_path": "jobs/done/scrapscrap-steam-launch.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.18,
+  "fetch": 0.12,
+  "shots": 1.17,
+  "checks": 1.33,
+  "render": 2.06,
+  "after": 0.89,
+  "job": 5.6
+ },
+ "job_after_autofix": {
+  "name": "scrapscrap-steam-launch",
+  "story": "2026-12-02-scrapscrap-steam-launch",
+  "footage_source": "steam:5279840",
+  "kind_news": "launch",
+  "story_class": "trailer",
+  "story_class_why": "kind launch",
+  "skin_why": "genre simulation: its kit is not built yet (skins.KITS scifi, fantasy)",
+  "built_by": "server-slip",
+  "render_lane": "server",
+  "out": "cards/2026-12/scrapscrap-steam-launch-reel-v1.mp4",
+  "split_fallback": "ladder",
+  "footage": [
+   {
+    "file": "scrapscrap-steam-launch-gameplay-trailer.mp4",
+    "steam": 5279840,
+    "trailer": "Gameplay Trailer",
+    "start": 0,
+    "seconds": 120,
+    "trailer_id": "5279840"
+   }
+  ],
+  "shots": [
+   [
+    "scrapscrap-steam-launch-gameplay-trailer.mp4",
+    66.88,
+    3.8,
+    [
+     [
+      0.0,
+      0.466
+     ]
+    ]
+   ],
+   [
+    "scrapscrap-steam-launch-gameplay-trailer.mp4",
+    16.66,
+    2.78,
+    [
+     [
+      0.0,
+      0.157
+     ]
+    ]
+   ],
+   [
+    "scrapscrap-steam-launch-gameplay-trailer.mp4",
+    30.38,
+    2.78,
+    [
+     [
+      0.0,
+      0.674
+     ]
+    ]
+   ],
+   [
+    "scrapscrap-steam-launch-gameplay-trailer.mp4",
+    49.9,
+    2.2,
+    [
+     [
+      0.0,
+      0.165
+     ]
+    ]
+   ],
+   [
+    "scrapscrap-steam-launch-gameplay-trailer.mp4",
+    54.84,
+    2.2,
+    [
+     [
+      0.0,
+      0.253
+     ]
+    ]
+   ],
+   [
+    "scrapscrap-steam-launch-gameplay-trailer.mp4",
+    58.01,
+    2.2,
+    [
+     [
+      0.0,
+      0.099
+     ]
+    ]
+   ],
+   [
+    "scrapscrap-steam-launch-gameplay-trailer.mp4",
+    24.88,
+    2.2,
+    [
+     [
+      0.0,
+      0.252
+     ]
+    ]
+   ],
+   [
+    "scrapscrap-steam-launch-gameplay-trailer.mp4",
+    28.18,
+    2.2,
+    [
+     [
+      0.0,
+      0.081
+     ]
+    ]
+   ],
+   [
+    "scrapscrap-steam-launch-gameplay-trailer.mp4",
+    23.17,
+    2.2,
+    [
+     [
+      0.0,
+      0.946
+     ]
+    ]
+   ],
+   [
+    "scrapscrap-steam-launch-gameplay-trailer.mp4",
+    11.88,
+    2.2,
+    [
+     [
+      0.0,
+      0.157
+     ]
+    ]
+   ]
+  ],
+  "lines": [
+   [
+    1,
+    2,
+    [
+     [
+      "تلعب فيها دور روبوت تُرك خلف\nالبشر لتنظيف الأرض، فتفكك",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    3,
+    5,
+    [
+     [
+      "الخردة قطعة قطعة وتحولها إلى\nأدوات وتحسينات وروبوتات مساعدة",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    6,
+    7,
+    [
+     [
+      "وتتيح اللعب منفردًا\nأو مع صديقين،",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    8,
+    9,
+    [
+     [
+      "وسعرها 6.39 دولارًا\nمع خصم 20 بالمئة",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    9,
+    "المصدر: صفحة اللعبة على Steam",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ],
+  "spoken": "أصبحت لعبة SCRAPSCRAP متوفرة على Steam. تلعب فيها دور روبوت تُرك خلف البشر لتنظيف الأرض، فتفكك الخردة قطعة قطعة وتحولها إلى أدوات وتحسينات وروبوتات مساعدة. وتتيح اللعب منفردًا أو مع صديقين، وسعرها 6.39 دولارًا مع خصم 20 بالمئة.",
+  "headline": "لعبة SCRAPSCRAP\nمتوفرة الآن على Steam",
+  "label": "متوفر الآن",
+  "game": "SCRAPSCRAP",
+  "game_short": "SCRAPSCRAP",
+  "game_key": "scrapscrap",
+  "genre": [
+   "simulation"
+  ],
+  "texts": {
+   "instagram": "متوفر الآن: لعبة SCRAPSCRAP على Steam\n\nتلعب دور روبوت تُرك خلف البشر لتنظيف الأرض: تفكك الخردة قطعة قطعة وتحولها إلى أدوات وتحسينات وروبوتات مساعدة، ثم تكدسها لتعيد للكوكب نظافته.\n\nتتيح اللعب منفردًا أو مع صديقين، وسعرها 6.39 دولارًا مع خصم 20 بالمئة.\n\nاللقطات من صفحة اللعبة على Steam.\n\nالمصدر: صفحة اللعبة على Steam.\n\n#ألعاب #أخبار_الألعاب #SCRAPSCRAP #Steam",
+   "x": "متوفر الآن: لعبة SCRAPSCRAP على Steam. تلعب دور روبوت يفكك خردة الأرض بعد رحيل البشر ويحولها إلى تحسينات وروبوتات مساعدة، منفردًا أو مع صديقين. المصدر: صفحة اللعبة على Steam.",
+   "threads": "متوفر الآن: لعبة SCRAPSCRAP على Steam.\n\nتلعب دور روبوت يفكك خردة الأرض بعد رحيل البشر، ويمكنك اللعب منفردًا أو مع صديقين.\n\nالمصدر: صفحة اللعبة على Steam"
+  },
+  "source": "صفحة اللعبة على Steam",
+  "date": "2 Dec 2026",
+  "theme": "stylized",
+  "style": null,
+  "template": "trailer",
+  "skin": "house",
+  "cut": false,
+  "track": [
+   "scrapscrap-steam-launch-gameplay-trailer.mp4",
+   66.88
+  ],
+  "track_from_first_shot": true,
+  "angle": null,
+  "decision_log": {
+   "source": "server slip build (adv-20261117-server-news-line-editor-model Phase 1)",
+   "template": "trailer: kind launch",
+   "skin": "house: genre simulation: its kit is not built yet (skins.KITS scifi, fantasy)",
+   "footage": "scrapscrap-steam-launch-gameplay-trailer.mp4 from the resolver (steam:5279840)",
+   "shots": "server-picked clean stretches in source order (autoshots)",
+   "music": "the trailer's own sound from the first shot (sound ladder: split, music only, franchise theme, our bed)"
+  },
+  "reel_check": {
+   "source read and first report noted": "yes: Steam store page, SCRAPSCRAP (Maison Bap) (https://store.steampowered.com/app/5279840); first report: Steam store page, release 1 Dec 2026 (US); Game*Spark 2 Dec 2026 06:30Z",
+   "not already posted (ledger find)": "yes: ledger.py find recorded in the story file at build",
+   "angle before lines": "yes: plain news; the spoken paragraph carries hook and payoff",
+   "one spoken paragraph, lines cut from it in order": "yes: slip.beats() keeps every word in order; the text check confirms it",
+   "names match names-ar": "yes: slip.name_flags() run; flags listed on the result for the editor",
+   "release verbs and house rules": "yes: slip.problems() (Arabic first, no em dash, Western digits, hashtags only on Instagram)",
+   "footage first, official": "yes: steam 5279840 from the resolver, decode clean",
+   "credit on every clip": "yes: one credit over every shot",
+   "sound": "yes: trailer sound from the first shot, split per shot on the server",
+   "picture matches the lines": "n/a: shots are picked by the server; the editor reviews the look frames at the ticket"
+  },
+  "layout": "showcase",
+  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+  "showcase_bg": "flat",
+  "showcase_rows": 3,
+  "story_blocks": true,
+  "opener": {
+   "auto": true
+  },
+  "head_size": 76,
+  "jingle": "launch",
+  "sound": "launch"
+ }
+}
