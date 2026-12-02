@@ -410,6 +410,23 @@ def _block_fit(text):
     return _block_lines(text), False
 
 
+ABBR = re.compile(r'(?:^|\s)(?:[A-Z]|Dr|Mr|Mrs|Ms|Jr|Sr|St|vs|No|Vol|Ep|Pt|Inc|Ltd|Co)\.$')
+
+
+def _sentences(text):
+    """The spoken paragraph as sentences: a stop (. ! ? ؟) followed by a space ends one, except after an initial or a
+    short Latin abbreviation (Ace Combat 8, 2 Dec 2026: «Mihaly A. Shilage» was cut into two sentences at «A.»)."""
+    out, cur = [], ''
+    for part in re.split(r'(?<=[.!؟?])\s+', text):
+        cur = f'{cur} {part}'.strip() if cur else part.strip()
+        if not ABBR.search(cur):
+            out.append(cur)
+            cur = ''
+    if cur:
+        out.append(cur)
+    return [x for x in out if x]
+
+
 def _arabic_cut(t):
     """(head, tail) of `t` cut at the word boundary nearest its middle where the tail opens on an Arabic word (not a
     Latin word, a digit, a bracket or a glued prefix such as «لـ»); (t, '') when there is no such boundary."""
@@ -434,7 +451,7 @@ def story_blocks(job):
     sp = re.sub(r'\s+', ' ', str(job.get('spoken') or '')).strip()
     if not sp:
         return
-    todo = [x.strip() for x in re.split(r'(?<=[.!؟?])\s+', sp) if x.strip()]
+    todo = _sentences(sp)
     blocks, sizes = [], {}
     while todo:
         t = todo.pop(0)

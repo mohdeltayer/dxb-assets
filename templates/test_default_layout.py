@@ -43,6 +43,11 @@ class Cut(unittest.TestCase):
         self.assertTrue(head.endswith('جديدة،'))
         self.assertTrue(tail.startswith('وتتيح'))
 
+    def test_initial_is_not_a_sentence_end(self):
+        sp = 'أطلقت بانداي نامكو التحديث. وتتيح البطاقة طائرة Mihaly A. Shilage التي ظهرت في ACE COMBAT 7. وتقام حفلة.'
+        self.assertEqual(len(R._sentences(sp)), 3)
+        self.assertIn('Mihaly A. Shilage التي', R._sentences(sp)[1])
+
     def test_no_arabic_boundary(self):
         self.assertEqual(R._arabic_cut('Mihaly A. Shilage'), ('Mihaly A. Shilage', ''))
 
