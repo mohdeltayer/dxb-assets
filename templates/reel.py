@@ -43,6 +43,7 @@ SKIN_STING = False                       # the kits' sting at the first line is 
 TRANSITION = 'fade'                       # the xfade between shots; a game skin swaps it for its own (advisor, 20 Oct 2026)
 SYM = Image.open(os.path.join(os.path.dirname(__file__), 'assets', 'dirham-symbol-mask.png')).convert('L')
 STILL = ('.jpg', '.jpeg', '.png', '.webp')
+STILL_PUSH = 0.03          # a still's only motion: one push-in of 3% over the shot (2 to 4% allowed; 1 Dec 2026)
 
 
 def _arabic(ch):
@@ -1720,9 +1721,15 @@ def montage(shots, out, lowres_ok=False, fast=False):
             if SHOWCASE:                           # the showcase: the still uncropped in the box, on the flat ground
                 fc.append(f"[{i}:v]{_show_pad('', '', _still_finish(f))},fps=30,settb=AVTB,setsar=1,format=yuv420p[v{i}]")
                 continue
-            sw, sh = W * SUB, H * SUB              # pan at 4x, scale down last (18 Oct 2026: whole-pixel pans judder)
+            # Stills motion fix (Mohammad, 1 Dec 2026, after the Helldivers 2 Warbond Reel made him dizzy): a still never
+            # pans and never reverses; one fixed crop at the focus (the middle of a (from, to) pair) and one slow push-in
+            # of STILL_PUSH over the whole shot, in one direction, at 4x and scaled down last (whole-pixel moves judder).
+            sw, sh = W * SUB, H * SUB
+            c = (float(a) + float(b)) / 2
+            n_f = max(1, int(round(float(d) * 30)))
             fc.append(f'[{i}:v]scale={sw}:{sh}:force_original_aspect_ratio=increase:flags=lanczos,'
-                      f"crop={sw}:{sh}:x='(iw-{sw})*({a}+({b}-{a})*t/{d})':y='(ih-{sh})/2',"
+                      f"crop={sw}:{sh}:x='(iw-{sw})*{c:.3f}':y='(ih-{sh})/2',"
+                      f"zoompan=z='1+{STILL_PUSH}*on/{n_f}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s={sw}x{sh}:fps=30,"
                       f'scale={W}:{H}:flags=lanczos{_still_finish(f)},'
                       f'fps=30,settb=AVTB,setsar=1,format=yuv420p[v{i}]')
         elif f.startswith((CACHE + '/', STILLS + '/')):   # already the finished picture at 1080x1920, exactly d long (cache, or stills_clips push-ins)
