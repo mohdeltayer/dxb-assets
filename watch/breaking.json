@@ -1,10 +1,33 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-02T16:10:08Z",
- "seq": 1127,
+ "generated_at": "2026-12-02T16:15:18Z",
+ "seq": 1128,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 29041,
+   "source": "Xbox (YouTube)",
+   "source_kind": "youtube",
+   "title": "Luma Island Launch Trailer | XBOX",
+   "url": "https://www.youtube.com/watch?v=SENZ3fN73xY",
+   "published": "2026-12-02T16:00Z",
+   "first_seen": "2026-12-02T16:15:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i4.ytimg.com/vi/SENZ3fN73xY/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=SENZ3fN73xY"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1128
+  }
+ ],
+ "recent": [
   {
    "id": 29036,
    "source": "Nintendo US",
@@ -16,9 +39,7 @@
    "media": [],
    "breaking_source": true,
    "breaking_seq": 1127
-  }
- ],
- "recent": [
+  },
   {
    "id": 29020,
    "source": "Bungie",
@@ -537,32 +558,11 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1081
-  },
-  {
-   "id": 27917,
-   "source": "PlayStation (YouTube)",
-   "source_kind": "youtube",
-   "title": "John Carpenter’s Toxic Commando - Cataclysm Update | PS5 Games",
-   "url": "https://www.youtube.com/watch?v=CMOWdXwD1Oo",
-   "published": "2026-12-01T16:00Z",
-   "first_seen": "2026-12-01T16:15:04Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i4.ytimg.com/vi/CMOWdXwD1Oo/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=CMOWdXwD1Oo"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1079
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-02T16:10:04Z",
+  "last_poll_at": "2026-12-02T16:15:14Z",
   "sources_enabled": 101,
   "sources_ok": 100,
   "sources_failing": 1,
