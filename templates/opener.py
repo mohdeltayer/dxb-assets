@@ -63,7 +63,7 @@ def _focus(job, sh, opt):
         return float(f[0][1])
     try:                                          # the crop aims at the subject (the crop checks apply here)
         import reel
-        k = reel.autofocus(sh[0], float(sh[1]), SECS)
+        k = reel.autofocus(sh[0], float(sh[1] or 0), SECS)
         if k:
             return float(k[0][1])
     except Exception:                             # noqa: BLE001
@@ -249,7 +249,7 @@ def build(job, upath, video, resolved=None):
             vf = vf.replace('[0:v]', f"[0:v]zoompan=z='1+0.02*on/{int(secs * fps)}':d={int(secs * fps)}:s=3840x2160:fps={fps:.3f},", 1)
             a_src, a_at = (a_src, a_at) if a_src != src else (None, 0.0)
         vin = (['-loop', '1', '-t', f'{secs:.3f}', '-i', src] if still else
-               ['-ss', f'{float(sh[1]):.3f}', '-t', f'{secs:.3f}', '-i', src])
+               ['-ss', f'{float(sh[1] or 0):.3f}', '-t', f'{secs:.3f}', '-i', src])
         ain = (['-ss', f'{a_at:.3f}', '-t', f'{secs:.3f}', '-i', a_src] if a_src else
                ['-f', 'lavfi', '-t', f'{secs:.3f}', '-i', f'anullsrc=r={ar}:cl=stereo'])
         cmd = ['ffmpeg', '-nostdin', '-y', '-v', 'error', *vin,
@@ -269,7 +269,7 @@ def build(job, upath, video, resolved=None):
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
     tried = ', '.join(f'shot {p[0]} luma {p[3]:.0f}/{p[4]:.0f}' for p in picks)
-    return (f'opening card «{kind_text(job) if not opt.get("text") else opt["text"]}» on {sh[0]} at {float(sh[1]):.2f} s, '
+    return (f'opening card «{kind_text(job) if not opt.get("text") else opt["text"]}» on {sh[0]} at {float(sh[1] or 0):.2f} s, '
             f'focus {focus:.2f}; behind the text luma {mean:.0f}, spread {spread:.0f}, shadow x{min(strength, 1.9):.2f} '
             f'(tried {tried})')
 
