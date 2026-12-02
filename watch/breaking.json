@@ -1,10 +1,24 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-02T17:15:08Z",
- "seq": 1131,
+ "generated_at": "2026-12-02T17:40:09Z",
+ "seq": 1132,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 29138,
+   "source": "Nintendo US",
+   "source_kind": "page",
+   "title": "12/02/26 Enjoy festive fun with Season 1 Reloaded in Call of Duty: Modern Warfare 4 and Warzone Take on the holidays with your squad through new Maps, Modes, Ev",
+   "url": "https://www.nintendo.com/us/whatsnew/enjoy-festive-fun-with-season-1-reloaded-in-call-of-duty-modern-warfare-4-and-warzone/",
+   "published": null,
+   "first_seen": "2026-12-02T17:40:05Z",
+   "media": [],
+   "breaking_source": true,
+   "breaking_seq": 1132
+  }
+ ],
+ "recent": [
   {
    "id": 29109,
    "source": "PlayStation (YouTube)",
@@ -25,9 +39,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1131
-  }
- ],
- "recent": [
+  },
   {
    "id": 29070,
    "source": "Nintendo US",
@@ -479,46 +491,13 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1085
-  },
-  {
-   "id": 27992,
-   "source": "Xbox Wire",
-   "source_kind": "official",
-   "title": "Minecraft Dungeons II: The Humblers Awaken is Out Today",
-   "url": "https://news.xbox.com/en-us/2026/12/01/minecraft-dungeons-ii-the-humblers-awaken-is-out-today/",
-   "published": "2026-12-01T17:30Z",
-   "first_seen": "2026-12-01T17:30:14Z",
-   "media": [],
-   "breaking_source": true,
-   "breaking_seq": 1084
-  },
-  {
-   "id": 27991,
-   "source": "PlayStation (YouTube)",
-   "source_kind": "youtube",
-   "title": "Invincible VS - Agent Spider Gameplay Trailer | PS5 Games",
-   "url": "https://www.youtube.com/watch?v=WOCA2A8C854",
-   "published": "2026-12-01T17:15Z",
-   "first_seen": "2026-12-01T17:25:05Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i4.ytimg.com/vi/WOCA2A8C854/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=WOCA2A8C854"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1083
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-02T17:15:04Z",
+  "last_poll_at": "2026-12-02T17:40:05Z",
   "sources_enabled": 101,
-  "sources_ok": 100,
+  "sources_ok": 99,
   "sources_failing": 1,
   "failed": [
    "Manga Productions (ValueError: no items found, page changed?, 3x)"
