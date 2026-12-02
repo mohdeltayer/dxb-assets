@@ -469,7 +469,7 @@ def story_blocks(job):
     groups = []
     for k, t in enumerate(blocks):
         a, b = k * m // n, (k + 1) * m // n - 1
-        need = reel.read_secs(t) + 0.3
+        need = reel.read_secs(t) + 0.8           # crossfades and the place() offsets eat about half a second
         have = sum(float(sh[2]) for sh in shots[a:b + 1] if isinstance(sh, list) and len(sh) > 2)
         if have < need and isinstance(shots[b], list):
             shots[b][2] = round(float(shots[b][2]) + need - have, 2)
@@ -599,7 +599,8 @@ def default_layout(job):
     job['showcase_rows'] = 3
     if job.get('spoken'):
         job['story_blocks'] = True
-    job.setdefault('opener', {})
+    if not job.get('opener'):
+        job['opener'] = {'auto': True}           # a non-empty dict, so run() builds the card
     job.setdefault('head_size', 76)
     print('render_job: layout: new default (opening card + 16:9 trailer with text)', flush=True)
     return True

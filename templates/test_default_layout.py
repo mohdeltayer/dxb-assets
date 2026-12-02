@@ -15,7 +15,7 @@ class Default(unittest.TestCase):
         self.assertTrue(R.default_layout(j))
         self.assertEqual((j['layout'], j['showcase_bg'], j['showcase_rows']), ('showcase', 'flat', 3))
         self.assertTrue(j['story_blocks'])
-        self.assertEqual(j['opener'], {})
+        self.assertTrue(j['opener'])
 
     def test_existing_showcase_upgraded_reason_kept(self):
         j = {'template': 'trailer', 'shots': S, 'layout': 'showcase', 'showcase_reason': 'the trailer itself is the news',
