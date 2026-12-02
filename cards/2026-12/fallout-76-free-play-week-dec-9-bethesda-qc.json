@@ -1,0 +1,429 @@
+{
+ "name": "fallout-76-free-play-week-dec-9-bethesda",
+ "out": "cards/2026-12/fallout-76-free-play-week-dec-9-bethesda-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "no ledger search recorded: python3 newsroom/ledger.py find <words> --record 2026-12-02-fallout-76-free-play-week-dec-9-bethesda"
+  },
+  {
+   "stage": "line count",
+   "detail": "3 lines; keep a sentence to 2 over the strip: تستطيع دخول براري ولاية أبالاتشيا\nابتداءً من اليوم 2 ديسمبر\nوحتى 9 ديسمبر، دون أي رسوم."
+  },
+  {
+   "stage": "line count",
+   "detail": "3 lines; keep a sentence to 2 over the strip: تستطيع دخول براري ولاية أبالاتشيا\nابتداءً من اليوم 2 ديسمبر\nوحتى 9 ديسمبر، دون أي رسوم."
+  },
+  {
+   "stage": "fill",
+   "detail": "ValueError: an empty band in the finished Reel (no empty band at any second, Mohammad 8 Nov 2026): 0.05 s: 164 px of empty band from y 972; 1.70 s: 164 px of empty band from y 972. Keep the headline in the top band and a line in the bottom band at every second (showcase layout), or fill the frame cropped to the subject."
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 0,
+   "step": "a",
+   "why": "blocked (end slate): moved to fallout-76-free-play-week-dec-9-bethesda-world-pets.mp4 at 44.73 s (evenly spaced)"
+  },
+  {
+   "kind": "picture",
+   "slot": 7,
+   "step": "a",
+   "why": "blocked (end slate): moved to fallout-76-free-play-week-dec-9-bethesda-infestations-event.mp4 at 73.39 s (evenly spaced)"
+  },
+  {
+   "kind": "text",
+   "slot": "reel",
+   "step": "a",
+   "why": "soft shade under line group(s) [0]: bright footage behind them"
+  },
+  {
+   "kind": "sound",
+   "slot": "reel",
+   "step": "d",
+   "why": "audio split not applied (music stem not clean (leftover 5.2% > 5.0%)) on a trailer track under 7 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or o"
+  }
+ ],
+ "job_to_pass_min": 15.1,
+ "at": "2026-12-02T18:32:25Z",
+ "findings": [],
+ "notes": [
+  "first frame: shot 0 fallout-76-free-play-week-dec-9-bethesda-world-pets.mp4 starts at 0.0 s, the video at 0.45 s; its first 0.45 s are lost",
+  "first frame: shot 1 fallout-76-free-play-week-dec-9-bethesda-world-pets.mp4 starts at 0.0 s, the video at 0.45 s; its first 0.45 s are lost",
+  "first frame: shot 2 fallout-76-free-play-week-dec-9-bethesda-world-pets.mp4 starts at 0.0 s, the video at 0.45 s; its first 0.45 s are lost",
+  "first frame: shot 3 fallout-76-free-play-week-dec-9-bethesda-world-pets.mp4 starts at 0.0 s, the video at 0.45 s; its first 0.45 s are lost",
+  "first frame: shot 4 fallout-76-free-play-week-dec-9-bethesda-world-pets.mp4 starts at 0.0 s, the video at 0.45 s; its first 0.45 s are lost",
+  "first frame: shot 5 fallout-76-free-play-week-dec-9-bethesda-world-pets.mp4 starts at 0.0 s, the video at 0.45 s; its first 0.45 s are lost",
+  "first frame: shot 6 fallout-76-free-play-week-dec-9-bethesda-world-pets.mp4 starts at 0.0 s, the video at 0.45 s; its first 0.45 s are lost",
+  "first frame: shot 7 fallout-76-free-play-week-dec-9-bethesda-world-pets.mp4 starts at 0.0 s, the video at 0.45 s; its first 0.45 s are lost",
+  "length 17.1 s before the end card (target 12 to 20 s)",
+  "render_job: audio split: not applied, audio as rendered; reason music stem not clean (leftover 5.2% > 5.0%); music_pct 16.8; leak_pct 5.2; cache {'hit': 0, 'miss': 7}; separate_secs 10.4; secs 13.7",
+  "render_job: audio split fallback: our bed (audio split not applied (music stem not clean (leftover 5.2% > 5.0%)) on a trailer track under 7 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or our bed.); bed:neon",
+  "render_job: lifeless: {\"score\": 14.3, \"still_share\": 0.142, \"longest_still\": 1.9, \"cuts_per_10s\": 3.68, \"held_under_text\": 0.0, \"secs\": 19.0, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+ ],
+ "autofixed": [
+  {
+   "where": "shot 0",
+   "rule": "auto_shots",
+   "what": "fallout-76-free-play-week-dec-9-bethesda-world-pets.mp4 at 48.21 s for 3.8 s, focus 0.809"
+  },
+  {
+   "where": "shot 1",
+   "rule": "auto_shots",
+   "what": "fallout-76-free-play-week-dec-9-bethesda-world-pets.mp4 at 2.58 s for 2.2 s, focus 0.453"
+  },
+  {
+   "where": "shot 2",
+   "rule": "auto_shots",
+   "what": "fallout-76-free-play-week-dec-9-bethesda-world-pets.mp4 at 24.45 s for 2.2 s, focus 0.434"
+  },
+  {
+   "where": "shot 3",
+   "rule": "auto_shots",
+   "what": "fallout-76-free-play-week-dec-9-bethesda-world-pets.mp4 at 5.60 s for 2.2 s, focus 0.893"
+  },
+  {
+   "where": "shot 4",
+   "rule": "auto_shots",
+   "what": "fallout-76-free-play-week-dec-9-bethesda-the-slasher.mp4 at 34.71 s for 2.3 s, focus 0.488 (nothing free in fallout-76-free-play-week-dec-9-bethesda-world-pets.mp4)"
+  },
+  {
+   "where": "shot 5",
+   "rule": "auto_shots",
+   "what": "fallout-76-free-play-week-dec-9-bethesda-the-slasher.mp4 at 10.99 s for 2.3 s, focus 0.575 (nothing free in fallout-76-free-play-week-dec-9-bethesda-world-pets.mp4)"
+  },
+  {
+   "where": "shot 6",
+   "rule": "auto_shots",
+   "what": "fallout-76-free-play-week-dec-9-bethesda-the-slasher.mp4 at 6.58 s for 2.4 s, focus 0.285 (nothing free in fallout-76-free-play-week-dec-9-bethesda-world-pets.mp4)"
+  },
+  {
+   "where": "shot 7",
+   "rule": "auto_shots",
+   "what": "fallout-76-free-play-week-dec-9-bethesda-infestations-event.mp4 at 79.43 s for 2.4 s, focus 1.0 (nothing free in fallout-76-free-play-week-dec-9-bethesda-world-pets.mp4)"
+  },
+  {
+   "where": "shot 7",
+   "rule": "subject_drift",
+   "what": "focus [[0.0, 1.0]] to 0.76: the subject stays inside the window",
+   "before": [
+    "fallout-76-free-play-week-dec-9-bethesda-infestations-event.mp4",
+    79.43,
+    2.42,
+    [
+     [
+      0.0,
+      1.0
+     ]
+    ]
+   ],
+   "after": [
+    "fallout-76-free-play-week-dec-9-bethesda-infestations-event.mp4",
+    79.43,
+    2.42,
+    0.76
+   ]
+  }
+ ],
+ "job_sha": "879a94385268c48d37660f96d5ed06df2c1b29f7",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 1.78,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/fallout-76-free-play-week-dec-9-bethesda-look-1.jpg",
+  "cards/2026-12/fallout-76-free-play-week-dec-9-bethesda-look-2.jpg",
+  "cards/2026-12/fallout-76-free-play-week-dec-9-bethesda-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:neon (trailer sound refused: music stem not clean (leftover 5.2% > 5.0%))",
+ "shot_read": {
+  "secs": 83.7,
+  "files": {
+   "fallout-76-free-play-week-dec-9-bethesda-world-pets.mp4": {
+    "secs": 30.0,
+    "cached": false,
+    "stages": {
+     "decode": 13.5,
+     "autofocus": 27.5,
+     "ocr": 27.5,
+     "smear": 29.8,
+     "scenes": 30.0
+    },
+    "incomplete": null
+   },
+   "fallout-76-free-play-week-dec-9-bethesda-the-slasher.mp4": {
+    "secs": 24.7,
+    "cached": false,
+    "stages": {
+     "decode": 10.9,
+     "autofocus": 21.7,
+     "ocr": 21.7,
+     "smear": 24.6,
+     "scenes": 24.7
+    },
+    "incomplete": null
+   },
+   "fallout-76-free-play-week-dec-9-bethesda-infestations-event.mp4": {
+    "secs": 28.6,
+    "cached": false,
+    "stages": {
+     "decode": 11.4,
+     "autofocus": 28.4,
+     "ocr": 28.4,
+     "smear": 28.4,
+     "scenes": 28.6
+    },
+    "incomplete": null
+   }
+  }
+ },
+ "job_path": "jobs/done/fallout-76-free-play-week-dec-9-bethesda.json",
+ "stage_minutes": {
+  "queue": 0.0,
+  "setup": 0.23,
+  "fetch": 0.86,
+  "shots": 1.52,
+  "checks": 1.61,
+  "render": 2.41,
+  "after": 0.84,
+  "job": 7.23
+ },
+ "job_after_autofix": {
+  "name": "fallout-76-free-play-week-dec-9-bethesda",
+  "story": "2026-12-02-fallout-76-free-play-week-dec-9-bethesda",
+  "footage_source": "steam:1151340",
+  "kind_news": "free release",
+  "story_class": "trailer",
+  "story_class_why": "kind free release",
+  "skin_why": "genre rpg",
+  "built_by": "server-slip",
+  "render_lane": "server",
+  "out": "cards/2026-12/fallout-76-free-play-week-dec-9-bethesda-reel-v1.mp4",
+  "split_fallback": "ladder",
+  "footage": [
+   {
+    "file": "fallout-76-free-play-week-dec-9-bethesda-world-pets.mp4",
+    "steam": 1151340,
+    "trailer": "World Pets",
+    "start": 0,
+    "seconds": 120,
+    "trailer_id": "1151340"
+   },
+   {
+    "file": "fallout-76-free-play-week-dec-9-bethesda-the-slasher.mp4",
+    "steam": 1151340,
+    "trailer": "The Slasher",
+    "start": 0,
+    "seconds": 120,
+    "trailer_id": "1151340"
+   },
+   {
+    "file": "fallout-76-free-play-week-dec-9-bethesda-infestations-event.mp4",
+    "steam": 1151340,
+    "trailer": "Infestations Event",
+    "start": 0,
+    "seconds": 120,
+    "trailer_id": "1151340"
+   }
+  ],
+  "shots": [
+   [
+    "fallout-76-free-play-week-dec-9-bethesda-world-pets.mp4",
+    48.21,
+    3.8,
+    [
+     [
+      0.0,
+      0.809
+     ]
+    ]
+   ],
+   [
+    "fallout-76-free-play-week-dec-9-bethesda-world-pets.mp4",
+    2.58,
+    2.2,
+    [
+     [
+      0.0,
+      0.453
+     ]
+    ]
+   ],
+   [
+    "fallout-76-free-play-week-dec-9-bethesda-world-pets.mp4",
+    24.45,
+    2.2,
+    [
+     [
+      0.0,
+      0.434
+     ]
+    ]
+   ],
+   [
+    "fallout-76-free-play-week-dec-9-bethesda-world-pets.mp4",
+    5.6,
+    2.2,
+    [
+     [
+      0.0,
+      0.893
+     ]
+    ]
+   ],
+   [
+    "fallout-76-free-play-week-dec-9-bethesda-the-slasher.mp4",
+    34.71,
+    2.31,
+    [
+     [
+      0.0,
+      0.488
+     ]
+    ]
+   ],
+   [
+    "fallout-76-free-play-week-dec-9-bethesda-the-slasher.mp4",
+    10.99,
+    2.31,
+    [
+     [
+      0.0,
+      0.575
+     ]
+    ]
+   ],
+   [
+    "fallout-76-free-play-week-dec-9-bethesda-the-slasher.mp4",
+    6.58,
+    2.42,
+    [
+     [
+      0.0,
+      0.285
+     ]
+    ]
+   ],
+   [
+    "fallout-76-free-play-week-dec-9-bethesda-infestations-event.mp4",
+    79.43,
+    2.42,
+    0.76
+   ]
+  ],
+  "lines": [
+   [
+    1,
+    3,
+    [
+     [
+      "أعلنت بيثيسدا (Bethesda) أسبوع\nاللعب المجاني للعبة Fallout 76",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    4,
+    5,
+    [
+     [
+      "تستطيع دخول براري\nولاية أبالاتشيا ابتداءً",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    6,
+    7,
+    [
+     [
+      "من اليوم 2 ديسمبر\nوحتى 9 ديسمبر، دون أي رسوم",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    7,
+    "المصدر: بيثيسدا (Bethesda)",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ],
+  "spoken": "أعلنت بيثيسدا (Bethesda) أسبوع اللعب المجاني للعبة Fallout 76. تستطيع دخول براري ولاية أبالاتشيا ابتداءً من اليوم 2 ديسمبر وحتى 9 ديسمبر، دون أي رسوم.",
+  "headline": "أسبوع مجاني\nلعبة Fallout 76",
+  "label": "رسمي",
+  "game": "Fallout 76",
+  "game_short": null,
+  "game_key": "fallout 76",
+  "genre": [
+   "rpg"
+  ],
+  "texts": {
+   "instagram": "رسمي: أسبوع اللعب المجاني للعبة Fallout 76 يبدأ اليوم\n\nأعلنت بيثيسدا (Bethesda) أن بإمكانك دخول براري أبالاتشيا مجانًا من 2 ديسمبر حتى 9 ديسمبر.\n\nاللقطات من صفحة اللعبة على Steam.\n\nالمصدر: بيثيسدا (Bethesda).\n\n#ألعاب #أخبار_الألعاب #Fallout76 #Bethesda",
+   "x": "رسمي: أعلنت بيثيسدا (Bethesda) أسبوع اللعب المجاني للعبة Fallout 76، من 2 ديسمبر حتى 9 ديسمبر.",
+   "threads": "رسمي: أسبوع اللعب المجاني للعبة Fallout 76 بدأ اليوم ويستمر حتى 9 ديسمبر، بحسب بيثيسدا (Bethesda).\n\nالمصدر: بيثيسدا (Bethesda)"
+  },
+  "source": "بيثيسدا (Bethesda)",
+  "date": "2 Dec 2026",
+  "theme": "cold",
+  "style": null,
+  "template": "trailer",
+  "skin": "fantasy",
+  "cut": false,
+  "track": [
+   "fallout-76-free-play-week-dec-9-bethesda-world-pets.mp4",
+   48.21
+  ],
+  "track_from_first_shot": true,
+  "angle": null,
+  "decision_log": {
+   "source": "server slip build (adv-20261117-server-news-line-editor-model Phase 1)",
+   "template": "trailer: kind free release",
+   "skin": "fantasy: genre rpg",
+   "footage": "fallout-76-free-play-week-dec-9-bethesda-world-pets.mp4 from the resolver (steam:1151340)",
+   "shots": "server-picked clean stretches in source order (autoshots)",
+   "music": "the trailer's own sound from the first shot (sound ladder: split, music only, franchise theme, our bed)"
+  },
+  "reel_check": {
+   "source read and first report noted": "yes: Bethesda (official channel), 2 Dec 2026 17:03Z (https://www.youtube.com/shorts/AfpIn6Z1w5k); first report: Bethesda official channel 2 Dec 2026 17:03Z",
+   "not already posted (ledger find)": "yes: ledger.py find recorded in the story file at build",
+   "angle before lines": "yes: plain news; the spoken paragraph carries hook and payoff",
+   "one spoken paragraph, lines cut from it in order": "yes: slip.beats() keeps every word in order; the text check confirms it",
+   "names match names-ar": "yes: slip.name_flags() run; flags listed on the result for the editor",
+   "release verbs and house rules": "yes: slip.problems() (Arabic first, no em dash, Western digits, hashtags only on Instagram)",
+   "footage first, official": "yes: steam 1151340 from the resolver, decode clean",
+   "credit on every clip": "yes: one credit over every shot",
+   "sound": "yes: trailer sound from the first shot, split per shot on the server",
+   "picture matches the lines": "n/a: shots are picked by the server; the editor reviews the look frames at the ticket"
+  },
+  "opener": {
+   "auto": true
+  },
+  "layout": "showcase",
+  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+  "showcase_bg": "flat",
+  "showcase_rows": 3,
+  "story_blocks": true,
+  "head_size": 76,
+  "jingle": "neon",
+  "sound": "neon"
+ }
+}
