@@ -1,10 +1,32 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-03T02:15:15Z",
- "seq": 1153,
+ "generated_at": "2026-12-03T02:52:10Z",
+ "seq": 1154,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [
+ "items": [],
+ "recent": [
+  {
+   "id": 29442,
+   "source": "Xbox (YouTube)",
+   "source_kind": "youtube",
+   "title": "Colosseum-A | Gameplay Trailer | The First Descendant",
+   "url": "https://www.youtube.com/watch?v=kcVFp7xIuXQ",
+   "published": "2026-12-03T02:00Z",
+   "first_seen": "2026-12-03T02:15:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i4.ytimg.com/vi/kcVFp7xIuXQ/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=kcVFp7xIuXQ"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1153
+  },
   {
    "id": 29441,
    "source": "PlayStation (YouTube)",
@@ -26,29 +48,6 @@
    "breaking_source": true,
    "breaking_seq": 1153
   },
-  {
-   "id": 29442,
-   "source": "Xbox (YouTube)",
-   "source_kind": "youtube",
-   "title": "Colosseum-A | Gameplay Trailer | The First Descendant",
-   "url": "https://www.youtube.com/watch?v=kcVFp7xIuXQ",
-   "published": "2026-12-03T02:00Z",
-   "first_seen": "2026-12-03T02:15:14Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i4.ytimg.com/vi/kcVFp7xIuXQ/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=kcVFp7xIuXQ"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1153
-  }
- ],
- "recent": [
   {
    "id": 29428,
    "source": "Nintendo Japan",
@@ -628,9 +627,9 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-03T02:15:14Z",
+  "last_poll_at": "2026-12-03T02:50:14Z",
   "sources_enabled": 101,
-  "sources_ok": 101,
+  "sources_ok": 100,
   "sources_failing": 0,
   "failed": []
  }
