@@ -1,0 +1,140 @@
+{
+ "name": "tekken-8-103-year-old-tournament-ign",
+ "story": "2026-12-03-tekken-8-103-year-old-tournament-ign",
+ "footage_source": "steam:1778820",
+ "kind_news": "reveal",
+ "story_class": "trailer",
+ "story_class_why": "kind reveal",
+ "skin_why": "genre fighting: its kit is not built yet (skins.KITS scifi, fantasy)",
+ "built_by": "server-slip",
+ "render_lane": "server",
+ "out": "cards/2026-12/tekken-8-103-year-old-tournament-ign-reel-v1.mp4",
+ "split_fallback": "ladder",
+ "footage": [
+  {
+   "file": "tekken-8-103-year-old-tournament-ign-tekken-8-story-trailer.mp4",
+   "steam": 1778820,
+   "trailer": "TEKKEN 8 - Story Trailer",
+   "start": 0,
+   "seconds": 120,
+   "trailer_id": "1778820"
+  },
+  {
+   "file": "tekken-8-103-year-old-tournament-ign-tekken-8-launch-trailer.mp4",
+   "steam": 1778820,
+   "trailer": "TEKKEN 8 - Launch Trailer",
+   "start": 0,
+   "seconds": 120,
+   "trailer_id": "1778820"
+  },
+  {
+   "file": "tekken-8-103-year-old-tournament-ign-tekken-8-accolades-trailer.mp4",
+   "steam": 1778820,
+   "trailer": "TEKKEN 8 - Accolades Trailer",
+   "start": 0,
+   "seconds": 120,
+   "trailer_id": "1778820"
+  }
+ ],
+ "shots": [
+  [
+   "tekken-8-103-year-old-tournament-ign-tekken-8-story-trailer.mp4",
+   "auto",
+   3.8,
+   null
+  ],
+  [
+   "tekken-8-103-year-old-tournament-ign-tekken-8-story-trailer.mp4",
+   "auto",
+   2.39,
+   null
+  ],
+  [
+   "tekken-8-103-year-old-tournament-ign-tekken-8-story-trailer.mp4",
+   "auto",
+   2.39,
+   null
+  ],
+  [
+   "tekken-8-103-year-old-tournament-ign-tekken-8-story-trailer.mp4",
+   "auto",
+   3.0,
+   null
+  ]
+ ],
+ "lines": [
+  [
+   1,
+   2,
+   [
+    [
+     "وواجهت في البطولة لاعبين\nآخرين من كبار السن",
+     {
+      "size": 54
+     }
+    ]
+   ]
+  ]
+ ],
+ "credits": [
+  [
+   0,
+   3,
+   "المصدر: موقع آي جي إن (IGN)،\nولقطات من بانداي نامكو (Bandai Namco)",
+   {
+    "size": 40,
+    "band": true
+   }
+  ]
+ ],
+ "spoken": "ذكر موقع آي جي إن (IGN) أن سيدة عمرها 103 أعوام شاركت في بطولة للعبة Tekken 8. وواجهت في البطولة لاعبين آخرين من كبار السن.",
+ "headline": "سيدة عمرها 103 أعوام\nفي بطولة Tekken 8",
+ "label": "تقرير",
+ "game": "Tekken 8",
+ "game_short": "Tekken 8",
+ "game_key": "tekken viii",
+ "genre": [
+  "fighting"
+ ],
+ "texts": {
+  "instagram": "تقرير: سيدة عمرها 103 أعوام تشارك في بطولة Tekken 8\n\nذكر موقع آي جي إن (IGN) أن السيدة واجهت في البطولة لاعبين آخرين من كبار السن.\n\nاللقطات من صفحة اللعبة على Steam.\n\nالمصدر: موقع آي جي إن (IGN).\n\n#ألعاب #أخبار_الألعاب #Tekken8 #BandaiNamco",
+  "x": "تقرير: سيدة عمرها 103 أعوام شاركت في بطولة Tekken 8 وواجهت لاعبين آخرين من كبار السن، حسب آي جي إن (IGN).",
+  "threads": "تقرير: سيدة عمرها 103 أعوام تشارك في بطولة Tekken 8.\n\nواجهت لاعبين آخرين من كبار السن، حسب موقع آي جي إن (IGN).\n\nالمصدر: موقع آي جي إن (IGN)"
+ },
+ "source": "موقع آي جي إن (IGN)، ولقطات من بانداي نامكو (Bandai Namco)",
+ "date": "3 Dec 2026",
+ "theme": "emerald",
+ "style": null,
+ "template": "trailer",
+ "skin": "house",
+ "cut": false,
+ "track": [
+  "tekken-8-103-year-old-tournament-ign-tekken-8-story-trailer.mp4",
+  0.0
+ ],
+ "track_from_first_shot": true,
+ "angle": {
+  "why_now": "IGN reported on 2 Dec 2026 that a 103-year-old woman competed in a Tekken 8 tournament against other senior citizens.",
+  "what_it_means_here": "A surprising human story from a big fighting-game series."
+ },
+ "decision_log": {
+  "source": "server slip build (adv-20261117-server-news-line-editor-model Phase 1)",
+  "template": "trailer: kind reveal",
+  "skin": "house: genre fighting: its kit is not built yet (skins.KITS scifi, fantasy)",
+  "footage": "tekken-8-103-year-old-tournament-ign-tekken-8-story-trailer.mp4 from the resolver (steam:1778820)",
+  "shots": "server-picked clean stretches in source order (autoshots)",
+  "music": "the trailer's own sound from the first shot (sound ladder: split, music only, franchise theme, our bed)"
+ },
+ "reel_check": {
+  "source read and first report noted": "yes: IGN, 2 Dec 2026 23:08Z (https://www.ign.com/articles/103-year-old-woman-competes-in-tekken-8-tournament-against-fellow-senior-citizens); first report: IGN 2 Dec 2026 23:08Z",
+  "not already posted (ledger find)": "yes: ledger.py find recorded in the story file at build",
+  "angle before lines": "yes: angle in the slip",
+  "one spoken paragraph, lines cut from it in order": "yes: slip.beats() keeps every word in order; the text check confirms it",
+  "names match names-ar": "yes: slip.name_flags() run; flags listed on the result for the editor",
+  "release verbs and house rules": "yes: slip.problems() (Arabic first, no em dash, Western digits, hashtags only on Instagram)",
+  "footage first, official": "yes: steam 1778820 from the resolver, decode clean",
+  "credit on every clip": "yes: one credit over every shot",
+  "sound": "yes: trailer sound from the first shot, split per shot on the server",
+  "picture matches the lines": "n/a: shots are picked by the server; the editor reviews the look frames at the ticket"
+ }
+}
