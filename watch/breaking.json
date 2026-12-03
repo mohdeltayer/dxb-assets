@@ -1,10 +1,32 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-03T19:52:09Z",
- "seq": 1199,
+ "generated_at": "2026-12-03T20:10:20Z",
+ "seq": 1200,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 30470,
+   "source": "Nintendo of America (YouTube)",
+   "source_kind": "youtube",
+   "title": "Eriksholm: The Stolen Dream – Launch Trailer – Nintendo Switch 2",
+   "url": "https://www.youtube.com/watch?v=8-Nl5If_2tI",
+   "published": "2026-12-03T20:00Z",
+   "first_seen": "2026-12-03T20:10:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i1.ytimg.com/vi/8-Nl5If_2tI/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=8-Nl5If_2tI"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1200
+  }
+ ],
  "recent": [
   {
    "id": 30402,
@@ -954,38 +976,13 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1140
-  },
-  {
-   "id": 29281,
-   "source": "Xbox Wire",
-   "source_kind": "official",
-   "title": "State of Decay 3 is Coming to XBOX PC Game Preview on March 2, 2027",
-   "url": "https://news.xbox.com/en-us/2026/12/02/state-of-decay-3-xbox-pc-game-preview-march-2-2027/",
-   "published": "2026-12-02T20:00Z",
-   "first_seen": "2026-12-02T20:00:24Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/screen_1-4f4f59f84a0aeff2d9be.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/screen_2-5a71f4683bc3f610010d.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/screen_3-8619201d3919e480beb9.jpg"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1139
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-03T19:50:14Z",
+  "last_poll_at": "2026-12-03T20:10:14Z",
   "sources_enabled": 101,
-  "sources_ok": 100,
+  "sources_ok": 101,
   "sources_failing": 0,
   "failed": []
  }
