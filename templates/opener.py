@@ -372,10 +372,11 @@ def build(job, upath, video, resolved=None):
             iw, ih = Image.open(full).size
             ww = min(1.0, ih * W / H / iw)
             prefer = 0.5 if sh[0] == '__reel__' else _focus(job, sh, opt)
+            ours = sh[0] == '__reel__'             # a still of our own Reel: our text in it is not source text
             if ww < 1.0:
-                focus, v = FP.best_window(full, ww, mask, prefer)
+                focus, v = FP.best_window(full, ww, mask, prefer, text=not ours)
             else:
-                focus, v = 0.5, FP.judge(full, (0.0, 0.0, 1.0, 1.0), mask)
+                focus, v = 0.5, FP.judge(full, (0.0, 0.0, 1.0, 1.0), mask, text=not ours)
             fr = f'{tmp}/f{n}.png'
             im = Image.open(full).convert('RGB')
             k = max(W / iw, H / ih)
@@ -384,8 +385,9 @@ def build(job, upath, video, resolved=None):
             im.crop((x0, y0, x0 + W, y0 + H)).save(fr)
             mean, spread = frame_score(fr, box)
             picks.append((n, sh, focus, mean, spread, v, full, ww))
-            if v['ok'] and LUMA_DARK <= mean <= LUMA_SWAP:
-                break
+            good = [p for p in picks if p[5]['ok'] and LUMA_DARK <= p[3] <= LUMA_SWAP]
+            if (i < 0 and v["ok"]) or len(good) >= 4 or not FP.budget_left():
+                break                               # key art that passes wins; else rank the first four good frames
         n, sh, focus, mean, spread, v, full, ww = max(
             picks, key=lambda p: (p[5]['ok'], LUMA_DARK <= p[3] <= LUMA_SWAP, p[5]['score']))
         i = n

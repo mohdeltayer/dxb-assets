@@ -54,6 +54,8 @@ TEXT_MODEL = os.environ.get('FP_TEXT_MODEL', os.path.join(os.path.expanduser('~'
 #: UI banners such as KAKUGO on the Stellar Angel screenshot). Fetched once into the cache, never committed.
 TEXT_URL = 'https://huggingface.co/opencv/text_detection_ppocr/resolve/main/text_detection_en_ppocrv3_2023may.onnx'
 TEXT_MIN_W = 0.04        # a detected text region at least this wide (of the image) and 1.5 times wider than tall
+TEXT_BANDS = (0.15, 0.80)  # a region tesseract cannot read counts only above the first or below the second (UI banners,
+                           # subtitles, dialogue boxes, slates); in between, skylines and fences read as text (Overwatch)
 BUDGET = float(os.environ.get('FRAMEPICK_BUDGET', '150'))   # seconds per job; past it the frames are taken as they are
 SPENT = [0.0]
 ENTRIES = []             # (label, tile, verdict) of every frame chosen in this job, for the sheet (rule 5)
@@ -171,13 +173,13 @@ def detect(paths):
             elif yf:                             # YuNet (OpenCV), the largest face it is sure of
                 face = tuple(max(yf, key=_area)[:4])
             else:                                # a head stands for the face: the top of the largest person (stylised art)
-                ps = [x for x in b if x[4] == 0 and x[5] >= 0.25 and x[3] - x[1] >= 0.25]
+                ps = [x for x in b if x[4] == 0 and x[5] >= 0.5 and x[3] - x[1] >= 0.25]
                 if ps:
                     x0, y0, x1, y1 = max(ps, key=_area)[:4]
                     bw, bh = x1 - x0, y1 - y0
                     cx = (x0 + x1) / 2
                     hw = min(bw * 0.3, bh * 0.12)
-                    face = (cx - hw, y0, cx + hw, y0 + min(bh * 0.22, hw * 2.6))
+                    face = (cx - hw, y0, cx + hw, y0 + min(bh * 0.22, hw * 2.6), 'proxy')
             tx = [t for t in tx if t[2] - t[0] >= TEXT_MIN_W and (t[2] - t[0]) >= 1.5 * (t[3] - t[1])]
             _DET[_key(p)] = {'boxes': [x for x in b if x[5] >= (0.15 if x[4] == 0 else 0.30)], 'face': face, 'text': tx}
         SPENT[0] += time.time() - t0
@@ -244,7 +246,7 @@ def _flat(im):
     return flat / (CELLS[0] * CELLS[1]), ImageStat.Stat(g).mean[0]
 
 
-def judge(path, win=(0.0, 0.0, 1.0, 1.0), mask=None, sides='lrtb'):
+def judge(path, win=(0.0, 0.0, 1.0, 1.0), mask=None, sides='lrtb', text=True):
     """The verdict on image `path` shown through window `win` (normalised x0, y0, x1, y1 of the image), with our text
     where `mask` is white. `sides`: the window edges that are ours to choose (a full-height 9:16 crop: 'lr'), where a
     figure cut is our crop's doing; a face cut by any edge fails. Returns {ok, why, score, subject}."""
@@ -257,11 +259,15 @@ def judge(path, win=(0.0, 0.0, 1.0, 1.0), mask=None, sides='lrtb'):
         why.append('black')
     det = detect([path])[0]
     warea = _area(win)
-    text = [w for w, *b in words(path) if _inter(b, win) > 0.5 * _area(b)]
-    text += ['[text]' for b in det.get('text', []) if _inter(b, win) > 0.5 * _area(b)]
+    text = [w for w, *b in words(path) if _inter(b, win) > 0.5 * _area(b)] if text else []
+    read = [b for _, *b in words(path)] if text is not False else []
+    text += [] if text is False else ['[text]' for b in det.get('text', []) if _inter(b, win) > 0.5 * _area(b)
+             and (b[3] <= TEXT_BANDS[0] or b[1] >= TEXT_BANDS[1] or any(_inter(b, r) > 0 for r in read))]
     if text:
         why.append('source text: ' + ' '.join(text[:4]))
     face = det['face']
+    proxy = bool(face) and len(face) > 4         # a head from a person box, not a face the face model found
+    face = tuple(face[:4]) if face else None
     if face and (_inter(face, win) < 0.3 * _area(face) or (face[3] - face[1]) / (win[3] - win[1]) < FACE_MIN):
         face = None                              # outside our window, or too small to be the subject
     figs = [b[:4] for b in det['boxes'] if _inter(b[:4], win) > 0.3 * _area(b[:4]) and _area(b[:4]) / warea >= SUBJECT_MIN]
@@ -272,7 +278,7 @@ def judge(path, win=(0.0, 0.0, 1.0, 1.0), mask=None, sides='lrtb'):
     elif subject and flat > FLAT_MAX_SUBJECT:
         why.append(f'mostly empty ({flat:.0%})')
     if face:
-        if _cut(face, win):
+        if _cut(face, win, sides if proxy else 'lrtb'):
             why.append('face cut by the edge')
         elif _under(face, win, mask) > UNDER_FACE:
             why.append('face under our text')
@@ -292,14 +298,14 @@ def judge(path, win=(0.0, 0.0, 1.0, 1.0), mask=None, sides='lrtb'):
             'box': [round(v, 4) for v in main] if main else None}
 
 
-def best_window(path, ww, mask=None, prefer=None, steps=21):
+def best_window(path, ww, mask=None, prefer=None, steps=21, text=True):
     """The 9:16 window (full height, `ww` of the image's width) that passes and frames the subject best: (focus,
     verdict). `prefer` (a focus) breaks ties. When none passes, the best scoring one, its verdict carrying why."""
     best = None
     for k in range(steps):
         f = k / (steps - 1)
         x0 = (1 - ww) * f
-        v = judge(path, (x0, 0.0, x0 + ww, 1.0), mask, sides='lr')
+        v = judge(path, (x0, 0.0, x0 + ww, 1.0), mask, sides='lr', text=text)
         key = (v['ok'], v['score'] - (0.2 * abs(f - prefer) if prefer is not None else 0))
         if best is None or key > best[0]:
             best = (key, f, v)
