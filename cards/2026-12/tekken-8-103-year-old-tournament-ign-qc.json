@@ -1,0 +1,512 @@
+{
+ "name": "tekken-8-103-year-old-tournament-ign",
+ "out": "cards/2026-12/tekken-8-103-year-old-tournament-ign-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "pace",
+   "detail": "pace: nothing changes for 4.3 s at 1.8 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
+  },
+  {
+   "stage": "line count",
+   "detail": "3 lines; keep a sentence to 2 over the strip: ذكر موقع آي جي إن (IGN) أن سيدة\nعمرها 103 أعوام شاركت في بطولة\nللعبة Tekken 8."
+  },
+  {
+   "stage": "line count",
+   "detail": "3 lines; keep a sentence to 2 over the strip: ذكر موقع آي جي إن (IGN) أن سيدة\nعمرها 103 أعوام شاركت في بطولة\nللعبة Tekken 8."
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 1,
+   "step": "a",
+   "why": "tekken-8-103-year-old-tournament-ign-tekken-8-story-trailer.mp4: shot ended before the first video frame (2.42 s); moved to 2.47 s"
+  },
+  {
+   "kind": "picture",
+   "slot": 2,
+   "step": "a",
+   "why": "tekken-8-103-year-old-tournament-ign-tekken-8-story-trailer.mp4: shot ended before the first video frame (2.42 s); moved to 2.47 s"
+  },
+  {
+   "kind": "picture",
+   "slot": 3,
+   "step": "a",
+   "why": "tekken-8-103-year-old-tournament-ign-tekken-8-story-trailer.mp4 at 59.39 s for 3.0 s: no clean stretch read, evenly spaced crop"
+  },
+  {
+   "kind": "picture",
+   "slot": "reel",
+   "step": "a",
+   "why": "fill, not band: the shot scan found no clean stretch for 1 slot(s), but the source fills 9:16 at up to 2x; crop kept"
+  },
+  {
+   "kind": "picture",
+   "slot": 2,
+   "step": "a",
+   "why": "tekken-8-103-year-old-tournament-ign-tekken-8-story-trailer.mp4 at 107.46 s: moved off a repeated moment (respread)"
+  },
+  {
+   "kind": "text",
+   "slot": "reel",
+   "step": "a",
+   "why": "soft shade under line group(s) [0]: bright footage behind them"
+  },
+  {
+   "kind": "text",
+   "slot": "line 1",
+   "step": "a",
+   "why": "2.7 s of 3.6 s: shot 2 lengthened by 0.98 s"
+  }
+ ],
+ "job_to_pass_min": 7.1,
+ "at": "2026-12-03T01:21:50Z",
+ "findings": [],
+ "notes": [
+  "first frame: shot 0 tekken-8-103-year-old-tournament-ign-tekken-8-story-trailer.mp4 starts at 0.0 s, the video at 2.42 s; its first 2.42 s are lost",
+  "first frame: shot 3 tekken-8-103-year-old-tournament-ign-tekken-8-story-trailer.mp4 starts at 0.0 s, the video at 2.42 s; its first 2.42 s are lost",
+  "length 12.0 s before the end card (target 12 to 20 s)",
+  "pace: nothing changes for 4.3 s at 1.8 (change every 4 s)",
+  "render_job: audio split: applied; music_pct 69.3; leak_pct 0.7; cache {'hit': 0, 'miss': 5}; separate_secs 6.3; secs 9.8",
+  "render_job: lifeless: {\"score\": 4.2, \"still_share\": 0.021, \"longest_still\": 0.3, \"cuts_per_10s\": 3.57, \"held_under_text\": 0.136, \"secs\": 14.0, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+ ],
+ "autofixed": [
+  {
+   "where": "shot 0",
+   "rule": "auto_shots",
+   "what": "tekken-8-103-year-old-tournament-ign-tekken-8-launch-trailer.mp4 at 7.80 s for 2.2 s, focus 0.506 (shortened from 3.8 s: no free clean stretch that long)"
+  },
+  {
+   "where": "shot 1",
+   "rule": "shot_timing",
+   "what": "trimmed to 1.87 s, the clean part before the scene cut at 4.38 s",
+   "before": [
+    "tekken-8-103-year-old-tournament-ign-tekken-8-story-trailer.mp4",
+    2.47,
+    2.39,
+    [
+     [
+      0.0,
+      0.198
+     ],
+     [
+      0.61,
+      0.334
+     ],
+     [
+      1.11,
+      0.535
+     ],
+     [
+      1.61,
+      0.24
+     ],
+     [
+      2.11,
+      0.416
+     ]
+    ]
+   ],
+   "after": [
+    "tekken-8-103-year-old-tournament-ign-tekken-8-story-trailer.mp4",
+    2.47,
+    1.87,
+    [
+     [
+      0.0,
+      0.198
+     ],
+     [
+      0.61,
+      0.334
+     ],
+     [
+      1.11,
+      0.535
+     ],
+     [
+      1.61,
+      0.24
+     ],
+     [
+      2.11,
+      0.416
+     ]
+    ]
+   ]
+  },
+  {
+   "where": "shot 1",
+   "rule": "fill",
+   "what": "0.52 s shorter in all: no neighbouring shot stays clean with the time"
+  },
+  {
+   "where": "shot 2",
+   "rule": "shot_timing",
+   "what": "trimmed to 1.87 s, the clean part before the scene cut at 4.38 s",
+   "before": [
+    "tekken-8-103-year-old-tournament-ign-tekken-8-story-trailer.mp4",
+    2.47,
+    2.39,
+    [
+     [
+      0.0,
+      0.198
+     ],
+     [
+      0.61,
+      0.334
+     ],
+     [
+      1.11,
+      0.535
+     ],
+     [
+      1.61,
+      0.24
+     ],
+     [
+      2.11,
+      0.416
+     ]
+    ]
+   ],
+   "after": [
+    "tekken-8-103-year-old-tournament-ign-tekken-8-story-trailer.mp4",
+    2.47,
+    1.87,
+    [
+     [
+      0.0,
+      0.198
+     ],
+     [
+      0.61,
+      0.334
+     ],
+     [
+      1.11,
+      0.535
+     ],
+     [
+      1.61,
+      0.24
+     ],
+     [
+      2.11,
+      0.416
+     ]
+    ]
+   ]
+  },
+  {
+   "where": "shot 3",
+   "rule": "fill",
+   "what": "lengthened 3.00 to 3.52 s to keep the time shot 2 gave up",
+   "before": 3.0,
+   "after": 3.52
+  }
+ ],
+ "job_sha": "e08e909143557f4be6aa2b5127e6053080140236",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 1.78,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/tekken-8-103-year-old-tournament-ign-look-1.jpg",
+  "cards/2026-12/tekken-8-103-year-old-tournament-ign-look-2.jpg",
+  "cards/2026-12/tekken-8-103-year-old-tournament-ign-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "trailer",
+ "shot_read": {
+  "secs": 106.2,
+  "files": {
+   "tekken-8-103-year-old-tournament-ign-tekken-8-story-trailer.mp4": {
+    "secs": 50.1,
+    "cached": false,
+    "stages": {
+     "decode": 23.8,
+     "autofocus": 40.9,
+     "ocr": 40.9,
+     "smear": 49.8,
+     "scenes": 50.1
+    },
+    "incomplete": null
+   },
+   "tekken-8-103-year-old-tournament-ign-tekken-8-launch-trailer.mp4": {
+    "secs": 43.7,
+    "cached": false,
+    "stages": {
+     "decode": 21.0,
+     "autofocus": 32.2,
+     "ocr": 32.2,
+     "smear": 43.5,
+     "scenes": 43.7
+    },
+    "incomplete": null
+   },
+   "tekken-8-103-year-old-tournament-ign-tekken-8-accolades-trailer.mp4": {
+    "secs": 12.4,
+    "cached": false,
+    "stages": {
+     "decode": 6.1,
+     "autofocus": 11.7,
+     "ocr": 11.7,
+     "smear": 12.3,
+     "scenes": 12.4
+    },
+    "incomplete": null
+   }
+  }
+ },
+ "job_path": "jobs/done/tekken-8-103-year-old-tournament-ign.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.17,
+  "fetch": 0.8,
+  "shots": 1.87,
+  "checks": 1.8,
+  "render": 1.22,
+  "after": 0.4,
+  "job": 6.12
+ },
+ "job_after_autofix": {
+  "name": "tekken-8-103-year-old-tournament-ign",
+  "story": "2026-12-03-tekken-8-103-year-old-tournament-ign",
+  "footage_source": "steam:1778820",
+  "kind_news": "reveal",
+  "story_class": "trailer",
+  "story_class_why": "kind reveal",
+  "skin_why": "genre fighting: its kit is not built yet (skins.KITS scifi, fantasy)",
+  "built_by": "server-slip",
+  "render_lane": "server",
+  "out": "cards/2026-12/tekken-8-103-year-old-tournament-ign-reel-v1.mp4",
+  "split_fallback": "ladder",
+  "footage": [
+   {
+    "file": "tekken-8-103-year-old-tournament-ign-tekken-8-story-trailer.mp4",
+    "steam": 1778820,
+    "trailer": "TEKKEN 8 - Story Trailer",
+    "start": 0,
+    "seconds": 120,
+    "trailer_id": "1778820"
+   },
+   {
+    "file": "tekken-8-103-year-old-tournament-ign-tekken-8-launch-trailer.mp4",
+    "steam": 1778820,
+    "trailer": "TEKKEN 8 - Launch Trailer",
+    "start": 0,
+    "seconds": 120,
+    "trailer_id": "1778820"
+   },
+   {
+    "file": "tekken-8-103-year-old-tournament-ign-tekken-8-accolades-trailer.mp4",
+    "steam": 1778820,
+    "trailer": "TEKKEN 8 - Accolades Trailer",
+    "start": 0,
+    "seconds": 120,
+    "trailer_id": "1778820"
+   }
+  ],
+  "shots": [
+   [
+    "tekken-8-103-year-old-tournament-ign-tekken-8-launch-trailer.mp4",
+    7.8,
+    2.2,
+    [
+     [
+      0.0,
+      0.506
+     ]
+    ]
+   ],
+   [
+    "tekken-8-103-year-old-tournament-ign-tekken-8-story-trailer.mp4",
+    2.47,
+    1.87,
+    [
+     [
+      0.0,
+      0.198
+     ],
+     [
+      0.61,
+      0.334
+     ],
+     [
+      1.11,
+      0.535
+     ],
+     [
+      1.61,
+      0.24
+     ],
+     [
+      2.11,
+      0.416
+     ]
+    ]
+   ],
+   [
+    "tekken-8-103-year-old-tournament-ign-tekken-8-story-trailer.mp4",
+    2.47,
+    1.87,
+    [
+     [
+      0.0,
+      0.198
+     ],
+     [
+      0.61,
+      0.334
+     ],
+     [
+      1.11,
+      0.535
+     ],
+     [
+      1.61,
+      0.24
+     ],
+     [
+      2.11,
+      0.416
+     ]
+    ]
+   ],
+   [
+    "tekken-8-103-year-old-tournament-ign-tekken-8-story-trailer.mp4",
+    59.39,
+    3.52,
+    [
+     [
+      0.0,
+      0.908
+     ],
+     [
+      0.657,
+      0.51
+     ],
+     [
+      1.173,
+      0.58
+     ],
+     [
+      1.79,
+      0.445
+     ],
+     [
+      2.407,
+      0.944
+     ]
+    ]
+   ]
+  ],
+  "lines": [
+   [
+    1,
+    2,
+    [
+     [
+      "وواجهت في البطولة لاعبين\nآخرين من كبار السن",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    3,
+    "المصدر: IGN · اللقطات: Bandai Namco",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ],
+  "spoken": "ذكر موقع آي جي إن (IGN) أن سيدة عمرها 103 أعوام شاركت في بطولة للعبة Tekken 8. وواجهت في البطولة لاعبين آخرين من كبار السن.",
+  "headline": "سيدة عمرها 103 أعوام\nفي بطولة Tekken 8",
+  "label": "تقرير",
+  "game": "Tekken 8",
+  "game_short": "Tekken 8",
+  "game_key": "tekken viii",
+  "genre": [
+   "fighting"
+  ],
+  "texts": {
+   "instagram": "تقرير: سيدة عمرها 103 أعوام تشارك في بطولة Tekken 8\n\nذكر موقع آي جي إن (IGN) أن السيدة واجهت في البطولة لاعبين آخرين من كبار السن.\n\nاللقطات من صفحة اللعبة على Steam.\n\nالمصدر: موقع آي جي إن (IGN).\n\n#ألعاب #أخبار_الألعاب #Tekken8 #BandaiNamco",
+   "x": "تقرير: سيدة عمرها 103 أعوام شاركت في بطولة Tekken 8 وواجهت لاعبين آخرين من كبار السن، حسب آي جي إن (IGN).",
+   "threads": "تقرير: سيدة عمرها 103 أعوام تشارك في بطولة Tekken 8.\n\nواجهت لاعبين آخرين من كبار السن، حسب موقع آي جي إن (IGN).\n\nالمصدر: موقع آي جي إن (IGN)"
+  },
+  "source": "موقع آي جي إن (IGN)، ولقطات من بانداي نامكو (Bandai Namco)",
+  "date": "3 Dec 2026",
+  "theme": "emerald",
+  "style": null,
+  "template": "trailer",
+  "skin": "house",
+  "cut": false,
+  "track": [
+   "tekken-8-103-year-old-tournament-ign-tekken-8-launch-trailer.mp4",
+   7.8
+  ],
+  "track_from_first_shot": true,
+  "angle": {
+   "why_now": "IGN reported on 2 Dec 2026 that a 103-year-old woman competed in a Tekken 8 tournament against other senior citizens.",
+   "what_it_means_here": "A surprising human story from a big fighting-game series."
+  },
+  "decision_log": {
+   "source": "server slip build (adv-20261117-server-news-line-editor-model Phase 1)",
+   "template": "trailer: kind reveal",
+   "skin": "house: genre fighting: its kit is not built yet (skins.KITS scifi, fantasy)",
+   "footage": "tekken-8-103-year-old-tournament-ign-tekken-8-story-trailer.mp4 from the resolver (steam:1778820)",
+   "shots": "server-picked clean stretches in source order (autoshots)",
+   "music": "the trailer's own sound from the first shot (sound ladder: split, music only, franchise theme, our bed)"
+  },
+  "reel_check": {
+   "source read and first report noted": "yes: IGN, 2 Dec 2026 23:08Z (https://www.ign.com/articles/103-year-old-woman-competes-in-tekken-8-tournament-against-fellow-senior-citizens); first report: IGN 2 Dec 2026 23:08Z",
+   "not already posted (ledger find)": "yes: ledger.py find recorded in the story file at build",
+   "angle before lines": "yes: angle in the slip",
+   "one spoken paragraph, lines cut from it in order": "yes: slip.beats() keeps every word in order; the text check confirms it",
+   "names match names-ar": "yes: slip.name_flags() run; flags listed on the result for the editor",
+   "release verbs and house rules": "yes: slip.problems() (Arabic first, no em dash, Western digits, hashtags only on Instagram)",
+   "footage first, official": "yes: steam 1778820 from the resolver, decode clean",
+   "credit on every clip": "yes: one credit over every shot",
+   "sound": "yes: trailer sound from the first shot, split per shot on the server",
+   "picture matches the lines": "n/a: shots are picked by the server; the editor reviews the look frames at the ticket"
+  },
+  "opener": {
+   "auto": true
+  },
+  "layout": "showcase",
+  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+  "showcase_bg": "flat",
+  "showcase_rows": 3,
+  "story_blocks": true,
+  "head_size": 76,
+  "jingle": "neon_c",
+  "sound": "neon_c",
+  "cut_ok": [
+   [
+    "tekken-8-103-year-old-tournament-ign-tekken-8-story-trailer.mp4",
+    59.39,
+    "never refuse: no clean stretch read, evenly spaced fallback"
+   ]
+  ],
+  "drift_ok": [
+   [
+    "tekken-8-103-year-old-tournament-ign-tekken-8-story-trailer.mp4",
+    59.39,
+    "never refuse: no clean stretch read, evenly spaced fallback"
+   ]
+  ]
+ }
+}
