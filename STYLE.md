@@ -546,6 +546,9 @@ as any change to a rule (Mohammad, 13 Oct 2026, review priority 1).
   - Famitsu weekly on the server (19 Nov): famitsu-weekly.yml preps art from
     16:15 Dubai Thursday, watches Famitsu and renders the full chart Reel; a
     session check-in at 18:10 schedules it.
+  - The weekly Famitsu Reel is exempt from the cadence (26 Nov and 3 Dec): it
+    goes out at the next 5 minutes once it passes, on Instagram, X and Threads;
+    any Reel within 15 minutes of it moves to 15 minutes after it.
 - **Approval:**
   - Nothing is queued without his go.
   - Rolling queue (13 Oct): his pick is priority, not permission. Every

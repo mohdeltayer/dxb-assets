@@ -132,7 +132,10 @@ gate 2, 7]
 **Series and events.** «الطريق إلى GTA VI» and «الطريق إلى Ocarina» episodes open on the series intro, never reuse a shot
 or audio stretch from an earlier episode (ledgers in `notes/`), and sit outside the look rotation. Famitsu weekly sales:
 `famitsu-weekly.yml` every Thursday from 16:15 Dubai builds the sales_full Reel; the Thursday 18:10 Dubai check-in writes
-the texts and schedules it at least an hour after Production 2's single-game Famitsu Reel. The Game Awards co-stream
+the texts and schedules it. The weekly Famitsu sales Reel is exempt from the cadence (Mohammad, 26 Nov and 3 Dec 2026):
+it is scheduled the moment it passes, at the next 5 minutes, on Instagram, X and Threads together; a Reel scheduled within
+15 minutes either side of it moves to 15 minutes after it (never a published post); never a duplicate of Production 2's
+short single-game Famitsu Reel. The Game Awards co-stream
 (10 Dec, YouTube, his voice, OBS): countdown Reels from 3 Dec, the announcement Reel on 9 Dec with the Dubai time, clip
 Reels from 06:30 Friday; plan `notes/tga-costream-plan.md`, check-in set for 3 Dec. Confirmed dates only in `newsroom/events.md`. [Series sections; Japan sales; TGA]
 
