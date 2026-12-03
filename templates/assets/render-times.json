@@ -235508,5 +235508,206 @@
   "sound": "trailer",
   "footage": true,
   "upload_secs": 5.0
+ },
+ {
+  "name": "thief-reign-of-ash-deckbuilder-summer-2027-games-press-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-03T22:29Z",
+  "stages": {
+   "checks": 3.5,
+   "montage": 22.1,
+   "text": 22.0,
+   "audio": 0.3,
+   "outro": 23.1
+  },
+  "total": 71.0,
+  "lane": "runner",
+  "queued_at": "2026-12-03T22:28Z",
+  "finished_at": "2026-12-03T22:29Z",
+  "render_min": 1.18,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "thief-reign-of-ash-deckbuilder-summer-2027-games-press-thief-reign-of-ash-announce-trailer.mp4",
+    "start": 5.51,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 5.8,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 1,
+    "file": "thief-reign-of-ash-deckbuilder-summer-2027-games-press-thief-reign-of-ash-announce-trailer.mp4",
+    "start": 13.51,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 5.8,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "thief-reign-of-ash-deckbuilder-summer-2027-games-press-thief-reign-of-ash-announce-trailer.mp4",
+    "start": 21.39,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 5.8,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "thief-reign-of-ash-deckbuilder-summer-2027-games-press-thief-reign-of-ash-announce-trailer.mp4",
+    "start": 29.14,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 5.8,
+    "rows": 1054,
+    "zoom": 1.82,
+    "lowbit": false
+   },
+   {
+    "shot": 4,
+    "file": "thief-reign-of-ash-deckbuilder-summer-2027-games-press-thief-reign-of-ash-announce-trailer.mp4",
+    "start": 36.98,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 5.8,
+    "rows": 834,
+    "zoom": 2.3,
+    "lowbit": false
+   },
+   {
+    "shot": 5,
+    "file": "thief-reign-of-ash-deckbuilder-summer-2027-games-press-thief-reign-of-ash-announce-trailer.mp4",
+    "start": 44.93,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 5.8,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 6,
+    "file": "thief-reign-of-ash-deckbuilder-summer-2027-games-press-thief-reign-of-ash-announce-trailer.mp4",
+    "start": 48.03,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 5.8,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 2.3,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": true,
+   "tool": "cocktail-fork",
+   "clean": true,
+   "separate_secs": 9.4,
+   "audio_secs": 47.7,
+   "music_pct": 46.9,
+   "leak_pct": 1.5,
+   "thresholds": {
+    "leak_max_pct": 5.0,
+    "music_min_pct": 40.0
+   },
+   "cache": {
+    "hit": 0,
+    "miss": 2
+   },
+   "effects_shots": 7,
+   "mix_secs": 3.0,
+   "secs": 12.8
+  },
+  "lifeless": {
+   "score": 38.2,
+   "still_share": 0.411,
+   "longest_still": 1.9,
+   "cuts_per_10s": 0.54,
+   "held_under_text": 0.0,
+   "secs": 18.5,
+   "storybook": false,
+   "mode": "report-only",
+   "over": true
+  },
+  "pipeline": {
+   "fetch": 9.2,
+   "shots": 81.1,
+   "checks": 119.3,
+   "render": 148.8,
+   "after": 32.1
+  },
+  "softgate": {
+   "warnings": 11,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 1,
+     "step": "frames",
+     "why": "kept: source text: DOES QUALITY REPRESENT FINAL; source text: PREALPHA FOOTAGE PREALPHA FOOTAGE"
+    },
+    {
+     "kind": "picture",
+     "slot": 2,
+     "step": "frames",
+     "why": "kept: source text: SPRINT DASH HIDE HIDE; source text: SPRINT ICAL SURGE Var"
+    },
+    {
+     "kind": "picture",
+     "slot": 3,
+     "step": "frames",
+     "why": "kept: source text: FAST NAL FAST Contr; source text: PREALPHA FOOTAGE DOES NOT"
+    },
+    {
+     "kind": "picture",
+     "slot": 5,
+     "step": "frames",
+     "why": "kept: source text: DASH SURGE DASH SPRINT; source text: DASH SURGE HIDE HIDE"
+    },
+    {
+     "kind": "picture",
+     "slot": 6,
+     "step": "frames",
+     "why": "kept: source text: PREALPHA FOOTAGE DOES NOT; source text: PREALPHA PREALPHA FOOT"
+    },
+    {
+     "kind": "picture",
+     "slot": 6,
+     "step": "a",
+     "why": "blocked (end slate): moved to thief-reign-of-ash-deckbuilder-summer-2027-games-press-thief-reign-of-ash-announce-trailer.mp4 at 48.03 s (evenly spaced)"
+    }
+   ]
+  },
+  "runner": "actions",
+  "cores": 4,
+  "job_secs": 391,
+  "mem_total_mb": 15700,
+  "mem_start_mb": 1257,
+  "peak_mem_mb": 3742,
+  "disk_total_mb": 147813,
+  "disk_start_mb": 57676,
+  "peak_disk_mb": 58524,
+  "min_disk_free_mb": 89273,
+  "setup_min": 1.12,
+  "story": "thief-reign-of-ash-deckbuilder-summer-2027-games-press"
  }
 ]
