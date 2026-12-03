@@ -48,7 +48,7 @@ SUBJECT_MIN = 0.012      # a figure box of at least this share of the window cou
 FACE_MIN = 0.04          # a face this tall (share of the window height) counts as a face
 EDGE = 0.006             # how far past an edge of the window a box may run and still be whole
 UNDER_FACE = 0.10        # share of the face that may sit under our text
-UNDER_FIGURE = 0.40      # share of the figure that may sit under our text
+UNDER_FIGURE = 0.35      # share of the figure's upper 60% (head and body) that may sit under our text
 TEXT_MODEL = os.environ.get('FP_TEXT_MODEL', os.path.join(os.path.expanduser('~'), '.cache', 'framepick', 'ppocr_det.onnx'))
 #: OpenCV Zoo's PP-OCRv3 text detector (Apache-2.0, 2.4 MB): finds text regions tesseract cannot read (stylised titles,
 #: UI banners such as KAKUGO on the Stellar Angel screenshot). Fetched once into the cache, never committed.
@@ -285,7 +285,7 @@ def judge(path, win=(0.0, 0.0, 1.0, 1.0), mask=None, sides='lrtb', text=True):
     if fig:
         if _cut(fig, win, sides):
             why.append('figure cut by the edge')
-        elif _under(fig, win, mask) > UNDER_FIGURE:
+        elif _under((fig[0], fig[1], fig[2], fig[1] + (fig[3] - fig[1]) * 0.6), win, mask) > UNDER_FIGURE:
             why.append('figure under our text')
     main = face or fig
     score = {'face': 2.0, 'figure': 1.2, None: 0.4}[subject] - 0.6 * flat
