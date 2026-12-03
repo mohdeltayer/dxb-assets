@@ -226089,5 +226089,272 @@
   "setup_min": 0.67,
   "story": "gta-vi-guinness-most-critically-acclaimed-99-guinness",
   "upload_secs": 11.0
+ },
+ {
+  "name": "rayman-legends-retold-launch-day-ubisoft-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-03T10:17Z",
+  "stages": {
+   "checks": 7.2,
+   "montage": 40.3,
+   "text": 27.3,
+   "audio": 0.7,
+   "outro": 21.5
+  },
+  "total": 97.0,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-03T10:16Z",
+  "finished_at": "2026-12-03T10:17Z",
+  "render_min": 1.62,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "rayman-legends-retold-bts-dynamite-level-reveal-trailer.mp4",
+    "start": 65.13,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.75,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 1,
+    "file": "rayman-legends-retold-bts-dynamite-level-reveal-trailer.mp4",
+    "start": 3.07,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.75,
+    "rows": 818,
+    "zoom": 2.35,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "rayman-legends-retold-bts-dynamite-level-reveal-trailer.mp4",
+    "start": 37.86,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.75,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "rayman-legends-retold-bts-dynamite-level-reveal-trailer.mp4",
+    "start": 106.88,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.75,
+    "rows": 816,
+    "zoom": 2.35,
+    "lowbit": false
+   },
+   {
+    "shot": 4,
+    "file": "rayman-legends-retold-bts-dynamite-level-reveal-trailer.mp4",
+    "start": 57.59,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.75,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 5,
+    "file": "rayman-legends-retold-bts-dynamite-level-reveal-trailer.mp4",
+    "start": 18.2,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.75,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 6,
+    "file": "rayman-legends-retold-bts-dynamite-level-reveal-trailer.mp4",
+    "start": 92.37,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.75,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 2.35,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "tool": "cocktail-fork",
+   "clean": false,
+   "separate_secs": 9.7,
+   "audio_secs": 53.8,
+   "music_pct": 7.9,
+   "leak_pct": 41.4,
+   "thresholds": {
+    "leak_max_pct": 5.0,
+    "music_min_pct": 40.0
+   },
+   "cache": {
+    "hit": 0,
+    "miss": 7
+   },
+   "reason": "music stem not clean (leftover 41.4% > 5.0%)",
+   "secs": 13.1,
+   "ladder": "d",
+   "fallback": "bed:stats"
+  },
+  "lifeless": {
+   "score": 4.2,
+   "still_share": 0.047,
+   "longest_still": 0.5,
+   "cuts_per_10s": 3.68,
+   "held_under_text": 0.0,
+   "secs": 19.0,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 14.2,
+   "shots": 187.1,
+   "checks": 13.2,
+   "render": 156.0,
+   "after": 41.1
+  },
+  "softgate": {
+   "warnings": 7,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 1,
+     "step": "a",
+     "why": "rayman-legends-retold-bts-dynamite-level-reveal-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 2,
+     "step": "a",
+     "why": "rayman-legends-retold-bts-dynamite-level-reveal-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 3,
+     "step": "a",
+     "why": "rayman-legends-retold-bts-dynamite-level-reveal-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "a",
+     "why": "rayman-legends-retold-bts-dynamite-level-reveal-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 5,
+     "step": "a",
+     "why": "rayman-legends-retold-bts-dynamite-level-reveal-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 6,
+     "step": "a",
+     "why": "rayman-legends-retold-bts-dynamite-level-reveal-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 0,
+     "step": "a",
+     "why": "rayman-legends-retold-bts-dynamite-level-reveal-trailer.mp4 at 73.78 s: a proven stretch from the footage library"
+    },
+    {
+     "kind": "picture",
+     "slot": "reel",
+     "step": "a",
+     "why": "scan cap: 1 automatic slot(s) from the library or evenly spaced"
+    },
+    {
+     "kind": "picture",
+     "slot": 2,
+     "step": "a",
+     "why": "rayman-legends-retold-bts-dynamite-level-reveal-trailer.mp4 at 37.86 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "picture",
+     "slot": 3,
+     "step": "a",
+     "why": "rayman-legends-retold-bts-dynamite-level-reveal-trailer.mp4 at 106.88 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "a",
+     "why": "rayman-legends-retold-bts-dynamite-level-reveal-trailer.mp4 at 57.59 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "picture",
+     "slot": 5,
+     "step": "a",
+     "why": "rayman-legends-retold-bts-dynamite-level-reveal-trailer.mp4 at 18.2 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "picture",
+     "slot": 6,
+     "step": "a",
+     "why": "rayman-legends-retold-bts-dynamite-level-reveal-trailer.mp4 at 92.37 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "hook",
+     "slot": 0,
+     "step": "a",
+     "why": "another stretch of the same file: clean point at 65.13 s (opener 73.8 s was used by rayman-legends-retold-switch-2-file-size-nintendo-everything at 73.8 s within 14 days)"
+    },
+    {
+     "kind": "text",
+     "slot": "reel",
+     "step": "a",
+     "why": "soft shade under line group(s) [1, 2]: bright footage behind them"
+    },
+    {
+     "kind": "sound",
+     "slot": "reel",
+     "step": "d",
+     "why": "audio split not applied (music stem not clean (leftover 41.4% > 5.0%)) on a trailer track under 6 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or "
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 412,
+  "queue_wait_secs": 2,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1242,
+  "peak_mem_mb": 2585,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 102640,
+  "peak_disk_mb": 103926,
+  "min_disk_free_mb": 142180,
+  "setup_min": 0.18,
+  "story": "rayman-legends-retold-launch-day-ubisoft",
+  "job_sha": "a5ca06e825ba628d91fdb98803eddb2caa34b86e",
+  "dispatches": 1,
+  "sound": "bed:stats (trailer sound refused: music stem not clean (leftover 41.4% > 5.0%))",
+  "footage": true
  }
 ]
