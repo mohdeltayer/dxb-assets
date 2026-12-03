@@ -8,7 +8,7 @@
  "skin_why": "genre survival: its kit is not built yet (skins.KITS scifi, fantasy)",
  "built_by": "server-slip",
  "render_lane": "server",
- "out": "cards/2026-12/barotrauma-home-and-harbor-expansion-out-steam-reel-v1.mp4",
+ "out": "cards/2026-12/barotrauma-home-and-harbor-expansion-out-steam-reel-v2.mp4",
  "split_fallback": "ladder",
  "footage": [
   {
@@ -249,7 +249,8 @@
   "picture matches the lines": "n/a: shots are picked by the server; the editor reviews the look frames at the ticket"
  },
  "opener": {
-  "auto": true
+  "text": "متوفر الآن",
+  "game": "Barotrauma"
  },
  "layout": "showcase",
  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
@@ -258,5 +259,9 @@
  "story_blocks": true,
  "head_size": 76,
  "jingle": "neon",
- "sound": "neon"
+ "sound": "neon",
+ "rerender": {
+  "reason": "factual_error",
+  "note": "The opening card reads «تحديث مجاني» (free update) because the auto kind word fires on the word مجاني in the last line; the expansion itself is paid DLC and only the Companion Update is free, so set t"
+ }
 }
