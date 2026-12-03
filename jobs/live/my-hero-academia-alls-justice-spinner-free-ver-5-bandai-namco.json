@@ -28,50 +28,79 @@
    "steam": 2362050,
    "trailer": "MY HERO ACADEMIA: All’s Justice - We Are Here Trailer",
    "trailer_id": "2362050"
+  },
+  {
+   "file": "my-hero-academia-alls-justice-spinner-free-ver-5-bandai-namco-newart-0.jpg",
+   "note": "official still of the new content, from https://www.bandainamcoent.com/news/my-hero-academia-alls-justice-version-5-00-updates"
   }
  ],
  "shots": [
   [
-   "mha-alls-justice-nezu-spinner-dec-3-gonintendo-my-hero-academia-all-s-justice-announcement-trailer.mp4",
-   "auto",
+   "my-hero-academia-alls-justice-spinner-free-ver-5-bandai-namco-newart-0.jpg",
+   null,
+   3.0,
+   0.5
+  ],
+  [
+   "mha-alls-justice-nezu-spinner-dec-3-gonintendo-my-hero-academia-all-s-justice-launch-trailer.mp4",
+   10.94,
    3.8,
-   null
+   [
+    [
+     0.0,
+     0.472
+    ]
+   ]
   ],
   [
    "mha-alls-justice-nezu-spinner-dec-3-gonintendo-my-hero-academia-all-s-justice-announcement-trailer.mp4",
-   "auto",
+   74.17,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.445
+    ]
+   ]
   ],
   [
-   "mha-alls-justice-nezu-spinner-dec-3-gonintendo-my-hero-academia-all-s-justice-announcement-trailer.mp4",
-   "auto",
+   "mha-alls-justice-nezu-spinner-dec-3-gonintendo-my-hero-academia-all-s-justice-launch-trailer.mp4",
+   64.14,
    2.2,
-   null
+   0.5
   ],
   [
-   "mha-alls-justice-nezu-spinner-dec-3-gonintendo-my-hero-academia-all-s-justice-announcement-trailer.mp4",
-   "auto",
-   2.2,
-   null
+   "mha-alls-justice-nezu-spinner-dec-3-gonintendo-my-hero-academia-all-s-justice-launch-trailer.mp4",
+   21.72,
+   1.8,
+   [
+    [
+     0.0,
+     0.586
+    ]
+   ]
   ],
   [
-   "mha-alls-justice-nezu-spinner-dec-3-gonintendo-my-hero-academia-all-s-justice-announcement-trailer.mp4",
-   "auto",
+   "mha-alls-justice-nezu-spinner-dec-3-gonintendo-my-hero-academia-all-s-justice-launch-trailer.mp4",
+   95.21,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.835
+    ]
+   ]
   ],
   [
-   "mha-alls-justice-nezu-spinner-dec-3-gonintendo-my-hero-academia-all-s-justice-announcement-trailer.mp4",
-   "auto",
+   "mha-alls-justice-nezu-spinner-dec-3-gonintendo-my-hero-academia-all-s-justice-launch-trailer.mp4",
+   7.09,
    2.2,
-   null
-  ],
-  [
-   "mha-alls-justice-nezu-spinner-dec-3-gonintendo-my-hero-academia-all-s-justice-announcement-trailer.mp4",
-   "auto",
-   2.2,
-   null
+   [
+    [
+     0.0,
+     0.472
+    ]
+   ]
   ]
  ],
  "lines": [
@@ -115,8 +144,17 @@
  "credits": [
   [
    0,
+   0,
+   "المصدر: بانداي نامكو (Bandai Namco) · اللقطات: صورة رسمية للمحتوى الجديد",
+   {
+    "size": 40,
+    "band": true
+   }
+  ],
+  [
+   1,
    6,
-   "المصدر: بانداي نامكو (Bandai Namco)",
+   "المصدر: بانداي نامكو (Bandai Namco) · اللقطات: من اللعبة الأساسية لا من العرض الجديد",
    {
     "size": 40,
     "band": true
@@ -145,8 +183,8 @@
  "skin": "house",
  "cut": false,
  "track": [
-  "mha-alls-justice-nezu-spinner-dec-3-gonintendo-my-hero-academia-all-s-justice-announcement-trailer.mp4",
-  0.0
+  "mha-alls-justice-nezu-spinner-dec-3-gonintendo-my-hero-academia-all-s-justice-launch-trailer.mp4",
+  10.94
  ],
  "track_from_first_shot": true,
  "angle": {
@@ -173,5 +211,18 @@
   "sound": "yes: trailer sound from the first shot, split per shot on the server",
   "picture matches the lines": "n/a: shots are picked by the server; the editor reviews the look frames at the ticket"
  },
- "opener_hook": "ثلاث معارك تفتح لك شخصية Spinner مجانًا\nفي My Hero Academia: All's Justice"
+ "opener_hook": "ثلاث معارك تفتح لك شخصية Spinner مجانًا\nفي My Hero Academia: All's Justice",
+ "opener": {
+  "auto": true
+ },
+ "layout": "showcase",
+ "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+ "showcase_bg": "blur",
+ "showcase_rows": 3,
+ "story_blocks": true,
+ "head_size": 76,
+ "jingle": "neon",
+ "sound": "neon",
+ "stylised": false,
+ "showcase_fallback": false
 }
