@@ -1115,7 +1115,7 @@ def respread(job):
 
 
 VIDEO_EXT = ('.mp4', '.mov', '.mkv', '.webm', '.m4v')
-FRAME_PICK_SECS = 90.0      # wall clock for the trailer-shot search; past it shots stay as they are (renders run near 15 min)
+FRAME_PICK_SECS = 60.0      # wall clock for the trailer-shot search; past it shots stay as they are (renders run near 15 min)
 
 
 def _src_wh(path):
@@ -1213,7 +1213,7 @@ def frame_pick(job):
             if not ok:
                 failing.append(i)
         cands = {}                              # pass 2: candidate moments for every failing shot, judged in one batch
-        for i in failing:
+        for i in failing[:6]:                   # six failing shots at most get a search (render time)
             if time.time() > t_end or not FP.budget_left():
                 break
             sh = shots[i]
@@ -1229,15 +1229,19 @@ def frame_pick(job):
                 grid = [c for c in grid if all(min(c + d, y) - max(c, x) <= 0 for x, y in taken.get(g, []))
                         and not (B_ and B_.hit(job, g, c, d))]
                 grid.sort(key=lambda c: abs(c - st) if g == f else 0)
-                for c in grid[:6 if g == f else 3]:
+                for c in grid[:4 if g == f else 2]:
                     p = grab(g, c + d * 0.4)
                     if p:
                         cands.setdefault(i, []).append((g, c, p))
-                if len(cands.get(i, [])) >= 12:
+                if len(cands.get(i, [])) >= 8:
                     break
+        if time.time() > t_end:
+            cands = {}
         FP.detect([p for cs in cands.values() for _, _, p in cs])
         confirm = {}
         for i, cs in cands.items():
+            if time.time() > t_end:
+                break
             ranked = []
             for g, c, p in cs:
                 ok1, sc1, _, fo1 = verdict([p], g, i, None if whole else 0.5)
@@ -1250,6 +1254,8 @@ def frame_pick(job):
                 ps = [q for q in (grab(g, c + min(0.6, d * 0.25)), grab(g, c + d * 0.8)) if q]
                 confirm[i].append((g, c, fo1, ps))
             state[i].append(sum(1 for _ in cs))
+        if time.time() > t_end:
+            confirm = {}
         FP.detect([q for rows_ in confirm.values() for *_, ps in rows_ for q in ps])
         for i in failing:
             sh = shots[i]
