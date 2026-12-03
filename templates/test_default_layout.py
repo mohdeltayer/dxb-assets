@@ -13,7 +13,7 @@ class Default(unittest.TestCase):
     def test_trailer_job_takes_it(self):
         j = {'template': 'trailer', 'shots': S, 'spoken': 'جملة.'}
         self.assertTrue(R.default_layout(j))
-        self.assertEqual((j['layout'], j['showcase_bg'], j['showcase_rows']), ('showcase', 'flat', 3))
+        self.assertEqual((j['layout'], j['showcase_bg'], j['showcase_rows']), ('showcase', 'blur', 3))
         self.assertTrue(j['story_blocks'])
         self.assertTrue(j['opener'])
 
@@ -22,7 +22,7 @@ class Default(unittest.TestCase):
              'showcase_bg': 'blur'}
         self.assertTrue(R.default_layout(j))
         self.assertEqual(j['showcase_reason'], 'the trailer itself is the news')
-        self.assertEqual(j['showcase_bg'], 'flat')
+        self.assertEqual(j['showcase_bg'], 'blur')
 
     def test_card_and_people_templates_take_it(self):    # 2 Dec 2026: no exemption for numbers, people, list
         for extra in ({'template': 'numbers', 'gfx': [{}]}, {'template': 'people', 'person': [[None, 'x', 'y', 0, 3, {}]]},
@@ -50,6 +50,15 @@ class Default(unittest.TestCase):
         j = {'template': 'trailer', 'shots': S, 'new_layout': False}
         self.assertFalse(R.default_layout(j))
         self.assertTrue(j['opener'])
+
+
+
+class Backdrop(unittest.TestCase):
+    def test_fillcheck_exempts_the_blurred_backdrop(self):    # 3 Dec 2026
+        import fillcheck as FC
+        self.assertTrue(FC.blur_backdrop({'layout': 'showcase', 'showcase_bg': 'blur'}))
+        self.assertFalse(FC.blur_backdrop({'layout': 'showcase', 'showcase_bg': 'flat'}))
+        self.assertEqual(FC.empty_bands('x.mp4', {'layout': 'showcase', 'showcase_bg': 'blur'}, [], 1, '/'), [])
 
 
 class Chip(unittest.TestCase):

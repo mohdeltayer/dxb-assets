@@ -267,6 +267,14 @@ text) carries «التقييمات», never «تقرير», on the chip and the 
 stats jingle; an interview piece (a people or quote story with the person speaking or interviewed) carries the
 INTERVIEW chip «حوار» and the opening card says «مقابلة»; عاجل is never changed. Captions open with the same word.
 
+**Blurred backdrop behind the window** (Mohammad, 3 Dec 2026). In the new layout the bands above and below the 16:9
+window are a blurred copy of the same clip (`showcase_bg` "blur", the default from `default_layout`): the clip enlarged
+to fill 9:16, heavily blurred (`reel.SHOW_BG_BLUR` 40, nothing readable), at about half brightness (`SHOW_BG_DIM` 0.50),
+moving with the clip. The sharp 16:9 picture stays where it is with a soft feathered edge (`SHOW_FEATHER` 28 px, the
+backdrop laid back over the box edge), no hard line. Headline and lines stay as they are on a soft dark shade behind the
+text. This reverses the 30 Oct "no blurred fill" rule for this layout only: `fillcheck.blur_backdrop` exempts it from the
+blurred-fill and empty-band checks. Opening card and jingle unchanged.
+
 **Opening jingle by news kind** (Mohammad, 2 Dec 2026). The 2 s opening card plays a sonic.py jingle chosen by the news
 kind (`opener.flavour`), the same four-note motif in every one, cut to the card's length with a 0.3 s fade: عاجل
 breaking; متوفر الآن, موعد الإصدار, new trailer and reveal launch; رسمي and updates neon; numbers, sales, Famitsu and

@@ -150,10 +150,16 @@ def band_job(job, upload_dir):
     return False
 
 
+def blur_backdrop(job):
+    """The new layout's blurred backdrop (Mohammad, 3 Dec 2026, reversing the 30 Oct rule for this layout only): the
+    16:9 window over a blurred, dimmed copy of the same clip. Neither a blurred fill nor an empty band."""
+    return job.get('layout') == 'showcase' and job.get('showcase_bg') == 'blur'
+
+
 def empty_bands(video, job, starts, end, upload_dir):
     """Read the finished Reel of a band job at the middle of every shot and at the first frame: an empty run taller than
     EMPTY_MAX inside the safe zone fails (no empty band at any second). Storybeat pages and our cards are not read."""
-    if job.get('template') == 'storybeat' or not band_job(job, upload_dir):
+    if job.get('template') == 'storybeat' or blur_backdrop(job) or not band_job(job, upload_dir):
         return []
     times = [0.05]
     for i, sh in enumerate(job.get('shots') or []):
@@ -217,7 +223,7 @@ def check(job, upload_dir, starts=None):
         flat = max(0.0, 1.0 - foot - blur)
         t = float(st) + du * 0.5
         print(f'fill: shot {i} {f} @{t:.2f}: footage {foot:.0%}, band {flat:.0%}, blurred {blur:.0%}', flush=True)
-        if blur > BLUR_MAX:
+        if blur > BLUR_MAX and not blur_backdrop(job):
             bad.append(f'shot {i} {f} at {t:.2f} s: {blur:.0%} of the height is a blurred fill')
         elif not storybeat and foot < FOOTAGE_MIN:
             bad.append(f'shot {i} {f} at {t:.2f} s: footage fills {foot:.0%} of the height (under {FOOTAGE_MIN:.0%})')

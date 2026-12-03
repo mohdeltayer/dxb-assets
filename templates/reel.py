@@ -805,8 +805,23 @@ def _facts_row(items, path, y, size):
 
 SHOW_BG = 'flat'          # 'flat' (the ground) or 'blur' (Mohammad, 9 Nov 2026 evening: behind the wide showcase the
                           # footage itself, enlarged to fill 9:16, blurred and dimmed, moving with the picture)
-SHOW_BG_BLUR, SHOW_BG_DIM = 28, 0.38      # gblur sigma; the background's brightness (blue kept a little higher, toward the house indigo)
+SHOW_BG_BLUR, SHOW_BG_DIM = 40, 0.50      # gblur sigma (nothing in it readable); about half brightness (Mohammad, 3 Dec 2026)
+SHOW_FEATHER = 28                          # px of soft edge on the sharp 16:9 picture over the blurred backdrop (3 Dec 2026)
 _SHOW_N = [0]
+
+
+def _show_mask(bw, bh):
+    """A grey ring the size of the showcase box: white (the backdrop) at every edge, falling to black (the sharp picture)
+    over SHOW_FEATHER px, so the picture blends into the blurred backdrop with no hard line. Cached in uploads by size."""
+    os.makedirs(C.U + 'cache', exist_ok=True)
+    p = f'{C.U}cache/showmask-{bw}x{bh}-{SHOW_FEATHER}.png'
+    if not os.path.exists(p):
+        f = SHOW_FEATHER
+        m = Image.new('L', (bw, bh), 0)
+        ImageDraw.Draw(m).rectangle([f, f, bw - 1 - f, bh - 1 - f], fill=255)
+        m = m.filter(ImageFilter.GaussianBlur(f / 2.2)).point(lambda v: 255 - v)   # opaque at the edge, clear inside
+        m.save(p)
+    return p
 
 
 def _show_pad(bars, pre, post):
@@ -821,11 +836,16 @@ def _show_pad(bars, pre, post):
         return f"{bars}{fg},pad={W}:{H}:(ow-iw)/2:{y}+({bh}-ih)/2:color={g}"
     _SHOW_N[0] += 1
     n = _SHOW_N[0]
-    return (f"{bars}split=2[sf{n}][sb{n}];"
+    ring = _show_mask(bw, bh)                  # the sharp picture's soft feathered edge (Mohammad, 3 Dec 2026): the
+    return (f"{bars}split=2[sf{n}][sb{n}];"     # blurred backdrop laid back over the box edges, fading to clear inside
             f"[sb{n}]scale=-2:{H // 4},crop={W // 4}:{H // 4},gblur=sigma={SHOW_BG_BLUR / 4:.1f},"
             f"scale={W}:{H}:flags=bicubic,eq=saturation=0.85,"
-            f"colorchannelmixer=rr={SHOW_BG_DIM:.2f}:gg={SHOW_BG_DIM:.2f}:bb={SHOW_BG_DIM + 0.1:.2f}[sbg{n}];"
-            f"[sf{n}]{fg}[sfg{n}];[sbg{n}][sfg{n}]overlay=(W-w)/2:{y}+({bh}-h)/2")
+            f"colorchannelmixer=rr={SHOW_BG_DIM:.2f}:gg={SHOW_BG_DIM:.2f}:bb={SHOW_BG_DIM + 0.06:.2f},split=2[sbg{n}][sbx{n}];"
+            f"[sbx{n}]crop={bw}:{bh}:{x}:{y},format=yuva420p[sbc{n}];"
+            f"movie='{ring}',loop=loop=-1:size=1,format=gray[sm{n}];"
+            f"[sbc{n}][sm{n}]alphamerge=shortest=1[sring{n}];"
+            f"[sf{n}]{fg}[sfg{n}];[sbg{n}][sfg{n}]overlay=(W-w)/2:{y}+({bh}-h)/2[scomp{n}];"
+            f"[scomp{n}][sring{n}]overlay={x}:{y}:shortest=1")
 
 
 #: People stories show the person (advisor, 23 Oct 2026, from Mohammad, after the Miyamoto honour Reel never
@@ -2437,10 +2457,12 @@ def reel(shots, headline, label, lines, source, date, out, theme='stylized', sou
             SHOW_BG = 'blur' if showcase_bg == 'blur' else 'flat'
             print(f'showcase: picture box {bw}x{bh} at y {by}, fit {showcase_fit} ({show})', flush=True)
             drop = ('top', 'lift', 'size', 'step', 'shade', 'show_size')
+            shade_kw = {'shade': True} if SHOW_BG == 'blur' else {}   # a soft dark shade behind the text (3 Dec 2026)
             lines = sorted(lines, key=lambda x: x[1])
             lines = [(t, (min(a, SHOW_FIRST) if k == 0 else a), (lines[k + 1][1] if k + 1 < len(lines) else end),
                       {**{q: v for q, v in kw.items() if q not in drop}, 'size': kw.get('show_size') or SHOW_LINE[0],
-                       'step': round((kw.get('show_size') or SHOW_LINE[0]) * SHOW_LINE[1] / SHOW_LINE[0]), 'lift': lift})
+                       'step': round((kw.get('show_size') or SHOW_LINE[0]) * SHOW_LINE[1] / SHOW_LINE[0]), 'lift': lift,
+                       **shade_kw})
                      for k, (t, a, z, kw) in enumerate(lines)]
         if read_check and not voice:
             check_reading(lines, end)

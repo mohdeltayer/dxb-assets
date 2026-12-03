@@ -1164,3 +1164,11 @@ refusals; a long shot no trim could fix is a warning. A shot checked by eye can 
 - The chip matches the kind of piece, whatever template builds it: review roundups and reviews carry «التقييمات», never
   «تقرير», on the chip, the opening card and the caption's first word.
 - Interview pieces carry the chip «حوار»; the opening card reads «مقابلة».
+
+## Blurred backdrop behind the window (Mohammad, 3 Dec 2026)
+
+- The bands above and below the 16:9 window are a blurred copy of the same clip: enlarged to fill 9:16, heavily blurred
+  (nothing readable), about half brightness, moving with the clip.
+- The sharp 16:9 picture keeps its place with a soft feathered edge, no hard line.
+- Headline above and 2 to 3 lines below on a soft dark shade behind the text.
+- Reverses the 30 Oct "no blurred fill" rule for this layout only.

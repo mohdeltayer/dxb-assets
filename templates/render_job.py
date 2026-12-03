@@ -733,7 +733,7 @@ def default_layout(job):
     job['layout'] = 'showcase'
     job.setdefault('showcase_reason', 'new default layout: opening card, then the trailer at 16:9 with the text in the '
                                       'bands (Mohammad, 1 Dec 2026)')
-    job['showcase_bg'] = 'flat'
+    job['showcase_bg'] = 'blur'                  # a blurred copy of the clip behind the window (Mohammad, 3 Dec 2026)
     job['showcase_rows'] = 3
     if job.get('spoken'):
         job['story_blocks'] = True
