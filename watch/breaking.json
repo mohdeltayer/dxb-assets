@@ -1,10 +1,33 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-03T15:20:19Z",
- "seq": 1181,
+ "generated_at": "2026-12-03T15:30:18Z",
+ "seq": 1182,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 30086,
+   "source": "PlayStation (YouTube)",
+   "source_kind": "youtube",
+   "title": "Dragon Quest Monsters: The Withered World - Launch Trailer | PS5 Games",
+   "url": "https://www.youtube.com/watch?v=pmfrYSqRf6s",
+   "published": "2026-12-03T15:15Z",
+   "first_seen": "2026-12-03T15:30:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i1.ytimg.com/vi/pmfrYSqRf6s/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=pmfrYSqRf6s"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1182
+  }
+ ],
+ "recent": [
   {
    "id": 30073,
    "source": "Xbox (YouTube)",
@@ -25,9 +48,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1181
-  }
- ],
- "recent": [
+  },
   {
    "id": 30060,
    "source": "PlayStation (YouTube)",
@@ -865,7 +886,7 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-03T15:20:14Z",
+  "last_poll_at": "2026-12-03T15:30:14Z",
   "sources_enabled": 101,
   "sources_ok": 100,
   "sources_failing": 0,
