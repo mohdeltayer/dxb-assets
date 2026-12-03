@@ -1,0 +1,12 @@
+{"story": "2026-12-03-nakwon-last-paradise-game-awards-trailer-dec-10-steam",
+ "out": "cards/2026-12/nakwon-last-paradise-game-awards-trailer-dec-10-steam-reel-v1.mp4",
+ "verdict": "fix",
+ "reason": "factual_error",
+ "fix": "Opening card kicker reads «موعد الإصدار» over «في 10 ديسمبر», which says the game releases on 10 Dec; the source only says a new trailer shows at The Game Awards on 10 Dec. Change the opener kind text to «عرض جديد».",
+ "job_patch": {"opener": {"auto": true, "text": "عرض جديد"}},
+ "reasons": [
+  "headline «إعلان جديد في 10 ديسمبر», the lines (trailer on main stage at The Game Awards, 10 Dec 4:30 PM PT, playtest date announced with it, Nexon multiplayer zombie survival in urban South Korea) and the credit are true against the Steam announcement",
+  "opening card «موعد الإصدار» is false: 10 Dec is a trailer date, not a release date",
+  "clear to an Arab reader otherwise; no graphic content"
+ ],
+ "at": "2026-12-03T03:39:00Z", "by": "director-p2"}
