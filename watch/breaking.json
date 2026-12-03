@@ -1,10 +1,54 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-03T17:10:18Z",
- "seq": 1191,
+ "generated_at": "2026-12-03T17:20:05Z",
+ "seq": 1192,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 30249,
+   "source": "PlayStation (YouTube)",
+   "source_kind": "youtube",
+   "title": "Overwatch - \"Shot in the Dark\" Hudson Hero Trailer | PS5 & PS4 Games",
+   "url": "https://www.youtube.com/watch?v=iDUx9eUS1ps",
+   "published": "2026-12-03T17:15Z",
+   "first_seen": "2026-12-03T17:20:04Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i2.ytimg.com/vi/iDUx9eUS1ps/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=iDUx9eUS1ps"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1192
+  },
+  {
+   "id": 30250,
+   "source": "PlayStation (YouTube)",
+   "source_kind": "youtube",
+   "title": "Sea of Solitude: The Director’s Cut - Announcement Trailer | PS5 Games",
+   "url": "https://www.youtube.com/watch?v=n47KzTYzshE",
+   "published": "2026-12-03T17:00Z",
+   "first_seen": "2026-12-03T17:20:04Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i3.ytimg.com/vi/n47KzTYzshE/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=n47KzTYzshE"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1192
+  }
+ ],
+ "recent": [
   {
    "id": 30233,
    "source": "Nintendo US",
@@ -16,9 +60,7 @@
    "media": [],
    "breaking_source": true,
    "breaking_seq": 1191
-  }
- ],
- "recent": [
+  },
   {
    "id": 30212,
    "source": "Xbox Wire",
@@ -949,32 +991,11 @@
    "media": [],
    "breaking_source": true,
    "breaking_seq": 1132
-  },
-  {
-   "id": 29109,
-   "source": "PlayStation (YouTube)",
-   "source_kind": "youtube",
-   "title": "State of Decay 3 - Community is Survival Trailer | PS5 Games",
-   "url": "https://www.youtube.com/watch?v=xG8AOhaPNBc",
-   "published": "2026-12-02T17:00Z",
-   "first_seen": "2026-12-02T17:15:04Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i1.ytimg.com/vi/xG8AOhaPNBc/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=xG8AOhaPNBc"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1131
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-03T17:10:14Z",
+  "last_poll_at": "2026-12-03T17:20:04Z",
   "sources_enabled": 101,
   "sources_ok": 100,
   "sources_failing": 0,
