@@ -1,10 +1,33 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-03T16:05:10Z",
- "seq": 1186,
+ "generated_at": "2026-12-03T16:15:08Z",
+ "seq": 1187,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 30156,
+   "source": "PlayStation (YouTube)",
+   "source_kind": "youtube",
+   "title": "Zero Hour - Launch Trailer | PS5 Games",
+   "url": "https://www.youtube.com/watch?v=2e2B1vMmgtU",
+   "published": "2026-12-03T16:00Z",
+   "first_seen": "2026-12-03T16:15:04Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i3.ytimg.com/vi/2e2B1vMmgtU/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=2e2B1vMmgtU"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1187
+  }
+ ],
+ "recent": [
   {
    "id": 30123,
    "source": "Bungie",
@@ -16,9 +39,7 @@
    "media": [],
    "breaking_source": true,
    "breaking_seq": 1186
-  }
- ],
- "recent": [
+  },
   {
    "id": 30122,
    "source": "PlayStation (YouTube)",
@@ -912,74 +933,13 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1128
-  },
-  {
-   "id": 29036,
-   "source": "Nintendo US",
-   "source_kind": "page",
-   "title": "12/02/26 Show a passion for fashion with new features announced for Pokémon Pokopia Expansion Pass—Part 2: Dazzling Decorations Today, The Pokémon Company group",
-   "url": "https://www.nintendo.com/us/whatsnew/show-a-passion-for-fashion-with-new-features-announced-for-pokemon-pokopia-expansion-pass-part-2-dazzling-decorations/",
-   "published": null,
-   "first_seen": "2026-12-02T16:10:04Z",
-   "media": [],
-   "breaking_source": true,
-   "breaking_seq": 1127
-  },
-  {
-   "id": 29020,
-   "source": "Bungie",
-   "source_kind": "official",
-   "title": "The Future of Extraction Mode",
-   "url": "https://www.bungie.net/7/en/News/Article/future_of_extraction_mode",
-   "published": "2026-12-02T16:00Z",
-   "first_seen": "2026-12-02T16:05:14Z",
-   "media": [],
-   "breaking_source": true,
-   "breaking_seq": 1126
-  },
-  {
-   "id": 29019,
-   "source": "PlayStation Blog",
-   "source_kind": "official",
-   "title": "UFC 6 Pride FC Expansion gameplay details revealed, out December 11",
-   "url": "https://blog.playstation.com/2026/12/02/ufc-6-pride-fc-expansion-gameplay-details-revealed-out-december-11/",
-   "published": "2026-12-02T16:00Z",
-   "first_seen": "2026-12-02T16:05:14Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://live.staticflickr.com/65535/55684956146_fa4cb9b275_k.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://live.staticflickr.com/65535/55685357595_231a7f71ad_k.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://live.staticflickr.com/65535/55685128354_09391ba55f_k.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://live.staticflickr.com/65535/55683956732_dea7b15495_k.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://live.staticflickr.com/65535/55685357555_fc59a747e8_k.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://live.staticflickr.com/65535/55685128349_eb53a3e2cd_k.jpg"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1126
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-03T16:05:06Z",
+  "last_poll_at": "2026-12-03T16:15:04Z",
   "sources_enabled": 101,
-  "sources_ok": 101,
+  "sources_ok": 100,
   "sources_failing": 0,
   "failed": []
  }
