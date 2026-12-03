@@ -1115,6 +1115,7 @@ def respread(job):
 
 
 VIDEO_EXT = ('.mp4', '.mov', '.mkv', '.webm', '.m4v')
+FRAME_PICK_SECS = 90.0      # wall clock for the trailer-shot search; past it shots stay as they are (renders run near 15 min)
 
 
 def _src_wh(path):
@@ -1146,7 +1147,6 @@ def frame_pick(job):
     if not idx:
         return []
     whole = job.get('layout') == 'showcase'     # the new layout: the trailer at its own width, our text in the bands
-    head = FP.mask_boxes([(96, reel.HEAD_TOP - 40, 910, reel.HEAD_TOP + 420)])
     lines = FP.mask_boxes([(96, 1120, 910, 1480)])
     both = FP.mask_boxes([(96, reel.HEAD_TOP - 40, 910, reel.HEAD_TOP + 420), (96, 1120, 910, 1480)])
     tmp = tempfile.mkdtemp(prefix='framepick-')
@@ -1188,6 +1188,7 @@ def frame_pick(job):
         return best[0][0], best[0][1], best[1], best[2]
 
     changed = []
+    t_end = time.time() + FRAME_PICK_SECS
     try:
         firsts = {}
         for i in idx:
@@ -1198,71 +1199,91 @@ def frame_pick(job):
         taken = {}
         for i in idx:
             taken.setdefault(shots[i][0], []).append((float(shots[i][1]), float(shots[i][1]) + float(shots[i][2])))
-        for i in idx:
+        state, failing = {}, []
+        for i in idx:                           # pass 1: judge every shot; move a 9:16 window on the same moment
             sh = shots[i]
-            f, st, d = sh[0], float(sh[1]), float(sh[2])
-            frames = firsts[i]
-            if not frames:
+            if not firsts[i]:
                 continue
-            ok, score, vs, fo = verdict(frames, f, i, None if whole else fo_of(sh))
+            ok, score, vs, fo = verdict(firsts[i], sh[0], i, None if whole else fo_of(sh))
             note = None
             if ok and not whole and abs(fo - fo_of(sh)) > 0.01:
                 sh[3:] = [round(fo, 3)]
                 note = f'window moved to focus {fo:.2f}'
-            elif not ok and FP.budget_left():
-                why = '; '.join(sorted({w for v in vs for w in v['why']}))
-                best = None
-                seen = {'files': 0, 'moments': 0, 'reasons': {}}
-                for g in [f] + [v for v in vids if v != f]:
-                    dur = _video_dur(C.U + g) or 0.0
-                    r = (__import__('autoshots').READ.get(g) or {})
-                    lo = float(r.get('picture_start') or 0.0) + 0.3
-                    hi = dur - min(TAIL_SKIP, dur * 0.12) - d
-                    if hi <= lo:
-                        continue
-                    cands = [lo + (hi - lo) * k / 23 for k in range(24)]
-                    cands = [c for c in cands if all(min(c + d, y) - max(c, x) <= 0 for x, y in taken.get(g, []))
-                             and not (B_ and B_.hit(job, g, c, d))]
-                    cands.sort(key=lambda c: abs(c - st) if g == f else 0)
-                    cands = cands[:12]
-                    mids = [(c, grab(g, c + d * 0.4)) for c in cands]
-                    mids = [(c, p) for c, p in mids if p]
-                    FP.detect([p for _, p in mids])
-                    ranked = []
-                    seen['files'] += 1
-                    for c, p in mids:
-                        ok1, sc1, vs1, fo1 = verdict([p], g, i, None if whole else 0.5)
-                        seen['moments'] += 1
-                        if ok1:
-                            ranked.append((sc1, c, fo1))
-                        for w in vs1[0]['why'] if vs1 else []:
-                            k_ = w.split(':')[0].split(' (')[0]
-                            seen['reasons'][k_] = seen['reasons'].get(k_, 0) + 1
-                    ranked.sort(reverse=True)
-                    for sc1, c, fo1 in ranked[:3]:          # confirm on a second frame of the stretch
-                        p2 = [q for q in (grab(g, c + min(0.6, d * 0.25)), grab(g, c + d * 0.8)) if q]
-                        FP.detect(p2)
-                        ok2, sc2, vs2, fo2 = verdict(p2, g, i, fo1)
-                        if ok2:
-                            best = (g, round(c, 2), fo2, vs2, p2)
-                            break
-                    if best or not FP.budget_left():
-                        break
-                if best:
-                    g, c, fo2, vs, frames = best
-                    taken[f] = [x for x in taken.get(f, []) if abs(x[0] - st) > 0.01]
-                    taken.setdefault(g, []).append((c, c + d))
-                    sh[0], sh[1] = g, c
-                    if not whole:
-                        sh[3:] = [round(fo2, 3)]
-                    for key in ('cut_ok', 'drift_ok'):
-                        job.setdefault(key, []).append([g, c, 'frame selection moved the shot (3 Dec 2026)'])
-                    note = f'moved to {g} at {c} s ({why})'
-                    ok = True
-                else:
-                    SG_.warn('frames', f'shot {i}: {f} at {st} s: {why}; no clean moment found in {seen["moments"]} '
-                             f'moments of {seen["files"]} files ({seen["reasons"]}), kept')
-                    note = f'kept: {why}'
+            state[i] = [ok, vs, firsts[i], note]
+            if not ok:
+                failing.append(i)
+        cands = {}                              # pass 2: candidate moments for every failing shot, judged in one batch
+        for i in failing:
+            if time.time() > t_end or not FP.budget_left():
+                break
+            sh = shots[i]
+            f, st, d = sh[0], float(sh[1]), float(sh[2])
+            for g in [f] + [v for v in vids if v != f]:
+                dur = _video_dur(g)
+                r = (__import__('autoshots').READ.get(g) or {})
+                lo = float(r.get('picture_start') or 0.0) + 0.3
+                hi = dur - min(TAIL_SKIP, dur * 0.12) - d
+                if hi <= lo:
+                    continue
+                grid = [lo + (hi - lo) * k / 23 for k in range(24)]
+                grid = [c for c in grid if all(min(c + d, y) - max(c, x) <= 0 for x, y in taken.get(g, []))
+                        and not (B_ and B_.hit(job, g, c, d))]
+                grid.sort(key=lambda c: abs(c - st) if g == f else 0)
+                for c in grid[:6 if g == f else 3]:
+                    p = grab(g, c + d * 0.4)
+                    if p:
+                        cands.setdefault(i, []).append((g, c, p))
+                if len(cands.get(i, [])) >= 12:
+                    break
+        FP.detect([p for cs in cands.values() for _, _, p in cs])
+        confirm = {}
+        for i, cs in cands.items():
+            ranked = []
+            for g, c, p in cs:
+                ok1, sc1, _, fo1 = verdict([p], g, i, None if whole else 0.5)
+                if ok1:
+                    ranked.append((sc1, g, c, fo1))
+            ranked.sort(key=lambda r: -r[0])
+            confirm[i] = []
+            for sc1, g, c, fo1 in ranked[:3]:
+                d = float(shots[i][2])
+                ps = [q for q in (grab(g, c + min(0.6, d * 0.25)), grab(g, c + d * 0.8)) if q]
+                confirm[i].append((g, c, fo1, ps))
+            state[i].append(sum(1 for _ in cs))
+        FP.detect([q for rows_ in confirm.values() for *_, ps in rows_ for q in ps])
+        for i in failing:
+            sh = shots[i]
+            f, st, d = sh[0], float(sh[1]), float(sh[2])
+            ok, vs, frames, note = state[i][:4]
+            why = '; '.join(sorted({w for v in vs for w in v['why']}))
+            best = None
+            for g, c, fo1, ps in confirm.get(i, []):
+                if not ps or any(min(c + d, y) - max(c, x) > 0 for x, y in taken.get(g, [])):
+                    continue
+                ok2, _, vs2, fo2 = verdict(ps, g, i, fo1)
+                if ok2:
+                    best = (g, round(c, 2), fo2, vs2, ps)
+                    break
+            if best:
+                g, c, fo2, vs, frames = best
+                taken[f] = [x for x in taken.get(f, []) if abs(x[0] - st) > 0.01]
+                taken.setdefault(g, []).append((c, c + d))
+                sh[0], sh[1] = g, c
+                if not whole:
+                    sh[3:] = [round(fo2, 3)]
+                for key in ('cut_ok', 'drift_ok'):
+                    job.setdefault(key, []).append([g, c, 'frame selection moved the shot (3 Dec 2026)'])
+                note, ok = f'moved to {g} at {c} s ({why})', True
+            else:
+                n_ = len(cands.get(i, []))
+                SG_.warn('frames', f'shot {i}: {f} at {st} s: {why}; no clean moment among {n_} candidates, kept')
+                note = f'kept: {why}'
+            state[i][:4] = [ok, vs, frames, note]
+        for i in idx:
+            if i not in state:
+                continue
+            ok, vs, frames, note = state[i][:4]
+            sh = shots[i]
             if note:
                 changed.append(f'shot {i}: {note}')
                 SG_.ladder('picture', i, 'frames', note)

@@ -244,6 +244,14 @@ def card_png(job, opt, path, strength=1.0):
         print(f'opener: {e}; the headline takes its place', flush=True)
         hook = str(job['headline']).strip()
         hl, hsz = hook_lines(hook, probe, room)
+    try:                                            # a hook line opening on a Latin word or digit: the headline
+        reel.rtl_starts(hl, 'opener')              # (Marathon, 3 Dec 2026: «Marathon مجانية للجميع» left no card)
+    except ValueError as e:
+        if not job.get('headline') or hook == str(job['headline']).strip():
+            raise
+        print(f'opener: {e}; the headline takes its place', flush=True)
+        hook = str(job['headline']).strip()
+        hl, hsz = hook_lines(hook, probe, room)
     g = game_text(job)                              # the hook exactly as the story supplies it, nothing joined to it
     if g and g.lower() not in hook.lower() and (job.get('game') or '').lower() not in hook.lower():   # (Mohammad, 3 Dec)
         print(f'opener: the hook does not name the game ({g}); shown as supplied', flush=True)
@@ -353,6 +361,8 @@ def build(job, upath, video, resolved=None):
         for i, sh in enumerate(shots[:6]):
             src = os.path.abspath(video) if sh[0] == '__reel__' else os.path.join(upath, sh[0])
             still = src.lower().endswith(('.jpg', '.jpeg', '.png', '.webp'))
+            if len(cands) >= 10:                    # at most ten candidate frames (render time)
+                break
             for dt in ((0.0,) if still else (0.5, 1.5, 3.0) if sh[0] != '__reel__' else (0.0,)):
                 if not still and sh[1] is not None and len(sh) > 2 and dt > float(sh[2] or 0) - 0.2:
                     continue

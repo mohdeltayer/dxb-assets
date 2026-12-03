@@ -27,7 +27,6 @@ import os
 import re
 import subprocess
 import sys
-import tempfile
 import time
 
 from PIL import Image, ImageDraw, ImageFilter, ImageStat
@@ -40,10 +39,10 @@ TEXT_CONF = 70           # tesseract confidence for a source word (reel._words u
 TEXT_CONF_2 = 55         # the second, inverted pass
 TEXT_LETTERS = 3         # a word of three letters or more; single glyphs and textures are not text
 CELLS = (9, 16)          # the window split in cells across and down, to measure empty area
-FLAT_STD = 7.0           # a cell this flat (luma spread) is wall, sky, ground, fog or a flat card
-FLAT_MAX = 0.55          # no subject and more than this share flat: mostly empty
+FLAT_STD = 5.0           # a cell this flat (luma spread) is wall, sky, ground, fog or a flat card
+FLAT_MAX = 0.65          # no subject and more than this share flat: mostly empty
 FLAT_MAX_SUBJECT = 0.80  # a subject but this much flat around it: still mostly empty
-DARK = 24                # mean luma under this is black (a fade, a loading screen)
+DARK = 16                # mean luma under this is black (a fade, a loading screen)
 SUBJECT_MIN = 0.012      # a figure box of at least this share of the window counts as the subject
 FACE_MIN = 0.04          # a face this tall (share of the window height) counts as a face
 EDGE = 0.006             # how far past an edge of the window a box may run and still be whole
@@ -272,11 +271,12 @@ def judge(path, win=(0.0, 0.0, 1.0, 1.0), mask=None, sides='lrtb', text=True):
     crop = im.crop((round(win[0] * W), round(win[1] * H), round(win[2] * W), round(win[3] * H)))
     why = []
     flat, luma = _flat(crop)
-    if luma < DARK:
-        why.append('black')
+    dark = luma < DARK                           # black counts only with nothing to see in it (noir trailers)
     det = detect([path])[0]
     warea = _area(win)
     text = [w for w, *b in words(path) if _inter(b, win) > 0.5 * _area(b)] if text else []
+    if len(set(w.lower() for w in text)) < 2 and not any(len(w) >= 6 for w in text):
+        text = []                                # one short word is texture read as letters ('File', 'thy', 'Wiese')
     read = [b for _, *b in words(path)] if text is not False else []
     text += [] if text is False else ['[text]' for b in det.get('text', []) if _inter(b, win) > 0.5 * _area(b)
              and (b[3] <= TEXT_BANDS[0] or b[1] >= TEXT_BANDS[1] or any(_inter(b, r) > 0 for r in read))]
@@ -290,6 +290,8 @@ def judge(path, win=(0.0, 0.0, 1.0, 1.0), mask=None, sides='lrtb', text=True):
     figs = [b[:4] for b in det['boxes'] if _inter(b[:4], win) > 0.3 * _area(b[:4]) and _area(b[:4]) / warea >= SUBJECT_MIN]
     fig = max(figs, key=_area) if figs else None
     subject = 'face' if face else 'figure' if fig else None
+    if dark and not subject:
+        why.append('black')
     if not subject and flat > FLAT_MAX:
         why.append(f'no clear subject ({flat:.0%} empty)')
     elif subject and flat > FLAT_MAX_SUBJECT:
@@ -401,7 +403,6 @@ def sheet(entries, out, w=270):
     framed in red with its reason; a pass in azure."""
     if not entries:
         return None
-    from fast_ar import F  # noqa: F401  (Dubai when present; the labels are Latin and digits, so the default is fine)
     cols = min(6, len(entries))
     th = max(t.height for _, t, _ in entries)
     rows = (len(entries) + cols - 1) // cols
