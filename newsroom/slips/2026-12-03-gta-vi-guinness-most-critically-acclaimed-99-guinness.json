@@ -1,14 +1,36 @@
 {
  "id": "2026-12-03-gta-vi-guinness-most-critically-acclaimed-99-guinness",
- "state": "failed",
- "problems": [
-  "grammar_review missing: run the arabic-grammar-review stage on headline, spoken (the lines are cut from it), credit, instagram, x and threads, apply every required edit to the slip, then record \"grammar_review\": {\"by\": \"arabic-grammar-review\", \"at\": \"<ISO time>\", \"required_edits\": <n applied>, \"texts_sha\": \"<python3 templates/slip.py grammar-sha <slip>>\"}"
- ],
+ "state": "built",
+ "problems": [],
  "flags": [
-  "slip texts fixed mechanically: headline, spoken"
+  "slip texts fixed mechanically: headline, spoken",
+  "name not in names-ar: «موسوعة غينيس (Guinness World Records)» (credit); add it there as Proposed",
+  "text fixed mechanically: spoken: names not in names-ar written in Latin: Guinness World Records; lines: «Ocarina» moved down so the line opens on an Arabic word; lines: «Ocarina» moved down so the line opens on an Arabic word; line 5: the Arabic word «اللعبة» moved to the front of the line",
+  "warning: text: line 5: on screen 4.2 s of the 4.6 s it needs: add 0.4 s of related footage to its shots, shorten it, or move it",
+  "warning: text: line 1: «Guinness World Records» is not in newsroom/names-ar.md: add it there (Arabic form agreed) before the render, or, for a game, write it in Latin letters only",
+  "warning: text: line 1: these words are not in the paragraph: للأرقام القياسية Guinness World Records; the lines, read in order, are the spoken paragraph (a word may be left out, none added): rewrite the line from the paragraph, or the paragraph to carry it",
+  "warning: text: line 5: these words come earlier in the paragraph than the line before: of; the lines, read in order, are the spoken paragraph (a word may be left out, none added): rewrite the line from the paragraph, or the paragraph to carry it",
+  "ledger: earlier stories on this game: 2026-12-02-gta-vi-best-selling-physical-game-us-2026-ign-me, 2026-12-02-gta-vi-licensed-music-cost-ankler-v2, 2026-12-02-gta-vi-licensed-music-cost-ankler, the-game-awards-2026-nominees-live-nov-17-20261114, weekly-releases-nov-9-13-list (an update or a duplicate? the editor decides)"
  ],
- "at": "2026-12-03T04:09:50Z",
- "run": "47033089197",
+ "at": "2026-12-03T04:15:38Z",
+ "footage": {
+  "name": "gta6-launch-master.mp4",
+  "width": null,
+  "height": null,
+  "fps": null,
+  "mbps": null,
+  "rows": null,
+  "duration": null,
+  "decode_clean": true
+ },
+ "names_to_review": [
+  "Guinness World Records"
+ ],
+ "job": "jobs/live/gta-vi-guinness-most-critically-acclaimed-99-guinness.json",
+ "story": "newsroom/stories/2026-12-03-gta-vi-guinness-most-critically-acclaimed-99-guinness.json",
+ "lines": 6,
+ "shots": 16,
+ "run": "47033841545",
  "lane": "live",
- "build_secs": 24
+ "build_secs": 20
 }
