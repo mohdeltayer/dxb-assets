@@ -429,3 +429,5 @@ the full Arabic then Latin form. Add a row when a long name first needs one.
 | Jin Haganeya (鋼屋ジン) | جين هاغانيا | كاتب القصة، كاتب Demonbane | Added 1 Dec 2026; flagged for Mohammad |
 | soulslike | سولزلايك | term | Added 1 Dec 2026; flagged for Mohammad |
 | Nexon (NAKWON: LAST PARADISE publisher) | نيكسون | Proposed 3 Dec 2026 (NAKWON TGA trailer Reel; «شركة نيكسون (Nexon)» at first mention) |
+| CFK (Shikhondo: Blue Pieta publisher) | سي إف كي (CFK) | Proposed 3 Dec 2026 (role word الناشرة at first mention; Latin in brackets at first mention) |
+| DeerFarm (Shikhondo: Blue Pieta developer, Korean studio) | ديرفارم (DeerFarm) | Proposed 3 Dec 2026 (استوديو ديرفارم (DeerFarm) at first mention) |
