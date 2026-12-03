@@ -1,26 +1,49 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-03T09:15:20Z",
- "seq": 1162,
+ "generated_at": "2026-12-03T09:30:08Z",
+ "seq": 1163,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
   {
-   "id": 29676,
+   "id": 29686,
    "source": "PlayStation (YouTube)",
    "source_kind": "youtube",
-   "title": "Rayman Legends Retold - Launch Trailer | PS5 Games",
-   "url": "https://www.youtube.com/watch?v=_SgI95vXWag",
+   "title": "Edge of Memories - Launch Trailer | PS5 Games",
+   "url": "https://www.youtube.com/watch?v=B02HG0m8AzM",
+   "published": "2026-12-03T09:15Z",
+   "first_seen": "2026-12-03T09:30:07Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i3.ytimg.com/vi/B02HG0m8AzM/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=B02HG0m8AzM"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1163
+  }
+ ],
+ "recent": [
+  {
+   "id": 29678,
+   "source": "Xbox (YouTube)",
+   "source_kind": "youtube",
+   "title": "Rayman Legends Retold - Launch Trailer",
+   "url": "https://www.youtube.com/watch?v=rH7E2u1DYbI",
    "published": "2026-12-03T09:00Z",
    "first_seen": "2026-12-03T09:15:14Z",
    "media": [
     {
      "type": "image",
-     "url": "https://i4.ytimg.com/vi/_SgI95vXWag/hqdefault.jpg"
+     "url": "https://i3.ytimg.com/vi/rH7E2u1DYbI/hqdefault.jpg"
     },
     {
      "type": "video",
-     "url": "https://www.youtube.com/watch?v=_SgI95vXWag"
+     "url": "https://www.youtube.com/watch?v=rH7E2u1DYbI"
     }
    ],
    "breaking_source": true,
@@ -48,28 +71,26 @@
    "breaking_seq": 1162
   },
   {
-   "id": 29678,
-   "source": "Xbox (YouTube)",
+   "id": 29676,
+   "source": "PlayStation (YouTube)",
    "source_kind": "youtube",
-   "title": "Rayman Legends Retold - Launch Trailer",
-   "url": "https://www.youtube.com/watch?v=rH7E2u1DYbI",
+   "title": "Rayman Legends Retold - Launch Trailer | PS5 Games",
+   "url": "https://www.youtube.com/watch?v=_SgI95vXWag",
    "published": "2026-12-03T09:00Z",
    "first_seen": "2026-12-03T09:15:14Z",
    "media": [
     {
      "type": "image",
-     "url": "https://i3.ytimg.com/vi/rH7E2u1DYbI/hqdefault.jpg"
+     "url": "https://i4.ytimg.com/vi/_SgI95vXWag/hqdefault.jpg"
     },
     {
      "type": "video",
-     "url": "https://www.youtube.com/watch?v=rH7E2u1DYbI"
+     "url": "https://www.youtube.com/watch?v=_SgI95vXWag"
     }
    ],
    "breaking_source": true,
    "breaking_seq": 1162
-  }
- ],
- "recent": [
+  },
   {
    "id": 29540,
    "source": "PlayStation (YouTube)",
@@ -712,7 +733,7 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-03T09:15:14Z",
+  "last_poll_at": "2026-12-03T09:30:07Z",
   "sources_enabled": 101,
   "sources_ok": 100,
   "sources_failing": 0,
