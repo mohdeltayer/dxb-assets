@@ -1114,6 +1114,203 @@ def respread(job):
     return out
 
 
+VIDEO_EXT = ('.mp4', '.mov', '.mkv', '.webm', '.m4v')
+FRAME_PICK_SECS = 60.0      # wall clock for the trailer-shot search; past it shots stay as they are (renders run near 15 min)
+
+
+def _src_wh(path):
+    from PIL import Image
+    if path.lower().endswith(VIDEO_EXT):
+        return reel._src_size(path)
+    return Image.open(path).size
+
+
+def frame_pick(job):
+    """Image and scene selection on every trailer shot (Mohammad, 3 Dec 2026). Two frames of each footage shot are
+    judged as the Reel shows them (the 16:9 picture whole in the new layout, else the 9:16 crop at the shot's focus,
+    under the headline and line areas): a clear subject, no source text, the face or figure whole and clear of our text.
+    Autofix, never a refusal: a failing shot first moves its 9:16 window across the same moment, then moves to the best
+    clean moment of its file (then of the job's other footage), ranked by the same rules instead of fixed times; with
+    none, it stays, with a warning. Chosen frames go on the frames sheet (framepick.ENTRIES)."""
+    import tempfile
+    import framepick as FP
+    import softgate as SG_
+    try:
+        import blocked as B_
+    except Exception:                           # noqa: BLE001
+        B_ = None
+    shots = job.get('shots') or []
+    vids = [it['file'] for it in job.get('footage') or [] if str(it.get('file', '')).lower().endswith(VIDEO_EXT)
+            and os.path.exists(C.U + it['file'])]
+    idx = [i for i, sh in enumerate(shots) if isinstance(sh, list) and len(sh) > 2 and sh[0] in vids
+           and isinstance(sh[1], (int, float))]
+    if not idx:
+        return []
+    whole = job.get('layout') == 'showcase'     # the new layout: the trailer at its own width, our text in the bands
+    lines = FP.mask_boxes([(96, 1120, 910, 1480)])
+    both = FP.mask_boxes([(96, reel.HEAD_TOP - 40, 910, reel.HEAD_TOP + 420), (96, 1120, 910, 1480)])
+    tmp = tempfile.mkdtemp(prefix='framepick-')
+    n = [0]
+
+    def grab(f, t):
+        n[0] += 1
+        return FP.video_frame(C.U + f, t, os.path.join(tmp, f'f{n[0]}.png'), width=1280)
+
+    def ww_of(f):
+        w, h = _src_wh(C.U + f)
+        return min(1.0, h * reel.W / reel.H / w)
+
+    def fo_of(sh):
+        fo = sh[3] if len(sh) > 3 else None
+        if isinstance(fo, (int, float)):
+            return float(fo)
+        if isinstance(fo, list) and fo and isinstance(fo[0], (list, tuple)) and len(fo[0]) > 1:
+            return float(fo[0][1])
+        return 0.5
+
+    def verdict(frames, f, i, focus=None):
+        """(ok, score, verdicts, focus) for the shot's frames; in 9:16, the focus that passes every frame best."""
+        mask = None if whole else (both if i == 0 else lines)
+        if whole:
+            vs = [FP.judge(p, (0.0, 0.0, 1.0, 1.0), None, sides='') for p in frames]
+            return all(v['ok'] for v in vs), sum(v['score'] for v in vs), vs, focus
+        ww = ww_of(f)
+        tries = [focus if focus is not None else 0.5] + [k / 10 for k in range(11)]
+        best = None
+        for fo in tries:
+            x0 = (1 - ww) * fo
+            vs = [FP.judge(p, (x0, 0.0, x0 + ww, 1.0), mask, sides='lr') for p in frames]
+            key = (all(v['ok'] for v in vs), sum(v['score'] for v in vs) - (0.3 * abs(fo - focus) if focus is not None else 0))
+            if best is None or key > best[0]:
+                best = (key, vs, fo)
+            if key[0] and fo == tries[0]:
+                break
+        return best[0][0], best[0][1], best[1], best[2]
+
+    changed = []
+    t_end = time.time() + FRAME_PICK_SECS
+    try:
+        firsts = {}
+        for i in idx:
+            sh = shots[i]
+            st, d = float(sh[1]), float(sh[2])
+            firsts[i] = [p for p in (grab(sh[0], st + min(0.6, d * 0.25)), grab(sh[0], st + d * 0.6)) if p]
+        FP.detect([p for ps in firsts.values() for p in ps])       # one detector pass for every frame
+        taken = {}
+        for i in idx:
+            taken.setdefault(shots[i][0], []).append((float(shots[i][1]), float(shots[i][1]) + float(shots[i][2])))
+        state, failing = {}, []
+        for i in idx:                           # pass 1: judge every shot; move a 9:16 window on the same moment
+            sh = shots[i]
+            if not firsts[i]:
+                continue
+            ok, score, vs, fo = verdict(firsts[i], sh[0], i, None if whole else fo_of(sh))
+            note = None
+            if ok and not whole and abs(fo - fo_of(sh)) > 0.01:
+                sh[3:] = [round(fo, 3)]
+                note = f'window moved to focus {fo:.2f}'
+            state[i] = [ok, vs, firsts[i], note]
+            if not ok:
+                failing.append(i)
+        cands = {}                              # pass 2: candidate moments for every failing shot, judged in one batch
+        for i in failing[:6]:                   # six failing shots at most get a search (render time)
+            if time.time() > t_end or not FP.budget_left():
+                break
+            sh = shots[i]
+            f, st, d = sh[0], float(sh[1]), float(sh[2])
+            for g in [f] + [v for v in vids if v != f]:
+                dur = _video_dur(g)
+                r = (__import__('autoshots').READ.get(g) or {})
+                lo = float(r.get('picture_start') or 0.0) + 0.3
+                hi = dur - min(TAIL_SKIP, dur * 0.12) - d
+                if hi <= lo:
+                    continue
+                grid = [lo + (hi - lo) * k / 23 for k in range(24)]
+                grid = [c for c in grid if all(min(c + d, y) - max(c, x) <= 0 for x, y in taken.get(g, []))
+                        and not (B_ and B_.hit(job, g, c, d))]
+                grid.sort(key=lambda c: abs(c - st) if g == f else 0)
+                for c in grid[:4 if g == f else 2]:
+                    p = grab(g, c + d * 0.4)
+                    if p:
+                        cands.setdefault(i, []).append((g, c, p))
+                if len(cands.get(i, [])) >= 8:
+                    break
+        if time.time() > t_end:
+            cands = {}
+        FP.detect([p for cs in cands.values() for _, _, p in cs])
+        confirm = {}
+        for i, cs in cands.items():
+            if time.time() > t_end:
+                break
+            ranked = []
+            for g, c, p in cs:
+                ok1, sc1, _, fo1 = verdict([p], g, i, None if whole else 0.5)
+                if ok1:
+                    ranked.append((sc1, g, c, fo1))
+            ranked.sort(key=lambda r: -r[0])
+            confirm[i] = []
+            for sc1, g, c, fo1 in ranked[:3]:
+                d = float(shots[i][2])
+                ps = [q for q in (grab(g, c + min(0.6, d * 0.25)), grab(g, c + d * 0.8)) if q]
+                confirm[i].append((g, c, fo1, ps))
+            state[i].append(sum(1 for _ in cs))
+        if time.time() > t_end:
+            confirm = {}
+        FP.detect([q for rows_ in confirm.values() for *_, ps in rows_ for q in ps])
+        for i in failing:
+            sh = shots[i]
+            f, st, d = sh[0], float(sh[1]), float(sh[2])
+            ok, vs, frames, note = state[i][:4]
+            why = '; '.join(sorted({w for v in vs for w in v['why']}))
+            best = None
+            for g, c, fo1, ps in confirm.get(i, []):
+                if not ps or any(min(c + d, y) - max(c, x) > 0 for x, y in taken.get(g, [])):
+                    continue
+                ok2, _, vs2, fo2 = verdict(ps, g, i, fo1)
+                if ok2:
+                    best = (g, round(c, 2), fo2, vs2, ps)
+                    break
+            if best:
+                g, c, fo2, vs, frames = best
+                taken[f] = [x for x in taken.get(f, []) if abs(x[0] - st) > 0.01]
+                taken.setdefault(g, []).append((c, c + d))
+                sh[0], sh[1] = g, c
+                if not whole:
+                    sh[3:] = [round(fo2, 3)]
+                for key in ('cut_ok', 'drift_ok'):
+                    job.setdefault(key, []).append([g, c, 'frame selection moved the shot (3 Dec 2026)'])
+                note, ok = f'moved to {g} at {c} s ({why})', True
+            else:
+                n_ = len(cands.get(i, []))
+                SG_.warn('frames', f'shot {i}: {f} at {st} s: {why}; no clean moment among {n_} candidates, kept')
+                note = f'kept: {why}'
+            state[i][:4] = [ok, vs, frames, note]
+        for i in idx:
+            if i not in state:
+                continue
+            ok, vs, frames, note = state[i][:4]
+            sh = shots[i]
+            if note:
+                changed.append(f'shot {i}: {note}')
+                SG_.ladder('picture', i, 'frames', note)
+            win = (0.0, 0.0, 1.0, 1.0)
+            if not whole:
+                ww = ww_of(sh[0]); fo = fo_of(sh); win = ((1 - ww) * fo, 0.0, (1 - ww) * fo + ww, 1.0)
+            v = dict(vs[0]) if vs else {'ok': ok, 'why': []}
+            v['ok'] = ok
+            if ok and job.get('game'):          # rule 6: a clean trailer moment is remembered for the game
+                url = next((it.get('url') for it in job.get('footage') or [] if it.get('file') == sh[0]), None)
+                if url:
+                    FP.remember(job['game'], {'kind': 'trailer', 'url': url, 't': float(sh[1]),
+                                              'focus': None if whole else round(fo_of(sh), 3)})
+            FP.ENTRIES.append((f'shot {i} {os.path.basename(sh[0])[:18]} {float(sh[1]):.1f}s', FP.tile(frames[0], win), v))
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
+    print(f'render_job: frames: {len(idx)} footage shots judged, {len(changed)} changed'
+          + (': ' + ' | '.join(changed) if changed else ''), flush=True)
+    return changed
+
+
 TAIL_SKIP = 9.0             # a trailer's last seconds are its end slate and ratings card (audit 21 Nov, item 5)
 FRAME_BUDGET = 30.0         # seconds of frame checks per job; past it the fallbacks pick as before (Ace Combat 8 replay time)
 _FRAME_SPENT = [0.0]
@@ -1952,6 +2149,10 @@ def famitsu(job, draft=False):
         rows.append(r)
     out = os.path.join(ROOT, job['out'])
     os.makedirs(os.path.dirname(out), exist_ok=True)
+    base = re.sub(r'-reel-v\d+$', '', os.path.splitext(out)[0])
+    if not draft:
+        import softgate as SG_
+        SG_.guarded('frames', famitsu_frames, job, rows, base + '-frames.jpg')   # image and scene selection (3 Dec 2026)
     extra = {'hook': job['hook']} if job.get('hook') else {}
     video = SF.reel(rows, job['week_label'], job['date'], out, hardware=job.get('hardware', ()), draft=draft,
                     lowres_ok=job.get('lowres_ok', False), **extra)[0]
@@ -1966,6 +2167,78 @@ def famitsu(job, draft=False):
         reel.shotsheet([(r['shot'][0], None, 2.0, tuple(r['shot'][1])) for r in job['rows']], base + '-sheet.jpg')
     print(f"render_job: {job['name']} (famitsu) done in {time.time() - t0:.0f} s: {video}", flush=True)
     return video
+
+
+def famitsu_frames(job, rows, sheet_out):
+    """Image and scene selection on the chart rows (Mohammad, 3 Dec 2026; case: rank 6 of 23 to 29 Nov, a face cut at
+    the edge and the game's dialogue box sliced by the crop). Each row's screenshot is judged as the 9:16 crop the Reel
+    shows, under the row's own text layer: a clear subject, no source text, the face or figure whole and clear of our
+    figures. Autofix in order: the row's crop moved across the same screenshot, then the row's other screenshots
+    (`alts`), then the box art or the best screenshot whole on a blurred copy of itself. Rows are changed in place; the
+    job's rows get the chosen shot back (so the library learns it) and the sheet of every frame as cropped is written."""
+    import tempfile
+    import framepick as FP
+    import sales_full as SF
+    import softgate as SG_
+    import ig_ar as G
+    from PIL import Image
+    urls = {it['file']: it.get('url') for it in job.get('footage', [])}
+    accent = G.ACCENTS['gold']
+    tmp = tempfile.mkdtemp(prefix='frames-')
+    entries, fixed = [], []
+    try:
+        FP.detect([p for r in rows for p in [r['shot'][0]] + [C.U + a for a in r.get('alts', []) if os.path.exists(C.U + a)]])
+        for r in rows:
+            if not FP.budget_left():
+                SG_.warn('frames', 'frame check budget spent; the rows left are as built')
+                break
+            mask = FP.mask_from(SF.entry_layer(r, 'الأكثر مبيعًا في اليابان', job['week_label'], accent,
+                                               f"{tmp}/e{r['rank']}.png"))
+            cands = [r['shot'][0]] + [C.U + a for a in r.get('alts', []) if os.path.exists(C.U + a)]
+            pick = None
+            for c in cands:
+                iw, ih = Image.open(c).size
+                ww = min(1.0, 1080 / 1920 * ih / iw)
+                prefer = sum(r['shot'][1]) / 2 if c == r['shot'][0] else 0.5
+                x0 = (1 - ww) * prefer
+                v = FP.judge(c, (x0, 0.0, x0 + ww, 1.0), mask, sides='lr')
+                f = prefer
+                if not v['ok']:
+                    f, v = FP.best_window(c, ww, mask, prefer)
+                cand = (c, f, ww, v)
+                if pick is None or (v['ok'], v['score']) > (pick[3]['ok'], pick[3]['score']):
+                    pick = cand
+                if v['ok']:
+                    break
+            c, f, ww, v = pick
+            note = None
+            if not v['ok']:                     # rule 4's last step: box art, else the screenshot whole, on a blurred copy
+                src = r.get('art') if r.get('art') and os.path.exists(r['art']) else c
+                cont = C.U + f"{SF.SUB}/contained-{r['rank']}-{os.path.basename(src)}"
+                os.makedirs(os.path.dirname(cont), exist_ok=True)
+                FP.contained(src, cont, mask=mask)
+                note = f"no clean crop ({'; '.join(v['why'])}): {os.path.basename(src)} whole on a blurred copy"
+                c, f, ww = cont, 0.5, 1.0
+                v = {'ok': True, 'why': [], 'subject': 'art whole', 'score': 0.0, 'note': 'contained'}   # official art, whole
+            elif c != r['shot'][0] or abs(f - sum(r['shot'][1]) / 2) > 0.01:
+                note = f"{os.path.basename(c)} at focus {f:.2f} (the built crop failed or framed worse)"
+            if note:
+                fixed.append(f"#{r['rank']}: {note}")
+                SG_.ladder('picture', r['rank'], 'frames', note)
+            r['shot'] = (c, (f, f))
+            for jr in job['rows']:              # the job keeps what was shown, so the library learns it
+                if jr['rank'] == r['rank'] and not c.startswith(C.U + SF.SUB + '/contained-'):
+                    jr['shot'] = [os.path.relpath(c, C.U), [f, f]]
+            entries.append((f"#{r['rank']} {r['title'].replace(chr(10), ' ')}", FP.tile(c, ((1 - ww) * f, 0, (1 - ww) * f + ww, 1), mask), v))
+            u = urls.get(os.path.relpath(c, C.U))
+            if v['ok'] and u:
+                FP.remember(r['title'].replace('\n', ' '), {'kind': 'screenshot', 'url': u, 'focus': f, 'from': 'famitsu'})
+        FP.sheet(entries, sheet_out)
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
+    print(f"render_job: frames: {len(entries)} rows judged, {len(fixed)} changed" + (': ' + ' | '.join(fixed) if fixed else ''),
+          flush=True)
+    return fixed
 
 
 def inserts(job, video):
@@ -2360,6 +2633,8 @@ def run(job, draft=False):
     t_shots = scan(job)                         # auto shots, track, shot gate: capped, on 720p proxies (20 Nov 2026)
     if SG_.soft(job):
         respread(job)                           # never the same moment twice (20 Nov 2026, Ace Combat 8: 12 shots at 3.07 s)
+    if not draft and job.get('kind') not in ('breaking',) and profile_of(job) != 'breaking':
+        SG_.guarded('frames', frame_pick, job)  # image and scene selection on every shot (Mohammad, 3 Dec 2026)
     if SG_.soft(job) and job.get('kind') not in ('breaking', 'famitsu') and profile_of(job) != 'breaking':
         SG_.guarded('hook', hook_pick, job)     # story first, then a new cover (Mohammad, 23 Nov 2026)
         track_from_first_shot(job)
@@ -2475,6 +2750,12 @@ def run(job, draft=False):
             looks.record(job, style or reel.pick_style(out))
         DC.dense_strip(video, base + '-dense.jpg')
         reel.strip(video, base + '-strip.jpg')
+        try:                                    # rule 5 (3 Dec 2026): every chosen frame as cropped, beside the Reel
+            import framepick as FP
+            if FP.ENTRIES:
+                FP.sheet(FP.ENTRIES, base + '-frames.jpg')
+        except Exception as e:                  # noqa: BLE001  a sheet never holds a Reel
+            SG_.warn('frames sheet', f'{type(e).__name__}: {e}')
         footage_shots = [s for s in shots(job, build=False) if not s[0].startswith(NG.SUB + '/')]
         if footage_shots:
             reel.shotsheet(footage_shots, base + '-sheet.jpg')

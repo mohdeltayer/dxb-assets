@@ -1176,6 +1176,18 @@ refusals; a long shot no trim could fix is a warning. A shot checked by eye can 
 - Headline above and 2 to 3 lines below on a soft dark shade behind the text.
 - Reverses the 30 Oct "no blurred fill" rule for this layout only.
 
+## Image and scene selection, every picture (Mohammad, 3 Dec 2026)
+
+- Applies to every picture: opening cards, stills, list and chart rows, each trailer shot, judged as cropped.
+- A clear subject: a face, a character, a creature, a vehicle, the product or a recognisable scene. Never mostly wall,
+  sky, ground, fog, a loading screen or black.
+- No source text in our frame: dialogue boxes, subtitles, menus, HUD, title cards, ratings slates, other outlets' logos.
+- The face or main figure whole, never cut by an edge, and clear of our headline, lines and figures.
+- Choice order: official key art, a clean trailer frame (ranked, not fixed times), a clean screenshot, box art on a
+  blurred copy of itself.
+- Every render commits a sheet of all chosen frames as cropped (`<name>-frames.jpg`); good picks are remembered per game.
+- Autofix, never a refusal: the Reel ships on the best clean frames available.
+
 ## Opening card hook (Mohammad, 3 Dec 2026)
 
 - The large line is a free hook sentence from the story (slip field `hook`, up to two short lines), not "news kind: game";

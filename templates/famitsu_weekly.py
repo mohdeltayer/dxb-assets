@@ -143,6 +143,7 @@ def nintendo_lookup(title, plat):
         if not m:
             continue
         ids = sorted(set(re.findall(rf'store/software/switch2?/{m.group(1)}/[0-9a-f]{{40,64}}', page)))
+        good = []                       # every 16:9 screenshot of the product: the frame check picks among them (3 Dec 2026)
         for pid in ids:
             url = NINTENDO_IMG + pid
             size = subprocess.run(['curl', '-sL', '-m', '30', url, '-o', '/tmp/fw-probe.jpg'], capture_output=True)
@@ -152,9 +153,13 @@ def nintendo_lookup(title, plat):
             except Exception:  # noqa: BLE001
                 continue
             if w >= 1280 and abs(w / h - 16 / 9) < 0.05:
-                name = 'fw-' + re.sub(r'[^a-z0-9]+', '-', title.lower())[:40].strip('-') + '.jpg'
-                return {'shot': {'file': name, 'url': url}, 'pan': [0.3, 0.6], 'title': title,
-                        'source': f'nintendo.com/us/store/products/{slug}{suffix}/', 'auto': True}
+                base = 'fw-' + re.sub(r'[^a-z0-9]+', '-', title.lower())[:40].strip('-')
+                good.append({'file': f'{base}{"-" + str(len(good)) if good else ""}.jpg', 'url': url})
+            if len(good) >= 6:
+                break
+        if good:
+            return {'shot': good[0], 'alts': good[1:], 'pan': [0.3, 0.6], 'title': title,
+                    'source': f'nintendo.com/us/store/products/{slug}{suffix}/', 'auto': True}
     return None
 
 
@@ -259,6 +264,9 @@ def build(url):
         if not e:
             missing.append({'rank': r['rank'], 'title': title, 'plat': r['plat'], 'need': 'official screenshot'})
             continue
+        if 'alts' not in e and r['plat'] in ('Switch', 'Switch2'):   # other screenshots for the frame check (3 Dec 2026)
+            found = nintendo_lookup(title, r['plat']) or {}
+            e['alts'] = [a for a in [found.get('shot')] + found.get('alts', []) if a and a['url'] != e['shot'].get('url')]
         art.setdefault(key(title, r['plat']), e)
         row = dict(rank=r['rank'], title=wrap(title),
                    plat=r['plat'], week=r['week'], life=r['life'], new=r['new'], shot=[e['shot']['file'], e['pan']])
@@ -268,6 +276,10 @@ def build(url):
             row['art'] = e['art']['file']
             footage[e['art']['file']] = e['art']
         footage[e['shot']['file']] = e['shot']
+        if e.get('alts'):
+            row['alts'] = [a['file'] for a in e['alts']]
+            for a in e['alts']:
+                footage[a['file']] = a
         rows.append(row)
     fams = F.families(hardware)
     lastw = {h['name']: h['week'] for h in (prev or {}).get('hardware', [])}
