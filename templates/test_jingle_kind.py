@@ -24,5 +24,17 @@ class Flavour(unittest.TestCase):
         self.assertEqual(O.flavour({'label': 'تقرير', 'kind_news': 'release', 'kind': 'launch'}), 'neon_c')
 
 
+
+class Hook(unittest.TestCase):                       # the opening card's free hook line (3 Dec 2026)
+    def test_hook_source_order(self):
+        self.assertEqual(O.hook_text({'headline': 'h', 'opener_hook': 'slip'}, {'hook': 'opt'}), 'opt')
+        self.assertEqual(O.hook_text({'headline': 'h', 'opener_hook': 'slip'}, {}), 'slip')
+        self.assertEqual(O.hook_text({'headline': 'h', 'hook': {'not': 'text'}}, {}), 'h')
+
+    def test_slip_hook_reaches_the_job(self):
+        import slip as S
+        self.assertIn('hook', S.OPTIONAL_TEXTS)
+
+
 if __name__ == '__main__':
     unittest.main()

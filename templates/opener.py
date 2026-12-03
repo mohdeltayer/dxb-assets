@@ -131,9 +131,12 @@ def _focus(job, sh, opt):
 
 
 MONTHS = 'يناير|فبراير|مارس|أبريل|مايو|يونيو|يوليو|أغسطس|سبتمبر|أكتوبر|نوفمبر|ديسمبر'
-SIZES = {'kind': (132, 120, 108, 96, 86), 'game': (80, 74, 68, 62, 56), 'fact': (62, 58, 54, 50, 46), 'src': (34, 32, 30)}
+SIZES = {'kind': (132, 120, 108, 96, 86), 'game': (80, 74, 68, 62, 56, 50, 44, 40, 36), 'fact': (62, 58, 54, 50, 46), 'src': (34, 32, 30)}
+HOOK_SIZES = (118, 110, 102, 94, 86, 78, 70, 64, 60)   # the hook autofits like a headline: two lines at most (3 Dec 2026)
+HOOK_3 = (72, 66, 60)                          # then three lines, as reel.head_layer does on the live path
+HOOK_GAP = 14                                  # between the hook's two lines
 SRC_Y = 1466                  # the source line's baseline, just above the safe floor (1480)
-STEP = {'kind': 34, 'game': 22, 'fact': 26}   # gap under each row
+STEP = {'kind': 34, 'game': 22, 'fact': 26, 'hook0': HOOK_GAP, 'hook1': HOOK_GAP, 'hook2': 30}   # gap under each row
 LUMA_OK, BUSY_OK, LUMA_SWAP = 150, 62, 190    # behind the text: mean luma and its spread; over LUMA_SWAP try another frame
 LUMA_DARK = 28                                # a frame darker than this (a black scene, a fade) is not the cover: try another
 
@@ -168,13 +171,56 @@ def source_line(job):
 
 def layout(rows):
     """Baselines bottom-up from the source line: [(key, text, y)]."""
-    order = [k for k in ('kind', 'game', 'fact', 'src') if rows.get(k)]
+    order = [k for k in ('hook0', 'hook1', 'hook2', 'kind', 'game', 'fact', 'src') if rows.get(k)]
     out, y = [], SRC_Y
     for k in reversed(order):
         if out:
             y -= STEP.get(k, 24) + rows[out[-1][0]][1]
         out.append((k, rows[k][0], y))
     return list(reversed(out))
+
+
+def hook_text(job, opt):
+    """The opening card's large line (Mohammad, 3 Dec 2026): a free hook sentence from the story (the opener's "hook",
+    the slip's hook as job["opener_hook"], a string job["hook"]), else the headline. The news kind is only in the chip."""
+    for v in (opt.get('hook'), job.get('opener_hook'), job.get('hook') if isinstance(job.get('hook'), str) else None,
+              job.get('headline')):
+        if v and str(v).strip():
+            return str(v).strip()
+    return kind_text(job)
+
+
+def hook_lines(text, probe, room):
+    """(lines, size): the hook in two lines at most at the largest size that fits, each line opening on an Arabic word
+    (a Latin word or digit at a line start pulls the word before it down); a break the story set is kept. At the
+    smallest size a third line is allowed rather than no card."""
+    import reel
+    A, G = reel.A, reel.G
+    latin = lambda w: bool(re.match(r'[A-Za-z0-9(«"]', w.lstrip('«"')))
+    def attempt(sz, most):
+        f = A.F('Bold', sz)
+        if '\n' in text:
+            lines = [ln.split() for ln in text.split('\n') if ln.strip()]
+        else:
+            lines = [ln.split() for ln in G._wrap(probe, text, f, room)]
+        for i in range(1, len(lines)):
+            while lines[i] and latin(lines[i][0]) and len(lines[i - 1]) > 1:
+                lines[i].insert(0, lines[i - 1].pop())
+        out = [' '.join(x) for x in lines if x]
+        if len(out) <= most and all(probe.textlength(x, font=f, **G.AR) <= room for x in out):
+            return out
+        return None
+    for t in ([text, ' '.join(text.split())] if '\n' in text else [text]):   # the story's break first, then re-wrapped
+        text = t
+        for sz in HOOK_SIZES:
+            out = attempt(sz, 2)
+            if out:
+                return out, sz
+        for sz in HOOK_3:
+            out = attempt(sz, 3)
+            if out:
+                return out, sz
+    raise ValueError(f'opener: the hook «{text}» does not fit three lines at {HOOK_3[-1]} px; shorten it')
 
 
 def card_png(job, opt, path, strength=1.0):
@@ -189,10 +235,20 @@ def card_png(job, opt, path, strength=1.0):
     room = W - L - R
     theme = job.get('theme') or 'cold'
     probe = ImageDraw.Draw(Image.new('L', (W, H)))
-    texts = {'kind': opt.get('text') or kind_text(job), 'game': game_line(job, opt), 'fact': fact_line(job, opt),
-             'src': source_line(job)}
-    reel.rtl_starts([t for t in texts.values() if t], 'opener')
-    rows = {}
+    hook = hook_text(job, opt)
+    try:
+        hl, hsz = hook_lines(hook, probe, room)
+    except ValueError as e:                         # a hook that cannot fit: the headline (it fits the same width)
+        if not job.get('headline') or hook == str(job['headline']).strip():
+            raise
+        print(f'opener: {e}; the headline takes its place', flush=True)
+        hook = str(job['headline']).strip()
+        hl, hsz = hook_lines(hook, probe, room)
+    g = game_text(job)
+    named = g and (g.lower() in hook.lower() or (job.get('game') or '').lower() in hook.lower())
+    texts = {'game': '' if named else game_line(job, opt), 'src': source_line(job)}   # the game under it, when unnamed
+    reel.rtl_starts(hl + [t for t in texts.values() if t], 'opener')
+    rows = {f'hook{i}': (t, hsz, 'Bold') for i, t in enumerate(hl[:3])}
     for k, t in texts.items():
         if not t:
             continue
@@ -202,12 +258,16 @@ def card_png(job, opt, path, strength=1.0):
                 rows[k] = (t, sz, w8)
                 break
         else:
+            if k == 'game':                         # never costs the card: the hook or the headline names the game
+                print(f'opener: the game line «{t}» does not fit at {SIZES[k][-1]} px; left out', flush=True)
+                continue
             raise ValueError(f'opener: «{t}» does not fit the safe zone at {SIZES[k][-1]} px; shorten it')
     placed = layout({k: (v[0], v[1]) for k, v in rows.items()})
     top = placed[0][2] - rows[placed[0][0]][1] - 30
     if top < reel.HEAD_TOP + 120:
         raise ValueError('opener: the text block runs into the chip row; shorten the game or the fact')
-    col = {'kind': G.ACCENTS.get(theme, A.AZURE), 'game': A.INK, 'fact': A.INK, 'src': A.BODY}
+    acc = G.ACCENTS.get(theme, A.AZURE)
+    col = {'kind': acc, 'hook0': acc, 'hook1': acc, 'hook2': acc, 'game': A.INK, 'fact': A.INK, 'src': A.BODY}
     im = Image.new('RGBA', (W, H), (0, 0, 0, 0))
     grad = Image.new('L', (W, H), 0)                        # a light gradient behind the block only, never a band
     gd = ImageDraw.Draw(grad)
@@ -227,7 +287,7 @@ def card_png(job, opt, path, strength=1.0):
     for k, t, y in placed:
         d.text((W - R, y), t, font=A.F(rows[k][2], rows[k][1]), anchor='rs', fill=col[k] + (255,), **G.AR)
     label = str(job.get('label') or '')
-    if label and label != texts['kind']:                   # the chip in azure, in its usual place
+    if label:                                              # the news kind lives in the chip only (3 Dec 2026)
         G._chip(d, label, W - R, reel.HEAD_TOP + 75, A.AZURE, A.GROUND, size=reel.CHIP_SIZE)
     m = Image.open(reel.mark_layer(path + '.mark.png')).convert('RGBA')
     im.alpha_composite(m)

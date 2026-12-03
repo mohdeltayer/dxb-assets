@@ -1172,3 +1172,9 @@ refusals; a long shot no trim could fix is a warning. A shot checked by eye can 
 - The sharp 16:9 picture keeps its place with a soft feathered edge, no hard line.
 - Headline above and 2 to 3 lines below on a soft dark shade behind the text.
 - Reverses the 30 Oct "no blurred fill" rule for this layout only.
+
+## Opening card hook (Mohammad, 3 Dec 2026)
+
+- The large line is a free hook sentence from the story (slip field `hook`, up to two short lines), not "news kind: game";
+  with no hook, the headline. Autofit like headlines; every line opens on an Arabic word.
+- The news kind shows only in the chip. The game name is in the hook or in a smaller «للعبة …» line under it.

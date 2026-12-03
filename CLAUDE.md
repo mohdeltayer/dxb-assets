@@ -275,6 +275,13 @@ backdrop laid back over the box edge), no hard line. Headline and lines stay as 
 text. This reverses the 30 Oct "no blurred fill" rule for this layout only: `fillcheck.blur_backdrop` exempts it from the
 blurred-fill and empty-band checks. Opening card and jingle unchanged.
 
+**Opening card hook** (Mohammad, 3 Dec 2026). The opening card's large line is a free hook sentence from the story, not
+"news kind: game": the slip's optional `hook` (job `opener_hook`, or the job's `opener.hook`), else the headline. Up to
+two lines in the theme accent, autofit like headlines (two lines from 118 down to 60 px, then three from 72 down to 60;
+the story's own break kept, else re-wrapped), every line opening on an Arabic word; a hook that cannot fit gives way to
+the headline. The news kind shows only in the chip. The game stays visible: in the hook, or in a smaller «للعبة …» line
+under it (left out with a log line if even 36 px cannot fit it). The fact line is gone; the source line stays.
+
 **Opening jingle by news kind** (Mohammad, 2 Dec 2026). The 2 s opening card plays a sonic.py jingle chosen by the news
 kind (`opener.flavour`), the same four-note motif in every one, cut to the card's length with a 0.3 s fade: عاجل
 breaking; متوفر الآن, موعد الإصدار, new trailer and reveal launch; رسمي and updates neon; numbers, sales, Famitsu and
