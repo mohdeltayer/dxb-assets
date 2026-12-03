@@ -196,13 +196,30 @@ def words(path):
         if im.width < 1280:
             im = im.resize((1280, round(im.height * 1280 / im.width)), Image.LANCZOS)
         b = reel._word_boxes(im, TEXT_CONF, TEXT_LETTERS)
-        if b is not None:                        # stylised titles and banners (the GTA logo, KAKUGO): a second pass on
-            from PIL import ImageOps             # the contrast-stretched, inverted picture at a lower confidence
-            b2 = reel._word_boxes(ImageOps.invert(ImageOps.autocontrast(im.convert('L'))), TEXT_CONF_2, TEXT_LETTERS)
-            b += [w for w in (b2 or []) if sum(ch.isupper() for ch in w[0]) >= 2 or len(w[0]) >= 4]
+        if b is None:
+            if not _WORDS.get('_warned'):
+                print('framepick: tesseract missing, source text read by the text detector only', file=sys.stderr)
+                _WORDS['_warned'] = True
+            b = []
+        else:                                    # stylised titles and banners (the GTA logo): a second pass on the
+            from PIL import ImageOps             # contrast-stretched, inverted picture at a lower confidence
+            b2 = reel._word_boxes(ImageOps.invert(ImageOps.autocontrast(im.convert('L'))), TEXT_CONF_2, 4)
+            b += b2 or []
+        b = [w for w in b if _wordlike(w[0])]
         _WORDS[k] = [(w, l / im.width, t / im.height, r / im.width, bt / im.height) for w, l, t, r, bt in b]
         SPENT[0] += time.time() - t0
     return _WORDS[k]
+
+
+def _wordlike(w):
+    """A real word, not texture read as letters: 'SSS', 'WwW', 'lll' (one letter repeated) and strings with no vowel
+    longer than three letters are dropped."""
+    lw = w.lower()
+    if len(set(lw)) == 1:
+        return False
+    if len(lw) > 3 and not any(c in 'aeiouy' for c in lw):
+        return False
+    return True
 
 
 def _inter(a, b):

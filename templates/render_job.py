@@ -1212,6 +1212,7 @@ def frame_pick(job):
             elif not ok and FP.budget_left():
                 why = '; '.join(sorted({w for v in vs for w in v['why']}))
                 best = None
+                seen = {'files': 0, 'moments': 0, 'reasons': {}}
                 for g in [f] + [v for v in vids if v != f]:
                     dur = _video_dur(C.U + g) or 0.0
                     r = (__import__('autoshots').READ.get(g) or {})
@@ -1228,10 +1229,15 @@ def frame_pick(job):
                     mids = [(c, p) for c, p in mids if p]
                     FP.detect([p for _, p in mids])
                     ranked = []
+                    seen['files'] += 1
                     for c, p in mids:
-                        ok1, sc1, _, fo1 = verdict([p], g, i, None if whole else 0.5)
+                        ok1, sc1, vs1, fo1 = verdict([p], g, i, None if whole else 0.5)
+                        seen['moments'] += 1
                         if ok1:
                             ranked.append((sc1, c, fo1))
+                        for w in vs1[0]['why'] if vs1 else []:
+                            k_ = w.split(':')[0].split(' (')[0]
+                            seen['reasons'][k_] = seen['reasons'].get(k_, 0) + 1
                     ranked.sort(reverse=True)
                     for sc1, c, fo1 in ranked[:3]:          # confirm on a second frame of the stretch
                         p2 = [q for q in (grab(g, c + min(0.6, d * 0.25)), grab(g, c + d * 0.8)) if q]
@@ -1254,7 +1260,8 @@ def frame_pick(job):
                     note = f'moved to {g} at {c} s ({why})'
                     ok = True
                 else:
-                    SG_.warn('frames', f'shot {i}: {f} at {st} s: {why}; no clean moment found, kept')
+                    SG_.warn('frames', f'shot {i}: {f} at {st} s: {why}; no clean moment found in {seen["moments"]} '
+                             f'moments of {seen["files"]} files ({seen["reasons"]}), kept')
                     note = f'kept: {why}'
             if note:
                 changed.append(f'shot {i}: {note}')
@@ -2153,6 +2160,7 @@ def famitsu_frames(job, rows, sheet_out):
     tmp = tempfile.mkdtemp(prefix='frames-')
     entries, fixed = [], []
     try:
+        FP.detect([p for r in rows for p in [r['shot'][0]] + [C.U + a for a in r.get('alts', []) if os.path.exists(C.U + a)]])
         for r in rows:
             if not FP.budget_left():
                 SG_.warn('frames', 'frame check budget spent; the rows left are as built')
