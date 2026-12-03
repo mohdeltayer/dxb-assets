@@ -226357,5 +226357,196 @@
   "sound": "bed:stats (trailer sound refused: music stem not clean (leftover 41.4% > 5.0%))",
   "footage": true,
   "upload_secs": 9.0
+ },
+ {
+  "name": "edge-of-memories-launch-steam-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-03T10:19Z",
+  "stages": {
+   "checks": 3.9,
+   "montage": 37.4,
+   "text": 91.7,
+   "audio": 0.6,
+   "outro": 37.3
+  },
+  "total": 171.0,
+  "lane": "runner",
+  "queued_at": "2026-12-03T10:16Z",
+  "finished_at": "2026-12-03T10:19Z",
+  "render_min": 2.85,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "edge-of-memories-launch-steam-overview-trailer-nacon-connect-26.mp4",
+    "start": 59.11,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 5.78,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 1,
+    "file": "edge-of-memories-launch-steam-overview-trailer-nacon-connect-26.mp4",
+    "start": 76.65,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 5.78,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "edge-of-memories-launch-steam-overview-trailer-nacon-connect-26.mp4",
+    "start": 84.65,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 5.78,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "edge-of-memories-launch-steam-overview-trailer-nacon-connect-26.mp4",
+    "start": 101.05,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 5.78,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 4,
+    "file": "edge-of-memories-launch-steam-overview-trailer-nacon-connect-26.mp4",
+    "start": 80.08,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 5.78,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 5,
+    "file": "edge-of-memories-launch-steam-overview-trailer-nacon-connect-26.mp4",
+    "start": 3.8,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 5.78,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 6,
+    "file": "edge-of-memories-launch-steam-launch-trailer.mp4",
+    "start": 48.41,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.74,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 1.78,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": true,
+   "tool": "cocktail-fork",
+   "clean": true,
+   "separate_secs": 2.1,
+   "audio_secs": 44.8,
+   "music_pct": 26.5,
+   "leak_pct": 2.6,
+   "thresholds": {
+    "leak_max_pct": 5.0,
+    "music_min_pct": 40.0
+   },
+   "cache": {
+    "hit": 5,
+    "miss": 0
+   },
+   "effects_shots": 0,
+   "mix_secs": 0.7,
+   "secs": 3.3,
+   "ladder": "b",
+   "step_a": {
+    "applied": false,
+    "tool": "cocktail-fork",
+    "clean": false,
+    "separate_secs": 13.1,
+    "audio_secs": 44.8,
+    "music_pct": 26.5,
+    "leak_pct": 2.6,
+    "thresholds": {
+     "leak_max_pct": 5.0,
+     "music_min_pct": 40.0
+    },
+    "cache": {
+     "hit": 0,
+     "miss": 5
+    },
+    "reason": "music only 26.5% of the track (< 40.0%)",
+    "secs": 19.2
+   }
+  },
+  "lifeless": {
+   "score": 12.4,
+   "still_share": 0.1,
+   "longest_still": 1.9,
+   "cuts_per_10s": 4.58,
+   "held_under_text": 0.0,
+   "secs": 24.0,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 41.6,
+   "shots": 77.3,
+   "checks": 72.2,
+   "render": 236.0,
+   "after": 42.0
+  },
+  "softgate": {
+   "warnings": 4,
+   "ladder": [
+    {
+     "kind": "sound",
+     "slot": "reel",
+     "step": "b",
+     "why": "audio split not applied (music only 26.5% of the track (< 40.0%)) on a trailer track under 6 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or our b"
+    }
+   ]
+  },
+  "runner": "actions",
+  "cores": 4,
+  "job_secs": 469,
+  "mem_total_mb": 15983,
+  "mem_start_mb": 1538,
+  "peak_mem_mb": 4109,
+  "disk_total_mb": 147813,
+  "disk_start_mb": 61379,
+  "peak_disk_mb": 63057,
+  "min_disk_free_mb": 84739,
+  "setup_min": 0.53,
+  "story": "edge-of-memories-launch-steam"
  }
 ]

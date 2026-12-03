@@ -39,66 +39,89 @@
  "shots": [
   [
    "edge-of-memories-launch-steam-overview-trailer-nacon-connect-26.mp4",
-   "auto",
+   59.11,
    3.8,
-   null
+   [
+    [
+     0.0,
+     0.676
+    ]
+   ]
   ],
   [
    "edge-of-memories-launch-steam-overview-trailer-nacon-connect-26.mp4",
-   "auto",
+   76.65,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.541
+    ]
+   ]
   ],
   [
    "edge-of-memories-launch-steam-overview-trailer-nacon-connect-26.mp4",
-   "auto",
+   84.65,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.479
+    ]
+   ]
   ],
   [
    "edge-of-memories-launch-steam-overview-trailer-nacon-connect-26.mp4",
-   "auto",
+   101.05,
    2.46,
-   null
+   [
+    [
+     0.0,
+     0.32
+    ]
+   ]
   ],
   [
    "edge-of-memories-launch-steam-overview-trailer-nacon-connect-26.mp4",
-   "auto",
+   80.08,
    2.46,
-   null
+   [
+    [
+     0.0,
+     0.672
+    ]
+   ]
   ],
   [
    "edge-of-memories-launch-steam-overview-trailer-nacon-connect-26.mp4",
-   "auto",
+   3.8,
    2.46,
-   null
+   [
+    [
+     0.0,
+     0.499
+    ]
+   ]
   ],
   [
-   "edge-of-memories-launch-steam-overview-trailer-nacon-connect-26.mp4",
-   "auto",
+   "edge-of-memories-launch-steam-launch-trailer.mp4",
+   48.41,
    2.46,
-   null
+   [
+    [
+     0.0,
+     0.0
+    ]
+   ]
   ]
  ],
  "lines": [
   [
    1,
-   2,
-   [
-    [
-     "سعرها 34.99 دولارًا، مع",
-     {
-      "size": 54
-     }
-    ]
-   ]
-  ],
-  [
-   3,
    4,
    [
     [
-     "خصم 10 بالمئة عند الإطلاق\nليصبح 31.49 دولارًا",
+     "سعرها 34.99 دولارًا، مع خصم 10 بالمئة\nعند الإطلاق ليصبح 31.49 دولارًا",
      {
       "size": 54
      }
@@ -179,5 +202,16 @@
   "sound": "yes: trailer sound from the first shot, split per shot on the server",
   "picture matches the lines": "n/a: shots are picked by the server; the editor reviews the look frames at the ticket"
  },
- "opener_hook": "لعبة Edge of Memories متوفرة الآن\nبخصم 10 بالمئة على Steam"
+ "opener_hook": "لعبة Edge of Memories متوفرة الآن\nبخصم 10 بالمئة على Steam",
+ "opener": {
+  "auto": true
+ },
+ "layout": "showcase",
+ "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+ "showcase_bg": "blur",
+ "showcase_rows": 3,
+ "story_blocks": true,
+ "head_size": 76,
+ "jingle": "launch",
+ "sound": "launch"
 }
