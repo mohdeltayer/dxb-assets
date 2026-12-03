@@ -1,0 +1,416 @@
+{
+ "name": "gta-vi-33000-unique-npcs-washington-post-insider-gaming",
+ "out": "cards/2026-12/gta-vi-33000-unique-npcs-washington-post-insider-gaming-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "shot scan",
+   "detail": "footage scan stopped at its cap (180 s); shots as written, automatic slots from the footage library or evenly spaced"
+  },
+  {
+   "stage": "reading",
+   "detail": "lines too fast to read; add related footage or move the line:\n  \"ذكر موقع إنسايدر غيمنغ (Insider Gaming) أن Rockstar…\" 10.5s of 10.6s\n  \"وأضاف أن Rob Nelson من روكستار قال إن كل واحدة…\" 9.2s of 9.9s"
+  },
+  {
+   "stage": "pace",
+   "detail": "pace: nothing changes for 4.9 s at 5.4 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
+  },
+  {
+   "stage": "line count",
+   "detail": "3 lines; keep a sentence to 2 over the strip: ذكر موقع إنسايدر غيمنغ (Insider Gaming) أن Rockstar\nأكدت لصحيفة Washington Post أن في GTA VI أكثر\nمن 33,000 شخصية غير قابلة للعب، وكلها فريدة."
+  },
+  {
+   "stage": "line count",
+   "detail": "3 lines; keep a sentence to 2 over the strip: وأضاف أن Rob Nelson من روكستار قال إن كل واحدة\nمنها هي الشخصية الرئيسية في قصتها، وإنها قادرة على\nالتفاعل مع اللاعب من تلقاء نفسها."
+  },
+  {
+   "stage": "line count",
+   "detail": "3 lines; keep a sentence to 2 over the strip: ذكر موقع إنسايدر غيمنغ (Insider Gaming) أن Rockstar\nأكدت لصحيفة Washington Post أن في GTA VI أكثر\nمن 33,000 شخصية غير قابلة للعب، وكلها فريدة."
+  },
+  {
+   "stage": "line count",
+   "detail": "3 lines; keep a sentence to 2 over the strip: وأضاف أن Rob Nelson من روكستار قال إن كل واحدة\nمنها هي الشخصية الرئيسية في قصتها، وإنها قادرة على\nالتفاعل مع اللاعب من تلقاء نفسها."
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 0,
+   "step": "a",
+   "why": "gta6-launch-master.mp4 at 57.15 s: a proven stretch from the footage library"
+  },
+  {
+   "kind": "picture",
+   "slot": 1,
+   "step": "a",
+   "why": "gta6-launch-master.mp4 at 36.55 s: a proven stretch from the footage library"
+  },
+  {
+   "kind": "picture",
+   "slot": 2,
+   "step": "a",
+   "why": "gta6-launch-master.mp4 at 39.1 s: a proven stretch from the footage library"
+  },
+  {
+   "kind": "picture",
+   "slot": 3,
+   "step": "a",
+   "why": "gta6-launch-master.mp4 at 47.3 s: a proven stretch from the footage library"
+  },
+  {
+   "kind": "picture",
+   "slot": 4,
+   "step": "a",
+   "why": "gta6-launch-master.mp4 at 50.3 s: a proven stretch from the footage library"
+  },
+  {
+   "kind": "picture",
+   "slot": 5,
+   "step": "a",
+   "why": "gta6-launch-master.mp4 at 68.54 s: a proven stretch from the footage library"
+  },
+  {
+   "kind": "picture",
+   "slot": 6,
+   "step": "a",
+   "why": "gta6-launch-master.mp4 at 76.17 s for 2.56 s: no clean stretch read, evenly spaced crop"
+  },
+  {
+   "kind": "picture",
+   "slot": "reel",
+   "step": "a",
+   "why": "fill, not band: the shot scan found no clean stretch for 7 slot(s), but the source fills 9:16 at up to 2x; crop kept"
+  },
+  {
+   "kind": "picture",
+   "slot": 0,
+   "step": "a",
+   "why": "gta6-launch-master.mp4 at 57.15 s: a proven stretch from the footage library"
+  },
+  {
+   "kind": "picture",
+   "slot": 1,
+   "step": "a",
+   "why": "gta6-launch-master.mp4 at 36.55 s: a proven stretch from the footage library"
+  },
+  {
+   "kind": "picture",
+   "slot": 2,
+   "step": "a",
+   "why": "gta6-launch-master.mp4 at 39.1 s: a proven stretch from the footage library"
+  },
+  {
+   "kind": "picture",
+   "slot": 3,
+   "step": "a",
+   "why": "gta6-launch-master.mp4 at 47.3 s: a proven stretch from the footage library"
+  },
+  {
+   "kind": "picture",
+   "slot": 4,
+   "step": "a",
+   "why": "gta6-launch-master.mp4 at 50.3 s: a proven stretch from the footage library"
+  },
+  {
+   "kind": "picture",
+   "slot": 5,
+   "step": "a",
+   "why": "gta6-launch-master.mp4 at 68.54 s: a proven stretch from the footage library"
+  },
+  {
+   "kind": "picture",
+   "slot": 6,
+   "step": "a",
+   "why": "gta6-launch-master.mp4 at 76.17 s for 2.56 s: no clean stretch read, evenly spaced crop"
+  },
+  {
+   "kind": "picture",
+   "slot": "reel",
+   "step": "a",
+   "why": "fill, not band: the shot scan found no clean stretch before its cap, but the source fills 9:16 at up to 2x; crop kept"
+  },
+  {
+   "kind": "picture",
+   "slot": "reel",
+   "step": "a",
+   "why": "scan cap: 7 automatic slot(s) from the library or evenly spaced"
+  },
+  {
+   "kind": "hook",
+   "slot": 0,
+   "step": "a",
+   "why": "another stretch of the same file: clean point at 16.32 s (opener 57.1 s was used by gta-vi-album-spotify-record-push-square at 57.1 s within 14 days)"
+  },
+  {
+   "kind": "picture",
+   "slot": 0,
+   "step": "a",
+   "why": "blocked (title card: Rockstar Games presents): moved to gta6-launch-master.mp4 at 10.22 s (evenly spaced)"
+  },
+  {
+   "kind": "picture",
+   "slot": 1,
+   "step": "a",
+   "why": "blocked (couple in a shower; a dancer in a red-lit club): moved to gta6-launch-master.mp4 at 27.25 s (evenly spaced)"
+  },
+  {
+   "kind": "picture",
+   "slot": 2,
+   "step": "a",
+   "why": "blocked (couple in a shower; a dancer in a red-lit club): moved to gta6-launch-master.mp4 at 7.04 s (evenly spaced)"
+  },
+  {
+   "kind": "picture",
+   "slot": 6,
+   "step": "a",
+   "why": "blocked (dancer in a sequin dress; dancers in a club tank): moved to gta6-launch-master.mp4 at 3.66 s (evenly spaced)"
+  }
+ ],
+ "job_to_pass_min": 7.4,
+ "at": "2026-12-03T21:17:43Z",
+ "findings": [],
+ "notes": [
+  "length 19.7 s before the end card (target 12 to 20 s)",
+  "pace: nothing changes for 4.9 s at 5.4 (change every 4 s)",
+  "render_job: audio split: applied; music_pct 94.3; leak_pct 0.1; cache {'hit': 0, 'miss': 4}; separate_secs 7.2; secs 11.2",
+  "render_job: lifeless: {\"score\": 12.9, \"still_share\": 0.111, \"longest_still\": 1.9, \"cuts_per_10s\": 4.63, \"held_under_text\": 0.0, \"secs\": 21.6, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}",
+  "estimate: headline: 24 characters on one line with a Latin name: about 22 fit; cut or rebreak (estimate; the server font check is final)"
+ ],
+ "autofixed": [
+  {
+   "where": "credit 1",
+   "rule": "credit_width",
+   "what": "set one line at 40 px (was 40 px, too wide for the safe zone)",
+   "before": {
+    "text": "المصدر: موقع إنسايدر غيمنغ (Insider Gaming)،\nولقطات من روكستار (Rockstar Games)",
+    "size": 40
+   },
+   "after": {
+    "text": "المصدر: Insider Gaming · اللقطات: Rockstar Games",
+    "size": 40
+   }
+  }
+ ],
+ "job_sha": "e7b50f3b4d9a0f5d46105129c00602e866b78827",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 2.0,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/gta-vi-33000-unique-npcs-washington-post-insider-gaming-look-1.jpg",
+  "cards/2026-12/gta-vi-33000-unique-npcs-washington-post-insider-gaming-look-2.jpg",
+  "cards/2026-12/gta-vi-33000-unique-npcs-washington-post-insider-gaming-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "trailer",
+ "shot_read": {
+  "secs": 0.0,
+  "files": {
+   "gta6-launch-master.mp4": {
+    "secs": 0.0,
+    "cached": true,
+    "stages": {
+     "decode": 11.8,
+     "autofocus": 25.5,
+     "ocr": 25.5,
+     "smear": 26.5,
+     "scenes": 26.7
+    },
+    "incomplete": null
+   }
+  }
+ },
+ "job_path": "jobs/done/gta-vi-33000-unique-npcs-washington-post-insider-gaming.json",
+ "stage_minutes": {
+  "queue": 0.05,
+  "setup": 0.17,
+  "fetch": 0.08,
+  "shots": 3.15,
+  "checks": 0.3,
+  "render": 2.2,
+  "after": 0.59,
+  "job": 6.32
+ },
+ "job_after_autofix": {
+  "name": "gta-vi-33000-unique-npcs-washington-post-insider-gaming",
+  "story": "2026-12-03-gta-vi-33000-unique-npcs-washington-post-insider-gaming",
+  "footage_source": "https://www.playstation.com/en-ae/games/grand-theft-auto-vi/",
+  "kind_news": "reveal",
+  "story_class": "trailer",
+  "story_class_why": "kind reveal",
+  "skin_why": "genre action: its kit is not built yet (skins.KITS scifi, fantasy)",
+  "built_by": "server-slip",
+  "render_lane": "server",
+  "out": "cards/2026-12/gta-vi-33000-unique-npcs-washington-post-insider-gaming-reel-v1.mp4",
+  "split_fallback": "ladder",
+  "footage": [
+   {
+    "file": "gta6-launch-master.mp4",
+    "note": "Rockstar GTAVI_Launch_Trailer.mp4 (3840x2160, 70 Mbps) scaled to 1920x1080 crf 17; same timeline, so the shot times hold",
+    "repo": "live/2026-11-20/gta6-launch-1080.mp4"
+   }
+  ],
+  "shots": [
+   [
+    "gta6-launch-master.mp4",
+    0.0,
+    3.8,
+    null
+   ],
+   [
+    "gta6-launch-master.mp4",
+    0.0,
+    2.39,
+    null
+   ],
+   [
+    "gta6-launch-master.mp4",
+    0.0,
+    2.39,
+    null
+   ],
+   [
+    "gta6-launch-master.mp4",
+    0.0,
+    2.64,
+    null
+   ],
+   [
+    "gta6-launch-master.mp4",
+    0.0,
+    2.64,
+    null
+   ],
+   [
+    "gta6-launch-master.mp4",
+    0.0,
+    2.56,
+    null
+   ],
+   [
+    "gta6-launch-master.mp4",
+    0.0,
+    2.56,
+    null
+   ]
+  ],
+  "lines": [
+   [
+    1,
+    2,
+    [
+     [
+      "وأضاف أن Rob Nelson\nمن روكستار",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    3,
+    4,
+    [
+     [
+      "قال إن كل واحدة منها\nهي الشخصية الرئيسية في قصتها،",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    5,
+    6,
+    [
+     [
+      "وإنها قادرة على التفاعل\nمع اللاعب من تلقاء نفسها",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    6,
+    "المصدر: Insider Gaming · اللقطات: Rockstar Games",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ],
+  "spoken": "ذكر موقع إنسايدر غيمنغ (Insider Gaming) أن Rockstar أكدت لصحيفة Washington Post أن في GTA VI أكثر من 33,000 شخصية غير قابلة للعب، وكلها فريدة. وأضاف أن Rob Nelson من روكستار قال إن كل واحدة منها هي الشخصية الرئيسية في قصتها، وإنها قادرة على التفاعل مع اللاعب من تلقاء نفسها.",
+  "headline": "أكثر من 33,000 شخصية\nغير قابلة للعب في GTA VI",
+  "label": "تقرير",
+  "game": "Grand Theft Auto VI",
+  "game_short": "GTA VI",
+  "game_key": "gta vi",
+  "genre": [
+   "action"
+  ],
+  "texts": {
+   "instagram": "تقرير: أكثر من 33,000 شخصية فريدة غير قابلة للعب في GTA VI\n\nذكر موقع إنسايدر غيمنغ (Insider Gaming) أن روكستار (Rockstar) أكدت هذا الرقم لصحيفة واشنطن بوست (Washington Post).\n\nوقال روب نيلسون (Rob Nelson) من روكستار إن كل واحدة من هذه الشخصيات هي الشخصية الرئيسية في قصتها، وإنها قادرة على التفاعل مع اللاعب من تلقاء نفسها.\n\nاللقطات من المواد الرسمية للعبة.\n\nالمصدر: موقع إنسايدر غيمنغ.\n\n#ألعاب #أخبار_الألعاب #GTAVI #Rockstar",
+   "x": "تقرير: في GTA VI أكثر من 33,000 شخصية فريدة غير قابلة للعب، بحسب موقع إنسايدر غيمنغ (Insider Gaming) نقلًا عن مقابلة أجرتها صحيفة واشنطن بوست (Washington Post) مع روب نيلسون (Rob Nelson) من روكستار (Rockstar).",
+   "threads": "تقرير: أكثر من 33,000 شخصية فريدة غير قابلة للعب في GTA VI.\n\nوقال روب نيلسون (Rob Nelson) من روكستار (Rockstar) إن كل واحدة منها هي الشخصية الرئيسية في قصتها.\n\nالمصدر: موقع إنسايدر غيمنغ (Insider Gaming)"
+  },
+  "source": "موقع إنسايدر غيمنغ (Insider Gaming)، ولقطات من روكستار (Rockstar Games)",
+  "date": "3 Dec 2026",
+  "theme": "playful",
+  "style": null,
+  "template": "trailer",
+  "skin": "house",
+  "cut": false,
+  "track": [
+   "gta6-launch-master.mp4",
+   0.0
+  ],
+  "track_from_first_shot": true,
+  "angle": {
+   "why_now": "Insider Gaming and TheGamer reported on 3 Dec 2026 that Rockstar told the Washington Post GTA VI has more than 33,000 unique non-playable characters.",
+   "what_it_means_here": "Rob Nelson of Rockstar said every one of them is the main character of their own story, and that they can engage the player on their own initiative (per the Washington Post interview as quoted by the outlets)."
+  },
+  "decision_log": {
+   "source": "server slip build (adv-20261117-server-news-line-editor-model Phase 1)",
+   "template": "trailer: kind reveal",
+   "skin": "house: genre action: its kit is not built yet (skins.KITS scifi, fantasy)",
+   "footage": "gta6-launch-master.mp4 from the resolver (https://www.playstation.com/en-ae/games/grand-theft-auto-vi/)",
+   "shots": "server-picked clean stretches in source order (autoshots)",
+   "music": "the trailer's own sound from the first shot (sound ladder: split, music only, franchise theme, our bed)"
+  },
+  "reel_check": {
+   "source read and first report noted": "yes: Insider Gaming, GTA 6 Has An Insane 33,000 Unique NPCs, Rockstar Confirms, 3 Dec 2026 (https://insider-gaming.com/gta-6-npc-depth-rockstar-confirms/); first report: Insider Gaming, 3 Dec 2026 12:05Z (Washington Post interview with Rob Nelson of Rockstar)",
+   "not already posted (ledger find)": "yes: ledger.py find recorded in the story file at build",
+   "angle before lines": "yes: angle in the slip",
+   "one spoken paragraph, lines cut from it in order": "yes: slip.beats() keeps every word in order; the text check confirms it",
+   "names match names-ar": "yes: slip.name_flags() run; flags listed on the result for the editor",
+   "release verbs and house rules": "yes: slip.problems() (Arabic first, no em dash, Western digits, hashtags only on Instagram)",
+   "footage first, official": "yes: steam None from the resolver, decode clean",
+   "credit on every clip": "yes: one credit over every shot",
+   "sound": "yes: trailer sound from the first shot, split per shot on the server",
+   "picture matches the lines": "n/a: shots are picked by the server; the editor reviews the look frames at the ticket"
+  },
+  "opener_hook": "أكثر من 33,000 شخصية فريدة غير قابلة للعب في GTA VI",
+  "names_to_review": [
+   "Rockstar",
+   "Washington Post",
+   "Rob Nelson"
+  ],
+  "shots_auto": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ }
+}
