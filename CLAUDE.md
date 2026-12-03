@@ -278,6 +278,24 @@ backdrop laid back over the box edge), no hard line. Headline and lines stay as 
 text. This reverses the 30 Oct "no blurred fill" rule for this layout only: `fillcheck.blur_backdrop` exempts it from the
 blurred-fill and empty-band checks. Opening card and jingle unchanged.
 
+**Image and scene selection, every picture** (Mohammad, 3 Dec 2026; case: the Famitsu Reel's Expelled from Paradise
+frame, a face cut at the edge, the game's dialogue box sliced by the crop, an empty wall behind our text). Every picture
+we show (opening cards, stills, list and chart rows, each trailer shot) is judged as it is cropped (`templates/framepick.py`):
+1. a clear subject (a face, a character, a creature, a vehicle, the product, or a recognisable scene); a frame that is
+   mostly wall, sky, ground, fog, a loading screen or black fails; 2. no on-screen text from the source in our window
+   (dialogue boxes, subtitles, menus, HUD, title cards, ratings slates, other outlets' logos; tesseract on every
+   candidate); 3. the face or main figure whole, never cut by an edge of our window, and clear of where our headline,
+   lines and figures sit (the frame is judged under our own text layer). Choice order: official key art (footage items
+   with `"kind": "keyart"`, then the art file), a clean trailer frame (candidate moments scanned and ranked by these
+   rules, not fixed times), a clean screenshot, then box art (or the best screenshot) whole on a blurred copy of itself.
+   Autofix, never a refusal: the window moves across the same frame, then the shot moves to the best clean moment of its
+   file (then the job's other footage, never a blocked stretch), and with nothing clean it stays with a warning. Famitsu
+   rows take the row's crop, then the product's other Nintendo store screenshots (`alts`), then the contained fallback.
+   Every render writes `<name>-frames.jpg` (every chosen frame as cropped, our text area tinted, PASS or FIX), committed
+   with the Reel. Good picks are kept in `templates/assets/game-art.json` per game (merged by the render workflows) and
+   used first next time; Famitsu's library learns the row that was shown. Budget 150 s a job (`FRAMEPICK_BUDGET`); the
+   breaking profile skips it.
+
 **Opening card hook** (Mohammad, 3 Dec 2026). The opening card's large line is a free hook sentence from the story, not
 "news kind: game": the slip's optional `hook` (job `opener_hook`, or the job's `opener.hook`), else the headline. Up to
 two lines in the theme accent, autofit like headlines (two lines from 118 down to 60 px, then three from 72 down to 60;
