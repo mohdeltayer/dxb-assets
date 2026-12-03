@@ -1,0 +1,26 @@
+{
+ "story": "2026-12-03-shikhondo-blue-pieta-consoles-dec-10-famitsu-v3",
+ "out": "cards/2026-12/shikhondo-blue-pieta-consoles-dec-10-famitsu-v3-reel-v1.mp4",
+ "verdict": "fix",
+ "reason": "unclear_text",
+ "fix": "Credit line reads «سي إف كي (CFK) (CFK)» (CFK twice); make it «اللقطات: سي إف كي (CFK)». Facts are true against Famitsu.",
+ "reasons": [
+  "text true against Famitsu/CFK release (PS5, Switch, Switch 2 on 10 Dec; Steam 18 May; DeerFarm; limited edition with soundtrack and acrylic stand)",
+  "duplicated «(CFK) (CFK)» in the credit"
+ ],
+ "job_patch": {
+  "credits": [
+   [
+    0,
+    10,
+    "المصدر: Famitsu · اللقطات: سي إف كي (CFK)",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ]
+ },
+ "at": "2026-12-03T06:38:27Z",
+ "by": "director-p2"
+}
