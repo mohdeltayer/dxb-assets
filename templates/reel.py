@@ -838,9 +838,9 @@ def _show_pad(bars, pre, post):
     n = _SHOW_N[0]
     ring = _show_mask(bw, bh)                  # the sharp picture's soft feathered edge (Mohammad, 3 Dec 2026): the
     return (f"{bars}split=2[sf{n}][sb{n}];"     # blurred backdrop laid back over the box edges, fading to clear inside
-            f"[sb{n}]scale=-2:{H // 4},crop={W // 4}:{H // 4},gblur=sigma={SHOW_BG_BLUR / 4:.1f},"
-            f"scale={W}:{H}:flags=bicubic,eq=saturation=0.85,"
-            f"colorchannelmixer=rr={SHOW_BG_DIM:.2f}:gg={SHOW_BG_DIM:.2f}:bb={SHOW_BG_DIM + 0.06:.2f},split=2[sbg{n}][sbx{n}];"
+            f"[sb{n}]scale=-2:{H // 8},crop={W // 8}:{H // 8},gblur=sigma={SHOW_BG_BLUR / 8:.1f},eq=saturation=0.85,"
+            f"colorchannelmixer=rr={SHOW_BG_DIM:.2f}:gg={SHOW_BG_DIM:.2f}:bb={SHOW_BG_DIM + 0.06:.2f},"
+            f"scale={W}:{H}:flags=bicubic,split=2[sbg{n}][sbx{n}];"   # blur and dim at 1/8 size, then up (render time)
             f"[sbx{n}]crop={bw}:{bh}:{x}:{y},format=yuva420p[sbc{n}];"
             f"movie='{ring}',loop=loop=-1:size=1,format=gray[sm{n}];"
             f"[sbc{n}][sm{n}]alphamerge=shortest=1[sring{n}];"
