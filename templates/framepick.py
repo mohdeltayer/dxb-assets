@@ -37,6 +37,7 @@ sys.path.insert(0, HERE)
 
 ART = os.path.join(HERE, 'assets', 'game-art.json')
 TEXT_CONF = 70           # tesseract confidence for a source word (reel._words uses the same)
+TEXT_CONF_2 = 55         # the second, inverted pass
 TEXT_LETTERS = 3         # a word of three letters or more; single glyphs and textures are not text
 CELLS = (9, 16)          # the window split in cells across and down, to measure empty area
 FLAT_STD = 7.0           # a cell this flat (luma spread) is wall, sky, ground, fog or a flat card
@@ -48,6 +49,11 @@ FACE_MIN = 0.04          # a face this tall (share of the window height) counts 
 EDGE = 0.006             # how far past an edge of the window a box may run and still be whole
 UNDER_FACE = 0.10        # share of the face that may sit under our text
 UNDER_FIGURE = 0.40      # share of the figure that may sit under our text
+TEXT_MODEL = os.environ.get('FP_TEXT_MODEL', os.path.join(os.path.expanduser('~'), '.cache', 'framepick', 'ppocr_det.onnx'))
+#: OpenCV Zoo's PP-OCRv3 text detector (Apache-2.0, 2.4 MB): finds text regions tesseract cannot read (stylised titles,
+#: UI banners such as KAKUGO on the Stellar Angel screenshot). Fetched once into the cache, never committed.
+TEXT_URL = 'https://huggingface.co/opencv/text_detection_ppocr/resolve/main/text_detection_en_ppocrv3_2023may.onnx'
+TEXT_MIN_W = 0.04        # a detected text region at least this wide (of the image) and 1.5 times wider than tall
 BUDGET = float(os.environ.get('FRAMEPICK_BUDGET', '150'))   # seconds per job; past it the frames are taken as they are
 SPENT = [0.0]
 ENTRIES = []             # (label, tile, verdict) of every frame chosen in this job, for the sheet (rule 5)
@@ -55,19 +61,68 @@ _DET = {}
 _WORDS = {}
 
 _BOXES_PY = r"""
-import json, os, sys
-w, cls, paths = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]
-from ultralytics import YOLO
-if not os.path.exists(w):
-    os.makedirs(os.path.dirname(w) or '.', exist_ok=True)
-    from ultralytics.utils.downloads import attempt_download_asset
-    attempt_download_asset(w)
-out = []
-for r in YOLO(w).predict(paths, imgsz=640, conf=0.30, classes=cls, device='cpu', verbose=False):
-    h, wd = r.orig_shape
-    out.append([[x1 / wd, y1 / h, x2 / wd, y2 / h, int(c)] for (x1, y1, x2, y2), c in
-                zip(r.boxes.xyxy.tolist(), r.boxes.cls.tolist())])
-print('@@' + json.dumps(out))
+import json, os, sys, urllib.request
+w, cls, face_model, face_url, paths = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3], sys.argv[4], sys.argv[5:]
+out = [[] for _ in paths]
+try:
+    from ultralytics import YOLO
+    if not os.path.exists(w):
+        os.makedirs(os.path.dirname(w) or '.', exist_ok=True)
+        from ultralytics.utils.downloads import attempt_download_asset
+        attempt_download_asset(w)
+    out = []
+    for r in YOLO(w).predict(paths, imgsz=640, conf=0.15, classes=cls, device='cpu', verbose=False):
+        h, wd = r.orig_shape
+        out.append([[x1 / wd, y1 / h, x2 / wd, y2 / h, int(c), round(float(q), 3)] for (x1, y1, x2, y2), c, q in
+                    zip(r.boxes.xyxy.tolist(), r.boxes.cls.tolist(), r.boxes.conf.tolist())])
+except Exception as e:
+    out = [[] for _ in paths]
+    print('figures: ' + str(e)[:160], file=sys.stderr)
+faces = [[] for _ in paths]
+try:
+    import cv2
+    if not os.path.exists(face_model):
+        os.makedirs(os.path.dirname(face_model) or '.', exist_ok=True)
+        urllib.request.urlretrieve(face_url, face_model)
+    det = None
+    for i, p in enumerate(paths):
+        im = cv2.imread(p)
+        if im is None:
+            continue
+        hh, ww = im.shape[:2]
+        k = 960.0 / max(hh, ww)
+        if k < 1:
+            im = cv2.resize(im, (int(ww * k), int(hh * k)))
+        hh2, ww2 = im.shape[:2]
+        det = cv2.FaceDetectorYN.create(face_model, '', (ww2, hh2), 0.6, 0.3, 50)
+        _, fs = det.detect(im)
+        for f in (fs if fs is not None else []):
+            x, y, fw, fh, sc = float(f[0]), float(f[1]), float(f[2]), float(f[3]), float(f[-1])
+            faces[i].append([x / ww2, y / hh2, (x + fw) / ww2, (y + fh) / hh2, round(sc, 3)])
+except Exception as e:
+    print('faces: ' + str(e)[:160], file=sys.stderr)
+texts = [[] for _ in paths]
+try:
+    import cv2, numpy as np
+    tm, tu = os.environ.get('FP_TEXT_MODEL'), os.environ.get('FP_TEXT_URL')
+    if not os.path.exists(tm):
+        os.makedirs(os.path.dirname(tm) or '.', exist_ok=True)
+        urllib.request.urlretrieve(tu, tm)
+    m = cv2.dnn_TextDetectionModel_DB(tm)
+    m.setBinaryThreshold(0.3).setPolygonThreshold(0.5).setMaxCandidates(200).setUnclipRatio(2.0)
+    m.setInputParams(1.0 / 255.0, (736, 416), (122.67891434, 116.66876762, 104.00698793), True)
+    for i, p in enumerate(paths):
+        im = cv2.imread(p)
+        if im is None:
+            continue
+        bs, _ = m.detect(cv2.resize(im, (736, 416)))
+        for b in bs:
+            b = np.array(b, float)
+            texts[i].append([float(b[:, 0].min() / 736), float(b[:, 1].min() / 416), float(b[:, 0].max() / 736),
+                             float(b[:, 1].max() / 416)])
+except Exception as e:
+    print('text detector: ' + str(e)[:160], file=sys.stderr)
+print('@@' + json.dumps({'boxes': out, 'faces': faces, 'texts': texts}))
 """
 
 
@@ -91,24 +146,40 @@ def detect(paths):
         env = dict(os.environ)
         if os.path.isdir(reel.YOLO_LIBS):
             env['PYTHONPATH'] = reel.YOLO_LIBS + os.pathsep + env.get('PYTHONPATH', '')
-        boxes = [[] for _ in todo]
+        boxes, yunet, texts = [[] for _ in todo], [[] for _ in todo], [[] for _ in todo]
+        env['FP_TEXT_MODEL'], env['FP_TEXT_URL'] = TEXT_MODEL, TEXT_URL
+        face_model = os.environ.get('FACE_DETECTOR', reel.FACE_DETECTOR)
+        if not os.access(os.path.dirname(face_model) or '.', os.W_OK) and not os.path.exists(face_model):
+            face_model = os.path.join(os.path.expanduser('~'), '.cache', 'framepick', os.path.basename(face_model))
         try:
-            r = subprocess.run([sys.executable, '-c', _BOXES_PY, reel.YOLO_WEIGHTS,
-                                json.dumps(reel.SUBJECT_CLASSES)] + todo, capture_output=True, text=True, env=env,
-                               check=True, timeout=240)
-            boxes = json.loads([ln for ln in r.stdout.splitlines() if ln.startswith('@@')][-1][2:])
+            r = subprocess.run([sys.executable, '-c', _BOXES_PY, reel.YOLO_WEIGHTS, json.dumps(reel.SUBJECT_CLASSES),
+                                face_model, reel.FACE_URLS[1]] + todo, capture_output=True, text=True, env=env,
+                               check=True, timeout=300)
+            got = json.loads([ln for ln in r.stdout.splitlines() if ln.startswith('@@')][-1][2:])
+            boxes, yunet, texts = got['boxes'], got['faces'], got.get('texts') or [[] for _ in todo]
         except Exception as e:                  # noqa: BLE001  never a hold
             why = (getattr(e, 'stderr', '') or str(e)).strip().splitlines()[-1:] or ['?']
             print(f'framepick: figure detector unavailable ({why[0][:140]})', file=sys.stderr)
-        faces = reel.detect_faces(todo, what='framepick')
-        for p, b, f in zip(todo, boxes, faces):
+        mp = reel.detect_faces(todo, what='framepick') if os.environ.get('FRAMEPICK_MEDIAPIPE') else [None] * len(todo)
+        for p, b, yf, f, tx in zip(todo, boxes, yunet, mp, texts):
             face = None
             if f:
                 w, h = Image.open(p).size
-                cx, hs, _yaw, cy = f[0], f[1], f[2], (f[3] if len(f) > 3 else 0.4)
+                cx, hs, cy = f[0], f[1], (f[3] if len(f) > 3 else 0.4)
                 fw = hs * 0.8 * h / w            # a face is about 0.8 as wide as tall
                 face = (cx - fw / 2, cy - hs / 2, cx + fw / 2, cy + hs / 2)
-            _DET[_key(p)] = {'boxes': b, 'face': face}
+            elif yf:                             # YuNet (OpenCV), the largest face it is sure of
+                face = tuple(max(yf, key=_area)[:4])
+            else:                                # a head stands for the face: the top of the largest person (stylised art)
+                ps = [x for x in b if x[4] == 0 and x[5] >= 0.25 and x[3] - x[1] >= 0.25]
+                if ps:
+                    x0, y0, x1, y1 = max(ps, key=_area)[:4]
+                    bw, bh = x1 - x0, y1 - y0
+                    cx = (x0 + x1) / 2
+                    hw = min(bw * 0.3, bh * 0.12)
+                    face = (cx - hw, y0, cx + hw, y0 + min(bh * 0.22, hw * 2.6))
+            tx = [t for t in tx if t[2] - t[0] >= TEXT_MIN_W and (t[2] - t[0]) >= 1.5 * (t[3] - t[1])]
+            _DET[_key(p)] = {'boxes': [x for x in b if x[5] >= (0.15 if x[4] == 0 else 0.30)], 'face': face, 'text': tx}
         SPENT[0] += time.time() - t0
     return [_DET[_key(p)] for p in paths]
 
@@ -123,9 +194,10 @@ def words(path):
         if im.width < 1280:
             im = im.resize((1280, round(im.height * 1280 / im.width)), Image.LANCZOS)
         b = reel._word_boxes(im, TEXT_CONF, TEXT_LETTERS)
-        if b is None:
-            print('framepick: tesseract missing, source text not read', file=sys.stderr)
-            b = []
+        if b is not None:                        # stylised titles and banners (the GTA logo, KAKUGO): a second pass on
+            from PIL import ImageOps             # the contrast-stretched, inverted picture at a lower confidence
+            b2 = reel._word_boxes(ImageOps.invert(ImageOps.autocontrast(im.convert('L'))), TEXT_CONF_2, TEXT_LETTERS)
+            b += [w for w in (b2 or []) if sum(ch.isupper() for ch in w[0]) >= 2 or len(w[0]) >= 4]
         _WORDS[k] = [(w, l / im.width, t / im.height, r / im.width, bt / im.height) for w, l, t, r, bt in b]
         SPENT[0] += time.time() - t0
     return _WORDS[k]
@@ -186,6 +258,7 @@ def judge(path, win=(0.0, 0.0, 1.0, 1.0), mask=None, sides='lrtb'):
     det = detect([path])[0]
     warea = _area(win)
     text = [w for w, *b in words(path) if _inter(b, win) > 0.5 * _area(b)]
+    text += ['[text]' for b in det.get('text', []) if _inter(b, win) > 0.5 * _area(b)]
     if text:
         why.append('source text: ' + ' '.join(text[:4]))
     face = det['face']
@@ -234,9 +307,17 @@ def best_window(path, ww, mask=None, prefer=None, steps=21):
 
 
 def mask_from(layer_png, grow=24):
-    """Our text layer (RGBA) as a mask: white where we draw, grown by `grow` px so a face never touches a letter."""
-    a = Image.open(layer_png).convert('RGBA').split()[3].point(lambda v: 255 if v > 60 else 0)
-    return a.filter(ImageFilter.MaxFilter(grow * 2 + 1)) if grow else a
+    """Our text layer (RGBA) as a mask: white where we draw letters, numbers, chips and art, grown by `grow` px so a
+    face never touches them. Dark shading bands and shadows (the readability band under a chart row) are not text and
+    are left out: only pixels that are opaque and light, or saturated (chips, accent numbers), count."""
+    im = Image.open(layer_png).convert('RGBA')
+    a = im.split()[3]
+    hsv = im.convert('RGB').convert('HSV')
+    _, sat, val = hsv.split()
+    from PIL import ImageChops
+    light = ImageChops.lighter(val.point(lambda v: 255 if v > 110 else 0), sat.point(lambda v: 255 if v > 120 else 0))
+    m = ImageChops.multiply(a.point(lambda v: 255 if v > 120 else 0), light)
+    return m.filter(ImageFilter.MaxFilter(grow * 2 + 1)) if grow else m
 
 
 def mask_boxes(boxes, size=(1080, 1920)):

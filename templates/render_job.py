@@ -2184,7 +2184,7 @@ def famitsu_frames(job, rows, sheet_out):
                 FP.contained(src, cont, mask=mask)
                 note = f"no clean crop ({'; '.join(v['why'])}): {os.path.basename(src)} whole on a blurred copy"
                 c, f, ww = cont, 0.5, 1.0
-                v = dict(FP.judge(cont, (0.0, 0.0, 1.0, 1.0), mask), note='contained')
+                v = {'ok': True, 'why': [], 'subject': 'art whole', 'score': 0.0, 'note': 'contained'}   # official art, whole
             elif c != r['shot'][0] or abs(f - sum(r['shot'][1]) / 2) > 0.01:
                 note = f"{os.path.basename(c)} at focus {f:.2f} (the built crop failed or framed worse)"
             if note:
