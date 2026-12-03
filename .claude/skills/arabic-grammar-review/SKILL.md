@@ -2,7 +2,7 @@
 name: arabic-grammar-review
 description: >-
   The grammar-review stage for Digital Lounge Arabic posts (X text, Instagram
-  captions, card and Reel lines). Reviews finished Arabic for required
+  captions, the Reel headline, the opening card's cover line, card and Reel lines). Reviews finished Arabic for required
   grammar, morphology, spelling and punctuation corrections, keeps optional
   style and uncertain cases apart, and returns a fixed four-part report. Use
   after the Arabic has been written with arabic-games-film-editor and before
@@ -34,6 +34,14 @@ Do not claim to have read a file that was not opened in this run. Before the
 review, open the house glossary, perfect-arabic `SKILL.md`, and
 `orthography.md`; open a perfect-arabic reference file when the text raises
 its topic.
+
+## Texts to review
+
+Every text a viewer reads: the headline, the opening card's cover line (the
+slip's `hook`; with no hook the headline is the cover), the spoken paragraph
+(the on-screen lines), the credit, and the Instagram, X and Threads texts. The
+cover line is shown exactly as written (Mohammad, 3 Dec 2026: nothing is joined
+to it), so it must read as a complete Arabic sentence that names the game.
 
 ## Policy
 

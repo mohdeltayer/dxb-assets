@@ -244,9 +244,10 @@ def card_png(job, opt, path, strength=1.0):
         print(f'opener: {e}; the headline takes its place', flush=True)
         hook = str(job['headline']).strip()
         hl, hsz = hook_lines(hook, probe, room)
-    g = game_text(job)
-    named = g and (g.lower() in hook.lower() or (job.get('game') or '').lower() in hook.lower())
-    texts = {'game': '' if named else game_line(job, opt), 'src': source_line(job)}   # the game under it, when unnamed
+    g = game_text(job)                              # the hook exactly as the story supplies it, nothing joined to it
+    if g and g.lower() not in hook.lower() and (job.get('game') or '').lower() not in hook.lower():   # (Mohammad, 3 Dec)
+        print(f'opener: the hook does not name the game ({g}); shown as supplied', flush=True)
+    texts = {'src': source_line(job)}
     reel.rtl_starts(hl + [t for t in texts.values() if t], 'opener')
     rows = {f'hook{i}': (t, hsz, 'Bold') for i, t in enumerate(hl[:3])}
     for k, t in texts.items():

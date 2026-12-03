@@ -279,8 +279,10 @@ blurred-fill and empty-band checks. Opening card and jingle unchanged.
 "news kind: game": the slip's optional `hook` (job `opener_hook`, or the job's `opener.hook`), else the headline. Up to
 two lines in the theme accent, autofit like headlines (two lines from 118 down to 60 px, then three from 72 down to 60;
 the story's own break kept, else re-wrapped), every line opening on an Arabic word; a hook that cannot fit gives way to
-the headline. The news kind shows only in the chip. The game stays visible: in the hook, or in a smaller «للعبة …» line
-under it (left out with a log line if even 36 px cannot fit it). The fact line is gone; the source line stays.
+the headline. The news kind shows only in the chip. The card shows the hook exactly as the story supplies it (Mohammad, 3 Dec 2026:
+nothing joined to it, after «متوفرة الآن للعبة X»), so the hook names the game itself (a slip warning flags one that
+does not). The headline and the cover line go through the grammar-review stage with the other texts. The fact line is
+gone; the source line stays.
 
 **Opening jingle by news kind** (Mohammad, 2 Dec 2026). The 2 s opening card plays a sonic.py jingle chosen by the news
 kind (`opener.flavour`), the same four-note motif in every one, cut to the card's length with a 0.3 s fade: عاجل

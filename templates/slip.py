@@ -782,6 +782,9 @@ def build(slip, lane='live', resolve=True, root=ROOT, now=None):
     if res['problems']:
         return res
     res['flags'] = res['flags'] + name_flags(slip) + [f'warning: {x}' for x in soft]
+    hk, gm = str(slip.get('hook') or ''), [str(slip.get(k) or '').lower() for k in ('game', 'game_short')]
+    if hk and any(gm) and not any(g and g in hk.lower() for g in gm):   # the card shows the hook as supplied (3 Dec 2026)
+        res['flags'].append('warning: the hook does not name the game; the opening card shows it exactly as written')
     name = _name(slip)
     # Publer is the source of truth (Mohammad, 23 Nov 2026): before preparing, the same story or the same game and news
     # already scheduled or published in the last 48 hours stops the slip (the repository's own record of Publer here; the

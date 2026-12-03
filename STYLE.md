@@ -1177,4 +1177,5 @@ refusals; a long shot no trim could fix is a warning. A shot checked by eye can 
 
 - The large line is a free hook sentence from the story (slip field `hook`, up to two short lines), not "news kind: game";
   with no hook, the headline. Autofit like headlines; every line opens on an Arabic word.
-- The news kind shows only in the chip. The game name is in the hook or in a smaller «للعبة …» line under it.
+- The news kind shows only in the chip. The card shows the hook exactly as supplied, nothing joined to it; the hook names
+  the game. The headline and the cover line go through the grammar review.
