@@ -337,26 +337,66 @@ def build(job, upath, video, resolved=None):
     tmp = tempfile.mkdtemp(prefix='opener-')
     try:
         png, box = card_png(job, opt, f'{tmp}/card.png')
-        picks = []                                  # readability check: the frame behind the text, shot by shot
+        picks = []                                  # the cover frame: framed by the frame rules, then readable
+        import framepick as FP                      # (image and scene selection, Mohammad, 3 Dec 2026)
+        from PIL import Image
+        mask = FP.mask_from(png)
+        cands = []                                  # rule 4: official key art first (the job's, then the art file)
+        keyart = [os.path.join(upath, it['file']) for it in job.get('footage') or [] if it.get('kind') == 'keyart'
+                  and os.path.exists(os.path.join(upath, it['file']))]
+        for p_ in FP.recall(job.get('game'), ['keyart'])[:2]:
+            got = FP.fetch(p_['url'], os.path.join(upath, 'art')) if p_.get('url') else None
+            if got:
+                keyart.append(got)
+        for k_, src in enumerate(keyart[:3]):
+            cands.append((-1 - k_, [src, None, secs, 0.5], src))
         for i, sh in enumerate(shots[:6]):
             src = os.path.abspath(video) if sh[0] == '__reel__' else os.path.join(upath, sh[0])
-            focus = 0.5 if sh[0] == '__reel__' else _focus(job, sh, opt)
-            fr = f'{tmp}/f{i}.png'
             still = src.lower().endswith(('.jpg', '.jpeg', '.png', '.webp'))
-            subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-y'] + ([] if still else ['-ss', f'{float(sh[1] or 0) + 0.5:.2f}']) + ['-i', src,
-                            '-frames:v', '1', '-vf', f"scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,"
-                            f"crop={W}:{H}:'(iw-{W})*{focus:.3f}':'(ih-{H})*0.3'", fr],
-                           capture_output=True)
-            if not os.path.exists(fr):
-                continue
-            mean, spread = frame_score(fr, box)
-            picks.append((i, sh, focus, mean, spread))
-            if LUMA_DARK <= mean <= LUMA_SWAP:
-                break
-        if not picks:
+            for dt in ((0.0,) if still else (0.5, 1.5, 3.0) if sh[0] != '__reel__' else (0.0,)):
+                if not still and sh[1] is not None and len(sh) > 2 and dt > float(sh[2] or 0) - 0.2:
+                    continue
+                full = f'{tmp}/full{len(cands)}.png'
+                subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-y'] + ([] if still else
+                               ['-ss', f'{float(sh[1] or 0) + dt:.2f}']) + ['-i', src, '-frames:v', '1', full],
+                               capture_output=True)
+                if os.path.exists(full):
+                    cands.append((i, sh, full))
+        if not cands:
             raise ValueError('opener: no frame could be read')
-        i, sh, focus, mean, spread = next((p for p in picks if LUMA_DARK <= p[3] <= LUMA_SWAP),
-                                          min(picks, key=lambda p: abs(p[3] - (LUMA_DARK + LUMA_OK) / 2)))
+        try:
+            FP.detect([c[2] for c in cands])
+        except Exception:                           # noqa: BLE001  the rules fall back to text and empty area
+            pass
+        for n, (i, sh, full) in enumerate(cands):
+            iw, ih = Image.open(full).size
+            ww = min(1.0, ih * W / H / iw)
+            prefer = 0.5 if sh[0] == '__reel__' else _focus(job, sh, opt)
+            if ww < 1.0:
+                focus, v = FP.best_window(full, ww, mask, prefer)
+            else:
+                focus, v = 0.5, FP.judge(full, (0.0, 0.0, 1.0, 1.0), mask)
+            fr = f'{tmp}/f{n}.png'
+            im = Image.open(full).convert('RGB')
+            k = max(W / iw, H / ih)
+            im = im.resize((max(W, round(iw * k)), max(H, round(ih * k))), Image.LANCZOS)
+            x0, y0 = round((im.width - W) * focus), round((im.height - H) * 0.3)
+            im.crop((x0, y0, x0 + W, y0 + H)).save(fr)
+            mean, spread = frame_score(fr, box)
+            picks.append((n, sh, focus, mean, spread, v, full, ww))
+            if v['ok'] and LUMA_DARK <= mean <= LUMA_SWAP:
+                break
+        n, sh, focus, mean, spread, v, full, ww = max(
+            picks, key=lambda p: (p[5]['ok'], LUMA_DARK <= p[3] <= LUMA_SWAP, p[5]['score']))
+        i = n
+        if v['ok'] and sh[1] is None:              # rule 6: a clean still is remembered for the game
+            url = next((it.get('url') for it in job.get('footage') or [] if os.path.join(upath, it.get('file', '')) == sh[0]), None)
+            if url:
+                FP.remember(job.get('game'), {'kind': 'keyart' if any(it.get('kind') == 'keyart' and it.get('url') == url
+                            for it in job.get('footage') or []) else 'screenshot', 'url': url, 'focus': round(focus, 3)})
+        if not v['ok']:
+            print(f"opener: no cover frame passes the frame rules ({'; '.join(v['why'])}); the best one is used", flush=True)
+        FP.ENTRIES.insert(0, ('opening card', FP.tile(full, ((1 - ww) * focus, 0.0, (1 - ww) * focus + ww, 1.0), mask), v))
         strength = 1.0 + max(0.0, (mean - LUMA_OK) / 60) + max(0.0, (spread - BUSY_OK) / 60)
         if strength > 1.0:                          # bright or busy behind the text: a stronger shadow
             png, box = card_png(job, opt, f'{tmp}/card.png', strength=min(strength, 1.9))

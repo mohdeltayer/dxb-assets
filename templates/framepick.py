@@ -1,0 +1,413 @@
+"""Image and scene selection, every Reel (Mohammad, 3 Dec 2026).
+
+Case: the Famitsu Reel of 3 Dec showed Expelled from Paradise on a frame with a face cut at the edge, the game's own
+dialogue box sliced by the crop and an empty wall behind our text. Every picture we show (opening cards, stills, list and
+chart rows, each shot taken from a trailer) is judged here, on the frame as it is cropped:
+
+  1. a clear subject: a face, a character, a creature, a vehicle, the product, or a recognisable scene; frames that are
+     mostly wall, sky, ground, fog, a loading screen or black are rejected;
+  2. no on-screen text from the source in our window: dialogue boxes, subtitles, menus, HUD, title cards, ratings slates,
+     other outlets' logos (tesseract on the cropped window);
+  3. the face or main figure whole, never cut by an edge of our window, and clear of where our headline, lines and
+     figures sit (`mask`: our own text layer, white where we draw).
+
+Autofix, never a refusal: callers take the best passing frame, else move the window, else another moment or picture, else
+the best frame found, with a warning. Nothing here stops a Reel.
+
+  judge(img, win, mask)                -> verdict {ok, why, score, subject}
+  best_window(img, ww, mask, prefer)   -> (focus 0..1, verdict) for a 9:16 window of width share `ww` across `img`
+  detect(paths)                        -> per image {boxes, face} (YOLOv8n and YuNet, as autofocus uses)
+  contained(src, out, mask)            -> a 9:16 still: `src` whole over a blurred, dimmed copy of itself (rule 4's last step)
+  sheet(entries, out)                  -> one image of every chosen frame as cropped, with its verdict (rule 5)
+  remember(game, pick) / recall(game)  -> the per-game art file, templates/assets/game-art.json (rule 6)
+"""
+import hashlib
+import json
+import os
+import re
+import subprocess
+import sys
+import tempfile
+import time
+
+from PIL import Image, ImageDraw, ImageFilter, ImageStat
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+
+ART = os.path.join(HERE, 'assets', 'game-art.json')
+TEXT_CONF = 70           # tesseract confidence for a source word (reel._words uses the same)
+TEXT_LETTERS = 3         # a word of three letters or more; single glyphs and textures are not text
+CELLS = (9, 16)          # the window split in cells across and down, to measure empty area
+FLAT_STD = 7.0           # a cell this flat (luma spread) is wall, sky, ground, fog or a flat card
+FLAT_MAX = 0.55          # no subject and more than this share flat: mostly empty
+FLAT_MAX_SUBJECT = 0.80  # a subject but this much flat around it: still mostly empty
+DARK = 24                # mean luma under this is black (a fade, a loading screen)
+SUBJECT_MIN = 0.012      # a figure box of at least this share of the window counts as the subject
+FACE_MIN = 0.04          # a face this tall (share of the window height) counts as a face
+EDGE = 0.006             # how far past an edge of the window a box may run and still be whole
+UNDER_FACE = 0.10        # share of the face that may sit under our text
+UNDER_FIGURE = 0.40      # share of the figure that may sit under our text
+BUDGET = float(os.environ.get('FRAMEPICK_BUDGET', '150'))   # seconds per job; past it the frames are taken as they are
+SPENT = [0.0]
+ENTRIES = []             # (label, tile, verdict) of every frame chosen in this job, for the sheet (rule 5)
+_DET = {}
+_WORDS = {}
+
+_BOXES_PY = r"""
+import json, os, sys
+w, cls, paths = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]
+from ultralytics import YOLO
+if not os.path.exists(w):
+    os.makedirs(os.path.dirname(w) or '.', exist_ok=True)
+    from ultralytics.utils.downloads import attempt_download_asset
+    attempt_download_asset(w)
+out = []
+for r in YOLO(w).predict(paths, imgsz=640, conf=0.30, classes=cls, device='cpu', verbose=False):
+    h, wd = r.orig_shape
+    out.append([[x1 / wd, y1 / h, x2 / wd, y2 / h, int(c)] for (x1, y1, x2, y2), c in
+                zip(r.boxes.xyxy.tolist(), r.boxes.cls.tolist())])
+print('@@' + json.dumps(out))
+"""
+
+
+def budget_left():
+    return SPENT[0] < BUDGET
+
+
+def _key(path):
+    st = os.stat(path)
+    return f'{os.path.abspath(path)}:{st.st_size}:{int(st.st_mtime)}'
+
+
+def detect(paths):
+    """{'boxes': [[x0, y0, x1, y1, class] normalised], 'face': (x0, y0, x1, y1) or None} per image path. The detectors
+    are the ones autofocus already runs (reel.YOLO_WEIGHTS, reel.detect_faces); when they cannot run, boxes and face are
+    empty and the judge falls back to the empty-area and text rules."""
+    import reel
+    todo = [p for p in paths if _key(p) not in _DET]
+    if todo:
+        t0 = time.time()
+        env = dict(os.environ)
+        if os.path.isdir(reel.YOLO_LIBS):
+            env['PYTHONPATH'] = reel.YOLO_LIBS + os.pathsep + env.get('PYTHONPATH', '')
+        boxes = [[] for _ in todo]
+        try:
+            r = subprocess.run([sys.executable, '-c', _BOXES_PY, reel.YOLO_WEIGHTS,
+                                json.dumps(reel.SUBJECT_CLASSES)] + todo, capture_output=True, text=True, env=env,
+                               check=True, timeout=240)
+            boxes = json.loads([ln for ln in r.stdout.splitlines() if ln.startswith('@@')][-1][2:])
+        except Exception as e:                  # noqa: BLE001  never a hold
+            why = (getattr(e, 'stderr', '') or str(e)).strip().splitlines()[-1:] or ['?']
+            print(f'framepick: figure detector unavailable ({why[0][:140]})', file=sys.stderr)
+        faces = reel.detect_faces(todo, what='framepick')
+        for p, b, f in zip(todo, boxes, faces):
+            face = None
+            if f:
+                w, h = Image.open(p).size
+                cx, hs, _yaw, cy = f[0], f[1], f[2], (f[3] if len(f) > 3 else 0.4)
+                fw = hs * 0.8 * h / w            # a face is about 0.8 as wide as tall
+                face = (cx - fw / 2, cy - hs / 2, cx + fw / 2, cy + hs / 2)
+            _DET[_key(p)] = {'boxes': b, 'face': face}
+        SPENT[0] += time.time() - t0
+    return [_DET[_key(p)] for p in paths]
+
+
+def words(path):
+    """[(word, x0, y0, x1, y1) normalised] tesseract reads in the image; [] without tesseract (warned once)."""
+    k = _key(path)
+    if k not in _WORDS:
+        import reel
+        t0 = time.time()
+        im = Image.open(path).convert('RGB')
+        if im.width < 1280:
+            im = im.resize((1280, round(im.height * 1280 / im.width)), Image.LANCZOS)
+        b = reel._word_boxes(im, TEXT_CONF, TEXT_LETTERS)
+        if b is None:
+            print('framepick: tesseract missing, source text not read', file=sys.stderr)
+            b = []
+        _WORDS[k] = [(w, l / im.width, t / im.height, r / im.width, bt / im.height) for w, l, t, r, bt in b]
+        SPENT[0] += time.time() - t0
+    return _WORDS[k]
+
+
+def _inter(a, b):
+    x0, y0, x1, y1 = max(a[0], b[0]), max(a[1], b[1]), min(a[2], b[2]), min(a[3], b[3])
+    return max(0.0, x1 - x0) * max(0.0, y1 - y0)
+
+
+def _area(a):
+    return max(0.0, a[2] - a[0]) * max(0.0, a[3] - a[1])
+
+
+def _cut(box, win, sides='lrtb'):
+    """True when `box` runs past an edge of `win` that it also crosses (part in, part out)."""
+    l, t, r, b = box
+    x0, y0, x1, y1 = win
+    return (('l' in sides and l < x0 - EDGE < r) or ('r' in sides and l < x1 + EDGE < r) or
+            ('t' in sides and t < y0 - EDGE < b) or ('b' in sides and t < y1 + EDGE < b))
+
+
+def _under(box, win, mask):
+    """Share of `box` (image coordinates) that lands under our text in `mask` (L image of the output frame)."""
+    if mask is None:
+        return 0.0
+    x0, y0, x1, y1 = win
+    W, H = mask.size
+    l = max(0, int((box[0] - x0) / (x1 - x0) * W)); r = min(W, int((box[2] - x0) / (x1 - x0) * W))
+    t = max(0, int((box[1] - y0) / (y1 - y0) * H)); b = min(H, int((box[3] - y0) / (y1 - y0) * H))
+    if r <= l or b <= t:
+        return 0.0
+    return ImageStat.Stat(mask.crop((l, t, r, b))).mean[0] / 255.0
+
+
+def _flat(im):
+    """Share of the window's cells that are flat (wall, sky, ground, fog), and the mean luma."""
+    g = im.convert('L').resize((CELLS[0] * 8, CELLS[1] * 8))
+    flat = 0
+    for i in range(CELLS[0]):
+        for j in range(CELLS[1]):
+            if ImageStat.Stat(g.crop((i * 8, j * 8, i * 8 + 8, j * 8 + 8))).stddev[0] < FLAT_STD:
+                flat += 1
+    return flat / (CELLS[0] * CELLS[1]), ImageStat.Stat(g).mean[0]
+
+
+def judge(path, win=(0.0, 0.0, 1.0, 1.0), mask=None, sides='lrtb'):
+    """The verdict on image `path` shown through window `win` (normalised x0, y0, x1, y1 of the image), with our text
+    where `mask` is white. `sides`: the window edges that are ours to choose (a full-height 9:16 crop: 'lr'), where a
+    figure cut is our crop's doing; a face cut by any edge fails. Returns {ok, why, score, subject}."""
+    im = Image.open(path).convert('RGB')
+    W, H = im.size
+    crop = im.crop((round(win[0] * W), round(win[1] * H), round(win[2] * W), round(win[3] * H)))
+    why = []
+    flat, luma = _flat(crop)
+    if luma < DARK:
+        why.append('black')
+    det = detect([path])[0]
+    warea = _area(win)
+    text = [w for w, *b in words(path) if _inter(b, win) > 0.5 * _area(b)]
+    if text:
+        why.append('source text: ' + ' '.join(text[:4]))
+    face = det['face']
+    if face and (_inter(face, win) < 0.3 * _area(face) or (face[3] - face[1]) / (win[3] - win[1]) < FACE_MIN):
+        face = None                              # outside our window, or too small to be the subject
+    figs = [b[:4] for b in det['boxes'] if _inter(b[:4], win) > 0.3 * _area(b[:4]) and _area(b[:4]) / warea >= SUBJECT_MIN]
+    fig = max(figs, key=_area) if figs else None
+    subject = 'face' if face else 'figure' if fig else None
+    if not subject and flat > FLAT_MAX:
+        why.append(f'no clear subject ({flat:.0%} empty)')
+    elif subject and flat > FLAT_MAX_SUBJECT:
+        why.append(f'mostly empty ({flat:.0%})')
+    if face:
+        if _cut(face, win):
+            why.append('face cut by the edge')
+        elif _under(face, win, mask) > UNDER_FACE:
+            why.append('face under our text')
+    if fig:
+        if _cut(fig, win, sides):
+            why.append('figure cut by the edge')
+        elif _under(fig, win, mask) > UNDER_FIGURE:
+            why.append('figure under our text')
+    main = face or fig
+    score = {'face': 2.0, 'figure': 1.2, None: 0.4}[subject] - 0.6 * flat
+    if main:
+        score += min(_area(main) / warea, 0.3)
+        cx = ((main[0] + main[2]) / 2 - win[0]) / (win[2] - win[0])
+        score -= 0.4 * abs(cx - 0.5)
+    score -= 3.0 * len(why)
+    return {'ok': not why, 'why': why, 'score': round(score, 3), 'subject': subject,
+            'box': [round(v, 4) for v in main] if main else None}
+
+
+def best_window(path, ww, mask=None, prefer=None, steps=21):
+    """The 9:16 window (full height, `ww` of the image's width) that passes and frames the subject best: (focus,
+    verdict). `prefer` (a focus) breaks ties. When none passes, the best scoring one, its verdict carrying why."""
+    best = None
+    for k in range(steps):
+        f = k / (steps - 1)
+        x0 = (1 - ww) * f
+        v = judge(path, (x0, 0.0, x0 + ww, 1.0), mask, sides='lr')
+        key = (v['ok'], v['score'] - (0.2 * abs(f - prefer) if prefer is not None else 0))
+        if best is None or key > best[0]:
+            best = (key, f, v)
+    return best[1], best[2]
+
+
+def mask_from(layer_png, grow=24):
+    """Our text layer (RGBA) as a mask: white where we draw, grown by `grow` px so a face never touches a letter."""
+    a = Image.open(layer_png).convert('RGBA').split()[3].point(lambda v: 255 if v > 60 else 0)
+    return a.filter(ImageFilter.MaxFilter(grow * 2 + 1)) if grow else a
+
+
+def mask_boxes(boxes, size=(1080, 1920)):
+    """A mask from rectangles (output pixels), for layouts whose text layer is drawn later."""
+    m = Image.new('L', size, 0)
+    d = ImageDraw.Draw(m)
+    for b in boxes:
+        d.rectangle(b, fill=255)
+    return m
+
+
+def contained(src, out, size=(1080, 1920), mask=None):
+    """Rule 4's last step: the picture whole (box art, or a screenshot no window can frame) over a blurred, dimmed copy
+    of itself. It is placed, and if needed shrunk (to 60% of the width at most), where it overlaps our text least."""
+    im = Image.open(src).convert('RGB')
+    W, H = size
+    k = max(W / im.width, H / im.height)
+    bg = im.resize((round(im.width * k), round(im.height * k)), Image.LANCZOS)
+    bg = bg.crop(((bg.width - W) // 2, (bg.height - H) // 2, (bg.width - W) // 2 + W, (bg.height - H) // 2 + H))
+    bg = bg.filter(ImageFilter.GaussianBlur(40)).point(lambda v: int(v * 0.5))
+    m = mask.resize(size) if mask is not None else None
+    best = None
+    for share in (1.0, 0.85, 0.7, 0.6):
+        s = min((W - 80) * share / im.width, H * 0.42 / im.height)
+        fw, fh = round(im.width * s), round(im.height * s)
+        for y in range(240, H - 440 - fh + 1, 40):
+            for x in sorted({(W - fw) // 2, 40, W - 40 - fw}):
+                over = ImageStat.Stat(m.crop((x, y, x + fw, y + fh))).mean[0] / 255 if m is not None else 0.0
+                key = (round(over, 2), -share, abs(y - 420))
+                if best is None or key < best[0]:
+                    best = (key, x, y, fw, fh)
+        if best[0][0] <= 0.05:
+            break
+    _, x, y, fw, fh = best
+    fg = im.resize((fw, fh), Image.LANCZOS)
+    sh = Image.new('L', size, 0)
+    ImageDraw.Draw(sh).rectangle([x - 6, y - 6, x + fw + 6, y + fh + 6], fill=170)
+    bg.paste((0, 0, 0), (0, 0), sh.filter(ImageFilter.GaussianBlur(18)))
+    bg.paste(fg, (x, y))
+    bg.save(out, quality=94)
+    return out
+
+
+def tile(path, win, mask=None, w=270):
+    """The frame as cropped, at sheet size, our text area tinted so a face under it shows."""
+    im = Image.open(path).convert('RGB')
+    W, H = im.size
+    c = im.crop((round(win[0] * W), round(win[1] * H), round(win[2] * W), round(win[3] * H)))
+    c = c.resize((w, max(1, round(c.height * w / c.width))), Image.LANCZOS)
+    if mask is not None:
+        m = mask.resize(c.size).point(lambda v: 70 if v else 0)
+        c.paste((40, 182, 246), (0, 0), m)
+    return c
+
+
+def sheet(entries, out, w=270):
+    """Rule 5: every chosen frame as cropped, in one image: entries [(label, PIL tile, verdict)]. A failed verdict is
+    framed in red with its reason; a pass in azure."""
+    if not entries:
+        return None
+    from fast_ar import F  # noqa: F401  (Dubai when present; the labels are Latin and digits, so the default is fine)
+    cols = min(6, len(entries))
+    th = max(t.height for _, t, _ in entries)
+    rows = (len(entries) + cols - 1) // cols
+    sh = Image.new('RGB', (cols * (w + 12) + 12, rows * (th + 64) + 12), (20, 19, 50))
+    d = ImageDraw.Draw(sh)
+    for i, (label, t, v) in enumerate(entries):
+        x, y = 12 + (i % cols) * (w + 12), 12 + (i // cols) * (th + 64)
+        sh.paste(t, (x, y))
+        col = (40, 182, 246) if v.get('ok') else (230, 70, 60)
+        d.rectangle([x - 3, y - 3, x + t.width + 2, y + t.height + 2], outline=col, width=3)
+        d.text((x, y + th + 6), label[:40], fill=(244, 243, 255))
+        d.text((x, y + th + 24), ('PASS ' + (v.get('subject') or 'scene')) if v.get('ok') else
+               ('FIX ' + '; '.join(v.get('why', []))[:44]), fill=col)
+        if v.get('note'):
+            d.text((x, y + th + 42), str(v['note'])[:44], fill=(201, 200, 230))
+    os.makedirs(os.path.dirname(out) or '.', exist_ok=True)
+    sh.save(out, quality=88)
+    return out
+
+
+# ---- rule 6: the per-game art file --------------------------------------------------------------------------------
+
+def game_key(name):
+    return re.sub(r'[^a-z0-9]+', ' ', str(name or '').lower()).strip()
+
+
+def load():
+    try:
+        return json.load(open(ART, encoding='utf-8'))
+    except (OSError, ValueError):
+        return {}
+
+
+def recall(game, kinds=None):
+    """Good picks remembered for `game`, best first: [{kind, url|repo, focus, at, ...}]."""
+    picks = load().get(game_key(game), [])
+    return [p for p in picks if not kinds or p.get('kind') in kinds]
+
+
+def _store(art, game, pick, limit=12):
+    k = game_key(game)
+    sig = lambda p: (p.get('url') or p.get('repo'), p.get('t'))
+    old = [p for p in art.get(k, []) if sig(p) != sig(pick)]
+    order = {'keyart': 0, 'trailer': 1, 'screenshot': 2, 'boxart': 3}
+    art[k] = sorted([pick] + old, key=lambda p: order.get(p.get('kind'), 4))[:limit]
+
+
+def merge(path):
+    """Fold a render's picks ($RUNNER_TEMP/art-picks.json, one per line) into the art file, after the workflow's reset
+    to the latest main, so parallel renders never overwrite each other's picks."""
+    art = load()
+    n = 0
+    for ln in open(path, encoding='utf-8'):
+        if ln.strip():
+            d = json.loads(ln)
+            _store(art, d['game'], d['pick'])
+            n += 1
+    os.makedirs(os.path.dirname(ART), exist_ok=True)
+    json.dump(art, open(ART, 'w', encoding='utf-8'), ensure_ascii=False, indent=1, sort_keys=True)
+    print(f'framepick: {n} picks merged into {os.path.relpath(ART)}')
+
+
+def remember(game, pick, limit=12):
+    """Add a passing pick for `game` (kind keyart | trailer | screenshot | boxart; url, or file and t for a trailer
+    moment; focus) to the art file, newest first, no duplicates. A pick without a url or repo path is not kept (nothing
+    to fetch next time). Never raises."""
+    try:
+        if not game or not (pick.get('url') or pick.get('repo')):
+            return False
+        pick = dict(pick, at=time.strftime('%Y-%m-%d'))
+        art = load()
+        _store(art, game, pick, limit)
+        os.makedirs(os.path.dirname(ART), exist_ok=True)
+        json.dump(art, open(ART, 'w', encoding='utf-8'), ensure_ascii=False, indent=1, sort_keys=True)
+        if os.environ.get('RUNNER_TEMP'):        # the workflow merges these after its reset to main
+            with open(os.path.join(os.environ['RUNNER_TEMP'], 'art-picks.json'), 'a', encoding='utf-8') as fh:
+                fh.write(json.dumps({'game': game, 'pick': pick}, ensure_ascii=False) + '\n')
+        return True
+    except Exception as e:                       # noqa: BLE001
+        print(f'framepick: art file not written: {e}', file=sys.stderr)
+        return False
+
+
+def fetch(url, folder):
+    """A remembered picture on disk (cached by its url), or None."""
+    os.makedirs(folder, exist_ok=True)
+    dst = os.path.join(folder, 'art-' + hashlib.sha1(url.encode()).hexdigest()[:12] + '.jpg')
+    if not os.path.exists(dst):
+        subprocess.run(['curl', '-sL', '-m', '40', '-o', dst, url], capture_output=True)
+    try:
+        Image.open(dst).verify()
+        return dst
+    except Exception:                            # noqa: BLE001
+        return None
+
+
+def video_frame(f, t, out, width=1280):
+    """One frame of video `f` at `t` seconds, `width` wide, as a png; None when nothing decodes there."""
+    subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-y', '-ss', f'{max(0.0, t):.2f}', '-i', f, '-frames:v', '1',
+                    '-vf', f'scale={width}:-2', out], capture_output=True)
+    return out if os.path.exists(out) else None
+
+
+if __name__ == '__main__':                        # framepick.py judge <image> [x0 y0 x1 y1]
+    if len(sys.argv) > 2 and sys.argv[1] == 'judge':
+        win = tuple(map(float, sys.argv[3:7])) if len(sys.argv) >= 7 else (0, 0, 1, 1)
+        print(json.dumps(judge(sys.argv[2], win), ensure_ascii=False))
+    elif len(sys.argv) > 2 and sys.argv[1] == 'merge':
+        merge(sys.argv[2])
+    elif len(sys.argv) > 2 and sys.argv[1] == 'best':
+        print(json.dumps(best_window(sys.argv[2], float(sys.argv[3]) if len(sys.argv) > 3 else 0.316)))
+    else:
+        print(__doc__)

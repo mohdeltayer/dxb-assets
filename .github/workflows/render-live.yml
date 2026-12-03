@@ -283,6 +283,7 @@ jobs:
           echo "OUT=$out" >> "$GITHUB_ENV"
           stem="${out%.mp4}"; base="${stem%-reel-v*}"
           files="$out $base-strip.jpg $base-sheet.jpg"
+          if [ -f "$base-frames.jpg" ]; then files="$files $base-frames.jpg"; fi   # every chosen frame as cropped (3 Dec 2026)
           # one verdict per Reel (item H): pass, the soft notes and anything the server fixed
           export DISPATCHES=$(python templates/jobsha.py count "$(basename "$JOB" .json)")
           # the job stays on main after the render, as rendered (adv-20261117-server-speed-for-p2 C): jobs/done/<name>.json
@@ -326,6 +327,7 @@ jobs:
             if [ -f "$RUNNER_TEMP/blocked-new.json" ]; then python templates/blocked.py merge "$RUNNER_TEMP/blocked-new.json" && looks="$looks templates/assets/blocked-stretches.json"; fi
             # footage library (adv-20261118-templates-never-refuse B): this Reel's files and stretches, read first next time
             python templates/footlib.py record "$RUNNER_TEMP/job-rendered.json" "$base-qc.json" && looks="$looks templates/assets/footage-library.json" || true
+            if [ -f "$RUNNER_TEMP/art-picks.json" ]; then python templates/framepick.py merge "$RUNNER_TEMP/art-picks.json" && looks="$looks templates/assets/game-art.json"; fi   # the per-game art file (3 Dec 2026)
             git add --sparse -f $files templates/assets/render-times.json $looks
             mkdir -p jobs/done; cp "$RUNNER_TEMP/job-rendered.json" "$JOB_DONE"; git add --sparse -f "$JOB_DONE"
             if [ -f "$JOB" ]; then git rm -q "$JOB"; fi
