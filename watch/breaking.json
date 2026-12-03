@@ -1,10 +1,28 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-03T18:52:06Z",
- "seq": 1197,
+ "generated_at": "2026-12-03T19:15:18Z",
+ "seq": 1198,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 30402,
+   "source": "Nintendo of America (YouTube)",
+   "source_kind": "youtube",
+   "title": "You must fight to survive.",
+   "url": "https://www.youtube.com/shorts/thJ2rg5WbzI",
+   "published": "2026-12-03T19:00Z",
+   "first_seen": "2026-12-03T19:15:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i1.ytimg.com/vi/thJ2rg5WbzI/hqdefault.jpg"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1198
+  }
+ ],
  "recent": [
   {
    "id": 30327,
@@ -962,51 +980,13 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1139
-  },
-  {
-   "id": 29245,
-   "source": "PlayStation (YouTube)",
-   "source_kind": "youtube",
-   "title": "Go Slimey Go! - Gameplay Trailer | PS5 & PS4 Games",
-   "url": "https://www.youtube.com/watch?v=KfU7Wb0UopQ",
-   "published": "2026-12-02T19:00Z",
-   "first_seen": "2026-12-02T19:15:04Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i4.ytimg.com/vi/KfU7Wb0UopQ/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=KfU7Wb0UopQ"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1137
-  },
-  {
-   "id": 29228,
-   "source": "Xbox Wire",
-   "source_kind": "official",
-   "title": "Making It Easier to Build and Ship Games on XBOX",
-   "url": "https://news.xbox.com/en-us/2026/12/02/making-easier-build-and-ship-games-xbox/",
-   "published": "2026-12-02T19:00Z",
-   "first_seen": "2026-12-02T19:00:05Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Deploy-CLI-only@2x-7735cadfc03970f34f66.png"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1136
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-03T18:50:14Z",
+  "last_poll_at": "2026-12-03T19:15:14Z",
   "sources_enabled": 101,
-  "sources_ok": 100,
+  "sources_ok": 101,
   "sources_failing": 0,
   "failed": []
  }
