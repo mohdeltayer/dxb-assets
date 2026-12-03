@@ -1,10 +1,32 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-03T22:50:21Z",
- "seq": 1206,
+ "generated_at": "2026-12-03T22:52:06Z",
+ "seq": 1207,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [
+ "items": [],
+ "recent": [
+  {
+   "id": 30757,
+   "source": "Xbox (YouTube)",
+   "source_kind": "youtube",
+   "title": "Acornia: Mirror Worlds | Release Date Trailer - March 4, 2027",
+   "url": "https://www.youtube.com/watch?v=jnB95EI3NcA",
+   "published": "2026-12-03T22:30Z",
+   "first_seen": "2026-12-03T22:50:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i3.ytimg.com/vi/jnB95EI3NcA/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=jnB95EI3NcA"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1206
+  },
   {
    "id": 30756,
    "source": "PlayStation (YouTube)",
@@ -26,29 +48,6 @@
    "breaking_source": true,
    "breaking_seq": 1206
   },
-  {
-   "id": 30757,
-   "source": "Xbox (YouTube)",
-   "source_kind": "youtube",
-   "title": "Acornia: Mirror Worlds | Release Date Trailer - March 4, 2027",
-   "url": "https://www.youtube.com/watch?v=jnB95EI3NcA",
-   "published": "2026-12-03T22:30Z",
-   "first_seen": "2026-12-03T22:50:14Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i3.ytimg.com/vi/jnB95EI3NcA/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=jnB95EI3NcA"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1206
-  }
- ],
- "recent": [
   {
    "id": 30720,
    "source": "Xbox (YouTube)",
