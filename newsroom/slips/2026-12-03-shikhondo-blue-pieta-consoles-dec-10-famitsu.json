@@ -1,0 +1,35 @@
+{
+ "id": "2026-12-03-shikhondo-blue-pieta-consoles-dec-10-famitsu",
+ "state": "built",
+ "problems": [],
+ "flags": [
+  "slip texts fixed mechanically: headline, spoken",
+  "name not in names-ar: «الناشرة سي إف كي (CFK)» (spoken); add it there as Proposed",
+  "name not in names-ar: «من تطوير استوديو ديرفارم (DeerFarm)» (spoken); add it there as Proposed",
+  "text fixed mechanically: spoken: names not in names-ar written in Latin: CFK, DeerFarm",
+  "warning: text: line 2: «DeerFarm» is not in newsroom/names-ar.md: add it there (Arabic form agreed) before the render, or, for a game, write it in Latin letters only",
+  "warning: text: line 2: these words are not in the paragraph: ديرفارم; the lines, read in order, are the spoken paragraph (a word may be left out, none added): rewrite the line from the paragraph, or the paragraph to carry it"
+ ],
+ "at": "2026-12-03T05:13:41Z",
+ "footage": {
+  "name": "Trailer_EN",
+  "width": 1920,
+  "height": 1080,
+  "fps": 60.0,
+  "mbps": 5.63,
+  "rows": 1080,
+  "duration": 82.62,
+  "decode_clean": true
+ },
+ "names_to_review": [
+  "CFK",
+  "DeerFarm"
+ ],
+ "job": "jobs/live/shikhondo-blue-pieta-consoles-dec-10-famitsu.json",
+ "story": "newsroom/stories/2026-12-03-shikhondo-blue-pieta-consoles-dec-10-famitsu.json",
+ "lines": 5,
+ "shots": 11,
+ "run": "47040986963",
+ "lane": "live",
+ "build_secs": 48
+}
