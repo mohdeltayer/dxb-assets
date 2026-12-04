@@ -406,7 +406,8 @@ def _block_lines(text, size=None):
     return [' '.join(x) for x in lines if x]
 
 
-BLOCK_SIZES = (None, 52, 48, 44, 40, 36, 32)   # a long Latin name steps the block down, never under 32 px (2 Dec 2026)
+BLOCK_SIZES = (None,)   # one fixed size, reel.SHOW_LINE[0] (Mohammad, 4 Dec 2026: type never shrinks or grows to fit; a
+                        # block that overflows three lines is split into the next beat). Was (None, 52 ... 32), 2 Dec 2026.
 
 
 def _block_fit(text):
@@ -456,6 +457,23 @@ def _arabic_cut(t):
     return ' '.join(w[:k]), ' '.join(w[k:])
 
 
+TYPE_SAMPLE = ('أعلنت الشركة موعد صدور اللعبة الجديدة على أجهزة البلايستيشن والإكس بوكس والحاسب الشخصي في الربيع '
+               'المقبل مع عرض دعائي يكشف القصة والشخصيات وأسلوب اللعب')
+
+
+def type_limits():
+    """Characters per line at the fixed sizes, measured with the Dubai font on an ordinary Arabic news sentence."""
+    from PIL import Image, ImageDraw
+    import opener as OPx
+    probe = ImageDraw.Draw(Image.new('L', (reel.W, reel.H)))
+    room = reel.W - reel.R - reel.L
+    out = []
+    for what, size, lines in (('lines', reel.SHOW_LINE[0], 3), ('header', reel.SHOW_HEAD, 2), ('hook', OPx.HOOK_SIZE, 2)):
+        per = probe.textlength(TYPE_SAMPLE, font=reel.A.F('Bold', size), **reel.G.AR) / len(TYPE_SAMPLE)
+        out.append(f'{what} {size} px, about {int(room / per)} characters a line, {lines} lines')
+    return '; '.join(out)
+
+
 def story_blocks(job):
     """The new default layout's story text (Mohammad, 1 Dec 2026): the spoken paragraph as whole sentences, two to three
     full lines a block (a block over three lines is cut at the comma nearest its middle, else after its second line),
@@ -476,7 +494,7 @@ def story_blocks(job):
             continue
         if len(ls) < 2 or len(t.split()) < 4:    # a name too wide at every size and no room to cut: the headline names it
             import softgate as SG_
-            SG_.warn('story blocks', f'sentence too wide at 32 px, left off screen: {t[:80]}')
+            SG_.warn('story blocks', f'sentence too wide at the fixed line size, left off screen: {t[:80]}')
             continue
         good = [m.start() for m in re.finditer('،', t)
                 if re.match('[\u0621-\u064A]', t[m.start() + 1:].strip())   # the second part opens on an Arabic word
@@ -737,7 +755,7 @@ def default_layout(job):
     job['showcase_rows'] = 3
     if job.get('spoken'):
         job['story_blocks'] = True
-    job.setdefault('head_size', 76)
+    job['head_size'] = reel.SHOW_HEAD            # one fixed header size on every Reel (Mohammad, 4 Dec 2026)
     print('render_job: layout: new default (opening card + 16:9 window with text)'
           + (f'; dropped {", ".join(dropped)} (full-screen overlays)' if dropped else ''), flush=True)
     return True
@@ -2206,10 +2224,11 @@ def famitsu_frames(job, rows, sheet_out):
                 if not v['ok']:
                     f, v = FP.best_window(c, ww, mask, prefer)
                 cand = (c, f, ww, v)
-                if pick is None or (v['ok'], v['score']) > (pick[3]['ok'], pick[3]['score']):
+                rank = lambda x: (x[3]['ok'], x[3].get('subject') is not None, x[3]['score'])
+                if pick is None or rank(cand) > rank(pick):
                     pick = cand
-                if v['ok']:
-                    break
+                if v['ok'] and v.get('subject'):   # a clear subject wins at once; a passing scene waits for a better one
+                    break                         # (4 Dec 2026: several rows showed nothing recognisable)
             c, f, ww, v = pick
             note = None
             if not v['ok']:                     # rule 4's last step: box art, else the screenshot whole, on a blurred copy
@@ -2674,6 +2693,15 @@ def run(job, draft=False):
     print(f'render_job: sound: {snd_label}', flush=True)
     shot_list = shots(job, draft)
     new_layout = int(job.get('showcase_rows') or 2) >= 3 and job.get('layout') == 'showcase'
+    if new_layout:
+        try:
+            print('render_job: fixed type: ' + type_limits(), flush=True)
+        except Exception:                       # noqa: BLE001
+            pass
+    import platchips as PCH_                    # platform chips from the job's "platforms" only (Mohammad, 4 Dec 2026)
+    reel.PLATFORMS = PCH_.names(job) if new_layout else []
+    if reel.PLATFORMS:
+        print(f"render_job: platform chips: {', '.join(reel.PLATFORMS)}", flush=True)
     if new_layout:                              # the opening card is the grid tile, so the body's chip row needs no drop
         keep_top = reel.HEAD_TOP                # for the Reels icon: the full-width trailer fits (1 Dec 2026)
         reel.HEAD_TOP = keep_top - reel.CHIP_DROP

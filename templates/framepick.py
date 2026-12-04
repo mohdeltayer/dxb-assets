@@ -42,6 +42,8 @@ CELLS = (9, 16)          # the window split in cells across and down, to measure
 FLAT_STD = 5.0           # a cell this flat (luma spread) is wall, sky, ground, fog or a flat card
 FLAT_MAX = 0.65          # no subject and more than this share flat: mostly empty
 FLAT_MAX_SUBJECT = 0.80  # a subject but this much flat around it: still mostly empty
+SOFT = 4.0               # edge energy of the window under this: soft or blurred (blurred frames read 2 to 4.7, sharp 6 to 29)
+DIM, BLOWN = 30, 228     # mean luma: under DIM too dark to read, over BLOWN washed out (4 Dec 2026, D1: sharp and well lit)
 DARK = 16                # mean luma under this is black (a fade, a loading screen)
 SUBJECT_MIN = 0.012      # a figure box of at least this share of the window counts as the subject
 FACE_MIN = 0.04          # a face this tall (share of the window height) counts as a face
@@ -272,6 +274,14 @@ def judge(path, win=(0.0, 0.0, 1.0, 1.0), mask=None, sides='lrtb', text=True):
     why = []
     flat, luma = _flat(crop)
     dark = luma < DARK                           # black counts only with nothing to see in it (noir trailers)
+    g = crop.convert('L').resize((360, 640) if crop.height > crop.width else (640, 360))
+    edge = ImageStat.Stat(g.filter(ImageFilter.FIND_EDGES)).mean[0]
+    if edge < SOFT:
+        why.append(f'soft or blurred ({edge:.1f})')
+    if DARK <= luma < DIM:
+        why.append('too dark')
+    elif luma > BLOWN:
+        why.append('washed out')
     det = detect([path])[0]
     warea = _area(win)
     text = [w for w, *b in words(path) if _inter(b, win) > 0.5 * _area(b)] if text else []

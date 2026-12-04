@@ -201,7 +201,22 @@ def head_layer(headline, label, path, source, date, country=None, hs=HEAD_SIZE, 
               and all(_arabic(x.lstrip('«"“‏')[0]) for x in lines if x))   # a Latin-led wrap shrinks too
         return ok, f, lines
 
+    while FIXED_TYPE:                      # one fixed size (Mohammad, 4 Dec 2026): two lines, then three, at the same size;
+        for n in (HEAD_LINES, HEAD_LINES + 1):   # only a headline over three lines falls through to the old ladder
+            ok, f, lines = fits(hs, n)
+            if ok:
+                break
+        if ok:
+            if len(lines) > HEAD_LINES:
+                import softgate
+                softgate.warn('headline', f'headline on {len(lines)} lines at the fixed {hs} px (write it to two): {headline}')
+            break
+        import softgate
+        softgate.warn('headline', f'headline over three lines at the fixed {hs} px; it steps down (write it shorter): {headline}')
+        break
     while True:                            # a long Latin name shrinks the headline a little, never below HEAD_MIN
+        if FIXED_TYPE and ok:
+            break
         ok, f, lines = fits(hs, HEAD_LINES)
         if ok:
             break
@@ -704,7 +719,12 @@ def _credit_layer(text, path, low=False, size=36, y=None, band=False, room=None)
 #: back to back from SHOW_FIRST to the end card, and the credit row holds the clip's credit or source and date.
 #: reel(..., showcase=<reason>) or "layout": "showcase" with "showcase_reason" in a job file; a bare True stops.
 SHOWCASE = None                          # the picture box (x, y, w, h) while reel() builds a showcase cut
-SHOW_LINE = (56, 72)                     # story line size and step in the bottom band
+SHOW_LINE = (56, 72)                     # story line size and step in the bottom band; locked (Mohammad, 4 Dec 2026)
+SHOW_HEAD = 76                           # the header above the trailer in the new layout; locked (4 Dec 2026)
+FIXED_TYPE = False                       # set by reel() for the new layout: the header never shrinks to fit
+PLATFORMS = []                           # chip labels for the first seconds (render_job sets them from the job, 4 Dec 2026)
+PLAT_SECS = 4.0                          # how long the platform chips stay in the body
+PLAT_PAD = 14                            # between the header and the chip row
 SHOW_FACT, SHOW_CREDIT = 40, 34          # key facts and credit sizes
 SHOW_CREDIT_Y = G.SAFE_BOTTOM - 6        # credit baseline, the lowest row
 SHOW_FACT_Y = SHOW_CREDIT_Y - 58         # key facts baseline, above the credit
@@ -2436,20 +2456,24 @@ def reel(shots, headline, label, lines, source, date, out, theme='stylized', sou
             lines = lines(starts, end)
         if lines and isinstance(lines[0], str):
             lines = spread(lines, SHOW_FIRST if show else head_secs + 0.1, end)
-        global SHOWCASE
+        global SHOWCASE, FIXED_TYPE
+        FIXED_TYPE = bool(show and showcase_rows >= 3)   # the new layout's header is locked (4 Dec 2026)
         if show:                               # the box between the bands, the lines in the bottom band, back to back
             if not lines:
                 raise ValueError('showcase: the bottom band carries the story lines; a Reel with no lines would leave it empty')
             head_layer(headline, label, f'{tmp}/probe.png', source, date, country, hs=head_size, hst=head_size + 20,
                        theme=theme, meta_path=f'{tmp}/probe-meta.png', skin=skin)
+            import platchips as PCH            # the platform chips' row under the header (Mohammad, 4 Dec 2026)
+            plats = list(PLATFORMS) if PLATFORMS and PCH.fits(PLATFORMS, W - L - R) else []
+            plat_h = PCH.row_height(plats) + PLAT_PAD if plats else 0
             try:                               # Mohammad, 9 Nov 2026 evening: wide is the default; a two-line headline
                 fit_used = showcase_fit or 'wide'   # that leaves no room for it falls back to the fitted box
-                bx, by, bw, bh, lift = showcase_box(HEAD_GEOM['end'], bool(strip), rows=showcase_rows, fit=fit_used)
+                bx, by, bw, bh, lift = showcase_box(HEAD_GEOM['end'] + plat_h, bool(strip), rows=showcase_rows, fit=fit_used)
             except ValueError:
                 if showcase_fit:
                     raise
                 fit_used = 'fit'
-                bx, by, bw, bh, lift = showcase_box(HEAD_GEOM['end'], bool(strip), rows=showcase_rows, fit='fit')
+                bx, by, bw, bh, lift = showcase_box(HEAD_GEOM['end'] + plat_h, bool(strip), rows=showcase_rows, fit='fit')
                 print('showcase: the headline needs two lines, so the fitted box (cut it to one line for the wide one)', flush=True)
             showcase_fit = fit_used
             SHOWCASE = (bx, by, bw, bh)
@@ -2526,6 +2550,9 @@ def reel(shots, headline, label, lines, source, date, out, theme='stylized', sou
     if vivid and not skin and (style == 'frame' or (show and showcase_bg != 'blur')):   # the bottom waves stay for the whole
         # clip; the flat showcase's bottom band is designed, never bare (new default layout, Mohammad, 1 Dec 2026)
         layers.insert(0, (frame_layer(f'{tmp}/frame.png', theme, sum(map(ord, out))), 0, end))
+    if show and plats:                      # platform chips for the first seconds, under the header (4 Dec 2026)
+        import platchips as PCH
+        layers.append((PCH.layer(plats, f'{tmp}/plat.png', HEAD_GEOM['end'] + PLAT_PAD), 0, min(PLAT_SECS, end)))
     if MARK_PERSIST:                        # the play mark, small and half transparent, for the whole Reel (14 Oct 2026)
         layers.insert(0, (mark_layer(f'{tmp}/mark.png'), 0, end))
     fixed = len(layers)                     # these never get trimmed by the next line
