@@ -410,13 +410,40 @@ BLOCK_SIZES = (None,)   # one fixed size, reel.SHOW_LINE[0] (Mohammad, 4 Dec 202
                         # block that overflows three lines is split into the next beat). Was (None, 52 ... 32), 2 Dec 2026.
 
 
-def _block_fit(text):
+LAST_SIZES = (52, 48, 44, 40, 36, 32)   # only for a block whose Latin name is wider than a line even in short form
+
+
+def _latin_runs(text):
+    return [m.group(0).strip() for m in re.finditer(r"(?:[A-Za-z0-9&][A-Za-z0-9&:'’.\-!?]*\s*)+", text) if len(m.group(0).strip()) > 3]
+
+
+def latin_fit(text, job):
+    """A Latin name wider than one line at the fixed size cannot open its own line on Arabic (4 Dec 2026, Dungeons &
+    Dragons: Long Rest Tavern): it takes the job's short form (game_short), else the part after its colon."""
+    from PIL import Image, ImageDraw
+    probe = ImageDraw.Draw(Image.new('L', (reel.W, reel.H)))
+    f = reel.A.F('Bold', reel.SHOW_LINE[0])
+    room = reel.W - reel.R - reel.L
+    for run in _latin_runs(text):
+        if probe.textlength(run, font=f) <= room * 0.92:
+            continue
+        short = job.get('game_short') if job.get('game_short') and str(job['game_short']) in run else None
+        if not short and ':' in run:
+            tail = run.split(':', 1)[1].strip()
+            short = tail if len(tail.split()) >= 2 else run.split(':', 1)[0].strip()
+        if short and probe.textlength(short, font=f) <= room * 0.92:
+            print(f'render_job: story blocks: «{run}» is wider than a line at {reel.SHOW_LINE[0]} px; written «{short}»', flush=True)
+            text = text.replace(run, short)
+    return text
+
+
+def _block_fit(text, last=False):
     """(lines, size) for the first size at which `text` wraps to three lines or fewer that all fit the safe width with
     the real font (size None is the default line size); (lines at the default size, None) when no size fits."""
     from PIL import Image, ImageDraw
     probe = ImageDraw.Draw(Image.new('L', (reel.W, reel.H)))
     room = reel.W - reel.R - reel.L
-    for z in BLOCK_SIZES:
+    for z in BLOCK_SIZES + (LAST_SIZES if last else ()):
         ls = _block_lines(text, z)
         f = reel.A.F('Bold', z or reel.SHOW_LINE[0])
         if len(ls) <= 3 and all(probe.textlength(x, font=f, **reel.G.AR) <= room for x in ls):
@@ -482,7 +509,7 @@ def story_blocks(job):
     sp = re.sub(r'\s+', ' ', str(job.get('spoken') or '')).strip()
     if not sp:
         return
-    todo = _sentences(sp)
+    todo = _sentences(latin_fit(sp, job))
     blocks, sizes = [], {}
     while todo:
         t = todo.pop(0)
@@ -504,8 +531,13 @@ def story_blocks(job):
             head, tail = t[:cut + 1].strip(), t[cut + 1:].strip()
         else:                                    # else split near the middle, the second part opening on an Arabic word
             head, tail = _arabic_cut(t)          # never inside a Latin name (Ace Combat 8, 2 Dec: «Shilage التي ظهرت»)
-        if not tail:                             # no Arabic boundary to cut at: the sentence stays whole
-            blocks.append('\n'.join(ls))
+        if not tail:                             # no Arabic boundary to cut at: the one exception to the fixed size, so no
+            ls2, z2 = _block_fit(t, last=True)   # line opens on Latin (a name wider than a line even in short form)
+            blocks.append('\n'.join(ls2))
+            if z2:
+                sizes[blocks[-1]] = z2
+                import softgate as SG_
+                SG_.warn('story blocks', f'a name wider than a line at {reel.SHOW_LINE[0]} px: this block at {z2} px: {t[:80]}')
             continue
         todo[:0] = [x for x in (head, tail) if x]
     k = 0                                         # a block of one line joins a neighbour when the two fit in three
