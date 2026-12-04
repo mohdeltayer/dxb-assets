@@ -1,12 +1,31 @@
 {
  "id": "2026-12-04-echoranch-reveal-early-access-2027-steam",
- "state": "failed",
- "problems": [
-  "grammar_review missing: run the arabic-grammar-review stage on headline, spoken (the lines are cut from it), credit, instagram, x and threads, apply every required edit to the slip, then record \"grammar_review\": {\"by\": \"arabic-grammar-review\", \"at\": \"<ISO time>\", \"required_edits\": <n applied>, \"texts_sha\": \"<python3 templates/slip.py grammar-sha <slip>>\"}"
+ "state": "built",
+ "problems": [],
+ "flags": [
+  "slip texts fixed mechanically: headline",
+  "name not in names-ar: «بيان الناشر إكس دي (XD)» (credit); add it there as Proposed",
+  "text fixed mechanically: spoken: names not in names-ar written in Latin: XD; line: names not in names-ar written in Latin: XD"
  ],
- "flags": [],
- "at": "2026-12-04T13:08:05Z",
- "run": "47340737558",
+ "at": "2026-12-04T13:10:37Z",
+ "footage": {
+  "name": "Echoranch",
+  "width": 1920,
+  "height": 1080,
+  "fps": 29.97,
+  "mbps": 5.76,
+  "rows": 824,
+  "duration": 60.48,
+  "decode_clean": true
+ },
+ "names_to_review": [
+  "XD"
+ ],
+ "job": "jobs/live/echoranch-reveal-early-access-2027-steam.json",
+ "story": "newsroom/stories/2026-12-04-echoranch-reveal-early-access-2027-steam.json",
+ "lines": 6,
+ "shots": 16,
+ "run": "47341148345",
  "lane": "live",
- "build_secs": 12
+ "build_secs": 21
 }
