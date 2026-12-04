@@ -131,6 +131,43 @@ import showbox as SB   # noqa: E402  our cards and the person plate in the 16:9 
 UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36'
 
 
+MEZZ_H = 1080
+MEZZ_SECS = 240
+
+
+def mezzanine(job):
+    """In the new layout the trailer plays at its own width, 1080 at most, so a 4K source only costs time: Wolverine's
+    and Iron Man's IGN 4K masters ran the encode past the 15-minute limit (4 Dec 2026). Every footage file taller than
+    1080 rows is converted once to 1080p on the same timeline (timestamps copied, sound copied), the original kept beside
+    it; a conversion that fails or passes MEZZ_SECS leaves the original in place."""
+    for it in job.get('footage') or []:
+        f = str(it.get('file') or '')
+        if not f.lower().endswith(VIDEO_EXT):
+            continue
+        src = C.U + f
+        try:
+            h = reel._src_size(src)[1]
+        except Exception:                       # noqa: BLE001
+            continue
+        if h <= MEZZ_H:
+            continue
+        orig, tmp = src + '.orig.mp4', src + '.mezz.mp4'
+        t0 = time.time()
+        try:
+            subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-y', '-copyts', '-i', src, '-map', '0:v:0', '-map', '0:a?',
+                            '-vf', f'scale=-2:{MEZZ_H}:flags=lanczos', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '16',
+                            '-pix_fmt', 'yuv420p', '-c:a', 'copy', tmp], check=True, timeout=MEZZ_SECS)
+            os.replace(src, orig)
+            os.replace(tmp, src)
+            for cached in _cache_for(src):
+                os.remove(cached)
+            print(f'render_job: mezzanine: {f}: {h} rows to {MEZZ_H}p in {time.time() - t0:.0f} s', flush=True)
+        except (subprocess.SubprocessError, OSError) as e:
+            if os.path.exists(tmp):
+                os.remove(tmp)
+            print(f'render_job: mezzanine: {f}: kept at {h} rows ({type(e).__name__})', flush=True)
+
+
 def fetch(item):
     """One footage or art item into uploads, unless it is already there. Video is decoded in full once
     (advisor, 21 Oct 2026, after the Battlefield 1 Reel carried a damaged IGN download): any error line means one
@@ -2863,6 +2900,8 @@ def run(job, draft=False):
         SG_.guarded('game footage', game_footage, job)   # each game named gets its own footage (4 Dec 2026, point 4)
     for item in job.get('footage', []):
         fetch(item)
+    if SG_.soft(job) and job.get('layout') == 'showcase':
+        SG_.guarded('mezzanine', mezzanine, job)  # 4K sources to 1080p once: the picture box is at most 1080 wide
     gfx(job)
     t_fetch = time.time()                       # stage times (adv-20261117-server-speed-for-p2 D, templates/stagetimes.py)
     source_check(job)
