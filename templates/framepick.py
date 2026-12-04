@@ -264,6 +264,20 @@ def _flat(im):
     return flat / (CELLS[0] * CELLS[1]), ImageStat.Stat(g).mean[0]
 
 
+def _lit_face(path, win):
+    """True when the detector found a face in the window whose own brightness reads (a dark scene lit on the face)."""
+    try:
+        f = detect([path])[0].get('face')
+        if not f or _inter(f[:4], win) < 0.5 * _area(f[:4]):
+            return False
+        im = Image.open(path).convert('L')
+        W, H = im.size
+        box = (round(f[0] * W), round(f[1] * H), round(f[2] * W), round(f[3] * H))
+        return ImageStat.Stat(im.crop(box)).mean[0] >= DIM + 15
+    except Exception:                            # noqa: BLE001
+        return False
+
+
 SOFT_COVER = 5.5        # the cover's sharpness floor, above SOFT (Mohammad, 5 Dec 2026: Iron Man's cover was motion-blurred)
 
 
@@ -281,7 +295,7 @@ def judge(path, win=(0.0, 0.0, 1.0, 1.0), mask=None, sides='lrtb', text=True, st
     edge = ImageStat.Stat(g.filter(ImageFilter.FIND_EDGES)).mean[0]
     if edge < (SOFT_COVER if strict else SOFT):  # the cover is never a blurred or motion-smeared frame (5 Dec 2026)
         why.append(f'soft or blurred ({edge:.1f})')
-    if DARK <= luma < DIM:
+    if DARK <= luma < DIM and not _lit_face(path, win):   # a dark scene with a lit face is fine (Tony Stark, 5 Dec 2026)
         why.append('too dark')
     elif luma > BLOWN:
         why.append('washed out')

@@ -256,6 +256,7 @@ def hook_text(job, opt):
             if re.match(r'[0-9]', str(v).strip()):  # a hook opening on a number cannot open a right-to-left line
                 digit_first = digit_first or str(v).strip()
                 continue
+            v = re.sub(r'(^|\s)لـ\s*(?=[A-Za-z])', r'\1للعبة ', str(v))   # «لـ Marvel's» flips at a line end (5 Dec 2026)
             h = short_hook(v)
             g = str(job.get('game_short') or game_text(job) or '').strip()
             if g and g.lower() in str(v).lower() and g.lower() not in h.lower() and len(str(v).split()) <= HOOK_WORDS + 3:
@@ -431,7 +432,7 @@ def card_png(job, opt, path, strength=1.0):
 MOTION_FPS = 8
 MOTION_CUT = 26.0        # mean absolute change between two frames 1/8 s apart (0-255, at 96x54) that reads as a cut
 MOTION_FLASH = 30.0      # a jump in mean brightness that reads as a flash
-MOTION_FAST = 11.0       # average change above this: shaking or a fast pan
+MOTION_FAST = 8.0        # average change above this: shaking or a fast pan
 MOTION_LIVE = 0.6        # below this the picture barely moves: the still's push-in reads better
 
 
@@ -512,7 +513,7 @@ def build(job, upath, video, resolved=None):
         for k_, src in enumerate(keyart[:3]):
             cands.append((-1 - k_, [src, None, secs, 0.5], src))
         hero = job.get('hero_at')                   # the hero moment render_job opened the body on (5 Dec 2026)
-        if isinstance(hero, list) and len(hero) == 2 and os.path.exists(os.path.join(upath, hero[0])):
+        if isinstance(hero, list) and len(hero) >= 2 and os.path.exists(os.path.join(upath, hero[0])):
             full = f'{tmp}/hero.png'
             subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-y', '-ss', f'{float(hero[1]):.2f}', '-i',
                             os.path.join(upath, hero[0]), '-frames:v', '1', full], capture_output=True)

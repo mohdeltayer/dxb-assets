@@ -1453,8 +1453,10 @@ def hero_first(job):
     px = os.path.join(C.U, 'scanproxy', f)
     src = px if os.path.isfile(px) and not os.path.islink(px) else C.U + f
     cands = []
-    for k in range(8):
-        t = dur * (0.06 + 0.78 * k / 7)
+    moments = [float(sh[1]) + float(sh[2]) * 0.5 for sh in shots[:8]   # the story's own shots first (Iron Man, 5 Dec:
+               if isinstance(sh, list) and sh[0] == f and isinstance(sh[1], (int, float))]   # Tony Stark at 19.1 s)
+    moments += [dur * (0.06 + 0.78 * k / 7) for k in range(8)]
+    for k, t in enumerate(moments):
         p = FP.video_frame(src, t, os.path.join(tmp, f'c{k}.png'), width=1280)
         if p:
             cands.append((t, p))
@@ -1462,10 +1464,12 @@ def hero_first(job):
     taken = [(float(sh[1]), float(sh[1]) + float(sh[2])) for sh in shots[1:]
              if isinstance(sh, list) and sh[0] == f and isinstance(sh[1], (int, float))]
     best = None
+    ww = min(1.0, reel.H and (reel.W / reel.H) / (16 / 9))   # the cover is a 9:16 window: the subject must be in it
     for t, p in cands:
-        v = FP.judge(p, (0.0, 0.0, 1.0, 1.0), None, sides='', strict=True)
+        fo, v = FP.best_window(p, ww, None, 0.5, steps=11, strict=True)
         if not v['ok'] or v.get('subject') not in ('face', 'figure'):
             continue
+        v = dict(v, focus=fo)
         st = max(0.0, min(t - 0.3, dur - d0 - 0.2))
         if any(min(st + d0, y) - max(st, x) > 0 for x, y in taken):
             continue
@@ -1479,7 +1483,7 @@ def hero_first(job):
     _, t, st, v = best
     shots[0][0], shots[0][1] = f, round(st, 2)
     shots[0][3:] = [None]
-    job['hero_at'] = [f, round(t, 2)]
+    job['hero_at'] = [f, round(t, 2), round(v.get('focus', 0.5), 3)]
     print(f"render_job: hero opening: shot 0 on {f} at {st:.2f} s ({v['subject']}, sharpness {v.get('sharp')}); "
           'the cover takes the same frame', flush=True)
 
