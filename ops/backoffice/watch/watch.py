@@ -233,6 +233,12 @@ def hourly(db, cfg, sources_total):
     seq = new_seq(db, 'hourly', now)
     nc = cfg.get('not_covered', [])
     p = dg.hourly_payload(db, now, seq, rows, last_h, nc, sources_total)
+    try:                                       # footage finder on big items and trailer stories (Mohammad, 4 Dec 2026)
+        import finder
+        n_found = finder.attach(p, db, STATE, budget=float(os.environ.get('WATCH_FOOTAGE_BUDGET') or 170))
+        log('digest: footage looked up for %d items' % n_found)
+    except Exception as e:                     # noqa: BLE001  the digest never waits on the finder
+        log('digest: footage finder skipped:', type(e).__name__, str(e)[:120])
     # the breaking file travels with every hourly push so the desk always sees the last day's list
     b = dg.breaking_payload(db, now, seq, [], sources_total)
     files = {'digest.json': dg.dumps(p), 'digest.txt': dg.hourly_text(p), 'breaking.json': dg.dumps(b),

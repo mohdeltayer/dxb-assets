@@ -65,6 +65,13 @@ extra:
   - {id: yt-bungie,           name: "Bungie (YouTube)",                kind: youtube, channel_id: UCxidp0WgNPBdIXpHZKQcoMw, interval_min: 15}
   - {id: yt-cdpr,             name: "CD PROJEKT RED (YouTube)",        kind: youtube, channel_id: UCuCtanBJXOPAEIAUXf9944g, interval_min: 15}
   - {id: yt-pokemon,          name: "Pokemon (YouTube)",               kind: youtube, channel_id: UCFctpiB_Hnlk3ejWfHqSm6Q, interval_min: 15}
+  # 4 Dec 2026 (Mohammad, after Marvel's Iron Man: its reveal trailer was in the Marvel Entertainment feed at 13:00Z and the
+  # server first saw the story at 05:58 Dubai the next day). Channel ids read from the channel pages on 4 Dec; each feed read
+  # once. Detection only: title, link and time; no YouTube download, no logins, no cookies, no yt-dlp.
+  - {id: yt-ea,               name: "Electronic Arts (YouTube)",       kind: youtube, channel_id: UCIHBybdoneVVpaQK7xMz1ww, interval_min: 5,  breaking: true}
+  - {id: yt-marvel,           name: "Marvel Entertainment (YouTube)",  kind: youtube, channel_id: UCvC4D8onUfXzvjTOM-dBfEA, interval_min: 5,  breaking: true}
+  - {id: yt-konami,           name: "Konami (YouTube)",                kind: youtube, channel_id: UCwkUBN7foWU9GcY5cFmso-Q, interval_min: 15}
+  - {id: yt-activision,       name: "Activision (YouTube)",            kind: youtube, channel_id: UCqXXBpycrF0q8Q2NHIu5Y3A, interval_min: 30}   # feed works; last upload June 2024
 
   # Official X accounts through X's public embedded-timeline page (no login, no API key).
   # Unofficial endpoint: X can change or block it, it answers 429 when asked too often, and it
@@ -94,6 +101,9 @@ extra:
   - {id: out-nintendo-everything, name: "Nintendo Everything", kind: outlet, url: "https://nintendoeverything.com/feed/",   interval_min: 10}
   - {id: out-gonintendo,  name: "GoNintendo",            kind: outlet, url: "https://gonintendo.com/feeds/all.xml",         interval_min: 10}
   - {id: out-gol,         name: "GamingOnLinux",         kind: outlet, url: "https://www.gamingonlinux.com/article_rss.php", interval_min: 15}
+  # IGN's video listing (4 Dec 2026): publishers' official trailers appear here first as clean MP4 pages; read as an outlet
+  # (a lead), every 10 minutes; the footage finder takes the file from the page.
+  - {id: ign-videos,      name: "IGN Videos",            kind: outlet, url: "https://feeds.feedburner.com/ign/videos",       interval_min: 10}
 
 # Master switches (a switched-off kind is not read at all)
 kinds:
@@ -126,7 +136,7 @@ handoff:
 not_covered:
   - {name: "Official X accounts", reason: "the public timeline answers 429 to repeated reads (removed 21 Nov 2026); read by the Grok Fast Watch, the scout digest and the Verifier"}
   - {name: "Konami JP topics", reason: "the list is drawn by script (the page carries one topic); Konami is read through Google News (konami.com) since 21 Nov 2026"}
-  - {name: "Konami, EA and Activision YouTube channels", reason: "their channel feeds are empty; EA is read through its news page, Activision and Konami through the outlets"}
+  - {name: "Activision YouTube uploads", reason: "the Activision channel feed is read but has had no upload since June 2024; Call of Duty news comes from the Call of Duty channel"}
   - {name: "PS Store UAE/Saudi, Xbox and Steam regional prices", reason: "price watching is its own job (scout audit section 6), not part of this service"}
   - {name: "Sony Group press, GitHub releases", reason: "answer 403 to a script (Epic Games is read through Google News since 21 Nov 2026)"}
   - {name: "Saudi Esports Federation, GEA, UAE gaming bodies", reason: "refuse automated reads or carry no feed"}

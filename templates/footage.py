@@ -147,14 +147,16 @@ def nintendo(url, name):
 
 def ign(url, name):
     html = _get(url)
-    mp4s = re.findall(r'https://assets\.ign\.com/videos/zencoder/[0-9/]+/(\d+)/([0-9a-f-]+-\d+)\.mp4', html)
+    # IGN serves its files under videos/zencoder/ and, since late 2026, videos/mediaconvert/ (4 Dec 2026: the Iron Man
+    # reveal's page named only mediaconvert files and the resolver found nothing)
+    mp4s = re.findall(r'https://assets\.ign\.com/videos/(?:zencoder|mediaconvert)/[0-9/]+/(\d+)/([0-9a-f-]+-\d+)\.mp4', html)
     if not mp4s:
         return []
     own = mp4s[0][1]                              # the page's own video is the first one it names
     widths = sorted({int(w) for w, v in mp4s if v == own})
     best = max(widths)
-    src = next(f'https://assets.ign.com/videos/zencoder/{p}/{best}/{own}.mp4'
-               for p in re.findall(r'https://assets\.ign\.com/videos/zencoder/([0-9/]+?)/\d+/' + re.escape(own), html)[:1])
+    src = next(f'https://assets.ign.com/videos/{p}/{best}/{own}.mp4'
+               for p in re.findall(r'https://assets\.ign\.com/videos/((?:zencoder|mediaconvert)/[0-9/]+?)/\d+/' + re.escape(own), html)[:1])
     title = re.search(r'<title>([^<]+)</title>', html)
     return [{'name': (title.group(1).split('|')[0].strip() if title else _slug(url)), 'kind': 'ign', 'probe': src,
              'widths': widths, 'job': {'file': f'{name}-ign.mp4', 'url': src, 'referer': 'https://www.ign.com/'}}]
