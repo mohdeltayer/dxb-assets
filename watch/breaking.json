@@ -1,10 +1,28 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-04T20:52:10Z",
- "seq": 1263,
+ "generated_at": "2026-12-04T21:10:11Z",
+ "seq": 1264,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 31953,
+   "source": "Marvel Entertainment (YouTube)",
+   "source_kind": "youtube",
+   "title": "Location found.",
+   "url": "https://www.youtube.com/shorts/oA5oL-KAglA",
+   "published": "2026-12-04T21:00Z",
+   "first_seen": "2026-12-04T21:10:04Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i4.ytimg.com/vi/oA5oL-KAglA/hqdefault.jpg"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1264
+  }
+ ],
  "recent": [
   {
    "id": 31937,
@@ -1384,7 +1402,7 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-04T20:50:14Z",
+  "last_poll_at": "2026-12-04T21:10:04Z",
   "sources_enabled": 106,
   "sources_ok": 106,
   "sources_failing": 0,
