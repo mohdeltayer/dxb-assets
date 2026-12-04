@@ -23,7 +23,7 @@ import tempfile
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 
-SECS = 2.0
+SECS = 2.5             # the opening, the length of its jingle (Mohammad, 5 Dec 2026: 2 to 3 s)
 FREE = ('مجاني', 'مجانًا', 'مجانا')
 
 
@@ -428,6 +428,38 @@ def card_png(job, opt, path, strength=1.0):
     return path, (L, top, W - R, placed[-1][2] + 20)
 
 
+MOTION_FPS = 8
+MOTION_CUT = 26.0        # mean absolute change between two frames 1/8 s apart (0-255, at 96x54) that reads as a cut
+MOTION_FLASH = 30.0      # a jump in mean brightness that reads as a flash
+MOTION_FAST = 11.0       # average change above this: shaking or a fast pan
+MOTION_LIVE = 0.6        # below this the picture barely moves: the still's push-in reads better
+
+
+def motion(src, t, secs):
+    """How the `secs` after `t` move (Mohammad, 5 Dec 2026, the opening comes alive): (calm, average change, why). Calm is
+    one continuous shot with readable motion: no cut, no flash, no shaking or fast pan, and not frozen."""
+    import numpy as np
+    r = subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-ss', f'{t:.3f}', '-i', src, '-t', f'{secs:.2f}', '-an',
+                        '-vf', f'fps={MOTION_FPS},scale=96:54,format=gray', '-f', 'rawvideo', '-'], capture_output=True)
+    a = np.frombuffer(r.stdout, np.uint8)
+    n = a.size // (96 * 54)
+    if n < max(4, int(secs * MOTION_FPS * 0.8)):
+        return False, 0.0, 'the file ends before the opening does'
+    fr = a[:n * 96 * 54].reshape(n, 54, 96).astype(np.float32)
+    diff = np.abs(np.diff(fr, axis=0)).mean(axis=(1, 2))
+    lum = np.abs(np.diff(fr.mean(axis=(1, 2))))
+    avg = float(diff.mean())
+    if diff.max() > MOTION_CUT:
+        return False, avg, f'a cut ({diff.max():.0f})'
+    if lum.max() > MOTION_FLASH:
+        return False, avg, f'a flash ({lum.max():.0f})'
+    if avg > MOTION_FAST:
+        return False, avg, f'fast motion ({avg:.1f})'
+    if avg < MOTION_LIVE:
+        return False, avg, f'barely moves ({avg:.1f})'
+    return True, avg, 'calm'
+
+
 def frame_score(frame, box):
     """(mean luma, spread) of the picture behind the text box."""
     from PIL import Image, ImageStat
@@ -542,6 +574,13 @@ def build(job, upath, video, resolved=None):
             x0, y0 = round((im.width - W) * focus), round((im.height - H) * 0.3)
             im.crop((x0, y0, x0 + W, y0 + H)).save(fr)
             mean, spread = frame_score(fr, box)
+            mv = (False, 0.0, 'a still')
+            if sh[1] is not None and sh[0] != '__reel__' and v['ok']:   # the 2 to 3 s after it (5 Dec 2026)
+                try:
+                    mv = motion(os.path.join(upath, sh[0]), float(sh[1]), secs)
+                except Exception as e:              # noqa: BLE001  never a hold: the still's push-in
+                    mv = (False, 0.0, f'{type(e).__name__}')
+            v = dict(v, motion=mv)
             picks.append((n, sh, focus, mean, spread, v, full, ww))
             if (i < 0 and v["ok"]) or not FP.budget_left():
                 break                               # key art that passes wins; else every candidate is ranked
@@ -573,6 +612,7 @@ def build(job, upath, video, resolved=None):
                                   not any(w.startswith(('source text', 'text cut', 'a publisher')) for w in p[5]['why']),
                                   not any('under our text' in w for w in p[5]['why']),
                                   {'face': 2, 'figure': 1}.get(p[5].get('subject'), 0),   # a character first (20:30, 5)
+                                  bool(p[5].get('motion', (False,))[0]),   # and the start of a calm shot (5 Dec, 7)
                                   readable(p[3], p[4]), min(p[5].get('sharp', 0), 12), p[5]['score'], -abs(p[3] - 90)))
         print(f'opener: hook contrast: luma {mean:.0f}, spread {spread:.0f} behind the text', flush=True)
         i = n
@@ -593,12 +633,25 @@ def build(job, upath, video, resolved=None):
         ch = int(a.get('channels') or 2) if a else 2
         style = job.get('jingle') or flavour(job)   # the opening jingle by news kind (Mohammad, 2 Dec 2026)
         a_src, a_at = jingle_wav(style, secs, tmp), 0.0
-        n_f = max(1, int(round(secs * fps)))       # one slow 2% push-in, at 4x and scaled down (no judder)
-        vf = (f"[0:v]scale={W * 4}:{H * 4}:flags=lanczos,zoompan=z='1+0.02*on/{n_f}':x='iw/2-(iw/zoom/2)':"
-              f"y='ih/2-(ih/zoom/2)':d=1:s={W * 4}x{H * 4}:fps={fps:.3f},scale={W}:{H}:flags=lanczos,setsar=1,"
-              f"format=yuv420p[bg];[bg][1:v]overlay=0:0[v]")
+        n_f = max(1, int(round(secs * fps)))
+        mv = v.get('motion') or (False, 0.0, 'a still')
+        alive = bool(mv[0]) and sh[1] is not None and sh[0] != '__reel__'
+        if alive:                                   # the opening comes alive (Mohammad, 5 Dec 2026): the clip continues
+            src_v = os.path.join(upath, sh[0])      # from the cover frame, one continuous silent shot under the jingle,
+            vf = (f"[0:v]scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,"   # the text still over it
+                  f"crop={W}:{H}:(iw-{W})*{focus:.4f}:(ih-{H})*0.3,fps={fps:.3f},"
+                  f"tpad=stop_mode=clone:stop_duration=1,trim=duration={secs:.3f},setpts=PTS-STARTPTS,setsar=1,"
+                  f"format=yuv420p[bg];[bg][1:v]overlay=0:0[v]")
+            vin = ['-ss', f'{float(sh[1]):.3f}', '-t', f'{secs + 0.5:.3f}', '-an', '-i', src_v]
+            print(f'opener: the opening comes alive: {sh[0]} from {float(sh[1]):.2f} s, {secs:.1f} s, {mv[2]} '
+                  f'(average change {mv[1]:.1f})', flush=True)
+        else:                                       # key art, a still, or no calm motion after the best still (rule 6):
+            vf = (f"[0:v]scale={W * 4}:{H * 4}:flags=lanczos,zoompan=z='1+0.03*on/{n_f}':x='iw/2-(iw/zoom/2)':"   # one
+                  f"y='ih/2-(ih/zoom/2)':d=1:s={W * 4}x{H * 4}:fps={fps:.3f},scale={W}:{H}:flags=lanczos,setsar=1,"   # slow
+                  f"format=yuv420p[bg];[bg][1:v]overlay=0:0[v]")   # 3% push-in, one direction, at 4x then down
+            vin = ['-loop', '1', '-framerate', f'{fps:.3f}', '-t', f'{secs:.3f}', '-i', frame]
+            print(f"opener: the opening is the still with a slow push-in ({mv[2]})", flush=True)
         af = f"[2:a]aresample={ar},aformat=channel_layouts={'stereo' if ch == 2 else 'mono'}[a]"
-        vin = ['-loop', '1', '-framerate', f'{fps:.3f}', '-t', f'{secs:.3f}', '-i', frame]
         ain = (['-ss', f'{a_at:.3f}', '-t', f'{secs:.3f}', '-i', a_src] if a_src else
                ['-f', 'lavfi', '-t', f'{secs:.3f}', '-i', f'anullsrc=r={ar}:cl=stereo'])
         cmd = ['ffmpeg', '-nostdin', '-y', '-v', 'error', *vin,
