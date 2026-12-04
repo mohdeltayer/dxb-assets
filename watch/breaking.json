@@ -1,10 +1,28 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-04T18:52:09Z",
- "seq": 1255,
+ "generated_at": "2026-12-04T19:05:18Z",
+ "seq": 1256,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 31878,
+   "source": "Marvel Entertainment (YouTube)",
+   "source_kind": "youtube",
+   "title": "Big potatoes await. 🥔",
+   "url": "https://www.youtube.com/shorts/3KlSDsULsyg",
+   "published": "2026-12-04T18:44Z",
+   "first_seen": "2026-12-04T19:05:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i4.ytimg.com/vi/3KlSDsULsyg/hqdefault.jpg"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1256
+  }
+ ],
  "recent": [
   {
    "id": 31842,
@@ -1271,7 +1289,7 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-04T18:50:14Z",
+  "last_poll_at": "2026-12-04T19:05:14Z",
   "sources_enabled": 106,
   "sources_ok": 105,
   "sources_failing": 0,
