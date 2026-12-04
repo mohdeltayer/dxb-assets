@@ -310,6 +310,13 @@ six Devolver games). All autofixes: they repair and continue, never refuse a Ree
   colour (no pink) under the hook on the cover and under the header for the first 4 s of the body, inside the safe zone and
   clear of the top right corner. No list, no chips. More than four: two rows, then the four main ones, then none in the body
   when the picture would be too small.
+- Cover (same day, points 5 to 7; case: Monster Hunter Wilds on Switch 2, 4 Dec: the cover was the "Capcom Presents"
+  slate cut at the edge, on dark rocks, with the whole news in three lines over a dark band). The cover text is a hook,
+  never the news sentence: two lines at most, about six words (`opener.short_hook` cuts a longer hook or headline at a
+  clause, never inside a Latin name or on a connector, drops a «رسمي:» label and puts «لعبة» before a leading game name).
+  No band or dimmed strip behind it: our colours with the soft shadow on the letters only; a frame the text does not read
+  on is replaced by another candidate, the picture is never darkened. A publisher slate, a title card, a ratings card or
+  text cut by the frame's edge is never the cover (`framepick.judge(strict=True)` on cover candidates).
 
 **Image and scene selection, every picture** (Mohammad, 3 Dec 2026; case: the Famitsu Reel's Expelled from Paradise
 frame, a face cut at the edge, the game's dialogue box sliced by the crop, an empty wall behind our text). Every picture

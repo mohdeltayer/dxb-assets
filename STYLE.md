@@ -1187,6 +1187,10 @@ refusals; a long shot no trim could fix is a warning. A shot checked by eye can 
 - Fixed sizes, locked: lines 56 px (3 lines, about 32 characters each), header 76 px (2 lines, about 24 characters each),
   cover hook 84 px (2 lines, about 22 characters each). Never shrink to fit; write to fit.
 - Platform chips from the job's `platforms` list only, in console colours, on the cover and the first seconds.
+- Cover text is a hook, never the news sentence: two lines, about six words. The news goes in the lines under the trailer.
+- No band or dimmed strip behind the cover text: our colours with a soft shadow on the letters only; a frame the text
+  does not read on is replaced, never darkened.
+- A publisher slate, a title card or text cut by the frame's edge is never the cover.
 - Every check is an autofix: it repairs and continues, never refuses a Reel.
 
 ## Image and scene selection, every picture (Mohammad, 3 Dec 2026)
