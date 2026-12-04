@@ -20,85 +20,95 @@
  "shots": [
   [
    "mouse-pi-for-hire-invincible-trio-dlc-feb-10-gematsu-ign.mp4",
-   "auto",
-   3.8,
-   null
+   16.93,
+   2.14,
+   [
+    [
+     0.0,
+     0.479
+    ]
+   ]
   ],
   [
    "mouse-pi-for-hire-invincible-trio-dlc-feb-10-gematsu-ign.mp4",
-   "auto",
+   6.65,
+   2.2,
+   [
+    [
+     0.0,
+     0.487
+    ]
+   ]
+  ],
+  [
+   "mouse-pi-for-hire-invincible-trio-dlc-feb-10-gematsu-ign.mp4",
+   0.0,
    2.2,
    null
   ],
   [
    "mouse-pi-for-hire-invincible-trio-dlc-feb-10-gematsu-ign.mp4",
-   "auto",
-   2.2,
-   null
-  ],
-  [
-   "mouse-pi-for-hire-invincible-trio-dlc-feb-10-gematsu-ign.mp4",
-   "auto",
+   0.0,
    2.71,
    null
   ],
   [
    "mouse-pi-for-hire-invincible-trio-dlc-feb-10-gematsu-ign.mp4",
-   "auto",
+   0.0,
    2.71,
    null
   ],
   [
    "mouse-pi-for-hire-invincible-trio-dlc-feb-10-gematsu-ign.mp4",
-   "auto",
+   0.0,
    2.31,
    null
   ],
   [
    "mouse-pi-for-hire-invincible-trio-dlc-feb-10-gematsu-ign.mp4",
-   "auto",
+   0.0,
    2.31,
    null
   ],
   [
    "mouse-pi-for-hire-invincible-trio-dlc-feb-10-gematsu-ign.mp4",
-   "auto",
+   0.0,
    2.2,
    null
   ],
   [
    "mouse-pi-for-hire-invincible-trio-dlc-feb-10-gematsu-ign.mp4",
-   "auto",
+   0.0,
    2.2,
    null
   ],
   [
    "mouse-pi-for-hire-invincible-trio-dlc-feb-10-gematsu-ign.mp4",
-   "auto",
+   0.0,
    2.2,
    null
   ],
   [
    "mouse-pi-for-hire-invincible-trio-dlc-feb-10-gematsu-ign.mp4",
-   "auto",
+   0.0,
    2.56,
    null
   ],
   [
    "mouse-pi-for-hire-invincible-trio-dlc-feb-10-gematsu-ign.mp4",
-   "auto",
+   0.0,
    2.56,
    null
   ],
   [
    "mouse-pi-for-hire-invincible-trio-dlc-feb-10-gematsu-ign.mp4",
-   "auto",
+   0.0,
    2.56,
    null
   ],
   [
    "mouse-pi-for-hire-invincible-trio-dlc-feb-10-gematsu-ign.mp4",
-   "auto",
+   0.0,
    2.56,
    null
   ]
@@ -106,22 +116,10 @@
  "lines": [
   [
    1,
-   2,
-   [
-    [
-     "ذكر موقع جيماتسو (Gematsu) أن",
-     {
-      "size": 54
-     }
-    ]
-   ]
-  ],
-  [
    3,
-   4,
    [
     [
-     "إضافة The Invincible Trio\nللعبة MOUSE: P.I. for Hire",
+     "ذكر موقع جيماتسو (Gematsu)\nأن إضافة The Invincible Trio",
      {
       "size": 54
      }
@@ -129,11 +127,11 @@
    ]
   ],
   [
-   5,
+   4,
    6,
    [
     [
-     "تصدر في 10 فبراير 2027\nبسعر 12.99 دولارًا",
+     "للعبة MOUSE: P.I. for Hire تصدر\nفي 10 فبراير 2027 بسعر 12.99 دولارًا",
      {
       "size": 54
      }
@@ -154,10 +152,10 @@
   ],
   [
    10,
-   11,
+   12,
    [
     [
-     "وتلعب فيها بثلاثة جنود\nمن الفئران عبر حملة فردية",
+     "وتلعب فيها بثلاثة جنود من الفئران\nعبر حملة فردية جديدة من ثلاث مراحل،",
      {
       "size": 54
      }
@@ -165,11 +163,11 @@
    ]
   ],
   [
-   12,
+   13,
    13,
    [
     [
-     "جديدة من ثلاث مراحل،\nتستغرق من خمس إلى سبع ساعات",
+     "تستغرق من خمس\nإلى سبع ساعات",
      {
       "size": 54
      }
@@ -181,7 +179,7 @@
   [
    0,
    13,
-   "المصدر: موقع جيماتسو (Gematsu)،\nولقطات من PlaySide Publishing",
+   "المصدر: Gematsu · اللقطات: PlaySide Publishing",
    {
     "size": 40,
     "band": true
@@ -238,5 +236,30 @@
   "sound": "yes: trailer sound from the first shot, split per shot on the server",
   "picture matches the lines": "n/a: shots are picked by the server; the editor reviews the look frames at the ticket"
  },
- "opener_hook": "فئران في الحرب العالمية الأولى"
+ "opener_hook": "فئران في الحرب العالمية الأولى",
+ "shots_auto": [
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13
+ ],
+ "opener": {
+  "auto": true
+ },
+ "layout": "showcase",
+ "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+ "showcase_bg": "blur",
+ "showcase_rows": 3,
+ "story_blocks": true,
+ "head_size": 76,
+ "jingle": "neon_c",
+ "sound": "neon_c"
 }
