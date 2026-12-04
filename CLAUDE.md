@@ -332,6 +332,14 @@ six Devolver games). All autofixes: they repair and continue, never refuse a Ree
   header drawn the same on every Reel (`ONE_STYLE` lines, skin house; no gold frame) and one chip colour from cover to
   body (the theme accent); 6. a long sentence breaks at a comma or a conjunction (و, التي, الذي, حيث, بينما, لكن, ثم,
   كما, بعد أن, قبل أن) before any middle cut.
+- Cover corrections (same day, 20:30 Dubai; case: Guilty Gear Strive's new control scheme). 1. At least half a line of the
+  hook's size clear between the hook's letter tails and the platform chips (`opener.PLAT_GAP`, `DESCENT`). 2. At most four
+  chips on the cover, one row: with more, the four main current platforms (`platchips.cover`, PS5, Xbox Series X|S,
+  Switch 2, PC first); the full list stays inside the Reel. 3. The hook sits in the upper half straight under the news
+  chip, the chips directly under it (`opener.layout_top`), and the whole figure, legs included, stays clear of it
+  (`framepick.judge(strict=True)`). 4. No source line on the cover; it stays inside the Reel during the clip. 5. A frame
+  with a known character first (cover candidates ranked: passes, no source text, nothing under our text, face or figure,
+  then readability); a sign or text cut by the frame's edge fails the cover ("POLAR S").
 
 **Image and scene selection, every picture** (Mohammad, 3 Dec 2026; case: the Famitsu Reel's Expelled from Paradise
 frame, a face cut at the edge, the game's dialogue box sliced by the crop, an empty wall behind our text). Every picture

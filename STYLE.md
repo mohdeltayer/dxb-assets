@@ -1204,6 +1204,14 @@ refusals; a long shot no trim could fix is a warning. A shot checked by eye can 
 - Lines break at sentence or phrase ends.
 - All autofixes; nothing is refused.
 
+## Cover corrections (Mohammad, 4 Dec 2026, 20:30 Dubai)
+
+- Hook in the upper half, straight under the news chip; never on the subject of the picture.
+- Platform chips directly under the hook, with at least half a line of the hook's height clear of its letter tails.
+- At most four chips on the cover, one row; more go inside the Reel, the cover keeps the four main current platforms.
+- No source line on the cover; it stays inside the Reel during the clip.
+- A frame with a known character first; never a sign or text cut by the frame's edge.
+
 ## Image and scene selection, every picture (Mohammad, 3 Dec 2026)
 
 - Applies to every picture: opening cards, stills, list and chart rows, each trailer shot, judged as cropped.
