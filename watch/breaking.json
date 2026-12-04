@@ -1,10 +1,33 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-04T23:10:18Z",
- "seq": 1268,
+ "generated_at": "2026-12-04T23:45:08Z",
+ "seq": 1269,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 32040,
+   "source": "Xbox (YouTube)",
+   "source_kind": "youtube",
+   "title": "Palworld: Side by Side - Update Announcement Trailer",
+   "url": "https://www.youtube.com/watch?v=g-qmYtoH-bA",
+   "published": "2026-12-04T23:37Z",
+   "first_seen": "2026-12-04T23:45:04Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i4.ytimg.com/vi/g-qmYtoH-bA/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=g-qmYtoH-bA"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1269
+  }
+ ],
+ "recent": [
   {
    "id": 32023,
    "source": "Xbox Wire",
@@ -41,9 +64,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1268
-  }
- ],
- "recent": [
+  },
   {
    "id": 31962,
    "source": "Marvel Entertainment (YouTube)",
@@ -1032,74 +1053,11 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1213
-  },
-  {
-   "id": 30802,
-   "source": "Xbox (YouTube)",
-   "source_kind": "youtube",
-   "title": "Frostrail | Reveal date trailer",
-   "url": "https://www.youtube.com/watch?v=r2e3CtBcQIk",
-   "published": "2026-12-03T23:33Z",
-   "first_seen": "2026-12-03T23:45:02Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i3.ytimg.com/vi/r2e3CtBcQIk/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=r2e3CtBcQIk"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1211
-  },
-  {
-   "id": 30786,
-   "source": "PlayStation (YouTube)",
-   "source_kind": "youtube",
-   "title": "Guns of Eschaton - Pre-Launch Trailer | PS5 Games",
-   "url": "https://www.youtube.com/watch?v=G-bGLHo3BGE",
-   "published": "2026-12-03T23:15Z",
-   "first_seen": "2026-12-03T23:25:14Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i4.ytimg.com/vi/G-bGLHo3BGE/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=G-bGLHo3BGE"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1210
-  },
-  {
-   "id": 30781,
-   "source": "Xbox (YouTube)",
-   "source_kind": "youtube",
-   "title": "Erosion - Release Date Trailer",
-   "url": "https://www.youtube.com/watch?v=sXsE3ZoMEqg",
-   "published": "2026-12-03T23:00Z",
-   "first_seen": "2026-12-03T23:20:14Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i4.ytimg.com/vi/sXsE3ZoMEqg/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=sXsE3ZoMEqg"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1209
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-04T23:10:14Z",
+  "last_poll_at": "2026-12-04T23:45:04Z",
   "sources_enabled": 106,
   "sources_ok": 106,
   "sources_failing": 0,
