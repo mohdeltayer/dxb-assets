@@ -205,22 +205,29 @@ def head_layer(headline, label, path, source, date, country=None, hs=HEAD_SIZE, 
         import opener as _OP                                           # 2026): the story's own lines first, then phrase cuts
         parts = [x.strip() for x in headline.split('\n') if x.strip()]
         flat = ' '.join(headline.split())
-        cands = []
-        if len(parts) > 2:
-            cands.append('\n'.join(parts[:2]))
-        if len(parts) > 1:
-            cands += [parts[0], ' '.join(parts[:2])]
+        cands = []                                # the news line stays (PlayerUnknown, 5 Dec 2026: the cut kept «لعبة
+        if len(parts) > 2:                        # Prologue / استوديو مبتكر PUBG» and lost «قدّم طلب إفلاس»): the
+            cands += ['\n'.join(parts[1:3]), '\n'.join(parts[-2:]), parts[0] + '\n' + parts[-1], '\n'.join(parts[:2])]
+        if len(parts) > 1:                        # label line («لعبة X») goes first, the last line is kept
+            cands += [parts[-1], parts[0], ' '.join(parts[:2])]
         cands += [_OP.short_hook(flat, m) for m in range(len(flat.split()) - 1, 2, -1)]
         bad_end = lambda t: (t.split() or [''])[-1].rstrip('،,.') in _OP.CONNECT or t.rstrip().endswith('ـ') \
             or (t.split() or [''])[-1] in ('لعبة', 'للعبة', 'نسخة', 'سلسلة')
         latin = re.findall(r"[A-Za-z][A-Za-z0-9&:'’.\-!?]*(?:\s+[A-Za-z0-9&][A-Za-z0-9&:'’.\-!?]*)*", flat)
         name = max(latin, key=len) if latin else ''
         old_h, done = headline, False
-        for keep_name in (True, False):           # a cut that keeps the game's name first
+        news = parts[-1] if len(parts) > 1 else ''
+        # the news line and the game's name together first; then, for a three-line story header, the last two lines
+        # (the label line «لعبة X» goes, the subject and the news stay); then the name; then any clean cut
+        for need in ('both', 'news', 'name', None):
+            if need == 'news' and len(parts) < 3:
+                continue
             for cut in cands:
                 if not cut or cut == old_h or bad_end(cut) or len(cut.split()) < 3:
                     continue
-                if keep_name and name and name not in cut:
+                if need in ('both', 'news') and (not news or news not in cut):
+                    continue
+                if need in ('both', 'name') and name and not any(w in cut for w in name.split() if len(w) > 2):
                     continue
                 w = cut.replace('\n', ' ').split()
                 breaks = [cut] + sorted((' '.join(w[:k]) + '\n' + ' '.join(w[k:]) for k in range(1, len(w))
