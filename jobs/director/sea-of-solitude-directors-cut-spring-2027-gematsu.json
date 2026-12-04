@@ -1,0 +1,27 @@
+{
+ "story": "2026-12-04-sea-of-solitude-directors-cut-spring-2027-gematsu",
+ "out": "cards/2026-12/sea-of-solitude-directors-cut-spring-2027-gematsu-reel-v1.mp4",
+ "verdict": "fix",
+ "reasons": [
+  "Footage is the original game's trailer but nothing on screen or in the voice says so; the credit reads 'اللقطات: Jo-Mei Games', so a reader takes it as Director's Cut footage.",
+  "Switch sentence checked against Gematsu by main session: the Director's Cut itself first launched on Switch on 4 Mar 2021, so the line is true and stays (Director's second point withdrawn).",
+  "Platforms, spring 2027, Steam, PS5 physical edition, headline and Gematsu attribution match the source. No graphic content."
+ ],
+ "reason": "factual_error",
+ "fix": "Credit the footage as the original game's; leave the Switch sentence as is.",
+ "job_patch": {
+  "credits": [
+   [
+    0,
+    10,
+    "المصدر: Gematsu · اللقطات: من اللعبة الأصلية (Jo-Mei Games)",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ]
+ },
+ "at": "2026-12-04T08:33:01Z",
+ "by": "director-p2"
+}
