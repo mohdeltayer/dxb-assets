@@ -1,10 +1,49 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-04T17:00:10Z",
- "seq": 1245,
+ "generated_at": "2026-12-04T17:05:15Z",
+ "seq": 1246,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 31728,
+   "source": "PlayStation Blog",
+   "source_kind": "official",
+   "title": "Share of the Week: Jump",
+   "url": "https://blog.playstation.com/2026/12/04/share-of-the-week-jump/",
+   "published": "2026-12-04T17:00Z",
+   "first_seen": "2026-12-04T17:05:04Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://live.staticflickr.com/65535/55688338115_7e82688e22_k.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://live.staticflickr.com/65535/55686936772_17f2ac72f4_k.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://live.staticflickr.com/65535/55687931596_3547439db2_k.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://live.staticflickr.com/65535/55688046648_8bbf9b7132_k.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://live.staticflickr.com/65535/55688338095_dad7d27396_k.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://live.staticflickr.com/65535/55688046663_8ea4f566ea_k.jpg"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1246
+  }
+ ],
+ "recent": [
   {
    "id": 31727,
    "source": "Xbox Wire",
@@ -41,9 +80,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1245
-  }
- ],
- "recent": [
+  },
   {
    "id": 31703,
    "source": "PlayStation (YouTube)",
@@ -1117,50 +1154,13 @@
    "media": [],
    "breaking_source": true,
    "breaking_seq": 1191
-  },
-  {
-   "id": 30212,
-   "source": "Xbox Wire",
-   "source_kind": "official",
-   "title": "Rayman Legends Retold Out Now: Building on Artistic Legacy",
-   "url": "https://news.xbox.com/en-us/2026/12/03/rayman-legends-retold-art-direction/",
-   "published": "2026-12-03T17:00Z",
-   "first_seen": "2026-12-03T17:00:14Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/RLR_SC_Hairlico_4K-ba92be7f9066161cf1a5.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/RLR_SCR_OnceUponATime_4K_NoUI-46e622747204e433ff14.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/RLR_SCR_BreathingFire_GrundermordBoss_4K_NoUI-dd1280c8527671b6c839.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/RLR_SC_Swim_4K-a3001cf6508ae7a89795.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/RLR_SC_Ride_4k-e1bdee7868a3e059a24a.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://store-images.s-microsoft.com/image/apps.26945.13754532481190714.d341fff3-7c69-4d87-9547-9cf6c1b00510.40720bd0-d4ff-41b3-8153-ee35ae62b437?w=400&h=600"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1190
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-04T17:00:05Z",
+  "last_poll_at": "2026-12-04T17:05:04Z",
   "sources_enabled": 106,
-  "sources_ok": 105,
+  "sources_ok": 106,
   "sources_failing": 0,
   "failed": []
  }
