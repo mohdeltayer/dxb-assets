@@ -264,6 +264,9 @@ def _flat(im):
     return flat / (CELLS[0] * CELLS[1]), ImageStat.Stat(g).mean[0]
 
 
+SOFT_COVER = 5.5        # the cover's sharpness floor, above SOFT (Mohammad, 5 Dec 2026: Iron Man's cover was motion-blurred)
+
+
 def judge(path, win=(0.0, 0.0, 1.0, 1.0), mask=None, sides='lrtb', text=True, strict=False):
     """The verdict on image `path` shown through window `win` (normalised x0, y0, x1, y1 of the image), with our text
     where `mask` is white. `sides`: the window edges that are ours to choose (a full-height 9:16 crop: 'lr'), where a
@@ -276,7 +279,7 @@ def judge(path, win=(0.0, 0.0, 1.0, 1.0), mask=None, sides='lrtb', text=True, st
     dark = luma < DARK                           # black counts only with nothing to see in it (noir trailers)
     g = crop.convert('L').resize((360, 640) if crop.height > crop.width else (640, 360))
     edge = ImageStat.Stat(g.filter(ImageFilter.FIND_EDGES)).mean[0]
-    if edge < SOFT:
+    if edge < (SOFT_COVER if strict else SOFT):  # the cover is never a blurred or motion-smeared frame (5 Dec 2026)
         why.append(f'soft or blurred ({edge:.1f})')
     if DARK <= luma < DIM:
         why.append('too dark')
@@ -332,7 +335,7 @@ def judge(path, win=(0.0, 0.0, 1.0, 1.0), mask=None, sides='lrtb', text=True, st
         cx = ((main[0] + main[2]) / 2 - win[0]) / (win[2] - win[0])
         score -= 0.4 * abs(cx - 0.5)
     score -= 3.0 * len(why)
-    return {'ok': not why, 'why': why, 'score': round(score, 3), 'subject': subject,
+    return {'ok': not why, 'why': why, 'score': round(score, 3), 'subject': subject, 'sharp': round(edge, 2),
             'box': [round(v, 4) for v in main] if main else None}
 
 

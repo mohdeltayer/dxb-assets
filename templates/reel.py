@@ -748,7 +748,10 @@ def showcase_reason(v):
     return v.strip()
 
 
-SHOW_FITS = ('fit', 'wide', 'tall')     # studio options (idle build 10 Nov 2026; Mohammad picks in the gallery)
+SHOW_FITS = ('fit', 'wide', 'tall', 'hero')
+SHOW_TEXT_ROWS = 2                      # the hero layout shows one or two story lines at a time (5 Dec 2026)
+HERO_GAP = 18                           # between the bands' text and the hero picture
+HERO_FULL = -1                          # a shot's focus meaning "full-width 16:9, no crop" (a face or text the crop would cut)     # studio options (idle build 10 Nov 2026; Mohammad picks in the gallery)
 
 
 def showcase_box(head_end, facts, rows=2, fit='fit'):
@@ -767,6 +770,15 @@ def showcase_box(head_end, facts, rows=2, fit='fit'):
                              'the bottom band; cut the headline to one line or drop the key facts')
         y = y0 + max(0, (y1 - y0 - bh) // 2)
         return 0, y, bw, bh, (G.SAFE_BOTTOM - 40) - last
+    if fit == 'hero':                          # the trailer edge to edge and taller (Mohammad, 5 Dec 2026): full width, the
+        size, step = SHOW_LINE                 # 16:9 source cropped around its subject toward 5:4; one or two lines at a time
+        band_top = last - step * (SHOW_TEXT_ROWS - 1) - size
+        y0, y1 = head_end + HERO_GAP, band_top - HERO_GAP
+        bh = min(W * 4 // 5, y1 - y0) // 2 * 2
+        if bh < W * 9 // 16:
+            raise ValueError(f'showcase hero: {bh} px between the header and the lines is shorter than a full-width 16:9 '
+                             'picture; fewer platform chips or the fitted box')
+        return 0, y0 + (y1 - y0 - bh) // 2, W, bh, (G.SAFE_BOTTOM - 40) - last
     if fit == 'tall':
         bh = min(y1 - y0, int(W * 3 / 4)) // 2 * 2
         bw = min(W, bh * 4 // 3) // 2 * 2
@@ -826,7 +838,8 @@ def _facts_row(items, path, y, size):
 SHOW_BG = 'flat'          # 'flat' (the ground) or 'blur' (Mohammad, 9 Nov 2026 evening: behind the wide showcase the
                           # footage itself, enlarged to fill 9:16, blurred and dimmed, moving with the picture)
 SHOW_BG_BLUR, SHOW_BG_DIM = 40, 0.50      # gblur sigma (nothing in it readable); about half brightness (Mohammad, 3 Dec 2026)
-SHOW_FEATHER = 28                          # px of soft edge on the sharp 16:9 picture over the blurred backdrop (3 Dec 2026)
+SHOW_FEATHER = 0                           # no soft edge on the picture (Mohammad, 5 Dec 2026: nothing that softens it;
+                                           # was 28 px from 3 Dec): the blurred copy is only the backdrop behind it
 _SHOW_N = [0]
 
 
@@ -844,18 +857,27 @@ def _show_mask(bw, bh):
     return p
 
 
-def _show_pad(bars, pre, post):
+def _show_pad(bars, pre, post, fo=None, d=None):
     """The showcase picture pass for footage: bars cut, scaled into the box uncropped, on the flat ground or (SHOW_BG
-    'blur') on an enlarged, blurred, dimmed copy of the same footage."""
+    'blur') on an enlarged, blurred, dimmed copy of the same footage. In the hero box (taller than 16:9, full width) the
+    picture is cropped to the box around the shot's focus, or shown at full-width 16:9 when its focus is HERO_FULL."""
     x, y, bw, bh = SHOWCASE
     g = '0x%02X%02X%02X' % A.GROUND
-    if bw * 9 < bh * 16 - 32:                  # a box narrower than 16:9 ('tall'): crop the centre to its aspect first
-        pre = f"crop='min(iw,ih*{bw}/{bh})':ih,{pre}"
+    full = isinstance(fo, (int, float)) and not isinstance(fo, bool) and fo < 0
+    if bw * 9 < bh * 16 - 32 and not full:     # a box narrower than 16:9 ('tall', 'hero'): crop to its aspect at the focus
+        fx = '0.5' if fo is None or isinstance(fo, str) else _fo_expr(fo, d)
+        pre = f"crop='min(iw,ih*{bw}/{bh})':ih:x='(iw-ow)*({fx})':y=0,{pre}"
     fg = f"{pre}scale={bw}:{bh}:force_original_aspect_ratio=decrease:flags=lanczos{post}"
     if SHOW_BG != 'blur':
         return f"{bars}{fg},pad={W}:{H}:(ow-iw)/2:{y}+({bh}-ih)/2:color={g}"
     _SHOW_N[0] += 1
     n = _SHOW_N[0]
+    if not SHOW_FEATHER:                       # a sharp edge: the picture straight over the blurred backdrop
+        return (f"{bars}split=2[sf{n}][sb{n}];"
+                f"[sb{n}]scale=-2:{H // 8},crop={W // 8}:{H // 8},gblur=sigma={SHOW_BG_BLUR / 8:.1f},eq=saturation=0.85,"
+                f"colorchannelmixer=rr={SHOW_BG_DIM:.2f}:gg={SHOW_BG_DIM:.2f}:bb={SHOW_BG_DIM + 0.06:.2f},"
+                f"scale={W}:{H}:flags=bicubic[sbg{n}];"
+                f"[sf{n}]{fg}[sfg{n}];[sbg{n}][sfg{n}]overlay=(W-w)/2:{y}+({bh}-h)/2")
     ring = _show_mask(bw, bh)                  # the sharp picture's soft feathered edge (Mohammad, 3 Dec 2026): the
     return (f"{bars}split=2[sf{n}][sb{n}];"     # blurred backdrop laid back over the box edges, fading to clear inside
             f"[sb{n}]scale=-2:{H // 8},crop={W // 8}:{H // 8},gblur=sigma={SHOW_BG_BLUR / 8:.1f},eq=saturation=0.85,"
@@ -1759,7 +1781,7 @@ def montage(shots, out, lowres_ok=False, fast=False):
                 _soft('still zoom', f'{f}: a still enlarged {z:.1f}x to fill 9:16; find a larger image or name the copies checked in lowres_ok')
             args += ['-loop', '1', '-framerate', '30', '-t', str(d), '-i', C.U + f]
             if SHOWCASE:                           # the showcase: the still uncropped in the box, on the flat ground
-                fc.append(f"[{i}:v]{_show_pad('', '', _still_finish(f))},fps=30,settb=AVTB,setsar=1,format=yuv420p[v{i}]")
+                fc.append(f"[{i}:v]{_show_pad('', '', _still_finish(f), fo if isinstance(fo, (int, float)) else None, d)},fps=30,settb=AVTB,setsar=1,format=yuv420p[v{i}]")
                 continue
             # Stills motion fix (Mohammad, 1 Dec 2026, after the Helldivers 2 Warbond Reel made him dizzy): a still never
             # pans and never reverses; one fixed crop at the focus (the middle of a (from, to) pair) and one slow push-in
@@ -1784,11 +1806,13 @@ def montage(shots, out, lowres_ok=False, fast=False):
             if rows < MIN_SRC_H and not lowres_ok and not SHOWCASE:
                 _soft('rows', f'{f}: only {rows} rows of picture (bars cut), enlarged {H / rows:.1f}x; '
                                  f'find a 4K or unletterboxed copy, or name the copies checked in lowres_ok ("{LOWRES_EXAMPLE}")')
-            if FINISH and not _ours(f):     # the standard finish (12 Oct 2026): denoise, enlarge, adaptive sharpen, grade
+            if FINISH and not _ours(f) and SHOWCASE:   # the showcase scales the picture down: no denoise (5 Dec 2026)
+                pre, post = '', f",cas=0.3,{GRADE}"
+            elif FINISH and not _ours(f):     # the standard finish (12 Oct 2026): denoise, enlarge, adaptive sharpen, grade
                 pre, post = f'{DENOISE},', f",cas={0.7 if rows < H else 0.4},{GRADE}"
             else:                           # our graphics, or FINISH off: the old lanczos + light unsharp
                 pre, post = '', (',unsharp=5:5:0.5:5:5:0.0' if rows < H else '')
-            pic = (_show_pad(bars, pre, post) if SHOWCASE else
+            pic = (_show_pad(bars, pre, post, fo, d) if SHOWCASE else
                    f"{bars}{pre}scale=-2:{H}:flags=lanczos,crop={W}:{H}:x='(iw-{W})*({_fo_expr(fo, d)})':y=0{post}")
             fc.append(f"[{i}:v]{pic},fps=30,tpad=stop_mode=clone:stop_duration=0.5,trim=duration={d},setpts=PTS-STARTPTS,settb=AVTB,setsar=1,format=yuv420p[v{i}]")   # padded and trimmed to exactly d: a clip a few frames short ended the xfade chain early (12 Oct)
     if sound:
@@ -1896,7 +1920,9 @@ def cached_shot(f, s, d, fo, lowres_ok=False):
     if rows < MIN_SRC_H and not lowres_ok and not SHOWCASE:
         _soft('rows', f'{f}: only {rows} rows of picture (bars cut), enlarged {H / rows:.1f}x; '
                          f'find a 4K or unletterboxed copy, or name the copies checked in lowres_ok ("{LOWRES_EXAMPLE}")')
-    if FINISH and not _ours(f):
+    if FINISH and not _ours(f) and SHOWCASE:   # the showcase scales the picture down: no denoise (5 Dec 2026)
+        pre, post = '', f",cas=0.3,{GRADE}"
+    elif FINISH and not _ours(f):
         pre, post = f'{DENOISE},', f",cas={0.7 if rows < H else 0.4},{GRADE}"
     else:
         pre, post = '', (',unsharp=5:5:0.5:5:5:0.0' if rows < H else '')
@@ -1908,7 +1934,7 @@ def cached_shot(f, s, d, fo, lowres_ok=False):
             p0 = f'{DEBLOCK},' + pre
             if 'raisr' in weak:              # RAISR to 2x, then lanczos to the frame height
                 sc = f'raisr=ratio=2:bits=8:range=low:threadcount={max(1, (os.cpu_count() or 2) - 1)},scale=-2:{H}:flags=lanczos'
-        pic = (_show_pad(bars, p0, post) if SHOWCASE else
+        pic = (_show_pad(bars, p0, post, fo, d) if SHOWCASE else
                f"{bars}{p0}{sc},crop={W}:{H}:x='(iw-{W})*({_fo_expr(fo, d)})':y=0{post}")
         return (f"{pic},"
                 f"fps=30,tpad=stop_mode=clone:stop_duration=0.5,trim=duration={d},setpts=PTS-STARTPTS,setsar=1,format=yuv420p")
@@ -2472,7 +2498,7 @@ def reel(shots, headline, label, lines, source, date, out, theme='stylized', sou
                     bx, by, bw, bh, lift = showcase_box(HEAD_GEOM['end'] + plat_h, bool(strip), rows=showcase_rows, fit=fit_used)
                     break
                 except ValueError:
-                    if showcase_fit:
+                    if showcase_fit and showcase_fit != 'hero':
                         raise
                     try:
                         fit_used = 'fit'

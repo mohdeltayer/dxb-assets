@@ -370,6 +370,11 @@ def shots(job, draft=False, build=True):
                 fo = [tuple(k) for k in fo]
             out.append((f, start, secs, 0.5 if fo is None else fo))
         t += secs - reel.X
+    if job.get('showcase_fit') == 'hero':       # the hero box: cards, stills and shots the crop would cut stay full 16:9
+        full = set(job.get('hero_full') or [])
+        out = [(f, s, d, reel.HERO_FULL if (i in full or s is None or not str(f).lower().endswith(VIDEO_EXT)
+                                             or str(f).startswith((SB.SUB, NG.SUB))) else fo)
+               for i, (f, s, d, fo) in enumerate(out)]
     return out
 
 
@@ -481,6 +486,7 @@ def _block_lines(text, size=None):
     return [x for x in lines if x]
 
 
+BLOCK_LINES = [3]        # lines a story block may take; 2 in the hero layout (Mohammad, 5 Dec 2026: one or two at a time)
 BLOCK_SIZES = (None,)   # one fixed size, reel.SHOW_LINE[0] (Mohammad, 4 Dec 2026: type never shrinks or grows to fit; a
                         # block that overflows three lines is split into the next beat). Was (None, 52 ... 32), 2 Dec 2026.
 
@@ -521,7 +527,7 @@ def _block_fit(text, last=False):
     for z in BLOCK_SIZES + (LAST_SIZES if last else ()):
         ls = _block_lines(text, z)
         f = reel.A.F('Bold', z or reel.SHOW_LINE[0])
-        if len(ls) <= 3 and all(probe.textlength(x, font=f, **reel.G.AR) <= room for x in ls):
+        if len(ls) <= BLOCK_LINES[0] and all(probe.textlength(x, font=f, **reel.G.AR) <= room for x in ls):
             return ls, z
     return _block_lines(text), False
 
@@ -575,7 +581,7 @@ def type_limits():
     probe = ImageDraw.Draw(Image.new('L', (reel.W, reel.H)))
     room = reel.W - reel.R - reel.L
     out = []
-    for what, size, lines in (('lines', reel.SHOW_LINE[0], 3), ('header', reel.SHOW_HEAD, 2), ('hook', OPx.HOOK_SIZE, 2)):
+    for what, size, lines in (('lines', reel.SHOW_LINE[0], BLOCK_LINES[0]), ('header', reel.SHOW_HEAD, 2), ('hook', OPx.HOOK_SIZE, 2)):
         per = probe.textlength(TYPE_SAMPLE, font=reel.A.F('Bold', size), **reel.G.AR) / len(TYPE_SAMPLE)
         out.append(f'{what} {size} px, about {int(room / per)} characters a line, {lines} lines')
     return '; '.join(out)
@@ -586,6 +592,7 @@ def _text_blocks(job):
     full lines a block (a block over three lines is cut at the comma nearest its middle, else after its second line),
     every line opening on an Arabic word, each block over its share of the shots and on screen long enough to read once
     (reel.read_secs; the block's last shot grows when it is short)."""
+    BLOCK_LINES[0] = reel.SHOW_TEXT_ROWS if job.get('showcase_fit') == 'hero' else 3
     sp = re.sub(r'\s+', ' ', str(job.get('spoken') or '')).strip()
     if not sp:
         return None
@@ -605,7 +612,7 @@ def _text_blocks(job):
             continue
         # phrase ends first (Mohammad, 4 Dec 2026 evening: Devolver's lines cut one sentence into fragments): a comma,
         # then a conjunction or relative word, each part no more than three lines and the second opening on Arabic
-        fits3 = lambda x: 1 <= len(_block_lines(x)) <= 3
+        fits3 = lambda x: 1 <= len(_block_lines(x)) <= BLOCK_LINES[0]
         good = [m.start() + 1 for m in re.finditer('[،؛]', t)
                 if re.match('[\u0621-\u064A]', t[m.start() + 1:].strip()) and fits3(t[:m.start() + 1]) and fits3(t[m.start() + 1:])]
         if not good:
@@ -635,7 +642,7 @@ def _text_blocks(job):
                 if 0 <= j < len(blocks):
                     a, b = (blocks[j], blocks[k]) if j < k else (blocks[k], blocks[j])
                     both, z = a.split('\n') + b.split('\n'), sizes.get(a)   # stacked, so a sentence end stays a line end
-                    if len(both) > 3 or sizes.get(a) != sizes.get(b):
+                    if len(both) > BLOCK_LINES[0] or sizes.get(a) != sizes.get(b):
                         both, z = _block_fit(a.replace('\n', ' ') + ' ' + b.replace('\n', ' '))
                         if re.search(r'[.!؟?]$', a.strip()):    # never rewrap across a sentence end (4 Dec 2026, point 6)
                             z = False
@@ -882,6 +889,7 @@ def default_layout(job):
                                       'bands (Mohammad, 1 Dec 2026)')
     job['showcase_bg'] = 'blur'                  # a blurred copy of the clip behind the window (Mohammad, 3 Dec 2026)
     job['showcase_rows'] = 3
+    job['showcase_fit'] = 'hero'                 # the trailer edge to edge, cropped toward 5:4 (Mohammad, 5 Dec 2026)
     if job.get('spoken'):
         job['story_blocks'] = True
     job['head_size'] = reel.SHOW_HEAD            # one fixed header size on every Reel (Mohammad, 4 Dec 2026)
@@ -1418,6 +1426,115 @@ def game_shots(job):
             moved.append(f"{f['game']} shots {part[0] + 1}-{part[-1] + 1}")
     if moved:
         print('render_job: game shots: ' + '; '.join(moved), flush=True)
+
+
+HERO_SHARE = 0.80        # the share of a 16:9 frame's width the hero box is judged at (5:4 keeps 0.70, a typical box 0.80
+                         # to 0.92): a crop that keeps a face, a figure and readable text whole at 0.80 keeps them in the box
+
+
+def hero_first(job):
+    """The opening (Mohammad, 5 Dec 2026, Iron Man: the cover was motion-blurred while a sharp shot of Tony Stark's face sat
+    three seconds later): eight moments across the first footage file are judged as the cover is (strict: no slate, no
+    text, never soft); the best face, else full figure, sharpest first, becomes shot 0's start when it is clean and does
+    not repeat another shot, and job["hero_at"] so the cover takes the same frame. Nothing found: the shots stay."""
+    import tempfile
+    import framepick as FP
+    shots = job.get('shots') or []
+    vids = [it['file'] for it in job.get('footage') or [] if str(it.get('file', '')).lower().endswith(VIDEO_EXT)
+            and os.path.exists(C.U + it['file'])]
+    if not shots or not vids or not isinstance(shots[0], list) or len(shots[0]) < 3:
+        return
+    f = shots[0][0] if shots[0][0] in vids else vids[0]
+    dur = _video_dur(f)
+    d0 = float(shots[0][2])
+    if dur < 8:
+        return
+    tmp = tempfile.mkdtemp(prefix='herofirst-')
+    px = os.path.join(C.U, 'scanproxy', f)
+    src = px if os.path.isfile(px) and not os.path.islink(px) else C.U + f
+    cands = []
+    for k in range(8):
+        t = dur * (0.06 + 0.78 * k / 7)
+        p = FP.video_frame(src, t, os.path.join(tmp, f'c{k}.png'), width=1280)
+        if p:
+            cands.append((t, p))
+    FP.detect([p for _, p in cands])
+    taken = [(float(sh[1]), float(sh[1]) + float(sh[2])) for sh in shots[1:]
+             if isinstance(sh, list) and sh[0] == f and isinstance(sh[1], (int, float))]
+    best = None
+    for t, p in cands:
+        v = FP.judge(p, (0.0, 0.0, 1.0, 1.0), None, sides='', strict=True)
+        if not v['ok'] or v.get('subject') not in ('face', 'figure'):
+            continue
+        st = max(0.0, min(t - 0.3, dur - d0 - 0.2))
+        if any(min(st + d0, y) - max(st, x) > 0 for x, y in taken):
+            continue
+        key = ({'face': 2, 'figure': 1}[v['subject']], min(v.get('sharp', 0), 12), v['score'])
+        if best is None or key > best[0]:
+            best = (key, t, st, v)
+    shutil.rmtree(tmp, ignore_errors=True)
+    if not best:
+        print('render_job: hero opening: no sharp face or figure among 8 moments; shot 0 stays', flush=True)
+        return
+    _, t, st, v = best
+    shots[0][0], shots[0][1] = f, round(st, 2)
+    shots[0][3:] = [None]
+    job['hero_at'] = [f, round(t, 2)]
+    print(f"render_job: hero opening: shot 0 on {f} at {st:.2f} s ({v['subject']}, sharpness {v.get('sharp')}); "
+          'the cover takes the same frame', flush=True)
+
+
+def hero_crop(job):
+    """The hero layout's per-shot crop (Mohammad, 5 Dec 2026): every footage shot is judged cropped to HERO_SHARE of its
+    width at 11 focus positions; the best one that cuts no face, no figure and no source text becomes the shot's focus.
+    When none does (or the full frame already fails on the crop's account), the shot is shown at full-width 16:9
+    (reel.HERO_FULL). Autofix, never a refusal; never the old 9:16 crop."""
+    import tempfile
+    import framepick as FP
+    shots = job.get('shots') or []
+    tmp = tempfile.mkdtemp(prefix='hero-')
+    out, n, full_idx = [], 0, []
+    t_end = time.time() + 90
+    for i, sh in enumerate(shots):
+        if not (isinstance(sh, list) and len(sh) > 2 and str(sh[0]).lower().endswith(VIDEO_EXT)
+                and isinstance(sh[1], (int, float)) and os.path.exists(C.U + sh[0])):
+            continue
+        if time.time() > t_end:
+            full_idx.append(i)
+            out.append(f'shot {i}: full (time)')
+            continue
+        frames = []
+        for t in (float(sh[1]) + 0.1, float(sh[1]) + float(sh[2]) * 0.5):
+            n += 1
+            px = os.path.join(C.U, 'scanproxy', sh[0])
+            src = px if os.path.isfile(px) and not os.path.islink(px) else C.U + sh[0]
+            p = FP.video_frame(src, t, os.path.join(tmp, f'h{n}.png'), width=1280)
+            if p:
+                frames.append(p)
+        if not frames:
+            continue
+        FP.detect(frames)
+        base = [set(FP.judge(p, (0.0, 0.0, 1.0, 1.0), None, sides='')['why']) for p in frames]
+        best = None
+        for k in range(11):
+            fo = k / 10
+            x0 = (1 - HERO_SHARE) * fo
+            vs = [FP.judge(p, (x0, 0.0, x0 + HERO_SHARE, 1.0), None, sides='lr') for p in frames]
+            new = [w for v, b in zip(vs, base) for w in v['why'] if w not in b and
+                   re.search(r'cut by the edge|source text|text cut', w)]
+            sc = sum(v['score'] for v in vs) - 0.2 * abs(fo - 0.5)
+            if not new and (best is None or sc > best[0]):
+                best = (sc, fo)
+        if best is None:
+            full_idx.append(i)
+            out.append(f'shot {i}: full 16:9 (the crop would cut a face, a figure or text)')
+        else:
+            sh[3:] = [round(best[1], 2)]
+    shutil.rmtree(tmp, ignore_errors=True)
+    job['hero_full'] = full_idx
+    full = len(full_idx)
+    print(f'render_job: hero crop: {len(shots) - full} shot(s) cropped around the subject, {full} at full-width 16:9'
+          + (': ' + '; '.join(out[:6]) if out else ''), flush=True)
 
 
 def frame_pick(job):
@@ -2941,6 +3058,9 @@ def run(job, draft=False):
         SG_.guarded('game shots', game_shots, job)   # each block over the game it names (4 Dec 2026, point 4)
     if not draft and job.get('kind') not in ('breaking',) and profile_of(job) != 'breaking':
         SG_.guarded('frames', frame_pick, job)  # image and scene selection on every shot (Mohammad, 3 Dec 2026)
+    if job.get('showcase_fit') == 'hero' and job.get('kind') not in ('breaking', 'famitsu'):
+        SG_.guarded('hero opening', hero_first, job)   # the body opens on the hero shot, sharp (Mohammad, 5 Dec 2026)
+        SG_.guarded('hero crop', hero_crop, job)   # crop toward 5:4 around the subject, else full-width 16:9 (5 Dec 2026)
     if SG_.soft(job) and job.get('kind') not in ('breaking', 'famitsu') and profile_of(job) != 'breaking':
         SG_.guarded('hook', hook_pick, job)     # story first, then a new cover (Mohammad, 23 Nov 2026)
         track_from_first_shot(job)

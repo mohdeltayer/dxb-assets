@@ -479,6 +479,13 @@ def build(job, upath, video, resolved=None):
                 keyart.append(got)
         for k_, src in enumerate(keyart[:3]):
             cands.append((-1 - k_, [src, None, secs, 0.5], src))
+        hero = job.get('hero_at')                   # the hero moment render_job opened the body on (5 Dec 2026)
+        if isinstance(hero, list) and len(hero) == 2 and os.path.exists(os.path.join(upath, hero[0])):
+            full = f'{tmp}/hero.png'
+            subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-y', '-ss', f'{float(hero[1]):.2f}', '-i',
+                            os.path.join(upath, hero[0]), '-frames:v', '1', full], capture_output=True)
+            if os.path.exists(full):
+                cands.append((-10, [hero[0], float(hero[1]), secs, 0.5], full))
         # the whole trailer, not its opening seconds (Mohammad, 4 Dec 2026 evening: Wild Wild Eden's trailer shows a red
         # dinosaur, a giant bird and a rider; its cover was an empty cave): frames spread over every footage file
         vids = [it['file'] for it in job.get('footage') or [] if str(it.get('file', '')).lower().endswith(
@@ -562,10 +569,11 @@ def build(job, upath, video, resolved=None):
                     break
         n, sh, focus, mean, spread, v, full, ww = max(
             picks, key=lambda p: (p[5]['ok'],
+                                  not any(w.startswith('soft or blurred') for w in p[5]['why']),   # never blurred (5 Dec)
                                   not any(w.startswith(('source text', 'text cut', 'a publisher')) for w in p[5]['why']),
                                   not any('under our text' in w for w in p[5]['why']),
                                   {'face': 2, 'figure': 1}.get(p[5].get('subject'), 0),   # a character first (20:30, 5)
-                                  readable(p[3], p[4]), p[5]['score'], -abs(p[3] - 90)))
+                                  readable(p[3], p[4]), min(p[5].get('sharp', 0), 12), p[5]['score'], -abs(p[3] - 90)))
         print(f'opener: hook contrast: luma {mean:.0f}, spread {spread:.0f} behind the text', flush=True)
         i = n
         if v['ok'] and sh[1] is None:              # rule 6: a clean still is remembered for the game
