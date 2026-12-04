@@ -48,6 +48,20 @@ def names(job):
     return out
 
 
+MAIN = ['PS5', 'Xbox Series X|S', 'Switch 2', 'PC', 'Switch', 'PS4', 'Xbox One', 'Steam Deck', 'PS VR2', 'Meta Quest',
+        'Mac', 'iOS', 'Android', 'Mobile', 'Linux']
+COVER_MAX = 4
+
+
+def cover(labels):
+    """The cover shows at most four chips in one row (Mohammad, 4 Dec 2026, 20:30 Dubai): with more, the four main current
+    platforms in this order; the full list stays inside the Reel."""
+    if len(labels) <= COVER_MAX:
+        return list(labels)
+    rank = lambda n: MAIN.index(n) if n in MAIN else len(MAIN) + labels.index(n)
+    return sorted(labels, key=rank)[:COVER_MAX]
+
+
 def _rows(labels):
     return [labels[k:k + PER_ROW] for k in range(0, min(len(labels), 2 * PER_ROW), PER_ROW)]
 

@@ -188,6 +188,30 @@ def layout(rows):
     return list(reversed(out))
 
 
+CHIP_GAP = 34           # between the news chip and the hook's first line (top of the letters)
+DESCENT = 0.32          # the hook's letter tails below the baseline, as a share of its size
+PLAT_GAP = 0.5          # clear space between the tails and the platform chips: half the hook's size (20:30 Dubai, 1)
+
+
+def layout_top(rows):
+    """The cover, top down (Mohammad, 4 Dec 2026, 20:30 Dubai, 1 and 3): the hook in the upper half straight under the news
+    chip, the platform chips directly under it with at least half a line of clear space below the letter tails.
+    Returns [(key, text, y)]: a hook line's y is its baseline, the chip row's y is its bottom."""
+    import reel
+    chip_bottom = reel.HEAD_TOP + 75
+    out, y = [], chip_bottom + CHIP_GAP
+    hooks = [k for k in ('hook0', 'hook1', 'hook2') if rows.get(k)]
+    for n, k in enumerate(hooks):
+        t, sz = rows[k][0], rows[k][1]
+        y += sz if n == 0 else sz + HOOK_GAP
+        out.append((k, t, y))
+    if rows.get('plat'):
+        sz = rows[hooks[-1]][1] if hooks else 0
+        top = y + round(sz * (DESCENT + PLAT_GAP))
+        out.append(('plat', '', top + rows['plat'][1]))
+    return out
+
+
 SPREAD = 8              # cover candidates spread over each footage file (4 Dec 2026 evening)
 HOOK_WORDS = 6          # the cover is a hook, never the news sentence: about six words, two lines (Mohammad, 4 Dec 2026)
 CONNECT = {'و', 'في', 'على', 'إلى', 'من', 'عن', 'مع', 'بعد', 'قبل', 'أن', 'إن', 'التي', 'الذي', 'لـ', 'ب', 'عبر', 'حتى', 'منذ'}
@@ -316,11 +340,11 @@ def card_png(job, opt, path, strength=1.0):
     g = game_text(job)                              # the hook exactly as the story supplies it, nothing joined to it
     if g and g.lower() not in hook.lower() and (job.get('game') or '').lower() not in hook.lower():   # (Mohammad, 3 Dec)
         print(f'opener: the hook does not name the game ({g}); shown as supplied', flush=True)
-    texts = {'src': source_line(job)}
-    reel.rtl_starts(hl + [t for t in texts.values() if t], 'opener')
+    texts = {}                                      # no source line on the cover (Mohammad, 4 Dec 2026, 20:30 Dubai, 4):
+    reel.rtl_starts(hl, 'opener')                   # it stays inside the Reel during the clip
     rows = {f'hook{i}': (t, hsz, 'Bold') for i, t in enumerate(hl[:3])}
     import platchips as PC                          # platform chips under the hook (Mohammad, 4 Dec 2026): from the job's
-    plats = PC.names(job)                           # "platforms" only, never guessed
+    plats = PC.cover(PC.names(job))                 # "platforms" only, never guessed; four at most, one row (20:30 Dubai, 2)
     if plats and PC.fits(plats, room):
         rows['plat'] = ('', PC.row_height(plats), 'chips')
     for k, t in texts.items():
@@ -336,10 +360,8 @@ def card_png(job, opt, path, strength=1.0):
                 print(f'opener: the game line «{t}» does not fit at {SIZES[k][-1]} px; left out', flush=True)
                 continue
             raise ValueError(f'opener: «{t}» does not fit the safe zone at {SIZES[k][-1]} px; shorten it')
-    placed = layout({k: (v[0], v[1]) for k, v in rows.items()})
+    placed = layout_top(rows)
     top = placed[0][2] - rows[placed[0][0]][1] - 30
-    if top < reel.HEAD_TOP + 120:
-        raise ValueError('opener: the text block runs into the chip row; shorten the game or the fact')
     acc = G.ACCENTS.get(theme, A.AZURE)
     col = {'kind': acc, 'hook0': acc, 'hook1': acc, 'hook2': acc, 'game': A.INK, 'fact': A.INK, 'src': A.BODY}
     im = Image.new('RGBA', (W, H), (0, 0, 0, 0))
@@ -375,7 +397,7 @@ def card_png(job, opt, path, strength=1.0):
     if placed[-1][2] > reel.GRID_TOP + W * 4 // 3 or top < reel.GRID_TOP:
         raise ValueError('opener: text outside the 3:4 grid window')
     im.save(path)
-    return path, (L, top, W - R, G.SAFE_BOTTOM)
+    return path, (L, top, W - R, placed[-1][2] + 20)
 
 
 def frame_score(frame, box):
@@ -511,8 +533,11 @@ def build(job, upath, video, resolved=None):
                     print(f'opener: no frame qualified; the official key art from Steam ({kind})', flush=True)
                     break
         n, sh, focus, mean, spread, v, full, ww = max(
-            picks, key=lambda p: (p[5]['ok'], readable(p[3], p[4]), {'face': 2, 'figure': 1}.get(p[5].get('subject'), 0),
-                                  p[5]['score'], -abs(p[3] - 90)))   # a creature, a character or a face first
+            picks, key=lambda p: (p[5]['ok'],
+                                  not any(w.startswith(('source text', 'text cut', 'a publisher')) for w in p[5]['why']),
+                                  not any('under our text' in w for w in p[5]['why']),
+                                  {'face': 2, 'figure': 1}.get(p[5].get('subject'), 0),   # a character first (20:30, 5)
+                                  readable(p[3], p[4]), p[5]['score'], -abs(p[3] - 90)))
         print(f'opener: hook contrast: luma {mean:.0f}, spread {spread:.0f} behind the text', flush=True)
         i = n
         if v['ok'] and sh[1] is None:              # rule 6: a clean still is remembered for the game

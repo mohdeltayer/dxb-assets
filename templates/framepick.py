@@ -296,6 +296,11 @@ def judge(path, win=(0.0, 0.0, 1.0, 1.0), mask=None, sides='lrtb', text=True, st
              and (strict or b[3] <= TEXT_BANDS[0] or b[1] >= TEXT_BANDS[1] or any(_inter(b, r) > 0 for r in read))]
     if text:
         why.append('source text: ' + ' '.join(text[:4]))
+    if strict:                                   # a sign or text cut by the frame's edge ("POLAR S", 4 Dec 2026, 20:30)
+        allb = [b for _, *b in words(path)] + list(det.get('text', []))
+        ex = 0.01 * (win[2] - win[0])
+        if any(_inter(b, win) > 0 and (b[0] < win[0] + ex < b[2] or b[0] < win[2] - ex < b[2]) for b in allb):
+            why.append('text cut by the edge')
     face = det['face']
     proxy = bool(face) and len(face) > 4         # a head from a person box, not a face the face model found
     face = tuple(face[:4]) if face else None
@@ -318,8 +323,8 @@ def judge(path, win=(0.0, 0.0, 1.0, 1.0), mask=None, sides='lrtb', text=True, st
     if fig:
         if _cut(fig, win, sides):
             why.append('figure cut by the edge')
-        elif _under((fig[0], fig[1], fig[2], fig[1] + (fig[3] - fig[1]) * 0.6), win, mask) > UNDER_FIGURE:
-            why.append('figure under our text')
+        elif _under(fig if strict else (fig[0], fig[1], fig[2], fig[1] + (fig[3] - fig[1]) * 0.6), win, mask) > UNDER_FIGURE:
+            why.append('figure under our text')  # the cover: the whole figure, legs too (Guilty Gear bear, 4 Dec 2026)
     main = face or fig
     score = {'face': 2.0, 'figure': 1.2, None: 0.4}[subject] - 0.6 * flat
     if main:
