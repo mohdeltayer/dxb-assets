@@ -26,97 +26,150 @@
    "start": 0,
    "seconds": 120,
    "trailer_id": "2592160"
+  },
+  {
+   "file": "dispatch-season-2-announced-gematsu-newart-0.jpg",
+   "note": "official still of the new content, from https://www.gematsu.com/2026/12/dispatch-season-2-announced"
+  },
+  {
+   "file": "dispatch-season-2-announced-gematsu-newart-1.jpg",
+   "note": "official still of the new content, from https://www.gematsu.com/2026/12/dispatch-season-2-announced"
   }
  ],
  "shots": [
   [
+   "dispatch-season-2-announced-gematsu-newart-0.jpg",
+   null,
+   3.0,
+   0.5
+  ],
+  [
+   "dispatch-season-2-announced-gematsu-newart-1.jpg",
+   null,
+   3.0,
+   0.5
+  ],
+  [
    "dispatch-season-2-announced-gematsu-reveal-trailer-extended-cut.mp4",
-   "auto",
+   24.68,
    3.8,
-   null
+   [
+    [
+     0.0,
+     0.304
+    ]
+   ]
   ],
   [
    "dispatch-season-2-announced-gematsu-reveal-trailer-extended-cut.mp4",
-   "auto",
+   30.28,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.247
+    ]
+   ]
   ],
   [
    "dispatch-season-2-announced-gematsu-reveal-trailer-extended-cut.mp4",
-   "auto",
+   49.33,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.491
+    ]
+   ]
   ],
   [
    "dispatch-season-2-announced-gematsu-reveal-trailer-extended-cut.mp4",
-   "auto",
+   71.18,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.921
+    ]
+   ]
   ],
   [
-   "dispatch-season-2-announced-gematsu-reveal-trailer-extended-cut.mp4",
-   "auto",
+   "dispatch-season-2-announced-gematsu-release-date-trailer.mp4",
+   65.58,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.406
+    ]
+   ]
   ],
   [
-   "dispatch-season-2-announced-gematsu-reveal-trailer-extended-cut.mp4",
-   "auto",
+   "dispatch-season-2-announced-gematsu-release-date-trailer.mp4",
+   57.85,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.13
+    ]
+   ]
   ],
   [
-   "dispatch-season-2-announced-gematsu-reveal-trailer-extended-cut.mp4",
-   "auto",
+   "dispatch-season-2-announced-gematsu-release-date-trailer.mp4",
+   27.95,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.395
+    ]
+   ]
   ],
   [
-   "dispatch-season-2-announced-gematsu-reveal-trailer-extended-cut.mp4",
-   "auto",
+   "dispatch-season-2-announced-gematsu-release-date-trailer.mp4",
+   39.15,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.131
+    ]
+   ]
+  ],
+  [
+   "dispatch-season-2-announced-gematsu-release-date-trailer.mp4",
+   63.41,
+   2.17,
+   [
+    [
+     0.0,
+     0.572
+    ]
+   ]
   ],
   [
    "dispatch-season-2-announced-gematsu-reveal-trailer-extended-cut.mp4",
-   "auto",
+   0.0,
    2.22,
    null
   ],
   [
    "dispatch-season-2-announced-gematsu-reveal-trailer-extended-cut.mp4",
-   "auto",
+   0.0,
    2.22,
    null
   ],
   [
    "dispatch-season-2-announced-gematsu-reveal-trailer-extended-cut.mp4",
-   "auto",
-   2.22,
-   null
-  ],
-  [
-   "dispatch-season-2-announced-gematsu-reveal-trailer-extended-cut.mp4",
-   "auto",
+   0.0,
    2.28,
    null
   ],
   [
    "dispatch-season-2-announced-gematsu-reveal-trailer-extended-cut.mp4",
-   "auto",
+   0.0,
    2.28,
-   null
-  ],
-  [
-   "dispatch-season-2-announced-gematsu-reveal-trailer-extended-cut.mp4",
-   "auto",
-   2.2,
-   null
-  ],
-  [
-   "dispatch-season-2-announced-gematsu-reveal-trailer-extended-cut.mp4",
-   "auto",
-   2.2,
    null
   ]
  ],
@@ -197,10 +250,19 @@
  "credits": [
   [
    0,
-   14,
-   "المصدر: موقع جيماتسو (Gematsu)،\nولقطات من أدهوك ستوديو (AdHoc Studio) (AdHoc Studio)",
+   1,
+   "المصدر: Gematsu · اللقطات: صورة رسمية للمحتوى الجديد",
    {
-    "size": 40,
+    "size": 36,
+    "band": true
+   }
+  ],
+  [
+   2,
+   14,
+   "المصدر: Gematsu · اللقطات: من اللعبة الأساسية لا من العرض الجديد",
+   {
+    "size": 36,
     "band": true
    }
   ]
@@ -255,5 +317,24 @@
   "sound": "yes: trailer sound from the first shot, split per shot on the server",
   "picture matches the lines": "n/a: shots are picked by the server; the editor reviews the look frames at the ticket"
  },
- "opener_hook": "Dispatch: موسم ثانٍ تنتقل إليه خياراتك"
+ "opener_hook": "Dispatch: موسم ثانٍ تنتقل إليه خياراتك",
+ "shots_auto": [
+  11,
+  12,
+  13,
+  14
+ ],
+ "opener": {
+  "auto": true
+ },
+ "layout": "showcase",
+ "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+ "showcase_bg": "blur",
+ "showcase_rows": 3,
+ "story_blocks": true,
+ "head_size": 76,
+ "jingle": "neon_c",
+ "sound": "neon_c",
+ "stylised": false,
+ "showcase_fallback": false
 }
