@@ -501,14 +501,14 @@ def type_limits():
     return '; '.join(out)
 
 
-def story_blocks(job):
+def _text_blocks(job):
     """The new default layout's story text (Mohammad, 1 Dec 2026): the spoken paragraph as whole sentences, two to three
     full lines a block (a block over three lines is cut at the comma nearest its middle, else after its second line),
     every line opening on an Arabic word, each block over its share of the shots and on screen long enough to read once
     (reel.read_secs; the block's last shot grows when it is short)."""
     sp = re.sub(r'\s+', ' ', str(job.get('spoken') or '')).strip()
     if not sp:
-        return
+        return None
     todo = _sentences(latin_fit(sp, job))
     blocks, sizes = [], {}
     while todo:
@@ -523,12 +523,17 @@ def story_blocks(job):
             import softgate as SG_
             SG_.warn('story blocks', f'sentence too wide at the fixed line size, left off screen: {t[:80]}')
             continue
-        good = [m.start() for m in re.finditer('،', t)
-                if re.match('[\u0621-\u064A]', t[m.start() + 1:].strip())   # the second part opens on an Arabic word
-                and len(_block_lines(t[:m.start() + 1])) >= 2 and 2 <= len(_block_lines(t[m.start() + 1:])) <= 3]
-        if good:                                 # a comma that leaves two full lines either side
+        # phrase ends first (Mohammad, 4 Dec 2026 evening: Devolver's lines cut one sentence into fragments): a comma,
+        # then a conjunction or relative word, each part no more than three lines and the second opening on Arabic
+        fits3 = lambda x: 1 <= len(_block_lines(x)) <= 3
+        good = [m.start() + 1 for m in re.finditer('[،؛]', t)
+                if re.match('[\u0621-\u064A]', t[m.start() + 1:].strip()) and fits3(t[:m.start() + 1]) and fits3(t[m.start() + 1:])]
+        if not good:
+            good = [m.start() for m in re.finditer(r'\s(?=(?:و[\u0621-\u064A]{2,}|التي|الذي|حيث|بينما|لكن|ثم|كما|بعد أن|قبل أن)\s)', t)
+                    if fits3(t[:m.start()]) and fits3(t[m.start():])]
+        if good:
             cut = min(good, key=lambda i: abs(i - len(t) / 2))
-            head, tail = t[:cut + 1].strip(), t[cut + 1:].strip()
+            head, tail = t[:cut].strip(), t[cut:].strip()
         else:                                    # else split near the middle, the second part opening on an Arabic word
             head, tail = _arabic_cut(t)          # never inside a Latin name (Ace Combat 8, 2 Dec: «Shilage التي ظهرت»)
         if not tail:                             # no Arabic boundary to cut at: the one exception to the fixed size, so no
@@ -558,6 +563,11 @@ def story_blocks(job):
                 k += 1
             continue
         k += 1
+    return blocks, sizes
+
+
+def story_blocks(job):
+    blocks, sizes = _text_blocks(job) or ([], {})
     shots = job.get('shots') or []
     n, m = len(blocks), len(shots)
     if not n or not m:
@@ -788,6 +798,10 @@ def default_layout(job):
     if job.get('spoken'):
         job['story_blocks'] = True
     job['head_size'] = reel.SHOW_HEAD            # one fixed header size on every Reel (Mohammad, 4 Dec 2026)
+    if job.get('skin') not in (None, 'house'):   # one look (Mohammad, 4 Dec 2026 evening): the header is drawn the same
+        print(f"render_job: one look: skin {job['skin']} set to house", flush=True)   # way on every Reel, no kit plate
+        job['skin'] = 'house'
+    job['style'] = ONE_STYLE                     # no gold 'frame' style on some Reels and plain on others
     print('render_job: layout: new default (opening card + 16:9 window with text)'
           + (f'; dropped {", ".join(dropped)} (full-screen overlays)' if dropped else ''), flush=True)
     return True
@@ -799,13 +813,20 @@ def series(job):
     return isinstance(job.get('intro'), dict) and bool(job['intro'].get('series'))
 
 
+ONE_STYLE = 'lines'      # the new layout's one header style (4 Dec 2026): on the blurred bands it draws no extra frame
+
+
 def look(job):
     """Theme and style for this render on the live path (no three in a row, 9 Nov 2026): the job's style, or the rested
     one when that would make three in a row (looks.py); a theme that would make three in a row stops here."""
     import looks
     if job.get('kind') in ('breaking', 'famitsu') or job.get('skin') not in (None, 'house') or series(job):
         return job.get('style')
-    style, problems = looks.resolve(job)
+    if job.get('layout') == 'showcase' and int(job.get('showcase_rows') or 2) >= 3:
+        style = ONE_STYLE                        # one look in the new layout: only the theme rotates
+        _, problems = looks.resolve(dict(job, style=ONE_STYLE))
+    else:
+        style, problems = looks.resolve(job)
     if problems:
         import softgate as SG_
         if not SG_.soft(job):
@@ -1175,6 +1196,114 @@ def _src_wh(path):
     return Image.open(path).size
 
 
+PLATFORM_WORDS = re.compile(r'^(PC|Steam|Steam Deck|PS[45]|PS VR2|PlayStation( \d| Plus)?|Xbox( Series X\|S| One| Game Pass)?|'
+                            r'Game Pass|(Nintendo )?Switch( 2)?|Mac|iOS|Android|Epic Games Store|Meta Quest|GOG|'
+                            r'Direct|Showcase|State of Play|Nintendo Direct|DLC|VR|AI|RPG|FPS|MMO)$', re.I)
+GAME_FOOT_MAX = 3            # games added per job
+GAME_FOOT_SECS = 90
+
+
+def games_named(job):
+    """The Latin names a story's spoken paragraph gives as games, in order (Mohammad, 4 Dec 2026 evening, point 4):
+    bracketed names are companies or people, platforms and show names are not games."""
+    sp = re.sub(r'\([^)]*\)', ' ', str(job.get('spoken') or ''))
+    out = []
+    for n in _latin_runs(sp):
+        n = re.sub(r'[\s:.,!?]+$', '', n).strip()
+        if len(n) < 3 or PLATFORM_WORDS.match(n) or re.fullmatch(r'[\d\s.,%]+', n) or n in out:
+            continue
+        if re.search(r'\b(Direct|Showcase|Show|Awards|Festival|Fest)$', n):
+            continue
+        out.append(n)
+    return out
+
+
+def _foot_game(job, item):
+    return item.get('game') or job.get('game') or ''
+
+
+def _same_game(a, b):
+    a, b = (re.sub(r'[^a-z0-9]', '', str(x).lower()) for x in (a, b))
+    return bool(a and b) and (a == b or (min(len(a), len(b)) >= 4 and (a in b or b in a)))
+
+
+def game_footage(job):
+    """A story about several games shows each game named (Mohammad, 4 Dec 2026 evening, point 4). For every game the
+    spoken paragraph names that the job's footage does not cover, the game's own Steam trailer is added (official
+    store video only, matched by name; nothing found leaves the story on the footage it has, with a warning)."""
+    names = games_named(job)
+    if len(names) < 2:
+        return
+    foot = [f for f in job.get('footage') or [] if os.path.splitext(f.get('file', ''))[1].lower() not in reel.STILL]
+    have = [_foot_game(job, f) for f in foot]
+    added, missing = 0, []
+    sys.path.insert(0, os.path.join(ROOT, 'ops', 'backoffice', 'watch'))
+    for n in names:
+        if any(_same_game(n, h) for h in have):
+            continue
+        if added >= GAME_FOOT_MAX:
+            missing.append(n)
+            continue
+        try:
+            import finder as FD_
+            import footage as FT_
+            app = FD_.steam_app(n)
+            vids = FT_.steam(app, re.sub(r'[^a-z0-9]+', '-', n.lower()).strip('-')[:40]) if app else []
+        except Exception as e:                  # noqa: BLE001  never a hold
+            vids = []
+            print(f'render_job: game footage: {n}: {type(e).__name__}: {e}', flush=True)
+        if not vids:
+            missing.append(n)
+            continue
+        item = dict(vids[0]['job'], seconds=GAME_FOOT_SECS, game=n)
+        job.setdefault('footage', []).append(item)
+        have.append(n)
+        added += 1
+        print(f"render_job: game footage: {n}: Steam app {app}, {vids[0]['name']!r}", flush=True)
+    if missing:
+        import softgate as SG_
+        SG_.warn('game footage', f"no official footage found for {', '.join(missing)}: those blocks keep the story's footage")
+
+
+def game_shots(job):
+    """Each story block's shots come from the footage of the game it names (point 4), spread evenly over that file
+    clear of its opening and closing furniture; the frame step then judges them like any other shot."""
+    foot = [f for f in job.get('footage') or [] if os.path.splitext(f.get('file', ''))[1].lower() not in reel.STILL]
+    if len({_foot_game(job, f) for f in foot}) < 2 or not job.get('story_blocks'):
+        return
+    tb = _text_blocks(job)
+    shots = job.get('shots') or []
+    if not tb or not shots:
+        return
+    blocks = tb[0]
+    n, m = len(blocks), len(shots)
+    if m < n:
+        return
+    moved = []
+    for k, t in enumerate(blocks):
+        flat = t.replace('\n', ' ')
+        f = next((f for f in foot if f.get('game') and re.search(re.escape(f['game']), flat, re.I)), None)
+        if f is None:
+            continue
+        a, b = k * m // n, (k + 1) * m // n - 1
+        if all(isinstance(sh, list) and sh[0] == f['file'] for sh in shots[a:b + 1]):
+            continue
+        dur = _video_dur(f['file'])
+        if dur < 4:
+            continue
+        cnt = b - a + 1
+        for i, j in enumerate(range(a, b + 1)):
+            sh = shots[j]
+            if not isinstance(sh, list):
+                continue
+            d = float(sh[2]) if len(sh) > 2 else 2.5
+            st = round(dur * (0.10 + 0.70 * (i + 0.5) / cnt), 2)
+            shots[j] = [f['file'], min(st, max(0.0, dur * 0.86 - d)), d] + ([[[0.0, 0.5]]] if len(sh) > 3 else [])
+        moved.append(f"{f['game']} shots {a + 1}-{b + 1}")
+    if moved:
+        print('render_job: game shots: ' + '; '.join(moved), flush=True)
+
+
 def frame_pick(job):
     """Image and scene selection on every trailer shot (Mohammad, 3 Dec 2026). Two frames of each footage shot are
     judged as the Reel shows them (the 16:9 picture whole in the new layout, else the 9:16 crop at the shot's focus,
@@ -1244,7 +1373,9 @@ def frame_pick(job):
         for i in idx:
             sh = shots[i]
             st, d = float(sh[1]), float(sh[2])
-            firsts[i] = [p for p in (grab(sh[0], st + min(0.6, d * 0.25)), grab(sh[0], st + d * 0.6)) if p]
+            # its first frame, its middle and its last (Mohammad, 4 Dec 2026 evening: Thief, Devolver and Dragon's Dogma
+            # opened on fades and logo cards): a stretch starts on real picture and ends before the closing card
+            firsts[i] = [p for p in (grab(sh[0], st + 0.08), grab(sh[0], st + d * 0.5), grab(sh[0], st + max(0.2, d - 0.15))) if p]
         FP.detect([p for ps in firsts.values() for p in ps])       # one detector pass for every frame
         taken = {}
         for i in idx:
@@ -1280,7 +1411,7 @@ def frame_pick(job):
                         and not (B_ and B_.hit(job, g, c, d))]
                 grid.sort(key=lambda c: abs(c - st) if g == f else 0)
                 for c in grid[:4 if g == f else 2]:
-                    p = grab(g, c + d * 0.4)
+                    p = grab(g, c + d * 0.5)
                     if p:
                         cands.setdefault(i, []).append((g, c, p))
                 if len(cands.get(i, [])) >= 8:
@@ -1301,7 +1432,7 @@ def frame_pick(job):
             confirm[i] = []
             for sc1, g, c, fo1 in ranked[:3]:
                 d = float(shots[i][2])
-                ps = [q for q in (grab(g, c + min(0.6, d * 0.25)), grab(g, c + d * 0.8)) if q]
+                ps = [q for q in (grab(g, c + 0.08), grab(g, c + max(0.2, d - 0.15))) if q]
                 confirm[i].append((g, c, fo1, ps))
             state[i].append(sum(1 for _ in cs))
         if time.time() > t_end:
@@ -2666,6 +2797,8 @@ def run(job, draft=False):
         import opener as OP_
         job['jingle'] = job['sound'] = OP_.flavour(job)
         print(f"render_job: jingle: {job['jingle']} (opening card, bed and end card)", flush=True)
+    if SG_.soft(job) and job.get('kind') not in ('breaking', 'famitsu'):
+        SG_.guarded('game footage', game_footage, job)   # each game named gets its own footage (4 Dec 2026, point 4)
     for item in job.get('footage', []):
         fetch(item)
     gfx(job)
@@ -2684,6 +2817,8 @@ def run(job, draft=False):
     t_shots = scan(job)                         # auto shots, track, shot gate: capped, on 720p proxies (20 Nov 2026)
     if SG_.soft(job):
         respread(job)                           # never the same moment twice (20 Nov 2026, Ace Combat 8: 12 shots at 3.07 s)
+    if SG_.soft(job) and job.get('kind') not in ('breaking', 'famitsu'):
+        SG_.guarded('game shots', game_shots, job)   # each block over the game it names (4 Dec 2026, point 4)
     if not draft and job.get('kind') not in ('breaking',) and profile_of(job) != 'breaking':
         SG_.guarded('frames', frame_pick, job)  # image and scene selection on every shot (Mohammad, 3 Dec 2026)
     if SG_.soft(job) and job.get('kind') not in ('breaking', 'famitsu') and profile_of(job) != 'breaking':

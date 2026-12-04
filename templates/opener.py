@@ -188,6 +188,7 @@ def layout(rows):
     return list(reversed(out))
 
 
+SPREAD = 8              # cover candidates spread over each footage file (4 Dec 2026 evening)
 HOOK_WORDS = 6          # the cover is a hook, never the news sentence: about six words, two lines (Mohammad, 4 Dec 2026)
 CONNECT = {'و', 'في', 'على', 'إلى', 'من', 'عن', 'مع', 'بعد', 'قبل', 'أن', 'إن', 'التي', 'الذي', 'لـ', 'ب', 'عبر', 'حتى', 'منذ'}
 
@@ -367,7 +368,7 @@ def card_png(job, opt, path, strength=1.0):
         d.text((W - R, y), t, font=A.F(rows[k][2], rows[k][1]), anchor='rs', fill=col[k] + (255,), **G.AR)
     label = str(job.get('label') or '')
     if label:                                              # the news kind lives in the chip only (3 Dec 2026)
-        G._chip(d, label, W - R, reel.HEAD_TOP + 75, A.AZURE, A.GROUND, size=reel.CHIP_SIZE)
+        G._chip(d, label, W - R, reel.HEAD_TOP + 75, acc, A.GROUND, size=reel.CHIP_SIZE)   # the body's chip colour (4 Dec)
     m = Image.open(reel.mark_layer(path + '.mark.png')).convert('RGBA')
     im.alpha_composite(m)
     reel.grid_corner_clear(im, 'opener')
@@ -428,10 +429,30 @@ def build(job, upath, video, resolved=None):
                 keyart.append(got)
         for k_, src in enumerate(keyart[:3]):
             cands.append((-1 - k_, [src, None, secs, 0.5], src))
+        # the whole trailer, not its opening seconds (Mohammad, 4 Dec 2026 evening: Wild Wild Eden's trailer shows a red
+        # dinosaur, a giant bird and a rider; its cover was an empty cave): frames spread over every footage file
+        vids = [it['file'] for it in job.get('footage') or [] if str(it.get('file', '')).lower().endswith(
+            ('.mp4', '.mov', '.mkv', '.webm', '.m4v')) and os.path.exists(os.path.join(upath, it['file']))][:2]
+        for v_i, vf in enumerate(vids):
+            src = os.path.join(upath, vf)
+            try:
+                dur = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0',
+                                            src], capture_output=True, text=True).stdout.strip() or 0)
+            except ValueError:
+                dur = 0.0
+            if dur < 8:
+                continue
+            for k_ in range(SPREAD):
+                t = dur * (0.06 + 0.80 * k_ / max(1, SPREAD - 1))
+                full = f'{tmp}/spread{v_i}-{k_}.png'
+                subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-y', '-ss', f'{t:.2f}', '-i', src, '-frames:v', '1',
+                                full], capture_output=True)
+                if os.path.exists(full):
+                    cands.append((100 + 10 * v_i + k_, [vf, round(t, 2), secs, 0.5], full))
         for i, sh in enumerate(shots[:6]):
             src = os.path.abspath(video) if sh[0] == '__reel__' else os.path.join(upath, sh[0])
             still = src.lower().endswith(('.jpg', '.jpeg', '.png', '.webp'))
-            if len(cands) >= 10:                    # at most ten candidate frames (render time)
+            if len(cands) >= 10 + 2 * SPREAD:       # the shots' own frames and the spread across the trailer
                 break
             for dt in ((0.0,) if still else (0.5, 1.5, 3.0) if sh[0] != '__reel__' else (0.0,)):
                 if not still and sh[1] is not None and len(sh) > 2 and dt > float(sh[2] or 0) - 0.2:
@@ -465,9 +486,8 @@ def build(job, upath, video, resolved=None):
             im.crop((x0, y0, x0 + W, y0 + H)).save(fr)
             mean, spread = frame_score(fr, box)
             picks.append((n, sh, focus, mean, spread, v, full, ww))
-            good = [p for p in picks if p[5]['ok'] and readable(p[3], p[4])]
-            if (i < 0 and v["ok"]) or len(good) >= 4 or not FP.budget_left():
-                break                               # key art that passes wins; else rank the first four good frames
+            if (i < 0 and v["ok"]) or not FP.budget_left():
+                break                               # key art that passes wins; else every candidate is ranked
         if not any(p[5]['ok'] for p in picks):      # none qualifies: the official key art (Mohammad, 4 Dec 2026, D2),
             for app in [it.get('steam') for it in job.get('footage') or [] if it.get('steam')][:1]:   # Steam's library art
                 for kind in ('library_hero.jpg', 'header.jpg'):
@@ -491,7 +511,8 @@ def build(job, upath, video, resolved=None):
                     print(f'opener: no frame qualified; the official key art from Steam ({kind})', flush=True)
                     break
         n, sh, focus, mean, spread, v, full, ww = max(
-            picks, key=lambda p: (p[5]['ok'], readable(p[3], p[4]), p[5]['score'], -abs(p[3] - 90)))
+            picks, key=lambda p: (p[5]['ok'], readable(p[3], p[4]), {'face': 2, 'figure': 1}.get(p[5].get('subject'), 0),
+                                  p[5]['score'], -abs(p[3] - 90)))   # a creature, a character or a face first
         print(f'opener: hook contrast: luma {mean:.0f}, spread {spread:.0f} behind the text', flush=True)
         i = n
         if v['ok'] and sh[1] is None:              # rule 6: a clean still is remembered for the game

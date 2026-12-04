@@ -288,8 +288,8 @@ def judge(path, win=(0.0, 0.0, 1.0, 1.0), mask=None, sides='lrtb', text=True, st
     text = [w for w, *b in words(path) if _inter(b, win) > share * _area(b)] if text else []
     if not strict and len(set(w.lower() for w in text)) < 2 and not any(len(w) >= 6 for w in text):
         text = []                                # one short word is texture read as letters ('File', 'thy', 'Wiese')
-    if strict and any(re.search(r'present|studio|productions|entertainment|rated|esrb|pegi|cero|usk|copyright|©', w, re.I)
-                      for w in text):
+    if any(re.search(r'present|productions|rated|esrb|pegi|cero|copyright|©|pre-?order|wishlist|available now|coming soon',
+                     w, re.I) for w in text):   # a slate, a rating card or a closing card, on every frame (4 Dec 2026)
         why.append('a publisher slate or title card')
     read = [b for _, *b in words(path)] if text is not False else []
     text += [] if text is False else ['[text]' for b in det.get('text', []) if _inter(b, win) > share * _area(b)
