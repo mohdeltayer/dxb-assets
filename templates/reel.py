@@ -202,16 +202,41 @@ def head_layer(headline, label, path, source, date, country=None, hs=HEAD_SIZE, 
         return ok, f, lines
 
     if FIXED_TYPE and HEAD_TWO and not fits(hs, HEAD_LINES)[0]:   # the hero layout: two header lines, never three (5 Dec
-        import opener as _OP                                           # 2026): cut at a phrase end until two lines fit
-        for most in range(len(headline.split()) - 1, 2, -1):
-            cut = _OP.short_hook(headline, most)
-            if cut != headline and fits(hs, HEAD_LINES)[0] is not None:
-                old_h, headline = headline, cut
-                if fits(hs, HEAD_LINES)[0]:
-                    import softgate
-                    softgate.warn('headline', f'header cut to two lines for the hero picture: «{cut}» (from «{old_h}»)')
+        import opener as _OP                                           # 2026): the story's own lines first, then phrase cuts
+        parts = [x.strip() for x in headline.split('\n') if x.strip()]
+        flat = ' '.join(headline.split())
+        cands = []
+        if len(parts) > 2:
+            cands.append('\n'.join(parts[:2]))
+        if len(parts) > 1:
+            cands += [parts[0], ' '.join(parts[:2])]
+        cands += [_OP.short_hook(flat, m) for m in range(len(flat.split()) - 1, 2, -1)]
+        bad_end = lambda t: (t.split() or [''])[-1].rstrip('،,.') in _OP.CONNECT or t.rstrip().endswith('ـ') \
+            or (t.split() or [''])[-1] in ('لعبة', 'للعبة', 'نسخة', 'سلسلة')
+        latin = re.findall(r"[A-Za-z][A-Za-z0-9&:'’.\-!?]*(?:\s+[A-Za-z0-9&][A-Za-z0-9&:'’.\-!?]*)*", flat)
+        name = max(latin, key=len) if latin else ''
+        old_h, done = headline, False
+        for keep_name in (True, False):           # a cut that keeps the game's name first
+            for cut in cands:
+                if not cut or cut == old_h or bad_end(cut) or len(cut.split()) < 3:
+                    continue
+                if keep_name and name and name not in cut:
+                    continue
+                w = cut.replace('\n', ' ').split()
+                breaks = [cut] + sorted((' '.join(w[:k]) + '\n' + ' '.join(w[k:]) for k in range(1, len(w))
+                                         if _arabic(w[k][0])), key=lambda t: abs(len(t.split('\n')[0]) - len(t) / 2))
+                for form in breaks:                  # a break set by hand keeps a Latin name off a line start
+                    headline = form
+                    if fits(hs, HEAD_LINES)[0]:
+                        import softgate
+                        softgate.warn('headline', f'header cut to two lines for the hero picture: «{form}» (from «{old_h}»)')
+                        done = True
+                        break
+                if done:
                     break
                 headline = old_h
+            if done:
+                break
     while FIXED_TYPE:                      # one fixed size (Mohammad, 4 Dec 2026): two lines, then three, at the same size;
         for n in (HEAD_LINES, HEAD_LINES + 1):   # only a headline over three lines falls through to the old ladder
             ok, f, lines = fits(hs, n)
