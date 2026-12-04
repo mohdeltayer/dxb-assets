@@ -477,8 +477,13 @@ def _sentences(text):
     """The spoken paragraph as sentences: a stop (. ! ? ؟) followed by a space ends one, except after an initial or a
     short Latin abbreviation (Ace Combat 8, 2 Dec 2026: «Mihaly A. Shilage» was cut into two sentences at «A.»)."""
     out, cur = [], ''
-    for part in re.split(r'(?<=[.!؟?])\s+', text):
+    parts = re.split(r'(?<=[.!؟?])\s+', text)
+    for k, part in enumerate(parts):
         cur = f'{cur} {part}'.strip() if cur else part.strip()
+        nxt = parts[k + 1].lstrip('«"(') if k + 1 < len(parts) else ''
+        # dotted initials (S.T.A.L.K.E.R. 2, 4 Dec 2026) and anything followed by a non-Arabic opening do not end it
+        if nxt and (re.search(r'(?:^|[\s.])[A-Z]\.$', cur) or not re.match('[\u0621-\u064A]', nxt)):
+            continue
         if not ABBR.search(cur):
             out.append(cur)
             cur = ''
