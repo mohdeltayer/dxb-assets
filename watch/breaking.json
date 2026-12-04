@@ -1,10 +1,32 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-04T17:52:06Z",
- "seq": 1252,
+ "generated_at": "2026-12-04T18:25:15Z",
+ "seq": 1253,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 31841,
+   "source": "Xbox (YouTube)",
+   "source_kind": "youtube",
+   "title": "S.T.A.L.K.E.R. 2: Heart of Chornobyl — 2 Years of the Zone Trailer",
+   "url": "https://www.youtube.com/watch?v=ia7wpsimWgU",
+   "published": "2026-12-04T18:18Z",
+   "first_seen": "2026-12-04T18:25:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i2.ytimg.com/vi/ia7wpsimWgU/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=ia7wpsimWgU"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1253
+  }
+ ],
  "recent": [
   {
    "id": 31812,
@@ -1234,88 +1256,13 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1198
-  },
-  {
-   "id": 30327,
-   "source": "PlayStation (YouTube)",
-   "source_kind": "youtube",
-   "title": "Stranger Than Heaven - Act 3: Minami Story Trailer | PS5 Games",
-   "url": "https://www.youtube.com/watch?v=CUp25kDa02w",
-   "published": "2026-12-03T18:00Z",
-   "first_seen": "2026-12-03T18:15:14Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i4.ytimg.com/vi/CUp25kDa02w/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=CUp25kDa02w"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1196
-  },
-  {
-   "id": 30326,
-   "source": "Nintendo of America (YouTube)",
-   "source_kind": "youtube",
-   "title": "Rayman Legends Retold – Launch Trailer – Nintendo Switch 2",
-   "url": "https://www.youtube.com/watch?v=khTy4HHdH7A",
-   "published": "2026-12-03T18:00Z",
-   "first_seen": "2026-12-03T18:10:14Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i4.ytimg.com/vi/khTy4HHdH7A/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=khTy4HHdH7A"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1195
-  },
-  {
-   "id": 30325,
-   "source": "Xbox (YouTube)",
-   "source_kind": "youtube",
-   "title": "STRANGER THAN HEAVEN - Act 3: Minami Story Trailer",
-   "url": "https://www.youtube.com/watch?v=Qpd4vgTIxn8",
-   "published": "2026-12-03T18:00Z",
-   "first_seen": "2026-12-03T18:10:14Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i2.ytimg.com/vi/Qpd4vgTIxn8/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=Qpd4vgTIxn8"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1195
-  },
-  {
-   "id": 30324,
-   "source": "Nintendo US",
-   "source_kind": "page",
-   "title": "12/03/26 Watch the season’s best compete in the Mario Kart World Fall Cup 2026 tournament Watch some of the best racers of Fall 2026 compete for prizes in the M",
-   "url": "https://www.nintendo.com/us/whatsnew/watch-the-seasons-best-compete-in-the-mario-kart-world-fall-cup-2026-tournament/",
-   "published": null,
-   "first_seen": "2026-12-03T18:10:14Z",
-   "media": [],
-   "breaking_source": true,
-   "breaking_seq": 1195
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-04T17:50:14Z",
+  "last_poll_at": "2026-12-04T18:25:14Z",
   "sources_enabled": 106,
-  "sources_ok": 105,
+  "sources_ok": 106,
   "sources_failing": 0,
   "failed": []
  }
