@@ -1212,6 +1212,16 @@ refusals; a long shot no trim could fix is a warning. A shot checked by eye can 
 - No source line on the cover; it stays inside the Reel during the clip.
 - A frame with a known character first; never a sign or text cut by the frame's edge.
 
+## Picture size, quality, opening (Mohammad, 5 Dec 2026)
+
+- The trailer runs edge to edge, the full frame width, taller than 16:9 where the bands allow (up to 5:4), cropped
+  around its subject; a shot the crop would cut stays full-width 16:9. Never the old 9:16 crop, never a window.
+- Header above, news lines below, one or two lines at a time; the text size stays fixed.
+- Nothing softens the picture: no blur, feather or dimming on it; the blur is only the backdrop. Largest official file.
+- The cover and the first second of the body show the hero shot, sharp; a blurred frame is never the cover.
+- The opening is alive: the cover still continues as one calm silent shot under the jingle, text fixed over it; with
+  no calm motion or for key art, one slow push-in.
+
 ## Image and scene selection, every picture (Mohammad, 3 Dec 2026)
 
 - Applies to every picture: opening cards, stills, list and chart rows, each trailer shot, judged as cropped.

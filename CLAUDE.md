@@ -340,6 +340,22 @@ six Devolver games). All autofixes: they repair and continue, never refuse a Ree
   (`framepick.judge(strict=True)`). 4. No source line on the cover; it stays inside the Reel during the clip. 5. A frame
   with a known character first (cover candidates ranked: passes, no source text, nothing under our text, face or figure,
   then readability); a sign or text cut by the frame's edge fails the cover ("POLAR S").
+- Picture size, quality, opening (Mohammad, 5 Dec 2026; case: our Iron Man Reel against another outlet's). 1. The
+  trailer runs edge to edge (`showcase_fit` "hero", the new default): 1080 wide and as tall as the bands allow, up to 5:4
+  (`reel.showcase_box`, 610 to 760 px with today's two-line header), each shot cropped around its subject
+  (`render_job.hero_crop`, judged at 80% of the width); a shot the crop would cut (a face, a figure, text) and every card
+  or still stays full-width 16:9 (`reel.HERO_FULL`); never the 9:16 crop. One or two story lines at a time
+  (`reel.SHOW_TEXT_ROWS`), the type unchanged; the body's platform chips go before the picture shrinks (the cover keeps
+  them); a header over two lines is cut at a phrase end, game name kept (`reel.HEAD_TWO`). 2. No feather, no denoise on
+  the picture (`SHOW_FEATHER` 0; a light sharpen and the grade only); the blurred copy is only the backdrop; the
+  largest official file first (footage resolver), 4K converted once to 1080p (`render_job.mezzanine`). 3. The body and
+  the cover open on the hero shot: the story's shots and eight moments are judged in the cover's 9:16 window, strict,
+  face first, sharpest first (`render_job.hero_first`, `job["hero_at"]`); a cover frame under `framepick.SOFT_COVER` is
+  never chosen while a sharp one exists; a dark scene with a lit face is not "too dark".
+- The opening comes alive (Mohammad, 5 Dec 2026): the cover still continues as one silent 2.5 s shot under the jingle
+  (`opener.SECS`), hook and chips fixed over it; the candidates are ranked for calm motion after them (`opener.motion`:
+  no cut, flash, shaking or fast pan, not frozen); key art, a still, or no calm motion after the best still: one slow 3%
+  push-in in one direction.
 
 **Image and scene selection, every picture** (Mohammad, 3 Dec 2026; case: the Famitsu Reel's Expelled from Paradise
 frame, a face cut at the edge, the game's dialogue box sliced by the crop, an empty wall behind our text). Every picture
