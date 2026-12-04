@@ -1,10 +1,48 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-04T15:52:06Z",
- "seq": 1237,
+ "generated_at": "2026-12-04T16:00:09Z",
+ "seq": 1238,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 31654,
+   "source": "Xbox Wire",
+   "source_kind": "official",
+   "title": "Beneath the Misty Canals: Where Winds Meet’s Biggest Expansion Jiangnan Arrives December 25",
+   "url": "https://news.xbox.com/en-us/2026/12/04/where-winds-meets-biggest-expansion-jiangnan-arrives-december-25/",
+   "published": "2026-12-04T16:00Z",
+   "first_seen": "2026-12-04T16:00:05Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Image-1-2030c2b8c16f8b1d6ec5.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Image-2-beb4d4e645b80010d3f3.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Image-3-a87113fcbafbde693572.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Image-4-ef4c394f6455627875f0.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Image-5-79bd7e65c811349cbba6.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Image-6-f27309236d2381705f15.jpg"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1238
+  }
+ ],
  "recent": [
   {
    "id": 31601,
@@ -1011,71 +1049,13 @@
    "media": [],
    "breaking_source": true,
    "breaking_seq": 1186
-  },
-  {
-   "id": 30122,
-   "source": "PlayStation (YouTube)",
-   "source_kind": "youtube",
-   "title": "PowerWash Simulator 2 - Barbie Pack Launch Trailer | PS5 Games",
-   "url": "https://www.youtube.com/watch?v=su-RTb1GGlY",
-   "published": "2026-12-03T15:45Z",
-   "first_seen": "2026-12-03T16:00:05Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i4.ytimg.com/vi/su-RTb1GGlY/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=su-RTb1GGlY"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1185
-  },
-  {
-   "id": 30118,
-   "source": "Xbox Wire",
-   "source_kind": "official",
-   "title": "Free Play Days – Diablo IV, Fallout 76, House Flipper 2, Descenders Next, Rubber Bandits and More",
-   "url": "https://news.xbox.com/en-us/2026/12/03/free-play-days-12-03-2026/",
-   "published": "2026-12-03T16:00Z",
-   "first_seen": "2026-12-03T16:00:05Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://store-images.s-microsoft.com/image/apps.1982.14023314147306487.8fec5dc6-0cc1-4255-8f54-e57299d9fdb1.8d727145-bad1-41c9-8081-d01b4007a84f?w=400&h=600"
-    },
-    {
-     "type": "image",
-     "url": "https://store-images.s-microsoft.com/image/apps.62400.14024037955784685.f1298079-5f9c-4427-8bdd-d0232cc70ebf.ebfd985e-963f-4f8a-a925-3036bbe791bf?w=400&h=600"
-    },
-    {
-     "type": "image",
-     "url": "https://assets.onestore.ms/cdnfiles/sfw-service-web-onestore-onerf-2017-11-8-12/store/common/images/xpalogo_black.png"
-    },
-    {
-     "type": "image",
-     "url": "https://store-images.s-microsoft.com/image/apps.49530.14461092760602023.23f2183b-3750-4685-b275-4fc937b7ee0e.814c5632-8e56-4fea-b8ea-4df0acf1ba9d?w=400&h=600"
-    },
-    {
-     "type": "image",
-     "url": "https://store-images.s-microsoft.com/image/apps.3294.14190707718688425.c1135e99-4a46-40e4-826e-739ca9a66825.5a64b4ac-7755-4053-a118-96dc6c19293d?w=400&h=600"
-    },
-    {
-     "type": "image",
-     "url": "https://store-images.s-microsoft.com/image/apps.27418.13768370188591668.302c14c1-c563-4b96-9413-8dcd386e8806.35943a0f-ac2d-4952-b31a-6c3aad7db3aa?w=400&h=600"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1185
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-04T15:50:14Z",
+  "last_poll_at": "2026-12-04T16:00:05Z",
   "sources_enabled": 106,
-  "sources_ok": 98,
+  "sources_ok": 106,
   "sources_failing": 0,
   "failed": []
  }
