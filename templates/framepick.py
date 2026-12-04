@@ -42,6 +42,8 @@ CELLS = (9, 16)          # the window split in cells across and down, to measure
 FLAT_STD = 5.0           # a cell this flat (luma spread) is wall, sky, ground, fog or a flat card
 FLAT_MAX = 0.65          # no subject and more than this share flat: mostly empty
 FLAT_MAX_SUBJECT = 0.80  # a subject but this much flat around it: still mostly empty
+SOFT = 4.0               # edge energy of the window under this: soft or blurred (blurred frames read 2 to 4.7, sharp 6 to 29)
+DIM, BLOWN = 30, 228     # mean luma: under DIM too dark to read, over BLOWN washed out (4 Dec 2026, D1: sharp and well lit)
 DARK = 16                # mean luma under this is black (a fade, a loading screen)
 SUBJECT_MIN = 0.012      # a figure box of at least this share of the window counts as the subject
 FACE_MIN = 0.04          # a face this tall (share of the window height) counts as a face
@@ -262,7 +264,7 @@ def _flat(im):
     return flat / (CELLS[0] * CELLS[1]), ImageStat.Stat(g).mean[0]
 
 
-def judge(path, win=(0.0, 0.0, 1.0, 1.0), mask=None, sides='lrtb', text=True):
+def judge(path, win=(0.0, 0.0, 1.0, 1.0), mask=None, sides='lrtb', text=True, strict=False):
     """The verdict on image `path` shown through window `win` (normalised x0, y0, x1, y1 of the image), with our text
     where `mask` is white. `sides`: the window edges that are ours to choose (a full-height 9:16 crop: 'lr'), where a
     figure cut is our crop's doing; a face cut by any edge fails. Returns {ok, why, score, subject}."""
@@ -272,14 +274,26 @@ def judge(path, win=(0.0, 0.0, 1.0, 1.0), mask=None, sides='lrtb', text=True):
     why = []
     flat, luma = _flat(crop)
     dark = luma < DARK                           # black counts only with nothing to see in it (noir trailers)
+    g = crop.convert('L').resize((360, 640) if crop.height > crop.width else (640, 360))
+    edge = ImageStat.Stat(g.filter(ImageFilter.FIND_EDGES)).mean[0]
+    if edge < SOFT:
+        why.append(f'soft or blurred ({edge:.1f})')
+    if DARK <= luma < DIM:
+        why.append('too dark')
+    elif luma > BLOWN:
+        why.append('washed out')
     det = detect([path])[0]
     warea = _area(win)
-    text = [w for w, *b in words(path) if _inter(b, win) > 0.5 * _area(b)] if text else []
-    if len(set(w.lower() for w in text)) < 2 and not any(len(w) >= 6 for w in text):
+    share = 0.1 if strict else 0.5               # strict (the cover, 4 Dec 2026): text cut by the frame's edge counts too
+    text = [w for w, *b in words(path) if _inter(b, win) > share * _area(b)] if text else []
+    if not strict and len(set(w.lower() for w in text)) < 2 and not any(len(w) >= 6 for w in text):
         text = []                                # one short word is texture read as letters ('File', 'thy', 'Wiese')
+    if strict and any(re.search(r'present|studio|productions|entertainment|rated|esrb|pegi|cero|usk|copyright|©', w, re.I)
+                      for w in text):
+        why.append('a publisher slate or title card')
     read = [b for _, *b in words(path)] if text is not False else []
-    text += [] if text is False else ['[text]' for b in det.get('text', []) if _inter(b, win) > 0.5 * _area(b)
-             and (b[3] <= TEXT_BANDS[0] or b[1] >= TEXT_BANDS[1] or any(_inter(b, r) > 0 for r in read))]
+    text += [] if text is False else ['[text]' for b in det.get('text', []) if _inter(b, win) > share * _area(b)
+             and (strict or b[3] <= TEXT_BANDS[0] or b[1] >= TEXT_BANDS[1] or any(_inter(b, r) > 0 for r in read))]
     if text:
         why.append('source text: ' + ' '.join(text[:4]))
     face = det['face']
@@ -317,14 +331,14 @@ def judge(path, win=(0.0, 0.0, 1.0, 1.0), mask=None, sides='lrtb', text=True):
             'box': [round(v, 4) for v in main] if main else None}
 
 
-def best_window(path, ww, mask=None, prefer=None, steps=21, text=True):
+def best_window(path, ww, mask=None, prefer=None, steps=21, text=True, strict=False):
     """The 9:16 window (full height, `ww` of the image's width) that passes and frames the subject best: (focus,
     verdict). `prefer` (a focus) breaks ties. When none passes, the best scoring one, its verdict carrying why."""
     best = None
     for k in range(steps):
         f = k / (steps - 1)
         x0 = (1 - ww) * f
-        v = judge(path, (x0, 0.0, x0 + ww, 1.0), mask, sides='lr', text=text)
+        v = judge(path, (x0, 0.0, x0 + ww, 1.0), mask, sides='lr', text=text, strict=strict)
         key = (v['ok'], v['score'] - (0.2 * abs(f - prefer) if prefer is not None else 0))
         if best is None or key > best[0]:
             best = (key, f, v)

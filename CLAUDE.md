@@ -278,6 +278,46 @@ backdrop laid back over the box edge), no hard line. Headline and lines stay as 
 text. This reverses the 30 Oct "no blurred fill" rule for this layout only: `fillcheck.blur_backdrop` exempts it from the
 blurred-fill and empty-band checks. Opening card and jingle unchanged.
 
+**Sourcing, cover quality, fixed text size, platform chips** (Mohammad, 4 Dec 2026; case: Marvel's Iron Man, revealed 3 Dec
+about 20:00 Dubai, its official trailer on IGN's video page as a clean 4K file from 21:00; the server's first trace was a
+4Gamer item at 05:58 and there was no Reel 12 hours later; the same for the Pokémon Emerald and Crystal Collection and the
+six Devolver games). All autofixes: they repair and continue, never refuse a Reel.
+- A. Watch feeds (`ops/backoffice/watch/sources.yaml`, detection only: title, link, time; no YouTube download, no logins,
+  no cookies, no yt-dlp): Electronic Arts (the channel at @ElectronicArts; @EA is an unrelated channel), Marvel
+  Entertainment (it carried the Iron Man reveal at 13:00Z), Konami, Activision (@ActivisionGames: the feed works, last
+  upload June 2024) and IGN's video listing (feedburner ign/videos, every 10 minutes, read as an outlet).
+- B. Big-story signal: every digest item carries `big` and, when true, `big_reason`; big items are listed first
+  (`ops/backoffice/watch/big.py`). True when three or more outlets carry the story within two hours, or the title names a
+  name on `newsroom/big-names.txt` (editable; platform names count only for platform news, never from a channel's
+  "| PS5 Games" tag), or a first-party reveal, release date or price for such a name. An outlet story can be big; the
+  breaking list is unchanged.
+- C. Footage finder (`ops/backoffice/watch/finder.py`, on every big item and trailer story at each hourly digest, 170 s a
+  digest, cached per item): the publisher's own page (a vertical cut first), IGN's video page (largest file, 4K where
+  offered; `templates/footage.py` reads IGN's newer mediaconvert files too), Steam (store search, name must match), the
+  Nintendo and PlayStation store pages. Each entry: link, resolution, length, from; the copy checked carries the decode
+  check (whole file) and the logo check (frames across the file read for an outlet's name and a fixed corner bug): a copy
+  with a third-party logo, bug or sting through the picture is skipped, a bumper at the start or end is cut around
+  (`trim`); a logo is never cropped or blurred out. Nothing found: `"footage": "none"`.
+- D. Cover and stills: every candidate frame is scored (framepick: a clear subject, sharp, well lit, centred, no burnt-in
+  text, slate or black); the best one is used; none qualifies: the official key art (the job's key art, the art file, then
+  Steam's library art). The hook's contrast is read on the chosen frame and the shadow strengthened when needed. The same
+  scoring on every still, and each Famitsu row prefers a screenshot with a clear subject.
+- E. One fixed text size, locked: story lines 56 px Dubai Bold, three lines at most (about 32 characters a line); the
+  header above the trailer 76 px, two lines (about 24 characters a line; a third line at the same size before anything
+  shrinks); the cover hook 84 px, two lines (about 22 characters a line; three at the same size, else the headline). Type
+  never shrinks or grows; a block over three lines is split into the next beat.
+- F. Platform chips: a job's `"platforms"` list (a slip's `platforms` passes through) draws small chips in each console's
+  colour (no pink) under the hook on the cover and under the header for the first 4 s of the body, inside the safe zone and
+  clear of the top right corner. No list, no chips. More than four: two rows, then the four main ones, then none in the body
+  when the picture would be too small.
+- Cover (same day, points 5 to 7; case: Monster Hunter Wilds on Switch 2, 4 Dec: the cover was the "Capcom Presents"
+  slate cut at the edge, on dark rocks, with the whole news in three lines over a dark band). The cover text is a hook,
+  never the news sentence: two lines at most, about six words (`opener.short_hook` cuts a longer hook or headline at a
+  clause, never inside a Latin name or on a connector, drops a «رسمي:» label and puts «لعبة» before a leading game name).
+  No band or dimmed strip behind it: our colours with the soft shadow on the letters only; a frame the text does not read
+  on is replaced by another candidate, the picture is never darkened. A publisher slate, a title card, a ratings card or
+  text cut by the frame's edge is never the cover (`framepick.judge(strict=True)` on cover candidates).
+
 **Image and scene selection, every picture** (Mohammad, 3 Dec 2026; case: the Famitsu Reel's Expelled from Paradise
 frame, a face cut at the edge, the game's dialogue box sliced by the crop, an empty wall behind our text). Every picture
 we show (opening cards, stills, list and chart rows, each trailer shot) is judged as it is cropped (`templates/framepick.py`):

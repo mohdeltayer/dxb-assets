@@ -670,6 +670,8 @@ def job_from(slip, foot, lane='live', theme=None, spare=()):
     }
     if slip.get('hook'):                          # the opening card's free hook sentence (Mohammad, 3 Dec 2026)
         job['opener_hook'] = slip['hook']
+    if isinstance(slip.get('platforms'), list) and slip['platforms']:   # platform chips (Mohammad, 4 Dec 2026): never guessed
+        job['platforms'] = [str(p) for p in slip['platforms']][:8]
     if line_flags:
         job['line_flags'] = line_flags
     if gfx:
