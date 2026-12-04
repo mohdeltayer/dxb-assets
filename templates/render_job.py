@@ -135,6 +135,25 @@ MEZZ_H = 1080
 MEZZ_SECS = 240
 
 
+def clamp_shots(job):
+    """Every footage shot ends at least 0.1 s before its file does: a shot moved past the end (a blocked end slate on
+    Wolverine's 50 s trailer, 4 Dec 2026) left the encode waiting for frames until the 15-minute limit."""
+    fixed = []
+    for i, sh in enumerate(job.get('shots') or []):
+        if not (isinstance(sh, list) and len(sh) > 2 and isinstance(sh[1], (int, float))
+                and str(sh[0]).lower().endswith(VIDEO_EXT) and os.path.exists(C.U + sh[0])):
+            continue
+        dur = _video_dur(sh[0])
+        d = float(sh[2])
+        if dur and float(sh[1]) + d > dur - 0.1:
+            st = round(max(0.0, dur - d - 0.1), 2)
+            fixed.append(f'shot {i}: {sh[1]} -> {st} s (file {dur:.2f} s)')
+            sh[1] = st
+    if fixed:
+        import softgate as SG_
+        SG_.warn('inside the file', '; '.join(fixed))
+
+
 def mezzanine(job):
     """In the new layout the trailer plays at its own width, 1080 at most, so a 4K source only costs time: Wolverine's
     and Iron Man's IGN 4K masters ran the encode past the 15-minute limit (4 Dec 2026). Every footage file taller than
@@ -2956,6 +2975,7 @@ def run(job, draft=False):
     tup = lambda v: v if v is None or isinstance(v, str) else tuple(tuple(x) if isinstance(x, list) else x for x in v)
     if job.get('story_blocks'):                 # new default layout: whole-sentence blocks under the 16:9 picture (1 Dec 2026)
         story_blocks(job)
+    SG_.guarded('inside the file', clamp_shots, job)   # no shot runs past its file's end (Wolverine, 4 Dec 2026)
     style = look(job)
     snd, snd_label = sound_for(job, out, draft)
     print(f'render_job: sound: {snd_label}', flush=True)

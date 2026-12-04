@@ -208,6 +208,15 @@ def clear(job, dur_of=None, frame_ok=None, reads=None, prefer=None, ladder=None)
         if not pick:                                   # nothing free at all: the nearest unblocked second on its file
             rs = ranges(job, sh[0])
             st = max([b for a, b, _ in rs if a <= float(sh[1]) + secs] + [float(sh[1])])
+            d = dur_of(sh[0]) if dur_of else 0.0
+            if d and st + secs > d - 0.1:              # never past the file's end (Wolverine, 4 Dec 2026: an end slate
+                free = [a for a, b, _ in rs]            # at 49 s sent a shot to 49.35 s of a ~50 s trailer and the
+                lo = 0.0                                # render ran out its 15 minutes): the free stretch before the range
+                for a in sorted(free):
+                    if a - lo >= secs:
+                        st = max(lo, min(float(sh[1]), a - secs))
+                    lo = max(lo, next(b for a2, b, _ in rs if a2 == a))
+                st = max(0.0, min(st, d - secs - 0.1))
             pick = (sh[0], round(st, 2), None, 'past the blocked range', 'd')
         f, st, fo, how, step = pick
         sh[0], sh[1] = f, st
