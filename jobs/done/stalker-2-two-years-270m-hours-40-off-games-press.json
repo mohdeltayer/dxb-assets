@@ -8,7 +8,7 @@
  "skin_why": "genre shooter: its kit is not built yet (skins.KITS scifi, fantasy)",
  "built_by": "server-slip",
  "render_lane": "server",
- "out": "cards/2026-12/stalker-2-two-years-270m-hours-40-off-games-press-reel-v2.mp4",
+ "out": "cards/2026-12/stalker-2-two-years-270m-hours-40-off-games-press-reel-v3.mp4",
  "split_fallback": "ladder",
  "footage": [
   {
@@ -363,5 +363,9 @@
  "story_blocks": true,
  "head_size": 76,
  "jingle": "neon",
- "sound": "neon"
+ "sound": "neon",
+ "rerender": {
+  "reason": "cover hook and tearing glitch",
+  "note": "v2 cover read «لعبة 270 مليون ساعة لعب» (fixed on main 473d219) and one shot tore black/white; re-render on current main, headline already in logical order"
+ }
 }
