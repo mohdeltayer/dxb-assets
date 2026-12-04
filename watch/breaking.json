@@ -1,10 +1,50 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-04T16:00:09Z",
- "seq": 1238,
+ "generated_at": "2026-12-04T16:05:20Z",
+ "seq": 1239,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 31656,
+   "source": "PlayStation Blog",
+   "source_kind": "official",
+   "title": "Marvel’s Wolverine December update out today, brings expanded combat options, Permadeath mode, and more",
+   "url": "https://blog.playstation.com/2026/12/04/marvels-wolverine-december-update-out-today-brings-expanded-combat-options-permadeath-mode-and-more/",
+   "published": "2026-12-04T16:00Z",
+   "first_seen": "2026-12-04T16:05:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://blog.playstation.com/content/themes/playstation-2018/images/placeholder.svg"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1239
+  },
+  {
+   "id": 31662,
+   "source": "Marvel Entertainment (YouTube)",
+   "source_kind": "youtube",
+   "title": "Marvel’s Wolverine | Game Update (Dec 2026) Trailer",
+   "url": "https://www.youtube.com/watch?v=V_21yTQBqSY",
+   "published": "2026-12-04T16:00Z",
+   "first_seen": "2026-12-04T16:05:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i3.ytimg.com/vi/V_21yTQBqSY/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=V_21yTQBqSY"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1239
+  }
+ ],
+ "recent": [
   {
    "id": 31654,
    "source": "Xbox Wire",
@@ -41,9 +81,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1238
-  }
- ],
- "recent": [
+  },
   {
    "id": 31601,
    "source": "PlayStation (YouTube)",
@@ -1037,23 +1075,11 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1187
-  },
-  {
-   "id": 30123,
-   "source": "Bungie",
-   "source_kind": "official",
-   "title": "Marathon: Symbiosis Update Preview",
-   "url": "https://www.bungie.net/7/en/News/Article/marathon_symbiosys_update_preview",
-   "published": "2026-12-03T16:00Z",
-   "first_seen": "2026-12-03T16:05:06Z",
-   "media": [],
-   "breaking_source": true,
-   "breaking_seq": 1186
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-04T16:00:05Z",
+  "last_poll_at": "2026-12-04T16:05:14Z",
   "sources_enabled": 106,
   "sources_ok": 106,
   "sources_failing": 0,
