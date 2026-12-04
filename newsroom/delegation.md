@@ -80,6 +80,12 @@ the bands, nothing over the picture), the server renders it once and that versio
 picture reason is refused. The server also takes the 16:9 layout on its own when the shot scan finds no clean stretch
 or burnt-in text sits under our text in the 9:16 crop.
 
+**Director and slip writer: the hook keeps its promise (Mohammad, 4 Dec 2026, evening).** A story about several games
+shows each game it names (the server adds each game's own Steam trailer and puts each block on it). A hook or line that
+names something specific (a monster, a character, a mode, a place) is shown as the line says it, by footage or an official
+image; if nothing official shows it, the slip writer words the hook without that promise, and the director sends a hook
+that promises what the Reel never shows back as `unclear_text` with the reworded hook in `job_patch`.
+
 **Director: trailer news (Mohammad, 28 Nov 2026).** On a story about a new trailer, DLC, expansion, update or reveal, ask:
 is it the actual new trailer? Old footage carrying it is a `wrong_subject` fix whose `fix` names the new trailer's
 official source (publisher YouTube, press site, the official X post's video, the store page); official stills of the new

@@ -317,6 +317,21 @@ six Devolver games). All autofixes: they repair and continue, never refuse a Ree
   No band or dimmed strip behind it: our colours with the soft shadow on the letters only; a frame the text does not read
   on is replaced by another candidate, the picture is never darkened. A publisher slate, a title card, a ratings card or
   text cut by the frame's edge is never the cover (`framepick.judge(strict=True)` on cover candidates).
+- Strip findings (same day, evening; Thief Remastered, Devolver six games, Dragon's Dogma 2 discount, Digging A Hole
+  Together, Sea of Solitude, Wild Wild Eden). Autofixes, never refusals: 1. the cover is searched across the whole trailer
+  (`opener.SPREAD`, eight moments from 6 to 86% of each of the first two files), every candidate ranked with a creature,
+  character or face first; 2. the body never starts or ends on a fade, black, a logo or title card, an age rating or a
+  pre-order slate: `frame_pick` judges each shot's first, middle and last frame, and `framepick.judge` reads slate words
+  (presents, productions, rated, ESRB, PEGI, CERO, copyright, pre-order, wishlist, available now, coming soon) on every
+  frame, moving the shot to a clean stretch; 3. burnt-in subtitles and title cards inside a stretch count the same;
+  4. footage matches the story: when the spoken paragraph names two or more games, `game_footage` adds each named game's
+  own Steam trailer that the job lacks (at most three, official store video only; none found is a warning) and
+  `game_shots` puts each story block's shots on the footage of the game it names. A hook that names something specific
+  (a monster, a character, a mode) needs footage or an official image showing it as the line says it; if none exists,
+  the hook does not promise it (the slip writer and the director check this); 5. one look on the new layout: the house
+  header drawn the same on every Reel (`ONE_STYLE` lines, skin house; no gold frame) and one chip colour from cover to
+  body (the theme accent); 6. a long sentence breaks at a comma or a conjunction (و, التي, الذي, حيث, بينما, لكن, ثم,
+  كما, بعد أن, قبل أن) before any middle cut.
 
 **Image and scene selection, every picture** (Mohammad, 3 Dec 2026; case: the Famitsu Reel's Expelled from Paradise
 frame, a face cut at the edge, the game's dialogue box sliced by the crop, an empty wall behind our text). Every picture

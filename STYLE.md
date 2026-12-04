@@ -1193,6 +1193,17 @@ refusals; a long shot no trim could fix is a warning. A shot checked by eye can 
 - A publisher slate, a title card or text cut by the frame's edge is never the cover.
 - Every check is an autofix: it repairs and continues, never refuses a Reel.
 
+## Strip findings: cover, furniture, games named, one look (Mohammad, 4 Dec 2026, evening)
+
+- The cover is searched across the whole trailer; a creature, character or face first.
+- The body never starts or ends on a fade, black, a logo or title card, an age rating or a pre-order slate; the same
+  for burnt-in subtitles and title cards inside a stretch: the shot moves to a clean stretch.
+- Footage matches the story: each game the story names is shown from its own official footage. A hook that names
+  something specific is shown as the line says it; if no footage or official image shows it, the hook does not promise it.
+- One look: the header drawn the same on every Reel, one chip colour from cover to body.
+- Lines break at sentence or phrase ends.
+- All autofixes; nothing is refused.
+
 ## Image and scene selection, every picture (Mohammad, 3 Dec 2026)
 
 - Applies to every picture: opening cards, stills, list and chart rows, each trailer shot, judged as cropped.
