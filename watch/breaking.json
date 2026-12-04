@@ -1,10 +1,50 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-04T19:05:18Z",
- "seq": 1256,
+ "generated_at": "2026-12-04T19:15:09Z",
+ "seq": 1257,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 31879,
+   "source": "PlayStation (YouTube)",
+   "source_kind": "youtube",
+   "title": "Can you call the play? 🏈",
+   "url": "https://www.youtube.com/shorts/oNbyoznrVe4",
+   "published": "2026-12-04T19:05Z",
+   "first_seen": "2026-12-04T19:15:05Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i4.ytimg.com/vi/oNbyoznrVe4/hqdefault.jpg"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1257
+  },
+  {
+   "id": 31880,
+   "source": "Nintendo of America (YouTube)",
+   "source_kind": "youtube",
+   "title": "Waltz and Jam – Launch Trailer – Nintendo Switch 2",
+   "url": "https://www.youtube.com/watch?v=hWa9mPkpCuA",
+   "published": "2026-12-04T19:00Z",
+   "first_seen": "2026-12-04T19:15:05Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i1.ytimg.com/vi/hWa9mPkpCuA/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=hWa9mPkpCuA"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1257
+  }
+ ],
+ "recent": [
   {
    "id": 31878,
    "source": "Marvel Entertainment (YouTube)",
@@ -21,9 +61,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1256
-  }
- ],
- "recent": [
+  },
   {
    "id": 31842,
    "source": "The Game Awards (Google News)",
@@ -1289,7 +1327,7 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-04T19:05:14Z",
+  "last_poll_at": "2026-12-04T19:15:05Z",
   "sources_enabled": 106,
   "sources_ok": 105,
   "sources_failing": 0,
