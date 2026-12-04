@@ -259,7 +259,7 @@ def hook_lines(text, probe, room):
             out = attempt(sz, 3)
             if out:
                 return out, sz
-    raise ValueError(f'opener: the hook «{text}» does not fit three lines at {HOOK_3[-1]} px; shorten it')
+    raise ValueError(f'opener: the hook «{text}» does not fit {3 if HOOK_3 else 2} lines at {(HOOK_3 or HOOK_SIZES)[-1]} px; shorten it')
 
 
 def hook_lines_last(text, probe, room):
