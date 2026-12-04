@@ -1,10 +1,75 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-04T17:40:20Z",
- "seq": 1250,
+ "generated_at": "2026-12-04T17:45:19Z",
+ "seq": 1251,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 31810,
+   "source": "Xbox (YouTube)",
+   "source_kind": "youtube",
+   "title": "Prison Architect 2 | Announcement Trailer",
+   "url": "https://www.youtube.com/watch?v=Ue07Hl5c6tA",
+   "published": "2026-12-04T17:44Z",
+   "first_seen": "2026-12-04T17:45:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i2.ytimg.com/vi/Ue07Hl5c6tA/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=Ue07Hl5c6tA"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1251
+  },
+  {
+   "id": 31811,
+   "source": "Xbox (YouTube)",
+   "source_kind": "youtube",
+   "title": "Second Stone - Console Announcement Trailer",
+   "url": "https://www.youtube.com/watch?v=Fb1i4C6p0VY",
+   "published": "2026-12-04T17:40Z",
+   "first_seen": "2026-12-04T17:45:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i3.ytimg.com/vi/Fb1i4C6p0VY/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=Fb1i4C6p0VY"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1251
+  },
+  {
+   "id": 31812,
+   "source": "Xbox (YouTube)",
+   "source_kind": "youtube",
+   "title": "Winter Resort Simulator 3 | Official Gameplay Trailer",
+   "url": "https://www.youtube.com/watch?v=mNvdbinvZ1M",
+   "published": "2026-12-04T17:38Z",
+   "first_seen": "2026-12-04T17:45:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i2.ytimg.com/vi/mNvdbinvZ1M/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=mNvdbinvZ1M"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1251
+  }
+ ],
+ "recent": [
   {
    "id": 31801,
    "source": "Xbox (YouTube)",
@@ -25,9 +90,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1250
-  }
- ],
- "recent": [
+  },
   {
    "id": 31799,
    "source": "Xbox (YouTube)",
@@ -1251,7 +1314,7 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-04T17:40:14Z",
+  "last_poll_at": "2026-12-04T17:45:14Z",
   "sources_enabled": 106,
   "sources_ok": 105,
   "sources_failing": 0,
