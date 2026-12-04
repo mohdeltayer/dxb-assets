@@ -1,0 +1,616 @@
+{
+ "name": "marvels-iron-man-reveal-trailer-2027-ea-motive",
+ "out": "cards/2026-12/marvels-iron-man-reveal-trailer-2027-ea-motive-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "frames",
+   "detail": "shot 0: marvels-iron-man-reveal-trailer-2027-ea-motive-ign.mp4 at 19.1 s: too dark; no clean moment among 4 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 3: marvels-iron-man-reveal-trailer-2027-ea-motive-ign.mp4 at 71.52 s: source text: [text]; too dark; no clean moment among 4 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 6: marvels-iron-man-reveal-trailer-2027-ea-motive-ign.mp4 at 107.72 s: soft or blurred (2.1); soft or blurred (3.7); no clean moment among 4 candidates, kept"
+  },
+  {
+   "stage": "headline",
+   "detail": "headline over three lines at the fixed 76 px; it steps down (write it shorter): لعبة Marvel's Iron Man في 2027\nوعرض اللعب 20 يناير"
+  },
+  {
+   "stage": "headline",
+   "detail": "headline too long for 2 lines at 72 px; set at 60 px on 2 lines (cut it to a few words next time): لعبة Marvel's Iron Man في 2027\nوعرض اللعب 20 يناير"
+  },
+  {
+   "stage": "line count",
+   "detail": "3 lines; keep a sentence to 2 over the strip: أصدرت إلكترونيك EA\nواستوديو Motive أول عرض رسمي\nللعبة Marvel's Iron Man،"
+  },
+  {
+   "stage": "line count",
+   "detail": "3 lines; keep a sentence to 2 over the strip: وتجمع بين الطيران والقتال القريب\nوالبعيد وتخصيص البدلة. وأعلنت\nموتيف عرضًا للعب في 20 يناير."
+  },
+  {
+   "stage": "headline",
+   "detail": "headline over three lines at the fixed 76 px; it steps down (write it shorter): لعبة Marvel's Iron Man في 2027\nوعرض اللعب 20 يناير"
+  },
+  {
+   "stage": "headline",
+   "detail": "headline too long for 2 lines at 72 px; set at 60 px on 2 lines (cut it to a few words next time): لعبة Marvel's Iron Man في 2027\nوعرض اللعب 20 يناير"
+  },
+  {
+   "stage": "line count",
+   "detail": "3 lines; keep a sentence to 2 over the strip: أصدرت إلكترونيك EA\nواستوديو Motive أول عرض رسمي\nللعبة Marvel's Iron Man،"
+  },
+  {
+   "stage": "line count",
+   "detail": "3 lines; keep a sentence to 2 over the strip: وتجمع بين الطيران والقتال القريب\nوالبعيد وتخصيص البدلة. وأعلنت\nموتيف عرضًا للعب في 20 يناير."
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 0,
+   "step": "frames",
+   "why": "kept: too dark"
+  },
+  {
+   "kind": "picture",
+   "slot": 3,
+   "step": "frames",
+   "why": "kept: source text: [text]; too dark"
+  },
+  {
+   "kind": "picture",
+   "slot": 6,
+   "step": "frames",
+   "why": "kept: soft or blurred (2.1); soft or blurred (3.7)"
+  },
+  {
+   "kind": "text",
+   "slot": "reel",
+   "step": "a",
+   "why": "soft shade under line group(s) [4]: bright footage behind them"
+  },
+  {
+   "kind": "text",
+   "slot": "line 6",
+   "step": "a",
+   "why": "2.8 s of 3.0 s: shot 12 lengthened by 0.35 s"
+  },
+  {
+   "kind": "sound",
+   "slot": "reel",
+   "step": "d",
+   "why": "audio split not applied (music stem not clean (leftover 21.2% > 5.0%)) on a trailer track under 12 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or"
+  }
+ ],
+ "job_to_pass_min": 15.3,
+ "at": "2026-12-04T13:44:39Z",
+ "findings": [],
+ "notes": [
+  "length 29.2 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "render_job: audio split: not applied, audio as rendered; reason music stem not clean (leftover 21.2% > 5.0%); music_pct 7.8; leak_pct 21.2; cache {'hit': 0, 'miss': 6}; separate_secs 12.1; secs 16.3",
+  "render_job: audio split fallback: our bed (audio split not applied (music stem not clean (leftover 21.2% > 5.0%)) on a trailer track under 12 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or our bed.); bed:launch",
+  "render_job: lifeless: {\"score\": 16.3, \"still_share\": 0.109, \"longest_still\": 1.9, \"cuts_per_10s\": 1.92, \"held_under_text\": 0.0, \"secs\": 31.2, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}",
+  "estimate: headline: 30 characters on one line with a Latin name: about 22 fit; cut or rebreak (estimate; the server font check is final)"
+ ],
+ "autofixed": [
+  {
+   "where": "shot 0",
+   "rule": "auto_shots",
+   "what": "marvels-iron-man-reveal-trailer-2027-ea-motive-ign.mp4 at 19.10 s for 3.8 s, focus 0.541"
+  },
+  {
+   "where": "shot 1",
+   "rule": "auto_shots",
+   "what": "marvels-iron-man-reveal-trailer-2027-ea-motive-ign.mp4 at 42.47 s for 2.6 s, focus 0.434"
+  },
+  {
+   "where": "shot 2",
+   "rule": "auto_shots",
+   "what": "marvels-iron-man-reveal-trailer-2027-ea-motive-ign.mp4 at 51.62 s for 2.6 s, focus 0.314"
+  },
+  {
+   "where": "shot 3",
+   "rule": "auto_shots",
+   "what": "marvels-iron-man-reveal-trailer-2027-ea-motive-ign.mp4 at 71.52 s for 2.2 s, focus 0.496"
+  },
+  {
+   "where": "shot 4",
+   "rule": "auto_shots",
+   "what": "marvels-iron-man-reveal-trailer-2027-ea-motive-ign.mp4 at 77.07 s for 2.2 s, focus 0.426"
+  },
+  {
+   "where": "shot 5",
+   "rule": "auto_shots",
+   "what": "marvels-iron-man-reveal-trailer-2027-ea-motive-ign.mp4 at 79.27 s for 2.4 s, focus 0.426"
+  },
+  {
+   "where": "shot 6",
+   "rule": "auto_shots",
+   "what": "marvels-iron-man-reveal-trailer-2027-ea-motive-ign.mp4 at 107.72 s for 2.4 s, focus 0.414"
+  },
+  {
+   "where": "shot 7",
+   "rule": "auto_shots",
+   "what": "marvels-iron-man-reveal-trailer-2027-ea-motive-ign.mp4 at 123.80 s for 2.7 s, focus 0.79"
+  },
+  {
+   "where": "shot 8",
+   "rule": "auto_shots",
+   "what": "marvels-iron-man-reveal-trailer-2027-ea-motive-ign.mp4 at 167.73 s for 2.7 s, focus 0.0"
+  },
+  {
+   "where": "shot 9",
+   "rule": "auto_shots",
+   "what": "marvels-iron-man-reveal-trailer-2027-ea-motive-ign.mp4 at 104.94 s for 2.8 s, focus 0.045"
+  },
+  {
+   "where": "shot 10",
+   "rule": "auto_shots",
+   "what": "marvels-iron-man-reveal-trailer-2027-ea-motive-ign.mp4 at 101.20 s for 2.8 s, focus 0.045"
+  },
+  {
+   "where": "shot 11",
+   "rule": "auto_shots",
+   "what": "marvels-iron-man-reveal-trailer-2027-ea-motive-ign.mp4 at 131.83 s for 2.2 s, focus 0.0"
+  },
+  {
+   "where": "shot 12",
+   "rule": "auto_shots",
+   "what": "marvels-iron-man-reveal-trailer-2027-ea-motive-ign.mp4 at 165.53 s for 2.2 s, focus 0.953"
+  },
+  {
+   "where": "shot 5",
+   "rule": "subject_drift",
+   "what": "trimmed to 1.11 s, its longest safe length before the subject leaves the 9:16 window",
+   "before": [
+    "marvels-iron-man-reveal-trailer-2027-ea-motive-ign.mp4",
+    79.27,
+    2.42,
+    [
+     [
+      0.0,
+      0.426
+     ]
+    ]
+   ],
+   "after": [
+    "marvels-iron-man-reveal-trailer-2027-ea-motive-ign.mp4",
+    79.27,
+    1.11,
+    [
+     [
+      0.0,
+      0.426
+     ]
+    ]
+   ]
+  },
+  {
+   "where": "shot 6",
+   "rule": "fill",
+   "what": "lengthened 2.42 to 3.73 s to keep the time shot 5 gave up",
+   "before": 2.42,
+   "after": 3.73
+  },
+  {
+   "where": "shot 9",
+   "rule": "subject_drift",
+   "what": "focus [[0.0, 0.045]] to 0.2: the subject stays inside the window",
+   "before": [
+    "marvels-iron-man-reveal-trailer-2027-ea-motive-ign.mp4",
+    104.94,
+    2.78,
+    [
+     [
+      0.0,
+      0.045
+     ]
+    ]
+   ],
+   "after": [
+    "marvels-iron-man-reveal-trailer-2027-ea-motive-ign.mp4",
+    104.94,
+    2.78,
+    0.2
+   ]
+  },
+  {
+   "where": "shot 11",
+   "rule": "subject_drift",
+   "what": "trimmed to 1.20 s, its longest safe length before the subject leaves the 9:16 window",
+   "before": [
+    "marvels-iron-man-reveal-trailer-2027-ea-motive-ign.mp4",
+    131.83,
+    2.2,
+    [
+     [
+      0.0,
+      0.0
+     ]
+    ]
+   ],
+   "after": [
+    "marvels-iron-man-reveal-trailer-2027-ea-motive-ign.mp4",
+    131.83,
+    1.2,
+    [
+     [
+      0.0,
+      0.0
+     ]
+    ]
+   ]
+  },
+  {
+   "where": "shot 10",
+   "rule": "fill",
+   "what": "lengthened 2.78 to 3.78 s to keep the time shot 11 gave up",
+   "before": 2.78,
+   "after": 3.78
+  }
+ ],
+ "job_sha": "6d8d72551f47b641fcbf58b51d5e35e0275ad9ab",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 2160,
+  "max_zoom": 0.89,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/marvels-iron-man-reveal-trailer-2027-ea-motive-look-1.jpg",
+  "cards/2026-12/marvels-iron-man-reveal-trailer-2027-ea-motive-look-2.jpg",
+  "cards/2026-12/marvels-iron-man-reveal-trailer-2027-ea-motive-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:launch (trailer sound refused: music stem not clean (leftover 21.2% > 5.0%))",
+ "shot_read": {
+  "secs": 42.5,
+  "files": {
+   "marvels-iron-man-reveal-trailer-2027-ea-motive-ign.mp4": {
+    "secs": 42.2,
+    "cached": false,
+    "stages": {
+     "decode": 15.9,
+     "autofocus": 34.6,
+     "ocr": 34.6,
+     "smear": 41.9,
+     "scenes": 42.2
+    },
+    "incomplete": null
+   }
+  }
+ },
+ "job_path": "jobs/done/marvels-iron-man-reveal-trailer-2027-ea-motive.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.22,
+  "fetch": 1.27,
+  "shots": 1.86,
+  "checks": 3.59,
+  "render": 5.27,
+  "after": 2.4,
+  "job": 14.38
+ },
+ "job_after_autofix": {
+  "name": "marvels-iron-man-reveal-trailer-2027-ea-motive",
+  "story": "2026-12-04-marvels-iron-man-reveal-trailer-2027-ea-motive",
+  "footage_source": "https://www.ign.com/videos/marvels-iron-man-official-reveal-trailer",
+  "kind_news": "reveal",
+  "story_class": "trailer",
+  "story_class_why": "kind reveal",
+  "skin_why": "genre action: its kit is not built yet (skins.KITS scifi, fantasy)",
+  "built_by": "server-slip",
+  "render_lane": "server",
+  "out": "cards/2026-12/marvels-iron-man-reveal-trailer-2027-ea-motive-reel-v1.mp4",
+  "split_fallback": "ladder",
+  "footage": [
+   {
+    "file": "marvels-iron-man-reveal-trailer-2027-ea-motive-ign.mp4",
+    "url": "https://assets.ign.com/videos/mediaconvert/2026/12/02/3840/a83e69d1-3bb7-4a9f-9762-21f139ac5d38-1796251631.mp4",
+    "referer": "https://www.ign.com/"
+   }
+  ],
+  "shots": [
+   [
+    "marvels-iron-man-reveal-trailer-2027-ea-motive-ign.mp4",
+    19.1,
+    3.8,
+    [
+     [
+      0.0,
+      0.541
+     ]
+    ]
+   ],
+   [
+    "marvels-iron-man-reveal-trailer-2027-ea-motive-ign.mp4",
+    42.47,
+    2.6,
+    [
+     [
+      0.0,
+      0.434
+     ]
+    ]
+   ],
+   [
+    "marvels-iron-man-reveal-trailer-2027-ea-motive-ign.mp4",
+    51.62,
+    2.6,
+    [
+     [
+      0.0,
+      0.314
+     ]
+    ]
+   ],
+   [
+    "marvels-iron-man-reveal-trailer-2027-ea-motive-ign.mp4",
+    71.52,
+    2.2,
+    [
+     [
+      0.0,
+      0.496
+     ]
+    ]
+   ],
+   [
+    "marvels-iron-man-reveal-trailer-2027-ea-motive-ign.mp4",
+    77.07,
+    2.2,
+    [
+     [
+      0.0,
+      0.426
+     ]
+    ]
+   ],
+   [
+    "marvels-iron-man-reveal-trailer-2027-ea-motive-ign.mp4",
+    79.27,
+    1.11,
+    [
+     [
+      0.0,
+      0.426
+     ]
+    ]
+   ],
+   [
+    "marvels-iron-man-reveal-trailer-2027-ea-motive-ign.mp4",
+    107.72,
+    3.73,
+    [
+     [
+      0.0,
+      0.414
+     ]
+    ]
+   ],
+   [
+    "marvels-iron-man-reveal-trailer-2027-ea-motive-ign.mp4",
+    123.8,
+    2.74,
+    [
+     [
+      0.0,
+      0.79
+     ]
+    ]
+   ],
+   [
+    "marvels-iron-man-reveal-trailer-2027-ea-motive-ign.mp4",
+    167.73,
+    2.74,
+    [
+     [
+      0.0,
+      0.0
+     ]
+    ]
+   ],
+   [
+    "marvels-iron-man-reveal-trailer-2027-ea-motive-ign.mp4",
+    104.94,
+    2.78,
+    0.2
+   ],
+   [
+    "marvels-iron-man-reveal-trailer-2027-ea-motive-ign.mp4",
+    101.2,
+    3.78,
+    [
+     [
+      0.0,
+      0.045
+     ]
+    ]
+   ],
+   [
+    "marvels-iron-man-reveal-trailer-2027-ea-motive-ign.mp4",
+    131.83,
+    1.2,
+    [
+     [
+      0.0,
+      0.0
+     ]
+    ]
+   ],
+   [
+    "marvels-iron-man-reveal-trailer-2027-ea-motive-ign.mp4",
+    165.53,
+    2.2,
+    [
+     [
+      0.0,
+      0.953
+     ]
+    ]
+   ]
+  ],
+  "lines": [
+   [
+    1,
+    2,
+    [
+     [
+      "أصدرت إلكترونيك EA\nواستوديو Motive",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    3,
+    4,
+    [
+     [
+      "أول عرض رسمي\nللعبة Marvel's Iron Man،",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    5,
+    6,
+    [
+     [
+      "وتصدر في 2027 على PS5\nو Xbox Series X|S و PC",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    7,
+    8,
+    [
+     [
+      "تدور اللعبة في شيكاغو\nحول بدايات توني ستارك مع الدرع،",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    9,
+    10,
+    [
+     [
+      "وتجمع بين الطيران والقتال\nالقريب والبعيد وتخصيص البدلة",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    11,
+    12,
+    [
+     [
+      "وأعلنت موتيف عرضًا\nللعب في 20 يناير",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    12,
+    "المصدر: إلكترونيك آرتس (Electronic Arts)",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ],
+  "spoken": "أصدرت إلكترونيك EA واستوديو Motive أول عرض رسمي للعبة Marvel's Iron Man، وتصدر في 2027 على PS5 و Xbox Series X|S و PC. تدور اللعبة في شيكاغو حول بدايات توني ستارك مع الدرع، وتجمع بين الطيران والقتال القريب والبعيد وتخصيص البدلة. وأعلنت موتيف عرضًا للعب في 20 يناير.",
+  "headline": "لعبة Marvel's Iron Man في 2027\nوعرض اللعب 20 يناير",
+  "label": "رسمي",
+  "game": "Marvel's Iron Man",
+  "game_short": "Marvel's Iron Man",
+  "game_key": "marvel s iron man",
+  "genre": [
+   "action"
+  ],
+  "texts": {
+   "instagram": "رسمي: أول عرض للعبة Marvel's Iron Man، وتصدر في 2027\n\nأصدرت إلكترونيك آرتس (EA) واستوديو موتيف (Motive) العرض الأول، وتصدر اللعبة على PS5 وXbox Series X|S وPC. وأعلنت موتيف عرضًا للعب في 20 يناير.\n\nتدور اللعبة في شيكاغو حول بدايات توني ستارك مع الدرع، وتجمع بين الطيران والقتال القريب والبعيد وتخصيص البدلة.\n\nاللقطات من العرض الرسمي للعبة.\n\nالمصدر: إلكترونيك آرتس.\n\n#ألعاب #أخبار_الألعاب #IronMan #Marvel",
+   "x": "رسمي: إلكترونيك آرتس (EA) وموتيف (Motive) تصدران أول عرض للعبة Marvel's Iron Man، وتصدر في 2027 على PS5 وXbox Series X|S وPC، مع عرض للعب في 20 يناير.",
+   "threads": "رسمي: أول عرض للعبة Marvel's Iron Man.\n\nتصدر في 2027 على PS5 وXbox Series X|S وPC، وعرض اللعب في 20 يناير.\n\nالمصدر: إلكترونيك آرتس (EA)"
+  },
+  "source": "إلكترونيك آرتس (Electronic Arts)",
+  "date": "3 Dec 2026",
+  "theme": "stylized",
+  "style": null,
+  "template": "trailer",
+  "skin": "house",
+  "cut": false,
+  "track": [
+   "marvels-iron-man-reveal-trailer-2027-ea-motive-ign.mp4",
+   19.1
+  ],
+  "track_from_first_shot": true,
+  "angle": {
+   "why_now": "EA and Motive released the first official trailer of Marvel's Iron Man on 3 Dec 2026, with a 2027 release on PS5, Xbox Series X|S and PC, and a Gameplay Showcase set for 20 January.",
+   "what_it_means_here": "A single-player action game set in Chicago about Tony Stark's early career as Iron Man, with flight, melee and ranged combat, air-to-ground transitions and suit customization."
+  },
+  "decision_log": {
+   "source": "server slip build (adv-20261117-server-news-line-editor-model Phase 1)",
+   "template": "trailer: kind reveal",
+   "skin": "house: genre action: its kit is not built yet (skins.KITS scifi, fantasy)",
+   "footage": "marvels-iron-man-reveal-trailer-2027-ea-motive-ign.mp4 from the resolver (https://www.ign.com/videos/marvels-iron-man-official-reveal-trailer)",
+   "shots": "server-picked clean stretches in source order (autoshots)",
+   "music": "the trailer's own sound from the first shot (sound ladder: split, music only, franchise theme, our bed)"
+  },
+  "reel_check": {
+   "source read and first report noted": "yes: Official reveal trailer, Marvel's Iron Man (EA, Motive Studio, Marvel Games), IGN video page; its end card shows 2027, PS5, Xbox Series X|S, PC and the Gameplay Showcase on 20 January (https://www.ign.com/videos/marvels-iron-man-official-reveal-trailer); first report: EA, Motive Studio and Marvel Games press release and reveal trailer, 3 Dec 2026 16:00Z",
+   "not already posted (ledger find)": "yes: ledger.py find recorded in the story file at build",
+   "angle before lines": "yes: angle in the slip",
+   "one spoken paragraph, lines cut from it in order": "yes: slip.beats() keeps every word in order; the text check confirms it",
+   "names match names-ar": "yes: slip.name_flags() run; flags listed on the result for the editor",
+   "release verbs and house rules": "yes: slip.problems() (Arabic first, no em dash, Western digits, hashtags only on Instagram)",
+   "footage first, official": "yes: https://assets.ign.com/videos/mediaconvert/2026/12/02/3840/a83e69d1-3bb7-4a9f-9762-21f139ac5d38-1796251631.mp4 from the resolver, decode clean",
+   "credit on every clip": "yes: one credit over every shot",
+   "sound": "yes: trailer sound from the first shot, split per shot on the server",
+   "picture matches the lines": "n/a: shots are picked by the server; the editor reviews the look frames at the ticket"
+  },
+  "opener_hook": "أول عرض لـ Marvel's Iron Man، وعرض اللعب في 20 يناير",
+  "platforms": [
+   "PS5",
+   "Xbox Series X|S",
+   "PC"
+  ],
+  "names_to_review": [
+   "EA",
+   "Motive"
+  ],
+  "opener": {
+   "auto": true
+  },
+  "layout": "showcase",
+  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+  "showcase_bg": "blur",
+  "showcase_rows": 3,
+  "story_blocks": true,
+  "head_size": 76,
+  "jingle": "launch",
+  "sound": "launch"
+ }
+}
