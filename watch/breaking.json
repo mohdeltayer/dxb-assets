@@ -1,10 +1,29 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-04T21:10:11Z",
- "seq": 1264,
+ "generated_at": "2026-12-04T21:45:19Z",
+ "seq": 1265,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 31962,
+   "source": "Marvel Entertainment (YouTube)",
+   "source_kind": "youtube",
+   "title": "Yelena and Alexei 💛",
+   "url": "https://www.youtube.com/shorts/-4AB5OwyxFI",
+   "published": "2026-12-04T21:30Z",
+   "first_seen": "2026-12-04T21:45:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i2.ytimg.com/vi/-4AB5OwyxFI/hqdefault.jpg"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1265
+  }
+ ],
+ "recent": [
   {
    "id": 31953,
    "source": "Marvel Entertainment (YouTube)",
@@ -21,9 +40,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1264
-  }
- ],
- "recent": [
+  },
   {
    "id": 31937,
    "source": "Xbox (YouTube)",
@@ -1377,34 +1394,13 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1204
-  },
-  {
-   "id": 30589,
-   "source": "PlayStation (YouTube)",
-   "source_kind": "youtube",
-   "title": "Mouse: P.I. For Hire - The Invincible Trio Reveal Trailer | PS5 Games",
-   "url": "https://www.youtube.com/watch?v=u-gyVH1AHY4",
-   "published": "2026-12-03T21:13Z",
-   "first_seen": "2026-12-03T21:30:14Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i2.ytimg.com/vi/u-gyVH1AHY4/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=u-gyVH1AHY4"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1202
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-04T21:10:04Z",
+  "last_poll_at": "2026-12-04T21:45:14Z",
   "sources_enabled": 106,
-  "sources_ok": 106,
+  "sources_ok": 105,
   "sources_failing": 0,
   "failed": []
  }
