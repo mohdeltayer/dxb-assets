@@ -135,13 +135,18 @@ SIZES = {'kind': (132, 120, 108, 96, 86), 'game': (80, 74, 68, 62, 56, 50, 44, 4
 HOOK_SIZE = 84          # the cover hook's one fixed size (Mohammad, 4 Dec 2026: type never shrinks or grows to fit);
                         # two lines, then three at the same size; a hook that needs more gives way to the headline
 HOOK_SIZES = (HOOK_SIZE,)
-HOOK_3 = (HOOK_SIZE,)
+HOOK_3 = ()            # two lines at most (4 Dec 2026, 5)
 HOOK_LAST = (86, 78, 70, 64, 60)   # only when neither hook nor headline fits three lines at HOOK_SIZE: never no cover
 HOOK_GAP = 14                                  # between the hook's two lines
 SRC_Y = 1466                  # the source line's baseline, just above the safe floor (1480)
 STEP = {'kind': 34, 'game': 22, 'fact': 26, 'hook0': HOOK_GAP, 'hook1': HOOK_GAP, 'hook2': 30, 'plat': 30}   # gap under each row
 LUMA_OK, BUSY_OK, LUMA_SWAP = 150, 62, 190    # behind the text: mean luma and its spread; over LUMA_SWAP try another frame
 LUMA_DARK = 28                                # a frame darker than this (a black scene, a fade) is not the cover: try another
+
+
+def readable(mean, spread):
+    """The text reads on the frame with its own shadow alone: not too bright or busy behind it, not black."""
+    return LUMA_DARK <= mean <= LUMA_OK and spread <= BUSY_OK + 10
 
 
 def game_line(job, opt):
@@ -183,13 +188,44 @@ def layout(rows):
     return list(reversed(out))
 
 
+HOOK_WORDS = 6          # the cover is a hook, never the news sentence: about six words, two lines (Mohammad, 4 Dec 2026)
+CONNECT = {'و', 'في', 'على', 'إلى', 'من', 'عن', 'مع', 'بعد', 'قبل', 'أن', 'إن', 'التي', 'الذي', 'لـ', 'ب', 'عبر', 'حتى', 'منذ'}
+
+
+def short_hook(text, most=HOOK_WORDS):
+    """`text` cut to a hook of about `most` words: a news label («رسمي:») dropped, cut at a comma or colon inside the
+    first most+1 words when there is one, else after the word `most`, never inside a Latin name and never on a
+    connector (و، في، على...). Text already short comes back as it is."""
+    t = ' '.join(str(text).replace('\n', ' ').split())
+    t = re.sub(r'^[\u0621-\u064A]+\s*:\s*', '', t)          # «رسمي: ...» / «تقرير: ...»: the chip says it
+    if re.match(r'[A-Za-z0-9&]', t):                          # a line opens on an Arabic word: «لعبة» before a game name
+        t = 'لعبة ' + t
+    w = t.split()
+    if len(w) <= most + 1:
+        return t
+    latin = lambda x: bool(re.match(r'[A-Za-z0-9&]', x))
+    for k in range(min(len(w), most + 1), 2, -1):                 # a clause boundary first
+        if re.search(r'[،:؛,]$', w[k - 1]) and not latin(w[k - 1]):   # never the colon inside a Latin name
+            return ' '.join(w[:k]).rstrip('،:؛,')
+    k = most
+    while k < len(w) and k < most + 4 and latin(w[k]) and latin(w[k - 1]):   # finish a Latin name
+        k += 1
+    while k > 3 and (w[k - 1] in CONNECT or w[k - 1].endswith('ـ')):
+        k -= 1
+    return ' '.join(w[:k]).rstrip('،:؛,.')
+
+
 def hook_text(job, opt):
     """The opening card's large line (Mohammad, 3 Dec 2026): a free hook sentence from the story (the opener's "hook",
-    the slip's hook as job["opener_hook"], a string job["hook"]), else the headline. The news kind is only in the chip."""
+    the slip's hook as job["opener_hook"], a string job["hook"]), else the headline, cut to a hook of about six words
+    (4 Dec 2026: the full news goes in the lines under the trailer, never on the cover). The news kind is only in the chip."""
     for v in (opt.get('hook'), job.get('opener_hook'), job.get('hook') if isinstance(job.get('hook'), str) else None,
               job.get('headline')):
         if v and str(v).strip():
-            return str(v).strip()
+            h = short_hook(v)
+            if h != ' '.join(str(v).split()):
+                print(f'opener: hook cut to «{h}» (from «{" ".join(str(v).split())[:90]}»)', flush=True)
+            return h
     return kind_text(job)
 
 
@@ -309,7 +345,8 @@ def card_png(job, opt, path, strength=1.0):
     grad = Image.new('L', (W, H), 0)                        # a light gradient behind the block only, never a band
     gd = ImageDraw.Draw(grad)
     g0, g1 = top - 160, G.SAFE_BOTTOM + 40
-    peak = int(min(205, 110 * strength))
+    peak = 0                                       # no band or dimmed strip behind the cover text (Mohammad, 4 Dec 2026, 6):
+                                                   # the letters' own soft shadow only; a frame that does not read is replaced
     for y in range(max(0, g0), min(H, g1)):
         gd.line((0, y, W, y), fill=int(peak * min(1.0, (y - g0) / max(1, top - g0 + 60))))
     shade = Image.new('RGBA', (W, H), (0, 0, 0, 255)); shade.putalpha(grad); im.alpha_composite(shade)
@@ -318,6 +355,7 @@ def card_png(job, opt, path, strength=1.0):
     for k, t, y in placed:
         if k != 'plat':
             md.text((W - R, y), t, font=A.F(rows[k][2], rows[k][1]), anchor='rs', fill=255, **G.AR)
+    strength = 1.0                                 # one soft shadow on the letters, as agreed on 1 Dec 2026
     soft = mask.filter(ImageFilter.MaxFilter(9)).filter(ImageFilter.GaussianBlur(int(10 + 6 * strength)))
     sh = Image.new('RGBA', (W, H), (0, 0, 0, 255)); sh.putalpha(soft.point(lambda v: int(min(255, v * (0.8 + 0.4 * strength)))))
     im.alpha_composite(sh)
@@ -416,9 +454,9 @@ def build(job, upath, video, resolved=None):
             prefer = 0.5 if sh[0] == '__reel__' else _focus(job, sh, opt)
             ours = sh[0] == '__reel__'             # a still of our own Reel: our text in it is not source text
             if ww < 1.0:
-                focus, v = FP.best_window(full, ww, mask, prefer, text=not ours)
+                focus, v = FP.best_window(full, ww, mask, prefer, text=not ours, strict=not ours)
             else:
-                focus, v = 0.5, FP.judge(full, (0.0, 0.0, 1.0, 1.0), mask, text=not ours)
+                focus, v = 0.5, FP.judge(full, (0.0, 0.0, 1.0, 1.0), mask, text=not ours, strict=not ours)
             fr = f'{tmp}/f{n}.png'
             im = Image.open(full).convert('RGB')
             k = max(W / iw, H / ih)
@@ -427,7 +465,7 @@ def build(job, upath, video, resolved=None):
             im.crop((x0, y0, x0 + W, y0 + H)).save(fr)
             mean, spread = frame_score(fr, box)
             picks.append((n, sh, focus, mean, spread, v, full, ww))
-            good = [p for p in picks if p[5]['ok'] and LUMA_DARK <= p[3] <= LUMA_SWAP]
+            good = [p for p in picks if p[5]['ok'] and readable(p[3], p[4])]
             if (i < 0 and v["ok"]) or len(good) >= 4 or not FP.budget_left():
                 break                               # key art that passes wins; else rank the first four good frames
         if not any(p[5]['ok'] for p in picks):      # none qualifies: the official key art (Mohammad, 4 Dec 2026, D2),
@@ -453,7 +491,7 @@ def build(job, upath, video, resolved=None):
                     print(f'opener: no frame qualified; the official key art from Steam ({kind})', flush=True)
                     break
         n, sh, focus, mean, spread, v, full, ww = max(
-            picks, key=lambda p: (p[5]['ok'], LUMA_DARK <= p[3] <= LUMA_SWAP, p[5]['score']))
+            picks, key=lambda p: (p[5]['ok'], readable(p[3], p[4]), p[5]['score'], -abs(p[3] - 90)))
         print(f'opener: hook contrast: luma {mean:.0f}, spread {spread:.0f} behind the text', flush=True)
         i = n
         if v['ok'] and sh[1] is None:              # rule 6: a clean still is remembered for the game
@@ -464,9 +502,10 @@ def build(job, upath, video, resolved=None):
         if not v['ok']:
             print(f"opener: no cover frame passes the frame rules ({'; '.join(v['why'])}); the best one is used", flush=True)
         FP.ENTRIES.insert(0, ('opening card', FP.tile(full, ((1 - ww) * focus, 0.0, (1 - ww) * focus + ww, 1.0), mask), v))
-        strength = 1.0 + max(0.0, (mean - LUMA_OK) / 60) + max(0.0, (spread - BUSY_OK) / 60)
-        if strength > 1.0:                          # bright or busy behind the text: a stronger shadow
-            png, box = card_png(job, opt, f'{tmp}/card.png', strength=min(strength, 1.9))
+        strength = 1.0                              # never darken the picture (4 Dec 2026, 6): a frame that does not read
+        if not readable(mean, spread):              # was replaced above when another one could; say so when none could
+            print(f'opener: no candidate frame reads cleanly behind the text (luma {mean:.0f}, spread {spread:.0f}); '
+                  'the most readable one is used', flush=True)
         frame = f'{tmp}/f{i}.png'                   # the opening card is a still frame of the news (2 Dec 2026)
         ar = int(a['sample_rate']) if a else 48000
         ch = int(a.get('channels') or 2) if a else 2
