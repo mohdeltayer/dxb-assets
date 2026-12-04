@@ -238788,5 +238788,272 @@
   "sound": "trailer",
   "footage": true,
   "upload_secs": 5.0
+ },
+ {
+  "name": "dnd-long-rest-tavern-jan-21-2027-gematsu-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-04T02:33Z",
+  "stages": {
+   "checks": 4.8,
+   "montage": 53.8,
+   "text": 50.3,
+   "audio": 0.5,
+   "outro": 32.5
+  },
+  "total": 142.0,
+  "lane": "runner",
+  "queued_at": "2026-12-04T02:31Z",
+  "finished_at": "2026-12-04T02:33Z",
+  "render_min": 2.37,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "dnd-long-rest-tavern-jan-21-2027-gematsu-reveal-trailer-eng.mp4",
+    "start": 20.59,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.67,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 1,
+    "file": "dnd-long-rest-tavern-jan-21-2027-gematsu-reveal-trailer-eng.mp4",
+    "start": 3.07,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.67,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "dnd-long-rest-tavern-jan-21-2027-gematsu-demo-trailer.mp4",
+    "start": 0.3,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.44,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "dnd-long-rest-tavern-jan-21-2027-gematsu-reveal-trailer-eng.mp4",
+    "start": 16.77,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.67,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 4,
+    "file": "dnd-long-rest-tavern-jan-21-2027-gematsu-reveal-trailer-eng.mp4",
+    "start": 10.07,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.67,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 5,
+    "file": "dnd-long-rest-tavern-jan-21-2027-gematsu-reveal-trailer-eng.mp4",
+    "start": 25.85,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.67,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 6,
+    "file": "dnd-long-rest-tavern-jan-21-2027-gematsu-reveal-trailer-eng.mp4",
+    "start": 41.59,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.67,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 1.78,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": true,
+   "tool": "cocktail-fork",
+   "clean": true,
+   "separate_secs": 19.7,
+   "audio_secs": 51.0,
+   "music_pct": 95.1,
+   "leak_pct": 0.7,
+   "thresholds": {
+    "leak_max_pct": 5.0,
+    "music_min_pct": 40.0
+   },
+   "cache": {
+    "hit": 0,
+    "miss": 3
+   },
+   "effects_shots": 7,
+   "mix_secs": 7.1,
+   "secs": 27.3
+  },
+  "lifeless": {
+   "score": 31.6,
+   "still_share": 0.526,
+   "longest_still": 1.9,
+   "cuts_per_10s": 3.76,
+   "held_under_text": 0.0,
+   "secs": 21.3,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 16.7,
+   "shots": 315.2,
+   "checks": 77.0,
+   "render": 295.0,
+   "after": 47.3
+  },
+  "softgate": {
+   "warnings": 9,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 1,
+     "step": "a",
+     "why": "dnd-long-rest-tavern-jan-21-2027-gematsu-reveal-trailer-eng.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 2,
+     "step": "a",
+     "why": "dnd-long-rest-tavern-jan-21-2027-gematsu-reveal-trailer-eng.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 3,
+     "step": "a",
+     "why": "dnd-long-rest-tavern-jan-21-2027-gematsu-reveal-trailer-eng.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "a",
+     "why": "dnd-long-rest-tavern-jan-21-2027-gematsu-reveal-trailer-eng.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 5,
+     "step": "a",
+     "why": "dnd-long-rest-tavern-jan-21-2027-gematsu-reveal-trailer-eng.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 6,
+     "step": "a",
+     "why": "dnd-long-rest-tavern-jan-21-2027-gematsu-reveal-trailer-eng.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 0,
+     "step": "a",
+     "why": "dnd-long-rest-tavern-jan-21-2027-gematsu-reveal-trailer-eng.mp4 at 30.94 s for 3.8 s: no clean stretch read, evenly spaced crop"
+    },
+    {
+     "kind": "picture",
+     "slot": "reel",
+     "step": "a",
+     "why": "fill, not band: the shot scan found no clean stretch before its cap, but the source fills 9:16 at up to 2x; crop kept"
+    },
+    {
+     "kind": "picture",
+     "slot": "reel",
+     "step": "a",
+     "why": "scan cap: 1 automatic slot(s) from the library or evenly spaced"
+    },
+    {
+     "kind": "picture",
+     "slot": 2,
+     "step": "a",
+     "why": "dnd-long-rest-tavern-jan-21-2027-gematsu-reveal-trailer-eng.mp4 at 46.09 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "picture",
+     "slot": 3,
+     "step": "a",
+     "why": "dnd-long-rest-tavern-jan-21-2027-gematsu-reveal-trailer-eng.mp4 at 16.77 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "a",
+     "why": "dnd-long-rest-tavern-jan-21-2027-gematsu-reveal-trailer-eng.mp4 at 10.07 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "picture",
+     "slot": 5,
+     "step": "a",
+     "why": "dnd-long-rest-tavern-jan-21-2027-gematsu-reveal-trailer-eng.mp4 at 25.85 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "picture",
+     "slot": 6,
+     "step": "a",
+     "why": "dnd-long-rest-tavern-jan-21-2027-gematsu-reveal-trailer-eng.mp4 at 41.59 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "picture",
+     "slot": 0,
+     "step": "frames",
+     "why": "moved to dnd-long-rest-tavern-jan-21-2027-gematsu-reveal-trailer-eng.mp4 at 20.59 s (source text: [text]; source text: [text] [text])"
+    },
+    {
+     "kind": "picture",
+     "slot": 2,
+     "step": "frames",
+     "why": "moved to dnd-long-rest-tavern-jan-21-2027-gematsu-demo-trailer.mp4 at 0.3 s (source text: Alpha Footage Subject change; source text: Footage Subject change Footage)"
+    },
+    {
+     "kind": "picture",
+     "slot": 6,
+     "step": "frames",
+     "why": "kept: source text: AVAILABLE PARTIES AVAILABLE PARTIES; source text: Choose your ARGE ABERRATION"
+    }
+   ]
+  },
+  "runner": "actions",
+  "cores": 4,
+  "job_secs": 751,
+  "mem_total_mb": 15983,
+  "mem_start_mb": 1503,
+  "peak_mem_mb": 3215,
+  "disk_total_mb": 147813,
+  "disk_start_mb": 61285,
+  "peak_disk_mb": 62382,
+  "min_disk_free_mb": 85414,
+  "setup_min": 0.53,
+  "story": "dnd-long-rest-tavern-jan-21-2027-gematsu"
  }
 ]
