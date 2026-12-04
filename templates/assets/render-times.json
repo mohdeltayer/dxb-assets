@@ -242987,5 +242987,290 @@
   "sound": "trailer",
   "footage": true,
   "upload_secs": 20.0
+ },
+ {
+  "name": "pry-into-the-void-jan-21-2027-steam-news-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-04T11:24Z",
+  "stages": {
+   "checks": 5.9,
+   "montage": 30.3,
+   "text": 65.1,
+   "audio": 0.3,
+   "outro": 18.8
+  },
+  "total": 120.5,
+  "lane": "runner",
+  "queued_at": "2026-12-04T11:22Z",
+  "finished_at": "2026-12-04T11:24Z",
+  "render_min": 2.01,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "pry-into-the-void-jan-21-2027-steam-news-monster-taming-direct-trailer-2023-en.mp4",
+    "start": 57.95,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.64,
+    "rows": 1024,
+    "zoom": 1.88,
+    "lowbit": false
+   },
+   {
+    "shot": 1,
+    "file": "pry-into-the-void-jan-21-2027-steam-news-monster-taming-direct-trailer-2023-en.mp4",
+    "start": 3.07,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.64,
+    "rows": 824,
+    "zoom": 2.33,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "pry-into-the-void-jan-21-2027-steam-news-monster-taming-direct-trailer-2023-en.mp4",
+    "start": 87.4,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.64,
+    "rows": 970,
+    "zoom": 1.98,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "pry-into-the-void-jan-21-2027-steam-news-release-date-trailer.mp4",
+    "start": 22.43,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.12,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 4,
+    "file": "pry-into-the-void-jan-21-2027-steam-news-release-date-trailer.mp4",
+    "start": 81.33,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.12,
+    "rows": 824,
+    "zoom": 2.33,
+    "lowbit": false
+   },
+   {
+    "shot": 5,
+    "file": "pry-into-the-void-jan-21-2027-steam-news-release-date-trailer.mp4",
+    "start": 50.32,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.12,
+    "rows": 912,
+    "zoom": 2.11,
+    "lowbit": false
+   },
+   {
+    "shot": 6,
+    "file": "pry-into-the-void-jan-21-2027-steam-news-release-date-trailer.mp4",
+    "start": 77.92,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.12,
+    "rows": 824,
+    "zoom": 2.33,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 2.33,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": true,
+   "tool": "cocktail-fork",
+   "clean": true,
+   "separate_secs": 11.7,
+   "audio_secs": 50.4,
+   "music_pct": 98.4,
+   "leak_pct": 0.1,
+   "thresholds": {
+    "leak_max_pct": 5.0,
+    "music_min_pct": 40.0
+   },
+   "cache": {
+    "hit": 0,
+    "miss": 7
+   },
+   "effects_shots": 7,
+   "mix_secs": 4.5,
+   "secs": 16.7
+  },
+  "lifeless": {
+   "score": 31.9,
+   "still_share": 0.53,
+   "longest_still": 1.9,
+   "cuts_per_10s": 4.19,
+   "held_under_text": 0.009,
+   "secs": 21.5,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 83.6,
+   "shots": 312.5,
+   "checks": 83.2,
+   "render": 213.1,
+   "after": 28.3
+  },
+  "softgate": {
+   "warnings": 13,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 1,
+     "step": "a",
+     "why": "pry-into-the-void-jan-21-2027-steam-news-monster-taming-direct-trailer-2023-en.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 2,
+     "step": "a",
+     "why": "pry-into-the-void-jan-21-2027-steam-news-monster-taming-direct-trailer-2023-en.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 3,
+     "step": "a",
+     "why": "pry-into-the-void-jan-21-2027-steam-news-monster-taming-direct-trailer-2023-en.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "a",
+     "why": "pry-into-the-void-jan-21-2027-steam-news-monster-taming-direct-trailer-2023-en.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 5,
+     "step": "a",
+     "why": "pry-into-the-void-jan-21-2027-steam-news-monster-taming-direct-trailer-2023-en.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 6,
+     "step": "a",
+     "why": "pry-into-the-void-jan-21-2027-steam-news-monster-taming-direct-trailer-2023-en.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 0,
+     "step": "a",
+     "why": "pry-into-the-void-jan-21-2027-steam-news-monster-taming-direct-trailer-2023-en.mp4 at 57.95 s for 3.8 s: no clean stretch read, evenly spaced crop"
+    },
+    {
+     "kind": "picture",
+     "slot": "reel",
+     "step": "a",
+     "why": "scan cap: 1 automatic slot(s) from the library or evenly spaced"
+    },
+    {
+     "kind": "picture",
+     "slot": 2,
+     "step": "a",
+     "why": "pry-into-the-void-jan-21-2027-steam-news-monster-taming-direct-trailer-2023-en.mp4 at 87.4 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "picture",
+     "slot": 3,
+     "step": "a",
+     "why": "pry-into-the-void-jan-21-2027-steam-news-release-date-trailer.mp4 at 22.43 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "a",
+     "why": "pry-into-the-void-jan-21-2027-steam-news-release-date-trailer.mp4 at 88.29 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "picture",
+     "slot": 5,
+     "step": "a",
+     "why": "pry-into-the-void-jan-21-2027-steam-news-release-date-trailer.mp4 at 50.32 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "picture",
+     "slot": 6,
+     "step": "a",
+     "why": "pry-into-the-void-jan-21-2027-steam-news-release-date-trailer.mp4 at 77.92 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "picture",
+     "slot": 1,
+     "step": "frames",
+     "why": "kept: no clear subject (69% empty); source text: Master Josef you hold"
+    },
+    {
+     "kind": "picture",
+     "slot": 2,
+     "step": "frames",
+     "why": "kept: source text: ant responsible for the"
+    },
+    {
+     "kind": "picture",
+     "slot": 3,
+     "step": "frames",
+     "why": "kept: source text: [text] [text] [text]; too dark"
+    },
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "frames",
+     "why": "moved to pry-into-the-void-jan-21-2027-steam-news-release-date-trailer.mp4 at 81.33 s (face cut by the edge; source text: January January [text])"
+    },
+    {
+     "kind": "picture",
+     "slot": 5,
+     "step": "frames",
+     "why": "kept: source text: Choice selfish turn back"
+    },
+    {
+     "kind": "picture",
+     "slot": 6,
+     "step": "frames",
+     "why": "kept: soft or blurred (2.5)"
+    },
+    {
+     "kind": "text",
+     "slot": "reel",
+     "step": "a",
+     "why": "soft shade under line group(s) [0, 1]: bright footage behind them"
+    }
+   ]
+  },
+  "runner": "actions",
+  "cores": 4,
+  "job_secs": 721,
+  "mem_total_mb": 15983,
+  "mem_start_mb": 1574,
+  "peak_mem_mb": 4312,
+  "disk_total_mb": 147813,
+  "disk_start_mb": 61286,
+  "peak_disk_mb": 62249,
+  "min_disk_free_mb": 85548,
+  "setup_min": 0.57,
+  "story": "pry-into-the-void-jan-21-2027-steam-news"
  }
 ]
