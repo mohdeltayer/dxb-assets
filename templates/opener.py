@@ -223,8 +223,8 @@ def short_hook(text, most=HOOK_WORDS):
     connector (و، في، على...). Text already short comes back as it is."""
     t = ' '.join(str(text).replace('\n', ' ').split())
     t = re.sub(r'^[\u0621-\u064A]+\s*:\s*', '', t)          # «رسمي: ...» / «تقرير: ...»: the chip says it
-    if re.match(r'[A-Za-z0-9&]', t):                          # a line opens on an Arabic word: «لعبة» before a game name
-        t = 'لعبة ' + t
+    if re.match(r'[A-Za-z&]', t):                             # a line opens on an Arabic word: «لعبة» before a game name,
+        t = 'لعبة ' + t                                       # never before a number (STALKER 2, 4 Dec: «لعبة 270 مليون»)
     w = t.split()
     if len(w) <= most + 1:
         return t
@@ -232,6 +232,11 @@ def short_hook(text, most=HOOK_WORDS):
     for k in range(min(len(w), most + 1), 2, -1):                 # a clause boundary first
         if re.search(r'[،:؛,]$', w[k - 1]) and not latin(w[k - 1]):   # never the colon inside a Latin name
             return ' '.join(w[:k]).rstrip('،:؛,')
+    for k in range(min(len(w) - 1, most + 3), 2, -1):           # then a phrase end: before a connector or a date
+        if (w[k] in CONNECT or re.match(r'\d', w[k])) and w[k - 1] not in CONNECT and not latin(w[k - 1]) \
+                and not w[k - 1].endswith('ـ') and w[k - 1] not in ('لعبة', 'للعبة', 'بلعبة', 'سلسلة', 'لسلسلة'):
+            if any(not latin(x) for x in w[1:k]) and k >= 4:
+                return ' '.join(w[:k]).rstrip('،:؛,.')
     k = most
     while k < len(w) and k < most + 4 and latin(w[k]) and latin(w[k - 1]):   # finish a Latin name
         k += 1
@@ -244,13 +249,26 @@ def hook_text(job, opt):
     """The opening card's large line (Mohammad, 3 Dec 2026): a free hook sentence from the story (the opener's "hook",
     the slip's hook as job["opener_hook"], a string job["hook"]), else the headline, cut to a hook of about six words
     (4 Dec 2026: the full news goes in the lines under the trailer, never on the cover). The news kind is only in the chip."""
+    digit_first = None
     for v in (opt.get('hook'), job.get('opener_hook'), job.get('hook') if isinstance(job.get('hook'), str) else None,
               job.get('headline')):
         if v and str(v).strip():
+            if re.match(r'[0-9]', str(v).strip()):  # a hook opening on a number cannot open a right-to-left line
+                digit_first = digit_first or str(v).strip()
+                continue
             h = short_hook(v)
+            g = str(job.get('game_short') or game_text(job) or '').strip()
+            if g and g.lower() in str(v).lower() and g.lower() not in h.lower() and len(str(v).split()) <= HOOK_WORDS + 3:
+                h = ' '.join(str(v).split())    # the cut would drop the game's name: the whole hook, if it fits two lines
             if h != ' '.join(str(v).split()):
                 print(f'opener: hook cut to «{h}» (from «{" ".join(str(v).split())[:90]}»)', flush=True)
             return h
+    g = str(job.get('game_short') or game_text(job) or '').strip()
+    if digit_first and g:                       # every source opens on a number: the game's name leads it (4 Dec 2026)
+        t = re.sub(r'\s+(?:في|على|لـ|ل)\s*(?:لعبة\s+)?' + re.escape(g) + r'\s*$', '', ' '.join(digit_first.split()), flags=re.I)
+        h = f'لعبة {g}: {t}'
+        print(f'opener: hook «{digit_first[:60]}» opens on a number; set as «{h}»', flush=True)
+        return h
     return kind_text(job)
 
 
@@ -311,6 +329,16 @@ def card_png(job, opt, path, strength=1.0):
     theme = job.get('theme') or 'cold'
     probe = ImageDraw.Draw(Image.new('L', (W, H)))
     hook = hook_text(job, opt)
+    for most in (HOOK_WORDS - 1, HOOK_WORDS - 2):  # too long for two lines: a shorter cut first, never the whole headline
+        try:
+            hook_lines(hook, probe, room)
+            break
+        except ValueError:
+            shorter = short_hook(hook, most)
+            if shorter == hook:
+                break
+            print(f'opener: hook too long for two lines; cut to «{shorter}»', flush=True)
+            hook = shorter
     try:
         hl, hsz = hook_lines(hook, probe, room)
     except ValueError as e:                         # a hook that cannot fit: the headline (it fits the same width)
