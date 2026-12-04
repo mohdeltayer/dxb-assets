@@ -201,6 +201,17 @@ def head_layer(headline, label, path, source, date, country=None, hs=HEAD_SIZE, 
               and all(_arabic(x.lstrip('«"“‏')[0]) for x in lines if x))   # a Latin-led wrap shrinks too
         return ok, f, lines
 
+    if FIXED_TYPE and HEAD_TWO and not fits(hs, HEAD_LINES)[0]:   # the hero layout: two header lines, never three (5 Dec
+        import opener as _OP                                           # 2026): cut at a phrase end until two lines fit
+        for most in range(len(headline.split()) - 1, 2, -1):
+            cut = _OP.short_hook(headline, most)
+            if cut != headline and fits(hs, HEAD_LINES)[0] is not None:
+                old_h, headline = headline, cut
+                if fits(hs, HEAD_LINES)[0]:
+                    import softgate
+                    softgate.warn('headline', f'header cut to two lines for the hero picture: «{cut}» (from «{old_h}»)')
+                    break
+                headline = old_h
     while FIXED_TYPE:                      # one fixed size (Mohammad, 4 Dec 2026): two lines, then three, at the same size;
         for n in (HEAD_LINES, HEAD_LINES + 1):   # only a headline over three lines falls through to the old ladder
             ok, f, lines = fits(hs, n)
@@ -722,6 +733,7 @@ SHOWCASE = None                          # the picture box (x, y, w, h) while re
 SHOW_LINE = (56, 72)                     # story line size and step in the bottom band; locked (Mohammad, 4 Dec 2026)
 SHOW_HEAD = 76                           # the header above the trailer in the new layout; locked (4 Dec 2026)
 FIXED_TYPE = False                       # set by reel() for the new layout: the header never shrinks to fit
+HEAD_TWO = False                         # set by reel() for the hero layout: the header is cut to two lines (5 Dec 2026)
 PLATFORMS = []                           # chip labels for the first seconds (render_job sets them from the job, 4 Dec 2026)
 PLAT_SECS = 4.0                          # how long the platform chips stay in the body
 PLAT_PAD = 14                            # between the header and the chip row
@@ -2484,6 +2496,8 @@ def reel(shots, headline, label, lines, source, date, out, theme='stylized', sou
             lines = spread(lines, SHOW_FIRST if show else head_secs + 0.1, end)
         global SHOWCASE, FIXED_TYPE
         FIXED_TYPE = bool(show and showcase_rows >= 3)   # the new layout's header is locked (4 Dec 2026)
+        global HEAD_TWO
+        HEAD_TWO = bool(FIXED_TYPE and showcase_fit == 'hero')
         if show:                               # the box between the bands, the lines in the bottom band, back to back
             if not lines:
                 raise ValueError('showcase: the bottom band carries the story lines; a Reel with no lines would leave it empty')
@@ -2491,8 +2505,24 @@ def reel(shots, headline, label, lines, source, date, out, theme='stylized', sou
                        theme=theme, meta_path=f'{tmp}/probe-meta.png', skin=skin)
             import platchips as PCH            # the platform chips' row under the header (Mohammad, 4 Dec 2026)
             plats = list(PLATFORMS) if PLATFORMS and PCH.fits(PLATFORMS, W - L - R) else []
-            for plats in ([plats, plats[:4], []] if len(plats) > 4 else [plats, []]):   # two rows, the four main ones,
+            got = None
+            if showcase_fit == 'hero':             # the hero box first with every chip option (5 Dec 2026): the body's
+                for opt in ([plats, plats[:4], []] if len(plats) > 4 else [plats, []]):   # chips go before the
+                    try:                           # picture shrinks to the old window (the cover keeps the chips)
+                        got = showcase_box(HEAD_GEOM['end'] + (PCH.row_height(opt) + PLAT_PAD if opt else 0),
+                                           bool(strip), rows=showcase_rows, fit='hero')
+                        if opt != plats:
+                            print(f'showcase: platform chips left to the cover so the picture keeps the hero size', flush=True)
+                        plats = opt
+                        break
+                    except ValueError:
+                        continue
+            for plats in ([plats] if got else [plats, plats[:4], []] if len(plats) > 4 else [plats, []]):   # two rows, the four main ones,
                 plat_h = PCH.row_height(plats) + PLAT_PAD if plats else 0             # then none (the cover keeps them)
+                if got:
+                    bx, by, bw, bh, lift = got
+                    fit_used = 'hero'
+                    break
                 try:                           # Mohammad, 9 Nov 2026 evening: wide is the default; a two-line headline
                     fit_used = showcase_fit or 'wide'   # that leaves no room for it falls back to the fitted box
                     bx, by, bw, bh, lift = showcase_box(HEAD_GEOM['end'] + plat_h, bool(strip), rows=showcase_rows, fit=fit_used)
