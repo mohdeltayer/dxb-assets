@@ -1176,6 +1176,19 @@ refusals; a long shot no trim could fix is a warning. A shot checked by eye can 
 - Headline above and 2 to 3 lines below on a soft dark shade behind the text.
 - Reverses the 30 Oct "no blurred fill" rule for this layout only.
 
+## Sourcing, cover quality, fixed text size, platform chips (Mohammad, 4 Dec 2026)
+
+- Watch: EA, Marvel Entertainment, Konami and Activision YouTube feeds and IGN's video listing; detection only, no downloads.
+- Every digest item carries `big` (and `big_reason`); big items first. Watch list: `newsroom/big-names.txt`.
+- Big items and trailer stories get `footage`: the official copy (publisher, IGN largest, Steam, Nintendo, PlayStation),
+  link, resolution, length and source, decode and logo checked; a third-party logo is never used, a bumper is cut around;
+  nothing found is `"none"`.
+- The cover frame is chosen by score (subject, sharp, well lit, centred, no text, slate or black); none qualifies: key art.
+- Fixed sizes, locked: lines 56 px (3 lines, about 32 characters each), header 76 px (2 lines, about 24 characters each),
+  cover hook 84 px (2 lines, about 22 characters each). Never shrink to fit; write to fit.
+- Platform chips from the job's `platforms` list only, in console colours, on the cover and the first seconds.
+- Every check is an autofix: it repairs and continues, never refuses a Reel.
+
 ## Image and scene selection, every picture (Mohammad, 3 Dec 2026)
 
 - Applies to every picture: opening cards, stills, list and chart rows, each trailer shot, judged as cropped.
