@@ -31,51 +31,107 @@
  "shots": [
   [
    "cassette-beasts-2002-march-4-2027-denfaminicogamer-announcement-trailer.mp4",
-   "auto",
+   29.3,
    3.8,
-   null
+   [
+    [
+     0.0,
+     0.137
+    ]
+   ]
   ],
   [
    "cassette-beasts-2002-march-4-2027-denfaminicogamer-announcement-trailer.mp4",
-   "auto",
+   55.98,
    2.78,
-   null
+   [
+    [
+     0.0,
+     0.645
+    ]
+   ]
   ],
   [
    "cassette-beasts-2002-march-4-2027-denfaminicogamer-announcement-trailer.mp4",
-   "auto",
+   4.97,
    2.78,
-   null
+   [
+    [
+     0.0,
+     0.454
+    ]
+   ]
   ],
   [
    "cassette-beasts-2002-march-4-2027-denfaminicogamer-announcement-trailer.mp4",
-   "auto",
+   41.63,
    2.22,
-   null
+   [
+    [
+     0.0,
+     0.466
+    ]
+   ]
   ],
   [
    "cassette-beasts-2002-march-4-2027-denfaminicogamer-announcement-trailer.mp4",
-   "auto",
+   46.9,
    2.22,
-   null
+   [
+    [
+     0.0,
+     0.278
+    ]
+   ]
   ],
   [
    "cassette-beasts-2002-march-4-2027-denfaminicogamer-announcement-trailer.mp4",
-   "auto",
-   2.22,
-   null
-  ],
-  [
-   "cassette-beasts-2002-march-4-2027-denfaminicogamer-announcement-trailer.mp4",
-   "auto",
+   11.81,
    2.2,
-   null
+   [
+    [
+     0.0,
+     1.0
+    ]
+   ]
   ],
   [
    "cassette-beasts-2002-march-4-2027-denfaminicogamer-announcement-trailer.mp4",
-   "auto",
+   16.26,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.544
+    ],
+    [
+     0.554,
+     0.564
+    ],
+    [
+     1.804,
+     0.688
+    ]
+   ]
+  ],
+  [
+   "cassette-beasts-2002-march-4-2027-denfaminicogamer-announcement-trailer.mp4",
+   49.49,
+   2.2,
+   [
+    [
+     0.0,
+     0.597
+    ],
+    [
+     0.524,
+     0.045
+    ],
+    [
+     1.34,
+     0.156
+    ]
+   ]
   ]
  ],
  "lines": [
@@ -120,9 +176,9 @@
   [
    0,
    7,
-   "المصدر: موقع دينفامي نيكو غيمر (Denfaminicogamer)،\nولقطات من Bytten Studio",
+   "المصدر: Denfaminicogamer · اللقطات: Bytten Studio",
    {
-    "size": 40,
+    "size": 38,
     "band": true
    }
   ]
@@ -150,7 +206,7 @@
  "cut": false,
  "track": [
   "cassette-beasts-2002-march-4-2027-denfaminicogamer-announcement-trailer.mp4",
-  0.0
+  29.3
  ],
  "track_from_first_shot": true,
  "angle": {
@@ -177,5 +233,40 @@
   "sound": "yes: trailer sound from the first shot, split per shot on the server",
   "picture matches the lines": "n/a: shots are picked by the server; the editor reviews the look frames at the ticket"
  },
- "opener_hook": "Cassette Beasts 2002 تصدر في 4 مارس 2027 بأكثر من 250 وحشًا"
+ "opener_hook": "Cassette Beasts 2002 تصدر في 4 مارس 2027 بأكثر من 250 وحشًا",
+ "opener": {
+  "auto": true
+ },
+ "layout": "showcase",
+ "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+ "showcase_bg": "blur",
+ "showcase_rows": 3,
+ "story_blocks": true,
+ "head_size": 76,
+ "jingle": "neon_c",
+ "sound": "neon_c",
+ "cut_ok": [
+  [
+   "cassette-beasts-2002-march-4-2027-denfaminicogamer-announcement-trailer.mp4",
+   16.26,
+   "never refuse: no clean stretch read, evenly spaced fallback"
+  ],
+  [
+   "cassette-beasts-2002-march-4-2027-denfaminicogamer-announcement-trailer.mp4",
+   49.49,
+   "never refuse: no clean stretch read, evenly spaced fallback"
+  ]
+ ],
+ "drift_ok": [
+  [
+   "cassette-beasts-2002-march-4-2027-denfaminicogamer-announcement-trailer.mp4",
+   16.26,
+   "never refuse: no clean stretch read, evenly spaced fallback"
+  ],
+  [
+   "cassette-beasts-2002-march-4-2027-denfaminicogamer-announcement-trailer.mp4",
+   49.49,
+   "never refuse: no clean stretch read, evenly spaced fallback"
+  ]
+ ]
 }
