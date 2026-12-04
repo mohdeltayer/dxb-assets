@@ -39,51 +39,91 @@
  "shots": [
   [
    "erosion-release-april-2-2027-steam-page-erosion-gameplay-trailer.mp4",
-   "auto",
+   12.01,
    3.8,
-   null
+   [
+    [
+     0.0,
+     0.491
+    ]
+   ]
   ],
   [
    "erosion-release-april-2-2027-steam-page-erosion-gameplay-trailer.mp4",
-   "auto",
+   19.76,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.491
+    ]
+   ]
   ],
   [
    "erosion-release-april-2-2027-steam-page-erosion-gameplay-trailer.mp4",
-   "auto",
+   41.65,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.537
+    ]
+   ]
   ],
   [
    "erosion-release-april-2-2027-steam-page-erosion-gameplay-trailer.mp4",
-   "auto",
+   55.41,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.603
+    ]
+   ]
   ],
   [
    "erosion-release-april-2-2027-steam-page-erosion-gameplay-trailer.mp4",
-   "auto",
+   61.02,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.427
+    ]
+   ]
   ],
   [
    "erosion-release-april-2-2027-steam-page-erosion-gameplay-trailer.mp4",
-   "auto",
+   77.46,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.69
+    ]
+   ]
   ],
   [
    "erosion-release-april-2-2027-steam-page-erosion-gameplay-trailer.mp4",
-   "auto",
+   97.86,
    2.6,
-   null
+   [
+    [
+     0.0,
+     0.585
+    ]
+   ]
   ],
   [
    "erosion-release-april-2-2027-steam-page-erosion-gameplay-trailer.mp4",
-   "auto",
+   101.01,
    2.6,
-   null
+   [
+    [
+     0.0,
+     0.585
+    ]
+   ]
   ]
  ],
  "lines": [
@@ -128,9 +168,9 @@
   [
    0,
    7,
-   "المصدر: صفحة اللعبة على Steam،\nولقطات من Lyrical Games",
+   "المصدر: صفحة اللعبة على Steam · اللقطات: Lyrical Games",
    {
-    "size": 40,
+    "size": 36,
     "band": true
    }
   ]
@@ -185,5 +225,16 @@
   "sound": "yes: trailer sound from the first shot, split per shot on the server",
   "picture matches the lines": "n/a: shots are picked by the server; the editor reviews the look frames at the ticket"
  },
- "opener_hook": "كل موت في Erosion يكلفك عقدًا من العمر، وتصدر اللعبة في 2 أبريل 2027"
+ "opener_hook": "كل موت في Erosion يكلفك عقدًا من العمر، وتصدر اللعبة في 2 أبريل 2027",
+ "opener": {
+  "auto": true
+ },
+ "layout": "showcase",
+ "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+ "showcase_bg": "blur",
+ "showcase_rows": 3,
+ "story_blocks": true,
+ "head_size": 76,
+ "jingle": "launch",
+ "sound": "launch"
 }

@@ -1,0 +1,407 @@
+{
+ "name": "erosion-release-april-2-2027-steam-page",
+ "out": "cards/2026-12/erosion-release-april-2-2027-steam-page-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "reading",
+   "detail": "lines too fast to read; add related footage or move the line:\n  \"وهي لعبة روغ لايك بعالم مفتوح،…\" 6.4s of 6.8s"
+  },
+  {
+   "stage": "line count",
+   "detail": "3 lines; keep a sentence to 2 over the strip: تصدر لعبة Erosion في 2 أبريل 2027 على PC،\nبحسب صفحتها على Steam، بعد عرض جديد\nيحدد الموعد."
+  },
+  {
+   "stage": "line count",
+   "detail": "3 lines; keep a sentence to 2 over the strip: وهي لعبة روغ لايك بعالم مفتوح،\nتبحث فيها عن ابنتك المخطوفة، وكل\nموت يكلفك عقدًا من عمرك."
+  },
+  {
+   "stage": "line count",
+   "detail": "3 lines; keep a sentence to 2 over the strip: تصدر لعبة Erosion في 2 أبريل 2027 على PC،\nبحسب صفحتها على Steam، بعد عرض جديد\nيحدد الموعد."
+  },
+  {
+   "stage": "line count",
+   "detail": "3 lines; keep a sentence to 2 over the strip: وهي لعبة روغ لايك بعالم مفتوح،\nتبحث فيها عن ابنتك المخطوفة، وكل\nموت يكلفك عقدًا من عمرك."
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 0,
+   "step": "frames",
+   "why": "moved to erosion-release-april-2-2027-steam-page-erosion-playtest-trailer.mp4 at 3.63 s (black)"
+  },
+  {
+   "kind": "picture",
+   "slot": 1,
+   "step": "frames",
+   "why": "moved to erosion-release-april-2-2027-steam-page-erosion-release-date-trailer.mp4 at 2.64 s (no clear subject (69% empty))"
+  },
+  {
+   "kind": "picture",
+   "slot": 3,
+   "step": "frames",
+   "why": "moved to erosion-release-april-2-2027-steam-page-erosion-gameplay-trailer.mp4 at 71.39 s (black)"
+  },
+  {
+   "kind": "picture",
+   "slot": 6,
+   "step": "a",
+   "why": "blocked (end slate): moved to erosion-release-april-2-2027-steam-page-erosion-gameplay-trailer.mp4 at 96.08 s (evenly spaced)"
+  },
+  {
+   "kind": "picture",
+   "slot": 7,
+   "step": "a",
+   "why": "blocked (end slate): moved to erosion-release-april-2-2027-steam-page-erosion-gameplay-trailer.mp4 at 91.92 s (evenly spaced)"
+  },
+  {
+   "kind": "text",
+   "slot": "reel",
+   "step": "a",
+   "why": "soft shade under line group(s) [2]: bright footage behind them"
+  }
+ ],
+ "job_to_pass_min": 20.3,
+ "at": "2026-12-04T00:32:18Z",
+ "findings": [],
+ "notes": [
+  "first frame: shot 0 erosion-release-april-2-2027-steam-page-erosion-gameplay-trailer.mp4 starts at 0.0 s, the video at 1.37 s; its first 1.37 s are lost",
+  "first frame: shot 1 erosion-release-april-2-2027-steam-page-erosion-gameplay-trailer.mp4 starts at 0.0 s, the video at 1.37 s; its first 1.37 s are lost",
+  "first frame: shot 2 erosion-release-april-2-2027-steam-page-erosion-gameplay-trailer.mp4 starts at 0.0 s, the video at 1.37 s; its first 1.37 s are lost",
+  "first frame: shot 3 erosion-release-april-2-2027-steam-page-erosion-gameplay-trailer.mp4 starts at 0.0 s, the video at 1.37 s; its first 1.37 s are lost",
+  "first frame: shot 4 erosion-release-april-2-2027-steam-page-erosion-gameplay-trailer.mp4 starts at 0.0 s, the video at 1.37 s; its first 1.37 s are lost",
+  "first frame: shot 5 erosion-release-april-2-2027-steam-page-erosion-gameplay-trailer.mp4 starts at 0.0 s, the video at 1.37 s; its first 1.37 s are lost",
+  "first frame: shot 6 erosion-release-april-2-2027-steam-page-erosion-gameplay-trailer.mp4 starts at 0.0 s, the video at 1.37 s; its first 1.37 s are lost",
+  "first frame: shot 7 erosion-release-april-2-2027-steam-page-erosion-gameplay-trailer.mp4 starts at 0.0 s, the video at 1.37 s; its first 1.37 s are lost",
+  "length 19.9 s before the end card (target 12 to 20 s)",
+  "render_job: audio split: applied; music_pct 69.4; leak_pct 0.2; cache {'hit': 0, 'miss': 7}; separate_secs 8.2; secs 12.1",
+  "render_job: lifeless: {\"score\": 7.7, \"still_share\": 0.101, \"longest_still\": 0.7, \"cuts_per_10s\": 5.96, \"held_under_text\": 0.018, \"secs\": 21.8, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+ ],
+ "autofixed": [
+  {
+   "where": "shot 0",
+   "rule": "auto_shots",
+   "what": "erosion-release-april-2-2027-steam-page-erosion-gameplay-trailer.mp4 at 12.01 s for 3.8 s, focus 0.491"
+  },
+  {
+   "where": "shot 1",
+   "rule": "auto_shots",
+   "what": "erosion-release-april-2-2027-steam-page-erosion-gameplay-trailer.mp4 at 19.76 s for 2.2 s, focus 0.491"
+  },
+  {
+   "where": "shot 2",
+   "rule": "auto_shots",
+   "what": "erosion-release-april-2-2027-steam-page-erosion-gameplay-trailer.mp4 at 41.65 s for 2.2 s, focus 0.537"
+  },
+  {
+   "where": "shot 3",
+   "rule": "auto_shots",
+   "what": "erosion-release-april-2-2027-steam-page-erosion-gameplay-trailer.mp4 at 55.41 s for 2.2 s, focus 0.603"
+  },
+  {
+   "where": "shot 4",
+   "rule": "auto_shots",
+   "what": "erosion-release-april-2-2027-steam-page-erosion-gameplay-trailer.mp4 at 61.02 s for 2.2 s, focus 0.427"
+  },
+  {
+   "where": "shot 5",
+   "rule": "auto_shots",
+   "what": "erosion-release-april-2-2027-steam-page-erosion-gameplay-trailer.mp4 at 77.46 s for 2.2 s, focus 0.69"
+  },
+  {
+   "where": "shot 6",
+   "rule": "auto_shots",
+   "what": "erosion-release-april-2-2027-steam-page-erosion-gameplay-trailer.mp4 at 97.86 s for 2.6 s, focus 0.585"
+  },
+  {
+   "where": "shot 7",
+   "rule": "auto_shots",
+   "what": "erosion-release-april-2-2027-steam-page-erosion-gameplay-trailer.mp4 at 101.01 s for 2.6 s, focus 0.585"
+  }
+ ],
+ "job_sha": "571f52d249633d753f52596d7430515ed6a44532",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 1.78,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/erosion-release-april-2-2027-steam-page-look-1.jpg",
+  "cards/2026-12/erosion-release-april-2-2027-steam-page-look-2.jpg",
+  "cards/2026-12/erosion-release-april-2-2027-steam-page-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "trailer",
+ "shot_read": {
+  "secs": 46.4,
+  "files": {
+   "erosion-release-april-2-2027-steam-page-erosion-gameplay-trailer.mp4": {
+    "secs": 46.0,
+    "cached": false,
+    "stages": {
+     "decode": 20.7,
+     "autofocus": 37.1,
+     "ocr": 37.1,
+     "smear": 45.7,
+     "scenes": 46.0
+    },
+    "incomplete": null
+   }
+  }
+ },
+ "job_path": "jobs/done/erosion-release-april-2-2027-steam-page.json",
+ "stage_minutes": {
+  "queue": 12.17,
+  "setup": 0.17,
+  "fetch": 1.39,
+  "shots": 0.76,
+  "checks": 1.88,
+  "render": 2.48,
+  "after": 0.74,
+  "job": 7.25
+ },
+ "job_after_autofix": {
+  "name": "erosion-release-april-2-2027-steam-page",
+  "story": "2026-12-04-erosion-release-april-2-2027-steam-page",
+  "footage_source": "steam:3211720",
+  "kind_news": "date",
+  "story_class": "trailer",
+  "story_class_why": "kind date",
+  "skin_why": "genre action: its kit is not built yet (skins.KITS scifi, fantasy)",
+  "built_by": "server-slip",
+  "render_lane": "server",
+  "out": "cards/2026-12/erosion-release-april-2-2027-steam-page-reel-v1.mp4",
+  "split_fallback": "ladder",
+  "footage": [
+   {
+    "file": "erosion-release-april-2-2027-steam-page-erosion-gameplay-trailer.mp4",
+    "steam": 3211720,
+    "trailer": "Erosion Gameplay Trailer",
+    "start": 0,
+    "seconds": 120,
+    "trailer_id": "3211720"
+   },
+   {
+    "file": "erosion-release-april-2-2027-steam-page-erosion-playtest-trailer.mp4",
+    "steam": 3211720,
+    "trailer": "Erosion Playtest Trailer",
+    "start": 0,
+    "seconds": 120,
+    "trailer_id": "3211720"
+   },
+   {
+    "file": "erosion-release-april-2-2027-steam-page-erosion-release-date-trailer.mp4",
+    "steam": 3211720,
+    "trailer": "Erosion Release Date Trailer",
+    "start": 0,
+    "seconds": 120,
+    "trailer_id": "3211720"
+   }
+  ],
+  "shots": [
+   [
+    "erosion-release-april-2-2027-steam-page-erosion-gameplay-trailer.mp4",
+    12.01,
+    3.8,
+    [
+     [
+      0.0,
+      0.491
+     ]
+    ]
+   ],
+   [
+    "erosion-release-april-2-2027-steam-page-erosion-gameplay-trailer.mp4",
+    19.76,
+    2.2,
+    [
+     [
+      0.0,
+      0.491
+     ]
+    ]
+   ],
+   [
+    "erosion-release-april-2-2027-steam-page-erosion-gameplay-trailer.mp4",
+    41.65,
+    2.2,
+    [
+     [
+      0.0,
+      0.537
+     ]
+    ]
+   ],
+   [
+    "erosion-release-april-2-2027-steam-page-erosion-gameplay-trailer.mp4",
+    55.41,
+    2.2,
+    [
+     [
+      0.0,
+      0.603
+     ]
+    ]
+   ],
+   [
+    "erosion-release-april-2-2027-steam-page-erosion-gameplay-trailer.mp4",
+    61.02,
+    2.2,
+    [
+     [
+      0.0,
+      0.427
+     ]
+    ]
+   ],
+   [
+    "erosion-release-april-2-2027-steam-page-erosion-gameplay-trailer.mp4",
+    77.46,
+    2.2,
+    [
+     [
+      0.0,
+      0.69
+     ]
+    ]
+   ],
+   [
+    "erosion-release-april-2-2027-steam-page-erosion-gameplay-trailer.mp4",
+    97.86,
+    2.6,
+    [
+     [
+      0.0,
+      0.585
+     ]
+    ]
+   ],
+   [
+    "erosion-release-april-2-2027-steam-page-erosion-gameplay-trailer.mp4",
+    101.01,
+    2.6,
+    [
+     [
+      0.0,
+      0.585
+     ]
+    ]
+   ]
+  ],
+  "lines": [
+   [
+    1,
+    2,
+    [
+     [
+      "وهي لعبة روغ لايك بعالم مفتوح،",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    3,
+    5,
+    [
+     [
+      "تبحث فيها عن ابنتك المخطوفة،\nوكل موت يكلفك عقدًا من عمرك",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    6,
+    7,
+    [
+     [
+      "وتضم أكثر من 100 سلاح وقدرة،\nوأقبية قابلة للتدمير",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    7,
+    "المصدر: صفحة اللعبة على Steam · اللقطات: Lyrical Games",
+    {
+     "size": 36,
+     "band": true
+    }
+   ]
+  ],
+  "spoken": "تصدر لعبة Erosion في 2 أبريل 2027 على PC، بحسب صفحتها على Steam، بعد عرض جديد يحدد الموعد. وهي لعبة روغ لايك بعالم مفتوح، تبحث فيها عن ابنتك المخطوفة، وكل موت يكلفك عقدًا من عمرك. وتضم أكثر من 100 سلاح وقدرة، وأقبية قابلة للتدمير.",
+  "headline": "لعبة Erosion تصدر\nفي 2 أبريل 2027",
+  "label": "رسمي",
+  "game": "Erosion",
+  "game_short": "Erosion",
+  "game_key": "erosion",
+  "genre": [
+   "action"
+  ],
+  "texts": {
+   "instagram": "رسمي: لعبة Erosion تصدر في 2 أبريل 2027\n\nحددت صفحة اللعبة على Steam الموعد بعد عرض جديد، وتصدر اللعبة على PC من تطوير بلوت تويست (Plot Twist) ونشر ليريكال غيمز (Lyrical Games).\n\nهي لعبة روغ لايك بعالم مفتوح تبحث فيها عن ابنتك المخطوفة، وكل موت يكلفك عقدًا من عمرك.\n\nتضم أكثر من 100 سلاح وقدرة، وأقبية قابلة للتدمير.\n\nاللقطات من صفحة اللعبة على Steam.\n\nالمصدر: صفحة اللعبة على Steam.\n\n#ألعاب #أخبار_الألعاب #Erosion #روغ_لايك",
+   "x": "رسمي: لعبة Erosion تصدر في 2 أبريل 2027 على PC، وفيها كل موت يكلفك عقدًا من عمرك وأنت تبحث عن ابنتك المخطوفة، بحسب صفحة اللعبة على Steam.",
+   "threads": "رسمي: لعبة Erosion تصدر في 2 أبريل 2027 على PC.\n\nهي روغ لايك بعالم مفتوح، وكل موت فيها يكلفك عقدًا من عمرك.\n\nالمصدر: صفحة اللعبة على Steam"
+  },
+  "source": "صفحة اللعبة على Steam، ولقطات من Lyrical Games",
+  "date": "3 Dec 2026",
+  "theme": "stylized",
+  "style": null,
+  "template": "trailer",
+  "skin": "house",
+  "cut": false,
+  "track": [
+   "erosion-release-april-2-2027-steam-page-erosion-gameplay-trailer.mp4",
+   0.0
+  ],
+  "track_from_first_shot": true,
+  "angle": {
+   "why_now": "A release date trailer on 3 Dec 2026 fixed 2 April 2027 for the roguelike western.",
+   "what_it_means_here": "A roguelike where every death ages you ten years while you try to save your kidnapped daughter."
+  },
+  "decision_log": {
+   "source": "server slip build (adv-20261117-server-news-line-editor-model Phase 1)",
+   "template": "trailer: kind date",
+   "skin": "house: genre action: its kit is not built yet (skins.KITS scifi, fantasy)",
+   "footage": "erosion-release-april-2-2027-steam-page-erosion-gameplay-trailer.mp4 from the resolver (steam:3211720)",
+   "shots": "server-picked clean stretches in source order (autoshots)",
+   "music": "the trailer's own sound from the first shot (sound ladder: split, music only, franchise theme, our bed)"
+  },
+  "reel_check": {
+   "source read and first report noted": "yes: Steam store page, Erosion (Lyrical Games / Plot Twist): release date Apr 2, 2027 (read 00:25Z) (https://store.steampowered.com/app/3211720/); first report: Release Date Trailer on PlayStation and Xbox channels, 3 Dec 2026 23:00Z; Automaton 3 Dec 23:00Z",
+   "not already posted (ledger find)": "yes: ledger.py find recorded in the story file at build",
+   "angle before lines": "yes: angle in the slip",
+   "one spoken paragraph, lines cut from it in order": "yes: slip.beats() keeps every word in order; the text check confirms it",
+   "names match names-ar": "yes: slip.name_flags() run; flags listed on the result for the editor",
+   "release verbs and house rules": "yes: slip.problems() (Arabic first, no em dash, Western digits, hashtags only on Instagram)",
+   "footage first, official": "yes: steam 3211720 from the resolver, decode clean",
+   "credit on every clip": "yes: one credit over every shot",
+   "sound": "yes: trailer sound from the first shot, split per shot on the server",
+   "picture matches the lines": "n/a: shots are picked by the server; the editor reviews the look frames at the ticket"
+  },
+  "opener_hook": "كل موت في Erosion يكلفك عقدًا من العمر، وتصدر اللعبة في 2 أبريل 2027",
+  "opener": {
+   "auto": true
+  },
+  "layout": "showcase",
+  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+  "showcase_bg": "blur",
+  "showcase_rows": 3,
+  "story_blocks": true,
+  "head_size": 76,
+  "jingle": "launch",
+  "sound": "launch"
+ }
+}
