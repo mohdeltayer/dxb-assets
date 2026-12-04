@@ -2465,15 +2465,23 @@ def reel(shots, headline, label, lines, source, date, out, theme='stylized', sou
                        theme=theme, meta_path=f'{tmp}/probe-meta.png', skin=skin)
             import platchips as PCH            # the platform chips' row under the header (Mohammad, 4 Dec 2026)
             plats = list(PLATFORMS) if PLATFORMS and PCH.fits(PLATFORMS, W - L - R) else []
-            plat_h = PCH.row_height(plats) + PLAT_PAD if plats else 0
-            try:                               # Mohammad, 9 Nov 2026 evening: wide is the default; a two-line headline
-                fit_used = showcase_fit or 'wide'   # that leaves no room for it falls back to the fitted box
-                bx, by, bw, bh, lift = showcase_box(HEAD_GEOM['end'] + plat_h, bool(strip), rows=showcase_rows, fit=fit_used)
-            except ValueError:
-                if showcase_fit:
-                    raise
-                fit_used = 'fit'
-                bx, by, bw, bh, lift = showcase_box(HEAD_GEOM['end'] + plat_h, bool(strip), rows=showcase_rows, fit='fit')
+            for plats in ([plats, plats[:4], []] if len(plats) > 4 else [plats, []]):   # two rows, the four main ones,
+                plat_h = PCH.row_height(plats) + PLAT_PAD if plats else 0             # then none (the cover keeps them)
+                try:                           # Mohammad, 9 Nov 2026 evening: wide is the default; a two-line headline
+                    fit_used = showcase_fit or 'wide'   # that leaves no room for it falls back to the fitted box
+                    bx, by, bw, bh, lift = showcase_box(HEAD_GEOM['end'] + plat_h, bool(strip), rows=showcase_rows, fit=fit_used)
+                    break
+                except ValueError:
+                    if showcase_fit:
+                        raise
+                    try:
+                        fit_used = 'fit'
+                        bx, by, bw, bh, lift = showcase_box(HEAD_GEOM['end'] + plat_h, bool(strip), rows=showcase_rows, fit='fit')
+                        break
+                    except ValueError:
+                        if not plats:
+                            raise
+                        print(f'showcase: platform chips ({len(plats)}) leave too small a picture; fewer', flush=True)
                 print('showcase: the headline needs two lines, so the fitted box (cut it to one line for the wide one)', flush=True)
             showcase_fit = fit_used
             SHOWCASE = (bx, by, bw, bh)

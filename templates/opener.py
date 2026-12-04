@@ -132,7 +132,7 @@ def _focus(job, sh, opt):
 
 MONTHS = 'يناير|فبراير|مارس|أبريل|مايو|يونيو|يوليو|أغسطس|سبتمبر|أكتوبر|نوفمبر|ديسمبر'
 SIZES = {'kind': (132, 120, 108, 96, 86), 'game': (80, 74, 68, 62, 56, 50, 44, 40, 36), 'fact': (62, 58, 54, 50, 46), 'src': (34, 32, 30)}
-HOOK_SIZE = 96          # the cover hook's one fixed size (Mohammad, 4 Dec 2026: type never shrinks or grows to fit);
+HOOK_SIZE = 84          # the cover hook's one fixed size (Mohammad, 4 Dec 2026: type never shrinks or grows to fit);
                         # two lines, then three at the same size; a hook that needs more gives way to the headline
 HOOK_SIZES = (HOOK_SIZE,)
 HOOK_3 = (HOOK_SIZE,)
