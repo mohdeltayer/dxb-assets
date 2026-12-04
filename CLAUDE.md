@@ -346,7 +346,9 @@ six Devolver games). All autofixes: they repair and continue, never refuse a Ree
   (`render_job.hero_crop`, judged at 80% of the width); a shot the crop would cut (a face, a figure, text) and every card
   or still stays full-width 16:9 (`reel.HERO_FULL`); never the 9:16 crop. One or two story lines at a time
   (`reel.SHOW_TEXT_ROWS`), the type unchanged; the body's platform chips go before the picture shrinks (the cover keeps
-  them); a header over two lines is cut at a phrase end, game name kept (`reel.HEAD_TWO`). 2. No feather, no denoise on
+  them); a header over two lines is re-flowed into two with every word, else one middle line drops (never the game's
+  line or the news line, the last), else it keeps its lines and the picture takes the old box (`reel.HEAD_TWO`;
+  PlayerUnknown, 5 Dec: a phrase cut had dropped «قدّم طلب إفلاس»). 2. No feather, no denoise on
   the picture (`SHOW_FEATHER` 0; a light sharpen and the grade only); the blurred copy is only the backdrop; the
   largest official file first (footage resolver), 4K converted once to 1080p (`render_job.mezzanine`). 3. The body and
   the cover open on the hero shot: the story's shots and eight moments are judged in the cover's 9:16 window, strict,
