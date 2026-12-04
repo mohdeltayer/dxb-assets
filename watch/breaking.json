@@ -1,10 +1,48 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-04T14:52:01Z",
- "seq": 1233,
+ "generated_at": "2026-12-04T15:00:16Z",
+ "seq": 1234,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 31579,
+   "source": "Xbox Wire",
+   "source_kind": "official",
+   "title": "Next Week on XBOX: New Games for December 7 to 11",
+   "url": "https://news.xbox.com/en-us/2026/12/04/next-week-on-xbox-new-games-for-december-7-to-11/",
+   "published": "2026-12-04T15:00Z",
+   "first_seen": "2026-12-04T15:00:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://store-images.s-microsoft.com/image/apps.854.13815637083872172.1fc27b4d-cd86-4d0f-9ae9-4316bd8518de.d11a283c-1784-4d17-9d9f-78ec713d78a2?w=400&h=600"
+    },
+    {
+     "type": "image",
+     "url": "https://store-images.s-microsoft.com/image/apps.30957.14522577644149825.3ab7f19b-11c2-41ea-b246-746d22b101de.28a8b65a-a355-4657-83b6-7a7ffae79ed3?w=400&h=600"
+    },
+    {
+     "type": "image",
+     "url": "https://assets.onestore.ms/cdnfiles/sfw-service-web-onestore-onerf-2017-11-8-12/store/common/images/xpalogo_black.png"
+    },
+    {
+     "type": "image",
+     "url": "https://store-images.s-microsoft.com/image/apps.4110.13552671025471321.b17538a0-32e2-44bf-8b93-b09ffe80ef71.e289db9b-37d2-4b6a-a200-d8638201346b?w=400&h=600"
+    },
+    {
+     "type": "image",
+     "url": "https://store-images.s-microsoft.com/image/apps.28019.14014249326560006.c3d6cf58-cd26-4a4b-9422-841275d82386.9c2a0743-eeea-4548-821c-ef6265107eef?w=400&h=600"
+    },
+    {
+     "type": "image",
+     "url": "https://store-images.s-microsoft.com/image/apps.18347.14537078577457345.0fcf6a73-a662-4389-b78d-b9ae8f713f76.3b3d7be1-0ca7-43c9-a618-a13a10502071?w=400&h=600"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1234
+  }
+ ],
  "recent": [
   {
    "id": 31531,
@@ -1020,48 +1058,11 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1180
-  },
-  {
-   "id": 30031,
-   "source": "Xbox Wire",
-   "source_kind": "official",
-   "title": "ARC Raiders Drops Into XBOX Game Pass on December 3",
-   "url": "https://news.xbox.com/en-us/2026/12/03/arc-raiders-game-pass/",
-   "published": "2026-12-03T15:00Z",
-   "first_seen": "2026-12-03T15:00:14Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/ArcRaiders_SoMe_ScreenShot_16x9_6-6178033b1225adbe9536.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/ArcRaiders_SoMe_ScreenShot_16x9_3-feb266b8b4dd1f6c7519.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/ArcRaiders_SoMe_ScreenShot_16x9_1-ed70db78fdfecbf8b05d.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/ArcRaiders_SoMe_ScreenShot_16x9_8-ac38818698b40daf6b9e.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/ArcRaiders_SoMe_ScreenShot_16x9_7-885ff72587cb5aee4e75.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://store-images.s-microsoft.com/image/apps.1198.14155083355596748.73b8d831-351c-411a-8140-d61d1ad65bda.498611b4-c972-448d-8bc9-3a4c77f27ba8?w=400&h=600"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1179
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-04T14:50:03Z",
+  "last_poll_at": "2026-12-04T15:00:14Z",
   "sources_enabled": 106,
   "sources_ok": 106,
   "sources_failing": 0,
