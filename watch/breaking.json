@@ -1,27 +1,33 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-04T19:15:09Z",
- "seq": 1257,
+ "generated_at": "2026-12-04T19:30:09Z",
+ "seq": 1258,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
   {
-   "id": 31879,
-   "source": "PlayStation (YouTube)",
+   "id": 31907,
+   "source": "Xbox (YouTube)",
    "source_kind": "youtube",
-   "title": "Can you call the play? 🏈",
-   "url": "https://www.youtube.com/shorts/oNbyoznrVe4",
-   "published": "2026-12-04T19:05Z",
-   "first_seen": "2026-12-04T19:15:05Z",
+   "title": "Thomas & Friends™: Wonders of Sodor - Henry Add-On Trailer",
+   "url": "https://www.youtube.com/watch?v=SL23YI_Vw-Q",
+   "published": "2026-12-04T19:15Z",
+   "first_seen": "2026-12-04T19:30:04Z",
    "media": [
     {
      "type": "image",
-     "url": "https://i4.ytimg.com/vi/oNbyoznrVe4/hqdefault.jpg"
+     "url": "https://i4.ytimg.com/vi/SL23YI_Vw-Q/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=SL23YI_Vw-Q"
     }
    ],
    "breaking_source": true,
-   "breaking_seq": 1257
-  },
+   "breaking_seq": 1258
+  }
+ ],
+ "recent": [
   {
    "id": 31880,
    "source": "Nintendo of America (YouTube)",
@@ -42,9 +48,24 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1257
-  }
- ],
- "recent": [
+  },
+  {
+   "id": 31879,
+   "source": "PlayStation (YouTube)",
+   "source_kind": "youtube",
+   "title": "Can you call the play? 🏈",
+   "url": "https://www.youtube.com/shorts/oNbyoznrVe4",
+   "published": "2026-12-04T19:05Z",
+   "first_seen": "2026-12-04T19:15:05Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i4.ytimg.com/vi/oNbyoznrVe4/hqdefault.jpg"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1257
+  },
   {
    "id": 31878,
    "source": "Marvel Entertainment (YouTube)",
@@ -1306,30 +1327,13 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1200
-  },
-  {
-   "id": 30402,
-   "source": "Nintendo of America (YouTube)",
-   "source_kind": "youtube",
-   "title": "You must fight to survive.",
-   "url": "https://www.youtube.com/shorts/thJ2rg5WbzI",
-   "published": "2026-12-03T19:00Z",
-   "first_seen": "2026-12-03T19:15:14Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i1.ytimg.com/vi/thJ2rg5WbzI/hqdefault.jpg"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1198
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-04T19:15:05Z",
+  "last_poll_at": "2026-12-04T19:30:04Z",
   "sources_enabled": 106,
-  "sources_ok": 105,
+  "sources_ok": 106,
   "sources_failing": 0,
   "failed": []
  }
