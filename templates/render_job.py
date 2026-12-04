@@ -1222,7 +1222,7 @@ def _src_wh(path):
     return Image.open(path).size
 
 
-PLATFORM_WORDS = re.compile(r'^(PC|Steam|Steam Deck|PS[45]|PS VR2|PlayStation( \d| Plus)?|Xbox( Series X\|S| One| Game Pass)?|'
+PLATFORM_WORDS = re.compile(r'^(PC|Steam|Steam Deck|PS[45]( Pro)?|PS VR2|PlayStation( \d| Plus| Portal)?|Xbox( Series [XS](\|S)?| One| Game Pass)?|'
                             r'Game Pass|(Nintendo )?Switch( 2)?|Mac|iOS|Android|Epic Games Store|Meta Quest|GOG|'
                             r'Direct|Showcase|State of Play|Nintendo Direct|DLC|VR|AI|RPG|FPS|MMO)$', re.I)
 GAME_FOOT_MAX = 3            # games added per job
@@ -1386,9 +1386,11 @@ def frame_pick(job):
     tmp = tempfile.mkdtemp(prefix='framepick-')
     n = [0]
 
-    def grab(f, t):
-        n[0] += 1
-        return FP.video_frame(C.U + f, t, os.path.join(tmp, f'f{n[0]}.png'), width=1280)
+    def grab(f, t):                             # the scan's 720p proxy when one was built (same timeline): a 4K
+        n[0] += 1                               # master took 2.5 minutes for 39 frames (Iron Man replay, 4 Dec 2026)
+        px = os.path.join(C.U, 'scanproxy', f)
+        src = px if os.path.isfile(px) and not os.path.islink(px) else C.U + f
+        return FP.video_frame(src, t, os.path.join(tmp, f'f{n[0]}.png'), width=1280)
 
     def ww_of(f):
         w, h = _src_wh(C.U + f)
