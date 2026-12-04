@@ -1,10 +1,33 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-04T20:35:08Z",
- "seq": 1261,
+ "generated_at": "2026-12-04T20:45:08Z",
+ "seq": 1262,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 31937,
+   "source": "Xbox (YouTube)",
+   "source_kind": "youtube",
+   "title": "Tricky & Sticky | Agent Spider Deep Dive - Invincible VS",
+   "url": "https://www.youtube.com/watch?v=mUj_5SsmBMc",
+   "published": "2026-12-04T20:16Z",
+   "first_seen": "2026-12-04T20:45:04Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i2.ytimg.com/vi/mUj_5SsmBMc/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=mUj_5SsmBMc"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1262
+  }
+ ],
+ "recent": [
   {
    "id": 31933,
    "source": "Xbox Wire",
@@ -41,9 +64,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1261
-  }
- ],
- "recent": [
+  },
   {
    "id": 31920,
    "source": "Nintendo of America (YouTube)",
@@ -1364,7 +1385,7 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-04T20:35:04Z",
+  "last_poll_at": "2026-12-04T20:45:04Z",
   "sources_enabled": 106,
   "sources_ok": 106,
   "sources_failing": 0,
