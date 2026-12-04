@@ -1,10 +1,48 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-04T16:52:09Z",
- "seq": 1244,
+ "generated_at": "2026-12-04T17:00:10Z",
+ "seq": 1245,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 31727,
+   "source": "Xbox Wire",
+   "source_kind": "official",
+   "title": "Gear Up for The Holidays with XBOX Accessories",
+   "url": "https://news.xbox.com/en-us/2026/12/04/designed-for-xbox-holiday-gift-guide-2026/",
+   "published": "2026-12-04T17:00Z",
+   "first_seen": "2026-12-04T17:00:05Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Gears-XDL_F-c6314ebb0cb477064879.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Gears-8BitDo-dbb8dc5b4d134b23288e.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/10/XBOX-Nano-Controller-textless-full-image-resize-163b4cf933e25ff565e2.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/XBOX_D4X_Anniversary_16x9_R8-43854d9996d437c3a676.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/CozyCollection_16x9_Final-Textless-b8de26a189bd2ab07489.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/8bitdo-charging-stands_F-f76ca5a35a9ebd7196de.jpg"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1245
+  }
+ ],
  "recent": [
   {
    "id": 31703,
@@ -1120,7 +1158,7 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-04T16:50:14Z",
+  "last_poll_at": "2026-12-04T17:00:05Z",
   "sources_enabled": 106,
   "sources_ok": 105,
   "sources_failing": 0,
