@@ -1,10 +1,48 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-04T22:52:06Z",
- "seq": 1267,
+ "generated_at": "2026-12-04T23:10:18Z",
+ "seq": 1268,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 32023,
+   "source": "Xbox Wire",
+   "source_kind": "official",
+   "title": "Survival Machine Arrives on XBOX: How We Built a Base on Wheels",
+   "url": "https://news.xbox.com/en-us/2026/12/04/survival-machine-arrives-on-xbox/",
+   "published": "2026-12-04T23:00Z",
+   "first_seen": "2026-12-04T23:10:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/SM_XboxWire_inline1_machine_v2_train-ed4fb381695976054138.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/SM_XboxWire_inline2_machine_v3_render-d8379d16c3fa3bade903.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/SM_XboxWire_inline6_bug_wheel-f56005613d9d6bfe22ed.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/SM_XboxWire_inline5_bug_ladder-b845e6422ae5d8e5b628.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/SM_XboxWire_inline4_bug_zombies_hanging-924b6dc27b331c4b9c7d.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/SM_XboxWire_inline3_interior_devbuild-b6ede5da27a56119c822.jpg"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1268
+  }
+ ],
  "recent": [
   {
    "id": 31962,
@@ -1057,55 +1095,13 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1209
-  },
-  {
-   "id": 30779,
-   "source": "Nintendo of America (YouTube)",
-   "source_kind": "youtube",
-   "title": "Pictonico! – Game Pack Vol. 3 Trailer",
-   "url": "https://www.youtube.com/watch?v=CWv0Fk0nV3o",
-   "published": "2026-12-03T23:00Z",
-   "first_seen": "2026-12-03T23:10:14Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i4.ytimg.com/vi/CWv0Fk0nV3o/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=CWv0Fk0nV3o"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1208
-  },
-  {
-   "id": 30778,
-   "source": "PlayStation (YouTube)",
-   "source_kind": "youtube",
-   "title": "Erosion - Release Date Trailer | PS5 Games",
-   "url": "https://www.youtube.com/watch?v=jE9CgJ2X4w0",
-   "published": "2026-12-03T23:00Z",
-   "first_seen": "2026-12-03T23:10:14Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i3.ytimg.com/vi/jE9CgJ2X4w0/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=jE9CgJ2X4w0"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1208
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-04T22:50:14Z",
+  "last_poll_at": "2026-12-04T23:10:14Z",
   "sources_enabled": 106,
-  "sources_ok": 105,
+  "sources_ok": 106,
   "sources_failing": 0,
   "failed": []
  }
