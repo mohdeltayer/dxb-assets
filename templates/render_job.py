@@ -399,7 +399,7 @@ def _block_lines(text, size=None):
     f = reel.A.F('Bold', size)
     probe = ImageDraw.Draw(Image.new('L', (reel.W, reel.H)))
     lines = [ln.split() for ln in reel.G._wrap(probe, text, f, reel.W - reel.R - reel.L)]
-    latin = lambda w: bool(re.match(r'[A-Za-z0-9(«"]', w.lstrip('«"')))
+    latin = lambda w: not re.match('[\u0621-\u064A]', w.lstrip('«"(\u200f'))   # anything but an Arabic letter (4 Dec: «&»)
     for i in range(1, len(lines)):
         while lines[i] and latin(lines[i][0]) and len(lines[i - 1]) > 1:
             lines[i].insert(0, lines[i - 1].pop())
