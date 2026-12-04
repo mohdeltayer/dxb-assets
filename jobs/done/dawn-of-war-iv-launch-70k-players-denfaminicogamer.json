@@ -8,7 +8,7 @@
  "skin_why": "genre strategy: its kit is not built yet (skins.KITS scifi, fantasy)",
  "built_by": "server-slip",
  "render_lane": "server",
- "out": "cards/2026-12/dawn-of-war-iv-launch-70k-players-denfaminicogamer-reel-v1.mp4",
+ "out": "cards/2026-12/dawn-of-war-iv-launch-70k-players-denfaminicogamer-reel-v2.mp4",
  "split_fallback": "ladder",
  "footage": [
   {
@@ -234,7 +234,7 @@
  ],
  "spoken": "ذكر موقع دينفامي نيكو غيمر (Denfaminicogamer) أن لعبة Warhammer 40,000: Dawn of War IV بلغت نحو 70 ألف لاعب في وقت واحد على Steam في يوم صدورها. وتحمل اللعبة تقييم «إيجابي جدًا» على Steam، إذ بلغت نسبة المراجعات الإيجابية 83 بالمئة من أكثر من 5500 مراجعة. وهي لعبة استراتيجية في الوقت الحقيقي من تطوير KING Art، وهي متاحة على PC فقط.",
  "headline": "لعبة Warhammer 40,000\nنحو 70 ألف لاعب في وقت واحد\nفي اليوم الأول لـ Dawn of War IV",
- "label": "التقييمات",
+ "label": "تقرير",
  "game": "Warhammer 40,000: Dawn of War IV",
  "game_short": "Warhammer 40,000",
  "game_key": "warhammer 40 000 dawn of war iv",
@@ -287,8 +287,8 @@
   {
    "file": "dawn-of-war-iv-launch-70k-players-denfaminicogamer-gfx-figure.png",
    "kind": "fact",
-   "value": "70",
-   "label": "التقييم"
+   "value": "70 ألف",
+   "label": "ذروة اللاعبين في وقت واحد"
   }
  ],
  "ground_footage": [
@@ -307,5 +307,9 @@
  "head_size": 76,
  "label_was": "تقرير",
  "jingle": "stats",
- "sound": "stats"
+ "sound": "stats",
+ "rerender": {
+  "reason": "factual_error",
+  "note": "The figure card labels the 70k concurrent-player peak as «التقييم» (rating) and the chip says «التقييمات»; relabel the card as peak concurrent players (70 ألف) and set the chip to «تقرير»."
+ }
 }
