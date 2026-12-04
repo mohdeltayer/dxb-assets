@@ -201,49 +201,27 @@ def head_layer(headline, label, path, source, date, country=None, hs=HEAD_SIZE, 
               and all(_arabic(x.lstrip('«"“‏')[0]) for x in lines if x))   # a Latin-led wrap shrinks too
         return ok, f, lines
 
-    if FIXED_TYPE and HEAD_TWO and not fits(hs, HEAD_LINES)[0]:   # the hero layout: two header lines, never three (5 Dec
-        import opener as _OP                                           # 2026): the story's own lines first, then phrase cuts
-        parts = [x.strip() for x in headline.split('\n') if x.strip()]
-        flat = ' '.join(headline.split())
-        cands = []                                # the news line stays (PlayerUnknown, 5 Dec 2026: the cut kept «لعبة
-        if len(parts) > 2:                        # Prologue / استوديو مبتكر PUBG» and lost «قدّم طلب إفلاس»): the
-            cands += ['\n'.join(parts[1:3]), '\n'.join(parts[-2:]), parts[0] + '\n' + parts[-1], '\n'.join(parts[:2])]
-        if len(parts) > 1:                        # label line («لعبة X») goes first, the last line is kept
-            cands += [parts[-1], parts[0], ' '.join(parts[:2])]
-        cands += [_OP.short_hook(flat, m) for m in range(len(flat.split()) - 1, 2, -1)]
-        bad_end = lambda t: (t.split() or [''])[-1].rstrip('،,.') in _OP.CONNECT or t.rstrip().endswith('ـ') \
-            or (t.split() or [''])[-1] in ('لعبة', 'للعبة', 'نسخة', 'سلسلة')
-        latin = re.findall(r"[A-Za-z][A-Za-z0-9&:'’.\-!?]*(?:\s+[A-Za-z0-9&][A-Za-z0-9&:'’.\-!?]*)*", flat)
-        name = max(latin, key=len) if latin else ''
-        old_h, done = headline, False
-        news = parts[-1] if len(parts) > 1 else ''
-        # the news line and the game's name together first; then, for a three-line story header, the last two lines
-        # (the label line «لعبة X» goes, the subject and the news stay); then the name; then any clean cut
-        for need in ('both', 'news', 'name', None):
-            if need == 'news' and len(parts) < 3:
-                continue
-            for cut in cands:
-                if not cut or cut == old_h or bad_end(cut) or len(cut.split()) < 3:
-                    continue
-                if need in ('both', 'news') and (not news or news not in cut):
-                    continue
-                if need in ('both', 'name') and name and not any(w in cut for w in name.split() if len(w) > 2):
-                    continue
-                w = cut.replace('\n', ' ').split()
-                breaks = [cut] + sorted((' '.join(w[:k]) + '\n' + ' '.join(w[k:]) for k in range(1, len(w))
-                                         if _arabic(w[k][0])), key=lambda t: abs(len(t.split('\n')[0]) - len(t) / 2))
-                for form in breaks:                  # a break set by hand keeps a Latin name off a line start
-                    headline = form
-                    if fits(hs, HEAD_LINES)[0]:
-                        import softgate
-                        softgate.warn('headline', f'header cut to two lines for the hero picture: «{form}» (from «{old_h}»)')
-                        done = True
-                        break
-                if done:
-                    break
-                headline = old_h
-            if done:
+    if FIXED_TYPE and HEAD_TWO and not fits(hs, HEAD_LINES)[0]:   # the hero layout: two header lines (5 Dec 2026). Every
+        parts = [x.strip() for x in headline.split('\n') if x.strip()]   # word kept first: the same words re-flowed into
+        w = ' '.join(parts).split()                                    # two lines at each break that opens on Arabic;
+        cands = [' '.join(w[:k]) + '\n' + ' '.join(w[k:]) for k in range(1, len(w)) if _arabic(w[k][0])]
+        cands.sort(key=lambda t: abs(len(t.split('\n')[0]) - len(t) / 2))
+        latin = re.findall(r"[A-Za-z][A-Za-z0-9&:'’.\-!?]*(?:\s+[A-Za-z0-9&][A-Za-z0-9&:'’.\-!?]*)*", parts[0] if parts else '')
+        name = latin[0] if latin else ''
+        if len(parts) > 2:                        # only then a whole line goes: never the line naming the game, never
+            for drop in range(1, len(parts) - 1):   # the last (the news); the subject and the news stay together
+                keep = [x for k, x in enumerate(parts) if k != drop]
+                if (not name or any(name in x for x in keep)) and len(keep) == 2:
+                    cands.append('\n'.join(keep))
+        old_h = headline
+        for form in cands:
+            headline = form
+            if fits(hs, HEAD_LINES)[0]:
+                if ' '.join(form.split()) != ' '.join(old_h.split()):
+                    import softgate
+                    softgate.warn('headline', f'header line dropped for the hero picture: «{form}» (from «{old_h}»)')
                 break
+            headline = old_h                      # nothing fits two lines: the header keeps its three, as before
     while FIXED_TYPE:                      # one fixed size (Mohammad, 4 Dec 2026): two lines, then three, at the same size;
         for n in (HEAD_LINES, HEAD_LINES + 1):   # only a headline over three lines falls through to the old ladder
             ok, f, lines = fits(hs, n)
