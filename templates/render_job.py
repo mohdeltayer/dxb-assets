@@ -392,18 +392,37 @@ def strip_items(job):
 
 
 def _block_lines(text, size=None):
-    """`text` wrapped at the showcase line size with the real font, rebroken so no line opens on a Latin word or a digit
-    (the word before moves down); returns the visual lines."""
+    """`text` wrapped at the showcase line size with the real font so no line opens on a Latin word, a digit or a
+    bracket: each run of Latin words travels with the Arabic word before it as one unit (4 Dec 2026, Devolver: the old
+    wrap-then-pull-down made «ديجيتال (Devolver Digital) ست» wider than the line, so the sentence was cut into
+    fragments). A unit wider than a line is broken by words. Returns the visual lines."""
     from PIL import Image, ImageDraw
     size = size or reel.SHOW_LINE[0]
     f = reel.A.F('Bold', size)
     probe = ImageDraw.Draw(Image.new('L', (reel.W, reel.H)))
-    lines = [ln.split() for ln in reel.G._wrap(probe, text, f, reel.W - reel.R - reel.L)]
-    latin = lambda w: not re.match('[\u0621-\u064A]', w.lstrip('«"(\u200f'))   # anything but an Arabic letter (4 Dec: «&»)
-    for i in range(1, len(lines)):
-        while lines[i] and latin(lines[i][0]) and len(lines[i - 1]) > 1:
-            lines[i].insert(0, lines[i - 1].pop())
-    return [' '.join(x) for x in lines if x]
+    room = reel.W - reel.R - reel.L
+    wide = lambda x: probe.textlength(x, font=f, **reel.G.AR)
+    latin = lambda w: not re.match('[\u0621-\u064A]', w.lstrip('«"(\u200f'))   # anything but an Arabic letter
+    units = []
+    for w in text.split():
+        if units and latin(w):
+            units[-1] += ' ' + w
+        else:
+            units.append(w)
+    lines = []
+    for u in units:
+        if lines and wide(lines[-1] + ' ' + u) <= room:
+            lines[-1] += ' ' + u
+        elif wide(u) <= room or len(u.split()) == 1:
+            lines.append(u)
+        else:                                   # a unit wider than a line: it starts its own line on its Arabic word,
+            lines.append('')                    # then by words (a Latin name wider than a line is latin_fit's case)
+            for w in u.split():
+                if not lines[-1] or wide(lines[-1] + ' ' + w) <= room:
+                    lines[-1] = (lines[-1] + ' ' + w).strip()
+                else:
+                    lines.append(w)
+    return [x for x in lines if x]
 
 
 BLOCK_SIZES = (None,)   # one fixed size, reel.SHOW_LINE[0] (Mohammad, 4 Dec 2026: type never shrinks or grows to fit; a
@@ -414,7 +433,7 @@ LAST_SIZES = (52, 48, 44, 40, 36, 32)   # only for a block whose Latin name is w
 
 
 def _latin_runs(text):
-    return [m.group(0).strip() for m in re.finditer(r"(?:[A-Za-z0-9&][A-Za-z0-9&:'’.\-!?]*\s*)+", text) if len(m.group(0).strip()) > 3]
+    return [m.group(0).strip() for m in re.finditer(r"(?:[A-Za-z0-9&][A-Za-z0-9&:'’.\-!?]*(?:,\d{3})*[:]?\s*)+", text) if len(m.group(0).strip()) > 3]
 
 
 def latin_fit(text, job):
@@ -531,6 +550,9 @@ def _text_blocks(job):
         if not good:
             good = [m.start() for m in re.finditer(r'\s(?=(?:و[\u0621-\u064A]{2,}|التي|الذي|حيث|بينما|لكن|ثم|كما|بعد أن|قبل أن)\s)', t)
                     if fits3(t[:m.start()]) and fits3(t[m.start():])]
+        if not good:                             # then before a preposition that opens a phrase (في عرض، على PC، عبر Steam)
+            good = [m.start() for m in re.finditer(r'\s(?=(?:في|على|عبر|من|مع|إلى|منذ|خلال|ضمن|بعنوان)\s)', t)
+                    if fits3(t[:m.start()]) and fits3(t[m.start():]) and len(t[:m.start()].split()) >= 3]
         if good:
             cut = min(good, key=lambda i: abs(i - len(t) / 2))
             head, tail = t[:cut].strip(), t[cut:].strip()
@@ -551,7 +573,11 @@ def _text_blocks(job):
             for j in ([k - 1, k + 1] if k else [k + 1]):
                 if 0 <= j < len(blocks):
                     a, b = (blocks[j], blocks[k]) if j < k else (blocks[k], blocks[j])
-                    both, z = _block_fit(a.replace('\n', ' ') + ' ' + b.replace('\n', ' '))
+                    both, z = a.split('\n') + b.split('\n'), sizes.get(a)   # stacked, so a sentence end stays a line end
+                    if len(both) > 3 or sizes.get(a) != sizes.get(b):
+                        both, z = _block_fit(a.replace('\n', ' ') + ' ' + b.replace('\n', ' '))
+                        if re.search(r'[.!؟?]$', a.strip()):    # never rewrap across a sentence end (4 Dec 2026, point 6)
+                            z = False
                     if z is not False and z == sizes.get(a, sizes.get(b)):   # merge only at the size both already had
                         blocks[min(j, k)] = '\n'.join(both)
                         if z:
@@ -1208,8 +1234,10 @@ def games_named(job):
     bracketed names are companies or people, platforms and show names are not games."""
     sp = re.sub(r'\([^)]*\)', ' ', str(job.get('spoken') or ''))
     out = []
-    for n in _latin_runs(sp):
-        n = re.sub(r'[\s:.,!?]+$', '', n).strip()
+    for m in re.finditer(r"(?:[A-Za-z0-9&][A-Za-z0-9&:'’.\-!?]*(?:,\d{3})*[:]?\s*)+", sp):
+        n = re.sub(r'[\s:.,!?]+$', '', m.group(0)).strip()
+        if re.search(r'(تطوير|استوديو|استوديوهات|شركة|نشر|موقع|مجلة|قناة|حساب)\s*$', sp[:m.start()]):
+            continue                            # a studio, publisher or outlet, not a game
         if len(n) < 3 or PLATFORM_WORDS.match(n) or re.fullmatch(r'[\d\s.,%]+', n) or n in out:
             continue
         if re.search(r'\b(Direct|Showcase|Show|Awards|Festival|Fest)$', n):
@@ -1227,6 +1255,32 @@ def _same_game(a, b):
     return bool(a and b) and (a == b or (min(len(a), len(b)) >= 4 and (a in b or b in a)))
 
 
+def _steam_app(game, companies=()):
+    """The Steam app whose store name is this game (Steam's own store search). Wrong footage is worse than none: when
+    the story names a company (bracketed Latin), the app's developer or publisher must be one of them; otherwise the
+    name must match exactly one app (4 Dec 2026: «INARI» matches three different games)."""
+    import urllib.parse
+    import footage as FT_
+    d = json.loads(FT_._get('https://store.steampowered.com/api/storesearch/?' +
+                            urllib.parse.urlencode({'term': game, 'cc': 'us', 'l': 'en'})))
+    norm = lambda x: re.sub(r'[^a-z0-9]', '', str(x or '').lower())
+    g = norm(game)
+    hits = [it.get('id') for it in d.get('items', [])[:8]
+            if norm(it.get('name')) == g or (g in norm(it.get('name')) and len(g) >= 0.6 * len(norm(it.get('name'))))]
+    comp = [norm(c) for c in companies if norm(c)]
+    if comp:
+        for app in hits[:4]:
+            try:
+                dd = next(iter(json.loads(FT_._get(f'https://store.steampowered.com/api/appdetails?appids={app}&cc=us&l=en')).values()))
+            except Exception:                   # noqa: BLE001
+                continue
+            who = [norm(x) for x in (dd.get('data') or {}).get('developers', []) + (dd.get('data') or {}).get('publishers', [])]
+            if any(c and w and (c in w or w in c) for c in comp for w in who):
+                return app
+        return None
+    return hits[0] if len(hits) == 1 else None
+
+
 def game_footage(job):
     """A story about several games shows each game named (Mohammad, 4 Dec 2026 evening, point 4). For every game the
     spoken paragraph names that the job's footage does not cover, the game's own Steam trailer is added (official
@@ -1237,7 +1291,6 @@ def game_footage(job):
     foot = [f for f in job.get('footage') or [] if os.path.splitext(f.get('file', ''))[1].lower() not in reel.STILL]
     have = [_foot_game(job, f) for f in foot]
     added, missing = 0, []
-    sys.path.insert(0, os.path.join(ROOT, 'ops', 'backoffice', 'watch'))
     for n in names:
         if any(_same_game(n, h) for h in have):
             continue
@@ -1245,9 +1298,8 @@ def game_footage(job):
             missing.append(n)
             continue
         try:
-            import finder as FD_
             import footage as FT_
-            app = FD_.steam_app(n)
+            app = _steam_app(n, re.findall(r'\(([A-Za-z][^)]*)\)', str(job.get('spoken') or '')))
             vids = FT_.steam(app, re.sub(r'[^a-z0-9]+', '-', n.lower()).strip('-')[:40]) if app else []
         except Exception as e:                  # noqa: BLE001  never a hold
             vids = []
@@ -1282,24 +1334,27 @@ def game_shots(job):
     moved = []
     for k, t in enumerate(blocks):
         flat = t.replace('\n', ' ')
-        f = next((f for f in foot if f.get('game') and re.search(re.escape(f['game']), flat, re.I)), None)
-        if f is None:
+        named = sorted(((m.start(), f) for f in foot if f.get('game')
+                        for m in [re.search(re.escape(f['game']), flat, re.I)] if m), key=lambda x: x[0])
+        if not named:
             continue
         a, b = k * m // n, (k + 1) * m // n - 1
-        if all(isinstance(sh, list) and sh[0] == f['file'] for sh in shots[a:b + 1]):
-            continue
-        dur = _video_dur(f['file'])
-        if dur < 4:
-            continue
-        cnt = b - a + 1
-        for i, j in enumerate(range(a, b + 1)):
-            sh = shots[j]
-            if not isinstance(sh, list):
+        span = list(range(a, b + 1))
+        for gi, (_, f) in enumerate(named):     # two games in one block share its shots in the order they are named
+            part = span[gi * len(span) // len(named):(gi + 1) * len(span) // len(named)]
+            if not part or all(isinstance(shots[j], list) and shots[j][0] == f['file'] for j in part):
                 continue
-            d = float(sh[2]) if len(sh) > 2 else 2.5
-            st = round(dur * (0.10 + 0.70 * (i + 0.5) / cnt), 2)
-            shots[j] = [f['file'], min(st, max(0.0, dur * 0.86 - d)), d] + ([[[0.0, 0.5]]] if len(sh) > 3 else [])
-        moved.append(f"{f['game']} shots {a + 1}-{b + 1}")
+            dur = _video_dur(f['file'])
+            if dur < 4:
+                continue
+            for i, j in enumerate(part):
+                sh = shots[j]
+                if not isinstance(sh, list):
+                    continue
+                d = float(sh[2]) if len(sh) > 2 else 2.5
+                st = round(dur * (0.10 + 0.70 * (i + 0.5) / len(part)), 2)
+                shots[j] = [f['file'], min(st, max(0.0, dur * 0.86 - d)), d] + ([[[0.0, 0.5]]] if len(sh) > 3 else [])
+            moved.append(f"{f['game']} shots {part[0] + 1}-{part[-1] + 1}")
     if moved:
         print('render_job: game shots: ' + '; '.join(moved), flush=True)
 
