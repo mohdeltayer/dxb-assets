@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-04T04:52:07Z",
- "seq": 1220,
+ "generated_at": "2026-12-04T05:52:06Z",
+ "seq": 1221,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [],
  "recent": [
@@ -1269,35 +1269,16 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1162
-  },
-  {
-   "id": 29540,
-   "source": "PlayStation (YouTube)",
-   "source_kind": "youtube",
-   "title": "My Hero Academia: All's Justice - Nezu DLC Character & Free Update Character Trailer | PS5 Games",
-   "url": "https://www.youtube.com/watch?v=KhzdJ5ygvYM",
-   "published": "2026-12-03T05:00Z",
-   "first_seen": "2026-12-03T05:15:14Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i4.ytimg.com/vi/KhzdJ5ygvYM/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=KhzdJ5ygvYM"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1157
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-04T04:50:14Z",
+  "last_poll_at": "2026-12-04T05:50:14Z",
   "sources_enabled": 101,
-  "sources_ok": 101,
-  "sources_failing": 0,
-  "failed": []
+  "sources_ok": 99,
+  "sources_failing": 1,
+  "failed": [
+   "Arab Hardware (AR) (timeout, 2x)"
+  ]
  }
 }
