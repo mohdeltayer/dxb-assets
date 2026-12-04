@@ -1,10 +1,96 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-04T17:05:15Z",
- "seq": 1246,
+ "generated_at": "2026-12-04T17:15:20Z",
+ "seq": 1247,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 31762,
+   "source": "Xbox (YouTube)",
+   "source_kind": "youtube",
+   "title": "Guns of Eschaton Most Wanted Trailer",
+   "url": "https://www.youtube.com/watch?v=UtJt2Xo1rss",
+   "published": "2026-12-04T17:00Z",
+   "first_seen": "2026-12-04T17:15:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i2.ytimg.com/vi/UtJt2Xo1rss/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=UtJt2Xo1rss"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1247
+  },
+  {
+   "id": 31763,
+   "source": "Xbox (YouTube)",
+   "source_kind": "youtube",
+   "title": "Embark on a New Adventure & Wreak Havoc | This Week on XBOX",
+   "url": "https://www.youtube.com/watch?v=mYfPk2X3J44",
+   "published": "2026-12-04T17:00Z",
+   "first_seen": "2026-12-04T17:15:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i2.ytimg.com/vi/mYfPk2X3J44/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=mYfPk2X3J44"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1247
+  },
+  {
+   "id": 31764,
+   "source": "Nintendo of America (YouTube)",
+   "source_kind": "youtube",
+   "title": "Monster Hunter Wilds – Launch Trailer – Nintendo Switch 2",
+   "url": "https://www.youtube.com/watch?v=SEZq10dwuAQ",
+   "published": "2026-12-04T17:00Z",
+   "first_seen": "2026-12-04T17:15:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i4.ytimg.com/vi/SEZq10dwuAQ/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=SEZq10dwuAQ"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1247
+  },
+  {
+   "id": 31765,
+   "source": "Marvel Entertainment (YouTube)",
+   "source_kind": "youtube",
+   "title": "Vision's Mindspace Pixelated Fireplace Piano Ambiance | VisionQuest",
+   "url": "https://www.youtube.com/watch?v=M4y_Ly-vEvM",
+   "published": "2026-12-04T17:00Z",
+   "first_seen": "2026-12-04T17:15:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i2.ytimg.com/vi/M4y_Ly-vEvM/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=M4y_Ly-vEvM"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1247
+  }
+ ],
+ "recent": [
   {
    "id": 31728,
    "source": "PlayStation Blog",
@@ -41,9 +127,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1246
-  }
- ],
- "recent": [
+  },
   {
    "id": 31727,
    "source": "Xbox Wire",
@@ -1142,23 +1226,11 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1192
-  },
-  {
-   "id": 30233,
-   "source": "Nintendo US",
-   "source_kind": "page",
-   "title": "12/03/26 Xenoblade Chronicles 3 – Nintendo Switch 2 Edition is out now! Live to fight. Fight to live. Are you ready to explore the expansive (and enhanced) worl",
-   "url": "https://www.nintendo.com/us/whatsnew/xenoblade-chronicles-3-nintendo-switch-2-edition-is-out-now-live-to-fight-fight-to-live/",
-   "published": null,
-   "first_seen": "2026-12-03T17:10:14Z",
-   "media": [],
-   "breaking_source": true,
-   "breaking_seq": 1191
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-04T17:05:04Z",
+  "last_poll_at": "2026-12-04T17:15:14Z",
   "sources_enabled": 106,
   "sources_ok": 106,
   "sources_failing": 0,
