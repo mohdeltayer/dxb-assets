@@ -238611,5 +238611,181 @@
   "sound": "trailer",
   "footage": true,
   "upload_secs": 5.0
+ },
+ {
+  "name": "palworld-side-by-side-update-dec-15-steam-news-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-04T02:32Z",
+  "stages": {
+   "checks": 3.2,
+   "montage": 31.1,
+   "text": 25.9,
+   "audio": 0.6,
+   "outro": 10.9
+  },
+  "total": 71.7,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-04T02:31Z",
+  "finished_at": "2026-12-04T02:32Z",
+  "render_min": 1.2,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "palworld-steam-99-percent-recent-reviews-gamespark-palworld-1-0-cinematic-trailer.mp4",
+    "start": 50.23,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.7,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 1,
+    "file": "palworld-steam-99-percent-recent-reviews-gamespark-palworld-1-0-cinematic-trailer.mp4",
+    "start": 61.77,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.7,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "palworld-steam-99-percent-recent-reviews-gamespark-palworld-1-0-cinematic-trailer.mp4",
+    "start": 68.02,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.7,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "palworld-steam-99-percent-recent-reviews-gamespark-palworld-1-0-cinematic-trailer.mp4",
+    "start": 91.32,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.7,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 4,
+    "file": "palworld-steam-99-percent-recent-reviews-gamespark-palworld-1-0-cinematic-trailer.mp4",
+    "start": 94.44,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.7,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 5,
+    "file": "palworld-steam-99-percent-recent-reviews-gamespark-palworld-1-0-cinematic-trailer.mp4",
+    "start": 87.17,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.7,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 1.78,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": true,
+   "tool": "cocktail-fork",
+   "clean": true,
+   "separate_secs": 6.2,
+   "audio_secs": 33.5,
+   "music_pct": 75.2,
+   "leak_pct": 0.3,
+   "thresholds": {
+    "leak_max_pct": 5.0,
+    "music_min_pct": 40.0
+   },
+   "cache": {
+    "hit": 0,
+    "miss": 3
+   },
+   "effects_shots": 6,
+   "mix_secs": 2.8,
+   "secs": 9.8
+  },
+  "lifeless": {
+   "score": 15.3,
+   "still_share": 0.164,
+   "longest_still": 1.9,
+   "cuts_per_10s": 4.23,
+   "held_under_text": 0.0,
+   "secs": 18.9,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 36.6,
+   "shots": 51.2,
+   "checks": 62.6,
+   "render": 127.4,
+   "after": 27.5
+  },
+  "softgate": {
+   "warnings": 5,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": "reel",
+     "step": "a",
+     "why": "trailer news: the new trailer (palworld-steam-99-percent-recent-reviews-gamespark-palworld-1-0-cinematic-trailer.mp4) in place of older footage: palworld-steam-99-percent-recent-reviews-gamespark-palworld-1-0-official-launch-trailer.mp4 2026-07-09 (steam upload stamp), palworld-steam-99-percent-rece"
+    },
+    {
+     "kind": "picture",
+     "slot": 5,
+     "step": "a",
+     "why": "blocked (end slate): moved to palworld-steam-99-percent-recent-reviews-gamespark-palworld-1-0-cinematic-trailer.mp4 at 87.17 s (evenly spaced)"
+    },
+    {
+     "kind": "text",
+     "slot": "reel",
+     "step": "a",
+     "why": "soft shade under line group(s) [0]: bright footage behind them"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 305,
+  "queue_wait_secs": 994,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1114,
+  "peak_mem_mb": 2760,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 105153,
+  "peak_disk_mb": 106439,
+  "min_disk_free_mb": 139667,
+  "setup_min": 0.17,
+  "story": "palworld-side-by-side-update-dec-15-steam-news",
+  "job_sha": "b71df15f38ed92e7dca97d4db7f771c4e88d0c34",
+  "dispatches": 1,
+  "sound": "trailer",
+  "footage": true
  }
 ]
