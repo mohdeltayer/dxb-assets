@@ -1,6 +1,6 @@
 {
  "name": "game-awards-buildup-voice-test",
- "out": "cards/2026-12/game-awards-buildup-voice-test-reel-v3.mp4",
+ "out": "cards/2026-12/game-awards-buildup-voice-test-reel-v4.mp4",
  "verdict": "pass",
  "warnings": [
   {
@@ -159,8 +159,8 @@
    "why": "3.9 s of 4.2 s: shot 7 lengthened by 0.36 s"
   }
  ],
- "job_to_pass_min": 11.8,
- "at": "2026-12-05T17:27:38Z",
+ "job_to_pass_min": 11.5,
+ "at": "2026-12-05T17:44:14Z",
  "findings": [],
  "notes": [
   "length 25.6 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
@@ -169,8 +169,8 @@
   "render_job: lifeless: {\"score\": 17.6, \"still_share\": 0.168, \"longest_still\": 2.4, \"cuts_per_10s\": 4.29, \"held_under_text\": 0.0, \"secs\": 28.0, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
  ],
  "autofixed": [],
- "job_sha": "e046a1ef9d7a11900518fe9a5aa29dc46cca3e59",
- "dispatches": 4,
+ "job_sha": "e0a66107c9bfe0011305cabbe1f50e0148f910d6",
+ "dispatches": 5,
  "source_summary": {
   "min_height": 1080,
   "max_zoom": 2.0,
@@ -190,12 +190,11 @@
  "stage_minutes": {
   "queue": 0.03,
   "setup": 0.15,
-  "fetch": 0.29,
-  "shots": 1.24,
-  "checks": 3.48,
-  "render": 4.83,
-  "after": 0.85,
-  "upload": 0.2,
+  "fetch": 0.3,
+  "shots": 1.33,
+  "checks": 3.62,
+  "render": 4.65,
+  "after": 0.78,
   "job": 10.7
  }
 }

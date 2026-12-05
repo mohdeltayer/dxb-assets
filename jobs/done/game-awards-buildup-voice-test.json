@@ -6,7 +6,7 @@
  "skin": "house",
  "built_by": "production-1",
  "render_lane": "server",
- "out": "cards/2026-12/game-awards-buildup-voice-test-reel-v3.mp4",
+ "out": "cards/2026-12/game-awards-buildup-voice-test-reel-v4.mp4",
  "footage": [
   {
    "file": "gta6-launch-master.mp4",
@@ -27,8 +27,8 @@
    "seconds": 90
   },
   {
-   "file": "tga-voice-pad.mp3",
-   "repo": "live/2026-12-05/voice/tga-buildup-hmida-pad18.mp3",
+   "file": "tga-voice-aligned.mp3",
+   "repo": "live/2026-12-05/voice/tga-buildup-hmida-aligned.mp3",
    "kind": "voice"
   }
  ],
@@ -224,7 +224,7 @@
  "audio_split": false,
  "bed_reason": "stand-in footage from four games' trailers under one voice track: no single trailer stretch fits, so our bed runs under the voice",
  "voice_open": {
-  "file": "tga-voice-pad.mp3",
+  "file": "tga-voice-aligned.mp3",
   "duck_db": 18
  },
  "opener": {
@@ -255,7 +255,7 @@
  "sound": "neon",
  "autofix": false,
  "rerender": {
-  "reason": "wrong_subject",
-  "note": "v2: the server moved shot 7 to GTA VI footage under a NAKWON credit; shot pinned to that GTA VI moment and its credit fixed"
+  "reason": "unclear_text",
+  "note": "v3: text ran 1 to 5 s behind the voice (Mohammad: the sound and the text are not aligned); same picture, voice re-cut so each sentence starts as its line appears: 2.6, 7.1, 10.6, 16.1, 20.6, 23.9 s"
  }
 }
