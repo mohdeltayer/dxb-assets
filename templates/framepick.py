@@ -240,6 +240,20 @@ def _cut(box, win, sides='lrtb'):
             ('t' in sides and t < y0 - EDGE < b) or ('b' in sides and t < y1 + EDGE < b))
 
 
+TOUCH = 0.012            # the cover: a figure box this close to an edge of the window runs past it (boxes stop at the image)
+
+
+def _touch(box, win, sides='lrtb'):
+    """True when `box` reaches an edge of `win` on any of `sides`. Detector boxes stop at the picture's own edge, so a body
+    running off the bottom never "crosses" it; on the cover reaching the edge is being cut (the PUBG hand, 5 Dec 2026)."""
+    l, t, r, b = box
+    x0, y0, x1, y1 = win
+    if r <= x0 or l >= x1 or b <= y0 or t >= y1:
+        return False
+    return (('l' in sides and l <= x0 + TOUCH) or ('r' in sides and r >= x1 - TOUCH) or
+            ('t' in sides and t <= y0 + TOUCH) or ('b' in sides and b >= y1 - TOUCH))
+
+
 def _under(box, win, mask):
     """Share of `box` (image coordinates) that lands under our text in `mask` (L image of the output frame)."""
     if mask is None:
@@ -377,12 +391,12 @@ def judge(path, win=(0.0, 0.0, 1.0, 1.0), mask=None, sides='lrtb', text=True, st
     elif subject and flat > FLAT_MAX_SUBJECT:
         why.append(f'mostly empty ({flat:.0%})')
     if face:
-        if _cut(face, win, sides if proxy else 'lrtb'):
+        if _cut(face, win, sides if proxy else 'lrtb') or (cover and _touch(face, win)):
             why.append('face cut by the edge')
         elif _under(face, win, mask) > (COVER_UNDER_FACE if cover else UNDER_FACE):
             why.append('face under our text')
     if fig:
-        if _cut(fig, win, ('lrt' if face else 'lrtb') if cover else sides):   # the cover: the subject whole (5 Dec, 2)
+        if (_touch(fig, win, 'lrt' if face else 'lrtb') if cover else _cut(fig, win, sides)):   # cover: whole (5 Dec, 2)
             why.append('figure cut by the edge')
         elif _under(fig if strict else (fig[0], fig[1], fig[2], fig[1] + (fig[3] - fig[1]) * 0.6), win, mask) > \
                 (COVER_UNDER_FIGURE if cover else UNDER_FIGURE):
