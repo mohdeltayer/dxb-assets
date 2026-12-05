@@ -1,6 +1,6 @@
 {
  "name": "marvels-iron-man-marvel-games-definitive-game",
- "out": "cards/2026-12/marvels-iron-man-marvel-games-definitive-game-reel-v1.mp4",
+ "out": "cards/2026-12/marvels-iron-man-marvel-games-definitive-game-reel-v2.mp4",
  "verdict": "pass",
  "warnings": [
   {
@@ -20,56 +20,56 @@
    "detail": "KeyError: 'lines'"
   },
   {
+   "stage": "inside the file",
+   "detail": "shot 6: 136.2 -> 135.53 s (file 140.00 s)"
+  },
+  {
    "stage": "pace",
    "detail": "pace: nothing changes for 4.4 s at 3.6, 5.0 s at 11.4, 4.3 s at 16.7, 4.1 s at 23.9 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
+  },
+  {
+   "stage": "smear",
+   "detail": "ValueError: /home/runner/actions-runner/_work/dxb-assets/dxb-assets/cards/2026-12/marvels-iron-man-marvel-games-definitive-game-reel-v2.mp4: blocky smear at 14.43 to 15.60 s (peak 37.5); look at the frames, then re-fetch the source or pass block_ok=[[t0, t1, reason]]"
   }
  ],
  "ladder": [
   {
    "kind": "picture",
-   "slot": 0,
-   "step": "frames",
-   "why": "moved to marvels-iron-man-reveal-ign-1080-from25.mp4 at 77.54 s (face cut by the edge)"
-  },
-  {
-   "kind": "picture",
-   "slot": 1,
-   "step": "frames",
-   "why": "moved to marvels-iron-man-reveal-ign-1080-from25.mp4 at 100.4 s (soft or blurred (3.8); too dark)"
+   "slot": 5,
+   "step": "a",
+   "why": "marvels-iron-man-reveal-ign-1080-from25.mp4 at 122.89 s: moved off a repeated moment (respread)"
   },
   {
    "kind": "picture",
    "slot": 3,
    "step": "frames",
-   "why": "moved to marvels-iron-man-reveal-ign-1080-from25.mp4 at 67.03 s (no clear subject (85% empty); soft or blurred (2.4))"
+   "why": "moved to marvels-iron-man-reveal-ign-1080-from25.mp4 at 117.08 s (soft or blurred (3.4); too dark)"
+  },
+  {
+   "kind": "picture",
+   "slot": 5,
+   "step": "frames",
+   "why": "moved to marvels-iron-man-reveal-ign-1080-from25.mp4 at 128.2 s (soft or blurred (2.9))"
   },
   {
    "kind": "hook",
    "slot": 0,
    "step": "a",
-   "why": "another stretch of the same file: library stretch at 107.72 s (opener 51.8 s was used by marvels-iron-man-everything-we-know-ea at 51.8 s within 14 days)"
+   "why": "another stretch of the same file: library stretch at 62.0 s (opener 51.8 s was used by marvels-iron-man-everything-we-know-ea at 51.8 s within 14 days)"
   }
  ],
- "job_to_pass_min": 13.1,
- "at": "2026-12-05T15:16:22Z",
+ "job_to_pass_min": 12.9,
+ "at": "2026-12-05T15:31:11Z",
  "findings": [],
  "notes": [
   "length 28.0 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
   "pace: nothing changes for 4.4 s at 3.6, 5.0 s at 11.4, 4.3 s at 16.7, 4.1 s at 23.9 (change every 4 s)",
   "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
-  "render_job: lifeless: {\"score\": 12.8, \"still_share\": 0.135, \"longest_still\": 1.6, \"cuts_per_10s\": 5.26, \"held_under_text\": 0.007, \"secs\": 30.4, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+  "render_job: lifeless: {\"score\": 10.8, \"still_share\": 0.089, \"longest_still\": 1.6, \"cuts_per_10s\": 8.55, \"held_under_text\": 0.007, \"secs\": 30.4, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
  ],
- "autofixed": [
-  {
-   "where": "spoken",
-   "rule": "text",
-   "what": "names not in names-ar written in Latin: Haluk Mentes, Motive",
-   "before": "تطمح Marvel Games إلى أن تكون Marvel's Iron Man لعبة Iron Man المثالية، بحسب مديرها العام هالوك منتس (Haluk Mentes). وقال إن اللعبة تُبرز الجانب الإنساني في توني ستارك بكل عيوبه، وتمنح اللاعب في الوقت نفسه قوة البطل المدرّع كاملة. وأضاف أن استوديو موتيف (Motive) وإلكترونيك آرتس صنعتا مغامرة أصلية بالكامل.",
-   "after": "تطمح Marvel Games إلى أن تكون Marvel's Iron Man لعبة Iron Man المثالية، بحسب مديرها العام Haluk Mentes. وقال إن اللعبة تُبرز الجانب الإنساني في توني ستارك بكل عيوبه، وتمنح اللاعب في الوقت نفسه قوة البطل المدرّع كاملة. وأضاف أن استوديو Motive وإلكترونيك آرتس صنعتا مغامرة أصلية بالكامل."
-  }
- ],
- "job_sha": "e6c3422038523338b1d3f9e8047e5a2095e08157",
- "dispatches": 2,
+ "autofixed": [],
+ "job_sha": "c9402776f138a65a98c56aadd8f345b7ae84d635",
+ "dispatches": 3,
  "source_summary": {
   "min_height": 1080,
   "max_zoom": 1.78,
@@ -87,142 +87,13 @@
  "shot_read": null,
  "job_path": "jobs/done/marvels-iron-man-marvel-games-definitive-game.json",
  "stage_minutes": {
-  "queue": 0.02,
+  "queue": 0.03,
   "setup": 0.13,
-  "fetch": 1.92,
+  "fetch": 1.9,
   "shots": 3.1,
-  "checks": 2.17,
-  "render": 3.83,
-  "after": 0.8,
-  "upload": 0.1,
-  "job": 11.83
- },
- "job_after_autofix": {
-  "name": "marvels-iron-man-marvel-games-definitive-game",
-  "story": "2026-12-06-marvels-iron-man-marvel-games-definitive-game",
-  "kind_news": "reveal",
-  "built_by": "production-1",
-  "render_lane": "server",
-  "out": "cards/2026-12/marvels-iron-man-marvel-games-definitive-game-reel-v1.mp4",
-  "split_fallback": "ladder",
-  "footage": [
-   {
-    "file": "marvels-iron-man-reveal-ign-1080-from25.mp4",
-    "url": "https://assets.ign.com/videos/mediaconvert/2026/12/02/3840/a83e69d1-3bb7-4a9f-9762-21f139ac5d38-1796251631.mp4",
-    "referer": "https://www.ign.com/",
-    "game": "Marvel's Iron Man",
-    "stream": true,
-    "start": 25.0,
-    "seconds": 140,
-    "scale": 1080
-   }
-  ],
-  "shots": [
-   [
-    "marvels-iron-man-reveal-ign-1080-from25.mp4",
-    62.0,
-    3.8,
-    null
-   ],
-   [
-    "marvels-iron-man-reveal-ign-1080-from25.mp4",
-    108.5,
-    2.8,
-    null
-   ],
-   [
-    "marvels-iron-man-reveal-ign-1080-from25.mp4",
-    114.0,
-    2.8,
-    null
-   ],
-   [
-    "marvels-iron-man-reveal-ign-1080-from25.mp4",
-    57.0,
-    2.8,
-    null
-   ],
-   [
-    "marvels-iron-man-reveal-ign-1080-from25.mp4",
-    72.9,
-    2.8,
-    null
-   ],
-   [
-    "marvels-iron-man-reveal-ign-1080-from25.mp4",
-    127.0,
-    2.8,
-    null
-   ],
-   [
-    "marvels-iron-man-reveal-ign-1080-from25.mp4",
-    132.5,
-    2.8,
-    null
-   ]
-  ],
-  "spoken": "تطمح Marvel Games إلى أن تكون Marvel's Iron Man لعبة Iron Man المثالية، بحسب مديرها العام Haluk Mentes. وقال إن اللعبة تُبرز الجانب الإنساني في توني ستارك بكل عيوبه، وتمنح اللاعب في الوقت نفسه قوة البطل المدرّع كاملة. وأضاف أن استوديو Motive وإلكترونيك آرتس صنعتا مغامرة أصلية بالكامل.",
-  "headline": "تريد Marvel Games\nلعبة Iron Man المثالية",
-  "opener_hook": "تريد Marvel Games لعبة Iron Man المثالية",
-  "label": "رسمي",
-  "game": "Marvel's Iron Man",
-  "game_short": "Iron Man",
-  "genre": [
-   "action"
-  ],
-  "texts": {
-   "instagram": "تطمح Marvel Games إلى لعبة Iron Man المثالية\n\nقال هالوك منتس (Haluk Mentes)، المدير العام لـ Marvel Games، في بيان الإعلان عن Marvel's Iron Man: «يحتل Iron Man مكانة محورية في قصص Marvel الحديثة، ونطمح منذ زمن في Marvel Games إلى صنع لعبة Iron Man المثالية: لعبة تُبرز الجانب الإنساني في توني ستارك بكل عيوبه، وتمنح في الوقت نفسه متعة القوة الكاملة للبطل المدرّع».\n\nوأضاف أن استوديو موتيف (Motive) وإلكترونيك آرتس (EA) صنعتا مغامرة أصلية بالكامل.\n\nوقال المنتج التنفيذي في موتيف أوليفييه برو (Olivier Proulx) إن هدف الاستوديو منذ البداية كان صنع «تجربة Iron Man المثلى التي طالما حلم بها المعجبون».\n\nستصدر اللعبة في 2027 على PS5 وXbox Series X|S وPC.\n\nاللقطات من العرض الرسمي للعبة.\n\nالمصدر: بيان إلكترونيك آرتس (EA)، 3 ديسمبر.\n\n#ألعاب #أخبار_الألعاب #IronMan #Marvel",
-   "x": "تطمح Marvel Games إلى «لعبة Iron Man المثالية» تُبرز الجانب الإنساني في توني ستارك بكل عيوبه، بحسب مديرها العام هالوك منتس (Haluk Mentes).",
-   "threads": "تطمح Marvel Games إلى «لعبة Iron Man المثالية» تُبرز الجانب الإنساني في توني ستارك بكل عيوبه، بحسب مديرها العام هالوك منتس (Haluk Mentes).\n\nالمصدر: بيان إلكترونيك آرتس (EA)"
-  },
-  "credits": [
-   [
-    0,
-    6,
-    "المصدر: بيان إلكترونيك آرتس · اللقطات: العرض الرسمي",
-    {
-     "size": 38,
-     "band": true
-    }
-   ]
-  ],
-  "source": "إلكترونيك آرتس",
-  "date": "6 Dec 2026",
-  "theme": "cold",
-  "template": "trailer",
-  "skin": "house",
-  "cut": false,
-  "track": "bed",
-  "audio_split": false,
-  "bed_reason": "the reveal trailer's sound is effects-led (music 9.3% of the stretch, music stem not clean, measured 5 Dec 13:23Z); same as piece 2",
-  "platforms": [
-   "PS5",
-   "Xbox Series X|S",
-   "PC"
-  ],
-  "opener": {
-   "auto": true
-  },
-  "angle": {
-   "hook": "Marvel Games wants this to be the definitive Iron Man game, about Tony Stark's flawed human side",
-   "why_now": "Piece 3 of the big story: the notable statement from the 3 Dec announcement",
-   "what_it_means_here": "What kind of Iron Man game Marvel and Motive say they are making",
-   "payoff": "An all-original adventure, 2027"
-  },
-  "names_to_review": [
-   "Haluk Mentes",
-   "Marvel Games",
-   "Motive"
-  ],
-  "sensitive": "none",
-  "reel_check": {
-   "source read and first report noted": "yes: press release quote read 5 Dec 15:10Z",
-   "not already posted (ledger find)": "yes: piece 3 of the big story, a different angle (the statement)",
-   "angle before lines": "yes",
-   "INTERVIEW": "who: Haluk Mentes, General Manager, Marvel Games; where: the announcement press release; tidbits as attributed paraphrase",
-   "verb first and tense": "yes",
-   "household names on screen": "إلكترونيك آرتس Arabic only on screen",
-   "sensitive": "yes: nothing sensitive"
-  }
+  "checks": 2.15,
+  "render": 4.26,
+  "after": 0.9,
+  "job": 12.32
  }
 }
