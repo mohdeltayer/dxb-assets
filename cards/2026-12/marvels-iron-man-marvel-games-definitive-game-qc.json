@@ -1,8 +1,12 @@
 {
  "name": "marvels-iron-man-marvel-games-definitive-game",
- "out": "cards/2026-12/marvels-iron-man-marvel-games-definitive-game-reel-v2.mp4",
+ "out": "cards/2026-12/marvels-iron-man-marvel-games-definitive-game-reel-v3.mp4",
  "verdict": "pass",
  "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "layout: showcase needs its reason (showcase_reason, five words or more) naming one of the two cases: the trailer itself is the news (\"the news is the trailer: Rockstar's Trailer 3\"), or the source fails the quality gate enlarged and no better copy exists (\"720p only: IGN, publisher site, Steam checked\"); never a bare true"
+  },
   {
    "stage": "build gate",
    "detail": "reel_check has 7 answers; at least 8 lines of reel-check.md"
@@ -12,64 +16,75 @@
    "detail": "no official footage found for Marvel Games, Haluk Mentes: those blocks keep the story's footage"
   },
   {
-   "stage": "shot scan",
-   "detail": "footage scan stopped at its cap (180 s); shots as written, automatic slots from the footage library or evenly spaced"
+   "stage": "shot gate",
+   "detail": "shot 0 (marvels-iron-man-reveal-ign-1080-from25.mp4 61.00 s): crosses the trailer's scene cut at 62.95 s (shot 61.00 to 64.80 s; up to the cut it holds 1.91 s); nearest clean start 63.75 s for the same 3.80 s shot_timing",
+   "shot": 0
+  },
+  {
+   "stage": "shot gate",
+   "detail": "shot 3 (marvels-iron-man-reveal-ign-1080-from25.mp4 117.40 s): crosses the trailer's scene cut at 118.95 s (shot 117.40 to 121.80 s; up to the cut it holds 1.51 s); no clean start of 4.40 s within 12 s: pick another stretch or shorten the shot shot_timing",
+   "shot": 3
+  },
+  {
+   "stage": "shot gate",
+   "detail": "shot 4 (marvels-iron-man-reveal-ign-1080-from25.mp4 105.00 s): crosses the trailer's scene cut at 106.57 s (shot 105.00 to 108.00 s; up to the cut it holds 1.53 s); nearest clean start 106.25 s for the same 3.00 s shot_timing",
+   "shot": 4
   },
   {
    "stage": "reading fix",
    "detail": "KeyError: 'lines'"
   },
   {
-   "stage": "inside the file",
-   "detail": "shot 6: 136.2 -> 135.53 s (file 140.00 s)"
+   "stage": "showcase",
+   "detail": "showcase needs its reason (showcase_reason, five words or more) naming one of the two cases: the trailer itself is the news (\"the news is the trailer: Rockstar's Trailer 3\"), or the source fails the quality gate enlarged and no better copy exists (\"720p only: IGN, publisher site, Steam checked\"); never a bare true; the server named the reason itself: the source fails the quality gate in a full-frame crop (picture ladder step b, set by the server)"
   },
   {
    "stage": "pace",
-   "detail": "pace: nothing changes for 4.4 s at 3.6, 5.0 s at 11.4, 4.3 s at 16.7, 4.1 s at 23.9 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
+   "detail": "pace: nothing changes for 4.4 s at 3.6, 5.0 s at 12.1, 4.3 s at 17.4, 4.1 s at 25.7 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
   },
   {
    "stage": "smear",
-   "detail": "ValueError: /home/runner/actions-runner/_work/dxb-assets/dxb-assets/cards/2026-12/marvels-iron-man-marvel-games-definitive-game-reel-v2.mp4: blocky smear at 14.43 to 15.60 s (peak 37.5); look at the frames, then re-fetch the source or pass block_ok=[[t0, t1, reason]]"
+   "detail": "ValueError: /home/runner/actions-runner/_work/dxb-assets/dxb-assets/cards/2026-12/marvels-iron-man-marvel-games-definitive-game-reel-v3.mp4: blocky smear at 14.83 to 15.30 s (peak 34.7); look at the frames, then re-fetch the source or pass block_ok=[[t0, t1, reason]]"
   }
  ],
  "ladder": [
   {
    "kind": "picture",
-   "slot": 5,
+   "slot": 0,
    "step": "a",
-   "why": "marvels-iron-man-reveal-ign-1080-from25.mp4 at 122.89 s: moved off a repeated moment (respread)"
+   "why": "cut: kept as a crop, check waived"
   },
   {
    "kind": "picture",
    "slot": 3,
-   "step": "frames",
-   "why": "moved to marvels-iron-man-reveal-ign-1080-from25.mp4 at 117.08 s (soft or blurred (3.4); too dark)"
+   "step": "a",
+   "why": "cut: kept as a crop, check waived"
   },
   {
    "kind": "picture",
-   "slot": 5,
-   "step": "frames",
-   "why": "moved to marvels-iron-man-reveal-ign-1080-from25.mp4 at 128.2 s (soft or blurred (2.9))"
+   "slot": 4,
+   "step": "a",
+   "why": "cut: kept as a crop, check waived"
   },
   {
-   "kind": "hook",
+   "kind": "picture",
    "slot": 0,
-   "step": "a",
-   "why": "another stretch of the same file: library stretch at 62.0 s (opener 51.8 s was used by marvels-iron-man-everything-we-know-ea at 51.8 s within 14 days)"
+   "step": "frames",
+   "why": "moved to marvels-iron-man-reveal-ign-1080-from25.mp4 at 77.54 s (face cut by the edge)"
   }
  ],
- "job_to_pass_min": 12.9,
- "at": "2026-12-05T15:31:11Z",
+ "job_to_pass_min": 11.6,
+ "at": "2026-12-05T15:45:23Z",
  "findings": [],
  "notes": [
-  "length 28.0 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
-  "pace: nothing changes for 4.4 s at 3.6, 5.0 s at 11.4, 4.3 s at 16.7, 4.1 s at 23.9 (change every 4 s)",
+  "length 29.9 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "pace: nothing changes for 4.4 s at 3.6, 5.0 s at 12.1, 4.3 s at 17.4, 4.1 s at 25.7 (change every 4 s)",
   "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
-  "render_job: lifeless: {\"score\": 10.8, \"still_share\": 0.089, \"longest_still\": 1.6, \"cuts_per_10s\": 8.55, \"held_under_text\": 0.007, \"secs\": 30.4, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+  "render_job: lifeless: {\"score\": 13.6, \"still_share\": 0.152, \"longest_still\": 1.6, \"cuts_per_10s\": 5.26, \"held_under_text\": 0.009, \"secs\": 32.3, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
  ],
  "autofixed": [],
- "job_sha": "c9402776f138a65a98c56aadd8f345b7ae84d635",
- "dispatches": 3,
+ "job_sha": "18da12375d5abda94882111fa127c7d53383abc9",
+ "dispatches": 4,
  "source_summary": {
   "min_height": 1080,
   "max_zoom": 1.78,
@@ -88,13 +103,12 @@
  "job_path": "jobs/done/marvels-iron-man-marvel-games-definitive-game.json",
  "stage_minutes": {
   "queue": 0.03,
-  "setup": 0.13,
-  "fetch": 1.9,
-  "shots": 3.1,
-  "checks": 2.15,
-  "render": 4.26,
-  "after": 0.9,
-  "upload": 0.12,
-  "job": 12.32
+  "setup": 0.15,
+  "fetch": 1.87,
+  "shots": 1.09,
+  "checks": 2.98,
+  "render": 4.13,
+  "after": 0.84,
+  "job": 10.92
  }
 }
