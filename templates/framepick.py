@@ -396,7 +396,9 @@ def judge(path, win=(0.0, 0.0, 1.0, 1.0), mask=None, sides='lrtb', text=True, st
         elif _under(face, win, mask) > (COVER_UNDER_FACE if cover else UNDER_FACE):
             why.append('face under our text')
     if fig:
-        if (_touch(fig, win, 'lrt' if face else 'lrtb') if cover else _cut(fig, win, sides)):   # cover: whole (5 Dec, 2)
+        if (_touch(fig, win, ('t' if cover == 'half' else 'lrt') if face else 'lrtb') if cover
+                else _cut(fig, win, sides)):        # the cover: whole (5 Dec, 2); a split half is 540 px wide, so a
+                                                    # figure with its face whole may run off the half's sides
             why.append('figure cut by the edge')
         elif _under(fig if strict else (fig[0], fig[1], fig[2], fig[1] + (fig[3] - fig[1]) * 0.6), win, mask) > \
                 (COVER_UNDER_FIGURE if cover else UNDER_FIGURE):
@@ -656,7 +658,8 @@ def keyart(job, folder, game=None):
     for app in apps[:2]:
         for kind in ('library_600x900_2x.jpg', 'library_hero.jpg'):
             add(fetch(f'https://cdn.akamai.steamstatic.com/steam/apps/{app}/{kind}', os.path.join(folder, 'art')))
-    pages = [job.get('footage_source')] if game is None else []
+    pages = [job.get('footage_source')] if game is None or game_key(game) == game_key(job.get('game') or '') or \
+        game_key(job.get('game_short') or '') in game_key(game) else []
     pages += [it.get('page') for it in items if it.get('page')]
     for pg in pages:
         if pg and any(h in pg for h in OFFICIAL_PAGES) and not pg.startswith('steam:'):

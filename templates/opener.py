@@ -500,6 +500,7 @@ def _probe(video):
     return v, a
 
 
+SPLIT_CANDS = 6         # frames judged per game for a split half (hero, catalogue and spread frames come first)
 SPLIT_GAP = 8           # the divider between the two halves of a split cover, in the ground colour (5 Dec 2026, rule 5)
 VIDEO_EXT = ('.mp4', '.mov', '.mkv', '.webm', '.m4v')
 
@@ -539,14 +540,13 @@ def split_cover(job, games, picks, cands, mask, box, upath, tmp, place, rank, se
     chosen = []
     for side, (game, files) in enumerate(games):
         best = None
-        for _, sh, full in cands:
-            if sh[0] not in files:
-                continue
+        mine = [c for c in cands if c[1][0] in files][:SPLIT_CANDS]   # render time: the first few of each game's frames
+        for _, sh, full in mine:
             full = FP.unbar(full)
             iw, ih = Image.open(full).size
             ww = min(1.0, ih * hw / H / iw)
-            fo, v = (FP.best_window(full, ww, halves[side], 0.5, steps=11, strict=True, cover=True) if ww < 1.0 else
-                     (0.5, FP.judge(full, (0, 0, 1, 1), halves[side], strict=True, cover=True)))
+            fo, v = (FP.best_window(full, ww, halves[side], 0.5, steps=7, strict=True, cover='half') if ww < 1.0 else
+                     (0.5, FP.judge(full, (0, 0, 1, 1), halves[side], strict=True, cover='half')))
             key = (v['ok'], {'face': 2, 'figure': 1}.get(v.get('subject'), 0), min(v.get('sharp', 0), 12), v['score'])
             if best is None or key > best[0]:
                 best = (key, full, fo, v, sh)
@@ -680,7 +680,10 @@ def build(job, upath, video, resolved=None):
             im_.crop((x_, y_, x_ + W, y_ + H)).save(fr_)
             return fr_
 
-        for n, (i, sh, full) in enumerate(cands):
+        games = cover_games(job, upath)             # rule 5 (5 Dec 2026): a story about two games shows both; tried
+        split = (split_cover(job, games[:2], picks, cands, mask, box, upath, tmp, place, None, secs)   # first, so a
+                 if len(games) >= 2 else None)      # split never pays for the single-cover search too
+        for n, (i, sh, full) in enumerate([] if split else cands):
             ours = sh[0] == '__reel__'             # a still of our own Reel: our text in it is not source text
             if not ours:
                 full = FP.unbar(full)               # rule 4 (5 Dec 2026): black bars off before scoring
@@ -703,7 +706,7 @@ def build(job, upath, video, resolved=None):
             picks.append((n, sh, focus, mean, spread, v, full, ww))
             if not FP.budget_left():
                 break
-            if v['ok'] and v.get('subject') == 'face' and mv[0] and readable(mean, spread) and len(cover_games(job, upath)) < 2:
+            if v['ok'] and v.get('subject') == 'face' and mv[0] and readable(mean, spread):
                 break                               # a front face that reads and starts a calm shot: nothing ranks higher
         rank = lambda p: (p[5].get('rules_ok', p[5]['ok']),   # key art whose face clears the hook ranks first
                           not any(w.startswith('soft or blurred') for w in p[5]['why']),   # never blurred (5 Dec)
@@ -712,12 +715,8 @@ def build(job, upath, video, resolved=None):
                           {'face': 2, 'figure': 1}.get(p[5].get('subject'), 0),   # a character first (20:30, 5)
                           bool(p[5].get('motion', (False,))[0]),   # and the start of a calm shot (5 Dec, 7)
                           readable(p[3], p[4]), min(p[5].get('sharp', 0), 12), p[5]['score'], -abs(p[3] - 90))
-        games = cover_games(job, upath)
-        split = None
-        if len(games) >= 2:                         # rule 5 (5 Dec 2026): a story about two games shows both
-            split = split_cover(job, games[:2], picks, cands, mask, box, upath, tmp, place, rank, secs)
-            if split:
-                picks.append(split)
+        if split:
+            picks.append(split)
         if not split and not any(p[5]['ok'] for p in picks):   # rule 6: no frame passes, the official key art
             for k_, art in enumerate(FP.keyart(job, upath)[:4]):
                 art = FP.unbar(art)
