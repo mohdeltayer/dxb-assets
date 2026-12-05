@@ -541,6 +541,18 @@ def build(job, upath, video, resolved=None):
                             os.path.join(upath, hero[0]), '-frames:v', '1', full], capture_output=True)
             if os.path.exists(full):
                 cands.append((-10, [hero[0], float(hero[1]), secs, 0.5], full))
+        try:                                        # the prepared catalogue's face and figure scenes (5 Dec 2026)
+            import catalogue as CAT
+            for k_, (cf, ct) in enumerate(CAT.cover_moments(job, limit=4)):
+                if not os.path.exists(os.path.join(upath, cf)):
+                    continue
+                full = f'{tmp}/cat{k_}.png'
+                subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-y', '-ss', f'{ct:.2f}', '-i',
+                                os.path.join(upath, cf), '-frames:v', '1', full], capture_output=True)
+                if os.path.exists(full):
+                    cands.append((50 + k_, [cf, ct, secs, 0.5], full))
+        except Exception as e:                      # never a failure: the cover works as before without it
+            print(f'opener: catalogue: {e}', flush=True)
         # the whole trailer, not its opening seconds (Mohammad, 4 Dec 2026 evening: Wild Wild Eden's trailer shows a red
         # dinosaur, a giant bird and a rider; its cover was an empty cave): frames spread over every footage file
         vids = [it['file'] for it in job.get('footage') or [] if str(it.get('file', '')).lower().endswith(
@@ -564,7 +576,7 @@ def build(job, upath, video, resolved=None):
         for i, sh in enumerate(shots[:6]):
             src = os.path.abspath(video) if sh[0] == '__reel__' else os.path.join(upath, sh[0])
             still = src.lower().endswith(('.jpg', '.jpeg', '.png', '.webp'))
-            if len(cands) >= 10 + 2 * SPREAD:       # the shots' own frames and the spread across the trailer
+            if len(cands) >= 14 + 2 * SPREAD:       # the shots' own frames and the spread across the trailer
                 break
             for dt in ((0.0,) if still else (0.5, 1.5, 3.0) if sh[0] != '__reel__' else (0.0,)):
                 if not still and sh[1] is not None and len(sh) > 2 and dt > float(sh[2] or 0) - 0.2:

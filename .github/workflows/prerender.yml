@@ -40,7 +40,7 @@ on:
         required: false
         default: ''
       mode:
-        description: 'footage: the official footage of `source` (job entries, size, bitrate, letterbox, decode check; adv-20261117-server-speed-for-p2 B); text: the build gate and the text check, the server fixes applied and listed (every error in one pass, 10 to 20 s, no footage, no local Python needed); shots: text check and the clean stretches of every footage file (shots.json); full: text and footage checks'
+        description: 'footage: the official footage of `source` (job entries, size, bitrate, letterbox, decode check; adv-20261117-server-speed-for-p2 B); text: the build gate and the text check, the server fixes applied and listed (every error in one pass, 10 to 20 s, no footage, no local Python needed); shots: text check and the clean stretches of every footage file (shots.json); full: text and footage checks; catalogue: the prepared catalogue matches, cover moments and crop per shot (server only)'
         required: false
         default: 'full'
       wait:
@@ -194,6 +194,12 @@ jobs:
           # without the Dubai font it runs the font-free rules and says the drawn checks were not run
           # the server's own fixes first (adv-20261117-gates-fix-not-refuse B), on this run's copy of the job; the render
           # applies the same ones, so they are listed as FIXED, never as refusals
+          if [ "$MODE" = "catalogue" ]; then   # what the prepared catalogue gives this job (5 Dec 2026): the matched
+            python templates/catalogue.py list | tail -n 40          # assets, cover moments and crop per shot; no footage
+            python templates/catalogue.py job "$PRERENDER_JOB" | tee "$RUNNER_TEMP/catalogue.txt"
+            { echo "### Prepared catalogue"; echo '```'; cat "$RUNNER_TEMP/catalogue.txt"; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
           export AUTOFIX_JSON="$RUNNER_TEMP/autofix.json" AUTOFIX_JOB="$PRERENDER_JOB"
           python templates/render_job.py text "$PRERENDER_JOB" --fix --json "$RUNNER_TEMP/text.json" || { echo "TEXT CHECK FAILED (above)"; rc=1; }
           if [ -f "$RUNNER_TEMP/text.json" ]; then
@@ -323,6 +329,12 @@ jobs:
           # without the Dubai font it runs the font-free rules and says the drawn checks were not run
           # the server's own fixes first (adv-20261117-gates-fix-not-refuse B), on this run's copy of the job; the render
           # applies the same ones, so they are listed as FIXED, never as refusals
+          if [ "$MODE" = "catalogue" ]; then   # what the prepared catalogue gives this job (5 Dec 2026): the matched
+            python templates/catalogue.py list | tail -n 40          # assets, cover moments and crop per shot; no footage
+            python templates/catalogue.py job "$PRERENDER_JOB" | tee "$RUNNER_TEMP/catalogue.txt"
+            { echo "### Prepared catalogue"; echo '```'; cat "$RUNNER_TEMP/catalogue.txt"; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
           export AUTOFIX_JSON="$RUNNER_TEMP/autofix.json" AUTOFIX_JOB="$PRERENDER_JOB"
           python templates/render_job.py text "$PRERENDER_JOB" --fix --json "$RUNNER_TEMP/text.json" || { echo "TEXT CHECK FAILED (above)"; rc=1; }
           if [ -f "$RUNNER_TEMP/text.json" ]; then

@@ -1455,7 +1455,13 @@ def hero_first(job):
     cands = []
     moments = [float(sh[1]) + float(sh[2]) * 0.5 for sh in shots[:8]   # the story's own shots first (Iron Man, 5 Dec:
                if isinstance(sh, list) and sh[0] == f and isinstance(sh[1], (int, float))]   # Tony Stark at 19.1 s)
-    moments = moments[:5] + [dur * (0.06 + 0.78 * k / 5) for k in range(6)]   # 11 frames at most (render time)
+    try:                                       # the prepared catalogue's face and figure scenes first (5 Dec 2026)
+        import catalogue as CAT
+        cat = [t for cf, t in CAT.cover_moments(job) if cf == f][:4]
+    except Exception as e:                     # never a failure: the render works as before without it
+        print(f'render_job: catalogue: {e}', flush=True)
+        cat = []
+    moments = cat + moments[:5 - min(2, len(cat))] + [dur * (0.06 + 0.78 * k / 5) for k in range(6 - min(4, len(cat)))]
     for k, t in enumerate(moments):
         p = FP.video_frame(src, t, os.path.join(tmp, f'c{k}.png'), width=1280)
         if p:
@@ -1507,6 +1513,17 @@ def hero_crop(job):
             full_idx.append(i)
             out.append(f'shot {i}: full (time)')
             continue
+        try:                                   # the prepared catalogue knows this scene's subject and its text: a clean
+            import catalogue as CAT            # scene takes its focus without a detector pass (5 Dec 2026)
+            hint = CAT.crop_hint(job, sh[0], float(sh[1]), float(sh[2]), HERO_SHARE)
+        except Exception as e:
+            print(f'render_job: catalogue: {e}', flush=True)
+            hint = None
+        if hint and hint.get('focus') is not None and not set(hint['flags']) & {'text', 'cut_text', 'profile'}:
+            sh[3:] = [hint['focus']]
+            cat_n = job.setdefault('_cat_crop', [])
+            cat_n.append(i)
+            continue
         frames = []
         for t in (float(sh[1]) + float(sh[2]) * 0.5,):
             n += 1
@@ -1537,6 +1554,10 @@ def hero_crop(job):
     shutil.rmtree(tmp, ignore_errors=True)
     job['hero_full'] = full_idx
     full = len(full_idx)
+    if job.get('_cat_crop'):
+        print(f"render_job: catalogue: {len(job['_cat_crop'])} shot(s) cropped from the prepared catalogue's subject "
+              f"(shots {', '.join(str(k) for k in job['_cat_crop'][:12])})", flush=True)
+    job.pop('_cat_crop', None)
     print(f'render_job: hero crop: {len(shots) - full} shot(s) cropped around the subject, {full} at full-width 16:9'
           + (': ' + '; '.join(out[:6]) if out else ''), flush=True)
 
