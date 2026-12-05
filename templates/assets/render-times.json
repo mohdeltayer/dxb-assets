@@ -247994,5 +247994,225 @@
   "setup_min": 0.58,
   "story": "arkham-horror-the-card-game-digital-steam-2027",
   "upload_secs": 8.0
+ },
+ {
+  "name": "arkham-horror-the-card-game-digital-steam-2027-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-05T05:36Z",
+  "stages": {
+   "checks": 5.3,
+   "montage": 27.4,
+   "text": 48.4,
+   "audio": 0.5,
+   "outro": 35.3
+  },
+  "total": 116.9,
+  "lane": "runner",
+  "queued_at": "2026-12-05T05:34Z",
+  "finished_at": "2026-12-05T05:36Z",
+  "render_min": 1.95,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "arkham-horror-the-card-game-digital-steam-2027-arkham-horror-announce.mp4",
+    "start": 14.32,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97,
+    "mbps": 5.67,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 1,
+    "file": "arkham-horror-the-card-game-digital-steam-2027-arkham-horror-announce.mp4",
+    "start": 38.79,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97,
+    "mbps": 5.67,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "arkham-horror-the-card-game-digital-steam-2027-arkham-horror-announce.mp4",
+    "start": 6.52,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97,
+    "mbps": 5.67,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "arkham-horror-the-card-game-digital-steam-2027-arkham-horror-announce.mp4",
+    "start": 35.28,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97,
+    "mbps": 5.67,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 4,
+    "file": "arkham-horror-the-card-game-digital-steam-2027-arkham-horror-announce.mp4",
+    "start": 4.21,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97,
+    "mbps": 5.67,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 5,
+    "file": "arkham-horror-the-card-game-digital-steam-2027-arkham-horror-announce.mp4",
+    "start": 20.29,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97,
+    "mbps": 5.67,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 6,
+    "file": "arkham-horror-the-card-game-digital-steam-2027-arkham-horror-announce.mp4",
+    "start": 27.44,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97,
+    "mbps": 5.67,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 7,
+    "file": "arkham-horror-the-card-game-digital-steam-2027-arkham-horror-announce.mp4",
+    "start": 32.59,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97,
+    "mbps": 5.67,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 1.78,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "tool": "cocktail-fork",
+   "clean": false,
+   "separate_secs": 2.3,
+   "audio_secs": 38.8,
+   "music_pct": 1.4,
+   "leak_pct": 62.9,
+   "thresholds": {
+    "leak_max_pct": 5.0,
+    "music_min_pct": 40.0
+   },
+   "cache": {
+    "hit": 2,
+    "miss": 0
+   },
+   "reason": "music stem not clean (leftover 62.9% > 5.0%)",
+   "secs": 2.8,
+   "ladder": "d",
+   "fallback": "bed:launch"
+  },
+  "lifeless": {
+   "score": 9.9,
+   "still_share": 0.14,
+   "longest_still": 0.7,
+   "cuts_per_10s": 3.15,
+   "held_under_text": 0.05,
+   "secs": 22.2,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 13.6,
+   "shots": 26.8,
+   "checks": 172.0,
+   "render": 271.6,
+   "after": 51.7
+  },
+  "softgate": {
+   "warnings": 9,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 0,
+     "step": "frames",
+     "why": "kept: black; source text: Bella Luna Bella Luna"
+    },
+    {
+     "kind": "picture",
+     "slot": 3,
+     "step": "frames",
+     "why": "kept: source text: SWITCH PLAYER Mol port"
+    },
+    {
+     "kind": "picture",
+     "slot": 5,
+     "step": "frames",
+     "why": "kept: source text: Fig ombat Test Rex"
+    },
+    {
+     "kind": "picture",
+     "slot": 6,
+     "step": "frames",
+     "why": "kept: no clear subject (100% empty); soft or blurred (2.5); source text: The Repor Aft succeed; washed out"
+    },
+    {
+     "kind": "picture",
+     "slot": 7,
+     "step": "frames",
+     "why": "kept: source text: Fight Combat Test Rex; source text: SWITCH PLAYER Enfc LVER; source text: SWITCH PLAYER Mol SWITCH"
+    },
+    {
+     "kind": "text",
+     "slot": "reel",
+     "step": "a",
+     "why": "soft shade under line group(s) [2]: bright footage behind them"
+    },
+    {
+     "kind": "sound",
+     "slot": "reel",
+     "step": "d",
+     "why": "audio split not applied (music stem not clean (leftover 62.9% > 5.0%)) on a trailer track under 7 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or "
+    }
+   ]
+  },
+  "runner": "actions",
+  "cores": 4,
+  "job_secs": 536,
+  "mem_total_mb": 15983,
+  "mem_start_mb": 1659,
+  "peak_mem_mb": 3153,
+  "disk_total_mb": 147813,
+  "disk_start_mb": 61363,
+  "peak_disk_mb": 62443,
+  "min_disk_free_mb": 85354,
+  "setup_min": 0.6,
+  "story": "arkham-horror-the-card-game-digital-steam-2027"
  }
 ]
