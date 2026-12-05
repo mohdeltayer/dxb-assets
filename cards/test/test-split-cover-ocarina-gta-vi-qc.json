@@ -1,6 +1,6 @@
 {
  "name": "test-split-cover-ocarina-gta-vi",
- "out": "cards/test/test-split-cover-ocarina-gta-vi-reel-v1.mp4",
+ "out": "cards/test/test-split-cover-ocarina-gta-vi-reel-v2.mp4",
  "verdict": "pass",
  "warnings": [
   {
@@ -105,18 +105,18 @@
   }
  ],
  "job_to_pass_min": 14.3,
- "at": "2026-12-05T12:28:51Z",
+ "at": "2026-12-05T12:45:06Z",
  "findings": [],
  "notes": [
   "length 37.0 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
   "pace: nothing changes for 5.1 s at 11.8, 4.3 s at 27.7 (change every 4 s)",
   "source quality: famitsu-ocarina-second-week-number-one-nintendo-1.mp4: low bitrate 2.8 Mbps (floor 3.0 Mbps for 1280x720 at 30 fps) (lowbit)",
-  "render_job: audio split: not applied, audio as rendered; reason music stem not clean (leftover 16.0% > 5.0%); music_pct 17.6; leak_pct 16.0; cache {'hit': 9, 'miss': 0}; separate_secs 2.7; secs 3.6",
-  "render_job: lifeless: {\"score\": 13.5, \"still_share\": 0.079, \"longest_still\": 2.4, \"cuts_per_10s\": 3.55, \"held_under_text\": 0.0, \"secs\": 39.4, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+  "render_job: audio split: not applied, audio as rendered; reason music stem not clean (leftover 16.0% > 5.0%); music_pct 17.6; leak_pct 16.0; cache {'hit': 9, 'miss': 0}; separate_secs 2.7; secs 3.5",
+  "render_job: lifeless: {\"score\": 2.9, \"still_share\": 0.018, \"longest_still\": 0.5, \"cuts_per_10s\": 3.55, \"held_under_text\": 0.0, \"secs\": 39.4, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
  ],
  "autofixed": [],
- "job_sha": "9233acef1b73172ebd2b5f532b7eac979f6c236b",
- "dispatches": 2,
+ "job_sha": "40428455abaecb45fc89ed79ab0e26442669a364",
+ "dispatches": 3,
  "source_summary": {
   "min_height": 720,
   "max_zoom": 2.67,
@@ -134,14 +134,13 @@
  "shot_read": null,
  "job_path": "jobs/done/test-split-cover-ocarina-gta-vi.json",
  "stage_minutes": {
-  "queue": 0.03,
-  "setup": 0.2,
-  "fetch": 0.19,
-  "shots": 5.09,
-  "checks": 2.34,
-  "render": 4.91,
-  "after": 0.87,
-  "upload": 0.15,
-  "job": 13.42
+  "queue": 0.02,
+  "setup": 0.22,
+  "fetch": 0.21,
+  "shots": 5.08,
+  "checks": 2.38,
+  "render": 5.13,
+  "after": 0.89,
+  "job": 13.7
  }
 }

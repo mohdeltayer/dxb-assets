@@ -250800,5 +250800,273 @@
   "sound": "franchise:zelda (audio split not applied (music stem not clean (leftover 16.0% > 5.0%)) on a trailer track under 9 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or our bed.)",
   "footage": true,
   "upload_secs": 9.0
+ },
+ {
+  "name": "test-split-cover-ocarina-gta-vi-reel-v2.mp4",
+  "profile": "standard",
+  "at": "2026-12-05T12:42Z",
+  "stages": {
+   "checks": 8.0,
+   "montage": 32.7,
+   "text": 126.3,
+   "audio": 1.1,
+   "outro": 23.3
+  },
+  "total": 191.3,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-05T12:39Z",
+  "finished_at": "2026-12-05T12:42Z",
+  "render_min": 3.19,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "famitsu-ocarina-second-week-number-one-nintendo-1.mp4",
+    "start": 157.13,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 2.77,
+    "rows": 720,
+    "zoom": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 1,
+    "file": "famitsu-ocarina-second-week-number-one-nintendo-1.mp4",
+    "start": 107.84,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 2.77,
+    "rows": 720,
+    "zoom": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 2,
+    "file": "gta6-launch-master.mp4",
+    "start": 27.18,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 7.32,
+    "rows": 960,
+    "zoom": 2.0,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "famitsu-ocarina-second-week-number-one-nintendo-1.mp4",
+    "start": 131.05,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 2.77,
+    "rows": 720,
+    "zoom": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 4,
+    "file": "famitsu-ocarina-second-week-number-one-nintendo-1.mp4",
+    "start": 127.46,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 2.77,
+    "rows": 720,
+    "zoom": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 5,
+    "file": "gta6-launch-master.mp4",
+    "start": 47.3,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 7.32,
+    "rows": 960,
+    "zoom": 2.0,
+    "lowbit": false
+   },
+   {
+    "shot": 6,
+    "file": "gta6-launch-master.mp4",
+    "start": 50.3,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 7.32,
+    "rows": 960,
+    "zoom": 2.0,
+    "lowbit": false
+   },
+   {
+    "shot": 7,
+    "file": "gta6-launch-master.mp4",
+    "start": 67.32,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 7.32,
+    "rows": 960,
+    "zoom": 2.0,
+    "lowbit": false
+   },
+   {
+    "shot": 8,
+    "file": "famitsu-ocarina-second-week-number-one-nintendo-1.mp4",
+    "start": 235.93,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 2.77,
+    "rows": 720,
+    "zoom": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 9,
+    "file": "gta6-launch-master.mp4",
+    "start": 10.35,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 7.32,
+    "rows": 960,
+    "zoom": 2.0,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 720,
+   "max_zoom": 2.67,
+   "lowbit_shots": 5
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "tool": "cocktail-fork",
+   "clean": false,
+   "separate_secs": 2.7,
+   "audio_secs": 88.8,
+   "music_pct": 17.6,
+   "leak_pct": 16.0,
+   "thresholds": {
+    "leak_max_pct": 5.0,
+    "music_min_pct": 40.0
+   },
+   "cache": {
+    "hit": 9,
+    "miss": 0
+   },
+   "reason": "music stem not clean (leftover 16.0% > 5.0%)",
+   "secs": 3.5,
+   "fallback": "franchise:zelda",
+   "franchise": {
+    "franchise": "zelda",
+    "files": [
+     "live/sound/franchise/zelda-1.m4a"
+    ],
+    "why": "audio split not applied (music stem not clean (leftover 16.0% > 5.0%)) on a trailer track under 9 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or our bed."
+   },
+   "ladder": "c"
+  },
+  "lifeless": {
+   "score": 2.9,
+   "still_share": 0.018,
+   "longest_still": 0.5,
+   "cuts_per_10s": 3.55,
+   "held_under_text": 0.0,
+   "secs": 39.4,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 12.4,
+   "shots": 304.9,
+   "checks": 134.9,
+   "render": 315.6,
+   "after": 53.5
+  },
+  "softgate": {
+   "warnings": 11,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 2,
+     "step": "frames",
+     "why": "kept: soft or blurred (3.3)"
+    },
+    {
+     "kind": "picture",
+     "slot": 6,
+     "step": "frames",
+     "why": "kept: soft or blurred (2.6); soft or blurred (2.7)"
+    },
+    {
+     "kind": "picture",
+     "slot": 7,
+     "step": "frames",
+     "why": "kept: soft or blurred (4.0)"
+    },
+    {
+     "kind": "picture",
+     "slot": 9,
+     "step": "frames",
+     "why": "kept: too dark"
+    },
+    {
+     "kind": "hook",
+     "slot": 0,
+     "step": "a",
+     "why": "another stretch of the same file: clean point at 157.13 s (opener 16.7 s was used by ocarina-of-time-reclaims-metacritic-top-gta-vi at 16.7 s within 14 days)"
+    },
+    {
+     "kind": "picture",
+     "slot": 2,
+     "step": "a",
+     "why": "blocked (couple in a shower; a dancer in a red-lit club): moved to gta6-launch-master.mp4 at 27.18 s (evenly spaced)"
+    },
+    {
+     "kind": "picture",
+     "slot": 7,
+     "step": "a",
+     "why": "blocked (two women in costume on a club stage): moved to gta6-launch-master.mp4 at 67.32 s (evenly spaced)"
+    },
+    {
+     "kind": "picture",
+     "slot": 9,
+     "step": "a",
+     "why": "blocked (two women in costume on a club stage): moved to gta6-launch-master.mp4 at 10.35 s (evenly spaced)"
+    },
+    {
+     "kind": "sound",
+     "slot": "reel",
+     "step": "c",
+     "why": "audio split not applied (music stem not clean (leftover 16.0% > 5.0%)) on a trailer track under 9 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or "
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 822,
+  "queue_wait_secs": 1,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1195,
+  "peak_mem_mb": 3469,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 108110,
+  "peak_disk_mb": 110971,
+  "min_disk_free_mb": 135136,
+  "setup_min": 0.22,
+  "story": "test-split-cover-ocarina-gta-vi",
+  "job_sha": "40428455abaecb45fc89ed79ab0e26442669a364",
+  "dispatches": 2,
+  "sound": "franchise:zelda (audio split not applied (music stem not clean (leftover 16.0% > 5.0%)) on a trailer track under 9 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or our bed.)",
+  "footage": true
  }
 ]
