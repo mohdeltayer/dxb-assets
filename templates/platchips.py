@@ -23,9 +23,9 @@ COLOURS = {
     'Meta Quest': (28, 74, 170), 'Steam Deck': (27, 40, 56),
 }
 ALIASES = [
-    (r'^(ps ?5|playstation ?5)$', 'PS5'), (r'^(ps ?4|playstation ?4)$', 'PS4'), (r'ps ?vr ?2', 'PS VR2'),
+    (r'^(ps ?5|playstation ?5|playstation|ps|sony playstation)$', 'PS5'), (r'^(ps ?4|playstation ?4)$', 'PS4'), (r'ps ?vr ?2', 'PS VR2'),
     (r'xbox series', 'Xbox Series X|S'), (r'^xbox one$', 'Xbox One'), (r'^xbox$', 'Xbox Series X|S'),
-    (r'switch ?2', 'Switch 2'), (r'^(nintendo )?switch( 1)?$', 'Switch'),
+    (r'switch ?2', 'Switch 2'), (r'^(nintendo )?switch( 1)?$', 'Switch'), (r'^nintendo$', 'Switch 2'),
     (r'^(pc|windows|steam ?pc)$', 'PC'), (r'^steam$', 'PC'), (r'steam deck', 'Steam Deck'), (r'^(mac|macos)$', 'Mac'),
     (r'^ios$|iphone|ipad', 'iOS'), (r'^android$', 'Android'), (r'^mobile$', 'Mobile'), (r'quest', 'Meta Quest'),
 ]
