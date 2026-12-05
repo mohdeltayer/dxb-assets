@@ -35,61 +35,108 @@
  ],
  "shots": [
   [
-   "gta6-launch-master.mp4",
-   "auto",
-   3.38,
-   null
-  ],
-  [
-   "gta6-launch-master.mp4",
-   "auto",
-   2.92,
-   null
+   "tga-spyro-announce.mp4",
+   14.06,
+   3.5,
+   0.5
   ],
   [
    "tga-spyro-announce.mp4",
-   "auto",
+   42.11,
    2.92,
-   null
+   [
+    [
+     0.0,
+     0.449
+    ]
+   ]
+  ],
+  [
+   "tga-spyro-announce.mp4",
+   3.07,
+   2.92,
+   [
+    [
+     0.0,
+     0.074
+    ]
+   ]
   ],
   [
    "tga-nakwon-teaser.mp4",
-   "auto",
+   3.07,
    2.04,
-   null
+   [
+    [
+     0.0,
+     0.08
+    ]
+   ]
   ],
   [
    "tga-nakwon-teaser.mp4",
-   "auto",
+   3.07,
    2.04,
-   null
+   [
+    [
+     0.0,
+     0.08
+    ]
+   ]
   ],
   [
-   "gta6-launch-master.mp4",
-   "auto",
+   "tga-spyro-announce.mp4",
+   58.69,
    3.0,
-   null
+   [
+    [
+     0.0,
+     0.109
+    ]
+   ]
   ],
   [
    "tga-ggst-s5.mp4",
-   "auto",
+   3.07,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.709
+    ]
+   ]
   ],
   [
    "tga-spyro-announce.mp4",
-   "auto",
+   3.07,
    2.4,
-   null
+   [
+    [
+     0.0,
+     0.662
+    ]
+   ]
   ]
  ],
  "lines": [
   [
    1,
+   1,
+   [
+    [
+     "حفل The Game Awards\nيعود يوم الخميس،",
+     {
+      "size": 54
+     }
+    ]
+   ]
+  ],
+  [
+   2,
    2,
    [
     [
-     "حفل The Game Awards يعود\nيوم الخميس، العاشر من ديسمبر،\nفجر الجمعة بتوقيت الإمارات.",
+     "العاشر من ديسمبر،\nفجر الجمعة بتوقيت الإمارات",
      {
       "size": 54
      }
@@ -101,9 +148,9 @@
    4,
    [
     [
-     "إعلانات جديدة، عروض أولى،\nوجائزة لعبة العام.",
+     "إعلانات جديدة، عروض أولى،\nوجائزة لعبة العام",
      {
-      "size": 56
+      "size": 54
      }
     ]
    ]
@@ -113,9 +160,9 @@
    5,
    [
     [
-     "من يفوز هذا العام؟\nشاركونا توقعاتكم.",
+     "من يفوز هذا العام\nشاركونا توقعاتكم",
      {
-      "size": 56
+      "size": 54
      }
     ]
    ]
@@ -125,9 +172,9 @@
    7,
    [
     [
-     "وتابعوا ديجيتال لاونج،\nلتصلكم أخبار الحفل أولًا بأول.",
+     "وتابعوا ديجيتال لاونج،\nلتصلكم أخبار الحفل أولًا بأول",
      {
-      "size": 56
+      "size": 54
      }
     ]
    ]
@@ -223,5 +270,14 @@
   "what_it_means_here": "an invitation to Arab readers to follow the show with Digital Lounge",
   "payoff": "who wins GOTY"
  },
- "notes": "Voice test (Mohammad, 5 Dec): ElevenLabs HMIDA eleven_v4, one take, padded 1.8 s so sentence 2 lands after the headline clears. Show footage not reachable from production; Mohammad: 'Find random videos': official trailers of games tied to the show, each credited on screen and in the caption as not from the show."
+ "notes": "Voice test (Mohammad, 5 Dec): ElevenLabs HMIDA eleven_v4, one take, padded 1.8 s so sentence 2 lands after the headline clears. Show footage not reachable from production; Mohammad: 'Find random videos': official trailers of games tied to the show, each credited on screen and in the caption as not from the show.",
+ "layout": "showcase",
+ "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+ "showcase_bg": "blur",
+ "showcase_rows": 3,
+ "showcase_fit": "hero",
+ "head_size": 76,
+ "style": "lines",
+ "jingle": "neon",
+ "sound": "neon"
 }
