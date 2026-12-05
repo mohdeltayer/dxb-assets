@@ -280,6 +280,14 @@ def hook_lines(text, probe, room):
         out = [' '.join(x) for x in lines if x]
         if len(out) <= most and all(probe.textlength(x, font=f, **G.AR) <= room for x in out):
             return out
+        if '\n' not in text and most >= 2:     # every two-line split whose second line opens on an Arabic word, the most
+            w = text.split()                     # even first: the same words, never one dropped (5 Dec 2026)
+            tw = lambda x: probe.textlength(x, font=f, **G.AR)
+            fits = [(max(tw(' '.join(w[:k])), tw(' '.join(w[k:]))), k) for k in range(1, len(w))
+                    if not latin(w[k]) and tw(' '.join(w[:k])) <= room and tw(' '.join(w[k:])) <= room]
+            if fits:
+                k = min(fits)[1]
+                return [' '.join(w[:k]), ' '.join(w[k:])]
         return None
     for t in ([text, ' '.join(text.split())] if '\n' in text else [text]):   # the story's break first, then re-wrapped
         text = t
@@ -309,12 +317,8 @@ def chars_per_line(probe=None, room=None):
     room = room or reel.W - reel.L - reel.R
     f = A.F('Bold', HOOK_SIZE)
     out = {}
-    for name, t in LIMIT_SAMPLES:
-        w, best = t.split(), 0
-        for k in range(1, len(w) + 1):
-            if probe.textlength(' '.join(w[:k]), font=f, **G.AR) <= room:
-                best = len(' '.join(w[:k]))
-        out[name] = best
+    for name, t in LIMIT_SAMPLES:                   # the room over the sample's mean width per character
+        out[name] = int(room / (probe.textlength(t, font=f, **G.AR) / len(t)))
     return out
 
 
