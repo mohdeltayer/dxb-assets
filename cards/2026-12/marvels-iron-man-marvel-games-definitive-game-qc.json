@@ -1,6 +1,6 @@
 {
  "name": "marvels-iron-man-marvel-games-definitive-game",
- "out": "cards/2026-12/marvels-iron-man-marvel-games-definitive-game-reel-v3.mp4",
+ "out": "cards/2026-12/marvels-iron-man-marvel-games-definitive-game-reel-v4.mp4",
  "verdict": "pass",
  "warnings": [
   {
@@ -22,12 +22,12 @@
   },
   {
    "stage": "shot gate",
-   "detail": "shot 3 (marvels-iron-man-reveal-ign-1080-from25.mp4 117.40 s): crosses the trailer's scene cut at 118.95 s (shot 117.40 to 121.80 s; up to the cut it holds 1.51 s); no clean start of 4.40 s within 12 s: pick another stretch or shorten the shot shot_timing",
+   "detail": "shot 3 (marvels-iron-man-reveal-ign-1080-from25.mp4 104.50 s): crosses the trailer's scene cut at 105.30 s (shot 104.50 to 107.50 s; up to the cut it holds 0.76 s); nearest clean start 106.25 s for the same 3.00 s shot_timing",
    "shot": 3
   },
   {
    "stage": "shot gate",
-   "detail": "shot 4 (marvels-iron-man-reveal-ign-1080-from25.mp4 105.00 s): crosses the trailer's scene cut at 106.57 s (shot 105.00 to 108.00 s; up to the cut it holds 1.53 s); nearest clean start 106.25 s for the same 3.00 s shot_timing",
+   "detail": "shot 4 (marvels-iron-man-reveal-ign-1080-from25.mp4 117.40 s): crosses the trailer's scene cut at 118.95 s (shot 117.40 to 121.80 s; up to the cut it holds 1.51 s); no clean start of 4.40 s within 12 s: pick another stretch or shorten the shot shot_timing",
    "shot": 4
   },
   {
@@ -41,10 +41,6 @@
   {
    "stage": "pace",
    "detail": "pace: nothing changes for 4.4 s at 3.6, 5.0 s at 12.1, 4.3 s at 17.4, 4.1 s at 25.7 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
-  },
-  {
-   "stage": "smear",
-   "detail": "ValueError: /home/runner/actions-runner/_work/dxb-assets/dxb-assets/cards/2026-12/marvels-iron-man-marvel-games-definitive-game-reel-v3.mp4: blocky smear at 14.83 to 15.30 s (peak 34.7); look at the frames, then re-fetch the source or pass block_ok=[[t0, t1, reason]]"
   }
  ],
  "ladder": [
@@ -73,18 +69,18 @@
    "why": "moved to marvels-iron-man-reveal-ign-1080-from25.mp4 at 77.54 s (face cut by the edge)"
   }
  ],
- "job_to_pass_min": 11.6,
- "at": "2026-12-05T15:45:23Z",
+ "job_to_pass_min": 12.7,
+ "at": "2026-12-05T16:29:44Z",
  "findings": [],
  "notes": [
   "length 29.9 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
   "pace: nothing changes for 4.4 s at 3.6, 5.0 s at 12.1, 4.3 s at 17.4, 4.1 s at 25.7 (change every 4 s)",
   "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
-  "render_job: lifeless: {\"score\": 13.6, \"still_share\": 0.152, \"longest_still\": 1.6, \"cuts_per_10s\": 5.26, \"held_under_text\": 0.009, \"secs\": 32.3, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+  "render_job: lifeless: {\"score\": 2.9, \"still_share\": 0.019, \"longest_still\": 0.5, \"cuts_per_10s\": 4.95, \"held_under_text\": 0.0, \"secs\": 32.3, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
  ],
  "autofixed": [],
- "job_sha": "18da12375d5abda94882111fa127c7d53383abc9",
- "dispatches": 4,
+ "job_sha": "654200b457847b03aed7d5b4ec30aaa972dc28f7",
+ "dispatches": 5,
  "source_summary": {
   "min_height": 1080,
   "max_zoom": 1.78,
@@ -104,12 +100,11 @@
  "stage_minutes": {
   "queue": 0.03,
   "setup": 0.15,
-  "fetch": 1.87,
-  "shots": 1.09,
-  "checks": 2.98,
-  "render": 4.13,
-  "after": 0.84,
-  "upload": 0.1,
-  "job": 10.92
+  "fetch": 2.12,
+  "shots": 1.28,
+  "checks": 3.52,
+  "render": 4.12,
+  "after": 0.97,
+  "job": 12.03
  }
 }
