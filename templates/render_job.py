@@ -1435,6 +1435,22 @@ HERO_SHARE = 0.80        # the share of a 16:9 frame's width the hero box is jud
                          # to 0.92): a crop that keeps a face, a figure and readable text whole at 0.80 keeps them in the box
 
 
+def _hero_runs_clean(src, st, d0, tmp):
+    """True when the opening shot stays clean to its end: frames at its middle and its end show no slate, logo card or
+    burnt-in text and are not black (framepick's rules, text strict)."""
+    import framepick as FP
+    for k, t in enumerate((st + d0 * 0.5, st + max(0.2, d0 - 0.15))):
+        p = FP.video_frame(src, t, os.path.join(tmp, f'run{k}-{st:.2f}.png'), width=1280)
+        if not p:
+            continue
+        v = FP.judge(p, strict=True)
+        if any(w.startswith(('a publisher slate', 'source text', 'black', 'too dark')) for w in v['why']):
+            print(f"render_job: hero opening: {st:.2f} s passed over, its shot runs into {'; '.join(v['why'])} at "
+                  f"{t:.2f} s", flush=True)
+            return False
+    return True
+
+
 def hero_first(job):
     """The opening (Mohammad, 5 Dec 2026, Iron Man: the cover was motion-blurred while a sharp shot of Tony Stark's face sat
     three seconds later): eight moments across the first footage file are judged as the cover is (strict: no slate, no
@@ -1484,6 +1500,8 @@ def hero_first(job):
             continue
         key = ({'face': 2, 'figure': 1}[v['subject']], min(v.get('sharp', 0), 12), v['score'])
         if best is None or key > best[0]:
+            if not _hero_runs_clean(src, st, d0, tmp):   # the whole shot, not its first frame (Iron Man, 5 Dec 2026:
+                continue                                 # the city flight ran into the Marvel Games logo card)
             best = (key, t, st, v)
     shutil.rmtree(tmp, ignore_errors=True)
     if not best:
