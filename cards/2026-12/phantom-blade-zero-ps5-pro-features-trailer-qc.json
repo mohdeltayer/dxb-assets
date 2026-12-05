@@ -1,38 +1,14 @@
 {
  "name": "phantom-blade-zero-ps5-pro-features-trailer",
- "out": "cards/2026-12/phantom-blade-zero-ps5-pro-features-trailer-reel-v1.mp4",
+ "out": "cards/2026-12/phantom-blade-zero-ps5-pro-features-trailer-reel-v2.mp4",
  "verdict": "pass",
  "warnings": [
   {
-   "stage": "pace",
-   "detail": "pace: nothing changes for 5.3 s at 0.0 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
+   "stage": "game footage",
+   "detail": "no official footage found for IGN: those blocks keep the story's footage"
   }
  ],
  "ladder": [
-  {
-   "kind": "picture",
-   "slot": 1,
-   "step": "a",
-   "why": "phantom-blade-zero-830k-peak-new-content-gematsu-phantom-blade-zero-pre-order-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
-  },
-  {
-   "kind": "picture",
-   "slot": 2,
-   "step": "a",
-   "why": "phantom-blade-zero-830k-peak-new-content-gematsu-phantom-blade-zero-pre-order-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
-  },
-  {
-   "kind": "picture",
-   "slot": 3,
-   "step": "a",
-   "why": "phantom-blade-zero-830k-peak-new-content-gematsu-phantom-blade-zero-pre-order-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
-  },
-  {
-   "kind": "picture",
-   "slot": 4,
-   "step": "a",
-   "why": "phantom-blade-zero-830k-peak-new-content-gematsu-phantom-blade-zero-pre-order-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
-  },
   {
    "kind": "picture",
    "slot": 2,
@@ -67,35 +43,22 @@
    "kind": "sound",
    "slot": "reel",
    "step": "d",
-   "why": "audio split not applied (music stem not clean (leftover 15.9% > 5.0%)) on a trailer track under 4 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or "
+   "why": "audio split not applied (music stem not clean (leftover 12.1% > 5.0%)) on a trailer track under 4 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or "
   }
  ],
- "job_to_pass_min": 10.0,
- "at": "2026-12-05T18:39:05Z",
+ "job_to_pass_min": 9.7,
+ "at": "2026-12-05T18:52:31Z",
  "findings": [],
  "notes": [
-  "first frame: shot 0 phantom-blade-zero-830k-peak-new-content-gematsu-phantom-blade-zero-pre-order-trailer.mp4 starts at 0.0 s, the video at 3.02 s; its first 3.02 s are lost",
-  "length 16.6 s before the end card (target 12 to 20 s)",
-  "pace: nothing changes for 5.3 s at 0.0 (change every 4 s)",
-  "render_job: audio split: not applied, audio as rendered; reason music stem not clean (leftover 15.9% > 5.0%); music_pct 29.2; leak_pct 15.9; cache {'hit': 0, 'miss': 6}; separate_secs 8.0; secs 10.9",
-  "render_job: audio split fallback: our bed (audio split not applied (music stem not clean (leftover 15.9% > 5.0%)) on a trailer track under 4 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or our bed.); bed:launch",
-  "render_job: lifeless: {\"score\": 15.7, \"still_share\": 0.126, \"longest_still\": 2.4, \"cuts_per_10s\": 2.63, \"held_under_text\": 0.0, \"secs\": 19.0, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}",
+  "length 15.3 s before the end card (target 12 to 20 s)",
+  "render_job: audio split: not applied, audio as rendered; reason music stem not clean (leftover 12.1% > 5.0%); music_pct 26.7; leak_pct 12.1; cache {'hit': 3, 'miss': 3}; separate_secs 5.7; secs 8.7",
+  "render_job: audio split fallback: our bed (audio split not applied (music stem not clean (leftover 12.1% > 5.0%)) on a trailer track under 4 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or our bed.); bed:launch",
+  "render_job: lifeless: {\"score\": 17.6, \"still_share\": 0.135, \"longest_still\": 2.4, \"cuts_per_10s\": 2.25, \"held_under_text\": 0.0, \"secs\": 17.8, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}",
   "estimate: headline: 23 characters on one line with a Latin name: about 22 fit; cut or rebreak (estimate; the server font check is final)"
  ],
- "autofixed": [
-  {
-   "where": "shot 0",
-   "rule": "variety",
-   "what": "hook moved 60.92 -> 97.18 s: opener 60.9 s was used by phantom-blade-zero-830k-peak-new-content-gematsu at 60.9 s within 14 days"
-  },
-  {
-   "where": "shot 0",
-   "rule": "auto_shots",
-   "what": "phantom-blade-zero-830k-peak-new-content-gematsu-phantom-blade-zero-pre-order-trailer.mp4 at 97.18 s for 3.8 s, focus 0.609"
-  }
- ],
- "job_sha": "bbbbef71d88ea97731a00e7f10345333a653d29c",
- "dispatches": 2,
+ "autofixed": [],
+ "job_sha": "c3e05a03a4a04694e2344b4f7cbbadf457fb3f48",
+ "dispatches": 3,
  "source_summary": {
   "min_height": 1080,
   "max_zoom": 1.78,
@@ -109,214 +72,17 @@
   "cards/2026-12/phantom-blade-zero-ps5-pro-features-trailer-look-3.jpg"
  ],
  "person_shown": "n/a",
- "sound": "bed:launch (trailer sound refused: music stem not clean (leftover 15.9% > 5.0%))",
- "shot_read": {
-  "secs": 0.5,
-  "files": {
-   "phantom-blade-zero-830k-peak-new-content-gematsu-phantom-blade-zero-pre-order-trailer.mp4": {
-    "secs": 0.0,
-    "cached": true,
-    "stages": {
-     "decode": 15.7,
-     "autofocus": 33.9,
-     "ocr": 33.9,
-     "smear": 37.0,
-     "scenes": 37.4
-    },
-    "incomplete": null
-   }
-  }
- },
+ "sound": "bed:launch (trailer sound refused: music stem not clean (leftover 12.1% > 5.0%))",
+ "shot_read": null,
  "job_path": "jobs/done/phantom-blade-zero-ps5-pro-features-trailer.json",
  "stage_minutes": {
   "queue": 0.03,
-  "setup": 0.23,
-  "fetch": 1.76,
-  "shots": 0.55,
-  "checks": 2.38,
-  "render": 3.64,
-  "after": 0.52,
-  "upload": 0.08,
-  "job": 8.85
- },
- "job_after_autofix": {
-  "name": "phantom-blade-zero-ps5-pro-features-trailer",
-  "story": "2026-12-05-phantom-blade-zero-ps5-pro-features-trailer-ign",
-  "footage_source": "https://www.ign.com/videos/phantom-blade-zero-official-ps5-pro-features-trailer",
-  "kind_news": "reveal",
-  "story_class": "trailer",
-  "story_class_why": "kind reveal",
-  "skin_why": "genre action: its kit is not built yet (skins.KITS scifi, fantasy)",
-  "built_by": "server-slip",
-  "render_lane": "server",
-  "out": "cards/2026-12/phantom-blade-zero-ps5-pro-features-trailer-reel-v1.mp4",
-  "split_fallback": "ladder",
-  "footage": [
-   {
-    "file": "phantom-blade-zero-830k-peak-new-content-gematsu-phantom-blade-zero-pre-order-trailer.mp4",
-    "steam": 4115450,
-    "trailer": "Phantom Blade Zero - Pre-Order Trailer",
-    "trailer_id": "4115450"
-   },
-   {
-    "file": "phantom-blade-zero-830k-peak-new-content-gematsu-phantom-blade-zero-launch-trailer.mp4",
-    "steam": 4115450,
-    "trailer": "Phantom Blade Zero - Launch Trailer",
-    "trailer_id": "4115450"
-   },
-   {
-    "file": "phantom-blade-zero-830k-peak-new-content-gematsu-phantom-blade-zero-release-date-announcement-trailer.mp4",
-    "steam": 4115450,
-    "trailer": "Phantom Blade Zero - Release Date Announcement Trailer",
-    "trailer_id": "4115450"
-   },
-   {
-    "file": "phantom-blade-zero-ps5-pro-features-trailer-ign.mp4",
-    "url": "https://assets.ign.com/videos/mediaconvert/2026/12/05/3840/432a517d-2d35-49be-a0e8-7c669eab1dca-1796487410.mp4",
-    "referer": "https://www.ign.com/"
-   }
-  ],
-  "shots": [
-   [
-    "phantom-blade-zero-830k-peak-new-content-gematsu-phantom-blade-zero-pre-order-trailer.mp4",
-    97.18,
-    3.8,
-    [
-     [
-      0.0,
-      0.609
-     ]
-    ]
-   ],
-   [
-    "phantom-blade-zero-830k-peak-new-content-gematsu-phantom-blade-zero-pre-order-trailer.mp4",
-    3.07,
-    2.24,
-    null
-   ],
-   [
-    "phantom-blade-zero-830k-peak-new-content-gematsu-phantom-blade-zero-pre-order-trailer.mp4",
-    3.07,
-    2.24,
-    null
-   ],
-   [
-    "phantom-blade-zero-830k-peak-new-content-gematsu-phantom-blade-zero-pre-order-trailer.mp4",
-    3.07,
-    2.64,
-    null
-   ],
-   [
-    "phantom-blade-zero-830k-peak-new-content-gematsu-phantom-blade-zero-pre-order-trailer.mp4",
-    3.07,
-    2.64,
-    null
-   ]
-  ],
-  "lines": [
-   [
-    1,
-    2,
-    [
-     [
-      "وتشمل الميزات دقة 4K\nوتتبع أشعة محسّنًا",
-      {
-       "size": 54
-      }
-     ]
-    ]
-   ],
-   [
-    3,
-    4,
-    [
-     [
-      "واللعبة متوفرة الآن على PS5\nوعلى الحاسوب عبر Steam",
-      {
-       "size": 54
-      }
-     ]
-    ]
-   ]
-  ],
-  "credits": [
-   [
-    0,
-    4,
-    "المصدر: عرض رسمي للعبة عبر IGN · اللقطات: S-Game",
-    {
-     "size": 38,
-     "band": true
-    }
-   ]
-  ],
-  "spoken": "نشر استوديو S-Game عرضًا رسميًا لميزات لعبة Phantom Blade Zero على جهاز PS5 Pro. وتشمل الميزات دقة 4K وتتبع أشعة محسّنًا. واللعبة متوفرة الآن على PS5 وعلى الحاسوب عبر Steam.",
-  "headline": "لعبة Phantom Blade Zero\nتدعم 4K على PS5 Pro",
-  "label": "رسمي",
-  "game": "Phantom Blade Zero",
-  "game_short": "Phantom Blade Zero",
-  "game_key": "phantom blade zero",
-  "genre": [
-   "action"
-  ],
-  "texts": {
-   "instagram": "رسمي: عرض جديد يستعرض ميزات Phantom Blade Zero على PS5 Pro\n\nنُشر العرض الرسمي لميزات اللعبة على جهاز PS5 Pro، ويذكر وصفه دقة 4K حادة وتتبع أشعة محسّنًا.\n\nاللعبة من تطوير استوديو S-Game، وهي متوفرة الآن على PS5 وعلى الحاسوب عبر Steam.\n\nاللقطات من العرض الرسمي.\n\nالمصدر: IGN\n\n#ألعاب #أخبار_الألعاب #PhantomBladeZero #PS5Pro",
-   "x": "رسمي: عرض جديد يستعرض ميزات Phantom Blade Zero على PS5 Pro، منها دقة 4K وتتبع أشعة محسّن، بحسب IGN.",
-   "threads": "رسمي: عرض جديد يستعرض ميزات Phantom Blade Zero على PS5 Pro.\n\nيذكر وصفه دقة 4K وتتبع أشعة محسّنًا، واللعبة متوفرة الآن على PS5 والحاسوب.\n\nالمصدر: IGN"
-  },
-  "source": "عرض رسمي للعبة عبر IGN، ولقطات من إس جيم (S-Game)",
-  "date": "5 Dec 2026",
-  "theme": "stylized",
-  "style": "lines",
-  "template": "trailer",
-  "skin": "house",
-  "cut": false,
-  "track": [
-   "phantom-blade-zero-830k-peak-new-content-gematsu-phantom-blade-zero-pre-order-trailer.mp4",
-   0.0
-  ],
-  "track_from_first_shot": true,
-  "angle": {
-   "why_now": "IGN published the official PS5 Pro Features trailer for Phantom Blade Zero on 5 Dec 2026, one of the Game Awards GOTY nominees.",
-   "what_it_means_here": "The description names sharp 4K and enhanced ray tracing on PS5 Pro; the game is already on sale on PS5 and PC."
-  },
-  "decision_log": {
-   "source": "server slip build (adv-20261117-server-news-line-editor-model Phase 1)",
-   "template": "trailer: kind reveal",
-   "skin": "house: genre action: its kit is not built yet (skins.KITS scifi, fantasy)",
-   "footage": "phantom-blade-zero-830k-peak-new-content-gematsu-phantom-blade-zero-pre-order-trailer.mp4 from the resolver (https://www.ign.com/videos/phantom-blade-zero-official-ps5-pro-features-trailer)",
-   "shots": "server-picked clean stretches in source order (autoshots)",
-   "music": "the trailer's own sound from the first shot (sound ladder: split, music only, franchise theme, our bed)"
-  },
-  "reel_check": {
-   "source read and first report noted": "yes: IGN: Phantom Blade Zero - Official PS5 Pro Features Trailer (5 Dec 2026 16:17Z; the video's description names sharp 4K and enhanced ray tracing, available now on PS5 and PC) (https://www.ign.com/videos/phantom-blade-zero-official-ps5-pro-features-trailer); first report: IGN Videos 5 Dec 2026 16:17Z (official trailer, digest first seen 17:52Z)",
-   "not already posted (ledger find)": "yes: ledger.py find recorded in the story file at build",
-   "angle before lines": "yes: angle in the slip",
-   "one spoken paragraph, lines cut from it in order": "yes: slip.beats() keeps every word in order; the text check confirms it",
-   "names match names-ar": "yes: slip.name_flags() run; flags listed on the result for the editor",
-   "release verbs and house rules": "yes: slip.problems() (Arabic first, no em dash, Western digits, hashtags only on Instagram)",
-   "footage first, official": "yes: steam 4115450 from the resolver, decode clean",
-   "credit on every clip": "yes: one credit over every shot",
-   "sound": "yes: trailer sound from the first shot, split per shot on the server",
-   "picture matches the lines": "n/a: shots are picked by the server; the editor reviews the look frames at the ticket"
-  },
-  "opener_hook": "دقة 4K على PS5 Pro\nفي Phantom Blade Zero",
-  "hook_short": "دقة 4K على PS5 Pro",
-  "platforms": [
-   "PS5",
-   "PC"
-  ],
-  "opener": {
-   "auto": true
-  },
-  "layout": "showcase",
-  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
-  "showcase_bg": "blur",
-  "showcase_rows": 3,
-  "showcase_fit": "hero",
-  "story_blocks": true,
-  "head_size": 76,
-  "jingle": "launch",
-  "sound": "launch"
+  "setup": 0.18,
+  "fetch": 1.78,
+  "shots": 0.52,
+  "checks": 2.37,
+  "render": 3.42,
+  "after": 0.55,
+  "job": 8.65
  }
 }
