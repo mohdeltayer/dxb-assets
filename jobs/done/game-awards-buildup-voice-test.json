@@ -6,7 +6,7 @@
  "skin": "house",
  "built_by": "production-1",
  "render_lane": "server",
- "out": "cards/2026-12/game-awards-buildup-voice-test-reel-v4.mp4",
+ "out": "cards/2026-12/game-awards-buildup-voice-test-reel-v5.mp4",
  "footage": [
   {
    "file": "gta6-launch-master.mp4",
@@ -225,7 +225,8 @@
  "bed_reason": "stand-in footage from four games' trailers under one voice track: no single trailer stretch fits, so our bed runs under the voice",
  "voice_open": {
   "file": "tga-voice-aligned.mp3",
-  "duck_db": 18
+  "duck_db": 18,
+  "mode": "span"
  },
  "opener": {
   "auto": true
@@ -256,6 +257,6 @@
  "autofix": false,
  "rerender": {
   "reason": "unclear_text",
-  "note": "v3: text ran 1 to 5 s behind the voice (Mohammad: the sound and the text are not aligned); same picture, voice re-cut so each sentence starts as its line appears: 2.6, 7.1, 10.6, 16.1, 20.6, 23.9 s"
+  "note": "v4: the music swelled back in every pause between sentences (Mohammad: feels like muting and unmuting); v5 holds the music at one level through the whole narration (voiceopen mode span)"
  }
 }
