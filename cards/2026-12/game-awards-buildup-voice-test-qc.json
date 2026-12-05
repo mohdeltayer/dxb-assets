@@ -1,6 +1,6 @@
 {
  "name": "game-awards-buildup-voice-test",
- "out": "cards/2026-12/game-awards-buildup-voice-test-reel-v2.mp4",
+ "out": "cards/2026-12/game-awards-buildup-voice-test-reel-v3.mp4",
  "verdict": "pass",
  "warnings": [
   {
@@ -35,7 +35,7 @@
   },
   {
    "stage": "shot gate",
-   "detail": "shot 6 (tga-nakwon-teaser.mp4 2.00 s): starts at 2.00 s, before the picture on the server's copy (2.68 s); nearest clean start 2.75 s for the same 2.20 s shot_timing",
+   "detail": "shot 6 (gta6-launch-master.mp4 72.26 s): crosses the trailer's scene cut at 72.77 s (shot 72.26 to 74.46 s; up to the cut it holds 0.47 s); is letterboxed on this stretch (960 of 1080 rows of picture); no clean start of 2.20 s within 12 s: pick another stretch or shorten the shot shot_timing",
    "shot": 6
   },
   {
@@ -84,13 +84,7 @@
    "kind": "picture",
    "slot": 6,
    "step": "a",
-   "why": "drift: kept as a crop, check waived"
-  },
-  {
-   "kind": "picture",
-   "slot": 6,
-   "step": "a",
-   "why": "gta6-launch-master.mp4 at 72.26 s: moved off a repeated moment (respread)"
+   "why": "letterbox, cut: kept as a crop, check waived"
   },
   {
    "kind": "picture",
@@ -165,38 +159,18 @@
    "why": "3.9 s of 4.2 s: shot 7 lengthened by 0.36 s"
   }
  ],
- "job_to_pass_min": 11.4,
- "at": "2026-12-05T17:14:34Z",
+ "job_to_pass_min": 11.8,
+ "at": "2026-12-05T17:27:38Z",
  "findings": [],
  "notes": [
-  "first frame: shot 6 tga-nakwon-teaser.mp4 starts at 2.0 s, the video at 3.02 s; its first 1.02 s are lost",
   "length 25.6 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
   "pace: nothing changes for 4.3 s at 0.0 (change every 4 s)",
   "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
   "render_job: lifeless: {\"score\": 17.6, \"still_share\": 0.168, \"longest_still\": 2.4, \"cuts_per_10s\": 4.29, \"held_under_text\": 0.0, \"secs\": 28.0, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
  ],
- "autofixed": [
-  {
-   "where": "lines 1-4",
-   "rule": "lines",
-   "what": "line 1 does not fit two visual lines at 54 px: cut again as 5 full sentences or clauses across the same shots (23 Nov 2026)",
-   "before": [
-    "حفل The Game Awards يعود يوم الخميس، العاشر من ديسمبر، فجر الجمعة بتوقيت الإمارات.",
-    "إعلانات جديدة، عروض أولى، وجائزة لعبة العام.",
-    "من يفوز هذا العام؟ شاركونا توقعاتكم.",
-    "وتابعوا ديجيتال لاونج، لتصلكم أخبار الحفل أولًا بأول."
-   ],
-   "after": [
-    "حفل The Game Awards\nيعود يوم الخميس،",
-    "العاشر من ديسمبر،\nفجر الجمعة بتوقيت الإمارات",
-    "إعلانات جديدة، عروض أولى،\nوجائزة لعبة العام",
-    "من يفوز هذا العام\nشاركونا توقعاتكم",
-    "وتابعوا ديجيتال لاونج،\nلتصلكم أخبار الحفل أولًا بأول"
-   ]
-  }
- ],
- "job_sha": "8e4038d940a67c2be080beecb0a07bf7273a5423",
- "dispatches": 3,
+ "autofixed": [],
+ "job_sha": "e046a1ef9d7a11900518fe9a5aa29dc46cca3e59",
+ "dispatches": 4,
  "source_summary": {
   "min_height": 1080,
   "max_zoom": 2.0,
@@ -215,274 +189,12 @@
  "job_path": "jobs/done/game-awards-buildup-voice-test.json",
  "stage_minutes": {
   "queue": 0.03,
-  "setup": 0.17,
-  "fetch": 0.33,
-  "shots": 1.15,
-  "checks": 3.43,
-  "render": 4.7,
-  "after": 0.81,
-  "upload": 0.13,
-  "job": 10.42
- },
- "job_after_autofix": {
-  "name": "game-awards-buildup-voice-test",
-  "story": "2026-12-05-game-awards-buildup-voice-test",
-  "kind_news": "event",
-  "template": "trailer",
-  "skin": "house",
-  "built_by": "production-1",
-  "render_lane": "server",
-  "out": "cards/2026-12/game-awards-buildup-voice-test-reel-v2.mp4",
-  "footage": [
-   {
-    "file": "gta6-launch-master.mp4",
-    "repo": "live/2026-11-20/gta6-launch-1080.mp4",
-    "note": "Rockstar launch trailer, 1080p copy"
-   },
-   {
-    "file": "tga-nakwon-teaser.mp4",
-    "steam": 2582960,
-    "trailer": "NAKWON TGA 2026 Teaser",
-    "trailer_id": "2582960"
-   },
-   {
-    "file": "tga-spyro-announce.mp4",
-    "steam": 4245560,
-    "trailer": "Announce",
-    "start": 0,
-    "seconds": 90
-   },
-   {
-    "file": "tga-voice-pad.mp3",
-    "repo": "live/2026-12-05/voice/tga-buildup-hmida-pad18.mp3",
-    "kind": "voice"
-   }
-  ],
-  "shots": [
-   [
-    "tga-spyro-announce.mp4",
-    14.0,
-    3.38,
-    null
-   ],
-   [
-    "tga-nakwon-teaser.mp4",
-    4.4,
-    2.92,
-    null
-   ],
-   [
-    "gta6-launch-master.mp4",
-    4.0,
-    2.92,
-    null
-   ],
-   [
-    "tga-spyro-announce.mp4",
-    45.4,
-    2.04,
-    null
-   ],
-   [
-    "tga-spyro-announce.mp4",
-    60.4,
-    2.04,
-    null
-   ],
-   [
-    "gta6-launch-master.mp4",
-    7.6,
-    3.0,
-    null
-   ],
-   [
-    "tga-nakwon-teaser.mp4",
-    2.0,
-    2.2,
-    null
-   ],
-   [
-    "tga-spyro-announce.mp4",
-    7.6,
-    2.4,
-    null
-   ]
-  ],
-  "lines": [
-   [
-    1,
-    1,
-    [
-     [
-      "حفل The Game Awards\nيعود يوم الخميس،",
-      {
-       "size": 54
-      }
-     ]
-    ]
-   ],
-   [
-    2,
-    2,
-    [
-     [
-      "العاشر من ديسمبر،\nفجر الجمعة بتوقيت الإمارات",
-      {
-       "size": 54
-      }
-     ]
-    ]
-   ],
-   [
-    3,
-    4,
-    [
-     [
-      "إعلانات جديدة، عروض أولى،\nوجائزة لعبة العام",
-      {
-       "size": 54
-      }
-     ]
-    ]
-   ],
-   [
-    5,
-    5,
-    [
-     [
-      "من يفوز هذا العام\nشاركونا توقعاتكم",
-      {
-       "size": 54
-      }
-     ]
-    ]
-   ],
-   [
-    6,
-    7,
-    [
-     [
-      "وتابعوا ديجيتال لاونج،\nلتصلكم أخبار الحفل أولًا بأول",
-      {
-       "size": 54
-      }
-     ]
-    ]
-   ]
-  ],
-  "credits": [
-   [
-    0,
-    0,
-    "لقطات من Spyro: A Realm Beyond، أكتيفيجن",
-    {
-     "size": 34,
-     "band": true
-    }
-   ],
-   [
-    1,
-    1,
-    "لقطات من عرض NAKWON في الحفل، نكسون",
-    {
-     "size": 34,
-     "band": true
-    }
-   ],
-   [
-    2,
-    2,
-    "لقطات من GTA VI، روكستار",
-    {
-     "size": 34,
-     "band": true
-    }
-   ],
-   [
-    3,
-    4,
-    "لقطات من Spyro: A Realm Beyond، أكتيفيجن",
-    {
-     "size": 34,
-     "band": true
-    }
-   ],
-   [
-    5,
-    5,
-    "لقطات من GTA VI، روكستار",
-    {
-     "size": 34,
-     "band": true
-    }
-   ],
-   [
-    6,
-    6,
-    "لقطات من عرض NAKWON في الحفل، نكسون",
-    {
-     "size": 34,
-     "band": true
-    }
-   ],
-   [
-    7,
-    7,
-    "لقطات من Spyro: A Realm Beyond، أكتيفيجن",
-    {
-     "size": 34,
-     "band": true
-    }
-   ]
-  ],
-  "spoken": "أيام قليلة تفصلنا عن أكبر ليلة في عالم الألعاب. حفل The Game Awards يعود يوم الخميس، العاشر من ديسمبر، فجر الجمعة بتوقيت الإمارات. إعلانات جديدة، عروض أولى، وجائزة لعبة العام. من يفوز هذا العام؟ شاركونا توقعاتكم. وتابعوا ديجيتال لاونج، لتصلكم أخبار الحفل أولًا بأول.",
-  "headline": "تفصلنا أيام قليلة\nعن أكبر ليلة في عالم الألعاب",
-  "opener_hook": "تقترب ليلة The Game Awards",
-  "hook_short": "أيام على The Game Awards",
-  "label": "فعالية",
-  "theme": "gold",
-  "source": "ذا غيم أووردز (The Game Awards)",
-  "date": "5 Dec 2026",
-  "genre": [
-   "industry"
-  ],
-  "track": "bed",
-  "audio_split": false,
-  "bed_reason": "stand-in footage from four games' trailers under one voice track: no single trailer stretch fits, so our bed runs under the voice",
-  "voice_open": {
-   "file": "tga-voice-pad.mp3",
-   "duck_db": 18
-  },
-  "opener": {
-   "auto": true
-  },
-  "cut": false,
-  "story_blocks": false,
-  "texts": {
-   "instagram": "تفصلنا أيام قليلة عن حفل The Game Awards، أكبر ليلة في عالم الألعاب.\n\nيعود الحفل يوم الخميس 10 ديسمبر، ويُبث فجر الجمعة بتوقيت الإمارات، ومعه إعلانات جديدة وعروض أولى، وتُمنح فيه جائزة لعبة العام.\n\nمن يفوز بجائزة لعبة العام هذا العام؟ شاركونا توقعاتكم في التعليقات.\n\nاللقطات من عروض رسمية لألعاب GTA VI وNAKWON وSpyro: A Realm Beyond، وليست من الحفل.\n\nالتعليق الصوتي: ElevenLabs\n\n#ألعاب #أخبار_الألعاب #TheGameAwards #TGA",
-   "x": "تفصلنا أيام عن حفل The Game Awards فجر الجمعة بتوقيت الإمارات، فمن يفوز بجائزة لعبة العام؟\n\nالتعليق الصوتي: ElevenLabs",
-   "threads": "تفصلنا أيام عن حفل The Game Awards فجر الجمعة بتوقيت الإمارات، فمن يفوز بجائزة لعبة العام؟ شاركونا توقعاتكم.\n\nالتعليق الصوتي: ElevenLabs"
-  },
-  "angle": {
-   "hook": "days to the biggest night in games",
-   "why_now": "The Game Awards on Thursday 10 Dec (Friday dawn UAE)",
-   "what_it_means_here": "an invitation to Arab readers to follow the show with Digital Lounge",
-   "payoff": "who wins GOTY"
-  },
-  "notes": "Voice test (Mohammad, 5 Dec): ElevenLabs HMIDA eleven_v4, one take, padded 1.8 s so sentence 2 lands after the headline clears. Show footage not reachable from production; Mohammad: 'Find random videos': official trailers of games tied to the show, each credited on screen and in the caption as not from the show.",
-  "layout": "showcase",
-  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
-  "showcase_bg": "blur",
-  "showcase_rows": 3,
-  "showcase_fit": "hero",
-  "head_size": 76,
-  "style": "lines",
-  "jingle": "neon",
-  "sound": "neon",
-  "autofix": false,
-  "rerender": {
-   "reason": "wrong_subject",
-   "note": "v1: voice file not reached on the server, autoshots put Spyro footage under GTA VI credits and a Guilty Gear logo clip; v2 explicit shots from the sheet, credits per shot, voice fetched with the footage, lines set by hand to the narration"
-  }
+  "setup": 0.15,
+  "fetch": 0.29,
+  "shots": 1.24,
+  "checks": 3.48,
+  "render": 4.83,
+  "after": 0.85,
+  "job": 10.7
  }
 }
