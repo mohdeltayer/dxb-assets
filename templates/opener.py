@@ -330,6 +330,23 @@ def card_png(job, opt, path, strength=1.0):
     theme = job.get('theme') or 'cold'
     probe = ImageDraw.Draw(Image.new('L', (W, H)))
     hook = hook_text(job, opt)
+    try:
+        hook_lines(hook, probe, room)
+    except ValueError:                              # a «Name: Subtitle» title too wide: its short form (Dragon Quest
+        for m in re.finditer(r"[A-Za-z][A-Za-z0-9&'’.\-!? ]*:\s+[A-Za-z0-9&][A-Za-z0-9&'’.\-!? ]*", hook):   # Monsters,
+            head_, tail_ = [x.strip() for x in m.group(0).split(':', 1)]   # 5 Dec 2026: no cover at all)
+            for short in (job.get('game_short'), head_, tail_):
+                if not short:
+                    continue
+                cand = hook.replace(m.group(0), str(short))
+                try:
+                    hook_lines(cand, probe, room)
+                    print(f'opener: the long title takes its short form: «{cand}»', flush=True)
+                    hook = cand
+                    break
+                except ValueError:
+                    continue
+            break
     for most in (HOOK_WORDS - 1, HOOK_WORDS - 2):  # too long for two lines: a shorter cut first, never the whole headline
         try:
             hook_lines(hook, probe, room)
