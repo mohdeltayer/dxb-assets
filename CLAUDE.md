@@ -358,6 +358,18 @@ six Devolver games). All autofixes: they repair and continue, never refuse a Ree
   (`opener.SECS`), hook and chips fixed over it; the candidates are ranked for calm motion after them (`opener.motion`:
   no cut, flash, shaking or fast pan, not frozen); key art, a still, or no calm motion after the best still: one slow 3%
   push-in in one direction.
+- Cover frame rules (Mohammad, 5 Dec 2026; 4 of 6 covers wrong: Ocarina Metacritic a fairy, Genshin 7.3 side-on and
+  cut, PUBG studio a hand with a note, GTA VI archive letterboxed with a head cut). The cover is judged with
+  `framepick.judge(..., cover=True)`: 1. a face the face model found, else a whole figure at least 35% of the height
+  (`COVER_FIGURE_H`); a head guessed from a body box, a hand, an object or scenery fails; 2. the subject whole (a figure
+  with a face not cut at the sides or top, without one not cut at all) and the hook on none of the face (2%) and at
+  most 15% of the figure; 3. no readable text in the picture; 4. black bars cropped first (`framepick.unbar`); 5. a story
+  with footage of two games (each footage item's `game`, the story's own footage counting as `job["game"]`, or
+  `"cover_games"`) gets a split cover, the first game named on the right, each half judged as a half, a game with no
+  passing frame on its key art (`opener.split_cover`); 6. no frame passes: the official key art (`framepick.keyart`: the
+  job's key art, the game-art file, Steam's 600x900 library art and hero, the og:image of the official game page), never
+  a weak frame; only with no key art at all is the best frame used, and the log says so. `render_job.hero_first` uses
+  the same rules for the body's first shot.
 - The prepared catalogue feeds the cover and the crop (Mohammad, 5 Dec 2026). The phase 1 intake's manifests
   (`$DXB_CACHE/prepared/<key>/manifest.json`: scenes, faces, side-on flag, subjects, burnt-in text, focus) are read by
   `templates/catalogue.py`, matched to a job's footage by Steam trailer id, appid and trailer name, or file URL, with the

@@ -250,7 +250,9 @@ over footage, the `sfx cue` lines in the check output each tied to a visible
 event, adv-20261030-sfx-mismatch); reason (the shot shows what its line says). Return a compact table,
 one row per shot: shot, time (Reel seconds and source seconds), PASS or FIX
 with the one change needed. Then the Reel-level checks once: cover as a grid
-tile, length against the template target, a change every 3 to 4 s, the last
+tile (5 Dec 2026: a known character's face or whole figure, whole, the hook off it, no
+readable text, no bars; two games, a split cover; else the key art, so a hand, an
+object or scenery on the cover is a FIX), length against the template target, a change every 3 to 4 s, the last
 2 s a picture, sound per the trailer-sound rule (our bed only with its stated
 reason), the audio split's outcome (applied, or why not) and the check that
 every sound heard matches what is on screen and the music track is clean. Verdict: PASS, or the list of fixes. On a second look, check the
