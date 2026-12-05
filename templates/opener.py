@@ -133,10 +133,9 @@ def _focus(job, sh, opt):
 MONTHS = 'يناير|فبراير|مارس|أبريل|مايو|يونيو|يوليو|أغسطس|سبتمبر|أكتوبر|نوفمبر|ديسمبر'
 SIZES = {'kind': (132, 120, 108, 96, 86), 'game': (80, 74, 68, 62, 56, 50, 44, 40, 36), 'fact': (62, 58, 54, 50, 46), 'src': (34, 32, 30)}
 HOOK_SIZE = 84          # the cover hook's one fixed size (Mohammad, 4 Dec 2026: type never shrinks or grows to fit);
-                        # two lines, then three at the same size; a hook that needs more gives way to the headline
+                        # two lines, whole: a hook that does not fit gives way to hook_short, else the Reel stops
 HOOK_SIZES = (HOOK_SIZE,)
 HOOK_3 = ()            # two lines at most (4 Dec 2026, 5)
-HOOK_LAST = (86, 78, 70, 64, 60)   # only when neither hook nor headline fits three lines at HOOK_SIZE: never no cover
 HOOK_GAP = 14                                  # between the hook's two lines
 SRC_Y = 1466                  # the source line's baseline, just above the safe floor (1480)
 STEP = {'kind': 34, 'game': 22, 'fact': 26, 'hook0': HOOK_GAP, 'hook1': HOOK_GAP, 'hook2': 30, 'plat': 30}   # gap under each row
@@ -213,64 +212,53 @@ def layout_top(rows):
 
 
 SPREAD = 8              # cover candidates spread over each footage file (4 Dec 2026 evening)
-HOOK_WORDS = 6          # the cover is a hook, never the news sentence: about six words, two lines (Mohammad, 4 Dec 2026)
 CONNECT = {'و', 'في', 'على', 'إلى', 'من', 'عن', 'مع', 'بعد', 'قبل', 'أن', 'إن', 'التي', 'الذي', 'لـ', 'ب', 'عبر', 'حتى', 'منذ'}
 
 
-def short_hook(text, most=HOOK_WORDS):
-    """`text` cut to a hook of about `most` words: a news label («رسمي:») dropped, cut at a comma or colon inside the
-    first most+1 words when there is one, else after the word `most`, never inside a Latin name and never on a
-    connector (و، في، على...). Text already short comes back as it is."""
-    t = ' '.join(str(text).replace('\n', ' ').split())
-    t = re.sub(r'^[\u0621-\u064A]+\s*:\s*', '', t)          # «رسمي: ...» / «تقرير: ...»: the chip says it
-    if re.match(r'[A-Za-z&]', t):                             # a line opens on an Arabic word: «لعبة» before a game name,
-        t = 'لعبة ' + t                                       # never before a number (STALKER 2, 4 Dec: «لعبة 270 مليون»)
-    w = t.split()
-    if len(w) <= most + 1:
-        return t
-    latin = lambda x: bool(re.match(r'[A-Za-z0-9&]', x))
-    for k in range(min(len(w), most + 1), 2, -1):                 # a clause boundary first
-        if re.search(r'[،:؛,]$', w[k - 1]) and not latin(w[k - 1]):   # never the colon inside a Latin name
-            return ' '.join(w[:k]).rstrip('،:؛,')
-    for k in range(min(len(w) - 1, most + 3), 2, -1):           # then a phrase end: before a connector or a date
-        if (w[k] in CONNECT or re.match(r'\d', w[k])) and w[k - 1] not in CONNECT and not latin(w[k - 1]) \
-                and not w[k - 1].endswith('ـ') and w[k - 1] not in ('لعبة', 'للعبة', 'بلعبة', 'سلسلة', 'لسلسلة'):
-            if any(not latin(x) for x in w[1:k]) and k >= 4:
-                return ' '.join(w[:k]).rstrip('،:؛,.')
-    k = most
-    while k < len(w) and k < most + 4 and latin(w[k]) and latin(w[k - 1]):   # finish a Latin name
-        k += 1
-    while k > 3 and (w[k - 1] in CONNECT or w[k - 1].endswith('ـ')):
-        k -= 1
-    return ' '.join(w[:k]).rstrip('،:؛,.')
+def _tidy(v):
+    """A hook as written, made drawable without losing a word: the news label («رسمي:», the chip says it) off the front,
+    «لـ» before a Latin name written out, «لعبة» ahead of a hook that opens on a Latin name. The last word never changes."""
+    t = '\n'.join(' '.join(ln.split()) for ln in str(v).split('\n') if ln.strip())
+    t = re.sub(r'^[\u0621-\u064A]+\s*:\s*', '', t)
+    t = re.sub(r'(^|\s)لـ\s*(?=[A-Za-z])', r'\1للعبة ', t)   # «لـ Marvel's» flips at a line end (5 Dec 2026)
+    if re.match(r'[A-Za-z&]', t):
+        t = 'لعبة ' + t
+    return t
+
+
+def hook_forms(job, opt):
+    """The cover hook as the job writes it, then its shorter form (Mohammad, 5 Dec 2026, after the Crusader Kings 3 cover
+    went out cut mid-sentence): [(field, text)]. "hook" is the opener's hook, the slip's job["opener_hook"], a string
+    job["hook"], else the headline; "hook_short" is the opener's or the job's. A job written before hook_short existed
+    offers its headline as the short form when it differs. Never a word cut: a form that does not fit is passed over whole."""
+    full = next(((k, v) for k, v in (('opener.hook', opt.get('hook')), ('opener_hook', job.get('opener_hook')),
+                                     ('hook', job.get('hook') if isinstance(job.get('hook'), str) else None),
+                                     ('headline', job.get('headline'))) if v and str(v).strip()), None)
+    short = next(((k, v) for k, v in (('opener.hook_short', opt.get('hook_short')), ('hook_short', job.get('hook_short')))
+                  if v and str(v).strip()), None)
+    if not short and full and full[0] != 'headline' and job.get('headline') and \
+            ' '.join(str(job['headline']).split()) != ' '.join(str(full[1]).split()):
+        short = ('headline', job['headline'])
+    out = []
+    for f in (full, short):
+        if f:
+            t = _tidy(f[1])
+            if re.match(r'[0-9]', t):           # a hook opening on a number cannot open a right-to-left line
+                print(f'opener: {f[0]} «{t[:60]}» opens on a number; passed over (write it to open on a word)', flush=True)
+                continue
+            out.append((f[0], t))
+    return out
 
 
 def hook_text(job, opt):
-    """The opening card's large line (Mohammad, 3 Dec 2026): a free hook sentence from the story (the opener's "hook",
-    the slip's hook as job["opener_hook"], a string job["hook"]), else the headline, cut to a hook of about six words
-    (4 Dec 2026: the full news goes in the lines under the trailer, never on the cover). The news kind is only in the chip."""
-    digit_first = None
-    for v in (opt.get('hook'), job.get('opener_hook'), job.get('hook') if isinstance(job.get('hook'), str) else None,
-              job.get('headline')):
-        if v and str(v).strip():
-            if re.match(r'[0-9]', str(v).strip()):  # a hook opening on a number cannot open a right-to-left line
-                digit_first = digit_first or str(v).strip()
-                continue
-            v = re.sub(r'(^|\s)لـ\s*(?=[A-Za-z])', r'\1للعبة ', str(v))   # «لـ Marvel's» flips at a line end (5 Dec 2026)
-            h = short_hook(v)
-            g = str(job.get('game_short') or game_text(job) or '').strip()
-            if g and g.lower() in str(v).lower() and g.lower() not in h.lower() and len(str(v).split()) <= HOOK_WORDS + 3:
-                h = ' '.join(str(v).split())    # the cut would drop the game's name: the whole hook, if it fits two lines
-            if h != ' '.join(str(v).split()):
-                print(f'opener: hook cut to «{h}» (from «{" ".join(str(v).split())[:90]}»)', flush=True)
-            return h
-    g = str(job.get('game_short') or game_text(job) or '').strip()
-    if digit_first and g:                       # every source opens on a number: the game's name leads it (4 Dec 2026)
-        t = re.sub(r'\s+(?:في|على|لـ|ل)\s*(?:لعبة\s+)?' + re.escape(g) + r'\s*$', '', ' '.join(digit_first.split()), flags=re.I)
-        h = f'لعبة {g}: {t}'
-        print(f'opener: hook «{digit_first[:60]}» opens on a number; set as «{h}»', flush=True)
-        return h
-    return kind_text(job)
+    """The hook the cover draws first (the whole sentence, never cut), else the news kind."""
+    forms = hook_forms(job, opt)
+    return forms[0][1].replace('\n', ' ') if forms else kind_text(job)
+
+
+def last_word(t):
+    w = re.findall(r'[\w\u0600-\u06FF]+', str(t))
+    return w[-1] if w else ''
 
 
 def hook_lines(text, probe, room):
@@ -306,15 +294,63 @@ def hook_lines(text, probe, room):
     raise ValueError(f'opener: the hook «{text}» does not fit {3 if HOOK_3 else 2} lines at {(HOOK_3 or HOOK_SIZES)[-1]} px; shorten it')
 
 
-def hook_lines_last(text, probe, room):
-    """The last resort for a cover with neither hook nor headline fitting at HOOK_SIZE: the old steps down."""
-    global HOOK_SIZES, HOOK_3
-    keep = HOOK_SIZES, HOOK_3
-    HOOK_SIZES, HOOK_3 = HOOK_LAST, HOOK_LAST
-    try:
-        return hook_lines(text, probe, room)
-    finally:
-        HOOK_SIZES, HOOK_3 = keep
+LIMIT_SAMPLES = (                                   # the two-line limit as characters a line, for the desk board
+    ('with a long game name', 'تكشف Final Fantasy VII Rebirth عن موعد صدورها على أجهزة الجيل الجديد قريبًا جدًا'),
+    ('Arabic only', 'تكشف الشركة اليابانية عن موعد صدور لعبتها الجديدة على أجهزة الجيل الحالي قريبًا جدًا'),
+)
+
+
+def chars_per_line(probe=None, room=None):
+    """{sample: characters (spaces included) of the longest run of whole words that fits one hook line at HOOK_SIZE}."""
+    import reel
+    from PIL import Image, ImageDraw
+    A, G = reel.A, reel.G
+    probe = probe or ImageDraw.Draw(Image.new('L', (reel.W, reel.H)))
+    room = room or reel.W - reel.L - reel.R
+    f = A.F('Bold', HOOK_SIZE)
+    out = {}
+    for name, t in LIMIT_SAMPLES:
+        w, best = t.split(), 0
+        for k in range(1, len(w) + 1):
+            if probe.textlength(' '.join(w[:k]), font=f, **G.AR) <= room:
+                best = len(' '.join(w[:k]))
+        out[name] = best
+    return out
+
+
+class HookUnreadable(ValueError):
+    """The cover hook and its short form both fail two lines at HOOK_SIZE: unreadable text, the Reel stops."""
+
+
+def cover_hook(job, opt=None, probe=None, room=None):
+    """(lines, text): the first of the job's hook forms that fits two lines at the fixed HOOK_SIZE with every line opening
+    on an Arabic word, whole. Raises HookUnreadable naming both (Mohammad, 5 Dec 2026: a cut sentence is unreadable
+    text; the Reel goes back for a rewrite). The drawn lines end on the text's own last word, or it stops too."""
+    import reel
+    from PIL import Image, ImageDraw
+    opt = opt if opt is not None else (job['opener'] if isinstance(job.get('opener'), dict) else {})
+    probe = probe or ImageDraw.Draw(Image.new('L', (reel.W, reel.H)))
+    room = room or reel.W - reel.L - reel.R
+    forms = hook_forms(job, opt)
+    if not forms:
+        return hook_lines(kind_text(job), probe, room)[0], kind_text(job)
+    tried = []
+    for field, t in forms:
+        try:
+            hl, _ = hook_lines(t, probe, room)
+            reel.rtl_starts(hl, 'opener')
+        except ValueError as e:
+            tried.append(f'{field} «{t.replace(chr(10), " ")}»: {str(e).split(";")[0]}')
+            print(f'opener: {field} does not fit two lines at {HOOK_SIZE} px whole; passed over', flush=True)
+            continue
+        if last_word(' '.join(hl)) != last_word(t) or len(' '.join(hl).split()) != len(t.split()):
+            tried.append(f'{field} «{t}»: drawn as «{" / ".join(hl)}», words lost')
+            continue
+        if field != forms[0][0]:
+            print(f'opener: the cover takes {field}: «{t}»', flush=True)
+        return hl, t
+    raise HookUnreadable('cover hook: unreadable text, the hook does not fit two lines at '
+                         f'{HOOK_SIZE} px and is never cut; write a shorter "hook_short" (' + ' | '.join(tried) + ')')
 
 
 def card_png(job, opt, path, strength=1.0):
@@ -329,65 +365,8 @@ def card_png(job, opt, path, strength=1.0):
     room = W - L - R
     theme = job.get('theme') or 'cold'
     probe = ImageDraw.Draw(Image.new('L', (W, H)))
-    hook = hook_text(job, opt)
-    try:
-        hook_lines(hook, probe, room)
-    except ValueError:                              # a «Name: Subtitle» title too wide: its short form (Dragon Quest
-        for m in re.finditer(r"[A-Za-z][A-Za-z0-9&'’.\-!? ]*:\s+[A-Za-z0-9&][A-Za-z0-9&'’.\-!? ]*", hook):   # Monsters,
-            head_, tail_ = [x.strip() for x in m.group(0).split(':', 1)]   # 5 Dec 2026: no cover at all)
-            for short in (job.get('game_short'), head_, tail_):
-                if not short:
-                    continue
-                cand = hook.replace(m.group(0), str(short))
-                try:
-                    hook_lines(cand, probe, room)
-                    print(f'opener: the long title takes its short form: «{cand}»', flush=True)
-                    hook = cand
-                    break
-                except ValueError:
-                    continue
-            break
-    for most in (HOOK_WORDS - 1, HOOK_WORDS - 2):  # too long for two lines: a shorter cut first, never the whole headline
-        try:
-            hook_lines(hook, probe, room)
-            break
-        except ValueError:
-            shorter = short_hook(hook, most)
-            if shorter == hook:
-                break
-            print(f'opener: hook too long for two lines; cut to «{shorter}»', flush=True)
-            hook = shorter
-    try:
-        hl, hsz = hook_lines(hook, probe, room)
-    except ValueError as e:                         # a hook that cannot fit: the headline (it fits the same width)
-        if not job.get('headline') or hook == str(job['headline']).strip():
-            hl, hsz = hook_lines_last(hook, probe, room)
-            print(f'opener: {e}; set at {hsz} px (write it shorter)', flush=True)
-        else:
-            print(f'opener: {e}; the headline takes its place', flush=True)
-            short_h, hook = hook, str(job['headline']).strip()
-            try:
-                hl, hsz = hook_lines(hook, probe, room)
-            except ValueError:
-                try:                                # the shorter hook a size down before the long headline (Dragon
-                    hl, hsz = hook_lines_last(short_h, probe, room)   # Quest Monsters, 5 Dec 2026: no cover at all)
-                    hook = short_h
-                    print(f'opener: the headline does not fit either; the hook set at {hsz} px', flush=True)
-                except ValueError:
-                    hl, hsz = hook_lines_last(hook, probe, room)
-                    print(f'opener: the headline does not fit three lines at {HOOK_SIZE} px either; set at {hsz} px', flush=True)
-    try:                                            # a hook line opening on a Latin word or digit: the headline
-        reel.rtl_starts(hl, 'opener')              # (Marathon, 3 Dec 2026: «Marathon مجانية للجميع» left no card)
-    except ValueError as e:
-        if not job.get('headline') or hook == str(job['headline']).strip():
-            raise
-        print(f'opener: {e}; the headline takes its place', flush=True)
-        hook = str(job['headline']).strip()
-        try:
-            hl, hsz = hook_lines(hook, probe, room)
-        except ValueError:
-            hl, hsz = hook_lines_last(hook, probe, room)
-            print(f'opener: the headline does not fit three lines at {HOOK_SIZE} px either; set at {hsz} px', flush=True)
+    hl, hook = cover_hook(job, opt, probe, room)
+    hsz = HOOK_SIZE
     g = game_text(job)                              # the hook exactly as the story supplies it, nothing joined to it
     if g and g.lower() not in hook.lower() and (job.get('game') or '').lower() not in hook.lower():   # (Mohammad, 3 Dec)
         print(f'opener: the hook does not name the game ({g}); shown as supplied', flush=True)
@@ -805,6 +784,9 @@ def build(job, upath, video, resolved=None):
             f'(tried {tried})')
 
 
+if __name__ == '__main__' and sys.argv[1:2] == ['limit']:   # opener.py limit (needs the Dubai font)
+    print('HOOK_LIMIT_JSON: ' + json.dumps(chars_per_line(), ensure_ascii=False))
+    sys.exit(0)
 if __name__ == '__main__':
     j = json.load(open(sys.argv[1], encoding='utf-8'))
     o = j['opener'] if isinstance(j.get('opener'), dict) else {}

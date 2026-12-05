@@ -1,0 +1,65 @@
+"""The cover hook is never cut (Mohammad, 5 Dec 2026, Crusader Kings 3: «اعترف مدير Crusader Kings 3 باستخدام»)."""
+import unittest
+
+import opener as O
+import framepick as FP
+
+CK = 'اعترف مدير Crusader Kings 3 باستخدام الذكاء الاصطناعي'
+
+
+class Forms(unittest.TestCase):
+    def test_whole_hook_then_short(self):
+        f = O.hook_forms({'headline': 'h', 'opener_hook': CK, 'hook_short': 'مدير Crusader Kings 3 يعترف'}, {})
+        self.assertEqual(f, [('opener_hook', CK), ('hook_short', 'مدير Crusader Kings 3 يعترف')])
+
+    def test_never_cut(self):
+        self.assertEqual(O.hook_text({'opener_hook': CK}, {}), CK)
+
+    def test_legacy_headline_as_short(self):
+        f = O.hook_forms({'headline': 'سطر\nثان', 'opener_hook': CK}, {})
+        self.assertEqual(f[1], ('headline', 'سطر\nثان'))
+
+    def test_last_word(self):
+        self.assertEqual(O.last_word(CK), 'الاصطناعي')
+
+
+class Stop(unittest.TestCase):
+    def setUp(self):
+        self.keep = O.hook_lines
+
+    def tearDown(self):
+        O.hook_lines = self.keep
+
+    def fake(self, fits):
+        def hl(text, probe, room):
+            if text not in fits:
+                raise ValueError('does not fit')
+            return [text], O.HOOK_SIZE
+        O.hook_lines = hl
+
+    def test_short_form_used(self):
+        self.fake({'مدير Crusader Kings 3 يعترف'})
+        job = {'opener_hook': CK, 'hook_short': 'مدير Crusader Kings 3 يعترف', 'headline': 'x'}
+        try:
+            self.assertEqual(O.cover_hook(job, {}, probe=object(), room=814)[1], 'مدير Crusader Kings 3 يعترف')
+        except ImportError:
+            self.skipTest('no PIL')
+
+    def test_neither_fits_stops(self):
+        self.fake(set())
+        job = {'opener_hook': CK, 'hook_short': 'مدير Crusader Kings 3 يعترف'}
+        with self.assertRaises(O.HookUnreadable) as e:
+            O.cover_hook(job, {}, probe=object(), room=814)
+        self.assertIn('cover hook: unreadable text', str(e.exception))
+
+
+class CutFace(unittest.TestCase):
+    def test_face_mostly_outside_is_still_cut(self):
+        det = {'faces': [(0.05, 0.2, 0.2, 0.4)], 'face': None, 'boxes': []}
+        win = (0.1, 0.0, 0.6, 1.0)
+        h = FP._heads(det, win)[0]
+        self.assertTrue(0 < FP._inter(h, win) < 0.97 * FP._area(h))
+
+
+if __name__ == '__main__':
+    unittest.main()

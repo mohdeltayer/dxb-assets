@@ -957,7 +957,7 @@ def fix(job):
             changes.append({'where': where, 'before': t, 'after': new,
                             'what': 'household company on screen in Arabic only: ' + ', '.join(done)})
         return new
-    for key in ('headline', 'spoken', 'opener_hook', 'hook'):
+    for key in ('headline', 'spoken', 'opener_hook', 'hook', 'hook_short'):
         if isinstance(j.get(key), str):
             j[key] = house(key, j[key])
     for grp in j.get('lines') or []:

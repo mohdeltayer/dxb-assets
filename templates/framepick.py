@@ -182,7 +182,8 @@ def detect(paths):
                     hw = min(bw * 0.3, bh * 0.12)
                     face = (cx - hw, y0, cx + hw, y0 + min(bh * 0.22, hw * 2.6), 'proxy')
             tx = [t for t in tx if t[2] - t[0] >= TEXT_MIN_W and (t[2] - t[0]) >= 1.5 * (t[3] - t[1])]
-            _DET[_key(p)] = {'boxes': [x for x in b if x[5] >= (0.15 if x[4] == 0 else 0.30)], 'face': face, 'text': tx}
+            _DET[_key(p)] = {'boxes': [x for x in b if x[5] >= (0.15 if x[4] == 0 else 0.30)], 'face': face, 'text': tx,
+                             'faces': [tuple(x[:4]) for x in yf or []]}   # every face found (5 Dec 2026, the cut king)
         SPENT[0] += time.time() - t0
     return [_DET[_key(p)] for p in paths]
 
@@ -292,6 +293,20 @@ def _lit_face(path, win):
         return False
 
 
+def _heads(det, win):
+    """Every face or head in the picture big enough to be a subject: the face models' finds and the tops of tall person
+    boxes (painted or stylised faces the face model misses), in image coordinates."""
+    wh = win[3] - win[1]
+    out = [tuple(f[:4]) for f in (det.get('faces') or []) + ([det['face']] if det.get('face') else [])]
+    for x in det.get('boxes') or []:
+        if x[4] == 0 and x[5] >= 0.5 and x[3] - x[1] >= 0.25:
+            x0, y0, x1, y1 = x[:4]
+            bw, bh = x1 - x0, y1 - y0
+            cx, hw = (x0 + x1) / 2, min(bw * 0.3, bh * 0.12)
+            out.append((cx - hw, y0, cx + hw, y0 + min(bh * 0.22, hw * 2.6)))
+    return [h for h in out if (h[3] - h[1]) / wh >= FACE_MIN]
+
+
 COVER_UNDER_FACE = 0.02   # the cover (Mohammad, 5 Dec 2026, 2): the hook never covers the face
 COVER_UNDER_FIGURE = 0.15  # nor more than a sliver of the figure
 COVER_FIGURE_H = 0.35      # with no face found, a figure this tall (share of the window) or it is a hand, a back or a crowd
@@ -390,7 +405,11 @@ def judge(path, win=(0.0, 0.0, 1.0, 1.0), mask=None, sides='lrtb', text=True, st
         why.append(f'no clear subject ({flat:.0%} empty)')
     elif subject and flat > FLAT_MAX_SUBJECT:
         why.append(f'mostly empty ({flat:.0%})')
-    if face:
+    if cover and any(_inter(h, win) > 0 and _inter(h, win) < 0.97 * _area(h) or _touch(h, win)
+                     for h in _heads(det, win) if _inter(h, win) > 0):
+        why.append('face cut by the edge')       # the cover (Mohammad, 5 Dec 2026, 4): any face or head the window cuts,
+                                                 # however little of it is left inside (Crusader Kings 3: the king's face)
+    if face and 'face cut by the edge' not in why:
         if _cut(face, win, sides if proxy else 'lrtb') or (cover and _touch(face, win)):
             why.append('face cut by the edge')
         elif _under(face, win, mask) > (COVER_UNDER_FACE if cover else UNDER_FACE):

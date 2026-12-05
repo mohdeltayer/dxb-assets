@@ -2443,6 +2443,10 @@ def textcheck(job, collect=None):
         skin = job.get('skin') if job.get('skin') in reel.SK.KITS and job.get('label') != 'عاجل' else None
         _do('headline', reel.head_layer, job['headline'], job['label'], f'{tmp}/h.png', job['source'], job['date'],
             job.get('country'), hs=job.get('head_size', reel.HEAD_SIZE), skin=skin)
+        if job.get('opener'):                  # the cover hook whole at its fixed size, or hook_short (5 Dec 2026)
+            import opener as _OP
+            _do('cover hook', _OP.cover_hook, job)
+            print('HOOK_LIMIT_JSON: ' + json.dumps(_OP.chars_per_line(), ensure_ascii=False), flush=True)
         show = showcase_of(job)                # the showcase draws its lines, facts and credits in the bottom band
         if show:
             try:
@@ -3179,6 +3183,7 @@ def run(job, draft=False):
     if job.get('opener') and not draft:         # the opening card of the new default layout (Mohammad, 1 Dec 2026)
         import opener as OP
         import softgate as SG_
+        OP.cover_hook(job)                      # never guarded: a cover hook cut or unfitting stops the Reel (5 Dec 2026)
         note = SG_.guarded('opener', OP.build, job, C.U, video, shot_list)
         print(f'render_job: opener: {note or "not joined (see warnings)"}', flush=True)
     if job.get('voice_open') and not draft:     # Mohammad's voice as the opening sound (5 Dec 2026, D)
