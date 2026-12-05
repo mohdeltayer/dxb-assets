@@ -1455,7 +1455,7 @@ def hero_first(job):
     cands = []
     moments = [float(sh[1]) + float(sh[2]) * 0.5 for sh in shots[:8]   # the story's own shots first (Iron Man, 5 Dec:
                if isinstance(sh, list) and sh[0] == f and isinstance(sh[1], (int, float))]   # Tony Stark at 19.1 s)
-    moments += [dur * (0.06 + 0.78 * k / 7) for k in range(8)]
+    moments = moments[:5] + [dur * (0.06 + 0.78 * k / 5) for k in range(6)]   # 11 frames at most (render time)
     for k, t in enumerate(moments):
         p = FP.video_frame(src, t, os.path.join(tmp, f'c{k}.png'), width=1280)
         if p:
@@ -1498,7 +1498,7 @@ def hero_crop(job):
     shots = job.get('shots') or []
     tmp = tempfile.mkdtemp(prefix='hero-')
     out, n, full_idx = [], 0, []
-    t_end = time.time() + 90
+    t_end = time.time() + 45                   # render time: one frame a shot, 45 s at most (Power Rangers, 5 Dec 2026)
     for i, sh in enumerate(shots):
         if not (isinstance(sh, list) and len(sh) > 2 and str(sh[0]).lower().endswith(VIDEO_EXT)
                 and isinstance(sh[1], (int, float)) and os.path.exists(C.U + sh[0])):
@@ -1508,7 +1508,7 @@ def hero_crop(job):
             out.append(f'shot {i}: full (time)')
             continue
         frames = []
-        for t in (float(sh[1]) + 0.1, float(sh[1]) + float(sh[2]) * 0.5):
+        for t in (float(sh[1]) + float(sh[2]) * 0.5,):
             n += 1
             px = os.path.join(C.U, 'scanproxy', sh[0])
             src = px if os.path.isfile(px) and not os.path.islink(px) else C.U + sh[0]
@@ -1520,8 +1520,8 @@ def hero_crop(job):
         FP.detect(frames)
         base = [set(FP.judge(p, (0.0, 0.0, 1.0, 1.0), None, sides='')['why']) for p in frames]
         best = None
-        for k in range(11):
-            fo = k / 10
+        for k in range(6):
+            fo = k / 5
             x0 = (1 - HERO_SHARE) * fo
             vs = [FP.judge(p, (x0, 0.0, x0 + HERO_SHARE, 1.0), None, sides='lr') for p in frames]
             new = [w for v, b in zip(vs, base) for w in v['why'] if w not in b and
