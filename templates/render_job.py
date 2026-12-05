@@ -3245,6 +3245,18 @@ if __name__ == '__main__':
                 for p in buildgate.problems(gate_path, job)]
         if any(str(e.get('detail', '')).startswith('spoken: ') for e in errs):
             job = dict(job, _gate_spoken=True)   # the gate already lists the missing paragraph; the text check skips it
+        import softgate as SG0
+        if SG0.soft(job) and job.get('kind') not in ('breaking', 'famitsu') and job.get('spoken') \
+                and job.get('layout') in (None, 'showcase') and profile_of(job) != 'breaking':
+            import copy                         # the lines the render will draw (Dragon Quest Monsters, 5 Dec 2026: an old
+            drawn = copy.deepcopy(job)          # over-wide line that the new layout never draws stopped the job here):
+            try:                                # the new layout and its story blocks, checked instead of the job's lines
+                default_layout(drawn)
+                if drawn.get('story_blocks'):
+                    story_blocks(drawn)
+                    job = drawn
+            except Exception as e:              # noqa: BLE001  the job's own lines are checked as before
+                print(f'text check: story blocks not built ({type(e).__name__}: {e}); the job\'s lines are checked', flush=True)
         try:
             textcheck(job, collect=errs)
         except Exception as e:             # anything unforeseen still reports with the rest
