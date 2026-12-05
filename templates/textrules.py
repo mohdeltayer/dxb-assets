@@ -603,6 +603,31 @@ def _fix_text(t):
     return out, ch
 
 
+HOUSEHOLD = {                 # household companies: Arabic only on screen, no Latin bracket (Mohammad, 5 Dec 2026, A2)
+    'sony': 'سوني', 'sony interactive entertainment': 'سوني', 'nintendo': 'نينتيندو', 'microsoft': 'مايكروسوفت',
+    'rockstar': 'روكستار', 'rockstar games': 'روكستار', 'capcom': 'كابكوم', 'ubisoft': 'يوبيسوفت', 'sega': 'سيغا',
+    'konami': 'كونامي', 'bandai namco': 'بانداي نامكو', 'bandai namco entertainment': 'بانداي نامكو',
+    'square enix': 'سكوير إنكس', 'electronic arts': 'إلكترونيك آرتس', 'ea': 'إلكترونيك آرتس', 'activision': 'أكتيفيجن',
+    'valve': 'فالف', 'epic games': 'إيبك غيمز'}
+
+
+def household_brackets(text):
+    """On-screen text with the Latin bracket dropped after a household company («سوني (Sony)» becomes «سوني»); captions
+    and post texts are not passed here and keep it. Returns (new text, [names])."""
+    if not isinstance(text, str) or '(' not in text:
+        return text, []
+    done = []
+
+    def sub(m):
+        la = m.group(1).strip()
+        if la.lower() in HOUSEHOLD:
+            done.append(la)
+            return ''
+        return m.group(0)
+    new = re.sub(r'\s*\(([A-Za-z][A-Za-z .&\-]*)\)', sub, text)
+    return new, done
+
+
 def latin_unknown_names(text, table):
     """Names rule correction (Mohammad and advisor, 21 Nov 2026): a «Arabic (Latin)» pair whose Latin names-ar and the
     glossary do not list is written in Latin letters as given, never refused, so no unvetted Arabic spelling goes on
@@ -925,6 +950,23 @@ def fix(job):
                         x[0] = lat('line', x[0])
     if review:
         j['names_to_review'] = review
+
+    def house(where, t):                                 # household companies Arabic only on screen (5 Dec 2026)
+        new, done = household_brackets(t)
+        if done:
+            changes.append({'where': where, 'before': t, 'after': new,
+                            'what': 'household company on screen in Arabic only: ' + ', '.join(done)})
+        return new
+    for key in ('headline', 'spoken', 'opener_hook', 'hook'):
+        if isinstance(j.get(key), str):
+            j[key] = house(key, j[key])
+    for grp in j.get('lines') or []:
+        if isinstance(grp, list) and len(grp) >= 3:
+            for k, x in enumerate(grp[2]):
+                if isinstance(x, str):
+                    grp[2][k] = house('line', x)
+                elif isinstance(x, list) and x and isinstance(x[0], str):
+                    x[0] = house('line', x[0])
     names = [n for n in ([game_of(j)] + game_short_of(j)) if n]       # 25 Nov 2026: autofix, never a refusal
     if isinstance(j.get('headline'), str):
         h, w = shorten_headline(j['headline'], game_short_of(j) + ([game_of(j)] if game_of(j) else []))

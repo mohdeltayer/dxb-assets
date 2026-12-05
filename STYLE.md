@@ -139,11 +139,25 @@ as any change to a rule (Mohammad, 13 Oct 2026, review priority 1).
   - Companies, studios, outlets and people are written in Arabic with the
     Latin in brackets at first mention, on screen too.
   - Say what an unfamiliar name is («استوديو…», «صانع المحتوى…»).
-- **Verb first and tense** (Mohammad, 5 Dec 2026): hooks, headers and lines are
-  Arabic verbal sentences, verb first («سينتهي اللعب أونلاين في Power Rangers»,
-  not «اللعب أونلاين في Power Rangers ينتهي»); not yet happened takes سـ
-  (سينتهي، ستصدر، سيصل), happening now the present, happened the past (صدرت،
-  أُعلن). Read the hook aloud before committing the job.
+- **Writing rules, 5 Dec 2026** (Mohammad, from the news-writing-comparison doc; glossary rows in `arabic/house-glossary.md`):
+  1. Verb first, or the subject followed at once by its verb («سينتهي اللعب أونلاين في Power Rangers»;
+     «روكستار تهدي المكتبة...»); never the verb hanging at the end («اللعب أونلاين في Power Rangers ينتهي» is out).
+     Not yet happened takes سـ and, where space allows, its date; now the present; done the past (صدرت، أُعلن).
+     Read the hook aloud before committing the job.
+  2. Household companies on screen (cover, header, lines) in Arabic only, no Latin bracket: سوني، نينتيندو،
+     مايكروسوفت، روكستار، كابكوم، يوبيسوفت، سيغا، كونامي، بانداي نامكو، سكوير إنكس، إلكترونيك آرتس، أكتيفيجن، فالف،
+     إيبك غيمز. Lesser-known studios, outlets and people keep the bracket at first mention; captions keep it for every
+     name. This replaces the 4 Oct "Reels carry the Latin too" rule for these names.
+  3. One attributed line of why when the fact alone confuses (two games at 99: the list orders by a more exact score the
+     site does not display).
+  4. Plain hedges when a fact can change: «حتى الآن»، «وقت كتابة الخبر»، «بحسب».
+  5. A header may add a pull («روكستار تهدي أرشيف GTA VI لمكتبة فرنسا.. ماذا يضم؟») when the Reel answers it; never on
+     the cover hook, never a promise the Reel does not keep, no exclamation marks.
+  6. Keep: a report stays تقرير, a hook names one concrete thing, no hype words.
+- **Big stories get up to three Reels in 48 hours** (Mohammad, 5 Dec 2026): 1. the news at once (Production 2);
+  2. "everything we know" (platforms, date, studio, what the footage shows, what is not announced); 3. one notable
+  detail or the reaction (a confirmed feature, a statement, a number). Each a different angle on different footage,
+  never the same news twice. Production 1 builds 2 and 3 as special pieces and writes the angles taken on the desk board.
 - **Release verbs [games]** (Mohammad, 28 Oct 2026; 5 Dec 2026): a release date still to come takes
   ستصدر (ستصدر اللعبة في 28 يناير 2027); out now is متوفرة الآن or صدرت اليوم;
   coming to a platform is ستصل إلى or قادمة إلى + the platform; announced with

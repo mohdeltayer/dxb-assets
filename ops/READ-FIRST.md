@@ -96,6 +96,19 @@ slot with no post 20 minutes before it).
    Keep at least 6 finished undated Reels (ops/cadence.json buffer_target) as Publer drafts labelled kind:evergreen, listed in `newsroom/evergreen.md` (Status "ready"); fewer is a keeper alarm, and a
    run that builds no news builds a bank piece (the idle card's bank step is mandatory then).
 
+## 4b. Writing rules and big stories (Mohammad, 5 Dec 2026; details in STYLE.md "Writing rules, 5 Dec 2026")
+- Hooks, headers, lines: verb first, or the subject at once followed by its verb; never the verb at the end. A future
+  event takes سـ and its date where space allows. Read the hook aloud before committing the job.
+- On screen, household companies in Arabic only, no bracket (the glossary's list: سوني، نينتيندو، مايكروسوفت، روكستار،
+  كابكوم، يوبيسوفت، سيغا، كونامي، بانداي نامكو، سكوير إنكس، إلكترونيك آرتس، أكتيفيجن، فالف، إيبك غيمز); others keep the
+  bracket at first mention; captions keep it for every name.
+- One attributed line of why when the fact alone confuses; plain hedges («حتى الآن»، «وقت كتابة الخبر»، «بحسب»); a header
+  may add a pull («.. ماذا يضم؟») only when the Reel answers it, never on the cover hook, no exclamation marks; a report
+  stays تقرير; no hype words.
+- Big stories: up to three Reels in 48 hours, each a different angle and footage. Production 2 posts the news at once;
+  Production 1 builds "everything we know" and "the detail or reaction" as special pieces and writes the angles taken
+  on the desk board. Check the board before building a second piece on a big story.
+
 ## 5. Never
 - Clone dxb-assets in full (33 GB), or run `git log --stat`, `-p` or blame (each pulls media blobs).
 - Post without the ledger and Publer check, or past a hold, a deadline answer, or the gate.

@@ -78,6 +78,12 @@ to it), so it must read as a complete Arabic sentence that names the game.
   الممثل…) is a required edit, above all when the name is also a game, studio
   or product; X and Threads text that carries a quote, report, rumour, leak or
   interview without naming its source («لموقع …»، «حسب …») is a required edit.
+- Household names on screen (Mohammad, 5 Dec 2026), also `house_rule`: on the
+  cover line, header and story lines the glossary's household companies (سوني،
+  نينتيندو، مايكروسوفت، روكستار ...) are Arabic only; a Latin bracket after one of
+  them there is a required edit. Captions and post texts keep the bracket. A
+  header pull («.. ماذا يضم؟») with an exclamation mark, or on the cover line, is
+  a required edit.
 - Verb first and tense (Mohammad, 5 Dec 2026), also `house_rule`: a hook (the
   cover line), header or story line written as a translated English headline,
   a noun phrase with the verb at the end («اللعب أونلاين في Power Rangers

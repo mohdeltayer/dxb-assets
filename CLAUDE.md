@@ -150,7 +150,8 @@ Reels from 06:30 Friday; plan `notes/tga-costream-plan.md`, check-in set for 3 D
   spellings: `newsroom/names-ar.md`.
 - Names: games, series, characters and platforms stay in English as the publisher writes them (never in Arabic letters;
   the text check stops a game spelt in Arabic). Companies, studios, outlets and people: Arabic then the Latin in brackets
-  at first mention, Arabic alone after; a name names-ar does not list is written in Latin as given (never a refusal) and
+  at first mention, Arabic alone after (5 Dec 2026: on screen, the household companies in the glossary's list are Arabic only,
+  no bracket; STYLE.md "Writing rules, 5 Dec 2026"); a name names-ar does not list is written in Latin as given (never a refusal) and
   goes to `names_to_review`. Credits use the credit ladder (section 4). [Two accounts; Names rule correction]
 - Direction: every post, paragraph and on-screen visual line starts with an Arabic word. No Arabic prefix glued to a Latin
   name on screen («لجهاز Switch 2», not «لـSwitch 2»); no sign at the end of a Latin name or number on screen or in post

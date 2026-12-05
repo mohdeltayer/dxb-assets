@@ -57,7 +57,8 @@ Status: **Approved** (Mohammad, in the glossary or on a card) · **In use** (con
 | Sony | سوني | In use |
 | Microsoft | مايكروسوفت | In use |
 | Xbox (the company, as subject) | إكس بوكس | In use (the platform name stays Xbox) |
-| Square Enix | سكوير | Approved 5 Oct (not سكوير إنكس) |
+| Square Enix | سكوير إنكس | Mohammad, 5 Dec 2026 (household list; replaces سكوير of 5 Oct) |
+| Konami | كونامي | Mohammad, 5 Dec 2026 (household list) |
 | Bandai Namco | بانداي نامكو | Approved 27 Sep (never باندا نامكو) |
 | SEGA | سيغا | Proposed 3 Nov |
 | PICO PARK Inc. (Sonic Pico Park publisher) | بيكو بارك | Proposed 13 Nov (builder-0015); bracket at first mention |
@@ -70,7 +71,7 @@ Status: **Approved** (Mohammad, in the glossary or on a card) · **In use** (con
 | Rockstar Games | روكستار | In use |
 | Bethesda | بيثيسدا | In use |
 | Blizzard | بليزارد | Proposed 3 Nov |
-| Epic Games | إيبك غيمز | Check: posts used both إيبك غيمز and إيبك جيمز |
+| Epic Games | إيبك غيمز | Mohammad, 5 Dec 2026 (household list; not إيبك جيمز) |
 | HoYoverse | هويوفيرس | Proposed 3 Nov |
 | NetEase Games | نت إيز غيمز | In use |
 | NVIDIA | إنفيديا | Proposed 14 Nov 2026 (Where Winds Meet DLSS 5 Reel; bracket at first mention) |
