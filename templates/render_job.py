@@ -1435,6 +1435,22 @@ HERO_SHARE = 0.80        # the share of a 16:9 frame's width the hero box is jud
                          # to 0.92): a crop that keeps a face, a figure and readable text whole at 0.80 keeps them in the box
 
 
+def _hero_runs_clean(src, st, d0, tmp):
+    """True when the opening shot stays clean to its end: frames at its middle and its end show no slate, logo card or
+    burnt-in text and are not black (framepick's rules, text strict)."""
+    import framepick as FP
+    for k, t in enumerate((st + d0 * 0.5, st + max(0.2, d0 - 0.15))):
+        p = FP.video_frame(src, t, os.path.join(tmp, f'run{k}-{st:.2f}.png'), width=1280)
+        if not p:
+            continue
+        v = FP.judge(p, strict=True)
+        if any(w.startswith(('a publisher slate', 'source text', 'black', 'too dark')) for w in v['why']):
+            print(f"render_job: hero opening: {st:.2f} s passed over, its shot runs into {'; '.join(v['why'])} at "
+                  f"{t:.2f} s", flush=True)
+            return False
+    return True
+
+
 def hero_first(job):
     """The opening (Mohammad, 5 Dec 2026, Iron Man: the cover was motion-blurred while a sharp shot of Tony Stark's face sat
     three seconds later): eight moments across the first footage file are judged as the cover is (strict: no slate, no
@@ -1484,6 +1500,8 @@ def hero_first(job):
             continue
         key = ({'face': 2, 'figure': 1}[v['subject']], min(v.get('sharp', 0), 12), v['score'])
         if best is None or key > best[0]:
+            if not _hero_runs_clean(src, st, d0, tmp):   # the whole shot, not its first frame (Iron Man, 5 Dec 2026:
+                continue                                 # the city flight ran into the Marvel Games logo card)
             best = (key, t, st, v)
     shutil.rmtree(tmp, ignore_errors=True)
     if not best:
@@ -2443,6 +2461,10 @@ def textcheck(job, collect=None):
         skin = job.get('skin') if job.get('skin') in reel.SK.KITS and job.get('label') != 'عاجل' else None
         _do('headline', reel.head_layer, job['headline'], job['label'], f'{tmp}/h.png', job['source'], job['date'],
             job.get('country'), hs=job.get('head_size', reel.HEAD_SIZE), skin=skin)
+        if job.get('opener'):                  # the cover hook whole at its fixed size, or hook_short (5 Dec 2026)
+            import opener as _OP
+            _do('cover hook', _OP.cover_hook, job)
+            print('HOOK_LIMIT_JSON: ' + json.dumps(_OP.chars_per_line(), ensure_ascii=False), flush=True)
         show = showcase_of(job)                # the showcase draws its lines, facts and credits in the bottom band
         if show:
             try:
@@ -3179,6 +3201,7 @@ def run(job, draft=False):
     if job.get('opener') and not draft:         # the opening card of the new default layout (Mohammad, 1 Dec 2026)
         import opener as OP
         import softgate as SG_
+        OP.cover_hook(job)                      # never guarded: a cover hook cut or unfitting stops the Reel (5 Dec 2026)
         note = SG_.guarded('opener', OP.build, job, C.U, video, shot_list)
         print(f'render_job: opener: {note or "not joined (see warnings)"}', flush=True)
     if job.get('voice_open') and not draft:     # Mohammad's voice as the opening sound (5 Dec 2026, D)

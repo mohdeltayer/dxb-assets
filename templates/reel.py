@@ -207,34 +207,17 @@ def head_layer(headline, label, path, source, date, country=None, hs=HEAD_SIZE, 
               and all(_arabic(x.lstrip('«"“‏')[0]) for x in lines if x))   # a Latin-led wrap shrinks too
         return ok, f, lines
 
-    if FIXED_TYPE and HEAD_TWO and not fits(hs, HEAD_LINES)[0]:   # the hero layout: two header lines (5 Dec 2026). Every
-        forms = [headline]                                             # a «Name: Subtitle» title too wide for a line
-        for m in re.finditer(r"[A-Za-z][A-Za-z0-9&'’.\-!? ]*:\s+[A-Za-z0-9&][A-Za-z0-9&'’.\-!? ]*", headline):
-            head_, tail_ = [x.strip() for x in m.group(0).split(':', 1)]   # takes its short form (Dragon Quest Monsters,
-            forms += [headline.replace(m.group(0), head_), headline.replace(m.group(0), tail_)]   # 5 Dec 2026)
-        cands = []
-        for hdl in forms:
-            parts = [x.strip() for x in hdl.split('\n') if x.strip()]   # word kept first: the same words re-flowed into
-            w = ' '.join(parts).split()                                  # two lines at each break that opens on Arabic;
-            cs = [' '.join(w[:k]) + '\n' + ' '.join(w[k:]) for k in range(1, len(w)) if _arabic(w[k][0])]
-            cands += sorted(cs, key=lambda t: abs(len(t.split('\n')[0]) - len(t) / 2))
-        parts = [x.strip() for x in headline.split('\n') if x.strip()]
-        latin = re.findall(r"[A-Za-z][A-Za-z0-9&:'’.\-!?]*(?:\s+[A-Za-z0-9&][A-Za-z0-9&:'’.\-!?]*)*", parts[0] if parts else '')
-        name = latin[0] if latin else ''
-        if len(parts) > 2:                        # only then a whole line goes: never the line naming the game, never
-            for drop in range(1, len(parts) - 1):   # the last (the news); the subject and the news stay together
-                keep = [x for k, x in enumerate(parts) if k != drop]
-                if (not name or any(name in x for x in keep)) and len(keep) == 2:
-                    cands.append('\n'.join(keep))
-        old_h = headline
+    if FIXED_TYPE and HEAD_TWO and not fits(hs, HEAD_LINES)[0]:   # the hero layout: two header lines (5 Dec 2026), the
+        parts = [x.strip() for x in headline.split('\n') if x.strip()]   # same words re-flowed at a break that opens on
+        w = ' '.join(parts).split()                                    # Arabic. Never a word dropped (Mohammad, 5 Dec
+        cands = sorted([' '.join(w[:k]) + '\n' + ' '.join(w[k:]) for k in range(1, len(w)) if _arabic(w[k][0])],
+                       key=lambda t: abs(len(t.split('\n')[0]) - len(t) / 2))   # 2026: a cut header is unreadable text);
+        old_h = headline                                               # nothing fits two lines: three, as before
         for form in cands:
             headline = form
             if fits(hs, HEAD_LINES)[0]:
-                if ' '.join(form.split()) != ' '.join(old_h.split()):
-                    import softgate
-                    softgate.warn('headline', f'header line dropped for the hero picture: «{form}» (from «{old_h}»)')
                 break
-            headline = old_h                      # nothing fits two lines: the header keeps its three, as before
+            headline = old_h
     while FIXED_TYPE:                      # one fixed size (Mohammad, 4 Dec 2026): two lines, then three, at the same size;
         for n in (HEAD_LINES, HEAD_LINES + 1):   # only a headline over three lines falls through to the old ladder
             ok, f, lines = fits(hs, n)

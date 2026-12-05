@@ -27,9 +27,9 @@ class Flavour(unittest.TestCase):
 
 class Hook(unittest.TestCase):                       # the opening card's free hook line (3 Dec 2026)
     def test_hook_source_order(self):
-        self.assertEqual(O.hook_text({'headline': 'h', 'opener_hook': 'slip'}, {'hook': 'opt'}), 'opt')
-        self.assertEqual(O.hook_text({'headline': 'h', 'opener_hook': 'slip'}, {}), 'slip')
-        self.assertEqual(O.hook_text({'headline': 'h', 'hook': {'not': 'text'}}, {}), 'h')
+        self.assertEqual(O.hook_text({'headline': 'ع', 'opener_hook': 'سلب'}, {'hook': 'خيار'}), 'خيار')
+        self.assertEqual(O.hook_text({'headline': 'ع', 'opener_hook': 'سلب'}, {}), 'سلب')
+        self.assertEqual(O.hook_text({'headline': 'ع', 'hook': {'not': 'text'}}, {}), 'ع')
 
     def test_slip_hook_reaches_the_job(self):
         import slip as S

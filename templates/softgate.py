@@ -32,7 +32,8 @@ TEXT_HARD = ('latin_first', 'glued', 'sign',       # bidi-broken
              'arabic_game_name')   # Burning Sword case, 19 Nov 2026; game_headline and name_unknown are fixed by
                                    # textrules.fix and only warn (names rule correction, 21 Nov 2026)
 TEXT_HARD_WORDS = ('safe zone', 'not an Arabic word', 'glues an Arabic prefix', 'grid tile corner',
-                   'touches the headline')   # a credit off the frame or on the headline (Mohammad, 21 Nov 2026)
+                   'touches the headline',   # a credit off the frame or on the headline (Mohammad, 21 Nov 2026)
+                   'cover hook: unreadable text')   # a cover hook that would be cut (Mohammad, 5 Dec 2026)
 FREEZE_UNTIL = '2026-12-02'
 
 

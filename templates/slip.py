@@ -54,7 +54,8 @@ GRAMMAR_FIELDS = ('headline', 'spoken', 'credit', 'instagram', 'x', 'threads')  
 # Split by platform (Mohammad, 24 Nov 2026): x and threads are the quick post's texts (the image card on X and Threads);
 # reel_x and reel_threads are the Reel's own X and Threads posts, two hours or more later, a different first line that
 # leads with what the video shows. Without them the Reel goes to Instagram only. Reviewed by the grammar stage when present.
-OPTIONAL_TEXTS = ('reel_x', 'reel_threads', 'hook')   # hook: the opening card's large line (3 Dec 2026)
+OPTIONAL_TEXTS = ('reel_x', 'reel_threads', 'hook', 'hook_short')   # hook: the opening card's large line (3 Dec 2026);
+# hook_short: its shorter form when the hook does not fit two lines (5 Dec 2026)
 
 
 def grammar_sha(slip):
@@ -670,6 +671,8 @@ def job_from(slip, foot, lane='live', theme=None, spare=()):
     }
     if slip.get('hook'):                          # the opening card's free hook sentence (Mohammad, 3 Dec 2026)
         job['opener_hook'] = slip['hook']
+    if slip.get('hook_short'):                    # the cover's fallback, never a cut hook (Mohammad, 5 Dec 2026)
+        job['hook_short'] = slip['hook_short']
     if isinstance(slip.get('platforms'), list) and slip['platforms']:   # platform chips (Mohammad, 4 Dec 2026): never guessed
         job['platforms'] = [str(p) for p in slip['platforms']][:8]
     if line_flags:

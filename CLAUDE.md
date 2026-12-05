@@ -670,3 +670,11 @@ file; No rejection 2]
   the motion kit, web-style motion and the design pass are live only as their memos say; other pilots stay on branches
   until Mohammad approves. Parked until he reopens them: server publishing beyond the ready flow, quick bites, tiers,
   Stories, DeepL on the server, other channels.
+
+## The cover hook is never cut (Mohammad, 5 Dec 2026)
+
+Crusader Kings 3 director cover, 19:11: the hook went out cut mid-sentence and the king's face was cut by the edge. The
+cover draws "hook" whole (two lines at 84 px), else "hook_short" whole, else the Reel stops as unreadable text (checked
+in the text step before render, last word and every word compared with the job). Headers re-flow, never drop words. Limit
+about 23 characters a line with a long English name, 24 in Arabic only. A face or head the crop cuts fails the cover; the
+opening shot must stay clean to its end. Detail: STYLE.md "The cover hook is never cut".

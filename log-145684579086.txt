@@ -1,0 +1,264 @@
+﻿2026-12-05T13:09:15.1884917Z Current runner version: '2.338.2'
+2026-12-05T13:09:15.1903425Z ##[group]Runner Image Provisioner
+2026-12-05T13:09:15.1903969Z Hosted Compute Agent
+2026-12-05T13:09:15.1904347Z Version: 20261111.635
+2026-12-05T13:09:15.1904754Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-05T13:09:15.1905170Z Build Date: 2026-11-11T01:49:01Z
+2026-12-05T13:09:15.1905549Z Worker ID: {24410311-ec82-48a6-ab3c-a9b8aa64f280}
+2026-12-05T13:09:15.1905990Z Region: centralus
+2026-12-05T13:09:15.1906341Z Cloud: Azure
+2026-12-05T13:09:15.1906683Z ##[endgroup]
+2026-12-05T13:09:15.1907481Z ##[group]Operating System
+2026-12-05T13:09:15.1907818Z Ubuntu
+2026-12-05T13:09:15.1908315Z 26.04.1
+2026-12-05T13:09:15.1908649Z LTS
+2026-12-05T13:09:15.1908969Z ##[endgroup]
+2026-12-05T13:09:15.1909299Z ##[group]Runner Image
+2026-12-05T13:09:15.1909646Z Image: ubuntu-26.04
+2026-12-05T13:09:15.1910007Z Version: 20261129.15.1
+2026-12-05T13:09:15.1910768Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+2026-12-05T13:09:15.1911651Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+2026-12-05T13:09:15.1912428Z ##[endgroup]
+2026-12-05T13:09:15.1913194Z ##[group]GITHUB_TOKEN Permissions
+2026-12-05T13:09:15.1914501Z Actions: read
+2026-12-05T13:09:15.1914895Z Contents: read
+2026-12-05T13:09:15.1915228Z Metadata: read
+2026-12-05T13:09:15.1915608Z ##[endgroup]
+2026-12-05T13:09:15.1916935Z Secret source: Actions
+2026-12-05T13:09:15.1917483Z Cache mode: write
+2026-12-05T13:09:15.1918024Z Prepare workflow directory
+2026-12-05T13:09:15.2239191Z Prepare all required actions
+2026-12-05T13:09:15.2271286Z Getting action download info
+2026-12-05T13:09:15.4297058Z Download action repository 'actions/checkout@v5' (SHA:fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09)
+2026-12-05T13:09:15.5488292Z Complete job name: gate
+2026-12-05T13:09:15.6022552Z ##[group]Run printf '%s' "$JOB" | grep -Eq '^(jobs/(render|live|prerender|test|breaking)/)?[A-Za-z0-9][A-Za-z0-9._-]*$' || { echo "job must be a name or jobs/(render|live|prerender|test|breaking)/<name>.json"; exit 1; }
+2026-12-05T13:09:15.6023866Z [36;1mprintf '%s' "$JOB" | grep -Eq '^(jobs/(render|live|prerender|test|breaking)/)?[A-Za-z0-9][A-Za-z0-9._-]*$' || { echo "job must be a name or jobs/(render|live|prerender|test|breaking)/<name>.json"; exit 1; }[0m
+2026-12-05T13:09:15.6024854Z [36;1m[ -z "$REF" ] || printf '%s' "$REF" | grep -Eq '^[A-Za-z0-9._][A-Za-z0-9._/-]{0,99}$' || { echo "ref must be a plain branch or commit"; exit 1; }[0m
+2026-12-05T13:09:15.6055655Z shell: /usr/bin/bash -e {0}
+2026-12-05T13:09:15.6056088Z env:
+2026-12-05T13:09:15.6056399Z   JOB: jobs/live/marvels-iron-man-everything-we-know-ea.json
+2026-12-05T13:09:15.6056767Z   REF: 
+2026-12-05T13:09:15.6056996Z   MODE: text
+2026-12-05T13:09:15.6057233Z   SOURCE: 
+2026-12-05T13:09:15.6057469Z ##[endgroup]
+2026-12-05T13:09:15.6294390Z ##[group]Run actions/checkout@v5
+2026-12-05T13:09:15.6294722Z with:
+2026-12-05T13:09:15.6294961Z   fetch-depth: 1
+2026-12-05T13:09:15.6295230Z   filter: blob:none
+2026-12-05T13:09:15.6295496Z   sparse-checkout: templates
+2026-12-05T13:09:15.6295784Z   persist-credentials: false
+2026-12-05T13:09:15.6296086Z   repository: mohdeltayer/dxb-assets
+2026-12-05T13:09:15.6298232Z   token: ***
+2026-12-05T13:09:15.6298476Z   ssh-strict: true
+2026-12-05T13:09:15.6298726Z   ssh-user: git
+2026-12-05T13:09:15.6298967Z   clean: true
+2026-12-05T13:09:15.6299216Z   sparse-checkout-cone-mode: true
+2026-12-05T13:09:15.6299509Z   fetch-tags: false
+2026-12-05T13:09:15.6299758Z   show-progress: true
+2026-12-05T13:09:15.6300008Z   lfs: false
+2026-12-05T13:09:15.6300237Z   submodules: false
+2026-12-05T13:09:15.6300489Z   set-safe-directory: true
+2026-12-05T13:09:15.6300773Z   allow-unsafe-pr-checkout: false
+2026-12-05T13:09:15.6301054Z env:
+2026-12-05T13:09:15.6301369Z   JOB: jobs/live/marvels-iron-man-everything-we-know-ea.json
+2026-12-05T13:09:15.6301731Z   REF: 
+2026-12-05T13:09:15.6302040Z   MODE: text
+2026-12-05T13:09:15.6302270Z   SOURCE: 
+2026-12-05T13:09:15.6302679Z ##[endgroup]
+2026-12-05T13:09:15.8621455Z Syncing repository: mohdeltayer/dxb-assets
+2026-12-05T13:09:15.8623129Z ##[group]Getting Git version info
+2026-12-05T13:09:15.8623740Z Working directory is '/home/runner/work/dxb-assets/dxb-assets'
+2026-12-05T13:09:15.8624777Z [command]/usr/bin/git version
+2026-12-05T13:09:15.8635840Z git version 2.56.1
+2026-12-05T13:09:15.8649265Z ##[endgroup]
+2026-12-05T13:09:15.8659808Z Temporarily overriding HOME='/home/runner/work/_temp/71d257e9-76ca-4ad0-8f67-279b79519039' before making global git config changes
+2026-12-05T13:09:15.8663479Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-05T13:09:15.8664472Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/dxb-assets/dxb-assets
+2026-12-05T13:09:15.8732956Z Deleting the contents of '/home/runner/work/dxb-assets/dxb-assets'
+2026-12-05T13:09:15.8736436Z ##[group]Initializing the repository
+2026-12-05T13:09:15.8740322Z [command]/usr/bin/git init /home/runner/work/dxb-assets/dxb-assets
+2026-12-05T13:09:15.8852572Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-05T13:09:15.8853880Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-05T13:09:15.8854914Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-05T13:09:15.8855736Z hint: call:
+2026-12-05T13:09:15.8865991Z hint:
+2026-12-05T13:09:15.8866724Z hint: 	git config --global init.defaultBranch <name>
+2026-12-05T13:09:15.8868960Z hint:
+2026-12-05T13:09:15.8869869Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-05T13:09:15.8870698Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-05T13:09:15.8871369Z hint:
+2026-12-05T13:09:15.8871723Z hint: 	git branch -m <name>
+2026-12-05T13:09:15.8872234Z hint:
+2026-12-05T13:09:15.8872807Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-05T13:09:15.8873712Z Initialized empty Git repository in /home/runner/work/dxb-assets/dxb-assets/.git/
+2026-12-05T13:09:15.8877792Z [command]/usr/bin/git remote add origin https://github.com/mohdeltayer/dxb-assets
+2026-12-05T13:09:15.8965444Z ##[endgroup]
+2026-12-05T13:09:15.8966233Z ##[group]Disabling automatic garbage collection
+2026-12-05T13:09:15.8969219Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-05T13:09:15.9020388Z ##[endgroup]
+2026-12-05T13:09:15.9021194Z ##[group]Setting up auth
+2026-12-05T13:09:15.9038767Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-05T13:09:15.9080068Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-05T13:09:15.9507520Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-05T13:09:15.9537030Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-05T13:09:15.9764560Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-05T13:09:15.9794172Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-05T13:09:16.0013406Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-05T13:09:16.0047100Z ##[endgroup]
+2026-12-05T13:09:16.0047587Z ##[group]Fetching the repository
+2026-12-05T13:09:16.0053595Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --filter=blob:none --depth=1 origin +49e7e437297bf909f8643a0932836cd6bd10354d:refs/remotes/origin/main
+2026-12-05T13:09:16.3996473Z From https://github.com/mohdeltayer/dxb-assets
+2026-12-05T13:09:16.3997753Z  * [new ref]         49e7e437297bf909f8643a0932836cd6bd10354d -> origin/main
+2026-12-05T13:09:16.4001002Z ##[endgroup]
+2026-12-05T13:09:16.4001782Z ##[group]Determining the checkout info
+2026-12-05T13:09:16.4004266Z ##[endgroup]
+2026-12-05T13:09:16.4005243Z ##[group]Setting up sparse checkout
+2026-12-05T13:09:16.4008392Z [command]/usr/bin/git sparse-checkout set templates
+2026-12-05T13:09:16.4060936Z ##[endgroup]
+2026-12-05T13:09:16.4061734Z ##[group]Checking out the ref
+2026-12-05T13:09:16.4063956Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+2026-12-05T13:09:17.6690129Z Updating files:   0% (1/266)
+2026-12-05T13:09:17.6730098Z Updating files:   1% (3/266)
+2026-12-05T13:09:17.6731394Z Updating files:   2% (6/266)
+2026-12-05T13:09:17.6735680Z Updating files:   3% (8/266)
+2026-12-05T13:09:17.6738342Z Updating files:   4% (11/266)
+2026-12-05T13:09:17.6749095Z Updating files:   5% (14/266)
+2026-12-05T13:09:17.6751672Z Updating files:   6% (16/266)
+2026-12-05T13:09:17.6772489Z Updating files:   7% (19/266)
+2026-12-05T13:09:17.6773388Z Updating files:   8% (22/266)
+2026-12-05T13:09:17.6784091Z Updating files:   9% (24/266)
+2026-12-05T13:09:17.6785544Z Updating files:  10% (27/266)
+2026-12-05T13:09:17.6788882Z Updating files:  11% (30/266)
+2026-12-05T13:09:17.6803380Z Updating files:  12% (32/266)
+2026-12-05T13:09:17.6811096Z Updating files:  13% (35/266)
+2026-12-05T13:09:17.6814879Z Updating files:  14% (38/266)
+2026-12-05T13:09:17.6819442Z Updating files:  15% (40/266)
+2026-12-05T13:09:17.6826826Z Updating files:  16% (43/266)
+2026-12-05T13:09:17.6838799Z Updating files:  17% (46/266)
+2026-12-05T13:09:17.6853127Z Updating files:  18% (48/266)
+2026-12-05T13:09:17.6862108Z Updating files:  19% (51/266)
+2026-12-05T13:09:17.6866789Z Updating files:  20% (54/266)
+2026-12-05T13:09:17.6872779Z Updating files:  21% (56/266)
+2026-12-05T13:09:17.6876458Z Updating files:  22% (59/266)
+2026-12-05T13:09:17.6888180Z Updating files:  23% (62/266)
+2026-12-05T13:09:17.6895685Z Updating files:  24% (64/266)
+2026-12-05T13:09:17.6904310Z Updating files:  25% (67/266)
+2026-12-05T13:09:17.6910420Z Updating files:  26% (70/266)
+2026-12-05T13:09:17.6914070Z Updating files:  27% (72/266)
+2026-12-05T13:09:17.6932817Z Updating files:  28% (75/266)
+2026-12-05T13:09:17.6944451Z Updating files:  29% (78/266)
+2026-12-05T13:09:17.6952477Z Updating files:  30% (80/266)
+2026-12-05T13:09:17.6954071Z Updating files:  31% (83/266)
+2026-12-05T13:09:17.6961970Z Updating files:  32% (86/266)
+2026-12-05T13:09:17.6963024Z Updating files:  33% (88/266)
+2026-12-05T13:09:17.6963985Z Updating files:  34% (91/266)
+2026-12-05T13:09:17.6964817Z Updating files:  35% (94/266)
+2026-12-05T13:09:17.6965643Z Updating files:  36% (96/266)
+2026-12-05T13:09:17.6966480Z Updating files:  37% (99/266)
+2026-12-05T13:09:17.7056653Z Updating files:  38% (102/266)
+2026-12-05T13:09:17.7063855Z Updating files:  39% (104/266)
+2026-12-05T13:09:17.7088743Z Updating files:  40% (107/266)
+2026-12-05T13:09:17.7090741Z Updating files:  41% (110/266)
+2026-12-05T13:09:17.7093282Z Updating files:  42% (112/266)
+2026-12-05T13:09:17.7096373Z Updating files:  43% (115/266)
+2026-12-05T13:09:17.7098280Z Updating files:  44% (118/266)
+2026-12-05T13:09:17.7121889Z Updating files:  45% (120/266)
+2026-12-05T13:09:17.7133592Z Updating files:  46% (123/266)
+2026-12-05T13:09:17.7135500Z Updating files:  47% (126/266)
+2026-12-05T13:09:17.7138011Z Updating files:  48% (128/266)
+2026-12-05T13:09:17.7139359Z Updating files:  49% (131/266)
+2026-12-05T13:09:17.7141926Z Updating files:  50% (133/266)
+2026-12-05T13:09:17.7150728Z Updating files:  51% (136/266)
+2026-12-05T13:09:17.7152279Z Updating files:  52% (139/266)
+2026-12-05T13:09:17.7155804Z Updating files:  53% (141/266)
+2026-12-05T13:09:17.7157535Z Updating files:  54% (144/266)
+2026-12-05T13:09:17.7159560Z Updating files:  55% (147/266)
+2026-12-05T13:09:17.7160921Z Updating files:  56% (149/266)
+2026-12-05T13:09:17.7162680Z Updating files:  57% (152/266)
+2026-12-05T13:09:17.7163750Z Updating files:  58% (155/266)
+2026-12-05T13:09:17.7165116Z Updating files:  59% (157/266)
+2026-12-05T13:09:17.7167123Z Updating files:  60% (160/266)
+2026-12-05T13:09:17.7168518Z Updating files:  61% (163/266)
+2026-12-05T13:09:17.7171068Z Updating files:  62% (165/266)
+2026-12-05T13:09:17.7174082Z Updating files:  63% (168/266)
+2026-12-05T13:09:17.7175160Z Updating files:  64% (171/266)
+2026-12-05T13:09:17.7176843Z Updating files:  65% (173/266)
+2026-12-05T13:09:17.7179734Z Updating files:  66% (176/266)
+2026-12-05T13:09:17.7180853Z Updating files:  67% (179/266)
+2026-12-05T13:09:17.7183287Z Updating files:  68% (181/266)
+2026-12-05T13:09:17.7195446Z Updating files:  69% (184/266)
+2026-12-05T13:09:17.7196512Z Updating files:  70% (187/266)
+2026-12-05T13:09:17.7199931Z Updating files:  71% (189/266)
+2026-12-05T13:09:17.7201517Z Updating files:  72% (192/266)
+2026-12-05T13:09:17.7202863Z Updating files:  73% (195/266)
+2026-12-05T13:09:17.7204461Z Updating files:  74% (197/266)
+2026-12-05T13:09:17.7207158Z Updating files:  75% (200/266)
+2026-12-05T13:09:17.7209516Z Updating files:  76% (203/266)
+2026-12-05T13:09:17.7212615Z Updating files:  77% (205/266)
+2026-12-05T13:09:17.7215191Z Updating files:  78% (208/266)
+2026-12-05T13:09:17.7216447Z Updating files:  79% (211/266)
+2026-12-05T13:09:17.7219191Z Updating files:  80% (213/266)
+2026-12-05T13:09:17.7220760Z Updating files:  81% (216/266)
+2026-12-05T13:09:17.7221782Z Updating files:  82% (219/266)
+2026-12-05T13:09:17.7222821Z Updating files:  83% (221/266)
+2026-12-05T13:09:17.7223885Z Updating files:  84% (224/266)
+2026-12-05T13:09:17.7224889Z Updating files:  85% (227/266)
+2026-12-05T13:09:17.7226464Z Updating files:  86% (229/266)
+2026-12-05T13:09:17.7227717Z Updating files:  87% (232/266)
+2026-12-05T13:09:17.7228921Z Updating files:  88% (235/266)
+2026-12-05T13:09:17.7230171Z Updating files:  89% (237/266)
+2026-12-05T13:09:17.7232118Z Updating files:  90% (240/266)
+2026-12-05T13:09:17.7239367Z Updating files:  91% (243/266)
+2026-12-05T13:09:17.7240499Z Updating files:  92% (245/266)
+2026-12-05T13:09:17.7241542Z Updating files:  93% (248/266)
+2026-12-05T13:09:17.7242590Z Updating files:  94% (251/266)
+2026-12-05T13:09:17.7243622Z Updating files:  95% (253/266)
+2026-12-05T13:09:17.7244659Z Updating files:  96% (256/266)
+2026-12-05T13:09:17.7245717Z Updating files:  97% (259/266)
+2026-12-05T13:09:17.7247031Z Updating files:  98% (261/266)
+2026-12-05T13:09:17.7248863Z Updating files:  99% (264/266)
+2026-12-05T13:09:17.7249868Z Updating files: 100% (266/266)
+2026-12-05T13:09:17.7250888Z Updating files: 100% (266/266), done.
+2026-12-05T13:09:17.7324325Z Switched to a new branch 'main'
+2026-12-05T13:09:17.7329828Z branch 'main' set up to track 'origin/main'.
+2026-12-05T13:09:17.7343494Z ##[endgroup]
+2026-12-05T13:09:17.7385742Z [command]/usr/bin/git log -1 --format=%H
+2026-12-05T13:09:17.7405806Z 49e7e437297bf909f8643a0932836cd6bd10354d
+2026-12-05T13:09:17.7415825Z ##[group]Removing auth
+2026-12-05T13:09:17.7416898Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-05T13:09:17.7443688Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-05T13:09:17.7667743Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-05T13:09:17.7687095Z http.https://github.com/.extraheader
+2026-12-05T13:09:17.7693618Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-12-05T13:09:17.7720396Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-05T13:09:17.7936903Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-05T13:09:17.7963549Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-05T13:09:17.8188904Z ##[endgroup]
+2026-12-05T13:09:17.8346891Z ##[group]Run python3 templates/prerender_ci.py gate
+2026-12-05T13:09:17.8348092Z [36;1mpython3 templates/prerender_ci.py gate[0m
+2026-12-05T13:09:17.8377514Z shell: /usr/bin/bash -e {0}
+2026-12-05T13:09:17.8378330Z env:
+2026-12-05T13:09:17.8379050Z   JOB: jobs/live/marvels-iron-man-everything-we-know-ea.json
+2026-12-05T13:09:17.8379975Z   REF: 
+2026-12-05T13:09:17.8380487Z   MODE: text
+2026-12-05T13:09:17.8381037Z   SOURCE: 
+2026-12-05T13:09:17.8386733Z   GH_TOKEN: ***
+2026-12-05T13:09:17.8387305Z   PRERENDER_WAIT: 300
+2026-12-05T13:09:17.8387970Z ##[endgroup]
+2026-12-05T13:09:28.5882138Z server job in_progress after 11 s: no fallback
+2026-12-05T13:09:28.5882727Z fallback=false
+2026-12-05T13:09:28.6052752Z Post job cleanup.
+2026-12-05T13:09:28.6808871Z [command]/usr/bin/git version
+2026-12-05T13:09:28.6847891Z git version 2.56.1
+2026-12-05T13:09:28.6879381Z Temporarily overriding HOME='/home/runner/work/_temp/dad84764-6f9d-4d06-97fd-fe8192cb364d' before making global git config changes
+2026-12-05T13:09:28.6880360Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-05T13:09:28.6882972Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/dxb-assets/dxb-assets
+2026-12-05T13:09:28.6919523Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-05T13:09:28.6949869Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-05T13:09:28.7216031Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-05T13:09:28.7264042Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-05T13:09:28.7560008Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-05T13:09:28.7589330Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-05T13:09:28.7964715Z Evaluate and set job outputs
+2026-12-05T13:09:28.7969943Z Set output 'fallback'
+2026-12-05T13:09:28.7971193Z Cleaning up orphan processes
