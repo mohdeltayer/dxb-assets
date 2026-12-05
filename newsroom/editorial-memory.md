@@ -129,3 +129,8 @@ Sources: Mohammad, 18 Nov 2026. The live post stays as it is unless he asks.
 Wrong: the 27 Nov 21:30 Reel ran the base game's old Steam trailers (Release Trailer, Aug 2025; Reveal Trailer) under lines about the new Sea of Sorrow trailer; viewers commented "you showed the game trailer, not the DLC trailer".
 Rule: trailer news uses the new trailer, not the base game's. Date every footage file against the announcement; the official new trailer comes from the publisher's YouTube, press site, the official X post's video or the store page, or IGN's copy of the official file (Sea of Sorrow: ign.com/videos/hollow-knight-silksong-official-sea-of-sorrow-launch-trailer, 27 Nov 15:16Z, while Steam still had only the base game's trailers). With no new trailer: official stills of the new content, credited as such; never old footage presented as the new trailer.
 Sources: Mohammad, 28 Nov 2026. Code: templates/newfootage.py (render_job.trailer_news), CLAUDE.md "Trailer news shows the new trailer". Follow-up Reel on the real trailer built 28 Nov (story 2026-11-28-hollow-knight-silksong-sea-of-sorrow-first-look-trailer-team-cherry).
+
+## 5 Dec 2026 · Power Rangers: Battle for the Grid online ends · REPORT · correction
+Wrong: the cover hook read «اللعب أونلاين في Power Rangers ينتهي», an English headline translated word for word, verb last and in the present for an event still to come (31 Dec).
+Rule: hooks, headers and lines are Arabic verbal sentences, verb first, tense by the event: «سينتهي اللعب أونلاين في Power Rangers». Read the hook aloud before the job is committed.
+Sources: Mohammad, 5 Dec 2026. Glossary row "Verb first and tense"; grammar stage house rule; reel-check line.

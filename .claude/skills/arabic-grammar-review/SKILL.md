@@ -78,6 +78,14 @@ to it), so it must read as a complete Arabic sentence that names the game.
   الممثل…) is a required edit, above all when the name is also a game, studio
   or product; X and Threads text that carries a quote, report, rumour, leak or
   interview without naming its source («لموقع …»، «حسب …») is a required edit.
+- Verb first and tense (Mohammad, 5 Dec 2026), also `house_rule`: a hook (the
+  cover line), header or story line written as a translated English headline,
+  a noun phrase with the verb at the end («اللعب أونلاين في Power Rangers
+  ينتهي»), is a required edit to the verbal sentence («سينتهي اللعب أونلاين في
+  Power Rangers»). The tense follows the event: not yet happened takes سـ
+  (سينتهي، ستصدر، سيصل), happening now the present, happened the past (صدرت،
+  أُعلن); a present-tense verb for a future event is a required edit. The
+  cover line and the header are reviewed with the other texts.
 - House rules are required edits of their own kind (`house_rule`): game and
   series names take feminine agreement (تصدر Football Manager 27); company and
   people names as Arabic then the Latin in brackets at first mention, Arabic

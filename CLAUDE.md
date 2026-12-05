@@ -156,8 +156,13 @@ Reels from 06:30 Friday; plan `notes/tga-costream-plan.md`, check-in set for 3 D
   name on screen («لجهاز Switch 2», not «لـSwitch 2»); no sign at the end of a Latin name or number on screen or in post
   text («43%» without +; New Game Plus spelt out; % on screen as «بالمئة»). Hashtag lines lead with #ألعاب
   #أخبار_الألعاب.
-- House words: release verbs (a release date takes تصدر; out now متوفرة الآن or صدرت اليوم; coming to a platform قادمة
-  إلى / تصل إلى + platform; announced with no date أُعلن عن; an event or product launch تُطلق; never a bare تصل for a
+- Verb first and tense (Mohammad, 5 Dec 2026): hooks, headers and story lines are Arabic verbal sentences, verb first
+  («سينتهي اللعب أونلاين في Power Rangers», not «اللعب أونلاين في Power Rangers ينتهي»). What has not happened yet takes
+  سـ (سينتهي، ستصدر، سيصل); the present is for what is happening now; the past for what has happened (صدرت، أُعلن). Read
+  every hook aloud before the job is committed and rewrite one that sounds translated; the grammar stage checks the cover
+  line and the header too (glossary row "Verb first and tense").
+- House words: release verbs (a release date still to come takes ستصدر; out now متوفرة الآن or صدرت اليوم; coming to a platform ستصل
+  إلى or قادمة إلى + platform; announced with no date أُعلن عن; an event or product launch تُطلق; never a bare تصل for a
   date). A physical edition is «النسخة المطبوعة» only («المادية»، «ورقية» are refused). «حتى نفاد الكمية» for countable
   stock. Western digits. AED prices with the Central Bank dirham sign left of the digits.
 - Plain words: write for an Arab reader who knows no English genre words; a term a casual reader would not know (ووشيا)

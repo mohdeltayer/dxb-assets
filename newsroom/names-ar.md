@@ -237,7 +237,8 @@ Status: **Approved** (Mohammad, in the glossary or on a card) · **In use** (con
 | Teaser | مقطع تشويقي (also الإعلان التشويقي) | تشويقة | Approved 3 Nov |
 | Expansion (DLC) | إضافة، الإضافتان | توسعة، توسيع | Approved 27 Sep. Check: posts on 30 Oct (Dune, Crimson Desert, Cairn, Age of Empires IV) used توسعة |
 | Pre-order | الحجز المسبق | الطلب المسبق | Approved 15 Oct |
-| Release verbs | تصدر (date); متوفرة الآن / صدرت اليوم; قادمة إلى / تصل إلى + platform; أُعلن عن (no date); تُطلق (event or product) | a bare تصل for a date | Approved 28 Oct |
+| Release verbs | ستصدر (a date still to come); متوفرة الآن / صدرت اليوم; ستصل إلى / قادمة إلى + platform; أُعلن عن (no date); تُطلق (event or product) | a bare تصل for a date; a present tense for a future date | Approved 28 Oct; future tense 5 Dec |
+| Verb first and tense | hooks, headers and lines verb first: «سينتهي اللعب أونلاين في Power Rangers»; future سـ, now present, done past | «اللعب أونلاين في Power Rangers ينتهي» (a translated headline, verb last) | Mohammad, 5 Dec |
 | Update released today | تطرح … اليوم تحديثًا / أصبح … متوفرًا الآن | يصل اليوم | Approved 29 Sep |
 | While supplies last | حتى نفاد الكمية (countable); المخزون only for bulk goods | ما دام المخزون متوفرًا، نفاذ | Approved 15 Oct |
 | Countdown | باقي 23 يومًا، باقي يومان، باقي يوم واحد | يتبقى | Approved 11 Oct |

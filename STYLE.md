@@ -139,9 +139,14 @@ as any change to a rule (Mohammad, 13 Oct 2026, review priority 1).
   - Companies, studios, outlets and people are written in Arabic with the
     Latin in brackets at first mention, on screen too.
   - Say what an unfamiliar name is («استوديو…», «صانع المحتوى…»).
-- **Release verbs [games]** (Mohammad, 28 Oct 2026): a release date takes
-  تصدر (تصدر اللعبة في 28 يناير 2027); out now is متوفرة الآن or صدرت اليوم;
-  coming to a platform is قادمة إلى or تصل إلى + the platform; announced with
+- **Verb first and tense** (Mohammad, 5 Dec 2026): hooks, headers and lines are
+  Arabic verbal sentences, verb first («سينتهي اللعب أونلاين في Power Rangers»,
+  not «اللعب أونلاين في Power Rangers ينتهي»); not yet happened takes سـ
+  (سينتهي، ستصدر، سيصل), happening now the present, happened the past (صدرت،
+  أُعلن). Read the hook aloud before committing the job.
+- **Release verbs [games]** (Mohammad, 28 Oct 2026; 5 Dec 2026): a release date still to come takes
+  ستصدر (ستصدر اللعبة في 28 يناير 2027); out now is متوفرة الآن or صدرت اليوم;
+  coming to a platform is ستصل إلى or قادمة إلى + the platform; announced with
   no date is أُعلن عن; an event or product launch is تُطلق. Never a bare
   تصل for a date (not «تصل اللعبة في 2027»). Glossary row in
   `arabic/house-glossary.md`.

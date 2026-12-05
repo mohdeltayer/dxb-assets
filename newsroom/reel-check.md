@@ -30,7 +30,8 @@ Every editorial rule Mohammad gives is added here the same day, as one line.
 ## 4. STORY (the lines)
 - [ ] One spoken paragraph first: hook, explanation, demonstration, consequence, payoff; then cut into beats.
 - [ ] Subject named before any pronoun; no line opens on و unless it continues the line before.
-- [ ] Release verbs: تصدر for a date, متوفرة الآن or صدرت اليوم, قادمة إلى or تصل إلى + platform, أُعلن عن; never a bare تصل.
+- [ ] Verb first and tense (5 Dec 2026): the hook, header and every line are verbal sentences, verb first; a future event takes سـ (سينتهي، ستصدر، سيصل), now the present, done the past. Read the hook aloud; rewrite any that sounds like a translated English headline.
+- [ ] Release verbs: ستصدر for a date still to come, متوفرة الآن or صدرت اليوم, ستصل إلى or قادمة إلى + platform, أُعلن عن; never a bare تصل.
 - [ ] Every name matches `newsroom/names-ar.md`; a new one is added there. Every recurring term matches its Terms section; a term not on it is added with the wording used and flagged on the board for Mohammad.
 
 ## 5. WRITING THE POST (Arabic, our own rules)
