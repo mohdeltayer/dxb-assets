@@ -722,11 +722,11 @@ def build(job, upath, video, resolved=None):
         if split:
             picks.append(split)
         if not split and not any(p[5]['ok'] for p in picks):   # rule 6: no frame passes, the official key art
-            for k_, art in enumerate(FP.keyart(job, upath)[:4]):
+            for k_, art in enumerate(FP.keyart(job, upath)[:3]):
                 art = FP.unbar(art)
                 iw, ih = Image.open(art).size
                 ww = min(1.0, ih * W / H / iw)      # a logo is part of key art: no text rule, the subject whole
-                focus, v = (FP.best_window(art, ww, mask, 0.5, steps=21, text=False, cover=True) if ww < 1.0
+                focus, v = (FP.best_window(art, ww, mask, 0.5, steps=11, text=False, cover=True) if ww < 1.0
                             else (0.5, FP.judge(art, (0, 0, 1, 1), mask, text=False, cover=True)))
                 n = 200 + k_
                 fr = place(art, focus, n)
