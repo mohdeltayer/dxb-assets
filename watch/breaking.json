@@ -1,10 +1,33 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-05T21:35:09Z",
- "seq": 1302,
+ "generated_at": "2026-12-05T21:45:26Z",
+ "seq": 1303,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 32509,
+   "source": "Xbox (YouTube)",
+   "source_kind": "youtube",
+   "title": "Fortnite Infinite | The Highlights Trailer",
+   "url": "https://www.youtube.com/watch?v=mv12kE-fN9E",
+   "published": "2026-12-05T21:30Z",
+   "first_seen": "2026-12-05T21:45:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i2.ytimg.com/vi/mv12kE-fN9E/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=mv12kE-fN9E"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1303
+  }
+ ],
+ "recent": [
   {
    "id": 32505,
    "source": "PlayStation (YouTube)",
@@ -25,9 +48,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1302
-  }
- ],
- "recent": [
+  },
   {
    "id": 32501,
    "source": "Marvel Entertainment (YouTube)",
@@ -352,28 +373,11 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1268
-  },
-  {
-   "id": 31962,
-   "source": "Marvel Entertainment (YouTube)",
-   "source_kind": "youtube",
-   "title": "Yelena and Alexei 💛",
-   "url": "https://www.youtube.com/shorts/-4AB5OwyxFI",
-   "published": "2026-12-04T21:30Z",
-   "first_seen": "2026-12-04T21:45:14Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i2.ytimg.com/vi/-4AB5OwyxFI/hqdefault.jpg"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1265
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-05T21:35:04Z",
+  "last_poll_at": "2026-12-05T21:45:14Z",
   "sources_enabled": 106,
   "sources_ok": 106,
   "sources_failing": 0,
