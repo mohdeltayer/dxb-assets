@@ -376,6 +376,11 @@ six Devolver games). All autofixes: they repair and continue, never refuse a Ree
   job's key art, the game-art file, Steam's 600x900 library art and hero, the og:image of the official game page), never
   a weak frame; only with no key art at all is the best frame used, and the log says so. `render_job.hero_first` uses
   the same rules for the body's first shot.
+- His voice as the opening sound (Mohammad, 5 Dec 2026, D; ready, dormant until his first recording): a job with
+  `"voice_open"` (an uploads file, a `live/voice/...` path, or {"file", "gain_db"}) opens on silence where the jingle was,
+  and `templates/voiceopen.py` lays the voice from 0 s over the finished Reel with the Reel's own sound ducked about 20 dB
+  under it (sidechain, back up in his pauses), picture copied. Process the read with `templates/voice.py` first. No key:
+  unchanged; a missing file or a failed mix keeps the Reel's own sound.
 - The prepared catalogue feeds the cover and the crop (Mohammad, 5 Dec 2026). The phase 1 intake's manifests
   (`$DXB_CACHE/prepared/<key>/manifest.json`: scenes, faces, side-on flag, subjects, burnt-in text, focus) are read by
   `templates/catalogue.py`, matched to a job's footage by Steam trailer id, appid and trailer name, or file URL, with the

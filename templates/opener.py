@@ -761,7 +761,7 @@ def build(job, upath, video, resolved=None):
         ar = int(a['sample_rate']) if a else 48000
         ch = int(a.get('channels') or 2) if a else 2
         style = job.get('jingle') or flavour(job)   # the opening jingle by news kind (Mohammad, 2 Dec 2026)
-        a_src, a_at = jingle_wav(style, secs, tmp), 0.0
+        a_src, a_at = (None if job.get('voice_open') else jingle_wav(style, secs, tmp)), 0.0   # his voice in place of the jingle (5 Dec)
         n_f = max(1, int(round(secs * fps)))
         mv = v.get('motion') or (False, 0.0, 'a still')
         alive = bool(mv[0]) and sh[1] is not None and sh[0] != '__reel__'

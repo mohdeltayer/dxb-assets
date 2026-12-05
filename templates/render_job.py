@@ -854,6 +854,9 @@ def designed_opener(job, video):
         print(f'render_job: opener: {note}', flush=True)
     except Exception as e:                      # noqa: BLE001
         print(f'render_job: opener not joined: {type(e).__name__}: {e}', flush=True)
+    if job.get('voice_open'):                   # Mohammad's voice as the opening sound (5 Dec 2026, D)
+        import voiceopen as VO
+        VO.apply(job, video, C.U, ROOT)
 
 
 def designed(job):
@@ -3178,6 +3181,9 @@ def run(job, draft=False):
         import softgate as SG_
         note = SG_.guarded('opener', OP.build, job, C.U, video, shot_list)
         print(f'render_job: opener: {note or "not joined (see warnings)"}', flush=True)
+    if job.get('voice_open') and not draft:     # Mohammad's voice as the opening sound (5 Dec 2026, D)
+        import voiceopen as VO
+        VO.apply(job, video, C.U, ROOT)
     stem = os.path.splitext(out)[0]
     base = re.sub(r'-reel-v\d+$', '', stem)   # matches the workflow's ${stem%-reel-v*}, so v2 and later commit too
     t_render = time.time()
