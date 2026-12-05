@@ -1221,6 +1221,8 @@ refusals; a long shot no trim could fix is a warning. A shot checked by eye can 
 - The cover and the first second of the body show the hero shot, sharp; a blurred frame is never the cover.
 - The opening is alive: the cover still continues as one calm silent shot under the jingle, text fixed over it; with
   no calm motion or for key art, one slow push-in.
+- The intake's prepared catalogue (scenes, faces, subjects, text) puts its clean face scenes first for the cover and
+  opening, and gives the crop its subject; framepick still judges every frame.
 
 ## Image and scene selection, every picture (Mohammad, 3 Dec 2026)
 

@@ -358,6 +358,14 @@ six Devolver games). All autofixes: they repair and continue, never refuse a Ree
   (`opener.SECS`), hook and chips fixed over it; the candidates are ranked for calm motion after them (`opener.motion`:
   no cut, flash, shaking or fast pan, not frozen); key art, a still, or no calm motion after the best still: one slow 3%
   push-in in one direction.
+- The prepared catalogue feeds the cover and the crop (Mohammad, 5 Dec 2026). The phase 1 intake's manifests
+  (`$DXB_CACHE/prepared/<key>/manifest.json`: scenes, faces, side-on flag, subjects, burnt-in text, focus) are read by
+  `templates/catalogue.py`, matched to a job's footage by Steam trailer id, appid and trailer name, or file URL, with the
+  item's `start` as offset. Its clean scenes with a face (then a person or animal) come first among the hero opening's
+  moments (`render_job.hero_first`) and the cover candidates (`opener.build`); a shot inside one clean catalogued scene
+  (no text, no cut text, no side-on face) takes the scene's subject as its hero crop without a detector pass
+  (`render_job.hero_crop`). Every frame is still judged by framepick; no store or no match (GitHub-hosted runners, IGN
+  copies the intake does not fetch) works as before. Check a job on the server: prerender mode `catalogue`.
 
 **Image and scene selection, every picture** (Mohammad, 3 Dec 2026; case: the Famitsu Reel's Expelled from Paradise
 frame, a face cut at the edge, the game's dialogue box sliced by the crop, an empty wall behind our text). Every picture
