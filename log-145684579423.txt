@@ -1,0 +1,336 @@
+﻿2026-12-05T13:09:15.7623077Z Current runner version: '2.338.2'
+2026-12-05T13:09:15.7629765Z Runner name: 'dxb-render-1'
+2026-12-05T13:09:15.7630324Z Runner group name: 'Default'
+2026-12-05T13:09:15.7631499Z Machine name: 'dxb-render-1'
+2026-12-05T13:09:15.7633797Z ##[group]GITHUB_TOKEN Permissions
+2026-12-05T13:09:15.7637013Z Actions: read
+2026-12-05T13:09:15.7637381Z Contents: read
+2026-12-05T13:09:15.7637735Z Metadata: read
+2026-12-05T13:09:15.7638091Z ##[endgroup]
+2026-12-05T13:09:15.7640130Z Secret source: Actions
+2026-12-05T13:09:15.7641193Z Cache mode: write
+2026-12-05T13:09:15.7642146Z Prepare workflow directory
+2026-12-05T13:09:15.8275379Z Prepare all required actions
+2026-12-05T13:09:15.8332652Z Getting action download info
+2026-12-05T13:09:16.2984434Z Download action repository 'actions/checkout@v5' (SHA:fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09)
+2026-12-05T13:09:16.7144327Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+2026-12-05T13:09:17.3378923Z Complete job name: server
+2026-12-05T13:09:17.4227726Z ##[group]Run printf '%s' "$JOB" | grep -Eq '^(jobs/(render|live|prerender|test|breaking)/)?[A-Za-z0-9][A-Za-z0-9._-]*$' || { echo "job must be a name or jobs/(render|live|prerender|test|breaking)/<name>.json"; exit 1; }
+2026-12-05T13:09:17.4233498Z [36;1mprintf '%s' "$JOB" | grep -Eq '^(jobs/(render|live|prerender|test|breaking)/)?[A-Za-z0-9][A-Za-z0-9._-]*$' || { echo "job must be a name or jobs/(render|live|prerender|test|breaking)/<name>.json"; exit 1; }[0m
+2026-12-05T13:09:17.4237720Z [36;1m[ -z "$REF" ] || printf '%s' "$REF" | grep -Eq '^[A-Za-z0-9._][A-Za-z0-9._/-]{0,99}$' || { echo "ref must be a plain branch or commit"; exit 1; }[0m
+2026-12-05T13:09:17.4264043Z shell: /usr/bin/bash -e {0}
+2026-12-05T13:09:17.4265408Z env:
+2026-12-05T13:09:17.4266631Z   JOB: jobs/live/marvels-iron-man-everything-we-know-ea.json
+2026-12-05T13:09:17.4268137Z   REF: 
+2026-12-05T13:09:17.4269027Z   MODE: text
+2026-12-05T13:09:17.4269932Z   SOURCE: 
+2026-12-05T13:09:17.4270832Z ##[endgroup]
+2026-12-05T13:09:17.4770379Z ##[group]Run actions/checkout@v5
+2026-12-05T13:09:17.4772096Z with:
+2026-12-05T13:09:17.4773088Z   fetch-depth: 1
+2026-12-05T13:09:17.4774134Z   filter: blob:none
+2026-12-05T13:09:17.4775403Z   sparse-checkout: templates
+jobs
+newsroom/stories
+arabic
+
+2026-12-05T13:09:17.4776988Z   persist-credentials: false
+2026-12-05T13:09:17.4778221Z   repository: mohdeltayer/dxb-assets
+2026-12-05T13:09:17.4788138Z   token: ***
+2026-12-05T13:09:17.4789135Z   ssh-strict: true
+2026-12-05T13:09:17.4790157Z   ssh-user: git
+2026-12-05T13:09:17.4791216Z   clean: true
+2026-12-05T13:09:17.4792321Z   sparse-checkout-cone-mode: true
+2026-12-05T13:09:17.4793539Z   fetch-tags: false
+2026-12-05T13:09:17.4794582Z   show-progress: true
+2026-12-05T13:09:17.4795651Z   lfs: false
+2026-12-05T13:09:17.4796605Z   submodules: false
+2026-12-05T13:09:17.4797653Z   set-safe-directory: true
+2026-12-05T13:09:17.4798868Z   allow-unsafe-pr-checkout: false
+2026-12-05T13:09:17.4800098Z env:
+2026-12-05T13:09:17.4801587Z   JOB: jobs/live/marvels-iron-man-everything-we-know-ea.json
+2026-12-05T13:09:17.4803156Z   REF: 
+2026-12-05T13:09:17.4804069Z   MODE: text
+2026-12-05T13:09:17.4805001Z   SOURCE: 
+2026-12-05T13:09:17.4806177Z ##[endgroup]
+2026-12-05T13:09:17.5838802Z Syncing repository: mohdeltayer/dxb-assets
+2026-12-05T13:09:17.5841617Z ##[group]Getting Git version info
+2026-12-05T13:09:17.5842931Z Working directory is '/home/runner/actions-runner/_work/dxb-assets/dxb-assets'
+2026-12-05T13:09:17.5844879Z [command]/usr/bin/git version
+2026-12-05T13:09:17.5845745Z git version 2.43.0
+2026-12-05T13:09:17.5848446Z ##[endgroup]
+2026-12-05T13:09:17.5855380Z Temporarily overriding HOME='/home/runner/actions-runner/_work/_temp/37e73f2c-1032-4a32-a047-5c18dcb769d9' before making global git config changes
+2026-12-05T13:09:17.5858641Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-05T13:09:17.5861609Z [command]/usr/bin/git config --global --add safe.directory /home/runner/actions-runner/_work/dxb-assets/dxb-assets
+2026-12-05T13:09:17.5869489Z [command]/usr/bin/git config --local --get remote.origin.url
+2026-12-05T13:09:17.5898037Z https://github.com/mohdeltayer/dxb-assets
+2026-12-05T13:09:17.5914016Z ##[group]Removing previously created refs, to avoid conflicts
+2026-12-05T13:09:17.5927988Z [command]/usr/bin/git rev-parse --symbolic-full-name --verify --quiet HEAD
+2026-12-05T13:09:17.5953085Z refs/heads/main
+2026-12-05T13:09:17.5958640Z [command]/usr/bin/git checkout --detach
+2026-12-05T13:09:17.7050356Z HEAD is now at 8fae91b7 Publer receipt test-split-cover-ocarina-gta-vi-reel-v3
+2026-12-05T13:09:17.7252991Z [command]/usr/bin/git branch --delete --force main
+2026-12-05T13:09:17.8079623Z Deleted branch main (was 8fae91b7).
+2026-12-05T13:09:17.8271818Z ##[endgroup]
+2026-12-05T13:09:17.8273549Z [command]/usr/bin/git submodule status
+2026-12-05T13:09:17.8537242Z ##[group]Cleaning the repository
+2026-12-05T13:09:17.8538715Z [command]/usr/bin/git clean -ffdx
+2026-12-05T13:09:17.8613432Z Removing templates/__pycache__/
+2026-12-05T13:09:17.8623092Z [command]/usr/bin/git reset --hard HEAD
+2026-12-05T13:09:17.9675245Z HEAD is now at 8fae91b7 Publer receipt test-split-cover-ocarina-gta-vi-reel-v3
+2026-12-05T13:09:17.9805987Z ##[endgroup]
+2026-12-05T13:09:17.9808004Z ##[group]Disabling automatic garbage collection
+2026-12-05T13:09:17.9811173Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-05T13:09:17.9849434Z ##[endgroup]
+2026-12-05T13:09:17.9851618Z ##[group]Setting up auth
+2026-12-05T13:09:17.9855761Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-05T13:09:17.9884184Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-05T13:09:18.0153252Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-05T13:09:18.0196244Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-05T13:09:18.0471606Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-05T13:09:18.0512305Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-05T13:09:18.0796373Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-05T13:09:18.0844117Z ##[endgroup]
+2026-12-05T13:09:18.0845638Z ##[group]Fetching the repository
+2026-12-05T13:09:18.0860534Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --filter=blob:none --depth=1 origin +49e7e437297bf909f8643a0932836cd6bd10354d:refs/remotes/origin/main
+2026-12-05T13:09:18.9959080Z From https://github.com/mohdeltayer/dxb-assets
+2026-12-05T13:09:18.9963393Z  + 8fae91b7...49e7e437 49e7e437297bf909f8643a0932836cd6bd10354d -> origin/main  (forced update)
+2026-12-05T13:09:19.0238077Z ##[endgroup]
+2026-12-05T13:09:19.0239396Z ##[group]Determining the checkout info
+2026-12-05T13:09:19.0240747Z ##[endgroup]
+2026-12-05T13:09:19.0242304Z ##[group]Setting up sparse checkout
+2026-12-05T13:09:19.0243700Z [command]/usr/bin/git sparse-checkout set templates jobs newsroom/stories arabic
+2026-12-05T13:09:19.5557110Z ##[endgroup]
+2026-12-05T13:09:19.5557817Z ##[group]Checking out the ref
+2026-12-05T13:09:19.5575671Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+2026-12-05T13:09:20.7082323Z Warning: you are leaving 2 commits behind, not connected to
+2026-12-05T13:09:20.7082802Z any of your branches:
+2026-12-05T13:09:20.7082930Z 
+2026-12-05T13:09:20.7083343Z   8fae91b7 Publer receipt test-split-cover-ocarina-gta-vi-reel-v3
+2026-12-05T13:09:20.7084064Z   a491b904 Render test-split-cover-ocarina-gta-vi on the dxb-render server (833 s, 8 cores, job e1e16afd, dispatch 3, qc pass)
+2026-12-05T13:09:20.7085220Z 
+2026-12-05T13:09:20.7085694Z If you want to keep them by creating a new branch, this may be a good time
+2026-12-05T13:09:20.7086010Z to do so with:
+2026-12-05T13:09:20.7086113Z 
+2026-12-05T13:09:20.7086212Z  git branch <new-branch-name> 8fae91b7
+2026-12-05T13:09:20.7086364Z 
+2026-12-05T13:09:20.7094327Z Switched to a new branch 'main'
+2026-12-05T13:09:20.7094972Z branch 'main' set up to track 'origin/main'.
+2026-12-05T13:09:20.7238439Z ##[endgroup]
+2026-12-05T13:09:20.7672559Z [command]/usr/bin/git log -1 --format=%H
+2026-12-05T13:09:20.8086638Z 49e7e437297bf909f8643a0932836cd6bd10354d
+2026-12-05T13:09:20.8099748Z ##[group]Removing auth
+2026-12-05T13:09:20.8104887Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-05T13:09:20.8154545Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-05T13:09:20.8401719Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-05T13:09:20.8425320Z http.https://github.com/.extraheader
+2026-12-05T13:09:20.8433307Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-12-05T13:09:20.8466727Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-05T13:09:20.8693456Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-05T13:09:20.8726266Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-05T13:09:20.8915894Z ##[endgroup]
+2026-12-05T13:09:20.9054343Z ##[group]Run python3 templates/prerender_ci.py yielded
+2026-12-05T13:09:20.9054726Z [36;1mpython3 templates/prerender_ci.py yielded[0m
+2026-12-05T13:09:20.9069236Z shell: /usr/bin/bash -e {0}
+2026-12-05T13:09:20.9069514Z env:
+2026-12-05T13:09:20.9069752Z   JOB: jobs/live/marvels-iron-man-everything-we-know-ea.json
+2026-12-05T13:09:20.9070003Z   REF: 
+2026-12-05T13:09:20.9070146Z   MODE: text
+2026-12-05T13:09:20.9070302Z   SOURCE: 
+2026-12-05T13:09:20.9073206Z   GH_TOKEN: ***
+2026-12-05T13:09:20.9073429Z ##[endgroup]
+2026-12-05T13:09:21.3629003Z no fallback ran: the server reads the footage
+2026-12-05T13:09:21.3629404Z skip=0
+2026-12-05T13:09:21.3836138Z ##[group]Run cache="${DXB_CACHE:-/var/cache/dxb-render}"; venv="${DXB_VENV:-/home/runner/venv}"
+2026-12-05T13:09:21.3836662Z [36;1mcache="${DXB_CACHE:-/var/cache/dxb-render}"; venv="${DXB_VENV:-/home/runner/venv}"[0m
+2026-12-05T13:09:21.3836961Z [36;1m{[0m
+2026-12-05T13:09:21.3837121Z [36;1m  echo "DXB_CACHE=$cache"[0m
+2026-12-05T13:09:21.3837348Z [36;1m  echo "DUBAI_FONTS=$RUNNER_TEMP/dubai-fonts"[0m
+2026-12-05T13:09:21.3837609Z [36;1m  echo "DXB_UPLOADS=$RUNNER_TEMP/uploads"[0m
+2026-12-05T13:09:21.3837845Z [36;1m} >> "$GITHUB_ENV"[0m
+2026-12-05T13:09:21.3838040Z [36;1mecho "$venv/bin" >> "$GITHUB_PATH"[0m
+2026-12-05T13:09:21.3838300Z [36;1mmkdir -p "$RUNNER_TEMP/uploads" "$RUNNER_TEMP/job"[0m
+2026-12-05T13:09:21.3838628Z [36;1mecho "cores $(nproc), $(free -g | awk '/Mem:/{print $2}') GB, runner $RUNNER_NAME"[0m
+2026-12-05T13:09:21.3852297Z shell: /usr/bin/bash -e {0}
+2026-12-05T13:09:21.3852492Z env:
+2026-12-05T13:09:21.3852778Z   JOB: jobs/live/marvels-iron-man-everything-we-know-ea.json
+2026-12-05T13:09:21.3853023Z   REF: 
+2026-12-05T13:09:21.3853161Z   MODE: text
+2026-12-05T13:09:21.3853302Z   SOURCE: 
+2026-12-05T13:09:21.3853445Z ##[endgroup]
+2026-12-05T13:09:21.3969028Z cores 8, 15 GB, runner dxb-render-1
+2026-12-05T13:09:21.4007453Z ##[group]Run missing=""
+2026-12-05T13:09:21.4007691Z [36;1mmissing=""[0m
+2026-12-05T13:09:21.4008027Z [36;1mfor c in ffmpeg ffprobe tesseract python; do command -v "$c" >/dev/null || missing="$missing $c"; done[0m
+2026-12-05T13:09:21.4008710Z [36;1m[ -z "$missing" ] || { echo "missing on the server:$missing. Run scripts/runner-setup.sh again."; exit 1; }[0m
+2026-12-05T13:09:21.4009146Z [36;1mffmpeg -version | head -1; tesseract --version 2>&1 | head -1; python -V[0m
+2026-12-05T13:09:21.4009495Z [36;1mpython -c "import PIL, numpy; print('python packages ok')"[0m
+2026-12-05T13:09:21.4028201Z shell: /usr/bin/bash -e {0}
+2026-12-05T13:09:21.4028423Z env:
+2026-12-05T13:09:21.4028645Z   JOB: jobs/live/marvels-iron-man-everything-we-know-ea.json
+2026-12-05T13:09:21.4028899Z   REF: 
+2026-12-05T13:09:21.4029040Z   MODE: text
+2026-12-05T13:09:21.4029199Z   SOURCE: 
+2026-12-05T13:09:21.4029374Z   DXB_CACHE: /var/cache/dxb-render
+2026-12-05T13:09:21.4029700Z   DUBAI_FONTS: /home/runner/actions-runner/_work/_temp/dubai-fonts
+2026-12-05T13:09:21.4030015Z   DXB_UPLOADS: /home/runner/actions-runner/_work/_temp/uploads
+2026-12-05T13:09:21.4030261Z ##[endgroup]
+2026-12-05T13:09:21.4503284Z ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers
+2026-12-05T13:09:21.4628774Z tesseract 5.3.4
+2026-12-05T13:09:21.4669966Z Python 3.11.17
+2026-12-05T13:09:21.5362792Z python packages ok
+2026-12-05T13:09:21.5582710Z ##[group]Run if [ "$MODE" = "footage" ]; then echo "mode footage: no job file read"; exit 0; fi
+2026-12-05T13:09:21.5583280Z [36;1mif [ "$MODE" = "footage" ]; then echo "mode footage: no job file read"; exit 0; fi[0m
+2026-12-05T13:09:21.5583708Z [36;1mgit fetch -q --depth=1 --filter=blob:none origin "${REF:-main}"[0m
+2026-12-05T13:09:21.5584148Z [36;1m# a bare name is looked up in the job folders of the ref (adv-20261110-one-render-per-reel B)[0m
+2026-12-05T13:09:21.5584542Z [36;1mcase "$JOB" in[0m
+2026-12-05T13:09:21.5584730Z [36;1m  jobs/*) path="$JOB";;[0m
+2026-12-05T13:09:21.5584933Z [36;1m  *) n="${JOB%.json}"; path=""[0m
+2026-12-05T13:09:21.5585213Z [36;1m     for d in prerender live render breaking test; do[0m
+2026-12-05T13:09:21.5585585Z [36;1m       if git cat-file -e "FETCH_HEAD:jobs/$d/$n.json" 2>/dev/null; then[0m
+2026-12-05T13:09:21.5585974Z [36;1m         [ -z "$path" ] || { echo "$n is in more than one job folder; give the path"; exit 1; }[0m
+2026-12-05T13:09:21.5586529Z [36;1m         path="jobs/$d/$n.json"[0m
+2026-12-05T13:09:21.5586904Z [36;1m       fi[0m
+2026-12-05T13:09:21.5587129Z [36;1m     done[0m
+2026-12-05T13:09:21.5587380Z [36;1m     [ -n "$path" ] || { echo "no job named $n on ${REF:-main}"; exit 1; };;[0m
+2026-12-05T13:09:21.5587655Z [36;1mesac[0m
+2026-12-05T13:09:21.5587817Z [36;1mecho "job: $path"[0m
+2026-12-05T13:09:21.5588083Z [36;1mgit show "FETCH_HEAD:$path" > "$RUNNER_TEMP/job/$(basename "$path")"[0m
+2026-12-05T13:09:21.5588450Z [36;1mecho "PRERENDER_JOB=$RUNNER_TEMP/job/$(basename "$path")" >> "$GITHUB_ENV"[0m
+2026-12-05T13:09:21.5588933Z [36;1mecho "PRERENDER_SRC=$path" >> "$GITHUB_ENV"[0m
+2026-12-05T13:09:21.5604260Z shell: /usr/bin/bash -e {0}
+2026-12-05T13:09:21.5604467Z env:
+2026-12-05T13:09:21.5604688Z   JOB: jobs/live/marvels-iron-man-everything-we-know-ea.json
+2026-12-05T13:09:21.5604957Z   REF: 
+2026-12-05T13:09:21.5605097Z   MODE: text
+2026-12-05T13:09:21.5605242Z   SOURCE: 
+2026-12-05T13:09:21.5605409Z   DXB_CACHE: /var/cache/dxb-render
+2026-12-05T13:09:21.5605725Z   DUBAI_FONTS: /home/runner/actions-runner/_work/_temp/dubai-fonts
+2026-12-05T13:09:21.5606115Z   DXB_UPLOADS: /home/runner/actions-runner/_work/_temp/uploads
+2026-12-05T13:09:21.5606360Z ##[endgroup]
+2026-12-05T13:09:22.2956374Z job: jobs/live/marvels-iron-man-everything-we-know-ea.json
+2026-12-05T13:09:22.3457175Z ##[group]Run repo="$RUNNER_TEMP/dxb-fonts"
+2026-12-05T13:09:22.3457658Z [36;1mrepo="$RUNNER_TEMP/dxb-fonts"[0m
+2026-12-05T13:09:22.3458255Z [36;1mgit clone -q --depth 1 "https://x-access-token:${FONTS_TOKEN}@github.com/mohdeltayer/dxb-fonts.git" "$repo"[0m
+2026-12-05T13:09:22.3458807Z [36;1mmkdir -p "$DUBAI_FONTS"[0m
+2026-12-05T13:09:22.3459160Z [36;1munzip -q -C -j -o "$repo/dubai.zip" '*.ttf' -d "$DUBAI_FONTS"[0m
+2026-12-05T13:09:22.3459538Z [36;1mrm -rf "$repo"[0m
+2026-12-05T13:09:22.3460357Z [36;1mfor w in Light Regular Medium Bold; do test -f "$DUBAI_FONTS/Dubai-$w.ttf" || { echo "Dubai-$w.ttf missing from dubai.zip"; exit 1; }; done[0m
+2026-12-05T13:09:22.3477191Z shell: /usr/bin/bash -e {0}
+2026-12-05T13:09:22.3477451Z env:
+2026-12-05T13:09:22.3477740Z   JOB: jobs/live/marvels-iron-man-everything-we-know-ea.json
+2026-12-05T13:09:22.3478088Z   REF: 
+2026-12-05T13:09:22.3478299Z   MODE: text
+2026-12-05T13:09:22.3478496Z   SOURCE: 
+2026-12-05T13:09:22.3478778Z   DXB_CACHE: /var/cache/dxb-render
+2026-12-05T13:09:22.3479116Z   DUBAI_FONTS: /home/runner/actions-runner/_work/_temp/dubai-fonts
+2026-12-05T13:09:22.3479560Z   DXB_UPLOADS: /home/runner/actions-runner/_work/_temp/uploads
+2026-12-05T13:09:22.3480175Z   PRERENDER_JOB: /home/runner/actions-runner/_work/_temp/job/marvels-iron-man-everything-we-know-ea.json
+2026-12-05T13:09:22.3480816Z   PRERENDER_SRC: jobs/live/marvels-iron-man-everything-we-know-ea.json
+2026-12-05T13:09:22.3482244Z   FONTS_TOKEN: ***
+2026-12-05T13:09:22.3482487Z ##[endgroup]
+2026-12-05T13:09:23.2166163Z ##[group]Run rc=0
+2026-12-05T13:09:23.2166502Z [36;1mrc=0[0m
+2026-12-05T13:09:23.2166957Z [36;1mif [ "$MODE" = "footage" ]; then   # the official footage of SOURCE, checked (adv-20261117-server-speed-for-p2 B)[0m
+2026-12-05T13:09:23.2167640Z [36;1m  python templates/footage.py "$SOURCE" --name "${JOB%.json}" --out "$RUNNER_TEMP/footage.json" || rc=1[0m
+2026-12-05T13:09:23.2168019Z [36;1m  if [ -f "$RUNNER_TEMP/footage.json" ]; then[0m
+2026-12-05T13:09:23.2168341Z [36;1m    cp "$RUNNER_TEMP/footage.json" footage.json[0m
+2026-12-05T13:09:23.2168950Z [36;1m    { echo "### Official footage (footage.json)"; echo '```json'; cat "$RUNNER_TEMP/footage.json"; echo; echo '```'; } >> "$GITHUB_STEP_SUMMARY"[0m
+2026-12-05T13:09:23.2169362Z [36;1m  fi[0m
+2026-12-05T13:09:23.2169511Z [36;1m  exit $rc[0m
+2026-12-05T13:09:23.2169666Z [36;1mfi[0m
+2026-12-05T13:09:23.2170028Z [36;1m# every text error in one pass, as JSON in the summary and the log (adv-20261110-one-render-per-reel A);[0m
+2026-12-05T13:09:23.2170515Z [36;1m# without the Dubai font it runs the font-free rules and says the drawn checks were not run[0m
+2026-12-05T13:09:23.2171098Z [36;1m# the server's own fixes first (adv-20261117-gates-fix-not-refuse B), on this run's copy of the job; the render[0m
+2026-12-05T13:09:23.2171695Z [36;1m# applies the same ones, so they are listed as FIXED, never as refusals[0m
+2026-12-05T13:09:23.2172123Z [36;1mif [ "$MODE" = "catalogue" ]; then   # what the prepared catalogue gives this job (5 Dec 2026): the matched[0m
+2026-12-05T13:09:23.2172620Z [36;1m  python templates/catalogue.py list | tail -n 40          # assets, cover moments and crop per shot; no footage[0m
+2026-12-05T13:09:23.2173086Z [36;1m  python templates/catalogue.py job "$PRERENDER_JOB" | tee "$RUNNER_TEMP/catalogue.txt"[0m
+2026-12-05T13:09:23.2173566Z [36;1m  { echo "### Prepared catalogue"; echo '```'; cat "$RUNNER_TEMP/catalogue.txt"; echo '```'; } >> "$GITHUB_STEP_SUMMARY"[0m
+2026-12-05T13:09:23.2173938Z [36;1m  exit 0[0m
+2026-12-05T13:09:23.2174091Z [36;1mfi[0m
+2026-12-05T13:09:23.2174343Z [36;1mexport AUTOFIX_JSON="$RUNNER_TEMP/autofix.json" AUTOFIX_JOB="$PRERENDER_JOB"[0m
+2026-12-05T13:09:23.2174865Z [36;1mpython templates/render_job.py text "$PRERENDER_JOB" --fix --json "$RUNNER_TEMP/text.json" || { echo "TEXT CHECK FAILED (above)"; rc=1; }[0m
+2026-12-05T13:09:23.2175313Z [36;1mif [ -f "$RUNNER_TEMP/text.json" ]; then[0m
+2026-12-05T13:09:23.2175696Z [36;1m  { echo "### Text check"; echo '```json'; cat "$RUNNER_TEMP/text.json"; echo; echo '```'; } >> "$GITHUB_STEP_SUMMARY"[0m
+2026-12-05T13:09:23.2176042Z [36;1mfi[0m
+2026-12-05T13:09:23.2176196Z [36;1mif [ "$MODE" = "text" ]; then[0m
+2026-12-05T13:09:23.2176408Z [36;1m  if [ -s "$AUTOFIX_JSON" ]; then[0m
+2026-12-05T13:09:23.2176838Z [36;1m    { echo "### Fixed by the server (the render makes the same fixes)"; echo '```json'; cat "$AUTOFIX_JSON"; echo; echo '```'; } >> "$GITHUB_STEP_SUMMARY"[0m
+2026-12-05T13:09:23.2177483Z [36;1m    echo "AUTOFIX_JSON: $(tr -d '\n' < "$AUTOFIX_JSON")"[0m
+2026-12-05T13:09:23.2177810Z [36;1m  fi[0m
+2026-12-05T13:09:23.2178209Z [36;1m  echo "mode text: build gate and text checked, footage not read (no local Python needed: adv-20261117 E)"; exit $rc[0m
+2026-12-05T13:09:23.2178603Z [36;1mfi[0m
+2026-12-05T13:09:23.2178931Z [36;1mif [ "$MODE" = "shots" ]; then   # clean stretches of every footage file (adv-20261110-one-render-per-reel C)[0m
+2026-12-05T13:09:23.2179669Z [36;1m  python templates/shotpick.py job "$PRERENDER_JOB" --out "$RUNNER_TEMP/shots.json" || rc=1[0m
+2026-12-05T13:09:23.2180249Z [36;1m  if [ -f "$RUNNER_TEMP/shots.json" ]; then[0m
+2026-12-05T13:09:23.2181266Z [36;1m    { echo "### Clean stretches (shots.json)"; echo '```json'; cat "$RUNNER_TEMP/shots.json"; echo; echo '```'; } >> "$GITHUB_STEP_SUMMARY"[0m
+2026-12-05T13:09:23.2182074Z [36;1m  fi[0m
+2026-12-05T13:09:23.2182609Z [36;1m  exit $rc[0m
+2026-12-05T13:09:23.2182929Z [36;1mfi[0m
+2026-12-05T13:09:23.2198854Z [36;1mpython templates/prerender.py "$PRERENDER_JOB" --ci || rc=1[0m
+2026-12-05T13:09:23.2199203Z [36;1mif [ -s "$AUTOFIX_JSON" ]; then[0m
+2026-12-05T13:09:23.2199590Z [36;1m  { echo "### Fixed by the server (the render makes the same fixes)"; echo '```json'; cat "$AUTOFIX_JSON"; echo; echo '```'[0m
+2026-12-05T13:09:23.2200230Z [36;1m    echo "<details><summary>the job after the fixes</summary>"; echo; echo '```json'; cat "$PRERENDER_JOB"; echo; echo '```'; echo "</details>"; } >> "$GITHUB_STEP_SUMMARY"[0m
+2026-12-05T13:09:23.2200926Z [36;1m  echo "AUTOFIX_JSON: $(tr -d '\n' < "$AUTOFIX_JSON")"[0m
+2026-12-05T13:09:23.2203213Z [36;1mfi[0m
+2026-12-05T13:09:23.2203367Z [36;1mexit $rc[0m
+2026-12-05T13:09:23.2219528Z shell: /usr/bin/bash -e {0}
+2026-12-05T13:09:23.2219746Z env:
+2026-12-05T13:09:23.2220002Z   JOB: jobs/live/marvels-iron-man-everything-we-know-ea.json
+2026-12-05T13:09:23.2220260Z   REF: 
+2026-12-05T13:09:23.2220405Z   MODE: text
+2026-12-05T13:09:23.2220549Z   SOURCE: 
+2026-12-05T13:09:23.2220737Z   DXB_CACHE: /var/cache/dxb-render
+2026-12-05T13:09:23.2220997Z   DUBAI_FONTS: /home/runner/actions-runner/_work/_temp/dubai-fonts
+2026-12-05T13:09:23.2221502Z   DXB_UPLOADS: /home/runner/actions-runner/_work/_temp/uploads
+2026-12-05T13:09:23.2221915Z   PRERENDER_JOB: /home/runner/actions-runner/_work/_temp/job/marvels-iron-man-everything-we-know-ea.json
+2026-12-05T13:09:23.2222352Z   PRERENDER_SRC: jobs/live/marvels-iron-man-everything-we-know-ea.json
+2026-12-05T13:09:23.2222630Z ##[endgroup]
+2026-12-05T13:09:23.5752734Z autofix: spoken: text: names not in names-ar written in Latin: Motive, Marvel Games
+2026-12-05T13:09:23.7379399Z autofix: 1 text fix(es) written to /home/runner/actions-runner/_work/_temp/job/marvels-iron-man-everything-we-know-ea.json
+2026-12-05T13:09:23.7450970Z render_job: layout: new default (opening card + 16:9 window with text)
+2026-12-05T13:09:23.7880644Z render_job: story blocks: 8 block(s) of whole sentences over 13 shots: ستروي Marvel's Iron Man قصة / أصلية عن بدايات توني ستارك | في شيكاغو، وهي لعبة للاعب | واحد يطورها استوديو Motive في / مونتريال مع Marvel Games، | بحسب إلكترونيك آرتس. | ويصمم اللاعب دروعه ويعدّلها في مختبر / ستارك بمساعدة J.A.R.V.I.S.، | ويظهر في العرض Pepper Potts / و Happy Hogan و Obadiah Stane. | ولم يُعلن حتى الآن موعد الصدور / الدقيق ولا السعر ولا الطلب المسبق، | وستكشف إلكترونيك آرتس المزيد في / عرض Iron Man Direct يوم 20 يناير.
+2026-12-05T13:09:23.8026726Z softgate: warning: {"stage": "text", "detail": "build gate: gate:  reel_check has 7 answers; at least 8 lines of reel-check.md"}
+2026-12-05T13:09:23.8027958Z softgate: warning: {"stage": "text", "detail": "line 5: reading: ويصمم اللاعب دروعه ويعدّلها في مختبر on screen 4.8 s of the 5.1 s it needs: add 0.3 s of related footage to its shots, shorten it, or move it"}
+2026-12-05T13:09:23.8028924Z softgate: warning: {"stage": "text", "detail": "line 7: reading: ولم يُعلن حتى الآن موعد الصدور on screen 4.9 s of the 5.1 s it needs: add 0.3 s of related footage to its shots, shorten it, or move it"}
+2026-12-05T13:09:23.8030411Z softgate: warning: {"stage": "text", "detail": "headline: font_check:  headline needs more than 2 lines at 72 px; cut it to a few words: ستروي Marvel's Iron Man بدايات ستارك..\nما الذي أُعلن حتى الآن؟"}
+2026-12-05T13:09:23.8031239Z softgate: warning: {"stage": "text", "detail": "text check: error:  KeyError: 'end'"}
+2026-12-05T13:09:23.8034231Z text check: 1 problem
+2026-12-05T13:09:23.8035061Z   - texts instagram: arabic_game_name: 'مونتريال مع مارفل غيمز (Marvel Games)' -> game names stay in Latin letters, as the publisher writes them: «Marvel's Iron Man», never in Arabic letters (names-ar rule; Burning Sword case, 19 Nov 2026)
+2026-12-05T13:09:23.8036816Z TEXTCHECK_JSON: {"job": "marvels-iron-man-everything-we-know-ea", "ok": false, "problems": [{"where": "texts instagram", "rule": "arabic_game_name", "text": "مونتريال مع مارفل غيمز (Marvel Games)", "fix": "game names stay in Latin letters, as the publisher writes them: «Marvel's Iron Man», never in Arabic letters (names-ar rule; Burning Sword case, 19 Nov 2026)"}]}
+2026-12-05T13:09:23.8412765Z TEXT CHECK FAILED (above)
+2026-12-05T13:09:23.8475097Z AUTOFIX_JSON: [ {  "where": "spoken",  "rule": "text",  "what": "names not in names-ar written in Latin: Motive, Marvel Games",  "before": "ستروي Marvel's Iron Man قصة أصلية عن بدايات توني ستارك في شيكاغو، وهي لعبة للاعب واحد يطورها استوديو موتيف (Motive) في مونتريال مع مارفل غيمز (Marvel Games)، بحسب إلكترونيك آرتس. ويصمم اللاعب دروعه ويعدّلها في مختبر ستارك بمساعدة J.A.R.V.I.S.، ويظهر في العرض Pepper Potts و Happy Hogan و Obadiah Stane. ولم يُعلن حتى الآن موعد الصدور الدقيق ولا السعر ولا الطلب المسبق، وستكشف إلكترونيك آرتس المزيد في عرض Iron Man Direct يوم 20 يناير.",  "after": "ستروي Marvel's Iron Man قصة أصلية عن بدايات توني ستارك في شيكاغو، وهي لعبة للاعب واحد يطورها استوديو Motive في مونتريال مع Marvel Games، بحسب إلكترونيك آرتس. ويصمم اللاعب دروعه ويعدّلها في مختبر ستارك بمساعدة J.A.R.V.I.S.، ويظهر في العرض Pepper Potts و Happy Hogan و Obadiah Stane. ولم يُعلن حتى الآن موعد الصدور الدقيق ولا السعر ولا الطلب المسبق، وستكشف إلكترونيك آرتس المزيد في عرض Iron Man Direct يوم 20 يناير." }]
+2026-12-05T13:09:23.8477264Z mode text: build gate and text checked, footage not read (no local Python needed: adv-20261117 E)
+2026-12-05T13:09:23.8491525Z ##[error]Process completed with exit code 1.
+2026-12-05T13:09:23.8560840Z ##[group]Run rm -rf "$DUBAI_FONTS" "$RUNNER_TEMP/dxb-fonts" "$DXB_UPLOADS" "$RUNNER_TEMP/job" "$RUNNER_TEMP/uploads" 2>/dev/null || true
+2026-12-05T13:09:23.8561700Z [36;1mrm -rf "$DUBAI_FONTS" "$RUNNER_TEMP/dxb-fonts" "$DXB_UPLOADS" "$RUNNER_TEMP/job" "$RUNNER_TEMP/uploads" 2>/dev/null || true[0m
+2026-12-05T13:09:23.8576557Z shell: /usr/bin/bash -e {0}
+2026-12-05T13:09:23.8576752Z env:
+2026-12-05T13:09:23.8576964Z   JOB: jobs/live/marvels-iron-man-everything-we-know-ea.json
+2026-12-05T13:09:23.8577221Z   REF: 
+2026-12-05T13:09:23.8577367Z   MODE: text
+2026-12-05T13:09:23.8577511Z   SOURCE: 
+2026-12-05T13:09:23.8577671Z   DXB_CACHE: /var/cache/dxb-render
+2026-12-05T13:09:23.8577960Z   DUBAI_FONTS: /home/runner/actions-runner/_work/_temp/dubai-fonts
+2026-12-05T13:09:23.8578275Z   DXB_UPLOADS: /home/runner/actions-runner/_work/_temp/uploads
+2026-12-05T13:09:23.8578689Z   PRERENDER_JOB: /home/runner/actions-runner/_work/_temp/job/marvels-iron-man-everything-we-know-ea.json
+2026-12-05T13:09:23.8579172Z   PRERENDER_SRC: jobs/live/marvels-iron-man-everything-we-know-ea.json
+2026-12-05T13:09:23.8579447Z ##[endgroup]
+2026-12-05T13:09:23.8729012Z Post job cleanup.
+2026-12-05T13:09:23.9556007Z [command]/usr/bin/git version
+2026-12-05T13:09:23.9594240Z git version 2.43.0
+2026-12-05T13:09:23.9629398Z Temporarily overriding HOME='/home/runner/actions-runner/_work/_temp/bd9fd0b5-8d76-4260-95a6-456e7746c52e' before making global git config changes
+2026-12-05T13:09:23.9630030Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-05T13:09:23.9633604Z [command]/usr/bin/git config --global --add safe.directory /home/runner/actions-runner/_work/dxb-assets/dxb-assets
+2026-12-05T13:09:23.9683994Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-05T13:09:23.9724971Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-05T13:09:23.9997893Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-05T13:09:24.0042548Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-05T13:09:24.0296753Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-05T13:09:24.0333585Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-05T13:09:24.0709230Z A job completed hook has been configured by the self-hosted runner administrator
+2026-12-05T13:09:24.0733809Z ##[group]Run '/home/runner/hooks/job-completed.sh'
+2026-12-05T13:09:24.0746026Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-05T13:09:24.0746289Z ##[endgroup]
+2026-12-05T13:09:24.0991729Z Cleaning up orphan processes

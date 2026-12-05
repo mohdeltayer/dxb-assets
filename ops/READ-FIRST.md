@@ -109,6 +109,11 @@ slot with no post 20 minutes before it).
   Production 1 builds "everything we know" and "the detail or reaction" as special pieces and writes the angles taken
   on the desk board. Check the board before building a second piece on a big story.
 
+## 4c. Cover hook (Mohammad, 5 Dec 2026)
+Every job with an opening card: "hook" (slip "hook") of two lines at most, about 23 characters a line with an English game
+name, 24 in Arabic only; give "hook_short" (about 30 characters, a set break allowed) whenever the hook runs past 40. The
+server never cuts a hook: neither fitting stops the Reel as unreadable text in the text step.
+
 ## 5. Never
 - Clone dxb-assets in full (33 GB), or run `git log --stat`, `-p` or blame (each pulls media blobs).
 - Post without the ledger and Publer check, or past a hold, a deadline answer, or the gate.

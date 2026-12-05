@@ -1263,3 +1263,22 @@ refusals; a long shot no trim could fix is a warning. A shot checked by eye can 
   with no hook, the headline. Autofit like headlines; every line opens on an Arabic word.
 - The news kind shows only in the chip. The card shows the hook exactly as supplied, nothing joined to it; the hook names
   the game. The headline and the cover line go through the grammar review.
+
+## The cover hook is never cut (Mohammad, 5 Dec 2026)
+
+Case: the Crusader Kings 3 director cover went out reading «اعترف مدير Crusader Kings 3 باستخدام», cut mid-sentence, and
+the king's face was cut by the left edge.
+1. The renderer never drops words. A cover hook, a header or a line that does not fit its space at the fixed size is never
+   drawn cut: the header re-flows the same words (it no longer drops a line or part of a title).
+2. The job carries "hook" (the slip's hook, as job "opener_hook") and a shorter "hook_short". The cover draws "hook" whole
+   on two lines at 84 px; if it does not fit, "hook_short" whole; if that does not fit either, the Reel stops as
+   unreadable text and goes back for a rewrite. A job written before hook_short existed offers its headline as the
+   short form. A set break («\n») in either is kept.
+3. Before render the text step checks the hook drawn ends on the same last word and holds every word of the job's text.
+   Two-line limit at 84 px, measured with the Dubai font (5 Dec 2026): about 23 characters a line, spaces included, with
+   a long English game name in it; about 24 in Arabic only. So about 45 characters in all, and an English name stays on
+   one line with the Arabic word before it (a line never opens on Latin). Write the hook to that, and give hook_short
+   (about 30 characters) whenever the hook runs past 40.
+4. Cover frame: a face or head the crop cuts, however little of it is left inside, fails the cover scoring; painted or
+   stylised heads count from the top of a person box. The opening shot must stay clean to its end (no logo card, slate,
+   burnt-in text or black at its middle or end).
