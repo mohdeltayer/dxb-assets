@@ -705,7 +705,7 @@ def build(job, upath, video, resolved=None):
                 break
             if v['ok'] and v.get('subject') == 'face' and mv[0] and readable(mean, spread) and len(cover_games(job, upath)) < 2:
                 break                               # a front face that reads and starts a calm shot: nothing ranks higher
-        rank = lambda p: (p[5]['ok'],
+        rank = lambda p: (p[5].get('rules_ok', p[5]['ok']),   # key art whose face clears the hook ranks first
                           not any(w.startswith('soft or blurred') for w in p[5]['why']),   # never blurred (5 Dec)
                           not any(w.startswith(('source text', 'text cut', 'a publisher')) for w in p[5]['why']),
                           not any('under our text' in w for w in p[5]['why']),
@@ -728,7 +728,7 @@ def build(job, upath, video, resolved=None):
                 n = 200 + k_
                 fr = place(art, focus, n)
                 mean, spread = frame_score(fr, box)
-                v = dict(v, ok=True, note='official key art', motion=(False, 0.0, 'key art'))
+                v = dict(v, rules_ok=v['ok'], ok=True, note='official key art', motion=(False, 0.0, 'key art'))
                 picks.append((n, [art, None, secs, focus], focus, mean, spread, v, art, ww))
             if any(p[0] >= 200 for p in picks):
                 print('opener: no frame passes the cover rules; the official key art is the cover', flush=True)
