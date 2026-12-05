@@ -21,45 +21,80 @@
  "shots": [
   [
    "crusader-kings-iii-free-to-play-steam-nov-23-crusader-kings-iii-gameplay-trailer.mp4",
-   "auto",
+   44.3,
    3.8,
-   null
+   [
+    [
+     0.0,
+     0.578
+    ]
+   ]
   ],
   [
    "crusader-kings-iii-free-to-play-steam-nov-23-crusader-kings-iii-gameplay-trailer.mp4",
-   "auto",
+   60.6,
    2.53,
-   null
+   [
+    [
+     0.0,
+     0.074
+    ]
+   ]
   ],
   [
    "crusader-kings-iii-free-to-play-steam-nov-23-crusader-kings-iii-gameplay-trailer.mp4",
-   "auto",
+   68.71,
    2.53,
-   null
+   [
+    [
+     0.0,
+     0.74
+    ]
+   ]
   ],
   [
    "crusader-kings-iii-free-to-play-steam-nov-23-crusader-kings-iii-gameplay-trailer.mp4",
-   "auto",
+   71.24,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.74
+    ]
+   ]
   ],
   [
    "crusader-kings-iii-free-to-play-steam-nov-23-crusader-kings-iii-gameplay-trailer.mp4",
-   "auto",
+   73.44,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.74
+    ]
+   ]
   ],
   [
    "crusader-kings-iii-free-to-play-steam-nov-23-crusader-kings-iii-gameplay-trailer.mp4",
-   "auto",
+   39.46,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.578
+    ]
+   ]
   ],
   [
    "crusader-kings-iii-free-to-play-steam-nov-23-crusader-kings-iii-gameplay-trailer.mp4",
-   "auto",
-   2.2,
-   null
+   63.76,
+   2.17,
+   [
+    [
+     0.0,
+     1.0
+    ]
+   ]
   ]
  ],
  "lines": [
@@ -104,7 +139,7 @@
   [
    0,
    6,
-   "المصدر: كوتاكو (Kotaku)،\nولقطات من Paradox Interactive",
+   "المصدر: Kotaku · اللقطات: Paradox Interactive",
    {
     "size": 40,
     "band": true
@@ -128,13 +163,13 @@
  "source": "كوتاكو (Kotaku)، ولقطات من Paradox Interactive",
  "date": "4 Dec 2026",
  "theme": "playful",
- "style": null,
+ "style": "lines",
  "template": "trailer",
  "skin": "house",
  "cut": false,
  "track": [
   "crusader-kings-iii-free-to-play-steam-nov-23-crusader-kings-iii-gameplay-trailer.mp4",
-  0.0
+  45.05
  ],
  "track_from_first_shot": true,
  "angle": {
@@ -161,5 +196,17 @@
   "sound": "yes: trailer sound from the first shot, split per shot on the server",
   "picture matches the lines": "n/a: shots are picked by the server; the editor reviews the look frames at the ticket"
  },
- "opener_hook": "اعترف مدير Crusader Kings 3 باستخدام الذكاء الاصطناعي"
+ "opener_hook": "اعترف مدير Crusader Kings 3 باستخدام الذكاء الاصطناعي",
+ "opener": {
+  "auto": true
+ },
+ "layout": "showcase",
+ "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+ "showcase_bg": "blur",
+ "showcase_rows": 3,
+ "showcase_fit": "hero",
+ "story_blocks": true,
+ "head_size": 76,
+ "jingle": "neon_c",
+ "sound": "neon_c"
 }
