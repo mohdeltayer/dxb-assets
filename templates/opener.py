@@ -545,7 +545,7 @@ def split_cover(job, games, picks, cands, mask, box, upath, tmp, place, rank, se
             full = FP.unbar(full)
             iw, ih = Image.open(full).size
             ww = min(1.0, ih * hw / H / iw)
-            fo, v = (FP.best_window(full, ww, halves[side], 0.5, strict=True, cover=True) if ww < 1.0 else
+            fo, v = (FP.best_window(full, ww, halves[side], 0.5, steps=11, strict=True, cover=True) if ww < 1.0 else
                      (0.5, FP.judge(full, (0, 0, 1, 1), halves[side], strict=True, cover=True)))
             key = (v['ok'], {'face': 2, 'figure': 1}.get(v.get('subject'), 0), min(v.get('sharp', 0), 12), v['score'])
             if best is None or key > best[0]:
@@ -688,7 +688,7 @@ def build(job, upath, video, resolved=None):
             ww = min(1.0, ih * W / H / iw)
             prefer = 0.5 if ours else _focus(job, sh, opt)
             if ww < 1.0:                            # the cover rules (Mohammad, 5 Dec 2026): a character, whole, clear
-                focus, v = FP.best_window(full, ww, mask, prefer, text=not ours, strict=not ours, cover=not ours)
+                focus, v = FP.best_window(full, ww, mask, prefer, steps=11, text=not ours, strict=not ours, cover=not ours)
             else:
                 focus, v = 0.5, FP.judge(full, (0.0, 0.0, 1.0, 1.0), mask, text=not ours, strict=not ours, cover=not ours)
             fr = place(full, focus, n)
@@ -703,6 +703,8 @@ def build(job, upath, video, resolved=None):
             picks.append((n, sh, focus, mean, spread, v, full, ww))
             if not FP.budget_left():
                 break
+            if v['ok'] and v.get('subject') == 'face' and mv[0] and readable(mean, spread) and len(cover_games(job, upath)) < 2:
+                break                               # a front face that reads and starts a calm shot: nothing ranks higher
         rank = lambda p: (p[5]['ok'],
                           not any(w.startswith('soft or blurred') for w in p[5]['why']),   # never blurred (5 Dec)
                           not any(w.startswith(('source text', 'text cut', 'a publisher')) for w in p[5]['why']),

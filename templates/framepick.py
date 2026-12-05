@@ -604,7 +604,7 @@ def _og_image(url):
     import urllib.request
     try:
         req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0 (DigitalLounge render)'})
-        html = urllib.request.urlopen(req, timeout=20).read(600000).decode('utf-8', 'ignore')
+        html = urllib.request.urlopen(req, timeout=8).read(600000).decode('utf-8', 'ignore')
     except Exception:                            # noqa: BLE001
         return None
     m = (re.search(r'<meta[^>]+property=["\']og:image(?::secure_url)?["\'][^>]+content=["\']([^"\']+)', html, re.I) or
@@ -628,6 +628,10 @@ def keyart(job, folder, game=None):
     for it in items:
         if it.get('kind') == 'keyart' and it.get('file'):
             add(os.path.join(folder, it['file']))
+    for it in items:                             # the story's own official stills (press art, store images)
+        f = str(it.get('file') or '')
+        if f.lower().endswith(('.jpg', '.jpeg', '.png', '.webp')) and '-gfx-' not in f and it.get('kind') != 'photo':
+            add(os.path.join(folder, f))
     for p in recall(game or job.get('game'), ['keyart'])[:2]:
         if p.get('url'):
             add(fetch(p['url'], os.path.join(folder, 'art')))
