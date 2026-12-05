@@ -1,10 +1,28 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-05T19:52:06Z",
- "seq": 1298,
+ "generated_at": "2026-12-05T20:25:11Z",
+ "seq": 1299,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 32485,
+   "source": "Marvel Entertainment (YouTube)",
+   "source_kind": "youtube",
+   "title": "Jake Schreier talks X-Men.",
+   "url": "https://www.youtube.com/shorts/G-GzScrOpo4",
+   "published": "2026-12-05T20:00Z",
+   "first_seen": "2026-12-05T20:25:04Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i4.ytimg.com/vi/G-GzScrOpo4/hqdefault.jpg"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1299
+  }
+ ],
  "recent": [
   {
    "id": 32396,
@@ -388,28 +406,11 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1261
-  },
-  {
-   "id": 31920,
-   "source": "Nintendo of America (YouTube)",
-   "source_kind": "youtube",
-   "title": "Maybe they can take care of the tricky wrapping while they’re at it. 🙏",
-   "url": "https://www.youtube.com/shorts/_LPOZ9KffNY",
-   "published": "2026-12-04T20:00Z",
-   "first_seen": "2026-12-04T20:05:14Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i4.ytimg.com/vi/_LPOZ9KffNY/hqdefault.jpg"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1260
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-05T19:50:14Z",
+  "last_poll_at": "2026-12-05T20:25:04Z",
   "sources_enabled": 106,
   "sources_ok": 106,
   "sources_failing": 0,
