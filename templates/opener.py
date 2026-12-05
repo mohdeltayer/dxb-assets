@@ -365,12 +365,17 @@ def card_png(job, opt, path, strength=1.0):
             print(f'opener: {e}; set at {hsz} px (write it shorter)', flush=True)
         else:
             print(f'opener: {e}; the headline takes its place', flush=True)
-            hook = str(job['headline']).strip()
+            short_h, hook = hook, str(job['headline']).strip()
             try:
                 hl, hsz = hook_lines(hook, probe, room)
             except ValueError:
-                hl, hsz = hook_lines_last(hook, probe, room)
-                print(f'opener: the headline does not fit three lines at {HOOK_SIZE} px either; set at {hsz} px', flush=True)
+                try:                                # the shorter hook a size down before the long headline (Dragon
+                    hl, hsz = hook_lines_last(short_h, probe, room)   # Quest Monsters, 5 Dec 2026: no cover at all)
+                    hook = short_h
+                    print(f'opener: the headline does not fit either; the hook set at {hsz} px', flush=True)
+                except ValueError:
+                    hl, hsz = hook_lines_last(hook, probe, room)
+                    print(f'opener: the headline does not fit three lines at {HOOK_SIZE} px either; set at {hsz} px', flush=True)
     try:                                            # a hook line opening on a Latin word or digit: the headline
         reel.rtl_starts(hl, 'opener')              # (Marathon, 3 Dec 2026: «Marathon مجانية للجميع» left no card)
     except ValueError as e:
