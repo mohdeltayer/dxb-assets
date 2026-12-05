@@ -1,10 +1,11 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-05T20:25:11Z",
- "seq": 1299,
+ "generated_at": "2026-12-05T20:52:06Z",
+ "seq": 1300,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [
+ "items": [],
+ "recent": [
   {
    "id": 32485,
    "source": "Marvel Entertainment (YouTube)",
@@ -21,9 +22,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1299
-  }
- ],
- "recent": [
+  },
   {
    "id": 32396,
    "source": "Xbox (YouTube)",
@@ -348,69 +347,11 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1264
-  },
-  {
-   "id": 31937,
-   "source": "Xbox (YouTube)",
-   "source_kind": "youtube",
-   "title": "Tricky & Sticky | Agent Spider Deep Dive - Invincible VS",
-   "url": "https://www.youtube.com/watch?v=mUj_5SsmBMc",
-   "published": "2026-12-04T20:16Z",
-   "first_seen": "2026-12-04T20:45:04Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i2.ytimg.com/vi/mUj_5SsmBMc/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=mUj_5SsmBMc"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1262
-  },
-  {
-   "id": 31933,
-   "source": "Xbox Wire",
-   "source_kind": "official",
-   "title": "Invincible VS: Get an Exclusive, Behind-the-Scenes Look at Agent Spider Ahead of His December 8 Debut",
-   "url": "https://news.xbox.com/en-us/2026/12/03/invincible-vs-agent-spider/",
-   "published": "2026-12-03T18:00Z",
-   "first_seen": "2026-12-04T20:35:04Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/2656170_20261130085651_1-41b34408deeb7859108f.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/2656170_20261130084946_1-a0ab6e999652b341d45b.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/2656170_20261130091400_1-da84d912caeb9e5aed65.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/2656170_20261130090554_1-f0d6bfe31d31b2cd1117.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/2656170_20261130085741_1-f4452b0affed98cf1cb1.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/2656170_20261130090214_1-3bf8c2c4ae570686de2d.jpg"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1261
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-05T20:25:04Z",
+  "last_poll_at": "2026-12-05T20:50:14Z",
   "sources_enabled": 106,
   "sources_ok": 106,
   "sources_failing": 0,
