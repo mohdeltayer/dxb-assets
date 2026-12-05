@@ -551,14 +551,18 @@ def split_cover(job, games, picks, cands, mask, box, upath, tmp, place, rank, se
             if best is None or key > best[0]:
                 best = (key, full, fo, v, sh)
         if not best or not best[0][0]:          # no frame passes for this game: its key art
-            for art in FP.keyart(job, upath, game)[:2]:
+            kbest = None
+            for art in FP.keyart(job, upath, game)[:3]:
                 art = FP.unbar(art)
                 iw, ih = Image.open(art).size
                 ww = min(1.0, ih * hw / H / iw)
-                fo, v = (FP.best_window(art, ww, halves[side], 0.5, text=False) if ww < 1.0 else
-                         (0.5, FP.judge(art, (0, 0, 1, 1), halves[side], text=False)))
-                best = ((True, 1, 0, v['score']), art, fo, dict(v, ok=True, note='key art'), [art, None, secs, fo])
-                break
+                fo, v = (FP.best_window(art, ww, halves[side], 0.5, steps=21, text=False, cover='half') if ww < 1.0 else
+                         (0.5, FP.judge(art, (0, 0, 1, 1), halves[side], text=False, cover='half')))
+                k = (v['ok'], {'face': 2, 'figure': 1}.get(v.get('subject'), 0), v['score'])
+                if kbest is None or k > kbest[0]:
+                    kbest = (k, ((True, 1, 0, v['score']), art, fo, dict(v, ok=True, note='key art'), [art, None, secs, fo]))
+            if kbest:
+                best = kbest[1]
         if not best:
             print(f'opener: split cover: nothing to show for {game}; the single cover follows', flush=True)
             return None
@@ -722,8 +726,8 @@ def build(job, upath, video, resolved=None):
                 art = FP.unbar(art)
                 iw, ih = Image.open(art).size
                 ww = min(1.0, ih * W / H / iw)      # a logo is part of key art: no text rule, the subject whole
-                focus, v = (FP.best_window(art, ww, mask, 0.5, text=False) if ww < 1.0
-                            else (0.5, FP.judge(art, (0, 0, 1, 1), mask, text=False)))
+                focus, v = (FP.best_window(art, ww, mask, 0.5, steps=21, text=False, cover=True) if ww < 1.0
+                            else (0.5, FP.judge(art, (0, 0, 1, 1), mask, text=False, cover=True)))
                 n = 200 + k_
                 fr = place(art, focus, n)
                 mean, spread = frame_score(fr, box)
