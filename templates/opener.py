@@ -500,6 +500,91 @@ def _probe(video):
     return v, a
 
 
+SPLIT_GAP = 8           # the divider between the two halves of a split cover, in the ground colour (5 Dec 2026, rule 5)
+VIDEO_EXT = ('.mp4', '.mov', '.mkv', '.webm', '.m4v')
+
+
+def cover_games(job, upath):
+    """The games a story's cover should show, in the order the story names them: [(game, [footage files])]. Footage items
+    carry their game (`"game"`, set by the multi-game footage step or the builder); `"cover_games"` in the job
+    overrides. One game (or none known): []."""
+    if job.get('cover_games'):
+        out = [(g['game'], [f for f in g.get('files') or [] if os.path.exists(os.path.join(upath, f))])
+               for g in job['cover_games'] if isinstance(g, dict) and g.get('game')]
+        return [g for g in out if g[1]]
+    by = {}
+    for it in job.get('footage') or []:
+        f = it.get('file') if isinstance(it, dict) else None
+        g = (it.get('game') or job.get('game')) if isinstance(it, dict) else None   # the story's own footage is its game
+        if f and g and str(f).lower().endswith(VIDEO_EXT) and os.path.exists(os.path.join(upath, f)):
+            by.setdefault(g, []).append(f)
+    if len(by) < 2:
+        return []
+    text = ' '.join(str(job.get(k) or '') for k in ('headline', 'spoken')).lower()
+    return sorted(by.items(), key=lambda g: (text.find(g[0].lower()) if g[0].lower() in text else 10 ** 6))
+
+
+def split_cover(job, games, picks, cands, mask, box, upath, tmp, place, rank, secs):
+    """Rule 5 (Mohammad, 5 Dec 2026): a story about two games shows both, one hero shot from each, side by side. The
+    first game named takes the right half (read first, right to left). Each half is judged as the half it is (the cover
+    rules, the hook's own half of the mask); a game with no frame that passes takes its official key art. Returns the
+    pick tuple, or None when one of the games has nothing to show (the single cover follows)."""
+    import framepick as FP
+    import reel
+    from PIL import Image
+    W, H = reel.W, reel.H
+    hw = (W - SPLIT_GAP) // 2
+    halves = {0: mask.crop((W - hw, 0, W, H)) if mask is not None else None,
+              1: mask.crop((0, 0, hw, H)) if mask is not None else None}
+    chosen = []
+    for side, (game, files) in enumerate(games):
+        best = None
+        for _, sh, full in cands:
+            if sh[0] not in files:
+                continue
+            full = FP.unbar(full)
+            iw, ih = Image.open(full).size
+            ww = min(1.0, ih * hw / H / iw)
+            fo, v = (FP.best_window(full, ww, halves[side], 0.5, strict=True, cover=True) if ww < 1.0 else
+                     (0.5, FP.judge(full, (0, 0, 1, 1), halves[side], strict=True, cover=True)))
+            key = (v['ok'], {'face': 2, 'figure': 1}.get(v.get('subject'), 0), min(v.get('sharp', 0), 12), v['score'])
+            if best is None or key > best[0]:
+                best = (key, full, fo, v, sh)
+        if not best or not best[0][0]:          # no frame passes for this game: its key art
+            for art in FP.keyart(job, upath, game)[:2]:
+                art = FP.unbar(art)
+                iw, ih = Image.open(art).size
+                ww = min(1.0, ih * hw / H / iw)
+                fo, v = (FP.best_window(art, ww, halves[side], 0.5, text=False) if ww < 1.0 else
+                         (0.5, FP.judge(art, (0, 0, 1, 1), halves[side], text=False)))
+                best = ((True, 1, 0, v['score']), art, fo, dict(v, ok=True, note='key art'), [art, None, secs, fo])
+                break
+        if not best:
+            print(f'opener: split cover: nothing to show for {game}; the single cover follows', flush=True)
+            return None
+        chosen.append((game,) + best[1:])
+    out = Image.new('RGB', (W, H), (20, 19, 50))
+    for side, (game, full, fo, v, sh) in enumerate(chosen):
+        im = Image.open(full).convert('RGB')
+        iw, ih = im.size
+        k = max(hw / iw, H / ih)
+        im = im.resize((max(hw, round(iw * k)), max(H, round(ih * k))), Image.LANCZOS)
+        x, y = round((im.width - hw) * fo), round((im.height - H) * 0.3)
+        out.paste(im.crop((x, y, x + hw, y + H)), (W - hw if side == 0 else 0, 0))
+    fr = f'{tmp}/f300.png'
+    out.save(fr)
+    mean, spread = frame_score(fr, box)
+    vs = [c[3] for c in chosen]
+    v = {'ok': all(x['ok'] for x in vs), 'why': [w for x in vs for w in x['why']],
+         'subject': 'face' if all(x.get('subject') == 'face' for x in vs) else 'figure',
+         'score': round(sum(x['score'] for x in vs) / 2, 3), 'sharp': min(x.get('sharp', 0) for x in vs),
+         'note': 'split cover: ' + ' | '.join(f"{c[0]} ({'key art' if c[4][1] is None else f'{float(c[4][1]):.2f} s'})"
+                                              for c in chosen),
+         'motion': (False, 0.0, 'a split cover')}
+    print(f"opener: {v['note']}", flush=True)
+    return (300, [fr, None, secs, 0.5], 0.5, mean, spread, v, fr, 1.0)
+
+
 def build(job, upath, video, resolved=None):
     """Join the opening card ahead of the finished Reel `video` (in place). Returns a note for the log."""
     import reel
@@ -525,15 +610,7 @@ def build(job, upath, video, resolved=None):
         import framepick as FP                      # (image and scene selection, Mohammad, 3 Dec 2026)
         from PIL import Image
         mask = FP.mask_from(png)
-        cands = []                                  # rule 4: official key art first (the job's, then the art file)
-        keyart = [os.path.join(upath, it['file']) for it in job.get('footage') or [] if it.get('kind') == 'keyart'
-                  and os.path.exists(os.path.join(upath, it['file']))]
-        for p_ in FP.recall(job.get('game'), ['keyart'])[:2]:
-            got = FP.fetch(p_['url'], os.path.join(upath, 'art')) if p_.get('url') else None
-            if got:
-                keyart.append(got)
-        for k_, src in enumerate(keyart[:3]):
-            cands.append((-1 - k_, [src, None, secs, 0.5], src))
+        cands = []                                  # frames from the footage; official key art is the fallback (rule 6)
         hero = job.get('hero_at')                   # the hero moment render_job opened the body on (5 Dec 2026)
         if isinstance(hero, list) and len(hero) >= 2 and os.path.exists(os.path.join(upath, hero[0])):
             full = f'{tmp}/hero.png'
@@ -593,21 +670,28 @@ def build(job, upath, video, resolved=None):
             FP.detect([c[2] for c in cands])
         except Exception:                           # noqa: BLE001  the rules fall back to text and empty area
             pass
+        def place(src, focus, n_):                  # the 9:16 frame of `src` at `focus`, written as f{n_}.png
+            fr_ = f'{tmp}/f{n_}.png'
+            im_ = Image.open(src).convert('RGB')
+            iw_, ih_ = im_.size
+            k_ = max(W / iw_, H / ih_)
+            im_ = im_.resize((max(W, round(iw_ * k_)), max(H, round(ih_ * k_))), Image.LANCZOS)
+            x_, y_ = round((im_.width - W) * focus), round((im_.height - H) * 0.3)
+            im_.crop((x_, y_, x_ + W, y_ + H)).save(fr_)
+            return fr_
+
         for n, (i, sh, full) in enumerate(cands):
+            ours = sh[0] == '__reel__'             # a still of our own Reel: our text in it is not source text
+            if not ours:
+                full = FP.unbar(full)               # rule 4 (5 Dec 2026): black bars off before scoring
             iw, ih = Image.open(full).size
             ww = min(1.0, ih * W / H / iw)
-            prefer = 0.5 if sh[0] == '__reel__' else _focus(job, sh, opt)
-            ours = sh[0] == '__reel__'             # a still of our own Reel: our text in it is not source text
-            if ww < 1.0:
-                focus, v = FP.best_window(full, ww, mask, prefer, text=not ours, strict=not ours)
+            prefer = 0.5 if ours else _focus(job, sh, opt)
+            if ww < 1.0:                            # the cover rules (Mohammad, 5 Dec 2026): a character, whole, clear
+                focus, v = FP.best_window(full, ww, mask, prefer, text=not ours, strict=not ours, cover=not ours)
             else:
-                focus, v = 0.5, FP.judge(full, (0.0, 0.0, 1.0, 1.0), mask, text=not ours, strict=not ours)
-            fr = f'{tmp}/f{n}.png'
-            im = Image.open(full).convert('RGB')
-            k = max(W / iw, H / ih)
-            im = im.resize((max(W, round(iw * k)), max(H, round(ih * k))), Image.LANCZOS)
-            x0, y0 = round((im.width - W) * focus), round((im.height - H) * 0.3)
-            im.crop((x0, y0, x0 + W, y0 + H)).save(fr)
+                focus, v = 0.5, FP.judge(full, (0.0, 0.0, 1.0, 1.0), mask, text=not ours, strict=not ours, cover=not ours)
+            fr = place(full, focus, n)
             mean, spread = frame_score(fr, box)
             mv = (False, 0.0, 'a still')
             if sh[1] is not None and sh[0] != '__reel__' and v['ok']:   # the 2 to 3 s after it (5 Dec 2026)
@@ -617,38 +701,43 @@ def build(job, upath, video, resolved=None):
                     mv = (False, 0.0, f'{type(e).__name__}')
             v = dict(v, motion=mv)
             picks.append((n, sh, focus, mean, spread, v, full, ww))
-            if (i < 0 and v["ok"]) or not FP.budget_left():
-                break                               # key art that passes wins; else every candidate is ranked
-        if not any(p[5]['ok'] for p in picks):      # none qualifies: the official key art (Mohammad, 4 Dec 2026, D2),
-            for app in [it.get('steam') for it in job.get('footage') or [] if it.get('steam')][:1]:   # Steam's library art
-                for kind in ('library_hero.jpg', 'header.jpg'):
-                    got = FP.fetch(f'https://cdn.akamai.steamstatic.com/steam/apps/{app}/{kind}', os.path.join(upath, 'art'))
-                    if not got:
-                        continue
-                    iw, ih = Image.open(got).size
-                    ww = min(1.0, ih * W / H / iw)
-                    focus, v = FP.best_window(got, ww, mask, 0.5) if ww < 1.0 else (0.5, FP.judge(got, (0, 0, 1, 1), mask))
-                    if not v['ok']:
-                        continue
-                    n = len(picks) + 100
-                    fr = f'{tmp}/f{n}.png'
-                    im = Image.open(got).convert('RGB')
-                    k = max(W / iw, H / ih)
-                    im = im.resize((max(W, round(iw * k)), max(H, round(ih * k))), Image.LANCZOS)
-                    x0, y0 = round((im.width - W) * focus), round((im.height - H) * 0.3)
-                    im.crop((x0, y0, x0 + W, y0 + H)).save(fr)
-                    mean, spread = frame_score(fr, box)
-                    picks.append((n, [got, None, secs, focus], focus, mean, spread, dict(v, note='Steam key art'), got, ww))
-                    print(f'opener: no frame qualified; the official key art from Steam ({kind})', flush=True)
-                    break
-        n, sh, focus, mean, spread, v, full, ww = max(
-            picks, key=lambda p: (p[5]['ok'],
-                                  not any(w.startswith('soft or blurred') for w in p[5]['why']),   # never blurred (5 Dec)
-                                  not any(w.startswith(('source text', 'text cut', 'a publisher')) for w in p[5]['why']),
-                                  not any('under our text' in w for w in p[5]['why']),
-                                  {'face': 2, 'figure': 1}.get(p[5].get('subject'), 0),   # a character first (20:30, 5)
-                                  bool(p[5].get('motion', (False,))[0]),   # and the start of a calm shot (5 Dec, 7)
-                                  readable(p[3], p[4]), min(p[5].get('sharp', 0), 12), p[5]['score'], -abs(p[3] - 90)))
+            if not FP.budget_left():
+                break
+        rank = lambda p: (p[5]['ok'],
+                          not any(w.startswith('soft or blurred') for w in p[5]['why']),   # never blurred (5 Dec)
+                          not any(w.startswith(('source text', 'text cut', 'a publisher')) for w in p[5]['why']),
+                          not any('under our text' in w for w in p[5]['why']),
+                          {'face': 2, 'figure': 1}.get(p[5].get('subject'), 0),   # a character first (20:30, 5)
+                          bool(p[5].get('motion', (False,))[0]),   # and the start of a calm shot (5 Dec, 7)
+                          readable(p[3], p[4]), min(p[5].get('sharp', 0), 12), p[5]['score'], -abs(p[3] - 90))
+        games = cover_games(job, upath)
+        split = None
+        if len(games) >= 2:                         # rule 5 (5 Dec 2026): a story about two games shows both
+            split = split_cover(job, games[:2], picks, cands, mask, box, upath, tmp, place, rank, secs)
+            if split:
+                picks.append(split)
+        if not split and not any(p[5]['ok'] for p in picks):   # rule 6: no frame passes, the official key art
+            for k_, art in enumerate(FP.keyart(job, upath)[:4]):
+                art = FP.unbar(art)
+                iw, ih = Image.open(art).size
+                ww = min(1.0, ih * W / H / iw)      # a logo is part of key art: no text rule, the subject whole
+                focus, v = (FP.best_window(art, ww, mask, 0.5, text=False) if ww < 1.0
+                            else (0.5, FP.judge(art, (0, 0, 1, 1), mask, text=False)))
+                n = 200 + k_
+                fr = place(art, focus, n)
+                mean, spread = frame_score(fr, box)
+                v = dict(v, ok=True, note='official key art', motion=(False, 0.0, 'key art'))
+                picks.append((n, [art, None, secs, focus], focus, mean, spread, v, art, ww))
+            if any(p[0] >= 200 for p in picks):
+                print('opener: no frame passes the cover rules; the official key art is the cover', flush=True)
+            else:
+                print('opener: no frame passes the cover rules and no key art was found; the best frame is used', flush=True)
+        if split:
+            n, sh, focus, mean, spread, v, full, ww = split
+        else:
+            n, sh, focus, mean, spread, v, full, ww = max(
+                [p for p in picks if p[0] < 200] if any(p[5]['ok'] and p[0] < 200 for p in picks) else
+                [p for p in picks if p[0] >= 200] or picks, key=rank)
         print(f'opener: hook contrast: luma {mean:.0f}, spread {spread:.0f} behind the text', flush=True)
         i = n
         if v['ok'] and sh[1] is None:              # rule 6: a clean still is remembered for the game

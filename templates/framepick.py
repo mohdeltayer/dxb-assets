@@ -278,10 +278,52 @@ def _lit_face(path, win):
         return False
 
 
+COVER_UNDER_FACE = 0.02   # the cover (Mohammad, 5 Dec 2026, 2): the hook never covers the face
+COVER_UNDER_FIGURE = 0.15  # nor more than a sliver of the figure
+COVER_FIGURE_H = 0.35      # with no face found, a figure this tall (share of the window) or it is a hand, a back or a crowd
+BAR_LUMA = 14              # a row or column this dark across the whole width is a letterbox bar (rule 4)
+
+
+def unbar(path):
+    """The frame with its black bars cropped off (Mohammad, 5 Dec 2026, 4: a letterboxed frame is never used as it comes):
+    a copy beside it when the rows at the top and bottom (or the columns at the sides) are black across the frame, else
+    the path itself."""
+    try:
+        im = Image.open(path).convert('L')
+        W, H = im.size
+        g = im.resize((max(1, W // 4), max(1, H // 4)))
+        w, h = g.size
+        px = g.load()
+        row = lambda y: max(px[x, y] for x in range(0, w, 2)) < BAR_LUMA + 10 and sum(px[x, y] for x in range(w)) / w < BAR_LUMA
+        col = lambda x: max(px[x, y] for y in range(0, h, 2)) < BAR_LUMA + 10 and sum(px[x, y] for y in range(h)) / h < BAR_LUMA
+        t = 0
+        while t < h // 3 and row(t):
+            t += 1
+        b = h - 1
+        while b > h - h // 3 and row(b):
+            b -= 1
+        l = 0
+        while l < w // 3 and col(l):
+            l += 1
+        r = w - 1
+        while r > w - w // 3 and col(r):
+            r -= 1
+        if t + (h - 1 - b) + l + (w - 1 - r) < max(2, round(0.02 * h)):
+            return path
+        box = (l * 4 + 4 if l else 0, t * 4 + 4 if t else 0, (r + 1) * 4 - 4 if r < w - 1 else W, (b + 1) * 4 - 4 if b < h - 1 else H)
+        if box[2] - box[0] < W * 0.5 or box[3] - box[1] < H * 0.5:
+            return path                          # mostly black: a fade, not bars
+        out = os.path.splitext(path)[0] + '-ub.png'
+        Image.open(path).crop(box).save(out)
+        return out
+    except Exception:                            # noqa: BLE001  never a hold
+        return path
+
+
 SOFT_COVER = 5.5        # the cover's sharpness floor, above SOFT (Mohammad, 5 Dec 2026: Iron Man's cover was motion-blurred)
 
 
-def judge(path, win=(0.0, 0.0, 1.0, 1.0), mask=None, sides='lrtb', text=True, strict=False):
+def judge(path, win=(0.0, 0.0, 1.0, 1.0), mask=None, sides='lrtb', text=True, strict=False, cover=False):
     """The verdict on image `path` shown through window `win` (normalised x0, y0, x1, y1 of the image), with our text
     where `mask` is white. `sides`: the window edges that are ours to choose (a full-height 9:16 crop: 'lr'), where a
     figure cut is our crop's doing; a face cut by any edge fails. Returns {ok, why, score, subject}."""
@@ -321,6 +363,8 @@ def judge(path, win=(0.0, 0.0, 1.0, 1.0), mask=None, sides='lrtb', text=True, st
     face = det['face']
     proxy = bool(face) and len(face) > 4         # a head from a person box, not a face the face model found
     face = tuple(face[:4]) if face else None
+    if cover and proxy:                          # the cover (Mohammad, 5 Dec 2026, 1): a head guessed from a body box is a
+        face = None                              # back, a side or a helmet; only a face the face model found counts
     if face and (_inter(face, win) < 0.3 * _area(face) or (face[3] - face[1]) / (win[3] - win[1]) < FACE_MIN):
         face = None                              # outside our window, or too small to be the subject
     figs = [b[:4] for b in det['boxes'] if _inter(b[:4], win) > 0.3 * _area(b[:4]) and _area(b[:4]) / warea >= SUBJECT_MIN]
@@ -335,13 +379,19 @@ def judge(path, win=(0.0, 0.0, 1.0, 1.0), mask=None, sides='lrtb', text=True, st
     if face:
         if _cut(face, win, sides if proxy else 'lrtb'):
             why.append('face cut by the edge')
-        elif _under(face, win, mask) > UNDER_FACE:
+        elif _under(face, win, mask) > (COVER_UNDER_FACE if cover else UNDER_FACE):
             why.append('face under our text')
     if fig:
-        if _cut(fig, win, sides):
+        if _cut(fig, win, ('lrt' if face else 'lrtb') if cover else sides):   # the cover: the subject whole (5 Dec, 2)
             why.append('figure cut by the edge')
-        elif _under(fig if strict else (fig[0], fig[1], fig[2], fig[1] + (fig[3] - fig[1]) * 0.6), win, mask) > UNDER_FIGURE:
+        elif _under(fig if strict else (fig[0], fig[1], fig[2], fig[1] + (fig[3] - fig[1]) * 0.6), win, mask) > \
+                (COVER_UNDER_FIGURE if cover else UNDER_FIGURE):
             why.append('figure under our text')  # the cover: the whole figure, legs too (Guilty Gear bear, 4 Dec 2026)
+    if cover and not face:                       # the cover (5 Dec 2026, 1): a known character's face or full figure;
+        if not fig:                              # a hand, an object or scenery is used only when nothing else exists
+            why.append('no character (an object, a hand or scenery)')
+        elif (fig[3] - fig[1]) / (win[3] - win[1]) < COVER_FIGURE_H:
+            why.append('figure too small or partial (a hand, a back, a crowd)')
     main = face or fig
     score = {'face': 2.0, 'figure': 1.2, None: 0.4}[subject] - 0.6 * flat
     if main:
@@ -349,18 +399,20 @@ def judge(path, win=(0.0, 0.0, 1.0, 1.0), mask=None, sides='lrtb', text=True, st
         cx = ((main[0] + main[2]) / 2 - win[0]) / (win[2] - win[0])
         score -= 0.4 * abs(cx - 0.5)
     score -= 3.0 * len(why)
+    if cover:
+        subject = 'face' if face else 'figure' if fig else None
     return {'ok': not why, 'why': why, 'score': round(score, 3), 'subject': subject, 'sharp': round(edge, 2),
             'box': [round(v, 4) for v in main] if main else None}
 
 
-def best_window(path, ww, mask=None, prefer=None, steps=21, text=True, strict=False):
+def best_window(path, ww, mask=None, prefer=None, steps=21, text=True, strict=False, cover=False):
     """The 9:16 window (full height, `ww` of the image's width) that passes and frames the subject best: (focus,
     verdict). `prefer` (a focus) breaks ties. When none passes, the best scoring one, its verdict carrying why."""
     best = None
     for k in range(steps):
         f = k / (steps - 1)
         x0 = (1 - ww) * f
-        v = judge(path, (x0, 0.0, x0 + ww, 1.0), mask, sides='lr', text=text, strict=strict)
+        v = judge(path, (x0, 0.0, x0 + ww, 1.0), mask, sides='lr', text=text, strict=strict, cover=cover)
         key = (v['ok'], v['score'] - (0.2 * abs(f - prefer) if prefer is not None else 0))
         if best is None or key > best[0]:
             best = (key, f, v)
@@ -540,6 +592,61 @@ def video_frame(f, t, out, width=1280):
     subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-y', '-ss', f'{max(0.0, t):.2f}', '-i', f, '-frames:v', '1',
                     '-vf', f'scale={width}:-2', out], capture_output=True)
     return out if os.path.exists(out) else None
+
+
+OFFICIAL_PAGES = ('nintendo.com', 'playstation.com', 'xbox.com', 'store.steampowered.com', 'rockstargames.com',
+                  'ea.com', 'ubisoft.com', 'square-enix-games.com', 'capcom.com', 'bandainamcoent.com', 'sega.com',
+                  'hoyoverse.com', 'bethesda.net', 'blizzard.com', 'epicgames.com')
+
+
+def _og_image(url):
+    """The page's og:image (an official game page's key art), or None."""
+    import urllib.request
+    try:
+        req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0 (DigitalLounge render)'})
+        html = urllib.request.urlopen(req, timeout=20).read(600000).decode('utf-8', 'ignore')
+    except Exception:                            # noqa: BLE001
+        return None
+    m = (re.search(r'<meta[^>]+property=["\']og:image(?::secure_url)?["\'][^>]+content=["\']([^"\']+)', html, re.I) or
+         re.search(r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+property=["\']og:image', html, re.I))
+    return m.group(1).replace('&amp;', '&') if m and m.group(1).startswith('https://') else None
+
+
+def keyart(job, folder, game=None):
+    """Official key art for the cover (Mohammad, 5 Dec 2026, 6: key art beats a weak frame every time), local paths, best
+    first: the job's own key art footage, the game-art file's key art, Steam's library art (the tall 600x900 capsule at
+    2x, then the hero) for every Steam app in the job, then the og:image of the job's official game page. `game` limits
+    it to one game's footage (the split cover). Never raises; [] when none can be fetched."""
+    out, seen = [], set()
+
+    def add(p):
+        if p and p not in seen and os.path.exists(p):
+            seen.add(p)
+            out.append(p)
+    items = [it for it in job.get('footage') or [] if isinstance(it, dict) and
+             (game is None or not it.get('game') or game_key(it['game']) == game_key(game))]
+    for it in items:
+        if it.get('kind') == 'keyart' and it.get('file'):
+            add(os.path.join(folder, it['file']))
+    for p in recall(game or job.get('game'), ['keyart'])[:2]:
+        if p.get('url'):
+            add(fetch(p['url'], os.path.join(folder, 'art')))
+    apps = []
+    for it in items:
+        if it.get('steam') and int(it['steam']) not in apps:
+            apps.append(int(it['steam']))
+    for app in apps[:2]:
+        for kind in ('library_600x900_2x.jpg', 'library_hero.jpg'):
+            add(fetch(f'https://cdn.akamai.steamstatic.com/steam/apps/{app}/{kind}', os.path.join(folder, 'art')))
+    pages = [job.get('footage_source')] if game is None else []
+    pages += [it.get('page') for it in items if it.get('page')]
+    for pg in pages:
+        if pg and any(h in pg for h in OFFICIAL_PAGES) and not pg.startswith('steam:'):
+            img = _og_image(pg)
+            if img:
+                add(fetch(img, os.path.join(folder, 'art')))
+    return out
+
 
 
 if __name__ == '__main__':                        # framepick.py judge <image> [x0 y0 x1 y1]

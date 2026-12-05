@@ -1472,7 +1472,7 @@ def hero_first(job):
     best = None
     ww = min(1.0, reel.H and (reel.W / reel.H) / (16 / 9))   # the cover is a 9:16 window: the subject must be in it
     for t, p in cands:
-        fo, v = FP.best_window(p, ww, None, 0.5, steps=11, strict=True)
+        fo, v = FP.best_window(p, ww, None, 0.5, steps=11, strict=True, cover=True)   # the cover rules (5 Dec 2026)
         if not v['ok'] or v.get('subject') not in ('face', 'figure'):
             continue
         v = dict(v, focus=fo)
