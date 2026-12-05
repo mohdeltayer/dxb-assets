@@ -197,6 +197,12 @@ def head_layer(headline, label, path, source, date, country=None, hs=HEAD_SIZE, 
     def fits(size, max_lines):
         f = A.F('Bold', size)
         lines = G._wrap(probe, headline, f, room)
+        for i in range(1, len(lines)):           # a wrapped line opening on a Latin name takes the Arabic word before it
+            while lines[i] and not _arabic(lines[i].lstrip('«"“‏')[0]):   # (Power Rangers, 5 Dec 2026: «في» stays with
+                prev = lines[i - 1].split()                           # the name, so the line opens on Arabic)
+                if len(prev) < 2:
+                    break
+                lines[i - 1], lines[i] = ' '.join(prev[:-1]), prev[-1] + ' ' + lines[i]
         ok = (len(lines) <= max_lines and all(probe.textlength(x, font=f, **G.AR) <= room for x in lines)
               and all(_arabic(x.lstrip('«"“‏')[0]) for x in lines if x))   # a Latin-led wrap shrinks too
         return ok, f, lines
@@ -269,6 +275,8 @@ def head_layer(headline, label, path, source, date, country=None, hs=HEAD_SIZE, 
                                  f'cut it to a few words: {headline}')
             break
         hs, hst = hs - 4, hst - 5
+    if any(x and not _arabic(x.lstrip('«"“\u200f')[0]) for x in G._wrap(probe, headline, f, W - L - R)):
+        headline = '\n'.join(lines)             # the fitted lines as set by hand, so the drawing keeps the pulled-down word
     hl = L
     if len(lines) == 2 and '\n' not in headline:   # balance two lines so no word hangs alone (a hand-set break is kept)
         words = G._tokens(headline); tw = lambda x: probe.textlength(x, font=f, **G.AR)
