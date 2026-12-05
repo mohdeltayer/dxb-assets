@@ -38,31 +38,36 @@
  "shots": [
   [
    "phantom-blade-zero-830k-peak-new-content-gematsu-phantom-blade-zero-pre-order-trailer.mp4",
-   0.0,
+   97.18,
    3.8,
-   null
+   [
+    [
+     0.0,
+     0.609
+    ]
+   ]
   ],
   [
    "phantom-blade-zero-830k-peak-new-content-gematsu-phantom-blade-zero-pre-order-trailer.mp4",
-   0.0,
+   3.07,
    2.24,
    null
   ],
   [
    "phantom-blade-zero-830k-peak-new-content-gematsu-phantom-blade-zero-pre-order-trailer.mp4",
-   0.0,
+   3.07,
    2.24,
    null
   ],
   [
    "phantom-blade-zero-830k-peak-new-content-gematsu-phantom-blade-zero-pre-order-trailer.mp4",
-   0.0,
+   3.07,
    2.64,
    null
   ],
   [
    "phantom-blade-zero-830k-peak-new-content-gematsu-phantom-blade-zero-pre-order-trailer.mp4",
-   0.0,
+   3.07,
    2.64,
    null
   ]
@@ -121,7 +126,7 @@
  "source": "عرض رسمي للعبة عبر IGN، ولقطات من إس جيم (S-Game)",
  "date": "5 Dec 2026",
  "theme": "stylized",
- "style": null,
+ "style": "lines",
  "template": "trailer",
  "skin": "house",
  "cut": false,
@@ -160,11 +165,16 @@
   "PS5",
   "PC"
  ],
- "shots_auto": [
-  0,
-  1,
-  2,
-  3,
-  4
- ]
+ "opener": {
+  "auto": true
+ },
+ "layout": "showcase",
+ "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+ "showcase_bg": "blur",
+ "showcase_rows": 3,
+ "showcase_fit": "hero",
+ "story_blocks": true,
+ "head_size": 76,
+ "jingle": "launch",
+ "sound": "launch"
 }
