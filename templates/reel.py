@@ -202,10 +202,17 @@ def head_layer(headline, label, path, source, date, country=None, hs=HEAD_SIZE, 
         return ok, f, lines
 
     if FIXED_TYPE and HEAD_TWO and not fits(hs, HEAD_LINES)[0]:   # the hero layout: two header lines (5 Dec 2026). Every
-        parts = [x.strip() for x in headline.split('\n') if x.strip()]   # word kept first: the same words re-flowed into
-        w = ' '.join(parts).split()                                    # two lines at each break that opens on Arabic;
-        cands = [' '.join(w[:k]) + '\n' + ' '.join(w[k:]) for k in range(1, len(w)) if _arabic(w[k][0])]
-        cands.sort(key=lambda t: abs(len(t.split('\n')[0]) - len(t) / 2))
+        forms = [headline]                                             # a «Name: Subtitle» title too wide for a line
+        for m in re.finditer(r"[A-Za-z][A-Za-z0-9&'’.\-!? ]*:\s+[A-Za-z0-9&][A-Za-z0-9&'’.\-!? ]*", headline):
+            head_, tail_ = [x.strip() for x in m.group(0).split(':', 1)]   # takes its short form (Dragon Quest Monsters,
+            forms += [headline.replace(m.group(0), head_), headline.replace(m.group(0), tail_)]   # 5 Dec 2026)
+        cands = []
+        for hdl in forms:
+            parts = [x.strip() for x in hdl.split('\n') if x.strip()]   # word kept first: the same words re-flowed into
+            w = ' '.join(parts).split()                                  # two lines at each break that opens on Arabic;
+            cs = [' '.join(w[:k]) + '\n' + ' '.join(w[k:]) for k in range(1, len(w)) if _arabic(w[k][0])]
+            cands += sorted(cs, key=lambda t: abs(len(t.split('\n')[0]) - len(t) / 2))
+        parts = [x.strip() for x in headline.split('\n') if x.strip()]
         latin = re.findall(r"[A-Za-z][A-Za-z0-9&:'’.\-!?]*(?:\s+[A-Za-z0-9&][A-Za-z0-9&:'’.\-!?]*)*", parts[0] if parts else '')
         name = latin[0] if latin else ''
         if len(parts) > 2:                        # only then a whole line goes: never the line naming the game, never
