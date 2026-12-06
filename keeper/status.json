@@ -1,0 +1,59 @@
+{
+ "generated_at": "2026-12-06T02:27:26Z",
+ "mode": "alarm-only",
+ "line": "overdue commitments: 0, at risk: 0",
+ "overdue": 0,
+ "at_risk": 0,
+ "six": [
+  "coverage: GAP 4152 min since the last post (Thu 03 Dec 09:15 Dubai); build or bank; no-build is not an allowed outcome; watch-digest branch: seq 1308 at Sun 06 Dec 05:52 Dubai, 35 min old",
+  "closest promise to failure: none (every open promise is scheduled or held)",
+  "oldest owner request not started: not read by the keeper (the inbox is read by the sessions)",
+  "submissions with uncertain outcome: none",
+  "destinations that failed independently: none",
+  "confirmed future coverage: none scheduled",
+  "published posts not yet in the shared log: none",
+  "bank: at risk, 1 undated ready Reels (minimum 6), 4 ready but tied to one day not counted",
+  "publer: not read (no key file; evidence from production only)",
+  "build started line 20261206: missing",
+  "release note 2026-12-06: missing",
+  "hourly watch: log stale, last run Mon 09 Nov 21:05 Dubai, 38002 min ago (is Production 2 logging to newsroom/helper-runs.jsonl?)"
+ ],
+ "rows": [
+  {
+   "id": "tga-2026-nominees-1700",
+   "title": "The Game Awards 2026 nominees reveal: list Reel (GOTY nominees) and most-nominated numbers Reel, T0, names from the official stream or thegameawards.com only",
+   "kind": "breaking",
+   "slot": "Tue 17 Nov 21:00 to 22:00 Dubai (17:00Z to 18:00Z), reserved",
+   "slot_dubai": null,
+   "fallback": "card-only",
+   "held": false,
+   "production": "queued",
+   "delivery": {
+    "instagram": "not_submitted",
+    "x": "not_submitted",
+    "threads": "not_submitted"
+   },
+   "stage": "no slot",
+   "commitment": "open",
+   "alarm": "bad-row",
+   "note": "row has no readable slot",
+   "minutes_to_slot": null,
+   "would_apply": null
+  }
+ ],
+ "bank_ready": 1,
+ "watch_digest": {
+  "line": "watch-digest branch: seq 1308 at Sun 06 Dec 05:52 Dubai, 35 min old",
+  "seq": 1308
+ },
+ "coverage": "coverage: GAP 4152 min since the last post (Thu 03 Dec 09:15 Dubai); build or bank; no-build is not an allowed outcome; watch-digest branch: seq 1308 at Sun 06 Dec 05:52 Dubai, 35 min old",
+ "coverage_gap_min": 4152,
+ "desk": [
+  "build started line 20261206: missing",
+  "release note 2026-12-06: missing",
+  "hourly watch: log stale, last run Mon 09 Nov 21:05 Dubai, 38002 min ago (is Production 2 logging to newsroom/helper-runs.jsonl?)"
+ ],
+ "commitments_sha": "a30d55e7f899",
+ "alarms_now": [],
+ "hop": []
+}

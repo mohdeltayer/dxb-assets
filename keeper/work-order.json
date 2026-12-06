@@ -1,0 +1,196 @@
+{
+ "generated_at": "2026-12-06T02:27:27Z",
+ "generated_dubai": "Sun 06 Dec 06:27 Dubai",
+ "source": "keeper.yml workorder (adv-20261109-coordination-in-code)",
+ "posts_from": "commitments, format ledger, submissions and published logs (no server Publer read)",
+ "alarms": [],
+ "notes": [
+  {
+   "key": "hop|mirror|2026-12-05T22:49:28Z",
+   "kind": "mirror",
+   "line": "inbox mirror export is 217 min old (desk/mirror.json Sun 06 Dec 02:49 Dubai)",
+   "clears": "Production 1: run the inbox mirror task"
+  },
+  {
+   "key": "hop|publer|2026120606",
+   "kind": "publer",
+   "line": "keeper coverage stale: no Publer read in 15 min (the server sent no Publer read; server pass Sun 06 Dec 06:27 Dubai)",
+   "clears": "Production 1: check dxb-keeper.timer and /etc/dxb-keeper/publer.key on dxb-render-1 (backoffice-install keeper)"
+  }
+ ],
+ "unfinished": [],
+ "orders": [],
+ "handoffs": [],
+ "digest_head": {
+  "seq": 1308,
+  "generated_at": "2026-12-06T01:52:10Z",
+  "age_min": 35
+ },
+ "scout": {
+  "from_line": null,
+  "leads": null,
+  "rejections": []
+ },
+ "verdicts": {
+  "unavailable": "no server read"
+ },
+ "next_slot": {
+  "last_post": "2026-12-03T05:15:00Z",
+  "covered_until": "2026-12-03T05:15:00Z",
+  "due_by": "2026-12-03T06:15:00Z",
+  "earliest": "2026-12-06T02:27:27Z",
+  "overdue": true,
+  "line": "next slot: OVERDUE, nothing since Thu 03 Dec 09:15 Dubai (gap limit 60 min passed at 10:15)"
+ },
+ "caps": {
+  "at": "2026-12-06T02:27:27Z",
+  "evergreen_allowed": true,
+  "evergreen_reopens": "2026-12-06T02:27:27Z",
+  "evergreen_why": [],
+  "numbers_allowed": true,
+  "numbers_why": [],
+  "card_led_window": "0 of the last 5 card-led (at most 2 in 6)",
+  "card_led_allowed": true,
+  "last_templates": [
+   "trailer",
+   "trailer",
+   "showcase"
+  ]
+ },
+ "renders": [],
+ "names_to_review": [
+  {
+   "name": "Drinkbox Studios",
+   "story": "2026-12-03-blighted-demo-spring-2027-drinkbox-games-press"
+  },
+  {
+   "name": "Bloober Team",
+   "story": "2026-12-03-cronos-lazarus-story-dlc-out-now-steam-v2"
+  },
+  {
+   "name": "Warden",
+   "story": "2026-12-03-cronos-lazarus-story-dlc-out-now-steam-v2"
+  },
+  {
+   "name": "Rockstar",
+   "story": "2026-12-03-gta-vi-33000-unique-npcs-washington-post-insider-gaming"
+  },
+  {
+   "name": "Washington Post",
+   "story": "2026-12-03-gta-vi-33000-unique-npcs-washington-post-insider-gaming"
+  },
+  {
+   "name": "Rob Nelson",
+   "story": "2026-12-03-gta-vi-33000-unique-npcs-washington-post-insider-gaming"
+  },
+  {
+   "name": "Guinness World Records",
+   "story": "2026-12-03-gta-vi-guinness-most-critically-acclaimed-99-guinness"
+  },
+  {
+   "name": "Methodical Games",
+   "story": "2026-12-03-halo-next-game-methodical-games-pc-gamer"
+  },
+  {
+   "name": "Destructoid",
+   "story": "2026-12-03-overwatch-hudson-new-hero-reveal-polygon-v2"
+  },
+  {
+   "name": "Paradox Interactive",
+   "story": "2026-12-03-prison-architect-2-spring-2027-paradox-games-press"
+  },
+  {
+   "name": "VIP Escort",
+   "story": "2026-12-03-ready-or-not-fifth-gate-dlc-out-now-games-press"
+  },
+  {
+   "name": "CFK",
+   "story": "2026-12-03-shikhondo-blue-pieta-consoles-dec-10-famitsu"
+  },
+  {
+   "name": "DeerFarm",
+   "story": "2026-12-03-shikhondo-blue-pieta-consoles-dec-10-famitsu"
+  },
+  {
+   "name": "Ado",
+   "story": "2026-12-03-stranger-than-heaven-minami-trailer-jan-15-automaton"
+  },
+  {
+   "name": "Unknown Worlds",
+   "story": "2026-12-03-subnautica-2-tar-trek-ad-ai-removed-gamesradar-v2"
+  },
+  {
+   "name": "Big Fan Games",
+   "story": "2026-12-03-thief-reign-of-ash-deckbuilder-summer-2027-games-press"
+  },
+  {
+   "name": "Silent Moon",
+   "story": "2026-12-04-a-short-quest-demo-steam-2027-games-press"
+  },
+  {
+   "name": "Mad Mushroom",
+   "story": "2026-12-04-a-short-quest-demo-steam-2027-games-press"
+  },
+  {
+   "name": "Revolution Software",
+   "story": "2026-12-04-broken-sword-smoking-mirror-reforged-jan-21-gematsu"
+  },
+  {
+   "name": "Dotemu",
+   "story": "2026-12-04-dnd-long-rest-tavern-jan-21-2027-gematsu"
+  },
+  {
+   "name": "Homo Ludens",
+   "story": "2026-12-04-dnd-long-rest-tavern-jan-21-2027-gematsu"
+  },
+  {
+   "name": "XD",
+   "story": "2026-12-04-echoranch-reveal-early-access-2027-steam"
+  },
+  {
+   "name": "PurpleTurtle",
+   "story": "2026-12-04-five-more-minutes-release-jan-29-2027-games-press"
+  },
+  {
+   "name": "Zugalu Entertainment",
+   "story": "2026-12-04-five-more-minutes-release-jan-29-2027-games-press"
+  },
+  {
+   "name": "Le Parisien",
+   "story": "2026-12-04-gta-vi-development-archive-national-library-france-gamesradar"
+  },
+  {
+   "name": "Arc System Works",
+   "story": "2026-12-04-guilty-gear-strive-nexus-controls-dec-11-games-press"
+  },
+  {
+   "name": "EA",
+   "story": "2026-12-04-marvels-iron-man-reveal-trailer-2027-ea-motive"
+  },
+  {
+   "name": "Motive",
+   "story": "2026-12-04-marvels-iron-man-reveal-trailer-2027-ea-motive"
+  },
+  {
+   "name": "Fellow Traveller",
+   "story": "2026-12-04-roadless-reveal-moral-anxiety-games-press"
+  },
+  {
+   "name": "GSC Game World",
+   "story": "2026-12-04-stalker-2-two-years-270m-hours-40-off-games-press"
+  },
+  {
+   "name": "MicroProse",
+   "story": "2026-12-04-strategos-v1-launch-jan-19-2027-games-press"
+  },
+  {
+   "name": "IGN Middle East",
+   "story": "2026-12-05-gta-vi-brian-voice-actor-15000-lines-ign-me"
+  },
+  {
+   "name": "Geoff Keighley",
+   "story": "2026-12-05-gta-vi-music-live-show-game-awards-dec-10-insider-gaming"
+  }
+ ],
+ "instructions": "Production 2: execute this work order top to bottom. Clear the alarms first, then pick up what the last run left unfinished, then the orders (T0 first), then the handoffs oldest first, then the scout (fresh digest with the forced refspec; carried leads first), then fill the next slot under the caps. Report each item on the board with evidence: \"wo <generated_at> item <n>: <outcome> (evidence)\"."
+}
