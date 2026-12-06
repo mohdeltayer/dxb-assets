@@ -186,6 +186,9 @@ story:2026-12-06-overwatch-hudson-gameplay-trailer-season-6-dec-8 and story:over
    any text says the shots are from an older trailer («وليست من عرض»، «من عرض سابق»). If the trailer cannot be fetched by
    an allowed route (publisher, Steam, press site, platform store; never YouTube), the story waits, or is built as a full
    job on the official key art with motion. The caption never apologises for the footage.
+6. A slip starts its own render: slip.yml dispatches render-live itself. Never dispatch render-live again for a slip's
+   job (on 6 Dec a hand dispatch 40 s later sent the same Hudson job to the GitHub runner as overflow while the server
+   rendered it, so two copies were uploaded to Publer).
 
 ## 5. Never
 - Clone dxb-assets in full (33 GB), or run `git log --stat`, `-p` or blame (each pulls media blobs).
