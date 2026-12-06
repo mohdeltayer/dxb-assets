@@ -339,3 +339,21 @@ def test_trailer_news_stand_in_footage_refused():
 def test_not_trailer_news():
     import slip as S
     assert not S.trailer_news({'headline': 'ستظهر Resident Evil Veronica\nفي The Game Awards'})
+
+
+# 6 Dec 2026: the 103-year-old Tekken 8 entrant (reported in Japan 27 Nov, posted by us 3 Dec from IGN, no photo of her)
+def test_old_story_dropped_unless_new():
+    import datetime as dt
+    import slip as S
+    now = dt.datetime(2026, 12, 3, 1, 0, tzinfo=dt.timezone.utc)
+    d = {'first_report_at': '2026-11-27T03:00:00Z', 'first_report_search': ['kai-you.net', 'Care eSports Association']}
+    assert 'older than 24 h' in S.age_problem(d, now)
+    d['update'] = {'new': 'her result in the 6 December final'}
+    assert S.age_problem(d, now) is None
+    assert 'missing' in S.age_problem({}, now)
+
+
+def test_person_story_is_not_a_slip():
+    import slip as S
+    assert S.person_problem({'headline': 'سيدة عمرها 103 أعوام في بطولة Tekken 8'})
+    assert S.person_problem({'headline': 'ستظهر Resident Evil Veronica\nفي The Game Awards'}) is None

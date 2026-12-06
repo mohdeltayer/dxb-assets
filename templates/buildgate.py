@@ -62,6 +62,7 @@ Jobs under jobs/test/ (examples and test renders) are not gated. There is no swi
 """
 import json
 import re
+import re
 import os
 import pathlib
 import sys
@@ -503,3 +504,95 @@ if __name__ == '__main__':
         for n in notes(job):
             print('note:', n)
     sys.exit(1 if p else 0)
+
+# People stories show the person (Mohammad, 6 Dec 2026: the 103-year-old Tekken 8 entrant's Reel of 3 Dec showed no picture
+# of her; a competitor led with her photo and the number and got 276 shares). These are hard stops before render.
+PERSON_HINT = re.compile(r'(\d{2,3}\s*(عامًا|عاما|عامٍ|أعوام|سنة|سنوات)|عمره|عمرها|البالغ|البالغة|سيدة|امرأة|رجل|جدة|جد\b|مسن|مسنة|'
+                         r'طفل|طفلة|فتاة|صبي|ممثل|ممثلة|مخرج|مخرجة|year-old|grandma|grandmother|grandfather)')
+SEARCH_MIN = 3                                   # places searched, each with what it had
+
+
+def person_story(job, story):
+    """True when the story is about a person: subject_person set, a people kind, or its headline or spoken text reads as
+    one (an age, a woman, a man, a child, a grandmother)."""
+    if story.get('subject_person') or job.get('subject_person') or job.get('kind_news') in PERSON_KINDS:
+        return True
+    text = ' '.join(str(x or '') for x in (job.get('headline'), job.get('hook'), job.get('spoken'), story.get('title')))
+    return bool(PERSON_HINT.search(text))
+
+
+def person_hard(path, job):
+    """The hard stops for a person story: the job carries the person's photo ("person" opening at 0 with a photo file or
+    url), or "person_photo": "none" with "searched": at least SEARCH_MIN entries "<place>: <what it had>". The places, in
+    order: the team's or organiser's own site and press release; the event's official account or page; the company press
+    kit; the awarding body; Wikimedia Commons with its licence. Never social-media crops of unknown origin, fan edits,
+    AI-made likenesses or another outlet's own photography."""
+    rel = _rel(path)
+    if rel.startswith('jobs/test/') or job.get('voice_master'):
+        return []
+    story = {}
+    sid = job.get('story')
+    if sid and (STORIES / f'{sid}.json').exists():
+        try:
+            story = json.loads((STORIES / f'{sid}.json').read_text())
+        except ValueError:
+            story = {}
+    if not person_story(job, story):
+        return []
+    out = []
+    if not (story.get('subject_person') or job.get('subject_person')):
+        out.append('a person story (the text names an age or a person): set "subject_person": {"name", "role", '
+                   '"photo_source"} in the story file and the job')
+    p = job.get('person') or []
+    has_photo = bool(p) and isinstance(p[0], (list, tuple)) and bool(p[0][0])
+    if str(job.get('person_photo') or '').strip().lower() == 'none':
+        rows = [x for x in job.get('searched') or [] if ':' in str(x) and len(str(x).split(':', 1)[1].split()) >= 1]
+        if len(rows) < SEARCH_MIN:
+            out.append(f'person_photo "none": "searched" needs at least {SEARCH_MIN} places, each "<place>: <what it had>" '
+                       '(the organiser\'s site or press release, the event\'s official account, the company press kit, '
+                       'the awarding body, Wikimedia Commons)')
+    elif not has_photo:
+        out.append('a person story shows the person: "person": [[photo, name, role, 0, t1, {"credit": ...}]] opening on '
+                   'frame 0 (the cover is the face), or "person_photo": "none" with three places searched')
+    return out
+
+
+# A story is dated from its first report anywhere (Mohammad, 6 Dec 2026: the 103-year-old Tekken 8 entrant was reported in
+# Japan on 27 Nov; we posted on 3 Dec from IGN's rewrite, dated from IGN). Older than 24 hours at its first report with
+# nothing new: dropped. The story file carries "first_report_at" (ISO, the earliest report found anywhere, the Japanese,
+# Korean or Chinese press included) and "first_report_search" (where it looked).
+AGE_MAX_H = 24
+
+
+def age_hard(path, job, now=None):
+    import datetime as _dt
+    rel = _rel(path)
+    if rel.startswith('jobs/test/') or job.get('post_kind') == 'evergreen' or job.get('intro') or job.get('series') \
+            or job.get('kind') in ('famitsu',):
+        return []
+    sid = job.get('story')
+    if not sid or not (STORIES / f'{sid}.json').exists():
+        return []
+    try:
+        s = json.loads((STORIES / f'{sid}.json').read_text())
+    except ValueError:
+        return []
+    if s.get('post_kind') == 'evergreen':
+        return []
+    at = s.get('first_report_at')
+    if not at:
+        return ['story file: "first_report_at" missing: the ISO time of the first report anywhere (not the outlet that '
+                'relayed it), with "first_report_search": [where you looked: the publisher, the Japanese or Korean press, '
+                'the event\'s own account]']
+    try:
+        t = _dt.datetime.fromisoformat(str(at).replace('Z', '+00:00'))
+        t = t if t.tzinfo else t.replace(tzinfo=_dt.timezone.utc)
+    except ValueError:
+        return [f'story file: "first_report_at" {at!r} is not an ISO time']
+    now = now or _dt.datetime.now(_dt.timezone.utc)
+    new = s.get('update') or job.get('update')
+    new = new.get('new') if isinstance(new, dict) else new
+    if now - t > _dt.timedelta(hours=AGE_MAX_H) and len(str(new or '').split()) < 4:
+        return [f'first reported {at} ({(now - t).total_seconds() / 3600:.0f} h ago): older than {AGE_MAX_H} h with '
+                'nothing new; drop it, or "update": {"new": "<what is new since then>"}']
+    return []

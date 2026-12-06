@@ -237,6 +237,14 @@ OUTLETS = [
     ('Gematsu', 'https://www.gematsu.com/feed'),
     ('Automaton (JP)', 'https://automaton-media.com/feed/'),
     ('4Gamer (JP)', 'https://www.4gamer.net/rss/index.xml'),
+    # Japanese human-interest and esports news (6 Dec 2026: the 103-year-old Tekken 8 entrant was reported in Japan on
+    # 27 Nov and reached us on 3 Dec through IGN's rewrite; Automaton and 4Gamer alone did not carry it)
+    ('ASCII (JP)', 'https://ascii.jp/rss.xml'),
+    ('Game Watch (JP)', 'https://game.watch.impress.co.jp/data/rss/1.0/gmw/feed.rdf'),
+    ('Inside Games (JP)', 'https://www.inside-games.jp/rss/index.rdf'),
+    ('Game*Spark (JP)', 'https://www.gamespark.jp/rss/index.rdf'),
+    ('KAI-YOU (JP, Google News)', gnews('kai-you.net')),
+    ('Famitsu news (JP, Google News)', gnews('famitsu.com')),
     ('IGN Middle East (AR)', 'https://me.ign.com/ar/feed.xml'),
     ('IGN Middle East (EN)', 'https://me.ign.com/en/feed.xml'),
     ('True Gaming (AR)', 'https://www.true-gaming.net/home/feed/'),

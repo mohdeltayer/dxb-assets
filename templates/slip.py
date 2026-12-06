@@ -882,6 +882,41 @@ def trailer_footage_problem(slip, cand):
 
 
 
+def age_problem(slip, now=None):
+    """A story is dated from its first report anywhere, not from the outlet that relayed it (Mohammad, 6 Dec 2026: the
+    103-year-old Tekken 8 entrant was reported in Japan on 27 Nov; we posted on 3 Dec from IGN's rewrite). The slip
+    carries "first_report_at" (ISO) and "first_report_search" (where it looked: the publisher, the Japanese, Korean or
+    Chinese press, the event's own account). Older than 24 hours with nothing new ("update": {"new": ...}): dropped."""
+    now = now or dt.datetime.now(UTC)
+    at = _t(slip.get('first_report_at'))
+    if not at:
+        return ('first_report_at missing: the ISO time of the first report anywhere (not the relay), and '
+                '"first_report_search": [where you looked]')
+    if len(slip.get('first_report_search') or []) < 2:
+        return 'first_report_search: at least two places searched for an earlier report (the original language press included)'
+    upd = slip.get('update')
+    upd = upd.get('new') if isinstance(upd, dict) else upd
+    if now - at > dt.timedelta(hours=24) and len(str(upd or '').split()) < 4:
+        return (f'first reported {slip["first_report_at"]}, {(now - at).total_seconds() / 3600:.0f} h ago: older than 24 h '
+                'with nothing new; drop it, or "update": {"new": "<what is new since then>"}')
+    return None
+
+
+def person_problem(slip):
+    """A story about a person needs the person's photo on the cover, which the slip lane cannot draw: build it as a full
+    job (Mohammad, 6 Dec 2026, people stories show the person)."""
+    try:
+        import buildgate as BG
+        if BG.person_story({'headline': slip.get('headline'), 'hook': slip.get('hook'), 'spoken': slip.get('spoken'),
+                            'kind_news': slip.get('kind')}, {'subject_person': slip.get('subject_person')}):
+            return ('a person story (an age, a person or a role in the headline or spoken text): build it as a full job '
+                    'with the person\'s photo on the cover and subject_person (READ-FIRST 4h); the slip lane cannot')
+    except Exception:                               # noqa: BLE001
+        return None
+    return None
+
+
+
 def build(slip, lane='live', resolve=True, root=ROOT, now=None):
     """Writes the story file and the job; returns the result {state, problems, flags, job, story, footage}."""
     res = {'id': slip.get('id'), 'state': 'failed', 'problems': [], 'flags': [], 'at': dt.datetime.now(UTC).strftime('%Y-%m-%dT%H:%M:%SZ')}
@@ -927,6 +962,15 @@ def build(slip, lane='live', resolve=True, root=ROOT, now=None):
                 res['flags'].append(line)
         except Exception as e:                      # noqa: BLE001  the check never breaks the lane
             res['flags'].append(f'publer check not run: {type(e).__name__}: {e}')
+    if lane == 'live':                              # dated from the first report anywhere (Mohammad, 6 Dec 2026)
+        ap = age_problem(slip, now)
+        if ap:
+            res['problems'].append(ap)
+            return res
+    pp = person_problem(slip)                       # people stories show the person: a full job, not a slip (6 Dec 2026)
+    if pp:
+        res['problems'].append(pp)
+        return res
     tp = trailer_problem(slip)                      # trailer news shows that trailer (26 Oct 2026; Hudson, 6 Dec 2026)
     if tp:
         res['problems'].append(tp)

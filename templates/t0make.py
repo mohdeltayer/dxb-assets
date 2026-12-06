@@ -153,6 +153,11 @@ def main(argv):
     sid = opt('--story') if '--story' in argv else None
     if sid and not re.match(r'^20\d\d-\d\d-\d\d-[a-z0-9][a-z0-9-]{2,100}$', sid):   # one naming rule (6 Dec 2026)
         raise SystemExit(f't0make: --story {sid!r}: the story id is YYYY-MM-DD-<slug>; it is the Publer label story:<id>')
+    if sid:                                     # dated from its first report anywhere (Mohammad, 6 Dec 2026)
+        import buildgate as BG
+        ag = BG.age_hard(f'jobs/live/{name}.json', {'story': sid, 'update': None})
+        if ag:
+            raise SystemExit('t0make: ' + ag[0])
     for k in ('--story', '--source', '--trailer'):
         if k not in argv:
             raise SystemExit(f't0make: {k} is required')

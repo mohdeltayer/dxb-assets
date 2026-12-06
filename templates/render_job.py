@@ -857,6 +857,8 @@ def designed_opener(job, video):
         job['jingle'] = OP.flavour(job)
         note = OP.build(job, C.U, video, [s for s in job.get('shots') or [] if isinstance(s, (list, tuple))])
         print(f'render_job: opener: {note}', flush=True)
+    except OP.CoverFail as e:                   # a cover that fails the rules never goes out (Mohammad, 6 Dec 2026)
+        raise SystemExit(f'render_job: {e}')
     except Exception as e:                      # noqa: BLE001
         print(f'render_job: opener not joined: {type(e).__name__}: {e}', flush=True)
     if job.get('voice_open'):                   # Mohammad's voice as the opening sound (5 Dec 2026, D)
@@ -887,8 +889,10 @@ def default_layout(job):
         job['opener'] = {'auto': True}           # every Reel opens on the opening card, the cover (2 Dec 2026)
     if job.get('new_layout') is False or not job.get('shots') or designed(job):
         return False
-    if job.get('layout') not in (None, 'showcase'):
-        return False
+    if job.get('layout') != 'showcase':          # full frame by default (Mohammad, 6 Dec 2026): the trailer fills 9:16,
+        print('render_job: layout: full frame (the trailer fills 9:16, cropped around its subject; the 16:9 window only '
+              'for a source that cannot fill inside the 2x cap, Mohammad 6 Dec 2026)', flush=True)   # cropped around
+        return False                             # its subject; the window only when the job asks for it with its reason
     dropped = [k for k in DESIGN_KEYS if job.get(k)]
     for k in dropped:                            # full-screen overlays have no place in the 16:9 window
         job.pop(k, None)
@@ -1126,16 +1130,16 @@ def can_fill(job):
         return False
 
 
-def band_or_fill(job, why):
+def band_or_fill(job, why, slot='reel'):
     """Fill, not band (Mohammad, 27 Nov 2026, shot rule 3): the GTA VI car-physics Reel took the band layout because
     the scan stopped at its cap, although its 1080p trailer fills 9:16 at 1.78x. The showcase (band) layout is for a
     source that cannot fill; one that can keeps the crop and its shots (from the library or evenly spaced, each moved off
     black, slates and blocked stretches)."""
     import softgate as SG_
     if can_fill(job):
-        SG_.ladder('picture', 'reel', 'a', f'fill, not band: {why}, but the source fills 9:16 at up to 2x; crop kept')
+        SG_.ladder('picture', slot, 'a', f'fill, not band: {why}, but the source fills 9:16 at up to 2x; crop kept')
         return False
-    return SG_.showcase_fallback(job, why)
+    return SG_.showcase_fallback(job, why, slot=slot)
 
 
 def shot_rules(job):
@@ -1973,7 +1977,7 @@ def scan(job):
     import autoshots as AS
     import shotgate as SG
     if SG.stylised(job) and SG_.showcase_ok(job):   # crop fix (26 Nov 2026): stylised art the detector cannot frame
-        SG_.showcase_fallback(job, 'stylised art: the person, vehicle and animal detector cannot frame its characters '
+        band_or_fill(job, 'stylised art: the person, vehicle and animal detector cannot frame its characters '
                                    '(crop fix, 26 Nov 2026)')
     t0 = time.time()
     if scanproxy.capped(_all, job):
@@ -2231,7 +2235,7 @@ def gate_ladder(job, left):
                                   '(picture ladder step b, set by the server)')
         SG_.ladder('picture', 'reel', 'b', 'letterboxed footage: showcase layout, the trailer at its own width')
     elif drift:                                 # a subject the 9:16 crop loses: show the whole frame (20 Nov 2026)
-        SG_.showcase_fallback(job, 'the subject leaves or is cut by the 9:16 window')
+        band_or_fill(job, 'the subject leaves or is cut by the 9:16 window')
 
 
 FALLBACK_AFTER = 3         # renders of one story in 24 hours before the next one takes the 16:9 fallback (Mohammad, 20 Nov 2026)
@@ -2253,7 +2257,7 @@ def tries_ladder(job, story=None):
         return None
     why = f'{done} renders of this story in 24 hours did not get it through (trailer crop tried {done} times)'
     print('tries: ' + why, flush=True)
-    return why if SG_.showcase_fallback(job, why) else None
+    return why if band_or_fill(job, why) else None
 
 
 CONTENT_WORDS = 2          # readable words in one cropped frame that count as burnt-in text (a subtitle, a credit card)
@@ -2297,7 +2301,7 @@ def content_ladder(job):
                 print('content: burnt-in text in ' + hits[-1], flush=True)
                 if i == 0 or len(hits) >= 2:     # the grid tile, or text in two frames: not a one-off logo
                     why = 'burnt-in text in ' + '; '.join(hits)
-                    return why if SG_.showcase_fallback(job, why, slot=i) else None
+                    return why if band_or_fill(job, why, slot=i) else None
     print(f'content: no burnt-in text in the 9:16 window ({time.time() - t0:.0f} s)', flush=True)
     return None
 
@@ -3301,6 +3305,9 @@ if __name__ == '__main__':
                 SG_.warn('build gate', p_)
         else:
             buildgate.enforce(path, job)
+        ph = buildgate.person_hard(path, job)   # people stories show the person: a hard stop (Mohammad, 6 Dec 2026)
+        if ph:
+            raise SystemExit('render_job: ' + ' | '.join(ph))
     if step == 'check':
         print(job['name'], 'ok, clip %.1f s' % check(job))
     elif step == 'text':
