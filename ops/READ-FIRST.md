@@ -152,7 +152,9 @@ story; the cover names the subject. Detail: STYLE.md "Voiced Reels: the voice is
    - "narration": {"file", "phrases" (the caption phrases in order, one "\n" at most), "words" (the connector's
      generations[].words as [start, end, word]; without them the server transcribes the take), "fact_at" [k, m]
      (optional: the fact row from phrase k to m), "beats": [{"phrases": [i, ...], "shots": [[file, start, focus], ...]},
-     ...] (every phrase in one beat, in order; each beat's seconds split over its shots, cuts in the pauses)};
+     ...] (every phrase in one beat, in order; each beat's seconds split over its shots, cuts in the pauses; a shot
+     written [file, start, focus, "full"] keeps its whole 16:9 frame, for a title or date card); the server never moves a
+     voiced shot (no end-slate or line-match swap), so pick each one by eye on the trailer's own frames};
    - "track" [trailer, start] for the ducked footage sound (with "sfx_ok" naming the stretch) or "track": "bed" with
      "bed_reason"; "strip" for the fact row; "credits" per shot; no "lines", no "hook", no opener.
    The server writes voice_master, voice_open, captions and the shot lengths from the take; `narrate.py expand <job>
