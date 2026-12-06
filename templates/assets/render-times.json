@@ -256964,5 +256964,226 @@
   "job_sha": "c8d0efa4ce83ee58a3fe4971b2142584818d6d5f",
   "dispatches": 1,
   "upload_secs": 4.0
+ },
+ {
+  "name": "overwatch-hudson-gameplay-trailer-season-6-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-06T06:21Z",
+  "stages": {
+   "checks": 2.6,
+   "montage": 17.2,
+   "text": 29.0,
+   "audio": 0.4,
+   "outro": 22.8
+  },
+  "total": 72.0,
+  "lane": "runner",
+  "queued_at": "2026-12-06T06:20Z",
+  "finished_at": "2026-12-06T06:21Z",
+  "render_min": 1.2,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "overwatch-hudson-gameplay-trailer-season-6-dmon-hero-trailer.mp4",
+    "start": 99.92,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24.0,
+    "mbps": 5.78,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 1,
+    "file": "overwatch-hudson-gameplay-trailer-season-6-dmon-hero-trailer.mp4",
+    "start": 50.91,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24.0,
+    "mbps": 5.78,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "overwatch-hudson-gameplay-trailer-season-6-dmon-hero-trailer.mp4",
+    "start": 47.71,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24.0,
+    "mbps": 5.78,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "overwatch-hudson-gameplay-trailer-season-6-dmon-hero-trailer.mp4",
+    "start": 39.29,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24.0,
+    "mbps": 5.78,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 4,
+    "file": "overwatch-hudson-gameplay-trailer-season-6-s25-launch-trailer.mp4",
+    "start": 0.3,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.77,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 5,
+    "file": "overwatch-hudson-gameplay-trailer-season-6-dmon-hero-trailer.mp4",
+    "start": 15.73,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24.0,
+    "mbps": 5.78,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 1.78,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": true,
+   "tool": "cocktail-fork",
+   "clean": true,
+   "separate_secs": 1.8,
+   "audio_secs": 45.4,
+   "music_pct": 23.5,
+   "leak_pct": 2.0,
+   "thresholds": {
+    "leak_max_pct": 5.0,
+    "music_min_pct": 40.0
+   },
+   "cache": {
+    "hit": 5,
+    "miss": 0
+   },
+   "effects_shots": 0,
+   "mix_secs": 0.5,
+   "secs": 2.9,
+   "ladder": "b",
+   "step_a": {
+    "applied": false,
+    "tool": "cocktail-fork",
+    "clean": false,
+    "separate_secs": 10.4,
+    "audio_secs": 45.4,
+    "music_pct": 23.5,
+    "leak_pct": 2.0,
+    "thresholds": {
+     "leak_max_pct": 5.0,
+     "music_min_pct": 40.0
+    },
+    "cache": {
+     "hit": 0,
+     "miss": 5
+    },
+    "reason": "music only 23.5% of the track (< 40.0%)",
+    "secs": 14.5
+   }
+  },
+  "lifeless": {
+   "score": 4.9,
+   "still_share": 0.053,
+   "longest_still": 0.3,
+   "cuts_per_10s": 8.7,
+   "held_under_text": 0.082,
+   "secs": 20.7,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 50.4,
+   "shots": 76.7,
+   "checks": 126.4,
+   "render": 192.5,
+   "after": 27.6
+  },
+  "softgate": {
+   "warnings": 4,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 1,
+     "step": "a",
+     "why": "overwatch-hudson-gameplay-trailer-season-6-dmon-hero-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 2,
+     "step": "a",
+     "why": "overwatch-hudson-gameplay-trailer-season-6-dmon-hero-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 3,
+     "step": "a",
+     "why": "overwatch-hudson-gameplay-trailer-season-6-dmon-hero-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "a",
+     "why": "overwatch-hudson-gameplay-trailer-season-6-dmon-hero-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 5,
+     "step": "a",
+     "why": "overwatch-hudson-gameplay-trailer-season-6-dmon-hero-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+    },
+    {
+     "kind": "picture",
+     "slot": "reel",
+     "step": "a",
+     "why": "trailer news: the new trailer (overwatch-hudson-gameplay-trailer-season-6-new-0.mp4) in place of older footage: overwatch-hudson-gameplay-trailer-season-6-dmon-hero-trailer.mp4 2026-08-04 (steam upload stamp), overwatch-hudson-gameplay-trailer-season-6-s25-launch-trailer.mp4 2026-10-09 (steam upload"
+    },
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "frames",
+     "why": "moved to overwatch-hudson-gameplay-trailer-season-6-s25-launch-trailer.mp4 at 0.3 s (soft or blurred (3.9))"
+    },
+    {
+     "kind": "sound",
+     "slot": "reel",
+     "step": "b",
+     "why": "audio split not applied (music only 23.5% of the track (< 40.0%)) on a trailer track under 5 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or our b"
+    }
+   ]
+  },
+  "runner": "actions",
+  "cores": 4,
+  "job_secs": 473,
+  "mem_total_mb": 15983,
+  "mem_start_mb": 1356,
+  "peak_mem_mb": 2970,
+  "disk_total_mb": 147813,
+  "disk_start_mb": 61305,
+  "peak_disk_mb": 62785,
+  "min_disk_free_mb": 85012,
+  "setup_min": 0.5,
+  "story": "overwatch-hudson-gameplay-trailer-season-6"
  }
 ]
