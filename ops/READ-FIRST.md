@@ -13,7 +13,9 @@ for an official primary, the roundups were held for want of a list exemplar, and
 3. Roundups (12:00, 17:00 and 22:00 Dubai) are built on the list template from `ops/exemplars/exemplar-list-goty-
    nominees-6.json` (6 items, rendered and passing on 6 Dec; its strip beside it). One item per shot on that game's
    official trailer, one line per item carrying the fact, the credit «البند n من N · المصدر: <publisher or store>», our
-   bed, a closing picture.
+   bed, a closing picture. Rendered on the server 6 Dec 18:11Z (858 s, qc pass; Reel in cards/test, never posted). Copy
+   its shape, not its two weak spots: one Control Resonant frame carries a burnt-in English subtitle (pick a clean
+   stretch), and items 4 and 5 share one two-line block across two shots (write one line per item, on its own shot).
 4. A line changed after the grammar review goes back to the reviewer for that line only (`python3 templates/slip.py
    grammar-diff <slip>` lists it; the reviewer reviews it and runs `slip.py grammar-stamp <slip> --by <reviewer>
    --fields <field>` in the same run). It is never a stop: if the reviewer cannot be reached, the slip lane uses the
