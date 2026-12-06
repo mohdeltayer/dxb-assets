@@ -6,7 +6,7 @@
  "skin": "house",
  "built_by": "production-1",
  "render_lane": "server",
- "out": "cards/2026-12/resident-evil-veronica-game-awards-narrated-reel-v1.mp4",
+ "out": "cards/2026-12/resident-evil-veronica-game-awards-narrated-reel-v2.mp4",
  "game": "Resident Evil Veronica",
  "game_short": "Resident Evil Veronica",
  "footage": [
@@ -17,6 +17,24 @@
    "trailer_id": "4824610",
    "start": 0,
    "seconds": 240,
+   "game": "Resident Evil Veronica"
+  },
+  {
+   "file": "rev-235.5.png",
+   "repo": "live/2026-12-06/rev/rev-235.5.png",
+   "kind": "keyart",
+   "game": "Resident Evil Veronica"
+  },
+  {
+   "file": "rev-204.3.png",
+   "repo": "live/2026-12-06/rev/rev-204.3.png",
+   "kind": "keyart",
+   "game": "Resident Evil Veronica"
+  },
+  {
+   "file": "rev-215.5.png",
+   "repo": "live/2026-12-06/rev/rev-215.5.png",
+   "kind": "keyart",
    "game": "Resident Evil Veronica"
   },
   {
@@ -337,10 +355,9 @@
     ],
     "shots": [
      [
-      "re-veronica-announcement-trailer.mp4",
-      214.0,
-      0.5,
-      "full"
+      "rev-215.5.png",
+      0.0,
+      0.5
      ],
      [
       "re-veronica-announcement-trailer.mp4",
@@ -384,14 +401,9 @@
       null
      ],
      [
-      "re-veronica-announcement-trailer.mp4",
-      199.55,
-      null
-     ],
-     [
-      "re-veronica-announcement-trailer.mp4",
-      203.7,
-      null
+      "rev-204.3.png",
+      0.0,
+      0.5
      ]
     ]
    },
@@ -431,10 +443,9 @@
     ],
     "shots": [
      [
-      "re-veronica-announcement-trailer.mp4",
-      233.0,
-      0.5,
-      "full"
+      "rev-235.5.png",
+      0.0,
+      0.5
      ]
     ]
    }
@@ -461,7 +472,7 @@
   ],
   [
    5,
-   11,
+   10,
    "لقطات من عرض كابكوم الرسمي للعبة",
    {
     "size": 34,
@@ -511,5 +522,9 @@
   "what_it_means_here": "first look in six months; the show airs Friday dawn UAE",
   "payoff": "release 2027 (Steam page, trailer end card)"
  },
- "notes": "Narrated Reel (Mohammad, 6 Dec 2026, standing format): ElevenLabs HMIDA, eleven_v4, one take (321 characters, 321 credits, 24.19 s), word times from the connector. Grammar stage: 2 required edits applied before the take (ستصدر for a future date; ستظهر). Sources: TGA official X post 5 Dec via Push Square (read 07:40Z); Steam page: Capcom, coming 2027. Cover: the trailer's own title card. Shots per phrase: title and Claire over the reveal line; the show's logo over date and source; Rockfort's prison, the sea and the island over the invitation; Paris and the V mark over the announcement; a closed door over 'nothing shown since'; the trailer's 2027 card over the release. Nothing graphic: the blood floor (224 to 230 s) and the creature (231 s) are left out. v1 preview (branch): the 2027 card was moved by the end-slate guard and the title card cut by the hero crop; both fixed (voiced shots stay as chosen; the title shot keeps its 16:9 frame). v2 preview: all three voice checks pass; the 2027 card keeps its whole frame (platform row), the V mark and the sea shot start 0.3 to 0.5 s earlier."
+ "notes": "Narrated Reel (Mohammad, 6 Dec 2026, standing format): ElevenLabs HMIDA, eleven_v4, one take (321 characters, 321 credits, 24.19 s), word times from the connector. Grammar stage: 2 required edits applied before the take (ستصدر for a future date; ستظهر). Sources: TGA official X post 5 Dec via Push Square (read 07:40Z); Steam page: Capcom, coming 2027. Cover: the trailer's own title card. Shots per phrase: title and Claire over the reveal line; the show's logo over date and source; Rockfort's prison, the sea and the island over the invitation; Paris and the V mark over the announcement; a closed door over 'nothing shown since'; the trailer's 2027 card over the release. Nothing graphic: the blood floor (224 to 230 s) and the creature (231 s) are left out. v1 preview (branch): the 2027 card was moved by the end-slate guard and the title card cut by the hero crop; both fixed (voiced shots stay as chosen; the title shot keeps its 16:9 frame). v2 preview: all three voice checks pass; the 2027 card keeps its whole frame (platform row), the V mark and the sea shot start 0.3 to 0.5 s earlier. v2: title card, Rockfort island and 2027 card as stills from Capcom's trailer (215.5, 204.3, 235.5 s), so each keeps its whole frame.",
+ "rerender": {
+  "reason": "wrong_subject",
+  "note": "v1: the title card and the 2027 card were cropped in cut mode, and the third Rockfort shot landed on a red flash; v2 takes the title, the island and the 2027 card as official stills from the same trailer (stills keep their whole 16:9 frame)"
+ }
 }
