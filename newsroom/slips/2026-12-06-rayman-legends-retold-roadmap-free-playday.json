@@ -2,13 +2,13 @@
  "id": "2026-12-06-rayman-legends-retold-roadmap-free-playday",
  "state": "failed",
  "problems": [
-  "publer gate missing: run `python3 templates/publercheck.py gate 2026-12-06-rayman-legends-retold-roadmap-free-playday --stage build --posts <scheduled.json> <published-2-days.json>` on a fresh connector read and commit newsroom/publer-gate.jsonl"
+  "first_report_at missing: the ISO time of the first report anywhere (not the relay), and \"first_report_search\": [where you looked]"
  ],
  "flags": [
   "name not in names-ar: «بلاي داي (PlayDay)» (credit); add it there as Proposed"
  ],
- "at": "2026-12-06T17:12:19Z",
- "run": "47677653024",
+ "at": "2026-12-06T17:29:27Z",
+ "run": "47679384875",
  "lane": "live",
- "build_secs": 14
+ "build_secs": 13
 }
