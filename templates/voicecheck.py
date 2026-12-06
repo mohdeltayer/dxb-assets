@@ -79,8 +79,7 @@ def main(final, take, jobp):
     import outro
     card = float(getattr(outro, 'CARD', 2.0))
     body_end = dur(final) - card
-    import reel
-    y0, y1 = int(getattr(reel, 'SHOW_CAPTION_Y0', 1180)), int(getattr(reel, 'SHOW_CAPTION_Y1', 1480))
+    y0, y1 = 1225, 1375                    # the caption band above the fact and credit rows (measured on the first voiced Reel, 6 Dec)
     onsets, _ = caption_onsets(final, y0, y1, end=body_end)
     rows = []
     for a, b, text, *_ in job.get('captions') or []:
@@ -90,7 +89,7 @@ def main(final, take, jobp):
                      'ok': got is not None and abs(got - want) <= 0.3})
     out['b'] = {'rows': rows, 'ok': all(r['ok'] for r in rows)}
     last = max(float(b) for b in [c[1] for c in job.get('captions') or [[0, 0]]])
-    words_end = lead + float(vm.get('last_word_end', last - float(vm.get('tail', 1.0))))
+    words_end = lead + float(vm.get('last_word_end', last - float(vm.get('tail', 1.0))))   # captions end on the tail
     out['c'] = {'last_word_end_s': round(words_end, 2), 'end_card_s': round(body_end, 2), 'ok': words_end < body_end}
     out['ok'] = all(out[k]['ok'] for k in 'abc')
     print('VOICECHECK_JSON: ' + json.dumps(out, ensure_ascii=False))
