@@ -26,6 +26,9 @@ Slip (JSON):
 
     python3 templates/slip.py check <slip.json>                             problems and flags, no network
     python3 templates/slip.py grammar-sha <slip.json>                       the texts_sha for grammar_review (19 Nov)
+    python3 templates/slip.py grammar-stamp <slip.json> --by <reviewer> [--fields hook,x] [--edits n]
+                                         record the review per line, with the reviewed wording (6 Dec 2026)
+    python3 templates/slip.py grammar-diff <slip.json>                      the lines changed since the review
     python3 templates/slip.py build <slip.json> [--lane live|test] [--result r.json] [--no-resolve]
 """
 import datetime as dt
@@ -68,18 +71,75 @@ def grammar_sha(slip):
     return hashlib.sha256(blob.encode('utf-8')).hexdigest()[:16]
 
 
+def _fsha(text):
+    import hashlib
+    return hashlib.sha256(str(text or '').encode('utf-8')).hexdigest()[:12]
+
+
+def grammar_fields(slip):
+    return GRAMMAR_FIELDS + tuple(k for k in OPTIONAL_TEXTS if slip.get(k))
+
+
+def grammar_stamp(slip, by='arabic-grammar-review', fields=None, edits=0, at=None):
+    """Record the review (Mohammad, 6 Dec 2026: a line changed after the review goes back to the reviewer for that line
+    only). Each reviewed field keeps its hash and its reviewed wording, so a later change to one line needs only that
+    line reviewed again, and the reviewed wording can stand in when the reviewer cannot be reached. Returns the slip."""
+    g = dict(slip.get('grammar_review') or {})
+    fs = list(fields or grammar_fields(slip))
+    per, texts = dict(g.get('fields') or {}), dict(g.get('texts') or {})
+    for f in fs:
+        per[f] = _fsha(slip.get(f))
+        texts[f] = str(slip.get(f) or '')
+    g.update({'by': by, 'at': at or dt.datetime.now(UTC).strftime('%Y-%m-%dT%H:%M:%SZ'),
+              'required_edits': int(g.get('required_edits') or 0) + int(edits or 0), 'fields': per, 'texts': texts})
+    slip['grammar_review'] = g
+    g['texts_sha'] = grammar_sha(slip)
+    return slip
+
+
+def grammar_diff(slip):
+    """The fields whose text changed since the review: [(field, reviewed wording or None, current text)]."""
+    g = slip.get('grammar_review') or {}
+    per, texts = g.get('fields') or {}, g.get('texts') or {}
+    out = []
+    for f in grammar_fields(slip):
+        if f in per:
+            if per[f] != _fsha(slip.get(f)):
+                out.append((f, texts.get(f), str(slip.get(f) or '')))
+        elif g.get('texts_sha') and g.get('texts_sha') != grammar_sha(slip):
+            out.append((f, None, str(slip.get(f) or '')))     # an old stamp (texts_sha only): cannot tell which line
+    return out
+
+
+def grammar_fix(slip):
+    """Autofix, never a stop (Mohammad, 6 Dec 2026): a line changed after the review and not stamped again is set back
+    to its reviewed wording, and the slip builds. Returns (slip, [notes]). A line with no reviewed wording on record
+    (a stamp from before 6 Dec) builds as written, with a note."""
+    import copy
+    s, notes = copy.deepcopy(slip), []
+    for f, before, now in grammar_diff(s):
+        if before is not None:
+            s[f] = before
+            notes.append(f'grammar: {f} changed after the review and was not stamped again: the reviewed wording is used '
+                         f'(send {f} alone to the reviewer and run slip.py grammar-stamp --fields {f})')
+        else:
+            notes.append(f'grammar: {f} may have changed after an old stamp with no reviewed wording on record; built as '
+                         'written (stamp with slip.py grammar-stamp from now on)')
+    return s, notes
+
+
 def grammar_problem(slip):
-    """None when the slip carries a grammar review of exactly its current texts, else the refusal."""
+    """None when the slip carries a grammar review, else the refusal. A review that no longer matches a changed line is
+    not a refusal any more (grammar_fix sets the reviewed wording back; 6 Dec 2026)."""
     g = slip.get('grammar_review')
     how = ('run the arabic-grammar-review stage on headline, spoken (the lines are cut from it), credit, instagram, x '
-           'and threads, apply every required edit to the slip, then record "grammar_review": {"by": "arabic-grammar-'
-           'review", "at": "<ISO time>", "required_edits": <n applied>, "texts_sha": "<python3 templates/slip.py '
-           'grammar-sha <slip>>"}')
-    if not isinstance(g, dict) or not g.get('texts_sha'):
+           'and threads, apply every required edit to the slip, then python3 templates/slip.py grammar-stamp <slip> '
+           '--by <reviewer> [--edits n]')
+    if not isinstance(g, dict) or not (g.get('texts_sha') or g.get('fields')):
         return 'grammar_review missing: ' + how
-    if g.get('texts_sha') != grammar_sha(slip):
-        return 'grammar_review is for other texts (a text changed after the review): ' + how
     return None
+
+
 ID = re.compile(r'^20\d\d-\d\d-\d\d-[a-z0-9][a-z0-9-]{2,100}$')
 NAME = re.compile(r'^[a-z0-9][a-z0-9-]{2,120}$')
 ARABIC = re.compile('[؀-ۿ]')
@@ -825,11 +885,13 @@ def trailer_footage_problem(slip, cand):
 def build(slip, lane='live', resolve=True, root=ROOT, now=None):
     """Writes the story file and the job; returns the result {state, problems, flags, job, story, footage}."""
     res = {'id': slip.get('id'), 'state': 'failed', 'problems': [], 'flags': [], 'at': dt.datetime.now(UTC).strftime('%Y-%m-%dT%H:%M:%SZ')}
+    slip, gnotes = grammar_fix(slip)                # a line changed after the review: its reviewed wording (6 Dec 2026)
     reviewed = slip                                 # the grammar review read this text
     slip, fixed_fields = autofix(slip)              # fixed, never refused (25 Nov 2026)
     hard, soft = split_problems(problems(slip, now, reviewed=reviewed))
     if fixed_fields:
         res['flags'].append('slip texts fixed mechanically: ' + ', '.join(fixed_fields))
+    res['flags'] += gnotes
     res['problems'] = hard + review_problems(slip)
     if res['problems']:
         return res
@@ -945,6 +1007,22 @@ def build(slip, lane='live', resolve=True, root=ROOT, now=None):
 
 
 def main(argv):
+    if argv[:1] == ['grammar-stamp'] and len(argv) > 1:          # the reviewer records its review (6 Dec 2026)
+        p = argv[1]
+        sl = json.load(open(p, encoding='utf-8'))
+        opt = lambda k, d=None: argv[argv.index(k) + 1] if k in argv else d
+        fs = [x for x in (opt('--fields') or '').split(',') if x] or None
+        grammar_stamp(sl, opt('--by', 'arabic-grammar-review'), fs, int(opt('--edits', 0)))
+        json.dump(sl, open(p, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+        print('stamped: ' + ', '.join(fs or grammar_fields(sl)))
+        return 0
+    if argv[:1] == ['grammar-diff'] and len(argv) > 1:           # what goes back to the reviewer: changed lines only
+        sl = json.load(open(argv[1], encoding='utf-8'))
+        d = grammar_diff(sl)
+        for f, before, now in d:
+            print(f'{f}:\n  reviewed: {before!r}\n  now:      {now!r}')
+        print('no line changed since the review' if not d else f'{len(d)} line(s) to review: ' + ', '.join(x[0] for x in d))
+        return 0
     if len(argv) < 2 or argv[0] not in ('check', 'build', 'grammar-sha'):
         raise SystemExit(__doc__)
     slip = json.load(open(argv[1], encoding='utf-8'))

@@ -105,6 +105,11 @@ jobs:
               "https://api.github.com/repos/mohdeltayer/dxb-queue/contents/desk/board.json?ref=desk" \
               -o "$RUNNER_TEMP/board.json" && echo "BOARD_ARG=--board $RUNNER_TEMP/board.json" >> "$GITHUB_ENV" \
               || echo "board not read"
+            # the board's run lines (desk/board.md): two empty Production 2 runs in a row raise an alarm (6 Dec 2026)
+            curl -fsS -m 20 -H "Authorization: Bearer $QTOKEN" -H "Accept: application/vnd.github.raw+json" \
+              "https://api.github.com/repos/mohdeltayer/dxb-queue/contents/desk/board.md?ref=desk" \
+              -o "$RUNNER_TEMP/board.md" && echo "BOARDMD_ARG=--board-md $RUNNER_TEMP/board.md" >> "$GITHUB_ENV" \
+              || echo "board.md not read"
             # the work order also reads the inbox mirror's age and Mohammad's orders (desk/orders/*.json, may be absent)
             curl -fsS -m 20 -H "Authorization: Bearer $QTOKEN" -H "Accept: application/vnd.github.raw+json" \
               "https://api.github.com/repos/mohdeltayer/dxb-queue/contents/desk/mirror.json?ref=desk" \
@@ -178,7 +183,7 @@ jobs:
             ${BOARD_ARG:-} ${DIGEST_ARG:-} $SERVER_ARG | tee -a "$GITHUB_STEP_SUMMARY"
           # The work order (hourly, from :25 Dubai) and the hop alarms (every pass); never stops the push below.
           if [ -n "${BOARD_ARG:-}" ]; then
-            python3 ops/backoffice/keeper/workorder.py ${BOARD_ARG} ${MIRROR_ARG:-} ${DIGEST_ARG:-} ${INCOMPLETE_ARG:-} \
+            python3 ops/backoffice/keeper/workorder.py ${BOARD_ARG} ${BOARDMD_ARG:-} ${MIRROR_ARG:-} ${DIGEST_ARG:-} ${INCOMPLETE_ARG:-} \
               --orders "$RUNNER_TEMP/orders" --digests "$RUNNER_TEMP/digests" \
               --server "$RUNNER_TEMP/pub/keeper/server-in.json" --commitments newsroom/commitments.json \
               --ledger templates/assets/format-ledger.json --times templates/assets/render-times.json \

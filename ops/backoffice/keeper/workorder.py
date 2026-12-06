@@ -795,12 +795,56 @@ def serverpost_items(now, path=None, posts=None):
     return alarms, notes
 
 
+EMPTY_RUN = re.compile(r'built (nothing|none|0\b)', re.I)
+RUN_END = re.compile(r'^- (\d\d):(\d\d)Z p2-run ended: (.*)$')
+
+
+def empty_runs(board_md, now):
+    """The last two Production 2 runs as the board writes them ('- HH:MMZ p2-run ended: ...'), newest last:
+    [(time UTC, built nothing?, text)]. The board keeps the last 24 hours, so a time later than now is yesterday's."""
+    out = []
+    for line in str(board_md or '').splitlines():
+        m = RUN_END.match(line.strip())
+        if not m:
+            continue
+        at = now.replace(hour=int(m.group(1)), minute=int(m.group(2)), second=0, microsecond=0)
+        if at > now:
+            at -= dt.timedelta(days=1)
+        out.append((at, bool(EMPTY_RUN.search(m.group(3))) and not re.search(r'built [1-9]', m.group(3)), m.group(3)))
+    out.sort(key=lambda x: x[0])
+    return out[-2:]
+
+
+def big_leads(digest):
+    """Titles the server's list marks big (watch/digest.json: official and outlets items with "big": true)."""
+    if not isinstance(digest, dict):
+        return []
+    return [str(x.get('title') or '')[:90] for k in ('official', 'outlets') for x in (digest.get(k) or [])
+            if isinstance(x, dict) and x.get('big')]
+
+
+def empty_run_alarm(board_md, digest, now):
+    """Two empty runs in a row between 08:00 and 24:00 Dubai while the server's list holds a story marked big
+    (Mohammad, 6 Dec 2026: nothing built 13:00 to 16:40 Dubai while the server offered real stories)."""
+    runs = empty_runs(board_md, now)
+    big = big_leads(digest)
+    if len(runs) < 2 or not all(e for _, e, _ in runs) or not big:
+        return []
+    if not all(8 <= (a + dt.timedelta(hours=4)).hour for a, _, _ in runs):
+        return []
+    return [{'key': 'empty|' + iso(runs[-1][0]), 'kind': 'empty-runs',
+             'line': 'two Production 2 runs in a row built nothing (%s, %s) while the server\'s list holds big stories: %s'
+                     % (dub(runs[0][0]), dub(runs[1][0]), '; '.join(big[:4])),
+             'clears': 'the next run builds the biggest lead; only the four hard stops refuse a story (READ-FIRST 0)'}]
+
+
+
 def build(board, now, posts, orders=None, mirror=None, digest=None, server=None, history=None, server_at=None, times=None,
-          incomplete=None):
+          incomplete=None, board_md=None):
     unfin = unfinished(incomplete, now)
     # adv-20261118-templates-never-refuse D: one alarm (gap); the hop checks, unfinished rows and render counts are notes,
     # the bed streak and the render-count alarm are dropped (the templates never refuse, sound falls back on its own)
-    alarms = gap_alarm(posts, now)
+    alarms = gap_alarm(posts, now) + empty_run_alarm(board_md, digest, now)
     notes = hop_alarms(board, now, posts, mirror, server, history, server_at) + incomplete_alarms(unfin)
     sp_alarms, sp_notes = serverpost_items(now, posts=posts)
     alarms = alarms + sp_alarms
@@ -1012,7 +1056,16 @@ def run(args):
         history = DA.digest_history(folder=args.digests)
     times = load(getattr(args, 'times', None), []) if getattr(args, 'times', None) else []
     incomplete = load(getattr(args, 'incomplete', None), None) if getattr(args, 'incomplete', None) else None
-    wo = build(board, now, posts, orders, mirror, digest, server if sp else None, history, server_at, times, incomplete)
+    board_md = open(args.board_md, encoding='utf-8').read() if getattr(args, 'board_md', None) and os.path.exists(args.board_md) else None
+    if board_md and board_md.lstrip().startswith('{'):          # the contents API's JSON wrapper, when raw was not honoured
+        try:
+            import base64
+            w = json.loads(board_md)
+            board_md = base64.b64decode(w.get('content', '')).decode('utf-8') if w.get('encoding') == 'base64' else board_md
+        except (ValueError, TypeError):
+            pass
+    wo = build(board, now, posts, orders, mirror, digest, server if sp else None, history, server_at, times, incomplete,
+               board_md=board_md)
     out = args.out
     os.makedirs(out, exist_ok=True)
     hop = {'generated_at': iso(now), 'alarms': wo['alarms']}
@@ -1041,8 +1094,8 @@ def run(args):
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split('\n')[0])
     for a in ('board', 'orders', 'mirror', 'digest', 'digests', 'server', 'commitments', 'ledger', 'now', 'state', 'times',
-              'submissions', 'published', 'incomplete'):
-        ap.add_argument('--' + a)
+              'submissions', 'published', 'incomplete', 'board_md'):
+        ap.add_argument('--' + a.replace('_', '-'), dest=a)
     ap.add_argument('--out', default='.')
     ap.add_argument('--force', action='store_true')
     run(ap.parse_args(argv))

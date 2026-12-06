@@ -154,3 +154,20 @@ class NeverRefuseD(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+def test_two_empty_runs_with_a_big_lead_alarm():
+    # Mohammad, 6 Dec 2026: nothing built 13:00 to 16:40 Dubai while the server offered big stories
+    import datetime as dt
+    import workorder as W
+    md = ('- 11:25Z p2-run ended: FAILED RUN: built nothing; top 5 built: none (#1 no primary)\n'
+          '- 12:09Z p2-run ended: FAILED RUN: built nothing; top 5 built: none (#1 grammar stamp)\n')
+    dg = {'official': [], 'outlets': [{'title': 'Batman: Arkham Is Reportedly Getting A New Game In 2028', 'big': True}]}
+    now = dt.datetime(2026, 12, 6, 12, 30, tzinfo=dt.timezone.utc)
+    a = W.empty_run_alarm(md, dg, now)
+    assert a and a[0]['kind'] == 'empty-runs' and 'Batman' in a[0]['line']
+    assert W.empty_run_alarm(md, {'outlets': []}, now) == []                       # no big lead: no alarm
+    md2 = md + '- 12:25Z p2-run ended: built 1 (Batman Arkham report, trailer, 17:00 Dubai)\n'
+    assert W.empty_run_alarm(md2, dg, now) == []                                     # the last run built
+    night = ('- 22:10Z p2-run ended: built nothing\n- 23:10Z p2-run ended: built nothing\n')
+    assert W.empty_run_alarm(night, dg, dt.datetime(2026, 12, 6, 23, 30, tzinfo=dt.timezone.utc)) == []   # 02:10, 03:10 Dubai

@@ -1381,3 +1381,26 @@ story:2026-12-06-overwatch-hudson-gameplay-trailer-season-6-dec-8 and story:over
    job (on 6 Dec a hand dispatch 40 s later sent the same Hudson job to the GitHub runner as overflow while the server
    rendered it, so two copies were uploaded to Publer).
 
+## Never hold a story for a primary source (Mohammad, 6 Dec 2026; read this before anything else)
+Case: from 13:00 to 16:40 Dubai on 6 Dec nothing was built while the server offered real stories: every story was held
+for an official primary, the roundups were held for want of a list exemplar, and a grammar stamp stopped a run.
+1. A story with no official source within the time box (10 minutes; 5 for breaking) is published now, labelled by who
+   said it: تقرير (a credible outlet), تسريب (leaked material) or شائعة (anonymous or social claims), with the outlet
+   named and «لم تؤكد [الشركة] الخبر بعد» in the text. Holding a verified report for official confirmation is a fault.
+2. Only the four hard stops may refuse a story: a wrong fact, graphic content, unreadable text, a broken video. "No
+   primary", "single outlet", "no exemplar", "the grammar stamp", "small" and "roundup only" are not reasons.
+3. Roundups (12:00, 17:00 and 22:00 Dubai) are built on the list template from `ops/exemplars/exemplar-list-goty-
+   nominees-6.json` (6 items, rendered and passing on 6 Dec; its strip beside it). One item per shot on that game's
+   official trailer, one line per item carrying the fact, the credit «البند n من N · المصدر: <publisher or store>», our
+   bed, a closing picture.
+4. A line changed after the grammar review goes back to the reviewer for that line only (`python3 templates/slip.py
+   grammar-diff <slip>` lists it; the reviewer reviews it and runs `slip.py grammar-stamp <slip> --by <reviewer>
+   --fields <field>` in the same run). It is never a stop: if the reviewer cannot be reached, the slip lane uses the
+   reviewed wording from before the change and builds the Reel.
+5. A run that builds nothing writes one line on the desk board, `- HH:MMZ p2-run ended: built nothing; ...`, naming what
+   stopped each story (#1 ..., #2 ...). Two such runs in a row between 08:00 and 24:00 Dubai while the server's list
+   holds a story marked big raise the keeper alarm `empty-runs` on the work order; the next run clears it by building
+   the biggest lead.
+6. The server's titles are leads, not facts. Before a story is ranked, read the kind of product and the date from the
+   source itself (6 Dec: the server listed «Elden Ring: Raging Wolf Releases This December» as a big game story; it is
+   a statue, and the date conflicts with the publisher's store).

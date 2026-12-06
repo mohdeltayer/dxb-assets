@@ -2,6 +2,30 @@
 
 Raw file, no clone: `https://raw.githubusercontent.com/mohdeltayer/dxb-assets/main/<path>`
 
+## 0. Never hold a story for a primary source (Mohammad, 6 Dec 2026; read this before anything else)
+Case: from 13:00 to 16:40 Dubai on 6 Dec nothing was built while the server offered real stories: every story was held
+for an official primary, the roundups were held for want of a list exemplar, and a grammar stamp stopped a run.
+1. A story with no official source within the time box (10 minutes; 5 for breaking) is published now, labelled by who
+   said it: تقرير (a credible outlet), تسريب (leaked material) or شائعة (anonymous or social claims), with the outlet
+   named and «لم تؤكد [الشركة] الخبر بعد» in the text. Holding a verified report for official confirmation is a fault.
+2. Only the four hard stops may refuse a story: a wrong fact, graphic content, unreadable text, a broken video. "No
+   primary", "single outlet", "no exemplar", "the grammar stamp", "small" and "roundup only" are not reasons.
+3. Roundups (12:00, 17:00 and 22:00 Dubai) are built on the list template from `ops/exemplars/exemplar-list-goty-
+   nominees-6.json` (6 items, rendered and passing on 6 Dec; its strip beside it). One item per shot on that game's
+   official trailer, one line per item carrying the fact, the credit «البند n من N · المصدر: <publisher or store>», our
+   bed, a closing picture.
+4. A line changed after the grammar review goes back to the reviewer for that line only (`python3 templates/slip.py
+   grammar-diff <slip>` lists it; the reviewer reviews it and runs `slip.py grammar-stamp <slip> --by <reviewer>
+   --fields <field>` in the same run). It is never a stop: if the reviewer cannot be reached, the slip lane uses the
+   reviewed wording from before the change and builds the Reel.
+5. A run that builds nothing writes one line on the desk board, `- HH:MMZ p2-run ended: built nothing; ...`, naming what
+   stopped each story (#1 ..., #2 ...). Two such runs in a row between 08:00 and 24:00 Dubai while the server's list
+   holds a story marked big raise the keeper alarm `empty-runs` on the work order; the next run clears it by building
+   the biggest lead.
+6. The server's titles are leads, not facts. Before a story is ranked, read the kind of product and the date from the
+   source itself (6 Dec: the server listed «Elden Ring: Raging Wolf Releases This December» as a big game story; it is
+   a statue, and the date conflicts with the publisher's store).
+
 ## 1. What a run reads (Mohammad, 24 Nov 2026: runs stopped "on context budget" with the board at 285 KB and CLAUDE.md at 315 KB)
 Every Production 2 run reads these four, and only these, at the start:
 - this file, `ops/READ-FIRST.md`
@@ -56,7 +80,8 @@ slot with no post 20 minutes before it).
    Read the backstory pages it touches: `python3 newsroom/context.py match <story id>` (newsroom/context/).
    What is new: `python3 newsroom/whatsnew.py packet <story id>` (primary text kept local, summary into the story file;
    needs `python3 -m pip install trafilatura==2.3.1 dateparser==1.5.0`). Write the angle from its "new" sentences.
-2. Gate: primary read, chip on the ladder, `gate HH:MMZ` in the story file.
+2. Gate: the primary read when one exists within the time box; when none is found, the outlet's report goes out labelled
+   on the ladder (section 0, never a hold); chip on the ladder, `gate HH:MMZ` in the story file.
 3. Job file with `"story"`, `"render_lane": "server"` (default), `"reel_check"` filled from reel-check.md and a
    `"decision_log"` (per beat: shot and alternatives, crop, music and why); a stills Reel also needs `"stills_reason":
    {"why": sales|business|people|delay|outage|no_footage, "tried": [sources]}`. Keep a local copy of the job.

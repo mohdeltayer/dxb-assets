@@ -67,12 +67,19 @@ class Problems(unittest.TestCase):
         for what, s in cases.items():
             self.assertTrue(S.problems(s, NOW), what)
 
-    def test_grammar_review_is_a_hard_stop(self):
-        s = slip()
+    def test_grammar_changed_line_is_fixed_not_stopped(self):
+        # Mohammad, 6 Dec 2026: a line changed after the review is an autofix step, never a stop
+        s = S.grammar_stamp(slip(), 'reviewer')
+        reviewed = s['x']
         s['x'] = s['x'] + ' تعديل'                   # a text changed after the review
-        self.assertTrue(any(p.startswith('grammar_review') for p in S.problems(s, NOW)))
-        hard, _ = S.split_problems(S.problems(s, NOW))
-        self.assertTrue(hard)
+        self.assertFalse(any(p.startswith('grammar_review') for p in S.problems(s, NOW)))
+        self.assertEqual([d[0] for d in S.grammar_diff(s)], ['x'])
+        fixed, notes = S.grammar_fix(s)
+        self.assertEqual(fixed['x'], reviewed)
+        self.assertTrue(notes and 'reviewed wording is used' in notes[0])
+        S.grammar_stamp(s, 'reviewer', ['x'])            # the reviewer stamps that line only
+        self.assertEqual(S.grammar_diff(s), [])
+        self.assertEqual(S.grammar_fix(s)[0]['x'], reviewed + ' تعديل')
         self.assertTrue(any(p.startswith('grammar_review missing') for p in S.problems(slip(grammar_review=None), NOW)))
 
     def test_report_with_angle_passes(self):
