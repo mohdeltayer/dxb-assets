@@ -7,6 +7,16 @@ wording correction goes into `newsroom/names-ar.md` as well. Read all three file
 
 Story types: INTERVIEW, DELAY, OUT NOW, NUMBERS, REVIEWS, TRAILER OR FIRST LOOK, PEOPLE, EVENT, REPORT, LIST, SERIES, BREAKING (add as needed).
 
+## 2026-12-06 · 103-year-old woman in a Tekken 8 tournament (Reel of 3 Dec, 06:46 Dubai) · PEOPLE / HUMAN INTEREST · correction
+- What was wrong: the Reel never showed her; it ran Tekken 8 footage from Steam. A competitor led with her photo and the
+  number 103 and got 276 shares. It was also late: first reported in Japan on 27 Nov (the Care eSports Association, KAI-YOU),
+  we posted on 3 Dec from IGN's rewrite and dated the story from IGN.
+- Rule: a human-interest story leads with the human: her credited photo on the cover with the one striking fact (the age)
+  in the hook, the game's footage after it as illustration. Photo from the organiser, the event's account, a press kit,
+  the awarding body or Wikimedia Commons; never a social crop, a fan edit, an AI likeness or another outlet's photo. A story
+  is dated from its first report anywhere; older than 24 h with nothing new is dropped. Not reposted; a follow-up only with
+  her result or a Guinness confirmation.
+
 ## 2026-11-04 · Macronix and Ocarina Reels on the same picture · PICTURE VARIETY AND VIDEO FIRST · rule
 Wrong: the Macronix breaking card (15:03) and the Ocarina unlock-time Reel (16:03) both used the Ocarina of Time key art from Nintendo's store page; on the grid the two tiles looked identical (Mohammad's screenshot, 216 and 1 views). Both were one-image cards although a Nintendo video route existed for Ocarina and Switch.
 Rule: never the same picture in two Reels back to back (check the last 5 Reels' pictures before choosing); Reels are video first, official footage before any still, a single-image card only when no footage is reachable, with the sources tried in the job note.
