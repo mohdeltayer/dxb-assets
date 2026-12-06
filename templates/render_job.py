@@ -875,6 +875,25 @@ def designed(job):
                 or job.get('tribute') or job.get('page_motion'))
 
 
+
+def full_frame_lines(job):
+    """Lines for a full-frame job that carries only its spoken paragraph (6 Dec 2026): the slip lane's beats (whole
+    phrases, two visual lines at 54 px, every line opening on an Arabic word), spread over the shots in order."""
+    import slip as SL
+    shots = [i for i, sh in enumerate(job.get('shots') or [])]
+    bs = SL.beats(str(job['spoken']), None)      # every sentence: the lines are the whole story
+    if not shots or not bs:
+        return
+    n, m = len(shots), len(bs)
+    groups = []
+    for k, b in enumerate(bs):
+        a = shots[min(n - 1, k * n // m)]
+        z = shots[min(n - 1, max(k * n // m, (k + 1) * n // m - 1))]
+        groups.append([a, z, [[SL._wrap(b), {'size': SL.LINE_SIZE}]]])
+    job['lines'] = groups
+    print(f'render_job: full frame lines: {m} beat(s) over {n} shots from the spoken paragraph', flush=True)
+
+
 def default_layout(job):
     """The new layout on every template (Mohammad, 1 and 2 Dec 2026): a 2 s opening card (a still frame of the news, the
     news kind and the game, the chip, the source and the jingle for its kind), then the footage at 16:9 uncropped in the
@@ -891,7 +910,7 @@ def default_layout(job):
         return False
     if job.get('layout') != 'showcase':          # full frame by default (Mohammad, 6 Dec 2026): the trailer fills 9:16,
         if job.get('spoken') and not job.get('lines') and not job.get('voice_master'):
-            job['story_blocks'] = True           # a job written with only its spoken paragraph: whole-sentence lines
+            full_frame_lines(job)                # a job written with only its spoken paragraph: beats of two lines
         print('render_job: layout: full frame (the trailer fills 9:16, cropped around its subject; the 16:9 window only '
               'for a source that cannot fill inside the 2x cap, Mohammad 6 Dec 2026)', flush=True)   # cropped around
         return False                             # its subject; the window only when the job asks for it with its reason
