@@ -1,0 +1,508 @@
+{
+ "name": "mortal-kombat-ed-boon-denies-reboot",
+ "out": "cards/2026-12/mortal-kombat-ed-boon-denies-reboot-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "no ledger search recorded: python3 newsroom/ledger.py find <words> --record 2026-12-06-mortal-kombat-ed-boon-denies-reboot"
+  },
+  {
+   "stage": "game footage",
+   "detail": "no official footage found for Ed Boon: those blocks keep the story's footage"
+  },
+  {
+   "stage": "pace",
+   "detail": "pace: nothing changes for 4.4 s at 3.9, 4.9 s at 21.5 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
+  },
+  {
+   "stage": "smear",
+   "detail": "ValueError: /home/runner/actions-runner/_work/dxb-assets/dxb-assets/cards/2026-12/mortal-kombat-ed-boon-denies-reboot-reel-v1.mp4: blocky smear at 2.53 to 3.13 s (peak 17.2); look at the frames, then re-fetch the source or pass block_ok=[[t0, t1, reason]]"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 3,
+   "step": "frames",
+   "why": "moved to mortal-kombat-ed-boon-denies-reboot-gameplay-reveal-trailer-esrb.mp4 at 65.37 s (too dark)"
+  },
+  {
+   "kind": "picture",
+   "slot": 7,
+   "step": "a",
+   "why": "blocked (end slate): moved to mortal-kombat-ed-boon-denies-reboot-gameplay-reveal-trailer-esrb.mp4 at 98.0 s (evenly spaced)"
+  },
+  {
+   "kind": "text",
+   "slot": "reel",
+   "step": "a",
+   "why": "soft shade under line group(s) [1]: bright footage behind them"
+  },
+  {
+   "kind": "text",
+   "slot": "line 1",
+   "step": "a",
+   "why": "2.5 s of 3.4 s: shot 2 lengthened by 1.02 s"
+  },
+  {
+   "kind": "text",
+   "slot": "line 2",
+   "step": "a",
+   "why": "5.5 s of 5.7 s: shot 5 lengthened by 0.32 s"
+  },
+  {
+   "kind": "sound",
+   "slot": "reel",
+   "step": "d",
+   "why": "audio split not applied (music stem not clean (leftover 17.2% > 5.0%)) on a trailer track under 7 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or "
+  }
+ ],
+ "job_to_pass_min": 13.1,
+ "at": "2026-12-06T13:28:23Z",
+ "findings": [],
+ "notes": [
+  "first frame: shot 0 mortal-kombat-ed-boon-denies-reboot-gameplay-reveal-trailer-esrb.mp4 starts at 0.0 s, the video at 2.02 s; its first 2.02 s are lost",
+  "first frame: shot 1 mortal-kombat-ed-boon-denies-reboot-gameplay-reveal-trailer-esrb.mp4 starts at 0.0 s, the video at 2.02 s; its first 2.02 s are lost",
+  "first frame: shot 2 mortal-kombat-ed-boon-denies-reboot-gameplay-reveal-trailer-esrb.mp4 starts at 0.0 s, the video at 2.02 s; its first 2.02 s are lost",
+  "first frame: shot 3 mortal-kombat-ed-boon-denies-reboot-gameplay-reveal-trailer-esrb.mp4 starts at 0.0 s, the video at 2.02 s; its first 2.02 s are lost",
+  "first frame: shot 4 mortal-kombat-ed-boon-denies-reboot-gameplay-reveal-trailer-esrb.mp4 starts at 0.0 s, the video at 2.02 s; its first 2.02 s are lost",
+  "first frame: shot 5 mortal-kombat-ed-boon-denies-reboot-gameplay-reveal-trailer-esrb.mp4 starts at 0.0 s, the video at 2.02 s; its first 2.02 s are lost",
+  "first frame: shot 6 mortal-kombat-ed-boon-denies-reboot-gameplay-reveal-trailer-esrb.mp4 starts at 0.0 s, the video at 2.02 s; its first 2.02 s are lost",
+  "first frame: shot 7 mortal-kombat-ed-boon-denies-reboot-gameplay-reveal-trailer-esrb.mp4 starts at 0.0 s, the video at 2.02 s; its first 2.02 s are lost",
+  "length 26.4 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "pace: nothing changes for 4.4 s at 3.9, 4.9 s at 21.5 (change every 4 s)",
+  "render_job: audio split: not applied, audio as rendered; reason music stem not clean (leftover 17.2% > 5.0%); music_pct 19.9; leak_pct 17.2; cache {'hit': 0, 'miss': 5}; separate_secs 9.5; secs 13.7",
+  "render_job: audio split fallback: our bed (audio split not applied (music stem not clean (leftover 17.2% > 5.0%)) on a trailer track under 7 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or our bed.); bed:neon",
+  "render_job: lifeless: {\"score\": 5.5, \"still_share\": 0.059, \"longest_still\": 0.6, \"cuts_per_10s\": 4.84, \"held_under_text\": 0.024, \"secs\": 28.9, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}",
+  "estimate: headline: 25 characters on one line with a Latin name: about 22 fit; cut or rebreak (estimate; the server font check is final)"
+ ],
+ "autofixed": [
+  {
+   "where": "shot 0",
+   "rule": "auto_shots",
+   "what": "mortal-kombat-ed-boon-denies-reboot-gameplay-reveal-trailer-esrb.mp4 at 5.04 s for 3.8 s, focus 0.175"
+  },
+  {
+   "where": "shot 1",
+   "rule": "auto_shots",
+   "what": "mortal-kombat-ed-boon-denies-reboot-gameplay-reveal-trailer-esrb.mp4 at 27.91 s for 2.3 s, focus 0.458"
+  },
+  {
+   "where": "shot 2",
+   "rule": "auto_shots",
+   "what": "mortal-kombat-ed-boon-denies-reboot-gameplay-reveal-trailer-esrb.mp4 at 36.93 s for 2.3 s, focus 0.666"
+  },
+  {
+   "where": "shot 3",
+   "rule": "auto_shots",
+   "what": "mortal-kombat-ed-boon-denies-reboot-gameplay-reveal-trailer-esrb.mp4 at 51.59 s for 2.4 s, focus 0.314"
+  },
+  {
+   "where": "shot 4",
+   "rule": "auto_shots",
+   "what": "mortal-kombat-ed-boon-denies-reboot-gameplay-reveal-trailer-esrb.mp4 at 62.84 s for 2.4 s, focus 0.265"
+  },
+  {
+   "where": "shot 5",
+   "rule": "auto_shots",
+   "what": "mortal-kombat-ed-boon-denies-reboot-gameplay-reveal-trailer-esrb.mp4 at 82.82 s for 2.4 s, focus 0.143"
+  },
+  {
+   "where": "shot 6",
+   "rule": "auto_shots",
+   "what": "mortal-kombat-ed-boon-denies-reboot-gameplay-reveal-trailer-esrb.mp4 at 103.25 s for 2.2 s, focus 0.356"
+  },
+  {
+   "where": "shot 7",
+   "rule": "auto_shots",
+   "what": "mortal-kombat-ed-boon-denies-reboot-gameplay-reveal-trailer-esrb.mp4 at 115.85 s for 2.2 s, focus 0.356"
+  },
+  {
+   "where": "shot 2",
+   "rule": "subject_drift",
+   "what": "trimmed to 1.25 s, its longest safe length before the subject leaves the 9:16 window",
+   "before": [
+    "mortal-kombat-ed-boon-denies-reboot-gameplay-reveal-trailer-esrb.mp4",
+    36.93,
+    2.31,
+    [
+     [
+      0.0,
+      0.666
+     ]
+    ]
+   ],
+   "after": [
+    "mortal-kombat-ed-boon-denies-reboot-gameplay-reveal-trailer-esrb.mp4",
+    36.93,
+    1.25,
+    [
+     [
+      0.0,
+      0.666
+     ]
+    ]
+   ]
+  },
+  {
+   "where": "shot 3",
+   "rule": "fill",
+   "what": "lengthened 2.44 to 3.50 s to keep the time shot 2 gave up",
+   "before": 2.44,
+   "after": 3.5
+  },
+  {
+   "where": "shot 5",
+   "rule": "subject_drift",
+   "what": "trimmed to 1.00 s, its longest safe length before the subject leaves the 9:16 window",
+   "before": [
+    "mortal-kombat-ed-boon-denies-reboot-gameplay-reveal-trailer-esrb.mp4",
+    82.82,
+    2.44,
+    [
+     [
+      0.0,
+      0.143
+     ]
+    ]
+   ],
+   "after": [
+    "mortal-kombat-ed-boon-denies-reboot-gameplay-reveal-trailer-esrb.mp4",
+    82.82,
+    1.0,
+    [
+     [
+      0.0,
+      0.143
+     ]
+    ]
+   ]
+  },
+  {
+   "where": "shot 5",
+   "rule": "fill",
+   "what": "1.44 s shorter in all: no neighbouring shot stays clean with the time"
+  },
+  {
+   "where": "shot 6",
+   "rule": "subject_drift",
+   "what": "trimmed to 1.00 s, its longest safe length before the subject leaves the 9:16 window",
+   "before": [
+    "mortal-kombat-ed-boon-denies-reboot-gameplay-reveal-trailer-esrb.mp4",
+    103.25,
+    2.2,
+    [
+     [
+      0.0,
+      0.356
+     ]
+    ]
+   ],
+   "after": [
+    "mortal-kombat-ed-boon-denies-reboot-gameplay-reveal-trailer-esrb.mp4",
+    103.25,
+    1.0,
+    [
+     [
+      0.0,
+      0.356
+     ]
+    ]
+   ]
+  },
+  {
+   "where": "shot 7",
+   "rule": "fill",
+   "what": "lengthened 2.20 to 3.40 s to keep the time shot 6 gave up",
+   "before": 2.2,
+   "after": 3.4
+  }
+ ],
+ "job_sha": "b97e069cc06493f89a0eca22419dec19c4feb3b7",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 1.78,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/mortal-kombat-ed-boon-denies-reboot-look-1.jpg",
+  "cards/2026-12/mortal-kombat-ed-boon-denies-reboot-look-2.jpg",
+  "cards/2026-12/mortal-kombat-ed-boon-denies-reboot-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:neon (trailer sound refused: music stem not clean (leftover 17.2% > 5.0%))",
+ "shot_read": {
+  "secs": 57.9,
+  "files": {
+   "mortal-kombat-ed-boon-denies-reboot-gameplay-reveal-trailer-esrb.mp4": {
+    "secs": 57.2,
+    "cached": false,
+    "stages": {
+     "decode": 25.5,
+     "autofocus": 44.9,
+     "ocr": 44.9,
+     "smear": 56.8,
+     "scenes": 57.1
+    },
+    "incomplete": null
+   }
+  }
+ },
+ "job_path": "jobs/done/mortal-kombat-ed-boon-denies-reboot.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.22,
+  "fetch": 0.67,
+  "shots": 1.79,
+  "checks": 4.05,
+  "render": 4.44,
+  "after": 0.9,
+  "job": 11.87
+ },
+ "job_after_autofix": {
+  "name": "mortal-kombat-ed-boon-denies-reboot",
+  "story": "2026-12-06-mortal-kombat-ed-boon-denies-reboot",
+  "footage_source": "steam:1971870",
+  "kind_news": "news",
+  "story_class": "trailer",
+  "story_class_why": "kind news: no figure or person leads the story, so a plain announcement",
+  "skin_why": "genre fighting: its kit is not built yet (skins.KITS scifi, fantasy)",
+  "built_by": "server-slip",
+  "render_lane": "server",
+  "out": "cards/2026-12/mortal-kombat-ed-boon-denies-reboot-reel-v1.mp4",
+  "split_fallback": "ladder",
+  "footage": [
+   {
+    "file": "mortal-kombat-ed-boon-denies-reboot-gameplay-reveal-trailer-esrb.mp4",
+    "steam": 1971870,
+    "trailer": "Gameplay Reveal Trailer ESRB",
+    "start": 0,
+    "seconds": 120,
+    "trailer_id": "1971870"
+   },
+   {
+    "file": "mortal-kombat-ed-boon-denies-reboot-mk1-keepers-of-time-esrb.mp4",
+    "steam": 1971870,
+    "trailer": "MK1 Keepers of Time ESRB",
+    "start": 0,
+    "seconds": 120,
+    "trailer_id": "1971870"
+   },
+   {
+    "file": "mortal-kombat-ed-boon-denies-reboot-dlc-reveal-trailer-esrb.mp4",
+    "steam": 1971870,
+    "trailer": "DLC Reveal Trailer ESRB",
+    "start": 0,
+    "seconds": 120,
+    "trailer_id": "1971870"
+   }
+  ],
+  "shots": [
+   [
+    "mortal-kombat-ed-boon-denies-reboot-gameplay-reveal-trailer-esrb.mp4",
+    5.04,
+    3.8,
+    [
+     [
+      0.0,
+      0.175
+     ]
+    ]
+   ],
+   [
+    "mortal-kombat-ed-boon-denies-reboot-gameplay-reveal-trailer-esrb.mp4",
+    27.91,
+    2.31,
+    [
+     [
+      0.0,
+      0.458
+     ]
+    ]
+   ],
+   [
+    "mortal-kombat-ed-boon-denies-reboot-gameplay-reveal-trailer-esrb.mp4",
+    36.93,
+    1.25,
+    [
+     [
+      0.0,
+      0.666
+     ]
+    ]
+   ],
+   [
+    "mortal-kombat-ed-boon-denies-reboot-gameplay-reveal-trailer-esrb.mp4",
+    51.59,
+    3.5,
+    [
+     [
+      0.0,
+      0.314
+     ]
+    ]
+   ],
+   [
+    "mortal-kombat-ed-boon-denies-reboot-gameplay-reveal-trailer-esrb.mp4",
+    62.84,
+    2.44,
+    [
+     [
+      0.0,
+      0.265
+     ]
+    ]
+   ],
+   [
+    "mortal-kombat-ed-boon-denies-reboot-gameplay-reveal-trailer-esrb.mp4",
+    82.82,
+    1.0,
+    [
+     [
+      0.0,
+      0.143
+     ]
+    ]
+   ],
+   [
+    "mortal-kombat-ed-boon-denies-reboot-gameplay-reveal-trailer-esrb.mp4",
+    103.25,
+    1.0,
+    [
+     [
+      0.0,
+      0.356
+     ]
+    ]
+   ],
+   [
+    "mortal-kombat-ed-boon-denies-reboot-gameplay-reveal-trailer-esrb.mp4",
+    115.85,
+    3.4,
+    [
+     [
+      0.0,
+      0.356
+     ]
+    ]
+   ]
+  ],
+  "lines": [
+   [
+    1,
+    2,
+    [
+     [
+      "وجاء النفي بعد تقارير\nتحدثت عن وضع صعب في",
+      {
+       "size": 48
+      }
+     ]
+    ]
+   ],
+   [
+    3,
+    5,
+    [
+     [
+      "قسم وارنر براذرز غيمز (Warner Bros. Games)\nوعن احتمال إعادة إطلاق السلسلة",
+      {
+       "size": 44
+      }
+     ]
+    ]
+   ],
+   [
+    6,
+    7,
+    [
+     [
+      "ولم تعلّق وارنر براذرز على الأمر",
+      {
+       "size": 48
+      }
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    7,
+    "المصدر: إد بون (Ed Boon) على منصة X · اللقطات: WB Games",
+    {
+     "size": 34,
+     "band": true
+    }
+   ]
+  ],
+  "spoken": "نفى Ed Boon، أحد مبتكري Mortal Kombat، أن تكون اللعبة القادمة من السلسلة إعادة إطلاق جديدة، وذلك في منشور على منصة X يوم 5 ديسمبر. وجاء النفي بعد تقارير تحدثت عن وضع صعب في قسم وارنر براذرز غيمز (Warner Bros. Games) وعن احتمال إعادة إطلاق السلسلة. ولم تعلّق وارنر براذرز على الأمر.",
+  "headline": "نفى إد بون\nإعادة إطلاق Mortal Kombat",
+  "label": "رسمي",
+  "game": "Mortal Kombat",
+  "game_short": "Mortal Kombat",
+  "game_key": "mortal kombat",
+  "genre": [
+   "fighting"
+  ],
+  "texts": {
+   "instagram": "رسمي: نفى إد بون (Ed Boon)، أحد مبتكري Mortal Kombat، أن تكون اللعبة القادمة من السلسلة إعادة إطلاق جديدة\n\nجاء النفي في منشور على منصة X يوم 5 ديسمبر، بعد تقارير تحدثت عن وضع صعب في قسم وارنر براذرز غيمز (Warner Bros. Games) وعن احتمال إعادة إطلاق السلسلة.\n\nولم تعلّق وارنر براذرز على الأمر.\n\nاللقطات من عرض رسمي للعبة Mortal Kombat 1.\n\nالمصدر: منشور إد بون على منصة X.\n\n#ألعاب #أخبار_الألعاب #MortalKombat #NetherRealm",
+   "x": "رسمي: نفى إد بون (Ed Boon)، أحد مبتكري Mortal Kombat، أن تكون اللعبة القادمة إعادة إطلاق جديدة، في منشور على منصة X.",
+   "threads": "رسمي: نفى إد بون (Ed Boon)، أحد مبتكري Mortal Kombat، أن تكون اللعبة القادمة إعادة إطلاق جديدة.\n\nجاء النفي بعد تقارير تحدثت عن احتمال إعادة إطلاق السلسلة.\n\nالمصدر: منشور إد بون على منصة X"
+  },
+  "source": "إد بون (Ed Boon) على منصة X ·، ولقطات من وارنر براذرز غيمز (Warner Bros. Games)",
+  "date": "6 Dec 2026",
+  "theme": "spectacle",
+  "style": "lines",
+  "template": "trailer",
+  "skin": "house",
+  "cut": false,
+  "track": [
+   "mortal-kombat-ed-boon-denies-reboot-gameplay-reveal-trailer-esrb.mp4",
+   5.04
+  ],
+  "track_from_first_shot": true,
+  "angle": null,
+  "decision_log": {
+   "source": "server slip build (adv-20261117-server-news-line-editor-model Phase 1)",
+   "template": "trailer: kind news: no figure or person leads the story, so a plain announcement",
+   "skin": "house: genre fighting: its kit is not built yet (skins.KITS scifi, fantasy)",
+   "footage": "mortal-kombat-ed-boon-denies-reboot-gameplay-reveal-trailer-esrb.mp4 from the resolver (steam:1971870)",
+   "shots": "server-picked clean stretches in source order (autoshots)",
+   "music": "the trailer's own sound from the first shot (sound ladder: split, music only, franchise theme, our bed)"
+  },
+  "reel_check": {
+   "source read and first report noted": "yes: إد بون (Ed Boon) على X، 5 ديسمبر (https://www.tweaktown.com/news/115126/new-mortal-kombat-confirmed-not-to-be-a-reboot-by-creator-ed-boon/index.html); first report: Ed Boon on X, 5 Dec 2026, relayed by TweakTown, ComicBook, Tech4Gamers; Arabic relay 6 Dec 11:56Z (digest seq 1321)",
+   "not already posted (ledger find)": "yes: ledger.py find recorded in the story file at build",
+   "angle before lines": "yes: plain news; the spoken paragraph carries hook and payoff",
+   "one spoken paragraph, lines cut from it in order": "yes: slip.beats() keeps every word in order; the text check confirms it",
+   "names match names-ar": "yes: slip.name_flags() run; flags listed on the result for the editor",
+   "release verbs and house rules": "yes: slip.problems() (Arabic first, no em dash, Western digits, hashtags only on Instagram)",
+   "footage first, official": "yes: steam 1971870 from the resolver, decode clean",
+   "credit on every clip": "yes: one credit over every shot",
+   "sound": "yes: trailer sound from the first shot, split per shot on the server",
+   "picture matches the lines": "n/a: shots are picked by the server; the editor reviews the look frames at the ticket"
+  },
+  "opener_hook": "نفى إد بون\nإعادة إطلاق Mortal Kombat",
+  "hook_short": "نفى إد بون إعادة Mortal Kombat",
+  "names_to_review": [
+   "Ed Boon"
+  ],
+  "opener": {
+   "auto": true
+  },
+  "layout": "showcase",
+  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+  "showcase_bg": "blur",
+  "showcase_rows": 3,
+  "showcase_fit": "hero",
+  "story_blocks": true,
+  "head_size": 76,
+  "jingle": "neon",
+  "sound": "neon"
+ }
+}
