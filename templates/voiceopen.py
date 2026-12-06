@@ -29,7 +29,8 @@ def spec(job, uploads, root):
     f = str(d.get('file') or '')
     for p in (os.path.join(uploads, f), os.path.join(root, f), f):
         if f and os.path.isfile(p):
-            return p, float(d.get('duck_db', DUCK_DB)), float(d.get('gain_db', 0.0)), str(d.get('mode') or 'span')
+            return (p, float(d.get('duck_db', DUCK_DB)), float(d.get('gain_db', 0.0)), str(d.get('mode') or 'span'),
+                    float(d.get('offset', 0.0)))
     print(f'voiceopen: voice file {f!r} not found; the Reel keeps its own opening sound', flush=True)
     return None
 
@@ -59,7 +60,7 @@ def speech_span(voice):
     return (a, b) if b > a else None
 
 
-def mix(video, voice, duck_db=DUCK_DB, gain_db=0.0, mode='span'):
+def mix(video, voice, duck_db=DUCK_DB, gain_db=0.0, mode='span', offset=0.0):
     """Lay `voice` from 0 s over `video` (in place), the Reel's sound ducked under it. Returns a note.
     mode 'span' (default, Mohammad, 5 Dec 2026: "the voice and the music goes off between sentences, it feels someone is
     muting and unmuting"): the music goes down once, over RAMP seconds, before the first sentence, stays at one steady
@@ -69,11 +70,15 @@ def mix(video, voice, duck_db=DUCK_DB, gain_db=0.0, mode='span'):
     try:
         whole = _dur(video)                      # the voice padded with silence to the Reel's length, so the Reel's own
         span = speech_span(voice) if mode == 'span' else None
+        if span and offset:                      # the voice starts `offset` s into the Reel (voice master: the lead before
+            span = (span[0] + offset, span[1] + offset)   # the first word); the take itself is never cut or stretched
+        dl = int(round(offset * 1000))
+        delay = f'adelay={dl}|{dl},' if dl else ''
         if span:
             a, b = max(0.0, span[0] - RAMP), span[1] + RAMP
             d = 10 ** (-duck_db / 20.0)
             env = f"1-(1-{d:.5f})*clip(min((t-{a:.3f})/{RAMP}\\,({b:.3f}-t)/{RAMP})\\,0\\,1)"
-            fc = (f"[1:a]aresample=48000,aformat=channel_layouts=stereo,volume={gain_db}dB,"
+            fc = (f"[1:a]aresample=48000,aformat=channel_layouts=stereo,volume={gain_db}dB,{delay}"
                   f"apad=whole_dur={whole:.3f}[vm];"
                   f"[0:a]aresample=48000,aformat=channel_layouts=stereo,volume=eval=frame:volume='{env}'[duck];"
                   f"[duck][vm]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95[a]")

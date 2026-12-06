@@ -2382,6 +2382,7 @@ def check_reading(lines, end):
 def reel(shots, headline, label, lines, source, date, out, theme='stylized', sound=None,
          country=None, head_secs=3.5, vivid=True, style=None, voice=None, duck_db=18,
          lowres_ok=False, read_check=True, track=None, draft=False, head_size=HEAD_SIZE, cut=False, credits=None, strip=None,
+         facts_at=None,
          products=None, template=None, tribute=False, reveal=None, profile=None, pace_ok=False, skin=None,
          person=None, blocky_ok=None, apart=None, page=None, showcase=None, showcase_fit=None, showcase_bg='blur', showcase_rows=2,
          sound_fixed=False):
@@ -2645,8 +2646,8 @@ def reel(shots, headline, label, lines, source, date, out, theme='stylized', sou
         if end - t0 > 0.05:
             layers.append((meta, t0, end))
         layers += [(png, a0, z0) for a0, z0, png in row]
-        if strip:
-            layers.append((f'{tmp}/facts.png', 0, end))
+        if strip:                              # facts_at: the row only while the voice says it (voiced Reels, 6 Dec 2026)
+            layers.append((f'{tmp}/facts.png', *(facts_at or (0, end))))
     else:
         layers.append((f'{tmp}/meta.png', min(CREDIT_AT, head_secs - 0.5), head_secs))   # the credit line enters at 2 s
         creds = credit_specs(credits, lines, starts, end, head_secs, strip, tmp)   # drawn now, laid after the lines as before
