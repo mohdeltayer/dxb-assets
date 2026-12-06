@@ -2482,6 +2482,11 @@ def textcheck(job, collect=None):
             if not any(x.get('detail') == msg for x in errs):
                 errs.append({'where': where, 'rule': 'font_check', 'text': '', 'fix': '', 'detail': msg})
             return None
+    if job.get('opener'):                      # the cover hook names the game or the person (advisor, 6 Dec 2026)
+        import opener as _OPn
+        bad = _OPn.hook_names_problem(job)
+        if bad:
+            errs.append({'where': 'cover hook', 'rule': 'hook_names_subject', 'text': '', 'fix': '', 'detail': bad})
     import fast_ar as _FA
     if not os.path.exists(_FA.FONTS + 'Dubai-Bold.ttf'):   # the session: the font-free rules only, the rest on the server
         for f in TR.check(job):

@@ -132,6 +132,7 @@ def _focus(job, sh, opt):
 
 MONTHS = 'يناير|فبراير|مارس|أبريل|مايو|يونيو|يوليو|أغسطس|سبتمبر|أكتوبر|نوفمبر|ديسمبر'
 SIZES = {'kind': (132, 120, 108, 96, 86), 'game': (80, 74, 68, 62, 56, 50, 44, 40, 36), 'fact': (62, 58, 54, 50, 46), 'src': (34, 32, 30)}
+EDGE, EDGE_COL = 3, (12, 11, 30, 255)   # the hook's dark edge (advisor, 6 Dec 2026 evening)
 HOOK_SIZE = 84          # the cover hook's one fixed size (Mohammad, 4 Dec 2026: type never shrinks or grows to fit);
                         # two lines, whole: a hook that does not fit gives way to hook_short, else the Reel stops
 HOOK_SIZES = (HOOK_SIZE,)
@@ -250,6 +251,100 @@ def hook_forms(job, opt):
     return out
 
 
+def subject_names(job):
+    """The names a cover hook may carry (advisor, 6 Dec 2026 evening: every cover hook names the game or the person):
+    the game, its short form and aliases, the subject person's name in Latin and Arabic. [] for a story with no single
+    subject (a list of games, an industry story with no game), which the rule does not judge."""
+    out = []
+    for v in (job.get('game'), job.get('game_short'), *(job.get('game_aliases') or []), *(job.get('hook_names') or [])):
+        if v and str(v).strip():
+            out.append(str(v).strip())
+    for d in (job.get('subject_person'), job.get('person_window')):
+        if isinstance(d, dict):
+            for k in ('name', 'name_ar'):
+                if d.get(k) and str(d[k]).strip():
+                    out.append(str(d[k]).strip())
+    if job.get('cover_subject'):
+        out.append(str(job['cover_subject']).strip())
+    try:                                        # a person's Arabic form from names-ar («هيديو كوجيما» for Hideo Kojima)
+        import slip as _S
+        tab = _S._names_table()
+        out += [tab[n.lower()] for n in list(out) if n.lower() in tab]
+    except Exception:                           # noqa: BLE001  the Latin names still count
+        pass
+    if job.get('kind') in ('list', 'roundup', 'famitsu', 'weekly', 'recap') or job.get('template') == 'list':
+        return []
+    return out
+
+
+def _nm(t):
+    t = re.sub(r"[\u064B-\u0652\u0640]", '', str(t)).lower()
+    t = re.sub('[إأآ]', 'ا', t)
+    return ' '.join(re.findall(r"[\w\u0600-\u06FF']+", t))
+
+
+LEAD_STOP = {'final', 'super', 'grand', 'legend', 'dragon', 'phantom', 'the', 'marvel', 'marvels', 'world', 'star',
+             'call', 'dead', 'red', 'tales', 'death', 'resident', 'metal', 'street', 'mortal', 'ghost', 'assassin',
+             'assassins', 'battle', 'shadow', 'dark', 'black', 'silent', 'monster', 'little', 'kingdom', 'project'}
+
+
+def names_subject(text, names):
+    """True when `text` carries one of `names` (whole words, case and diacritics ignored); a name of several words also
+    counts by its distinctive part after a possessive or a franchise word («Marvel's Iron Man»: «Iron Man»)."""
+    t = ' ' + _nm(text) + ' '
+    for n in names:
+        k = _nm(n)
+        if k and ' ' + k + ' ' in t:
+            return True
+        parts = [x for x in re.split(r'[:\-–]', str(n)) if len(_nm(x)) >= 4]   # «Spyro: A Realm Beyond»: «Spyro»;
+        if len(parts) > 1 and any(' ' + _nm(x) + ' ' in t for x in parts):    # «Batman: Arkham»: «Arkham»
+            return True
+        w = _nm(n).split()
+        if len(w) > 1 and len(w[0]) >= 5 and w[0] not in LEAD_STOP and ' ' + w[0] + ' ' in t:   # «Genshin»
+            return True
+        k2 = _nm(re.sub(r"^[\w.]+'s\s+", '', str(n)))
+        if k2 and k2 != k and len(k2) >= 4 and ' ' + k2 + ' ' in t:
+            return True
+    return False
+
+
+# character-led series: a story about one of these shows that character on the cover, so a footage frame is used only
+# where the builder has looked and named it (`cover_at`); otherwise the key art, then the logo cover (advisor, 6 Dec)
+CHARACTER_LED = ('batman', 'spyro', 'mario', 'luigi', 'sonic', 'kirby', 'donkey kong', 'crash bandicoot', 'rayman',
+                 'spider-man', 'spiderman', 'iron man', 'wolverine', 'pikachu', 'pokemon', 'pokémon', 'mega man',
+                 'pac-man', 'astro bot', 'ratchet', 'tomb raider', 'lara croft', 'god of war', 'kratos', 'halo',
+                 'master chief', 'metroid', 'samus', 'zelda', 'yoshi', 'wario', 'bayonetta', 'hitman',
+                 'deadpool', 'hulk', 'captain america', 'black panther', 'venom', 'superman')
+
+
+def subject_lock(job, opt=None):
+    """The subject the cover must show (a person or a named character), or None. `cover_subject` in the job or the
+    opener names it; a people story locks on its person (the photo box covers it); a character-led series locks on its
+    game. With a lock, footage frames count only at `cover_at` [[file, seconds], ...] (frames someone looked at)."""
+    opt = opt or {}
+    v = opt.get('cover_subject') or job.get('cover_subject')
+    if v:
+        return str(v)
+    g = ' ' + _nm(job.get('game_short') or job.get('game') or '') + ' '
+    for c in CHARACTER_LED:
+        if ' ' + _nm(c) + ' ' in g:
+            return c
+    return None
+
+
+def hook_names_problem(job, opt=None):
+    """The text-check line for a cover hook that names no subject, or None. Every form (hook and hook_short) must name it."""
+    opt = opt if opt is not None else (job['opener'] if isinstance(job.get('opener'), dict) else {})
+    names = subject_names(job)
+    if not names or not job.get('opener'):
+        return None
+    bad = [f'{f} «{t}»' for f, t in hook_forms(job, opt) if not names_subject(t, names)]
+    if bad:
+        return ('cover hook: names no subject; every cover hook carries the game\'s or the person\'s name (' +
+                ', '.join(names[:3]) + '); rewrite ' + ' and '.join(bad))
+    return None
+
+
 def hook_text(job, opt):
     """The hook the cover draws first (the whole sentence, never cut), else the news kind."""
     forms = hook_forms(job, opt)
@@ -336,6 +431,9 @@ def cover_hook(job, opt=None, probe=None, room=None):
     probe = probe or ImageDraw.Draw(Image.new('L', (reel.W, reel.H)))
     room = room or reel.W - reel.L - reel.R
     forms = hook_forms(job, opt)
+    bad = hook_names_problem(job, opt)
+    if bad:                                     # the hook names the subject (advisor, 6 Dec 2026 evening): a stop as
+        raise HookUnreadable(bad)               # unreadable text, rewritten before the render
     if not forms:
         return hook_lines(kind_text(job), probe, room)[0], kind_text(job)
     tried = []
@@ -397,7 +495,7 @@ def card_png(job, opt, path, strength=1.0):
     placed = layout_top(rows)
     top = placed[0][2] - rows[placed[0][0]][1] - 30
     acc = G.ACCENTS.get(theme, A.AZURE)
-    col = {'kind': acc, 'hook0': acc, 'hook1': acc, 'hook2': acc, 'game': A.INK, 'fact': A.INK, 'src': A.BODY}
+    col = {'kind': acc, 'hook0': A.INK, 'hook1': A.INK, 'hook2': A.INK, 'game': A.INK, 'fact': A.INK, 'src': A.BODY}   # the hook is ink with a dark edge on every theme; the theme colour is the chip's only (advisor, 6 Dec 2026)
     im = Image.new('RGBA', (W, H), (0, 0, 0, 0))
     grad = Image.new('L', (W, H), 0)                        # a light gradient behind the block only, never a band
     gd = ImageDraw.Draw(grad)
@@ -411,7 +509,8 @@ def card_png(job, opt, path, strength=1.0):
     md = ImageDraw.Draw(mask)
     for k, t, y in placed:
         if k != 'plat':
-            md.text((W - R, y), t, font=A.F(rows[k][2], rows[k][1]), anchor='rs', fill=255, **G.AR)
+            md.text((W - R, y), t, font=A.F(rows[k][2], rows[k][1]), anchor='rs', fill=255,
+                    **(dict(stroke_width=EDGE, stroke_fill=255) if k.startswith('hook') else {}), **G.AR)
     strength = 1.0                                 # one soft shadow on the letters, as agreed on 1 Dec 2026
     soft = mask.filter(ImageFilter.MaxFilter(9)).filter(ImageFilter.GaussianBlur(int(10 + 6 * strength)))
     sh = Image.new('RGBA', (W, H), (0, 0, 0, 255)); sh.putalpha(soft.point(lambda v: int(min(255, v * (0.8 + 0.4 * strength)))))
@@ -421,7 +520,8 @@ def card_png(job, opt, path, strength=1.0):
         if k == 'plat':
             PC.draw(d, plats, W - R, y)
             continue
-        d.text((W - R, y), t, font=A.F(rows[k][2], rows[k][1]), anchor='rs', fill=col[k] + (255,), **G.AR)
+        d.text((W - R, y), t, font=A.F(rows[k][2], rows[k][1]), anchor='rs', fill=col[k] + (255,),
+               **(dict(stroke_width=EDGE, stroke_fill=EDGE_COL) if k.startswith('hook') else {}), **G.AR)
     label = str(job.get('label') or '')
     if label:                                              # the news kind lives in the chip only (3 Dec 2026)
         G._chip(d, label, W - R, reel.HEAD_TOP + 75, acc, A.GROUND, size=reel.CHIP_SIZE)   # the body's chip colour (4 Dec)
@@ -737,10 +837,24 @@ def build(job, upath, video, resolved=None):
                                capture_output=True)
                 if os.path.exists(full):
                     cands.append((i, sh, full))
-        if not cands:
+        lock = subject_lock(job, opt)               # the cover shows the story's subject (advisor, 6 Dec 2026 evening)
+        if lock and not pw.get('photo_file'):
+            marks = [c for c in (opt.get('cover_at') or job.get('cover_at') or []) if isinstance(c, (list, tuple))
+                     and len(c) >= 2 and os.path.exists(os.path.join(upath, c[0]))]
+            cands = []
+            for k_, (cf, ct) in enumerate((c[0], float(c[1])) for c in marks):
+                full = f'{tmp}/at{k_}.png'
+                subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-y', '-ss', f'{ct:.2f}', '-i',
+                                os.path.join(upath, cf), '-frames:v', '1', full], capture_output=True)
+                if os.path.exists(full):
+                    cands.append((-20 - k_, [cf, ct, secs, 0.5], full))
+            print(f'opener: the cover must show {lock}: ' + (f'{len(cands)} frame(s) named in cover_at' if cands else
+                  'no cover_at frame named; the official key art, then the logo cover'), flush=True)
+        if not cands and not lock:
             raise ValueError('opener: no frame could be read')
         try:
-            FP.detect([c[2] for c in cands])
+            if cands:
+                FP.detect([c[2] for c in cands])
         except Exception:                           # noqa: BLE001  the rules fall back to text and empty area
             pass
         def place(src, focus, n_):                  # the 9:16 frame of `src` at `focus`, written as f{n_}.png
@@ -755,7 +869,7 @@ def build(job, upath, video, resolved=None):
 
         games = cover_games(job, upath)             # rule 5 (5 Dec 2026): a story about two games shows both; tried
         split = (split_cover(job, games[:2], picks, cands, mask, box, upath, tmp, place, None, secs)   # first, so a
-                 if len(games) >= 2 else None)      # split never pays for the single-cover search too
+                 if len(games) >= 2 and not lock else None)      # split never pays for the single-cover search too
         for n, (i, sh, full) in enumerate([] if split else cands):
             ours = sh[0] == '__reel__'             # a still of our own Reel: our text in it is not source text
             if not ours:

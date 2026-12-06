@@ -228,6 +228,18 @@ story:2026-12-06-overwatch-hudson-gameplay-trailer-season-6-dec-8 and story:over
    disk). Each fallback prints `opener: cover fallback: key art|designed`, goes into render-times.json and qc's log, and
    is counted in the work order's section 7b; the board line of a Reel with a fallback cover names it. Only the four
    hard stops refuse a story: wrong fact, graphic content, unreadable text, broken video.
+   Cover audit additions (advisor, 6 Dec 2026 evening):
+   a. The cover hook is white (ink) with a dark edge and its soft shadow on every theme; the theme colour is the
+      chip's only (the teal hook on a teal Overwatch frame could not be read at grid size).
+   b. The hook names the subject: every form ("hook"/"opener_hook" and "hook_short") carries the game's or the person's
+      name («Persona 3 Reload تبيع 4 ملايين», never «أربعة ملايين نسخة» alone). The game, its short form, the part
+      before or after a colon («Spyro», «Arkham»), "game_aliases", "hook_names" (a studio story: «PUBG») and the
+      person's name in Latin or as names-ar writes it all count. A hook with no name stops at the text check
+      (`hook_names_subject`) and is rewritten. List and roundup Reels are outside it.
+   c. The cover shows the story's subject. A job may name it ("cover_subject"); a character-led series locks on its
+      character by itself (Batman, Spyro, Mario, Sonic, Iron Man, Wolverine and the rest of opener.CHARACTER_LED). With
+      a lock a footage frame is used only where someone looked and named it in "cover_at": [[file, seconds]]; with
+      none named, the official key art, then the logo cover. A people story's photo already covers it.
 3. A rebuild keeps its job name and raises the Reel version, so its strip, sheet and look frames are replaced. A new
    job name for the same story leaves the old strip behind (the Game Awards voice-test strip of 5 Dec).
 
