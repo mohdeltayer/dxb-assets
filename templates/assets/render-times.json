@@ -257548,5 +257548,224 @@
   "sound": "trailer",
   "footage": false,
   "upload_secs": 4.0
+ },
+ {
+  "name": "batman-arkham-new-game-2028-thegamer-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-06T12:57Z",
+  "stages": {
+   "checks": 6.4,
+   "montage": 18.8,
+   "text": 37.5,
+   "audio": 0.6,
+   "outro": 13.7
+  },
+  "total": 77.0,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-06T12:56Z",
+  "finished_at": "2026-12-06T12:57Z",
+  "render_min": 1.28,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "batman-arkham-new-game-2028-thegamer-updated-gotham-is-mine-trailer.mp4",
+    "start": 36.33,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 2.39,
+    "rows": 720,
+    "zoom": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 1,
+    "file": "batman-arkham-new-game-2028-thegamer-updated-gotham-is-mine-trailer.mp4",
+    "start": 25.18,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 2.39,
+    "rows": 720,
+    "zoom": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 2,
+    "file": "batman-arkham-new-game-2028-thegamer-updated-gotham-is-mine-trailer.mp4",
+    "start": 67.32,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 2.39,
+    "rows": 720,
+    "zoom": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 3,
+    "file": "batman-arkham-new-game-2028-thegamer-updated-gotham-is-mine-trailer.mp4",
+    "start": 86.74,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 2.39,
+    "rows": 720,
+    "zoom": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 4,
+    "file": "batman-arkham-new-game-2028-thegamer-updated-gotham-is-mine-trailer.mp4",
+    "start": 7.01,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 2.39,
+    "rows": 720,
+    "zoom": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 5,
+    "file": "batman-arkham-new-game-2028-thegamer-updated-gotham-is-mine-trailer.mp4",
+    "start": 81.83,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 2.39,
+    "rows": 720,
+    "zoom": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 6,
+    "file": "batman-arkham-new-game-2028-thegamer-updated-gotham-is-mine-trailer.mp4",
+    "start": 54.6,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 2.39,
+    "rows": 720,
+    "zoom": 2.67,
+    "lowbit": true
+   }
+  ],
+  "source_summary": {
+   "min_height": 720,
+   "max_zoom": 2.67,
+   "lowbit_shots": 7
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "tool": "cocktail-fork",
+   "clean": false,
+   "separate_secs": 7.4,
+   "audio_secs": 51.9,
+   "music_pct": 7.2,
+   "leak_pct": 69.0,
+   "thresholds": {
+    "leak_max_pct": 5.0,
+    "music_min_pct": 40.0
+   },
+   "cache": {
+    "hit": 0,
+    "miss": 6
+   },
+   "reason": "music stem not clean (leftover 69.0% > 5.0%)",
+   "secs": 10.9,
+   "ladder": "d",
+   "fallback": "bed:neon_c"
+  },
+  "lifeless": {
+   "score": 8.0,
+   "still_share": 0.061,
+   "longest_still": 0.6,
+   "cuts_per_10s": 2.03,
+   "held_under_text": 0.0,
+   "secs": 24.6,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 18.2,
+   "shots": 34.9,
+   "checks": 153.8,
+   "render": 195.8,
+   "after": 34.0
+  },
+  "softgate": {
+   "warnings": 12,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 0,
+     "step": "frames",
+     "why": "kept: soft or blurred (3.1)"
+    },
+    {
+     "kind": "picture",
+     "slot": 2,
+     "step": "frames",
+     "why": "kept: too dark"
+    },
+    {
+     "kind": "picture",
+     "slot": 3,
+     "step": "frames",
+     "why": "kept: soft or blurred (3.4); too dark"
+    },
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "frames",
+     "why": "kept: soft or blurred (1.6)"
+    },
+    {
+     "kind": "picture",
+     "slot": 5,
+     "step": "frames",
+     "why": "kept: too dark"
+    },
+    {
+     "kind": "hook",
+     "slot": 0,
+     "step": "a",
+     "why": "another stretch of the same file: clean point at 36.33 s (cover at 107.0 s is 10 bits from resident-evil-veronica-game-awards-narrated's cover (under 12))"
+    },
+    {
+     "kind": "text",
+     "slot": "line 3",
+     "step": "a",
+     "why": "3.7 s of 4.2 s: shot 6 lengthened by 0.65 s"
+    },
+    {
+     "kind": "sound",
+     "slot": "reel",
+     "step": "d",
+     "why": "audio split not applied (music stem not clean (leftover 69.0% > 5.0%)) on a trailer track under 6 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or "
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 437,
+  "queue_wait_secs": 1,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1247,
+  "peak_mem_mb": 2543,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 109230,
+  "peak_disk_mb": 110574,
+  "min_disk_free_mb": 135532,
+  "setup_min": 0.15,
+  "story": "batman-arkham-new-game-2028-thegamer",
+  "job_sha": "4b1172d350a2e4e0b200e65877c436217bbe2002",
+  "dispatches": 1,
+  "sound": "bed:neon_c (trailer sound refused: music stem not clean (leftover 69.0% > 5.0%))",
+  "footage": true
  }
 ]

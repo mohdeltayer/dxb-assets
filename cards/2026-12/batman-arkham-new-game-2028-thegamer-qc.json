@@ -1,0 +1,482 @@
+{
+ "name": "batman-arkham-new-game-2028-thegamer",
+ "out": "cards/2026-12/batman-arkham-new-game-2028-thegamer-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "no ledger search recorded: python3 newsroom/ledger.py find <words> --record 2026-12-06-batman-arkham-new-game-2028-thegamer"
+  },
+  {
+   "stage": "game footage",
+   "detail": "no official footage found for Rocksteady: those blocks keep the story's footage"
+  },
+  {
+   "stage": "shot gate",
+   "detail": "shot 4 (batman-arkham-new-game-2028-thegamer-updated-gotham-is-mine-trailer.mp4 7.01 s): is letterboxed on this stretch (646 of 720 rows of picture); nearest clean start 6.51 s for the same 2.20 s shot_timing",
+   "shot": 4
+  },
+  {
+   "stage": "shot gate",
+   "detail": "shot 4 (batman-arkham-new-game-2028-thegamer-updated-gotham-is-mine-trailer.mp4 7.01 s): the subject is cut by the 9:16 edge from the first frame (38% of it inside the window); reframe it (focus) or pick a shot with the subject centred, or waive with drift_ok after looking subject_cut",
+   "shot": 4
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 0: batman-arkham-new-game-2028-thegamer-updated-gotham-is-mine-trailer.mp4 at 106.99 s: soft or blurred (3.1); no clean moment among 6 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 2: batman-arkham-new-game-2028-thegamer-updated-gotham-is-mine-trailer.mp4 at 67.32 s: too dark; no clean moment among 6 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 3: batman-arkham-new-game-2028-thegamer-updated-gotham-is-mine-trailer.mp4 at 86.74 s: soft or blurred (3.4); too dark; no clean moment among 6 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 4: batman-arkham-new-game-2028-thegamer-updated-gotham-is-mine-trailer.mp4 at 7.01 s: soft or blurred (1.6); no clean moment among 6 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 5: batman-arkham-new-game-2028-thegamer-updated-gotham-is-mine-trailer.mp4 at 81.83 s: too dark; no clean moment among 6 candidates, kept"
+  },
+  {
+   "stage": "headline",
+   "detail": "headline over three lines at the fixed 76 px; it steps down (write it shorter): لعبة Batman: Arkham\nتستهدف لعبة Arkham جديدة\nالصدور في 2028"
+  },
+  {
+   "stage": "headline",
+   "detail": "headline too long for 2 lines at 72 px; set at 68 px on 3 lines (cut it to a few words next time): لعبة Batman: Arkham\nتستهدف لعبة Arkham جديدة\nالصدور في 2028"
+  },
+  {
+   "stage": "pace",
+   "detail": "pace: nothing changes for 4.1 s at 0.0, 5.6 s at 11.8 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
+  },
+  {
+   "stage": "headline",
+   "detail": "headline over three lines at the fixed 76 px; it steps down (write it shorter): لعبة Batman: Arkham\nتستهدف لعبة Arkham جديدة\nالصدور في 2028"
+  },
+  {
+   "stage": "headline",
+   "detail": "headline too long for 2 lines at 72 px; set at 68 px on 3 lines (cut it to a few words next time): لعبة Batman: Arkham\nتستهدف لعبة Arkham جديدة\nالصدور في 2028"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 4,
+   "step": "a",
+   "why": "letterbox: kept as a crop, check waived"
+  },
+  {
+   "kind": "picture",
+   "slot": 4,
+   "step": "a",
+   "why": "drift: kept as a crop, check waived"
+  },
+  {
+   "kind": "picture",
+   "slot": 0,
+   "step": "frames",
+   "why": "kept: soft or blurred (3.1)"
+  },
+  {
+   "kind": "picture",
+   "slot": 2,
+   "step": "frames",
+   "why": "kept: too dark"
+  },
+  {
+   "kind": "picture",
+   "slot": 3,
+   "step": "frames",
+   "why": "kept: soft or blurred (3.4); too dark"
+  },
+  {
+   "kind": "picture",
+   "slot": 4,
+   "step": "frames",
+   "why": "kept: soft or blurred (1.6)"
+  },
+  {
+   "kind": "picture",
+   "slot": 5,
+   "step": "frames",
+   "why": "kept: too dark"
+  },
+  {
+   "kind": "hook",
+   "slot": 0,
+   "step": "a",
+   "why": "another stretch of the same file: clean point at 36.33 s (cover at 107.0 s is 10 bits from resident-evil-veronica-game-awards-narrated's cover (under 12))"
+  },
+  {
+   "kind": "text",
+   "slot": "line 3",
+   "step": "a",
+   "why": "3.7 s of 4.2 s: shot 6 lengthened by 0.65 s"
+  },
+  {
+   "kind": "sound",
+   "slot": "reel",
+   "step": "d",
+   "why": "audio split not applied (music stem not clean (leftover 69.0% > 5.0%)) on a trailer track under 6 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or "
+  }
+ ],
+ "job_to_pass_min": 8.4,
+ "at": "2026-12-06T13:00:15Z",
+ "findings": [],
+ "notes": [
+  "first frame: shot 0 batman-arkham-new-game-2028-thegamer-updated-gotham-is-mine-trailer.mp4 starts at 0.0 s, the video at 1.04 s; its first 1.04 s are lost",
+  "first frame: shot 1 batman-arkham-new-game-2028-thegamer-updated-gotham-is-mine-trailer.mp4 starts at 0.0 s, the video at 1.04 s; its first 1.04 s are lost",
+  "first frame: shot 2 batman-arkham-new-game-2028-thegamer-updated-gotham-is-mine-trailer.mp4 starts at 0.0 s, the video at 1.04 s; its first 1.04 s are lost",
+  "first frame: shot 3 batman-arkham-new-game-2028-thegamer-updated-gotham-is-mine-trailer.mp4 starts at 0.0 s, the video at 1.04 s; its first 1.04 s are lost",
+  "first frame: shot 4 batman-arkham-new-game-2028-thegamer-updated-gotham-is-mine-trailer.mp4 starts at 0.0 s, the video at 1.04 s; its first 1.04 s are lost",
+  "first frame: shot 5 batman-arkham-new-game-2028-thegamer-updated-gotham-is-mine-trailer.mp4 starts at 0.0 s, the video at 1.04 s; its first 1.04 s are lost",
+  "first frame: shot 6 batman-arkham-new-game-2028-thegamer-updated-gotham-is-mine-trailer.mp4 starts at 0.0 s, the video at 1.04 s; its first 1.04 s are lost",
+  "length 22.1 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "pace: nothing changes for 4.1 s at 0.0, 5.6 s at 11.8 (change every 4 s)",
+  "source quality: batman-arkham-new-game-2028-thegamer-updated-gotham-is-mine-trailer.mp4: low bitrate 2.4 Mbps (floor 3.0 Mbps for 1280x720 at 30 fps) (lowbit)",
+  "render_job: audio split: not applied, audio as rendered; reason music stem not clean (leftover 69.0% > 5.0%); music_pct 7.2; leak_pct 69.0; cache {'hit': 0, 'miss': 6}; separate_secs 7.4; secs 10.9",
+  "render_job: audio split fallback: our bed (audio split not applied (music stem not clean (leftover 69.0% > 5.0%)) on a trailer track under 6 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or our bed.); bed:neon_c",
+  "render_job: lifeless: {\"score\": 8.0, \"still_share\": 0.061, \"longest_still\": 0.6, \"cuts_per_10s\": 2.03, \"held_under_text\": 0.0, \"secs\": 24.6, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}",
+  "estimate: headline: 3 lines: the live path sets three lines at 60 px (estimate)"
+ ],
+ "autofixed": [
+  {
+   "where": "shot 0",
+   "rule": "auto_shots",
+   "what": "batman-arkham-new-game-2028-thegamer-updated-gotham-is-mine-trailer.mp4 at 106.99 s for 3.8 s, focus 0.494"
+  },
+  {
+   "where": "shot 1",
+   "rule": "auto_shots",
+   "what": "batman-arkham-new-game-2028-thegamer-updated-gotham-is-mine-trailer.mp4 at 25.18 s for 2.2 s, focus 0.477"
+  },
+  {
+   "where": "shot 2",
+   "rule": "auto_shots",
+   "what": "batman-arkham-new-game-2028-thegamer-updated-gotham-is-mine-trailer.mp4 at 67.32 s for 2.2 s, focus 0.538"
+  },
+  {
+   "where": "shot 3",
+   "rule": "auto_shots",
+   "what": "batman-arkham-new-game-2028-thegamer-updated-gotham-is-mine-trailer.mp4 at 86.74 s for 2.2 s, focus 0.57"
+  },
+  {
+   "where": "shot 4",
+   "rule": "auto_shots",
+   "what": "batman-arkham-new-game-2028-thegamer-updated-gotham-is-mine-trailer.mp4 at 7.01 s for 2.2 s, focus 0.166"
+  },
+  {
+   "where": "shot 5",
+   "rule": "auto_shots",
+   "what": "batman-arkham-new-game-2028-thegamer-updated-gotham-is-mine-trailer.mp4 at 81.83 s for 2.2 s, focus 0.44 (shortened from 2.7 s: no free clean stretch that long)"
+  },
+  {
+   "where": "shot 6",
+   "rule": "auto_shots",
+   "what": "batman-arkham-new-game-2028-thegamer-updated-gotham-is-mine-trailer.mp4 at 54.60 s for 2.1 s, focus 0.0 (shortened from 2.7 s: no free clean stretch that long)"
+  },
+  {
+   "where": "shot 5",
+   "rule": "subject_drift",
+   "what": "focus [[0.0, 0.44]] to 0.32: the subject stays inside the window",
+   "before": [
+    "batman-arkham-new-game-2028-thegamer-updated-gotham-is-mine-trailer.mp4",
+    81.83,
+    2.17,
+    [
+     [
+      0.0,
+      0.44
+     ]
+    ]
+   ],
+   "after": [
+    "batman-arkham-new-game-2028-thegamer-updated-gotham-is-mine-trailer.mp4",
+    81.83,
+    2.17,
+    0.32
+   ]
+  }
+ ],
+ "job_sha": "4b1172d350a2e4e0b200e65877c436217bbe2002",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 720,
+  "max_zoom": 2.67,
+  "lowbit_shots": 7
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/batman-arkham-new-game-2028-thegamer-look-1.jpg",
+  "cards/2026-12/batman-arkham-new-game-2028-thegamer-look-2.jpg",
+  "cards/2026-12/batman-arkham-new-game-2028-thegamer-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:neon_c (trailer sound refused: music stem not clean (leftover 69.0% > 5.0%))",
+ "shot_read": {
+  "secs": 0.2,
+  "files": {
+   "batman-arkham-new-game-2028-thegamer-updated-gotham-is-mine-trailer.mp4": {
+    "secs": 0.0,
+    "cached": true,
+    "stages": {
+     "decode": 8.7,
+     "autofocus": 21.9,
+     "ocr": 21.9,
+     "smear": 23.0,
+     "scenes": 23.5
+    },
+    "incomplete": null
+   },
+   "batman-arkham-new-game-2028-thegamer-full-trailer.mp4": {
+    "secs": 0.0,
+    "cached": true,
+    "stages": {
+     "decode": 12.0,
+     "autofocus": 23.0,
+     "ocr": 23.0,
+     "smear": 28.0,
+     "scenes": 28.1
+    },
+    "incomplete": null
+   }
+  }
+ },
+ "job_path": "jobs/done/batman-arkham-new-game-2028-thegamer.json",
+ "stage_minutes": {
+  "queue": 0.02,
+  "setup": 0.15,
+  "fetch": 0.3,
+  "shots": 0.58,
+  "checks": 2.67,
+  "render": 3.16,
+  "after": 0.57,
+  "job": 7.28
+ },
+ "job_after_autofix": {
+  "name": "batman-arkham-new-game-2028-thegamer",
+  "story": "2026-12-06-batman-arkham-new-game-2028-thegamer",
+  "footage_source": "steam:208650",
+  "kind_news": "date",
+  "story_class": "trailer",
+  "story_class_why": "kind date",
+  "skin_why": "genre action: its kit is not built yet (skins.KITS scifi, fantasy)",
+  "built_by": "server-slip",
+  "render_lane": "server",
+  "out": "cards/2026-12/batman-arkham-new-game-2028-thegamer-reel-v1.mp4",
+  "split_fallback": "ladder",
+  "footage": [
+   {
+    "file": "batman-arkham-new-game-2028-thegamer-updated-gotham-is-mine-trailer.mp4",
+    "steam": 208650,
+    "trailer": "Updated Gotham is Mine Trailer",
+    "start": 0,
+    "seconds": 120,
+    "trailer_id": "208650"
+   },
+   {
+    "file": "batman-arkham-new-game-2028-thegamer-full-trailer.mp4",
+    "steam": 208650,
+    "trailer": "Full Trailer",
+    "start": 0,
+    "seconds": 120,
+    "trailer_id": "208650"
+   }
+  ],
+  "shots": [
+   [
+    "batman-arkham-new-game-2028-thegamer-updated-gotham-is-mine-trailer.mp4",
+    106.99,
+    3.8,
+    [
+     [
+      0.0,
+      0.494
+     ]
+    ]
+   ],
+   [
+    "batman-arkham-new-game-2028-thegamer-updated-gotham-is-mine-trailer.mp4",
+    25.18,
+    2.2,
+    [
+     [
+      0.0,
+      0.477
+     ]
+    ]
+   ],
+   [
+    "batman-arkham-new-game-2028-thegamer-updated-gotham-is-mine-trailer.mp4",
+    67.32,
+    2.2,
+    [
+     [
+      0.0,
+      0.538
+     ]
+    ]
+   ],
+   [
+    "batman-arkham-new-game-2028-thegamer-updated-gotham-is-mine-trailer.mp4",
+    86.74,
+    2.2,
+    [
+     [
+      0.0,
+      0.57
+     ]
+    ]
+   ],
+   [
+    "batman-arkham-new-game-2028-thegamer-updated-gotham-is-mine-trailer.mp4",
+    7.01,
+    2.2,
+    [
+     [
+      0.0,
+      0.166
+     ]
+    ]
+   ],
+   [
+    "batman-arkham-new-game-2028-thegamer-updated-gotham-is-mine-trailer.mp4",
+    81.83,
+    2.17,
+    0.32
+   ],
+   [
+    "batman-arkham-new-game-2028-thegamer-updated-gotham-is-mine-trailer.mp4",
+    54.6,
+    2.14,
+    [
+     [
+      0.0,
+      0.0
+     ]
+    ]
+   ]
+  ],
+  "lines": [
+   [
+    1,
+    2,
+    [
+     [
+      "ولم تعلّق وارنر\nبراذرز على الخبر،",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    3,
+    4,
+    [
+     [
+      "ولم تتأكد المنصات\nولا أجواء اللعبة",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    5,
+    6,
+    [
+     [
+      "واللقطات هنا من عرض سابق\nللعبة Batman: Arkham Knight",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    6,
+    "المصدر: موقع TheGamer · اللقطات: WB Games",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ],
+  "spoken": "ذكر تقرير لموقع TheGamer أن لعبة Arkham جديدة من Rocksteady تستهدف الصدور في 2028، نقلًا عن مسرّب يقول إن تطويرها بدأ في أوائل 2025. ولم تعلّق وارنر براذرز على الخبر، ولم تتأكد المنصات ولا أجواء اللعبة. واللقطات هنا من عرض سابق للعبة Batman: Arkham Knight.",
+  "headline": "لعبة Batman: Arkham\nتستهدف لعبة Arkham جديدة\nالصدور في 2028",
+  "label": "تقرير",
+  "game": "Batman: Arkham",
+  "game_short": "Batman: Arkham",
+  "game_key": "batman arkham",
+  "genre": [
+   "action"
+  ],
+  "texts": {
+   "instagram": "تقرير: لعبة Arkham جديدة من روكستيدي تستهدف الصدور في 2028\n\nذكر موقع TheGamer، نقلًا عن مسرّب، أن لعبة Arkham جديدة من استوديو روكستيدي (Rocksteady) تستهدف الصدور في 2028، وأن تطويرها بدأ في أوائل 2025. ولم تتأكد المنصات ولا أجواء اللعبة.\n\nولم تعلّق وارنر براذرز على الخبر.\n\nاللقطات من عرض سابق للعبة Batman: Arkham Knight.\n\nالمصدر: موقع TheGamer.\n\n#ألعاب #أخبار_الألعاب #Batman #Arkham",
+   "x": "تقرير: لعبة Arkham جديدة من روكستيدي (Rocksteady) تستهدف الصدور في 2028، بحسب موقع TheGamer نقلًا عن مسرّب، ولم تعلّق وارنر براذرز.",
+   "threads": "تقرير: لعبة Arkham جديدة تستهدف الصدور في 2028.\n\nنقل TheGamer ذلك عن مسرّب، ولم تعلّق وارنر براذرز.\n\nالمصدر: موقع TheGamer"
+  },
+  "source": "موقع TheGamer، ولقطات من وارنر براذرز غيمز (Warner Bros. Games)",
+  "date": "6 Dec 2026",
+  "theme": "playful",
+  "style": "lines",
+  "template": "trailer",
+  "skin": "house",
+  "cut": false,
+  "track": [
+   "batman-arkham-new-game-2028-thegamer-updated-gotham-is-mine-trailer.mp4",
+   106.99
+  ],
+  "track_from_first_shot": true,
+  "angle": {
+   "why_now": "TheGamer reported on 6 Dec 2026 that a new Rocksteady Arkham game targets 2028, citing a leaker; the digest marks Batman as a big name.",
+   "what_it_means_here": "Single outlet and a leaker, no Warner Bros. comment, so it stays a report; first Arkham news since Suicide Squad."
+  },
+  "decision_log": {
+   "source": "server slip build (adv-20261117-server-news-line-editor-model Phase 1)",
+   "template": "trailer: kind date",
+   "skin": "house: genre action: its kit is not built yet (skins.KITS scifi, fantasy)",
+   "footage": "batman-arkham-new-game-2028-thegamer-updated-gotham-is-mine-trailer.mp4 from the resolver (steam:208650)",
+   "shots": "server-picked clean stretches in source order (autoshots)",
+   "music": "the trailer's own sound from the first shot (sound ladder: split, music only, franchise theme, our bed)"
+  },
+  "reel_check": {
+   "source read and first report noted": "yes: TheGamer: Batman: Arkham Is Reportedly Getting A New Game In 2028 (https://www.thegamer.com/rocksteady-new-arkham-game-targeting-2028-release-date/); first report: TheGamer, 6 Dec 2026 11:39Z (digest seq 1320, big: Batman)",
+   "not already posted (ledger find)": "yes: ledger.py find recorded in the story file at build",
+   "angle before lines": "yes: angle in the slip",
+   "one spoken paragraph, lines cut from it in order": "yes: slip.beats() keeps every word in order; the text check confirms it",
+   "names match names-ar": "yes: slip.name_flags() run; flags listed on the result for the editor",
+   "release verbs and house rules": "yes: slip.problems() (Arabic first, no em dash, Western digits, hashtags only on Instagram)",
+   "footage first, official": "yes: steam 208650 from the resolver, decode clean",
+   "credit on every clip": "yes: one credit over every shot",
+   "sound": "yes: trailer sound from the first shot, split per shot on the server",
+   "picture matches the lines": "n/a: shots are picked by the server; the editor reviews the look frames at the ticket"
+  },
+  "opener_hook": "تستهدف لعبة Arkham جديدة\nالصدور في 2028",
+  "hook_short": "تستهدف لعبة Arkham جديدة 2028",
+  "names_to_review": [
+   "Rocksteady"
+  ],
+  "opener": {
+   "auto": true
+  },
+  "layout": "showcase",
+  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+  "showcase_bg": "blur",
+  "showcase_rows": 3,
+  "showcase_fit": "hero",
+  "story_blocks": true,
+  "head_size": 76,
+  "jingle": "neon_c",
+  "sound": "neon_c"
+ }
+}
