@@ -9,28 +9,10 @@
   },
   {
    "stage": "smear",
-   "detail": "ValueError: /home/runner/actions-runner/_work/dxb-assets/dxb-assets/cards/2026-12/persona-3-reload-4-million-sales-atlus-reel-v1.mp4: blocky smear at 17.57 to 17.83 s (peak 15.1), 22.73 to 23.10 s (peak 37.4); look at the frames, then re-fetch the source or pass block_ok=[[t0, t1, reason]]"
+   "detail": "ValueError: /home/runner/actions-runner/_work/dxb-assets/dxb-assets/cards/2026-12/persona-3-reload-4-million-sales-atlus-reel-v1.mp4: blocky smear at 19.10 to 20.00 s (peak 53.5), 22.77 to 23.10 s (peak 36.1); look at the frames, then re-fetch the source or pass block_ok=[[t0, t1, reason]]"
   }
  ],
  "ladder": [
-  {
-   "kind": "picture",
-   "slot": 6,
-   "step": "a",
-   "why": "atlus-persona-3-might-have-closed-wada-gamesradar-launch-trailer.mp4 at 18.92 s for 2.39 s: no clean stretch read, evenly spaced crop"
-  },
-  {
-   "kind": "picture",
-   "slot": 7,
-   "step": "a",
-   "why": "atlus-persona-3-might-have-closed-wada-gamesradar-launch-trailer.mp4 at 59.26 s for 2.39 s: no clean stretch read, evenly spaced crop"
-  },
-  {
-   "kind": "picture",
-   "slot": "reel",
-   "step": "a",
-   "why": "fill, not band: the shot scan found no clean stretch for 2 slot(s), but the source fills 9:16 at up to 2x; crop kept"
-  },
   {
    "kind": "picture",
    "slot": 5,
@@ -47,13 +29,13 @@
    "kind": "hook",
    "slot": 0,
    "step": "a",
-   "why": "another stretch of the same file: library stretch at 0.0 s (opener 22.4 s was used by atlus-persona-3-might-have-closed-wada-gamesradar at 22.4 s within 14 days)"
+   "why": "another stretch of the same file: library stretch at 65.81 s (opener 22.4 s was used by atlus-persona-3-might-have-closed-wada-gamesradar at 22.4 s within 14 days)"
   },
   {
    "kind": "picture",
    "slot": 5,
    "step": "a",
-   "why": "blocked (end slate): moved to atlus-persona-3-might-have-closed-wada-gamesradar-launch-trailer.mp4 at 66.75 s (evenly spaced)"
+   "why": "blocked (end slate): moved to atlus-persona-3-might-have-closed-wada-gamesradar-launch-trailer.mp4 at 63.58 s (evenly spaced)"
   },
   {
    "kind": "text",
@@ -66,81 +48,28 @@
    "slot": "line 2",
    "step": "a",
    "why": "3.6 s of 4.1 s: shot 5 lengthened by 0.54 s"
-  },
-  {
-   "kind": "sound",
-   "slot": "reel",
-   "step": "b",
-   "why": "audio split not applied (music only 20.0% of the track (< 40.0%)) on a trailer track under 6 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or our b"
   }
  ],
- "job_to_pass_min": 9.0,
- "at": "2026-12-06T13:46:15Z",
+ "job_to_pass_min": 8.0,
+ "at": "2026-12-06T13:56:01Z",
  "findings": [],
  "notes": [
-  "first frame: shot 0 atlus-persona-3-might-have-closed-wada-gamesradar-launch-trailer.mp4 starts at 0.0 s, the video at 1.09 s; its first 1.09 s are lost",
-  "first frame: shot 2 atlus-persona-3-might-have-closed-wada-gamesradar-launch-trailer.mp4 starts at 0.0 s, the video at 1.09 s; its first 1.09 s are lost",
-  "first frame: shot 3 atlus-persona-3-might-have-closed-wada-gamesradar-launch-trailer.mp4 starts at 0.0 s, the video at 1.09 s; its first 1.09 s are lost",
-  "first frame: shot 4 atlus-persona-3-might-have-closed-wada-gamesradar-launch-trailer.mp4 starts at 0.0 s, the video at 1.09 s; its first 1.09 s are lost",
-  "first frame: shot 5 atlus-persona-3-might-have-closed-wada-gamesradar-launch-trailer.mp4 starts at 0.0 s, the video at 1.09 s; its first 1.09 s are lost",
-  "first frame: shot 6 atlus-persona-3-might-have-closed-wada-gamesradar-launch-trailer.mp4 starts at 0.0 s, the video at 1.09 s; its first 1.09 s are lost",
-  "first frame: shot 7 atlus-persona-3-might-have-closed-wada-gamesradar-launch-trailer.mp4 starts at 0.0 s, the video at 1.09 s; its first 1.09 s are lost",
   "length 23.1 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
-  "render_job: audio split: not applied, audio as rendered; reason music only 20.0% of the track (< 40.0%); music_pct 20.0; leak_pct 1.5; cache {'hit': 0, 'miss': 4}; separate_secs 8.9; secs 12.2",
+  "render_job: audio split: applied; music_pct 49.9; leak_pct 0.1; cache {'hit': 1, 'miss': 3}; separate_secs 7.2; secs 11.7",
   "smear check: exempt 2.40 to 8.60 s (our own cards)",
-  "render_job: lifeless: {\"score\": 11.5, \"still_share\": 0.125, \"longest_still\": 1.4, \"cuts_per_10s\": 10.2, \"held_under_text\": 0.0, \"secs\": 25.5, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+  "render_job: lifeless: {\"score\": 11.3, \"still_share\": 0.122, \"longest_still\": 1.4, \"cuts_per_10s\": 9.02, \"held_under_text\": 0.0, \"secs\": 25.5, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
  ],
  "autofixed": [
   {
-   "where": "shot 2",
-   "rule": "auto_shots",
-   "what": "atlus-persona-3-might-have-closed-wada-gamesradar-launch-trailer.mp4 at 24.44 s for 2.4 s, focus 0.64"
-  },
-  {
-   "where": "shot 3",
-   "rule": "auto_shots",
-   "what": "atlus-persona-3-might-have-closed-wada-gamesradar-launch-trailer.mp4 at 43.73 s for 2.4 s, focus 0.783"
-  },
-  {
-   "where": "shot 4",
-   "rule": "auto_shots",
-   "what": "atlus-persona-3-might-have-closed-wada-gamesradar-launch-trailer.mp4 at 69.28 s for 2.6 s, focus 0.599"
-  },
-  {
-   "where": "shot 0",
-   "rule": "auto_shots",
-   "what": "atlus-persona-3-might-have-closed-wada-gamesradar-launch-trailer.mp4 at 22.37 s for 2.1 s, focus 0.495 (shortened from 3.8 s: no free clean stretch that long)"
-  },
-  {
-   "where": "shot 5",
-   "rule": "auto_shots",
-   "what": "atlus-persona-3-might-have-closed-wada-gamesradar-launch-trailer.mp4 at 65.81 s for 2.0 s, focus 0.431 (shortened from 2.6 s: no free clean stretch that long)"
-  },
-  {
-   "where": "shot 5",
-   "rule": "subject_drift",
-   "what": "focus [[0.0, 0.431]] to 0.09: the subject stays inside the window",
-   "before": [
-    "atlus-persona-3-might-have-closed-wada-gamesradar-launch-trailer.mp4",
-    65.81,
-    2.04,
-    [
-     [
-      0.0,
-      0.431
-     ]
-    ]
-   ],
-   "after": [
-    "atlus-persona-3-might-have-closed-wada-gamesradar-launch-trailer.mp4",
-    65.81,
-    2.04,
-    0.09
-   ]
+   "where": "headline",
+   "rule": "text",
+   "what": "a Latin-only line joined to the line before",
+   "before": "أربعة ملايين نسخة\nPersona 3 Reload",
+   "after": "أربعة ملايين نسخة Persona 3 Reload"
   }
  ],
- "job_sha": "07183df1c8ad2eb3c7fd7be8215eb4fa2f2f10a4",
- "dispatches": 2,
+ "job_sha": "8e6eaa99d3f02820e41c6c3676ce33d9b60226c0",
+ "dispatches": 3,
  "source_summary": {
   "min_height": 1080,
   "max_zoom": 1.78,
@@ -154,47 +83,18 @@
   "cards/2026-12/persona-3-reload-4-million-sales-atlus-look-3.jpg"
  ],
  "person_shown": "n/a",
- "sound": "trailer-music (ladder b: audio split not applied (music only 20.0% of the track (< 40.0%)) on a trailer track under 6 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or our bed.)",
- "shot_read": {
-  "secs": 0.0,
-  "files": {
-   "atlus-persona-3-might-have-closed-wada-gamesradar-launch-trailer.mp4": {
-    "secs": 0.0,
-    "cached": true,
-    "stages": {
-     "decode": 10.2,
-     "autofocus": 22.5,
-     "ocr": 22.5,
-     "smear": 22.6,
-     "scenes": 22.7
-    },
-    "incomplete": null
-   },
-   "atlus-persona-3-might-have-closed-wada-gamesradar-announcement-trailer-1-esrb.mp4": {
-    "secs": 0.0,
-    "cached": true,
-    "stages": {
-     "decode": 11.4,
-     "autofocus": 20.1,
-     "ocr": 20.1,
-     "smear": 24.2,
-     "scenes": 24.3
-    },
-    "incomplete": null
-   }
-  }
- },
+ "sound": "trailer",
+ "shot_read": null,
  "job_path": "jobs/done/persona-3-reload-4-million-sales-atlus.json",
  "stage_minutes": {
-  "queue": 0.03,
+  "queue": 0.02,
   "setup": 0.18,
-  "fetch": 0.34,
-  "shots": 0.54,
-  "checks": 2.31,
-  "render": 4.1,
-  "after": 0.65,
-  "upload": 0.12,
-  "job": 7.93
+  "fetch": 0.26,
+  "shots": 0.23,
+  "checks": 1.99,
+  "render": 4.0,
+  "after": 0.61,
+  "job": 7.1
  },
  "job_after_autofix": {
   "name": "persona-3-reload-4-million-sales-atlus",
@@ -368,7 +268,7 @@
    ]
   ],
   "spoken": "تجاوزت مبيعات لعبة Persona 3 Reload أربعة ملايين نسخة حول العالم، بحسب أتلس (Atlus). وكانت اللعبة قد بلغت ثلاثة ملايين في يونيو. وذكر المنتج التنفيذي كازوهيسا وادا (Kazuhisa Wada) الرقم في مقابلة مع موقع This is Game الكوري.",
-  "headline": "ملايين 4 نسخة\nلـ Persona 3 Reload",
+  "headline": "أربعة ملايين نسخة Persona 3 Reload",
   "label": "رسمي",
   "game": "Persona 3 Reload",
   "game_short": "Persona 3 Reload",
@@ -414,13 +314,13 @@
    "sound": "yes: trailer sound from the first shot, split per shot on the server",
    "picture matches the lines": "n/a: shots are picked by the server; the editor reviews the look frames at the ticket"
   },
-  "opener_hook": "4 ملايين نسخة\nلـ Persona 3 Reload",
-  "hook_short": "4 ملايين نسخة لـ Persona 3",
+  "opener_hook": "أربعة ملايين نسخة\nPersona 3 Reload",
+  "hook_short": "أربعة ملايين نسخة",
   "gfx": [
    {
     "file": "persona-3-reload-4-million-sales-atlus-gfx-figure.png",
     "kind": "fact",
-    "value": "4",
+    "value": "4 ملايين",
     "label": "المبيعات",
     "note": "نسخة"
    }
@@ -465,6 +365,7 @@
     59.26,
     "never refuse: no clean stretch read, evenly spaced fallback"
    ]
-  ]
+  ],
+  "rerender": true
  }
 }
