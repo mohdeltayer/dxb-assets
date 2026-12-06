@@ -32,7 +32,22 @@ def fetch(hls, name, start=0, seconds=30):
     cmd = ['ffmpeg', '-v', 'error', '-y', '-ss', str(start), '-i', hls,
            '-t', str(seconds), '-c', 'copy', out]
     subprocess.run(cmd, check=True)
+    if not _has_video(out):                     # Steam's fMP4 playlists (EXT-X-MAP, dash_h264 chunks, Dec 2026) come back
+        print(f'trailer: {name}: the seek before reading gave no picture; reading from the start and seeking after',
+              flush=True)                       # empty when seeked before reading; seeking after the input works
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', hls, '-ss', str(start), '-t', str(seconds), '-c', 'copy',
+                        out], check=True)
     return name + '.mp4'
+
+
+def _has_video(path):
+    """True when `path` holds a video stream with frames (more than a header)."""
+    try:
+        r = subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries',
+                            'stream=nb_read_packets', '-of', 'csv=p=0', path], capture_output=True, text=True, timeout=120)
+        return int((r.stdout.strip().split(',') or ['0'])[0] or 0) > 10
+    except (ValueError, subprocess.SubprocessError, OSError):
+        return False
 
 
 def transcribe(name, language='en', model='small'):
