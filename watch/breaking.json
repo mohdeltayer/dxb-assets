@@ -1,10 +1,28 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-06T14:52:10Z",
- "seq": 1323,
+ "generated_at": "2026-12-06T15:15:19Z",
+ "seq": 1324,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 32775,
+   "source": "Marvel Entertainment (YouTube)",
+   "source_kind": "youtube",
+   "title": "Turns out...he actually can fight.",
+   "url": "https://www.youtube.com/shorts/GPqA7hsylTE",
+   "published": "2026-12-06T15:00Z",
+   "first_seen": "2026-12-06T15:15:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i4.ytimg.com/vi/GPqA7hsylTE/hqdefault.jpg"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1324
+  }
+ ],
  "recent": [
   {
    "id": 32610,
@@ -228,30 +246,13 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1296
-  },
-  {
-   "id": 32299,
-   "source": "Marvel Entertainment (YouTube)",
-   "source_kind": "youtube",
-   "title": "What do you want with the Multiverse?",
-   "url": "https://www.youtube.com/shorts/n-pwusrlEyk",
-   "published": "2026-12-05T15:00Z",
-   "first_seen": "2026-12-05T15:10:14Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i3.ytimg.com/vi/n-pwusrlEyk/hqdefault.jpg"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1292
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-06T14:50:14Z",
+  "last_poll_at": "2026-12-06T15:15:14Z",
   "sources_enabled": 106,
-  "sources_ok": 105,
+  "sources_ok": 106,
   "sources_failing": 0,
   "failed": []
  }
