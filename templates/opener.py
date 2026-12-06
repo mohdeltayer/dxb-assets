@@ -925,6 +925,7 @@ def build(job, upath, video, resolved=None):
                 why = sorted({w for p in picks for w in p[5]['why']})[:8]   # the official logo on the house ground
                 print('opener: no frame and no key art passes the cover rules (' + '; '.join(why) + ')', flush=True)
                 art = designed_cover(job, upath, box, tmp)
+                place(art, 0.5, 299)                # the frame the card is laid on is f{n}.png, as for every pick
                 mean, spread = frame_score(art, box)
                 v = {'ok': True, 'why': [], 'subject': 'design', 'score': 0.0, 'sharp': 12, 'rules_ok': True,
                      'note': 'designed cover', 'motion': (False, 0.0, 'designed cover')}
