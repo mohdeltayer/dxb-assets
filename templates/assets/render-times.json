@@ -256382,5 +256382,189 @@
   "sound": "bed:neon_c (voiced Reel: one steady bed under the whole read, held down under the voice)",
   "footage": true,
   "upload_secs": 5.0
+ },
+ {
+  "name": "game-awards-buildup-voiced-reel-v3.mp4",
+  "profile": "standard",
+  "at": "2026-12-06T03:08Z",
+  "stages": {
+   "checks": 5.9,
+   "montage": 18.2,
+   "text": 97.1,
+   "audio": 0.5,
+   "outro": 20.3
+  },
+  "total": 141.9,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-06T03:06Z",
+  "finished_at": "2026-12-06T03:08Z",
+  "render_min": 2.37,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "tga-logo-a.png",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 1,
+    "file": "tga-logo-b.png",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 2,
+    "file": "tga-logo-c.png",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 3,
+    "file": "gta6-launch-master.mp4",
+    "start": 47.52,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 7.32,
+    "rows": 960,
+    "zoom": 2.0,
+    "lowbit": false
+   },
+   {
+    "shot": 4,
+    "file": "famitsu-ocarina-second-week-number-one-nintendo-1.mp4",
+    "start": 35.7,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 2.77,
+    "rows": 720,
+    "zoom": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 5,
+    "file": "nakwon-tga-2026-teaser.mp4",
+    "start": 5.14,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 6.61,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 6,
+    "file": "phantom-blade-zero-830k-peak-new-content-gematsu-phantom-blade-zero-pre-order-trailer.mp4",
+    "start": 97.18,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 5.69,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 7,
+    "file": "gta6-launch-master.mp4",
+    "start": 57.15,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 7.32,
+    "rows": 960,
+    "zoom": 2.0,
+    "lowbit": false
+   },
+   {
+    "shot": 8,
+    "file": "famitsu-ocarina-second-week-number-one-nintendo-1.mp4",
+    "start": 107.84,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 2.77,
+    "rows": 720,
+    "zoom": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 9,
+    "file": "gta6-launch-master.mp4",
+    "start": 61.35,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 7.32,
+    "rows": 960,
+    "zoom": 2.0,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 720,
+   "max_zoom": 2.67,
+   "lowbit_shots": 2
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "lifeless": {
+   "score": 38.2,
+   "still_share": 0.442,
+   "longest_still": 4.4,
+   "cuts_per_10s": 3.57,
+   "held_under_text": 0.0,
+   "secs": 22.4,
+   "storybook": false,
+   "mode": "report-only",
+   "over": true
+  },
+  "pipeline": {
+   "fetch": 23.2,
+   "shots": 7.5,
+   "checks": 39.2,
+   "render": 156.0,
+   "after": 30.7
+  },
+  "softgate": {
+   "warnings": 8,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 3,
+     "step": "a",
+     "why": "blocked (couple in a shower; a dancer in a red-lit club): moved to gta6-launch-master.mp4 at 47.52 s (evenly spaced)"
+    },
+    {
+     "kind": "picture",
+     "slot": 9,
+     "step": "a",
+     "why": "blocked (two women in costume on a club stage): moved to gta6-launch-master.mp4 at 61.35 s (evenly spaced)"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 257,
+  "queue_wait_secs": 2,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1096,
+  "peak_mem_mb": 3710,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 108858,
+  "peak_disk_mb": 110025,
+  "min_disk_free_mb": 136081,
+  "setup_min": 0.12,
+  "story": "game-awards-buildup-voiced",
+  "job_sha": "2299691182ec460eba4eb0094356564b333ad71f",
+  "dispatches": 3,
+  "sound": "bed:neon_b (voiced Reel: one steady bed under the whole read, held down under the voice)",
+  "footage": true
  }
 ]
