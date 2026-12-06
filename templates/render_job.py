@@ -1137,16 +1137,23 @@ def can_fill(job):
     vids = [it['file'] for it in job.get('footage') or [] if str(it.get('file', '')).lower().endswith(('.mp4', '.mov', '.mkv', '.webm', '.m4v'))]
     if not vids:
         return False
-    try:
-        import shotgate as SG
-        for f in vids:
+    import shotgate as SG
+    for f in vids:
+        try:
             w, h = reel._src_size(C.U + f)
+        except Exception as e:                 # noqa: BLE001  unread size: the crop stays (6 Dec 2026, Fortnite Crew:
+            print(f'render_job: can_fill: {f}: size not read ({type(e).__name__}: {e}); the crop is kept', flush=True)
+            continue                           # a 4K IGN source went to the window when the read failed)
+        try:
             rows, boxed = SG._letterbox_rows(f, 5.0, 2.0, h)
-            if (rows if boxed else h) < FILL_ROWS or w < (rows if boxed else h) * 1.7:
-                return False
-        return True
-    except Exception:                          # noqa: BLE001  no read: the old fallback
-        return False
+        except Exception as e:                 # noqa: BLE001
+            print(f'render_job: can_fill: {f}: letterbox not read ({type(e).__name__}: {e}); {w}x{h} as read', flush=True)
+            rows, boxed = h, False
+        pic = rows if boxed else h
+        if pic < FILL_ROWS or w < pic * 1.7:
+            print(f'render_job: can_fill: {f}: {w}x{h}, {pic} picture rows: cannot fill 9:16 at up to 2x', flush=True)
+            return False
+    return True
 
 
 def band_or_fill(job, why, slot='reel'):
