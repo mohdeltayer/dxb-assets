@@ -221,10 +221,13 @@ story:2026-12-06-overwatch-hudson-gameplay-trailer-season-6-dec-8 and story:over
    names the sources it tried in "lowres_ok" (or sets "layout": "showcase" with "showcase_reason" naming them). Since
    1 Dec every job had taken the window by default (render_job.default_layout); the automatic fallbacks (burnt-in text,
    stylised art, a subject the crop cuts, three tries) now keep the full frame whenever the source can fill.
-2. The cover passes the cover rules or the render stops: a face toward the camera (a figure from behind, a helmet or a
-   side is not a cover), whole, not tilted off its subject, the hook off the face, no readable text. When no frame
-   passes, the official key art is judged by the same rules (faces whole and clear of the hook); when nothing passes,
-   the render stops with the reasons: add the key art or a file with a face toward the camera.
+2. The cover rules: a face toward the camera (a figure from behind, a helmet or a side is not a cover), whole, not
+   tilted off its subject, the hook off the face, no readable text. A cover never stops the Reel (Mohammad, 6 Dec 2026
+   evening): when no frame passes, the official key art, cropped to pass the same rules; when no key art passes, a
+   designed cover (the game's official logo on the house ground with the hook; the name in Dubai Bold when no logo is on
+   disk). Each fallback prints `opener: cover fallback: key art|designed`, goes into render-times.json and qc's log, and
+   is counted in the work order's section 7b; the board line of a Reel with a fallback cover names it. Only the four
+   hard stops refuse a story: wrong fact, graphic content, unreadable text, broken video.
 3. A rebuild keeps its job name and raises the Reel version, so its strip, sheet and look frames are replaced. A new
    job name for the same story leaves the old strip behind (the Game Awards voice-test strip of 5 Dec).
 

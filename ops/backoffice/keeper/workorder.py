@@ -679,6 +679,18 @@ def recent_renders(times, n=5):
     return out
 
 
+def cover_fallbacks(times, now, hours=24):
+    """Renders of the last `hours` whose cover fell back (Mohammad, 6 Dec 2026 evening): key art or the designed logo
+    cover, from render-times.json's `cover_fallback`; shown on the work order so the desk sees how often."""
+    out = []
+    for e in times or []:
+        fb = e.get('cover_fallback')
+        at = t(e.get('finished_at') or e.get('at'))
+        if fb and at and (now - at).total_seconds() <= hours * 3600:
+            out.append({'story': scrub(e.get('story') or e.get('name')), 'at': e.get('finished_at') or e.get('at'), 'kind': fb})
+    return out
+
+
 GAP_ALARM_MIN = 90          # adv-20261118-templates-never-refuse D: the one alarm, no post in 90 minutes by day
 DAY_HOURS = (8, 24)         # Dubai
 
@@ -872,6 +884,7 @@ def build(board, now, posts, orders=None, mirror=None, digest=None, server=None,
         'next_slot': nxt,
         'caps': cp,
         'renders': recent_renders(times),
+        'cover_fallbacks': cover_fallbacks(times, now),
         'names_to_review': names_to_review(now=now),
         'instructions': 'Production 2: execute this work order top to bottom. Clear the alarms first, then pick up what '
                         'the last run left unfinished, then the orders '
@@ -980,6 +993,11 @@ def markdown(wo):
                      '; slowest %s' % r['slowest'] if r['slowest'] else ''))
     else:
         L.append('none read')
+    fb = wo.get('cover_fallbacks') or []
+    L += ['', '## 7b. Fallback covers, last 24 hours: %d (key art %d, designed %d)' % (
+        len(fb), sum(1 for x in fb if x['kind'] == 'key art'), sum(1 for x in fb if x['kind'] == 'designed'))]
+    for x in fb:
+        L.append('- %s %s: %s' % (dub(t(x['at'])) if t(x['at']) else x['at'] or '?', x['story'], x['kind']))
     L += ['', '## 8. Names to review (written in Latin on screen; add an Arabic form to newsroom/names-ar.md)']
     if wo.get('names_to_review'):
         for x in wo['names_to_review']:

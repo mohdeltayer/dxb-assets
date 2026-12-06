@@ -573,8 +573,89 @@ def split_cover(job, games, picks, cands, mask, box, upath, tmp, place, rank, se
 
 
 class CoverFail(Exception):
-    """No candidate passes the cover rules (Mohammad, 6 Dec 2026): a failing cover stops the render."""
-    hard = True
+    """Kept for callers that still name it; never raised since the fallback covers (Mohammad, 6 Dec 2026 evening: a
+    cover that fails the check never stops the Reel)."""
+
+
+def logo_file(job, upath, tmp):
+    """The game's official logo on disk, or None: the job's own logo footage item, then Steam's logo.png for every Steam
+    app in the job (transparent PNG)."""
+    import framepick as FP
+    for it in job.get('footage') or []:
+        if isinstance(it, dict) and it.get('kind') == 'logo' and it.get('file'):
+            p = os.path.join(upath, it['file'])
+            if os.path.exists(p):
+                return p
+    apps = []
+    for it in job.get('footage') or []:
+        if isinstance(it, dict) and it.get('steam') and int(it['steam']) not in apps:
+            apps.append(int(it['steam']))
+    for app in apps[:2]:
+        url = f'https://cdn.akamai.steamstatic.com/steam/apps/{app}/logo.png'
+        try:
+            import urllib.request
+            dst = os.path.join(tmp, f'logo-{app}.png')
+            with urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'}), timeout=20) as r:
+                open(dst, 'wb').write(r.read())
+            from PIL import Image
+            Image.open(dst).verify()
+            return dst
+        except Exception:                           # noqa: BLE001  the next source, then the name in type
+            continue
+    return None
+
+
+def designed_cover(job, upath, box, tmp):
+    """The last cover fallback (Mohammad, 6 Dec 2026 evening): the game's official logo on the house ground, clear of the
+    hook's text box, with the theme's soft glow behind it; with no logo on disk, the game's name in Dubai Bold. The hook
+    itself is drawn over it by the card layer, as on every cover. Returns the 1080x1920 PNG path."""
+    from PIL import Image, ImageDraw, ImageFilter, ImageFont
+    import reel
+    A = reel.A
+    W, H = reel.W, reel.H
+    im = Image.new('RGB', (W, H), A.GROUND)
+    acc = A.THEMES.get(job.get('theme') or 'cold', A.THEMES['cold'])[0] if hasattr(A, 'THEMES') else A.AZURE
+    acc = tuple(acc) if isinstance(acc, (tuple, list)) and len(acc) >= 3 else A.AZURE
+    x0, y0, x1, y1 = [int(v) for v in box] if box else (0, int(H * 0.55), W, int(H * 0.8))
+    top_room = y0 - 300                         # under the chip row
+    bot_room = 1480 - y1
+    if top_room >= bot_room:
+        area = (120, 300, W - 220, max(300 + 200, y0 - 40))
+    else:
+        area = (120, y1 + 40, W - 220, 1480)
+    glow = Image.new('L', (W, H), 0)
+    cx, cy = (area[0] + area[2]) // 2, (area[1] + area[3]) // 2
+    ImageDraw.Draw(glow).ellipse((cx - 420, cy - 300, cx + 420, cy + 300), fill=120)
+    glow = glow.filter(ImageFilter.GaussianBlur(120))
+    im = Image.composite(Image.new('RGB', (W, H), acc), im, glow.point(lambda v: v // 2))
+    logo = logo_file(job, upath, tmp)
+    aw, ah = area[2] - area[0], area[3] - area[1]
+    if logo:
+        lg = Image.open(logo).convert('RGBA')
+        k = min(aw * 0.92 / lg.width, ah * 0.8 / lg.height, 3.0)
+        lg = lg.resize((max(1, round(lg.width * k)), max(1, round(lg.height * k))), Image.LANCZOS)
+        im.paste(lg, (cx - lg.width // 2, cy - lg.height // 2), lg)
+        what = 'official logo'
+    else:
+        name = str(job.get('game_short') or job.get('game') or '').strip() or 'Digital Lounge'
+        d = ImageDraw.Draw(im)
+        size = 120
+        while size > 48:
+            try:
+                f = A.F('Bold', size)
+            except OSError:                         # no Dubai font on this machine: the plain face, never a stop
+                f = ImageFont.load_default(size=size)
+            b = d.textbbox((0, 0), name, font=f)
+            if b[2] - b[0] <= aw:
+                break
+            size -= 6
+        b = d.textbbox((0, 0), name, font=f)
+        d.text((cx - (b[2] - b[0]) // 2, cy - (b[3] - b[1]) // 2), name, font=f, fill=A.INK)
+        what = 'game name (no logo found)'
+    out = os.path.join(tmp, 'designed-cover.png')
+    im.save(out)
+    print(f'opener: designed cover: {what} on the house ground', flush=True)
+    return out
 
 
 def build(job, upath, video, resolved=None):
@@ -724,16 +805,24 @@ def build(job, upath, video, resolved=None):
                 picks.append((n, [art, None, secs, focus], focus, mean, spread, v, art, ww))
             if any(p[0] >= 200 and p[5]['ok'] for p in picks):
                 print('opener: no frame passes the cover rules; the official key art is the cover', flush=True)
-            else:                                   # never a failing cover (Mohammad, 6 Dec 2026): the render stops
-                why = sorted({w for p in picks for w in p[5]['why']})[:8]
-                raise CoverFail('cover: no frame of the footage and no official key art passes the cover rules ('
-                                + '; '.join(why) + '); add the key art or a footage file with a face toward the camera')
+                print('opener: cover fallback: key art', flush=True)
+                job['cover_fallback'] = 'key art'
+            else:                                   # never a stop (Mohammad, 6 Dec 2026 evening): the designed cover,
+                why = sorted({w for p in picks for w in p[5]['why']})[:8]   # the official logo on the house ground
+                print('opener: no frame and no key art passes the cover rules (' + '; '.join(why) + ')', flush=True)
+                art = designed_cover(job, upath, box, tmp)
+                mean, spread = frame_score(art, box)
+                v = {'ok': True, 'why': [], 'subject': 'design', 'score': 0.0, 'sharp': 12, 'rules_ok': True,
+                     'note': 'designed cover', 'motion': (False, 0.0, 'designed cover')}
+                picks = [p for p in picks if p[0] < 200] + [(299, [art, None, secs, 0.5], 0.5, mean, spread, v, art, 1.0)]
+                print('opener: cover fallback: designed', flush=True)
+                job['cover_fallback'] = 'designed'
         if split:
             n, sh, focus, mean, spread, v, full, ww = split
         else:
             n, sh, focus, mean, spread, v, full, ww = max(
                 [p for p in picks if p[0] < 200] if any(p[5]['ok'] and p[0] < 200 for p in picks) else
-                [p for p in picks if p[0] >= 200] or picks, key=rank)
+                [p for p in picks if p[0] >= 200 and p[5]['ok']] or [p for p in picks if p[0] >= 200] or picks, key=rank)
         print(f'opener: hook contrast: luma {mean:.0f}, spread {spread:.0f} behind the text', flush=True)
         i = n
         if v['ok'] and sh[1] is None:              # rule 6: a clean still is remembered for the game

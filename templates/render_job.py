@@ -857,8 +857,6 @@ def designed_opener(job, video):
         job['jingle'] = OP.flavour(job)
         note = OP.build(job, C.U, video, [s for s in job.get('shots') or [] if isinstance(s, (list, tuple))])
         print(f'render_job: opener: {note}', flush=True)
-    except OP.CoverFail as e:                   # a cover that fails the rules never goes out (Mohammad, 6 Dec 2026)
-        raise SystemExit(f'render_job: {e}')
     except Exception as e:                      # noqa: BLE001
         print(f'render_job: opener not joined: {type(e).__name__}: {e}', flush=True)
     if job.get('voice_open'):                   # Mohammad's voice as the opening sound (5 Dec 2026, D)
@@ -3253,6 +3251,9 @@ def run(job, draft=False):
         OP.cover_hook(job)                      # never guarded: a cover hook cut or unfitting stops the Reel (5 Dec 2026)
         note = SG_.guarded('opener', OP.build, job, C.U, video, shot_list)
         print(f'render_job: opener: {note or "not joined (see warnings)"}', flush=True)
+        if job.get('cover_fallback'):            # each fallback cover is counted (Mohammad, 6 Dec 2026 evening)
+            _times_note(job, 'cover_fallback', job['cover_fallback'])
+            print(f"render_job: cover fallback: {job['cover_fallback']}", flush=True)
     if job.get('voice_open') and not draft:     # Mohammad's voice as the opening sound (5 Dec 2026, D)
         import voiceopen as VO
         VO.apply(job, video, C.U, ROOT)
