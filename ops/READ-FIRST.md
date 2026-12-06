@@ -120,6 +120,47 @@ The voice is master: the take is never cut, paused or stretched; the picture and
 templates/voicecheck.py on the final file and write its three results on the board before scheduling. Every image fits the
 story; the cover names the subject. Detail: STYLE.md "Voiced Reels: the voice is master".
 
+## 4e. Narrated news Reels, standing format (Mohammad, 6 Dec 2026)
+1. What gets a voice: the top stories only, at most 7 narrated Reels per Dubai day, picked by news value (big stories
+   first, then the top of Production 2's ranked list), placed in prime time where possible. Small items, roundups and
+   quick posts stay text only. Breaking news never waits for a voice: it posts as text first.
+2. Voice: the ElevenLabs connector, creative_generate_speech, voice HMIDA (voice_id JjTirzdD7T3GMLkwdd3a), model eleven_v4,
+   generations_count 1. Never retry or repeat a generation: it spends credits. Connector missing or the take failed: the
+   Reel goes out as a normal text Reel, and one line on the desk board says so.
+3. Budget: 131,000 credits a month, about 600 per Reel (a 320-character take costs about 320). Before the first narrated
+   Reel of each Dubai day, read account_get_usage once and write "voice credits left: N" on the board. Fewer than 5,000
+   left: stop narrating for the month and write that on the board. Each narration under 350 characters
+   (`python3 templates/narrate.py check "<script>"`).
+4. Script: the story's lines as one spoken paragraph, plain news Arabic, verb first or the subject followed at once by its
+   verb; game names in English as written, companies in Arabic only in the spoken text (كابكوم, not the bracket); numbers
+   and dates as they are spoken (العاشر من ديسمبر، ألفين وسبعة وعشرين). The grammar stage runs on it before the take is
+   generated, like any Arabic text. No ElevenLabs line anywhere (paid plan; Mohammad, 6 Dec 2026).
+5. Build: the voice is the master (STYLE.md "Voiced Reels: the voice is master").
+   a. One unbroken take, never cut, paused, stretched or re-ordered; the Reel length is set from the audio.
+   b. Captions are the narration in full phrases, timed from the audio's own word times, in the script's exact wording
+      (digits on screen where the voice says the number; a company may take its Latin bracket on screen).
+   c. Every shot fits the sentence spoken over it; the cover (first shot) names the story's subject (the game's title
+      card, the event's logo); nothing graphic.
+   d. The footage sound runs ducked under the voice for the whole read (one music-led stretch; our bed only when the
+      footage has no usable sound).
+   e. Three checks before scheduling (`python3 templates/voicecheck.py <final.mp4> <take.mp3> <job.json>`): the take is
+      carried whole (within 0.05 s), each caption within 0.3 s of its first spoken word, the last word ends before the
+      end card. A failed check is fixed by re-timing picture or captions, never the audio. Results on the board.
+   How, in a job (templates/narrate.py; the server does the timing):
+   - the take: save the connector's mp3 to `live/<date>/voice/<name>.mp3` and list it in "footage" as
+     {"file", "repo", "kind": "voice"};
+   - "narration": {"file", "phrases" (the caption phrases in order, one "\n" at most), "words" (the connector's
+     generations[].words as [start, end, word]; without them the server transcribes the take), "fact_at" [k, m]
+     (optional: the fact row from phrase k to m), "beats": [{"phrases": [i, ...], "shots": [[file, start, focus], ...]},
+     ...] (every phrase in one beat, in order; each beat's seconds split over its shots, cuts in the pauses)};
+   - "track" [trailer, start] for the ducked footage sound (with "sfx_ok" naming the stretch) or "track": "bed" with
+     "bed_reason"; "strip" for the fact row; "credits" per shot; no "lines", no "hook", no opener.
+   The server writes voice_master, voice_open, captions and the shot lengths from the take; `narrate.py expand <job>
+   <take.mp3>` shows the same result in a session before the job is committed. Exemplar:
+   jobs/done/resident-evil-veronica-game-awards-narrated.json.
+6. Labels and records: every narrated Reel takes the Publer label "sound:voiced" (in place of sound:trailer or
+   sound:bed), and a line in the format ledger (`python3 templates/formats.py add <name> <template> house --voiced`), so views can be compared with text Reels at the Tuesday audit.
+
 ## 5. Never
 - Clone dxb-assets in full (33 GB), or run `git log --stat`, `-p` or blame (each pulls media blobs).
 - Post without the ledger and Publer check, or past a hold, a deadline answer, or the gate.

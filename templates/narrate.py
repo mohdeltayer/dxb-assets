@@ -10,6 +10,9 @@ Job keys (the session writes these; the server fills the rest):
       "beats": [{"phrases": [0, 1], "shots": [[file, start, focus], ...]}, ...],   # optional: which shots sit under
                                                          # which phrases; every phrase in exactly one beat, in order
       "fact_at": [k, m],                                 # optional: the fact row shows from phrase k to the end of m
+      "words": [[start, end, word], ...],                # optional: the take's own word times as the ElevenLabs
+                                                         # connector returns them (generations[].words); used in
+                                                         # place of the transcriber
       "duck_db": 12, "lead": 0.5, "tail": 1.0            # optional
   }
 What expand() writes: "voice_master" {file, lead, tail, take_secs, last_word_end, fact_at}, "voice_open" {file, duck_db,
@@ -114,7 +117,7 @@ def snap(starts, take):
     return out
 
 
-def phrase_times(phrases, take):
+def phrase_times(phrases, take, given=None):
     """[(start, end)] per phrase in take seconds, and the last word's end. Each phrase starts at its first word and runs
     to the next phrase's start; the last runs to the last word's end."""
     toks, owner = [], []
@@ -123,7 +126,7 @@ def phrase_times(phrases, take):
             if norm(w):
                 toks.append(norm(w))
                 owner.append(i)
-    words = heard(take)
+    words = [(float(a), float(b), str(w)) for a, b, w in given] if given else heard(take)
     a0, b0 = span(take)
     starts = [None] * len(phrases)
     last_end = b0
@@ -154,7 +157,8 @@ def phrase_times(phrases, take):
         for k in range(i + 1, j):
             acc += (sj - si) * chars[k - 1] / tot
             starts[k] = round(acc, 2)
-    starts = snap(starts, take)
+    if not given:                               # ElevenLabs' own word times are exact; the transcriber's run early
+        starts = snap(starts, take)
     for k in range(1, len(starts)):             # strictly increasing
         if starts[k] <= starts[k - 1]:
             starts[k] = starts[k - 1] + 0.4
@@ -168,7 +172,7 @@ def expand(job, take):
     phrases = [str(p) for p in n['phrases']]
     lead, tail = float(n.get('lead', LEAD)), float(n.get('tail', TAIL))
     take_secs = round(_dur(take), 3)
-    times, last_end = phrase_times(phrases, take)
+    times, last_end = phrase_times(phrases, take, n.get('words'))
     job['captions'] = [[a, b, p] for (a, b), p in zip(times, phrases)]
     vm = {'file': n['file'], 'lead': lead, 'tail': tail, 'take_secs': take_secs, 'last_word_end': last_end}
     if n.get('fact_at'):
@@ -188,7 +192,7 @@ def expand(job, take):
         for bi, beat in enumerate(n['beats']):
             ps = beat['phrases']
             a = 0.0 if bi == 0 else lead + times[ps[0]][0]
-            b = total if bi == len(n['beats']) - 1 else lead + times[n['beats'][bi + 1]['phrases'][0]][0]
+            b = total if bi == len(n['beats']) - 1 else lead + times[n['beats'][bi + 1]['phrases'][0]][0] - 0.12   # cut in the pause
             sh = beat['shots']
             per = (b - a) / len(sh)
             for s in sh:

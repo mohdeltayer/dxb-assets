@@ -192,7 +192,7 @@ SKINS = ['house', 'scifi', 'fantasy']
 SKINS_LATER = ['military', 'horror', 'anime', 'retro', 'sports', 'cosy']
 
 
-def add(name, fmt, skin=None, bank=None):
+def add(name, fmt, skin=None, bank=None, voiced=None):
     if fmt not in FORMATS:
         raise ValueError(f'{fmt}: not a format ({", ".join(FORMATS)})')
     if skin is not None and skin not in SKINS:
@@ -206,6 +206,7 @@ def add(name, fmt, skin=None, bank=None):
     bk = old.get('bank') if bank is None else bank   # a bank piece (newsroom/evergreen.md); the Tuesday audit counts them
     led.append({'name': name, 'format': fmt, 'at': at, **({'skin': sk} if sk else {}),
                 **({'bank': True} if bk else {}),
+                **({'sound': 'voiced'} if (voiced or old.get('sound') == 'voiced') else {}),   # narrated Reel (6 Dec 2026)
                 **({'views': old['views']} if 'views' in old else {})})
     json.dump(led[-200:], open(LEDGER, 'w'), indent=1)
 
@@ -318,10 +319,11 @@ def family(fmt):
 
 if __name__ == '__main__':
     a = sys.argv[1:]
-    if a[:1] == ['add']:                           # python3 formats.py add <reel name> <fmt> [skin] [--bank]
+    if a[:1] == ['add']:                           # python3 formats.py add <reel name> <fmt> [skin] [--bank] [--voiced]
         bank = '--bank' in a                       # a bank piece (adv-20261108-numbers-cards-grid item 4, 9 Nov 2026)
-        a = [x for x in a if x != '--bank']
-        add(a[1], a[2], a[3] if len(a) > 3 else None, bank=bank or None); print('ok')
+        voiced = '--voiced' in a                   # a narrated Reel (Mohammad, 6 Dec 2026): compared with text Reels weekly
+        a = [x for x in a if x not in ('--bank', '--voiced')]
+        add(a[1], a[2], a[3] if len(a) > 3 else None, bank=bank or None, voiced=voiced or None); print('ok')
     elif a[:1] == ['bank']:                        # python3 formats.py bank [days]: bank pieces in the ledger, per week
         import datetime
         since = (datetime.datetime.utcnow() - datetime.timedelta(days=float(a[1]) if len(a) > 1 else 7)).strftime('%Y-%m-%dT%H:%MZ')
