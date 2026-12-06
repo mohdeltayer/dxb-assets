@@ -683,6 +683,11 @@ def story_blocks(job):
 
 
 def place(job):
+    vm = job.get('voice_master')
+    if vm and job.get('captions'):              # the voice is master (Mohammad, 6 Dec 2026): each caption at its own words'
+        lead = float(vm.get('lead', 0.5))       # time in the take, shifted by the lead before the first word
+        caps = [(str(t), lead + float(a), lead + float(b), dict(kw[0]) if kw else {}) for a, b, t, *kw in job['captions']]
+        return lambda starts, end: [(t, a, min(b, end), kw) for t, a, b, kw in caps]
     return reel.by_shot([(a, b, [tuple(x) if isinstance(x, list) else x for x in texts]) for a, b, texts in job['lines']],
                         first=0.0 if job.get('layout') == 'showcase' else 3.6)
 
@@ -878,7 +883,7 @@ def default_layout(job):
     takes the layout."""
     if not isinstance(job, dict):
         return False
-    if not job.get('opener'):
+    if not job.get('opener') and not job.get('voice_master'):   # a voiced Reel opens on its first shot: the voice is master
         job['opener'] = {'auto': True}           # every Reel opens on the opening card, the cover (2 Dec 2026)
     if job.get('new_layout') is False or not job.get('shots') or designed(job):
         return False
@@ -893,7 +898,7 @@ def default_layout(job):
     job['showcase_bg'] = 'blur'                  # a blurred copy of the clip behind the window (Mohammad, 3 Dec 2026)
     job['showcase_rows'] = 3
     job['showcase_fit'] = 'hero'                 # the trailer edge to edge, cropped toward 5:4 (Mohammad, 5 Dec 2026)
-    if job.get('spoken'):
+    if job.get('spoken') and not job.get('voice_master'):
         job['story_blocks'] = True
     job['head_size'] = reel.SHOW_HEAD            # one fixed header size on every Reel (Mohammad, 4 Dec 2026)
     if job.get('skin') not in (None, 'house'):   # one look (Mohammad, 4 Dec 2026 evening): the header is drawn the same
@@ -3082,7 +3087,10 @@ def run(job, draft=False):
         import opener as OP_
         job['jingle'] = job['sound'] = OP_.flavour(job)
         print(f"render_job: jingle: {job['jingle']} (opening card, bed and end card)", flush=True)
-    if SG_.soft(job) and job.get('kind') not in ('breaking', 'famitsu'):
+    VM = bool(job.get('voice_master'))         # voiced Reel: the picture is timed to the voice, no shot is moved
+    if VM:
+        print('render_job: voice master: shots, captions and the fact row are placed as written; nothing moves them', flush=True)
+    if SG_.soft(job) and job.get('kind') not in ('breaking', 'famitsu') and not VM:
         SG_.guarded('game footage', game_footage, job)   # each game named gets its own footage (4 Dec 2026, point 4)
     for item in job.get('footage', []):
         fetch(item)
@@ -3099,19 +3107,20 @@ def run(job, draft=False):
         B_.scan_new(job, C.U, SG_.warn)
     except Exception as e:                      # noqa: BLE001  never a hold
         SG_.warn('blocked scan', f'{type(e).__name__}: {e}')
-    if job.get('kind') not in ('famitsu',):
+    if job.get('kind') not in ('famitsu',) and not VM:
         SG_.guarded('trailer news', trailer_news, job)   # the new trailer, never old footage as the new one (28 Nov 2026)
-    t_shots = scan(job)                         # auto shots, track, shot gate: capped, on 720p proxies (20 Nov 2026)
-    if SG_.soft(job):
+    t_shots = scan(job) if not VM else time.time()   # auto shots, track, shot gate: capped, on 720p proxies (20 Nov 2026)
+    if SG_.soft(job) and not VM:
         respread(job)                           # never the same moment twice (20 Nov 2026, Ace Combat 8: 12 shots at 3.07 s)
-    if SG_.soft(job) and job.get('kind') not in ('breaking', 'famitsu'):
+    if SG_.soft(job) and job.get('kind') not in ('breaking', 'famitsu') and not VM:
         SG_.guarded('game shots', game_shots, job)   # each block over the game it names (4 Dec 2026, point 4)
-    if not draft and job.get('kind') not in ('breaking',) and profile_of(job) != 'breaking':
+    if not draft and job.get('kind') not in ('breaking',) and profile_of(job) != 'breaking' and not VM:
         SG_.guarded('frames', frame_pick, job)  # image and scene selection on every shot (Mohammad, 3 Dec 2026)
     if job.get('showcase_fit') == 'hero' and job.get('kind') not in ('breaking', 'famitsu'):
-        SG_.guarded('hero opening', hero_first, job)   # the body opens on the hero shot, sharp (Mohammad, 5 Dec 2026)
+        if not VM:
+            SG_.guarded('hero opening', hero_first, job)   # the body opens on the hero shot, sharp (Mohammad, 5 Dec 2026)
         SG_.guarded('hero crop', hero_crop, job)   # crop toward 5:4 around the subject, else full-width 16:9 (5 Dec 2026)
-    if SG_.soft(job) and job.get('kind') not in ('breaking', 'famitsu') and profile_of(job) != 'breaking':
+    if SG_.soft(job) and job.get('kind') not in ('breaking', 'famitsu') and profile_of(job) != 'breaking' and not VM:
         SG_.guarded('hook', hook_pick, job)     # story first, then a new cover (Mohammad, 23 Nov 2026)
         track_from_first_shot(job)
     SG_.guarded('shot rules', shot_rules, job)   # shot matches line, nothing intimate beyond a kiss (27 Nov 2026)
@@ -3125,10 +3134,10 @@ def run(job, draft=False):
                 json.dump(ve, open(os.path.join(os.environ['RUNNER_TEMP'], 'cover.json'), 'w'), ensure_ascii=False)
         except Exception as e:                  # noqa: BLE001  a ledger never holds a Reel
             print(f'render_job: cover ledger entry not written: {e}', flush=True)
-    if job.get('kind') != 'breaking' and profile_of(job) != 'breaking':
+    if job.get('kind') != 'breaking' and profile_of(job) != 'breaking' and not VM:
         SG_.guarded('tries', tries_ladder, job)         # three renders that did not get through: 16:9 (20 Nov 2026)
         SG_.guarded('content', content_ladder, job)     # the 16:9 fallback for burnt-in text (20 Nov 2026)
-    if SG_.soft(job) and job.get('kind') != 'breaking':
+    if SG_.soft(job) and job.get('kind') != 'breaking' and not VM:
         SG_.guarded('reading fix', SG_.fix_reading, job, _starts, place, reel.read_secs)   # text ladder: extend the Reel
         if job.get('lines') and job.get('shots'):
             st_r, end_r = _starts(job)
@@ -3143,7 +3152,7 @@ def run(job, draft=False):
         import designpass as DP
         DP_apart = DP.apart_spec(dp_plan, DP_folder)
     tup = lambda v: v if v is None or isinstance(v, str) else tuple(tuple(x) if isinstance(x, list) else x for x in v)
-    if job.get('story_blocks'):                 # new default layout: whole-sentence blocks under the 16:9 picture (1 Dec 2026)
+    if job.get('story_blocks') and not VM:      # new default layout: whole-sentence blocks under the 16:9 picture (1 Dec 2026)
         story_blocks(job)
     SG_.guarded('inside the file', clamp_shots, job)   # no shot runs past its file's end (Wolverine, 4 Dec 2026)
     style = look(job)
@@ -3177,7 +3186,9 @@ def run(job, draft=False):
                      reveal=job.get('reveal'),   # word-by-word reveal on the key line (story-beat twist, 28 Oct 2026)
                      page=page_moves(job, _starts(job)[0]) if job.get('page_motion') else None,   # storybook (B8)
                      showcase=showcase_of(job), showcase_fit=job.get('showcase_fit'), showcase_bg=job.get('showcase_bg', 'blur'),   # trailer at its own width between the bands (9 Nov 2026)
-                     showcase_rows=int(job.get('showcase_rows') or 2))   # 3: whole-sentence story blocks (1 Dec 2026)
+                     showcase_rows=int(job.get('showcase_rows') or 2),   # 3: whole-sentence story blocks (1 Dec 2026)
+                     facts_at=(tuple(float(job['voice_master'].get('lead', 0.5)) + float(x) for x in job['voice_master']['fact_at'])
+                               if VM and job['voice_master'].get('fact_at') else None))   # 3: whole-sentence story blocks (1 Dec 2026)
     finally:
         if new_layout:
             reel.HEAD_TOP = keep_top
