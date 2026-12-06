@@ -775,6 +775,53 @@ def split_problems(probs):
     return hard, soft
 
 
+TRAILER_WORDS = re.compile(r'(عرض(?:ًا)? (لعب|رسمي|جديد|الإطلاق|دعائي|القصة|الكشف|أول|سينمائي|اللعب)|العرض (الرسمي|الجديد|الأول|الدعائي|السينمائي)|تريلر|إعلان دعائي)')   # «عرض» alone is also a sale
+APOLOGY = re.compile(r'(وليست من عرض|ليست من عرض|ليست من العرض|من عرض سابق|من عرض رسمي سابق|من عروض سابقة|من عروض رسمية سابقة)')
+
+
+def trailer_news(slip):
+    """True for a story whose news is a trailer or a gameplay video: "trailer_news" in the slip, else the headline names
+    a trailer (عرض، العرض، تريلر)."""
+    if 'trailer_news' in slip:
+        return bool(slip['trailer_news'])
+    return bool(TRAILER_WORDS.search(str(slip.get('headline') or '').replace('\n', ' ')))
+
+
+def trailer_problem(slip):
+    """Trailer news shows that trailer (Mohammad, 26 Oct and 6 Dec 2026). The caption never apologises for the footage:
+    a text that says the shots are from an older trailer is refused; the story waits for the trailer, or goes out on
+    the game's key art with motion ("footage_kind": "keyart")."""
+    if not trailer_news(slip):
+        return None
+    for f in ('spoken', 'instagram', 'x', 'threads', 'reel_x', 'reel_threads', 'credit'):
+        m = APOLOGY.search(str(slip.get(f) or ''))
+        if m:
+            return (f'trailer news: {f} says the footage is not the trailer («{m.group(0)}»). Trailer news shows that '
+                    'trailer: fetch it, or the story waits, or it is built as a full job (not a slip) on the official key '
+                    'art with motion; the caption never apologises for the footage')
+    return None
+
+
+def trailer_footage_problem(slip, cand):
+    """Trailer news on a video whose name does not carry the story's own name (Hudson on the "DMon Hero Trailer") is
+    stand-in footage: refused. Key art with motion is the way out ("footage_kind": "keyart")."""
+    if not trailer_news(slip) or slip.get('footage_kind') == 'keyart':
+        return None
+    try:
+        import publercheck as PC
+        terms = PC.topic_terms(' '.join(str(slip.get(k) or '') for k in ('headline', 'hook', 'x')), slip.get('game'))
+    except Exception:                               # noqa: BLE001
+        return None
+    nm = str(cand.get('name') or '').lower()
+    if terms and not any(t in nm for t in terms):
+        return (f'trailer news: the footage found is «{cand.get("name")}», not the trailer the story is about '
+                f'({", ".join(sorted(terms))}). Trailer news shows that trailer: an official copy (publisher, Steam, '
+                'press site, the platform store), or the story waits, or it is built as a full job (not a slip) on the '
+                'official key art with motion')
+    return None
+
+
+
 def build(slip, lane='live', resolve=True, root=ROOT, now=None):
     """Writes the story file and the job; returns the result {state, problems, flags, job, story, footage}."""
     res = {'id': slip.get('id'), 'state': 'failed', 'problems': [], 'flags': [], 'at': dt.datetime.now(UTC).strftime('%Y-%m-%dT%H:%M:%SZ')}
@@ -791,26 +838,37 @@ def build(slip, lane='live', resolve=True, root=ROOT, now=None):
     if hk and any(gm) and not any(g and g in hk.lower() for g in gm):   # the card shows the hook as supplied (3 Dec 2026)
         res['flags'].append('warning: the hook does not name the game; the opening card shows it exactly as written')
     name = _name(slip)
-    # Publer is the source of truth (Mohammad, 23 Nov 2026): before preparing, the same story or the same game and news
-    # already scheduled or published in the last 48 hours stops the slip (the repository's own record of Publer here; the
-    # session checks Publer itself through the connector before writing the slip). "repeat_ok" waives it with a reason.
-    if not slip.get('repeat_ok') and lane == 'live':
+    # Publer is the source of truth (Mohammad, 23 Nov 2026), checked by game and topic, never by story name (Overwatch
+    # Hudson, 6 Dec 2026: one Reel posted at 10:51 and 13:00 Dubai under two story names). A live slip needs the session's
+    # passing gate row (publercheck.py gate <id> --stage build, on a fresh connector read of the scheduled posts and the
+    # last 2 days of published ones), and the repository's logs plus that read's snapshot are checked again here. A story
+    # already live is never built for a second post; the same game and topic stops unless "update": {"new": "..."}.
+    if lane == 'live':
+        import publercheck as PC
+        upd = slip.get('update') or ({'new': slip['repeat_ok']} if slip.get('repeat_ok') else None)
+        why = PC.require(slip.get('id'), 'build', now)
+        if why:
+            res['problems'].append(why)
+            return res
         try:
-            import publercheck as PC
-            posts = [p for p in PC.from_logs(now) if p.get('story') != slip.get('id')]
-            same = [p for p in PC.from_logs(now) if p.get('story') == slip.get('id')]
-            act, line = PC.verdict(slip.get('id'), name, slip.get('game'), slip.get('instagram') or slip.get('x') or '', posts)
-            if same:
-                res['problems'].append(f'already in Publer: this story was submitted ({same[0]["state"]}, {same[0]["at"]}); '
-                                       'skip it and note it on the board (a newer version replaces it only while the first '
-                                       'has not posted: Production 2 swaps it in Publer)')
+            logs = PC.from_logs(now) + PC.snapshot_posts(now)
+            same = [p for p in logs if p.get('story') == slip.get('id')]
+            posts = [p for p in logs if p.get('story') != slip.get('id')]
+            act, line = PC.verdict(slip.get('id'), name, slip.get('game'), slip.get('instagram') or slip.get('x') or '',
+                                   posts, update=upd)
+            if same and same[0].get('state') == 'published':
+                act, line = 'offer', f'already live ({same[0]["at"]}): offer the rebuild on the desk board; it posts only on Mohammad\'s word'
+            if act in ('stop', 'offer'):
+                res['problems'].append(line.replace('publer check', 'already in Publer') + ' (note it on the board)')
                 return res
-            if act == 'stop':
-                res['problems'].append(line.replace('publer check', 'already in Publer') + ' (note it on the board; '
-                                       '"repeat_ok": "<reason>" when it is real new news on the same game)')
-                return res
+            if act == 'update':
+                res['flags'].append(line)
         except Exception as e:                      # noqa: BLE001  the check never breaks the lane
             res['flags'].append(f'publer check not run: {type(e).__name__}: {e}')
+    tp = trailer_problem(slip)                      # trailer news shows that trailer (26 Oct 2026; Hudson, 6 Dec 2026)
+    if tp:
+        res['problems'].append(tp)
+        return res
     if resolve:
         try:
             import footage as FT
@@ -829,6 +887,10 @@ def build(slip, lane='live', resolve=True, root=ROOT, now=None):
             res['problems'].append(f'footage: {e} ({slip["footage"]}; {r.get("error") or str(len(cands)) + " found"})')
             return res
         foot = dict(c['job'])
+        tf = trailer_footage_problem(slip, c)
+        if tf:
+            res['problems'].append(tf)
+            return res
         # the resolver's other clean videos ride along: autoshots takes from them once the first runs out of clean
         # stretches (Black Mesa, 17 Nov: 15 shots asked of a trailer with 15 clean stretches)
         spare = [dict(x['job']) for x in cands if x is not c and x.get('job') and x.get('decode_clean') is not False]

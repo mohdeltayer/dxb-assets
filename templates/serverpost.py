@@ -399,7 +399,7 @@ def quick_slot(sid, publer=None):
         import publercheck as PC
         for p in publer:
             n = PC.norm_post(p)
-            if 'kind:quick' in n['labels'] and f'story:{base}' in n['labels']:
+            if 'kind:quick' in n['labels'] and any(PC.story_key(l) == base for l in n['labels'] if l.startswith('story:')):
                 xs.append(t(n['at']))
     xs = [x for x in xs if x]
     return min(xs) if xs else None
@@ -474,7 +474,9 @@ def publer_schedule_quick(key, ctx, card, texts, labels, slot):
 def quick_labels(story, base):
     g = story.get('genre')
     g = g[0] if isinstance(g, list) and g else g
-    return ['kind:quick', 'tpl:quick', 'skin:house'] + ([f'genre:{g}'] if g else []) + [f'story:{base}']
+    sid = story.get('id') or ''                 # one story label, with its date (naming rule, 6 Dec 2026)
+    return ['kind:quick', 'tpl:quick', 'skin:house'] + ([f'genre:{g}'] if g else []) + \
+        [f'story:{sid}' if re.match(r'^\d{4}-\d{2}-\d{2}-', str(sid)) else f'story:{base}']
 
 
 def quick_sweep(now=None, dry=False, key=None, ctx=None, posts=None):
@@ -544,10 +546,13 @@ def labels_for(job, story, qc):
     out = [f'kind:{kind}', f'tpl:{tpl}', f'skin:{job.get("skin") or "house"}', f'sound:{snd}']
     if g:
         out.append(f'genre:{g}')
-    base = re.sub(r'-reel-v\d+\.mp4$', '', os.path.basename(str(job.get('out') or ''))) or \
-        re.sub(r'^\d{4}-\d{2}-\d{2}-', '', str(story.get('id') or ''))
-    if base:
-        out.append(f'story:{base}')             # Publer is the source of truth (23 Nov): the story id rides on every post
+    sid = str(story.get('id') or job.get('story') or '')
+    if re.match(r'^\d{4}-\d{2}-\d{2}-', sid):     # one story label: the story id with its date (naming rule, 6 Dec 2026;
+        out.append(f'story:{sid}')              # Overwatch Hudson went out twice under story:<id> and story:<job name>)
+    else:
+        base = re.sub(r'-reel-v\d+\.mp4$', '', os.path.basename(str(job.get('out') or '')))
+        if base:
+            out.append(f'story:{base}')         # an older story without the date keeps its old label
     return out
 
 

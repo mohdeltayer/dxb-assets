@@ -150,6 +150,9 @@ def main(argv):
     opt = lambda k, d=None: argv[argv.index(k) + 1] if k in argv else d
     if not re.match(r'^[a-z0-9][a-z0-9-]{2,120}$', name):
         raise SystemExit('t0make: name in lowercase letters, digits and dashes')
+    sid = opt('--story') if '--story' in argv else None
+    if sid and not re.match(r'^20\d\d-\d\d-\d\d-[a-z0-9][a-z0-9-]{2,100}$', sid):   # one naming rule (6 Dec 2026)
+        raise SystemExit(f't0make: --story {sid!r}: the story id is YYYY-MM-DD-<slug>; it is the Publer label story:<id>')
     for k in ('--story', '--source', '--trailer'):
         if k not in argv:
             raise SystemExit(f't0make: {k} is required')

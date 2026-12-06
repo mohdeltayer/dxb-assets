@@ -722,7 +722,21 @@ def names_to_review(folder='newsroom/slips', now=None, days=3):
     return out
 
 
-def serverpost_items(now, path=None):
+def _in_publer(base, story, posts):
+    """The Publer post group carrying this story's label, with or without its date prefix (Overwatch Hudson, 6 Dec 2026:
+    a 'ready' row whose Reel was already in Publer under the slip's story id was taken for a missing post)."""
+    import re as _re
+    keys = {_re.sub(r'^\d{4}-\d{2}-\d{2}-', '', str(x or '')) for x in (base, story) if x}
+    for p in posts or []:
+        for l in p.get('labels') or ():
+            if str(l).startswith('story:'):
+                k = _re.sub(r'^\d{4}-\d{2}-\d{2}-', '', str(l)[6:])
+                if any(k == x or k.startswith(x + '-') or x.startswith(k + '-') for x in keys if x):
+                    return p
+    return None
+
+
+def serverpost_items(now, path=None, posts=None):
     """The server's publish step (templates/serverpost.py, Mohammad 23 Nov 2026): a Reel written 'ready' (no posting key
     on the server yet) or 'held' is an alarm; 'no director verdict' and a fix render are notes. (alarms, notes)"""
     try:
@@ -750,11 +764,20 @@ def serverpost_items(now, path=None):
     for r in rows:
         st, base = r.get('state'), r.get('base') or r.get('story')
         slot = ' at %s' % dub(t(r['slot'])) if r.get('slot') else ''
-        if st == 'ready':
+        if st == 'ready' and _in_publer(base, r.get('story'), posts):
+            hit = _in_publer(base, r.get('story'), posts)
+            notes.append({'key': 'serverpost|inpubler|' + base, 'kind': 'serverpost in Publer',
+                          'line': '%s is already in Publer (%s %s): do not schedule it again; record it with '
+                                  'serverpost.py scheduled <story> --slot <ISO>' % (base, hit.get('state'), dub(t(hit['at']))
+                                                                                    if hit.get('at') else '?'),
+                          'clears': 'serverpost.py scheduled <story> --slot <ISO>'})
+        elif st == 'ready':
             nets = r.get('networks') or {}
             where = ('; '.join('%s %s' % (p, dub(t(x))) for p, x in nets.items()) if nets else 'Instagram, X and Threads')
             alarms.append({'key': 'serverpost|ready|' + base, 'kind': 'serverpost-ready',
-                           'line': 'schedule %s%s through the Publer connector: %s (texts and labels in the story file; %s%s)'
+                           'line': 'schedule %s%s through the Publer connector: %s (texts and labels in the story file; %s%s); '
+                                   'first run publercheck.py gate <story> --stage schedule on a fresh read of the scheduled '
+                                   'posts and 2 days of published ones: a stop or offer means it is already there'
                                    % (base, slot, where, r.get('note') or '', ('; ' + r['split']) if r.get('split') else ''),
                            'clears': 'serverpost.py scheduled <story> --slot <ISO> after the submit reads complete'})
         elif st == 'held':
@@ -779,7 +802,7 @@ def build(board, now, posts, orders=None, mirror=None, digest=None, server=None,
     # the bed streak and the render-count alarm are dropped (the templates never refuse, sound falls back on its own)
     alarms = gap_alarm(posts, now)
     notes = hop_alarms(board, now, posts, mirror, server, history, server_at) + incomplete_alarms(unfin)
-    sp_alarms, sp_notes = serverpost_items(now)
+    sp_alarms, sp_notes = serverpost_items(now, posts=posts)
     alarms = alarms + sp_alarms
     notes = notes + sp_notes
     hand = open_handoffs(board, now)

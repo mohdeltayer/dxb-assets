@@ -163,6 +163,30 @@ story; the cover names the subject. Detail: STYLE.md "Voiced Reels: the voice is
 6. Labels and records: every narrated Reel takes the Publer label "sound:voiced" (in place of sound:trailer or
    sound:bed), and a line in the format ledger (`python3 templates/formats.py add <name> <template> house --voiced`), so views can be compared with text Reels at the Tuesday audit.
 
+## 4f. One story, one post: the Publer gate (Mohammad, 6 Dec 2026, after Overwatch Hudson went out twice)
+Case: one Production 2 job posted on all three platforms at 10:51 and 13:00 Dubai, labelled
+story:2026-12-06-overwatch-hudson-gameplay-trailer-season-6-dec-8 and story:overwatch-hudson-gameplay-trailer-season-6.
+1. The duplicate check matches by game and topic, never by story name: `templates/publercheck.py gate <story id> --stage
+   build` before any build, and `--stage schedule` again right before every submit, each on a fresh connector read saved
+   as JSON: the scheduled posts AND the published posts of the last 2 days, every page (`--posts <scheduled.json>
+   <published.json>`). A read that does not reach back 40 hours is refused. Same game plus the same story name
+   (Hudson, a DLC title, a person) or the same words is a match. A match stops the job, unless the job or slip says it
+   is an update and names what is new: "update": {"new": "<what is new, 4 words or more>"}.
+   Each run writes a row to newsroom/publer-gate.jsonl (commit it); slip.py refuses a live slip without a passing build
+   row of the last 2 hours, and checks the read's snapshot (newsroom/publer-48h.json) again.
+2. A story already live is never scheduled as a second post (gate verdict "offer", exit 4). A rebuild of it is offered to
+   Mohammad on the desk board, in "Questions for Mohammad", as a replacement; it goes out only on his word.
+3. One naming rule: the story id is YYYY-MM-DD-<slug> (lower case), set when the slip or job is created (slip.py, t0make
+   --story, the gate all refuse anything else), and the Publer label is story:<story id>, with the date, on every
+   platform. The job file name may stay short; the label never uses it.
+4. A work-order alarm "serverpost ready" is not proof that a post is missing: the gate (schedule) decides. The work order
+   now turns a ready row whose story is already in Publer into a note: record it with `serverpost.py scheduled`.
+5. Trailer news shows that trailer (26 Oct rule, now in code). A slip whose headline is about a trailer («عرض لعب»،
+   «العرض الرسمي»، «تريلر») is refused when its footage is another video (the Hudson Reel ran the DMon hero trailer) or when
+   any text says the shots are from an older trailer («وليست من عرض»، «من عرض سابق»). If the trailer cannot be fetched by
+   an allowed route (publisher, Steam, press site, platform store; never YouTube), the story waits, or is built as a full
+   job on the official key art with motion. The caption never apologises for the footage.
+
 ## 5. Never
 - Clone dxb-assets in full (33 GB), or run `git log --stat`, `-p` or blame (each pulls media blobs).
 - Post without the ledger and Publer check, or past a hold, a deadline answer, or the gate.

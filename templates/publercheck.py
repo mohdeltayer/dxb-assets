@@ -15,6 +15,14 @@ Matching (one function for the server, the slip lane and the sessions):
 A match on a published post stops the story (skip it, note it on the board). A match on a scheduled post: the same story
 in a newer version replaces it (rule 3: v2 replaces v1 only while v1 has not posted), anything else stops.
 
+    python3 templates/publercheck.py gate <story id> --stage build|schedule --posts <scheduled.json> <published.json>
+            [--game "<name>"] [--text "<caption>"] [--update "<what is new>"]
+        The gate (Overwatch Hudson, 6 Dec 2026): before a build and again before scheduling, the connector's scheduled
+        posts and the last 2 days of published posts (all pages) are saved as JSON and checked by game and topic, never
+        by story name. prepare/update/replace pass (exit 0); a story already live is "offer" (exit 4: never a second
+        post, offered on the desk board, out only on Mohammad's word); anything else stops (exit 1). Every run is a row
+        in newsroom/publer-gate.jsonl; slip.py refuses a live slip without a passing build row of the last 2 hours.
+    python3 templates/publercheck.py require <story id> --stage build|schedule
     python3 templates/publercheck.py posts <posts.json> --story <story id> [--game "<name>"] [--text "<caption>"]
         posts.json: the list_publer_posts results (scheduled, and published for 48 hours) saved as JSON; prints the
         verdict line for the board. Production 2 runs it on the connector's lists before preparing and before submitting.
@@ -41,6 +49,41 @@ def toks(s):
     la = set(w.lower() for w in re.findall(r'[A-Za-z][A-Za-z0-9]{2,}', s))
     nums = set(re.findall(r'\d[\d.,]*\d|\d', s))
     return (ar | la | nums) - STOP
+
+
+# Words that never make two stories "the same topic" on their own: platforms, companies, outlets, generic words.
+TOPIC_STOP = {'ps5', 'ps4', 'pc', 'xbox', 'series', 'switch', 'nintendo', 'playstation', 'steam', 'epic', 'sony', 'microsoft',
+              'the', 'and', 'for', 'new', 'game', 'games', 'awards', 'edition', 'trailer', 'season', 'update', 'blizzard',
+              'rockstar', 'capcom', 'ubisoft', 'sega', 'konami', 'bandai', 'namco', 'square', 'enix', 'activision', 'valve',
+              'ign', 'polygon', 'kotaku', 'insider', 'gaming', 'gamesradar', 'destructoid', 'eurogamer', 'push', 'gematsu',
+              'famitsu', 'automaton', 'gamespot', 'dexerto', 'tweaktown', 'everything', 'metacritic', 'opencritic',
+              'middle', 'east', 'press', 'store', 'online', 'direct', 'state', 'play', 'showcase', 'one', 'pro',
+              'electronic', 'arts', 'take', 'two', 'interactive', 'studios', 'studio', 'entertainment', 'games'}
+
+
+def topic_terms(text, game=None):
+    """The story's own names (Overwatch's Hudson, a DLC's title, a person) in Latin letters: capitalised words of 3+
+    letters in the caption that are not the game's own words, a platform, a company or an outlet. Two posts on the same
+    game that share one of these are the same topic (Overwatch Hudson, 6 Dec 2026: the same Reel posted at 10:51 and
+    13:00 Dubai under two story names)."""
+    g = set(w.lower() for w in re.findall(r'[A-Za-z0-9]+', str(game or '')))
+    s = re.sub(r'#\S+', '', str(text or ''))
+    s = re.sub(r'https?://\S+', '', s)
+    out = set()
+    for w in re.findall(r'\b[A-Z][A-Za-z0-9]{2,}', s):
+        k = w.lower()
+        if k in g or k in TOPIC_STOP:
+            continue
+        out.add(k)
+    return out
+
+
+def story_key(label_or_id):
+    """A story label or id without its 'story:' and date prefix, so «2026-12-06-overwatch-hudson-...» and
+    «overwatch-hudson-...» compare as one story (the naming rule of 6 Dec 2026 puts the date on every new one)."""
+    x = str(label_or_id or '').strip()
+    x = x[6:] if x.startswith('story:') else x
+    return re.sub(r'^\d{4}-\d{2}-\d{2}-', '', x)
 
 
 def similarity(a, b):
@@ -84,33 +127,58 @@ def norm_post(p):
 
 
 def matches(story_id, job, game, text, posts):
-    """[(kind, post)] for posts that are this story (kind 'story') or the same game and news (kind 'news')."""
+    """[(kind, post)] for posts that are this story (kind 'story') or the same game and topic (kind 'news'): the same
+    game named and either the captions share SAME_NEWS of their words or one of the story's own names (topic_terms).
+    A story is never told apart by its name alone (Overwatch Hudson, 6 Dec 2026)."""
     out = []
-    lab = f'story:{job}' if job else None
+    keys = {k for k in (story_key(story_id), story_key(job)) if k}
+    mine = topic_terms(text, game)
     for p in (norm_post(x) for x in posts or []):
-        same = (lab and lab in p['labels']) or (job and any(job_of_media(m) == job for m in p['media']))
+        pk = {story_key(l) for l in p['labels'] if l.startswith('story:')}
+        same = any(x == y or x.startswith(y + '-') or y.startswith(x + '-') for x in keys for y in pk if x and y) or \
+            bool(job and any(job_of_media(m) == job for m in p['media']))
         if same:
             out.append(('story', p))
             continue
-        if game and game_in(game, p['text']) and similarity(text, p['text']) >= SAME_NEWS:
+        if game and game_in(game, p['text']) and (similarity(text, p['text']) >= SAME_NEWS
+                                                  or mine & topic_terms(p['text'], game)):
             out.append(('news', p))
     return out
 
 
-def verdict(story_id, job, game, text, posts, version=None):
-    """(action, line): 'prepare' (nothing in Publer), 'replace' (the same story only scheduled: v2 replaces v1),
-    'stop' (published, or the same news under another story)."""
+def update_new(update):
+    """The job's or slip's declared update: {"new": "<what is new>"} (or a plain string) of 4 words or more, else None."""
+    if isinstance(update, dict):
+        update = update.get('new')
+    update = str(update or '').strip()
+    return update if len(update.split()) >= 4 else None
+
+
+def verdict(story_id, job, game, text, posts, version=None, update=None):
+    """(action, line):
+    'prepare'  nothing in Publer for this story, game and topic;
+    'update'   the same game and topic is live or scheduled, and the job declares an update that names what is new;
+    'replace'  the same story is only scheduled, not posted: the newer version replaces it (rule 3);
+    'offer'    the same story is already live: a rebuild is never scheduled as a second post; it is offered to Mohammad
+               on the desk board as a replacement and goes out only on his word (6 Dec 2026);
+    'stop'     the same game and topic under another story is live or scheduled, and no update is declared."""
     m = matches(story_id, job, game, text, posts)
     if not m:
-        return 'prepare', f'publer check: {story_id}: no scheduled or recent post of this story or news'
-    pub = [p for k, p in m if p['state'] == 'published']
+        return 'prepare', f'publer check: {story_id}: no scheduled or recent post of this story, game and topic'
+    pub_mine = [p for k, p in m if k == 'story' and p['state'] == 'published']
     other = [p for k, p in m if k == 'news']
-    if pub:
-        return 'stop', (f'publer check: {story_id}: already published ({pub[0]["network"]}, {pub[0]["at"]}); skip it, '
-                        'a newer version is not posted (rule 3)')
+    new = update_new(update)
+    if pub_mine:
+        return 'offer', (f'publer check: {story_id}: this story is already live ({pub_mine[0]["network"]}, '
+                         f'{pub_mine[0]["at"]}); a rebuild is never a second post: offer it on the desk board as a '
+                         "replacement; it goes out only on Mohammad's word")
+    if other and new:
+        return 'update', (f'publer check: {story_id}: the same game and topic is in Publer ({other[0]["network"]}, '
+                          f'{other[0]["at"]}); allowed as an update: {new}')
     if other:
-        return 'stop', (f'publer check: {story_id}: the same game and news is already scheduled ({other[0]["network"]}, '
-                        f'{other[0]["at"]}); skip it')
+        st = 'published' if any(p['state'] == 'published' for p in other) else 'scheduled'
+        return 'stop', (f'publer check: {story_id}: the same game and topic is already {st} ({other[0]["network"]}, '
+                        f'{other[0]["at"]}); skip it, or declare "update": {{"new": "<what is new>"}}')
     return 'replace', (f'publer check: {story_id}: scheduled and not posted yet ({len(m)} post(s), {m[0][1]["at"]}); the newer '
                        'version replaces it at the same time (rule 3)')
 
@@ -156,7 +224,146 @@ def from_logs(now=None, hours=WINDOW_H):
     return out
 
 
+# ------------------------------------------------------------------------------- the gate (Overwatch Hudson, 6 Dec 2026)
+GATE = os.path.join(REPO, 'newsroom', 'publer-gate.jsonl')
+SNAPSHOT = os.path.join(REPO, 'newsroom', 'publer-48h.json')
+STORY_ID = re.compile(r'^20\d\d-\d\d-\d\d-[a-z0-9][a-z0-9-]{2,100}$')
+OK = ('prepare', 'update', 'replace')
+GATE_MAX_MIN = {'build': 120, 'schedule': 30}
+MIN_SPAN_H = 40                     # the published list reaches back at least this far, or it is not a 48-hour read
+
+
+def _t(s):
+    try:
+        x = dt.datetime.fromisoformat(str(s).replace('Z', '+00:00'))
+        return x if x.tzinfo else x.replace(tzinfo=dt.timezone.utc)
+    except ValueError:
+        pass
+    m = re.match(r'\w{3}, (\w{3}) (\d+) at (\d+)(?::(\d+))? ?(AM|PM) UTC\+4', str(s or ''))
+    if not m:                                           # the connector's "Sun, Dec 6 at 10:51 AM UTC+4"
+        return None
+    mon = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'].index(m.group(1)) + 1
+    h = int(m.group(3)) % 12 + (12 if m.group(5) == 'PM' else 0)
+    now = dt.datetime.now(dt.timezone.utc)
+    y = now.year - (1 if mon > now.month + 1 else 0)
+    return dt.datetime(y, mon, int(m.group(2)), h, int(m.group(4) or 0), tzinfo=dt.timezone(dt.timedelta(hours=4))
+                       ).astimezone(dt.timezone.utc)
+
+
+def load_posts(paths):
+    out = []
+    for f in paths:
+        raw = json.load(open(f, encoding='utf-8'))
+        out += raw.get('posts', []) if isinstance(raw, dict) else raw
+    return out
+
+
+def coverage(posts, now=None):
+    """(ok, note): the list holds Publer's published posts reaching back MIN_SPAN_H hours. A read of scheduled posts
+    only, or of the last few posts, is not a check (6 Dec 2026: the 08:09Z read said "last published 07:36" and missed
+    the 10:51 Hudson posts)."""
+    now = now or dt.datetime.now(dt.timezone.utc)
+    pub = [_t(norm_post(p)['at']) for p in posts if norm_post(p)['state'] == 'published']
+    pub = [x for x in pub if x]
+    if not pub:
+        return False, 'no published posts in the list: read Publer\'s published posts for the last 2 days as well'
+    span = (now - min(pub)).total_seconds() / 3600
+    if span < MIN_SPAN_H:
+        return False, (f'the published list reaches back {span:.0f} h only: read the last 2 days of published posts '
+                       '(list_publer_posts days 2, limit 100, all pages)')
+    return True, f'{len(pub)} published posts over {span:.0f} h'
+
+
+def gate(story_id, stage, posts, game=None, text=None, update=None, now=None, write=True):
+    """The check before a build and again before scheduling. Returns (action, line). Writes one row to
+    newsroom/publer-gate.jsonl and the 48-hour snapshot (no Publer ids) the slip lane reads."""
+    now = now or dt.datetime.now(dt.timezone.utc)
+    if not STORY_ID.match(str(story_id or '')):
+        return 'stop', f'publer gate: story id {story_id!r}: YYYY-MM-DD-<slug> (the naming rule of 6 Dec 2026)'
+    s = {}
+    try:
+        s = json.load(open(os.path.join(REPO, 'newsroom', 'stories', story_id + '.json'), encoding='utf-8'))
+    except (OSError, ValueError):
+        pass
+    game = game or s.get('game')
+    text = text or (s.get('texts') or {}).get('instagram') or (s.get('texts') or {}).get('x') or s.get('instagram') or ''
+    update = update or s.get('update')
+    ok, note = coverage(posts, now)
+    if not ok:
+        act, line = 'stop', f'publer gate: {story_id}: {note}'
+    elif not game:
+        act, line = 'stop', f'publer gate: {story_id}: name the game (--game), the check matches by game and topic'
+    else:
+        act, line = verdict(story_id, story_key(story_id), game, text, posts, update=update)
+        line = line.replace('publer check', f'publer gate ({stage}, {note})')
+    if write:
+        row = {'at': now.strftime('%Y-%m-%dT%H:%M:%SZ'), 'story': story_id, 'stage': stage, 'action': act, 'line': line}
+        with open(GATE, 'a', encoding='utf-8') as fh:
+            fh.write(json.dumps(row, ensure_ascii=False) + '\n')
+        if ok:
+            snap = [{k: v for k, v in norm_post(p).items() if k != 'id'} for p in posts]
+            json.dump({'at': row['at'], 'posts': snap}, open(SNAPSHOT, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
+    return act, line
+
+
+def require(story_id, stage, now=None, max_min=None):
+    """None when a gate row for this story and stage, no older than GATE_MAX_MIN, allows it; else the refusal."""
+    now = now or dt.datetime.now(dt.timezone.utc)
+    max_min = max_min or GATE_MAX_MIN.get(stage, 120)
+    rows = []
+    if os.path.exists(GATE):
+        for line in open(GATE, encoding='utf-8'):
+            try:
+                r = json.loads(line)
+            except ValueError:
+                continue
+            if story_key(r.get('story')) == story_key(story_id) and r.get('stage') == stage:
+                rows.append(r)
+    if not rows:
+        return (f'publer gate missing: run `python3 templates/publercheck.py gate {story_id} --stage {stage} --posts '
+                '<scheduled.json> <published-2-days.json>` on a fresh connector read and commit newsroom/publer-gate.jsonl')
+    r = rows[-1]
+    at = _t(r.get('at'))
+    if not at or now - at > dt.timedelta(minutes=max_min):
+        return f'publer gate for {story_id} ({stage}) is older than {max_min} minutes: run it again on a fresh read'
+    if r.get('action') not in OK:
+        return r.get('line') or f'publer gate: {r.get("action")}'
+    return None
+
+
+def snapshot_posts(now=None, max_h=3):
+    """The last gate's 48-hour Publer snapshot, when it is no older than max_h hours (the slip lane has no Publer)."""
+    now = now or dt.datetime.now(dt.timezone.utc)
+    try:
+        d = json.load(open(SNAPSHOT, encoding='utf-8'))
+    except (OSError, ValueError):
+        return []
+    at = _t(d.get('at'))
+    if not at or now - at > dt.timedelta(hours=max_h):
+        return []
+    return d.get('posts') or []
+
+
+
 def main(argv):
+    def opt(k, d=None):
+        return argv[argv.index(k) + 1] if k in argv and argv.index(k) + 1 < len(argv) else d
+    if argv[:1] == ['gate'] and len(argv) > 1:
+        paths = []
+        if '--posts' in argv:
+            for a in argv[argv.index('--posts') + 1:]:
+                if a.startswith('--'):
+                    break
+                paths.append(a)
+        stage = opt('--stage', 'build')
+        act, line = gate(argv[1], stage, load_posts(paths), opt('--game'), opt('--text'),
+                         {'new': opt('--update')} if opt('--update') else None)
+        print(line)
+        return 0 if act in OK else (4 if act == 'offer' else 1)
+    if argv[:1] == ['require'] and len(argv) > 1:
+        why = require(argv[1], opt('--stage', 'build'))
+        print(why or f'publer gate ok: {argv[1]} ({opt("--stage", "build")})')
+        return 1 if why else 0
     if argv and argv[0] == 'posts' and len(argv) > 1 and '--story' in argv:
         raw = json.load(open(argv[1], encoding='utf-8'))
         posts = raw.get('posts', raw) if isinstance(raw, dict) else raw

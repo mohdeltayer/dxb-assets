@@ -312,3 +312,23 @@ class Names(unittest.TestCase):
         self.assertEqual(T.headline_with_game(j), 'لعبة GTA VI\nداونينغ ستريت: روكستار\nقصة نجاح بريطانية')
         j['headline'] = 'لعبة GTA VI تحقق رقمًا'
         self.assertIsNone(T.headline_with_game(j))
+
+
+# Overwatch Hudson, 6 Dec 2026: trailer news on stand-in footage, with a caption apologising for it.
+def test_trailer_news_apology_refused():
+    import slip as S
+    d = {'headline': 'عرض لعب Hudson\nفي Overwatch', 'game': 'Overwatch',
+         'instagram': 'رسمي: عرض لعب جديد للبطل Hudson في Overwatch\n\nاللقطات من عرض رسمي سابق للعبة، وليست من عرض Hudson.'}
+    assert S.trailer_news(d) and 'never apologises' in S.trailer_problem(d)
+
+
+def test_trailer_news_stand_in_footage_refused():
+    import slip as S
+    d = {'headline': 'عرض لعب Hudson\nفي Overwatch', 'game': 'Overwatch', 'x': 'نشرت بليزارد عرض اللعب للبطل Hudson'}
+    assert S.trailer_footage_problem(d, {'name': 'DMon Hero Trailer'})
+    assert S.trailer_footage_problem(d, {'name': 'Overwatch - Hudson: New Hero Gameplay Trailer'}) is None
+
+
+def test_not_trailer_news():
+    import slip as S
+    assert not S.trailer_news({'headline': 'ستظهر Resident Evil Veronica\nفي The Game Awards'})
