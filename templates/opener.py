@@ -574,6 +574,7 @@ def split_cover(job, games, picks, cands, mask, box, upath, tmp, place, rank, se
 
 class CoverFail(Exception):
     """No candidate passes the cover rules (Mohammad, 6 Dec 2026): a failing cover stops the render."""
+    hard = True
 
 
 def build(job, upath, video, resolved=None):

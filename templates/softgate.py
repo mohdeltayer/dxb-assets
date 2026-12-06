@@ -63,6 +63,8 @@ def guarded(stage, fn, *a, job=None, **kw):
     try:
         return fn(*a, **kw)
     except (Exception, SystemExit) as e:   # noqa: BLE001
+        if getattr(e, 'hard', False):     # a hard stop raised inside a guarded step still stops (a failing cover, 6 Dec)
+            raise SystemExit(f'render_job: {e}')
         warn(stage, f'{type(e).__name__}: {e}')
         return None
 

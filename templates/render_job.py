@@ -890,6 +890,8 @@ def default_layout(job):
     if job.get('new_layout') is False or not job.get('shots') or designed(job):
         return False
     if job.get('layout') != 'showcase':          # full frame by default (Mohammad, 6 Dec 2026): the trailer fills 9:16,
+        if job.get('spoken') and not job.get('lines') and not job.get('voice_master'):
+            job['story_blocks'] = True           # a job written with only its spoken paragraph: whole-sentence lines
         print('render_job: layout: full frame (the trailer fills 9:16, cropped around its subject; the 16:9 window only '
               'for a source that cannot fill inside the 2x cap, Mohammad 6 Dec 2026)', flush=True)   # cropped around
         return False                             # its subject; the window only when the job asks for it with its reason
