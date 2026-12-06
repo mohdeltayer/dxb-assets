@@ -257186,5 +257186,200 @@
   "setup_min": 0.5,
   "story": "overwatch-hudson-gameplay-trailer-season-6",
   "upload_secs": 7.0
+ },
+ {
+  "name": "resident-evil-veronica-game-awards-narrated-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-06T08:21Z",
+  "stages": {
+   "checks": 8.5,
+   "montage": 26.5,
+   "text": 78.4,
+   "audio": 0.6,
+   "outro": 12.2
+  },
+  "total": 126.2,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-06T08:18Z",
+  "finished_at": "2026-12-06T08:21Z",
+  "render_min": 2.1,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "re-veronica-announcement-trailer.mp4",
+    "start": 214.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.72,
+    "rows": 426,
+    "zoom": 4.51,
+    "lowbit": false
+   },
+   {
+    "shot": 1,
+    "file": "re-veronica-announcement-trailer.mp4",
+    "start": 219.6,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.72,
+    "rows": 850,
+    "zoom": 2.26,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "tga-logo-a.png",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 3,
+    "file": "tga-logo-b.png",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 4,
+    "file": "tga-logo-c.png",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 5,
+    "file": "re-veronica-announcement-trailer.mp4",
+    "start": 196.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.72,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 6,
+    "file": "re-veronica-announcement-trailer.mp4",
+    "start": 199.55,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.72,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 7,
+    "file": "re-veronica-announcement-trailer.mp4",
+    "start": 203.7,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.72,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 8,
+    "file": "re-veronica-announcement-trailer.mp4",
+    "start": 2.5,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.72,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 9,
+    "file": "re-veronica-announcement-trailer.mp4",
+    "start": 184.9,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.72,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 10,
+    "file": "re-veronica-announcement-trailer.mp4",
+    "start": 150.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.72,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 11,
+    "file": "re-veronica-announcement-trailer.mp4",
+    "start": 233.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.72,
+    "rows": 650,
+    "zoom": 2.95,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 4.51,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "job sets audio_split false"
+  },
+  "lifeless": {
+   "score": 37.3,
+   "still_share": 0.532,
+   "longest_still": 3.0,
+   "cuts_per_10s": 2.38,
+   "held_under_text": 0.008,
+   "secs": 25.2,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 48.5,
+   "shots": 3.5,
+   "checks": 43.7,
+   "render": 133.8,
+   "after": 44.2
+  },
+  "softgate": {
+   "warnings": 7,
+   "ladder": []
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 274,
+  "queue_wait_secs": 1,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1029,
+  "peak_mem_mb": 3122,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 108925,
+  "peak_disk_mb": 110364,
+  "min_disk_free_mb": 135742,
+  "setup_min": 0.1,
+  "story": "resident-evil-veronica-game-awards-narrated",
+  "job_sha": "c40bf84b4dd8b3e7730f0a8c34827e8e2f80a171",
+  "dispatches": 1,
+  "sound": "trailer",
+  "footage": false
  }
 ]
