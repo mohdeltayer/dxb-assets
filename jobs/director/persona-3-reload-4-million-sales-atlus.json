@@ -1,0 +1,25 @@
+{
+ "story": "2026-12-06-persona-3-reload-4-million-sales-atlus",
+ "out": "cards/2026-12/persona-3-reload-4-million-sales-atlus-reel-v1.mp4",
+ "verdict": "fix",
+ "reason": "Two on-screen text problems: the figure card reads 'المبيعات 4 نسخة' (4 copies, missing 'million'), a wrong number; and the rendered headline reads 'ملايين 4 نسخة' with the words out of order (the built job headline has the order scrambled).",
+ "fix": "Set the figure card value to '4 ملايين' (label المبيعات, note نسخة), and restore the headline to '4 ملايين نسخة\nلـ Persona 3 Reload'. Re-render.",
+ "reasons": [
+  "factual_error",
+  "unclear_text"
+ ],
+ "job_patch": {
+  "headline": "أربعة ملايين نسخة\nPersona 3 Reload",
+  "gfx": [
+   {
+    "file": "persona-3-reload-4-million-sales-atlus-gfx-figure.png",
+    "kind": "fact",
+    "value": "4 ملايين",
+    "label": "المبيعات",
+    "note": "نسخة"
+   }
+  ]
+ },
+ "at": "2026-12-06T13:47:47Z",
+ "by": "director-p2"
+}
