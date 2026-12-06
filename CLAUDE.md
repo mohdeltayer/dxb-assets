@@ -678,3 +678,12 @@ cover draws "hook" whole (two lines at 84 px), else "hook_short" whole, else the
 in the text step before render, last word and every word compared with the job). Headers re-flow, never drop words. Limit
 about 23 characters a line with a long English name, 24 in Arabic only. A face or head the crop cuts fails the cover; the
 opening shot must stay clean to its end. Detail: STYLE.md "The cover hook is never cut".
+
+## Voiced Reels: the voice is master (Mohammad, 6 Dec 2026)
+
+One unbroken take, never cut or stretched; picture and captions timed to it (body = take + 0.5 s lead + 1 s tail, no
+opening card). Captions are the script's phrases at the take's own word times; one fact card only while the voice says it;
+every image fits the story and the cover names the subject (an event opens on its own material, never one game); the music
+dips once and holds through the pauses. Three checks before scheduling (templates/voicecheck.py: take whole and aligned,
+captions within 0.3 s of their words, last word before the end card), results on the desk board. Job keys:
+"voice_master", "captions", "voice_open" with "offset". Detail: STYLE.md "Voiced Reels: the voice is master".

@@ -114,6 +114,12 @@ Every job with an opening card: "hook" (slip "hook") of two lines at most, about
 name, 24 in Arabic only; give "hook_short" (about 30 characters, a set break allowed) whenever the hook runs past 40. The
 server never cuts a hook: neither fitting stops the Reel as unreadable text in the text step.
 
+## 4d. Voiced Reels (Mohammad, 6 Dec 2026)
+The voice is master: the take is never cut, paused or stretched; the picture and the captions follow it. Use
+"voice_master" + "captions" (take seconds, script wording, the take's word times) + "voice_open" with "offset"; run
+templates/voicecheck.py on the final file and write its three results on the board before scheduling. Every image fits the
+story; the cover names the subject. Detail: STYLE.md "Voiced Reels: the voice is master".
+
 ## 5. Never
 - Clone dxb-assets in full (33 GB), or run `git log --stat`, `-p` or blame (each pulls media blobs).
 - Post without the ledger and Publer check, or past a hold, a deadline answer, or the gate.

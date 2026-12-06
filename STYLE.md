@@ -1282,3 +1282,31 @@ the king's face was cut by the left edge.
 4. Cover frame: a face or head the crop cuts, however little of it is left inside, fails the cover scoring; painted or
    stylised heads count from the top of a person box. The opening shot must stay clean to its end (no logo card, slate,
    burnt-in text or black at its middle or end).
+
+## Voiced Reels: the voice is master (Mohammad, 6 Dec 2026)
+
+Standard for every Reel with a narration track (ElevenLabs or Mohammad's own voice), so the next one passes first time.
+1. The voice is the master. The audio is one unbroken take, never cut, paused, stretched or re-ordered (the spliced Game
+   Awards version of 5 Dec is the case: it was dropped). The picture and the text are timed to the voice, never the other
+   way round. A new generation spends credits: reuse the original take; if only an edited copy is left, stop and ask.
+2. Length: the body is the take plus about 0.5 s before the first word and 1 s after the last, then the normal end card.
+   No opening card: the first shot is the cover.
+3. Captions are the narration itself in full phrases, each up as its first word is spoken and down when the next begins.
+   Times come from the take's own word times (the generator's alignment or faster-whisper word timings, matched to the
+   known script); the wording and spelling are the script's, never the tool's transcription. Break at natural pauses, two
+   lines at most, every line opening on an Arabic word.
+4. One fact card at most (the date, the hour, the price), shown from the moment the voice says it until that sentence
+   ends. An hour only when the official source confirms it.
+5. Every image fits the story, and the cover names the subject: a story about an event opens on the event's own
+   material (its logo, stage, trophy or trailer), never a single game; after that, footage that fits each sentence (for
+   an awards show: the nominees from the official list, each named small on screen with its source). Cuts fall on the
+   voice's pauses. Nothing graphic.
+6. Sound: the music goes down once before the first word and holds one steady level through every pause (no swelling
+   back between sentences), and comes back after the last word.
+7. Three checks before scheduling (templates/voicecheck.py; results on the desk board): a. the take is in the final file
+   whole, at its lead, the same length within 0.05 s, every half-second window aligned, no silence that is not in the
+   take; b. each caption appears within 0.3 s of its first word; c. the last word ends before the end card. A failure is
+   fixed in the picture or the captions, never in the audio.
+In the job: "voice_master": {"lead", "tail", "fact_at"} with "captions": [[t0, t1, text]] in take seconds, "voice_open":
+{"file", "offset": lead, "mode": "span"}, "strip" for the fact row, "cut": true. With voice_master the server moves no shot
+(no hero swap, respread, frame pick, story blocks or reading stretch) and draws the captions and the fact row as written.

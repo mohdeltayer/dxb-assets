@@ -134,3 +134,8 @@ Sources: Mohammad, 28 Nov 2026. Code: templates/newfootage.py (render_job.traile
 Wrong: the cover hook read «اللعب أونلاين في Power Rangers ينتهي», an English headline translated word for word, verb last and in the present for an event still to come (31 Dec).
 Rule: hooks, headers and lines are Arabic verbal sentences, verb first, tense by the event: «سينتهي اللعب أونلاين في Power Rangers». Read the hook aloud before the job is committed.
 Sources: Mohammad, 5 Dec 2026. Glossary row "Verb first and tense"; grammar stage house rule; reel-check line.
+
+- 2026-12-06, Game Awards build-up (voiced, event). Wrong: the 5 Dec versions cut the voice into pieces to fit the text and
+  the music swelled back between sentences; the cover was a zombie game. Rule: the voice is master, one unbroken take, the
+  picture and captions follow it; the cover names the subject (the show's own material), and every shot fits its sentence.
+
