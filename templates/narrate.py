@@ -220,8 +220,13 @@ def prepare(job):
         return False
     job['voice_master'] = {'file': n['file'], 'lead': float(n.get('lead', LEAD)), 'tail': float(n.get('tail', TAIL)),
                            'pending': True}
+    job.setdefault('lines', [])                 # captions replace the story lines; the text check expects the key
     if n.get('beats') and not job.get('shots'):
         job['shots'] = [[s[0], float(s[1]), 2.0, s[2] if len(s) > 2 else None] for b in n['beats'] for s in b['shots']]
+        flat = [s for b in n['beats'] for s in b['shots']]
+        full = [i for i, s in enumerate(flat) if len(s) > 3 and s[3] == 'full']   # [file, start, focus, "full"]: the shot
+        if full:                                                                    # keeps its whole 16:9 frame
+            job['hero_full_shots'] = full
     return True
 
 

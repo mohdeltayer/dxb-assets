@@ -1147,7 +1147,9 @@ def shot_rules(job):
     if job.get('blocked_add'):                 # a director's or builder's fix: the stretch joins the ledger now
         B.add(job['blocked_add'])
     reads = dict(AS.READ)
-    for it in job.get('footage') or []:        # the end slate and ratings card: no frame read needed (27 Nov 2026)
+    vm = bool(job.get('voice_master'))         # a voiced Reel's shots are chosen per phrase and stay (6 Dec 2026): the
+    for it in [] if vm else job.get('footage') or []:   # end slate (its date card) and the line match do not move them
+        # the end slate and ratings card: no frame read needed (27 Nov 2026)
         f = it.get('file', '')
         if str(f).lower().endswith(('.mp4', '.mov', '.mkv', '.webm', '.m4v')) and not it.get('stream'):
             d = _video_dur(f)
@@ -1155,7 +1157,8 @@ def shot_rules(job):
                 B.EXTRA[f] = [(d - TAIL_SKIP, d + 1.0, 'end slate')]
     try:
         import subjectmatch as SM
-        SG_.guarded('shot matches line', SM.run, job, C.U, reads, frame_clean, _video_dur, SG_.ladder)
+        if not vm:
+            SG_.guarded('shot matches line', SM.run, job, C.U, reads, frame_clean, _video_dur, SG_.ladder)
     except ImportError:
         pass
     first = list(job['shots'][0]) if job.get('shots') and isinstance(job['shots'][0], list) else None
@@ -1531,9 +1534,14 @@ def hero_crop(job):
     tmp = tempfile.mkdtemp(prefix='hero-')
     out, n, full_idx = [], 0, []
     t_end = time.time() + 45                   # render time: one frame a shot, 45 s at most (Power Rangers, 5 Dec 2026)
+    keep_full = set(job.get('hero_full_shots') or [])   # the builder keeps a shot whole (a title card; 6 Dec 2026)
     for i, sh in enumerate(shots):
         if not (isinstance(sh, list) and len(sh) > 2 and str(sh[0]).lower().endswith(VIDEO_EXT)
                 and isinstance(sh[1], (int, float)) and os.path.exists(C.U + sh[0])):
+            continue
+        if i in keep_full:
+            full_idx.append(i)
+            out.append(f'shot {i}: full 16:9 (kept whole by the job)')
             continue
         if time.time() > t_end:
             full_idx.append(i)
