@@ -10,11 +10,10 @@ S = [['a.mp4', 10.0, 3.0, None]]
 
 
 class Default(unittest.TestCase):
-    def test_trailer_job_takes_it(self):
+    def test_trailer_job_is_full_frame(self):        # Mohammad, 6 Dec 2026: the trailer fills 9:16 by default
         j = {'template': 'trailer', 'shots': S, 'spoken': 'جملة.'}
-        self.assertTrue(R.default_layout(j))
-        self.assertEqual((j['layout'], j['showcase_bg'], j['showcase_rows']), ('showcase', 'blur', 3))
-        self.assertTrue(j['story_blocks'])
+        self.assertFalse(R.default_layout(j))
+        self.assertNotIn('layout', j)
         self.assertTrue(j['opener'])
 
     def test_existing_showcase_upgraded_reason_kept(self):
@@ -24,18 +23,13 @@ class Default(unittest.TestCase):
         self.assertEqual(j['showcase_reason'], 'the trailer itself is the news')
         self.assertEqual(j['showcase_bg'], 'blur')
 
-    def test_card_and_people_templates_take_it(self):    # 2 Dec 2026: no exemption for numbers, people, list
+    def test_card_and_people_templates_full_frame(self):   # 6 Dec 2026: no window unless the job asks for it
         for extra in ({'template': 'numbers', 'gfx': [{}]}, {'template': 'people', 'person': [[None, 'x', 'y', 0, 3, {}]]},
-                      {'template': 'list'}, {'template': 'reviewscores'}, {'template': 'quote'}):
+                      {'template': 'list'}, {'template': 'reviewscores'}, {'template': 'quote'},
+                      {'kit': ['chip'], 'frame': {'shot': 1}}):
             j = dict({'template': 'trailer', 'shots': S}, **extra)
-            self.assertTrue(R.default_layout(j), extra)
-            self.assertEqual(j['showcase_rows'], 3, extra)
-
-    def test_design_pass_dropped(self):
-        j = {'template': 'trailer', 'shots': S, 'kit': ['chip'], 'frame': {'shot': 1}}
-        self.assertTrue(R.default_layout(j))
-        self.assertNotIn('kit', j)
-        self.assertNotIn('frame', j)
+            self.assertFalse(R.default_layout(j), extra)
+            self.assertNotEqual(j.get('layout'), 'showcase', extra)
 
     def test_designed_pieces_keep_body_get_opener(self):
         for extra in ({'kind': 'famitsu'}, {'kind': 'breaking'}, {'intro': {'series': 'ocarina'}},

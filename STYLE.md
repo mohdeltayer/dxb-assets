@@ -1404,3 +1404,37 @@ for an official primary, the roundups were held for want of a list exemplar, and
 6. The server's titles are leads, not facts. Before a story is ranked, read the kind of product and the date from the
    source itself (6 Dec: the server listed «Elden Ring: Raging Wolf Releases This December» as a big game story; it is
    a statue, and the date conflicts with the publisher's store).
+
+## Full frame, and covers that pass (Mohammad, 6 Dec 2026)
+1. The body is full frame: the trailer fills 9:16, cropped around its subject, with the header and lines on the soft
+   bands over it. The 16:9 window is used only when the source cannot fill 9:16 inside the 2x cap, and then the job
+   names the sources it tried in "lowres_ok" (or sets "layout": "showcase" with "showcase_reason" naming them). Since
+   1 Dec every job had taken the window by default (render_job.default_layout); the automatic fallbacks (burnt-in text,
+   stylised art, a subject the crop cuts, three tries) now keep the full frame whenever the source can fill.
+2. The cover passes the cover rules or the render stops: a face toward the camera (a figure from behind, a helmet or a
+   side is not a cover), whole, not tilted off its subject, the hook off the face, no readable text. When no frame
+   passes, the official key art is judged by the same rules (faces whole and clear of the hook); when nothing passes,
+   the render stops with the reasons: add the key art or a file with a face toward the camera.
+3. A rebuild keeps its job name and raises the Reel version, so its strip, sheet and look frames are replaced. A new
+   job name for the same story leaves the old strip behind (the Game Awards voice-test strip of 5 Dec).
+
+## People stories show the person (Mohammad, 6 Dec 2026, the 103-year-old Tekken 8 entrant)
+1. A story about a person (an age, a person or a role in the headline or spoken text, a people kind, or
+   "subject_person") stops before render unless the job carries the person's photo ("person" opening at 0.0, credited
+   on screen) or "person_photo": "none" with "searched": at least three entries "<place>: <what it had>".
+2. Places, in order: the team's or organiser's own site and press release; the event's official account or page; the
+   company press kit; the awarding body; Wikimedia Commons with its licence. Never: social-media crops of unknown
+   origin, fan edits, AI-made likenesses, or another outlet's own photography.
+3. Human-interest stories lead with the human: the cover is the person's face with the one striking fact in the hook
+   (the age); the game's footage follows as illustration. The slip lane cannot draw a person: build these as full jobs.
+4. The Tekken 8 story is not reposted. A follow-up only with something new (her result on 6 Dec, a Guinness
+   confirmation), with her credited photo.
+
+## Dated from the first report anywhere (Mohammad, 6 Dec 2026)
+1. "first_report_at" is the earliest report found anywhere, the original-language press included, never the outlet that
+   relayed it; "first_report_search" lists at least two places looked (the publisher or organiser, the Japanese,
+   Korean or Chinese press, the event's own account). The slip lane and t0make refuse a story without them.
+2. Older than 24 hours at its first report with nothing new is dropped; "update": {"new": "<what is new>"} lets a real
+   follow-up through. (This replaces the 9 Nov "24 to 48 hours with no Arabic coverage" allowance.)
+3. The watch reads more Japanese outlets from 6 Dec (ASCII, Game Watch, Inside Games, Game*Spark, KAI-YOU and Famitsu
+   through Google News), so a story first reported in Japan reaches the list the day it breaks.

@@ -572,6 +572,11 @@ def split_cover(job, games, picks, cands, mask, box, upath, tmp, place, rank, se
     return (300, [fr, None, secs, 0.5], 0.5, mean, spread, v, fr, 1.0)
 
 
+class CoverFail(Exception):
+    """No candidate passes the cover rules (Mohammad, 6 Dec 2026): a failing cover stops the render."""
+    hard = True
+
+
 def build(job, upath, video, resolved=None):
     """Join the opening card ahead of the finished Reel `video` (in place). Returns a note for the log."""
     import reel
@@ -714,12 +719,15 @@ def build(job, upath, video, resolved=None):
                 n = 200 + k_
                 fr = place(art, focus, n)
                 mean, spread = frame_score(fr, box)
-                v = dict(v, rules_ok=v['ok'], ok=True, note='official key art', motion=(False, 0.0, 'key art'))
+                v = dict(v, rules_ok=v['ok'], note='official key art', motion=(False, 0.0, 'key art'))   # key art passes
+                # the cover rules like any frame (6 Dec 2026: the GTA VI key art went out in panels, the hook on faces)
                 picks.append((n, [art, None, secs, focus], focus, mean, spread, v, art, ww))
-            if any(p[0] >= 200 for p in picks):
+            if any(p[0] >= 200 and p[5]['ok'] for p in picks):
                 print('opener: no frame passes the cover rules; the official key art is the cover', flush=True)
-            else:
-                print('opener: no frame passes the cover rules and no key art was found; the best frame is used', flush=True)
+            else:                                   # never a failing cover (Mohammad, 6 Dec 2026): the render stops
+                why = sorted({w for p in picks for w in p[5]['why']})[:8]
+                raise CoverFail('cover: no frame of the footage and no official key art passes the cover rules ('
+                                + '; '.join(why) + '); add the key art or a footage file with a face toward the camera')
         if split:
             n, sh, focus, mean, spread, v, full, ww = split
         else:

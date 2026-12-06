@@ -427,6 +427,8 @@ def judge(path, win=(0.0, 0.0, 1.0, 1.0), mask=None, sides='lrtb', text=True, st
             why.append('no character (an object, a hand or scenery)')
         elif (fig[3] - fig[1]) / (win[3] - win[1]) < COVER_FIGURE_H:
             why.append('figure too small or partial (a hand, a back, a crowd)')
+        elif strict:                             # a frame of the footage (6 Dec 2026: Phantom Blade Zero and Iron Man
+            why.append('no face toward the camera (a figure from behind, a helmet or a side)')   # covers showed backs)
     main = face or fig
     score = {'face': 2.0, 'figure': 1.2, None: 0.4}[subject] - 0.6 * flat
     if main:
