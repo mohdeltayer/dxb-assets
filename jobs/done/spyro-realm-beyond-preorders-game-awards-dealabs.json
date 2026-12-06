@@ -20,33 +20,53 @@
  "shots": [
   [
    "spyro-announce.mp4",
-   "auto",
+   13.76,
    3.8,
-   null
+   0.5
   ],
   [
    "spyro-announce.mp4",
-   "auto",
+   3.07,
    2.6,
-   null
+   [
+    [
+     0.0,
+     0.118
+    ]
+   ]
   ],
   [
    "spyro-announce.mp4",
-   "auto",
+   3.07,
    2.6,
-   null
+   [
+    [
+     0.0,
+     0.118
+    ]
+   ]
   ],
   [
    "spyro-announce.mp4",
-   "auto",
+   3.07,
    2.49,
-   null
+   [
+    [
+     0.0,
+     0.118
+    ]
+   ]
   ],
   [
    "spyro-announce.mp4",
-   "auto",
+   3.07,
    2.49,
-   null
+   [
+    [
+     0.0,
+     0.118
+    ]
+   ]
   ]
  ],
  "lines": [
@@ -79,7 +99,7 @@
   [
    0,
    4,
-   "المصدر: ديلابس (Dealabs) ·،\nولقطات من أكتيفيجن (Activision)",
+   "المصدر: Dealabs · اللقطات: Activision",
    {
     "size": 40,
     "band": true
@@ -103,13 +123,13 @@
  "source": "ديلابس (Dealabs) ·، ولقطات من أكتيفيجن (Activision)",
  "date": "6 Dec 2026",
  "theme": "stylized",
- "style": null,
+ "style": "lines",
  "template": "trailer",
  "skin": "house",
  "cut": false,
  "track": [
   "spyro-announce.mp4",
-  0.0
+  13.76
  ],
  "track_from_first_shot": true,
  "angle": {
@@ -146,5 +166,17 @@
  ],
  "names_to_review": [
   "Dealabs"
- ]
+ ],
+ "opener": {
+  "auto": true
+ },
+ "layout": "showcase",
+ "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+ "showcase_bg": "blur",
+ "showcase_rows": 3,
+ "showcase_fit": "hero",
+ "story_blocks": true,
+ "head_size": 76,
+ "jingle": "neon_c",
+ "sound": "neon_c"
 }

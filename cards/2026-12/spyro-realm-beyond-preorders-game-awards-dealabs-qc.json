@@ -1,0 +1,363 @@
+{
+ "name": "spyro-realm-beyond-preorders-game-awards-dealabs",
+ "out": "cards/2026-12/spyro-realm-beyond-preorders-game-awards-dealabs-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "headline",
+   "detail": "headline over three lines at the fixed 76 px; it steps down (write it shorter): لعبة Spyro: A Realm Beyond\nسيُفتح حجز Spyro المسبق\nبعد عرض Game Awards"
+  },
+  {
+   "stage": "headline",
+   "detail": "headline too long for 2 lines at 72 px; set at 68 px on 3 lines (cut it to a few words next time): لعبة Spyro: A Realm Beyond\nسيُفتح حجز Spyro المسبق\nبعد عرض Game Awards"
+  },
+  {
+   "stage": "pace",
+   "detail": "pace: nothing changes for 4.2 s at 0.0, 4.7 s at 12.0 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
+  },
+  {
+   "stage": "headline",
+   "detail": "headline over three lines at the fixed 76 px; it steps down (write it shorter): لعبة Spyro: A Realm Beyond\nسيُفتح حجز Spyro المسبق\nبعد عرض Game Awards"
+  },
+  {
+   "stage": "headline",
+   "detail": "headline too long for 2 lines at 72 px; set at 68 px on 3 lines (cut it to a few words next time): لعبة Spyro: A Realm Beyond\nسيُفتح حجز Spyro المسبق\nبعد عرض Game Awards"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 1,
+   "step": "a",
+   "why": "spyro-announce.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+  },
+  {
+   "kind": "picture",
+   "slot": 2,
+   "step": "a",
+   "why": "spyro-announce.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+  },
+  {
+   "kind": "picture",
+   "slot": 3,
+   "step": "a",
+   "why": "spyro-announce.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+  },
+  {
+   "kind": "picture",
+   "slot": 4,
+   "step": "a",
+   "why": "spyro-announce.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+  },
+  {
+   "kind": "picture",
+   "slot": 2,
+   "step": "a",
+   "why": "spyro-announce.mp4 at 62.73 s: moved off a repeated moment (respread)"
+  },
+  {
+   "kind": "picture",
+   "slot": 3,
+   "step": "a",
+   "why": "spyro-announce.mp4 at 39.05 s: moved off a repeated moment (respread)"
+  },
+  {
+   "kind": "picture",
+   "slot": 4,
+   "step": "a",
+   "why": "spyro-announce.mp4 at 50.94 s: moved off a repeated moment (respread)"
+  },
+  {
+   "kind": "picture",
+   "slot": 1,
+   "step": "frames",
+   "why": "moved to spyro-announce.mp4 at 8.49 s (source text: BEYOND BEYOND [text])"
+  },
+  {
+   "kind": "picture",
+   "slot": 4,
+   "step": "frames",
+   "why": "moved to spyro-announce.mp4 at 46.79 s (soft or blurred (3.9))"
+  },
+  {
+   "kind": "text",
+   "slot": "reel",
+   "step": "a",
+   "why": "soft shade under line group(s) [1]: bright footage behind them"
+  },
+  {
+   "kind": "sound",
+   "slot": "reel",
+   "step": "d",
+   "why": "audio split not applied (music stem not clean (leftover 5.1% > 5.0%)) on a trailer track under 4 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or o"
+  }
+ ],
+ "job_to_pass_min": 7.7,
+ "at": "2026-12-06T14:21:01Z",
+ "findings": [],
+ "notes": [
+  "first frame: shot 0 spyro-announce.mp4 starts at 0.0 s, the video at 3.02 s; its first 3.02 s are lost",
+  "length 20.0 s before the end card (target 12 to 20 s)",
+  "pace: nothing changes for 4.2 s at 0.0, 4.7 s at 12.0 (change every 4 s)",
+  "render_job: audio split: not applied, audio as rendered; reason music stem not clean (leftover 5.1% > 5.0%); music_pct 11.9; leak_pct 5.1; cache {'hit': 0, 'miss': 3}; separate_secs 8.8; secs 11.5",
+  "render_job: audio split fallback: our bed (audio split not applied (music stem not clean (leftover 5.1% > 5.0%)) on a trailer track under 4 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or our bed.); bed:neon_c",
+  "render_job: lifeless: {\"score\": 16.4, \"still_share\": 0.107, \"longest_still\": 2.4, \"cuts_per_10s\": 2.23, \"held_under_text\": 0.0, \"secs\": 22.4, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}",
+  "estimate: headline: 3 lines: the live path sets three lines at 60 px (estimate)"
+ ],
+ "autofixed": [
+  {
+   "where": "shot 0",
+   "rule": "auto_shots",
+   "what": "spyro-announce.mp4 at 13.76 s for 3.8 s, focus 0.242"
+  },
+  {
+   "where": "shot 0",
+   "rule": "subject_drift",
+   "what": "focus [[0.0, 0.242]] to 0.5: the subject stays inside the window",
+   "before": [
+    "spyro-announce.mp4",
+    13.76,
+    3.8,
+    [
+     [
+      0.0,
+      0.242
+     ]
+    ]
+   ],
+   "after": [
+    "spyro-announce.mp4",
+    13.76,
+    3.8,
+    0.5
+   ]
+  }
+ ],
+ "job_sha": "3d5d239f58bab525c25cb2ea749b5e643aefccaf",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 1.78,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/spyro-realm-beyond-preorders-game-awards-dealabs-look-1.jpg",
+  "cards/2026-12/spyro-realm-beyond-preorders-game-awards-dealabs-look-2.jpg",
+  "cards/2026-12/spyro-realm-beyond-preorders-game-awards-dealabs-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:neon_c (trailer sound refused: music stem not clean (leftover 5.1% > 5.0%))",
+ "shot_read": {
+  "secs": 0.4,
+  "files": {
+   "spyro-announce.mp4": {
+    "secs": 0.0,
+    "cached": true,
+    "stages": {
+     "decode": 15.0,
+     "autofocus": 27.6,
+     "ocr": 27.6,
+     "smear": 32.6,
+     "scenes": 32.8
+    },
+    "incomplete": null
+   }
+  }
+ },
+ "job_path": "jobs/done/spyro-realm-beyond-preorders-game-awards-dealabs.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.15,
+  "fetch": 0.28,
+  "shots": 0.63,
+  "checks": 2.13,
+  "render": 3.05,
+  "after": 0.51,
+  "upload": 0.1,
+  "job": 6.62
+ },
+ "job_after_autofix": {
+  "name": "spyro-realm-beyond-preorders-game-awards-dealabs",
+  "story": "2026-12-06-spyro-realm-beyond-preorders-game-awards-dealabs",
+  "footage_source": "steam:4245560",
+  "kind_news": "date",
+  "story_class": "trailer",
+  "story_class_why": "kind date",
+  "skin_why": "genre platformer: its kit is not built yet (skins.KITS scifi, fantasy)",
+  "built_by": "server-slip",
+  "render_lane": "server",
+  "out": "cards/2026-12/spyro-realm-beyond-preorders-game-awards-dealabs-reel-v1.mp4",
+  "split_fallback": "ladder",
+  "footage": [
+   {
+    "file": "spyro-announce.mp4",
+    "steam": 4245560,
+    "trailer": "Announce"
+   }
+  ],
+  "shots": [
+   [
+    "spyro-announce.mp4",
+    13.76,
+    3.8,
+    0.5
+   ],
+   [
+    "spyro-announce.mp4",
+    3.07,
+    2.6,
+    [
+     [
+      0.0,
+      0.118
+     ]
+    ]
+   ],
+   [
+    "spyro-announce.mp4",
+    3.07,
+    2.6,
+    [
+     [
+      0.0,
+      0.118
+     ]
+    ]
+   ],
+   [
+    "spyro-announce.mp4",
+    3.07,
+    2.49,
+    [
+     [
+      0.0,
+      0.118
+     ]
+    ]
+   ],
+   [
+    "spyro-announce.mp4",
+    3.07,
+    2.49,
+    [
+     [
+      0.0,
+      0.118
+     ]
+    ]
+   ]
+  ],
+  "lines": [
+   [
+    1,
+    2,
+    [
+     [
+      "وبحسب التقرير ستصدر اللعبة\nبنسختين، قياسية ورقمية",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    3,
+    4,
+    [
+     [
+      "فاخرة ولم تؤكد\nأكتيفيجن الخبر بعد",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    4,
+    "المصدر: Dealabs · اللقطات: Activision",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ],
+  "spoken": "ذكر موقع Dealabs أن لعبة Spyro: A Realm Beyond ستظهر في حفل The Game Awards فجر الجمعة، وأن الحجز المسبق سيُفتح بعد عرضها مباشرة. وبحسب التقرير ستصدر اللعبة بنسختين، قياسية ورقمية فاخرة. ولم تؤكد أكتيفيجن الخبر بعد.",
+  "headline": "لعبة Spyro: A Realm Beyond\nسيُفتح حجز Spyro المسبق\nبعد عرض Game Awards",
+  "label": "تسريب",
+  "game": "Spyro: A Realm Beyond",
+  "game_short": "Spyro: A Realm Beyond",
+  "game_key": "spyro a realm beyond",
+  "genre": [
+   "platformer"
+  ],
+  "texts": {
+   "instagram": "تسريب: حجز Spyro: A Realm Beyond سيُفتح بعد عرضها في Game Awards\n\nذكر موقع ديلابس (Dealabs) أن لعبة Spyro: A Realm Beyond ستظهر في حفل The Game Awards فجر الجمعة، وأن الحجز المسبق سيُفتح بعد عرضها مباشرة. وبحسب التقرير ستصدر اللعبة بنسختين، قياسية ورقمية فاخرة.\n\nلم تؤكد أكتيفيجن (Activision) الخبر بعد.\n\nاللقطات من عرض سابق للعبة.\n\nالمصدر: ديلابس (Dealabs).\n\n#ألعاب #أخبار_الألعاب #Spyro #Activision",
+   "x": "تسريب: حجز Spyro: A Realm Beyond المسبق سيُفتح بعد عرضها في Game Awards، بحسب ديلابس (Dealabs). ولم تؤكد أكتيفيجن (Activision) الخبر بعد.",
+   "threads": "تسريب: حجز Spyro: A Realm Beyond المسبق سيُفتح بعد عرضها في Game Awards.\n\nولم تؤكد أكتيفيجن الخبر بعد.\n\nالمصدر: ديلابس (Dealabs)"
+  },
+  "source": "ديلابس (Dealabs) ·، ولقطات من أكتيفيجن (Activision)",
+  "date": "6 Dec 2026",
+  "theme": "stylized",
+  "style": "lines",
+  "template": "trailer",
+  "skin": "house",
+  "cut": false,
+  "track": [
+   "spyro-announce.mp4",
+   13.76
+  ],
+  "track_from_first_shot": true,
+  "angle": {
+   "why_now": "عرض اللعبة في Game Awards فجر الجمعة، وهو أول عرض جديد لها منذ الإعلان.",
+   "what_it_means_here": "قد يبدأ الحجز المسبق فجر الجمعة بتوقيت الإمارات."
+  },
+  "decision_log": {
+   "source": "server slip build (adv-20261117-server-news-line-editor-model Phase 1)",
+   "template": "trailer: kind date",
+   "skin": "house: genre platformer: its kit is not built yet (skins.KITS scifi, fantasy)",
+   "footage": "spyro-announce.mp4 from the resolver (steam:4245560)",
+   "shots": "server-picked clean stretches in source order (autoshots)",
+   "music": "the trailer's own sound from the first shot (sound ladder: split, music only, franchise theme, our bed)"
+  },
+  "reel_check": {
+   "source read and first report noted": "yes: ديلابس (Dealabs) (https://www.dealabs.com/magazine/spyro-a-realm-beyond-aux-game-awards-2026-precommandes-jaquette-editions-on-vous-devoile-ce-qui-est-prevu-en-exclusivite-61796); first report: Dealabs (billbil-kun), 6 Dec 2026 13:17 CET (15:17 Dubai); X post 16:18 Dubai; digest 17:25 Dubai",
+   "not already posted (ledger find)": "yes: ledger.py find recorded in the story file at build",
+   "angle before lines": "yes: angle in the slip",
+   "one spoken paragraph, lines cut from it in order": "yes: slip.beats() keeps every word in order; the text check confirms it",
+   "names match names-ar": "yes: slip.name_flags() run; flags listed on the result for the editor",
+   "release verbs and house rules": "yes: slip.problems() (Arabic first, no em dash, Western digits, hashtags only on Instagram)",
+   "footage first, official": "yes: steam 4245560 from the resolver, decode clean",
+   "credit on every clip": "yes: one credit over every shot",
+   "sound": "yes: trailer sound from the first shot, split per shot on the server",
+   "picture matches the lines": "n/a: shots are picked by the server; the editor reviews the look frames at the ticket"
+  },
+  "opener_hook": "سيُفتح حجز Spyro المسبق\nبعد عرض Game Awards",
+  "hook_short": "حجز Spyro بعد Game Awards",
+  "platforms": [
+   "PC",
+   "PS5",
+   "Xbox Series",
+   "Switch 2"
+  ],
+  "names_to_review": [
+   "Dealabs"
+  ],
+  "opener": {
+   "auto": true
+  },
+  "layout": "showcase",
+  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+  "showcase_bg": "blur",
+  "showcase_rows": 3,
+  "showcase_fit": "hero",
+  "story_blocks": true,
+  "head_size": 76,
+  "jingle": "neon_c",
+  "sound": "neon_c"
+ }
+}
