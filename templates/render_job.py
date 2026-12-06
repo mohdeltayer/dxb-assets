@@ -3188,7 +3188,8 @@ def run(job, draft=False):
                      showcase=showcase_of(job), showcase_fit=job.get('showcase_fit'), showcase_bg=job.get('showcase_bg', 'blur'),   # trailer at its own width between the bands (9 Nov 2026)
                      showcase_rows=int(job.get('showcase_rows') or 2),   # 3: whole-sentence story blocks (1 Dec 2026)
                      facts_at=(tuple(float(job['voice_master'].get('lead', 0.5)) + float(x) for x in job['voice_master']['fact_at'])
-                               if VM and job['voice_master'].get('fact_at') else None))   # 3: whole-sentence story blocks (1 Dec 2026)
+                               if VM and job['voice_master'].get('fact_at') else None),
+                     timed=VM)   # voiced Reels: every caption at its own word, the first one too   # 3: whole-sentence story blocks (1 Dec 2026)
     finally:
         if new_layout:
             reel.HEAD_TOP = keep_top

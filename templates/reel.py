@@ -2382,7 +2382,7 @@ def check_reading(lines, end):
 def reel(shots, headline, label, lines, source, date, out, theme='stylized', sound=None,
          country=None, head_secs=3.5, vivid=True, style=None, voice=None, duck_db=18,
          lowres_ok=False, read_check=True, track=None, draft=False, head_size=HEAD_SIZE, cut=False, credits=None, strip=None,
-         facts_at=None,
+         facts_at=None, timed=False,
          products=None, template=None, tribute=False, reveal=None, profile=None, pace_ok=False, skin=None,
          person=None, blocky_ok=None, apart=None, page=None, showcase=None, showcase_fit=None, showcase_bg='blur', showcase_rows=2,
          sound_fixed=False):
@@ -2466,7 +2466,7 @@ def reel(shots, headline, label, lines, source, date, out, theme='stylized', sou
                         style, voice, duck_db, lowres_ok, read_check, track, draft, head_size, credits=credits, strip=strip,
                         products=products, template=template, tribute=tribute, reveal=reveal, profile=profile, pace_ok=pace_ok,
                         skin=skin, person=person, blocky_ok=blocky_ok, apart=apart, page=page, showcase=showcase, showcase_fit=showcase_fit, showcase_bg=showcase_bg, showcase_rows=showcase_rows, sound_fixed=sound_fixed,
-                        facts_at=facts_at)
+                        facts_at=facts_at, timed=timed)
         finally:
             X = keep
     global FINISH
@@ -2477,7 +2477,7 @@ def reel(shots, headline, label, lines, source, date, out, theme='stylized', sou
                         style, voice, duck_db, lowres_ok, read_check, track, draft, head_size, cut, credits=credits, strip=strip,
                         products=products, template=template, tribute=tribute, reveal=reveal, profile=profile, pace_ok=pace_ok,
                         skin=skin, person=person, blocky_ok=blocky_ok, apart=apart, page=page, showcase=showcase, showcase_fit=showcase_fit, showcase_bg=showcase_bg, showcase_rows=showcase_rows, sound_fixed=sound_fixed,
-                        facts_at=facts_at)
+                        facts_at=facts_at, timed=timed)
         finally:
             FINISH = keep_f
     if profile and not PROFILES[profile].get('music', True) and isinstance(track, (tuple, list)) and len(track) > 2:
@@ -2558,7 +2558,7 @@ def reel(shots, headline, label, lines, source, date, out, theme='stylized', sou
             drop = ('top', 'lift', 'size', 'step', 'shade', 'show_size')
             shade_kw = {'shade': True} if SHOW_BG == 'blur' else {}   # a soft dark shade behind the text (3 Dec 2026)
             lines = sorted(lines, key=lambda x: x[1])
-            lines = [(t, (min(a, SHOW_FIRST) if k == 0 else a), (lines[k + 1][1] if k + 1 < len(lines) else end),
+            lines = [(t, (min(a, SHOW_FIRST) if k == 0 and not timed else a), (lines[k + 1][1] if k + 1 < len(lines) else end),
                       {**{q: v for q, v in kw.items() if q not in drop}, 'size': kw.get('show_size') or SHOW_LINE[0],
                        'step': round((kw.get('show_size') or SHOW_LINE[0]) * SHOW_LINE[1] / SHOW_LINE[0]), 'lift': lift,
                        **shade_kw})
