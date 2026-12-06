@@ -1,6 +1,6 @@
 {
  "name": "game-awards-buildup-voiced",
- "out": "cards/2026-12/game-awards-buildup-voiced-reel-v1.mp4",
+ "out": "cards/2026-12/game-awards-buildup-voiced-reel-v2.mp4",
  "verdict": "pass",
  "warnings": [
   {
@@ -55,7 +55,7 @@
   }
  ],
  "job_to_pass_min": 5.1,
- "at": "2026-12-06T02:52:49Z",
+ "at": "2026-12-06T03:01:26Z",
  "findings": [],
  "notes": [
   "length 22.5 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
@@ -64,8 +64,8 @@
   "render_job: lifeless: {\"score\": 38.2, \"still_share\": 0.442, \"longest_still\": 4.4, \"cuts_per_10s\": 3.57, \"held_under_text\": 0.0, \"secs\": 22.4, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}"
  ],
  "autofixed": [],
- "job_sha": "e24d004c803937261c27b3a8a0500c2c091174af",
- "dispatches": 2,
+ "job_sha": "8b9389885287a61d903f6bd1346d3ccb1aaf559c",
+ "dispatches": 3,
  "source_summary": {
   "min_height": 720,
   "max_zoom": 2.67,
@@ -79,18 +79,17 @@
   "cards/2026-12/game-awards-buildup-voiced-look-3.jpg"
  ],
  "person_shown": "n/a",
- "sound": "bed:neon_d (voiced Reel: one steady bed under the whole read, held down under the voice)",
+ "sound": "bed:neon_c (voiced Reel: one steady bed under the whole read, held down under the voice)",
  "shot_read": null,
  "job_path": "jobs/done/game-awards-buildup-voiced.json",
  "stage_minutes": {
   "queue": 0.03,
-  "setup": 0.12,
-  "fetch": 0.44,
-  "shots": 0.12,
-  "checks": 0.73,
-  "render": 2.49,
-  "after": 0.51,
-  "upload": 0.08,
-  "job": 4.3
+  "setup": 0.13,
+  "fetch": 0.38,
+  "shots": 0.11,
+  "checks": 0.74,
+  "render": 2.46,
+  "after": 0.58,
+  "job": 4.28
  }
 }
