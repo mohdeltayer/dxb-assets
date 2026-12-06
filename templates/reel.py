@@ -2709,6 +2709,10 @@ def reel(shots, headline, label, lines, source, date, out, theme='stylized', sou
     if apart:                               # what the design pass lays back: layer, its spans (a, z, fade in) and the clip end
         json.dump({'end': round(end, 3), 'head_secs': head_secs, 'starts': [round(x, 3) for x in starts], 'layers': kept},
                   open(os.path.join(apart['dir'], 'apart.json'), 'w'), ensure_ascii=False, indent=1)
+    if facts_at:                            # voiced Reels: the fact row only while the voice says it (6 Dec 2026)
+        layers = [(p_, *facts_at) if p_ == f'{tmp}/facts.png' else (p_, a_, z_) for p_, a_, z_ in layers]
+        print('facts row: ' + ', '.join(f'{a_:.2f} to {z_:.2f} s' for p_, a_, z_ in layers if p_ == f'{tmp}/facts.png'),
+              flush=True)
     ent = SK.entrance(skin) if skin else None
     args = ['ffmpeg', '-nostdin', '-y', '-v', 'error', '-i', f'{tmp}/cut.{ext}']
     for p, _, _ in layers:
