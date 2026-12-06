@@ -1,0 +1,240 @@
+"""Narrated news Reels (Mohammad, 6 Dec 2026): a job carries the narration take and its script, the server times the
+captions and the shots from the take itself, and the voice is master (STYLE.md "Voiced Reels: the voice is master";
+ops/READ-FIRST.md 4e).
+
+Job keys (the session writes these; the server fills the rest):
+  "narration": {
+      "file": "<voice footage item's file name>",        # the take, listed in "footage" with "kind": "voice" and "repo"
+      "phrases": ["...", "..."],                         # the caption phrases, the script's exact words, in order;
+                                                         # a phrase may carry one "\\n" break, two lines at most
+      "beats": [{"phrases": [0, 1], "shots": [[file, start, focus], ...]}, ...],   # optional: which shots sit under
+                                                         # which phrases; every phrase in exactly one beat, in order
+      "fact_at": [k, m],                                 # optional: the fact row shows from phrase k to the end of m
+      "duck_db": 12, "lead": 0.5, "tail": 1.0            # optional
+  }
+What expand() writes: "voice_master" {file, lead, tail, take_secs, last_word_end, fact_at}, "voice_open" {file, duck_db,
+mode span, offset lead}, "captions" [[t0, t1, phrase]] in take seconds, and, with beats, "shots" with each beat's
+seconds split over its shots so every cut falls between two phrases. Word times come from the take (faster-whisper word
+timestamps, Arabic), matched to the script's words in order; a phrase whose first word is not matched is placed by its
+share of the script's characters between its matched neighbours. With no transcriber the whole timing is by character
+share over the take's speech span (silencedetect), and a warning says so.
+
+  narrate.py check "<script>"                 the narration script: characters (under 350) and the spoken-form rules
+  narrate.py expand <job.json> <take.mp3>     fill the job in place from a local take (a session can run it too)
+"""
+import json
+import re
+import subprocess
+import sys
+import unicodedata
+
+MAX_CHARS = 350
+LEAD, TAIL, DUCK = 0.5, 1.0, 12
+_whisper = None
+
+
+def _dur(p):
+    return float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', p],
+                                capture_output=True, text=True).stdout.strip() or 0)
+
+
+def norm(w):
+    """A word for matching: no diacritics or tatweel, one alef, ى as ي, ة as ه, no punctuation, Latin lower case."""
+    w = ''.join(ch for ch in unicodedata.normalize('NFKD', w) if not unicodedata.combining(ch))
+    w = w.replace('ـ', '')
+    w = re.sub('[إأآٱ]', 'ا', w).replace('ى', 'ي').replace('ة', 'ه').replace('ؤ', 'و').replace('ئ', 'ي')
+    return re.sub(r'[^\w]', '', w).lower()
+
+
+def check(script):
+    """Problems with a narration script, as short strings (empty: fine)."""
+    out = []
+    n = len(script)
+    if n >= MAX_CHARS:
+        out.append(f'{n} characters: keep the narration under {MAX_CHARS}')
+    if re.search(r'\d+%', script) or '%' in script:
+        out.append('a percent sign: write it as spoken (بالمئة)')
+    if re.search(r'[–—]', script):
+        out.append('a dash: use a comma or a full stop')
+    if 'ElevenLabs' in script:
+        out.append('the ElevenLabs line belongs nowhere in the narration')
+    return out
+
+
+def _model():
+    global _whisper
+    if _whisper is None:
+        from faster_whisper import WhisperModel
+        _whisper = WhisperModel('small', device='cpu', compute_type='int8')
+    return _whisper
+
+
+def heard(take):
+    """[(start, end, word)] in the take (faster-whisper, Arabic, word timestamps), or None without a transcriber."""
+    try:
+        m = _model()
+    except Exception as e:                      # noqa: BLE001
+        print(f'narrate: no transcriber ({type(e).__name__}): timing by character share', flush=True)
+        return None
+    import numpy as np                          # decoded by ffmpeg, so the transcriber never opens the file itself
+    pcm = np.frombuffer(subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-i', take, '-ac', '1', '-ar', '16000',
+                                        '-f', 'f32le', '-'], capture_output=True, check=True).stdout, dtype=np.float32)
+    segs, _ = m.transcribe(pcm, language='ar', word_timestamps=True, vad_filter=False, condition_on_previous_text=False)
+    return [(float(w.start), float(w.end), w.word.strip()) for s in segs for w in (s.words or []) if norm(w.word)]
+
+
+def span(take):
+    import voiceopen as VO
+    return VO.speech_span(take) or (0.0, _dur(take))
+
+
+def snap(starts, take):
+    """Each phrase start moved to the voice's own onset after a pause: the transcriber's word starts run about 0.25 s
+    early (measured on the Game Awards take, 6 Dec 2026). Within -0.2 to +0.6 s of the start, the first 10 ms frame
+    above -35 dB after the last frame below -45 dB; a start with no pause there (a phrase that runs straight on) stays."""
+    import numpy as np
+    x = np.frombuffer(subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-i', take, '-ac', '1', '-ar', '16000', '-f',
+                                      'f32le', '-'], capture_output=True, check=True).stdout, dtype=np.float32)
+    h = 160
+    db = 20 * np.log10(np.sqrt(np.convolve(x ** 2, np.ones(h) / h, 'same'))[::h] + 1e-6)
+    out = []
+    for t in starts:
+        if t is None:
+            out.append(t)
+            continue
+        a, b = max(0, int((t - 0.2) * 100)), min(len(db), int((t + 0.6) * 100))
+        quiet = [i for i in range(a, b) if db[i] < -45]
+        new = t
+        if quiet:
+            q = quiet[-1] if quiet[-1] < b - 1 else None
+            loud = [i for i in range(q + 1, b) if db[i] > -35] if q is not None else []
+            if loud:
+                new = loud[0] / 100
+        out.append(round(new, 2))
+    return out
+
+
+def phrase_times(phrases, take):
+    """[(start, end)] per phrase in take seconds, and the last word's end. Each phrase starts at its first word and runs
+    to the next phrase's start; the last runs to the last word's end."""
+    toks, owner = [], []
+    for i, p in enumerate(phrases):
+        for w in p.split():
+            if norm(w):
+                toks.append(norm(w))
+                owner.append(i)
+    words = heard(take)
+    a0, b0 = span(take)
+    starts = [None] * len(phrases)
+    last_end = b0
+    if words:
+        import difflib
+        got = [norm(w) for _, _, w in words]
+        sm = difflib.SequenceMatcher(None, toks, got, autojunk=False)
+        hit = {}
+        for blk in sm.get_matching_blocks():
+            for k in range(blk.size):
+                hit[blk.a + k] = blk.b + k
+        for ti, wi in sorted(hit.items()):
+            i = owner[ti]
+            first_tok = owner.index(i)
+            if starts[i] is None and ti - first_tok <= 1:   # the phrase's first or second word heard
+                starts[i] = words[wi][0] if ti == first_tok else max(0.0, words[wi][0] - 0.25)
+        last_end = max(w[1] for w in words)
+        print(f'narrate: {len(hit)} of {len(toks)} script words matched in the take', flush=True)
+    if starts[0] is None:
+        starts[0] = a0
+    # fill the unmatched by character share between matched neighbours, keeping order
+    chars = [len(p.replace('\n', ' ')) for p in phrases]
+    known = [(i, s) for i, s in enumerate(starts) if s is not None]
+    known.append((len(phrases), last_end))
+    for (i, si), (j, sj) in zip(known, known[1:]):
+        tot = sum(chars[i:j]) or 1
+        acc = si
+        for k in range(i + 1, j):
+            acc += (sj - si) * chars[k - 1] / tot
+            starts[k] = round(acc, 2)
+    starts = snap(starts, take)
+    for k in range(1, len(starts)):             # strictly increasing
+        if starts[k] <= starts[k - 1]:
+            starts[k] = starts[k - 1] + 0.4
+    ends = starts[1:] + [max(last_end, starts[-1] + 0.4)]
+    return [(round(a, 2), round(b, 2)) for a, b in zip(starts, ends)], round(last_end, 2)
+
+
+def expand(job, take):
+    """Fill voice_master, voice_open, captions (and shots, with beats) from the take. Returns a short note."""
+    n = job['narration']
+    phrases = [str(p) for p in n['phrases']]
+    lead, tail = float(n.get('lead', LEAD)), float(n.get('tail', TAIL))
+    take_secs = round(_dur(take), 3)
+    times, last_end = phrase_times(phrases, take)
+    job['captions'] = [[a, b, p] for (a, b), p in zip(times, phrases)]
+    vm = {'file': n['file'], 'lead': lead, 'tail': tail, 'take_secs': take_secs, 'last_word_end': last_end}
+    if n.get('fact_at'):
+        k, m = n['fact_at']
+        vm['fact_at'] = [times[k][0], times[m][1]]
+    job['voice_master'] = vm
+    job['voice_open'] = {'file': n['file'], 'duck_db': int(n.get('duck_db', DUCK)), 'mode': 'span', 'offset': lead}
+    job.setdefault('lines', [])
+    job['lines'] = []
+    job['autofix'] = False
+    job['story_blocks'] = False
+    job['cut'] = True
+    job.setdefault('pace_ok', 'narrated Reel: shots cut on the voice\'s pauses')
+    total = round(lead + take_secs + tail, 2)    # the Reel body is set by the audio
+    if n.get('beats'):
+        shots, bounds = [], []
+        for bi, beat in enumerate(n['beats']):
+            ps = beat['phrases']
+            a = 0.0 if bi == 0 else lead + times[ps[0]][0]
+            b = total if bi == len(n['beats']) - 1 else lead + times[n['beats'][bi + 1]['phrases'][0]][0]
+            sh = beat['shots']
+            per = (b - a) / len(sh)
+            for s in sh:
+                f, st = s[0], float(s[1])
+                foc = s[2] if len(s) > 2 else None
+                shots.append([f, st, round(per, 2), foc])
+            bounds.append(round(b, 2))
+        drift = round(total - sum(s[2] for s in shots), 2)   # rounding left over goes to the last shot
+        shots[-1][2] = round(shots[-1][2] + drift, 2)
+        job['shots'] = shots
+    else:
+        have = sum(float(s[2]) for s in job.get('shots') or [] if isinstance(s, list) and len(s) > 2)
+        if job.get('shots') and abs(have - total) > 0.05:
+            s = job['shots'][-1]
+            s[2] = round(float(s[2]) + total - have, 2)  # the last shot carries the difference: the audio sets the length
+    return (f'narration: take {take_secs} s, {len(phrases)} captions, body {total} s '
+            f'({lead} s lead + take + {tail} s tail), last word {last_end} s')
+
+
+def prepare(job):
+    """Before anything is fetched: a placeholder voice_master (so every step treats the job as voiced from the start) and,
+    with beats, the shots at a nominal length; expand() sets the real times once the take is on disk."""
+    n = job.get('narration')
+    if not n or job.get('voice_master'):
+        return False
+    job['voice_master'] = {'file': n['file'], 'lead': float(n.get('lead', LEAD)), 'tail': float(n.get('tail', TAIL)),
+                           'pending': True}
+    if n.get('beats') and not job.get('shots'):
+        job['shots'] = [[s[0], float(s[1]), 2.0, s[2] if len(s) > 2 else None] for b in n['beats'] for s in b['shots']]
+    return True
+
+
+def main(argv):
+    if argv[:1] == ['check']:
+        probs = check(argv[1])
+        print(f'{len(argv[1])} characters' + ('' if not probs else ': ' + '; '.join(probs)))
+        return 1 if probs else 0
+    if argv[:1] == ['expand']:
+        jp, take = argv[1], argv[2]
+        job = json.load(open(jp, encoding='utf-8'))
+        print(expand(job, take))
+        json.dump(job, open(jp, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+        return 0
+    print(__doc__)
+    return 2
+
+
+if __name__ == '__main__':
+    sys.exit(main(sys.argv[1:]))

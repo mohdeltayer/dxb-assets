@@ -3077,6 +3077,8 @@ def run(job, draft=False):
         raise SystemExit(f'render_job: fact flag in the brief: {SG_.fact_flag(job)}')
     reel.CLEAN_MAP = job.get('clean_map')       # pre-render map (templates/prerender.py); None changes nothing
     quality(job)
+    import narrate as NR_
+    NR_.prepare(job)                            # narrated Reel (Mohammad, 6 Dec 2026): voiced from the first step
     if job.get('person'):                       # people plate fix (1 Dec 2026): a name or no plate, before the photo is fetched
         import personfix as PF
         SG_.guarded('person plate', PF.fix, job)
@@ -3094,6 +3096,8 @@ def run(job, draft=False):
         SG_.guarded('game footage', game_footage, job)   # each game named gets its own footage (4 Dec 2026, point 4)
     for item in job.get('footage', []):
         fetch(item)
+    if (job.get('voice_master') or {}).get('pending'):   # the take is on disk: captions and shots timed from it
+        print('render_job: ' + NR_.expand(job, C.U + job['narration']['file']), flush=True)
     if SG_.soft(job) and job.get('layout') == 'showcase':
         SG_.guarded('mezzanine', mezzanine, job)  # 4K sources to 1080p once: the picture box is at most 1080 wide
     gfx(job)
