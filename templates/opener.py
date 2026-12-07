@@ -960,7 +960,7 @@ def art_rank(v, shift):
             v.get('subject') in ('face', 'figure'), bool(v.get('ok')))
 
 
-def hook_shift(frame, box, verify=None):
+def hook_shift(frame, box, verify=None, logos=()):
     """Pixels to move the hook block down (7 Dec 2026, 2): the calmest band in the upper half, never across a face or
     read text. Detail is measured as edge strength under the block (a logo, a face, a busy figure all score high);
     0 keeps the hook under the chip. None when every place in the upper half crosses a face."""
@@ -980,7 +980,8 @@ def hook_shift(frame, box, verify=None):
             w_, h_ = o[2] - o[0], o[3] - o[1]
             hard.append((o[0] - 0.35 * w_, o[1] - 0.6 * h_, o[2] + 0.35 * w_, o[3] + 0.6 * h_))
         read = [tuple(w[1:5]) for w in FP.words(frame)]
-        for x0_, y0_, x1_, y1_ in read:         # the art's own logo, never under our hook (Galactic Racer, 7 Dec 2026:
+        for x0_, y0_, x1_, y1_ in read + [tuple(b) for b in logos]:   # logos read on the source art (the enlarged
+                                                                       # crop reads nothing there, Galactic Racer)         # the art's own logo, never under our hook (Galactic Racer, 7 Dec 2026:
             hh = y1_ - y0_                      # off the faces, the hook went onto «GALACTIC RACER»); a read word is
             if hh >= 0.015:                     # one line of a logo block: its lines above and below count too
                 hard.append((max(0.0, x0_ - 0.06), max(0.0, y0_ - hh), min(1.0, x1_ + 0.06), min(1.0, y1_ + 1.6 * hh)))
@@ -1292,6 +1293,22 @@ def build(job, upath, video, resolved=None):
                 return not any(w in ('face under our text', 'figure under our text') for w in why)
             return ok
 
+        def art_logos(src, focus):                  # the words read on the art itself, in the crop's coordinates
+            iw_, ih_ = Image.open(src).size
+            k_ = max(W / iw_, H / ih_)
+            sw, shh = max(W, round(iw_ * k_)), max(H, round(ih_ * k_))
+            x_, y_ = round((sw - W) * focus), round((shh - H) * 0.3)
+            out_ = []
+            try:
+                read_ = FP.words(src)
+            except Exception:                       # noqa: BLE001
+                read_ = []
+            for _, a0, b0, a1, b1 in read_:
+                c = ((a0 * sw - x_) / W, (b0 * shh - y_) / H, (a1 * sw - x_) / W, (b1 * shh - y_) / H)
+                if c[2] > 0 and c[0] < 1 and c[3] > 0 and c[1] < 1:
+                    out_.append(tuple(min(1.0, max(0.0, v)) for v in c))
+            return out_
+
         ka_pick = None
         for k_, (kind_, art, url_) in enumerate(ka_src[:5]):   # key art first (Mohammad, 7 Dec 2026, 1): judged by the
             art = FP.unbar(art) if kind_ != 'person photo' else art   # cover rules for its crop, never replaced by a frame
@@ -1306,7 +1323,7 @@ def build(job, upath, video, resolved=None):
             fr = place(art, focus, n)
             mean, spread = frame_score(fr, box)
             v = dict(v, rules_ok=v['ok'], note=kind_, motion=(False, 0.0, kind_), url=url_)
-            sft_ = hook_shift(fr, box, verify=clear_of(art, focus, mask))   # a clean place for the hook in the upper
+            sft_ = hook_shift(fr, box, verify=clear_of(art, focus, mask), logos=art_logos(art, focus))   # a clean place for the hook in the upper
                                                     # half (7 Dec 2026, 2), confirmed by the cover judge itself
             v['shift'] = sft_
             if sft_ is not None:                    # the judge read the crop with the hook moved: under-text is cleared
