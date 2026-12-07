@@ -88,7 +88,13 @@ def parse(line):
             for seg in re.findall(r'[A-Za-z0-9&:\'’.\-]+(?:\s+[A-Za-z0-9&:\'’.\-]+)*|[^A-Za-z0-9&:\'’.\-]+', part):
                 if seg.strip():
                     out.append((seg, False))
-    return out
+    merged = []                                  # a run of punctuation only joins the run before it («المهام.»)
+    for t, a in out:
+        if merged and re.fullmatch(r'\s*[.،,؛:!؟?]+\s*', t):
+            merged[-1] = (merged[-1][0].rstrip() + t.strip(), merged[-1][1])
+        else:
+            merged.append((t, a))
+    return merged
 
 
 def pill(d, im, text, right, y, size=40):
@@ -207,32 +213,45 @@ def body_layer(spec, art):
 
 def cover(spec, art, tmp):
     """The key art placed once, whole: scaled to cover 9:16 and cropped around its subject, the logo whole or out,
-    the hook in white with a dark edge where it crosses no face; the pill above it. Refused if it repeats or seams."""
-    import numpy as np
-    im = Image.open(art).convert('RGB')
-    ww = min(1.0, im.height * W / H / im.width)
-    focus = OP.salient_focus(art, ww) if ww < 1.0 else 0.5
-    focus = OP.logo_safe_focus(art, ww, focus)
-    k = max(W / im.width, H / im.height)
-    im = im.resize((max(W, round(im.width * k)), max(H, round(im.height * k))), Image.LANCZOS)
-    x, y = round((im.width - W) * focus), round((im.height - H) * 0.3)
-    fr = im.crop((x, y, x + W, y + H))
-    fp = f'{tmp}/cover-art.png'
-    fr.save(fp)
-    bad = OP.cover_defects(fp)
+    the hook in white with a dark edge where it crosses no face and no printed text; the pill above it. Crops are
+    tried until one is clean; a cover that repeats or seams is refused."""
+    im0 = Image.open(art).convert('RGB')
+    ww = min(1.0, im0.height * W / H / im0.width)
+    first = OP.salient_focus(art, ww) if ww < 1.0 else 0.5
+    tries = [first] + ([f for f in (0.5, 0.2, 0.8, 0.35, 0.65, 0.05, 0.95) if abs(f - first) > 0.04] if ww < 1.0 else [])
     lines = spec['hook'].split('\n')
+    bh = len(lines) * 104
+    box = (SAFE_L, 384, SAFE_R, 384 + bh)
+    k = max(W / im0.width, H / im0.height)
+    im = im0.resize((max(W, round(im0.width * k)), max(H, round(im0.height * k))), Image.LANCZOS)
+    pick = None
+    for f0 in tries:
+        focus = OP.logo_safe_focus(art, ww, f0)
+        x, y = round((im.width - W) * focus), round((im.height - H) * 0.3)
+        fr = im.crop((x, y, x + W, y + H))
+        fp = f'{tmp}/cover-art-{len(tries)}-{f0:.2f}.png'
+        fr.save(fp)
+        s = OP.hook_shift(fp, box)
+        bad = OP.cover_defects(fp)
+        hit = []
+        if s is not None:
+            y0, y1 = (box[1] + s) / H, (box[3] + s) / H
+            hit = [w[0] for w in FP.words(fp) if w[1] < box[2] / W and w[3] > box[0] / W and w[2] < y1 and w[4] > y0]
+        print(f'samples: cover crop {focus:.2f}: hook place {s}, text under the hook {hit}, defects {bad}', flush=True)
+        if s is not None and not hit and not bad:
+            pick = (fr, fp, focus, s, bad)
+            break
+        if pick is None and s is not None and not bad:
+            pick = (fr, fp, focus, s, bad)
+    if pick is None:
+        raise ValueError('samples: no crop of the key art leaves the hook clear of faces')
+    fr, fp, focus, s, bad = pick
     fh = font('Bold', 84)
     probe = ImageDraw.Draw(Image.new('L', (W, H)))
-    bh = len(lines) * 104
-    box = (SAFE_L, 420, SAFE_R, 420 + bh)
-    s = OP.hook_shift(fp, box)
-    if s is None:
-        print('samples: every hook place in the upper half crosses a face; the hook goes to the lower band', flush=True)
-        s = 1480 - 260 - bh - 420
     cv = fr.convert('RGBA')
     d = ImageDraw.Draw(cv)
     py = pill(d, cv, spec['pill'], SAFE_R, SAFE_T + 10)
-    ty = 420 + s
+    ty = box[1] + s
     for ln in lines:
         runs = parse(ln)
         tw = sum(text_w(probe, t.strip(), fh, not is_latin(t)) for t, _ in runs) + probe.textlength(' ', font=fh) * (len(runs) - 1)
