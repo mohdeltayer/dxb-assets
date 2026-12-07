@@ -595,7 +595,10 @@ def _text_blocks(job):
     full lines a block (a block over three lines is cut at the comma nearest its middle, else after its second line),
     every line opening on an Arabic word, each block over its share of the shots and on screen long enough to read once
     (reel.read_secs; the block's last shot grows when it is short)."""
-    BLOCK_LINES[0] = reel.SHOW_TEXT_ROWS if job.get('showcase_fit') == 'hero' else 3
+    head = str(job.get('headline') or '')       # the fixed layout keeps the picture full width: under a two-line
+    two_head = '\n' in head.strip() or len(head) > 24   # headline the story takes two rows (7 Dec 2026)
+    BLOCK_LINES[0] = reel.SHOW_TEXT_ROWS if (job.get('showcase_fit') == 'hero' or
+                                             (job.get('showcase_fit') == 'full' and two_head)) else 3
     sp = re.sub(r'\s+', ' ', str(job.get('spoken') or '')).strip()
     if not sp:
         return None

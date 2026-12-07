@@ -771,6 +771,7 @@ def showcase_reason(v):
 SHOW_FITS = ('fit', 'wide', 'tall', 'hero', 'full')
 SHOW_TEXT_ROWS = 2                      # the hero layout shows one or two story lines at a time (5 Dec 2026)
 FULL_TEXT_ROWS = 3                      # the fixed layout (7 Dec 2026): the 16:9 picture leaves room for three
+FULL_ROWS = [FULL_TEXT_ROWS]            # rows the full box was placed for (two under a two-line headline)
 HERO_GAP = 18                           # between the bands' text and the hero picture
 HERO_FULL = -1                          # a shot's focus meaning "full-width 16:9, no crop" (a face or text the crop would cut)     # studio options (idle build 10 Nov 2026; Mohammad picks in the gallery)
 
@@ -793,7 +794,7 @@ def showcase_box(head_end, facts, rows=2, fit='fit'):
         return 0, y, bw, bh, (G.SAFE_BOTTOM - 40) - last
     if fit in ('hero', 'full'):                # 'hero': edge to edge and taller, cropped toward 5:4 (5 Dec 2026); 'full': the
         size, step = SHOW_LINE                 # agreed layout (Mohammad, 7 Dec 2026): full width in its own 16:9, never cropped
-        band_top = last - step * ((FULL_TEXT_ROWS if fit == 'full' else SHOW_TEXT_ROWS) - 1) - size
+        band_top = last - step * ((FULL_ROWS[0] if fit == 'full' else SHOW_TEXT_ROWS) - 1) - size
         y0, y1 = head_end + HERO_GAP, band_top - HERO_GAP
         bh = (W * 9 // 16 // 2 * 2) if fit == 'full' else min(W * 4 // 5, y1 - y0) // 2 * 2
         if bh < W * 9 // 16 or y1 - y0 < W * 9 // 16:
@@ -2518,7 +2519,29 @@ def reel(shots, headline, label, lines, source, date, out, theme='stylized', sou
             import platchips as PCH            # the platform chips' row under the header (Mohammad, 4 Dec 2026)
             plats = list(PLATFORMS) if PLATFORMS and PCH.fits(PLATFORMS, W - L - R) else []
             got = None
-            if showcase_fit in ('hero', 'full'):   # the hero box first with every chip option (5 Dec 2026): the body's
+            if showcase_fit == 'full':            # the fixed layout (Mohammad, 7 Dec 2026): the picture keeps full width;
+                FULL_ROWS[0] = FULL_TEXT_ROWS      # the text gives way instead, in order: two story rows, the chips to the
+                chip_opts = [plats, plats[:4], []] if len(plats) > 4 else [plats, []]   # cover, then the fact row
+                for rows_, facts_ in ((FULL_TEXT_ROWS, True), (SHOW_TEXT_ROWS, True), (SHOW_TEXT_ROWS, False)):
+                    FULL_ROWS[0] = rows_
+                    for opt in chip_opts:
+                        try:
+                            got = showcase_box(HEAD_GEOM['end'] + (PCH.row_height(opt) + PLAT_PAD if opt else 0),
+                                               bool(strip) and facts_, rows=showcase_rows, fit='full')
+                        except ValueError:
+                            continue
+                        if opt != plats:
+                            print('showcase: platform chips left to the cover so the picture keeps full width', flush=True)
+                        if rows_ != FULL_TEXT_ROWS:
+                            print('showcase: two story rows under the full-width picture (two-line headline)', flush=True)
+                        if strip and not facts_:
+                            print('showcase: the fact row left out so the picture keeps full width', flush=True)
+                            strip = None
+                        plats = opt
+                        break
+                    if got:
+                        break
+            elif showcase_fit == 'hero':           # the hero box first with every chip option (5 Dec 2026): the body's
                 for opt in ([plats, plats[:4], []] if len(plats) > 4 else [plats, []]):   # chips go before the
                     try:                           # picture shrinks to the old window (the cover keeps the chips)
                         got = showcase_box(HEAD_GEOM['end'] + (PCH.row_height(opt) + PLAT_PAD if opt else 0),
