@@ -1,10 +1,11 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-07T14:35:05Z",
- "seq": 1356,
+ "generated_at": "2026-12-07T14:52:10Z",
+ "seq": 1357,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [
+ "items": [],
+ "recent": [
   {
    "id": 33873,
    "source": "PlayStation (YouTube)",
@@ -25,9 +26,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1356
-  }
- ],
- "recent": [
+  },
   {
    "id": 33872,
    "source": "Nintendo US",
@@ -207,7 +206,7 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-07T14:35:04Z",
+  "last_poll_at": "2026-12-07T14:50:15Z",
   "sources_enabled": 112,
   "sources_ok": 111,
   "sources_failing": 0,
