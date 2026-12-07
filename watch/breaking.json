@@ -1,10 +1,24 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-07T18:30:12Z",
- "seq": 1367,
+ "generated_at": "2026-12-07T18:45:10Z",
+ "seq": 1368,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 34172,
+   "source": "Nintendo US",
+   "source_kind": "page",
+   "title": "12/07/26 Keep your family’s experiences fun and safe with the Nintendo Switch Parental Controls app Attention parents and guardians (and other curious folks)! P",
+   "url": "https://www.nintendo.com/us/whatsnew/keep-your-familys-experiences-fun-and-safe-with-the-nintendo-switch-parental-controls-app/",
+   "published": null,
+   "first_seen": "2026-12-07T18:45:05Z",
+   "media": [],
+   "breaking_source": true,
+   "breaking_seq": 1368
+  }
+ ],
+ "recent": [
   {
    "id": 34151,
    "source": "Xbox Wire",
@@ -16,9 +30,7 @@
    "media": [],
    "breaking_source": true,
    "breaking_seq": 1367
-  }
- ],
- "recent": [
+  },
   {
    "id": 34106,
    "source": "PlayStation Blog",
@@ -314,7 +326,7 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-07T18:30:05Z",
+  "last_poll_at": "2026-12-07T18:45:05Z",
   "sources_enabled": 112,
   "sources_ok": 112,
   "sources_failing": 0,
