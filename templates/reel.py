@@ -770,6 +770,7 @@ def showcase_reason(v):
 
 SHOW_FITS = ('fit', 'wide', 'tall', 'hero', 'full')
 SHOW_TEXT_ROWS = 2                      # the hero layout shows one or two story lines at a time (5 Dec 2026)
+FULL_TEXT_ROWS = 3                      # the fixed layout (7 Dec 2026): the 16:9 picture leaves room for three
 HERO_GAP = 18                           # between the bands' text and the hero picture
 HERO_FULL = -1                          # a shot's focus meaning "full-width 16:9, no crop" (a face or text the crop would cut)     # studio options (idle build 10 Nov 2026; Mohammad picks in the gallery)
 
@@ -792,7 +793,7 @@ def showcase_box(head_end, facts, rows=2, fit='fit'):
         return 0, y, bw, bh, (G.SAFE_BOTTOM - 40) - last
     if fit in ('hero', 'full'):                # 'hero': edge to edge and taller, cropped toward 5:4 (5 Dec 2026); 'full': the
         size, step = SHOW_LINE                 # agreed layout (Mohammad, 7 Dec 2026): full width in its own 16:9, never cropped
-        band_top = last - step * (SHOW_TEXT_ROWS - 1) - size
+        band_top = last - step * ((FULL_TEXT_ROWS if fit == 'full' else SHOW_TEXT_ROWS) - 1) - size
         y0, y1 = head_end + HERO_GAP, band_top - HERO_GAP
         bh = (W * 9 // 16 // 2 * 2) if fit == 'full' else min(W * 4 // 5, y1 - y0) // 2 * 2
         if bh < W * 9 // 16 or y1 - y0 < W * 9 // 16:

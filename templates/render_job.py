@@ -592,7 +592,7 @@ def _text_blocks(job):
     full lines a block (a block over three lines is cut at the comma nearest its middle, else after its second line),
     every line opening on an Arabic word, each block over its share of the shots and on screen long enough to read once
     (reel.read_secs; the block's last shot grows when it is short)."""
-    BLOCK_LINES[0] = reel.SHOW_TEXT_ROWS if job.get('showcase_fit') in ('hero', 'full') else 3
+    BLOCK_LINES[0] = reel.SHOW_TEXT_ROWS if job.get('showcase_fit') == 'hero' else 3
     sp = re.sub(r'\s+', ' ', str(job.get('spoken') or '')).strip()
     if not sp:
         return None
@@ -2545,10 +2545,17 @@ def textcheck(job, collect=None):
             print('HOOK_LIMIT_JSON: ' + json.dumps(_OP.chars_per_line(), ensure_ascii=False), flush=True)
         show = showcase_of(job)                # the showcase draws its lines, facts and credits in the bottom band
         if show:
-            try:
-                lift = reel.showcase_box(reel.HEAD_GEOM['end'], bool(job.get('strip')), fit=job.get('showcase_fit') or 'wide')[4]
-            except ValueError:
-                lift = reel.showcase_box(reel.HEAD_GEOM['end'], bool(job.get('strip')))[4]
+            head_end = (reel.HEAD_GEOM or {}).get('end')
+            if head_end is None:                # the headline itself failed above (it is in the report): no box to place
+                lift = 0
+            else:
+                try:
+                    lift = reel.showcase_box(head_end, bool(job.get('strip')), fit=job.get('showcase_fit') or 'wide')[4]
+                except ValueError:
+                    try:
+                        lift = reel.showcase_box(head_end, bool(job.get('strip')))[4]
+                    except ValueError:
+                        lift = 0
         n, drawn = 0, []
         for a, b, texts in job['lines']:
             for x in texts:
