@@ -1,6 +1,6 @@
 {
  "name": "fire-emblem-fortunes-weave-wave-2-dec-16-nintendo",
- "out": "cards/2026-12/fire-emblem-fortunes-weave-wave-2-dec-16-nintendo-reel-v3.mp4",
+ "out": "cards/2026-12/fire-emblem-fortunes-weave-wave-2-dec-16-nintendo-reel-v4.mp4",
  "verdict": "pass",
  "warnings": [
   {
@@ -13,12 +13,12 @@
   },
   {
    "stage": "fill",
-   "detail": "ValueError: an empty band in the finished Reel (no empty band at any second, Mohammad 8 Nov 2026): 0.05 s: 332 px of empty band from y 1116; 4.43 s: 184 px of empty band from y 1120; 6.96 s: 180 px of empty band from y 1120; 8.81 s: 172 px of empty band from y 1120; 10.38 s: 172 px of empty band from y 1120; 11.95 s: 188 px of empty band from y 1120; 13.65 s: 176 px of empty band from y 1116; 15.58 s: 180 px of empty band from y 1120; 17.60 s: 180 px of empty band from y 1120. Keep the headline in the top band and a line in the bottom band at every second (showcase layout), or fill the frame c"
+   "detail": "ValueError: an empty band in the finished Reel (no empty band at any second, Mohammad 8 Nov 2026): 0.05 s: 248 px of empty band from y 580; 1.48 s: 212 px of empty band from y 580. Keep the headline in the top band and a line in the bottom band at every second (showcase layout), or fill the frame cropped to the subject."
   }
  ],
  "ladder": [],
- "job_to_pass_min": 6.4,
- "at": "2026-12-07T14:33:55Z",
+ "job_to_pass_min": 24.2,
+ "at": "2026-12-07T15:19:09Z",
  "findings": [],
  "notes": [
   "length 23.7 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
@@ -26,11 +26,11 @@
   "source quality: fire-emblem-fortunes-weave-wave-2-dec-16-nintendo-nintendo-2.mp4: low bitrate 2.9 Mbps (floor 3.0 Mbps for 1280x720 at 30 fps) (lowbit)",
   "source quality: fire-emblem-fortunes-weave-wave-2-dec-16-nintendo-nintendo-1.mp4: low bitrate 2.7 Mbps (floor 3.0 Mbps for 1280x720 at 30 fps) (lowbit)",
   "render_job: audio split: not applied, audio as rendered; reason job sets audio_split false",
-  "render_job: lifeless: {\"score\": 31.5, \"still_share\": 0.496, \"longest_still\": 2.2, \"cuts_per_10s\": 2.54, \"held_under_text\": 0.0, \"secs\": 23.6, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+  "render_job: lifeless: {\"score\": 28.2, \"still_share\": 0.424, \"longest_still\": 2.2, \"cuts_per_10s\": 5.51, \"held_under_text\": 0.0, \"secs\": 23.6, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
  ],
  "autofixed": [],
- "job_sha": "e3a4fdcf0a2219189844a942992bbd009ebbea7e",
- "dispatches": 4,
+ "job_sha": "139a423718bbb8028e7e12e6bcb246d5a6d6fe4f",
+ "dispatches": 5,
  "source_summary": {
   "min_height": 720,
   "max_zoom": 2.89,
@@ -48,14 +48,13 @@
  "shot_read": null,
  "job_path": "jobs/done/fire-emblem-fortunes-weave-wave-2-dec-16-nintendo.json",
  "stage_minutes": {
-  "queue": 1.8,
-  "setup": 0.13,
-  "fetch": 0.39,
-  "shots": 0.19,
-  "checks": 0.35,
-  "render": 1.89,
+  "queue": 19.78,
+  "setup": 0.12,
+  "fetch": 0.29,
+  "shots": 0.17,
+  "checks": 0.29,
+  "render": 1.83,
   "after": 1.05,
-  "upload": 0.35,
-  "job": 3.88
+  "job": 3.63
  }
 }
