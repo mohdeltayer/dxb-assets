@@ -975,7 +975,10 @@ def hook_shift(frame, box):
         for b in det.get('boxes') or []:        # every person's head: the top fifth of the figure (stylised art)
             if len(b) > 4 and b[4] == 0 and b[3] - b[1] >= 0.2:
                 obs.append((b[0], b[1], b[2], b[1] + (b[3] - b[1]) * 0.22))
-        hard = list(obs)
+        hard = []                               # a face box is the face only: the hook keeps off the whole head
+        for o in obs:                           # around it (Galactic Racer, 7 Dec 2026: the hook sat on the alien's head)
+            w_, h_ = o[2] - o[0], o[3] - o[1]
+            hard.append((o[0] - 0.35 * w_, o[1] - 0.6 * h_, o[2] + 0.35 * w_, o[3] + 0.6 * h_))
         obs += [tuple(t[:4]) for t in det.get('text') or []] + [tuple(w[1:5]) for w in FP.words(frame)]
     except Exception as e:                      # noqa: BLE001
         print(f'opener: hook placement read failed ({type(e).__name__}); detail only', flush=True)

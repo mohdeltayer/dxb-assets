@@ -27,7 +27,7 @@ from PIL import Image, ImageDraw, ImageFilter   # noqa: E402
 A, G = reel.A, reel.G
 W, H = 1080, 1920
 SAFE_L, SAFE_R, SAFE_T, SAFE_B = 96, 910, 285, 1480
-WIN = (60, 470, 960, 540)                        # x, y, w, h: the one window, same place and size in every sample
+WIN = (90, 432, 900, 506)                        # x, y, w, h: the one window, same place and size in every sample
 RADIUS = 34
 PANEL = (30, 29, 74)
 EDGE = (63, 61, 168)
@@ -141,9 +141,9 @@ def body_layer(spec, art):
     bg = ground(art)
     d = ImageDraw.Draw(bg)
     y = pill(d, bg, spec['pill'], SAFE_R, SAFE_T + 10)
-    ft = font('Bold', 52)
+    ft = font('Bold', 44)
     title = spec['title']
-    d.text((SAFE_R - text_w(d, title, ft, not is_latin(title)), y + 14), title, font=ft, fill=A.INK,
+    d.text((SAFE_R - text_w(d, title, ft, not is_latin(title)), y + 4), title, font=ft, fill=A.INK,
            **(G.AR if not is_latin(title) else {}))
     x, wy, ww, wh = WIN
     sh = Image.new('RGBA', (ww + 40, wh + 40), (0, 0, 0, 0))
@@ -151,28 +151,28 @@ def body_layer(spec, art):
     bg.alpha_composite(sh.filter(ImageFilter.GaussianBlur(14)), (x - 20, wy - 20))
     edge = rounded((ww + 6, wh + 6), RADIUS + 3, EDGE + (255,))
     bg.alpha_composite(edge, (x - 3, wy - 3))
-    cy = wy + wh + 40
-    fl, fv = font('Medium', 36), font('Bold', 44)
+    cy = wy + wh + 28
+    fl, fv = font('Medium', 34), font('Bold', 42)
     for row in spec.get('rows') or []:           # fact rows: icon right, label, value
-        icon(d, SAFE_R - 26, cy + 30, row.get('icon', 'bullet'))
+        icon(d, SAFE_R - 26, cy + 28, row.get('icon', 'bullet'), r=24)
         if row.get('label'):
             lx = draw_runs(d, SAFE_R - 72, cy + 8, [(row['label'], False)], fl, base=A.BODY)
             draw_runs(d, lx - 18, cy + 2, parse(row['value']), fv)
         else:
             draw_runs(d, SAFE_R - 72, cy + 2, parse(row['value']), fv)
-        cy += 78
+        cy += 66
     if spec.get('card'):
-        fc = font('Bold', 42)
+        fc = font('Bold', 38)
         lines = spec['card']
-        ch = 44 + len(lines) * 62
+        ch = 32 + len(lines) * 54
         card = rounded((SAFE_R - SAFE_L, ch), 28, PANEL + (236,))
         bg.alpha_composite(card, (SAFE_L, cy + 8))
         d.rounded_rectangle((SAFE_R - 8, cy + 28, SAFE_R - 2, cy + ch - 12), 3, fill=ACCENT)
-        ty = cy + 28
+        ty = cy + 18
         for ln in lines:
             draw_runs(d, SAFE_R - 34, ty, parse(ln), fc)
-            ty += 62
-        cy += ch + 24
+            ty += 54
+        cy += ch + 16
     if spec.get('platforms'):
         lx = SAFE_R
         for name in spec['platforms']:
@@ -181,14 +181,14 @@ def body_layer(spec, art):
                 print(f'samples: no logo for {name}', flush=True)
                 continue
             lg = Image.open(p).convert('RGBA')
-            k = 46 / lg.height
-            lg = lg.resize((max(1, round(lg.width * k)), 46), Image.LANCZOS)
-            plate = rounded((lg.width + 36, 70), 18, PANEL + (220,))
-            plate.alpha_composite(lg, (18, 12))
+            k = 40 / lg.height
+            lg = lg.resize((max(1, round(lg.width * k)), 40), Image.LANCZOS)
+            plate = rounded((lg.width + 32, 62), 16, PANEL + (220,))
+            plate.alpha_composite(lg, (16, 11))
             lx -= plate.width
             bg.alpha_composite(plate, (lx, cy + 6))
             lx -= 14
-        cy += 90
+        cy += 76
     if cy > SAFE_B - 64:
         raise ValueError(f'samples: content runs to y {cy}, past the footer; fewer rows')
     fy = SAFE_B - 52                             # the slim footer: mark, name, handle
