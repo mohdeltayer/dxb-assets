@@ -27,7 +27,9 @@ from PIL import Image, ImageDraw, ImageFilter   # noqa: E402
 A, G = reel.A, reel.G
 W, H = 1080, 1920
 SAFE_L, SAFE_R, SAFE_T, SAFE_B = 96, 910, 285, 1480
-WIN = (90, 432, 900, 506)                        # x, y, w, h: the one window, same place and size in every sample
+WIN_W = 980                                      # the window: nearly full width, 16:9 (v2, Mohammad 7 Dec: larger)
+WIN_MIN = 900
+VAL, LAB, CARD, CHIPS, TITLE = 84, 46, 76, 44, 44   # v2 sizes: fact values and card text twice v1's (42, 38)
 RADIUS = 34
 PANEL = (30, 29, 74)
 EDGE = (63, 61, 168)
@@ -57,7 +59,7 @@ def is_latin(s):
     return not re.search('[؀-ۿ]', s)
 
 
-def draw_runs(d, right, y, runs, f, base=A.INK, accent=ACCENT):
+def draw_runs(d, right, y, runs, f, base=A.INK, accent=ACCENT, safe_l=SAFE_L):
     """A right-to-left line from runs [(text, accent?)]: each run placed from the right edge leftward in reading
     order; Latin runs keep their own direction. Returns the left edge."""
     x = right
@@ -70,7 +72,7 @@ def draw_runs(d, right, y, runs, f, base=A.INK, accent=ACCENT):
         w = text_w(d, t, f, rtl)
         d.text((x - w, y), t, font=f, fill=(accent if acc else base), **(G.AR if rtl else {}))
         x -= w + sp
-    if x + sp < SAFE_L - 2:
+    if x + sp < safe_l - 2:
         raise ValueError('samples: line wider than the safe zone: ' + ' '.join(t for t, _ in runs))
     return x
 
@@ -142,76 +144,224 @@ def ground(art):
     return Image.blend(im, shade, 0.58).convert('RGBA')
 
 
+def wrap(d, text, f, width):
+    """Lines of runs no wider than `width`: words kept whole, [accent] spans kept whole, every line opening on an
+    Arabic word or an accent span (never a Latin word first)."""
+    runs = parse(text)
+    words = []
+    for t, a in runs:
+        if a or is_latin(t):
+            words.append((t.strip(), a))
+        else:
+            words += [(w, False) for w in t.split()]
+    lines, cur = [], []
+    sp = d.textlength(' ', font=f)
+    wid = lambda ws: sum(text_w(d, t, f, not is_latin(t)) for t, _ in ws) + sp * max(0, len(ws) - 1)
+    for w in words:
+        if cur and wid(cur + [w]) > width:
+            lines.append(cur)
+            cur = []
+        cur.append(w)
+    if cur:
+        lines.append(cur)
+    for ln in lines:
+        if is_latin(ln[0][0]) and not ln[0][1]:
+            raise ValueError(f'samples: a card line opens on a Latin word: {" ".join(t for t, _ in ln)}')
+    return lines
+
+
+def tile(spec_row, w, d0):
+    """One fact tile: icon and label on top, the value large under it, on the indigo card."""
+    fl, fv = font('Medium', LAB), font('Bold', VAL)
+    th = 28 + LAB + 8 + int(VAL * 1.15) + 20
+    im = rounded((w, th), 30, PANEL + (238,))
+    d = ImageDraw.Draw(im)
+    d.rounded_rectangle((w - 8, 24, w - 2, th - 24), 3, fill=ACCENT)
+    icon(d, w - 52, 28 + LAB // 2 + 4, spec_row.get('icon', 'bullet'), r=26)
+    if spec_row.get('label'):
+        draw_runs(d, w - 96, 22, [(spec_row['label'], False)], fl, base=A.BODY, safe_l=20)
+    vr = parse(spec_row['value'])
+    vw = sum(text_w(d, t.strip(), fv, not is_latin(t)) for t, _ in vr) + d.textlength(' ', font=fv) * (len(vr) - 1)
+    if vw > w - 44:
+        raise ValueError(f'samples: tile value too wide for {w} px: {spec_row["value"]}')
+    draw_runs(d, w - 26, 28 + LAB + 8, vr, fv, safe_l=14)
+    return im
+
+
+def chips_img(names):
+    import platchips as PC
+    labels = []
+    for n in names:
+        lab = PC.label({'windows': 'PC', 'steam': 'PC', 'xbox-series': 'Xbox Series X|S', 'switch2': 'Switch 2'}.get(n, n))
+        if lab not in labels:
+            labels.append(lab)
+    f = font('Bold', CHIPS)
+    probe = ImageDraw.Draw(Image.new('L', (10, 10)))
+    bh = int(CHIPS * 1.5)
+    ws = [int(probe.textlength(n, font=f) + 44) for n in labels]
+    im = Image.new('RGBA', (SAFE_R - SAFE_L, bh), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    x = im.width
+    for n, bw in zip(labels, ws):
+        d.rounded_rectangle([x - bw, 0, x, bh], radius=12, fill=PC.COLOURS.get(n, (58, 68, 92)) + (255,))
+        d.text((x - bw / 2, bh / 2 + 1), n, font=f, fill=(255, 255, 255, 255), anchor='mm')
+        x -= bw + 14
+    if x < 0:
+        raise ValueError('samples: platform chips wider than the safe zone')
+    return im, labels
+
+
 def body_layer(spec, art):
-    """The frame without the window's picture: ground, pill, title, window edge, rows, logos, card, footer."""
+    """v2: the frame without the window's picture, spread over the full height from under the pill to the footer:
+    title, the window (as wide as the content allows, 900 to 980 px), fact tiles two to a row, the card, our platform
+    chips; the space left over is shared out evenly between them."""
     bg = ground(art)
     d = ImageDraw.Draw(bg)
-    y = pill(d, bg, spec['pill'], SAFE_R, SAFE_T + 10)
-    ft = font('Bold', 44)
-    title = spec['title']
-    d.text((SAFE_R - text_w(d, title, ft, not is_latin(title)), y + 4), title, font=ft, fill=A.INK,
-           **(G.AR if not is_latin(title) else {}))
-    x, wy, ww, wh = WIN
-    sh = Image.new('RGBA', (ww + 40, wh + 40), (0, 0, 0, 0))
-    ImageDraw.Draw(sh).rounded_rectangle((20, 26, ww + 20, wh + 20), RADIUS, fill=(0, 0, 0, 150))
-    bg.alpha_composite(sh.filter(ImageFilter.GaussianBlur(14)), (x - 20, wy - 20))
-    edge = rounded((ww + 6, wh + 6), RADIUS + 3, EDGE + (255,))
-    bg.alpha_composite(edge, (x - 3, wy - 3))
-    cy = wy + wh + 28
-    fl, fv = font('Medium', 34), font('Bold', 42)
-    for row in spec.get('rows') or []:           # fact rows: icon right, label, value
-        icon(d, SAFE_R - 26, cy + 28, row.get('icon', 'bullet'), r=24)
-        if row.get('label'):
-            lx = draw_runs(d, SAFE_R - 72, cy + 8, [(row['label'], False)], fl, base=A.BODY)
-            draw_runs(d, lx - 18, cy + 2, parse(row['value']), fv)
+    top = pill(d, bg, spec['pill'], SAFE_R, SAFE_T + 6, size=44)
+    ft = font('Bold', TITLE)                      # the title on the pill's row, at the left (v2: room for the window)
+    pl = spec['title']
+    d.text((SAFE_L, SAFE_T + 6 + (68 - TITLE) // 2 - 6), pl, font=ft, fill=A.INK, **(G.AR if not is_latin(pl) else {}))
+    fy = SAFE_B - 46                              # the slim footer
+    bottom = fy - 16
+    blocks = [('window', 0, None)]                # (kind, height, payload)
+    rows = spec.get('rows') or []
+    half = (SAFE_R - SAFE_L - 14) // 2
+    k = 0
+    while k < len(rows):
+        pair = rows[k:k + 2]
+        if len(pair) == 2 and not any(r.get('wide') for r in pair):
+            ims = [tile(r, half, d) for r in pair]
         else:
-            draw_runs(d, SAFE_R - 72, cy + 2, parse(row['value']), fv)
-        cy += 66
+            ims = [tile(rows[k], SAFE_R - SAFE_L, d)]
+            pair = pair[:1]
+        blocks.append(('tiles', max(i.height for i in ims), ims))
+        k += len(pair)
     if spec.get('card'):
-        fc = font('Bold', 38)
-        lines = spec['card']
-        ch = 32 + len(lines) * 54
-        card = rounded((SAFE_R - SAFE_L, ch), 28, PANEL + (236,))
-        bg.alpha_composite(card, (SAFE_L, cy + 8))
-        d.rounded_rectangle((SAFE_R - 8, cy + 28, SAFE_R - 2, cy + ch - 12), 3, fill=ACCENT)
-        ty = cy + 18
-        for ln in lines:
-            draw_runs(d, SAFE_R - 34, ty, parse(ln), fc)
-            ty += 54
-        cy += ch + 16
+        fc = font('Bold', CARD)
+        lines = ([parse(l) for l in spec['card']] if isinstance(spec['card'], list)
+                 else wrap(d, spec['card'], fc, SAFE_R - SAFE_L - 70))
+        blocks.append(('card', 40 + len(lines) * int(CARD * 1.22), lines))
     if spec.get('platforms'):
-        lx = SAFE_R
-        for name in spec['platforms']:
-            p = os.path.join(PLAT, name + '.png')
-            if not os.path.exists(p):
-                print(f'samples: no logo for {name}', flush=True)
-                continue
-            lg = Image.open(p).convert('RGBA')
-            k = 40 / lg.height
-            lg = lg.resize((max(1, round(lg.width * k)), 40), Image.LANCZOS)
-            plate = rounded((lg.width + 32, 62), 16, PANEL + (220,))
-            plate.alpha_composite(lg, (16, 11))
-            lx -= plate.width
-            bg.alpha_composite(plate, (lx, cy + 6))
-            lx -= 14
-        cy += 76
-    if cy > SAFE_B - 64:
-        raise ValueError(f'samples: content runs to y {cy}, past the footer; fewer rows')
-    fy = SAFE_B - 52                             # the slim footer: mark, name, handle
-    d.line((SAFE_L, fy - 12, SAFE_R, fy - 12), fill=EDGE, width=2)
-    mk = Image.open(MARK).convert('RGBA').resize((44, 44), Image.LANCZOS)
-    mm = Image.new('L', (44, 44), 0)
-    ImageDraw.Draw(mm).ellipse((0, 0, 43, 43), fill=255)
+        cim, labels = chips_img(spec['platforms'])
+        blocks.append(('chips', cim.height, cim))
+    fixed = sum(b[1] for b in blocks)
+    room = bottom - top
+    ww = WIN_W
+    while ww >= WIN_MIN:
+        wh = ww * 9 // 16
+        gaps = room - fixed - wh
+        if gaps >= 10 * (len(blocks) + 1):
+            break
+        ww -= 20
+    else:
+        raise ValueError(f'samples: content {fixed} px and a {WIN_MIN} px window do not fit {room} px; shorten the card')
+    gap = gaps // (len(blocks) + 1)
+    y = top + gap
+    win = None
+    for kind, h, pl in blocks:
+        if kind == 'window':
+            x = (W - ww) // 2                     # the window first, under the pill
+            sh = Image.new('RGBA', (ww + 40, wh + 40), (0, 0, 0, 0))
+            ImageDraw.Draw(sh).rounded_rectangle((20, 26, ww + 20, wh + 20), RADIUS, fill=(0, 0, 0, 150))
+            bg.alpha_composite(sh.filter(ImageFilter.GaussianBlur(14)), (x - 20, y - 20))
+            bg.alpha_composite(rounded((ww + 6, wh + 6), RADIUS + 3, EDGE + (255,)), (x - 3, y - 3))
+            win = (x, y, ww, wh)
+            y += wh + gap
+        elif kind == 'tiles':
+            xr = SAFE_R
+            for im in pl:
+                bg.alpha_composite(im, (xr - im.width, y))
+                xr -= im.width + 14
+            y += h + gap
+        elif kind == 'card':
+            fc = font('Bold', CARD)
+            card = rounded((SAFE_R - SAFE_L, h), 30, PANEL + (238,))
+            bg.alpha_composite(card, (SAFE_L, y))
+            d.rounded_rectangle((SAFE_R - 8, y + 22, SAFE_R - 2, y + h - 22), 3, fill=ACCENT)
+            ty = y + 20
+            for ln in pl:
+                draw_runs(d, SAFE_R - 34, ty, ln, fc)
+                ty += int(CARD * 1.22)
+            y += h + gap
+        elif kind == 'chips':
+            bg.alpha_composite(pl, (SAFE_L, y))
+            y += h + gap
+    d.line((SAFE_L, fy - 10, SAFE_R, fy - 10), fill=EDGE, width=2)
+    mk = Image.open(MARK).convert('RGBA').resize((40, 40), Image.LANCZOS)
+    mm = Image.new('L', (40, 40), 0)
+    ImageDraw.Draw(mm).ellipse((0, 0, 39, 39), fill=255)
     mk.putalpha(mm)
-    bg.alpha_composite(mk, (SAFE_R - 44, fy))
-    ff = font('Bold', 30)
-    nx = draw_runs(d, SAFE_R - 58, fy + 4, [('ديجيتال لاونج', False)], ff)
-    fh = font('Medium', 28)
-    d.text((SAFE_L, fy + 6), '@the_digilounge', font=fh, fill=A.BODY)
-    return bg
+    bg.alpha_composite(mk, (SAFE_R - 40, fy))
+    draw_runs(d, SAFE_R - 54, fy + 2, [('ديجيتال لاونج', False)], font('Bold', 28))
+    d.text((SAFE_L, fy + 4), '@the_digilounge', font=font('Medium', 26), fill=A.BODY)
+    return bg, win
+
+
+def banner_text(spec, art):
+    """Words printed on the art that are not the game's own name (a store banner's sales badge, a sticker, a date):
+    such art is shown whole, never stretched across the cover (v2, the Gran Turismo case)."""
+    import re
+    name = set(re.findall(r'[a-z0-9]+', spec['game'].lower()))
+    extra = [w for w, *_ in FP.words(art) if len(w) >= 3 and not set(re.findall(r'[a-z0-9]+', w.lower())) <= name]
+    return extra
+
+
+def hook_layer(cv, lines, ty, fh):
+    probe = ImageDraw.Draw(Image.new('L', (W, H)))
+    for ln in lines:
+        runs = parse(ln)
+        lay = Image.new('RGBA', (W, H), (0, 0, 0, 0))
+        draw_runs(ImageDraw.Draw(lay), SAFE_R, ty, runs, fh)
+        a = lay.split()[3]
+        shadow = Image.new('RGBA', (W, H), (12, 11, 30, 0))
+        shadow.putalpha(a.filter(ImageFilter.MaxFilter(7)))
+        soft = Image.new('RGBA', (W, H), (0, 0, 0, 0))
+        soft.putalpha(a.filter(ImageFilter.GaussianBlur(10)).point(lambda v: v * 3 // 4))
+        cv.alpha_composite(soft)
+        cv.alpha_composite(shadow)
+        cv.alpha_composite(lay)
+        ty += 104
+    return ty
+
+
+def cover_whole(spec, art, tmp, why):
+    """The art whole in its own rounded frame on its blurred copy; the pill and the hook in their own clear area above
+    it, never on the art. For store banners and art with badges or stickers."""
+    cv = ground(art)
+    d = ImageDraw.Draw(cv)
+    py = pill(d, cv, spec['pill'], SAFE_R, SAFE_T + 6, size=44)
+    lines = spec['hook'].split('\n')
+    ty = hook_layer(cv, lines, py + 40, font('Bold', 84))
+    im = Image.open(art).convert('RGB')
+    aw = 1000
+    ah = round(im.height * aw / im.width)
+    room = SAFE_B - 40 - (ty + 40)
+    if ah > room:
+        ah = room
+        aw = round(im.width * ah / im.height)
+    im = im.resize((aw, ah), Image.LANCZOS).convert('RGBA')
+    im.putalpha(rounded((aw, ah), RADIUS, (255, 255, 255, 255)).split()[3])
+    x = (W - aw) // 2
+    y = ty + 40 + (room - ah) // 2
+    sh = Image.new('RGBA', (aw + 60, ah + 60), (0, 0, 0, 0))
+    ImageDraw.Draw(sh).rounded_rectangle((30, 38, aw + 30, ah + 30), RADIUS, fill=(0, 0, 0, 170))
+    cv.alpha_composite(sh.filter(ImageFilter.GaussianBlur(18)), (x - 30, y - 30))
+    cv.alpha_composite(rounded((aw + 6, ah + 6), RADIUS + 3, EDGE + (255,)), (x - 3, y - 3))
+    cv.alpha_composite(im, (x, y))
+    out = f'{tmp}/cover.png'
+    cv.convert('RGB').save(out)
+    print(f'samples: cover shows the art whole ({aw}x{ah}): printed text on it: {why[:6]}', flush=True)
+    return out, {'mode': 'whole', 'why': why[:6], 'art_box': [x, y, aw, ah]}
 
 
 def cover(spec, art, tmp):
+    why = banner_text(spec, art) if not spec.get('cover_crop') else []
+    if spec.get('cover_whole') or len(why) >= 2:
+        return cover_whole(spec, art, tmp, why or ['cover_whole in the spec'])
+    return cover_crop(spec, art, tmp)
+
+
+def cover_crop(spec, art, tmp):
     """The key art placed once, whole: scaled to cover 9:16 and cropped around its subject, the logo whole or out,
     the hook in white with a dark edge where it crosses no face and no printed text; the pill above it. Crops are
     tried until one is clean; a cover that repeats or seams is refused."""
@@ -274,6 +424,30 @@ def cover(spec, art, tmp):
     return out, {'focus': focus, 'hook_shift': s, 'defects': bad}
 
 
+def bright_start(vid, t0, span=40.0, step=0.5):
+    """The first moment at or after t0 where the trailer shows a bright, clear picture (mean light 70 or more, real
+    detail, and the same a second later, so not a flash): the window never opens on a dark or empty frame."""
+    import numpy as np
+    for k in range(int(span / step)):
+        t = t0 + k * step
+        ok = True
+        for dt in (0.0, 1.0):
+            raw = subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-ss', f'{t + dt:.2f}', '-i', vid, '-frames:v', '1',
+                                  '-vf', 'scale=160:90,format=gray', '-f', 'rawvideo', '-'], capture_output=True).stdout
+            if len(raw) < 160 * 90:
+                return t0
+            g = np.frombuffer(raw[:160 * 90], dtype=np.uint8).reshape(90, 160).astype(float)
+            edge = np.abs(np.diff(g, axis=1)).mean()
+            if g.mean() < 70 or g.std() < 30 or edge < 4:
+                ok = False
+                break
+        if ok:
+            print(f'samples: the window opens at {t:.1f} s (bright and clear)', flush=True)
+            return t
+    print(f'samples: no bright frame within {span:.0f} s of {t0:.1f}; kept', flush=True)
+    return t0
+
+
 def run(spec_path, out):
     t0 = time.time()
     spec = json.load(open(spec_path))
@@ -288,18 +462,22 @@ def run(spec_path, out):
     cover_art = (portrait or arts)[0]
     ground_art = (sorted([a for a in arts if a not in portrait], key=lambda a: -Image.open(a).width) or arts)[0]
     cov, cinfo = cover(spec, cover_art, tmp)
-    body = body_layer(spec, ground_art)
+    body, win = body_layer(spec, ground_art)
     bp = f'{tmp}/body.png'
     body.save(bp)
-    x, y, ww, wh = WIN
+    x, y, ww, wh = win
+    st0 = bright_start(vid, float(spec.get('start', 0)) + float(spec.get('hold', 1.0)))
     mask = rounded((ww, wh), RADIUS, (255, 255, 255, 255)).split()[3]
     mp = f'{tmp}/mask.png'
     mask.save(mp)
-    hold, secs, st = float(spec.get('hold', 1.0)), float(spec.get('secs', 14)), float(spec.get('start', 0))
+    hold, secs = float(spec.get('hold', 1.0)), float(spec.get('secs', 14))
+    st = st0 - hold                              # the window opens on a bright, clear shot (v2)
     raw = f'{tmp}/raw.mkv'
-    fc = (f"[2:v]trim=start={st + hold:.3f}:duration={secs:.3f},setpts=PTS-STARTPTS,"
-          f"scale={ww}:{wh}:force_original_aspect_ratio=decrease:flags=lanczos,"
-          f"pad={ww}:{wh}:(ow-iw)/2:(oh-ih)/2:color=0x0b0a20,format=rgba[t];[3:v]format=gray,scale={ww}:{wh}[m];"
+    fc = (f"[2:v]trim=start={st0:.3f}:duration={secs:.3f},setpts=PTS-STARTPTS,split=2[s1][s2];"
+          f"[s1]scale={ww}:{wh}:force_original_aspect_ratio=increase:flags=bilinear,crop={ww}:{wh},"
+          f"boxblur=28:2,eq=brightness=-0.10:saturation=0.9[sb];"   # an ultrawide trailer: soft bars of its own picture
+          f"[s2]scale={ww}:{wh}:force_original_aspect_ratio=decrease:flags=lanczos[sf];"
+          f"[sb][sf]overlay=(W-w)/2:(H-h)/2,format=rgba[t];[3:v]format=gray,scale={ww}:{wh}[m];"
           f"[t][m]alphamerge[tw];[1:v][tw]overlay={x}:{y}:shortest=1,fps=30,format=yuv420p,setsar=1[b];"
           f"[0:v]scale={W}:{H},fps=30,format=yuv420p,setsar=1,trim=duration={hold:.3f}[c];"
           f"[c][b]concat=n=2:v=1:a=0[v];"
@@ -314,7 +492,7 @@ def run(spec_path, out):
     Image.open(cov).save(out.replace('.mp4', '-cover.png'))
     body.convert('RGB').save(out.replace('.mp4', '-frame.png'))
     info = {'name': os.path.basename(out), 'secs': round(time.time() - t0, 1), 'cover_art': os.path.basename(cover_art),
-            'ground_art': os.path.basename(ground_art), 'arts_found': len(arts), 'cover': cinfo,
+            'ground_art': os.path.basename(ground_art), 'arts_found': len(arts), 'cover': cinfo, 'window': list(win), 'window_start_s': round(st0, 2),
             'art_urls': spec.get('_art_note', '')}
     json.dump(info, open(out.replace('.mp4', '-info.json'), 'w'), indent=1, ensure_ascii=False, default=str)
     print('SAMPLE_JSON: ' + json.dumps(info, ensure_ascii=False, default=str), flush=True)
