@@ -865,32 +865,55 @@ def art_rank(v, shift):
 
 
 def hook_shift(frame, box):
-    """Pixels to move the hook block down so it crosses no face and no logo or printed text of the art (7 Dec 2026, 2),
-    or 0; None when no position inside the upper four fifths and the grid window clears them."""
+    """Pixels to move the hook block down (7 Dec 2026, 2): the calmest band in the upper half, never across a face or
+    read text. Detail is measured as edge strength under the block (a logo, a face, a busy figure all score high);
+    0 keeps the hook under the chip. None when every place in the upper half crosses a face."""
     import framepick as FP
     import reel
+    from PIL import Image, ImageFilter, ImageStat
     W, H = reel.W, reel.H
+    obs = []
     try:
         det = FP.detect([frame])[0]
         obs = [tuple(f[:4]) for f in (det.get('faces') or [])] + ([tuple(det['face'][:4])] if det.get('face') else [])
         for b in det.get('boxes') or []:        # every person's head: the top fifth of the figure (stylised art)
             if len(b) > 4 and b[4] == 0 and b[3] - b[1] >= 0.2:
                 obs.append((b[0], b[1], b[2], b[1] + (b[3] - b[1]) * 0.22))
+        hard = list(obs)
         obs += [tuple(t[:4]) for t in det.get('text') or []] + [tuple(w[1:5]) for w in FP.words(frame)]
     except Exception as e:                      # noqa: BLE001
-        print(f'opener: hook placement read failed ({type(e).__name__}); hook at its place', flush=True)
-        return 0
+        print(f'opener: hook placement read failed ({type(e).__name__}); detail only', flush=True)
+        hard = []
+    edges = Image.open(frame).convert('L').resize((W // 4, H // 4)).filter(ImageFilter.FIND_EDGES)
     x0, y0, x1, y1 = box
-    limit = min(int(H * HOOK_HALF), reel.GRID_TOP + W * 4 // 3) - 10   # the hook stays in the upper half (7 Dec)
-    s = 0
-    for _ in range(12):
-        hit = [o for o in obs if o[0] * W < x1 and o[2] * W > x0 and o[1] * H < y1 + s and o[3] * H > y0 + s]
-        if not hit:
-            return s
-        s = int(max(o[3] * H for o in hit) + 30 - y0)
-        if y1 + s > limit:
-            return None
-    return None
+    limit = min(int(H * HOOK_HALF), reel.GRID_TOP + W * 4 // 3) - 10
+    best = None
+    for s in range(0, max(1, limit - int(y1)) + 1, 20):
+        hit = lambda os_: [o for o in os_ if o[0] * W < x1 and o[2] * W > x0 and o[1] * H < y1 + s and o[3] * H > y0 + s]
+        if hit(hard):
+            continue                            # never across a face
+        det_ = ImageStat.Stat(edges.crop((int(x0 / 4), int((y0 + s) / 4), int(x1 / 4), int((y1 + s) / 4)))).mean[0]
+        cost = det_ + 40 * len(hit(obs)) + s * 0.01   # read text is as bad as a busy band; a little bias to the top
+        if best is None or cost < best[0]:
+            best = (cost, s)
+    return None if best is None else best[1]
+
+
+def salient_focus(path, ww):
+    """The 9:16 window (left edge share, 0 to 1) over the most colourful and detailed part of a wide art, for art the
+    detectors do not read (a dragon, a stylised hero): column sums of saturation times edge strength."""
+    from PIL import Image, ImageFilter
+    import numpy as np
+    im = Image.open(path).convert('RGB')
+    im = im.resize((256, max(1, round(im.height * 256 / im.width))))
+    hsv = np.asarray(im.convert('HSV'), dtype=np.float32)
+    ed = np.asarray(im.convert('L').filter(ImageFilter.FIND_EDGES), dtype=np.float32)
+    score = (hsv[..., 1] / 255.0) * (0.3 + hsv[..., 2] / 255.0) * (8 + ed)
+    col = score.sum(axis=0)
+    w = max(1, int(round(ww * len(col))))
+    sums = np.convolve(col, np.ones(w), 'valid')
+    i = int(sums.argmax())
+    return round(i / max(1, len(col) - w), 3) if len(col) > w else 0.5
 
 
 def cover_still(job, upath, out):
@@ -916,6 +939,8 @@ def cover_still(job, upath, out):
             ww = min(1.0, ih * W / H / iw)
             focus, v = (FP.best_window(art, ww, mask, 0.5, steps=11, text=False, cover=True) if ww < 1.0
                         else (0.5, FP.judge(art, (0, 0, 1, 1), mask, text=False, cover=True)))
+            if ww < 1.0 and v.get('subject') not in ('face', 'figure'):
+                focus = salient_focus(art, ww)
             im = Image.open(art).convert('RGB')
             k_ = max(W / im.width, H / im.height)
             im = im.resize((max(W, round(im.width * k_)), max(H, round(im.height * k_))), Image.LANCZOS)
@@ -1145,6 +1170,8 @@ def build(job, upath, video, resolved=None):
             ww = min(1.0, ih * W / H / iw)          # a landscape one is cropped around its main character
             focus, v = (FP.best_window(art, ww, mask, 0.5, steps=11, text=False, cover=True) if ww < 1.0
                         else (0.5, FP.judge(art, (0, 0, 1, 1), mask, text=False, cover=True)))
+            if ww < 1.0 and v.get('subject') not in ('face', 'figure'):   # a subject the detectors do not read
+                focus = salient_focus(art, ww)
             n = 400 + k_
             fr = place(art, focus, n)
             mean, spread = frame_score(fr, box)
