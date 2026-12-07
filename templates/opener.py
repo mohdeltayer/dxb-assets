@@ -839,6 +839,10 @@ def cover_sources(job, upath, tmp):
         u = arts[app]['portrait']
         add('key art (Steam portrait)', FP.fetch(u, art_dir), u)
     pages = [job.get('footage_source')] + [it.get('page') for it in items if it.get('page')]
+    for nm in dict.fromkeys(x for x in (job.get('game_short'), game) if x):   # the PlayStation store page by the game's
+        slug = re.sub(r'[^a-z0-9]+', '-', re.sub(r"[™®©':]", '', str(nm).lower()).replace('&', 'and')).strip('-')
+        if slug:                                # name (Fortnite and Spyro, 7 Dec 2026: no Steam art with the character)
+            pages.append(f'https://www.playstation.com/en-us/games/{slug}/')
     for pg in pages:
         if pg and any(h in pg for h in ('playstation.com', 'nintendo.com', 'xbox.com')):
             img = FP._og_image(pg)
@@ -851,6 +855,13 @@ def cover_sources(job, upath, tmp):
         u = arts[app]['hero']
         add('key art (Steam hero)', FP.fetch(u, art_dir), u)
     return out
+
+
+def art_rank(v, shift):
+    """How a key art ranks for the cover (7 Dec 2026): a clean place for the hook first, then art that shows its
+    subject (a character or a face, not a logo on an empty ground), then the cover rules. Ties keep the source order."""
+    return (shift is not None, not any(str(w).startswith('no clear subject') for w in v.get('why') or []),
+            v.get('subject') in ('face', 'figure'), bool(v.get('ok')))
 
 
 def hook_shift(frame, box):
@@ -914,8 +925,7 @@ def cover_still(job, upath, out):
             sft_ = hook_shift(frame_k, box)
             print(f'opener: cover source {kind}: rules {"pass" if v["ok"] else "fail"}, hook place '
                   f'{"none clear" if sft_ is None else sft_}', flush=True)
-            if best is None or (sft_ is not None and best[5] is None) or \
-                    (v['ok'] and not best[3]['ok'] and (sft_ is not None) == (best[5] is not None)):
+            if best is None or art_rank(v, sft_) > art_rank(best[3], best[5]):
                 best = (kind, art, focus, v, frame_k, sft_)
         kind, art, focus, v, frame, sft = best
         if sft:
@@ -1143,9 +1153,8 @@ def build(job, upath, video, resolved=None):
             v['shift'] = sft_
             pk = (n, [art, None, secs, focus], focus, mean, spread, v, art, ww)
             picks.append(pk)
-            if ka_pick is None or (sft_ is not None and ka_pick[5].get('shift') is None) or \
-                    (v['ok'] and not ka_pick[5]['ok'] and (sft_ is not None) == (ka_pick[5].get('shift') is not None)):
-                ka_pick = pk                        # in order: first one with a clean hook place, then one that passes
+            if ka_pick is None or art_rank(v, sft_) > art_rank(ka_pick[5], ka_pick[5].get('shift')):
+                ka_pick = pk                        # in order, unless a later one ranks higher (art_rank)
         games = cover_games(job, upath)             # rule 5 (5 Dec 2026): a story about two games shows both; tried
         split = (split_cover(job, games[:2], picks, cands, mask, box, upath, tmp, place, None, secs)   # first, so a
                  if len(games) >= 2 and not lock else None)      # split never pays for the single-cover search too
