@@ -332,11 +332,18 @@ def subject_lock(job, opt=None):
     return None
 
 
+def has_hook(job):
+    """True for a job whose Reel opens on a cover with a hook: an "opener", or a slip-built job that carries only its
+    hook texts (the opening card is added at render time; Taskbar & Dragons, 7 Dec 2026, passed the text check and
+    stopped after the render)."""
+    return bool(job.get('opener') or job.get('opener_hook') or isinstance(job.get('hook'), str) and job.get('hook'))
+
+
 def hook_names_problem(job, opt=None):
     """The text-check line for a cover hook that names no subject, or None. Every form (hook and hook_short) must name it."""
     opt = opt if opt is not None else (job['opener'] if isinstance(job.get('opener'), dict) else {})
     names = subject_names(job)
-    if not names or not job.get('opener'):
+    if not names or not has_hook(job):
         return None
     bad = [f'{f} «{t}»' for f, t in hook_forms(job, opt) if not names_subject(t, names)]
     if bad:

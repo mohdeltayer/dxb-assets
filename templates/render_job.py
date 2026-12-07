@@ -2482,7 +2482,8 @@ def textcheck(job, collect=None):
             if not any(x.get('detail') == msg for x in errs):
                 errs.append({'where': where, 'rule': 'font_check', 'text': '', 'fix': '', 'detail': msg})
             return None
-    if job.get('opener'):                      # the cover hook names the game or the person (advisor, 6 Dec 2026)
+    import opener as _OPh
+    if _OPh.has_hook(job):                     # the cover hook names the game or the person (advisor, 6 Dec 2026)
         import opener as _OPn
         bad = _OPn.hook_names_problem(job)
         if bad:
