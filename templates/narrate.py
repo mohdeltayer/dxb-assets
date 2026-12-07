@@ -13,7 +13,7 @@ Job keys (the session writes these; the server fills the rest):
       "words": [[start, end, word], ...],                # optional: the take's own word times as the ElevenLabs
                                                          # connector returns them (generations[].words); used in
                                                          # place of the transcriber
-      "duck_db": 12, "lead": 0.5, "tail": 1.0            # optional
+      "duck_db": 18, "lead": 0.5, "tail": 1.0            # optional
   }
 What expand() writes: "voice_master" {file, lead, tail, take_secs, last_word_end, fact_at}, "voice_open" {file, duck_db,
 mode span, offset lead}, "captions" [[t0, t1, phrase]] in take seconds, and, with beats, "shots" with each beat's
@@ -32,7 +32,7 @@ import sys
 import unicodedata
 
 MAX_CHARS = 350
-LEAD, TAIL, DUCK = 0.5, 1.0, 12
+LEAD, TAIL, DUCK = 0.5, 1.0, 18   # 18 dB under the voice at least (Mohammad, 7 Dec 2026)
 _whisper = None
 
 
@@ -105,28 +105,37 @@ def snap(starts, take):
         if t is None:
             out.append(t)
             continue
-        a, b = max(0, int((t - 0.2) * 100)), min(len(db), int((t + 0.6) * 100))
-        quiet = [i for i in range(a, b) if db[i] < -45]
-        new = t
-        if quiet:
-            q = quiet[-1] if quiet[-1] < b - 1 else None
-            loud = [i for i in range(q + 1, b) if db[i] > -35] if q is not None else []
+        a, b = max(0, int((t - 0.2) * 100)), min(len(db), int((t + 0.35) * 100))
+        quiet = [i for i in range(a, b) if db[i] < -45]   # the pause just before this word (7 Dec 2026: the window
+        new = t                                           # ran to +0.6 s and caught the gap after the word, so
+        if quiet:                                         # «للعبة» was set 0.55 s late on Fire Emblem)
+            q = quiet[-1]
+            while q + 1 < len(db) and db[q + 1] < -45 and q + 1 < int((t + 0.8) * 100):
+                q += 1                                    # the pause runs on past the window: follow it to its end
+            loud = [i for i in range(q + 1, min(len(db), q + 40)) if db[i] > -35]
             if loud:
                 new = loud[0] / 100
         out.append(round(new, 2))
     return out
 
 
-def phrase_times(phrases, take, given=None):
+def phrase_times(phrases, take, given=None, heard_words=None):
     """[(start, end)] per phrase in take seconds, and the last word's end. Each phrase starts at its first word and runs
-    to the next phrase's start; the last runs to the last word's end."""
+    to the next phrase's start; the last runs to the last word's end. The words come from the take's own audio (the
+    transcriber, each phrase start then moved to the voice's onset); the connector's word times only when there is no
+    transcriber (Mohammad, 7 Dec 2026: from the audio's own word times, never an estimate or even spacing)."""
+    if heard_words is None and given is not None:
+        heard_words = heard(take)
+        if heard_words:
+            given = None
     toks, owner = [], []
     for i, p in enumerate(phrases):
         for w in p.split():
             if norm(w):
                 toks.append(norm(w))
                 owner.append(i)
-    words = [(float(a), float(b), str(w)) for a, b, w in given] if given else heard(take)
+    words = ([(float(a), float(b), str(w)) for a, b, w in given] if given else
+             [tuple(w) for w in heard_words] if heard_words else heard(take))
     a0, b0 = span(take)
     starts = [None] * len(phrases)
     last_end = b0
@@ -141,8 +150,9 @@ def phrase_times(phrases, take, given=None):
         for ti, wi in sorted(hit.items()):
             i = owner[ti]
             first_tok = owner.index(i)
-            if starts[i] is None and ti - first_tok <= 1:   # the phrase's first or second word heard
-                starts[i] = words[wi][0] if ti == first_tok else max(0.0, words[wi][0] - 0.25)
+            if starts[i] is None and ti - first_tok <= 2:   # the phrase's first word heard, or the next one or
+                starts[i] = (words[wi][0] if ti == first_tok else   # two: the word before it in the take is the start
+                             words[wi - (ti - first_tok)][0] if wi - (ti - first_tok) >= 0 else words[wi][0])
         last_end = max(w[1] for w in words)
         print(f'narrate: {len(hit)} of {len(toks)} script words matched in the take', flush=True)
     if starts[0] is None:
@@ -151,6 +161,10 @@ def phrase_times(phrases, take, given=None):
     chars = [len(p.replace('\n', ' ')) for p in phrases]
     known = [(i, s) for i, s in enumerate(starts) if s is not None]
     known.append((len(phrases), last_end))
+    missing = [k for k, x in enumerate(starts) if x is None]
+    if missing:                                  # never silently by spacing: said, and voicecheck b measures it
+        print(f'narrate: WARNING phrases {missing} not found in the audio; placed between neighbours, voicecheck decides',
+              flush=True)
     for (i, si), (j, sj) in zip(known, known[1:]):
         tot = sum(chars[i:j]) or 1
         acc = si
@@ -179,7 +193,8 @@ def expand(job, take):
         k, m = n['fact_at']
         vm['fact_at'] = [times[k][0], times[m][1]]
     job['voice_master'] = vm
-    job['voice_open'] = {'file': n['file'], 'duck_db': int(n.get('duck_db', DUCK)), 'mode': 'span', 'offset': lead}
+    job['voice_open'] = {'file': n['file'], 'duck_db': max(DUCK, int(n.get('duck_db', DUCK))), 'mode': 'speech',
+                         'offset': lead}         # down under every sentence, up only in pauses over 1 s (7 Dec 2026)
     job.setdefault('lines', [])
     job['lines'] = []
     job['autofix'] = False
