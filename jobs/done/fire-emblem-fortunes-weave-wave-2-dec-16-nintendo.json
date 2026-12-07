@@ -15,7 +15,34 @@
  "credits": [
   [
    0,
-   20,
+   0,
+   "صورة الموجة الثانية: نينتيندو",
+   {
+    "size": 34,
+    "band": true
+   }
+  ],
+  [
+   1,
+   1,
+   "لقطات من عروض نينتيندو الرسمية للعبة",
+   {
+    "size": 34,
+    "band": true
+   }
+  ],
+  [
+   2,
+   5,
+   "صور الموجة الثانية: نينتيندو",
+   {
+    "size": 34,
+    "band": true
+   }
+  ],
+  [
+   6,
+   9,
    "لقطات من عروض نينتيندو الرسمية للعبة",
    {
     "size": 34,
@@ -24,12 +51,46 @@
   ]
  ],
  "built_by": "server-slip",
- "out": "cards/2026-12/fire-emblem-fortunes-weave-wave-2-dec-16-nintendo-reel-v5.mp4",
+ "out": "cards/2026-12/fire-emblem-fortunes-weave-wave-2-dec-16-nintendo-reel-v6.mp4",
  "skin": "house",
  "audio_split": false,
  "render_lane": "server",
  "headline": "ثلاثة حلفاء أسطوريين\nقادمون إلى Fire Emblem",
  "footage": [
+  {
+   "file": "fe-w2-aurora-art.jpg",
+   "repo": "live/2026-12-07/fe-wave2/fe-w2-aurora-art.jpg",
+   "page": "https://www.nintendo.com/jp/topics/article/b5c040d8-7f95-460f-a1a4-e3dfcbc77c7e",
+   "kind": "keyart",
+   "subject": true
+  },
+  {
+   "file": "fe-w2-keyvisual.jpg",
+   "repo": "live/2026-12-07/fe-wave2/fe-w2-keyvisual.jpg",
+   "page": "https://www.nintendo.com/jp/topics/article/b5c040d8-7f95-460f-a1a4-e3dfcbc77c7e",
+   "kind": "keyart",
+   "subject": true
+  },
+  {
+   "file": "fe-w2-aurora-battle.jpg",
+   "repo": "live/2026-12-07/fe-wave2/fe-w2-aurora-battle.jpg",
+   "page": "https://www.nintendo.com/jp/topics/article/b5c040d8-7f95-460f-a1a4-e3dfcbc77c7e"
+  },
+  {
+   "file": "fe-w2-ally-white.jpg",
+   "repo": "live/2026-12-07/fe-wave2/fe-w2-ally-white.jpg",
+   "page": "https://www.nintendo.com/jp/topics/article/b5c040d8-7f95-460f-a1a4-e3dfcbc77c7e"
+  },
+  {
+   "file": "fe-w2-ally-spell.jpg",
+   "repo": "live/2026-12-07/fe-wave2/fe-w2-ally-spell.jpg",
+   "page": "https://www.nintendo.com/jp/topics/article/b5c040d8-7f95-460f-a1a4-e3dfcbc77c7e"
+  },
+  {
+   "file": "fe-w2-outfits.jpg",
+   "repo": "live/2026-12-07/fe-wave2/fe-w2-outfits.jpg",
+   "page": "https://www.nintendo.com/jp/topics/article/b5c040d8-7f95-460f-a1a4-e3dfcbc77c7e"
+  },
   {
    "file": "fire-emblem-fortunes-weave-wave-2-dec-16-nintendo-nintendo-1.mp4",
    "url": "https://assets.nintendo.com/video/upload/store/software/switch2/70010000126929/Video/237bb7ac5eeb3e72853b773ef7f74e3b28bddc7eeb9158acbcb1e8862434a70b.mp4"
@@ -312,7 +373,7 @@
    2,
    2
   ],
-  "duck_db": 12,
+  "duck_db": 18,
   "beats": [
    {
     "phrases": [
@@ -321,15 +382,10 @@
     ],
     "shots": [
      [
-      "fire-emblem-fortunes-weave-wave-2-dec-16-nintendo-nintendo-3.mp4",
-      116.5,
+      "fe-w2-keyvisual.jpg",
+      0,
       0.5,
       "full"
-     ],
-     [
-      "fire-emblem-fortunes-weave-wave-2-dec-16-nintendo-nintendo-2.mp4",
-      11.2,
-      0.5
      ]
     ]
    },
@@ -352,19 +408,22 @@
     ],
     "shots": [
      [
-      "fire-emblem-fortunes-weave-wave-2-dec-16-nintendo-nintendo-1.mp4",
-      88.09,
-      0.672
+      "fe-w2-aurora-battle.jpg",
+      0,
+      0.5,
+      "full"
      ],
      [
-      "fire-emblem-fortunes-weave-wave-2-dec-16-nintendo-nintendo-2.mp4",
-      44.6,
-      0.5
+      "fe-w2-ally-white.jpg",
+      0,
+      0.5,
+      "full"
      ],
      [
-      "fire-emblem-fortunes-weave-wave-2-dec-16-nintendo-nintendo-3.mp4",
-      65.8,
-      0.5
+      "fe-w2-ally-spell.jpg",
+      0,
+      0.5,
+      "full"
      ]
     ]
    },
@@ -374,9 +433,10 @@
     ],
     "shots": [
      [
-      "fire-emblem-fortunes-weave-wave-2-dec-16-nintendo-nintendo-1.mp4",
-      93.58,
-      0.672
+      "fe-w2-outfits.jpg",
+      0,
+      0.5,
+      "full"
      ]
     ]
    },
@@ -431,7 +491,7 @@
   "fire-emblem-fortunes-weave-wave-2-dec-16-nintendo-nintendo-3.mp4",
   96.0
  ],
- "sfx_ok": "narrated Reel: one stretch of the trailer music, held 12 dB under the voice for the whole read",
+ "sfx_ok": "narrated Reel: one stretch of the trailer music, held at least 18 dB under the voice while he speaks",
  "lowres_ok": {
   "searched": [
    "Nintendo US store page (three trailers, 720p)",
@@ -440,12 +500,12 @@
   "result": "official 720p copies used as found"
  },
  "rerender": {
-  "reason": "layout",
-  "note": "7 Dec: v4 had no key art cover (no opener key in the hand-built job); v5 adds the 1 s key art cover of the fixed layout"
+  "reason": "mohammad",
+  "note": "7 Dec: captions timed from the take's audio, music held 18 dB or more under the voice, the DLC wave's own art (Mohammad's three faults on v5)"
  },
  "notes": "Narrated Reel (Mohammad, 7 Dec 2026): ElevenLabs HMIDA, eleven_v4, one take (283 characters, 283 credits, 22.56 s), word times from the connector. Grammar stage on the script: no required edits. Names checked against Nintendo's English pages (Aurora, Smyrnos, Jurah). Wording: «ثلاثة حلفاء أسطوريين» (Mohammad, 7 Dec). Shots picked by eye on frame sheets: the trailer's Fortune's Weave title card over the announcement, the crowned ally over the date and the allies, four allies over the outfits; no Switch 2 slate, no rating card. Nothing graphic.",
  "texts": {
-  "instagram": "رسمي: ستصدر الموجة الثانية من توسعة Fire Emblem: Fortune's Weave في 16 ديسمبر\n\nأعلنت نينتيندو (Nintendo) أن الموجة الثانية من حزمة التوسعة ستصدر في 16 ديسمبر، وستضيف ثلاثة حلفاء أسطوريين هم Aurora وSmyrnos وJurah، مع أربعة أزياء خاصة.\n\nوسيصدر في اليوم نفسه تحديث مجاني 1.2.0 سيضيف Anna حليفة، وخيار تغيير المظهر، وإكسسوارات من تعاون Fire Emblem Shadows، و3000 شظية كارما، ويمكن تثبيته دون شراء الحزمة.\n\nاللقطات من عرض سابق للعبة.\n\nالمصدر: نينتيندو (Nintendo).\n\n#ألعاب #أخبار_الألعاب #FireEmblem #Nintendo",
+  "instagram": "رسمي: ستصدر الموجة الثانية من توسعة Fire Emblem: Fortune's Weave في 16 ديسمبر\n\nأعلنت نينتيندو (Nintendo) أن الموجة الثانية من حزمة التوسعة ستصدر في 16 ديسمبر، وستضيف ثلاثة حلفاء أسطوريين هم Aurora وSmyrnos وJurah، مع أربعة أزياء خاصة.\n\nوسيصدر في اليوم نفسه تحديث مجاني 1.2.0 سيضيف Anna حليفة، وخيار تغيير المظهر، وإكسسوارات من تعاون Fire Emblem Shadows، و3000 شظية كارما، ويمكن تثبيته دون شراء الحزمة.\n\nالصور من إعلان نينتيندو للموجة الثانية، واللقطات من عروض سابقة للعبة.\n\nالمصدر: نينتيندو (Nintendo).\n\n#ألعاب #أخبار_الألعاب #FireEmblem #Nintendo",
   "x": "رسمي: ستصدر الموجة الثانية من توسعة Fire Emblem: Fortune's Weave في 16 ديسمبر بثلاثة حلفاء أسطوريين وأربعة أزياء، ومعها تحديث مجاني 1.2.0، بحسب نينتيندو (Nintendo).",
   "threads": "رسمي: ستصدر الموجة الثانية من توسعة Fire Emblem: Fortune's Weave في 16 ديسمبر، ومعها تحديث مجاني 1.2.0 سيضيف Anna.\n\nالمصدر: نينتيندو (Nintendo)",
   "reel_x": "شاهد لقطات من Fire Emblem: Fortune's Weave، التي ستصدر موجتها الثانية من التوسعة في 16 ديسمبر ومعها تحديث مجاني، بحسب نينتيندو (Nintendo).",
@@ -453,50 +513,130 @@
   "hook": "ثلاثة حلفاء أسطوريين\nقادمون إلى Fire Emblem",
   "hook_short": "ثلاثة حلفاء أسطوريين في Fire Emblem"
  },
+ "lines": [],
+ "autofix": false,
+ "story_blocks": false,
+ "cut": true,
+ "pace_ok": "narrated Reel: shots cut on the voice's pauses",
+ "opener": {
+  "auto": true
+ },
+ "opener_hook": "ثلاثة حلفاء أسطوريين\nقادمون إلى Fire Emblem",
+ "hook_short": "ثلاثة حلفاء أسطوريين في Fire Emblem",
+ "art_subject": "dlc",
+ "shots": [
+  [
+   "fe-w2-keyvisual.jpg",
+   0.0,
+   6.0,
+   0.5
+  ],
+  [
+   "fire-emblem-fortunes-weave-wave-2-dec-16-nintendo-nintendo-2.mp4",
+   41.6,
+   2.07,
+   0.5
+  ],
+  [
+   "fe-w2-aurora-battle.jpg",
+   0.0,
+   1.6,
+   0.5
+  ],
+  [
+   "fe-w2-ally-white.jpg",
+   0.0,
+   1.6,
+   0.5
+  ],
+  [
+   "fe-w2-ally-spell.jpg",
+   0.0,
+   1.6,
+   0.5
+  ],
+  [
+   "fe-w2-outfits.jpg",
+   0.0,
+   1.93,
+   0.5
+  ],
+  [
+   "fire-emblem-fortunes-weave-wave-2-dec-16-nintendo-nintendo-1.mp4",
+   32.27,
+   2.04,
+   0.656
+  ],
+  [
+   "fire-emblem-fortunes-weave-wave-2-dec-16-nintendo-nintendo-1.mp4",
+   47.19,
+   2.04,
+   0.427
+  ],
+  [
+   "fire-emblem-fortunes-weave-wave-2-dec-16-nintendo-nintendo-1.mp4",
+   54.12,
+   2.32,
+   0.832
+  ],
+  [
+   "fire-emblem-fortunes-weave-wave-2-dec-16-nintendo-nintendo-3.mp4",
+   79.15,
+   2.9,
+   0.418
+  ]
+ ],
+ "hero_full_shots": [
+  0,
+  2,
+  3,
+  4,
+  5
+ ],
  "captions": [
   [
-   0.0,
-   3.4,
+   0.04,
+   3.3,
    "أعلنت نينتيندو أن الموجة الثانية\nمن حزمة التوسعة"
   ],
   [
-   3.4,
-   5.6,
+   3.3,
+   5.62,
    "للعبة Fire Emblem"
   ],
   [
-   5.6,
-   7.88,
+   5.62,
+   7.81,
    "تصدر في السادس عشر من ديسمبر،"
   ],
   [
-   7.88,
-   10.12,
+   7.81,
+   9.98,
    "وتضيف ثلاثة حلفاء أسطوريين"
   ],
   [
-   10.12,
-   12.84,
+   9.98,
+   12.72,
    "هم Aurora و Smyrnos و Jurah،"
   ],
   [
-   12.84,
-   14.84,
+   12.72,
+   14.77,
    "مع أربعة أزياء خاصة."
   ],
   [
-   14.84,
-   17.2,
+   14.77,
+   17.06,
    "ويصدر في اليوم نفسه تحديث مجاني"
   ],
   [
-   17.2,
-   19.08,
+   17.06,
+   18.96,
    "يضيف Anna حليفة،"
   ],
   [
-   19.08,
-   22.64,
+   18.96,
+   22.32,
    "وخيار تغيير المظهر،\nوثلاثة آلاف شظية كارما."
   ]
  ],
@@ -505,94 +645,16 @@
   "lead": 0.5,
   "tail": 1.0,
   "take_secs": 22.596,
-  "last_word_end": 22.64,
+  "last_word_end": 22.32,
   "fact_at": [
-   5.6,
-   7.88
+   5.62,
+   7.81
   ]
  },
  "voice_open": {
   "file": "fe-wave2-hmida.mp3",
-  "duck_db": 12,
-  "mode": "span",
+  "duck_db": 18,
+  "mode": "speech",
   "offset": 0.5
- },
- "lines": [],
- "autofix": false,
- "story_blocks": false,
- "cut": true,
- "pace_ok": "narrated Reel: shots cut on the voice's pauses",
- "shots": [
-  [
-   "fire-emblem-fortunes-weave-wave-2-dec-16-nintendo-nintendo-3.mp4",
-   116.5,
-   2.99,
-   0.5
-  ],
-  [
-   "fire-emblem-fortunes-weave-wave-2-dec-16-nintendo-nintendo-2.mp4",
-   11.2,
-   2.99,
-   0.5
-  ],
-  [
-   "fire-emblem-fortunes-weave-wave-2-dec-16-nintendo-nintendo-2.mp4",
-   41.6,
-   2.16,
-   0.5
-  ],
-  [
-   "fire-emblem-fortunes-weave-wave-2-dec-16-nintendo-nintendo-1.mp4",
-   88.09,
-   1.61,
-   0.672
-  ],
-  [
-   "fire-emblem-fortunes-weave-wave-2-dec-16-nintendo-nintendo-2.mp4",
-   44.6,
-   1.61,
-   0.5
-  ],
-  [
-   "fire-emblem-fortunes-weave-wave-2-dec-16-nintendo-nintendo-3.mp4",
-   65.8,
-   1.61,
-   0.5
-  ],
-  [
-   "fire-emblem-fortunes-weave-wave-2-dec-16-nintendo-nintendo-1.mp4",
-   93.58,
-   1.88,
-   0.672
-  ],
-  [
-   "fire-emblem-fortunes-weave-wave-2-dec-16-nintendo-nintendo-1.mp4",
-   32.27,
-   2.06,
-   0.656
-  ],
-  [
-   "fire-emblem-fortunes-weave-wave-2-dec-16-nintendo-nintendo-1.mp4",
-   47.19,
-   2.06,
-   0.427
-  ],
-  [
-   "fire-emblem-fortunes-weave-wave-2-dec-16-nintendo-nintendo-1.mp4",
-   54.12,
-   2.26,
-   0.832
-  ],
-  [
-   "fire-emblem-fortunes-weave-wave-2-dec-16-nintendo-nintendo-3.mp4",
-   79.15,
-   2.87,
-   0.418
-  ]
- ],
- "opener": {
-  "auto": true
- },
- "opener_hook": "ثلاثة حلفاء أسطوريين\nقادمون إلى Fire Emblem",
- "hook_short": "ثلاثة حلفاء أسطوريين في Fire Emblem"
+ }
 }
