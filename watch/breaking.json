@@ -1,10 +1,50 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-07T23:30:30Z",
- "seq": 1381,
+ "generated_at": "2026-12-07T23:50:22Z",
+ "seq": 1382,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 34385,
+   "source": "Marvel Entertainment (YouTube)",
+   "source_kind": "youtube",
+   "title": "Lighting up London ✨",
+   "url": "https://www.youtube.com/shorts/UVdz7TEGbBE",
+   "published": "2026-12-07T23:29Z",
+   "first_seen": "2026-12-07T23:50:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i2.ytimg.com/vi/UVdz7TEGbBE/hqdefault.jpg"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1382
+  }
+ ],
+ "recent": [
+  {
+   "id": 34375,
+   "source": "PlayStation (YouTube)",
+   "source_kind": "youtube",
+   "title": "Until Dawn 2 LIVE : Cast and Game Preview : Alamo Drafthouse Los Angeles",
+   "url": "https://www.youtube.com/watch?v=8HalYu8rDNo",
+   "published": "2026-12-07T22:42Z",
+   "first_seen": "2026-12-07T23:30:04Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i1.ytimg.com/vi/8HalYu8rDNo/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=8HalYu8rDNo"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1381
+  },
   {
    "id": 34374,
    "source": "PlayStation (YouTube)",
@@ -26,29 +66,6 @@
    "breaking_source": true,
    "breaking_seq": 1381
   },
-  {
-   "id": 34375,
-   "source": "PlayStation (YouTube)",
-   "source_kind": "youtube",
-   "title": "Until Dawn 2 LIVE : Cast and Game Preview : Alamo Drafthouse Los Angeles",
-   "url": "https://www.youtube.com/watch?v=8HalYu8rDNo",
-   "published": "2026-12-07T22:42Z",
-   "first_seen": "2026-12-07T23:30:04Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i1.ytimg.com/vi/8HalYu8rDNo/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=8HalYu8rDNo"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1381
-  }
- ],
- "recent": [
   {
    "id": 34363,
    "source": "Nintendo of America (YouTube)",
@@ -548,9 +565,9 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-07T23:30:04Z",
+  "last_poll_at": "2026-12-07T23:50:14Z",
   "sources_enabled": 112,
-  "sources_ok": 111,
+  "sources_ok": 112,
   "sources_failing": 0,
   "failed": []
  }
