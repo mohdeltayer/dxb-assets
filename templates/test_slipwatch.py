@@ -56,7 +56,7 @@ class Run(unittest.TestCase):
         slip = {'id': '2026-12-07-e', 'game': 'X', 'instagram': 'نص'}
         gate = mock.Mock(return_value=('prepare', 'ok'))
         with mock.patch.object(W, 'desk_slips', return_value=[('2026-12-07-e', '4')]), \
-                mock.patch.object(W, '_get', return_value='{}'), \
+                mock.patch.object(W, '_get', return_value='{"id": "2026-12-07-e"}'), \
                 mock.patch.object(W, 'result_of', return_value=None), \
                 mock.patch.object(W, 'writer_problems', return_value=(slip, [])), \
                 mock.patch.object(W, 'server_posts', return_value=[]), \
