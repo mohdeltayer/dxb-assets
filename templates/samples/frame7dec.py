@@ -248,7 +248,7 @@ def body_layer(spec, art):
     room = bottom - top
     ww = WIN_W
     while ww >= WIN_MIN:
-        wh = ww * 9 // 16
+        wh = ww * 9 // 16 // 2 * 2                 # even, for the encoder
         gaps = room - fixed - wh
         if gaps >= 10 * (len(blocks) + 1):
             break
