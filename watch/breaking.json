@@ -1,10 +1,24 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-07T18:05:13Z",
- "seq": 1366,
+ "generated_at": "2026-12-07T18:30:12Z",
+ "seq": 1367,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 34151,
+   "source": "Xbox Wire",
+   "source_kind": "official",
+   "title": "Blizzard Announces BlizzCon 2028",
+   "url": "https://news.xbox.com/en-us/2026/12/07/blizzard-announces-blizzcon-2028/",
+   "published": "2026-12-07T18:30Z",
+   "first_seen": "2026-12-07T18:30:05Z",
+   "media": [],
+   "breaking_source": true,
+   "breaking_seq": 1367
+  }
+ ],
+ "recent": [
   {
    "id": 34106,
    "source": "PlayStation Blog",
@@ -16,9 +30,7 @@
    "media": [],
    "breaking_source": true,
    "breaking_seq": 1366
-  }
- ],
- "recent": [
+  },
   {
    "id": 34066,
    "source": "Xbox (YouTube)",
@@ -302,9 +314,9 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-07T18:05:04Z",
+  "last_poll_at": "2026-12-07T18:30:05Z",
   "sources_enabled": 112,
-  "sources_ok": 111,
+  "sources_ok": 112,
   "sources_failing": 0,
   "failed": []
  }
