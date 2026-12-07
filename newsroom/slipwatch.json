@@ -86,9 +86,12 @@
  "2026-12-06-rayman-legends-retold-roadmap-free-playday": {
   "sha": "202162e9996c473556685ab0204668b316ed5d1b",
   "first_seen": "2026-12-06T17:29:27Z",
-  "state": "failed",
+  "state": "missing",
   "missing": [
-   "first_report_at missing: the ISO time of the first report anywhere (not the relay), and \"first_report_search\": [where you looked]"
+   "missing: id, label, sources, first_report, credit, footage, headline, spoken, instagram, x, threads, tier, expires",
+   "grammar_review missing: run the arabic-grammar-review stage on headline, spoken (the lines are cut from it), credit, instagram, x and threads, apply every required edit to the slip, then python3 templates/slip.py grammar-stamp <slip> --by <reviewer> [--edits n]",
+   "name: lower case letters, digits and dashes",
+   "headline: paragraph 1 starts with ''; every paragraph starts with an Arabic word"
   ]
  },
  "2026-12-06-resident-evil-veronica-game-awards-dec-10": {
