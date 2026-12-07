@@ -182,15 +182,15 @@
    "why": "kept: black; source text: Laps PLAYER Laps PLAYER; source text: [text]; too dark"
   }
  ],
- "job_to_pass_min": 10.2,
- "at": "2026-12-07T14:28:09Z",
+ "job_to_pass_min": 20.0,
+ "at": "2026-12-07T14:43:36Z",
  "findings": [],
  "notes": [
   "first frame: shot 0 galactic-racer-speed-legends-free-update-games-press-launch-trailer.mp4 starts at 0.0 s, the video at 2.55 s; its first 2.55 s are lost",
   "first frame: shot 6 galactic-racer-speed-legends-free-update-games-press-launch-trailer.mp4 starts at 0.0 s, the video at 2.55 s; its first 2.55 s are lost",
   "first frame: shot 7 galactic-racer-speed-legends-free-update-games-press-launch-trailer.mp4 starts at 0.0 s, the video at 2.55 s; its first 2.55 s are lost",
   "length 21.9 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
-  "render_job: audio split: applied; music_pct 95.4; leak_pct 0.2; cache {'hit': 0, 'miss': 2}; separate_secs 8.7; secs 14.6",
+  "render_job: audio split: applied; music_pct 95.4; leak_pct 0.2; cache {'hit': 2, 'miss': 0}; separate_secs 3.0; secs 5.6",
   "render_job: lifeless: {\"score\": 17.0, \"still_share\": 0.062, \"longest_still\": 0.4, \"cuts_per_10s\": 0.41, \"held_under_text\": 0.0, \"secs\": 24.3, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
  ],
  "autofixed": [
@@ -262,7 +262,7 @@
  "person_shown": "n/a",
  "sound": "trailer",
  "shot_read": {
-  "secs": 61.9,
+  "secs": 60.4,
   "files": {
    "galactic-racer-speed-legends-free-update-games-press-official-story-trailer.mp4": {
     "secs": 0.0,
@@ -277,16 +277,16 @@
     "incomplete": null
    },
    "galactic-racer-speed-legends-free-update-games-press-launch-trailer.mp4": {
-    "secs": 61.8,
+    "secs": 60.3,
     "cached": false,
     "stages": {
-     "decode": 32.9,
-     "autofocus": 55.4,
-     "ocr": 55.4,
-     "smear": 61.4,
-     "scenes": 61.7
+     "decode": 27.2,
+     "autofocus": 46.7,
+     "ocr": 46.7,
+     "smear": 59.8,
+     "scenes": 60.3
     },
-    "incomplete": "0 of 216 frames not read in 60 s"
+    "incomplete": null
    },
    "galactic-racer-speed-legends-free-update-games-press-official-release-date-reveal.mp4": {
     "secs": 0.0,
@@ -316,15 +316,14 @@
  },
  "job_path": "jobs/done/galactic-racer-speed-legends-free-update-games-press.json",
  "stage_minutes": {
-  "queue": 0.7,
+  "queue": 11.0,
   "setup": 0.22,
-  "fetch": 0.89,
-  "shots": 1.11,
-  "checks": 2.37,
-  "render": 3.32,
-  "after": 1.05,
-  "upload": 0.5,
-  "job": 8.75
+  "fetch": 0.76,
+  "shots": 1.05,
+  "checks": 2.27,
+  "render": 3.19,
+  "after": 1.09,
+  "job": 8.38
  },
  "job_after_autofix": {
   "name": "galactic-racer-speed-legends-free-update-games-press",
