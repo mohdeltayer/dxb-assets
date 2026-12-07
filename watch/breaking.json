@@ -1,10 +1,33 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-07T14:30:16Z",
- "seq": 1355,
+ "generated_at": "2026-12-07T14:35:05Z",
+ "seq": 1356,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 33873,
+   "source": "PlayStation (YouTube)",
+   "source_kind": "youtube",
+   "title": "Marathon - Symbiosis Cinematic Trailer | PS5 & PC Games",
+   "url": "https://www.youtube.com/watch?v=T7dTRXodXV0",
+   "published": "2026-12-07T14:15Z",
+   "first_seen": "2026-12-07T14:35:04Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i1.ytimg.com/vi/T7dTRXodXV0/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=T7dTRXodXV0"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1356
+  }
+ ],
+ "recent": [
   {
    "id": 33872,
    "source": "Nintendo US",
@@ -16,9 +39,7 @@
    "media": [],
    "breaking_source": true,
    "breaking_seq": 1355
-  }
- ],
- "recent": [
+  },
   {
    "id": 33680,
    "source": "PlayStation (YouTube)",
@@ -186,7 +207,7 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-07T14:30:15Z",
+  "last_poll_at": "2026-12-07T14:35:04Z",
   "sources_enabled": 112,
   "sources_ok": 111,
   "sources_failing": 0,
