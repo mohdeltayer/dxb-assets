@@ -396,8 +396,11 @@ def judge(path, win=(0.0, 0.0, 1.0, 1.0), mask=None, sides='lrtb', text=True, st
         face = None                              # back, a side or a helmet; only a face the face model found counts
     if face and (_inter(face, win) < 0.3 * _area(face) or (face[3] - face[1]) / (win[3] - win[1]) < FACE_MIN):
         face = None                              # outside our window, or too small to be the subject
-    figs = [b[:4] for b in det['boxes'] if _inter(b[:4], win) > 0.3 * _area(b[:4]) and _area(b[:4]) / warea >= SUBJECT_MIN]
-    fig = max(figs, key=_area) if figs else None
+    figs = [b for b in det['boxes'] if _inter(b[:4], win) > 0.3 * _area(b[:4]) and _area(b[:4]) / warea >= SUBJECT_MIN]
+    figb = max(figs, key=lambda b: _area(b[:4])) if figs else None
+    fig = figb[:4] if figb else None
+    vehicle = bool(figb and len(figb) > 4 and 1 <= int(figb[4]) <= 8)   # a car, a bike, a plane: the subject of a racing
+                                                                          # or vehicle game (GT7, 7 Dec 2026), judged whole
     subject = 'face' if face else 'figure' if fig else None
     if dark and not subject:
         why.append('black')
@@ -425,6 +428,8 @@ def judge(path, win=(0.0, 0.0, 1.0, 1.0), mask=None, sides='lrtb', text=True, st
     if cover and not face:                       # the cover (5 Dec 2026, 1): a known character's face or full figure;
         if not fig:                              # a hand, an object or scenery is used only when nothing else exists
             why.append('no character (an object, a hand or scenery)')
+        elif vehicle:                            # a vehicle has no face and is wide, not tall: whole and big enough
+            pass                                 # is enough (Mohammad, 7 Dec 2026: rules rejecting a normal trailer)
         elif (fig[3] - fig[1]) / (win[3] - win[1]) < COVER_FIGURE_H:
             why.append('figure too small or partial (a hand, a back, a crowd)')
         elif strict:                             # a frame of the footage (6 Dec 2026: Phantom Blade Zero and Iron Man
