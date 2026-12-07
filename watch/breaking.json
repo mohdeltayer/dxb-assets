@@ -1,10 +1,11 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-07T15:05:19Z",
- "seq": 1358,
+ "generated_at": "2026-12-07T15:52:06Z",
+ "seq": 1359,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [
+ "items": [],
+ "recent": [
   {
    "id": 33874,
    "source": "Marvel Entertainment (YouTube)",
@@ -25,9 +26,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1358
-  }
- ],
- "recent": [
+  },
   {
    "id": 33873,
    "source": "PlayStation (YouTube)",
@@ -186,49 +185,11 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1328
-  },
-  {
-   "id": 32778,
-   "source": "PlayStation (YouTube)",
-   "source_kind": "youtube",
-   "title": "Fortnite - Infinite: Battle Royale First-Person LTM | PS5 & PS4 Games",
-   "url": "https://www.youtube.com/watch?v=sewdiX-dvKY",
-   "published": "2026-12-06T15:00Z",
-   "first_seen": "2026-12-06T15:20:04Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i4.ytimg.com/vi/sewdiX-dvKY/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=sewdiX-dvKY"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1325
-  },
-  {
-   "id": 32775,
-   "source": "Marvel Entertainment (YouTube)",
-   "source_kind": "youtube",
-   "title": "Turns out...he actually can fight.",
-   "url": "https://www.youtube.com/shorts/GPqA7hsylTE",
-   "published": "2026-12-06T15:00Z",
-   "first_seen": "2026-12-06T15:15:14Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i4.ytimg.com/vi/GPqA7hsylTE/hqdefault.jpg"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1324
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-07T15:05:14Z",
+  "last_poll_at": "2026-12-07T15:50:15Z",
   "sources_enabled": 112,
   "sources_ok": 111,
   "sources_failing": 0,
