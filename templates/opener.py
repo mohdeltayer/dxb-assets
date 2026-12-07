@@ -960,7 +960,7 @@ def art_rank(v, shift):
             v.get('subject') in ('face', 'figure'), bool(v.get('ok')))
 
 
-def hook_shift(frame, box):
+def hook_shift(frame, box, verify=None):
     """Pixels to move the hook block down (7 Dec 2026, 2): the calmest band in the upper half, never across a face or
     read text. Detail is measured as edge strength under the block (a logo, a face, a busy figure all score high);
     0 keeps the hook under the chip. None when every place in the upper half crosses a face."""
@@ -983,16 +983,18 @@ def hook_shift(frame, box):
     edges = Image.open(frame).convert('L').resize((W // 4, H // 4)).filter(ImageFilter.FIND_EDGES)
     x0, y0, x1, y1 = box
     limit = min(int(H * HOOK_HALF), reel.GRID_TOP + W * 4 // 3) - 10
-    best = None
+    cands = []
     for s in range(0, max(1, limit - int(y1)) + 1, 20):
         hit = lambda os_: [o for o in os_ if o[0] * W < x1 and o[2] * W > x0 and o[1] * H < y1 + s and o[3] * H > y0 + s]
         if hit(hard):
             continue                            # never across a face
         det_ = ImageStat.Stat(edges.crop((int(x0 / 4), int((y0 + s) / 4), int(x1 / 4), int((y1 + s) / 4)))).mean[0]
         cost = det_ + 40 * len(hit(obs)) + s * 0.01   # read text is as bad as a busy band; a little bias to the top
-        if best is None or cost < best[0]:
-            best = (cost, s)
-    return None if best is None else best[1]
+        cands.append((cost, s))
+    for _, s in sorted(cands):                  # the cover judge has the last word (7 Dec 2026, Galactic Racer: the
+        if verify is None or verify(s):         # placement missed the alien's face the judge found under the hook)
+            return s
+    return None
 
 
 def salient_focus(path, ww):
@@ -1269,6 +1271,19 @@ def build(job, upath, video, resolved=None):
             im_.crop((x_, y_, x_ + W, y_ + H)).save(fr_)
             return fr_
 
+        def clear_of(src, focus, mask_):            # the judge on the same crop with our text moved down by s px
+            iw_, ih_ = Image.open(src).size
+            k_ = max(W / iw_, H / ih_)
+            sw, shh = max(W, round(iw_ * k_)), max(H, round(ih_ * k_))
+            x_, y_ = round((sw - W) * focus), round((shh - H) * 0.3)
+            win_ = (x_ / sw, y_ / shh, (x_ + W) / sw, (y_ + H) / shh)
+            def ok(s):
+                m = Image.new('L', mask_.size, 0)
+                m.paste(mask_.crop((0, 0, mask_.width, mask_.height - s)), (0, s))
+                why = FP.judge(src, win_, m, text=False, cover=True)['why']
+                return not any(w in ('face under our text', 'figure under our text') for w in why)
+            return ok
+
         ka_pick = None
         for k_, (kind_, art, url_) in enumerate(ka_src[:5]):   # key art first (Mohammad, 7 Dec 2026, 1): judged by the
             art = FP.unbar(art) if kind_ != 'person photo' else art   # cover rules for its crop, never replaced by a frame
@@ -1283,8 +1298,12 @@ def build(job, upath, video, resolved=None):
             fr = place(art, focus, n)
             mean, spread = frame_score(fr, box)
             v = dict(v, rules_ok=v['ok'], note=kind_, motion=(False, 0.0, kind_), url=url_)
-            sft_ = hook_shift(fr, box)              # a clean place for the hook in the upper half (7 Dec 2026, 2)
+            sft_ = hook_shift(fr, box, verify=clear_of(art, focus, mask))   # a clean place for the hook in the upper
+                                                    # half (7 Dec 2026, 2), confirmed by the cover judge itself
             v['shift'] = sft_
+            if sft_ is not None:                    # the judge read the crop with the hook moved: under-text is cleared
+                why_ = [w for w in v['why'] if w not in ('face under our text', 'figure under our text')]
+                v = dict(v, why=why_, ok=not why_, rules_ok=not why_, shift=sft_)
             pk = (n, [art, None, secs, focus], focus, mean, spread, v, art, ww)
             picks.append(pk)
             bad = cover_defects(fr)
@@ -1428,7 +1447,8 @@ def build(job, upath, video, resolved=None):
             print(f'opener: no candidate frame reads cleanly behind the text (luma {mean:.0f}, spread {spread:.0f}); '
                   'the most readable one is used', flush=True)
         frame = f'{tmp}/f{i}.png'                   # the opening card is a still frame of the news (2 Dec 2026)
-        sft = hook_shift(frame, box)                # the hook clear of faces and the art's own logo (7 Dec 2026, 2)
+        sft = (v['shift'] if ka_pick and 'shift' in v else   # the place the key art was chosen with (7 Dec 2026)
+               hook_shift(frame, box))              # the hook clear of faces and the art's own logo (7 Dec 2026, 2)
         if sft:
             png, box = card_png(job, opt, f'{tmp}/card.png', shift=sft)
             print(f'opener: hook moved down {sft} px, clear of a face or the art\'s logo', flush=True)
