@@ -41,6 +41,18 @@ jobs:
             jobs
             newsroom
             ops
+            arabic
+      # The server picks up slips (Mohammad, 7 Dec 2026): every slip pushed to dxb-queue desk/slips is checked here, its
+      # first_report_at filled from its own words, the Publer gate run on the server's own Publer read, and slip.yml
+      # dispatched for each slip ready (after the gate rows are committed, below). What only the writer can fix is
+      # written to newsroom/slipwatch.json; the work order alarms on any slip older than 15 minutes that is not built.
+      - name: Slips
+        if: inputs.dry != 'true'
+        env:
+          QUEUE_READ_TOKEN: ${{ secrets.QUEUE_READ_TOKEN }}
+          PUBLER_POST_KEY: ${{ secrets.PUBLER_POST_KEY }}
+        run: |
+          python3 templates/slipwatch.py run | tee "$RUNNER_TEMP/slips.txt" | tee -a "$GITHUB_STEP_SUMMARY" || echo "slipwatch failed" >> "$GITHUB_STEP_SUMMARY"
       - name: Sweep
         id: sweep
         env:
@@ -57,10 +69,19 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           touch newsroom/serverpost.jsonl
           touch newsroom/quickpost.jsonl
-          git add --sparse -A newsroom/serverpost.jsonl newsroom/submissions.jsonl newsroom/quickpost.jsonl jobs/live
+          git add --sparse -A newsroom/serverpost.jsonl newsroom/submissions.jsonl newsroom/quickpost.jsonl jobs/live \
+            newsroom/slipwatch.json newsroom/publer-gate.jsonl newsroom/publer-48h.json 2>/dev/null || true
           git diff --cached --quiet && { echo "nothing new"; exit 0; }
           git commit -q -m "server-post: $(grep -c . "$RUNNER_TEMP/sweep.txt" 2>/dev/null || echo 0) action(s) (director file, 23 Nov 2026)"
           for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep $((i * 4)); done
+      - name: Dispatch ready slips
+        if: inputs.dry != 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          grep '^slipwatch: dispatch ' "$RUNNER_TEMP/slips.txt" 2>/dev/null | awk '{print $3}' | while read -r sid; do
+            gh workflow run slip.yml --repo "$GITHUB_REPOSITORY" --ref main -f slip="$sid" -f lane=live && echo "slip dispatched: $sid"
+          done
       - name: Fix renders
         if: inputs.dry != 'true'
         env:

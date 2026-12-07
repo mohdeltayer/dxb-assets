@@ -302,8 +302,6 @@ def problems(slip, now=None, reviewed=None):
             if len(str(a.get(k) or '').split()) < 8:
                 out.append(f'angle.{k}: at least 8 words for a {label} (what the claim usually means, the precedent, '
                            'what is not confirmed)')
-    if slip.get('subject_person'):
-        out.append('subject_person: a people story needs the person window; build it as a full job (not a slip, Phase 1)')
     exp = _t(slip.get('expires'))
     if slip.get('expires') and not exp:
         out.append('expires: an ISO time')
@@ -882,6 +880,54 @@ def trailer_footage_problem(slip, cand):
 
 
 
+MONTHS_EN = {m: i + 1 for i, m in enumerate(('jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov',
+                                                'dec'))}
+
+
+def fill_age(slip):
+    """The server fills what the slip's own words already say (Mohammad, 7 Dec 2026: Production 2's slips sat unbuilt for
+    14 hours, one reason being a missing first_report_at). first_report_at: an ISO time in "first_report", else the
+    earliest "HH:MMZ" there on the day it names (or the story id's day). first_report_search: "first_report" and the
+    named sources, when that gives two places. Returns (slip, notes); never invents a time it cannot read."""
+    slip, notes = dict(slip), []
+    txt = str(slip.get('first_report') or '')
+    if not _t(slip.get('first_report_at')) and txt:
+        iso = None
+        m = re.search(r'(\d{4}-\d{2}-\d{2})[T ](\d{1,2}:\d{2})', txt)
+        if m:
+            iso = f'{m.group(1)}T{m.group(2).zfill(5)}:00Z'
+        else:
+            times = re.findall(r'\b(\d{1,2}):(\d{2})\s*Z\b', txt)
+            md = re.search(r'\b(\d{1,2})\s+([A-Za-z]{3})[a-z]*\.?\s+(\d{4})', txt)
+            day = None
+            if md and md.group(2).lower() in MONTHS_EN:
+                day = dt.date(int(md.group(3)), MONTHS_EN[md.group(2).lower()], int(md.group(1)))
+            else:
+                mi = re.match(r'(\d{4})-(\d{2})-(\d{2})-', str(slip.get('id') or ''))
+                if mi:
+                    day = dt.date(int(mi.group(1)), int(mi.group(2)), int(mi.group(3)))
+            if times and day:
+                h, mnt = min((int(a), int(b)) for a, b in times)
+                iso = f'{day.isoformat()}T{h:02d}:{mnt:02d}:00Z'
+        if iso:
+            slip['first_report_at'] = iso
+            notes.append(f'first_report_at filled by the server from first_report: {iso}')
+    if len(slip.get('first_report_search') or []) < 2:
+        cand = ([txt] if txt else []) + [' '.join(x for x in (str(s.get('name') or ''), str(s.get('url') or '')) if x)
+                                         for s in slip.get('sources') or [] if isinstance(s, dict)]
+        cand = [c for c in dict.fromkeys(cand) if c]
+        if len(cand) >= 2:
+            slip['first_report_search'] = cand[:6]
+            notes.append('first_report_search filled by the server from first_report and the sources')
+    if slip.get('subject_person') and not slip.get('person'):   # the people template reads "person" (7 Dec 2026)
+        sp = slip['subject_person']
+        if isinstance(sp, dict) and sp.get('name'):
+            slip['person'] = {k: v for k, v in (('name', sp.get('name')), ('role', sp.get('role')),
+                                                 ('photo', sp.get('photo') or sp.get('photo_source'))) if v}
+            notes.append('person taken from subject_person')
+    return slip, notes
+
+
 def age_problem(slip, now=None):
     """A story is dated from its first report anywhere, not from the outlet that relayed it (Mohammad, 6 Dec 2026: the
     103-year-old Tekken 8 entrant was reported in Japan on 27 Nov; we posted on 3 Dec from IGN's rewrite). The slip
@@ -903,24 +949,29 @@ def age_problem(slip, now=None):
 
 
 def person_problem(slip):
-    """A story about a person needs the person's photo on the cover, which the slip lane cannot draw: build it as a full
-    job (Mohammad, 6 Dec 2026, people stories show the person)."""
+    """A story about a person shows the person (Mohammad, 6 Dec 2026). The slip lane builds it on the people template:
+    the slip's photo, the people library or a Commons portrait, else a name card with the places searched (7 Dec 2026:
+    the lane no longer refuses a person story). Refused only when the story reads as a person story but no person can be
+    read from it: then the one missing field is named."""
     try:
         import buildgate as BG
         if BG.person_story({'headline': slip.get('headline'), 'hook': slip.get('hook'), 'spoken': slip.get('spoken'),
                             'kind_news': slip.get('kind')}, {'subject_person': slip.get('subject_person')}):
-            return ('a person story (an age, a person or a role in the headline or spoken text): build it as a full job '
-                    'with the person\'s photo on the cover and subject_person (READ-FIRST 4h); the slip lane cannot')
+            if shape(slip).get('class') == 'person':
+                return None
+            return ('a person story but no person read: add "person": {"name": "<Arabic name (Latin)>", "role": "<role>", '
+                    '"photo": "<official photo URL, optional>"} and "kind": "people"')
     except Exception:                               # noqa: BLE001
         return None
     return None
-
 
 
 def build(slip, lane='live', resolve=True, root=ROOT, now=None):
     """Writes the story file and the job; returns the result {state, problems, flags, job, story, footage}."""
     res = {'id': slip.get('id'), 'state': 'failed', 'problems': [], 'flags': [], 'at': dt.datetime.now(UTC).strftime('%Y-%m-%dT%H:%M:%SZ')}
     slip, gnotes = grammar_fix(slip)                # a line changed after the review: its reviewed wording (6 Dec 2026)
+    slip, anotes = fill_age(slip)                   # what the slip's own words say, filled by the server (7 Dec 2026)
+    gnotes = gnotes + anotes
     reviewed = slip                                 # the grammar review read this text
     slip, fixed_fields = autofix(slip)              # fixed, never refused (25 Nov 2026)
     hard, soft = split_problems(problems(slip, now, reviewed=reviewed))

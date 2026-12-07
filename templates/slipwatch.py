@@ -1,0 +1,277 @@
+#!/usr/bin/env python3
+"""The server picks up every slip pushed to the desk and does the mechanical steps itself (Mohammad, 7 Dec 2026).
+
+Case: Production 2 ran every hour on 7 Dec but published nothing for 14 hours. It wrote slips and never dispatched them,
+and its slips had no Publer gate row and no first_report_at. Production 2's job now ends at pushing a correct slip to
+dxb-queue desk/slips/<id>.json. On every keeper tick (server-post.yml) this script:
+
+1. lists the slips of the last two days on the desk (read-only token QUEUE_READ_TOKEN);
+2. for a slip it has not handled at its current version (blob sha): runs the slip check without the network
+   (slip.problems after slip.fill_age, which fills first_report_at and first_report_search from the slip's own words);
+   a problem only the writer can fix (a text, a field) is recorded as "missing" and nothing is dispatched;
+3. runs the Publer gate (publercheck.gate, stage build) on the server's own read of Publer (PUBLER_POST_KEY, through
+   serverpost.publer_posts), once per tick for all slips; a story already live or the same game and topic stops it,
+   recorded as "missing" with the gate's line;
+4. prints `slipwatch: dispatch <id>` for each slip ready; the workflow dispatches slip.yml for those lines.
+
+State: newsroom/slipwatch.json {id: {sha, first_seen, dispatched_at, state, missing, note}}. The keeper's work order
+lists every slip older than 15 minutes that is not built (keeper alarm "slip"), with what is missing; the inbox mirror
+carries the work order to the desk board. A slip already built or failed by slip.yml at its current version is left
+alone; an edited slip (new sha) is handled again.
+
+    python3 templates/slipwatch.py run [--dry]       one pass (the workflow)
+    python3 templates/slipwatch.py status             the state, one line per slip
+    python3 templates/slipwatch.py seed               once, before the first run: record the slips already there
+
+A slip with "dropped": "<reason>" is left alone until it changes.
+"""
+import datetime as dt
+import json
+import os
+import re
+import subprocess
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(HERE)
+sys.path.insert(0, HERE)
+STATE = os.path.join(ROOT, 'newsroom', 'slipwatch.json')
+RESULTS = os.path.join(ROOT, 'newsroom', 'slips')
+QUEUE = 'https://api.github.com/repos/mohdeltayer/dxb-queue/contents/desk/slips?ref=desk'
+UTC = dt.timezone.utc
+WINDOW_DAYS = 2
+STUCK_MIN = 15
+
+
+def _now():
+    return dt.datetime.now(UTC)
+
+
+def _iso(t):
+    return t.strftime('%Y-%m-%dT%H:%M:%SZ')
+
+
+def _t(s):
+    try:
+        return dt.datetime.fromisoformat(str(s).replace('Z', '+00:00'))
+    except (TypeError, ValueError):
+        return None
+
+
+def _get(url, token, raw=False):
+    hdr = ['-H', 'Accept: application/vnd.github.raw' if raw else 'Accept: application/vnd.github+json']
+    r = subprocess.run(['curl', '-sS', '--max-time', '30', '-H', f'Authorization: Bearer {token}', *hdr, url],
+                       capture_output=True, text=True)
+    if r.returncode:
+        raise RuntimeError(f'GET failed ({r.returncode})')
+    return r.stdout
+
+
+def desk_slips(token, now):
+    """[(id, sha)] for the slips of the last WINDOW_DAYS days on the desk."""
+    items = json.loads(_get(QUEUE, token))
+    if not isinstance(items, list):
+        raise RuntimeError(f'desk/slips: {str(items)[:120]}')
+    out = []
+    for it in items:
+        name = str(it.get('name') or '')
+        m = re.match(r'(\d{4}-\d{2}-\d{2})-.+\.json$', name)
+        if not m:
+            continue
+        try:
+            day = dt.date.fromisoformat(m.group(1))
+        except ValueError:
+            continue
+        if (now.date() - day).days <= WINDOW_DAYS:
+            out.append((name[:-5], it.get('sha')))
+    return out
+
+
+def load_state():
+    try:
+        return json.load(open(STATE, encoding='utf-8'))
+    except (OSError, ValueError):
+        return {}
+
+
+def result_of(sid):
+    try:
+        return json.load(open(os.path.join(RESULTS, sid + '.json'), encoding='utf-8'))
+    except (OSError, ValueError):
+        return None
+
+
+def writer_problems(slip, now):
+    """The slip check without the network, after the server's own fills: what only the writer can fix."""
+    import slip as S
+    slip, _ = S.fill_age(slip)
+    slip, _ = S.grammar_fix(slip)
+    slip, _ = S.autofix(slip)
+    hard, _soft = S.split_problems(S.problems(slip, now, reviewed=slip))
+    hard += S.review_problems(slip)
+    for f in (S.age_problem, S.person_problem, S.trailer_problem):
+        p = f(slip) if f is not S.age_problem else f(slip, now)
+        if p:
+            hard.append(p)
+    return slip, hard
+
+
+def server_posts(now):
+    """Scheduled and last-48-hour published posts from the server's own Publer read, or None without the key."""
+    key = os.environ.get('PUBLER_POST_KEY')
+    if not key:
+        return None
+    import serverpost as SP
+    ctx, why = SP.publer_ctx(key)
+    if not ctx:
+        raise RuntimeError(why)
+    return SP.publer_posts(key, ctx[0], now)
+
+
+def run(dry=False, now=None):
+    now = now or _now()
+    token = os.environ.get('QUEUE_READ_TOKEN')
+    if not token:
+        print('slipwatch: no QUEUE_READ_TOKEN: the desk cannot be read, nothing done')
+        return []
+    state = load_state()
+    ready, posts, posts_err = [], None, None
+    for sid, sha in desk_slips(token, now):
+        e = state.get(sid) or {}
+        res = result_of(sid)
+        if not e and res:                             # first sight of a slip slip.yml already handled: its result stands
+            state[sid] = {'sha': sha, 'first_seen': res.get('at') or _iso(now), 'dispatched_at': res.get('at'),
+                          'state': res.get('state') or 'failed', 'missing': res.get('problems') or []}
+            continue
+        if not e and os.path.exists(os.path.join(ROOT, 'newsroom', 'stories', sid + '.json')):
+            state[sid] = {'sha': sha, 'first_seen': _iso(now), 'state': 'built', 'missing': [],
+                          'note': 'story file already on main (built by hand)'}
+            continue
+        if e.get('state') in ('dropped', 'built', 'expired') and e.get('sha') == sha:
+            continue                                  # done, or dropped by an editor (a note says why), until it changes
+        if e.get('sha') != sha:                       # new, or edited since: handled again
+            e = {'sha': sha, 'first_seen': e.get('first_seen') or _iso(now), 'state': 'new'}
+        if e.get('dispatched_at') and res and _t(res.get('at')) and _t(res.get('at')) >= _t(e['dispatched_at']):
+            e['state'] = res.get('state') or 'failed'
+            e['missing'] = res.get('problems') or []
+            state[sid] = e
+            continue
+        if e.get('state') in ('dispatched', 'failed') and e.get('dispatched_at'):
+            state[sid] = e                            # waiting for slip.yml's result, or failed there: the writer edits
+            continue
+        try:
+            slip = json.loads(_get(f'https://api.github.com/repos/mohdeltayer/dxb-queue/contents/desk/slips/{sid}.json?ref=desk',
+                                   token, raw=True))
+        except Exception as ex:                       # noqa: BLE001
+            e.update(state='unread', missing=[f'slip not readable: {type(ex).__name__}'])
+            state[sid] = e
+            continue
+        if slip.get('dropped'):                       # the writer or the editor dropped it, with the reason
+            e.update(state='dropped', missing=[], note=str(slip['dropped'])[:200])
+            state[sid] = e
+            continue
+        exp = _t(slip.get('expires'))
+        if exp and exp <= now:
+            e.update(state='expired', missing=[f'expired {slip.get("expires")}'])
+            state[sid] = e
+            continue
+        slip, hard = writer_problems(slip, now)
+        if hard:
+            e.update(state='missing', missing=hard[:4])
+            state[sid] = e
+            continue
+        if posts is None and posts_err is None:
+            try:
+                posts = server_posts(now)
+                if posts is None:
+                    posts_err = 'no PUBLER_POST_KEY on the server'
+            except Exception as ex:                   # noqa: BLE001
+                posts_err = f'Publer read failed: {ex}'
+        import publercheck as PC
+        if posts is None:
+            if PC.require(sid, 'build', now):         # no server read and no session row: the writer's step stays
+                e.update(state='missing', missing=[f'publer gate: {posts_err}; run publercheck.py gate {sid} --stage build'])
+                state[sid] = e
+                continue
+        else:
+            upd = slip.get('update') or ({'new': slip['repeat_ok']} if slip.get('repeat_ok') else None)
+            act, line = (PC.gate(sid, 'build', posts, game=slip.get('game'), text=slip.get('instagram') or slip.get('x'),
+                                 update=upd, now=now) if not dry else ('prepare', 'dry run'))
+            if act not in ('prepare', 'update', 'replace'):
+                e.update(state='missing', missing=[line])
+                state[sid] = e
+                continue
+        e.update(state='dispatched', dispatched_at=_iso(now), missing=[])
+        state[sid] = e
+        ready.append(sid)
+        print(f'slipwatch: dispatch {sid}')
+    cut = now - dt.timedelta(days=WINDOW_DAYS + 1)    # old rows leave the file
+    state = {k: v for k, v in state.items() if (_t(v.get('first_seen')) or now) >= cut}
+    if not dry:
+        json.dump(state, open(STATE, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    for sid, e in sorted(state.items()):
+        if e.get('state') in ('missing', 'unread'):
+            print(f'slipwatch: missing {sid}: ' + ' | '.join(str(x)[:200] for x in e.get('missing') or []))
+    return ready
+
+
+def stuck(state=None, now=None, minutes=STUCK_MIN):
+    """[(id, minutes, what)] for slips seen more than `minutes` ago that are not built (the keeper's alarm)."""
+    now = now or _now()
+    state = load_state() if state is None else state
+    out = []
+    for sid, e in sorted(state.items()):
+        if e.get('state') in ('built', 'expired', 'dropped'):
+            continue
+        seen = _t(e.get('first_seen'))
+        if not seen:
+            continue
+        age = int((now - seen).total_seconds() // 60)
+        if age > minutes:
+            what = '; '.join(str(x)[:160] for x in e.get('missing') or []) or {
+                'dispatched': 'dispatched, waiting for slip.yml', 'new': 'not handled yet',
+                'failed': 'slip.yml failed'}.get(e.get('state'), e.get('state') or '?')
+            out.append((sid, age, what))
+    return out
+
+
+def seed(now=None):
+    """First run only: every slip already on the desk is recorded as it stands (built if slip.yml or a hand build
+    handled it, else 'dropped' with a note), so turning the watcher on builds nothing the editors had left. Editing
+    such a slip (a new sha) has it handled like a new one."""
+    now = now or _now()
+    if os.path.exists(STATE):
+        print('slipwatch: state exists, nothing seeded')
+        return
+    state = {}
+    for sid, sha in desk_slips(os.environ['QUEUE_READ_TOKEN'], now):
+        res = result_of(sid)
+        if res:
+            state[sid] = {'sha': sha, 'first_seen': res.get('at') or _iso(now), 'state': res.get('state') or 'failed',
+                          'missing': res.get('problems') or []}
+        elif os.path.exists(os.path.join(ROOT, 'newsroom', 'stories', sid + '.json')):
+            state[sid] = {'sha': sha, 'first_seen': _iso(now), 'state': 'built', 'missing': []}
+        else:
+            state[sid] = {'sha': sha, 'first_seen': _iso(now), 'state': 'dropped', 'missing': [],
+                          'note': 'on the desk before the watcher started (7 Dec 2026); edit the slip to have it built'}
+        print(f"slipwatch: seed {sid}: {state[sid]['state']}")
+    json.dump(state, open(STATE, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+
+
+def main(argv):
+    if argv[:1] == ['seed']:
+        seed()
+        return 0
+    if argv[:1] == ['run']:
+        run(dry='--dry' in argv)
+        return 0
+    if argv[:1] == ['status']:
+        for sid, e in sorted(load_state().items()):
+            print(f"{sid}: {e.get('state')} {'; '.join(str(x)[:120] for x in e.get('missing') or [])}")
+        return 0
+    print(__doc__)
+    return 2
+
+
+if __name__ == '__main__':
+    sys.exit(main(sys.argv[1:]))

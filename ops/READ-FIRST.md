@@ -2,6 +2,18 @@
 
 Raw file, no clone: `https://raw.githubusercontent.com/mohdeltayer/dxb-assets/main/<path>`
 
+## Run checklist: every run, in this order (Mohammad, 7 Dec 2026; everything below it is reference)
+1. Read dxb-queue `desk/board.md`; in the work order (its alarms copied to the board), clear section 1 alarms first.
+2. Orders: do every open, unexpired line in the board's "Orders" section first; mark each done there (time, evidence).
+3. Slip alarms: a slip named "not built" on the work order: fix the field it names and push it again, or add "dropped".
+4. Unfinished from the last run (work order 1b), then the scout: fresh server digest (forced refspec), carried leads first.
+5. Per story: verify in 10 minutes (5 breaking); no primary is a label (تقرير، تسريب، شائعة), never a hold.
+6. Write the slip: both Arabic passes, the grammar stamp, the game, the footage handle, first_report in words.
+7. Person stories are slips too: "kind": "people" and "person": {"name", "role", "photo" if you have one}.
+8. Push the slip to dxb-queue `desk/slips/<YYYY-MM-DD-slug>.json`. Your job ends here: the server fills first_report_at,
+   runs the Publer gate, dispatches slip.yml, renders on the server lane and schedules (`templates/slipwatch.py`).
+9. End with one board run line: slips pushed, stories dropped with one of the four reasons, orders done.
+
 ## 0. Never hold a story for a primary source (Mohammad, 6 Dec 2026; read this before anything else)
 Case: from 13:00 to 16:40 Dubai on 6 Dec nothing was built while the server offered real stories: every story was held
 for an official primary, the roundups were held for want of a list exemplar, and a grammar stamp stopped a run.

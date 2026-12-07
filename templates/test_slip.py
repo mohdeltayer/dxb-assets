@@ -43,6 +43,21 @@ def slip(**kw):
     return s
 
 
+class PeopleAndAge(unittest.TestCase):
+    """Mohammad, 7 Dec 2026: a person story is never refused for its lane; the server fills first_report_at."""
+    def test_subject_person_becomes_person(self):
+        s, notes = S.fill_age(slip(subject_person={'name': 'X', 'role': 'Y'}))
+        self.assertEqual(s['person'], {'name': 'X', 'role': 'Y'})
+
+    def test_first_report_time_read(self):
+        s, _ = S.fill_age(slip(id='2026-12-07-x', first_report='Nintendo Japan topic, 7 Dec 2026 01:01Z; Gematsu 00:57Z'))
+        self.assertEqual(s['first_report_at'], '2026-12-07T00:57:00Z')
+
+    def test_no_time_no_guess(self):
+        s, _ = S.fill_age(slip(first_report='the publisher, this week'))
+        self.assertFalse(s.get('first_report_at'))
+
+
 class Problems(unittest.TestCase):
     def test_clean(self):
         self.assertEqual(S.problems(slip(), NOW), [])
@@ -59,7 +74,6 @@ class Problems(unittest.TestCase):
             'paragraph': slip(threads='Test Game تحديث'),
             'hashtag': slip(x='تحديث كبير #ألعاب'),
             'last line': slip(instagram='تحديث كبير للعبة Test Game.'),
-            'person': slip(subject_person={'name': 'X'}),
             'tier': slip(tier=7),
             'paper': slip(x='تصدر Test Game في نسخة ورقية.'),
             'sign': slip(headline='صدرت «اللعبة الجديدة+»\nفي Test Game'),

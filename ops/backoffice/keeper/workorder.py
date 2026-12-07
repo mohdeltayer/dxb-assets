@@ -474,6 +474,9 @@ def orders_open(orders, board, now):
         at = t(o.get('created_at') or o.get('at'))
         if not oid or not at or str(o.get('status', 'open')).lower() in ('done', 'closed', 'dropped'):
             continue
+        exp = t(o.get('expires_at') or o.get('expires'))
+        if exp and exp <= now:                  # the board's Orders section carries an expiry (Mohammad, 7 Dec 2026)
+            continue
         named = [x for x in lines if t(x['at']) >= at and oid in text_of(x)]
         if any(CLOSING.search(_around(text_of(x), oid)) for x in named):
             continue
@@ -851,12 +854,32 @@ def empty_run_alarm(board_md, digest, now):
 
 
 
+def slip_alarms(now, path='newsroom/slipwatch.json'):
+    """One alarm per slip on the desk older than 15 minutes that is not built (Mohammad, 7 Dec 2026), from the server's
+    slip watcher (templates/slipwatch.py, run on every keeper tick by server-post.yml), with what is missing."""
+    try:
+        import importlib.util
+        here = os.path.dirname(os.path.abspath(__file__))
+        spec = importlib.util.spec_from_file_location(
+            'slipwatch', os.path.join(here, '..', '..', '..', 'templates', 'slipwatch.py'))
+        W = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(W)
+        state = load(path, {})
+        rows = W.stuck(state, now)
+    except Exception as e:                                      # noqa: BLE001  the work order still builds
+        return [{'key': 'slip|watch', 'kind': 'slip-watch', 'line': f'slip watcher unreadable: {type(e).__name__}',
+                 'clears': 'server-post.yml runs templates/slipwatch.py again'}]
+    return [{'key': 'slip|' + sid, 'kind': 'slip', 'line': f'{sid} on the desk {age} min, not built: {cut(scrub(what), 300)}',
+             'clears': 'the writer fixes the slip and pushes it (the server picks it up), or adds "dropped": "<reason>"'}
+            for sid, age, what in rows]
+
+
 def build(board, now, posts, orders=None, mirror=None, digest=None, server=None, history=None, server_at=None, times=None,
           incomplete=None, board_md=None):
     unfin = unfinished(incomplete, now)
     # adv-20261118-templates-never-refuse D: one alarm (gap); the hop checks, unfinished rows and render counts are notes,
     # the bed streak and the render-count alarm are dropped (the templates never refuse, sound falls back on its own)
-    alarms = gap_alarm(posts, now) + empty_run_alarm(board_md, digest, now)
+    alarms = gap_alarm(posts, now) + empty_run_alarm(board_md, digest, now) + slip_alarms(now)
     notes = hop_alarms(board, now, posts, mirror, server, history, server_at) + incomplete_alarms(unfin)
     sp_alarms, sp_notes = serverpost_items(now, posts=posts)
     alarms = alarms + sp_alarms
@@ -876,7 +899,7 @@ def build(board, now, posts, orders=None, mirror=None, digest=None, server=None,
         'alarms': alarms,
         'notes': notes,
         'unfinished': unfin,
-        'orders': orders_open(orders, board, now),
+        'orders': orders_open(list(orders or []) + list((board or {}).get('orders') or []), board, now),
         'handoffs': hand,
         'digest_head': head,
         'scout': scout_carry(board, now),

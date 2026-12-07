@@ -173,7 +173,7 @@ jobs:
           if [ "$LANE" = "test" ]; then
             gh workflow run render.yml --repo "$GITHUB_REPOSITORY" --ref main -f job="$job"
           else
-            gh workflow run render-live.yml --repo "$GITHUB_REPOSITORY" --ref main -f job="$(basename "$job" .json)"
+            gh workflow run render-live.yml --repo "$GITHUB_REPOSITORY" --ref main -f job="$(basename "$job" .json)" -f lane=server
           fi
           echo "render dispatched for $job ($LANE), $(( $(date +%s) - T0 )) s after the slip was read" | tee -a "$GITHUB_STEP_SUMMARY"
 
