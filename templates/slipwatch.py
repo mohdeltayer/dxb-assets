@@ -60,7 +60,7 @@ def _t(s):
 
 def _get(url, token, raw=False):
     hdr = ['-H', 'Accept: application/vnd.github.raw' if raw else 'Accept: application/vnd.github+json']
-    r = subprocess.run(['curl', '-sS', '--max-time', '30', '-H', f'Authorization: Bearer {token}', *hdr, url],
+    r = subprocess.run(['curl', '-sSL', '--max-time', '30', '-H', f'Authorization: Bearer {token}', *hdr, url],
                        capture_output=True, text=True)
     if r.returncode:
         raise RuntimeError(f'GET failed ({r.returncode})')
@@ -162,8 +162,10 @@ def run(dry=False, now=None):
         try:
             slip = json.loads(_get(f'https://api.github.com/repos/mohdeltayer/dxb-queue/contents/desk/slips/{sid}.json?ref=desk',
                                    token, raw=True))
+            if not isinstance(slip, dict) or (set(slip) <= {'message', 'documentation_url', 'status'} and slip):
+                raise RuntimeError(f"GitHub said: {str(slip.get('message') if isinstance(slip, dict) else slip)[:80]}")
         except Exception as ex:                       # noqa: BLE001
-            e.update(state='unread', missing=[f'slip not readable: {type(ex).__name__}'])
+            e.update(state='unread', missing=[f'slip not readable: {type(ex).__name__}: {str(ex)[:120]}'])
             state[sid] = e
             continue
         if slip.get('dropped'):                       # the writer or the editor dropped it, with the reason
