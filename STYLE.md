@@ -1406,7 +1406,7 @@ for an official primary, the roundups were held for want of a list exemplar, and
    a statue, and the date conflicts with the publisher's store).
 
 ## Full frame, and covers that pass (Mohammad, 6 Dec 2026)
-1. The body is full frame: the trailer fills 9:16, cropped around its subject, with the header and lines on the soft
+1. (Withdrawn 7 Dec 2026, see "The Reel layout, locked".) The body was full frame: the trailer fills 9:16, cropped around its subject, with the header and lines on the soft
    bands over it. The 16:9 window is used only when the source cannot fill 9:16 inside the 2x cap, and then the job
    names the sources it tried in "lowres_ok" (or sets "layout": "showcase" with "showcase_reason" naming them). Since
    1 Dec every job had taken the window by default (render_job.default_layout); the automatic fallbacks (burnt-in text,
@@ -1468,3 +1468,13 @@ for an official primary, the roundups were held for want of a list exemplar, and
    follow-up through. (This replaces the 9 Nov "24 to 48 hours with no Arabic coverage" allowance.)
 3. The watch reads more Japanese outlets from 6 Dec (ASCII, Game Watch, Inside Games, Game*Spark, KAI-YOU and Famitsu
    through Google News), so a story first reported in Japan reaches the list the day it breaks.
+
+## The Reel layout, locked (Mohammad, 7 Dec 2026; replaces "Full frame" of 6 Dec, item 1, and every earlier body layout)
+Every news Reel from a 16:9 trailer: the key art cover with the hook, held about a second; the trailer at full width in
+its own 16:9 shape (1080x608), never cropped and never smaller; the headline above in its band for the whole Reel; the
+story lines below in the one fixed size, each long enough to read; credit and platform chips in their places; the bands
+above and below in the template colours, never a blur, never empty; trailer furniture (logo slates, title cards, rating
+screens) skipped. Exceptions: a publisher's vertical cut runs full screen; a full-screen crop only with "full_crop" and
+"full_crop_reason", on shots without on-screen text. Code: render_job.default_layout (showcase_fit 'full', showcase_bg
+'flat'), slip lane included. Contract: ops/READ-FIRST.md "The Reel layout". A change needs an order from Mohammad that
+names the layout; a finding or a fix for something else never changes it.

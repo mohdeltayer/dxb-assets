@@ -845,3 +845,13 @@ for an official primary, the roundups were held for want of a list exemplar, and
    follow-up through. (This replaces the 9 Nov "24 to 48 hours with no Arabic coverage" allowance.)
 3. The watch reads more Japanese outlets from 6 Dec (ASCII, Game Watch, Inside Games, Game*Spark, KAI-YOU and Famitsu
    through Google News), so a story first reported in Japan reaches the list the day it breaks.
+
+## The Reel layout, locked (Mohammad, 7 Dec 2026; replaces "Full frame" of 6 Dec, item 1, and every earlier body layout)
+Every news Reel from a 16:9 trailer: the key art cover with the hook, held about a second; the trailer at full width in
+its own 16:9 shape (1080x608), never cropped and never smaller; the headline above in its band for the whole Reel; the
+story lines below in the one fixed size, each long enough to read; credit and platform chips in their places; the bands
+above and below in the template colours, never a blur, never empty; trailer furniture (logo slates, title cards, rating
+screens) skipped. Exceptions: a publisher's vertical cut runs full screen; a full-screen crop only with "full_crop" and
+"full_crop_reason", on shots without on-screen text. Code: render_job.default_layout (showcase_fit 'full', showcase_bg
+'flat'), slip lane included. Contract: ops/READ-FIRST.md "The Reel layout". A change needs an order from Mohammad that
+names the layout; a finding or a fix for something else never changes it.
