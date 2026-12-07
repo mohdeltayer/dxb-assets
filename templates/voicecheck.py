@@ -12,7 +12,7 @@ d. (Mohammad, 7 Dec 2026) while he speaks everything else sits at least 18 dB un
    the Reel's sound at its measured offset and gain, and what is left is the music; the median gap over the speech
    frames under 15 dB fails
 Since 7 Dec 2026 b reads the spoken words from the audio (the take's own word onsets, faster-whisper word starts moved
-to the voice's onset after a pause; the connector's word times when the transcriber is missing) placed at the take's
+to the voice's onset after a pause; with no transcriber check b fails) placed at the take's
 measured offset in the Reel, never the job's planned times, and the captions from the picture: the caption band's
 stable runs, in order, one per caption. A caption that shows more than 0.3 s from its first spoken word, a count that
 does not match, or a blank band over 0.3 s between two captions fails.
@@ -66,12 +66,13 @@ def check_take(final, take, lead):
             'ok': abs(off - lead) <= 0.05 and not bad and abs(min(take_len, dur(final) - off) - take_len) <= 0.05}
 
 
-def band_runs(final, y0, y1, fps=20, end=None):
+def band_runs(final, y0, y1, fps=20, end=None, start=0.0):
+    t0 = float(start)
     """[(start, end)] of the caption band's stable text runs, in order, from the picture: frames whose white-text mask
     barely changes from the frame before form a run; runs with no text are dropped; a run shorter than 0.25 s is a fade."""
     w = 270
     h = int(round((y1 - y0) * 270 / 1080))
-    cmd = ['ffmpeg', '-nostdin', '-v', 'error', '-i', final, '-t', f'{end:.3f}', '-vf',
+    cmd = ['ffmpeg', '-nostdin', '-v', 'error', '-ss', f'{t0:.3f}', '-i', final, '-t', f'{end - t0:.3f}', '-vf',
            f'fps={fps},crop=iw:{y1 - y0}:0:{y0},scale={w}:{h},format=gray', '-f', 'rawvideo', '-']   # the size given:
     raw = subprocess.run(cmd, capture_output=True, check=True).stdout              # -1 rounded it differently
     fr = np.frombuffer(raw, dtype=np.uint8)[: (len(raw) // (w * h)) * w * h].reshape(-1, h, w)
@@ -101,18 +102,22 @@ def band_runs(final, y0, y1, fps=20, end=None):
         out.append((a, b, mid))
     g = fr > 120                                 # a caption counts as shown once half its letters are up, fades
     shown = []                                   # included (the white mask above only finds the settled frames)
-    for k, (a, b, mid) in enumerate(out):
-        M = m[mid]
+    def present(M):
         tot = max(1, int(M.sum()))
-        pres = lambda i: np.logical_and(g[i], M).sum() / tot
+        return lambda i: np.logical_and(g[i], M).sum() / tot if M.any() else 1.0
+    for k, (a, b, mid) in enumerate(out):
         lo = out[k - 1][2] if k else 0
         hi = out[k + 1][2] if k + 1 < len(out) else len(m) - 1
-        i0 = next((i for i in range(lo, mid + 1) if pres(i) >= 0.5), a)
-        i1 = next((i for i in range(hi, mid - 1, -1) if pres(i) >= 0.5), b - 1)
+        # only the letters this caption does not share with its neighbour count (a short right-aligned line sits where
+        # the longer line before it was; Fire Emblem «يضيف Anna» read as shown 1.3 s early, 7 Dec 2026)
+        pin = present(np.logical_and(m[mid], ~(g[lo] if k else np.zeros_like(m[mid]))))
+        pout = present(np.logical_and(m[mid], ~(g[hi] if k + 1 < len(out) else np.zeros_like(m[mid]))))
+        i0 = next((i for i in range(lo, mid + 1) if pin(i) >= 0.5), a)
+        i1 = next((i for i in range(hi, mid - 1, -1) if pout(i) >= 0.5), b - 1)
         shown.append([i0, i1 + 1])
     for k in range(len(shown) - 1):              # a caption is up until the next one shows
         shown[k][1] = min(shown[k][1], shown[k + 1][0])
-    return [(round(a / fps, 2), round(b / fps, 2)) for a, b in shown], ink
+    return [(round(t0 + a / fps, 2), round(t0 + b / fps, 2)) for a, b in shown], ink
 
 
 def spoken_onsets(take, job):
@@ -122,11 +127,9 @@ def spoken_onsets(take, job):
     phrases = [c[2] for c in job.get('captions') or []] or [str(p) for p in n.get('phrases') or []]
     words = N.heard(take)
     src = 'audio (transcriber + voice onset)'
-    if not words and n.get('words'):
-        words, src = [tuple(w) for w in n['words']], 'connector word times'
-    if not words:
-        return None, 'no word times'
-    times, _ = N.phrase_times(phrases, take, words if src.startswith('connector') else None, heard_words=words)
+    if not words:                                # never an estimate (Mohammad, 7 Dec 2026): no transcriber, no pass
+        return None, 'no word times from the audio (transcriber missing): check b fails'
+    times, _ = N.phrase_times(phrases, take, None, heard_words=words)
     return [a for a, _ in times], src
 
 
@@ -157,8 +160,8 @@ def main(final, take, jobp):
     import outro
     card = float(getattr(outro, 'CARD', 2.0))
     body_end = dur(final) - card
-    y0, y1 = int(vm.get('band_y0', 1200)), int(vm.get('band_y1', 1450))   # the caption rows under the trailer (7 Dec 2026)
-    runs, _ = band_runs(final, y0, y1, end=body_end)
+    y0, y1 = int(vm.get('band_y0', 1280)), int(vm.get('band_y1', 1450))   # the caption rows under the trailer (7 Dec 2026)
+    runs, _ = band_runs(final, y0, y1, end=body_end, start=float(vm.get('cover_s', 0.0)))   # the cover's hook is not a caption
     words, src = spoken_onsets(take, job)
     caps = job.get('captions') or []
     rows = []
