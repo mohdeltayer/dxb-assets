@@ -27,99 +27,99 @@
  "shots": [
   [
    "fire-emblem-fortunes-weave-wave-2-dec-16-nintendo-nintendo-1.mp4",
-   "auto",
+   32.27,
    3.8,
-   null
+   0.656
   ],
   [
    "fire-emblem-fortunes-weave-wave-2-dec-16-nintendo-nintendo-1.mp4",
-   "auto",
+   47.19,
    2.56,
-   null
+   0.427
   ],
   [
    "fire-emblem-fortunes-weave-wave-2-dec-16-nintendo-nintendo-1.mp4",
-   "auto",
+   81.08,
    2.56,
-   null
+   0.427
   ],
   [
    "fire-emblem-fortunes-weave-wave-2-dec-16-nintendo-nintendo-1.mp4",
-   "auto",
+   99.36,
    2.3,
-   null
+   0.64
   ],
   [
    "fire-emblem-fortunes-weave-wave-2-dec-16-nintendo-nintendo-1.mp4",
-   "auto",
+   93.58,
    2.3,
-   null
+   0.672
   ],
   [
    "fire-emblem-fortunes-weave-wave-2-dec-16-nintendo-nintendo-1.mp4",
-   "auto",
+   87.99,
    2.3,
-   null
+   0.672
   ],
   [
    "fire-emblem-fortunes-weave-wave-2-dec-16-nintendo-nintendo-1.mp4",
-   "auto",
+   6.27,
    2.2,
-   null
+   0.491
   ],
   [
    "fire-emblem-fortunes-weave-wave-2-dec-16-nintendo-nintendo-1.mp4",
-   "auto",
+   54.12,
    2.2,
-   null
+   0.832
   ],
   [
    "fire-emblem-fortunes-weave-wave-2-dec-16-nintendo-nintendo-1.mp4",
-   "auto",
+   51.72,
    2.2,
-   null
+   0.832
   ],
   [
    "fire-emblem-fortunes-weave-wave-2-dec-16-nintendo-nintendo-1.mp4",
-   "auto",
+   16.48,
    2.74,
-   null
+   0.936
   ],
   [
-   "fire-emblem-fortunes-weave-wave-2-dec-16-nintendo-nintendo-1.mp4",
-   "auto",
+   "fire-emblem-fortunes-weave-wave-2-dec-16-nintendo-nintendo-3.mp4",
+   79.15,
    2.74,
-   null
+   0.418
   ],
   [
    "fire-emblem-fortunes-weave-wave-2-dec-16-nintendo-nintendo-1.mp4",
-   "auto",
+   19.24,
    2.2,
-   null
+   0.259
   ],
   [
-   "fire-emblem-fortunes-weave-wave-2-dec-16-nintendo-nintendo-1.mp4",
-   "auto",
+   "fire-emblem-fortunes-weave-wave-2-dec-16-nintendo-nintendo-2.mp4",
+   1.97,
    2.2,
-   null
+   0.0
   ],
   [
-   "fire-emblem-fortunes-weave-wave-2-dec-16-nintendo-nintendo-1.mp4",
-   "auto",
+   "fire-emblem-fortunes-weave-wave-2-dec-16-nintendo-nintendo-2.mp4",
+   5.51,
    2.2,
-   null
+   0.801
   ],
   [
-   "fire-emblem-fortunes-weave-wave-2-dec-16-nintendo-nintendo-1.mp4",
-   "auto",
+   "fire-emblem-fortunes-weave-wave-2-dec-16-nintendo-3.mp4",
+   30.0,
    2.53,
-   null
+   0.5
   ],
   [
-   "fire-emblem-fortunes-weave-wave-2-dec-16-nintendo-nintendo-1.mp4",
-   "auto",
+   "fire-emblem-fortunes-weave-wave-2-dec-16-nintendo-3.mp4",
+   55.0,
    2.53,
-   null
+   0.5
   ]
  ],
  "lines": [
@@ -258,6 +258,7 @@
  "hook_short": "ستضيف نينتيندو 3 آلهة إلى Fire Emblem",
  "rerender": {
   "reason": "timeout",
-  "note": "7 Dec: runner 09:17Z and server 09:41Z both stopped at the 15-minute limit (the Reel was encoded at 09:55:49Z, the limit came during the after-checks); the shot scan is now cached, so this render is shorter"
- }
+  "note": "7 Dec: three renders stopped at the 15-minute limit (the automatic shot pick and its 300 s scan took about 9 minutes, the Reel itself about 5); shot times are now the ones the server picked at 10:07Z, written into the job, and autofix is off, so no scan runs"
+ },
+ "autofix": false
 }
