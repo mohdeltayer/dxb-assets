@@ -797,7 +797,8 @@ def showcase_box(head_end, facts, rows=2, fit='fit'):
         band_top = last - step * ((FULL_ROWS[0] if fit == 'full' else SHOW_TEXT_ROWS) - 1) - size
         y0, y1 = head_end + HERO_GAP, band_top - HERO_GAP
         bh = (W * 9 // 16 // 2 * 2) if fit == 'full' else min(W * 4 // 5, y1 - y0) // 2 * 2
-        if bh < W * 9 // 16 or y1 - y0 < W * 9 // 16:
+        if y1 - y0 < bh or (fit == 'hero' and bh < W * 9 // 16 // 2 * 2):   # 'full' is 1080x606 (even rows): the old
+                                               # test against 607 refused it every time (7 Dec 2026)
             raise ValueError(f'showcase hero: {bh} px between the header and the lines is shorter than a full-width 16:9 '
                              'picture; fewer platform chips or the fitted box')
         return 0, y0 + (y1 - y0 - bh) // 2, W, bh, (G.SAFE_BOTTOM - 40) - last
