@@ -1,6 +1,6 @@
 {
  "name": "fire-emblem-fortunes-weave-wave-2-dec-16-nintendo",
- "out": "cards/2026-12/fire-emblem-fortunes-weave-wave-2-dec-16-nintendo-reel-v2.mp4",
+ "out": "cards/2026-12/fire-emblem-fortunes-weave-wave-2-dec-16-nintendo-reel-v3.mp4",
  "verdict": "pass",
  "warnings": [
   {
@@ -17,8 +17,8 @@
   }
  ],
  "ladder": [],
- "job_to_pass_min": 4.8,
- "at": "2026-12-07T13:52:58Z",
+ "job_to_pass_min": 6.4,
+ "at": "2026-12-07T14:33:55Z",
  "findings": [],
  "notes": [
   "length 23.7 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
@@ -29,8 +29,8 @@
   "render_job: lifeless: {\"score\": 31.5, \"still_share\": 0.496, \"longest_still\": 2.2, \"cuts_per_10s\": 2.54, \"held_under_text\": 0.0, \"secs\": 23.6, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
  ],
  "autofixed": [],
- "job_sha": "cf940b9a20f396026390bc2c134303bb2544aaf2",
- "dispatches": 3,
+ "job_sha": "e3a4fdcf0a2219189844a942992bbd009ebbea7e",
+ "dispatches": 4,
  "source_summary": {
   "min_height": 720,
   "max_zoom": 2.89,
@@ -48,14 +48,13 @@
  "shot_read": null,
  "job_path": "jobs/done/fire-emblem-fortunes-weave-wave-2-dec-16-nintendo.json",
  "stage_minutes": {
-  "queue": 0.03,
+  "queue": 1.8,
   "setup": 0.13,
-  "fetch": 0.4,
-  "shots": 0.16,
-  "checks": 0.32,
-  "render": 1.96,
-  "after": 1.07,
-  "upload": 0.47,
-  "job": 3.93
+  "fetch": 0.39,
+  "shots": 0.19,
+  "checks": 0.35,
+  "render": 1.89,
+  "after": 1.05,
+  "job": 3.88
  }
 }
