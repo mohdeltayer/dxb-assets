@@ -1,14 +1,28 @@
 {
  "id": "2026-12-07-fire-emblem-fortunes-weave-wave-2-dec-16-nintendo",
- "state": "failed",
- "problems": [
-  "publer gate missing: run `python3 templates/publercheck.py gate 2026-12-07-fire-emblem-fortunes-weave-wave-2-dec-16-nintendo --stage build --posts <scheduled.json> <published-2-days.json>` on a fresh connector read and commit newsroom/publer-gate.jsonl"
- ],
+ "state": "built",
+ "problems": [],
  "flags": [
-  "slip texts fixed mechanically: spoken"
+  "slip texts fixed mechanically: spoken",
+  "footage 1280x720: under 1080p, the quality gate may ask for the showcase layout",
+  "ledger: earlier stories on this game: 2026-09-27-fe-fortunes-weave, 2026-09-28-famitsu-sep14-20, 2026-10-15-fire-emblem-fortunes-weave-expansion-pass (an update or a duplicate? the editor decides)"
  ],
- "at": "2026-12-07T09:11:35Z",
- "run": "47787410326",
+ "at": "2026-12-07T09:16:24Z",
+ "footage": {
+  "name": "Fire Emblem™: Fortune’s Weave gallery video 1",
+  "width": 1280,
+  "height": 720,
+  "fps": 29.97,
+  "mbps": 2.74,
+  "rows": 720,
+  "duration": 450.38,
+  "decode_clean": true
+ },
+ "job": "jobs/live/fire-emblem-fortunes-weave-wave-2-dec-16-nintendo.json",
+ "story": "newsroom/stories/2026-12-07-fire-emblem-fortunes-weave-wave-2-dec-16-nintendo.json",
+ "lines": 6,
+ "shots": 16,
+ "run": "47788191206",
  "lane": "live",
- "build_secs": 14
+ "build_secs": 35
 }
