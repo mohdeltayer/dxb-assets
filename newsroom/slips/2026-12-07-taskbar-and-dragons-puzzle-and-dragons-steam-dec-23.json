@@ -1,0 +1,14 @@
+{
+ "id": "2026-12-07-taskbar-and-dragons-puzzle-and-dragons-steam-dec-23",
+ "state": "failed",
+ "problems": [
+  "publer gate missing: run `python3 templates/publercheck.py gate 2026-12-07-taskbar-and-dragons-puzzle-and-dragons-steam-dec-23 --stage build --posts <scheduled.json> <published-2-days.json>` on a fresh connector read and commit newsroom/publer-gate.jsonl"
+ ],
+ "flags": [
+  "warning: the hook does not name the game; the opening card shows it exactly as written"
+ ],
+ "at": "2026-12-07T09:11:39Z",
+ "run": "47787414268",
+ "lane": "live",
+ "build_secs": 16
+}
