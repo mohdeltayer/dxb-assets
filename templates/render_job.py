@@ -2487,6 +2487,9 @@ def textcheck(job, collect=None):
         bad = _OPn.hook_names_problem(job)
         if bad:
             errs.append({'where': 'cover hook', 'rule': 'hook_names_subject', 'text': '', 'fix': '', 'detail': bad})
+        bad = _OPn.hook_complete_problem(job)
+        if bad:                                # a hook that lost its unit, number or subject (Mohammad, 7 Dec 2026, 4)
+            errs.append({'where': 'cover hook', 'rule': 'hook_complete', 'text': '', 'fix': '', 'detail': bad})
     import fast_ar as _FA
     if not os.path.exists(_FA.FONTS + 'Dubai-Bold.ttf'):   # the session: the font-free rules only, the rest on the server
         for f in TR.check(job):
@@ -3102,6 +3105,14 @@ def quality(job):
 
 
 def run(job, draft=False):
+    if job.get('cover_proof'):                  # the cover alone as an image, no Reel (Mohammad, 7 Dec 2026, 6)
+        import opener as OP_
+        out = job['cover_proof']
+        os.makedirs(os.path.dirname(out) or '.', exist_ok=True)
+        note = OP_.cover_still(job, C.U, out)
+        print(f'render_job: cover proof: {out}: {note or "no key art, photo or event art: a trailer frame would be the cover"}',
+              flush=True)
+        return
     if job.get('kind') == 'famitsu':
         return famitsu(job, draft)
     if job.get('kind') == 'breaking':
