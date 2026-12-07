@@ -979,7 +979,12 @@ def hook_shift(frame, box, verify=None):
         for o in obs:                           # around it (Galactic Racer, 7 Dec 2026: the hook sat on the alien's head)
             w_, h_ = o[2] - o[0], o[3] - o[1]
             hard.append((o[0] - 0.35 * w_, o[1] - 0.6 * h_, o[2] + 0.35 * w_, o[3] + 0.6 * h_))
-        obs += [tuple(t[:4]) for t in det.get('text') or []] + [tuple(w[1:5]) for w in FP.words(frame)]
+        read = [tuple(w[1:5]) for w in FP.words(frame)]
+        for x0_, y0_, x1_, y1_ in read:         # the art's own logo, never under our hook (Galactic Racer, 7 Dec 2026:
+            hh = y1_ - y0_                      # off the faces, the hook went onto «GALACTIC RACER»); a read word is
+            if hh >= 0.015:                     # one line of a logo block: its lines above and below count too
+                hard.append((max(0.0, x0_ - 0.06), max(0.0, y0_ - hh), min(1.0, x1_ + 0.06), min(1.0, y1_ + 1.6 * hh)))
+        obs += [tuple(t[:4]) for t in det.get('text') or []] + read
     except Exception as e:                      # noqa: BLE001
         print(f'opener: hook placement read failed ({type(e).__name__}); detail only', flush=True)
         hard = []
