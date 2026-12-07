@@ -1,10 +1,32 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-07T09:52:11Z",
- "seq": 1348,
+ "generated_at": "2026-12-07T10:40:15Z",
+ "seq": 1349,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 33646,
+   "source": "Xbox (YouTube)",
+   "source_kind": "youtube",
+   "title": "STAR WARS: Galactic Racer™ - Official Speed Legends Update Trailer",
+   "url": "https://www.youtube.com/watch?v=fR-GNpammZA",
+   "published": "2026-12-07T10:30Z",
+   "first_seen": "2026-12-07T10:40:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i3.ytimg.com/vi/fR-GNpammZA/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=fR-GNpammZA"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1349
+  }
+ ],
  "recent": [
   {
    "id": 33516,
@@ -131,9 +153,9 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-07T09:50:05Z",
+  "last_poll_at": "2026-12-07T10:40:14Z",
   "sources_enabled": 112,
-  "sources_ok": 112,
+  "sources_ok": 111,
   "sources_failing": 0,
   "failed": []
  }
