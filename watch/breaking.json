@@ -1,10 +1,32 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-07T19:52:06Z",
- "seq": 1373,
+ "generated_at": "2026-12-07T19:55:16Z",
+ "seq": 1374,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 34246,
+   "source": "PlayStation (YouTube)",
+   "source_kind": "youtube",
+   "title": "Overwatch - Season 6: Chasing Shadows Launch Trailer | PS5 & PS4 Games",
+   "url": "https://www.youtube.com/watch?v=ku97AgLimJQ",
+   "published": "2026-12-07T19:45Z",
+   "first_seen": "2026-12-07T19:55:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i4.ytimg.com/vi/ku97AgLimJQ/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=ku97AgLimJQ"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1374
+  }
+ ],
  "recent": [
   {
    "id": 34229,
@@ -409,7 +431,7 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-07T19:50:05Z",
+  "last_poll_at": "2026-12-07T19:55:14Z",
   "sources_enabled": 112,
   "sources_ok": 112,
   "sources_failing": 0,
