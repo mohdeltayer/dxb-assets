@@ -10,26 +10,33 @@ S = [['a.mp4', 10.0, 3.0, None]]
 
 
 class Default(unittest.TestCase):
-    def test_trailer_job_is_full_frame(self):        # Mohammad, 6 Dec 2026: the trailer fills 9:16 by default
+    def test_trailer_job_takes_fixed_layout(self):   # Mohammad, 7 Dec 2026: full width 16:9, never cropped, flat bands
         j = {'template': 'trailer', 'shots': S, 'spoken': 'جملة.'}
-        self.assertFalse(R.default_layout(j))
-        self.assertNotIn('layout', j)
+        self.assertTrue(R.default_layout(j))
+        self.assertEqual((j['layout'], j['showcase_fit'], j['showcase_bg']), ('showcase', 'full', 'flat'))
         self.assertTrue(j['opener'])
 
-    def test_existing_showcase_upgraded_reason_kept(self):
+    def test_blur_never_kept(self):
         j = {'template': 'trailer', 'shots': S, 'layout': 'showcase', 'showcase_reason': 'the trailer itself is the news',
              'showcase_bg': 'blur'}
         self.assertTrue(R.default_layout(j))
         self.assertEqual(j['showcase_reason'], 'the trailer itself is the news')
-        self.assertEqual(j['showcase_bg'], 'blur')
+        self.assertEqual(j['showcase_bg'], 'flat')
 
-    def test_card_and_people_templates_full_frame(self):   # 6 Dec 2026: no window unless the job asks for it
-        for extra in ({'template': 'numbers', 'gfx': [{}]}, {'template': 'people', 'person': [[None, 'x', 'y', 0, 3, {}]]},
-                      {'template': 'list'}, {'template': 'reviewscores'}, {'template': 'quote'},
-                      {'kit': ['chip'], 'frame': {'shot': 1}}):
-            j = dict({'template': 'trailer', 'shots': S}, **extra)
-            self.assertFalse(R.default_layout(j), extra)
-            self.assertNotEqual(j.get('layout'), 'showcase', extra)
+    def test_full_crop_needs_reason(self):
+        j = {'template': 'trailer', 'shots': S, 'full_crop': True}
+        self.assertTrue(R.default_layout(j))
+        j = {'template': 'trailer', 'shots': S, 'full_crop': True,
+             'full_crop_reason': 'a single face close-up with no on-screen text'}
+        self.assertFalse(R.default_layout(j))
+        self.assertNotEqual(j.get('layout'), 'showcase')
+
+    def test_vertical_source_full_screen(self):
+        from unittest import mock
+        j = {'template': 'trailer', 'shots': S}
+        with mock.patch.object(R, 'vertical_source', return_value=True):
+            self.assertFalse(R.default_layout(j))
+        self.assertNotEqual(j.get('layout'), 'showcase')
 
     def test_designed_pieces_keep_body_get_opener(self):
         for extra in ({'kind': 'famitsu'}, {'kind': 'breaking'}, {'intro': {'series': 'ocarina'}},

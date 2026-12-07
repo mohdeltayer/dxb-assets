@@ -14,6 +14,23 @@ Raw file, no clone: `https://raw.githubusercontent.com/mohdeltayer/dxb-assets/ma
    runs the Publer gate, dispatches slip.yml, renders on the server lane and schedules (`templates/slipwatch.py`).
 9. End with one board run line: slips pushed, stories dropped with one of the four reasons, orders done.
 
+## The Reel layout: the template contract (Mohammad, 7 Dec 2026; locked)
+Every news Reel built from a 16:9 trailer has this layout, set by the server (render_job.default_layout), on every lane:
+1. Cover: official key art with the hook, held about one second (key art order of 7 Dec, section 4g).
+2. Body: the trailer at full width in its own 16:9 shape (1080x608), never cropped to 9:16 and never smaller than full
+   width. Nothing in the trailer is cut: no sliced text, no half logos, no cropped names.
+3. Headline above the trailer, in its band, for the whole Reel.
+4. Story lines below the trailer, in the one fixed text size, each on screen long enough to read.
+5. Source and footage credit in its fixed place; platform chips under the header.
+6. Above and below the trailer: the designed band in the template colours. Never a blur of the same picture, never empty.
+7. Trailer furniture is skipped: logo slates (the Switch 2 slate), title cards, rating screens.
+Exceptions, only these: a publisher's own vertical (9:16) cut runs full screen as it is (the server sees every footage
+source is portrait); a full-screen crop only when the job sets "full_crop": true with "full_crop_reason" (four words or
+more), and only on shots with no on-screen text.
+Exemplar: `ops/exemplars/exemplar-layout-16x9-*` (job and strip). A change to this layout needs an order from Mohammad
+that names the layout. A finding, an audit or a fix for something else never changes it (the 6 Dec finding A that made
+the full-frame crop the default is withdrawn).
+
 ## 0. Never hold a story for a primary source (Mohammad, 6 Dec 2026; read this before anything else)
 Case: from 13:00 to 16:40 Dubai on 6 Dec nothing was built while the server offered real stories: every story was held
 for an official primary, the roundups were held for want of a list exemplar, and a grammar stamp stopped a run.
@@ -228,11 +245,7 @@ story:2026-12-06-overwatch-hudson-gameplay-trailer-season-6-dec-8 and story:over
    rendered it, so two copies were uploaded to Publer).
 
 ## 4g. Full frame, and covers that pass (Mohammad, 6 Dec 2026)
-1. The body is full frame: the trailer fills 9:16, cropped around its subject, with the header and lines on the soft
-   bands over it. The 16:9 window is used only when the source cannot fill 9:16 inside the 2x cap, and then the job
-   names the sources it tried in "lowres_ok" (or sets "layout": "showcase" with "showcase_reason" naming them). Since
-   1 Dec every job had taken the window by default (render_job.default_layout); the automatic fallbacks (burnt-in text,
-   stylised art, a subject the crop cuts, three tries) now keep the full frame whenever the source can fill.
+1. (Withdrawn 7 Dec 2026: the body is the fixed layout at the top of this file, "The Reel layout".)
 2. The cover rules: a face toward the camera (a figure from behind, a helmet or a side is not a cover), whole, not
    tilted off its subject, the hook off the face, no readable text. A cover never stops the Reel (Mohammad, 6 Dec 2026
    evening): when no frame passes, the official key art, cropped to pass the same rules; when no key art passes, a
@@ -252,6 +265,21 @@ story:2026-12-06-overwatch-hudson-gameplay-trailer-season-6-dec-8 and story:over
       character by itself (Batman, Spyro, Mario, Sonic, Iron Man, Wolverine and the rest of opener.CHARACTER_LED). With
       a lock a footage frame is used only where someone looked and named it in "cover_at": [[file, seconds]]; with
       none named, the official key art, then the logo cover. A people story's photo already covers it.
+   Cover source order, a new approach (Mohammad, 7 Dec 2026; replaces "footage frame first, key art as the fallback"):
+   a. The game's official key art: the key art already kept for the game (game-art file), Steam's portrait capsule
+      (library_600x900_2x; the job's Steam app, or the app the Steam store search names), the store hero art of the
+      official PlayStation, Nintendo or Xbox page, the press kit's key art in the job. Portrait first; a landscape one is
+      cropped around its main character. Key art used once is kept for the game, so the next story reuses it.
+   b. People stories: the person's credited photo. Event stories: the event's official art or logo ("event_art" url, or
+      a footage item with "kind": "event").
+   c. Only when none of these exists: a trailer frame under the cover rules (then the key art and logo-cover fallbacks).
+   Layout on key art: the hook white with a dark edge in the upper half, never across a face, the platform chips under
+   it, the bottom fifth free; when the art's own logo or a face sits where the hook goes, the hook block moves down clear
+   of it (opener.hook_shift). The Reel opens on the key art cover, holds about 1 s, then cuts into the trailer (the body
+   rules are unchanged). The hook is complete: a hook_short that drops the full hook's number, or keeps the number but
+   drops the word after it (its unit), and any hook that ends on a bare number (a year excepted), fails the text check
+   (`hook_complete`) and is rewritten (Fortnite Crew, 6 Dec: «لعبة Fortnite Crew: حتى 1600» dropped V-Bucks). Numbers in
+   the game's own name (STALKER 2, Persona 3) do not count.
 3. A rebuild keeps its job name and raises the Reel version, so its strip, sheet and look frames are replaced. A new
    job name for the same story leaves the old strip behind (the Game Awards voice-test strip of 5 Dec).
 

@@ -396,8 +396,11 @@ def judge(path, win=(0.0, 0.0, 1.0, 1.0), mask=None, sides='lrtb', text=True, st
         face = None                              # back, a side or a helmet; only a face the face model found counts
     if face and (_inter(face, win) < 0.3 * _area(face) or (face[3] - face[1]) / (win[3] - win[1]) < FACE_MIN):
         face = None                              # outside our window, or too small to be the subject
-    figs = [b[:4] for b in det['boxes'] if _inter(b[:4], win) > 0.3 * _area(b[:4]) and _area(b[:4]) / warea >= SUBJECT_MIN]
-    fig = max(figs, key=_area) if figs else None
+    figs = [b for b in det['boxes'] if _inter(b[:4], win) > 0.3 * _area(b[:4]) and _area(b[:4]) / warea >= SUBJECT_MIN]
+    figb = max(figs, key=lambda b: _area(b[:4])) if figs else None
+    fig = figb[:4] if figb else None
+    vehicle = bool(figb and len(figb) > 4 and 1 <= int(figb[4]) <= 8)   # a car, a bike, a plane: the subject of a racing
+                                                                          # or vehicle game (GT7, 7 Dec 2026), judged whole
     subject = 'face' if face else 'figure' if fig else None
     if dark and not subject:
         why.append('black')
@@ -425,6 +428,8 @@ def judge(path, win=(0.0, 0.0, 1.0, 1.0), mask=None, sides='lrtb', text=True, st
     if cover and not face:                       # the cover (5 Dec 2026, 1): a known character's face or full figure;
         if not fig:                              # a hand, an object or scenery is used only when nothing else exists
             why.append('no character (an object, a hand or scenery)')
+        elif vehicle:                            # a vehicle has no face and is wide, not tall: whole and big enough
+            pass                                 # is enough (Mohammad, 7 Dec 2026: rules rejecting a normal trailer)
         elif (fig[3] - fig[1]) / (win[3] - win[1]) < COVER_FIGURE_H:
             why.append('figure too small or partial (a hand, a back, a crowd)')
         elif strict:                             # a frame of the footage (6 Dec 2026: Phantom Blade Zero and Iron Man
@@ -649,6 +654,44 @@ def _og_image(url):
     return m.group(1).replace('&amp;', '&') if m and m.group(1).startswith('https://') else None
 
 
+STEAM_ASSETS = 'https://api.steampowered.com/IStoreBrowseService/GetItems/v1/'
+STEAM_CDN = 'https://shared.akamai.steamstatic.com/store_item_assets/'
+_STEAM = {}
+
+
+def steam_assets(app):
+    """{'portrait', 'hero', 'logo', 'header'} urls for a Steam app from the store's own asset list. Newer apps keep their
+    art under hashed paths, so the old fixed addresses (library_600x900_2x.jpg, logo.png) answer 404: Taskbar & Dragons
+    (5099520) on 7 Dec 2026 went out with a plain-text cover for that reason. The old addresses follow as a fallback."""
+    app = int(app)
+    if app in _STEAM:
+        return _STEAM[app]
+    import urllib.parse
+    import urllib.request
+    old = f'https://cdn.akamai.steamstatic.com/steam/apps/{app}/'
+    out = {'portrait': [], 'hero': [], 'logo': [], 'header': []}
+    try:
+        q = json.dumps({'ids': [{'appid': app}], 'context': {'language': 'english', 'country_code': 'US'},
+                        'data_request': {'include_assets': True}})
+        req = urllib.request.Request(STEAM_ASSETS + '?' + urllib.parse.urlencode({'input_json': q}),
+                                     headers={'User-Agent': 'Mozilla/5.0'})
+        a = (json.load(urllib.request.urlopen(req, timeout=15))['response']['store_items'][0].get('assets') or {})
+        fmt = a.get('asset_url_format')
+        if fmt:
+            u = lambda k: STEAM_CDN + fmt.replace('${FILENAME}', a[k]) if a.get(k) else None
+            for k, keys in (('portrait', ('library_capsule_2x', 'library_capsule', 'hero_capsule_2x')), ('hero', ('library_hero_2x', 'library_hero')),
+                            ('logo', ('library_logo_2x', 'library_logo')), ('header', ('header_2x', 'header'))):
+                out[k] += [x for x in (u(n) for n in keys) if x]
+    except Exception as e:                      # noqa: BLE001  the old addresses still serve older apps
+        print(f'framepick: steam assets for {app}: {type(e).__name__}', flush=True)
+    out['portrait'].append(old + 'library_600x900_2x.jpg')
+    out['hero'].append(old + 'library_hero.jpg')
+    out['logo'].append(old + 'logo.png')
+    out['header'].append(old + 'header.jpg')
+    _STEAM[app] = out
+    return out
+
+
 def keyart(job, folder, game=None):
     """Official key art for the cover (Mohammad, 5 Dec 2026, 6: key art beats a weak frame every time), local paths, best
     first: the job's own key art footage, the game-art file's key art, Steam's library art (the tall 600x900 capsule at
@@ -676,9 +719,17 @@ def keyart(job, folder, game=None):
     for it in items:
         if it.get('steam') and int(it['steam']) not in apps:
             apps.append(int(it['steam']))
+    m = re.match(r'steam:(\d+)', str(job.get('footage_source') or ''))
+    if m and int(m.group(1)) not in apps and game is None:
+        apps.append(int(m.group(1)))
     for app in apps[:2]:
-        for kind in ('library_600x900_2x.jpg', 'library_hero.jpg'):
-            add(fetch(f'https://cdn.akamai.steamstatic.com/steam/apps/{app}/{kind}', os.path.join(folder, 'art')))
+        sa = steam_assets(app)
+        for kind in ('portrait', 'hero', 'header'):
+            for url in sa[kind]:                # the first address that answers, for each kind
+                got = fetch(url, os.path.join(folder, 'art'))
+                if got and os.path.exists(got):
+                    add(got)
+                    break
     pages = [job.get('footage_source')] if game is None or game_key(game) == game_key(job.get('game') or '') or \
         game_key(job.get('game_short') or '') in game_key(game) else []
     pages += [it.get('page') for it in items if it.get('page')]
@@ -687,6 +738,7 @@ def keyart(job, folder, game=None):
             img = _og_image(pg)
             if img:
                 add(fetch(img, os.path.join(folder, 'art')))
+    print(f'framepick: key art found: {len(out)} ({", ".join(os.path.basename(x) for x in out[:4]) or "none"})', flush=True)
     return out
 
 

@@ -768,8 +768,9 @@ def showcase_reason(v):
     return v.strip()
 
 
-SHOW_FITS = ('fit', 'wide', 'tall', 'hero')
+SHOW_FITS = ('fit', 'wide', 'tall', 'hero', 'full')
 SHOW_TEXT_ROWS = 2                      # the hero layout shows one or two story lines at a time (5 Dec 2026)
+FULL_TEXT_ROWS = 3                      # the fixed layout (7 Dec 2026): the 16:9 picture leaves room for three
 HERO_GAP = 18                           # between the bands' text and the hero picture
 HERO_FULL = -1                          # a shot's focus meaning "full-width 16:9, no crop" (a face or text the crop would cut)     # studio options (idle build 10 Nov 2026; Mohammad picks in the gallery)
 
@@ -790,12 +791,12 @@ def showcase_box(head_end, facts, rows=2, fit='fit'):
                              'the bottom band; cut the headline to one line or drop the key facts')
         y = y0 + max(0, (y1 - y0 - bh) // 2)
         return 0, y, bw, bh, (G.SAFE_BOTTOM - 40) - last
-    if fit == 'hero':                          # the trailer edge to edge and taller (Mohammad, 5 Dec 2026): full width, the
-        size, step = SHOW_LINE                 # 16:9 source cropped around its subject toward 5:4; one or two lines at a time
-        band_top = last - step * (SHOW_TEXT_ROWS - 1) - size
+    if fit in ('hero', 'full'):                # 'hero': edge to edge and taller, cropped toward 5:4 (5 Dec 2026); 'full': the
+        size, step = SHOW_LINE                 # agreed layout (Mohammad, 7 Dec 2026): full width in its own 16:9, never cropped
+        band_top = last - step * ((FULL_TEXT_ROWS if fit == 'full' else SHOW_TEXT_ROWS) - 1) - size
         y0, y1 = head_end + HERO_GAP, band_top - HERO_GAP
-        bh = min(W * 4 // 5, y1 - y0) // 2 * 2
-        if bh < W * 9 // 16:
+        bh = (W * 9 // 16 // 2 * 2) if fit == 'full' else min(W * 4 // 5, y1 - y0) // 2 * 2
+        if bh < W * 9 // 16 or y1 - y0 < W * 9 // 16:
             raise ValueError(f'showcase hero: {bh} px between the header and the lines is shorter than a full-width 16:9 '
                              'picture; fewer platform chips or the fitted box')
         return 0, y0 + (y1 - y0 - bh) // 2, W, bh, (G.SAFE_BOTTOM - 40) - last
@@ -2508,7 +2509,7 @@ def reel(shots, headline, label, lines, source, date, out, theme='stylized', sou
         global SHOWCASE, FIXED_TYPE
         FIXED_TYPE = bool(show and showcase_rows >= 3)   # the new layout's header is locked (4 Dec 2026)
         global HEAD_TWO
-        HEAD_TWO = bool(FIXED_TYPE and showcase_fit == 'hero')
+        HEAD_TWO = bool(FIXED_TYPE and showcase_fit in ('hero', 'full'))
         if show:                               # the box between the bands, the lines in the bottom band, back to back
             if not lines:
                 raise ValueError('showcase: the bottom band carries the story lines; a Reel with no lines would leave it empty')
@@ -2517,11 +2518,11 @@ def reel(shots, headline, label, lines, source, date, out, theme='stylized', sou
             import platchips as PCH            # the platform chips' row under the header (Mohammad, 4 Dec 2026)
             plats = list(PLATFORMS) if PLATFORMS and PCH.fits(PLATFORMS, W - L - R) else []
             got = None
-            if showcase_fit == 'hero':             # the hero box first with every chip option (5 Dec 2026): the body's
+            if showcase_fit in ('hero', 'full'):   # the hero box first with every chip option (5 Dec 2026): the body's
                 for opt in ([plats, plats[:4], []] if len(plats) > 4 else [plats, []]):   # chips go before the
                     try:                           # picture shrinks to the old window (the cover keeps the chips)
                         got = showcase_box(HEAD_GEOM['end'] + (PCH.row_height(opt) + PLAT_PAD if opt else 0),
-                                           bool(strip), rows=showcase_rows, fit='hero')
+                                           bool(strip), rows=showcase_rows, fit=showcase_fit)
                         if opt != plats:
                             print(f'showcase: platform chips left to the cover so the picture keeps the hero size', flush=True)
                         plats = opt
@@ -2532,14 +2533,14 @@ def reel(shots, headline, label, lines, source, date, out, theme='stylized', sou
                 plat_h = PCH.row_height(plats) + PLAT_PAD if plats else 0             # then none (the cover keeps them)
                 if got:
                     bx, by, bw, bh, lift = got
-                    fit_used = 'hero'
+                    fit_used = showcase_fit
                     break
                 try:                           # Mohammad, 9 Nov 2026 evening: wide is the default; a two-line headline
                     fit_used = showcase_fit or 'wide'   # that leaves no room for it falls back to the fitted box
                     bx, by, bw, bh, lift = showcase_box(HEAD_GEOM['end'] + plat_h, bool(strip), rows=showcase_rows, fit=fit_used)
                     break
                 except ValueError:
-                    if showcase_fit and showcase_fit != 'hero':
+                    if showcase_fit and showcase_fit not in ('hero', 'full'):
                         raise
                     try:
                         fit_used = 'fit'

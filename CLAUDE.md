@@ -807,6 +807,21 @@ for an official primary, the roundups were held for want of a list exemplar, and
       character by itself (Batman, Spyro, Mario, Sonic, Iron Man, Wolverine and the rest of opener.CHARACTER_LED). With
       a lock a footage frame is used only where someone looked and named it in "cover_at": [[file, seconds]]; with
       none named, the official key art, then the logo cover. A people story's photo already covers it.
+   Cover source order, a new approach (Mohammad, 7 Dec 2026; replaces "footage frame first, key art as the fallback"):
+   a. The game's official key art: the key art already kept for the game (game-art file), Steam's portrait capsule
+      (library_600x900_2x; the job's Steam app, or the app the Steam store search names), the store hero art of the
+      official PlayStation, Nintendo or Xbox page, the press kit's key art in the job. Portrait first; a landscape one is
+      cropped around its main character. Key art used once is kept for the game, so the next story reuses it.
+   b. People stories: the person's credited photo. Event stories: the event's official art or logo ("event_art" url, or
+      a footage item with "kind": "event").
+   c. Only when none of these exists: a trailer frame under the cover rules (then the key art and logo-cover fallbacks).
+   Layout on key art: the hook white with a dark edge in the upper half, never across a face, the platform chips under
+   it, the bottom fifth free; when the art's own logo or a face sits where the hook goes, the hook block moves down clear
+   of it (opener.hook_shift). The Reel opens on the key art cover, holds about 1 s, then cuts into the trailer (the body
+   rules are unchanged). The hook is complete: a hook_short that drops the full hook's number, or keeps the number but
+   drops the word after it (its unit), and any hook that ends on a bare number (a year excepted), fails the text check
+   (`hook_complete`) and is rewritten (Fortnite Crew, 6 Dec: «لعبة Fortnite Crew: حتى 1600» dropped V-Bucks). Numbers in
+   the game's own name (STALKER 2, Persona 3) do not count.
 3. A rebuild keeps its job name and raises the Reel version, so its strip, sheet and look frames are replaced. A new
    job name for the same story leaves the old strip behind (the Game Awards voice-test strip of 5 Dec).
 
@@ -830,3 +845,13 @@ for an official primary, the roundups were held for want of a list exemplar, and
    follow-up through. (This replaces the 9 Nov "24 to 48 hours with no Arabic coverage" allowance.)
 3. The watch reads more Japanese outlets from 6 Dec (ASCII, Game Watch, Inside Games, Game*Spark, KAI-YOU and Famitsu
    through Google News), so a story first reported in Japan reaches the list the day it breaks.
+
+## The Reel layout, locked (Mohammad, 7 Dec 2026; replaces "Full frame" of 6 Dec, item 1, and every earlier body layout)
+Every news Reel from a 16:9 trailer: the key art cover with the hook, held about a second; the trailer at full width in
+its own 16:9 shape (1080x608), never cropped and never smaller; the headline above in its band for the whole Reel; the
+story lines below in the one fixed size, each long enough to read; credit and platform chips in their places; the bands
+above and below in the template colours, never a blur, never empty; trailer furniture (logo slates, title cards, rating
+screens) skipped. Exceptions: a publisher's vertical cut runs full screen; a full-screen crop only with "full_crop" and
+"full_crop_reason", on shots without on-screen text. Code: render_job.default_layout (showcase_fit 'full', showcase_bg
+'flat'), slip lane included. Contract: ops/READ-FIRST.md "The Reel layout". A change needs an order from Mohammad that
+names the layout; a finding or a fix for something else never changes it.

@@ -690,8 +690,17 @@ def cover_fallbacks(times, now, hours=24):
         fb = e.get('cover_fallback')
         at = t(e.get('finished_at') or e.get('at'))
         if fb and at and (now - at).total_seconds() <= hours * 3600:
-            out.append({'story': scrub(e.get('story') or e.get('name')), 'at': e.get('finished_at') or e.get('at'), 'kind': fb})
+            out.append({'story': scrub(e.get('story') or e.get('name')), 'at': e.get('finished_at') or e.get('at'), 'kind': fb,
+                        'reason': cut(scrub(e.get('cover_reason') or ''), 300)})
     return out
+
+
+def cover_alarms(times, now):
+    """Every fallback cover of the last 24 hours is an alarm line with its reason (Mohammad, 7 Dec 2026, 4: a run of
+    them is seen the same day), so it reaches the desk board and the phone like every alarm."""
+    return [{'key': 'cover|' + str(c['story']) + '|' + str(c['at']), 'kind': 'cover-fallback',
+             'line': f"{c['story']} ({c['at']}): cover from {c['kind']}" + (f"; why: {c['reason']}" if c.get('reason') else ''),
+             'clears': 'look at the cover; the alarm drops after 24 hours'} for c in cover_fallbacks(times, now)]
 
 
 GAP_ALARM_MIN = 90          # adv-20261118-templates-never-refuse D: the one alarm, no post in 90 minutes by day
@@ -879,7 +888,7 @@ def build(board, now, posts, orders=None, mirror=None, digest=None, server=None,
     unfin = unfinished(incomplete, now)
     # adv-20261118-templates-never-refuse D: one alarm (gap); the hop checks, unfinished rows and render counts are notes,
     # the bed streak and the render-count alarm are dropped (the templates never refuse, sound falls back on its own)
-    alarms = gap_alarm(posts, now) + empty_run_alarm(board_md, digest, now) + slip_alarms(now)
+    alarms = gap_alarm(posts, now) + empty_run_alarm(board_md, digest, now) + slip_alarms(now) + cover_alarms(times, now)
     notes = hop_alarms(board, now, posts, mirror, server, history, server_at) + incomplete_alarms(unfin)
     sp_alarms, sp_notes = serverpost_items(now, posts=posts)
     alarms = alarms + sp_alarms
