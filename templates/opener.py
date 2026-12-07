@@ -712,7 +712,7 @@ def logo_file(job, upath, tmp):
     return None
 
 
-def designed_cover(job, upath, box, tmp):
+def designed_cover(job, upath, box, tmp, ground=None, logo=None):
     """The last cover fallback (Mohammad, 6 Dec 2026 evening): the game's official logo on the house ground, clear of the
     hook's text box, with the theme's soft glow behind it; with no logo on disk, the game's name in Dubai Bold. The hook
     itself is drawn over it by the card layer, as on every cover. Returns the 1080x1920 PNG path."""
@@ -721,6 +721,13 @@ def designed_cover(job, upath, box, tmp):
     A = reel.A
     W, H = reel.W, reel.H
     im = Image.new('RGB', (W, H), A.GROUND)
+    if ground and os.path.exists(ground):     # never the plain house ground (Mohammad, 7 Dec 2026: the GT7 and Taskbar
+        g = Image.open(ground).convert('RGB')    # covers went out as a name on flat indigo): the game's own picture,
+        k = max(W / g.width, H / g.height)       # filling 9:16, softened and dimmed behind the logo
+        g = g.resize((max(W, round(g.width * k)), max(H, round(g.height * k))), Image.LANCZOS)
+        l, t = (g.width - W) // 2, (g.height - H) // 2
+        g = g.crop((l, t, l + W, t + H)).filter(ImageFilter.GaussianBlur(14))
+        im = Image.blend(im, g, 0.55)
     acc = A.THEMES.get(job.get('theme') or 'cold', A.THEMES['cold'])[0] if hasattr(A, 'THEMES') else A.AZURE
     acc = tuple(acc) if isinstance(acc, (tuple, list)) and len(acc) >= 3 else A.AZURE
     x0, y0, x1, y1 = [int(v) for v in box] if box else (0, int(H * 0.55), W, int(H * 0.8))
@@ -735,7 +742,7 @@ def designed_cover(job, upath, box, tmp):
     ImageDraw.Draw(glow).ellipse((cx - 420, cy - 300, cx + 420, cy + 300), fill=120)
     glow = glow.filter(ImageFilter.GaussianBlur(120))
     im = Image.composite(Image.new('RGB', (W, H), acc), im, glow.point(lambda v: v // 2))
-    logo = logo_file(job, upath, tmp)
+    logo = logo or logo_file(job, upath, tmp)
     aw, ah = area[2] - area[0], area[3] - area[1]
     if logo:
         lg = Image.open(logo).convert('RGBA')
@@ -924,14 +931,24 @@ def build(job, upath, video, resolved=None):
                 v = dict(v, rules_ok=v['ok'], note='official key art', motion=(False, 0.0, 'key art'))   # key art passes
                 # the cover rules like any frame (6 Dec 2026: the GTA VI key art went out in panels, the hook on faces)
                 picks.append((n, [art, None, secs, focus], focus, mean, spread, v, art, ww))
+            frames = None
             if any(p[0] >= 200 and p[5]['ok'] for p in picks):
                 print('opener: no frame passes the cover rules; the official key art is the cover', flush=True)
                 print('opener: cover fallback: key art', flush=True)
                 job['cover_fallback'] = 'key art'
             else:                                   # never a stop (Mohammad, 6 Dec 2026 evening): the designed cover,
-                why = sorted({w for p in picks for w in p[5]['why']})[:8]   # the official logo on the house ground
+                why = sorted({w for p in picks for w in p[5]['why']})[:8]   # the official logo on the game's picture
                 print('opener: no frame and no key art passes the cover rules (' + '; '.join(why) + ')', flush=True)
-                art = designed_cover(job, upath, box, tmp)
+                frames = sorted([p for p in picks if p[0] < 200], key=rank, reverse=True)
+                lg = logo_file(job, upath, tmp)
+                if not lg and frames:               # no logo: the best frame of the game itself, never a name on flat
+                    print('opener: no official logo: the best frame of the footage is the cover (7 Dec 2026)', flush=True)
+                    print('opener: cover fallback: best frame', flush=True)    # indigo (Mohammad, 7 Dec 2026)
+                    job['cover_fallback'] = 'best frame'
+                    picks = frames
+                    frames = None
+            if frames is not None and not any(p[0] >= 200 and p[5]['ok'] for p in picks):
+                art = designed_cover(job, upath, box, tmp, ground=(frames[0][6] if frames else None), logo=lg)
                 place(art, 0.5, 299)                # the frame the card is laid on is f{n}.png, as for every pick
                 mean, spread = frame_score(art, box)
                 v = {'ok': True, 'why': [], 'subject': 'design', 'score': 0.0, 'sharp': 12, 'rules_ok': True,
