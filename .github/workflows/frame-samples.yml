@@ -1,0 +1,83 @@
+# SAMPLES ONLY (Mohammad, 7 Dec 2026): renders the three new-frame samples on a push to the frame-samples branch and
+# commits them back to that branch under cards/test/frame-samples/. This file lives on that branch only; main and every
+# live lane are untouched. Nothing is uploaded to Publer.
+name: frame-samples
+
+permissions:
+  contents: write
+
+on:
+  push:
+    branches: [frame-samples]
+    paths:
+      - 'jobs/samples/**'
+      - 'templates/samples/**'
+      - '.github/workflows/frame-samples.yml'
+
+concurrency:
+  group: frame-samples
+  cancel-in-progress: true
+
+jobs:
+  samples:
+    if: github.repository == 'mohdeltayer/dxb-assets'
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout: |
+            templates
+            jobs/samples
+            arabic
+            newsroom/stories
+      - name: Env
+        run: |
+          {
+            echo "DUBAI_FONTS=$RUNNER_TEMP/dubai-fonts"
+            echo "DXB_UPLOADS=$RUNNER_TEMP/uploads"
+            echo "YOLO_WEIGHTS=$RUNNER_TEMP/models/yolov8n.pt"
+          } >> "$GITHUB_ENV"
+      - name: Fonts (temp folder, outside the workspace)
+        env:
+          FONTS_TOKEN: ${{ secrets.FONTS_TOKEN }}
+        run: |
+          repo="$RUNNER_TEMP/dxb-fonts"
+          git clone -q --depth 1 "https://x-access-token:${FONTS_TOKEN}@github.com/mohdeltayer/dxb-fonts.git" "$repo"
+          mkdir -p "$DUBAI_FONTS"
+          unzip -q -C -j -o "$repo/dubai.zip" '*.ttf' -d "$DUBAI_FONTS"
+          rm -rf "$repo"
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+      - name: Tools
+        timeout-minutes: 12
+        run: |
+          sudo systemctl stop unattended-upgrades apt-daily.service apt-daily-upgrade.service apt-daily.timer apt-daily-upgrade.timer 2>/dev/null || true
+          APT="sudo DEBIAN_FRONTEND=noninteractive apt-get -o DPkg::Lock::Timeout=120"
+          need=""; command -v ffmpeg >/dev/null || need="ffmpeg"; command -v tesseract >/dev/null || need="$need tesseract-ocr tesseract-ocr-eng"
+          [ -n "$need" ] && { $APT update -qq; timeout 200 $APT install -y -q --no-install-recommends $need || true; }
+          sudo apt-get install -y -q libraqm0 >/dev/null 2>&1 || true
+          python -m pip install -q --upgrade pip
+          python -m pip install -q torch torchvision --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install -q pillow numpy soundfile pedalboard ultralytics opencv-python-headless
+          mkdir -p "$DXB_UPLOADS" "$(dirname "$YOLO_WEIGHTS")"
+      - name: Render the samples
+        run: |
+          mkdir -p cards/test/frame-samples
+          for s in jobs/samples/*.json; do
+            n=$(basename "$s" .json)
+            start=$(date +%s)
+            python templates/samples/frame7dec.py "$s" "cards/test/frame-samples/$n.mp4" 2>&1 | tee "$RUNNER_TEMP/$n.log" || echo "FAILED $n" | tee -a "$GITHUB_STEP_SUMMARY"
+            echo "$n: $(( $(date +%s) - start )) s" | tee -a "$GITHUB_STEP_SUMMARY"
+          done
+      - name: Commit to the branch
+        run: |
+          git config user.name "dxb-frame-samples"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add --sparse -f cards/test/frame-samples || true
+          git diff --cached --quiet && { echo "nothing rendered"; exit 0; }
+          git commit -q -m "frame samples: renders (7 Dec 2026, samples only)"
+          for i in 1 2 3; do git pull -q --rebase origin frame-samples && git push -q origin HEAD:frame-samples && break; sleep 5; done
