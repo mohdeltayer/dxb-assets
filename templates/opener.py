@@ -737,6 +737,7 @@ def split_cover(job, games, picks, cands, mask, box, upath, tmp, place, rank, se
     return (300, [fr, None, secs, 0.5], 0.5, mean, spread, v, fr, 1.0)
 
 
+HOOK_HALF = 0.56        # the hook block ends in the upper half of the frame (7 Dec 2026, 2)
 KEYART_HOLD = 1.0       # the key art cover holds about a second, then cuts into the trailer (Mohammad, 7 Dec 2026, 3)
 STEAM_SEARCH = 'https://store.steampowered.com/api/storesearch/?term={q}&l=english&cc=US'
 _STEAM = {}
@@ -764,6 +765,34 @@ def steam_app(game):
         print(f'opener: steam search for {g}: {type(e).__name__}', flush=True)
     _STEAM[g] = app
     return app
+
+
+STEAM_ASSETS = 'https://api.steampowered.com/IStoreBrowseService/GetItems/v1/'
+STEAM_CDN = 'https://shared.akamai.steamstatic.com/store_item_assets/'
+
+
+def steam_art(app):
+    """{'portrait': url, 'hero': url} for a Steam app from the store's own asset list (newer apps keep their art under
+    hashed paths, so library_600x900_2x.jpg at the old address is missing: Spyro, 7 Dec 2026); the old addresses when
+    the list cannot be read."""
+    import urllib.parse, urllib.request
+    old = {'portrait': f'https://cdn.akamai.steamstatic.com/steam/apps/{app}/library_600x900_2x.jpg',
+           'hero': f'https://cdn.akamai.steamstatic.com/steam/apps/{app}/library_hero.jpg'}
+    try:
+        q = json.dumps({'ids': [{'appid': int(app)}], 'context': {'language': 'english', 'country_code': 'US'},
+                        'data_request': {'include_assets': True}})
+        req = urllib.request.Request(STEAM_ASSETS + '?' + urllib.parse.urlencode({'input_json': q}),
+                                     headers={'User-Agent': 'Mozilla/5.0'})
+        a = (json.load(urllib.request.urlopen(req, timeout=15))['response']['store_items'][0].get('assets') or {})
+        fmt = a.get('asset_url_format')
+        if not fmt:
+            return old
+        url = lambda k: STEAM_CDN + fmt.replace('${FILENAME}', a[k]) if a.get(k) else None
+        return {'portrait': url('library_capsule_2x') or url('library_capsule') or old['portrait'],
+                'hero': url('library_hero_2x') or url('library_hero') or old['hero']}
+    except Exception as e:                      # noqa: BLE001
+        print(f'opener: steam assets for {app}: {type(e).__name__}', flush=True)
+        return old
 
 
 def cover_sources(job, upath, tmp):
@@ -805,8 +834,9 @@ def cover_sources(job, upath, tmp):
         a = steam_app(job.get('game_short') or game) or steam_app(game)
         if a:
             apps.append(a)
+    arts = {app: steam_art(app) for app in apps[:2]}
     for app in apps[:2]:
-        u = f'https://cdn.akamai.steamstatic.com/steam/apps/{app}/library_600x900_2x.jpg'
+        u = arts[app]['portrait']
         add('key art (Steam portrait)', FP.fetch(u, art_dir), u)
     pages = [job.get('footage_source')] + [it.get('page') for it in items if it.get('page')]
     for pg in pages:
@@ -818,7 +848,7 @@ def cover_sources(job, upath, tmp):
         if it.get('kind') == 'keyart' and it.get('file'):
             add('key art (press kit)', os.path.join(upath, it['file']), it.get('url'))
     for app in apps[:1]:
-        u = f'https://cdn.akamai.steamstatic.com/steam/apps/{app}/library_hero.jpg'
+        u = arts[app]['hero']
         add('key art (Steam hero)', FP.fetch(u, art_dir), u)
     return out
 
@@ -832,12 +862,15 @@ def hook_shift(frame, box):
     try:
         det = FP.detect([frame])[0]
         obs = [tuple(f[:4]) for f in (det.get('faces') or [])] + ([tuple(det['face'][:4])] if det.get('face') else [])
+        for b in det.get('boxes') or []:        # every person's head: the top fifth of the figure (stylised art)
+            if len(b) > 4 and b[4] == 0 and b[3] - b[1] >= 0.2:
+                obs.append((b[0], b[1], b[2], b[1] + (b[3] - b[1]) * 0.22))
         obs += [tuple(t[:4]) for t in det.get('text') or []] + [tuple(w[1:5]) for w in FP.words(frame)]
     except Exception as e:                      # noqa: BLE001
         print(f'opener: hook placement read failed ({type(e).__name__}); hook at its place', flush=True)
         return 0
     x0, y0, x1, y1 = box
-    limit = min(int(H * 0.8), reel.GRID_TOP + W * 4 // 3) - 10
+    limit = min(int(H * HOOK_HALF), reel.GRID_TOP + W * 4 // 3) - 10   # the hook stays in the upper half (7 Dec)
     s = 0
     for _ in range(12):
         hit = [o for o in obs if o[0] * W < x1 and o[2] * W > x0 and o[1] * H < y1 + s and o[3] * H > y0 + s]
@@ -872,16 +905,19 @@ def cover_still(job, upath, out):
             ww = min(1.0, ih * W / H / iw)
             focus, v = (FP.best_window(art, ww, mask, 0.5, steps=11, text=False, cover=True) if ww < 1.0
                         else (0.5, FP.judge(art, (0, 0, 1, 1), mask, text=False, cover=True)))
-            if best is None or (v['ok'] and not best[3]['ok']):
-                best = (kind, art, focus, v)
-        kind, art, focus, v = best
-        im = Image.open(art).convert('RGB')
-        k_ = max(W / im.width, H / im.height)
-        im = im.resize((max(W, round(im.width * k_)), max(H, round(im.height * k_))), Image.LANCZOS)
-        x, y = round((im.width - W) * focus), round((im.height - H) * 0.3)
-        frame = f'{tmp}/frame.png'
-        im.crop((x, y, x + W, y + H)).save(frame)
-        sft = hook_shift(frame, box)
+            im = Image.open(art).convert('RGB')
+            k_ = max(W / im.width, H / im.height)
+            im = im.resize((max(W, round(im.width * k_)), max(H, round(im.height * k_))), Image.LANCZOS)
+            x, y = round((im.width - W) * focus), round((im.height - H) * 0.3)
+            frame_k = f'{tmp}/frame{k}.png'
+            im.crop((x, y, x + W, y + H)).save(frame_k)
+            sft_ = hook_shift(frame_k, box)
+            print(f'opener: cover source {kind}: rules {"pass" if v["ok"] else "fail"}, hook place '
+                  f'{"none clear" if sft_ is None else sft_}', flush=True)
+            if best is None or (sft_ is not None and best[5] is None) or \
+                    (v['ok'] and not best[3]['ok'] and (sft_ is not None) == (best[5] is not None)):
+                best = (kind, art, focus, v, frame_k, sft_)
+        kind, art, focus, v, frame, sft = best
         if sft:
             png, box = card_png(job, opt, f'{tmp}/card.png', shift=sft)
         base = Image.open(frame).convert('RGBA')
@@ -1103,10 +1139,13 @@ def build(job, upath, video, resolved=None):
             fr = place(art, focus, n)
             mean, spread = frame_score(fr, box)
             v = dict(v, rules_ok=v['ok'], note=kind_, motion=(False, 0.0, kind_), url=url_)
+            sft_ = hook_shift(fr, box)              # a clean place for the hook in the upper half (7 Dec 2026, 2)
+            v['shift'] = sft_
             pk = (n, [art, None, secs, focus], focus, mean, spread, v, art, ww)
             picks.append(pk)
-            if ka_pick is None or (v['ok'] and not ka_pick[5]['ok']):
-                ka_pick = pk                        # the first in order, unless a later one passes and it does not
+            if ka_pick is None or (sft_ is not None and ka_pick[5].get('shift') is None) or \
+                    (v['ok'] and not ka_pick[5]['ok'] and (sft_ is not None) == (ka_pick[5].get('shift') is not None)):
+                ka_pick = pk                        # in order: first one with a clean hook place, then one that passes
         games = cover_games(job, upath)             # rule 5 (5 Dec 2026): a story about two games shows both; tried
         split = (split_cover(job, games[:2], picks, cands, mask, box, upath, tmp, place, None, secs)   # first, so a
                  if len(games) >= 2 and not lock else None)      # split never pays for the single-cover search too
