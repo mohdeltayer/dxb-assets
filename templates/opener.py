@@ -667,7 +667,7 @@ def cover_games(job, upath):
     if job.get('cover_games'):
         out = [(g['game'], [f for f in g.get('files') or [] if os.path.exists(os.path.join(upath, f))])
                for g in job['cover_games'] if isinstance(g, dict) and g.get('game')]
-        return [g for g in out if g[1]]
+        return [g for g in out if g[1]]       # the builder named the games: as written
     by = {}
     for it in job.get('footage') or []:
         f = it.get('file') if isinstance(it, dict) else None
@@ -676,8 +676,94 @@ def cover_games(job, upath):
             by.setdefault(g, []).append(f)
     if len(by) < 2:
         return []
+    names = list(by)
+    if any(same_game(a, b, job) for i, a in enumerate(names) for b in names[i + 1:]):
+        print(f'opener: one game, not a split cover ({", ".join(names)})', flush=True)   # 7 Dec 2026
+        return []
     text = ' '.join(str(job.get(k) or '') for k in ('headline', 'spoken')).lower()
     return sorted(by.items(), key=lambda g: (text.find(g[0].lower()) if g[0].lower() in text else 10 ** 6))
+
+
+def _gray(im, w=48, h=96):
+    import numpy as np
+    return np.asarray(im.convert('L').resize((w, h)), dtype=np.float32)
+
+
+def _corr(a, b):
+    import numpy as np
+    a, b = a - a.mean(), b - b.mean()
+    d = float(np.sqrt((a * a).sum() * (b * b).sum()))
+    return float((a * b).sum() / d) if d > 1e-6 else 0.0
+
+
+REPEAT_MAX = 0.80        # two parts of a cover this alike are the same picture twice (Galactic Racer, 7 Dec 2026)
+SEAM_RATIO = 6.0         # a column edge this much stronger than the picture's typical one, top to bottom, is a seam
+
+
+def cover_defects(path, split=False):
+    """What makes a cover broken (Mohammad, 7 Dec 2026, 3): a repeated copy of itself (the left and right halves, or
+    two shifted strips, alike), or a hard vertical seam (one column edge far stronger than the rest, top to bottom).
+    A two-game split cover is checked for the repeat only: its divider is the design. Returns a list of reasons."""
+    import numpy as np
+    from PIL import Image
+    im = Image.open(path).convert('RGB')
+    W_, H_ = im.size
+    out = []
+    left, right = im.crop((0, 0, W_ // 2, H_)), im.crop((W_ - W_ // 2, 0, W_, H_))
+    g = _gray(im, 192, 96)                       # the right half against the left one, shifted sideways: a copy of
+    half = g.shape[1] // 2                       # the picture placed twice reads alike at some shift
+    L_, R_ = g[:, :half], g[:, half:half * 2]
+    best = -1.0
+    for sh in range(0, half // 2, 2):
+        best = max(best, _corr(L_[:, sh:], R_[:, :half - sh]), _corr(L_[:, :half - sh], R_[:, sh:]))
+    if best > REPEAT_MAX:
+        out.append(f'repeated copy of itself (halves alike {best:.2f})')
+    if not split:
+        ga = np.asarray(im.convert('L').resize((W_ // 2, H_ // 4)), dtype=np.float32)
+        dx = np.abs(np.diff(ga, axis=1))
+        strong = (dx > 40).mean(axis=0)          # the share of rows where each column edge is hard
+        typ = float(np.median(dx.mean(axis=0))) + 1e-3
+        for c in range(4, dx.shape[1] - 4):
+            if strong[c] > 0.85 and dx[:, c].mean() > SEAM_RATIO * typ:
+                out.append(f'hard vertical seam at x {c * 2} px')
+                break
+    return out
+
+
+def logo_safe_focus(art, ww, focus):
+    """The window's focus moved so the art's own text (its logo) is either whole inside the 9:16 window or fully
+    outside it (Mohammad, 7 Dec 2026, 2): the nearest focus that cuts no text box; the focus as given when none can."""
+    import framepick as FP
+    if ww >= 1.0:
+        return focus
+    try:
+        boxes = [w[1:5] for w in FP.words(art)]
+    except Exception:                            # noqa: BLE001
+        boxes = []
+    if not boxes:
+        return focus
+    def cuts(f):
+        x0 = (1 - ww) * f
+        x1 = x0 + ww
+        return sum(1 for b in boxes if b[0] < x0 < b[2] or b[0] < x1 < b[2])
+    if not cuts(focus):
+        return focus
+    for d in [k / 100 for k in range(1, 101)]:
+        for f in (focus - d, focus + d):
+            if 0 <= f <= 1 and not cuts(f):
+                print(f'opener: key art focus {focus:.2f} -> {f:.2f}: the logo whole or outside the frame', flush=True)
+                return round(f, 3)
+    return focus
+
+
+def same_game(a, b, job):
+    """True when two footage 'games' are one game (a demo, an update or a mode of the story's game): one name inside
+    the other, or the story's text naming only one of them (Galactic Racer and its Speed Legends demo, 7 Dec 2026)."""
+    na, nb = _nm(a), _nm(b)
+    if not na or not nb or na in nb or nb in na:
+        return True
+    text = _nm(' '.join(str(job.get(k) or '') for k in ('headline', 'opener_hook', 'hook', 'hook_short')))
+    return not (na in text and nb in text)
 
 
 def split_cover(job, games, picks, cands, mask, box, upath, tmp, place, rank, secs):
@@ -732,6 +818,9 @@ def split_cover(job, games, picks, cands, mask, box, upath, tmp, place, rank, se
         out.paste(im.crop((x, y, x + hw, y + H)), (W - hw if side == 0 else 0, 0))
     fr = f'{tmp}/f300.png'
     out.save(fr)
+    if len({os.path.abspath(c[1]) for c in chosen}) < 2 or cover_defects(fr, split=True):
+        print('opener: split cover: both halves show the same picture; the single cover follows', flush=True)
+        return None
     mean, spread = frame_score(fr, box)
     vs = [c[3] for c in chosen]
     v = {'ok': all(x['ok'] for x in vs), 'why': [w for x in vs for w in x['why']],
@@ -1189,6 +1278,7 @@ def build(job, upath, video, resolved=None):
                         else (0.5, FP.judge(art, (0, 0, 1, 1), mask, text=False, cover=True)))
             if ww < 1.0 and v.get('subject') not in ('face', 'figure'):   # a subject the detectors do not read
                 focus = salient_focus(art, ww)
+            focus = logo_safe_focus(art, ww, focus)   # its logo whole or outside (Mohammad, 7 Dec 2026, 2)
             n = 400 + k_
             fr = place(art, focus, n)
             mean, spread = frame_score(fr, box)
@@ -1197,6 +1287,13 @@ def build(job, upath, video, resolved=None):
             v['shift'] = sft_
             pk = (n, [art, None, secs, focus], focus, mean, spread, v, art, ww)
             picks.append(pk)
+            bad = cover_defects(fr)
+            if bad:
+                print(f'opener: key art {kind_} refused: ' + '; '.join(bad), flush=True)
+                continue
+            if sft_ is None:                        # every place for the hook crosses a face: not this art (7 Dec, 2)
+                print(f'opener: key art {kind_}: the hook would sit on a face everywhere; not used', flush=True)
+                continue
             if ka_pick is None or art_rank(v, sft_) > art_rank(ka_pick[5], ka_pick[5].get('shift')):
                 ka_pick = pk                        # in order, unless a later one ranks higher (art_rank)
         games = cover_games(job, upath)             # rule 5 (5 Dec 2026): a story about two games shows both; tried
@@ -1301,6 +1398,15 @@ def build(job, upath, video, resolved=None):
             n, sh, focus, mean, spread, v, full, ww = max(
                 [p for p in picks if p[0] < 200] if any(p[5]['ok'] and p[0] < 200 for p in picks) else
                 [p for p in picks if p[0] >= 200 and p[5]['ok']] or [p for p in picks if p[0] >= 200] or picks, key=rank)
+        bad = cover_defects(f'{tmp}/f{n}.png', split=bool(split)) if os.path.exists(f'{tmp}/f{n}.png') else []
+        if bad:                                     # never a broken cover (Mohammad, 7 Dec 2026, 3): the next clean one
+            print('opener: cover refused: ' + '; '.join(bad), flush=True)
+            job['cover_defect'] = '; '.join(bad)
+            alt = [p for p in picks if p[0] != n and os.path.exists(f'{tmp}/f{p[0]}.png') and
+                   not cover_defects(f'{tmp}/f{p[0]}.png', split=p[0] == 300)]
+            if alt:
+                n, sh, focus, mean, spread, v, full, ww = max(alt, key=rank)
+                split, ka_pick = (split if n == 300 else None), (ka_pick if ka_pick and n == ka_pick[0] else None)
         job['cover_source'] = ('split' if split else 'designed (logo on a dimmed picture)' if n == 299 else
                                'key art' if n >= 200 else 'passing frame' if v['ok'] else 'best frame (fails the rules)')
         if job['cover_source'] == 'best frame (fails the rules)':
