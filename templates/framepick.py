@@ -649,6 +649,44 @@ def _og_image(url):
     return m.group(1).replace('&amp;', '&') if m and m.group(1).startswith('https://') else None
 
 
+STEAM_ASSETS = 'https://api.steampowered.com/IStoreBrowseService/GetItems/v1/'
+STEAM_CDN = 'https://shared.akamai.steamstatic.com/store_item_assets/'
+_STEAM = {}
+
+
+def steam_assets(app):
+    """{'portrait', 'hero', 'logo', 'header'} urls for a Steam app from the store's own asset list. Newer apps keep their
+    art under hashed paths, so the old fixed addresses (library_600x900_2x.jpg, logo.png) answer 404: Taskbar & Dragons
+    (5099520) on 7 Dec 2026 went out with a plain-text cover for that reason. The old addresses follow as a fallback."""
+    app = int(app)
+    if app in _STEAM:
+        return _STEAM[app]
+    import urllib.parse
+    import urllib.request
+    old = f'https://cdn.akamai.steamstatic.com/steam/apps/{app}/'
+    out = {'portrait': [], 'hero': [], 'logo': [], 'header': []}
+    try:
+        q = json.dumps({'ids': [{'appid': app}], 'context': {'language': 'english', 'country_code': 'US'},
+                        'data_request': {'include_assets': True}})
+        req = urllib.request.Request(STEAM_ASSETS + '?' + urllib.parse.urlencode({'input_json': q}),
+                                     headers={'User-Agent': 'Mozilla/5.0'})
+        a = (json.load(urllib.request.urlopen(req, timeout=15))['response']['store_items'][0].get('assets') or {})
+        fmt = a.get('asset_url_format')
+        if fmt:
+            u = lambda k: STEAM_CDN + fmt.replace('${FILENAME}', a[k]) if a.get(k) else None
+            for k, keys in (('portrait', ('library_capsule_2x', 'library_capsule', 'hero_capsule_2x')), ('hero', ('library_hero_2x', 'library_hero')),
+                            ('logo', ('library_logo_2x', 'library_logo')), ('header', ('header_2x', 'header'))):
+                out[k] += [x for x in (u(n) for n in keys) if x]
+    except Exception as e:                      # noqa: BLE001  the old addresses still serve older apps
+        print(f'framepick: steam assets for {app}: {type(e).__name__}', flush=True)
+    out['portrait'].append(old + 'library_600x900_2x.jpg')
+    out['hero'].append(old + 'library_hero.jpg')
+    out['logo'].append(old + 'logo.png')
+    out['header'].append(old + 'header.jpg')
+    _STEAM[app] = out
+    return out
+
+
 def keyart(job, folder, game=None):
     """Official key art for the cover (Mohammad, 5 Dec 2026, 6: key art beats a weak frame every time), local paths, best
     first: the job's own key art footage, the game-art file's key art, Steam's library art (the tall 600x900 capsule at
@@ -676,9 +714,17 @@ def keyart(job, folder, game=None):
     for it in items:
         if it.get('steam') and int(it['steam']) not in apps:
             apps.append(int(it['steam']))
+    m = re.match(r'steam:(\d+)', str(job.get('footage_source') or ''))
+    if m and int(m.group(1)) not in apps and game is None:
+        apps.append(int(m.group(1)))
     for app in apps[:2]:
-        for kind in ('library_600x900_2x.jpg', 'library_hero.jpg'):
-            add(fetch(f'https://cdn.akamai.steamstatic.com/steam/apps/{app}/{kind}', os.path.join(folder, 'art')))
+        sa = steam_assets(app)
+        for kind in ('portrait', 'hero', 'header'):
+            for url in sa[kind]:                # the first address that answers, for each kind
+                got = fetch(url, os.path.join(folder, 'art'))
+                if got and os.path.exists(got):
+                    add(got)
+                    break
     pages = [job.get('footage_source')] if game is None or game_key(game) == game_key(job.get('game') or '') or \
         game_key(job.get('game_short') or '') in game_key(game) else []
     pages += [it.get('page') for it in items if it.get('page')]
@@ -687,6 +733,7 @@ def keyart(job, folder, game=None):
             img = _og_image(pg)
             if img:
                 add(fetch(img, os.path.join(folder, 'art')))
+    print(f'framepick: key art found: {len(out)} ({", ".join(os.path.basename(x) for x in out[:4]) or "none"})', flush=True)
     return out
 
 

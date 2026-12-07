@@ -697,18 +697,21 @@ def logo_file(job, upath, tmp):
     for it in job.get('footage') or []:
         if isinstance(it, dict) and it.get('steam') and int(it['steam']) not in apps:
             apps.append(int(it['steam']))
+    m = re.match(r'steam:(\d+)', str(job.get('footage_source') or ''))
+    if m and int(m.group(1)) not in apps:
+        apps.append(int(m.group(1)))
     for app in apps[:2]:
-        url = f'https://cdn.akamai.steamstatic.com/steam/apps/{app}/logo.png'
-        try:
-            import urllib.request
-            dst = os.path.join(tmp, f'logo-{app}.png')
-            with urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'}), timeout=20) as r:
-                open(dst, 'wb').write(r.read())
-            from PIL import Image
-            Image.open(dst).verify()
-            return dst
-        except Exception:                           # noqa: BLE001  the next source, then the name in type
-            continue
+        for k_, url in enumerate(FP.steam_assets(app)['logo']):   # the store's own asset list first (hashed paths)
+            try:
+                import urllib.request
+                dst = os.path.join(tmp, f'logo-{app}-{k_}.png')
+                with urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'}), timeout=20) as r:
+                    open(dst, 'wb').write(r.read())
+                from PIL import Image
+                Image.open(dst).verify()
+                return dst
+            except Exception:                       # noqa: BLE001  the next address, then no logo
+                continue
     return None
 
 
@@ -928,7 +931,11 @@ def build(job, upath, video, resolved=None):
                 n = 200 + k_
                 fr = place(art, focus, n)
                 mean, spread = frame_score(fr, box)
-                v = dict(v, rules_ok=v['ok'], note='official key art', motion=(False, 0.0, 'key art'))   # key art passes
+                hard = [w for w in v['why'] if w.startswith(('soft or blurred', 'face cut by the edge', 'too dark', 'black'))
+                        or 'under our text' in w]
+                v = dict(v, ok=not hard, why=hard, rules_ok=not hard, note='official key art',   # official art needs no
+                         motion=(False, 0.0, 'key art'))   # character (a car, a desk toy): only sharp and the hook off faces (7 Dec)
+                # key art passes
                 # the cover rules like any frame (6 Dec 2026: the GTA VI key art went out in panels, the hook on faces)
                 picks.append((n, [art, None, secs, focus], focus, mean, spread, v, art, ww))
             frames = None
@@ -936,17 +943,28 @@ def build(job, upath, video, resolved=None):
                 print('opener: no frame passes the cover rules; the official key art is the cover', flush=True)
                 print('opener: cover fallback: key art', flush=True)
                 job['cover_fallback'] = 'key art'
+                job['cover_reason'] = 'frames: ' + '; '.join(sorted({w for p in picks if p[0] < 200 for w in p[5]['why']})[:4])
             else:                                   # never a stop (Mohammad, 6 Dec 2026 evening): the designed cover,
                 why = sorted({w for p in picks for w in p[5]['why']})[:8]   # the official logo on the game's picture
                 print('opener: no frame and no key art passes the cover rules (' + '; '.join(why) + ')', flush=True)
                 frames = sorted([p for p in picks if p[0] < 200], key=rank, reverse=True)
+                ka = [p for p in picks if p[0] >= 200]
                 lg = logo_file(job, upath, tmp)
+                job['cover_reason'] = ('frames: ' + '; '.join(why[:4]) + ' | key art: ' +
+                                       (f'{len(ka)} found, none sharp with the hook off faces' if ka else 'none found') +
+                                       ' | logo: ' + ('found' if lg else 'none found'))
+                if lg and not frames and ka:        # the logo over the dimmed key art when there is no footage frame
+                    frames = sorted(ka, key=rank, reverse=True)
                 if not lg and frames:               # no logo: the best frame of the game itself, never a name on flat
                     print('opener: no official logo: the best frame of the footage is the cover (7 Dec 2026)', flush=True)
                     print('opener: cover fallback: best frame', flush=True)    # indigo (Mohammad, 7 Dec 2026)
                     job['cover_fallback'] = 'best frame'
                     picks = frames
                     frames = None
+            if frames is not None and not frames and not lg and picks:    # nothing at all to show: the best still there is
+                frames = None                       # (a picture of anything official), never text on an empty ground
+                print('opener: no frame, key art or logo at all; the best candidate picture is used', flush=True)
+                job['cover_fallback'] = 'best frame'
             if frames is not None and not any(p[0] >= 200 and p[5]['ok'] for p in picks):
                 art = designed_cover(job, upath, box, tmp, ground=(frames[0][6] if frames else None), logo=lg)
                 place(art, 0.5, 299)                # the frame the card is laid on is f{n}.png, as for every pick
@@ -962,6 +980,12 @@ def build(job, upath, video, resolved=None):
             n, sh, focus, mean, spread, v, full, ww = max(
                 [p for p in picks if p[0] < 200] if any(p[5]['ok'] and p[0] < 200 for p in picks) else
                 [p for p in picks if p[0] >= 200 and p[5]['ok']] or [p for p in picks if p[0] >= 200] or picks, key=rank)
+        job['cover_source'] = ('split' if split else 'designed (logo on a dimmed picture)' if n == 299 else
+                               'key art' if n >= 200 else 'passing frame' if v['ok'] else 'best frame (fails the rules)')
+        if job['cover_source'] == 'best frame (fails the rules)':
+            job['cover_fallback'] = 'best frame'
+            job.setdefault('cover_reason', 'frames: ' + '; '.join(v['why'][:4]))
+        print(f"opener: cover source: {job['cover_source']}", flush=True)
         print(f'opener: hook contrast: luma {mean:.0f}, spread {spread:.0f} behind the text', flush=True)
         i = n
         if v['ok'] and sh[1] is None:              # rule 6: a clean still is remembered for the game
