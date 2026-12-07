@@ -39,7 +39,7 @@ class Stop(unittest.TestCase):
 
     def test_short_form_used(self):
         self.fake({'مدير Crusader Kings 3 يعترف'})
-        job = {'opener_hook': CK, 'hook_short': 'مدير Crusader Kings 3 يعترف', 'headline': 'x'}
+        job = {'opener_hook': CK, 'hook_short': 'مدير Crusader Kings 3 يعترف', 'headline': 'x', 'game': 'Crusader Kings 3'}
         try:
             self.assertEqual(O.cover_hook(job, {}, probe=object(), room=814)[1], 'مدير Crusader Kings 3 يعترف')
         except ImportError:
@@ -47,10 +47,27 @@ class Stop(unittest.TestCase):
 
     def test_neither_fits_stops(self):
         self.fake(set())
-        job = {'opener_hook': CK, 'hook_short': 'مدير Crusader Kings 3 يعترف'}
+        job = {'opener_hook': CK, 'hook_short': 'مدير Crusader Kings 3 يعترف', 'game': 'Crusader Kings 3'}
         with self.assertRaises(O.HookUnreadable) as e:
             O.cover_hook(job, {}, probe=object(), room=814)
         self.assertIn('cover hook: unreadable text', str(e.exception))
+
+
+class Complete(unittest.TestCase):
+    """Mohammad, 7 Dec 2026, 4: a short hook keeps its unit, number and subject."""
+    def test_unit_dropped(self):
+        job = {'game': 'Fortnite', 'opener': True, 'opener_hook': 'يمنحك Fortnite Crew حتى 1600 V-Bucks شهريًا',
+               'hook_short': 'لعبة Fortnite Crew: حتى 1600'}
+        self.assertIn('without its unit', O.hook_complete_problem(job))
+
+    def test_unit_kept(self):
+        job = {'game': 'Fortnite', 'opener': True, 'opener_hook': 'يمنحك Fortnite Crew حتى 1600 V-Bucks شهريًا',
+               'hook_short': 'Fortnite Crew: حتى 1600 V-Bucks'}
+        self.assertIsNone(O.hook_complete_problem(job))
+
+    def test_title_number_and_year(self):
+        job = {'game': 'STALKER 2', 'opener': True, 'opener_hook': 'لعبة STALKER 2 تصدر في 2028'}
+        self.assertIsNone(O.hook_complete_problem(job))
 
 
 class CutFace(unittest.TestCase):

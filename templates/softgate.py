@@ -30,7 +30,7 @@ LADDER = []
 HARD = ('fact', 'graphic', 'text', 'decode')
 TEXT_HARD = ('latin_first', 'glued', 'sign',       # bidi-broken
              'arabic_game_name',   # Burning Sword case, 19 Nov 2026; game_headline and name_unknown are fixed by
-             'hook_names_subject')   # a cover hook that names no game or person stops at the text check (6 Dec 2026)
+             'hook_names_subject', 'hook_complete')   # a cover hook that names no game or person stops at the text check (6 Dec 2026)
                                    # textrules.fix and only warn (names rule correction, 21 Nov 2026)
 TEXT_HARD_WORDS = ('safe zone', 'not an Arabic word', 'glues an Arabic prefix', 'grid tile corner',
                    'touches the headline',   # a credit off the frame or on the headline (Mohammad, 21 Nov 2026)

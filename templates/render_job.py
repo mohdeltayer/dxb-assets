@@ -592,7 +592,7 @@ def _text_blocks(job):
     full lines a block (a block over three lines is cut at the comma nearest its middle, else after its second line),
     every line opening on an Arabic word, each block over its share of the shots and on screen long enough to read once
     (reel.read_secs; the block's last shot grows when it is short)."""
-    BLOCK_LINES[0] = reel.SHOW_TEXT_ROWS if job.get('showcase_fit') == 'hero' else 3
+    BLOCK_LINES[0] = reel.SHOW_TEXT_ROWS if job.get('showcase_fit') in ('hero', 'full') else 3
     sp = re.sub(r'\s+', ' ', str(job.get('spoken') or '')).strip()
     if not sp:
         return None
@@ -892,6 +892,27 @@ def full_frame_lines(job):
     print(f'render_job: full frame lines: {m} beat(s) over {n} shots from the spoken paragraph', flush=True)
 
 
+def vertical_source(job):
+    """True when every footage shot comes from a portrait (9:16) file: the publisher's own vertical cut."""
+    seen = False
+    for sh in job.get('shots') or []:
+        if not (isinstance(sh, list) and sh and str(sh[0]).lower().endswith(VIDEO_EXT)):
+            continue
+        p = C.U + str(sh[0])
+        if not os.path.exists(p):
+            return False
+        try:
+            r = subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=width,height',
+                                '-of', 'csv=p=0', p], capture_output=True, text=True, timeout=20)
+            w, h = [int(x) for x in r.stdout.strip().split(',')[:2]]
+        except Exception:                       # noqa: BLE001  unreadable: not vertical, the fixed layout
+            return False
+        if h <= w:
+            return False
+        seen = True
+    return seen
+
+
 def default_layout(job):
     """The new layout on every template (Mohammad, 1 and 2 Dec 2026): a 2 s opening card (a still frame of the news, the
     news kind and the game, the chip, the source and the jingle for its kind), then the footage at 16:9 uncropped in the
@@ -906,21 +927,33 @@ def default_layout(job):
         job['opener'] = {'auto': True}           # every Reel opens on the opening card, the cover (2 Dec 2026)
     if job.get('new_layout') is False or not job.get('shots') or designed(job):
         return False
-    if job.get('layout') != 'showcase':          # full frame by default (Mohammad, 6 Dec 2026): the trailer fills 9:16,
-        if job.get('spoken') and not job.get('lines') and not job.get('voice_master'):
-            full_frame_lines(job)                # a job written with only its spoken paragraph: beats of two lines
-        print('render_job: layout: full frame (the trailer fills 9:16, cropped around its subject; the 16:9 window only '
-              'for a source that cannot fill inside the 2x cap, Mohammad 6 Dec 2026)', flush=True)   # cropped around
-        return False                             # its subject; the window only when the job asks for it with its reason
+    if job.get('full_crop') or job.get('layout') == 'full_crop':   # a deliberate full-screen crop (Mohammad, 7 Dec 2026):
+        why = str(job.get('full_crop_reason') or '').strip()       # only when the job asks for it and names the reason
+        if len(why.split()) >= 4:
+            if job.get('spoken') and not job.get('lines') and not job.get('voice_master'):
+                full_frame_lines(job)
+            job.pop('layout', None)
+            print(f'render_job: layout: full-screen crop asked by the job ({why})', flush=True)
+            return False
+        print('render_job: layout: full_crop asked without "full_crop_reason" (four words or more): the fixed layout',
+              flush=True)
+    if vertical_source(job):                    # a publisher's own vertical (9:16) cut is used full screen as it is
+        print('render_job: layout: the publisher\'s vertical cut, full screen as it is (Mohammad, 7 Dec 2026)', flush=True)
+        job.pop('layout', None)
+        return False
     dropped = [k for k in DESIGN_KEYS if job.get(k)]
     for k in dropped:                            # full-screen overlays have no place in the 16:9 window
         job.pop(k, None)
     job['layout'] = 'showcase'
     job.setdefault('showcase_reason', 'new default layout: opening card, then the trailer at 16:9 with the text in the '
                                       'bands (Mohammad, 1 Dec 2026)')
-    job['showcase_bg'] = 'blur'                  # a blurred copy of the clip behind the window (Mohammad, 3 Dec 2026)
+    # THE FIXED LAYOUT (Mohammad, 7 Dec 2026; a change needs an order from him that names the layout, ops/READ-FIRST.md):
+    # key art cover held about a second, then the trailer at full width in its own 16:9 shape, never cropped; the
+    # headline above in its band for the whole Reel; the story lines below in the one fixed size; credit and chips in
+    # their places; the bands are the designed ground in the template colours, never a blur, never empty.
+    job['showcase_bg'] = 'flat'
     job['showcase_rows'] = 3
-    job['showcase_fit'] = 'hero'                 # the trailer edge to edge, cropped toward 5:4 (Mohammad, 5 Dec 2026)
+    job['showcase_fit'] = 'full'
     if job.get('spoken') and not job.get('voice_master'):
         job['story_blocks'] = True
     job['head_size'] = reel.SHOW_HEAD            # one fixed header size on every Reel (Mohammad, 4 Dec 2026)
@@ -2488,6 +2521,9 @@ def textcheck(job, collect=None):
         bad = _OPn.hook_names_problem(job)
         if bad:
             errs.append({'where': 'cover hook', 'rule': 'hook_names_subject', 'text': '', 'fix': '', 'detail': bad})
+        bad = _OPn.hook_complete_problem(job)
+        if bad:                                # a hook that lost its unit, number or subject (Mohammad, 7 Dec 2026, 4)
+            errs.append({'where': 'cover hook', 'rule': 'hook_complete', 'text': '', 'fix': '', 'detail': bad})
     import fast_ar as _FA
     if not os.path.exists(_FA.FONTS + 'Dubai-Bold.ttf'):   # the session: the font-free rules only, the rest on the server
         for f in TR.check(job):
@@ -3103,6 +3139,14 @@ def quality(job):
 
 
 def run(job, draft=False):
+    if job.get('cover_proof'):                  # the cover alone as an image, no Reel (Mohammad, 7 Dec 2026, 6)
+        import opener as OP_
+        out = job['cover_proof']
+        os.makedirs(os.path.dirname(out) or '.', exist_ok=True)
+        note = OP_.cover_still(job, C.U, out)
+        print(f'render_job: cover proof: {out}: {note or "no key art, photo or event art: a trailer frame would be the cover"}',
+              flush=True)
+        return
     if job.get('kind') == 'famitsu':
         return famitsu(job, draft)
     if job.get('kind') == 'breaking':
