@@ -217,7 +217,8 @@ def cover(spec, art, tmp):
     tried until one is clean; a cover that repeats or seams is refused."""
     im0 = Image.open(art).convert('RGB')
     ww = min(1.0, im0.height * W / H / im0.width)
-    first = OP.salient_focus(art, ww) if ww < 1.0 else 0.5
+    first = spec.get('cover_focus') if spec.get('cover_focus') is not None else (OP.salient_focus(art, ww) if ww < 1.0 else 0.5)
+    OP.HOOK_HALF = 0.72                          # samples: the hook may sit in the calm band under the logo too
     tries = [first] + ([f for f in (0.5, 0.2, 0.8, 0.35, 0.65, 0.05, 0.95) if abs(f - first) > 0.04] if ww < 1.0 else [])
     lines = spec['hook'].split('\n')
     bh = len(lines) * 104
