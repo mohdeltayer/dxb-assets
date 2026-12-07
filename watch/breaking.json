@@ -1,10 +1,50 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-07T08:15:09Z",
- "seq": 1345,
+ "generated_at": "2026-12-07T08:20:10Z",
+ "seq": 1346,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 33515,
+   "source": "PlayStation (YouTube)",
+   "source_kind": "youtube",
+   "title": "Spider-Man: Beyond the Spider-Verse - Official Trailer",
+   "url": "https://www.youtube.com/watch?v=7xYxKxKR_C0",
+   "published": "2026-12-07T08:05Z",
+   "first_seen": "2026-12-07T08:20:04Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i4.ytimg.com/vi/7xYxKxKR_C0/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=7xYxKxKR_C0"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1346
+  },
+  {
+   "id": 33516,
+   "source": "PlayStation (YouTube)",
+   "source_kind": "youtube",
+   "title": "It’s what heroes do. Watch the trailer for Spider-Man: Beyond the #SpiderVerse",
+   "url": "https://www.youtube.com/shorts/U_E4-TvneI8",
+   "published": "2026-12-07T08:02Z",
+   "first_seen": "2026-12-07T08:20:04Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i2.ytimg.com/vi/U_E4-TvneI8/hqdefault.jpg"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1346
+  }
+ ],
+ "recent": [
   {
    "id": 33511,
    "source": "Marvel Entertainment (YouTube)",
@@ -21,9 +61,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1345
-  }
- ],
- "recent": [
+  },
   {
    "id": 33105,
    "source": "Nintendo Japan",
@@ -94,7 +132,7 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-07T08:15:04Z",
+  "last_poll_at": "2026-12-07T08:20:04Z",
   "sources_enabled": 112,
   "sources_ok": 112,
   "sources_failing": 0,
