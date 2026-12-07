@@ -506,7 +506,10 @@ def latin_fit(text, job):
     f = reel.A.F('Bold', reel.SHOW_LINE[0])
     room = reel.W - reel.R - reel.L
     for run in _latin_runs(text):
-        if probe.textlength(run, font=f) <= room * 0.92:
+        i = text.find(run)                      # the name travels with the Arabic word before it (one unit in
+        before = text[:i].split()[-1:] if i > 0 else []   # _block_lines): judged together (Fire Emblem: Fortune's
+        unit = ' '.join(before + [run])         # Weave, 7 Dec 2026, «للعبة» + the name was wider than a line)
+        if probe.textlength(unit, font=f, **reel.G.AR) <= room * 0.95:
             continue
         short = job.get('game_short') if job.get('game_short') and str(job['game_short']) in run else None
         if not short and ':' in run:
