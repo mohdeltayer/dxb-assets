@@ -162,7 +162,10 @@ def run(dry=False, now=None):
         try:
             slip = json.loads(_get(f'https://api.github.com/repos/mohdeltayer/dxb-queue/contents/desk/slips/{sid}.json?ref=desk',
                                    token, raw=True))
-            if not isinstance(slip, dict) or (set(slip) <= {'message', 'documentation_url', 'status'} and slip):
+            if isinstance(slip, dict) and slip.get('encoding') == 'base64' and 'content' in slip and 'sha' in slip:
+                import base64                         # the contents API's metadata came back instead of the raw file
+                slip = json.loads(base64.b64decode(slip['content']).decode('utf-8'))
+            if not isinstance(slip, dict) or not slip or set(slip) <= {'message', 'documentation_url', 'status'}:
                 raise RuntimeError(f"GitHub said: {str(slip.get('message') if isinstance(slip, dict) else slip)[:80]}")
         except Exception as ex:                       # noqa: BLE001
             e.update(state='unread', missing=[f'slip not readable: {type(ex).__name__}: {str(ex)[:120]}'])
