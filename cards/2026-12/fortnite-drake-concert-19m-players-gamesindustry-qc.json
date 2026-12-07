@@ -20,12 +20,12 @@
    "why": "soft shade under line group(s) [0]: bright footage behind them"
   }
  ],
- "job_to_pass_min": 23.1,
- "at": "2026-12-07T15:04:41Z",
+ "job_to_pass_min": 45.1,
+ "at": "2026-12-07T15:29:18Z",
  "findings": [],
  "notes": [
   "length 18.8 s before the end card (target 12 to 20 s)",
-  "render_job: audio split: applied; music_pct 61.7; leak_pct 0.9; cache {'hit': 0, 'miss': 2}; separate_secs 7.2; secs 11.7",
+  "render_job: audio split: applied; music_pct 61.7; leak_pct 0.9; cache {'hit': 2, 'miss': 0}; separate_secs 2.5; secs 4.3",
   "smear check: exempt 2.40 to 8.91 s (our own cards)",
   "render_job: lifeless: {\"score\": 20.5, \"still_share\": 0.106, \"longest_still\": 0.9, \"cuts_per_10s\": 0.51, \"held_under_text\": 0.0, \"secs\": 19.8, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}",
   "estimate: headline: 24 characters on one line with a Latin name: about 22 fit; cut or rebreak (estimate; the server font check is final)"
@@ -74,7 +74,7 @@
  "person_shown": "n/a",
  "sound": "trailer",
  "shot_read": {
-  "secs": 0.8,
+  "secs": 0.6,
   "files": {
    "fortnite-crew-vbucks-tiers-epic-ign.mp4": {
     "secs": 0.0,
@@ -92,15 +92,14 @@
  },
  "job_path": "jobs/done/fortnite-drake-concert-19m-players-gamesindustry.json",
  "stage_minutes": {
-  "queue": 12.85,
-  "setup": 0.25,
-  "fetch": 4.49,
-  "shots": 0.51,
-  "checks": 0.94,
-  "render": 2.73,
-  "after": 0.73,
-  "upload": 0.93,
-  "job": 9.42
+  "queue": 35.62,
+  "setup": 0.23,
+  "fetch": 4.22,
+  "shots": 0.47,
+  "checks": 0.83,
+  "render": 2.48,
+  "after": 0.78,
+  "job": 8.78
  },
  "job_after_autofix": {
   "name": "fortnite-drake-concert-19m-players-gamesindustry",
