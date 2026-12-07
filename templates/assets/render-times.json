@@ -260696,5 +260696,257 @@
   "sound": "trailer",
   "footage": true,
   "upload_secs": 6.0
+ },
+ {
+  "name": "gt7-autumn-ring-returns-dec-10-playstation-blog-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-07T09:49Z",
+  "stages": {
+   "checks": 5.8,
+   "montage": 63.5,
+   "text": 68.9,
+   "audio": 1.3,
+   "outro": 44.1
+  },
+  "total": 183.6,
+  "lane": "runner",
+  "queued_at": "2026-12-07T09:46Z",
+  "finished_at": "2026-12-07T09:49Z",
+  "render_min": 3.06,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "gt7-autumn-ring-returns-dec-10-playstation-blog-newart-0.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 1,
+    "file": "gt7-autumn-ring-returns-dec-10-playstation-blog-newart-1.jpg",
+    "still": true,
+    "zoom": 2.67
+   },
+   {
+    "shot": 2,
+    "file": "gt7-autumn-ring-returns-dec-10-playstation-blog-ps-1.mp4",
+    "start": 0.77,
+    "width": 3840,
+    "height": 1560,
+    "fps": 30.0,
+    "mbps": 3.68,
+    "rows": 1560,
+    "zoom": 1.23,
+    "lowbit": true
+   },
+   {
+    "shot": 3,
+    "file": "gt7-autumn-ring-returns-dec-10-playstation-blog-ps-1.mp4",
+    "start": 2.07,
+    "width": 3840,
+    "height": 1560,
+    "fps": 30.0,
+    "mbps": 3.68,
+    "rows": 1560,
+    "zoom": 1.23,
+    "lowbit": true
+   },
+   {
+    "shot": 4,
+    "file": "gt7-autumn-ring-returns-dec-10-playstation-blog-ps-1.mp4",
+    "start": 3.25,
+    "width": 3840,
+    "height": 1560,
+    "fps": 30.0,
+    "mbps": 3.68,
+    "rows": 1560,
+    "zoom": 1.23,
+    "lowbit": true
+   },
+   {
+    "shot": 5,
+    "file": "gt7-autumn-ring-returns-dec-10-playstation-blog-ps-1.mp4",
+    "start": 4.39,
+    "width": 3840,
+    "height": 1560,
+    "fps": 30.0,
+    "mbps": 3.68,
+    "rows": 1560,
+    "zoom": 1.23,
+    "lowbit": true
+   },
+   {
+    "shot": 6,
+    "file": "gt7-autumn-ring-returns-dec-10-playstation-blog-ps-1.mp4",
+    "start": 5.56,
+    "width": 3840,
+    "height": 1560,
+    "fps": 30.0,
+    "mbps": 3.68,
+    "rows": 1560,
+    "zoom": 1.23,
+    "lowbit": true
+   },
+   {
+    "shot": 7,
+    "file": "gt7-autumn-ring-returns-dec-10-playstation-blog-ps-1.mp4",
+    "start": 6.93,
+    "width": 3840,
+    "height": 1560,
+    "fps": 30.0,
+    "mbps": 3.68,
+    "rows": 1560,
+    "zoom": 1.23,
+    "lowbit": true
+   }
+  ],
+  "source_summary": {
+   "min_height": 1560,
+   "max_zoom": 2.67,
+   "lowbit_shots": 6
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": true,
+   "tool": "cocktail-fork",
+   "clean": true,
+   "separate_secs": 2.4,
+   "audio_secs": 20.8,
+   "music_pct": 0.0,
+   "leak_pct": 0.0,
+   "thresholds": {
+    "leak_max_pct": 5.0,
+    "music_min_pct": 40.0
+   },
+   "cache": {
+    "hit": 2,
+    "miss": 0
+   },
+   "effects_shots": 0,
+   "mix_secs": 0.5,
+   "secs": 3.3,
+   "ladder": "b",
+   "step_a": {
+    "applied": false,
+    "tool": "cocktail-fork",
+    "clean": false,
+    "separate_secs": 9.6,
+    "audio_secs": 20.8,
+    "music_pct": 0.0,
+    "leak_pct": 0.0,
+    "thresholds": {
+     "leak_max_pct": 5.0,
+     "music_min_pct": 40.0
+    },
+    "cache": {
+     "hit": 0,
+     "miss": 2
+    },
+    "reason": "music only 0.0% of the track (< 40.0%)",
+    "secs": 15.7
+   }
+  },
+  "cover_fallback": "designed",
+  "lifeless": {
+   "score": 54.6,
+   "still_share": 0.712,
+   "longest_still": 2.5,
+   "cuts_per_10s": 0.47,
+   "held_under_text": 0.0,
+   "secs": 21.2,
+   "storybook": false,
+   "mode": "report-only",
+   "over": true
+  },
+  "pipeline": {
+   "fetch": 2.8,
+   "shots": 129.3,
+   "checks": 43.3,
+   "render": 425.4,
+   "after": 50.6
+  },
+  "softgate": {
+   "warnings": 8,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": "reel",
+     "step": "a",
+     "why": "trailer news: the new trailer is on YouTube only (qxFIHS2KhbM); no sign-in downloads, so it cannot be fetched"
+    },
+    {
+     "kind": "picture",
+     "slot": "reel",
+     "step": "b",
+     "why": "trailer news: 2 official still(s) of the new content (3 s each, push-in only) from https://blog.playstation.com/?p=422645, https://www.famitsu.com/article/202612/96441, then 6 shot(s) of the game's own trailers credited as the base game; older footage: gt7-autumn-ring-returns-dec-10-playstation-blog"
+    },
+    {
+     "kind": "picture",
+     "slot": 2,
+     "step": "a",
+     "why": "gt7-autumn-ring-returns-dec-10-playstation-blog-ps-1.mp4 at 0.77 s for 3.8 s: no clean stretch read, evenly spaced crop"
+    },
+    {
+     "kind": "picture",
+     "slot": 3,
+     "step": "a",
+     "why": "gt7-autumn-ring-returns-dec-10-playstation-blog-ps-1.mp4 at 2.07 s for 2.35 s: no clean stretch read, evenly spaced crop"
+    },
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "a",
+     "why": "gt7-autumn-ring-returns-dec-10-playstation-blog-ps-1.mp4 at 3.25 s for 2.35 s: no clean stretch read, evenly spaced crop"
+    },
+    {
+     "kind": "picture",
+     "slot": 5,
+     "step": "a",
+     "why": "gt7-autumn-ring-returns-dec-10-playstation-blog-ps-1.mp4 at 4.39 s for 2.42 s: no clean stretch read, evenly spaced crop"
+    },
+    {
+     "kind": "picture",
+     "slot": 6,
+     "step": "a",
+     "why": "gt7-autumn-ring-returns-dec-10-playstation-blog-ps-1.mp4 at 5.56 s for 2.42 s: no clean stretch read, evenly spaced crop"
+    },
+    {
+     "kind": "picture",
+     "slot": 7,
+     "step": "a",
+     "why": "gt7-autumn-ring-returns-dec-10-playstation-blog-ps-1.mp4 at 6.93 s for 2.2 s: no clean stretch read, evenly spaced crop"
+    },
+    {
+     "kind": "picture",
+     "slot": "reel",
+     "step": "a",
+     "why": "fill, not band: the shot scan found no clean stretch before its cap, but the source fills 9:16 at up to 2x; crop kept"
+    },
+    {
+     "kind": "picture",
+     "slot": "reel",
+     "step": "a",
+     "why": "scan cap: 6 automatic slot(s) from the library or evenly spaced"
+    },
+    {
+     "kind": "sound",
+     "slot": "reel",
+     "step": "b",
+     "why": "audio split not applied (music only 0.0% of the track (< 40.0%)) on a trailer track under 6 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or our be"
+    }
+   ]
+  },
+  "runner": "actions",
+  "cores": 4,
+  "job_secs": 652,
+  "mem_total_mb": 15983,
+  "mem_start_mb": 1680,
+  "peak_mem_mb": 3231,
+  "disk_total_mb": 147813,
+  "disk_start_mb": 61290,
+  "peak_disk_mb": 64027,
+  "min_disk_free_mb": 83769,
+  "setup_min": 0.53,
+  "story": "gt7-autumn-ring-returns-dec-10-playstation-blog"
  }
 ]
