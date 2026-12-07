@@ -1,10 +1,32 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-07T18:52:06Z",
- "seq": 1369,
+ "generated_at": "2026-12-07T19:00:31Z",
+ "seq": 1370,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 34183,
+   "source": "PlayStation (YouTube)",
+   "source_kind": "youtube",
+   "title": "Stranger Than Heaven - Act 4: Atami / Act 5: Shinjuku Story Trailer | PS5 Games",
+   "url": "https://www.youtube.com/watch?v=6tk_yEGjXyU",
+   "published": "2026-12-07T18:30Z",
+   "first_seen": "2026-12-07T19:00:15Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i3.ytimg.com/vi/6tk_yEGjXyU/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=6tk_yEGjXyU"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1370
+  }
+ ],
  "recent": [
   {
    "id": 34172,
@@ -325,7 +347,7 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-07T18:50:05Z",
+  "last_poll_at": "2026-12-07T19:00:15Z",
   "sources_enabled": 112,
   "sources_ok": 112,
   "sources_failing": 0,
