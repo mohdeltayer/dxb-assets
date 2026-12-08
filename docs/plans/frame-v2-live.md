@@ -16,7 +16,7 @@ locked (7 Dec)" only once he says yes to it; until then nothing in render_job, t
 ## Where it plugs in
 1. `templates/frame.py` (promoted from `templates/samples/frame7dec.py` and `framereplay.py`): `build(job, video)`
    renders the body and joins the cover from `opener.build` (the live cover code, not the samples' own cover: the
-   replay's Fortnite Crew cover put the hook on the FORTNITE logo, which the live cover now refuses).
+   replay's Fortnite covers put the hook on the FORTNITE logo, which the live cover now refuses).
 2. `render_job.default_layout`: footage-led jobs take `"layout": "frame"`. Kept out, as today: designed pieces
    (Famitsu weekly, series episodes, spotlights, retro, editions with cut-outs, tribute, the T0 breaking card), voiced
    Reels (the voice is master; a narrated frame is a later step), and `"frame": false` on one job.
