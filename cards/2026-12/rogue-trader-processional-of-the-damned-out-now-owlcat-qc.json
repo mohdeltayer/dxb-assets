@@ -1,6 +1,6 @@
 {
  "name": "rogue-trader-processional-of-the-damned-out-now-owlcat",
- "out": "cards/2026-12/rogue-trader-processional-of-the-damned-out-now-owlcat-reel-v1.mp4",
+ "out": "cards/2026-12/rogue-trader-processional-of-the-damned-out-now-owlcat-reel-v2.mp4",
  "verdict": "pass",
  "warnings": [
   {
@@ -30,10 +30,6 @@
   {
    "stage": "frames",
    "detail": "shot 8: zealot-early-gameplay-trailer.mp4 at 19.43 s: black; no clear subject (100% empty); soft or blurred (0.1); soft or blurred (0.2); no clean moment among 0 candidates, kept"
-  },
-  {
-   "stage": "fill",
-   "detail": "ValueError: an empty band in the finished Reel (no empty band at any second, Mohammad 8 Nov 2026): 19.56 s: 720 px of empty band from y 576. Keep the headline in the top band and a line in the bottom band at every second (showcase layout), or fill the frame cropped to the subject."
   }
  ],
  "ladder": [
@@ -167,7 +163,7 @@
    "kind": "picture",
    "slot": 10,
    "step": "a",
-   "why": "zealot-early-gameplay-trailer.mp4 at 11.61 s: moved off a repeated moment (respread)"
+   "why": "zealot-early-gameplay-trailer.mp4 at 7.84 s: moved off a repeated moment (respread)"
   },
   {
    "kind": "picture",
@@ -200,6 +196,24 @@
    "why": "kept: black; no clear subject (100% empty); soft or blurred (0.1); soft or blurred (0.2)"
   },
   {
+   "kind": "picture",
+   "slot": 3,
+   "step": "a",
+   "why": "blocked (graphic: a pool of blood on the floor (8 Dec 2026, checked by eye on the v1 strip)): moved to rogue-trader-processional-of-the-damned-out-now-owlcat-launch-trailer.mp4 at 14.93 s (evenly spaced)"
+  },
+  {
+   "kind": "picture",
+   "slot": 7,
+   "step": "a",
+   "why": "blocked (graphic: a pool of blood on the floor (8 Dec 2026, checked by eye on the v1 strip)): moved to rogue-trader-processional-of-the-damned-out-now-owlcat-launch-trailer.mp4 at 7.61 s (evenly spaced)"
+  },
+  {
+   "kind": "picture",
+   "slot": 8,
+   "step": "a",
+   "why": "blocked (black frames (v1 shot 8)): moved to zealot-early-gameplay-trailer.mp4 at 24.1 s (evenly spaced)"
+  },
+  {
    "kind": "text",
    "slot": "line 2",
    "step": "a",
@@ -212,15 +226,15 @@
    "why": "audio split not applied (music stem not clean (leftover 8.1% > 5.0%)) on a trailer track under 10 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or "
   }
  ],
- "job_to_pass_min": 15.7,
- "at": "2026-12-08T16:29:46Z",
+ "job_to_pass_min": 20.2,
+ "at": "2026-12-08T17:00:33Z",
  "findings": [],
  "notes": [
   "first frame: shot 0 rogue-trader-processional-of-the-damned-out-now-owlcat-launch-trailer.mp4 starts at 0.0 s, the video at 3.02 s; its first 3.02 s are lost",
   "length 22.8 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
-  "render_job: audio split: not applied, audio as rendered; reason music stem not clean (leftover 8.1% > 5.0%); music_pct 15.7; leak_pct 8.1; cache {'hit': 0, 'miss': 6}; separate_secs 10.7; secs 14.8",
+  "render_job: audio split: not applied, audio as rendered; reason music stem not clean (leftover 8.1% > 5.0%); music_pct 15.7; leak_pct 8.1; cache {'hit': 4, 'miss': 2}; separate_secs 6.4; secs 7.5",
   "render_job: audio split fallback: our bed (audio split not applied (music stem not clean (leftover 8.1% > 5.0%)) on a trailer track under 10 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or our bed.); bed:launch",
-  "render_job: lifeless: {\"score\": 31.0, \"still_share\": 0.329, \"longest_still\": 2.1, \"cuts_per_10s\": 1.27, \"held_under_text\": 0.0, \"secs\": 23.7, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+  "render_job: lifeless: {\"score\": 31.9, \"still_share\": 0.35, \"longest_still\": 2.1, \"cuts_per_10s\": 1.27, \"held_under_text\": 0.0, \"secs\": 23.7, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
  ],
  "autofixed": [
   {
@@ -275,11 +289,11 @@
    }
   }
  ],
- "job_sha": "310749094a3aadb2f729befac64909c906d6c746",
- "dispatches": 2,
+ "job_sha": "ad9ae4c29248053b1e320560eae5495f1bdc929c",
+ "dispatches": 3,
  "source_summary": {
   "min_height": 1080,
-  "max_zoom": 2.06,
+  "max_zoom": 2.11,
   "lowbit_shots": 0
  },
  "quality": "base",
@@ -292,11 +306,11 @@
  "person_shown": "n/a",
  "sound": "bed:launch (trailer sound refused: music stem not clean (leftover 8.1% > 5.0%))",
  "shot_read": {
-  "secs": 36.4,
+  "secs": 0.4,
   "files": {
    "rogue-trader-processional-of-the-damned-out-now-owlcat-launch-trailer.mp4": {
-    "secs": 36.0,
-    "cached": false,
+    "secs": 0.0,
+    "cached": true,
     "stages": {
      "decode": 15.5,
      "autofocus": 33.4,
@@ -310,15 +324,14 @@
  },
  "job_path": "jobs/done/rogue-trader-processional-of-the-damned-out-now-owlcat.json",
  "stage_minutes": {
-  "queue": 2.15,
-  "setup": 0.22,
-  "fetch": 1.09,
+  "queue": 5.9,
+  "setup": 0.25,
+  "fetch": 1.23,
   "shots": 5.28,
-  "checks": 1.93,
-  "render": 3.33,
-  "after": 1.32,
-  "upload": 0.32,
-  "job": 12.95
+  "checks": 1.92,
+  "render": 3.44,
+  "after": 1.42,
+  "job": 13.28
  },
  "job_after_autofix": {
   "name": "rogue-trader-processional-of-the-damned-out-now-owlcat",
@@ -330,7 +343,7 @@
   "skin_why": "genre rpg",
   "built_by": "server-slip",
   "render_lane": "server",
-  "out": "cards/2026-12/rogue-trader-processional-of-the-damned-out-now-owlcat-reel-v1.mp4",
+  "out": "cards/2026-12/rogue-trader-processional-of-the-damned-out-now-owlcat-reel-v2.mp4",
   "split_fallback": "ladder",
   "footage": [
    {
@@ -537,6 +550,24 @@
    "Xbox Series X|S",
    "PC"
   ],
+  "blocked_add": [
+   [
+    "rogue-trader-processional-of-the-damned-out-now-owlcat-launch-trailer.mp4",
+    10.3,
+    14.6,
+    "graphic: a pool of blood on the floor (8 Dec 2026, checked by eye on the v1 strip)"
+   ],
+   [
+    "zealot-early-gameplay-trailer.mp4",
+    18.5,
+    21.5,
+    "black frames (v1 shot 8)"
+   ]
+  ],
+  "rerender": {
+   "reason": "graphic",
+   "note": "v1 shot 7 (launch trailer 11.41 s) showed a pool of blood; shot 8 was black. Both stretches blocked; shots move."
+  },
   "shots_auto": [
    0,
    1,
