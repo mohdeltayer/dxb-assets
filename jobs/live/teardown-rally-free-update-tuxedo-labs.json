@@ -21,7 +21,74 @@
    "own_trailer": true
   }
  ],
- "shots": "auto",
+ "shots": [
+  [
+   "teardown-rally-free-update-tuxedo-labs-rally-trailer.mp4",
+   9.51,
+   3.5,
+   [
+    [
+     0.0,
+     0.608
+    ]
+   ]
+  ],
+  [
+   "teardown-rally-free-update-tuxedo-labs-rally-trailer.mp4",
+   20.35,
+   3.0,
+   [
+    [
+     0.0,
+     0.628
+    ]
+   ]
+  ],
+  [
+   "teardown-rally-free-update-tuxedo-labs-rally-trailer.mp4",
+   32.83,
+   3.0,
+   [
+    [
+     0.0,
+     0.606
+    ]
+   ]
+  ],
+  [
+   "teardown-rally-free-update-tuxedo-labs-rally-trailer.mp4",
+   37.01,
+   3.0,
+   [
+    [
+     0.0,
+     0.734
+    ]
+   ]
+  ],
+  [
+   "teardown-rally-free-update-tuxedo-labs-rally-trailer.mp4",
+   62.18,
+   3.0,
+   [
+    [
+     0.0,
+     0.789
+    ]
+   ]
+  ],
+  [
+   "teardown-rally-free-update-tuxedo-labs-rally-trailer.mp4",
+   50.81,
+   3.0,
+   [
+    [
+     0.0,
+     0.04
+    ]
+   ]
+  ]
+ ],
  "lines": [
   [
    1,
@@ -113,7 +180,7 @@
  "source": "صفحة اللعبة على Steam ·، ولقطات من Tuxedo Labs",
  "date": "8 Dec 2026",
  "theme": "stylized",
- "style": null,
+ "style": "lines",
  "template": "trailer",
  "skin": "house",
  "cut": false,
@@ -153,21 +220,33 @@
   "Xbox Series X|S",
   "PC"
  ],
- "shots_auto": [
-  0,
-  1,
-  2,
-  3,
-  4,
-  5,
-  6,
-  7,
-  8,
-  9,
-  10
- ],
  "rerender": {
   "reason": "wrong footage",
   "note": "v1 ran only the base game trailer (no rally cars) because the 3-day age check took the Rally trailer (Steam upload 4 Dec) as old; v2 uses the Rally trailer only, marked own_trailer."
+ },
+ "opener": {
+  "auto": true
+ },
+ "layout": "showcase",
+ "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+ "showcase_bg": "flat",
+ "showcase_rows": 3,
+ "showcase_fit": "full",
+ "story_blocks": true,
+ "head_size": 76,
+ "jingle": "launch",
+ "sound": "launch",
+ "freshness": {
+  "assets": [
+   {
+    "file": "teardown-rally-free-update-tuxedo-labs-rally-trailer.mp4",
+    "kind": "video",
+    "date": "2026-12-04",
+    "how": "steam upload stamp"
+   }
+  ],
+  "latest_release": "2022-04-21",
+  "actions": [],
+  "secs": 0.5
  }
 }
