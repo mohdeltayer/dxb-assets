@@ -265356,5 +265356,705 @@
   "sound": "trailer-music (ladder b: audio split not applied (music only 30.2% of the track (< 40.0%)) on a trailer track under 7 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or our bed.)",
   "footage": true,
   "upload_secs": 7.0
+ },
+ {
+  "name": "persona-30th-anniversary-orchestra-game-awards-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-08T12:42Z",
+  "stages": {
+   "checks": 4.1,
+   "montage": 20.1,
+   "text": 41.1,
+   "audio": 0.6,
+   "outro": 11.7
+  },
+  "total": 77.6,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-08T12:40Z",
+  "finished_at": "2026-12-08T12:42Z",
+  "render_min": 1.29,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "persona-30th-anniversary-orchestra-game-awards-pre-purchase-trailer-unrated.mp4",
+    "start": 94.68,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 5.67,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 1,
+    "file": "persona-30th-anniversary-orchestra-game-awards-launch-trailer-unrated.mp4",
+    "start": 53.85,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 5.42,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "persona-30th-anniversary-orchestra-game-awards-launch-trailer-unrated.mp4",
+    "start": 65.55,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 5.42,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "persona-30th-anniversary-orchestra-game-awards-launch-trailer-unrated.mp4",
+    "start": 89.7,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 5.42,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 4,
+    "file": "persona-30th-anniversary-orchestra-game-awards-launch-trailer-unrated.mp4",
+    "start": 31.25,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 5.42,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 5,
+    "file": "persona-30th-anniversary-orchestra-game-awards-launch-trailer-unrated.mp4",
+    "start": 76.38,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 5.42,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 6,
+    "file": "persona-30th-anniversary-orchestra-game-awards-launch-trailer-unrated.mp4",
+    "start": 18.21,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 5.42,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 1.78,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": true,
+   "tool": "cocktail-fork",
+   "clean": true,
+   "separate_secs": 10.0,
+   "audio_secs": 52.8,
+   "music_pct": 71.7,
+   "leak_pct": 0.2,
+   "thresholds": {
+    "leak_max_pct": 5.0,
+    "music_min_pct": 40.0
+   },
+   "cache": {
+    "hit": 0,
+    "miss": 8
+   },
+   "effects_shots": 7,
+   "mix_secs": 3.4,
+   "secs": 14.4
+  },
+  "cover_source": "key art",
+  "cover_fallback": "key art",
+  "cover_reason": "frames: ",
+  "lifeless": {
+   "score": 0.6,
+   "still_share": 0.004,
+   "longest_still": 0.1,
+   "cuts_per_10s": 2.59,
+   "held_under_text": 0.0,
+   "secs": 23.2,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 27.9,
+   "shots": 79.4,
+   "checks": 150.3,
+   "render": 174.3,
+   "after": 39.6
+  },
+  "softgate": {
+   "warnings": 4,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "a",
+     "why": "persona-30th-anniversary-orchestra-game-awards-launch-trailer-unrated.mp4 at 31.25 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "picture",
+     "slot": 1,
+     "step": "frames",
+     "why": "moved to persona-30th-anniversary-orchestra-game-awards-launch-trailer-unrated.mp4 at 53.85 s (soft or blurred (3.1); soft or blurred (3.9); too dark)"
+    },
+    {
+     "kind": "picture",
+     "slot": 3,
+     "step": "frames",
+     "why": "moved to persona-30th-anniversary-orchestra-game-awards-launch-trailer-unrated.mp4 at 89.7 s (source text: NIGER DANGER NIGER DANGER)"
+    },
+    {
+     "kind": "picture",
+     "slot": 6,
+     "step": "frames",
+     "why": "moved to persona-30th-anniversary-orchestra-game-awards-launch-trailer-unrated.mp4 at 18.21 s (soft or blurred (3.3); too dark)"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 472,
+  "queue_wait_secs": 2,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1316,
+  "peak_mem_mb": 2783,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 111367,
+  "peak_disk_mb": 112717,
+  "min_disk_free_mb": 133389,
+  "setup_min": 0.22,
+  "story": "persona-30th-anniversary-orchestra-game-awards",
+  "job_sha": "5011ae15a53442a00bb39429cc28bb082e4c0cd6",
+  "dispatches": 1,
+  "sound": "trailer",
+  "footage": true,
+  "upload_secs": 7.0
+ },
+ {
+  "name": "cyberpunk-2077-patch-2-51-cd-projekt-red-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-08T12:50Z",
+  "stages": {
+   "checks": 6.9,
+   "montage": 30.3,
+   "text": 52.2,
+   "audio": 0.7,
+   "outro": 13.7
+  },
+  "total": 103.8,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-08T12:49Z",
+  "finished_at": "2026-12-08T12:50Z",
+  "render_min": 1.73,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "cyberpunk-2-director-jokes-cancelled-gta-vi-dexerto-cyberpunk-2077-broken-dreams-edgerunners-2-update-launch-tra.mp4",
+    "start": 8.11,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 5.73,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 1,
+    "file": "cyberpunk-2-director-jokes-cancelled-gta-vi-dexerto-cyberpunk-2077-broken-dreams-edgerunners-2-update-launch-tra.mp4",
+    "start": 12.01,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 5.73,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "cyberpunk-2-director-jokes-cancelled-gta-vi-dexerto-cyberpunk-2077-broken-dreams-edgerunners-2-update-launch-tra.mp4",
+    "start": 35.61,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 5.73,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "cyberpunk-2-director-jokes-cancelled-gta-vi-dexerto-cyberpunk-2077-broken-dreams-edgerunners-2-update-launch-tra.mp4",
+    "start": 2.44,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 5.73,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 4,
+    "file": "cyberpunk-2-director-jokes-cancelled-gta-vi-dexerto-cyberpunk-2077-edgerunners-2-update-features-overview.mp4",
+    "start": 21.11,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 5.71,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 5,
+    "file": "cyberpunk-2-director-jokes-cancelled-gta-vi-dexerto-cyberpunk-2077-broken-dreams-edgerunners-2-update-launch-tra.mp4",
+    "start": 38.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 5.73,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 6,
+    "file": "cyberpunk-2-director-jokes-cancelled-gta-vi-dexerto-cyberpunk-2077-edgerunners-2-update-features-overview.mp4",
+    "start": 79.75,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 5.71,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 7,
+    "file": "cyberpunk-2-director-jokes-cancelled-gta-vi-dexerto-cyberpunk-2077-edgerunners-2-update-features-overview.mp4",
+    "start": 83.88,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 5.71,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 8,
+    "file": "cyberpunk-2-director-jokes-cancelled-gta-vi-dexerto-cyberpunk-2077-edgerunners-2-update-features-overview.mp4",
+    "start": 86.08,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 5.71,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 9,
+    "file": "cyberpunk-2-director-jokes-cancelled-gta-vi-dexerto-cyberpunk-2077-broken-dreams-edgerunners-2-update-launch-tra.mp4",
+    "start": 68.48,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 5.73,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 10,
+    "file": "cyberpunk-2-director-jokes-cancelled-gta-vi-dexerto-cyberpunk-2077-broken-dreams-edgerunners-2-update-launch-tra.mp4",
+    "start": 24.05,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 5.73,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 11,
+    "file": "cyberpunk-2-director-jokes-cancelled-gta-vi-dexerto-cyberpunk-2077-broken-dreams-edgerunners-2-update-launch-tra.mp4",
+    "start": 41.53,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 5.73,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 1.78,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": true,
+   "tool": "cocktail-fork",
+   "clean": true,
+   "separate_secs": 11.2,
+   "audio_secs": 64.5,
+   "music_pct": 50.8,
+   "leak_pct": 0.7,
+   "thresholds": {
+    "leak_max_pct": 5.0,
+    "music_min_pct": 40.0
+   },
+   "cache": {
+    "hit": 0,
+    "miss": 5
+   },
+   "effects_shots": 12,
+   "mix_secs": 4.6,
+   "secs": 16.8
+  },
+  "cover_source": "key art",
+  "cover_fallback": "key art",
+  "cover_reason": "frames: ",
+  "lifeless": {
+   "score": 16.0,
+   "still_share": 0.031,
+   "longest_still": 0.4,
+   "cuts_per_10s": 0.34,
+   "held_under_text": 0.0,
+   "secs": 29.0,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 34.6,
+   "shots": 63.3,
+   "checks": 120.2,
+   "render": 223.2,
+   "after": 66.3
+  },
+  "softgate": {
+   "warnings": 11,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": "reel",
+     "step": "c",
+     "why": "trailer news: no new trailer or official still reachable; older footage stays, credited as the base game: cyberpunk-2-director-jokes-cancelled-gta-vi-dexerto-cyberpunk-2077-broken-dreams-edgerunners-2-update-launch-tra.mp4 2026-10-22 (steam upload stamp), cyberpunk-2-director-jokes-cancelled-gta-vi-"
+    },
+    {
+     "kind": "picture",
+     "slot": 1,
+     "step": "frames",
+     "why": "kept: soft or blurred (3.2); soft or blurred (4.0); too dark"
+    },
+    {
+     "kind": "picture",
+     "slot": 2,
+     "step": "frames",
+     "why": "kept: too dark"
+    },
+    {
+     "kind": "picture",
+     "slot": 3,
+     "step": "frames",
+     "why": "kept: soft or blurred (3.1); soft or blurred (3.2); too dark"
+    },
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "frames",
+     "why": "kept: source text: EDGERUNNERS EDGERUNNERS west [text]; source text: EDGERUNNERS SIDE QUEST EDGERUNNERS"
+    },
+    {
+     "kind": "picture",
+     "slot": 5,
+     "step": "frames",
+     "why": "kept: soft or blurred (1.7); too dark"
+    },
+    {
+     "kind": "picture",
+     "slot": 6,
+     "step": "frames",
+     "why": "kept: source text: DUALWIELDING DUALWIELDING [text] [text]; source text: DUALWIELDING ise NEW PLAYSTYLE; source text: PELDPNG [text]"
+    },
+    {
+     "kind": "picture",
+     "slot": 10,
+     "step": "frames",
+     "why": "kept: no clear subject (66% empty); no clear subject (69% empty); soft or blurred (2.0); soft or blurred (2.4); too dark"
+    },
+    {
+     "kind": "picture",
+     "slot": 11,
+     "step": "frames",
+     "why": "kept: soft or blurred (2.3); soft or blurred (3.2)"
+    },
+    {
+     "kind": "text",
+     "slot": "reel",
+     "step": "a",
+     "why": "soft shade under line group(s) [4]: bright footage behind them"
+    },
+    {
+     "kind": "text",
+     "slot": "line 4",
+     "step": "a",
+     "why": "3.1 s of 3.9 s: shot 9 lengthened by 0.88 s"
+    },
+    {
+     "kind": "text",
+     "slot": "line 5",
+     "step": "a",
+     "why": "4.1 s of 4.2 s: shot 11 lengthened by 0.25 s"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 508,
+  "queue_wait_secs": 490,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1285,
+  "peak_mem_mb": 4153,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 111415,
+  "peak_disk_mb": 113096,
+  "min_disk_free_mb": 133010,
+  "setup_min": 0.22,
+  "story": "cyberpunk-2077-patch-2-51-cd-projekt-red",
+  "job_sha": "1723946b37c0edfc2727196079ca0b94727a2a61",
+  "dispatches": 1,
+  "sound": "trailer",
+  "footage": true,
+  "upload_secs": 9.0
+ },
+ {
+  "name": "persona-30th-anniversary-orchestra-game-awards-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-08T12:59Z",
+  "stages": {
+   "checks": 4.9,
+   "montage": 21.4,
+   "text": 41.9,
+   "audio": 0.7,
+   "outro": 11.3
+  },
+  "total": 80.2,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-08T12:58Z",
+  "finished_at": "2026-12-08T12:59Z",
+  "render_min": 1.34,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "persona-30th-anniversary-orchestra-game-awards-pre-purchase-trailer-unrated.mp4",
+    "start": 94.68,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 5.67,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 1,
+    "file": "persona-30th-anniversary-orchestra-game-awards-launch-trailer-unrated.mp4",
+    "start": 53.85,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 5.42,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "persona-30th-anniversary-orchestra-game-awards-launch-trailer-unrated.mp4",
+    "start": 65.55,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 5.42,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "persona-30th-anniversary-orchestra-game-awards-launch-trailer-unrated.mp4",
+    "start": 89.7,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 5.42,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 4,
+    "file": "persona-30th-anniversary-orchestra-game-awards-launch-trailer-unrated.mp4",
+    "start": 31.25,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 5.42,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 5,
+    "file": "persona-30th-anniversary-orchestra-game-awards-launch-trailer-unrated.mp4",
+    "start": 76.38,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 5.42,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 6,
+    "file": "persona-30th-anniversary-orchestra-game-awards-launch-trailer-unrated.mp4",
+    "start": 18.21,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 5.42,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 1.78,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": true,
+   "tool": "cocktail-fork",
+   "clean": true,
+   "separate_secs": 3.6,
+   "audio_secs": 52.8,
+   "music_pct": 71.7,
+   "leak_pct": 0.2,
+   "thresholds": {
+    "leak_max_pct": 5.0,
+    "music_min_pct": 40.0
+   },
+   "cache": {
+    "hit": 8,
+    "miss": 0
+   },
+   "effects_shots": 7,
+   "mix_secs": 1.0,
+   "secs": 5.7
+  },
+  "cover_source": "key art",
+  "cover_fallback": "key art",
+  "cover_reason": "frames: ",
+  "lifeless": {
+   "score": 0.6,
+   "still_share": 0.004,
+   "longest_still": 0.1,
+   "cuts_per_10s": 2.59,
+   "held_under_text": 0.0,
+   "secs": 23.2,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 23.1,
+   "shots": 41.8,
+   "checks": 108.3,
+   "render": 178.6,
+   "after": 45.1
+  },
+  "softgate": {
+   "warnings": 4,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "a",
+     "why": "persona-30th-anniversary-orchestra-game-awards-launch-trailer-unrated.mp4 at 31.25 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "picture",
+     "slot": 1,
+     "step": "frames",
+     "why": "moved to persona-30th-anniversary-orchestra-game-awards-launch-trailer-unrated.mp4 at 53.85 s (soft or blurred (3.1); soft or blurred (3.9); too dark)"
+    },
+    {
+     "kind": "picture",
+     "slot": 3,
+     "step": "frames",
+     "why": "moved to persona-30th-anniversary-orchestra-game-awards-launch-trailer-unrated.mp4 at 89.7 s (source text: NIGER DANGER NIGER DANGER)"
+    },
+    {
+     "kind": "picture",
+     "slot": 6,
+     "step": "frames",
+     "why": "moved to persona-30th-anniversary-orchestra-game-awards-launch-trailer-unrated.mp4 at 18.21 s (soft or blurred (3.3); too dark)"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 397,
+  "queue_wait_secs": 674,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1295,
+  "peak_mem_mb": 2489,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 111433,
+  "peak_disk_mb": 112783,
+  "min_disk_free_mb": 133323,
+  "setup_min": 0.22,
+  "story": "persona-30th-anniversary-orchestra-game-awards",
+  "job_sha": "5011ae15a53442a00bb39429cc28bb082e4c0cd6",
+  "dispatches": 2,
+  "upload_secs": 28.0
  }
 ]
