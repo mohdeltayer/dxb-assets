@@ -311,6 +311,10 @@ story:2026-12-06-overwatch-hudson-gameplay-trailer-season-6-dec-8 and story:over
 3. The watch reads more Japanese outlets from 6 Dec (ASCII, Game Watch, Inside Games, Game*Spark, KAI-YOU and Famitsu
    through Google News), so a story first reported in Japan reaches the list the day it breaks.
 
+## 4j. Key art placed once, the hook off faces and logos (Mohammad, 7 Dec 2026; adopted 8 Dec 2026)
+Cover autofixes, never refusals: the key art placed once (split covers for two different games only); the hook only
+where the cover judge finds no face, head or figure under it; the art's own logo blocks the hook. STYLE.md has the detail.
+
 ## 5. Never
 - Clone dxb-assets in full (33 GB), or run `git log --stat`, `-p` or blame (each pulls media blobs).
 - Post without the ledger and Publer check, or past a hold, a deadline answer, or the gate.

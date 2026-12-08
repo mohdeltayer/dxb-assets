@@ -877,3 +877,8 @@ three timing checks had never run on the server, only by hand.
    from the headline and hook), from the publisher's own announcement or press page, and in the body on the lines about
    it. The base game's art only when none exists: the render logs "base game art for a <kind> story" and the board line
    of that Reel says so.
+
+## Key art placed once, the hook off faces and logos (Mohammad, 7 Dec 2026; adopted 8 Dec 2026)
+The cover's key art is placed once (a split cover only for two different games; a repeat or seam is refused as a
+cover); every hook place is confirmed by the cover judge (no face or figure under it, a face counts as the whole head);
+the art's own logo, read on the original art, blocks the hook. Detail: STYLE.md under the same heading.

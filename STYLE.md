@@ -1500,3 +1500,15 @@ three timing checks had never run on the server, only by hand.
    from the headline and hook), from the publisher's own announcement or press page, and in the body on the lines about
    it. The base game's art only when none exists: the render logs "base game art for a <kind> story" and the board line
    of that Reel says so.
+
+## Key art placed once, the hook off faces and logos (Mohammad, 7 Dec 2026; adopted 8 Dec 2026)
+Case: the Galactic Racer Reel of 7 Dec went out with its key art doubled at the seam (a split cover for one game, Speed
+Legends being the same game) and the hook over the alien's face. Autofixes, never refusals.
+1. The key art is placed once. A split cover is for two different games only (`opener.same_game`); a cover that repeats
+   or shows a seam is refused as a cover and the next candidate is used (`opener.cover_defects`).
+2. Every place tried for the hook is confirmed by the cover judge itself (`hook_shift(..., verify=...)`): a face or a
+   figure under the hook refuses that place. A face box counts as the whole head around it.
+3. The art's own logo and printed words are read on the original art, mapped into the crop, and block the hook with
+   their whole block (`opener.art_logos`); the crop keeps the logo whole or out (`opener.logo_safe_focus`).
+4. When no place on a key art is clear, the next key art is tried (Steam portrait, store hero), cropped on the story's
+   subject. Replay of the last 10 jobs on 8 Dec: 9 passed, Rayman failed as on main (a still with no url).
