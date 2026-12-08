@@ -102,8 +102,21 @@ def reflow(d, text, f, width):
     return lines, max(wid(l) for l in lines)
 
 
+SHORT = {}                                       # the job's long game name -> its short form (set per job)
+
+
 def card_lines(d, text, f, width):
-    return reflow(d, text, f, width)[0]
+    """Lines at the card size. A unit wider than the card gives way: a Latin bracket after an Arabic name is dropped
+    («ذا غيم أووردز (The Game Awards)» -> «ذا غيم أووردز»), then a long game name takes its short form."""
+    ls, w = reflow(d, text, f, width)
+    if w > width:
+        t2 = re.sub(r'\s*\([A-Za-z][^)]*\)', '', text)
+        for full, short in SHORT.items():
+            t2 = t2.replace(full, short)
+        ls, w = reflow(d, t2, f, width)
+        if w > width:
+            raise ValueError(f'replay: a name is wider than the card at {F.CARD} px: {t2}')
+    return ls
 
 
 def cards_for(job, d):
@@ -145,6 +158,8 @@ def run(job_path, out):
     import render_job as RJ
     tmp = tempfile.mkdtemp(prefix='replay-')
     spec = spec_for(job)
+    if job.get('game') and job.get('game_short') and job['game_short'] != job['game']:
+        SHORT[job['game']] = job['game_short']
     gave = []
     probe = ImageDraw.Draw(Image.new('L', (10, 10)))
     cards = cards_for(job, probe)
