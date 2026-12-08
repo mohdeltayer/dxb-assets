@@ -1,26 +1,49 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-08T15:15:19Z",
- "seq": 1419,
+ "generated_at": "2026-12-08T15:30:06Z",
+ "seq": 1420,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
   {
-   "id": 35387,
+   "id": 35390,
    "source": "PlayStation (YouTube)",
    "source_kind": "youtube",
-   "title": "RuneScape: Dragonwilds - Luminance Gameplay Trailer | PS5 Games",
-   "url": "https://www.youtube.com/watch?v=B811c5mcVX0",
+   "title": "Warhammer 40,000: Rogue Trader - Final DLC Launch Trailer | PS5 Games",
+   "url": "https://www.youtube.com/watch?v=VttgNoUaPNY",
+   "published": "2026-12-08T15:15Z",
+   "first_seen": "2026-12-08T15:30:05Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i3.ytimg.com/vi/VttgNoUaPNY/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=VttgNoUaPNY"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1420
+  }
+ ],
+ "recent": [
+  {
+   "id": 35389,
+   "source": "Marvel Entertainment (YouTube)",
+   "source_kind": "youtube",
+   "title": "Best of Professor X and Magneto | X-Men '97 | Compilation",
+   "url": "https://www.youtube.com/watch?v=NjJLxaiN7pY",
    "published": "2026-12-08T15:00Z",
    "first_seen": "2026-12-08T15:15:15Z",
    "media": [
     {
      "type": "image",
-     "url": "https://i3.ytimg.com/vi/B811c5mcVX0/hqdefault.jpg"
+     "url": "https://i3.ytimg.com/vi/NjJLxaiN7pY/hqdefault.jpg"
     },
     {
      "type": "video",
-     "url": "https://www.youtube.com/watch?v=B811c5mcVX0"
+     "url": "https://www.youtube.com/watch?v=NjJLxaiN7pY"
     }
    ],
    "breaking_source": true,
@@ -48,28 +71,26 @@
    "breaking_seq": 1419
   },
   {
-   "id": 35389,
-   "source": "Marvel Entertainment (YouTube)",
+   "id": 35387,
+   "source": "PlayStation (YouTube)",
    "source_kind": "youtube",
-   "title": "Best of Professor X and Magneto | X-Men '97 | Compilation",
-   "url": "https://www.youtube.com/watch?v=NjJLxaiN7pY",
+   "title": "RuneScape: Dragonwilds - Luminance Gameplay Trailer | PS5 Games",
+   "url": "https://www.youtube.com/watch?v=B811c5mcVX0",
    "published": "2026-12-08T15:00Z",
    "first_seen": "2026-12-08T15:15:15Z",
    "media": [
     {
      "type": "image",
-     "url": "https://i3.ytimg.com/vi/NjJLxaiN7pY/hqdefault.jpg"
+     "url": "https://i3.ytimg.com/vi/B811c5mcVX0/hqdefault.jpg"
     },
     {
      "type": "video",
-     "url": "https://www.youtube.com/watch?v=NjJLxaiN7pY"
+     "url": "https://www.youtube.com/watch?v=B811c5mcVX0"
     }
    ],
    "breaking_source": true,
    "breaking_seq": 1419
-  }
- ],
- "recent": [
+  },
   {
    "id": 35281,
    "source": "PlayStation (YouTube)",
@@ -972,7 +993,7 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-08T15:15:15Z",
+  "last_poll_at": "2026-12-08T15:30:05Z",
   "sources_enabled": 112,
   "sources_ok": 111,
   "sources_failing": 0,
