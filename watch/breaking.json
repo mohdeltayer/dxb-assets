@@ -1,10 +1,49 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-08T02:00:11Z",
- "seq": 1393,
+ "generated_at": "2026-12-08T02:05:22Z",
+ "seq": 1394,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 34462,
+   "source": "PlayStation Blog",
+   "source_kind": "official",
+   "title": "Ananta launches on PS5 January 15, 2027, new gameplay revealed",
+   "url": "https://blog.playstation.com/2026/12/07/ananta-launches-on-ps5-january-15-2027-new-gameplay-revealed/",
+   "published": "2026-12-08T02:00Z",
+   "first_seen": "2026-12-08T02:05:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://blog.playstation.com/content/themes/playstation-2018/images/placeholder.svg"
+    },
+    {
+     "type": "image",
+     "url": "https://live.staticflickr.com/65535/55683431360_490e03cfb2_4k.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://live.staticflickr.com/65535/55682025042_81b9a9aa66_4k.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://live.staticflickr.com/65535/55682024937_9f62bdc954_4k.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://live.staticflickr.com/65535/55683431385_3d302f6694_4k.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://live.staticflickr.com/65535/55683035911_50ecfcaf59_4k.jpg"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1394
+  }
+ ],
+ "recent": [
   {
    "id": 34461,
    "source": "Nintendo US",
@@ -16,9 +55,7 @@
    "media": [],
    "breaking_source": true,
    "breaking_seq": 1393
-  }
- ],
- "recent": [
+  },
   {
    "id": 34459,
    "source": "PlayStation (YouTube)",
@@ -711,9 +748,9 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-08T02:00:06Z",
+  "last_poll_at": "2026-12-08T02:05:14Z",
   "sources_enabled": 112,
-  "sources_ok": 111,
+  "sources_ok": 112,
   "sources_failing": 0,
   "failed": []
  }
