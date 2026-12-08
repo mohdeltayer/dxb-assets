@@ -1,10 +1,33 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-08T18:00:09Z",
- "seq": 1432,
+ "generated_at": "2026-12-08T18:05:23Z",
+ "seq": 1433,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 35585,
+   "source": "PlayStation (YouTube)",
+   "source_kind": "youtube",
+   "title": "The Planet Crafter - Magnetaris DLC Out Now | PS5 Games",
+   "url": "https://www.youtube.com/watch?v=UsLoVDY4yKA",
+   "published": "2026-12-08T18:00Z",
+   "first_seen": "2026-12-08T18:05:15Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i2.ytimg.com/vi/UsLoVDY4yKA/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=UsLoVDY4yKA"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1433
+  }
+ ],
+ "recent": [
   {
    "id": 35574,
    "source": "Xbox Wire",
@@ -25,9 +48,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1432
-  }
- ],
- "recent": [
+  },
   {
    "id": 35563,
    "source": "Marvel Entertainment (YouTube)",
@@ -1049,28 +1070,16 @@
    "media": [],
    "breaking_source": true,
    "breaking_seq": 1367
-  },
-  {
-   "id": 34106,
-   "source": "PlayStation Blog",
-   "source_kind": "official",
-   "title": "PlayStation Store: November 2026’s top downloads",
-   "url": "https://blog.playstation.com/2026/12/07/playstation-store-november-2026s-top-downloads/",
-   "published": "2026-12-07T18:00Z",
-   "first_seen": "2026-12-07T18:05:04Z",
-   "media": [],
-   "breaking_source": true,
-   "breaking_seq": 1366
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-08T18:00:05Z",
+  "last_poll_at": "2026-12-08T18:05:15Z",
   "sources_enabled": 112,
   "sources_ok": 111,
   "sources_failing": 1,
   "failed": [
-   "Manga Productions (ValueError: no items found, page changed?, 2x)"
+   "Manga Productions (ValueError: no items found, page changed?, 3x)"
   ]
  }
 }
