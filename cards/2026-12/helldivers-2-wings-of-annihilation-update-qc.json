@@ -92,8 +92,8 @@
    "why": "audio split not applied (music stem not clean (leftover 5.9% > 5.0%)) on a trailer track under 14 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or "
   }
  ],
- "job_to_pass_min": 11.7,
- "at": "2026-12-08T15:27:48Z",
+ "job_to_pass_min": 30.3,
+ "at": "2026-12-08T15:53:17Z",
  "findings": [],
  "notes": [
   "first frame: shot 0 helldivers-2-essential-warbond-dec-8-ps-blog-launch-trailer-us-en.mp4 starts at 0.0 s, the video at 2.02 s; its first 2.02 s are lost",
@@ -112,7 +112,7 @@
   "first frame: shot 13 helldivers-2-essential-warbond-dec-8-ps-blog-launch-trailer-us-en.mp4 starts at 0.0 s, the video at 2.02 s; its first 2.02 s are lost",
   "first frame: shot 14 helldivers-2-essential-warbond-dec-8-ps-blog-launch-trailer-us-en.mp4 starts at 0.0 s, the video at 2.02 s; its first 2.02 s are lost",
   "length 30.8 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
-  "render_job: audio split: not applied, audio as rendered; reason music stem not clean (leftover 5.9% > 5.0%); music_pct 28.1; leak_pct 5.9; cache {'hit': 0, 'miss': 6}; separate_secs 13.3; secs 19.4",
+  "render_job: audio split: not applied, audio as rendered; reason music stem not clean (leftover 5.9% > 5.0%); music_pct 28.1; leak_pct 5.9; cache {'hit': 6, 'miss': 0}; separate_secs 3.1; secs 4.1",
   "render_job: audio split fallback: our bed (audio split not applied (music stem not clean (leftover 5.9% > 5.0%)) on a trailer track under 14 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or our bed.); bed:launch",
   "render_job: lifeless: {\"score\": 37.0, \"still_share\": 0.29, \"longest_still\": 2.6, \"cuts_per_10s\": 0.32, \"held_under_text\": 0.0, \"secs\": 31.7, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
  ],
@@ -293,11 +293,11 @@
  "person_shown": "n/a",
  "sound": "bed:launch (trailer sound refused: music stem not clean (leftover 5.9% > 5.0%))",
  "shot_read": {
-  "secs": 72.7,
+  "secs": 0.0,
   "files": {
    "helldivers-2-essential-warbond-dec-8-ps-blog-launch-trailer-us-en.mp4": {
-    "secs": 43.2,
-    "cached": false,
+    "secs": 0.0,
+    "cached": true,
     "stages": {
      "decode": 21.1,
      "autofocus": 39.3,
@@ -308,8 +308,8 @@
     "incomplete": null
    },
    "helldivers-2-essential-warbond-dec-8-ps-blog-devoid-of-liberty.mp4": {
-    "secs": 13.4,
-    "cached": false,
+    "secs": 0.0,
+    "cached": true,
     "stages": {
      "decode": 4.6,
      "autofocus": 13.2,
@@ -320,8 +320,8 @@
     "incomplete": null
    },
    "helldivers-2-essential-warbond-dec-8-ps-blog-face-the-unknown.mp4": {
-    "secs": 16.1,
-    "cached": false,
+    "secs": 0.0,
+    "cached": true,
     "stages": {
      "decode": 5.4,
      "autofocus": 15.9,
@@ -335,15 +335,14 @@
  },
  "job_path": "jobs/done/helldivers-2-wings-of-annihilation-update.json",
  "stage_minutes": {
-  "queue": 0.03,
-  "setup": 0.27,
-  "fetch": 0.5,
-  "shots": 2.24,
-  "checks": 3.19,
-  "render": 3.71,
-  "after": 1.37,
-  "upload": 0.13,
-  "job": 11.02
+  "queue": 20.28,
+  "setup": 0.22,
+  "fetch": 0.43,
+  "shots": 1.54,
+  "checks": 2.55,
+  "render": 3.48,
+  "after": 1.41,
+  "job": 9.42
  },
  "job_after_autofix": {
   "name": "helldivers-2-wings-of-annihilation-update",
@@ -708,7 +707,7 @@
    ],
    "latest_release": "2024-02-08",
    "actions": [],
-   "secs": 0.6
+   "secs": 0.5
   },
   "stylised": false,
   "showcase_fallback": false
