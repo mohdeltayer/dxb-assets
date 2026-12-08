@@ -1,39 +1,11 @@
-[NULL @ 0x61dc85c83ec0] Invalid NAL unit size (17005 > 11342).
-[NULL @ 0x61dc85c83ec0] missing picture in access unit with size 11346
-[NULL @ 0x61dc868d0a40] Invalid NAL unit size (3567 > 1874).
-[NULL @ 0x61dc868d0a40] missing picture in access unit with size 1878
-[NULL @ 0x61dc8661e380] Invalid NAL unit size (6299 > 2226).
-[NULL @ 0x61dc8661e380] missing picture in access unit with size 2230
+[NULL @ 0x64b65929eec0] Invalid NAL unit size (17005 > 11342).
+[NULL @ 0x64b65929eec0] missing picture in access unit with size 11346
+[NULL @ 0x64b659eeba40] Invalid NAL unit size (3567 > 1874).
+[NULL @ 0x64b659eeba40] missing picture in access unit with size 1878
+[NULL @ 0x64b659c39380] Invalid NAL unit size (6299 > 2226).
+[NULL @ 0x64b659c39380] missing picture in access unit with size 2230
 decode clean: spyro-announce.mp4
 framepick: key art found: 3 (art-aa6fb9075702.jpg, art-3729416ad38b.jpg, art-3a9b352fcbaa.jpg)
 samples: cover crop 0.50: hook place 0, text under the hook [], defects []
-samples: cover crop 0.50: hook place 0, text under the hook [], defects []
-Traceback (most recent call last):
-  File "/home/runner/work/dxb-assets/dxb-assets/templates/samples/framereplay.py", line 156, in run
-    cov, cinfo = F.cover(spec, cover_art, tmp)
-                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/dxb-assets/dxb-assets/templates/samples/frame7dec.py", line 361, in cover
-    return cover_crop(spec, art, tmp)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/dxb-assets/dxb-assets/templates/samples/frame7dec.py", line 411, in cover_crop
-    draw_runs(dl, SAFE_R, ty, runs, fh)
-  File "/home/runner/work/dxb-assets/dxb-assets/templates/samples/frame7dec.py", line 76, in draw_runs
-    raise ValueError('samples: line wider than the safe zone: ' + ' '.join(t for t, _ in runs))
-ValueError: samples: line wider than the safe zone: سيُفتح حجز  Spyro  المسبق
-
-During handling of the above exception, another exception occurred:
-
-Traceback (most recent call last):
-  File "/home/runner/work/dxb-assets/dxb-assets/templates/samples/framereplay.py", line 264, in <module>
-    run(sys.argv[1], sys.argv[2])
-  File "/home/runner/work/dxb-assets/dxb-assets/templates/samples/framereplay.py", line 161, in run
-    cov, cinfo = F.cover(spec, cover_art, tmp)
-                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/dxb-assets/dxb-assets/templates/samples/frame7dec.py", line 361, in cover
-    return cover_crop(spec, art, tmp)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/dxb-assets/dxb-assets/templates/samples/frame7dec.py", line 411, in cover_crop
-    draw_runs(dl, SAFE_R, ty, runs, fh)
-  File "/home/runner/work/dxb-assets/dxb-assets/templates/samples/frame7dec.py", line 76, in draw_runs
-    raise ValueError('samples: line wider than the safe zone: ' + ' '.join(t for t, _ in runs))
-ValueError: samples: line wider than the safe zone: حجز  Spyro  بعد  Game Awards
+samples: the window opens at 28.8 s (bright and clear)
+REPLAY_JSON: {"job": "spyro-realm-beyond-preorders-game-awards-dealabs", "template": "trailer", "secs_render": 49.4, "pill": "تسريب", "hook": "سيُفتح حجز Spyro\nالمسبق بعد\nعرض Game Awards", "rows": [{"icon": "unconfirmed", "label": "الحالة", "value": "[غير مؤكد]"}], "platforms": ["PC", "PS5", "Xbox Series", "Switch 2"], "cards": ["وبحسب التقرير ستصدر اللعبة بنسختين،", "قياسية ورقمية فاخرة", "ولم تؤكد أكتيفيجن الخبر بعد"], "card_lines": 2, "body_secs": 7.6, "shots_secs": 14.0, "window": [80, 370, 920, 516], "cover": {"focus": 0.5, "hook_shift": 0, "defects": []}, "cover_art": "art-aa6fb9075702.jpg", "ground_art": "art-3729416ad38b.jpg", "gave": ["cover: hook re-flowed to fit 84 px: 'سيُفتح حجز Spyro\\nالمسبق بعد\\nعرض Game Awards'"]}

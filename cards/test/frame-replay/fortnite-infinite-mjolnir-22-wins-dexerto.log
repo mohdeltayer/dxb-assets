@@ -1,22 +1,5 @@
 decode clean: fortnite-infinite-mjolnir-22-wins-dexerto-ign.mp4
-framepick: key art found: 0 (none)
-samples: cover crop 0.86: hook place 0, text under the hook [], defects []
-Traceback (most recent call last):
-  File "/home/runner/work/dxb-assets/dxb-assets/templates/samples/framereplay.py", line 169, in run
-    body, w_ = F.body_layer(sp, ground_art)
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/dxb-assets/dxb-assets/templates/samples/frame7dec.py", line 257, in body_layer
-    raise ValueError(f'samples: content {fixed} px and a {WIN_MIN} px window do not fit {room} px; shorten the card')
-ValueError: samples: content 514 px and a 900 px window do not fit 1059 px; shorten the card
-
-During handling of the above exception, another exception occurred:
-
-Traceback (most recent call last):
-  File "/home/runner/work/dxb-assets/dxb-assets/templates/samples/framereplay.py", line 264, in <module>
-    run(sys.argv[1], sys.argv[2])
-  File "/home/runner/work/dxb-assets/dxb-assets/templates/samples/framereplay.py", line 175, in run
-    body, w_ = F.body_layer(sp, ground_art)
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/dxb-assets/dxb-assets/templates/samples/frame7dec.py", line 257, in body_layer
-    raise ValueError(f'samples: content {fixed} px and a {WIN_MIN} px window do not fit {room} px; shorten the card')
-ValueError: samples: content 514 px and a 900 px window do not fit 1059 px; shorten the card
+framepick: key art found: 1 (art-0beb5a85bd43.jpg)
+samples: cover crop 0.00: hook place 160, text under the hook [], defects []
+samples: the window opens at 22.5 s (bright and clear)
+REPLAY_JSON: {"job": "fortnite-infinite-mjolnir-22-wins-dexerto", "template": "trailer", "secs_render": 91.8, "pill": "تقرير", "hook": "سلسلة 22 فوزًا فتحت\nمطرقة ثور في Fortnite", "rows": [{"icon": "date", "label": "الموعد", "value": "[5 ديسمبر]"}, {"icon": "unconfirmed", "label": "الحالة", "value": "[غير مؤكد]"}], "platforms": [], "cards": ["ذكر موقع Dexerto أن", "لاعبين في", "Fortnite Infinite فتحوا", "مطرقة Mjolnir لجميع اللاعبين", "بعد أن حقق فريق 22 فوزًا متتاليًا", "وكانت المطرقة مغلقة على خريطة Barrier Bay", "منذ إطلاق الموسم يوم 5 ديسمبر", "ولم تكشف إيبك غيمز هوية من فتحها"], "card_lines": 2, "body_secs": 20.7, "shots_secs": 32.7, "window": [50, 380, 980, 550], "cover": {"focus": 0.0, "hook_shift": 160, "defects": []}, "cover_art": "art-0beb5a85bd43.jpg", "ground_art": "art-0beb5a85bd43.jpg", "gave": []}

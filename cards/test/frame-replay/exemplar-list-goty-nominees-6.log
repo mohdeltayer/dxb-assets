@@ -1,12 +1,17 @@
+decode clean: tga26-re9.mp4
+decode clean: gta6-launch-master.mp4
+decode clean: tga26-oot.mp4
+decode clean: tga26-007-c.mp4
+decode clean: tga26-control-resonant.mp4
+decode clean: tga26-pbz.mp4
+samples: cover crop 0.35: hook place 500, text under the hook [], defects []
 Traceback (most recent call last):
-  File "/home/runner/work/dxb-assets/dxb-assets/templates/samples/framereplay.py", line 264, in <module>
+  File "/home/runner/work/dxb-assets/dxb-assets/templates/samples/framereplay.py", line 291, in <module>
     run(sys.argv[1], sys.argv[2])
-  File "/home/runner/work/dxb-assets/dxb-assets/templates/samples/framereplay.py", line 132, in run
-    cards = cards_for(job, probe)
-            ^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/dxb-assets/dxb-assets/templates/samples/framereplay.py", line 100, in cards_for
-    ls = card_lines(d, accent(t), fc, width)
-         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/dxb-assets/dxb-assets/templates/samples/framereplay.py", line 87, in card_lines
-    raise ValueError(f'replay: no break keeps every card line on an Arabic word: {text}')
-ValueError: replay: no break keeps every card line on an Arabic word: أعلن حفل ذا غيم أووردز (The Game Awards)
+  File "/home/runner/work/dxb-assets/dxb-assets/templates/samples/framereplay.py", line 199, in run
+    F.body_layer(card_spec(cards[0][1]), ground_art)
+  File "/home/runner/work/dxb-assets/dxb-assets/templates/samples/frame7dec.py", line 283, in body_layer
+    draw_runs(d, SAFE_R - 34, ty, ln, fc)
+  File "/home/runner/work/dxb-assets/dxb-assets/templates/samples/frame7dec.py", line 76, in draw_runs
+    raise ValueError('samples: line wider than the safe zone: ' + ' '.join(t for t, _ in runs))
+ValueError: samples: line wider than the safe zone: أووردز (  The Game Awards  )

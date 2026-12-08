@@ -1,29 +1,11 @@
-[NULL @ 0x5d7f20d0d0c0] Invalid NAL unit size (8162 > 4871).
-[NULL @ 0x5d7f20d0d0c0] missing picture in access unit with size 4875
-[NULL @ 0x5d7f200b9440] Invalid NAL unit size (7061 > 2344).
-[NULL @ 0x5d7f200b9440] missing picture in access unit with size 2348
-[NULL @ 0x5d7f206e4400] Invalid NAL unit size (4284 > 3062).
-[NULL @ 0x5d7f206e4400] missing picture in access unit with size 3066
+[NULL @ 0x5e8f732e0980] Invalid NAL unit size (8162 > 4871).
+[NULL @ 0x5e8f732e0980] missing picture in access unit with size 4875
+[NULL @ 0x5e8f7206c440] Invalid NAL unit size (7061 > 2344).
+[NULL @ 0x5e8f7206c440] missing picture in access unit with size 2348
+[NULL @ 0x5e8f72695f40] Invalid NAL unit size (4284 > 3062).
+[NULL @ 0x5e8f72695f40] missing picture in access unit with size 3066
 decode clean: taskbar-and-dragons-puzzle-and-dragons-steam-dec-23-task-bar-dragons-trailer.mp4
 framepick: key art found: 3 (art-2ab900098876.jpg, art-c7e79ca98a05.jpg, art-0d1fce22db57.jpg)
 samples: cover crop 0.50: hook place 680, text under the hook [], defects []
-samples: cover crop 0.50: hook place 680, text under the hook [], defects []
-Traceback (most recent call last):
-  File "/home/runner/work/dxb-assets/dxb-assets/templates/samples/framereplay.py", line 169, in run
-    body, w_ = F.body_layer(sp, ground_art)
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/dxb-assets/dxb-assets/templates/samples/frame7dec.py", line 257, in body_layer
-    raise ValueError(f'samples: content {fixed} px and a {WIN_MIN} px window do not fit {room} px; shorten the card')
-ValueError: samples: content 580 px and a 900 px window do not fit 1059 px; shorten the card
-
-During handling of the above exception, another exception occurred:
-
-Traceback (most recent call last):
-  File "/home/runner/work/dxb-assets/dxb-assets/templates/samples/framereplay.py", line 264, in <module>
-    run(sys.argv[1], sys.argv[2])
-  File "/home/runner/work/dxb-assets/dxb-assets/templates/samples/framereplay.py", line 175, in run
-    body, w_ = F.body_layer(sp, ground_art)
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/dxb-assets/dxb-assets/templates/samples/frame7dec.py", line 257, in body_layer
-    raise ValueError(f'samples: content {fixed} px and a {WIN_MIN} px window do not fit {room} px; shorten the card')
-ValueError: samples: content 580 px and a 900 px window do not fit 1059 px; shorten the card
+samples: the window opens at 74.1 s (bright and clear)
+REPLAY_JSON: {"job": "taskbar-and-dragons-puzzle-and-dragons-steam-dec-23", "template": "trailer", "secs_render": 66.1, "pill": "عرض جديد", "hook": "لعبة Taskbar مجانية\nعلى ويندوز", "rows": [{"icon": "date", "label": "الموعد", "value": "[23 ديسمبر]"}, {"icon": "price", "label": "السعر", "value": "[مجاني]"}], "platforms": ["PC"], "cards": ["أعلنت الشركة لعبة", "Taskbar & Dragons،", "وهي لعبة جانبية من", "سلسلة Puzzle & Dragons،", "وهي أول لعبة من", "السلسلة تصدر على ويندوز", "تعيش اللعبة في شريط المهام وتخوض المعارك", "دفاعًا عن الشاشة تلقائيًا بينما تعمل على جهازك", "وستبدأ مرحلة الوصول المبكر", "على Steam في 23 ديسمبر،", "واللعبة مجانية مع مشتريات داخلية"], "card_lines": 2, "body_secs": 27.7, "shots_secs": 35.3, "window": [80, 370, 920, 516], "cover": {"focus": 0.5, "hook_shift": 680, "defects": []}, "cover_art": "art-2ab900098876.jpg", "ground_art": "art-c7e79ca98a05.jpg", "gave": ["cover: hook_short re-flowed to fit 84 px: 'لعبة Taskbar مجانية\\nعلى ويندوز'"]}
