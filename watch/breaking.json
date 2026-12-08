@@ -1,10 +1,91 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-08T13:00:20Z",
- "seq": 1412,
+ "generated_at": "2026-12-08T13:10:19Z",
+ "seq": 1413,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 35245,
+   "source": "PlayStation Blog",
+   "source_kind": "official",
+   "title": "Invasion of the Automatons in Helldivers 2’s Wings of Annihilation Major Update, out now",
+   "url": "https://blog.playstation.com/2026/12/08/invasion-of-the-automatons-in-helldivers-2s-wings-of-annihilation-major-update-out-now/",
+   "published": "2026-12-08T13:01Z",
+   "first_seen": "2026-12-08T13:10:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://blog.playstation.com/content/themes/playstation-2018/images/placeholder.svg"
+    },
+    {
+     "type": "image",
+     "url": "https://live.staticflickr.com/65535/55694709011_ac4acd2a5b_4k.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://live.staticflickr.com/65535/55694818458_16986eeb90_4k.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://live.staticflickr.com/65535/55694708981_234c47698d_4k.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://live.staticflickr.com/65535/55694818448_9b2172baad_4k.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://live.staticflickr.com/65535/55694881699_d852baafbe_4k.jpg"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1413
+  },
+  {
+   "id": 35247,
+   "source": "PlayStation (YouTube)",
+   "source_kind": "youtube",
+   "title": "Helldivers 2 x Dune Legendary Warbond | PS5 & PC Games",
+   "url": "https://www.youtube.com/watch?v=CBOPO-C3wbE",
+   "published": "2026-12-08T13:00Z",
+   "first_seen": "2026-12-08T13:10:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i4.ytimg.com/vi/CBOPO-C3wbE/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=CBOPO-C3wbE"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1413
+  },
+  {
+   "id": 35248,
+   "source": "Xbox (YouTube)",
+   "source_kind": "youtube",
+   "title": "Teardown Rally Launch Trailer",
+   "url": "https://www.youtube.com/watch?v=m_3NKyC1CFc",
+   "published": "2026-12-08T13:00Z",
+   "first_seen": "2026-12-08T13:10:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i2.ytimg.com/vi/m_3NKyC1CFc/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=m_3NKyC1CFc"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1413
+  }
+ ],
+ "recent": [
   {
    "id": 35191,
    "source": "Xbox Wire",
@@ -41,9 +122,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1412
-  }
- ],
- "recent": [
+  },
   {
    "id": 35103,
    "source": "PlayStation (YouTube)",
@@ -805,7 +884,7 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-08T13:00:14Z",
+  "last_poll_at": "2026-12-08T13:10:14Z",
   "sources_enabled": 112,
   "sources_ok": 111,
   "sources_failing": 0,
