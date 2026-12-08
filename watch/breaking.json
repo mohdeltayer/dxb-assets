@@ -1,10 +1,33 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-08T18:35:19Z",
- "seq": 1436,
+ "generated_at": "2026-12-08T18:40:08Z",
+ "seq": 1437,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 35639,
+   "source": "Xbox (YouTube)",
+   "source_kind": "youtube",
+   "title": "The Falconeer: Revolution Remaster - Launch Trailer | XBOX",
+   "url": "https://www.youtube.com/watch?v=4_kpXJJolk4",
+   "published": "2026-12-08T18:27Z",
+   "first_seen": "2026-12-08T18:40:05Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i1.ytimg.com/vi/4_kpXJJolk4/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=4_kpXJJolk4"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1437
+  }
+ ],
+ "recent": [
   {
    "id": 35630,
    "source": "Marvel Entertainment (YouTube)",
@@ -21,9 +44,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1436
-  }
- ],
- "recent": [
+  },
   {
    "id": 35590,
    "source": "Marvel Entertainment (YouTube)",
@@ -1121,7 +1142,7 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-08T18:35:11Z",
+  "last_poll_at": "2026-12-08T18:40:05Z",
   "sources_enabled": 112,
   "sources_ok": 111,
   "sources_failing": 1,
