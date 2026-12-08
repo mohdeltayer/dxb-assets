@@ -1,10 +1,50 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-08T17:00:15Z",
- "seq": 1426,
+ "generated_at": "2026-12-08T17:10:19Z",
+ "seq": 1427,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 35512,
+   "source": "PlayStation (YouTube)",
+   "source_kind": "youtube",
+   "title": "Ancestors: The Humankind Odyssey - Launch Trailer | PS5 Games",
+   "url": "https://www.youtube.com/watch?v=UPXLXUyNa3w",
+   "published": "2026-12-08T17:00Z",
+   "first_seen": "2026-12-08T17:10:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i2.ytimg.com/vi/UPXLXUyNa3w/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=UPXLXUyNa3w"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1427
+  },
+  {
+   "id": 35513,
+   "source": "Marvel Entertainment (YouTube)",
+   "source_kind": "youtube",
+   "title": "Spidey's the scariest when he's not quipping...",
+   "url": "https://www.youtube.com/shorts/yIJ-mnh8JrQ",
+   "published": "2026-12-08T17:00Z",
+   "first_seen": "2026-12-08T17:10:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i2.ytimg.com/vi/yIJ-mnh8JrQ/hqdefault.jpg"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1427
+  }
+ ],
+ "recent": [
   {
    "id": 35394,
    "source": "Bungie",
@@ -16,9 +56,7 @@
    "media": [],
    "breaking_source": true,
    "breaking_seq": 1426
-  }
- ],
- "recent": [
+  },
   {
    "id": 35393,
    "source": "PlayStation (YouTube)",
@@ -1031,10 +1069,12 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-08T17:00:15Z",
+  "last_poll_at": "2026-12-08T17:10:14Z",
   "sources_enabled": 112,
-  "sources_ok": 111,
-  "sources_failing": 0,
-  "failed": []
+  "sources_ok": 110,
+  "sources_failing": 1,
+  "failed": [
+   "Manga Productions (ValueError: no items found, page changed?, 2x)"
+  ]
  }
 }
