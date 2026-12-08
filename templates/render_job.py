@@ -2772,6 +2772,11 @@ def famitsu(job, draft=False):
         DC.check(video, [w for w in job.get('block_ok', []) if len(w) == 3])
         DC.dense_strip(video, base + '-dense.jpg')
         reel.strip(video, base + '-strip.jpg')
+        try:                                    # step 2, quality: a label for Publer (Mohammad, 8 Dec 2026; 30 s at
+            import quality as QY_               # most, never a stop: past the limit the Reel goes ahead qc:skipped)
+            QY_.run(job, video, base, C.U)
+        except Exception as e:                  # noqa: BLE001
+            print(f'quality: skipped ({type(e).__name__}: {e})', flush=True)
         reel.shotsheet([(r['shot'][0], None, 2.0, tuple(r['shot'][1])) for r in job['rows']], base + '-sheet.jpg')
     print(f"render_job: {job['name']} (famitsu) done in {time.time() - t0:.0f} s: {video}", flush=True)
     return video
@@ -3120,6 +3125,11 @@ def breaking(job, draft=False):
         DC.check(video, [])                    # decode errors and the blocky-smear flag on the Reel that ships
         DC.dense_strip(video, base + '-dense.jpg')
         reel.strip(video, base + '-strip.jpg')
+        try:                                    # step 2, quality: a label for Publer (Mohammad, 8 Dec 2026; 30 s at
+            import quality as QY_               # most, never a stop: past the limit the Reel goes ahead qc:skipped)
+            QY_.run(job, video, base, C.U)
+        except Exception as e:                  # noqa: BLE001
+            print(f'quality: skipped ({type(e).__name__}: {e})', flush=True)
         BK.sheet(job, base + '-sheet.jpg')
     print(f"render_job: {job['name']} done in {time.time() - t0:.0f} s (fetch {fetched:.0f} s): {video}", flush=True)
     return video
@@ -3239,6 +3249,12 @@ def run(job, draft=False):
         print('render_job: voice master: shots, captions and the fact row are placed as written; nothing moves them', flush=True)
     if SG_.soft(job) and job.get('kind') not in ('breaking', 'famitsu') and not VM:
         SG_.guarded('game footage', game_footage, job)   # each game named gets its own footage (4 Dec 2026, point 4)
+    if not draft and job.get('kind') not in ('breaking', 'famitsu') and not VM:
+        try:                                    # step 1, freshness: dates, newest official assets, the item's own art
+            import freshness as FR_             # (Mohammad, 8 Dec 2026; 2 minutes at most, never a stop)
+            FR_.run(job, C.U)
+        except Exception as e:                  # noqa: BLE001
+            SG_.warn('freshness', f'{type(e).__name__}: {e}')
     for item in job.get('footage', []):
         fetch(item)
     if (job.get('voice_master') or {}).get('pending'):   # the take is on disk: captions and shots timed from it
@@ -3417,6 +3433,11 @@ def run(job, draft=False):
             looks.record(job, style or reel.pick_style(out))
         DC.dense_strip(video, base + '-dense.jpg')
         reel.strip(video, base + '-strip.jpg')
+        try:                                    # step 2, quality: a label for Publer (Mohammad, 8 Dec 2026; 30 s at
+            import quality as QY_               # most, never a stop: past the limit the Reel goes ahead qc:skipped)
+            QY_.run(job, video, base, C.U)
+        except Exception as e:                  # noqa: BLE001
+            print(f'quality: skipped ({type(e).__name__}: {e})', flush=True)
         try:                                    # rule 5 (3 Dec 2026): every chosen frame as cropped, beside the Reel
             import framepick as FP
             if FP.ENTRIES:

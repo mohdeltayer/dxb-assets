@@ -553,6 +553,12 @@ def labels_for(job, story, qc):
         base = re.sub(r'-reel-v\d+\.mp4$', '', os.path.basename(str(job.get('out') or '')))
         if base:
             out.append(f'story:{base}')         # an older story without the date keeps its old label
+    try:                                        # step 2's label: qc:ok, qc:check or qc:skipped (Mohammad, 8 Dec 2026)
+        import quality as QY
+        stem = re.sub(r'-reel-v\d+\.mp4$', '', str(job.get('out') or ''))
+        out.append(QY.label_for(os.path.join(REPO, stem)) if stem else 'qc:skipped')
+    except Exception:                           # noqa: BLE001
+        out.append('qc:skipped')
     return out
 
 

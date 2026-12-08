@@ -834,6 +834,32 @@ def split_cover(job, games, picks, cands, mask, box, upath, tmp, place, rank, se
 
 
 HOOK_HALF = 0.56        # the hook block ends in the upper half of the frame (7 Dec 2026, 2)
+MAX_ENLARGE = 1.5       # a cover picture is never enlarged past 1.5x (Mohammad, 8 Dec 2026): above it, whole and smaller
+SCALES, WHOLE = {}, set()
+
+
+def whole_art(im, out):
+    """The art whole, at most 1.5x, in a rounded frame on its own blurred and dimmed copy, in the lower part of the cover
+    so the hook and chips sit above it on the blur (Mohammad, 8 Dec 2026; the frame samples' whole-art cover)."""
+    from PIL import Image, ImageDraw, ImageFilter, ImageEnhance
+    iw, ih = im.size
+    k = max(W / iw, H / ih)
+    bg = im.resize((max(W, round(iw * k)) + 1, max(H, round(ih * k)) + 1), Image.BILINEAR)
+    l, t = (bg.width - W) // 2, (bg.height - H) // 2
+    bg = ImageEnhance.Brightness(bg.crop((l, t, l + W, t + H)).filter(ImageFilter.GaussianBlur(36))).enhance(0.55)
+    s = min(MAX_ENLARGE, 1000 / iw, 1050 / ih)
+    fw, fh = round(iw * s), round(ih * s)
+    fg = im.resize((fw, fh), Image.LANCZOS)
+    m = Image.new('L', (fw, fh), 0)
+    ImageDraw.Draw(m).rounded_rectangle((0, 0, fw - 1, fh - 1), 34, fill=255)
+    x, y = (W - fw) // 2, max(760, H - 380 - fh)
+    sh = Image.new('L', (W, H), 0)
+    ImageDraw.Draw(sh).rounded_rectangle((x - 6, y + 4, x + fw + 6, y + fh + 14), 40, fill=150)
+    bg.paste((0, 0, 0), (0, 0), sh.filter(ImageFilter.GaussianBlur(16)))
+    bg.paste(fg, (x, y), m)
+    bg.save(out)
+
+
 KEYART_HOLD = 1.0       # the key art cover holds about a second, then cuts into the trailer (Mohammad, 7 Dec 2026, 3)
 STEAM_SEARCH = 'https://store.steampowered.com/api/storesearch/?term={q}&l=english&cc=US'
 _STEAM = {}
@@ -1206,6 +1232,8 @@ def designed_cover(job, upath, box, tmp, ground=None, logo=None):
 def build(job, upath, video, resolved=None):
     """Join the opening card ahead of the finished Reel `video` (in place). Returns a note for the log."""
     import reel
+    SCALES.clear()
+    WHOLE.clear()
     opt = job['opener'] if isinstance(job.get('opener'), dict) else {}
     secs = float(opt.get('secs') or SECS)
     shots = [list(s) for s in (resolved or job.get('shots') or []) if isinstance(s, (list, tuple)) and len(s) > 2
@@ -1311,6 +1339,12 @@ def build(job, upath, video, resolved=None):
             im_ = Image.open(src).convert('RGB')
             iw_, ih_ = im_.size
             k_ = max(W / iw_, H / ih_)
+            SCALES[n_] = round(k_, 2)               # the enlargement, read by the quality step (Mohammad, 8 Dec 2026)
+            if n_ >= 200 and k_ > MAX_ENLARGE:      # key art that would be stretched past 1.5x is shown whole and
+                whole_art(im_, fr_)                 # smaller in its own frame on its blurred copy (8 Dec 2026)
+                SCALES[n_] = round(min(MAX_ENLARGE, 1000 / iw_, 1050 / ih_), 2)
+                WHOLE.add(n_)
+                return fr_
             im_ = im_.resize((max(W, round(iw_ * k_)), max(H, round(ih_ * k_))), Image.LANCZOS)
             x_, y_ = round((im_.width - W) * focus), round((im_.height - H) * 0.3)
             im_.crop((x_, y_, x_ + W, y_ + H)).save(fr_)
@@ -1319,6 +1353,8 @@ def build(job, upath, video, resolved=None):
         def clear_of(src, focus, mask_):            # the judge on the same crop with our text moved down by s px
             iw_, ih_ = Image.open(src).size
             k_ = max(W / iw_, H / ih_)
+            if k_ > MAX_ENLARGE:                    # shown whole below the hook (whole_art): only blur under our text
+                return lambda s: True
             sw, shh = max(W, round(iw_ * k_)), max(H, round(ih_ * k_))
             x_, y_ = round((sw - W) * focus), round((shh - H) * 0.3)
             win_ = (x_ / sw, y_ / shh, (x_ + W) / sw, (y_ + H) / shh)
@@ -1332,6 +1368,8 @@ def build(job, upath, video, resolved=None):
         def art_logos(src, focus):                  # the words read on the art itself, in the crop's coordinates
             iw_, ih_ = Image.open(src).size
             k_ = max(W / iw_, H / ih_)
+            if k_ > MAX_ENLARGE:                    # shown whole below the hook (whole_art): only blur under our text
+                return lambda s: True
             sw, shh = max(W, round(iw_ * k_)), max(H, round(ih_ * k_))
             x_, y_ = round((sw - W) * focus), round((shh - H) * 0.3)
             out_ = []
@@ -1487,6 +1525,10 @@ def build(job, upath, video, resolved=None):
             if alt:
                 n, sh, focus, mean, spread, v, full, ww = max(alt, key=rank)
                 split, ka_pick = (split if n == 300 else None), (ka_pick if ka_pick and n == ka_pick[0] else None)
+        job['cover_scale'] = SCALES.get(n)          # the cover's enlargement (quality step, 8 Dec 2026)
+        if n in WHOLE:
+            job['cover_whole'] = True
+            print(f'opener: key art shown whole in its own frame (enlargement capped at {SCALES.get(n)}x)', flush=True)
         job['cover_source'] = ('split' if split else 'designed (logo on a dimmed picture)' if n == 299 else
                                'key art' if n >= 200 else 'passing frame' if v['ok'] else 'best frame (fails the rules)')
         if job['cover_source'] == 'best frame (fails the rules)':
