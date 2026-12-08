@@ -13,11 +13,19 @@
   },
   {
    "stage": "frames",
+   "detail": "shot 1: gta6-launch-master.mp4 at 36.55 s: soft or blurred (3.9); no clean moment among 4 candidates, kept"
+  },
+  {
+   "stage": "frames",
    "detail": "shot 2: gta6-launch-master.mp4 at 39.1 s: soft or blurred (3.5); no clean moment among 4 candidates, kept"
   },
   {
    "stage": "frames",
    "detail": "shot 4: gta6-launch-master.mp4 at 50.3 s: soft or blurred (2.5); soft or blurred (2.7); no clean moment among 4 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 6: gta6-launch-master.mp4 at 76.07 s: soft or blurred (1.4); no clean moment among 4 candidates, kept"
   },
   {
    "stage": "headline",
@@ -33,7 +41,7 @@
   },
   {
    "stage": "smear",
-   "detail": "ValueError: /home/runner/actions-runner/_work/dxb-assets/dxb-assets/cards/2026-12/gta-vi-xbox-cloud-samsung-smart-tvs-reel-v1.mp4: blocky smear at 0.33 to 0.73 s (peak 25.6); look at the frames, then re-fetch the source or pass block_ok=[[t0, t1, reason]]"
+   "detail": "ValueError: /home/runner/actions-runner/_work/dxb-assets/dxb-assets/cards/2026-12/gta-vi-xbox-cloud-samsung-smart-tvs-reel-v1.mp4: blocky smear at 0.33 to 1.00 s (peak 25.6); look at the frames, then re-fetch the source or pass block_ok=[[t0, t1, reason]]"
   },
   {
    "stage": "fill",
@@ -153,7 +161,7 @@
    "kind": "picture",
    "slot": 1,
    "step": "frames",
-   "why": "moved to gta6-launch-master.mp4 at 10.39 s (soft or blurred (3.9))"
+   "why": "kept: soft or blurred (3.9)"
   },
   {
    "kind": "picture",
@@ -171,7 +179,7 @@
    "kind": "picture",
    "slot": 6,
    "step": "frames",
-   "why": "moved to gta6-launch-master.mp4 at 54.01 s (soft or blurred (1.4))"
+   "why": "kept: soft or blurred (1.4)"
   },
   {
    "kind": "hook",
@@ -183,23 +191,35 @@
    "kind": "picture",
    "slot": 0,
    "step": "a",
-   "why": "blocked (title card: Rockstar Games presents): moved to gta6-launch-master.mp4 at 3.61 s (evenly spaced)"
+   "why": "blocked (title card: Rockstar Games presents): moved to gta6-launch-master.mp4 at 10.22 s (evenly spaced)"
+  },
+  {
+   "kind": "picture",
+   "slot": 1,
+   "step": "a",
+   "why": "blocked (couple in a shower; a dancer in a red-lit club): moved to gta6-launch-master.mp4 at 27.22 s (evenly spaced)"
   },
   {
    "kind": "picture",
    "slot": 2,
    "step": "a",
-   "why": "blocked (couple in a shower; a dancer in a red-lit club): moved to gta6-launch-master.mp4 at 27.22 s (evenly spaced)"
+   "why": "blocked (couple in a shower; a dancer in a red-lit club): moved to gta6-launch-master.mp4 at 7.03 s (evenly spaced)"
+  },
+  {
+   "kind": "picture",
+   "slot": 6,
+   "step": "a",
+   "why": "blocked (dancer in a sequin dress; dancers in a club tank): moved to gta6-launch-master.mp4 at 64.08 s (evenly spaced)"
   }
  ],
- "job_to_pass_min": 32.0,
- "at": "2026-12-08T19:47:20Z",
+ "job_to_pass_min": 54.2,
+ "at": "2026-12-08T20:17:00Z",
  "findings": [],
  "notes": [
   "length 24.9 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
   "pace: nothing changes for 4.2 s at 4.0, 4.1 s at 15.9 (change every 4 s)",
-  "render_job: audio split: applied; music_pct 83.1; leak_pct 0.8; cache {'hit': 0, 'miss': 4}; separate_secs 8.4; secs 14.5",
-  "render_job: lifeless: {\"score\": 24.6, \"still_share\": 0.178, \"longest_still\": 1.5, \"cuts_per_10s\": 0.78, \"held_under_text\": 0.0, \"secs\": 25.8, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}",
+  "render_job: audio split: applied; music_pct 95.3; leak_pct 0.0; cache {'hit': 0, 'miss': 4}; separate_secs 12.4; secs 20.7",
+  "render_job: lifeless: {\"score\": 26.2, \"still_share\": 0.163, \"longest_still\": 1.5, \"cuts_per_10s\": 0.39, \"held_under_text\": 0.0, \"secs\": 25.8, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}",
   "estimate: headline: 30 characters on one line with a Latin name: about 22 fit; cut or rebreak (estimate; the server font check is final)"
  ],
  "autofixed": [
@@ -252,15 +272,14 @@
  },
  "job_path": "jobs/done/gta-vi-xbox-cloud-samsung-smart-tvs.json",
  "stage_minutes": {
-  "queue": 22.58,
+  "queue": 44.62,
   "setup": 0.22,
-  "fetch": 0.08,
-  "shots": 3.17,
-  "checks": 1.53,
-  "render": 2.9,
-  "after": 0.83,
-  "upload": 0.07,
-  "job": 8.52
+  "fetch": 0.09,
+  "shots": 3.16,
+  "checks": 1.32,
+  "render": 3.26,
+  "after": 0.85,
+  "job": 8.7
  },
  "job_after_autofix": {
   "name": "gta-vi-xbox-cloud-samsung-smart-tvs",
