@@ -315,6 +315,12 @@ story:2026-12-06-overwatch-hudson-gameplay-trailer-season-6-dec-8 and story:over
 Cover autofixes, never refusals: the key art placed once (split covers for two different games only); the hook only
 where the cover judge finds no face, head or figure under it; the art's own logo blocks the hook. STYLE.md has the detail.
 
+## 4k. Two fast steps on every Reel (Mohammad, 8 Dec 2026)
+Freshness (templates/freshness.py) runs in render_job before footage is fetched, quality (templates/quality.py) after the
+render; both are time-boxed and never stop a Reel. When you schedule by hand, add the Reel's quality label
+(cards/YYYY-MM/<name>-quality.json "label") to the Publer labels and look at the cover; when freshness wrote a
+caption_note, put it in the Instagram caption before the source line. STYLE.md has the detail.
+
 ## 5. Never
 - Clone dxb-assets in full (33 GB), or run `git log --stat`, `-p` or blame (each pulls media blobs).
 - Post without the ledger and Publer check, or past a hold, a deadline answer, or the gate.

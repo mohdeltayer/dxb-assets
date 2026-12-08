@@ -882,3 +882,11 @@ three timing checks had never run on the server, only by hand.
 The cover's key art is placed once (a split cover only for two different games; a repeat or seam is refused as a
 cover); every hook place is confirmed by the cover judge (no face or figure under it, a face counts as the whole head);
 the art's own logo, read on the original art, blocks the hook. Detail: STYLE.md under the same heading.
+
+## Two fast steps on every Reel: freshness and quality (Mohammad, 8 Dec 2026)
+Freshness before building (2 minutes at most): every asset dated; a newer official trailer before footage older than the
+game's latest release; a DLC, update, edition or event story uses the item's own official art, else the game's newest key
+art with the caption saying so. Quality after render (30 s at most): enlargement up to 1.5x (above it the art is shown
+whole and smaller in its own frame), cover sharpness, text 56 to 84 px, at most 3 lines a card, and a small model's look
+when its key is set; output a Publer label qc:ok, qc:check or qc:skipped and a board line per flagged Reel. Neither step
+stops or delays a story. Detail: STYLE.md under the same heading.

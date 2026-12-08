@@ -4336,3 +4336,20 @@ Legends being the same game) and the hook over the alien's face. Autofixes, neve
    their whole block (`opener.art_logos`); the crop keeps the logo whole or out (`opener.logo_safe_focus`).
 4. When no place on a key art is clear, the next key art is tried (Steam portrait, store hero), cropped on the story's
    subject. Replay of the last 10 jobs on 8 Dec: 9 passed, Rayman failed as on main (a still with no url).
+
+## Two fast steps on every Reel: freshness and quality (Mohammad, 8 Dec 2026)
+Neither may stop, skip or delay a story beyond its time limit.
+1. Freshness, before building (templates/freshness.py, 2 minutes at most; measured 0.0 to 0.9 s on the 8 Dec replay).
+   Every asset is dated (Steam upload stamp, a dated URL, "published", Last-Modified) into job["freshness"]. A video older
+   than the game's latest release gives way to a newer official trailer of the same app when one exists. A DLC, update,
+   edition or event story takes that item's own art first, from the story's official pages only (never an outlet's
+   image); without it, the game's newest general key art and the Instagram caption says so («الصورة: صورة رسمية عامة
+   للعبة، لا من المحتوى الجديد.»); the last rung is the game's logo over its own blurred art. A Reel always goes out.
+2. Quality, after render and before scheduling (templates/quality.py, 30 s at most, target 15; measured 1.2 to 2.2 s).
+   Numbers: picture enlargement (ideal none, accepted up to 1.5x; above it the key art is shown whole and smaller in its
+   own frame on its blurred copy, opener.whole_art; wide art takes a 4:5 section, never enlarged), cover sharpness,
+   text size on screen (56 to 84 px, ideal 64, never below 56), lines per card (2, at most 3). The look: a small model
+   (Haiku) reads the cover and two body frames at phone size when ANTHROPIC_API_KEY is set on the runner; until then it
+   reads "not configured". Output only: a Publer label qc:ok, qc:check or qc:skipped (serverpost adds it from
+   <base>-quality.json), newsroom/quality-flags.jsonl, one board line per flagged Reel, the morning digest's flag list.
+   Past 30 seconds or on any error: qc:skipped, and the Reel goes ahead.
