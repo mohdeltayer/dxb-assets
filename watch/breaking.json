@@ -1,10 +1,23 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-08T06:52:10Z",
- "seq": 1399,
+ "generated_at": "2026-12-08T07:00:19Z",
+ "seq": 1400,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 34780,
+   "source": "Nintendo Japan",
+   "source_kind": "official",
+   "title": "『ファイアーエムブレム ヒーローズ』開発チームより、第11部開幕のお知らせ",
+   "url": "https://www.nintendo.com/jp/topics/article/5a2d0043-ddd9-48ef-b3dd-a114a2b67719",
+   "published": "2026-12-08T07:01Z",
+   "first_seen": "2026-12-08T07:00:14Z",
+   "media": [],
+   "breaking_source": true,
+   "breaking_seq": 1400
+  }
+ ],
  "recent": [
   {
    "id": 34462,
@@ -747,7 +760,7 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-08T06:50:14Z",
+  "last_poll_at": "2026-12-08T07:00:14Z",
   "sources_enabled": 112,
   "sources_ok": 112,
   "sources_failing": 0,
