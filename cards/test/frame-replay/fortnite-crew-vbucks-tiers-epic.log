@@ -1,0 +1,33 @@
+decode clean: fortnite-crew-vbucks-tiers-epic-ign.mp4
+framepick: key art found: 0 (none)
+samples: cover crop 0.73: hook place 20, text under the hook [], defects []
+samples: cover crop 0.73: hook place 20, text under the hook [], defects []
+Traceback (most recent call last):
+  File "/home/runner/work/dxb-assets/dxb-assets/templates/samples/framereplay.py", line 156, in run
+    cov, cinfo = F.cover(spec, cover_art, tmp)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/dxb-assets/dxb-assets/templates/samples/frame7dec.py", line 361, in cover
+    return cover_crop(spec, art, tmp)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/dxb-assets/dxb-assets/templates/samples/frame7dec.py", line 411, in cover_crop
+    draw_runs(dl, SAFE_R, ty, runs, fh)
+  File "/home/runner/work/dxb-assets/dxb-assets/templates/samples/frame7dec.py", line 76, in draw_runs
+    raise ValueError('samples: line wider than the safe zone: ' + ' '.join(t for t, _ in runs))
+ValueError: samples: line wider than the safe zone: لعبة  Fortnite Crew  تمنح حتى
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/runner/work/dxb-assets/dxb-assets/templates/samples/framereplay.py", line 264, in <module>
+    run(sys.argv[1], sys.argv[2])
+  File "/home/runner/work/dxb-assets/dxb-assets/templates/samples/framereplay.py", line 161, in run
+    cov, cinfo = F.cover(spec, cover_art, tmp)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/dxb-assets/dxb-assets/templates/samples/frame7dec.py", line 361, in cover
+    return cover_crop(spec, art, tmp)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/dxb-assets/dxb-assets/templates/samples/frame7dec.py", line 411, in cover_crop
+    draw_runs(dl, SAFE_R, ty, runs, fh)
+  File "/home/runner/work/dxb-assets/dxb-assets/templates/samples/frame7dec.py", line 76, in draw_runs
+    raise ValueError('samples: line wider than the safe zone: ' + ' '.join(t for t, _ in runs))
+ValueError: samples: line wider than the safe zone: Fortnite Crew:  حتى  1600

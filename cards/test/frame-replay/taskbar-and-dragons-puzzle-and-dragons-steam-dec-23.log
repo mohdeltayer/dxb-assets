@@ -1,0 +1,29 @@
+[NULL @ 0x5d7f20d0d0c0] Invalid NAL unit size (8162 > 4871).
+[NULL @ 0x5d7f20d0d0c0] missing picture in access unit with size 4875
+[NULL @ 0x5d7f200b9440] Invalid NAL unit size (7061 > 2344).
+[NULL @ 0x5d7f200b9440] missing picture in access unit with size 2348
+[NULL @ 0x5d7f206e4400] Invalid NAL unit size (4284 > 3062).
+[NULL @ 0x5d7f206e4400] missing picture in access unit with size 3066
+decode clean: taskbar-and-dragons-puzzle-and-dragons-steam-dec-23-task-bar-dragons-trailer.mp4
+framepick: key art found: 3 (art-2ab900098876.jpg, art-c7e79ca98a05.jpg, art-0d1fce22db57.jpg)
+samples: cover crop 0.50: hook place 680, text under the hook [], defects []
+samples: cover crop 0.50: hook place 680, text under the hook [], defects []
+Traceback (most recent call last):
+  File "/home/runner/work/dxb-assets/dxb-assets/templates/samples/framereplay.py", line 169, in run
+    body, w_ = F.body_layer(sp, ground_art)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/dxb-assets/dxb-assets/templates/samples/frame7dec.py", line 257, in body_layer
+    raise ValueError(f'samples: content {fixed} px and a {WIN_MIN} px window do not fit {room} px; shorten the card')
+ValueError: samples: content 580 px and a 900 px window do not fit 1059 px; shorten the card
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/runner/work/dxb-assets/dxb-assets/templates/samples/framereplay.py", line 264, in <module>
+    run(sys.argv[1], sys.argv[2])
+  File "/home/runner/work/dxb-assets/dxb-assets/templates/samples/framereplay.py", line 175, in run
+    body, w_ = F.body_layer(sp, ground_art)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/dxb-assets/dxb-assets/templates/samples/frame7dec.py", line 257, in body_layer
+    raise ValueError(f'samples: content {fixed} px and a {WIN_MIN} px window do not fit {room} px; shorten the card')
+ValueError: samples: content 580 px and a 900 px window do not fit 1059 px; shorten the card

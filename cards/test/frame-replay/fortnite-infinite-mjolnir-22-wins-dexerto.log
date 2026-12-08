@@ -1,0 +1,22 @@
+decode clean: fortnite-infinite-mjolnir-22-wins-dexerto-ign.mp4
+framepick: key art found: 0 (none)
+samples: cover crop 0.86: hook place 0, text under the hook [], defects []
+Traceback (most recent call last):
+  File "/home/runner/work/dxb-assets/dxb-assets/templates/samples/framereplay.py", line 169, in run
+    body, w_ = F.body_layer(sp, ground_art)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/dxb-assets/dxb-assets/templates/samples/frame7dec.py", line 257, in body_layer
+    raise ValueError(f'samples: content {fixed} px and a {WIN_MIN} px window do not fit {room} px; shorten the card')
+ValueError: samples: content 514 px and a 900 px window do not fit 1059 px; shorten the card
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/runner/work/dxb-assets/dxb-assets/templates/samples/framereplay.py", line 264, in <module>
+    run(sys.argv[1], sys.argv[2])
+  File "/home/runner/work/dxb-assets/dxb-assets/templates/samples/framereplay.py", line 175, in run
+    body, w_ = F.body_layer(sp, ground_art)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/dxb-assets/dxb-assets/templates/samples/frame7dec.py", line 257, in body_layer
+    raise ValueError(f'samples: content {fixed} px and a {WIN_MIN} px window do not fit {room} px; shorten the card')
+ValueError: samples: content 514 px and a 900 px window do not fit 1059 px; shorten the card
