@@ -1,10 +1,33 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-08T19:25:10Z",
- "seq": 1442,
+ "generated_at": "2026-12-08T19:30:05Z",
+ "seq": 1443,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 35697,
+   "source": "PlayStation (YouTube)",
+   "source_kind": "youtube",
+   "title": "Meteora: The Race Against Spacetime - Reveal Trailer | PS5 & PS VR2 Games",
+   "url": "https://www.youtube.com/watch?v=Y4OjZE0AbaA",
+   "published": "2026-12-08T19:15Z",
+   "first_seen": "2026-12-08T19:30:05Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i2.ytimg.com/vi/Y4OjZE0AbaA/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=Y4OjZE0AbaA"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1443
+  }
+ ],
+ "recent": [
   {
    "id": 35696,
    "source": "Xbox (YouTube)",
@@ -25,9 +48,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1442
-  }
- ],
- "recent": [
+  },
   {
    "id": 35678,
    "source": "Marvel Entertainment (YouTube)",
@@ -1159,7 +1180,7 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-08T19:25:05Z",
+  "last_poll_at": "2026-12-08T19:30:05Z",
   "sources_enabled": 112,
   "sources_ok": 111,
   "sources_failing": 1,
