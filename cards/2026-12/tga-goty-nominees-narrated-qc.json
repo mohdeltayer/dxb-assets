@@ -1,0 +1,86 @@
+{
+ "name": "tga-goty-nominees-narrated",
+ "out": "cards/2026-12/tga-goty-nominees-narrated-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "story file missing: newsroom/stories/2026-12-09-tga-goty-nominees-narrated.json"
+  },
+  {
+   "stage": "build gate",
+   "detail": "cover: the first shot tga-logo-a.png is a logo plate; open on footage, key art or a trailer frame"
+  },
+  {
+   "stage": "build gate",
+   "detail": "reel_check missing: fill newsroom/reel-check.md into the job as \"reel_check\""
+  },
+  {
+   "stage": "reading",
+   "detail": "lines too fast to read; add related footage or move the line:\n  \"تتنافس على لقب لعبة العام…\" 1.9s of 2.3s\n  \"في The Game Awards: GTA VI،…\" 1.3s of 2.4s\n  \"و 007 First Light،…\" 1.1s of 2.2s\n  \"و Control Resonant،…\" 1.1s of 2.2s\n  \"و Phantom Blade Zero،…\" 1.4s of 2.2s\n  \"يُعلن الفائز فجر الجمعة…\" 3.0s of 3.4s"
+  },
+  {
+   "stage": "fill",
+   "detail": "ValueError: an empty band in the finished Reel (no empty band at any second, Mohammad 8 Nov 2026): 0.05 s: 396 px of empty band from y 1052; 1.49 s: 304 px of empty band from y 1052; 3.83 s: 248 px of empty band from y 1120; 8.97 s: 204 px of empty band from y 1164; 15.42 s: 220 px of empty band from y 1076. Keep the headline in the top band and a line in the bottom band at every second (showcase layout), or fill the frame cropped to the subject."
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 5,
+   "step": "a",
+   "why": "tga26-control-resonant.mp4: shot ended before the first video frame (1.02 s); moved to 1.07 s"
+  },
+  {
+   "kind": "picture",
+   "slot": 2,
+   "step": "a",
+   "why": "blocked (couple in a shower; a dancer in a red-lit club): moved to gta6-launch-master.mp4 at 41.37 s (evenly spaced)"
+  },
+  {
+   "kind": "picture",
+   "slot": 9,
+   "step": "a",
+   "why": "blocked (two women in costume on a club stage): moved to gta6-launch-master.mp4 at 61.35 s (evenly spaced)"
+  }
+ ],
+ "job_to_pass_min": 9.3,
+ "at": "2026-12-08T16:15:28Z",
+ "findings": [],
+ "notes": [
+  "first frame: shot 6 tga26-pbz.mp4 starts at 0.0 s, the video at 0.45 s; its first 0.45 s are lost",
+  "length 21.6 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "source quality: tga26-oot.mp4: low bitrate 2.8 Mbps (floor 3.0 Mbps for 1280x720 at 30 fps) (lowbit)",
+  "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
+  "render_job: lifeless: {\"score\": 29.0, \"still_share\": 0.353, \"longest_still\": 2.9, \"cuts_per_10s\": 2.33, \"held_under_text\": 0.0, \"secs\": 21.5, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+ ],
+ "autofixed": [],
+ "job_sha": "24be893ee235f0164b686e39f07e4e46578ac136",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 720,
+  "max_zoom": 2.67,
+  "lowbit_shots": 2
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/tga-goty-nominees-narrated-look-1.jpg",
+  "cards/2026-12/tga-goty-nominees-narrated-look-2.jpg",
+  "cards/2026-12/tga-goty-nominees-narrated-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:neon (six games from six trailers: one game's music under all six would favour it; the house bed sits under the voice)",
+ "shot_read": null,
+ "job_path": "jobs/done/tga-goty-nominees-narrated.json",
+ "stage_minutes": {
+  "queue": 2.68,
+  "setup": 0.13,
+  "fetch": 1.57,
+  "shots": 0.33,
+  "checks": 0.26,
+  "render": 2.96,
+  "after": 0.81,
+  "job": 5.93
+ }
+}
