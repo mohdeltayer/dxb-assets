@@ -281,7 +281,12 @@ def main(argv):
         jp, take = argv[1], argv[2]
         job = json.load(open(jp, encoding='utf-8'))
         print(expand(job, take))
-        json.dump(job, open(jp, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+        for a, b, p in job.get('captions') or []:
+            print(f'  {a:6.2f} {b:6.2f}  {p.splitlines()[0]}')
+        if '--write' in argv[3:]:   # a preview by default: the server places captions it finds in the job as written,
+            json.dump(job, open(jp, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)   # so a written preview
+        else:                                                                                # freezes its timing
+            print('narrate: preview only; the job file is unchanged (--write to keep it)')  # (8 Dec 2026)
         return 0
     print(__doc__)
     return 2
