@@ -1,10 +1,50 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-08T20:05:18Z",
- "seq": 1447,
+ "generated_at": "2026-12-08T20:15:09Z",
+ "seq": 1448,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 35701,
+   "source": "Nintendo of America (YouTube)",
+   "source_kind": "youtube",
+   "title": "Supermarket - Tidy Up! – Launch Trailer – Nintendo Switch",
+   "url": "https://www.youtube.com/watch?v=sy-9Lz1q420",
+   "published": "2026-12-08T20:00Z",
+   "first_seen": "2026-12-08T20:15:05Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i4.ytimg.com/vi/sy-9Lz1q420/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=sy-9Lz1q420"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1448
+  },
+  {
+   "id": 35702,
+   "source": "Marvel Entertainment (YouTube)",
+   "source_kind": "youtube",
+   "title": "Love from ̶L̶o̶n̶d̶o̶n̶ Florence at the UK Fan Event 🫶",
+   "url": "https://www.youtube.com/shorts/sMpr91Mbr6o",
+   "published": "2026-12-08T20:00Z",
+   "first_seen": "2026-12-08T20:15:05Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i4.ytimg.com/vi/sMpr91Mbr6o/hqdefault.jpg"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1448
+  }
+ ],
+ "recent": [
   {
    "id": 35700,
    "source": "PlayStation Blog",
@@ -37,9 +77,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1447
-  }
- ],
- "recent": [
+  },
   {
    "id": 35699,
    "source": "Xbox Wire",
@@ -1183,28 +1221,11 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1377
-  },
-  {
-   "id": 34254,
-   "source": "Nintendo of America (YouTube)",
-   "source_kind": "youtube",
-   "title": "The Eldin region, piping-hot peaks inhabited by the Gorons. 🌋",
-   "url": "https://www.youtube.com/shorts/00OsuP1Xv6k",
-   "published": "2026-12-07T20:00Z",
-   "first_seen": "2026-12-07T20:15:05Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i1.ytimg.com/vi/00OsuP1Xv6k/hqdefault.jpg"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1375
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-08T20:05:14Z",
+  "last_poll_at": "2026-12-08T20:15:05Z",
   "sources_enabled": 112,
   "sources_ok": 111,
   "sources_failing": 1,
