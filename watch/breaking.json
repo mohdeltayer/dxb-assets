@@ -1,10 +1,23 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-08T16:52:06Z",
- "seq": 1425,
+ "generated_at": "2026-12-08T17:00:15Z",
+ "seq": 1426,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 35394,
+   "source": "Bungie",
+   "source_kind": "official",
+   "title": "Marathon Update 1.3.0",
+   "url": "https://www.bungie.net/7/en/News/Article/marathon_update_1_3_0",
+   "published": "2026-12-08T17:00Z",
+   "first_seen": "2026-12-08T17:00:15Z",
+   "media": [],
+   "breaking_source": true,
+   "breaking_seq": 1426
+  }
+ ],
  "recent": [
   {
    "id": 35393,
@@ -1018,7 +1031,7 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-08T16:50:15Z",
+  "last_poll_at": "2026-12-08T17:00:15Z",
   "sources_enabled": 112,
   "sources_ok": 111,
   "sources_failing": 0,
