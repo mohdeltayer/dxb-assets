@@ -1,11 +1,12 @@
 Traceback (most recent call last):
-  File "/home/runner/work/dxb-assets/dxb-assets/templates/samples/framereplay.py", line 291, in <module>
+  File "/home/runner/work/dxb-assets/dxb-assets/templates/samples/framereplay.py", line 309, in <module>
     run(sys.argv[1], sys.argv[2])
-  File "/home/runner/work/dxb-assets/dxb-assets/templates/samples/framereplay.py", line 161, in run
-    paths[s[0]] = RJ.fetch(items[s[0]])
-                  ^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/dxb-assets/dxb-assets/templates/render_job.py", line 201, in fetch
-    _download(item, dst)
-  File "/home/runner/work/dxb-assets/dxb-assets/templates/render_job.py", line 296, in _download
-    raise ValueError(f"{item['file']}: footage needs steam, url or repo")
-ValueError: rayman-legends-retold-roadmap-ubisoft-newart-0.jpg: footage needs steam, url or repo
+  File "/home/runner/work/dxb-assets/dxb-assets/templates/samples/framereplay.py", line 168, in run
+    cards = cards_for(job, probe)
+            ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/dxb-assets/dxb-assets/templates/samples/framereplay.py", line 134, in cards_for
+    ls = card_lines(d, accent(t), fc, width)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/dxb-assets/dxb-assets/templates/samples/framereplay.py", line 119, in card_lines
+    raise ValueError(f'replay: a name is wider than the card at {F.CARD} px: {t2}')
+ValueError: replay: a name is wider than the card at 76 px: وقد وصل التحديث الأول للعبة بحسب موقع Nintendo Everything

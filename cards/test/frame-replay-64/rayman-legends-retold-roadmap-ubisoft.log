@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/home/runner/work/dxb-assets/dxb-assets/templates/samples/framereplay.py", line 309, in <module>
+    run(sys.argv[1], sys.argv[2])
+  File "/home/runner/work/dxb-assets/dxb-assets/templates/samples/framereplay.py", line 179, in run
+    paths[s[0]] = RJ.fetch(items[s[0]])
+                  ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/dxb-assets/dxb-assets/templates/render_job.py", line 201, in fetch
+    _download(item, dst)
+  File "/home/runner/work/dxb-assets/dxb-assets/templates/render_job.py", line 296, in _download
+    raise ValueError(f"{item['file']}: footage needs steam, url or repo")
+ValueError: rayman-legends-retold-roadmap-ubisoft-newart-0.jpg: footage needs steam, url or repo

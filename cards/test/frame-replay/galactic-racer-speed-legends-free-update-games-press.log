@@ -1,27 +1,16 @@
-[NULL @ 0x5ba7acf58180] Invalid NAL unit size (4117 > 2089).
-[NULL @ 0x5ba7acf58180] missing picture in access unit with size 2093
-[NULL @ 0x5ba7ac308380] Invalid NAL unit size (6248 > 968).
-[NULL @ 0x5ba7ac308380] missing picture in access unit with size 972
-[NULL @ 0x5ba7ac931b00] Invalid NAL unit size (5287 > 2466).
-[NULL @ 0x5ba7ac931b00] missing picture in access unit with size 2470
+[NULL @ 0x55c351b74180] Invalid NAL unit size (4117 > 2089).
+[NULL @ 0x55c351b74180] missing picture in access unit with size 2093
+[NULL @ 0x55c350f24380] Invalid NAL unit size (6248 > 968).
+[NULL @ 0x55c350f24380] missing picture in access unit with size 972
+[NULL @ 0x55c35154db00] Invalid NAL unit size (5287 > 2466).
+[NULL @ 0x55c35154db00] missing picture in access unit with size 2470
 decode clean: speed-legends-early-access-demo-gameplay.mp4
-[NULL @ 0x61a3ff30be40] Invalid NAL unit size (1838 > 364).
-[NULL @ 0x61a3ff30be40] missing picture in access unit with size 368
-[NULL @ 0x61a3ff932400] Invalid NAL unit size (1888 > 512).
-[NULL @ 0x61a3ff932400] missing picture in access unit with size 516
-[NULL @ 0x61a3fff57f40] Invalid NAL unit size (7387 > 7238).
-[NULL @ 0x61a3fff57f40] missing picture in access unit with size 7242
+[NULL @ 0x60c3a912e840] Invalid NAL unit size (1838 > 364).
+[NULL @ 0x60c3a912e840] missing picture in access unit with size 368
+[NULL @ 0x60c3a9d766c0] Invalid NAL unit size (1888 > 512).
+[NULL @ 0x60c3a9d766c0] missing picture in access unit with size 516
+[NULL @ 0x60c3a9a7d800] Invalid NAL unit size (7387 > 7238).
+[NULL @ 0x60c3a9a7d800] missing picture in access unit with size 7242
 decode clean: galactic-racer-speed-legends-free-update-games-press-official-story-trailer.mp4
 framepick: key art found: 6 (art-15d41d0d7eab.jpg, art-259b129fa8c3.jpg, art-c3be95a94f93.jpg, art-2fdb91e7ab78.jpg)
 samples: cover crop 0.00: hook place 700, text under the hook [], defects []
-Traceback (most recent call last):
-  File "/home/runner/work/dxb-assets/dxb-assets/templates/samples/framereplay.py", line 291, in <module>
-    run(sys.argv[1], sys.argv[2])
-  File "/home/runner/work/dxb-assets/dxb-assets/templates/samples/framereplay.py", line 212, in run
-    body, win = F.body_layer(card_spec(ls), ground_art)
-                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/dxb-assets/dxb-assets/templates/samples/frame7dec.py", line 283, in body_layer
-    draw_runs(d, SAFE_R - 34, ty, ln, fc)
-  File "/home/runner/work/dxb-assets/dxb-assets/templates/samples/frame7dec.py", line 76, in draw_runs
-    raise ValueError('samples: line wider than the safe zone: ' + ' '.join(t for t, _ in runs))
-ValueError: samples: line wider than the safe zone: للعبة  Star Wars: Galactic Racer
