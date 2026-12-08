@@ -1,6 +1,6 @@
 {
  "name": "gta-vi-title-update-mission-fixes-rockstar",
- "out": "cards/2026-12/gta-vi-title-update-mission-fixes-rockstar-reel-v1.mp4",
+ "out": "cards/2026-12/gta-vi-title-update-mission-fixes-rockstar-reel-v2.mp4",
  "verdict": "pass",
  "warnings": [
   {
@@ -44,8 +44,12 @@
    "detail": "shot 10: gta6-launch-master.mp4 at 82.75 s: a publisher slate or title card; source text: NOW CAPTURED Gans XBOXSERIES; source text: XBOXSERIES ESRB Bess XBOXSERIES; source text: cal ESRB ESRB [text]; no clean moment among 0 candidates, kept"
   },
   {
+   "stage": "smear",
+   "detail": "ValueError: /home/runner/actions-runner/_work/dxb-assets/dxb-assets/cards/2026-12/gta-vi-title-update-mission-fixes-rockstar-reel-v2.mp4: blocky smear at 0.33 to 1.00 s (peak 25.1); look at the frames, then re-fetch the source or pass block_ok=[[t0, t1, reason]]"
+  },
+  {
    "stage": "fill",
-   "detail": "ValueError: an empty band in the finished Reel (no empty band at any second, Mohammad 8 Nov 2026): 21.64 s: 164 px of empty band from y 1204. Keep the headline in the top band and a line in the bottom band at every second (showcase layout), or fill the frame cropped to the subject."
+   "detail": "ValueError: an empty band in the finished Reel (no empty band at any second, Mohammad 8 Nov 2026): 19.64 s: 164 px of empty band from y 1204; 21.64 s: 164 px of empty band from y 1204. Keep the headline in the top band and a line in the bottom band at every second (showcase layout), or fill the frame cropped to the subject."
   }
  ],
  "ladder": [
@@ -296,17 +300,17 @@
    "why": "blocked (end slate): moved to gta6-launch-master.mp4 at 3.68 s (evenly spaced)"
   }
  ],
- "job_to_pass_min": 10.2,
- "at": "2026-12-08T13:25:11Z",
+ "job_to_pass_min": 9.5,
+ "at": "2026-12-08T14:12:15Z",
  "findings": [],
  "notes": [
   "length 22.7 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
-  "render_job: audio split: applied; music_pct 95.0; leak_pct 0.0; cache {'hit': 0, 'miss': 3}; separate_secs 10.6; secs 15.2",
-  "render_job: lifeless: {\"score\": 7.0, \"still_share\": 0.032, \"longest_still\": 0.6, \"cuts_per_10s\": 1.98, \"held_under_text\": 0.0, \"secs\": 25.2, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+  "render_job: audio split: applied; music_pct 95.0; leak_pct 0.0; cache {'hit': 3, 'miss': 0}; separate_secs 3.0; secs 5.2",
+  "render_job: lifeless: {\"score\": 9.3, \"still_share\": 0.072, \"longest_still\": 0.9, \"cuts_per_10s\": 2.11, \"held_under_text\": 0.0, \"secs\": 23.7, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
  ],
  "autofixed": [],
- "job_sha": "54fab54d299046557de465f2a6faa592078ff91f",
- "dispatches": 2,
+ "job_sha": "6e58e9424f9fe7c8c3f96aa1e94bd668009b33b2",
+ "dispatches": 3,
  "source_summary": {
   "min_height": 1080,
   "max_zoom": 2.0,
@@ -343,11 +347,10 @@
   "queue": 0.03,
   "setup": 0.22,
   "fetch": 0.09,
-  "shots": 3.24,
-  "checks": 1.36,
-  "render": 3.7,
-  "after": 1.0,
-  "upload": 0.13,
-  "job": 9.42
+  "shots": 3.23,
+  "checks": 1.37,
+  "render": 3.13,
+  "after": 0.97,
+  "job": 8.8
  }
 }
