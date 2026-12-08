@@ -1,12 +1,8 @@
 {
  "name": "playstation-wrap-up-2026-middle-east-dec-9",
- "out": "cards/2026-12/playstation-wrap-up-2026-middle-east-dec-9-reel-v2.mp4",
+ "out": "cards/2026-12/playstation-wrap-up-2026-middle-east-dec-9-reel-v3.mp4",
  "verdict": "pass",
  "warnings": [
-  {
-   "stage": "build gate",
-   "detail": "stills job: footage first. Add \"stills_reason\": {\"why\": sales | business | people | delay | outage | no_footage, \"tried\": [footage sources looked at]} or use official footage"
-  },
   {
    "stage": "pace",
    "detail": "pace: nothing changes for 5.0 s at 0.0, 5.4 s at 5.3, 5.1 s at 14.9 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
@@ -21,8 +17,8 @@
   }
  ],
  "ladder": [],
- "job_to_pass_min": 4.1,
- "at": "2026-12-08T18:09:35Z",
+ "job_to_pass_min": 3.9,
+ "at": "2026-12-08T18:15:29Z",
  "findings": [],
  "notes": [
   "length 24.5 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
@@ -31,8 +27,8 @@
   "render_job: lifeless: {\"score\": 75.1, \"still_share\": 0.906, \"longest_still\": 5.2, \"cuts_per_10s\": 0.39, \"held_under_text\": 0.0, \"secs\": 25.4, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}"
  ],
  "autofixed": [],
- "job_sha": "a736cddd0348d3f89883055601b69084f75c961d",
- "dispatches": 3,
+ "job_sha": "44f451148e8366ccf2714c2ed3b679f5d192a897",
+ "dispatches": 4,
  "source_summary": {
   "min_height": null,
   "max_zoom": 2.38,
@@ -50,14 +46,13 @@
  "shot_read": null,
  "job_path": "jobs/done/playstation-wrap-up-2026-middle-east-dec-9.json",
  "stage_minutes": {
-  "queue": 0.02,
-  "setup": 0.17,
-  "fetch": 0.01,
+  "queue": 0.03,
+  "setup": 0.15,
+  "fetch": 0.0,
   "shots": 0.01,
   "checks": 0.04,
-  "render": 2.9,
-  "after": 0.26,
-  "upload": 0.2,
-  "job": 3.22
+  "render": 2.7,
+  "after": 0.25,
+  "job": 3.02
  }
 }

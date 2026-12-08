@@ -1,14 +1,14 @@
 {
  "name": "playstation-wrap-up-2026-middle-east-dec-9",
  "story": "2026-12-08-playstation-wrap-up-2026-middle-east-dec-9",
- "footage_source": "steam:3669870",
+ "footage_source": null,
  "kind_news": "event",
  "story_class": "trailer",
  "story_class_why": "kind announcement",
  "skin_why": "genre hardware: its kit is not built yet (skins.KITS scifi, fantasy)",
  "built_by": "server-slip",
  "render_lane": "server",
- "out": "cards/2026-12/playstation-wrap-up-2026-middle-east-dec-9-reel-v2.mp4",
+ "out": "cards/2026-12/playstation-wrap-up-2026-middle-east-dec-9-reel-v3.mp4",
  "split_fallback": "ladder",
  "footage": [
   {
@@ -158,6 +158,14 @@
  "bed_reason": "official stills only: the PlayStation Blog post has no video",
  "rerender": {
   "reason": "wrong_subject",
-  "note": "v1 rendered on Control Resonant stand-in footage: its cover was the Control Resonant key art and the trailer had burnt-in English subtitles under our text. v2 uses the post's own official stills, our bed."
+  "note": "v2 body right, cover still Control Resonant: art kept in game-art.json by v1 and the Steam portrait from footage_source steam:3669870. v3: game-art entry replaced with the Wrap-Up banner, footage_source cleared."
+ },
+ "cover_subject": "PlayStation Wrap-Up 2026",
+ "stills_reason": {
+  "why": "no_footage",
+  "tried": [
+   "PlayStation Blog post (images only, no video)",
+   "PlayStation YouTube (YouTube only, not fetched)"
+  ]
  }
 }
