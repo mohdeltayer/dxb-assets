@@ -29,7 +29,7 @@ PILL = {'update': 'تحديث', 'release': 'متوفر الآن', 'launch': 'م�
         'trailer': 'عرض جديد', 'reveal': 'عرض جديد', 'numbers': 'أرقام', 'sales': 'أرقام', 'awards': 'جوائز',
         'list': 'قائمة', 'delay': 'تأجيل', 'preorder': 'حجز مسبق', 'event': 'حدث'}
 UNSURE = ('تقرير', 'تسريب', 'شائعة')
-CARD_LINES = 3                                   # a card never runs over three lines at 76 px
+CARD_LINES = 2                                   # a card is two lines at 76 px (three did not fit with two tiles)
 
 
 def pill_for(job):
@@ -67,25 +67,43 @@ def accent(text):
     return re.sub(r'(?<![\[\w])(\d[\d,.]*)(?![\w\]]| (?:' + MONTHS + '))', r'[\1]', text)
 
 
+def units(text):
+    """Words for wrapping, a Latin run glued to the Arabic word before it («للعبة Star Wars: Galactic Racer» is one
+    unit) and a lone «و» glued to the word after it, so no line can open on a Latin word: fixed, never refused."""
+    runs = F.parse(text)
+    ws = []
+    for t, a in runs:
+        if a or F.is_latin(t):
+            ws.append([t.strip(), a])
+        else:
+            ws += [[w, False] for w in t.split()]
+    out = []
+    for w in ws:
+        lat = (F.is_latin(w[0]) and not w[1]) or re.fullmatch(r'[()\[\]«».,،:؛\-–]+.*', w[0]) and F.is_latin(w[0])
+        if out and (lat or out[-1][-1][0] == 'و'):
+            out[-1].append(tuple(w))
+        else:
+            out.append([tuple(w)])
+    return out
+
+
+def reflow(d, text, f, width):
+    """Lines of runs no wider than `width`, built from glued units; a unit wider than the line stays whole."""
+    sp = d.textlength(' ', font=f)
+    wid = lambda rs: sum(F.text_w(d, t, f, not F.is_latin(t)) for t, _ in rs) + sp * max(0, len(rs) - 1)
+    lines, cur = [], []
+    for u in units(text):
+        if cur and wid(cur + u) > width:
+            lines.append(cur)
+            cur = []
+        cur += u
+    if cur:
+        lines.append(cur)
+    return lines, max(wid(l) for l in lines)
+
+
 def card_lines(d, text, f, width):
-    """A beat wrapped at the card size; a line that would open on a Latin word takes the last word of the line above
-    (the house rule, fixed, never refused)."""
-    lines = None
-    try:
-        lines = F.wrap(d, text, f, width)
-    except ValueError:
-        words = text.split()
-        for cut in range(len(words) - 1, 0, -1):          # move the break until no line opens on Latin
-            a, b = ' '.join(words[:cut]), ' '.join(words[cut:])
-            try:
-                la, lb = F.wrap(d, a, f, width), F.wrap(d, b, f, width)
-            except ValueError:
-                continue
-            lines = la + lb
-            break
-    if lines is None:
-        raise ValueError(f'replay: no break keeps every card line on an Arabic word: {text}')
-    return lines
+    return reflow(d, text, f, width)[0]
 
 
 def cards_for(job, d):
@@ -152,6 +170,18 @@ def run(job_path, out):
     portrait = [a for a in arts if Image.open(a).height > Image.open(a).width]
     cover_art = (portrait or arts)[0]
     ground_art = (sorted([a for a in arts if a not in portrait], key=lambda a: -Image.open(a).width) or arts)[0]
+    fh = F.font('Bold', 84)
+    for key in ('hook', 'hook_short'):            # the cover hook is never cut: re-flowed whole at 84 px, else hook_short
+        h = spec.get(key)
+        if not h:
+            continue
+        ls, w = reflow(probe, ' '.join(h.split('\n')), fh, F.SAFE_R - F.SAFE_L)
+        if len(ls) <= 3 and w <= F.SAFE_R - F.SAFE_L:
+            nh = '\n'.join(' '.join(t for t, _ in ln) for ln in ls)
+            if nh != h:
+                gave.append(f'cover: {key} re-flowed to fit 84 px: {nh!r}')
+            spec['hook'] = nh
+            break
     try:
         cov, cinfo = F.cover(spec, cover_art, tmp)
     except ValueError as e:
@@ -162,23 +192,24 @@ def run(job_path, out):
         else:
             raise
     # the bodies: one per card, every one laid out for L card lines so the window never moves
-    bodies, win = [], None
-    for k, (t, ls) in enumerate(cards):
-        sp = dict(spec, card=[' '.join(('[' + w + ']') if a else w for w, a in ln) for ln in ls] + [''] * (L - len(ls)))
+    def card_spec(ls):
+        return dict(spec, card=[' '.join(('[' + w + ']') if a else w for w, a in ln) for ln in ls] + [''] * (L - len(ls)))
+    while True:                                   # the layout of the tallest card; content gives way, never refuses
         try:
-            body, w_ = F.body_layer(sp, ground_art)
+            F.body_layer(card_spec(cards[0][1]), ground_art)
+            break
         except ValueError as e:
-            if sp['rows']:
-                gave.append(f'body: {e}; one fact tile dropped')
+            if spec['rows']:
+                gave.append(f'body: {e}; fact tile «{spec["rows"][-1]["label"]}» dropped')
                 spec['rows'] = spec['rows'][:-1]
-                sp['rows'] = spec['rows']
-                body, w_ = F.body_layer(sp, ground_art)
+            elif spec['platforms']:
+                gave.append(f'body: {e}; platform chips dropped')
+                spec['platforms'] = []
             else:
                 raise
-        if win is None:
-            win = w_
-        elif w_ != win:                          # a tile dropped after the first card: lay them all out again
-            return run_again(job_path, out)
+    bodies, win = [], None
+    for k, (t, ls) in enumerate(cards):
+        body, win = F.body_layer(card_spec(ls), ground_art)
         p = f'{tmp}/body-{k}.png'
         body.save(p)
         bodies.append((p, F.reel.read_secs(t)))
@@ -254,10 +285,6 @@ def run(job_path, out):
             'gave': gave}
     json.dump(info, open(out.replace('.mp4', '-info.json'), 'w'), indent=1, ensure_ascii=False, default=str)
     print('REPLAY_JSON: ' + json.dumps(info, ensure_ascii=False, default=str), flush=True)
-
-
-def run_again(job_path, out):
-    raise ValueError('replay: the layout changed between cards (a tile dropped late); not expected')
 
 
 if __name__ == '__main__':

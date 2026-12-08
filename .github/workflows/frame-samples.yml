@@ -69,9 +69,12 @@ jobs:
         if: hashFiles('jobs/samples/replay-frame.txt') != ''
         run: |
           mkdir -p cards/test/frame-replay
+          rm -f cards/test/frame-replay/*
+          git fetch -q --depth 1 --filter=blob:none origin main
           for n in $(grep -v '^#' jobs/samples/replay-frame.txt); do
             start=$(date +%s)
-            timeout 600 python templates/samples/framereplay.py "jobs/done/$n.json" "cards/test/frame-replay/$n.mp4" 2>&1 | tee "cards/test/frame-replay/$n.log" | tail -40
+            git show "FETCH_HEAD:jobs/done/$n.json" > "$RUNNER_TEMP/$n.json"   # the job as published, from main
+            timeout 600 python templates/samples/framereplay.py "$RUNNER_TEMP/$n.json" "cards/test/frame-replay/$n.mp4" 2>&1 | tee "cards/test/frame-replay/$n.log" | tail -40
             [ -f "cards/test/frame-replay/$n.mp4" ] && r=PASS || r=FAILED
             echo "$r $n: $(( $(date +%s) - start )) s" | tee -a "$GITHUB_STEP_SUMMARY" cards/test/frame-replay/summary.txt
           done
