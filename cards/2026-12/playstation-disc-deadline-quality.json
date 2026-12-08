@@ -1,0 +1,32 @@
+{
+ "label": "qc:check",
+ "flags": [
+  "cover looks soft (detail 0.95, minimum 1.2)"
+ ],
+ "numbers": {
+  "cover_scale": 1.5,
+  "body_scales": [
+   [
+    "playstation-disc-deadline-ps-3.mp4",
+    0.72
+   ],
+   [
+    "playstation-disc-deadline-ps-1.mp4",
+    0.42
+   ],
+   [
+    "playstation-disc-deadline-ps-2.mp4",
+    0.56
+   ]
+  ],
+  "cover_detail": 0.95,
+  "text_px": {
+   "hook": 84,
+   "header": 76,
+   "lines": 56
+  },
+  "lines_per_card": 2
+ },
+ "look": "not configured (no ANTHROPIC_API_KEY on this runner)",
+ "secs": 1.6
+}
