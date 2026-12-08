@@ -147,12 +147,11 @@
   "missing": []
  },
  "2026-12-07-marathon-symbiosis-open-play-week-bungie": {
-  "sha": "409be32e909f728a3f41230021725c005e12225e",
+  "sha": "a868f4634289510fb80ddeed703f2ad686bdbd12",
   "first_seen": "2026-12-07T15:22:23Z",
-  "state": "expired",
-  "missing": [
-   "expired 2026-12-08T14:00:00Z"
-  ]
+  "state": "dropped",
+  "missing": [],
+  "note": "expired: slip expires 14:00Z 8 Dec, the Symbiosis update is already live (story reads as upcoming); first_report_at never resolved"
  },
  "2026-12-08-persona-30th-anniversary-orchestra-game-awards": {
   "sha": "df592a93a934966e05dc9ed281935386663c2337",
@@ -203,6 +202,14 @@
   "state": "missing",
   "missing": [
    "publer gate: no PUBLER_POST_KEY on the server; run publercheck.py gate 2026-12-08-helldivers-2-dune-desert-legionnaires-warbond-dec-15-arrowhead --stage build"
+  ]
+ },
+ "2026-12-08-helldivers-2-wings-of-annihilation-update-ps-blog": {
+  "sha": "be75097454e8bfbc8ab11ff252628d120a8366f2",
+  "first_seen": "2026-12-08T14:12:31Z",
+  "state": "missing",
+  "missing": [
+   "publer gate: no PUBLER_POST_KEY on the server; run publercheck.py gate 2026-12-08-helldivers-2-wings-of-annihilation-update-ps-blog --stage build"
   ]
  }
 }
