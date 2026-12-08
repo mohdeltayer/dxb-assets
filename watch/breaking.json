@@ -1,10 +1,45 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-08T20:00:05Z",
- "seq": 1446,
+ "generated_at": "2026-12-08T20:05:18Z",
+ "seq": 1447,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 35700,
+   "source": "PlayStation Blog",
+   "source_kind": "official",
+   "title": "Payday: Aces High brings action-filled heists to PS VR2 in 2027",
+   "url": "https://blog.playstation.com/2026/12/08/payday-aces-high-brings-action-filled-heists-to-ps-vr2-in-2027/",
+   "published": "2026-12-08T19:54Z",
+   "first_seen": "2026-12-08T20:05:14Z",
+   "media": [
+    {
+     "type": "video",
+     "url": "https://blog.playstation.com/uploads/2048/12/89d5c0186a9e5b1db04d4304db324e853ca967b1.mp4"
+    },
+    {
+     "type": "video",
+     "url": "https://blog.playstation.com/uploads/2048/12/f1a927751c69679daceaf2401d9fb3e0f6ab8205.mp4"
+    },
+    {
+     "type": "video",
+     "url": "https://blog.playstation.com/uploads/2048/12/b74c0849a63d656fac9ab0dd5639855ead73fef8.mp4"
+    },
+    {
+     "type": "image",
+     "url": "https://live.staticflickr.com/65535/55684598992_d4411b63c9_4k.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://live.staticflickr.com/65535/55685710438_0be24f0268_3k.jpg"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1447
+  }
+ ],
+ "recent": [
   {
    "id": 35699,
    "source": "Xbox Wire",
@@ -41,9 +76,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1446
-  }
- ],
- "recent": [
+  },
   {
    "id": 35698,
    "source": "Marvel Entertainment (YouTube)",
@@ -1171,9 +1204,9 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-08T20:00:05Z",
+  "last_poll_at": "2026-12-08T20:05:14Z",
   "sources_enabled": 112,
-  "sources_ok": 110,
+  "sources_ok": 111,
   "sources_failing": 1,
   "failed": [
    "Manga Productions (ValueError: no items found, page changed?, 3x)"
