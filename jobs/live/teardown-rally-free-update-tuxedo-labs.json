@@ -12,90 +12,16 @@
  "split_fallback": "ladder",
  "footage": [
   {
-   "file": "teardown-rally-free-update-tuxedo-labs-teardown-trailer.mp4",
-   "steam": 1167630,
-   "trailer": "Teardown - Trailer",
-   "start": 0,
-   "seconds": 120,
-   "trailer_id": "1167630"
-  },
-  {
    "file": "teardown-rally-free-update-tuxedo-labs-rally-trailer.mp4",
    "steam": 1167630,
    "trailer": "Rally - Trailer",
    "start": 0,
    "seconds": 120,
-   "trailer_id": "1167630"
+   "trailer_id": "1167630",
+   "own_trailer": true
   }
  ],
- "shots": [
-  [
-   "teardown-rally-free-update-tuxedo-labs-teardown-trailer.mp4",
-   0.0,
-   3.8,
-   null
-  ],
-  [
-   "teardown-rally-free-update-tuxedo-labs-teardown-trailer.mp4",
-   0.0,
-   2.42,
-   null
-  ],
-  [
-   "teardown-rally-free-update-tuxedo-labs-teardown-trailer.mp4",
-   0.0,
-   2.42,
-   null
-  ],
-  [
-   "teardown-rally-free-update-tuxedo-labs-teardown-trailer.mp4",
-   0.0,
-   2.74,
-   null
-  ],
-  [
-   "teardown-rally-free-update-tuxedo-labs-teardown-trailer.mp4",
-   0.0,
-   2.74,
-   null
-  ],
-  [
-   "teardown-rally-free-update-tuxedo-labs-teardown-trailer.mp4",
-   0.0,
-   2.56,
-   null
-  ],
-  [
-   "teardown-rally-free-update-tuxedo-labs-teardown-trailer.mp4",
-   0.0,
-   2.56,
-   null
-  ],
-  [
-   "teardown-rally-free-update-tuxedo-labs-teardown-trailer.mp4",
-   0.0,
-   2.74,
-   null
-  ],
-  [
-   "teardown-rally-free-update-tuxedo-labs-teardown-trailer.mp4",
-   0.0,
-   2.74,
-   null
-  ],
-  [
-   "teardown-rally-free-update-tuxedo-labs-teardown-trailer.mp4",
-   0.0,
-   2.64,
-   null
-  ],
-  [
-   "teardown-rally-free-update-tuxedo-labs-teardown-trailer.mp4",
-   0.0,
-   2.64,
-   null
-  ]
- ],
+ "shots": "auto",
  "lines": [
   [
    1,
@@ -239,5 +165,9 @@
   8,
   9,
   10
- ]
+ ],
+ "rerender": {
+  "reason": "wrong footage",
+  "note": "v1 ran only the base game trailer (no rally cars) because the 3-day age check took the Rally trailer (Steam upload 4 Dec) as old; v2 uses the Rally trailer only, marked own_trailer."
+ }
 }

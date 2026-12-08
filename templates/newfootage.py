@@ -7,7 +7,8 @@ not the DLC trailer".
 When a story is about a new trailer, DLC, expansion, update or reveal (`about_new`), each footage video's publish date
 (`file_date`: the upload stamp in a Steam trailer's path, a dated URL path, the item's "published", or the file's
 Last-Modified header) is compared with the story's date. Footage older than the announcement (STALE_DAYS) cannot carry
-the Reel. `fix(job)` then, in order:
+the Reel. An item with "own_trailer": true is skipped: the builder checked it is the official trailer of the exact content
+the story is about, released before the story's date (a launch whose trailer came out days earlier). `fix(job)` then, in order:
   a. a new trailer: the job's footage source (steam:<appid>, a Nintendo, IGN or PlayStation page) read again for a video
      dated on or after the announcement; the stale shots move onto it (the shot picker places them);
   b. official stills of the new content: the og:image / twitter:image of the story's official pages first, then of the
@@ -130,6 +131,8 @@ def stale(job):
     for it in job.get('footage') or []:
         if not str(it.get('file', '')).lower().endswith(VIDEO):
             continue
+        if it.get('own_trailer'):   # the builder checked it is the official trailer of the exact content the story is
+            continue                # about (8 Dec 2026: Teardown Rally's own trailer, uploaded 4 days before the launch)
         d, how = file_date(it)
         if d and (sd - d).days > STALE_DAYS:
             out.append((it['file'], d, how))
