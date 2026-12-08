@@ -1,10 +1,32 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-08T22:52:06Z",
- "seq": 1457,
+ "generated_at": "2026-12-08T23:25:09Z",
+ "seq": 1458,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 35958,
+   "source": "Nintendo of America (YouTube)",
+   "source_kind": "youtube",
+   "title": "Minecraft – The Deep Freeze Drop Trailer – Nintendo Switch 2",
+   "url": "https://www.youtube.com/watch?v=98md893dVig",
+   "published": "2026-12-08T23:00Z",
+   "first_seen": "2026-12-08T23:25:05Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i2.ytimg.com/vi/98md893dVig/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=98md893dVig"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1458
+  }
+ ],
  "recent": [
   {
    "id": 35908,
@@ -1291,34 +1313,13 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1381
-  },
-  {
-   "id": 34363,
-   "source": "Nintendo of America (YouTube)",
-   "source_kind": "youtube",
-   "title": "Overwatch – Season 6: Chasing Shadows Trailer – Nintendo Switch 2",
-   "url": "https://www.youtube.com/watch?v=cPGWzqtETfc",
-   "published": "2026-12-07T23:00Z",
-   "first_seen": "2026-12-07T23:10:14Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i4.ytimg.com/vi/cPGWzqtETfc/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=cPGWzqtETfc"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1380
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-08T22:50:15Z",
+  "last_poll_at": "2026-12-08T23:25:05Z",
   "sources_enabled": 112,
-  "sources_ok": 111,
+  "sources_ok": 110,
   "sources_failing": 1,
   "failed": [
    "Manga Productions (ValueError: no items found, page changed?, 5x)"
