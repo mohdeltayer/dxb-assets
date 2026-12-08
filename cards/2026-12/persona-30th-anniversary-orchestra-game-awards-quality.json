@@ -1,10 +1,8 @@
 {
- "label": "qc:check",
- "flags": [
-  "cover looks soft (detail 0.76, minimum 1.2)"
- ],
+ "label": "qc:ok",
+ "flags": [],
  "numbers": {
-  "cover_scale": 0.55,
+  "cover_scale": 1.17,
   "body_scales": [
    [
     "persona-30th-anniversary-orchestra-game-awards-launch-trailer-unrated.mp4",
@@ -15,7 +13,7 @@
     0.56
    ]
   ],
-  "cover_detail": 0.76,
+  "cover_detail": 2.52,
   "text_px": {
    "hook": 84,
    "header": 76,
@@ -24,5 +22,5 @@
   "lines_per_card": 2
  },
  "look": "not configured (no ANTHROPIC_API_KEY on this runner)",
- "secs": 1.7
+ "secs": 1.5
 }
