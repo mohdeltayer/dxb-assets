@@ -1,10 +1,11 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-08T21:10:16Z",
- "seq": 1453,
+ "generated_at": "2026-12-08T21:52:09Z",
+ "seq": 1454,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [
+ "items": [],
+ "recent": [
   {
    "id": 35822,
    "source": "Marvel Entertainment (YouTube)",
@@ -21,9 +22,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1453
-  }
- ],
- "recent": [
+  },
   {
    "id": 35808,
    "source": "Xbox Wire",
@@ -1280,48 +1279,11 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1380
-  },
-  {
-   "id": 34299,
-   "source": "Xbox Wire",
-   "source_kind": "official",
-   "title": "How Tiny Bookshop’s New Expansion Hides a Mystery in the Artist Quarter",
-   "url": "https://news.xbox.com/en-us/2026/12/07/how-tiny-bookshops-new-expansion-hides-a-mystery/",
-   "published": "2026-12-07T21:30Z",
-   "first_seen": "2026-12-07T21:35:15Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/School_Xbox_1920x1080-a70a63f8767d77964c86-scaled.jpeg"
-    },
-    {
-     "type": "image",
-     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Artist-Quarter_XBox_1920x1080-488ad9f51b3c9588fda2-scaled.jpeg"
-    },
-    {
-     "type": "image",
-     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/New_Customization_Xbox_1920x1080-b9435a135925e0b0d051-scaled.jpeg"
-    },
-    {
-     "type": "image",
-     "url": "https://store-images.s-microsoft.com/image/apps.44681.13557737472275158.70a58551-687d-4de1-a23b-d2133d48842e.06cf2a84-c7a3-42a6-88fc-9fec560fac15?w=400&h=600"
-    },
-    {
-     "type": "image",
-     "url": "https://assets.onestore.ms/cdnfiles/sfw-service-web-onestore-onerf-2017-11-8-12/store/common/images/xpalogo_black.png"
-    },
-    {
-     "type": "image",
-     "url": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f642.png"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1377
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-08T21:10:14Z",
+  "last_poll_at": "2026-12-08T21:50:15Z",
   "sources_enabled": 112,
   "sources_ok": 110,
   "sources_failing": 1,
