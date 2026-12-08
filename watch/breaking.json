@@ -1,10 +1,23 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-08T21:52:09Z",
- "seq": 1454,
+ "generated_at": "2026-12-08T22:15:25Z",
+ "seq": 1455,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 35869,
+   "source": "Bungie",
+   "source_kind": "official",
+   "title": "Marathon: Symbiosis Launch Blog",
+   "url": "https://www.bungie.net/7/en/News/Article/marathon_symbiosis_launch_blog",
+   "published": "2026-12-08T18:00Z",
+   "first_seen": "2026-12-08T22:15:15Z",
+   "media": [],
+   "breaking_source": true,
+   "breaking_seq": 1455
+  }
+ ],
  "recent": [
   {
    "id": 35822,
@@ -1283,9 +1296,9 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-08T21:50:15Z",
+  "last_poll_at": "2026-12-08T22:15:15Z",
   "sources_enabled": 112,
-  "sources_ok": 110,
+  "sources_ok": 111,
   "sources_failing": 1,
   "failed": [
    "Manga Productions (ValueError: no items found, page changed?, 4x)"
