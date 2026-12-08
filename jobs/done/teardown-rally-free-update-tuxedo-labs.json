@@ -24,69 +24,124 @@
  "shots": [
   [
    "teardown-rally-free-update-tuxedo-labs-rally-trailer.mp4",
-   "auto",
+   3.9,
    3.8,
-   null
+   [
+    [
+     0.0,
+     0.709
+    ]
+   ]
   ],
   [
    "teardown-rally-free-update-tuxedo-labs-rally-trailer.mp4",
-   "auto",
+   10.79,
    2.42,
-   null
+   [
+    [
+     0.0,
+     0.608
+    ]
+   ]
   ],
   [
    "teardown-rally-free-update-tuxedo-labs-rally-trailer.mp4",
-   "auto",
+   20.35,
    2.42,
-   null
+   [
+    [
+     0.0,
+     0.628
+    ]
+   ]
   ],
   [
    "teardown-rally-free-update-tuxedo-labs-rally-trailer.mp4",
-   "auto",
+   23.91,
    2.74,
-   null
+   [
+    [
+     0.0,
+     0.628
+    ]
+   ]
   ],
   [
    "teardown-rally-free-update-tuxedo-labs-rally-trailer.mp4",
-   "auto",
+   32.83,
    2.74,
-   null
+   [
+    [
+     0.0,
+     0.606
+    ]
+   ]
   ],
   [
    "teardown-rally-free-update-tuxedo-labs-rally-trailer.mp4",
-   "auto",
+   37.45,
    2.56,
-   null
+   [
+    [
+     0.0,
+     0.734
+    ]
+   ]
   ],
   [
    "teardown-rally-free-update-tuxedo-labs-rally-trailer.mp4",
-   "auto",
+   45.21,
    2.56,
-   null
+   [
+    [
+     0.0,
+     0.04
+    ]
+   ]
   ],
   [
    "teardown-rally-free-update-tuxedo-labs-rally-trailer.mp4",
-   "auto",
+   51.07,
    2.74,
-   null
+   [
+    [
+     0.0,
+     0.04
+    ]
+   ]
   ],
   [
    "teardown-rally-free-update-tuxedo-labs-rally-trailer.mp4",
-   "auto",
+   62.18,
    2.74,
-   null
+   [
+    [
+     0.0,
+     0.789
+    ]
+   ]
   ],
   [
    "teardown-rally-free-update-tuxedo-labs-rally-trailer.mp4",
-   "auto",
-   2.64,
-   null
+   47.77,
+   4.28,
+   [
+    [
+     0.0,
+     0.04
+    ]
+   ]
   ],
   [
    "teardown-rally-free-update-tuxedo-labs-rally-trailer.mp4",
-   "auto",
-   2.64,
-   null
+   28.44,
+   1.0,
+   [
+    [
+     0.0,
+     0.628
+    ]
+   ]
   ]
  ],
  "lines": [
@@ -155,9 +210,9 @@
   [
    0,
    10,
-   "المصدر: صفحة اللعبة على Steam ·،\nولقطات من Tuxedo Labs",
+   "المصدر: صفحة اللعبة على Steam · اللقطات: Tuxedo Labs",
    {
-    "size": 40,
+    "size": 36,
     "band": true
    }
   ]
@@ -180,13 +235,13 @@
  "source": "صفحة اللعبة على Steam ·، ولقطات من Tuxedo Labs",
  "date": "8 Dec 2026",
  "theme": "stylized",
- "style": null,
+ "style": "lines",
  "template": "trailer",
  "skin": "house",
  "cut": false,
  "track": [
   "teardown-rally-free-update-tuxedo-labs-rally-trailer.mp4",
-  0.0
+  3.9
  ],
  "track_from_first_shot": true,
  "angle": {
@@ -223,5 +278,30 @@
  "rerender": {
   "reason": "wrong footage",
   "note": "v1 ran only the base game trailer (no rally cars): the slip lane put every shot on the first footage file and the 3-day age check took the Rally trailer (Steam upload 4 Dec) as old. v2: Rally trailer only, marked own_trailer."
+ },
+ "opener": {
+  "auto": true
+ },
+ "layout": "showcase",
+ "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+ "showcase_bg": "flat",
+ "showcase_rows": 3,
+ "showcase_fit": "full",
+ "story_blocks": true,
+ "head_size": 76,
+ "jingle": "launch",
+ "sound": "launch",
+ "freshness": {
+  "assets": [
+   {
+    "file": "teardown-rally-free-update-tuxedo-labs-rally-trailer.mp4",
+    "kind": "video",
+    "date": "2026-12-04",
+    "how": "steam upload stamp"
+   }
+  ],
+  "latest_release": "2022-04-21",
+  "actions": [],
+  "secs": 0.5
  }
 }
