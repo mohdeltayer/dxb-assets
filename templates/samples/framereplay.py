@@ -29,7 +29,8 @@ PILL = {'update': 'تحديث', 'release': 'متوفر الآن', 'launch': 'م�
         'trailer': 'عرض جديد', 'reveal': 'عرض جديد', 'numbers': 'أرقام', 'sales': 'أرقام', 'awards': 'جوائز',
         'list': 'قائمة', 'delay': 'تأجيل', 'preorder': 'حجز مسبق', 'event': 'حدث'}
 UNSURE = ('تقرير', 'تسريب', 'شائعة')
-CARD_LINES = 2                                   # a card is two lines at 76 px (three did not fit with two tiles)
+F.CARD = int(os.environ.get('FRAME_CARD', F.CARD))   # 76 (v2) or 64: the card size under comparison (8 Dec)
+CARD_LINES = int(os.environ.get('FRAME_CARD_LINES', 2))  # two lines at 76 px; three at 64 px keep a whole sentence
 
 
 def pill_for(job):
@@ -125,6 +126,8 @@ def cards_for(job, d):
     width = F.SAFE_R - F.SAFE_L - 70
     out = []
     for b in SL.beats(str(job.get('spoken') or ''), job.get('headline')):
+        if re.match(r'[A-Za-z0-9]', b.strip()):
+            b = 'لعبة ' + b.strip()                # a card never opens on a Latin word (the live text fix does the same)
         stack = [b]
         while stack:
             t = stack.pop(0)
