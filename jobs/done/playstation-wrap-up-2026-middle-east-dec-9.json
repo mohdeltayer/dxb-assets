@@ -8,7 +8,7 @@
  "skin_why": "genre hardware: its kit is not built yet (skins.KITS scifi, fantasy)",
  "built_by": "server-slip",
  "render_lane": "server",
- "out": "cards/2026-12/playstation-wrap-up-2026-middle-east-dec-9-reel-v3.mp4",
+ "out": "cards/2026-12/playstation-wrap-up-2026-middle-east-dec-9-reel-v4.mp4",
  "split_fallback": "ladder",
  "footage": [
   {
@@ -24,7 +24,8 @@
    "url": "https://blog.playstation.com/tachyon/2026/12/1e2b7f43c1c776b9df8b9710735785225ac45a08.png",
    "kind": "keyart",
    "credit": "مثال رسمي من مدونة PlayStation",
-   "published": "2026-12-08"
+   "published": "2026-12-08",
+   "subject": false
   }
  ],
  "shots": [
@@ -158,7 +159,7 @@
  "bed_reason": "official stills only: the PlayStation Blog post has no video",
  "rerender": {
   "reason": "wrong_subject",
-  "note": "v2 body right, cover still Control Resonant: art kept in game-art.json by v1 and the Steam portrait from footage_source steam:3669870. v3: game-art entry replaced with the Wrap-Up banner, footage_source cleared."
+  "note": "v3 cover was the PS VR2 App Steam portrait (the Steam store search for «PlayStation»); art_subject event puts the Wrap-Up banner first and only."
  },
  "cover_subject": "PlayStation Wrap-Up 2026",
  "stills_reason": {
@@ -167,5 +168,6 @@
    "PlayStation Blog post (images only, no video)",
    "PlayStation YouTube (YouTube only, not fetched)"
   ]
- }
+ },
+ "art_subject": "event"
 }
