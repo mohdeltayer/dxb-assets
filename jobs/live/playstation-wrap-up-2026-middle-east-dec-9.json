@@ -2,7 +2,7 @@
  "name": "playstation-wrap-up-2026-middle-east-dec-9",
  "story": "2026-12-08-playstation-wrap-up-2026-middle-east-dec-9",
  "footage_source": "steam:3669870",
- "kind_news": "announcement",
+ "kind_news": "event",
  "story_class": "trailer",
  "story_class_why": "kind announcement",
  "skin_why": "genre hardware: its kit is not built yet (skins.KITS scifi, fantasy)",
@@ -12,31 +12,9 @@
  "split_fallback": "ladder",
  "footage": [
   {
-   "file": "tga26-control-resonant.mp4",
-   "game": "Control Resonant",
-   "steam": 3669870,
-   "trailer": "GAMEPLAY TRAILER EN ESRB"
-  },
-  {
-   "file": "playstation-wrap-up-2026-middle-east-dec-9-altered-state-trailer-en-esrb.mp4",
-   "steam": 3669870,
-   "trailer": "ALTERED STATE TRAILER EN ESRB",
-   "start": 0,
-   "seconds": 120,
-   "trailer_id": "3669870"
-  },
-  {
    "file": "playstation-wrap-up-2026-middle-east-dec-9-launch-trailer-esrb.mp4",
    "steam": 3669870,
    "trailer": "LAUNCH TRAILER ESRB",
-   "start": 0,
-   "seconds": 120,
-   "trailer_id": "3669870"
-  },
-  {
-   "file": "playstation-wrap-up-2026-middle-east-dec-9-accolades-trailer-en-esrb.mp4",
-   "steam": 3669870,
-   "trailer": "ACCOLADES TRAILER EN ESRB",
    "start": 0,
    "seconds": 120,
    "trailer_id": "3669870"
@@ -44,38 +22,38 @@
  ],
  "shots": [
   [
-   "tga26-control-resonant.mp4",
-   0.0,
+   "playstation-wrap-up-2026-middle-east-dec-9-launch-trailer-esrb.mp4",
+   "auto",
    3.8,
    null
   ],
   [
-   "tga26-control-resonant.mp4",
-   0.0,
+   "playstation-wrap-up-2026-middle-east-dec-9-launch-trailer-esrb.mp4",
+   "auto",
    2.6,
    null
   ],
   [
-   "tga26-control-resonant.mp4",
-   0.0,
+   "playstation-wrap-up-2026-middle-east-dec-9-launch-trailer-esrb.mp4",
+   "auto",
    2.6,
    null
   ],
   [
-   "tga26-control-resonant.mp4",
-   0.0,
+   "playstation-wrap-up-2026-middle-east-dec-9-launch-trailer-esrb.mp4",
+   "auto",
    2.2,
    null
   ],
   [
-   "tga26-control-resonant.mp4",
-   0.0,
+   "playstation-wrap-up-2026-middle-east-dec-9-launch-trailer-esrb.mp4",
+   "auto",
    2.2,
    null
   ],
   [
-   "tga26-control-resonant.mp4",
-   0.0,
+   "playstation-wrap-up-2026-middle-east-dec-9-launch-trailer-esrb.mp4",
+   "auto",
    2.2,
    null
   ]
@@ -140,7 +118,7 @@
  "skin": "house",
  "cut": false,
  "track": [
-  "tga26-control-resonant.mp4",
+  "playstation-wrap-up-2026-middle-east-dec-9-launch-trailer-esrb.mp4",
   0.0
  ],
  "track_from_first_shot": true,
@@ -152,7 +130,7 @@
   "source": "server slip build (adv-20261117-server-news-line-editor-model Phase 1)",
   "template": "trailer: kind announcement",
   "skin": "house: genre hardware: its kit is not built yet (skins.KITS scifi, fantasy)",
-  "footage": "tga26-control-resonant.mp4 from the resolver (steam:3669870)",
+  "footage": "playstation-wrap-up-2026-middle-east-dec-9-launch-trailer-esrb.mp4 (Control Resonant launch trailer, Steam; named stand-in footage)",
   "shots": "server-picked clean stretches in source order (autoshots)",
   "music": "the trailer's own sound from the first shot (sound ladder: split, music only, franchise theme, our bed)"
  },
@@ -181,5 +159,9 @@
   3,
   4,
   5
- ]
+ ],
+ "rerender": {
+  "reason": "render failed",
+  "note": "first try crashed: the resolver reused a library copy of the Control Resonant trailer with no fetch details (missing on the server), and kind announcement made the trailer-news step swap the stand-in footage. Retry: the Control Resonant launch trailer from Steam as named stand-in footage, kind event."
+ }
 }
