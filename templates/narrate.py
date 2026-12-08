@@ -119,6 +119,25 @@ def snap(starts, take):
     return out
 
 
+GLUED = re.compile(r'^([\u0648\u0641\u0628\u0644])([A-Za-z0-9].*)$')   # و ف ب ل glued to a Latin name or a digit
+
+
+def split_glued(words):
+    """The transcriber writes «و Ocarina» as one word «وOcarina»; the script has «و» and «Ocarina». Split such a word
+    into the prefix and the name, so the phrase's first word is found where it is said (8 Dec 2026, GOTY nominees: the
+    unsplit word made the matcher step back to the previous word and start each «و <name>» phrase a second early)."""
+    out = []
+    for w in words or []:
+        a, b, t = float(w[0]), float(w[1]), str(w[2])
+        m = GLUED.match(t.strip())
+        if m and b - a > 0.2:
+            cut = a + min(0.12, (b - a) / 3)
+            out += [(a, cut, m.group(1)), (cut, b, m.group(2))]
+        else:
+            out.append((a, b, t))
+    return out
+
+
 def phrase_times(phrases, take, given=None, heard_words=None):
     """[(start, end)] per phrase in take seconds, and the last word's end. Each phrase starts at its first word and runs
     to the next phrase's start; the last runs to the last word's end. The words come from the take's own audio (the
@@ -136,6 +155,7 @@ def phrase_times(phrases, take, given=None, heard_words=None):
                 owner.append(i)
     words = ([(float(a), float(b), str(w)) for a, b, w in given] if given else
              [tuple(w) for w in heard_words] if heard_words else heard(take))
+    words = split_glued(words)
     a0, b0 = span(take)
     starts = [None] * len(phrases)
     last_end = b0
@@ -151,7 +171,14 @@ def phrase_times(phrases, take, given=None, heard_words=None):
             i = owner[ti]
             first_tok = owner.index(i)
             if starts[i] is None and ti - first_tok <= 2:   # the phrase's first word heard, or the next one or
-                starts[i] = (words[wi][0] if ti == first_tok else   # two: the word before it in the take is the start
+                back = None                                  # two: the phrase's own first word just before it in the
+                if ti != first_tok:                          # take (a number read as several words, «007» = «صفر صفر
+                    for k in range(wi - 1, max(-1, wi - 5), -1):   # سبعة», puts it further back than the script count)
+                        if got[k] == toks[first_tok] or (len(toks[first_tok]) == 1 and   # «و» heard glued to
+                                                         got[k].startswith(toks[first_tok])):  # the next word («وصفر»)
+                            back = k
+                            break
+                starts[i] = (words[wi][0] if ti == first_tok else words[back][0] if back is not None else
                              words[wi - (ti - first_tok)][0] if wi - (ti - first_tok) >= 0 else words[wi][0])
         last_end = max(w[1] for w in words)
         print(f'narrate: {len(hit)} of {len(toks)} script words matched in the take', flush=True)

@@ -4361,3 +4361,13 @@ Case: Teardown Rally, a free update that launched on 8 Dec. Its Rally trailer wa
 no rally car on screen. Fix: a footage item marked `"own_trailer": true` is the official trailer of the exact content
 the story is about, checked by the builder; `newfootage.stale` skips it. A false `"published"` date is never used to
 get past the check. Rerendered as v2 on the Rally trailer alone.
+
+## Narrated captions: «و» glued to a name (8 Dec 2026)
+
+Case: the Game Awards GOTY nominees narration (v1). The transcriber wrote «و Ocarina» as one word «وOcarina» and
+«و 007» as «وصفر صفر سبعة»; `narrate.phrase_times` could not match the phrase's first word, stepped back by the script's
+word count and started each «و <name>» phrase on the previous word, about a second early, so the Ocarina footage ran
+under "GTA VI". voicecheck b passed, because it measures against the same transcriber. Fix: `split_glued` splits a heard
+word «و/ف/ب/ل» + Latin or digit, and the step back looks for the phrase's own first word (a word starting with a
+one-letter prefix counts) within four words. All ten phrases within 0.08 s of the connector's word times; the Fire
+Emblem and RE Veronica takes give identical times before and after.
