@@ -1,6 +1,6 @@
 {
  "name": "tga-goty-nominees-narrated",
- "out": "cards/2026-12/tga-goty-nominees-narrated-reel-v2.mp4",
+ "out": "cards/2026-12/tga-goty-nominees-narrated-reel-v3.mp4",
  "verdict": "pass",
  "warnings": [
   {
@@ -9,59 +9,49 @@
   },
   {
    "stage": "build gate",
-   "detail": "cover: the first shot tga-logo-a.png is a logo plate; open on footage, key art or a trailer frame"
-  },
-  {
-   "stage": "build gate",
    "detail": "reel_check missing: fill newsroom/reel-check.md into the job as \"reel_check\""
   },
   {
    "stage": "reading",
-   "detail": "lines too fast to read; add related footage or move the line:\n  \"تتنافس على لقب لعبة العام…\" 1.9s of 2.3s\n  \"في The Game Awards: GTA VI،…\" 1.3s of 2.4s\n  \"و 007 First Light،…\" 1.1s of 2.2s\n  \"و Control Resonant،…\" 1.1s of 2.2s\n  \"و Phantom Blade Zero،…\" 1.4s of 2.2s\n  \"يُعلن الفائز فجر الجمعة…\" 3.0s of 3.4s"
+   "detail": "lines too fast to read; add related footage or move the line:\n  \"تتنافس على لقب لعبة العام…\" 1.9s of 2.3s\n  \"في The Game Awards: GTA VI،…\" 2.3s of 2.4s\n  \"و Ocarina of Time،…\" 1.4s of 2.2s\n  \"و 007 First Light،…\" 2.1s of 2.2s\n  \"و Control Resonant،…\" 1.2s of 2.2s\n  \"و Phantom Blade Zero،…\" 1.4s of 2.2s\n  \"و Resident Evil Requiem.…\" 1.8s of 2.2s\n  \"يُعلن الفائز فجر الجمعة…\" 3.0s of 3.4s"
+  },
+  {
+   "stage": "smear",
+   "detail": "ValueError: /home/runner/actions-runner/_work/dxb-assets/dxb-assets/cards/2026-12/tga-goty-nominees-narrated-reel-v3.mp4: blocky smear at 8.17 to 8.77 s (peak 18.1); look at the frames, then re-fetch the source or pass block_ok=[[t0, t1, reason]]"
   },
   {
    "stage": "fill",
-   "detail": "ValueError: an empty band in the finished Reel (no empty band at any second, Mohammad 8 Nov 2026): 0.05 s: 396 px of empty band from y 1052; 1.49 s: 304 px of empty band from y 1052; 3.83 s: 248 px of empty band from y 1120; 8.97 s: 204 px of empty band from y 1164; 15.42 s: 220 px of empty band from y 1076. Keep the headline in the top band and a line in the bottom band at every second (showcase layout), or fill the frame cropped to the subject."
-  },
-  {
-   "stage": "voice",
-   "detail": "voicecheck: fail b: captions off the spoken words or not held: {\"words_from\": \"audio (transcriber + voice onset)\", \"captions\": 10, \"shown\": 10, \"rows\": [{\"caption\": \"ست ألعاب، وجائزة واحدة.\", \"spoken_s\": 0.56, \"shown_s\": 0.7, \"until_s\": 3.1, \"delta_s\": 0.14, \"ok\": true}, {\"caption\": \"تتنافس على لقب لعبة العام\", \"spoken_s\": 3.15, \"shown_s\": 3.3, \"until_s\": 4.95, \"delta_s\": 0.15, \"ok\": true}, {\"caption\": \"في The Game Awards: GTA VI،\", \"spoken_s\": 5.0, \"shown_s\": 5.15, \"until_s\": 6.2, \"delta_s\": 0.15, \"ok\": true}, {\"caption\": \"و Ocarina of Time،\", \"spoken_s\": 7.34, \"shown_s\": 6.4, \"until_s\": 9.1, \"delta_s\": -0.94, \"ok\": false}, {\"caption\": \"و 007 First Light"
+   "detail": "ValueError: an empty band in the finished Reel (no empty band at any second, Mohammad 8 Nov 2026): 0.05 s: 396 px of empty band from y 1052; 1.49 s: 304 px of empty band from y 1052; 3.83 s: 248 px of empty band from y 1120; 5.21 s: 312 px of empty band from y 1052; 8.99 s: 204 px of empty band from y 1164; 13.12 s: 196 px of empty band from y 1172; 15.38 s: 220 px of empty band from y 1076. Keep the headline in the top band and a line in the bottom band at every second (showcase layout), or fill the frame cropped to the subject."
   }
  ],
  "ladder": [
   {
    "kind": "picture",
-   "slot": 5,
+   "slot": 3,
    "step": "a",
-   "why": "tga26-control-resonant.mp4: shot ended before the first video frame (1.02 s); moved to 1.07 s"
+   "why": "blocked (couple in a shower; a dancer in a red-lit club): moved to gta6-launch-master.mp4 at 41.39 s (evenly spaced)"
   },
   {
    "kind": "picture",
-   "slot": 2,
-   "step": "a",
-   "why": "blocked (couple in a shower; a dancer in a red-lit club): moved to gta6-launch-master.mp4 at 41.37 s (evenly spaced)"
-  },
-  {
-   "kind": "picture",
-   "slot": 9,
+   "slot": 10,
    "step": "a",
    "why": "blocked (two women in costume on a club stage): moved to gta6-launch-master.mp4 at 61.35 s (evenly spaced)"
   }
  ],
- "job_to_pass_min": 16.5,
- "at": "2026-12-08T16:36:55Z",
+ "job_to_pass_min": 6.2,
+ "at": "2026-12-08T16:45:51Z",
  "findings": [],
  "notes": [
-  "first frame: shot 6 tga26-pbz.mp4 starts at 0.0 s, the video at 0.45 s; its first 0.45 s are lost",
+  "first frame: shot 6 tga26-control-resonant.mp4 starts at 0.0 s, the video at 1.02 s; its first 1.02 s are lost",
+  "first frame: shot 7 tga26-pbz.mp4 starts at 0.0 s, the video at 0.45 s; its first 0.45 s are lost",
   "length 21.6 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
   "source quality: tga26-oot.mp4: low bitrate 2.8 Mbps (floor 3.0 Mbps for 1280x720 at 30 fps) (lowbit)",
   "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
-  "voicecheck: fail b: captions off the spoken words or not held: {\"words_from\": \"audio (transcriber + voice onset)\", \"captions\": 10, \"shown\": 10, \"rows\": [{\"caption\": \"ست ألعاب، وجائزة واحدة.\", \"spoken_s\": 0.56, \"shown_s\": 0.7, \"until_s\": 3.1, \"delta_s\": 0.14, \"ok\": true}, {\"caption\": \"تتنافس على لقب لعبة العام\", \"spoken_s\": 3.15, \"shown_s\": 3.3, \"until_s\": 4.95, \"delta_s\": 0.15, \"ok\": true}, {\"caption\": \"في The Game Awards: GTA VI،\", \"spoken_s\": 5.0, \"shown_s\": 5.15, \"until_s\": 6.2, \"delta_s\": 0.15, \"ok\": true}, {\"caption\": \"و Ocarina of Time،\", \"spoken_s\": 7.34, \"shown_s\": 6.4, \"until_s\": 9.1, \"delta_s\": -0.94, \"ok\": false}, {\"caption\": \"و 007 First Light",
-  "render_job: lifeless: {\"score\": 29.0, \"still_share\": 0.353, \"longest_still\": 2.9, \"cuts_per_10s\": 2.33, \"held_under_text\": 0.0, \"secs\": 21.5, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+  "render_job: lifeless: {\"score\": 33.2, \"still_share\": 0.381, \"longest_still\": 2.9, \"cuts_per_10s\": 1.86, \"held_under_text\": 0.009, \"secs\": 21.5, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
  ],
  "autofixed": [],
- "job_sha": "6c44e34367650eb770f393a1df322afb0739ae4c",
- "dispatches": 3,
+ "job_sha": "b507d3b1caf756d4e18a846b157de1b88003ce3b",
+ "dispatches": 4,
  "source_summary": {
   "min_height": 720,
   "max_zoom": 2.67,
@@ -75,18 +65,17 @@
   "cards/2026-12/tga-goty-nominees-narrated-look-3.jpg"
  ],
  "person_shown": "n/a",
- "sound": "bed:neon_d (six games from six trailers: one game's music under all six would favour it; the house bed sits under the voice)",
+ "sound": "bed:neon_c (six games from six trailers: one game's music under all six would favour it; the house bed sits under the voice)",
  "shot_read": null,
  "job_path": "jobs/done/tga-goty-nominees-narrated.json",
  "stage_minutes": {
-  "queue": 10.17,
-  "setup": 0.17,
-  "fetch": 1.24,
-  "shots": 0.29,
-  "checks": 0.25,
-  "render": 3.14,
-  "after": 0.77,
-  "upload": 0.18,
-  "job": 5.7
+  "queue": 0.02,
+  "setup": 0.13,
+  "fetch": 0.99,
+  "shots": 0.32,
+  "checks": 0.26,
+  "render": 3.06,
+  "after": 0.92,
+  "job": 5.57
  }
 }

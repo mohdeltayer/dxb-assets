@@ -6,7 +6,7 @@
  "skin": "house",
  "built_by": "production-1",
  "render_lane": "server",
- "out": "cards/2026-12/tga-goty-nominees-narrated-reel-v2.mp4",
+ "out": "cards/2026-12/tga-goty-nominees-narrated-reel-v3.mp4",
  "game": "The Game Awards",
  "game_short": "The Game Awards",
  "cover_subject": "The Game Awards",
@@ -516,146 +516,9 @@
  },
  "notes": "Narrated Reel (Mohammad, 8 Dec 2026, TGA coverage piece 1; build as a DRAFT, he listens first). Script read exactly as given. ElevenLabs HMIDA (JjTirzdD7T3GMLkwdd3a), eleven_v4, one take: 256 characters, 256 credits, 20.48 s; word times from the connector. Grammar stage: no required grammar or spelling edits; one house-rule note left as written on Mohammad's 'read exactly': «يُعلن الفائز» for a future event would take «سيُعلن» under the 5 Dec verb rule. Nominees as verified 6 Dec (exemplar-list-goty-nominees-6). Shots: the exemplar's checked moments on each official trailer, the show's own logo stills on the open and the date line.",
  "sensitive": "Resident Evil Requiem: the exemplar's checked moment (no gore)",
- "captions": [
-  [
-   0.05,
-   2.64,
-   "ست ألعاب، وجائزة واحدة."
-  ],
-  [
-   2.64,
-   4.5,
-   "تتنافس على لقب لعبة العام"
-  ],
-  [
-   4.5,
-   5.78,
-   "في The Game Awards: GTA VI،"
-  ],
-  [
-   5.78,
-   8.66,
-   "و Ocarina of Time،"
-  ],
-  [
-   8.66,
-   9.73,
-   "و 007 First Light،"
-  ],
-  [
-   9.73,
-   10.8,
-   "و Control Resonant،"
-  ],
-  [
-   10.8,
-   12.24,
-   "و Phantom Blade Zero،"
-  ],
-  [
-   12.24,
-   14.76,
-   "و Resident Evil Requiem."
-  ],
-  [
-   14.76,
-   17.79,
-   "يُعلن الفائز فجر الجمعة\nبتوقيت الإمارات."
-  ],
-  [
-   17.79,
-   20.2,
-   "من تختارون؟\nاكتبوا لنا توقعاتكم."
-  ]
- ],
- "voice_master": {
-  "file": "tga-goty-nominees-hmida.mp3",
-  "lead": 0.5,
-  "tail": 1.0,
-  "take_secs": 20.506,
-  "last_word_end": 20.2
- },
- "voice_open": {
-  "file": "tga-goty-nominees-hmida.mp3",
-  "duck_db": 18,
-  "mode": "speech",
-  "offset": 0.5
- },
- "lines": [],
- "autofix": false,
- "story_blocks": false,
- "cut": true,
  "pace_ok": "narrated Reel: shots cut on the voice's pauses",
- "shots": [
-  [
-   "tga-logo-a.png",
-   0.0,
-   3.02,
-   0.5
-  ],
-  [
-   "tga-logo-b.png",
-   0.0,
-   1.74,
-   0.5
-  ],
-  [
-   "gta6-launch-master.mp4",
-   39.1,
-   1.16,
-   null
-  ],
-  [
-   "tga26-oot.mp4",
-   34.63,
-   2.76,
-   null
-  ],
-  [
-   "tga26-007-c.mp4",
-   5.85,
-   0.95,
-   null
-  ],
-  [
-   "tga26-control-resonant.mp4",
-   0.0,
-   0.95,
-   null
-  ],
-  [
-   "tga26-pbz.mp4",
-   0.0,
-   1.32,
-   null
-  ],
-  [
-   "tga26-re9.mp4",
-   4.51,
-   2.4,
-   null
-  ],
-  [
-   "tga-logo-c.png",
-   0.0,
-   2.91,
-   0.5
-  ],
-  [
-   "gta6-launch-master.mp4",
-   60.0,
-   1.86,
-   null
-  ],
-  [
-   "tga26-oot.mp4",
-   20.0,
-   2.94,
-   null
-  ]
- ],
  "rerender": {
   "reason": "wrong_subject",
-  "note": "v1: every «و <name>» phrase started a second early: the transcriber heard «و Ocarina» as one word and the matcher stepped back to the previous word, so Ocarina footage ran under \"GTA VI\". narrate.split_glued fixes the match (all ten phrases within 0.08 s of the connector word times); the GTA phrase now opens on the show logo and cuts to GTA VI as it is said."
+  "note": "v1 and v2 carried captions and shot lengths written by a local narrate.py expand preview (old matcher), which the server places as written; v3 has them removed so the server times them from the take with the fixed matcher. The GTA phrase opens on the show logo and cuts to GTA VI as it is said."
  }
 }
