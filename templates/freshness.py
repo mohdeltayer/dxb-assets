@@ -118,6 +118,13 @@ def run(job, upath=None, budget=BUDGET):
                 if job.get('shots') in (None, 'auto') or job.get('shots_auto'):
                     keep = {a['file'] for a in old}
                     job['footage'] = [it for it in job['footage'] if it.get('file') not in keep]
+                    # shots and the track follow onto the newer trailer: a shot left on a dropped file is never fetched
+                    # (8 Dec 2026, PlayStation Wrap-Up: the render crashed on the missing launch trailer)
+                    if isinstance(job.get('shots'), list):
+                        job['shots'] = [[new['file'], 'auto'] + list(sh[2:]) if isinstance(sh, list) and sh and
+                                        sh[0] in keep else sh for sh in job['shots']]
+                    if isinstance(job.get('track'), list) and job['track'] and job['track'][0] in keep:
+                        job['track'] = [new['file'], 0.0]
                     rep['actions'].append('older videos left out (the server picks the shots)')
         # the item's own art first for a DLC, update, edition or event story
         import opener as OP
