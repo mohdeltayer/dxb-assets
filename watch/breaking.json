@@ -1,10 +1,29 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-08T20:30:05Z",
- "seq": 1449,
+ "generated_at": "2026-12-08T20:40:15Z",
+ "seq": 1450,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 35704,
+   "source": "Marvel Entertainment (YouTube)",
+   "source_kind": "youtube",
+   "title": "Ready for this team-up.",
+   "url": "https://www.youtube.com/shorts/HgJXvb7utnM",
+   "published": "2026-12-08T20:30Z",
+   "first_seen": "2026-12-08T20:40:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i1.ytimg.com/vi/HgJXvb7utnM/hqdefault.jpg"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1450
+  }
+ ],
+ "recent": [
   {
    "id": 35703,
    "source": "Xbox Wire",
@@ -41,9 +60,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1449
-  }
- ],
- "recent": [
+  },
   {
    "id": 35702,
    "source": "Marvel Entertainment (YouTube)",
@@ -1262,7 +1279,7 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-08T20:30:05Z",
+  "last_poll_at": "2026-12-08T20:40:14Z",
   "sources_enabled": 112,
   "sources_ok": 111,
   "sources_failing": 1,
