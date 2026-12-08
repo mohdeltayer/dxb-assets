@@ -11,6 +11,7 @@ on:
     branches: [frame-samples]
     paths:
       - 'jobs/samples/**'
+      - 'jobs/replay-frame.txt'
       - 'templates/samples/**'
       - '.github/workflows/frame-samples.yml'
 
@@ -31,6 +32,8 @@ jobs:
           sparse-checkout: |
             templates
             jobs/samples
+            jobs/done
+            jobs/replay-frame.txt
             arabic
             newsroom/stories
       - name: Env
@@ -64,7 +67,18 @@ jobs:
           python -m pip install -q torch torchvision --index-url https://download.pytorch.org/whl/cpu
           python -m pip install -q pillow numpy soundfile pedalboard ultralytics opencv-python-headless
           mkdir -p "$DXB_UPLOADS" "$(dirname "$YOLO_WEIGHTS")"
+      - name: Replay published jobs on the v2 frame (8 Dec 2026)
+        if: hashFiles('jobs/replay-frame.txt') != ''
+        run: |
+          mkdir -p cards/test/frame-replay
+          for n in $(grep -v '^#' jobs/replay-frame.txt); do
+            start=$(date +%s)
+            timeout 600 python templates/samples/framereplay.py "jobs/done/$n.json" "cards/test/frame-replay/$n.mp4" 2>&1 | tee "cards/test/frame-replay/$n.log" | tail -40
+            [ -f "cards/test/frame-replay/$n.mp4" ] && r=PASS || r=FAILED
+            echo "$r $n: $(( $(date +%s) - start )) s" | tee -a "$GITHUB_STEP_SUMMARY" cards/test/frame-replay/summary.txt
+          done
       - name: Render the samples
+        if: hashFiles('jobs/replay-frame.txt') == ''
         run: |
           mkdir -p cards/test/frame-samples
           for s in jobs/samples/*.json; do
@@ -77,7 +91,7 @@ jobs:
         run: |
           git config user.name "dxb-frame-samples"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add --sparse -f cards/test/frame-samples || true
+          git add --sparse -f cards/test/frame-samples cards/test/frame-replay 2>/dev/null || git add --sparse -f cards/test/frame-replay || true
           git diff --cached --quiet && { echo "nothing rendered"; exit 0; }
-          git commit -q -m "frame samples: renders (7 Dec 2026, samples only)"
+          git commit -q -m "frame samples: renders (samples and replays only, nothing live)"
           for i in 1 2 3; do git pull -q --rebase origin frame-samples && git push -q origin HEAD:frame-samples && break; sleep 5; done
