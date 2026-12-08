@@ -1478,3 +1478,25 @@ screens) skipped. Exceptions: a publisher's vertical cut runs full screen; a ful
 "full_crop_reason", on shots without on-screen text. Code: render_job.default_layout (showcase_fit 'full', showcase_bg
 'flat'), slip lane included. Contract: ops/READ-FIRST.md "The Reel layout". A change needs an order from Mohammad that
 names the layout; a finding or a fix for something else never changes it.
+
+## Narrated Reels: captions on the voice, music under it, the item's own art (Mohammad, 7 Dec 2026)
+Case: the narrated Fire Emblem wave 2 rebuild (v5). The captions ran about 2.8 s behind the voice (the key art cover was
+joined ahead of the body after the captions were placed, while the voice was laid from 0.5 s); the music sat a median
+11.3 dB under the voice (duck 12 dB); the Reel used the base game's art for a story about the DLC's second wave. The
+three timing checks had never run on the server, only by hand.
+1. Captions: each caption appears within 0.3 s of its first spoken word and stays until the next begins. The times come
+   from the take's own audio (the transcriber's word starts moved to the voice's onset after a pause; the connector's
+   word times only when there is no transcriber), never an estimate or even spacing (`narrate.phrase_times`). When a
+   cover is joined ahead of the body, the voice moves by the cover's length (`render_job`, `voice_master.cover_s`).
+2. Music under the voice: while the narrator speaks, everything else sits at least 18 dB below the voice, and comes back
+   up only in pauses longer than 1 s and after the last word (`voiceopen` mode "speech": the depth is measured frame by
+   frame on the voice and the Reel's sound, aimed 23 dB, at least 18 dB of cut).
+3. Checks on every narrated Reel, run by the render on the file that ships (`voicecheck.py`): a the take whole and in
+   place; b each caption against its first spoken word read from the audio, and held until the next (a blank over 0.3 s
+   between two captions fails); c the last word before the end card; d the voice and music levels while he speaks, a
+   median gap under 15 dB fails. Any failure, or a check that cannot run, fails qc, so the Reel never posts.
+4. The image comes from the thing the story is about. A story about a DLC, an update, an edition or an event uses that
+   item's own official art first (footage items with "kind": "keyart", "subject": true; the job's "art_subject", or read
+   from the headline and hook), from the publisher's own announcement or press page, and in the body on the lines about
+   it. The base game's art only when none exists: the render logs "base game art for a <kind> story" and the board line
+   of that Reel says so.

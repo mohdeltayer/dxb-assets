@@ -891,6 +891,29 @@ def steam_art(app):
         return old
 
 
+SUBJECT_WORDS = {                                # the kind of item a story is about, from its own words (7 Dec 2026)
+    'dlc': ('توسعة', 'حزمة التوسعة', 'الموجة الثانية', 'الموجة الأولى', 'الموجة الثالثة', 'محتوى إضافي', 'DLC',
+            'Expansion Pass', 'expansion'),
+    'update': ('تحديث',),
+    'edition': ('إصدار خاص', 'نسخة خاصة', 'نسخة فاخرة', 'نسخة المجمع', 'Edition'),
+    'event': ('فعالية', 'بطولة', 'حفل', 'مهرجان'),
+}
+
+
+def art_subject(job):
+    """'dlc' | 'update' | 'edition' | 'event' | None: the item the story is about when it is not the base game. The job
+    may name it ("art_subject"); otherwise the headline and the hook are read (the spoken text names updates in passing,
+    so it is not read)."""
+    v = job.get('art_subject')
+    if v is not None:
+        return str(v) or None
+    text = ' '.join(str(job.get(k) or '') for k in ('headline', 'opener_hook', 'hook', 'hook_short'))
+    for kind, words in SUBJECT_WORDS.items():
+        if any(w.lower() in text.lower() for w in words):
+            return kind
+    return None
+
+
 def cover_sources(job, upath, tmp):
     """[(kind, local path, url)] in Mohammad's cover order (7 Dec 2026, 1): a people story's credited photo; an event's
     official art; the game's official key art: the key art kept for this game (game-art file), Steam's portrait capsule
@@ -910,6 +933,19 @@ def cover_sources(job, upath, tmp):
         if out:
             return out
     art_dir = os.path.join(upath, 'art')
+    kind_ = art_subject(job)                    # the image comes from the thing the story is about (Mohammad, 7 Dec
+    if kind_:                                   # 2026): a DLC, update, edition or event uses its own official art first
+        for it in job.get('footage') or []:
+            if isinstance(it, dict) and it.get('kind') == 'keyart' and it.get('subject') and it.get('file'):
+                add(f'{kind_} art (official)', os.path.join(upath, it['file']), it.get('url'))
+        if out:
+            job['cover_art_subject'] = kind_
+            print(f"opener: cover art from the {kind_} itself ({len(out)} official image(s)); the base game's art is "
+                  'not used', flush=True)
+            return out
+        job['cover_base_art'] = (f"base game art for a {kind_} story: no official art for the {kind_} itself in the job "
+                                 '(footage items with "kind": "keyart", "subject": true)')
+        print(f"opener: {job['cover_base_art']}", flush=True)
     ev = job.get('event_art')
     if ev:
         add('event art', FP.fetch(ev, art_dir) if str(ev).startswith('http') else os.path.join(upath, ev),

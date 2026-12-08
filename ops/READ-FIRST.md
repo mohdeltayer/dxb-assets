@@ -217,6 +217,13 @@ story; the cover names the subject. Detail: STYLE.md "Voiced Reels: the voice is
 6. Labels and records: every narrated Reel takes the Publer label "sound:voiced" (in place of sound:trailer or
    sound:bed), and a line in the format ledger (`python3 templates/formats.py add <name> <template> house --voiced`), so views can be compared with text Reels at the Tuesday audit.
 
+## 4e2. Narrated Reels: captions on the voice, music under it, the item's own art (Mohammad, 7 Dec 2026)
+Captions within 0.3 s of their first spoken word and held to the next, timed from the take's audio; the music at least
+18 dB under the voice while he speaks, up only in pauses over 1 s and after the last word; voicecheck a to d run in the
+render and a failure fails qc; a DLC, update, edition or event story uses the item's own official art first (footage
+items "kind": "keyart", "subject": true), base game art only when none exists and the board line says so. Detail:
+STYLE.md "Narrated Reels: captions on the voice, music under it, the item's own art".
+
 ## 4f. One story, one post: the Publer gate (Mohammad, 6 Dec 2026, after Overwatch Hudson went out twice)
 Case: one Production 2 job posted on all three platforms at 10:51 and 13:00 Dubai, labelled
 story:2026-12-06-overwatch-hudson-gameplay-trailer-season-6-dec-8 and story:overwatch-hudson-gameplay-trailer-season-6.

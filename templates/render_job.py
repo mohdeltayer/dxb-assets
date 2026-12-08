@@ -2395,6 +2395,57 @@ def first_frame_check(job):
 PLATE_FLAT = 0.72          # share of a still cover's pixels with no detail above which it is a plate on a plain ground
 
 
+def _probe_dur(p):
+    r = subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', p],
+                       capture_output=True, text=True)
+    try:
+        return float(r.stdout.strip())
+    except ValueError:
+        return 0.0
+
+
+def voice_checks(job, video, spec_):
+    """voicecheck a to d on a narrated Reel (Mohammad, 7 Dec 2026): the take whole and in place, each caption within
+    0.3 s of its first spoken word (read from the audio) and held until the next, the last word before the end card, the
+    music at least 15 dB under the voice while he speaks. Prints VOICECHECK_JSON and 'voicecheck: fail ...' notes, which
+    qc turns into findings. A check that cannot run is a finding too: a narrated Reel never posts unchecked."""
+    import tempfile
+    import voicecheck as VC
+    if not spec_:
+        print('voicecheck: fail: no take on disk to check against', flush=True)
+        return None
+    tmpj = tempfile.mktemp(suffix='.json')
+    try:
+        json.dump(job, open(tmpj, 'w', encoding='utf-8'), ensure_ascii=False)
+        import io
+        import contextlib
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf):
+            VC.main(video, spec_[0], tmpj)
+        txt = buf.getvalue()
+        print(txt, end='', flush=True)
+        line = next((l for l in txt.splitlines() if l.startswith('VOICECHECK_JSON: ')), None)
+        r = json.loads(line[len('VOICECHECK_JSON: '):]) if line else None
+    except Exception as e:                      # noqa: BLE001
+        print(f'voicecheck: fail: the checks could not run ({type(e).__name__}: {e})', flush=True)
+        return None
+    finally:
+        try:
+            os.remove(tmpj)
+        except OSError:
+            pass
+    if not r:
+        print('voicecheck: fail: no result', flush=True)
+        return None
+    _times_note(job, 'voicecheck', {k: r[k].get('ok') for k in 'abcd'} | {'gap_db': r['d'].get('gap_db'),
+                'voice_db': r['d'].get('voice_db'), 'music_db': r['d'].get('music_db')})
+    for k, what in (('a', 'take not whole or not in place'), ('b', 'captions off the spoken words or not held'),
+                    ('c', 'last word over the end card'), ('d', 'music under 15 dB below the voice')):
+        if not r[k].get('ok'):
+            print(f'voicecheck: fail {k}: {what}: ' + json.dumps(r[k], ensure_ascii=False)[:600], flush=True)
+    return r
+
+
 def cover_picture_check(job):
     """adv-20261108-numbers-cards-grid item 2 (build 9 Nov 2026): a still that opens the Reel is a picture (key art, a
     trailer frame), never a logo plate or a figure on the plain ground. Read at a quarter of 9:16: when over PLATE_FLAT
@@ -3312,7 +3363,15 @@ def run(job, draft=False):
         import opener as OP
         import softgate as SG_
         OP.cover_hook(job)                      # never guarded: a cover hook cut or unfitting stops the Reel (5 Dec 2026)
+        before_ = _probe_dur(video)
         note = SG_.guarded('opener', OP.build, job, C.U, video, shot_list)
+        added_ = round(max(0.0, _probe_dur(video) - before_), 3)
+        if job.get('voice_open') and isinstance(job['voice_open'], dict) and added_ > 0.05:
+            job['voice_open']['offset'] = round(float(job['voice_open'].get('offset', 0.0)) + added_, 3)   # the cover sits
+            if isinstance(job.get('voice_master'), dict):   # ahead of the body: the voice moves with the captions
+                job['voice_master']['cover_s'] = added_     # (Fire Emblem, 7 Dec 2026: the voice ran 2.6 s ahead)
+            print(f'render_job: voice moved {added_:.2f} s for the cover, starts at {job["voice_open"]["offset"]:.2f} s',
+                  flush=True)
         print(f'render_job: opener: {note or "not joined (see warnings)"}', flush=True)
         if job.get('cover_source'):              # where every cover came from (Mohammad, 7 Dec 2026, 3)
             _times_note(job, 'cover_source', job['cover_source'])
@@ -3323,6 +3382,8 @@ def run(job, draft=False):
     if job.get('voice_open') and not draft:     # Mohammad's voice as the opening sound (5 Dec 2026, D)
         import voiceopen as VO
         VO.apply(job, video, C.U, ROOT)
+        if job.get('voice_master'):             # the four voice checks on the file that ships (Mohammad, 7 Dec 2026):
+            voice_checks(job, video, VO.spec(job, C.U, ROOT))   # a failure fails qc, so the Reel never posts
     stem = os.path.splitext(out)[0]
     base = re.sub(r'-reel-v\d+$', '', stem)   # matches the workflow's ${stem%-reel-v*}, so v2 and later commit too
     t_render = time.time()

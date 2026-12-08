@@ -42,7 +42,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 
 NOTE = re.compile(r'^(?:source quality|first frame|cover picture|speech check|design pass|render_job: (?:audio split|lifeless|design pass)'
-                  r'|smear check|weak-source path|text check \(estimate\)|pace|length|close|collision|autofocus: profile)[: ].*', re.I)
+                  r'|smear check|weak-source path|text check \(estimate\)|pace|length|close|collision|autofocus: profile|voicecheck)[: ].*', re.I)
 ERR = re.compile(r'(?:Error|ValueError|SystemExit|refused|FAILED|text check: \d+ problem|  - |^autoshots: |no free clean stretch)', re.I)
 # Optional-model warnings are not why a render stops (18 Nov 2026: the face model's "ModuleNotFoundError: mediapipe" line
 # was reported as the only finding of five failed renders, while autoshots had refused for 0 clean stretches).
@@ -93,6 +93,8 @@ def findings_from_notes(job, notes):
             out.append({'check': 'close', 'detail': n})
         elif n.startswith('collision:'):
             out.append({'check': 'collision', 'detail': n})
+        elif n.startswith('voicecheck: fail'):   # a narrated Reel's voice checks (Mohammad, 7 Dec 2026)
+            out.append({'check': 'voice', 'detail': n})
         else:
             m = re.match(r'length ([\d.]+) s before the end card', n)
             if m and float(m.group(1)) < MIN_LENGTH and not _exempt_length(job):
