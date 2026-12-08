@@ -24,20 +24,8 @@
    "detail": "shot 5: playstation-disc-deadline-ps-2.mp4 at 0.0 s: no clear subject (69% empty); soft or blurred (0.7); soft or blurred (1.6); soft or blurred (2.3); too dark; no clean moment among 0 candidates, kept"
   },
   {
-   "stage": "headline",
-   "detail": "headline on 3 lines at the fixed 76 px (write it to two): آخر موعد لطلب أقراص PS5\nلألعاب جديدة: 1 ديسمبر 2027"
-  },
-  {
-   "stage": "headline",
-   "detail": "headline on 3 lines at the fixed 76 px (write it to two): آخر موعد لطلب أقراص PS5\nلألعاب جديدة: 1 ديسمبر 2027"
-  },
-  {
    "stage": "fill",
-   "detail": "ValueError: an empty band in the finished Reel (no empty band at any second, Mohammad 8 Nov 2026): 1.70 s: 172 px of empty band from y 1112; 8.98 s: 172 px of empty band from y 1112; 10.78 s: 172 px of empty band from y 1112; 12.58 s: 196 px of empty band from y 1088; 14.38 s: 268 px of empty band from y 1088; 16.38 s: 172 px of empty band from y 1184. Keep the headline in the top band and a line in the bottom band at every second (showcase layout), or fill the frame cropped to the subject."
-  },
-  {
-   "stage": "lifeless",
-   "detail": "lifeless score 38.6 (still_share 0.44, longest still 1.7 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
+   "detail": "ValueError: an empty band in the finished Reel (no empty band at any second, Mohammad 8 Nov 2026): 12.58 s: 172 px of empty band from y 1112; 14.38 s: 244 px of empty band from y 1112. Keep the headline in the top band and a line in the bottom band at every second (showcase layout), or fill the frame cropped to the subject."
   }
  ],
  "ladder": [
@@ -96,21 +84,19 @@
    "why": "soft shade under line group(s) [0, 2]: bright footage behind them"
   }
  ],
- "job_to_pass_min": 4.2,
- "at": "2026-12-08T22:12:47Z",
+ "job_to_pass_min": 4.4,
+ "at": "2026-12-08T22:18:56Z",
  "findings": [],
  "notes": [
   "length 17.5 s before the end card (target 12 to 20 s)",
   "source quality: playstation-disc-deadline-ps-1.mp4: low bitrate 2.0 Mbps (floor 5.2 Mbps for 2560x1000 at 24 fps) (lowbit)",
   "source quality: playstation-disc-deadline-ps-2.mp4: low bitrate 2.5 Mbps (floor 3.6 Mbps for 1920x638 at 25 fps) (lowbit)",
   "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
-  "render_job: lifeless: {\"score\": 38.6, \"still_share\": 0.44, \"longest_still\": 1.7, \"cuts_per_10s\": 0.54, \"held_under_text\": 0.0, \"secs\": 18.4, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}",
-  "estimate: headline: 23 characters on one line with a Latin name: about 22 fit; cut or rebreak (estimate; the server font check is final)",
-  "estimate: headline: 27 characters on one line with a Latin name: about 22 fit; cut or rebreak (estimate; the server font check is final)"
+  "render_job: lifeless: {\"score\": 29.3, \"still_share\": 0.342, \"longest_still\": 1.3, \"cuts_per_10s\": 1.09, \"held_under_text\": 0.0, \"secs\": 18.4, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
  ],
  "autofixed": [],
- "job_sha": "ad7c5fd0009643e3992a660bf6cf254f8e12d7fe",
- "dispatches": 2,
+ "job_sha": "0d8b9b55919a4667fb5200d2392102f56dfb3a97",
+ "dispatches": 3,
  "source_summary": {
   "min_height": 638,
   "max_zoom": 3.01,
@@ -168,14 +154,13 @@
  },
  "job_path": "jobs/done/playstation-disc-deadline.json",
  "stage_minutes": {
-  "queue": 0.02,
-  "setup": 0.13,
-  "fetch": 0.07,
-  "shots": 0.39,
-  "checks": 0.94,
-  "render": 1.3,
-  "after": 0.64,
-  "upload": 0.08,
-  "job": 3.35
+  "queue": 0.03,
+  "setup": 0.15,
+  "fetch": 0.08,
+  "shots": 0.43,
+  "checks": 0.99,
+  "render": 1.37,
+  "after": 0.63,
+  "job": 3.52
  }
 }
