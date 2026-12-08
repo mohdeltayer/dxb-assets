@@ -836,12 +836,15 @@ def split_cover(job, games, picks, cands, mask, box, upath, tmp, place, rank, se
 HOOK_HALF = 0.56        # the hook block ends in the upper half of the frame (7 Dec 2026, 2)
 MAX_ENLARGE = 1.5       # a cover picture is never enlarged past 1.5x (Mohammad, 8 Dec 2026): above it, whole and smaller
 SCALES, WHOLE = {}, set()
+FORCE_WHOLE = False     # job["cover_whole_art"]: the key art always whole in its own frame (Persona orchestra, 8 Dec 2026)
 
 
 def whole_art(im, out):
     """The art whole, at most 1.5x, in a rounded frame on its own blurred and dimmed copy, in the lower part of the cover
     so the hook and chips sit above it on the blur (Mohammad, 8 Dec 2026; the frame samples' whole-art cover)."""
     from PIL import Image, ImageDraw, ImageFilter, ImageEnhance
+    import reel
+    W, H = reel.W, reel.H
     iw, ih = im.size
     k = max(W / iw, H / ih)
     bg = im.resize((max(W, round(iw * k)) + 1, max(H, round(ih * k)) + 1), Image.BILINEAR)
@@ -1232,8 +1235,10 @@ def designed_cover(job, upath, box, tmp, ground=None, logo=None):
 def build(job, upath, video, resolved=None):
     """Join the opening card ahead of the finished Reel `video` (in place). Returns a note for the log."""
     import reel
+    global FORCE_WHOLE
     SCALES.clear()
     WHOLE.clear()
+    FORCE_WHOLE = bool(job.get('cover_whole_art'))
     opt = job['opener'] if isinstance(job.get('opener'), dict) else {}
     secs = float(opt.get('secs') or SECS)
     shots = [list(s) for s in (resolved or job.get('shots') or []) if isinstance(s, (list, tuple)) and len(s) > 2
@@ -1340,7 +1345,7 @@ def build(job, upath, video, resolved=None):
             iw_, ih_ = im_.size
             k_ = max(W / iw_, H / ih_)
             SCALES[n_] = round(k_, 2)               # the enlargement, read by the quality step (Mohammad, 8 Dec 2026)
-            if n_ >= 200 and k_ > MAX_ENLARGE:      # key art that would be stretched past 1.5x is shown whole and
+            if n_ >= 200 and (k_ > MAX_ENLARGE or FORCE_WHOLE):   # key art past 1.5x (or the job asks) is shown whole and
                 whole_art(im_, fr_)                 # smaller in its own frame on its blurred copy (8 Dec 2026)
                 SCALES[n_] = round(min(MAX_ENLARGE, 1000 / iw_, 1050 / ih_), 2)
                 WHOLE.add(n_)
@@ -1353,7 +1358,7 @@ def build(job, upath, video, resolved=None):
         def clear_of(src, focus, mask_):            # the judge on the same crop with our text moved down by s px
             iw_, ih_ = Image.open(src).size
             k_ = max(W / iw_, H / ih_)
-            if k_ > MAX_ENLARGE:                    # shown whole below the hook (whole_art): only blur under our text
+            if k_ > MAX_ENLARGE or FORCE_WHOLE:     # shown whole below the hook (whole_art): only blur under our text
                 return lambda s: True
             sw, shh = max(W, round(iw_ * k_)), max(H, round(ih_ * k_))
             x_, y_ = round((sw - W) * focus), round((shh - H) * 0.3)
