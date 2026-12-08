@@ -273761,5 +273761,246 @@
   "sound": "trailer-music (ladder b: audio split not applied (music only 29.6% of the track (< 40.0%)) on a trailer track under 4 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or our bed.)",
   "footage": true,
   "upload_secs": 6.0
+ },
+ {
+  "name": "the-planet-crafter-magnetaris-dlc-out-now-steam-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-08T22:36Z",
+  "stages": {
+   "checks": 4.2,
+   "montage": 23.1,
+   "text": 33.3,
+   "audio": 0.6,
+   "outro": 9.9
+  },
+  "total": 71.1,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-08T22:35Z",
+  "finished_at": "2026-12-08T22:36Z",
+  "render_min": 1.19,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "the-planet-crafter-magnetaris-dlc-out-now-steam-dlc-magnetaris-trailer.mp4",
+    "start": 29.58,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.68,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 1,
+    "file": "the-planet-crafter-magnetaris-dlc-out-now-steam-dlc-magnetaris-trailer.mp4",
+    "start": 0.3,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.68,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "the-planet-crafter-magnetaris-dlc-out-now-steam-dlc-magnetaris-trailer.mp4",
+    "start": 14.77,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.68,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "the-planet-crafter-magnetaris-dlc-out-now-steam-dlc-magnetaris-trailer.mp4",
+    "start": 33.78,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.68,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 4,
+    "file": "the-planet-crafter-magnetaris-dlc-out-now-steam-dlc-magnetaris-trailer.mp4",
+    "start": 9.07,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.68,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 1.78,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": true,
+   "tool": "cocktail-fork",
+   "clean": true,
+   "separate_secs": 3.5,
+   "audio_secs": 43.1,
+   "music_pct": 29.6,
+   "leak_pct": 0.1,
+   "thresholds": {
+    "leak_max_pct": 5.0,
+    "music_min_pct": 40.0
+   },
+   "cache": {
+    "hit": 3,
+    "miss": 0
+   },
+   "effects_shots": 0,
+   "mix_secs": 1.4,
+   "secs": 6.1,
+   "ladder": "b",
+   "step_a": {
+    "applied": false,
+    "tool": "cocktail-fork",
+    "clean": false,
+    "separate_secs": 2.9,
+    "audio_secs": 43.1,
+    "music_pct": 29.6,
+    "leak_pct": 0.1,
+    "thresholds": {
+     "leak_max_pct": 5.0,
+     "music_min_pct": 40.0
+    },
+    "cache": {
+     "hit": 3,
+     "miss": 0
+    },
+    "reason": "music only 29.6% of the track (< 40.0%)",
+    "secs": 4.0
+   }
+  },
+  "cover_source": "key art",
+  "cover_fallback": "key art",
+  "cover_reason": "frames: black; figure cut by the edge; figure too small or partial (a hand, a back, a crowd); no character (an object, a hand or scenery)",
+  "lifeless": {
+   "score": 22.3,
+   "still_share": 0.211,
+   "longest_still": 1.5,
+   "cuts_per_10s": 1.41,
+   "held_under_text": 0.0,
+   "secs": 21.3,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 8.9,
+   "shots": 29.4,
+   "checks": 103.4,
+   "render": 228.9,
+   "after": 40.5
+  },
+  "softgate": {
+   "warnings": 4,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 1,
+     "step": "a",
+     "why": "the-planet-crafter-magnetaris-dlc-out-now-steam-dlc-magnetaris-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 2,
+     "step": "a",
+     "why": "the-planet-crafter-magnetaris-dlc-out-now-steam-dlc-magnetaris-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 3,
+     "step": "a",
+     "why": "the-planet-crafter-magnetaris-dlc-out-now-steam-dlc-magnetaris-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "a",
+     "why": "the-planet-crafter-magnetaris-dlc-out-now-steam-dlc-magnetaris-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 2,
+     "step": "a",
+     "why": "the-planet-crafter-magnetaris-dlc-out-now-steam-dlc-magnetaris-trailer.mp4 at 14.77 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "picture",
+     "slot": 3,
+     "step": "a",
+     "why": "the-planet-crafter-magnetaris-dlc-out-now-steam-dlc-magnetaris-trailer.mp4 at 33.78 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "a",
+     "why": "the-planet-crafter-magnetaris-dlc-out-now-steam-dlc-magnetaris-trailer.mp4 at 9.07 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "picture",
+     "slot": 0,
+     "step": "frames",
+     "why": "moved to the-planet-crafter-magnetaris-dlc-out-now-steam-dlc-magnetaris-trailer.mp4 at 29.58 s (source text: Terraformation Index MTi Terraformation)"
+    },
+    {
+     "kind": "picture",
+     "slot": 1,
+     "step": "frames",
+     "why": "moved to the-planet-crafter-magnetaris-dlc-out-now-steam-dlc-magnetaris-trailer.mp4 at 0.3 s (too dark)"
+    },
+    {
+     "kind": "picture",
+     "slot": 2,
+     "step": "frames",
+     "why": "kept: source text: Terraformation Index Terraformation Index; source text: [text]"
+    },
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "frames",
+     "why": "kept: source text: Index Terraformation Index [text]; source text: SET MAG [text] [text]; source text: Terraformation Index Terraformation Index"
+    },
+    {
+     "kind": "sound",
+     "slot": "reel",
+     "step": "b",
+     "why": "audio split not applied (music only 29.6% of the track (< 40.0%)) on a trailer track under 4 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or our b"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 411,
+  "queue_wait_secs": 2,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1287,
+  "peak_mem_mb": 2722,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 112546,
+  "peak_disk_mb": 113698,
+  "min_disk_free_mb": 132408,
+  "setup_min": 0.18,
+  "story": "the-planet-crafter-magnetaris-dlc-out-now-steam",
+  "job_sha": "d712ad89013e16a419b93cc3fa0e7f9afc03f178",
+  "dispatches": 2,
+  "sound": "trailer-music (ladder b: audio split not applied (music only 29.6% of the track (< 40.0%)) on a trailer track under 4 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or our bed.)",
+  "footage": true
  }
 ]
