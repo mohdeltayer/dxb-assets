@@ -1454,6 +1454,17 @@ def game_footage(job):
         have.append(n)
         added += 1
         print(f"render_job: game footage: {n}: Steam app {app}, {vids[0]['name']!r}", flush=True)
+    if added:                                   # the credit names every game shown (8 Dec 2026, GTA VI BAFTA longlist:
+        new = [f.get('game') for f in job['footage'][-added:] if f.get('game')]   # 007 and Control ran as «Rockstar»)
+        for c in job.get('credits') or []:
+            if len(c) > 2 and isinstance(c[2], str) and new:
+                if re.search(r'لقطات من ', c[2]):
+                    c[2] = c[2].rstrip() + ''.join(f' و {n}' for n in new)
+                else:
+                    c[2] = c[2].rstrip() + ' · ولقطات من ' + ' و '.join(new)
+        if not job.get('credits') and job.get('credit') and new:
+            job['credit'] = str(job['credit']).rstrip() + ''.join(f' و {n}' for n in new)
+        print(f"render_job: game footage: credit names {', '.join(new)}", flush=True)
     if missing:
         import softgate as SG_
         SG_.warn('game footage', f"no official footage found for {', '.join(missing)}: those blocks keep the story's footage")
