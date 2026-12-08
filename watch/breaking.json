@@ -1,10 +1,33 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-08T18:10:15Z",
- "seq": 1434,
+ "generated_at": "2026-12-08T18:20:05Z",
+ "seq": 1435,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 35590,
+   "source": "Marvel Entertainment (YouTube)",
+   "source_kind": "youtube",
+   "title": "Avengers: Doomsday | Official Clip \"We've Got Trust Issues\"",
+   "url": "https://www.youtube.com/watch?v=qfp8ZMglYvQ",
+   "published": "2026-12-08T18:00Z",
+   "first_seen": "2026-12-08T18:20:05Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i2.ytimg.com/vi/qfp8ZMglYvQ/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=qfp8ZMglYvQ"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1435
+  }
+ ],
+ "recent": [
   {
    "id": 35589,
    "source": "Xbox (YouTube)",
@@ -25,9 +48,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1434
-  }
- ],
- "recent": [
+  },
   {
    "id": 35585,
    "source": "PlayStation (YouTube)",
@@ -1095,7 +1116,7 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-08T18:10:14Z",
+  "last_poll_at": "2026-12-08T18:20:05Z",
   "sources_enabled": 112,
   "sources_ok": 111,
   "sources_failing": 1,
