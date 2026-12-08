@@ -1,10 +1,33 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-08T18:40:08Z",
- "seq": 1437,
+ "generated_at": "2026-12-08T18:45:21Z",
+ "seq": 1438,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 35651,
+   "source": "PlayStation (YouTube)",
+   "source_kind": "youtube",
+   "title": "Microsoft Flight Simulator 2024 - Embraer Praetor 600 Trailer | PS5 & PS VR2 Games",
+   "url": "https://www.youtube.com/watch?v=uj92n-wUcLI",
+   "published": "2026-12-08T18:30Z",
+   "first_seen": "2026-12-08T18:45:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i2.ytimg.com/vi/uj92n-wUcLI/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=uj92n-wUcLI"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1438
+  }
+ ],
+ "recent": [
   {
    "id": 35639,
    "source": "Xbox (YouTube)",
@@ -25,9 +48,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1437
-  }
- ],
- "recent": [
+  },
   {
    "id": 35630,
    "source": "Marvel Entertainment (YouTube)",
@@ -1126,23 +1147,11 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1370
-  },
-  {
-   "id": 34172,
-   "source": "Nintendo US",
-   "source_kind": "page",
-   "title": "12/07/26 Keep your family’s experiences fun and safe with the Nintendo Switch Parental Controls app Attention parents and guardians (and other curious folks)! P",
-   "url": "https://www.nintendo.com/us/whatsnew/keep-your-familys-experiences-fun-and-safe-with-the-nintendo-switch-parental-controls-app/",
-   "published": null,
-   "first_seen": "2026-12-07T18:45:05Z",
-   "media": [],
-   "breaking_source": true,
-   "breaking_seq": 1368
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-08T18:40:05Z",
+  "last_poll_at": "2026-12-08T18:45:14Z",
   "sources_enabled": 112,
   "sources_ok": 111,
   "sources_failing": 1,
