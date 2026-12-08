@@ -60,6 +60,72 @@ def speech_span(voice):
     return (a, b) if b > a else None
 
 
+PAUSE_UP = 1.0     # narrated Reels (Mohammad, 7 Dec 2026): the music comes back up only in a pause longer than this
+SPEECH_GAP = 23.0  # aimed this far under the voice while he speaks; the measured gap lands about 2 dB lower (the rule
+#                    is 18 dB; voicecheck fails under 15)
+SPEECH_RAMP = 0.25
+
+
+def speech_runs(voice, pause=PAUSE_UP):
+    """[(start, end)] of the voice's speech, joined across pauses shorter than `pause` seconds (silencedetect -40 dB)."""
+    import re
+    r = subprocess.run(['ffmpeg', '-nostdin', '-i', voice, '-af', f'silencedetect=n=-40dB:d={pause}', '-f', 'null', '-'],
+                       capture_output=True, text=True)
+    starts = [float(x) for x in re.findall(r'silence_start: ([0-9.]+)', r.stderr)]
+    ends = [float(x) for x in re.findall(r'silence_end: ([0-9.]+)', r.stderr)]
+    dur = _dur(voice)
+    sil = list(zip(starts, ends + [dur] * (len(starts) - len(ends))))
+    runs, t = [], 0.0
+    for a, b in sil:
+        if a > t + 0.05:
+            runs.append((t, a))
+        t = b
+    if dur > t + 0.05:
+        runs.append((t, dur))
+    return runs
+
+
+def _rms_db(path, start, secs, offset=0.0):
+    """RMS level (dBFS) of `path` from `start` for `secs`, by ffmpeg astats."""
+    import re
+    r = subprocess.run(['ffmpeg', '-nostdin', '-ss', f'{max(0.0, start - offset):.3f}', '-t', f'{secs:.3f}', '-i', path,
+                        '-af', 'aformat=channel_layouts=mono,astats=metadata=0:reset=0', '-f', 'null', '-'],
+                       capture_output=True, text=True)
+    m = re.findall(r'RMS level dB: (-?[0-9.]+|-inf)', r.stderr)
+    try:
+        return float(m[-1])
+    except (IndexError, ValueError):
+        return None
+
+
+def _env_db(path, start=0.0, secs=None, sr=16000, hop=0.05):
+    import numpy as np
+    cmd = ['ffmpeg', '-nostdin', '-v', 'error', '-ss', f'{max(0.0, start):.3f}', '-i', path] + \
+          (['-t', f'{secs:.3f}'] if secs else []) + ['-vn', '-ac', '1', '-ar', str(sr), '-f', 'f32le', '-']
+    x = np.frombuffer(subprocess.run(cmd, capture_output=True).stdout, dtype=np.float32).astype(np.float64)
+    h = int(hop * sr)
+    return 20 * np.log10(np.sqrt(np.convolve(x ** 2, np.ones(h) / h, 'same'))[::h] + 1e-9)
+
+
+def speech_depth(video, voice, runs, offset, gain_db=0.0, gap=SPEECH_GAP, floor=18.0):
+    """The cut (dB) that puts the Reel's own sound `gap` dB under the voice while he speaks, measured frame by frame the
+    way voicecheck d measures it (50 ms frames where he speaks: median voice minus median music at the same seconds).
+    Never less than `floor`."""
+    import numpy as np
+    if not runs:
+        return floor
+    try:
+        ve = _env_db(voice) + gain_db
+        me = _env_db(video, offset, len(ve) * 0.05)
+        n = min(len(ve), len(me))
+        ve, me = ve[:n], me[:n]
+        sp = ve > ve.max() - 30
+        need = float(np.median(me[sp]) - np.median(ve[sp]) + gap)
+    except Exception:                            # noqa: BLE001
+        return max(floor, gap)
+    return round(max(floor, need), 1)
+
+
 def mix(video, voice, duck_db=DUCK_DB, gain_db=0.0, mode='span', offset=0.0):
     """Lay `voice` from 0 s over `video` (in place), the Reel's sound ducked under it. Returns a note.
     mode 'span' (default, Mohammad, 5 Dec 2026: "the voice and the music goes off between sentences, it feels someone is
@@ -70,6 +136,30 @@ def mix(video, voice, duck_db=DUCK_DB, gain_db=0.0, mode='span', offset=0.0):
     try:
         whole = _dur(video)                      # the voice padded with silence to the Reel's length, so the Reel's own
         span = speech_span(voice) if mode == 'span' else None
+        runs = speech_runs(voice) if mode == 'speech' else None
+        if runs:                                 # narrated Reels (Mohammad, 7 Dec 2026): down while he speaks, at least
+            duck_db = speech_depth(video, voice, runs, offset, gain_db)   # 18 dB under the voice, up only in pauses
+            d = 10 ** (-duck_db / 20.0)          # over 1 s and after the last word
+            R = SPEECH_RAMP
+            parts = [f"clip(min((t-{a + offset - R:.3f})/{R}\\,({b + offset + R:.3f}-t)/{R})\\,0\\,1)" for a, b in runs]
+            inside = parts[0] if len(parts) == 1 else 'max(' + '\\,'.join(parts[:2]) + ')'
+            for q in parts[2:]:
+                inside = f'max({inside}\\,{q})'
+            env = f"1-(1-{d:.5f})*{inside}"
+            dl = int(round(offset * 1000))
+            delay = f'adelay={dl}|{dl},' if dl else ''
+            fc = (f"[1:a]aresample=48000,aformat=channel_layouts=stereo,volume={gain_db}dB,{delay}"
+                  f"apad=whole_dur={whole:.3f}[vm];"
+                  f"[0:a]aresample=48000,aformat=channel_layouts=stereo,volume=eval=frame:volume='{env}'[duck];"
+                  f"[duck][vm]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95[a]")
+            out = os.path.join(tmp, 'voiced.mp4')
+            subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-y', '-i', video, '-i', voice, '-filter_complex', fc,
+                            '-map', '0:v', '-map', '[a]', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k',
+                            '-movflags', '+faststart', out], check=True)
+            shutil.move(out, video)
+            return (f'voice {os.path.basename(voice)} ({_dur(voice):.1f} s) over the Reel from {offset:.2f} s, the music '
+                    f'{duck_db:.1f} dB down over {len(runs)} speech runs (up only in pauses over {PAUSE_UP:.0f} s and after '
+                    f'the last word)')
         if span and offset:                      # the voice starts `offset` s into the Reel (voice master: the lead before
             span = (span[0] + offset, span[1] + offset)   # the first word); the take itself is never cut or stretched
         dl = int(round(offset * 1000))

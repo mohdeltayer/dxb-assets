@@ -266,6 +266,10 @@ jobs:
           trap 'python templates/runner_stats.py stop "$stats" || true' EXIT
           export LOOK_ENTRY="$RUNNER_TEMP/look.json"    # theme and style of the Reel, for the look ledger (no three in a row)
           export AUTOFIX_JSON="$RUNNER_TEMP/autofix.json" AUTOFIX_JOB="$RUNNER_TEMP/job-fixed.json"
+          if python -c "import json,sys; sys.exit(0 if json.load(open('$JOB')).get('narration') else 1)"; then   # narrated: the voice
+            python -c "import faster_whisper" 2>/dev/null || python -m pip install -q --timeout 60 --retries 3 faster-whisper \
+              || echo "faster-whisper did not install: the voice checks fail the Reel"   # checks read the take (7 Dec 2026)
+          fi
           python templates/render_job.py run "$JOB"
           [ -f "$AUTOFIX_JOB" ] && cp "$AUTOFIX_JOB" "$JOB"
           echo "RENDER_SECS=$(( $(date +%s) - start ))" >> "$GITHUB_ENV"

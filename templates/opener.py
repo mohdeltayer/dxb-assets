@@ -891,6 +891,29 @@ def steam_art(app):
         return old
 
 
+SUBJECT_WORDS = {                                # the kind of item a story is about, from its own words (7 Dec 2026)
+    'dlc': ('توسعة', 'حزمة التوسعة', 'الموجة الثانية', 'الموجة الأولى', 'الموجة الثالثة', 'محتوى إضافي', 'DLC',
+            'Expansion Pass', 'expansion'),
+    'update': ('تحديث',),
+    'edition': ('إصدار خاص', 'نسخة خاصة', 'نسخة فاخرة', 'نسخة المجمع', 'Edition'),
+    'event': ('فعالية', 'بطولة', 'حفل', 'مهرجان'),
+}
+
+
+def art_subject(job):
+    """'dlc' | 'update' | 'edition' | 'event' | None: the item the story is about when it is not the base game. The job
+    may name it ("art_subject"); otherwise the headline and the hook are read (the spoken text names updates in passing,
+    so it is not read)."""
+    v = job.get('art_subject')
+    if v is not None:
+        return str(v) or None
+    text = ' '.join(str(job.get(k) or '') for k in ('headline', 'opener_hook', 'hook', 'hook_short'))
+    for kind, words in SUBJECT_WORDS.items():
+        if any(w.lower() in text.lower() for w in words):
+            return kind
+    return None
+
+
 def cover_sources(job, upath, tmp):
     """[(kind, local path, url)] in Mohammad's cover order (7 Dec 2026, 1): a people story's credited photo; an event's
     official art; the game's official key art: the key art kept for this game (game-art file), Steam's portrait capsule
@@ -910,6 +933,19 @@ def cover_sources(job, upath, tmp):
         if out:
             return out
     art_dir = os.path.join(upath, 'art')
+    kind_ = art_subject(job)                    # the image comes from the thing the story is about (Mohammad, 7 Dec
+    if kind_:                                   # 2026): a DLC, update, edition or event uses its own official art first
+        for it in job.get('footage') or []:
+            if isinstance(it, dict) and it.get('kind') == 'keyart' and it.get('subject') and it.get('file'):
+                add(f'{kind_} art (official)', os.path.join(upath, it['file']), it.get('url'))
+        if out:
+            job['cover_art_subject'] = kind_
+            print(f"opener: cover art from the {kind_} itself ({len(out)} official image(s)); the base game's art is "
+                  'not used', flush=True)
+            return out
+        job['cover_base_art'] = (f"base game art for a {kind_} story: no official art for the {kind_} itself in the job "
+                                 '(footage items with "kind": "keyart", "subject": true)')
+        print(f"opener: {job['cover_base_art']}", flush=True)
     ev = job.get('event_art')
     if ev:
         add('event art', FP.fetch(ev, art_dir) if str(ev).startswith('http') else os.path.join(upath, ev),
@@ -960,7 +996,7 @@ def art_rank(v, shift):
             v.get('subject') in ('face', 'figure'), bool(v.get('ok')))
 
 
-def hook_shift(frame, box):
+def hook_shift(frame, box, verify=None, logos=()):
     """Pixels to move the hook block down (7 Dec 2026, 2): the calmest band in the upper half, never across a face or
     read text. Detail is measured as edge strength under the block (a logo, a face, a busy figure all score high);
     0 keeps the hook under the chip. None when every place in the upper half crosses a face."""
@@ -979,23 +1015,31 @@ def hook_shift(frame, box):
         for o in obs:                           # around it (Galactic Racer, 7 Dec 2026: the hook sat on the alien's head)
             w_, h_ = o[2] - o[0], o[3] - o[1]
             hard.append((o[0] - 0.35 * w_, o[1] - 0.6 * h_, o[2] + 0.35 * w_, o[3] + 0.6 * h_))
-        obs += [tuple(t[:4]) for t in det.get('text') or []] + [tuple(w[1:5]) for w in FP.words(frame)]
+        read = [tuple(w[1:5]) for w in FP.words(frame)]
+        for x0_, y0_, x1_, y1_ in read + [tuple(b) for b in logos]:   # logos read on the source art (the enlarged
+                                                                       # crop reads nothing there, Galactic Racer)         # the art's own logo, never under our hook (Galactic Racer, 7 Dec 2026:
+            hh = y1_ - y0_                      # off the faces, the hook went onto «GALACTIC RACER»); a read word is
+            if hh >= 0.015:                     # one line of a logo block: its lines above and below count too
+                hard.append((max(0.0, x0_ - 0.06), max(0.0, y0_ - hh), min(1.0, x1_ + 0.06), min(1.0, y1_ + 1.6 * hh)))
+        obs += [tuple(t[:4]) for t in det.get('text') or []] + read
     except Exception as e:                      # noqa: BLE001
         print(f'opener: hook placement read failed ({type(e).__name__}); detail only', flush=True)
         hard = []
     edges = Image.open(frame).convert('L').resize((W // 4, H // 4)).filter(ImageFilter.FIND_EDGES)
     x0, y0, x1, y1 = box
     limit = min(int(H * HOOK_HALF), reel.GRID_TOP + W * 4 // 3) - 10
-    best = None
+    cands = []
     for s in range(0, max(1, limit - int(y1)) + 1, 20):
         hit = lambda os_: [o for o in os_ if o[0] * W < x1 and o[2] * W > x0 and o[1] * H < y1 + s and o[3] * H > y0 + s]
         if hit(hard):
             continue                            # never across a face
         det_ = ImageStat.Stat(edges.crop((int(x0 / 4), int((y0 + s) / 4), int(x1 / 4), int((y1 + s) / 4)))).mean[0]
         cost = det_ + 40 * len(hit(obs)) + s * 0.01   # read text is as bad as a busy band; a little bias to the top
-        if best is None or cost < best[0]:
-            best = (cost, s)
-    return None if best is None else best[1]
+        cands.append((cost, s))
+    for _, s in sorted(cands):                  # the cover judge has the last word (7 Dec 2026, Galactic Racer: the
+        if verify is None or verify(s):         # placement missed the alien's face the judge found under the hook)
+            return s
+    return None
 
 
 def salient_focus(path, ww):
@@ -1272,6 +1316,35 @@ def build(job, upath, video, resolved=None):
             im_.crop((x_, y_, x_ + W, y_ + H)).save(fr_)
             return fr_
 
+        def clear_of(src, focus, mask_):            # the judge on the same crop with our text moved down by s px
+            iw_, ih_ = Image.open(src).size
+            k_ = max(W / iw_, H / ih_)
+            sw, shh = max(W, round(iw_ * k_)), max(H, round(ih_ * k_))
+            x_, y_ = round((sw - W) * focus), round((shh - H) * 0.3)
+            win_ = (x_ / sw, y_ / shh, (x_ + W) / sw, (y_ + H) / shh)
+            def ok(s):
+                m = Image.new('L', mask_.size, 0)
+                m.paste(mask_.crop((0, 0, mask_.width, mask_.height - s)), (0, s))
+                why = FP.judge(src, win_, m, text=False, cover=True)['why']
+                return not any(w in ('face under our text', 'figure under our text') for w in why)
+            return ok
+
+        def art_logos(src, focus):                  # the words read on the art itself, in the crop's coordinates
+            iw_, ih_ = Image.open(src).size
+            k_ = max(W / iw_, H / ih_)
+            sw, shh = max(W, round(iw_ * k_)), max(H, round(ih_ * k_))
+            x_, y_ = round((sw - W) * focus), round((shh - H) * 0.3)
+            out_ = []
+            try:
+                read_ = FP.words(src)
+            except Exception:                       # noqa: BLE001
+                read_ = []
+            for _, a0, b0, a1, b1 in read_:
+                c = ((a0 * sw - x_) / W, (b0 * shh - y_) / H, (a1 * sw - x_) / W, (b1 * shh - y_) / H)
+                if c[2] > 0 and c[0] < 1 and c[3] > 0 and c[1] < 1:
+                    out_.append(tuple(min(1.0, max(0.0, v)) for v in c))
+            return out_
+
         ka_pick = None
         for k_, (kind_, art, url_) in enumerate(ka_src[:5]):   # key art first (Mohammad, 7 Dec 2026, 1): judged by the
             art = FP.unbar(art) if kind_ != 'person photo' else art   # cover rules for its crop, never replaced by a frame
@@ -1286,8 +1359,12 @@ def build(job, upath, video, resolved=None):
             fr = place(art, focus, n)
             mean, spread = frame_score(fr, box)
             v = dict(v, rules_ok=v['ok'], note=kind_, motion=(False, 0.0, kind_), url=url_)
-            sft_ = hook_shift(fr, box)              # a clean place for the hook in the upper half (7 Dec 2026, 2)
+            sft_ = hook_shift(fr, box, verify=clear_of(art, focus, mask), logos=art_logos(art, focus))   # a clean place for the hook in the upper
+                                                    # half (7 Dec 2026, 2), confirmed by the cover judge itself
             v['shift'] = sft_
+            if sft_ is not None:                    # the judge read the crop with the hook moved: under-text is cleared
+                why_ = [w for w in v['why'] if w not in ('face under our text', 'figure under our text')]
+                v = dict(v, why=why_, ok=not why_, rules_ok=not why_, shift=sft_)
             pk = (n, [art, None, secs, focus], focus, mean, spread, v, art, ww)
             picks.append(pk)
             bad = cover_defects(fr)
@@ -1431,7 +1508,8 @@ def build(job, upath, video, resolved=None):
             print(f'opener: no candidate frame reads cleanly behind the text (luma {mean:.0f}, spread {spread:.0f}); '
                   'the most readable one is used', flush=True)
         frame = f'{tmp}/f{i}.png'                   # the opening card is a still frame of the news (2 Dec 2026)
-        sft = hook_shift(frame, box)                # the hook clear of faces and the art's own logo (7 Dec 2026, 2)
+        sft = (v['shift'] if ka_pick and 'shift' in v else   # the place the key art was chosen with (7 Dec 2026)
+               hook_shift(frame, box))              # the hook clear of faces and the art's own logo (7 Dec 2026, 2)
         if sft:
             png, box = card_png(job, opt, f'{tmp}/card.png', shift=sft)
             print(f'opener: hook moved down {sft} px, clear of a face or the art\'s logo', flush=True)

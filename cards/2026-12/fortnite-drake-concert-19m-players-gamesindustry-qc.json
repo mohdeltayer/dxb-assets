@@ -1,0 +1,316 @@
+{
+ "name": "fortnite-drake-concert-19m-players-gamesindustry",
+ "out": "cards/2026-12/fortnite-drake-concert-19m-players-gamesindustry-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "game footage",
+   "detail": "no official footage found for Drake, Out of Time: those blocks keep the story's footage"
+  },
+  {
+   "stage": "fill",
+   "detail": "ValueError: an empty band in the finished Reel (no empty band at any second, Mohammad 8 Nov 2026): 12.86 s: 172 px of empty band from y 1184; 15.45 s: 172 px of empty band from y 1184. Keep the headline in the top band and a line in the bottom band at every second (showcase layout), or fill the frame cropped to the subject."
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "text",
+   "slot": "reel",
+   "step": "a",
+   "why": "soft shade under line group(s) [0]: bright footage behind them"
+  }
+ ],
+ "job_to_pass_min": 45.1,
+ "at": "2026-12-07T15:29:18Z",
+ "findings": [],
+ "notes": [
+  "length 18.8 s before the end card (target 12 to 20 s)",
+  "render_job: audio split: applied; music_pct 61.7; leak_pct 0.9; cache {'hit': 2, 'miss': 0}; separate_secs 2.5; secs 4.3",
+  "smear check: exempt 2.40 to 8.91 s (our own cards)",
+  "render_job: lifeless: {\"score\": 20.5, \"still_share\": 0.106, \"longest_still\": 0.9, \"cuts_per_10s\": 0.51, \"held_under_text\": 0.0, \"secs\": 19.8, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}",
+  "estimate: headline: 24 characters on one line with a Latin name: about 22 fit; cut or rebreak (estimate; the server font check is final)"
+ ],
+ "autofixed": [
+  {
+   "where": "shot 0",
+   "rule": "auto_shots",
+   "what": "fortnite-crew-vbucks-tiers-epic-ign.mp4 at 58.78 s for 3.8 s, focus 0.371"
+  },
+  {
+   "where": "shot 2",
+   "rule": "auto_shots",
+   "what": "fortnite-crew-vbucks-tiers-epic-ign.mp4 at 62.58 s for 2.2 s, focus 0.371"
+  },
+  {
+   "where": "shot 3",
+   "rule": "auto_shots",
+   "what": "fortnite-crew-vbucks-tiers-epic-ign.mp4 at 68.98 s for 2.2 s, focus 0.237"
+  },
+  {
+   "where": "shot 4",
+   "rule": "auto_shots",
+   "what": "fortnite-crew-vbucks-tiers-epic-ign.mp4 at 82.68 s for 2.4 s, focus 0.497"
+  },
+  {
+   "where": "shot 5",
+   "rule": "auto_shots",
+   "what": "fortnite-crew-vbucks-tiers-epic-ign.mp4 at 75.63 s for 2.4 s, focus 0.307"
+  }
+ ],
+ "job_sha": "cc9725c0bf703fbff0b2a579afbcb18fcd76c926",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 1.78,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/fortnite-drake-concert-19m-players-gamesindustry-look-1.jpg",
+  "cards/2026-12/fortnite-drake-concert-19m-players-gamesindustry-look-2.jpg",
+  "cards/2026-12/fortnite-drake-concert-19m-players-gamesindustry-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "trailer",
+ "shot_read": {
+  "secs": 0.6,
+  "files": {
+   "fortnite-crew-vbucks-tiers-epic-ign.mp4": {
+    "secs": 0.0,
+    "cached": true,
+    "stages": {
+     "decode": 26.1,
+     "autofocus": 42.8,
+     "ocr": 42.8,
+     "smear": 54.5,
+     "scenes": 54.8
+    },
+    "incomplete": null
+   }
+  }
+ },
+ "job_path": "jobs/done/fortnite-drake-concert-19m-players-gamesindustry.json",
+ "stage_minutes": {
+  "queue": 35.62,
+  "setup": 0.23,
+  "fetch": 4.22,
+  "shots": 0.47,
+  "checks": 0.83,
+  "render": 2.48,
+  "after": 0.78,
+  "upload": 0.12,
+  "job": 8.78
+ },
+ "job_after_autofix": {
+  "name": "fortnite-drake-concert-19m-players-gamesindustry",
+  "story": "2026-12-07-fortnite-drake-concert-19m-players-gamesindustry",
+  "footage_source": "https://www.ign.com/videos/fortnite-official-infinite-launch-trailer",
+  "kind_news": "numbers",
+  "story_class": "numbers",
+  "story_class_why": "kind numbers",
+  "skin_why": "genre shooter: its kit is not built yet (skins.KITS scifi, fantasy)",
+  "built_by": "server-slip",
+  "render_lane": "server",
+  "out": "cards/2026-12/fortnite-drake-concert-19m-players-gamesindustry-reel-v1.mp4",
+  "split_fallback": "ladder",
+  "footage": [
+   {
+    "file": "fortnite-crew-vbucks-tiers-epic-ign.mp4",
+    "referer": "https://www.ign.com/",
+    "url": "https://assets.ign.com/videos/mediaconvert/2026/12/05/3840/76c61360-5700-4564-b3cb-9b2762acd16d-1796483620.mp4"
+   },
+   {
+    "file": "fortnite-infinite-mjolnir-22-wins-dexerto-ign.mp4",
+    "referer": "https://www.ign.com/",
+    "url": "https://assets.ign.com/videos/mediaconvert/2026/12/06/3840/975f9bf0-cfd8-471d-a401-d7700d2c5bf1-1796567530.mp4"
+   },
+   {
+    "file": "fortnite-reload-esports-world-cup-2027-riyadh-ign.mp4",
+    "referer": "https://www.ign.com/",
+    "url": "https://assets.ign.com/videos/mediaconvert/2026/10/30/3840/683610bf-85ee-41a8-a337-4088b5875616-1793367060.mp4"
+   }
+  ],
+  "shots": [
+   [
+    "fortnite-crew-vbucks-tiers-epic-ign.mp4",
+    58.78,
+    3.8,
+    [
+     [
+      0.0,
+      0.371
+     ]
+    ]
+   ],
+   [
+    "fortnite-drake-concert-19m-players-gamesindustry-gfx-figure.png",
+    0.0,
+    4.2,
+    null
+   ],
+   [
+    "fortnite-crew-vbucks-tiers-epic-ign.mp4",
+    62.58,
+    2.2,
+    [
+     [
+      0.0,
+      0.371
+     ]
+    ]
+   ],
+   [
+    "fortnite-crew-vbucks-tiers-epic-ign.mp4",
+    68.98,
+    2.2,
+    [
+     [
+      0.0,
+      0.237
+     ]
+    ]
+   ],
+   [
+    "fortnite-crew-vbucks-tiers-epic-ign.mp4",
+    82.68,
+    2.39,
+    [
+     [
+      0.0,
+      0.497
+     ]
+    ]
+   ],
+   [
+    "fortnite-crew-vbucks-tiers-epic-ign.mp4",
+    75.63,
+    2.39,
+    [
+     [
+      0.0,
+      0.307
+     ]
+    ]
+   ]
+  ],
+  "lines": [
+   [
+    2,
+    3,
+    [
+     [
+      "وأقيم الحفل،\nبعنوان Out of Time،",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    4,
+    5,
+    [
+     [
+      "يوم 5 ديسمبر ضمن الحدث\nالختامي للفصل السابع",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    5,
+    "المصدر: إيبك غيمز (Epic Games) ·",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ],
+  "spoken": "قالت إيبك غيمز إن حفل المغني Drake في لعبة Fortnite جذب أكثر من 19 مليون لاعب في وقت واحد، فصار أكبر حدث في تاريخ اللعبة. وأقيم الحفل، بعنوان Out of Time، يوم 5 ديسمبر ضمن الحدث الختامي للفصل السابع.",
+  "headline": "أكثر من 19 مليون لاعب\nفي حفل Drake بـ Fortnite",
+  "label": "رسمي",
+  "game": "Fortnite",
+  "game_short": "Fortnite",
+  "game_key": "fortnite",
+  "genre": [
+   "shooter"
+  ],
+  "texts": {
+   "instagram": "رسمي: حفل Drake في Fortnite جذب أكثر من 19 مليون لاعب في وقت واحد\n\nقالت إيبك غيمز (Epic Games) إن حفل المغني Drake في لعبة Fortnite، بعنوان Out of Time، جذب أكثر من 19 مليون لاعب في وقت واحد، فصار أكبر حدث في تاريخ اللعبة. وأقيم الحفل يوم 5 ديسمبر ضمن الحدث الختامي للفصل السابع.\n\nاللقطات من عرض سابق للعبة.\n\nالمصدر: إيبك غيمز (Epic Games).\n\n#ألعاب #أخبار_الألعاب #Fortnite #EpicGames",
+   "x": "رسمي: حفل Drake في Fortnite جذب أكثر من 19 مليون لاعب في وقت واحد، فصار أكبر حدث في تاريخ اللعبة، بحسب إيبك غيمز (Epic Games).",
+   "threads": "رسمي: حفل Drake في Fortnite جذب أكثر من 19 مليون لاعب في وقت واحد، وهو أكبر حدث في تاريخ اللعبة.\n\nالمصدر: إيبك غيمز (Epic Games)"
+  },
+  "source": "إيبك غيمز (Epic Games) ·",
+  "date": "7 Dec 2026",
+  "theme": "stylized",
+  "style": "lines",
+  "template": "numbers",
+  "skin": "house",
+  "cut": false,
+  "track": [
+   "fortnite-crew-vbucks-tiers-epic-ign.mp4",
+   0.0
+  ],
+  "track_from_first_shot": true,
+  "angle": null,
+  "decision_log": {
+   "source": "server slip build (adv-20261117-server-news-line-editor-model Phase 1)",
+   "template": "numbers: kind numbers",
+   "skin": "house: genre shooter: its kit is not built yet (skins.KITS scifi, fantasy)",
+   "footage": "fortnite-crew-vbucks-tiers-epic-ign.mp4 from the resolver (https://www.ign.com/videos/fortnite-official-infinite-launch-trailer)",
+   "shots": "server-picked clean stretches in source order (autoshots)",
+   "music": "the trailer's own sound from the first shot (sound ladder: split, music only, franchise theme, our bed)"
+  },
+  "reel_check": {
+   "source read and first report noted": "yes: Epic Games statement on the Out of Time concert (as reported by GamesIndustry.biz, DancehallMag, MLQ) (https://mlq.ai/news/epic-says-fortnites-out-of-time-drake-concert-drew-over-19m-players-setting-global-record/); first report: GamesIndustry.biz, 7 Dec 2026 12:26 UTC (Epic's figure; concert held 5 Dec; DancehallMag 6 Dec)",
+   "not already posted (ledger find)": "yes: ledger.py find recorded in the story file at build",
+   "angle before lines": "yes: plain news; the spoken paragraph carries hook and payoff",
+   "one spoken paragraph, lines cut from it in order": "yes: slip.beats() keeps every word in order; the text check confirms it",
+   "names match names-ar": "yes: slip.name_flags() run; flags listed on the result for the editor",
+   "release verbs and house rules": "yes: slip.problems() (Arabic first, no em dash, Western digits, hashtags only on Instagram)",
+   "footage first, official": "yes: https://assets.ign.com/videos/mediaconvert/2026/12/05/3840/76c61360-5700-4564-b3cb-9b2762acd16d-1796483620.mp4 from the resolver, decode clean",
+   "credit on every clip": "yes: one credit over every shot",
+   "sound": "yes: trailer sound from the first shot, split per shot on the server",
+   "picture matches the lines": "n/a: shots are picked by the server; the editor reviews the look frames at the ticket"
+  },
+  "opener_hook": "أكثر من 19 مليون لاعب\nفي حفل Drake بـ Fortnite",
+  "hook_short": "أكثر من 19 مليون\nفي حفل Fortnite",
+  "platforms": [
+   "PS5",
+   "Xbox Series X|S",
+   "Switch",
+   "PC"
+  ],
+  "gfx": [
+   {
+    "file": "fortnite-drake-concert-19m-players-gamesindustry-gfx-figure.png",
+    "kind": "fact",
+    "value": "19 مليون",
+    "label": "اللاعبون",
+    "note": "لاعب"
+   }
+  ],
+  "ground_footage": [
+   "fortnite-crew-vbucks-tiers-epic-ign.mp4",
+   4.0,
+   60.0
+  ],
+  "opener": {
+   "auto": true
+  },
+  "layout": "showcase",
+  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+  "showcase_bg": "flat",
+  "showcase_rows": 3,
+  "showcase_fit": "full",
+  "story_blocks": true,
+  "head_size": 76,
+  "jingle": "stats",
+  "sound": "stats"
+ }
+}

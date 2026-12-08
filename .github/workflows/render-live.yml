@@ -269,6 +269,10 @@ jobs:
           # shot fixes (scene cut, safe length, subject cut, picture start, letterbox) are made on the server's copy and
           # logged; the fixed job replaces the file, so a refusal or a pass both carry it (item B)
           export AUTOFIX_JSON="$RUNNER_TEMP/autofix.json" AUTOFIX_JOB="$RUNNER_TEMP/job-fixed.json"
+          if python -c "import json,sys; sys.exit(0 if json.load(open('$JOB')).get('narration') else 1)"; then   # narrated: the voice
+            python -c "import faster_whisper" 2>/dev/null || python -m pip install -q --timeout 60 --retries 3 faster-whisper \
+              || echo "faster-whisper did not install: the voice checks fail the Reel"   # checks read the take (7 Dec 2026)
+          fi
           python templates/render_job.py run "$JOB" 2>&1 | tee "$RUNNER_TEMP/render.log"
           [ -f "$AUTOFIX_JOB" ] && cp "$AUTOFIX_JOB" "$JOB"
           echo "RENDER_SECS=$(( $(date +%s) - start ))" >> "$GITHUB_ENV"
