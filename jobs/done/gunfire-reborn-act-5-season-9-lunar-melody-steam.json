@@ -34,80 +34,134 @@
    "start": 0,
    "seconds": 120,
    "trailer_id": "1217060"
+  },
+  {
+   "file": "gunfire-reborn-act-5-season-9-lunar-melody-steam-newart-0.jpg",
+   "note": "official still of the new content, from https://www.4gamer.net/games/524/G052466/20261208052/"
   }
  ],
  "shots": [
   [
+   "gunfire-reborn-act-5-season-9-lunar-melody-steam-newart-0.jpg",
+   null,
+   3.0,
+   0.5
+  ],
+  [
    "gunfire-reborn-act-5-season-9-lunar-melody-steam-1.mp4",
-   "auto",
+   5.67,
    3.8,
-   null
+   [
+    [
+     0.0,
+     0.679
+    ]
+   ]
   ],
   [
    "gunfire-reborn-act-5-season-9-lunar-melody-steam-1.mp4",
-   "auto",
+   11.64,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.679
+    ]
+   ]
   ],
   [
    "gunfire-reborn-act-5-season-9-lunar-melody-steam-1.mp4",
-   "auto",
+   22.86,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.506
+    ]
+   ]
   ],
   [
    "gunfire-reborn-act-5-season-9-lunar-melody-steam-1.mp4",
-   "auto",
+   28.35,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.575
+    ]
+   ]
   ],
   [
    "gunfire-reborn-act-5-season-9-lunar-melody-steam-1.mp4",
-   "auto",
+   31.66,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.575
+    ]
+   ]
   ],
   [
    "gunfire-reborn-act-5-season-9-lunar-melody-steam-1.mp4",
-   "auto",
+   35.52,
+   1.4,
+   [
+    [
+     0.0,
+     0.575
+    ]
+   ]
+  ],
+  [
+   "gunfire-reborn-act-5-season-9-lunar-melody-steam-1.mp4",
+   41.49,
+   3.0,
+   [
+    [
+     0.0,
+     0.421
+    ]
+   ]
+  ],
+  [
+   "gunfire-reborn-act-5-season-9-lunar-melody-steam-1.mp4",
+   47.46,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.421
+    ]
+   ]
   ],
   [
    "gunfire-reborn-act-5-season-9-lunar-melody-steam-1.mp4",
-   "auto",
+   43.69,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.421
+    ]
+   ]
   ],
   [
    "gunfire-reborn-act-5-season-9-lunar-melody-steam-1.mp4",
-   "auto",
+   19.4,
    2.2,
-   null
+   0.99
   ],
   [
    "gunfire-reborn-act-5-season-9-lunar-melody-steam-1.mp4",
-   "auto",
-   2.2,
-   null
-  ],
-  [
-   "gunfire-reborn-act-5-season-9-lunar-melody-steam-1.mp4",
-   "auto",
-   2.2,
-   null
-  ],
-  [
-   "gunfire-reborn-act-5-season-9-lunar-melody-steam-1.mp4",
-   "auto",
+   15.9,
    2.78,
-   null
-  ],
-  [
-   "gunfire-reborn-act-5-season-9-lunar-melody-steam-1.mp4",
-   "auto",
-   2.78,
-   null
+   [
+    [
+     0.0,
+     0.679
+    ]
+   ]
   ]
  ],
  "lines": [
@@ -163,10 +217,19 @@
  "credits": [
   [
    0,
-   11,
-   "المصدر: صفحة اللعبة على Steam ·،\nولقطات من Duoyi Games",
+   0,
+   "المصدر: صفحة اللعبة على Steam · اللقطات: صورة رسمية للمحتوى الجديد",
    {
-    "size": 40,
+    "size": 36,
+    "band": true
+   }
+  ],
+  [
+   1,
+   11,
+   "المصدر: صفحة اللعبة على Steam · اللقطات: من اللعبة الأساسية لا من العرض الجديد",
+   {
+    "size": 36,
     "band": true
    }
   ]
@@ -189,13 +252,13 @@
  "source": "صفحة اللعبة على Steam ·، ولقطات من Duoyi Games",
  "date": "8 Dec 2026",
  "theme": "playful",
- "style": null,
+ "style": "lines",
  "template": "trailer",
  "skin": "house",
  "cut": false,
  "track": [
   "gunfire-reborn-act-5-season-9-lunar-melody-steam-1.mp4",
-  0.0
+  5.67
  ],
  "track_from_first_shot": true,
  "angle": {
@@ -223,5 +286,19 @@
   "picture matches the lines": "n/a: shots are picked by the server; the editor reviews the look frames at the ticket"
  },
  "opener_hook": "وصل فصل جديد مجاني\nإلى Gunfire Reborn",
- "hook_short": "وصل فصل جديد مجاني\nإلى Gunfire Reborn"
+ "hook_short": "وصل فصل جديد مجاني\nإلى Gunfire Reborn",
+ "opener": {
+  "auto": true
+ },
+ "layout": "showcase",
+ "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+ "showcase_bg": "flat",
+ "showcase_rows": 3,
+ "showcase_fit": "full",
+ "story_blocks": true,
+ "head_size": 76,
+ "jingle": "launch",
+ "sound": "launch",
+ "stylised": false,
+ "showcase_fallback": false
 }
