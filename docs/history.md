@@ -4353,3 +4353,11 @@ Neither may stop, skip or delay a story beyond its time limit.
    reads "not configured". Output only: a Publer label qc:ok, qc:check or qc:skipped (serverpost adds it from
    <base>-quality.json), newsroom/quality-flags.jsonl, one board line per flagged Reel, the morning digest's flag list.
    Past 30 seconds or on any error: qc:skipped, and the Reel goes ahead.
+
+## own_trailer (8 Dec 2026)
+
+Case: Teardown Rally, a free update that launched on 8 Dec. Its Rally trailer was uploaded to Steam on 4 Dec, so the
+3-day age check of the trailer-news rule (28 Nov) took it as old footage and the Reel ran only the base game trailer:
+no rally car on screen. Fix: a footage item marked `"own_trailer": true` is the official trailer of the exact content
+the story is about, checked by the builder; `newfootage.stale` skips it. A false `"published"` date is never used to
+get past the check. Rerendered as v2 on the Rally trailer alone.

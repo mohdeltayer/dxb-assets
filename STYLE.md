@@ -1117,6 +1117,8 @@ the game trailer, not the DLC trailer". Autofix only, never a refusal; the Reel 
    credited as the base game («اللقطات: من اللعبة الأساسية لا من العرض الجديد»). Each step is on the picture ladder.
 4. Director QA asks: trailer news, is it the actual new trailer? Old footage carrying trailer news is a `wrong_subject`
    fix naming the new trailer's official source.
+5. `"own_trailer": true` on a footage item: the official trailer of the exact content the story is about, released
+   before the story (8 Dec 2026, Teardown Rally); the age check skips it. Never a false `"published"` date.
 [Trailer news, 28 Nov 2026]
 
 ## Shot rules: nothing intimate, shot matches line, fill not band (Mohammad, 27 Nov 2026; docs/history.md "Shot rules")

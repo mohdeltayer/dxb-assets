@@ -221,7 +221,7 @@ never a refusal; the Reel ships.
    publish date with the story's date (`templates/newfootage.py`: a Steam trailer's upload stamp in its path, a dated URL,
    the item's `"published"`, or the file's Last-Modified). Footage more than 3 days older than the announcement cannot
    carry the Reel: get the new trailer from the official source (publisher YouTube, press site, the official X post's
-   video, the store page; the 26 Oct rule). A builder who has the new trailer's file sets `"published"` on its item.
+   video, the store page; the 26 Oct rule). A builder who has the new trailer's file sets `"published"` on its item. The official trailer of the exact content the story is about, released days before the story (a launch whose trailer came out earlier), is marked `"own_trailer": true` by the builder and skips the age check, never a false `"published"` date (8 Dec 2026, Teardown Rally: the 4 Dec Rally trailer counted as old and the Reel ran the base game).
 2. If the new trailer is not reachable: official key art or screenshots of the new content with a slow pan, and the
    on-screen credit says what it is («اللقطات: صورة رسمية للمحتوى الجديد»). Never old footage presented as the new trailer.
 3. The server's order: the new trailer from the same official source (`footage_source` read again for a video dated on
