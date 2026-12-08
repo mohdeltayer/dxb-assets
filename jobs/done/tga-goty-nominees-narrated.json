@@ -6,7 +6,7 @@
  "skin": "house",
  "built_by": "production-1",
  "render_lane": "server",
- "out": "cards/2026-12/tga-goty-nominees-narrated-reel-v1.mp4",
+ "out": "cards/2026-12/tga-goty-nominees-narrated-reel-v2.mp4",
  "game": "The Game Awards",
  "game_short": "The Game Awards",
  "cover_subject": "The Game Awards",
@@ -346,6 +346,11 @@
     ],
     "shots": [
      [
+      "tga-logo-a.png",
+      0.0,
+      0.5
+     ],
+     [
       "gta6-launch-master.mp4",
       39.1,
       null
@@ -446,7 +451,7 @@
  "credits": [
   [
    0,
-   1,
+   2,
    "شعار حفل The Game Awards الرسمي",
    {
     "size": 34,
@@ -454,8 +459,8 @@
    }
   ],
   [
-   2,
-   7,
+   3,
+   8,
    "لقطات من العروض الرسمية للألعاب",
    {
     "size": 34,
@@ -463,8 +468,8 @@
    }
   ],
   [
-   8,
-   8,
+   9,
+   9,
    "شعار حفل The Game Awards الرسمي",
    {
     "size": 34,
@@ -472,8 +477,8 @@
    }
   ],
   [
-   9,
    10,
+   11,
    "لقطات من العروض الرسمية للألعاب",
    {
     "size": 34,
@@ -648,5 +653,9 @@
    2.94,
    null
   ]
- ]
+ ],
+ "rerender": {
+  "reason": "wrong_subject",
+  "note": "v1: every «و <name>» phrase started a second early: the transcriber heard «و Ocarina» as one word and the matcher stepped back to the previous word, so Ocarina footage ran under \"GTA VI\". narrate.split_glued fixes the match (all ten phrases within 0.08 s of the connector word times); the GTA phrase now opens on the show logo and cuts to GTA VI as it is said."
+ }
 }
