@@ -1,10 +1,48 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-08T19:52:12Z",
- "seq": 1445,
+ "generated_at": "2026-12-08T20:00:05Z",
+ "seq": 1446,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 35699,
+   "source": "Xbox Wire",
+   "source_kind": "official",
+   "title": "Phasmophobia Launches 42 Edgefield Road Rework, Customizations and More",
+   "url": "https://news.xbox.com/en-us/2026/12/08/phasmophobia-launches-42-edgefield-road-rework/",
+   "published": "2026-12-08T20:00Z",
+   "first_seen": "2026-12-08T20:00:05Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/16x9-KG_Phas_Winters_Jest_2026_Screenshots-7-0fd133197a5e5c2d5df1.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/edgefield_2026_screenshot_16x9_06-c7f8653058144667b644.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/edgefield_2026_screenshot_16x9_03-6898f6968435768f32e9.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/16x9-KG_Phas_Winters_Jest_2026_Screenshots-8-d01d0b2fa4a58c50342d.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://store-images.s-microsoft.com/image/apps.9045.14020606539089642.f080e5a8-2e29-4355-a9e1-8aad7f690719.33b8d401-f715-44b3-97c5-942cb99746f7?w=400&h=600"
+    },
+    {
+     "type": "image",
+     "url": "https://assets.onestore.ms/cdnfiles/sfw-service-web-onestore-onerf-2017-11-8-12/store/common/images/xpalogo_black.png"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1446
+  }
+ ],
  "recent": [
   {
    "id": 35698,
@@ -1129,34 +1167,13 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1375
-  },
-  {
-   "id": 34246,
-   "source": "PlayStation (YouTube)",
-   "source_kind": "youtube",
-   "title": "Overwatch - Season 6: Chasing Shadows Launch Trailer | PS5 & PS4 Games",
-   "url": "https://www.youtube.com/watch?v=ku97AgLimJQ",
-   "published": "2026-12-07T19:45Z",
-   "first_seen": "2026-12-07T19:55:14Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i4.ytimg.com/vi/ku97AgLimJQ/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=ku97AgLimJQ"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1374
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-08T19:50:05Z",
+  "last_poll_at": "2026-12-08T20:00:05Z",
   "sources_enabled": 112,
-  "sources_ok": 111,
+  "sources_ok": 110,
   "sources_failing": 1,
   "failed": [
    "Manga Productions (ValueError: no items found, page changed?, 3x)"
