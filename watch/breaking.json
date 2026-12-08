@@ -1,10 +1,33 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-08T22:15:25Z",
- "seq": 1455,
+ "generated_at": "2026-12-08T22:45:12Z",
+ "seq": 1456,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 35908,
+   "source": "PlayStation (YouTube)",
+   "source_kind": "youtube",
+   "title": "Marathon - Expedition (PvE) Overview | PS5 & PC Games",
+   "url": "https://www.youtube.com/watch?v=yO8t90KdURk",
+   "published": "2026-12-08T22:30Z",
+   "first_seen": "2026-12-08T22:45:05Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i2.ytimg.com/vi/yO8t90KdURk/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=yO8t90KdURk"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1456
+  }
+ ],
+ "recent": [
   {
    "id": 35869,
    "source": "Bungie",
@@ -16,9 +39,7 @@
    "media": [],
    "breaking_source": true,
    "breaking_seq": 1455
-  }
- ],
- "recent": [
+  },
   {
    "id": 35822,
    "source": "Marvel Entertainment (YouTube)",
@@ -1296,12 +1317,12 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-08T22:15:15Z",
+  "last_poll_at": "2026-12-08T22:45:05Z",
   "sources_enabled": 112,
   "sources_ok": 111,
   "sources_failing": 1,
   "failed": [
-   "Manga Productions (ValueError: no items found, page changed?, 4x)"
+   "Manga Productions (ValueError: no items found, page changed?, 5x)"
   ]
  }
 }
