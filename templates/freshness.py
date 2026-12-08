@@ -127,6 +127,8 @@ def run(job, upath=None, budget=BUDGET):
         if kind_ and not has_subject and upath and _left(t0, budget) > 10:
             got = None
             for url, role, _name in NF._sources(job, _story(job)):
+                if role not in ('primary', 'official'):   # never an outlet's own image (their banners carry their name)
+                    continue
                 if _left(t0, budget) < 8:
                     break
                 for img in NF._og_images(url)[:2]:

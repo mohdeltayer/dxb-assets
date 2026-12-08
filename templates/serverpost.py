@@ -677,6 +677,11 @@ def sweep(now=None, dry=False, key=None):
                 continue
         st_t = story.get('texts') or {}
         texts = {p: st_t.get(p) for p in ('instagram', 'x', 'threads')}
+        try:                                    # step 1's note: the general key art is said in the caption (8 Dec 2026)
+            import freshness as FR
+            texts['instagram'] = FR.caption(texts.get('instagram'), job)
+        except Exception:                       # noqa: BLE001
+            pass
         if not all(texts.values()):
             actions.append(dict(row, state='held', note='story texts missing for ' +
                                 ', '.join(p for p, v in texts.items() if not v) + '; write them in the story file'))

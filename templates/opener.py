@@ -839,12 +839,16 @@ SCALES, WHOLE = {}, set()
 FORCE_WHOLE = False     # job["cover_whole_art"]: the key art always whole in its own frame (Persona orchestra, 8 Dec 2026)
 
 
-def whole_art(im, out):
+def whole_art(im, out, focus=0.5):
     """The art whole, at most 1.5x, in a rounded frame on its own blurred and dimmed copy, in the lower part of the cover
     so the hook and chips sit above it on the blur (Mohammad, 8 Dec 2026; the frame samples' whole-art cover)."""
     from PIL import Image, ImageDraw, ImageFilter, ImageEnhance
     import reel
     W, H = reel.W, reel.H
+    if im.width / im.height > 1.3:              # wide art: a 4:5 section at the cover's focus, never enlarged, so the
+        cw = round(im.height * 0.8)             # picture fills the frame instead of a thin strip (Onimusha, 8 Dec)
+        x0 = max(0, min(im.width - cw, round((im.width - cw) * focus)))
+        im = im.crop((x0, 0, x0 + cw, im.height))
     iw, ih = im.size
     k = max(W / iw, H / ih)
     bg = im.resize((max(W, round(iw * k)) + 1, max(H, round(ih * k)) + 1), Image.BILINEAR)
@@ -1346,8 +1350,9 @@ def build(job, upath, video, resolved=None):
             k_ = max(W / iw_, H / ih_)
             SCALES[n_] = round(k_, 2)               # the enlargement, read by the quality step (Mohammad, 8 Dec 2026)
             if n_ >= 200 and (k_ > MAX_ENLARGE or FORCE_WHOLE):   # key art past 1.5x (or the job asks) is shown whole and
-                whole_art(im_, fr_)                 # smaller in its own frame on its blurred copy (8 Dec 2026)
-                SCALES[n_] = round(min(MAX_ENLARGE, 1000 / iw_, 1050 / ih_), 2)
+                whole_art(im_, fr_, focus)          # smaller in its own frame on its blurred copy (8 Dec 2026)
+                cw_ = round(ih_ * 0.8) if iw_ / ih_ > 1.3 else iw_
+                SCALES[n_] = round(min(MAX_ENLARGE, 1000 / cw_, 1050 / ih_), 2)
                 WHOLE.add(n_)
                 return fr_
             im_ = im_.resize((max(W, round(iw_ * k_)), max(H, round(ih_ * k_))), Image.LANCZOS)
