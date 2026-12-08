@@ -1,10 +1,49 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-08T13:30:18Z",
- "seq": 1414,
+ "generated_at": "2026-12-08T13:35:05Z",
+ "seq": 1415,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 35263,
+   "source": "PlayStation Blog",
+   "source_kind": "official",
+   "title": "Announcing Nickelodeon Cozy Adventures, coming to PS5 Spring 2027",
+   "url": "https://blog.playstation.com/2026/12/08/announcing-nickelodeon-cozy-adventures-coming-to-ps5-spring-2027/",
+   "published": "2026-12-08T13:30Z",
+   "first_seen": "2026-12-08T13:35:05Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://live.staticflickr.com/65535/55686645224_382d810f5f_4k.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://live.staticflickr.com/65535/55686471366_fd2954ba43_3k.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://live.staticflickr.com/65535/55685475667_7aa195f73e_4k.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://live.staticflickr.com/65535/55685475662_58116707ec_4k.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://live.staticflickr.com/65535/55686645154_e577aaea7e_4k.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://live.staticflickr.com/65535/55686645164_b8699e04d0_4k.jpg"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1415
+  }
+ ],
+ "recent": [
   {
    "id": 35262,
    "source": "PlayStation (YouTube)",
@@ -25,9 +64,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1414
-  }
- ],
- "recent": [
+  },
   {
    "id": 35248,
    "source": "Xbox (YouTube)",
@@ -905,7 +942,7 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-08T13:30:15Z",
+  "last_poll_at": "2026-12-08T13:35:05Z",
   "sources_enabled": 112,
   "sources_ok": 112,
   "sources_failing": 0,
