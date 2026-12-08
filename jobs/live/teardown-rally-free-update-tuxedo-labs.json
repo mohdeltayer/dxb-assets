@@ -8,7 +8,7 @@
  "skin_why": "genre sandbox: its kit is not built yet (skins.KITS scifi, fantasy)",
  "built_by": "server-slip",
  "render_lane": "server",
- "out": "cards/2026-12/teardown-rally-free-update-tuxedo-labs-reel-v1.mp4",
+ "out": "cards/2026-12/teardown-rally-free-update-tuxedo-labs-reel-v2.mp4",
  "split_fallback": "ladder",
  "footage": [
   {
@@ -24,69 +24,69 @@
  "shots": [
   [
    "teardown-rally-free-update-tuxedo-labs-rally-trailer.mp4",
-   9.51,
-   3.5,
-   [
-    [
-     0.0,
-     0.608
-    ]
-   ]
+   "auto",
+   3.8,
+   null
   ],
   [
    "teardown-rally-free-update-tuxedo-labs-rally-trailer.mp4",
-   20.35,
-   3.0,
-   [
-    [
-     0.0,
-     0.628
-    ]
-   ]
+   "auto",
+   2.42,
+   null
   ],
   [
    "teardown-rally-free-update-tuxedo-labs-rally-trailer.mp4",
-   32.83,
-   3.0,
-   [
-    [
-     0.0,
-     0.606
-    ]
-   ]
+   "auto",
+   2.42,
+   null
   ],
   [
    "teardown-rally-free-update-tuxedo-labs-rally-trailer.mp4",
-   37.01,
-   3.0,
-   [
-    [
-     0.0,
-     0.734
-    ]
-   ]
+   "auto",
+   2.74,
+   null
   ],
   [
    "teardown-rally-free-update-tuxedo-labs-rally-trailer.mp4",
-   62.18,
-   3.0,
-   [
-    [
-     0.0,
-     0.789
-    ]
-   ]
+   "auto",
+   2.74,
+   null
   ],
   [
    "teardown-rally-free-update-tuxedo-labs-rally-trailer.mp4",
-   50.81,
-   3.0,
-   [
-    [
-     0.0,
-     0.04
-    ]
-   ]
+   "auto",
+   2.56,
+   null
+  ],
+  [
+   "teardown-rally-free-update-tuxedo-labs-rally-trailer.mp4",
+   "auto",
+   2.56,
+   null
+  ],
+  [
+   "teardown-rally-free-update-tuxedo-labs-rally-trailer.mp4",
+   "auto",
+   2.74,
+   null
+  ],
+  [
+   "teardown-rally-free-update-tuxedo-labs-rally-trailer.mp4",
+   "auto",
+   2.74,
+   null
+  ],
+  [
+   "teardown-rally-free-update-tuxedo-labs-rally-trailer.mp4",
+   "auto",
+   2.64,
+   null
+  ],
+  [
+   "teardown-rally-free-update-tuxedo-labs-rally-trailer.mp4",
+   "auto",
+   2.64,
+   null
   ]
  ],
  "lines": [
@@ -155,9 +155,9 @@
   [
    0,
    10,
-   "المصدر: صفحة اللعبة على Steam · اللقطات: Tuxedo Labs",
+   "المصدر: صفحة اللعبة على Steam ·،\nولقطات من Tuxedo Labs",
    {
-    "size": 36,
+    "size": 40,
     "band": true
    }
   ]
@@ -180,12 +180,12 @@
  "source": "صفحة اللعبة على Steam ·، ولقطات من Tuxedo Labs",
  "date": "8 Dec 2026",
  "theme": "stylized",
- "style": "lines",
+ "style": null,
  "template": "trailer",
  "skin": "house",
  "cut": false,
  "track": [
-  "teardown-rally-free-update-tuxedo-labs-teardown-trailer.mp4",
+  "teardown-rally-free-update-tuxedo-labs-rally-trailer.mp4",
   0.0
  ],
  "track_from_first_shot": true,
@@ -197,7 +197,7 @@
   "source": "server slip build (adv-20261117-server-news-line-editor-model Phase 1)",
   "template": "trailer: kind update",
   "skin": "house: genre sandbox: its kit is not built yet (skins.KITS scifi, fantasy)",
-  "footage": "teardown-rally-free-update-tuxedo-labs-teardown-trailer.mp4 from the resolver (steam:1167630)",
+  "footage": "teardown-rally-free-update-tuxedo-labs-rally-trailer.mp4 (the Rally trailer, own_trailer; v1 ran the base trailer)",
   "shots": "server-picked clean stretches in source order (autoshots)",
   "music": "the trailer's own sound from the first shot (sound ladder: split, music only, franchise theme, our bed)"
  },
@@ -222,31 +222,6 @@
  ],
  "rerender": {
   "reason": "wrong footage",
-  "note": "v1 ran only the base game trailer (no rally cars) because the 3-day age check took the Rally trailer (Steam upload 4 Dec) as old; v2 uses the Rally trailer only, marked own_trailer."
- },
- "opener": {
-  "auto": true
- },
- "layout": "showcase",
- "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
- "showcase_bg": "flat",
- "showcase_rows": 3,
- "showcase_fit": "full",
- "story_blocks": true,
- "head_size": 76,
- "jingle": "launch",
- "sound": "launch",
- "freshness": {
-  "assets": [
-   {
-    "file": "teardown-rally-free-update-tuxedo-labs-rally-trailer.mp4",
-    "kind": "video",
-    "date": "2026-12-04",
-    "how": "steam upload stamp"
-   }
-  ],
-  "latest_release": "2022-04-21",
-  "actions": [],
-  "secs": 0.5
+  "note": "v1 ran only the base game trailer (no rally cars): the slip lane put every shot on the first footage file and the 3-day age check took the Rally trailer (Steam upload 4 Dec) as old. v2: Rally trailer only, marked own_trailer."
  }
 }
