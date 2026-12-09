@@ -5,49 +5,139 @@
  "warnings": [
   {
    "stage": "game footage",
-   "detail": "no official footage found for PS Plus, Dynasty Warriors: Origins, Extra, Premium, Ratchet & Clank: those blocks keep the story's footage"
+   "detail": "no official footage found for PS Plus, Extra, Premium, Ratchet & Clank: those blocks keep the story's footage"
+  },
+  {
+   "stage": "shot scan",
+   "detail": "footage scan stopped at its cap (300 s); shots as written, automatic slots from the footage library or evenly spaced"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 3: dynasty-warriors-origins-launch-trailer.mp4 at 64.0 s: source text: RAK RATS RATS [text]; no clean moment among 8 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 8: tetris-forever-tetris-forever-launch-trailer.mp4 at 16.29 s: face cut by the edge; source text: DIVE INTO THE HISTORIC; source text: Henk Rogers Born Dutchborn; source text: PERFECT GAME TETRIS BREAKS; too dark; no clean moment among 8 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 10: tetris-forever-tetris-forever-launch-trailer.mp4 at 70.26 s: source text: ROUHD STAGE HEHT ROUHD; no clean moment among 8 candidates, kept"
   },
   {
    "stage": "pace",
-   "detail": "pace: nothing changes for 4.4 s at 14.7 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
+   "detail": "pace: nothing changes for 4.6 s at 17.2 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
   },
   {
    "stage": "credit",
    "detail": "credit ladder step 2 (Latin names only): «مدونة بلايستيشن (PlayStation Blog)‏  ·  ‏15 ديسمبر 2026» -> «المصدر: PlayStation Blog · 15 ديسمبر 2026» at 40 px"
+  },
+  {
+   "stage": "smear",
+   "detail": "ValueError: /home/runner/actions-runner/_work/dxb-assets/dxb-assets/cards/2026-12/ps-plus-game-catalog-december-astro-bot-mass-effect-playstation-blog-reel-v1.mp4: blocky smear at 12.83 to 13.23 s (peak 15.1); look at the frames, then re-fetch the source or pass block_ok=[[t0, t1, reason]]"
   }
  ],
  "ladder": [
   {
    "kind": "picture",
+   "slot": 4,
+   "step": "a",
+   "why": "dynasty-warriors-origins-launch-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+  },
+  {
+   "kind": "picture",
+   "slot": 5,
+   "step": "a",
+   "why": "dynasty-warriors-origins-launch-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+  },
+  {
+   "kind": "picture",
    "slot": 6,
    "step": "a",
-   "why": "mass-effect-legendary-edition-accolades-trailer.mp4 at 15.34 s: moved off a repeated moment (respread)"
+   "why": "dynasty-warriors-origins-launch-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+  },
+  {
+   "kind": "picture",
+   "slot": 7,
+   "step": "a",
+   "why": "mass-effect-legendary-edition-accolades-trailer.mp4 at 12.21 s for 5.0 s: no clean stretch read, evenly spaced crop"
+  },
+  {
+   "kind": "picture",
+   "slot": 8,
+   "step": "a",
+   "why": "tetris-forever-tetris-forever-launch-trailer.mp4 at 16.29 s for 2.6 s: no clean stretch read, evenly spaced crop"
+  },
+  {
+   "kind": "picture",
+   "slot": 9,
+   "step": "a",
+   "why": "tetris-forever-tetris-forever-launch-trailer.mp4 at 42.27 s for 2.6 s: no clean stretch read, evenly spaced crop"
+  },
+  {
+   "kind": "picture",
+   "slot": 10,
+   "step": "a",
+   "why": "tetris-forever-tetris-forever-launch-trailer.mp4 at 70.26 s for 2.6 s: no clean stretch read, evenly spaced crop"
+  },
+  {
+   "kind": "picture",
+   "slot": "reel",
+   "step": "a",
+   "why": "scan cap: 4 automatic slot(s) from the library or evenly spaced"
+  },
+  {
+   "kind": "picture",
+   "slot": 5,
+   "step": "a",
+   "why": "dynasty-warriors-origins-launch-trailer.mp4 at 86.87 s: moved off a repeated moment (respread)"
+  },
+  {
+   "kind": "picture",
+   "slot": 6,
+   "step": "a",
+   "why": "dynasty-warriors-origins-launch-trailer.mp4 at 45.12 s: moved off a repeated moment (respread)"
+  },
+  {
+   "kind": "picture",
+   "slot": 3,
+   "step": "frames",
+   "why": "kept: source text: RAK RATS RATS [text]"
+  },
+  {
+   "kind": "picture",
+   "slot": 8,
+   "step": "frames",
+   "why": "kept: face cut by the edge; source text: DIVE INTO THE HISTORIC; source text: Henk Rogers Born Dutchborn; source text: PERFECT GAME TETRIS BREAKS; too dark"
   },
   {
    "kind": "picture",
    "slot": 10,
    "step": "frames",
-   "why": "moved to ps-plus-game-catalog-december-astro-bot-mass-effect-playstat-ps-1.mp4 at 2.61 s (face cut by the edge)"
+   "why": "kept: source text: ROUHD STAGE HEHT ROUHD"
   },
   {
    "kind": "text",
    "slot": "reel",
    "step": "a",
-   "why": "soft shade under line group(s) [0, 3]: bright footage behind them"
+   "why": "soft shade under line group(s) [0]: bright footage behind them"
   }
  ],
- "job_to_pass_min": 8.3,
- "at": "2026-12-09T19:44:05Z",
+ "job_to_pass_min": 16.1,
+ "at": "2026-12-09T20:20:51Z",
  "findings": [],
  "notes": [
-  "length 26.6 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
-  "pace: nothing changes for 4.4 s at 14.7 (change every 4 s)",
+  "first frame: shot 7 mass-effect-legendary-edition-accolades-trailer.mp4 starts at 0.0 s, the video at 3.02 s; its first 3.02 s are lost",
+  "first frame: shot 8 tetris-forever-tetris-forever-launch-trailer.mp4 starts at 0.0 s, the video at 2.41 s; its first 2.41 s are lost",
+  "first frame: shot 9 tetris-forever-tetris-forever-launch-trailer.mp4 starts at 0.0 s, the video at 2.41 s; its first 2.41 s are lost",
+  "first frame: shot 10 tetris-forever-tetris-forever-launch-trailer.mp4 starts at 0.0 s, the video at 2.41 s; its first 2.41 s are lost",
+  "length 28.8 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "pace: nothing changes for 4.6 s at 17.2 (change every 4 s)",
   "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
-  "render_job: lifeless: {\"score\": 11.6, \"still_share\": 0.083, \"longest_still\": 0.9, \"cuts_per_10s\": 1.81, \"held_under_text\": 0.0, \"secs\": 27.6, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+  "render_job: lifeless: {\"score\": 23.2, \"still_share\": 0.275, \"longest_still\": 2.6, \"cuts_per_10s\": 3.19, \"held_under_text\": 0.0, \"secs\": 31.3, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
  ],
  "autofixed": [],
- "job_sha": "16a072b120cd1dfb1f0a7cd60789dba8dd2296ae",
- "dispatches": 2,
+ "job_sha": "c78eb219b3dc8eacdef1e1cb6abbc5a27f7a2e7a",
+ "dispatches": 3,
  "source_summary": {
   "min_height": 720,
   "max_zoom": 2.67,
@@ -62,17 +152,80 @@
  ],
  "person_shown": "n/a",
  "sound": "bed:launch (the Astro Bot store trailer copy has no audio stream; list of several games)",
- "shot_read": null,
+ "shot_read": {
+  "secs": 0.0,
+  "files": {
+   "mass-effect-legendary-edition-accolades-trailer.mp4": {
+    "secs": 0.0,
+    "cached": true,
+    "stages": {
+     "decode": 4.5,
+     "autofocus": 15.1,
+     "ocr": 15.1,
+     "smear": 15.1,
+     "scenes": 15.2
+    },
+    "incomplete": null
+   },
+   "tetris-forever-tetris-forever-launch-trailer.mp4": {
+    "secs": 0.0,
+    "cached": true,
+    "stages": {
+     "decode": 23.7,
+     "autofocus": 43.2,
+     "ocr": 43.2,
+     "smear": 49.8,
+     "scenes": 50.1
+    },
+    "incomplete": null
+   },
+   "ps-plus-game-catalog-december-astro-bot-mass-effect-playstat-ps-3.mp4": {
+    "secs": 0.0,
+    "cached": true,
+    "stages": {
+     "decode": 3.1,
+     "autofocus": 10.0,
+     "ocr": 10.0,
+     "smear": 10.0,
+     "scenes": 10.0
+    },
+    "incomplete": null
+   },
+   "ps-plus-game-catalog-december-astro-bot-mass-effect-playstat-ps-2.mp4": {
+    "secs": 0.0,
+    "cached": true,
+    "stages": {
+     "decode": 4.7,
+     "autofocus": 13.0,
+     "ocr": 13.0,
+     "smear": 13.0,
+     "scenes": 13.1
+    },
+    "incomplete": null
+   },
+   "ps-plus-game-catalog-december-astro-bot-mass-effect-playstat-ps-1.mp4": {
+    "secs": 0.0,
+    "cached": true,
+    "stages": {
+     "decode": 2.2,
+     "autofocus": 9.0,
+     "ocr": 9.0,
+     "smear": 9.0,
+     "scenes": 9.1
+    },
+    "incomplete": null
+   }
+  }
+ },
  "job_path": "jobs/done/ps-plus-game-catalog-december-astro-bot-mass-effect-playstation-blog.json",
  "stage_minutes": {
-  "queue": 0.03,
-  "setup": 0.15,
-  "fetch": 0.34,
-  "shots": 0.55,
-  "checks": 1.87,
-  "render": 3.62,
-  "after": 1.1,
-  "upload": 0.08,
-  "job": 7.48
+  "queue": 1.95,
+  "setup": 0.18,
+  "fetch": 0.76,
+  "shots": 5.44,
+  "checks": 1.5,
+  "render": 4.45,
+  "after": 1.25,
+  "job": 13.4
  }
 }

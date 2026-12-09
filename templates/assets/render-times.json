@@ -283457,5 +283457,288 @@
   "sound": "bed:launch (stills only: no trailer on Steam or an allowed store yet)",
   "footage": false,
   "upload_secs": 4.0
+ },
+ {
+  "name": "ps-plus-game-catalog-december-astro-bot-mass-effect-playstation-blog-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-09T20:18Z",
+  "stages": {
+   "checks": 10.5,
+   "montage": 39.7,
+   "text": 67.2,
+   "audio": 0.8,
+   "outro": 17.6
+  },
+  "total": 135.8,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-09T20:15Z",
+  "finished_at": "2026-12-09T20:18Z",
+  "render_min": 2.26,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "astro-bot-keyart.jpg",
+    "still": true,
+    "zoom": 1.88
+   },
+   {
+    "shot": 1,
+    "file": "ps-plus-game-catalog-december-astro-bot-mass-effect-playstat-ps-3.mp4",
+    "start": 5.32,
+    "width": 1280,
+    "height": 720,
+    "fps": 59.94,
+    "mbps": 3.65,
+    "rows": 720,
+    "zoom": 2.67,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "dynasty-warriors-origins-launch-trailer.mp4",
+    "start": 28.16,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.64,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "dynasty-warriors-origins-launch-trailer.mp4",
+    "start": 64.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.64,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 4,
+    "file": "dynasty-warriors-origins-launch-trailer.mp4",
+    "start": 3.07,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.64,
+    "rows": 866,
+    "zoom": 2.22,
+    "lowbit": false
+   },
+   {
+    "shot": 5,
+    "file": "dynasty-warriors-origins-launch-trailer.mp4",
+    "start": 86.87,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.64,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 6,
+    "file": "dynasty-warriors-origins-launch-trailer.mp4",
+    "start": 45.12,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.64,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 7,
+    "file": "mass-effect-legendary-edition-accolades-trailer.mp4",
+    "start": 12.21,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97,
+    "mbps": 5.5,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 8,
+    "file": "tetris-forever-tetris-forever-launch-trailer.mp4",
+    "start": 16.29,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.72,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 9,
+    "file": "tetris-forever-tetris-forever-launch-trailer.mp4",
+    "start": 42.27,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.72,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 10,
+    "file": "tetris-forever-tetris-forever-launch-trailer.mp4",
+    "start": 70.26,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.72,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 720,
+   "max_zoom": 2.67,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "key art",
+  "cover_fallback": "key art",
+  "cover_reason": "frames: ",
+  "lifeless": {
+   "score": 23.2,
+   "still_share": 0.275,
+   "longest_still": 2.6,
+   "cuts_per_10s": 3.19,
+   "held_under_text": 0.0,
+   "secs": 31.3,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 45.4,
+   "shots": 326.6,
+   "checks": 79.2,
+   "render": 277.3,
+   "after": 75.2
+  },
+  "softgate": {
+   "warnings": 8,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "a",
+     "why": "dynasty-warriors-origins-launch-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 5,
+     "step": "a",
+     "why": "dynasty-warriors-origins-launch-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 6,
+     "step": "a",
+     "why": "dynasty-warriors-origins-launch-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 7,
+     "step": "a",
+     "why": "mass-effect-legendary-edition-accolades-trailer.mp4 at 12.21 s for 5.0 s: no clean stretch read, evenly spaced crop"
+    },
+    {
+     "kind": "picture",
+     "slot": 8,
+     "step": "a",
+     "why": "tetris-forever-tetris-forever-launch-trailer.mp4 at 16.29 s for 2.6 s: no clean stretch read, evenly spaced crop"
+    },
+    {
+     "kind": "picture",
+     "slot": 9,
+     "step": "a",
+     "why": "tetris-forever-tetris-forever-launch-trailer.mp4 at 42.27 s for 2.6 s: no clean stretch read, evenly spaced crop"
+    },
+    {
+     "kind": "picture",
+     "slot": 10,
+     "step": "a",
+     "why": "tetris-forever-tetris-forever-launch-trailer.mp4 at 70.26 s for 2.6 s: no clean stretch read, evenly spaced crop"
+    },
+    {
+     "kind": "picture",
+     "slot": "reel",
+     "step": "a",
+     "why": "scan cap: 4 automatic slot(s) from the library or evenly spaced"
+    },
+    {
+     "kind": "picture",
+     "slot": 5,
+     "step": "a",
+     "why": "dynasty-warriors-origins-launch-trailer.mp4 at 86.87 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "picture",
+     "slot": 6,
+     "step": "a",
+     "why": "dynasty-warriors-origins-launch-trailer.mp4 at 45.12 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "picture",
+     "slot": 3,
+     "step": "frames",
+     "why": "kept: source text: RAK RATS RATS [text]"
+    },
+    {
+     "kind": "picture",
+     "slot": 8,
+     "step": "frames",
+     "why": "kept: face cut by the edge; source text: DIVE INTO THE HISTORIC; source text: Henk Rogers Born Dutchborn; source text: PERFECT GAME TETRIS BREAKS; too dark"
+    },
+    {
+     "kind": "picture",
+     "slot": 10,
+     "step": "frames",
+     "why": "kept: source text: ROUHD STAGE HEHT ROUHD"
+    },
+    {
+     "kind": "text",
+     "slot": "reel",
+     "step": "a",
+     "why": "soft shade under line group(s) [0]: bright footage behind them"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 804,
+  "queue_wait_secs": 117,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1050,
+  "peak_mem_mb": 3302,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 116722,
+  "peak_disk_mb": 118432,
+  "min_disk_free_mb": 127674,
+  "setup_min": 0.18,
+  "story": "ps-plus-game-catalog-december-astro-bot-mass-effect-playstation-blog",
+  "job_sha": "c78eb219b3dc8eacdef1e1cb6abbc5a27f7a2e7a",
+  "dispatches": 2,
+  "sound": "bed:launch (the Astro Bot store trailer copy has no audio stream; list of several games)",
+  "footage": true
  }
 ]
