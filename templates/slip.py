@@ -731,6 +731,9 @@ def job_from(slip, foot, lane='live', theme=None, spare=()):
         job['opener_hook'] = slip['hook']
     if slip.get('hook_short'):                    # the cover's fallback, never a cut hook (Mohammad, 5 Dec 2026)
         job['hook_short'] = slip['hook_short']
+    for k in ('hook_names', 'game_aliases', 'story_image', 'cover_subject'):   # cover keys the server reads (9 Dec 2026)
+        if slip.get(k):
+            job[k] = slip[k]
     if isinstance(slip.get('platforms'), list) and slip['platforms']:   # platform chips (Mohammad, 4 Dec 2026): never guessed
         job['platforms'] = [str(p) for p in slip['platforms']][:8]
     if line_flags:
