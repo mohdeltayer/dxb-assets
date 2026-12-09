@@ -1,12 +1,26 @@
 {
  "id": "2026-12-09-riders-republic-switch-2-out-now-nintendo",
- "state": "failed",
- "problems": [
-  "footage: no decode-clean official video from the footage source (https://www.nintendo.com/us/store/products/riders-republic-switch-2/; 0 found)"
+ "state": "built",
+ "problems": [],
+ "flags": [
+  "ledger: earlier stories on this game: 2026-10-20-riders-republic-switch-2-december-9 (an update or a duplicate? the editor decides)"
  ],
- "flags": [],
- "at": "2026-12-09T08:14:39Z",
- "run": "48258960376",
+ "at": "2026-12-09T08:16:39Z",
+ "footage": {
+  "name": "2026 Gameplay Trailer",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "mbps": 5.65,
+  "rows": 1080,
+  "duration": 74.99,
+  "decode_clean": true
+ },
+ "job": "jobs/live/riders-republic-switch-2-out-now-nintendo.json",
+ "story": "newsroom/stories/2026-12-09-riders-republic-switch-2-out-now-nintendo.json",
+ "lines": 2,
+ "shots": 6,
+ "run": "48259295720",
  "lane": "live",
- "build_secs": 20
+ "build_secs": 29
 }
