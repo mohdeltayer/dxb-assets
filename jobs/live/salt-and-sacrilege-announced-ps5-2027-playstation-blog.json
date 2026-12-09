@@ -18,38 +18,94 @@
    "start": 0,
    "seconds": 120,
    "trailer_id": "2784900"
+  },
+  {
+   "file": "salt-and-sacrilege-announced-ps5-2027-playstation-blog-newart-0.jpg",
+   "note": "official still of the new content, from https://blog.playstation.com/2026/12/09/salt-and-sacrilege-announced-coming-to-ps5-next-year/",
+   "url": "https://blog.playstation.com/tachyon/2048/12/257e87c7f63a4e3a1d6bf82488e5f919ba3bdad3.jpg"
   }
  ],
  "shots": [
   [
-   "salt-and-sacrilege-announced-ps5-2027-playstation-blog-salt-and-sacrilege-gameplay-trailer.mp4",
-   "auto",
-   3.8
+   "salt-and-sacrilege-announced-ps5-2027-playstation-blog-newart-0.jpg",
+   null,
+   3.0,
+   0.5
   ],
   [
    "salt-and-sacrilege-announced-ps5-2027-playstation-blog-salt-and-sacrilege-gameplay-trailer.mp4",
-   "auto",
-   2.8
+   72.36,
+   3.8,
+   [
+    [
+     0.0,
+     0.517
+    ]
+   ]
   ],
   [
    "salt-and-sacrilege-announced-ps5-2027-playstation-blog-salt-and-sacrilege-gameplay-trailer.mp4",
-   "auto",
-   2.8
+   62.71,
+   2.3,
+   [
+    [
+     0.0,
+     0.639
+    ]
+   ]
   ],
   [
    "salt-and-sacrilege-announced-ps5-2027-playstation-blog-salt-and-sacrilege-gameplay-trailer.mp4",
-   "auto",
-   2.8
+   15.69,
+   2.8,
+   [
+    [
+     0.0,
+     0.31
+    ],
+    [
+     2.757,
+     0.507
+    ]
+   ]
   ],
   [
    "salt-and-sacrilege-announced-ps5-2027-playstation-blog-salt-and-sacrilege-gameplay-trailer.mp4",
-   "auto",
-   2.8
+   43.41,
+   2.8,
+   [
+    [
+     0.0,
+     0.624
+    ],
+    [
+     1.037,
+     0.684
+    ],
+    [
+     2.42,
+     0.603
+    ]
+   ]
   ],
   [
    "salt-and-sacrilege-announced-ps5-2027-playstation-blog-salt-and-sacrilege-gameplay-trailer.mp4",
-   "auto",
-   2.8
+   65.14,
+   2.8,
+   [
+    [
+     0.0,
+     0.416
+    ],
+    [
+     0.99,
+     0.387
+    ],
+    [
+     1.907,
+     0.397
+    ]
+   ]
   ]
  ],
  "lines": [
@@ -93,8 +149,17 @@
  "credits": [
   [
    0,
-   30,
-   "المصدر: مدونة بلايستيشن · اللقطات من صفحة اللعبة على Steam",
+   0,
+   "المصدر: مدونة بلايستيشن · اللقطات من صفحة اللعبة على Steam · اللقطات: صورة رسمية للمحتوى الجديد",
+   {
+    "size": 40,
+    "band": true
+   }
+  ],
+  [
+   1,
+   5,
+   "المصدر: مدونة بلايستيشن · اللقطات من صفحة اللعبة على Steam · اللقطات: من اللعبة الأساسية لا من العرض الجديد",
    {
     "size": 40,
     "band": true
@@ -118,13 +183,13 @@
  "source": "PlayStation Blog وStudio Ska",
  "date": "9 Dec 2026",
  "theme": "playful",
- "style": null,
+ "style": "lines",
  "template": "trailer",
- "skin": "fantasy",
+ "skin": "house",
  "cut": false,
  "track": [
   "salt-and-sacrilege-announced-ps5-2027-playstation-blog-salt-and-sacrilege-gameplay-trailer.mp4",
-  0.0
+  72.61
  ],
  "track_from_first_shot": true,
  "angle": {
@@ -167,5 +232,66 @@
  "rerender": {
   "reason": "render failed",
   "note": "9 Dec 2026: credit too long and more shots than clean stretches; headline doubled «لعبة». Never posted."
- }
+ },
+ "opener": {
+  "auto": true
+ },
+ "layout": "showcase",
+ "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+ "showcase_bg": "flat",
+ "showcase_rows": 3,
+ "showcase_fit": "full",
+ "story_blocks": true,
+ "head_size": 76,
+ "jingle": "launch",
+ "sound": "launch",
+ "freshness": {
+  "assets": [
+   {
+    "file": "salt-and-sacrilege-announced-ps5-2027-playstation-blog-salt-and-sacrilege-gameplay-trailer.mp4",
+    "kind": "video",
+    "date": "2026-10-23",
+    "how": "steam upload stamp"
+   }
+  ],
+  "latest_release": null,
+  "actions": [],
+  "secs": 0.5
+ },
+ "stylised": false,
+ "showcase_fallback": false,
+ "cut_ok": [
+  [
+   "salt-and-sacrilege-announced-ps5-2027-playstation-blog-salt-and-sacrilege-gameplay-trailer.mp4",
+   15.69,
+   "never refuse: no clean stretch read, evenly spaced fallback"
+  ],
+  [
+   "salt-and-sacrilege-announced-ps5-2027-playstation-blog-salt-and-sacrilege-gameplay-trailer.mp4",
+   43.41,
+   "never refuse: no clean stretch read, evenly spaced fallback"
+  ],
+  [
+   "salt-and-sacrilege-announced-ps5-2027-playstation-blog-salt-and-sacrilege-gameplay-trailer.mp4",
+   65.14,
+   "never refuse: no clean stretch read, evenly spaced fallback"
+  ]
+ ],
+ "drift_ok": [
+  [
+   "salt-and-sacrilege-announced-ps5-2027-playstation-blog-salt-and-sacrilege-gameplay-trailer.mp4",
+   15.69,
+   "never refuse: no clean stretch read, evenly spaced fallback"
+  ],
+  [
+   "salt-and-sacrilege-announced-ps5-2027-playstation-blog-salt-and-sacrilege-gameplay-trailer.mp4",
+   43.41,
+   "never refuse: no clean stretch read, evenly spaced fallback"
+  ],
+  [
+   "salt-and-sacrilege-announced-ps5-2027-playstation-blog-salt-and-sacrilege-gameplay-trailer.mp4",
+   65.14,
+   "never refuse: no clean stretch read, evenly spaced fallback"
+  ]
+ ]
 }
