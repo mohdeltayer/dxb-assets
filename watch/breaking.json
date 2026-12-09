@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-09T05:52:10Z",
- "seq": 1471,
+ "generated_at": "2026-12-09T06:52:10Z",
+ "seq": 1472,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [],
  "recent": [
@@ -1233,10 +1233,12 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-09T05:50:04Z",
+  "last_poll_at": "2026-12-09T06:50:14Z",
   "sources_enabled": 112,
-  "sources_ok": 99,
-  "sources_failing": 0,
-  "failed": []
+  "sources_ok": 110,
+  "sources_failing": 1,
+  "failed": [
+   "Xbox (YouTube) (HTTP 503, 2x)"
+  ]
  }
 }
