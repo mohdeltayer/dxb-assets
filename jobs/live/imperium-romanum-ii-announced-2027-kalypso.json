@@ -218,17 +218,23 @@
   "sound": "yes: trailer sound from the first shot, split per shot on the server",
   "picture matches the lines": "n/a: shots are picked by the server; the editor reviews the look frames at the ticket"
  },
- "opener_hook": "أُعلن عن جزء ثانٍ\nمن Imperium Romanum",
- "hook_short": "أُعلن عن جزء ثانٍ\nمن Imperium Romanum",
+ "opener_hook": "أُعلن عن جزء ثانٍ\nمن لعبة Imperium",
+ "hook_short": "أُعلن عن جزء ثانٍ\nمن لعبة Imperium",
  "hook_names": [
-  "Imperium Romanum"
+  "Imperium Romanum",
+  "Imperium"
  ],
  "game_aliases": [
-  "Imperium Romanum"
+  "Imperium Romanum",
+  "Imperium"
  ],
  "platforms": [
   "PS5",
   "Xbox Series X|S",
   "PC"
- ]
+ ],
+ "rerender": {
+  "reason": "text",
+  "note": "v1 cover hook «من Imperium Romanum» did not fit 2 lines at 84 px; hook names the series as Imperium"
+ }
 }
