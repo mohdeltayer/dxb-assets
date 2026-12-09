@@ -931,3 +931,14 @@ art with the caption saying so. Quality after render (30 s at most): enlargement
 whole and smaller in its own frame), cover sharpness, text 56 to 84 px, at most 3 lines a card, and a small model's look
 when its key is set; output a Publer label qc:ok, qc:check or qc:skipped and a board line per flagged Reel. Neither step
 stops or delays a story. Detail: STYLE.md under the same heading.
+
+## Six render guards (Mohammad, 9 Dec 2026, order Part 3)
+Autofixes on every Reel, never a stop. 1. A 16:9 trailer always runs at full frame width, never inset with margins (the
+text and chips give way first). 2. A still that is not 16:9 fills the window cropped around its subject when nothing
+important is cut and it is enlarged 1.5x at most (`render_job.still_fill`); a stats card, page screenshot, our cards or
+an item marked "whole": true stay whole; no blurred fill. 3. The same cover art is not reused by any two Reels within 24
+hours (across games); with no other official art, reuse is allowed. 4. No on-screen line opens on «و» with a Latin name
+(the break moves); the header is two lines at most with no lone word on a line, cutting words (a source clause first)
+rather than shrinking. 5. The first body frame is never a slate, title card, fade or black: shot 0 starts at the first
+clean frame and the trailer sound starts with it (`render_job.clean_open`). 6. The source line is 40 px at least; when it
+no longer fits on one line, the footage credit moves to a second line. Detail: STYLE.md under the same heading.

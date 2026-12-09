@@ -1584,3 +1584,28 @@ nightly (01:07 Dubai)" are disabled; ops/cadence.json "build_desk": "paused" sto
 release-note alarms (keeper.desk_checks); ops/desks.json marks both tasks PAUSED so the desk audit prints no MISSING or
 FAILING line for them. It comes back only after its missing repos are added, on Mohammad's word: enable both tasks,
 set build_desk to "on" (or remove it), and restore the two statuses.
+
+## Six render guards (Mohammad via advisor, 9 Dec 2026, order Part 3)
+Cases: GTA VI on Samsung TVs (the trailer inset with margins, a 27 px source line) and Arkheron (a «و» line opening on a
+Latin name, the body opening on a logo slate). Every guard fixes the Reel and never blocks it.
+1. Full width: in the 'full' fit the 16:9 trailer is 1080 wide. When the header, lines and chips do not leave room, the
+   body chips go, the facts go and the story drops to one row before the picture shrinks; as a last resort the window
+   sits straight under the header at full width, with a warning (`reel.py`, the 'full' branch, `HERO_GAP`).
+2. Stills: `render_job.still_fill` crops a non-16:9 still to 16:9 around the faces and figures the detector finds,
+   keeping heads whole and a face in the upper part, when the crop is enlarged 1.5x at most; otherwise it stays whole.
+   Kept whole: kinds card, stats, page, screenshot, chart, logo, document; "whole": true; our cards (numbers/, showcards/,
+   cards/). The crop goes to reel as `STILL_FILL`.
+3. Cover reuse: `framepick.recent_covers_all(days=1)` reads every game's cover entries; `opener.fresh_only` drops a
+   candidate whose url or picture hash (10 bits of 64) another Reel's cover used in the last 24 hours, only when another
+   candidate remains. Never a text-only cover.
+4. Lines and header: `reel.wa_latin_rebreak` moves a break so no visual line opens on «و» followed by a Latin word (the
+   «و» joins the line before, or the two lines join when they fit). The header never leaves one word alone on a line;
+   above two lines `reel.headline_cuts` drops a trailing source clause, then trailing words down to four, never ending on
+   a connector or inside a Latin name, and writes a warning.
+5. Clean opening: `render_job.clean_open` steps shot 0 forward 0.4 s at a time (up to 4 s, keeping 1.5 s of the shot)
+   past frames judged a publisher slate, title card, source text, fade or black; the track moves with it when it starts
+   on the same file at the old start. Not on breaking or voiced Reels (the voice fixes the shots).
+6. Source line: `reel.SHOW_FACT` and `SHOW_CREDIT` 40 px, the credit ladder's floor 40 px on the show layout; when source
+   and credit do not fit one line, `reel.show_credit_rows` sets two rows (source, then footage credit) and the box gives
+   up the strip's height.
+Undo: revert the Part 3 merge commit on main (one commit); every guard is local to its function.
