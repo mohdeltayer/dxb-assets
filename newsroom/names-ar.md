@@ -26,6 +26,7 @@ Status: **Approved** (Mohammad, in the glossary or on a card) · **In use** (con
 | G Corporation (TEKKEN's fictional company) | stays Latin, glossed «شركة G Corporation» | Proposed 15 Nov 2026 (caption only) |
 | Facepunch | فيس بنش (Facepunch) | Proposed 9 Dec 2026 (s&box free-to-play Reel; two Arabic words for one Latin word) |
 | Kalypso Media | كاليبسو ميديا (Kalypso Media) | Proposed 9 Dec 2026 (Imperium Romanum II announcement) |
+| Game File | غيم فايل (Game File) | Proposed 9 Dec 2026 (Stephen Totilo's newsletter; PS disc deadline report) |
 | Jupiter (Picross developer and publisher, Kyoto) | جوبيتر | In use 28 Nov 2026 (Picross 1 million downloads sale Reel: «شركة جوبيتر (Jupiter)» at first mention, credit «المصدر: جوبيتر (Jupiter)») |
 | Team Cherry (Hollow Knight, Silksong developer, Australia) | تيم تشيري | In use 28 Nov 2026 (Silksong Sea of Sorrow trailer Reel: «فريق تيم تشيري (Team Cherry)» at first mention, credit «المصدر: تيم تشيري (Team Cherry)»; the 27 Nov post kept the Latin «فريق Team Cherry») |
 | Mojang Studios (Minecraft developer, Microsoft) | موجانغ | In use 15 Nov 2026 (Minecraft first 2027 drop Reel: «استوديو موجانغ (Mojang)» at first mention, credit «المصدر: موجانغ (Mojang)»; follows the two earlier posts' «شركة موجانغ (Mojang)», one older post had موجانج) |
