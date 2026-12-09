@@ -196,7 +196,7 @@ def stills(job, story, upath, n=3):
                     continue
                 f = f"{job['name']}-newart-{len(out)}.jpg"
                 im.convert('RGB').save(os.path.join(upath, f), quality=92)
-                out.append((f, url))
+                out.append((f, url, img))                   # the image's own url, so a re-render can fetch it
             except Exception:                               # noqa: BLE001
                 continue
     return out
@@ -280,7 +280,7 @@ def fix(job, upath, story=None, fetch=None, ladder=None, warn=None):
         # Stills motion fix (Mohammad, 1 Dec 2026): each still once, STILL_SECS, no pan (reel.montage gives it one push-in);
         # the picture changes by cutting, and the rest of the Reel runs on the game's own official trailers (motion
         # before more stills), credited as the base game, never presented as the new trailer.
-        lead = [[f, None, STILL_SECS, 0.5] for f, _u in imgs]
+        lead = [[x[0], None, STILL_SECS, 0.5] for x in imgs]
         if motion:
             total = sum(float(sh[2]) for sh in motion)
             spare = max(0.0, total - STILL_SECS * len(lead))
@@ -294,7 +294,8 @@ def fix(job, upath, story=None, fetch=None, ladder=None, warn=None):
         else:
             job['shots'] = lead
         job['footage'] = [it for it in job.get('footage') or [] if it.get('file') not in oldf or motion] + \
-            [{'file': f, 'note': f'official still of the new content, from {u}'} for f, u in imgs]
+            [dict({'file': x[0], 'note': f'official still of the new content, from {x[1]}'},
+                  **({'url': x[2]} if len(x) > 2 and x[2] else {})) for x in imgs]
         job['shots_auto'] = []
         import autoshots as AS
         AS.expand(job)
