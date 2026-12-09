@@ -241,7 +241,7 @@
   "first_seen": "2026-12-08T20:12:27Z",
   "state": "missing",
   "missing": [
-   "first reported 2026-12-08T16:30:00Z, 30 h ago: older than 24 h with nothing new; drop it, or \"update\": {\"new\": \"<what is new since then>\"}",
+   "first reported 2026-12-08T16:30:00Z, 31 h ago: older than 24 h with nothing new; drop it, or \"update\": {\"new\": \"<what is new since then>\"}",
    "a person story but no person read: add \"person\": {\"name\": \"<Arabic name (Latin)>\", \"role\": \"<role>\", \"photo\": \"<official photo URL, optional>\"} and \"kind\": \"people\""
   ]
  },
@@ -356,14 +356,11 @@
   "missing": []
  },
  "2026-12-09-marvel-rivals-season-11-5-doomsday-dracula-dec-11-netease": {
-  "sha": "56770d86f844b05c48032d8a14f18808674be49f",
+  "sha": "6f2b5e92d74431dc0251e6375b0e184cd4137ddd",
   "first_seen": "2026-12-09T11:12:24Z",
-  "state": "failed",
-  "missing": [
-   "text: texts instagram: game names stay in Latin letters, as the publisher writes them: «Marvel Rivals», never in Arabic letters (names-ar rule; Burning Sword case, 19 Nov 2026)"
-  ],
-  "dispatched_at": "2026-12-09T14:14:00Z",
-  "note": "dispatched 14:14Z by server-post (state restored by hand after a commit conflict)"
+  "state": "dispatched",
+  "dispatched_at": "2026-12-09T23:02:30Z",
+  "missing": []
  },
  "2026-12-09-pif-ea-merge-savvy-games-group-gamesradar": {
   "sha": "4a8f3f5c1518638d93aa28f76ca01a51b3c5316f",
@@ -398,20 +395,18 @@
   ]
  },
  "2026-12-09-cyberpunk-2077-no-more-expansions-cdpr-cfo-reuters": {
-  "sha": "affb073788dae04d7f0995b039b72ade7e2affae",
+  "sha": "9f54bc9611daaf891371292a56b77407f6166b8a",
   "first_seen": "2026-12-09T15:02:32Z",
-  "state": "missing",
-  "missing": [
-   "publer gate (build, server: repository logs and snapshot, 129 posts): 2026-12-09-cyberpunk-2077-no-more-expansions-cdpr-cfo-reuters: the same game and topic is already published (logs, 2026-12-08T13:55:00Z); skip it, or declare \"update\": {\"new\": \"<what is new>\"}"
-  ]
+  "state": "dispatched",
+  "dispatched_at": "2026-12-09T23:02:30Z",
+  "missing": []
  },
  "2026-12-09-gt7-spec-iv-part-2-launches-dec-10-playstation-blog": {
-  "sha": "0d6e46764b25857e64bd1e59a84c3557492ce421",
+  "sha": "fe304a4a4d59d577b67973e364bf968fc492eea4",
   "first_seen": "2026-12-09T15:02:32Z",
-  "state": "missing",
-  "missing": [
-   "publer gate (build, server: repository logs and snapshot, 129 posts): 2026-12-09-gt7-spec-iv-part-2-launches-dec-10-playstation-blog: the same game and topic is already published (Instagram, Mon, Dec 7 at 4:06 PM UTC+4); skip it, or declare \"update\": {\"new\": \"<what is new>\"}"
-  ]
+  "state": "dispatched",
+  "dispatched_at": "2026-12-09T23:02:30Z",
+  "missing": []
  },
  "2026-12-09-path-of-exile-2-1-0-launches-dec-11-free-grinding-gear-games": {
   "sha": "864aafa03f0bd5966f2a30de77c3bae8c684cff5",
@@ -448,6 +443,20 @@
   "first_seen": "2026-12-09T22:12:28Z",
   "state": "built",
   "dispatched_at": "2026-12-09T22:12:28Z",
+  "missing": []
+ },
+ "2026-12-10-call-of-juarez-gunslinger-free-steam-until-dec-11": {
+  "sha": "40f00c19dd002f35ccc4c4c16ba710947e56d3bf",
+  "first_seen": "2026-12-09T22:57:54Z",
+  "dispatched_at": "2026-12-09T22:57:54Z",
+  "state": "built",
+  "missing": []
+ },
+ "2026-12-10-switch-2-45-percent-us-black-friday-hardware-circana": {
+  "sha": "e3d32455dc2b6984574533910393a7ebbe81d22c",
+  "first_seen": "2026-12-09T22:59:22Z",
+  "dispatched_at": "2026-12-09T22:59:22Z",
+  "state": "built",
   "missing": []
  }
 }

@@ -1,16 +1,30 @@
 {
  "id": "2026-12-09-gt7-spec-iv-part-2-launches-dec-10-playstation-blog",
- "state": "failed",
- "problems": [
-  "publer gate (build, server: repository logs and snapshot, 129 posts): 2026-12-09-gt7-spec-iv-part-2-launches-dec-10-playstation-blog: the same game and topic is already published (Instagram, Mon, Dec 7 at 4:06 PM UTC+4); skip it, or declare \"update\": {\"new\": \"<what is new>\"}"
- ],
+ "state": "built",
+ "problems": [],
  "flags": [
   "grammar: stamped on the server by server-mechanical (0 edit(s)); model review not run: no ANTHROPIC_API_KEY on the server; the mechanical house pass only (Latin-first lines, digits, dashes, hashtags)",
   "first_report_at filled by the server from first_report: 2026-12-09T14:11:00Z",
-  "first_report_search filled by the server from first_report and the sources"
+  "first_report_search filled by the server from first_report and the sources",
+  "publer gate (build, server: repository logs and snapshot, 129 posts): 2026-12-09-gt7-spec-iv-part-2-launches-dec-10-playstation-blog: the same game and topic is in Publer (Instagram, Mon, Dec 7 at 4:06 PM UTC+4); allowed as an update: the full Spec IV part 2 content list, published 9 Dec; the update goes live on 10 Dec",
+  "ledger: earlier stories on this game: 2026-10-04-gt7-spec-iv-part1, 2026-10-14-gt7-spec-iv-live-dualsense-gt-edition, 2026-11-27-gta-vi-car-physics-gran-turismo-pro-push-square, 2026-11-29-gran-turismo-7-spec-iv-part-2-dec-10-yamauchi, 2026-12-07-gt7-autumn-ring-returns-dec-10-playstation-blog (an update or a duplicate? the editor decides)"
  ],
- "at": "2026-12-09T23:01:52Z",
- "run": "48426303370",
+ "at": "2026-12-09T23:02:31Z",
+ "footage": {
+  "name": "gran-turismo-7-video-desktop-hero-3840x1580-en-08dec21.mp4",
+  "width": 3840,
+  "height": 1560,
+  "fps": 30.0,
+  "mbps": 3.68,
+  "rows": 1560,
+  "duration": 10.03,
+  "decode_clean": true
+ },
+ "job": "jobs/live/gt7-spec-iv-part-2-launches-dec-10.json",
+ "story": "newsroom/stories/2026-12-09-gt7-spec-iv-part-2-launches-dec-10-playstation-blog.json",
+ "lines": 6,
+ "shots": 16,
+ "run": "48426420371",
  "lane": "live",
- "build_secs": 15
+ "build_secs": 25
 }
