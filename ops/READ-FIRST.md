@@ -2,6 +2,17 @@
 
 Raw file, no clone: `https://raw.githubusercontent.com/mohdeltayer/dxb-assets/main/<path>`
 
+## Roles (Mohammad, 10 Dec 2026)
+- Server: the clock and all mechanics: checks, mechanical fixes, builds, scheduling, expiry, alarms.
+- Production 2: writes slips from the hand-off. Nothing else.
+- Production 1: the exceptions desk (anything the server did not resolve inside its limit), keeping two Reels scheduled
+  ahead, events, narrated pieces, and every change to code and rules.
+- Every step has a time limit. When it runs out, the server acts. Nothing waits for a chat to notice.
+- Limits: a slip is building within 15 minutes of arriving; exceptions resolved within two hours (fixed, built simpler,
+  or dropped with a reason); two render attempts per story, the second steps down (official stills, shorter text), never
+  a third; a finished Reel scheduled within 10 minutes; two Reels always scheduled ahead; no gap over 60 minutes by day
+  or 120 at night.
+
 ## Run checklist: every run, in this order (Mohammad, 7 Dec 2026; everything below it is reference)
 1. Read dxb-queue `desk/board.md`; in the work order (its alarms copied to the board), clear section 1 alarms first.
 2. Orders: do every open, unexpired line in the board's "Orders" section first; mark each done there (time, evidence).
