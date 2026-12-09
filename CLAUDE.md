@@ -953,6 +953,6 @@ stamp "server-mechanical" with a note; never dropped; (b) the Publer build gate 
 repository's schedule logs and the last session snapshot when the server has no Publer key; row "by": "server"); (c) the
 slip.yml dispatch. first_report_at missing: filled from the slip's own first_report («07:35Z», «11:11 UTC»; a date alone
 takes the start of that day), noted. Every Reel from a Production 2 slip carries the Publer label "p2" (`slip.made_by`:
-the slip's "by", or a note opening on p2). The schedule stage stays a fresh connector read. Switch back: in
+every slip unless its "by" or a note opening on p1 says Production 1). The schedule stage stays a fresh connector read. Switch back: in
 slipwatch.writer_problems and slip.build remove the server_grammar call, and in slipwatch.run and slip.build remove the
 server_gate fallback (the old refusal returns). Detail: STYLE.md and docs/history.md under the same heading.

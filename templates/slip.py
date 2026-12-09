@@ -496,11 +496,12 @@ def story_file(slip, footage_note):
 
 
 def made_by(slip):
-    """Which lane wrote the slip: "p2" for Production 2 (its "by" field, or its note opening on p2), else "p1"; the
-    Reel takes the Publer label "p2" (Mohammad, 9 Dec 2026)."""
+    """Which lane wrote the slip: "p1" only when it says so (its "by" field, or a note opening on p1), else "p2", the
+    posting lane, which writes nearly every slip; the Reel takes the Publer label "p2" (Mohammad, 9 Dec 2026)."""
     by = str(slip.get('by') or '').strip().lower()
     if by:
-        return 'p2' if by.startswith('p2') or 'production 2' in by else 'p1'
+        return 'p1' if by.startswith('p1') or 'production 1' in by else 'p2'
+    return 'p1' if re.match(r'\s*p1\b', str(slip.get('note') or ''), re.I) else 'p2'
     return 'p2' if re.match(r'\s*p2\b', str(slip.get('note') or ''), re.I) else 'p1'
 
 
