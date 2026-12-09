@@ -867,6 +867,8 @@ SHOW_TEXT_ROWS = 2                      # the hero layout shows one or two story
 FULL_TEXT_ROWS = 3                      # the fixed layout (7 Dec 2026): the 16:9 picture leaves room for three
 FULL_ROWS = [FULL_TEXT_ROWS]            # rows the full box was placed for (two under a two-line headline)
 HERO_GAP = 18                           # between the bands' text and the hero picture
+FULL_LINE_GAP = 34                      # the full box: room for the Arabic ascenders between the picture and the first line
+                                        # (Part 3 replay, Arkheron 9 Dec 2026: at 18 px a two-row source line pushed them onto it)
 HERO_FULL = -1                          # a shot's focus meaning "full-width 16:9, no crop" (a face or text the crop would cut)     # studio options (idle build 10 Nov 2026; Mohammad picks in the gallery)
 
 
@@ -890,7 +892,7 @@ def showcase_box(head_end, facts, rows=2, fit='fit'):
     if fit in ('hero', 'full'):                # 'hero': edge to edge and taller, cropped toward 5:4 (5 Dec 2026); 'full': the
         size, step = SHOW_LINE                 # agreed layout (Mohammad, 7 Dec 2026): full width in its own 16:9, never cropped
         band_top = last - step * ((FULL_ROWS[0] if fit == 'full' else SHOW_TEXT_ROWS) - 1) - size
-        y0, y1 = head_end + HERO_GAP, band_top - HERO_GAP
+        y0, y1 = head_end + HERO_GAP, band_top - (max(HERO_GAP, FULL_LINE_GAP) if fit == 'full' else HERO_GAP)
         bh = (W * 9 // 16 // 2 * 2) if fit == 'full' else min(W * 4 // 5, y1 - y0) // 2 * 2
         if y1 - y0 < bh or (fit == 'hero' and bh < W * 9 // 16 // 2 * 2):   # 'full' is 1080x606 (even rows): the old
                                                # test against 607 refused it every time (7 Dec 2026)
