@@ -275311,5 +275311,281 @@
   "sound": "trailer",
   "footage": true,
   "upload_secs": 5.0
+ },
+ {
+  "name": "pokemon-pokopia-update-3-0-0-expansion-pass-2-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-09T04:12Z",
+  "stages": {
+   "checks": 9.1,
+   "montage": 24.2,
+   "text": 57.6,
+   "audio": 0.7,
+   "outro": 12.1
+  },
+  "total": 103.5,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-09T04:10Z",
+  "finished_at": "2026-12-09T04:12Z",
+  "render_min": 1.73,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "pokemon-pokopia-update-3-0-0-expansion-pass-2-newart-0.jpg",
+    "still": true,
+    "zoom": 3.05
+   },
+   {
+    "shot": 1,
+    "file": "pokemon-pokopia-update-3-0-0-expansion-pass-2-newart-1.jpg",
+    "still": true,
+    "zoom": 2.13
+   },
+   {
+    "shot": 2,
+    "file": "pokemon-pokopia-expansion-pass-part-2-dec-9-gematsu-nintendo-2.mp4",
+    "start": 17.58,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 2.03,
+    "rows": 720,
+    "zoom": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 3,
+    "file": "pokemon-pokopia-expansion-pass-part-2-dec-9-gematsu-nintendo-2.mp4",
+    "start": 21.38,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 2.03,
+    "rows": 720,
+    "zoom": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 4,
+    "file": "pokemon-pokopia-expansion-pass-part-2-dec-9-gematsu-nintendo-2.mp4",
+    "start": 28.5,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 2.03,
+    "rows": 720,
+    "zoom": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 5,
+    "file": "pokemon-pokopia-expansion-pass-part-2-dec-9-gematsu-nintendo-2.mp4",
+    "start": 32.87,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 2.03,
+    "rows": 720,
+    "zoom": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 6,
+    "file": "pokemon-pokopia-expansion-pass-part-2-dec-9-gematsu-nintendo-2.mp4",
+    "start": 62.46,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 2.03,
+    "rows": 720,
+    "zoom": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 7,
+    "file": "pokemon-pokopia-expansion-pass-part-2-dec-9-gematsu-nintendo-2.mp4",
+    "start": 65.1,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 2.03,
+    "rows": 720,
+    "zoom": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 8,
+    "file": "pokemon-pokopia-expansion-pass-part-2-dec-9-gematsu-nintendo-2.mp4",
+    "start": 25.16,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 2.03,
+    "rows": 720,
+    "zoom": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 9,
+    "file": "pokemon-pokopia-expansion-pass-part-2-dec-9-gematsu-nintendo-2.mp4",
+    "start": 13.32,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 2.03,
+    "rows": 720,
+    "zoom": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 10,
+    "file": "pokemon-pokopia-expansion-pass-part-2-dec-9-gematsu-nintendo-1.mp4",
+    "start": 88.62,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 2.3,
+    "rows": 720,
+    "zoom": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 11,
+    "file": "pokemon-pokopia-expansion-pass-part-2-dec-9-gematsu-nintendo-1.mp4",
+    "start": 125.86,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 2.3,
+    "rows": 720,
+    "zoom": 2.67,
+    "lowbit": true
+   }
+  ],
+  "source_summary": {
+   "min_height": 720,
+   "max_zoom": 3.05,
+   "lowbit_shots": 10
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "tool": "cocktail-fork",
+   "clean": false,
+   "separate_secs": 8.2,
+   "audio_secs": 50.3,
+   "music_pct": 8.3,
+   "leak_pct": 7.9,
+   "thresholds": {
+    "leak_max_pct": 5.0,
+    "music_min_pct": 40.0
+   },
+   "cache": {
+    "hit": 0,
+    "miss": 5
+   },
+   "reason": "music stem not clean (leftover 7.9% > 5.0%)",
+   "secs": 11.9,
+   "fallback": "franchise:pokemon",
+   "franchise": {
+    "franchise": "pokemon",
+    "files": [
+     "live/sound/franchise/pokemon-1.m4a",
+     "live/sound/franchise/pokemon-2.m4a"
+    ],
+    "why": "audio split not applied (music stem not clean (leftover 7.9% > 5.0%)) on a trailer track under 10 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or our bed."
+   },
+   "ladder": "c"
+  },
+  "cover_source": "key art",
+  "lifeless": {
+   "score": 34.7,
+   "still_share": 0.289,
+   "longest_still": 2.6,
+   "cuts_per_10s": 0.7,
+   "held_under_text": 0.0,
+   "secs": 28.7,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 18.5,
+   "shots": 78.3,
+   "checks": 138.0,
+   "render": 150.6,
+   "after": 49.2
+  },
+  "softgate": {
+   "warnings": 7,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": "reel",
+     "step": "b",
+     "why": "trailer news: 2 official still(s) of the new content (3 s each, push-in only) from https://automaton-media.com/articles/newsjp/20261209-483614/, https://www.pocoapokemon.jp/ja/news/229/, then 10 shot(s) of the game's own trailers credited as the base game; older footage: pokemon-pokopia-expansion-pa"
+    },
+    {
+     "kind": "picture",
+     "slot": 2,
+     "step": "frames",
+     "why": "kept: no clear subject (78% empty); soft or blurred (2.3); soft or blurred (3.5)"
+    },
+    {
+     "kind": "picture",
+     "slot": 5,
+     "step": "frames",
+     "why": "kept: source text: [text]"
+    },
+    {
+     "kind": "picture",
+     "slot": 6,
+     "step": "frames",
+     "why": "kept: source text: BASIN BASIN Leas [text]"
+    },
+    {
+     "kind": "picture",
+     "slot": 7,
+     "step": "frames",
+     "why": "kept: source text: BASI BUcBLY BASI Fxpa; source text: [text]"
+    },
+    {
+     "kind": "text",
+     "slot": "reel",
+     "step": "a",
+     "why": "soft shade under line group(s) [1, 2, 4]: bright footage behind them"
+    },
+    {
+     "kind": "text",
+     "slot": "line 4",
+     "step": "a",
+     "why": "3.4 s of 4.2 s: shot 9 lengthened by 0.96 s"
+    },
+    {
+     "kind": "sound",
+     "slot": "reel",
+     "step": "c",
+     "why": "audio split not applied (music stem not clean (leftover 7.9% > 5.0%)) on a trailer track under 10 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or "
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 435,
+  "queue_wait_secs": 1,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1232,
+  "peak_mem_mb": 4227,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 112891,
+  "peak_disk_mb": 114496,
+  "min_disk_free_mb": 131611,
+  "setup_min": 0.2,
+  "story": "pokemon-pokopia-update-3-0-0-expansion-pass-2",
+  "job_sha": "cacce355ec1edef1a70f4b2f770a937441d95357",
+  "dispatches": 1,
+  "sound": "franchise:pokemon (audio split not applied (music stem not clean (leftover 7.9% > 5.0%)) on a trailer track under 10 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or our bed.)",
+  "footage": true
  }
 ]

@@ -1,0 +1,570 @@
+{
+ "name": "pokemon-pokopia-update-3-0-0-expansion-pass-2",
+ "out": "cards/2026-12/pokemon-pokopia-update-3-0-0-expansion-pass-2-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "game footage",
+   "detail": "no official footage found for Pok, Expansion Pass: those blocks keep the story's footage"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 2: pokemon-pokopia-expansion-pass-part-2-dec-9-gematsu-nintendo-2.mp4 at 17.58 s: no clear subject (78% empty); soft or blurred (2.3); soft or blurred (3.5); no clean moment among 8 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 5: pokemon-pokopia-expansion-pass-part-2-dec-9-gematsu-nintendo-2.mp4 at 32.87 s: source text: [text]; no clean moment among 8 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 6: pokemon-pokopia-expansion-pass-part-2-dec-9-gematsu-nintendo-2.mp4 at 62.46 s: source text: BASIN BASIN Leas [text]; no clean moment among 8 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 7: pokemon-pokopia-expansion-pass-part-2-dec-9-gematsu-nintendo-2.mp4 at 65.1 s: source text: BASI BUcBLY BASI Fxpa; source text: [text]; no clean moment among 8 candidates, kept"
+  },
+  {
+   "stage": "credit",
+   "detail": "credit ladder step 5 (smaller type): «المصدر: الموقع الرسمي للعبة · اللقطات: صورة رسمية للمحتوى الجديد» -> «المصدر: الموقع الرسمي للعبة · اللقطات: صورة رسمية للمحتوى الجديد» at 30 px"
+  },
+  {
+   "stage": "credit",
+   "detail": "credit ladder step 6 (two lines): «المصدر: الموقع الرسمي للعبة · اللقطات: من اللعبة الأساسية لا من العرض الجديد» -> «المصدر: الموقع الرسمي للعبة / اللقطات: من اللعبة الأساسية لا من العرض الجديد» at 34 px"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": "reel",
+   "step": "b",
+   "why": "trailer news: 2 official still(s) of the new content (3 s each, push-in only) from https://automaton-media.com/articles/newsjp/20261209-483614/, https://www.pocoapokemon.jp/ja/news/229/, then 10 shot(s) of the game's own trailers credited as the base game; older footage: pokemon-pokopia-expansion-pa"
+  },
+  {
+   "kind": "picture",
+   "slot": 2,
+   "step": "frames",
+   "why": "kept: no clear subject (78% empty); soft or blurred (2.3); soft or blurred (3.5)"
+  },
+  {
+   "kind": "picture",
+   "slot": 5,
+   "step": "frames",
+   "why": "kept: source text: [text]"
+  },
+  {
+   "kind": "picture",
+   "slot": 6,
+   "step": "frames",
+   "why": "kept: source text: BASIN BASIN Leas [text]"
+  },
+  {
+   "kind": "picture",
+   "slot": 7,
+   "step": "frames",
+   "why": "kept: source text: BASI BUcBLY BASI Fxpa; source text: [text]"
+  },
+  {
+   "kind": "text",
+   "slot": "reel",
+   "step": "a",
+   "why": "soft shade under line group(s) [1, 2, 4]: bright footage behind them"
+  },
+  {
+   "kind": "text",
+   "slot": "line 4",
+   "step": "a",
+   "why": "3.4 s of 4.2 s: shot 9 lengthened by 0.96 s"
+  },
+  {
+   "kind": "sound",
+   "slot": "reel",
+   "step": "c",
+   "why": "audio split not applied (music stem not clean (leftover 7.9% > 5.0%)) on a trailer track under 10 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or "
+  }
+ ],
+ "job_to_pass_min": 8.0,
+ "at": "2026-12-09T04:14:11Z",
+ "findings": [],
+ "notes": [
+  "length 27.8 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "source quality: pokemon-pokopia-expansion-pass-part-2-dec-9-gematsu-nintendo-2.mp4: low bitrate 2.0 Mbps (floor 3.0 Mbps for 1280x720 at 30 fps) (lowbit)",
+  "source quality: pokemon-pokopia-expansion-pass-part-2-dec-9-gematsu-nintendo-1.mp4: low bitrate 2.3 Mbps (floor 3.0 Mbps for 1280x720 at 30 fps) (lowbit)",
+  "render_job: audio split: not applied, audio as rendered; reason music stem not clean (leftover 7.9% > 5.0%); music_pct 8.3; leak_pct 7.9; cache {'hit': 0, 'miss': 5}; separate_secs 8.2; secs 11.9",
+  "render_job: lifeless: {\"score\": 34.7, \"still_share\": 0.289, \"longest_still\": 2.6, \"cuts_per_10s\": 0.7, \"held_under_text\": 0.0, \"secs\": 28.7, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+ ],
+ "autofixed": [
+  {
+   "where": "shot 2",
+   "rule": "auto_shots",
+   "what": "pokemon-pokopia-expansion-pass-part-2-dec-9-gematsu-nintendo-2.mp4 at 17.58 s for 3.8 s, focus 0.47"
+  },
+  {
+   "where": "shot 3",
+   "rule": "auto_shots",
+   "what": "pokemon-pokopia-expansion-pass-part-2-dec-9-gematsu-nintendo-2.mp4 at 21.38 s for 2.2 s, focus 0.47"
+  },
+  {
+   "where": "shot 4",
+   "rule": "auto_shots",
+   "what": "pokemon-pokopia-expansion-pass-part-2-dec-9-gematsu-nintendo-2.mp4 at 28.50 s for 2.2 s, focus 0.483"
+  },
+  {
+   "where": "shot 5",
+   "rule": "auto_shots",
+   "what": "pokemon-pokopia-expansion-pass-part-2-dec-9-gematsu-nintendo-2.mp4 at 32.87 s for 2.2 s, focus 0.46"
+  },
+  {
+   "where": "shot 6",
+   "rule": "auto_shots",
+   "what": "pokemon-pokopia-expansion-pass-part-2-dec-9-gematsu-nintendo-2.mp4 at 62.46 s for 2.2 s, focus 0.246"
+  },
+  {
+   "where": "shot 7",
+   "rule": "auto_shots",
+   "what": "pokemon-pokopia-expansion-pass-part-2-dec-9-gematsu-nintendo-2.mp4 at 65.10 s for 2.2 s, focus 0.238"
+  },
+  {
+   "where": "shot 8",
+   "rule": "auto_shots",
+   "what": "pokemon-pokopia-expansion-pass-part-2-dec-9-gematsu-nintendo-2.mp4 at 25.16 s for 2.2 s, focus 0.47"
+  },
+  {
+   "where": "shot 9",
+   "rule": "auto_shots",
+   "what": "pokemon-pokopia-expansion-pass-part-2-dec-9-gematsu-nintendo-2.mp4 at 13.32 s for 2.2 s, focus 0.838"
+  },
+  {
+   "where": "shot 10",
+   "rule": "auto_shots",
+   "what": "pokemon-pokopia-expansion-pass-part-2-dec-9-gematsu-nintendo-1.mp4 at 88.62 s for 2.7 s, focus 0.627 (nothing free in pokemon-pokopia-expansion-pass-part-2-dec-9-gematsu-nintendo-2.mp4)"
+  },
+  {
+   "where": "shot 11",
+   "rule": "auto_shots",
+   "what": "pokemon-pokopia-expansion-pass-part-2-dec-9-gematsu-nintendo-1.mp4 at 125.86 s for 2.7 s, focus 0.532 (nothing free in pokemon-pokopia-expansion-pass-part-2-dec-9-gematsu-nintendo-2.mp4)"
+  },
+  {
+   "where": "shot 10",
+   "rule": "subject_drift",
+   "what": "focus [[0.0, 0.627]] to 0.71: the subject stays inside the window",
+   "before": [
+    "pokemon-pokopia-expansion-pass-part-2-dec-9-gematsu-nintendo-1.mp4",
+    88.62,
+    2.71,
+    [
+     [
+      0.0,
+      0.627
+     ]
+    ]
+   ],
+   "after": [
+    "pokemon-pokopia-expansion-pass-part-2-dec-9-gematsu-nintendo-1.mp4",
+    88.62,
+    2.71,
+    0.71
+   ]
+  }
+ ],
+ "job_sha": "cacce355ec1edef1a70f4b2f770a937441d95357",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 720,
+  "max_zoom": 3.05,
+  "lowbit_shots": 10
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/pokemon-pokopia-update-3-0-0-expansion-pass-2-look-1.jpg",
+  "cards/2026-12/pokemon-pokopia-update-3-0-0-expansion-pass-2-look-2.jpg",
+  "cards/2026-12/pokemon-pokopia-update-3-0-0-expansion-pass-2-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "franchise:pokemon (audio split not applied (music stem not clean (leftover 7.9% > 5.0%)) on a trailer track under 10 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or our bed.)",
+ "shot_read": {
+  "secs": 75.3,
+  "files": {
+   "pokemon-pokopia-expansion-pass-part-2-dec-9-gematsu-nintendo-2.mp4": {
+    "secs": 26.5,
+    "cached": false,
+    "stages": {
+     "decode": 7.8,
+     "autofocus": 26.2,
+     "ocr": 26.2,
+     "smear": 26.2,
+     "scenes": 26.4
+    },
+    "incomplete": null
+   },
+   "pokemon-pokopia-expansion-pass-part-2-dec-9-gematsu-nintendo-1.mp4": {
+    "secs": 48.8,
+    "cached": false,
+    "stages": {
+     "decode": 14.7,
+     "autofocus": 48.3,
+     "ocr": 48.3,
+     "smear": 48.3,
+     "scenes": 48.8
+    },
+    "incomplete": null
+   }
+  }
+ },
+ "job_path": "jobs/done/pokemon-pokopia-update-3-0-0-expansion-pass-2.json",
+ "stage_minutes": {
+  "queue": 0.02,
+  "setup": 0.2,
+  "fetch": 0.31,
+  "shots": 1.3,
+  "checks": 2.45,
+  "render": 2.36,
+  "after": 0.82,
+  "job": 7.25
+ },
+ "job_after_autofix": {
+  "name": "pokemon-pokopia-update-3-0-0-expansion-pass-2",
+  "story": "2026-12-09-pokemon-pokopia-update-3-0-0-expansion-pass-2",
+  "footage_source": "https://www.nintendo.com/us/store/products/pokemon-pokopia-switch-2/",
+  "kind_news": "update",
+  "story_class": "trailer",
+  "story_class_why": "kind update",
+  "skin_why": "genre simulation: its kit is not built yet (skins.KITS scifi, fantasy)",
+  "built_by": "server-slip",
+  "render_lane": "server",
+  "out": "cards/2026-12/pokemon-pokopia-update-3-0-0-expansion-pass-2-reel-v1.mp4",
+  "split_fallback": "ladder",
+  "footage": [
+   {
+    "file": "pokemon-pokopia-update-3-0-0-expansion-pass-2-ownart.jpg",
+    "url": "https://www.pocoapokemon.jp/assets/og/ja/og.jpg",
+    "kind": "keyart",
+    "subject": true,
+    "from": "https://www.pocoapokemon.jp/ja/news/229/",
+    "credit": "صورة رسمية من صفحة الخبر"
+   },
+   {
+    "file": "pokemon-pokopia-expansion-pass-part-2-dec-9-gematsu-nintendo-2.mp4",
+    "url": "https://assets.nintendo.com/video/upload/store/software/switch2/70010000107421/Video/b84626212780e9178615a066936ed37bdf12b1f4d595b216f6a7865a79c22bcf.mp4"
+   },
+   {
+    "file": "pokemon-pokopia-expansion-pass-part-2-dec-9-gematsu-nintendo-1.mp4",
+    "url": "https://assets.nintendo.com/video/upload/store/software/switch2/70010000107421/Video/c2929e372108f7d78233bd91069b82e9356225081e9006c90ebe04267b95c0a6.mp4"
+   },
+   {
+    "file": "pokemon-pokopia-expansion-pass-part-2-dec-9-gematsu-nintendo-3.mp4",
+    "url": "https://assets.nintendo.com/video/upload/store/software/switch2/70010000107421/Video/d2af04d8adb503f88223cf8784d2e9d16cfd239197454ef364a764bdff753b14.mp4"
+   },
+   {
+    "file": "pokemon-pokopia-update-3-0-0-expansion-pass-2-newart-0.jpg",
+    "note": "official still of the new content, from https://www.pocoapokemon.jp/ja/news/229/"
+   },
+   {
+    "file": "pokemon-pokopia-update-3-0-0-expansion-pass-2-newart-1.jpg",
+    "note": "official still of the new content, from https://automaton-media.com/articles/newsjp/20261209-483614/"
+   }
+  ],
+  "shots": [
+   [
+    "pokemon-pokopia-update-3-0-0-expansion-pass-2-newart-0.jpg",
+    null,
+    3.0,
+    0.5
+   ],
+   [
+    "pokemon-pokopia-update-3-0-0-expansion-pass-2-newart-1.jpg",
+    null,
+    3.0,
+    0.5
+   ],
+   [
+    "pokemon-pokopia-expansion-pass-part-2-dec-9-gematsu-nintendo-2.mp4",
+    17.58,
+    3.8,
+    [
+     [
+      0.0,
+      0.47
+     ]
+    ]
+   ],
+   [
+    "pokemon-pokopia-expansion-pass-part-2-dec-9-gematsu-nintendo-2.mp4",
+    21.38,
+    2.2,
+    [
+     [
+      0.0,
+      0.47
+     ]
+    ]
+   ],
+   [
+    "pokemon-pokopia-expansion-pass-part-2-dec-9-gematsu-nintendo-2.mp4",
+    28.5,
+    2.2,
+    [
+     [
+      0.0,
+      0.483
+     ]
+    ]
+   ],
+   [
+    "pokemon-pokopia-expansion-pass-part-2-dec-9-gematsu-nintendo-2.mp4",
+    32.87,
+    2.2,
+    [
+     [
+      0.0,
+      0.46
+     ]
+    ]
+   ],
+   [
+    "pokemon-pokopia-expansion-pass-part-2-dec-9-gematsu-nintendo-2.mp4",
+    62.46,
+    2.2,
+    [
+     [
+      0.0,
+      0.246
+     ]
+    ]
+   ],
+   [
+    "pokemon-pokopia-expansion-pass-part-2-dec-9-gematsu-nintendo-2.mp4",
+    65.1,
+    2.2,
+    [
+     [
+      0.0,
+      0.238
+     ]
+    ]
+   ],
+   [
+    "pokemon-pokopia-expansion-pass-part-2-dec-9-gematsu-nintendo-2.mp4",
+    25.16,
+    2.2,
+    [
+     [
+      0.0,
+      0.47
+     ]
+    ]
+   ],
+   [
+    "pokemon-pokopia-expansion-pass-part-2-dec-9-gematsu-nintendo-2.mp4",
+    13.32,
+    2.2,
+    [
+     [
+      0.0,
+      0.838
+     ]
+    ]
+   ],
+   [
+    "pokemon-pokopia-expansion-pass-part-2-dec-9-gematsu-nintendo-1.mp4",
+    88.62,
+    2.71,
+    0.71
+   ],
+   [
+    "pokemon-pokopia-expansion-pass-part-2-dec-9-gematsu-nintendo-1.mp4",
+    125.86,
+    2.71,
+    [
+     [
+      0.0,
+      0.532
+     ]
+    ]
+   ]
+  ],
+  "lines": [
+   [
+    1,
+    2,
+    [
+     [
+      "صدر التحديث المجاني 3.0.0",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    3,
+    4,
+    [
+     [
+      "للعبة Pokémon Pokopia\nعلى Switch 2،",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    5,
+    7,
+    [
+     [
+      "ويضيف كاميرا طائرة للتصوير من\nالجو وطريقة للبحث عن مكان أي غرض",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    8,
+    9,
+    [
+     [
+      "ورفع التحديث حد الصور\nفي الألبوم من 80 إلى 200 صورة،",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    10,
+    11,
+    [
+     [
+      "وصدر معه الجزء الثاني\nمن محتوى Expansion Pass المدفوع",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    1,
+    "المصدر: الموقع الرسمي للعبة · اللقطات: صورة رسمية للمحتوى الجديد",
+    {
+     "size": 40,
+     "band": true
+    }
+   ],
+   [
+    2,
+    11,
+    "المصدر: الموقع الرسمي للعبة · اللقطات: من اللعبة الأساسية لا من العرض الجديد",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ],
+  "spoken": "صدر التحديث المجاني 3.0.0 للعبة Pokémon Pokopia على Switch 2، ويضيف كاميرا طائرة للتصوير من الجو وطريقة للبحث عن مكان أي غرض. ورفع التحديث حد الصور في الألبوم من 80 إلى 200 صورة، وصدر معه الجزء الثاني من محتوى Expansion Pass المدفوع.",
+  "headline": "صدر تحديث مجاني كبير\nللعبة Pokémon Pokopia",
+  "label": "متوفر الآن",
+  "game": "Pokémon Pokopia",
+  "game_short": "Pokopia",
+  "game_key": "pokemon pokopia",
+  "genre": [
+   "simulation",
+   "family"
+  ],
+  "texts": {
+   "instagram": "متوفر الآن: تحديث كبير ومجاني للعبة Pokémon Pokopia\n\nأصدرت شركة بوكيمون (The Pokémon Company) التحديث المجاني 3.0.0 للعبة Pokémon Pokopia على Switch 2. ويضيف كاميرا طائرة للتصوير من الجو، وطريقة للبحث عن مكان أي غرض في المدينة، وتزيين الصور، وإنشاء ما يصل إلى ثلاث جزر سحابية لكل مستخدم.\n\nورفع التحديث حد الصور في الألبوم من 80 إلى 200 صورة، وزاد عدد Pokémon الظاهرة في المدينة الواحدة.\n\nوصدر في اليوم نفسه الجزء الثاني من محتوى Expansion Pass المدفوع، ويضيف إكسسوارات لشخصيات Pokémon وأثاثًا جديدًا.\n\nاللقطات من العرض الرسمي للعبة.\n\nالمصدر: الموقع الرسمي للعبة.\n\n#ألعاب #أخبار_الألعاب #Pokopia #Pokemon",
+   "x": "متوفر الآن: صدر التحديث المجاني 3.0.0 للعبة Pokémon Pokopia، ومعه كاميرا طائرة وحد صور يرتفع من 80 إلى 200. المصدر: الموقع الرسمي للعبة.",
+   "threads": "متوفر الآن: صدر التحديث المجاني 3.0.0 للعبة Pokémon Pokopia على Switch 2.\n\nويضيف كاميرا طائرة ويرفع حد الصور من 80 إلى 200.\n\nالمصدر: الموقع الرسمي للعبة"
+  },
+  "source": "الموقع الرسمي للعبة ·، ولقطات من نينتيندو (Nintendo)",
+  "date": "9 Dec 2026",
+  "theme": "gold",
+  "style": "lines",
+  "template": "trailer",
+  "skin": "house",
+  "cut": false,
+  "track": [
+   "pokemon-pokopia-expansion-pass-part-2-dec-9-gematsu-nintendo-2.mp4",
+   17.58
+  ],
+  "track_from_first_shot": true,
+  "angle": {
+   "why_now": "Ver.3.0.0 and Expansion Pass part 2 went live on 9 Dec.",
+   "what_it_means_here": "Free update for every player on Switch 2; the pass part is paid."
+  },
+  "decision_log": {
+   "source": "server slip build (adv-20261117-server-news-line-editor-model Phase 1)",
+   "template": "trailer: kind update",
+   "skin": "house: genre simulation: its kit is not built yet (skins.KITS scifi, fantasy)",
+   "footage": "pokemon-pokopia-expansion-pass-part-2-dec-9-gematsu-nintendo-2.mp4 from the resolver (https://www.nintendo.com/us/store/products/pokemon-pokopia-switch-2/)",
+   "shots": "server-picked clean stretches in source order (autoshots)",
+   "music": "the trailer's own sound from the first shot (sound ladder: split, music only, franchise theme, our bed)"
+  },
+  "reel_check": {
+   "source read and first report noted": "yes: The Pokémon Company, official Pokopia site: Ver.3.0.0 update notes, 9 Dec 2026 (https://www.pocoapokemon.jp/ja/news/229/); first report: Official Pokopia site update notes, 9 Dec 2026",
+   "not already posted (ledger find)": "yes: ledger.py find recorded in the story file at build",
+   "angle before lines": "yes: angle in the slip",
+   "one spoken paragraph, lines cut from it in order": "yes: slip.beats() keeps every word in order; the text check confirms it",
+   "names match names-ar": "yes: slip.name_flags() run; flags listed on the result for the editor",
+   "release verbs and house rules": "yes: slip.problems() (Arabic first, no em dash, Western digits, hashtags only on Instagram)",
+   "footage first, official": "yes: https://assets.nintendo.com/video/upload/store/software/switch2/70010000107421/Video/b84626212780e9178615a066936ed37bdf12b1f4d595b216f6a7865a79c22bcf.mp4 from the resolver, decode clean",
+   "credit on every clip": "yes: one credit over every shot",
+   "sound": "yes: trailer sound from the first shot, split per shot on the server",
+   "picture matches the lines": "n/a: shots are picked by the server; the editor reviews the look frames at the ticket"
+  },
+  "opener_hook": "صدر تحديث كبير\nللعبة Pokopia",
+  "hook_short": "صدر تحديث كبير\nللعبة Pokopia",
+  "platforms": [
+   "Switch 2"
+  ],
+  "rerender": {
+   "reason": "cover hook did not fit two lines at 84 px",
+   "note": "shorter hook with the game short name Pokopia"
+  },
+  "opener": {
+   "auto": true
+  },
+  "layout": "showcase",
+  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+  "showcase_bg": "flat",
+  "showcase_rows": 3,
+  "showcase_fit": "full",
+  "story_blocks": true,
+  "head_size": 76,
+  "jingle": "launch",
+  "sound": "launch",
+  "freshness": {
+   "assets": [
+    {
+     "file": "pokemon-pokopia-expansion-pass-part-2-dec-9-gematsu-nintendo-2.mp4",
+     "kind": "video",
+     "date": "2026-06-11",
+     "how": "last-modified"
+    },
+    {
+     "file": "pokemon-pokopia-expansion-pass-part-2-dec-9-gematsu-nintendo-1.mp4",
+     "kind": "video",
+     "date": "2026-03-05",
+     "how": "last-modified"
+    },
+    {
+     "file": "pokemon-pokopia-expansion-pass-part-2-dec-9-gematsu-nintendo-3.mp4",
+     "kind": "video",
+     "date": "2025-11-13",
+     "how": "last-modified"
+    }
+   ],
+   "latest_release": null,
+   "actions": [
+    "update story: the item's own art from https://www.pocoapokemon.jp/ja/news/229/ (pokemon-pokopia-update-3-0-0-expansion-pass-2-ownart.jpg)"
+   ],
+   "secs": 2.0
+  },
+  "stylised": false,
+  "showcase_fallback": false
+ }
+}
