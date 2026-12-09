@@ -33,51 +33,91 @@
  "shots": [
   [
    "battlefield-6-frozen-aces-dec-8-steam-battlefield-6-season-5-las-vegas-official-gameplay-trailer.mp4",
-   0.0,
-   3.8,
-   null
+   38.29,
+   1.8,
+   [
+    [
+     0.0,
+     0.694
+    ]
+   ]
   ],
   [
    "battlefield-6-frozen-aces-dec-8-steam-battlefield-6-season-5-las-vegas-official-gameplay-trailer.mp4",
-   0.0,
+   42.59,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.694
+    ]
+   ]
   ],
   [
    "battlefield-6-frozen-aces-dec-8-steam-battlefield-6-season-5-las-vegas-official-gameplay-trailer.mp4",
-   0.0,
+   44.29,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.694
+    ]
+   ]
   ],
   [
    "battlefield-6-frozen-aces-dec-8-steam-battlefield-6-season-5-las-vegas-official-gameplay-trailer.mp4",
-   0.0,
+   54.86,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.435
+    ]
+   ]
   ],
   [
    "battlefield-6-frozen-aces-dec-8-steam-battlefield-6-season-5-las-vegas-official-gameplay-trailer.mp4",
-   0.0,
+   61.81,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.514
+    ]
+   ]
   ],
   [
    "battlefield-6-frozen-aces-dec-8-steam-battlefield-6-season-5-las-vegas-official-gameplay-trailer.mp4",
-   0.0,
+   73.32,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.535
+    ]
+   ]
   ],
   [
    "battlefield-6-frozen-aces-dec-8-steam-battlefield-6-season-5-las-vegas-official-gameplay-trailer.mp4",
-   0.0,
+   97.18,
    2.24,
-   null
+   [
+    [
+     0.0,
+     0.696
+    ]
+   ]
   ],
   [
    "battlefield-6-frozen-aces-dec-8-steam-battlefield-6-season-5-las-vegas-official-gameplay-trailer.mp4",
-   0.0,
+   105.88,
    2.24,
-   null
+   [
+    [
+     0.0,
+     0.187
+    ]
+   ]
   ]
  ],
  "lines": [
@@ -146,13 +186,13 @@
  "source": "غيمز رادار (GamesRadar)، ولقطات من EA",
  "date": "9 Dec 2026",
  "theme": "stylized",
- "style": null,
+ "style": "lines",
  "template": "trailer",
  "skin": "house",
  "cut": false,
  "track": [
   "battlefield-6-frozen-aces-dec-8-steam-battlefield-6-season-5-las-vegas-official-gameplay-trailer.mp4",
-  0.0
+  38.29
  ],
  "track_from_first_shot": true,
  "angle": {
@@ -181,16 +221,6 @@
  },
  "opener_hook": "دمج EA مع Savvy Games Group",
  "hook_short": "دمج EA مع Savvy Games",
- "shots_auto": [
-  0,
-  1,
-  2,
-  3,
-  4,
-  5,
-  6,
-  7
- ],
  "hook_names": [
   "EA",
   "Savvy Games"
@@ -198,5 +228,42 @@
  "rerender": {
   "reason": "cover hook fix",
   "note": "9 Dec 2026: v1 failed qc, the hook names the companies, not the stand-in game; hook_names set"
+ },
+ "opener": {
+  "auto": true
+ },
+ "layout": "showcase",
+ "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+ "showcase_bg": "flat",
+ "showcase_rows": 3,
+ "showcase_fit": "full",
+ "story_blocks": true,
+ "head_size": 76,
+ "jingle": "neon_c",
+ "sound": "neon_c",
+ "freshness": {
+  "assets": [
+   {
+    "file": "battlefield-6-frozen-aces-dec-8-steam-battlefield-6-season-5-las-vegas-official-gameplay-trailer.mp4",
+    "kind": "video",
+    "date": "2026-10-13",
+    "how": "steam upload stamp"
+   },
+   {
+    "file": "battlefield-6-frozen-aces-dec-8-steam-battlefield-6-season-5-las-vegas-gameplay-trailer-ww.mp4",
+    "kind": "video",
+    "date": "2026-11-10",
+    "how": "steam upload stamp"
+   },
+   {
+    "file": "battlefield-6-frozen-aces-dec-8-steam-battlefield-6-game-of-the-year-edition-trailer.mp4",
+    "kind": "video",
+    "date": "2029-05-31",
+    "how": "steam upload stamp"
+   }
+  ],
+  "latest_release": "2025-10-10",
+  "actions": [],
+  "secs": 0.6
  }
 }
