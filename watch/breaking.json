@@ -1,10 +1,49 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-09T13:52:09Z",
- "seq": 1480,
+ "generated_at": "2026-12-09T14:10:19Z",
+ "seq": 1481,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 36912,
+   "source": "PlayStation (YouTube)",
+   "source_kind": "youtube",
+   "title": "The Playerbase - Gran Turismo 7: Orion's Story | PS5 Games",
+   "url": "https://www.youtube.com/watch?v=K7rDWkvSMr0",
+   "published": "2026-12-09T14:00Z",
+   "first_seen": "2026-12-09T14:10:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i4.ytimg.com/vi/K7rDWkvSMr0/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=K7rDWkvSMr0"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1481
+  },
+  {
+   "id": 36913,
+   "source": "PlayStation (YouTube)",
+   "source_kind": "youtube",
+   "title": "The GT7 Spec IV (Part 2) update is now live. Meet the first winner of The Playerbase and more.",
+   "url": "https://www.youtube.com/shorts/XmqXSk8-h5M",
+   "published": "2026-12-09T14:00Z",
+   "first_seen": "2026-12-09T14:10:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i1.ytimg.com/vi/XmqXSk8-h5M/hqdefault.jpg"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1481
+  }
+ ],
  "recent": [
   {
    "id": 36591,
@@ -942,9 +981,9 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-09T13:50:15Z",
+  "last_poll_at": "2026-12-09T14:10:14Z",
   "sources_enabled": 112,
-  "sources_ok": 111,
+  "sources_ok": 112,
   "sources_failing": 0,
   "failed": []
  }
