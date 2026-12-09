@@ -283741,5 +283741,213 @@
   "sound": "bed:launch (the Astro Bot store trailer copy has no audio stream; list of several games)",
   "footage": true,
   "upload_secs": 5.0
+ },
+ {
+  "name": "switch-2-45-percent-us-black-friday-hardware-circana-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-09T23:14Z",
+  "stages": {
+   "checks": 5.9,
+   "montage": 16.5,
+   "text": 42.0,
+   "audio": 0.6,
+   "outro": 11.9
+  },
+  "total": 76.9,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-09T23:12Z",
+  "finished_at": "2026-12-09T23:14Z",
+  "render_min": 1.28,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "mario-kart-world-ver-1-9-0-free-update-nintendo-nintendo-2.mp4",
+    "start": 43.28,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 2.57,
+    "rows": 720,
+    "zoom": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 2,
+    "file": "mario-kart-world-ver-1-9-0-free-update-nintendo-nintendo-2.mp4",
+    "start": 40.98,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 2.57,
+    "rows": 720,
+    "zoom": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 3,
+    "file": "mario-kart-world-ver-1-9-0-free-update-nintendo-nintendo-2.mp4",
+    "start": 47.08,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 2.57,
+    "rows": 720,
+    "zoom": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 4,
+    "file": "mario-kart-world-ver-1-9-0-free-update-nintendo-nintendo-2.mp4",
+    "start": 28.52,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 2.57,
+    "rows": 720,
+    "zoom": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 5,
+    "file": "mario-kart-world-ver-1-9-0-free-update-nintendo-nintendo-2.mp4",
+    "start": 54.58,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 2.57,
+    "rows": 720,
+    "zoom": 2.67,
+    "lowbit": true
+   }
+  ],
+  "source_summary": {
+   "min_height": 720,
+   "max_zoom": 2.67,
+   "lowbit_shots": 5
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": true,
+   "tool": "cocktail-fork",
+   "clean": true,
+   "separate_secs": 2.6,
+   "audio_secs": 29.8,
+   "music_pct": 23.7,
+   "leak_pct": 1.1,
+   "thresholds": {
+    "leak_max_pct": 5.0,
+    "music_min_pct": 40.0
+   },
+   "cache": {
+    "hit": 3,
+    "miss": 0
+   },
+   "effects_shots": 0,
+   "mix_secs": 1.0,
+   "secs": 4.6,
+   "ladder": "b",
+   "step_a": {
+    "applied": false,
+    "tool": "cocktail-fork",
+    "clean": false,
+    "separate_secs": 7.1,
+    "audio_secs": 29.8,
+    "music_pct": 23.7,
+    "leak_pct": 1.1,
+    "thresholds": {
+     "leak_max_pct": 5.0,
+     "music_min_pct": 40.0
+    },
+    "cache": {
+     "hit": 0,
+     "miss": 3
+    },
+    "reason": "music only 23.7% of the track (< 40.0%)",
+    "secs": 11.0
+   }
+  },
+  "lifeless": {
+   "score": 31.8,
+   "still_share": 0.217,
+   "longest_still": 4.4,
+   "cuts_per_10s": 1.89,
+   "held_under_text": 0.0,
+   "secs": 21.2,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 40.5,
+   "shots": 101.9,
+   "checks": 190.6,
+   "render": 132.8,
+   "after": 37.8
+  },
+  "softgate": {
+   "warnings": 7,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 0,
+     "step": "frames",
+     "why": "kept: source text: [text]; source text: [text] [text]"
+    },
+    {
+     "kind": "picture",
+     "slot": 2,
+     "step": "frames",
+     "why": "kept: source text: RIOKART RIOKART [text] [text]; source text: [text]; source text: [text] [text]"
+    },
+    {
+     "kind": "picture",
+     "slot": 3,
+     "step": "frames",
+     "why": "kept: source text: [text]"
+    },
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "frames",
+     "why": "kept: source text: [text]"
+    },
+    {
+     "kind": "picture",
+     "slot": 5,
+     "step": "frames",
+     "why": "kept: source text: Panels Panels [text] [text]; source text: [text]"
+    },
+    {
+     "kind": "text",
+     "slot": "reel",
+     "step": "a",
+     "why": "soft shade under line group(s) [1]: bright footage behind them"
+    },
+    {
+     "kind": "sound",
+     "slot": "reel",
+     "step": "b",
+     "why": "audio split not applied (music only 23.7% of the track (< 40.0%)) on a trailer track under 4 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or our b"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 504,
+  "queue_wait_secs": 341,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1255,
+  "peak_mem_mb": 9753,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 117847,
+  "peak_disk_mb": 119285,
+  "min_disk_free_mb": 126821,
+  "setup_min": 0.2,
+  "story": "switch-2-45-percent-us-black-friday-hardware-circana",
+  "job_sha": "d2cb561746887fb3f0f2b2613e7365f2e3e0e8a7",
+  "dispatches": 1,
+  "sound": "trailer-music (ladder b: audio split not applied (music only 23.7% of the track (< 40.0%)) on a trailer track under 4 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or our bed.)",
+  "footage": true
  }
 ]
