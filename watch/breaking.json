@@ -1,10 +1,32 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-09T15:52:12Z",
- "seq": 1484,
+ "generated_at": "2026-12-09T16:00:16Z",
+ "seq": 1485,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 36976,
+   "source": "Xbox (YouTube)",
+   "source_kind": "youtube",
+   "title": "Hunting Simulator 3 | Free Advanced Dogs Update",
+   "url": "https://www.youtube.com/watch?v=IimdjRTDl3c",
+   "published": "2026-12-09T15:43Z",
+   "first_seen": "2026-12-09T16:00:15Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i2.ytimg.com/vi/IimdjRTDl3c/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=IimdjRTDl3c"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1485
+  }
+ ],
  "recent": [
   {
    "id": 36915,
@@ -933,7 +955,7 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-09T15:50:05Z",
+  "last_poll_at": "2026-12-09T16:00:15Z",
   "sources_enabled": 112,
   "sources_ok": 112,
   "sources_failing": 0,
