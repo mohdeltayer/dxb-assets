@@ -8,16 +8,8 @@
    "detail": "older footage carries trailer news, credited as the base game: genshin-impact-7-3-dec-16-hoyoverse-games-press-ign72.mp4 2026-10-23 (dated url), genshin-impact-danica-character-teaser-hoyoverse-ps-1.mp4 2020-11-10 (last-modified)"
   },
   {
-   "stage": "headline",
-   "detail": "headline on 3 lines at the fixed 76 px (write it to two): كشفت هويوفيرس عن\nشخصية Danica في Genshin"
-  },
-  {
    "stage": "pace",
    "detail": "pace: nothing changes for 5.0 s at 3.9 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
-  },
-  {
-   "stage": "headline",
-   "detail": "headline on 3 lines at the fixed 76 px (write it to two): كشفت هويوفيرس عن\nشخصية Danica في Genshin"
   },
   {
    "stage": "credit",
@@ -50,16 +42,15 @@
    "why": "audio split not applied (music only 20.5% of the track (< 40.0%)) on a trailer track under 3 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or our b"
   }
  ],
- "job_to_pass_min": 5.0,
- "at": "2026-12-09T06:00:23Z",
+ "job_to_pass_min": 4.8,
+ "at": "2026-12-09T06:06:35Z",
  "findings": [],
  "notes": [
   "length 14.1 s before the end card (target 12 to 20 s)",
   "pace: nothing changes for 5.0 s at 3.9 (change every 4 s)",
   "source quality: genshin-impact-7-3-dec-16-hoyoverse-games-press-ign72.mp4: low bitrate 4.8 Mbps (floor 5.0 Mbps for 1920x1080 at 60 fps) (lowbit)",
-  "render_job: audio split: not applied, audio as rendered; reason music only 20.5% of the track (< 40.0%); music_pct 20.5; leak_pct 3.0; cache {'hit': 0, 'miss': 4}; separate_secs 7.2; secs 9.7",
-  "render_job: lifeless: {\"score\": 31.0, \"still_share\": 0.26, \"longest_still\": 2.0, \"cuts_per_10s\": 0.67, \"held_under_text\": 0.0, \"secs\": 15.0, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}",
-  "estimate: headline: 23 characters on one line with a Latin name: about 22 fit; cut or rebreak (estimate; the server font check is final)"
+  "render_job: audio split: not applied, audio as rendered; reason music only 20.5% of the track (< 40.0%); music_pct 20.5; leak_pct 3.0; cache {'hit': 4, 'miss': 0}; separate_secs 2.5; secs 3.4",
+  "render_job: lifeless: {\"score\": 16.3, \"still_share\": 0.187, \"longest_still\": 1.9, \"cuts_per_10s\": 3.33, \"held_under_text\": 0.0, \"secs\": 15.0, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
  ],
  "autofixed": [
   {
@@ -83,8 +74,8 @@
    "what": "genshin-impact-7-3-dec-16-hoyoverse-games-press-ign72.mp4 at 193.45 s for 3.0 s, focus 0.52"
   }
  ],
- "job_sha": "c5c1440287c47c74b53333e1c4885c1c06f08b10",
- "dispatches": 2,
+ "job_sha": "61e63d3ba622494edb26c775a1b6f64ac80c233d",
+ "dispatches": 3,
  "source_summary": {
   "min_height": 1080,
   "max_zoom": 1.78,
@@ -100,7 +91,7 @@
  "person_shown": "n/a",
  "sound": "trailer-music (ladder b: audio split not applied (music only 20.5% of the track (< 40.0%)) on a trailer track under 3 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or our bed.)",
  "shot_read": {
-  "secs": 0.8,
+  "secs": 0.7,
   "files": {
    "genshin-impact-7-3-dec-16-hoyoverse-games-press-ign72.mp4": {
     "secs": 0.0,
@@ -119,14 +110,13 @@
  "job_path": "jobs/done/genshin-impact-danica-character-teaser-hoyoverse.json",
  "stage_minutes": {
   "queue": 0.03,
-  "setup": 0.18,
-  "fetch": 0.68,
-  "shots": 0.4,
-  "checks": 1.17,
-  "render": 1.43,
-  "after": 0.57,
-  "upload": 0.08,
-  "job": 4.25
+  "setup": 0.17,
+  "fetch": 0.57,
+  "shots": 0.3,
+  "checks": 1.22,
+  "render": 1.36,
+  "after": 0.54,
+  "job": 3.98
  },
  "job_after_autofix": {
   "name": "genshin-impact-danica-character-teaser-hoyoverse",
@@ -141,6 +131,13 @@
   "out": "cards/2026-12/genshin-impact-danica-character-teaser-hoyoverse-reel-v1.mp4",
   "split_fallback": "ladder",
   "footage": [
+   {
+    "file": "genshin-danica-official-art.jpg",
+    "url": "https://upload-os-bbs.hoyolab.com/upload/2026/12/09/0/e7f5a8b81fbd7dd9b1804dd91caa9a53_5531538249949504341.jpeg",
+    "kind": "keyart",
+    "subject": true,
+    "game": "Genshin Impact"
+   },
    {
     "file": "genshin-impact-7-3-dec-16-hoyoverse-games-press-ign72.mp4",
     "url": "https://assets.ign.com/videos/mediaconvert/2026/10/23/1920/7f77ba6d-020e-4a82-b004-34ff8a687701-1792762812.mp4"
@@ -222,7 +219,7 @@
    ]
   ],
   "spoken": "كشفت هويوفيرس عن الشخصية الجديدة Danica في لعبة Genshin Impact بعرض قصير بعنوان Sea of Ice and Steel. ولم تعلن الشركة بعد موعد وصول الشخصية إلى اللعبة.",
-  "headline": "كشفت هويوفيرس عن\nشخصية Danica في Genshin",
+  "headline": "ظهرت شخصية Danica\nفي Genshin Impact",
   "label": "رسمي",
   "game": "Genshin Impact",
   "game_short": "Genshin",
@@ -275,9 +272,11 @@
   "opener_hook": "ظهرت Danica\nفي Genshin Impact",
   "hook_short": "ظهرت Danica\nفي Genshin Impact",
   "rerender": {
-   "reason": "cover hook did not fit two lines at 84 px",
-   "note": "shorter hook"
+   "reason": "cover used general Genshin key art while the hook names Danica; header ran to 3 lines",
+   "note": "official Danica art from the HoYoLAB post as story image and subject art; two-line header"
   },
+  "story_image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/09/0/e7f5a8b81fbd7dd9b1804dd91caa9a53_5531538249949504341.jpeg",
+  "art_subject": "event",
   "opener": {
    "auto": true
   },
@@ -293,6 +292,12 @@
   "freshness": {
    "assets": [
     {
+     "file": "genshin-danica-official-art.jpg",
+     "kind": "keyart",
+     "date": "2026-12-09",
+     "how": "dated url"
+    },
+    {
      "file": "genshin-impact-7-3-dec-16-hoyoverse-games-press-ign72.mp4",
      "kind": "video",
      "date": "2026-10-23",
@@ -307,7 +312,7 @@
    ],
    "latest_release": null,
    "actions": [],
-   "secs": 0.1
+   "secs": 0.8
   }
  }
 }
