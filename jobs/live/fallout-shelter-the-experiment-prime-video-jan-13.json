@@ -107,7 +107,7 @@
    5,
    [
     [
-     "يأتي البرنامج من منتجي مسلسل Fallout\nوبرنامج The Traitors.",
+     "يأتي البرنامج من منتجي\nمسلسل Fallout التلفزيوني.",
      {
       "size": 44
      }
@@ -118,7 +118,7 @@
  "credits": [
   [
    0,
-   5,
+   30,
    "المصدر: برايم فيديو (Prime Video) · الصور: لعبة Fallout 76 على Steam",
    {
     "size": 40,
@@ -126,7 +126,7 @@
    }
   ]
  ],
- "spoken": "ستعرض منصة Prime Video برنامج الواقع الجديد Fallout Shelter: The Experiment في 13 يناير 2027. سيتنافس 30 مشاركًا في ملجأين هما الملجأ Vault 66 والملجأ Vault 99 على جائزة قدرها مليون دولار. يأتي البرنامج من منتجي مسلسل Fallout وبرنامج The Traitors.",
+ "spoken": "ستعرض منصة Prime Video برنامج الواقع الجديد في 13 يناير 2027. سيتنافس 30 مشاركًا في ملجأين على جائزة قدرها مليون دولار. يأتي البرنامج من منتجي مسلسل Fallout التلفزيوني.",
  "headline": "برنامج Fallout الواقعي\nيبدأ 13 يناير",
  "label": "رسمي",
  "game": "Fallout Shelter: The Experiment",
@@ -184,8 +184,15 @@
  "story_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1151340/library_hero.jpg",
  "stand_in": "Fallout 76",
  "rerender": {
-  "reason": "renders failed on footage",
-  "note": "9 Dec 2026: v2 and v3 failed (not enough clean footage, a smear); v4 uses official Fallout 76 Steam screenshots with the logo-free Vault Boy hero cover. The show has no official art beyond a trailer thumbnail with text. No version posted."
+  "reason": "wrong footage credit and cut lines",
+  "note": "9 Dec 2026: v3 credit read «اللقطات: The Traitors» (taken from the spoken text) and the lines were re-cut from the spoken paragraph; spoken now equals the lines, The Traitors dropped. No version posted."
  },
- "bed_reason": "stills only: the Fallout 76 trailers gave too few clean stretches (two failed renders) and the show has no official footage yet"
+ "bed_reason": "stills only: the Fallout 76 trailers gave too few clean stretches (two failed renders) and the show has no official footage yet",
+ "stills_reason": {
+  "why": "no_footage",
+  "tried": [
+   "Prime Video press page (trailer thumbnail with text only)",
+   "Fallout 76 Steam trailers (too few clean stretches, two failed renders)"
+  ]
+ }
 }
