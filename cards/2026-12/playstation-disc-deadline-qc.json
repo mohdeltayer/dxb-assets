@@ -17,6 +17,10 @@
   },
   {
    "stage": "frames",
+   "detail": "shot 3: playstation-disc-deadline-ps-1.mp4 at 2.2 s: no clear subject (67% empty); no clean moment among 0 candidates, kept"
+  },
+  {
+   "stage": "frames",
    "detail": "shot 4: playstation-disc-deadline-ps-2.mp4 at 3.98 s: soft or blurred (3.1); soft or blurred (3.2); soft or blurred (3.4); no clean moment among 0 candidates, kept"
   },
   {
@@ -24,22 +28,34 @@
    "detail": "shot 5: playstation-disc-deadline-ps-2.mp4 at 0.0 s: no clear subject (69% empty); soft or blurred (0.7); soft or blurred (1.6); soft or blurred (2.3); too dark; no clean moment among 0 candidates, kept"
   },
   {
+   "stage": "frames",
+   "detail": "shot 6: playstation-disc-deadline-ps-4.mp4 at 4.04 s: source text: rer bald; no clean moment among 0 candidates, kept"
+  },
+  {
+   "stage": "inside the file",
+   "detail": "shot 7: 1.27 -> 1.17 s (file 3.47 s)"
+  },
+  {
+   "stage": "smear",
+   "detail": "ValueError: /home/runner/actions-runner/_work/dxb-assets/dxb-assets/cards/2026-12/playstation-disc-deadline-reel-v1.mp4: blocky smear at 4.90 to 5.20 s (peak 16.7); look at the frames, then re-fetch the source or pass block_ok=[[t0, t1, reason]]"
+  },
+  {
    "stage": "fill",
-   "detail": "ValueError: an empty band in the finished Reel (no empty band at any second, Mohammad 8 Nov 2026): 12.58 s: 172 px of empty band from y 1112; 14.38 s: 244 px of empty band from y 1112. Keep the headline in the top band and a line in the bottom band at every second (showcase layout), or fill the frame cropped to the subject."
+   "detail": "ValueError: an empty band in the finished Reel (no empty band at any second, Mohammad 8 Nov 2026): 11.50 s: 172 px of empty band from y 1112; 13.30 s: 244 px of empty band from y 1112. Keep the headline in the top band and a line in the bottom band at every second (showcase layout), or fill the frame cropped to the subject."
   }
  ],
  "ladder": [
   {
    "kind": "picture",
-   "slot": 6,
+   "slot": 11,
    "step": "a",
-   "why": "playstation-disc-deadline-ps-3.mp4 at 1.02 s for 2.2 s: no clean stretch read, evenly spaced crop"
+   "why": "playstation-disc-deadline-ps-3.mp4 at 0.9 s for 2.67 s: no clean stretch read, evenly spaced crop"
   },
   {
    "kind": "picture",
-   "slot": 7,
+   "slot": 12,
    "step": "a",
-   "why": "playstation-disc-deadline-ps-3.mp4 at 2.45 s for 2.2 s: no clean stretch read, evenly spaced crop"
+   "why": "playstation-disc-deadline-ps-3.mp4 at 2.1 s for 2.67 s: no clean stretch read, evenly spaced crop"
   },
   {
    "kind": "picture",
@@ -50,6 +66,12 @@
   {
    "kind": "picture",
    "slot": 2,
+   "step": "frames",
+   "why": "kept: no clear subject (67% empty)"
+  },
+  {
+   "kind": "picture",
+   "slot": 3,
    "step": "frames",
    "why": "kept: no clear subject (67% empty)"
   },
@@ -66,41 +88,37 @@
    "why": "kept: no clear subject (69% empty); soft or blurred (0.7); soft or blurred (1.6); soft or blurred (2.3); too dark"
   },
   {
-   "kind": "hook",
-   "slot": 0,
-   "step": "c",
-   "why": "no official still or key art with motion listed for this game; next step"
-  },
-  {
-   "kind": "hook",
-   "slot": 0,
-   "step": "none",
-   "why": "no step passed (cover at 4.9 s is 11 bits from minecraft-deep-freeze-game-drop's cover (under 12)); the hook stays"
+   "kind": "picture",
+   "slot": 6,
+   "step": "frames",
+   "why": "kept: source text: rer bald"
   },
   {
    "kind": "text",
    "slot": "reel",
    "step": "a",
-   "why": "soft shade under line group(s) [0, 2]: bright footage behind them"
+   "why": "soft shade under line group(s) [0, 3, 4]: bright footage behind them"
   }
  ],
- "job_to_pass_min": 4.4,
- "at": "2026-12-08T22:18:56Z",
+ "job_to_pass_min": 21.5,
+ "at": "2026-12-09T11:19:36Z",
  "findings": [],
  "notes": [
-  "length 17.5 s before the end card (target 12 to 20 s)",
+  "length 27.1 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
   "source quality: playstation-disc-deadline-ps-1.mp4: low bitrate 2.0 Mbps (floor 5.2 Mbps for 2560x1000 at 24 fps) (lowbit)",
   "source quality: playstation-disc-deadline-ps-2.mp4: low bitrate 2.5 Mbps (floor 3.6 Mbps for 1920x638 at 25 fps) (lowbit)",
+  "source quality: playstation-disc-deadline-ps-4.mp4: low bitrate 4.9 Mbps (floor 5.0 Mbps for 1920x1080 at 30 fps) (lowbit)",
+  "source quality: playstation-disc-deadline-ps-6.mp4: low bitrate 5.0 Mbps (floor 5.0 Mbps for 1920x1080 at 30 fps) (lowbit)",
   "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
-  "render_job: lifeless: {\"score\": 29.3, \"still_share\": 0.342, \"longest_still\": 1.3, \"cuts_per_10s\": 1.09, \"held_under_text\": 0.0, \"secs\": 18.4, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+  "render_job: lifeless: {\"score\": 28.3, \"still_share\": 0.26, \"longest_still\": 1.4, \"cuts_per_10s\": 0.71, \"held_under_text\": 0.0, \"secs\": 28.1, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
  ],
  "autofixed": [],
- "job_sha": "0d8b9b55919a4667fb5200d2392102f56dfb3a97",
- "dispatches": 3,
+ "job_sha": "bbbb3b59ab7cec5613ce505bc86093b050159d53",
+ "dispatches": 4,
  "source_summary": {
   "min_height": 638,
   "max_zoom": 3.01,
-  "lowbit_shots": 5
+  "lowbit_shots": 7
  },
  "quality": "base",
  "final_enc": "-preset medium -crf 18",
@@ -110,7 +128,7 @@
   "cards/2026-12/playstation-disc-deadline-look-3.jpg"
  ],
  "person_shown": "n/a",
- "sound": "bed:neon_c (the three PlayStation clips carry no sound track)",
+ "sound": "bed:neon_c (the PlayStation.com product clips are short and carry no usable sound (8 Dec render crashed on them))",
  "shot_read": {
   "secs": 0.0,
   "files": {
@@ -149,19 +167,66 @@
      "scenes": 6.9
     },
     "incomplete": null
+   },
+   "playstation-disc-deadline-ps-4.mp4": {
+    "secs": 0.0,
+    "cached": true,
+    "stages": {
+     "decode": 1.5,
+     "autofocus": 8.5,
+     "ocr": 8.5,
+     "smear": 8.5,
+     "scenes": 8.6
+    },
+    "incomplete": null
+   },
+   "playstation-disc-deadline-ps-5.mp4": {
+    "secs": 0.0,
+    "cached": true,
+    "stages": {
+     "decode": 0.9,
+     "autofocus": 6.3,
+     "ocr": 6.3,
+     "smear": 6.3,
+     "scenes": 6.5
+    },
+    "incomplete": null
+   },
+   "playstation-disc-deadline-ps-6.mp4": {
+    "secs": 0.0,
+    "cached": true,
+    "stages": {
+     "decode": 1.0,
+     "autofocus": 6.9,
+     "ocr": 6.9,
+     "smear": 6.9,
+     "scenes": 7.0
+    },
+    "incomplete": null
+   },
+   "playstation-disc-deadline-ps-7.mp4": {
+    "secs": 0.0,
+    "cached": true,
+    "stages": {
+     "decode": 1.1,
+     "autofocus": 7.0,
+     "ocr": 7.0,
+     "smear": 7.0,
+     "scenes": 7.1
+    },
+    "incomplete": null
    }
   }
  },
  "job_path": "jobs/done/playstation-disc-deadline.json",
  "stage_minutes": {
-  "queue": 0.03,
-  "setup": 0.15,
-  "fetch": 0.08,
-  "shots": 0.43,
-  "checks": 0.99,
-  "render": 1.37,
-  "after": 0.63,
-  "upload": 0.07,
-  "job": 3.52
+  "queue": 13.77,
+  "setup": 0.18,
+  "fetch": 0.19,
+  "shots": 0.8,
+  "checks": 1.99,
+  "render": 2.59,
+  "after": 1.22,
+  "job": 6.8
  }
 }

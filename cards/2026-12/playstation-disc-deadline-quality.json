@@ -1,7 +1,7 @@
 {
  "label": "qc:check",
  "flags": [
-  "cover looks soft (detail 0.95, minimum 1.2)"
+  "cover looks soft (detail 0.96, minimum 1.2)"
  ],
  "numbers": {
   "cover_scale": 1.5,
@@ -17,9 +17,25 @@
    [
     "playstation-disc-deadline-ps-2.mp4",
     0.56
+   ],
+   [
+    "playstation-disc-deadline-ps-4.mp4",
+    0.56
+   ],
+   [
+    "playstation-disc-deadline-ps-5.mp4",
+    0.56
+   ],
+   [
+    "playstation-disc-deadline-ps-6.mp4",
+    0.56
+   ],
+   [
+    "playstation-disc-deadline-ps-7.mp4",
+    0.72
    ]
   ],
-  "cover_detail": 0.95,
+  "cover_detail": 0.96,
   "text_px": {
    "hook": 84,
    "header": 76,
@@ -28,5 +44,5 @@
   "lines_per_card": 2
  },
  "look": "not configured (no ANTHROPIC_API_KEY on this runner)",
- "secs": 1.6
+ "secs": 2.0
 }
