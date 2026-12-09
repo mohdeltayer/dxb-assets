@@ -282073,5 +282073,238 @@
   "sound": "bed:neon_b (six games from six trailers: one game's music under all six would favour it; the house bed sits under the voice)",
   "footage": false,
   "upload_secs": 8.0
+ },
+ {
+  "name": "valve-steam-antitrust-jury-trial-may-2027-reel-v2.mp4",
+  "profile": "standard",
+  "at": "2026-12-09T16:25Z",
+  "stages": {
+   "checks": 5.8,
+   "montage": 28.9,
+   "text": 45.2,
+   "audio": 0.7,
+   "outro": 13.9
+  },
+  "total": 94.5,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-09T16:23Z",
+  "finished_at": "2026-12-09T16:25Z",
+  "render_min": 1.57,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "cs2-cobblestone-returns-leveling-up.mp4",
+    "start": 44.01,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.49,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 1,
+    "file": "cs2-cobblestone-returns-leveling-up.mp4",
+    "start": 59.58,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.49,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "cs2-cobblestone-returns-leveling-up.mp4",
+    "start": 31.28,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.49,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "cs2-cobblestone-returns-leveling-up.mp4",
+    "start": 39.93,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.49,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 4,
+    "file": "cs2-cobblestone-returns-moving-beyond-tick-rate.mp4",
+    "start": 24.3,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.4,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 5,
+    "file": "cs2-cobblestone-returns-leveling-up.mp4",
+    "start": 19.68,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.49,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 6,
+    "file": "cs2-cobblestone-returns-leveling-up.mp4",
+    "start": 15.3,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.49,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 7,
+    "file": "cs2-cobblestone-returns-leveling-up.mp4",
+    "start": 12.91,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.49,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 1.78,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": true,
+   "tool": "cocktail-fork",
+   "clean": true,
+   "separate_secs": 3.3,
+   "audio_secs": 53.7,
+   "music_pct": 26.4,
+   "leak_pct": 3.1,
+   "thresholds": {
+    "leak_max_pct": 5.0,
+    "music_min_pct": 40.0
+   },
+   "cache": {
+    "hit": 4,
+    "miss": 0
+   },
+   "effects_shots": 0,
+   "mix_secs": 1.2,
+   "secs": 5.5,
+   "ladder": "b",
+   "step_a": {
+    "applied": false,
+    "tool": "cocktail-fork",
+    "clean": false,
+    "separate_secs": 3.0,
+    "audio_secs": 53.7,
+    "music_pct": 26.4,
+    "leak_pct": 3.1,
+    "thresholds": {
+     "leak_max_pct": 5.0,
+     "music_min_pct": 40.0
+    },
+    "cache": {
+     "hit": 4,
+     "miss": 0
+    },
+    "reason": "music only 26.4% of the track (< 40.0%)",
+    "secs": 4.0
+   }
+  },
+  "cover_source": "key art",
+  "lifeless": {
+   "score": 26.5,
+   "still_share": 0.201,
+   "longest_still": 1.8,
+   "cuts_per_10s": 0.84,
+   "held_under_text": 0.0,
+   "secs": 23.9,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 34.8,
+   "shots": 27.7,
+   "checks": 129.9,
+   "render": 135.0,
+   "after": 54.9
+  },
+  "softgate": {
+   "warnings": 6,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 0,
+     "step": "frames",
+     "why": "kept: source text: UPGR OVERHAL UPGR OVERHAL; source text: [text]"
+    },
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "frames",
+     "why": "kept: source text: SOURCE TICKS SOURCE TICKS; source text: [text]"
+    },
+    {
+     "kind": "picture",
+     "slot": 5,
+     "step": "frames",
+     "why": "kept: source text: Doors Mid Doors Flashbang; source text: Hole Mid Doors Rai; source text: [text] [text]"
+    },
+    {
+     "kind": "text",
+     "slot": "reel",
+     "step": "a",
+     "why": "soft shade under line group(s) [2]: bright footage behind them"
+    },
+    {
+     "kind": "sound",
+     "slot": "reel",
+     "step": "b",
+     "why": "audio split not applied (music only 26.4% of the track (< 40.0%)) on a trailer track under 7 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or our b"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 382,
+  "queue_wait_secs": 364,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1267,
+  "peak_mem_mb": 2578,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 114745,
+  "peak_disk_mb": 116232,
+  "min_disk_free_mb": 129874,
+  "setup_min": 0.22,
+  "story": "valve-steam-antitrust-jury-trial-may-2027",
+  "job_sha": "071349f2421ff2ff6fab6a38a2490f1c64ca01f0",
+  "dispatches": 2,
+  "sound": "trailer-music (ladder b: audio split not applied (music only 26.4% of the track (< 40.0%)) on a trailer track under 7 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or our bed.)",
+  "footage": true
  }
 ]
