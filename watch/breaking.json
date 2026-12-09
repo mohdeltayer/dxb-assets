@@ -1,10 +1,32 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-09T00:52:10Z",
- "seq": 1462,
+ "generated_at": "2026-12-09T01:10:22Z",
+ "seq": 1463,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 36034,
+   "source": "Nintendo of America (YouTube)",
+   "source_kind": "youtube",
+   "title": "Minami Lane - Nintendo Switch 2 Edition – Launch Trailer",
+   "url": "https://www.youtube.com/watch?v=qcHgZdfqXD8",
+   "published": "2026-12-09T01:00Z",
+   "first_seen": "2026-12-09T01:10:15Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i2.ytimg.com/vi/qcHgZdfqXD8/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=qcHgZdfqXD8"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1463
+  }
+ ],
  "recent": [
   {
    "id": 35980,
@@ -1194,71 +1216,13 @@
    "media": [],
    "breaking_source": true,
    "breaking_seq": 1390
-  },
-  {
-   "id": 34426,
-   "source": "PlayStation Blog",
-   "source_kind": "official",
-   "title": "PlayStation Portal update brings cloud streaming for child accounts, redesigned quick menu, more",
-   "url": "https://blog.playstation.com/2026/12/07/playstation-portal-update-brings-cloud-streaming-for-child-accounts-redesigned-quick-menu-more/",
-   "published": "2026-12-08T01:00Z",
-   "first_seen": "2026-12-08T01:05:04Z",
-   "media": [
-    {
-     "type": "video",
-     "url": "https://blog.playstation.com/uploads/2026/12/41b8a1543c08e7bf1759a1e47f51f847453ce7a8.mp4"
-    },
-    {
-     "type": "image",
-     "url": "https://blog.playstation.com/content/themes/playstation-2018/images/placeholder.svg"
-    },
-    {
-     "type": "image",
-     "url": "https://blog.playstation.com/tachyon/2026/12/a17a9f86b35db578b7753522780042e4ae13351d.jpg?fit=1024%2C1024"
-    },
-    {
-     "type": "image",
-     "url": "https://blog.playstation.com/tachyon/2026/12/a17a9f86b35db578b7753522780042e4ae13351d.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://blog.playstation.com/tachyon/2026/12/0a06ba5e9b1fb0d165038ee553852dd7ccb60675.jpg?fit=1024%2C1024"
-    },
-    {
-     "type": "image",
-     "url": "https://blog.playstation.com/tachyon/2026/12/0a06ba5e9b1fb0d165038ee553852dd7ccb60675.jpg"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1389
-  },
-  {
-   "id": 34414,
-   "source": "Xbox (YouTube)",
-   "source_kind": "youtube",
-   "title": "STRANGER THAN HEAVEN - Act 4: Atami / Act 5: Shinjuku Story Trailer",
-   "url": "https://www.youtube.com/watch?v=Xx-8C_WPYDA",
-   "published": "2026-12-08T00:35Z",
-   "first_seen": "2026-12-08T00:55:14Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i1.ytimg.com/vi/Xx-8C_WPYDA/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=Xx-8C_WPYDA"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1388
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-09T00:50:04Z",
+  "last_poll_at": "2026-12-09T01:10:15Z",
   "sources_enabled": 112,
-  "sources_ok": 110,
+  "sources_ok": 111,
   "sources_failing": 1,
   "failed": [
    "Manga Productions (ValueError: no items found, page changed?, 6x)"
