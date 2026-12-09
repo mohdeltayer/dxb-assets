@@ -1,633 +1,327 @@
 {
  "schema": 1,
  "file": "digest",
- "generated_at": "2026-12-09T08:52:06Z",
- "seq": 1474,
+ "generated_at": "2026-12-09T09:52:06Z",
+ "seq": 1476,
  "kind": "hourly",
- "since": "2026-12-09T07:52:06Z",
+ "since": "2026-12-09T08:52:06Z",
  "official": [
   {
-   "id": 36462,
-   "source": "SEGA (YouTube)",
+   "id": 36591,
+   "source": "PlayStation (YouTube)",
    "source_kind": "youtube",
-   "title": "【TGS2026】『Stellar Blade』DAY4 ステージ名場面 #sega #東京ゲームショウ",
-   "url": "https://www.youtube.com/shorts/mfiaNyRPrtI",
-   "published": "2026-12-09T07:00Z",
-   "first_seen": "2026-12-09T08:00:15Z",
+   "title": "Surviving Mars Relaunched - Machine Utopia Release Trailer | PS5 Games",
+   "url": "https://www.youtube.com/watch?v=mZeqZcKA-A8",
+   "published": "2026-12-09T09:30Z",
+   "first_seen": "2026-12-09T09:45:14Z",
    "media": [
     {
      "type": "image",
-     "url": "https://i2.ytimg.com/vi/mfiaNyRPrtI/hqdefault.jpg"
-    }
-   ],
-   "breaking_source": false,
-   "breaking_seq": null,
-   "digest_seq": 1474,
-   "big": true,
-   "big_reason": "names SEGA (watch list)",
-   "footage": "none",
-   "footage_meta": {
-    "game": "【TGS2026】『Stellar Blade』DAY4 ステージ名場面 #sega #東京ゲームショウ",
-    "looked": [
-     "Steam (no match for '【TGS2026】『Stellar Blade』DAY4 ステージ名場面 #sega #東京ゲームショウ')"
-    ]
-   }
-  },
-  {
-   "id": 36425,
-   "source": "Blizzard (Google News)",
-   "source_kind": "gnews",
-   "title": "Get the World of Warcraft® Celebration Bundle — World of Warcraft - Blizzard News",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPX0tNRDF6cURXZDVIUEJsSnQzLTg4cHVneEQ1RXJfV2tOb2hxSWh2TVZRY1E2Y0FiUmtQY29LdzM0NndtTVo1WnJJOE5STDhka0J0STRqU3ZvLXRINncwMDZ0RFU0ZEUtdjV4OWZ3d2JBSUp2Z05sbkNfbG9oYmNXZ3EwdTdYSy05cTZnWUVSZ2dNQjN3enUtZA?oc=5",
-   "published": "2026-12-08T19:11Z",
-   "first_seen": "2026-12-09T08:00:15Z",
-   "media": [],
-   "breaking_source": false,
-   "breaking_seq": null,
-   "digest_seq": 1474,
-   "big": true,
-   "big_reason": "names World of Warcraft (watch list)",
-   "footage": "none",
-   "footage_meta": {
-    "game": "Get the World of Warcraft® Celebration Bundle",
-    "looked": [
-     "Steam (no match for 'Get the World of Warcraft® Celebration Bundle')"
-    ]
-   }
-  },
-  {
-   "id": 36461,
-   "source": "SEGA (YouTube)",
-   "source_kind": "youtube",
-   "title": "『ファーミングシミュレーター 25』無料コンテンツアップデート第8弾トレーラー",
-   "url": "https://www.youtube.com/watch?v=w_mi19GVXzg",
-   "published": "2026-12-09T07:02Z",
-   "first_seen": "2026-12-09T08:00:15Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i4.ytimg.com/vi/w_mi19GVXzg/hqdefault.jpg"
+     "url": "https://i2.ytimg.com/vi/mZeqZcKA-A8/hqdefault.jpg"
     },
     {
      "type": "video",
-     "url": "https://www.youtube.com/watch?v=w_mi19GVXzg"
+     "url": "https://www.youtube.com/watch?v=mZeqZcKA-A8"
     }
    ],
-   "breaking_source": false,
-   "breaking_seq": null,
-   "digest_seq": 1474,
-   "big": false
+   "breaking_source": true,
+   "breaking_seq": 1475,
+   "digest_seq": 1476,
+   "big": false,
+   "footage": [
+    {
+     "link": "https://video.akamai.steamstatic.com/store_trailers/3215050/710289696/834b088fab2013b7ba9e586d3a6b1a804c5928c8/1761310565/hls_264_master.m3u8?t=1762793918",
+     "from": "steam",
+     "resolution": "1920x1080",
+     "length": 63.1,
+     "job": {
+      "file": "surviving-mars-relaunched-surviving-mars-relaunched-release-trailer.mp4",
+      "steam": 3215050,
+      "trailer": "Surviving Mars: Relaunched - Release Trailer",
+      "start": 0,
+      "seconds": 120,
+      "trailer_id": "3215050"
+     },
+     "decode_clean": true,
+     "checked": true,
+     "logo": "clean"
+    },
+    {
+     "link": "https://video.akamai.steamstatic.com/store_trailers/3215050/1295413034/542579be0f2ca8eadafa72fd1334d865d9c9410d/1752592947/hls_264_master.m3u8?t=1755706521",
+     "from": "steam",
+     "resolution": "1920x1080",
+     "length": 58.1,
+     "job": {
+      "file": "surviving-mars-relaunched-surviving-mars-relaunched-announcement-trailer.mp4",
+      "steam": 3215050,
+      "trailer": "Surviving Mars: Relaunched - Announcement Trailer",
+      "start": 0,
+      "seconds": 120,
+      "trailer_id": "3215050"
+     }
+    }
+   ],
+   "footage_meta": {
+    "game": "Surviving Mars Relaunched",
+    "looked": [
+     "Steam (app 3215050)"
+    ],
+    "rejected": []
+   }
   },
   {
-   "id": 36426,
-   "source": "PUBG Mobile",
-   "source_kind": "official",
-   "title": "V4.8 Beta Test 2 Update Announcement",
-   "url": "https://www.pubgmobile.com/en-US/news-detail.shtml?gid=hx3if6x9ql9anav92zs7lvw3&pid=hx3if6x9ql9anav92zs7lvw3_en",
-   "published": "2026-12-08T00:00Z",
-   "first_seen": "2026-12-09T08:00:15Z",
-   "media": [],
-   "breaking_source": false,
-   "breaking_seq": null,
-   "digest_seq": 1474,
-   "big": false
-  },
-  {
-   "id": 36460,
+   "id": 36547,
    "source": "Famitsu",
    "source_kind": "page",
-   "title": "『Who Inked Me?』寝ている仲間に落書きするオンライン人狼パーティーゲーム。Steamで無料オープンプレイテストが12月12日9時まで開催",
-   "url": "https://www.famitsu.com/article/202612/96680",
+   "title": "『キングダム ハーツ』ソラや王様たちのアクスタ、3連バッグチャーム、本型クッションなど、かわいいグッズがアベイルより登場。発売日は12月12日",
+   "url": "https://www.famitsu.com/article/202612/96707",
    "published": null,
-   "first_seen": "2026-12-09T08:00:15Z",
+   "first_seen": "2026-12-09T09:00:15Z",
    "media": [],
    "breaking_source": false,
    "breaking_seq": null,
-   "digest_seq": 1474,
+   "digest_seq": 1476,
    "big": false
   },
   {
-   "id": 36494,
+   "id": 36567,
    "source": "Famitsu",
    "source_kind": "page",
-   "title": "『インペリアム ローマ II』古代ローマ帝国の繁栄を目指す都市建設シミュレーション。PS5、XBOX Series X|S、PC向けに2027年発売決定",
-   "url": "https://www.famitsu.com/article/202612/96663",
+   "title": "『薬屋のひとりごと 猫猫のマージパズル【まおまじ】』事前登録開始。8214人達成で“やぶ医者”、20万人で“あのキャラクター”が実装決定",
+   "url": "https://www.famitsu.com/article/202612/96710",
    "published": null,
-   "first_seen": "2026-12-09T08:15:04Z",
+   "first_seen": "2026-12-09T09:15:14Z",
    "media": [],
    "breaking_source": false,
    "breaking_seq": null,
-   "digest_seq": 1474,
+   "digest_seq": 1476,
    "big": false
   },
   {
-   "id": 36495,
+   "id": 36568,
    "source": "Famitsu",
    "source_kind": "page",
-   "title": "【アケアカ】『スペースチェイサー』が12月10日配信。ミサイルを避けながらドットを消していくタイトーのアクションゲーム",
-   "url": "https://www.famitsu.com/article/202612/96639",
+   "title": "【ほの暮しの庭】12月9日（水）19時から配信予定。大好評の田舎暮らしシミュレーションで、（ほぼ）初のホラーゲームを遊ぶ【ファミ通いのこり部】",
+   "url": "https://www.famitsu.com/article/202612/96703",
    "published": null,
-   "first_seen": "2026-12-09T08:15:04Z",
+   "first_seen": "2026-12-09T09:15:14Z",
    "media": [],
    "breaking_source": false,
    "breaking_seq": null,
-   "digest_seq": 1474,
+   "digest_seq": 1476,
    "big": false
   },
   {
-   "id": 36496,
+   "id": 36569,
    "source": "Famitsu",
    "source_kind": "page",
-   "title": "『進撃の巨人3』発売記念特集を10ページでお届け。過去作からさらなる進化を遂げた“立体機動”アクションや新要素の“壁外調査”など、本作の魅力に迫ります【先出し週刊ファミ通】",
-   "url": "https://www.famitsu.com/article/202612/95823",
+   "title": "【アケアカ2】『フロントライン』12月10日配信。ピストルと手榴弾で敵陣を目指し、戦車や装甲車にも乗り込める1983年発売のタイトーのアクション",
+   "url": "https://www.famitsu.com/article/202612/96668",
    "published": null,
-   "first_seen": "2026-12-09T08:15:04Z",
+   "first_seen": "2026-12-09T09:15:14Z",
    "media": [],
    "breaking_source": false,
    "breaking_seq": null,
-   "digest_seq": 1474,
+   "digest_seq": 1476,
    "big": false
   },
   {
-   "id": 36513,
+   "id": 36589,
    "source": "Famitsu",
    "source_kind": "page",
-   "title": "『ウイニングポスト ドリームス』新作特報をお届け！ ファン待望の“ジョッキーモード”や夢の掛け合わせが楽しめる“ドリーム配合モード”といった新要素をご紹介【先出し週刊ファミ通】",
-   "url": "https://www.famitsu.com/article/202612/95822",
+   "title": "『ドラクエウォーク』リアルおみやげ“ゴーレムおこし”が12月26日に発売。浅草の常盤堂雷おこし本舗とのコラボで、同店初の辛い雷おこし“甘辛みそ味”も",
+   "url": "https://www.famitsu.com/article/202612/96687",
    "published": null,
-   "first_seen": "2026-12-09T08:45:04Z",
+   "first_seen": "2026-12-09T09:45:14Z",
    "media": [],
    "breaking_source": false,
    "breaking_seq": null,
-   "digest_seq": 1474,
+   "digest_seq": 1476,
+   "big": false
+  },
+  {
+   "id": 36590,
+   "source": "Famitsu",
+   "source_kind": "page",
+   "title": "『銀河特急 ミルキー☆サブウェイ』アラームアプリが12月14日配信決定。チハル、マキナ、カートら6人の新規収録ボイスを多数収録",
+   "url": "https://www.famitsu.com/article/202612/96717",
+   "published": null,
+   "first_seen": "2026-12-09T09:45:14Z",
+   "media": [],
+   "breaking_source": false,
+   "breaking_seq": null,
+   "digest_seq": 1476,
    "big": false
   }
  ],
  "outlets": [
   {
-   "count": 11,
-   "published": "2026-12-08T15:18Z",
-   "title": "First Fallout Shelter: The Experiment trailer sees contestants navigate the Wasteland for $1 million",
-   "url": "https://www.gamesradar.com/entertainment/sci-fi-shows/fallout-shelter-the-experiment-trailer-is-hopefully-the-closest-we-get-to-real-life-fallout-as-contestants-navigate-the-wasteland-for-a-usd1-million-prize/",
+   "count": 8,
+   "published": "2026-12-08T17:13Z",
+   "title": "Ghost of Tsushima: Legends anime ‘First Look’ trailer",
+   "url": "https://www.gematsu.com/2026/12/ghost-of-tsushima-legends-anime-first-look-trailer",
    "sources": [
-    "4Gamer (JP)",
-    "Denfaminicogamer (JP)",
-    "Game*Spark (JP)",
-    "GamesRadar",
-    "GoNintendo",
-    "IGN",
-    "IGN Middle East (AR)",
-    "IGN Videos",
-    "Insider Gaming",
-    "Kotaku",
-    "Steam News (hub)"
-   ],
-   "ar_relay": false,
-   "media": [
-    {
-     "type": "image",
-     "url": "https://cdn.mos.cms.futurecdn.net/A2s9FCSJw3EuwS8FUyfVUT-1920-80.jpg"
-    }
-   ],
-   "items": [
-    {
-     "source": "GamesRadar",
-     "title": "First Fallout Shelter: The Experiment trailer sees contestants navigate the Wasteland for $1 million",
-     "url": "https://www.gamesradar.com/entertainment/sci-fi-shows/fallout-shelter-the-experiment-trailer-is-hopefully-the-closest-we-get-to-real-life-fallout-as-contestants-navigate-the-wasteland-for-a-usd1-million-prize/",
-     "published": "2026-12-08T15:18Z"
-    },
-    {
-     "source": "Insider Gaming",
-     "title": "Fallout Shelter: The Experiment Gets First Trailer",
-     "url": "https://insider-gaming.com/fallout-shelter-the-experiment-gets-first-trailer/",
-     "published": "2026-12-08T15:57Z"
-    },
-    {
-     "source": "Steam News (hub)",
-     "title": "Fallout Shelter: The Experiment Trailer",
-     "url": "https://store.steampowered.com/news/app/1151340/view/708916237065784623",
-     "published": "2026-12-08T16:04Z"
-    },
-    {
-     "source": "IGN",
-     "title": "Fallout Shelter: The Experiment Trailer Reveals the Dwellers of Vaults 66 and 99 in New Game Show",
-     "url": "https://www.ign.com/articles/fallout-shelter-the-experiment-trailer-reveals-the-dwellers-of-vaults-66-and-99-in-new-game-show",
-     "published": "2026-12-08T16:04Z"
-    },
-    {
-     "source": "IGN Middle East (AR)",
-     "title": "عرض The Experiment Trailer من Fallout Shelter يكشف عن سكان الملجأين Vault 66 وVault 99 في برنامج مسابقات جديد",
-     "url": "https://me.ign.com/ar/fallout-shelter-1/198087/rd-the-experiment-trailer-mn-fallout-shelter-ykshf-n-skn-lmljyn-vault-66-wvault-99-fy-brnmj-msbqt-jd",
-     "published": "2026-12-08T16:31Z"
-    },
-    {
-     "source": "GoNintendo",
-     "title": "Fallout Shelter: The Experiment reality competition airs on Prime Video Jan. 13th, 2027",
-     "url": "https://gonintendo.com/contents/67980-fallout-shelter-the-experiment-reality-competition-airs-on-prime-video-jan-13th-2027",
-     "published": "2026-12-08T20:42Z"
-    },
-    {
-     "source": "Game*Spark (JP)",
-     "title": "賞金100万ドルをかけてVaultで共同生活する『Fallout』リアリティ番組「Fallout Shelter: The Experiment」トレイラー！",
-     "url": "http://www.gamespark.jp/article/2026/12/09/175834.html",
-     "published": "2026-12-08T21:00Z"
-    },
-    {
-     "source": "Game*Spark (JP)",
-     "title": "賞金100万ドルをかけてVaultで共同生活する『Fallout』リアリティ番組「Fallout Shelter: The Experiment」トレイラー！",
-     "url": "http://www.gamespark.jp/article/2026/12/09/175834.html",
-     "published": "2026-12-08T21:00Z"
-    },
-    {
-     "source": "Kotaku",
-     "title": "Is It Just Me Or Does The Fallout Shelter Reality Show Look Kinda Scripted?",
-     "url": "https://kotaku.com/fallout-shelter-reality-tv-competition-amazon-fallout-bethesda-2001006266",
-     "published": "2026-12-08T21:35Z"
-    },
-    {
-     "source": "IGN Videos",
-     "title": "Fallout Shelter: The Experiment - Official Trailer",
-     "url": "https://www.ign.com/videos/fallout-shelter-the-experiment-official-trailer",
-     "published": "2026-12-08T22:18Z"
-    },
-    {
-     "source": "Denfaminicogamer (JP)",
-     "title": "『フォールアウト』の核シェルター「Vault」で参加者30人が賞金100万ドルをかけて争うリアリティ番組『Fallout Shelter: The Experiment』のトレーラーが公開",
-     "url": "https://news.denfaminicogamer.jp/news/261209e",
-     "published": "2026-12-08T22:30Z"
-    },
-    {
-     "source": "IGN Videos",
-     "title": "Fallout Reality Show Announced",
-     "url": "https://www.ign.com/videos/fallout-reality-show-announced",
-     "published": "2026-12-09T02:43Z"
-    },
-    {
-     "source": "4Gamer (JP)",
-     "title": "30人の参加者が統治体制の異なる2つのVaultで共同生活を送り，賞金100万ドルを争うリアリティ番組「Fallout Shelter: The Experiment」，初トレイラーを公開",
-     "url": "https://www.4gamer.net/games/345/G034579/20261209022/",
-     "published": "2026-12-09T08:08Z"
-    }
-   ],
-   "big": true,
-   "big_reason": "5 outlets within 2 hours; official trailer for Fallout",
-   "footage": "none",
-   "footage_meta": {
-    "game": "First Fallout Shelter: The Experiment",
-    "looked": [
-     "IGN https://www.ign.com/videos/fallout-shelter-the-experiment-official-trailer",
-     "IGN https://www.ign.com/videos/fallout-reality-show-announced",
-     "Steam (no match for 'First Fallout Shelter: The Experiment')"
-    ]
-   }
-  },
-  {
-   "count": 9,
-   "published": "2026-12-08T11:03Z",
-   "title": "Knights Of The Old Republic Remake Screenshots Leaked",
-   "url": "https://www.thegamer.com/star-wars-knights-of-the-old-republic-kotor-remake-leaked-aspyr-screenshots/",
-   "sources": [
-    "Eurogamer",
     "Game Informer",
-    "Insider Gaming",
+    "GameSpot",
+    "Gamekult (FR)",
+    "GamesRadar",
+    "Gematsu",
     "Push Square",
     "Saudi Gamer (AR)",
-    "Steam News (hub)",
-    "Tbreak (Gulf)",
-    "TheGamer",
     "True Gaming (AR)"
    ],
    "ar_relay": false,
    "media": [
     {
      "type": "image",
-     "url": "https://static0.thegamerimages.com/wordpress/wp-content/uploads/wm/2026/12/new-project-2026-12-08t104825-511.jpg"
+     "url": "https://www.gematsu.com/wp-content/uploads/2026/12/Ghost-Tsushima-Anime_12-08-26.jpg"
     }
    ],
    "items": [
     {
-     "source": "TheGamer",
-     "title": "Knights Of The Old Republic Remake Screenshots Leaked",
-     "url": "https://www.thegamer.com/star-wars-knights-of-the-old-republic-kotor-remake-leaked-aspyr-screenshots/",
-     "published": "2026-12-08T11:03Z"
+     "source": "Gematsu",
+     "title": "Ghost of Tsushima: Legends anime ‘First Look’ trailer",
+     "url": "https://www.gematsu.com/2026/12/ghost-of-tsushima-legends-anime-first-look-trailer",
+     "published": "2026-12-08T17:13Z"
     },
     {
-     "source": "Eurogamer",
-     "title": "Leaked Star Wars KOTOR remake screenshots appear ahead of rumoured Game Awards reveal",
-     "url": "https://www.eurogamer.net/kotor-remake-screenshots-star-wars-rpg-saber-aspyr",
-     "published": "2026-12-08T12:19Z"
-    },
-    {
-     "source": "Push Square",
-     "title": "Rumour: Star Wars KOTOR Remake at The Game Awards with Re-Reveal",
-     "url": "https://www.pushsquare.com/news/2026/12/rumour-star-wars-kotor-remake-at-the-game-awards-with-re-reveal",
-     "published": "2026-12-08T17:00Z"
+     "source": "Game Informer",
+     "title": "Ghost of Tsushima Legends Anime Gets Bloody First Look Trailer",
+     "url": "https://gameinformer.com/2026/12/08/ghost-of-tsushima-legends-anime-adaptation-debuts-a-bloody-first-look-trailer",
+     "published": "2026-12-08T17:39Z"
     },
     {
      "source": "True Gaming (AR)",
-     "title": "تسريب صور جديدة من نسخة ملغاة لـ Star Wars: Knights of the Old Republic Remake",
-     "url": "https://www.true-gaming.net/home/645382/%d8%aa%d8%b3%d8%b1%d9%8a%d8%a8-%d8%b5%d9%88%d8%b1-%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d9%85%d9%86-%d9%86%d8%b3%d8%ae%d8%a9-%d9%85%d9%84%d8%ba%d8%a7%d8%a9-%d9%84%d9%80-star-wars-knights-of-the-old-republi/",
-     "published": "2026-12-08T17:04Z"
+     "title": "لنلقي النظرة الأولى على أنمي Ghost of Tsushima Legends مع العرض الجديد",
+     "url": "https://www.true-gaming.net/home/645392/%d9%84%d9%86%d9%84%d9%82%d9%8a-%d8%a7%d9%84%d9%86%d8%b8%d8%b1%d8%a9-%d8%a7%d9%84%d8%a3%d9%88%d9%84%d9%89-%d8%b9%d9%84%d9%89-%d8%a3%d9%86%d9%85%d9%8a-ghost-of-tsushima-legends-%d9%85%d8%b9-%d8%a7%d9%84/",
+     "published": "2026-12-08T17:43Z"
     },
     {
-     "source": "Game Informer",
-     "title": "Grand Theft Auto VI, 007 First Light, And Star Wars: Galactic Racer Lead The 2027 BAFTA Game Awards Nominations",
-     "url": "https://gameinformer.com/2026/12/08/grand-theft-auto-vi-007-first-light-and-star-wars-galactic-racer-lead-the-2027-bafta",
-     "published": "2026-12-08T18:47Z"
-    },
-    {
-     "source": "Steam News (hub)",
-     "title": "MTG Star Wars confirmed, with first release coming 2027",
-     "url": "https://store.steampowered.com/news/group/718735/view/689775938650508678",
-     "published": "2026-12-08T18:48Z"
-    },
-    {
-     "source": "Tbreak (Gulf)",
-     "title": "The Odyssey and Beef lead the 2027 Golden Globes nominations",
-     "url": "https://tbreak.com/golden-globes-nominations-2027/",
-     "published": "2026-12-08T20:00Z"
-    },
-    {
-     "source": "Saudi Gamer (AR)",
-     "title": "ريميك Star Wars KOTOR يستعد للعودة من الظل في حفل The Game Awards بعد سنوات من الغياب",
-     "url": "https://www.saudigamer.com/star-wars-kotor-remake-is-set-to-emerge-from-the-shadows-at-the-game-awards/",
-     "published": "2026-12-08T20:23Z"
-    },
-    {
-     "source": "Insider Gaming",
-     "title": "Injustice 3 Screenshots Leak Ahead Of The Game Awards",
-     "url": "https://insider-gaming.com/injustice-3-screenshots-leak-ahead-of-the-game-awards/",
-     "published": "2026-12-09T08:19Z"
-    }
-   ],
-   "big": true,
-   "big_reason": "4 outlets within 2 hours; names Star Wars (watch list)",
-   "footage": "none",
-   "footage_meta": {
-    "game": "Knights Of The Old Republic Remake Screenshots Leaked",
-    "looked": [
-     "Steam (no match for 'Knights Of The Old Republic Remake Screenshots Leaked')"
-    ]
-   }
-  },
-  {
-   "count": 8,
-   "published": "2026-12-08T13:00Z",
-   "title": "Life sim \"Nickelodeon Cozy Adventures\" announced for Switch & Switch 2",
-   "url": "https://gonintendo.com/contents/67948-life-sim-nickelodeon-cozy-adventures-announced-for-switch-switch-2",
-   "sources": [
-    "Game Informer",
-    "Game*Spark (JP)",
-    "Gematsu",
-    "GoNintendo",
-    "IGN",
-    "Nintendo Everything",
-    "Pure Xbox",
-    "Steam News (hub)"
-   ],
-   "ar_relay": false,
-   "media": [
-    {
-     "type": "image",
-     "url": "https://gonintendo.com/attachments/image/89876/file/medium-bbe4791e9f1b3911e104a56d520a6938.jpg"
-    }
-   ],
-   "items": [
-    {
-     "source": "GoNintendo",
-     "title": "Life sim \"Nickelodeon Cozy Adventures\" announced for Switch & Switch 2",
-     "url": "https://gonintendo.com/contents/67948-life-sim-nickelodeon-cozy-adventures-announced-for-switch-switch-2",
-     "published": "2026-12-08T13:00Z"
-    },
-    {
-     "source": "Gematsu",
-     "title": "Cozy camping simulation game Nickelodeon Cozy Adventures announced for PS5, Xbox Series, Switch 2, Switch, and PC",
-     "url": "https://www.gematsu.com/2026/12/cozy-camping-simulation-game-nickelodeon-cozy-adventures-announced-for-ps5-xbox-series-switch-2-switch-and-pc",
-     "published": "2026-12-08T13:00Z"
-    },
-    {
-     "source": "Nintendo Everything",
-     "title": "Nickelodeon Cozy Adventures revealed for Nintendo Switch 2 and Switch",
-     "url": "https://nintendoeverything.com/nickelodeon-cozy-adventures-revealed-for-nintendo-switch-2-and-switch/",
-     "published": "2026-12-08T13:00Z"
-    },
-    {
-     "source": "IGN",
-     "title": "Go Camping With Spongebob and the Teenage Mutant Ninja Turtles in Nickelodeon Cozy Adventures",
-     "url": "https://www.ign.com/articles/go-camping-with-spongebob-and-the-teenage-mutant-ninja-turtles-in-nickelodeon-cozy-adventures",
-     "published": "2026-12-08T13:00Z"
-    },
-    {
-     "source": "Steam News (hub)",
-     "title": "Nickelodeon Reveals Life-Sim Game Focused On A Summer Camp Full Of Classic Characters",
-     "url": "https://store.steampowered.com/news/group/7433348/view/714545736599997737",
-     "published": "2026-12-08T13:04Z"
-    },
-    {
-     "source": "Gematsu",
-     "title": "Rockbeasts launches January 27, 2027 for PS5 and PC, later in 2027 for Xbox Series and Switch 2",
-     "url": "https://www.gematsu.com/2026/12/rockbeasts-launches-january-27-2027-for-ps5-and-pc-later-in-2027-for-xbox-series-and-switch-2",
-     "published": "2026-12-08T14:00Z"
-    },
-    {
-     "source": "Gematsu",
-     "title": "Imperium Romanum II announced for PS5, Xbox Series, and PC",
-     "url": "https://www.gematsu.com/2026/12/imperium-romanum-ii-announced-for-ps5-xbox-series-and-pc",
-     "published": "2026-12-08T14:25Z"
-    },
-    {
-     "source": "Gematsu",
-     "title": "Cairn coming to Xbox Series in spring 2027",
-     "url": "https://www.gematsu.com/2026/12/cairn-coming-to-xbox-series-in-spring-2027",
-     "published": "2026-12-08T16:27Z"
-    },
-    {
-     "source": "Game Informer",
-     "title": "Nickelodeon Cozy Adventures Is A Nicktoons-Themed Spin On Animal Crossing",
-     "url": "https://gameinformer.com/2026/12/08/nickelodeon-cozy-adventures-is-a-nicktoons-themed-spin-on-animal-crossing",
-     "published": "2026-12-08T17:54Z"
-    },
-    {
-     "source": "Pure Xbox",
-     "title": "PS5 Console Exclusive 'Cairn' Is Making Its Xbox Debut In Spring 2027",
-     "url": "https://www.purexbox.com/news/2026/12/ps5-console-exclusive-cairn-is-making-its-xbox-debut-in-spring-2027",
-     "published": "2026-12-08T18:00Z"
-    },
-    {
-     "source": "GoNintendo",
-     "title": "ROCKBEASTS set to launch for Switch 2 sometime in 2027 (UPDATE)",
-     "url": "https://gonintendo.com/contents/65895-rockbeasts-set-to-launch-for-switch-2-sometime-in-2027-update",
-     "published": "2026-12-08T20:01Z"
-    },
-    {
-     "source": "Nintendo Everything",
-     "title": "Cozy adventure game Llamalandia slated for Nintendo Switch 2",
-     "url": "https://nintendoeverything.com/cozy-adventure-game-llamalandia-slated-for-nintendo-switch-2/",
-     "published": "2026-12-09T01:21Z"
-    },
-    {
-     "source": "Game*Spark (JP)",
-     "title": "スポンジ・ボブにも出会えるニコロデオンのライフシム『Nickelodeon Cozy Adventures』発表！",
-     "url": "http://www.gamespark.jp/article/2026/12/09/175853.html",
-     "published": "2026-12-09T07:30Z"
-    },
-    {
-     "source": "Game*Spark (JP)",
-     "title": "スポンジ・ボブにも出会えるニコロデオンのライフシム『Nickelodeon Cozy Adventures』発表！",
-     "url": "http://www.gamespark.jp/article/2026/12/09/175853.html",
-     "published": "2026-12-09T07:30Z"
-    }
-   ],
-   "big": true,
-   "big_reason": "5 outlets within 2 hours; names Animal Crossing (watch list)",
-   "footage": "none",
-   "footage_meta": {
-    "game": "Life sim \"Nickelodeon Cozy Adventures\"",
-    "looked": [
-     "Steam (no match for 'Life sim \"Nickelodeon Cozy Adventures\"')"
-    ]
-   }
-  },
-  {
-   "count": 7,
-   "published": "2026-12-08T16:48Z",
-   "title": "South of Midnight TV Series Set From Obamas’ Higher Ground",
-   "url": "https://insider-gaming.com/south-of-midnight-tv-series-higher-ground/",
-   "sources": [
-    "Game Informer",
-    "GameSpot",
-    "GamesIndustry.biz",
-    "GoNintendo",
-    "IGN",
-    "IGN Middle East (AR)",
-    "Insider Gaming"
-   ],
-   "ar_relay": false,
-   "media": [
-    {
-     "type": "image",
-     "url": "https://assets-prd.ignimgs.com/2025/04/03/south-of-midnight-first-minutes-br-2-1743713078427.png"
-    }
-   ],
-   "items": [
-    {
-     "source": "Insider Gaming",
-     "title": "South of Midnight TV Series Set From Obamas’ Higher Ground",
-     "url": "https://insider-gaming.com/south-of-midnight-tv-series-higher-ground/",
-     "published": "2026-12-08T16:48Z"
-    },
-    {
-     "source": "IGN",
-     "title": "South of Midnight Gets TV Series Produced by Barack and Michelle's Obama Higher Ground Studio",
-     "url": "https://www.ign.com/articles/south-of-midnight-gets-tv-series-produced-by-barack-and-michelles-obama-higher-ground-studio",
-     "published": "2026-12-08T17:18Z"
-    },
-    {
-     "source": "Game Informer",
-     "title": "South Of Midnight TV Series Adaptation In The Works At Obama-Founded Production Company",
-     "url": "https://gameinformer.com/2026/12/08/south-of-midnight-tv-series-adaptation-in-the-works-at-obama-founded-production-company",
-     "published": "2026-12-08T17:31Z"
-    },
-    {
-     "source": "IGN Middle East (AR)",
-     "title": "تحويل لعبة South of Midnight إلى مسلسل تلفزيوني من إنتاج استوديو Higher Ground",
-     "url": "https://me.ign.com/ar/south-of-midnight/198095/thwyl-lb-south-of-midnight-l-mslsl-tlfzywny-mn-ntj-stwdyw-higher-ground",
-     "published": "2026-12-08T17:42Z"
-    },
-    {
-     "source": "GoNintendo",
-     "title": "South of Midnight getting TV show adaptation",
-     "url": "https://gonintendo.com/contents/67968-south-of-midnight-getting-tv-show-adaptation",
-     "published": "2026-12-08T19:03Z"
+     "source": "Push Square",
+     "title": "Ghost of Tsushima Anime Gets First Sneak Peek, 3D Animation Won't Be for Everyone",
+     "url": "https://www.pushsquare.com/news/2026/12/ghost-of-tsushima-anime-gets-first-sneak-peek-3d-animation-wont-be-for-everyone",
+     "published": "2026-12-08T18:30Z"
     },
     {
      "source": "GameSpot",
-     "title": "South Of Midnight TV Show Announced, Obamas Producing Via Higher Ground",
-     "url": "https://www.gamespot.com/articles/south-of-midnight-tv-show-announced-obamas-producing-via-higher-ground/",
-     "published": "2026-12-08T21:01Z"
+     "title": "Ghost Of Tsushima Anime Gets First Trailer, And It Looks Gruesome",
+     "url": "https://www.gamespot.com/articles/ghost-of-tsushima-anime-gets-first-trailer-and-it-looks-gruesome/",
+     "published": "2026-12-08T18:42Z"
     },
     {
-     "source": "GamesIndustry.biz",
-     "title": "South of Midnight to be adapted for TV by the Obama's media company Higher Ground Productions",
-     "url": "https://www.gamesindustry.biz/south-of-midnight-to-be-adapted-for-tv-by-the-obamas-media-company-higher-ground-productions",
-     "published": "2026-12-09T08:19Z"
+     "source": "Saudi Gamer (AR)",
+     "title": "أنمي Ghost of Tsushima Legends يكشف عن أول عرض دموي",
+     "url": "https://www.saudigamer.com/ghost-of-tsushima-anime-gets-first-trailer/",
+     "published": "2026-12-08T20:46Z"
+    },
+    {
+     "source": "GamesRadar",
+     "title": "Ghost of Tsushima anime reveals first trailer, from same studio that kicked off Star Wars: Visions",
+     "url": "https://www.gamesradar.com/entertainment/anime-shows/ghost-of-tsushima-anime-reveals-first-trailer-from-the-same-studio-that-kicked-off-star-wars-visions/",
+     "published": "2026-12-08T21:42Z"
+    },
+    {
+     "source": "Gamekult (FR)",
+     "title": "Game and watch - Ghost of Tsushima : Legends dévoile enfin son anime dans un premier aperçu",
+     "url": "https://www.gamekult.com/actualite/ghost-of-tsushima-legends-devoile-enfin-son-anime-dans-un-premier-apercu-3050873383.html",
+     "published": "2026-12-09T09:01Z"
     }
    ],
    "big": true,
-   "big_reason": "4 outlets within 2 hours",
+   "big_reason": "5 outlets within 2 hours; names Ghost of Tsushima (watch list)",
    "footage": "none",
    "footage_meta": {
-    "game": "South of Midnight TV Series Set From Obamas’ Higher Ground",
+    "game": "Ghost of Tsushima: Legends anime ‘First Look’",
     "looked": [
-     "Steam (no match for 'South of Midnight TV Series Set From Obamas’ Higher Ground')"
+     "Steam (no match for 'Ghost of Tsushima: Legends anime ‘First Look’')"
+    ]
+   }
+  },
+  {
+   "count": 3,
+   "published": "2026-12-09T01:30Z",
+   "title": "『VALORANT』Riot GamesとDeNAが「VALORANT Esports Japan」におけるパートナーシップに基本合意。DeNAはeスポーツ大会運営事業に本格参入",
+   "url": "https://news.denfaminicogamer.jp/news/2612093i",
+   "sources": [
+    "4Gamer (JP)",
+    "Denfaminicogamer (JP)",
+    "Game Watch (JP)"
+   ],
+   "ar_relay": false,
+   "media": [
+    {
+     "type": "image",
+     "url": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/3945ad556f2946623793f20957f10532-1024x538.png"
+    }
+   ],
+   "items": [
+    {
+     "source": "Denfaminicogamer (JP)",
+     "title": "『VALORANT』Riot GamesとDeNAが「VALORANT Esports Japan」におけるパートナーシップに基本合意。DeNAはeスポーツ大会運営事業に本格参入",
+     "url": "https://news.denfaminicogamer.jp/news/2612093i",
+     "published": "2026-12-09T01:30Z"
+    },
+    {
+     "source": "Game Watch (JP)",
+     "title": "DeNAとRiot Gamesが「VALORANT」国内大会を共催へ。パートナーシップに基本合意DeNAはeスポーツ事業に本格参入",
+     "url": "https://game.watch.impress.co.jp/docs/news/2163061.html",
+     "published": "2026-12-09T01:30Z"
+    },
+    {
+     "source": "4Gamer (JP)",
+     "title": "DeNAとRiot Gamesが「VALORANT Esports Japan」におけるパートナーシップに基本合意。2027年からの国内公式大会「VCT Pacific Japan Open」を共催",
+     "url": "https://www.4gamer.net/games/482/G048234/20261209027/",
+     "published": "2026-12-09T08:49Z"
+    },
+    {
+     "source": "Game Watch (JP)",
+     "title": "野球やバスケを超える熱狂を。DeNAとRiot Gamesによる「VALORANT Esports Japan」発表会レポートDeNAがeスポーツ大会運営に本格参入。2027年の「VCT Pacific Japan Open」から共催へ",
+     "url": "https://game.watch.impress.co.jp/docs/kikaku/2163346.html",
+     "published": "2026-12-09T09:23Z"
+    }
+   ],
+   "big": true,
+   "big_reason": "names Valorant (watch list)",
+   "footage": "none",
+   "footage_meta": {
+    "game": "DeNAとRiot Gamesが「VALORANT」国内大会を共催へ。パートナーシップに基本合意DeNAはeスポーツ事業に本格参入",
+    "looked": [
+     "Steam (no match for 'DeNAとRiot Gamesが「VALORANT」国内大会を共催へ。パートナーシップに基本合意DeNAはeスポーツ事業に本格参入')"
     ]
    }
   },
   {
    "count": 2,
-   "published": "2026-12-09T07:49Z",
-   "title": "Epic Games Launcher preview for Linux adds Proton prefix deletion",
-   "url": "https://www.gamingonlinux.com/2026/12/epic-games-launcher-preview-for-linux-adds-proton-prefix-deletion/",
+   "published": "2026-12-09T00:43Z",
+   "title": "Ex-DC Studios Boss James Gunn Reportedly Attempted to Merge Robert Pattinson's Batman into His DC Universe, Upsetting Matt Reeves",
+   "url": "https://www.ign.com/articles/ex-dc-studios-boss-james-gunn-reportedly-attempted-to-merge-robert-pattinsons-batman-into-his-dc-universe-upsetting-matt-reeves",
    "sources": [
-    "GamingOnLinux",
-    "Steam News (hub)"
+    "GamesRadar",
+    "IGN"
    ],
    "ar_relay": false,
    "media": [
     {
      "type": "image",
-     "url": "https://www.gamingonlinux.com/uploads/articles/tagline_images/1175711058id30369gol.webp"
+     "url": "https://assets-prd.ignimgs.com/2024/11/26/batman-on-sale-for-black-friday-ign-2024-1732627993461.png"
     }
    ],
    "items": [
     {
-     "source": "GamingOnLinux",
-     "title": "Epic Games Launcher preview for Linux adds Proton prefix deletion",
-     "url": "https://www.gamingonlinux.com/2026/12/epic-games-launcher-preview-for-linux-adds-proton-prefix-deletion/",
-     "published": "2026-12-09T07:49Z"
+     "source": "IGN",
+     "title": "Ex-DC Studios Boss James Gunn Reportedly Attempted to Merge Robert Pattinson's Batman into His DC Universe, Upsetting Matt Reeves",
+     "url": "https://www.ign.com/articles/ex-dc-studios-boss-james-gunn-reportedly-attempted-to-merge-robert-pattinsons-batman-into-his-dc-universe-upsetting-matt-reeves",
+     "published": "2026-12-09T00:43Z"
     },
     {
-     "source": "Steam News (hub)",
-     "title": "Epic Games Launcher preview for Linux adds Proton prefix deletion",
-     "url": "https://store.steampowered.com/news/group/4218320/view/708916870625886255",
-     "published": "2026-12-09T07:55Z"
+     "source": "GamesRadar",
+     "title": "James Gunn reportedly wanted Robert Pattinson's Batman to appear in \"certain Superman projects\"",
+     "url": "https://www.gamesradar.com/entertainment/dc-movies/james-gunn-reportedly-wanted-robert-pattinsons-batman-to-appear-in-certain-superman-projects-before-he-left-dc-studios/",
+     "published": "2026-12-09T09:35Z"
     }
    ],
    "big": true,
-   "big_reason": "names Epic Games (watch list)",
-   "footage": "none",
-   "footage_meta": {
-    "game": "Epic Games Launcher preview for Linux adds Proton prefix deletion",
-    "looked": [
-     "Steam (no match for 'Epic Games Launcher preview for Linux adds Proton prefix deletion')"
-    ]
-   }
-  },
-  {
-   "count": 1,
-   "published": "2026-12-09T08:07Z",
-   "title": "ماذا يحدث لو نجحت بالهروب خلال بداية GTA 6..؟ روكستار تخفي مفاجأة في أول دقائق اللعبة!",
-   "url": "https://www.vga4a.com/archives/342981",
-   "sources": [
-    "VGA4A (AR)"
-   ],
-   "ar_relay": true,
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i0.wp.com/www.vga4a.com/wp-content/uploads/6-27.jpg?fit=1707%2C951&ssl=1"
-    }
-   ],
-   "items": [
-    {
-     "source": "VGA4A (AR)",
-     "title": "ماذا يحدث لو نجحت بالهروب خلال بداية GTA 6..؟ روكستار تخفي مفاجأة في أول دقائق اللعبة!",
-     "url": "https://www.vga4a.com/archives/342981",
-     "published": "2026-12-09T08:07Z"
-    }
-   ],
-   "big": true,
-   "big_reason": "names GTA (watch list)",
+   "big_reason": "names Batman (watch list)",
    "footage": "none",
    "footage_meta": {
     "game": "",
@@ -638,9 +332,9 @@
   },
   {
    "count": 1,
-   "published": "2026-12-09T08:05Z",
-   "title": "Persona 6 Assets Were Just Updated For The First Time In Months",
-   "url": "https://www.thegamer.com/persona-6-just-got-a-steam-update-right-before-the-game-awards/",
+   "published": "2026-12-09T09:28Z",
+   "title": "Uniqlo Reveals New Pokemon T-Shirts For 2027",
+   "url": "https://www.thegamer.com/pokemon-uniqlo-tshirts-april-2027/",
    "sources": [
     "TheGamer"
    ],
@@ -648,113 +342,149 @@
    "media": [
     {
      "type": "image",
-     "url": "https://static0.thegamerimages.com/wordpress/wp-content/uploads/2026/06/persona-6.jpg"
+     "url": "https://static0.thegamerimages.com/wordpress/wp-content/uploads/wm/2026/12/new-project-2026-12-09t090806-277.jpg"
     }
    ],
    "items": [
     {
      "source": "TheGamer",
-     "title": "Persona 6 Assets Were Just Updated For The First Time In Months",
-     "url": "https://www.thegamer.com/persona-6-just-got-a-steam-update-right-before-the-game-awards/",
-     "published": "2026-12-09T08:05Z"
+     "title": "Uniqlo Reveals New Pokemon T-Shirts For 2027",
+     "url": "https://www.thegamer.com/pokemon-uniqlo-tshirts-april-2027/",
+     "published": "2026-12-09T09:28Z"
     }
    ],
    "big": true,
-   "big_reason": "names Persona (watch list)",
+   "big_reason": "names Pokemon (watch list)",
    "footage": "none",
    "footage_meta": {
-    "game": "Persona 6 Assets Were Just Updated For The First Time In Months",
+    "game": "Uniqlo",
     "looked": [
-     "Steam (no match for 'Persona 6 Assets Were Just Updated For The First Time In Months')"
+     "Steam (no match for 'Uniqlo')"
     ]
    }
   },
   {
+   "count": 1,
+   "published": "2026-12-09T09:19Z",
+   "title": "Persona 6’s Steam Page Updated As The Game Awards Approaches",
+   "url": "https://insider-gaming.com/persona-6s-steam-page-updated-game-awards/",
+   "sources": [
+    "Insider Gaming"
+   ],
+   "ar_relay": false,
+   "media": [],
+   "items": [
+    {
+     "source": "Insider Gaming",
+     "title": "Persona 6’s Steam Page Updated As The Game Awards Approaches",
+     "url": "https://insider-gaming.com/persona-6s-steam-page-updated-game-awards/",
+     "published": "2026-12-09T09:19Z"
+    }
+   ],
+   "big": true,
+   "big_reason": "names The Game Awards (watch list)",
+   "footage": "none",
+   "footage_meta": {
+    "game": "Persona 6’s Steam Page Updated As The Game Awards Approaches",
+    "looked": [
+     "Steam (no match for 'Persona 6’s Steam Page Updated As The Game Awards Approaches')"
+    ]
+   }
+  },
+  {
+   "count": 4,
+   "published": "2026-12-08T17:40Z",
+   "title": "PlayStation gives publishers late 2027 cut-off for ordering discs for new games, but games can release in 2028",
+   "url": "https://www.gamefile.news/p/playstation-disc-deadline-2027",
+   "sources": [
+    "Eurogamer",
+    "Game File",
+    "IGN",
+    "Insider Gaming"
+   ],
+   "ar_relay": false,
+   "media": [
+    {
+     "type": "image",
+     "url": "https://substackcdn.com/image/fetch/$s_!OQMo!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa5286e25-a9e3-4c8e-8635-9f6e93b05da5_4032x2216.jpeg"
+    },
+    {
+     "type": "image",
+     "url": "https://substackcdn.com/image/fetch/$s_!OQMo!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa5286e25-a9e3-4c8e-8635-9f6e93b05da5_4032x2216.jpeg"
+    }
+   ],
+   "items": [
+    {
+     "source": "Game File",
+     "title": "PlayStation gives publishers late 2027 cut-off for ordering discs for new games, but games can release in 2028",
+     "url": "https://www.gamefile.news/p/playstation-disc-deadline-2027",
+     "published": "2026-12-08T17:40Z"
+    },
+    {
+     "source": "Insider Gaming",
+     "title": "PlayStation Gives Publishers Until December 2027 to Order Discs",
+     "url": "https://insider-gaming.com/playstation-gives-publishers-until-december-2027-to-order-discs/",
+     "published": "2026-12-08T18:45Z"
+    },
+    {
+     "source": "IGN",
+     "title": "PlayStation Gives Publishers Until December 1, 2027 to Submit Orders for Physical Game Discs",
+     "url": "https://www.ign.com/articles/playstation-gives-publishers-until-december-1-2027-to-submit-orders-for-physical-game-discs",
+     "published": "2026-12-08T20:33Z"
+    },
+    {
+     "source": "Eurogamer",
+     "title": "Sony's cut-off point for new PlayStation games ordering discs is reportedly less than a year away",
+     "url": "https://www.eurogamer.net/sonys-cut-off-point-for-new-playstation-games-ordering-discs-is-reportedly-less-than-a-year-away",
+     "published": "2026-12-09T09:31Z"
+    }
+   ],
+   "big": false
+  },
+  {
    "count": 3,
-   "published": "2026-12-08T17:11Z",
-   "title": "Paradox Interactive confirms AI usage across its studios, and fans are outraged",
-   "url": "https://www.destructoid.com/paradox-interactive-confirms-ai-usage-across-its-studios/",
+   "published": "2026-12-08T14:46Z",
+   "title": "NVIDIA's top lawyer contradicts CEO Huang's account of who ran chip export compliance",
+   "url": "https://www.tweaktown.com/rss/click/news/115166/?c=news-mf",
    "sources": [
-    "Destructoid",
-    "GamingOnLinux",
-    "Steam News (hub)"
+    "Kotaku",
+    "PC Gamer",
+    "TweakTown"
    ],
    "ar_relay": false,
    "media": [
     {
      "type": "image",
-     "url": "https://www.destructoid.com/wp-content/uploads/2025/09/coronation-ceremony-crusader-kings-3.jpg?quality=75&w=840&resize=1024%2C576"
-    },
-    {
-     "type": "image",
-     "url": "https://www.destructoid.com/wp-content/uploads/2025/09/stellaris-2.jpg?quality=75&w=840&resize=1024%2C576"
+     "url": "https://static.tweaktown.com/news/1/1/115166_3_nvidia-lawyers-testimony-contradicts-ceo-huang-over-who-ran-chip-export-compliance_full.png?v=1796740159"
     }
    ],
    "items": [
     {
-     "source": "Destructoid",
-     "title": "Paradox Interactive confirms AI usage across its studios, and fans are outraged",
-     "url": "https://www.destructoid.com/paradox-interactive-confirms-ai-usage-across-its-studios/",
-     "published": "2026-12-08T17:11Z"
+     "source": "TweakTown",
+     "title": "NVIDIA's top lawyer contradicts CEO Huang's account of who ran chip export compliance",
+     "url": "https://www.tweaktown.com/rss/click/news/115166/?c=news-mf",
+     "published": "2026-12-08T14:46Z"
     },
     {
-     "source": "GamingOnLinux",
-     "title": "Paradox Interactive confirm they're all-in on AI across their games and teams",
-     "url": "https://www.gamingonlinux.com/2026/12/paradox-interactive-confirm-theyre-all-in-on-ai-across-their-games-and-teams/",
-     "published": "2026-12-09T08:20Z"
+     "source": "PC Gamer",
+     "title": "Nvidia is being sued for rehiring Jensen Huang as CEO",
+     "url": "https://www.pcgamer.com/software/ai/nvidia-is-being-sued-for-rehiring-jensen-huang-as-ceo/",
+     "published": "2026-12-08T23:51Z"
     },
     {
-     "source": "Steam News (hub)",
-     "title": "Paradox Interactive confirm they're all-in on AI across their games and teams",
-     "url": "https://store.steampowered.com/news/group/4218320/view/708916870625886264",
-     "published": "2026-12-09T08:25Z"
+     "source": "Kotaku",
+     "title": "Nvidia Shareholders Turn On Jensen Huang As The Chipmaker’s Stock Price Plummets",
+     "url": "https://kotaku.com/nvidia-shareholders-jensen-huang-stock-price-lawsuit-affair-collapse-2001006596",
+     "published": "2026-12-09T09:30Z"
     }
    ],
    "big": false
   },
   {
    "count": 2,
-   "published": "2026-12-08T09:34Z",
-   "title": "Contexto Hints & Answer For December 8, 2026",
-   "url": "https://insider-gaming.com/contexto-hints-answer-for-december-8-2026/",
-   "sources": [
-    "Insider Gaming",
-    "TheGamer"
-   ],
-   "ar_relay": false,
-   "media": [
-    {
-     "type": "image",
-     "url": "https://static0.thegamerimages.com/wordpress/wp-content/uploads/wm/2026/10/hints-written-in-the-minute-cryptic-font-with-party-poppers.jpg"
-    }
-   ],
-   "items": [
-    {
-     "source": "Insider Gaming",
-     "title": "Contexto Hints & Answer For December 8, 2026",
-     "url": "https://insider-gaming.com/contexto-hints-answer-for-december-8-2026/",
-     "published": "2026-12-08T09:34Z"
-    },
-    {
-     "source": "TheGamer",
-     "title": "Today's Minute Cryptic Answer, Explained - December 9, 2026",
-     "url": "https://www.thegamer.com/minute-cryptic-answers-hints-december-9-2026/",
-     "published": "2026-12-08T16:30Z"
-    },
-    {
-     "source": "Insider Gaming",
-     "title": "Contexto Hints & Answer For December 9, 2026",
-     "url": "https://insider-gaming.com/contexto-hints-answer-for-december-9-2026/",
-     "published": "2026-12-09T08:48Z"
-    }
-   ],
-   "big": false
-  },
-  {
-   "count": 2,
-   "published": "2026-12-09T08:35Z",
-   "title": "Texel Raptor delay the release of Croakwood following Steam Next Fest cancellation",
-   "url": "https://www.gamingonlinux.com/2026/12/texel-raptor-delay-the-release-of-croakwood-following-steam-next-fest-cancellation/",
+   "published": "2026-12-09T09:01Z",
+   "title": "Get into the action with the Indie Metroidvania Mayhem Bundle, featuring Auridia and Islets",
+   "url": "https://www.gamingonlinux.com/2026/12/get-into-the-action-with-the-indie-metroidvania-mayhem-bundle-featuring-auridia-and-islets/",
    "sources": [
     "GamingOnLinux",
     "Steam News (hub)"
@@ -763,30 +493,30 @@
    "media": [
     {
      "type": "image",
-     "url": "https://www.gamingonlinux.com/uploads/articles/tagline_images/94265158id30372gol.webp"
+     "url": "https://www.gamingonlinux.com/uploads/articles/tagline_images/398051355id30374gol.webp"
     }
    ],
    "items": [
     {
      "source": "GamingOnLinux",
-     "title": "Texel Raptor delay the release of Croakwood following Steam Next Fest cancellation",
-     "url": "https://www.gamingonlinux.com/2026/12/texel-raptor-delay-the-release-of-croakwood-following-steam-next-fest-cancellation/",
-     "published": "2026-12-09T08:35Z"
+     "title": "Get into the action with the Indie Metroidvania Mayhem Bundle, featuring Auridia and Islets",
+     "url": "https://www.gamingonlinux.com/2026/12/get-into-the-action-with-the-indie-metroidvania-mayhem-bundle-featuring-auridia-and-islets/",
+     "published": "2026-12-09T09:01Z"
     },
     {
      "source": "Steam News (hub)",
-     "title": "Texel Raptor delay the release of Croakwood following Steam Next Fest cancellation",
-     "url": "https://store.steampowered.com/news/group/4218320/view/708916870625886271",
-     "published": "2026-12-09T08:45Z"
+     "title": "Get into the action with the Indie Metroidvania Mayhem Bundle, featuring Auridia and Islets",
+     "url": "https://store.steampowered.com/news/group/4218320/view/708916870625886277",
+     "published": "2026-12-09T09:05Z"
     }
    ],
    "big": false
   },
   {
    "count": 2,
-   "published": "2026-12-09T08:06Z",
-   "title": "s&box from Facepunch Studios goes free to play on December 15",
-   "url": "https://www.gamingonlinux.com/2026/12/s-box-from-facepunch-studios-goes-free-to-play-on-december-15/",
+   "published": "2026-12-09T08:51Z",
+   "title": "The highly rated multiplayer game Super Battle Golf added Linux support",
+   "url": "https://www.gamingonlinux.com/2026/12/the-highly-rated-multiplayer-game-super-battle-golf-added-linux-support/",
    "sources": [
     "GamingOnLinux",
     "Steam News (hub)"
@@ -795,87 +525,113 @@
    "media": [
     {
      "type": "image",
-     "url": "https://www.gamingonlinux.com/uploads/articles/tagline_images/934497513id30370gol.webp"
+     "url": "https://www.gamingonlinux.com/uploads/articles/tagline_images/497655815id30373gol.webp"
     }
    ],
    "items": [
     {
      "source": "GamingOnLinux",
-     "title": "s&box from Facepunch Studios goes free to play on December 15",
-     "url": "https://www.gamingonlinux.com/2026/12/s-box-from-facepunch-studios-goes-free-to-play-on-december-15/",
-     "published": "2026-12-09T08:06Z"
+     "title": "The highly rated multiplayer game Super Battle Golf added Linux support",
+     "url": "https://www.gamingonlinux.com/2026/12/the-highly-rated-multiplayer-game-super-battle-golf-added-linux-support/",
+     "published": "2026-12-09T08:51Z"
     },
     {
      "source": "Steam News (hub)",
-     "title": "s&box from Facepunch Studios goes free to play on December 15",
-     "url": "https://store.steampowered.com/news/group/4218320/view/708916870625886261",
-     "published": "2026-12-09T08:15Z"
+     "title": "The highly rated multiplayer game Super Battle Golf added Linux support",
+     "url": "https://store.steampowered.com/news/group/4218320/view/708916870625886273",
+     "published": "2026-12-09T08:55Z"
     }
    ],
    "big": false
   },
   {
    "count": 2,
-   "published": "2026-12-09T01:21Z",
-   "title": "機械に支配された終末世界で農場を営む「Echoranch エコーランチ」が発表に。2027年にSteam早期アクセスでの配信を予定し，日本語にも対応",
-   "url": "https://www.4gamer.net/games/064/G106487/20261208024/",
+   "published": "2026-12-08T15:00Z",
+   "title": "Review: Hela: Of Mice & Magic (Switch 2) - An Admirable Open World, But Fiddly & Tedious",
+   "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/hela-of-mice-and-magic",
    "sources": [
-    "4Gamer (JP)",
-    "Denfaminicogamer (JP)"
+    "GoNintendo",
+    "Nintendo Life"
    ],
    "ar_relay": false,
    "media": [
     {
      "type": "image",
-     "url": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/ss_015e603eea8c6903e50a978da2b86c2a83701a03.1920x1080-1024x576.jpg"
-    }
-   ],
-   "items": [
-    {
-     "source": "4Gamer (JP)",
-     "title": "機械に支配された終末世界で農場を営む「Echoranch エコーランチ」が発表に。2027年にSteam早期アクセスでの配信を予定し，日本語にも対応",
-     "url": "https://www.4gamer.net/games/064/G106487/20261208024/",
-     "published": "2026-12-09T01:21Z"
+     "url": "https://images.nintendolife.com/8af067928b649/small.jpg"
     },
     {
-     "source": "Denfaminicogamer (JP)",
-     "title": "終末世界で農場を築くオープンワールド・サバイバルゲーム『Echoranch』が発表。2027年にSteamで早期アクセス配信を予定",
-     "url": "https://news.denfaminicogamer.jp/news/2612092j",
-     "published": "2026-12-09T07:35Z"
-    }
-   ],
-   "big": false
-  },
-  {
-   "count": 1,
-   "published": "2026-12-09T08:45Z",
-   "title": "セブンで100万食売れた「エリックサウス監修ビリヤニ」が復活！ 骨付きチキン2本",
-   "url": "https://ascii.jp/elem/000/004/459/4459277/?rss",
-   "sources": [
-    "ASCII (JP)"
-   ],
-   "ar_relay": false,
-   "media": [
-    {
      "type": "image",
-     "url": "https://ascii.jp/img/2026/12/09/4562818/s/a555d86623f46ab9.jpg"
+     "url": "https://images.nintendolife.com/8af067928b649/large.jpg"
     }
    ],
    "items": [
     {
-     "source": "ASCII (JP)",
-     "title": "セブンで100万食売れた「エリックサウス監修ビリヤニ」が復活！ 骨付きチキン2本",
-     "url": "https://ascii.jp/elem/000/004/459/4459277/?rss",
-     "published": "2026-12-09T08:45Z"
+     "source": "Nintendo Life",
+     "title": "Review: Hela: Of Mice & Magic (Switch 2) - An Admirable Open World, But Fiddly & Tedious",
+     "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/hela-of-mice-and-magic",
+     "published": "2026-12-08T15:00Z"
+    },
+    {
+     "source": "GoNintendo",
+     "title": "Hela: of Mice & Magic \"Accolades\" Trailer",
+     "url": "https://gonintendo.com/contents/68013-hela-of-mice-magic-accolades-trailer",
+     "published": "2026-12-09T08:54Z"
+    }
+   ],
+   "big": false,
+   "footage": "none",
+   "footage_meta": {
+    "game": "Review: Hela: Of Mice & Magic (Switch 2)",
+    "looked": [
+     "Steam (no match for 'Review: Hela: Of Mice & Magic (Switch 2)')"
+    ]
+   }
+  },
+  {
+   "count": 1,
+   "published": "2026-12-09T09:45Z",
+   "title": "スイッチで蘇る90年代発売の和風RPG『ONI』シリーズ、パケ版イラスト公開―全7作品収めた初回限定特装版では書き下ろし小説「斬地張」の表紙も明らかに",
+   "url": "http://www.gamespark.jp/article/2026/12/09/175860.html",
+   "sources": [
+    "Game*Spark (JP)"
+   ],
+   "ar_relay": false,
+   "media": [],
+   "items": [
+    {
+     "source": "Game*Spark (JP)",
+     "title": "スイッチで蘇る90年代発売の和風RPG『ONI』シリーズ、パケ版イラスト公開―全7作品収めた初回限定特装版では書き下ろし小説「斬地張」の表紙も明らかに",
+     "url": "http://www.gamespark.jp/article/2026/12/09/175860.html",
+     "published": "2026-12-09T09:45Z"
     }
    ],
    "big": false
   },
   {
    "count": 1,
-   "published": "2026-12-09T08:43Z",
-   "title": "スマートフォン向けオートバトルRPG「ラグナロク：アドベンチャーズ」，国内サービスを開始",
-   "url": "https://www.4gamer.net/games/033/G103301/20261209029/",
+   "published": "2026-12-09T09:45Z",
+   "title": "スイッチで蘇る90年代発売の和風RPG『ONI』シリーズ、パケ版イラスト公開―全7作品収めた初回限定特装版では書き下ろし小説「斬地張」の表紙も明らかに",
+   "url": "http://www.gamespark.jp/article/2026/12/09/175860.html",
+   "sources": [
+    "Game*Spark (JP)"
+   ],
+   "ar_relay": false,
+   "media": [],
+   "items": [
+    {
+     "source": "Game*Spark (JP)",
+     "title": "スイッチで蘇る90年代発売の和風RPG『ONI』シリーズ、パケ版イラスト公開―全7作品収めた初回限定特装版では書き下ろし小説「斬地張」の表紙も明らかに",
+     "url": "http://www.gamespark.jp/article/2026/12/09/175860.html",
+     "published": "2026-12-09T09:45Z"
+    }
+   ],
+   "big": false
+  },
+  {
+   "count": 1,
+   "published": "2026-12-09T09:35Z",
+   "title": "「魔法少女ノ魔女裁判」のフィギュア「ねんどろいど 桜羽エマ」，予約受付中。公式ショップの特典は「ヒロの万年筆」と「持ち手」",
+   "url": "https://www.4gamer.net/games/788/G078817/20261209036/",
    "sources": [
     "4Gamer (JP)"
    ],
@@ -884,83 +640,18 @@
    "items": [
     {
      "source": "4Gamer (JP)",
-     "title": "スマートフォン向けオートバトルRPG「ラグナロク：アドベンチャーズ」，国内サービスを開始",
-     "url": "https://www.4gamer.net/games/033/G103301/20261209029/",
-     "published": "2026-12-09T08:43Z"
+     "title": "「魔法少女ノ魔女裁判」のフィギュア「ねんどろいど 桜羽エマ」，予約受付中。公式ショップの特典は「ヒロの万年筆」と「持ち手」",
+     "url": "https://www.4gamer.net/games/788/G078817/20261209036/",
+     "published": "2026-12-09T09:35Z"
     }
    ],
    "big": false
   },
   {
    "count": 1,
-   "published": "2026-12-09T08:40Z",
-   "title": "延期されていた「ラグナロク：アドベンチャーズ」正式サービスがついに開始手軽さも重視した「RO」シリーズのオートバトルRPG",
-   "url": "https://game.watch.impress.co.jp/docs/news/2163337.html",
-   "sources": [
-    "Game Watch (JP)"
-   ],
-   "ar_relay": false,
-   "media": [],
-   "items": [
-    {
-     "source": "Game Watch (JP)",
-     "title": "延期されていた「ラグナロク：アドベンチャーズ」正式サービスがついに開始手軽さも重視した「RO」シリーズのオートバトルRPG",
-     "url": "https://game.watch.impress.co.jp/docs/news/2163337.html",
-     "published": "2026-12-09T08:40Z"
-    }
-   ],
-   "big": false
-  },
-  {
-   "count": 1,
-   "published": "2026-12-09T08:40Z",
-   "title": "“ミニスカ”メイド衣装のドレイク！『勝利の女神：NIKKE』小物やフリルまで再現の「メイド・フォー・ヴィラン」姿で立体化",
-   "url": "https://www.inside-games.jp/article/2026/12/09/192368.html",
-   "sources": [
-    "Inside Games (JP)"
-   ],
-   "ar_relay": false,
-   "media": [],
-   "items": [
-    {
-     "source": "Inside Games (JP)",
-     "title": "“ミニスカ”メイド衣装のドレイク！『勝利の女神：NIKKE』小物やフリルまで再現の「メイド・フォー・ヴィラン」姿で立体化",
-     "url": "https://www.inside-games.jp/article/2026/12/09/192368.html",
-     "published": "2026-12-09T08:40Z"
-    }
-   ],
-   "big": false
-  },
-  {
-   "count": 1,
-   "published": "2026-12-09T08:38Z",
-   "title": "ゲーム開発者泣かせの“ステージの抜け道”を瞬時に探すAI技術が登場、人間の「1万4000倍速」で自動プレイ。10秒で約39時間分遊び倒す、超高速人外デバッグ",
-   "url": "https://automaton-media.com/articles/newsjp/20261209-483610/",
-   "sources": [
-    "Automaton (JP)"
-   ],
-   "ar_relay": false,
-   "media": [
-    {
-     "type": "image",
-     "url": "https://automaton-media.com/wp-content/uploads/2026/12/20261209-483610-header.jpg"
-    }
-   ],
-   "items": [
-    {
-     "source": "Automaton (JP)",
-     "title": "ゲーム開発者泣かせの“ステージの抜け道”を瞬時に探すAI技術が登場、人間の「1万4000倍速」で自動プレイ。10秒で約39時間分遊び倒す、超高速人外デバッグ",
-     "url": "https://automaton-media.com/articles/newsjp/20261209-483610/",
-     "published": "2026-12-09T08:38Z"
-    }
-   ],
-   "big": false
-  },
-  {
-   "count": 1,
-   "published": "2026-12-09T08:30Z",
-   "title": "「美しく、サントラも素晴らしいが“現代の悲劇”に最も近い作品」海外レビュー灰スコア『エッジ オブ メモリーズ』",
-   "url": "http://www.gamespark.jp/article/2026/12/09/175856.html",
+   "published": "2026-12-09T09:33Z",
+   "title": "ソニーミュージック、ガンホーの筆頭株主に―株式取得が完了、『パズドラ』などのIPを使った共同開発やコラボを進める",
+   "url": "http://www.gamespark.jp/article/2026/12/09/175859.html",
    "sources": [
     "Game*Spark (JP)"
    ],
@@ -969,312 +660,51 @@
    "items": [
     {
      "source": "Game*Spark (JP)",
-     "title": "「美しく、サントラも素晴らしいが“現代の悲劇”に最も近い作品」海外レビュー灰スコア『エッジ オブ メモリーズ』",
-     "url": "http://www.gamespark.jp/article/2026/12/09/175856.html",
-     "published": "2026-12-09T08:30Z"
+     "title": "ソニーミュージック、ガンホーの筆頭株主に―株式取得が完了、『パズドラ』などのIPを使った共同開発やコラボを進める",
+     "url": "http://www.gamespark.jp/article/2026/12/09/175859.html",
+     "published": "2026-12-09T09:33Z"
     }
    ],
    "big": false
   },
   {
    "count": 1,
-   "published": "2026-12-09T08:30Z",
-   "title": "「美しく、サントラも素晴らしいが“現代の悲劇”に最も近い作品」海外レビュー灰スコア『エッジ オブ メモリーズ』",
-   "url": "http://www.gamespark.jp/article/2026/12/09/175856.html",
+   "published": "2026-12-09T09:33Z",
+   "title": "Water Crisis – A new event Is Live",
+   "url": "https://store.steampowered.com/news/app/1172710/view/714545736599996697",
    "sources": [
-    "Game*Spark (JP)"
-   ],
-   "ar_relay": false,
-   "media": [],
-   "items": [
-    {
-     "source": "Game*Spark (JP)",
-     "title": "「美しく、サントラも素晴らしいが“現代の悲劇”に最も近い作品」海外レビュー灰スコア『エッジ オブ メモリーズ』",
-     "url": "http://www.gamespark.jp/article/2026/12/09/175856.html",
-     "published": "2026-12-09T08:30Z"
-    }
-   ],
-   "big": false
-  },
-  {
-   "count": 1,
-   "published": "2026-12-09T08:30Z",
-   "title": "ファミマに八天堂の「ミルクティーくりーむパン」が復活！紅茶がさらに濃厚に",
-   "url": "https://ascii.jp/elem/000/004/458/4458978/?rss",
-   "sources": [
-    "ASCII (JP)"
+    "Steam News (hub)"
    ],
    "ar_relay": false,
    "media": [
     {
      "type": "image",
-     "url": "https://ascii.jp/img/2026/12/08/4562496/s/31a81d3c8b92f77d.png"
-    }
-   ],
-   "items": [
-    {
-     "source": "ASCII (JP)",
-     "title": "ファミマに八天堂の「ミルクティーくりーむパン」が復活！紅茶がさらに濃厚に",
-     "url": "https://ascii.jp/elem/000/004/458/4458978/?rss",
-     "published": "2026-12-09T08:30Z"
-    }
-   ],
-   "big": false
-  },
-  {
-   "count": 1,
-   "published": "2026-12-09T08:30Z",
-   "title": "「mofusand 」もこもこの被り物を付けたにゃんこたちが可愛い！ガシャポンぬいぐるみクリップ第2弾に、ブタやオオカミなど全5種",
-   "url": "https://www.inside-games.jp/article/2026/12/09/192367.html",
-   "sources": [
-    "Inside Games (JP)"
-   ],
-   "ar_relay": false,
-   "media": [],
-   "items": [
-    {
-     "source": "Inside Games (JP)",
-     "title": "「mofusand 」もこもこの被り物を付けたにゃんこたちが可愛い！ガシャポンぬいぐるみクリップ第2弾に、ブタやオオカミなど全5種",
-     "url": "https://www.inside-games.jp/article/2026/12/09/192367.html",
-     "published": "2026-12-09T08:30Z"
-    }
-   ],
-   "big": false
-  },
-  {
-   "count": 1,
-   "published": "2026-12-09T08:25Z",
-   "title": "マクドナルド「グラコロ」に真打ち!? 第2弾は「オニオングラタン風」だ！ 12月16日発売",
-   "url": "https://ascii.jp/elem/000/004/459/4459508/?rss",
-   "sources": [
-    "ASCII (JP)"
-   ],
-   "ar_relay": false,
-   "media": [
-    {
-     "type": "image",
-     "url": "https://ascii.jp/img/2026/12/09/4563055/s/cc42ee3e8a6c97aa.jpg"
-    }
-   ],
-   "items": [
-    {
-     "source": "ASCII (JP)",
-     "title": "マクドナルド「グラコロ」に真打ち!? 第2弾は「オニオングラタン風」だ！ 12月16日発売",
-     "url": "https://ascii.jp/elem/000/004/459/4459508/?rss",
-     "published": "2026-12-09T08:25Z"
-    }
-   ],
-   "big": false
-  },
-  {
-   "count": 1,
-   "published": "2026-12-09T08:20Z",
-   "title": "科学ADVシリーズのスタッフが贈る新作ホラー『覗怪』の調査システム公開！プレイヤーの行動によって挿入される怪談も変化",
-   "url": "https://www.inside-games.jp/article/2026/12/09/192366.html",
-   "sources": [
-    "Inside Games (JP)"
-   ],
-   "ar_relay": false,
-   "media": [],
-   "items": [
-    {
-     "source": "Inside Games (JP)",
-     "title": "科学ADVシリーズのスタッフが贈る新作ホラー『覗怪』の調査システム公開！プレイヤーの行動によって挿入される怪談も変化",
-     "url": "https://www.inside-games.jp/article/2026/12/09/192366.html",
-     "published": "2026-12-09T08:20Z"
-    }
-   ],
-   "big": false
-  },
-  {
-   "count": 1,
-   "published": "2026-12-09T08:15Z",
-   "title": "カニ、カニ、カニ！ 札幌に7階建ての「かに横丁」誕生！ ハイボール99円の酒場も",
-   "url": "https://ascii.jp/elem/000/004/459/4459046/?rss",
-   "sources": [
-    "ASCII (JP)"
-   ],
-   "ar_relay": false,
-   "media": [
-    {
-     "type": "image",
-     "url": "https://ascii.jp/img/2026/12/08/4562546/s/1232d85ed9d58ca1.jpg"
-    }
-   ],
-   "items": [
-    {
-     "source": "ASCII (JP)",
-     "title": "カニ、カニ、カニ！ 札幌に7階建ての「かに横丁」誕生！ ハイボール99円の酒場も",
-     "url": "https://ascii.jp/elem/000/004/459/4459046/?rss",
-     "published": "2026-12-09T08:15Z"
-    }
-   ],
-   "big": false
-  },
-  {
-   "count": 1,
-   "published": "2026-12-09T08:15Z",
-   "title": "TVアニメ『xxxHOLiC』第1期・第2期の無料一挙放送がABEMAにて実施決定。アヤカシが見える少年・四月一日君尋と不思議な店の女主人・壱原侑子が織りなす奇々怪々な物語",
-   "url": "https://news.denfaminicogamer.jp/news/2612092f",
-   "sources": [
-    "Denfaminicogamer (JP)"
-   ],
-   "ar_relay": false,
-   "media": [
-    {
-     "type": "image",
-     "url": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/sub1-25.jpg"
-    }
-   ],
-   "items": [
-    {
-     "source": "Denfaminicogamer (JP)",
-     "title": "TVアニメ『xxxHOLiC』第1期・第2期の無料一挙放送がABEMAにて実施決定。アヤカシが見える少年・四月一日君尋と不思議な店の女主人・壱原侑子が織りなす奇々怪々な物語",
-     "url": "https://news.denfaminicogamer.jp/news/2612092f",
-     "published": "2026-12-09T08:15Z"
-    }
-   ],
-   "big": false
-  },
-  {
-   "count": 1,
-   "published": "2026-12-09T08:10Z",
-   "title": "リアルすぎる『GTA6』の犯罪描写、「ゲームだから」と割り切れる？ それともドン引き？ プレイヤーの本音を調査【アンケート】",
-   "url": "https://www.inside-games.jp/article/2026/12/09/192365.html",
-   "sources": [
-    "Inside Games (JP)"
-   ],
-   "ar_relay": false,
-   "media": [],
-   "items": [
-    {
-     "source": "Inside Games (JP)",
-     "title": "リアルすぎる『GTA6』の犯罪描写、「ゲームだから」と割り切れる？ それともドン引き？ プレイヤーの本音を調査【アンケート】",
-     "url": "https://www.inside-games.jp/article/2026/12/09/192365.html",
-     "published": "2026-12-09T08:10Z"
-    }
-   ],
-   "big": false
-  },
-  {
-   "count": 1,
-   "published": "2026-12-09T08:09Z",
-   "title": "映画『プロジェクト・ヘイル・メアリー』制作資料が無料で見られる特設サイトが公開。コンセプトアートや撮影の裏側を知ることができる",
-   "url": "https://news.denfaminicogamer.jp/news/2612092g",
-   "sources": [
-    "Denfaminicogamer (JP)"
-   ],
-   "ar_relay": false,
-   "media": [
-    {
-     "type": "image",
-     "url": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/imgi_7_HB6W-yJbUAAMZNb-724x1024.jpeg"
-    }
-   ],
-   "items": [
-    {
-     "source": "Denfaminicogamer (JP)",
-     "title": "映画『プロジェクト・ヘイル・メアリー』制作資料が無料で見られる特設サイトが公開。コンセプトアートや撮影の裏側を知ることができる",
-     "url": "https://news.denfaminicogamer.jp/news/2612092g",
-     "published": "2026-12-09T08:09Z"
-    }
-   ],
-   "big": false
-  },
-  {
-   "count": 1,
-   "published": "2026-12-09T08:05Z",
-   "title": "2008年発売の古代ローマ都市建設シム、19年越しの続編『インペリアム ローマ II』2027年発売決定！“パンとサーカス”を求める民のため10都市を治めろ",
-   "url": "http://www.gamespark.jp/article/2026/12/09/175855.html",
-   "sources": [
-    "Game*Spark (JP)"
-   ],
-   "ar_relay": false,
-   "media": [],
-   "items": [
-    {
-     "source": "Game*Spark (JP)",
-     "title": "2008年発売の古代ローマ都市建設シム、19年越しの続編『インペリアム ローマ II』2027年発売決定！“パンとサーカス”を求める民のため10都市を治めろ",
-     "url": "http://www.gamespark.jp/article/2026/12/09/175855.html",
-     "published": "2026-12-09T08:05Z"
-    }
-   ],
-   "big": false
-  },
-  {
-   "count": 1,
-   "published": "2026-12-09T08:05Z",
-   "title": "2008年発売の古代ローマ都市建設シム、19年越しの続編『インペリアム ローマ II』2027年発売決定！“パンとサーカス”を求める民のため10都市を治めろ",
-   "url": "http://www.gamespark.jp/article/2026/12/09/175855.html",
-   "sources": [
-    "Game*Spark (JP)"
-   ],
-   "ar_relay": false,
-   "media": [],
-   "items": [
-    {
-     "source": "Game*Spark (JP)",
-     "title": "2008年発売の古代ローマ都市建設シム、19年越しの続編『インペリアム ローマ II』2027年発売決定！“パンとサーカス”を求める民のため10都市を治めろ",
-     "url": "http://www.gamespark.jp/article/2026/12/09/175855.html",
-     "published": "2026-12-09T08:05Z"
-    }
-   ],
-   "big": false
-  },
-  {
-   "count": 1,
-   "published": "2026-12-09T08:00Z",
-   "title": "Mémoire cash - La Légende de Thor : six ans après sa sortie, la Mega Drive héritait encore d'une pépite du jeu d'aventure",
-   "url": "https://www.gamekult.com/actualite/la-legende-de-thor-six-ans-apres-sa-sortie-la-mega-drive-heritait-encore-d-une-pepite-du-jeu-d-aventure-3050867331.html",
-   "sources": [
-    "Gamekult (FR)"
-   ],
-   "ar_relay": false,
-   "media": [
-    {
-     "type": "image",
-     "url": "https://cdn.gamekult.com/optim/images/news/30/3050867331/la-legende-de-thor-quand-la-mega-drive-nous-regalait-jusqu-au-bout-e10acab3__930_300__0-196-2560-1022.jpg"
+     "url": "https://clan.fastly.steamstatic.com/images/42849822/c48383d794ca015959e9f23a881b1fa568d5a8b5.jpg"
     },
     {
      "type": "image",
-     "url": "https://cdn.gamekult.com/optim/images/news/30/3050867331/la-legende-de-thor-quand-la-mega-drive-nous-regalait-jusqu-au-bout-e10acab3__800_800__447-0-1887-1440.jpg"
+     "url": "https://clan.fastly.steamstatic.com/images/42849822/dc988cc7bcdeeb6e80c7f0f1bad445f00fa3c3e5.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://clan.fastly.steamstatic.com/images/42849822/9bdeab87d0940668f9c4858a64164203b376f550.jpg"
     }
    ],
    "items": [
     {
-     "source": "Gamekult (FR)",
-     "title": "Mémoire cash - La Légende de Thor : six ans après sa sortie, la Mega Drive héritait encore d'une pépite du jeu d'aventure",
-     "url": "https://www.gamekult.com/actualite/la-legende-de-thor-six-ans-apres-sa-sortie-la-mega-drive-heritait-encore-d-une-pepite-du-jeu-d-aventure-3050867331.html",
-     "published": "2026-12-09T08:00Z"
+     "source": "Steam News (hub)",
+     "title": "Water Crisis – A new event Is Live",
+     "url": "https://store.steampowered.com/news/app/1172710/view/714545736599996697",
+     "published": "2026-12-09T09:33Z"
     }
    ],
    "big": false
   },
   {
    "count": 1,
-   "published": "2026-12-09T08:00Z",
-   "title": "協力マルチ対応・古代ローマ都市建設シム『インペリアム ローマ II』発表。市民の暮らしを支えつつ、貴族の“ご機嫌取り”も欠かせない総督稼業",
-   "url": "https://automaton-media.com/articles/newsjp/20261209-483668/",
-   "sources": [
-    "Automaton (JP)"
-   ],
-   "ar_relay": false,
-   "media": [],
-   "items": [
-    {
-     "source": "Automaton (JP)",
-     "title": "協力マルチ対応・古代ローマ都市建設シム『インペリアム ローマ II』発表。市民の暮らしを支えつつ、貴族の“ご機嫌取り”も欠かせない総督稼業",
-     "url": "https://automaton-media.com/articles/newsjp/20261209-483668/",
-     "published": "2026-12-09T08:00Z"
-    }
-   ],
-   "big": false
-  },
-  {
-   "count": 1,
-   "published": "2026-12-09T08:00Z",
-   "title": "『SAEKO』を世に送り出したHYPER REALが語るゲームの「匂い」と、インディーゲームの未来【Game*Spark20周年】",
-   "url": "http://www.gamespark.jp/article/2026/12/09/175854.html",
+   "published": "2026-12-09T09:33Z",
+   "title": "ソニーミュージック、ガンホーの筆頭株主に―株式取得が完了、『パズドラ』などのIPを使った共同開発やコラボを進める",
+   "url": "http://www.gamespark.jp/article/2026/12/09/175859.html",
    "sources": [
     "Game*Spark (JP)"
    ],
@@ -1283,24 +713,18 @@
    "items": [
     {
      "source": "Game*Spark (JP)",
-     "title": "『SAEKO』を世に送り出したHYPER REALが語るゲームの「匂い」と、インディーゲームの未来【Game*Spark20周年】",
-     "url": "http://www.gamespark.jp/article/2026/12/09/175854.html",
-     "published": "2026-12-09T08:00Z"
-    },
-    {
-     "source": "Game*Spark (JP)",
-     "title": "『SAEKO』を世に送り出したHYPER REALが語るゲームの「匂い」と、インディーゲームの未来【Game*Spark20周年】",
-     "url": "http://www.gamespark.jp/article/2026/12/09/175854.html",
-     "published": "2026-12-09T08:00Z"
+     "title": "ソニーミュージック、ガンホーの筆頭株主に―株式取得が完了、『パズドラ』などのIPを使った共同開発やコラボを進める",
+     "url": "http://www.gamespark.jp/article/2026/12/09/175859.html",
+     "published": "2026-12-09T09:33Z"
     }
    ],
    "big": false
   },
   {
    "count": 1,
-   "published": "2026-12-09T08:00Z",
-   "title": "古代ローマが舞台の都市建設シミュレーション「インペリアム ローマ II」，2027年内に発売決定。あらゆる場面で総督としての手腕が試される",
-   "url": "https://www.4gamer.net/games/065/G106546/20261209021/",
+   "published": "2026-12-09T09:30Z",
+   "title": "小さな光を携え，霧に覆われた世界の生き物たちに希望を届けよう。幻想的なアドベンチャー「To Every Creature」の最新映像が公開",
+   "url": "https://www.4gamer.net/games/065/G106558/20261209035/",
    "sources": [
     "4Gamer (JP)"
    ],
@@ -1309,18 +733,78 @@
    "items": [
     {
      "source": "4Gamer (JP)",
-     "title": "古代ローマが舞台の都市建設シミュレーション「インペリアム ローマ II」，2027年内に発売決定。あらゆる場面で総督としての手腕が試される",
-     "url": "https://www.4gamer.net/games/065/G106546/20261209021/",
-     "published": "2026-12-09T08:00Z"
+     "title": "小さな光を携え，霧に覆われた世界の生き物たちに希望を届けよう。幻想的なアドベンチャー「To Every Creature」の最新映像が公開",
+     "url": "https://www.4gamer.net/games/065/G106558/20261209035/",
+     "published": "2026-12-09T09:30Z"
     }
    ],
    "big": false
   },
   {
    "count": 1,
-   "published": "2026-12-09T08:00Z",
-   "title": "追撃してくるミサイルをかわし，すべてのドットを消せ。アケアカ「スペースチェイサー」，12月10日配信。1979年にタイトーが発売した作品",
-   "url": "https://www.4gamer.net/games/065/G106517/20261209012/",
+   "published": "2026-12-09T09:30Z",
+   "title": "しまむらパークで「鉄腕アトム」「ブラック・ジャック」のグッズが12月12日発売！モノクロに描かれた2人がカッコイイ、ルームウェア上下セット",
+   "url": "https://www.inside-games.jp/article/2026/12/09/192374.html",
+   "sources": [
+    "Inside Games (JP)"
+   ],
+   "ar_relay": false,
+   "media": [],
+   "items": [
+    {
+     "source": "Inside Games (JP)",
+     "title": "しまむらパークで「鉄腕アトム」「ブラック・ジャック」のグッズが12月12日発売！モノクロに描かれた2人がカッコイイ、ルームウェア上下セット",
+     "url": "https://www.inside-games.jp/article/2026/12/09/192374.html",
+     "published": "2026-12-09T09:30Z"
+    }
+   ],
+   "big": false
+  },
+  {
+   "count": 1,
+   "published": "2026-12-09T09:30Z",
+   "title": "PS向け新作ゲームのディスク発注期限は2027年12月1日まで、SIEがパブリッシャーに通知と報道―パッケージ版販売の道は残されているが、詳細は不明",
+   "url": "http://www.gamespark.jp/article/2026/12/09/175858.html",
+   "sources": [
+    "Game*Spark (JP)"
+   ],
+   "ar_relay": false,
+   "media": [],
+   "items": [
+    {
+     "source": "Game*Spark (JP)",
+     "title": "PS向け新作ゲームのディスク発注期限は2027年12月1日まで、SIEがパブリッシャーに通知と報道―パッケージ版販売の道は残されているが、詳細は不明",
+     "url": "http://www.gamespark.jp/article/2026/12/09/175858.html",
+     "published": "2026-12-09T09:30Z"
+    }
+   ],
+   "big": false
+  },
+  {
+   "count": 1,
+   "published": "2026-12-09T09:30Z",
+   "title": "PS向け新作ゲームのディスク発注期限は2027年12月1日まで、SIEがパブリッシャーに通知と報道―パッケージ版販売の道は残されているが、詳細は不明",
+   "url": "http://www.gamespark.jp/article/2026/12/09/175858.html",
+   "sources": [
+    "Game*Spark (JP)"
+   ],
+   "ar_relay": false,
+   "media": [],
+   "items": [
+    {
+     "source": "Game*Spark (JP)",
+     "title": "PS向け新作ゲームのディスク発注期限は2027年12月1日まで、SIEがパブリッシャーに通知と報道―パッケージ版販売の道は残されているが、詳細は不明",
+     "url": "http://www.gamespark.jp/article/2026/12/09/175858.html",
+     "published": "2026-12-09T09:30Z"
+    }
+   ],
+   "big": false
+  },
+  {
+   "count": 1,
+   "published": "2026-12-09T09:29Z",
+   "title": "ミニゲーム集「ケロロ軍曹☆ハチャメチャTVショー」，PC/Switch向けに本日発売。ケロロ小隊の5人が，賞金獲得を目指して全450ステージに挑む",
+   "url": "https://www.4gamer.net/games/065/G106507/20261209031/",
    "sources": [
     "4Gamer (JP)"
    ],
@@ -1329,18 +813,152 @@
    "items": [
     {
      "source": "4Gamer (JP)",
-     "title": "追撃してくるミサイルをかわし，すべてのドットを消せ。アケアカ「スペースチェイサー」，12月10日配信。1979年にタイトーが発売した作品",
-     "url": "https://www.4gamer.net/games/065/G106517/20261209012/",
-     "published": "2026-12-09T08:00Z"
+     "title": "ミニゲーム集「ケロロ軍曹☆ハチャメチャTVショー」，PC/Switch向けに本日発売。ケロロ小隊の5人が，賞金獲得を目指して全450ステージに挑む",
+     "url": "https://www.4gamer.net/games/065/G106507/20261209031/",
+     "published": "2026-12-09T09:29Z"
     }
    ],
    "big": false
   },
   {
    "count": 1,
-   "published": "2026-12-09T08:00Z",
-   "title": "ネット動画を大画面で楽しむならこれでOK 山善43型4Kチューナレステレビが24％オフ",
-   "url": "https://ascii.jp/elem/000/004/459/4459428/?rss",
+   "published": "2026-12-09T09:28Z",
+   "title": "Hela and the Moomins Share a New Steam Bundle",
+   "url": "https://store.steampowered.com/news/app/3161310/view/686398872497422393",
+   "sources": [
+    "Steam News (hub)"
+   ],
+   "ar_relay": false,
+   "media": [
+    {
+     "type": "image",
+     "url": "https://clan.fastly.steamstatic.com/images/45158765/a6088a6fe8f5959b23d7d414950cbbaa26e1a1af.jpg"
+    }
+   ],
+   "items": [
+    {
+     "source": "Steam News (hub)",
+     "title": "Hela and the Moomins Share a New Steam Bundle",
+     "url": "https://store.steampowered.com/news/app/3161310/view/686398872497422393",
+     "published": "2026-12-09T09:28Z"
+    }
+   ],
+   "big": false
+  },
+  {
+   "count": 1,
+   "published": "2026-12-09T09:26Z",
+   "title": "شركة Sony تمهل الناشرين حتى 1 ديسمبر 2027 لتقديم طلباتهم الخاصة بأقراص الألعاب",
+   "url": "https://me.ign.com/ar/playstation-5-2/198109/shrk-sony-tmhl-lnshryn-ht-1-dysmbr-2027-ltqdym-tlbthm-lkhs-bqrs-llb",
+   "sources": [
+    "IGN Middle East (AR)"
+   ],
+   "ar_relay": true,
+   "media": [
+    {
+     "type": "image",
+     "url": "https://sm.ign.com/ign_mear/news/p/playstatio/playstation-gives-publishers-until-december-1-2027-to-submit_gmaj.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://sm.ign.com/t/ign_mear/news/p/playstatio/playstation-gives-publishers-until-december-1-2027-to-submit_gmaj.640.jpg"
+    }
+   ],
+   "items": [
+    {
+     "source": "IGN Middle East (AR)",
+     "title": "شركة Sony تمهل الناشرين حتى 1 ديسمبر 2027 لتقديم طلباتهم الخاصة بأقراص الألعاب",
+     "url": "https://me.ign.com/ar/playstation-5-2/198109/shrk-sony-tmhl-lnshryn-ht-1-dysmbr-2027-ltqdym-tlbthm-lkhs-bqrs-llb",
+     "published": "2026-12-09T09:26Z"
+    }
+   ],
+   "big": false
+  },
+  {
+   "count": 1,
+   "published": "2026-12-09T09:21Z",
+   "title": "SME，ガンホーの普通株式1200万6500株の取得を完了。筆頭株主に",
+   "url": "https://www.4gamer.net/games/999/G999905/20261209032/",
+   "sources": [
+    "4Gamer (JP)"
+   ],
+   "ar_relay": false,
+   "media": [],
+   "items": [
+    {
+     "source": "4Gamer (JP)",
+     "title": "SME，ガンホーの普通株式1200万6500株の取得を完了。筆頭株主に",
+     "url": "https://www.4gamer.net/games/999/G999905/20261209032/",
+     "published": "2026-12-09T09:21Z"
+    }
+   ],
+   "big": false
+  },
+  {
+   "count": 1,
+   "published": "2026-12-09T09:20Z",
+   "title": "「アニメディア」1月号は『原神』と「ユーリ!!! on ICE」のWカバー！スネージナヤ編クライマックス大特集やB3ポスター付録も",
+   "url": "https://www.inside-games.jp/article/2026/12/09/192373.html",
+   "sources": [
+    "Inside Games (JP)"
+   ],
+   "ar_relay": false,
+   "media": [],
+   "items": [
+    {
+     "source": "Inside Games (JP)",
+     "title": "「アニメディア」1月号は『原神』と「ユーリ!!! on ICE」のWカバー！スネージナヤ編クライマックス大特集やB3ポスター付録も",
+     "url": "https://www.inside-games.jp/article/2026/12/09/192373.html",
+     "published": "2026-12-09T09:20Z"
+    }
+   ],
+   "big": false
+  },
+  {
+   "count": 1,
+   "published": "2026-12-09T09:15Z",
+   "title": "神々しさ感じる本編さながらの姿！「ゴジラ-0.0」より「S.H.MonsterArts キングギドラ (2026)」が2次予約決定",
+   "url": "https://www.inside-games.jp/article/2026/12/09/192372.html",
+   "sources": [
+    "Inside Games (JP)"
+   ],
+   "ar_relay": false,
+   "media": [],
+   "items": [
+    {
+     "source": "Inside Games (JP)",
+     "title": "神々しさ感じる本編さながらの姿！「ゴジラ-0.0」より「S.H.MonsterArts キングギドラ (2026)」が2次予約決定",
+     "url": "https://www.inside-games.jp/article/2026/12/09/192372.html",
+     "published": "2026-12-09T09:15Z"
+    }
+   ],
+   "big": false
+  },
+  {
+   "count": 1,
+   "published": "2026-12-09T09:10Z",
+   "title": "ナース衣装の「金色の闇」が可愛い！「To LOVEる ダークネス」不慣れながらも強気に診察する姿で立体化",
+   "url": "https://www.inside-games.jp/article/2026/12/09/192371.html",
+   "sources": [
+    "Inside Games (JP)"
+   ],
+   "ar_relay": false,
+   "media": [],
+   "items": [
+    {
+     "source": "Inside Games (JP)",
+     "title": "ナース衣装の「金色の闇」が可愛い！「To LOVEる ダークネス」不慣れながらも強気に診察する姿で立体化",
+     "url": "https://www.inside-games.jp/article/2026/12/09/192371.html",
+     "published": "2026-12-09T09:10Z"
+    }
+   ],
+   "big": false
+  },
+  {
+   "count": 1,
+   "published": "2026-12-09T09:05Z",
+   "title": "山手線と上越新幹線、2035年頃にドライバーレス運転へ JR東日本が計画発表",
+   "url": "https://ascii.jp/elem/000/004/459/4459517/?rss",
    "sources": [
     "ASCII (JP)"
    ],
@@ -1348,15 +966,131 @@
    "media": [
     {
      "type": "image",
-     "url": "https://ascii.jp/img/2026/12/09/4562895/s/31618fea03c1c936.jpg"
+     "url": "https://ascii.jp/img/2026/12/09/4563083/s/a6143d3329eb8114.png"
     }
    ],
    "items": [
     {
      "source": "ASCII (JP)",
-     "title": "ネット動画を大画面で楽しむならこれでOK 山善43型4Kチューナレステレビが24％オフ",
-     "url": "https://ascii.jp/elem/000/004/459/4459428/?rss",
-     "published": "2026-12-09T08:00Z"
+     "title": "山手線と上越新幹線、2035年頃にドライバーレス運転へ JR東日本が計画発表",
+     "url": "https://ascii.jp/elem/000/004/459/4459517/?rss",
+     "published": "2026-12-09T09:05Z"
+    }
+   ],
+   "big": false
+  },
+  {
+   "count": 1,
+   "published": "2026-12-09T08:57Z",
+   "title": "Arcade Archives: Space Chaser comes to Switch & Switch 2 Dec. 10th, 2026",
+   "url": "https://gonintendo.com/contents/68014-arcade-archives-space-chaser-comes-to-switch-switch-2-dec-10th-2026",
+   "sources": [
+    "GoNintendo"
+   ],
+   "ar_relay": false,
+   "media": [
+    {
+     "type": "image",
+     "url": "https://gonintendo.com/attachments/image/89951/file/medium-71b5ec2d14ab895ba64a57886452547c.jpg"
+    }
+   ],
+   "items": [
+    {
+     "source": "GoNintendo",
+     "title": "Arcade Archives: Space Chaser comes to Switch & Switch 2 Dec. 10th, 2026",
+     "url": "https://gonintendo.com/contents/68014-arcade-archives-space-chaser-comes-to-switch-switch-2-dec-10th-2026",
+     "published": "2026-12-09T08:57Z"
+    },
+    {
+     "source": "GoNintendo",
+     "title": "Arcade Archives: Front Line comes to Switch 2 Dec. 10th, 2026",
+     "url": "https://gonintendo.com/contents/68015-arcade-archives-front-line-comes-to-switch-2-dec-10th-2026",
+     "published": "2026-12-09T09:04Z"
+    }
+   ],
+   "big": false
+  },
+  {
+   "count": 1,
+   "published": "2026-12-09T09:00Z",
+   "title": "【追悼特集】麻枝准氏―「泣きゲー」と日本語ロック、『AIR』『CLANNAD』『リトルバスターズ！』とその時代",
+   "url": "http://www.gamespark.jp/article/2026/12/09/175857.html",
+   "sources": [
+    "Game*Spark (JP)"
+   ],
+   "ar_relay": false,
+   "media": [],
+   "items": [
+    {
+     "source": "Game*Spark (JP)",
+     "title": "【追悼特集】麻枝准氏―「泣きゲー」と日本語ロック、『AIR』『CLANNAD』『リトルバスターズ！』とその時代",
+     "url": "http://www.gamespark.jp/article/2026/12/09/175857.html",
+     "published": "2026-12-09T09:00Z"
+    }
+   ],
+   "big": false
+  },
+  {
+   "count": 1,
+   "published": "2026-12-09T09:00Z",
+   "title": "【追悼特集】麻枝准氏―「泣きゲー」と日本語ロック、『AIR』『CLANNAD』『リトルバスターズ！』とその時代",
+   "url": "http://www.gamespark.jp/article/2026/12/09/175857.html",
+   "sources": [
+    "Game*Spark (JP)"
+   ],
+   "ar_relay": false,
+   "media": [],
+   "items": [
+    {
+     "source": "Game*Spark (JP)",
+     "title": "【追悼特集】麻枝准氏―「泣きゲー」と日本語ロック、『AIR』『CLANNAD』『リトルバスターズ！』とその時代",
+     "url": "http://www.gamespark.jp/article/2026/12/09/175857.html",
+     "published": "2026-12-09T09:00Z"
+    }
+   ],
+   "big": false
+  },
+  {
+   "count": 1,
+   "published": "2026-12-09T09:00Z",
+   "title": "ピストルや手榴弾を駆使して敵陣を目指す「アーケードアーカイブス2 フロントライン」，12月10日配信。戦車や装甲車にも搭乗できる",
+   "url": "https://www.4gamer.net/games/065/G106523/20261209018/",
+   "sources": [
+    "4Gamer (JP)"
+   ],
+   "ar_relay": false,
+   "media": [],
+   "items": [
+    {
+     "source": "4Gamer (JP)",
+     "title": "ピストルや手榴弾を駆使して敵陣を目指す「アーケードアーカイブス2 フロントライン」，12月10日配信。戦車や装甲車にも搭乗できる",
+     "url": "https://www.4gamer.net/games/065/G106523/20261209018/",
+     "published": "2026-12-09T09:00Z"
+    }
+   ],
+   "big": false
+  },
+  {
+   "count": 1,
+   "published": "2026-12-09T09:00Z",
+   "title": "おいしそ！ リンガーハット「スタミナあんかけめん」レバー×にんにくで攻めている",
+   "url": "https://ascii.jp/elem/000/004/459/4459516/?rss",
+   "sources": [
+    "ASCII (JP)"
+   ],
+   "ar_relay": false,
+   "media": [
+    {
+     "type": "image",
+     "url": "https://ascii.jp/img/2026/12/09/4563078/s/1bc5d61014fde79b.jpg"
+    }
+   ],
+   "items": [
+    {
+     "source": "ASCII (JP)",
+     "title": "おいしそ！ リンガーハット「スタミナあんかけめん」レバー×にんにくで攻めている",
+     "url": "https://ascii.jp/elem/000/004/459/4459516/?rss",
+     "published": "2026-12-09T09:00Z"
     }
    ],
    "big": false
@@ -1391,7 +1125,7 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-09T08:50:04Z",
+  "last_poll_at": "2026-12-09T09:50:04Z",
   "sources_enabled": 112,
   "sources_ok": 112,
   "sources_failing": 0,
