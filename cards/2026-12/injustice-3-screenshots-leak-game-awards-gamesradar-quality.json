@@ -1,17 +1,33 @@
 {
  "label": "qc:check",
  "flags": [
-  "cover looks soft (detail 0.88, minimum 1.2)"
+  "cover looks soft (detail 0.87, minimum 1.2)"
  ],
  "numbers": {
   "cover_scale": 1.5,
   "body_scales": [
    [
-    "injustice-3-screenshots-leak-game-awards-gamesradar-launch-trailer.mp4",
+    "injustice-2-superman.jpg",
+    0.56
+   ],
+   [
+    "injustice-2-harley.jpg",
+    0.56
+   ],
+   [
+    "injustice-2-blue-beetle.jpg",
+    0.56
+   ],
+   [
+    "injustice-2-wonder-woman.jpg",
+    0.56
+   ],
+   [
+    "injustice-2-aquaman.jpg",
     0.56
    ]
   ],
-  "cover_detail": 0.88,
+  "cover_detail": 0.87,
   "text_px": {
    "hook": 84,
    "header": 76,
@@ -20,5 +36,5 @@
   "lines_per_card": 2
  },
  "look": "not configured (no ANTHROPIC_API_KEY on this runner)",
- "secs": 1.8
+ "secs": 2.0
 }
