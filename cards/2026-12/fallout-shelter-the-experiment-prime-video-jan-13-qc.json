@@ -4,28 +4,16 @@
  "verdict": "pass",
  "warnings": [
   {
-   "stage": "build gate",
-   "detail": "stills job: footage first. Add \"stills_reason\": {\"why\": sales | business | people | delay | outage | no_footage, \"tried\": [footage sources looked at]} or use official footage"
-  },
-  {
    "stage": "game footage",
-   "detail": "no official footage found for Prime Video, Fallout Shelter: The Experiment, Vault 66, Vault 99, Fallout: those blocks keep the story's footage"
-  },
-  {
-   "stage": "look",
-   "detail": "theme stylized would be the third in a row (valve-steam-antitrust-jury-trial-may-2027, pif-ea-merge-savvy-games-group); pick the next nearest to the game's palette from cold, playful, spectacle, emerald, gold (no three in a row, 9 Nov 2026); rendering with theme emerald, the one rested longest"
+   "detail": "no official footage found for Prime Video, Fallout: those blocks keep the story's footage"
   },
   {
    "stage": "pace",
-   "detail": "pace: nothing changes for 5.0 s at 0.0, 4.1 s at 8.8, 4.9 s at 20.7 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
+   "detail": "pace: nothing changes for 5.2 s at 17.5 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
   },
   {
    "stage": "credit",
-   "detail": "credit under 40 px: no form fits at 40 px, 36 px used: المصدر: برايم فيديو (Prime Video) · الصور: لعبة Fallout 76 على Steam · ولقطات من The Traitors"
-  },
-  {
-   "stage": "credit",
-   "detail": "credit ladder step 6 (two lines): «المصدر: برايم فيديو (Prime Video) · الصور: لعبة Fallout 76 على Steam · ولقطات من The Traitors» -> «المصدر: برايم فيديو (Prime Video) / الصور: لعبة Fallout 76 على Steam · اللقطات: The Traitors» at 36 px"
+   "detail": "credit ladder step 6 (two lines): «المصدر: برايم فيديو (Prime Video) · الصور: لعبة Fallout 76 على Steam» -> «المصدر: برايم فيديو (Prime Video) / الصور: لعبة Fallout 76 على Steam» at 40 px"
   },
   {
    "stage": "opener",
@@ -33,22 +21,22 @@
   },
   {
    "stage": "lifeless",
-   "detail": "lifeless score 75.9 (still_share 0.891, longest still 5.0 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
+   "detail": "lifeless score 74.4 (still_share 0.903, longest still 4.5 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
   }
  ],
  "ladder": [],
- "job_to_pass_min": 16.0,
- "at": "2026-12-09T17:32:16Z",
+ "job_to_pass_min": 2.5,
+ "at": "2026-12-09T17:45:47Z",
  "findings": [],
  "notes": [
-  "length 25.7 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
-  "pace: nothing changes for 5.0 s at 0.0, 4.1 s at 8.8, 4.9 s at 20.7 (change every 4 s)",
+  "length 22.7 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "pace: nothing changes for 5.2 s at 17.5 (change every 4 s)",
   "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
-  "render_job: lifeless: {\"score\": 75.9, \"still_share\": 0.891, \"longest_still\": 5.0, \"cuts_per_10s\": 0.0, \"held_under_text\": 0.0, \"secs\": 25.6, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}"
+  "render_job: lifeless: {\"score\": 74.4, \"still_share\": 0.903, \"longest_still\": 4.5, \"cuts_per_10s\": 0.0, \"held_under_text\": 0.0, \"secs\": 22.6, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}"
  ],
  "autofixed": [],
- "job_sha": "ced52af89905817c51782d637a73ebde8945a40a",
- "dispatches": 3,
+ "job_sha": "15c73642bcdc32c47406b8d24116f48dbac045d0",
+ "dispatches": 4,
  "source_summary": {
   "min_height": null,
   "max_zoom": 3.1,
@@ -66,14 +54,13 @@
  "shot_read": null,
  "job_path": "jobs/done/fallout-shelter-the-experiment-prime-video-jan-13.json",
  "stage_minutes": {
-  "queue": 12.75,
-  "setup": 0.17,
-  "fetch": 0.24,
-  "shots": 0.05,
-  "checks": 0.14,
-  "render": 1.81,
-  "after": 0.34,
-  "upload": 0.47,
-  "job": 2.6
+  "queue": 0.02,
+  "setup": 0.15,
+  "fetch": 0.02,
+  "shots": 0.01,
+  "checks": 0.11,
+  "render": 1.35,
+  "after": 0.26,
+  "job": 1.75
  }
 }
