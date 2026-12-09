@@ -506,8 +506,10 @@ def desk_checks(now, board_path=None, releases=None, runs=None):
             alarms.append({'key': 'desk|release|' + ymd, 'title': 'Build desk: no release note',
                            'lines': ['Build desk: no ops/build/releases/%s.md on main at %s Dubai' % (ymd_dash, d.strftime('%H:%M')),
                                      'The 04:00 release (or its skipped-release note) is missing.']})
-    # 3. Production 2 hourly watch
-    if runs:
+    # 3. Production 2 hourly watch: removed 10 Dec 2026 (Mohammad's order, item 20). Production 2 has written no run to
+    # newsroom/helper-runs.jsonl since 9 Nov (its role is now slips only), so the line only ever said "log stale".
+    # Set KEEPER_WATCH_LINE=on to bring the check back.
+    if runs and os.environ.get('KEEPER_WATCH_LINE', 'off').lower() == 'on':
         last, readable = last_watch(runs)
         if not readable:
             lines.append('hourly watch: runs log not readable')

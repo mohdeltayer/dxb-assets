@@ -190,6 +190,7 @@ class Desk(unittest.TestCase):
     """Desk alarms (prod-20261102-build-status-json)."""
 
     def setUp(self):
+        os.environ['KEEPER_WATCH_LINE'] = 'on'   # the hourly watch line is off by default since 10 Dec 2026
         import tempfile
         self.t = tempfile.TemporaryDirectory()
         self.d = self.t.name
