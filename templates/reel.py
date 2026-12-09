@@ -177,6 +177,31 @@ def grid_corner_clear(im, what='head'):
         raise ValueError(f'{what} reaches the grid tile corner (Reels icon, x {box[0]} to {W}, y {box[1]} to {box[3]})')
 
 
+CUT_TAIL = {'و', 'في', 'على', 'عبر', 'من', 'مع', 'إلى', 'الى', 'بلا', 'عن', 'بعد', 'قبل', 'حتى', 'منذ', 'ل', 'أو', 'ثم'}
+
+
+def headline_cuts(h):
+    """Shorter forms of a headline, longest first (order 9 Dec 2026, guard 4: cut words rather than shrink): the
+    platform and source words dropped, then words dropped from the end down to a word that can close a headline (never
+    a connector or preposition), never below four words. The game name is kept by the caller's text rules."""
+    import textrules as TR
+    out, flat = [], ' '.join(str(h).split())
+    for rx in (TR.SOURCE_RE,):                 # a trailing «بحسب ...» first (the platform regex can orphan a Latin word)
+        new = re.sub(r'\s{2,}', ' ', rx.sub('', flat)).strip(' ،,')
+        if new and new != flat:
+            flat = new
+            out.append(flat)
+    ws = flat.split()
+    for k in range(len(ws) - 1, 3, -1):        # never below four words
+        last = ws[k - 1].strip('،,.:')
+        if last in CUT_TAIL or len(last) <= 1:
+            continue
+        if re.match('[A-Za-z0-9]', ws[k - 1]) and re.match('[A-Za-z0-9]', ws[k]):   # never inside a Latin name
+            continue
+        out.append(' '.join(ws[:k]).rstrip(' ،,'))
+    return out
+
+
 def head_layer(headline, label, path, source, date, country=None, hs=HEAD_SIZE, hst=None,
                vivid=False, theme='cold', seed=0, style='lines', meta_path=None, skin=None, chip_path=None, band_to=None):
     """Chip and headline on a soft band at the top; the credit line (rule, source · date)
@@ -203,6 +228,13 @@ def head_layer(headline, label, path, source, date, country=None, hs=HEAD_SIZE, 
                 if len(prev) < 2:
                     break
                 lines[i - 1], lines[i] = ' '.join(prev[:-1]), prev[-1] + ' ' + lines[i]
+        if FIXED_TYPE and len(lines) >= 2:     # never one word alone on a line (order 9 Dec 2026, guard 4)
+            for i in range(1, len(lines)):
+                a, b = lines[i - 1].split(), lines[i].split()
+                if len(b) == 1 and len(a) > 2 and _arabic(a[-1][0]):
+                    lines[i - 1], lines[i] = ' '.join(a[:-1]), a[-1] + ' ' + lines[i]
+                elif len(a) == 1 and len(b) > 2 and i == 1 and _arabic(b[1][0]):
+                    lines[i - 1], lines[i] = lines[i - 1] + ' ' + b[0], ' '.join(b[1:])
         ok = (len(lines) <= max_lines and all(probe.textlength(x, font=f, **G.AR) <= room for x in lines)
               and all(_arabic(x.lstrip('«"“‏')[0]) for x in lines if x))   # a Latin-led wrap shrinks too
         return ok, f, lines
@@ -210,7 +242,8 @@ def head_layer(headline, label, path, source, date, country=None, hs=HEAD_SIZE, 
     if FIXED_TYPE and HEAD_TWO and not fits(hs, HEAD_LINES)[0]:   # the hero layout: two header lines (5 Dec 2026), the
         parts = [x.strip() for x in headline.split('\n') if x.strip()]   # same words re-flowed at a break that opens on
         w = ' '.join(parts).split()                                    # Arabic. Never a word dropped (Mohammad, 5 Dec
-        cands = sorted([' '.join(w[:k]) + '\n' + ' '.join(w[k:]) for k in range(1, len(w)) if _arabic(w[k][0])],
+        cands = sorted([' '.join(w[:k]) + '\n' + ' '.join(w[k:]) for k in range(1, len(w)) if _arabic(w[k][0])
+                        and (min(k, len(w) - k) >= 2 or len(w) < 4)],          # no lone word on a line (guard 4)
                        key=lambda t: abs(len(t.split('\n')[0]) - len(t) / 2))   # 2026: a cut header is unreadable text);
         old_h = headline                                               # nothing fits two lines: three, as before
         for form in cands:
@@ -218,6 +251,16 @@ def head_layer(headline, label, path, source, date, country=None, hs=HEAD_SIZE, 
             if fits(hs, HEAD_LINES)[0]:
                 break
             headline = old_h
+        if not fits(hs, HEAD_LINES)[0]:        # still over two lines: cut words, never shrink (order 9 Dec 2026, guard 4;
+            full_h = headline                  # a three-line header pushed the picture off full width)
+            for cut in headline_cuts(full_h):
+                headline = cut
+                if fits(hs, HEAD_LINES)[0]:
+                    import softgate
+                    softgate.warn('headline', f'headline cut to two lines at the fixed {hs} px: «{full_h}» -> «{cut}»')
+                    break
+            else:
+                headline = full_h
     while FIXED_TYPE:                      # one fixed size (Mohammad, 4 Dec 2026): two lines, then three, at the same size;
         for n in (HEAD_LINES, HEAD_LINES + 1):   # only a headline over three lines falls through to the old ladder
             ok, f, lines = fits(hs, n)
@@ -610,6 +653,38 @@ def stills_clips(images, name, secs=3.0, push=0.03, focus=0.5, cutout=False, the
     return out
 
 
+WA_LATIN = re.compile(r'^\s*و\s+[A-Za-z0-9]')
+
+
+def wa_latin_rebreak(lines, fits):
+    """Visual lines re-broken so none opens on «و» followed by a Latin name (order 9 Dec 2026, Part 3 guard 4; the
+    Arkheron Reel's «و Pure Xbox»): words move down from the line before until the line opens on an Arabic word that is
+    not a lone «و», or the «و» chunk moves up when the line before has room. Lines that fit stay as they are."""
+    lines = list(lines)
+    def good(x):
+        x = x.strip().lstrip('«"“\u200f')
+        return bool(x) and _arabic(x[0]) and not WA_LATIN.match(x)
+    for i in range(1, len(lines)):
+        if not WA_LATIN.match(lines[i]):
+            continue
+        prev, cur = lines[i - 1].split(), lines[i].split()
+        done = False
+        for n in range(1, min(4, len(prev))):          # move the last n words of the line before down
+            a, b = ' '.join(prev[:-n]), ' '.join(prev[-n:] + cur)
+            if good(b) and good(a) and fits(a) and fits(b):
+                lines[i - 1], lines[i] = a, b
+                done = True
+                break
+        if done:
+            continue
+        for n in range(len(cur), 1, -1):                # or the «و Latin ...» chunk up to the line before (all of it
+            a, b = ' '.join(prev + cur[:n]), ' '.join(cur[n:])   # first: the two lines become one)
+            if fits(a) and (not b or good(b)):
+                lines[i - 1], lines[i] = a, b
+                break
+    return [x for x in lines if x.strip()]
+
+
 def line_layer(text, path, price=None, shade=False, top=False, size=70, step=96, lift=0, ink=None, skin=None, geometry=None):
     """One sentence, right-aligned; bottom line on SAFE_BOTTOM - 40, or
     under SAFE_TOP with top=True. `lift` raises a low line (the split template
@@ -635,6 +710,7 @@ def line_layer(text, path, price=None, shade=False, top=False, size=70, step=96,
                                   step=max(1, round(step * (size - 4) / size)), lift=lift, ink=ink, skin=skin,
                                   geometry=geometry)
             raise ValueError(f'line runs out of the safe zone: {x}')
+    lines = wa_latin_rebreak(lines, lambda s: tw(s) <= room)   # guard 4 (order 9 Dec 2026): no line opens on «و» + Latin
     cap = 2 if lift else 3                 # over a split strip a sentence is two visual lines at most (14 Oct 2026)
     if len(lines) > cap:
         _soft('line count', f'{len(lines)} lines; keep a sentence to {cap}' + (' over the strip' if lift else '') + f': {text}')
@@ -666,13 +742,13 @@ def line_layer(text, path, price=None, shade=False, top=False, size=70, step=96,
     im.save(path); return path
 
 
-def credit_layer(text, path, low=False, size=36, y=None, band=False):
+def credit_layer(text, path, low=False, size=36, y=None, band=False, min_size=None):
     """A small credit naming footage that is not of the story's subject itself,
     «لقطات من Fortnite» over a delayed game that has never been shown (Mohammad,
     13 Oct 2026, review priority 3). Right-aligned under the safe top, or just
     above the safe bottom when the story lines sit at the top."""
     for squeeze in (0, 24, 48, 96):            # the drawn pixels decide (23 Nov 2026): a miss takes the next ladder step
-        out = _credit_layer(text, path, low, size, y, band, room=W - R - L - squeeze)
+        out = _credit_layer(text, path, low, size, y, band, room=W - R - L - squeeze, min_size=min_size)
         if inside(_LAST_TYPE[0]):              # the type itself (its outline and band run a few px past it by design)
             return out
     raise ValueError(f'credit leaves x 96 to 910 at every step of the credit ladder: {text}')
@@ -681,7 +757,7 @@ def credit_layer(text, path, low=False, size=36, y=None, band=False):
 _LAST_TYPE = [None]                            # the last credit's type mask, for the pixel check
 
 
-def _credit_layer(text, path, low=False, size=36, y=None, band=False, room=None):
+def _credit_layer(text, path, low=False, size=36, y=None, band=False, room=None, min_size=None):
     room = W - R - L if room is None else room
     rows = [t for t in text.split('\n') if t.strip()] or [text]   # two lines when the server set it so (autofix,
     rtl_starts(rows, 'credit')                                      # adv-20261117-gates-fix-not-refuse B)
@@ -693,7 +769,7 @@ def _credit_layer(text, path, low=False, size=36, y=None, band=False, room=None)
         # type to creditfit.MIN_SIZE, and only then two lines. A credit already set on rows that fit keeps them when
         # no one-line form fits; nothing fitting stops the render as unreadable text.
         import creditfit
-        got = creditfit.fit(text, size, measure, room)
+        got = creditfit.fit(text, size, measure, room, **({'min_size': min_size} if min_size else {}))
         if got is None:
             if all(measure(r, size) <= room for r in rows):
                 got = {'rows': rows, 'size': size, 'step': 1}
@@ -745,7 +821,9 @@ HEAD_TWO = False                         # set by reel() for the hero layout: th
 PLATFORMS = []                           # chip labels for the first seconds (render_job sets them from the job, 4 Dec 2026)
 PLAT_SECS = 4.0                          # how long the platform chips stay in the body
 PLAT_PAD = 14                            # between the header and the chip row
-SHOW_FACT, SHOW_CREDIT = 40, 34          # key facts and credit sizes
+SHOW_FACT, SHOW_CREDIT = 40, 40          # key facts and credit sizes; the source line 40 px at least (order 9 Dec 2026
+SHOW_CREDIT_ROWS = [1]                   # Part 3, guard 6: no smaller; too long for one line, the footage credit
+                                         # moves to a second row and the bands make room for it)
 SHOW_CREDIT_Y = G.SAFE_BOTTOM - 6        # credit baseline, the lowest row
 SHOW_FACT_Y = SHOW_CREDIT_Y - 58         # key facts baseline, above the credit
 SHOW_GAP = 26                            # between a band's text and the picture
@@ -782,7 +860,8 @@ def showcase_box(head_end, facts, rows=2, fit='fit'):
     Studio options (not live until Mohammad picks): 'wide' takes the full frame width (1080x608) and pushes the bottom
     band down to the safe floor; 'tall' is a 4:3 box (a light centre crop of the 16:9 source) as large as fits."""
     size, step = SHOW_LINE
-    last = (SHOW_FACT_Y - SHOW_FACT if facts else SHOW_CREDIT_Y - SHOW_CREDIT) - 30
+    extra = (SHOW_CREDIT_ROWS[0] - 1) * int(SHOW_CREDIT * 1.3)   # a two-row source line grows upward (guard 6)
+    last = (SHOW_FACT_Y - SHOW_FACT if facts else SHOW_CREDIT_Y - SHOW_CREDIT) - 30 - extra
     band_top = last - step * (rows - 1) - size
     y0, y1 = head_end + SHOW_GAP, band_top - SHOW_GAP
     if fit == 'wide':
@@ -812,6 +891,25 @@ def showcase_box(head_end, facts, rows=2, fit='fit'):
         raise ValueError(f'showcase: the picture box would be {bw} px wide between the headline and the bottom band; '
                          'cut the headline to one line or drop the key facts')
     return (W - bw) // 2, y0 + (y1 - y0 - bh) // 2, bw, bh, (G.SAFE_BOTTOM - 40) - last
+
+
+def show_credit_rows(credits, source, date):
+    """How many rows the showcase credit row needs at SHOW_CREDIT px, never smaller (order 9 Dec 2026, guard 6): 1, or 2
+    when a source and footage credit only fits as two rows (the footage credit moves to the second)."""
+    import creditfit
+    probe = ImageDraw.Draw(Image.new('L', (W, 10)))
+    measure = lambda r, s: probe.textlength(r, font=A.F('Medium', s), **G.AR)
+    texts = [' '.join(str(c[2]).split()) for c in (credits or []) if len(c) > 2]
+    outlet = re.split('[،\n]', str(source or ''))[0].strip()
+    if outlet:
+        texts.append(f'{outlet}\u200f  ·  \u200f{A.arabic_date(date)}' if date else outlet)
+    n = 1
+    for tx in texts:
+        if measure(tx, SHOW_CREDIT) <= W - R - L:
+            continue
+        got = creditfit.fit(tx, SHOW_CREDIT, measure, W - R - L, min_size=SHOW_CREDIT)
+        n = max(n, len(got['rows']) if got else 2)
+    return min(n, 2)
 
 
 def facts_layer(items, path, y=SHOW_FACT_Y, size=SHOW_FACT):
@@ -1205,6 +1303,7 @@ def _ours(f):
     return f.startswith(('numbers/', 'showcards/'))   # showcards: our cards and plates in the 16:9 window (2 Dec 2026)
 
 
+STILL_FILL = {}     # file -> [x0, y0, x1, y1]: a still cropped to fill the 16:9 window (render_job.still_fill)
 MAX_ZOOM = 2.0      # most a shot may be enlarged to fill 9:16 (Mohammad, 12 Oct 2026: image quality;
                     # the letterboxed Street Fighter trailer went out enlarged 2.4x and looked soft)
 MIN_SRC_H = int(H / MAX_ZOOM)   # so a clip must keep 960 rows of picture once its bars are cut (was 700)
@@ -1804,7 +1903,9 @@ def montage(shots, out, lowres_ok=False, fast=False):
                 _soft('still zoom', f'{f}: a still enlarged {z:.1f}x to fill 9:16; find a larger image or name the copies checked in lowres_ok')
             args += ['-loop', '1', '-framerate', '30', '-t', str(d), '-i', C.U + f]
             if SHOWCASE:                           # the showcase: the still uncropped in the box, on the flat ground
-                fc.append(f"[{i}:v]{_show_pad('', '', _still_finish(f), fo if isinstance(fo, (int, float)) else None, d)},fps=30,settb=AVTB,setsar=1,format=yuv420p[v{i}]")
+                sf = STILL_FILL.get(f)             # order 9 Dec 2026, guard 2: a non-16:9 still fills the window
+                pre = (f"crop=iw*{sf[2] - sf[0]:.4f}:ih*{sf[3] - sf[1]:.4f}:iw*{sf[0]:.4f}:ih*{sf[1]:.4f}," if sf else '')
+                fc.append(f"[{i}:v]{_show_pad('', pre, _still_finish(f), fo if isinstance(fo, (int, float)) else None, d)},fps=30,settb=AVTB,setsar=1,format=yuv420p[v{i}]")
                 continue
             # Stills motion fix (Mohammad, 1 Dec 2026, after the Helldivers 2 Warbond Reel made him dizzy): a still never
             # pans and never reverses; one fixed crop at the focus (the middle of a (from, to) pair) and one slow push-in
@@ -2509,6 +2610,7 @@ def reel(shots, headline, label, lines, source, date, out, theme='stylized', sou
         if lines and isinstance(lines[0], str):
             lines = spread(lines, SHOW_FIRST if show else head_secs + 0.1, end)
         global SHOWCASE, FIXED_TYPE
+        SHOW_CREDIT_ROWS[0] = 1
         FIXED_TYPE = bool(show and showcase_rows >= 3)   # the new layout's header is locked (4 Dec 2026)
         global HEAD_TWO
         HEAD_TWO = bool(FIXED_TYPE and showcase_fit in ('hero', 'full'))
@@ -2517,13 +2619,20 @@ def reel(shots, headline, label, lines, source, date, out, theme='stylized', sou
                 raise ValueError('showcase: the bottom band carries the story lines; a Reel with no lines would leave it empty')
             head_layer(headline, label, f'{tmp}/probe.png', source, date, country, hs=head_size, hst=head_size + 20,
                        theme=theme, meta_path=f'{tmp}/probe-meta.png', skin=skin)
+            SHOW_CREDIT_ROWS[0] = show_credit_rows(credits, source, date)   # guard 6: room for a two-row source line
+            if SHOW_CREDIT_ROWS[0] > 1:
+                print('showcase: the source line takes two rows at 40 px; the footage credit on the second', flush=True)
+                if strip:
+                    print('showcase: the fact row left out for the two-row source line', flush=True)
+                    strip = None
             import platchips as PCH            # the platform chips' row under the header (Mohammad, 4 Dec 2026)
             plats = list(PLATFORMS) if PLATFORMS and PCH.fits(PLATFORMS, W - L - R) else []
             got = None
             if showcase_fit == 'full':            # the fixed layout (Mohammad, 7 Dec 2026): the picture keeps full width;
                 FULL_ROWS[0] = FULL_TEXT_ROWS      # the text gives way instead, in order: two story rows, the chips to the
                 chip_opts = [plats, plats[:4], []] if len(plats) > 4 else [plats, []]   # cover, then the fact row
-                for rows_, facts_ in ((FULL_TEXT_ROWS, True), (SHOW_TEXT_ROWS, True), (SHOW_TEXT_ROWS, False)):
+                for rows_, facts_ in ((FULL_TEXT_ROWS, True), (SHOW_TEXT_ROWS, True), (SHOW_TEXT_ROWS, False),
+                                      (1, False)):   # guard 1 (order 9 Dec 2026): one story row before the picture shrinks
                     FULL_ROWS[0] = rows_
                     for opt in chip_opts:
                         try:
@@ -2542,6 +2651,22 @@ def reel(shots, headline, label, lines, source, date, out, theme='stylized', sou
                         break
                     if got:
                         break
+                if not got:                       # guard 1: a 16:9 picture is never inset with margins (GTA VI Samsung,
+                    global HERO_GAP               # 9 Dec 2026): the gaps tighten and the box keeps the full frame width
+                    gap0, HERO_GAP = HERO_GAP, 4
+                    FULL_ROWS[0] = 1
+                    try:
+                        got = showcase_box(HEAD_GEOM['end'], False, rows=showcase_rows, fit='full')
+                        plats, strip = [], None
+                        print('showcase: tight bands, one story row, no chips or fact row: the picture keeps full width', flush=True)
+                    except ValueError:
+                        bh_ = W * 9 // 16 // 2 * 2   # last resort: full width straight under the header
+                        got = (0, HEAD_GEOM['end'] + 4, W, bh_, (G.SAFE_BOTTOM - 40) - (SHOW_CREDIT_Y - SHOW_CREDIT - 30))
+                        plats, strip = [], None
+                        import softgate
+                        softgate.warn('showcase', 'full-width picture placed under the header with no gap; check the strip')
+                    finally:
+                        HERO_GAP = gap0
             elif showcase_fit == 'hero':           # the hero box first with every chip option (5 Dec 2026): the body's
                 for opt in ([plats, plats[:4], []] if len(plats) > 4 else [plats, []]):   # chips go before the
                     try:                           # picture shrinks to the old window (the cover keeps the chips)
@@ -2661,10 +2786,11 @@ def reel(shots, headline, label, lines, source, date, out, theme='stylized', sou
         for cr in (credits or []):           # (first, last, text) or (first, last, text, opts): slip jobs carry opts (18 Nov 2026)
             a_s, b_s, text = cr[0], cr[1], cr[2]
             a0, z0 = starts[a_s], (starts[b_s + 1] if b_s + 1 < len(starts) else end)
-            row.append((a0, z0, credit_layer(' '.join(str(text).split()), f'{tmp}/sc{k}.png', size=SHOW_CREDIT, y=SHOW_CREDIT_Y))); k += 1   # one row, the lowest
+            row.append((a0, z0, credit_layer(' '.join(str(text).split()), f'{tmp}/sc{k}.png', size=SHOW_CREDIT, y=SHOW_CREDIT_Y,
+                                             low=True, min_size=SHOW_CREDIT))); k += 1   # the lowest row; a second row grows up
         outlet = re.split('[،\n]', str(source))[0].strip()          # the outlet only (20 Nov 2026)
         meta = credit_layer(f'{outlet}\u200f  ·  \u200f{A.arabic_date(date)}', f'{tmp}/smeta.png', size=SHOW_CREDIT,
-                            y=SHOW_CREDIT_Y)
+                            y=SHOW_CREDIT_Y, low=True, min_size=SHOW_CREDIT)
         t0 = 0.0
         for a0, z0, _ in sorted(row):
             if a0 - t0 > 0.05:

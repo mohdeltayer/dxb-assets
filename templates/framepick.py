@@ -610,6 +610,27 @@ def recent_covers(game, days=14):
     return out
 
 
+def recent_covers_all(days=1, skip_game=None):
+    """Cover art any Reel used in the last `days` days, whatever its game (order 9 Dec 2026 Part 3, guard 3): the same
+    art is not on two covers within 24 hours. Entries carry their game key as "game"."""
+    now = time.time()
+    skip = game_key(skip_game) if skip_game else None
+    out = []
+    for k, picks in load().items():
+        if k == skip:
+            continue
+        for p in picks:
+            if p.get('kind') != 'cover':
+                continue
+            try:
+                t = time.mktime(time.strptime(p.get('at', ''), '%Y-%m-%d'))
+            except (TypeError, ValueError):
+                continue
+            if now - t <= days * 86400 + 86400:      # dates are days: yesterday's and today's covers count
+                out.append(dict(p, game=k))
+    return out
+
+
 def merge(path):
     """Fold a render's picks ($RUNNER_TEMP/art-picks.json, one per line) into the art file, after the workflow's reset
     to the latest main, so parallel renders never overwrite each other's picks."""

@@ -1027,6 +1027,7 @@ def check(job, collect=None):
         errs = RS.check_job(job)
         if errs:
             raise SystemExit('render_job: review scores: ' + '; '.join(errs))
+    reel.STILL_FILL = job.get('still_fill') or {}
     reel.CLEAN_MAP = job.get('clean_map')       # pre-render map (templates/prerender.py); None changes nothing
     keep = reel.X
     if job.get('cut'):
@@ -1089,6 +1090,7 @@ def _check_all(job, errs):
         import reviewscores as RS
         for e in RS.check_job(job) or []:
             (SG_.warn('review scores', e) if SG_.soft(job) else errs.append('review scores: ' + e))
+    reel.STILL_FILL = job.get("still_fill") or {}
     reel.CLEAN_MAP = job.get('clean_map')
     keep = reel.X
     if job.get('cut'):
@@ -1670,6 +1672,123 @@ def hero_crop(job):
     job.pop('_cat_crop', None)
     print(f'render_job: hero crop: {len(shots) - full} shot(s) cropped around the subject, {full} at full-width 16:9'
           + (': ' + '; '.join(out[:6]) if out else ''), flush=True)
+
+
+WHOLE_KINDS = ('card', 'stats', 'page', 'screenshot', 'chart', 'logo', 'document')
+STILL_FILL_ZOOM = 1.5          # the most a still may be enlarged into the window (Two fast steps, 8 Dec 2026)
+
+
+def still_fill(job):
+    """A still that is not 16:9 fills the 16:9 window, cropped around its subject (Mohammad's order, 9 Dec 2026, Part 3
+    guard 2), when nothing important is cut: the faces and figures the detector finds stay whole inside the crop, and the
+    crop is not enlarged past STILL_FILL_ZOOM. A still whose whole image is the point stays whole as today: our own cards,
+    a footage item with "whole": true or a kind in WHOLE_KINDS (a stats card, a page screenshot), and box art.
+    Writes job["still_fill"] {file: [x0, y0, x1, y1]} (fractions of the image) for reel; never a refusal."""
+    from PIL import Image
+    import framepick as FP
+    reel.STILL_FILL = job.get('still_fill') or {}
+    if job.get('layout') != 'showcase' or job.get('still_fill'):
+        return
+    out = {}
+    aim = 16 / 9
+    for it in job.get('footage') or []:
+        f = str(it.get('file') or '')
+        if not f.lower().endswith(('.jpg', '.jpeg', '.png', '.webp')) or not os.path.exists(C.U + f):
+            continue
+        if it.get('whole') or str(it.get('kind') or '') in WHOLE_KINDS or reel._ours(f) or f.startswith('cards/'):
+            continue
+        try:
+            w, h = Image.open(C.U + f).size
+        except Exception:                       # noqa: BLE001
+            continue
+        r = w / h
+        if abs(r - aim) / aim < 0.04:
+            continue                            # already 16:9
+        if r < aim:                             # taller than the window: keep the width, choose the rows
+            cw, ch = 1.0, (w / aim) / h
+        else:                                   # wider: keep the height, choose the columns
+            cw, ch = (h * aim) / w, 1.0
+        if 1080 / (cw * w) > STILL_FILL_ZOOM:
+            print(f'render_job: still fill: {f} stays whole (the crop would be enlarged {1080 / (cw * w):.1f}x)', flush=True)
+            continue
+        det = FP.detect([C.U + f])[0]
+        subj = [tuple(b[:4]) for b in det.get('boxes') or [] if b[3] - b[1] >= 0.15] + FP._heads(det, (0, 0, 1, 1))
+        heads = FP._heads(det, (0, 0, 1, 1))
+        if subj:
+            x0 = min(b[0] for b in subj); y0 = min(b[1] for b in subj)
+            x1 = max(b[2] for b in subj); y1 = max(b[3] for b in subj)
+        else:
+            x0, y0, x1, y1 = 0.3, 0.25, 0.7, 0.65
+        if x1 - x0 > cw + 0.01 or y1 - y0 > ch + 0.01:
+            # the subject does not fit: keep the heads whole at least, else the still stays whole
+            if heads:
+                x0 = min(b[0] for b in heads); y0 = min(b[1] for b in heads)
+                x1 = max(b[2] for b in heads); y1 = max(b[3] for b in heads)
+            if not heads or x1 - x0 > cw or y1 - y0 > ch:
+                print(f'render_job: still fill: {f} stays whole (its subject would be cut)', flush=True)
+                continue
+        cy = (y0 + y1) / 2 if r < aim else 0.5
+        cx = (x0 + x1) / 2 if r >= aim else 0.5
+        if heads and r < aim:                   # a face sits in the upper part of the window, not its middle
+            cy = min(cy, (min(b[1] for b in heads) + ch * 0.38))
+        ox = min(max(cx - cw / 2, 0.0), 1.0 - cw)
+        oy = min(max(cy - ch / 2, 0.0), 1.0 - ch)
+        out[f] = [round(ox, 4), round(oy, 4), round(ox + cw, 4), round(oy + ch, 4)]
+        print(f'render_job: still fill: {f} ({w}x{h}) cropped to the window at {out[f]}', flush=True)
+    if out:
+        job['still_fill'] = out
+    reel.STILL_FILL = out
+
+
+SLATE_WHY = ('a publisher slate', 'source text', 'black', 'too dark', 'title card', 'fade')
+
+
+def clean_open(job):
+    """The first body frame is never a trailer logo slate, title card, fade or black (Mohammad's order, 9 Dec 2026,
+    Part 3 guard 5). Shot 0's start steps forward 0.4 s at a time (up to 4 s, keeping 1.5 s of the shot) to the first
+    clean frame; the trailer sound moves with it when the track starts on the same file at the shot's old start, so
+    picture and sound begin together. Autofix only: no clean frame within reach leaves the shot as it is."""
+    import tempfile
+    import framepick as FP
+    shots = job.get('shots') or []
+    if not shots or not isinstance(shots[0], list) or len(shots[0]) < 3 or not isinstance(shots[0][1], (int, float)):
+        return
+    f, st, d = shots[0][0], float(shots[0][1]), float(shots[0][2])
+    if not str(f).lower().endswith(VIDEO_EXT) or not os.path.exists(C.U + f):
+        return
+    dur = _video_dur(f)
+    tmp = tempfile.mkdtemp(prefix='cleanopen-')
+    px = os.path.join(C.U, 'scanproxy', f)
+    src = px if os.path.isfile(px) and not os.path.islink(px) else C.U + f
+    try:
+        new, why0 = None, None
+        for k in range(11):
+            t = st + 0.4 * k
+            if k and (0.4 * k > min(4.0, d - 1.5) or t + d > dur - 0.1):
+                break
+            p = FP.video_frame(src, t + 0.05, os.path.join(tmp, f'o{k}.png'), width=1280)
+            if not p:
+                return
+            v = FP.judge(p, strict=True)
+            bad = [w for w in v['why'] if w.startswith(SLATE_WHY)]
+            if not bad:
+                new = t
+                break
+            why0 = why0 or '; '.join(bad)
+        if new is None or new == st:
+            if why0:
+                print(f'render_job: clean opening: no clean frame within 4 s of {st:.2f} s ({why0}); shot 0 stays',
+                      flush=True)
+            return
+        shots[0][1] = round(new, 2)
+        tr = job.get('track')
+        if isinstance(tr, list) and len(tr) > 1 and tr[0] == f and isinstance(tr[1], (int, float)) \
+                and abs(float(tr[1]) - st) < 0.3:
+            tr[1] = round(new, 2)
+        print(f'render_job: clean opening: shot 0 moved {st:.2f} -> {new:.2f} s past {why0}; the sound starts with it',
+              flush=True)
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
 
 
 def frame_pick(job):
@@ -3303,6 +3422,9 @@ def run(job, draft=False):
         SG_.guarded('hook', hook_pick, job)     # story first, then a new cover (Mohammad, 23 Nov 2026)
         track_from_first_shot(job)
     SG_.guarded('shot rules', shot_rules, job)   # shot matches line, nothing intimate beyond a kiss (27 Nov 2026)
+    SG_.guarded('still fill', still_fill, job)   # stills fill the 16:9 window around their subject (9 Dec 2026)
+    if not draft and not VM and job.get('kind') not in ('breaking',):
+        SG_.guarded('clean opening', clean_open, job)   # never a slate first, picture and sound together (9 Dec 2026)
     if SG_.soft(job) and job.get('kind') not in ('breaking', 'famitsu'):
         SG_.guarded('line shade', auto_shade, job)   # a line over bright footage gets the soft shade (21 Nov, item 5)
     if os.environ.get('RUNNER_TEMP') and job.get('kind') not in ('breaking', 'famitsu'):
