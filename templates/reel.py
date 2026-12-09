@@ -770,6 +770,12 @@ def _credit_layer(text, path, low=False, size=36, y=None, band=False, room=None,
         # no one-line form fits; nothing fitting stops the render as unreadable text.
         import creditfit
         got = creditfit.fit(text, size, measure, room, **({'min_size': min_size} if min_size else {}))
+        if got is None and min_size:          # the 40 px floor (order 9 Dec 2026, guard 6) is a fix, never a stop:
+            got = creditfit.fit(text, size, measure, room)   # a credit too long for it takes the ladder's own floor
+            if got:
+                import softgate
+                softgate.warn('credit', f"credit under {min_size} px: no form fits at {min_size} px, "
+                                        f"{got['size']} px used: {text}")
         if got is None:
             if all(measure(r, size) <= room for r in rows):
                 got = {'rows': rows, 'size': size, 'step': 1}
