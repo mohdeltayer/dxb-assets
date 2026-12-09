@@ -1,10 +1,49 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-09T16:30:05Z",
- "seq": 1488,
+ "generated_at": "2026-12-09T16:35:23Z",
+ "seq": 1489,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 36980,
+   "source": "PlayStation Blog",
+   "source_kind": "official",
+   "title": "PlayStation Plus Game Catalog for December: Astro Bot, Mass Effect Legendary Edition, Dynasty Warriors: Origins and more",
+   "url": "https://blog.playstation.com/2026/12/09/playstation-plus-game-catalog-for-december-astro-bot-mass-effect-legendary-edition-dynasty-warriors-origins-and-more/",
+   "published": "2026-12-09T16:30Z",
+   "first_seen": "2026-12-09T16:35:15Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://blog.playstation.com/tachyon/2026/12/4a982bfbdf936406e63590b72d1091563c3872f2.jpeg?fit=1024%2C1024"
+    },
+    {
+     "type": "image",
+     "url": "https://blog.playstation.com/tachyon/2026/12/4a982bfbdf936406e63590b72d1091563c3872f2.jpeg"
+    },
+    {
+     "type": "image",
+     "url": "https://blog.playstation.com/tachyon/2026/12/05c94a35e582d37ba6ed5598ee2649e7e014b6d6.jpg?fit=1024%2C1024"
+    },
+    {
+     "type": "image",
+     "url": "https://blog.playstation.com/tachyon/2026/12/05c94a35e582d37ba6ed5598ee2649e7e014b6d6.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://blog.playstation.com/tachyon/2026/12/dcdbe44eb034de4f8ef0064e5fb9ae046d7b427d.jpeg?fit=1024%2C1024"
+    },
+    {
+     "type": "image",
+     "url": "https://blog.playstation.com/tachyon/2026/12/dcdbe44eb034de4f8ef0064e5fb9ae046d7b427d.jpeg"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1489
+  }
+ ],
+ "recent": [
   {
    "id": 36979,
    "source": "PlayStation (YouTube)",
@@ -25,9 +64,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1488
-  }
- ],
- "recent": [
+  },
   {
    "id": 36978,
    "source": "PlayStation (YouTube)",
@@ -980,9 +1017,9 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-09T16:30:04Z",
+  "last_poll_at": "2026-12-09T16:35:15Z",
   "sources_enabled": 112,
-  "sources_ok": 112,
+  "sources_ok": 111,
   "sources_failing": 0,
   "failed": []
  }
