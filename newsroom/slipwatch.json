@@ -297,11 +297,11 @@
   "missing": []
  },
  "2026-12-09-stranger-than-heaven-final-story-trailer-dec-17-show-sega": {
-  "sha": "a6563f5cda596e951408c81f920c7772e7d3f575",
+  "sha": "47421dfd0a199804751b3cc4f35b55d61bc4c85d",
   "first_seen": "2026-12-09T02:12:24Z",
   "state": "missing",
   "missing": [
-   "grammar_review missing: run the arabic-grammar-review stage on headline, spoken (the lines are cut from it), credit, instagram, x and threads, apply every required edit to the slip, then python3 templates/slip.py grammar-stamp <slip> --by <reviewer> [--edits n]"
+   "publer gate: no PUBLER_POST_KEY on the server; run publercheck.py gate 2026-12-09-stranger-than-heaven-final-story-trailer-dec-17-show-sega --stage build"
   ]
  },
  "2026-12-08-nickelodeon-cozy-adventures-announced-steam": {
@@ -312,10 +312,18 @@
   "missing": []
  },
  "2026-12-09-pokemon-pokopia-update-3-0-0-expansion-pass-2": {
-  "sha": "3e0bdcd9a7944225cd55ea077162c65d47def061",
+  "sha": "0015aae0858b357306b3f1156d7835b1e3bb5b6e",
   "first_seen": "2026-12-09T03:22:22Z",
   "state": "dispatched",
-  "missing": [],
-  "dispatched_at": "2026-12-09T03:27:28Z"
+  "dispatched_at": "2026-12-09T04:12:25Z",
+  "missing": []
+ },
+ "2026-12-09-sbox-free-to-play-dec-15-borealis-renderer-facepunch": {
+  "sha": "73fd8bcaf560e90c7254bd93b02a84667f8a78c5",
+  "first_seen": "2026-12-09T04:12:25Z",
+  "state": "missing",
+  "missing": [
+   "publer gate: no PUBLER_POST_KEY on the server; run publercheck.py gate 2026-12-09-sbox-free-to-play-dec-15-borealis-renderer-facepunch --stage build"
+  ]
  }
 }
