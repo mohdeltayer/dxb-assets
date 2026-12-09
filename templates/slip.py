@@ -464,6 +464,75 @@ def pick_footage(cands, index=None):
     return ok[0]
 
 
+def _switch(name, default=True):
+    """A switch in ops/cadence.json; missing means the default."""
+    try:
+        v = json.load(open(os.path.join(ROOT, 'ops', 'cadence.json'), encoding='utf-8')).get(name)
+    except (OSError, ValueError, NameError):
+        try:
+            v = json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'ops',
+                                            'cadence.json'), encoding='utf-8')).get(name)
+        except (OSError, ValueError):
+            return default
+    return default if v is None else bool(v)
+
+
+def stills_fallback(slip, name, n=5):
+    """Order of 10 Dec 2026, item 12 (switch "slip_stills_fallback"): when the footage source has no decode-clean
+    official video (Twin Peaks, Ananta), the slip builds on the source's official stills instead of failing. Steam: the
+    app's library hero (as key art) and its screenshots; a store or IGN page: its og:image. [] when nothing is found."""
+    import urllib.request
+    src = str(slip.get('footage') or '').strip()
+    ua = {'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) Chrome/124 Safari/537.36'}
+    def get(u, t=30):
+        with urllib.request.urlopen(urllib.request.Request(u, headers=ua), timeout=t) as r:
+            return r.read()
+    out = []
+    m = re.fullmatch(r'steam:(\d+)', src) or re.search(r'store\.steampowered\.com/app/(\d+)', src)
+    try:
+        if m:
+            app = m.group(1)
+            d = json.loads(get(f'https://store.steampowered.com/api/appdetails?appids={app}'))[app].get('data') or {}
+            hero = f'https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/{app}/library_hero.jpg'
+            try:
+                get(hero, 15)
+                out.append({'file': f'{name}-keyart.jpg', 'url': hero, 'kind': 'keyart', 'subject': True})
+            except Exception:                       # noqa: BLE001  no hero art on this app
+                pass
+            for i, sc in enumerate((d.get('screenshots') or [])[:n]):
+                out.append({'file': f'{name}-still-{i + 1}.jpg', 'url': sc['path_full'].split('?')[0]})
+        elif src.startswith('https://'):
+            html = get(src).decode('utf-8', 'replace')
+            og = re.search(r'<meta[^>]+property=["\']og:image["\'][^>]+content=["\']([^"\']+)', html)
+            if og:
+                out.append({'file': f'{name}-keyart' + (os.path.splitext(og.group(1).split('?')[0])[1] or '.jpg'),
+                            'url': og.group(1), 'kind': 'keyart', 'subject': True})
+    except Exception:                               # noqa: BLE001  nothing found is the caller's failure, as before
+        return []
+    return out
+
+
+def stills_job(job, foot, stills):
+    """The job's footage shots moved onto the stills, in turn, the same shot count and lengths, so the lines keep
+    their spans; our bed under them."""
+    files = [x['file'] for x in stills]
+    k = 0
+    for sh in job.get('shots') or []:
+        if sh and sh[0] == foot['file']:
+            sh[0] = files[k % len(files)]
+            sh[1] = None
+            while len(sh) < 4:
+                sh.append(None)
+            sh[3] = 0.5
+            k += 1
+    job['footage'] = [x for x in (job.get('footage') or []) if x.get('file') != foot['file']] + stills
+    job['track'] = 'bed'
+    job['bed_reason'] = 'stills only: the footage source has no decode-clean official video'
+    job['stills_reason'] = {'why': 'no_footage', 'tried': [str(job.get('footage_source') or '')]}
+    job.pop('sfx_ok', None)
+    return job
+
+
 def theme_for(slip):
     if slip.get('theme'):
         return slip['theme']
@@ -1077,6 +1146,7 @@ def build(slip, lane='live', resolve=True, root=ROOT, now=None):
     if tp:
         res['problems'].append(tp)
         return res
+    stills = None
     if resolve:
         try:
             import footage as FT
@@ -1092,16 +1162,21 @@ def build(slip, lane='live', resolve=True, root=ROOT, now=None):
         try:
             c = pick_footage(cands, pick)
         except ValueError as e:
-            res['problems'].append(f'footage: {e} ({slip["footage"]}; {r.get("error") or str(len(cands)) + " found"})')
-            return res
+            stills = stills_fallback(slip, name) if _switch('slip_stills_fallback') and 'no decode-clean' in str(e) else []
+            if not stills:
+                res['problems'].append(f'footage: {e} ({slip["footage"]}; {r.get("error") or str(len(cands)) + " found"})')
+                return res
+            res['flags'].append(f'footage: {e} ({slip["footage"]}); built on {len(stills)} official stills instead '
+                                f'(order of 10 Dec 2026, item 12)')
+            c = {'job': dict(stills[0]), 'name': 'stills'}
         foot = dict(c['job'])
-        tf = trailer_footage_problem(slip, c)
+        tf = None if stills else trailer_footage_problem(slip, c)
         if tf:
             res['problems'].append(tf)
             return res
         # the resolver's other clean videos ride along: autoshots takes from them once the first runs out of clean
         # stretches (Black Mesa, 17 Nov: 15 shots asked of a trailer with 15 clean stretches)
-        spare = [dict(x['job']) for x in cands if x is not c and x.get('job') and x.get('decode_clean') is not False]
+        spare = [] if stills else [dict(x['job']) for x in cands if x is not c and x.get('job') and x.get('decode_clean') is not False]
         res['footage'] = {k: c.get(k) for k in ('name', 'width', 'height', 'fps', 'mbps', 'rows', 'duration', 'decode_clean')}
         if c.get('mbps') and c.get('height') and c['height'] < 1080:
             res['flags'].append(f'footage {c["width"]}x{c["height"]}: under 1080p, the quality gate may ask for the showcase layout')
@@ -1122,6 +1197,8 @@ def build(slip, lane='live', resolve=True, root=ROOT, now=None):
         except Exception as e:                    # noqa: BLE001  the Reel still builds, without the totals card
             res['flags'].append(f'review totals not read: {type(e).__name__}: {e}')
     job = job_from(slip, foot, lane, spare=spare)
+    if resolve and stills:
+        job = stills_job(job, foot, stills)
     import textrules as TR
     job, fixed = TR.fix(job)                        # the same mechanical fixes the render applies (glued prefix, signs)
     if fixed:
