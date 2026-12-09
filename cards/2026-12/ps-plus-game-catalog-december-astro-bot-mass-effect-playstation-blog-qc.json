@@ -1,0 +1,77 @@
+{
+ "name": "ps-plus-game-catalog-december-astro-bot-mass-effect-playstation-blog",
+ "out": "cards/2026-12/ps-plus-game-catalog-december-astro-bot-mass-effect-playstation-blog-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "game footage",
+   "detail": "no official footage found for PS Plus, Dynasty Warriors: Origins, Extra, Premium, Ratchet & Clank: those blocks keep the story's footage"
+  },
+  {
+   "stage": "pace",
+   "detail": "pace: nothing changes for 4.4 s at 14.7 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
+  },
+  {
+   "stage": "credit",
+   "detail": "credit ladder step 2 (Latin names only): «مدونة بلايستيشن (PlayStation Blog)‏  ·  ‏15 ديسمبر 2026» -> «المصدر: PlayStation Blog · 15 ديسمبر 2026» at 40 px"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 6,
+   "step": "a",
+   "why": "mass-effect-legendary-edition-accolades-trailer.mp4 at 15.34 s: moved off a repeated moment (respread)"
+  },
+  {
+   "kind": "picture",
+   "slot": 10,
+   "step": "frames",
+   "why": "moved to ps-plus-game-catalog-december-astro-bot-mass-effect-playstat-ps-1.mp4 at 2.61 s (face cut by the edge)"
+  },
+  {
+   "kind": "text",
+   "slot": "reel",
+   "step": "a",
+   "why": "soft shade under line group(s) [0, 3]: bright footage behind them"
+  }
+ ],
+ "job_to_pass_min": 8.3,
+ "at": "2026-12-09T19:44:05Z",
+ "findings": [],
+ "notes": [
+  "length 26.6 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "pace: nothing changes for 4.4 s at 14.7 (change every 4 s)",
+  "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
+  "render_job: lifeless: {\"score\": 11.6, \"still_share\": 0.083, \"longest_still\": 0.9, \"cuts_per_10s\": 1.81, \"held_under_text\": 0.0, \"secs\": 27.6, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+ ],
+ "autofixed": [],
+ "job_sha": "16a072b120cd1dfb1f0a7cd60789dba8dd2296ae",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 720,
+  "max_zoom": 2.67,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/ps-plus-game-catalog-december-astro-bot-mass-effect-playstation-blog-look-1.jpg",
+  "cards/2026-12/ps-plus-game-catalog-december-astro-bot-mass-effect-playstation-blog-look-2.jpg",
+  "cards/2026-12/ps-plus-game-catalog-december-astro-bot-mass-effect-playstation-blog-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:launch (the Astro Bot store trailer copy has no audio stream; list of several games)",
+ "shot_read": null,
+ "job_path": "jobs/done/ps-plus-game-catalog-december-astro-bot-mass-effect-playstation-blog.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.15,
+  "fetch": 0.34,
+  "shots": 0.55,
+  "checks": 1.87,
+  "render": 3.62,
+  "after": 1.1,
+  "job": 7.48
+ }
+}
