@@ -185,12 +185,19 @@ def candidates(now, times=None):
     return latest
 
 
+def PC_STATES():
+    """The submission states that mean "already in Publer" (order of 10 Dec 2026, item 11: a corrected version replaces
+    an earlier one that was never published; duplicate only when the earlier one is live or scheduled)."""
+    import publercheck as PC
+    return PC._counted_states()
+
+
 def prior(story, ledger, subs, now):
     """What the logs know of this story in Publer: None; ('posted', at); ('scheduled', earliest slot) when every submit
     of it is still in the future (rule 3: a newer version replaces it); ('unknown', None) for an intent with no slot."""
     slots, pub, bare = [], False, False
     for r in subs:
-        if r.get('story') != story or r.get('state') not in ('intent', 'scheduled', 'published'):
+        if r.get('story') != story or r.get('state') not in PC_STATES():   # item 11, 10 Dec 2026
             continue
         pub = pub or r.get('state') == 'published'
         sl = t(r.get('slot'))
@@ -199,7 +206,7 @@ def prior(story, ledger, subs, now):
         else:
             bare = True
     for r in ledger:
-        if r.get('story') == story and r.get('state') in ('scheduled', 'ready') and t(r.get('slot')):
+        if r.get('story') == story and r.get('state') in (('scheduled',) if 'intent' not in PC_STATES() else ('scheduled', 'ready')) and t(r.get('slot')):
             slots.append(t(r['slot']))
     if not slots and not pub and not bare:
         return None

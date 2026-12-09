@@ -21,5 +21,7 @@
  "slip_autoexpire": true,
  "slip_autoexpire_note": "10 Dec 2026 (Mohammad, item 10): slips past 24 h from the first report with no update.new are dropped (reason old) by slipwatch; false turns it off",
  "slip_stills_fallback": true,
- "slip_stills_fallback_note": "10 Dec 2026 (Mohammad, item 12): a slip whose footage source has no decode-clean official video builds on official stills (Steam hero and screenshots, or the page og:image); false restores the failure"
+ "slip_stills_fallback_note": "10 Dec 2026 (Mohammad, item 12): a slip whose footage source has no decode-clean official video builds on official stills (Steam hero and screenshots, or the page og:image); false restores the failure",
+ "corrected_versions": true,
+ "corrected_versions_note": "10 Dec 2026 (Mohammad, item 11): only posts live or scheduled in Publer make a duplicate; an intent or a ready Reel never posted does not block a corrected version; false restores the old rule"
 }

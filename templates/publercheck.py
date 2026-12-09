@@ -183,6 +183,14 @@ def verdict(story_id, job, game, text, posts, version=None, update=None):
                        'version replaces it at the same time (rule 3)')
 
 
+def _counted_states():
+    try:
+        on = json.load(open(os.path.join(REPO, 'ops', 'cadence.json'), encoding='utf-8')).get('corrected_versions', True)
+    except (OSError, ValueError):
+        on = True
+    return ('scheduled', 'published') if on else ('intent', 'scheduled', 'published')
+
+
 # ---------------------------------------------------------------------------------------------- local logs (no Publer)
 def from_logs(now=None, hours=WINDOW_H):
     """Posts as the repository knows them (submissions, published, story files), for the slip lane, which has no Publer
@@ -205,7 +213,9 @@ def from_logs(now=None, hours=WINDOW_H):
             except ValueError:
                 continue
             sid = r.get('story')
-            if not sid or sid in seen or r.get('state', 'published') not in ('intent', 'scheduled', 'published'):
+            # order of 10 Dec 2026, item 11 (switch "corrected_versions"): only what is live or scheduled in Publer
+            # counts; an intent (written before a submit that may never have reached Publer) does not
+            if not sid or sid in seen or r.get('state', 'published') not in _counted_states():
                 continue
             at = t(r.get('slot') or r.get('at'))
             if not at or now - at > dt.timedelta(hours=hours):
