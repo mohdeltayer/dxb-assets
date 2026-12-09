@@ -4429,3 +4429,13 @@ frame with the sound moved with it, a 40 px source line with the credit on a sec
 order-part3-guards, replayed on the last 10 done jobs plus the two cases before merge (render-replay). Rules in CLAUDE.md
 and STYLE.md under the same heading. Freeze (Part 5) from Thu 10 Dec 18:00 Dubai to Sat 12 Dec 12:00 Dubai: if the replay
 is not clean before then, the merge waits until Saturday 12:00.
+
+## Production 2 writes the slip only; the server stamps, gates and builds (Mohammad via advisor, 9 Dec 2026)
+Finding (advisor, after Production 2's status check, 9 Dec): Production 2 runs hourly and writes slips, but the
+permission classifier denies its grammar-stamp step in unattended runs, so the server refused every slip; it never wrote
+the gate row or dispatched slip.yml, believing the server did; four of the day's five slips lacked first_report_at (its
+first_report said «11:11 UTC» and «~15:00 UTC», which the 7 Dec fill did not read); Publer had 0 scheduled posts. Fix,
+allowed under the freeze because it was stopping posts: the server grammar stage, the server build gate on the logs, the
+fill reading UTC times and a bare date, the "p2" label, and the one-line instruction on the board. First built after the
+fix: Injustice 3 (leak), PIF/EA (report), Fallout Shelter: The Experiment (official). KotOR and Crusader Kings III were
+over 24 hours from their first report and stay dropped. Rules in CLAUDE.md and STYLE.md under the same heading.

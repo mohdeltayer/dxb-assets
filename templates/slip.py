@@ -128,6 +128,31 @@ def grammar_fix(slip):
     return s, notes
 
 
+def server_grammar(slip):
+    """The grammar stage on the server (Mohammad, 9 Dec 2026: Production 2's unattended runs could not stamp, so the
+    server refused every slip). A slip with no grammar_review gets the stage here, never a refusal: with
+    ANTHROPIC_API_KEY on the runner, the model review under the arabic-grammar-review rules (templates/servergrammar.py),
+    its required edits applied; without it, the mechanical house pass (autofix: Latin-first lines, digits, dashes,
+    hashtags) and a stamp by "server-mechanical" with a note that the model review did not run. Returns (slip, notes)."""
+    g = slip.get('grammar_review')
+    if isinstance(g, dict) and (g.get('texts_sha') or g.get('fields')):
+        return slip, []
+    import copy
+    s, notes = copy.deepcopy(slip), []
+    try:
+        import servergrammar as SGR
+        s, edits, by, why = SGR.review(s)
+    except Exception as e:                      # noqa: BLE001  never a stop
+        edits, by, why = 0, 'server-mechanical', f'model review failed: {type(e).__name__}: {str(e)[:120]}'
+    if by == 'server-mechanical':
+        s, fixed = autofix(s)
+        edits += len(fixed)
+    s = grammar_stamp(s, by=by, edits=edits)
+    s['grammar_review']['note'] = why
+    notes.append(f'grammar: stamped on the server by {by} ({edits} edit(s)); {why}')
+    return s, notes
+
+
 def grammar_problem(slip):
     """None when the slip carries a grammar review, else the refusal. A review that no longer matches a changed line is
     not a refusal any more (grammar_fix sets the reviewed wording back; 6 Dec 2026)."""
@@ -466,7 +491,17 @@ def story_file(slip, footage_note):
         'texts': dict({'instagram': slip['instagram'], 'x': slip['x'], 'threads': slip['threads']},
                       **{k: slip[k] for k in OPTIONAL_TEXTS if slip.get(k)}),
         'slip': {'tier': slip['tier'], 'expires': slip['expires'], 'built_at': dt.datetime.now(UTC).strftime('%Y-%m-%dT%H:%M:%SZ')},
+        'made_by': made_by(slip),
     }
+
+
+def made_by(slip):
+    """Which lane wrote the slip: "p2" for Production 2 (its "by" field, or its note opening on p2), else "p1"; the
+    Reel takes the Publer label "p2" (Mohammad, 9 Dec 2026)."""
+    by = str(slip.get('by') or '').strip().lower()
+    if by:
+        return 'p2' if by.startswith('p2') or 'production 2' in by else 'p1'
+    return 'p2' if re.match(r'\s*p2\b', str(slip.get('note') or ''), re.I) else 'p1'
 
 
 HOSTS = {'rockstargames': 'Rockstar Games', 'playstation.com': 'PlayStation', 'nintendo.com': 'Nintendo',
@@ -900,7 +935,7 @@ def fill_age(slip):
         if m:
             iso = f'{m.group(1)}T{m.group(2).zfill(5)}:00Z'
         else:
-            times = re.findall(r'\b(\d{1,2}):(\d{2})\s*Z\b', txt)
+            times = re.findall(r'\b(\d{1,2}):(\d{2})\s*(?:Z|UTC|GMT)\b', txt)   # «07:35Z», «11:11 UTC» (9 Dec 2026)
             md = re.search(r'\b(\d{1,2})\s+([A-Za-z]{3})[a-z]*\.?\s+(\d{4})', txt)
             day = None
             if md and md.group(2).lower() in MONTHS_EN:
@@ -912,6 +947,9 @@ def fill_age(slip):
             if times and day:
                 h, mnt = min((int(a), int(b)) for a, b in times)
                 iso = f'{day.isoformat()}T{h:02d}:{mnt:02d}:00Z'
+            elif day and md:                     # a date with no time (9 Dec 2026, Production 2's slips): the start of
+                iso = f'{day.isoformat()}T00:00:00Z'   # that day, the earliest it can be, so the 24-hour rule errs early
+                notes.append('first_report_at: no time in first_report, the start of its day is used')
         if iso:
             slip['first_report_at'] = iso
             notes.append(f'first_report_at filled by the server from first_report: {iso}')
@@ -972,7 +1010,9 @@ def person_problem(slip):
 def build(slip, lane='live', resolve=True, root=ROOT, now=None):
     """Writes the story file and the job; returns the result {state, problems, flags, job, story, footage}."""
     res = {'id': slip.get('id'), 'state': 'failed', 'problems': [], 'flags': [], 'at': dt.datetime.now(UTC).strftime('%Y-%m-%dT%H:%M:%SZ')}
+    slip, snotes = server_grammar(slip)             # no review on the slip: the server runs the stage (9 Dec 2026)
     slip, gnotes = grammar_fix(slip)                # a line changed after the review: its reviewed wording (6 Dec 2026)
+    gnotes = snotes + gnotes
     slip, anotes = fill_age(slip)                   # what the slip's own words say, filled by the server (7 Dec 2026)
     gnotes = gnotes + anotes
     reviewed = slip                                 # the grammar review read this text
@@ -998,6 +1038,11 @@ def build(slip, lane='live', resolve=True, root=ROOT, now=None):
         import publercheck as PC
         upd = slip.get('update') or ({'new': slip['repeat_ok']} if slip.get('repeat_ok') else None)
         why = PC.require(slip.get('id'), 'build', now)
+        if why and ('missing' in why or 'older than' in why):   # no session row: the server writes it (9 Dec 2026)
+            act, line = PC.server_gate(slip.get('id'), slip.get('game'), slip.get('instagram') or slip.get('x') or '',
+                                       update=upd, now=now)
+            res['flags'].append(line)
+            why = PC.require(slip.get('id'), 'build', now)
         if why:
             res['problems'].append(why)
             return res

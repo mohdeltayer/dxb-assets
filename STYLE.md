@@ -1609,3 +1609,14 @@ Latin name, the body opening on a logo slate). Every guard fixes the Reel and ne
    and credit do not fit one line, `reel.show_credit_rows` sets two rows (source, then footage credit) and the box gives
    up the strip's height.
 Undo: revert the Part 3 merge commit on main (one commit); every guard is local to its function.
+
+## Production 2 writes the slip only; the server stamps, gates and builds (Mohammad via advisor, 9 Dec 2026)
+A fix under the freeze (it stopped posts). Production 2's line on the desk board: "Write the slip only. The server
+stamps, gates and builds. Do not run the grammar-stamp step." The server's grammar stage without a model key is the
+mechanical house pass only (Latin-first lines rewrapped, digits, dashes, hashtags, the rest of slip.autofix); the stamp
+says so ("server-mechanical", note "model review not run"), and the board line of the build carries it. With the key
+(GRAMMAR_MODEL, default the current Sonnet) the required edits are applied field by field, and a correction that would
+change a number, a Latin name or a link is not applied (the field stays as written, noted). The server gate reads the
+last 48 hours of newsroom/submissions.jsonl and published.jsonl plus the last session snapshot; a story already
+scheduled or live by either lane stops there as before. Labels: "p2" joins the Reel's and the quick card's labels when
+the story file says made_by p2.

@@ -475,7 +475,7 @@ def quick_labels(story, base):
     g = story.get('genre')
     g = g[0] if isinstance(g, list) and g else g
     sid = story.get('id') or ''                 # one story label, with its date (naming rule, 6 Dec 2026)
-    return ['kind:quick', 'tpl:quick', 'skin:house'] + ([f'genre:{g}'] if g else []) + \
+    return ['kind:quick', 'tpl:quick', 'skin:house'] + ([f'genre:{g}'] if g else []) + (['p2'] if story.get('made_by') == 'p2' else []) + \
         [f'story:{sid}' if re.match(r'^\d{4}-\d{2}-\d{2}-', str(sid)) else f'story:{base}']
 
 
@@ -546,6 +546,8 @@ def labels_for(job, story, qc):
     out = [f'kind:{kind}', f'tpl:{tpl}', f'skin:{job.get("skin") or "house"}', f'sound:{snd}']
     if g:
         out.append(f'genre:{g}')
+    if story.get('made_by') == 'p2':            # which lane made it (Mohammad, 9 Dec 2026)
+        out.append('p2')
     sid = str(story.get('id') or job.get('story') or '')
     if re.match(r'^\d{4}-\d{2}-\d{2}-', sid):     # one story label: the story id with its date (naming rule, 6 Dec 2026;
         out.append(f'story:{sid}')              # Overwatch Hudson went out twice under story:<id> and story:<job name>)

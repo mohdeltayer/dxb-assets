@@ -306,6 +306,27 @@ def gate(story_id, stage, posts, game=None, text=None, update=None, now=None, wr
     return act, line
 
 
+def server_gate(story_id, game, text, update=None, now=None):
+    """The build gate run by the server with no Publer read of its own (Mohammad, 9 Dec 2026: Production 2's unattended
+    runs never wrote the row, so every slip was refused). The posts are what the repository knows: the schedule and
+    publish logs of the last 48 hours (every lane records there) plus the last 48-hour Publer snapshot any session took.
+    Same verdict as gate(); the row says it came from the server's logs. The schedule stage stays a fresh connector read."""
+    now = now or dt.datetime.now(dt.timezone.utc)
+    if not STORY_ID.match(str(story_id or '')):
+        return 'stop', f'publer gate: story id {story_id!r}: YYYY-MM-DD-<slug> (the naming rule of 6 Dec 2026)'
+    posts = from_logs(now, 48) + snapshot_posts(now, max_h=48)
+    if not game:
+        act, line = 'stop', f'publer gate: {story_id}: name the game, the check matches by game and topic'
+    else:
+        act, line = verdict(story_id, story_key(story_id), game, text or '', posts, update=update)
+        line = line.replace('publer check', f'publer gate (build, server: repository logs and snapshot, {len(posts)} posts)')
+    row = {'at': now.strftime('%Y-%m-%dT%H:%M:%SZ'), 'story': story_id, 'stage': 'build', 'action': act, 'line': line,
+           'by': 'server'}
+    with open(GATE, 'a', encoding='utf-8') as fh:
+        fh.write(json.dumps(row, ensure_ascii=False) + '\n')
+    return act, line
+
+
 def require(story_id, stage, now=None, max_min=None):
     """None when a gate row for this story and stage, no older than GATE_MAX_MIN, allows it; else the refusal."""
     now = now or dt.datetime.now(dt.timezone.utc)

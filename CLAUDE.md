@@ -942,3 +942,17 @@ hours (across games); with no other official art, reuse is allowed. 4. No on-scr
 rather than shrinking. 5. The first body frame is never a slate, title card, fade or black: shot 0 starts at the first
 clean frame and the trailer sound starts with it (`render_job.clean_open`). 6. The source line is 40 px at least; when it
 no longer fits on one line, the footage credit moves to a second line. Detail: STYLE.md under the same heading.
+
+## Production 2 writes the slip only; the server stamps, gates and builds (Mohammad, 9 Dec 2026)
+Case: Production 2's unattended runs wrote slips, but their grammar-stamp step was denied, they never wrote the gate row
+or dispatched slip.yml, and four of five slips had no first_report_at; Publer had nothing scheduled. On every keeper
+tick the server (`templates/slipwatch.py`, server-post.yml) now does all three for every incoming slip: (a) the grammar
+stage (`slip.server_grammar`, `templates/servergrammar.py`): a slip with no grammar_review is reviewed by a model under
+the arabic-grammar-review rules when ANTHROPIC_API_KEY is on the runner, else it gets the mechanical house pass and the
+stamp "server-mechanical" with a note; never dropped; (b) the Publer build gate (`publercheck.server_gate`, on the
+repository's schedule logs and the last session snapshot when the server has no Publer key; row "by": "server"); (c) the
+slip.yml dispatch. first_report_at missing: filled from the slip's own first_report («07:35Z», «11:11 UTC»; a date alone
+takes the start of that day), noted. Every Reel from a Production 2 slip carries the Publer label "p2" (`slip.made_by`:
+the slip's "by", or a note opening on p2). The schedule stage stays a fresh connector read. Switch back: in
+slipwatch.writer_problems and slip.build remove the server_grammar call, and in slipwatch.run and slip.build remove the
+server_gate fallback (the old refusal returns). Detail: STYLE.md and docs/history.md under the same heading.

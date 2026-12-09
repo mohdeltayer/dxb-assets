@@ -105,6 +105,7 @@ def writer_problems(slip, now):
     """The slip check without the network, after the server's own fills: what only the writer can fix."""
     import slip as S
     slip, _ = S.fill_age(slip)
+    slip, _ = S.server_grammar(slip)                  # the server runs the grammar stage when the slip has none (9 Dec 2026)
     slip, _ = S.grammar_fix(slip)
     slip, _ = S.autofix(slip)
     hard, _soft = S.split_problems(S.problems(slip, now, reviewed=slip))
@@ -194,10 +195,14 @@ def run(dry=False, now=None):
                 posts_err = f'Publer read failed: {ex}'
         import publercheck as PC
         if posts is None:
-            if PC.require(sid, 'build', now):         # no server read and no session row: the writer's step stays
-                e.update(state='missing', missing=[f'publer gate: {posts_err}; run publercheck.py gate {sid} --stage build'])
-                state[sid] = e
-                continue
+            if PC.require(sid, 'build', now):         # no server read and no session row: the server's own gate on the
+                upd = slip.get('update') or ({'new': slip['repeat_ok']} if slip.get('repeat_ok') else None)   # logs
+                act, line = (PC.server_gate(sid, slip.get('game'), slip.get('instagram') or slip.get('x'), update=upd,
+                                            now=now) if not dry else ('prepare', 'dry run'))   # (9 Dec 2026)
+                if act not in ('prepare', 'update', 'replace'):
+                    e.update(state='missing', missing=[line])
+                    state[sid] = e
+                    continue
         else:
             upd = slip.get('update') or ({'new': slip['repeat_ok']} if slip.get('repeat_ok') else None)
             act, line = (PC.gate(sid, 'build', posts, game=slip.get('game'), text=slip.get('instagram') or slip.get('x'),
