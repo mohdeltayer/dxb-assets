@@ -1384,6 +1384,9 @@ def games_named(job):
             continue
         if re.search(r'\b(Direct|Showcase|Show|Awards|Festival|Fest)$', n):
             continue
+        clause = re.split(r'[،,.؛:]', sp[:m.start()])[-1]   # characters, not games (9 Dec 2026: «شخصيات مثل SpongeBob
+        if re.search(r'(شخصي|بطل|البطلة|الممثل|المغني|الفريق)', clause):   # و Garfield» pulled in a Garfield Kart trailer)
+            continue
         out.append(n)
     return out
 
