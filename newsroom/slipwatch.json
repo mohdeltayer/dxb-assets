@@ -44,12 +44,6 @@
   "missing": [],
   "note": "on the desk before the watcher started (7 Dec 2026); edit the slip to have it built"
  },
- "2026-12-06-spyro-realm-beyond-preorders-game-awards-dealabs": {
-  "sha": "edb17a4c58317b051d5d8286e9945273f0bd0be0",
-  "first_seen": "2026-12-06T14:12:55Z",
-  "state": "built",
-  "missing": []
- },
  "2026-12-07-fire-emblem-fortunes-weave-wave-2-dec-16-nintendo": {
   "sha": "fbd2dba9ac6a09d73a3cfe3abad29037b03fb0cc",
   "first_seen": "2026-12-07T09:16:24Z",
@@ -207,7 +201,7 @@
   "first_seen": "2026-12-08T16:12:24Z",
   "state": "missing",
   "missing": [
-   "publer gate: no PUBLER_POST_KEY on the server; run publercheck.py gate 2026-12-08-warhammer-40000-rogue-trader-processional-of-the-damned-final-dlc-steam --stage build"
+   "publer gate (build, server: repository logs and snapshot, 123 posts): 2026-12-08-warhammer-40000-rogue-trader-processional-of-the-damned-final-dlc-steam: the same game and topic is already published (logs, 2026-12-08T17:35:00Z); skip it, or declare \"update\": {\"new\": \"<what is new>\"}"
   ]
  },
  "2026-12-08-rogue-trader-processional-of-the-damned-out-now-owlcat": {
@@ -289,7 +283,7 @@
   "first_seen": "2026-12-09T02:12:24Z",
   "state": "missing",
   "missing": [
-   "publer gate: no PUBLER_POST_KEY on the server; run publercheck.py gate 2026-12-09-stranger-than-heaven-final-story-trailer-dec-17-show-sega --stage build"
+   "publer gate (build, server: repository logs and snapshot, 123 posts): 2026-12-09-stranger-than-heaven-final-story-trailer-dec-17-show-sega: the same game and topic is already published (logs, 2026-12-09T08:15:00Z); skip it, or declare \"update\": {\"new\": \"<what is new>\"}"
   ]
  },
  "2026-12-08-nickelodeon-cozy-adventures-announced-steam": {
@@ -325,7 +319,7 @@
   "first_seen": "2026-12-09T06:12:26Z",
   "state": "missing",
   "missing": [
-   "first_report_at missing: the ISO time of the first report anywhere (not the relay), and \"first_report_search\": [where you looked]"
+   "first reported 2026-12-08T11:03:00Z, 27 h ago: older than 24 h with nothing new; drop it, or \"update\": {\"new\": \"<what is new since then>\"}"
   ]
  },
  "2026-12-09-crusader-kings-iii-ai-disclosure-paradox-forum": {
@@ -333,7 +327,7 @@
   "first_seen": "2026-12-09T07:22:23Z",
   "state": "missing",
   "missing": [
-   "first_report_at missing: the ISO time of the first report anywhere (not the relay), and \"first_report_search\": [where you looked]"
+   "first reported 2026-12-08T06:40:00Z, 32 h ago: older than 24 h with nothing new; drop it, or \"update\": {\"new\": \"<what is new since then>\"}"
   ]
  },
  "2026-12-09-stranger-than-heaven-special-show-dec-17-sega": {
@@ -346,7 +340,7 @@
  "2026-12-09-valve-steam-antitrust-jury-trial-may-2027-gamediscoverco": {
   "sha": "746b2a7109187e7dfb863fa810762b21142925f0",
   "first_seen": "2026-12-09T08:12:22Z",
-  "state": "dispatched",
+  "state": "built",
   "missing": [],
   "dispatched_at": "2026-12-09T14:14:00Z",
   "note": "dispatched 14:14Z by server-post (state restored by hand after a commit conflict)"
@@ -361,7 +355,7 @@
  "2026-12-09-fallout-shelter-the-experiment-prime-video-jan-13": {
   "sha": "78bf75f388ac16ffe1db8e915f73e52fa989a66a",
   "first_seen": "2026-12-09T09:12:23Z",
-  "state": "dispatched",
+  "state": "built",
   "missing": [],
   "dispatched_at": "2026-12-09T14:14:00Z",
   "note": "dispatched 14:14Z by server-post (state restored by hand after a commit conflict)"
@@ -383,15 +377,17 @@
  "2026-12-09-marvel-rivals-season-11-5-doomsday-dracula-dec-11-netease": {
   "sha": "56770d86f844b05c48032d8a14f18808674be49f",
   "first_seen": "2026-12-09T11:12:24Z",
-  "state": "dispatched",
-  "missing": [],
+  "state": "failed",
+  "missing": [
+   "text: texts instagram: game names stay in Latin letters, as the publisher writes them: «Marvel Rivals», never in Arabic letters (names-ar rule; Burning Sword case, 19 Nov 2026)"
+  ],
   "dispatched_at": "2026-12-09T14:14:00Z",
   "note": "dispatched 14:14Z by server-post (state restored by hand after a commit conflict)"
  },
  "2026-12-09-pif-ea-merge-savvy-games-group-gamesradar": {
   "sha": "4a8f3f5c1518638d93aa28f76ca01a51b3c5316f",
   "first_seen": "2026-12-09T12:12:26Z",
-  "state": "dispatched",
+  "state": "built",
   "missing": [],
   "dispatched_at": "2026-12-09T14:14:00Z",
   "note": "dispatched 14:14Z by server-post (state restored by hand after a commit conflict)"
@@ -399,7 +395,7 @@
  "2026-12-09-injustice-3-screenshots-leak-game-awards-gamesradar": {
   "sha": "cd3240697770066f59e3016a52f4f882b15256c8",
   "first_seen": "2026-12-09T13:12:24Z",
-  "state": "dispatched",
+  "state": "built",
   "missing": [],
   "dispatched_at": "2026-12-09T14:14:00Z",
   "note": "dispatched 14:14Z by server-post (state restored by hand after a commit conflict)"
@@ -407,7 +403,7 @@
  "2026-12-09-back-4-blood-2-closed-beta-steamdb-leak-pc-gamer": {
   "sha": "fcdd637f3e634841f07a2cc00d3023c703882573",
   "first_seen": "2026-12-09T14:12:23Z",
-  "state": "dispatched",
+  "state": "built",
   "missing": [],
   "dispatched_at": "2026-12-09T14:14:00Z",
   "note": "dispatched 14:14Z by server-post (state restored by hand after a commit conflict)"
@@ -417,7 +413,7 @@
   "first_seen": "2026-12-09T14:12:23Z",
   "state": "missing",
   "missing": [
-   "first_report_at missing: the ISO time of the first report anywhere (not the relay), and \"first_report_search\": [where you looked]"
+   "publer gate (build, server: repository logs and snapshot, 123 posts): 2026-12-09-iraq-bans-gta-6-cmc-ign-middle-east: the same game and topic is already published (logs, 2026-12-08T14:55:00Z); skip it, or declare \"update\": {\"new\": \"<what is new>\"}"
   ]
  }
 }
