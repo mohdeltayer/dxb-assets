@@ -1,10 +1,48 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-09T16:52:01Z",
- "seq": 1490,
+ "generated_at": "2026-12-09T17:00:22Z",
+ "seq": 1491,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 37115,
+   "source": "Xbox Wire",
+   "source_kind": "official",
+   "title": "From Children’s Book to Horror Game: The Story of Don’t Fret",
+   "url": "https://news.xbox.com/en-us/2026/12/09/dont-fret-childrens-story-to-horror/",
+   "published": "2026-12-09T17:00Z",
+   "first_seen": "2026-12-09T17:00:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Cooridoor-94e9c9e72f29b4dfda6c.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/2-Grab-eb22f171977d5ba39b43.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/3-Organist-bd11f8e1a6dfc0f7efe1.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/4-Courtyard-c7ee2caa113070a14195.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/5-FretMirror-8418238749850ea81f27.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://store-images.s-microsoft.com/image/apps.28019.14014249326560006.c3d6cf58-cd26-4a4b-9422-841275d82386.9c2a0743-eeea-4548-821c-ef6265107eef?w=400&h=600"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1491
+  }
+ ],
  "recent": [
   {
    "id": 36980,
@@ -1000,23 +1038,11 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1427
-  },
-  {
-   "id": 35394,
-   "source": "Bungie",
-   "source_kind": "official",
-   "title": "Marathon Update 1.3.0",
-   "url": "https://www.bungie.net/7/en/News/Article/marathon_update_1_3_0",
-   "published": "2026-12-08T17:00Z",
-   "first_seen": "2026-12-08T17:00:15Z",
-   "media": [],
-   "breaking_source": true,
-   "breaking_seq": 1426
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-09T16:50:12Z",
+  "last_poll_at": "2026-12-09T17:00:14Z",
   "sources_enabled": 112,
   "sources_ok": 111,
   "sources_failing": 0,
