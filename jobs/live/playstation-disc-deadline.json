@@ -26,80 +26,110 @@
  ],
  "shots": [
   [
-   "playstation-disc-deadline-ps-3.mp4",
-   "auto",
+   "playstation-disc-deadline-ps-1.mp4",
+   4.94,
    3.8,
-   null
+   [
+    [
+     0.0,
+     0.826
+    ]
+   ]
   ],
   [
    "playstation-disc-deadline-ps-3.mp4",
-   "auto",
+   0.65,
+   2.2,
+   [
+    [
+     0.0,
+     0.75
+    ]
+   ]
+  ],
+  [
+   "playstation-disc-deadline-ps-1.mp4",
+   0.0,
+   2.2,
+   [
+    [
+     0.0,
+     0.826
+    ]
+   ]
+  ],
+  [
+   "playstation-disc-deadline-ps-1.mp4",
+   2.2,
+   2.2,
+   [
+    [
+     0.0,
+     0.826
+    ]
+   ]
+  ],
+  [
+   "playstation-disc-deadline-ps-2.mp4",
+   3.98,
+   2.2,
+   [
+    [
+     0.0,
+     0.471
+    ]
+   ]
+  ],
+  [
+   "playstation-disc-deadline-ps-2.mp4",
+   0.0,
+   2.2,
+   [
+    [
+     0.0,
+     0.471
+    ]
+   ]
+  ],
+  [
+   "playstation-disc-deadline-ps-3.mp4",
+   0.0,
    2.2,
    null
   ],
   [
    "playstation-disc-deadline-ps-3.mp4",
-   "auto",
+   0.0,
    2.2,
    null
   ],
   [
    "playstation-disc-deadline-ps-3.mp4",
-   "auto",
+   0.0,
    2.2,
    null
   ],
   [
    "playstation-disc-deadline-ps-3.mp4",
-   "auto",
-   2.2,
-   null
-  ],
-  [
-   "playstation-disc-deadline-ps-3.mp4",
-   "auto",
-   2.2,
-   null
-  ],
-  [
-   "playstation-disc-deadline-ps-3.mp4",
-   "auto",
-   2.2,
-   null
-  ],
-  [
-   "playstation-disc-deadline-ps-3.mp4",
-   "auto",
-   2.2,
-   null
-  ],
-  [
-   "playstation-disc-deadline-ps-3.mp4",
-   "auto",
-   2.2,
-   null
-  ],
-  [
-   "playstation-disc-deadline-ps-3.mp4",
-   "auto",
+   0.0,
    2.6,
    null
   ],
   [
    "playstation-disc-deadline-ps-3.mp4",
-   "auto",
+   0.0,
    2.6,
    null
   ],
   [
    "playstation-disc-deadline-ps-3.mp4",
-   "auto",
+   0.0,
    2.67,
    null
   ],
   [
    "playstation-disc-deadline-ps-3.mp4",
-   "auto",
+   0.0,
    2.67,
    null
   ]
@@ -170,7 +200,7 @@
   [
    0,
    12,
-   "المصدر: غيم فايل (Game File) ·،\nولقطات من سوني (Sony)",
+   "المصدر: Game File · اللقطات: Sony",
    {
     "size": 40,
     "band": true
@@ -194,7 +224,7 @@
  "source": "غيم فايل (Game File) ·، ولقطات من سوني (Sony)",
  "date": "8 Dec 2026",
  "theme": "stylized",
- "style": null,
+ "style": "lines",
  "template": "trailer",
  "skin": "house",
  "cut": false,
@@ -235,5 +265,51 @@
  "game_aliases": [
   "PS5",
   "PlayStation"
- ]
+ ],
+ "shots_auto": [
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
+ "opener": {
+  "auto": true
+ },
+ "layout": "showcase",
+ "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+ "showcase_bg": "flat",
+ "showcase_rows": 3,
+ "showcase_fit": "full",
+ "story_blocks": true,
+ "head_size": 76,
+ "jingle": "neon_c",
+ "sound": "neon_c",
+ "freshness": {
+  "assets": [
+   {
+    "file": "playstation-disc-deadline-ps-3.mp4",
+    "kind": "video",
+    "date": "2024-10-16",
+    "how": "last-modified"
+   },
+   {
+    "file": "playstation-disc-deadline-ps-1.mp4",
+    "kind": "video",
+    "date": "2026-01-08",
+    "how": "last-modified"
+   },
+   {
+    "file": "playstation-disc-deadline-ps-2.mp4",
+    "kind": "video",
+    "date": "2024-06-26",
+    "how": "last-modified"
+   }
+  ],
+  "latest_release": null,
+  "actions": [],
+  "secs": 0.2
+ }
 }
