@@ -1,10 +1,32 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-09T03:52:06Z",
- "seq": 1468,
+ "generated_at": "2026-12-09T04:20:12Z",
+ "seq": 1469,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 36270,
+   "source": "PlayStation (YouTube)",
+   "source_kind": "youtube",
+   "title": "Talaka - Release Date Trailer | PS5 & PS4 Games",
+   "url": "https://www.youtube.com/watch?v=IebosohgtDk",
+   "published": "2026-12-09T04:00Z",
+   "first_seen": "2026-12-09T04:20:05Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i2.ytimg.com/vi/IebosohgtDk/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=IebosohgtDk"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1469
+  }
+ ],
  "recent": [
   {
    "id": 36125,
@@ -1212,9 +1234,9 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-09T03:50:04Z",
+  "last_poll_at": "2026-12-09T04:20:05Z",
   "sources_enabled": 112,
-  "sources_ok": 112,
+  "sources_ok": 111,
   "sources_failing": 0,
   "failed": []
  }
