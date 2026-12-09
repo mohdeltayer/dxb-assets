@@ -73,7 +73,37 @@ jobs:
             newsroom/slipwatch.json newsroom/publer-gate.jsonl newsroom/publer-48h.json 2>/dev/null || true
           git diff --cached --quiet && { echo "nothing new"; exit 0; }
           git commit -q -m "server-post: $(grep -c . "$RUNNER_TEMP/sweep.txt" 2>/dev/null || echo 0) action(s) (director file, 23 Nov 2026)"
-          for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep $((i * 4)); done
+          for i in 1 2 3 4 5; do
+            if git pull -q --rebase origin main; then git push -q origin HEAD:main && break; fi
+            # a conflict (9 Dec 2026: another tick wrote slipwatch.json between this run's checkout and its push, the
+            # dispatched state was lost and the next tick would have dispatched the same slips again): this run's rows
+            # win for the slips it handled, the logs keep every line of both sides
+            git rebase --abort 2>/dev/null || true
+            mkdir -p "$RUNNER_TEMP/ours" && cp newsroom/slipwatch.json newsroom/publer-gate.jsonl "$RUNNER_TEMP/ours/" 2>/dev/null || true
+            git fetch -q origin main && git reset -q --hard origin/main
+            python3 - "$RUNNER_TEMP/ours" <<'PY'
+          import json, os, sys
+          o = sys.argv[1]
+          try:
+              ours, theirs = json.load(open(os.path.join(o, 'slipwatch.json'))), json.load(open('newsroom/slipwatch.json'))
+              theirs.update(ours)
+              json.dump(theirs, open('newsroom/slipwatch.json', 'w'), ensure_ascii=False, indent=1)
+          except (OSError, ValueError):
+              pass
+          try:
+              have = set(open('newsroom/publer-gate.jsonl', encoding='utf-8').read().splitlines())
+              with open('newsroom/publer-gate.jsonl', 'a', encoding='utf-8') as fh:
+                  for line in open(os.path.join(o, 'publer-gate.jsonl'), encoding='utf-8').read().splitlines():
+                      if line and line not in have:
+                          fh.write(line + '\n')
+          except OSError:
+              pass
+          PY
+            git add --sparse newsroom/slipwatch.json newsroom/publer-gate.jsonl 2>/dev/null || true
+            git commit -q -m "server-post: slip state merged after a conflict" || true
+            git push -q origin HEAD:main && break
+            sleep $((i * 4))
+          done
       - name: Dispatch ready slips
         if: inputs.dry != 'true'
         env:
