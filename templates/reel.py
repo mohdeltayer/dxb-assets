@@ -194,10 +194,13 @@ def headline_cuts(h):
     ws = flat.split()
     for k in range(len(ws) - 1, 3, -1):        # never below four words
         last = ws[k - 1].strip('،,.:')
-        if last in CUT_TAIL or len(last) <= 1:
+        if last in CUT_TAIL or (len(last) <= 1 and not last.isdigit()):   # a digit closes a name (Injustice 3)
             continue
         if re.match('[A-Za-z0-9]', ws[k - 1]) and re.match('[A-Za-z0-9]', ws[k]):   # never inside a Latin name
             continue
+        if re.match('[A-Za-z0-9]', ws[k]) and not re.match('[A-Za-z0-9]', ws[k - 1]):
+            continue                           # never an Arabic word left without the name it governs (9 Dec 2026,
+                                               # Injustice 3: «قبل حفل The Game Awards» cut to «قبل حفل»)
         out.append(' '.join(ws[:k]).rstrip(' ،,'))
     return out
 

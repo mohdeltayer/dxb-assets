@@ -691,12 +691,20 @@ def headline_with_game(job):
     three lines down to 60 px). None when the headline already names it or the story is not about one game."""
     if job.get('kind') == 'famitsu' or job.get('template') == 'list':
         return None
+    g_ = job.get('genre') or []
+    if 'business' in ([g_] if isinstance(g_, str) else g_):   # a company story: the game is stand-in footage (PIF and EA,
+        return None                                             # 9 Dec 2026, would have opened on «لعبة Battlefield 6»)
     game = game_of(job)
     head = job.get('headline')
     if not game or not isinstance(head, str):
         return None
     names = [game] + game_short_of(job)
     if any(n in _norm_space(head) for n in names):
+        return None
+    # the franchise word already there counts as naming it (9 Dec 2026: «برنامج Fallout الواقعي» took «لعبة Fallout
+    # Shelter» in front, which called a TV show a game and pushed the date out of a two-line header)
+    first = re.match(r'[A-Za-z][A-Za-z0-9\'&.-]{3,}', str(game).strip())
+    if first and re.search(r'(?<![A-Za-z])' + re.escape(first.group(0)) + r'(?![A-Za-z])', head):
         return None
     short = (game_short_of(job) or [game])[0]
     return f'لعبة {short}\n{head.strip()}'
