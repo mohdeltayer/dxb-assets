@@ -129,6 +129,50 @@ def server_posts(now):
     return SP.publer_posts(key, ctx[0], now)
 
 
+def _switch(name, default=True):
+    """A switch in ops/cadence.json (true/false); missing means the default."""
+    try:
+        v = json.load(open(os.path.join(ROOT, 'ops', 'cadence.json'), encoding='utf-8')).get(name)
+    except (OSError, ValueError):
+        return default
+    return default if v is None else bool(v)
+
+
+def autoexpire(state, token, now):
+    """Order of 10 Dec 2026, item 10 (switch "slip_autoexpire" in ops/cadence.json): a slip past 24 hours from its first
+    report anywhere, with no "update": {"new": ...}, is marked dropped with reason "old" and its alarm clears. Reads the
+    slips that are still open only (not built, dropped or expired). Returns the ids it dropped."""
+    if not _switch('slip_autoexpire'):
+        return []
+    import slip as SL
+    out = []
+    for sid, e in sorted(state.items()):
+        if e.get('state') in ('built', 'dropped', 'expired'):
+            continue
+        try:
+            raw = json.loads(_get(f'https://api.github.com/repos/mohdeltayer/dxb-queue/contents/desk/slips/{sid}.json?ref=desk',
+                                  token, raw=True))
+        except Exception:                             # noqa: BLE001  unreadable: left to the normal pass
+            continue
+        if not isinstance(raw, dict) or (raw.get('update') or {}).get('new') or raw.get('repeat_ok'):
+            continue
+        try:
+            raw = SL.fill_age(raw)[0]
+        except Exception:                             # noqa: BLE001
+            pass
+        first = _t(raw.get('first_report_at'))
+        if not first or now - first <= dt.timedelta(hours=24):
+            continue
+        hours = int((now - first).total_seconds() // 3600)
+        e.update(state='dropped', reason='old', missing=[],
+                 note=f'dropped by the server: {hours} h from the first report ({raw.get("first_report_at")}), '
+                      f'no update.new (order of 10 Dec 2026, item 10)')
+        state[sid] = e
+        out.append(sid)
+        print(f'slipwatch: expired {sid}: {hours} h from the first report, dropped (old)')
+    return out
+
+
 def run(dry=False, now=None):
     now = now or _now()
     token = os.environ.get('QUEUE_READ_TOKEN')
@@ -136,6 +180,8 @@ def run(dry=False, now=None):
         print('slipwatch: no QUEUE_READ_TOKEN: the desk cannot be read, nothing done')
         return []
     state = load_state()
+    if not dry:
+        autoexpire(state, token, now)
     ready, posts, posts_err = [], None, None
     for sid, sha in desk_slips(token, now):
         e = state.get(sid) or {}
