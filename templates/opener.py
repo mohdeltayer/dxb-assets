@@ -1358,6 +1358,8 @@ def build(job, upath, video, resolved=None):
     SCALES.clear()
     WHOLE.clear()
     FORCE_WHOLE = bool(job.get('cover_whole_art'))
+    if isinstance(job.get('game_short'), (list, tuple)):   # a slip may give game_short as a list (10 Dec 2026: TypeError, no cover)
+        job['game_short'] = next((str(x) for x in job['game_short'] if x), '') or None
     opt = job['opener'] if isinstance(job.get('opener'), dict) else {}
     secs = float(opt.get('secs') or SECS)
     shots = [list(s) for s in (resolved or job.get('shots') or []) if isinstance(s, (list, tuple)) and len(s) > 2

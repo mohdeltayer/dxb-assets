@@ -639,6 +639,13 @@ def footage_credit(slip, foot, table=None):
     return f'المصدر: {news}،\nولقطات من {who}' if news else f'المصدر: {who}'
 
 
+def _first(v):
+    """A list given for a one-value field takes its first entry (10 Dec 2026)."""
+    if isinstance(v, (list, tuple)):
+        return next((str(x) for x in v if x), None)
+    return v
+
+
 def _short(game):
     """The game's name before its subtitle ("Clair Obscur: Expedition 33" -> "Clair Obscur"), for the headline rule
     (19 Nov) when the slip gives no game_short (audit 21 Nov 2026, item 5, cause 2); None when there is no subtitle."""
@@ -815,7 +822,7 @@ def job_from(slip, foot, lane='live', theme=None, spare=()):
         'footage': [foot] + [x for x in spare if x.get('file') and x['file'] != f], 'shots': shots, 'lines': lines,
         'credits': [[0, len(shots) - 1, credit, {'size': 40, 'band': True}]],
         'spoken': slip['spoken'], 'headline': slip['headline'], 'label': slip['label'],
-        'game': slip.get('game'), 'game_short': slip.get('game_short') or _short(slip.get('game')),
+        'game': slip.get('game'), 'game_short': _first(slip.get('game_short')) or _short(slip.get('game')),
         'game_key': __import__('gamekey').key(slip.get('game')), 'genre': slip.get('genre') or [],
         'texts': {k: slip.get(k) for k in ('instagram', 'x', 'threads') if slip.get(k)},
         'source': re.sub(r'^المصدر:\s*', '', credit).replace('\n', ' '), 'date': slip.get('date') or dt.date.today().strftime('%-d %b %Y'),
