@@ -357,6 +357,10 @@ def _strip_names(t, job):
     for n in sorted(subject_names(job) or [str(job.get('game') or '')], key=len, reverse=True):
         if n:
             t = re.sub(re.escape(n), ' ', str(t), flags=re.I)
+    # platform names carry digits too («على Switch 2», PS5): not the hook's number (9 Dec 2026, Riders Republic)
+    plats = [str(p) for p in (job.get('platforms') or [])] + ['Switch 2', 'PS5', 'PS4', 'Xbox Series X|S', 'Xbox One']
+    for n in sorted(set(plats), key=len, reverse=True):
+        t = re.sub(re.escape(n), ' ', str(t), flags=re.I)
     return t
 
 
