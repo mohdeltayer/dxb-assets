@@ -1,0 +1,74 @@
+{
+ "name": "twin-peaks-the-game-announced-day-of-the-devs-paramount-games",
+ "out": "cards/2026-12/twin-peaks-the-game-announced-day-of-the-devs-paramount-games-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "render_lane missing: set \"render_lane\": \"server\" (default; jobs/live/ and render-live.yml) or \"hosted\" with \"lane_reason\""
+  },
+  {
+   "stage": "build gate",
+   "detail": "story file missing: newsroom/stories/2026-12-09-twin-peaks-the-game-announced-day-of-the-devs-paramount-games.json"
+  },
+  {
+   "stage": "build gate",
+   "detail": "reel_check missing: fill newsroom/reel-check.md into the job as \"reel_check\""
+  },
+  {
+   "stage": "pace",
+   "detail": "pace: nothing changes for 4.2 s at 3.5, 4.2 s at 7.7, 4.2 s at 16.1, 4.6 s at 20.3 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
+  },
+  {
+   "stage": "credit",
+   "detail": "credit ladder step 6 (two lines): «المصدر: عرض Day of the Devs · الصور: صفحة اللعبة على Steam» -> «المصدر: عرض Day of the Devs / الصور: صفحة اللعبة على Steam» at 40 px"
+  },
+  {
+   "stage": "opener",
+   "detail": "TypeError: unhashable type: 'list'"
+  },
+  {
+   "stage": "lifeless",
+   "detail": "lifeless score 72.1 (still_share 0.907, longest still 3.9 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
+  }
+ ],
+ "ladder": [],
+ "job_to_pass_min": 2.6,
+ "at": "2026-12-09T20:06:18Z",
+ "findings": [],
+ "notes": [
+  "length 24.9 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "pace: nothing changes for 4.2 s at 3.5, 4.2 s at 7.7, 4.2 s at 16.1, 4.6 s at 20.3 (change every 4 s)",
+  "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
+  "render_job: lifeless: {\"score\": 72.1, \"still_share\": 0.907, \"longest_still\": 3.9, \"cuts_per_10s\": 0.0, \"held_under_text\": 0.0, \"secs\": 24.8, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}"
+ ],
+ "autofixed": [],
+ "job_sha": "8475689b9e886757a9059b1e8bdd7d4c0688f0d3",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": null,
+  "max_zoom": 1.78,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/twin-peaks-the-game-announced-day-of-the-devs-paramount-games-look-1.jpg",
+  "cards/2026-12/twin-peaks-the-game-announced-day-of-the-devs-paramount-games-look-2.jpg",
+  "cards/2026-12/twin-peaks-the-game-announced-day-of-the-devs-paramount-games-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:launch (stills only: no trailer on Steam or an allowed store yet)",
+ "shot_read": null,
+ "job_path": "jobs/done/twin-peaks-the-game-announced-day-of-the-devs-paramount-games.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.15,
+  "fetch": 0.01,
+  "shots": 0.01,
+  "checks": 0.02,
+  "render": 1.32,
+  "after": 0.29,
+  "job": 1.67
+ }
+}

@@ -283351,5 +283351,110 @@
   "sound": "bed:launch (the Astro Bot store trailer copy has no audio stream; list of several games)",
   "footage": true,
   "upload_secs": 5.0
+ },
+ {
+  "name": "twin-peaks-the-game-announced-day-of-the-devs-paramount-games-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-09T20:05Z",
+  "stages": {
+   "checks": 0.9,
+   "montage": 18.1,
+   "text": 38.8,
+   "audio": 0.7,
+   "outro": 11.3
+  },
+  "total": 69.9,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-09T20:04Z",
+  "finished_at": "2026-12-09T20:05Z",
+  "render_min": 1.17,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "twin-peaks-ss5.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 1,
+    "file": "twin-peaks-ss1.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 2,
+    "file": "twin-peaks-ss6.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 3,
+    "file": "twin-peaks-ss3.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 4,
+    "file": "twin-peaks-ss4.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 5,
+    "file": "twin-peaks-ss2.jpg",
+    "still": true,
+    "zoom": 1.78
+   }
+  ],
+  "source_summary": {
+   "min_height": null,
+   "max_zoom": 1.78,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "lifeless": {
+   "score": 72.1,
+   "still_share": 0.907,
+   "longest_still": 3.9,
+   "cuts_per_10s": 0.0,
+   "held_under_text": 0.0,
+   "secs": 24.8,
+   "storybook": false,
+   "mode": "report-only",
+   "over": true
+  },
+  "pipeline": {
+   "fetch": 0.4,
+   "shots": 0.3,
+   "checks": 0.3,
+   "render": 80.3,
+   "after": 17.5
+  },
+  "softgate": {
+   "warnings": 6,
+   "ladder": []
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 100,
+  "queue_wait_secs": 2,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1089,
+  "peak_mem_mb": 2018,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 116714,
+  "peak_disk_mb": 117616,
+  "min_disk_free_mb": 128490,
+  "setup_min": 0.15,
+  "story": "twin-peaks-the-game-announced-day-of-the-devs-paramount-games",
+  "job_sha": "8475689b9e886757a9059b1e8bdd7d4c0688f0d3",
+  "dispatches": 1,
+  "sound": "bed:launch (stills only: no trailer on Steam or an allowed store yet)",
+  "footage": false
  }
 ]
