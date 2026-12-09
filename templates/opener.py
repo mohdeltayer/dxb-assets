@@ -952,6 +952,28 @@ def art_subject(job):
     return None
 
 
+STAND_IN_RE = re.compile(r'(?:اللقطات|لقطات|الصور)\s*:?\s*(?:المعروضة\s+)?(?:في الفيديو\s+)?(?:من\s+)?لعبة\s+'
+                         r'([A-Za-z][^\n،,.·]*)')
+
+
+def stand_in(job):
+    """The other game's name when the job's pictures come from a different game than the one in the headline (the
+    credit or the spoken text says «اللقطات من لعبة X», or "stand_in": "X"), else ''. Such art never puts X's logo on the
+    cover (Mohammad, 9 Dec 2026: Injustice 2 and Fallout 76 logos on covers about Injustice 3 and a Fallout TV show)."""
+    v = job.get('stand_in')
+    if isinstance(v, str) and v.strip():
+        return v.strip()
+    head = str(job.get('headline') or '')
+    texts = [str(job.get('spoken') or '')] + [str(c[2]) for c in job.get('credits') or [] if isinstance(c, list) and len(c) > 2]
+    for t in texts:
+        m = STAND_IN_RE.search(t)
+        if m:
+            other = m.group(1).strip()
+            if other and other.split()[0] and other not in head:
+                return other
+    return ''
+
+
 def cover_sources(job, upath, tmp):
     """[(kind, local path, url)] in Mohammad's cover order (7 Dec 2026, 1): a people story's credited photo; an event's
     official art; the game's official key art: the key art kept for this game (game-art file), Steam's portrait capsule
@@ -995,7 +1017,10 @@ def cover_sources(job, upath, tmp):
         if it.get('kind') == 'event' and it.get('file'):
             add('event art', os.path.join(upath, it['file']), it.get('url'))
     game = job.get('game')
-    for r in FP.recall(game, ['keyart'])[:2]:
+    standin = stand_in(job)                     # the art is another game's (Mohammad, 9 Dec 2026): never its logo on the
+    if standin:                                 # cover; Steam's logo-free hero art in place of the portrait capsule
+        print(f'opener: stand-in art ({standin}): logo-free art only on the cover', flush=True)
+    for r in ([] if standin else FP.recall(game, ['keyart'])[:2]):
         if r.get('url'):
             add('key art (kept)', FP.fetch(r['url'], art_dir), r['url'])
     apps = []
@@ -1008,14 +1033,14 @@ def cover_sources(job, upath, tmp):
             apps.append(a)
     arts = {app: steam_art(app) for app in apps[:2]}
     for app in apps[:2]:
-        u = arts[app]['portrait']
-        add('key art (Steam portrait)', FP.fetch(u, art_dir), u)
+        u = arts[app]['hero' if standin else 'portrait']
+        add('key art (Steam hero, no logo)' if standin else 'key art (Steam portrait)', FP.fetch(u, art_dir), u)
     pages = [job.get('footage_source')] + [it.get('page') for it in items if it.get('page')]
     for nm in dict.fromkeys(x for x in (job.get('game_short'), game) if x):   # the PlayStation store page by the game's
         slug = re.sub(r'[^a-z0-9]+', '-', re.sub(r"[™®©':]", '', str(nm).lower()).replace('&', 'and')).strip('-')
         if slug:                                # name (Fortnite and Spyro, 7 Dec 2026: no Steam art with the character)
             pages.append(f'https://www.playstation.com/en-us/games/{slug}/')
-    for pg in pages:
+    for pg in ([] if standin else pages):       # store hero art carries the game's logo
         if pg and any(h in pg for h in ('playstation.com', 'nintendo.com', 'xbox.com')):
             img = FP._og_image(pg)
             if img:

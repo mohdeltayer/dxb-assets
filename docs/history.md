@@ -4439,3 +4439,10 @@ allowed under the freeze because it was stopping posts: the server grammar stage
 fill reading UTC times and a bare date, the "p2" label, and the one-line instruction on the board. First built after the
 fix: Injustice 3 (leak), PIF/EA (report), Fallout Shelter: The Experiment (official). KotOR and Crusader Kings III were
 over 24 hours from their first report and stay dropped. Rules in CLAUDE.md and STYLE.md under the same heading.
+
+## A cover never shows another game's logo (Mohammad, 9 Dec 2026)
+After checking Publer and Instagram: Injustice 3's cover showed the «INJUSTICE 2» logo and the Fallout reality show's the
+Fallout 76 logo; one chip colour for one story; each Reel uploaded once and reused on the three networks. Surviving Mars
+(9 Dec 11:35Z) went out on a DLC screenshot cover: the key-art renders had cut the art, so production set the DLC's own
+screenshot as the cover (the DLC-art rule of 7 Dec) and scheduled that render; the two key-art renders in the library
+were the earlier attempts, all uploaded under one file name. Rules in CLAUDE.md and STYLE.md under the same heading.

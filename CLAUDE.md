@@ -956,3 +956,11 @@ takes the start of that day), noted. Every Reel from a Production 2 slip carries
 every slip unless its "by" or a note opening on p1 says Production 1). The schedule stage stays a fresh connector read. Switch back: in
 slipwatch.writer_problems and slip.build remove the server_grammar call, and in slipwatch.run and slip.build remove the
 server_gate fallback (the old refusal returns). Detail: STYLE.md and docs/history.md under the same heading.
+
+## A cover never shows another game's logo (Mohammad, 9 Dec 2026; a fix, not a layout change)
+Case: Injustice 3 went to cover on the «INJUSTICE 2» poster, the Fallout TV show on the Fallout 76 poster. When a job's
+pictures are another game's (its credit or spoken text says «اللقطات من لعبة X» or «الصور: لعبة X», or "stand_in": "X",
+and X is not in the headline), `opener.cover_sources` uses only logo-free art: Steam's wide hero art in place of the
+portrait capsule, no kept or store art (both carry the logo). A cover may show the other game's logo only when the
+caption and a small on-screen credit say which game the art is from. Each Reel is uploaded to Publer once and that
+upload is reused for Instagram, X and Threads (the server's upload by file name first, `lookup_publer_media`).

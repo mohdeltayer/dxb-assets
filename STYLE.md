@@ -1620,3 +1620,11 @@ change a number, a Latin name or a link is not applied (the field stays as writt
 last 48 hours of newsroom/submissions.jsonl and published.jsonl plus the last session snapshot; a story already
 scheduled or live by either lane stops there as before. Labels: "p2" joins the Reel's and the quick card's labels when
 the story file says made_by p2.
+
+## A cover never shows another game's logo (Mohammad, 9 Dec 2026)
+`opener.stand_in(job)` reads the other game's name from the job's credits and spoken text («اللقطات من لعبة X»، «الصور:
+لعبة X»; a publisher credit such as «اللقطات: Rockstar Games» does not count) or "stand_in". With it the cover sources
+skip the kept key art and the store hero art and take Steam's library hero (no logo) instead of the portrait capsule;
+the log prints "opener: stand-in art (X)". Prefer the show's or the item's own official art when it exists (1000 px or
+wider, no burnt-in text); the Fallout show's only official image was a 780 px trailer thumbnail with «OFFICIAL TRAILER»
+on it, so the series art went on the cover and the caption says so. Publer uploads: one per Reel, reused on all three.
