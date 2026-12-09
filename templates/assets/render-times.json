@@ -276168,5 +276168,226 @@
   "sound": "trailer",
   "footage": true,
   "upload_secs": 5.0
+ },
+ {
+  "name": "sbox-free-to-play-dec-15-borealis-renderer-facepunch-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-09T06:26Z",
+  "stages": {
+   "checks": 5.9,
+   "montage": 16.3,
+   "text": 28.9,
+   "audio": 0.4,
+   "outro": 7.8
+  },
+  "total": 59.3,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-09T06:25Z",
+  "finished_at": "2026-12-09T06:26Z",
+  "render_min": 0.99,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "sbox-free-to-play-dec-15-borealis-renderer-facepunch-game-jam-iii.mp4",
+    "start": 18.45,
+    "width": 1280,
+    "height": 720,
+    "fps": 60.0,
+    "mbps": 2.42,
+    "rows": 720,
+    "zoom": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 1,
+    "file": "sbox-free-to-play-dec-15-borealis-renderer-facepunch-game-jam-iii.mp4",
+    "start": 2.84,
+    "width": 1280,
+    "height": 720,
+    "fps": 60.0,
+    "mbps": 2.42,
+    "rows": 720,
+    "zoom": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 2,
+    "file": "borealis-trailer.mp4",
+    "start": 24.96,
+    "width": 1440,
+    "height": 1080,
+    "fps": 29.97,
+    "mbps": 5.49,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "sbox-free-to-play-dec-15-borealis-renderer-facepunch-game-jam-iii.mp4",
+    "start": 22.77,
+    "width": 1280,
+    "height": 720,
+    "fps": 60.0,
+    "mbps": 2.42,
+    "rows": 720,
+    "zoom": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 4,
+    "file": "sbox-free-to-play-dec-15-borealis-renderer-facepunch-game-jam-iii.mp4",
+    "start": 14.36,
+    "width": 1280,
+    "height": 720,
+    "fps": 60.0,
+    "mbps": 2.42,
+    "rows": 720,
+    "zoom": 2.67,
+    "lowbit": true
+   }
+  ],
+  "source_summary": {
+   "min_height": 720,
+   "max_zoom": 2.67,
+   "lowbit_shots": 4
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": true,
+   "tool": "cocktail-fork",
+   "clean": true,
+   "separate_secs": 2.4,
+   "audio_secs": 40.5,
+   "music_pct": 94.1,
+   "leak_pct": 0.6,
+   "thresholds": {
+    "leak_max_pct": 5.0,
+    "music_min_pct": 40.0
+   },
+   "cache": {
+    "hit": 3,
+    "miss": 0
+   },
+   "effects_shots": 5,
+   "mix_secs": 1.0,
+   "secs": 4.3
+  },
+  "cover_source": "key art",
+  "cover_fallback": "key art",
+  "cover_reason": "frames: black; figure cut by the edge; figure too small or partial (a hand, a back, a crowd); no character (an object, a hand or scenery)",
+  "lifeless": {
+   "score": 29.4,
+   "still_share": 0.357,
+   "longest_still": 2.5,
+   "cuts_per_10s": 2.01,
+   "held_under_text": 0.0,
+   "secs": 19.9,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 10.0,
+   "shots": 25.3,
+   "checks": 84.5,
+   "render": 219.3,
+   "after": 26.5
+  },
+  "softgate": {
+   "warnings": 7,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 1,
+     "step": "a",
+     "why": "sbox-free-to-play-dec-15-borealis-renderer-facepunch-game-jam-iii.mp4: shot ended before the first video frame (2.79 s); moved to 2.84 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 2,
+     "step": "a",
+     "why": "sbox-free-to-play-dec-15-borealis-renderer-facepunch-game-jam-iii.mp4: shot ended before the first video frame (2.79 s); moved to 2.84 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 3,
+     "step": "a",
+     "why": "sbox-free-to-play-dec-15-borealis-renderer-facepunch-game-jam-iii.mp4: shot ended before the first video frame (2.79 s); moved to 2.84 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "a",
+     "why": "sbox-free-to-play-dec-15-borealis-renderer-facepunch-game-jam-iii.mp4: shot ended before the first video frame (2.79 s); moved to 2.84 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 2,
+     "step": "a",
+     "why": "sbox-free-to-play-dec-15-borealis-renderer-facepunch-game-jam-iii.mp4 at 10.21 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "picture",
+     "slot": 3,
+     "step": "a",
+     "why": "sbox-free-to-play-dec-15-borealis-renderer-facepunch-game-jam-iii.mp4 at 22.77 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "a",
+     "why": "sbox-free-to-play-dec-15-borealis-renderer-facepunch-game-jam-iii.mp4 at 14.36 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "picture",
+     "slot": 0,
+     "step": "frames",
+     "why": "kept: source text: Hold info Hold info; source text: Puzzle Sorted Lanes Sort; source text: Rush Hour many cars"
+    },
+    {
+     "kind": "picture",
+     "slot": 1,
+     "step": "frames",
+     "why": "kept: source text: RUN AGAIN MONOCULTURE INTERACTIVE; too dark"
+    },
+    {
+     "kind": "picture",
+     "slot": 2,
+     "step": "frames",
+     "why": "kept: too dark"
+    },
+    {
+     "kind": "picture",
+     "slot": 3,
+     "step": "frames",
+     "why": "kept: source text: Puzzle Rush Hour Get; source text: Roadworks Get many cars; source text: Roadworks cars through you"
+    },
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "frames",
+     "why": "kept: source text: Catz Ratz Witch Cat; source text: Catz Wit Catz [text]"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 367,
+  "queue_wait_secs": 2,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1213,
+  "peak_mem_mb": 2327,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 112985,
+  "peak_disk_mb": 113928,
+  "min_disk_free_mb": 132179,
+  "setup_min": 0.18,
+  "story": "sbox-free-to-play-dec-15-borealis-renderer-facepunch",
+  "job_sha": "1a38afe5c2647e248139aae8f77e9c0f0b98e054",
+  "dispatches": 2,
+  "sound": "trailer",
+  "footage": true
  }
 ]
