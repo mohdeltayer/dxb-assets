@@ -1628,3 +1628,15 @@ skip the kept key art and the store hero art and take Steam's library hero (no l
 the log prints "opener: stand-in art (X)". Prefer the show's or the item's own official art when it exists (1000 px or
 wider, no burnt-in text); the Fallout show's only official image was a 780 px trailer thumbnail with «OFFICIAL TRAILER»
 on it, so the series art went on the cover and the caption says so. Publer uploads: one per Reel, reused on all three.
+
+## Roles, time limits, two ahead (Mohammad, 10 Dec 2026, 03:00 Dubai; overrides the freeze: it fixes posts not going out)
+Server: the clock and all mechanics (checks, mechanical fixes, builds, scheduling, expiry, alarms). Production 2: writes
+slips from the hand-off, nothing else. Production 1: the exceptions desk, two Reels always scheduled ahead, events,
+narrated pieces, every change to code and rules. Limits: a slip building within 15 minutes; exceptions resolved within two
+hours (fixed, built simpler, or dropped with a reason); two render attempts per story, the second steps down (official
+stills, shorter text), never a third; a finished Reel scheduled within 10 minutes; no gap over 60 minutes by day or 120 at
+night. Dashboard rows that stop carry a reason: old, overlap, unverified, language, credit, cover, footage, detail, render,
+hold, other (overlap names the earlier post and its date). Server switches in ops/cadence.json: slip_autoexpire (24 h from
+the first report, no update.new: dropped, reason old), corrected_versions (only posts live or scheduled in Publer make a
+duplicate), slip_stills_fallback (no decode-clean official video: official stills). A half-hourly scheduled task at :42
+schedules built Reels until PUBLER_POST_KEY is on the repository. Detail: docs/history.md under the same heading.

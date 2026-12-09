@@ -4446,3 +4446,23 @@ Fallout 76 logo; one chip colour for one story; each Reel uploaded once and reus
 (9 Dec 11:35Z) went out on a DLC screenshot cover: the key-art renders had cut the art, so production set the DLC's own
 screenshot as the cover (the DLC-art rule of 7 Dec) and scheduled that render; the two key-art renders in the library
 were the earlier attempts, all uploaded under one file name. Rules in CLAUDE.md and STYLE.md under the same heading.
+
+## Roles, time limits, two ahead (Mohammad, 10 Dec 2026, 03:00 Dubai; overrides the freeze: it fixes posts not going out)
+Server: the clock and all mechanics (checks, mechanical fixes, builds, scheduling, expiry, alarms). Production 2: writes
+slips from the hand-off, nothing else. Production 1: the exceptions desk, two Reels always scheduled ahead, events,
+narrated pieces, every change to code and rules. Limits: a slip building within 15 minutes; exceptions resolved within two
+hours (fixed, built simpler, or dropped with a reason); two render attempts per story, the second steps down (official
+stills, shorter text), never a third; a finished Reel scheduled within 10 minutes; no gap over 60 minutes by day or 120 at
+night. Dashboard rows that stop carry a reason: old, overlap, unverified, language, credit, cover, footage, detail, render,
+hold, other (overlap names the earlier post and its date). Server switches in ops/cadence.json: slip_autoexpire (24 h from
+the first report, no update.new: dropped, reason old), corrected_versions (only posts live or scheduled in Publer make a
+duplicate), slip_stills_fallback (no decode-clean official video: official stills). A half-hourly scheduled task at :42
+schedules built Reels until PUBLER_POST_KEY is on the repository. 
+
+Case (night of 9 to 10 Dec 2026): nothing posted after 00:30 Dubai and nothing was scheduled; slips sat failed waiting for a
+writer (Twin Peaks, Salt and Sacrilege, PS Plus: about 70 minutes each, not a dispatch delay: slipwatch dispatches on the
+first tick); the Publer gate kept Cyberpunk and GT7 on an old stop row after update.new (fixed in slip.build); Tencent's
+third render ran 35 minutes and was stopped. The commonest render fault of the night was a cover hook too wide for two
+lines at 84 px (about 16 characters a line with a Latin name): Salt and Sacrilege, GTA VI online, Call of Juarez. Items
+13 (overlap expiry and topic matching), 14 (autofix at intake, with a replay card first) and 15 (dispatch timeout) are
+for Saturday 12 Dec.
