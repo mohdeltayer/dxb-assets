@@ -30,8 +30,8 @@
    "why": "blocked (end slate): moved to surviving-mars-relaunched-machine-utopia-out-now-paradox-surviving-mars-relaunched-machine-utopia-rda-trailer.mp4 at 49.11 s (evenly spaced)"
   }
  ],
- "job_to_pass_min": 13.7,
- "at": "2026-12-09T10:53:46Z",
+ "job_to_pass_min": 20.0,
+ "at": "2026-12-09T11:03:28Z",
  "findings": [],
  "notes": [
   "first frame: shot 0 surviving-mars-relaunched-machine-utopia-out-now-paradox-surviving-mars-relaunched-announcement-trailer.mp4 starts at 0.0 s, the video at 1.02 s; its first 1.02 s are lost",
@@ -47,7 +47,7 @@
   "first frame: shot 10 surviving-mars-relaunched-machine-utopia-out-now-paradox-surviving-mars-relaunched-announcement-trailer.mp4 starts at 0.0 s, the video at 1.02 s; its first 1.02 s are lost",
   "length 29.3 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
   "pace: nothing changes for 4.6 s at 0.0, 4.6 s at 16.7 (change every 4 s)",
-  "render_job: audio split: applied; music_pct 58.2; leak_pct 0.2; cache {'hit': 0, 'miss': 6}; separate_secs 10.0; secs 15.9",
+  "render_job: audio split: applied; music_pct 58.2; leak_pct 0.2; cache {'hit': 6, 'miss': 0}; separate_secs 3.4; secs 5.9",
   "render_job: lifeless: {\"score\": 31.4, \"still_share\": 0.267, \"longest_still\": 2.4, \"cuts_per_10s\": 0.94, \"held_under_text\": 0.0, \"secs\": 31.8, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
  ],
  "autofixed": [
@@ -180,7 +180,7 @@
  "person_shown": "n/a",
  "sound": "trailer",
  "shot_read": {
-  "secs": 25.3,
+  "secs": 0.0,
   "files": {
    "surviving-mars-relaunched-machine-utopia-out-now-paradox-surviving-mars-relaunched-announcement-trailer.mp4": {
     "secs": 0.0,
@@ -207,8 +207,8 @@
     "incomplete": null
    },
    "surviving-mars-relaunched-machine-utopia-out-now-paradox-surviving-mars-relaunched-machine-utopia-rda-trailer.mp4": {
-    "secs": 25.3,
-    "cached": false,
+    "secs": 0.0,
+    "cached": true,
     "stages": {
      "decode": 9.7,
      "autofocus": 25.0,
@@ -222,15 +222,14 @@
  },
  "job_path": "jobs/done/surviving-mars-relaunched-machine-utopia-out-now-paradox.json",
  "stage_minutes": {
-  "queue": 4.03,
+  "queue": 10.82,
   "setup": 0.22,
-  "fetch": 0.79,
-  "shots": 1.2,
-  "checks": 2.27,
-  "render": 3.53,
-  "after": 1.15,
-  "upload": 0.13,
-  "job": 8.95
+  "fetch": 0.52,
+  "shots": 1.02,
+  "checks": 2.14,
+  "render": 3.67,
+  "after": 1.17,
+  "job": 8.52
  },
  "job_after_autofix": {
   "name": "surviving-mars-relaunched-machine-utopia-out-now-paradox",
