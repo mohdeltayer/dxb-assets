@@ -227,8 +227,8 @@
   "sound": "yes: trailer sound from the first shot, split per shot on the server",
   "picture matches the lines": "n/a: shots are picked by the server; the editor reviews the look frames at the ticket"
  },
- "opener_hook": "سينتهي طلب أقراص PS5\nفي 1 ديسمبر 2027",
- "hook_short": "سينتهي طلب أقراص PS5\nفي 1 ديسمبر 2027",
+ "opener_hook": "آخر طلب لأقراص PS5\nفي 1 ديسمبر 2027",
+ "hook_short": "آخر طلب لأقراص PS5\nفي 1 ديسمبر 2027",
  "hook_names": [
   "PS5"
  ],
@@ -250,5 +250,9 @@
   10,
   11,
   12
- ]
+ ],
+ "rerender": {
+  "reason": "text",
+  "note": "cover hook «سينتهي طلب أقراص PS5» did not fit 84 px; the hook that fit on 8 Dec, with «في»"
+ }
 }
