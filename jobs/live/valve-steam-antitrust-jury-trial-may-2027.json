@@ -130,10 +130,10 @@
   ]
  ],
  "spoken": "ستبدأ في 17 مايو 2027 محاكمة أمام هيئة محلفين في دعوى جماعية تتهم شركة Valve بالاحتكار بسبب عمولة 30 بالمئة على Steam. ويشمل المدعون نحو 32 ألف مطوّر وناشر، ولم تتم أي تسوية لأن Valve ترفضها، بحسب GameDiscoverCo. ولم تعلّق Valve على الخبر، واللقطات من لعبة Counter-Strike 2.",
- "headline": "لعبة Counter-Strike 2\nمحاكمة Valve بتهمة\nاحتكار Steam في مايو 2027",
+ "headline": "محاكمة Valve في مايو 2027\nبتهمة احتكار Steam",
  "label": "تقرير",
  "game": "Counter-Strike 2",
- "game_short": null,
+ "game_short": "Valve",
  "game_key": "counter strike ii",
  "genre": [
   "business"
@@ -188,5 +188,15 @@
   5,
   6,
   7
- ]
+ ],
+ "opener_hook": "محاكمة Valve بتهمة احتكار Steam",
+ "hook_short": "محاكمة Valve في مايو 2027",
+ "hook_names": [
+  "Valve",
+  "Steam"
+ ],
+ "rerender": {
+  "reason": "cover hook fix",
+  "note": "9 Dec 2026: v1 failed qc, the «لعبة Counter-Strike 2» line made the hook too long; a company story takes no game line now"
+ }
 }

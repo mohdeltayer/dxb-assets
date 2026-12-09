@@ -130,10 +130,10 @@
   ]
  ],
  "spoken": "يدرس صندوق الاستثمارات العامة السعودي دمج شركة EA مع شركة Savvy Games Group التابعة له، بحسب موقع GamesRadar. ويأتي ذلك بعد صفقة الاستحواذ على EA بقيمة 55 مليار دولار. ولم يؤكد الصندوق ولا EA الخبر بعد. واللقطات المعروضة من لعبة Battlefield 6.",
- "headline": "لعبة Battlefield 6\nصندوق الاستثمارات يدرس\nدمج EA مع Savvy Games",
+ "headline": "صندوق الاستثمارات يدرس\nدمج EA مع Savvy Games",
  "label": "تقرير",
  "game": "Battlefield 6",
- "game_short": "Battlefield 6",
+ "game_short": "Savvy Games",
  "game_key": "battlefield vi",
  "genre": [
   "business"
@@ -190,5 +190,13 @@
   5,
   6,
   7
- ]
+ ],
+ "hook_names": [
+  "EA",
+  "Savvy Games"
+ ],
+ "rerender": {
+  "reason": "cover hook fix",
+  "note": "9 Dec 2026: v1 failed qc, the hook names the companies, not the stand-in game; hook_names set"
+ }
 }
