@@ -8,10 +8,12 @@ Raw file, no clone: `https://raw.githubusercontent.com/mohdeltayer/dxb-assets/ma
 3. Slip alarms: a slip named "not built" on the work order: fix the field it names and push it again, or add "dropped".
 4. Unfinished from the last run (work order 1b), then the scout: fresh server digest (forced refspec), carried leads first.
 5. Per story: verify in 10 minutes (5 breaking); no primary is a label (تقرير، تسريب، شائعة), never a hold.
-6. Write the slip: both Arabic passes, the grammar stamp, the game, the footage handle, first_report in words.
+6. Write the slip: the Arabic written with arabic-games-film-editor, the game, the footage handle, first_report in words
+   (with the UTC time). Do not run the grammar-stamp step: the server stamps (Mohammad, 9 Dec 2026).
 7. Person stories are slips too: "kind": "people" and "person": {"name", "role", "photo" if you have one}.
-8. Push the slip to dxb-queue `desk/slips/<YYYY-MM-DD-slug>.json`. Your job ends here: the server fills first_report_at,
-   runs the Publer gate, dispatches slip.yml, renders on the server lane and schedules (`templates/slipwatch.py`).
+8. Push the slip to dxb-queue `desk/slips/<YYYY-MM-DD-slug>.json`. Write the slip only. The server stamps, gates and
+   builds: it runs the grammar stage, fills first_report_at, runs the Publer gate, dispatches slip.yml, renders on the
+   server lane and schedules (`templates/slipwatch.py`); the Reel carries the label "p2".
 9. End with one board run line: slips pushed, stories dropped with one of the four reasons, orders done.
 
 ## The Reel layout: the template contract (Mohammad, 7 Dec 2026; locked)
