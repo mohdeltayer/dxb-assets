@@ -1,10 +1,33 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-09T18:00:22Z",
- "seq": 1495,
+ "generated_at": "2026-12-09T18:30:15Z",
+ "seq": 1496,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 37329,
+   "source": "PlayStation (YouTube)",
+   "source_kind": "youtube",
+   "title": "Wish Upon A Llama - Launch Trailer | PS5 & PS4 Games",
+   "url": "https://www.youtube.com/watch?v=UgXINxVjUQk",
+   "published": "2026-12-09T18:15Z",
+   "first_seen": "2026-12-09T18:30:15Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i2.ytimg.com/vi/UgXINxVjUQk/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=UgXINxVjUQk"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1496
+  }
+ ],
+ "recent": [
   {
    "id": 37267,
    "source": "Xbox Wire",
@@ -21,9 +44,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1495
-  }
- ],
- "recent": [
+  },
   {
    "id": 37190,
    "source": "Xbox Wire",
@@ -920,76 +941,13 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1436
-  },
-  {
-   "id": 35590,
-   "source": "Marvel Entertainment (YouTube)",
-   "source_kind": "youtube",
-   "title": "Avengers: Doomsday | Official Clip \"We've Got Trust Issues\"",
-   "url": "https://www.youtube.com/watch?v=qfp8ZMglYvQ",
-   "published": "2026-12-08T18:00Z",
-   "first_seen": "2026-12-08T18:20:05Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i2.ytimg.com/vi/qfp8ZMglYvQ/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=qfp8ZMglYvQ"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1435
-  },
-  {
-   "id": 35589,
-   "source": "Xbox (YouTube)",
-   "source_kind": "youtube",
-   "title": "Microsoft Flight Simulator | Embraer Praetor 600",
-   "url": "https://www.youtube.com/watch?v=5ysdaQzEUSo",
-   "published": "2026-12-08T18:00Z",
-   "first_seen": "2026-12-08T18:10:14Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i2.ytimg.com/vi/5ysdaQzEUSo/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=5ysdaQzEUSo"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1434
-  },
-  {
-   "id": 35585,
-   "source": "PlayStation (YouTube)",
-   "source_kind": "youtube",
-   "title": "The Planet Crafter - Magnetaris DLC Out Now | PS5 Games",
-   "url": "https://www.youtube.com/watch?v=UsLoVDY4yKA",
-   "published": "2026-12-08T18:00Z",
-   "first_seen": "2026-12-08T18:05:15Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i2.ytimg.com/vi/UsLoVDY4yKA/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=UsLoVDY4yKA"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1433
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-09T18:00:14Z",
+  "last_poll_at": "2026-12-09T18:30:15Z",
   "sources_enabled": 112,
-  "sources_ok": 110,
+  "sources_ok": 112,
   "sources_failing": 0,
   "failed": []
  }
