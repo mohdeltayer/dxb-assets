@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-09T07:52:06Z",
- "seq": 1473,
+ "generated_at": "2026-12-09T08:52:06Z",
+ "seq": 1474,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [],
  "recent": [
@@ -1200,16 +1200,10 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-09T07:50:15Z",
+  "last_poll_at": "2026-12-09T08:50:04Z",
   "sources_enabled": 112,
-  "sources_ok": 92,
-  "sources_failing": 5,
-  "failed": [
-   "Electronic Arts (YouTube) (HTTP 503, 3x)",
-   "Marvel Entertainment (YouTube) (HTTP 503, 3x)",
-   "Nintendo of America (YouTube) (HTTP 503, 3x)",
-   "Rockstar Games (YouTube) (HTTP 503, 3x)",
-   "Xbox (YouTube) (HTTP 503, 2x)"
-  ]
+  "sources_ok": 112,
+  "sources_failing": 0,
+  "failed": []
  }
 }
