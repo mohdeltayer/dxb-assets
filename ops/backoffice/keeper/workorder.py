@@ -151,7 +151,7 @@ def posts_from_server(server):
     groups = {}
     for p in (server or {}).get('posts', []) or []:
         at = t(p.get('at'))
-        if not at:
+        if not at or p.get('state') in ('draft', 'failed'):   # drafts and failed posts are not posts (9 Dec 2026)
             continue
         k = at.strftime('%Y-%m-%dT%H:%M')
         g = groups.setdefault(k, {'at': at, 'state': 'scheduled', 'labels': set(), 'networks': {}})
@@ -883,12 +883,132 @@ def slip_alarms(now, path='newsroom/slipwatch.json'):
             for sid, age, what in rows]
 
 
+# ---------------------------------------------------------------------------------------------
+# Publish check, draft flag, Instagram silence (Mohammad via advisor, order 9 Dec 2026 Part 2). Read from the server's
+# Publer read only (no ids or links in it); alerts only: nothing here posts, schedules or publishes anything.
+# ---------------------------------------------------------------------------------------------
+NETS = ('instagram', 'x', 'threads')
+PUBLISH_GRACE_MIN = 20       # a post still not published 20 minutes after its time
+DRAFT_WARN_MIN = 30          # a dated draft is flagged from 30 minutes before its date
+SILENCE_MIN = 90             # nothing published on Instagram for 90 minutes
+SILENCE_HOURS = (12, 24)     # Dubai
+HOLD_LABEL = re.compile(r'^(hold|held|held[ -]for[ -]mohammad|on[ -]hold)$', re.I)
+HOLD_LINE = re.compile(r'^\s*-?\s*HOLD\b(?!.*\b(lifted|over|ended)\b)', re.I | re.M)
+
+
+def _story(labels):
+    for l in labels or ():
+        if str(l).startswith('story:'):
+            return str(l)[6:]
+    return None
+
+
+def raw_posts(server):
+    out = []
+    for p in (server or {}).get('posts', []) or []:
+        at = t(p.get('at'))
+        if at and p.get('network') in NETS:
+            out.append({'at': at, 'network': p['network'], 'state': p.get('state') or '', 'labels': _labels(p.get('labels')),
+                        'reason': scrub(str(p.get('reason') or ''))[:160]})
+    return out
+
+
+def publish_check(server, now):
+    """A Reel is done only when Publer shows it published on Instagram, X and Threads. Rows: failed posts (with
+    Publer's reason) and Reels still not published on every network PUBLISH_GRACE_MIN after their time."""
+    rows = {}
+    for p in raw_posts(server):
+        if p['state'] == 'draft' or quick_only(p['labels']):
+            continue
+        key = _story(p['labels']) or p['at'].strftime('%Y-%m-%dT%H:%M')
+        r = rows.setdefault(key, {'at': p['at'], 'nets': {}, 'reasons': []})
+        r['at'] = min(r['at'], p['at'])
+        r['nets'][p['network']] = p['state']
+        if p['state'] == 'failed' and p['reason']:
+            r['reasons'].append('%s: %s' % (p['network'], p['reason']))
+    out = []
+    for key, r in rows.items():
+        if now - r['at'] < dt.timedelta(minutes=PUBLISH_GRACE_MIN) or now - r['at'] > dt.timedelta(hours=24):
+            continue
+        failed = [n for n, s in r['nets'].items() if s == 'failed']
+        missing = [n for n in NETS if r['nets'].get(n) != 'published' and n not in failed]
+        if failed:
+            out.append({'key': 'failed|%s|%s' % (key, ','.join(sorted(failed))), 'kind': 'post-failed',
+                        'line': 'failed in Publer: %s at %s on %s%s' % (key, dub(r['at']), ', '.join(failed),
+                                ('; Publer says ' + '; '.join(r['reasons'])) if r['reasons'] else ''),
+                        'clears': 'reschedule once at the next free slot (the existing rule), then report with Publer\'s reason'})
+        elif missing and any(s == 'published' for s in r['nets'].values()):
+            out.append({'key': 'unpub|%s|%s' % (key, ','.join(missing)), 'kind': 'not-published',
+                        'line': 'not published everywhere: %s at %s, missing on %s' % (key, dub(r['at']), ', '.join(missing)),
+                        'clears': 'the missing platform posted, or rescheduled once and reported'})
+    return out
+
+
+def draft_alarms(server, now):
+    """A dated draft not marked as a hold, from DRAFT_WARN_MIN before its date: flag only, never publish it."""
+    out = []
+    for p in raw_posts(server):
+        if p['state'] != 'draft' or any(HOLD_LABEL.match(l) for l in p['labels']):
+            continue
+        if not (now - dt.timedelta(minutes=5) <= p['at'] <= now + dt.timedelta(minutes=DRAFT_WARN_MIN)):
+            continue
+        key = _story(p['labels']) or 'unlabelled'
+        out.append({'key': 'draft|%s|%s|%s' % (key, p['network'], p['at'].strftime('%Y%m%d%H%M')), 'kind': 'draft-dated',
+                    'line': 'this is a draft and will not publish: %s on %s, dated %s' % (key, p['network'], dub(p['at'])),
+                    'clears': 'scheduled by production, or labelled hold, or deleted; never published automatically'})
+    return out
+
+
+def board_hold(board, board_md):
+    """A hold from Mohammad on the desk board: board.json "holds" with no end in the past, or a «HOLD» line."""
+    now = dt.datetime.now(UTC)
+    for h in (board or {}).get('holds') or []:
+        until = t(h.get('until')) if isinstance(h, dict) else None
+        if until is None or until > now:
+            return True
+    return bool(board_md and HOLD_LINE.search(board_md))
+
+
+def silence_alarm(server, now, board=None, board_md=None):
+    """Nothing published on Instagram for SILENCE_MIN minutes between 12:00 and 24:00 Dubai: one alert per silence
+    (keyed on the last post), with how long and what is next; silent while Mohammad's hold is on the board."""
+    if (server or {}).get('posts') is None:
+        return []
+    d = now.astimezone(DUBAI)
+    if not SILENCE_HOURS[0] <= d.hour < SILENCE_HOURS[1] or board_hold(board, board_md):
+        return []
+    ps = raw_posts(server)
+    pub = [p['at'] for p in ps if p['network'] == 'instagram' and p['state'] == 'published' and p['at'] <= now]
+    last = max(pub) if pub else None
+    if last and now - last < dt.timedelta(minutes=SILENCE_MIN):
+        return []
+    nxt = sorted((p for p in ps if p['network'] == 'instagram' and p['state'] == 'scheduled' and p['at'] > now),
+                 key=lambda p: p['at'])
+    gap = int((now - last).total_seconds() // 60) if last else None
+    return [{'key': 'silence|%s' % (last.strftime('%Y%m%d%H%M') if last else d.strftime('%Y%m%d')), 'kind': 'ig-silence',
+             'line': 'nothing published on Instagram for %s; next in the queue: %s' % (
+                 ('%d min (last %s)' % (gap, dub(last))) if last else 'the whole window',
+                 ('%s at %s' % (_story(nxt[0]['labels']) or 'a post', dub(nxt[0]['at']))) if nxt else 'nothing scheduled'),
+             'clears': 'a Reel published on Instagram (alert only: nothing is posted by the keeper)'}]
+
+
+def inbox_cards(alarms, now):
+    """Card-shaped rows for the inbox mirror (keeper/inbox.json): the order's three alerts. No ids or links."""
+    kinds = {'ig-silence': 'Instagram silent', 'draft-dated': 'Draft with a date', 'post-failed': 'Post failed',
+             'not-published': 'Not published everywhere'}
+    return [{'id': 'keeper-' + re.sub(r'[^A-Za-z0-9_-]+', '-', a['key'])[:120], 'kind': 'fyi', 'to': 'mohammad',
+             'from': 'keeper', 'title': '%s: %s' % (kinds[a['kind']], a['line'][:90]), 'summary': a['line'],
+             'body': a['line'] + '\nClears with: ' + a['clears'], 'created_at': iso(now)}
+            for a in alarms if a['kind'] in kinds]
+
+
 def build(board, now, posts, orders=None, mirror=None, digest=None, server=None, history=None, server_at=None, times=None,
           incomplete=None, board_md=None):
     unfin = unfinished(incomplete, now)
     # adv-20261118-templates-never-refuse D: one alarm (gap); the hop checks, unfinished rows and render counts are notes,
     # the bed streak and the render-count alarm are dropped (the templates never refuse, sound falls back on its own)
     alarms = gap_alarm(posts, now) + empty_run_alarm(board_md, digest, now) + slip_alarms(now) + cover_alarms(times, now)
+    alarms += publish_check(server, now) + draft_alarms(server, now) + silence_alarm(server, now, board, board_md)
     notes = hop_alarms(board, now, posts, mirror, server, history, server_at) + incomplete_alarms(unfin)
     sp_alarms, sp_notes = serverpost_items(now, posts=posts)
     alarms = alarms + sp_alarms
@@ -1119,6 +1239,9 @@ def run(args):
     out = args.out
     os.makedirs(out, exist_ok=True)
     hop = {'generated_at': iso(now), 'alarms': wo['alarms']}
+    with open(os.path.join(out, 'inbox.json'), 'w', encoding='utf-8') as f:   # for the inbox mirror (9 Dec 2026)
+        json.dump({'generated_at': iso(now), 'cards': inbox_cards(wo['alarms'], now)}, f, ensure_ascii=False, indent=1)
+        f.write('\n')
     with open(os.path.join(out, 'hop.json'), 'w', encoding='utf-8') as f:
         json.dump(hop, f, ensure_ascii=False, indent=1)
         f.write('\n')

@@ -742,6 +742,19 @@ the word, and the timing aligns them with diacritics stripped. The pronunciation
 <job> <take>` (the take transcribed against the script). A wrong word: correct the vocalisation and generate once more,
 never the same text twice; still wrong: a Publer draft with a note for Mohammad. This catches wrong words, not every vowel.
 
+## Publish check, draft flag, Instagram silence (Mohammad, 9 Dec 2026, order Part 2)
+The keeper (dxb-render-1 timer, keeper.yml, ops/backoffice/keeper/workorder.py) also reads Publer's drafts and failed
+posts. 1. A Reel counts as done only when Publer shows it published on Instagram, X and Threads; a failed post is
+rescheduled once by production, then reported with Publer's reason (alarm post-failed; not-published when a platform
+is still missing 20 minutes after its time). 2. A dated DRAFT not labelled hold (hold, held, held for Mohammad) is
+flagged from 30 minutes before its date ("this is a draft and will not publish"); never published or scheduled
+automatically. Drafts made on his order carry the Publer label "hold". 3. Instagram silence: nothing published on
+Instagram for 90 minutes between 12:00 and 24:00 Dubai gives one push and one inbox card (how long, what is next), one
+per silence, silent while a hold from Mohammad is on the desk board (board.json "holds", or a line starting «- HOLD»).
+Alerts only. Pushes go by ntfy (one per alarm key); cards come from keeper-status keeper/inbox.json through the inbox
+mirror. No Publer ids, links or tokens in any card, log or public file. It needs the read key on the server
+(/etc/dxb-keeper/publer.key); without it the keeper says "publer: not read".
+
 ## One story, one post: the Publer gate (Mohammad, 6 Dec 2026, after Overwatch Hudson went out twice)
 Case: one Production 2 job posted on all three platforms at 10:51 and 13:00 Dubai, labelled
 story:2026-12-06-overwatch-hudson-gameplay-trailer-season-6-dec-8 and story:overwatch-hudson-gameplay-trailer-season-6.

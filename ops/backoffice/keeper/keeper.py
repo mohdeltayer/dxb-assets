@@ -564,6 +564,12 @@ def _publer_get(path, key, workspace=None, timeout=30):
         return json.loads(r.read().decode('utf-8') or 'null')
 
 
+def redact(s):
+    """No ids, tokens or links in what leaves the server (order 9 Dec 2026 Part 2, item 4)."""
+    s = re.sub(r'https?://\S+', '[link]', s)
+    return re.sub(r'[A-Za-z0-9_\-]{16,}', '[redacted]', s)
+
+
 class PublerReader:
     """Reads scheduled and published posts between two times. fetch() returns [{'network', 'state', 'at', 'id',
     'link'}] or raises; errors are reported with the key and ids removed."""
@@ -589,8 +595,9 @@ class PublerReader:
 
     def fetch(self, start, end):
         ws, out = self._workspace(), []
-        q = 'state[]=scheduled&state[]=published&from=%s&to=%s' % (start.strftime('%Y-%m-%dT%H:%M:%SZ'),
-                                                                  end.strftime('%Y-%m-%dT%H:%M:%SZ'))
+        # drafts with a date and failed posts too (order 9 Dec 2026 Part 2: the draft flag and the publish check)
+        q = 'state[]=scheduled&state[]=published&state[]=draft&state[]=failed&from=%s&to=%s' % (
+            start.strftime('%Y-%m-%dT%H:%M:%SZ'), end.strftime('%Y-%m-%dT%H:%M:%SZ'))
         for page in range(0, 10):
             r = self.get('/posts?%s&page=%d' % (q, page), self.key, ws)
             posts = (r or {}).get('posts') or []
@@ -599,9 +606,12 @@ class PublerReader:
                 at = parse_time(str(p.get('scheduled_at') or p.get('published_at') or ''))
                 if net and at:
                     st = str(p.get('state') or '').lower()
-                    out.append({'network': net, 'state': 'published' if st.startswith('publish') else 'scheduled'
-                                if st.startswith('schedul') else st, 'at': at, 'id': str(p.get('id') or ''),
-                                'link': p.get('post_link') or '', 'labels': label_names(p.get('labels'))})
+                    st = ('published' if st.startswith('publish') else 'scheduled' if st.startswith('schedul') else
+                          'draft' if st.startswith('draft') else 'failed' if st.startswith(('fail', 'error')) else st)
+                    reason = p.get('error') or p.get('error_message') or p.get('failure_reason') or ''
+                    out.append({'network': net, 'state': st, 'at': at, 'id': str(p.get('id') or ''),
+                                'link': p.get('post_link') or '', 'labels': label_names(p.get('labels')),
+                                'reason': redact(str(reason))[:160] if reason else ''})
             total = (r or {}).get('total_pages')
             if not posts or (total is not None and page + 1 >= int(total)):
                 break
@@ -668,7 +678,7 @@ class PayloadReader:
             at = parse_time(str(p.get('at') or ''))
             if at and start <= at <= end and p.get('network') in ('instagram', 'x', 'threads'):
                 out.append({'network': p['network'], 'state': p.get('state', ''), 'at': at, 'id': '', 'link': '',
-                            'labels': label_names(p.get('labels'))})
+                            'labels': label_names(p.get('labels')), 'reason': p.get('reason', '')})
         return out
 
 
@@ -677,8 +687,9 @@ LAST_READ = {}               # the last read of this pass: {'at', 'posts'} or {'
 
 def server_summary(now, line):
     """What the server sends GitHub's keeper: its Publer read without ids or links."""
-    posts = [{'at': p['at'].strftime('%Y-%m-%dT%H:%M:%SZ'), 'network': p['network'], 'state': p['state'],
-              'labels': p.get('labels') or []} for p in LAST_READ.get('posts') or []]
+    posts = [dict({'at': p['at'].strftime('%Y-%m-%dT%H:%M:%SZ'), 'network': p['network'], 'state': p['state'],
+                   'labels': p.get('labels') or []}, **({'reason': p['reason']} if p.get('reason') else {}))
+             for p in LAST_READ.get('posts') or []]
     return {'generated_at': now.strftime('%Y-%m-%dT%H:%M:%SZ'),
             'publer_read_at': LAST_READ['at'] if LAST_READ.get('posts') is not None else None,
             'publer': line, 'posts': posts if LAST_READ.get('posts') is not None else None,

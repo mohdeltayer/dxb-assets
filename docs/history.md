@@ -4395,3 +4395,19 @@ script)", first row ست = سِتّ), align() and phrase_times(vscript=) so capt
 pair_problems() (`narrate.py pair`), verify() (`narrate.py verify`, the take transcribed against the script, wrong words
 listed). voicecheck.spoken_onsets passes the voice script. Applied to the nominees job (voice_script written; the take is
 regenerated only on Mohammad's word on the sound). Undo: drop "voice_script" from a job (timing falls back to captions).
+
+## Publish check, draft flag, Instagram silence (Mohammad via advisor, 9 Dec 2026, order Part 2)
+The keeper (dxb-render-1 timer, keeper.yml, ops/backoffice/keeper/workorder.py) also reads Publer's drafts and failed
+posts. 1. A Reel counts as done only when Publer shows it published on Instagram, X and Threads; a failed post is
+rescheduled once by production, then reported with Publer's reason (alarm post-failed; not-published when a platform
+is still missing 20 minutes after its time). 2. A dated DRAFT not labelled hold (hold, held, held for Mohammad) is
+flagged from 30 minutes before its date ("this is a draft and will not publish"); never published or scheduled
+automatically. Drafts made on his order carry the Publer label "hold". 3. Instagram silence: nothing published on
+Instagram for 90 minutes between 12:00 and 24:00 Dubai gives one push and one inbox card (how long, what is next), one
+per silence, silent while a hold from Mohammad is on the desk board (board.json "holds", or a line starting «- HOLD»).
+Alerts only. Pushes go by ntfy (one per alarm key); cards come from keeper-status keeper/inbox.json through the inbox
+mirror. No Publer ids, links or tokens in any card, log or public file. It needs the read key on the server
+(/etc/dxb-keeper/publer.key); without it the keeper says "publer: not read".
+Code: keeper.py PublerReader reads draft and failed states and Publer's error text (redacted); workorder.py
+publish_check(), draft_alarms(), silence_alarm(), inbox_cards(); drafts and failed posts no longer count as posts for the
+cadence. Tests: test_publish_alerts.py. Undo: revert the commit; the alarms stop, nothing else changes.
