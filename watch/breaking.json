@@ -1,10 +1,32 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-09T22:52:11Z",
- "seq": 1506,
+ "generated_at": "2026-12-09T23:00:19Z",
+ "seq": 1507,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 37582,
+   "source": "Xbox (YouTube)",
+   "source_kind": "youtube",
+   "title": "Official Sea of Thieves Content Update Video | Season 22",
+   "url": "https://www.youtube.com/watch?v=NZp1odD3ZlY",
+   "published": "2026-12-09T22:39Z",
+   "first_seen": "2026-12-09T23:00:15Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i3.ytimg.com/vi/NZp1odD3ZlY/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=NZp1odD3ZlY"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1507
+  }
+ ],
  "recent": [
   {
    "id": 37431,
@@ -814,7 +836,7 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-09T22:50:15Z",
+  "last_poll_at": "2026-12-09T23:00:15Z",
   "sources_enabled": 112,
   "sources_ok": 111,
   "sources_failing": 0,
