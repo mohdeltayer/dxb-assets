@@ -1,10 +1,32 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-09T08:52:06Z",
- "seq": 1474,
+ "generated_at": "2026-12-09T09:45:22Z",
+ "seq": 1475,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 36591,
+   "source": "PlayStation (YouTube)",
+   "source_kind": "youtube",
+   "title": "Surviving Mars Relaunched - Machine Utopia Release Trailer | PS5 Games",
+   "url": "https://www.youtube.com/watch?v=mZeqZcKA-A8",
+   "published": "2026-12-09T09:30Z",
+   "first_seen": "2026-12-09T09:45:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i2.ytimg.com/vi/mZeqZcKA-A8/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=mZeqZcKA-A8"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1475
+  }
+ ],
  "recent": [
   {
    "id": 36270,
@@ -1175,32 +1197,11 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1406
-  },
-  {
-   "id": 34941,
-   "source": "Xbox (YouTube)",
-   "source_kind": "youtube",
-   "title": "Pizza Slice | XBOX Game Release",
-   "url": "https://www.youtube.com/watch?v=xGZoRrAvw-g",
-   "published": "2026-12-08T09:00Z",
-   "first_seen": "2026-12-08T09:15:14Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i1.ytimg.com/vi/xGZoRrAvw-g/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=xGZoRrAvw-g"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1404
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-09T08:50:04Z",
+  "last_poll_at": "2026-12-09T09:45:14Z",
   "sources_enabled": 112,
   "sources_ok": 112,
   "sources_failing": 0,
