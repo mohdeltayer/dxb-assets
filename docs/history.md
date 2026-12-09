@@ -4420,3 +4420,12 @@ nightly (01:07 Dubai)" are disabled; ops/cadence.json "build_desk": "paused" sto
 release-note alarms (keeper.desk_checks); ops/desks.json marks both tasks PAUSED so the desk audit prints no MISSING or
 FAILING line for them. It comes back only after its missing repos are added, on Mohammad's word: enable both tasks,
 set build_desk to "on" (or remove it), and restore the two statuses.
+
+## Six render guards (Mohammad via advisor, 9 Dec 2026, order Part 3)
+Order of 9 Dec, Part 3, after the GTA VI Samsung TVs Reel (inset trailer, source line measured about 27 px) and the
+Arkheron shutdown Reel (a «و» line opening on Xbox, a logo slate as the first body frame). Six autofixes: full width,
+still fill, cover reuse across games within 24 hours, «و» plus Latin and the two-line header with cuts, a clean first
+frame with the sound moved with it, a 40 px source line with the credit on a second line. Built on branch
+order-part3-guards, replayed on the last 10 done jobs plus the two cases before merge (render-replay). Rules in CLAUDE.md
+and STYLE.md under the same heading. Freeze (Part 5) from Thu 10 Dec 18:00 Dubai to Sat 12 Dec 12:00 Dubai: if the replay
+is not clean before then, the merge waits until Saturday 12:00.
