@@ -1039,7 +1039,9 @@ def build(slip, lane='live', resolve=True, root=ROOT, now=None):
         import publercheck as PC
         upd = slip.get('update') or ({'new': slip['repeat_ok']} if slip.get('repeat_ok') else None)
         why = PC.require(slip.get('id'), 'build', now)
-        if why and ('missing' in why or 'older than' in why):   # no session row: the server writes it (9 Dec 2026)
+        # no session row: the server writes it (9 Dec 2026); a slip that now declares an update is gated again, not held
+        # to an earlier stop row (10 Dec 2026: Cyberpunk and GT7 kept failing on their first stop after update.new)
+        if why and ('missing' in why or 'older than' in why or (upd and 'skip it' in why)):
             act, line = PC.server_gate(slip.get('id'), slip.get('game'), slip.get('instagram') or slip.get('x') or '',
                                        update=upd, now=now)
             res['flags'].append(line)
