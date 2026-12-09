@@ -12,16 +12,30 @@
  "split_fallback": "ladder",
  "footage": [
   {
-   "file": "ps-plus-game-catalog-december-astro-bot-mass-effect-playstat-ps-2.mp4",
-   "url": "https://gmedia.playstation.com/is/content/SIEPDC/global_pdc/en/games/pdps/a/as/astro-bot/videos/planets/astro-bot-planets-construction-derby-25jun24.mp4"
+   "file": "astro-bot-keyart.jpg",
+   "repo": "live/2026-12-09/astro-bot-keyart.jpg",
+   "url": "https://image.api.playstation.com/vulcan/ap/rnd/202406/0500/8f15268257b878597757fcc5f2c9545840867bc71fc863b1.png",
+   "kind": "keyart",
+   "subject": true
   },
   {
    "file": "ps-plus-game-catalog-december-astro-bot-mass-effect-playstat-ps-3.mp4",
    "url": "https://gmedia.playstation.com/is/content/SIEPDC/global_pdc/en/games/pdps/a/as/astro-bot/videos/planets/astro-bot-planets-creamy-canyon-25jun24.mp4"
   },
   {
+   "file": "ps-plus-game-catalog-december-astro-bot-mass-effect-playstat-ps-2.mp4",
+   "url": "https://gmedia.playstation.com/is/content/SIEPDC/global_pdc/en/games/pdps/a/as/astro-bot/videos/planets/astro-bot-planets-construction-derby-25jun24.mp4"
+  },
+  {
    "file": "ps-plus-game-catalog-december-astro-bot-mass-effect-playstat-ps-1.mp4",
    "url": "https://gmedia.playstation.com/is/content/SIEPDC/global_pdc/en/games/pdps/a/as/astro-bot/videos/planets/astro-bot-planets-mighty-chewy-25jun24.mp4"
+  },
+  {
+   "file": "dynasty-warriors-origins-launch-trailer.mp4",
+   "steam": 2384580,
+   "trailer": "DYNASTY WARRIORS: ORIGINS - Launch Trailer",
+   "trailer_id": "2384580",
+   "game": "Dynasty Warriors: Origins"
   },
   {
    "file": "mass-effect-legendary-edition-accolades-trailer.mp4",
@@ -43,6 +57,12 @@
   }
  ],
  "shots": [
+  [
+   "astro-bot-keyart.jpg",
+   null,
+   3.0,
+   0.5
+  ],
   [
    "ps-plus-game-catalog-december-astro-bot-mass-effect-playstat-ps-3.mp4",
    5.32,
@@ -77,87 +97,46 @@
    ]
   ],
   [
-   "ps-plus-game-catalog-december-astro-bot-mass-effect-playstat-ps-1.mp4",
-   5.19,
-   2.2,
-   [
-    [
-     0.0,
-     0.841
-    ]
-   ]
+   "dynasty-warriors-origins-launch-trailer.mp4",
+   "auto",
+   2.6,
+   null
   ],
   [
-   "ps-plus-game-catalog-december-astro-bot-mass-effect-playstat-ps-1.mp4",
-   7.39,
-   2.2,
-   [
-    [
-     0.0,
-     0.841
-    ]
-   ]
+   "dynasty-warriors-origins-launch-trailer.mp4",
+   "auto",
+   2.6,
+   null
   ],
   [
-   "ps-plus-game-catalog-december-astro-bot-mass-effect-playstat-ps-1.mp4",
-   0.0,
-   2.2,
-   [
-    [
-     0.0,
-     0.841
-    ]
-   ]
-  ],
-  [
-   "ps-plus-game-catalog-december-astro-bot-mass-effect-playstat-ps-1.mp4",
-   2.2,
-   5.04,
-   [
-    [
-     0.0,
-     0.841
-    ]
-   ]
+   "dynasty-warriors-origins-launch-trailer.mp4",
+   "auto",
+   2.6,
+   null
   ],
   [
    "mass-effect-legendary-edition-accolades-trailer.mp4",
-   9.49,
-   2.16,
-   0.52
+   "auto",
+   5.0,
+   null
   ],
   [
    "tetris-forever-tetris-forever-launch-trailer.mp4",
-   41.47,
-   2.2,
-   [
-    [
-     0.0,
-     0.563
-    ]
-   ]
+   "auto",
+   2.6,
+   null
   ],
   [
    "tetris-forever-tetris-forever-launch-trailer.mp4",
-   37.92,
-   2.2,
-   [
-    [
-     0.0,
-     0.563
-    ]
-   ]
+   "auto",
+   2.6,
+   null
   ],
   [
    "tetris-forever-tetris-forever-launch-trailer.mp4",
-   20.97,
-   2.2,
-   [
-    [
-     0.0,
-     0.313
-    ]
-   ]
+   "auto",
+   2.6,
+   null
   ]
  ],
  "lines": [
@@ -325,7 +304,9 @@
  },
  "bed_reason": "the Astro Bot store trailer copy has no audio stream; list of several games",
  "rerender": {
-  "reason": "render failed",
-  "note": "9 Dec 2026: render 1 credit too long, render 2 the sound file had no audio; bed now. Never posted."
- }
+  "reason": "cover and shots did not match the lines",
+  "note": "9 Dec 2026: v1 cover was the Mass Effect box under an Astro Bot headline, the Dynasty Warriors and Mass Effect lines ran over Astro Bot shots; now Astro Bot key art and each game on its own line. v1 never posted."
+ },
+ "story_image": "live/2026-12-09/astro-bot-keyart.jpg",
+ "cover_subject": "Astro Bot"
 }
