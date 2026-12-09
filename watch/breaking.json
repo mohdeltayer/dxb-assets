@@ -1,10 +1,32 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-09T14:15:31Z",
- "seq": 1482,
+ "generated_at": "2026-12-09T14:52:06Z",
+ "seq": 1483,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [
+ "items": [],
+ "recent": [
+  {
+   "id": 36915,
+   "source": "Nintendo of America (YouTube)",
+   "source_kind": "youtube",
+   "title": "Pokémon Pokopia – Dazzling Decorations Launch Trailer – Nintendo Switch 2",
+   "url": "https://www.youtube.com/watch?v=1vlPNax4hHA",
+   "published": "2026-12-09T14:00Z",
+   "first_seen": "2026-12-09T14:15:15Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i2.ytimg.com/vi/1vlPNax4hHA/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=1vlPNax4hHA"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1482
+  },
   {
    "id": 36914,
    "source": "PlayStation Blog",
@@ -42,29 +64,6 @@
    "breaking_source": true,
    "breaking_seq": 1482
   },
-  {
-   "id": 36915,
-   "source": "Nintendo of America (YouTube)",
-   "source_kind": "youtube",
-   "title": "Pokémon Pokopia – Dazzling Decorations Launch Trailer – Nintendo Switch 2",
-   "url": "https://www.youtube.com/watch?v=1vlPNax4hHA",
-   "published": "2026-12-09T14:00Z",
-   "first_seen": "2026-12-09T14:15:15Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i2.ytimg.com/vi/1vlPNax4hHA/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=1vlPNax4hHA"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1482
-  }
- ],
- "recent": [
   {
    "id": 36913,
    "source": "PlayStation (YouTube)",
@@ -1039,7 +1038,7 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-09T14:15:15Z",
+  "last_poll_at": "2026-12-09T14:50:05Z",
   "sources_enabled": 112,
   "sources_ok": 112,
   "sources_failing": 0,
