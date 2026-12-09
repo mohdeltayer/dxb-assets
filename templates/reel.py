@@ -66,6 +66,22 @@ def rtl_starts(lines, what):
                              f'screen; reword with a space («لجهاز Switch 2», «و Zelda» or «وسلسلة Zelda»): {ln}')
 
 
+
+def arabic_lead_credit(rows):
+    """A credit or source row that opens on a Latin name («Techland · 10 ديسمبر 2026») takes an Arabic label in front
+    («المصدر: Techland ...»), never a refusal (10 Dec 2026: the Call of Juarez Reel stopped on it at its last attempt)."""
+    out, whole = [], ' '.join(rows)
+    for r in rows:
+        t = r.strip().lstrip('«"“\u200f')
+        if t and not _arabic(t[0]):
+            lab = 'المصدر: ' if 'المصدر' not in whole else 'اللقطات: ' if 'اللقطات' not in whole else 'من '
+            whole += ' ' + lab
+            import softgate
+            softgate.warn('credit', f'credit row opened on {t[:12]!r}: «{lab.strip()}» put in front')
+            r = lab + r.strip()
+        out.append(r)
+    return out
+
 #: An Arabic letter or tatweel written straight onto a Latin letter or digit («لـSwitch», «وZelda»):
 #: the image library's bidi puts the prefix after the name on screen. Post text is not affected.
 GLUED = re.compile('[\u0621-\u064A\u0640][A-Za-z]')   # digits after و or ل render in order
@@ -764,6 +780,8 @@ def _credit_layer(text, path, low=False, size=36, y=None, band=False, room=None,
     room = W - R - L if room is None else room
     text = re.sub('·[\\s\u200f]*·', '·', text)      # one dot between two parts, never «· ·» (Arkheron replay, 9 Dec 2026)
     rows = [t for t in text.split('\n') if t.strip()] or [text]   # two lines when the server set it so (autofix,
+    rows = arabic_lead_credit(rows)                                 # a row on a Latin name takes a label (10 Dec 2026)
+    text = '\n'.join(rows)
     rtl_starts(rows, 'credit')                                      # adv-20261117-gates-fix-not-refuse B)
     probe = ImageDraw.Draw(Image.new('L', (W, 10)))
     measure = lambda r, s: probe.textlength(r, font=A.F('Medium', s), **G.AR)
