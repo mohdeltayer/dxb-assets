@@ -193,9 +193,11 @@ class Desk(unittest.TestCase):
         import tempfile
         self.t = tempfile.TemporaryDirectory()
         self.d = self.t.name
+        os.environ['KEEPER_BUILD_DESK'] = 'on'      # the alarms as they were, whatever ops/cadence.json says
 
     def tearDown(self):
         self.t.cleanup()
+        os.environ.pop('KEEPER_BUILD_DESK', None)
 
     def files(self, started=False, release=False, last_watch='2026-11-06T00:30Z'):
         board = os.path.join(self.d, 'board.json')

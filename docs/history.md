@@ -4411,3 +4411,12 @@ mirror. No Publer ids, links or tokens in any card, log or public file. It needs
 Code: keeper.py PublerReader reads draft and failed states and Publer's error text (redacted); workorder.py
 publish_check(), draft_alarms(), silence_alarm(), inbox_cards(); drafts and failed posts no longer count as posts for the
 cadence. Tests: test_publish_alerts.py. Undo: revert the commit; the alarms stop, nothing else changes.
+
+## Build desk paused (Mohammad via advisor, 9 Dec 2026, order Part 4)
+
+The nightly build desk had failed every fresh fire since 6 Nov (no access to dxb-ops or dxb-queue, dxb-assets read-only)
+and wrote a failure card each night. Paused: the scheduled tasks "Build desk nightly (fresh)" and the bound "Build desk
+nightly (01:07 Dubai)" are disabled; ops/cadence.json "build_desk": "paused" stops the keeper's started-line and
+release-note alarms (keeper.desk_checks); ops/desks.json marks both tasks PAUSED so the desk audit prints no MISSING or
+FAILING line for them. It comes back only after its missing repos are added, on Mohammad's word: enable both tasks,
+set build_desk to "on" (or remove it), and restore the two statuses.

@@ -216,6 +216,8 @@ def audit(desks, board, runs, now, history=None):
     for d in desks['desks']:
         for t in d.get('tasks', []):
             st = str(t.get('status', ''))
+            if st.startswith('PAUSED'):          # paused on Mohammad's order (9 Dec 2026): no MISSING or FAILING lines
+                continue
             if st.startswith('FAILING'):
                 out.append(f"FAILING {d['name']}: {t['name']}: {st.split(':', 1)[1].strip()}")
             sid, due = t.get('started_id'), t.get('due')

@@ -473,6 +473,16 @@ def desk_checks(now, board_path=None, releases=None, runs=None):
     ymd, ymd_dash, d = _night(now)
     lines, alarms = [], []
     in_night = _past(d, (0, 0)) and not _past(d, WINDOW_END)
+    try:                                         # the build desk paused (Mohammad, 9 Dec 2026, order Part 4): no
+        paused = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '../../cadence.json'),
+                                encoding='utf-8')).get('build_desk') == 'paused'   # started-line or release alarms
+    except (OSError, ValueError):
+        paused = False
+    if os.environ.get('KEEPER_BUILD_DESK') == 'on':   # tests and a manual override
+        paused = False
+    if paused:
+        lines.append('build desk: paused (ops/cadence.json build_desk); no started-line or release alarms')
+        board_path = releases = None
     # 1. started line
     if board_path:
         board = load_json(board_path, None)

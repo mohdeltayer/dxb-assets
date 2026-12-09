@@ -1575,3 +1575,12 @@ per silence, silent while a hold from Mohammad is on the desk board (board.json 
 Alerts only. Pushes go by ntfy (one per alarm key); cards come from keeper-status keeper/inbox.json through the inbox
 mirror. No Publer ids, links or tokens in any card, log or public file. It needs the read key on the server
 (/etc/dxb-keeper/publer.key); without it the keeper says "publer: not read".
+
+## Build desk paused (Mohammad via advisor, 9 Dec 2026, order Part 4)
+
+The nightly build desk had failed every fresh fire since 6 Nov (no access to dxb-ops or dxb-queue, dxb-assets read-only)
+and wrote a failure card each night. Paused: the scheduled tasks "Build desk nightly (fresh)" and the bound "Build desk
+nightly (01:07 Dubai)" are disabled; ops/cadence.json "build_desk": "paused" stops the keeper's started-line and
+release-note alarms (keeper.desk_checks); ops/desks.json marks both tasks PAUSED so the desk audit prints no MISSING or
+FAILING line for them. It comes back only after its missing repos are added, on Mohammad's word: enable both tasks,
+set build_desk to "on" (or remove it), and restore the two statuses.

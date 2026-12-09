@@ -755,6 +755,10 @@ Alerts only. Pushes go by ntfy (one per alarm key); cards come from keeper-statu
 mirror. No Publer ids, links or tokens in any card, log or public file. It needs the read key on the server
 (/etc/dxb-keeper/publer.key); without it the keeper says "publer: not read".
 
+## Build desk paused (Mohammad, 9 Dec 2026, order Part 4)
+The nightly build desk tasks are disabled and the keeper's build alarms are off (ops/cadence.json "build_desk":
+"paused", ops/desks.json PAUSED). Back only after its missing repos are added, on his word. Detail: docs/history.md.
+
 ## One story, one post: the Publer gate (Mohammad, 6 Dec 2026, after Overwatch Hudson went out twice)
 Case: one Production 2 job posted on all three platforms at 10:51 and 13:00 Dubai, labelled
 story:2026-12-06-overwatch-hudson-gameplay-trailer-season-6-dec-8 and story:overwatch-hudson-gameplay-trailer-season-6.
