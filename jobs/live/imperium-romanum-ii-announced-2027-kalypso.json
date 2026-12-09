@@ -18,80 +18,139 @@
    "start": 0,
    "seconds": 120,
    "trailer_id": "1387490"
+  },
+  {
+   "file": "imperium-romanum-ii-announced-2027-kalypso-newart-0.jpg",
+   "note": "official still of the new content, from https://www.famitsu.com/article/202612/96663"
   }
  ],
  "shots": [
   [
+   "imperium-romanum-ii-announced-2027-kalypso-newart-0.jpg",
+   null,
+   3.0,
+   0.5
+  ],
+  [
    "imperium-romanum-ii-announced-2027-kalypso-imperium-romanum-ii-announcement-trailer.mp4",
-   "auto",
+   7.4,
    3.8,
-   null
+   [
+    [
+     0.0,
+     0.329
+    ]
+   ]
   ],
   [
    "imperium-romanum-ii-announced-2027-kalypso-imperium-romanum-ii-announcement-trailer.mp4",
-   "auto",
+   14.9,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.329
+    ]
+   ]
   ],
   [
    "imperium-romanum-ii-announced-2027-kalypso-imperium-romanum-ii-announcement-trailer.mp4",
-   "auto",
+   19.41,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.34
+    ]
+   ]
   ],
   [
    "imperium-romanum-ii-announced-2027-kalypso-imperium-romanum-ii-announcement-trailer.mp4",
-   "auto",
+   21.65,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.34
+    ]
+   ]
   ],
   [
    "imperium-romanum-ii-announced-2027-kalypso-imperium-romanum-ii-announcement-trailer.mp4",
-   "auto",
+   29.68,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.5
+    ]
+   ]
   ],
   [
    "imperium-romanum-ii-announced-2027-kalypso-imperium-romanum-ii-announcement-trailer.mp4",
-   "auto",
+   33.48,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.481
+    ]
+   ]
   ],
   [
    "imperium-romanum-ii-announced-2027-kalypso-imperium-romanum-ii-announcement-trailer.mp4",
-   "auto",
+   38.17,
    2.46,
-   null
+   [
+    [
+     0.0,
+     0.46
+    ]
+   ]
   ],
   [
    "imperium-romanum-ii-announced-2027-kalypso-imperium-romanum-ii-announcement-trailer.mp4",
-   "auto",
+   44.35,
    2.46,
-   null
+   [
+    [
+     0.0,
+     0.631
+    ]
+   ]
   ],
   [
    "imperium-romanum-ii-announced-2027-kalypso-imperium-romanum-ii-announcement-trailer.mp4",
-   "auto",
+   47.52,
    2.46,
-   null
+   [
+    [
+     0.0,
+     0.631
+    ]
+   ]
   ],
   [
    "imperium-romanum-ii-announced-2027-kalypso-imperium-romanum-ii-announcement-trailer.mp4",
-   "auto",
+   24.39,
    2.46,
-   null
+   [
+    [
+     0.0,
+     0.653
+    ]
+   ]
   ],
   [
    "imperium-romanum-ii-announced-2027-kalypso-imperium-romanum-ii-announcement-trailer.mp4",
-   "auto",
+   50.68,
    2.2,
-   null
-  ],
-  [
-   "imperium-romanum-ii-announced-2027-kalypso-imperium-romanum-ii-announcement-trailer.mp4",
-   "auto",
-   2.2,
-   null
+   [
+    [
+     0.0,
+     0.576
+    ]
+   ]
   ]
  ],
  "lines": [
@@ -159,8 +218,17 @@
  "credits": [
   [
    0,
+   0,
+   "المصدر: Kalypso Media · اللقطات: صورة رسمية للمحتوى الجديد",
+   {
+    "size": 40,
+    "band": true
+   }
+  ],
+  [
+   1,
    11,
-   "المصدر: Kalypso Media",
+   "المصدر: Kalypso Media · اللقطات: من اللعبة الأساسية لا من العرض الجديد",
    {
     "size": 40,
     "band": true
@@ -185,13 +253,13 @@
  "source": "Kalypso Media",
  "date": "9 Dec 2026",
  "theme": "spectacle",
- "style": null,
+ "style": "lines",
  "template": "trailer",
  "skin": "house",
  "cut": false,
  "track": [
   "imperium-romanum-ii-announced-2027-kalypso-imperium-romanum-ii-announcement-trailer.mp4",
-  0.0
+  7.4
  ],
  "track_from_first_shot": true,
  "angle": {
@@ -236,5 +304,32 @@
  "rerender": {
   "reason": "text",
   "note": "v1 cover hook «من Imperium Romanum» did not fit 2 lines at 84 px; hook names the series as Imperium"
- }
+ },
+ "opener": {
+  "auto": true
+ },
+ "layout": "showcase",
+ "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+ "showcase_bg": "flat",
+ "showcase_rows": 3,
+ "showcase_fit": "full",
+ "story_blocks": true,
+ "head_size": 76,
+ "jingle": "launch",
+ "sound": "launch",
+ "freshness": {
+  "assets": [
+   {
+    "file": "imperium-romanum-ii-announced-2027-kalypso-imperium-romanum-ii-announcement-trailer.mp4",
+    "kind": "video",
+    "date": "2026-11-30",
+    "how": "steam upload stamp"
+   }
+  ],
+  "latest_release": null,
+  "actions": [],
+  "secs": 0.5
+ },
+ "stylised": false,
+ "showcase_fallback": false
 }
