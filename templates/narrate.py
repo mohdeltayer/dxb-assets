@@ -22,7 +22,21 @@ timestamps, Arabic), matched to the script's words in order; a phrase whose firs
 share of the script's characters between its matched neighbours. With no transcriber the whole timing is by character
 share over the take's speech span (silencedetect), and a warning says so.
 
+Tashkeel for narration (Mohammad, 9 Dec 2026, Part 1): a narrated job carries two texts with the same wording and order,
+"voice_script" (top level, or narration.voice_script; sent to ElevenLabs) with targeted diacritics (numbers as vocalised
+words, passive verbs, words with two readings; Latin names as they are; the house pronunciation list in
+arabic/house-glossary.md "Pronunciation (voice script)" applied by vocalise()) and the plain captions (narration.phrases).
+A caption may show a number as digits while the voice says the word: caption timing aligns the captions to the voice
+script (diacritics stripped, a digit run standing for the words that say it) and the voice script to the take.
+
   narrate.py check "<script>"                 the narration script: characters (under 350) and the spoken-form rules
+  narrate.py pair <job.json>                  voice_script against the captions: same words and order, no digits in
+                                              the voice, the pronunciation list applied
+  narrate.py vocalise "<script>"              the script with the house pronunciation list applied
+  narrate.py verify <job.json> <take.mp3>     after each generation: the take transcribed and compared to the voice
+                                              script; words not heard as written are listed (exit 1). Correct their
+                                              vocalisation and generate once more, never the same text twice; still
+                                              wrong: a Publer draft with a note for Mohammad
   narrate.py expand <job.json> <take.mp3>     fill the job in place from a local take (a session can run it too)
 """
 import json
@@ -62,6 +76,120 @@ def check(script):
     if 'ElevenLabs' in script:
         out.append('the ElevenLabs line belongs nowhere in the narration')
     return out
+
+
+DIGITS = re.compile(r'^[0-9٠-٩]+([.,][0-9]+)?$')
+GLOSSARY = 'arabic/house-glossary.md'
+
+
+def voice_script(job):
+    """The text sent to the voice: job["voice_script"], else narration.voice_script, else None."""
+    n = job.get('narration') or {}
+    return job.get('voice_script') or n.get('voice_script')
+
+
+def pronunciations(path=None):
+    """[(word, vocalised)] from the glossary's "Pronunciation (voice script)" table (| word | vocalised | date |)."""
+    import os
+    path = path or os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), GLOSSARY)
+    try:
+        txt = open(path, encoding='utf-8').read()
+    except OSError:
+        return []
+    m = re.search(r'^#+\s*Pronunciation \(voice script\).*?$(.*?)(?=^#+\s|\Z)', txt, re.M | re.S)
+    out = []
+    for row in (m.group(1).splitlines() if m else []):
+        cells = [c.strip() for c in row.strip().strip('|').split('|')]
+        if len(cells) >= 2 and cells[0] and not set(cells[0]) <= set('-: ') and cells[0].lower() != 'word':
+            out.append((cells[0], cells[1]))
+    return out
+
+
+def vocalise(script, table=None):
+    """The script with each listed word (bare, or after و/ف/ب/ل) replaced by its vocalised form, when written bare."""
+    table = pronunciations() if table is None else table
+    for word, voc in table:
+        pat = re.compile(r'(?<![\w\u064B-\u0652])([وفبل]?)' + re.escape(word) + r'(?![\w\u064B-\u0652])')
+        script = pat.sub(lambda m: m.group(1) + voc, script)
+    return script
+
+
+def _toks(text):
+    return [norm(w) for w in str(text).replace('\n', ' ').split() if norm(w)]
+
+
+def align(phrases, vscript):
+    """Voice-script tokens with the caption phrase each belongs to: [(token, phrase index)]. The captions are matched to
+    the voice script with diacritics stripped; a digit run in a caption stands for the words that say it, and voice
+    words in a gap take the phrase of the first caption token in that gap (a phrase that opens on a number)."""
+    import difflib
+    ctoks, cown = [], []
+    for i, p in enumerate(phrases):
+        for w in _toks(p):
+            ctoks.append(w)
+            cown.append(i)
+    vt = _toks(vscript)
+    sm = difflib.SequenceMatcher(None, ctoks, vt, autojunk=False)
+    vown = [None] * len(vt)
+    pairs = []
+    for blk in sm.get_matching_blocks():
+        for k in range(blk.size):
+            pairs.append((blk.a + k, blk.b + k))
+            vown[blk.b + k] = cown[blk.a + k]
+    pairs = [(-1, -1)] + pairs + [(len(ctoks), len(vt))]
+    for (ca, va), (cb, vb) in zip(pairs, pairs[1:]):
+        if vb - va <= 1:
+            continue
+        own = cown[ca + 1] if cb - ca > 1 else (cown[ca] if ca >= 0 else 0)
+        for k in range(va + 1, vb):
+            vown[k] = own
+    for k in range(len(vown)):                   # never decreasing, so a phrase's tokens stay together
+        if k and vown[k] < vown[k - 1]:
+            vown[k] = vown[k - 1]
+    return list(zip(vt, vown))
+
+
+def pair_problems(job):
+    """The voice script against the captions (Part 1): same words in the same order (a caption's digits may be the
+    voice's number words), no digits in the voice, the pronunciation list applied. [] when fine."""
+    vs = voice_script(job)
+    n = job.get('narration') or {}
+    phrases = [str(p) for p in n.get('phrases') or []]
+    if not vs:
+        return ['no voice_script: a narrated job carries the voice text and the captions (Mohammad, 9 Dec 2026)']
+    out = [f'voice_script: {p}' for p in check(vs)]
+    bare = re.sub(r'\b[0-9]+(?=\s+[A-Za-z])|(?<=[A-Za-z])\s+[0-9]+\b|\b[0-9]+[A-Za-z]+\b', ' ', vs)   # a Latin title («007 First Light»)
+    if re.search(r'[0-9٠-٩]', bare):
+        out.append('voice_script has digits: write every number as vocalised words («سِتُّ ألعاب»)')
+    if vocalise(vs) != vs:
+        out.append('voice_script misses the house pronunciation list: ' + vocalise(vs))
+    import difflib
+    ct = [w for w in _toks(' '.join(phrases)) if not DIGITS.match(w)]
+    vt = _toks(vs)
+    sm = difflib.SequenceMatcher(None, ct, vt, autojunk=False)
+    for op, a1, a2, b1, b2 in sm.get_opcodes():
+        if op in ('replace', 'delete'):
+            out.append(f'captions «{" ".join(ct[a1:a2])}» not in the voice script at that place'
+                       + (f' (voice has «{" ".join(vt[b1:b2])}»)' if b2 > b1 else ''))
+    return out
+
+
+def verify(job, take, heard_words=None):
+    """Voice-script words not heard as written in the take: [(script word, heard instead or '')]. Latin words are left
+    out (the transcriber writes names in Arabic letters); this catches wrong words, not every vowel."""
+    import difflib
+    vs = voice_script(job) or ' '.join(str(p) for p in (job.get('narration') or {}).get('phrases') or [])
+    words = heard_words if heard_words is not None else heard(take)
+    if not words:
+        return None
+    vt = [w for w in _toks(vs) if not re.search('[a-z]', w)]
+    got = [w for w in (norm(x[2]) for x in split_glued([tuple(w) for w in words])) if w and not re.search('[a-z]', w)]
+    sm = difflib.SequenceMatcher(None, vt, got, autojunk=False)
+    bad = []
+    for op, a1, a2, b1, b2 in sm.get_opcodes():
+        if op in ('replace', 'delete'):
+            bad.append((' '.join(vt[a1:a2]), ' '.join(got[b1:b2])))
+    return bad
 
 
 def _model():
@@ -138,7 +266,7 @@ def split_glued(words):
     return out
 
 
-def phrase_times(phrases, take, given=None, heard_words=None):
+def phrase_times(phrases, take, given=None, heard_words=None, vscript=None):
     """[(start, end)] per phrase in take seconds, and the last word's end. Each phrase starts at its first word and runs
     to the next phrase's start; the last runs to the last word's end. The words come from the take's own audio (the
     transcriber, each phrase start then moved to the voice's onset); the connector's word times only when there is no
@@ -148,11 +276,16 @@ def phrase_times(phrases, take, given=None, heard_words=None):
         if heard_words:
             given = None
     toks, owner = [], []
-    for i, p in enumerate(phrases):
-        for w in p.split():
-            if norm(w):
-                toks.append(norm(w))
-                owner.append(i)
+    if vscript:                                 # the voice says the script; the captions are aligned to it (Part 1)
+        for w, i in align(phrases, vscript):
+            toks.append(w)
+            owner.append(i)
+    else:
+        for i, p in enumerate(phrases):
+            for w in p.split():
+                if norm(w):
+                    toks.append(norm(w))
+                    owner.append(i)
     words = ([(float(a), float(b), str(w)) for a, b, w in given] if given else
              [tuple(w) for w in heard_words] if heard_words else heard(take))
     words = split_glued(words)
@@ -213,7 +346,7 @@ def expand(job, take):
     phrases = [str(p) for p in n['phrases']]
     lead, tail = float(n.get('lead', LEAD)), float(n.get('tail', TAIL))
     take_secs = round(_dur(take), 3)
-    times, last_end = phrase_times(phrases, take, n.get('words'))
+    times, last_end = phrase_times(phrases, take, n.get('words'), vscript=voice_script(job))
     job['captions'] = [[a, b, p] for (a, b), p in zip(times, phrases)]
     vm = {'file': n['file'], 'lead': lead, 'tail': tail, 'take_secs': take_secs, 'last_word_end': last_end}
     if n.get('fact_at'):
@@ -277,6 +410,25 @@ def main(argv):
         probs = check(argv[1])
         print(f'{len(argv[1])} characters' + ('' if not probs else ': ' + '; '.join(probs)))
         return 1 if probs else 0
+    if argv[:1] == ['vocalise']:
+        print(vocalise(argv[1]))
+        return 0
+    if argv[:1] == ['pair']:
+        job = json.load(open(argv[1], encoding='utf-8'))
+        probs = pair_problems(job)
+        print('pair: ok' if not probs else 'pair:\n  ' + '\n  '.join(probs))
+        return 1 if probs else 0
+    if argv[:1] == ['verify']:
+        job = json.load(open(argv[1], encoding='utf-8'))
+        bad = verify(job, argv[2])
+        if bad is None:
+            print('verify: no transcriber here; listen to the take')
+            return 2
+        for want, got in bad:
+            print(f'  script «{want}» heard «{got}»')
+        print('verify: ok' if not bad else f'verify: {len(bad)} word(s) not heard as written: fix their vocalisation, '
+              'generate once more (never the same text); still wrong: a draft with a note for Mohammad')
+        return 1 if bad else 0
     if argv[:1] == ['expand']:
         jp, take = argv[1], argv[2]
         job = json.load(open(jp, encoding='utf-8'))

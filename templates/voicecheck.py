@@ -129,7 +129,7 @@ def spoken_onsets(take, job):
     src = 'audio (transcriber + voice onset)'
     if not words:                                # never an estimate (Mohammad, 7 Dec 2026): no transcriber, no pass
         return None, 'no word times from the audio (transcriber missing): check b fails'
-    times, _ = N.phrase_times(phrases, take, None, heard_words=words)
+    times, _ = N.phrase_times(phrases, take, None, heard_words=words, vscript=N.voice_script(job))
     return [a for a, _ in times], src
 
 

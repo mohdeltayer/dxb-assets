@@ -731,6 +731,17 @@ captions within 0.3 s of their words, last word before the end card), results on
 6. Labels and records: every narrated Reel takes the Publer label "sound:voiced" (in place of sound:trailer or
    sound:bed), and a line in the format ledger (`python3 templates/formats.py add <name> <template> house --voiced`), so views can be compared with text Reels at the Tuesday audit.
 
+## Tashkeel for narration (Mohammad, 9 Dec 2026, order Part 1)
+Every narrated job carries two texts with the same wording and order: "voice_script" (sent to ElevenLabs) and the plain
+captions (narration.phrases). The voice script gets targeted diacritics only: numbers as vocalised words («سِتُّ ألعاب»,
+never «6» or a bare «ست»; digits inside a Latin title such as «007 First Light» stay), passive verbs («يُعلَن»، «أُعلِن»), and
+any word with two readings; Latin names as they are. Captions stay plain; a caption may show digits while the voice says
+the word, and the timing aligns them with diacritics stripped. The pronunciation list is arabic/house-glossary.md
+"Pronunciation (voice script)" (first row ست = سِتّ); add a row each time Mohammad catches a wrong reading. Tools:
+`narrate.py pair <job>` (same words, no digits, list applied) before the take; after each generation `narrate.py verify
+<job> <take>` (the take transcribed against the script). A wrong word: correct the vocalisation and generate once more,
+never the same text twice; still wrong: a Publer draft with a note for Mohammad. This catches wrong words, not every vowel.
+
 ## One story, one post: the Publer gate (Mohammad, 6 Dec 2026, after Overwatch Hudson went out twice)
 Case: one Production 2 job posted on all three platforms at 10:51 and 13:00 Dubai, labelled
 story:2026-12-06-overwatch-hudson-gameplay-trailer-season-6-dec-8 and story:overwatch-hudson-gameplay-trailer-season-6.

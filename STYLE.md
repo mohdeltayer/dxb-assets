@@ -1551,3 +1551,14 @@ to as right. Autofixes, never refusals; the order of 7 Dec stays otherwise.
    and take the story's own picture, then a clean trailer frame.
    `"cover_repeat_ok": true` lets one job reuse art on purpose.
 3. Seeded on 9 Dec with the GTA VI box art the BAFTA and Samsung covers used.
+
+## Tashkeel for narration (Mohammad, 9 Dec 2026)
+
+Two texts per narrated job, same wording and order: `voice_script` (to the voice) and the captions (`narration.phrases`,
+on screen, plain). In the voice script: numbers as vocalised words, passive verbs vocalised, words with two readings
+vocalised, the glossary's "Pronunciation (voice script)" rows applied (`narrate.py vocalise`); Latin names untouched,
+digits inside a Latin title allowed. Captions may show digits; `narrate.phrase_times` aligns captions to the voice script
+(diacritics stripped, a digit run standing for its words) and the voice script to the take. Before generating:
+`narrate.py pair <job>`. After: `narrate.py verify <job> <take>`; a wrong word gets a corrected vocalisation and one more
+generation (never the same text); still wrong, a Publer draft with a note. It catches wrong words, not every vowel, so a
+word voiced for the first time still needs Mohammad's ear.

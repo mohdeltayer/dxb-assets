@@ -98,6 +98,16 @@ guesses at a Latin name or vowels an Arabic one wrongly (Mishkal read سوني a
 | Steam | سْتِيم | |
 | Microsoft | مَايْكْرُوسُوفْت | |
 
+## Pronunciation (voice script)
+
+The narration's voice script (job "voice_script", Mohammad, 9 Dec 2026) carries targeted diacritics: numbers as vocalised
+words, passive verbs, and the words below. `templates/narrate.py vocalise` applies this table; `narrate.py pair` flags a
+script that misses it. Add a row each time Mohammad catches a wrong reading. Captions stay plain.
+
+| Word | Vocalised | Date |
+|---|---|---|
+| ست | سِتّ | 9 Dec 2026 (the Game Awards nominees take; «ست» alone can read as «سِت», a lady) |
+
 ## Tools
 
 1. `arabic-games-film-editor` skill (this repo, `.claude/skills/`), writes.

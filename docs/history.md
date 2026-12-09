@@ -4385,3 +4385,13 @@ frame when nothing else is left), `art_rank` ranks a passing story picture first
 cover entries per game apart from the twelve picks. Seeded with the GTA VI box art. The replay the same morning
 (render-replay, six jobs) gave both GTA VI covers two crops of one collage (Rockstar's meta art, Xbox Wire's image of
 the same art), so a key art cover now keeps the game off key art for 3 days (`kind_used` on the cover entry).
+
+## Tashkeel for narration (Mohammad via advisor, 9 Dec 2026, order Part 1)
+
+Case: the Game Awards nominees take read «ست ألعاب» in a way Mohammad caught. Change: narrated jobs carry "voice_script"
+(targeted diacritics: numbers as words, passive verbs, two-reading words; Latin names as written) beside the plain
+captions. templates/narrate.py: voice_script(), pronunciations() and vocalise() (the glossary table "Pronunciation (voice
+script)", first row ست = سِتّ), align() and phrase_times(vscript=) so captions with digits time against the spoken words,
+pair_problems() (`narrate.py pair`), verify() (`narrate.py verify`, the take transcribed against the script, wrong words
+listed). voicecheck.spoken_onsets passes the voice script. Applied to the nominees job (voice_script written; the take is
+regenerated only on Mohammad's word on the sound). Undo: drop "voice_script" from a job (timing falls back to captions).
