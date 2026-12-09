@@ -4382,4 +4382,6 @@ holds trailer-frame hashes only and was empty). The PlayStation Wrap-Up cover us
 Change: `opener.story_images` (the story's official picture first, 1000 px or more, official pages only),
 `opener.fresh_only` with `framepick.recent_covers`/`dhash` (art a game's covers used in 14 days is skipped; a trailer
 frame when nothing else is left), `art_rank` ranks a passing story picture first, `framepick._store` keeps eight
-cover entries per game apart from the twelve picks. Seeded with the GTA VI box art.
+cover entries per game apart from the twelve picks. Seeded with the GTA VI box art. The replay the same morning
+(render-replay, six jobs) gave both GTA VI covers two crops of one collage (Rockstar's meta art, Xbox Wire's image of
+the same art), so a key art cover now keeps the game off key art for 3 days (`kind_used` on the cover entry).

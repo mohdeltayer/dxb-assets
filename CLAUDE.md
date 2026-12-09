@@ -891,7 +891,9 @@ og:image of the story's primary page when it is an official one (publisher, plat
 Wire), 1000 px wide or more; never another outlet's picture. It ranks above key art when it passes the cover rules.
 2. Every cover's art is remembered per game (game-art file, kind "cover", url and picture hash). Art one of the
 game's covers used in the last 14 days is left out, by url or by a picture within 10 bits of 64; with nothing else
-left, the cover is a clean trailer frame under the cover rules. "cover_repeat_ok": true lets a job reuse it.
+left, the cover is a clean trailer frame under the cover rules. A game is often one collage in several crops (GTA VI):
+after a cover on its key art, the game's covers for the next 3 days skip key art altogether (the story's own picture,
+then a trailer frame). "cover_repeat_ok": true lets a job reuse it.
 Detail: STYLE.md under the same heading.
 
 ## Two fast steps on every Reel: freshness and quality (Mohammad, 8 Dec 2026)

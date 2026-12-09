@@ -1546,5 +1546,8 @@ to as right. Autofixes, never refusals; the order of 7 Dec stays otherwise.
    or whose picture is within 10 bits of 64 of a cover the game used in the last 14 days, is left out; with every
    candidate left out the cover comes from a clean trailer frame under the cover rules (the key-art and logo
    fallbacks after that are unchanged). The log names what was skipped (`cover_repeat_skipped` in the job).
+   Key art is often one collage in several crops (the replay of 9 Dec gave two GTA VI covers on two crops of the same
+   art): after a cover on any key art (`kind_used`), the game's covers for the next 3 days skip key art altogether
+   and take the story's own picture, then a clean trailer frame.
    `"cover_repeat_ok": true` lets one job reuse art on purpose.
 3. Seeded on 9 Dec with the GTA VI box art the BAFTA and Samsung covers used.

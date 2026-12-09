@@ -19,6 +19,7 @@ import shutil
 import subprocess
 import sys
 import tempfile
+import time
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
@@ -1076,10 +1077,15 @@ def fresh_only(job, out, days=14, bits=10):
     if not used or job.get('cover_repeat_ok'):
         return out
     keep, gone = [], []
-    for kind, path, url in out:
+    t_now = time.time()                         # a game's key art is often one collage in several crops (GTA VI): after a
+    ka_recent = any(str(u.get('kind_used', 'key art')).startswith('key art') and   # key art cover, the next 3 days
+                    t_now - time.mktime(time.strptime(u.get('at', '1970-01-01'), '%Y-%m-%d')) <= 4 * 86400
+                    for u in used)              # skip key art altogether (Mohammad, 9 Dec 2026: the replay's two GTA
+    for kind, path, url in out:                 # covers were two crops of the same art)
         h = FP.dhash(path)
         same = any((url and u.get('url') == url) or (h is not None and u.get('hash') is not None and
                    bin(int(u['hash']) ^ h).count('1') <= bits) for u in used)
+        same = same or (ka_recent and kind.startswith('key art'))
         (gone if same else keep).append((kind, path, url))
     if gone:
         names = sorted({str(u.get('name') or '') for u in used if u.get('name')})
@@ -1592,7 +1598,7 @@ def build(job, upath, video, resolved=None):
                 FP.remember(job.get('game'), {'kind': 'keyart', 'url': v['url'], 'focus': round(focus, 3)})
             if v.get('url'):                        # the art this cover used: the next covers of the game skip it
                 FP.remember(job.get('game'), {'kind': 'cover', 'url': v['url'], 'hash': FP.dhash(full),
-                                              'name': job.get('name')})
+                                              'name': job.get('name'), 'kind_used': v.get('note', '')})
             secs = float(opt.get('hold') or KEYART_HOLD)   # holds about a second, then cuts into the trailer (3)
         else:
             n, sh, focus, mean, spread, v, full, ww = max(
