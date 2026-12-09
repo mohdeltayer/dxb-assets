@@ -1,10 +1,33 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-09T16:10:15Z",
- "seq": 1486,
+ "generated_at": "2026-12-09T16:20:05Z",
+ "seq": 1487,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 36978,
+   "source": "PlayStation (YouTube)",
+   "source_kind": "youtube",
+   "title": "I Am Cat: Vacation - Launch Trailer | PS VR2 Games",
+   "url": "https://www.youtube.com/watch?v=4ioilpQwK68",
+   "published": "2026-12-09T16:00Z",
+   "first_seen": "2026-12-09T16:20:05Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i1.ytimg.com/vi/4ioilpQwK68/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=4ioilpQwK68"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1487
+  }
+ ],
+ "recent": [
   {
    "id": 36977,
    "source": "Xbox (YouTube)",
@@ -25,9 +48,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1486
-  }
- ],
- "recent": [
+  },
   {
    "id": 36976,
    "source": "Xbox (YouTube)",
@@ -934,32 +955,11 @@
    "media": [],
    "breaking_source": true,
    "breaking_seq": 1426
-  },
-  {
-   "id": 35393,
-   "source": "PlayStation (YouTube)",
-   "source_kind": "youtube",
-   "title": "Minecraft - The Deep Freeze Trailer | PS5 & PS4 Games",
-   "url": "https://www.youtube.com/watch?v=mexNAGKMWSY",
-   "published": "2026-12-08T16:00Z",
-   "first_seen": "2026-12-08T16:15:15Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i2.ytimg.com/vi/mexNAGKMWSY/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=mexNAGKMWSY"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1424
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-09T16:10:14Z",
+  "last_poll_at": "2026-12-09T16:20:05Z",
   "sources_enabled": 112,
   "sources_ok": 112,
   "sources_failing": 0,
