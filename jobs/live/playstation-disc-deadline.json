@@ -269,10 +269,7 @@
  "template": "trailer",
  "skin": "house",
  "cut": false,
- "track": [
-  "playstation-disc-deadline-ps-3.mp4",
-  0.0
- ],
+ "track": "bed",
  "track_from_first_shot": true,
  "angle": {
   "why_now": "Game File reported on 8 Dec 2026 the dates Sony gave publishers for ordering discs of new PlayStation games.",
@@ -312,8 +309,8 @@
   12
  ],
  "rerender": {
-  "reason": "footage",
-  "note": "three clips were too short for the longer spoken text; four more official PS5 page clips added"
+  "reason": "sound",
+  "note": "ffmpeg failed taking 27 s of sound from a short silent PS5 clip; our bed, as on 8 Dec"
  },
  "opener": {
   "auto": true
@@ -375,5 +372,6 @@
   "latest_release": null,
   "actions": [],
   "secs": 0.3
- }
+ },
+ "bed_reason": "the PlayStation.com product clips are short and carry no usable sound (8 Dec render crashed on them)"
 }
