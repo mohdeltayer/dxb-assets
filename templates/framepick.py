@@ -572,12 +572,42 @@ def recall(game, kinds=None):
     return [p for p in picks if not kinds or p.get('kind') in kinds]
 
 
+COVER_KEEP = 8           # covers remembered per game (9 Dec 2026: no repeated cover art on the grid)
+
+
 def _store(art, game, pick, limit=12):
     k = game_key(game)
-    sig = lambda p: (p.get('url') or p.get('repo'), p.get('t'))
+    sig = lambda p: (p.get('kind') == 'cover', p.get('url') or p.get('repo'), p.get('t'))
     old = [p for p in art.get(k, []) if sig(p) != sig(pick)]
     order = {'keyart': 0, 'trailer': 1, 'screenshot': 2, 'boxart': 3}
-    art[k] = sorted([pick] + old, key=lambda p: order.get(p.get('kind'), 4))[:limit]
+    picks = sorted([p for p in [pick] + old if p.get('kind') != 'cover'], key=lambda p: order.get(p.get('kind'), 4))
+    covers = [p for p in [pick] + old if p.get('kind') == 'cover'][:COVER_KEEP]   # newest first
+    art[k] = picks[:limit] + covers
+
+
+def dhash(path, size=8):
+    """A 64-bit difference hash of a picture (the same art fetched from two URLs reads within a few bits), or None."""
+    try:
+        im = Image.open(path).convert('L').resize((size + 1, size))
+        px = list(im.getdata())
+        bits = [px[r * (size + 1) + c] > px[r * (size + 1) + c + 1] for r in range(size) for c in range(size)]
+        return sum(1 << i for i, b in enumerate(bits) if b)
+    except Exception:                            # noqa: BLE001
+        return None
+
+
+def recent_covers(game, days=14):
+    """The cover art used for `game` in the last `days` days: [{url, hash, name, at}] (9 Dec 2026)."""
+    now = time.time()
+    out = []
+    for p in recall(game, ['cover']):
+        try:
+            t = time.mktime(time.strptime(p.get('at', ''), '%Y-%m-%d'))
+        except (TypeError, ValueError):
+            continue
+        if now - t <= days * 86400 + 86400:
+            out.append(p)
+    return out
 
 
 def merge(path):

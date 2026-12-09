@@ -979,6 +979,8 @@ def cover_sources(job, upath, tmp):
         job['cover_base_art'] = (f"base game art for a {kind_} story: no official art for the {kind_} itself in the job "
                                  '(footage items with "kind": "keyart", "subject": true)')
         print(f"opener: {job['cover_base_art']}", flush=True)
+    for url in story_images(job):               # the story's own official picture first (Mohammad, 9 Dec 2026: the
+        add('story image (official)', FP.fetch(url, art_dir), url)   # PlayStation Wrap-Up card read better than key art)
     ev = job.get('event_art')
     if ev:
         add('event art', FP.fetch(ev, art_dir) if str(ev).startswith('http') else os.path.join(upath, ev),
@@ -1019,13 +1021,80 @@ def cover_sources(job, upath, tmp):
     for app in apps[:1]:
         u = arts[app]['hero']
         add('key art (Steam hero)', FP.fetch(u, art_dir), u)
+    return fresh_only(job, out)
+
+
+STORY_IMAGE_MIN_W = 1000     # a story picture narrower than this reads soft on the 1080-wide cover
+STORY_PAGES = ('blog.playstation.com', 'news.xbox.com', 'nintendo.com', 'store.steampowered.com',
+               'playstation.com', 'xbox.com')
+
+
+def story_images(job):
+    """Official pictures of this story (9 Dec 2026): the job's "story_image" (a url or a list), then the og:image of
+    the story file's primary sources when the page is an official one (a publisher, platform or store page), 1000 px
+    wide or more. Another outlet's picture is never used (its logo and its photography are its own)."""
+    import framepick as FP
+    urls = job.get('story_image') or []
+    urls = [urls] if isinstance(urls, str) else list(urls)
+    story = {}
+    sid = job.get('story')
+    p = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'newsroom', 'stories', f'{sid}.json')
+    try:
+        story = json.load(open(p, encoding='utf-8')) if sid and os.path.exists(p) else {}
+    except ValueError:
+        story = {}
+    official = tuple(FP.OFFICIAL_PAGES) + STORY_PAGES
+    for src in story.get('sources') or []:
+        u = src.get('url') if isinstance(src, dict) else None
+        if not u or (isinstance(src, dict) and src.get('role') not in (None, 'primary')):
+            continue
+        if any(h in u for h in official):
+            img = FP._og_image(u)
+            if img:
+                urls.append(img)
+    out = []
+    for u in dict.fromkeys(urls):
+        f = FP.fetch(u, os.path.join(tempfile.gettempdir(), 'story-art'))
+        try:
+            from PIL import Image
+            w = Image.open(f).size[0] if f else 0
+        except Exception:                       # noqa: BLE001
+            w = 0
+        if w >= STORY_IMAGE_MIN_W:
+            out.append(u)
+        elif f:
+            print(f'opener: story image {u[:80]} is {w} px wide (under {STORY_IMAGE_MIN_W}); not used', flush=True)
     return out
+
+
+def fresh_only(job, out, days=14, bits=10):
+    """Cover candidates minus the art this game's covers used in the last `days` days (Mohammad, 9 Dec 2026: three GTA
+    VI covers on the grid were the same Ultimate Edition box art). Same url, or a picture within `bits` of 64 of a used
+    one, is left out; with every candidate used, [] (the cover then comes from a clean trailer frame)."""
+    import framepick as FP
+    used = FP.recent_covers(job.get('game'), days) if job.get('game') else []
+    if not used or job.get('cover_repeat_ok'):
+        return out
+    keep, gone = [], []
+    for kind, path, url in out:
+        h = FP.dhash(path)
+        same = any((url and u.get('url') == url) or (h is not None and u.get('hash') is not None and
+                   bin(int(u['hash']) ^ h).count('1') <= bits) for u in used)
+        (gone if same else keep).append((kind, path, url))
+    if gone:
+        names = sorted({str(u.get('name') or '') for u in used if u.get('name')})
+        print(f"opener: cover art used in the last {days} days for {job.get('game')} ({', '.join(names)[:120]}): "
+              + '; '.join(k for k, _, _ in gone) + (' left out' if keep else ' left out; the cover comes from a trailer frame'),
+              flush=True)
+        job['cover_repeat_skipped'] = [k for k, _, _ in gone]
+    return keep
 
 
 def art_rank(v, shift):
     """How a key art ranks for the cover (7 Dec 2026): a clean place for the hook first, then art that shows its
     subject (a character or a face, not a logo on an empty ground), then the cover rules. Ties keep the source order."""
-    return (shift is not None, not any(str(w).startswith('no clear subject') for w in v.get('why') or []),
+    return (shift is not None, bool(v.get('ok')) and str(v.get('note', '')).startswith('story image'),
+            not any(str(w).startswith('no clear subject') for w in v.get('why') or []),
             v.get('subject') in ('face', 'figure'), bool(v.get('ok')))
 
 
@@ -1521,6 +1590,9 @@ def build(job, upath, video, resolved=None):
             print(f"opener: the cover is the {v['note']} (focus {focus:.2f})", flush=True)
             if v.get('url') and v['note'].startswith('key art'):   # kept for the game: the next story reuses it
                 FP.remember(job.get('game'), {'kind': 'keyart', 'url': v['url'], 'focus': round(focus, 3)})
+            if v.get('url'):                        # the art this cover used: the next covers of the game skip it
+                FP.remember(job.get('game'), {'kind': 'cover', 'url': v['url'], 'hash': FP.dhash(full),
+                                              'name': job.get('name')})
             secs = float(opt.get('hold') or KEYART_HOLD)   # holds about a second, then cuts into the trailer (3)
         else:
             n, sh, focus, mean, spread, v, full, ww = max(

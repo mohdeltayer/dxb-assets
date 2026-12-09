@@ -1531,3 +1531,20 @@ Neither may stop, skip or delay a story beyond its time limit.
    reads "not configured". Output only: a Publer label qc:ok, qc:check or qc:skipped (serverpost adds it from
    <base>-quality.json), newsroom/quality-flags.jsonl, one board line per flagged Reel, the morning digest's flag list.
    Past 30 seconds or on any error: qc:skipped, and the Reel goes ahead.
+
+## Covers: the story's own picture first, never the same art twice in a row (Mohammad, 9 Dec 2026)
+Case: the Instagram grid of 9 Dec: three GTA VI covers in a row on the same Ultimate Edition box art (Samsung TVs,
+the mission fix, the BAFTA longlist); the PlayStation Wrap-Up cover, its own official card, was the one he pointed
+to as right. Autofixes, never refusals; the order of 7 Dec stays otherwise.
+1. Story picture first (`opener.story_images`): the job's "story_image" (a url or a list), then the og:image of the
+   story file's primary sources when the page is official (`framepick.OFFICIAL_PAGES`, blog.playstation.com,
+   news.xbox.com, nintendo.com, the stores), 1000 px wide or more (`STORY_IMAGE_MIN_W`). Another outlet's picture is
+   never used. It sits after a DLC, update, edition or event's own art and before kept and store key art, and
+   `art_rank` puts a passing story picture above key art with a face.
+2. No repeated cover art (`opener.fresh_only`): every cover's art is remembered for its game (`framepick.remember`,
+   kind "cover" with url, `framepick.dhash` and the job name; eight kept per game). A candidate whose url matches,
+   or whose picture is within 10 bits of 64 of a cover the game used in the last 14 days, is left out; with every
+   candidate left out the cover comes from a clean trailer frame under the cover rules (the key-art and logo
+   fallbacks after that are unchanged). The log names what was skipped (`cover_repeat_skipped` in the job).
+   `"cover_repeat_ok": true` lets one job reuse art on purpose.
+3. Seeded on 9 Dec with the GTA VI box art the BAFTA and Samsung covers used.

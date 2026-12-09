@@ -883,6 +883,17 @@ The cover's key art is placed once (a split cover only for two different games; 
 cover); every hook place is confirmed by the cover judge (no face or figure under it, a face counts as the whole head);
 the art's own logo, read on the original art, blocks the hook. Detail: STYLE.md under the same heading.
 
+## Covers: the story's own picture first, never the same art twice in a row (Mohammad, 9 Dec 2026)
+Case: the grid on 9 Dec showed the same GTA VI Ultimate Edition box art on three covers (Samsung TVs, the mission fix,
+the BAFTA longlist), while the PlayStation Wrap-Up cover, the story's own official card, read best. Autofixes, never
+refusals. 1. The story's own official picture comes first among the cover sources: a job's "story_image", then the
+og:image of the story's primary page when it is an official one (publisher, platform, store, PlayStation Blog, Xbox
+Wire), 1000 px wide or more; never another outlet's picture. It ranks above key art when it passes the cover rules.
+2. Every cover's art is remembered per game (game-art file, kind "cover", url and picture hash). Art one of the
+game's covers used in the last 14 days is left out, by url or by a picture within 10 bits of 64; with nothing else
+left, the cover is a clean trailer frame under the cover rules. "cover_repeat_ok": true lets a job reuse it.
+Detail: STYLE.md under the same heading.
+
 ## Two fast steps on every Reel: freshness and quality (Mohammad, 8 Dec 2026)
 Freshness before building (2 minutes at most): every asset dated; a newer official trailer before footage older than the
 game's latest release; a DLC, update, edition or event story uses the item's own official art, else the game's newest key

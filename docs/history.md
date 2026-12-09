@@ -4371,3 +4371,15 @@ under "GTA VI". voicecheck b passed, because it measures against the same transc
 word «و/ف/ب/ل» + Latin or digit, and the step back looks for the phrase's own first word (a word starting with a
 one-letter prefix counts) within four words. All ten phrases within 0.08 s of the connector's word times; the Fire
 Emblem and RE Veronica takes give identical times before and after.
+
+## Covers: the story's own picture first, no repeated art (9 Dec 2026)
+
+Mohammad, 9 Dec 2026, from the Instagram grid at 05:02 Dubai: "The captures are a bit better but we need to select a
+better image like the Playstation one and avoid repeation like the Gta one." Three GTA VI covers (Samsung TVs 00:35 on
+8 Dec, the mission fix, the BAFTA longlist 04:30 on 9 Dec) all used the Ultimate Edition box art kept in game-art.json,
+because the 7 Dec order puts kept key art first and nothing compared covers across Reels (the cover ledger of 21 Nov
+holds trailer-frame hashes only and was empty). The PlayStation Wrap-Up cover used the story's own official card.
+Change: `opener.story_images` (the story's official picture first, 1000 px or more, official pages only),
+`opener.fresh_only` with `framepick.recent_covers`/`dhash` (art a game's covers used in 14 days is skipped; a trailer
+frame when nothing else is left), `art_rank` ranks a passing story picture first, `framepick._store` keeps eight
+cover entries per game apart from the twelve picks. Seeded with the GTA VI box art.
