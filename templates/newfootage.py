@@ -317,7 +317,7 @@ def fix(job, upath, story=None, fetch=None, ladder=None, warn=None):
             job['lines'] = [[min(g[0], last), min(g[1], last)] + list(g[2:]) for g in job['lines']]
         if ladder:
             ladder('picture', 'reel', 'b', f'trailer news: {n} official still(s) of the new content ({STILL_SECS:.0f} s each, '
-                   f'push-in only) from {", ".join(sorted({u for _f, u in imgs}))}, then '
+                   f'push-in only) from {", ".join(sorted({x[1] for x in imgs}))}, then '
                    + (f'{len(job["shots"]) - n} shot(s) of the game\'s own trailers credited as the base game'
                       if len(job['shots']) > n else 'no motion left') + f'; older footage: {why}')
         return 'b'
