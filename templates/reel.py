@@ -759,6 +759,7 @@ _LAST_TYPE = [None]                            # the last credit's type mask, fo
 
 def _credit_layer(text, path, low=False, size=36, y=None, band=False, room=None, min_size=None):
     room = W - R - L if room is None else room
+    text = re.sub('·[\\s\u200f]*·', '·', text)      # one dot between two parts, never «· ·» (Arkheron replay, 9 Dec 2026)
     rows = [t for t in text.split('\n') if t.strip()] or [text]   # two lines when the server set it so (autofix,
     rtl_starts(rows, 'credit')                                      # adv-20261117-gates-fix-not-refuse B)
     probe = ImageDraw.Draw(Image.new('L', (W, 10)))
@@ -786,6 +787,15 @@ def _credit_layer(text, path, low=False, size=36, y=None, band=False, room=None,
             softgate.warn('credit', f"credit ladder step {got['step']} ({creditfit.STEP_NAMES.get(got['step'])}): "
                                     f"«{' / '.join(rows)}» -> «{' / '.join(got['rows'])}» at {got['size']} px")
         rows, size = got['rows'], got['size']
+        if len(rows) > 1:                      # no row opens on «و» with a Latin name (order 9 Dec 2026, guard 4); when
+            for sz in range(size, 27, -2):     # no break fits at this size, the type steps down until one does
+                rb = wa_latin_rebreak(rows, lambda r, sz=sz: measure(r, sz) <= room)
+                if not any(WA_LATIN.match(r) for r in rb):
+                    if sz != size:
+                        import softgate
+                        softgate.warn('credit', f'credit at {sz} px so no row opens on «و» with a Latin name: {rb}')
+                    rows, size = rb, sz
+                    break
         rtl_starts(rows, 'credit')
     f = A.F('Medium', size)
     y = y if y is not None else G.SAFE_BOTTOM - 10 if low else G.SAFE_TOP + 40
