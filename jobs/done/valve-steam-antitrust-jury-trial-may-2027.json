@@ -33,51 +33,91 @@
  "shots": [
   [
    "cs2-cobblestone-returns-leveling-up.mp4",
-   0.0,
+   44.01,
    3.8,
-   null
+   [
+    [
+     0.0,
+     0.263
+    ]
+   ]
   ],
   [
    "cs2-cobblestone-returns-leveling-up.mp4",
-   0.0,
+   59.58,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.712
+    ]
+   ]
   ],
   [
    "cs2-cobblestone-returns-leveling-up.mp4",
-   0.0,
+   31.28,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.511
+    ]
+   ]
   ],
   [
    "cs2-cobblestone-returns-leveling-up.mp4",
-   0.0,
+   39.93,
    2.78,
-   null
+   [
+    [
+     0.0,
+     0.263
+    ]
+   ]
   ],
   [
-   "cs2-cobblestone-returns-leveling-up.mp4",
-   0.0,
+   "cs2-cobblestone-returns-moving-beyond-tick-rate.mp4",
+   24.3,
    2.78,
-   null
+   [
+    [
+     0.0,
+     0.367
+    ]
+   ]
   ],
   [
    "cs2-cobblestone-returns-leveling-up.mp4",
-   0.0,
+   19.68,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.492
+    ]
+   ]
   ],
   [
    "cs2-cobblestone-returns-leveling-up.mp4",
-   0.0,
+   15.3,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.37
+    ]
+   ]
   ],
   [
    "cs2-cobblestone-returns-leveling-up.mp4",
-   0.0,
+   12.91,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.671
+    ]
+   ]
   ]
  ],
  "lines": [
@@ -146,7 +186,7 @@
  "source": "جيم ديسكفر كو (GameDiscoverCo)، ولقطات من فالف (Valve)",
  "date": "9 Dec 2026",
  "theme": "stylized",
- "style": null,
+ "style": "lines",
  "template": "trailer",
  "skin": "house",
  "cut": false,
@@ -179,16 +219,6 @@
   "sound": "yes: trailer sound from the first shot, split per shot on the server",
   "picture matches the lines": "n/a: shots are picked by the server; the editor reviews the look frames at the ticket"
  },
- "shots_auto": [
-  0,
-  1,
-  2,
-  3,
-  4,
-  5,
-  6,
-  7
- ],
  "opener_hook": "محاكمة Valve بتهمة احتكار Steam",
  "hook_short": "محاكمة Valve في مايو 2027",
  "hook_names": [
@@ -198,5 +228,42 @@
  "rerender": {
   "reason": "cover hook fix",
   "note": "9 Dec 2026: v1 failed qc, the «لعبة Counter-Strike 2» line made the hook too long; a company story takes no game line now"
+ },
+ "opener": {
+  "auto": true
+ },
+ "layout": "showcase",
+ "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+ "showcase_bg": "flat",
+ "showcase_rows": 3,
+ "showcase_fit": "full",
+ "story_blocks": true,
+ "head_size": 76,
+ "jingle": "neon_c",
+ "sound": "neon_c",
+ "freshness": {
+  "assets": [
+   {
+    "file": "cs2-cobblestone-returns-leveling-up.mp4",
+    "kind": "video",
+    "date": "2025-06-01",
+    "how": "steam upload stamp"
+   },
+   {
+    "file": "cs2-cobblestone-returns-moving-beyond-tick-rate.mp4",
+    "kind": "video",
+    "date": "2025-06-01",
+    "how": "steam upload stamp"
+   },
+   {
+    "file": "cs2-cobblestone-returns-launch-trailer.mp4",
+    "kind": "video",
+    "date": "2025-06-01",
+    "how": "steam upload stamp"
+   }
+  ],
+  "latest_release": "2012-08-21",
+  "actions": [],
+  "secs": 0.5
  }
 }
