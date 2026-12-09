@@ -397,11 +397,27 @@
   ]
  },
  "2026-12-09-injustice-3-screenshots-leak-game-awards-gamesradar": {
-  "sha": "2c30e049d90dfa6a6902d46ae019870205d566c3",
+  "sha": "cd3240697770066f59e3016a52f4f882b15256c8",
   "first_seen": "2026-12-09T13:12:24Z",
   "state": "missing",
   "missing": [
-   "grammar_review missing: run the arabic-grammar-review stage on headline, spoken (the lines are cut from it), credit, instagram, x and threads, apply every required edit to the slip, then python3 templates/slip.py grammar-stamp <slip> --by <reviewer> [--edits n]"
+   "publer gate: no PUBLER_POST_KEY on the server; run publercheck.py gate 2026-12-09-injustice-3-screenshots-leak-game-awards-gamesradar --stage build"
+  ]
+ },
+ "2026-12-09-back-4-blood-2-closed-beta-steamdb-leak-pc-gamer": {
+  "sha": "fcdd637f3e634841f07a2cc00d3023c703882573",
+  "first_seen": "2026-12-09T14:12:23Z",
+  "state": "missing",
+  "missing": [
+   "first_report_at missing: the ISO time of the first report anywhere (not the relay), and \"first_report_search\": [where you looked]"
+  ]
+ },
+ "2026-12-09-iraq-bans-gta-6-cmc-ign-middle-east": {
+  "sha": "486623b1856226b4646a4a9c1cd88e46e5916e50",
+  "first_seen": "2026-12-09T14:12:23Z",
+  "state": "missing",
+  "missing": [
+   "first_report_at missing: the ISO time of the first report anywhere (not the relay), and \"first_report_search\": [where you looked]"
   ]
  }
 }
