@@ -1,10 +1,11 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-09T23:10:18Z",
- "seq": 1508,
+ "generated_at": "2026-12-09T23:52:11Z",
+ "seq": 1509,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [
+ "items": [],
+ "recent": [
   {
    "id": 37583,
    "source": "Nintendo of America (YouTube)",
@@ -25,9 +26,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1508
-  }
- ],
- "recent": [
+  },
   {
    "id": 37582,
    "source": "Xbox (YouTube)",
@@ -832,35 +831,16 @@
    "media": [],
    "breaking_source": true,
    "breaking_seq": 1460
-  },
-  {
-   "id": 35958,
-   "source": "Nintendo of America (YouTube)",
-   "source_kind": "youtube",
-   "title": "Minecraft – The Deep Freeze Drop Trailer – Nintendo Switch 2",
-   "url": "https://www.youtube.com/watch?v=98md893dVig",
-   "published": "2026-12-08T23:00Z",
-   "first_seen": "2026-12-08T23:25:05Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i2.ytimg.com/vi/98md893dVig/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=98md893dVig"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1458
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-09T23:10:14Z",
+  "last_poll_at": "2026-12-09T23:50:14Z",
   "sources_enabled": 112,
   "sources_ok": 111,
-  "sources_failing": 0,
-  "failed": []
+  "sources_failing": 1,
+  "failed": [
+   "Manga Productions (ValueError: no items found, page changed?, 2x)"
+  ]
  }
 }
