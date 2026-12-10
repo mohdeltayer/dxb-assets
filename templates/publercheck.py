@@ -109,6 +109,20 @@ def game_in(game, text):
     return False
 
 
+QUICK_LABELS = {'kind:quick', 'lane:quick'}
+
+
+def is_quick(labels):
+    """An X and Threads quick post (label lane:quick, or the older kind:quick): never a Reel. The Reel duplicate check
+    ignores it (Mohammad, 10 Dec 2026, quick-post image item 9), and the cadence counts it apart from the Reels."""
+    return bool(QUICK_LABELS & {str(l.get('name') if isinstance(l, dict) else l).strip() for l in (labels or [])})
+
+
+def reels_only(posts):
+    """The posts a Reel is checked against: every post except the quick posts."""
+    return [p for p in posts or [] if not is_quick(p.get('labels'))]
+
+
 def job_of_media(name):
     return re.sub(r'-reel-v\d+\.mp4$', '', os.path.basename(str(name or '')))
 
@@ -304,7 +318,7 @@ def gate(story_id, stage, posts, game=None, text=None, update=None, now=None, wr
     elif not game:
         act, line = 'stop', f'publer gate: {story_id}: name the game (--game), the check matches by game and topic'
     else:
-        act, line = verdict(story_id, story_key(story_id), game, text, posts, update=update)
+        act, line = verdict(story_id, story_key(story_id), game, text, reels_only(posts), update=update)
         line = line.replace('publer check', f'publer gate ({stage}, {note})')
     if write:
         row = {'at': now.strftime('%Y-%m-%dT%H:%M:%SZ'), 'story': story_id, 'stage': stage, 'action': act, 'line': line}
@@ -328,7 +342,7 @@ def server_gate(story_id, game, text, update=None, now=None):
     if not game:
         act, line = 'stop', f'publer gate: {story_id}: name the game, the check matches by game and topic'
     else:
-        act, line = verdict(story_id, story_key(story_id), game, text or '', posts, update=update)
+        act, line = verdict(story_id, story_key(story_id), game, text or '', reels_only(posts), update=update)
         line = line.replace('publer check', f'publer gate (build, server: repository logs and snapshot, {len(posts)} posts)')
     row = {'at': now.strftime('%Y-%m-%dT%H:%M:%SZ'), 'story': story_id, 'stage': 'build', 'action': act, 'line': line,
            'by': 'server'}
@@ -408,7 +422,7 @@ def main(argv):
         text = argv[argv.index('--text') + 1] if '--text' in argv else ((s.get('texts') or {}).get('instagram') or
                                                                        (s.get('texts') or {}).get('x') or '')
         job = re.sub(r'^\d{4}-\d{2}-\d{2}-', '', sid)
-        act, line = verdict(sid, job, game, text, posts)
+        act, line = verdict(sid, job, game, text, reels_only(posts))
         print(line)
         return 0 if act == 'prepare' else (3 if act == 'replace' else 1)
     print(__doc__)

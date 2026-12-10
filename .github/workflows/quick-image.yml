@@ -1,0 +1,109 @@
+# Quick-post image (Mohammad, 10 Dec 2026): one official image URL, a source name and a date in; one branded image out
+# for X and Threads (templates/quickmark.py): the picture whole, the watermark on it (play mark, «ديجيتال لاونج»,
+# @the_digilounge, bottom right, else bottom left, else top left, never on a face, logo or printed text) and the strip
+# BELOW it as extra height (source in the centre, date on the left). Output: cards/quick/YYYY-MM/<name>.jpg on main,
+# with <name>.json beside it (written only when the image is good, so the json is the "ready" signal).
+# The caller polls the json through the contents API for at most 2 minutes; nothing there means text only. An unmarked
+# image is never produced: any failure commits nothing. Off switch: ops/cadence.json "quick_watermark": false.
+# Official image URLs only (publisher, platform, store, press kit); never fan uploads, leaked or datamined material.
+# Call and polling: ops/READ-FIRST.md "Quick-post image". The Dubai font comes from the private dxb-fonts repo into a
+# temp folder, never committed, never printed.
+name: quick-image
+
+permissions:
+  contents: write
+
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: 'Official image URL (https)'
+        required: true
+      source:
+        description: 'Source name, Arabic first (المصدر: is added)'
+        required: true
+      date:
+        description: 'Date, e.g. 10 Dec 2026 or 2026-12-10'
+        required: true
+      name:
+        description: 'Output name: the story id, lower case, letters digits and dashes'
+        required: true
+
+concurrency:
+  group: quick-image-${{ inputs.name }}
+  cancel-in-progress: false
+
+jobs:
+  image:
+    if: github.repository == 'mohdeltayer/dxb-assets' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    env:
+      IMG_URL: ${{ inputs.url }}
+      IMG_SOURCE: ${{ inputs.source }}
+      IMG_DATE: ${{ inputs.date }}
+      IMG_NAME: ${{ inputs.name }}
+    steps:
+      - name: Guard
+        run: |
+          echo "T0=$(date +%s)" >> "$GITHUB_ENV"
+          printf '%s' "$IMG_NAME" | grep -Eq '^[a-z0-9][a-z0-9-]{2,120}$' || { echo "name: lower case letters, digits and dashes"; exit 1; }
+          printf '%s' "$IMG_URL" | grep -Eq '^https://[^[:space:]]+$' || { echo "url: one https link"; exit 1; }
+          [ "${#IMG_SOURCE}" -le 120 ] && [ "${#IMG_DATE}" -le 40 ] || { echo "source or date too long"; exit 1; }
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout: |
+            templates/quickmark.py
+            templates/digi-mark.jpg
+            ops/cadence.json
+          sparse-checkout-cone-mode: false
+      - name: Switch
+        run: |
+          on=$(python3 -c "import json;print(json.load(open('ops/cadence.json')).get('quick_watermark', True))")
+          [ "$on" = True ] || { echo "quick_watermark is off: no image, text only"; echo "### quick_watermark off: text only" >> "$GITHUB_STEP_SUMMARY"; exit 1; }
+      - name: Fonts and tools
+        env:
+          FONTS_TOKEN: ${{ secrets.FONTS_TOKEN }}
+        run: |
+          repo="$RUNNER_TEMP/dxb-fonts"; f="$RUNNER_TEMP/dubai-fonts"
+          ( git clone -q --depth 1 "https://x-access-token:${FONTS_TOKEN}@github.com/mohdeltayer/dxb-fonts.git" "$repo" \
+            && mkdir -p "$f" && unzip -q -C -j -o "$repo/dubai.zip" '*.ttf' -d "$f" && rm -rf "$repo" ) & fonts=$!
+          timeout 90 python3 -m pip install -q --timeout 30 --only-binary :all: pillow numpy opencv-python-headless & tools=$!
+          wait $fonts && wait $tools
+          ls "$f"/Dubai-Bold.ttf >/dev/null
+          echo "DUBAI_FONTS=$f" >> "$GITHUB_ENV"
+      - name: Image
+        run: |
+          month=$(date -u +%Y-%m)
+          mkdir -p "$RUNNER_TEMP/out/cards/quick/$month"
+          out="cards/quick/$month/$IMG_NAME.jpg"
+          timeout 100 python3 templates/quickmark.py "$IMG_URL" --source "$IMG_SOURCE" --date "$IMG_DATE" \
+            --out "$RUNNER_TEMP/out/$out" --json "$RUNNER_TEMP/mark.json"
+          echo "OUT=$out" >> "$GITHUB_ENV"
+      - name: Commit
+        run: |
+          git config user.name "dxb-quick-image"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python3 - "$RUNNER_TEMP/mark.json" "$OUT" "$RUNNER_TEMP/out/${OUT%.jpg}.json" <<'PY'
+          import json, os, sys, time, datetime as dt
+          r = json.load(open(sys.argv[1]))
+          path = sys.argv[2]
+          row = {'image': 'https://raw.githubusercontent.com/mohdeltayer/dxb-assets/main/' + path, 'path': path,
+                 'name': os.environ['IMG_NAME'], 'source': os.environ['IMG_SOURCE'], 'date': os.environ['IMG_DATE'],
+                 'from': os.environ['IMG_URL'], 'size': r['size'], 'corner': r['corner'], 'corner_notes': r['corner_notes'],
+                 'bytes': r['bytes'], 'mark_secs': r['secs'], 'run_secs': int(time.time()) - int(os.environ['T0']),
+                 'at': dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'), 'labels': ['lane:quick']}
+          json.dump(row, open(sys.argv[3], 'w'), ensure_ascii=False, indent=1)
+          PY
+          for i in 1 2 3 4 5; do
+            git fetch -q --depth 1 --filter=blob:none origin main && git reset -q --hard origin/main
+            mkdir -p "$(dirname "$OUT")"
+            cp "$RUNNER_TEMP/out/$OUT" "$RUNNER_TEMP/out/${OUT%.jpg}.json" "$(dirname "$OUT")/"
+            git add --sparse -f "$OUT" "${OUT%.jpg}.json"
+            git commit -q -m "Quick-post image: $IMG_NAME ($(( $(date +%s) - T0 ))s)" || exit 0
+            git push -q origin HEAD:main && break
+            sleep $((i * 2))
+          done
+          echo "### $IMG_NAME: https://raw.githubusercontent.com/mohdeltayer/dxb-assets/main/$OUT ($(( $(date +%s) - T0 )) s)" >> "$GITHUB_STEP_SUMMARY"

@@ -23,5 +23,7 @@
  "slip_stills_fallback": true,
  "slip_stills_fallback_note": "10 Dec 2026 (Mohammad, item 12): a slip whose footage source has no decode-clean official video builds on official stills (Steam hero and screenshots, or the page og:image); false restores the failure",
  "corrected_versions": true,
- "corrected_versions_note": "10 Dec 2026 (Mohammad, item 11): only posts live or scheduled in Publer make a duplicate; an intent or a ready Reel never posted does not block a corrected version; false restores the old rule"
+ "corrected_versions_note": "10 Dec 2026 (Mohammad, item 11): only posts live or scheduled in Publer make a duplicate; an intent or a ready Reel never posted does not block a corrected version; false restores the old rule",
+ "quick_watermark": true,
+ "quick_watermark_note": "10 Dec 2026 (Mohammad, quick-post image): every X and Threads quick-post image goes through quick-image.yml (templates/quickmark.py: watermark on the picture, strip below it); false makes the workflow return nothing and Production 2 posts text only. Never an unmarked image."
 }

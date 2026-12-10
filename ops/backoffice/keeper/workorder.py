@@ -710,6 +710,8 @@ DAY_HOURS = (8, 24)         # Dubai
 def quick_only(labels):
     """Posts grouped by minute carry the union of their labels: only quick posts there (kind:quick and no other kind)."""
     ls = set(labels or ())
+    if 'lane:quick' in ls and not any(l.startswith('kind:') and l != 'kind:quick' for l in ls):
+        return True                                    # quick-post image lane (10 Dec 2026)
     return 'kind:quick' in ls and not any(l.startswith('kind:') and l != 'kind:quick' for l in ls)
 
 

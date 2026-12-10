@@ -31,8 +31,9 @@ REEL_XT_MAX_H = float(C['reel_xt_max_h'])
 
 
 def is_quick(labels):
-    """A quick post (label kind:quick): left out of the Reel spacing, the Reel buffer and the ahead alert."""
-    return 'kind:quick' in set(labels or ())
+    """A quick post (label lane:quick, or the older kind:quick): left out of the Reel spacing, the Reel buffer, the
+    ahead alert and the Reel gap; quick posts keep their own spacing (quick_spacing_min). 10 Dec 2026: lane:quick."""
+    return bool({'kind:quick', 'lane:quick'} & {str(l.get('name') if isinstance(l, dict) else l) for l in (labels or ())})
 TZ = _dt.timezone(_dt.timedelta(hours=float(C['timezone_offset_h'])))
 
 

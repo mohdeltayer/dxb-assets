@@ -251,7 +251,7 @@ def next_slot(now, extra=(), publer=None):
     import workorder as W
     if publer is not None:
         import publercheck as PC
-        times = [t(PC.norm_post(p)['at']) for p in publer if 'kind:quick' not in PC.norm_post(p)['labels']]
+        times = [t(PC.norm_post(p)['at']) for p in publer if not PC.is_quick(PC.norm_post(p)['labels'])]
         posts = [{'at': x} for x in times if x] + [{'at': x} for x in extra]
         return _first_free(now, posts, W)
     rows = load(os.path.join(REPO, 'newsroom', 'commitments.json'), {}) or {}
@@ -406,7 +406,7 @@ def quick_slot(sid, publer=None):
         import publercheck as PC
         for p in publer:
             n = PC.norm_post(p)
-            if 'kind:quick' in n['labels'] and any(PC.story_key(l) == base for l in n['labels'] if l.startswith('story:')):
+            if PC.is_quick(n['labels']) and any(PC.story_key(l) == base for l in n['labels'] if l.startswith('story:')):
                 xs.append(t(n['at']))
     xs = [x for x in xs if x]
     return min(xs) if xs else None
@@ -438,7 +438,7 @@ def quick_next(now, publer=None, extra=(), t0=False):
     """The first minute QUICK_LEAD_MIN out (2 for T0) that is QUICK_SPACING from every other quick post."""
     import publercheck as PC
     taken = [t(r.get('slot')) for r in jsonl(QUICK) if r.get('state') in ('ready', 'scheduled')]
-    taken += [t(PC.norm_post(p)['at']) for p in publer or [] if 'kind:quick' in PC.norm_post(p)['labels']]
+    taken += [t(PC.norm_post(p)['at']) for p in publer or [] if PC.is_quick(PC.norm_post(p)['labels'])]
     taken = [x for x in taken + list(extra) if x]
     x = (now + dt.timedelta(minutes=2 if t0 else QUICK_LEAD_MIN)).replace(second=0, microsecond=0)
     for _ in range(24 * 60):
@@ -482,7 +482,7 @@ def quick_labels(story, base):
     g = story.get('genre')
     g = g[0] if isinstance(g, list) and g else g
     sid = story.get('id') or ''                 # one story label, with its date (naming rule, 6 Dec 2026)
-    return ['kind:quick', 'tpl:quick', 'skin:house'] + ([f'genre:{g}'] if g else []) + (['p2'] if story.get('made_by') == 'p2' else []) + \
+    return ['kind:quick', 'lane:quick', 'tpl:quick', 'skin:house'] + ([f'genre:{g}'] if g else []) + (['p2'] if story.get('made_by') == 'p2' else []) + \
         [f'story:{sid}' if re.match(r'^\d{4}-\d{2}-\d{2}-', str(sid)) else f'story:{base}']
 
 
@@ -514,7 +514,7 @@ def quick_sweep(now=None, dry=False, key=None, ctx=None, posts=None):
         if not (tx.get('x') and tx.get('threads')):
             acts.append(dict(r, at=iso(now), state='held', note='no x or threads text in the story file'))
             continue
-        others = [p for p in (posts or []) if 'kind:quick' in PC.norm_post(p)['labels']] + \
+        others = [p for p in (posts or []) if PC.is_quick(PC.norm_post(p)['labels'])] + \
                  [p for p in (posts or []) if PC.norm_post(p)['state'] == 'published']
         act, line = PC.verdict(sid, r.get('base'), story.get('game'), tx['x'], others)
         if act != 'prepare':
@@ -706,7 +706,7 @@ def sweep(now=None, dry=False, key=None):
                 except Exception as ex:                 # noqa: BLE001
                     why_ctx = str(ex)
         own = [p for p in PC.from_logs(now) if p.get('story') != sid]
-        reel_posts = [p for p in (posts or []) if 'kind:quick' not in PC.norm_post(p)['labels']]   # our quick post is not a repeat
+        reel_posts = [p for p in (posts or []) if not PC.is_quick(PC.norm_post(p)['labels'])]   # our quick post is not a repeat
         act, line = PC.verdict(sid, base, story.get('game'), texts['instagram'], reel_posts + own)
         if act == 'stop':
             actions.append(dict(row, state='duplicate', note=line))
