@@ -39,7 +39,8 @@ sys.path.insert(0, HERE)
 UA = 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36'
 MAX = 6               # candidates checked per source
 CHECK_SECS = 240      # whole decode check budget; candidates past it carry decode_clean null
-HOSTS = ('store.steampowered.com', 'www.nintendo.com', 'www.ign.com', 'www.playstation.com', 'assets.ign.com')
+HOSTS = ('store.steampowered.com', 'www.nintendo.com', 'www.ign.com', 'www.playstation.com', 'assets.ign.com',
+         'assets.nintendo.com')
 
 
 def _get(url, timeout=60):
@@ -78,6 +79,10 @@ def classify(source):
         if not re.fullmatch(r'/videos/(?:zencoder|mediaconvert)/[0-9/]+/\d+/[0-9a-f-]+-\d+\.mp4', u.path):
             raise SystemExit('footage: an IGN file must be assets.ign.com/videos/(zencoder|mediaconvert)/.../<width>/<id>.mp4')
         return 'ignfile', s
+    if u.netloc == 'assets.nintendo.com':       # Nintendo's own store video file (10 Dec 2026, Minecraft Shrek slip)
+        if not re.fullmatch(r'/video/upload/[A-Za-z0-9_,./-]+\.mp4', u.path):
+            raise SystemExit('footage: a Nintendo file must be assets.nintendo.com/video/upload/.../<id>.mp4')
+        return 'nintendofile', s
     if u.netloc == 'www.ign.com':
         if not re.match(r'/videos/[A-Za-z0-9._-]+/?$', u.path):
             raise SystemExit('footage: an IGN URL must be a video page (/videos/<slug>)')
@@ -170,6 +175,12 @@ def ignfile(url, name):
     """A direct IGN file (the copy IGN's video page plays): one candidate, IGN as referer."""
     return [{'name': os.path.basename(url), 'kind': 'ign', 'probe': url,
              'job': {'file': f'{name}-ign.mp4', 'url': url, 'referer': 'https://www.ign.com/'}}]
+
+
+def nintendofile(url, name):
+    """A direct Nintendo store video file (the copy the store page plays): one candidate."""
+    return [{'name': os.path.basename(url), 'kind': 'nintendo', 'probe': url,
+             'job': {'file': f'{name}-nintendo.mp4', 'url': url}}]
 
 
 def playstation(url, name):
@@ -271,7 +282,8 @@ def resolve(source, name=None, do_check=True, max_n=None, game=None):
     kind, arg = classify(source)
     name = _stem(name or (f'steam-{arg}' if kind == 'steam' else _slug(arg)))
     try:
-        cands = {'steam': steam, 'nintendo': nintendo, 'ign': ign, 'ignfile': ignfile, 'playstation': playstation}[kind](arg, name)
+        cands = {'steam': steam, 'nintendo': nintendo, 'ign': ign, 'ignfile': ignfile, 'nintendofile': nintendofile,
+                 'playstation': playstation}[kind](arg, name)
     except Exception:                             # noqa: BLE001  a page that fails still leaves the library
         cands = []
     deadline = time.time() + CHECK_SECS

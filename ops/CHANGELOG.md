@@ -6,6 +6,10 @@ gets its line here in the same commit as the change. Newest first. The full reas
 
 Format: `- YYYY-MM-DD · <change> · added: ... · unchanged: ... · off: ...`
 
+- 2026-12-10 · Nintendo store video files as slip footage (server fix, Production 1) · added: `templates/footage.py`
+  accepts a direct assets.nintendo.com/video/upload/...mp4 file (the copy the Nintendo store page plays), like the IGN
+  file of the same day · unchanged: every other footage host and check · off: remove 'assets.nintendo.com' from
+  `footage.HOSTS`.
 - 2026-12-10 · Platform change watch (Mohammad) · added: the Claude changelog (claude.com/changelog/rss.xml) as a
   system feed in `ops/backoffice/watch/sources.yaml` `system`, read only by the keeper
   (`ops/backoffice/keeper/platformwatch.py`, every keeper pass); a new entry about scheduled tasks, connectors,
