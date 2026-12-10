@@ -12,100 +12,62 @@
  "split_fallback": "ladder",
  "footage": [
   {
-   "file": "salt-and-sacrilege-announced-ps5-2027-playstation-blog-salt-and-sacrilege-gameplay-trailer.mp4",
-   "steam": 2784900,
-   "trailer": "Salt and Sacrilege Gameplay Trailer",
-   "start": 0,
-   "seconds": 120,
-   "trailer_id": "2784900"
+   "file": "salt-and-sacrilege-still-1.jpg",
+   "repo": "live/2026-12-10/salt-and-sacrilege-still-1.jpg"
   },
   {
-   "file": "salt-and-sacrilege-announced-ps5-2027-playstation-blog-newart-0.jpg",
-   "note": "official still of the new content, from https://blog.playstation.com/2026/12/09/salt-and-sacrilege-announced-coming-to-ps5-next-year/",
-   "url": "https://blog.playstation.com/tachyon/2048/12/257e87c7f63a4e3a1d6bf82488e5f919ba3bdad3.jpg"
+   "file": "salt-and-sacrilege-still-2.jpg",
+   "repo": "live/2026-12-10/salt-and-sacrilege-still-2.jpg"
+  },
+  {
+   "file": "salt-and-sacrilege-still-3.jpg",
+   "repo": "live/2026-12-10/salt-and-sacrilege-still-3.jpg"
+  },
+  {
+   "file": "salt-and-sacrilege-still-4.jpg",
+   "repo": "live/2026-12-10/salt-and-sacrilege-still-4.jpg"
+  },
+  {
+   "file": "salt-and-sacrilege-still-5.jpg",
+   "repo": "live/2026-12-10/salt-and-sacrilege-still-5.jpg"
   }
  ],
  "shots": [
   [
-   "salt-and-sacrilege-announced-ps5-2027-playstation-blog-newart-0.jpg",
+   "salt-and-sacrilege-still-1.jpg",
    null,
    3.0,
    0.5
   ],
   [
-   "salt-and-sacrilege-announced-ps5-2027-playstation-blog-salt-and-sacrilege-gameplay-trailer.mp4",
-   72.36,
+   "salt-and-sacrilege-still-2.jpg",
+   null,
    3.8,
-   [
-    [
-     0.0,
-     0.517
-    ]
-   ]
+   0.5
   ],
   [
-   "salt-and-sacrilege-announced-ps5-2027-playstation-blog-salt-and-sacrilege-gameplay-trailer.mp4",
-   62.71,
+   "salt-and-sacrilege-still-3.jpg",
+   null,
    2.3,
-   [
-    [
-     0.0,
-     0.639
-    ]
-   ]
+   0.5
   ],
   [
-   "salt-and-sacrilege-announced-ps5-2027-playstation-blog-salt-and-sacrilege-gameplay-trailer.mp4",
-   15.69,
+   "salt-and-sacrilege-still-4.jpg",
+   null,
    2.8,
-   [
-    [
-     0.0,
-     0.31
-    ],
-    [
-     2.757,
-     0.507
-    ]
-   ]
+   0.5
   ],
   [
-   "salt-and-sacrilege-announced-ps5-2027-playstation-blog-salt-and-sacrilege-gameplay-trailer.mp4",
-   43.41,
+   "salt-and-sacrilege-still-5.jpg",
+   null,
    2.8,
-   [
-    [
-     0.0,
-     0.624
-    ],
-    [
-     1.037,
-     0.684
-    ],
-    [
-     2.42,
-     0.603
-    ]
-   ]
+   0.5
   ],
   [
-   "salt-and-sacrilege-announced-ps5-2027-playstation-blog-salt-and-sacrilege-gameplay-trailer.mp4",
-   65.14,
+   "salt-and-sacrilege-still-1.jpg",
+   null,
    2.8,
-   [
-    [
-     0.0,
-     0.416
-    ],
-    [
-     0.99,
-     0.387
-    ],
-    [
-     1.907,
-     0.397
-    ]
-   ]
+   0.5
   ]
  ],
  "lines": [
@@ -149,17 +111,8 @@
  "credits": [
   [
    0,
-   0,
-   "المصدر: مدونة بلايستيشن · اللقطات من صفحة اللعبة على Steam · اللقطات: صورة رسمية للمحتوى الجديد",
-   {
-    "size": 40,
-    "band": true
-   }
-  ],
-  [
-   1,
-   5,
-   "المصدر: مدونة بلايستيشن · اللقطات من صفحة اللعبة على Steam · اللقطات: من اللعبة الأساسية لا من العرض الجديد",
+   30,
+   "المصدر: مدونة بلايستيشن · الصور: صفحة اللعبة على Steam",
    {
     "size": 40,
     "band": true
@@ -187,10 +140,7 @@
  "template": "trailer",
  "skin": "house",
  "cut": false,
- "track": [
-  "salt-and-sacrilege-announced-ps5-2027-playstation-blog-salt-and-sacrilege-gameplay-trailer.mp4",
-  72.61
- ],
+ "track": "bed",
  "track_from_first_shot": true,
  "angle": {
   "why_now": "Announced 9 Dec 2026 with a trailer on PlayStation Blog.",
@@ -230,8 +180,8 @@
   "PS5"
  ],
  "rerender": {
-  "reason": "render failed",
-  "note": "9 Dec 2026: credit too long and more shots than clean stretches; headline doubled «لعبة». Never posted."
+  "reason": "order of 10 Dec rule 5: rebuild on official stills",
+  "note": "three earlier renders failed on the trailer (credit length, no clean stretch); this build uses only the five Steam page screenshots."
  },
  "opener": {
   "auto": true
@@ -293,5 +243,13 @@
    65.14,
    "never refuse: no clean stretch read, evenly spaced fallback"
   ]
- ]
+ ],
+ "bed_reason": "stills only (order of 10 Dec): official Steam page images",
+ "stills_reason": {
+  "why": "order",
+  "tried": [
+   "Steam app 2784900 screenshots and library art"
+  ]
+ },
+ "first_report_at": "2026-12-09T19:55:00Z"
 }
