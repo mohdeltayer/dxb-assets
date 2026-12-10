@@ -1,0 +1,99 @@
+{
+ "name": "famitsu-nov30-dec6-sales",
+ "out": "cards/2026-12/famitsu-nov30-dec6-sales-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "render_lane missing: set \"render_lane\": \"server\" (default; jobs/live/ and render-live.yml) or \"hosted\" with \"lane_reason\""
+  },
+  {
+   "stage": "build gate",
+   "detail": "story file missing: newsroom/stories/2026-12-10-famitsu-nov30-dec6-sales.json"
+  },
+  {
+   "stage": "build gate",
+   "detail": "reel_check missing: fill newsroom/reel-check.md into the job as \"reel_check\""
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 1,
+   "step": "frames",
+   "why": "fw-dragon-quest-monsters-the-withered-world-1.jpg at focus 0.80 (the built crop failed or framed worse)"
+  },
+  {
+   "kind": "picture",
+   "slot": 2,
+   "step": "frames",
+   "why": "fw-dragon-quest-monsters-the-withered-world-1.jpg at focus 0.80 (the built crop failed or framed worse)"
+  },
+  {
+   "kind": "picture",
+   "slot": 5,
+   "step": "frames",
+   "why": "fw-the-legend-of-zelda-ocarina-of-time.jpg at focus 0.50 (the built crop failed or framed worse)"
+  },
+  {
+   "kind": "picture",
+   "slot": 6,
+   "step": "frames",
+   "why": "fm-ssr-a.jpg at focus 0.10 (the built crop failed or framed worse)"
+  },
+  {
+   "kind": "picture",
+   "slot": 7,
+   "step": "frames",
+   "why": "fw-rhythm-heaven-groove-5.jpg at focus 0.50 (the built crop failed or framed worse)"
+  },
+  {
+   "kind": "picture",
+   "slot": 8,
+   "step": "frames",
+   "why": "fm-gta6.jpg at focus 0.90 (the built crop failed or framed worse)"
+  },
+  {
+   "kind": "picture",
+   "slot": 9,
+   "step": "frames",
+   "why": "fw-tomodachi-life-living-the-dream-1.jpg at focus 0.50 (the built crop failed or framed worse)"
+  },
+  {
+   "kind": "picture",
+   "slot": 10,
+   "step": "frames",
+   "why": "fm3-splatoon-raiders.jpg at focus 0.00 (the built crop failed or framed worse)"
+  }
+ ],
+ "job_to_pass_min": 15.8,
+ "at": "2026-12-10T13:47:15Z",
+ "findings": [],
+ "notes": [],
+ "autofixed": [],
+ "job_sha": "00e436c06a9bd07e9c3cb2705c8312348e91bb9e",
+ "dispatches": 1,
+ "source_summary": null,
+ "quality": null,
+ "final_enc": null,
+ "look_frames": [
+  "cards/2026-12/famitsu-nov30-dec6-sales-look-1.jpg",
+  "cards/2026-12/famitsu-nov30-dec6-sales-look-2.jpg",
+  "cards/2026-12/famitsu-nov30-dec6-sales-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:neon",
+ "shot_read": null,
+ "job_path": "jobs/done/famitsu-nov30-dec6-sales.json",
+ "stage_minutes": {
+  "queue": 5.57,
+  "setup": 0.12,
+  "fetch": 0.55,
+  "shots": 0.58,
+  "checks": 1.89,
+  "render": 3.81,
+  "after": 0.84,
+  "upload": 0.1,
+  "job": 9.62
+ }
+}
