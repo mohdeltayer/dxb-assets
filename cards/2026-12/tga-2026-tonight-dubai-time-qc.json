@@ -1,0 +1,404 @@
+{
+ "name": "tga-2026-tonight-dubai-time",
+ "out": "cards/2026-12/tga-2026-tonight-dubai-time-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "story file missing: newsroom/stories/2026-12-10-tga-2026-tonight-dubai-time.json"
+  },
+  {
+   "stage": "build gate",
+   "detail": "reel_check missing: fill newsroom/reel-check.md into the job as \"reel_check\""
+  },
+  {
+   "stage": "game footage",
+   "detail": "no official footage found for YouTube, Twitch: those blocks keep the story's footage"
+  },
+  {
+   "stage": "shot scan",
+   "detail": "footage scan stopped at its cap (300 s); shots as written, automatic slots from the footage library or evenly spaced"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 0: tga26-re9.mp4 at 39.59 s: soft or blurred (1.6); soft or blurred (3.6); no clean moment among 8 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 2: tga26-oot.mp4 at 34.63 s: soft or blurred (2.8); no clean moment among 8 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 4: tga26-control-resonant.mp4 at 0.0 s: a publisher slate or title card; source text: closer Some angles adjusted; source text: the Represents agame development; source text: the spotlights angles adjusted; no clean moment among 8 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 6: tga26-re9.mp4 at 25.96 s: black; no clear subject (100% empty); soft or blurred (0.0); too dark; no clean moment among 8 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 7: tga26-re9.mp4 at 4.51 s: soft or blurred (2.8); too dark; no clean moment among 8 candidates, kept"
+  },
+  {
+   "stage": "pace",
+   "detail": "pace: nothing changes for 4.7 s at 0.0, 4.2 s at 24.7 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
+  },
+  {
+   "stage": "credit",
+   "detail": "credit ladder step 2 (Latin names only): «ذا غيم أووردز (The Game Awards)‏  ·  ‏10 ديسمبر 2026» -> «المصدر: The Game Awards · 10 ديسمبر 2026» at 40 px"
+  },
+  {
+   "stage": "smear",
+   "detail": "ValueError: /home/runner/actions-runner/_work/dxb-assets/dxb-assets/cards/2026-12/tga-2026-tonight-dubai-time-reel-v1.mp4: blocky smear at 12.50 to 12.87 s (peak 15.0), 15.23 to 15.83 s (peak 19.0); look at the frames, then re-fetch the source or pass block_ok=[[t0, t1, reason]]"
+  },
+  {
+   "stage": "fill",
+   "detail": "ValueError: an empty band in the finished Reel (no empty band at any second, Mohammad 8 Nov 2026): 6.77 s: 168 px of empty band from y 1180. Keep the headline in the top band and a line in the bottom band at every second (showcase layout), or fill the frame cropped to the subject."
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 0,
+   "step": "frames",
+   "why": "kept: soft or blurred (1.6); soft or blurred (3.6)"
+  },
+  {
+   "kind": "picture",
+   "slot": 2,
+   "step": "frames",
+   "why": "kept: soft or blurred (2.8)"
+  },
+  {
+   "kind": "picture",
+   "slot": 4,
+   "step": "frames",
+   "why": "kept: a publisher slate or title card; source text: closer Some angles adjusted; source text: the Represents agame development; source text: the spotlights angles adjusted"
+  },
+  {
+   "kind": "picture",
+   "slot": 6,
+   "step": "frames",
+   "why": "kept: black; no clear subject (100% empty); soft or blurred (0.0); too dark"
+  },
+  {
+   "kind": "picture",
+   "slot": 7,
+   "step": "frames",
+   "why": "kept: soft or blurred (2.8); too dark"
+  },
+  {
+   "kind": "picture",
+   "slot": 0,
+   "step": "a",
+   "why": "blocked (end slate): moved to tga26-re9.mp4 at 29.64 s (evenly spaced)"
+  },
+  {
+   "kind": "picture",
+   "slot": 1,
+   "step": "a",
+   "why": "blocked (couple in a shower; a dancer in a red-lit club): moved to gta6-launch-master.mp4 at 29.91 s (evenly spaced)"
+  },
+  {
+   "kind": "picture",
+   "slot": 3,
+   "step": "a",
+   "why": "blocked (end slate): moved to tga26-007-c.mp4 at 2.91 s (evenly spaced)"
+  },
+  {
+   "kind": "text",
+   "slot": "reel",
+   "step": "a",
+   "why": "soft shade under line group(s) [1]: bright footage behind them"
+  }
+ ],
+ "job_to_pass_min": 11.9,
+ "at": "2026-12-10T08:25:58Z",
+ "findings": [],
+ "notes": [
+  "first frame: shot 4 tga26-control-resonant.mp4 starts at 0.0 s, the video at 1.02 s; its first 1.02 s are lost",
+  "first frame: shot 5 tga26-pbz.mp4 starts at 0.0 s, the video at 0.45 s; its first 0.45 s are lost",
+  "length 28.9 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "pace: nothing changes for 4.7 s at 0.0, 4.2 s at 24.7 (change every 4 s)",
+  "source quality: tga26-oot.mp4: low bitrate 2.8 Mbps (floor 3.0 Mbps for 1280x720 at 30 fps) (lowbit)",
+  "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
+  "render_job: lifeless: {\"score\": 15.2, \"still_share\": 0.144, \"longest_still\": 0.9, \"cuts_per_10s\": 1.68, \"held_under_text\": 0.0, \"secs\": 29.8, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+ ],
+ "autofixed": [
+  {
+   "where": "lines 1-5",
+   "rule": "lines",
+   "what": "line 3 is under 5 words: cut again as 4 full sentences or clauses across the same shots (23 Nov 2026)",
+   "before": [
+    "يُقام حفل The Game Awards الليلة في لوس أنجلوس،",
+    "ويبدأ العرض الرئيسي الساعة 5 فجر الجمعة بتوقيت الإمارات،",
+    "بحسب مواقع متخصصة.",
+    "وتتنافس ست ألعاب على جائزة لعبة العام.",
+    "ويُبث الحفل مجانًا على YouTube ومنصة Twitch."
+   ],
+   "after": [
+    "يُقام حفل The Game Awards\nالليلة في لوس أنجلوس،",
+    "ويبدأ العرض الرئيسي الساعة 5 فجر الجمعة\nبتوقيت الإمارات، بحسب مواقع متخصصة",
+    "وتتنافس ست\nألعاب على جائزة لعبة العام",
+    "ويُبث الحفل مجانًا\nعلى YouTube ومنصة Twitch"
+   ]
+  }
+ ],
+ "job_sha": "4228e55042bbde90be63f389c18b6515f7908969",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 720,
+  "max_zoom": 2.67,
+  "lowbit_shots": 1
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/tga-2026-tonight-dubai-time-look-1.jpg",
+  "cards/2026-12/tga-2026-tonight-dubai-time-look-2.jpg",
+  "cards/2026-12/tga-2026-tonight-dubai-time-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:digest (several games in one Reel, each on its own official trailer: no single trailer stretch runs under all of them, and cutting each trailer's own sound at every cut would jump; our bed under the whole cut (event kit, 15 Nov))",
+ "shot_read": null,
+ "job_path": "jobs/done/tga-2026-tonight-dubai-time.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.15,
+  "fetch": 2.13,
+  "shots": 3.2,
+  "checks": 1.49,
+  "render": 3.7,
+  "after": 0.78,
+  "upload": 0.1,
+  "job": 11.3
+ },
+ "job_after_autofix": {
+  "name": "tga-2026-tonight-dubai-time",
+  "story": "2026-12-10-tga-2026-tonight-dubai-time",
+  "kind_news": "event",
+  "template": "list",
+  "skin": "house",
+  "built_by": "production-1",
+  "render_lane": "server",
+  "out": "cards/2026-12/tga-2026-tonight-dubai-time-reel-v1.mp4",
+  "label": "جديد",
+  "source": "ذا غيم أووردز (The Game Awards)",
+  "date": "10 Dec 2026",
+  "theme": "gold",
+  "style": null,
+  "cut": true,
+  "track": "bed",
+  "bed_reason": "several games in one Reel, each on its own official trailer: no single trailer stretch runs under all of them, and cutting each trailer's own sound at every cut would jump; our bed under the whole cut (event kit, 15 Nov)",
+  "genre": [
+   "industry/hardware"
+  ],
+  "platform": "multi",
+  "beat": "event",
+  "subject_person": null,
+  "sensitive": "none",
+  "footage": [
+   {
+    "file": "gta6-launch-master.mp4",
+    "repo": "live/2026-11-20/gta6-launch-1080.mp4",
+    "game": "GTA VI"
+   },
+   {
+    "file": "tga26-oot.mp4",
+    "url": "https://assets.nintendo.com/video/upload/store/software/switch2/70010000130792/Video/4b2fa8b7887596c8de08f1e18dbbd880e489622cc501b469f6316c3dc383a5a7.mp4",
+    "game": "The Legend of Zelda: Ocarina of Time"
+   },
+   {
+    "file": "tga26-007-c.mp4",
+    "steam": 3768760,
+    "trailer": "007 First Light - Gameplay Trailer",
+    "start": 20.0,
+    "seconds": 15,
+    "game": "007 First Light"
+   },
+   {
+    "file": "tga26-control-resonant.mp4",
+    "steam": 3669870,
+    "trailer": "GAMEPLAY TRAILER EN ESRB",
+    "start": 20.0,
+    "seconds": 40,
+    "game": "Control Resonant"
+   },
+   {
+    "file": "tga26-pbz.mp4",
+    "steam": 4115450,
+    "trailer": "Phantom Blade Zero - Launch",
+    "start": 60.0,
+    "seconds": 40,
+    "game": "Phantom Blade Zero"
+   },
+   {
+    "file": "tga26-re9.mp4",
+    "steam": 3764200,
+    "trailer": "RE9_PV3",
+    "start": 75.0,
+    "seconds": 45,
+    "game": "Resident Evil Requiem"
+   }
+  ],
+  "shots": [
+   [
+    "tga26-re9.mp4",
+    39.59,
+    3.6,
+    null
+   ],
+   [
+    "gta6-launch-master.mp4",
+    39.1,
+    4.2,
+    null
+   ],
+   [
+    "tga26-oot.mp4",
+    34.63,
+    3.0,
+    null
+   ],
+   [
+    "tga26-007-c.mp4",
+    5.85,
+    3.0,
+    null
+   ],
+   [
+    "tga26-control-resonant.mp4",
+    0.0,
+    3.0,
+    null
+   ],
+   [
+    "tga26-pbz.mp4",
+    0.0,
+    3.0,
+    null
+   ],
+   [
+    "tga26-re9.mp4",
+    25.96,
+    3.0,
+    null
+   ],
+   [
+    "tga26-re9.mp4",
+    4.51,
+    4.2,
+    null
+   ]
+  ],
+  "lines": [
+   [
+    1,
+    1,
+    [
+     [
+      "يُقام حفل The Game Awards\nالليلة في لوس أنجلوس،",
+      {
+       "size": 48
+      }
+     ]
+    ]
+   ],
+   [
+    2,
+    4,
+    [
+     [
+      "ويبدأ العرض الرئيسي الساعة 5 فجر الجمعة\nبتوقيت الإمارات، بحسب مواقع متخصصة",
+      {
+       "size": 48
+      }
+     ]
+    ]
+   ],
+   [
+    5,
+    6,
+    [
+     [
+      "وتتنافس ست\nألعاب على جائزة لعبة العام",
+      {
+       "size": 48
+      }
+     ]
+    ]
+   ],
+   [
+    7,
+    7,
+    [
+     [
+      "ويُبث الحفل مجانًا\nعلى YouTube ومنصة Twitch",
+      {
+       "size": 48
+      }
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    0,
+    "اللقطات: كابكوم (Capcom)"
+   ],
+   [
+    1,
+    1,
+    "اللقطات: روكستار (Rockstar Games)"
+   ],
+   [
+    2,
+    2,
+    "اللقطات: نينتيندو (Nintendo)"
+   ],
+   [
+    3,
+    3,
+    "اللقطات: آي أو إنترأكتيف (IO Interactive)"
+   ],
+   [
+    4,
+    4,
+    "اللقطات: ريميدي (Remedy)"
+   ],
+   [
+    5,
+    5,
+    "اللقطات: إس جيم (S-GAME)"
+   ],
+   [
+    6,
+    7,
+    "اللقطات: كابكوم (Capcom)"
+   ]
+  ],
+  "headline": "يبدأ الليلة حفل\nجوائز The Game Awards",
+  "spoken": "يُقام حفل ذا غيم أووردز (The Game Awards) الليلة في لوس أنجلوس، ويبدأ العرض الرئيسي الساعة 5 فجر الجمعة بتوقيت الإمارات، بحسب مواقع متخصصة. وتتنافس ست ألعاب على جائزة لعبة العام. ويُبث الحفل مجانًا على YouTube ومنصة Twitch.",
+  "ground_footage": [
+   "tga26-re9.mp4",
+   39.59
+  ],
+  "lowres_ok": "The Legend of Zelda: Ocarina of Time: Nintendo US store page, the publisher's copy, 1280x720; IGN: no video page found by web search, 16 Nov; not on Steam (Switch 2 only): no larger official copy found; Fire Emblem: Fortune's Weave: Nintendo US store page, the publisher's copy, 1280x720; IGN: no video page found by web search, 16 Nov; not on Steam (Switch 2 only): no larger official copy found; Pokémon Pokopia: Nintendo US store page, the publisher's copy, 1280x720; IGN: no video page found by web search, 16 Nov; not on Steam (Switch 2 only): no larger official copy found",
+  "texts": {
+   "instagram": "يُقام حفل The Game Awards الليلة، والعرض الرئيسي فجر الجمعة\n\nيُقام حفل ذا غيم أووردز (The Game Awards) الليلة في لوس أنجلوس، ويبدأ العرض الرئيسي الساعة 5 فجر الجمعة 11 ديسمبر بتوقيت الإمارات، ويسبقه عرض تمهيدي الساعة 4:30، بحسب مواقع متخصصة.\n\nوتتنافس ست ألعاب على جائزة لعبة العام: GTA VI، وThe Legend of Zelda: Ocarina of Time، و007 First Light، وControl Resonant، وPhantom Blade Zero، وResident Evil Requiem.\n\nويُبث الحفل مجانًا على YouTube وTwitch.\n\nاللقطات من العروض الرسمية للألعاب المرشحة.\n\nالمصدر: ذا غيم أووردز (The Game Awards)، والتوقيت بحسب مواقع متخصصة.\n\n#ألعاب #أخبار_الألعاب #TheGameAwards #TGA",
+   "x": "يُقام حفل The Game Awards الليلة، ويبدأ العرض الرئيسي الساعة 5 فجر الجمعة بتوقيت الإمارات، بحسب مواقع متخصصة. ست ألعاب تتنافس على جائزة لعبة العام.",
+   "threads": "يُقام حفل The Game Awards الليلة، ويبدأ العرض الرئيسي الساعة 5 فجر الجمعة بتوقيت الإمارات، بحسب مواقع متخصصة.\n\nوتتنافس ست ألعاب على جائزة لعبة العام."
+  },
+  "decision_log": {
+   "why": "day-of event item: the show is tonight, Dubai start time and where to watch; built on the 6 Dec list exemplar footage (official nominee trailers), our bed",
+   "time": "05:00 Dubai main show, 04:30 pre-show: newsroom/events.md, corroborated by search 8 Dec (Insider Gaming, Wccftech, Gfinity), the official site refuses automated reads; so the text attributes the time to specialist sites"
+  },
+  "update": {
+   "new": "the show is tonight: the Dubai start time and where to watch it"
+  },
+  "opener_hook": "يبدأ حفل The Game Awards\nفجر الجمعة",
+  "hook_short": "يبدأ The Game Awards\nفجر الجمعة",
+  "first_report_at": "2026-12-10T08:15:00Z"
+ }
+}

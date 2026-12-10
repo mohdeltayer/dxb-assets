@@ -290330,5 +290330,227 @@
   "sound": "trailer",
   "footage": true,
   "upload_secs": 5.0
+ },
+ {
+  "name": "tga-2026-tonight-dubai-time-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-10T08:24Z",
+  "stages": {
+   "checks": 7.2,
+   "montage": 23.5,
+   "text": 93.8,
+   "audio": 0.7,
+   "outro": 15.3
+  },
+  "total": 140.5,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-10T08:22Z",
+  "finished_at": "2026-12-10T08:24Z",
+  "render_min": 2.34,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "tga26-re9.mp4",
+    "start": 29.64,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.6,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 1,
+    "file": "gta6-launch-master.mp4",
+    "start": 29.91,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 7.32,
+    "rows": 960,
+    "zoom": 2.0,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "tga26-oot.mp4",
+    "start": 34.63,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 2.81,
+    "rows": 720,
+    "zoom": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 3,
+    "file": "tga26-007-c.mp4",
+    "start": 2.91,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.7,
+    "rows": 816,
+    "zoom": 2.35,
+    "lowbit": false
+   },
+   {
+    "shot": 4,
+    "file": "tga26-control-resonant.mp4",
+    "start": 0.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.93,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 5,
+    "file": "tga26-pbz.mp4",
+    "start": 0.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.77,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 6,
+    "file": "tga26-re9.mp4",
+    "start": 25.96,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.6,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 7,
+    "file": "tga26-re9.mp4",
+    "start": 4.51,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.6,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 720,
+   "max_zoom": 2.67,
+   "lowbit_shots": 1
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "key art",
+  "lifeless": {
+   "score": 15.2,
+   "still_share": 0.144,
+   "longest_still": 0.9,
+   "cuts_per_10s": 1.68,
+   "held_under_text": 0.0,
+   "secs": 29.8,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 127.8,
+   "shots": 191.8,
+   "checks": 82.2,
+   "render": 229.2,
+   "after": 46.8
+  },
+  "softgate": {
+   "warnings": 13,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 0,
+     "step": "frames",
+     "why": "kept: soft or blurred (1.6); soft or blurred (3.6)"
+    },
+    {
+     "kind": "picture",
+     "slot": 2,
+     "step": "frames",
+     "why": "kept: soft or blurred (2.8)"
+    },
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "frames",
+     "why": "kept: a publisher slate or title card; source text: closer Some angles adjusted; source text: the Represents agame development; source text: the spotlights angles adjusted"
+    },
+    {
+     "kind": "picture",
+     "slot": 6,
+     "step": "frames",
+     "why": "kept: black; no clear subject (100% empty); soft or blurred (0.0); too dark"
+    },
+    {
+     "kind": "picture",
+     "slot": 7,
+     "step": "frames",
+     "why": "kept: soft or blurred (2.8); too dark"
+    },
+    {
+     "kind": "picture",
+     "slot": 0,
+     "step": "a",
+     "why": "blocked (end slate): moved to tga26-re9.mp4 at 29.64 s (evenly spaced)"
+    },
+    {
+     "kind": "picture",
+     "slot": 1,
+     "step": "a",
+     "why": "blocked (couple in a shower; a dancer in a red-lit club): moved to gta6-launch-master.mp4 at 29.91 s (evenly spaced)"
+    },
+    {
+     "kind": "picture",
+     "slot": 3,
+     "step": "a",
+     "why": "blocked (end slate): moved to tga26-007-c.mp4 at 2.91 s (evenly spaced)"
+    },
+    {
+     "kind": "text",
+     "slot": "reel",
+     "step": "a",
+     "why": "soft shade under line group(s) [1]: bright footage behind them"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 678,
+  "queue_wait_secs": 2,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1124,
+  "peak_mem_mb": 3309,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 118917,
+  "peak_disk_mb": 120755,
+  "min_disk_free_mb": 125351,
+  "setup_min": 0.15,
+  "story": "tga-2026-tonight-dubai-time",
+  "job_sha": "4228e55042bbde90be63f389c18b6515f7908969",
+  "dispatches": 1,
+  "sound": "bed:digest (several games in one Reel, each on its own official trailer: no single trailer stretch runs under all of them, and cutting each trailer's own sound at every cut would jump; our bed under the whole cut (event kit, 15 Nov))",
+  "footage": true,
+  "upload_secs": 6.0
  }
 ]
