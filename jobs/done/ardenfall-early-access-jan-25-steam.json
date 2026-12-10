@@ -26,68 +26,118 @@
    "start": 0,
    "seconds": 120,
    "trailer_id": "1154960"
+  },
+  {
+   "file": "ardenfall-early-access-jan-25-steam-newart-0.jpg",
+   "note": "official still of the new content, from https://www.rockpapershotgun.com/ardenfall-with-its-morrowind-like-world-full-of-judgy-npcs-and-clever-baddies-makes-its-way-into-early-access-in-january-2027",
+   "url": "https://assetsio.gnwcdn.com/ardenfall.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
+  },
+  {
+   "file": "ardenfall-early-access-jan-25-steam-newart-1.jpg",
+   "note": "official still of the new content, from https://www.rockpapershotgun.com/ardenfall-with-its-morrowind-like-world-full-of-judgy-npcs-and-clever-baddies-makes-its-way-into-early-access-in-january-2027",
+   "url": "https://assetsio.gnwcdn.com/ardenfall.jpg?width=1200&height=600&fit=crop&enable=upscale&auto=webp"
   }
  ],
  "shots": [
   [
+   "ardenfall-early-access-jan-25-steam-newart-0.jpg",
+   null,
+   3.0,
+   0.5
+  ],
+  [
+   "ardenfall-early-access-jan-25-steam-newart-1.jpg",
+   null,
+   3.0,
+   0.5
+  ],
+  [
    "ardenfall-early-access-jan-25-steam-gameplay-trailer.mp4",
-   "auto",
+   17.45,
    3.8,
-   null
+   [
+    [
+     0.0,
+     0.663
+    ]
+   ]
   ],
   [
    "ardenfall-early-access-jan-25-steam-gameplay-trailer.mp4",
-   "auto",
+   27.55,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.557
+    ]
+   ]
   ],
   [
    "ardenfall-early-access-jan-25-steam-gameplay-trailer.mp4",
-   "auto",
+   32.86,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.471
+    ]
+   ]
   ],
   [
    "ardenfall-early-access-jan-25-steam-gameplay-trailer.mp4",
-   "auto",
+   48.63,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.284
+    ]
+   ]
   ],
   [
    "ardenfall-early-access-jan-25-steam-gameplay-trailer.mp4",
-   "auto",
+   80.91,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.524
+    ]
+   ]
   ],
   [
    "ardenfall-early-access-jan-25-steam-gameplay-trailer.mp4",
-   "auto",
+   88.3,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.557
+    ]
+   ]
   ],
   [
    "ardenfall-early-access-jan-25-steam-gameplay-trailer.mp4",
-   "auto",
+   98.56,
    2.6,
-   null
+   [
+    [
+     0.0,
+     0.502
+    ]
+   ]
   ],
   [
    "ardenfall-early-access-jan-25-steam-gameplay-trailer.mp4",
-   "auto",
+   107.51,
    2.6,
-   null
-  ],
-  [
-   "ardenfall-early-access-jan-25-steam-gameplay-trailer.mp4",
-   "auto",
-   2.46,
-   null
-  ],
-  [
-   "ardenfall-early-access-jan-25-steam-gameplay-trailer.mp4",
-   "auto",
-   2.46,
-   null
+   [
+    [
+     0.0,
+     0.0
+    ]
+   ]
   ]
  ],
  "lines": [
@@ -143,8 +193,17 @@
  "credits": [
   [
    0,
+   1,
+   "المصدر: صفحة Steam · اللقطات: صورة رسمية للمحتوى الجديد",
+   {
+    "size": 40,
+    "band": true
+   }
+  ],
+  [
+   2,
    9,
-   "المصدر: ستوديو Spellcast Studios (صفحة Steam)،\nولقطات من Spellcast Studios",
+   "المصدر: صفحة Steam · اللقطات: من اللعبة الأساسية لا من العرض الجديد",
    {
     "size": 40,
     "band": true
@@ -168,13 +227,13 @@
  "source": "ستوديو Spellcast Studios (صفحة Steam)، ولقطات من Spellcast Studios",
  "date": "10 Dec 2026",
  "theme": "emerald",
- "style": null,
+ "style": "lines",
  "template": "trailer",
- "skin": "fantasy",
+ "skin": "house",
  "cut": false,
  "track": [
   "ardenfall-early-access-jan-25-steam-gameplay-trailer.mp4",
-  0.0
+  17.45
  ],
  "track_from_first_shot": true,
  "angle": {
@@ -205,5 +264,38 @@
  "hook_short": "Ardenfall في 25 يناير",
  "platforms": [
   "PC"
- ]
+ ],
+ "opener": {
+  "auto": true
+ },
+ "layout": "showcase",
+ "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+ "showcase_bg": "flat",
+ "showcase_rows": 3,
+ "showcase_fit": "full",
+ "story_blocks": true,
+ "head_size": 76,
+ "jingle": "launch",
+ "sound": "launch",
+ "freshness": {
+  "assets": [
+   {
+    "file": "ardenfall-early-access-jan-25-steam-gameplay-trailer.mp4",
+    "kind": "video",
+    "date": "2011-10-27",
+    "how": "steam upload stamp"
+   },
+   {
+    "file": "ardenfall-early-access-jan-25-steam-announcement-trailer.mp4",
+    "kind": "video",
+    "date": "2015-11-02",
+    "how": "steam upload stamp"
+   }
+  ],
+  "latest_release": "2027-01-25",
+  "actions": [],
+  "secs": 0.8
+ },
+ "stylised": false,
+ "showcase_fallback": false
 }
