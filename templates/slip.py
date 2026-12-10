@@ -634,6 +634,11 @@ def footage_credit(slip, foot, table=None):
         return raw if raw.startswith(('المصدر', 'لقطات')) else f'المصدر: {raw}'
     ar, lat = arabic_name(owner, table)
     who = f'{ar} ({lat})' if ar else owner
+    game = str(slip.get('game') or '').strip().lower()
+    if ar and game and (lat.lower() in game or game in lat.lower()):
+        # The owner's name is the story's game or platform (10 Dec 2026, Xbox console story on Xbox Game Studios
+        # footage): never in Arabic letters, the Latin alone (names-ar rule, textrules.arabic_game_name).
+        who = lat
     if news and ar and ar in news:                  # the outlet is the footage's owner: one name is enough
         return f'المصدر: {news}'
     return f'المصدر: {news}،\nولقطات من {who}' if news else f'المصدر: {who}'
