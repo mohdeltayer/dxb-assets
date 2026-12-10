@@ -1,0 +1,762 @@
+{
+ "name": "palworld-free-weekend-steam-dec-14-pocketpair",
+ "out": "cards/2026-12/palworld-free-weekend-steam-dec-14-pocketpair-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "spoken: 4 sentences: the paragraph is 2 to 3 sentences, each ending on a full stop"
+  },
+  {
+   "stage": "game footage",
+   "detail": "no official footage found for Pocketpair, Side by Side: those blocks keep the story's footage"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 2: palworld-steam-99-percent-recent-reviews-gamespark-palworld-1-0-official-launch-trailer.mp4 at 92.13 s: soft or blurred (3.1); no clean moment among 0 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 5: palworld-steam-99-percent-recent-reviews-gamespark-palworld-1-0-official-launch-trailer.mp4 at 46.3 s: source text: Magmabor Reptyro Magm [text]; no clean moment among 0 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 11: palworld-steam-99-percent-recent-reviews-gamespark-palworld-1-0-official-launch-trailer.mp4 at 99.18 s: soft or blurred (3.3); soft or blurred (3.9); no clean moment among 0 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 12: palworld-steam-99-percent-recent-reviews-gamespark-palworld-1-0-official-launch-trailer.mp4 at 101.38 s: soft or blurred (2.7); soft or blurred (2.8); soft or blurred (3.8); no clean moment among 0 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 14: palworld-steam-99-percent-recent-reviews-gamespark-palworld-1-0-official-launch-trailer.mp4 at 64.86 s: soft or blurred (3.2); no clean moment among 0 candidates, kept"
+  },
+  {
+   "stage": "headline",
+   "detail": "headline cut to two lines at the fixed 76 px: «لعبة Palworld مجانية\nعلى Steam حتى 14 ديسمبر» -> «لعبة Palworld مجانية على Steam حتى 14»"
+  },
+  {
+   "stage": "headline",
+   "detail": "headline cut to two lines at the fixed 76 px: «لعبة Palworld مجانية\nعلى Steam حتى 14 ديسمبر» -> «لعبة Palworld مجانية على Steam حتى 14»"
+  },
+  {
+   "stage": "credit",
+   "detail": "credit ladder step 6 (two lines): «المصدر: Pocketpair على Steam · اللقطات: Pocketpair» -> «المصدر: Pocketpair على Steam / اللقطات: Pocketpair» at 40 px"
+  },
+  {
+   "stage": "credit",
+   "detail": "credit row opened on 'Pocketpair ع': «المصدر:» put in front"
+  },
+  {
+   "stage": "smear",
+   "detail": "ValueError: /home/runner/actions-runner/_work/dxb-assets/dxb-assets/cards/2026-12/palworld-free-weekend-steam-dec-14-pocketpair-reel-v1.mp4: blocky smear at 31.80 to 32.23 s (peak 56.9); look at the frames, then re-fetch the source or pass block_ok=[[t0, t1, reason]]"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 2,
+   "step": "a",
+   "why": "palworld-steam-99-percent-recent-reviews-gamespark-palworld-1-0-official-launch-trailer.mp4 at 92.13 s: moved off a repeated moment (respread)"
+  },
+  {
+   "kind": "picture",
+   "slot": 2,
+   "step": "frames",
+   "why": "kept: soft or blurred (3.1)"
+  },
+  {
+   "kind": "picture",
+   "slot": 5,
+   "step": "frames",
+   "why": "kept: source text: Magmabor Reptyro Magm [text]"
+  },
+  {
+   "kind": "picture",
+   "slot": 11,
+   "step": "frames",
+   "why": "kept: soft or blurred (3.3); soft or blurred (3.9)"
+  },
+  {
+   "kind": "picture",
+   "slot": 12,
+   "step": "frames",
+   "why": "kept: soft or blurred (2.7); soft or blurred (2.8); soft or blurred (3.8)"
+  },
+  {
+   "kind": "picture",
+   "slot": 14,
+   "step": "frames",
+   "why": "kept: soft or blurred (3.2)"
+  },
+  {
+   "kind": "picture",
+   "slot": 1,
+   "step": "a",
+   "why": "blocked (end slate): moved to palworld-steam-99-percent-recent-reviews-gamespark-palworld-1-0-official-launch-trailer.mp4 at 60.55 s (evenly spaced)"
+  },
+  {
+   "kind": "picture",
+   "slot": 3,
+   "step": "a",
+   "why": "blocked (end slate): moved to palworld-steam-99-percent-recent-reviews-gamespark-palworld-1-0-official-launch-trailer.mp4 at 94.38 s (evenly spaced)"
+  },
+  {
+   "kind": "text",
+   "slot": "reel",
+   "step": "a",
+   "why": "soft shade under line group(s) [2, 3, 5]: bright footage behind them"
+  }
+ ],
+ "job_to_pass_min": 11.8,
+ "at": "2026-12-10T19:35:12Z",
+ "findings": [],
+ "notes": [
+  "first frame: shot 0 palworld-steam-99-percent-recent-reviews-gamespark-palworld-1-0-official-launch-trailer.mp4 starts at 0.0 s, the video at 0.97 s; its first 0.97 s are lost",
+  "first frame: shot 1 palworld-steam-99-percent-recent-reviews-gamespark-palworld-1-0-official-launch-trailer.mp4 starts at 0.0 s, the video at 0.97 s; its first 0.97 s are lost",
+  "first frame: shot 2 palworld-steam-99-percent-recent-reviews-gamespark-palworld-1-0-official-launch-trailer.mp4 starts at 0.0 s, the video at 0.97 s; its first 0.97 s are lost",
+  "first frame: shot 3 palworld-steam-99-percent-recent-reviews-gamespark-palworld-1-0-official-launch-trailer.mp4 starts at 0.0 s, the video at 0.97 s; its first 0.97 s are lost",
+  "first frame: shot 4 palworld-steam-99-percent-recent-reviews-gamespark-palworld-1-0-official-launch-trailer.mp4 starts at 0.0 s, the video at 0.97 s; its first 0.97 s are lost",
+  "first frame: shot 5 palworld-steam-99-percent-recent-reviews-gamespark-palworld-1-0-official-launch-trailer.mp4 starts at 0.0 s, the video at 0.97 s; its first 0.97 s are lost",
+  "first frame: shot 6 palworld-steam-99-percent-recent-reviews-gamespark-palworld-1-0-official-launch-trailer.mp4 starts at 0.0 s, the video at 0.97 s; its first 0.97 s are lost",
+  "first frame: shot 7 palworld-steam-99-percent-recent-reviews-gamespark-palworld-1-0-official-launch-trailer.mp4 starts at 0.0 s, the video at 0.97 s; its first 0.97 s are lost",
+  "first frame: shot 8 palworld-steam-99-percent-recent-reviews-gamespark-palworld-1-0-official-launch-trailer.mp4 starts at 0.0 s, the video at 0.97 s; its first 0.97 s are lost",
+  "first frame: shot 9 palworld-steam-99-percent-recent-reviews-gamespark-palworld-1-0-official-launch-trailer.mp4 starts at 0.0 s, the video at 0.97 s; its first 0.97 s are lost",
+  "first frame: shot 10 palworld-steam-99-percent-recent-reviews-gamespark-palworld-1-0-official-launch-trailer.mp4 starts at 0.0 s, the video at 0.97 s; its first 0.97 s are lost",
+  "first frame: shot 11 palworld-steam-99-percent-recent-reviews-gamespark-palworld-1-0-official-launch-trailer.mp4 starts at 0.0 s, the video at 0.97 s; its first 0.97 s are lost",
+  "first frame: shot 12 palworld-steam-99-percent-recent-reviews-gamespark-palworld-1-0-official-launch-trailer.mp4 starts at 0.0 s, the video at 0.97 s; its first 0.97 s are lost",
+  "first frame: shot 13 palworld-steam-99-percent-recent-reviews-gamespark-palworld-1-0-official-launch-trailer.mp4 starts at 0.0 s, the video at 0.97 s; its first 0.97 s are lost",
+  "first frame: shot 14 palworld-steam-99-percent-recent-reviews-gamespark-palworld-1-0-official-launch-trailer.mp4 starts at 0.0 s, the video at 0.97 s; its first 0.97 s are lost",
+  "first frame: shot 15 palworld-steam-99-percent-recent-reviews-gamespark-palworld-1-0-official-launch-trailer.mp4 starts at 0.0 s, the video at 0.97 s; its first 0.97 s are lost",
+  "first frame: shot 16 palworld-steam-99-percent-recent-reviews-gamespark-palworld-1-0-official-launch-trailer.mp4 starts at 0.0 s, the video at 0.97 s; its first 0.97 s are lost",
+  "first frame: shot 17 palworld-steam-99-percent-recent-reviews-gamespark-palworld-1-0-official-launch-trailer.mp4 starts at 0.0 s, the video at 0.97 s; its first 0.97 s are lost",
+  "length 34.4 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "render_job: audio split: applied; music_pct 100.0; leak_pct 0.0; cache {'hit': 0, 'miss': 4}; separate_secs 18.7; secs 27.6",
+  "render_job: lifeless: {\"score\": 11.9, \"still_share\": 0.074, \"longest_still\": 0.9, \"cuts_per_10s\": 1.7, \"held_under_text\": 0.0, \"secs\": 35.3, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}",
+  "estimate: headline: 23 characters on one line with a Latin name: about 22 fit; cut or rebreak (estimate; the server font check is final)"
+ ],
+ "autofixed": [
+  {
+   "where": "shot 0",
+   "rule": "variety",
+   "what": "hook moved 27.28 -> 106.08 s: opener 27.3 s was used by palworld-steam-99-percent-recent-reviews-gamespark at 27.3 s within 14 days"
+  },
+  {
+   "where": "shot 0",
+   "rule": "auto_shots",
+   "what": "palworld-steam-99-percent-recent-reviews-gamespark-palworld-1-0-official-launch-trailer.mp4 at 106.08 s for 3.8 s, focus 0.645"
+  },
+  {
+   "where": "shot 1",
+   "rule": "auto_shots",
+   "what": "palworld-steam-99-percent-recent-reviews-gamespark-palworld-1-0-official-launch-trailer.mp4 at 109.88 s for 2.2 s, focus 0.645"
+  },
+  {
+   "where": "shot 2",
+   "rule": "auto_shots",
+   "what": "palworld-steam-99-percent-recent-reviews-gamespark-palworld-1-0-official-launch-trailer.mp4 at 112.08 s for 2.2 s, focus 0.645"
+  },
+  {
+   "where": "shot 3",
+   "rule": "auto_shots",
+   "what": "palworld-steam-99-percent-recent-reviews-gamespark-palworld-1-0-official-launch-trailer.mp4 at 116.95 s for 2.2 s, focus 0.645"
+  },
+  {
+   "where": "shot 4",
+   "rule": "auto_shots",
+   "what": "palworld-steam-99-percent-recent-reviews-gamespark-palworld-1-0-official-launch-trailer.mp4 at 34.75 s for 2.2 s, focus 0.495"
+  },
+  {
+   "where": "shot 5",
+   "rule": "auto_shots",
+   "what": "palworld-steam-99-percent-recent-reviews-gamespark-palworld-1-0-official-launch-trailer.mp4 at 46.30 s for 2.2 s, focus 0.407"
+  },
+  {
+   "where": "shot 6",
+   "rule": "auto_shots",
+   "what": "palworld-steam-99-percent-recent-reviews-gamespark-palworld-1-0-official-launch-trailer.mp4 at 48.50 s for 2.2 s, focus 0.407"
+  },
+  {
+   "where": "shot 7",
+   "rule": "auto_shots",
+   "what": "palworld-steam-99-percent-recent-reviews-gamespark-palworld-1-0-official-launch-trailer.mp4 at 50.70 s for 2.2 s, focus 0.407"
+  },
+  {
+   "where": "shot 8",
+   "rule": "auto_shots",
+   "what": "palworld-steam-99-percent-recent-reviews-gamespark-palworld-1-0-official-launch-trailer.mp4 at 81.70 s for 2.2 s, focus 0.603"
+  },
+  {
+   "where": "shot 9",
+   "rule": "auto_shots",
+   "what": "palworld-steam-99-percent-recent-reviews-gamespark-palworld-1-0-official-launch-trailer.mp4 at 83.90 s for 2.2 s, focus 0.603"
+  },
+  {
+   "where": "shot 10",
+   "rule": "auto_shots",
+   "what": "palworld-steam-99-percent-recent-reviews-gamespark-palworld-1-0-official-launch-trailer.mp4 at 86.10 s for 2.2 s, focus 0.603"
+  },
+  {
+   "where": "shot 11",
+   "rule": "auto_shots",
+   "what": "palworld-steam-99-percent-recent-reviews-gamespark-palworld-1-0-official-launch-trailer.mp4 at 99.18 s for 2.2 s, focus 0.645"
+  },
+  {
+   "where": "shot 12",
+   "rule": "auto_shots",
+   "what": "palworld-steam-99-percent-recent-reviews-gamespark-palworld-1-0-official-launch-trailer.mp4 at 101.38 s for 2.2 s, focus 0.645"
+  },
+  {
+   "where": "shot 13",
+   "rule": "auto_shots",
+   "what": "palworld-steam-99-percent-recent-reviews-gamespark-palworld-1-0-official-launch-trailer.mp4 at 77.06 s for 2.2 s, focus 1.0"
+  },
+  {
+   "where": "shot 14",
+   "rule": "auto_shots",
+   "what": "palworld-steam-99-percent-recent-reviews-gamespark-palworld-1-0-official-launch-trailer.mp4 at 64.86 s for 2.2 s, focus 1.0"
+  },
+  {
+   "where": "shot 15",
+   "rule": "auto_shots",
+   "what": "palworld-steam-99-percent-recent-reviews-gamespark-palworld-1-0-official-launch-trailer.mp4 at 67.06 s for 2.2 s, focus 1.0"
+  },
+  {
+   "where": "shot 16",
+   "rule": "auto_shots",
+   "what": "palworld-steam-99-percent-recent-reviews-gamespark-palworld-1-0-official-launch-trailer.mp4 at 69.26 s for 2.2 s, focus 1.0"
+  },
+  {
+   "where": "shot 17",
+   "rule": "auto_shots",
+   "what": "palworld-steam-99-percent-recent-reviews-gamespark-palworld-1-0-official-launch-trailer.mp4 at 71.46 s for 2.2 s, focus 1.0"
+  },
+  {
+   "where": "shot 0",
+   "rule": "subject_drift",
+   "what": "trimmed to 2.20 s, its longest safe length before the subject leaves the 9:16 window",
+   "before": [
+    "palworld-steam-99-percent-recent-reviews-gamespark-palworld-1-0-official-launch-trailer.mp4",
+    106.08,
+    3.8,
+    [
+     [
+      0.0,
+      0.645
+     ]
+    ]
+   ],
+   "after": [
+    "palworld-steam-99-percent-recent-reviews-gamespark-palworld-1-0-official-launch-trailer.mp4",
+    106.08,
+    2.2,
+    [
+     [
+      0.0,
+      0.645
+     ]
+    ]
+   ]
+  },
+  {
+   "where": "shot 1",
+   "rule": "fill",
+   "what": "lengthened 2.20 to 3.80 s to keep the time shot 0 gave up",
+   "before": 2.2,
+   "after": 3.8
+  },
+  {
+   "where": "shot 9",
+   "rule": "subject_cut",
+   "what": "focus [[0.0, 0.603]] to 0.41: the subject stays inside the window",
+   "before": [
+    "palworld-steam-99-percent-recent-reviews-gamespark-palworld-1-0-official-launch-trailer.mp4",
+    83.9,
+    2.2,
+    [
+     [
+      0.0,
+      0.603
+     ]
+    ]
+   ],
+   "after": [
+    "palworld-steam-99-percent-recent-reviews-gamespark-palworld-1-0-official-launch-trailer.mp4",
+    83.9,
+    2.2,
+    0.41
+   ]
+  }
+ ],
+ "job_sha": "8da6b6300313a9388cd7283cc6332a22634dcdb2",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 1.78,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/palworld-free-weekend-steam-dec-14-pocketpair-look-1.jpg",
+  "cards/2026-12/palworld-free-weekend-steam-dec-14-pocketpair-look-2.jpg",
+  "cards/2026-12/palworld-free-weekend-steam-dec-14-pocketpair-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "trailer",
+ "shot_read": {
+  "secs": 0.5,
+  "files": {
+   "palworld-steam-99-percent-recent-reviews-gamespark-palworld-1-0-official-launch-trailer.mp4": {
+    "secs": 0.0,
+    "cached": true,
+    "stages": {
+     "decode": 25.4,
+     "autofocus": 39.9,
+     "ocr": 40.7,
+     "smear": 54.1,
+     "scenes": 54.3
+    },
+    "incomplete": null
+   }
+  }
+ },
+ "job_path": "jobs/done/palworld-free-weekend-steam-dec-14-pocketpair.json",
+ "stage_minutes": {
+  "queue": 0.02,
+  "setup": 0.2,
+  "fetch": 0.77,
+  "shots": 1.25,
+  "checks": 2.77,
+  "render": 4.48,
+  "after": 1.87,
+  "job": 11.13
+ },
+ "job_after_autofix": {
+  "name": "palworld-free-weekend-steam-dec-14-pocketpair",
+  "story": "2026-12-10-palworld-free-weekend-steam-dec-14-pocketpair",
+  "footage_source": "steam:1623730",
+  "kind_news": "deal",
+  "story_class": "trailer",
+  "story_class_why": "kind deal",
+  "skin_why": "genre survival: its kit is not built yet (skins.KITS scifi, fantasy)",
+  "built_by": "server-slip",
+  "render_lane": "server",
+  "out": "cards/2026-12/palworld-free-weekend-steam-dec-14-pocketpair-reel-v1.mp4",
+  "split_fallback": "ladder",
+  "footage": [
+   {
+    "file": "palworld-steam-99-percent-recent-reviews-gamespark-palworld-1-0-official-launch-trailer.mp4",
+    "steam": 1623730,
+    "trailer": "Palworld 1.0 Official Launch Trailer",
+    "trailer_id": "1623730"
+   },
+   {
+    "file": "palworld-steam-99-percent-recent-reviews-gamespark-palworld-1-0-cinematic-trailer.mp4",
+    "steam": 1623730,
+    "trailer": "Palworld 1.0 Cinematic Trailer",
+    "trailer_id": "1623730"
+   },
+   {
+    "file": "palworld-steam-99-percent-recent-reviews-gamespark-tides-of-terraria-update-gameplay-trailer.mp4",
+    "steam": 1623730,
+    "trailer": "Tides of Terraria Update Gameplay Trailer",
+    "trailer_id": "1623730"
+   },
+   {
+    "file": "palworld-free-weekend-steam-dec-14-pocketpair-side-by-side-update-announcement-trailer.mp4",
+    "steam": 1623730,
+    "trailer": "Side by Side Update Announcement Trailer",
+    "start": 0,
+    "seconds": 120,
+    "trailer_id": "1623730"
+   }
+  ],
+  "shots": [
+   [
+    "palworld-steam-99-percent-recent-reviews-gamespark-palworld-1-0-official-launch-trailer.mp4",
+    106.08,
+    2.2,
+    [
+     [
+      0.0,
+      0.645
+     ]
+    ]
+   ],
+   [
+    "palworld-steam-99-percent-recent-reviews-gamespark-palworld-1-0-official-launch-trailer.mp4",
+    109.88,
+    3.8,
+    [
+     [
+      0.0,
+      0.645
+     ]
+    ]
+   ],
+   [
+    "palworld-steam-99-percent-recent-reviews-gamespark-palworld-1-0-official-launch-trailer.mp4",
+    112.08,
+    2.2,
+    [
+     [
+      0.0,
+      0.645
+     ]
+    ]
+   ],
+   [
+    "palworld-steam-99-percent-recent-reviews-gamespark-palworld-1-0-official-launch-trailer.mp4",
+    116.95,
+    2.2,
+    [
+     [
+      0.0,
+      0.645
+     ]
+    ]
+   ],
+   [
+    "palworld-steam-99-percent-recent-reviews-gamespark-palworld-1-0-official-launch-trailer.mp4",
+    34.75,
+    2.2,
+    [
+     [
+      0.0,
+      0.495
+     ]
+    ]
+   ],
+   [
+    "palworld-steam-99-percent-recent-reviews-gamespark-palworld-1-0-official-launch-trailer.mp4",
+    46.3,
+    2.2,
+    [
+     [
+      0.0,
+      0.407
+     ]
+    ]
+   ],
+   [
+    "palworld-steam-99-percent-recent-reviews-gamespark-palworld-1-0-official-launch-trailer.mp4",
+    48.5,
+    2.2,
+    [
+     [
+      0.0,
+      0.407
+     ]
+    ]
+   ],
+   [
+    "palworld-steam-99-percent-recent-reviews-gamespark-palworld-1-0-official-launch-trailer.mp4",
+    50.7,
+    2.2,
+    [
+     [
+      0.0,
+      0.407
+     ]
+    ]
+   ],
+   [
+    "palworld-steam-99-percent-recent-reviews-gamespark-palworld-1-0-official-launch-trailer.mp4",
+    81.7,
+    2.2,
+    [
+     [
+      0.0,
+      0.603
+     ]
+    ]
+   ],
+   [
+    "palworld-steam-99-percent-recent-reviews-gamespark-palworld-1-0-official-launch-trailer.mp4",
+    83.9,
+    2.2,
+    0.41
+   ],
+   [
+    "palworld-steam-99-percent-recent-reviews-gamespark-palworld-1-0-official-launch-trailer.mp4",
+    86.1,
+    2.2,
+    [
+     [
+      0.0,
+      0.603
+     ]
+    ]
+   ],
+   [
+    "palworld-steam-99-percent-recent-reviews-gamespark-palworld-1-0-official-launch-trailer.mp4",
+    99.18,
+    2.2,
+    [
+     [
+      0.0,
+      0.645
+     ]
+    ]
+   ],
+   [
+    "palworld-steam-99-percent-recent-reviews-gamespark-palworld-1-0-official-launch-trailer.mp4",
+    101.38,
+    2.2,
+    [
+     [
+      0.0,
+      0.645
+     ]
+    ]
+   ],
+   [
+    "palworld-steam-99-percent-recent-reviews-gamespark-palworld-1-0-official-launch-trailer.mp4",
+    77.06,
+    2.2,
+    [
+     [
+      0.0,
+      1.0
+     ]
+    ]
+   ],
+   [
+    "palworld-steam-99-percent-recent-reviews-gamespark-palworld-1-0-official-launch-trailer.mp4",
+    64.86,
+    2.2,
+    [
+     [
+      0.0,
+      1.0
+     ]
+    ]
+   ],
+   [
+    "palworld-steam-99-percent-recent-reviews-gamespark-palworld-1-0-official-launch-trailer.mp4",
+    67.06,
+    2.2,
+    [
+     [
+      0.0,
+      1.0
+     ]
+    ]
+   ],
+   [
+    "palworld-steam-99-percent-recent-reviews-gamespark-palworld-1-0-official-launch-trailer.mp4",
+    69.26,
+    2.2,
+    [
+     [
+      0.0,
+      1.0
+     ]
+    ]
+   ],
+   [
+    "palworld-steam-99-percent-recent-reviews-gamespark-palworld-1-0-official-launch-trailer.mp4",
+    71.46,
+    2.2,
+    [
+     [
+      0.0,
+      1.0
+     ]
+    ]
+   ]
+  ],
+  "lines": [
+   [
+    1,
+    3,
+    [
+     [
+      "أعلنت Pocketpair أسبوعًا\nمجانيًا للعبة Palworld على Steam",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    4,
+    6,
+    [
+     [
+      "يمكن لجميع اللاعبين تجربة\nاللعبة كاملة مجانًا من 10 ديسمبر",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    7,
+    9,
+    [
+     [
+      "حتى 14 ديسمبر الساعة العاشرة\nصباحًا بتوقيت المحيط الهادئ",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    10,
+    12,
+    [
+     [
+      "وتنتقل ملفات الحفظ إلى النسخة\nالكاملة لمن يشتريها لاحقًا",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    13,
+    14,
+    [
+     [
+      "وتصل يوم 15 ديسمبر الإضافة",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    15,
+    17,
+    [
+     [
+      "الكبرى Side by Side التي تتيح\nضم زعماء الأبراج إلى فريقك",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    17,
+    "المصدر: Pocketpair على Steam · اللقطات: Pocketpair",
+    {
+     "size": 38,
+     "band": true
+    }
+   ]
+  ],
+  "spoken": "أعلنت Pocketpair أسبوعًا مجانيًا للعبة Palworld على Steam. يمكن لجميع اللاعبين تجربة اللعبة كاملة مجانًا من 10 ديسمبر حتى 14 ديسمبر الساعة العاشرة صباحًا بتوقيت المحيط الهادئ. وتنتقل ملفات الحفظ إلى النسخة الكاملة لمن يشتريها لاحقًا. وتصل يوم 15 ديسمبر الإضافة الكبرى Side by Side التي تتيح ضم زعماء الأبراج إلى فريقك.",
+  "headline": "لعبة Palworld مجانية\nعلى Steam حتى 14 ديسمبر",
+  "label": "متوفر الآن",
+  "game": "Palworld",
+  "game_short": "Palworld",
+  "game_key": "palworld",
+  "genre": [
+   "survival"
+  ],
+  "texts": {
+   "instagram": "لعبة Palworld مجانية على Steam حتى 14 ديسمبر\n\nأعلنت Pocketpair أسبوعًا مجانيًا يتيح لجميع اللاعبين تجربة اللعبة كاملة على Steam حتى 14 ديسمبر الساعة العاشرة صباحًا بتوقيت المحيط الهادئ. وتنتقل ملفات الحفظ إلى النسخة الكاملة لمن يشتريها.\n\nوفي 15 ديسمبر تصل إضافة Side by Side التي تتيح ضم زعماء الأبراج.\n\nاللقطات من اللعبة.\n\nالمصدر: Pocketpair على Steam.\n\n#ألعاب #أخبار_الألعاب #Palworld #Steam",
+   "x": "لعبة Palworld مجانية على Steam حتى 14 ديسمبر، وتنتقل ملفات الحفظ إلى النسخة الكاملة. وفي 15 ديسمبر تصل إضافة Side by Side. المصدر: Pocketpair على Steam.",
+   "threads": "لعبة Palworld مجانية على Steam حتى 14 ديسمبر.\n\nتنتقل ملفات الحفظ إلى النسخة الكاملة لمن يشتريها، وفي 15 ديسمبر تصل إضافة Side by Side.\n\nالمصدر: Pocketpair على Steam"
+  },
+  "source": "Pocketpair على Steam، ولقطات من بوكيت بير (Pocketpair)",
+  "date": "10 Dec 2026",
+  "theme": "playful",
+  "style": "lines",
+  "template": "trailer",
+  "skin": "house",
+  "cut": false,
+  "track": [
+   "palworld-steam-99-percent-recent-reviews-gamespark-palworld-1-0-official-launch-trailer.mp4",
+   106.08
+  ],
+  "track_from_first_shot": true,
+  "angle": {
+   "why_now": "Free weekend started 10 Dec on Steam, ends 14 Dec 18:00Z; update 1.1 Side by Side lands 15 Dec.",
+   "what_it_means_here": "The full game is free to play for four days on PC, and progress carries over to a purchase."
+  },
+  "decision_log": {
+   "source": "server slip build (adv-20261117-server-news-line-editor-model Phase 1)",
+   "template": "trailer: kind deal",
+   "skin": "house: genre survival: its kit is not built yet (skins.KITS scifi, fantasy)",
+   "footage": "palworld-steam-99-percent-recent-reviews-gamespark-palworld-1-0-official-launch-trailer.mp4 from the resolver (steam:1623730)",
+   "shots": "server-picked clean stretches in source order (autoshots)",
+   "music": "the trailer's own sound from the first shot (sound ladder: split, music only, franchise theme, our bed)"
+  },
+  "reel_check": {
+   "source read and first report noted": "yes: Pocketpair, Steam announcement: Play Palworld for Free This Weekend on Steam (10 Dec 2026) (https://store.steampowered.com/news/app/1623730); first report: Pocketpair Steam announcement 10 Dec 2026 about 18:00Z (free weekend start 10:00 PST); Game*Spark 18:00Z",
+   "not already posted (ledger find)": "yes: ledger.py find recorded in the story file at build",
+   "angle before lines": "yes: angle in the slip",
+   "one spoken paragraph, lines cut from it in order": "yes: slip.beats() keeps every word in order; the text check confirms it",
+   "names match names-ar": "yes: slip.name_flags() run; flags listed on the result for the editor",
+   "release verbs and house rules": "yes: slip.problems() (Arabic first, no em dash, Western digits, hashtags only on Instagram)",
+   "footage first, official": "yes: steam 1623730 from the resolver, decode clean",
+   "credit on every clip": "yes: one credit over every shot",
+   "sound": "yes: trailer sound from the first shot, split per shot on the server",
+   "picture matches the lines": "n/a: shots are picked by the server; the editor reviews the look frames at the ticket"
+  },
+  "opener_hook": "لعبة Palworld مجانية\nعلى Steam حتى 14 ديسمبر",
+  "hook_short": "لعبة Palworld مجانية\nحتى 14 ديسمبر",
+  "hook_names": [
+   "Palworld",
+   "Steam"
+  ],
+  "platforms": [
+   "PC"
+  ],
+  "rerender": {
+   "reason": "render 1 stopped at the text check: hook_short dropped the date 14 of the full hook",
+   "note": "10 Dec 2026, second and last render: hook_short keeps the date; nothing else changed."
+  },
+  "opener": {
+   "auto": true
+  },
+  "layout": "showcase",
+  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+  "showcase_bg": "flat",
+  "showcase_rows": 3,
+  "showcase_fit": "full",
+  "story_blocks": true,
+  "head_size": 76,
+  "jingle": "launch",
+  "sound": "launch",
+  "freshness": {
+   "assets": [
+    {
+     "file": "palworld-steam-99-percent-recent-reviews-gamespark-palworld-1-0-official-launch-trailer.mp4",
+     "kind": "video",
+     "date": "2026-07-09",
+     "how": "steam upload stamp"
+    },
+    {
+     "file": "palworld-steam-99-percent-recent-reviews-gamespark-palworld-1-0-cinematic-trailer.mp4",
+     "kind": "video",
+     "date": "2028-03-04",
+     "how": "steam upload stamp"
+    },
+    {
+     "file": "palworld-steam-99-percent-recent-reviews-gamespark-tides-of-terraria-update-gameplay-trailer.mp4",
+     "kind": "video",
+     "date": "2025-06-25",
+     "how": "steam upload stamp"
+    },
+    {
+     "file": "palworld-free-weekend-steam-dec-14-pocketpair-side-by-side-update-announcement-trailer.mp4",
+     "kind": "video",
+     "date": "2014-12-11",
+     "how": "steam upload stamp"
+    }
+   ],
+   "latest_release": "2026-07-09",
+   "actions": [],
+   "secs": 0.8
+  }
+ }
+}
