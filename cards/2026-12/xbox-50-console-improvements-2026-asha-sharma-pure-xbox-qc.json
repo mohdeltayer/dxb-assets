@@ -1,0 +1,574 @@
+{
+ "name": "xbox-50-console-improvements-2026-asha-sharma-pure-xbox",
+ "out": "cards/2026-12/xbox-50-console-improvements-2026-asha-sharma-pure-xbox-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "frames",
+   "detail": "shot 1: xbox-50-console-improvements-2026-asha-sharma-pure-xbox-campaign-trailer-12-08-2021-launch.mp4 at 15.38 s: too dark; no clean moment among 0 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 7: xbox-50-console-improvements-2026-asha-sharma-pure-xbox-campaign-trailer-12-08-2021-launch.mp4 at 69.12 s: soft or blurred (3.7); no clean moment among 0 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 9: xbox-50-console-improvements-2026-asha-sharma-pure-xbox-campaign-trailer-12-08-2021-launch.mp4 at 89.7 s: no clear subject (74% empty); no clear subject (75% empty); source text: DROP BIGGES DROP BIGGES; source text: DROP BIGGEST HALO DROP; source text: DROP INI BIGGEST HALO; too dark; no clean moment among 0 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 10: xbox-50-console-improvements-2026-asha-sharma-pure-xbox-campaign-trailer-12-08-2021-launch.mp4 at 35.27 s: too dark; no clean moment among 0 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 11: xbox-50-console-improvements-2026-asha-sharma-pure-xbox-campaign-trailer-12-08-2021-launch.mp4 at 85.99 s: soft or blurred (4.0); no clean moment among 0 candidates, kept"
+  },
+  {
+   "stage": "credit",
+   "detail": "credit ladder step 6 (two lines): «المصدر: آشا شارما (Asha Sharma) · Pure Xbox · اللقطات: Xbox» -> «المصدر: آشا شارما (Asha Sharma) · Pure Xbox / اللقطات: Xbox» at 40 px"
+  },
+  {
+   "stage": "credit",
+   "detail": "credit ladder step 6 (two lines): «آشا شارما (Asha Sharma) · Pure Xbox‏  ·  ‏10 ديسمبر 2026» -> «المصدر: Asha Sharma · Pure Xbox‏ · ‏10 / ديسمبر 2026» at 40 px"
+  },
+  {
+   "stage": "smear",
+   "detail": "ValueError: /home/runner/actions-runner/_work/dxb-assets/dxb-assets/cards/2026-12/xbox-50-console-improvements-2026-asha-sharma-pure-xbox-reel-v1.mp4: blocky smear at 0.33 to 1.00 s (peak 48.0); look at the frames, then re-fetch the source or pass block_ok=[[t0, t1, reason]]"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 1,
+   "step": "frames",
+   "why": "kept: too dark"
+  },
+  {
+   "kind": "picture",
+   "slot": 7,
+   "step": "frames",
+   "why": "kept: soft or blurred (3.7)"
+  },
+  {
+   "kind": "picture",
+   "slot": 9,
+   "step": "frames",
+   "why": "kept: no clear subject (74% empty); no clear subject (75% empty); source text: DROP BIGGES DROP BIGGES; source text: DROP BIGGEST HALO DROP; source text: DROP INI BIGGEST HALO; too dark"
+  },
+  {
+   "kind": "picture",
+   "slot": 10,
+   "step": "frames",
+   "why": "kept: too dark"
+  },
+  {
+   "kind": "picture",
+   "slot": 11,
+   "step": "frames",
+   "why": "kept: soft or blurred (4.0)"
+  },
+  {
+   "kind": "sound",
+   "slot": "reel",
+   "step": "d",
+   "why": "audio split not applied (music stem not clean (leftover 13.3% > 5.0%)) on a trailer track under 12 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or"
+  }
+ ],
+ "job_to_pass_min": 9.4,
+ "at": "2026-12-10T16:26:16Z",
+ "findings": [],
+ "notes": [
+  "first frame: shot 0 xbox-50-console-improvements-2026-asha-sharma-pure-xbox-campaign-trailer-12-08-2021-launch.mp4 starts at 0.0 s, the video at 1.16 s; its first 1.16 s are lost",
+  "first frame: shot 1 xbox-50-console-improvements-2026-asha-sharma-pure-xbox-campaign-trailer-12-08-2021-launch.mp4 starts at 0.0 s, the video at 1.16 s; its first 1.16 s are lost",
+  "first frame: shot 2 xbox-50-console-improvements-2026-asha-sharma-pure-xbox-campaign-trailer-12-08-2021-launch.mp4 starts at 0.0 s, the video at 1.16 s; its first 1.16 s are lost",
+  "first frame: shot 3 xbox-50-console-improvements-2026-asha-sharma-pure-xbox-campaign-trailer-12-08-2021-launch.mp4 starts at 0.0 s, the video at 1.16 s; its first 1.16 s are lost",
+  "first frame: shot 4 xbox-50-console-improvements-2026-asha-sharma-pure-xbox-campaign-trailer-12-08-2021-launch.mp4 starts at 0.0 s, the video at 1.16 s; its first 1.16 s are lost",
+  "first frame: shot 5 xbox-50-console-improvements-2026-asha-sharma-pure-xbox-campaign-trailer-12-08-2021-launch.mp4 starts at 0.0 s, the video at 1.16 s; its first 1.16 s are lost",
+  "first frame: shot 6 xbox-50-console-improvements-2026-asha-sharma-pure-xbox-campaign-trailer-12-08-2021-launch.mp4 starts at 0.0 s, the video at 1.16 s; its first 1.16 s are lost",
+  "first frame: shot 7 xbox-50-console-improvements-2026-asha-sharma-pure-xbox-campaign-trailer-12-08-2021-launch.mp4 starts at 0.0 s, the video at 1.16 s; its first 1.16 s are lost",
+  "first frame: shot 8 xbox-50-console-improvements-2026-asha-sharma-pure-xbox-campaign-trailer-12-08-2021-launch.mp4 starts at 0.0 s, the video at 1.16 s; its first 1.16 s are lost",
+  "first frame: shot 9 xbox-50-console-improvements-2026-asha-sharma-pure-xbox-campaign-trailer-12-08-2021-launch.mp4 starts at 0.0 s, the video at 1.16 s; its first 1.16 s are lost",
+  "first frame: shot 10 xbox-50-console-improvements-2026-asha-sharma-pure-xbox-campaign-trailer-12-08-2021-launch.mp4 starts at 0.0 s, the video at 1.16 s; its first 1.16 s are lost",
+  "first frame: shot 11 xbox-50-console-improvements-2026-asha-sharma-pure-xbox-campaign-trailer-12-08-2021-launch.mp4 starts at 0.0 s, the video at 1.16 s; its first 1.16 s are lost",
+  "first frame: shot 12 xbox-50-console-improvements-2026-asha-sharma-pure-xbox-campaign-trailer-12-08-2021-launch.mp4 starts at 0.0 s, the video at 1.16 s; its first 1.16 s are lost",
+  "length 28.5 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "render_job: audio split: not applied, audio as rendered; reason music stem not clean (leftover 13.3% > 5.0%); music_pct 20.9; leak_pct 13.3; cache {'hit': 0, 'miss': 4}; separate_secs 12.4; secs 17.0",
+  "render_job: audio split fallback: our bed (audio split not applied (music stem not clean (leftover 13.3% > 5.0%)) on a trailer track under 12 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or our bed.); bed:stats",
+  "render_job: lifeless: {\"score\": 23.4, \"still_share\": 0.119, \"longest_still\": 1.7, \"cuts_per_10s\": 0.68, \"held_under_text\": 0.0, \"secs\": 29.4, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+ ],
+ "autofixed": [
+  {
+   "where": "shot 0",
+   "rule": "auto_shots",
+   "what": "xbox-50-console-improvements-2026-asha-sharma-pure-xbox-campaign-trailer-12-08-2021-launch.mp4 at 5.09 s for 3.8 s, focus 0.49"
+  },
+  {
+   "where": "shot 1",
+   "rule": "auto_shots",
+   "what": "xbox-50-console-improvements-2026-asha-sharma-pure-xbox-campaign-trailer-12-08-2021-launch.mp4 at 15.38 s for 2.2 s, focus 0.473"
+  },
+  {
+   "where": "shot 2",
+   "rule": "auto_shots",
+   "what": "xbox-50-console-improvements-2026-asha-sharma-pure-xbox-campaign-trailer-12-08-2021-launch.mp4 at 23.04 s for 2.2 s, focus 0.473"
+  },
+  {
+   "where": "shot 3",
+   "rule": "auto_shots",
+   "what": "xbox-50-console-improvements-2026-asha-sharma-pure-xbox-campaign-trailer-12-08-2021-launch.mp4 at 32.56 s for 2.2 s, focus 0.415"
+  },
+  {
+   "where": "shot 4",
+   "rule": "auto_shots",
+   "what": "xbox-50-console-improvements-2026-asha-sharma-pure-xbox-campaign-trailer-12-08-2021-launch.mp4 at 41.22 s for 2.2 s, focus 0.415"
+  },
+  {
+   "where": "shot 5",
+   "rule": "auto_shots",
+   "what": "xbox-50-console-improvements-2026-asha-sharma-pure-xbox-campaign-trailer-12-08-2021-launch.mp4 at 46.96 s for 2.2 s, focus 0.511"
+  },
+  {
+   "where": "shot 6",
+   "rule": "auto_shots",
+   "what": "xbox-50-console-improvements-2026-asha-sharma-pure-xbox-campaign-trailer-12-08-2021-launch.mp4 at 65.55 s for 2.2 s, focus 0.216"
+  },
+  {
+   "where": "shot 7",
+   "rule": "auto_shots",
+   "what": "xbox-50-console-improvements-2026-asha-sharma-pure-xbox-campaign-trailer-12-08-2021-launch.mp4 at 69.12 s for 2.6 s, focus 0.104"
+  },
+  {
+   "where": "shot 8",
+   "rule": "auto_shots",
+   "what": "xbox-50-console-improvements-2026-asha-sharma-pure-xbox-campaign-trailer-12-08-2021-launch.mp4 at 95.34 s for 2.6 s, focus 0.672"
+  },
+  {
+   "where": "shot 9",
+   "rule": "auto_shots",
+   "what": "xbox-50-console-improvements-2026-asha-sharma-pure-xbox-campaign-trailer-12-08-2021-launch.mp4 at 89.70 s for 2.5 s, focus 1.0"
+  },
+  {
+   "where": "shot 10",
+   "rule": "auto_shots",
+   "what": "xbox-50-console-improvements-2026-asha-sharma-pure-xbox-campaign-trailer-12-08-2021-launch.mp4 at 35.27 s for 2.5 s, focus 0.415"
+  },
+  {
+   "where": "shot 11",
+   "rule": "auto_shots",
+   "what": "xbox-50-console-improvements-2026-asha-sharma-pure-xbox-campaign-trailer-12-08-2021-launch.mp4 at 85.99 s for 2.3 s, focus 0.377"
+  },
+  {
+   "where": "shot 12",
+   "rule": "auto_shots",
+   "what": "xbox-50-console-improvements-2026-asha-sharma-pure-xbox-campaign-trailer-12-08-2021-launch.mp4 at 60.06 s for 2.3 s, focus 1.0"
+  },
+  {
+   "where": "shot 6",
+   "rule": "subject_drift",
+   "what": "trimmed to 2.00 s, its longest safe length before the subject leaves the 9:16 window",
+   "before": [
+    "xbox-50-console-improvements-2026-asha-sharma-pure-xbox-campaign-trailer-12-08-2021-launch.mp4",
+    65.55,
+    2.2,
+    [
+     [
+      0.0,
+      0.216
+     ]
+    ]
+   ],
+   "after": [
+    "xbox-50-console-improvements-2026-asha-sharma-pure-xbox-campaign-trailer-12-08-2021-launch.mp4",
+    65.55,
+    2.0,
+    [
+     [
+      0.0,
+      0.216
+     ]
+    ]
+   ]
+  },
+  {
+   "where": "shot 7",
+   "rule": "fill",
+   "what": "lengthened 2.64 to 2.84 s to keep the time shot 6 gave up",
+   "before": 2.64,
+   "after": 2.84
+  }
+ ],
+ "job_sha": "2bff0d78747c83a344fb4319ee75d1046d21f5b3",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 1.78,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/xbox-50-console-improvements-2026-asha-sharma-pure-xbox-look-1.jpg",
+  "cards/2026-12/xbox-50-console-improvements-2026-asha-sharma-pure-xbox-look-2.jpg",
+  "cards/2026-12/xbox-50-console-improvements-2026-asha-sharma-pure-xbox-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:stats (trailer sound refused: music stem not clean (leftover 13.3% > 5.0%))",
+ "shot_read": {
+  "secs": 40.2,
+  "files": {
+   "xbox-50-console-improvements-2026-asha-sharma-pure-xbox-campaign-trailer-12-08-2021-launch.mp4": {
+    "secs": 39.6,
+    "cached": false,
+    "stages": {
+     "decode": 16.5,
+     "autofocus": 37.7,
+     "ocr": 37.7,
+     "smear": 39.2,
+     "scenes": 39.6
+    },
+    "incomplete": null
+   }
+  }
+ },
+ "job_path": "jobs/done/xbox-50-console-improvements-2026-asha-sharma-pure-xbox.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.22,
+  "fetch": 0.66,
+  "shots": 1.22,
+  "checks": 2.52,
+  "render": 2.98,
+  "after": 1.26,
+  "job": 8.65
+ },
+ "job_after_autofix": {
+  "name": "xbox-50-console-improvements-2026-asha-sharma-pure-xbox",
+  "story": "2026-12-10-xbox-50-console-improvements-2026-asha-sharma-pure-xbox",
+  "footage_source": "steam:1240440",
+  "kind_news": "numbers",
+  "story_class": "trailer",
+  "story_class_why": "kind numbers; no figure read, so trailer",
+  "skin_why": "no genre on the story",
+  "built_by": "server-slip",
+  "render_lane": "server",
+  "out": "cards/2026-12/xbox-50-console-improvements-2026-asha-sharma-pure-xbox-reel-v1.mp4",
+  "split_fallback": "ladder",
+  "footage": [
+   {
+    "file": "xbox-50-console-improvements-2026-asha-sharma-pure-xbox-campaign-trailer-12-08-2021-launch.mp4",
+    "steam": 1240440,
+    "trailer": "Campaign Trailer - 12.08.2021 Launch",
+    "start": 0,
+    "seconds": 120,
+    "trailer_id": "1240440"
+   },
+   {
+    "file": "xbox-50-console-improvements-2026-asha-sharma-pure-xbox-infinite.mp4",
+    "steam": 1240440,
+    "trailer": "Infinite",
+    "start": 0,
+    "seconds": 120,
+    "trailer_id": "1240440"
+   }
+  ],
+  "shots": [
+   [
+    "xbox-50-console-improvements-2026-asha-sharma-pure-xbox-campaign-trailer-12-08-2021-launch.mp4",
+    5.09,
+    3.8,
+    [
+     [
+      0.0,
+      0.49
+     ]
+    ]
+   ],
+   [
+    "xbox-50-console-improvements-2026-asha-sharma-pure-xbox-campaign-trailer-12-08-2021-launch.mp4",
+    15.38,
+    2.2,
+    [
+     [
+      0.0,
+      0.473
+     ]
+    ]
+   ],
+   [
+    "xbox-50-console-improvements-2026-asha-sharma-pure-xbox-campaign-trailer-12-08-2021-launch.mp4",
+    23.04,
+    2.2,
+    [
+     [
+      0.0,
+      0.473
+     ]
+    ]
+   ],
+   [
+    "xbox-50-console-improvements-2026-asha-sharma-pure-xbox-campaign-trailer-12-08-2021-launch.mp4",
+    32.56,
+    2.2,
+    [
+     [
+      0.0,
+      0.415
+     ]
+    ]
+   ],
+   [
+    "xbox-50-console-improvements-2026-asha-sharma-pure-xbox-campaign-trailer-12-08-2021-launch.mp4",
+    41.22,
+    2.2,
+    [
+     [
+      0.0,
+      0.415
+     ]
+    ]
+   ],
+   [
+    "xbox-50-console-improvements-2026-asha-sharma-pure-xbox-campaign-trailer-12-08-2021-launch.mp4",
+    46.96,
+    2.2,
+    [
+     [
+      0.0,
+      0.511
+     ]
+    ]
+   ],
+   [
+    "xbox-50-console-improvements-2026-asha-sharma-pure-xbox-campaign-trailer-12-08-2021-launch.mp4",
+    65.55,
+    2.0,
+    [
+     [
+      0.0,
+      0.216
+     ]
+    ]
+   ],
+   [
+    "xbox-50-console-improvements-2026-asha-sharma-pure-xbox-campaign-trailer-12-08-2021-launch.mp4",
+    69.12,
+    2.84,
+    [
+     [
+      0.0,
+      0.104
+     ]
+    ]
+   ],
+   [
+    "xbox-50-console-improvements-2026-asha-sharma-pure-xbox-campaign-trailer-12-08-2021-launch.mp4",
+    95.34,
+    2.64,
+    [
+     [
+      0.0,
+      0.672
+     ]
+    ]
+   ],
+   [
+    "xbox-50-console-improvements-2026-asha-sharma-pure-xbox-campaign-trailer-12-08-2021-launch.mp4",
+    89.7,
+    2.53,
+    [
+     [
+      0.0,
+      1.0
+     ]
+    ]
+   ],
+   [
+    "xbox-50-console-improvements-2026-asha-sharma-pure-xbox-campaign-trailer-12-08-2021-launch.mp4",
+    35.27,
+    2.53,
+    [
+     [
+      0.0,
+      0.415
+     ]
+    ]
+   ],
+   [
+    "xbox-50-console-improvements-2026-asha-sharma-pure-xbox-campaign-trailer-12-08-2021-launch.mp4",
+    85.99,
+    2.28,
+    [
+     [
+      0.0,
+      0.377
+     ]
+    ]
+   ],
+   [
+    "xbox-50-console-improvements-2026-asha-sharma-pure-xbox-campaign-trailer-12-08-2021-launch.mp4",
+    60.06,
+    2.28,
+    [
+     [
+      0.0,
+      1.0
+     ]
+    ]
+   ]
+  ],
+  "lines": [
+   [
+    1,
+    3,
+    [
+     [
+      "أعلنت آشا شارما، رئيسة Xbox،\nأن الجهاز حصل في 2026 على أكثر",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    4,
+    6,
+    [
+     [
+      "من 50 تحسينًا في تجربة الكونسول،\nبينها خلفيات ديناميكية",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    7,
+    8,
+    [
+     [
+      "مخصصة وأنيميشن بدء تشغيل\nمتعددة وأسماء لاعبين أطول",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    9,
+    10,
+    [
+     [
+      "وتقول إن كثيرًا منها جاء\nبفضل ملاحظات المشتركين",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    11,
+    12,
+    [
+     [
+      "في برنامج Xbox Insiders،\nوإن العمل مستمر",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    12,
+    "المصدر: آشا شارما (Asha Sharma) · Pure Xbox · اللقطات: Xbox",
+    {
+     "size": 32,
+     "band": true
+    }
+   ]
+  ],
+  "spoken": "أعلنت آشا شارما، رئيسة Xbox، أن الجهاز حصل في 2026 على أكثر من 50 تحسينًا في تجربة الكونسول، بينها خلفيات ديناميكية مخصصة وأنيميشن بدء تشغيل متعددة وأسماء لاعبين أطول. وتقول إن كثيرًا منها جاء بفضل ملاحظات المشتركين في برنامج Xbox Insiders، وإن العمل مستمر.",
+  "headline": "أكثر من 50 تحسينًا\nلجهاز Xbox هذا العام",
+  "label": "رسمي",
+  "game": "Xbox",
+  "game_short": "Xbox",
+  "game_key": "xbox",
+  "genre": [],
+  "texts": {
+   "instagram": "رسمي: أكثر من 50 تحسينًا لجهاز Xbox في 2026\n\nأعلنت آشا شارما (Asha Sharma)، الرئيسة التنفيذية لـXbox، أن الجهاز حصل هذا العام على أكثر من 50 تحسينًا في تجربة الكونسول، بينها خلفيات ديناميكية مخصصة وأنيميشن بدء تشغيل متعددة وأسماء لاعبين أطول.\n\nوقالت إن كثيرًا منها تشكل بفضل ملاحظات مشتركي برنامج Xbox Insiders، وإن هناك عملًا أكثر قادمًا. وأظهر الرسم الذي نشرته أن التحديثات بين 2020 و2025 كانت قليلة مقارنة بهذا العام.\n\nاللقطات من لعبة Halo Infinite كصورة توضيحية.\n\nالمصدر: آشا شارما · Pure Xbox.\n\n#ألعاب #أخبار_الألعاب #Xbox #إكس_بوكس",
+   "x": "رسمي: أكثر من 50 تحسينًا لجهاز Xbox في 2026، بحسب آشا شارما رئيسة Xbox، بينها خلفيات ديناميكية مخصصة وأسماء لاعبين أطول، وكثير منها جاء من ملاحظات برنامج Insiders.",
+   "threads": "رسمي: أكثر من 50 تحسينًا لجهاز Xbox في 2026.\n\nقالت آشا شارما، رئيسة Xbox، إن كثيرًا منها جاء من ملاحظات مشتركي Insiders، وإن العمل مستمر.\n\nالمصدر: آشا شارما · Pure Xbox"
+  },
+  "source": "آشا شارما (Asha Sharma) · Pure Xbox، ولقطات من Xbox",
+  "date": "10 Dec 2026",
+  "theme": "emerald",
+  "style": "lines",
+  "template": "trailer",
+  "skin": "house",
+  "cut": false,
+  "track": [
+   "xbox-50-console-improvements-2026-asha-sharma-pure-xbox-campaign-trailer-12-08-2021-launch.mp4",
+   5.09
+  ],
+  "track_from_first_shot": true,
+  "angle": {
+   "why_now": "Xbox CEO posted on 9 Dec that the final 2026 console feature drop shipped, with an infographic.",
+   "what_it_means_here": "Xbox console owners got far more updates in 2026 than in any year since 2020."
+  },
+  "decision_log": {
+   "source": "server slip build (adv-20261117-server-news-line-editor-model Phase 1)",
+   "template": "trailer: kind numbers; no figure read, so trailer",
+   "skin": "house: no genre on the story",
+   "footage": "xbox-50-console-improvements-2026-asha-sharma-pure-xbox-campaign-trailer-12-08-2021-launch.mp4 from the resolver (steam:1240440)",
+   "shots": "server-picked clean stretches in source order (autoshots)",
+   "music": "the trailer's own sound from the first shot (sound ladder: split, music only, franchise theme, our bed)"
+  },
+  "reel_check": {
+   "source read and first report noted": "yes: Asha Sharma (Xbox CEO) post on X, 9 Dec 2026 (https://x.com/asha_shar); first report: Asha Sharma post on X 9 Dec 2026; Pure Xbox 10 Dec 2026 15:15Z",
+   "not already posted (ledger find)": "yes: ledger.py find recorded in the story file at build",
+   "angle before lines": "yes: angle in the slip",
+   "one spoken paragraph, lines cut from it in order": "yes: slip.beats() keeps every word in order; the text check confirms it",
+   "names match names-ar": "yes: slip.name_flags() run; flags listed on the result for the editor",
+   "release verbs and house rules": "yes: slip.problems() (Arabic first, no em dash, Western digits, hashtags only on Instagram)",
+   "footage first, official": "yes: steam 1240440 from the resolver, decode clean",
+   "credit on every clip": "yes: one credit over every shot",
+   "sound": "yes: trailer sound from the first shot, split per shot on the server",
+   "picture matches the lines": "n/a: shots are picked by the server; the editor reviews the look frames at the ticket"
+  },
+  "opener_hook": "أكثر من 50 تحسينًا\nلجهاز Xbox في 2026",
+  "hook_short": "50 تحسينًا لجهاز Xbox",
+  "opener": {
+   "auto": true
+  },
+  "layout": "showcase",
+  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+  "showcase_bg": "flat",
+  "showcase_rows": 3,
+  "showcase_fit": "full",
+  "story_blocks": true,
+  "head_size": 76,
+  "jingle": "stats",
+  "sound": "stats",
+  "freshness": {
+   "assets": [
+    {
+     "file": "xbox-50-console-improvements-2026-asha-sharma-pure-xbox-campaign-trailer-12-08-2021-launch.mp4",
+     "kind": "video",
+     "date": "2025-06-23",
+     "how": "steam upload stamp"
+    },
+    {
+     "file": "xbox-50-console-improvements-2026-asha-sharma-pure-xbox-infinite.mp4",
+     "kind": "video",
+     "date": "2025-11-17",
+     "how": "steam upload stamp"
+    }
+   ],
+   "latest_release": "2021-11-15",
+   "actions": [],
+   "secs": 0.7
+  }
+ }
+}
