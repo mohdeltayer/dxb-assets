@@ -1653,3 +1653,20 @@ schedules built Reels until PUBLER_POST_KEY is on the repository. Detail: docs/h
 4. Both always present: a crop that loses the strip still shows the watermark.
 5. Landscape, square and portrait alike; JPEG under 5 MB.
 6. Failure or 2 minutes: no image, the post goes as text. Switch: ops/cadence.json quick_watermark.
+
+## Full trailer, the 2x cap, the sound label from the render (Mohammad, 10 Dec 2026, after KOTOR leak v1)
+1. Full-trailer mode ("full_trailer" in the job; when Mohammad supplies a video and says full trailer or post it as it
+   is): the whole video start to end in its own order; no shots, cuts or reordering; trim only a black lead-in or an end
+   slate. Its own sound untouched: no audio split, no bed, no effects; the loudness pass (to -14 LUFS, two-pass, linear
+   gain) and the end card jingle after it only. Picture: the trailer at full width in its own shape in the band layout
+   (template ground with the theme's wave lines above and below; never a blur of itself), enlargement at most 1.5x, only
+   the video's own black bars cropped and only when they hold for the whole video (a scope trailer with full-frame shots
+   keeps its frame whole). Text: the chip and the headline (76 px, two lines) in the top band for the whole Reel; the
+   source line and the footage credit (40 px, two rows) and two or three story lines (56 px) in the lower band, never
+   over the picture; all inside the safe zone. Cover: the clearest frame of the trailer ("cover_at") in the same layout,
+   about 0.7 s, silent. Labels tpl:showcase and the sound read from the render. The softgate ladders never change its
+   picture order or its sound; the four hard stops still apply.
+2. The 2x cap everywhere: footage that would be enlarged past 2x to fill 9:16 is never cropped. A cover frame is shown
+   whole at full width on the template ground in the band layout; a body source makes the Reel take the band layout.
+3. The sound label is written from what was rendered: qc.json "sound" (the render log's last "render_job: sound:"
+   line), first word (trailer, bed, voiced). Hand submits take their labels from `serverpost.py labels <job>`.
