@@ -10,7 +10,7 @@
   }
  ],
  "template": "trailer",
- "skin": "sci-fi",
+ "skin": "scifi",
  "cut": false,
  "track": [
   "warframe-tau-launch-trailer.mp4",
@@ -185,5 +185,10 @@
    }
   ]
  ],
- "mature": true
+ "mature": true,
+ "theme": "stylized",
+ "rerender": {
+  "reason": "job format",
+  "note": "10 Dec 2026: the first attempt stopped on a missing theme key (KeyError), before any picture was made. Second and last attempt."
+ }
 }
