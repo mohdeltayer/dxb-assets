@@ -260,7 +260,7 @@
   "sound": "yes: trailer sound from the first shot, split per shot on the server",
   "picture matches the lines": "n/a: shots are picked by the server; the editor reviews the look frames at the ticket"
  },
- "opener_hook": "لعبة قطط في عالم Fallout\nمتوفرة الآن على Steam",
+ "opener_hook": "قطط في عالم Fallout\nمتوفرة الآن على Steam",
  "hook_short": "قطط في عالم Fallout",
  "platforms": [
   "PC"
@@ -283,5 +283,12 @@
   14,
   15,
   16
- ]
+ ],
+ "hook_names": [
+  "Fallout"
+ ],
+ "rerender": {
+  "reason": "text check",
+  "note": "attempt 2 of 2: the cover hook names Fallout, declared in hook_names (the game is set in the Fallout world; its own name is too long for a two-line hook); hook shortened"
+ }
 }
