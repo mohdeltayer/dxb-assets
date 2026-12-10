@@ -3348,7 +3348,48 @@ def quality(job):
     return q
 
 
+def full_trailer_run(job, draft=False):
+    """Full-trailer mode (Mohammad, 10 Dec 2026): the whole supplied video in order, its own sound, the band layout.
+    Nothing else in this file runs on such a job: no softgate ladder, no shots, no audio split, no bed, no opener.
+    Only the black-bar crop, the loudness pass, the end card and the four hard stops (templates/fulltrailer.py)."""
+    import fulltrailer as FT
+    import softgate as SG_
+    if SG_.fact_flag(job):                      # hard stop 1 of 4
+        raise SystemExit(f'render_job: fact flag in the brief: {SG_.fact_flag(job)}')
+    t0 = time.time()
+    for item in job.get('footage', []):
+        fetch(item)                             # decode checked in full on fetch (hard stop 4 for the source)
+    ft = job['full_trailer']
+    src = C.U + (ft.get('file') or job['footage'][0]['file'])
+    out = os.path.join(ROOT, job['out'])
+    done = FT.build(job, src, out)
+    job['_full_scale'] = done['scale']
+    errs_ = DC.decode_errors(out)               # hard stop 4 of 4: the finished Reel must decode
+    if errs_:
+        raise ValueError(f'{out}: decode errors ({len(errs_)}), first: {errs_[0]}')
+    base = re.sub(r'-reel-v\d+$', '', os.path.splitext(out)[0])
+    DC.dense_strip(out, base + '-dense.jpg')
+    reel.strip(out, base + '-strip.jpg')
+    shutil.copyfile(base + '-dense.jpg', base + '-sheet.jpg')
+    try:
+        led = json.load(open(reel.TIMES))
+    except (OSError, ValueError):
+        led = []
+    led.append({'name': os.path.basename(out), 'at': time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime()),
+                'secs': round(time.time() - t0, 1), 'full_trailer': done, 'sound_label': 'trailer'})
+    json.dump(led, open(reel.TIMES, 'w'), indent=1)
+    try:
+        import quality as QY_
+        QY_.run(job, out, base, C.U)
+    except Exception as e:                      # noqa: BLE001
+        print(f'quality: skipped ({type(e).__name__}: {e})', flush=True)
+    print('render_job: sound: trailer (own sound, untouched; loudness only)', flush=True)
+    print(f"render_job: {job['name']} done in {time.time() - t0:.0f} s (full trailer): {out}", flush=True)
+
+
 def run(job, draft=False):
+    if job.get('full_trailer'):                 # full-trailer mode: its own path, nothing below touches it
+        return full_trailer_run(job, draft)
     if job.get('cover_proof'):                  # the cover alone as an image, no Reel (Mohammad, 7 Dec 2026, 6)
         import opener as OP_
         out = job['cover_proof']
@@ -3617,6 +3658,13 @@ if __name__ == '__main__':
         ph = buildgate.person_hard(path, job)   # people stories show the person: a hard stop (Mohammad, 6 Dec 2026)
         if ph:
             raise SystemExit('render_job: ' + ' | '.join(ph))
+    if job.get('full_trailer') and step in ('check', 'text'):   # full-trailer mode: the text check is its own
+        import fulltrailer as FT_
+        bad = FT_.latin_first(job)
+        if bad:
+            raise SystemExit('text: a line opens on a Latin letter, digit or bracket: ' + ' | '.join(bad))
+        print(job['name'], 'ok (full trailer: no shots, its own sound; text checked)')
+        sys.exit(0)
     if step == 'check':
         print(job['name'], 'ok, clip %.1f s' % check(job))
     elif step == 'text':

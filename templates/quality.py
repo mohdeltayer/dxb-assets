@@ -76,6 +76,9 @@ def detail(im):
 
 def body_scales(job, upath):
     out = []
+    if job.get('full_trailer') and job.get('_full_scale') is not None:   # full-trailer mode: the one scale it used
+        ft = job['full_trailer']
+        return [[ft.get('file') or (job.get('footage') or [{}])[0].get('file'), job['_full_scale']]]
     full = job.get('layout') == 'showcase' or job.get('showcase_fit') in ('full', 'hero')
     for it in job.get('footage') or []:
         f = os.path.join(upath or '', str(it.get('file', '')))

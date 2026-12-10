@@ -55,6 +55,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 def applies(job, installed=None):
     """(True, '') when the job's sound should be split, else (False, reason). `installed=False` skips the
     COCKTAIL_DIR check (render.yml asks before installing)."""
+    if job.get('full_trailer'):                 # full-trailer mode: its own sound, never split (10 Dec 2026)
+        return False, 'full trailer: its own sound, untouched'
     tr = job.get('track')
     if not isinstance(tr, (list, tuple)) or len(tr) < 2 or not isinstance(tr[0], str):
         return False, 'no trailer track (our bed or each shot\'s own sound)'
