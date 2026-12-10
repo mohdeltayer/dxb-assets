@@ -4,8 +4,8 @@ shots, cropped it 3.6x and put our bed under it).
 A job with "full_trailer" is rendered here and nowhere else: the whole video, start to end, in its own order, with its
 own sound. No shot list, no cuts, no reordering, no audio split, no bed, no effects, no crop beyond the video's own black
 bars, enlargement at most 1.5x. The only automatic steps: a black lead-in or end slate trimmed (the job's start and
-end), the black-bar crop (only when the bars hold for the whole video), the loudness pass (two-pass, linear: a gain,
-not a compressor) and the end card. The four hard stops still apply (wrong fact, graphic content, unreadable text, a
+end), the black-bar crop (only when the bars hold for the whole video), the loudness pass (one plain gain, capped
+at -1 dBTP: never a compressor) and the end card. The four hard stops still apply (wrong fact, graphic content, unreadable text, a
 video that does not decode). Nothing in softgate, the sound ladder or the picture ladder runs on such a job.
 
 Layout: the band layout. The template ground with the theme's wave lines fills 9:16; the trailer sits at full width in
@@ -156,13 +156,16 @@ def latin_first(job):
 
 
 def loudness(path, start, end):
-    """Two-pass loudnorm measurement; returns the second pass filter (linear: a plain gain)."""
+    """The loudness pass: one plain gain toward -14 LUFS, never past a -1 dBTP true peak, so the trailer's own mix and
+    dynamics stay untouched (loudnorm alone falls back to compression when the gain would clip: KOTOR v2, 10 Dec 2026,
+    LRA 11.8 -> 9.2). Returns the volume filter and the measurement."""
     r = subprocess.run(['ffmpeg', '-hide_banner', '-ss', f'{start}', '-to', f'{end}', '-i', path, '-vn', '-af',
                         f'loudnorm=I={LUFS}:TP=-1.0:LRA=20:print_format=json', '-f', 'null', '-'],
                        capture_output=True, text=True)
     m = json.loads(r.stderr[r.stderr.rindex('{'):r.stderr.rindex('}') + 1])
-    return (f"loudnorm=I={LUFS}:TP=-1.0:LRA=20:measured_I={m['input_i']}:measured_TP={m['input_tp']}:"
-            f"measured_LRA={m['input_lra']}:measured_thresh={m['input_thresh']}:offset={m['target_offset']}:linear=true"), m
+    gain = min(LUFS - float(m['input_i']), -1.0 - float(m['input_tp']))
+    m['gain_db'] = round(gain, 2)
+    return f'volume={gain:.2f}dB', m
 
 
 def build(job, src, out):
@@ -197,7 +200,8 @@ def build(job, src, out):
     elif problems:
         raise SystemExit('fulltrailer: unreadable text: ' + ' | '.join(problems))
     af, m = loudness(src, start, end)
-    print(f"fulltrailer: loudness {m['input_i']} LUFS -> {LUFS} LUFS (linear gain), true peak {m['input_tp']} dBTP", flush=True)
+    print(f"fulltrailer: loudness {m['input_i']} LUFS, true peak {m['input_tp']} dBTP: one plain gain of {m['gain_db']} dB "
+          f"(toward {LUFS} LUFS, never past -1 dBTP; dynamics untouched)", flush=True)
     xpos = (W - bw) // 2
     vf_pic = f"crop={cw}:{ch}:{cx}:{cy},scale={bw}:{bh}:flags=lanczos,setsar=1"
     # cover: one frame in the same layout, silent
@@ -225,7 +229,7 @@ def build(job, src, out):
     total = probe(out)['dur']
     done = {'source': {'w': info['w'], 'h': info['h'], 'fps': info['fps'], 'video_kbps': info['kbps'], 'secs': round(info['dur'], 2)},
             'kept': [start, end], 'crop': [cw, ch, cx, cy], 'picture': [bw, bh], 'scale': round(scale, 3),
-            'cover_at': cover_at, 'loudness_in': m['input_i'], 'sound': 'trailer (own sound, untouched; loudness only)',
+            'cover_at': cover_at, 'loudness_in': m['input_i'], 'gain_db': m['gain_db'], 'sound': 'trailer (own sound, untouched; loudness only)',
             'reel_secs': round(total, 2), 'render_secs': round(time.time() - t0, 1)}
     print('fulltrailer: done ' + json.dumps(done), flush=True)
     subprocess.run(['rm', '-rf', tmp]) if not os.environ.get('FULLTRAILER_KEEP') else print('fulltrailer: kept ' + tmp)

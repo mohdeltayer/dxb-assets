@@ -8,16 +8,8 @@
    "detail": "source line ladder: «Pearl Abyss، والعرض التشويقي الرسمي عبر IGN‏  ·  ‏10 ديسمبر 2026» -> «المصدر: Pearl Abyss‏  ·  ‏10 ديسمبر 2026» at 32 px (drawn pixels inside x 96 to 910)"
   },
   {
-   "stage": "pace",
-   "detail": "pace: nothing changes for 4.6 s at 0.0 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
-  },
-  {
    "stage": "credit",
    "detail": "source line ladder: «Pearl Abyss، والعرض التشويقي الرسمي عبر IGN‏  ·  ‏10 ديسمبر 2026» -> «المصدر: Pearl Abyss‏  ·  ‏10 ديسمبر 2026» at 32 px (drawn pixels inside x 96 to 910)"
-  },
-  {
-   "stage": "credit",
-   "detail": "credit ladder step 6 (two lines): «المصدر: Pearl Abyss · اللقطات: Pearl Abyss · ولقطات من Crimson Desert» -> «المصدر: Pearl Abyss / اللقطات: Pearl Abyss · ولقطات من Crimson Desert» at 40 px"
   },
   {
    "stage": "credit",
@@ -25,105 +17,22 @@
   },
   {
    "stage": "lifeless",
-   "detail": "lifeless score 61.9 (still_share 0.716, longest still 4.2 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
+   "detail": "lifeless score 57.2 (still_share 0.692, longest still 3.4 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
   }
  ],
- "ladder": [
-  {
-   "kind": "text",
-   "slot": "line 3",
-   "step": "a",
-   "why": "3.4 s of 3.9 s: shot 7 lengthened by 0.51 s"
-  }
- ],
- "job_to_pass_min": 8.7,
- "at": "2026-12-10T12:54:07Z",
+ "ladder": [],
+ "job_to_pass_min": 9.7,
+ "at": "2026-12-10T13:10:49Z",
  "findings": [],
  "notes": [
-  "length 20.8 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
-  "pace: nothing changes for 4.6 s at 0.0 (change every 4 s)",
-  "render_job: audio split: applied; music_pct 99.9; leak_pct 0.0; cache {'hit': 0, 'miss': 2}; separate_secs 9.2; secs 16.6",
-  "render_job: lifeless: {\"score\": 61.9, \"still_share\": 0.716, \"longest_still\": 4.2, \"cuts_per_10s\": 0.46, \"held_under_text\": 0.0, \"secs\": 21.8, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}",
+  "length 17.0 s before the end card (target 12 to 20 s)",
+  "render_job: audio split: applied; music_pct 99.9; leak_pct 0.1; cache {'hit': 1, 'miss': 1}; separate_secs 2.4; secs 7.0",
+  "render_job: lifeless: {\"score\": 57.2, \"still_share\": 0.692, \"longest_still\": 3.4, \"cuts_per_10s\": 0.51, \"held_under_text\": 0.0, \"secs\": 19.5, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}",
   "estimate: headline: 23 characters on one line with a Latin name: about 22 fit; cut or rebreak (estimate; the server font check is final)"
  ],
- "autofixed": [
-  {
-   "where": "shot 0",
-   "rule": "auto_shots",
-   "what": "dokev-gameplay-premiere-dec-16-pearl-abyss-ign.mp4 at 4.15 s for 3.8 s, focus 0.499"
-  },
-  {
-   "where": "shot 1",
-   "rule": "auto_shots",
-   "what": "dokev-gameplay-premiere-dec-16-pearl-abyss-ign.mp4 at 8.42 s for 2.2 s, focus 0.266"
-  },
-  {
-   "where": "shot 2",
-   "rule": "auto_shots",
-   "what": "dokev-gameplay-premiere-dec-16-pearl-abyss-ign.mp4 at 12.65 s for 2.2 s, focus 0.603"
-  },
-  {
-   "where": "shot 3",
-   "rule": "auto_shots",
-   "what": "dokev-gameplay-premiere-dec-16-pearl-abyss-ign.mp4 at 21.15 s for 2.2 s, focus 0.299"
-  },
-  {
-   "where": "shot 4",
-   "rule": "auto_shots",
-   "what": "dokev-gameplay-premiere-dec-16-pearl-abyss-ign.mp4 at 25.40 s for 2.2 s, focus 0.522"
-  },
-  {
-   "where": "shot 5",
-   "rule": "auto_shots",
-   "what": "dokev-gameplay-premiere-dec-16-pearl-abyss-ign.mp4 at 18.95 s for 2.2 s, focus 0.877"
-  },
-  {
-   "where": "shot 6",
-   "rule": "auto_shots",
-   "what": "dokev-gameplay-premiere-dec-16-pearl-abyss-ign.mp4 at 23.35 s for 2.0 s, focus 0.299 (shortened from 2.5 s: no free clean stretch that long)"
-  },
-  {
-   "where": "shot 7",
-   "rule": "auto_shots",
-   "what": "dokev-gameplay-premiere-dec-16-pearl-abyss-ign.mp4 at 16.90 s for 2.0 s, focus 0.877 (shortened from 2.5 s: no free clean stretch that long)"
-  },
-  {
-   "where": "shot 4",
-   "rule": "subject_drift",
-   "what": "trimmed to 2.00 s, its longest safe length before the subject leaves the 9:16 window",
-   "before": [
-    "dokev-gameplay-premiere-dec-16-pearl-abyss-ign.mp4",
-    25.4,
-    2.2,
-    [
-     [
-      0.0,
-      0.522
-     ]
-    ]
-   ],
-   "after": [
-    "dokev-gameplay-premiere-dec-16-pearl-abyss-ign.mp4",
-    25.4,
-    2.0,
-    [
-     [
-      0.0,
-      0.522
-     ]
-    ]
-   ]
-  },
-  {
-   "where": "shot 3",
-   "rule": "fill",
-   "what": "lengthened 2.20 to 2.40 s to keep the time shot 4 gave up",
-   "before": 2.2,
-   "after": 2.4
-  }
- ],
- "job_sha": "69b130f6ceb287e665b0b3bbc13a6707d49dbdcf",
- "dispatches": 2,
+ "autofixed": [],
+ "job_sha": "9abbde3fc8d8d22c1711a773a7c2252f4f820088",
+ "dispatches": 3,
  "source_summary": {
   "min_height": 1080,
   "max_zoom": 1.78,
@@ -138,301 +47,17 @@
  ],
  "person_shown": "n/a",
  "sound": "trailer",
- "shot_read": {
-  "secs": 27.7,
-  "files": {
-   "dokev-gameplay-premiere-dec-16-pearl-abyss-ign.mp4": {
-    "secs": 27.1,
-    "cached": false,
-    "stages": {
-     "decode": 12.3,
-     "autofocus": 25.8,
-     "ocr": 25.8,
-     "smear": 26.9,
-     "scenes": 27.1
-    },
-    "incomplete": null
-   },
-   "dokev-gameplay-premiere-dec-16-pearl-abyss-fresh-.mp4": {
-    "secs": 0.0,
-    "cached": true,
-    "stages": {
-     "decode": 8.0,
-     "autofocus": 19.0,
-     "ocr": 19.0,
-     "smear": 19.0,
-     "scenes": 19.2
-    },
-    "incomplete": null
-   }
-  }
- },
+ "shot_read": null,
  "job_path": "jobs/done/dokev-gameplay-premiere-dec-16-pearl-abyss.json",
  "stage_minutes": {
-  "queue": 0.03,
+  "queue": 3.27,
   "setup": 0.22,
-  "fetch": 0.87,
-  "shots": 1.3,
-  "checks": 2.39,
-  "render": 2.21,
-  "after": 1.26,
-  "job": 8.03
- },
- "job_after_autofix": {
-  "name": "dokev-gameplay-premiere-dec-16-pearl-abyss",
-  "story": "2026-12-10-dokev-gameplay-premiere-dec-16-pearl-abyss",
-  "footage_source": "https://assets.ign.com/videos/mediaconvert/2026/12/09/3840/74f2074f-982f-4e8d-b10a-078ea23c81d0-1796831548.mp4",
-  "kind_news": "date",
-  "story_class": "trailer",
-  "story_class_why": "kind date",
-  "skin_why": "genre open-world: its kit is not built yet (skins.KITS scifi, fantasy)",
-  "built_by": "server-slip",
-  "render_lane": "server",
-  "out": "cards/2026-12/dokev-gameplay-premiere-dec-16-pearl-abyss-reel-v1.mp4",
-  "split_fallback": "ladder",
-  "footage": [
-   {
-    "file": "dokev-gameplay-premiere-dec-16-pearl-abyss-fresh-.mp4",
-    "steam": 3321460,
-    "trailer": "灰色たてがみの皆様、ありがとうございます。",
-    "start": 0,
-    "seconds": 120,
-    "published": "2034-02-07"
-   },
-   {
-    "file": "dokev-gameplay-premiere-dec-16-pearl-abyss-ign.mp4",
-    "url": "https://assets.ign.com/videos/mediaconvert/2026/12/09/3840/74f2074f-982f-4e8d-b10a-078ea23c81d0-1796831548.mp4",
-    "referer": "https://www.ign.com/"
-   }
-  ],
-  "shots": [
-   [
-    "dokev-gameplay-premiere-dec-16-pearl-abyss-ign.mp4",
-    4.15,
-    3.8,
-    [
-     [
-      0.0,
-      0.499
-     ]
-    ]
-   ],
-   [
-    "dokev-gameplay-premiere-dec-16-pearl-abyss-ign.mp4",
-    8.42,
-    2.2,
-    [
-     [
-      0.0,
-      0.266
-     ]
-    ]
-   ],
-   [
-    "dokev-gameplay-premiere-dec-16-pearl-abyss-ign.mp4",
-    12.65,
-    2.2,
-    [
-     [
-      0.0,
-      0.603
-     ]
-    ]
-   ],
-   [
-    "dokev-gameplay-premiere-dec-16-pearl-abyss-ign.mp4",
-    21.15,
-    2.4,
-    [
-     [
-      0.0,
-      0.299
-     ]
-    ]
-   ],
-   [
-    "dokev-gameplay-premiere-dec-16-pearl-abyss-ign.mp4",
-    25.4,
-    2.0,
-    [
-     [
-      0.0,
-      0.522
-     ]
-    ]
-   ],
-   [
-    "dokev-gameplay-premiere-dec-16-pearl-abyss-ign.mp4",
-    18.95,
-    2.2,
-    [
-     [
-      0.0,
-      0.877
-     ]
-    ]
-   ],
-   [
-    "dokev-gameplay-premiere-dec-16-pearl-abyss-ign.mp4",
-    23.35,
-    2.05,
-    [
-     [
-      0.0,
-      0.299
-     ]
-    ]
-   ],
-   [
-    "dokev-gameplay-premiere-dec-16-pearl-abyss-ign.mp4",
-    16.9,
-    2.05,
-    [
-     [
-      0.0,
-      0.877
-     ]
-    ]
-   ]
-  ],
-  "lines": [
-   [
-    1,
-    2,
-    [
-     [
-      "وآخر عرض للعبة\nكان في ديسمبر 2021",
-      {
-       "size": 54
-      }
-     ]
-    ]
-   ],
-   [
-    3,
-    5,
-    [
-     [
-      "وكانت اللعبة قد أُعلنت\nفي نوفمبر 2019 مع Crimson Desert،",
-      {
-       "size": 54
-      }
-     ]
-    ]
-   ],
-   [
-    6,
-    7,
-    [
-     [
-      "وأكدت الشركة هذا العام\nأنها ما زالت قيد التطوير",
-      {
-       "size": 54
-      }
-     ]
-    ]
-   ]
-  ],
-  "credits": [
-   [
-    0,
-    7,
-    "المصدر: Pearl Abyss · اللقطات: Pearl Abyss · ولقطات من Crimson Desert",
-    {
-     "size": 40,
-     "band": true
-    }
-   ]
-  ],
-  "spoken": "أعلنت بيرل أبيس أنها ستعرض لقطات جديدة من لعبة DokeV في 16 ديسمبر عند التاسعة صباحًا بتوقيت شرق أمريكا. وآخر عرض للعبة كان في ديسمبر 2021. وكانت اللعبة قد أُعلنت في نوفمبر 2019 مع Crimson Desert، وأكدت الشركة هذا العام أنها ما زالت قيد التطوير.",
-  "headline": "لقطات جديدة من\nلعبة DokeV في 16 ديسمبر",
-  "label": "رسمي",
-  "game": "DokeV",
-  "game_short": "DokeV",
-  "game_key": "dokev",
-  "genre": [
-   "open-world",
-   "action-adventure"
-  ],
-  "texts": {
-   "instagram": "رسمي: لقطات جديدة من لعبة DokeV في 16 ديسمبر\n\nأعلنت بيرل أبيس أنها ستعرض لقطات جديدة من اللعبة في 16 ديسمبر عند التاسعة صباحًا بتوقيت شرق أمريكا.\n\nوآخر عرض للعبة كان في ديسمبر 2021، وقد أكدت الشركة هذا العام أنها ما زالت قيد التطوير.\n\nالمصدر: Pearl Abyss.\n\n#ألعاب #أخبار_الألعاب #DokeV #PearlAbyss",
-   "x": "رسمي: ستعرض بيرل أبيس لقطات جديدة من لعبة DokeV في 16 ديسمبر، وآخر عرض كان في 2021. المصدر: Pearl Abyss.",
-   "threads": "رسمي: لقطات جديدة من لعبة DokeV في 16 ديسمبر.\n\nآخر عرض للعبة كان في ديسمبر 2021.\n\nالمصدر: Pearl Abyss"
-  },
-  "source": "Pearl Abyss، والعرض التشويقي الرسمي عبر IGN، ولقطات من بيرل أبيس (Pearl Abyss)",
-  "date": "10 Dec 2026",
-  "theme": "cold",
-  "style": "lines",
-  "template": "trailer",
-  "skin": "house",
-  "cut": false,
-  "track": [
-   "dokev-gameplay-premiere-dec-16-pearl-abyss-ign.mp4",
-   4.15
-  ],
-  "track_from_first_shot": true,
-  "angle": {
-   "why_now": "Pearl Abyss teased a new DokeV gameplay premiere for 16 Dec on 9 Dec 2026; the last trailer was Dec 2021.",
-   "what_it_means_here": "A long-silent open-world game from the Crimson Desert studio returns after five years."
-  },
-  "decision_log": {
-   "source": "server slip build (adv-20261117-server-news-line-editor-model Phase 1)",
-   "template": "trailer: kind date",
-   "skin": "house: genre open-world: its kit is not built yet (skins.KITS scifi, fantasy)",
-   "footage": "dokev-gameplay-premiere-dec-16-pearl-abyss-ign.mp4 from the resolver (https://assets.ign.com/videos/mediaconvert/2026/12/09/3840/74f2074f-982f-4e8d-b10a-078ea23c81d0-1796831548.mp4)",
-   "shots": "server-picked clean stretches in source order (autoshots)",
-   "music": "the trailer's own sound from the first shot (sound ladder: split, music only, franchise theme, our bed)"
-  },
-  "reel_check": {
-   "source read and first report noted": "yes: Pearl Abyss teaser via Gematsu: new DokeV gameplay premieres Dec 16 (https://www.gematsu.com/2026/12/new-dokev-gameplay-to-premiere-on-december-16); first report: Gematsu 9 Dec 2026 14:24Z (Pearl Abyss teaser, 8 outlets)",
-   "not already posted (ledger find)": "yes: ledger.py find recorded in the story file at build",
-   "angle before lines": "yes: angle in the slip",
-   "one spoken paragraph, lines cut from it in order": "yes: slip.beats() keeps every word in order; the text check confirms it",
-   "names match names-ar": "yes: slip.name_flags() run; flags listed on the result for the editor",
-   "release verbs and house rules": "yes: slip.problems() (Arabic first, no em dash, Western digits, hashtags only on Instagram)",
-   "footage first, official": "yes: https://assets.ign.com/videos/mediaconvert/2026/12/09/3840/74f2074f-982f-4e8d-b10a-078ea23c81d0-1796831548.mp4 from the resolver, decode clean",
-   "credit on every clip": "yes: one credit over every shot",
-   "sound": "yes: trailer sound from the first shot, split per shot on the server",
-   "picture matches the lines": "n/a: shots are picked by the server; the editor reviews the look frames at the ticket"
-  },
-  "opener_hook": "أول لقطات DokeV منذ 2021\nتصل في 16 ديسمبر",
-  "hook_short": "لقطات DokeV في 16 ديسمبر",
-  "hook_names": [
-   "DokeV"
-  ],
-  "opener": {
-   "auto": true
-  },
-  "layout": "showcase",
-  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
-  "showcase_bg": "flat",
-  "showcase_rows": 3,
-  "showcase_fit": "full",
-  "story_blocks": true,
-  "head_size": 76,
-  "jingle": "launch",
-  "sound": "launch",
-  "freshness": {
-   "assets": [
-    {
-     "file": "dokev-gameplay-premiere-dec-16-pearl-abyss-ign.mp4",
-     "kind": "video",
-     "date": "2026-12-09",
-     "how": "dated url"
-    },
-    {
-     "file": "crimson-desert-crimson-desert-enhanced-official-announcement-trailer.mp4",
-     "kind": "video",
-     "date": "2024-08-28",
-     "how": "steam upload stamp"
-    }
-   ],
-   "latest_release": "2026-03-19",
-   "actions": [
-    "newer official trailer first: «灰色たてがみの皆様、ありがとうございます。» (2034-02-07); older than the release (2026-03-19): crimson-desert-crimson-desert-enhanced-official-announcement-trailer.mp4",
-    "older videos left out (the server picks the shots)"
-   ],
-   "secs": 0.8
-  }
+  "fetch": 0.68,
+  "shots": 0.34,
+  "checks": 1.43,
+  "render": 2.15,
+  "after": 1.07,
+  "upload": 0.1,
+  "job": 5.68
  }
 }

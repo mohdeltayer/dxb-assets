@@ -985,3 +985,20 @@ strip of about 6% added below it (ground #141332, azure rule; mark and name righ
 Western digits; Dubai type). JPEG, long side up to 2048 px, under 5 MB. Official image URLs only. A failure or 2 minutes
 without the image: text only; an unmarked image is never posted. Labels lane:quick (the Reel duplicate gate ignores
 them; cadence counts them apart from Reels). Switch: ops/cadence.json quick_watermark. The call: ops/READ-FIRST.md 4l.
+
+## Full trailer, the 2x cap, the sound label from the render (Mohammad, 10 Dec 2026, after KOTOR leak v1)
+Case: Mohammad uploaded the leaked KOTOR remake trailer and said post the full trailer; v1 (16:35 Dubai) cut it into 9
+shuffled shots, put our bed under it (audio split not clean, ladder d), and its cover cropped a letterboxed 720p frame
+to fill 9:16 at 3.6x; the post said sound:trailer. 1. Full-trailer mode: when Mohammad supplies a video and says full
+trailer (or post it as it is), the job carries "full_trailer" ({"file", "start", "end", "cover_at"}): the whole video in
+its own order, its own sound, the band layout (the template ground above and below, never a blur of itself; chip and
+headline in the top band, source and footage credit and two or three story lines in the lower band, never over the
+picture), at most 1.5x, the cover the clearest frame inside the same layout. Code: templates/fulltrailer.py, called
+first by render_job.run (full_trailer_run); no softgate ladder, shot list, audio split, bed, opener or picture ladder
+runs on it. The only automatic steps: a black lead-in or end slate trimmed (start, end), the black-bar crop (only bars
+held for the whole video), the loudness pass (two-pass, linear) and the end card; the four hard stops stay. 2. Any
+footage that would be enlarged past 2x to fill 9:16 takes the band layout by itself, never the crop: a cover frame is
+shown whole on the template ground (opener.band_frame), a body source makes the Reel take the band layout after fetch
+(render_job). 3. The sound label on a post is what was rendered (qc.json "sound", from the render log), never the job's
+request: `python3 templates/serverpost.py labels <job>` prints the labels a hand submit uses. Detail: STYLE.md and
+docs/history.md under the same heading.

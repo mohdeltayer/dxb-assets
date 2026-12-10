@@ -1,25 +1,22 @@
 {
- "label": "qc:check",
- "flags": [
-  "cover picture enlarged 2.67x (accepted up to 1.5x)",
-  "cover looks soft (detail 0.63, minimum 1.2)"
- ],
+ "label": "qc:ok",
+ "flags": [],
  "numbers": {
-  "cover_scale": 2.67,
+  "cover_scale": null,
   "body_scales": [
    [
-    "kotor-remake-leaked-trailer.mp4",
-    0.84
+    "kotor-remake-leaked-trailer-full.mp4",
+    0.844
    ]
   ],
-  "cover_detail": 0.63,
+  "cover_detail": 4.28,
   "text_px": {
    "hook": 84,
    "header": 76,
    "lines": 56
   },
-  "lines_per_card": 2
+  "lines_per_card": 0
  },
  "look": "not configured (no ANTHROPIC_API_KEY on this runner)",
- "secs": 1.6
+ "secs": 1.4
 }

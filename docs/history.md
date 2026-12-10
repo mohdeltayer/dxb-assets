@@ -4480,3 +4480,25 @@ the party portraits at the bottom right 18 s (bottom right had a face, bottom le
 took the cleanest stretch of the bottom edge at 20% from the left). Two fixes after the first look: the watermark floor
 raised from 30 to 44 px (the handle was about 9 px on a 600 px capsule) and a darker fade on bright ground. Live after
 my own check (watermark readable, strip below, nothing covered); Mohammad looks after.
+
+## Full trailer, the 2x cap, the sound label from the render (Mohammad, 10 Dec 2026, after KOTOR leak v1)
+Case. Mohammad uploaded the leaked Star Wars: Knights of the Old Republic remake trailer (a .mov, 1280x720, 60 fps, video
+about 1.06 Mbps, AAC 128 kbps, 136.1 s; letterboxed 2.39:1 for most of it, full 16:9 at 77 to 86 s and on the title
+card) and said push it, then "Commit it, full Reel". v1 (kotor-remake-leaked-trailer-microsoft-store-reel-v1, live
+16:35 Dubai) was built as an ordinary trailer job: 9 shots from across the trailer, re-timed and moved by the frames
+ladder (one moved to 64.68 s, the end slate shot to 80.06 s); the audio split was not clean (12.1% leftover > 5%), so
+sound ladder step d put our bed neon_c under it; no frame or key art passed the cover rules, so the opener used the best
+frame and cropped it to fill 9:16 (the 536-row letterboxed picture to 1920 rows, 3.58x). The quality step flagged the
+cover (2.67x read against the full 720 rows, qc:check) but never stops by design (8 Dec 2026). The post's sound:trailer
+label was typed from the job for the hand submit, while the render log said bed:neon_c.
+Why the existing rules did not fire: "trailer news shows the trailer" (28 Nov) checks only that the footage is the new
+trailer by its date; the item was marked own_trailer, so it passed, and the rule never asks for the trailer whole or
+its sound. The 2x cap (27 Nov, render_job.can_fill and band_or_fill) guards the body's fill only; the body was already
+in the 16:9 window, and the opener's cover crop had no enlargement cap for footage frames (only key art past 1.5x was
+shown whole, 8 Dec).
+Rules (this order, items 9 to 11): full-trailer mode (templates/fulltrailer.py, render_job.full_trailer_run; tracksplit
+skips it; quality reads its own scale); the 2x cap on cover frames (opener.band_frame) and on body sources after fetch
+(render_job), replayed on the last 10 jobs before main (branch claude/fill-cap-rule10); the sound label from qc.json
+(serverpost.labels_for, first word; `serverpost.py labels <job>` for hand submits). v2 rebuilt on the uploaded file:
+0.45 to 134.0 s (the black head and the Xbox end slate trimmed), whole frame (bars come and go), 1080x608 at 0.84x, its own
+sound with loudness only, cover the title card at 131 s.
