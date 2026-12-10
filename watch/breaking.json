@@ -1,10 +1,28 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-10T17:52:11Z",
- "seq": 1547,
+ "generated_at": "2026-12-10T18:10:05Z",
+ "seq": 1548,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 38892,
+   "source": "Marvel Entertainment (YouTube)",
+   "source_kind": "youtube",
+   "title": "Iman Vellani will return as Ms. Marvel in Avengers: Doomsday.",
+   "url": "https://www.youtube.com/shorts/8bhA4SeNt4I",
+   "published": "2026-12-10T18:00Z",
+   "first_seen": "2026-12-10T18:10:04Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i1.ytimg.com/vi/8bhA4SeNt4I/hqdefault.jpg"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1548
+  }
+ ],
  "recent": [
   {
    "id": 38852,
@@ -830,28 +848,11 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1496
-  },
-  {
-   "id": 37267,
-   "source": "Xbox Wire",
-   "source_kind": "official",
-   "title": "EA SPORTS Week Returns to XBOX",
-   "url": "https://news.xbox.com/en-us/2026/12/09/ea-sports-week/",
-   "published": "2026-12-09T18:00Z",
-   "first_seen": "2026-12-09T18:00:14Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/EAS_XBOX_1P_DASH_16x9-acada3b9dc1228c15080.jpg"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1495
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-10T17:50:05Z",
+  "last_poll_at": "2026-12-10T18:10:04Z",
   "sources_enabled": 112,
   "sources_ok": 111,
   "sources_failing": 0,
