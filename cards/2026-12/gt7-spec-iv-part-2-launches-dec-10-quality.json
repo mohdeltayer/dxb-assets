@@ -1,12 +1,18 @@
 {
- "label": "qc:ok",
- "flags": [],
+ "label": "qc:check",
+ "flags": [
+  "cover looks soft (detail 0.84, minimum 1.2)"
+ ],
  "numbers": {
-  "cover_scale": 0.97,
+  "cover_scale": 1.17,
   "body_scales": [
    [
     "gt7-spec-iv-part-2-launches-dec-10-ps-1.mp4",
     0.41
+   ],
+   [
+    "gt7-spec-iv-part-2-launches-dec-10-newart-0.jpg",
+    0.56
    ],
    [
     "orion-trying-to-expand.mp4",
@@ -17,7 +23,7 @@
     0.56
    ]
   ],
-  "cover_detail": 2.9,
+  "cover_detail": 0.84,
   "text_px": {
    "hook": 84,
    "header": 76,
