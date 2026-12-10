@@ -291132,5 +291132,248 @@
   "sound": "trailer",
   "footage": true,
   "upload_secs": 13.0
+ },
+ {
+  "name": "dogs-vs-robots-reveal-day-of-the-devs-tender-claws-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-10T10:18Z",
+  "stages": {
+   "checks": 4.5,
+   "montage": 24.9,
+   "text": 52.7,
+   "audio": 0.7,
+   "outro": 12.8
+  },
+  "total": 95.6,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-10T10:16Z",
+  "finished_at": "2026-12-10T10:18Z",
+  "render_min": 1.59,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "dogs-vs-robots-reveal-day-of-the-devs-tender-claws-newart-0.jpg",
+    "still": true,
+    "zoom": 2.84
+   },
+   {
+    "shot": 1,
+    "file": "dogs-vs-robots-reveal-day-of-the-devs-tender-claws-newart-1.jpg",
+    "still": true,
+    "zoom": 3.84
+   },
+   {
+    "shot": 2,
+    "file": "dogs-vs-robots-reveal-day-of-the-devs-tender-claws-announcement-trailer.mp4",
+    "start": 25.05,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.67,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "dogs-vs-robots-reveal-day-of-the-devs-tender-claws-announcement-trailer.mp4",
+    "start": 36.28,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.67,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 4,
+    "file": "dogs-vs-robots-reveal-day-of-the-devs-tender-claws-announcement-trailer.mp4",
+    "start": 48.4,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.67,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 5,
+    "file": "dogs-vs-robots-reveal-day-of-the-devs-tender-claws-announcement-trailer.mp4",
+    "start": 51.5,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.67,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 6,
+    "file": "dogs-vs-robots-reveal-day-of-the-devs-tender-claws-announcement-trailer.mp4",
+    "start": 31.79,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.67,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 7,
+    "file": "dogs-vs-robots-reveal-day-of-the-devs-tender-claws-announcement-trailer.mp4",
+    "start": 29.5,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.67,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 3.84,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": true,
+   "tool": "cocktail-fork",
+   "clean": true,
+   "separate_secs": 7.4,
+   "audio_secs": 31.5,
+   "music_pct": 81.8,
+   "leak_pct": 0.0,
+   "thresholds": {
+    "leak_max_pct": 5.0,
+    "music_min_pct": 40.0
+   },
+   "cache": {
+    "hit": 0,
+    "miss": 2
+   },
+   "effects_shots": 6,
+   "mix_secs": 4.3,
+   "secs": 12.8
+  },
+  "cover_source": "key art",
+  "lifeless": {
+   "score": 40.7,
+   "still_share": 0.343,
+   "longest_still": 4.2,
+   "cuts_per_10s": 1.2,
+   "held_under_text": 0.0,
+   "secs": 25.1,
+   "storybook": false,
+   "mode": "report-only",
+   "over": true
+  },
+  "pipeline": {
+   "fetch": 12.7,
+   "shots": 33.3,
+   "checks": 99.6,
+   "render": 152.2,
+   "after": 38.1
+  },
+  "softgate": {
+   "warnings": 7,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 1,
+     "step": "a",
+     "why": "dogs-vs-robots-reveal-day-of-the-devs-tender-claws-announcement-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 2,
+     "step": "a",
+     "why": "dogs-vs-robots-reveal-day-of-the-devs-tender-claws-announcement-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 3,
+     "step": "a",
+     "why": "dogs-vs-robots-reveal-day-of-the-devs-tender-claws-announcement-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "a",
+     "why": "dogs-vs-robots-reveal-day-of-the-devs-tender-claws-announcement-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 5,
+     "step": "a",
+     "why": "dogs-vs-robots-reveal-day-of-the-devs-tender-claws-announcement-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 6,
+     "step": "a",
+     "why": "dogs-vs-robots-reveal-day-of-the-devs-tender-claws-announcement-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 7,
+     "step": "a",
+     "why": "dogs-vs-robots-reveal-day-of-the-devs-tender-claws-announcement-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+    },
+    {
+     "kind": "picture",
+     "slot": "reel",
+     "step": "b",
+     "why": "trailer news: 2 official still(s) of the new content (3 s each, push-in only) from https://gameinformer.com/day-of-the-devs/2026/12/09/every-indie-shown-at-day-of-the-devs-the-game-awards-edition-2026, then 6 shot(s) of the game's own trailers credited as the base game; older footage: dogs-vs-robots"
+    },
+    {
+     "kind": "picture",
+     "slot": 2,
+     "step": "frames",
+     "why": "moved to dogs-vs-robots-reveal-day-of-the-devs-tender-claws-announcement-trailer.mp4 at 25.05 s (soft or blurred (3.0))"
+    },
+    {
+     "kind": "picture",
+     "slot": 3,
+     "step": "frames",
+     "why": "kept: source text: [text]"
+    },
+    {
+     "kind": "picture",
+     "slot": 7,
+     "step": "frames",
+     "why": "kept: no clear subject (66% empty); no clear subject (73% empty); soft or blurred (3.2); soft or blurred (3.5); soft or blurred (3.7)"
+    },
+    {
+     "kind": "text",
+     "slot": "line 3",
+     "step": "a",
+     "why": "3.8 s of 4.1 s: shot 7 lengthened by 0.42 s"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 336,
+  "queue_wait_secs": 2,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1203,
+  "peak_mem_mb": 2780,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 118820,
+  "peak_disk_mb": 120050,
+  "min_disk_free_mb": 126056,
+  "setup_min": 0.22,
+  "story": "dogs-vs-robots-reveal-day-of-the-devs-tender-claws",
+  "job_sha": "370a3afbf0804361b8c0c7668df854617987cee0",
+  "dispatches": 1,
+  "sound": "trailer",
+  "footage": true
  }
 ]
