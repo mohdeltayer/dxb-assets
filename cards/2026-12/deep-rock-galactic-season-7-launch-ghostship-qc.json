@@ -1,0 +1,425 @@
+{
+ "name": "deep-rock-galactic-season-7-launch-ghostship",
+ "out": "cards/2026-12/deep-rock-galactic-season-7-launch-ghostship-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "frames",
+   "detail": "shot 0: deep-rock-galactic-season-7-launch-ghostship-season-06-release-trailer.mp4 at 70.4 s: source text: DANGER DARKNESS DWARVES DANGER; no clean moment among 8 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 1: deep-rock-galactic-season-7-launch-ghostship-season-06-release-trailer.mp4 at 53.43 s: too dark; no clean moment among 8 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 2: deep-rock-galactic-season-7-launch-ghostship-season-07-launch-trailer.mp4 at 29.62 s: source text: bash Pape; too dark; no clean moment among 8 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 3: deep-rock-galactic-season-7-launch-ghostship-season-07-launch-trailer.mp4 at 26.56 s: too dark; no clean moment among 8 candidates, kept"
+  },
+  {
+   "stage": "credit",
+   "detail": "credit ladder step 6 (two lines): «المصدر: العرض الرسمي للموسم · اللقطات: Ghost Ship Games» -> «المصدر: العرض الرسمي للموسم / اللقطات: Ghost Ship Games» at 40 px"
+  },
+  {
+   "stage": "length",
+   "detail": "length 10.7 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them; under 12 s fails: add a beat of footage"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 1,
+   "step": "a",
+   "why": "deep-rock-galactic-season-7-launch-ghostship-season-07-narrated-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+  },
+  {
+   "kind": "picture",
+   "slot": 2,
+   "step": "a",
+   "why": "deep-rock-galactic-season-7-launch-ghostship-season-07-narrated-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+  },
+  {
+   "kind": "picture",
+   "slot": 3,
+   "step": "a",
+   "why": "deep-rock-galactic-season-7-launch-ghostship-season-07-narrated-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+  },
+  {
+   "kind": "picture",
+   "slot": "reel",
+   "step": "a",
+   "why": "trailer news: the new trailer (deep-rock-galactic-season-7-launch-ghostship-season-06-release-trailer.mp4) in place of older footage: deep-rock-galactic-season-7-launch-ghostship-season-07-narrated-trailer.mp4 2026-11-26 (steam upload stamp), deep-rock-galactic-season-7-launch-ghostship-season-07-la"
+  },
+  {
+   "kind": "picture",
+   "slot": 0,
+   "step": "frames",
+   "why": "kept: source text: DANGER DARKNESS DWARVES DANGER"
+  },
+  {
+   "kind": "picture",
+   "slot": 1,
+   "step": "frames",
+   "why": "kept: too dark"
+  },
+  {
+   "kind": "picture",
+   "slot": 2,
+   "step": "frames",
+   "why": "kept: source text: bash Pape; too dark"
+  },
+  {
+   "kind": "picture",
+   "slot": 3,
+   "step": "frames",
+   "why": "kept: too dark"
+  },
+  {
+   "kind": "picture",
+   "slot": 0,
+   "step": "a",
+   "why": "blocked (end slate): moved to deep-rock-galactic-season-7-launch-ghostship-season-06-release-trailer.mp4 at 61.79 s (evenly spaced)"
+  },
+  {
+   "kind": "text",
+   "slot": "reel",
+   "step": "a",
+   "why": "soft shade under line group(s) [0]: bright footage behind them"
+  },
+  {
+   "kind": "sound",
+   "slot": "reel",
+   "step": "d",
+   "why": "audio split not applied (music stem not clean (leftover 7.0% > 5.0%)) on a trailer track under 3 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or o"
+  }
+ ],
+ "job_to_pass_min": 8.6,
+ "at": "2026-12-10T22:22:20Z",
+ "findings": [],
+ "notes": [
+  "first frame: shot 0 deep-rock-galactic-season-7-launch-ghostship-season-07-narrated-trailer.mp4 starts at 0.0 s, the video at 3.02 s; its first 3.02 s are lost",
+  "length 10.7 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "render_job: audio split: not applied, audio as rendered; reason music stem not clean (leftover 7.0% > 5.0%); music_pct 18.0; leak_pct 7.0; cache {'hit': 0, 'miss': 4}; separate_secs 5.7; secs 8.1",
+  "render_job: audio split fallback: our bed (audio split not applied (music stem not clean (leftover 7.0% > 5.0%)) on a trailer track under 3 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or our bed.); bed:neon",
+  "render_job: lifeless: {\"score\": 7.6, \"still_share\": 0.086, \"longest_still\": 0.9, \"cuts_per_10s\": 2.59, \"held_under_text\": 0.0, \"secs\": 11.6, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}",
+  "estimate: headline: 23 characters on one line with a Latin name: about 22 fit; cut or rebreak (estimate; the server font check is final)"
+ ],
+ "autofixed": [
+  {
+   "where": "shot 0",
+   "rule": "auto_shots",
+   "what": "deep-rock-galactic-season-7-launch-ghostship-season-06-release-trailer.mp4 at 70.40 s for 3.8 s, focus 0.28"
+  },
+  {
+   "where": "shot 1",
+   "rule": "auto_shots",
+   "what": "deep-rock-galactic-season-7-launch-ghostship-season-06-release-trailer.mp4 at 53.43 s for 2.6 s, focus 0.265"
+  },
+  {
+   "where": "shot 2",
+   "rule": "auto_shots",
+   "what": "deep-rock-galactic-season-7-launch-ghostship-season-07-launch-trailer.mp4 at 29.62 s for 2.6 s, focus 0.498 (nothing free in deep-rock-galactic-season-7-launch-ghostship-season-06-release-trailer.mp4)"
+  },
+  {
+   "where": "shot 3",
+   "rule": "auto_shots",
+   "what": "deep-rock-galactic-season-7-launch-ghostship-season-07-launch-trailer.mp4 at 26.56 s for 3.0 s, focus 0.498 (nothing free in deep-rock-galactic-season-7-launch-ghostship-season-06-release-trailer.mp4)"
+  },
+  {
+   "where": "shot 0",
+   "rule": "subject_drift",
+   "what": "focus [[0.0, 0.28]] to 0.5: the subject stays inside the window",
+   "before": [
+    "deep-rock-galactic-season-7-launch-ghostship-season-06-release-trailer.mp4",
+    70.4,
+    3.8,
+    [
+     [
+      0.0,
+      0.28
+     ]
+    ]
+   ],
+   "after": [
+    "deep-rock-galactic-season-7-launch-ghostship-season-06-release-trailer.mp4",
+    70.4,
+    3.8,
+    0.5
+   ]
+  }
+ ],
+ "job_sha": "2f7b67f9f83cffb92b73965ec896a10fb5a706f4",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 1.78,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/deep-rock-galactic-season-7-launch-ghostship-look-1.jpg",
+  "cards/2026-12/deep-rock-galactic-season-7-launch-ghostship-look-2.jpg",
+  "cards/2026-12/deep-rock-galactic-season-7-launch-ghostship-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:neon (trailer sound refused: music stem not clean (leftover 7.0% > 5.0%))",
+ "shot_read": {
+  "secs": 134.4,
+  "files": {
+   "deep-rock-galactic-season-7-launch-ghostship-season-06-release-trailer.mp4": {
+    "secs": 37.6,
+    "cached": false,
+    "stages": {
+     "decode": 17.3,
+     "autofocus": 31.9,
+     "ocr": 31.9,
+     "smear": 37.3,
+     "scenes": 37.5
+    },
+    "incomplete": null
+   },
+   "deep-rock-galactic-season-7-launch-ghostship-season-07-narrated-trailer.mp4": {
+    "secs": 56.4,
+    "cached": false,
+    "stages": {
+     "decode": 24.9,
+     "autofocus": 43.4,
+     "ocr": 43.4,
+     "smear": 56.1,
+     "scenes": 56.4
+    },
+    "incomplete": null
+   },
+   "deep-rock-galactic-season-7-launch-ghostship-season-07-launch-trailer.mp4": {
+    "secs": 40.0,
+    "cached": false,
+    "stages": {
+     "decode": 19.0,
+     "autofocus": 34.3,
+     "ocr": 34.3,
+     "smear": 39.8,
+     "scenes": 40.0
+    },
+    "incomplete": null
+   }
+  }
+ },
+ "job_path": "jobs/done/deep-rock-galactic-season-7-launch-ghostship.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.18,
+  "fetch": 0.91,
+  "shots": 1.68,
+  "checks": 3.14,
+  "render": 1.71,
+  "after": 0.43,
+  "job": 7.88
+ },
+ "job_after_autofix": {
+  "name": "deep-rock-galactic-season-7-launch-ghostship",
+  "story": "2026-12-10-deep-rock-galactic-season-7-launch-ghostship",
+  "footage_source": "steam:548430",
+  "kind_news": "update",
+  "story_class": "trailer",
+  "story_class_why": "kind update",
+  "skin_why": "genre co-op: its kit is not built yet (skins.KITS scifi, fantasy)",
+  "built_by": "server-slip",
+  "render_lane": "server",
+  "out": "cards/2026-12/deep-rock-galactic-season-7-launch-ghostship-reel-v1.mp4",
+  "split_fallback": "ladder",
+  "footage": [
+   {
+    "file": "deep-rock-galactic-season-7-launch-ghostship-season-07-narrated-trailer.mp4",
+    "steam": 548430,
+    "trailer": "Season 07 - Narrated Trailer",
+    "start": 0,
+    "seconds": 120,
+    "trailer_id": "548430"
+   },
+   {
+    "file": "deep-rock-galactic-season-7-launch-ghostship-season-07-launch-trailer.mp4",
+    "steam": 548430,
+    "trailer": "Season 07 - Launch Trailer",
+    "start": 0,
+    "seconds": 120,
+    "trailer_id": "548430"
+   },
+   {
+    "file": "deep-rock-galactic-season-7-launch-ghostship-season-06-release-trailer.mp4",
+    "steam": 548430,
+    "trailer": "Season 06 - Release Trailer",
+    "start": 0,
+    "seconds": 120,
+    "trailer_id": "548430"
+   }
+  ],
+  "shots": [
+   [
+    "deep-rock-galactic-season-7-launch-ghostship-season-06-release-trailer.mp4",
+    70.4,
+    3.8,
+    0.5
+   ],
+   [
+    "deep-rock-galactic-season-7-launch-ghostship-season-06-release-trailer.mp4",
+    53.43,
+    2.56,
+    [
+     [
+      0.0,
+      0.265
+     ]
+    ]
+   ],
+   [
+    "deep-rock-galactic-season-7-launch-ghostship-season-07-launch-trailer.mp4",
+    29.62,
+    2.56,
+    [
+     [
+      0.0,
+      0.498
+     ]
+    ]
+   ],
+   [
+    "deep-rock-galactic-season-7-launch-ghostship-season-07-launch-trailer.mp4",
+    26.56,
+    3.0,
+    [
+     [
+      0.0,
+      0.498
+     ]
+    ]
+   ]
+  ],
+  "lines": [
+   [
+    1,
+    2,
+    [
+     [
+      "ويأتي الموسم الجديد بمحتوى\nإضافي للعبة التعاونية",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    3,
+    "المصدر: العرض الرسمي للموسم · اللقطات: Ghost Ship Games",
+    {
+     "size": 34,
+     "band": true
+    }
+   ]
+  ],
+  "spoken": "نُشر العرض الرسمي لإطلاق الموسم السابع من لعبة Deep Rock Galactic. ويأتي الموسم الجديد بمحتوى إضافي للعبة التعاونية.",
+  "headline": "انطلق الموسم 7 في\nلعبة Deep Rock Galactic",
+  "label": "رسمي",
+  "game": "Deep Rock Galactic",
+  "game_short": "Deep Rock Galactic",
+  "game_key": "deep rock galactic",
+  "genre": [
+   "co-op",
+   "shooter"
+  ],
+  "texts": {
+   "instagram": "رسمي: انطلق الموسم 7 في Deep Rock Galactic\n\nنُشر العرض الرسمي لإطلاق الموسم السابع من اللعبة التعاونية.\n\nاللقطات من اللعبة الأساسية.\n\nالمصدر: العرض الرسمي.\n\n#ألعاب #أخبار_الألعاب #DeepRockGalactic #GhostShip",
+   "x": "رسمي: انطلق الموسم 7 في Deep Rock Galactic. المصدر: العرض الرسمي للموسم.",
+   "threads": "رسمي: انطلق الموسم 7 في Deep Rock Galactic.\n\nنُشر العرض الرسمي لإطلاق الموسم الجديد.\n\nالمصدر: العرض الرسمي"
+  },
+  "source": "العرض الرسمي للموسم، ولقطات من غوست شيب (Ghost Ship Games)",
+  "date": "10 Dec 2026",
+  "theme": "spectacle",
+  "style": "lines",
+  "template": "trailer",
+  "skin": "house",
+  "cut": false,
+  "track": [
+   "deep-rock-galactic-season-7-launch-ghostship-season-06-release-trailer.mp4",
+   70.4
+  ],
+  "track_from_first_shot": true,
+  "angle": {
+   "why_now": "Official season 7 launch trailer published today.",
+   "what_it_means_here": "Co-op fans get a new season."
+  },
+  "decision_log": {
+   "source": "server slip build (adv-20261117-server-news-line-editor-model Phase 1)",
+   "template": "trailer: kind update",
+   "skin": "house: genre co-op: its kit is not built yet (skins.KITS scifi, fantasy)",
+   "footage": "deep-rock-galactic-season-7-launch-ghostship-season-07-narrated-trailer.mp4 from the resolver (steam:548430)",
+   "shots": "server-picked clean stretches in source order (autoshots)",
+   "music": "the trailer's own sound from the first shot (sound ladder: split, music only, franchise theme, our bed)"
+  },
+  "reel_check": {
+   "source read and first report noted": "yes: IGN Videos: Deep Rock Galactic - Official Season 7 Launch Trailer, 10 Dec 2026 21:22Z (https://www.ign.com/videos/deep-rock-galactic-official-season-7-launch-trailer); first report: IGN Videos 10 Dec 2026 21:22Z",
+   "not already posted (ledger find)": "yes: ledger.py find recorded in the story file at build",
+   "angle before lines": "yes: angle in the slip",
+   "one spoken paragraph, lines cut from it in order": "yes: slip.beats() keeps every word in order; the text check confirms it",
+   "names match names-ar": "yes: slip.name_flags() run; flags listed on the result for the editor",
+   "release verbs and house rules": "yes: slip.problems() (Arabic first, no em dash, Western digits, hashtags only on Instagram)",
+   "footage first, official": "yes: steam 548430 from the resolver, decode clean",
+   "credit on every clip": "yes: one credit over every shot",
+   "sound": "yes: trailer sound from the first shot, split per shot on the server",
+   "picture matches the lines": "n/a: shots are picked by the server; the editor reviews the look frames at the ticket"
+  },
+  "opener_hook": "انطلق الموسم 7 في\nDeep Rock Galactic",
+  "hook_short": "الموسم 7 في Deep Rock Galactic",
+  "game_aliases": [
+   "Deep Rock Galactic"
+  ],
+  "platforms": [
+   "PC",
+   "Xbox",
+   "PlayStation"
+  ],
+  "opener": {
+   "auto": true
+  },
+  "layout": "showcase",
+  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+  "showcase_bg": "flat",
+  "showcase_rows": 3,
+  "showcase_fit": "full",
+  "story_blocks": true,
+  "head_size": 76,
+  "jingle": "neon",
+  "sound": "neon",
+  "freshness": {
+   "assets": [
+    {
+     "file": "deep-rock-galactic-season-7-launch-ghostship-season-07-narrated-trailer.mp4",
+     "kind": "video",
+     "date": "2026-11-26",
+     "how": "steam upload stamp"
+    },
+    {
+     "file": "deep-rock-galactic-season-7-launch-ghostship-season-07-launch-trailer.mp4",
+     "kind": "video",
+     "date": "2026-12-03",
+     "how": "steam upload stamp"
+    },
+    {
+     "file": "deep-rock-galactic-season-7-launch-ghostship-season-06-release-trailer.mp4",
+     "kind": "video",
+     "date": "2030-08-13",
+     "how": "steam upload stamp"
+    }
+   ],
+   "latest_release": "2020-05-13",
+   "actions": [],
+   "secs": 0.5
+  }
+ }
+}
