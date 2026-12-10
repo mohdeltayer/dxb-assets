@@ -1,10 +1,33 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-10T13:05:15Z",
- "seq": 1533,
+ "generated_at": "2026-12-10T13:25:05Z",
+ "seq": 1534,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 38535,
+   "source": "PlayStation (YouTube)",
+   "source_kind": "youtube",
+   "title": "Winter Resort Simulator 3 - Launch Trailer | PS5 Games",
+   "url": "https://www.youtube.com/watch?v=k5u9SbOF1H0",
+   "published": "2026-12-10T13:00Z",
+   "first_seen": "2026-12-10T13:25:04Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i4.ytimg.com/vi/k5u9SbOF1H0/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=k5u9SbOF1H0"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1534
+  }
+ ],
+ "recent": [
   {
    "id": 38534,
    "source": "PlayStation Blog",
@@ -41,9 +64,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1533
-  }
- ],
- "recent": [
+  },
   {
    "id": 38427,
    "source": "PlayStation (YouTube)",
@@ -888,7 +909,7 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-10T13:05:14Z",
+  "last_poll_at": "2026-12-10T13:25:04Z",
   "sources_enabled": 112,
   "sources_ok": 111,
   "sources_failing": 0,
