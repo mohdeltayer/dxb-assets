@@ -1,0 +1,545 @@
+{
+ "name": "dead-by-daylight-scooby-doo-collection-insider-gaming",
+ "out": "cards/2026-12/dead-by-daylight-scooby-doo-collection-insider-gaming-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "game footage",
+   "detail": "no official footage found for Scooby-Doo, Auric Cells: those blocks keep the story's footage"
+  },
+  {
+   "stage": "reading",
+   "detail": "lines too fast to read; add related footage or move the line:\n  \"وكان الإعلان عن المجموعة قد جاء في…\" 5.3s of 5.5s"
+  },
+  {
+   "stage": "credit",
+   "detail": "credit ladder step 6 (two lines): «العرض الرسمي وموقع Insider Gaming‏  ·  ‏10 ديسمبر 2026» -> «المصدر: العرض الرسمي / وموقع Insider Gaming · 10 ديسمبر 2026» at 40 px"
+  },
+  {
+   "stage": "lifeless",
+   "detail": "lifeless score 41.1 (still_share 0.327, longest still 3.4 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 9,
+   "step": "a",
+   "why": "dead-by-daylight-scooby-doo-collection-insider-gaming-ign.mp4 at 33.95 s for 2.2 s: no clean stretch read, evenly spaced crop"
+  },
+  {
+   "kind": "picture",
+   "slot": "reel",
+   "step": "a",
+   "why": "fill, not band: the shot scan found no clean stretch for 1 slot(s), but the source fills 9:16 at up to 2x; crop kept"
+  },
+  {
+   "kind": "picture",
+   "slot": 9,
+   "step": "a",
+   "why": "dead-by-daylight-scooby-doo-collection-insider-gaming-ign.mp4 at 50.54 s: moved off a repeated moment (respread)"
+  },
+  {
+   "kind": "picture",
+   "slot": 0,
+   "step": "frames",
+   "why": "moved to dead-by-daylight-scooby-doo-collection-insider-gaming-ign.mp4 at 35.46 s (source text: GHT ECTION ECTION [text])"
+  },
+  {
+   "kind": "picture",
+   "slot": 9,
+   "step": "frames",
+   "why": "moved to dead-by-daylight-scooby-doo-collection-insider-gaming-ign.mp4 at 41.11 s (soft or blurred (3.6))"
+  }
+ ],
+ "job_to_pass_min": 8.7,
+ "at": "2026-12-10T18:51:52Z",
+ "findings": [],
+ "notes": [
+  "length 20.5 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "source quality: dead-by-daylight-scooby-doo-collection-insider-gaming-ign.mp4: low bitrate 2.7 Mbps (floor 5.0 Mbps for 1920x1080 at 30 fps) (lowbit)",
+  "render_job: audio split: applied; music_pct 73.3; leak_pct 0.3; cache {'hit': 0, 'miss': 2}; separate_secs 8.8; secs 13.6",
+  "render_job: lifeless: {\"score\": 41.1, \"still_share\": 0.327, \"longest_still\": 3.4, \"cuts_per_10s\": 0.47, \"held_under_text\": 0.0, \"secs\": 21.4, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}"
+ ],
+ "autofixed": [
+  {
+   "where": "shot 0",
+   "rule": "auto_shots",
+   "what": "dead-by-daylight-scooby-doo-collection-insider-gaming-ign.mp4 at 7.70 s for 3.8 s, focus 0.588"
+  },
+  {
+   "where": "shot 1",
+   "rule": "auto_shots",
+   "what": "dead-by-daylight-scooby-doo-collection-insider-gaming-ign.mp4 at 11.50 s for 2.2 s, focus 0.588"
+  },
+  {
+   "where": "shot 2",
+   "rule": "auto_shots",
+   "what": "dead-by-daylight-scooby-doo-collection-insider-gaming-ign.mp4 at 17.90 s for 2.2 s, focus 0.27"
+  },
+  {
+   "where": "shot 3",
+   "rule": "auto_shots",
+   "what": "dead-by-daylight-scooby-doo-collection-insider-gaming-ign.mp4 at 28.93 s for 2.2 s, focus 0.555"
+  },
+  {
+   "where": "shot 4",
+   "rule": "auto_shots",
+   "what": "dead-by-daylight-scooby-doo-collection-insider-gaming-ign.mp4 at 31.13 s for 2.6 s, focus 0.555"
+  },
+  {
+   "where": "shot 5",
+   "rule": "auto_shots",
+   "what": "dead-by-daylight-scooby-doo-collection-insider-gaming-ign.mp4 at 23.07 s for 2.6 s, focus 0.015"
+  },
+  {
+   "where": "shot 6",
+   "rule": "auto_shots",
+   "what": "dead-by-daylight-scooby-doo-collection-insider-gaming-ign.mp4 at 15.70 s for 2.2 s, focus 0.954"
+  },
+  {
+   "where": "shot 7",
+   "rule": "auto_shots",
+   "what": "dead-by-daylight-scooby-doo-collection-insider-gaming-ign.mp4 at 20.73 s for 2.1 s, focus 0.323 (shortened from 2.2 s: no free clean stretch that long)"
+  },
+  {
+   "where": "shot 8",
+   "rule": "auto_shots",
+   "what": "dead-by-daylight-scooby-doo-collection-insider-gaming-ign.mp4 at 25.63 s for 2.0 s, focus 0.552 (shortened from 2.2 s: no free clean stretch that long)"
+  },
+  {
+   "where": "shot 4",
+   "rule": "shot_timing",
+   "what": "moved from 31.13 to 30.63 s, the nearest clean start of the same 2.56 s",
+   "before": [
+    "dead-by-daylight-scooby-doo-collection-insider-gaming-ign.mp4",
+    31.13,
+    2.56,
+    [
+     [
+      0.0,
+      0.555
+     ]
+    ]
+   ],
+   "after": [
+    "dead-by-daylight-scooby-doo-collection-insider-gaming-ign.mp4",
+    30.63,
+    2.56,
+    [
+     [
+      0.0,
+      0.555
+     ]
+    ]
+   ]
+  },
+  {
+   "where": "shot 9",
+   "rule": "shot_timing",
+   "what": "moved from 33.95 to 30.70 s, the nearest clean start of the same 2.20 s",
+   "before": [
+    "dead-by-daylight-scooby-doo-collection-insider-gaming-ign.mp4",
+    33.95,
+    2.2,
+    [
+     [
+      0.0,
+      0.537
+     ]
+    ]
+   ],
+   "after": [
+    "dead-by-daylight-scooby-doo-collection-insider-gaming-ign.mp4",
+    30.7,
+    2.2,
+    [
+     [
+      0.0,
+      0.537
+     ]
+    ]
+   ]
+  },
+  {
+   "where": "shot 2",
+   "rule": "subject_drift",
+   "what": "focus [[0.0, 0.27]] to 0.66: the subject stays inside the window",
+   "before": [
+    "dead-by-daylight-scooby-doo-collection-insider-gaming-ign.mp4",
+    17.9,
+    2.2,
+    [
+     [
+      0.0,
+      0.27
+     ]
+    ]
+   ],
+   "after": [
+    "dead-by-daylight-scooby-doo-collection-insider-gaming-ign.mp4",
+    17.9,
+    2.2,
+    0.66
+   ]
+  },
+  {
+   "where": "shot 6",
+   "rule": "subject_drift",
+   "what": "moved from 15.70 to 14.70 s, the nearest stretch of the same source with the subject inside",
+   "before": [
+    "dead-by-daylight-scooby-doo-collection-insider-gaming-ign.mp4",
+    15.7,
+    2.2,
+    [
+     [
+      0.0,
+      0.954
+     ]
+    ]
+   ],
+   "after": [
+    "dead-by-daylight-scooby-doo-collection-insider-gaming-ign.mp4",
+    14.7,
+    2.2,
+    [
+     [
+      0.0,
+      0.954
+     ]
+    ]
+   ]
+  }
+ ],
+ "job_sha": "c609222ab3d075a7b94f9f08a464b3a02c790f85",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 1.97,
+  "lowbit_shots": 10
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/dead-by-daylight-scooby-doo-collection-insider-gaming-look-1.jpg",
+  "cards/2026-12/dead-by-daylight-scooby-doo-collection-insider-gaming-look-2.jpg",
+  "cards/2026-12/dead-by-daylight-scooby-doo-collection-insider-gaming-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "trailer",
+ "shot_read": {
+  "secs": 0.4,
+  "files": {
+   "dead-by-daylight-scooby-doo-collection-insider-gaming-ign.mp4": {
+    "secs": 0.0,
+    "cached": true,
+    "stages": {
+     "decode": 7.4,
+     "autofocus": 17.9,
+     "ocr": 17.9,
+     "smear": 17.9,
+     "scenes": 18.0
+    },
+    "incomplete": null
+   }
+  }
+ },
+ "job_path": "jobs/done/dead-by-daylight-scooby-doo-collection-insider-gaming.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.2,
+  "fetch": 0.1,
+  "shots": 1.54,
+  "checks": 2.81,
+  "render": 2.38,
+  "after": 0.91,
+  "job": 7.75
+ },
+ "job_after_autofix": {
+  "name": "dead-by-daylight-scooby-doo-collection-insider-gaming",
+  "story": "2026-12-10-dead-by-daylight-scooby-doo-collection-insider-gaming",
+  "footage_source": "https://assets.ign.com/videos/mediaconvert/2026/12/10/1920/3381ab60-f17c-42ac-aded-5e85df378d7b-1796919022.mp4",
+  "kind_news": "update",
+  "story_class": "trailer",
+  "story_class_why": "kind update",
+  "skin_why": "genre horror: its kit is not built yet (skins.KITS scifi, fantasy)",
+  "built_by": "server-slip",
+  "render_lane": "server",
+  "out": "cards/2026-12/dead-by-daylight-scooby-doo-collection-insider-gaming-reel-v1.mp4",
+  "split_fallback": "ladder",
+  "footage": [
+   {
+    "file": "dead-by-daylight-scooby-doo-collection-insider-gaming-ign.mp4",
+    "url": "https://assets.ign.com/videos/mediaconvert/2026/12/10/1920/3381ab60-f17c-42ac-aded-5e85df378d7b-1796919022.mp4",
+    "referer": "https://www.ign.com/"
+   }
+  ],
+  "shots": [
+   [
+    "dead-by-daylight-scooby-doo-collection-insider-gaming-ign.mp4",
+    7.7,
+    3.8,
+    [
+     [
+      0.0,
+      0.588
+     ]
+    ]
+   ],
+   [
+    "dead-by-daylight-scooby-doo-collection-insider-gaming-ign.mp4",
+    11.5,
+    2.2,
+    [
+     [
+      0.0,
+      0.588
+     ]
+    ]
+   ],
+   [
+    "dead-by-daylight-scooby-doo-collection-insider-gaming-ign.mp4",
+    17.9,
+    2.2,
+    0.66
+   ],
+   [
+    "dead-by-daylight-scooby-doo-collection-insider-gaming-ign.mp4",
+    28.93,
+    2.2,
+    [
+     [
+      0.0,
+      0.555
+     ]
+    ]
+   ],
+   [
+    "dead-by-daylight-scooby-doo-collection-insider-gaming-ign.mp4",
+    30.63,
+    2.56,
+    [
+     [
+      0.0,
+      0.555
+     ]
+    ]
+   ],
+   [
+    "dead-by-daylight-scooby-doo-collection-insider-gaming-ign.mp4",
+    23.07,
+    2.56,
+    [
+     [
+      0.0,
+      0.015
+     ]
+    ]
+   ],
+   [
+    "dead-by-daylight-scooby-doo-collection-insider-gaming-ign.mp4",
+    14.7,
+    2.2,
+    [
+     [
+      0.0,
+      0.954
+     ]
+    ]
+   ],
+   [
+    "dead-by-daylight-scooby-doo-collection-insider-gaming-ign.mp4",
+    20.73,
+    2.07,
+    [
+     [
+      0.0,
+      0.323
+     ]
+    ]
+   ],
+   [
+    "dead-by-daylight-scooby-doo-collection-insider-gaming-ign.mp4",
+    25.63,
+    2.0,
+    [
+     [
+      0.0,
+      0.552
+     ]
+    ]
+   ],
+   [
+    "dead-by-daylight-scooby-doo-collection-insider-gaming-ign.mp4",
+    30.7,
+    2.2,
+    [
+     [
+      0.0,
+      0.537
+     ]
+    ]
+   ]
+  ],
+  "lines": [
+   [
+    1,
+    3,
+    [
+     [
+      "تضم المجموعة خمسة أزياء للناجين\nتعيد فريق Scooby-Doo كاملًا،",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    4,
+    5,
+    [
+     [
+      "وتُشترى من داخل اللعبة\nبمبلغ 1080 من Auric Cells",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    6,
+    7,
+    [
+     [
+      "وكان الإعلان\nعن المجموعة قد جاء",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    8,
+    9,
+    [
+     [
+      "في يونيو خلال بث\nالذكرى العاشرة للعبة",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    9,
+    "المصدر: العرض الرسمي وموقع Insider Gaming",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ],
+  "spoken": "وصلت مجموعة Scooby-Doo إلى لعبة Dead by Daylight. تضم المجموعة خمسة أزياء للناجين تعيد فريق Scooby-Doo كاملًا، وتُشترى من داخل اللعبة بمبلغ 1080 من Auric Cells. وكان الإعلان عن المجموعة قد جاء في يونيو خلال بث الذكرى العاشرة للعبة.",
+  "headline": "أزياء 5 من Scooby-Doo\nفي Dead by Daylight",
+  "label": "متوفر الآن",
+  "game": "Dead by Daylight",
+  "game_short": "Dead by Daylight",
+  "game_key": "dead by daylight",
+  "genre": [
+   "horror"
+  ],
+  "texts": {
+   "instagram": "مجموعة Scooby-Doo متوفرة الآن في لعبة Dead by Daylight\n\nتضم المجموعة خمسة أزياء للناجين تعيد فريق Scooby-Doo كاملًا، وتُشترى من داخل اللعبة بمبلغ 1080 من Auric Cells.\n\nكان الإعلان عن المجموعة في يونيو خلال بث الذكرى العاشرة للعبة.\n\nاللقطات من العرض الرسمي للمجموعة.\n\nالمصدر: Dead by Daylight و Insider Gaming.\n\n#ألعاب #أخبار_الألعاب #DeadByDaylight #ScoobyDoo",
+   "x": "مجموعة Scooby-Doo متوفرة الآن في لعبة Dead by Daylight: خمسة أزياء للناجين بمبلغ 1080 من Auric Cells. المصدر: Dead by Daylight و Insider Gaming.",
+   "threads": "مجموعة Scooby-Doo متوفرة الآن في لعبة Dead by Daylight.\n\nخمسة أزياء للناجين تُشترى من داخل اللعبة بمبلغ 1080 من Auric Cells.\n\nالمصدر: Dead by Daylight و Insider Gaming"
+  },
+  "source": "العرض الرسمي وموقع Insider Gaming",
+  "date": "10 Dec 2026",
+  "theme": "gold",
+  "style": "lines",
+  "template": "trailer",
+  "skin": "house",
+  "cut": false,
+  "track": [
+   "dead-by-daylight-scooby-doo-collection-insider-gaming-ign.mp4",
+   7.7
+  ],
+  "track_from_first_shot": true,
+  "angle": {
+   "why_now": "Collection released today with an official trailer.",
+   "what_it_means_here": "Five survivor skins recreate the Scooby-Doo gang; priced 1,080 Auric Cells."
+  },
+  "decision_log": {
+   "source": "server slip build (adv-20261117-server-news-line-editor-model Phase 1)",
+   "template": "trailer: kind update",
+   "skin": "house: genre horror: its kit is not built yet (skins.KITS scifi, fantasy)",
+   "footage": "dead-by-daylight-scooby-doo-collection-insider-gaming-ign.mp4 from the resolver (https://assets.ign.com/videos/mediaconvert/2026/12/10/1920/3381ab60-f17c-42ac-aded-5e85df378d7b-1796919022.mp4)",
+   "shots": "server-picked clean stretches in source order (autoshots)",
+   "music": "the trailer's own sound from the first shot (sound ladder: split, music only, franchise theme, our bed)"
+  },
+  "reel_check": {
+   "source read and first report noted": "yes: Dead by Daylight, official Scooby-Doo! Collection trailer (IGN Videos), 10 Dec 2026 (https://www.ign.com/videos/dead-by-daylight-official-scooby-doo-collection-trailer); first report: IGN official trailer 10 Dec 2026 16:10Z; Insider Gaming 17:23Z",
+   "not already posted (ledger find)": "yes: ledger.py find recorded in the story file at build",
+   "angle before lines": "yes: angle in the slip",
+   "one spoken paragraph, lines cut from it in order": "yes: slip.beats() keeps every word in order; the text check confirms it",
+   "names match names-ar": "yes: slip.name_flags() run; flags listed on the result for the editor",
+   "release verbs and house rules": "yes: slip.problems() (Arabic first, no em dash, Western digits, hashtags only on Instagram)",
+   "footage first, official": "yes: https://assets.ign.com/videos/mediaconvert/2026/12/10/1920/3381ab60-f17c-42ac-aded-5e85df378d7b-1796919022.mp4 from the resolver, decode clean",
+   "credit on every clip": "yes: one credit over every shot",
+   "sound": "yes: trailer sound from the first shot, split per shot on the server",
+   "picture matches the lines": "n/a: shots are picked by the server; the editor reviews the look frames at the ticket"
+  },
+  "opener_hook": "5 أزياء من Scooby-Doo\nفي Dead by Daylight",
+  "hook_short": "أزياء Scooby-Doo في Dead by Daylight",
+  "hook_names": [
+   "Scooby-Doo",
+   "Dead by Daylight"
+  ],
+  "rerender": {
+   "reason": "render 1 stopped: the credit wrapped to a line opening on «(عرض رسمي)»",
+   "note": "10 Dec 2026, second and last render: credit and source shortened; nothing else changed."
+  },
+  "opener": {
+   "auto": true
+  },
+  "layout": "showcase",
+  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+  "showcase_bg": "flat",
+  "showcase_rows": 3,
+  "showcase_fit": "full",
+  "story_blocks": true,
+  "head_size": 76,
+  "jingle": "launch",
+  "sound": "launch",
+  "freshness": {
+   "assets": [
+    {
+     "file": "dead-by-daylight-scooby-doo-collection-insider-gaming-ign.mp4",
+     "kind": "video",
+     "date": "2026-12-10",
+     "how": "dated url"
+    }
+   ],
+   "latest_release": null,
+   "actions": [],
+   "secs": 0.0
+  },
+  "cut_ok": [
+   [
+    "dead-by-daylight-scooby-doo-collection-insider-gaming-ign.mp4",
+    33.95,
+    "never refuse: no clean stretch read, evenly spaced fallback"
+   ]
+  ],
+  "drift_ok": [
+   [
+    "dead-by-daylight-scooby-doo-collection-insider-gaming-ign.mp4",
+    33.95,
+    "never refuse: no clean stretch read, evenly spaced fallback"
+   ]
+  ]
+ }
+}
