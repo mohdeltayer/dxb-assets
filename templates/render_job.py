@@ -1389,6 +1389,9 @@ def games_named(job):
         clause = re.split(r'[،,.؛:]', sp[:m.start()])[-1]   # characters, not games (9 Dec 2026: «شخصيات مثل SpongeBob
         if re.search(r'(شخصي|بطل|البطلة|الممثل|المغني|الفريق)', clause):   # و Garfield» pulled in a Garfield Kart trailer)
             continue
+        near = clause[-40:] + ' ' + re.split(r'[،,.؛]', sp[m.end():])[0][:60]   # 10 Dec 2026: «فوز Orion بمسابقة»
+        if re.search(r'(شخصي|بطل|حامٍ|حام |اللاعب|لاعب |فوز|ينضم|سينضم|انضم|المخرج|المدير|يُدعى|يدعى)', near):
+            continue                            # and «سينضم فيه Dracula إلى الشخصيات» pulled in two other games' trailers
         out.append(n)
     return out
 
