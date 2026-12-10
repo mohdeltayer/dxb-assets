@@ -111,8 +111,8 @@ def round_mark(size):
 
 def watermark_layer(W):
     """The watermark block (RGBA, text and mark at full strength; opacity applied when it is laid down)."""
-    size = max(30, round(W * 0.040))
-    fn, fh = font('Bold', size * 0.52), font('Medium', size * 0.34)
+    size = max(44, round(W * 0.040))          # 44 px floor: the handle stays readable on a 600 px capsule
+    fn, fh = font('Bold', size * 0.52), font('Medium', size * 0.36)
     probe = ImageDraw.Draw(Image.new('RGB', (10, 10)))
     tw = max(probe.textlength(NAME, font=fn, **AR), probe.textlength(HANDLE, font=fh))
     gap = round(size * 0.28)
@@ -214,7 +214,10 @@ def lay_watermark(im, layer, pos):
     x, y = pos
     m = round(bh * 0.9)
     fade = Image.new('L', (bw + 2 * m, bh + 2 * m), 0)
-    ImageDraw.Draw(fade).rounded_rectangle((m * 0.55, m * 0.55, bw + m * 1.45, bh + m * 1.45), radius=m, fill=120)
+    from PIL import ImageStat
+    lum = ImageStat.Stat(im.convert('L').crop((max(0, x), max(0, y), min(im.width, x + bw), min(im.height, y + bh)))).mean[0]
+    depth = int(min(190, max(120, 120 + (lum - 100) * 0.7)))     # a darker fade on bright ground, same softness
+    ImageDraw.Draw(fade).rounded_rectangle((m * 0.55, m * 0.55, bw + m * 1.45, bh + m * 1.45), radius=m, fill=depth)
     fade = fade.filter(ImageFilter.GaussianBlur(m * 0.45))
     base = im.convert('RGBA')
     dark = Image.new('RGBA', fade.size, (8, 8, 20, 0))
