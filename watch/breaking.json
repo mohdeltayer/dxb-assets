@@ -1,10 +1,32 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-10T16:52:10Z",
- "seq": 1544,
+ "generated_at": "2026-12-10T17:20:15Z",
+ "seq": 1545,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 38851,
+   "source": "PlayStation (YouTube)",
+   "source_kind": "youtube",
+   "title": "Halver - Launch Trailer | PS5 & PS4 Games",
+   "url": "https://www.youtube.com/watch?v=BRjaPm_MSh8",
+   "published": "2026-12-10T17:00Z",
+   "first_seen": "2026-12-10T17:20:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i3.ytimg.com/vi/BRjaPm_MSh8/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=BRjaPm_MSh8"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1545
+  }
+ ],
  "recent": [
   {
    "id": 38778,
@@ -834,65 +856,11 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1493
-  },
-  {
-   "id": 37189,
-   "source": "Marvel Entertainment (YouTube)",
-   "source_kind": "youtube",
-   "title": "Sam Wilson never gives up.",
-   "url": "https://www.youtube.com/shorts/43neutYXbkA",
-   "published": "2026-12-09T17:00Z",
-   "first_seen": "2026-12-09T17:20:05Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i1.ytimg.com/vi/43neutYXbkA/hqdefault.jpg"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1492
-  },
-  {
-   "id": 37115,
-   "source": "Xbox Wire",
-   "source_kind": "official",
-   "title": "From Children’s Book to Horror Game: The Story of Don’t Fret",
-   "url": "https://news.xbox.com/en-us/2026/12/09/dont-fret-childrens-story-to-horror/",
-   "published": "2026-12-09T17:00Z",
-   "first_seen": "2026-12-09T17:00:14Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Cooridoor-94e9c9e72f29b4dfda6c.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/2-Grab-eb22f171977d5ba39b43.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/3-Organist-bd11f8e1a6dfc0f7efe1.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/4-Courtyard-c7ee2caa113070a14195.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/5-FretMirror-8418238749850ea81f27.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://store-images.s-microsoft.com/image/apps.28019.14014249326560006.c3d6cf58-cd26-4a4b-9422-841275d82386.9c2a0743-eeea-4548-821c-ef6265107eef?w=400&h=600"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1491
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-10T16:50:14Z",
+  "last_poll_at": "2026-12-10T17:20:14Z",
   "sources_enabled": 112,
   "sources_ok": 112,
   "sources_failing": 0,
