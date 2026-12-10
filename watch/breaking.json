@@ -1,10 +1,23 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-10T18:52:06Z",
- "seq": 1549,
+ "generated_at": "2026-12-10T19:00:18Z",
+ "seq": 1550,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 38964,
+   "source": "Xbox Wire",
+   "source_kind": "official",
+   "title": "Return to Arrakis with Microsoft Flight Simulator 2024 Dune Ornithopter Expansion",
+   "url": "https://news.xbox.com/en-us/2026/12/10/return-to-arrakis-with-microsoft-flight-simulator-2024-dune-ornithopter-expansion/",
+   "published": "2026-12-10T19:00Z",
+   "first_seen": "2026-12-10T19:00:14Z",
+   "media": [],
+   "breaking_source": true,
+   "breaking_seq": 1550
+  }
+ ],
  "recent": [
   {
    "id": 38892,
@@ -830,9 +843,9 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-10T18:50:14Z",
+  "last_poll_at": "2026-12-10T19:00:14Z",
   "sources_enabled": 112,
-  "sources_ok": 112,
+  "sources_ok": 111,
   "sources_failing": 0,
   "failed": []
  }
