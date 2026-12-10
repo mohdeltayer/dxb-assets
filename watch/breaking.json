@@ -1,10 +1,11 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-10T19:00:18Z",
- "seq": 1550,
+ "generated_at": "2026-12-10T19:52:11Z",
+ "seq": 1551,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [
+ "items": [],
+ "recent": [
   {
    "id": 38964,
    "source": "Xbox Wire",
@@ -16,9 +17,7 @@
    "media": [],
    "breaking_source": true,
    "breaking_seq": 1550
-  }
- ],
- "recent": [
+  },
   {
    "id": 38892,
    "source": "Marvel Entertainment (YouTube)",
@@ -713,139 +712,13 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1502
-  },
-  {
-   "id": 37405,
-   "source": "Xbox (YouTube)",
-   "source_kind": "youtube",
-   "title": "Demi and the Fractured Dream | Release Date Trailer",
-   "url": "https://www.youtube.com/watch?v=Fe039fXIueY",
-   "published": "2026-12-09T19:00Z",
-   "first_seen": "2026-12-09T19:25:08Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i3.ytimg.com/vi/Fe039fXIueY/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=Fe039fXIueY"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1500
-  },
-  {
-   "id": 37404,
-   "source": "Xbox (YouTube)",
-   "source_kind": "youtube",
-   "title": "Twin Peaks The Game Reveal Trailer",
-   "url": "https://www.youtube.com/watch?v=7lKKQPMHpWQ",
-   "published": "2026-12-09T19:00Z",
-   "first_seen": "2026-12-09T19:25:08Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i4.ytimg.com/vi/7lKKQPMHpWQ/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=7lKKQPMHpWQ"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1500
-  },
-  {
-   "id": 37403,
-   "source": "PlayStation (YouTube)",
-   "source_kind": "youtube",
-   "title": "Demi and the Fractured Dream - Release Date Trailer | PS5 Games",
-   "url": "https://www.youtube.com/watch?v=0vrnQ-QZ1pY",
-   "published": "2026-12-09T19:00Z",
-   "first_seen": "2026-12-09T19:25:08Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i1.ytimg.com/vi/0vrnQ-QZ1pY/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=0vrnQ-QZ1pY"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1500
-  },
-  {
-   "id": 37402,
-   "source": "PlayStation (YouTube)",
-   "source_kind": "youtube",
-   "title": "Mr. Records - Release Date Trailer | PS5 Games",
-   "url": "https://www.youtube.com/watch?v=bJIssLMt1LQ",
-   "published": "2026-12-09T19:00Z",
-   "first_seen": "2026-12-09T19:25:08Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i3.ytimg.com/vi/bJIssLMt1LQ/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=bJIssLMt1LQ"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1500
-  },
-  {
-   "id": 37392,
-   "source": "Marvel Entertainment (YouTube)",
-   "source_kind": "youtube",
-   "title": "Kevin Feige on The Avengers Entering the National Film Registry",
-   "url": "https://www.youtube.com/watch?v=i_LZFNPTdd8",
-   "published": "2026-12-09T19:00Z",
-   "first_seen": "2026-12-09T19:20:05Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i2.ytimg.com/vi/i_LZFNPTdd8/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=i_LZFNPTdd8"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1499
-  },
-  {
-   "id": 37391,
-   "source": "Nintendo of America (YouTube)",
-   "source_kind": "youtube",
-   "title": "MR. RECORDS – Release Date Trailer – Nintendo Switch 2",
-   "url": "https://www.youtube.com/watch?v=3o6F8MXL_k8",
-   "published": "2026-12-09T19:00Z",
-   "first_seen": "2026-12-09T19:15:15Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i4.ytimg.com/vi/3o6F8MXL_k8/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=3o6F8MXL_k8"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1498
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-10T19:00:14Z",
+  "last_poll_at": "2026-12-10T19:50:14Z",
   "sources_enabled": 112,
-  "sources_ok": 111,
+  "sources_ok": 112,
   "sources_failing": 0,
   "failed": []
  }
