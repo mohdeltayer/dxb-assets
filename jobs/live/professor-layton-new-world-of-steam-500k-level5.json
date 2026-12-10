@@ -93,7 +93,7 @@
    3,
    [
     [
-     "وصدرت اللعبة في 9 ديسمبر",
+     "وصدرت اللعبة",
      {
       "size": 54
      }
@@ -136,8 +136,8 @@
    }
   ]
  ],
- "spoken": "أعلنت ليفل LEVEL-5 أن مبيعات لعبة Professor Layton and the New World of Steam تجاوزت 500 ألف نسخة في يوم الإصدار الأول. وصدرت اللعبة في 9 ديسمبر على PS5 و Switch 2 و Switch والحاسوب عبر Steam. وهي جزء جديد من سلسلة باعت أكثر من 20 مليون نسخة حول العالم.",
- "headline": "لعبة Professor Layton يتخطى\nألف 500 نسخة في يوم",
+ "spoken": "أعلنت ليفل فايف (LEVEL-5) أن مبيعات لعبة Professor Layton and the New World of Steam تجاوزت 500 ألف نسخة حول العالم في يوم إصدارها. وصدرت اللعبة على PS5 و Switch 2 و Switch والحاسوب عبر Steam. وهي جزء جديد من سلسلة باعت أكثر من 20 مليون نسخة حول العالم.",
+ "headline": "بيعت 500 ألف نسخة في يوم\nمن Professor Layton",
  "label": "رسمي",
  "game": "Professor Layton and the New World of Steam",
  "game_short": "Professor Layton",
@@ -147,9 +147,9 @@
   "adventure"
  ],
  "texts": {
-  "instagram": "رسمي: Professor Layton and the New World of Steam يتخطى 500 ألف نسخة في يوم الإصدار\n\nأعلنت ليفل فايف (LEVEL-5) أن مبيعات اللعبة تجاوزت 500 ألف نسخة في يومها الأول.\n\nصدرت اللعبة في 9 ديسمبر على PS5 وSwitch 2 وSwitch والحاسوب عبر Steam، وهي جزء جديد من سلسلة باعت أكثر من 20 مليون نسخة.\n\nاللقطات من العرض الرسمي للعبة.\n\nالمصدر: ليفل فايف (LEVEL-5)، عبر Gematsu.\n\n#ألعاب #أخبار_الألعاب #ProfessorLayton #LEVEL5",
+  "instagram": "رسمي: Professor Layton and the New World of Steam تتخطى 500 ألف نسخة في يوم الإصدار\n\nأعلنت ليفل فايف (LEVEL-5) أن مبيعات اللعبة تجاوزت 500 ألف نسخة حول العالم في يومها الأول.\n\nصدرت اللعبة هذا الأسبوع على PS5 وSwitch 2 وSwitch والحاسوب عبر Steam، وهي جزء جديد من سلسلة باعت أكثر من 20 مليون نسخة.\n\nاللقطات من العرض الرسمي للعبة.\n\nالمصدر: ليفل فايف (LEVEL-5)، عبر Gematsu.\n\n#ألعاب #أخبار_الألعاب #ProfessorLayton #LEVEL5",
   "x": "رسمي: تجاوزت مبيعات Professor Layton and the New World of Steam 500 ألف نسخة في يوم الإصدار الأول. المصدر: ليفل فايف عبر Gematsu.",
-  "threads": "رسمي: Professor Layton and the New World of Steam يتخطى 500 ألف نسخة في يومه الأول.\n\nالسلسلة باعت أكثر من 20 مليون نسخة.\n\nالمصدر: ليفل فايف (LEVEL-5)"
+  "threads": "رسمي: Professor Layton and the New World of Steam تتخطى 500 ألف نسخة في يومها الأول.\n\nالسلسلة باعت أكثر من 20 مليون نسخة.\n\nالمصدر: ليفل فايف (LEVEL-5)"
  },
  "source": "ليفل فايف (LEVEL-5)، عبر Gematsu، ولقطات من LEVEL-5",
  "date": "10 Dec 2026",
@@ -187,8 +187,8 @@
   "sound": "yes: trailer sound from the first shot, split per shot on the server",
   "picture matches the lines": "n/a: shots are picked by the server; the editor reviews the look frames at the ticket"
  },
- "opener_hook": "500 ألف نسخة في يوم\nلـ Professor Layton",
- "hook_short": "500 ألف نسخة لـ Layton",
+ "opener_hook": "بيعت 500 ألف نسخة في يوم\nمن Professor Layton",
+ "hook_short": "بيعت 500 ألف نسخة من Layton",
  "hook_names": [
   "Layton"
  ],
@@ -202,7 +202,7 @@
   {
    "file": "professor-layton-new-world-of-steam-500k-level5-gfx-figure.png",
    "kind": "fact",
-   "value": "500",
+   "value": "500 ألف",
    "label": "المبيعات",
    "note": "نسخة"
   }
@@ -245,5 +245,9 @@
   "latest_release": "2026-12-09",
   "actions": [],
   "secs": 0.9
+ },
+ "rerender": {
+  "reason": "wrong figure and date on screen",
+  "note": "headline flipped to «ألف 500» by the Latin-first autofix on a digit-first line; card read 500 copies; release date 9 Dec (LEVEL-5 says 10 Dec). Second render, last allowed."
  }
 }
