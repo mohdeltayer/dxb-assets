@@ -1,10 +1,33 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-10T17:20:15Z",
- "seq": 1545,
+ "generated_at": "2026-12-10T17:25:08Z",
+ "seq": 1546,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 38852,
+   "source": "PlayStation (YouTube)",
+   "source_kind": "youtube",
+   "title": "Boxing Underdog - Launch Trailer | PS VR2 Games",
+   "url": "https://www.youtube.com/watch?v=9rbUJX_nTLI",
+   "published": "2026-12-10T17:15Z",
+   "first_seen": "2026-12-10T17:25:04Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i2.ytimg.com/vi/9rbUJX_nTLI/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=9rbUJX_nTLI"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1546
+  }
+ ],
+ "recent": [
   {
    "id": 38851,
    "source": "PlayStation (YouTube)",
@@ -25,9 +48,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1545
-  }
- ],
- "recent": [
+  },
   {
    "id": 38778,
    "source": "Xbox (YouTube)",
@@ -860,7 +881,7 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-10T17:20:14Z",
+  "last_poll_at": "2026-12-10T17:25:04Z",
   "sources_enabled": 112,
   "sources_ok": 112,
   "sources_failing": 0,
