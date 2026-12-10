@@ -26,6 +26,8 @@ import flex  # noqa: E402
 
 # Japanese title as Famitsu prints it -> English title as the publisher uses it.
 TITLES = {
+    'ドラゴンクエストモンスターズ4 枯れ木の国のビアンカ・フローラ': 'Dragon Quest Monsters: The Withered World',   # Square Enix (10 Dec 2026)
+    'モンスターハンターワイルズ デラックスエディション': 'Monster Hunter Wilds Deluxe Edition',   # Capcom (10 Dec 2026)
     '楽園追放 -The Stellar Angel-': 'Expelled from Paradise -The Stellar Angel-',   # Toei Animation; Nintendo US store (3 Dec 2026)
     'グランド・セフト・オートVI': 'Grand Theft Auto VI',          # Rockstar Games (26 Nov 2026)
     # Konami sells Momotaro Dentetsu 2 in Japan only and gives it no English title: romanised (26 Nov 2026)
