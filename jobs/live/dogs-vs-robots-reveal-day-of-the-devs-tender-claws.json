@@ -17,32 +17,11 @@
    "trailer": "Announcement Trailer",
    "start": 0,
    "seconds": 120,
-   "trailer_id": "5493330"
-  },
-  {
-   "file": "dogs-vs-robots-reveal-day-of-the-devs-tender-claws-newart-0.jpg",
-   "note": "official still of the new content, from https://gameinformer.com/day-of-the-devs/2026/12/09/every-indie-shown-at-day-of-the-devs-the-game-awards-edition-2026",
-   "url": "https://static.gameinformer.com/sites/default/files/styles/og_image/public/2026/12/08/609215f4/DOTD26_TGAs_Key%20Art.png.webp"
-  },
-  {
-   "file": "dogs-vs-robots-reveal-day-of-the-devs-tender-claws-newart-1.jpg",
-   "note": "official still of the new content, from https://gameinformer.com/day-of-the-devs/2026/12/09/every-indie-shown-at-day-of-the-devs-the-game-awards-edition-2026",
-   "url": "https://gameinformer.com/sites/default/files/imagefeed/social/gisocial.jpg"
+   "trailer_id": "5493330",
+   "own_trailer": true
   }
  ],
  "shots": [
-  [
-   "dogs-vs-robots-reveal-day-of-the-devs-tender-claws-newart-0.jpg",
-   null,
-   3.0,
-   0.5
-  ],
-  [
-   "dogs-vs-robots-reveal-day-of-the-devs-tender-claws-newart-1.jpg",
-   null,
-   3.0,
-   0.5
-  ],
   [
    "dogs-vs-robots-reveal-day-of-the-devs-tender-claws-announcement-trailer.mp4",
    18.75,
@@ -79,7 +58,7 @@
   [
    "dogs-vs-robots-reveal-day-of-the-devs-tender-claws-announcement-trailer.mp4",
    51.5,
-   2.2,
+   3.0,
    [
     [
      0.0,
@@ -90,7 +69,7 @@
   [
    "dogs-vs-robots-reveal-day-of-the-devs-tender-claws-announcement-trailer.mp4",
    31.79,
-   2.2,
+   3.0,
    [
     [
      0.0,
@@ -101,7 +80,7 @@
   [
    "dogs-vs-robots-reveal-day-of-the-devs-tender-claws-announcement-trailer.mp4",
    29.5,
-   2.2,
+   4.4,
    [
     [
      0.0,
@@ -125,7 +104,7 @@
   ],
   [
    3,
-   5,
+   4,
    [
     [
      "في عالم خالٍ من البشر، بحثًا\nعن بيت جديد بين روبوتات التوصيل",
@@ -136,8 +115,8 @@
    ]
   ],
   [
-   6,
-   7,
+   5,
+   5,
    [
     [
      "وستصل اللعبة إلى الحاسب،\nولم يُعلن موعد صدورها بعد",
@@ -151,17 +130,8 @@
  "credits": [
   [
    0,
-   1,
-   "المصدر: متجر Steam · اللقطات: صورة رسمية للمحتوى الجديد",
-   {
-    "size": 40,
-    "band": true
-   }
-  ],
-  [
-   2,
-   7,
-   "المصدر: متجر Steam · اللقطات: من اللعبة الأساسية لا من العرض الجديد",
+   5,
+   "المصدر: متجر Steam · اللقطات: العرض الرسمي للعبة",
    {
     "size": 40,
     "band": true
@@ -233,19 +203,10 @@
  "head_size": 76,
  "jingle": "launch",
  "sound": "launch",
- "freshness": {
-  "assets": [
-   {
-    "file": "dogs-vs-robots-reveal-day-of-the-devs-tender-claws-announcement-trailer.mp4",
-    "kind": "video",
-    "date": "2011-10-20",
-    "how": "steam upload stamp"
-   }
-  ],
-  "latest_release": null,
-  "actions": [],
-  "secs": 0.5
- },
  "stylised": false,
- "showcase_fallback": false
+ "showcase_fallback": false,
+ "rerender": {
+  "reason": "wrong footage and credit",
+  "note": "attempt 2: attempt 1 opened on outlet images (Day of the Devs card, Game Informer logo) and credited the new Announcement Trailer as base game (the Steam upload stamp read as 2011); the trailer is marked own_trailer, the outlet stills removed, credit names the official trailer"
+ }
 }
