@@ -1,0 +1,66 @@
+{
+ "name": "salt-and-sacrilege-announced-ps5-2027-playstation-blog",
+ "out": "cards/2026-12/salt-and-sacrilege-announced-ps5-2027-playstation-blog-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "stills job: footage first. Add \"stills_reason\": {\"why\": sales | business | people | delay | outage | no_footage, \"tried\": [footage sources looked at]} or use official footage"
+  },
+  {
+   "stage": "credit",
+   "detail": "credit ladder step 6 (two lines): «المصدر: مدونة بلايستيشن · الصور: صفحة اللعبة على Steam» -> «المصدر: مدونة بلايستيشن / الصور: صفحة اللعبة على Steam» at 40 px"
+  },
+  {
+   "stage": "credit",
+   "detail": "credit ladder step 2 (Latin names only): «مدونة بلايستيشن (PlayStation Blog)‏  ·  ‏9 ديسمبر 2026» -> «المصدر: PlayStation Blog · 9 ديسمبر 2026» at 40 px"
+  },
+  {
+   "stage": "fill",
+   "detail": "ValueError: an empty band in the finished Reel (no empty band at any second, Mohammad 8 Nov 2026): 4.30 s: 216 px of empty band from y 584; 6.95 s: 216 px of empty band from y 584. Keep the headline in the top band and a line in the bottom band at every second (showcase layout), or fill the frame cropped to the subject."
+  },
+  {
+   "stage": "lifeless",
+   "detail": "lifeless score 62.2 (still_share 0.85, longest still 3.0 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
+  }
+ ],
+ "ladder": [],
+ "job_to_pass_min": 2.3,
+ "at": "2026-12-10T05:15:33Z",
+ "findings": [],
+ "notes": [
+  "length 15.8 s before the end card (target 12 to 20 s)",
+  "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
+  "render_job: lifeless: {\"score\": 62.2, \"still_share\": 0.85, \"longest_still\": 3.0, \"cuts_per_10s\": 0.6, \"held_under_text\": 0.0, \"secs\": 16.7, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}",
+  "estimate: headline: 23 characters on one line with a Latin name: about 22 fit; cut or rebreak (estimate; the server font check is final)"
+ ],
+ "autofixed": [],
+ "job_sha": "16b80951a02d1f763cb8b60f91343d408daa8119",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": null,
+  "max_zoom": 1.78,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/salt-and-sacrilege-announced-ps5-2027-playstation-blog-look-1.jpg",
+  "cards/2026-12/salt-and-sacrilege-announced-ps5-2027-playstation-blog-look-2.jpg",
+  "cards/2026-12/salt-and-sacrilege-announced-ps5-2027-playstation-blog-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:launch (stills only (order of 10 Dec): official Steam page images)",
+ "shot_read": null,
+ "job_path": "jobs/done/salt-and-sacrilege-announced-ps5-2027-playstation-blog.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.13,
+  "fetch": 0.01,
+  "shots": 0.01,
+  "checks": 0.02,
+  "render": 1.49,
+  "after": 0.17,
+  "job": 1.7
+ }
+}
