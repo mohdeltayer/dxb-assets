@@ -844,6 +844,24 @@ SCALES, WHOLE = {}, set()
 FORCE_WHOLE = False     # job["cover_whole_art"]: the key art always whole in its own frame (Persona orchestra, 8 Dec 2026)
 
 
+MAX_FOOTAGE_FILL = 2.0  # a footage frame needing more than 2x to fill 9:16 is never cropped (Mohammad, 10 Dec 2026, KOTOR v1:
+                        # a letterboxed 720p frame went to cover at 3.6x): it is shown whole in the band layout
+
+
+def band_frame(im, out):
+    """The frame whole at full width (at most 1.5x) on the template ground with its wave lines, in the band layout's
+    picture place, never a blur of itself (Mohammad, 10 Dec 2026, rule 10)."""
+    from PIL import Image
+    import fast_ar as A
+    g = A._waves(W, H, 'stylized', seed=7).convert('RGB')
+    k = min(W / im.width, 1.5)
+    fw, fh = round(im.width * k), round(im.height * k)
+    fr = im.resize((fw, fh), Image.LANCZOS)
+    g.paste(fr, ((W - fw) // 2, 580 if fh <= 620 else max(520, (H - fh) // 2)))
+    g.save(out)
+    return round(k, 2)
+
+
 def whole_art(im, out, focus=0.5):
     """The art whole, at most 1.5x, in a rounded frame on its own blurred and dimmed copy, in the lower part of the cover
     so the hook and chips sit above it on the blur (Mohammad, 8 Dec 2026; the frame samples' whole-art cover)."""
@@ -1472,6 +1490,11 @@ def build(job, upath, video, resolved=None):
                 SCALES[n_] = round(min(MAX_ENLARGE, 1000 / cw_, 1050 / ih_), 2)
                 WHOLE.add(n_)
                 return fr_
+            if n_ < 200 and k_ > MAX_FOOTAGE_FILL:   # rule 10 (10 Dec 2026): never a footage crop past 2x
+                SCALES[n_] = band_frame(im_, fr_)
+                WHOLE.add(n_)
+                print(f'opener: frame {n_} would need {k_:.2f}x to fill 9:16: shown whole in the band layout', flush=True)
+                return fr_
             im_ = im_.resize((max(W, round(iw_ * k_)), max(H, round(ih_ * k_))), Image.LANCZOS)
             x_, y_ = round((im_.width - W) * focus), round((im_.height - H) * 0.3)
             im_.crop((x_, y_, x_ + W, y_ + H)).save(fr_)
@@ -1481,7 +1504,7 @@ def build(job, upath, video, resolved=None):
             iw_, ih_ = Image.open(src).size
             k_ = max(W / iw_, H / ih_)
             if k_ > MAX_ENLARGE or FORCE_WHOLE:     # shown whole below the hook (whole_art): only blur under our text
-                return lambda s: True
+                return lambda s: True               # (a footage frame past 2x is shown whole too: band_frame)
             sw, shh = max(W, round(iw_ * k_)), max(H, round(ih_ * k_))
             x_, y_ = round((sw - W) * focus), round((shh - H) * 0.3)
             win_ = (x_ / sw, y_ / shh, (x_ + W) / sw, (y_ + H) / shh)

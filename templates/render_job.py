@@ -3434,6 +3434,19 @@ def run(job, draft=False):
             SG_.warn('freshness', f'{type(e).__name__}: {e}')
     for item in job.get('footage', []):
         fetch(item)
+    if job.get('layout') != 'showcase' and job.get('kind') not in ('breaking', 'famitsu') and not VM \
+            and not vertical_source(job) and not designed(job):
+        try:                                    # rule 10 (Mohammad, 10 Dec 2026): a footage shot that would be enlarged
+            vids_ = [it for it in job.get('footage') or []   # past 2x to fill 9:16 is never cropped: band layout
+                     if str(it.get('file', '')).lower().endswith(('.mp4', '.mov', '.mkv', '.webm', '.m4v'))
+                     and it.get('kind') not in ('voice',)]
+            if vids_ and not can_fill(job):
+                job['layout'] = 'showcase'
+                job.setdefault('showcase_reason', 'a footage source would need more than 2x to fill 9:16 (rule 10, 10 Dec 2026)')
+                print('render_job: layout: band layout, a footage source would be enlarged past 2x to fill 9:16 (rule 10)',
+                      flush=True)
+        except Exception as e:                  # noqa: BLE001
+            SG_.warn('fill cap', f'{type(e).__name__}: {e}')
     if (job.get('voice_master') or {}).get('pending'):   # the take is on disk: captions and shots timed from it
         print('render_job: ' + NR_.expand(job, C.U + job['narration']['file']), flush=True)
     if SG_.soft(job) and job.get('layout') == 'showcase':
