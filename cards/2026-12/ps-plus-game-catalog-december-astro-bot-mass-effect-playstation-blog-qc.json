@@ -8,20 +8,16 @@
    "detail": "no official footage found for PS Plus, Extra, Premium, Ratchet & Clank: those blocks keep the story's footage"
   },
   {
-   "stage": "shot scan",
-   "detail": "footage scan stopped at its cap (300 s); shots as written, automatic slots from the footage library or evenly spaced"
+   "stage": "frames",
+   "detail": "shot 5: dynasty-warriors-origins-launch-trailer.mp4 at 87.82 s: source text: [text]; too dark; no clean moment among 8 candidates, kept"
   },
   {
    "stage": "frames",
-   "detail": "shot 3: dynasty-warriors-origins-launch-trailer.mp4 at 64.0 s: source text: RAK RATS RATS [text]; no clean moment among 8 candidates, kept"
+   "detail": "shot 7: ps-plus-game-catalog-december-astro-bot-mass-effect-playstat-ps-1.mp4 at 5.19 s: no clear subject (100% empty); soft or blurred (2.4); washed out; no clean moment among 9 candidates, kept"
   },
   {
    "stage": "frames",
-   "detail": "shot 8: tetris-forever-tetris-forever-launch-trailer.mp4 at 16.29 s: face cut by the edge; source text: DIVE INTO THE HISTORIC; source text: Henk Rogers Born Dutchborn; source text: PERFECT GAME TETRIS BREAKS; too dark; no clean moment among 8 candidates, kept"
-  },
-  {
-   "stage": "frames",
-   "detail": "shot 10: tetris-forever-tetris-forever-launch-trailer.mp4 at 70.26 s: source text: ROUHD STAGE HEHT ROUHD; no clean moment among 8 candidates, kept"
+   "detail": "shot 8: tetris-forever-tetris-forever-launch-trailer.mp4 at 20.37 s: face cut by the edge; no clean moment among 8 candidates, kept"
   },
   {
    "stage": "pace",
@@ -30,10 +26,6 @@
   {
    "stage": "credit",
    "detail": "credit ladder step 2 (Latin names only): «مدونة بلايستيشن (PlayStation Blog)‏  ·  ‏15 ديسمبر 2026» -> «المصدر: PlayStation Blog · 15 ديسمبر 2026» at 40 px"
-  },
-  {
-   "stage": "smear",
-   "detail": "ValueError: /home/runner/actions-runner/_work/dxb-assets/dxb-assets/cards/2026-12/ps-plus-game-catalog-december-astro-bot-mass-effect-playstation-blog-reel-v1.mp4: blocky smear at 12.83 to 13.23 s (peak 15.1); look at the frames, then re-fetch the source or pass block_ok=[[t0, t1, reason]]"
   }
  ],
  "ladder": [
@@ -57,63 +49,33 @@
   },
   {
    "kind": "picture",
-   "slot": 7,
-   "step": "a",
-   "why": "mass-effect-legendary-edition-accolades-trailer.mp4 at 12.21 s for 5.0 s: no clean stretch read, evenly spaced crop"
-  },
-  {
-   "kind": "picture",
-   "slot": 8,
-   "step": "a",
-   "why": "tetris-forever-tetris-forever-launch-trailer.mp4 at 16.29 s for 2.6 s: no clean stretch read, evenly spaced crop"
-  },
-  {
-   "kind": "picture",
-   "slot": 9,
-   "step": "a",
-   "why": "tetris-forever-tetris-forever-launch-trailer.mp4 at 42.27 s for 2.6 s: no clean stretch read, evenly spaced crop"
-  },
-  {
-   "kind": "picture",
-   "slot": 10,
-   "step": "a",
-   "why": "tetris-forever-tetris-forever-launch-trailer.mp4 at 70.26 s for 2.6 s: no clean stretch read, evenly spaced crop"
-  },
-  {
-   "kind": "picture",
-   "slot": "reel",
-   "step": "a",
-   "why": "scan cap: 4 automatic slot(s) from the library or evenly spaced"
-  },
-  {
-   "kind": "picture",
    "slot": 5,
    "step": "a",
-   "why": "dynasty-warriors-origins-launch-trailer.mp4 at 86.87 s: moved off a repeated moment (respread)"
+   "why": "dynasty-warriors-origins-launch-trailer.mp4 at 87.82 s: moved off a repeated moment (respread)"
   },
   {
    "kind": "picture",
    "slot": 6,
    "step": "a",
-   "why": "dynasty-warriors-origins-launch-trailer.mp4 at 45.12 s: moved off a repeated moment (respread)"
+   "why": "dynasty-warriors-origins-launch-trailer.mp4 at 49.22 s: moved off a repeated moment (respread)"
   },
   {
    "kind": "picture",
-   "slot": 3,
+   "slot": 5,
    "step": "frames",
-   "why": "kept: source text: RAK RATS RATS [text]"
+   "why": "kept: source text: [text]; too dark"
+  },
+  {
+   "kind": "picture",
+   "slot": 7,
+   "step": "frames",
+   "why": "kept: no clear subject (100% empty); soft or blurred (2.4); washed out"
   },
   {
    "kind": "picture",
    "slot": 8,
    "step": "frames",
-   "why": "kept: face cut by the edge; source text: DIVE INTO THE HISTORIC; source text: Henk Rogers Born Dutchborn; source text: PERFECT GAME TETRIS BREAKS; too dark"
-  },
-  {
-   "kind": "picture",
-   "slot": 10,
-   "step": "frames",
-   "why": "kept: source text: ROUHD STAGE HEHT ROUHD"
+   "why": "kept: face cut by the edge"
   },
   {
    "kind": "text",
@@ -122,8 +84,8 @@
    "why": "soft shade under line group(s) [0]: bright footage behind them"
   }
  ],
- "job_to_pass_min": 16.1,
- "at": "2026-12-09T20:20:51Z",
+ "job_to_pass_min": 14.0,
+ "at": "2026-12-10T05:27:14Z",
  "findings": [],
  "notes": [
   "first frame: shot 7 mass-effect-legendary-edition-accolades-trailer.mp4 starts at 0.0 s, the video at 3.02 s; its first 3.02 s are lost",
@@ -133,11 +95,137 @@
   "length 28.8 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
   "pace: nothing changes for 4.6 s at 17.2 (change every 4 s)",
   "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
-  "render_job: lifeless: {\"score\": 23.2, \"still_share\": 0.275, \"longest_still\": 2.6, \"cuts_per_10s\": 3.19, \"held_under_text\": 0.0, \"secs\": 31.3, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+  "render_job: lifeless: {\"score\": 24.1, \"still_share\": 0.185, \"longest_still\": 2.6, \"cuts_per_10s\": 1.68, \"held_under_text\": 0.0, \"secs\": 29.8, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
  ],
- "autofixed": [],
- "job_sha": "c78eb219b3dc8eacdef1e1cb6abbc5a27f7a2e7a",
- "dispatches": 3,
+ "autofixed": [
+  {
+   "where": "shot 8",
+   "rule": "auto_shots",
+   "what": "tetris-forever-tetris-forever-launch-trailer.mp4 at 20.37 s for 2.6 s, focus 0.313"
+  },
+  {
+   "where": "shot 9",
+   "rule": "auto_shots",
+   "what": "tetris-forever-tetris-forever-launch-trailer.mp4 at 41.07 s for 2.6 s, focus 0.563"
+  },
+  {
+   "where": "shot 10",
+   "rule": "auto_shots",
+   "what": "tetris-forever-tetris-forever-launch-trailer.mp4 at 37.92 s for 2.6 s, focus 0.563"
+  },
+  {
+   "where": "shot 7",
+   "rule": "auto_shots",
+   "what": "ps-plus-game-catalog-december-astro-bot-mass-effect-playstat-ps-1.mp4 at 5.19 s for 5.0 s, focus 0.841 (nothing free in mass-effect-legendary-edition-accolades-trailer.mp4)"
+  },
+  {
+   "where": "shot 4",
+   "rule": "shot_timing",
+   "what": "moved from 3.07 to 10.32 s, the nearest clean start of the same 2.60 s",
+   "before": [
+    "dynasty-warriors-origins-launch-trailer.mp4",
+    3.07,
+    2.6,
+    [
+     [
+      0.0,
+      0.465
+     ],
+     [
+      0.964,
+      0.673
+     ]
+    ]
+   ],
+   "after": [
+    "dynasty-warriors-origins-launch-trailer.mp4",
+    10.32,
+    2.6,
+    [
+     [
+      0.0,
+      0.465
+     ],
+     [
+      0.964,
+      0.673
+     ]
+    ]
+   ]
+  },
+  {
+   "where": "shot 5",
+   "rule": "shot_timing",
+   "what": "moved from 3.07 to 10.32 s, the nearest clean start of the same 2.60 s",
+   "before": [
+    "dynasty-warriors-origins-launch-trailer.mp4",
+    3.07,
+    2.6,
+    [
+     [
+      0.0,
+      0.465
+     ],
+     [
+      0.964,
+      0.673
+     ]
+    ]
+   ],
+   "after": [
+    "dynasty-warriors-origins-launch-trailer.mp4",
+    10.32,
+    2.6,
+    [
+     [
+      0.0,
+      0.465
+     ],
+     [
+      0.964,
+      0.673
+     ]
+    ]
+   ]
+  },
+  {
+   "where": "shot 6",
+   "rule": "shot_timing",
+   "what": "moved from 3.07 to 10.32 s, the nearest clean start of the same 2.60 s",
+   "before": [
+    "dynasty-warriors-origins-launch-trailer.mp4",
+    3.07,
+    2.6,
+    [
+     [
+      0.0,
+      0.465
+     ],
+     [
+      0.964,
+      0.673
+     ]
+    ]
+   ],
+   "after": [
+    "dynasty-warriors-origins-launch-trailer.mp4",
+    10.32,
+    2.6,
+    [
+     [
+      0.0,
+      0.465
+     ],
+     [
+      0.964,
+      0.673
+     ]
+    ]
+   ]
+  }
+ ],
+ "job_sha": "4ce989200ff38f63afb104ee696a83ef0ea4e2f8",
+ "dispatches": 4,
  "source_summary": {
   "min_height": 720,
   "max_zoom": 2.67,
@@ -219,14 +307,385 @@
  },
  "job_path": "jobs/done/ps-plus-game-catalog-december-astro-bot-mass-effect-playstation-blog.json",
  "stage_minutes": {
-  "queue": 1.95,
-  "setup": 0.18,
-  "fetch": 0.76,
-  "shots": 5.44,
-  "checks": 1.5,
-  "render": 4.45,
-  "after": 1.25,
-  "upload": 0.08,
-  "job": 13.4
+  "queue": 3.05,
+  "setup": 0.12,
+  "fetch": 0.49,
+  "shots": 2.35,
+  "checks": 3.51,
+  "render": 3.0,
+  "after": 0.94,
+  "job": 10.3
+ },
+ "job_after_autofix": {
+  "name": "ps-plus-game-catalog-december-astro-bot-mass-effect-playstation-blog",
+  "story": "2026-12-09-ps-plus-game-catalog-december-astro-bot-mass-effect-playstation-blog",
+  "footage_source": "https://www.playstation.com/en-us/games/astro-bot/",
+  "kind_news": "date",
+  "story_class": "trailer",
+  "story_class_why": "kind date",
+  "skin_why": "genre platformer: its kit is not built yet (skins.KITS scifi, fantasy)",
+  "built_by": "server-slip",
+  "render_lane": "server",
+  "out": "cards/2026-12/ps-plus-game-catalog-december-astro-bot-mass-effect-playstation-blog-reel-v1.mp4",
+  "split_fallback": "ladder",
+  "footage": [
+   {
+    "file": "astro-bot-keyart.jpg",
+    "repo": "live/2026-12-09/astro-bot-keyart.jpg",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202406/0500/8f15268257b878597757fcc5f2c9545840867bc71fc863b1.png",
+    "kind": "keyart",
+    "subject": true
+   },
+   {
+    "file": "ps-plus-game-catalog-december-astro-bot-mass-effect-playstat-ps-3.mp4",
+    "url": "https://gmedia.playstation.com/is/content/SIEPDC/global_pdc/en/games/pdps/a/as/astro-bot/videos/planets/astro-bot-planets-creamy-canyon-25jun24.mp4"
+   },
+   {
+    "file": "ps-plus-game-catalog-december-astro-bot-mass-effect-playstat-ps-2.mp4",
+    "url": "https://gmedia.playstation.com/is/content/SIEPDC/global_pdc/en/games/pdps/a/as/astro-bot/videos/planets/astro-bot-planets-construction-derby-25jun24.mp4"
+   },
+   {
+    "file": "ps-plus-game-catalog-december-astro-bot-mass-effect-playstat-ps-1.mp4",
+    "url": "https://gmedia.playstation.com/is/content/SIEPDC/global_pdc/en/games/pdps/a/as/astro-bot/videos/planets/astro-bot-planets-mighty-chewy-25jun24.mp4"
+   },
+   {
+    "file": "dynasty-warriors-origins-launch-trailer.mp4",
+    "steam": 2384580,
+    "trailer": "DYNASTY WARRIORS: ORIGINS - Launch Trailer",
+    "trailer_id": "2384580",
+    "game": "Dynasty Warriors: Origins"
+   },
+   {
+    "file": "mass-effect-legendary-edition-accolades-trailer.mp4",
+    "steam": 1328670,
+    "trailer": "Accolades Trailer",
+    "start": 0,
+    "seconds": 90,
+    "trailer_id": "1328670",
+    "game": "Mass Effect Legendary Edition"
+   },
+   {
+    "file": "tetris-forever-tetris-forever-launch-trailer.mp4",
+    "steam": 3180240,
+    "trailer": "Tetris® Forever | Launch Trailer",
+    "start": 0,
+    "seconds": 90,
+    "trailer_id": "3180240",
+    "game": "Tetris Forever"
+   }
+  ],
+  "shots": [
+   [
+    "astro-bot-keyart.jpg",
+    null,
+    3.0,
+    0.5
+   ],
+   [
+    "ps-plus-game-catalog-december-astro-bot-mass-effect-playstat-ps-3.mp4",
+    5.32,
+    3.8,
+    [
+     [
+      0.0,
+      0.499
+     ]
+    ]
+   ],
+   [
+    "ps-plus-game-catalog-december-astro-bot-mass-effect-playstat-ps-2.mp4",
+    10.23,
+    2.71,
+    [
+     [
+      0.0,
+      0.494
+     ]
+    ]
+   ],
+   [
+    "ps-plus-game-catalog-december-astro-bot-mass-effect-playstat-ps-3.mp4",
+    1.4,
+    2.71,
+    [
+     [
+      0.0,
+      0.499
+     ]
+    ]
+   ],
+   [
+    "dynasty-warriors-origins-launch-trailer.mp4",
+    10.32,
+    2.6,
+    [
+     [
+      0.0,
+      0.465
+     ],
+     [
+      0.964,
+      0.673
+     ]
+    ]
+   ],
+   [
+    "dynasty-warriors-origins-launch-trailer.mp4",
+    10.32,
+    2.6,
+    [
+     [
+      0.0,
+      0.465
+     ],
+     [
+      0.964,
+      0.673
+     ]
+    ]
+   ],
+   [
+    "dynasty-warriors-origins-launch-trailer.mp4",
+    10.32,
+    2.6,
+    [
+     [
+      0.0,
+      0.465
+     ],
+     [
+      0.964,
+      0.673
+     ]
+    ]
+   ],
+   [
+    "ps-plus-game-catalog-december-astro-bot-mass-effect-playstat-ps-1.mp4",
+    5.19,
+    5.0,
+    [
+     [
+      0.0,
+      0.841
+     ]
+    ]
+   ],
+   [
+    "tetris-forever-tetris-forever-launch-trailer.mp4",
+    20.37,
+    2.6,
+    [
+     [
+      0.0,
+      0.313
+     ]
+    ]
+   ],
+   [
+    "tetris-forever-tetris-forever-launch-trailer.mp4",
+    41.07,
+    2.6,
+    [
+     [
+      0.0,
+      0.563
+     ]
+    ]
+   ],
+   [
+    "tetris-forever-tetris-forever-launch-trailer.mp4",
+    37.92,
+    2.6,
+    [
+     [
+      0.0,
+      0.563
+     ]
+    ]
+   ]
+  ],
+  "lines": [
+   [
+    1,
+    2,
+    [
+     [
+      "ستصل لعبة Astro Bot\nإلى كتالوج PS Plus يوم 15 ديسمبر",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    3,
+    5,
+    [
+     [
+      "وستصل معها في اليوم نفسه\nلعبة Dynasty Warriors: Origins",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    6,
+    7,
+    [
+     [
+      "كما ستصل مجموعة Mass Effect\nلمشتركي Extra و Premium،",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    8,
+    10,
+    [
+     [
+      "ولفئة Premium لعبة Tetris Forever\nإلى جانب لعبة Ratchet & Clank",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    10,
+    "المصدر: مدونة بلايستيشن · اللقطات من ألعاب الكتالوج",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ],
+  "spoken": "ستصل لعبة Astro Bot إلى كتالوج PS Plus يوم 15 ديسمبر. وستصل معها في اليوم نفسه لعبة Dynasty Warriors: Origins. كما ستصل مجموعة Mass Effect لمشتركي Extra و Premium، ولفئة Premium لعبة Tetris Forever إلى جانب لعبة Ratchet & Clank.",
+  "headline": "تنضم Astro Bot\nإلى كتالوج PS Plus",
+  "label": "رسمي",
+  "game": "Astro Bot",
+  "game_short": "Astro Bot",
+  "game_key": "astro bot",
+  "genre": [
+   "platformer"
+  ],
+  "texts": {
+   "instagram": "رسمي: كتالوج PS Plus لشهر ديسمبر\n\nأعلنت مدونة بلايستيشن أن ألعاب Astro Bot وMass Effect Legendary Edition وDynasty Warriors: Origins ستصل إلى مشتركي Extra وPremium يوم 15 ديسمبر.\n\nوسينضم Ratchet & Clank وTetris Forever إلى فئة Premium.\n\nاللقطات من Astro Bot.\n\nالمصدر: مدونة بلايستيشن.\n\n#ألعاب #أخبار_الألعاب #PSPlus #PlayStation",
+   "x": "رسمي: ستصل Astro Bot وMass Effect Legendary Edition وDynasty Warriors: Origins إلى كتالوج PS Plus يوم 15 ديسمبر لمشتركي Extra وPremium، وسينضم Ratchet & Clank وTetris Forever إلى Premium، بحسب مدونة بلايستيشن.",
+   "threads": "رسمي: ستصل Astro Bot وMass Effect Legendary Edition وDynasty Warriors: Origins إلى كتالوج PS Plus يوم 15 ديسمبر.\n\nوسينضم Ratchet & Clank وTetris Forever إلى فئة Premium.\n\nالمصدر: مدونة بلايستيشن"
+  },
+  "source": "مدونة بلايستيشن (PlayStation Blog)، ولقطات من سوني (Sony)",
+  "date": "15 Dec 2026",
+  "theme": "emerald",
+  "style": "lines",
+  "template": "trailer",
+  "skin": "house",
+  "cut": false,
+  "track": "bed",
+  "track_from_first_shot": true,
+  "angle": {
+   "why_now": "Sony published the December PS Plus Game Catalog on 9 Dec 2026.",
+   "what_it_means_here": "Extra and Premium members get Astro Bot, Mass Effect Legendary Edition and Dynasty Warriors: Origins from 15 December."
+  },
+  "decision_log": {
+   "source": "server slip build (adv-20261117-server-news-line-editor-model Phase 1)",
+   "template": "trailer: kind date",
+   "skin": "house: genre platformer: its kit is not built yet (skins.KITS scifi, fantasy)",
+   "footage": "ps-plus-game-catalog-december-astro-bot-mass-effect-playstat-ps-2.mp4 from the resolver (https://www.playstation.com/en-us/games/astro-bot/)",
+   "shots": "server-picked clean stretches in source order (autoshots)",
+   "music": "the trailer's own sound from the first shot (sound ladder: split, music only, franchise theme, our bed)"
+  },
+  "reel_check": {
+   "source read and first report noted": "yes: PlayStation Blog, 9 Dec 2026: PlayStation Plus Game Catalog for December (https://blog.playstation.com/2026/12/09/playstation-plus-game-catalog-for-december-astro-bot-mass-effect-legendary-edition-dynasty-warriors-origins-and-more/); first report: PlayStation Blog 9 Dec 2026 16:30 UTC (primary, digest seq 1490)",
+   "not already posted (ledger find)": "yes: ledger.py find recorded in the story file at build",
+   "angle before lines": "yes: angle in the slip",
+   "one spoken paragraph, lines cut from it in order": "yes: slip.beats() keeps every word in order; the text check confirms it",
+   "names match names-ar": "yes: slip.name_flags() run; flags listed on the result for the editor",
+   "release verbs and house rules": "yes: slip.problems() (Arabic first, no em dash, Western digits, hashtags only on Instagram)",
+   "footage first, official": "yes: https://gmedia.playstation.com/is/content/SIEPDC/global_pdc/en/games/pdps/a/as/astro-bot/videos/planets/astro-bot-planets-construction-derby-25jun24.mp4 from the resolver, decode clean",
+   "credit on every clip": "yes: one credit over every shot",
+   "sound": "yes: trailer sound from the first shot, split per shot on the server",
+   "picture matches the lines": "n/a: shots are picked by the server; the editor reviews the look frames at the ticket"
+  },
+  "opener_hook": "تنضم Astro Bot\nإلى كتالوج PS Plus",
+  "hook_short": "تنضم Astro Bot\nإلى كتالوج PS Plus",
+  "platforms": [
+   "PS5",
+   "PS4"
+  ],
+  "opener": {
+   "auto": true
+  },
+  "layout": "showcase",
+  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+  "showcase_bg": "flat",
+  "showcase_rows": 3,
+  "showcase_fit": "full",
+  "story_blocks": true,
+  "head_size": 76,
+  "jingle": "launch",
+  "sound": "launch",
+  "freshness": {
+   "assets": [
+    {
+     "file": "astro-bot-keyart.jpg",
+     "kind": "keyart",
+     "date": "2024-06-05",
+     "how": "last-modified"
+    },
+    {
+     "file": "ps-plus-game-catalog-december-astro-bot-mass-effect-playstat-ps-3.mp4",
+     "kind": "video",
+     "date": "2024-07-05",
+     "how": "last-modified"
+    },
+    {
+     "file": "ps-plus-game-catalog-december-astro-bot-mass-effect-playstat-ps-2.mp4",
+     "kind": "video",
+     "date": "2024-07-05",
+     "how": "last-modified"
+    },
+    {
+     "file": "ps-plus-game-catalog-december-astro-bot-mass-effect-playstat-ps-1.mp4",
+     "kind": "video",
+     "date": "2024-07-05",
+     "how": "last-modified"
+    },
+    {
+     "file": "dynasty-warriors-origins-launch-trailer.mp4",
+     "kind": "video",
+     "date": "2025-06-25",
+     "how": "steam upload stamp"
+    },
+    {
+     "file": "mass-effect-legendary-edition-accolades-trailer.mp4",
+     "kind": "video",
+     "date": "2025-06-23",
+     "how": "steam upload stamp"
+    },
+    {
+     "file": "tetris-forever-tetris-forever-launch-trailer.mp4",
+     "kind": "video",
+     "date": "2025-06-25",
+     "how": "steam upload stamp"
+    }
+   ],
+   "latest_release": "2025-01-16",
+   "actions": [],
+   "secs": 0.8
+  },
+  "bed_reason": "the Astro Bot store trailer copy has no audio stream; list of several games",
+  "rerender": {
+   "reason": "Mohammad's order of 10 Dec, rule 5 (third render as his explicit exception)",
+   "note": "v2 covered on the Mass Effect box under an Astro Bot headline; cover now the official Astro Bot key art (story_image, reuse allowed), the «و Ratchet & Clank» line rewritten."
+  },
+  "story_image": "https://image.api.playstation.com/vulcan/ap/rnd/202406/0500/8f15268257b878597757fcc5f2c9545840867bc71fc863b1.png",
+  "cover_subject": "Astro Bot",
+  "cover_repeat_ok": true
  }
 }
