@@ -1670,3 +1670,12 @@ schedules built Reels until PUBLER_POST_KEY is on the repository. Detail: docs/h
    whole at full width on the template ground in the band layout; a body source makes the Reel take the band layout.
 3. The sound label is written from what was rendered: qc.json "sound" (the render log's last "render_job: sound:"
    line), first word (trailer, bed, voiced). Hand submits take their labels from `serverpost.py labels <job>`.
+
+## System changelog and the platform change watch (Mohammad, 10 Dec 2026)
+
+1. `ops/CHANGELOG.md`: one dated line per change to a rule, check, template or workflow (`- YYYY-MM-DD · change ·
+   added: ... · unchanged: ... · off: ...`), newest first, written in the same commit as the change.
+2. The keeper reads the Claude changelog on every pass (`platformwatch.py`; the first pass records a baseline). A new
+   entry on scheduled tasks, connectors, artifacts, Claude Code, models, usage or limits gives one fyi card (id
+   `platform-<slug>`, kept 3 days in keeper/inbox.json); other entries give none. The news watch never reads the
+   `system` key. Off: ops/cadence.json "platform_watch": false.

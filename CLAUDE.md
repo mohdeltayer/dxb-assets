@@ -1002,3 +1002,12 @@ shown whole on the template ground (opener.band_frame), a body source makes the 
 (render_job). 3. The sound label on a post is what was rendered (qc.json "sound", from the render log), never the job's
 request: `python3 templates/serverpost.py labels <job>` prints the labels a hand submit uses. Detail: STYLE.md and
 docs/history.md under the same heading.
+
+## System changelog and the platform change watch (Mohammad, 10 Dec 2026)
+1. `ops/CHANGELOG.md` holds one dated line for every change to a rule, check, template or workflow: what was added, what
+   stays unchanged, the off switch. Every order from the advisor or Mohammad that changes the system gets its line there
+   in the same commit (with this file, STYLE.md and docs/history.md as before).
+2. The Claude changelog (claude.com/changelog/rss.xml) is a system feed (`ops/backoffice/watch/sources.yaml` `system`),
+   read only by the keeper (`ops/backoffice/keeper/platformwatch.py`), never a story. A new entry that mentions scheduled
+   tasks, connectors, artifacts, Claude Code, models, usage or limits becomes one fyi card in the inbox with its date,
+   its text and one line on what in our setup it could affect. Off: ops/cadence.json "platform_watch": false.

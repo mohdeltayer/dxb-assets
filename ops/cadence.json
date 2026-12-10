@@ -25,5 +25,7 @@
  "corrected_versions": true,
  "corrected_versions_note": "10 Dec 2026 (Mohammad, item 11): only posts live or scheduled in Publer make a duplicate; an intent or a ready Reel never posted does not block a corrected version; false restores the old rule",
  "quick_watermark": true,
- "quick_watermark_note": "10 Dec 2026 (Mohammad, quick-post image): every X and Threads quick-post image goes through quick-image.yml (templates/quickmark.py: watermark on the picture, strip below it); false makes the workflow return nothing and Production 2 posts text only. Never an unmarked image."
+ "quick_watermark_note": "10 Dec 2026 (Mohammad, quick-post image): every X and Threads quick-post image goes through quick-image.yml (templates/quickmark.py: watermark on the picture, strip below it); false makes the workflow return nothing and Production 2 posts text only. Never an unmarked image.",
+ "platform_watch": true,
+ "platform_watch_note": "10 Dec 2026 (Mohammad, platform change watch): the keeper reads the Claude changelog (a system feed, never a story) and posts one fyi card per new entry about scheduled tasks, connectors, artifacts, Claude Code, models, usage or limits; false stops the reads and the cards"
 }

@@ -1,0 +1,30 @@
+# System changelog
+
+One dated line for every change to a rule, check, template or workflow (Mohammad, 10 Dec 2026). Each line says what
+was added, what stays unchanged, and the off switch. Every order from the advisor or Mohammad that changes the system
+gets its line here in the same commit as the change. Newest first. The full reasons stay in `docs/history.md`.
+
+Format: `- YYYY-MM-DD · <change> · added: ... · unchanged: ... · off: ...`
+
+- 2026-12-10 · Platform change watch (Mohammad) · added: the Claude changelog (claude.com/changelog/rss.xml) as a
+  system feed in `ops/backoffice/watch/sources.yaml` `system`, read only by the keeper
+  (`ops/backoffice/keeper/platformwatch.py`, every keeper pass); a new entry about scheduled tasks, connectors,
+  artifacts, Claude Code, models, usage or limits becomes one fyi card in the inbox (keeper/inbox.json) with its date,
+  text and one line on what it could affect in our setup; first pass is a baseline (no cards) · unchanged: the news
+  watch, digest and story list (the watch never reads `system`; no entry becomes a story) · off: `ops/cadence.json`
+  "platform_watch": false.
+- 2026-12-10 · This changelog (Mohammad) · added: `ops/CHANGELOG.md`, one line per system change in the same commit ·
+  unchanged: `docs/history.md` keeps the full dated record · off: none (a record, not a check).
+- 2026-12-10 · Slip footage credit (server fix, Production 1) · added: `slip.footage_credit` writes the footage owner in
+  Latin alone when it is the story's game or platform (Xbox console story on Xbox Game Studios footage) · unchanged:
+  the arabic_game_name stop; every other credit keeps «Arabic (Latin)» · off: revert the block in
+  `templates/slip.py` footage_credit.
+- 2026-12-10 · Full trailer, the 2x cap, the sound label from the render (Mohammad, after KOTOR leak v1) · added:
+  job key "full_trailer" (`templates/fulltrailer.py`, first in `render_job.run`): the whole video in order, its own
+  sound with a loudness pass only, band layout, at most 1.5x; footage past 2x takes the band layout (`opener.band_frame`,
+  `render_job`); post labels from qc.json "sound" (`serverpost.py labels <job>`) · unchanged: the four hard stops, every
+  other job's path · off: leave "full_trailer" out of a job; `opener.MAX_FOOTAGE_FILL`.
+- 2026-12-10 · Quick-post image, watermark and strip (Mohammad) · added: `quick-image.yml` with `templates/quickmark.py`
+  (official image, watermark on the picture, source strip below); label lane:quick, left out of the Reel duplicate
+  gate and counted apart in cadence · unchanged: Reels, templates, the hourly Reel task; an unmarked image is never
+  posted · off: `ops/cadence.json` "quick_watermark": false (text only).

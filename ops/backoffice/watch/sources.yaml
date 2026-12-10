@@ -140,3 +140,9 @@ not_covered:
   - {name: "PS Store UAE/Saudi, Xbox and Steam regional prices", reason: "price watching is its own job (scout audit section 6), not part of this service"}
   - {name: "Sony Group press, GitHub releases", reason: "answer 403 to a script (Epic Games is read through Google News since 21 Nov 2026)"}
   - {name: "Saudi Esports Federation, GEA, UAE gaming bodies", reason: "refuse automated reads or carry no feed"}
+
+# System feeds (Mohammad, 10 Dec 2026): read by the keeper (ops/backoffice/keeper/platformwatch.py), never by the
+# news watch, so no entry can become a story. A new entry about scheduled tasks, connectors, artifacts, Claude Code,
+# models, usage or limits becomes one fyi card in the inbox. Off: ops/cadence.json "platform_watch": false.
+system:
+  - {id: claude-changelog, name: "Claude changelog", kind: system, url: "https://claude.com/changelog/rss.xml", interval_min: 10}

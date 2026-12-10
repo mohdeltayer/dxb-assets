@@ -4502,3 +4502,18 @@ skips it; quality reads its own scale); the 2x cap on cover frames (opener.band_
 (serverpost.labels_for, first word; `serverpost.py labels <job>` for hand submits). v2 rebuilt on the uploaded file:
 0.45 to 134.0 s (the black head and the Xbox end slate trimmed), whole frame (bars come and go), 1080x608 at 0.84x, its own
 sound with loudness only, cover the title card at 131 s.
+
+## System changelog and the platform change watch (Mohammad, 10 Dec 2026)
+
+Order: add https://claude.com/changelog/rss.xml as a system feed, not a news feed (it never becomes a story); when a new
+entry mentions scheduled tasks, connectors, artifacts, Claude Code, models, usage or limits, post one fyi card to the
+inbox with the entry's date and text and one line on what in our setup it could affect; start ops/CHANGELOG.md with one
+dated line for every change to a rule, check, template or workflow ("added", "unchanged", the off switch), and give
+every future system-changing order its line there in the same commit.
+Built: `ops/backoffice/keeper/platformwatch.py`, run by keeper.yml on every pass after the work order (60 s timeout,
+never stops the pass), state `keeper/platform-seen.json` on keeper-status, cards merged into `keeper/inbox.json` for
+the inbox mirror and kept 3 days. The feed carries title, link and date only, so the entry's text is read from its page
+(meta description and the first paragraphs). The first pass records the 40 entries in the feed as seen (no cards).
+Tested in a session: baseline, then three entries marked unseen gave two cards (Explore beta: artifacts; Microsoft 365
+connector write tools: connectors) and one no-card (IP Allowlist API). The news watch's source list is unchanged (112
+sources before and after; `system` is not read by sources.py). The changelog was started with today's four changes.
