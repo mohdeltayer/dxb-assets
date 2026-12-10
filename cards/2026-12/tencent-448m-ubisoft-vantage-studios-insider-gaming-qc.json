@@ -1,0 +1,215 @@
+{
+ "name": "tencent-448m-ubisoft-vantage-studios-insider-gaming",
+ "out": "cards/2026-12/tencent-448m-ubisoft-vantage-studios-insider-gaming-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "report brief: angle \"why_now\" has 4 words (at least 8): say what the sighting usually means, the precedent and what is not confirmed, or it is not a Reel"
+  },
+  {
+   "stage": "game footage",
+   "detail": "no official footage found for Variety, 2027-2028: those blocks keep the story's footage"
+  },
+  {
+   "stage": "credit",
+   "detail": "source line ladder: «موقع إنسايدر غيمنغ (Insider Gaming) نقلًا عن فارايتي (Variety)‏  ·  ‏9 ديسمبر 2026» -> «المصدر: Insider Gaming, Variety‏  ·  ‏9 ديسمبر 2026» at 32 px (drawn pixels inside x 96 to 910)"
+  },
+  {
+   "stage": "pace",
+   "detail": "pace: nothing changes for 5.1 s at 0.0, 4.9 s at 5.4 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
+  },
+  {
+   "stage": "credit",
+   "detail": "source line ladder: «موقع إنسايدر غيمنغ (Insider Gaming) نقلًا عن فارايتي (Variety)‏  ·  ‏9 ديسمبر 2026» -> «المصدر: Insider Gaming, Variety‏  ·  ‏9 ديسمبر 2026» at 32 px (drawn pixels inside x 96 to 910)"
+  },
+  {
+   "stage": "credit",
+   "detail": "credit ladder step 6 (two lines): «المصدر: إنسايدر غيمنغ نقلًا عن فارايتي · الصور: من لعبة Assassin's Creed Shadows» -> «المصدر: Insider Gaming, فارايتي / الصور: من لعبة Assassin's Creed Shadows» at 40 px"
+  },
+  {
+   "stage": "credit",
+   "detail": "credit ladder step 2 (Latin names only): «موقع إنسايدر غيمنغ (Insider Gaming) نقلًا عن فارايتي (Variety)‏  ·  ‏9 ديسمبر 2026» -> «المصدر: Insider Gaming, Variety · 9 ديسمبر 2026» at 40 px"
+  },
+  {
+   "stage": "lifeless",
+   "detail": "lifeless score 73.8 (still_share 0.869, longest still 5.1 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 0,
+   "step": "a",
+   "why": "tencent-vantage-acshadows-still-0.jpg at 0.3 s for 3.6 s: no clean stretch read, evenly spaced crop"
+  },
+  {
+   "kind": "picture",
+   "slot": 6,
+   "step": "a",
+   "why": "tencent-vantage-acshadows-still-0.jpg at 0.3 s for 3.0 s: no clean stretch read, evenly spaced crop"
+  },
+  {
+   "kind": "picture",
+   "slot": 2,
+   "step": "a",
+   "why": "tencent-vantage-acshadows-still-2.jpg at 0.3 s for 3.0 s: no clean stretch read, evenly spaced crop"
+  },
+  {
+   "kind": "picture",
+   "slot": 8,
+   "step": "a",
+   "why": "tencent-vantage-acshadows-still-2.jpg at 0.3 s for 3.0 s: no clean stretch read, evenly spaced crop"
+  },
+  {
+   "kind": "picture",
+   "slot": 3,
+   "step": "a",
+   "why": "tencent-vantage-acshadows-still-3.jpg at 0.3 s for 3.0 s: no clean stretch read, evenly spaced crop"
+  },
+  {
+   "kind": "picture",
+   "slot": 9,
+   "step": "a",
+   "why": "tencent-vantage-acshadows-still-3.jpg at 0.3 s for 3.0 s: no clean stretch read, evenly spaced crop"
+  },
+  {
+   "kind": "picture",
+   "slot": 4,
+   "step": "a",
+   "why": "tencent-vantage-acshadows-still-4.jpg at 0.3 s for 3.0 s: no clean stretch read, evenly spaced crop"
+  },
+  {
+   "kind": "picture",
+   "slot": 10,
+   "step": "a",
+   "why": "tencent-vantage-acshadows-still-4.jpg at 0.3 s for 3.2 s: no clean stretch read, evenly spaced crop"
+  },
+  {
+   "kind": "picture",
+   "slot": 5,
+   "step": "a",
+   "why": "tencent-vantage-acshadows-still-5.jpg at 0.3 s for 3.0 s: no clean stretch read, evenly spaced crop"
+  },
+  {
+   "kind": "picture",
+   "slot": 7,
+   "step": "a",
+   "why": "tencent-vantage-acshadows-still-1.jpg at 0.3 s for 3.0 s: no clean stretch read, evenly spaced crop"
+  }
+ ],
+ "job_to_pass_min": 4.5,
+ "at": "2026-12-10T05:07:04Z",
+ "findings": [],
+ "notes": [
+  "length 36.5 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "pace: nothing changes for 5.1 s at 0.0, 4.9 s at 5.4 (change every 4 s)",
+  "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
+  "render_job: lifeless: {\"score\": 73.8, \"still_share\": 0.869, \"longest_still\": 5.1, \"cuts_per_10s\": 0.27, \"held_under_text\": 0.0, \"secs\": 37.4, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}"
+ ],
+ "autofixed": [],
+ "job_sha": "ee4f5fed719f68c7c25551e6d21eea32504f16f0",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": null,
+  "max_zoom": 3.1,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/tencent-448m-ubisoft-vantage-studios-insider-gaming-look-1.jpg",
+  "cards/2026-12/tencent-448m-ubisoft-vantage-studios-insider-gaming-look-2.jpg",
+  "cards/2026-12/tencent-448m-ubisoft-vantage-studios-insider-gaming-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:neon_c (stills only (order of 10 Dec): official Steam page images)",
+ "shot_read": {
+  "secs": 3.1,
+  "files": {
+   "tencent-vantage-acshadows-still-0.jpg": {
+    "secs": 0.6,
+    "cached": false,
+    "stages": {
+     "decode": 0.2,
+     "autofocus": 0.5,
+     "ocr": 0.5,
+     "smear": 0.5,
+     "scenes": 0.5
+    },
+    "incomplete": null
+   },
+   "tencent-vantage-acshadows-still-2.jpg": {
+    "secs": 0.5,
+    "cached": false,
+    "stages": {
+     "decode": 0.2,
+     "autofocus": 0.5,
+     "ocr": 0.5,
+     "smear": 0.5,
+     "scenes": 0.5
+    },
+    "incomplete": null
+   },
+   "tencent-vantage-acshadows-still-3.jpg": {
+    "secs": 0.5,
+    "cached": false,
+    "stages": {
+     "decode": 0.2,
+     "autofocus": 0.5,
+     "ocr": 0.5,
+     "smear": 0.5,
+     "scenes": 0.5
+    },
+    "incomplete": null
+   },
+   "tencent-vantage-acshadows-still-4.jpg": {
+    "secs": 0.5,
+    "cached": false,
+    "stages": {
+     "decode": 0.2,
+     "autofocus": 0.5,
+     "ocr": 0.5,
+     "smear": 0.5,
+     "scenes": 0.5
+    },
+    "incomplete": null
+   },
+   "tencent-vantage-acshadows-still-5.jpg": {
+    "secs": 0.5,
+    "cached": false,
+    "stages": {
+     "decode": 0.2,
+     "autofocus": 0.5,
+     "ocr": 0.5,
+     "smear": 0.5,
+     "scenes": 0.5
+    },
+    "incomplete": null
+   },
+   "tencent-vantage-acshadows-still-1.jpg": {
+    "secs": 0.5,
+    "cached": false,
+    "stages": {
+     "decode": 0.2,
+     "autofocus": 0.5,
+     "ocr": 0.5,
+     "smear": 0.5,
+     "scenes": 0.5
+    },
+    "incomplete": null
+   }
+  }
+ },
+ "job_path": "jobs/done/tencent-448m-ubisoft-vantage-studios-insider-gaming.json",
+ "stage_minutes": {
+  "queue": 0.5,
+  "setup": 0.15,
+  "fetch": 0.12,
+  "shots": 0.03,
+  "checks": 0.15,
+  "render": 2.62,
+  "after": 0.31,
+  "job": 3.23
+ }
+}
