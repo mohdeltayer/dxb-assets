@@ -31,49 +31,64 @@
  "shots": [
   [
    "death-stranding-directors-cut-arabic-steam-death-stranding-director-s-cut-launch-trailer-esrb.mp4",
-   0.0,
+   16.91,
    3.8,
-   null
+   [
+    [
+     0.0,
+     0.459
+    ]
+   ]
   ],
   [
    "death-stranding-directors-cut-arabic-steam-death-stranding-director-s-cut-launch-trailer-esrb.mp4",
-   0.0,
+   2.34,
    2.2,
    null
   ],
   [
    "death-stranding-directors-cut-arabic-steam-death-stranding-director-s-cut-launch-trailer-esrb.mp4",
-   0.0,
+   2.34,
    2.2,
    null
   ],
   [
    "death-stranding-directors-cut-arabic-steam-death-stranding-director-s-cut-launch-trailer-esrb.mp4",
-   0.0,
+   2.34,
    2.2,
    null
   ],
   [
    "death-stranding-directors-cut-arabic-steam-death-stranding-director-s-cut-launch-trailer-esrb.mp4",
-   0.0,
+   51.13,
    2.6,
-   null
+   [
+    [
+     0.0,
+     0.316
+    ]
+   ]
   ],
   [
    "death-stranding-directors-cut-arabic-steam-death-stranding-director-s-cut-launch-trailer-esrb.mp4",
-   0.0,
+   82.93,
    2.6,
-   null
+   [
+    [
+     0.0,
+     0.0
+    ]
+   ]
   ],
   [
    "death-stranding-directors-cut-arabic-steam-death-stranding-director-s-cut-launch-trailer-esrb.mp4",
-   0.0,
+   2.34,
    2.2,
    null
   ],
   [
    "death-stranding-directors-cut-arabic-steam-death-stranding-director-s-cut-launch-trailer-esrb.mp4",
-   0.0,
+   2.34,
    2.2,
    null
   ]
@@ -133,7 +148,7 @@
  "source": "متجر Steam",
  "date": "10 Dec 2026",
  "theme": "gold",
- "style": null,
+ "style": "lines",
  "template": "trailer",
  "skin": "house",
  "cut": false,
@@ -166,18 +181,39 @@
  },
  "opener_hook": "تدعم Death Stranding\nالترجمة العربية",
  "hook_short": "تدعم Death Stranding\nالترجمة العربية",
- "shots_auto": [
-  0,
-  1,
-  2,
-  3,
-  4,
-  5,
-  6,
-  7
- ],
  "rerender": {
   "reason": "text check",
   "note": "attempt 2, step down: shorter text, the game named as Death Stranding (game_short), studio clause dropped; attempt 1 stopped at the text check with two Latin-first lines"
+ },
+ "opener": {
+  "auto": true
+ },
+ "layout": "showcase",
+ "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+ "showcase_bg": "flat",
+ "showcase_rows": 3,
+ "showcase_fit": "full",
+ "story_blocks": true,
+ "head_size": 76,
+ "jingle": "hijaz",
+ "sound": "hijaz",
+ "freshness": {
+  "assets": [
+   {
+    "file": "death-stranding-directors-cut-arabic-steam-death-stranding-director-s-cut-launch-trailer-esrb.mp4",
+    "kind": "video",
+    "date": "2025-06-24",
+    "how": "steam upload stamp"
+   },
+   {
+    "file": "death-stranding-directors-cut-arabic-steam-death-stranding-director-s-cut-photo-mode-esrb.mp4",
+    "kind": "video",
+    "date": "2025-06-24",
+    "how": "steam upload stamp"
+   }
+  ],
+  "latest_release": "2022-03-30",
+  "actions": [],
+  "secs": 0.5
  }
 }
