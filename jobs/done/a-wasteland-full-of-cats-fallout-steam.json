@@ -23,103 +23,108 @@
  "shots": [
   [
    "a-wasteland-full-of-cats-fallout-steam-launch-trailer.mp4",
-   0.0,
-   3.8,
-   null
+   64.3,
+   2.8,
+   [
+    [
+     0.0,
+     0.497
+    ]
+   ]
   ],
   [
    "a-wasteland-full-of-cats-fallout-steam-launch-trailer.mp4",
-   0.0,
+   3.07,
    2.34,
    null
   ],
   [
    "a-wasteland-full-of-cats-fallout-steam-launch-trailer.mp4",
-   0.0,
+   3.07,
    2.34,
    null
   ],
   [
    "a-wasteland-full-of-cats-fallout-steam-launch-trailer.mp4",
-   0.0,
+   3.07,
    2.34,
    null
   ],
   [
    "a-wasteland-full-of-cats-fallout-steam-launch-trailer.mp4",
-   0.0,
+   3.07,
    2.67,
    null
   ],
   [
    "a-wasteland-full-of-cats-fallout-steam-launch-trailer.mp4",
-   0.0,
+   3.07,
    2.67,
    null
   ],
   [
    "a-wasteland-full-of-cats-fallout-steam-launch-trailer.mp4",
-   0.0,
+   3.07,
    2.2,
    null
   ],
   [
    "a-wasteland-full-of-cats-fallout-steam-launch-trailer.mp4",
-   0.0,
+   3.07,
    2.2,
    null
   ],
   [
    "a-wasteland-full-of-cats-fallout-steam-launch-trailer.mp4",
-   0.0,
+   3.07,
    2.2,
    null
   ],
   [
    "a-wasteland-full-of-cats-fallout-steam-launch-trailer.mp4",
-   0.0,
+   3.07,
    2.64,
    null
   ],
   [
    "a-wasteland-full-of-cats-fallout-steam-launch-trailer.mp4",
-   0.0,
+   3.07,
    2.64,
    null
   ],
   [
    "a-wasteland-full-of-cats-fallout-steam-launch-trailer.mp4",
-   0.0,
+   3.07,
    2.2,
    null
   ],
   [
    "a-wasteland-full-of-cats-fallout-steam-launch-trailer.mp4",
-   0.0,
+   3.07,
    2.2,
    null
   ],
   [
    "a-wasteland-full-of-cats-fallout-steam-launch-trailer.mp4",
-   0.0,
+   3.07,
    2.2,
    null
   ],
   [
    "a-wasteland-full-of-cats-fallout-steam-launch-trailer.mp4",
-   0.0,
+   3.07,
    2.2,
    null
   ],
   [
    "a-wasteland-full-of-cats-fallout-steam-launch-trailer.mp4",
-   0.0,
+   3.07,
    2.2,
    null
   ],
   [
    "a-wasteland-full-of-cats-fallout-steam-launch-trailer.mp4",
-   0.0,
+   3.07,
    2.2,
    null
   ]
@@ -227,7 +232,7 @@
  "source": "Devcats · Steam، ولقطات من Devcats",
  "date": "9 Dec 2026",
  "theme": "playful",
- "style": null,
+ "style": "lines",
  "template": "trailer",
  "skin": "house",
  "cut": false,
@@ -265,30 +270,36 @@
  "platforms": [
   "PC"
  ],
- "shots_auto": [
-  0,
-  1,
-  2,
-  3,
-  4,
-  5,
-  6,
-  7,
-  8,
-  9,
-  10,
-  11,
-  12,
-  13,
-  14,
-  15,
-  16
- ],
  "hook_names": [
   "Fallout"
  ],
  "rerender": {
   "reason": "text check",
   "note": "attempt 2 of 2: the cover hook names Fallout, declared in hook_names (the game is set in the Fallout world; its own name is too long for a two-line hook); hook shortened"
+ },
+ "opener": {
+  "auto": true
+ },
+ "layout": "showcase",
+ "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+ "showcase_bg": "flat",
+ "showcase_rows": 3,
+ "showcase_fit": "full",
+ "story_blocks": true,
+ "head_size": 76,
+ "jingle": "launch",
+ "sound": "launch",
+ "freshness": {
+  "assets": [
+   {
+    "file": "a-wasteland-full-of-cats-fallout-steam-launch-trailer.mp4",
+    "kind": "video",
+    "date": "2026-12-06",
+    "how": "steam upload stamp"
+   }
+  ],
+  "latest_release": "2026-12-09",
+  "actions": [],
+  "secs": 0.8
  }
 }
