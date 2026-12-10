@@ -4466,3 +4466,17 @@ third render ran 35 minutes and was stopped. The commonest render fault of the n
 lines at 84 px (about 16 characters a line with a Latin name): Salt and Sacrilege, GTA VI online, Call of Juarez. Items
 13 (overlap expiry and topic matching), 14 (autofix at intake, with a replay card first) and 15 (dispatch timeout) are
 for Saturday 12 Dec.
+
+## Quick-post image: watermark on the picture, strip below it (Mohammad, 10 Dec 2026)
+Order before The Game Awards (11 Dec 04:30 Dubai), server work only, no change to Reels or the hourly task. Built:
+templates/quickmark.py (the image), .github/workflows/quick-image.yml (inputs url, source, date, name; output
+cards/quick/YYYY-MM/<name>.jpg and .json on main; setup-python 3.12 with pinned pillow 11.0.0, numpy 2.1.3,
+opencv-python-headless 4.10.0.84, after the runner's own cv2 had no CascadeClassifier on the first three runs), the
+lane:quick label kept out of the Reel duplicate gate (publercheck.reels_only in gate, server_gate and posts) and counted
+apart in the cadence (cadence.is_quick, keeper ahead count, workorder.quick_only, serverpost), the quick_watermark switch,
+READ-FIRST 4l. Tests on three real pictures (workflow runs, dispatch to ready): Spider-Man 2 landscape library hero 18 s
+(bottom right), Spider-Man 2 portrait capsule 18 s (bottom right), Like a Dragon: Infinite Wealth bright screenshot with
+the party portraits at the bottom right 18 s (bottom right had a face, bottom left covered HUD text, so the watermark
+took the cleanest stretch of the bottom edge at 20% from the left). Two fixes after the first look: the watermark floor
+raised from 30 to 44 px (the handle was about 9 px on a 600 px capsule) and a darker fade on bright ground. Live after
+my own check (watermark readable, strip below, nothing covered); Mohammad looks after.

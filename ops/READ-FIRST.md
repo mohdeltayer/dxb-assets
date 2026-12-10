@@ -334,6 +334,29 @@ render; both are time-boxed and never stop a Reel. When you schedule by hand, ad
 (cards/YYYY-MM/<name>-quality.json "label") to the Publer labels and look at the cover; when freshness wrote a
 caption_note, put it in the Instagram caption before the source line. STYLE.md has the detail.
 
+## 4l. Quick-post image (Mohammad, 10 Dec 2026; for X and Threads quick posts)
+One official image in, one branded image out: the picture whole (not cropped, not recoloured), our watermark on it (play
+mark, «ديجيتال لاونج», @the_digilounge; bottom right, else bottom left, else top left, else the cleanest stretch of the
+bottom or top edge; never on a face, logo or printed text) and a strip BELOW it as extra height (mark and name right,
+«المصدر: ...» centre, date left). Code: templates/quickmark.py; workflow: .github/workflows/quick-image.yml. Measured
+10 Dec: 18 s from dispatch to ready.
+1. Pick the image: an official URL only (publisher or studio site, platform blog, store page such as Steam, PlayStation,
+   Nintendo or Xbox, the press kit). Never a fan upload, a social repost (x.com, twimg, reddit, imgur, discord, fandom
+   and the like are refused by the script), leaked or datamined material, or another outlet's own photo.
+2. Dispatch (one call; name = the story id, lower case):
+   gh api -X POST repos/mohdeltayer/dxb-assets/actions/workflows/quick-image.yml/dispatches -f ref=main \
+     -f "inputs[url]=<official image url>" -f "inputs[source]=<source, Arabic first, e.g. نينتيندو (Nintendo)>" \
+     -f "inputs[date]=<10 Dec 2026>" -f "inputs[name]=<story id>"
+3. Poll the json through the contents API every 4 s, for at most 120 s from the dispatch (never poll the raw image URL:
+   a cached 404 can stick):
+   gh api "repos/mohdeltayer/dxb-assets/contents/cards/quick/<YYYY-MM>/<story id>.json?ref=main" -H "Accept: application/vnd.github.raw"
+   The json appears only when the image is good. Its "image" field is the public URL to attach (media_url).
+4. Nothing after 120 s, a failed run, or the switch off (ops/cadence.json "quick_watermark": false): post the X and
+   Threads quick post as text only. Never attach the original unmarked picture, and never a picture made any other way.
+5. Submit on X and Threads with the labels kind:quick, lane:quick, tpl:quick and story:<story id>. The Reel duplicate
+   check (publercheck.py gate) ignores lane:quick posts, and the cadence counts quick posts apart from Reels (their own
+   quick_spacing_min; they never fill a Reel gap or the two-ahead count).
+
 ## 5. Never
 - Clone dxb-assets in full (33 GB), or run `git log --stat`, `-p` or blame (each pulls media blobs).
 - Post without the ledger and Publer check, or past a hold, a deadline answer, or the gate.

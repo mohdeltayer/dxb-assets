@@ -976,3 +976,12 @@ hold, other (overlap names the earlier post and its date). Server switches in op
 the first report, no update.new: dropped, reason old), corrected_versions (only posts live or scheduled in Publer make a
 duplicate), slip_stills_fallback (no decode-clean official video: official stills). A half-hourly scheduled task at :42
 schedules built Reels until PUBLER_POST_KEY is on the repository. Detail: docs/history.md under the same heading.
+
+## Quick-post image: watermark on the picture, strip below it (Mohammad, 10 Dec 2026)
+X and Threads quick posts carry one official image made by quick-image.yml (templates/quickmark.py): the picture whole,
+the watermark on it (play mark, «ديجيتال لاونج», @the_digilounge, about 70% on a soft dark fade, inset 5%; bottom right,
+else bottom left, else top left, else the cleanest stretch of an edge; never on a face, logo or printed text) and a
+strip of about 6% added below it (ground #141332, azure rule; mark and name right, «المصدر: ...» centre, date left in
+Western digits; Dubai type). JPEG, long side up to 2048 px, under 5 MB. Official image URLs only. A failure or 2 minutes
+without the image: text only; an unmarked image is never posted. Labels lane:quick (the Reel duplicate gate ignores
+them; cadence counts them apart from Reels). Switch: ops/cadence.json quick_watermark. The call: ops/READ-FIRST.md 4l.

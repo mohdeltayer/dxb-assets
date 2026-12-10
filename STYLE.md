@@ -1640,3 +1640,16 @@ hold, other (overlap names the earlier post and its date). Server switches in op
 the first report, no update.new: dropped, reason old), corrected_versions (only posts live or scheduled in Publer make a
 duplicate), slip_stills_fallback (no decode-clean official video: official stills). A half-hourly scheduled task at :42
 schedules built Reels until PUBLER_POST_KEY is on the repository. Detail: docs/history.md under the same heading.
+
+## Quick-post image: watermark on the picture, strip below it (Mohammad, 10 Dec 2026)
+1. The picture full: not cropped, not recoloured, only scaled down to a long side of 2048 px. No headline, chip or frame.
+2. Watermark on the picture: the play mark, «ديجيتال لاونج» (Bold) and @the_digilounge (Medium), mark at 4% of the width
+   (44 px at least), about 70% opacity on a soft dark fade (darker over bright ground), inset 5% from the edges. Places in
+   order: bottom right, bottom left, top left; a place with a face or dense edges (printed text, a logo, a HUD) is
+   skipped; with every corner busy, the cleanest stretch of the bottom or top edge without a face.
+3. Strip below the picture as extra height, never over it: about 6% of the picture height (56 to 160 px), ground #141332,
+   a thin azure rule on top; right to left: mark and name, «المصدر: <source>» in the centre (Arabic first; the Latin
+   bracket drops before the text shrinks too far), the date on the left in Western digits («10 ديسمبر 2026»). No pink.
+4. Both always present: a crop that loses the strip still shows the watermark.
+5. Landscape, square and portrait alike; JPEG under 5 MB.
+6. Failure or 2 minutes: no image, the post goes as text. Switch: ops/cadence.json quick_watermark.
