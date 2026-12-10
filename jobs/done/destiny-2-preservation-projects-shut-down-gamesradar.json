@@ -18,50 +18,84 @@
    "start": 0,
    "seconds": 120,
    "trailer_id": "1085660"
+  },
+  {
+   "file": "project-dawn-surface-project-dawn.mp4",
+   "steam": 2475800,
+   "trailer": "Surface: Project Dawn",
+   "start": 0,
+   "seconds": 90,
+   "trailer_id": "2475800",
+   "game": "Project Dawn"
+  },
+  {
+   "file": "destiny-2-preservation-projects-shut-down-gamesradar-newart-0.jpg",
+   "note": "official still of the new content, from https://www.gamesradar.com/games/destiny/destiny-2-preservation-projects-shut-down-after-meeting-with-bungie-this-is-actually-the-best-possible-outcome/",
+   "url": "https://cdn.mos.cms.futurecdn.net/H2iMzCRCe9KpwgV8DvaiH3-1920-80.jpg"
+  },
+  {
+   "file": "destiny-2-preservation-projects-shut-down-gamesradar-newart-1.jpg",
+   "note": "official still of the new content, from https://www.gamesradar.com/games/destiny/destiny-2-preservation-projects-shut-down-after-meeting-with-bungie-this-is-actually-the-best-possible-outcome/",
+   "url": "https://cdn.mos.cms.futurecdn.net/H2iMzCRCe9KpwgV8DvaiH3-1200-80.jpg"
   }
  ],
  "shots": [
   [
-   "destiny-2-preservation-projects-shut-down-gamesradar-d2collection-en.mp4",
-   "auto",
+   "destiny-2-preservation-projects-shut-down-gamesradar-newart-0.jpg",
+   null,
+   3.0,
+   0.5
+  ],
+  [
+   "destiny-2-preservation-projects-shut-down-gamesradar-newart-1.jpg",
+   null,
+   3.0,
+   0.5
+  ],
+  [
+   "project-dawn-surface-project-dawn.mp4",
+   43.52,
    3.8,
-   null
+   0.62
   ],
   [
-   "destiny-2-preservation-projects-shut-down-gamesradar-d2collection-en.mp4",
-   "auto",
+   "project-dawn-surface-project-dawn.mp4",
+   37.65,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.468
+    ]
+   ]
   ],
   [
-   "destiny-2-preservation-projects-shut-down-gamesradar-d2collection-en.mp4",
-   "auto",
+   "project-dawn-surface-project-dawn.mp4",
+   40.45,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.634
+    ]
+   ]
   ],
   [
-   "destiny-2-preservation-projects-shut-down-gamesradar-d2collection-en.mp4",
-   "auto",
+   "project-dawn-surface-project-dawn.mp4",
+   33.78,
    2.2,
-   null
+   0.17
   ],
   [
-   "destiny-2-preservation-projects-shut-down-gamesradar-d2collection-en.mp4",
-   "auto",
+   "project-dawn-surface-project-dawn.mp4",
+   51.05,
    2.2,
-   null
-  ],
-  [
-   "destiny-2-preservation-projects-shut-down-gamesradar-d2collection-en.mp4",
-   "auto",
-   2.2,
-   null
-  ],
-  [
-   "destiny-2-preservation-projects-shut-down-gamesradar-d2collection-en.mp4",
-   "auto",
-   2.2,
-   null
+   [
+    [
+     0.0,
+     0.562
+    ]
+   ]
   ]
  ],
  "lines": [
@@ -93,8 +127,17 @@
  "credits": [
   [
    0,
+   1,
+   "المصدر: GamesRadar · اللقطات: صورة رسمية للمحتوى الجديد",
+   {
+    "size": 40,
+    "band": true
+   }
+  ],
+  [
+   2,
    6,
-   "المصدر: غيمز رادار (GamesRadar)،\nولقطات من بانجي (Bungie)",
+   "المصدر: GamesRadar · اللقطات: من اللعبة الأساسية لا من العرض الجديد",
    {
     "size": 40,
     "band": true
@@ -119,13 +162,13 @@
  "source": "غيمز رادار (GamesRadar)، ولقطات من بانجي (Bungie)",
  "date": "10 Dec 2026",
  "theme": "gold",
- "style": null,
+ "style": "lines",
  "template": "trailer",
  "skin": "house",
  "cut": false,
  "track": [
-  "destiny-2-preservation-projects-shut-down-gamesradar-d2collection-en.mp4",
-  0.0
+  "project-dawn-surface-project-dawn.mp4",
+  43.52
  ],
  "track_from_first_shot": true,
  "angle": {
@@ -162,5 +205,38 @@
   "PC",
   "PS5",
   "Xbox"
- ]
+ ],
+ "opener": {
+  "auto": true
+ },
+ "layout": "showcase",
+ "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+ "showcase_bg": "flat",
+ "showcase_rows": 3,
+ "showcase_fit": "full",
+ "story_blocks": true,
+ "head_size": 76,
+ "jingle": "neon_c",
+ "sound": "neon_c",
+ "freshness": {
+  "assets": [
+   {
+    "file": "destiny-2-preservation-projects-shut-down-gamesradar-d2collection-en.mp4",
+    "kind": "video",
+    "date": "2026-06-09",
+    "how": "steam upload stamp"
+   },
+   {
+    "file": "project-dawn-surface-project-dawn.mp4",
+    "kind": "video",
+    "date": "2025-06-26",
+    "how": "steam upload stamp"
+   }
+  ],
+  "latest_release": "2019-10-01",
+  "actions": [],
+  "secs": 0.5
+ },
+ "stylised": false,
+ "showcase_fallback": false
 }

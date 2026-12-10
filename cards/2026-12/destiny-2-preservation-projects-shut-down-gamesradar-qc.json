@@ -1,0 +1,445 @@
+{
+ "name": "destiny-2-preservation-projects-shut-down-gamesradar",
+ "out": "cards/2026-12/destiny-2-preservation-projects-shut-down-gamesradar-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "game footage",
+   "detail": "no official footage found for Project Golden Age, Project Sunrise, Bungie: those blocks keep the story's footage"
+  },
+  {
+   "stage": "pace",
+   "detail": "pace: nothing changes for 5.0 s at 0.0, 4.6 s at 5.3, 5.7 s at 15.3 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
+  },
+  {
+   "stage": "credit",
+   "detail": "credit ladder step 6 (two lines): «المصدر: GamesRadar · اللقطات: صورة رسمية للمحتوى الجديد» -> «المصدر: GamesRadar / اللقطات: صورة رسمية للمحتوى الجديد» at 40 px"
+  },
+  {
+   "stage": "credit",
+   "detail": "credit ladder step 6 (two lines): «المصدر: GamesRadar · اللقطات: من اللعبة الأساسية لا من العرض الجديد» -> «المصدر: GamesRadar / اللقطات: من اللعبة الأساسية لا من العرض الجديد» at 40 px"
+  },
+  {
+   "stage": "lifeless",
+   "detail": "lifeless score 41.1 (still_share 0.27, longest still 5.0 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": "reel",
+   "step": "b",
+   "why": "trailer news: 2 official still(s) of the new content (3 s each, push-in only) from https://www.gamesradar.com/games/destiny/destiny-2-preservation-projects-shut-down-after-meeting-with-bungie-this-is-actually-the-best-possible-outcome/, then 5 shot(s) of the game's own trailers credited as the base "
+  },
+  {
+   "kind": "picture",
+   "slot": 1,
+   "step": "frames",
+   "why": "moved to project-dawn-surface-project-dawn.mp4 at 55.57 s (washed out)"
+  },
+  {
+   "kind": "picture",
+   "slot": 4,
+   "step": "frames",
+   "why": "moved to project-dawn-surface-project-dawn.mp4 at 28.25 s (no clear subject (85% empty); soft or blurred (2.8); washed out)"
+  },
+  {
+   "kind": "picture",
+   "slot": 6,
+   "step": "frames",
+   "why": "moved to project-dawn-surface-project-dawn.mp4 at 62.41 s (soft or blurred (2.7))"
+  },
+  {
+   "kind": "text",
+   "slot": "reel",
+   "step": "a",
+   "why": "soft shade under line group(s) [1]: bright footage behind them"
+  }
+ ],
+ "job_to_pass_min": 7.3,
+ "at": "2026-12-10T23:20:33Z",
+ "findings": [],
+ "notes": [
+  "first frame: shot 0 destiny-2-preservation-projects-shut-down-gamesradar-d2collection-en.mp4 starts at 0.0 s, the video at 1.65 s; its first 1.65 s are lost",
+  "first frame: shot 1 destiny-2-preservation-projects-shut-down-gamesradar-d2collection-en.mp4 starts at 0.0 s, the video at 1.65 s; its first 1.65 s are lost",
+  "first frame: shot 2 destiny-2-preservation-projects-shut-down-gamesradar-d2collection-en.mp4 starts at 0.0 s, the video at 1.65 s; its first 1.65 s are lost",
+  "first frame: shot 3 destiny-2-preservation-projects-shut-down-gamesradar-d2collection-en.mp4 starts at 0.0 s, the video at 1.65 s; its first 1.65 s are lost",
+  "first frame: shot 4 destiny-2-preservation-projects-shut-down-gamesradar-d2collection-en.mp4 starts at 0.0 s, the video at 1.65 s; its first 1.65 s are lost",
+  "first frame: shot 5 destiny-2-preservation-projects-shut-down-gamesradar-d2collection-en.mp4 starts at 0.0 s, the video at 1.65 s; its first 1.65 s are lost",
+  "first frame: shot 6 destiny-2-preservation-projects-shut-down-gamesradar-d2collection-en.mp4 starts at 0.0 s, the video at 1.65 s; its first 1.65 s are lost",
+  "length 25.4 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "pace: nothing changes for 5.0 s at 0.0, 4.6 s at 5.3, 5.7 s at 15.3 (change every 4 s)",
+  "render_job: audio split: applied; music_pct 91.4; leak_pct 0.1; cache {'hit': 0, 'miss': 3}; separate_secs 8.6; secs 14.5",
+  "render_job: lifeless: {\"score\": 41.1, \"still_share\": 0.27, \"longest_still\": 5.0, \"cuts_per_10s\": 1.14, \"held_under_text\": 0.0, \"secs\": 26.3, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}",
+  "estimate: headline: 23 characters on one line with a Latin name: about 22 fit; cut or rebreak (estimate; the server font check is final)"
+ ],
+ "autofixed": [
+  {
+   "where": "shot 2",
+   "rule": "auto_shots",
+   "what": "project-dawn-surface-project-dawn.mp4 at 43.52 s for 3.8 s, focus 0.458 (nothing free in destiny-2-preservation-projects-shut-down-gamesradar-d2collection-en.mp4)"
+  },
+  {
+   "where": "shot 3",
+   "rule": "auto_shots",
+   "what": "project-dawn-surface-project-dawn.mp4 at 37.65 s for 2.2 s, focus 0.468 (nothing free in destiny-2-preservation-projects-shut-down-gamesradar-d2collection-en.mp4)"
+  },
+  {
+   "where": "shot 4",
+   "rule": "auto_shots",
+   "what": "project-dawn-surface-project-dawn.mp4 at 40.45 s for 2.2 s, focus 0.634 (nothing free in destiny-2-preservation-projects-shut-down-gamesradar-d2collection-en.mp4)"
+  },
+  {
+   "where": "shot 5",
+   "rule": "auto_shots",
+   "what": "project-dawn-surface-project-dawn.mp4 at 33.78 s for 2.2 s, focus 0.464 (nothing free in destiny-2-preservation-projects-shut-down-gamesradar-d2collection-en.mp4)"
+  },
+  {
+   "where": "shot 6",
+   "rule": "auto_shots",
+   "what": "project-dawn-surface-project-dawn.mp4 at 51.05 s for 2.2 s, focus 0.562 (nothing free in destiny-2-preservation-projects-shut-down-gamesradar-d2collection-en.mp4)"
+  },
+  {
+   "where": "shot 2",
+   "rule": "subject_cut",
+   "what": "focus [[0.0, 0.458]] to 0.62: the subject stays inside the window",
+   "before": [
+    "project-dawn-surface-project-dawn.mp4",
+    43.52,
+    3.8,
+    [
+     [
+      0.0,
+      0.458
+     ]
+    ]
+   ],
+   "after": [
+    "project-dawn-surface-project-dawn.mp4",
+    43.52,
+    3.8,
+    0.62
+   ]
+  },
+  {
+   "where": "shot 5",
+   "rule": "subject_cut",
+   "what": "focus [[0.0, 0.464]] to 0.17: the subject stays inside the window",
+   "before": [
+    "project-dawn-surface-project-dawn.mp4",
+    33.78,
+    2.2,
+    [
+     [
+      0.0,
+      0.464
+     ]
+    ]
+   ],
+   "after": [
+    "project-dawn-surface-project-dawn.mp4",
+    33.78,
+    2.2,
+    0.17
+   ]
+  }
+ ],
+ "job_sha": "533ac8afb54d62a84aafba0126b4d85c1965a521",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 720,
+  "max_zoom": 2.67,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/destiny-2-preservation-projects-shut-down-gamesradar-look-1.jpg",
+  "cards/2026-12/destiny-2-preservation-projects-shut-down-gamesradar-look-2.jpg",
+  "cards/2026-12/destiny-2-preservation-projects-shut-down-gamesradar-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "trailer",
+ "shot_read": {
+  "secs": 44.3,
+  "files": {
+   "destiny-2-preservation-projects-shut-down-gamesradar-d2collection-en.mp4": {
+    "secs": 27.4,
+    "cached": false,
+    "stages": {
+     "decode": 12.6,
+     "autofocus": 24.3,
+     "ocr": 24.3,
+     "smear": 27.2,
+     "scenes": 27.4
+    },
+    "incomplete": null
+   },
+   "project-dawn-surface-project-dawn.mp4": {
+    "secs": 16.9,
+    "cached": false,
+    "stages": {
+     "decode": 3.9,
+     "autofocus": 16.7,
+     "ocr": 16.7,
+     "smear": 16.7,
+     "scenes": 16.9
+    },
+    "incomplete": null
+   }
+  }
+ },
+ "job_path": "jobs/done/destiny-2-preservation-projects-shut-down-gamesradar.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.18,
+  "fetch": 0.97,
+  "shots": 0.8,
+  "checks": 1.77,
+  "render": 2.46,
+  "after": 0.58,
+  "job": 6.6
+ },
+ "job_after_autofix": {
+  "name": "destiny-2-preservation-projects-shut-down-gamesradar",
+  "story": "2026-12-10-destiny-2-preservation-projects-shut-down-gamesradar",
+  "footage_source": "steam:1085660",
+  "kind_news": "update",
+  "story_class": "trailer",
+  "story_class_why": "kind update",
+  "skin_why": "genre shooter: its kit is not built yet (skins.KITS scifi, fantasy)",
+  "built_by": "server-slip",
+  "render_lane": "server",
+  "out": "cards/2026-12/destiny-2-preservation-projects-shut-down-gamesradar-reel-v1.mp4",
+  "split_fallback": "ladder",
+  "footage": [
+   {
+    "file": "destiny-2-preservation-projects-shut-down-gamesradar-d2collection-en.mp4",
+    "steam": 1085660,
+    "trailer": "D2Collection - EN",
+    "start": 0,
+    "seconds": 120,
+    "trailer_id": "1085660"
+   },
+   {
+    "file": "project-dawn-surface-project-dawn.mp4",
+    "steam": 2475800,
+    "trailer": "Surface: Project Dawn",
+    "start": 0,
+    "seconds": 90,
+    "trailer_id": "2475800",
+    "game": "Project Dawn"
+   },
+   {
+    "file": "destiny-2-preservation-projects-shut-down-gamesradar-newart-0.jpg",
+    "note": "official still of the new content, from https://www.gamesradar.com/games/destiny/destiny-2-preservation-projects-shut-down-after-meeting-with-bungie-this-is-actually-the-best-possible-outcome/",
+    "url": "https://cdn.mos.cms.futurecdn.net/H2iMzCRCe9KpwgV8DvaiH3-1920-80.jpg"
+   },
+   {
+    "file": "destiny-2-preservation-projects-shut-down-gamesradar-newart-1.jpg",
+    "note": "official still of the new content, from https://www.gamesradar.com/games/destiny/destiny-2-preservation-projects-shut-down-after-meeting-with-bungie-this-is-actually-the-best-possible-outcome/",
+    "url": "https://cdn.mos.cms.futurecdn.net/H2iMzCRCe9KpwgV8DvaiH3-1200-80.jpg"
+   }
+  ],
+  "shots": [
+   [
+    "destiny-2-preservation-projects-shut-down-gamesradar-newart-0.jpg",
+    null,
+    3.0,
+    0.5
+   ],
+   [
+    "destiny-2-preservation-projects-shut-down-gamesradar-newart-1.jpg",
+    null,
+    3.0,
+    0.5
+   ],
+   [
+    "project-dawn-surface-project-dawn.mp4",
+    43.52,
+    3.8,
+    0.62
+   ],
+   [
+    "project-dawn-surface-project-dawn.mp4",
+    37.65,
+    2.2,
+    [
+     [
+      0.0,
+      0.468
+     ]
+    ]
+   ],
+   [
+    "project-dawn-surface-project-dawn.mp4",
+    40.45,
+    2.2,
+    [
+     [
+      0.0,
+      0.634
+     ]
+    ]
+   ],
+   [
+    "project-dawn-surface-project-dawn.mp4",
+    33.78,
+    2.2,
+    0.17
+   ],
+   [
+    "project-dawn-surface-project-dawn.mp4",
+    51.05,
+    2.2,
+    [
+     [
+      0.0,
+      0.562
+     ]
+    ]
+   ]
+  ],
+  "lines": [
+   [
+    1,
+    3,
+    [
+     [
+      "وفق تقرير غيمز رادار، قال\nالقائمون على المشاريع إن الإيقاف",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    4,
+    6,
+    [
+     [
+      "كان طوعيًا، وليس بقرار من Bungie\nأو من شركة Sony المالكة لها",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    1,
+    "المصدر: GamesRadar · اللقطات: صورة رسمية للمحتوى الجديد",
+    {
+     "size": 40,
+     "band": true
+    }
+   ],
+   [
+    2,
+    6,
+    "المصدر: GamesRadar · اللقطات: من اللعبة الأساسية لا من العرض الجديد",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ],
+  "spoken": "توقفت ثلاثة مشاريع لحفظ محتوى Destiny و Destiny 2 وتعديله، هي Project Golden Age و Project Sunrise و Project Dawn، بعد أن التقى مسؤولوها بقيادة Bungie في مقر الاستوديو في سياتل. وفق تقرير غيمز رادار، قال القائمون على المشاريع إن الإيقاف كان طوعيًا، وليس بقرار من Bungie أو من شركة Sony المالكة لها.",
+  "headline": "توقف 3 مشاريع لحفظ\nبعد Destiny لقاء Bungie",
+  "label": "تقرير",
+  "game": "Destiny 2",
+  "game_short": "Destiny 2",
+  "game_key": "destiny ii",
+  "genre": [
+   "shooter",
+   "online"
+  ],
+  "texts": {
+   "instagram": "تقرير: توقف 3 مشاريع لحفظ Destiny بعد لقاء Bungie\n\nتوقفت مشاريع Project Golden Age وProject Sunrise وProject Dawn، وكانت تسعى لاستعادة محتوى Destiny وDestiny 2 القديم وحفظه، بعد لقاء مسؤوليها بقيادة Bungie في سياتل. وقال القائمون عليها إن الإيقاف كان طوعيًا، وليس بقرار من Bungie أو Sony.\n\nاللقطات من لعبة Destiny 2.\n\nالمصدر: غيمز رادار (GamesRadar).\n\n#ألعاب #أخبار_الألعاب #Destiny2 #Bungie",
+   "x": "تقرير: توقف 3 مشاريع لحفظ Destiny بعد لقاء مسؤوليها بقيادة Bungie. وقال القائمون عليها إن الإيقاف كان طوعيًا. المصدر: غيمز رادار (GamesRadar).",
+   "threads": "تقرير: توقف 3 مشاريع لحفظ Destiny وتعديلها بعد لقاء مسؤوليها بقيادة Bungie في سياتل.\n\nوقال القائمون عليها إن الإيقاف كان طوعيًا، وليس بقرار من Bungie أو Sony.\n\nالمصدر: غيمز رادار (GamesRadar)"
+  },
+  "source": "غيمز رادار (GamesRadar)، ولقطات من بانجي (Bungie)",
+  "date": "10 Dec 2026",
+  "theme": "gold",
+  "style": "lines",
+  "template": "trailer",
+  "skin": "house",
+  "cut": false,
+  "track": [
+   "project-dawn-surface-project-dawn.mp4",
+   43.52
+  ],
+  "track_from_first_shot": true,
+  "angle": {
+   "why_now": "GamesRadar reported on 10 Dec 2026 that three Destiny preservation and modding projects shut down after meeting Bungie leaders.",
+   "what_it_means_here": "Destiny fans who followed the fan restoration projects learn they are over, and that it was voluntary."
+  },
+  "decision_log": {
+   "source": "server slip build (adv-20261117-server-news-line-editor-model Phase 1)",
+   "template": "trailer: kind update",
+   "skin": "house: genre shooter: its kit is not built yet (skins.KITS scifi, fantasy)",
+   "footage": "destiny-2-preservation-projects-shut-down-gamesradar-d2collection-en.mp4 from the resolver (steam:1085660)",
+   "shots": "server-picked clean stretches in source order (autoshots)",
+   "music": "the trailer's own sound from the first shot (sound ladder: split, music only, franchise theme, our bed)"
+  },
+  "reel_check": {
+   "source read and first report noted": "yes: GamesRadar: Destiny 2 preservation projects shut down after meeting with Bungie, 10 Dec 2026 22:15Z (intro read via Steam News hub copy) (https://www.gamesradar.com/games/destiny/destiny-2-preservation-projects-shut-down-after-meeting-with-bungie-this-is-actually-the-best-possible-outcome/); first report: GamesRadar 10 Dec 2026 22:15Z",
+   "not already posted (ledger find)": "yes: ledger.py find recorded in the story file at build",
+   "angle before lines": "yes: angle in the slip",
+   "one spoken paragraph, lines cut from it in order": "yes: slip.beats() keeps every word in order; the text check confirms it",
+   "names match names-ar": "yes: slip.name_flags() run; flags listed on the result for the editor",
+   "release verbs and house rules": "yes: slip.problems() (Arabic first, no em dash, Western digits, hashtags only on Instagram)",
+   "footage first, official": "yes: steam 1085660 from the resolver, decode clean",
+   "credit on every clip": "yes: one credit over every shot",
+   "sound": "yes: trailer sound from the first shot, split per shot on the server",
+   "picture matches the lines": "n/a: shots are picked by the server; the editor reviews the look frames at the ticket"
+  },
+  "opener_hook": "توقف 3 مشاريع لحفظ\nDestiny بعد لقاء Bungie",
+  "hook_short": "توقف 3 مشاريع Destiny",
+  "game_aliases": [
+   "Destiny 2",
+   "Destiny"
+  ],
+  "platforms": [
+   "PC",
+   "PS5",
+   "Xbox"
+  ],
+  "opener": {
+   "auto": true
+  },
+  "layout": "showcase",
+  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+  "showcase_bg": "flat",
+  "showcase_rows": 3,
+  "showcase_fit": "full",
+  "story_blocks": true,
+  "head_size": 76,
+  "jingle": "neon_c",
+  "sound": "neon_c",
+  "freshness": {
+   "assets": [
+    {
+     "file": "destiny-2-preservation-projects-shut-down-gamesradar-d2collection-en.mp4",
+     "kind": "video",
+     "date": "2026-06-09",
+     "how": "steam upload stamp"
+    },
+    {
+     "file": "project-dawn-surface-project-dawn.mp4",
+     "kind": "video",
+     "date": "2025-06-26",
+     "how": "steam upload stamp"
+    }
+   ],
+   "latest_release": "2019-10-01",
+   "actions": [],
+   "secs": 0.5
+  },
+  "stylised": false,
+  "showcase_fallback": false
+ }
+}
