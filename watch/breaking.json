@@ -1,10 +1,33 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-10T16:00:07Z",
- "seq": 1542,
+ "generated_at": "2026-12-10T16:25:09Z",
+ "seq": 1543,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 38778,
+   "source": "Xbox (YouTube)",
+   "source_kind": "youtube",
+   "title": "Guns of Eschaton – Launch Trailer",
+   "url": "https://www.youtube.com/watch?v=xvdpS7_07Oc",
+   "published": "2026-12-10T01:23Z",
+   "first_seen": "2026-12-10T16:25:04Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i1.ytimg.com/vi/xvdpS7_07Oc/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=xvdpS7_07Oc"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1543
+  }
+ ],
+ "recent": [
   {
    "id": 38753,
    "source": "Xbox Wire",
@@ -41,9 +64,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1542
-  }
- ],
- "recent": [
+  },
   {
    "id": 38707,
    "source": "Xbox (YouTube)",
@@ -926,76 +947,13 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1488
-  },
-  {
-   "id": 36978,
-   "source": "PlayStation (YouTube)",
-   "source_kind": "youtube",
-   "title": "I Am Cat: Vacation - Launch Trailer | PS VR2 Games",
-   "url": "https://www.youtube.com/watch?v=4ioilpQwK68",
-   "published": "2026-12-09T16:00Z",
-   "first_seen": "2026-12-09T16:20:05Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i1.ytimg.com/vi/4ioilpQwK68/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=4ioilpQwK68"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1487
-  },
-  {
-   "id": 36977,
-   "source": "Xbox (YouTube)",
-   "source_kind": "youtube",
-   "title": "Star Trek: Voyager - Across the Unknown - Year of Hell DLC - Now Available!",
-   "url": "https://www.youtube.com/watch?v=3u_PZp6aUxo",
-   "published": "2026-12-09T16:00Z",
-   "first_seen": "2026-12-09T16:10:14Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i4.ytimg.com/vi/3u_PZp6aUxo/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=3u_PZp6aUxo"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1486
-  },
-  {
-   "id": 36976,
-   "source": "Xbox (YouTube)",
-   "source_kind": "youtube",
-   "title": "Hunting Simulator 3 | Free Advanced Dogs Update",
-   "url": "https://www.youtube.com/watch?v=IimdjRTDl3c",
-   "published": "2026-12-09T15:43Z",
-   "first_seen": "2026-12-09T16:00:15Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i2.ytimg.com/vi/IimdjRTDl3c/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=IimdjRTDl3c"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1485
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-10T16:00:05Z",
+  "last_poll_at": "2026-12-10T16:25:04Z",
   "sources_enabled": 112,
-  "sources_ok": 111,
+  "sources_ok": 112,
   "sources_failing": 0,
   "failed": []
  }
