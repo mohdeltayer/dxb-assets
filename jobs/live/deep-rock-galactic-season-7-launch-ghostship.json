@@ -1,0 +1,151 @@
+{
+ "name": "deep-rock-galactic-season-7-launch-ghostship",
+ "story": "2026-12-10-deep-rock-galactic-season-7-launch-ghostship",
+ "footage_source": "steam:548430",
+ "kind_news": "update",
+ "story_class": "trailer",
+ "story_class_why": "kind update",
+ "skin_why": "genre co-op: its kit is not built yet (skins.KITS scifi, fantasy)",
+ "built_by": "server-slip",
+ "render_lane": "server",
+ "out": "cards/2026-12/deep-rock-galactic-season-7-launch-ghostship-reel-v1.mp4",
+ "split_fallback": "ladder",
+ "footage": [
+  {
+   "file": "deep-rock-galactic-season-7-launch-ghostship-season-07-narrated-trailer.mp4",
+   "steam": 548430,
+   "trailer": "Season 07 - Narrated Trailer",
+   "start": 0,
+   "seconds": 120,
+   "trailer_id": "548430"
+  },
+  {
+   "file": "deep-rock-galactic-season-7-launch-ghostship-season-07-launch-trailer.mp4",
+   "steam": 548430,
+   "trailer": "Season 07 - Launch Trailer",
+   "start": 0,
+   "seconds": 120,
+   "trailer_id": "548430"
+  },
+  {
+   "file": "deep-rock-galactic-season-7-launch-ghostship-season-06-release-trailer.mp4",
+   "steam": 548430,
+   "trailer": "Season 06 - Release Trailer",
+   "start": 0,
+   "seconds": 120,
+   "trailer_id": "548430"
+  }
+ ],
+ "shots": [
+  [
+   "deep-rock-galactic-season-7-launch-ghostship-season-07-narrated-trailer.mp4",
+   "auto",
+   3.8,
+   null
+  ],
+  [
+   "deep-rock-galactic-season-7-launch-ghostship-season-07-narrated-trailer.mp4",
+   "auto",
+   2.56,
+   null
+  ],
+  [
+   "deep-rock-galactic-season-7-launch-ghostship-season-07-narrated-trailer.mp4",
+   "auto",
+   2.56,
+   null
+  ],
+  [
+   "deep-rock-galactic-season-7-launch-ghostship-season-07-narrated-trailer.mp4",
+   "auto",
+   3.0,
+   null
+  ]
+ ],
+ "lines": [
+  [
+   1,
+   2,
+   [
+    [
+     "ويأتي الموسم الجديد بمحتوى\nإضافي للعبة التعاونية",
+     {
+      "size": 54
+     }
+    ]
+   ]
+  ]
+ ],
+ "credits": [
+  [
+   0,
+   3,
+   "المصدر: العرض الرسمي للموسم،\nولقطات من غوست شيب (Ghost Ship Games)",
+   {
+    "size": 40,
+    "band": true
+   }
+  ]
+ ],
+ "spoken": "نُشر العرض الرسمي لإطلاق الموسم السابع من لعبة Deep Rock Galactic. ويأتي الموسم الجديد بمحتوى إضافي للعبة التعاونية.",
+ "headline": "انطلق الموسم 7 في\nلعبة Deep Rock Galactic",
+ "label": "رسمي",
+ "game": "Deep Rock Galactic",
+ "game_short": "Deep Rock Galactic",
+ "game_key": "deep rock galactic",
+ "genre": [
+  "co-op",
+  "shooter"
+ ],
+ "texts": {
+  "instagram": "رسمي: انطلق الموسم 7 في Deep Rock Galactic\n\nنُشر العرض الرسمي لإطلاق الموسم السابع من اللعبة التعاونية.\n\nاللقطات من اللعبة الأساسية.\n\nالمصدر: العرض الرسمي.\n\n#ألعاب #أخبار_الألعاب #DeepRockGalactic #GhostShip",
+  "x": "رسمي: انطلق الموسم 7 في Deep Rock Galactic. المصدر: العرض الرسمي للموسم.",
+  "threads": "رسمي: انطلق الموسم 7 في Deep Rock Galactic.\n\nنُشر العرض الرسمي لإطلاق الموسم الجديد.\n\nالمصدر: العرض الرسمي"
+ },
+ "source": "العرض الرسمي للموسم، ولقطات من غوست شيب (Ghost Ship Games)",
+ "date": "10 Dec 2026",
+ "theme": "spectacle",
+ "style": null,
+ "template": "trailer",
+ "skin": "house",
+ "cut": false,
+ "track": [
+  "deep-rock-galactic-season-7-launch-ghostship-season-07-narrated-trailer.mp4",
+  0.0
+ ],
+ "track_from_first_shot": true,
+ "angle": {
+  "why_now": "Official season 7 launch trailer published today.",
+  "what_it_means_here": "Co-op fans get a new season."
+ },
+ "decision_log": {
+  "source": "server slip build (adv-20261117-server-news-line-editor-model Phase 1)",
+  "template": "trailer: kind update",
+  "skin": "house: genre co-op: its kit is not built yet (skins.KITS scifi, fantasy)",
+  "footage": "deep-rock-galactic-season-7-launch-ghostship-season-07-narrated-trailer.mp4 from the resolver (steam:548430)",
+  "shots": "server-picked clean stretches in source order (autoshots)",
+  "music": "the trailer's own sound from the first shot (sound ladder: split, music only, franchise theme, our bed)"
+ },
+ "reel_check": {
+  "source read and first report noted": "yes: IGN Videos: Deep Rock Galactic - Official Season 7 Launch Trailer, 10 Dec 2026 21:22Z (https://www.ign.com/videos/deep-rock-galactic-official-season-7-launch-trailer); first report: IGN Videos 10 Dec 2026 21:22Z",
+  "not already posted (ledger find)": "yes: ledger.py find recorded in the story file at build",
+  "angle before lines": "yes: angle in the slip",
+  "one spoken paragraph, lines cut from it in order": "yes: slip.beats() keeps every word in order; the text check confirms it",
+  "names match names-ar": "yes: slip.name_flags() run; flags listed on the result for the editor",
+  "release verbs and house rules": "yes: slip.problems() (Arabic first, no em dash, Western digits, hashtags only on Instagram)",
+  "footage first, official": "yes: steam 548430 from the resolver, decode clean",
+  "credit on every clip": "yes: one credit over every shot",
+  "sound": "yes: trailer sound from the first shot, split per shot on the server",
+  "picture matches the lines": "n/a: shots are picked by the server; the editor reviews the look frames at the ticket"
+ },
+ "opener_hook": "انطلق الموسم 7 في\nDeep Rock Galactic",
+ "hook_short": "الموسم 7 في Deep Rock Galactic",
+ "game_aliases": [
+  "Deep Rock Galactic"
+ ],
+ "platforms": [
+  "PC",
+  "Xbox",
+  "PlayStation"
+ ]
+}
