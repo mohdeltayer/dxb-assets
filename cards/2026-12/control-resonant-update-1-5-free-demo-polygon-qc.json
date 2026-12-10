@@ -1,0 +1,869 @@
+{
+ "name": "control-resonant-update-1-5-free-demo-polygon",
+ "out": "cards/2026-12/control-resonant-update-1-5-free-demo-polygon-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "spoken: 4 sentences: the paragraph is 2 to 3 sentences, each ending on a full stop"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 0: tga26-control-resonant.mp4 at 32.92 s: source text: West Incursion Zone Resonant; source text: [text]; no clean moment among 0 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 1: tga26-control-resonant.mp4 at 74.81 s: source text: West Incursion Zone Resonant; no clean moment among 0 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 2: tga26-control-resonant.mp4 at 7.81 s: soft or blurred (2.8); soft or blurred (3.1); soft or blurred (3.7); no clean moment among 0 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 3: playstation-wrap-up-2026-middle-east-dec-9-launch-trailer-esrb.mp4 at 36.38 s: soft or blurred (2.9); no clean moment among 0 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 5: control-resonant-update-1-5-free-demo-polygon-altered-state-trailer-en-esrb.mp4 at 45.24 s: no clear subject (69% empty); soft or blurred (1.9); soft or blurred (3.1); too dark; no clean moment among 0 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 6: control-resonant-update-1-5-free-demo-polygon-altered-state-trailer-en-esrb.mp4 at 76.7 s: no clear subject (73% empty); no clear subject (75% empty); soft or blurred (2.5); soft or blurred (2.8); no clean moment among 0 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 7: control-resonant-update-1-5-free-demo-polygon-altered-state-trailer-en-esrb.mp4 at 87.61 s: a publisher slate or title card; source text: PREORDER BONUS HISS CORRUPTION; no clean moment among 0 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 8: into-the-sinkhole-into-the-sinkhole-trailer.mp4 at 24.04 s: source text: [text]; no clean moment among 0 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 9: into-the-sinkhole-into-the-sinkhole-trailer.mp4 at 54.63 s: source text: Messages Dont Messages Dont; no clean moment among 0 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 10: control-resonant-update-1-5-free-demo-polygon-altered-state-trailer-en-esrb.mp4 at 54.53 s: source text: ABSOLUTELY ABSOLUTELY SPECTACULAR [text]; source text: ABSOLUTELY SPECTACULAR ABSOLUTELY SPECTACULAR; no clean moment among 0 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 11: control-resonant-update-1-5-free-demo-polygon-altered-state-trailer-en-esrb.mp4 at 59.05 s: source text: REEFLOWING RPG REEFLOWING [text]; source text: [text]; no clean moment among 0 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 12: control-resonant-update-1-5-free-demo-polygon-altered-state-trailer-en-esrb.mp4 at 71.56 s: soft or blurred (2.6); soft or blurred (3.9); too dark; no clean moment among 0 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 13: into-the-sinkhole-into-the-sinkhole-trailer.mp4 at 35.11 s: source text: [text]; no clean moment among 0 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 14: into-the-sinkhole-into-the-sinkhole-trailer.mp4 at 30.51 s: source text: Messages; source text: messages messages; no clean moment among 0 candidates, kept"
+  },
+  {
+   "stage": "credit",
+   "detail": "credit ladder step 4 (primary source and footage owner): «المصدر: ريميدي (Remedy)، عبر Polygon · ولقطات من Into the Sinkhole» -> «المصدر: Remedy · اللقطات: Into the Sinkhole» at 40 px"
+  },
+  {
+   "stage": "smear",
+   "detail": "ValueError: /home/runner/actions-runner/_work/dxb-assets/dxb-assets/cards/2026-12/control-resonant-update-1-5-free-demo-polygon-reel-v1.mp4: blocky smear at 18.63 to 19.07 s (peak 23.4); look at the frames, then re-fetch the source or pass block_ok=[[t0, t1, reason]]"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 1,
+   "step": "a",
+   "why": "tga26-control-resonant.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+  },
+  {
+   "kind": "picture",
+   "slot": 2,
+   "step": "a",
+   "why": "tga26-control-resonant.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+  },
+  {
+   "kind": "picture",
+   "slot": 3,
+   "step": "a",
+   "why": "tga26-control-resonant.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+  },
+  {
+   "kind": "picture",
+   "slot": 4,
+   "step": "a",
+   "why": "tga26-control-resonant.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+  },
+  {
+   "kind": "picture",
+   "slot": 5,
+   "step": "a",
+   "why": "tga26-control-resonant.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+  },
+  {
+   "kind": "picture",
+   "slot": 6,
+   "step": "a",
+   "why": "tga26-control-resonant.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+  },
+  {
+   "kind": "picture",
+   "slot": 7,
+   "step": "a",
+   "why": "tga26-control-resonant.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+  },
+  {
+   "kind": "picture",
+   "slot": 8,
+   "step": "a",
+   "why": "tga26-control-resonant.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+  },
+  {
+   "kind": "picture",
+   "slot": 9,
+   "step": "a",
+   "why": "tga26-control-resonant.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+  },
+  {
+   "kind": "picture",
+   "slot": 10,
+   "step": "a",
+   "why": "tga26-control-resonant.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+  },
+  {
+   "kind": "picture",
+   "slot": 11,
+   "step": "a",
+   "why": "tga26-control-resonant.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+  },
+  {
+   "kind": "picture",
+   "slot": 12,
+   "step": "a",
+   "why": "tga26-control-resonant.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+  },
+  {
+   "kind": "picture",
+   "slot": 13,
+   "step": "a",
+   "why": "tga26-control-resonant.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+  },
+  {
+   "kind": "picture",
+   "slot": 14,
+   "step": "a",
+   "why": "tga26-control-resonant.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+  },
+  {
+   "kind": "picture",
+   "slot": 15,
+   "step": "a",
+   "why": "tga26-control-resonant.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+  },
+  {
+   "kind": "picture",
+   "slot": "reel",
+   "step": "a",
+   "why": "trailer news: the new trailer (control-resonant-update-1-5-free-demo-polygon-update-1-5-trailer-en-esrb.mp4) in place of older footage: tga26-control-resonant.mp4 2024-07-16 (steam upload stamp), playstation-wrap-up-2026-middle-east-dec-9-launch-trailer-esrb.mp4 2026-09-15 (steam upload stamp), cont"
+  },
+  {
+   "kind": "picture",
+   "slot": 0,
+   "step": "frames",
+   "why": "kept: source text: West Incursion Zone Resonant; source text: [text]"
+  },
+  {
+   "kind": "picture",
+   "slot": 1,
+   "step": "frames",
+   "why": "kept: source text: West Incursion Zone Resonant"
+  },
+  {
+   "kind": "picture",
+   "slot": 2,
+   "step": "frames",
+   "why": "kept: soft or blurred (2.8); soft or blurred (3.1); soft or blurred (3.7)"
+  },
+  {
+   "kind": "picture",
+   "slot": 3,
+   "step": "frames",
+   "why": "kept: soft or blurred (2.9)"
+  },
+  {
+   "kind": "picture",
+   "slot": 5,
+   "step": "frames",
+   "why": "kept: no clear subject (69% empty); soft or blurred (1.9); soft or blurred (3.1); too dark"
+  },
+  {
+   "kind": "picture",
+   "slot": 6,
+   "step": "frames",
+   "why": "kept: no clear subject (73% empty); no clear subject (75% empty); soft or blurred (2.5); soft or blurred (2.8)"
+  },
+  {
+   "kind": "picture",
+   "slot": 7,
+   "step": "frames",
+   "why": "kept: a publisher slate or title card; source text: PREORDER BONUS HISS CORRUPTION"
+  },
+  {
+   "kind": "picture",
+   "slot": 8,
+   "step": "frames",
+   "why": "kept: source text: [text]"
+  },
+  {
+   "kind": "picture",
+   "slot": 9,
+   "step": "frames",
+   "why": "kept: source text: Messages Dont Messages Dont"
+  },
+  {
+   "kind": "picture",
+   "slot": 10,
+   "step": "frames",
+   "why": "kept: source text: ABSOLUTELY ABSOLUTELY SPECTACULAR [text]; source text: ABSOLUTELY SPECTACULAR ABSOLUTELY SPECTACULAR"
+  },
+  {
+   "kind": "picture",
+   "slot": 11,
+   "step": "frames",
+   "why": "kept: source text: REEFLOWING RPG REEFLOWING [text]; source text: [text]"
+  },
+  {
+   "kind": "picture",
+   "slot": 12,
+   "step": "frames",
+   "why": "kept: soft or blurred (2.6); soft or blurred (3.9); too dark"
+  },
+  {
+   "kind": "picture",
+   "slot": 13,
+   "step": "frames",
+   "why": "kept: source text: [text]"
+  },
+  {
+   "kind": "picture",
+   "slot": 14,
+   "step": "frames",
+   "why": "kept: source text: Messages; source text: messages messages"
+  },
+  {
+   "kind": "picture",
+   "slot": 7,
+   "step": "a",
+   "why": "blocked (end slate): moved to control-resonant-update-1-5-free-demo-polygon-altered-state-trailer-en-esrb.mp4 at 48.69 s (evenly spaced)"
+  }
+ ],
+ "job_to_pass_min": 22.8,
+ "at": "2026-12-10T13:36:25Z",
+ "findings": [],
+ "notes": [
+  "first frame: shot 0 tga26-control-resonant.mp4 starts at 0.0 s, the video at 3.02 s; its first 3.02 s are lost",
+  "length 33.8 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "render_job: audio split: applied; music_pct 61.1; leak_pct 0.0; cache {'hit': 0, 'miss': 9}; separate_secs 17.7; secs 24.5",
+  "render_job: lifeless: {\"score\": 30.3, \"still_share\": 0.231, \"longest_still\": 1.6, \"cuts_per_10s\": 0.29, \"held_under_text\": 0.0, \"secs\": 34.7, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+ ],
+ "autofixed": [
+  {
+   "where": "shot 1",
+   "rule": "auto_shots",
+   "what": "control-resonant-update-1-5-free-demo-polygon-update-1-5-trailer-en-esrb.mp4 at 6.90 s for 2.2 s, focus 0.722"
+  },
+  {
+   "where": "shot 0",
+   "rule": "auto_shots",
+   "what": "playstation-wrap-up-2026-middle-east-dec-9-launch-trailer-esrb.mp4 at 32.58 s for 3.8 s, focus 0.622 (nothing free in control-resonant-update-1-5-free-demo-polygon-update-1-5-trailer-en-esrb.mp4)"
+  },
+  {
+   "where": "shot 2",
+   "rule": "auto_shots",
+   "what": "tga26-control-resonant.mp4 at 7.81 s for 2.2 s, focus 0.389 (nothing free in control-resonant-update-1-5-free-demo-polygon-update-1-5-trailer-en-esrb.mp4)"
+  },
+  {
+   "where": "shot 3",
+   "rule": "auto_shots",
+   "what": "playstation-wrap-up-2026-middle-east-dec-9-launch-trailer-esrb.mp4 at 36.38 s for 2.2 s, focus 0.493 (nothing free in control-resonant-update-1-5-free-demo-polygon-update-1-5-trailer-en-esrb.mp4)"
+  },
+  {
+   "where": "shot 4",
+   "rule": "auto_shots",
+   "what": "playstation-wrap-up-2026-middle-east-dec-9-launch-trailer-esrb.mp4 at 38.70 s for 2.4 s, focus 0.445 (nothing free in control-resonant-update-1-5-free-demo-polygon-update-1-5-trailer-en-esrb.mp4)"
+  },
+  {
+   "where": "shot 5",
+   "rule": "auto_shots",
+   "what": "control-resonant-update-1-5-free-demo-polygon-altered-state-trailer-en-esrb.mp4 at 45.24 s for 2.4 s, focus 0.514 (nothing free in control-resonant-update-1-5-free-demo-polygon-update-1-5-trailer-en-esrb.mp4)"
+  },
+  {
+   "where": "shot 6",
+   "rule": "auto_shots",
+   "what": "control-resonant-update-1-5-free-demo-polygon-altered-state-trailer-en-esrb.mp4 at 76.70 s for 2.6 s, focus 0.569 (nothing free in control-resonant-update-1-5-free-demo-polygon-update-1-5-trailer-en-esrb.mp4)"
+  },
+  {
+   "where": "shot 7",
+   "rule": "auto_shots",
+   "what": "control-resonant-update-1-5-free-demo-polygon-altered-state-trailer-en-esrb.mp4 at 87.61 s for 2.6 s, focus 0.834 (nothing free in control-resonant-update-1-5-free-demo-polygon-update-1-5-trailer-en-esrb.mp4)"
+  },
+  {
+   "where": "shot 8",
+   "rule": "auto_shots",
+   "what": "playstation-wrap-up-2026-middle-east-dec-9-launch-trailer-esrb.mp4 at 22.96 s for 2.4 s, focus 0.492 (nothing free in control-resonant-update-1-5-free-demo-polygon-update-1-5-trailer-en-esrb.mp4)"
+  },
+  {
+   "where": "shot 9",
+   "rule": "auto_shots",
+   "what": "into-the-sinkhole-into-the-sinkhole-trailer.mp4 at 38.41 s for 2.4 s, focus 0.483 (nothing free in control-resonant-update-1-5-free-demo-polygon-update-1-5-trailer-en-esrb.mp4)"
+  },
+  {
+   "where": "shot 10",
+   "rule": "auto_shots",
+   "what": "control-resonant-update-1-5-free-demo-polygon-altered-state-trailer-en-esrb.mp4 at 54.53 s for 2.2 s, focus 0.203 (nothing free in control-resonant-update-1-5-free-demo-polygon-update-1-5-trailer-en-esrb.mp4)"
+  },
+  {
+   "where": "shot 11",
+   "rule": "auto_shots",
+   "what": "control-resonant-update-1-5-free-demo-polygon-altered-state-trailer-en-esrb.mp4 at 59.05 s for 2.2 s, focus 0.28 (nothing free in control-resonant-update-1-5-free-demo-polygon-update-1-5-trailer-en-esrb.mp4)"
+  },
+  {
+   "where": "shot 12",
+   "rule": "auto_shots",
+   "what": "control-resonant-update-1-5-free-demo-polygon-altered-state-trailer-en-esrb.mp4 at 71.56 s for 2.2 s, focus 0.514 (nothing free in control-resonant-update-1-5-free-demo-polygon-update-1-5-trailer-en-esrb.mp4)"
+  },
+  {
+   "where": "shot 13",
+   "rule": "auto_shots",
+   "what": "into-the-sinkhole-into-the-sinkhole-trailer.mp4 at 35.11 s for 2.2 s, focus 0.483 (nothing free in control-resonant-update-1-5-free-demo-polygon-update-1-5-trailer-en-esrb.mp4)"
+  },
+  {
+   "where": "shot 14",
+   "rule": "auto_shots",
+   "what": "into-the-sinkhole-into-the-sinkhole-trailer.mp4 at 30.51 s for 2.2 s, focus 0.483 (nothing free in control-resonant-update-1-5-free-demo-polygon-update-1-5-trailer-en-esrb.mp4)"
+  },
+  {
+   "where": "shot 15",
+   "rule": "auto_shots",
+   "what": "into-the-sinkhole-into-the-sinkhole-trailer.mp4 at 32.71 s for 2.2 s, focus 0.483 (nothing free in control-resonant-update-1-5-free-demo-polygon-update-1-5-trailer-en-esrb.mp4)"
+  }
+ ],
+ "job_sha": "7e6f83527478f3231b7d61cade88fdf9cccce3d0",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 1.78,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/control-resonant-update-1-5-free-demo-polygon-look-1.jpg",
+  "cards/2026-12/control-resonant-update-1-5-free-demo-polygon-look-2.jpg",
+  "cards/2026-12/control-resonant-update-1-5-free-demo-polygon-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "trailer",
+ "shot_read": {
+  "secs": 149.2,
+  "files": {
+   "control-resonant-update-1-5-free-demo-polygon-update-1-5-trailer-en-esrb.mp4": {
+    "secs": 43.1,
+    "cached": false,
+    "stages": {
+     "decode": 23.2,
+     "autofocus": 42.7,
+     "ocr": 42.7,
+     "smear": 42.7,
+     "scenes": 43.1
+    },
+    "incomplete": "0 of 212 frames not read in 36 s"
+   },
+   "tga26-control-resonant.mp4": {
+    "secs": 34.7,
+    "cached": false,
+    "stages": {
+     "decode": 24.0,
+     "autofocus": 34.0,
+     "ocr": 34.6,
+     "smear": 34.6,
+     "scenes": 34.7
+    },
+    "incomplete": "81 of 236 frames not read in 34 s"
+   },
+   "playstation-wrap-up-2026-middle-east-dec-9-launch-trailer-esrb.mp4": {
+    "secs": 0.0,
+    "cached": true,
+    "stages": {
+     "decode": 15.9,
+     "autofocus": 29.6,
+     "ocr": 29.6,
+     "smear": 33.7,
+     "scenes": 33.9
+    },
+    "incomplete": null
+   },
+   "control-resonant-update-1-5-free-demo-polygon-altered-state-trailer-en-esrb.mp4": {
+    "secs": 41.9,
+    "cached": false,
+    "stages": {
+     "decode": 18.5,
+     "autofocus": 34.6,
+     "ocr": 34.6,
+     "smear": 41.6,
+     "scenes": 41.9
+    },
+    "incomplete": null
+   },
+   "into-the-sinkhole-into-the-sinkhole-trailer.mp4": {
+    "secs": 29.4,
+    "cached": false,
+    "stages": {
+     "decode": 11.9,
+     "autofocus": 29.2,
+     "ocr": 29.2,
+     "smear": 29.2,
+     "scenes": 29.4
+    },
+    "incomplete": null
+   }
+  }
+ },
+ "job_path": "jobs/done/control-resonant-update-1-5-free-demo-polygon.json",
+ "stage_minutes": {
+  "queue": 8.75,
+  "setup": 0.2,
+  "fetch": 1.51,
+  "shots": 1.9,
+  "checks": 3.69,
+  "render": 4.48,
+  "after": 1.72,
+  "job": 13.3
+ },
+ "job_after_autofix": {
+  "name": "control-resonant-update-1-5-free-demo-polygon",
+  "story": "2026-12-10-control-resonant-update-1-5-free-demo-polygon",
+  "footage_source": "steam:3669870",
+  "kind_news": "update",
+  "story_class": "trailer",
+  "story_class_why": "kind update",
+  "skin_why": "genre action: its kit is not built yet (skins.KITS scifi, fantasy)",
+  "built_by": "server-slip",
+  "render_lane": "server",
+  "out": "cards/2026-12/control-resonant-update-1-5-free-demo-polygon-reel-v1.mp4",
+  "split_fallback": "ladder",
+  "footage": [
+   {
+    "file": "tga26-control-resonant.mp4",
+    "game": "Control Resonant",
+    "steam": 3669870,
+    "trailer": "GAMEPLAY TRAILER EN ESRB"
+   },
+   {
+    "file": "playstation-wrap-up-2026-middle-east-dec-9-launch-trailer-esrb.mp4",
+    "steam": 3669870,
+    "trailer": "LAUNCH TRAILER ESRB",
+    "trailer_id": "3669870"
+   },
+   {
+    "file": "control-resonant-update-1-5-free-demo-polygon-update-1-5-trailer-en-esrb.mp4",
+    "steam": 3669870,
+    "trailer": "UPDATE 1.5 TRAILER EN ESRB",
+    "start": 0,
+    "seconds": 120,
+    "trailer_id": "3669870"
+   },
+   {
+    "file": "control-resonant-update-1-5-free-demo-polygon-altered-state-trailer-en-esrb.mp4",
+    "steam": 3669870,
+    "trailer": "ALTERED STATE TRAILER EN ESRB",
+    "start": 0,
+    "seconds": 120,
+    "trailer_id": "3669870"
+   },
+   {
+    "file": "into-the-sinkhole-into-the-sinkhole-trailer.mp4",
+    "steam": 2113180,
+    "trailer": "Into the Sinkhole Trailer",
+    "start": 0,
+    "seconds": 90,
+    "trailer_id": "2113180",
+    "game": "Into the Sinkhole"
+   }
+  ],
+  "shots": [
+   [
+    "playstation-wrap-up-2026-middle-east-dec-9-launch-trailer-esrb.mp4",
+    32.58,
+    3.8,
+    [
+     [
+      0.0,
+      0.622
+     ]
+    ]
+   ],
+   [
+    "control-resonant-update-1-5-free-demo-polygon-update-1-5-trailer-en-esrb.mp4",
+    6.9,
+    2.2,
+    [
+     [
+      0.0,
+      0.722
+     ]
+    ]
+   ],
+   [
+    "tga26-control-resonant.mp4",
+    7.81,
+    2.2,
+    [
+     [
+      0.0,
+      0.389
+     ]
+    ]
+   ],
+   [
+    "playstation-wrap-up-2026-middle-east-dec-9-launch-trailer-esrb.mp4",
+    36.38,
+    2.2,
+    [
+     [
+      0.0,
+      0.493
+     ]
+    ]
+   ],
+   [
+    "playstation-wrap-up-2026-middle-east-dec-9-launch-trailer-esrb.mp4",
+    38.7,
+    2.42,
+    [
+     [
+      0.0,
+      0.445
+     ]
+    ]
+   ],
+   [
+    "control-resonant-update-1-5-free-demo-polygon-altered-state-trailer-en-esrb.mp4",
+    45.24,
+    2.42,
+    [
+     [
+      0.0,
+      0.514
+     ]
+    ]
+   ],
+   [
+    "control-resonant-update-1-5-free-demo-polygon-altered-state-trailer-en-esrb.mp4",
+    76.7,
+    2.64,
+    [
+     [
+      0.0,
+      0.569
+     ]
+    ]
+   ],
+   [
+    "control-resonant-update-1-5-free-demo-polygon-altered-state-trailer-en-esrb.mp4",
+    87.61,
+    2.64,
+    [
+     [
+      0.0,
+      0.834
+     ]
+    ]
+   ],
+   [
+    "playstation-wrap-up-2026-middle-east-dec-9-launch-trailer-esrb.mp4",
+    22.96,
+    2.35,
+    [
+     [
+      0.0,
+      0.492
+     ]
+    ]
+   ],
+   [
+    "into-the-sinkhole-into-the-sinkhole-trailer.mp4",
+    38.41,
+    2.35,
+    [
+     [
+      0.0,
+      0.483
+     ]
+    ]
+   ],
+   [
+    "control-resonant-update-1-5-free-demo-polygon-altered-state-trailer-en-esrb.mp4",
+    54.53,
+    2.2,
+    [
+     [
+      0.0,
+      0.203
+     ]
+    ]
+   ],
+   [
+    "control-resonant-update-1-5-free-demo-polygon-altered-state-trailer-en-esrb.mp4",
+    59.05,
+    2.2,
+    [
+     [
+      0.0,
+      0.28
+     ]
+    ]
+   ],
+   [
+    "control-resonant-update-1-5-free-demo-polygon-altered-state-trailer-en-esrb.mp4",
+    71.56,
+    2.2,
+    [
+     [
+      0.0,
+      0.514
+     ]
+    ]
+   ],
+   [
+    "into-the-sinkhole-into-the-sinkhole-trailer.mp4",
+    35.11,
+    2.2,
+    [
+     [
+      0.0,
+      0.483
+     ]
+    ]
+   ],
+   [
+    "into-the-sinkhole-into-the-sinkhole-trailer.mp4",
+    30.51,
+    2.2,
+    [
+     [
+      0.0,
+      0.483
+     ]
+    ]
+   ],
+   [
+    "into-the-sinkhole-into-the-sinkhole-trailer.mp4",
+    32.71,
+    2.2,
+    [
+     [
+      0.0,
+      0.483
+     ]
+    ]
+   ]
+  ],
+  "lines": [
+   [
+    1,
+    3,
+    [
+     [
+      "أطلقت ريميدي تجربة مجانية\nللعبة Control Resonant على Steam،",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    4,
+    5,
+    [
+     [
+      "مع التحديث 1.5\nوهو أكبر تحديث للعبة حتى الآن",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    6,
+    7,
+    [
+     [
+      "ويضيف التحديث وضع التصوير\nووضع القصة لتخفيف القتال",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    8,
+    9,
+    [
+     [
+      "وتتضمن التجربة المهمة\nالأولى وساحة التدريب",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    10,
+    12,
+    [
+     [
+      "ومهمة Into the Sinkhole، ويمكن\nنقل التقدم إلى اللعبة الكاملة",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    13,
+    15,
+    [
+     [
+      "أما نسختا PS5 و Xbox Series X\nفتصلهما التجربة في أوائل 2027",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    15,
+    "المصدر: ريميدي (Remedy)، عبر Polygon · ولقطات من Into the Sinkhole",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ],
+  "spoken": "أطلقت ريميدي تجربة مجانية للعبة Control Resonant على Steam، مع التحديث 1.5 وهو أكبر تحديث للعبة حتى الآن. ويضيف التحديث وضع التصوير ووضع القصة لتخفيف القتال. وتتضمن التجربة المهمة الأولى وساحة التدريب ومهمة Into the Sinkhole، ويمكن نقل التقدم إلى اللعبة الكاملة. أما نسختا PS5 و Xbox Series X فتصلهما التجربة في أوائل 2027.",
+  "headline": "تجربة Control Resonant\nالمجانية متوفرة الآن",
+  "label": "متوفر الآن",
+  "game": "Control Resonant",
+  "game_short": "Control Resonant",
+  "game_key": "control resonant",
+  "genre": [
+   "action",
+   "third-person"
+  ],
+  "texts": {
+   "instagram": "متوفر الآن: تجربة Control Resonant المجانية وتحديث 1.5\n\nأطلقت ريميدي تجربة مجانية للعبة على Steam، مع أكبر تحديث لها حتى الآن، ويضيف وضع التصوير ووضع القصة لتخفيف القتال.\n\nتضم التجربة المهمة الأولى وساحة التدريب ومهمة Into the Sinkhole، ويمكن نقل التقدم إلى اللعبة الكاملة. وتصل التجربة إلى PS5 وXbox Series X في أوائل 2027.\n\nاللقطات من العرض الرسمي للعبة.\n\nالمصدر: ريميدي (Remedy)، عبر Polygon.\n\n#ألعاب #أخبار_الألعاب #ControlResonant #Remedy",
+   "x": "متوفر الآن: تجربة Control Resonant المجانية على Steam، مع التحديث 1.5 الذي يضيف وضع التصوير ووضع القصة. المصدر: ريميدي عبر Polygon.",
+   "threads": "متوفر الآن: تجربة Control Resonant المجانية على Steam.\n\nويضيف التحديث 1.5 وضع التصوير ووضع القصة.\n\nالمصدر: ريميدي عبر Polygon"
+  },
+  "source": "ريميدي (Remedy)، عبر Polygon",
+  "date": "10 Dec 2026",
+  "theme": "gold",
+  "style": "lines",
+  "template": "trailer",
+  "skin": "house",
+  "cut": false,
+  "track": [
+   "tga26-control-resonant.mp4",
+   0.0
+  ],
+  "track_from_first_shot": true,
+  "angle": {
+   "why_now": "Update 1.5 and the Steam demo went live 10 Dec 2026, a day before TGA where the game is a GOTY nominee.",
+   "what_it_means_here": "A GOTY-nominated game gives everyone a free taste."
+  },
+  "decision_log": {
+   "source": "server slip build (adv-20261117-server-news-line-editor-model Phase 1)",
+   "template": "trailer: kind update",
+   "skin": "house: genre action: its kit is not built yet (skins.KITS scifi, fantasy)",
+   "footage": "tga26-control-resonant.mp4 from the resolver (steam:3669870)",
+   "shots": "server-picked clean stretches in source order (autoshots)",
+   "music": "the trailer's own sound from the first shot (sound ladder: split, music only, franchise theme, our bed)"
+  },
+  "reel_check": {
+   "source read and first report noted": "yes: Polygon: Control Resonant's biggest update yet is here and it's free (Remedy) (https://www.polygon.com/control-resonant-big-update-free-demo/); first report: Polygon 10 Dec 2026 12:01Z (PlayStation official trailer 12:00Z)",
+   "not already posted (ledger find)": "yes: ledger.py find recorded in the story file at build",
+   "angle before lines": "yes: angle in the slip",
+   "one spoken paragraph, lines cut from it in order": "yes: slip.beats() keeps every word in order; the text check confirms it",
+   "names match names-ar": "yes: slip.name_flags() run; flags listed on the result for the editor",
+   "release verbs and house rules": "yes: slip.problems() (Arabic first, no em dash, Western digits, hashtags only on Instagram)",
+   "footage first, official": "yes: steam 3669870 from the resolver, decode clean",
+   "credit on every clip": "yes: one credit over every shot",
+   "sound": "yes: trailer sound from the first shot, split per shot on the server",
+   "picture matches the lines": "n/a: shots are picked by the server; the editor reviews the look frames at the ticket"
+  },
+  "opener_hook": "وضع تصوير وتجربة مجانية\nفي Control Resonant",
+  "hook_short": "تجربة مجانية في Control Resonant",
+  "hook_names": [
+   "Control Resonant"
+  ],
+  "platforms": [
+   "PC"
+  ],
+  "opener": {
+   "auto": true
+  },
+  "layout": "showcase",
+  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+  "showcase_bg": "flat",
+  "showcase_rows": 3,
+  "showcase_fit": "full",
+  "story_blocks": true,
+  "head_size": 76,
+  "jingle": "launch",
+  "sound": "launch",
+  "freshness": {
+   "assets": [
+    {
+     "file": "tga26-control-resonant.mp4",
+     "kind": "video",
+     "date": "2024-07-16",
+     "how": "steam upload stamp"
+    },
+    {
+     "file": "playstation-wrap-up-2026-middle-east-dec-9-launch-trailer-esrb.mp4",
+     "kind": "video",
+     "date": "2026-09-15",
+     "how": "steam upload stamp"
+    },
+    {
+     "file": "control-resonant-update-1-5-free-demo-polygon-update-1-5-trailer-en-esrb.mp4",
+     "kind": "video",
+     "date": "2032-02-14",
+     "how": "steam upload stamp"
+    },
+    {
+     "file": "control-resonant-update-1-5-free-demo-polygon-altered-state-trailer-en-esrb.mp4",
+     "kind": "video",
+     "date": "2026-08-22",
+     "how": "steam upload stamp"
+    },
+    {
+     "file": "into-the-sinkhole-into-the-sinkhole-trailer.mp4",
+     "kind": "video",
+     "date": "2025-06-28",
+     "how": "steam upload stamp"
+    }
+   ],
+   "latest_release": "2026-09-24",
+   "actions": [],
+   "secs": 0.8
+  }
+ }
+}
