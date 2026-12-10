@@ -12,6 +12,14 @@
  "split_fallback": "ladder",
  "footage": [
   {
+   "file": "dokev-gameplay-premiere-dec-16-pearl-abyss-fresh-.mp4",
+   "steam": 3321460,
+   "trailer": "灰色たてがみの皆様、ありがとうございます。",
+   "start": 0,
+   "seconds": 120,
+   "published": "2034-02-07"
+  },
+  {
    "file": "dokev-gameplay-premiere-dec-16-pearl-abyss-ign.mp4",
    "url": "https://assets.ign.com/videos/mediaconvert/2026/12/09/3840/74f2074f-982f-4e8d-b10a-078ea23c81d0-1796831548.mp4",
    "referer": "https://www.ign.com/"
@@ -20,51 +28,91 @@
  "shots": [
   [
    "dokev-gameplay-premiere-dec-16-pearl-abyss-ign.mp4",
-   "auto",
+   4.15,
    3.8,
-   null
+   [
+    [
+     0.0,
+     0.499
+    ]
+   ]
   ],
   [
    "dokev-gameplay-premiere-dec-16-pearl-abyss-ign.mp4",
-   "auto",
+   8.42,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.266
+    ]
+   ]
   ],
   [
    "dokev-gameplay-premiere-dec-16-pearl-abyss-ign.mp4",
-   "auto",
+   12.65,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.603
+    ]
+   ]
   ],
   [
    "dokev-gameplay-premiere-dec-16-pearl-abyss-ign.mp4",
-   "auto",
+   21.15,
+   2.4,
+   [
+    [
+     0.0,
+     0.299
+    ]
+   ]
+  ],
+  [
+   "dokev-gameplay-premiere-dec-16-pearl-abyss-ign.mp4",
+   25.4,
+   2.0,
+   [
+    [
+     0.0,
+     0.522
+    ]
+   ]
+  ],
+  [
+   "dokev-gameplay-premiere-dec-16-pearl-abyss-ign.mp4",
+   18.95,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.877
+    ]
+   ]
   ],
   [
    "dokev-gameplay-premiere-dec-16-pearl-abyss-ign.mp4",
-   "auto",
-   2.2,
-   null
+   23.35,
+   2.05,
+   [
+    [
+     0.0,
+     0.299
+    ]
+   ]
   ],
   [
    "dokev-gameplay-premiere-dec-16-pearl-abyss-ign.mp4",
-   "auto",
-   2.2,
-   null
-  ],
-  [
-   "dokev-gameplay-premiere-dec-16-pearl-abyss-ign.mp4",
-   "auto",
-   2.53,
-   null
-  ],
-  [
-   "dokev-gameplay-premiere-dec-16-pearl-abyss-ign.mp4",
-   "auto",
-   2.53,
-   null
+   16.9,
+   2.05,
+   [
+    [
+     0.0,
+     0.877
+    ]
+   ]
   ]
  ],
  "lines": [
@@ -109,7 +157,7 @@
   [
    0,
    7,
-   "المصدر: Pearl Abyss، والعرض التشويقي الرسمي عبر IGN،\nولقطات من بيرل أبيس (Pearl Abyss)",
+   "المصدر: Pearl Abyss · اللقطات: Pearl Abyss · ولقطات من Crimson Desert",
    {
     "size": 40,
     "band": true
@@ -134,13 +182,13 @@
  "source": "Pearl Abyss، والعرض التشويقي الرسمي عبر IGN، ولقطات من بيرل أبيس (Pearl Abyss)",
  "date": "10 Dec 2026",
  "theme": "cold",
- "style": null,
+ "style": "lines",
  "template": "trailer",
  "skin": "house",
  "cut": false,
  "track": [
   "dokev-gameplay-premiere-dec-16-pearl-abyss-ign.mp4",
-  0.0
+  4.15
  ],
  "track_from_first_shot": true,
  "angle": {
@@ -171,5 +219,39 @@
  "hook_short": "لقطات DokeV في 16 ديسمبر",
  "hook_names": [
   "DokeV"
- ]
+ ],
+ "opener": {
+  "auto": true
+ },
+ "layout": "showcase",
+ "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+ "showcase_bg": "flat",
+ "showcase_rows": 3,
+ "showcase_fit": "full",
+ "story_blocks": true,
+ "head_size": 76,
+ "jingle": "launch",
+ "sound": "launch",
+ "freshness": {
+  "assets": [
+   {
+    "file": "dokev-gameplay-premiere-dec-16-pearl-abyss-ign.mp4",
+    "kind": "video",
+    "date": "2026-12-09",
+    "how": "dated url"
+   },
+   {
+    "file": "crimson-desert-crimson-desert-enhanced-official-announcement-trailer.mp4",
+    "kind": "video",
+    "date": "2024-08-28",
+    "how": "steam upload stamp"
+   }
+  ],
+  "latest_release": "2026-03-19",
+  "actions": [
+   "newer official trailer first: «灰色たてがみの皆様、ありがとうございます。» (2034-02-07); older than the release (2026-03-19): crimson-desert-crimson-desert-enhanced-official-announcement-trailer.mp4",
+   "older videos left out (the server picks the shots)"
+  ],
+  "secs": 0.8
+ }
 }

@@ -292611,5 +292611,194 @@
   "sound": "bed:neon_c (trailer sound refused: music stem not clean (leftover 12.1% > 5.0%))",
   "footage": true,
   "upload_secs": 8.0
+ },
+ {
+  "name": "dokev-gameplay-premiere-dec-16-pearl-abyss-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-10T12:51Z",
+  "stages": {
+   "checks": 7.0,
+   "montage": 29.0,
+   "text": 40.8,
+   "audio": 0.7,
+   "outro": 10.2
+  },
+  "total": 87.6,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-10T12:50Z",
+  "finished_at": "2026-12-10T12:51Z",
+  "render_min": 1.46,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "dokev-gameplay-premiere-dec-16-pearl-abyss-ign.mp4",
+    "start": 4.15,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 14.45,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 1,
+    "file": "dokev-gameplay-premiere-dec-16-pearl-abyss-ign.mp4",
+    "start": 8.42,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 14.45,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "dokev-gameplay-premiere-dec-16-pearl-abyss-ign.mp4",
+    "start": 12.65,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 14.45,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "dokev-gameplay-premiere-dec-16-pearl-abyss-ign.mp4",
+    "start": 21.15,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 14.45,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 4,
+    "file": "dokev-gameplay-premiere-dec-16-pearl-abyss-ign.mp4",
+    "start": 25.4,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 14.45,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 5,
+    "file": "dokev-gameplay-premiere-dec-16-pearl-abyss-ign.mp4",
+    "start": 18.95,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 14.45,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 6,
+    "file": "dokev-gameplay-premiere-dec-16-pearl-abyss-ign.mp4",
+    "start": 23.35,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 14.45,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 7,
+    "file": "dokev-gameplay-premiere-dec-16-pearl-abyss-ign.mp4",
+    "start": 16.9,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 14.45,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 1.78,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": true,
+   "tool": "cocktail-fork",
+   "clean": true,
+   "separate_secs": 9.2,
+   "audio_secs": 25.2,
+   "music_pct": 99.9,
+   "leak_pct": 0.0,
+   "thresholds": {
+    "leak_max_pct": 5.0,
+    "music_min_pct": 40.0
+   },
+   "cache": {
+    "hit": 0,
+    "miss": 2
+   },
+   "effects_shots": 8,
+   "mix_secs": 6.3,
+   "secs": 16.6
+  },
+  "cover_source": "key art",
+  "lifeless": {
+   "score": 61.9,
+   "still_share": 0.716,
+   "longest_still": 4.2,
+   "cuts_per_10s": 0.46,
+   "held_under_text": 0.0,
+   "secs": 21.8,
+   "storybook": false,
+   "mode": "report-only",
+   "over": true
+  },
+  "pipeline": {
+   "fetch": 52.4,
+   "shots": 77.7,
+   "checks": 136.4,
+   "render": 139.3,
+   "after": 75.4
+  },
+  "softgate": {
+   "warnings": 5,
+   "ladder": [
+    {
+     "kind": "text",
+     "slot": "line 3",
+     "step": "a",
+     "why": "3.4 s of 3.9 s: shot 7 lengthened by 0.51 s"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 482,
+  "queue_wait_secs": 2,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1213,
+  "peak_mem_mb": 2976,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 120115,
+  "peak_disk_mb": 121570,
+  "min_disk_free_mb": 124536,
+  "setup_min": 0.22,
+  "story": "dokev-gameplay-premiere-dec-16-pearl-abyss",
+  "job_sha": "69b130f6ceb287e665b0b3bbc13a6707d49dbdcf",
+  "dispatches": 1,
+  "sound": "trailer",
+  "footage": true
  }
 ]
