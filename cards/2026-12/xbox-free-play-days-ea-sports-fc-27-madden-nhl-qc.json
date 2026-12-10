@@ -1,0 +1,504 @@
+{
+ "name": "xbox-free-play-days-ea-sports-fc-27-madden-nhl",
+ "out": "cards/2026-12/xbox-free-play-days-ea-sports-fc-27-madden-nhl-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "game footage",
+   "detail": "no official footage found for Free Play Days, Madden NFL 27, NHL 27, Xbox Wire: those blocks keep the story's footage"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 0: xbox-free-play-days-ea-sports-fc-27-madden-nhl-ea-sports-fc-27-official-reveal-trailer.mp4 at 14.03 s: source text: [text] [text]; no clean moment among 6 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 2: xbox-free-play-days-ea-sports-fc-27-madden-nhl-ea-sports-fc-27-official-reveal-trailer.mp4 at 93.87 s: source text: iON UEFA UEFA [text]; no clean moment among 6 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 4: xbox-free-play-days-ea-sports-fc-27-madden-nhl-ea-sports-fc-27-official-launch-trailer.mp4 at 62.21 s: soft or blurred (4.0); too dark; no clean moment among 6 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 5: xbox-free-play-days-ea-sports-fc-27-madden-nhl-ea-sports-fc-27-official-reveal-trailer.mp4 at 97.98 s: soft or blurred (3.8); no clean moment among 6 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 6: xbox-free-play-days-ea-sports-fc-27-madden-nhl-ea-sports-fc-27-official-launch-trailer.mp4 at 33.85 s: soft or blurred (2.4); too dark; no clean moment among 6 candidates, kept"
+  },
+  {
+   "stage": "credit",
+   "detail": "credit row opened on 'Xbox Wire\\u200f  ': «المصدر:» put in front"
+  },
+  {
+   "stage": "smear",
+   "detail": "ValueError: /home/runner/actions-runner/_work/dxb-assets/dxb-assets/cards/2026-12/xbox-free-play-days-ea-sports-fc-27-madden-nhl-reel-v1.mp4: blocky smear at 16.33 to 16.80 s (peak 21.5); look at the frames, then re-fetch the source or pass block_ok=[[t0, t1, reason]]"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 0,
+   "step": "frames",
+   "why": "kept: source text: [text] [text]"
+  },
+  {
+   "kind": "picture",
+   "slot": 2,
+   "step": "frames",
+   "why": "kept: source text: iON UEFA UEFA [text]"
+  },
+  {
+   "kind": "picture",
+   "slot": 4,
+   "step": "frames",
+   "why": "kept: soft or blurred (4.0); too dark"
+  },
+  {
+   "kind": "picture",
+   "slot": 5,
+   "step": "frames",
+   "why": "kept: soft or blurred (3.8)"
+  },
+  {
+   "kind": "picture",
+   "slot": 6,
+   "step": "frames",
+   "why": "kept: soft or blurred (2.4); too dark"
+  },
+  {
+   "kind": "picture",
+   "slot": 3,
+   "step": "a",
+   "why": "blocked (end slate): moved to xbox-free-play-days-ea-sports-fc-27-madden-nhl-ea-sports-fc-27-official-reveal-trailer.mp4 at 89.22 s (evenly spaced)"
+  },
+  {
+   "kind": "text",
+   "slot": "line 4",
+   "step": "a",
+   "why": "3.6 s of 3.6 s: shot 8 lengthened by 0.15 s"
+  }
+ ],
+ "job_to_pass_min": 8.8,
+ "at": "2026-12-10T18:02:10Z",
+ "findings": [],
+ "notes": [
+  "first frame: shot 0 xbox-free-play-days-ea-sports-fc-27-madden-nhl-ea-sports-fc-27-official-reveal-trailer.mp4 starts at 0.0 s, the video at 1.12 s; its first 1.12 s are lost",
+  "first frame: shot 1 xbox-free-play-days-ea-sports-fc-27-madden-nhl-ea-sports-fc-27-official-reveal-trailer.mp4 starts at 0.0 s, the video at 1.12 s; its first 1.12 s are lost",
+  "first frame: shot 2 xbox-free-play-days-ea-sports-fc-27-madden-nhl-ea-sports-fc-27-official-reveal-trailer.mp4 starts at 0.0 s, the video at 1.12 s; its first 1.12 s are lost",
+  "first frame: shot 3 xbox-free-play-days-ea-sports-fc-27-madden-nhl-ea-sports-fc-27-official-reveal-trailer.mp4 starts at 0.0 s, the video at 1.12 s; its first 1.12 s are lost",
+  "first frame: shot 4 xbox-free-play-days-ea-sports-fc-27-madden-nhl-ea-sports-fc-27-official-reveal-trailer.mp4 starts at 0.0 s, the video at 1.12 s; its first 1.12 s are lost",
+  "first frame: shot 5 xbox-free-play-days-ea-sports-fc-27-madden-nhl-ea-sports-fc-27-official-reveal-trailer.mp4 starts at 0.0 s, the video at 1.12 s; its first 1.12 s are lost",
+  "first frame: shot 6 xbox-free-play-days-ea-sports-fc-27-madden-nhl-ea-sports-fc-27-official-reveal-trailer.mp4 starts at 0.0 s, the video at 1.12 s; its first 1.12 s are lost",
+  "first frame: shot 7 xbox-free-play-days-ea-sports-fc-27-madden-nhl-ea-sports-fc-27-official-reveal-trailer.mp4 starts at 0.0 s, the video at 1.12 s; its first 1.12 s are lost",
+  "first frame: shot 8 xbox-free-play-days-ea-sports-fc-27-madden-nhl-ea-sports-fc-27-official-reveal-trailer.mp4 starts at 0.0 s, the video at 1.12 s; its first 1.12 s are lost",
+  "length 19.0 s before the end card (target 12 to 20 s)",
+  "render_job: audio split: applied; music_pct 73.9; leak_pct 0.2; cache {'hit': 0, 'miss': 7}; separate_secs 10.5; secs 17.4",
+  "render_job: lifeless: {\"score\": 14.8, \"still_share\": 0.045, \"longest_still\": 0.9, \"cuts_per_10s\": 1.01, \"held_under_text\": 0.0, \"secs\": 19.9, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+ ],
+ "autofixed": [
+  {
+   "where": "shot 0",
+   "rule": "auto_shots",
+   "what": "xbox-free-play-days-ea-sports-fc-27-madden-nhl-ea-sports-fc-27-official-reveal-trailer.mp4 at 14.03 s for 3.8 s, focus 0.819"
+  },
+  {
+   "where": "shot 1",
+   "rule": "auto_shots",
+   "what": "xbox-free-play-days-ea-sports-fc-27-madden-nhl-ea-sports-fc-27-official-reveal-trailer.mp4 at 66.75 s for 2.3 s, focus 0.323"
+  },
+  {
+   "where": "shot 2",
+   "rule": "auto_shots",
+   "what": "xbox-free-play-days-ea-sports-fc-27-madden-nhl-ea-sports-fc-27-official-reveal-trailer.mp4 at 93.87 s for 2.3 s, focus 0.34"
+  },
+  {
+   "where": "shot 3",
+   "rule": "auto_shots",
+   "what": "xbox-free-play-days-ea-sports-fc-27-madden-nhl-ea-sports-fc-27-official-reveal-trailer.mp4 at 108.29 s for 2.5 s, focus 0.506"
+  },
+  {
+   "where": "shot 5",
+   "rule": "auto_shots",
+   "what": "xbox-free-play-days-ea-sports-fc-27-madden-nhl-ea-sports-fc-27-official-reveal-trailer.mp4 at 97.98 s for 2.2 s, focus 0.332"
+  },
+  {
+   "where": "shot 4",
+   "rule": "auto_shots",
+   "what": "xbox-free-play-days-ea-sports-fc-27-madden-nhl-ea-sports-fc-27-official-launch-trailer.mp4 at 62.21 s for 2.5 s, focus 0.367 (nothing free in xbox-free-play-days-ea-sports-fc-27-madden-nhl-ea-sports-fc-27-official-reveal-trailer.mp4)"
+  },
+  {
+   "where": "shot 6",
+   "rule": "auto_shots",
+   "what": "xbox-free-play-days-ea-sports-fc-27-madden-nhl-ea-sports-fc-27-official-launch-trailer.mp4 at 33.85 s for 2.2 s, focus 0.423 (nothing free in xbox-free-play-days-ea-sports-fc-27-madden-nhl-ea-sports-fc-27-official-reveal-trailer.mp4)"
+  },
+  {
+   "where": "shot 7",
+   "rule": "auto_shots",
+   "what": "xbox-free-play-days-ea-sports-fc-27-madden-nhl-ea-sports-fc-27-official-reveal-trailer.mp4 at 64.58 s for 2.2 s, focus 0.768 (shortened from 2.4 s: no free clean stretch that long)"
+  },
+  {
+   "where": "shot 8",
+   "rule": "auto_shots",
+   "what": "xbox-free-play-days-ea-sports-fc-27-madden-nhl-ea-sports-fc-27-official-reveal-trailer.mp4 at 48.13 s for 2.1 s, focus 0.815 (shortened from 2.4 s: no free clean stretch that long)"
+  },
+  {
+   "where": "shot 1",
+   "rule": "subject_drift",
+   "what": "focus [[0.0, 0.323]] to 0.55: the subject stays inside the window",
+   "before": [
+    "xbox-free-play-days-ea-sports-fc-27-madden-nhl-ea-sports-fc-27-official-reveal-trailer.mp4",
+    66.75,
+    2.31,
+    [
+     [
+      0.0,
+      0.323
+     ]
+    ]
+   ],
+   "after": [
+    "xbox-free-play-days-ea-sports-fc-27-madden-nhl-ea-sports-fc-27-official-reveal-trailer.mp4",
+    66.75,
+    2.31,
+    0.55
+   ]
+  }
+ ],
+ "job_sha": "695d17a9ca350d836ba9416f6629626a830bea24",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 1.78,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/xbox-free-play-days-ea-sports-fc-27-madden-nhl-look-1.jpg",
+  "cards/2026-12/xbox-free-play-days-ea-sports-fc-27-madden-nhl-look-2.jpg",
+  "cards/2026-12/xbox-free-play-days-ea-sports-fc-27-madden-nhl-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "trailer",
+ "shot_read": {
+  "secs": 76.8,
+  "files": {
+   "xbox-free-play-days-ea-sports-fc-27-madden-nhl-ea-sports-fc-27-official-reveal-trailer.mp4": {
+    "secs": 48.5,
+    "cached": false,
+    "stages": {
+     "decode": 23.4,
+     "autofocus": 48.1,
+     "ocr": 48.1,
+     "smear": 48.1,
+     "scenes": 48.4
+    },
+    "incomplete": null
+   },
+   "xbox-free-play-days-ea-sports-fc-27-madden-nhl-ea-sports-fc-27-official-launch-trailer.mp4": {
+    "secs": 27.9,
+    "cached": false,
+    "stages": {
+     "decode": 12.5,
+     "autofocus": 24.4,
+     "ocr": 24.4,
+     "smear": 27.7,
+     "scenes": 27.9
+    },
+    "incomplete": null
+   }
+  }
+ },
+ "job_path": "jobs/done/xbox-free-play-days-ea-sports-fc-27-madden-nhl.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.18,
+  "fetch": 0.45,
+  "shots": 1.25,
+  "checks": 2.92,
+  "render": 2.61,
+  "after": 0.88,
+  "job": 8.12
+ },
+ "job_after_autofix": {
+  "name": "xbox-free-play-days-ea-sports-fc-27-madden-nhl",
+  "story": "2026-12-10-xbox-free-play-days-ea-sports-fc-27-madden-nhl",
+  "footage_source": "steam:4080220",
+  "kind_news": "deal",
+  "story_class": "trailer",
+  "story_class_why": "kind deal",
+  "skin_why": "genre sports: its kit is not built yet (skins.KITS scifi, fantasy)",
+  "built_by": "server-slip",
+  "render_lane": "server",
+  "out": "cards/2026-12/xbox-free-play-days-ea-sports-fc-27-madden-nhl-reel-v1.mp4",
+  "split_fallback": "ladder",
+  "footage": [
+   {
+    "file": "xbox-free-play-days-ea-sports-fc-27-madden-nhl-ea-sports-fc-27-official-reveal-trailer.mp4",
+    "steam": 4080220,
+    "trailer": "EA SPORTS FC 27 | Official Reveal Trailer",
+    "start": 0,
+    "seconds": 120,
+    "trailer_id": "4080220"
+   },
+   {
+    "file": "xbox-free-play-days-ea-sports-fc-27-madden-nhl-ea-sports-fc-27-official-launch-trailer.mp4",
+    "steam": 4080220,
+    "trailer": "EA SPORTS FC 27 | Official Launch Trailer",
+    "start": 0,
+    "seconds": 120,
+    "trailer_id": "4080220"
+   }
+  ],
+  "shots": [
+   [
+    "xbox-free-play-days-ea-sports-fc-27-madden-nhl-ea-sports-fc-27-official-reveal-trailer.mp4",
+    14.03,
+    3.8,
+    [
+     [
+      0.0,
+      0.819
+     ]
+    ]
+   ],
+   [
+    "xbox-free-play-days-ea-sports-fc-27-madden-nhl-ea-sports-fc-27-official-reveal-trailer.mp4",
+    66.75,
+    2.31,
+    0.55
+   ],
+   [
+    "xbox-free-play-days-ea-sports-fc-27-madden-nhl-ea-sports-fc-27-official-reveal-trailer.mp4",
+    93.87,
+    2.31,
+    [
+     [
+      0.0,
+      0.34
+     ]
+    ]
+   ],
+   [
+    "xbox-free-play-days-ea-sports-fc-27-madden-nhl-ea-sports-fc-27-official-reveal-trailer.mp4",
+    108.29,
+    2.49,
+    [
+     [
+      0.0,
+      0.506
+     ]
+    ]
+   ],
+   [
+    "xbox-free-play-days-ea-sports-fc-27-madden-nhl-ea-sports-fc-27-official-launch-trailer.mp4",
+    62.21,
+    2.49,
+    [
+     [
+      0.0,
+      0.367
+     ]
+    ]
+   ],
+   [
+    "xbox-free-play-days-ea-sports-fc-27-madden-nhl-ea-sports-fc-27-official-reveal-trailer.mp4",
+    97.98,
+    2.2,
+    [
+     [
+      0.0,
+      0.332
+     ]
+    ]
+   ],
+   [
+    "xbox-free-play-days-ea-sports-fc-27-madden-nhl-ea-sports-fc-27-official-launch-trailer.mp4",
+    33.85,
+    2.2,
+    [
+     [
+      0.0,
+      0.423
+     ]
+    ]
+   ],
+   [
+    "xbox-free-play-days-ea-sports-fc-27-madden-nhl-ea-sports-fc-27-official-reveal-trailer.mp4",
+    64.58,
+    2.17,
+    [
+     [
+      0.0,
+      0.768
+     ]
+    ]
+   ],
+   [
+    "xbox-free-play-days-ea-sports-fc-27-madden-nhl-ea-sports-fc-27-official-reveal-trailer.mp4",
+    48.13,
+    2.07,
+    [
+     [
+      0.0,
+      0.815
+     ]
+    ]
+   ]
+  ],
+  "lines": [
+   [
+    1,
+    2,
+    [
+     [
+      "أعلنت Xbox أن ألعاب EA SPORTS\nستكون متاحة",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    3,
+    4,
+    [
+     [
+      "للتجربة مجانًا لفترة\nمحدودة ضمن Free Play Days",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    5,
+    6,
+    [
+     [
+      "وتشمل القائمة FC 27\nو Madden NFL 27",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    7,
+    8,
+    [
+     [
+      "و NHL 27 وألعابًا أخرى،\nبحسب مدونة Xbox Wire",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    8,
+    "المصدر: Xbox Wire، ولقطات من إكس بوكس (Xbox)",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ],
+  "spoken": "أعلنت Xbox أن ألعاب EA SPORTS ستكون متاحة للتجربة مجانًا لفترة محدودة ضمن Free Play Days. وتشمل القائمة FC 27 و Madden NFL 27 و NHL 27 وألعابًا أخرى، بحسب مدونة Xbox Wire.",
+  "headline": "تتيح Xbox تجربة FC 27\nو Madden NFL 27 مجانًا",
+  "label": "رسمي",
+  "game": "EA SPORTS FC 27",
+  "game_short": "FC 27",
+  "game_key": "ea sports fc 27",
+  "genre": [
+   "sports",
+   "football"
+  ],
+  "texts": {
+   "instagram": "رسمي: تتيح Xbox تجربة لعبة FC 27 وMadden NFL 27 مجانًا\n\nأعلنت Xbox أن ألعاب EA SPORTS ستكون متاحة للتجربة مجانًا لفترة محدودة ضمن Free Play Days، وتشمل القائمة FC 27 وMadden NFL 27 وNHL 27 وألعابًا أخرى.\n\nاللقطات من العرض الرسمي للعبة FC 27.\n\nالمصدر: مدونة Xbox Wire.\n\n#ألعاب #أخبار_الألعاب #FC27 #Xbox",
+   "x": "رسمي: لعبة FC 27 مع Madden NFL 27 وNHL 27 متاحة للتجربة مجانًا لفترة محدودة على Xbox ضمن Free Play Days. المصدر: مدونة Xbox Wire.",
+   "threads": "رسمي: لعبة FC 27 مع Madden NFL 27 وNHL 27 متاحة للتجربة مجانًا لفترة محدودة على Xbox.\n\nضمن Free Play Days، بحسب مدونة Xbox Wire.\n\nالمصدر: Xbox Wire"
+  },
+  "source": "Xbox Wire، ولقطات من إكس بوكس (Xbox)",
+  "date": "10 Dec 2026",
+  "theme": "spectacle",
+  "style": "lines",
+  "template": "trailer",
+  "skin": "house",
+  "cut": false,
+  "track": [
+   "xbox-free-play-days-ea-sports-fc-27-madden-nhl-ea-sports-fc-27-official-reveal-trailer.mp4",
+   14.03
+  ],
+  "track_from_first_shot": true,
+  "angle": {
+   "why_now": "Xbox Wire announced the EA SPORTS takeover of Free Play Days today.",
+   "what_it_means_here": "Football fans on Xbox can try FC 27 free for a limited time."
+  },
+  "decision_log": {
+   "source": "server slip build (adv-20261117-server-news-line-editor-model Phase 1)",
+   "template": "trailer: kind deal",
+   "skin": "house: genre sports: its kit is not built yet (skins.KITS scifi, fantasy)",
+   "footage": "xbox-free-play-days-ea-sports-fc-27-madden-nhl-ea-sports-fc-27-official-reveal-trailer.mp4 from the resolver (steam:4080220)",
+   "shots": "server-picked clean stretches in source order (autoshots)",
+   "music": "the trailer's own sound from the first shot (sound ladder: split, music only, franchise theme, our bed)"
+  },
+  "reel_check": {
+   "source read and first report noted": "yes: Xbox Wire, Free Play Days – EA SPORTS Takeover: FC 27, Madden NFL 27, NHL 27, and More, 10 Dec 2026 16:00Z (official feed) (https://news.xbox.com/en-us/2026/12/10/free-play-days-ea-sports-takeover-december-2026/); first report: Xbox Wire 10 Dec 2026 16:00Z",
+   "not already posted (ledger find)": "yes: ledger.py find recorded in the story file at build",
+   "angle before lines": "yes: angle in the slip",
+   "one spoken paragraph, lines cut from it in order": "yes: slip.beats() keeps every word in order; the text check confirms it",
+   "names match names-ar": "yes: slip.name_flags() run; flags listed on the result for the editor",
+   "release verbs and house rules": "yes: slip.problems() (Arabic first, no em dash, Western digits, hashtags only on Instagram)",
+   "footage first, official": "yes: steam 4080220 from the resolver, decode clean",
+   "credit on every clip": "yes: one credit over every shot",
+   "sound": "yes: trailer sound from the first shot, split per shot on the server",
+   "picture matches the lines": "n/a: shots are picked by the server; the editor reviews the look frames at the ticket"
+  },
+  "opener_hook": "تتيح Xbox تجربة\nلعبة FC 27 مجانًا",
+  "hook_short": "تجربة FC 27 مجانًا",
+  "game_aliases": [
+   "EA SPORTS FC 27",
+   "FC 27"
+  ],
+  "platforms": [
+   "Xbox Series X|S"
+  ],
+  "opener": {
+   "auto": true
+  },
+  "layout": "showcase",
+  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+  "showcase_bg": "flat",
+  "showcase_rows": 3,
+  "showcase_fit": "full",
+  "story_blocks": true,
+  "head_size": 76,
+  "jingle": "neon",
+  "sound": "neon",
+  "freshness": {
+   "assets": [
+    {
+     "file": "xbox-free-play-days-ea-sports-fc-27-madden-nhl-ea-sports-fc-27-official-reveal-trailer.mp4",
+     "kind": "video",
+     "date": "2013-03-21",
+     "how": "steam upload stamp"
+    },
+    {
+     "file": "xbox-free-play-days-ea-sports-fc-27-madden-nhl-ea-sports-fc-27-official-launch-trailer.mp4",
+     "kind": "video",
+     "date": "2030-03-21",
+     "how": "steam upload stamp"
+    }
+   ],
+   "latest_release": "2026-09-24",
+   "actions": [],
+   "secs": 0.9
+  }
+ }
+}
