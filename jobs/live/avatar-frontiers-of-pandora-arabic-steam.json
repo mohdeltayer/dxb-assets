@@ -39,31 +39,36 @@
  "shots": [
   [
    "avatar-frontiers-of-pandora-arabic-steam-pc-features.mp4",
-   "auto",
+   68.46,
    3.8,
-   null
+   [
+    [
+     0.0,
+     0.541
+    ]
+   ]
   ],
   [
    "avatar-frontiers-of-pandora-arabic-steam-pc-features.mp4",
-   "auto",
+   3.04,
    2.6,
    null
   ],
   [
    "avatar-frontiers-of-pandora-arabic-steam-pc-features.mp4",
-   "auto",
+   3.04,
    2.6,
    null
   ],
   [
    "avatar-frontiers-of-pandora-arabic-steam-pc-features.mp4",
-   "auto",
+   3.04,
    2.49,
    null
   ],
   [
    "avatar-frontiers-of-pandora-arabic-steam-pc-features.mp4",
-   "auto",
+   3.04,
    2.49,
    null
   ]
@@ -123,7 +128,7 @@
  "source": "متجر Steam",
  "date": "10 Dec 2026",
  "theme": "gold",
- "style": null,
+ "style": "lines",
  "template": "trailer",
  "skin": "house",
  "cut": false,
@@ -155,5 +160,42 @@
   "picture matches the lines": "n/a: shots are picked by the server; the editor reviews the look frames at the ticket"
  },
  "opener_hook": "تدعم Avatar\nالترجمة العربية",
- "hook_short": "تدعم Avatar\nالترجمة العربية"
+ "hook_short": "تدعم Avatar\nالترجمة العربية",
+ "opener": {
+  "auto": true
+ },
+ "layout": "showcase",
+ "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+ "showcase_bg": "flat",
+ "showcase_rows": 3,
+ "showcase_fit": "full",
+ "story_blocks": true,
+ "head_size": 76,
+ "jingle": "hijaz",
+ "sound": "hijaz",
+ "freshness": {
+  "assets": [
+   {
+    "file": "avatar-frontiers-of-pandora-arabic-steam-pc-features.mp4",
+    "kind": "video",
+    "date": "2025-10-24",
+    "how": "steam upload stamp"
+   },
+   {
+    "file": "avatar-frontiers-of-pandora-arabic-steam-accolades-trailer.mp4",
+    "kind": "video",
+    "date": "2025-06-25",
+    "how": "steam upload stamp"
+   },
+   {
+    "file": "avatar-frontiers-of-pandora-arabic-steam-third-person-trailer.mp4",
+    "kind": "video",
+    "date": "2025-12-05",
+    "how": "steam upload stamp"
+   }
+  ],
+  "latest_release": "2024-06-17",
+  "actions": [],
+  "secs": 0.6
+ }
 }
