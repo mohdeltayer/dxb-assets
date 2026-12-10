@@ -6,6 +6,10 @@ gets its line here in the same commit as the change. Newest first. The full reas
 
 Format: `- YYYY-MM-DD · <change> · added: ... · unchanged: ... · off: ...`
 
+- 2026-12-10 · Anniversaries are not ages (server fix, Production 1) · added: `buildgate.person_story` ignores an
+  anniversary phrase («بمرور 30 عامًا على …», «منذ 20 سنة», «الذكرى 25») before reading an age as a person story ·
+  unchanged: every real age («عمرها 103 أعوام») still makes a person story · off: remove the ANNIVERSARY pass in
+  `templates/buildgate.py` person_story.
 - 2026-12-10 · Nintendo store video files as slip footage (server fix, Production 1) · added: `templates/footage.py`
   accepts a direct assets.nintendo.com/video/upload/...mp4 file (the copy the Nintendo store page plays), like the IGN
   file of the same day · unchanged: every other footage host and check · off: remove 'assets.nintendo.com' from

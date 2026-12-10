@@ -509,6 +509,8 @@ if __name__ == '__main__':
 # of her; a competitor led with her photo and the number and got 276 shares). These are hard stops before render.
 PERSON_HINT = re.compile(r'(\d{2,3}\s*(عامًا|عاما|عامٍ|أعوام|سنة|سنوات)|عمره|عمرها|البالغ|البالغة|سيدة|امرأة|رجل|جدة|جد\b|مسن|مسنة|'
                          r'طفل|طفلة|فتاة|صبي|ممثل|ممثلة|مخرج|مخرجة|year-old|grandma|grandmother|grandfather)')
+ANNIVERSARY = re.compile(r'(?:مرور|منذ|بعد|ذكرى|الذكرى)\s+(?:ال)?\d{1,3}\s*(?:عامًا|عاما|عامٍ|أعوام|سنة|سنوات)'
+                         r'|\d{1,3}\s*(?:عامًا|عاما|عامٍ|أعوام|سنة|سنوات)\s+(?:على|من)\b')
 SEARCH_MIN = 3                                   # places searched, each with what it had
 
 
@@ -518,6 +520,8 @@ def person_story(job, story):
     if story.get('subject_person') or job.get('subject_person') or job.get('kind_news') in PERSON_KINDS:
         return True
     text = ' '.join(str(x or '') for x in (job.get('headline'), job.get('hook'), job.get('spoken'), story.get('title')))
+    # an anniversary is not an age (10 Dec 2026, Battle.net: «بمرور 30 عامًا على Battle.net» read as a person story)
+    text = ANNIVERSARY.sub(' ', text)
     return bool(PERSON_HINT.search(text))
 
 
