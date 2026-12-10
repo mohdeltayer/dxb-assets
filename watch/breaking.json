@@ -1,10 +1,28 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-10T14:52:06Z",
- "seq": 1538,
+ "generated_at": "2026-12-10T15:05:06Z",
+ "seq": 1539,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 38682,
+   "source": "Xbox Wire",
+   "source_kind": "official",
+   "title": "Celebrate Avengers: Doomsday with XBOX",
+   "url": "https://news.xbox.com/en-us/2026/12/10/xbox-avengers-doomsday-doombox-controller/",
+   "published": "2026-12-10T15:00Z",
+   "first_seen": "2026-12-10T15:05:05Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/XBOX-Doomsday-1d8ab975d1166085bcac.jpg"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1539
+  }
+ ],
  "recent": [
   {
    "id": 38636,
@@ -896,7 +914,7 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-10T14:50:14Z",
+  "last_poll_at": "2026-12-10T15:05:05Z",
   "sources_enabled": 112,
   "sources_ok": 111,
   "sources_failing": 0,
