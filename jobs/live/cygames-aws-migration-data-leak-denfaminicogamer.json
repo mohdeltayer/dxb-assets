@@ -131,10 +131,10 @@
  "lines": [
   [
    1,
-   3,
+   2,
    [
     [
-     "أعلنت Cygames أنها ستنقل\nخمس ألعاب إلى خوادم أمازون AWS،",
+     "أعلنت Cygames أنها ستنقل خمس ألعاب،",
      {
       "size": 48
      }
@@ -142,11 +142,11 @@
    ]
   ],
   [
-   4,
+   3,
    5,
    [
     [
-     "منها Umamusume و Granblue Fantasy\nو Princess Connect",
+     "منها لعبة Umamusume ولعبة Granblue Fantasy،\nإلى خوادم أمازون",
      {
       "size": 48
      }
@@ -155,10 +155,10 @@
   ],
   [
    6,
-   8,
+   7,
    [
     [
-     "جاء القرار بعد اختراق للخوادم\nالتي تديرها شركة NHN Techorus،",
+     "بعد اختراق للخوادم التي كانت تستضيفها.",
      {
       "size": 48
      }
@@ -166,11 +166,11 @@
    ]
   ],
   [
-   9,
+   8,
    10,
    [
     [
-     "وتوقفت الألعاب بصيانة\nطارئة منذ 7 ديسمبر",
+     "وأكدت الشركة تسرب بعض بيانات استخدام الألعاب،",
      {
       "size": 48
      }
@@ -179,22 +179,10 @@
   ],
   [
    11,
-   12,
-   [
-    [
-     "أكدت الشركة تسرب\nبعض بيانات استخدام الألعاب،",
-     {
-      "size": 48
-     }
-    ]
-   ]
-  ],
-  [
    13,
-   15,
    [
     [
-     "وقالت إن الأسماء والعناوين وأرقام\nالهواتف والبريد الإلكتروني لم تتأثر",
+     "وقالت إن الأسماء والعناوين وأرقام الهواتف\nوالبريد الإلكتروني لم تتأثر.",
      {
       "size": 48
      }
@@ -202,11 +190,11 @@
    ]
   ],
   [
-   16,
+   14,
    17,
    [
     [
-     "وتستهدف الشركة عودة\nالخدمة في أواخر ديسمبر",
+     "وتستهدف الشركة عودة الخدمة في أواخر ديسمبر.",
      {
       "size": 48
      }
@@ -225,8 +213,8 @@
    }
   ]
  ],
- "spoken": "أعلنت Cygames أنها ستنقل خمس ألعاب إلى خوادم أمازون AWS، منها Umamusume و Granblue Fantasy و Princess Connect. جاء القرار بعد اختراق للخوادم التي تديرها شركة NHN Techorus، وتوقفت الألعاب بصيانة طارئة منذ 7 ديسمبر. أكدت الشركة تسرب بعض بيانات استخدام الألعاب، وقالت إن الأسماء والعناوين وأرقام الهواتف والبريد الإلكتروني لم تتأثر. وتستهدف الشركة عودة الخدمة في أواخر ديسمبر.",
- "headline": "لعبة Umamusume\nتنقل Cygames ألعابها\nإلى AWS بعد اختراق",
+ "spoken": "أعلنت Cygames أنها ستنقل خمس ألعاب، منها لعبة Umamusume ولعبة Granblue Fantasy، إلى خوادم أمازون بعد اختراق للخوادم التي كانت تستضيفها. وأكدت الشركة تسرب بعض بيانات استخدام الألعاب، وقالت إن الأسماء والعناوين وأرقام الهواتف والبريد الإلكتروني لم تتأثر. وتستهدف الشركة عودة الخدمة في أواخر ديسمبر.",
+ "headline": "تنتقل لعبة Umamusume\nإلى AWS بعد اختراق",
  "label": "رسمي",
  "game": "Umamusume: Pretty Derby",
  "game_short": "Umamusume",
@@ -276,8 +264,8 @@
   "sound": "yes: trailer sound from the first shot, split per shot on the server",
   "picture matches the lines": "n/a: shots are picked by the server; the editor reviews the look frames at the ticket"
  },
- "opener_hook": "Cygames تنقل Umamusume\nو4 ألعاب إلى AWS",
- "hook_short": "Cygames تنقل ألعابها إلى AWS",
+ "opener_hook": "تنتقل لعبة Umamusume\nإلى خوادم أمازون",
+ "hook_short": "تنتقل لعبة Umamusume\nإلى خوادم أمازون",
  "line_flags": [
   "lines: the spoken paragraph makes 7 lines at 48 px; a Reel holds 6: shorten it (one fact per sentence, the rest in the caption)"
  ],
@@ -303,5 +291,9 @@
   15,
   16,
   17
- ]
+ ],
+ "rerender": {
+  "reason": "text check",
+  "note": "attempt 2 of 2, step down: the cover hook names Umamusume, company in Arabic, headline verb first, three sentences"
+ }
 }
