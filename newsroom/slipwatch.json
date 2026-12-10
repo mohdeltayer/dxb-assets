@@ -387,12 +387,11 @@
   "note": "dispatched 14:14Z by server-post (state restored by hand after a commit conflict)"
  },
  "2026-12-09-iraq-bans-gta-6-cmc-ign-middle-east": {
-  "sha": "57020f64670d2478525d0d43c606de5bf6bbad57",
+  "sha": "2e203fc2a50efbad7423a722a8a8f33e4efd7876",
   "first_seen": "2026-12-09T14:12:23Z",
-  "state": "missing",
-  "missing": [
-   "publer gate (build, server: repository logs and snapshot, 133 posts): 2026-12-09-iraq-bans-gta-6-cmc-ign-middle-east: the same game and topic is already published (logs, 2026-12-08T14:55:00Z); skip it, or declare \"update\": {\"new\": \"<what is new>\"}"
-  ]
+  "state": "dispatched",
+  "dispatched_at": "2026-12-10T01:22:25Z",
+  "missing": []
  },
  "2026-12-09-cyberpunk-2077-no-more-expansions-cdpr-cfo-reuters": {
   "sha": "9f54bc9611daaf891371292a56b77407f6166b8a",
@@ -476,8 +475,10 @@
  "2026-12-10-rollercoaster-tycoon-wonderworks-early-access-jan-21-steam": {
   "sha": "77259de861a9017c391981e9377a17a7e1047411",
   "first_seen": "2026-12-10T01:12:23Z",
-  "state": "dispatched",
+  "state": "failed",
   "dispatched_at": "2026-12-10T01:12:23Z",
-  "missing": []
+  "missing": [
+   "text: texts instagram: game names stay in Latin letters, as the publisher writes them: «RollerCoaster Tycoon Wonderworks», never in Arabic letters (names-ar rule; Burning Sword case, 19 Nov 2026)"
+  ]
  }
 }
