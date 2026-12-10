@@ -23,63 +23,103 @@
  "shots": [
   [
    "rollercoaster-tycoon-wonderworks-early-access-jan-21-steam-announcement-trailer.mp4",
-   0.0,
-   3.8,
-   null
+   35.66,
+   3.65,
+   [
+    [
+     0.0,
+     0.052
+    ]
+   ]
   ],
   [
    "rollercoaster-tycoon-wonderworks-early-access-jan-21-steam-announcement-trailer.mp4",
-   0.0,
+   3.07,
    2.74,
-   null
+   0.36
   ],
   [
    "rollercoaster-tycoon-wonderworks-early-access-jan-21-steam-announcement-trailer.mp4",
-   0.0,
+   3.07,
    2.74,
-   null
+   0.36
   ],
   [
    "rollercoaster-tycoon-wonderworks-early-access-jan-21-steam-announcement-trailer.mp4",
-   0.0,
+   3.07,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.792
+    ]
+   ]
   ],
   [
    "rollercoaster-tycoon-wonderworks-early-access-jan-21-steam-announcement-trailer.mp4",
-   0.0,
+   3.07,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.792
+    ]
+   ]
   ],
   [
    "rollercoaster-tycoon-wonderworks-early-access-jan-21-steam-announcement-trailer.mp4",
-   0.0,
+   3.07,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.792
+    ]
+   ]
   ],
   [
    "rollercoaster-tycoon-wonderworks-early-access-jan-21-steam-announcement-trailer.mp4",
-   0.0,
+   3.07,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.792
+    ]
+   ]
   ],
   [
    "rollercoaster-tycoon-wonderworks-early-access-jan-21-steam-announcement-trailer.mp4",
-   0.0,
+   3.07,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.792
+    ]
+   ]
   ],
   [
    "rollercoaster-tycoon-wonderworks-early-access-jan-21-steam-announcement-trailer.mp4",
-   "auto",
+   3.07,
    2.4,
-   null
+   [
+    [
+     0.0,
+     0.775
+    ]
+   ]
   ],
   [
    "rollercoaster-tycoon-wonderworks-early-access-jan-21-steam-announcement-trailer.mp4",
-   "auto",
+   3.07,
    2.4,
-   null
+   [
+    [
+     0.0,
+     0.775
+    ]
+   ]
   ]
  ],
  "lines": [
@@ -161,13 +201,13 @@
  "source": "Atari · Steam، ولقطات من أتاري (Atari)",
  "date": "21 Jan 2027",
  "theme": "cold",
- "style": null,
+ "style": "lines",
  "template": "trailer",
  "skin": "house",
  "cut": false,
  "track": [
   "rollercoaster-tycoon-wonderworks-early-access-jan-21-steam-announcement-trailer.mp4",
-  0.0
+  35.66
  ],
  "track_from_first_shot": true,
  "angle": {
@@ -199,16 +239,6 @@
  "platforms": [
   "PC"
  ],
- "shots_auto": [
-  0,
-  1,
-  2,
-  3,
-  4,
-  5,
-  6,
-  7
- ],
  "game_aliases": [
   "Wonderworks",
   "RollerCoaster Tycoon"
@@ -216,5 +246,30 @@
  "rerender": {
   "reason": "text",
   "note": "10 Dec 2026: first attempt stopped at the text step (line opening on Wonderworks, hook without the game name). Verb-first hook, companies in Arabic. Second and last attempt."
+ },
+ "opener": {
+  "auto": true
+ },
+ "layout": "showcase",
+ "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+ "showcase_bg": "flat",
+ "showcase_rows": 3,
+ "showcase_fit": "full",
+ "story_blocks": true,
+ "head_size": 76,
+ "jingle": "launch",
+ "sound": "launch",
+ "freshness": {
+  "assets": [
+   {
+    "file": "rollercoaster-tycoon-wonderworks-early-access-jan-21-steam-announcement-trailer.mp4",
+    "kind": "video",
+    "date": "2033-06-04",
+    "how": "steam upload stamp"
+   }
+  ],
+  "latest_release": "2027-01-21",
+  "actions": [],
+  "secs": 0.5
  }
 }
