@@ -23,39 +23,64 @@
  "shots": [
   [
    "bioshock-legacy-edition-game-pass-pure-xbox-bioshock-legacy-edition-esrb-en.mp4",
-   "auto",
+   9.61,
    3.8,
-   null
+   [
+    [
+     0.0,
+     0.482
+    ]
+   ]
   ],
   [
    "bioshock-legacy-edition-game-pass-pure-xbox-bioshock-legacy-edition-esrb-en.mp4",
-   "auto",
+   18.57,
    2.49,
-   null
+   [
+    [
+     0.0,
+     0.482
+    ]
+   ]
   ],
   [
    "bioshock-legacy-edition-game-pass-pure-xbox-bioshock-legacy-edition-esrb-en.mp4",
-   "auto",
+   44.05,
    2.49,
-   null
+   0.7
   ],
   [
    "bioshock-legacy-edition-game-pass-pure-xbox-bioshock-legacy-edition-esrb-en.mp4",
-   "auto",
+   63.46,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.434
+    ]
+   ]
   ],
   [
    "bioshock-legacy-edition-game-pass-pure-xbox-bioshock-legacy-edition-esrb-en.mp4",
-   "auto",
+   46.76,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.562
+    ]
+   ]
   ],
   [
    "bioshock-legacy-edition-game-pass-pure-xbox-bioshock-legacy-edition-esrb-en.mp4",
-   "auto",
+   51.55,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.744
+    ]
+   ]
   ]
  ],
  "lines": [
@@ -88,7 +113,7 @@
   [
    0,
    5,
-   "المصدر: Pure Xbox،\nولقطات من 2K",
+   "المصدر: Pure Xbox، ولقطات من 2K",
    {
     "size": 40,
     "band": true
@@ -110,13 +135,13 @@
  "source": "Pure Xbox، ولقطات من 2K",
  "date": "10 Dec 2026",
  "theme": "stylized",
- "style": null,
+ "style": "lines",
  "template": "trailer",
  "skin": "house",
  "cut": false,
  "track": [
   "bioshock-legacy-edition-game-pass-pure-xbox-bioshock-legacy-edition-esrb-en.mp4",
-  0.0
+  9.61
  ],
  "track_from_first_shot": true,
  "angle": {
@@ -153,5 +178,30 @@
  "platforms": [
   "Xbox Game Pass",
   "PC"
- ]
+ ],
+ "opener": {
+  "auto": true
+ },
+ "layout": "showcase",
+ "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+ "showcase_bg": "flat",
+ "showcase_rows": 3,
+ "showcase_fit": "full",
+ "story_blocks": true,
+ "head_size": 76,
+ "jingle": "neon_c",
+ "sound": "neon_c",
+ "freshness": {
+  "assets": [
+   {
+    "file": "bioshock-legacy-edition-game-pass-pure-xbox-bioshock-legacy-edition-esrb-en.mp4",
+    "kind": "video",
+    "date": "2026-03-02",
+    "how": "steam upload stamp"
+   }
+  ],
+  "latest_release": "2016-09-15",
+  "actions": [],
+  "secs": 0.5
+ }
 }
