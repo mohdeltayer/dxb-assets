@@ -179,7 +179,10 @@
  "template": "trailer",
  "skin": "fantasy",
  "cut": false,
- "track": "trailer",
+ "track": [
+  "kotor-remake-leaked-trailer.mp4",
+  18.0
+ ],
  "angle": {
   "why_now": "A day after leaked screenshots, a Microsoft Store page with trailer and screenshots appeared, hours before The Game Awards.",
   "what_it_means_here": "KOTOR is a beloved Star Wars RPG; a store page makes the reveal look imminent."
@@ -195,5 +198,9 @@
    47.0
   ]
  ],
- "note": "Mohammad, 10 Dec 16:00 Dubai: push the leak now on the leaked trailer; file committed to the public repo on his word, to be deleted once the Reel is up"
+ "note": "Mohammad, 10 Dec 16:00 Dubai: push the leak now on the leaked trailer; file committed to the public repo on his word, to be deleted once the Reel is up",
+ "rerender": {
+  "reason": "job error",
+  "note": "attempt 2: attempt 1 crashed because track was the string \"trailer\" instead of [file, start]; now the leaked trailer from 18 s"
+ }
 }
