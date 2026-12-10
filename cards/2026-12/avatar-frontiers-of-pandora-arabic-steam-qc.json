@@ -1,0 +1,87 @@
+{
+ "name": "avatar-frontiers-of-pandora-arabic-steam",
+ "out": "cards/2026-12/avatar-frontiers-of-pandora-arabic-steam-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "pace",
+   "detail": "pace: nothing changes for 5.3 s at 0.0, 5.1 s at 9.7 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 2,
+   "step": "a",
+   "why": "avatar-frontiers-of-pandora-arabic-steam-pc-features.mp4 at 32.91 s: moved off a repeated moment (respread)"
+  },
+  {
+   "kind": "picture",
+   "slot": 3,
+   "step": "a",
+   "why": "avatar-frontiers-of-pandora-arabic-steam-pc-features.mp4 at 97.07 s: moved off a repeated moment (respread)"
+  },
+  {
+   "kind": "picture",
+   "slot": 4,
+   "step": "a",
+   "why": "avatar-frontiers-of-pandora-arabic-steam-pc-features.mp4 at 52.67 s: moved off a repeated moment (respread)"
+  },
+  {
+   "kind": "picture",
+   "slot": 1,
+   "step": "frames",
+   "why": "moved to avatar-frontiers-of-pandora-arabic-steam-accolades-trailer.mp4 at 0.3 s (a publisher slate or title card; source text: tee ESRB ESRB)"
+  },
+  {
+   "kind": "picture",
+   "slot": 2,
+   "step": "frames",
+   "why": "moved to avatar-frontiers-of-pandora-arabic-steam-third-person-trailer.mp4 at 1.41 s (source text: RAYTRACED AND RAYTRACED SHADOWS; source text: RAYTRACED REFL AND SHADOWS; source text: REF mire [text])"
+  },
+  {
+   "kind": "sound",
+   "slot": "reel",
+   "step": "b",
+   "why": "audio split not applied (music only 19.4% of the track (< 40.0%)) on a trailer track under 4 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or our b"
+  }
+ ],
+ "job_to_pass_min": 6.8,
+ "at": "2026-12-10T06:45:37Z",
+ "findings": [],
+ "notes": [
+  "length 19.4 s before the end card (target 12 to 20 s)",
+  "pace: nothing changes for 5.3 s at 0.0, 5.1 s at 9.7 (change every 4 s)",
+  "render_job: audio split: not applied, audio as rendered; reason music only 19.4% of the track (< 40.0%); music_pct 19.4; leak_pct 4.2; cache {'hit': 0, 'miss': 6}; separate_secs 7.5; secs 11.0",
+  "render_job: lifeless: {\"score\": 17.3, \"still_share\": 0.137, \"longest_still\": 1.9, \"cuts_per_10s\": 1.96, \"held_under_text\": 0.0, \"secs\": 20.4, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+ ],
+ "autofixed": [],
+ "job_sha": "f2afc19ecbec9dc1a5d2d9f40a7511c101715a2f",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 1.78,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/avatar-frontiers-of-pandora-arabic-steam-look-1.jpg",
+  "cards/2026-12/avatar-frontiers-of-pandora-arabic-steam-look-2.jpg",
+  "cards/2026-12/avatar-frontiers-of-pandora-arabic-steam-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "trailer-music (ladder b: audio split not applied (music only 19.4% of the track (< 40.0%)) on a trailer track under 4 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or our bed.)",
+ "shot_read": null,
+ "job_path": "jobs/done/avatar-frontiers-of-pandora-arabic-steam.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.15,
+  "fetch": 0.41,
+  "shots": 0.54,
+  "checks": 1.69,
+  "render": 2.57,
+  "after": 0.69,
+  "job": 5.9
+ }
+}
