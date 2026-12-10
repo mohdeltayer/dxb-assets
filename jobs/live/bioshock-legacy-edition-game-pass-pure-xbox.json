@@ -8,7 +8,7 @@
  "skin_why": "no genre on the story",
  "built_by": "server-slip",
  "render_lane": "server",
- "out": "cards/2026-12/bioshock-legacy-edition-game-pass-pure-xbox-reel-v1.mp4",
+ "out": "cards/2026-12/bioshock-legacy-edition-game-pass-pure-xbox-reel-v2.mp4",
  "split_fallback": "ladder",
  "footage": [
   {
@@ -121,7 +121,7 @@
   ]
  ],
  "spoken": "أفاد موقع Pure Xbox بأن ألعاب BioShock و BioShock 2 و BioShock Infinite انضمت إلى Xbox Game Pass بنسخ Legacy محسّنة. تضم النسخ الجديدة إضافات اللعبة وإنجازات جديدة ودعم Xbox Play Anywhere ودقة 4K بمعدل 60 إطارًا في الثانية.",
- "headline": "انضمت ثلاث ألعاب\nلعبة BioShock إلى Game Pass",
+ "headline": "ثلاث ألعاب من BioShock\nتنضم إلى Game Pass",
  "label": "تقرير",
  "game": "BioShock: Legacy Collection",
  "game_short": "BioShock",
@@ -168,8 +168,8 @@
   "sound": "yes: trailer sound from the first shot, split per shot on the server",
   "picture matches the lines": "n/a: shots are picked by the server; the editor reviews the look frames at the ticket"
  },
- "opener_hook": "انضمت ثلاث ألعاب\nBioShock إلى Game Pass",
- "hook_short": "ثلاث BioShock في Game Pass",
+ "opener_hook": "ثلاث ألعاب من BioShock\nتنضم إلى Game Pass",
+ "hook_short": "ثلاث ألعاب من BioShock\nفي Game Pass",
  "game_aliases": [
   "BioShock",
   "BioShock Legacy Edition",
@@ -203,5 +203,9 @@
   "latest_release": "2016-09-15",
   "actions": [],
   "secs": 0.5
+ },
+ "rerender": {
+  "reason": "render 1 passed but the cover read «ثلاث BioShock في Game Pass» and the header «لعبة BioShock» (the full hook's second line opened on a Latin name)",
+  "note": "10 Dec 2026, second and last render: hook and headline reworded so each line opens on an Arabic word."
  }
 }
