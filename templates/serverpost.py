@@ -547,7 +547,11 @@ def quick_sweep(now=None, dry=False, key=None, ctx=None, posts=None):
 def labels_for(job, story, qc):
     kind = 'evergreen' if (job.get('post_kind') == 'evergreen') else ('breaking' if job.get('profile') == 'breaking' else 'news')
     tpl = 'showcase' if job.get('layout') == 'showcase' else (job.get('template') or 'trailer')
-    snd = str((qc or {}).get('sound') or '').split(':')[0] or 'trailer'
+    # the sound label is what was rendered (qc.json reads the render log's last "render_job: sound:" line), never the
+    # job's request (Mohammad, 10 Dec 2026, rule 11: KOTOR v1 was labelled sound:trailer over our bed)
+    snd = (re.split(r'[:\s(]', str((qc or {}).get('sound') or '').strip()) or [''])[0] or 'trailer'
+    if job.get('voice_master') or job.get('narration'):
+        snd = 'voiced'
     g = story.get('genre')
     g = g[0] if isinstance(g, list) and g else g
     out = [f'kind:{kind}', f'tpl:{tpl}', f'skin:{job.get("skin") or "house"}', f'sound:{snd}']
@@ -806,6 +810,12 @@ def main(argv):
         if not acts:
             print('serverpost: nothing to do')
         return 0
+    if argv and argv[0] == 'labels' and len(argv) > 1:   # the labels a hand submit uses, from the rendered qc.json
+        job = load(argv[1], {}) or {}                   # (rule 11, 10 Dec 2026): never typed from the job
+        story = load(os.path.join(STORIES, f"{job.get('story')}.json"), {}) or {}
+        q = qc_of(job.get('out', '')) if job.get('out') else None
+        print(' '.join(labels_for(job, story, q)))
+        return 0 if q else 1
     if argv and argv[0] == 'scheduled' and len(argv) > 1 and '--slot' in argv:
         sid = argv[1]
         slot = t(argv[argv.index('--slot') + 1])
