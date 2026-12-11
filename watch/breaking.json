@@ -1,10 +1,32 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-11T21:52:12Z",
- "seq": 1631,
+ "generated_at": "2026-12-11T21:55:18Z",
+ "seq": 1632,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 41937,
+   "source": "PlayStation (YouTube)",
+   "source_kind": "youtube",
+   "title": "ARK: Dragontopia - Launch Trailer | PS5 Games",
+   "url": "https://www.youtube.com/watch?v=GoHzK6l2Cuc",
+   "published": "2026-12-11T21:45Z",
+   "first_seen": "2026-12-11T21:55:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i4.ytimg.com/vi/GoHzK6l2Cuc/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=GoHzK6l2Cuc"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1632
+  }
+ ],
  "recent": [
   {
    "id": 41927,
@@ -1951,7 +1973,7 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-11T21:50:14Z",
+  "last_poll_at": "2026-12-11T21:55:14Z",
   "sources_enabled": 112,
   "sources_ok": 109,
   "sources_failing": 0,
