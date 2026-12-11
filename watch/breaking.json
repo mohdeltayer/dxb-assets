@@ -1,10 +1,79 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-11T02:40:06Z",
- "seq": 1566,
+ "generated_at": "2026-12-11T02:45:09Z",
+ "seq": 1567,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 39831,
+   "source": "Nintendo of America (YouTube)",
+   "source_kind": "youtube",
+   "title": "The Simpsons: Hit & Run – Announce Trailer – Nintendo Switch 2",
+   "url": "https://www.youtube.com/watch?v=HP-hCIYw_9M",
+   "published": "2026-12-11T02:35Z",
+   "first_seen": "2026-12-11T02:45:01Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i1.ytimg.com/vi/HP-hCIYw_9M/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=HP-hCIYw_9M"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1567
+  },
+  {
+   "id": 39830,
+   "source": "PlayStation (YouTube)",
+   "source_kind": "youtube",
+   "title": "God of War Laufey - Story Trailer | PS5 Games",
+   "url": "https://www.youtube.com/watch?v=wtjGNj3tBtg",
+   "published": "2026-12-11T02:19Z",
+   "first_seen": "2026-12-11T02:45:01Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i4.ytimg.com/vi/wtjGNj3tBtg/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=wtjGNj3tBtg"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1567
+  }
+ ],
+ "recent": [
+  {
+   "id": 39644,
+   "source": "Xbox Wire",
+   "source_kind": "official",
+   "title": "The Dark and Vast Lands of The Witcher 4",
+   "url": "https://news.xbox.com/en-us/2026/12/10/the-dark-and-vast-lands-of-the-witcher-4/",
+   "published": "2026-12-11T02:35Z",
+   "first_seen": "2026-12-11T02:40:02Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/TW4_TGA2026_Ciri_Foglets_3840x2160_CLEAN-bc31535a4b88db57d40d.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/TW4_TGA2026_Cintra_Establisher_3840x2160_CLEAN-3821b2a37a1e415122ab.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/TW4_TGA2026_Tankred_3_3840x2160_CLEAN-c638d8c0435932f5e191.jpg"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1566
+  },
   {
    "id": 39643,
    "source": "Xbox Wire",
@@ -30,33 +99,6 @@
    "breaking_source": true,
    "breaking_seq": 1566
   },
-  {
-   "id": 39644,
-   "source": "Xbox Wire",
-   "source_kind": "official",
-   "title": "The Dark and Vast Lands of The Witcher 4",
-   "url": "https://news.xbox.com/en-us/2026/12/10/the-dark-and-vast-lands-of-the-witcher-4/",
-   "published": "2026-12-11T02:35Z",
-   "first_seen": "2026-12-11T02:40:02Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/TW4_TGA2026_Ciri_Foglets_3840x2160_CLEAN-bc31535a4b88db57d40d.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/TW4_TGA2026_Cintra_Establisher_3840x2160_CLEAN-3821b2a37a1e415122ab.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/TW4_TGA2026_Tankred_3_3840x2160_CLEAN-c638d8c0435932f5e191.jpg"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1566
-  }
- ],
- "recent": [
   {
    "id": 39642,
    "source": "Xbox Wire",
@@ -889,9 +931,9 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-11T02:40:02Z",
+  "last_poll_at": "2026-12-11T02:45:01Z",
   "sources_enabled": 112,
-  "sources_ok": 112,
+  "sources_ok": 111,
   "sources_failing": 0,
   "failed": []
  }
