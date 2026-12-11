@@ -4532,6 +4532,30 @@ Saturday), one fyi card each. Daily count by cause against the 10 Dec baseline (
 asset 5, text fit 4, duplicate 4): `python3 templates/stations.py count <day> --write`, on the dashboard and in the
 morning digest. Additive: no existing check is removed or weakened; the four hard stops are unchanged.
 
+Station B, assets (Mohammad, 11 Dec 2026, B1 to B8; `templates/station_assets.py`, run by render_job before any fetch,
+on only with "stations": {"assets": true}): the story's primary page is read for its official images (an outlet page
+carrying the press text is followed one hop to the official pages it links) before "no official picture"; the exact
+game (exactgame, folded under this switch; a new game revealed under its series name takes the series' unreleased
+Steam app); a hero's or person's name is never a game (its added footage dropped) and kept art of another game is
+skipped (framepick.SKIP); a file left in uploads by another source is fetched again (`.src` stamp); no image twice
+(Famitsu rows each their own art); list beats paired (line and its own game's picture, a beat with none left out);
+the headline's new thing on the cover and first shot (an item that shows it, the game's own Steam trailer named for
+it, the primary page's image); never an outlet's picture as the first shot; the band picture capped at 2x
+(reel.SHOW_MAX_ZOOM), a still past 2x takes the band, a split cover past 2x gives way; a named stand-in gets its
+on-screen note and caption line written. Ladder: trailer, stills, key art, logo cover; a new game with nothing of its
+own is quick only and its Reel waits (B5); a new character or DLC with no official picture goes out on the base game,
+credited, unless "assets_b5_wait": true. Record: job["stations"]["assets"]. Replay: 8 of 8 named cases met, no
+published Reel dropped (`python3 ops/replay/run.py assets`).
+
+B7 root cause (11 Dec 2026): since 1 Dec every footage Reel takes the band (showcase) layout, and its picture pass
+(`reel._show_pad`) scaled every source to the box width with no upper limit, so a small still (Kingdom Hearts IV
+newart-1, 3.06x) or a source under 540 px wide filled 1080 px; rule 10 (10 Dec) only guarded the 9:16 crop path and
+the single cover, not the band, the 9:16 still path or the split cover. The fix caps the band scale at 2x
+(`scale=w='min(bw,iw*2)':h='min(bh,ih*2)'`), sends a still past 2x to the band, and lets a split cover past 2x give
+way to the single cover. A 1080p frame filling a 9:16 cover is 1.78x, inside the 2x rule (quality.py still flags it
+against its own 1.5x art limit). Replay on 11 Dec: named 8 of 8 met; stopped on 10 Dec, 4 jobs on file, none dropped;
+published 60, 13 touched, no regression.
+
 ## Footage resolves the exact game (Mohammad, 11 Dec 2026)
 
 Case: the new Ace Attorney game revealed at The Game Awards ran on Steam app 787480 (Phoenix Wright: Ace Attorney
@@ -4550,7 +4574,7 @@ so. Autofixes (`templates/exactgame.py`); the four hard stops are unchanged.
 3. Stand-in footage (an item's "stand_in", or the job's "stand_in") carries an on-screen note naming it («لقطات من X»،
    «الصور: لعبة X») and a caption line; without both it is dropped at the assets station and the ladder above runs.
    A shot checked by eye is waived with "exact_game_ok": true on its footage item.
-Replay case: `ops/replay-cases.json` (the Ace Attorney v1 job). Off switch: ops/cadence.json "footage_exact_game": false.
+Replay case: `ops/replay-cases.json` (the Ace Attorney v1 job). On only with the assets station (ops/cadence.json "stations": {"assets": true}, Weekend rollout Block 1); "footage_exact_game": false turns this part off inside it.
 
 Audit, 11 Dec 2026: the 257 jobs in jobs/done rendered since 1 Dec 2026, each Steam footage item's store name read from
 Steam. Footage of an older game of the same series on a story about another or new game: 7 Reels (Ace Attorney reveal

@@ -17,7 +17,8 @@ Rules (autofixes; the four hard stops are unchanged):
    Without both it is dropped at the assets station and the ladder above runs instead.
 An item may be waived by eye with "exact_game_ok": true (the reason in "exact_game_why").
 
-Off switch: ops/cadence.json "footage_exact_game": false (every function then passes everything through as before).
+Switch: on only with the assets station (ops/cadence.json "stations": {"assets": true}); "footage_exact_game": false
+turns this part off inside the station. Off, every function passes everything through as before.
 """
 import datetime as dt
 import functools
@@ -41,11 +42,13 @@ STANDIN_NOTE = re.compile(r'(?:ال)?لقطات\s*(?:من|:)|الصور\s*:|صو
 
 
 def enabled():
+    """On only with the assets station (ops/cadence.json "stations": {"assets": true}, Weekend rollout Block 1, B2) and
+    "footage_exact_game" not false. With the assets station off every function passes everything through as main did."""
     try:
-        v = json.load(open(os.path.join(ROOT, 'ops', 'cadence.json'), encoding='utf-8')).get('footage_exact_game')
+        c = json.load(open(os.path.join(ROOT, 'ops', 'cadence.json'), encoding='utf-8'))
     except (OSError, ValueError):
-        return True
-    return v is not False
+        return False
+    return bool((c.get('stations') or {}).get('assets')) and c.get('footage_exact_game') is not False
 
 
 ROMAN = {'ii': '2', 'iii': '3', 'iv': '4', 'v': '5', 'vi': '6', 'vii': '7', 'viii': '8', 'ix': '9', 'x': '10',
@@ -180,15 +183,38 @@ def pick(items, game, aliases=(), new_game=False, on=None, info_fn=None):
     return None
 
 
+def new_game_pick(items, game, aliases=(), on=None, info_fn=None):
+    """A new game revealed without its full title («Ace Attorney», 11 Dec 2026): the store item whose name STARTS with
+    the series name («Ace Attorney: Next Chapter») and that is not out before the story (coming soon, no date, or dated
+    on or after it). Never an older game of the series; the first such item only, a game (not a soundtrack or demo)."""
+    info_fn = info_fn or app_info
+    keys = names(game, aliases)
+    for it in items or []:
+        n = norm(it.get('name'))
+        if not any(n.startswith(k) and n != k for k in keys if len(k) >= 4):
+            continue
+        if re.search(r'\b(demo|soundtrack|ost|artbook|dlc|music|bundle|pack)\b', str(it.get('name') or ''), re.I):
+            continue
+        inf = info_fn(it.get('id'))
+        if not inf or (inf.get('type') not in (None, 'game')):
+            continue
+        rel = inf.get('released')
+        if inf.get('coming_soon') or rel is None or (on and rel >= on):
+            return it.get('id')
+    return None
+
+
 def steam_search(game, aliases=(), new_game=False, on=None):
-    """The Steam app that IS the game, by the store search (exact name; for a new-game story not out before it)."""
+    """The Steam app that IS the game, by the store search (exact name; for a new-game story not out before it; a new
+    game revealed under its series name takes the series' unreleased app, `new_game_pick`)."""
     import urllib.parse
     try:
         d = json.loads(_get('https://store.steampowered.com/api/storesearch/?' +
                             urllib.parse.urlencode({'term': game, 'cc': 'us', 'l': 'en'})))
     except Exception:                               # noqa: BLE001
         return None
-    return pick(d.get('items', [])[:8], game, aliases, new_game, on)
+    items = d.get('items', [])[:8]
+    return pick(items, game, aliases, new_game, on) or (new_game_pick(items, game, aliases, on) if new_game else None)
 
 
 def job_aliases(job):

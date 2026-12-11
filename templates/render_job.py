@@ -192,15 +192,53 @@ def fetch(item):
     (advisor, 21 Oct 2026, after the Battlefield 1 Reel carried a damaged IGN download): any error line means one
     fresh download, and a second damaged copy stops the job. Never build shots from a file that reports errors."""
     dst = C.U + item['file']
-    if os.path.exists(dst) and not item.get('_retry'):
+    if os.path.exists(dst) and not item.get('_retry') and not _other_story(item, dst):
         _decode_ok(item, dst)
+        _stamp_src(item, dst)
         return dst
     os.makedirs(os.path.dirname(dst), exist_ok=True)
     if os.path.exists(dst):
         os.remove(dst)
     _download(item, dst)
     _decode_ok(item, dst)
+    _stamp_src(item, dst)
     return dst
+
+
+def _src_key(item):
+    return '|'.join(str(item.get(k) or '') for k in ('url', 'steam', 'trailer_id', 'trailer', 'repo', 'start', 'seconds'))
+
+
+def _other_story(item, dst):
+    """B2 clean workspace (assets station on): a file already in uploads under this name but fetched for another source
+    (its `.src` stamp differs) is another story's: removed with its cached clips and fetched again."""
+    try:
+        import stations as ST_
+        if not ST_.enabled('assets'):
+            return False
+        stamp = dst + '.src'
+        if not os.path.exists(stamp):
+            return False
+        if open(stamp, encoding='utf-8').read().strip() == _src_key(item):
+            return False
+        print(f"render_job: fetch: {item['file']} in uploads came from another source; fetched again (clean workspace)",
+              flush=True)
+        os.remove(dst)
+        for cached in _cache_for(dst):
+            os.remove(cached)
+        return True
+    except OSError:
+        return False
+
+
+def _stamp_src(item, dst):
+    try:
+        import stations as ST_
+        if ST_.enabled('assets') and (item.get('url') or item.get('steam') or item.get('repo')):
+            with open(dst + '.src', 'w', encoding='utf-8') as f:
+                f.write(_src_key(item))
+    except OSError:
+        pass
 
 
 def _decode_ok(item, dst):
@@ -1447,7 +1485,9 @@ def assets_station(job):
     the job is quick only and the render stops here: the Reel is never presented on old footage."""
     import exactgame as EG_
     import softgate as SG_
-    if not job.get('quick_only'):
+    if not EG_.enabled():                       # off with the assets station (ops/cadence.json "stations")
+        return
+    if not job.get('quick_only') and not (job.get('stations') or {}).get('assets'):
         try:
             EG_.apply(job, warn=SG_.warn)
         except Exception as e:                  # noqa: BLE001  an unreadable store never holds the Reel
@@ -1459,10 +1499,68 @@ def assets_station(job):
 def assets_report(job):
     """render_job.check: what the assets station will drop (printed; the fix runs in the render)."""
     import exactgame as EG_
+    import stations as ST_
+    if ST_.enabled('assets'):                   # the station's preview on a copy (what the render will fix)
+        import copy
+        import station_assets as SA_
+        res, what = SA_.run(copy.deepcopy(job), None, net=True)
+        print(f'assets station (preview): {res}{": " + what if what else ""}', flush=True)
+    if not EG_.enabled():
+        return
     if job.get('quick_only'):
         raise SystemExit('quick only: ' + str(job.get('quick_only_reason') or 'marked quick only'))
     for i, why in EG_.problems(job):
         print(f"assets: footage {job['footage'][i].get('file')}: {why}: dropped at the render", flush=True)
+
+
+def station_b(job):
+    """The assets station (Mohammad, 11 Dec 2026, Weekend rollout Block 1, B1 to B8; templates/station_assets.py), on
+    only with ops/cadence.json "stations": {"assets": true}. Fixes the job before any fetch (the exact game, a hero
+    name is not a game, the news on the cover and first shot, list beats paired, no image twice, stand-in notes) and
+    sets the 2x picture cap (reel.SHOW_MAX_ZOOM, framepick.SKIP for kept art of another game). Never a stop: an error
+    leaves the job as it was; a new game with nothing of its own is quick only (the existing assets_station stop)."""
+    import stations as ST_
+    if not ST_.enabled('assets'):
+        return
+    import softgate as SG_
+    import station_assets as SA_
+    story = {}
+    sp = os.path.join(ROOT, 'newsroom', 'stories', f"{job.get('story')}.json")
+    try:
+        story = json.load(open(sp, encoding='utf-8')) if job.get('story') and os.path.exists(sp) else {}
+    except ValueError:
+        story = {}
+    try:
+        res, what = SA_.run(job, story, net=True, warn=SG_.warn)
+        print(f'render_job: assets station: {res}{": " + what if what else ""}', flush=True)
+    except Exception as e:                      # noqa: BLE001  the station never holds a Reel
+        SG_.warn('assets station', f'{type(e).__name__}: {e}')
+        try:
+            ST_.stamp(job, 'assets', 'fallback', f'station error {type(e).__name__}: the job as it came')
+        except Exception:                       # noqa: BLE001
+            pass
+    if job.get('max_zoom'):
+        reel.SHOW_MAX_ZOOM = float(job['max_zoom'])
+    if job.get('art_skip'):
+        import framepick as FP_
+        FP_.SKIP.update(job['art_skip'])
+
+
+def still_past_cap(job):
+    """B7 (assets station on): a still in the shots that would need more than 2x to fill 9:16 takes the band layout."""
+    if not job.get('max_zoom'):
+        return False
+    used = {sh[0] for sh in job.get('shots') or [] if isinstance(sh, list) and sh}
+    for f in used:
+        if str(f).lower().endswith(tuple(reel.STILL)) and os.path.exists(C.U + f) and not reel._ours(f):
+            try:
+                if reel.zoom((f, None, 1.0, None)) > float(job['max_zoom']):
+                    print(f'render_job: layout: band layout, the still {f} would be enlarged past 2x (assets station, B7)',
+                          flush=True)
+                    return True
+            except Exception:                   # noqa: BLE001
+                continue
+    return False
 
 
 def game_footage(job):
@@ -2922,6 +3020,7 @@ def famitsu(job, draft=False):
     `lowres_ok` and `block_ok`. The sheet lays out every screenshot with its pan."""
     import sales_full as SF
     t0 = time.time()
+    station_b(job)                              # assets station (Weekend rollout Block 1, B3): each row its own art
     for item in job.get('footage', []):
         fetch(item)
     rows = []
@@ -3465,6 +3564,7 @@ def run(job, draft=False):
         print('render_job: voice master: shots, captions and the fact row are placed as written; nothing moves them', flush=True)
     if SG_.soft(job) and job.get('kind') not in ('breaking', 'famitsu') and not VM:
         SG_.guarded('game footage', game_footage, job)   # each game named gets its own footage (4 Dec 2026, point 4)
+    station_b(job)                              # assets station B1 to B8 (Weekend rollout Block 1; off: nothing)
     if job.get('kind') not in ('breaking', 'famitsu') and not VM:
         assets_station(job)                     # the exact game, stand-in notes (11 Dec 2026); quick only stops here
     if not draft and job.get('kind') not in ('breaking', 'famitsu') and not VM:
@@ -3481,7 +3581,7 @@ def run(job, draft=False):
             vids_ = [it for it in job.get('footage') or []   # past 2x to fill 9:16 is never cropped: band layout
                      if str(it.get('file', '')).lower().endswith(('.mp4', '.mov', '.mkv', '.webm', '.m4v'))
                      and it.get('kind') not in ('voice',)]
-            if vids_ and not can_fill(job):
+            if (vids_ and not can_fill(job)) or still_past_cap(job):
                 job['layout'] = 'showcase'
                 job.setdefault('showcase_reason', 'a footage source would need more than 2x to fill 9:16 (rule 10, 10 Dec 2026)')
                 print('render_job: layout: band layout, a footage source would be enlarged past 2x to fill 9:16 (rule 10)',

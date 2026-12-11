@@ -814,10 +814,14 @@ def split_cover(job, games, picks, cands, mask, box, upath, tmp, place, rank, se
             return None
         chosen.append((game,) + best[1:])
     out = Image.new('RGB', (W, H), (20, 19, 50))
+    cap = assets_cap()
     for side, (game, full, fo, v, sh) in enumerate(chosen):
         im = Image.open(full).convert('RGB')
         iw, ih = im.size
         k = max(hw / iw, H / ih)
+        if cap and sh and sh[1] is not None and k > cap:   # B7 (assets station): a footage half past 2x is never
+            print(f'opener: split cover: {game} would need {k:.2f}x; the single cover follows (2x cap)', flush=True)
+            return None                         # cropped: the single cover (rule 10's band frame) follows
         im = im.resize((max(hw, round(iw * k)), max(H, round(ih * k))), Image.LANCZOS)
         x, y = round((im.width - hw) * fo), round((im.height - H) * 0.3)
         out.paste(im.crop((x, y, x + hw, y + H)), (W - hw if side == 0 else 0, 0))
@@ -846,6 +850,15 @@ FORCE_WHOLE = False     # job["cover_whole_art"]: the key art always whole in it
 
 MAX_FOOTAGE_FILL = 2.0  # a footage frame needing more than 2x to fill 9:16 is never cropped (Mohammad, 10 Dec 2026, KOTOR v1:
                         # a letterboxed 720p frame went to cover at 3.6x): it is shown whole in the band layout
+
+
+def assets_cap():
+    """The assets station's 2x cap (B7, 11 Dec 2026) when ops/cadence.json "stations": {"assets": true}; else None."""
+    try:
+        import stations as ST_
+        return MAX_FOOTAGE_FILL if ST_.enabled('assets') else None
+    except Exception:                           # noqa: BLE001
+        return None
 
 
 def band_frame(im, out):

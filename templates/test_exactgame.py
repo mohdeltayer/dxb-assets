@@ -22,6 +22,26 @@ def info(app):
     return INFO.get(int(app))
 
 
+# the Ace Attorney v1 job as rendered (commit c33383de): the reveal on the Trilogy's brand movie
+ACE_V1 = {'name': 'ace-attorney-new-game-announced-capcom-famitsu',
+          'story': '2026-12-11-ace-attorney-new-game-announced-capcom-famitsu', 'game': 'Ace Attorney',
+          'game_aliases': ['Ace Attorney', 'Phoenix Wright'], 'kind_news': 'reveal',
+          'headline': 'إعلان لعبة Ace Attorney\nجديدة بالكامل', 'opener_hook': 'لعبة Ace Attorney جديدة\nمن مبتكر السلسلة',
+          'footage': [{'file': 'ace-attorney-new-game-announced-capcom-famitsu-07-aa-brandmovie-en-esrb.mp4',
+                       'steam': 787480, 'trailer': '07_AA_BrandMovie_EN_ESRB', 'start': 0, 'seconds': 120}],
+          'shots': [['ace-attorney-new-game-announced-capcom-famitsu-07-aa-brandmovie-en-esrb.mp4', 0.0, 3.8, None]]}
+
+
+import pytest  # noqa: E402
+
+
+@pytest.fixture(autouse=True)
+def _station_on(monkeypatch, request):
+    """These rules run only with the assets station on (ops/cadence.json "stations": {"assets": true})."""
+    if request.node.name != 'test_off_switch':
+        monkeypatch.setattr(EG, 'enabled', lambda: True)
+
+
 def test_series_name_never_matches_an_older_title():
     assert not EG.name_match('Phoenix Wright: Ace Attorney Trilogy', 'Ace Attorney')
     assert not EG.name_match('Ace Attorney Investigations Collection', 'Ace Attorney', ['Phoenix Wright'])
@@ -70,8 +90,7 @@ def test_new_game_story_signals():
 
 
 def test_ace_attorney_job_goes_quick_only():
-    job = json.load(open(os.path.join(HERE, '..', 'jobs', 'done', 'ace-attorney-new-game-announced-capcom-famitsu.json'),
-                         encoding='utf-8'))
+    job = json.loads(json.dumps(ACE_V1))
     assert EG.new_game_story(job) and EG.story_date(job) == dt.date(2026, 12, 11)
     assert EG.problems(job, info_fn=info)
     EG.apply(job, info_fn=info)
@@ -100,10 +119,21 @@ def test_stand_in_needs_note_and_caption():
 
 
 def test_off_switch(monkeypatch):
-    monkeypatch.setattr(EG, 'enabled', lambda: False)
-    job = json.load(open(os.path.join(HERE, '..', 'jobs', 'done', 'ace-attorney-new-game-announced-capcom-famitsu.json'),
-                         encoding='utf-8'))
+    job = json.loads(json.dumps(ACE_V1))
+    assert EG.enabled() is False                            # the assets station is off in ops/cadence.json
     assert EG.problems(job, info_fn=info) == []
+    monkeypatch.setattr(EG, 'enabled', lambda: False)
+    assert EG.problems(job, info_fn=info) == []
+
+
+def test_new_game_pick_takes_the_unreleased_app():
+    items = [{'id': 5785190, 'name': 'Ace Attorney: Next Chapter'}] + SEARCH
+    inf = dict(INFO)
+    inf[5785190] = {'name': 'Ace Attorney: Next Chapter', 'released': None, 'coming_soon': True, 'type': 'game'}
+    on = dt.date(2026, 12, 11)
+    assert EG.pick(items, 'Ace Attorney', (), True, on, info_fn=lambda a: inf.get(int(a))) is None
+    assert EG.new_game_pick(items, 'Ace Attorney', (), on, info_fn=lambda a: inf.get(int(a))) == 5785190
+    assert EG.new_game_pick(SEARCH, 'Ace Attorney', (), on, info_fn=lambda a: inf.get(int(a))) is None
 
 
 def test_slip_source_rejected_for_a_reveal(monkeypatch):
