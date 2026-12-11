@@ -1,26 +1,86 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-11T03:05:07Z",
- "seq": 1571,
+ "generated_at": "2026-12-11T03:10:21Z",
+ "seq": 1572,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
   {
-   "id": 40045,
+   "id": 40048,
+   "source": "Xbox Wire",
+   "source_kind": "official",
+   "title": "The Fall of Sil Myrrha Revealed: A Puzzle-Adventure Set in the Universe of Chants of Sennaar",
+   "url": "https://news.xbox.com/en-us/2026/12/10/the-fall-of-sil-myrrha-revealed/",
+   "published": "2026-12-11T03:08Z",
+   "first_seen": "2026-12-11T03:10:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Sil-Myrrha-1-6aa1daccf4145558e0b3.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Sil-Myrrha-2-427c76efb2db4aedf120.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Sil-Myrrha-3-eaac7ee383f22f7ca94a.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Sil-Myrrha-4-145558ad84795abdec6d.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Sil-Myrrha-5-7f84b7eea056d896fcae.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Sil-Myrrha-6-dd03bb78332e4e58c9ab.jpg"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1572
+  },
+  {
+   "id": 40088,
+   "source": "PlayStation (YouTube)",
+   "source_kind": "youtube",
+   "title": "Until Dawn 2 - Yoona's Nightmare | PS5 Games",
+   "url": "https://www.youtube.com/watch?v=pYV-BmN7erY",
+   "published": "2026-12-11T03:02Z",
+   "first_seen": "2026-12-11T03:10:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i1.ytimg.com/vi/pYV-BmN7erY/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=pYV-BmN7erY"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1572
+  }
+ ],
+ "recent": [
+  {
+   "id": 40047,
    "source": "Xbox (YouTube)",
    "source_kind": "youtube",
-   "title": "Spyro: A Realm Beyond | Gameplay Reveal Trailer",
-   "url": "https://www.youtube.com/watch?v=b1KnVnosMNc",
-   "published": "2026-12-11T02:56Z",
+   "title": "Tomb Raider Legacy of Atlantis Story Trailer",
+   "url": "https://www.youtube.com/watch?v=KglbzrTRUMU",
+   "published": "2026-12-11T02:41Z",
    "first_seen": "2026-12-11T03:05:06Z",
    "media": [
     {
      "type": "image",
-     "url": "https://i3.ytimg.com/vi/b1KnVnosMNc/hqdefault.jpg"
+     "url": "https://i4.ytimg.com/vi/KglbzrTRUMU/hqdefault.jpg"
     },
     {
      "type": "video",
-     "url": "https://www.youtube.com/watch?v=b1KnVnosMNc"
+     "url": "https://www.youtube.com/watch?v=KglbzrTRUMU"
     }
    ],
    "breaking_source": true,
@@ -48,28 +108,26 @@
    "breaking_seq": 1571
   },
   {
-   "id": 40047,
+   "id": 40045,
    "source": "Xbox (YouTube)",
    "source_kind": "youtube",
-   "title": "Tomb Raider Legacy of Atlantis Story Trailer",
-   "url": "https://www.youtube.com/watch?v=KglbzrTRUMU",
-   "published": "2026-12-11T02:41Z",
+   "title": "Spyro: A Realm Beyond | Gameplay Reveal Trailer",
+   "url": "https://www.youtube.com/watch?v=b1KnVnosMNc",
+   "published": "2026-12-11T02:56Z",
    "first_seen": "2026-12-11T03:05:06Z",
    "media": [
     {
      "type": "image",
-     "url": "https://i4.ytimg.com/vi/KglbzrTRUMU/hqdefault.jpg"
+     "url": "https://i3.ytimg.com/vi/b1KnVnosMNc/hqdefault.jpg"
     },
     {
      "type": "video",
-     "url": "https://www.youtube.com/watch?v=KglbzrTRUMU"
+     "url": "https://www.youtube.com/watch?v=b1KnVnosMNc"
     }
    ],
    "breaking_source": true,
    "breaking_seq": 1571
-  }
- ],
- "recent": [
+  },
   {
    "id": 40020,
    "source": "Nintendo of America (YouTube)",
@@ -1073,7 +1131,7 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-11T03:05:06Z",
+  "last_poll_at": "2026-12-11T03:10:14Z",
   "sources_enabled": 112,
   "sources_ok": 111,
   "sources_failing": 0,
