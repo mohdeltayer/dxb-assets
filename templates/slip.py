@@ -559,7 +559,7 @@ def story_file(slip, footage_note):
         'lane': 'digital-lounge', 'game': slip.get('game'), 'game_key': __import__('gamekey').key(slip.get('game')),
         'companies': slip.get('companies') or [],
         'subject_person': ({k: v for k, v in (shape(slip).get('person') or {}).items() if k in ('name', 'role')} or None)
-                          if shape(slip)['class'] == 'person' else None, 'genre': slip.get('genre') or [], 'kind_news': slip.get('kind') or KIND_OF_LABEL.get(slip['label'], 'reveal'),
+                          if shape(slip)['class'] == 'person' else (False if slip.get('subject_person') is False else None), 'genre': slip.get('genre') or [], 'kind_news': slip.get('kind') or KIND_OF_LABEL.get(slip['label'], 'reveal'),
         'label': slip['label'], 'chip': slip['label'], 'template': shape(slip)['template'], 'sources': slip['sources'],
         'first_report': slip['first_report'],
         'source_type': 'primary' if any(s.get('role') == 'primary' for s in slip['sources']) else 'secondary',
@@ -921,6 +921,8 @@ def job_from(slip, foot, lane='live', theme=None, spare=()):
         job['bed_reason'] = slip.get('bed_reason')
     if slip.get('rerender'):                        # a rebuilt slip after a director send-back names why (qc.py rerender)
         job['rerender'] = slip['rerender']
+    if slip.get('subject_person') is False and not job.get('person'):   # a game's characters, not a person (11 Dec 2026)
+        job['subject_person'] = False
     if lane == 'test':
         job['render_lane'] = 'hosted'
         job['lane_reason'] = 'Phase 1 test (no Publer upload, no ledgers)'
