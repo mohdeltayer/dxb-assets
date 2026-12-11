@@ -3,6 +3,7 @@
 # one GitHub runner each, in parallel. It commits nothing, uploads nothing to Publer and keeps no Reel: only the step
 # summary (pass or fail, minutes, the last error line). Dispatch only.
 #   gh workflow run render-replay.yml --ref main -f ref=<branch> -f jobs='["name-a","name-b"]'
+# Standing cases (ops/replay-cases.json) go into the list beside the last 10 jobs.
 name: render-replay
 
 permissions:

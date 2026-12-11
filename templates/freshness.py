@@ -183,6 +183,10 @@ def run(job, upath=None, budget=BUDGET):
 def caption(text, job_or_rep):
     """The Instagram caption with the general-art note before the source line, once (Mohammad, 8 Dec 2026)."""
     note = (job_or_rep.get('freshness') or job_or_rep).get('caption_note') if isinstance(job_or_rep, dict) else None
+    sn = job_or_rep.get('assets_caption_note') if isinstance(job_or_rep, dict) else None
+    if sn and text and sn not in text:          # the assets station's stand-in line (B8, 11 Dec 2026): before the
+        m = re.search(r'\n\nالمصدر', text) or re.search(r'\n\n#', text)   # source line, else the hashtags
+        text = text[:m.start()] + '\n\n' + sn + text[m.start():] if m else text + '\n\n' + sn
     if not note or not text or note in text:
         return text
     m = re.search(r'\n\nالمصدر', text)

@@ -144,6 +144,8 @@ jobs:
           mkdir -p "$RUNNER_TEMP/keep"
           files="newsroom/slips/$SLIP.json"
           if [ "${{ steps.build.outputs.state }}" = "built" ]; then files="$files newsroom/stories/$SLIP.json ${{ steps.build.outputs.job }}"; fi
+          # quick only (exact game rule, 11 Dec 2026): no footage of the game itself, the story file for the quick post
+          if [ "${{ steps.build.outputs.state }}" = "quick_only" ]; then files="$files newsroom/stories/$SLIP.json"; fi
           # a person found at build time (people library, 23 Nov 2026): the photo, and the register entry merged into
           # whatever the register holds on main when this commits
           people=$(python3 -c "import json,sys; j=json.load(open(sys.argv[1])); print(' '.join(j.get('people_added') or []))" "${{ steps.build.outputs.job }}" 2>/dev/null || true)
@@ -180,7 +182,7 @@ jobs:
       # Split by platform (Mohammad, 24 Nov 2026): the quick post (image card on X and Threads) goes first, in seconds,
       # while the Reel renders. Only on the live lane and only once ops/cadence.json says quick_live.
       - name: Start the quick post
-        if: steps.build.outputs.state == 'built' && inputs.lane != 'test'
+        if: (steps.build.outputs.state == 'built' || steps.build.outputs.state == 'quick_only') && inputs.lane != 'test'
         continue-on-error: true
         env:
           GH_TOKEN: ${{ github.token }}
@@ -191,5 +193,5 @@ jobs:
           gh workflow run quick-post.yml --repo "$GITHUB_REPOSITORY" --ref main -f story="$sid" -f mode=live && echo "quick post dispatched for $sid"
 
       - name: Failed slip
-        if: steps.build.outputs.state != 'built'
+        if: steps.build.outputs.state != 'built' && steps.build.outputs.state != 'quick_only'
         run: echo "slip $SLIP not built; the reasons are in newsroom/slips/$SLIP.json and the summary"; exit 1

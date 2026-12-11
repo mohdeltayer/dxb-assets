@@ -232,6 +232,25 @@ never a refusal; the Reel ships.
    fix naming the new trailer's official source.
 [Trailer news, 28 Nov 2026]
 
+**Footage resolves the exact game** (Mohammad, 11 Dec 2026). Case: the new Ace Attorney game revealed at The Game Awards ran on Steam app 787480 (Phoenix Wright: Ace Attorney
+Trilogy, 2019): every shot was the old game's brand movie with English promo text burnt in, and nothing on screen said
+so. Autofixes (`templates/exactgame.py`); the four hard stops are unchanged.
+1. A Steam app counts for a game only when its store name, normalised (letters and digits, a Roman numeral read as
+   digits, either side of an «A / B» double title), equals the job's game or one of its "game_aliases"; a name that only
+   contains it is no match (render_job `_steam_app` and `game_footage`, the watch finder, the opener's key art lookup,
+   the slip lane's source and footage library entries). A DLC or edition story keeps its base game's app, never a
+   sequel's predecessor. No match goes on to the publisher page and the other allowed routes, never YouTube.
+2. A new-game story (a new game revealed or announced, a first trailer: "new_game", kind new_game or first_trailer, or
+   «لعبة جديدة», «جديدة بالكامل», «لعبة X جديدة», «أول عرض للعبة», "new game", "first trailer" in its texts) never takes
+   an app out before the story date. Older series footage is never its fallback: the reveal trailer (the game's own
+   Steam app), then official stills of the story's primary page, then a quick post only (slip state `quick_only`, story
+   file written, no job; a job with "quick_only": true and "quick_only_reason" stops at the render's assets station).
+3. Stand-in footage (an item's "stand_in", or the job's "stand_in") carries an on-screen note naming it («لقطات من X»،
+   «الصور: لعبة X») and a caption line; without both it is dropped at the assets station and the ladder above runs.
+   A shot checked by eye is waived with "exact_game_ok": true on its footage item.
+Replay case: `ops/replay-cases.json` (the Ace Attorney v1 job). On only with the assets station (ops/cadence.json "stations": {"assets": true}, Weekend rollout Block 1); "footage_exact_game": false turns this part off inside it.
+[Exact game, 11 Dec 2026]
+
 **New default Reel layout: opening card, then the trailer at 16:9** (Mohammad, 1 Dec 2026: 9:16 cropping is hit and
 miss). Replaces "fill is the default, band is the exception" (7 Nov) for trailer and footage Reels. Default on every
 lane from 2 Dec 2026 (Mohammad: no sample review; he reviews in Publer and the first three live Reels are the samples):
@@ -1028,3 +1047,17 @@ and no earlier case comes back), switched on a few hours apart (assets, text fit
 Saturday), one fyi card each. Daily count by cause against the 10 Dec baseline (21 dropped, 3 held: old 8, wrong
 asset 5, text fit 4, duplicate 4): `python3 templates/stations.py count <day> --write`, on the dashboard and in the
 morning digest. Additive: no existing check is removed or weakened; the four hard stops are unchanged.
+Station B, assets (Mohammad, 11 Dec 2026, B1 to B8; `templates/station_assets.py`, run by render_job before any fetch,
+on only with "stations": {"assets": true}): the story's primary page is read for its official images (an outlet page
+carrying the press text is followed one hop to the official pages it links) before "no official picture"; the exact
+game (exactgame, folded under this switch; a new game revealed under its series name takes the series' unreleased
+Steam app); a hero's or person's name is never a game (its added footage dropped) and kept art of another game is
+skipped (framepick.SKIP); a file left in uploads by another source is fetched again (`.src` stamp); no image twice
+(Famitsu rows each their own art); list beats paired (line and its own game's picture, a beat with none left out);
+the headline's new thing on the cover and first shot (an item that shows it, the game's own Steam trailer named for
+it, the primary page's image); never an outlet's picture as the first shot; the band picture capped at 2x
+(reel.SHOW_MAX_ZOOM), a still past 2x takes the band, a split cover past 2x gives way; a named stand-in gets its
+on-screen note and caption line written. Ladder: trailer, stills, key art, logo cover; a new game with nothing of its
+own is quick only and its Reel waits (B5); a new character or DLC with no official picture goes out on the base game,
+credited, unless "assets_b5_wait": true. Record: job["stations"]["assets"]. Replay: 8 of 8 named cases met, no
+published Reel dropped (`python3 ops/replay/run.py assets`).

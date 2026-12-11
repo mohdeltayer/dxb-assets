@@ -91,6 +91,8 @@ def body_scales(job, upath):
         s = 1080 / w if full or w > h else 1920 / h
         if not full and w > h:                          # a 16:9 source cropped to fill 9:16
             s = 1920 / h
+        if full and job.get('max_zoom'):                # the assets station's cap in the band (B7, 11 Dec 2026)
+            s = min(s, float(job['max_zoom']))
         out.append((it['file'], round(s, 2)))
     return out
 

@@ -1,0 +1,717 @@
+{
+ "station": "assets",
+ "groups": {
+  "named": [
+   {
+    "result": "pass",
+    "what": " | largest enlargement 3.60x before, 0.84x after (band layout, 2x cap)",
+    "expect_met": true,
+    "applies": true,
+    "drops": false,
+    "case": "KOTOR leaked trailer v1"
+   },
+   {
+    "result": "fixed",
+    "what": "first shot on the official Announcement Trailer, not an outlet's picture (static.gameinformer.com); dogs-vs-robots-reveal-day-of-the-devs-tender-claws-newart-0.jpg (still) shown at 2x, not 2.84x; dogs-vs-robots-reveal-day-of-the-devs-tender-claws-newart-1.jpg (still) shown at 2x, not 3.84x | cover and first shot: Announcement Trailer; largest scale 2.00x",
+    "expect_met": true,
+    "applies": true,
+    "drops": false,
+    "case": "Dogs vs Robots cover"
+   },
+   {
+    "result": "fixed",
+    "what": "row 2: its own art fw-dragon-quest-monsters-the-withered-world-1.jpg (was fw-dragon-quest-monsters-the-withered-world.jpg, shown on an earlier row) | 10 rows, 10 distinct pictures",
+    "expect_met": true,
+    "applies": true,
+    "drops": false,
+    "case": "Famitsu weekly repeated image"
+   },
+   {
+    "result": "fixed",
+    "what": "not a game of this story: Bedrock, Frostbite; dropped bedrock-gameplay-trailer.mp4, frostbite-official.mp4; 1 kept key art of another game skipped; first shot and cover on 1 official image(s) from the primary page https://www.minecraft.net/en-us/article/dreamworks-animations-shrek-dlc | first shot https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/marketplace/minecraft_shrek_skin%20pack_net%20blog_1170x500.jpg; wrong-game footage left: []",
+    "expect_met": true,
+    "applies": true,
+    "drops": false,
+    "case": "Minecraft Shrek v1"
+   },
+   {
+    "result": "fixed",
+    "what": "not the game itself: Steam app «Phoenix Wright: Ace Attorney Trilogy» is not the game «Ace Attorney» (series or other game, not an exact name match); first shot on Steam app 5785190 «T0101_TeaserPV_STEAM_EN-US_ESRB_1080p» (shows Ace Attorney) | Steam apps on screen after: [5785190]",
+    "expect_met": true,
+    "applies": true,
+    "drops": false,
+    "case": "Ace Attorney reveal v1 (old Trilogy footage)"
+   },
+   {
+    "result": "fixed",
+    "what": "5 list shot(s) moved onto the game their line names | beats whose picture is another game: []",
+    "expect_met": true,
+    "applies": true,
+    "drops": false,
+    "case": "Game Awards roundup v1 (pictures shifted against lines)"
+   },
+   {
+    "result": "fixed",
+    "what": "not a game of this story: Orion; dropped orion-trying-to-expand.mp4; 1 kept key art of another game skipped | Orion footage left: []; kept art skipped: 1",
+    "expect_met": true,
+    "applies": true,
+    "drops": false,
+    "case": "GT7 wrong-game assets"
+   },
+   {
+    "result": "fixed",
+    "what": "not a game of this story: Dracula; dropped dracula-dracula-2-is-coming-for-you.mp4; first shot on Steam app 2767030 «Dracula: Lord of Darkness | Character Reveal Trailer | Marvel Rivals» (shows Dracula) | Dracula 2 footage left: []; first shot: Dracula: Lord of Darkness | Character Reveal Trailer | Marvel Rivals",
+    "expect_met": true,
+    "applies": true,
+    "drops": false,
+    "case": "Marvel Rivals wrong-game assets"
+   }
+  ],
+  "stopped_10dec": [
+   {
+    "result": "fixed",
+    "what": "first shot on the official Gameplay Trailer, not an outlet's picture (assetsio.gnwcdn.com); ardenfall-early-access-jan-25-steam-newart-0.jpg (still) shown at 2x, not 3.05x; ardenfall-early-access-jan-25-steam-newart-1.jpg (still) shown at 2x, not 3.20x",
+    "expect_met": null,
+    "applies": false,
+    "drops": false,
+    "case": "2026-12-10-ardenfall-early-access-jan-25-steam"
+   },
+   {
+    "result": "pass",
+    "what": " | nothing for the station to change offline (the stop was not a picture fault it can see)",
+    "expect_met": null,
+    "applies": true,
+    "drops": false,
+    "case": "2026-12-10-battle-net-30-years-bundles-rpg-site"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": false,
+    "drops": false,
+    "case": "2026-12-10-call-of-juarez-gunslinger-free-steam-until-dec-11"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": false,
+    "drops": false,
+    "case": "2026-12-10-cygames-aws-migration-data-leak-denfaminicogamer"
+   },
+   {
+    "result": "pass",
+    "what": " | nothing for the station to change offline (the stop was not a picture fault it can see)",
+    "expect_met": null,
+    "applies": true,
+    "drops": false,
+    "case": "2026-12-10-dokev-gameplay-premiere-dec-16-pearl-abyss"
+   },
+   {
+    "result": "pass",
+    "what": "no job file",
+    "expect_met": null,
+    "applies": false,
+    "drops": false,
+    "case": "2026-12-10-duskbloods-brazil-rating"
+   },
+   {
+    "result": "pass",
+    "what": "no job file",
+    "expect_met": null,
+    "applies": false,
+    "drops": false,
+    "case": "2026-12-10-ea-savvy-merger-ft-4gamer"
+   },
+   {
+    "result": "pass",
+    "what": "no job file",
+    "expect_met": null,
+    "applies": false,
+    "drops": false,
+    "case": "2026-12-10-genshin-anastasya-character-teaser"
+   },
+   {
+    "result": "pass",
+    "what": " | nothing for the station to change offline (the stop was not a picture fault it can see)",
+    "expect_met": null,
+    "applies": true,
+    "drops": false,
+    "case": "2026-12-10-gta-vi-online-not-before-summer-2027-kotaku"
+   },
+   {
+    "result": "pass",
+    "what": "no job file",
+    "expect_met": null,
+    "applies": false,
+    "drops": false,
+    "case": "2026-12-10-gta-vi-online-summer-2027-kotaku"
+   },
+   {
+    "result": "fixed",
+    "what": "first shot on the official THE FINALS - Gameplay Trailer, not an outlet's picture (cdn.mos.cms.futurecdn.net)",
+    "expect_met": null,
+    "applies": false,
+    "drops": false,
+    "case": "2026-12-10-nvidia-reflex-2-the-finals-pc-gamer"
+   },
+   {
+    "result": "pass",
+    "what": "no job file",
+    "expect_met": null,
+    "applies": false,
+    "drops": false,
+    "case": "2026-12-10-professor-layton-new-world-of-steam-out-now"
+   },
+   {
+    "result": "pass",
+    "what": "no job file",
+    "expect_met": null,
+    "applies": false,
+    "drops": false,
+    "case": "2026-12-10-sonic-the-hedgehog-4-first-trailer"
+   },
+   {
+    "result": "pass",
+    "what": " | nothing for the station to change offline (the stop was not a picture fault it can see)",
+    "expect_met": null,
+    "applies": true,
+    "drops": false,
+    "case": "2026-12-10-street-fighter-6-8-million-capcom"
+   },
+   {
+    "result": "pass",
+    "what": "no job file",
+    "expect_met": null,
+    "applies": false,
+    "drops": false,
+    "case": "2026-12-10-ufc-6-pride-fc-gameplay-trailer"
+   },
+   {
+    "result": "pass",
+    "what": "no job file",
+    "expect_met": null,
+    "applies": false,
+    "drops": false,
+    "case": "2026-12-10-wow-forever-raid-harder-than-expected-pc-gamer"
+   }
+  ],
+  "published_60": [
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": false,
+    "drops": false,
+    "case": "2026-12-11-007-first-light-crown-of-aleph-00-mission-february-2027-io-interactive"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": false,
+    "drops": false,
+    "case": "2026-12-11-gray-zone-warfare-escape-from-tarkov-allied-ops-bundle-madfinger"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": false,
+    "drops": false,
+    "case": "2026-12-10-tekken-8-arabic-steam"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": false,
+    "drops": false,
+    "case": "2026-12-11-hollow-knight-silksong-sea-of-sorrow-out-now-free-team-cherry"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": false,
+    "drops": false,
+    "case": "2026-12-11-ace-attorney-new-game-announced-capcom-famitsu"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": false,
+    "drops": false,
+    "case": "2026-12-11-warrants-a-ready-or-not-story-announced-2027-void-games-press"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": false,
+    "drops": false,
+    "case": "2026-12-11-lords-of-the-fallen-ii-release-april-29-2027-gematsu-famitsu"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": false,
+    "drops": false,
+    "case": "2026-12-11-tga-2026-game-of-the-year-gta-vi"
+   },
+   {
+    "result": "fixed",
+    "what": "first shot on the official duskbloods-release-march-18-2027-game-informer-nintendo-1.mp4, not an outlet's picture (pbs.twimg.com)",
+    "expect_met": null,
+    "applies": true,
+    "drops": false,
+    "case": "2026-12-11-duskbloods-collectors-edition-march-18-nintendo-of-america"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": false,
+    "drops": false,
+    "case": "2026-12-11-witchfire-release-february-16-2027-game-awards-games-press"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": false,
+    "drops": false,
+    "case": "2026-12-11-exodus-demo-out-now-april-7-2027-push-square"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": false,
+    "drops": false,
+    "case": "2026-12-11-duskbloods-release-march-18-2027-game-informer"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": false,
+    "drops": false,
+    "case": "2026-12-11-clutch-release-march-8-2027-push-square"
+   },
+   {
+    "result": "fixed",
+    "what": "1 kept key art of another game skipped",
+    "expect_met": null,
+    "applies": true,
+    "drops": false,
+    "case": "2026-12-11-witcher-4-new-trailer-game-awards-2028-game-spark"
+   },
+   {
+    "result": "fixed",
+    "what": "1 kept key art of another game skipped; first shot on the official ESRB EN Launch, not an outlet's picture (static0.thegamerimages.com); kingdom-hearts-iv-zootopia-haunted-mansion-late-2027-square-enix-newart-0.jpg (still) shown at 2x, not 2.13x; kingdom-hearts-iv-zootopia-haunted-mansion-late-2027-square-enix-newart-1.jpg (still) shown at 2x, not 3.06x",
+    "expect_met": null,
+    "applies": true,
+    "drops": false,
+    "case": "2026-12-11-kingdom-hearts-iv-zootopia-haunted-mansion-late-2027-square-enix"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": false,
+    "drops": false,
+    "case": "2026-12-11-besiege-together-announced-pc-gematsu"
+   },
+   {
+    "result": "fixed",
+    "what": "first shot on the official Accolades Trailer, not an outlet's picture (kotaku.com)",
+    "expect_met": null,
+    "applies": true,
+    "drops": false,
+    "case": "2026-12-10-mass-effect-billboard-truck-game-awards-kotaku"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": false,
+    "drops": false,
+    "case": "2026-12-10-deep-rock-galactic-season-7-launch-ghostship"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": false,
+    "drops": false,
+    "case": "2026-12-10-bioshock-legacy-edition-game-pass-pure-xbox"
+   },
+   {
+    "result": "fixed",
+    "what": "not a game of this story: Bedrock, Frostbite; dropped bedrock-gameplay-trailer.mp4, frostbite-official.mp4; 1 kept key art of another game skipped; first shot and cover on 1 official image(s) from the primary page https://www.minecraft.net/en-us/article/dreamworks-animations-shrek-dlc",
+    "expect_met": null,
+    "applies": true,
+    "drops": false,
+    "case": "2026-12-10-minecraft-shrek-dlc-marketplace-mojang"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": false,
+    "drops": false,
+    "case": "2026-12-10-hitman-rockstar-pack-io-interactive"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": false,
+    "drops": false,
+    "case": "2026-12-10-sackboy-big-adventure-arabic-dub-steam"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": false,
+    "drops": false,
+    "case": "2026-12-10-palworld-free-weekend-steam-dec-14-pocketpair"
+   },
+   {
+    "result": "fallback",
+    "what": "no official picture of Scooby-Doo: base game footage credited (ladder)",
+    "expect_met": null,
+    "applies": true,
+    "drops": false,
+    "case": "2026-12-10-dead-by-daylight-scooby-doo-collection-insider-gaming"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": false,
+    "drops": false,
+    "case": "2026-12-10-007-first-light-you-only-live-once-free-dlc-gematsu"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": false,
+    "drops": false,
+    "case": "2026-12-10-xbox-free-play-days-ea-sports-fc-27-madden-nhl"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": false,
+    "drops": false,
+    "case": "2026-12-10-road-96-animated-film-digixart-sacrebleu-games-press"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": false,
+    "drops": false,
+    "case": "2026-12-10-tga-what-to-expect-narrated"
+   },
+   {
+    "result": "fixed",
+    "what": "1 kept key art of another game skipped",
+    "expect_met": null,
+    "applies": true,
+    "drops": false,
+    "case": "2026-12-10-xbox-50-console-improvements-2026-asha-sharma-pure-xbox"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": false,
+    "drops": false,
+    "case": "2026-12-10-dave-the-diver-godzilla-pack-free-ps5-delisting-push-square"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": false,
+    "drops": false,
+    "case": "2026-12-10-attack-on-titan-3-launch-out-now-nintendo"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": false,
+    "drops": false,
+    "case": "2026-12-10-professor-layton-new-world-of-steam-500k-level5"
+   },
+   {
+    "result": "fixed",
+    "what": "row 2: its own art fw-dragon-quest-monsters-the-withered-world-1.jpg (was fw-dragon-quest-monsters-the-withered-world.jpg, shown on an earlier row)",
+    "expect_met": null,
+    "applies": true,
+    "drops": false,
+    "case": "2026-12-10-famitsu-nov30-dec6-sales"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": false,
+    "drops": false,
+    "case": "2026-12-10-control-resonant-update-1-5-free-demo-polygon"
+   },
+   {
+    "result": "pass",
+    "what": "not applied: full trailer",
+    "expect_met": null,
+    "applies": false,
+    "drops": false,
+    "case": "2026-12-10-kotor-remake-leaked-trailer-microsoft-store"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": false,
+    "drops": false,
+    "case": "2026-12-10-raiden-fighters-remix-collection-steam-dec-24"
+   },
+   {
+    "result": "fixed",
+    "what": "dogs-vs-robots-reveal-day-of-the-devs-tender-claws-newart-0.jpg (still) shown at 2x, not 2.84x; dogs-vs-robots-reveal-day-of-the-devs-tender-claws-newart-1.jpg (still) shown at 2x, not 3.84x",
+    "expect_met": null,
+    "applies": true,
+    "drops": false,
+    "case": "2026-12-10-dogs-vs-robots-reveal-day-of-the-devs-tender-claws"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": false,
+    "drops": false,
+    "case": "2026-12-10-a-wasteland-full-of-cats-fallout-steam"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": false,
+    "drops": false,
+    "case": "2026-12-10-tga-2026-tonight-dubai-time"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": false,
+    "drops": false,
+    "case": "2026-12-10-kotor-remake-microsoft-store-page-trailer-gematsu"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": false,
+    "drops": false,
+    "case": "2026-12-10-marvels-spider-man-2-arabic-dub-steam"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": false,
+    "drops": false,
+    "case": "2026-12-09-salt-and-sacrilege-announced-ps5-2027-playstation-blog"
+   },
+   {
+    "result": "fixed",
+    "what": "caption line «اللقطات من Assassin's Creed Shadows.» added; tencent-vantage-acshadows-still-0.jpg (still) shown at 2x, not 3.10x",
+    "expect_met": null,
+    "applies": true,
+    "drops": false,
+    "case": "2026-12-09-tencent-448m-ubisoft-vantage-studios-insider-gaming"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": false,
+    "drops": false,
+    "case": "2026-12-10-famitsu-november-chart-ocarina-688k-gta-vi-249k"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": false,
+    "drops": false,
+    "case": "2026-12-10-rollercoaster-tycoon-wonderworks-early-access-jan-21-steam"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": false,
+    "drops": false,
+    "case": "2026-12-10-warframe-tau-out-now-digital-extremes"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": false,
+    "drops": false,
+    "case": "2026-12-09-iraq-bans-gta-6-cmc-ign-middle-east"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": false,
+    "drops": false,
+    "case": "2026-12-10-disney-dreamlight-valley-ohana-holidays-update-nintendo"
+   },
+   {
+    "result": "fixed",
+    "what": "sea-of-thieves-season-22-dec-10-xbox-keyart.jpg (still) shown at 2x, not 3.10x",
+    "expect_met": null,
+    "applies": true,
+    "drops": false,
+    "case": "2026-12-10-sea-of-thieves-season-22-dec-10-xbox"
+   },
+   {
+    "result": "pass",
+    "what": "no job file",
+    "expect_met": null,
+    "applies": false,
+    "drops": false,
+    "case": "2026-12-09-cyberpunk-2077-no-more-expansions-cdpr-cfo-reuters"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": false,
+    "drops": false,
+    "case": "2026-12-10-switch-2-45-percent-us-black-friday-hardware-circana"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": false,
+    "drops": false,
+    "case": "2026-12-09-twin-peaks-the-game-announced-day-of-the-devs-paramount-games"
+   },
+   {
+    "result": "fixed",
+    "what": "1 kept key art of another game skipped",
+    "expect_met": null,
+    "applies": true,
+    "drops": false,
+    "case": "2026-12-09-fallout-shelter-the-experiment-prime-video-jan-13"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": false,
+    "drops": false,
+    "case": "2026-12-09-path-of-exile-2-1-0-launches-dec-11-free-grinding-gear-games"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": false,
+    "drops": false,
+    "case": "2026-12-09-valve-steam-antitrust-jury-trial-may-2027-gamediscoverco"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": false,
+    "drops": false,
+    "case": "2026-12-09-pif-ea-merge-savvy-games-group-gamesradar"
+   },
+   {
+    "result": "fixed",
+    "what": "1 kept key art of another game skipped",
+    "expect_met": null,
+    "applies": true,
+    "drops": false,
+    "case": "2026-12-09-injustice-3-screenshots-leak-game-awards-gamesradar"
+   },
+   {
+    "result": "pass",
+    "what": "no job file",
+    "expect_met": null,
+    "applies": false,
+    "drops": false,
+    "case": "2026-12-09-back-4-blood-2-closed-beta-steamdb-leak-pc-gamer"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": false,
+    "drops": false,
+    "case": "2026-12-08-playstation-disc-order-deadline-dec-1-2027-game-file"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": false,
+    "drops": false,
+    "case": "2026-12-09-surviving-mars-relaunched-machine-utopia-out-now-paradox"
+   }
+  ]
+ },
+ "summary": {
+  "named": {
+   "cases": 8,
+   "applies": 8,
+   "fixed": 7,
+   "fallback": 0,
+   "expect_met": 8,
+   "not_met": [],
+   "errors": [],
+   "skipped": []
+  },
+  "stopped_10dec": {
+   "cases": 16,
+   "applies": 4,
+   "fixed": 0,
+   "fallback": 0,
+   "expect_met": 0,
+   "not_met": [],
+   "errors": [],
+   "skipped": []
+  },
+  "published_60": {
+   "cases": 60,
+   "applies": 13,
+   "fixed": 12,
+   "fallback": 1,
+   "expect_met": 0,
+   "not_met": [],
+   "errors": [],
+   "skipped": [],
+   "regressions": []
+  },
+  "passes": true
+ }
+}

@@ -998,6 +998,7 @@ def _facts_row(items, path, y, size):
 SHOW_BG = 'flat'          # 'flat' (the ground) or 'blur' (Mohammad, 9 Nov 2026 evening: behind the wide showcase the
                           # footage itself, enlarged to fill 9:16, blurred and dimmed, moving with the picture)
 SHOW_BG_BLUR, SHOW_BG_DIM = 40, 0.50      # gblur sigma (nothing in it readable); about half brightness (Mohammad, 3 Dec 2026)
+SHOW_MAX_ZOOM = None                       # the band picture's enlargement cap (assets station B7: 2.0); None as before
 SHOW_FEATHER = 0                           # no soft edge on the picture (Mohammad, 5 Dec 2026: nothing that softens it;
                                            # was 28 px from 3 Dec): the blurred copy is only the backdrop behind it
 _SHOW_N = [0]
@@ -1028,6 +1029,10 @@ def _show_pad(bars, pre, post, fo=None, d=None):
         fx = '0.5' if fo is None or isinstance(fo, str) else _fo_expr(fo, d)
         pre = f"crop='min(iw,ih*{bw}/{bh})':ih:x='(iw-ow)*({fx})':y=0,{pre}"
     fg = f"{pre}scale={bw}:{bh}:force_original_aspect_ratio=decrease:flags=lanczos{post}"
+    if SHOW_MAX_ZOOM:                          # B7 (assets station, 11 Dec 2026): never past 2x; a small source is shown
+        z = float(SHOW_MAX_ZOOM)               # smaller in the band, on its ground, instead of enlarged
+        fg = (f"{pre}scale=w='min({bw},iw*{z:g})':h='min({bh},ih*{z:g})':force_original_aspect_ratio=decrease:"
+              f"flags=lanczos{post}")
     if SHOW_BG != 'blur':
         return f"{bars}{fg},pad={W}:{H}:(ow-iw)/2:{y}+({bh}-ih)/2:color={g}"
     _SHOW_N[0] += 1

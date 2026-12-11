@@ -566,10 +566,13 @@ def load():
         return {}
 
 
+SKIP = set()             # kept art the assets station found to be another game's (B2, 11 Dec 2026); empty as before
+
+
 def recall(game, kinds=None):
     """Good picks remembered for `game`, best first: [{kind, url|repo, focus, at, ...}]."""
     picks = load().get(game_key(game), [])
-    return [p for p in picks if not kinds or p.get('kind') in kinds]
+    return [p for p in picks if (not kinds or p.get('kind') in kinds) and not (SKIP and p.get('url') in SKIP)]
 
 
 COVER_KEEP = 8           # covers remembered per game (9 Dec 2026: no repeated cover art on the grid)
