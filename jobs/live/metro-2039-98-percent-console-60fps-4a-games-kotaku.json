@@ -145,22 +145,10 @@
  "lines": [
   [
    1,
-   2,
-   [
-    [
-     "قال المنتج التنفيذي\nللعبة Metro 2039، جون بلوك،",
-     {
-      "size": 54
-     }
-    ]
-   ]
-  ],
-  [
    3,
-   5,
    [
     [
-     "لموقع Kotaku إن المحرك\nيستغل نحو 98 بالمئة من قدرة",
+     "قال المنتج التنفيذي للعبة Metro 2039\nجون بلوك لموقع Kotaku",
      {
       "size": 54
      }
@@ -168,11 +156,11 @@
    ]
   ],
   [
+   4,
    6,
-   7,
    [
     [
-     "المعالج وبطاقة الرسوميات\nفي أجهزة الجيل الحالي",
+     "إن المحرك يستغل نحو 98 بالمئة\nمن قدرة أجهزة الجيل الحالي",
      {
       "size": 54
      }
@@ -180,8 +168,8 @@
    ]
   ],
   [
-   8,
-   10,
+   7,
+   9,
    [
     [
      "وتعمل اللعبة بدقة 4K\nوبمعدل 60 إطارًا في الثانية",
@@ -192,8 +180,8 @@
    ]
   ],
   [
-   11,
-   13,
+   10,
+   12,
    [
     [
      "على PS5 وعلى Xbox Series X\nمع تتبع الأشعة",
@@ -204,11 +192,11 @@
    ]
   ],
   [
-   14,
+   13,
    16,
    [
     [
-     "وأُعيد بناء أجزاء كبيرة من المحرك، فصار\nيتحمل حتى عشرة أضعاف التفاصيل",
+     "وأُعيد بناء جزء كبير من المحرك\nليتحمل حتى عشرة أضعاف التفاصيل",
      {
       "size": 54
      }
@@ -227,7 +215,7 @@
    }
   ]
  ],
- "spoken": "قال المنتج التنفيذي للعبة Metro 2039، جون بلوك، لموقع Kotaku إن المحرك يستغل نحو 98 بالمئة من قدرة المعالج وبطاقة الرسوميات في أجهزة الجيل الحالي. وتعمل اللعبة بدقة 4K وبمعدل 60 إطارًا في الثانية على PS5 وعلى Xbox Series X مع تتبع الأشعة. وأُعيد بناء أجزاء كبيرة من المحرك، فصار يتحمل حتى عشرة أضعاف التفاصيل.",
+ "spoken": "قال المنتج التنفيذي للعبة Metro 2039 جون بلوك لموقع Kotaku إن المحرك يستغل نحو 98 بالمئة من قدرة أجهزة الجيل الحالي، وتعمل اللعبة بدقة 4K وبمعدل 60 إطارًا في الثانية على PS5 وعلى Xbox Series X مع تتبع الأشعة. وأُعيد بناء جزء كبير من المحرك ليتحمل حتى عشرة أضعاف التفاصيل.",
  "headline": "يستغل محرك Metro 2039\nنحو 98 بالمئة من العتاد",
  "label": "رسمي",
  "game": "Metro 2039",
@@ -248,11 +236,7 @@
  "template": "numbers",
  "skin": "house",
  "cut": false,
- "track": [
-  "metro-2039-gold-feb-4-2027-vga4a-metro-2039-renegade-gameplay-trailer.mp4",
-  0.0
- ],
- "track_from_first_shot": true,
+ "track": "bed",
  "angle": {
   "why_now": "Studio explained the console performance on 11 Dec 2026, after the Game Awards trailer.",
   "what_it_means_here": "Numbers that show how far Metro 2039 pushes PS5 and Xbox Series X."
@@ -316,5 +300,10 @@
   14,
   15,
   16
- ]
+ ],
+ "bed_reason": "numbers Reel takes our bed (Block 1 F1, Mohammad 11 Dec 2026); the trailer split was not clean on the first try",
+ "rerender": {
+  "reason": "render failed on the server (audio split guard); second attempt steps down",
+  "note": "our bed for a numbers Reel, whole-clause lines"
+ }
 }
