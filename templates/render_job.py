@@ -1531,7 +1531,23 @@ def station_b(job):
     except ValueError:
         story = {}
     try:
-        res, what = SA_.run(job, story, net=True, warn=SG_.warn)
+        if ST_.enabled('date') and ST_.budget_min('assets'):
+            # E3 (date station on): the station works on a copy inside its time budget; when the budget runs out the
+            # job goes on as it came, recorded as the fallback, and the render does not wait (11 Dec 2026)
+            import copy as _copy
+            work = _copy.deepcopy(job)
+            val, late, secs = ST_.budgeted('assets', SA_.run, work, story, net=True, warn=None)
+            if late:
+                res, what = 'fallback', f'time budget {ST_.budget_min("assets"):g} min ran out: the job as it came (E3)'
+                ST_.stamp(job, 'assets', res, what)
+            else:
+                job.clear()
+                job.update(work)
+                res, what = val
+                if res != 'pass' and what:
+                    SG_.warn('assets station', str(what)[:400])
+        else:
+            res, what = SA_.run(job, story, net=True, warn=SG_.warn)
         print(f'render_job: assets station: {res}{": " + what if what else ""}', flush=True)
     except Exception as e:                      # noqa: BLE001  the station never holds a Reel
         SG_.warn('assets station', f'{type(e).__name__}: {e}')
