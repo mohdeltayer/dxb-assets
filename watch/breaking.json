@@ -1,10 +1,61 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-11T18:05:07Z",
- "seq": 1621,
+ "generated_at": "2026-12-11T18:30:22Z",
+ "seq": 1622,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 41776,
+   "source": "Xbox Wire",
+   "source_kind": "official",
+   "title": "TMNT Shine Under Asphalt’s Spotlight",
+   "url": "https://news.xbox.com/en-us/2026/12/11/tmnt-shine-under-asphalts-spotlight/",
+   "published": "2026-12-11T18:30Z",
+   "first_seen": "2026-12-11T18:30:15Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/AL_UP16_BCNA9-38370_TMNT_Keyart_01_Resizes_1920x1080-c2a53fb88b29b60d0456.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/ALU_26216_V_TMNTTrailer_A_01_LS_2560x1440-aee91f3dea4ce8e45704.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/ALU_26222_V_TMNTGameplay_A_01_LS_2560x1440-1202c32789575b5b8140.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/image-8015504a53837e0b65ea.jpeg"
+    },
+    {
+     "type": "image",
+     "url": "https://store-images.s-microsoft.com/image/apps.15261.14471421918435459.ac5aea21-4fb1-43bd-a948-1b649d60da47.0b463801-158d-4814-9ba1-63d909ad334e?w=400&h=600"
+    },
+    {
+     "type": "image",
+     "url": "https://assets.onestore.ms/cdnfiles/sfw-service-web-onestore-onerf-2017-11-8-12/store/common/images/xpalogo_black.png"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1622
+  },
+  {
+   "id": 41780,
+   "source": "Nintendo US",
+   "source_kind": "page",
+   "title": "12/11/26 A new way to play Minecraft on Nintendo Switch 2 Mine it in mouse mode! A new highly requested feature is now available in Minecraft. Precise navigatio",
+   "url": "https://www.nintendo.com/us/whatsnew/a-new-way-to-play-minecraft-on-nintendo-switch-2/",
+   "published": null,
+   "first_seen": "2026-12-11T18:30:15Z",
+   "media": [],
+   "breaking_source": true,
+   "breaking_seq": 1622
+  }
+ ],
+ "recent": [
   {
    "id": 41749,
    "source": "Xbox (YouTube)",
@@ -25,9 +76,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1621
-  }
- ],
- "recent": [
+  },
   {
    "id": 41738,
    "source": "Xbox Wire",
@@ -1827,30 +1876,13 @@
    "media": [],
    "breaking_source": true,
    "breaking_seq": 1550
-  },
-  {
-   "id": 38892,
-   "source": "Marvel Entertainment (YouTube)",
-   "source_kind": "youtube",
-   "title": "Iman Vellani will return as Ms. Marvel in Avengers: Doomsday.",
-   "url": "https://www.youtube.com/shorts/8bhA4SeNt4I",
-   "published": "2026-12-10T18:00Z",
-   "first_seen": "2026-12-10T18:10:04Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i1.ytimg.com/vi/8bhA4SeNt4I/hqdefault.jpg"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1548
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-11T18:05:05Z",
+  "last_poll_at": "2026-12-11T18:30:15Z",
   "sources_enabled": 112,
-  "sources_ok": 111,
+  "sources_ok": 110,
   "sources_failing": 0,
   "failed": []
  }
