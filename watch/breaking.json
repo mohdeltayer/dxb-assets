@@ -1,10 +1,48 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-11T14:52:06Z",
- "seq": 1606,
+ "generated_at": "2026-12-11T15:00:12Z",
+ "seq": 1607,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 41530,
+   "source": "Xbox Wire",
+   "source_kind": "official",
+   "title": "Next Week on XBOX: New Games for December 14 to 18",
+   "url": "https://news.xbox.com/en-us/2026/12/11/next-week-on-xbox-new-games-for-december-14-to-18/",
+   "published": "2026-12-11T15:00Z",
+   "first_seen": "2026-12-11T15:00:05Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://store-images.s-microsoft.com/image/apps.22185.13893396622111701.d81e237c-b895-4fb9-b206-5b90f082b793.3edddb1e-2f69-413c-bb50-168d2fa3447f?w=400&h=600"
+    },
+    {
+     "type": "image",
+     "url": "https://store-images.s-microsoft.com/image/apps.3779.14373451588335278.ff622461-67bf-4365-aa36-317f01937be4.6353769f-a968-42d5-9248-9a1e1acabaa0?w=400&h=600"
+    },
+    {
+     "type": "image",
+     "url": "https://assets.onestore.ms/cdnfiles/sfw-service-web-onestore-onerf-2017-11-8-12/store/common/images/xpalogo_black.png"
+    },
+    {
+     "type": "image",
+     "url": "https://store-images.s-microsoft.com/image/apps.31602.13722533835869585.2dbbc5ef-a83b-4b31-a5dd-c538a787f85b.c21feb31-fec0-47fa-9c7f-ced60f8492db?w=400&h=600"
+    },
+    {
+     "type": "image",
+     "url": "https://store-images.s-microsoft.com/image/apps.39163.14344728870623963.69919c30-1af3-4c12-bf20-28c6fcffee4a.557ae0f1-a658-4a54-a171-5a7223c998d0?w=400&h=600"
+    },
+    {
+     "type": "image",
+     "url": "https://store-images.s-microsoft.com/image/apps.48757.13583200287419033.007f7e93-01f0-4ebe-a768-005d998fd3e9.18a513b8-b20b-466f-ba66-a62ec075170b?w=400&h=600"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1607
+  }
+ ],
  "recent": [
   {
    "id": 41497,
@@ -1665,9 +1703,9 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-11T14:50:14Z",
+  "last_poll_at": "2026-12-11T15:00:05Z",
   "sources_enabled": 112,
-  "sources_ok": 110,
+  "sources_ok": 109,
   "sources_failing": 0,
   "failed": []
  }
