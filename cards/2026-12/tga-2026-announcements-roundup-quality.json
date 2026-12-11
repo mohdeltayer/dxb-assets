@@ -1,52 +1,57 @@
 {
  "label": "qc:check",
  "flags": [
-  "cover looks soft (detail 1.03, minimum 1.2)"
+  "body footage enlarged past 1.5x: tgav2-w4-ciri.jpg 1.78x, tgav2-w4-geralt.jpg 1.78x, tgav2-kh4.jpg 1.78x",
+  "text below 56 px: lines 52px"
  ],
  "numbers": {
-  "cover_scale": 1.2,
+  "cover_scale": 1.33,
   "body_scales": [
    [
-    "tgaa-witcher4.mp4",
-    0.56
+    "tgav2-w4-ciri.jpg",
+    1.78
    ],
    [
-    "tgaa-gow.mp4",
-    0.56
+    "tgav2-w4-geralt.jpg",
+    1.78
    ],
    [
-    "tgaa-kh4.mp4",
-    0.56
+    "tgav2-gow-laufey.jpg",
+    1.33
    ],
    [
-    "tgaa-rev.mp4",
-    0.56
+    "tgav2-kh4.jpg",
+    1.78
    ],
    [
-    "tgaa-inj3-a.jpg",
-    0.56
+    "tgav2-re-veronica.jpg",
+    1.78
    ],
    [
-    "tgaa-dusk.mp4",
-    0.84
+    "tgav2-injustice3.jpg",
+    1.78
    ],
    [
-    "tgaa-kotor.mp4",
-    0.56
+    "tgav2-duskbloods.jpg",
+    1.88
    ],
    [
-    "tgaa-itat.mp4",
-    0.56
+    "tgav2-kotor.jpg",
+    1.78
+   ],
+   [
+    "tgav2-itat.jpg",
+    1.78
    ]
   ],
-  "cover_detail": 1.03,
+  "cover_detail": 1.28,
   "text_px": {
    "hook": 84,
    "header": 76,
-   "lines": 56
+   "lines": 52
   },
   "lines_per_card": 2
  },
  "look": "not configured (no ANTHROPIC_API_KEY on this runner)",
- "secs": 1.8
+ "secs": 2.0
 }

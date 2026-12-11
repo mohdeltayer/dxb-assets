@@ -305528,5 +305528,131 @@
   "sound": "trailer-music (ladder b: audio split not applied (music only 8.5% of the track (< 40.0%)) on a trailer track under 10 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or our bed.)",
   "footage": true,
   "upload_secs": 9.0
+ },
+ {
+  "name": "tga-2026-announcements-roundup-reel-v2.mp4",
+  "profile": "standard",
+  "at": "2026-12-11T09:55Z",
+  "stages": {
+   "checks": 2.0,
+   "montage": 178.1,
+   "text": 202.2,
+   "audio": 2.6,
+   "outro": 33.8
+  },
+  "total": 418.6,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-11T09:48Z",
+  "finished_at": "2026-12-11T09:55Z",
+  "render_min": 6.98,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "tgav2-w4-ciri.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 1,
+    "file": "tgav2-w4-geralt.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 2,
+    "file": "tgav2-gow-laufey.jpg",
+    "still": true,
+    "zoom": 1.33
+   },
+   {
+    "shot": 3,
+    "file": "tgav2-kh4.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 4,
+    "file": "tgav2-re-veronica.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 5,
+    "file": "tgav2-injustice3.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 6,
+    "file": "tgav2-duskbloods.jpg",
+    "still": true,
+    "zoom": 1.88
+   },
+   {
+    "shot": 7,
+    "file": "tgav2-kotor.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 8,
+    "file": "tgav2-itat.jpg",
+    "still": true,
+    "zoom": 1.78
+   }
+  ],
+  "source_summary": {
+   "min_height": null,
+   "max_zoom": 1.88,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "key art",
+  "cover_fallback": "key art",
+  "cover_reason": "frames: ",
+  "lifeless": {
+   "score": 57.7,
+   "still_share": 0.814,
+   "longest_still": 4.3,
+   "cuts_per_10s": 2.1,
+   "held_under_text": 0.049,
+   "secs": 42.9,
+   "storybook": false,
+   "mode": "report-only",
+   "over": true
+  },
+  "pipeline": {
+   "fetch": 0.5,
+   "shots": 0.3,
+   "checks": 1.4,
+   "render": 491.1,
+   "after": 23.9
+  },
+  "softgate": {
+   "warnings": 5,
+   "ladder": []
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 518,
+  "queue_wait_secs": 2,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1076,
+  "peak_mem_mb": 4969,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 129854,
+  "peak_disk_mb": 134813,
+  "min_disk_free_mb": 111293,
+  "setup_min": 0.17,
+  "story": "tga-2026-announcements-roundup-v2",
+  "job_sha": "16dfa4430bbcb6a6fae2bd87465738cc4925338d",
+  "dispatches": 1,
+  "sound": "bed:digest (eight games, one official still each: no trailer sound belongs under all of them; our bed (event kit, 15 Nov))",
+  "footage": false
  }
 ]
