@@ -1,10 +1,33 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-11T05:25:15Z",
- "seq": 1587,
+ "generated_at": "2026-12-11T05:35:15Z",
+ "seq": 1588,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 40716,
+   "source": "PlayStation (YouTube)",
+   "source_kind": "youtube",
+   "title": "Ace Attorney: Next Chapter - Teaser Trailer | PS5 Games",
+   "url": "https://www.youtube.com/watch?v=SUa-ixDWYDw",
+   "published": "2026-12-11T05:22Z",
+   "first_seen": "2026-12-11T05:35:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i4.ytimg.com/vi/SUa-ixDWYDw/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=SUa-ixDWYDw"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1588
+  }
+ ],
+ "recent": [
   {
    "id": 40715,
    "source": "Nintendo of America (YouTube)",
@@ -25,9 +48,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1587
-  }
- ],
- "recent": [
+  },
   {
    "id": 40714,
    "source": "PlayStation (YouTube)",
@@ -1742,7 +1763,7 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-11T05:25:14Z",
+  "last_poll_at": "2026-12-11T05:35:14Z",
   "sources_enabled": 112,
   "sources_ok": 111,
   "sources_failing": 0,
