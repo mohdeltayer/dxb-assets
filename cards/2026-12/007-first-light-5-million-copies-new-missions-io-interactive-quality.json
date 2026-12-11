@@ -1,10 +1,8 @@
 {
- "label": "qc:check",
- "flags": [
-  "cover looks soft (detail 0.91, minimum 1.2)"
- ],
+ "label": "qc:ok",
+ "flags": [],
  "numbers": {
-  "cover_scale": 0.97,
+  "cover_scale": null,
   "body_scales": [
    [
     "007-first-light-crown-of-aleph-reveal-ign.mp4",
@@ -15,7 +13,7 @@
     0.56
    ]
   ],
-  "cover_detail": 0.91,
+  "cover_detail": 2.47,
   "text_px": {
    "hook": 84,
    "header": 76,
@@ -24,5 +22,5 @@
   "lines_per_card": 2
  },
  "look": "not configured (no ANTHROPIC_API_KEY on this runner)",
- "secs": 1.5
+ "secs": 2.1
 }
