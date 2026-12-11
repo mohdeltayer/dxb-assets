@@ -1,0 +1,393 @@
+{
+ "name": "duskbloods-collectors-edition-march-18-nintendo-of-america",
+ "out": "cards/2026-12/duskbloods-collectors-edition-march-18-nintendo-of-america-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "game footage",
+   "detail": "no official footage found for Nintendo of America, SteelBook, Nintendo: those blocks keep the story's footage"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 2: duskbloods-release-march-18-2027-game-informer-nintendo-1.mp4 at 21.46 s: soft or blurred (2.9); soft or blurred (3.0); soft or blurred (3.1); no clean moment among 4 candidates, kept"
+  },
+  {
+   "stage": "pace",
+   "detail": "pace: nothing changes for 4.2 s at 0.0, 4.5 s at 7.5, 5.8 s at 14.8 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
+  },
+  {
+   "stage": "credit",
+   "detail": "credit ladder step 6 (two lines): «المصدر: Nintendo of America · اللقطات: صورة رسمية للمحتوى الجديد» -> «المصدر: Nintendo / اللقطات: صورة رسمية للمحتوى الجديد» at 40 px"
+  },
+  {
+   "stage": "credit",
+   "detail": "credit ladder step 6 (two lines): «المصدر: Nintendo of America · اللقطات: من اللعبة الأساسية لا من العرض الجديد» -> «المصدر: Nintendo / اللقطات: من اللعبة الأساسية لا من العرض الجديد» at 40 px"
+  },
+  {
+   "stage": "credit",
+   "detail": "credit row opened on 'Nintendo of ': «المصدر:» put in front"
+  },
+  {
+   "stage": "opener",
+   "detail": "NameError: name 'W' is not defined"
+  },
+  {
+   "stage": "lifeless",
+   "detail": "lifeless score 61.8 (still_share 0.642, longest still 4.3 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": "reel",
+   "step": "b",
+   "why": "trailer news: 2 official still(s) of the new content (3 s each, push-in only) from https://x.com/NintendoAmerica/status/2131276046104211683, then 5 shot(s) of the game's own trailers credited as the base game; older footage: duskbloods-release-march-18-2027-game-informer-nintendo-1.mp4 2026-06-09 (l"
+  },
+  {
+   "kind": "picture",
+   "slot": 2,
+   "step": "frames",
+   "why": "kept: soft or blurred (2.9); soft or blurred (3.0); soft or blurred (3.1)"
+  },
+  {
+   "kind": "picture",
+   "slot": 6,
+   "step": "frames",
+   "why": "moved to duskbloods-release-march-18-2027-game-informer-nintendo-1.mp4 at 176.48 s (too dark)"
+  },
+  {
+   "kind": "text",
+   "slot": "line 2",
+   "step": "a",
+   "why": "4.1 s of 4.2 s: shot 4 lengthened by 0.16 s"
+  },
+  {
+   "kind": "sound",
+   "slot": "reel",
+   "step": "b",
+   "why": "audio split not applied (music only 7.7% of the track (< 40.0%)) on a trailer track under 5 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or our be"
+  }
+ ],
+ "job_to_pass_min": 4.9,
+ "at": "2026-12-11T08:17:42Z",
+ "findings": [],
+ "notes": [
+  "length 25.8 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "pace: nothing changes for 4.2 s at 0.0, 4.5 s at 7.5, 5.8 s at 14.8 (change every 4 s)",
+  "source quality: duskbloods-release-march-18-2027-game-informer-nintendo-1.mp4: low bitrate 1.8 Mbps (floor 3.0 Mbps for 1280x720 at 30 fps) (lowbit)",
+  "render_job: audio split: not applied, audio as rendered; reason music only 7.7% of the track (< 40.0%); music_pct 7.7; leak_pct 1.1; cache {'hit': 0, 'miss': 6}; separate_secs 9.3; secs 13.3",
+  "render_job: lifeless: {\"score\": 61.8, \"still_share\": 0.642, \"longest_still\": 4.3, \"cuts_per_10s\": 0.0, \"held_under_text\": 0.0, \"secs\": 25.7, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}"
+ ],
+ "autofixed": [
+  {
+   "where": "shot 2",
+   "rule": "auto_shots",
+   "what": "duskbloods-release-march-18-2027-game-informer-nintendo-1.mp4 at 21.46 s for 3.8 s, focus 0.573"
+  },
+  {
+   "where": "shot 3",
+   "rule": "auto_shots",
+   "what": "duskbloods-release-march-18-2027-game-informer-nintendo-1.mp4 at 56.68 s for 2.6 s, focus 0.507"
+  },
+  {
+   "where": "shot 4",
+   "rule": "auto_shots",
+   "what": "duskbloods-release-march-18-2027-game-informer-nintendo-1.mp4 at 107.31 s for 2.6 s, focus 0.598"
+  },
+  {
+   "where": "shot 5",
+   "rule": "auto_shots",
+   "what": "duskbloods-release-march-18-2027-game-informer-nintendo-1.mp4 at 150.55 s for 2.7 s, focus 0.634"
+  },
+  {
+   "where": "shot 6",
+   "rule": "auto_shots",
+   "what": "duskbloods-release-march-18-2027-game-informer-nintendo-1.mp4 at 165.02 s for 2.7 s, focus 0.338"
+  }
+ ],
+ "job_sha": "fb6ce820d3f64d3f0cace3546bf7e837f8869aed",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 720,
+  "max_zoom": 2.67,
+  "lowbit_shots": 5
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/duskbloods-collectors-edition-march-18-nintendo-of-america-look-1.jpg",
+  "cards/2026-12/duskbloods-collectors-edition-march-18-nintendo-of-america-look-2.jpg",
+  "cards/2026-12/duskbloods-collectors-edition-march-18-nintendo-of-america-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "trailer-music (ladder b: audio split not applied (music only 7.7% of the track (< 40.0%)) on a trailer track under 5 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or our bed.)",
+ "shot_read": {
+  "secs": 0.0,
+  "files": {
+   "duskbloods-release-march-18-2027-game-informer-nintendo-1.mp4": {
+    "secs": 0.0,
+    "cached": true,
+    "stages": {
+     "decode": 13.8,
+     "autofocus": 35.6,
+     "ocr": 35.6,
+     "smear": 39.4,
+     "scenes": 39.7
+    },
+    "incomplete": null
+   }
+  }
+ },
+ "job_path": "jobs/done/duskbloods-collectors-edition-march-18-nintendo-of-america.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.2,
+  "fetch": 0.09,
+  "shots": 0.2,
+  "checks": 0.96,
+  "render": 2.27,
+  "after": 0.53,
+  "job": 4.07
+ },
+ "job_after_autofix": {
+  "name": "duskbloods-collectors-edition-march-18-nintendo-of-america",
+  "story": "2026-12-11-duskbloods-collectors-edition-march-18-nintendo-of-america",
+  "footage_source": "https://www.nintendo.com/us/store/products/the-duskbloods-switch-2/",
+  "kind_news": "update",
+  "story_class": "trailer",
+  "story_class_why": "kind update",
+  "skin_why": "genre action: its kit is not built yet (skins.KITS scifi, fantasy)",
+  "built_by": "server-slip",
+  "render_lane": "server",
+  "out": "cards/2026-12/duskbloods-collectors-edition-march-18-nintendo-of-america-reel-v1.mp4",
+  "split_fallback": "ladder",
+  "footage": [
+   {
+    "file": "duskbloods-release-march-18-2027-game-informer-nintendo-1.mp4",
+    "url": "https://assets.nintendo.com/video/upload/store/software/switch2/70010000098071/Video/d9d980402dbe0e2614bf1ed4d433a5e2297f0f6e783f240d75d4725b24c34ddf.mp4"
+   },
+   {
+    "file": "duskbloods-collectors-edition-march-18-nintendo-of-america-newart-0.jpg",
+    "note": "official still of the new content, from https://x.com/NintendoAmerica/status/2131276046104211683",
+    "url": "https://pbs.twimg.com/media/HZOmuHoW4AAoeEL?format=webp&name=large"
+   },
+   {
+    "file": "duskbloods-collectors-edition-march-18-nintendo-of-america-newart-1.jpg",
+    "note": "official still of the new content, from https://x.com/NintendoAmerica/status/2131276046104211683",
+    "url": "https://pbs.twimg.com/media/HZOmuHoW4AAoeEL?format=webp&name=large"
+   }
+  ],
+  "shots": [
+   [
+    "duskbloods-collectors-edition-march-18-nintendo-of-america-newart-0.jpg",
+    null,
+    3.0,
+    0.5
+   ],
+   [
+    "duskbloods-collectors-edition-march-18-nintendo-of-america-newart-1.jpg",
+    null,
+    3.0,
+    0.5
+   ],
+   [
+    "duskbloods-release-march-18-2027-game-informer-nintendo-1.mp4",
+    21.46,
+    3.8,
+    [
+     [
+      0.0,
+      0.573
+     ]
+    ]
+   ],
+   [
+    "duskbloods-release-march-18-2027-game-informer-nintendo-1.mp4",
+    56.68,
+    2.6,
+    [
+     [
+      0.0,
+      0.507
+     ]
+    ]
+   ],
+   [
+    "duskbloods-release-march-18-2027-game-informer-nintendo-1.mp4",
+    107.31,
+    2.6,
+    [
+     [
+      0.0,
+      0.598
+     ]
+    ]
+   ],
+   [
+    "duskbloods-release-march-18-2027-game-informer-nintendo-1.mp4",
+    150.55,
+    2.71,
+    [
+     [
+      0.0,
+      0.634
+     ]
+    ]
+   ],
+   [
+    "duskbloods-release-march-18-2027-game-informer-nintendo-1.mp4",
+    165.02,
+    2.71,
+    [
+     [
+      0.0,
+      0.338
+     ]
+    ]
+   ]
+  ],
+  "lines": [
+   [
+    1,
+    2,
+    [
+     [
+      "وتفيد تقارير بأن سعر\nاللعبة 69.99 دولارًا والنسخة",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    3,
+    4,
+    [
+     [
+      "الخاصة 189.99 دولارًا،\nولم تؤكد Nintendo الأسعار بعد",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    5,
+    6,
+    [
+     [
+      "تصدر اللعبة في 18 مارس 2027",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    1,
+    "المصدر: Nintendo of America · اللقطات: صورة رسمية للمحتوى الجديد",
+    {
+     "size": 40,
+     "band": true
+    }
+   ],
+   [
+    2,
+    6,
+    "المصدر: Nintendo of America · اللقطات: من اللعبة الأساسية لا من العرض الجديد",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ],
+  "spoken": "كشفت Nintendo of America محتويات النسخة الخاصة من The Duskbloods، وفيها تمثال وكتاب فني بغلاف مقوى وموسيقى تصويرية على أسطوانة فينيل وبطاقات وعلبة SteelBook. وتفيد تقارير بأن سعر اللعبة 69.99 دولارًا والنسخة الخاصة 189.99 دولارًا، ولم تؤكد Nintendo الأسعار بعد. تصدر اللعبة في 18 مارس 2027.",
+  "headline": "ما في النسخة الخاصة\nمن The Duskbloods",
+  "label": "رسمي",
+  "game": "The Duskbloods",
+  "game_short": "Duskbloods",
+  "game_key": "the duskbloods",
+  "genre": [
+   "action"
+  ],
+  "texts": {
+   "instagram": "رسمي: النسخة الخاصة من The Duskbloods تضم تمثالًا وكتابًا فنيًا\n\nكشفت Nintendo of America محتويات النسخة الخاصة: أسطوانة فينيل للموسيقى، وكتاب فني بغلاف مقوى، و8 بطاقات، وعلبة SteelBook، و4 دبابيس، وتمثال. وتفيد تقارير بأن سعرها 189.99 دولارًا وسعر اللعبة 69.99 دولارًا، ولم تؤكد Nintendo الأسعار بعد. تصدر اللعبة في 18 مارس 2027.\n\nالمصدر: Nintendo of America.\n\n#ألعاب #أخبار_الألعاب #TheDuskbloods #Switch2",
+   "x": "رسمي: النسخة الخاصة من The Duskbloods تضم تمثالًا وكتابًا فنيًا وأسطوانة فينيل، بحسب Nintendo of America. وتفيد تقارير بأن سعرها 189.99 دولارًا، ولم تؤكد Nintendo السعر بعد.",
+   "threads": "رسمي: كشفت Nintendo of America محتويات النسخة الخاصة من The Duskbloods: تمثال وكتاب فني وأسطوانة فينيل وعلبة SteelBook. وتفيد تقارير بأن سعرها 189.99 دولارًا ولم تؤكد Nintendo ذلك بعد.\n\nالمصدر: Nintendo of America"
+  },
+  "source": "Nintendo of America، ولقطات من نينتيندو (Nintendo)",
+  "date": "11 Dec 2026",
+  "theme": "emerald",
+  "style": "lines",
+  "template": "trailer",
+  "skin": "house",
+  "cut": false,
+  "track": [
+   "duskbloods-release-march-18-2027-game-informer-nintendo-1.mp4",
+   0.0
+  ],
+  "track_from_first_shot": true,
+  "angle": {
+   "why_now": "Nintendo of America listed the Collector's Edition contents for The Duskbloods; a deal tracker reports the US prices.",
+   "what_it_means_here": "Figurine, art book and vinyl soundtrack in a limited edition; the standard price is reportedly 69.99 dollars."
+  },
+  "decision_log": {
+   "source": "server slip build (adv-20261117-server-news-line-editor-model Phase 1)",
+   "template": "trailer: kind update",
+   "skin": "house: genre action: its kit is not built yet (skins.KITS scifi, fantasy)",
+   "footage": "duskbloods-release-march-18-2027-game-informer-nintendo-1.mp4 from the resolver (https://www.nintendo.com/us/store/products/the-duskbloods-switch-2/)",
+   "shots": "server-picked clean stretches in source order (autoshots)",
+   "music": "the trailer's own sound from the first shot (sound ladder: split, music only, franchise theme, our bed)"
+  },
+  "reel_check": {
+   "source read and first report noted": "yes: Nintendo of America official X post (CE contents) (https://x.com/NintendoAmerica/status/2131276046104211683); first report: Nintendo of America X post, 11 Dec 2026 10:33 Dubai",
+   "not already posted (ledger find)": "yes: ledger.py find recorded in the story file at build",
+   "angle before lines": "yes: angle in the slip",
+   "one spoken paragraph, lines cut from it in order": "yes: slip.beats() keeps every word in order; the text check confirms it",
+   "names match names-ar": "yes: slip.name_flags() run; flags listed on the result for the editor",
+   "release verbs and house rules": "yes: slip.problems() (Arabic first, no em dash, Western digits, hashtags only on Instagram)",
+   "footage first, official": "yes: https://assets.nintendo.com/video/upload/store/software/switch2/70010000098071/Video/d9d980402dbe0e2614bf1ed4d433a5e2297f0f6e783f240d75d4725b24c34ddf.mp4 from the resolver, decode clean",
+   "credit on every clip": "yes: one credit over every shot",
+   "sound": "yes: trailer sound from the first shot, split per shot on the server",
+   "picture matches the lines": "n/a: shots are picked by the server; the editor reviews the look frames at the ticket"
+  },
+  "opener_hook": "تمثال وكتاب فني\nفي نسخة The Duskbloods",
+  "hook_short": "نسخة The Duskbloods الخاصة",
+  "game_aliases": [
+   "The Duskbloods Collector's Edition"
+  ],
+  "platforms": [
+   "Switch 2"
+  ],
+  "opener": {
+   "auto": true
+  },
+  "layout": "showcase",
+  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+  "showcase_bg": "flat",
+  "showcase_rows": 3,
+  "showcase_fit": "full",
+  "story_blocks": true,
+  "head_size": 76,
+  "jingle": "neon",
+  "sound": "neon",
+  "freshness": {
+   "assets": [
+    {
+     "file": "duskbloods-release-march-18-2027-game-informer-nintendo-1.mp4",
+     "kind": "video",
+     "date": "2026-06-09",
+     "how": "last-modified"
+    }
+   ],
+   "latest_release": null,
+   "actions": [],
+   "secs": 0.1
+  },
+  "stylised": false,
+  "showcase_fallback": false
+ }
+}
