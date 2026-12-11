@@ -106,6 +106,35 @@ def budget_min(station, cadence=None):
     return float(v) if isinstance(v, (int, float)) else None
 
 
+def budgeted(station, fn, *args, minutes=None, cadence=None, **kw):
+    """E3 (Mohammad, 11 Dec 2026): run one station's work inside its time budget. Returns (value, late, seconds):
+    late True when the budget ran out first, and the caller takes its fallback and hands the story on (the work is
+    left to finish in a daemon thread whose result is ignored, so give it a copy of anything it changes). An error in
+    the work is raised to the caller as before. No budget set: the work runs as it always did."""
+    import threading
+    import time
+    b = minutes if minutes is not None else budget_min(station, cadence)
+    t0 = time.monotonic()
+    if not b or b <= 0:
+        return fn(*args, **kw), False, time.monotonic() - t0
+    box = {}
+
+    def work():
+        try:
+            box['value'] = fn(*args, **kw)
+        except BaseException as e:             # noqa: BLE001  handed to the caller
+            box['error'] = e
+    th = threading.Thread(target=work, name='station-' + station, daemon=True)
+    th.start()
+    th.join(b * 60)
+    secs = time.monotonic() - t0
+    if th.is_alive():
+        return None, True, secs
+    if 'error' in box:
+        raise box['error']
+    return box.get('value'), False, secs
+
+
 # ---------------------------------------------------------------------------------------------------------------
 # A1: the record
 # ---------------------------------------------------------------------------------------------------------------

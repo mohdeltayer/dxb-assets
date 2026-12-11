@@ -105,6 +105,7 @@ def writer_problems(slip, now):
     """The slip check without the network, after the server's own fills: what only the writer can fix."""
     import slip as S
     slip, _ = S.fill_age(slip)
+    slip = date_door(slip, now)                       # station E at the door (behind "stations": {"date"})
     slip, _ = S.server_grammar(slip)                  # the server runs the grammar stage when the slip has none (9 Dec 2026)
     slip, _ = S.grammar_fix(slip)
     slip, _ = S.autofix(slip)
@@ -117,6 +118,22 @@ def writer_problems(slip, now):
     return slip, hard
 
 
+def date_door(slip, now):
+    """Station E (Mohammad, 11 Dec 2026, E1 and E2; templates/station_date.py), on only with ops/cadence.json "stations":
+    {"date": true}: the age from the first report anywhere, never a relay's time (first_report_at moves earlier when a
+    relay's or our own read time had been used), the deadline (24 h from it) and Big stamped on the slip. Never a stop;
+    an error leaves the slip as it came."""
+    try:
+        import stations as ST_
+        if not ST_.enabled('date'):
+            return slip
+        import station_date as SD_
+        return SD_.door(slip, now)[0]
+    except Exception as ex:                          # noqa: BLE001  the station never holds a slip
+        print(f'slipwatch: date station: {type(ex).__name__}: {ex}')
+        return slip
+
+
 def server_posts(now):
     """Scheduled and last-48-hour published posts from the server's own Publer read, or None without the key."""
     key = os.environ.get('PUBLER_POST_KEY')
@@ -127,6 +144,14 @@ def server_posts(now):
     if not ctx:
         raise RuntimeError(why)
     return SP.publer_posts(key, ctx[0], now)
+
+
+def _date_on():
+    try:
+        import stations as ST_
+        return ST_.enabled('date')
+    except Exception:                                 # noqa: BLE001
+        return False
 
 
 def _switch(name, default=True):
@@ -160,6 +185,7 @@ def autoexpire(state, token, now):
             raw = SL.fill_age(raw)[0]
         except Exception:                             # noqa: BLE001
             pass
+        raw = date_door(raw, now)                     # E1: never a relay's time (date station on)
         first = _t(raw.get('first_report_at'))
         if not first or now - first <= dt.timedelta(hours=24):
             continue
@@ -258,9 +284,22 @@ def run(dry=False, now=None):
                 state[sid] = e
                 continue
         e.update(state='dispatched', dispatched_at=_iso(now), missing=[])
+        for k in ('first_report_at', 'deadline', 'big'):    # station E's stamps (date station on)
+            if slip.get(k) not in (None, ''):
+                e[k] = slip[k]
+        if isinstance((slip.get('stations') or {}).get('date'), dict):
+            e['date'] = slip['stations']['date']
         state[sid] = e
         ready.append(sid)
-        print(f'slipwatch: dispatch {sid}')
+        if not _date_on():
+            print(f'slipwatch: dispatch {sid}')
+    if _date_on():                                    # E2: nearest deadline first, Big before Small
+        import station_date as SD_
+        ready = [x['id'] for x in SD_.order([dict(state.get(r) or {}, id=r) for r in ready])]
+        for sid in ready:
+            e = state.get(sid) or {}
+            print(f'slipwatch: dispatch {sid}' + (f" (deadline {e['deadline']}{', Big' if e.get('big') else ''})"
+                                                    if e.get('deadline') else ''))
     cut = now - dt.timedelta(days=WINDOW_DAYS + 1)    # old rows leave the file
     state = {k: v for k, v in state.items() if (_t(v.get('first_seen')) or now) >= cut}
     if not dry:

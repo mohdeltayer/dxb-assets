@@ -1099,6 +1099,26 @@ def fill_age(slip):
     return slip, notes
 
 
+def date_station(slip, now=None):
+    """Station E, date and deadline (Mohammad, 11 Dec 2026; templates/station_date.py), on only with ops/cadence.json
+    "stations": {"date": true}: first_report_at from the first report anywhere, never a relay's or our own read time
+    (it only moves earlier), "deadline" 24 h from it and "big", with the station record. Returns (slip, notes); never a
+    stop, an error leaves the slip as it came."""
+    try:
+        import stations as ST_
+        if not ST_.enabled('date'):
+            return slip, []
+        import station_date as SD_
+        before = slip.get('first_report_at')
+        slip, e = SD_.door(slip, now or dt.datetime.now(UTC))
+        note = ['date station: %s%s' % (e['result'], (': ' + e['what']) if e.get('what') else '')]
+        if slip.get('first_report_at') != before:
+            note.append(f'first_report_at moved to {slip.get("first_report_at")} (was {before}): never a relay\'s time')
+        return slip, note
+    except Exception as e:                          # noqa: BLE001
+        return slip, [f'date station not run: {type(e).__name__}: {e}']
+
+
 def age_problem(slip, now=None):
     """A story is dated from its first report anywhere, not from the outlet that relayed it (Mohammad, 6 Dec 2026: the
     103-year-old Tekken 8 entrant was reported in Japan on 27 Nov; we posted on 3 Dec from IGN's rewrite). The slip
@@ -1145,6 +1165,8 @@ def build(slip, lane='live', resolve=True, root=ROOT, now=None):
     gnotes = snotes + gnotes
     slip, anotes = fill_age(slip)                   # what the slip's own words say, filled by the server (7 Dec 2026)
     gnotes = gnotes + anotes
+    slip, dnote = date_station(slip, now)           # station E at the door (behind "stations": {"date"}, 11 Dec 2026)
+    gnotes = gnotes + dnote
     reviewed = slip                                 # the grammar review read this text
     slip, fixed_fields = autofix(slip)              # fixed, never refused (25 Nov 2026)
     hard, soft = split_problems(problems(slip, now, reviewed=reviewed))
@@ -1325,6 +1347,9 @@ def build(slip, lane='live', resolve=True, root=ROOT, now=None):
     if tf_rec:                                      # the station's record on the story file too (A1)
         import stations as ST_
         ST_.stamp(story, 'text_fit', tf_rec['result'], tf_rec['what'])
+    if isinstance((slip.get('stations') or {}).get('date'), dict):   # station E: first report, deadline, Big (A1)
+        import station_date as SD_
+        SD_.story_stamp(story, slip)
     json.dump(story, open(spath, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     jpath = os.path.join(jdir, name + '.json')
     json.dump(job, open(jpath, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)

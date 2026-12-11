@@ -43,6 +43,11 @@
   "date": 1,
   "sound": 2
  },
+ "station_budget_note": "E3 (Mohammad, 11 Dec 2026): minutes per station; when a budget runs out the station takes its fallback, records it and hands the story on (stations.budgeted). Enforced with the date station on.",
+ "date_relay_back_h": 6,
+ "date_relay_back_note": "Station E, E1 (11 Dec 2026): when a story's only dated times are a relay's or our own read (digest, read, via, relayed by, citing), its first report is taken this many hours before the earliest of them, never before the start of that day (templates/station_date.py). Only with the date station on.",
+ "live_events": [],
+ "live_events_note": "Station E, E5 (11 Dec 2026): live event windows besides newsroom/events.md rows with a Dubai time, as [{\"name\", \"start\", \"end\"}] (ISO UTC). During one, the keeper's Instagram silence alarm runs at every hour; Instagram is never kept clear unless Mohammad holds it on the desk board. Only with the date station on.",
  "footage_exact_game": true,
  "footage_exact_game_note": "11 Dec 2026 (Mohammad, Ace Attorney reveal on Phoenix Wright footage): footage resolves the exact game (templates/exactgame.py). Acts only while the assets station is on (\"stations\": {\"assets\": true}, Weekend rollout Block 1); false turns this part off inside the station.",
  "assets_b5_wait": true,

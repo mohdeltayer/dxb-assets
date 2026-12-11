@@ -1739,3 +1739,18 @@ with nothing fitting, the clause whole on three rows, then a cut at a phrase bou
 marked "text_fit": {"fitted": true} and linecut.merge_job leaves them alone while the switch is on. Case: Tales of the
 Abyss Reprise, 11 Dec (a35c70110): merge_job re-cut the run inside clauses and textrules.arabic_first put «وإلى» before
 Xbox Series X|S. Replay: `python3 ops/replay/run.py text_fit` (fixture ops/replay/textfit-fixture.json).
+Station E, date and deadline (Mohammad, 11 Dec 2026, E1 to E5; `templates/station_date.py`, switch "date", off). E1:
+the age is counted from the first report, read at the door (slipwatch, slip.build, autoexpire): every dated time in
+"first_report" and "first_report_search" is read in its own zone (JST, Dubai, PT, UTC); a relay's time (via, relayed
+by, carrying, citing, then) or our own read (digest, read, seen) is never used; with only such times, 6 hours before
+the earliest, never before its day ("date_relay_back_h"); first_report_at only ever moves earlier. E2: "deadline" 24
+hours from the first report (an update from its own "at"; evergreen none) and "big" are stamped on the slip and the
+story; slipwatch dispatches and serverpost.sweep slots nearest deadline first, Big before Small within the hour; a slot
+after the deadline moves in between two posts before it (15 minutes from each), else stays with a note. E3: each
+station's budget (ops/cadence.json "station_budget_min", `stations.budgeted`); when it runs out the station records
+its fallback and hands on (the date station; the assets station in render_job on a copy). E4: a ready Reel whose slot
+passed unscheduled gets the next free slot again; without a Publer read the row says the slot is from the records;
+built and not scheduled over 30 minutes is the work-order alarm "built-unscheduled". E5: during a live event
+(events.md rows with a Dubai time, ops/cadence.json "live_events") the Instagram silence alarm runs at every hour, and
+a board line keeping Instagram clear with no hold from Mohammad is the alarm "ig-kept-clear". Never a stop; the four
+hard stops and the 24-hour drop are unchanged. Replay: `python3 ops/replay/run.py date`.
