@@ -1,0 +1,418 @@
+{
+ "name": "tga-2026-mohammad-take-narrated",
+ "out": "cards/2026-12/tga-2026-mohammad-take-narrated-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "no ledger search recorded: python3 newsroom/ledger.py find <words> --record 2026-12-11-tga-2026-mohammad-take"
+  },
+  {
+   "stage": "build gate",
+   "detail": "story file: no source with a url"
+  },
+  {
+   "stage": "build gate",
+   "detail": "story file: \"first_report\" missing"
+  },
+  {
+   "stage": "build gate",
+   "detail": "story file: \"source_type\" missing"
+  },
+  {
+   "stage": "build gate",
+   "detail": "story file: \"footage\" missing"
+  },
+  {
+   "stage": "build gate",
+   "detail": "story file: \"beat\" missing"
+  },
+  {
+   "stage": "build gate",
+   "detail": "story file: \"subject_person\" missing: null, or {\"name\", \"role\", \"photo_source\"} when a person is the subject (adv-20261111-person-stories-gate)"
+  },
+  {
+   "stage": "build gate",
+   "detail": "reel_check missing: fill newsroom/reel-check.md into the job as \"reel_check\""
+  },
+  {
+   "stage": "headline",
+   "detail": "headline over three lines at the fixed 76 px; it steps down (write it shorter): رأيي في The Game Awards 2026"
+  },
+  {
+   "stage": "reading",
+   "detail": "lines too fast to read; add related footage or move the line:\n  \"برأيي، The Game Awards حفل جوائز…\" 4.7s of 4.8s\n  \"والصحفيون الذين يصوّتون،…\" 4.2s of 4.4s\n  \"تصلهم الإعلانات أيضًا.…\" 1.8s of 2.2s\n  \"حتى المراجعات التي قالت…\" 3.3s of 3.7s\n  \"أما الإعلان الذي أسعدني أنا،…\" 3.6s of 4.1s\n  \"فهو Ace Attorney…\" 2.3s of 2.7s\n  \"لم يحمل الحفل إعلانًا يهز الساحة،…\" 2.6s of 2.9s\n  \"لكنه كان من الحفلات…\" 2.9s of 3.2s"
+  },
+  {
+   "stage": "headline",
+   "detail": "headline over three lines at the fixed 76 px; it steps down (write it shorter): رأيي في The Game Awards 2026"
+  },
+  {
+   "stage": "credit",
+   "detail": "credit row opened on 'The Game Awa': «المصدر:» put in front"
+  },
+  {
+   "stage": "fill",
+   "detail": "ValueError: an empty band in the finished Reel (no empty band at any second, Mohammad 8 Nov 2026): 0.05 s: 256 px of empty band from y 1188; 13.75 s: 224 px of empty band from y 1220; 23.73 s: 164 px of empty band from y 1184. Keep the headline in the top band and a line in the bottom band at every second (showcase layout), or fill the frame cropped to the subject."
+  },
+  {
+   "stage": "lifeless",
+   "detail": "lifeless score 40.2 (still_share 0.514, longest still 3.9 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 0,
+   "step": "a",
+   "why": "blocked (title card: the GTA VI logo): moved to gta6-launch-master.mp4 at 6.84 s (evenly spaced)"
+  },
+  {
+   "kind": "picture",
+   "slot": 5,
+   "step": "a",
+   "why": "blocked (kissing in a shower; suggestive dancing in a pink-lit club): moved to gta6-launch-master.mp4 at 50.1 s (evenly spaced)"
+  },
+  {
+   "kind": "picture",
+   "slot": 6,
+   "step": "a",
+   "why": "blocked (title card: Rockstar Games presents): moved to gta6-launch-master.mp4 at 70.02 s (evenly spaced)"
+  }
+ ],
+ "job_to_pass_min": 10.1,
+ "at": "2026-12-11T16:17:49Z",
+ "findings": [],
+ "notes": [
+  "length 55.0 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "pace: nothing changes for 4.5 s at 50.5 (change every 4 s)",
+  "source quality: 007-first-light-crown-of-aleph-reveal-ign.mp4: low bitrate 3.7 Mbps (floor 5.0 Mbps for 1920x1080 at 60 fps) (lowbit)",
+  "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
+  "render_job: lifeless: {\"score\": 40.2, \"still_share\": 0.514, \"longest_still\": 3.9, \"cuts_per_10s\": 2.37, \"held_under_text\": 0.004, \"secs\": 54.9, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}"
+ ],
+ "autofixed": [
+  {
+   "where": "headline",
+   "rule": "text",
+   "what": "a Latin-only line joined to the line before",
+   "before": "رأيي في\nThe Game Awards 2026",
+   "after": "رأيي في The Game Awards 2026"
+  }
+ ],
+ "job_sha": "bd3d6a866bd127d1c9476b9d5e9e7ad9f65378b3",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 2.49,
+  "lowbit_shots": 2
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/tga-2026-mohammad-take-narrated-look-1.jpg",
+  "cards/2026-12/tga-2026-mohammad-take-narrated-look-2.jpg",
+  "cards/2026-12/tga-2026-mohammad-take-narrated-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:neon (the show's own sound could not be fetched (YouTube asks for sign-in); our bed under the voice, dipped while he speaks)",
+ "shot_read": null,
+ "job_path": "jobs/done/tga-2026-mohammad-take-narrated.json",
+ "stage_minutes": {
+  "queue": 0.02,
+  "setup": 0.12,
+  "fetch": 0.73,
+  "shots": 0.14,
+  "checks": 0.54,
+  "render": 5.97,
+  "after": 1.22,
+  "job": 8.6
+ },
+ "job_after_autofix": {
+  "name": "tga-2026-mohammad-take-narrated",
+  "story": "2026-12-11-tga-2026-mohammad-take",
+  "out": "cards/2026-12/tga-2026-mohammad-take-narrated-reel-v1.mp4",
+  "built_by": "p1",
+  "render_lane": "server",
+  "kind_news": "opinion",
+  "template": "trailer",
+  "skin": "house",
+  "label": "رأي",
+  "theme": "gold",
+  "style": "lines",
+  "cut": false,
+  "game": "The Game Awards 2026",
+  "game_short": "The Game Awards",
+  "game_aliases": [
+   "The Game Awards",
+   "Grand Theft Auto VI",
+   "GTA VI",
+   "Ace Attorney"
+  ],
+  "genre": [
+   "event"
+  ],
+  "date": "11 Dec 2026",
+  "source": "The Game Awards",
+  "headline": "رأيي في The Game Awards 2026",
+  "opener_hook": "رأيي في\nThe Game Awards 2026",
+  "hook_short": "رأيي في The Game Awards 2026",
+  "hook_names": [
+   "The Game Awards"
+  ],
+  "footage": [
+   {
+    "file": "gta6-launch-master.mp4",
+    "repo": "live/2026-11-20/gta6-launch-1080.mp4",
+    "game": "Grand Theft Auto VI",
+    "note": "Rockstar's official GTA VI launch trailer, 1080p copy"
+   },
+   {
+    "file": "ace-attorney-next-chapter-t0101-teaserpv-steam-en-us-esrb-1080p.mp4",
+    "steam": 5785190,
+    "trailer": "T0101_TeaserPV_STEAM_EN-US_ESRB_1080p",
+    "start": 0,
+    "seconds": 90,
+    "trailer_id": "5785190",
+    "game": "Ace Attorney: Next Chapter",
+    "published": "2026-12-11",
+    "own_trailer": true
+   },
+   {
+    "file": "007-first-light-crown-of-aleph-reveal-ign.mp4",
+    "url": "https://assets.ign.com/videos/mediaconvert/2026/12/11/1920/180b1222-8b49-4ef1-9192-b46942567b44-1796954599.mp4",
+    "referer": "https://www.ign.com/",
+    "game": "007 First Light",
+    "published": "2026-12-11",
+    "own_trailer": true
+   },
+   {
+    "file": "tga-op-geralt.jpg",
+    "repo": "live/2026-12-11/tga-ann/w4-geralt.jpg",
+    "kind": "still"
+   },
+   {
+    "file": "tga-op-laufey.jpg",
+    "repo": "live/2026-12-11/tga-ann/gow-laufey.jpg",
+    "kind": "still"
+   },
+   {
+    "file": "tga-op-kh4.jpg",
+    "repo": "live/2026-12-11/tga-ann/kh4.jpg",
+    "kind": "still"
+   },
+   {
+    "file": "tga-op-duskbloods.jpg",
+    "repo": "live/2026-12-11/tga-ann/duskbloods.jpg",
+    "kind": "still"
+   },
+   {
+    "file": "tga-op-veronica.jpg",
+    "repo": "live/2026-12-11/tga-ann/re-veronica.jpg",
+    "kind": "still"
+   },
+   {
+    "file": "tga-op-injustice.jpg",
+    "repo": "live/2026-12-11/tga-ann/injustice3.jpg",
+    "kind": "still"
+   },
+   {
+    "file": "tga-op-gta6.jpg",
+    "repo": "live/2026-12-11/tga-win/gta6.jpg",
+    "kind": "still"
+   },
+   {
+    "file": "tga-2026-opinion-hmida.mp3",
+    "repo": "live/2026-12-11/voice/tga-2026-opinion-hmida.mp3",
+    "kind": "voice"
+   }
+  ],
+  "narration": {
+   "file": "tga-2026-opinion-hmida.mp3",
+   "phrases": [
+    "فوز GTA VI بلقب لعبة العام\nكان متوقعًا جدًا.",
+    "برأيي، The Game Awards حفل جوائز\nوإعلان تجاري في الوقت نفسه.",
+    "والصحفيون الذين يصوّتون،\nولا نعرف دائمًا من أي جهة هم،",
+    "تصلهم الإعلانات أيضًا.",
+    "حتى المراجعات التي قالت\nإن اللعبة ليست مثالية",
+    "لم تستطع إلا أن تمنحها\nالعلامة الكاملة، 10 من 10.",
+    "وبرأيي أن للمال دورًا في ذلك.",
+    "لكن للإنصاف، لا يمكن إنكار\nحجم Grand Theft Auto VI.",
+    "أما الإعلان الذي أسعدني أنا،\nوقد يكون ذوقًا شخصيًا،",
+    "فهو Ace Attorney\nفي ختام الحفل.",
+    "سلسلة أمتعتني في طفولتي،\nولم تنل ما تستحقه من تقدير.",
+    "لم يحمل الحفل إعلانًا يهز الساحة،",
+    "لكنه كان من الحفلات\nالجيدة والمتوازنة:",
+    "ألعاب كثيرة وعروض كثيرة،\nولكل لاعب ما يناسب ذوقه.",
+    "وأنتم، ما الذي حمّسكم أكثر؟\nوما الذي خيّب آمالكم؟"
+   ],
+   "beats": [
+    {
+     "phrases": [
+      0
+     ],
+     "shots": [
+      [
+       "gta6-launch-master.mp4",
+       26.0,
+       0.5
+      ]
+     ]
+    },
+    {
+     "phrases": [
+      1,
+      2,
+      3
+     ],
+     "shots": [
+      [
+       "007-first-light-crown-of-aleph-reveal-ign.mp4",
+       6.0,
+       0.5
+      ],
+      [
+       "tga-op-injustice.jpg",
+       0,
+       0.5
+      ],
+      [
+       "007-first-light-crown-of-aleph-reveal-ign.mp4",
+       26.5,
+       0.5
+      ],
+      [
+       "tga-op-geralt.jpg",
+       0,
+       0.3
+      ]
+     ]
+    },
+    {
+     "phrases": [
+      4,
+      5,
+      6,
+      7
+     ],
+     "shots": [
+      [
+       "gta6-launch-master.mp4",
+       40.0,
+       0.5
+      ],
+      [
+       "gta6-launch-master.mp4",
+       14.0,
+       0.5
+      ],
+      [
+       "gta6-launch-master.mp4",
+       28.0,
+       0.5
+      ],
+      [
+       "gta6-launch-master.mp4",
+       56.0,
+       0.5
+      ]
+     ]
+    },
+    {
+     "phrases": [
+      8,
+      9,
+      10
+     ],
+     "shots": [
+      [
+       "ace-attorney-next-chapter-t0101-teaserpv-steam-en-us-esrb-1080p.mp4",
+       36.0,
+       0.5
+      ],
+      [
+       "ace-attorney-next-chapter-t0101-teaserpv-steam-en-us-esrb-1080p.mp4",
+       42.0,
+       0.5
+      ],
+      [
+       "ace-attorney-next-chapter-t0101-teaserpv-steam-en-us-esrb-1080p.mp4",
+       48.5,
+       0.5
+      ]
+     ]
+    },
+    {
+     "phrases": [
+      11,
+      12,
+      13
+     ],
+     "shots": [
+      [
+       "tga-op-laufey.jpg",
+       0,
+       0.62
+      ],
+      [
+       "tga-op-kh4.jpg",
+       0,
+       0.74
+      ],
+      [
+       "tga-op-duskbloods.jpg",
+       0,
+       0.5
+      ],
+      [
+       "tga-op-veronica.jpg",
+       0,
+       0.5
+      ]
+     ]
+    },
+    {
+     "phrases": [
+      14
+     ],
+     "shots": [
+      [
+       "tga-op-gta6.jpg",
+       0,
+       0.62
+      ]
+     ]
+    }
+   ]
+  },
+  "track": "bed",
+  "bed_reason": "the show's own sound could not be fetched (YouTube asks for sign-in); our bed under the voice, dipped while he speaks",
+  "credits": [
+   [
+    0,
+    14,
+    "المصدر: The Game Awards",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ],
+  "game_footage": false,
+  "sensitive": "opinion piece in the first person (Mohammad's take); no graphic shots; GTA VI shots clear of the blocked shower stretches",
+  "first_person_ok": "Mohammad's own opinion piece (order of 11 Dec 2026): first person allowed",
+  "voice": {
+   "provider": "ElevenLabs",
+   "voice": "HMIDA",
+   "model": "eleven_v4",
+   "generation": "approved take, fetched, not generated again"
+  },
+  "decision_log": [
+   "11 Dec 2026 p1: show footage unreachable (YouTube full show and clips ask for sign-in; IGN pages refuse automated reads; IGN feed carries reveal trailers only); per the order each beat falls back to the game's official trailer or official stills from the night."
+  ],
+  "texts": {
+   "instagram": "رأيي في The Game Awards 2026: فوز متوقع، وحفل متوازن\n\nفوز GTA VI بلقب لعبة العام كان متوقعًا جدًا.\nبرأيي، The Game Awards حفل جوائز وإعلان تجاري في الوقت نفسه. والصحفيون الذين يصوّتون، ولا نعرف دائمًا من أي جهة هم، تصلهم الإعلانات أيضًا.\nحتى المراجعات التي قالت إن اللعبة ليست مثالية لم تستطع إلا أن تمنحها العلامة الكاملة، 10 من 10. وبرأيي أن للمال دورًا في ذلك. لكن للإنصاف، لا يمكن إنكار حجم Grand Theft Auto VI.\nأما الإعلان الذي أسعدني أنا، وقد يكون ذوقًا شخصيًا، فهو Ace Attorney في ختام الحفل. سلسلة أمتعتني في طفولتي، ولم تنل ما تستحقه من تقدير.\nلم يحمل الحفل إعلانًا يهز الساحة، لكنه كان من الحفلات الجيدة والمتوازنة: ألعاب كثيرة وعروض كثيرة، ولكل لاعب ما يناسب ذوقه.\nوأنتم، ما الذي حمّسكم أكثر؟ وما الذي خيّب آمالكم؟\n\n#ألعاب #أخبار_الألعاب #TheGameAwards #GTAVI",
+   "x": "رأيي في The Game Awards 2026: فوز GTA VI كان متوقعًا، والحفل متوازن بلا مفاجأة كبرى. وأنتم؟",
+   "threads": "رأيي في The Game Awards 2026: فوز GTA VI كان متوقعًا، والحفل متوازن بلا مفاجأة كبرى. وأنتم؟"
+  }
+ }
+}
