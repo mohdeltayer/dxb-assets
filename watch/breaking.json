@@ -1,10 +1,11 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-11T12:10:22Z",
- "seq": 1600,
+ "generated_at": "2026-12-11T12:52:11Z",
+ "seq": 1601,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [
+ "items": [],
+ "recent": [
   {
    "id": 41323,
    "source": "PlayStation (YouTube)",
@@ -25,9 +26,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1600
-  }
- ],
- "recent": [
+  },
   {
    "id": 41292,
    "source": "PlayStation (YouTube)",
@@ -1720,34 +1719,13 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1533
-  },
-  {
-   "id": 38427,
-   "source": "PlayStation (YouTube)",
-   "source_kind": "youtube",
-   "title": "Control Resonant - Update 1.5 Trailer | PS5 Games",
-   "url": "https://www.youtube.com/watch?v=iydfigqTwyI",
-   "published": "2026-12-10T12:00Z",
-   "first_seen": "2026-12-10T12:15:05Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i2.ytimg.com/vi/iydfigqTwyI/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=iydfigqTwyI"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1531
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-11T12:10:14Z",
+  "last_poll_at": "2026-12-11T12:50:05Z",
   "sources_enabled": 112,
-  "sources_ok": 111,
+  "sources_ok": 110,
   "sources_failing": 0,
   "failed": []
  }
