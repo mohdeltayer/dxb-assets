@@ -8,20 +8,16 @@
    "detail": "no official footage found for CI Games, Umbral Grapple: those blocks keep the story's footage"
   },
   {
-   "stage": "headline",
-   "detail": "headline over three lines at the fixed 76 px; it steps down (write it shorter): أبريل 29 2027\nموعد Lords of the Fallen II"
-  },
-  {
    "stage": "pace",
    "detail": "pace: nothing changes for 4.2 s at 0.0, 4.2 s at 11.2 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
   },
   {
-   "stage": "headline",
-   "detail": "headline over three lines at the fixed 76 px; it steps down (write it shorter): أبريل 29 2027\nموعد Lords of the Fallen II"
-  },
-  {
    "stage": "credit",
    "detail": "credit row opened on 'CI Games\\u200f  ·': «المصدر:» put in front"
+  },
+  {
+   "stage": "opener",
+   "detail": "NameError: name 'W' is not defined"
   }
  ],
  "ladder": [
@@ -32,50 +28,19 @@
    "why": "blocked (end slate): moved to lords-of-the-fallen-2-april-2027-insider-gaming-lords-of-the-fallen-ii-steel-sorcery.mp4 at 84.18 s (evenly spaced)"
   }
  ],
- "job_to_pass_min": 10.4,
- "at": "2026-12-11T08:24:00Z",
+ "job_to_pass_min": 6.4,
+ "at": "2026-12-11T08:51:21Z",
  "findings": [],
  "notes": [
-  "first frame: shot 0 lords-of-the-fallen-2-april-2027-insider-gaming-lords-of-the-fallen-ii-steel-sorcery.mp4 starts at 0.0 s, the video at 1.80 s; its first 1.80 s are lost",
-  "first frame: shot 1 lords-of-the-fallen-2-april-2027-insider-gaming-lords-of-the-fallen-ii-steel-sorcery.mp4 starts at 0.0 s, the video at 1.80 s; its first 1.80 s are lost",
-  "first frame: shot 2 lords-of-the-fallen-2-april-2027-insider-gaming-lords-of-the-fallen-ii-steel-sorcery.mp4 starts at 0.0 s, the video at 1.80 s; its first 1.80 s are lost",
-  "first frame: shot 3 lords-of-the-fallen-2-april-2027-insider-gaming-lords-of-the-fallen-ii-steel-sorcery.mp4 starts at 0.0 s, the video at 1.80 s; its first 1.80 s are lost",
-  "first frame: shot 4 lords-of-the-fallen-2-april-2027-insider-gaming-lords-of-the-fallen-ii-steel-sorcery.mp4 starts at 0.0 s, the video at 1.80 s; its first 1.80 s are lost",
   "length 19.3 s before the end card (target 12 to 20 s)",
   "pace: nothing changes for 4.2 s at 0.0, 4.2 s at 11.2 (change every 4 s)",
-  "render_job: audio split: applied; music_pct 40.8; leak_pct 3.0; cache {'hit': 0, 'miss': 5}; separate_secs 8.0; secs 12.0",
-  "render_job: lifeless: {\"score\": 17.8, \"still_share\": 0.045, \"longest_still\": 0.9, \"cuts_per_10s\": 0.5, \"held_under_text\": 0.0, \"secs\": 20.2, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}",
+  "render_job: audio split: applied; music_pct 40.8; leak_pct 3.0; cache {'hit': 5, 'miss': 0}; separate_secs 2.5; secs 4.2",
+  "render_job: lifeless: {\"score\": 15.0, \"still_share\": 0.0, \"longest_still\": 0.0, \"cuts_per_10s\": 0.0, \"held_under_text\": 0.0, \"secs\": 19.2, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}",
   "estimate: headline: 27 characters on one line with a Latin name: about 22 fit; cut or rebreak (estimate; the server font check is final)"
  ],
- "autofixed": [
-  {
-   "where": "shot 0",
-   "rule": "auto_shots",
-   "what": "lords-of-the-fallen-2-april-2027-insider-gaming-lords-of-the-fallen-ii-steel-sorcery.mp4 at 3.80 s for 3.8 s, focus 0.441"
-  },
-  {
-   "where": "shot 1",
-   "rule": "auto_shots",
-   "what": "lords-of-the-fallen-2-april-2027-insider-gaming-lords-of-the-fallen-ii-steel-sorcery.mp4 at 33.41 s for 2.6 s, focus 0.481"
-  },
-  {
-   "where": "shot 2",
-   "rule": "auto_shots",
-   "what": "lords-of-the-fallen-2-april-2027-insider-gaming-lords-of-the-fallen-ii-steel-sorcery.mp4 at 55.00 s for 2.6 s, focus 0.633"
-  },
-  {
-   "where": "shot 3",
-   "rule": "auto_shots",
-   "what": "lords-of-the-fallen-2-april-2027-insider-gaming-lords-of-the-fallen-ii-steel-sorcery.mp4 at 76.01 s for 2.2 s, focus 0.436"
-  },
-  {
-   "where": "shot 4",
-   "rule": "auto_shots",
-   "what": "lords-of-the-fallen-2-april-2027-insider-gaming-lords-of-the-fallen-ii-steel-sorcery.mp4 at 97.00 s for 2.2 s, focus 0.569"
-  }
- ],
- "job_sha": "8b65474805dc369f7d222c80935097a6f657032f",
- "dispatches": 2,
+ "autofixed": [],
+ "job_sha": "da8f9fe3b82327c1b72cb9d5b980381c1ac5102e",
+ "dispatches": 3,
  "source_summary": {
   "min_height": 1080,
   "max_zoom": 1.78,
@@ -90,259 +55,16 @@
  ],
  "person_shown": "n/a",
  "sound": "trailer",
- "shot_read": {
-  "secs": 0.5,
-  "files": {
-   "lords-of-the-fallen-2-april-2027-insider-gaming-lords-of-the-fallen-ii-steel-sorcery.mp4": {
-    "secs": 0.0,
-    "cached": true,
-    "stages": {
-     "decode": 26.0,
-     "autofocus": 45.6,
-     "ocr": 49.6,
-     "smear": 60.0,
-     "scenes": 60.2
-    },
-    "incomplete": null
-   }
-  }
- },
+ "shot_read": null,
  "job_path": "jobs/done/lords-of-the-fallen-ii-release-april-29-2027-gematsu-famitsu.json",
  "stage_minutes": {
-  "queue": 4.87,
-  "setup": 0.18,
-  "fetch": 0.76,
-  "shots": 0.33,
-  "checks": 0.86,
-  "render": 2.19,
-  "after": 0.63,
-  "upload": 0.12,
-  "job": 4.77
- },
- "job_after_autofix": {
-  "name": "lords-of-the-fallen-ii-release-april-29-2027-gematsu-famitsu",
-  "story": "2026-12-11-lords-of-the-fallen-ii-release-april-29-2027-gematsu-famitsu",
-  "footage_source": "https://store.steampowered.com/app/4767480/",
-  "kind_news": "date",
-  "story_class": "trailer",
-  "story_class_why": "kind date",
-  "skin_why": "genre action rpg",
-  "built_by": "server-slip",
-  "render_lane": "server",
-  "out": "cards/2026-12/lords-of-the-fallen-ii-release-april-29-2027-gematsu-famitsu-reel-v1.mp4",
-  "split_fallback": "ladder",
-  "footage": [
-   {
-    "file": "lords-of-the-fallen-2-april-2027-insider-gaming-lords-of-the-fallen-ii-steel-sorcery.mp4",
-    "steam": 4767480,
-    "trailer": "Lords of the Fallen II - Steel & Sorcery",
-    "trailer_id": "4767480"
-   },
-   {
-    "file": "lords-of-the-fallen-2-april-2027-insider-gaming-lords-of-the-fallen-ii-announcement-trailer.mp4",
-    "steam": 4767480,
-    "trailer": "Lords of the Fallen II - Announcement Trailer",
-    "trailer_id": "4767480"
-   },
-   {
-    "file": "lords-of-the-fallen-2-april-2027-insider-gaming-lords-of-the-fallen-ii-the-battle-for-thorngar.mp4",
-    "steam": 4767480,
-    "trailer": "Lords of the Fallen II - The Battle for Thorngar",
-    "trailer_id": "4767480"
-   }
-  ],
-  "shots": [
-   [
-    "lords-of-the-fallen-2-april-2027-insider-gaming-lords-of-the-fallen-ii-steel-sorcery.mp4",
-    3.8,
-    3.8,
-    [
-     [
-      0.0,
-      0.441
-     ]
-    ]
-   ],
-   [
-    "lords-of-the-fallen-2-april-2027-insider-gaming-lords-of-the-fallen-ii-steel-sorcery.mp4",
-    33.41,
-    2.64,
-    [
-     [
-      0.0,
-      0.481
-     ]
-    ]
-   ],
-   [
-    "lords-of-the-fallen-2-april-2027-insider-gaming-lords-of-the-fallen-ii-steel-sorcery.mp4",
-    55.0,
-    2.64,
-    [
-     [
-      0.0,
-      0.633
-     ]
-    ]
-   ],
-   [
-    "lords-of-the-fallen-2-april-2027-insider-gaming-lords-of-the-fallen-ii-steel-sorcery.mp4",
-    76.01,
-    2.2,
-    [
-     [
-      0.0,
-      0.436
-     ]
-    ]
-   ],
-   [
-    "lords-of-the-fallen-2-april-2027-insider-gaming-lords-of-the-fallen-ii-steel-sorcery.mp4",
-    97.0,
-    2.2,
-    [
-     [
-      0.0,
-      0.569
-     ]
-    ]
-   ]
-  ],
-  "lines": [
-   [
-    1,
-    2,
-    [
-     [
-      "وكشف العرض الجديد آلية\nجديدة اسمها Umbral Grapple،",
-      {
-       "size": 54
-      }
-     ]
-    ]
-   ],
-   [
-    3,
-    4,
-    [
-     [
-      "وبدأ الحجز المسبق\nعلى أغلب المنصات",
-      {
-       "size": 54
-      }
-     ]
-    ]
-   ]
-  ],
-  "credits": [
-   [
-    0,
-    4,
-    "المصدر: CI Games، ولقطات من CI Games",
-    {
-     "size": 40,
-     "band": true
-    }
-   ]
-  ],
-  "spoken": "حددت CI Games موعد صدور Lords of the Fallen II في 29 أبريل 2027 حول العالم، على PS5 و Xbox Series X|S و PC و Switch 2. وكشف العرض الجديد آلية جديدة اسمها Umbral Grapple، وبدأ الحجز المسبق على أغلب المنصات.",
-  "headline": "أبريل 29 2027\nموعد Lords of the Fallen II",
-  "label": "رسمي",
-  "game": "Lords of the Fallen II",
-  "game_short": "Lords of the Fallen II",
-  "game_key": "lords of the fallen ii",
-  "genre": [
-   "action rpg"
-  ],
-  "texts": {
-   "instagram": "رسمي: ستصدر Lords of the Fallen II في 29 أبريل 2027\n\nأعلنت CI Games الموعد خلال The Game Awards، مع إصدار عالمي موحد على PS5 وXbox Series X|S وPC وSwitch 2. يكشف العرض الجديد آلية Umbral Grapple، والحجز المسبق بدأ على PS5 وXbox وPC.\n\nالمصدر: CI Games.\n\n#ألعاب #أخبار_الألعاب #LordsOfTheFallen2 #CIGames",
-   "x": "رسمي: ستصدر Lords of the Fallen II في 29 أبريل 2027 على PS5 وXbox Series X|S وPC وSwitch 2، بحسب CI Games. العرض الجديد يكشف آلية Umbral Grapple.",
-   "threads": "رسمي: حددت CI Games موعد Lords of the Fallen II في 29 أبريل 2027 على PS5 وXbox Series X|S وPC وSwitch 2، والحجز المسبق بدأ على PS5 وXbox وPC.\n\nالمصدر: CI Games"
-  },
-  "source": "CI Games، ولقطات من CI Games",
-  "date": "11 Dec 2026",
-  "theme": "emerald",
-  "style": "lines",
-  "template": "trailer",
-  "skin": "house",
-  "cut": false,
-  "track": [
-   "lords-of-the-fallen-2-april-2027-insider-gaming-lords-of-the-fallen-ii-steel-sorcery.mp4",
-   0.0
-  ],
-  "track_from_first_shot": true,
-  "angle": {
-   "why_now": "CI Games announced the release date at The Game Awards with a new trailer and opened pre-orders.",
-   "what_it_means_here": "Worldwide launch on four platforms including Switch 2, with a new Umbral Grapple mechanic."
-  },
-  "decision_log": {
-   "source": "server slip build (adv-20261117-server-news-line-editor-model Phase 1)",
-   "template": "trailer: kind date",
-   "skin": "fantasy: genre action rpg",
-   "footage": "lords-of-the-fallen-2-april-2027-insider-gaming-lords-of-the-fallen-ii-steel-sorcery.mp4 from the resolver (https://store.steampowered.com/app/4767480/)",
-   "shots": "server-picked clean stretches in source order (autoshots)",
-   "music": "the trailer's own sound from the first shot (sound ladder: split, music only, franchise theme, our bed)"
-  },
-  "reel_check": {
-   "source read and first report noted": "yes: CI Games press release (TGA), via Famitsu, 11 Dec 2026 (https://www.famitsu.com/article/202612/97074); first report: The Game Awards, 11 Dec 2026 (Gematsu 02:34Z)",
-   "not already posted (ledger find)": "yes: ledger.py find recorded in the story file at build",
-   "angle before lines": "yes: angle in the slip",
-   "one spoken paragraph, lines cut from it in order": "yes: slip.beats() keeps every word in order; the text check confirms it",
-   "names match names-ar": "yes: slip.name_flags() run; flags listed on the result for the editor",
-   "release verbs and house rules": "yes: slip.problems() (Arabic first, no em dash, Western digits, hashtags only on Instagram)",
-   "footage first, official": "yes: steam 4767480 from the resolver, decode clean",
-   "credit on every clip": "yes: one credit over every shot",
-   "sound": "yes: trailer sound from the first shot, split per shot on the server",
-   "picture matches the lines": "n/a: shots are picked by the server; the editor reviews the look frames at the ticket"
-  },
-  "opener_hook": "29 أبريل 2027\nموعد Lords of the Fallen II",
-  "hook_short": "29 أبريل لـ Lords of the Fallen II",
-  "game_aliases": [
-   "LOTF II",
-   "Lords of the Fallen 2"
-  ],
-  "platforms": [
-   "PS5",
-   "Xbox Series X|S",
-   "PC",
-   "Switch 2"
-  ],
-  "opener": {
-   "auto": true
-  },
-  "layout": "showcase",
-  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
-  "showcase_bg": "flat",
-  "showcase_rows": 3,
-  "showcase_fit": "full",
-  "story_blocks": true,
-  "head_size": 76,
-  "jingle": "launch",
-  "sound": "launch",
-  "freshness": {
-   "assets": [
-    {
-     "file": "lords-of-the-fallen-2-april-2027-insider-gaming-lords-of-the-fallen-ii-steel-sorcery.mp4",
-     "kind": "video",
-     "date": "2013-05-13",
-     "how": "steam upload stamp"
-    },
-    {
-     "file": "lords-of-the-fallen-2-april-2027-insider-gaming-lords-of-the-fallen-ii-announcement-trailer.mp4",
-     "kind": "video",
-     "date": "2033-10-01",
-     "how": "steam upload stamp"
-    },
-    {
-     "file": "lords-of-the-fallen-2-april-2027-insider-gaming-lords-of-the-fallen-ii-the-battle-for-thorngar.mp4",
-     "kind": "video",
-     "date": "2018-04-01",
-     "how": "steam upload stamp"
-    }
-   ],
-   "latest_release": "2027-04-29",
-   "actions": [],
-   "secs": 0.8
-  }
+  "queue": 0.02,
+  "setup": 0.17,
+  "fetch": 0.53,
+  "shots": 0.31,
+  "checks": 0.87,
+  "render": 2.27,
+  "after": 0.65,
+  "job": 4.63
  }
 }
