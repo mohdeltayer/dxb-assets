@@ -1,0 +1,361 @@
+{
+ "name": "duskbloods-switch-2-special-console-march-18-2027-famitsu",
+ "out": "cards/2026-12/duskbloods-switch-2-special-console-march-18-2027-famitsu-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "game footage",
+   "detail": "no official footage found for Joy-Con 2: those blocks keep the story's footage"
+  },
+  {
+   "stage": "pace",
+   "detail": "pace: nothing changes for 5.1 s at 0.0, 4.4 s at 8.0 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
+  },
+  {
+   "stage": "credit",
+   "detail": "credit row opened on 'Nintendo\\u200f  ·': «المصدر:» put in front"
+  },
+  {
+   "stage": "opener",
+   "detail": "NameError: name 'W' is not defined"
+  },
+  {
+   "stage": "lifeless",
+   "detail": "lifeless score 39.4 (still_share 0.266, longest still 3.6 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 5,
+   "step": "frames",
+   "why": "moved to duskbloods-release-march-18-2027-game-informer-nintendo-1.mp4 at 185.62 s (too dark)"
+  }
+ ],
+ "job_to_pass_min": 17.1,
+ "at": "2026-12-11T07:30:11Z",
+ "findings": [],
+ "notes": [
+  "length 23.0 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "pace: nothing changes for 5.1 s at 0.0, 4.4 s at 8.0 (change every 4 s)",
+  "source quality: duskbloods-release-march-18-2027-game-informer-nintendo-1.mp4: low bitrate 1.8 Mbps (floor 3.0 Mbps for 1280x720 at 30 fps) (lowbit)",
+  "render_job: audio split: applied; music_pct 45.4; leak_pct 0.3; cache {'hit': 0, 'miss': 5}; separate_secs 8.6; secs 13.5",
+  "render_job: lifeless: {\"score\": 39.4, \"still_share\": 0.266, \"longest_still\": 3.6, \"cuts_per_10s\": 0.44, \"held_under_text\": 0.0, \"secs\": 22.9, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}"
+ ],
+ "autofixed": [
+  {
+   "where": "shot 0",
+   "rule": "variety",
+   "what": "hook moved 15.33 -> 163.23 s: opener 15.3 s was used by duskbloods-release-march-18-2027-game-informer at 13.6 s within 14 days"
+  },
+  {
+   "where": "shot 0",
+   "rule": "auto_shots",
+   "what": "duskbloods-release-march-18-2027-game-informer-nintendo-1.mp4 at 163.23 s for 3.8 s, focus 0.338"
+  },
+  {
+   "where": "shot 1",
+   "rule": "auto_shots",
+   "what": "duskbloods-release-march-18-2027-game-informer-nintendo-1.mp4 at 176.71 s for 2.2 s, focus 0.743"
+  },
+  {
+   "where": "shot 2",
+   "rule": "auto_shots",
+   "what": "duskbloods-release-march-18-2027-game-informer-nintendo-1.mp4 at 82.62 s for 2.2 s, focus 0.519"
+  },
+  {
+   "where": "shot 3",
+   "rule": "auto_shots",
+   "what": "duskbloods-release-march-18-2027-game-informer-nintendo-1.mp4 at 107.30 s for 2.2 s, focus 0.598"
+  },
+  {
+   "where": "shot 4",
+   "rule": "auto_shots",
+   "what": "duskbloods-release-march-18-2027-game-informer-nintendo-1.mp4 at 131.03 s for 2.2 s, focus 0.619"
+  },
+  {
+   "where": "shot 5",
+   "rule": "auto_shots",
+   "what": "duskbloods-release-march-18-2027-game-informer-nintendo-1.mp4 at 160.58 s for 2.4 s, focus 0.7"
+  },
+  {
+   "where": "shot 6",
+   "rule": "auto_shots",
+   "what": "duskbloods-release-march-18-2027-game-informer-nintendo-1.mp4 at 171.29 s for 2.4 s, focus 0.052"
+  }
+ ],
+ "job_sha": "08c5bdaf37b24d13de75a3dfac9c7b94cb793da8",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 720,
+  "max_zoom": 2.78,
+  "lowbit_shots": 7
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/duskbloods-switch-2-special-console-march-18-2027-famitsu-look-1.jpg",
+  "cards/2026-12/duskbloods-switch-2-special-console-march-18-2027-famitsu-look-2.jpg",
+  "cards/2026-12/duskbloods-switch-2-special-console-march-18-2027-famitsu-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "trailer",
+ "shot_read": {
+  "secs": 0.3,
+  "files": {
+   "duskbloods-release-march-18-2027-game-informer-nintendo-1.mp4": {
+    "secs": 0.0,
+    "cached": true,
+    "stages": {
+     "decode": 13.8,
+     "autofocus": 35.6,
+     "ocr": 35.6,
+     "smear": 39.4,
+     "scenes": 39.7
+    },
+    "incomplete": null
+   }
+  }
+ },
+ "job_path": "jobs/done/duskbloods-switch-2-special-console-march-18-2027-famitsu.json",
+ "stage_minutes": {
+  "queue": 12.63,
+  "setup": 0.17,
+  "fetch": 0.08,
+  "shots": 0.17,
+  "checks": 1.05,
+  "render": 1.85,
+  "after": 0.61,
+  "job": 3.78
+ },
+ "job_after_autofix": {
+  "name": "duskbloods-switch-2-special-console-march-18-2027-famitsu",
+  "story": "2026-12-11-duskbloods-switch-2-special-console-march-18-2027-famitsu",
+  "footage_source": "https://www.nintendo.com/us/store/products/the-duskbloods-switch-2/",
+  "kind_news": "date",
+  "story_class": "trailer",
+  "story_class_why": "kind date",
+  "skin_why": "genre action: its kit is not built yet (skins.KITS scifi, fantasy)",
+  "built_by": "server-slip",
+  "render_lane": "server",
+  "out": "cards/2026-12/duskbloods-switch-2-special-console-march-18-2027-famitsu-reel-v1.mp4",
+  "split_fallback": "ladder",
+  "footage": [
+   {
+    "file": "duskbloods-release-march-18-2027-game-informer-nintendo-1.mp4",
+    "url": "https://assets.nintendo.com/video/upload/store/software/switch2/70010000098071/Video/d9d980402dbe0e2614bf1ed4d433a5e2297f0f6e783f240d75d4725b24c34ddf.mp4"
+   }
+  ],
+  "shots": [
+   [
+    "duskbloods-release-march-18-2027-game-informer-nintendo-1.mp4",
+    163.23,
+    3.8,
+    [
+     [
+      0.0,
+      0.338
+     ]
+    ]
+   ],
+   [
+    "duskbloods-release-march-18-2027-game-informer-nintendo-1.mp4",
+    176.71,
+    2.21,
+    [
+     [
+      0.0,
+      0.743
+     ]
+    ]
+   ],
+   [
+    "duskbloods-release-march-18-2027-game-informer-nintendo-1.mp4",
+    82.62,
+    2.21,
+    [
+     [
+      0.0,
+      0.519
+     ]
+    ]
+   ],
+   [
+    "duskbloods-release-march-18-2027-game-informer-nintendo-1.mp4",
+    107.3,
+    2.2,
+    [
+     [
+      0.0,
+      0.598
+     ]
+    ]
+   ],
+   [
+    "duskbloods-release-march-18-2027-game-informer-nintendo-1.mp4",
+    131.03,
+    2.2,
+    [
+     [
+      0.0,
+      0.619
+     ]
+    ]
+   ],
+   [
+    "duskbloods-release-march-18-2027-game-informer-nintendo-1.mp4",
+    160.58,
+    2.35,
+    [
+     [
+      0.0,
+      0.7
+     ]
+    ]
+   ],
+   [
+    "duskbloods-release-march-18-2027-game-informer-nintendo-1.mp4",
+    171.29,
+    2.35,
+    [
+     [
+      0.0,
+      0.052
+     ]
+    ]
+   ]
+  ],
+  "lines": [
+   [
+    1,
+    2,
+    [
+     [
+      "يأتي بذراعي Joy-Con 2\nحمراوين داكنتين،",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    3,
+    4,
+    [
+     [
+      "ويحمل الدوك رسم عجلة الدم",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    5,
+    6,
+    [
+     [
+      "سعره 62,980 ين في اليابان\nولا يتضمن اللعبة",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    6,
+    "المصدر: Nintendo، ولقطات من نينتيندو (Nintendo)",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ],
+  "spoken": "أعلنت نينتندو جهاز Switch 2 بتصميم خاص للعبة The Duskbloods من فروم سوفتوير، وسيصدر في 18 مارس 2027، وهو تاريخ إصدار اللعبة نفسه. يأتي بذراعي Joy-Con 2 حمراوين داكنتين، ويحمل الدوك رسم عجلة الدم. سعره 62,980 ين في اليابان ولا يتضمن اللعبة.",
+  "headline": "خاص Switch 2\nبـ The Duskbloods",
+  "label": "رسمي",
+  "game": "The Duskbloods",
+  "game_short": "Duskbloods",
+  "game_key": "the duskbloods",
+  "genre": [
+   "action"
+  ],
+  "texts": {
+   "instagram": "رسمي: Switch 2 بتصميم The Duskbloods يصدر في 18 مارس 2027\n\nذراعا Joy-Con 2 حمراوان داكنتان، والدوك يحمل رسم عجلة الدم. السعر 62,980 ين في اليابان، ولا تتضمن العلبة اللعبة.\n\nالمصدر: Nintendo.\n\n#ألعاب #أخبار_الألعاب #Switch2 #TheDuskbloods",
+   "x": "رسمي: نينتندو تعلن جهاز Switch 2 بتصميم The Duskbloods في 18 مارس 2027، بسعر 62,980 ين في اليابان ودون اللعبة.",
+   "threads": "رسمي: ستصدر نينتندو جهاز Switch 2 بتصميم The Duskbloods في 18 مارس 2027، مع Joy-Con 2 أحمر ودوك بعجلة الدم. السعر 62,980 ين دون اللعبة.\n\nالمصدر: Nintendo"
+  },
+  "source": "Nintendo، ولقطات من نينتيندو (Nintendo)",
+  "date": "11 Dec 2026",
+  "theme": "playful",
+  "style": "lines",
+  "template": "trailer",
+  "skin": "house",
+  "cut": false,
+  "track": [
+   "duskbloods-release-march-18-2027-game-informer-nintendo-1.mp4",
+   0.0
+  ],
+  "track_from_first_shot": true,
+  "angle": {
+   "why_now": "Nintendo announced a special-design Switch 2 for The Duskbloods at The Game Awards.",
+   "what_it_means_here": "A crimson Switch 2 launches the same day as the game."
+  },
+  "decision_log": {
+   "source": "server slip build (adv-20261117-server-news-line-editor-model Phase 1)",
+   "template": "trailer: kind date",
+   "skin": "house: genre action: its kit is not built yet (skins.KITS scifi, fantasy)",
+   "footage": "duskbloods-release-march-18-2027-game-informer-nintendo-1.mp4 from the resolver (https://www.nintendo.com/us/store/products/the-duskbloods-switch-2/)",
+   "shots": "server-picked clean stretches in source order (autoshots)",
+   "music": "the trailer's own sound from the first shot (sound ladder: split, music only, franchise theme, our bed)"
+  },
+  "reel_check": {
+   "source read and first report noted": "yes: Nintendo announcement via Famitsu, 11 Dec 2026 (https://www.famitsu.com/article/202612/97061); first report: The Game Awards, 11 Dec 2026 (Famitsu 14:16 JST)",
+   "not already posted (ledger find)": "yes: ledger.py find recorded in the story file at build",
+   "angle before lines": "yes: angle in the slip",
+   "one spoken paragraph, lines cut from it in order": "yes: slip.beats() keeps every word in order; the text check confirms it",
+   "names match names-ar": "yes: slip.name_flags() run; flags listed on the result for the editor",
+   "release verbs and house rules": "yes: slip.problems() (Arabic first, no em dash, Western digits, hashtags only on Instagram)",
+   "footage first, official": "yes: https://assets.nintendo.com/video/upload/store/software/switch2/70010000098071/Video/d9d980402dbe0e2614bf1ed4d433a5e2297f0f6e783f240d75d4725b24c34ddf.mp4 from the resolver, decode clean",
+   "credit on every clip": "yes: one credit over every shot",
+   "sound": "yes: trailer sound from the first shot, split per shot on the server",
+   "picture matches the lines": "n/a: shots are picked by the server; the editor reviews the look frames at the ticket"
+  },
+  "opener_hook": "جهاز Switch 2 بلون أحمر\nلـ The Duskbloods",
+  "hook_short": "Switch 2 خاص بـ Duskbloods",
+  "game_aliases": [
+   "Duskbloods Switch 2"
+  ],
+  "platforms": [
+   "Nintendo Switch 2"
+  ],
+  "opener": {
+   "auto": true
+  },
+  "layout": "showcase",
+  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+  "showcase_bg": "flat",
+  "showcase_rows": 3,
+  "showcase_fit": "full",
+  "story_blocks": true,
+  "head_size": 76,
+  "jingle": "launch",
+  "sound": "launch",
+  "freshness": {
+   "assets": [
+    {
+     "file": "duskbloods-release-march-18-2027-game-informer-nintendo-1.mp4",
+     "kind": "video",
+     "date": "2026-06-09",
+     "how": "last-modified"
+    }
+   ],
+   "latest_release": null,
+   "actions": [],
+   "secs": 0.1
+  }
+ }
+}
