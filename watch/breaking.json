@@ -1,10 +1,32 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-11T12:52:11Z",
- "seq": 1601,
+ "generated_at": "2026-12-11T13:20:29Z",
+ "seq": 1602,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 41450,
+   "source": "PlayStation (YouTube)",
+   "source_kind": "youtube",
+   "title": "EXD - Extra Dimensional - Launch Trailer | PS VR2 Games",
+   "url": "https://www.youtube.com/watch?v=LPUICTtQ8ak",
+   "published": "2026-12-11T13:00Z",
+   "first_seen": "2026-12-11T13:20:24Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i1.ytimg.com/vi/LPUICTtQ8ak/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=LPUICTtQ8ak"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1602
+  }
+ ],
  "recent": [
   {
    "id": 41323,
@@ -1682,50 +1704,13 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1534
-  },
-  {
-   "id": 38534,
-   "source": "PlayStation Blog",
-   "source_kind": "official",
-   "title": "Behind the Gran Turismo 7 Spec IV Update: An Interview with Series Producer Kazunori Yamauchi",
-   "url": "https://blog.playstation.com/2026/12/10/behind-the-gran-turismo-7-spec-iv-update-an-interview-with-series-producer-kazunori-yamauchi/",
-   "published": "2026-12-10T13:00Z",
-   "first_seen": "2026-12-10T13:05:14Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://live.staticflickr.com/65535/55698882991_de2d0253ff_k.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://live.staticflickr.com/65535/55698995968_a811b62a8a_k.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://live.staticflickr.com/65535/55698995988_76c0167c00_k.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://live.staticflickr.com/65535/55699068444_d43b9d87d7_k.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://live.staticflickr.com/65535/55698883011_502f2d64d7_k.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://live.staticflickr.com/65535/55699068484_92b258ca2f_k.jpg"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1533
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-11T12:50:05Z",
+  "last_poll_at": "2026-12-11T13:20:24Z",
   "sources_enabled": 112,
-  "sources_ok": 110,
+  "sources_ok": 111,
   "sources_failing": 0,
   "failed": []
  }
