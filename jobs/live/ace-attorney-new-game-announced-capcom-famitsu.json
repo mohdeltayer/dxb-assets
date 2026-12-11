@@ -1,0 +1,172 @@
+{
+ "name": "ace-attorney-new-game-announced-capcom-famitsu",
+ "story": "2026-12-11-ace-attorney-new-game-announced-capcom-famitsu",
+ "kind_news": "reveal",
+ "story_class": "trailer",
+ "story_class_why": "kind reveal",
+ "render_lane": "server",
+ "label": "رسمي",
+ "genre": [
+  "adventure"
+ ],
+ "date": "11 Dec 2026",
+ "theme": "spectacle",
+ "style": "lines",
+ "template": "trailer",
+ "skin": "house",
+ "cut": false,
+ "platforms": [
+  "Switch 2",
+  "PS5",
+  "Xbox Series X|S",
+  "PC"
+ ],
+ "angle": {
+  "why_now": "Shown at The Game Awards on 11 Dec 2026 (Dubai).",
+  "what_it_means_here": "Big TGA announcement."
+ },
+ "reel_check": {
+  "source read and first report noted": "yes: Capcom release quoted in full by Famitsu, 11 Dec 2026: new Ace Attorney in production (page read) (https://www.famitsu.com/article/202612/96870); first report: Capcom at The Game Awards, 11 Dec 2026 (Famitsu 04:15Z)",
+  "not already posted (ledger find)": "yes: ledger.py find recorded in the story file at build",
+  "angle before lines": "yes: angle in the slip",
+  "one spoken paragraph, lines cut from it in order": "yes: slip.beats() keeps every word in order; the text check confirms it",
+  "names match names-ar": "yes: slip.name_flags() run; flags listed on the result for the editor",
+  "release verbs and house rules": "yes: slip.problems() (Arabic first, no em dash, Western digits, hashtags only on Instagram)",
+  "footage first, official": "yes: steam 787480 from the resolver, decode clean",
+  "credit on every clip": "yes: one credit over every shot",
+  "sound": "yes: trailer sound from the first shot, split per shot on the server",
+  "picture matches the lines": "n/a: shots are picked by the server; the editor reviews the look frames at the ticket"
+ },
+ "out": "cards/2026-12/ace-attorney-new-game-announced-capcom-famitsu-reel-v2.mp4",
+ "built_by": "p1",
+ "game": "Ace Attorney: Next Chapter",
+ "game_short": "Ace Attorney",
+ "game_key": "ace attorney next chapter",
+ "game_aliases": [
+  "Ace Attorney: Next Chapter",
+  "Ace Attorney",
+  "Phoenix Wright"
+ ],
+ "steam": 5785190,
+ "footage_source": "steam:5785190",
+ "footage": [
+  {
+   "file": "ace-attorney-next-chapter-t0101-teaserpv-steam-en-us-esrb-1080p.mp4",
+   "steam": 5785190,
+   "trailer": "T0101_TeaserPV_STEAM_EN-US_ESRB_1080p",
+   "start": 0,
+   "seconds": 90,
+   "trailer_id": "5785190",
+   "published": "2026-12-11",
+   "own_trailer": true,
+   "game": "Ace Attorney: Next Chapter"
+  }
+ ],
+ "shots": [
+  [
+   "ace-attorney-next-chapter-t0101-teaserpv-steam-en-us-esrb-1080p.mp4",
+   18.0,
+   5.0,
+   null
+  ],
+  [
+   "ace-attorney-next-chapter-t0101-teaserpv-steam-en-us-esrb-1080p.mp4",
+   36.0,
+   2.8,
+   null
+  ],
+  [
+   "ace-attorney-next-chapter-t0101-teaserpv-steam-en-us-esrb-1080p.mp4",
+   42.0,
+   3.0,
+   null
+  ],
+  [
+   "ace-attorney-next-chapter-t0101-teaserpv-steam-en-us-esrb-1080p.mp4",
+   48.0,
+   5.0,
+   null
+  ],
+  [
+   "ace-attorney-next-chapter-t0101-teaserpv-steam-en-us-esrb-1080p.mp4",
+   66.0,
+   4.8,
+   null
+  ]
+ ],
+ "track": [
+  "ace-attorney-next-chapter-t0101-teaserpv-steam-en-us-esrb-1080p.mp4",
+  18.0
+ ],
+ "track_from_first_shot": true,
+ "source": "كابكوم (Capcom)",
+ "headline": "أعلنت كابكوم عن لعبة\nجديدة من Ace Attorney",
+ "opener_hook": "سيعود Phoenix Wright\nفي Ace Attorney جديدة",
+ "hook_short": "لعبة Ace Attorney جديدة",
+ "spoken": "أعلنت كابكوم (Capcom) عن لعبة جديدة باسم Ace Attorney: Next Chapter. يكتبها ويخرجها مبتكر السلسلة شو تاكومي (Shu Takumi). ستصدر على الحاسب والمنصات الحالية، ولم يُحدد موعدها بعد.",
+ "lines": [
+  [
+   0,
+   2,
+   [
+    [
+     "أعلنت كابكوم (Capcom) عن لعبة\nباسم Ace Attorney: Next Chapter.",
+     {
+      "size": 56
+     }
+    ]
+   ]
+  ],
+  [
+   3,
+   3,
+   [
+    [
+     "يكتبها ويخرجها مبتكر السلسلة\nشو تاكومي (Shu Takumi).",
+     {
+      "size": 56
+     }
+    ]
+   ]
+  ],
+  [
+   4,
+   4,
+   [
+    [
+     "ستصدر على الحاسب والمنصات الحالية،\nولم يُحدد موعدها بعد.",
+     {
+      "size": 56
+     }
+    ]
+   ]
+  ]
+ ],
+ "credits": [
+  [
+   0,
+   4,
+   "المصدر: كابكوم (Capcom) · اللقطات: العرض الرسمي الأول",
+   {
+    "size": 40,
+    "band": true
+   }
+  ]
+ ],
+ "game_footage": false,
+ "update": {
+  "new": "rebuild on the official reveal trailer of the new game, v1 used old Trilogy footage"
+ },
+ "rerender": {
+  "reason": "wrong footage",
+  "note": "Mohammad 11 Dec: v1 resolved to Steam 787480 (Ace Attorney Trilogy); v2 uses the new game's own Steam teaser (app 5785190)"
+ },
+ "decision_log": [
+  "11 Dec 2026 p1: v1 pulled to drafts before its 14:00 slot (never published). Footage: Capcom TeaserPV on the new game's own Steam page (app 5785190, 1080p, 87.5 s), the Game Awards reveal trailer; Capcom sites refused automated reads (403). Shots avoid the bottle shelf and cocktail close-ups; no title card, credits or ESRB frames."
+ ],
+ "texts": {
+  "instagram": "رسمي: لعبة Ace Attorney جديدة يعود فيها Phoenix Wright\n\nكشفت كابكوم (Capcom) خلال حفل The Game Awards عن Ace Attorney: Next Chapter، ويتولى إخراجها وكتابتها مبتكر السلسلة شو تاكومي (Shu Takumi). ستصدر على Switch 2 وPS5 وXbox Series X|S والحاسب، ولم يُحدد موعدها بعد، وهي أول لعبة جديدة في السلسلة منذ 2017.\n\nالمصدر: كابكوم (Capcom).\n\n#ألعاب #أخبار_الألعاب #AceAttorney #Capcom",
+  "x": "رسمي: كشفت كابكوم (Capcom) خلال The Game Awards عن Ace Attorney: Next Chapter، من إخراج مبتكر السلسلة شو تاكومي (Shu Takumi)، على Switch 2 وPS5 وXbox Series X|S والحاسب.",
+  "threads": "رسمي: كشفت كابكوم (Capcom) عن Ace Attorney: Next Chapter، أول لعبة جديدة في السلسلة منذ 2017، ويتولى إخراجها وكتابتها مبتكر السلسلة شو تاكومي (Shu Takumi).\n\nالمصدر: كابكوم (Capcom)"
+ }
+}

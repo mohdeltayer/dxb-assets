@@ -193,6 +193,7 @@ Status: **Approved** (Mohammad, in the glossary or on a card) · **In use** (con
 | Kazuhisa Wada | كازوهيسا وادا | المنتج الإبداعي والمخرج الرئيسي في بي ستوديو (P-Studio) | In use (Production 2, Persona 6 interview Reel, 21 Nov 2026; moved from publishers to People 1 Dec 2026, people plate fix) |
 | Kazunori Yamauchi | كازونوري ياماوتشي | منتج سلسلة Gran Turismo | In use 29 Nov 2026 (GT7 Spec IV part 2 Reel: «منتج سلسلة Gran Turismo كازونوري ياماوتشي (Kazunori Yamauchi)») |
 | Hideo Kojima | هيديو كوجيما | المنتج التنفيذي / مبتكر | In use |
+| Shu Takumi | شو تاكومي | مبتكر سلسلة Ace Attorney، المخرج والكاتب | In use (11 Dec 2026) |
 | Shigeru Miyamoto | شيغيرو مياموتو | مبتكر Mario وZelda | In use |
 | Eiji Aonuma | إيجي أونوما | المنتج | In use |
 | Yasunori Mitsuda | ياسونوري ميتسودا | ملحن Chrono Trigger، رئيس بروسيون ستوديو (Procyon Studio) | Proposed 13 Nov 2026 (mitsuda-dragon-quest blog Reel) |
