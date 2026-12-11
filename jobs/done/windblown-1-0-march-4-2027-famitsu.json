@@ -18,72 +18,96 @@
    "start": 0,
    "seconds": 120,
    "trailer_id": "2067920"
+  },
+  {
+   "file": "dead-cells-dead-cells-accolade-trailer.mp4",
+   "steam": 588650,
+   "trailer": "Dead Cells - Accolade Trailer",
+   "start": 0,
+   "seconds": 90,
+   "trailer_id": "588650",
+   "game": "Dead Cells"
   }
  ],
  "shots": [
   [
-   "windblown-1-0-march-4-2027-famitsu-trailer.mp4",
-   "auto",
-   3.8,
-   null
+   "dead-cells-dead-cells-accolade-trailer.mp4",
+   26.43,
+   3.27,
+   [
+    [
+     0.0,
+     1.0
+    ]
+   ]
+  ],
+  [
+   "dead-cells-dead-cells-accolade-trailer.mp4",
+   14.1,
+   2.2,
+   [
+    [
+     0.0,
+     0.567
+    ]
+   ]
   ],
   [
    "windblown-1-0-march-4-2027-famitsu-trailer.mp4",
-   "auto",
+   29.0,
+   2.15,
+   [
+    [
+     0.0,
+     0.51
+    ]
+   ]
+  ],
+  [
+   "windblown-1-0-march-4-2027-famitsu-trailer.mp4",
+   0.0,
    2.2,
    null
   ],
   [
    "windblown-1-0-march-4-2027-famitsu-trailer.mp4",
-   "auto",
+   0.0,
    2.2,
    null
   ],
   [
    "windblown-1-0-march-4-2027-famitsu-trailer.mp4",
-   "auto",
+   0.0,
    2.2,
    null
   ],
   [
    "windblown-1-0-march-4-2027-famitsu-trailer.mp4",
-   "auto",
+   0.0,
    2.2,
    null
   ],
   [
    "windblown-1-0-march-4-2027-famitsu-trailer.mp4",
-   "auto",
-   2.2,
-   null
-  ],
-  [
-   "windblown-1-0-march-4-2027-famitsu-trailer.mp4",
-   "auto",
-   2.2,
-   null
-  ],
-  [
-   "windblown-1-0-march-4-2027-famitsu-trailer.mp4",
-   "auto",
+   0.0,
    2.53,
    null
   ],
   [
    "windblown-1-0-march-4-2027-famitsu-trailer.mp4",
-   "auto",
+   0.0,
    2.53,
    null
   ],
   [
    "windblown-1-0-march-4-2027-famitsu-trailer.mp4",
-   "auto",
+   0.0,
    2.39,
    null
   ],
   [
    "windblown-1-0-march-4-2027-famitsu-trailer.mp4",
-   "auto",
+   0.0,
    2.39,
    null
   ]
@@ -154,7 +178,7 @@
   [
    0,
    10,
-   "المصدر: Motion Twin،\nولقطات من Motion Twin",
+   "المصدر: Motion Twin، ولقطات من Motion Twin و Dead Cells",
    {
     "size": 40,
     "band": true
@@ -178,7 +202,7 @@
  "source": "Motion Twin، ولقطات من Motion Twin",
  "date": "11 Dec 2026",
  "theme": "playful",
- "style": null,
+ "style": "lines",
  "template": "trailer",
  "skin": "house",
  "cut": false,
@@ -218,5 +242,46 @@
  ],
  "platforms": [
   "PC"
- ]
+ ],
+ "shots_auto": [
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10
+ ],
+ "opener": {
+  "auto": true
+ },
+ "layout": "showcase",
+ "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+ "showcase_bg": "flat",
+ "showcase_rows": 3,
+ "showcase_fit": "full",
+ "story_blocks": true,
+ "head_size": 76,
+ "jingle": "launch",
+ "sound": "launch",
+ "freshness": {
+  "assets": [
+   {
+    "file": "windblown-1-0-march-4-2027-famitsu-trailer.mp4",
+    "kind": "video",
+    "date": "2025-06-24",
+    "how": "steam upload stamp"
+   },
+   {
+    "file": "dead-cells-dead-cells-accolade-trailer.mp4",
+    "kind": "video",
+    "date": "2025-06-22",
+    "how": "steam upload stamp"
+   }
+  ],
+  "latest_release": "2025-03-07",
+  "actions": [],
+  "secs": 0.5
+ }
 }
