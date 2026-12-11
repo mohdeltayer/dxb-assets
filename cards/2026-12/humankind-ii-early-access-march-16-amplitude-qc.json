@@ -24,8 +24,12 @@
    "detail": "credit row opened on 'Amplitude St': «المصدر:» put in front"
   },
   {
+   "stage": "opener",
+   "detail": "NameError: name 'W' is not defined"
+  },
+  {
    "stage": "fill",
-   "detail": "ValueError: an empty band in the finished Reel (no empty band at any second, Mohammad 8 Nov 2026): 6.54 s: 172 px of empty band from y 560. Keep the headline in the top band and a line in the bottom band at every second (showcase layout), or fill the frame cropped to the subject."
+   "detail": "ValueError: an empty band in the finished Reel (no empty band at any second, Mohammad 8 Nov 2026): 0.05 s: 736 px of empty band from y 560; 6.54 s: 172 px of empty band from y 560. Keep the headline in the top band and a line in the bottom band at every second (showcase layout), or fill the frame cropped to the subject."
   }
  ],
  "ladder": [
@@ -60,84 +64,19 @@
    "why": "audio split not applied (music stem not clean (leftover 12.8% > 5.0%)) on a trailer track under 5 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or "
   }
  ],
- "job_to_pass_min": 17.5,
- "at": "2026-12-11T01:31:19Z",
+ "job_to_pass_min": 6.6,
+ "at": "2026-12-11T01:49:38Z",
  "findings": [],
  "notes": [
-  "first frame: shot 0 humankind-ii-early-access-march-16-amplitude-deep-dive-esrb-en.mp4 starts at 0.0 s, the video at 2.00 s; its first 2.00 s are lost",
-  "first frame: shot 1 humankind-ii-early-access-march-16-amplitude-deep-dive-esrb-en.mp4 starts at 0.0 s, the video at 2.00 s; its first 2.00 s are lost",
-  "first frame: shot 2 humankind-ii-early-access-march-16-amplitude-deep-dive-esrb-en.mp4 starts at 0.0 s, the video at 2.00 s; its first 2.00 s are lost",
-  "first frame: shot 3 humankind-ii-early-access-march-16-amplitude-deep-dive-esrb-en.mp4 starts at 0.0 s, the video at 2.00 s; its first 2.00 s are lost",
-  "first frame: shot 4 humankind-ii-early-access-march-16-amplitude-deep-dive-esrb-en.mp4 starts at 0.0 s, the video at 2.00 s; its first 2.00 s are lost",
   "length 26.2 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
   "pace: nothing changes for 4.5 s at 0.0, 4.1 s at 8.8, 6.1 s at 20.1 (change every 4 s)",
-  "render_job: audio split: not applied, audio as rendered; reason music stem not clean (leftover 12.8% > 5.0%); music_pct 11.6; leak_pct 12.8; cache {'hit': 0, 'miss': 6}; separate_secs 8.2; secs 11.5",
+  "render_job: audio split: not applied, audio as rendered; reason music stem not clean (leftover 12.8% > 5.0%); music_pct 11.6; leak_pct 12.8; cache {'hit': 6, 'miss': 0}; separate_secs 3.5; secs 4.7",
   "render_job: audio split fallback: our bed (audio split not applied (music stem not clean (leftover 12.8% > 5.0%)) on a trailer track under 5 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or our bed.); bed:launch",
-  "render_job: lifeless: {\"score\": 25.9, \"still_share\": 0.165, \"longest_still\": 1.9, \"cuts_per_10s\": 0.74, \"held_under_text\": 0.0, \"secs\": 27.2, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+  "render_job: lifeless: {\"score\": 26.5, \"still_share\": 0.13, \"longest_still\": 1.9, \"cuts_per_10s\": 0.38, \"held_under_text\": 0.0, \"secs\": 26.2, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
  ],
- "autofixed": [
-  {
-   "where": "shot 0",
-   "rule": "auto_shots",
-   "what": "humankind-ii-early-access-march-16-amplitude-deep-dive-esrb-en.mp4 at 80.71 s for 3.8 s, focus 0.0"
-  },
-  {
-   "where": "shot 1",
-   "rule": "auto_shots",
-   "what": "humankind-ii-early-access-march-16-amplitude-deep-dive-esrb-en.mp4 at 84.51 s for 2.8 s, focus 0.0"
-  },
-  {
-   "where": "shot 2",
-   "rule": "auto_shots",
-   "what": "humankind-ii-early-access-march-16-amplitude-deep-dive-esrb-en.mp4 at 36.13 s for 2.8 s, focus 0.0"
-  },
-  {
-   "where": "shot 3",
-   "rule": "auto_shots",
-   "what": "humankind-ii-early-access-march-16-amplitude-deep-dive-esrb-en.mp4 at 15.03 s for 2.7 s, focus 0.07"
-  },
-  {
-   "where": "shot 4",
-   "rule": "auto_shots",
-   "what": "humankind-ii-early-access-march-16-amplitude-launch-esrb.mp4 at 107.36 s for 2.7 s, focus 0.275 (nothing free in humankind-ii-early-access-march-16-amplitude-deep-dive-esrb-en.mp4)"
-  },
-  {
-   "where": "shot 1",
-   "rule": "subject_drift",
-   "what": "trimmed to 1.69 s, its longest safe length before the subject leaves the 9:16 window",
-   "before": [
-    "humankind-ii-early-access-march-16-amplitude-deep-dive-esrb-en.mp4",
-    84.51,
-    2.78,
-    [
-     [
-      0.0,
-      0.0
-     ]
-    ]
-   ],
-   "after": [
-    "humankind-ii-early-access-march-16-amplitude-deep-dive-esrb-en.mp4",
-    84.51,
-    1.69,
-    [
-     [
-      0.0,
-      0.0
-     ]
-    ]
-   ]
-  },
-  {
-   "where": "shot 0",
-   "rule": "fill",
-   "what": "lengthened 3.80 to 4.89 s to keep the time shot 1 gave up",
-   "before": 3.8,
-   "after": 4.89
-  }
- ],
- "job_sha": "2a5527c2c543e3fa8b67279dd0a7d838e6e7f0e7",
- "dispatches": 2,
+ "autofixed": [],
+ "job_sha": "12dcba77a79790a0f164801ca9a9c2cf36b6aa23",
+ "dispatches": 3,
  "source_summary": {
   "min_height": 1080,
   "max_zoom": 2.72,
@@ -152,274 +91,16 @@
  ],
  "person_shown": "n/a",
  "sound": "bed:launch (trailer sound refused: music stem not clean (leftover 12.8% > 5.0%))",
- "shot_read": {
-  "secs": 80.0,
-  "files": {
-   "humankind-ii-early-access-march-16-amplitude-deep-dive-esrb-en.mp4": {
-    "secs": 51.2,
-    "cached": false,
-    "stages": {
-     "decode": 21.9,
-     "autofocus": 34.4,
-     "ocr": 41.5,
-     "smear": 51.1,
-     "scenes": 51.2
-    },
-    "incomplete": null
-   },
-   "humankind-ii-early-access-march-16-amplitude-launch-esrb.mp4": {
-    "secs": 28.4,
-    "cached": false,
-    "stages": {
-     "decode": 11.6,
-     "autofocus": 25.4,
-     "ocr": 25.4,
-     "smear": 28.1,
-     "scenes": 28.4
-    },
-    "incomplete": null
-   }
-  }
- },
+ "shot_read": null,
  "job_path": "jobs/done/humankind-ii-early-access-march-16-amplitude.json",
  "stage_minutes": {
-  "queue": 7.42,
+  "queue": 0.03,
   "setup": 0.17,
-  "fetch": 2.35,
-  "shots": 1.31,
-  "checks": 2.57,
-  "render": 2.46,
-  "after": 0.66,
-  "upload": 0.08,
-  "job": 9.37
- },
- "job_after_autofix": {
-  "name": "humankind-ii-early-access-march-16-amplitude",
-  "story": "2026-12-11-humankind-ii-early-access-march-16-amplitude",
-  "footage_source": "steam:1124300",
-  "kind_news": "date",
-  "story_class": "trailer",
-  "story_class_why": "kind date",
-  "skin_why": "genre strategy: its kit is not built yet (skins.KITS scifi, fantasy)",
-  "built_by": "server-slip",
-  "render_lane": "server",
-  "out": "cards/2026-12/humankind-ii-early-access-march-16-amplitude-reel-v1.mp4",
-  "split_fallback": "ladder",
-  "footage": [
-   {
-    "file": "humankind-ii-early-access-march-16-amplitude-deep-dive-esrb-en.mp4",
-    "steam": 1124300,
-    "trailer": "Deep Dive ESRB EN",
-    "start": 0,
-    "seconds": 120,
-    "trailer_id": "1124300"
-   },
-   {
-    "file": "humankind-ii-early-access-march-16-amplitude-launch-esrb.mp4",
-    "steam": 1124300,
-    "trailer": "Launch ESRB",
-    "start": 0,
-    "seconds": 120,
-    "trailer_id": "1124300"
-   },
-   {
-    "file": "humankind-ii-early-access-march-16-amplitude-lucy-esrb-2-0.mp4",
-    "steam": 1124300,
-    "trailer": "Lucy ESRB 2.0",
-    "start": 0,
-    "seconds": 120,
-    "trailer_id": "1124300"
-   }
-  ],
-  "shots": [
-   [
-    "humankind-ii-early-access-march-16-amplitude-deep-dive-esrb-en.mp4",
-    80.71,
-    4.89,
-    [
-     [
-      0.0,
-      0.0
-     ]
-    ]
-   ],
-   [
-    "humankind-ii-early-access-march-16-amplitude-deep-dive-esrb-en.mp4",
-    84.51,
-    1.69,
-    [
-     [
-      0.0,
-      0.0
-     ]
-    ]
-   ],
-   [
-    "humankind-ii-early-access-march-16-amplitude-deep-dive-esrb-en.mp4",
-    36.13,
-    2.78,
-    [
-     [
-      0.0,
-      0.0
-     ]
-    ]
-   ],
-   [
-    "humankind-ii-early-access-march-16-amplitude-deep-dive-esrb-en.mp4",
-    15.03,
-    2.67,
-    [
-     [
-      0.0,
-      0.07
-     ]
-    ]
-   ],
-   [
-    "humankind-ii-early-access-march-16-amplitude-launch-esrb.mp4",
-    107.36,
-    2.67,
-    [
-     [
-      0.0,
-      0.275
-     ]
-    ]
-   ]
-  ],
-  "lines": [
-   [
-    1,
-    2,
-    [
-     [
-      "وتستكمل اللعبة سلسلة بناء\nالحضارات، وتبرز العرض الجديد",
-      {
-       "size": 54
-      }
-     ]
-    ]
-   ],
-   [
-    3,
-    4,
-    [
-     [
-      "دور الأنهار والبحار والطبيعة\nفي تشكيل مسار كل حضارة",
-      {
-       "size": 54
-      }
-     ]
-    ]
-   ]
-  ],
-  "credits": [
-   [
-    0,
-    4,
-    "المصدر: Amplitude Studios · اللقطات: Amplitude Studios",
-    {
-     "size": 34,
-     "band": true
-    }
-   ]
-  ],
-  "spoken": "أعلنت Amplitude Studios خلال حفل The Game Awards أن لعبة الاستراتيجية التاريخية HUMANKIND II ستبدأ مرحلة الوصول المبكر في 16 مارس 2027 على الحاسب عبر Steam. وتستكمل اللعبة سلسلة بناء الحضارات، وتبرز العرض الجديد دور الأنهار والبحار والطبيعة في تشكيل مسار كل حضارة.",
-  "headline": "موعد الوصول المبكر\nلـ HUMANKIND II",
-  "label": "رسمي",
-  "game": "HUMANKIND II",
-  "game_short": "HUMANKIND II",
-  "game_key": "humankind ii",
-  "genre": [
-   "strategy"
-  ],
-  "texts": {
-   "instagram": "رسمي: وصول HUMANKIND II المبكر في 16 مارس 2027\n\nأعلنت Amplitude Studios خلال حفل The Game Awards أن اللعبة ستبدأ مرحلة الوصول المبكر على الحاسب عبر Steam في 16 مارس 2027. ويبرز العرض الجديد دور الأنهار والبحار والطبيعة في تشكيل الحضارات.\n\nاللقطات من لعبة HUMANKIND الأولى.\n\nالمصدر: Amplitude Studios.\n\n#ألعاب #أخبار_الألعاب #HUMANKIND #Amplitude",
-   "x": "رسمي: ستبدأ لعبة الاستراتيجية HUMANKIND II مرحلة الوصول المبكر في 16 مارس 2027 على الحاسب عبر Steam، بحسب Amplitude Studios.",
-   "threads": "رسمي: ستبدأ HUMANKIND II مرحلة الوصول المبكر في 16 مارس 2027 على الحاسب عبر Steam.\n\nأعلنت ذلك Amplitude Studios خلال The Game Awards.\n\nالمصدر: Amplitude Studios"
-  },
-  "source": "Amplitude Studios، ولقطات من Amplitude Studios",
-  "date": "11 Dec 2026",
-  "theme": "emerald",
-  "style": "lines",
-  "template": "trailer",
-  "skin": "house",
-  "cut": false,
-  "track": [
-   "humankind-ii-early-access-march-16-amplitude-deep-dive-esrb-en.mp4",
-   80.71
-  ],
-  "track_from_first_shot": true,
-  "angle": {
-   "why_now": "Announced at the TGA Opening Act on 11 Dec 2026.",
-   "what_it_means_here": "The sequel to the Amplitude civilization strategy game gets a date."
-  },
-  "decision_log": {
-   "source": "server slip build (adv-20261117-server-news-line-editor-model Phase 1)",
-   "template": "trailer: kind date",
-   "skin": "house: genre strategy: its kit is not built yet (skins.KITS scifi, fantasy)",
-   "footage": "humankind-ii-early-access-march-16-amplitude-deep-dive-esrb-en.mp4 from the resolver (steam:1124300)",
-   "shots": "server-picked clean stretches in source order (autoshots)",
-   "music": "the trailer's own sound from the first shot (sound ladder: split, music only, franchise theme, our bed)"
-  },
-  "reel_check": {
-   "source read and first report noted": "yes: Game*Spark, 11 Dec 2026: Amplitude Studios announced HUMANKIND II early access for 16 Mar 2027 on Steam at The Game Awards Opening Act (page read in full) (http://www.gamespark.jp/article/2026/12/11/175939.html); first report: Amplitude Studios at The Game Awards Opening Act, 11 Dec 2026 (Game*Spark 00:48Z)",
-   "not already posted (ledger find)": "yes: ledger.py find recorded in the story file at build",
-   "angle before lines": "yes: angle in the slip",
-   "one spoken paragraph, lines cut from it in order": "yes: slip.beats() keeps every word in order; the text check confirms it",
-   "names match names-ar": "yes: slip.name_flags() run; flags listed on the result for the editor",
-   "release verbs and house rules": "yes: slip.problems() (Arabic first, no em dash, Western digits, hashtags only on Instagram)",
-   "footage first, official": "yes: steam 1124300 from the resolver, decode clean",
-   "credit on every clip": "yes: one credit over every shot",
-   "sound": "yes: trailer sound from the first shot, split per shot on the server",
-   "picture matches the lines": "n/a: shots are picked by the server; the editor reviews the look frames at the ticket"
-  },
-  "opener_hook": "HUMANKIND II يبدأ\nوصوله المبكر 16 مارس",
-  "hook_short": "HUMANKIND II في 16 مارس",
-  "game_aliases": [
-   "HUMANKIND",
-   "HUMANKIND II"
-  ],
-  "platforms": [
-   "PC"
-  ],
-  "opener": {
-   "auto": true
-  },
-  "layout": "showcase",
-  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
-  "showcase_bg": "flat",
-  "showcase_rows": 3,
-  "showcase_fit": "full",
-  "story_blocks": true,
-  "head_size": 76,
-  "jingle": "launch",
-  "sound": "launch",
-  "freshness": {
-   "assets": [
-    {
-     "file": "humankind-ii-early-access-march-16-amplitude-deep-dive-esrb-en.mp4",
-     "kind": "video",
-     "date": "2025-06-22",
-     "how": "steam upload stamp"
-    },
-    {
-     "file": "humankind-ii-early-access-march-16-amplitude-launch-esrb.mp4",
-     "kind": "video",
-     "date": "2025-06-22",
-     "how": "steam upload stamp"
-    },
-    {
-     "file": "humankind-ii-early-access-march-16-amplitude-lucy-esrb-2-0.mp4",
-     "kind": "video",
-     "date": "2025-06-22",
-     "how": "steam upload stamp"
-    }
-   ],
-   "latest_release": "2021-08-17",
-   "actions": [],
-   "secs": 0.5
-  }
+  "fetch": 0.5,
+  "shots": 0.29,
+  "checks": 1.7,
+  "render": 2.65,
+  "after": 0.65,
+  "job": 5.8
  }
 }
