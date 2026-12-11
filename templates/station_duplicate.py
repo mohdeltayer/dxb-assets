@@ -35,6 +35,11 @@ CASES = [
      'why': 'Cyberpunk, another fact (a Netflix series)'},
     {'story': '2026-12-10-ea-savvy-merger-ft-4gamer', 'expect': 'pass', 'why': 'EA business news; held on 10 Dec as overlap'},
     {'story': '2026-12-11-tga-2026-game-of-the-year-gta-vi', 'expect': 'pass', 'why': 'GTA VI, Game of the Year'},
+    {'story': '2026-12-08-warhammer-40000-rogue-trader-processional-of-the-damned-final-dlc-steam', 'expect': 'stop',
+     'at': '2026-12-09T14:52:00Z',
+     'why': 'named by Mohammad (12 Dec) as the fourth false duplicate of 10 Dec; on replay it is the same game AND the '
+            'same fact as 2026-12-08-rogue-trader-processional-of-the-damned-out-now-owlcat (posted 8 Dec 17:35Z): '
+            'the fourth and last story DLC, Processional of the Damned, out now; a correct hold'},
     {'story': '2026-12-09-stranger-than-heaven-final-story-trailer-dec-17-show-sega', 'expect': 'stop',
      'at': '2026-12-09T09:00:00Z',
      'why': 'control: gated after the special-show post of the same 17 Dec show (07:58Z); at its own first sighting '

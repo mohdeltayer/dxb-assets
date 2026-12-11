@@ -4528,8 +4528,8 @@ on; nothing goes back to the start, and a station reads its limits from the stor
 `templates/stations.py` (story file "stations", dashboard field "stations"). Each station is off in ops/cadence.json
 "stations" until its replay passes (`python3 ops/replay/run.py <station>` on ops/replay-set.json: it fixes its cases
 and no earlier case comes back), switched on a few hours apart (assets, text fit, duplicate tonight; date, sound
-Saturday), one fyi card each. Daily count by cause against the 10 Dec baseline (21 dropped, 3 held: old 8, wrong
-asset 5, text fit 4, duplicate 4): `python3 templates/stations.py count <day> --write`, on the dashboard and in the
+Saturday), one fyi card each. Daily count by cause against the 10 Dec baseline (16 stopped in the records, 13 dropped and 3 held:
+old 2, wrong asset 7, text fit 0, duplicate 2, other 5; Mohammad, 12 Dec 2026): `python3 templates/stations.py count <day> --write`, on the dashboard and in the
 morning digest. Additive: no existing check is removed or weakened; the four hard stops are unchanged.
 
 Station B, assets (Mohammad, 11 Dec 2026, B1 to B8; `templates/station_assets.py`, run by render_job before any fetch,

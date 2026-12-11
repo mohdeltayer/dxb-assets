@@ -898,12 +898,41 @@ def fit_credits(job):
     return bool(what), what, False
 
 
+
+def fit_words(job):
+    """The house word list (templates/wordlist.py, rows of arabic/house-glossary.md; Mohammad, 12 Dec 2026): refused
+    forms rewritten to the glossary's form in the headline, hooks, lines, spoken paragraph and post texts; a term with
+    no glossary row is reported, not rewritten. Returns (changed, [what], fallback)."""
+    import wordlist as WL
+    whats, flagged = [], []
+    def fix(t, state):
+        n, w = WL.apply(t, state)
+        whats.extend(w)
+        flagged.extend(WL.flags(n))
+        return n
+    for k in ('headline', 'opener_hook', 'hook', 'hook_short', 'spoken'):
+        if isinstance(job.get(k), str):
+            job[k] = fix(job[k], {})
+    if isinstance(job.get('opener'), dict) and isinstance(job['opener'].get('hook'), str):
+        job['opener']['hook'] = fix(job['opener']['hook'], {})
+    st = {}
+    for grp in job.get('lines') or []:
+        for t in (grp[2] if len(grp) > 2 and isinstance(grp[2], list) else []):
+            if isinstance(t, list) and t and isinstance(t[0], str):
+                t[0] = fix(t[0], st)
+    for k, v in list((job.get('texts') or {}).items()):
+        if isinstance(v, str):
+            job['texts'][k] = fix(v, {})
+    if flagged:
+        whats.append('word list, no glossary row: ' + '; '.join(dict.fromkeys(flagged)))
+    return bool(whats), list(dict.fromkeys(whats)), False
+
 def fit_job(job, stamp=True):
     """Station C on a job, in place. Returns the record entry {result, what}. Never raises, never empties a line."""
     try:
         before = copy.deepcopy(job)
         whats, fb = [], False
-        for fn in (fit_lines, fit_hook, fit_credits):
+        for fn in (fit_words, fit_lines, fit_hook, fit_credits):
             ch, w, f = fn(job)
             whats += w
             fb = fb or f
@@ -950,6 +979,8 @@ def fit_slip(slip):
     headline paragraph whose line opens on a Latin word (C2: «لعبة» before the game's name, never a word moved out of
     the middle). Returns (slip, [what])."""
     s, what = copy.deepcopy(slip), []
+    _, w, _ = fit_words(s)                    # the house word list first (12 Dec 2026)
+    what += w
     names = [n for n in (s.get('game'), s.get('game_short')) if isinstance(n, str) and n]
     for field in ('headline', 'spoken'):
         t = s.get(field)
@@ -1043,6 +1074,18 @@ def replay_case(case, job, story):
                 'expect_met': (not bad) if rs else None,
                 'what': f'covered by ops/replay/textfit-fixture.json: {len(rs) - len(bad)} of {len(rs)} met'
                         + (f'; not met: {bad}' if bad else '')}
+    if case.get('kind') == 'wordlist':                # a word-list case: the refused form gone, the glossary form in
+        j = copy.deepcopy(case['input'])
+        rec = fit_job(j, stamp=False)
+        flat = ' | '.join([t.replace('\n', ' ') for t, _ in _job_lines(j)] + [j.get(k) or '' for k in
+                          ('headline', 'opener_hook', 'spoken')] + list((j.get('texts') or {}).values()))
+        bad = [x for x in case.get('not_substrings') or [] if x in flat]
+        miss = [x for x in case.get('must_substrings') or [] if x not in flat]
+        flagged = 'no glossary row' in rec['what']
+        met = (not bad and not miss) if not case.get('expect_flag') else flagged
+        return {'result': rec['result'], 'what': rec['what'] + (f' | left: {bad}' if bad else '') +
+                (f' | missing: {miss}' if miss else ''), 'expect_met': met, 'applies': True, 'drops': False,
+                'lines': [t for t, _ in _job_lines(j)]}
     j = copy.deepcopy(job or {})
     if case.get('input'):
         j = copy.deepcopy(case['input'])

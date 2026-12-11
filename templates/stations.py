@@ -9,7 +9,8 @@ A1. One record per story, carried through the line. For each station: "pass", "f
     "fallback: why", with the time (UTC ISO). Written to the story file under "stations" and shown on the
     dashboard row (collection "stories", field "stations", the one-line form from `line()`).
 A4. Daily count by cause: stories stopped that Dubai day, by station and by reason, against the 10 Dec baseline
-    (21 dropped, 3 held: old 8, wrong asset 5, text fit 4, duplicate 4). Written to newsroom/stopcount/<date>.json;
+    (16 stopped in the records: 13 dropped, 3 held; old 2, wrong asset 7, text fit 0, duplicate 2,
+    other 5; Mohammad, 12 Dec 2026, replacing the project doc's 24). Written to newsroom/stopcount/<date>.json;
     the dashboard row "stopcount-<date>" and the morning digest read it.
 
 Switches: ops/cadence.json "stations": {"assets": false, ...}. A station is off until its replay passes
@@ -44,9 +45,11 @@ REASONS = ('old', 'overlap', 'unverified', 'language', 'credit', 'cover', 'foota
 REASON_STATION = {'old': 'date', 'overlap': 'duplicate', 'footage': 'assets', 'cover': 'assets',
                   'credit': 'text_fit', 'language': 'text_fit', 'render': 'render', 'unverified': 'source',
                   'detail': 'editor', 'hold': 'editor', 'other': 'other'}
-# 10 Dec 2026, the baseline the order names: 21 dropped, 3 held; by cause
-BASELINE = {'date': '2026-12-10', 'dropped': 21, 'held': 3, 'stopped': 24,
-            'by_cause': {'old': 8, 'wrong asset': 5, 'text fit': 4, 'duplicate': 4}}
+# 10 Dec 2026, the baseline: the 16 stopped stories in our records (Mohammad, 12 Dec 2026)
+BASELINE = {'date': '2026-12-10', 'dropped': 13, 'held': 3, 'stopped': 16,
+            'by_cause': {'old': 2, 'wrong asset': 7, 'text fit': 0, 'duplicate': 2},
+            'note': 'the 16 stopped stories of 10 Dec in our records (Mohammad, 12 Dec 2026: use 16, not the 24 of the '
+                    'project doc); other 5 (render 3, unverified 2)'}
 # the order's causes, mapped onto the reason codes so a day compares with the baseline
 CAUSE_OF = {'old': 'old', 'footage': 'wrong asset', 'cover': 'wrong asset', 'credit': 'text fit',
             'language': 'text fit', 'overlap': 'duplicate'}

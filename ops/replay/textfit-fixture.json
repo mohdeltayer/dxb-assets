@@ -3216,6 +3216,675 @@
     "opener_hook": "Tales of the Abyss\nتعود بنسخة جديدة كاملة",
     "hook_short": "Tales of the Abyss تعود في 2027"
    }
+  },
+  {
+   "case": "wordlist: black friday 1",
+   "kind": "wordlist",
+   "why": "word list (Mohammad, 12 Dec 2026)",
+   "input": {
+    "name": "wordlist-black friday 1",
+    "template": "trailer",
+    "headline": "أعلنت سوني عن عرض جديد\nللعبة Astro Bot",
+    "game": "Astro Bot",
+    "label": "رسمي",
+    "spoken": "تبدأ تخفيضات الجمعة السوداء على متجر PlayStation اليوم.",
+    "shots": [
+     [
+      "x.mp4",
+      0,
+      4.0,
+      [
+       [
+        0,
+        0.5
+       ]
+      ]
+     ],
+     [
+      "x.mp4",
+      4,
+      6.0,
+      [
+       [
+        0,
+        0.5
+       ]
+      ]
+     ]
+    ],
+    "lines": [
+     [
+      1,
+      1,
+      [
+       [
+        "تبدأ تخفيضات الجمعة السوداء على متجر PlayStation اليوم.",
+        {
+         "size": 54
+        }
+       ]
+      ]
+     ]
+    ],
+    "texts": {
+     "instagram": "رسمي: تبدأ تخفيضات الجمعة السوداء على متجر PlayStation اليوم."
+    }
+   },
+   "not_substrings": [
+    "الجمعة السوداء"
+   ],
+   "must_substrings": [
+    "الجمعة البيضاء (White Friday)"
+   ],
+   "expect": "the refused form rewritten to the glossary form"
+  },
+  {
+   "case": "wordlist: black friday 2",
+   "kind": "wordlist",
+   "why": "word list (Mohammad, 12 Dec 2026)",
+   "input": {
+    "name": "wordlist-black friday 2",
+    "template": "trailer",
+    "headline": "أعلنت سوني عن عرض جديد\nللعبة Astro Bot",
+    "game": "Astro Bot",
+    "label": "رسمي",
+    "spoken": "تبدأ تخفيضات بلاك فرايداي على متجر Steam الليلة.",
+    "shots": [
+     [
+      "x.mp4",
+      0,
+      4.0,
+      [
+       [
+        0,
+        0.5
+       ]
+      ]
+     ],
+     [
+      "x.mp4",
+      4,
+      6.0,
+      [
+       [
+        0,
+        0.5
+       ]
+      ]
+     ]
+    ],
+    "lines": [
+     [
+      1,
+      1,
+      [
+       [
+        "تبدأ تخفيضات بلاك فرايداي على متجر Steam الليلة.",
+        {
+         "size": 54
+        }
+       ]
+      ]
+     ]
+    ],
+    "texts": {
+     "instagram": "رسمي: تبدأ تخفيضات بلاك فرايداي على متجر Steam الليلة."
+    }
+   },
+   "not_substrings": [
+    "بلاك فرايداي"
+   ],
+   "must_substrings": [
+    "الجمعة البيضاء (White Friday)"
+   ],
+   "expect": "the refused form rewritten to the glossary form"
+  },
+  {
+   "case": "wordlist: paper copy",
+   "kind": "wordlist",
+   "why": "word list (Mohammad, 12 Dec 2026)",
+   "input": {
+    "name": "wordlist-paper copy",
+    "template": "trailer",
+    "headline": "أعلنت سوني عن عرض جديد\nللعبة Astro Bot",
+    "game": "Astro Bot",
+    "label": "رسمي",
+    "spoken": "ستصدر اللعبة في نسخة ورقية بسعر 60 دولارًا.",
+    "shots": [
+     [
+      "x.mp4",
+      0,
+      4.0,
+      [
+       [
+        0,
+        0.5
+       ]
+      ]
+     ],
+     [
+      "x.mp4",
+      4,
+      6.0,
+      [
+       [
+        0,
+        0.5
+       ]
+      ]
+     ]
+    ],
+    "lines": [
+     [
+      1,
+      1,
+      [
+       [
+        "ستصدر اللعبة في نسخة ورقية بسعر 60 دولارًا.",
+        {
+         "size": 54
+        }
+       ]
+      ]
+     ]
+    ],
+    "texts": {
+     "instagram": "رسمي: ستصدر اللعبة في نسخة ورقية بسعر 60 دولارًا."
+    }
+   },
+   "not_substrings": [
+    "ورقية"
+   ],
+   "must_substrings": [
+    "نسخة مطبوعة"
+   ],
+   "expect": "the refused form rewritten to the glossary form"
+  },
+  {
+   "case": "wordlist: physical edition",
+   "kind": "wordlist",
+   "why": "word list (Mohammad, 12 Dec 2026)",
+   "input": {
+    "name": "wordlist-physical edition",
+    "template": "trailer",
+    "headline": "أعلنت سوني عن عرض جديد\nللعبة Astro Bot",
+    "game": "Astro Bot",
+    "label": "رسمي",
+    "spoken": "وصلت النسخة المادية من اللعبة إلى المتاجر.",
+    "shots": [
+     [
+      "x.mp4",
+      0,
+      4.0,
+      [
+       [
+        0,
+        0.5
+       ]
+      ]
+     ],
+     [
+      "x.mp4",
+      4,
+      6.0,
+      [
+       [
+        0,
+        0.5
+       ]
+      ]
+     ]
+    ],
+    "lines": [
+     [
+      1,
+      1,
+      [
+       [
+        "وصلت النسخة المادية من اللعبة إلى المتاجر.",
+        {
+         "size": 54
+        }
+       ]
+      ]
+     ]
+    ],
+    "texts": {
+     "instagram": "رسمي: وصلت النسخة المادية من اللعبة إلى المتاجر."
+    }
+   },
+   "not_substrings": [
+    "المادية"
+   ],
+   "must_substrings": [
+    "النسخة المطبوعة"
+   ],
+   "expect": "the refused form rewritten to the glossary form"
+  },
+  {
+   "case": "wordlist: pokemon article",
+   "kind": "wordlist",
+   "why": "word list (Mohammad, 12 Dec 2026)",
+   "input": {
+    "name": "wordlist-pokemon article",
+    "template": "trailer",
+    "headline": "أعلنت سوني عن عرض جديد\nللعبة Astro Bot",
+    "game": "Astro Bot",
+    "label": "رسمي",
+    "spoken": "تعود البوكيمون في لعبة جديدة على Switch 2.",
+    "shots": [
+     [
+      "x.mp4",
+      0,
+      4.0,
+      [
+       [
+        0,
+        0.5
+       ]
+      ]
+     ],
+     [
+      "x.mp4",
+      4,
+      6.0,
+      [
+       [
+        0,
+        0.5
+       ]
+      ]
+     ]
+    ],
+    "lines": [
+     [
+      1,
+      1,
+      [
+       [
+        "تعود البوكيمون في لعبة جديدة على Switch 2.",
+        {
+         "size": 54
+        }
+       ]
+      ]
+     ]
+    ],
+    "texts": {
+     "instagram": "رسمي: تعود البوكيمون في لعبة جديدة على Switch 2."
+    }
+   },
+   "not_substrings": [
+    "البوكيمون"
+   ],
+   "must_substrings": [
+    "Pokémon"
+   ],
+   "expect": "the refused form rewritten to the glossary form"
+  },
+  {
+   "case": "wordlist: bioware",
+   "kind": "wordlist",
+   "why": "word list (Mohammad, 12 Dec 2026)",
+   "input": {
+    "name": "wordlist-bioware",
+    "template": "trailer",
+    "headline": "أعلنت سوني عن عرض جديد\nللعبة Astro Bot",
+    "game": "Astro Bot",
+    "label": "رسمي",
+    "spoken": "أعلنت بايووير عن لعبة Mass Effect جديدة.",
+    "shots": [
+     [
+      "x.mp4",
+      0,
+      4.0,
+      [
+       [
+        0,
+        0.5
+       ]
+      ]
+     ],
+     [
+      "x.mp4",
+      4,
+      6.0,
+      [
+       [
+        0,
+        0.5
+       ]
+      ]
+     ]
+    ],
+    "lines": [
+     [
+      1,
+      1,
+      [
+       [
+        "أعلنت بايووير عن لعبة Mass Effect جديدة.",
+        {
+         "size": 54
+        }
+       ]
+      ]
+     ]
+    ],
+    "texts": {
+     "instagram": "رسمي: أعلنت بايووير عن لعبة Mass Effect جديدة."
+    }
+   },
+   "not_substrings": [
+    "بايووير"
+   ],
+   "must_substrings": [
+    "بايوير (BioWare)"
+   ],
+   "expect": "the refused form rewritten to the glossary form"
+  },
+  {
+   "case": "wordlist: ancestors",
+   "kind": "wordlist",
+   "why": "word list (Mohammad, 12 Dec 2026)",
+   "input": {
+    "name": "wordlist-ancestors",
+    "template": "trailer",
+    "headline": "أعلنت سوني عن عرض جديد\nللعبة Astro Bot",
+    "game": "Astro Bot",
+    "label": "رسمي",
+    "spoken": "تروي اللعبة قصة أسلافنا في العصر الحجري.",
+    "shots": [
+     [
+      "x.mp4",
+      0,
+      4.0,
+      [
+       [
+        0,
+        0.5
+       ]
+      ]
+     ],
+     [
+      "x.mp4",
+      4,
+      6.0,
+      [
+       [
+        0,
+        0.5
+       ]
+      ]
+     ]
+    ],
+    "lines": [
+     [
+      1,
+      1,
+      [
+       [
+        "تروي اللعبة قصة أسلافنا في العصر الحجري.",
+        {
+         "size": 54
+        }
+       ]
+      ]
+     ]
+    ],
+    "texts": {
+     "instagram": "رسمي: تروي اللعبة قصة أسلافنا في العصر الحجري."
+    }
+   },
+   "not_substrings": [
+    "أسلافنا"
+   ],
+   "must_substrings": [
+    "أسلاف الإنسان",
+    "حسب وصف الاستوديو"
+   ],
+   "expect": "the refused form rewritten to the glossary form"
+  },
+  {
+   "case": "wordlist: gods",
+   "kind": "wordlist",
+   "why": "word list (Mohammad, 12 Dec 2026)",
+   "input": {
+    "name": "wordlist-gods",
+    "template": "trailer",
+    "headline": "أعلنت سوني عن عرض جديد\nللعبة Astro Bot",
+    "game": "Astro Bot",
+    "label": "رسمي",
+    "spoken": "يواجه البطل آلهة الإغريق في الجزء الجديد.",
+    "shots": [
+     [
+      "x.mp4",
+      0,
+      4.0,
+      [
+       [
+        0,
+        0.5
+       ]
+      ]
+     ],
+     [
+      "x.mp4",
+      4,
+      6.0,
+      [
+       [
+        0,
+        0.5
+       ]
+      ]
+     ]
+    ],
+    "lines": [
+     [
+      1,
+      1,
+      [
+       [
+        "يواجه البطل آلهة الإغريق في الجزء الجديد.",
+        {
+         "size": 54
+        }
+       ]
+      ]
+     ]
+    ],
+    "texts": {
+     "instagram": "رسمي: يواجه البطل آلهة الإغريق في الجزء الجديد."
+    }
+   },
+   "not_substrings": [],
+   "must_substrings": [],
+   "expect": "no glossary row: the station reports it",
+   "expect_flag": true
+  },
+  {
+   "case": "wordlist: bare tasil",
+   "kind": "wordlist",
+   "why": "word list (Mohammad, 12 Dec 2026)",
+   "input": {
+    "name": "wordlist-bare tasil",
+    "template": "trailer",
+    "headline": "أعلنت سوني عن عرض جديد\nللعبة Astro Bot",
+    "game": "Astro Bot",
+    "label": "رسمي",
+    "spoken": "تصل اللعبة في 20 مارس 2027 على PS5.",
+    "shots": [
+     [
+      "x.mp4",
+      0,
+      4.0,
+      [
+       [
+        0,
+        0.5
+       ]
+      ]
+     ],
+     [
+      "x.mp4",
+      4,
+      6.0,
+      [
+       [
+        0,
+        0.5
+       ]
+      ]
+     ]
+    ],
+    "lines": [
+     [
+      1,
+      1,
+      [
+       [
+        "تصل اللعبة في 20 مارس 2027 على PS5.",
+        {
+         "size": 54
+        }
+       ]
+      ]
+     ]
+    ],
+    "texts": {
+     "instagram": "رسمي: تصل اللعبة في 20 مارس 2027 على PS5."
+    }
+   },
+   "not_substrings": [
+    "تصل اللعبة في"
+   ],
+   "must_substrings": [
+    "ستصدر اللعبة في"
+   ],
+   "expect": "the refused form rewritten to the glossary form"
+  },
+  {
+   "case": "wordlist: wuxia",
+   "kind": "wordlist",
+   "why": "word list (Mohammad, 12 Dec 2026)",
+   "input": {
+    "name": "wordlist-wuxia",
+    "template": "trailer",
+    "headline": "أعلنت سوني عن عرض جديد\nللعبة Astro Bot",
+    "game": "Astro Bot",
+    "label": "رسمي",
+    "spoken": "وهي لعبة ووشيا من استوديو صيني مستقل.",
+    "shots": [
+     [
+      "x.mp4",
+      0,
+      4.0,
+      [
+       [
+        0,
+        0.5
+       ]
+      ]
+     ],
+     [
+      "x.mp4",
+      4,
+      6.0,
+      [
+       [
+        0,
+        0.5
+       ]
+      ]
+     ]
+    ],
+    "lines": [
+     [
+      1,
+      1,
+      [
+       [
+        "وهي لعبة ووشيا من استوديو صيني مستقل.",
+        {
+         "size": 54
+        }
+       ]
+      ]
+     ]
+    ],
+    "texts": {
+     "instagram": "رسمي: وهي لعبة ووشيا من استوديو صيني مستقل."
+    }
+   },
+   "not_substrings": [
+    "لعبة ووشيا"
+   ],
+   "must_substrings": [
+    "فنون القتال الصينية (Wuxia)"
+   ],
+   "expect": "the refused form rewritten to the glossary form"
+  },
+  {
+   "case": "wordlist: countdown",
+   "kind": "wordlist",
+   "why": "word list (Mohammad, 12 Dec 2026)",
+   "input": {
+    "name": "wordlist-countdown",
+    "template": "trailer",
+    "headline": "أعلنت سوني عن عرض جديد\nللعبة Astro Bot",
+    "game": "Astro Bot",
+    "label": "رسمي",
+    "spoken": "يتبقى 5 أيام على صدور Ocarina of Time.",
+    "shots": [
+     [
+      "x.mp4",
+      0,
+      4.0,
+      [
+       [
+        0,
+        0.5
+       ]
+      ]
+     ],
+     [
+      "x.mp4",
+      4,
+      6.0,
+      [
+       [
+        0,
+        0.5
+       ]
+      ]
+     ]
+    ],
+    "lines": [
+     [
+      1,
+      1,
+      [
+       [
+        "يتبقى 5 أيام على صدور Ocarina of Time.",
+        {
+         "size": 54
+        }
+       ]
+      ]
+     ]
+    ],
+    "texts": {
+     "instagram": "رسمي: يتبقى 5 أيام على صدور Ocarina of Time."
+    }
+   },
+   "not_substrings": [
+    "يتبقى"
+   ],
+   "must_substrings": [
+    "باقي 5 أيام"
+   ],
+   "expect": "the refused form rewritten to the glossary form"
   }
  ]
 }

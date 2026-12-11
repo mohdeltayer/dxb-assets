@@ -59,7 +59,7 @@ class DailyCount(unittest.TestCase):
             self.assertEqual(c['by_reason']['old'], 2)
             self.assertEqual(c['by_cause']['wrong asset'], 1)
             self.assertEqual(c['by_cause']['duplicate'], 1)
-            self.assertIn('against 10 Dec 24', c['line'])
+            self.assertIn('against 10 Dec 16', c['line'])
 
 
 if __name__ == '__main__':
