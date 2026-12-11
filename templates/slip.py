@@ -267,6 +267,14 @@ def autofix(slip):
     import copy
     import textrules as TR
     s, out = copy.deepcopy(slip), []
+    try:                                            # station C, text fit (Weekend rollout Block 1, 11 Dec 2026): off in
+        import textfit as TF                        # ops/cadence.json "stations" until its replay passes
+        if TF.enabled():
+            s2, tw = TF.fit_slip(s)
+            out += [k for k in ('headline', 'spoken', 'hook_short') if s2.get(k) != s.get(k)]
+            s = s2
+    except Exception:                               # noqa: BLE001  a station never stops a slip
+        pass
     names = [n for n in (s.get('game'), s.get('game_short'), _short(s.get('game'))) if n]
     for field in ('credit', 'headline', 'spoken', 'instagram', 'x', 'threads', 'reel_x', 'reel_threads'):
         t = s.get(field)
@@ -1211,6 +1219,15 @@ def build(slip, lane='live', resolve=True, root=ROOT, now=None):
     job = job_from(slip, foot, lane, spare=spare)
     if resolve and stills:
         job = stills_job(job, foot, stills)
+    tf_rec = None
+    try:                                            # station C, text fit, before the mechanical fixes (11 Dec 2026)
+        import textfit as TF
+        if TF.enabled():
+            tf_rec = TF.fit_job(job)
+            if tf_rec['result'] != 'pass':
+                res['flags'].append(f"text fit: {tf_rec['result']}: {tf_rec['what']}")
+    except Exception as e:                          # noqa: BLE001  a station never stops a slip
+        res['flags'].append(f'text fit station skipped: {type(e).__name__}: {e}')
     import textrules as TR
     job, fixed = TR.fix(job)                        # the same mechanical fixes the render applies (glued prefix, signs)
     if fixed:
@@ -1227,6 +1244,9 @@ def build(slip, lane='live', resolve=True, root=ROOT, now=None):
         old = json.load(open(spath, encoding='utf-8'))
         old.update({k: v for k, v in story.items() if k not in ('status',) and v not in (None, '', [])})
         story = old
+    if tf_rec:                                      # the station's record on the story file too (A1)
+        import stations as ST_
+        ST_.stamp(story, 'text_fit', tf_rec['result'], tf_rec['what'])
     json.dump(story, open(spath, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     jpath = os.path.join(jdir, name + '.json')
     json.dump(job, open(jpath, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)

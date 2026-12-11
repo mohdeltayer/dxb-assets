@@ -71,6 +71,14 @@ def text(job, font=True):
         before = json.dumps(job.get('person'), ensure_ascii=False)
         for c in PF.fix(job):
             _note('person', 'person', c, before, json.dumps(job.get('person'), ensure_ascii=False))
+    try:                                           # station C, text fit (Weekend rollout Block 1, 11 Dec 2026): off
+        import textfit as TF                       # in ops/cadence.json "stations" until its replay passes; on, it
+        if TF.enabled():                           # fits the lines, hook and credits first and marks them fitted
+            rec = TF.fit_job(job)
+            if rec['result'] != 'pass':
+                _note('text fit', 'text_fit', f"{rec['result']}: {rec['what']}")
+    except Exception as e:                         # noqa: BLE001  a station never stops a story
+        print(f'autofix: text fit station skipped ({type(e).__name__}: {e})', flush=True)
     if job.get('kind') != 'famitsu':               # drip-fed lines cut again as sentences, every template, breaking
         import linecut as LC                       # included (Mohammad, 23 Nov 2026)
         for c in LC.merge_job(job):
