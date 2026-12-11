@@ -1,10 +1,70 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-11T04:00:22Z",
- "seq": 1576,
+ "generated_at": "2026-12-11T04:05:17Z",
+ "seq": 1577,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 40396,
+   "source": "Xbox Wire",
+   "source_kind": "official",
+   "title": "Race to the Top in Forza Horizon 6: Racers Paradise, Coming January 21",
+   "url": "https://news.xbox.com/en-us/2026/12/10/forza-horizon-6-dlc-racers-paradise/",
+   "published": "2026-12-11T04:00Z",
+   "first_seen": "2026-12-11T04:05:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/FH6-Exp1Reveal_PressKit-01-01-Racers_Paradise-16x9-1-d667bd8d5abce84703aa.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/FH6-Exp1Reveal_PressKit-01-04-Machina_Tunes-16x9-1-68dc2fe24deebdbff8aa.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/FH6-Exp1Reveal_PressKit-01-02-Naha_Night-16x9-1-19ba9d3a390c12382769.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/FH6-Exp1Reveal_PressKit-01-03-Sunrise_Race-16x9-1-6b8c65b1cad8954c67df.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/FH6-Exp1Reveal_PressKit-01-07-Tokyo_Underglow-16x9-1-182cfb0a8cc3c06f3008.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/FH6-Exp1Reveal_PressKit-01-06-Discover_Okinawa-16x9-1-fa63d8be950089252fd9.jpg"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1577
+  }
+ ],
+ "recent": [
+  {
+   "id": 40369,
+   "source": "Xbox (YouTube)",
+   "source_kind": "youtube",
+   "title": "Dawnfire Announce Trailer",
+   "url": "https://www.youtube.com/watch?v=ymPpmX33zuk",
+   "published": "2026-12-11T03:43Z",
+   "first_seen": "2026-12-11T04:00:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i2.ytimg.com/vi/ymPpmX33zuk/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=ymPpmX33zuk"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1576
+  },
   {
    "id": 40368,
    "source": "Xbox (YouTube)",
@@ -26,29 +86,6 @@
    "breaking_source": true,
    "breaking_seq": 1576
   },
-  {
-   "id": 40369,
-   "source": "Xbox (YouTube)",
-   "source_kind": "youtube",
-   "title": "Dawnfire Announce Trailer",
-   "url": "https://www.youtube.com/watch?v=ymPpmX33zuk",
-   "published": "2026-12-11T03:43Z",
-   "first_seen": "2026-12-11T04:00:14Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i2.ytimg.com/vi/ymPpmX33zuk/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=ymPpmX33zuk"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1576
-  }
- ],
- "recent": [
   {
    "id": 40106,
    "source": "Xbox (YouTube)",
@@ -1182,7 +1219,7 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-11T04:00:14Z",
+  "last_poll_at": "2026-12-11T04:05:14Z",
   "sources_enabled": 112,
   "sources_ok": 111,
   "sources_failing": 1,
