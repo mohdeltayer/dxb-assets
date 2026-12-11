@@ -1,10 +1,70 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-11T02:10:17Z",
- "seq": 1562,
+ "generated_at": "2026-12-11T02:25:05Z",
+ "seq": 1563,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 39636,
+   "source": "PlayStation Blog",
+   "source_kind": "official",
+   "title": "God of War Laufey’s new Story Trailer showcases Faye’s deadly magic",
+   "url": "https://blog.playstation.com/2026/12/10/god-of-war-laufeys-new-story-trailer-showcases-fayes-deadly-magic/",
+   "published": "2026-12-11T02:22Z",
+   "first_seen": "2026-12-11T02:25:04Z",
+   "media": [
+    {
+     "type": "video",
+     "url": "https://blog.playstation.com/uploads/2026/12/81d3de5d20953bf2a8788543739e72ed634280f5.mp4"
+    },
+    {
+     "type": "video",
+     "url": "https://blog.playstation.com/uploads/2026/12/5c90afb14f265167ad4ef56baf0b2f30bd086eae.mp4"
+    },
+    {
+     "type": "image",
+     "url": "https://blog.playstation.com/content/themes/playstation-2018/images/placeholder.svg"
+    },
+    {
+     "type": "image",
+     "url": "https://blog.playstation.com/tachyon/2026/12/8ed1e78fd7259dac58ef9503ce18a69a7c604b61.jpg?fit=1024%2C1024"
+    },
+    {
+     "type": "image",
+     "url": "https://blog.playstation.com/tachyon/2026/12/8ed1e78fd7259dac58ef9503ce18a69a7c604b61.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://blog.playstation.com/tachyon/2026/12/c7b9e6d8c4ed7931e86119f8ce9d2f150f3c45ff.jpg?fit=1024%2C1024"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1563
+  }
+ ],
+ "recent": [
+  {
+   "id": 39635,
+   "source": "Xbox (YouTube)",
+   "source_kind": "youtube",
+   "title": "LUFONA: Lior's Nocturne - Reveal Trailer",
+   "url": "https://www.youtube.com/watch?v=uovCuQaV6Xo",
+   "published": "2026-12-11T01:56Z",
+   "first_seen": "2026-12-11T02:10:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i2.ytimg.com/vi/uovCuQaV6Xo/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=uovCuQaV6Xo"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1562
+  },
   {
    "id": 39634,
    "source": "Xbox (YouTube)",
@@ -26,29 +86,6 @@
    "breaking_source": true,
    "breaking_seq": 1562
   },
-  {
-   "id": 39635,
-   "source": "Xbox (YouTube)",
-   "source_kind": "youtube",
-   "title": "LUFONA: Lior's Nocturne - Reveal Trailer",
-   "url": "https://www.youtube.com/watch?v=uovCuQaV6Xo",
-   "published": "2026-12-11T01:56Z",
-   "first_seen": "2026-12-11T02:10:14Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i2.ytimg.com/vi/uovCuQaV6Xo/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=uovCuQaV6Xo"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1562
-  }
- ],
- "recent": [
   {
    "id": 39422,
    "source": "Xbox Wire",
@@ -656,7 +693,7 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-11T02:10:14Z",
+  "last_poll_at": "2026-12-11T02:25:04Z",
   "sources_enabled": 112,
   "sources_ok": 112,
   "sources_failing": 0,
