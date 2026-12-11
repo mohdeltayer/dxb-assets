@@ -1,10 +1,32 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-11T13:52:10Z",
- "seq": 1603,
+ "generated_at": "2026-12-11T14:15:19Z",
+ "seq": 1604,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 41493,
+   "source": "Nintendo of America (YouTube)",
+   "source_kind": "youtube",
+   "title": "Human Fall Flat - Nintendo Switch 2 Edition – Free Update Trailer",
+   "url": "https://www.youtube.com/watch?v=zzhkM-s7Iuk",
+   "published": "2026-12-11T14:00Z",
+   "first_seen": "2026-12-11T14:15:15Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i3.ytimg.com/vi/zzhkM-s7Iuk/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=zzhkM-s7Iuk"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1604
+  }
+ ],
  "recent": [
   {
    "id": 41450,
@@ -1640,53 +1662,11 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1537
-  },
-  {
-   "id": 38537,
-   "source": "Xbox (YouTube)",
-   "source_kind": "youtube",
-   "title": "Martial Law Our Spring Gameplay Trailer",
-   "url": "https://www.youtube.com/watch?v=DY09UQwinOw",
-   "published": "2026-12-10T14:00Z",
-   "first_seen": "2026-12-10T14:05:15Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i1.ytimg.com/vi/DY09UQwinOw/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=DY09UQwinOw"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1536
-  },
-  {
-   "id": 38536,
-   "source": "Xbox (YouTube)",
-   "source_kind": "youtube",
-   "title": "Attack on Titan 3 - Launch Trailer",
-   "url": "https://www.youtube.com/watch?v=tT3X7bmGdpk",
-   "published": "2026-12-10T14:00Z",
-   "first_seen": "2026-12-10T14:05:15Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i1.ytimg.com/vi/tT3X7bmGdpk/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=tT3X7bmGdpk"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1536
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-11T13:50:14Z",
+  "last_poll_at": "2026-12-11T14:15:15Z",
   "sources_enabled": 112,
   "sources_ok": 111,
   "sources_failing": 0,
