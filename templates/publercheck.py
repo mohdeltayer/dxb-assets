@@ -359,7 +359,28 @@ def gate(story_id, stage, posts, game=None, text=None, update=None, now=None, wr
         if ok:
             snap = [{k: v for k, v in norm_post(p).items() if k != 'id'} for p in posts]
             json.dump({'at': row['at'], 'posts': snap}, open(SNAPSHOT, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
+        station_record(story_id, act, line)
     return act, line
+
+
+def station_record(story_id, act, line):
+    """Weekend rollout Block 1, D: the duplicate station's line in the story's record (templates/stations.py), behind
+    ops/cadence.json "stations": {"duplicate"}. It never changes the verdict; the earlier post is named (D2)."""
+    try:
+        import stations as S
+        if not S.enabled('duplicate') or not os.path.exists(os.path.join(REPO, 'newsroom', 'stories', story_id + '.json')):
+            return
+        what = re.sub(r'^publer (gate|check)[^:]*:\s*' + re.escape(story_id) + r':\s*', '', line)
+        if act == 'prepare' and 'follow-up' in line:
+            S.record(story_id, 'duplicate', 'fixed', what)
+        elif act == 'prepare':
+            S.record(story_id, 'duplicate', 'pass')
+        elif act in ('update', 'replace'):
+            S.record(story_id, 'duplicate', 'fixed', act + ': ' + what)
+        else:
+            S.record(story_id, 'duplicate', 'fallback', act + ': ' + what)
+    except Exception:                           # a record never breaks the gate
+        pass
 
 
 def server_gate(story_id, game, text, update=None, now=None):
