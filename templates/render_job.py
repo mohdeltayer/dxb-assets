@@ -1435,6 +1435,8 @@ def game_footage(job):
     """A story about several games shows each game named (Mohammad, 4 Dec 2026 evening, point 4). For every game the
     spoken paragraph names that the job's footage does not cover, the game's own Steam trailer is added (official
     store video only, matched by name; nothing found leaves the story on the footage it has, with a warning)."""
+    if job.get('game_footage') is False:        # a list built shot by shot on stills checked by eye (11 Dec 2026,
+        return                                  # Game Awards roundups: the added trailers overran every credit)
     names = games_named(job)
     if len(names) < 2:
         return

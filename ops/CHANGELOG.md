@@ -39,3 +39,4 @@ Format: `- YYYY-MM-DD · <change> · added: ... · unchanged: ... · off: ...`
 
 ## Same game, different fact (Mohammad, 11 Dec 2026)
 The Publer gate (templates/publercheck.py) holds a Reel only when the game and the news fact are the same; the game's own names and company or outlet names never count as the fact; same game, another fact passes as a follow-up (label followup). Replay: GOTY GTA VI, Iraq ban, GTA VI Online summer 2027, Cyberpunk Night City Stories pass; Stranger Than Heaven final trailer stays held. Off switch: restore similarity/topic_terms in publercheck.py from the commit before this one.
+- 2026-12-11: render_job.game_footage skips a job with "game_footage": false (a list built on stills checked by eye; the Game Awards winners and announcements Reels failed when added trailers overran the credit). Unchanged: every job without the key. Off: remove the key.
