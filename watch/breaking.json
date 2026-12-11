@@ -1,10 +1,32 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-11T10:52:06Z",
- "seq": 1597,
+ "generated_at": "2026-12-11T11:45:06Z",
+ "seq": 1598,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 41292,
+   "source": "PlayStation (YouTube)",
+   "source_kind": "youtube",
+   "title": "Resident Evil Requiem: Echoes of Spencer - Reveal Trailer | PS5 Games",
+   "url": "https://www.youtube.com/watch?v=mzuLJehhojg",
+   "published": "2026-12-11T11:30Z",
+   "first_seen": "2026-12-11T11:45:05Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i2.ytimg.com/vi/mzuLJehhojg/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=mzuLJehhojg"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1598
+  }
+ ],
  "recent": [
   {
    "id": 41124,
@@ -1702,9 +1724,9 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-11T10:50:05Z",
+  "last_poll_at": "2026-12-11T11:45:05Z",
   "sources_enabled": 112,
-  "sources_ok": 110,
+  "sources_ok": 112,
   "sources_failing": 0,
   "failed": []
  }
