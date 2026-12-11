@@ -1,0 +1,510 @@
+{
+ "name": "besiege-together-announced-pc-gematsu",
+ "out": "cards/2026-12/besiege-together-announced-pc-gematsu-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "new trailer",
+   "detail": "older footage carries trailer news, credited as the base game: besiege-together-announced-pc-gematsu-besiege-alpha-trailer.mp4 2025-06-21 (steam upload stamp), besiege-together-announced-pc-gematsu-besiege-the-splintered-sea.mp4 2025-06-21 (steam upload stamp), besiege-together-announced-pc-gematsu-besiege-the-broken-beyond-launch-trailer.mp4 2026-06-24 (steam upload stamp)"
+  },
+  {
+   "stage": "credit",
+   "detail": "credit ladder step 6 (two lines): «المصدر: Spiderling Studios · اللقطات: من اللعبة الأساسية لا من العرض الجديد» -> «المصدر: Spiderling Studios / اللقطات: من اللعبة الأساسية لا من العرض الجديد» at 40 px"
+  },
+  {
+   "stage": "credit",
+   "detail": "credit row opened on 'Spiderling S': «المصدر:» put in front"
+  },
+  {
+   "stage": "smear",
+   "detail": "ValueError: /home/runner/actions-runner/_work/dxb-assets/dxb-assets/cards/2026-12/besiege-together-announced-pc-gematsu-reel-v1.mp4: blocky smear at 0.33 to 1.00 s (peak 24.7); look at the frames, then re-fetch the source or pass block_ok=[[t0, t1, reason]]"
+  },
+  {
+   "stage": "lifeless",
+   "detail": "lifeless score 43.5 (still_share 0.495, longest still 2.0 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": "reel",
+   "step": "c",
+   "why": "trailer news: no new trailer or official still reachable; older footage stays, credited as the base game: besiege-together-announced-pc-gematsu-besiege-alpha-trailer.mp4 2025-06-21 (steam upload stamp), besiege-together-announced-pc-gematsu-besiege-the-splintered-sea.mp4 2025-06-21 (steam upload sta"
+  },
+  {
+   "kind": "picture",
+   "slot": 1,
+   "step": "frames",
+   "why": "moved to besiege-together-announced-pc-gematsu-besiege-alpha-trailer.mp4 at 44.32 s (source text: MOTOR WHEEL MOTOR WHEEL)"
+  }
+ ],
+ "job_to_pass_min": 7.3,
+ "at": "2026-12-11T01:20:31Z",
+ "findings": [],
+ "notes": [
+  "first frame: shot 0 besiege-together-announced-pc-gematsu-besiege-alpha-trailer.mp4 starts at 0.0 s, the video at 1.01 s; its first 1.01 s are lost",
+  "first frame: shot 1 besiege-together-announced-pc-gematsu-besiege-alpha-trailer.mp4 starts at 0.0 s, the video at 1.01 s; its first 1.01 s are lost",
+  "first frame: shot 2 besiege-together-announced-pc-gematsu-besiege-alpha-trailer.mp4 starts at 0.0 s, the video at 1.01 s; its first 1.01 s are lost",
+  "first frame: shot 3 besiege-together-announced-pc-gematsu-besiege-alpha-trailer.mp4 starts at 0.0 s, the video at 1.01 s; its first 1.01 s are lost",
+  "first frame: shot 4 besiege-together-announced-pc-gematsu-besiege-alpha-trailer.mp4 starts at 0.0 s, the video at 1.01 s; its first 1.01 s are lost",
+  "first frame: shot 5 besiege-together-announced-pc-gematsu-besiege-alpha-trailer.mp4 starts at 0.0 s, the video at 1.01 s; its first 1.01 s are lost",
+  "first frame: shot 6 besiege-together-announced-pc-gematsu-besiege-alpha-trailer.mp4 starts at 0.0 s, the video at 1.01 s; its first 1.01 s are lost",
+  "first frame: shot 7 besiege-together-announced-pc-gematsu-besiege-alpha-trailer.mp4 starts at 0.0 s, the video at 1.01 s; its first 1.01 s are lost",
+  "first frame: shot 8 besiege-together-announced-pc-gematsu-besiege-alpha-trailer.mp4 starts at 0.0 s, the video at 1.01 s; its first 1.01 s are lost",
+  "first frame: shot 9 besiege-together-announced-pc-gematsu-besiege-alpha-trailer.mp4 starts at 0.0 s, the video at 1.01 s; its first 1.01 s are lost",
+  "first frame: shot 10 besiege-together-announced-pc-gematsu-besiege-alpha-trailer.mp4 starts at 0.0 s, the video at 1.01 s; its first 1.01 s are lost",
+  "first frame: shot 11 besiege-together-announced-pc-gematsu-besiege-alpha-trailer.mp4 starts at 0.0 s, the video at 1.01 s; its first 1.01 s are lost",
+  "length 27.4 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "render_job: audio split: applied; music_pct 100.0; leak_pct 0.0; cache {'hit': 0, 'miss': 2}; separate_secs 9.9; secs 15.0",
+  "render_job: lifeless: {\"score\": 43.5, \"still_share\": 0.495, \"longest_still\": 2.0, \"cuts_per_10s\": 0.35, \"held_under_text\": 0.0, \"secs\": 28.3, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}"
+ ],
+ "autofixed": [
+  {
+   "where": "shot 0",
+   "rule": "auto_shots",
+   "what": "besiege-together-announced-pc-gematsu-besiege-alpha-trailer.mp4 at 5.69 s for 3.8 s, focus 0.262"
+  },
+  {
+   "where": "shot 1",
+   "rule": "auto_shots",
+   "what": "besiege-together-announced-pc-gematsu-besiege-alpha-trailer.mp4 at 13.49 s for 2.2 s, focus 0.458"
+  },
+  {
+   "where": "shot 2",
+   "rule": "auto_shots",
+   "what": "besiege-together-announced-pc-gematsu-besiege-alpha-trailer.mp4 at 22.94 s for 2.2 s, focus 0.498"
+  },
+  {
+   "where": "shot 3",
+   "rule": "auto_shots",
+   "what": "besiege-together-announced-pc-gematsu-besiege-alpha-trailer.mp4 at 31.85 s for 2.2 s, focus 0.584"
+  },
+  {
+   "where": "shot 4",
+   "rule": "auto_shots",
+   "what": "besiege-together-announced-pc-gematsu-besiege-alpha-trailer.mp4 at 54.17 s for 2.8 s, focus 0.463"
+  },
+  {
+   "where": "shot 5",
+   "rule": "auto_shots",
+   "what": "besiege-together-announced-pc-gematsu-besiege-alpha-trailer.mp4 at 57.24 s for 2.8 s, focus 0.275"
+  },
+  {
+   "where": "shot 6",
+   "rule": "auto_shots",
+   "what": "besiege-together-announced-pc-gematsu-besiege-alpha-trailer.mp4 at 47.86 s for 2.4 s, focus 0.0"
+  },
+  {
+   "where": "shot 7",
+   "rule": "auto_shots",
+   "what": "besiege-together-announced-pc-gematsu-besiege-alpha-trailer.mp4 at 37.33 s for 2.4 s, focus 0.493"
+  },
+  {
+   "where": "shot 8",
+   "rule": "auto_shots",
+   "what": "besiege-together-announced-pc-gematsu-besiege-alpha-trailer.mp4 at 20.38 s for 2.6 s, focus 0.629"
+  },
+  {
+   "where": "shot 9",
+   "rule": "auto_shots",
+   "what": "besiege-together-announced-pc-gematsu-besiege-alpha-trailer.mp4 at 29.29 s for 2.6 s, focus 0.092"
+  },
+  {
+   "where": "shot 10",
+   "rule": "auto_shots",
+   "what": "besiege-together-announced-pc-gematsu-besiege-alpha-trailer.mp4 at 16.98 s for 2.6 s, focus 0.79"
+  },
+  {
+   "where": "shot 11",
+   "rule": "auto_shots",
+   "what": "besiege-together-announced-pc-gematsu-besiege-alpha-trailer.mp4 at 3.13 s for 2.6 s, focus 0.789"
+  }
+ ],
+ "job_sha": "6b9ddfb99e9e4c53a736dc873cee21ae56ba114e",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 1.78,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/besiege-together-announced-pc-gematsu-look-1.jpg",
+  "cards/2026-12/besiege-together-announced-pc-gematsu-look-2.jpg",
+  "cards/2026-12/besiege-together-announced-pc-gematsu-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "trailer",
+ "shot_read": {
+  "secs": 26.4,
+  "files": {
+   "besiege-together-announced-pc-gematsu-besiege-alpha-trailer.mp4": {
+    "secs": 26.0,
+    "cached": false,
+    "stages": {
+     "decode": 8.9,
+     "autofocus": 25.6,
+     "ocr": 25.6,
+     "smear": 25.6,
+     "scenes": 25.9
+    },
+    "incomplete": null
+   }
+  }
+ },
+ "job_path": "jobs/done/besiege-together-announced-pc-gematsu.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.18,
+  "fetch": 0.45,
+  "shots": 0.77,
+  "checks": 1.9,
+  "render": 2.48,
+  "after": 1.04,
+  "job": 6.65
+ },
+ "job_after_autofix": {
+  "name": "besiege-together-announced-pc-gematsu",
+  "story": "2026-12-11-besiege-together-announced-pc-gematsu",
+  "footage_source": "steam:346010",
+  "kind_news": "reveal",
+  "story_class": "trailer",
+  "story_class_why": "kind reveal",
+  "skin_why": "genre strategy: its kit is not built yet (skins.KITS scifi, fantasy)",
+  "built_by": "server-slip",
+  "render_lane": "server",
+  "out": "cards/2026-12/besiege-together-announced-pc-gematsu-reel-v1.mp4",
+  "split_fallback": "ladder",
+  "footage": [
+   {
+    "file": "besiege-together-announced-pc-gematsu-besiege-alpha-trailer.mp4",
+    "steam": 346010,
+    "trailer": "Besiege Alpha Trailer",
+    "start": 0,
+    "seconds": 120,
+    "trailer_id": "346010"
+   },
+   {
+    "file": "besiege-together-announced-pc-gematsu-besiege-the-splintered-sea.mp4",
+    "steam": 346010,
+    "trailer": "Besiege: The Splintered Sea",
+    "start": 0,
+    "seconds": 120,
+    "trailer_id": "346010"
+   },
+   {
+    "file": "besiege-together-announced-pc-gematsu-besiege-the-broken-beyond-launch-trailer.mp4",
+    "steam": 346010,
+    "trailer": "Besiege: The Broken Beyond Launch Trailer",
+    "start": 0,
+    "seconds": 120,
+    "trailer_id": "346010"
+   }
+  ],
+  "shots": [
+   [
+    "besiege-together-announced-pc-gematsu-besiege-alpha-trailer.mp4",
+    5.69,
+    3.8,
+    [
+     [
+      0.0,
+      0.262
+     ]
+    ]
+   ],
+   [
+    "besiege-together-announced-pc-gematsu-besiege-alpha-trailer.mp4",
+    13.49,
+    2.2,
+    [
+     [
+      0.0,
+      0.458
+     ]
+    ]
+   ],
+   [
+    "besiege-together-announced-pc-gematsu-besiege-alpha-trailer.mp4",
+    22.94,
+    2.2,
+    [
+     [
+      0.0,
+      0.498
+     ]
+    ]
+   ],
+   [
+    "besiege-together-announced-pc-gematsu-besiege-alpha-trailer.mp4",
+    31.85,
+    2.2,
+    [
+     [
+      0.0,
+      0.584
+     ]
+    ]
+   ],
+   [
+    "besiege-together-announced-pc-gematsu-besiege-alpha-trailer.mp4",
+    54.17,
+    2.78,
+    [
+     [
+      0.0,
+      0.463
+     ]
+    ]
+   ],
+   [
+    "besiege-together-announced-pc-gematsu-besiege-alpha-trailer.mp4",
+    57.24,
+    2.78,
+    [
+     [
+      0.0,
+      0.275
+     ]
+    ]
+   ],
+   [
+    "besiege-together-announced-pc-gematsu-besiege-alpha-trailer.mp4",
+    47.86,
+    2.39,
+    [
+     [
+      0.0,
+      0.0
+     ]
+    ]
+   ],
+   [
+    "besiege-together-announced-pc-gematsu-besiege-alpha-trailer.mp4",
+    37.33,
+    2.39,
+    [
+     [
+      0.0,
+      0.493
+     ]
+    ]
+   ],
+   [
+    "besiege-together-announced-pc-gematsu-besiege-alpha-trailer.mp4",
+    20.38,
+    2.56,
+    [
+     [
+      0.0,
+      0.629
+     ]
+    ]
+   ],
+   [
+    "besiege-together-announced-pc-gematsu-besiege-alpha-trailer.mp4",
+    29.29,
+    2.56,
+    [
+     [
+      0.0,
+      0.092
+     ]
+    ]
+   ],
+   [
+    "besiege-together-announced-pc-gematsu-besiege-alpha-trailer.mp4",
+    16.98,
+    2.56,
+    [
+     [
+      0.0,
+      0.79
+     ]
+    ]
+   ],
+   [
+    "besiege-together-announced-pc-gematsu-besiege-alpha-trailer.mp4",
+    3.13,
+    2.56,
+    [
+     [
+      0.0,
+      0.789
+     ]
+    ]
+   ]
+  ],
+  "lines": [
+   [
+    1,
+    3,
+    [
+     [
+      "كشف استوديو Spiderling Studios\nعن لعبة Besiege Together،",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    4,
+    5,
+    [
+     [
+      "الجزء التعاوني من سلسلة محاكاة\nالحصار والتدمير Besiege",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    6,
+    7,
+    [
+     [
+      "يبني فيها حتى أربعة\nلاعبين آلات حربية معًا،",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    8,
+    9,
+    [
+     [
+      "ثم يشغلونها بأنفسهم في حصار\nالقلاع دون أن يموتوا",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    10,
+    11,
+    [
+     [
+      "وستصدر اللعبة على الحاسب\nعبر Steam في أواخر 2027",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    11,
+    "المصدر: Spiderling Studios · اللقطات: من اللعبة الأساسية لا من العرض الجديد",
+    {
+     "size": 36,
+     "band": true
+    }
+   ]
+  ],
+  "spoken": "كشف استوديو Spiderling Studios عن لعبة Besiege Together، الجزء التعاوني من سلسلة محاكاة الحصار والتدمير Besiege. يبني فيها حتى أربعة لاعبين آلات حربية معًا، ثم يشغلونها بأنفسهم في حصار القلاع دون أن يموتوا. وستصدر اللعبة على الحاسب عبر Steam في أواخر 2027.",
+  "headline": "إعلان Besiege Together\nبلعب تعاوني لأربعة",
+  "label": "رسمي",
+  "game": "Besiege Together",
+  "game_short": "Besiege Together",
+  "game_key": "besiege together",
+  "genre": [
+   "strategy",
+   "co-op"
+  ],
+  "texts": {
+   "instagram": "جديد: كشف استوديو Spiderling Studios عن لعبة Besiege Together\n\nيبني فيها حتى أربعة لاعبين آلات حصار معًا، ثم يشغلونها بأنفسهم لتدمير القلاع. ستصدر اللعبة على الحاسب عبر Steam في أواخر 2027.\n\nاللقطات من لعبة Besiege الأصلية.\n\nالمصدر: Spiderling Studios.\n\n#ألعاب #أخبار_الألعاب #Besiege #BesiegeTogether",
+   "x": "جديد: كشف استوديو Spiderling Studios عن Besiege Together، لعبة تعاونية يبني فيها حتى أربعة لاعبين آلات حصار ويشغلونها معًا. ستصدر على الحاسب عبر Steam في أواخر 2027. المصدر: Spiderling Studios.",
+   "threads": "جديد: كشف Spiderling Studios عن Besiege Together.\n\nيبني فيها حتى أربعة لاعبين آلات حصار ويشغلونها معًا لتدمير القلاع. ستصدر على الحاسب في أواخر 2027.\n\nالمصدر: Spiderling Studios"
+  },
+  "source": "Spiderling Studios، ولقطات من Spiderling Studios",
+  "date": "11 Dec 2026",
+  "theme": "emerald",
+  "style": "lines",
+  "template": "trailer",
+  "skin": "house",
+  "cut": false,
+  "track": [
+   "besiege-together-announced-pc-gematsu-besiege-alpha-trailer.mp4",
+   0.0
+  ],
+  "track_from_first_shot": true,
+  "angle": {
+   "why_now": "Announced at The Game Awards on 11 Dec 2026; Gematsu 00:35Z.",
+   "what_it_means_here": "The physics-sandbox Besiege goes co-op for up to four players on PC, late 2027."
+  },
+  "decision_log": {
+   "source": "server slip build (adv-20261117-server-news-line-editor-model Phase 1)",
+   "template": "trailer: kind reveal",
+   "skin": "house: genre strategy: its kit is not built yet (skins.KITS scifi, fantasy)",
+   "footage": "besiege-together-announced-pc-gematsu-besiege-alpha-trailer.mp4 from the resolver (steam:346010)",
+   "shots": "server-picked clean stretches in source order (autoshots)",
+   "music": "the trailer's own sound from the first shot (sound ladder: split, music only, franchise theme, our bed)"
+  },
+  "reel_check": {
+   "source read and first report noted": "yes: Gematsu, 11 Dec 2026 00:35Z, quotes the Spiderling Studios press release and co-founder Matt Woolven (page read in full) (https://www.gematsu.com/2026/12/co-op-castle-siege-game-besiege-together-announced-for-pc); first report: Spiderling Studios announcement at The Game Awards, 11 Dec 2026 (Gematsu 00:35Z)",
+   "not already posted (ledger find)": "yes: ledger.py find recorded in the story file at build",
+   "angle before lines": "yes: angle in the slip",
+   "one spoken paragraph, lines cut from it in order": "yes: slip.beats() keeps every word in order; the text check confirms it",
+   "names match names-ar": "yes: slip.name_flags() run; flags listed on the result for the editor",
+   "release verbs and house rules": "yes: slip.problems() (Arabic first, no em dash, Western digits, hashtags only on Instagram)",
+   "footage first, official": "yes: steam 346010 from the resolver, decode clean",
+   "credit on every clip": "yes: one credit over every shot",
+   "sound": "yes: trailer sound from the first shot, split per shot on the server",
+   "picture matches the lines": "n/a: shots are picked by the server; the editor reviews the look frames at the ticket"
+  },
+  "opener_hook": "أربعة لاعبين يبنون\nآلات الحصار في Besiege",
+  "hook_short": "Besiege Together بلعب تعاوني",
+  "game_aliases": [
+   "Besiege",
+   "Besiege Together"
+  ],
+  "platforms": [
+   "PC"
+  ],
+  "opener": {
+   "auto": true
+  },
+  "layout": "showcase",
+  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+  "showcase_bg": "flat",
+  "showcase_rows": 3,
+  "showcase_fit": "full",
+  "story_blocks": true,
+  "head_size": 76,
+  "jingle": "launch",
+  "sound": "launch",
+  "freshness": {
+   "assets": [
+    {
+     "file": "besiege-together-announced-pc-gematsu-besiege-alpha-trailer.mp4",
+     "kind": "video",
+     "date": "2025-06-21",
+     "how": "steam upload stamp"
+    },
+    {
+     "file": "besiege-together-announced-pc-gematsu-besiege-the-splintered-sea.mp4",
+     "kind": "video",
+     "date": "2025-06-21",
+     "how": "steam upload stamp"
+    },
+    {
+     "file": "besiege-together-announced-pc-gematsu-besiege-the-broken-beyond-launch-trailer.mp4",
+     "kind": "video",
+     "date": "2026-06-24",
+     "how": "steam upload stamp"
+    }
+   ],
+   "latest_release": "2020-02-18",
+   "actions": [],
+   "secs": 0.5
+  }
+ }
+}
