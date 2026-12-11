@@ -27,7 +27,7 @@ SET = os.path.join(ROOT, 'ops', 'replay-set.json')
 CACHE = os.path.join(ROOT, 'ops', 'replay', 'cache')
 RESULTS = os.path.join(ROOT, 'ops', 'replay', 'results')
 REPO = 'mohdeltayer/dxb-assets'
-FIXTURES = {'text_fit': 'ops/replay/textfit-fixture.json'}   # a station's own cases (group "fixture")
+FIXTURES = {'text_fit': 'ops/replay/textfit-fixture.json', 'sound': 'ops/replay/sound-fixture.json'}   # a station's own cases (group "fixture")
 MODULES = {'assets': 'templates/station_assets.py', 'text_fit': 'templates/textfit.py',
            'duplicate': 'templates/station_duplicate.py', 'date': 'templates/station_date.py',
            'sound': 'templates/station_sound.py'}

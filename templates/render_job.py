@@ -1046,6 +1046,7 @@ def check(job, collect=None):
     as a string and the rest still run, so one pass reports everything (adv-20261117-gates-fix-not-refuse A)."""
     if job.get('kind') == 'breaking':
         return BK.check(job)
+    sound_station(job, 'plan')                 # station F1: a numbers Reel's trailer track is ignored (off: nothing)
     import softgate as SG_
     if SG_.soft(job):                          # never refuse (card A): every stage runs, refusals become warnings
         reel.SOFT = True
@@ -3043,6 +3044,8 @@ def famitsu(job, draft=False):
         if not job.get('opener'):
             job['opener'] = {'auto': True, 'game': 'مبيعات اليابان الأسبوعية'}
         designed_opener(job, video)
+        sound_station(job, 'plan')              # station F1: the chart on our bed (record only; off: nothing)
+        sound_station(job, 'loudness', video)   # station F3 (off: nothing)
         DC.check(video, [w for w in job.get('block_ok', []) if len(w) == 3])
         DC.dense_strip(video, base + '-dense.jpg')
         reel.strip(video, base + '-strip.jpg')
@@ -3156,6 +3159,29 @@ def inserts(job, video):
     return recs
 
 
+def sound_station(job, step, video=None):
+    """The sound station (Mohammad, 11 Dec 2026, Weekend rollout Block 1, F1 to F5; templates/station_sound.py), on only
+    with ops/cadence.json "stations": {"sound": true}. step "plan" before the render (F4 exemptions, F1 numbers Reels on
+    our bed), "loudness" once the sound is final (F3, the end card untouched). Never a stop: an error leaves the job and
+    the Reel as they were. F2 runs inside audio_split."""
+    import stations as ST_
+    if not ST_.enabled('sound'):
+        return None
+    import softgate as SG_
+    import station_sound as SS_
+    log = lambda m: print(m, flush=True)
+    try:
+        if step == 'plan':
+            return SS_.plan(job, log=log)
+        if step == 'loudness' and video:
+            rec = SS_.loudness(job, video, log=log)
+            _times_note(job, 'loudness', rec)
+            return rec
+    except Exception as e:                      # noqa: BLE001  the station never holds a Reel
+        SG_.warn('sound station', f'{step}: {type(e).__name__}: {e}')
+    return None
+
+
 def audio_split(job, video):
     """Trailer audio split (Mohammad, 24 Oct 2026, inbox 16:26Z): a job on a trailer track gets the trailer's music
     under the whole Reel and each shot's own effects (templates/tracksplit.py). Anything that fails, runs long or
@@ -3173,6 +3199,18 @@ def audio_split(job, video):
     print('render_job: audio split: ' + ('applied' if rec.get('applied') else 'not applied, audio as rendered') +
           ''.join(f'; {k} {rec[k]}' for k in ('reason', 'music_pct', 'leak_pct', 'cache', 'separate_secs', 'secs') if k in rec), flush=True)
     import softgate as SG_
+    import stations as ST_
+    if ST_.enabled('sound') and not rec.get('applied'):   # station F2: music under 40% under other moments' shots:
+        try:                                    # one music-led stretch, then our bed (sound:bed-auto)
+            import station_sound as SS_
+            r2 = SS_.after_split(job, video, starts, xf, rec, C.U, bed_under, ladder=SG_.ladder,
+                                 log=lambda m: print(m, flush=True))
+        except Exception as e:                  # noqa: BLE001  the existing path below, as before
+            r2 = None
+            SG_.warn('sound station', f'F2: {type(e).__name__}: {e}')
+        if r2 is not None:
+            _times_note(job, 'audio_split', r2)
+            return r2
     if job.get('music_only') and not rec.get('applied') and SG_.soft(job):   # music stem failed: franchise, then our bed
         rec = sound_ladder(job, video, starts, xf, rec, f"music stem not clean: {rec.get('reason')}", tried_b=True)
         _times_note(job, 'audio_split', rec)
@@ -3396,6 +3434,8 @@ def breaking(job, draft=False):
         if not job.get('opener'):
             job['opener'] = {'auto': True}
         designed_opener(job, video)
+        sound_station(job, 'plan')              # station F4/F1 record (off: nothing)
+        sound_station(job, 'loudness', video)   # station F3 (off: nothing)
         DC.check(video, [])                    # decode errors and the blocky-smear flag on the Reel that ships
         DC.dense_strip(video, base + '-dense.jpg')
         reel.strip(video, base + '-strip.jpg')
@@ -3502,6 +3542,8 @@ def full_trailer_run(job, draft=False):
     out = os.path.join(ROOT, job['out'])
     done = FT.build(job, src, out)
     job['_full_scale'] = done['scale']
+    sound_station(job, 'plan')                  # station F4: exempt, its own sound (record only; off: nothing)
+    sound_station(job, 'loudness', out)         # station F3: its own loudness pass already ran (record only)
     errs_ = DC.decode_errors(out)               # hard stop 4 of 4: the finished Reel must decode
     if errs_:
         raise ValueError(f'{out}: decode errors ({len(errs_)}), first: {errs_[0]}')
@@ -3559,6 +3601,7 @@ def run(job, draft=False):
         import opener as OP_
         job['jingle'] = job['sound'] = OP_.flavour(job)
         print(f"render_job: jingle: {job['jingle']} (opening card, bed and end card)", flush=True)
+    sound_station(job, 'plan')                  # station F1, F4 (Weekend rollout Block 1; off: nothing)
     VM = bool(job.get('voice_master'))         # voiced Reel: the picture is timed to the voice, no shot is moved
     if VM:
         print('render_job: voice master: shots, captions and the fact row are placed as written; nothing moves them', flush=True)
@@ -3734,6 +3777,8 @@ def run(job, draft=False):
         VO.apply(job, video, C.U, ROOT)
         if job.get('voice_master'):             # the four voice checks on the file that ships (Mohammad, 7 Dec 2026):
             voice_checks(job, video, VO.spec(job, C.U, ROOT))   # a failure fails qc, so the Reel never posts
+    if not draft:
+        sound_station(job, 'loudness', video)   # station F3: one loudness, the end card untouched (off: nothing)
     stem = os.path.splitext(out)[0]
     base = re.sub(r'-reel-v\d+$', '', stem)   # matches the workflow's ${stem%-reel-v*}, so v2 and later commit too
     t_render = time.time()

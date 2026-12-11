@@ -1,0 +1,95 @@
+{
+ "about": "Station F, sound (Mohammad, 11 Dec 2026): named cases for `python3 ops/replay/run.py sound` (group \"fixture\"), each a published Reel read with its render-times entry; expect_rule F1, F2, F4 or null (the ladder as it was), expect_action the decision.",
+ "cases": [
+  {
+   "case": "Duskbloods collectors edition, music 7.7% under 5 shots from other moments",
+   "job": "duskbloods-collectors-edition-march-18-nintendo-of-america",
+   "job_file": "jobs/done/duskbloods-collectors-edition-march-18-nintendo-of-america.json",
+   "out": "cards/2026-12/duskbloods-collectors-edition-march-18-nintendo-of-america-reel-v1.mp4",
+   "expect_rule": "F2",
+   "expect_action": "try_stretch",
+   "expect": "one try on a music-led stretch, then our bed (sound:bed-auto); no longer the 7.7% music stem alone"
+  },
+  {
+   "case": "Path of Exile 2 1.0, music 37.3% under 13 shots",
+   "job": "path-of-exile-2-1-0-launches-dec-11-free-grinding-gear-games",
+   "job_file": "jobs/done/path-of-exile-2-1-0-launches-dec-11-free-grinding-gear-games.json",
+   "out": "cards/2026-12/path-of-exile-2-1-0-launches-dec-11-free-grinding-gear-games-reel-v1.mp4",
+   "expect_rule": "F2",
+   "expect_action": "try_stretch",
+   "expect": "a music-led stretch, else bed-auto"
+  },
+  {
+   "case": "007 First Light Crown of Aleph, music 12% and a leaky stem",
+   "job": "007-first-light-crown-of-aleph-00-mission-february-2027-io-interactive",
+   "job_file": "jobs/done/007-first-light-crown-of-aleph-00-mission-february-2027-io-interactive.json",
+   "out": "cards/2026-12/007-first-light-crown-of-aleph-00-mission-february-2027-io-interactive-reel-v2.mp4",
+   "expect_rule": "F2",
+   "expect_action": "try_stretch",
+   "expect": "music under 40%: the stretch try, then bed-auto"
+  },
+  {
+   "case": "Road 96 film, music 69% but a leaky stem",
+   "job": "road-96-animated-film-digixart-sacrebleu-games-press",
+   "job_file": "jobs/done/road-96-animated-film-digixart-sacrebleu-games-press.json",
+   "out": "cards/2026-12/road-96-animated-film-digixart-sacrebleu-games-press-reel-v1.mp4",
+   "expect_rule": null,
+   "expect_action": "keep",
+   "expect": "refused for leakage, not for music: the sound ladder as it was"
+  },
+  {
+   "case": "Hollow Knight Silksong Sea of Sorrow, split applied",
+   "job": "hollow-knight-silksong-sea-of-sorrow-out-now-free-team-cherry",
+   "job_file": "jobs/done/hollow-knight-silksong-sea-of-sorrow-out-now-free-team-cherry.json",
+   "out": "cards/2026-12/hollow-knight-silksong-sea-of-sorrow-out-now-free-team-cherry-reel-v2.mp4",
+   "expect_rule": null,
+   "expect_action": "keep",
+   "expect": "the split applied: untouched"
+  },
+  {
+   "case": "Switch 2 Black Friday share, numbers Reel on a trailer track",
+   "job": "switch-2-45-percent-us-black-friday-hardware-circana",
+   "job_file": "jobs/done/switch-2-45-percent-us-black-friday-hardware-circana.json",
+   "out": "cards/2026-12/switch-2-45-percent-us-black-friday-hardware-circana-reel-v1.mp4",
+   "expect_rule": "F1",
+   "expect_action": "bed",
+   "expect": "numbers Reel: our bed, the trailer track ignored"
+  },
+  {
+   "case": "Tencent 448m Ubisoft, numbers Reel already on our bed",
+   "job": "tencent-448m-ubisoft-vantage-studios-insider-gaming",
+   "job_file": "jobs/done/tencent-448m-ubisoft-vantage-studios-insider-gaming.json",
+   "out": "cards/2026-12/tencent-448m-ubisoft-vantage-studios-insider-gaming-reel-v1.mp4",
+   "expect_rule": "F1",
+   "expect_action": "keep",
+   "expect": "numbers Reel on our bed: nothing to change"
+  },
+  {
+   "case": "Famitsu weekly sales chart",
+   "job": "famitsu-nov30-dec6-sales",
+   "job_file": "jobs/done/famitsu-nov30-dec6-sales.json",
+   "out": "cards/2026-12/famitsu-nov30-dec6-sales-reel-v1.mp4",
+   "expect_rule": "F1",
+   "expect_action": "keep",
+   "expect": "the Famitsu chart keeps our stats bed"
+  },
+  {
+   "case": "KOTOR leaked trailer v2, full trailer",
+   "job": "kotor-remake-leaked-trailer-microsoft-store",
+   "job_file": "jobs/done/kotor-remake-leaked-trailer-microsoft-store.json",
+   "out": "cards/2026-12/kotor-remake-leaked-trailer-microsoft-store-reel-v2.mp4",
+   "expect_rule": "F4",
+   "expect_action": "keep",
+   "expect": "full trailer: its own sound, untouched"
+  },
+  {
+   "case": "Game Awards what to expect, narrated",
+   "job": "tga-what-to-expect-narrated",
+   "job_file": "jobs/done/tga-what-to-expect-narrated.json",
+   "out": "cards/2026-12/tga-what-to-expect-narrated-reel-v1.mp4",
+   "expect_rule": "F4",
+   "expect_action": "keep",
+   "expect": "voiced: the voice is master, untouched"
+  }
+ ]
+}
