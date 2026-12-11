@@ -1679,3 +1679,6 @@ schedules built Reels until PUBLER_POST_KEY is on the repository. Detail: docs/h
    entry on scheduled tasks, connectors, artifacts, Claude Code, models, usage or limits gives one fyi card (id
    `platform-<slug>`, kept 3 days in keeper/inbox.json); other entries give none. The news watch never reads the
    `system` key. Off: ops/cadence.json "platform_watch": false.
+
+## Same game, different fact (Mohammad, 11 Dec 2026)
+The Publer gate (templates/publercheck.py) holds a Reel only when the game and the news fact are the same; the game's own names and company or outlet names never count as the fact; same game, another fact passes as a follow-up (label followup). Replay: GOTY GTA VI, Iraq ban, GTA VI Online summer 2027, Cyberpunk Night City Stories pass; Stranger Than Heaven final trailer stays held. Off switch: restore similarity/topic_terms in publercheck.py from the commit before this one.

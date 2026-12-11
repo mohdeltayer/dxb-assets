@@ -725,6 +725,8 @@ def sweep(now=None, dry=False, key=None):
             slot = next_slot(now, taken, posts)
         taken.append(slot)
         labels = labels_for(job, dict(story, id=sid), qc)
+        if 'follow-up' in line and 'followup' not in labels:     # same game, another fact (11 Dec 2026)
+            labels.append('followup')
         nets, nnote = reel_networks(sid, slot, st_t, posts)
         if 'x' in nets and quick_slot(sid, posts) is not None:      # the Reel's own X and Threads text (24 Nov 2026)
             texts = dict(texts, x=st_t.get('reel_x'), threads=st_t.get('reel_threads'))

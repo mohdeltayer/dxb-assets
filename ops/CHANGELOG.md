@@ -36,3 +36,6 @@ Format: `- YYYY-MM-DD · <change> · added: ... · unchanged: ... · off: ...`
   (official image, watermark on the picture, source strip below); label lane:quick, left out of the Reel duplicate
   gate and counted apart in cadence · unchanged: Reels, templates, the hourly Reel task; an unmarked image is never
   posted · off: `ops/cadence.json` "quick_watermark": false (text only).
+
+## Same game, different fact (Mohammad, 11 Dec 2026)
+The Publer gate (templates/publercheck.py) holds a Reel only when the game and the news fact are the same; the game's own names and company or outlet names never count as the fact; same game, another fact passes as a follow-up (label followup). Replay: GOTY GTA VI, Iraq ban, GTA VI Online summer 2027, Cyberpunk Night City Stories pass; Stranger Than Heaven final trailer stays held. Off switch: restore similarity/topic_terms in publercheck.py from the commit before this one.

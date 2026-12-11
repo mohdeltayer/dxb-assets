@@ -99,3 +99,14 @@ def test_gate_case_hudson_13_00():
     assert P.gate(sid, 'schedule', [live], 'Overwatch', HUD, now=now, write=False)[0] == 'stop'      # 2 h read only
     assert P.gate('overwatch-hudson-gameplay-trailer-season-6', 'schedule', [old, live], 'Overwatch', HUD, now=now,
                   write=False)[0] == 'stop'                                                          # no date prefix
+
+
+def test_same_game_other_fact_is_followup():
+    """11 Dec 2026: the GOTY Reel was held as a duplicate of the Iraq ban story; both spell out Grand Theft Auto VI."""
+    ban = 'رسمي: حظرت هيئة الإعلام في العراق لعبة Grand Theft Auto VI من روكستار (Rockstar Games) بحسب IGN Middle East.'
+    goty = 'رسمي: فازت Grand Theft Auto VI من روكستار (Rockstar Games) بجائزة لعبة العام في The Game Awards 2026.'
+    posts = [{'state': 'published', 'at': '2026-12-10T03:40:00Z', 'text': ban, 'labels': ['story:iraq-bans-gta-6'],
+              'network': 'instagram'}]
+    act, line = P.verdict('2026-12-11-tga-2026-game-of-the-year-gta-vi', 'tga-2026-game-of-the-year-gta-vi',
+                          'GTA VI', goty, posts)
+    assert act == 'prepare' and 'follow-up' in line

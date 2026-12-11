@@ -786,6 +786,12 @@ story:2026-12-06-overwatch-hudson-gameplay-trailer-season-6-dec-8 and story:over
    job (on 6 Dec a hand dispatch 40 s later sent the same Hudson job to the GitHub runner as overflow while the server
    rendered it, so two copies were uploaded to Publer).
 
+7. Same game, different fact (Mohammad, 11 Dec 2026, after the GOTY Reel was held as a duplicate of the Iraq ban
+   story): the gate holds a Reel only when the game AND the news fact are the same. The game's own names (every alias in
+   gamekey, «GTA VI» bringing Grand, Theft, Auto) and company or outlet names never count as the fact. Same game, another
+   fact: it passes as a follow-up (Publer label "followup"). Replayed before the switch: GOTY, Iraq ban, GTA VI Online
+   summer 2027 and Cyberpunk Night City Stories pass; Stranger Than Heaven's final trailer (the same 17 Dec show) stays held.
+
 ## Never hold a story for a primary source (Mohammad, 6 Dec 2026; read this before anything else)
 Case: from 13:00 to 16:40 Dubai on 6 Dec nothing was built while the server offered real stories: every story was held
 for an official primary, the roundups were held for want of a list exemplar, and a grammar stamp stopped a run.

@@ -58,7 +58,23 @@ TOPIC_STOP = {'ps5', 'ps4', 'pc', 'xbox', 'series', 'switch', 'nintendo', 'plays
               'ign', 'polygon', 'kotaku', 'insider', 'gaming', 'gamesradar', 'destructoid', 'eurogamer', 'push', 'gematsu',
               'famitsu', 'automaton', 'gamespot', 'dexerto', 'tweaktown', 'everything', 'metacritic', 'opencritic',
               'middle', 'east', 'press', 'store', 'online', 'direct', 'state', 'play', 'showcase', 'one', 'pro',
-              'electronic', 'arts', 'take', 'two', 'interactive', 'studios', 'studio', 'entertainment', 'games'}
+              'electronic', 'arts', 'take', 'two', 'interactive', 'studios', 'studio', 'entertainment', 'games',
+              'projekt', 'red', 'cdpr', 'netherrealm', 'fromsoftware', 'hazelight', 'saber', 'lucasfilm', 'focus',
+              'archetype', 'motion', 'twin', 'reuters', 'variety', 'vgc', 'thegamer', 'informer', 'spark'}
+
+
+def game_words(game):
+    """Every word of the game's names (the name given, its key and every alias in gamekey: «GTA VI» brings Grand, Theft,
+    Auto), so the game's own name never counts as the news fact (Mohammad, 11 Dec 2026: the GOTY Reel was held as a
+    duplicate of the Iraq ban story because both spelled out «Grand Theft Auto VI»)."""
+    names = [str(game or '')]
+    try:
+        import gamekey as GK
+        k = GK.key(game)
+        names += [k or ''] + list(GK.ALIASES.get(k, ()))
+    except Exception:                                   # noqa: BLE001
+        pass
+    return set(w.lower() for n in names for w in re.findall(r'[A-Za-z0-9]+', str(n)))
 
 
 def topic_terms(text, game=None):
@@ -66,7 +82,7 @@ def topic_terms(text, game=None):
     letters in the caption that are not the game's own words, a platform, a company or an outlet. Two posts on the same
     game that share one of these are the same topic (Overwatch Hudson, 6 Dec 2026: the same Reel posted at 10:51 and
     13:00 Dubai under two story names)."""
-    g = set(w.lower() for w in re.findall(r'[A-Za-z0-9]+', str(game or '')))
+    g = game_words(game)
     s = re.sub(r'#\S+', '', str(text or ''))
     s = re.sub(r'https?://\S+', '', s)
     out = set()
@@ -86,8 +102,11 @@ def story_key(label_or_id):
     return re.sub(r'^\d{4}-\d{2}-\d{2}-', '', x)
 
 
-def similarity(a, b):
-    A, B = toks(a), toks(b)
+def similarity(a, b, game=None):
+    """Shared words over the shorter caption's words, the game's own names left out of both (11 Dec 2026): two posts
+    about one game share its name by definition, so only the news words decide."""
+    g = game_words(game) if game else set()
+    A, B = toks(a) - g, toks(b) - g
     return len(A & B) / max(1, min(len(A), len(B)))
 
 
@@ -154,10 +173,18 @@ def matches(story_id, job, game, text, posts):
         if same:
             out.append(('story', p))
             continue
-        if game and game_in(game, p['text']) and (similarity(text, p['text']) >= SAME_NEWS
-                                                  or mine & topic_terms(p['text'], game)):
-            out.append(('news', p))
+        if game and game_in(game, p['text']):
+            if similarity(text, p['text'], game) >= SAME_NEWS or mine & topic_terms(p['text'], game):
+                out.append(('news', p))         # the same game AND the same news fact: held
+            else:
+                out.append(('game', p))         # the same game, another fact: a follow-up, never held (11 Dec 2026)
     return out
+
+
+def followup_of(story_id, job, game, text, posts):
+    """The earlier posts this story follows up (same game, different news fact), for the label «followup» and the board
+    line; [] when none."""
+    return [p for k, p in matches(story_id, job, game, text, posts) if k == 'game']
 
 
 def update_new(update):
@@ -176,7 +203,12 @@ def verdict(story_id, job, game, text, posts, version=None, update=None):
     'offer'    the same story is already live: a rebuild is never scheduled as a second post; it is offered to Mohammad
                on the desk board as a replacement and goes out only on his word (6 Dec 2026);
     'stop'     the same game and topic under another story is live or scheduled, and no update is declared."""
-    m = matches(story_id, job, game, text, posts)
+    allm = matches(story_id, job, game, text, posts)
+    m = [(k, p) for k, p in allm if k != 'game']
+    fol = [p for k, p in allm if k == 'game']
+    if not m and fol:
+        return 'prepare', (f'publer check: {story_id}: follow-up: the same game is in Publer ({fol[0]["network"]}, '
+                           f'{fol[0]["at"]}) with another news fact; it passes, labelled followup (11 Dec 2026)')
     if not m:
         return 'prepare', f'publer check: {story_id}: no scheduled or recent post of this story, game and topic'
     pub_mine = [p for k, p in m if k == 'story' and p['state'] == 'published']

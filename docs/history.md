@@ -4517,3 +4517,6 @@ the inbox mirror and kept 3 days. The feed carries title, link and date only, so
 Tested in a session: baseline, then three entries marked unseen gave two cards (Explore beta: artifacts; Microsoft 365
 connector write tools: connectors) and one no-card (IP Allowlist API). The news watch's source list is unchanged (112
 sources before and after; `system` is not read by sources.py). The changelog was started with today's four changes.
+
+## Same game, different fact (Mohammad, 11 Dec 2026)
+The Publer gate (templates/publercheck.py) holds a Reel only when the game and the news fact are the same; the game's own names and company or outlet names never count as the fact; same game, another fact passes as a follow-up (label followup). Replay: GOTY GTA VI, Iraq ban, GTA VI Online summer 2027, Cyberpunk Night City Stories pass; Stranger Than Heaven final trailer stays held. Off switch: restore similarity/topic_terms in publercheck.py from the commit before this one.
