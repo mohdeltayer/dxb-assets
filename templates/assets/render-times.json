@@ -305771,5 +305771,185 @@
   "setup_min": 0.52,
   "story": "tga-2026-winners-v2",
   "upload_secs": 83.0
+ },
+ {
+  "name": "ace-attorney-new-game-announced-capcom-famitsu-reel-v2.mp4",
+  "profile": "standard",
+  "at": "2026-12-11T10:00Z",
+  "stages": {
+   "checks": 6.1,
+   "montage": 16.0,
+   "text": 28.7,
+   "audio": 0.3,
+   "outro": 14.9
+  },
+  "total": 65.9,
+  "lane": "runner",
+  "queued_at": "2026-12-11T09:58Z",
+  "finished_at": "2026-12-11T10:00Z",
+  "render_min": 1.1,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "ace-attorney-next-chapter-t0101-teaserpv-steam-en-us-esrb-1080p.mp4",
+    "start": 18.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.37,
+    "rows": 844,
+    "zoom": 2.27,
+    "lowbit": false
+   },
+   {
+    "shot": 1,
+    "file": "ace-attorney-next-chapter-t0101-teaserpv-steam-en-us-esrb-1080p.mp4",
+    "start": 36.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.37,
+    "rows": 844,
+    "zoom": 2.27,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "ace-attorney-next-chapter-t0101-teaserpv-steam-en-us-esrb-1080p.mp4",
+    "start": 42.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.37,
+    "rows": 842,
+    "zoom": 2.28,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "ace-attorney-next-chapter-t0101-teaserpv-steam-en-us-esrb-1080p.mp4",
+    "start": 48.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.37,
+    "rows": 844,
+    "zoom": 2.27,
+    "lowbit": false
+   },
+   {
+    "shot": 4,
+    "file": "ace-attorney-next-chapter-t0101-teaserpv-steam-en-us-esrb-1080p.mp4",
+    "start": 66.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.37,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 2.28,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": true,
+   "tool": "cocktail-fork",
+   "clean": true,
+   "separate_secs": 1.7,
+   "audio_secs": 43.8,
+   "music_pct": 21.5,
+   "leak_pct": 0.8,
+   "thresholds": {
+    "leak_max_pct": 5.0,
+    "music_min_pct": 40.0
+   },
+   "cache": {
+    "hit": 3,
+    "miss": 0
+   },
+   "effects_shots": 0,
+   "mix_secs": 0.6,
+   "secs": 2.7,
+   "ladder": "b",
+   "step_a": {
+    "applied": false,
+    "tool": "cocktail-fork",
+    "clean": false,
+    "separate_secs": 10.2,
+    "audio_secs": 43.8,
+    "music_pct": 21.5,
+    "leak_pct": 0.8,
+    "thresholds": {
+     "leak_max_pct": 5.0,
+     "music_min_pct": 40.0
+    },
+    "cache": {
+     "hit": 0,
+     "miss": 3
+    },
+    "reason": "music only 21.5% of the track (< 40.0%)",
+    "secs": 14.4
+   }
+  },
+  "cover_source": "key art",
+  "lifeless": {
+   "score": 44.8,
+   "still_share": 0.563,
+   "longest_still": 1.8,
+   "cuts_per_10s": 0.5,
+   "held_under_text": 0.0,
+   "secs": 19.9,
+   "storybook": false,
+   "mode": "report-only",
+   "over": true
+  },
+  "pipeline": {
+   "fetch": 24.4,
+   "shots": 185.4,
+   "checks": 39.3,
+   "render": 134.1,
+   "after": 26.6
+  },
+  "softgate": {
+   "warnings": 6,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 1,
+     "step": "frames",
+     "why": "kept: soft or blurred (2.6)"
+    },
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "frames",
+     "why": "kept: black; no clear subject (98% empty); soft or blurred (0.5); soft or blurred (2.3); soft or blurred (3.7)"
+    },
+    {
+     "kind": "sound",
+     "slot": "reel",
+     "step": "b",
+     "why": "audio split not applied (music only 21.5% of the track (< 40.0%)) on a trailer track under 4 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or our b"
+    }
+   ]
+  },
+  "runner": "actions",
+  "cores": 4,
+  "job_secs": 410,
+  "mem_total_mb": 15983,
+  "mem_start_mb": 1497,
+  "peak_mem_mb": 3100,
+  "disk_total_mb": 147813,
+  "disk_start_mb": 61380,
+  "peak_disk_mb": 62270,
+  "min_disk_free_mb": 85527,
+  "setup_min": 0.48,
+  "story": "ace-attorney-new-game-announced-capcom-famitsu"
  }
 ]
