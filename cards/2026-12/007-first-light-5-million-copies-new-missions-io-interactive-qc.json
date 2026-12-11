@@ -1,0 +1,412 @@
+{
+ "name": "007-first-light-5-million-copies-new-missions-io-interactive",
+ "out": "cards/2026-12/007-first-light-5-million-copies-new-missions-io-interactive-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "game footage",
+   "detail": "no official footage found for IO Interactive: those blocks keep the story's footage"
+  },
+  {
+   "stage": "pace",
+   "detail": "pace: nothing changes for 4.6 s at 0.0 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
+  },
+  {
+   "stage": "credit",
+   "detail": "credit row opened on 'IO Interacti': «المصدر:» put in front"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 0,
+   "step": "frames",
+   "why": "moved to 007-first-light-you-only-live-once-free-dlc-gematsu-ign.mp4 at 48.45 s (soft or blurred (2.5); soft or blurred (2.8))"
+  },
+  {
+   "kind": "picture",
+   "slot": 3,
+   "step": "frames",
+   "why": "moved to 007-first-light-you-only-live-once-free-dlc-gematsu-ign.mp4 at 86.73 s (source text: SAVING)"
+  },
+  {
+   "kind": "text",
+   "slot": "line 1",
+   "step": "a",
+   "why": "2.4 s of 3.7 s: shot 2 lengthened by 1.4 s"
+  },
+  {
+   "kind": "sound",
+   "slot": "reel",
+   "step": "d",
+   "why": "audio split not applied (music stem not clean (leftover 28.0% > 5.0%)) on a trailer track under 4 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or "
+  }
+ ],
+ "job_to_pass_min": 14.8,
+ "at": "2026-12-11T19:27:53Z",
+ "findings": [],
+ "notes": [
+  "length 15.8 s before the end card (target 12 to 20 s)",
+  "pace: nothing changes for 4.6 s at 0.0 (change every 4 s)",
+  "source quality: 007-first-light-you-only-live-once-free-dlc-gematsu-ign.mp4: low bitrate 4.4 Mbps (floor 5.0 Mbps for 1920x1080 at 60 fps) (lowbit)",
+  "render_job: audio split: not applied, audio as rendered; reason music stem not clean (leftover 28.0% > 5.0%); music_pct 4.7; leak_pct 28.0; cache {'hit': 0, 'miss': 3}; separate_secs 6.1; secs 8.7",
+  "render_job: audio split fallback: our bed (audio split not applied (music stem not clean (leftover 28.0% > 5.0%)) on a trailer track under 4 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or our bed.); bed:stats",
+  "render_job: lifeless: {\"score\": 22.2, \"still_share\": 0.234, \"longest_still\": 0.9, \"cuts_per_10s\": 1.2, \"held_under_text\": 0.006, \"secs\": 16.7, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+ ],
+ "autofixed": [
+  {
+   "where": "shot 0",
+   "rule": "auto_shots",
+   "what": "007-first-light-you-only-live-once-free-dlc-gematsu-ign.mp4 at 63.53 s for 3.8 s, focus 0.413 (nothing free in 007-first-light-crown-of-aleph-reveal-ign.mp4)"
+  },
+  {
+   "where": "shot 1",
+   "rule": "auto_shots",
+   "what": "007-first-light-you-only-live-once-free-dlc-gematsu-ign.mp4 at 68.72 s for 2.5 s, focus 0.502 (nothing free in 007-first-light-crown-of-aleph-reveal-ign.mp4)"
+  },
+  {
+   "where": "shot 2",
+   "rule": "auto_shots",
+   "what": "007-first-light-you-only-live-once-free-dlc-gematsu-ign.mp4 at 74.70 s for 2.5 s, focus 0.488 (nothing free in 007-first-light-crown-of-aleph-reveal-ign.mp4)"
+  },
+  {
+   "where": "shot 3",
+   "rule": "auto_shots",
+   "what": "007-first-light-you-only-live-once-free-dlc-gematsu-ign.mp4 at 72.07 s for 2.2 s, focus 0.298 (nothing free in 007-first-light-crown-of-aleph-reveal-ign.mp4)"
+  },
+  {
+   "where": "shot 4",
+   "rule": "auto_shots",
+   "what": "007-first-light-you-only-live-once-free-dlc-gematsu-ign.mp4 at 61.30 s for 2.2 s, focus 0.711 (nothing free in 007-first-light-crown-of-aleph-reveal-ign.mp4)"
+  },
+  {
+   "where": "shot 0",
+   "rule": "subject_drift",
+   "what": "trimmed to 3.40 s, its longest safe length before the subject leaves the 9:16 window",
+   "before": [
+    "007-first-light-you-only-live-once-free-dlc-gematsu-ign.mp4",
+    63.53,
+    3.8,
+    [
+     [
+      0.0,
+      0.413
+     ]
+    ]
+   ],
+   "after": [
+    "007-first-light-you-only-live-once-free-dlc-gematsu-ign.mp4",
+    63.53,
+    3.4,
+    [
+     [
+      0.0,
+      0.413
+     ]
+    ]
+   ]
+  },
+  {
+   "where": "shot 0",
+   "rule": "fill",
+   "what": "0.40 s shorter in all: no neighbouring shot stays clean with the time"
+  },
+  {
+   "where": "shot 1",
+   "rule": "subject_drift",
+   "what": "trimmed to 1.00 s, its longest safe length before the subject leaves the 9:16 window",
+   "before": [
+    "007-first-light-you-only-live-once-free-dlc-gematsu-ign.mp4",
+    68.72,
+    2.46,
+    [
+     [
+      0.0,
+      0.502
+     ]
+    ]
+   ],
+   "after": [
+    "007-first-light-you-only-live-once-free-dlc-gematsu-ign.mp4",
+    68.72,
+    1.0,
+    [
+     [
+      0.0,
+      0.502
+     ]
+    ]
+   ]
+  },
+  {
+   "where": "shot 1",
+   "rule": "fill",
+   "what": "1.46 s shorter in all: no neighbouring shot stays clean with the time"
+  }
+ ],
+ "job_sha": "a916b653793f5fa0c2dcad4ca8cc774f0519a4d6",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 1.78,
+  "lowbit_shots": 5
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/007-first-light-5-million-copies-new-missions-io-interactive-look-1.jpg",
+  "cards/2026-12/007-first-light-5-million-copies-new-missions-io-interactive-look-2.jpg",
+  "cards/2026-12/007-first-light-5-million-copies-new-missions-io-interactive-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:stats (trailer sound refused: music stem not clean (leftover 28.0% > 5.0%))",
+ "shot_read": {
+  "secs": 20.3,
+  "files": {
+   "007-first-light-crown-of-aleph-reveal-ign.mp4": {
+    "secs": 20.2,
+    "cached": false,
+    "stages": {
+     "decode": 9.0,
+     "autofocus": 18.5,
+     "ocr": 18.5,
+     "smear": 20.0,
+     "scenes": 20.2
+    },
+    "incomplete": null
+   },
+   "007-first-light-you-only-live-once-free-dlc-gematsu-ign.mp4": {
+    "secs": 0.0,
+    "cached": true,
+    "stages": {
+     "decode": 27.8,
+     "autofocus": 51.9,
+     "ocr": 51.9,
+     "smear": 64.3,
+     "scenes": 64.7
+    },
+    "incomplete": null
+   }
+  }
+ },
+ "job_path": "jobs/done/007-first-light-5-million-copies-new-missions-io-interactive.json",
+ "stage_minutes": {
+  "queue": 7.72,
+  "setup": 0.2,
+  "fetch": 0.46,
+  "shots": 1.28,
+  "checks": 2.33,
+  "render": 1.58,
+  "after": 0.59,
+  "job": 6.25
+ },
+ "job_after_autofix": {
+  "name": "007-first-light-5-million-copies-new-missions-io-interactive",
+  "story": "2026-12-11-007-first-light-5-million-copies-new-missions-io-interactive",
+  "footage_source": "https://assets.ign.com/videos/mediaconvert/2026/12/11/1920/180b1222-8b49-4ef1-9192-b46942567b44-1796954599.mp4",
+  "kind_news": "numbers",
+  "story_class": "trailer",
+  "story_class_why": "kind numbers; no figure read, so trailer",
+  "skin_why": "genre action: its kit is not built yet (skins.KITS scifi, fantasy)",
+  "built_by": "server-slip",
+  "render_lane": "server",
+  "out": "cards/2026-12/007-first-light-5-million-copies-new-missions-io-interactive-reel-v1.mp4",
+  "split_fallback": "ladder",
+  "footage": [
+   {
+    "file": "007-first-light-crown-of-aleph-reveal-ign.mp4",
+    "game": "007 First Light",
+    "note": "IO Interactive's official Crown of Aleph reveal trailer, IGN's copy of the official file (ign.com/videos/007-first-light-official-crown-of-aleph-reveal-trailer-feat-doja-cat-the-game-awards-2026)",
+    "own_trailer": true,
+    "published": "2026-12-11",
+    "referer": "https://www.ign.com/",
+    "url": "https://assets.ign.com/videos/mediaconvert/2026/12/11/1920/180b1222-8b49-4ef1-9192-b46942567b44-1796954599.mp4"
+   },
+   {
+    "file": "007-first-light-you-only-live-once-free-dlc-gematsu-ign.mp4",
+    "referer": "https://www.ign.com/",
+    "url": "https://assets.ign.com/videos/mediaconvert/2026/12/10/1920/685f6a66-74bf-4376-9b08-73997ddaae76-1796914250.mp4"
+   }
+  ],
+  "shots": [
+   [
+    "007-first-light-you-only-live-once-free-dlc-gematsu-ign.mp4",
+    63.53,
+    3.4,
+    [
+     [
+      0.0,
+      0.413
+     ]
+    ]
+   ],
+   [
+    "007-first-light-you-only-live-once-free-dlc-gematsu-ign.mp4",
+    68.72,
+    1.0,
+    [
+     [
+      0.0,
+      0.502
+     ]
+    ]
+   ],
+   [
+    "007-first-light-you-only-live-once-free-dlc-gematsu-ign.mp4",
+    74.7,
+    2.46,
+    [
+     [
+      0.0,
+      0.488
+     ]
+    ]
+   ],
+   [
+    "007-first-light-you-only-live-once-free-dlc-gematsu-ign.mp4",
+    72.07,
+    2.2,
+    [
+     [
+      0.0,
+      0.298
+     ]
+    ]
+   ],
+   [
+    "007-first-light-you-only-live-once-free-dlc-gematsu-ign.mp4",
+    61.3,
+    2.2,
+    [
+     [
+      0.0,
+      0.711
+     ]
+    ]
+   ]
+  ],
+  "lines": [
+   [
+    1,
+    2,
+    [
+     [
+      "وقالت الشركة إن اللعبة\nستحصل على مهمات جديدة،",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    3,
+    4,
+    [
+     [
+      "وإن الإطلاق هو مجرد البداية",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    4,
+    "المصدر: IO Interactive",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ],
+  "spoken": "تجاوزت مبيعات لعبة 007 First Light خمسة ملايين نسخة، بحسب ما أعلنته IO Interactive. وقالت الشركة إن اللعبة ستحصل على مهمات جديدة، وإن الإطلاق هو مجرد البداية.",
+  "headline": "مبيعات 007 First Light\nتتجاوز 5 ملايين",
+  "label": "رسمي",
+  "game": "007 First Light",
+  "game_short": "007 First Light",
+  "game_key": "007 first light",
+  "genre": [
+   "action"
+  ],
+  "texts": {
+   "instagram": "رسمي: تجاوزت مبيعات 007 First Light خمسة ملايين نسخة.\n\nوأعلنت IO Interactive إضافة مهمات جديدة للعبة، وقالت إن الإطلاق هو البداية فقط.\n\nالمصدر: IO Interactive، عبر GamesRadar.\n\n#ألعاب #أخبار_الألعاب #007FirstLight",
+   "x": "رسمي: مبيعات 007 First Light تجاوزت 5 ملايين نسخة، ومهمات جديدة في الطريق، بحسب IO Interactive.",
+   "threads": "رسمي: مبيعات 007 First Light تجاوزت 5 ملايين نسخة، ومهمات جديدة في الطريق، بحسب IO Interactive.\n\nالمصدر: IO Interactive، عبر GamesRadar"
+  },
+  "source": "IO Interactive",
+  "date": "11 Dec 2026",
+  "theme": "stylized",
+  "style": "lines",
+  "template": "trailer",
+  "skin": "house",
+  "cut": false,
+  "track": [
+   "007-first-light-you-only-live-once-free-dlc-gematsu-ign.mp4",
+   63.53
+  ],
+  "track_from_first_shot": true,
+  "angle": null,
+  "decision_log": {
+   "source": "server slip build (adv-20261117-server-news-line-editor-model Phase 1)",
+   "template": "trailer: kind numbers; no figure read, so trailer",
+   "skin": "house: genre action: its kit is not built yet (skins.KITS scifi, fantasy)",
+   "footage": "007-first-light-crown-of-aleph-reveal-ign.mp4 from the resolver (https://assets.ign.com/videos/mediaconvert/2026/12/11/1920/180b1222-8b49-4ef1-9192-b46942567b44-1796954599.mp4)",
+   "shots": "server-picked clean stretches in source order (autoshots)",
+   "music": "the trailer's own sound from the first shot (sound ladder: split, music only, franchise theme, our bed)"
+  },
+  "reel_check": {
+   "source read and first report noted": "yes: IO Interactive, Steam news post (https://store.steampowered.com/news/group/38509069/view/692028372031636452); first report: Steam news / GamesRadar 11 Dec 2026 04:10Z",
+   "not already posted (ledger find)": "yes: ledger.py find recorded in the story file at build",
+   "angle before lines": "yes: plain news; the spoken paragraph carries hook and payoff",
+   "one spoken paragraph, lines cut from it in order": "yes: slip.beats() keeps every word in order; the text check confirms it",
+   "names match names-ar": "yes: slip.name_flags() run; flags listed on the result for the editor",
+   "release verbs and house rules": "yes: slip.problems() (Arabic first, no em dash, Western digits, hashtags only on Instagram)",
+   "footage first, official": "yes: https://assets.ign.com/videos/mediaconvert/2026/12/11/1920/180b1222-8b49-4ef1-9192-b46942567b44-1796954599.mp4 from the resolver, decode clean",
+   "credit on every clip": "yes: one credit over every shot",
+   "sound": "yes: trailer sound from the first shot, split per shot on the server",
+   "picture matches the lines": "n/a: shots are picked by the server; the editor reviews the look frames at the ticket"
+  },
+  "opener_hook": "مبيعات 007 First Light\nتتجاوز 5 ملايين نسخة",
+  "hook_short": "5 ملايين نسخة لـ 007 First Light",
+  "hook_names": [
+   "007 First Light"
+  ],
+  "game_aliases": [
+   "007 First Light"
+  ],
+  "opener": {
+   "auto": true
+  },
+  "layout": "showcase",
+  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+  "showcase_bg": "flat",
+  "showcase_rows": 3,
+  "showcase_fit": "full",
+  "story_blocks": true,
+  "head_size": 76,
+  "jingle": "stats",
+  "sound": "stats",
+  "freshness": {
+   "assets": [
+    {
+     "file": "007-first-light-crown-of-aleph-reveal-ign.mp4",
+     "kind": "video",
+     "date": "2026-12-11",
+     "how": "published"
+    },
+    {
+     "file": "007-first-light-you-only-live-once-free-dlc-gematsu-ign.mp4",
+     "kind": "video",
+     "date": "2026-12-10",
+     "how": "dated url"
+    }
+   ],
+   "latest_release": null,
+   "actions": [],
+   "secs": 0.0
+  }
+ }
+}
