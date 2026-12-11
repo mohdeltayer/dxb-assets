@@ -300546,5 +300546,268 @@
   "sound": "trailer",
   "footage": true,
   "upload_secs": 5.0
+ },
+ {
+  "name": "duskbloods-release-march-18-2027-game-informer-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-11T03:18Z",
+  "stages": {
+   "checks": 8.4,
+   "montage": 21.0,
+   "text": 44.6,
+   "audio": 0.6,
+   "outro": 10.9
+  },
+  "total": 85.5,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-11T03:17Z",
+  "finished_at": "2026-12-11T03:18Z",
+  "render_min": 1.42,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "duskbloods-release-march-18-2027-game-informer-nintendo-1.mp4",
+    "start": 13.6,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 1.84,
+    "rows": 720,
+    "zoom": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 1,
+    "file": "duskbloods-release-march-18-2027-game-informer-nintendo-1.mp4",
+    "start": 32.19,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 1.84,
+    "rows": 720,
+    "zoom": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 2,
+    "file": "duskbloods-release-march-18-2027-game-informer-nintendo-1.mp4",
+    "start": 53.65,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 1.84,
+    "rows": 720,
+    "zoom": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 3,
+    "file": "duskbloods-release-march-18-2027-game-informer-nintendo-1.mp4",
+    "start": 82.62,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 1.84,
+    "rows": 720,
+    "zoom": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 4,
+    "file": "duskbloods-release-march-18-2027-game-informer-nintendo-1.mp4",
+    "start": 95.98,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 1.84,
+    "rows": 720,
+    "zoom": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 5,
+    "file": "duskbloods-release-march-18-2027-game-informer-nintendo-1.mp4",
+    "start": 107.36,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 1.84,
+    "rows": 720,
+    "zoom": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 6,
+    "file": "duskbloods-release-march-18-2027-game-informer-nintendo-1.mp4",
+    "start": 130.49,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 1.84,
+    "rows": 720,
+    "zoom": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 7,
+    "file": "duskbloods-release-march-18-2027-game-informer-nintendo-1.mp4",
+    "start": 159.26,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 1.84,
+    "rows": 720,
+    "zoom": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 8,
+    "file": "duskbloods-release-march-18-2027-game-informer-nintendo-1.mp4",
+    "start": 185.75,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 1.84,
+    "rows": 690,
+    "zoom": 2.78,
+    "lowbit": true
+   },
+   {
+    "shot": 9,
+    "file": "duskbloods-release-march-18-2027-game-informer-nintendo-1.mp4",
+    "start": 165.53,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 1.84,
+    "rows": 720,
+    "zoom": 2.67,
+    "lowbit": true
+   }
+  ],
+  "source_summary": {
+   "min_height": 720,
+   "max_zoom": 2.78,
+   "lowbit_shots": 10
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": true,
+   "tool": "cocktail-fork",
+   "clean": true,
+   "separate_secs": 2.7,
+   "audio_secs": 65.9,
+   "music_pct": 14.9,
+   "leak_pct": 0.4,
+   "thresholds": {
+    "leak_max_pct": 5.0,
+    "music_min_pct": 40.0
+   },
+   "cache": {
+    "hit": 9,
+    "miss": 0
+   },
+   "effects_shots": 0,
+   "mix_secs": 1.2,
+   "secs": 4.8,
+   "ladder": "b",
+   "step_a": {
+    "applied": false,
+    "tool": "cocktail-fork",
+    "clean": false,
+    "separate_secs": 10.2,
+    "audio_secs": 65.9,
+    "music_pct": 14.9,
+    "leak_pct": 0.4,
+    "thresholds": {
+     "leak_max_pct": 5.0,
+     "music_min_pct": 40.0
+    },
+    "cache": {
+     "hit": 0,
+     "miss": 9
+    },
+    "reason": "music only 14.9% of the track (< 40.0%)",
+    "secs": 13.9
+   }
+  },
+  "cover_source": "key art",
+  "lifeless": {
+   "score": 46.0,
+   "still_share": 0.427,
+   "longest_still": 3.4,
+   "cuts_per_10s": 0.4,
+   "held_under_text": 0.0,
+   "secs": 25.3,
+   "storybook": false,
+   "mode": "report-only",
+   "over": true
+  },
+  "pipeline": {
+   "fetch": 6.1,
+   "shots": 51.1,
+   "checks": 133.0,
+   "render": 134.4,
+   "after": 43.6
+  },
+  "softgate": {
+   "warnings": 5,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 0,
+     "step": "frames",
+     "why": "kept: soft or blurred (3.0); soft or blurred (3.2)"
+    },
+    {
+     "kind": "picture",
+     "slot": 1,
+     "step": "frames",
+     "why": "kept: soft or blurred (3.3); soft or blurred (3.4)"
+    },
+    {
+     "kind": "picture",
+     "slot": 7,
+     "step": "frames",
+     "why": "moved to duskbloods-release-march-18-2027-game-informer-nintendo-1.mp4 at 159.26 s (soft or blurred (3.5))"
+    },
+    {
+     "kind": "picture",
+     "slot": 8,
+     "step": "frames",
+     "why": "moved to duskbloods-release-march-18-2027-game-informer-nintendo-1.mp4 at 185.75 s (too dark)"
+    },
+    {
+     "kind": "picture",
+     "slot": 9,
+     "step": "frames",
+     "why": "kept: soft or blurred (3.5)"
+    },
+    {
+     "kind": "sound",
+     "slot": "reel",
+     "step": "b",
+     "why": "audio split not applied (music only 14.9% of the track (< 40.0%)) on a trailer track under 9 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or our b"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 369,
+  "queue_wait_secs": 2,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1438,
+  "peak_mem_mb": 3252,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 120968,
+  "peak_disk_mb": 122358,
+  "min_disk_free_mb": 123748,
+  "setup_min": 0.17,
+  "story": "duskbloods-release-march-18-2027-game-informer",
+  "job_sha": "5c85b97a8b2428b33d3eeee1fb4f15796c469f67",
+  "dispatches": 1,
+  "sound": "trailer-music (ladder b: audio split not applied (music only 14.9% of the track (< 40.0%)) on a trailer track under 9 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or our bed.)",
+  "footage": true
  }
 ]
