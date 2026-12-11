@@ -11,7 +11,7 @@
  "source": "ذا غيم أووردز (The Game Awards)",
  "date": "11 Dec 2026",
  "theme": "gold",
- "style": null,
+ "style": "lines",
  "cut": true,
  "track": "bed",
  "bed_reason": "eight games in one Reel, each on its own official trailer: no single trailer stretch runs under all of them; our bed under the whole cut (event kit, 15 Nov)",
@@ -24,17 +24,17 @@
  "sensitive": "none",
  "footage": [
   {
+   "file": "tga-2026-winners-roundup-fresh-the-blood-of-the-dawnwalker-features-tra.mp4",
+   "steam": 3751260,
+   "trailer": "The Blood of the Dawnwalker - Features Trailer",
+   "start": 0,
+   "seconds": 120,
+   "published": "2031-08-26"
+  },
+  {
    "file": "tgaw-gta6.mp4",
    "game": "GTA VI",
    "repo": "live/2026-11-20/gta6-launch-1080.mp4"
-  },
-  {
-   "file": "tgaw-dawnwalker.mp4",
-   "game": "The Blood of Dawnwalker",
-   "steam": 3751260,
-   "trailer": "The Blood of the Dawnwalker - Launch Trailer",
-   "start": 0,
-   "seconds": 120
   },
   {
    "file": "tgaw-pbz.mp4",
@@ -50,25 +50,12 @@
    "url": "https://assets.nintendo.com/video/upload/store/software/switch2/70010000130792/Video/4b2fa8b7887596c8de08f1e18dbbd880e489622cc501b469f6316c3dc383a5a7.mp4"
   },
   {
-   "file": "tgaw-mina.mp4",
-   "game": "Mina the Hollower",
-   "steam": 1875580,
-   "trailer": "Mina the Hollower - Launch Trailer",
-   "start": 0,
-   "seconds": 120
-  },
-  {
    "file": "tgaw-tokon.mp4",
    "game": "MARVEL Tōkon: Fighting Souls",
    "steam": 3787240,
    "trailer": "Launch Trailer",
    "start": 0,
    "seconds": 120
-  },
-  {
-   "file": "tgaw-pokopia.mp4",
-   "game": "Pokémon Pokopia",
-   "url": "https://assets.nintendo.com/video/upload/store/software/switch2/70010000107421/Video/c2929e372108f7d78233bd91069b82e9356225081e9006c90ebe04267b95c0a6.mp4"
   },
   {
    "file": "tgaw-witcher4.mp4",
@@ -87,58 +74,110 @@
  ],
  "shots": [
   [
-   "tgaw-gta6.mp4",
-   0.0,
-   3.5,
-   null
-  ],
-  [
-   "tgaw-gta6.mp4",
-   0.0,
-   6.2,
-   null
-  ],
-  [
-   "tgaw-dawnwalker.mp4",
-   0.0,
-   5.0,
-   null
-  ],
-  [
    "tgaw-pbz.mp4",
-   0.0,
-   4.3,
-   null
-  ],
-  [
-   "tgaw-oot.mp4",
-   0.0,
-   5.5,
-   null
-  ],
-  [
-   "tgaw-mina.mp4",
-   0.0,
-   4.3,
-   null
-  ],
-  [
-   "tgaw-tokon.mp4",
-   0.0,
-   5.0,
-   null
-  ],
-  [
-   "tgaw-pokopia.mp4",
-   0.0,
-   6.4,
-   null
+   56.46,
+   3.5,
+   [
+    [
+     0.0,
+     0.553
+    ]
+   ]
   ],
   [
    "tgaw-witcher4.mp4",
-   0.0,
+   46.07,
+   6.2,
+   [
+    [
+     0.0,
+     0.286
+    ]
+   ]
+  ],
+  [
+   "tga-2026-winners-roundup-fresh-the-blood-of-the-dawnwalker-features-tra.mp4",
+   3.74,
+   3.26,
+   [
+    [
+     0.0,
+     0.409
+    ],
+    [
+     1.697,
+     0.372
+    ]
+   ]
+  ],
+  [
+   "tgaw-pbz.mp4",
+   60.68,
+   6.04,
+   [
+    [
+     0.0,
+     0.57
+    ]
+   ]
+  ],
+  [
+   "tgaw-oot.mp4",
+   11.2,
+   5.5,
+   0.62
+  ],
+  [
+   "tga-2026-winners-roundup-fresh-the-blood-of-the-dawnwalker-features-tra.mp4",
+   6.0,
    4.3,
-   null
+   [
+    [
+     0.0,
+     0.22
+    ]
+   ]
+  ],
+  [
+   "tgaw-tokon.mp4",
+   19.62,
+   5.0,
+   [
+    [
+     0.0,
+     0.486
+    ]
+   ]
+  ],
+  [
+   "tga-2026-winners-roundup-fresh-the-blood-of-the-dawnwalker-features-tra.mp4",
+   10.0,
+   3.29,
+   [
+    [
+     0.0,
+     0.242
+    ],
+    [
+     3.33,
+     0.573
+    ],
+    [
+     5.613,
+     0.597
+    ]
+   ]
+  ],
+  [
+   "tgaw-witcher4.mp4",
+   61.19,
+   7.41,
+   [
+    [
+     0.0,
+     0.623
+    ]
+   ]
   ],
   [
    "tga-logo-a.png",
@@ -334,19 +373,87 @@
   "SOUND: our bed with reason": "bed_reason in the job",
   "PICTURE: nothing graphic": "server shot read; director looks once"
  },
- "shots_auto": [
-  0,
-  1,
-  2,
-  3,
-  4,
-  5,
-  6,
-  7,
-  8
- ],
  "rerender": {
   "reason": "first render stopped at the text check (line opened on «Souls»)",
   "note": "P1 11 Dec: second attempt, the fighting-game line shortened"
+ },
+ "opener": {
+  "auto": true
+ },
+ "layout": "showcase",
+ "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+ "showcase_bg": "flat",
+ "showcase_rows": 3,
+ "showcase_fit": "full",
+ "story_blocks": true,
+ "head_size": 76,
+ "jingle": "digest",
+ "sound": "digest",
+ "art_general": true,
+ "freshness": {
+  "assets": [
+   {
+    "file": "tgaw-gta6.mp4",
+    "kind": "video",
+    "date": null,
+    "how": "unknown"
+   },
+   {
+    "file": "tgaw-dawnwalker.mp4",
+    "kind": "video",
+    "date": "2011-06-16",
+    "how": "steam upload stamp"
+   },
+   {
+    "file": "tgaw-pbz.mp4",
+    "kind": "video",
+    "date": "2026-10-21",
+    "how": "steam upload stamp"
+   },
+   {
+    "file": "tgaw-oot.mp4",
+    "kind": "video",
+    "date": "2026-11-07",
+    "how": "last-modified"
+   },
+   {
+    "file": "tgaw-mina.mp4",
+    "kind": "video",
+    "date": "2026-05-30",
+    "how": "steam upload stamp"
+   },
+   {
+    "file": "tgaw-tokon.mp4",
+    "kind": "video",
+    "date": "2028-08-14",
+    "how": "steam upload stamp"
+   },
+   {
+    "file": "tgaw-pokopia.mp4",
+    "kind": "video",
+    "date": "2026-03-05",
+    "how": "last-modified"
+   },
+   {
+    "file": "tgaw-witcher4.mp4",
+    "kind": "video",
+    "date": "2026-12-11",
+    "how": "published"
+   },
+   {
+    "file": "tga-logo-a.png",
+    "kind": "keyart",
+    "date": null,
+    "how": "unknown"
+   }
+  ],
+  "latest_release": "2026-09-02",
+  "actions": [
+   "newer official trailer first: «The Blood of the Dawnwalker - Features Trailer» (2031-08-26); older than the release (2026-09-02): tgaw-dawnwalker.mp4, tgaw-mina.mp4, tgaw-pokopia.mp4",
+   "older videos left out (the server picks the shots)",
+   "event story: no art of the item found in time; the game's newest general key art, the caption says so"
+  ],
+  "secs": 0.8,
+  "caption_note": "الصورة: صورة رسمية عامة للعبة، لا من المحتوى الجديد."
  }
 }
