@@ -1,10 +1,24 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-11T04:25:03Z",
- "seq": 1579,
+ "generated_at": "2026-12-11T04:30:21Z",
+ "seq": 1580,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 40584,
+   "source": "Nintendo US",
+   "source_kind": "page",
+   "title": "12/10/26 Spyro: A Realm Beyond soars April 2 on Nintendo Switch 2 Prepare to experience true dragon flight as Spyro soars onto the Nintendo Switch™ 2 system in",
+   "url": "https://www.nintendo.com/us/whatsnew/spyro-a-realm-beyond-soars-april-2-on-nintendo-switch-2/",
+   "published": null,
+   "first_seen": "2026-12-11T04:30:15Z",
+   "media": [],
+   "breaking_source": true,
+   "breaking_seq": 1580
+  }
+ ],
+ "recent": [
   {
    "id": 40542,
    "source": "Xbox Wire",
@@ -16,9 +30,7 @@
    "media": [],
    "breaking_source": true,
    "breaking_seq": 1579
-  }
- ],
- "recent": [
+  },
   {
    "id": 40530,
    "source": "Xbox (YouTube)",
@@ -1294,7 +1306,7 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-11T04:25:01Z",
+  "last_poll_at": "2026-12-11T04:30:15Z",
   "sources_enabled": 112,
   "sources_ok": 110,
   "sources_failing": 1,
