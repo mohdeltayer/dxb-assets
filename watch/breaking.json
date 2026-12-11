@@ -1,10 +1,65 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-11T15:52:11Z",
- "seq": 1610,
+ "generated_at": "2026-12-11T16:05:07Z",
+ "seq": 1611,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 41621,
+   "source": "Bungie",
+   "source_kind": "official",
+   "title": "From Symbiosis to Evolved",
+   "url": "https://www.bungie.net/7/en/News/Article/symbiosis_to_evolved",
+   "published": "2026-12-11T16:00Z",
+   "first_seen": "2026-12-11T16:05:05Z",
+   "media": [],
+   "breaking_source": true,
+   "breaking_seq": 1611
+  },
+  {
+   "id": 41622,
+   "source": "Xbox (YouTube)",
+   "source_kind": "youtube",
+   "title": "ARK: Dragontopia Launch Trailer | XBOX",
+   "url": "https://www.youtube.com/watch?v=zRqiVNZrWKY",
+   "published": "2026-12-11T16:00Z",
+   "first_seen": "2026-12-11T16:05:05Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i3.ytimg.com/vi/zRqiVNZrWKY/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=zRqiVNZrWKY"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1611
+  },
+  {
+   "id": 41623,
+   "source": "Xbox (YouTube)",
+   "source_kind": "youtube",
+   "title": "STAR WARS: Knights of the Old Republic Remake™ | Announcement Trailer",
+   "url": "https://www.youtube.com/watch?v=IB3B7MAv15w",
+   "published": "2026-12-11T15:50Z",
+   "first_seen": "2026-12-11T16:05:05Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i2.ytimg.com/vi/IB3B7MAv15w/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=IB3B7MAv15w"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1611
+  }
+ ],
  "recent": [
   {
    "id": 41602,
@@ -1644,50 +1699,13 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1543
-  },
-  {
-   "id": 38753,
-   "source": "Xbox Wire",
-   "source_kind": "official",
-   "title": "Free Play Days – EA SPORTS Takeover: FC 27, Madden NFL 27, NHL 27, and More",
-   "url": "https://news.xbox.com/en-us/2026/12/10/free-play-days-ea-sports-takeover-december-2026/",
-   "published": "2026-12-10T16:00Z",
-   "first_seen": "2026-12-10T16:00:05Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://store-images.s-microsoft.com/image/apps.51278.14192401188976353.df8d7fd5-ec6f-4089-881c-43dae2258f0a.997655f5-2317-4dbf-910b-ed5e072fe70f?w=400&h=600"
-    },
-    {
-     "type": "image",
-     "url": "https://s.w.org/images/core/emoji/17.0.2/72x72/2122.png"
-    },
-    {
-     "type": "image",
-     "url": "https://store-images.s-microsoft.com/image/apps.4812.13686582981429608.e46d9d67-05a1-43f7-b4d1-2b07ba605ed7.14342fbb-1472-469b-a5bd-afd9b2caf518?w=400&h=600"
-    },
-    {
-     "type": "image",
-     "url": "https://store-images.s-microsoft.com/image/apps.53865.13946893262409931.b3886204-881c-4900-8687-2b81238f9715.ba132635-ecf5-49e9-aa50-e584cae016e7?w=400&h=600"
-    },
-    {
-     "type": "image",
-     "url": "https://store-images.s-microsoft.com/image/apps.52613.14544549240223014.0ee775ea-048e-4ed6-92c8-89fdb0c782cb.bee6cb63-e68f-4e90-a119-f674a6f9325c?w=400&h=600"
-    },
-    {
-     "type": "image",
-     "url": "https://store-images.s-microsoft.com/image/apps.47141.13777372456800779.8d056be8-e7d1-4c7c-9d0f-de250958d645.5bf0b65f-b40a-46f9-913a-2a4bff9209ab?w=400&h=600"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1542
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-11T15:50:14Z",
+  "last_poll_at": "2026-12-11T16:05:05Z",
   "sources_enabled": 112,
-  "sources_ok": 111,
+  "sources_ok": 110,
   "sources_failing": 0,
   "failed": []
  }
