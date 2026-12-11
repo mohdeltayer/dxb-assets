@@ -1,0 +1,70 @@
+{
+ "name": "tga-2026-winners-v2",
+ "out": "cards/2026-12/tga-2026-winners-v2-reel-v2.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "story file missing: newsroom/stories/2026-12-11-tga-2026-winners.json"
+  },
+  {
+   "stage": "build gate",
+   "detail": "backdrop: a card-led job (list) carries \"ground_footage\" or \"ground_still\" (moving footage or art, dimmed and credited); with neither, pick a footage-led template"
+  },
+  {
+   "stage": "build gate",
+   "detail": "spoken: 8 sentences: the paragraph is 2 to 3 sentences, each ending on a full stop"
+  },
+  {
+   "stage": "build gate",
+   "detail": "reel_check missing: fill newsroom/reel-check.md into the job as \"reel_check\""
+  },
+  {
+   "stage": "pace",
+   "detail": "pace: nothing changes for 4.4 s at 3.6, 4.3 s at 8.2, 4.7 s at 12.8, 4.3 s at 17.7, 4.3 s at 22.3, 4.7 s at 26.9, 5.1 s at 31.8, 4.4 s at 37.2 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
+  },
+  {
+   "stage": "lifeless",
+   "detail": "lifeless score 55.3 (still_share 0.677, longest still 4.7 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
+  }
+ ],
+ "ladder": [],
+ "job_to_pass_min": 8.5,
+ "at": "2026-12-11T10:13:31Z",
+ "findings": [],
+ "notes": [
+  "length 41.5 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "pace: nothing changes for 4.4 s at 3.6, 4.3 s at 8.2, 4.7 s at 12.8, 4.3 s at 17.7, 4.3 s at 22.3, 4.7 s at 26.9, 5.1 s at 31.8, 4.4 s at 37.2 (change every 4 s)",
+  "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
+  "render_job: lifeless: {\"score\": 55.3, \"still_share\": 0.677, \"longest_still\": 4.7, \"cuts_per_10s\": 1.89, \"held_under_text\": 0.106, \"secs\": 42.4, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}"
+ ],
+ "autofixed": [],
+ "job_sha": "e797ffc7e19032b13f194507a9ed0e8de024a18b",
+ "dispatches": 3,
+ "source_summary": {
+  "min_height": null,
+  "max_zoom": 1.78,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/tga-2026-winners-v2-look-1.jpg",
+  "cards/2026-12/tga-2026-winners-v2-look-2.jpg",
+  "cards/2026-12/tga-2026-winners-v2-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:digest (eight winners, one official still each: no trailer sound belongs under all of them; our bed (event kit, 15 Nov))",
+ "shot_read": null,
+ "job_path": "jobs/done/tga-2026-winners-v2.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.18,
+  "fetch": 0.01,
+  "shots": 0.01,
+  "checks": 0.07,
+  "render": 7.01,
+  "after": 0.38,
+  "job": 7.48
+ }
+}

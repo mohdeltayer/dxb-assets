@@ -305952,5 +305952,123 @@
   "setup_min": 0.48,
   "story": "ace-attorney-new-game-announced-capcom-famitsu",
   "upload_secs": 13.0
+ },
+ {
+  "name": "tga-2026-winners-v2-reel-v2.mp4",
+  "profile": "standard",
+  "at": "2026-12-11T10:12Z",
+  "stages": {
+   "checks": 2.3,
+   "montage": 171.8,
+   "text": 163.8,
+   "audio": 2.5,
+   "outro": 37.0
+  },
+  "total": 377.4,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-11T10:06Z",
+  "finished_at": "2026-12-11T10:12Z",
+  "render_min": 6.29,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "tgaw2-gta6.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 1,
+    "file": "tgaw2-phantom-blade-zero.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 2,
+    "file": "tgaw2-dawnwalker.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 3,
+    "file": "tgaw2-ocarina.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 4,
+    "file": "tgaw2-tokon.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 5,
+    "file": "tgaw2-pokopia.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 6,
+    "file": "tgaw2-galactic-racer.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 7,
+    "file": "tgaw2-witcher4.jpg",
+    "still": true,
+    "zoom": 1.78
+   }
+  ],
+  "source_summary": {
+   "min_height": null,
+   "max_zoom": 1.78,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "key art",
+  "lifeless": {
+   "score": 55.3,
+   "still_share": 0.677,
+   "longest_still": 4.7,
+   "cuts_per_10s": 1.89,
+   "held_under_text": 0.106,
+   "secs": 42.4,
+   "storybook": false,
+   "mode": "report-only",
+   "over": true
+  },
+  "pipeline": {
+   "fetch": 0.6,
+   "shots": 0.3,
+   "checks": 1.7,
+   "render": 422.8,
+   "after": 22.9
+  },
+  "softgate": {
+   "warnings": 5,
+   "ladder": []
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 449,
+  "queue_wait_secs": 2,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1316,
+  "peak_mem_mb": 4708,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 129901,
+  "peak_disk_mb": 135034,
+  "min_disk_free_mb": 111072,
+  "setup_min": 0.18,
+  "story": "tga-2026-winners-v2",
+  "job_sha": "e797ffc7e19032b13f194507a9ed0e8de024a18b",
+  "dispatches": 2,
+  "sound": "bed:digest (eight winners, one official still each: no trailer sound belongs under all of them; our bed (event kit, 15 Nov))",
+  "footage": false
  }
 ]
