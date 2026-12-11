@@ -1,19 +1,51 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-11T16:05:07Z",
- "seq": 1611,
+ "generated_at": "2026-12-11T16:20:18Z",
+ "seq": 1612,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
   {
-   "id": 41621,
-   "source": "Bungie",
-   "source_kind": "official",
-   "title": "From Symbiosis to Evolved",
-   "url": "https://www.bungie.net/7/en/News/Article/symbiosis_to_evolved",
+   "id": 41624,
+   "source": "PlayStation (YouTube)",
+   "source_kind": "youtube",
+   "title": "Hollow Knight: Silksong - Sea of Sorrow Launch Trailer | PS5 & PS4 Games",
+   "url": "https://www.youtube.com/watch?v=-8STvr0068I",
    "published": "2026-12-11T16:00Z",
+   "first_seen": "2026-12-11T16:20:15Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i2.ytimg.com/vi/-8STvr0068I/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=-8STvr0068I"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1612
+  }
+ ],
+ "recent": [
+  {
+   "id": 41623,
+   "source": "Xbox (YouTube)",
+   "source_kind": "youtube",
+   "title": "STAR WARS: Knights of the Old Republic Remake™ | Announcement Trailer",
+   "url": "https://www.youtube.com/watch?v=IB3B7MAv15w",
+   "published": "2026-12-11T15:50Z",
    "first_seen": "2026-12-11T16:05:05Z",
-   "media": [],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i2.ytimg.com/vi/IB3B7MAv15w/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=IB3B7MAv15w"
+    }
+   ],
    "breaking_source": true,
    "breaking_seq": 1611
   },
@@ -39,28 +71,17 @@
    "breaking_seq": 1611
   },
   {
-   "id": 41623,
-   "source": "Xbox (YouTube)",
-   "source_kind": "youtube",
-   "title": "STAR WARS: Knights of the Old Republic Remake™ | Announcement Trailer",
-   "url": "https://www.youtube.com/watch?v=IB3B7MAv15w",
-   "published": "2026-12-11T15:50Z",
+   "id": 41621,
+   "source": "Bungie",
+   "source_kind": "official",
+   "title": "From Symbiosis to Evolved",
+   "url": "https://www.bungie.net/7/en/News/Article/symbiosis_to_evolved",
+   "published": "2026-12-11T16:00Z",
    "first_seen": "2026-12-11T16:05:05Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i2.ytimg.com/vi/IB3B7MAv15w/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=IB3B7MAv15w"
-    }
-   ],
+   "media": [],
    "breaking_source": true,
    "breaking_seq": 1611
-  }
- ],
- "recent": [
+  },
   {
    "id": 41602,
    "source": "Xbox (YouTube)",
@@ -1703,7 +1724,7 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-11T16:05:05Z",
+  "last_poll_at": "2026-12-11T16:20:15Z",
   "sources_enabled": 112,
   "sources_ok": 110,
   "sources_failing": 0,
