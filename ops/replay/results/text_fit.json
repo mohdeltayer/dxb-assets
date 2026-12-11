@@ -1,0 +1,1601 @@
+{
+ "station": "text_fit",
+ "groups": {
+  "named": [
+   {
+    "result": "fixed",
+    "applies": true,
+    "drops": false,
+    "expect_met": true,
+    "what": "covered by ops/replay/textfit-fixture.json: 17 of 17 met",
+    "case": "the 11 word-list sentences"
+   }
+  ],
+  "stopped_10dec": [
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": true,
+    "drops": false,
+    "lines": [
+     "وهي لعبة تقمص أدوار بعالم مفتوح\nومنظور الشخص الأول، مستوحاة",
+     "من ألعاب The Elder Scrolls\nالكلاسيكية",
+     "وبحسب العرض الرسمي،\nلكل شخصية في العالم جدول يومي",
+     "ورأي في ملابسك المتسخة\nأو في عرقك الغريب عنها"
+    ],
+    "reading": [
+     1,
+     1
+    ],
+    "case": "2026-12-10-ardenfall-early-access-jan-25-steam"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": true,
+    "drops": false,
+    "lines": [
+     "تحتفل بليزارد بمرور ثلاثين\nعامًا على منصة Battle.net",
+     "بحزم جديدة تشمل Diablo IV\nو World of Warcraft",
+     "وألعابًا أخرى،\nبحسب موقع RPG Site"
+    ],
+    "reading": [
+     0,
+     0
+    ],
+    "case": "2026-12-10-battle-net-30-years-bundles-rpg-site"
+   },
+   {
+    "result": "fixed",
+    "what": "lines 1-2: re-broken at whole clauses; lines 1-2: reading time: two whole clauses share one line; lines 1-2: reading time: a line is still short of its shots; the render lengthens the shot under it",
+    "expect_met": null,
+    "applies": true,
+    "drops": false,
+    "lines": [
+     "تتوفر اللعبة مجانًا\nعلى Steam حتى 11 ديسمبر،\nوتبقى في مكتبة اللاعب.",
+     "وسعرها المعتاد 14.99 دولار،\nوصدرت عام 2013"
+    ],
+    "reading": [
+     1,
+     1
+    ],
+    "case": "2026-12-10-call-of-juarez-gunslinger-free-steam-until-dec-11"
+   },
+   {
+    "result": "fixed",
+    "what": "lines 1-6: re-broken at whole clauses",
+    "expect_met": null,
+    "applies": true,
+    "drops": false,
+    "lines": [
+     "أعلنت Cygames أنها ستنقل خمس ألعاب،",
+     "منها لعبة Umamusume\nولعبة Granblue Fantasy،",
+     "إلى خوادم أمازون بعد اختراق\nللخوادم التي كانت تستضيفها.",
+     "وأكدت الشركة تسرب\nبعض بيانات استخدام الألعاب،",
+     "وقالت إن الأسماء والعناوين وأرقام\nالهواتف والبريد الإلكتروني لم تتأثر.",
+     "وتستهدف الشركة عودة\nالخدمة في أواخر ديسمبر."
+    ],
+    "reading": [
+     0,
+     0
+    ],
+    "case": "2026-12-10-cygames-aws-migration-data-leak-denfaminicogamer"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": true,
+    "drops": false,
+    "lines": [
+     "وآخر عرض للعبة\nكان في ديسمبر 2021",
+     "وأكدت الشركة هذا العام\nأنها ما زالت قيد التطوير"
+    ],
+    "reading": [
+     0,
+     0
+    ],
+    "case": "2026-12-10-dokev-gameplay-premiere-dec-16-pearl-abyss"
+   },
+   {
+    "result": "pass",
+    "what": "no text in the job",
+    "expect_met": null,
+    "applies": false,
+    "drops": false,
+    "case": "2026-12-10-duskbloods-brazil-rating"
+   },
+   {
+    "result": "pass",
+    "what": "no text in the job",
+    "expect_met": null,
+    "applies": false,
+    "drops": false,
+    "case": "2026-12-10-ea-savvy-merger-ft-4gamer"
+   },
+   {
+    "result": "pass",
+    "what": "no text in the job",
+    "expect_met": null,
+    "applies": false,
+    "drops": false,
+    "case": "2026-12-10-genshin-anastasya-character-teaser"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": true,
+    "drops": false,
+    "lines": [
+     "قد لا يصل الطور الجماعي\nللعبة GTA VI قبل صيف 2027.",
+     "بحسب مصادر تحدثت إلى موقع كوتاكو،\nوقد يبدأ بنسخة تجريبية.",
+     "ولم تؤكد روكستار الخبر بعد،\nولم تعلن عن الطور الجماعي رسميًا."
+    ],
+    "reading": [
+     0,
+     0
+    ],
+    "case": "2026-12-10-gta-vi-online-not-before-summer-2027-kotaku"
+   },
+   {
+    "result": "pass",
+    "what": "no text in the job",
+    "expect_met": null,
+    "applies": false,
+    "drops": false,
+    "case": "2026-12-10-gta-vi-online-summer-2027-kotaku"
+   },
+   {
+    "result": "fixed",
+    "what": "cover hook: hook_short «تصل Reflex 2 إلى لعبة The Finals» (shortened by rule; the hook is drawn first when it fits)",
+    "expect_met": null,
+    "applies": true,
+    "drops": false,
+    "lines": [
+     "أطلقت إنفيديا تقنية Reflex 2\nفي لعبة The Finals",
+     "على الحاسوب،\nبحسب موقع PC Gamer",
+     "وتقول إنفيديا إن التقنية تخفض\nزمن التأخر حتى 74 في المئة،",
+     "ويأمل الموقع أن تنضم\nألعاب أخرى قريبًا",
+     "وكانت الشركة قد أعلنت\nالتقنية في يناير 2025،",
+     "وذكرت The Finals بين\nأولى الألعاب الداعمة"
+    ],
+    "reading": [
+     1,
+     1
+    ],
+    "case": "2026-12-10-nvidia-reflex-2-the-finals-pc-gamer"
+   },
+   {
+    "result": "pass",
+    "what": "no text in the job",
+    "expect_met": null,
+    "applies": false,
+    "drops": false,
+    "case": "2026-12-10-professor-layton-new-world-of-steam-out-now"
+   },
+   {
+    "result": "pass",
+    "what": "no text in the job",
+    "expect_met": null,
+    "applies": false,
+    "drops": false,
+    "case": "2026-12-10-sonic-the-hedgehog-4-first-trailer"
+   },
+   {
+    "result": "fixed",
+    "what": "lines 1-3: re-broken at whole clauses; lines 1-3: a long clause re-broken at a phrase boundary",
+    "expect_met": null,
+    "applies": true,
+    "drops": false,
+    "lines": [
+     "وبهذا الرقم تعادل اللعبة\nأعلى مبيعات في تاريخ السلسلة،",
+     "وهو رقم الجزء الخامس.\nوستنضم إليها شخصية Tifa",
+     "من Final Fantasy VII Remake\nفي أوائل 2027."
+    ],
+    "reading": [
+     0,
+     0
+    ],
+    "case": "2026-12-10-street-fighter-6-8-million-capcom"
+   },
+   {
+    "result": "pass",
+    "what": "no text in the job",
+    "expect_met": null,
+    "applies": false,
+    "drops": false,
+    "case": "2026-12-10-ufc-6-pride-fc-gameplay-trailer"
+   },
+   {
+    "result": "pass",
+    "what": "no text in the job",
+    "expect_met": null,
+    "applies": false,
+    "drops": false,
+    "case": "2026-12-10-wow-forever-raid-harder-than-expected-pc-gamer"
+   }
+  ],
+  "published_60": [
+   {
+    "result": "fixed",
+    "what": "lines 1-3: rewrapped",
+    "expect_met": null,
+    "applies": true,
+    "drops": false,
+    "lines": [
+     "كشف مطورو ‎007 First Light\nأول مهمة 00 فيها،\nواسمها Crown of Aleph",
+     "تؤدي فيها المغنية Doja Cat\nدور Neenee",
+     "وستصل المهمة في فبراير 2027"
+    ],
+    "reading": [
+     0,
+     0
+    ],
+    "case": "2026-12-11-007-first-light-crown-of-aleph-00-mission-february-2027-io-interactive"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": true,
+    "drops": false,
+    "lines": [
+     "أطلقت Gray Zone Warfare تعاونًا\nمع لعبة Escape from Tarkov",
+     "تجمع حزمة على Steam اللعبتين\nبتخفيض 10 بالمئة حتى 18 ديسمبر",
+     "ويشمل التعاون مكافآت Twitch Drops\nللعبتين بدءًا من اليوم"
+    ],
+    "reading": [
+     1,
+     1
+    ],
+    "case": "2026-12-11-gray-zone-warfare-escape-from-tarkov-allied-ops-bundle-madfinger"
+   },
+   {
+    "result": "fixed",
+    "what": "lines 1-2: reading time: two whole clauses share one line",
+    "expect_met": null,
+    "applies": true,
+    "drops": false,
+    "lines": [
+     "وهي أحدث أجزاء سلسلة القتال\nالشهيرة، من تطوير بانداي نامكو،\nوصدرت على الحاسب في 25 يناير 2024"
+    ],
+    "reading": [
+     1,
+     0
+    ],
+    "case": "2026-12-10-tekken-8-arabic-steam"
+   },
+   {
+    "result": "fixed",
+    "what": "lines 1-4: re-broken at whole clauses; lines 1-4: reading time: a line is still short of its shots; the render lengthens the shot under it",
+    "expect_met": null,
+    "applies": true,
+    "drops": false,
+    "lines": [
+     "صدرت اليوم توسعة Sea of Sorrow\nالمجانية للعبة Silksong",
+     "تبحر فيها Hornet\nفوق محيط Pharloom المنسي وتحته،",
+     "بين الجزر والحصون.",
+     "وتواجه فيها زعماء جددًا،\nوهي متاحة لكل من يملك اللعبة"
+    ],
+    "reading": [
+     1,
+     1
+    ],
+    "case": "2026-12-11-hollow-knight-silksong-sea-of-sorrow-out-now-free-team-cherry"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": true,
+    "drops": false,
+    "lines": [
+     "أعلنت كابكوم عن لعبة\nباسم Ace Attorney: Next Chapter.",
+     "يكتبها ويخرجها مبتكر السلسلة\nشو تاكومي (Shu Takumi).",
+     "ستصدر على الحاسب والمنصات\nالحالية، ولم يُحدد موعدها بعد."
+    ],
+    "reading": [
+     0,
+     0
+    ],
+    "case": "2026-12-11-ace-attorney-new-game-announced-capcom-famitsu"
+   },
+   {
+    "result": "fixed",
+    "what": "lines 1-5: re-broken at whole clauses; lines 1-5: a long clause re-broken at a phrase boundary",
+    "expect_met": null,
+    "applies": true,
+    "drops": false,
+    "lines": [
+     "كشفت VOID Publishing\nخلال The Game Awards",
+     "عن لعبة Warrants: A Ready or Not Story،\nأول ألعابها",
+     "تدور الأحداث في مدينة لوس سوينوس\nنفسها التي شهدت لعبة Ready or Not،",
+     "ويؤدي اللاعب دور ضابط\nينفذ مذكرات توقيف وحده،",
+     "في قضية تبدأ بأمر عادي\nثم تتحول إلى تحقيق أكبر.",
+     "ستصدر اللعبة في 2027 على الحاسب\nو PS5 و Xbox Series X|S"
+    ],
+    "reading": [
+     1,
+     0
+    ],
+    "case": "2026-12-11-warrants-a-ready-or-not-story-announced-2027-void-games-press"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": true,
+    "drops": false,
+    "lines": [
+     "وكشف العرض الجديد آلية\nجديدة اسمها Umbral Grapple،",
+     "وبدأ الحجز المسبق\nعلى أغلب المنصات"
+    ],
+    "reading": [
+     0,
+     0
+    ],
+    "case": "2026-12-11-lords-of-the-fallen-ii-release-april-29-2027-gematsu-famitsu"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": true,
+    "drops": false,
+    "lines": [
+     "فازت Grand Theft Auto VI\nمن روكستار بجائزة لعبة العام",
+     "في حفل The Game Awards 2026،\nوخرجت من الحفل بثماني جوائز،",
+     "منها أفضل إخراج وأفضل قصة\nوأفضل موسيقى وأفضل أداء"
+    ],
+    "reading": [
+     0,
+     0
+    ],
+    "case": "2026-12-11-tga-2026-game-of-the-year-gta-vi"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": true,
+    "drops": false,
+    "lines": [
+     "وتفيد تقارير بأن سعر\nاللعبة 69.99 دولارًا والنسخة",
+     "الخاصة 189.99 دولارًا،\nولم تؤكد Nintendo الأسعار بعد",
+     "تصدر اللعبة في 18 مارس 2027"
+    ],
+    "reading": [
+     1,
+     1
+    ],
+    "case": "2026-12-11-duskbloods-collectors-edition-march-18-nintendo-of-america"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": true,
+    "drops": false,
+    "lines": [
+     "أعلن مطورو Witchfire\nخلال The Game Awards",
+     "أن النسخة الكاملة 1.0 ستصدر\nفي 16 فبراير 2027،",
+     "بعد نحو عشر سنوات من التطوير",
+     "اللعبة تجمع بين الصعوبة المستوحاة\nمن Souls ونمط roguelite في إطار",
+     "رعب فانتازي مظلم، وبدأ وصولها\nالمبكر على Steam في سبتمبر 2024"
+    ],
+    "reading": [
+     0,
+     0
+    ],
+    "case": "2026-12-11-witchfire-release-february-16-2027-game-awards-games-press"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": true,
+    "drops": false,
+    "lines": [
+     "تضم التجربة مهمة من بداية\nاللعبة على متن محطة مدارية، وقد",
+     "تستغرق أكثر من ساعة، ويمكن اللعب\nفيها بشخصية جون ذكرًا أو أنثى",
+     "تصدر اللعبة كاملة\nفي 7 أبريل 2027،",
+     "والحجز المسبق مفتوح"
+    ],
+    "reading": [
+     0,
+     0
+    ],
+    "case": "2026-12-11-exodus-demo-out-now-april-7-2027-push-square"
+   },
+   {
+    "result": "fixed",
+    "what": "lines 1-4: re-broken at whole clauses; lines 1-4: a long clause re-broken at a phrase boundary; lines 1-4: reading time: two whole clauses share one line; lines 1-4: reading time: a line is still short of its shots; the render lengthens the | left: reading findings 0 -> 1",
+    "expect_met": null,
+    "applies": true,
+    "drops": false,
+    "lines": [
+     "حددت FromSoftware موعد\nإصدار The Duskbloods\nفي 18 مارس 2027،",
+     "وذلك خلال The Game Awards\nمع عرض جديد للعبة.",
+     "اللعبة حصرية لجهاز Switch 2\nوتعتمد على اللعب الجماعي،",
+     "وكان إصدارها متوقعًا في 2026\nقبل أن تُؤجَّل في أواخر أكتوبر"
+    ],
+    "reading": [
+     0,
+     1
+    ],
+    "case": "2026-12-11-duskbloods-release-march-18-2027-game-informer"
+   },
+   {
+    "result": "fixed",
+    "what": "lines 1-5: re-broken at whole clauses; lines 1-5: smaller text block: 48 px; lines 1-5: a long clause re-broken at a phrase boundary; lines 1-5: reading time: two whole clauses share one line; lines 1-5: reading time: a line is still short  | left: reading findings 0 -> 1",
+    "expect_met": null,
+    "applies": true,
+    "drops": false,
+    "lines": [
+     "كشفت Focus Entertainment\nعن موعد إصدار لعبة CLUTCH",
+     "في 8 مارس 2027 خلال The Game Awards.",
+     "اللعبة سباقات عالم مفتوح\nمن تطوير Maverick Games",
+     "التي يقودها مطورون سابقون\nفي Forza Horizon،\nوتدور أحداثها في موناكو",
+     "والريفييرا الفرنسية\nحول الأخوين ثيو وكاس مارشال."
+    ],
+    "reading": [
+     0,
+     1
+    ],
+    "case": "2026-12-11-clutch-release-march-8-2027-push-square"
+   },
+   {
+    "result": "fixed",
+    "what": "lines 1-4: rewrapped",
+    "expect_met": null,
+    "applies": true,
+    "drops": false,
+    "lines": [
+     "عرضت CD Projekt Red\nخلال The Game Awards إعلانًا",
+     "جديدًا للعبة The Witcher 4،\nوتصدر في 2028",
+     "تظهر فيه سيري بطلةً للعبة وقد\nصارت من الـ Witchers، ويظهر",
+     "جيرالت قرب نهاية العرض،\nكما أُعلنت مشاركة ليدي\nغاغا في طاقم التمثيل"
+    ],
+    "reading": [
+     0,
+     0
+    ],
+    "case": "2026-12-11-witcher-4-new-trailer-game-awards-2028-game-spark"
+   },
+   {
+    "result": "fixed",
+    "what": "lines 1-3: reading time: two whole clauses share one line",
+    "expect_met": null,
+    "applies": true,
+    "drops": false,
+    "lines": [
+     "ويظهر في عالم القصر\nالمسكون فينسنت فالنتاين\nمن Final Fantasy شريكًا لسورا.",
+     "وتصدر اللعبة في أواخر 2027"
+    ],
+    "reading": [
+     1,
+     0
+    ],
+    "case": "2026-12-11-kingdom-hearts-iv-zootopia-haunted-mansion-late-2027-square-enix"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": true,
+    "drops": false,
+    "lines": [
+     "كشف استوديو Spiderling Studios\nعن لعبة Besiege Together،",
+     "الجزء التعاوني من سلسلة محاكاة\nالحصار والتدمير Besiege",
+     "يبني فيها حتى أربعة\nلاعبين آلات حربية معًا،",
+     "ثم يشغلونها بأنفسهم في حصار\nالقلاع دون أن يموتوا",
+     "وستصدر اللعبة على الحاسب\nعبر Steam في أواخر 2027"
+    ],
+    "reading": [
+     0,
+     0
+    ],
+    "case": "2026-12-11-besiege-together-announced-pc-gematsu"
+   },
+   {
+    "result": "fixed",
+    "what": "lines 1-5: re-broken at whole clauses; lines 1-5: a long clause re-broken at a phrase boundary; lines 1-5: reading time: two whole clauses share one line; lines 1-5: reading time: a line is still short of its shots; the render lengthens the",
+    "expect_met": null,
+    "applies": true,
+    "drops": false,
+    "lines": [
+     "وضع معجبو BioWare شاحنة بلافتة إعلانية\nأمام مسرح بيكوك في لوس أنجلس، حيث يقام\nحفل The Game Awards، وكُتب عليها: «جيف،",
+     "ساعدنا في إنقاذ Mass Effect».\nوتدور الشاحنة حول المسرح",
+     "وهي تبث أغنية «Uncharted Worlds»\nمن موسيقى اللعبة.",
+     "وبحسب تقرير كوتاكو، تأتي الحملة\nبعد نحو شهرين من إغلاق BioWare\nوإلغاء Mass Effect: Universe،",
+     "وتحمل أيضًا رسائل من Players Alliance\nونقابة عمال ألعاب الفيديو."
+    ],
+    "reading": [
+     1,
+     1
+    ],
+    "case": "2026-12-10-mass-effect-billboard-truck-game-awards-kotaku"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": true,
+    "drops": false,
+    "lines": [
+     "ويأتي الموسم الجديد بمحتوى\nإضافي للعبة التعاونية"
+    ],
+    "reading": [
+     0,
+     0
+    ],
+    "case": "2026-12-10-deep-rock-galactic-season-7-launch-ghostship"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": true,
+    "drops": false,
+    "lines": [
+     "تضم النسخ الجديدة إضافات\nاللعبة وإنجازات جديدة",
+     "ودعم Xbox Play Anywhere ودقة 4K\nبمعدل 60 إطارًا في الثانية"
+    ],
+    "reading": [
+     0,
+     0
+    ],
+    "case": "2026-12-10-bioshock-legacy-edition-game-pass-pure-xbox"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": true,
+    "drops": false,
+    "lines": [
+     "أصدرت موجانغ حزمة Shrek\nالجديدة في Minecraft،",
+     "وهي متوفرة الآن\nفي السوق وغرفة الملابس",
+     "تضم حزمة الأزياء شخصيات Shrek\nو Fiona و Donkey و Puss in Boots،",
+     "وتتوفر عناصر منفصلة لتصميم\nالشخصية مثل أذني الحمار",
+     "وقبعة Lord Farquaad، إضافة\nإلى حركات تعبيرية مثل زئير Shrek"
+    ],
+    "reading": [
+     1,
+     1
+    ],
+    "case": "2026-12-10-minecraft-shrek-dlc-marketplace-mojang"
+   },
+   {
+    "result": "fixed",
+    "what": "lines 1-4: rewrapped",
+    "expect_met": null,
+    "applies": true,
+    "drops": false,
+    "lines": [
+     "حزمة Rockstar متوفرة الآن",
+     "للعبة HITMAN World of Assassination",
+     "وتقدم أزياء وأسلحة ومعدات وعناصر\nتزيين للمخبأ في وضع Freelancer،",
+     "مستوحاة من أسلوب نجوم الروك"
+    ],
+    "reading": [
+     0,
+     0
+    ],
+    "case": "2026-12-10-hitman-rockstar-pack-io-interactive"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": true,
+    "drops": false,
+    "lines": [
+     "وهي مغامرة ملونة يقفز فيها\nاللاعب بين المراحل، ويمكن لعبها",
+     "مع الأصدقاء، وصدرت اللعبة\nعلى الحاسب في 27 أكتوبر 2022"
+    ],
+    "reading": [
+     0,
+     0
+    ],
+    "case": "2026-12-10-sackboy-big-adventure-arabic-dub-steam"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": true,
+    "drops": false,
+    "lines": [
+     "أعلنت Pocketpair أسبوعًا\nمجانيًا للعبة Palworld على Steam",
+     "يمكن لجميع اللاعبين تجربة\nاللعبة كاملة مجانًا من 10 ديسمبر",
+     "حتى 14 ديسمبر الساعة العاشرة\nصباحًا بتوقيت المحيط الهادئ",
+     "وتنتقل ملفات الحفظ إلى النسخة\nالكاملة لمن يشتريها لاحقًا",
+     "وتصل يوم 15 ديسمبر الإضافة",
+     "الكبرى Side by Side التي تتيح\nضم زعماء الأبراج إلى فريقك"
+    ],
+    "reading": [
+     0,
+     0
+    ],
+    "case": "2026-12-10-palworld-free-weekend-steam-dec-14-pocketpair"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": true,
+    "drops": false,
+    "lines": [
+     "تضم المجموعة خمسة أزياء للناجين\nتعيد فريق Scooby-Doo كاملًا،",
+     "وتُشترى من داخل اللعبة\nبمبلغ 1080 من Auric Cells",
+     "وكان الإعلان\nعن المجموعة قد جاء",
+     "في يونيو خلال بث\nالذكرى العاشرة للعبة"
+    ],
+    "reading": [
+     0,
+     0
+    ],
+    "case": "2026-12-10-dead-by-daylight-scooby-doo-collection-insider-gaming"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": true,
+    "drops": false,
+    "lines": [
+     "صدرت اليوم\nإضافة You Only Live Once المجانية",
+     "للعبة 007 First Light\nمن استوديو IO Interactive",
+     "تضيف الإضافة وضعين جديدين للعب،\nوأداة جديدة اسمها G2 Glasses،",
+     "إضافة إلى أشكال جديدة للأسلحة\nوالملابس في وضع TacSim",
+     "اللعبة متوفرة الآن على PS5\nو Xbox Series والحاسب عبر Steam",
+     "و Epic Games Store، وستصدر\nعلى Switch 2 في 18 مارس 2027"
+    ],
+    "reading": [
+     0,
+     0
+    ],
+    "case": "2026-12-10-007-first-light-you-only-live-once-free-dlc-gematsu"
+   },
+   {
+    "result": "fixed",
+    "what": "lines 1-4: reading time: two whole clauses share one line",
+    "expect_met": null,
+    "applies": true,
+    "drops": false,
+    "lines": [
+     "أعلنت Xbox أن ألعاب EA SPORTS\nستكون متاحة",
+     "للتجربة مجانًا لفترة\nمحدودة ضمن Free Play Days",
+     "وتشمل القائمة FC 27\nو Madden NFL 27 و NHL 27 وألعابًا\nأخرى، بحسب مدونة Xbox Wire."
+    ],
+    "reading": [
+     1,
+     0
+    ],
+    "case": "2026-12-10-xbox-free-play-days-ea-sports-fc-27-madden-nhl"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": true,
+    "drops": false,
+    "lines": [
+     "سيخرج الفيلم يوان فانيز،\nمبتكر اللعبة،",
+     "وسيشاركه الكتابة جان لوك كانو،\nكاتب Life is Strange",
+     "وتدور القصة في أربعة أيام\nقبل انتخابات دولة بيتريا الخيالية",
+     "وقد لعب اللعبة أكثر من 4.6 مليون\nلاعب حول العالم منذ 2021"
+    ],
+    "reading": [
+     0,
+     0
+    ],
+    "case": "2026-12-10-road-96-animated-film-digixart-sacrebleu-games-press"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": true,
+    "drops": false,
+    "lines": [],
+    "reading": [
+     0,
+     0
+    ],
+    "case": "2026-12-10-tga-what-to-expect-narrated"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": true,
+    "drops": false,
+    "lines": [
+     "أعلنت آشا شارما، رئيسة Xbox،\nأن الجهاز حصل في 2026 على أكثر",
+     "من 50 تحسينًا في تجربة الكونسول،\nبينها خلفيات ديناميكية",
+     "مخصصة وأنيميشن بدء تشغيل\nمتعددة وأسماء لاعبين أطول",
+     "وتقول إن كثيرًا منها جاء\nبفضل ملاحظات المشتركين",
+     "في برنامج Xbox Insiders،\nوإن العمل مستمر"
+    ],
+    "reading": [
+     0,
+     0
+    ],
+    "case": "2026-12-10-xbox-50-console-improvements-2026-asha-sharma-pure-xbox"
+   },
+   {
+    "result": "fixed",
+    "what": "lines 1-4: reading time: two whole clauses share one line",
+    "expect_met": null,
+    "applies": true,
+    "drops": false,
+    "lines": [
+     "وستُسحب الحزمة من المتجر\nفي 31 ديسمبر، ومن يحصل عليها\nقبل ذلك يحتفظ بها في مكتبته.",
+     "أما حزمة العطلة الخاصة\nبـ Ichiban فليست مجانية.\nولم تؤكد الشركة الخبر بعد."
+    ],
+    "reading": [
+     2,
+     0
+    ],
+    "case": "2026-12-10-dave-the-diver-godzilla-pack-free-ps5-delisting-push-square"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": true,
+    "drops": false,
+    "lines": [
+     "صدرت اليوم لعبة Attack on Titan 3\nمن كوي تيكمو (Koei Tecmo)",
+     "على الحاسوب و PS5\nو Xbox Series X|S و Switch 2",
+     "وتروي اللعبة قصة\nسلسلة Attack on Titan من البداية",
+     "إلى النهاية، وتجمع أحداث\nالسلسلة في عمل واحد",
+     "ويؤدي اللاعب دور جندي\nأصلي في فيلق الاستطلاع"
+    ],
+    "reading": [
+     0,
+     0
+    ],
+    "case": "2026-12-10-attack-on-titan-3-launch-out-now-nintendo"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": true,
+    "drops": false,
+    "lines": [
+     "وصدرت اللعبة على PS5 و Switch 2\nو Switch والحاسوب عبر Steam",
+     "وهي جزء جديد من سلسلة باعت أكثر\nمن 20 مليون نسخة حول العالم"
+    ],
+    "reading": [
+     0,
+     0
+    ],
+    "case": "2026-12-10-professor-layton-new-world-of-steam-500k-level5"
+   },
+   {
+    "result": "pass",
+    "what": "cover hook: no form fits two lines by the estimate; the cover's own font check decides",
+    "expect_met": null,
+    "applies": true,
+    "drops": false,
+    "lines": [],
+    "reading": [
+     0,
+     0
+    ],
+    "case": "2026-12-10-famitsu-nov30-dec6-sales"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": true,
+    "drops": false,
+    "lines": [
+     "أطلقت ريميدي تجربة مجانية\nللعبة Control Resonant على Steam،",
+     "مع التحديث 1.5\nوهو أكبر تحديث للعبة حتى الآن",
+     "ويضيف التحديث وضع التصوير\nووضع القصة لتخفيف القتال",
+     "وتتضمن التجربة المهمة\nالأولى وساحة التدريب",
+     "ومهمة Into the Sinkhole، ويمكن\nنقل التقدم إلى اللعبة الكاملة",
+     "أما نسختا PS5 و Xbox Series X\nفتصلهما التجربة في أوائل 2027"
+    ],
+    "reading": [
+     0,
+     0
+    ],
+    "case": "2026-12-10-control-resonant-update-1-5-free-demo-polygon"
+   },
+   {
+    "result": "pass",
+    "what": "no text in the job",
+    "expect_met": null,
+    "applies": false,
+    "drops": false,
+    "case": "2026-12-10-kotor-remake-leaked-trailer-microsoft-store"
+   },
+   {
+    "result": "fixed",
+    "what": "lines 1-4: rewrapped",
+    "expect_met": null,
+    "applies": true,
+    "drops": false,
+    "lines": [
+     "ستصدر مجموعة ألعاب Raiden Fighters المحسنة\nعلى Steam في 24 ديسمبر،",
+     "وتضم ألعاب السلسلة الثلاث\nبنسخها اليابانية والعالمية",
+     "وتضيف المجموعة 30 مقطوعة موسيقية\nجديدة التوزيع، وطور تدريب،",
+     "ومرشحات تحاكي الشاشات القديمة،\nودعم الشاشة العمودية"
+    ],
+    "reading": [
+     0,
+     0
+    ],
+    "case": "2026-12-10-raiden-fighters-remix-collection-steam-dec-24"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": true,
+    "drops": false,
+    "lines": [
+     "وهي لعبة تعاونية فكاهية\nتقود فيها قطيعًا من الكلاب",
+     "في عالم خالٍ من البشر، بحثًا\nعن بيت جديد بين روبوتات التوصيل",
+     "وستصل اللعبة إلى الحاسب،\nولم يُعلن موعد صدورها بعد"
+    ],
+    "reading": [
+     1,
+     1
+    ],
+    "case": "2026-12-10-dogs-vs-robots-reveal-day-of-the-devs-tender-claws"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": true,
+    "drops": false,
+    "lines": [
+     "لعبة A Wasteland Full of Cats متوفرة\nالآن على Steam بسعر 8.99 دولارات",
+     "تدور اللعبة في عالم Fallout،\nوتطلب منك البحث عن قطط",
+     "مختبئة في أماكن مألوفة من السلسلة\nباستخدام جهاز Pip-Kitty",
+     "تطورها Devcats،\nوبحسب موقع Insider Gaming بالتعاون",
+     "مع Bethesda Game Studios،\nوسيذهب ما يصل إلى 250 ألف دولار",
+     "من مبيعاتها لمنظمة Dallas Pets Alive\nلإعادة تأهيل القطط"
+    ],
+    "reading": [
+     0,
+     0
+    ],
+    "case": "2026-12-10-a-wasteland-full-of-cats-fallout-steam"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": true,
+    "drops": false,
+    "lines": [
+     "يُقام حفل The Game Awards\nالليلة في لوس أنجلوس،",
+     "ويبدأ العرض الرئيسي الساعة 5 فجر الجمعة\nبتوقيت الإمارات، بحسب مواقع متخصصة",
+     "وتتنافس ست\nألعاب على جائزة لعبة العام",
+     "ويُبث الحفل مجانًا\nعلى YouTube ومنصة Twitch"
+    ],
+    "reading": [
+     0,
+     0
+    ],
+    "case": "2026-12-10-tga-2026-tonight-dubai-time"
+   },
+   {
+    "result": "fixed",
+    "what": "lines 1-5: rewrapped",
+    "expect_met": null,
+    "applies": true,
+    "drops": false,
+    "lines": [
+     "ظهرت صفحة لريميك",
+     "لعبة Star Wars: Knights of the Old Republic\nفي متجر مايكروسوفت،",
+     "ومعها عرض ولقطات،\nبحسب موقع جيماتسو (Gematsu)",
+     "وتأتي الصفحة قبل حفل The Game Awards\nالذي يُتوقع أن يشهد الكشف عن اللعبة",
+     "ولم تؤكد الشركة الصفحة بعد"
+    ],
+    "reading": [
+     0,
+     0
+    ],
+    "case": "2026-12-10-kotor-remake-microsoft-store-page-trailer-gematsu"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": true,
+    "drops": false,
+    "lines": [
+     "وفيها يجتمع Peter Parker\nمع Miles Morales في مدينة",
+     "نيويورك، وصدرت اللعبة\nعلى الحاسب في 30 يناير 2025"
+    ],
+    "reading": [
+     1,
+     1
+    ],
+    "case": "2026-12-10-marvels-spider-man-2-arabic-dub-steam"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": true,
+    "drops": false,
+    "lines": [
+     "تعد اللعبة الجزء الثالث\nمن سلسلة Salt and Sanctuary.",
+     "وتقدم قتالًا ثنائي الأبعاد\nيعتمد على الصد في عالم متشابك.",
+     "وستصدر على PS5 العام القادم."
+    ],
+    "reading": [
+     0,
+     0
+    ],
+    "case": "2026-12-09-salt-and-sacrilege-announced-ps5-2027-playstation-blog"
+   },
+   {
+    "result": "fallback",
+    "what": "lines 1-5: re-broken at whole clauses; lines 1-5: fallback: the clause whole on 3 rows at 44 px",
+    "expect_met": null,
+    "applies": true,
+    "drops": false,
+    "lines": [
+     "ستستثمر تنسنت نحو 448 مليون يورو،\nأي قرابة 487 مليون دولار،",
+     "في يوبيسوفت، بحسب تقرير نقله\nموقع Insider Gaming عن Variety",
+     "وسترتفع حصة تنسنت\nفي استوديو Vantage Studios\nإلى 29.56 بالمئة.",
+     "وتهدف الصفقة إلى دعم سيولة\nيوبيسوفت ومواجهة استحقاقات الديون،",
+     "وتأمل الشركة العودة إلى تدفق نقدي\nحر إيجابي من السنة المالية 2027-2028"
+    ],
+    "reading": [
+     0,
+     0
+    ],
+    "case": "2026-12-09-tencent-448m-ubisoft-vantage-studios-insider-gaming"
+   },
+   {
+    "result": "fixed",
+    "what": "lines 1-3: re-broken at whole clauses; lines 1-3: a long clause re-broken at a phrase boundary",
+    "expect_met": null,
+    "applies": true,
+    "drops": false,
+    "lines": [
+     "وجاءت GTA VI ثانية\nبـ 248,883 نسخة",
+     "منذ صدورها في 19 نوفمبر.",
+     "وباع Switch 2 نحو 246 ألف\nجهاز في الشهر نفسه،",
+     "مقابل نحو 109 آلاف جهاز PS5"
+    ],
+    "reading": [
+     0,
+     0
+    ],
+    "case": "2026-12-10-famitsu-november-chart-ocarina-688k-gta-vi-249k"
+   },
+   {
+    "result": "fixed",
+    "what": "lines 1-4: re-broken at whole clauses; lines 1-4: a long clause re-broken at a phrase boundary; lines 1-4: reading time: two whole clauses share one line; lines 1-4: reading time: a line is still short of its shots; the render lengthens the",
+    "expect_met": null,
+    "applies": true,
+    "drops": false,
+    "lines": [
+     "ستصدر لعبة بالوصول المبكر\nفي 21 يناير 2027 على الحاسوب.",
+     "وتنشرها شركة أتاري\nويطورها استوديو سبرينغلوديد،",
+     "وتعد بافتتاح جديد\nلسلسلة بناء مدن الملاهي.",
+     "ويستطيع اللاعب تخصيص\nالألعاب وإدارة الزوار\nوبناء قطارات الملاهي."
+    ],
+    "reading": [
+     2,
+     2
+    ],
+    "case": "2026-12-10-rollercoaster-tycoon-wonderworks-early-access-jan-21-steam"
+   },
+   {
+    "result": "fixed",
+    "what": "lines 1-5: reading time: two whole clauses share one line; lines 1-5: reading time: a line is still short of its shots; the render lengthens the shot under it",
+    "expect_met": null,
+    "applies": true,
+    "drops": false,
+    "lines": [
+     "صدر تحديث Warframe: Tau\nالمجاني على كل المنصات،\nومنها الحاسوب والهواتف.",
+     "ويضيف التحديث شخصية Brysko،\nوهي Warframe رقم 67، ومدينة\nجديدة يلتقي فيها اللاعبون.",
+     "كما يضيف أطوارًا جديدة\nوأول لعبة بطاقات فيها."
+    ],
+    "reading": [
+     4,
+     2
+    ],
+    "case": "2026-12-10-warframe-tau-out-now-digital-extremes"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": true,
+    "drops": false,
+    "lines": [
+     "حظر العراق لعبة GTA VI،\nبحسب موقع آي جي إن الشرق الأوسط",
+     "وأصدرت هيئة الإعلام والاتصالات\nالعراقية تحذيرًا رسميًا من بيعها،",
+     "بسبب ما وصفته بمحتوى رقمي ضار",
+     "ولن يُسمح ببيع اللعبة\nرسميًا داخل البلاد",
+     "وسبق أن حظر العراق لعبتي PUBG",
+     "و Fortnite عام 2019،\nثم Roblox العام الماضي"
+    ],
+    "reading": [
+     0,
+     0
+    ],
+    "case": "2026-12-09-iraq-bans-gta-6-cmc-ign-middle-east"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": true,
+    "drops": false,
+    "lines": [
+     "يعيد التحديث لقاء ليلو وستيتش،",
+     "ويضيف قصة جديدة ومهام صداقة\nومسار نجوم بطابع احتفالي",
+     "كما يعيد تصميم قائمة المهام\nبفئات وخيارات تصفية جديدة"
+    ],
+    "reading": [
+     0,
+     0
+    ],
+    "case": "2026-12-10-disney-dreamlight-valley-ohana-holidays-update-nintendo"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": true,
+    "drops": false,
+    "lines": [
+     "سيصل الموسم 22\nمن لعبة Sea of Thieves",
+     "يوم الخميس 10 ديسمبر\nعلى PS5 و Xbox و PC",
+     "ويضيف أوضاع «سبوتلايت» محدودة\nالوقت يبدأ أولها في يناير،",
+     "مع عودة مهرجان العطاء الشتوي\nو 50 مستوى جديدًا من المكافآت",
+     "وسيختبر استوديو ريير أسلوبًا\nجديدًا لمعارك الساعة الرملية"
+    ],
+    "reading": [
+     0,
+     0
+    ],
+    "case": "2026-12-10-sea-of-thieves-season-22-dec-10-xbox"
+   },
+   {
+    "result": "pass",
+    "what": "no text in the job",
+    "expect_met": null,
+    "applies": false,
+    "drops": false,
+    "case": "2026-12-09-cyberpunk-2077-no-more-expansions-cdpr-cfo-reuters"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": true,
+    "drops": false,
+    "lines": [
+     "وجاء جهاز PS5 ثانيًا\nبحصة 21 بالمئة،",
+     "ثم جهاز NEX Playground\nبحصة 13 بالمئة"
+    ],
+    "reading": [
+     0,
+     0
+    ],
+    "case": "2026-12-10-switch-2-45-percent-us-black-friday-hardware-circana"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": true,
+    "drops": false,
+    "lines": [
+     "تدور أحداث اللعبة بين نهاية\nالموسم الثاني وبداية الموسم الثالث.",
+     "ويتحكم فيها اللاعب بالعميل ديل كوبر\nالعالق في الغرفة السوداء."
+    ],
+    "reading": [
+     0,
+     0
+    ],
+    "case": "2026-12-09-twin-peaks-the-game-announced-day-of-the-devs-paramount-games"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": true,
+    "drops": false,
+    "lines": [
+     "ستعرض منصة Prime Video برنامج\nالواقع الجديد في 13 يناير 2027.",
+     "سيتنافس 30 مشاركًا في ملجأين\nعلى جائزة قدرها مليون دولار.",
+     "يأتي البرنامج من منتجي\nمسلسل Fallout التلفزيوني."
+    ],
+    "reading": [
+     0,
+     0
+    ],
+    "case": "2026-12-09-fallout-shelter-the-experiment-prime-video-jan-13"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": true,
+    "drops": false,
+    "lines": [
+     "ستصدر لعبة Path of Exile 2\nنسختها الكاملة 1.0 يوم 11 ديسمبر،",
+     "وتغادر بذلك مرحلة\nالوصول المبكر",
+     "وستصل اللعبة على PS5\nو Xbox Series X|S والحاسوب،",
+     "وفق ما أعلنته\nاستوديو Grinding Gear Games،",
+     "وسيبدأ الإطلاق عند\nالساعة 11 صباحًا بتوقيت المحيط",
+     "الهادئ، أي الحادية عشرة\nمساءً بتوقيت الإمارات"
+    ],
+    "reading": [
+     0,
+     0
+    ],
+    "case": "2026-12-09-path-of-exile-2-1-0-launches-dec-11-free-grinding-gear-games"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": true,
+    "drops": false,
+    "lines": [
+     "ويشمل المدعون\nنحو 32 ألف مطوّر وناشر،",
+     "ولم تتم أي تسوية لأن Valve\nترفضها، بحسب GameDiscoverCo",
+     "ولم تعلّق Valve على الخبر،\nواللقطات من لعبة Counter-Strike 2"
+    ],
+    "reading": [
+     0,
+     0
+    ],
+    "case": "2026-12-09-valve-steam-antitrust-jury-trial-may-2027-gamediscoverco"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": true,
+    "drops": false,
+    "lines": [
+     "ويأتي ذلك بعد صفقة الاستحواذ\nعلى EA بقيمة 55 مليار دولار",
+     "ولم يؤكد الصندوق\nولا EA الخبر بعد",
+     "واللقطات المعروضة\nمن لعبة Battlefield 6"
+    ],
+    "reading": [
+     0,
+     0
+    ],
+    "case": "2026-12-09-pif-ea-merge-savvy-games-group-gamesradar"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": true,
+    "drops": false,
+    "lines": [],
+    "reading": [
+     0,
+     0
+    ],
+    "case": "2026-12-09-injustice-3-screenshots-leak-game-awards-gamesradar"
+   },
+   {
+    "result": "pass",
+    "what": "no text in the job",
+    "expect_met": null,
+    "applies": false,
+    "drops": false,
+    "case": "2026-12-09-back-4-blood-2-closed-beta-steamdb-leak-pc-gamer"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": true,
+    "drops": false,
+    "lines": [
+     "ذكر موقع غيم فايل أن سوني أبلغت\nالناشرين بأن آخر موعد لطلب",
+     "أقراص الألعاب الجديدة\nعلى PlayStation هو 1 ديسمبر 2027،",
+     "ولم تؤكد سوني هذا\nالموعد علنًا بعد",
+     "وكانت سوني قد أعلنت في يوليو\nأن ألعاب PlayStation",
+     "الجديدة التي ستصدر\nمن يناير 2028 لن تُطرح على أقراص"
+    ],
+    "reading": [
+     0,
+     0
+    ],
+    "case": "2026-12-08-playstation-disc-order-deadline-dec-1-2027-game-file"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": null,
+    "applies": true,
+    "drops": false,
+    "lines": [
+     "وتركز الإضافة\nعلى الصناعة والأتمتة،",
+     "فيبني اللاعب مراكز بيانات\nتنتج موردًا اسمه Compute،",
+     "ثم ينفقه في مراكز الروبوتات\nلصنع مستعمرين من الروبوتات",
+     "كما تضيف مباني\nومزايا وقادة جددًا،",
+     "وطرقًا جديدة لنقل الركاب\nوالبضائع على المريخ"
+    ],
+    "reading": [
+     0,
+     0
+    ],
+    "case": "2026-12-09-surviving-mars-relaunched-machine-utopia-out-now-paradox"
+   }
+  ],
+  "fixture": [
+   {
+    "result": "fixed",
+    "what": "lines 1-4: reading time: two whole clauses share one line",
+    "expect_met": true,
+    "applies": true,
+    "drops": false,
+    "lines": [
+     "وقال الفريق إنه عطّل الكشف المسبب\nللمشكلة وألغى كل هذه الحالات.",
+     "وأضاف أنه أصلح خللًا\nفي نظام حظر الأجهزة،",
+     "ويعمل الآن على رفع الحظر\nعن الحسابات المتأثرة"
+    ],
+    "reading": [
+     1,
+     0
+    ],
+    "case": "apex-legends-wrongful-bans-reversed-steam"
+   },
+   {
+    "result": "fixed",
+    "what": "lines 1-5: re-broken at whole clauses; lines 1-5: a long clause re-broken at a phrase boundary; lines 1-5: reading time: two whole clauses share one line; lines 1-5: reading time: a line is still short of its shots; the render lengthens the",
+    "expect_met": true,
+    "applies": true,
+    "drops": false,
+    "lines": [
+     "سيصل الجزء الثاني\nمن تحديث Spec IV المجاني",
+     "للعبة Gran Turismo 7\nغدًا، 10 ديسمبر، عند الساعة\nالعاشرة صباحًا بتوقيت الإمارات.",
+     "ويضيف التحديث سبع سيارات جديدة،\nوعودة حلبة Autumn Ring،",
+     "ووضع العائلة Family Mode،\nوذكاء Gran Turismo Sophy 3.0",
+     "كما أعلنت بلاي ستيشن فوز Orion\nبمسابقة The Playerbase،\nوسيظهر في اللعبة بملف شخصي خاص"
+    ],
+    "reading": [
+     1,
+     1
+    ],
+    "case": "gt7-spec-iv-part-2-launches-dec-10"
+   },
+   {
+    "result": "fixed",
+    "what": "lines 1-5: re-broken at whole clauses; lines 1-5: a long clause re-broken at a phrase boundary; lines 1-5: reading time: two whole clauses share one line",
+    "expect_met": true,
+    "applies": true,
+    "drops": false,
+    "lines": [
+     "وهي حزمة مختصرة\nبصفحتين بدلًا من ثلاث،",
+     "وسعرها 700 رصيد من Super Credits\nبدلًا من 1000، وفيها سلاح ليزر\nوقنبلة صواريخ صغيرة ودروع وأردية.",
+     "وقال استوديو أروهيد (Arrowhead)\nإنها مخطط لها حاليًا\nأن تكون لمرة واحدة،",
+     "ويسأل اللاعبين عمّا\nإذا كانوا يريدون المزيد"
+    ],
+    "reading": [
+     1,
+     0
+    ],
+    "case": "helldivers-2-essential-warbond-dec-8-ps-blog"
+   },
+   {
+    "result": "fixed",
+    "what": "lines 1-3: re-broken at whole clauses; lines 1-3: a long clause re-broken at a phrase boundary; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it",
+    "expect_met": true,
+    "applies": true,
+    "drops": false,
+    "lines": [
+     "وجاء النفي بعد تقارير\nتحدثت عن وضع صعب في قسم",
+     "وارنر براذرز غيمز (Warner Bros. Games)\nوعن احتمال إعادة إطلاق السلسلة.",
+     "ولم تعلّق وارنر براذرز على الأمر"
+    ],
+    "reading": [
+     2,
+     1
+    ],
+    "case": "mortal-kombat-ed-boon-denies-reboot"
+   },
+   {
+    "result": "fixed",
+    "what": "lines 1-7: re-broken at whole clauses; lines 1-7: a long clause re-broken at a phrase boundary; lines 1-7: reading time: two whole clauses share one line; lines 1-7: reading time: a line is still short of its shots; the render lengthens the",
+    "expect_met": true,
+    "applies": true,
+    "drops": false,
+    "lines": [
+     "يرجّح موقع\nنوتبوك تشيك (Notebookcheck) أن\nوراء تقييم اللاعبين حملة سلبية،",
+     "فكثير منه أصفار، وميتاكريتيك\nلا يطلب إثبات شراء اللعبة،",
+     "في المقابل، يشكو لاعبون من\nالأداء، فاللعبة تستهدف 30 إطارًا\nفي الثانية حتى على PS5 Pro،",
+     "وآخرون اعترضوا على مضمون\nاللعبة ورسائلها،",
+     "ولم يعلّق ميتاكريتيك ولا روكستار\nولا تيك-تو (Take-Two)",
+     "برأيك، أيّ التقييمين يعكس اللعبة؟\nشاركنا رأيك"
+    ],
+    "reading": [
+     3,
+     2
+    ],
+    "case": "gta-vi-user-score-debate"
+   },
+   {
+    "result": "fixed",
+    "what": "lines 1-4: re-broken at whole clauses; lines 1-4: reading time: a line is still short of its shots; the render lengthens the shot under it",
+    "expect_met": true,
+    "applies": true,
+    "drops": false,
+    "lines": [
+     "صدرت اليوم توسعة Sea of Sorrow\nالمجانية للعبة Silksong",
+     "تبحر فيها Hornet\nفوق محيط Pharloom المنسي وتحته،",
+     "بين الجزر والحصون.",
+     "وتواجه فيها زعماء جددًا،\nوهي متاحة لكل من يملك اللعبة"
+    ],
+    "reading": [
+     1,
+     1
+    ],
+    "case": "hollow-knight-silksong-sea-of-sorrow-out-now-free-team-cherry"
+   },
+   {
+    "result": "fixed",
+    "what": "lines 1-7: re-broken at whole clauses; lines 1-7: a long clause re-broken at a phrase boundary; lines 1-7: reading time: two whole clauses share one line",
+    "expect_met": true,
+    "applies": true,
+    "drops": false,
+    "lines": [
+     "غادرت جينيفر سفيدبيرغ-ين،\nرئيسة السرد في\nلعبة Clair Obscur: Expedition 33،",
+     "استوديو Sandfall Interactive\nفي يوليو",
+     "تقول يوروغيمر (Eurogamer)\nإنها أكدت بعد فوزها بجائزة بافتا",
+     "أنها أنهت عملها\nعلى اللعبة وأنهما افترقا.",
+     "وتريد الآن إطلاق صندوق\nلدعم كتّاب الألعاب الجدد"
+    ],
+    "reading": [
+     1,
+     0
+    ],
+    "case": "clair-obscur-narrative-lead-leaves-sandfall"
+   },
+   {
+    "result": "fallback",
+    "what": "lines 1-5: re-broken at whole clauses; lines 1-5: fallback: a clause too long for the block cut at a phrase boundary; lines 1-5: reading time: two whole clauses share one line; cover hook: no form fits two lines by the estimate; the cover's",
+    "expect_met": true,
+    "applies": true,
+    "drops": false,
+    "lines": [
+     "ذكر موقع جيماتسو (Gematsu) أن\nلعبة Sea of Solitude: The Director's Cut\nستصدر",
+     "على PS5 و Xbox Series و PC عبر Steam\nفي ربيع 2027. والنسخة متوفرة\nحاليًا على Switch منذ مارس 2021.",
+     "وستتوفر نسخة مطبوعة على PS5"
+    ],
+    "reading": [
+     1,
+     0
+    ],
+    "case": "sea-of-solitude-directors-cut-spring-2027-gematsu"
+   },
+   {
+    "result": "fixed",
+    "what": "lines 1-4: reading time: two whole clauses share one line",
+    "expect_met": true,
+    "applies": true,
+    "drops": false,
+    "lines": [
+     "أعلنت Xbox أن ألعاب EA SPORTS\nستكون متاحة",
+     "للتجربة مجانًا لفترة\nمحدودة ضمن Free Play Days",
+     "وتشمل القائمة FC 27\nو Madden NFL 27 و NHL 27 وألعابًا\nأخرى، بحسب مدونة Xbox Wire."
+    ],
+    "reading": [
+     1,
+     0
+    ],
+    "case": "xbox-free-play-days-ea-sports-fc-27-madden-nhl"
+   },
+   {
+    "result": "fixed",
+    "what": "lines 1-5: re-broken at whole clauses; lines 1-5: a long clause re-broken at a phrase boundary; lines 1-5: reading time: two whole clauses share one line; lines 1-5: reading time: a line is still short of its shots; the render lengthens the",
+    "expect_met": true,
+    "applies": true,
+    "drops": false,
+    "lines": [
+     "ذكر موقع سعودي جيمر (Saudi Gamer)\nنقلا عن Variety",
+     "أن المدير العام\nلاستوديو Massive Entertainment،\nوهو Christoph Hartmann،",
+     "يريد أن يصبح الاستوديو مثل\nشركة الأفلام A24 في عالم الألعاب",
+     "ويريد أن يفوز\nالاستوديو بجوائز كبرى،",
+     "ويحقق نجاحا تجاريا في الوقت نفسه."
+    ],
+    "reading": [
+     1,
+     1
+    ],
+    "case": "massive-entertainment-hartmann-a24-games-saudigamer"
+   },
+   {
+    "result": "fixed",
+    "what": "lines 1-5: reading time: two whole clauses share one line",
+    "expect_met": true,
+    "applies": true,
+    "drops": false,
+    "lines": [
+     "ذكر موقع فورغيمر (4Gamer)\nأن لعبة Arcane Abyss صدرت",
+     "على Steam، وهي لعبة بناء أوراق\nبنظام الأدوار من نوع روغ لايت،\nترمي فيها الأسلحة على الوحوش.",
+     "وتطورها SSF Works،\nوسعرها 1900 ين ياباني",
+     "ويتوفر خصم إطلاق\nبنسبة 15 بالمئة حتى 14 ديسمبر"
+    ],
+    "reading": [
+     1,
+     0
+    ],
+    "case": "arcane-abyss-steam-launch-4gamer"
+   },
+   {
+    "result": "fixed",
+    "what": "lines 1-3: reading time: two whole clauses share one line",
+    "expect_met": true,
+    "applies": true,
+    "drops": false,
+    "lines": [
+     "وقال المطور إنه يحتاج\nوقتا أطول لمعالجة",
+     "مشكلات ظهرت في ملاحظات\nاللاعبين ومرحلة الاختبار.\nولم يعلن موعد إصدار جديد بعد."
+    ],
+    "reading": [
+     1,
+     0
+    ],
+    "case": "acts-of-blood-pc-delay-spring-2027-savepoint"
+   },
+   {
+    "result": "fixed",
+    "what": "lines 1-4: reading time: two whole clauses share one line; lines 1-4: reading time: a line is still short of its shots; the render lengthens the shot under it",
+    "expect_met": true,
+    "applies": true,
+    "drops": false,
+    "lines": [
+     "اختارت جوجل (Google)\nلعبة Arknights: Endfield أفضل",
+     "لعبة لعام 2026 في جوجل بلاي، حسب\nموقع غيمز إندستري. اللعبة أنمي\nأكشن من هايبرغريف (Hypergryph).",
+     "وفازت معها Warframe\nو Sea of Stars بجوائز أخرى"
+    ],
+    "reading": [
+     2,
+     1
+    ],
+    "case": "arknights-endfield-google-play-best-game-2026"
+   },
+   {
+    "result": "fixed",
+    "what": "lines 1-5: re-broken at whole clauses; lines 1-5: smaller text block: 48 px; lines 1-5: a long clause re-broken at a phrase boundary; lines 1-5: reading time: two whole clauses share one line",
+    "expect_met": true,
+    "applies": true,
+    "drops": false,
+    "lines": [
+     "ذكر موقع\nغيمينغ أون لينكس (GamingOnLinux)",
+     "أن مطوري لعبة الرعب ABIDE عرضوا\nمقطعا دعائيا جديدا لها وتجمع اللعبة،",
+     "وهي من منظور الشخص الأول،\nبين تقنية التحريك\nبالإطارات المتتابعة (ستوب موشن)",
+     "ودمى ممسوحة ضوئيا بالأبعاد\nالثلاثية ومؤثرات دموية مصنوعة\nيدويا ولم يُعلن موعد الإصدار بعد"
+    ],
+    "reading": [
+     1,
+     0
+    ],
+    "case": "abide-stop-motion-horror-trailer-gamingonlinux"
+   },
+   {
+    "result": "fixed",
+    "what": "lines 1-6: reading time: two whole clauses share one line; lines 1-6: reading time: a line is still short of its shots; the render lengthens the shot under it; cover hook: hook_short «استوديو Halo Studios لن يُغلق بحسب تقرير» (shortened by ",
+    "expect_met": true,
+    "applies": true,
+    "drops": false,
+    "lines": [
+     "ذكر موقع\nإنسايدر غيمنغ (Insider Gaming)،",
+     "نقلًا عن مجلة Variety،\nأن استوديو Halo Studios لن يُغلق،\nوأنه لا تغييرات مخططة عليه حاليًا",
+     "وسيواصل الاستوديو دعم\nألعاب Halo الحالية",
+     "أما لعبة Halo القادمة،\nفهي في مراحلها المبكرة جدًا،",
+     "ولا يُتوقع الكشف عن تفاصيلها\nقريبًا، حتى في HaloFest"
+    ],
+    "reading": [
+     1,
+     1
+    ],
+    "case": "halo-studios-not-shutting-down-insider-gaming"
+   },
+   {
+    "result": "pass",
+    "what": "",
+    "expect_met": true,
+    "applies": true,
+    "drops": false,
+    "lines": [
+     "أعلنت بانداي نامكو\nخلال حفل The Game Awards",
+     "عن نسخة جديدة من لعبة الأدوار\nالتي صدرت أول مرة في 2005.",
+     "ستصدر في 2027 على الكمبيوتر\nوعلى جهاز PS5،",
+     "كما ستصل إلى Xbox Series X|S\nوإلى Switch 2،",
+     "برسوميات محسّنة وقتال أكشن حديث\nوتقديم مُحدَّث."
+    ],
+    "reading": [
+     1,
+     1
+    ],
+    "case": "Tales of the Abyss Reprise (11 Dec, a35c70110), estimate"
+   },
+   {
+    "result": "fixed",
+    "what": "lines 1-5: re-broken at whole clauses; lines 1-5: a long clause re-broken at a phrase boundary; lines 1-5: smaller text block: 48 px; lines 1-5: reading time: a line is still short of its shots; the render lengthens the shot under it",
+    "expect_met": true,
+    "applies": true,
+    "drops": false,
+    "lines": [
+     "أعلنت بانداي نامكو\nخلال حفل The Game Awards",
+     "عن نسخة جديدة من لعبة الأدوار\nالتي صدرت أول مرة في 2005.",
+     "ستصدر في 2027 على الكمبيوتر\nوعلى جهاز PS5،",
+     "كما ستصل إلى Xbox Series X|S\nوإلى Switch 2،",
+     "برسوميات محسّنة وقتال\nأكشن حديث وتقديم مُحدَّث."
+    ],
+    "reading": [
+     1,
+     1
+    ],
+    "case": "Tales of the Abyss Reprise (11 Dec, a35c70110), server font"
+   }
+  ]
+ },
+ "summary": {
+  "named": {
+   "cases": 1,
+   "applies": 1,
+   "fixed": 1,
+   "fallback": 0,
+   "expect_met": 1,
+   "not_met": [],
+   "errors": [],
+   "skipped": []
+  },
+  "stopped_10dec": {
+   "cases": 16,
+   "applies": 8,
+   "fixed": 4,
+   "fallback": 0,
+   "expect_met": 0,
+   "not_met": [],
+   "errors": [],
+   "skipped": []
+  },
+  "published_60": {
+   "cases": 60,
+   "applies": 57,
+   "fixed": 17,
+   "fallback": 1,
+   "expect_met": 0,
+   "not_met": [],
+   "errors": [],
+   "skipped": [],
+   "regressions": []
+  },
+  "fixture": {
+   "cases": 17,
+   "applies": 17,
+   "fixed": 15,
+   "fallback": 1,
+   "expect_met": 17,
+   "not_met": [],
+   "errors": [],
+   "skipped": []
+  },
+  "passes": true
+ }
+}

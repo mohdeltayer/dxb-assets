@@ -4586,3 +4586,27 @@ game); an unrelated game: Windblown on Rogue: Genesia (a wrong app id in the sto
 collisions the containment rule let in (Surface: Project Dawn, Galactic Speed Legends, Dracula 2, Bedrock High, Frostbite
 Frenzy). Not mismatches: DLC on its own app or its base game, editions, a demo, and series, event, platform or business
 stories illustrated with a named game. Tests: templates/test_exactgame.py.
+Station C, text fit (`templates/textfit.py`, switch "text_fit", off). Runs first in autofix.text (the render's Text
+check) and in slip.autofix and slip.build. A line, hook or credit that does not fit its block or its reading time is
+re-broken at whole clauses (a long clause at a comma, then a conjunction, then a preposition), then shortened by rule
+(bracketed Latin after its first mention, filler words, the source clause moved to the credit), then set in the next
+size down (linecut.SIZES, 44 px at least). A line never opens on a Latin word, digit or bracket (it joins the clause
+before it, or «لعبة» goes before the game's name), never cuts inside a clause, an «Arabic (Latin)» name or a Latin run
+("Xbox Series X|S", "Switch 2،"), never leaves a fragment («في 2027.» joins its clause), and never empties or refuses:
+with nothing fitting, the clause whole on three rows, then a cut at a phrase boundary ("fallback"). Its lines are
+marked "text_fit": {"fitted": true} and linecut.merge_job leaves them alone while the switch is on. Case: Tales of the
+Abyss Reprise, 11 Dec (a35c70110): merge_job re-cut the run inside clauses and textrules.arabic_first put «وإلى» before
+Xbox Series X|S. Replay: `python3 ops/replay/run.py text_fit` (fixture ops/replay/textfit-fixture.json).
+Root cause, in detail: the render's text step (render_job.py text --fix, autofix.text) runs linecut.merge_job first. With
+the Dubai font one line of the run measured over two rows at 54 px, so merge_job cut the whole run again from the
+spoken sentences with linecut.cut: the full stops were dropped (spoken_sentences), the first sentence was split
+between «عن نسخة» and «جديدة», and a line came to open on "Xbox Series X|S" (linecut.LATIN does not read "X|S" or
+"2،" as part of a Latin run). textrules.fix then moved the first Arabic word of that line to its front
+(arabic_first, rule 3), «وإلى Xbox Series X|S Switch 2،», _fit_lines set it at 46 px and the render was refused. The
+station's units keep "X|S" and a digit with an Arabic comma in their Latin run, split linecut's number unit at a full
+stop («2005.» is a sentence end), keep every Arabic word of a name with its bracket, and judge every cut by clause
+and phrase boundaries. Replay on 11 Dec: the fixture's 17 cases met (15 real lines from jobs/done that textrules flags
+for fit or reading time, and Tales twice: as pushed it passes unchanged; with the server's measure simulated, every
+word kept in order and no cut inside a clause); the 60 published Reels: none dropped or emptied. On all of jobs/done
+with the switch on, reading findings 168 to 97; five jobs gain one reading finding of 0.1 to 0.3 s, which the render
+covers by lengthening the shot.

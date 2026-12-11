@@ -1061,3 +1061,15 @@ on-screen note and caption line written. Ladder: trailer, stills, key art, logo 
 own is quick only and its Reel waits (B5); a new character or DLC with no official picture goes out on the base game,
 credited, unless "assets_b5_wait": true. Record: job["stations"]["assets"]. Replay: 8 of 8 named cases met, no
 published Reel dropped (`python3 ops/replay/run.py assets`).
+
+Station C, text fit (`templates/textfit.py`, switch "text_fit", off). Runs first in autofix.text (the render's Text
+check) and in slip.autofix and slip.build. A line, hook or credit that does not fit its block or its reading time is
+re-broken at whole clauses (a long clause at a comma, then a conjunction, then a preposition), then shortened by rule
+(bracketed Latin after its first mention, filler words, the source clause moved to the credit), then set in the next
+size down (linecut.SIZES, 44 px at least). A line never opens on a Latin word, digit or bracket (it joins the clause
+before it, or «لعبة» goes before the game's name), never cuts inside a clause, an «Arabic (Latin)» name or a Latin run
+("Xbox Series X|S", "Switch 2،"), never leaves a fragment («في 2027.» joins its clause), and never empties or refuses:
+with nothing fitting, the clause whole on three rows, then a cut at a phrase boundary ("fallback"). Its lines are
+marked "text_fit": {"fitted": true} and linecut.merge_job leaves them alone while the switch is on. Case: Tales of the
+Abyss Reprise, 11 Dec (a35c70110): merge_job re-cut the run inside clauses and textrules.arabic_first put «وإلى» before
+Xbox Series X|S. Replay: `python3 ops/replay/run.py text_fit` (fixture ops/replay/textfit-fixture.json).

@@ -1728,3 +1728,14 @@ so. Autofixes (`templates/exactgame.py`); the four hard stops are unchanged.
    «الصور: لعبة X») and a caption line; without both it is dropped at the assets station and the ladder above runs.
    A shot checked by eye is waived with "exact_game_ok": true on its footage item.
 Replay case: `ops/replay-cases.json` (the Ace Attorney v1 job). On only with the assets station (ops/cadence.json "stations": {"assets": true}, Weekend rollout Block 1); "footage_exact_game": false turns this part off inside it.
+Station C, text fit (`templates/textfit.py`, switch "text_fit", off). Runs first in autofix.text (the render's Text
+check) and in slip.autofix and slip.build. A line, hook or credit that does not fit its block or its reading time is
+re-broken at whole clauses (a long clause at a comma, then a conjunction, then a preposition), then shortened by rule
+(bracketed Latin after its first mention, filler words, the source clause moved to the credit), then set in the next
+size down (linecut.SIZES, 44 px at least). A line never opens on a Latin word, digit or bracket (it joins the clause
+before it, or «لعبة» goes before the game's name), never cuts inside a clause, an «Arabic (Latin)» name or a Latin run
+("Xbox Series X|S", "Switch 2،"), never leaves a fragment («في 2027.» joins its clause), and never empties or refuses:
+with nothing fitting, the clause whole on three rows, then a cut at a phrase boundary ("fallback"). Its lines are
+marked "text_fit": {"fitted": true} and linecut.merge_job leaves them alone while the switch is on. Case: Tales of the
+Abyss Reprise, 11 Dec (a35c70110): merge_job re-cut the run inside clauses and textrules.arabic_first put «وإلى» before
+Xbox Series X|S. Replay: `python3 ops/replay/run.py text_fit` (fixture ops/replay/textfit-fixture.json).

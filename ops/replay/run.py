@@ -1,6 +1,9 @@
 """Replay one station on the replay set (Mohammad, 11 Dec 2026, Weekend rollout Block 1: replay before live).
 
-  python3 ops/replay/run.py <station> [--group named|stopped_10dec|published_60|all] [--out <file>]
+  python3 ops/replay/run.py <station> [--group named|stopped_10dec|published_60|fixture|all] [--out <file>]
+
+A station with its own fixture (FIXTURES, e.g. ops/replay/textfit-fixture.json for text_fit) also runs it as the
+group "fixture"; a named case the set marks missing is then covered by that fixture (the named case reports it).
 
 A station goes on only if it fixes its cases and no earlier case comes back. Each station module exposes
   replay_case(case, job, story) -> {"result": "pass"|"fixed"|"fallback", "what": str,
@@ -24,6 +27,7 @@ SET = os.path.join(ROOT, 'ops', 'replay-set.json')
 CACHE = os.path.join(ROOT, 'ops', 'replay', 'cache')
 RESULTS = os.path.join(ROOT, 'ops', 'replay', 'results')
 REPO = 'mohdeltayer/dxb-assets'
+FIXTURES = {'text_fit': 'ops/replay/textfit-fixture.json'}   # a station's own cases (group "fixture")
 MODULES = {'assets': 'templates/station_assets.py', 'text_fit': 'templates/textfit.py',
            'duplicate': 'templates/station_duplicate.py', 'date': 'templates/station_date.py',
            'sound': 'templates/station_sound.py'}
@@ -76,7 +80,9 @@ def story_of(case):
 
 
 def run(station, groups):
-    data = load(SET, {})
+    data = dict(load(SET, {}) or {})
+    if station in FIXTURES:
+        data['fixture'] = (load(os.path.join(ROOT, FIXTURES[station]), {}) or {}).get('cases', [])
     m = module(station)
     report = {'station': station, 'groups': {}}
     for g in groups:
@@ -84,11 +90,13 @@ def run(station, groups):
         for case in data.get(g, []):
             if g == 'named' and station not in (case.get('stations') or []):
                 continue
-            if case.get('missing') and not case.get('job'):
+            if case.get('missing') and not case.get('job') and not (g == 'named' and station in FIXTURES):
                 rows.append({'case': case.get('case'), 'skipped': case['missing']})
                 continue
             jf = case.get('job_file') or ('jobs/done/%s.json' % case['job'] if case.get('job') else None)
             job = at_commit(jf, case.get('commit')) if jf else None
+            if not job and case.get('job') and not case.get('job_file'):     # a job still in jobs/live
+                job = load(os.path.join(ROOT, 'jobs', 'live', case['job'] + '.json'))
             try:
                 r = m.replay_case(case, job or {}, story_of(case))
             except Exception as e:             # a replay never crashes the run; the error is the result
@@ -127,7 +135,8 @@ def main(argv):
         print(__doc__)
         return 2
     g = argv[argv.index('--group') + 1] if '--group' in argv else 'all'
-    groups = ['named', 'stopped_10dec', 'published_60'] if g == 'all' else [g]
+    groups = ['named', 'stopped_10dec', 'published_60'] + (['fixture'] if argv[0] in FIXTURES else []) \
+        if g == 'all' else [g]
     rep = run(argv[0], groups)
     print(json.dumps(rep['summary'], ensure_ascii=False, indent=1))
     return 0 if rep['summary']['passes'] else 1

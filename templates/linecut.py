@@ -441,6 +441,14 @@ def merge_job(job):
     lines, shots = job.get('lines'), job.get('shots') or []
     if not isinstance(lines, list) or len(lines) < 2 or job.get('lines_ok') or job.get('reveal'):
         return []
+    tf = job.get('text_fit')                      # station C fitted these lines (only with its switch on): no re-cut
+    if isinstance(tf, dict) and tf.get('fitted'):
+        try:
+            import stations as _ST
+            if _ST.enabled('text_fit'):
+                return []
+        except Exception:                         # noqa: BLE001  no switch read: main's behaviour
+            pass
     import textrules as TR
     changes, i = [], 0
     while i < len(lines):

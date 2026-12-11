@@ -1,0 +1,3221 @@
+{
+ "about": "Station C (text fit) replay fixture (Weekend rollout Block 1, 11 Dec 2026). The \"11 word-list sentences\" of the order are not in the repository; these are real lines and hooks from jobs/done that textrules flags for fit or reading time, plus the Tales of the Abyss Reprise case. Inputs are the jobs' text fields and shot lengths only. Run: python3 ops/replay/run.py text_fit --group fixture.",
+ "cases": [
+  {
+   "case": "apex-legends-wrongful-bans-reversed-steam",
+   "source": "jobs/done/apex-legends-wrongful-bans-reversed-steam.json",
+   "why": "a line cut after «إنه» («وقال الفريق إنه») and short of its reading time",
+   "flagged": [
+    "reading"
+   ],
+   "expect": "every line a whole clause or sentence that fits its block, opens on an Arabic word, no word added or reordered, reading findings not more than before",
+   "input": {
+    "name": "apex-legends-wrongful-bans-reversed-steam",
+    "template": "numbers",
+    "cut": false,
+    "headline": "لعبة Apex Legends تلغي\nحظر نحو 1000 لاعب",
+    "label": "رسمي",
+    "game": "Apex Legends",
+    "game_short": null,
+    "spoken": "أعلن فريق مكافحة الغش في Apex Legends أن تحديثًا نُشر في 18 نوفمبر تسبب في حظر نحو 1000 لاعب عن طريق الخطأ. وقال الفريق إنه عطّل الكشف المسبب للمشكلة وألغى كل هذه الحالات. وأضاف أنه أصلح خللًا في نظام حظر الأجهزة، ويعمل الآن على رفع الحظر عن الحسابات المتأثرة.",
+    "lines": [
+     [
+      2,
+      3,
+      [
+       [
+        "وقال الفريق إنه\nعطّل الكشف المسبب",
+        {
+         "size": 54
+        }
+       ]
+      ]
+     ],
+     [
+      4,
+      5,
+      [
+       [
+        "للمشكلة وألغى كل هذه الحالات",
+        {
+         "size": 54
+        }
+       ]
+      ]
+     ],
+     [
+      6,
+      7,
+      [
+       [
+        "وأضاف أنه أصلح خللًا\nفي نظام حظر الأجهزة،",
+        {
+         "size": 54
+        }
+       ]
+      ]
+     ],
+     [
+      8,
+      9,
+      [
+       [
+        "ويعمل الآن على رفع الحظر\nعن الحسابات المتأثرة",
+        {
+         "size": 54
+        }
+       ]
+      ]
+     ]
+    ],
+    "shots": [
+     [
+      "apex-legends-wrongful-bans-reversed-steam-apex-legends-godzilla-event-ww.mp4",
+      58.26,
+      3.31,
+      [
+       [
+        0.0,
+        0.987
+       ]
+      ]
+     ],
+     [
+      "apex-legends-wrongful-bans-reversed-steam-gfx-figure.png",
+      0.0,
+      4.2,
+      null
+     ],
+     [
+      "apex-legends-wrongful-bans-reversed-steam-apex-legends-cipher-gameplay-trailer-ww.mp4",
+      26.38,
+      2.2,
+      [
+       [
+        0.0,
+        0.571
+       ]
+      ]
+     ],
+     [
+      "apex-legends-wrongful-bans-reversed-steam-apex-legends-cipher-gameplay-trailer-ww.mp4",
+      45.76,
+      1.6,
+      [
+       [
+        0.0,
+        0.617
+       ]
+      ]
+     ],
+     [
+      "apex-legends-wrongful-bans-reversed-steam-apex-legends-cipher-gameplay-trailer-ww.mp4",
+      65.65,
+      2.8,
+      [
+       [
+        0.0,
+        0.498
+       ]
+      ]
+     ],
+     [
+      "apex-legends-wrongful-bans-reversed-steam-apex-legends-cipher-gameplay-trailer-ww.mp4",
+      76.29,
+      2.2,
+      [
+       [
+        0.0,
+        0.587
+       ]
+      ]
+     ],
+     [
+      "apex-legends-wrongful-bans-reversed-steam-apex-legends-cipher-gameplay-trailer-ww.mp4",
+      81.13,
+      2.31,
+      [
+       [
+        0.0,
+        0.877
+       ]
+      ]
+     ],
+     [
+      "apex-legends-wrongful-bans-reversed-steam-apex-legends-godzilla-event-ww.mp4",
+      26.37,
+      2.31,
+      [
+       [
+        0.0,
+        0.285
+       ]
+      ]
+     ],
+     [
+      "apex-legends-wrongful-bans-reversed-steam-apex-legends-godzilla-event-ww.mp4",
+      83.27,
+      2.46,
+      [
+       [
+        0.0,
+        0.485
+       ]
+      ]
+     ],
+     [
+      "apex-legends-wrongful-bans-reversed-steam-apex-legends-godzilla-event-ww.mp4",
+      77.96,
+      2.46,
+      [
+       [
+        0.0,
+        0.237
+       ]
+      ]
+     ]
+    ],
+    "credits": [
+     [
+      0,
+      9,
+      "المصدر: إعلان Apex Legends على Steam · اللقطات: Respawn",
+      {
+       "size": 34,
+       "band": true
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "case": "gt7-spec-iv-part-2-launches-dec-10",
+   "source": "jobs/done/gt7-spec-iv-part-2-launches-dec-10.json",
+   "why": "lines that run across sentence ends; a clause opening on «10 ديسمبر»",
+   "flagged": [
+    "headline_long",
+    "reading"
+   ],
+   "expect": "every line a whole clause or sentence that fits its block, opens on an Arabic word, no word added or reordered, reading findings not more than before",
+   "input": {
+    "name": "gt7-spec-iv-part-2-launches-dec-10",
+    "template": "trailer",
+    "layout": "showcase",
+    "cut": false,
+    "headline": "سبع سيارات جديدة مجانًا\nفي Gran Turismo 7",
+    "label": "رسمي",
+    "game": "Gran Turismo 7",
+    "game_short": "GT7",
+    "spoken": "سيصل الجزء الثاني من تحديث Spec IV المجاني للعبة Gran Turismo 7 غدًا، 10 ديسمبر، عند الساعة العاشرة صباحًا بتوقيت الإمارات. ويضيف التحديث سبع سيارات جديدة، وعودة حلبة Autumn Ring، ووضع العائلة Family Mode، وذكاء Gran Turismo Sophy 3.0. كما أعلنت بلاي ستيشن فوز اللاعب Orion بمسابقة The Playerbase، وسيظهر في اللعبة بملف شخصي خاص.",
+    "lines": [
+     [
+      1,
+      3,
+      [
+       [
+        "سيصل الجزء الثاني من تحديث Spec IV\nالمجاني للعبة Gran Turismo 7",
+        {
+         "size": 48
+        }
+       ]
+      ]
+     ],
+     [
+      4,
+      7,
+      [
+       [
+        "غدًا، 10 ديسمبر، عند الساعة العاشرة صباحًا\nبتوقيت الإمارات ويضيف التحديث سبع",
+        {
+         "size": 48
+        }
+       ]
+      ]
+     ],
+     [
+      8,
+      10,
+      [
+       [
+        "سيارات جديدة، وعودة حلبة Autumn Ring،\nووضع العائلة Family Mode،",
+        {
+         "size": 48
+        }
+       ]
+      ]
+     ],
+     [
+      11,
+      12,
+      [
+       [
+        "وذكاء Gran Turismo Sophy 3.0\nكما أعلنت بلاي ستيشن",
+        {
+         "size": 48
+        }
+       ]
+      ]
+     ],
+     [
+      13,
+      14,
+      [
+       [
+        "فوز Orion بمسابقة The Playerbase،\nوسيظهر في اللعبة بملف شخصي خاص",
+        {
+         "size": 48
+        }
+       ]
+      ]
+     ]
+    ],
+    "shots": [
+     [
+      "gt7-spec-iv-part-2-launches-dec-10-newart-0.jpg",
+      null,
+      3.0,
+      0.5
+     ],
+     [
+      "gt7-spec-iv-part-2-launches-dec-10-ps-1.mp4",
+      3.78,
+      3.8,
+      [
+       [
+        0.0,
+        0.613
+       ]
+      ]
+     ],
+     [
+      "gt7-spec-iv-part-2-launches-dec-10-ps-1.mp4",
+      0.0,
+      2.2,
+      null
+     ],
+     [
+      "gt7-spec-iv-part-2-launches-dec-10-ps-1.mp4",
+      0.0,
+      2.2,
+      null
+     ],
+     [
+      "gt7-spec-iv-part-2-launches-dec-10-ps-1.mp4",
+      0.0,
+      2.2,
+      null
+     ],
+     [
+      "gt7-spec-iv-part-2-launches-dec-10-ps-1.mp4",
+      0.0,
+      2.2,
+      null
+     ],
+     [
+      "gt7-spec-iv-part-2-launches-dec-10-ps-1.mp4",
+      0.0,
+      2.2,
+      null
+     ],
+     [
+      "gt7-spec-iv-part-2-launches-dec-10-ps-1.mp4",
+      0.0,
+      2.2,
+      null
+     ],
+     [
+      "gt7-spec-iv-part-2-launches-dec-10-ps-1.mp4",
+      0.0,
+      2.2,
+      null
+     ],
+     [
+      "gt7-spec-iv-part-2-launches-dec-10-ps-1.mp4",
+      0.0,
+      2.2,
+      null
+     ],
+     [
+      "gt7-spec-iv-part-2-launches-dec-10-ps-1.mp4",
+      0.0,
+      2.2,
+      null
+     ],
+     [
+      "gt7-spec-iv-part-2-launches-dec-10-ps-1.mp4",
+      0.0,
+      2.78,
+      null
+     ],
+     [
+      "gt7-spec-iv-part-2-launches-dec-10-ps-1.mp4",
+      0.0,
+      2.78,
+      null
+     ],
+     [
+      "gt7-spec-iv-part-2-launches-dec-10-ps-1.mp4",
+      0.0,
+      2.78,
+      null
+     ],
+     [
+      "gt7-spec-iv-part-2-launches-dec-10-ps-1.mp4",
+      0.0,
+      2.78,
+      null
+     ]
+    ],
+    "credits": [
+     [
+      0,
+      0,
+      "المصدر: PlayStation Blog · اللقطات: صورة رسمية للمحتوى الجديد",
+      {
+       "size": 38,
+       "band": true
+      }
+     ],
+     [
+      1,
+      14,
+      "المصدر: PlayStation Blog · اللقطات: من اللعبة الأساسية لا من العرض الجديد",
+      {
+       "size": 38,
+       "band": true
+      }
+     ]
+    ],
+    "opener_hook": "7 سيارات جديدة مجانًا في Gran Turismo 7",
+    "hook_short": "7 سيارات مجانًا في GT7"
+   }
+  },
+  {
+   "case": "helldivers-2-essential-warbond-dec-8-ps-blog",
+   "source": "jobs/done/helldivers-2-essential-warbond-dec-8-ps-blog.json",
+   "why": "«ودروع» | «وأردية وقال ...»: a line across two sentences",
+   "flagged": [
+    "reading"
+   ],
+   "expect": "every line a whole clause or sentence that fits its block, opens on an Arabic word, no word added or reordered, reading findings not more than before",
+   "input": {
+    "name": "helldivers-2-essential-warbond-dec-8-ps-blog",
+    "template": "trailer",
+    "cut": false,
+    "headline": "جديد Warbond\nلـ Helldivers 2",
+    "label": "رسمي",
+    "game": "Helldivers 2",
+    "game_short": "Helldivers 2",
+    "spoken": "أعلنت مدونة بلايستيشن (PlayStation Blog) أن Helldivers 2 ستحصل في 8 ديسمبر على حزمة Warbond جديدة اسمها Helldrivers. وهي حزمة مختصرة بصفحتين بدلًا من ثلاث، وسعرها 700 رصيد من Super Credits بدلًا من 1000، وفيها سلاح ليزر وقنبلة صواريخ صغيرة ودروع وأردية. وقال استوديو أروهيد (Arrowhead) إنها مخطط لها حاليًا أن تكون لمرة واحدة، ويسأل اللاعبين عمّا إذا كانوا يريدون المزيد.",
+    "lines": [
+     [
+      1,
+      2,
+      [
+       [
+        "وهي حزمة مختصرة\nبصفحتين بدلًا من ثلاث،",
+        {
+         "size": 54
+        }
+       ]
+      ]
+     ],
+     [
+      3,
+      4,
+      [
+       [
+        "وسعرها 700 رصيد\nمن Super Credits بدلًا من 1000،",
+        {
+         "size": 54
+        }
+       ]
+      ]
+     ],
+     [
+      5,
+      6,
+      [
+       [
+        "وفيها سلاح ليزر وقنبلة\nصواريخ صغيرة ودروع",
+        {
+         "size": 54
+        }
+       ]
+      ]
+     ],
+     [
+      7,
+      9,
+      [
+       [
+        "وأردية وقال استوديو أروهيد (Arrowhead)\nإنها مخطط لها حاليًا أن تكون لمرة واحدة،",
+        {
+         "size": 50
+        }
+       ]
+      ]
+     ],
+     [
+      10,
+      11,
+      [
+       [
+        "ويسأل اللاعبين عمّا\nإذا كانوا يريدون المزيد",
+        {
+         "size": 54
+        }
+       ]
+      ]
+     ]
+    ],
+    "shots": [
+     [
+      "helldivers-2-essential-warbond-dec-8-ps-blog-launch-trailer-us-en.mp4",
+      0.0,
+      3.8,
+      null
+     ],
+     [
+      "helldivers-2-essential-warbond-dec-8-ps-blog-launch-trailer-us-en.mp4",
+      0.0,
+      2.21,
+      null
+     ],
+     [
+      "helldivers-2-essential-warbond-dec-8-ps-blog-launch-trailer-us-en.mp4",
+      0.0,
+      2.21,
+      null
+     ],
+     [
+      "helldivers-2-essential-warbond-dec-8-ps-blog-launch-trailer-us-en.mp4",
+      0.0,
+      2.53,
+      null
+     ],
+     [
+      "helldivers-2-essential-warbond-dec-8-ps-blog-launch-trailer-us-en.mp4",
+      0.0,
+      2.53,
+      null
+     ],
+     [
+      "helldivers-2-essential-warbond-dec-8-ps-blog-launch-trailer-us-en.mp4",
+      0.0,
+      2.31,
+      null
+     ],
+     [
+      "helldivers-2-essential-warbond-dec-8-ps-blog-launch-trailer-us-en.mp4",
+      0.0,
+      2.31,
+      null
+     ],
+     [
+      "helldivers-2-essential-warbond-dec-8-ps-blog-launch-trailer-us-en.mp4",
+      0.0,
+      2.41,
+      null
+     ],
+     [
+      "helldivers-2-essential-warbond-dec-8-ps-blog-launch-trailer-us-en.mp4",
+      0.0,
+      2.41,
+      null
+     ],
+     [
+      "helldivers-2-essential-warbond-dec-8-ps-blog-launch-trailer-us-en.mp4",
+      0.0,
+      2.41,
+      null
+     ],
+     [
+      "helldivers-2-essential-warbond-dec-8-ps-blog-launch-trailer-us-en.mp4",
+      0.0,
+      2.39,
+      null
+     ],
+     [
+      "helldivers-2-essential-warbond-dec-8-ps-blog-launch-trailer-us-en.mp4",
+      0.0,
+      2.39,
+      null
+     ]
+    ],
+    "credits": [
+     [
+      0,
+      11,
+      "المصدر: مدونة بلايستيشن (PlayStation Blog)",
+      {
+       "size": 40,
+       "band": true
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "case": "mortal-kombat-ed-boon-denies-reboot",
+   "source": "jobs/done/mortal-kombat-ed-boon-denies-reboot.json",
+   "why": "a line cut after «في» before the studio name",
+   "flagged": [
+    "headline_long",
+    "reading"
+   ],
+   "expect": "every line a whole clause or sentence that fits its block, opens on an Arabic word, no word added or reordered, reading findings not more than before",
+   "input": {
+    "name": "mortal-kombat-ed-boon-denies-reboot",
+    "template": "trailer",
+    "layout": "showcase",
+    "cut": false,
+    "headline": "نفى إد بون\nإعادة إطلاق Mortal Kombat",
+    "label": "رسمي",
+    "game": "Mortal Kombat",
+    "game_short": "Mortal Kombat",
+    "spoken": "نفى Ed Boon، أحد مبتكري Mortal Kombat، أن تكون اللعبة القادمة من السلسلة إعادة إطلاق جديدة، وذلك في منشور على منصة X يوم 5 ديسمبر. وجاء النفي بعد تقارير تحدثت عن وضع صعب في قسم وارنر براذرز غيمز (Warner Bros. Games) وعن احتمال إعادة إطلاق السلسلة. ولم تعلّق وارنر براذرز على الأمر.",
+    "lines": [
+     [
+      1,
+      2,
+      [
+       [
+        "وجاء النفي بعد تقارير\nتحدثت عن وضع صعب في",
+        {
+         "size": 48
+        }
+       ]
+      ]
+     ],
+     [
+      3,
+      5,
+      [
+       [
+        "قسم وارنر براذرز غيمز (Warner Bros. Games)\nوعن احتمال إعادة إطلاق السلسلة",
+        {
+         "size": 44
+        }
+       ]
+      ]
+     ],
+     [
+      6,
+      7,
+      [
+       [
+        "ولم تعلّق وارنر براذرز على الأمر",
+        {
+         "size": 48
+        }
+       ]
+      ]
+     ]
+    ],
+    "shots": [
+     [
+      "mortal-kombat-ed-boon-denies-reboot-gameplay-reveal-trailer-esrb.mp4",
+      5.04,
+      3.8,
+      [
+       [
+        0.0,
+        0.175
+       ]
+      ]
+     ],
+     [
+      "mortal-kombat-ed-boon-denies-reboot-gameplay-reveal-trailer-esrb.mp4",
+      27.91,
+      2.31,
+      [
+       [
+        0.0,
+        0.458
+       ]
+      ]
+     ],
+     [
+      "mortal-kombat-ed-boon-denies-reboot-gameplay-reveal-trailer-esrb.mp4",
+      36.93,
+      1.25,
+      [
+       [
+        0.0,
+        0.666
+       ]
+      ]
+     ],
+     [
+      "mortal-kombat-ed-boon-denies-reboot-gameplay-reveal-trailer-esrb.mp4",
+      51.59,
+      3.5,
+      [
+       [
+        0.0,
+        0.314
+       ]
+      ]
+     ],
+     [
+      "mortal-kombat-ed-boon-denies-reboot-gameplay-reveal-trailer-esrb.mp4",
+      62.84,
+      2.44,
+      [
+       [
+        0.0,
+        0.265
+       ]
+      ]
+     ],
+     [
+      "mortal-kombat-ed-boon-denies-reboot-gameplay-reveal-trailer-esrb.mp4",
+      82.82,
+      1.0,
+      [
+       [
+        0.0,
+        0.143
+       ]
+      ]
+     ],
+     [
+      "mortal-kombat-ed-boon-denies-reboot-gameplay-reveal-trailer-esrb.mp4",
+      103.25,
+      1.0,
+      [
+       [
+        0.0,
+        0.356
+       ]
+      ]
+     ],
+     [
+      "mortal-kombat-ed-boon-denies-reboot-gameplay-reveal-trailer-esrb.mp4",
+      115.85,
+      3.4,
+      [
+       [
+        0.0,
+        0.356
+       ]
+      ]
+     ]
+    ],
+    "credits": [
+     [
+      0,
+      7,
+      "المصدر: إد بون (Ed Boon) على منصة X · اللقطات: WB Games",
+      {
+       "size": 34,
+       "band": true
+      }
+     ]
+    ],
+    "opener_hook": "نفى إد بون\nإعادة إطلاق Mortal Kombat",
+    "hook_short": "نفى إد بون إعادة Mortal Kombat"
+   }
+  },
+  {
+   "case": "gta-vi-user-score-debate",
+   "source": "jobs/done/gta-vi-user-score-debate.json",
+   "why": "three-row line; «برأيك،» must open its question",
+   "flagged": [
+    "headline_long",
+    "reading"
+   ],
+   "expect": "every line a whole clause or sentence that fits its block, opens on an Arabic word, no word added or reordered, reading findings not more than before",
+   "input": {
+    "name": "gta-vi-user-score-debate",
+    "template": "clipcard",
+    "cut": false,
+    "headline": "لعبة GTA VI: ‏99 من النقاد\nونحو 5.5 من اللاعبين",
+    "label": "تقرير",
+    "game": "Grand Theft Auto VI",
+    "game_short": "GTA VI",
+    "spoken": "يرجّح موقع نوتبوك تشيك (Notebookcheck) أن وراء تقييم اللاعبين حملة سلبية، فكثير منه أصفار، وميتاكريتيك لا يطلب إثبات شراء اللعبة، في المقابل، يشكو لاعبون من الأداء، فاللعبة تستهدف 30 إطارًا في الثانية حتى على PS5 Pro، وآخرون اعترضوا على مضمون اللعبة ورسائلها، ولم يعلّق ميتاكريتيك ولا روكستار ولا تيك-تو (Take-Two). برأيك، أيّ التقييمين يعكس اللعبة؟ شاركنا رأيك.",
+    "lines": [
+     [
+      3,
+      6,
+      [
+       [
+        "يرجّح موقع\nنوتبوك تشيك (Notebookcheck)\nأن وراء تقييم اللاعبين حملة سلبية،",
+        {
+         "size": 54
+        }
+       ]
+      ]
+     ],
+     [
+      7,
+      9,
+      [
+       [
+        "فكثير منه أصفار، وميتاكريتيك\nلا يطلب إثبات شراء اللعبة،",
+        {
+         "size": 54
+        }
+       ]
+      ]
+     ],
+     [
+      10,
+      11,
+      [
+       [
+        "في المقابل، يشكو لاعبون من الأداء،",
+        {
+         "size": 54
+        }
+       ]
+      ]
+     ],
+     [
+      12,
+      14,
+      [
+       [
+        "فاللعبة تستهدف 30 إطارًا في الثانية\nحتى على PS5 Pro،",
+        {
+         "size": 54
+        }
+       ]
+      ]
+     ],
+     [
+      15,
+      19,
+      [
+       [
+        "وآخرون اعترضوا على مضمون اللعبة ورسائلها،",
+        {
+         "size": 54
+        }
+       ]
+      ]
+     ],
+     [
+      20,
+      21,
+      [
+       [
+        "ولم يعلّق ميتاكريتيك ولا روكستار\nولا تيك-تو (Take-Two)",
+        {
+         "size": 54
+        }
+       ]
+      ]
+     ],
+     [
+      22,
+      25,
+      [
+       [
+        "برأيك، أيّ التقييمين يعكس اللعبة؟\nشاركنا رأيك",
+        {
+         "size": 54
+        }
+       ]
+      ]
+     ]
+    ],
+    "shots": [
+     [
+      "gta6-launch-master.mp4",
+      26.4,
+      1.4,
+      0.28
+     ],
+     [
+      "gta6-launch-master.mp4",
+      40.45,
+      1.85,
+      null
+     ],
+     [
+      "gta-vi-user-score-debate-gfx-duo.png",
+      0,
+      4.2,
+      null
+     ],
+     [
+      "gta6-launch-master.mp4",
+      47.0,
+      1.9,
+      null
+     ],
+     [
+      "gta6-launch-master.mp4",
+      49.0,
+      1.9,
+      null
+     ],
+     [
+      "gta6-launch-master.mp4",
+      55.2,
+      1.85,
+      null
+     ],
+     [
+      "gta6-launch-master.mp4",
+      3.0,
+      1.95,
+      null
+     ],
+     [
+      "gta6-launch-master.mp4",
+      14.22,
+      0.93,
+      null
+     ],
+     [
+      "gta6-launch-master.mp4",
+      6.99,
+      2.96,
+      null
+     ],
+     [
+      "gta6-launch-master.mp4",
+      9.99,
+      1.9,
+      null
+     ],
+     [
+      "gta6-launch-master.mp4",
+      21.2,
+      1.55,
+      null
+     ],
+     [
+      "gta6-launch-master.mp4",
+      18.99,
+      2.15,
+      null
+     ],
+     [
+      "gta6-launch-master.mp4",
+      11.92,
+      2.27,
+      null
+     ],
+     [
+      "gta6-launch-master.mp4",
+      5.05,
+      1.9,
+      null
+     ],
+     [
+      "gta6-launch-master.mp4",
+      57.08,
+      1.4,
+      null
+     ],
+     [
+      "gta6-launch-master.mp4",
+      39.02,
+      1.4,
+      null
+     ],
+     [
+      "gta6-launch-master.mp4",
+      35.1,
+      1.35,
+      null
+     ],
+     [
+      "gta6-launch-master.mp4",
+      58.52,
+      1.38,
+      null
+     ],
+     [
+      "gta6-launch-master.mp4",
+      32.82,
+      0.8,
+      null
+     ],
+     [
+      "gta6-launch-master.mp4",
+      42.35,
+      0.7,
+      null
+     ],
+     [
+      "gta6-launch-master.mp4",
+      30.5,
+      2.25,
+      null
+     ],
+     [
+      "gta6-launch-master.mp4",
+      68.56,
+      3.2,
+      null
+     ],
+     [
+      "gta6-launch-master.mp4",
+      61.22,
+      1.93,
+      null
+     ],
+     [
+      "gta6-launch-master.mp4",
+      63.18,
+      0.85,
+      null
+     ],
+     [
+      "gta6-launch-master.mp4",
+      64.05,
+      0.95,
+      null
+     ],
+     [
+      "gta6-launch-master.mp4",
+      67.08,
+      1.45,
+      null
+     ]
+    ],
+    "credits": [
+     [
+      0,
+      25,
+      "المصدر: Metacritic, Notebookcheck · اللقطات: Rockstar",
+      {
+       "size": 34,
+       "band": true
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "case": "hollow-knight-silksong-sea-of-sorrow-out-now-free-team-cherry",
+   "source": "jobs/done/hollow-knight-silksong-sea-of-sorrow-out-now-free-team-cherry.json",
+   "why": "a line ending on «فوق», 1.9 s of the 4.4 s it needs",
+   "flagged": [
+    "reading"
+   ],
+   "expect": "every line a whole clause or sentence that fits its block, opens on an Arabic word, no word added or reordered, reading findings not more than before",
+   "input": {
+    "name": "hollow-knight-silksong-sea-of-sorrow-out-now-free-team-cherry",
+    "template": "trailer",
+    "cut": false,
+    "headline": "صدرت توسعة Silksong\nالمجانية Sea of Sorrow",
+    "label": "رسمي",
+    "game": "Hollow Knight: Silksong",
+    "game_short": "Silksong",
+    "spoken": "صدرت اليوم توسعة Sea of Sorrow المجانية للعبة Silksong. تبحر فيها Hornet فوق محيط Pharloom المنسي وتحته، بين الجزر والحصون. وتواجه فيها زعماء جددًا، وهي متاحة لكل من يملك اللعبة.",
+    "lines": [
+     [
+      0,
+      0,
+      [
+       [
+        "صدرت اليوم توسعة Sea of Sorrow\nالمجانية للعبة Silksong",
+        {
+         "size": 54
+        }
+       ]
+      ]
+     ],
+     [
+      1,
+      1,
+      [
+       [
+        "تبحر فيها Hornet فوق",
+        {
+         "size": 54
+        }
+       ]
+      ]
+     ],
+     [
+      2,
+      3,
+      [
+       [
+        "محيط Pharloom المنسي وتحته،\nبين الجزر والحصون",
+        {
+         "size": 54
+        }
+       ]
+      ]
+     ],
+     [
+      4,
+      4,
+      [
+       [
+        "وتواجه فيها زعماء جددًا،\nوهي متاحة لكل من يملك اللعبة",
+        {
+         "size": 54
+        }
+       ]
+      ]
+     ]
+    ],
+    "shots": [
+     [
+      "silksong-sea-of-sorrow-launch-trailer-team-cherry.mp4",
+      6.0,
+      5.9,
+      null
+     ],
+     [
+      "silksong-sea-of-sorrow-launch-trailer-team-cherry.mp4",
+      30.0,
+      3.0,
+      null
+     ],
+     [
+      "silksong-sea-of-sorrow-launch-trailer-team-cherry.mp4",
+      32.6,
+      3.4,
+      null
+     ],
+     [
+      "silksong-sea-of-sorrow-launch-trailer-team-cherry.mp4",
+      20.0,
+      3.0,
+      null
+     ],
+     [
+      "silksong-sea-of-sorrow-launch-trailer-team-cherry.mp4",
+      63.0,
+      4.6,
+      null
+     ]
+    ],
+    "credits": [
+     [
+      0,
+      4,
+      "المصدر: تيم تشيري (Team Cherry) · اللقطات: عرض التوسعة الرسمي",
+      {
+       "size": 40,
+       "band": true
+      }
+     ]
+    ],
+    "opener_hook": "صدرت توسعة Silksong\nالبحرية مجانًا",
+    "hook_short": "توسعة Silksong المجانية"
+   }
+  },
+  {
+   "case": "clair-obscur-narrative-lead-leaves-sandfall",
+   "source": "jobs/done/clair-obscur-narrative-lead-leaves-sandfall.json",
+   "why": "a two-word fragment «رئيسة السرد»",
+   "flagged": [
+    "reading"
+   ],
+   "expect": "every line a whole clause or sentence that fits its block, opens on an Arabic word, no word added or reordered, reading findings not more than before",
+   "input": {
+    "name": "clair-obscur-narrative-lead-leaves-sandfall",
+    "template": "trailer",
+    "cut": false,
+    "headline": "كاتبة قصة Clair Obscur\nتغادر استوديو اللعبة",
+    "label": "تقرير",
+    "game": "Clair Obscur: Expedition 33",
+    "game_short": "Clair Obscur",
+    "spoken": "غادرت جينيفر سفيدبيرغ-ين، رئيسة السرد في لعبة Clair Obscur: Expedition 33، استوديو Sandfall Interactive في يوليو. تقول يوروغيمر (Eurogamer) إنها أكدت بعد فوزها بجائزة بافتا أنها أنهت عملها على اللعبة وأنهما افترقا. وتريد الآن إطلاق صندوق لدعم كتّاب الألعاب الجدد.",
+    "lines": [
+     [
+      1,
+      2,
+      [
+       [
+        "غادرت جينيفر سفيدبيرغ-ين،",
+        {
+         "size": 54
+        }
+       ]
+      ]
+     ],
+     [
+      3,
+      4,
+      [
+       [
+        "رئيسة السرد",
+        {
+         "size": 54
+        }
+       ]
+      ]
+     ],
+     [
+      5,
+      6,
+      [
+       [
+        "في لعبة Clair Obscur: Expedition 33،",
+        {
+         "size": 54
+        }
+       ]
+      ]
+     ],
+     [
+      7,
+      8,
+      [
+       [
+        "استوديو Sandfall Interactive\nفي يوليو",
+        {
+         "size": 54
+        }
+       ]
+      ]
+     ],
+     [
+      9,
+      10,
+      [
+       [
+        "تقول يوروغيمر (Eurogamer)\nإنها أكدت بعد فوزها بجائزة",
+        {
+         "size": 54
+        }
+       ]
+      ]
+     ],
+     [
+      11,
+      12,
+      [
+       [
+        "بافتا أنها أنهت عملها\nعلى اللعبة وأنهما افترقا",
+        {
+         "size": 54
+        }
+       ]
+      ]
+     ],
+     [
+      13,
+      14,
+      [
+       [
+        "وتريد الآن إطلاق صندوق\nلدعم كتّاب الألعاب الجدد",
+        {
+         "size": 54
+        }
+       ]
+      ]
+     ]
+    ],
+    "shots": [
+     [
+      "clair-obscur-narrative-lead-leaves-sandfall-pre-order-trailer.mp4",
+      49.76,
+      3.8,
+      [
+       [
+        0.0,
+        0.45
+       ]
+      ]
+     ],
+     [
+      "clair-obscur-narrative-lead-leaves-sandfall-launch-trailer.mp4",
+      64.8,
+      2.2,
+      [
+       [
+        0.0,
+        0.45
+       ]
+      ]
+     ],
+     [
+      "clair-obscur-narrative-lead-leaves-sandfall-pre-order-trailer.mp4",
+      36.1,
+      1.0,
+      [
+       [
+        0.0,
+        0.45
+       ]
+      ]
+     ],
+     [
+      "clair-obscur-narrative-lead-leaves-sandfall-cast-reveal.mp4",
+      48.75,
+      1.45,
+      [
+       [
+        0.0,
+        0.45
+       ]
+      ]
+     ],
+     [
+      "clair-obscur-narrative-lead-leaves-sandfall-launch-trailer.mp4",
+      74.65,
+      2.2,
+      [
+       [
+        0.0,
+        0.45
+       ]
+      ]
+     ],
+     [
+      "clair-obscur-narrative-lead-leaves-sandfall-launch-trailer.mp4",
+      67.26,
+      2.0,
+      [
+       [
+        0.0,
+        0.221
+       ]
+      ]
+     ],
+     [
+      "clair-obscur-narrative-lead-leaves-sandfall-launch-trailer.mp4",
+      70.86,
+      2.4,
+      [
+       [
+        0.0,
+        0.221
+       ]
+      ]
+     ],
+     [
+      "clair-obscur-narrative-lead-leaves-sandfall-pre-order-trailer.mp4",
+      58.36,
+      2.2,
+      0.09
+     ],
+     [
+      "clair-obscur-narrative-lead-leaves-sandfall-pre-order-trailer.mp4",
+      51.4,
+      2.2,
+      [
+       [
+        0.0,
+        0.675
+       ]
+      ]
+     ],
+     [
+      "clair-obscur-narrative-lead-leaves-sandfall-pre-order-trailer.mp4",
+      33.32,
+      2.71,
+      [
+       [
+        0.0,
+        0.482
+       ]
+      ]
+     ],
+     [
+      "clair-obscur-narrative-lead-leaves-sandfall-cast-reveal.mp4",
+      52.5,
+      2.71,
+      [
+       [
+        0.0,
+        0.48
+       ]
+      ]
+     ],
+     [
+      "clair-obscur-narrative-lead-leaves-sandfall-cast-reveal.mp4",
+      42.14,
+      2.49,
+      [
+       [
+        0.0,
+        0.247
+       ]
+      ]
+     ],
+     [
+      "clair-obscur-narrative-lead-leaves-sandfall-cast-reveal.mp4",
+      39.38,
+      2.49,
+      [
+       [
+        0.0,
+        0.247
+       ]
+      ]
+     ],
+     [
+      "clair-obscur-narrative-lead-leaves-sandfall-cast-reveal.mp4",
+      50.08,
+      2.42,
+      [
+       [
+        0.0,
+        0.48
+       ]
+      ]
+     ],
+     [
+      "clair-obscur-narrative-lead-leaves-sandfall-pre-order-trailer.mp4",
+      86.26,
+      2.34,
+      [
+       [
+        0.0,
+        0.4
+       ]
+      ]
+     ]
+    ],
+    "credits": [
+     [
+      0,
+      14,
+      "المصدر: صفحة اللعبة على Steam",
+      {
+       "size": 40,
+       "band": true
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "case": "sea-of-solitude-directors-cut-spring-2027-gematsu",
+   "source": "jobs/done/sea-of-solitude-directors-cut-spring-2027-gematsu.json",
+   "why": "a line ending on the particle «أن», a long Latin title",
+   "flagged": [
+    "headline_long",
+    "reading"
+   ],
+   "expect": "every line a whole clause or sentence that fits its block, opens on an Arabic word, no word added or reordered, reading findings not more than before",
+   "input": {
+    "name": "sea-of-solitude-directors-cut-spring-2027-gematsu",
+    "template": "trailer",
+    "layout": "showcase",
+    "cut": false,
+    "headline": "نسخة المخرج من Sea of Solitude\nتصل ربيع 2027",
+    "label": "تقرير",
+    "game": "Sea of Solitude: The Director's Cut",
+    "game_short": "Sea of Solitude",
+    "spoken": "ذكر موقع جيماتسو (Gematsu) أن لعبة Sea of Solitude: The Director's Cut ستصدر على PS5 و Xbox Series و PC عبر Steam في ربيع 2027. والنسخة متوفرة حاليًا على Switch منذ مارس 2021. وستتوفر نسخة مطبوعة على PS5.",
+    "lines": [
+     [
+      1,
+      2,
+      [
+       [
+        "ذكر موقع جيماتسو (Gematsu)\nأن",
+        {
+         "size": 54
+        }
+       ]
+      ]
+     ],
+     [
+      3,
+      4,
+      [
+       [
+        "لعبة Sea of Solitude: The Director's Cut\nستصدر",
+        {
+         "size": 46
+        }
+       ]
+      ]
+     ],
+     [
+      5,
+      6,
+      [
+       [
+        "على PS5 و Xbox Series و PC\nعبر Steam في ربيع 2027",
+        {
+         "size": 54
+        }
+       ]
+      ]
+     ],
+     [
+      7,
+      8,
+      [
+       [
+        "والنسخة متوفرة حاليًا\nعلى Switch منذ مارس 2021",
+        {
+         "size": 54
+        }
+       ]
+      ]
+     ],
+     [
+      9,
+      10,
+      [
+       [
+        "وستتوفر نسخة مطبوعة على PS5",
+        {
+         "size": 54
+        }
+       ]
+      ]
+     ]
+    ],
+    "shots": [
+     [
+      "sea-of-solitude-directors-cut-spring-2027-gematsu-launch.mp4",
+      70.63,
+      3.8,
+      [
+       [
+        0.0,
+        0.611
+       ]
+      ]
+     ],
+     [
+      "sea-of-solitude-directors-cut-spring-2027-gematsu-launch.mp4",
+      5.87,
+      2.2,
+      [
+       [
+        0.0,
+        0.459
+       ]
+      ]
+     ],
+     [
+      "sea-of-solitude-directors-cut-spring-2027-gematsu-launch.mp4",
+      22.18,
+      1.6,
+      [
+       [
+        0.0,
+        0.581
+       ]
+      ]
+     ],
+     [
+      "sea-of-solitude-directors-cut-spring-2027-gematsu-launch.mp4",
+      27.92,
+      3.09,
+      [
+       [
+        0.0,
+        0.36
+       ]
+      ]
+     ],
+     [
+      "sea-of-solitude-directors-cut-spring-2027-gematsu-launch.mp4",
+      31.11,
+      2.49,
+      [
+       [
+        0.0,
+        0.433
+       ]
+      ]
+     ],
+     [
+      "sea-of-solitude-directors-cut-spring-2027-gematsu-launch.mp4",
+      57.75,
+      2.6,
+      [
+       [
+        0.0,
+        0.358
+       ]
+      ]
+     ],
+     [
+      "sea-of-solitude-directors-cut-spring-2027-gematsu-launch.mp4",
+      41.44,
+      2.1,
+      0.57
+     ],
+     [
+      "sea-of-solitude-directors-cut-spring-2027-gematsu-launch.mp4",
+      68.1,
+      2.49,
+      [
+       [
+        0.0,
+        0.532
+       ]
+      ]
+     ],
+     [
+      "sea-of-solitude-directors-cut-spring-2027-gematsu-launch.mp4",
+      33.61,
+      2.49,
+      [
+       [
+        0.0,
+        0.746
+       ]
+      ]
+     ],
+     [
+      "sea-of-solitude-directors-cut-spring-2027-gematsu-launch.mp4",
+      8.14,
+      2.2,
+      [
+       [
+        0.0,
+        0.399
+       ]
+      ]
+     ],
+     [
+      "sea-of-solitude-directors-cut-spring-2027-gematsu-launch.mp4",
+      61.29,
+      2.04,
+      [
+       [
+        0.0,
+        0.337
+       ]
+      ]
+     ]
+    ],
+    "credits": [
+     [
+      0,
+      10,
+      "المصدر: Gematsu · اللقطات: من اللعبة الأصلية (Jo-Mei Games)",
+      {
+       "size": 40,
+       "band": true
+      }
+     ]
+    ],
+    "opener_hook": "Sea of Solitude: The Director's Cut تصل إلى PS5 وXbox وPC ربيع 2027"
+   }
+  },
+  {
+   "case": "xbox-free-play-days-ea-sports-fc-27-madden-nhl",
+   "source": "jobs/done/xbox-free-play-days-ea-sports-fc-27-madden-nhl.json",
+   "why": "reading time: the source clause moves to the credit",
+   "flagged": [
+    "headline_long",
+    "reading"
+   ],
+   "expect": "every line a whole clause or sentence that fits its block, opens on an Arabic word, no word added or reordered, reading findings not more than before",
+   "input": {
+    "name": "xbox-free-play-days-ea-sports-fc-27-madden-nhl",
+    "template": "trailer",
+    "layout": "showcase",
+    "cut": false,
+    "headline": "تتيح Xbox تجربة مجانية\nللعبة FC 27 وألعاب أخرى",
+    "label": "رسمي",
+    "game": "EA SPORTS FC 27",
+    "game_short": "FC 27",
+    "spoken": "أعلنت Xbox أن ألعاب EA SPORTS ستكون متاحة للتجربة مجانًا لفترة محدودة ضمن Free Play Days. وتشمل القائمة FC 27 و Madden NFL 27 و NHL 27 وألعابًا أخرى، بحسب مدونة Xbox Wire.",
+    "lines": [
+     [
+      1,
+      2,
+      [
+       [
+        "أعلنت Xbox أن ألعاب EA SPORTS\nستكون متاحة",
+        {
+         "size": 54
+        }
+       ]
+      ]
+     ],
+     [
+      3,
+      4,
+      [
+       [
+        "للتجربة مجانًا لفترة\nمحدودة ضمن Free Play Days",
+        {
+         "size": 54
+        }
+       ]
+      ]
+     ],
+     [
+      5,
+      6,
+      [
+       [
+        "وتشمل القائمة FC 27\nو Madden NFL 27",
+        {
+         "size": 54
+        }
+       ]
+      ]
+     ],
+     [
+      7,
+      8,
+      [
+       [
+        "و NHL 27 وألعابًا أخرى،\nبحسب مدونة Xbox Wire",
+        {
+         "size": 54
+        }
+       ]
+      ]
+     ]
+    ],
+    "shots": [
+     [
+      "xbox-free-play-days-ea-sports-fc-27-madden-nhl-ea-sports-fc-27-official-reveal-trailer.mp4",
+      14.03,
+      3.8,
+      [
+       [
+        0.0,
+        0.819
+       ]
+      ]
+     ],
+     [
+      "xbox-free-play-days-ea-sports-fc-27-madden-nhl-ea-sports-fc-27-official-reveal-trailer.mp4",
+      66.75,
+      2.31,
+      0.55
+     ],
+     [
+      "xbox-free-play-days-ea-sports-fc-27-madden-nhl-ea-sports-fc-27-official-reveal-trailer.mp4",
+      93.87,
+      2.31,
+      [
+       [
+        0.0,
+        0.34
+       ]
+      ]
+     ],
+     [
+      "xbox-free-play-days-ea-sports-fc-27-madden-nhl-ea-sports-fc-27-official-reveal-trailer.mp4",
+      108.29,
+      2.49,
+      [
+       [
+        0.0,
+        0.506
+       ]
+      ]
+     ],
+     [
+      "xbox-free-play-days-ea-sports-fc-27-madden-nhl-ea-sports-fc-27-official-launch-trailer.mp4",
+      62.21,
+      2.49,
+      [
+       [
+        0.0,
+        0.367
+       ]
+      ]
+     ],
+     [
+      "xbox-free-play-days-ea-sports-fc-27-madden-nhl-ea-sports-fc-27-official-reveal-trailer.mp4",
+      97.98,
+      2.2,
+      [
+       [
+        0.0,
+        0.332
+       ]
+      ]
+     ],
+     [
+      "xbox-free-play-days-ea-sports-fc-27-madden-nhl-ea-sports-fc-27-official-launch-trailer.mp4",
+      33.85,
+      2.2,
+      [
+       [
+        0.0,
+        0.423
+       ]
+      ]
+     ],
+     [
+      "xbox-free-play-days-ea-sports-fc-27-madden-nhl-ea-sports-fc-27-official-reveal-trailer.mp4",
+      64.58,
+      2.17,
+      [
+       [
+        0.0,
+        0.768
+       ]
+      ]
+     ],
+     [
+      "xbox-free-play-days-ea-sports-fc-27-madden-nhl-ea-sports-fc-27-official-reveal-trailer.mp4",
+      48.13,
+      2.07,
+      [
+       [
+        0.0,
+        0.815
+       ]
+      ]
+     ]
+    ],
+    "credits": [
+     [
+      0,
+      8,
+      "المصدر: Xbox Wire، ولقطات من إكس بوكس (Xbox)",
+      {
+       "size": 40,
+       "band": true
+      }
+     ]
+    ],
+    "opener_hook": "تتيح Xbox تجربة\nلعبة FC 27 مجانًا",
+    "hook_short": "تجربة FC 27 مجانًا"
+   }
+  },
+  {
+   "case": "massive-entertainment-hartmann-a24-games-saudigamer",
+   "source": "jobs/done/massive-entertainment-hartmann-a24-games-saudigamer.json",
+   "why": "reading time with a source clause",
+   "flagged": [
+    "reading"
+   ],
+   "expect": "every line a whole clause or sentence that fits its block, opens on an Arabic word, no word added or reordered, reading findings not more than before",
+   "input": {
+    "name": "massive-entertainment-hartmann-a24-games-saudigamer",
+    "template": "people",
+    "cut": false,
+    "headline": "مدير Massive يريد\nاستوديوه مثل A24",
+    "label": "تقرير",
+    "game": "Massive Entertainment",
+    "game_short": "Massive",
+    "spoken": "ذكر موقع سعودي جيمر (Saudi Gamer) نقلا عن Variety أن المدير العام لاستوديو Massive Entertainment، وهو Christoph Hartmann، يريد أن يصبح الاستوديو مثل شركة الأفلام A24 في عالم الألعاب. ويريد أن يفوز الاستوديو بجوائز كبرى، ويحقق نجاحا تجاريا في الوقت نفسه.",
+    "lines": [
+     [
+      1,
+      2,
+      [
+       [
+        "ذكر موقع\nسعودي جيمر (Saudi Gamer)",
+        {
+         "size": 54
+        }
+       ]
+      ]
+     ],
+     [
+      3,
+      4,
+      [
+       [
+        "نقلا عن Variety\nأن المدير العام",
+        {
+         "size": 54
+        }
+       ]
+      ]
+     ],
+     [
+      5,
+      6,
+      [
+       [
+        "لاستوديو Massive Entertainment،\nوهو Christoph Hartmann،",
+        {
+         "size": 54
+        }
+       ]
+      ]
+     ],
+     [
+      7,
+      9,
+      [
+       [
+        "يريد أن يصبح الاستوديو مثل\nشركة الأفلام A24 في عالم الألعاب",
+        {
+         "size": 54
+        }
+       ]
+      ]
+     ],
+     [
+      10,
+      13,
+      [
+       [
+        "ويريد أن يفوز الاستوديو بجوائز كبرى،\nويحقق نجاحا تجاريا في الوقت نفسه",
+        {
+         "size": 54
+        }
+       ]
+      ]
+     ]
+    ],
+    "shots": [
+     [
+      "massive-entertainment-hartmann-a24-games-saudigamer-launch-trailer.mp4",
+      9.01,
+      3.8,
+      [
+       [
+        0.0,
+        0.391
+       ]
+      ]
+     ],
+     [
+      "massive-entertainment-hartmann-a24-games-saudigamer-launch-trailer.mp4",
+      70.41,
+      2.25,
+      [
+       [
+        0.0,
+        0.444
+       ]
+      ]
+     ],
+     [
+      "massive-entertainment-hartmann-a24-games-saudigamer-red-horizon-launch-trailer.mp4",
+      28.93,
+      2.25,
+      [
+       [
+        0.0,
+        0.55
+       ]
+      ]
+     ],
+     [
+      "massive-entertainment-hartmann-a24-games-saudigamer-red-horizon-launch-trailer.mp4",
+      30.5,
+      2.25,
+      [
+       [
+        0.0,
+        0.318
+       ]
+      ]
+     ],
+     [
+      "massive-entertainment-hartmann-a24-games-saudigamer-red-horizon-launch-trailer.mp4",
+      20.65,
+      2.2,
+      [
+       [
+        0.0,
+        0.55
+       ]
+      ]
+     ],
+     [
+      "massive-entertainment-hartmann-a24-games-saudigamer-red-horizon-launch-trailer.mp4",
+      22.85,
+      2.2,
+      [
+       [
+        0.0,
+        0.55
+       ]
+      ]
+     ],
+     [
+      "massive-entertainment-hartmann-a24-games-saudigamer-red-horizon-launch-trailer.mp4",
+      25.05,
+      2.2,
+      [
+       [
+        0.0,
+        0.55
+       ]
+      ]
+     ],
+     [
+      "massive-entertainment-hartmann-a24-games-saudigamer-red-horizon-launch-trailer.mp4",
+      52.81,
+      2.2,
+      [
+       [
+        0.0,
+        0.429
+       ]
+      ]
+     ],
+     [
+      "massive-entertainment-hartmann-a24-games-saudigamer-red-horizon-launch-trailer.mp4",
+      57.8,
+      2.2,
+      [
+       [
+        0.0,
+        0.616
+       ]
+      ]
+     ],
+     [
+      "massive-entertainment-hartmann-a24-games-saudigamer-red-horizon-launch-trailer.mp4",
+      50.05,
+      2.2,
+      0.0
+     ],
+     [
+      "massive-entertainment-hartmann-a24-games-saudigamer-red-horizon-launch-trailer.mp4",
+      6.28,
+      2.2,
+      [
+       [
+        0.0,
+        0.537
+       ]
+      ]
+     ],
+     [
+      "massive-entertainment-hartmann-a24-games-saudigamer-red-horizon-launch-trailer.mp4",
+      60.58,
+      2.2,
+      [
+       [
+        0.0,
+        0.262
+       ]
+      ]
+     ],
+     [
+      "massive-entertainment-hartmann-a24-games-saudigamer-gameplay-trailer.mp4",
+      43.71,
+      2.99,
+      [
+       [
+        0.0,
+        0.601
+       ]
+      ]
+     ],
+     [
+      "massive-entertainment-hartmann-a24-games-saudigamer-red-horizon-launch-trailer.mp4",
+      62.78,
+      1.38,
+      [
+       [
+        0.0,
+        0.262
+       ]
+      ]
+     ]
+    ],
+    "credits": [
+     [
+      0,
+      13,
+      "المصدر: Saudi Gamer · اللقطات: صفحة The Division 2 على Steam",
+      {
+       "size": 30,
+       "band": true
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "case": "arcane-abyss-steam-launch-4gamer",
+   "source": "jobs/done/arcane-abyss-steam-launch-4gamer.json",
+   "why": "a line opening «على Steam، وهي ...», short of its reading time",
+   "flagged": [
+    "headline_long",
+    "reading"
+   ],
+   "expect": "every line a whole clause or sentence that fits its block, opens on an Arabic word, no word added or reordered, reading findings not more than before",
+   "input": {
+    "name": "arcane-abyss-steam-launch-4gamer",
+    "template": "trailer",
+    "cut": false,
+    "headline": "صدرت Arcane Abyss على Steam\nبخصم إطلاق 15 بالمئة",
+    "label": "تقرير",
+    "game": "Arcane Abyss",
+    "game_short": "Arcane Abyss",
+    "spoken": "ذكر موقع فورغيمر (4Gamer) أن لعبة Arcane Abyss صدرت على Steam، وهي لعبة بناء أوراق بنظام الأدوار من نوع روغ لايت، ترمي فيها الأسلحة على الوحوش. وتطورها SSF Works، وسعرها 1900 ين ياباني. ويتوفر خصم إطلاق بنسبة 15 بالمئة حتى 14 ديسمبر.",
+    "lines": [
+     [
+      1,
+      3,
+      [
+       [
+        "ذكر موقع فورغيمر (4Gamer)\nأن لعبة Arcane Abyss صدرت",
+        {
+         "size": 54
+        }
+       ]
+      ]
+     ],
+     [
+      4,
+      5,
+      [
+       [
+        "على Steam، وهي لعبة بناء أوراق\nبنظام الأدوار من نوع روغ لايت،",
+        {
+         "size": 54
+        }
+       ]
+      ]
+     ],
+     [
+      6,
+      7,
+      [
+       [
+        "ترمي فيها الأسلحة على الوحوش",
+        {
+         "size": 54
+        }
+       ]
+      ]
+     ],
+     [
+      8,
+      9,
+      [
+       [
+        "وتطورها SSF Works،\nوسعرها 1900 ين ياباني",
+        {
+         "size": 54
+        }
+       ]
+      ]
+     ],
+     [
+      10,
+      11,
+      [
+       [
+        "ويتوفر خصم إطلاق\nبنسبة 15 بالمئة حتى 14 ديسمبر",
+        {
+         "size": 54
+        }
+       ]
+      ]
+     ]
+    ],
+    "shots": [
+     [
+      "arcane-abyss-steam-launch-4gamer-arcane-abyss-final-trailer.mp4",
+      0.0,
+      3.8,
+      null
+     ],
+     [
+      "arcane-abyss-steam-launch-4gamer-arcane-abyss-final-trailer.mp4",
+      0.0,
+      2.2,
+      null
+     ],
+     [
+      "arcane-abyss-steam-launch-4gamer-arcane-abyss-final-trailer.mp4",
+      0.0,
+      2.2,
+      null
+     ],
+     [
+      "arcane-abyss-steam-launch-4gamer-arcane-abyss-final-trailer.mp4",
+      0.0,
+      2.2,
+      null
+     ],
+     [
+      "arcane-abyss-steam-launch-4gamer-arcane-abyss-final-trailer.mp4",
+      0.0,
+      2.64,
+      null
+     ],
+     [
+      "arcane-abyss-steam-launch-4gamer-arcane-abyss-final-trailer.mp4",
+      0.0,
+      2.64,
+      null
+     ],
+     [
+      "arcane-abyss-steam-launch-4gamer-arcane-abyss-final-trailer.mp4",
+      0.0,
+      2.2,
+      null
+     ],
+     [
+      "arcane-abyss-steam-launch-4gamer-arcane-abyss-final-trailer.mp4",
+      0.0,
+      2.2,
+      null
+     ],
+     [
+      "arcane-abyss-steam-launch-4gamer-arcane-abyss-final-trailer.mp4",
+      0.0,
+      2.28,
+      null
+     ],
+     [
+      "arcane-abyss-steam-launch-4gamer-arcane-abyss-final-trailer.mp4",
+      0.0,
+      2.28,
+      null
+     ],
+     [
+      "arcane-abyss-steam-launch-4gamer-arcane-abyss-final-trailer.mp4",
+      0.0,
+      2.49,
+      null
+     ],
+     [
+      "arcane-abyss-steam-launch-4gamer-arcane-abyss-final-trailer.mp4",
+      0.0,
+      2.49,
+      null
+     ]
+    ],
+    "credits": [
+     [
+      0,
+      11,
+      "المصدر: 4Gamer · اللقطات: SSF Works",
+      {
+       "size": 40,
+       "band": true
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "case": "acts-of-blood-pc-delay-spring-2027-savepoint",
+   "source": "jobs/done/acts-of-blood-pc-delay-spring-2027-savepoint.json",
+   "why": "«مشكلات ظهرت في ملاحظات»: a cut after a noun in construct",
+   "flagged": [
+    "headline_long",
+    "reading"
+   ],
+   "expect": "every line a whole clause or sentence that fits its block, opens on an Arabic word, no word added or reordered, reading findings not more than before",
+   "input": {
+    "name": "acts-of-blood-pc-delay-spring-2027-savepoint",
+    "template": "trailer",
+    "cut": false,
+    "headline": "تأجيل Acts of Blood على\nالحاسب إلى ربيع 2027",
+    "label": "تقرير",
+    "game": "Acts of Blood",
+    "game_short": null,
+    "spoken": "ذكر موقع سيف Savepoint Gaming أن لعبة Acts of Blood، وهي لعبة قتال بالفنون القتالية الإندونيسية، تأجلت على الحاسب من 4 ديسمبر 2026 إلى ربيع 2027. وقال المطور إنه يحتاج وقتا أطول لمعالجة مشكلات ظهرت في ملاحظات اللاعبين ومرحلة الاختبار. ولم يعلن موعد إصدار جديد بعد.",
+    "lines": [
+     [
+      1,
+      2,
+      [
+       [
+        "وقال المطور إنه يحتاج\nوقتا أطول لمعالجة",
+        {
+         "size": 54
+        }
+       ]
+      ]
+     ],
+     [
+      3,
+      4,
+      [
+       [
+        "مشكلات ظهرت في ملاحظات\nاللاعبين ومرحلة الاختبار",
+        {
+         "size": 54
+        }
+       ]
+      ]
+     ],
+     [
+      5,
+      6,
+      [
+       [
+        "ولم يعلن موعد إصدار جديد بعد",
+        {
+         "size": 54
+        }
+       ]
+      ]
+     ]
+    ],
+    "shots": [
+     [
+      "acts-of-blood-pc-delay-spring-2027-savepoint-acts-of-blood-official-gameplay-trailer-summer-game-fest-202.mp4",
+      33.83,
+      3.8,
+      [
+       [
+        0.0,
+        0.703
+       ]
+      ]
+     ],
+     [
+      "acts-of-blood-pc-delay-spring-2027-savepoint-acts-of-blood-release-date-announcement-trailer.mp4",
+      28.25,
+      2.24,
+      [
+       [
+        0.0,
+        0.469
+       ]
+      ]
+     ],
+     [
+      "acts-of-blood-pc-delay-spring-2027-savepoint-acts-of-blood-release-date-announcement-trailer.mp4",
+      77.81,
+      2.24,
+      [
+       [
+        0.0,
+        0.516
+       ]
+      ]
+     ],
+     [
+      "acts-of-blood-pc-delay-spring-2027-savepoint-acts-of-blood-release-date-announcement-trailer.mp4",
+      72.3,
+      1.16,
+      [
+       [
+        0.0,
+        0.194
+       ]
+      ]
+     ],
+     [
+      "acts-of-blood-pc-delay-spring-2027-savepoint-acts-of-blood-release-date-announcement-trailer.mp4",
+      10.39,
+      2.53,
+      [
+       [
+        0.0,
+        0.69
+       ]
+      ]
+     ],
+     [
+      "acts-of-blood-pc-delay-spring-2027-savepoint-acts-of-blood-official-gameplay-trailer-summer-game-fest-202.mp4",
+      41.14,
+      2.2,
+      [
+       [
+        0.0,
+        0.444
+       ]
+      ]
+     ],
+     [
+      "acts-of-blood-pc-delay-spring-2027-savepoint-acts-of-blood-release-date-announcement-trailer.mp4",
+      95.19,
+      2.2,
+      [
+       [
+        0.0,
+        0.299
+       ]
+      ]
+     ]
+    ],
+    "credits": [
+     [
+      0,
+      6,
+      "المصدر: Savepoint Gaming · اللقطات: صفحة اللعبة على Steam",
+      {
+       "size": 32,
+       "band": true
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "case": "arknights-endfield-google-play-best-game-2026",
+   "source": "jobs/done/arknights-endfield-google-play-best-game-2026.json",
+   "why": "«اختارت جوجل (Google)» alone: a fragment short of reading time",
+   "flagged": [
+    "reading"
+   ],
+   "expect": "every line a whole clause or sentence that fits its block, opens on an Arabic word, no word added or reordered, reading findings not more than before",
+   "input": {
+    "name": "arknights-endfield-google-play-best-game-2026",
+    "template": "trailer",
+    "cut": false,
+    "headline": "لعبة أنمي تتصدر\nجوجل بلاي 2026",
+    "label": "تقرير",
+    "spoken": "اختارت جوجل (Google) لعبة Arknights: Endfield أفضل لعبة لعام 2026 في جوجل بلاي، حسب موقع غيمز إندستري. اللعبة أنمي أكشن من هايبرغريف (Hypergryph). وفازت معها Warframe وSea of Stars بجوائز أخرى.",
+    "lines": [
+     [
+      1,
+      2,
+      [
+       [
+        "اختارت جوجل (Google)\nلعبة Arknights: Endfield أفضل",
+        {
+         "size": 54
+        }
+       ]
+      ]
+     ],
+     [
+      3,
+      4,
+      [
+       [
+        "لعبة لعام 2026 في جوجل بلاي،\nحسب موقع غيمز إندستري",
+        {
+         "size": 54
+        }
+       ]
+      ]
+     ],
+     [
+      5,
+      6,
+      [
+       [
+        "اللعبة أنمي أكشن من\nهايبرغريف (Hypergryph)",
+        {
+         "size": 54
+        }
+       ]
+      ]
+     ],
+     [
+      7,
+      8,
+      [
+       [
+        "وفازت معها Warframe\nو Sea of Stars بجوائز أخرى",
+        {
+         "size": 54
+        }
+       ]
+      ]
+     ]
+    ],
+    "shots": [
+     [
+      "arknights-endfield-google-play-best-game-2026-sanctuary-of-ink-version-trailer.mp4",
+      3.0,
+      3.5,
+      null
+     ],
+     [
+      "arknights-endfield-google-play-best-game-2026-sanctuary-of-ink-version-trailer.mp4",
+      16.0,
+      2.3,
+      null
+     ],
+     [
+      "arknights-endfield-google-play-best-game-2026-sanctuary-of-ink-version-trailer.mp4",
+      28.0,
+      2.3,
+      null
+     ],
+     [
+      "arknights-endfield-google-play-best-game-2026-sanctuary-of-ink-version-trailer.mp4",
+      40.0,
+      2.3,
+      null
+     ],
+     [
+      "arknights-endfield-google-play-best-game-2026-sanctuary-of-ink-version-trailer.mp4",
+      52.0,
+      2.3,
+      null
+     ],
+     [
+      "arknights-endfield-google-play-best-game-2026-sanctuary-of-ink-version-trailer.mp4",
+      64.0,
+      2.3,
+      null
+     ],
+     [
+      "arknights-endfield-google-play-best-game-2026-sanctuary-of-ink-version-trailer.mp4",
+      76.0,
+      2.3,
+      null
+     ],
+     [
+      "arknights-endfield-google-play-best-game-2026-sanctuary-of-ink-version-trailer.mp4",
+      88.0,
+      2.3,
+      null
+     ],
+     [
+      "arknights-endfield-google-play-best-game-2026-sanctuary-of-ink-version-trailer.mp4",
+      100.0,
+      2.3,
+      null
+     ]
+    ],
+    "credits": [
+     [
+      0,
+      8,
+      "المصدر: سْتِيم (Steam)",
+      {
+       "size": 40,
+       "band": true
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "case": "abide-stop-motion-horror-trailer-gamingonlinux",
+   "source": "jobs/done/abide-stop-motion-horror-trailer-gamingonlinux.json",
+   "why": "«وهي من منظور الشخص الأول،» short of reading time",
+   "flagged": [
+    "headline_long",
+    "reading"
+   ],
+   "expect": "every line a whole clause or sentence that fits its block, opens on an Arabic word, no word added or reordered, reading findings not more than before",
+   "input": {
+    "name": "abide-stop-motion-horror-trailer-gamingonlinux",
+    "template": "trailer",
+    "cut": false,
+    "headline": "لعبة ABIDE\nرعب بتقنية التحريك بالإطارات المتتابعة",
+    "label": "تقرير",
+    "game": "ABIDE",
+    "game_short": null,
+    "spoken": "ذكر موقع غيمينغ أون GamingOnLinux أن مطوري لعبة الرعب ABIDE عرضوا مقطعا دعائيا جديدا لها. وتجمع اللعبة، وهي من منظور الشخص الأول، بين تقنية التحريك بالإطارات المتتابعة (ستوب موشن) ودمى ممسوحة ضوئيا بالأبعاد الثلاثية ومؤثرات دموية مصنوعة يدويا. ولم يُعلن موعد الإصدار بعد.",
+    "lines": [
+     [
+      1,
+      2,
+      [
+       [
+        "ذكر موقع غيمينغ أون\nلينكس (GamingOnLinux) أن مطوري",
+        {
+         "size": 54
+        }
+       ]
+      ]
+     ],
+     [
+      3,
+      5,
+      [
+       [
+        "لعبة الرعب ABIDE عرضوا مقطعا\nدعائيا جديدا لها وتجمع اللعبة،",
+        {
+         "size": 54
+        }
+       ]
+      ]
+     ],
+     [
+      6,
+      7,
+      [
+       [
+        "وهي من منظور الشخص الأول،\nبين تقنية التحريك",
+        {
+         "size": 54
+        }
+       ]
+      ]
+     ],
+     [
+      8,
+      10,
+      [
+       [
+        "بالإطارات المتتابعة (ستوب موشن)\nودمى ممسوحة ضوئيا",
+        {
+         "size": 54
+        }
+       ]
+      ]
+     ],
+     [
+      11,
+      13,
+      [
+       [
+        "بالأبعاد الثلاثية ومؤثرات دموية مصنوعة\nيدويا ولم يُعلن موعد الإصدار بعد",
+        {
+         "size": 54
+        }
+       ]
+      ]
+     ]
+    ],
+    "shots": [
+     [
+      "abide-stop-motion-horror-trailer-gamingonlinux-announcement-trailer.mp4",
+      49.33,
+      3.8,
+      [
+       [
+        0.0,
+        0.448
+       ]
+      ]
+     ],
+     [
+      "abide-stop-motion-horror-trailer-gamingonlinux-announcement-trailer.mp4",
+      3.07,
+      2.64,
+      null
+     ],
+     [
+      "abide-stop-motion-horror-trailer-gamingonlinux-announcement-trailer.mp4",
+      3.07,
+      2.64,
+      null
+     ],
+     [
+      "abide-stop-motion-horror-trailer-gamingonlinux-announcement-trailer.mp4",
+      3.07,
+      2.46,
+      null
+     ],
+     [
+      "abide-stop-motion-horror-trailer-gamingonlinux-announcement-trailer.mp4",
+      3.07,
+      2.46,
+      null
+     ],
+     [
+      "abide-stop-motion-horror-trailer-gamingonlinux-announcement-trailer.mp4",
+      3.07,
+      2.2,
+      null
+     ],
+     [
+      "abide-stop-motion-horror-trailer-gamingonlinux-announcement-trailer.mp4",
+      3.07,
+      2.2,
+      null
+     ],
+     [
+      "abide-stop-motion-horror-trailer-gamingonlinux-announcement-trailer.mp4",
+      3.07,
+      2.2,
+      null
+     ],
+     [
+      "abide-stop-motion-horror-trailer-gamingonlinux-announcement-trailer.mp4",
+      3.07,
+      2.39,
+      null
+     ],
+     [
+      "abide-stop-motion-horror-trailer-gamingonlinux-announcement-trailer.mp4",
+      3.07,
+      2.39,
+      null
+     ],
+     [
+      "abide-stop-motion-horror-trailer-gamingonlinux-announcement-trailer.mp4",
+      3.07,
+      2.64,
+      null
+     ],
+     [
+      "abide-stop-motion-horror-trailer-gamingonlinux-announcement-trailer.mp4",
+      3.07,
+      2.64,
+      null
+     ],
+     [
+      "abide-stop-motion-horror-trailer-gamingonlinux-announcement-trailer.mp4",
+      3.07,
+      2.2,
+      null
+     ],
+     [
+      "abide-stop-motion-horror-trailer-gamingonlinux-announcement-trailer.mp4",
+      3.07,
+      2.2,
+      null
+     ]
+    ],
+    "credits": [
+     [
+      0,
+      13,
+      "المصدر: GamingOnLinux · اللقطات: صفحة اللعبة على Steam",
+      {
+       "size": 34,
+       "band": true
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "case": "halo-studios-not-shutting-down-insider-gaming",
+   "source": "jobs/done/halo-studios-not-shutting-down-insider-gaming.json",
+   "why": "cover hook too long for two lines at 84 px",
+   "flagged": [
+    "headline_long",
+    "reading"
+   ],
+   "expect": "every line a whole clause or sentence that fits its block, opens on an Arabic word, no word added or reordered, reading findings not more than before",
+   "input": {
+    "name": "halo-studios-not-shutting-down-insider-gaming",
+    "template": "trailer",
+    "layout": "showcase",
+    "cut": false,
+    "headline": "استوديو Halo Studios لن يُغلق\nبحسب تقرير",
+    "label": "تقرير",
+    "game": "Halo",
+    "game_short": "Halo",
+    "spoken": "ذكر موقع إنسايدر غيمنغ (Insider Gaming)، نقلًا عن مجلة Variety، أن استوديو Halo Studios لن يُغلق، وأنه لا تغييرات مخططة عليه حاليًا. وسيواصل الاستوديو دعم ألعاب Halo الحالية. أما لعبة Halo القادمة، فهي في مراحلها المبكرة جدًا، ولا يُتوقع الكشف عن تفاصيلها قريبًا، حتى في HaloFest.",
+    "lines": [
+     [
+      1,
+      2,
+      [
+       [
+        "ذكر موقع\nإنسايدر غيمنغ (Insider Gaming)،",
+        {
+         "size": 54
+        }
+       ]
+      ]
+     ],
+     [
+      3,
+      5,
+      [
+       [
+        "نقلًا عن مجلة Variety،\nأن استوديو Halo Studios لن يُغلق،",
+        {
+         "size": 54
+        }
+       ]
+      ]
+     ],
+     [
+      6,
+      7,
+      [
+       [
+        "وأنه لا تغييرات\nمخططة عليه حاليًا",
+        {
+         "size": 54
+        }
+       ]
+      ]
+     ],
+     [
+      8,
+      9,
+      [
+       [
+        "وسيواصل الاستوديو دعم\nألعاب Halo الحالية",
+        {
+         "size": 54
+        }
+       ]
+      ]
+     ],
+     [
+      10,
+      11,
+      [
+       [
+        "أما لعبة Halo القادمة،\nفهي في مراحلها المبكرة جدًا،",
+        {
+         "size": 54
+        }
+       ]
+      ]
+     ],
+     [
+      12,
+      13,
+      [
+       [
+        "ولا يُتوقع الكشف عن تفاصيلها\nقريبًا، حتى في HaloFest",
+        {
+         "size": 54
+        }
+       ]
+      ]
+     ]
+    ],
+    "shots": [
+     [
+      "halo-studios-not-shutting-down-insider-gaming-cinematic-story-trailer.mp4",
+      69.62,
+      3.8,
+      [
+       [
+        0.0,
+        0.516
+       ]
+      ]
+     ],
+     [
+      "halo-studios-not-shutting-down-insider-gaming-available-now.mp4",
+      31.48,
+      2.28,
+      [
+       [
+        0.0,
+        0.403
+       ]
+      ]
+     ],
+     [
+      "halo-studios-not-shutting-down-insider-gaming-available-now.mp4",
+      37.62,
+      2.28,
+      [
+       [
+        0.0,
+        0.48
+       ]
+      ]
+     ],
+     [
+      "halo-studios-not-shutting-down-insider-gaming-available-now.mp4",
+      40.65,
+      2.2,
+      [
+       [
+        0.0,
+        0.775
+       ]
+      ]
+     ],
+     [
+      "halo-studios-not-shutting-down-insider-gaming-available-now.mp4",
+      65.98,
+      2.2,
+      [
+       [
+        0.0,
+        0.812
+       ]
+      ]
+     ],
+     [
+      "halo-studios-not-shutting-down-insider-gaming-available-now.mp4",
+      75.05,
+      2.2,
+      [
+       [
+        0.0,
+        0.335
+       ]
+      ]
+     ],
+     [
+      "halo-studios-not-shutting-down-insider-gaming-available-now.mp4",
+      85.22,
+      2.2,
+      [
+       [
+        0.0,
+        0.306
+       ]
+      ]
+     ],
+     [
+      "halo-studios-not-shutting-down-insider-gaming-available-now.mp4",
+      92.62,
+      2.2,
+      [
+       [
+        0.0,
+        0.599
+       ]
+      ]
+     ],
+     [
+      "halo-studios-not-shutting-down-insider-gaming-cinematic-story-trailer.mp4",
+      76.91,
+      2.28,
+      [
+       [
+        0.0,
+        0.509
+       ]
+      ]
+     ],
+     [
+      "halo-studios-not-shutting-down-insider-gaming-cinematic-story-trailer.mp4",
+      79.31,
+      2.28,
+      [
+       [
+        0.0,
+        0.608
+       ]
+      ]
+     ],
+     [
+      "halo-studios-not-shutting-down-insider-gaming-cinematic-story-trailer.mp4",
+      112.46,
+      2.67,
+      0.72
+     ],
+     [
+      "halo-studios-not-shutting-down-insider-gaming-new-missions.mp4",
+      46.66,
+      2.67,
+      0.81
+     ],
+     [
+      "halo-studios-not-shutting-down-insider-gaming-new-missions.mp4",
+      101.13,
+      2.32,
+      [
+       [
+        0.0,
+        0.306
+       ]
+      ]
+     ],
+     [
+      "halo-studios-not-shutting-down-insider-gaming-new-missions.mp4",
+      97.38,
+      2.32,
+      [
+       [
+        0.0,
+        0.62
+       ]
+      ]
+     ]
+    ],
+    "credits": [
+     [
+      0,
+      13,
+      "المصدر: موقع إنسايدر غيمنغ (Insider Gaming)",
+      {
+       "size": 40,
+       "band": true
+      }
+     ]
+    ],
+    "opener_hook": "استوديو Halo Studios لن يُغلق، ولا تغييرات مخططة عليه حاليًا"
+   }
+  },
+  {
+   "case": "Tales of the Abyss Reprise (11 Dec, a35c70110), estimate",
+   "source": "jobs/live/tales-of-the-abyss-reprise-2027-bandai-namco.json at d53af7018",
+   "why": "the lines as pushed are whole clauses that fit: the station passes them unchanged",
+   "expect": "pass, lines unchanged",
+   "expect_lines": [
+    "أعلنت بانداي نامكو خلال حفل The Game Awards",
+    "عن نسخة جديدة من لعبة الأدوار التي صدرت أول مرة في 2005.",
+    "ستصدر في 2027 على الكمبيوتر وعلى جهاز PS5،",
+    "كما ستصل إلى Xbox Series X|S وإلى Switch 2،",
+    "برسوميات محسّنة وقتال أكشن حديث وتقديم مُحدَّث."
+   ],
+   "input": {
+    "name": "tales-of-the-abyss-reprise-2027-bandai-namco",
+    "template": "trailer",
+    "layout": "showcase",
+    "cut": false,
+    "headline": "ستصدر نسخة جديدة كاملة\nمن Tales of the Abyss",
+    "label": "رسمي",
+    "game": "Tales of the Abyss Reprise",
+    "game_short": "Tales of the Abyss",
+    "spoken": "أعلنت بانداي نامكو خلال حفل The Game Awards عن نسخة جديدة من لعبة الأدوار التي صدرت أول مرة في 2005. ستصدر في 2027 على الكمبيوتر وعلى جهاز PS5، كما ستصل إلى Xbox Series X|S وإلى Switch 2، برسوميات محسّنة وقتال أكشن حديث وتقديم مُحدَّث.",
+    "lines": [
+     [
+      1,
+      2,
+      [
+       [
+        "أعلنت بانداي نامكو\nخلال حفل The Game Awards",
+        {
+         "size": 54
+        }
+       ]
+      ]
+     ],
+     [
+      3,
+      4,
+      [
+       [
+        "عن نسخة جديدة من لعبة الأدوار\nالتي صدرت أول مرة في 2005.",
+        {
+         "size": 54
+        }
+       ]
+      ]
+     ],
+     [
+      5,
+      6,
+      [
+       [
+        "ستصدر في 2027 على الكمبيوتر\nوعلى جهاز PS5،",
+        {
+         "size": 54
+        }
+       ]
+      ]
+     ],
+     [
+      7,
+      7,
+      [
+       [
+        "كما ستصل إلى Xbox Series X|S\nوإلى Switch 2،",
+        {
+         "size": 54
+        }
+       ]
+      ]
+     ],
+     [
+      8,
+      9,
+      [
+       [
+        "برسوميات محسّنة وقتال أكشن حديث\nوتقديم مُحدَّث.",
+        {
+         "size": 54
+        }
+       ]
+      ]
+     ]
+    ],
+    "shots": [
+     [
+      "tales-of-the-abyss-reprise-2027-bandai-namco-ign.mp4",
+      11.2,
+      2.6
+     ],
+     [
+      "tales-of-the-abyss-reprise-2027-bandai-namco-ign.mp4",
+      15.0,
+      2.9
+     ],
+     [
+      "tales-of-the-abyss-reprise-2027-bandai-namco-ign.mp4",
+      25.0,
+      1.6
+     ],
+     [
+      "tales-of-the-abyss-reprise-2027-bandai-namco-ign.mp4",
+      26.6,
+      2.8
+     ],
+     [
+      "tales-of-the-abyss-reprise-2027-bandai-namco-ign.mp4",
+      29.4,
+      2.8
+     ],
+     [
+      "tales-of-the-abyss-reprise-2027-bandai-namco-ign.mp4",
+      32.2,
+      2.6
+     ],
+     [
+      "tales-of-the-abyss-reprise-2027-bandai-namco-ign.mp4",
+      34.8,
+      2.1
+     ],
+     [
+      "tales-of-the-abyss-reprise-2027-bandai-namco-ign.mp4",
+      39.0,
+      4.4
+     ],
+     [
+      "tales-of-the-abyss-reprise-2027-bandai-namco-ign.mp4",
+      46.0,
+      1.9
+     ],
+     [
+      "tales-of-the-abyss-reprise-2027-bandai-namco-ign.mp4",
+      50.0,
+      3.8
+     ]
+    ],
+    "credits": [
+     [
+      0,
+      12,
+      "المصدر: بانداي نامكو · اللقطات: بانداي نامكو",
+      {
+       "size": 40,
+       "band": true
+      }
+     ]
+    ],
+    "opener_hook": "Tales of the Abyss\nتعود بنسخة جديدة كاملة",
+    "hook_short": "Tales of the Abyss تعود في 2027"
+   }
+  },
+  {
+   "case": "Tales of the Abyss Reprise (11 Dec, a35c70110), server font",
+   "source": "jobs/live/tales-of-the-abyss-reprise-2027-bandai-namco.json at d53af7018",
+   "why": "with the font one line measured too wide; main re-cut the run inside clauses, put «وإلى» before Xbox Series X|S and refused the render",
+   "expect": "no cut inside a clause or a platform name, every word kept in order, full stops kept, never refused",
+   "font_estimate": {
+    "arabic": 0.55,
+    "latin": 0.65,
+    "space": 0.25
+   },
+   "not_substrings": [
+    "وإلى Xbox Series X|S Switch 2",
+    "عن نسخة | جديدة",
+    "خلال | حفل"
+   ],
+   "must_substrings": [
+    "2005.",
+    "Xbox Series X|S",
+    "وإلى Switch 2،"
+   ],
+   "input": {
+    "name": "tales-of-the-abyss-reprise-2027-bandai-namco",
+    "template": "trailer",
+    "layout": "showcase",
+    "cut": false,
+    "headline": "ستصدر نسخة جديدة كاملة\nمن Tales of the Abyss",
+    "label": "رسمي",
+    "game": "Tales of the Abyss Reprise",
+    "game_short": "Tales of the Abyss",
+    "spoken": "أعلنت بانداي نامكو خلال حفل The Game Awards عن نسخة جديدة من لعبة الأدوار التي صدرت أول مرة في 2005. ستصدر في 2027 على الكمبيوتر وعلى جهاز PS5، كما ستصل إلى Xbox Series X|S وإلى Switch 2، برسوميات محسّنة وقتال أكشن حديث وتقديم مُحدَّث.",
+    "lines": [
+     [
+      1,
+      2,
+      [
+       [
+        "أعلنت بانداي نامكو\nخلال حفل The Game Awards",
+        {
+         "size": 54
+        }
+       ]
+      ]
+     ],
+     [
+      3,
+      4,
+      [
+       [
+        "عن نسخة جديدة من لعبة الأدوار\nالتي صدرت أول مرة في 2005.",
+        {
+         "size": 54
+        }
+       ]
+      ]
+     ],
+     [
+      5,
+      6,
+      [
+       [
+        "ستصدر في 2027 على الكمبيوتر\nوعلى جهاز PS5،",
+        {
+         "size": 54
+        }
+       ]
+      ]
+     ],
+     [
+      7,
+      7,
+      [
+       [
+        "كما ستصل إلى Xbox Series X|S\nوإلى Switch 2،",
+        {
+         "size": 54
+        }
+       ]
+      ]
+     ],
+     [
+      8,
+      9,
+      [
+       [
+        "برسوميات محسّنة وقتال أكشن حديث\nوتقديم مُحدَّث.",
+        {
+         "size": 54
+        }
+       ]
+      ]
+     ]
+    ],
+    "shots": [
+     [
+      "tales-of-the-abyss-reprise-2027-bandai-namco-ign.mp4",
+      11.2,
+      2.6
+     ],
+     [
+      "tales-of-the-abyss-reprise-2027-bandai-namco-ign.mp4",
+      15.0,
+      2.9
+     ],
+     [
+      "tales-of-the-abyss-reprise-2027-bandai-namco-ign.mp4",
+      25.0,
+      1.6
+     ],
+     [
+      "tales-of-the-abyss-reprise-2027-bandai-namco-ign.mp4",
+      26.6,
+      2.8
+     ],
+     [
+      "tales-of-the-abyss-reprise-2027-bandai-namco-ign.mp4",
+      29.4,
+      2.8
+     ],
+     [
+      "tales-of-the-abyss-reprise-2027-bandai-namco-ign.mp4",
+      32.2,
+      2.6
+     ],
+     [
+      "tales-of-the-abyss-reprise-2027-bandai-namco-ign.mp4",
+      34.8,
+      2.1
+     ],
+     [
+      "tales-of-the-abyss-reprise-2027-bandai-namco-ign.mp4",
+      39.0,
+      4.4
+     ],
+     [
+      "tales-of-the-abyss-reprise-2027-bandai-namco-ign.mp4",
+      46.0,
+      1.9
+     ],
+     [
+      "tales-of-the-abyss-reprise-2027-bandai-namco-ign.mp4",
+      50.0,
+      3.8
+     ]
+    ],
+    "credits": [
+     [
+      0,
+      12,
+      "المصدر: بانداي نامكو · اللقطات: بانداي نامكو",
+      {
+       "size": 40,
+       "band": true
+      }
+     ]
+    ],
+    "opener_hook": "Tales of the Abyss\nتعود بنسخة جديدة كاملة",
+    "hook_short": "Tales of the Abyss تعود في 2027"
+   }
+  }
+ ]
+}
