@@ -1,10 +1,33 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-11T15:00:12Z",
- "seq": 1607,
+ "generated_at": "2026-12-11T15:10:19Z",
+ "seq": 1608,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 41554,
+   "source": "Xbox (YouTube)",
+   "source_kind": "youtube",
+   "title": "Dead Rising Wreckoning Announcement Trailer",
+   "url": "https://www.youtube.com/watch?v=_Oam2gtRydQ",
+   "published": "2026-12-11T14:53Z",
+   "first_seen": "2026-12-11T15:10:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i4.ytimg.com/vi/_Oam2gtRydQ/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=_Oam2gtRydQ"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1608
+  }
+ ],
+ "recent": [
   {
    "id": 41530,
    "source": "Xbox Wire",
@@ -41,9 +64,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1607
-  }
- ],
- "recent": [
+  },
   {
    "id": 41497,
    "source": "Xbox (YouTube)",
@@ -1682,30 +1703,13 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1540
-  },
-  {
-   "id": 38682,
-   "source": "Xbox Wire",
-   "source_kind": "official",
-   "title": "Celebrate Avengers: Doomsday with XBOX",
-   "url": "https://news.xbox.com/en-us/2026/12/10/xbox-avengers-doomsday-doombox-controller/",
-   "published": "2026-12-10T15:00Z",
-   "first_seen": "2026-12-10T15:05:05Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/XBOX-Doomsday-1d8ab975d1166085bcac.jpg"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1539
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-11T15:00:05Z",
+  "last_poll_at": "2026-12-11T15:10:14Z",
   "sources_enabled": 112,
-  "sources_ok": 109,
+  "sources_ok": 110,
   "sources_failing": 0,
   "failed": []
  }
