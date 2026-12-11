@@ -1,10 +1,32 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-11T11:52:10Z",
- "seq": 1599,
+ "generated_at": "2026-12-11T12:10:22Z",
+ "seq": 1600,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 41323,
+   "source": "PlayStation (YouTube)",
+   "source_kind": "youtube",
+   "title": "Resident Evil Veronica - 2nd Trailer | PS5 Games",
+   "url": "https://www.youtube.com/watch?v=GpwsYZO64JU",
+   "published": "2026-12-11T11:45Z",
+   "first_seen": "2026-12-11T12:10:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i4.ytimg.com/vi/GpwsYZO64JU/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=GpwsYZO64JU"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1600
+  }
+ ],
  "recent": [
   {
    "id": 41292,
@@ -1723,9 +1745,9 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-11T11:50:14Z",
+  "last_poll_at": "2026-12-11T12:10:14Z",
   "sources_enabled": 112,
-  "sources_ok": 112,
+  "sources_ok": 111,
   "sources_failing": 0,
   "failed": []
  }
