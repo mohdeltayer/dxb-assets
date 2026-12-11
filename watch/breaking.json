@@ -1,10 +1,49 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-11T17:00:10Z",
- "seq": 1615,
+ "generated_at": "2026-12-11T17:05:12Z",
+ "seq": 1616,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 41683,
+   "source": "PlayStation Blog",
+   "source_kind": "official",
+   "title": "Share of the Week: Grand Theft Auto VI",
+   "url": "https://blog.playstation.com/2026/12/11/share-of-the-week-grand-theft-auto-vi/",
+   "published": "2026-12-11T17:00Z",
+   "first_seen": "2026-12-11T17:05:05Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://live.staticflickr.com/65535/55700814703_882d0471d0_k.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://live.staticflickr.com/65535/55700709336_2e97dc9f11_k.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://live.staticflickr.com/65535/55701107235_f9a42c326b_k.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://live.staticflickr.com/65535/55701107225_351f1e46ba_k.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://live.staticflickr.com/65535/55700709306_a4f0df30f4_k.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://live.staticflickr.com/65535/55699718567_05b6473068_b.jpg"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1616
+  }
+ ],
+ "recent": [
   {
    "id": 41672,
    "source": "Xbox Wire",
@@ -41,9 +80,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1615
-  }
- ],
- "recent": [
+  },
   {
    "id": 41625,
    "source": "Xbox (YouTube)",
@@ -1761,9 +1798,9 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-11T17:00:05Z",
+  "last_poll_at": "2026-12-11T17:05:05Z",
   "sources_enabled": 112,
-  "sources_ok": 112,
+  "sources_ok": 111,
   "sources_failing": 0,
   "failed": []
  }
