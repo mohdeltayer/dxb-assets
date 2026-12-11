@@ -303190,5 +303190,208 @@
   "setup_min": 0.58,
   "story": "ace-attorney-new-game-announced-capcom-famitsu",
   "upload_secs": 8.0
+ },
+ {
+  "name": "tga-2026-announcements-roundup-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-11T06:56Z",
+  "stages": {
+   "checks": 8.5,
+   "montage": 25.8,
+   "text": 324.2,
+   "audio": 1.1,
+   "outro": 23.6
+  },
+  "total": 383.1,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-11T06:50Z",
+  "finished_at": "2026-12-11T06:56Z",
+  "render_min": 6.39,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "tgaa-dusk.mp4",
+    "start": 106.6,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 1.84,
+    "rows": 720,
+    "zoom": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 1,
+    "file": "tgaa-dusk.mp4",
+    "start": 45.48,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 1.84,
+    "rows": 720,
+    "zoom": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 2,
+    "file": "tgaa-dusk.mp4",
+    "start": 157.39,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 1.84,
+    "rows": 720,
+    "zoom": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 3,
+    "file": "tgaa-dusk.mp4",
+    "start": 95.16,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 1.84,
+    "rows": 720,
+    "zoom": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 4,
+    "file": "tgaa-dusk.mp4",
+    "start": 82.85,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 1.84,
+    "rows": 720,
+    "zoom": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 5,
+    "file": "tgaa-inj3-a.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 6,
+    "file": "tgaa-dusk.mp4",
+    "start": 54.28,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 1.84,
+    "rows": 720,
+    "zoom": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 7,
+    "file": "tgaa-dusk.mp4",
+    "start": 113.3,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 1.84,
+    "rows": 720,
+    "zoom": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 8,
+    "file": "tgaa-itat.mp4",
+    "start": 41.14,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97,
+    "mbps": 5.78,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 9,
+    "file": "tga-logo-b.png",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 10,
+    "file": "tga-logo-b.png",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 11,
+    "file": "tga-logo-b.png",
+    "still": true,
+    "zoom": 1.78
+   }
+  ],
+  "source_summary": {
+   "min_height": 720,
+   "max_zoom": 2.67,
+   "lowbit_shots": 7
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "key art",
+  "lifeless": {
+   "score": 57.6,
+   "still_share": 0.577,
+   "longest_still": 5.3,
+   "cuts_per_10s": 0.92,
+   "held_under_text": 0.004,
+   "secs": 54.2,
+   "storybook": false,
+   "mode": "report-only",
+   "over": true
+  },
+  "pipeline": {
+   "fetch": 257.5,
+   "shots": 27.2,
+   "checks": 79.8,
+   "render": 452.3,
+   "after": 47.8
+  },
+  "softgate": {
+   "warnings": 8,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 7,
+     "step": "frames",
+     "why": "moved to tgaa-dusk.mp4 at 113.3 s (too dark)"
+    },
+    {
+     "kind": "picture",
+     "slot": 8,
+     "step": "frames",
+     "why": "moved to tgaa-itat.mp4 at 41.14 s (no clear subject (95% empty); soft or blurred (2.3))"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 865,
+  "queue_wait_secs": 305,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1148,
+  "peak_mem_mb": 4837,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 124214,
+  "peak_disk_mb": 128025,
+  "min_disk_free_mb": 118082,
+  "setup_min": 0.2,
+  "story": "tga-2026-announcements-roundup",
+  "job_sha": "93a1c04272a1785e8fa4948aa891c816bf1885f5",
+  "dispatches": 1,
+  "sound": "bed:digest (eight games in one Reel, each on its own official trailer or image: no single trailer stretch runs under all of them; our bed under the whole cut (event kit, 15 Nov))",
+  "footage": true
  }
 ]
