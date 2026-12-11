@@ -517,6 +517,8 @@ SEARCH_MIN = 3                                   # places searched, each with wh
 def person_story(job, story):
     """True when the story is about a person: subject_person set, a people kind, or its headline or spoken text reads as
     one (an age, a woman, a man, a child, a grandmother)."""
+    if story.get('subject_person') is False or job.get('subject_person') is False:
+        return False                    # a game's characters named in the story text are not a person story (11 Dec 2026)
     if story.get('subject_person') or job.get('subject_person') or job.get('kind_news') in PERSON_KINDS:
         return True
     text = ' '.join(str(x or '') for x in (job.get('headline'), job.get('hook'), job.get('spoken'), story.get('title')))
