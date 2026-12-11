@@ -1,10 +1,78 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-11T04:52:10Z",
- "seq": 1584,
+ "generated_at": "2026-12-11T05:15:06Z",
+ "seq": 1585,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 40711,
+   "source": "PlayStation Blog",
+   "source_kind": "official",
+   "title": "The Game Awards 2026 highlights: 27 games coming to PlayStation",
+   "url": "https://blog.playstation.com/2026/12/10/the-game-awards-2026-highlights-27-games-coming-to-playstation/",
+   "published": "2026-12-11T05:08Z",
+   "first_seen": "2026-12-11T05:15:06Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://blog.playstation.com/content/themes/playstation-2018/images/placeholder.svg"
+    },
+    {
+     "type": "image",
+     "url": "https://blog.playstation.com/tachyon/2026/12/6aa7db18ced77028c21473b29d6ab9f7e8ac3372.jpg?fit=1024%2C872"
+    },
+    {
+     "type": "image",
+     "url": "https://blog.playstation.com/tachyon/2026/12/6aa7db18ced77028c21473b29d6ab9f7e8ac3372.jpg"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1585
+  },
+  {
+   "id": 40712,
+   "source": "PlayStation (YouTube)",
+   "source_kind": "youtube",
+   "title": "Dead Rising Wreckoning - Announcement Trailer | PS5 Games",
+   "url": "https://www.youtube.com/watch?v=A3R3bxqp798",
+   "published": "2026-12-11T05:07Z",
+   "first_seen": "2026-12-11T05:15:06Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i2.ytimg.com/vi/A3R3bxqp798/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=A3R3bxqp798"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1585
+  },
+  {
+   "id": 40713,
+   "source": "PlayStation (YouTube)",
+   "source_kind": "youtube",
+   "title": "Star War Knights of the Old Republic Remake - Announcement Trailer | PS5 Games",
+   "url": "https://www.youtube.com/watch?v=J2981jRKk0c",
+   "published": "2026-12-11T05:04Z",
+   "first_seen": "2026-12-11T05:15:06Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i3.ytimg.com/vi/J2981jRKk0c/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=J2981jRKk0c"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1585
+  }
+ ],
  "recent": [
   {
    "id": 40647,
@@ -1628,34 +1696,13 @@
    "media": [],
    "breaking_source": true,
    "breaking_seq": 1522
-  },
-  {
-   "id": 37991,
-   "source": "Xbox (YouTube)",
-   "source_kind": "youtube",
-   "title": "Stage Tour - Next Big Thing Trailer | XBOX Series X|S & XBOX on PC",
-   "url": "https://www.youtube.com/watch?v=vpal2plNfeU",
-   "published": "2026-12-10T05:00Z",
-   "first_seen": "2026-12-10T05:10:14Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i3.ytimg.com/vi/vpal2plNfeU/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=vpal2plNfeU"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1519
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-11T04:50:14Z",
+  "last_poll_at": "2026-12-11T05:15:06Z",
   "sources_enabled": 112,
-  "sources_ok": 112,
+  "sources_ok": 111,
   "sources_failing": 0,
   "failed": []
  }
