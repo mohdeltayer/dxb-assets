@@ -32,56 +32,96 @@
    "steam": 3605490,
    "trailer": "Official",
    "trailer_id": "3605490"
+  },
+  {
+   "file": "minecraft-switch-2-mouse-mode-nintendo-newart-0.jpg",
+   "note": "official still of the new content, from https://www.nintendo.com/us/whatsnew/a-new-way-to-play-minecraft-on-nintendo-switch-2/",
+   "url": "https://assets.nintendo.com/image/upload/v1643742733/ncom/global/social-share.jpg"
+  },
+  {
+   "file": "minecraft-switch-2-mouse-mode-nintendo-newart-1.jpg",
+   "note": "official still of the new content, from https://www.nintendo.com/us/whatsnew/a-new-way-to-play-minecraft-on-nintendo-switch-2/",
+   "url": "https://assets.nintendo.com/image/upload/v1643742733/ncom/global/social-share.jpg"
   }
  ],
  "shots": [
   [
+   "minecraft-switch-2-mouse-mode-nintendo-newart-0.jpg",
+   null,
+   3.0,
+   0.5
+  ],
+  [
+   "minecraft-switch-2-mouse-mode-nintendo-newart-1.jpg",
+   null,
+   3.0,
+   0.5
+  ],
+  [
    "minecraft-deep-freeze-game-drop-nintendo-1.mp4",
-   "auto",
+   6.32,
    3.8,
-   null
+   [
+    [
+     0.0,
+     0.435
+    ]
+   ]
   ],
   [
    "minecraft-deep-freeze-game-drop-nintendo-1.mp4",
-   "auto",
+   15.38,
    2.6,
-   null
+   [
+    [
+     0.0,
+     0.435
+    ]
+   ]
   ],
   [
    "minecraft-deep-freeze-game-drop-nintendo-1.mp4",
-   "auto",
+   29.26,
    2.6,
-   null
+   [
+    [
+     0.0,
+     0.625
+    ]
+   ]
   ],
   [
    "minecraft-deep-freeze-game-drop-nintendo-1.mp4",
-   "auto",
+   40.74,
    2.67,
-   null
+   [
+    [
+     0.0,
+     0.531
+    ]
+   ]
   ],
   [
    "minecraft-deep-freeze-game-drop-nintendo-1.mp4",
-   "auto",
+   10.12,
    2.67,
-   null
+   [
+    [
+     0.0,
+     0.435
+    ]
+   ]
   ],
   [
    "minecraft-deep-freeze-game-drop-nintendo-1.mp4",
-   "auto",
+   51.32,
    2.2,
-   null
-  ],
-  [
-   "minecraft-deep-freeze-game-drop-nintendo-1.mp4",
-   "auto",
-   2.2,
-   null
-  ],
-  [
-   "minecraft-deep-freeze-game-drop-nintendo-1.mp4",
-   "auto",
-   2.2,
-   null
+   [
+    [
+     0.0,
+     0.487
+    ]
+   ]
   ]
  ],
  "lines": [
@@ -125,8 +165,17 @@
  "credits": [
   [
    0,
+   1,
+   "المصدر: نينتندو، ولقطات من نينتيندو (Nintendo) · اللقطات: صورة رسمية للمحتوى الجديد",
+   {
+    "size": 40,
+    "band": true
+   }
+  ],
+  [
+   2,
    7,
-   "المصدر: نينتندو،\nولقطات من نينتيندو (Nintendo)",
+   "المصدر: نينتندو، ولقطات من نينتيندو (Nintendo) · اللقطات: من اللعبة الأساسية لا من العرض الجديد",
    {
     "size": 40,
     "band": true
@@ -150,7 +199,7 @@
  "source": "نينتندو، ولقطات من نينتيندو (Nintendo)",
  "date": "11 Dec 2026",
  "theme": "stylized",
- "style": null,
+ "style": "lines",
  "template": "trailer",
  "skin": "house",
  "cut": false,
@@ -190,5 +239,50 @@
  ],
  "platforms": [
   "Switch 2"
- ]
+ ],
+ "opener": {
+  "auto": true
+ },
+ "layout": "showcase",
+ "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+ "showcase_bg": "flat",
+ "showcase_rows": 3,
+ "showcase_fit": "full",
+ "story_blocks": true,
+ "head_size": 76,
+ "jingle": "neon",
+ "sound": "neon",
+ "freshness": {
+  "assets": [
+   {
+    "file": "minecraft-deep-freeze-game-drop-nintendo-1.mp4",
+    "kind": "video",
+    "date": "2026-10-27",
+    "how": "last-modified"
+   },
+   {
+    "file": "minecraft-deep-freeze-game-drop-nintendo-2.mp4",
+    "kind": "video",
+    "date": "2026-10-27",
+    "how": "last-modified"
+   },
+   {
+    "file": "bedrock-gameplay-trailer.mp4",
+    "kind": "video",
+    "date": "2025-06-26",
+    "how": "steam upload stamp"
+   },
+   {
+    "file": "frostbite-official.mp4",
+    "kind": "video",
+    "date": "2025-06-20",
+    "how": "steam upload stamp"
+   }
+  ],
+  "latest_release": "2023-03-10",
+  "actions": [],
+  "secs": 0.5
+ },
+ "stylised": false,
+ "showcase_fallback": false
 }
