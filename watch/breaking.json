@@ -1,10 +1,33 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-11T16:20:18Z",
- "seq": 1612,
+ "generated_at": "2026-12-11T16:30:19Z",
+ "seq": 1613,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 41625,
+   "source": "Xbox (YouTube)",
+   "source_kind": "youtube",
+   "title": "Resident Evil Requiem - Echoes of Spencer - Reveal Trailer",
+   "url": "https://www.youtube.com/watch?v=5RSIMqkRWpU",
+   "published": "2026-12-11T16:28Z",
+   "first_seen": "2026-12-11T16:30:15Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i2.ytimg.com/vi/5RSIMqkRWpU/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=5RSIMqkRWpU"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1613
+  }
+ ],
+ "recent": [
   {
    "id": 41624,
    "source": "PlayStation (YouTube)",
@@ -25,9 +48,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1612
-  }
- ],
- "recent": [
+  },
   {
    "id": 41623,
    "source": "Xbox (YouTube)",
@@ -1699,32 +1720,11 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1545
-  },
-  {
-   "id": 38778,
-   "source": "Xbox (YouTube)",
-   "source_kind": "youtube",
-   "title": "Guns of Eschaton – Launch Trailer",
-   "url": "https://www.youtube.com/watch?v=xvdpS7_07Oc",
-   "published": "2026-12-10T01:23Z",
-   "first_seen": "2026-12-10T16:25:04Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i1.ytimg.com/vi/xvdpS7_07Oc/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=xvdpS7_07Oc"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1543
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-11T16:20:15Z",
+  "last_poll_at": "2026-12-11T16:30:15Z",
   "sources_enabled": 112,
   "sources_ok": 110,
   "sources_failing": 0,
