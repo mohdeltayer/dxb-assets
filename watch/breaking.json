@@ -1,26 +1,40 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-11T04:20:37Z",
- "seq": 1578,
+ "generated_at": "2026-12-11T04:25:03Z",
+ "seq": 1579,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
   {
-   "id": 40528,
+   "id": 40542,
+   "source": "Xbox Wire",
+   "source_kind": "official",
+   "title": "From Springfield to Okinawa: New XBOX Announcements from The Game Awards 2026",
+   "url": "https://news.xbox.com/en-us/2026/12/10/new-xbox-announcements-from-the-game-awards-2026/",
+   "published": "2026-12-11T04:20Z",
+   "first_seen": "2026-12-11T04:25:01Z",
+   "media": [],
+   "breaking_source": true,
+   "breaking_seq": 1579
+  }
+ ],
+ "recent": [
+  {
+   "id": 40530,
    "source": "Xbox (YouTube)",
    "source_kind": "youtube",
-   "title": "Back 4 Blood 2 - Announcement Trailer",
-   "url": "https://www.youtube.com/watch?v=yHQSz_wNQTQ",
-   "published": "2026-12-11T04:10Z",
+   "title": "Forza Horizon 6: Racers Paradise – Official Expansion Reveal Trailer",
+   "url": "https://www.youtube.com/watch?v=1pM1-WsXtVs",
+   "published": "2026-12-11T04:02Z",
    "first_seen": "2026-12-11T04:20:14Z",
    "media": [
     {
      "type": "image",
-     "url": "https://i2.ytimg.com/vi/yHQSz_wNQTQ/hqdefault.jpg"
+     "url": "https://i2.ytimg.com/vi/1pM1-WsXtVs/hqdefault.jpg"
     },
     {
      "type": "video",
-     "url": "https://www.youtube.com/watch?v=yHQSz_wNQTQ"
+     "url": "https://www.youtube.com/watch?v=1pM1-WsXtVs"
     }
    ],
    "breaking_source": true,
@@ -48,28 +62,26 @@
    "breaking_seq": 1578
   },
   {
-   "id": 40530,
+   "id": 40528,
    "source": "Xbox (YouTube)",
    "source_kind": "youtube",
-   "title": "Forza Horizon 6: Racers Paradise – Official Expansion Reveal Trailer",
-   "url": "https://www.youtube.com/watch?v=1pM1-WsXtVs",
-   "published": "2026-12-11T04:02Z",
+   "title": "Back 4 Blood 2 - Announcement Trailer",
+   "url": "https://www.youtube.com/watch?v=yHQSz_wNQTQ",
+   "published": "2026-12-11T04:10Z",
    "first_seen": "2026-12-11T04:20:14Z",
    "media": [
     {
      "type": "image",
-     "url": "https://i2.ytimg.com/vi/1pM1-WsXtVs/hqdefault.jpg"
+     "url": "https://i2.ytimg.com/vi/yHQSz_wNQTQ/hqdefault.jpg"
     },
     {
      "type": "video",
-     "url": "https://www.youtube.com/watch?v=1pM1-WsXtVs"
+     "url": "https://www.youtube.com/watch?v=yHQSz_wNQTQ"
     }
    ],
    "breaking_source": true,
    "breaking_seq": 1578
-  }
- ],
- "recent": [
+  },
   {
    "id": 40396,
    "source": "Xbox Wire",
@@ -1282,7 +1294,7 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-11T04:20:14Z",
+  "last_poll_at": "2026-12-11T04:25:01Z",
   "sources_enabled": 112,
   "sources_ok": 110,
   "sources_failing": 1,
