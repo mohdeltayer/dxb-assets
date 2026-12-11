@@ -1,6 +1,6 @@
 {
  "name": "hollow-knight-silksong-sea-of-sorrow-out-now-free-team-cherry",
- "out": "cards/2026-12/hollow-knight-silksong-sea-of-sorrow-out-now-free-team-cherry-reel-v1.mp4",
+ "out": "cards/2026-12/hollow-knight-silksong-sea-of-sorrow-out-now-free-team-cherry-reel-v2.mp4",
  "verdict": "pass",
  "warnings": [
   {
@@ -45,7 +45,7 @@
   },
   {
    "stage": "frames",
-   "detail": "shot 3: silksong-sea-of-sorrow-launch-trailer-team-cherry.mp4 at 52.6 s: source text: SEA SORROW SILKSONG SORROW; source text: SORROW SORROW [text]; source text: [text]; too dark; no clean moment among 4 candidates, kept"
+   "detail": "shot 3: silksong-sea-of-sorrow-launch-trailer-team-cherry.mp4 at 20.0 s: source text: [text]; no clean moment among 4 candidates, kept"
   },
   {
    "stage": "frames",
@@ -58,6 +58,10 @@
   {
    "stage": "credit",
    "detail": "credit ladder step 6 (two lines): «المصدر: تيم تشيري (Team Cherry) · اللقطات: عرض التوسعة الرسمي» -> «المصدر: Team Cherry / اللقطات: عرض التوسعة الرسمي» at 40 px"
+  },
+  {
+   "stage": "fill",
+   "detail": "ValueError: an empty band in the finished Reel (no empty band at any second, Mohammad 8 Nov 2026): 2.75 s: 172 px of empty band from y 576. Keep the headline in the top band and a line in the bottom band at every second (showcase layout), or fill the frame cropped to the subject."
   }
  ],
  "ladder": [
@@ -83,7 +87,7 @@
    "kind": "picture",
    "slot": 3,
    "step": "frames",
-   "why": "kept: source text: SEA SORROW SILKSONG SORROW; source text: SORROW SORROW [text]; source text: [text]; too dark"
+   "why": "kept: source text: [text]"
   },
   {
    "kind": "picture",
@@ -104,14 +108,14 @@
    "why": "soft shade under line group(s) [2, 3]: bright footage behind them"
   }
  ],
- "job_to_pass_min": 10.9,
- "at": "2026-12-11T11:26:01Z",
+ "job_to_pass_min": 10.1,
+ "at": "2026-12-11T11:37:10Z",
  "findings": [],
  "notes": [
   "length 20.0 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
   "pace: nothing changes for 5.5 s at 0.0, 4.1 s at 5.8, 4.6 s at 15.4 (change every 4 s)",
-  "render_job: audio split: applied; music_pct 56.4; leak_pct 0.4; cache {'hit': 0, 'miss': 3}; separate_secs 8.0; secs 12.5",
-  "render_job: lifeless: {\"score\": 28.3, \"still_share\": 0.219, \"longest_still\": 1.5, \"cuts_per_10s\": 0.48, \"held_under_text\": 0.0, \"secs\": 21.0, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+  "render_job: audio split: applied; music_pct 56.4; leak_pct 0.4; cache {'hit': 2, 'miss': 1}; separate_secs 3.4; secs 5.3",
+  "render_job: lifeless: {\"score\": 25.9, \"still_share\": 0.156, \"longest_still\": 1.4, \"cuts_per_10s\": 0.44, \"held_under_text\": 0.049, \"secs\": 22.5, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
  ],
  "autofixed": [
   {
@@ -131,8 +135,8 @@
    ]
   }
  ],
- "job_sha": "4b76f7288cfceead3665a29b328f533434e58fe9",
- "dispatches": 2,
+ "job_sha": "4027e21e7df622e8a2430962b5ec7ca3322a6729",
+ "dispatches": 3,
  "source_summary": {
   "min_height": 1080,
   "max_zoom": 1.94,
@@ -150,20 +154,19 @@
  "shot_read": null,
  "job_path": "jobs/done/hollow-knight-silksong-sea-of-sorrow-out-now-free-team-cherry.json",
  "stage_minutes": {
-  "queue": 0.03,
-  "setup": 0.22,
-  "fetch": 0.95,
+  "queue": 0.02,
+  "setup": 0.2,
+  "fetch": 0.94,
   "shots": 3.09,
-  "checks": 1.2,
-  "render": 2.95,
-  "after": 0.6,
-  "upload": 0.1,
-  "job": 8.82
+  "checks": 1.19,
+  "render": 2.91,
+  "after": 0.63,
+  "job": 8.78
  },
  "job_after_autofix": {
   "name": "hollow-knight-silksong-sea-of-sorrow-out-now-free-team-cherry",
   "story": "2026-12-11-hollow-knight-silksong-sea-of-sorrow-out-now-free-team-cherry",
-  "out": "cards/2026-12/hollow-knight-silksong-sea-of-sorrow-out-now-free-team-cherry-reel-v1.mp4",
+  "out": "cards/2026-12/hollow-knight-silksong-sea-of-sorrow-out-now-free-team-cherry-reel-v2.mp4",
   "built_by": "p1",
   "render_lane": "server",
   "template": "trailer",
@@ -220,7 +223,7 @@
    ],
    [
     "silksong-sea-of-sorrow-launch-trailer-team-cherry.mp4",
-    52.6,
+    20.0,
     3.0,
     null
    ],
@@ -330,6 +333,10 @@
    "instagram": "رسمي: صدرت توسعة Silksong المجانية Sea of Sorrow اليوم\n\nأطلق فريق تيم تشيري (Team Cherry) توسعة Sea of Sorrow للعبة Hollow Knight: Silksong مجانًا لكل من يملك اللعبة. وتبحر فيها Hornet فوق محيط Pharloom المنسي وتحته، بين الجزر والحصون والكهوف العميقة تحت الأمواج، وتواجه زعماء جددًا.\n\nالمصدر: تيم تشيري (Team Cherry).\n\n#ألعاب #أخبار_الألعاب #Silksong #HollowKnight",
    "x": "رسمي: صدرت اليوم توسعة Sea of Sorrow المجانية للعبة Hollow Knight: Silksong، مع زعماء جدد ومحيط كامل تحت الأمواج، بحسب تيم تشيري (Team Cherry).",
    "threads": "رسمي: صدرت اليوم توسعة Sea of Sorrow للعبة Hollow Knight: Silksong مجانًا لكل من يملك اللعبة، وتبحر فيها Hornet فوق محيط Pharloom وتحته.\n\nالمصدر: تيم تشيري (Team Cherry)"
+  },
+  "rerender": {
+   "reason": "picture",
+   "note": "v1 body showed the expansion title card; shot 4 moved to the Hornet fight at 20 s"
   }
  }
 }
