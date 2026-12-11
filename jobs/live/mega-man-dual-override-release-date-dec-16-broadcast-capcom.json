@@ -8,8 +8,7 @@
  "skin_why": "genre action: its kit is not built yet (skins.KITS scifi, fantasy)",
  "built_by": "server-slip",
  "render_lane": "server",
- "out": "cards/2026-12/mega-man-dual-override-release-date-dec-16-broadcast-capcom-reel-v1.mp4",
- "split_fallback": "ladder",
+ "out": "cards/2026-12/mega-man-dual-override-release-date-dec-16-broadcast-capcom-reel-v2.mp4",
  "footage": [
   {
    "file": "mega-man-dual-override-boat-man-07-mmdo-pv01-multi-en-us-esrb-1080p.mp4",
@@ -78,7 +77,7 @@
   [
    "mega-man-dual-override-boat-man-07-mmdo-pv01-multi-en-us-esrb-1080p.mp4",
    46.78,
-   2.67,
+   3.2,
    [
     [
      0.0,
@@ -89,7 +88,7 @@
   [
    "mega-man-dual-override-boat-man-07-mmdo-pv01-multi-en-us-esrb-1080p.mp4",
    53.15,
-   2.53,
+   2.8,
    [
     [
      0.0,
@@ -99,8 +98,8 @@
   ],
   [
    "mega-man-dual-override-boat-man-07-mmdo-pv01-multi-en-us-esrb-1080p.mp4",
-   55.94,
-   2.53,
+   55.95,
+   2.8,
    [
     [
      0.0,
@@ -145,10 +144,10 @@
  "lines": [
   [
    1,
-   2,
+   3,
    [
     [
-     "أعلنت كابكوم عن بث خاص\nبمناسبة الذكرى التاسعة",
+     "أعلنت كابكوم عن بث خاص\nبمناسبة الذكرى التاسعة والثلاثين\nلسلسلة Mega Man،",
      {
       "size": 54
      }
@@ -156,11 +155,11 @@
    ]
   ],
   [
-   3,
+   4,
    4,
    [
     [
-     "والثلاثين لسلسلة Mega Man،\nيوم 16 ديسمبر على يوتيوب",
+     "يوم 16 ديسمبر على يوتيوب.",
      {
       "size": 54
      }
@@ -172,7 +171,7 @@
    6,
    [
     [
-     "وسيكشف البث موعد\nإصدار Mega Man: Dual Override،",
+     "وسيكشف البث عن موعد إصدار\nلعبة Mega Man: Dual Override",
      {
       "size": 54
      }
@@ -184,7 +183,7 @@
    9,
    [
     [
-     "المقررة في ربيع 2027، إضافة\nإلى خطط الذكرى الأربعين للسلسلة",
+     "المقررة في ربيع 2027،\nإضافة إلى خطط الذكرى الأربعين للسلسلة.",
      {
       "size": 54
      }
@@ -203,11 +202,11 @@
    }
   ]
  ],
- "spoken": "أعلنت كابكوم عن بث خاص بمناسبة الذكرى التاسعة والثلاثين لسلسلة Mega Man، يوم 16 ديسمبر على يوتيوب. وسيكشف البث موعد إصدار Mega Man: Dual Override، المقررة في ربيع 2027، إضافة إلى خطط الذكرى الأربعين للسلسلة.",
- "headline": "موعد Mega Man: Dual Override\nيُكشف يوم 16 ديسمبر",
+ "spoken": "أعلنت كابكوم عن بث خاص بمناسبة الذكرى التاسعة والثلاثين لسلسلة Mega Man، يوم 16 ديسمبر على يوتيوب. وسيكشف البث عن موعد إصدار لعبة Mega Man: Dual Override المقررة في ربيع 2027، إضافة إلى خطط الذكرى الأربعين للسلسلة.",
+ "headline": "سيُكشف موعد Mega Man\nيوم 16 ديسمبر",
  "label": "رسمي",
  "game": "Mega Man: Dual Override",
- "game_short": "Mega Man: Dual Override",
+ "game_short": "Mega Man",
  "game_key": "mega man dual override",
  "genre": [
   "action",
@@ -281,29 +280,8 @@
  "head_size": 76,
  "jingle": "launch",
  "sound": "launch",
- "freshness": {
-  "assets": [
-   {
-    "file": "mega-man-dual-override-boat-man-07-mmdo-pv01-multi-en-us-esrb-1080p.mp4",
-    "kind": "video",
-    "date": "2026-10-16",
-    "how": "steam upload stamp"
-   },
-   {
-    "file": "mega-man-dual-override-boat-man-07-mmdo-pv02-multi-en-us-esrb-1080p.mp4",
-    "kind": "video",
-    "date": "2026-10-16",
-    "how": "steam upload stamp"
-   },
-   {
-    "file": "mega-man-dual-override-boat-man-07-mmdo-pv0-multi-en-us-esrb-1080p-mp4.mp4",
-    "kind": "video",
-    "date": "2022-04-04",
-    "how": "steam upload stamp"
-   }
-  ],
-  "latest_release": null,
-  "actions": [],
-  "secs": 0.9
+ "rerender": {
+  "reason": "v1 lines cut phrases across blocks (the 39th anniversary split in two); the server re-cut",
+  "note": "P1 desk 11 Dec: whole clauses by hand, same shots; second and last render"
  }
 }
