@@ -1,10 +1,11 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-11T10:00:15Z",
- "seq": 1596,
+ "generated_at": "2026-12-11T10:52:06Z",
+ "seq": 1597,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [
+ "items": [],
+ "recent": [
   {
    "id": 41124,
    "source": "Nintendo US",
@@ -16,9 +17,7 @@
    "media": [],
    "breaking_source": true,
    "breaking_seq": 1596
-  }
- ],
- "recent": [
+  },
   {
    "id": 41059,
    "source": "Nintendo Japan",
@@ -1699,32 +1698,11 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1531
-  },
-  {
-   "id": 38354,
-   "source": "PlayStation (YouTube)",
-   "source_kind": "youtube",
-   "title": "UFL - 26 Supreme Team Pass Trailer | PS5 Games",
-   "url": "https://www.youtube.com/watch?v=8maZzIaEhlg",
-   "published": "2026-12-10T10:30Z",
-   "first_seen": "2026-12-10T10:50:05Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i1.ytimg.com/vi/8maZzIaEhlg/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=8maZzIaEhlg"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1528
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-11T10:00:05Z",
+  "last_poll_at": "2026-12-11T10:50:05Z",
   "sources_enabled": 112,
   "sources_ok": 110,
   "sources_failing": 0,
