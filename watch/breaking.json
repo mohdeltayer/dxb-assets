@@ -1,10 +1,33 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-11T04:30:21Z",
- "seq": 1580,
+ "generated_at": "2026-12-11T04:35:10Z",
+ "seq": 1581,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 40598,
+   "source": "Nintendo of America (YouTube)",
+   "source_kind": "youtube",
+   "title": "Spyro: A Realm Beyond – Pre-order Trailer – Nintendo Switch 2",
+   "url": "https://www.youtube.com/watch?v=cIokFnwsrv4",
+   "published": "2026-12-11T04:14Z",
+   "first_seen": "2026-12-11T04:35:08Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i4.ytimg.com/vi/cIokFnwsrv4/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=cIokFnwsrv4"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1581
+  }
+ ],
+ "recent": [
   {
    "id": 40584,
    "source": "Nintendo US",
@@ -16,9 +39,7 @@
    "media": [],
    "breaking_source": true,
    "breaking_seq": 1580
-  }
- ],
- "recent": [
+  },
   {
    "id": 40542,
    "source": "Xbox Wire",
@@ -1306,7 +1327,7 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-11T04:30:15Z",
+  "last_poll_at": "2026-12-11T04:35:08Z",
   "sources_enabled": 112,
   "sources_ok": 110,
   "sources_failing": 1,
