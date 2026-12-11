@@ -1,30 +1,49 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-11T05:15:06Z",
- "seq": 1585,
+ "generated_at": "2026-12-11T05:20:17Z",
+ "seq": 1586,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
   {
-   "id": 40711,
-   "source": "PlayStation Blog",
-   "source_kind": "official",
-   "title": "The Game Awards 2026 highlights: 27 games coming to PlayStation",
-   "url": "https://blog.playstation.com/2026/12/10/the-game-awards-2026-highlights-27-games-coming-to-playstation/",
-   "published": "2026-12-11T05:08Z",
+   "id": 40714,
+   "source": "PlayStation (YouTube)",
+   "source_kind": "youtube",
+   "title": "Street Fighter 6 - Tifa Gameplay Trailer | PS5 & PS4 Games",
+   "url": "https://www.youtube.com/watch?v=oWtHGZV5BxI",
+   "published": "2026-12-11T05:14Z",
+   "first_seen": "2026-12-11T05:20:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i4.ytimg.com/vi/oWtHGZV5BxI/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=oWtHGZV5BxI"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1586
+  }
+ ],
+ "recent": [
+  {
+   "id": 40713,
+   "source": "PlayStation (YouTube)",
+   "source_kind": "youtube",
+   "title": "Star War Knights of the Old Republic Remake - Announcement Trailer | PS5 Games",
+   "url": "https://www.youtube.com/watch?v=J2981jRKk0c",
+   "published": "2026-12-11T05:04Z",
    "first_seen": "2026-12-11T05:15:06Z",
    "media": [
     {
      "type": "image",
-     "url": "https://blog.playstation.com/content/themes/playstation-2018/images/placeholder.svg"
+     "url": "https://i3.ytimg.com/vi/J2981jRKk0c/hqdefault.jpg"
     },
     {
-     "type": "image",
-     "url": "https://blog.playstation.com/tachyon/2026/12/6aa7db18ced77028c21473b29d6ab9f7e8ac3372.jpg?fit=1024%2C872"
-    },
-    {
-     "type": "image",
-     "url": "https://blog.playstation.com/tachyon/2026/12/6aa7db18ced77028c21473b29d6ab9f7e8ac3372.jpg"
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=J2981jRKk0c"
     }
    ],
    "breaking_source": true,
@@ -52,28 +71,30 @@
    "breaking_seq": 1585
   },
   {
-   "id": 40713,
-   "source": "PlayStation (YouTube)",
-   "source_kind": "youtube",
-   "title": "Star War Knights of the Old Republic Remake - Announcement Trailer | PS5 Games",
-   "url": "https://www.youtube.com/watch?v=J2981jRKk0c",
-   "published": "2026-12-11T05:04Z",
+   "id": 40711,
+   "source": "PlayStation Blog",
+   "source_kind": "official",
+   "title": "The Game Awards 2026 highlights: 27 games coming to PlayStation",
+   "url": "https://blog.playstation.com/2026/12/10/the-game-awards-2026-highlights-27-games-coming-to-playstation/",
+   "published": "2026-12-11T05:08Z",
    "first_seen": "2026-12-11T05:15:06Z",
    "media": [
     {
      "type": "image",
-     "url": "https://i3.ytimg.com/vi/J2981jRKk0c/hqdefault.jpg"
+     "url": "https://blog.playstation.com/content/themes/playstation-2018/images/placeholder.svg"
     },
     {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=J2981jRKk0c"
+     "type": "image",
+     "url": "https://blog.playstation.com/tachyon/2026/12/6aa7db18ced77028c21473b29d6ab9f7e8ac3372.jpg?fit=1024%2C872"
+    },
+    {
+     "type": "image",
+     "url": "https://blog.playstation.com/tachyon/2026/12/6aa7db18ced77028c21473b29d6ab9f7e8ac3372.jpg"
     }
    ],
    "breaking_source": true,
    "breaking_seq": 1585
-  }
- ],
- "recent": [
+  },
   {
    "id": 40647,
    "source": "PlayStation Blog",
@@ -1700,7 +1721,7 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-11T05:15:06Z",
+  "last_poll_at": "2026-12-11T05:20:14Z",
   "sources_enabled": 112,
   "sources_ok": 111,
   "sources_failing": 0,
