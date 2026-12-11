@@ -1,10 +1,32 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-11T19:52:10Z",
- "seq": 1624,
+ "generated_at": "2026-12-11T20:00:13Z",
+ "seq": 1625,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 41864,
+   "source": "Xbox (YouTube)",
+   "source_kind": "youtube",
+   "title": "Winter Resort Simulator 3 | Official Release Trailer",
+   "url": "https://www.youtube.com/watch?v=QUEN5JgG3fs",
+   "published": "2026-12-11T19:45Z",
+   "first_seen": "2026-12-11T20:00:05Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i2.ytimg.com/vi/QUEN5JgG3fs/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=QUEN5JgG3fs"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1625
+  }
+ ],
  "recent": [
   {
    "id": 41780,
@@ -1867,9 +1889,9 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-11T19:50:14Z",
+  "last_poll_at": "2026-12-11T20:00:05Z",
   "sources_enabled": 112,
-  "sources_ok": 111,
+  "sources_ok": 112,
   "sources_failing": 0,
   "failed": []
  }
