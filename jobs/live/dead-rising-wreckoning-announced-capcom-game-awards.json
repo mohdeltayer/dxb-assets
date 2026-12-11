@@ -34,32 +34,52 @@
    "start": 0,
    "seconds": 120,
    "trailer_id": "2527390"
+  },
+  {
+   "file": "dead-rising-wreckoning-announced-capcom-game-awards-newart-0.jpg",
+   "note": "official still of the new content, from https://www.famitsu.com/article/202612/96964",
+   "url": "https://cimg.kgl-systems.io/camion/files/96964/thumbnail_jyUh.jpg?x=1280"
   }
  ],
  "shots": [
   [
+   "dead-rising-wreckoning-announced-capcom-game-awards-newart-0.jpg",
+   null,
+   3.0,
+   0.5
+  ],
+  [
    "dead-rising-wreckoning-announced-capcom-game-awards-drdr-pv2-multi-us-fullhd-esrb.mp4",
-   0.0,
+   94.99,
    3.8,
-   null
+   [
+    [
+     0.0,
+     0.523
+    ]
+   ]
   ],
   [
    "dead-rising-wreckoning-announced-capcom-game-awards-drdr-pv2-multi-us-fullhd-esrb.mp4",
-   0.0,
+   111.71,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.476
+    ]
+   ]
   ],
   [
    "dead-rising-wreckoning-announced-capcom-game-awards-drdr-pv2-multi-us-fullhd-esrb.mp4",
-   0.0,
+   79.36,
    2.2,
-   null
-  ],
-  [
-   "dead-rising-wreckoning-announced-capcom-game-awards-drdr-pv2-multi-us-fullhd-esrb.mp4",
-   0.0,
-   2.2,
-   null
+   [
+    [
+     0.0,
+     0.363
+    ]
+   ]
   ]
  ],
  "lines": [
@@ -79,8 +99,17 @@
  "credits": [
   [
    0,
+   0,
+   "المصدر: Capcom، ولقطات من كابكوم (Capcom) · اللقطات: صورة رسمية للمحتوى الجديد",
+   {
+    "size": 40,
+    "band": true
+   }
+  ],
+  [
+   1,
    3,
-   "المصدر: Capcom، ولقطات من كابكوم (Capcom)",
+   "المصدر: Capcom، ولقطات من كابكوم (Capcom) · اللقطات: من اللعبة الأساسية لا من العرض الجديد",
    {
     "size": 40,
     "band": true
@@ -104,7 +133,7 @@
  "source": "Capcom، ولقطات من كابكوم (Capcom)",
  "date": "11 Dec 2026",
  "theme": "cold",
- "style": null,
+ "style": "lines",
  "template": "trailer",
  "skin": "house",
  "cut": false,
@@ -143,14 +172,47 @@
   "Dead Rising",
   "Dead Rising Wreckoning"
  ],
- "shots_auto": [
-  0,
-  1,
-  2,
-  3
- ],
  "rerender": {
   "reason": "text check failed on the first dispatch",
   "note": "P1 desk 11 Dec: headline and hooks rewritten (verb first, no Latin opener, two lines); second attempt"
- }
+ },
+ "opener": {
+  "auto": true
+ },
+ "layout": "showcase",
+ "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+ "showcase_bg": "flat",
+ "showcase_rows": 3,
+ "showcase_fit": "full",
+ "story_blocks": true,
+ "head_size": 76,
+ "jingle": "launch",
+ "sound": "launch",
+ "freshness": {
+  "assets": [
+   {
+    "file": "dead-rising-wreckoning-announced-capcom-game-awards-drdr-pv2-multi-us-fullhd-esrb.mp4",
+    "kind": "video",
+    "date": "2025-06-25",
+    "how": "steam upload stamp"
+   },
+   {
+    "file": "dead-rising-wreckoning-announced-capcom-game-awards-drdr-pv1-multi-us-fullhd-esrb.mp4",
+    "kind": "video",
+    "date": "2025-06-25",
+    "how": "steam upload stamp"
+   },
+   {
+    "file": "dead-rising-wreckoning-announced-capcom-game-awards-drdr-launchpv-multi-us-fullhd-esrb.mp4",
+    "kind": "video",
+    "date": "2025-06-25",
+    "how": "steam upload stamp"
+   }
+  ],
+  "latest_release": "2024-09-18",
+  "actions": [],
+  "secs": 0.8
+ },
+ "stylised": false,
+ "showcase_fallback": false
 }
