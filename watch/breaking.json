@@ -1,10 +1,33 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-11T02:45:09Z",
- "seq": 1567,
+ "generated_at": "2026-12-11T02:50:18Z",
+ "seq": 1568,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 39903,
+   "source": "Xbox (YouTube)",
+   "source_kind": "youtube",
+   "title": "The Simpsons: Hit & Run | Announce Trailer",
+   "url": "https://www.youtube.com/watch?v=gSL6qnptf6U",
+   "published": "2026-12-11T02:31Z",
+   "first_seen": "2026-12-11T02:50:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i4.ytimg.com/vi/gSL6qnptf6U/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=gSL6qnptf6U"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1568
+  }
+ ],
+ "recent": [
   {
    "id": 39831,
    "source": "Nintendo of America (YouTube)",
@@ -46,9 +69,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1567
-  }
- ],
- "recent": [
+  },
   {
    "id": 39644,
    "source": "Xbox Wire",
@@ -931,7 +952,7 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-11T02:45:01Z",
+  "last_poll_at": "2026-12-11T02:50:14Z",
   "sources_enabled": 112,
   "sources_ok": 111,
   "sources_failing": 0,
