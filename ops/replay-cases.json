@@ -1,0 +1,10 @@
+{
+ "about": "Standing cases replayed with the last 10 jobs in jobs/done before any change to reel.py, render_job.py or softgate.py goes live (replay rule, 20 Nov 2026): gh workflow run render-replay.yml --ref main -f ref=<branch> -f jobs='[...]' with these names added to the list. Each case names the date and what it guards.",
+ "cases": [
+  {
+   "job": "ace-attorney-new-game-announced-capcom-famitsu",
+   "dir": "done",
+   "note": "11 Dec 2026: series match to an older game's store page (Steam 787480, Phoenix Wright: Ace Attorney Trilogy, on a new-game reveal). Expected now: the assets station drops the footage and the render stops as quick only; never a Reel on the old game's brand movie."
+  }
+ ]
+}

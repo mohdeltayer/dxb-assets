@@ -965,6 +965,44 @@ def trailer_news(slip):
     return bool(TRAILER_WORDS.search(str(slip.get('headline') or '').replace('\n', ' ')))
 
 
+def exact_footage(slip, r):
+    """Footage resolves the exact game (Mohammad, 11 Dec 2026; templates/exactgame.py). The slip's Steam source and every
+    Steam candidate (library entries included) must be the game itself: a store name equal to the game or an alias (a
+    DLC story on its base game stays), and for a new-game story not out before the story date. Returns
+    (candidates kept, notes, the source's rejection or None, new-game story)."""
+    import exactgame as EG
+    view = EG.slip_view(slip, KIND_OF_LABEL.get(slip.get('label'), 'reveal'))
+    ng = EG.new_game_story(view)
+    if not EG.enabled() or not slip.get('game'):
+        return r.get('candidates') or [], [], None, ng
+    game, al, on = slip['game'], EG.job_aliases(view), EG.story_date(view)
+    def bad(app):
+        return EG.app_problem(EG.app_info(app), game, al, ng, on)
+    src = str(slip.get('footage') or '').strip()
+    m = re.fullmatch(r'steam:(\d+)', src) or re.search(r'store\.steampowered\.com/app/(\d+)', src)
+    rejected = bad(m.group(1)) if m else None
+    notes, keep = [], []
+    for c in r.get('candidates') or []:
+        app = (c.get('job') or {}).get('steam')
+        why = (rejected if m and str(app) == m.group(1) else bad(app)) if app else None
+        if why:
+            notes.append(f'footage: {c.get("name")} dropped: {why}')
+        else:
+            keep.append(c)
+    if rejected:
+        notes.insert(0, f'footage: the source {src} is not the game: {rejected}')
+    return keep, notes, rejected, ng
+
+
+def official_page(slip):
+    """The first primary source's https page (for the new game's official stills), else None."""
+    for x in slip.get('sources') or []:
+        u = str(x.get('url') or '')
+        if x.get('role') == 'primary' and u.startswith('https://') and not re.search(r'youtube\.com|youtu\.be|x\.com|twitter\.com', u):
+            return u
+    return None
+
+
 def trailer_problem(slip):
     """Trailer news shows that trailer (Mohammad, 26 Oct and 6 Dec 2026). The caption never apologises for the footage:
     a text that says the shots are from an older trailer is refused; the story waits for the trailer, or goes out on
@@ -1166,15 +1204,53 @@ def build(slip, lane='live', resolve=True, root=ROOT, now=None):
         except Exception as e:                      # the slip is failed with the reason, never left without a result
             res['problems'].append(f'footage: the resolver stopped on {slip["footage"]}: {type(e).__name__}: {e}')
             return res
-        cands = r.get('candidates') or []
+        cands, egnotes, rejected, newgame = exact_footage(slip, r)   # the exact game, never the series (11 Dec 2026)
+        res['flags'] += egnotes
+        c = None
+        if not cands and egnotes:               # the ladder: the reveal trailer, the new game's stills, quick post only
+            import exactgame as EG
+            view = EG.slip_view(slip, KIND_OF_LABEL.get(slip.get('label'), 'reveal'))
+            app = EG.steam_search(slip.get('game'), EG.job_aliases(view), newgame, EG.story_date(view))
+            if app and str(app) not in str(slip.get('footage')):
+                try:
+                    r = FT.resolve(f'steam:{app}', name=name, max_n=3, game=None)
+                    cands = [x for x in r.get('candidates') or [] if not x.get('library')]
+                    res['flags'].append(f'footage: the game\'s own Steam app {app}: {len(cands)} video(s)')
+                except Exception as e:          # noqa: BLE001
+                    res['flags'].append(f'footage: Steam app {app} not read: {type(e).__name__}: {e}')
+            if not cands:
+                page = official_page(slip)
+                stills = stills_fallback(dict(slip, footage=page), name) if page else []
+                if stills:
+                    res['flags'].append(f'footage: built on {len(stills)} official stills of the story\'s primary page '
+                                        f'({page}), never the series\' older footage (exact game rule, 11 Dec 2026)')
+                    c = {'job': dict(stills[0]), 'name': 'stills'}
+                else:                           # quick post only: the story file is written, no job, no Reel
+                    why = ('quick only: no footage or official stills of the game itself (' + '; '.join(egnotes) +
+                           '); the Reel is never built on another game\'s footage (exact game rule, 11 Dec 2026)')
+                    sdir = os.path.join(root, 'newsroom', 'stories')
+                    os.makedirs(sdir, exist_ok=True)
+                    spath = os.path.join(sdir, slip['id'] + '.json')
+                    story = story_file(slip, why)
+                    story.update(quick_only=True, quick_only_reason=why)
+                    if os.path.exists(spath):
+                        old = json.load(open(spath, encoding='utf-8'))
+                        old.update({k: v for k, v in story.items() if k not in ('status',) and v not in (None, '', [])})
+                        story = old
+                    json.dump(story, open(spath, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+                    res['flags'].append('warning: ' + why)
+                    res.update(state='quick_only', quick_only=True, quick_only_reason=why,
+                               story=os.path.relpath(spath, root))
+                    return res
         pick = slip.get('footage_pick')
         if cands and cands[0].get('library') and pick is not None:   # the library wins over a page pick (20 Nov 2026)
             res['flags'].append(f'footage_pick {pick} ignored: the footage library has {cands[0].get("name")} for this game')
             pick = None
         try:
-            c = pick_footage(cands, pick)
+            c = c or pick_footage(cands, pick)
         except ValueError as e:
-            stills = stills_fallback(slip, name) if _switch('slip_stills_fallback') and 'no decode-clean' in str(e) else []
+            src = dict(slip, footage=official_page(slip) or '') if rejected else slip   # never the rejected app's stills
+            stills = stills_fallback(src, name) if _switch('slip_stills_fallback') and 'no decode-clean' in str(e) else []
             if not stills:
                 res['problems'].append(f'footage: {e} ({slip["footage"]}; {r.get("error") or str(len(cands)) + " found"})')
                 return res

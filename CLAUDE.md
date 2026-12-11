@@ -232,6 +232,25 @@ never a refusal; the Reel ships.
    fix naming the new trailer's official source.
 [Trailer news, 28 Nov 2026]
 
+**Footage resolves the exact game** (Mohammad, 11 Dec 2026). Case: the new Ace Attorney game revealed at The Game Awards ran on Steam app 787480 (Phoenix Wright: Ace Attorney
+Trilogy, 2019): every shot was the old game's brand movie with English promo text burnt in, and nothing on screen said
+so. Autofixes (`templates/exactgame.py`); the four hard stops are unchanged.
+1. A Steam app counts for a game only when its store name, normalised (letters and digits, a Roman numeral read as
+   digits, either side of an «A / B» double title), equals the job's game or one of its "game_aliases"; a name that only
+   contains it is no match (render_job `_steam_app` and `game_footage`, the watch finder, the opener's key art lookup,
+   the slip lane's source and footage library entries). A DLC or edition story keeps its base game's app, never a
+   sequel's predecessor. No match goes on to the publisher page and the other allowed routes, never YouTube.
+2. A new-game story (a new game revealed or announced, a first trailer: "new_game", kind new_game or first_trailer, or
+   «لعبة جديدة», «جديدة بالكامل», «لعبة X جديدة», «أول عرض للعبة», "new game", "first trailer" in its texts) never takes
+   an app out before the story date. Older series footage is never its fallback: the reveal trailer (the game's own
+   Steam app), then official stills of the story's primary page, then a quick post only (slip state `quick_only`, story
+   file written, no job; a job with "quick_only": true and "quick_only_reason" stops at the render's assets station).
+3. Stand-in footage (an item's "stand_in", or the job's "stand_in") carries an on-screen note naming it («لقطات من X»،
+   «الصور: لعبة X») and a caption line; without both it is dropped at the assets station and the ladder above runs.
+   A shot checked by eye is waived with "exact_game_ok": true on its footage item.
+Replay case: `ops/replay-cases.json` (the Ace Attorney v1 job). Off switch: ops/cadence.json "footage_exact_game": false.
+[Exact game, 11 Dec 2026]
+
 **New default Reel layout: opening card, then the trailer at 16:9** (Mohammad, 1 Dec 2026: 9:16 cropping is hit and
 miss). Replaces "fill is the default, band is the exception" (7 Nov) for trailer and footage Reels. Default on every
 lane from 2 Dec 2026 (Mohammad: no sample review; he reviews in Publer and the first three live Reels are the samples):

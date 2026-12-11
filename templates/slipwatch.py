@@ -147,7 +147,7 @@ def autoexpire(state, token, now):
     import slip as SL
     out = []
     for sid, e in sorted(state.items()):
-        if e.get('state') in ('built', 'dropped', 'expired'):
+        if e.get('state') in ('built', 'quick_only', 'dropped', 'expired'):   # quick_only: exact game rule, 11 Dec 2026
             continue
         try:
             raw = json.loads(_get(f'https://api.github.com/repos/mohdeltayer/dxb-queue/contents/desk/slips/{sid}.json?ref=desk',
@@ -194,7 +194,7 @@ def run(dry=False, now=None):
             state[sid] = {'sha': sha, 'first_seen': _iso(now), 'state': 'built', 'missing': [],
                           'note': 'story file already on main (built by hand)'}
             continue
-        if e.get('state') in ('dropped', 'built', 'expired') and e.get('sha') == sha:
+        if e.get('state') in ('dropped', 'built', 'quick_only', 'expired') and e.get('sha') == sha:
             continue                                  # done, or dropped by an editor (a note says why), until it changes
         if e.get('sha') != sha:                       # new, or edited since: handled again
             e = {'sha': sha, 'first_seen': e.get('first_seen') or _iso(now), 'state': 'new'}

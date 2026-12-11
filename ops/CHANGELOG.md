@@ -6,6 +6,7 @@ gets its line here in the same commit as the change. Newest first. The full reas
 
 Format: `- YYYY-MM-DD · <change> · added: ... · unchanged: ... · off: ...`
 
+- 2026-12-11 · Footage resolves the exact game (Mohammad; Ace Attorney reveal on Phoenix Wright footage) · added: `templates/exactgame.py`; a Steam app counts only when its name equals the game or an alias (render_job, watch finder, opener, slip lane, library entries); a new-game story never takes an app out before it, its ladder is the reveal trailer, the new game's official stills, then quick post only (slip state quick_only, job "quick_only"); stand-in footage needs its on-screen note and caption line or is dropped at the assets station; replay case in `ops/replay-cases.json` · unchanged: the four hard stops, DLC stories on their base game, every other footage route · off: `ops/cadence.json` "footage_exact_game": false.
 - 2026-12-10 · Anniversaries are not ages (server fix, Production 1) · added: `buildgate.person_story` ignores an
   anniversary phrase («بمرور 30 عامًا على …», «منذ 20 سنة», «الذكرى 25») before reading an age as a person story ·
   unchanged: every real age («عمرها 103 أعوام») still makes a person story · off: remove the ANNIVERSARY pass in

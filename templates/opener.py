@@ -910,7 +910,16 @@ def steam_app(game):
         key = _nm(g)
         for it in items:
             n = _nm(it.get('name') or '')
-            if n == key or n.startswith(key + ' ') or key.startswith(n + ' ') and len(n) >= 6:
+            # the exact game, or the base game of a DLC or edition named after it ("<game> - <DLC>"); never a longer
+            # name that only contains it (exact game rule, 11 Dec 2026: «Ace Attorney» is not «Ace Attorney
+            # Investigations Collection»). Off switch footage_exact_game: the old leading match comes back.
+            longer = n.startswith(key + ' ')
+            try:
+                import exactgame as EG_
+                longer = longer and not EG_.enabled()
+            except Exception:                   # noqa: BLE001
+                pass
+            if n == key or longer or key.startswith(n + ' ') and len(n) >= 6:
                 app = int(it['id'])
                 break
     except Exception as e:                      # noqa: BLE001  never a hold: the other sources

@@ -105,7 +105,13 @@ def ign_pages(e, game, db):
     return list(dict.fromkeys(pages))[:2]
 
 
-def steam_app(game):
+NEW_GAME = re.compile(r'\bnew game\b(?!\s*(?:plus|\+))|\bfirst trailer\b|\bannounce[sd]?\b|\breveal(?:s|ed)?\b|world premiere', re.I)
+
+
+def steam_app(game, title='', on=None):
+    """The Steam app that IS this game: the store name equals it (exact game rule, 11 Dec 2026: «Ace Attorney» had taken
+    Phoenix Wright: Ace Attorney Trilogy). On a reveal or announcement title an app out before the item's date is an
+    older game of the series: no match (the publisher page, IGN and the store pages are still searched)."""
     if not game:
         return None
     try:
@@ -113,12 +119,19 @@ def steam_app(game):
                             urllib.parse.urlencode({'term': game, 'cc': 'us', 'l': 'en'})))
     except Exception:                                   # noqa: BLE001
         return None
-    g = _norm(game)
-    for it in d.get('items', [])[:5]:
-        n = _norm(it.get('name'))
-        if n == g or (g in n and len(g) >= 0.6 * len(n)):
-            return it.get('id')
-    return None
+    try:
+        import exactgame as EG
+    except Exception:                                   # noqa: BLE001
+        EG = None
+    if EG is None or not EG.enabled():                  # off switch: the old containment match
+        g = _norm(game)
+        for it in d.get('items', [])[:5]:
+            n = _norm(it.get('name'))
+            if n == g or (g in n and len(g) >= 0.6 * len(n)):
+                return it.get('id')
+        return None
+    reveal = bool(NEW_GAME.search(title or ''))
+    return EG.pick(d.get('items', [])[:5], game, (), reveal, on or dt.datetime.now(dt.timezone.utc).date())
 
 
 def candidates(e, db=None):
@@ -135,7 +148,7 @@ def candidates(e, db=None):
             out += [dict(c, **{'from': 'ign', 'page': p}) for c in FT.ign(p, name)]
         except Exception:                               # noqa: BLE001
             pass
-    app = steam_app(game)
+    app = steam_app(game, ' '.join([e.get('title') or ''] + [i.get('title') or '' for i in e.get('items') or []]))
     looked.append(f'Steam ({"app " + str(app) if app else "no match for " + repr(game)})')
     if app:
         try:

@@ -1111,6 +1111,7 @@ def _check_all(job, errs):
     import fillcheck as FC
     stage('fill', FC.check, job, C.U, st)
     stage('trailer news', trailer_news_report, job)   # new trailer, DLC, update: footage dated after the news (28 Nov)
+    stage('assets', assets_report, job)        # the exact game, stand-in notes (11 Dec 2026)
     import sfxplan as SF
     stage('sound effects', SF.check, job, st, place(job)(st, end), profile_of(job))
     return end
@@ -1405,18 +1406,26 @@ def _same_game(a, b):
     return bool(a and b) and (a == b or (min(len(a), len(b)) >= 4 and (a in b or b in a)))
 
 
-def _steam_app(game, companies=()):
+def _steam_app(game, companies=(), aliases=(), new_game=False, on=None):
     """The Steam app whose store name is this game (Steam's own store search). Wrong footage is worse than none: when
     the story names a company (bracketed Latin), the app's developer or publisher must be one of them; otherwise the
-    name must match exactly one app (4 Dec 2026: «INARI» matches three different games)."""
+    name must match exactly one app (4 Dec 2026: «INARI» matches three different games). The name must EQUAL the game
+    or an alias, never merely contain it, and a new-game story never takes an app out before the story (exact game
+    rule, 11 Dec 2026: «Ace Attorney» took Phoenix Wright: Ace Attorney Trilogy; templates/exactgame.py)."""
     import urllib.parse
     import footage as FT_
+    import exactgame as EG_
     d = json.loads(FT_._get('https://store.steampowered.com/api/storesearch/?' +
                             urllib.parse.urlencode({'term': game, 'cc': 'us', 'l': 'en'})))
     norm = lambda x: re.sub(r'[^a-z0-9]', '', str(x or '').lower())
     g = norm(game)
-    hits = [it.get('id') for it in d.get('items', [])[:8]
-            if norm(it.get('name')) == g or (g in norm(it.get('name')) and len(g) >= 0.6 * len(norm(it.get('name'))))]
+    if EG_.enabled():
+        hits = [it.get('id') for it in d.get('items', [])[:8] if EG_.name_match(it.get('name'), game, aliases)]
+        if new_game and on:
+            hits = [h for h in hits if not EG_.app_problem(EG_.app_info(h), game, aliases, True, on)]
+    else:                                       # off switch: the old containment match
+        hits = [it.get('id') for it in d.get('items', [])[:8]
+                if norm(it.get('name')) == g or (g in norm(it.get('name')) and len(g) >= 0.6 * len(norm(it.get('name'))))]
     comp = [norm(c) for c in companies if norm(c)]
     if comp:
         for app in hits[:4]:
@@ -1429,6 +1438,31 @@ def _steam_app(game, companies=()):
                 return app
         return None
     return hits[0] if len(hits) == 1 else None
+
+
+def assets_station(job):
+    """Footage resolves the exact game (Mohammad, 11 Dec 2026; templates/exactgame.py). Before any fetch: a new-game
+    story drops Steam footage of another or older game of the series, and stand-in footage without its on-screen note
+    and caption line is dropped; the shots move to what is left (the new game's stills or key art). With nothing left
+    the job is quick only and the render stops here: the Reel is never presented on old footage."""
+    import exactgame as EG_
+    import softgate as SG_
+    if not job.get('quick_only'):
+        try:
+            EG_.apply(job, warn=SG_.warn)
+        except Exception as e:                  # noqa: BLE001  an unreadable store never holds the Reel
+            SG_.warn('exact game', f'{type(e).__name__}: {e}')
+    if job.get('quick_only'):
+        raise SystemExit('render_job: quick only (assets station): ' + str(job.get('quick_only_reason') or 'marked quick only'))
+
+
+def assets_report(job):
+    """render_job.check: what the assets station will drop (printed; the fix runs in the render)."""
+    import exactgame as EG_
+    if job.get('quick_only'):
+        raise SystemExit('quick only: ' + str(job.get('quick_only_reason') or 'marked quick only'))
+    for i, why in EG_.problems(job):
+        print(f"assets: footage {job['footage'][i].get('file')}: {why}: dropped at the render", flush=True)
 
 
 def game_footage(job):
@@ -1451,7 +1485,10 @@ def game_footage(job):
             continue
         try:
             import footage as FT_
-            app = _steam_app(n, re.findall(r'\(([A-Za-z][^)]*)\)', str(job.get('spoken') or '')))
+            import exactgame as EG_
+            own = _same_game(n, job.get('game'))
+            app = _steam_app(n, re.findall(r'\(([A-Za-z][^)]*)\)', str(job.get('spoken') or '')),
+                             EG_.job_aliases(job) if own else (), own and EG_.new_game_story(job), EG_.story_date(job))
             vids = FT_.steam(app, re.sub(r'[^a-z0-9]+', '-', n.lower()).strip('-')[:40]) if app else []
         except Exception as e:                  # noqa: BLE001  never a hold
             vids = []
@@ -3428,6 +3465,8 @@ def run(job, draft=False):
         print('render_job: voice master: shots, captions and the fact row are placed as written; nothing moves them', flush=True)
     if SG_.soft(job) and job.get('kind') not in ('breaking', 'famitsu') and not VM:
         SG_.guarded('game footage', game_footage, job)   # each game named gets its own footage (4 Dec 2026, point 4)
+    if job.get('kind') not in ('breaking', 'famitsu') and not VM:
+        assets_station(job)                     # the exact game, stand-in notes (11 Dec 2026); quick only stops here
     if not draft and job.get('kind') not in ('breaking', 'famitsu') and not VM:
         try:                                    # step 1, freshness: dates, newest official assets, the item's own art
             import freshness as FR_             # (Mohammad, 8 Dec 2026; 2 minutes at most, never a stop)
