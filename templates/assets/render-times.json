@@ -303845,5 +303845,176 @@
   "sound": "trailer",
   "footage": true,
   "upload_secs": 20.0
+ },
+ {
+  "name": "duskbloods-switch-2-special-console-march-18-2027-famitsu-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-11T07:49Z",
+  "stages": {
+   "checks": 7.6,
+   "montage": 23.0,
+   "text": 76.5,
+   "audio": 0.5,
+   "outro": 32.8
+  },
+  "total": 140.4,
+  "lane": "runner",
+  "queued_at": "2026-12-11T07:46Z",
+  "finished_at": "2026-12-11T07:49Z",
+  "render_min": 2.34,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "duskbloods-release-march-18-2027-game-informer-nintendo-1.mp4",
+    "start": 163.23,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 1.84,
+    "rows": 720,
+    "zoom": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 1,
+    "file": "duskbloods-release-march-18-2027-game-informer-nintendo-1.mp4",
+    "start": 176.71,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 1.84,
+    "rows": 720,
+    "zoom": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 2,
+    "file": "duskbloods-release-march-18-2027-game-informer-nintendo-1.mp4",
+    "start": 82.62,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 1.84,
+    "rows": 720,
+    "zoom": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 3,
+    "file": "duskbloods-release-march-18-2027-game-informer-nintendo-1.mp4",
+    "start": 107.3,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 1.84,
+    "rows": 720,
+    "zoom": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 4,
+    "file": "duskbloods-release-march-18-2027-game-informer-nintendo-1.mp4",
+    "start": 131.03,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 1.84,
+    "rows": 720,
+    "zoom": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 5,
+    "file": "duskbloods-release-march-18-2027-game-informer-nintendo-1.mp4",
+    "start": 185.62,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 1.84,
+    "rows": 690,
+    "zoom": 2.78,
+    "lowbit": true
+   },
+   {
+    "shot": 6,
+    "file": "duskbloods-release-march-18-2027-game-informer-nintendo-1.mp4",
+    "start": 171.29,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 1.84,
+    "rows": 720,
+    "zoom": 2.67,
+    "lowbit": true
+   }
+  ],
+  "source_summary": {
+   "min_height": 720,
+   "max_zoom": 2.78,
+   "lowbit_shots": 7
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": true,
+   "tool": "cocktail-fork",
+   "clean": true,
+   "separate_secs": 16.6,
+   "audio_secs": 44.9,
+   "music_pct": 45.4,
+   "leak_pct": 0.3,
+   "thresholds": {
+    "leak_max_pct": 5.0,
+    "music_min_pct": 40.0
+   },
+   "cache": {
+    "hit": 0,
+    "miss": 5
+   },
+   "effects_shots": 7,
+   "mix_secs": 7.8,
+   "secs": 24.8
+  },
+  "lifeless": {
+   "score": 38.3,
+   "still_share": 0.262,
+   "longest_still": 3.4,
+   "cuts_per_10s": 0.44,
+   "held_under_text": 0.0,
+   "secs": 22.9,
+   "storybook": false,
+   "mode": "report-only",
+   "over": true
+  },
+  "pipeline": {
+   "fetch": 7.2,
+   "shots": 11.7,
+   "checks": 63.0,
+   "render": 191.7,
+   "after": 43.7
+  },
+  "softgate": {
+   "warnings": 5,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 5,
+     "step": "frames",
+     "why": "moved to duskbloods-release-march-18-2027-game-informer-nintendo-1.mp4 at 185.62 s (too dark)"
+    }
+   ]
+  },
+  "runner": "actions",
+  "cores": 4,
+  "job_secs": 318,
+  "mem_total_mb": 15983,
+  "mem_start_mb": 1438,
+  "peak_mem_mb": 3631,
+  "disk_total_mb": 147813,
+  "disk_start_mb": 61312,
+  "peak_disk_mb": 62668,
+  "min_disk_free_mb": 85129,
+  "setup_min": 0.63,
+  "story": "duskbloods-switch-2-special-console-march-18-2027-famitsu"
  }
 ]
