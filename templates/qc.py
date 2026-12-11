@@ -56,6 +56,20 @@ def _log_lines(path):
         return []
 
 
+STATION_LINE = re.compile(r'^render_job: (assets|text fit|text_fit|duplicate|date|sound) station: (pass|fixed|fallback)(?::\s*(.*))?$')
+
+
+def stations_from_log(lines):
+    """Block 1 A1: each station's outcome as the render printed it ("render_job: <station> station: <result>: <what>"),
+    so the record reaches qc.json (the in-memory job stamp is not what jobs/done keeps). Last line per station wins."""
+    out = {}
+    for ln in lines or []:
+        m = STATION_LINE.match(ln.strip())
+        if m:
+            out[m.group(1).replace(' ', '_')] = {'result': m.group(2), 'what': (m.group(3) or '').strip()}
+    return out
+
+
 def _times(name):
     try:
         d = json.load(open(os.path.join(HERE, 'assets', 'render-times.json'), encoding='utf-8'))
@@ -196,7 +210,7 @@ def write(job, out, qc_path, autofix=None, log=None):
          'dispatches': int(os.environ['DISPATCHES']) if os.environ.get('DISPATCHES', '').isdigit() else None,
          'source_summary': t.get('source_summary'), 'quality': t.get('quality'), 'final_enc': t.get('final_enc'),
          'look_frames': look_frames(job, out), 'person_shown': person_shown(job), 'sound': sound_of(job, log),
-         'shot_read': shot_read(log),
+         'shot_read': shot_read(log), 'stations': stations_from_log(_log_lines(log)) if log else {},
          # where the job is after the render (adv-20261117-server-speed-for-p2 C): the director and later runs read it here
          'job_path': os.environ.get('JOB_DONE') or None}
     prev = previous(qc_path)

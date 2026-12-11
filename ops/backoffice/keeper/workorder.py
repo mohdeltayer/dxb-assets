@@ -973,13 +973,36 @@ def board_hold(board, board_md):
     return bool(board_md and HOLD_LINE.search(board_md))
 
 
+def _live_event(now):
+    """Station E, E5 (date station on): the live event at `now` (templates/station_date.live_event), else None."""
+    try:
+        import stations as ST_
+        if not ST_.enabled('date'):
+            return None
+        import station_date as SD_
+        return SD_.live_event(now)
+    except Exception:                                   # noqa: BLE001
+        return None
+
+
+def date_station_alarms(board, board_md, now):
+    """Station E (date station on): E4 built and not scheduled for more than 30 minutes; E5 a board line keeping
+    Instagram clear with no hold from Mohammad."""
+    try:
+        import station_date as SD_
+        return SD_.unscheduled_alarms(now) + SD_.clear_alarms(board, board_md, now)
+    except Exception:                                   # noqa: BLE001  never breaks the work order
+        return []
+
+
 def silence_alarm(server, now, board=None, board_md=None):
     """Nothing published on Instagram for SILENCE_MIN minutes between 12:00 and 24:00 Dubai: one alert per silence
     (keyed on the last post), with how long and what is next; silent while Mohammad's hold is on the board."""
     if (server or {}).get('posts') is None:
         return []
     d = now.astimezone(DUBAI)
-    if not SILENCE_HOURS[0] <= d.hour < SILENCE_HOURS[1] or board_hold(board, board_md):
+    event = _live_event(now)                         # E5: during a live event the alarm runs at every hour
+    if (not SILENCE_HOURS[0] <= d.hour < SILENCE_HOURS[1] and not event) or board_hold(board, board_md):
         return []
     ps = raw_posts(server)
     pub = [p['at'] for p in ps if p['network'] == 'instagram' and p['state'] == 'published' and p['at'] <= now]
@@ -989,6 +1012,15 @@ def silence_alarm(server, now, board=None, board_md=None):
     nxt = sorted((p for p in ps if p['network'] == 'instagram' and p['state'] == 'scheduled' and p['at'] > now),
                  key=lambda p: p['at'])
     gap = int((now - last).total_seconds() // 60) if last else None
+    if event:
+        return [{'key': 'silence|event|%s' % (last.strftime('%Y%m%d%H%M') if last else d.strftime('%Y%m%d')),
+                 'kind': 'ig-silence',
+                 'line': 'nothing published on Instagram for %s during %s; Instagram is never kept clear during a live '
+                         'event unless Mohammad says so (E5); next in the queue: %s' % (
+                             ('%d min (last %s)' % (gap, dub(last))) if last else 'the whole window', event['name'],
+                             ('%s at %s' % (_story(nxt[0]['labels']) or 'a post', dub(nxt[0]['at']))) if nxt else
+                             'nothing scheduled'),
+                 'clears': 'a Reel published on Instagram (alert only: nothing is posted by the keeper)'}]
     return [{'key': 'silence|%s' % (last.strftime('%Y%m%d%H%M') if last else d.strftime('%Y%m%d')), 'kind': 'ig-silence',
              'line': 'nothing published on Instagram for %s; next in the queue: %s' % (
                  ('%d min (last %s)' % (gap, dub(last))) if last else 'the whole window',
@@ -999,7 +1031,7 @@ def silence_alarm(server, now, board=None, board_md=None):
 def inbox_cards(alarms, now):
     """Card-shaped rows for the inbox mirror (keeper/inbox.json): the order's three alerts. No ids or links."""
     kinds = {'ig-silence': 'Instagram silent', 'draft-dated': 'Draft with a date', 'post-failed': 'Post failed',
-             'not-published': 'Not published everywhere'}
+             'not-published': 'Not published everywhere', 'ig-kept-clear': 'Instagram kept clear'}
     return [{'id': 'keeper-' + re.sub(r'[^A-Za-z0-9_-]+', '-', a['key'])[:120], 'kind': 'fyi', 'to': 'mohammad',
              'from': 'keeper', 'title': '%s: %s' % (kinds[a['kind']], a['line'][:90]), 'summary': a['line'],
              'body': a['line'] + '\nClears with: ' + a['clears'], 'created_at': iso(now)}
@@ -1013,6 +1045,7 @@ def build(board, now, posts, orders=None, mirror=None, digest=None, server=None,
     # the bed streak and the render-count alarm are dropped (the templates never refuse, sound falls back on its own)
     alarms = gap_alarm(posts, now) + empty_run_alarm(board_md, digest, now) + slip_alarms(now) + cover_alarms(times, now)
     alarms += publish_check(server, now) + draft_alarms(server, now) + silence_alarm(server, now, board, board_md)
+    alarms += date_station_alarms(board, board_md, now)
     notes = hop_alarms(board, now, posts, mirror, server, history, server_at) + incomplete_alarms(unfin)
     sp_alarms, sp_notes = serverpost_items(now, posts=posts)
     alarms = alarms + sp_alarms

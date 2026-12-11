@@ -309988,5 +309988,729 @@
   "sound": "trailer-music (ladder b: audio split not applied (music only 22.6% of the track (< 40.0%)) on a trailer track under 11 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or our bed.)",
   "footage": true,
   "upload_secs": 7.0
+ },
+ {
+  "name": "path-of-exile-2-1-0-out-now-launch-trailer-ign-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-11T22:20Z",
+  "stages": {
+   "checks": 5.0,
+   "montage": 23.0,
+   "text": 37.6,
+   "audio": 0.6,
+   "outro": 10.2
+  },
+  "total": 76.4,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-11T22:19Z",
+  "finished_at": "2026-12-11T22:20Z",
+  "render_min": 1.27,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "path-of-exile-2-1-0-launches-dec-11-free-grinding-gear-games-path-of-exile-2-a-return-to-oriath-act-5-6-trailer.mp4",
+    "start": 6.7,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.76,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 1,
+    "file": "path-of-exile-2-1-0-launches-dec-11-free-grinding-gear-games-path-of-exile-2-a-return-to-oriath-act-5-6-trailer.mp4",
+    "start": 3.07,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.76,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "path-of-exile-2-1-0-launches-dec-11-free-grinding-gear-games-path-of-exile-2-a-return-to-oriath-act-5-6-trailer.mp4",
+    "start": 106.84,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.76,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "path-of-exile-2-1-0-launches-dec-11-free-grinding-gear-games-path-of-exile-2-a-return-to-oriath-act-5-6-trailer.mp4",
+    "start": 47.28,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.76,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 4,
+    "file": "path-of-exile-2-1-0-launches-dec-11-free-grinding-gear-games-path-of-exile-2-a-return-to-oriath-act-5-6-trailer.mp4",
+    "start": 28.06,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.76,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 5,
+    "file": "path-of-exile-2-1-0-launches-dec-11-free-grinding-gear-games-path-of-exile-2-a-return-to-oriath-act-5-6-trailer.mp4",
+    "start": 70.86,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.76,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 6,
+    "file": "path-of-exile-2-1-0-launches-dec-11-free-grinding-gear-games-path-of-exile-2-a-return-to-oriath-act-5-6-trailer.mp4",
+    "start": 92.37,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.76,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 1.78,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "tool": "cocktail-fork",
+   "clean": false,
+   "separate_secs": 7.8,
+   "audio_secs": 48.6,
+   "music_pct": 42.8,
+   "leak_pct": 28.2,
+   "thresholds": {
+    "leak_max_pct": 5.0,
+    "music_min_pct": 40.0
+   },
+   "cache": {
+    "hit": 0,
+    "miss": 6
+   },
+   "reason": "music stem not clean (leftover 28.2% > 5.0%)",
+   "secs": 10.9,
+   "ladder": "d",
+   "fallback": "bed:launch"
+  },
+  "cover_source": "passing frame",
+  "lifeless": {
+   "score": 13.2,
+   "still_share": 0.022,
+   "longest_still": 0.3,
+   "cuts_per_10s": 0.89,
+   "held_under_text": 0.084,
+   "secs": 22.5,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 37.4,
+   "shots": 68.1,
+   "checks": 141.2,
+   "render": 274.1,
+   "after": 50.6
+  },
+  "softgate": {
+   "warnings": 3,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 1,
+     "step": "a",
+     "why": "path-of-exile-2-1-0-launches-dec-11-free-grinding-gear-games-path-of-exile-2-a-return-to-oriath-act-5-6-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 2,
+     "step": "a",
+     "why": "path-of-exile-2-1-0-launches-dec-11-free-grinding-gear-games-path-of-exile-2-a-return-to-oriath-act-5-6-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 3,
+     "step": "a",
+     "why": "path-of-exile-2-1-0-launches-dec-11-free-grinding-gear-games-path-of-exile-2-a-return-to-oriath-act-5-6-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "a",
+     "why": "path-of-exile-2-1-0-launches-dec-11-free-grinding-gear-games-path-of-exile-2-a-return-to-oriath-act-5-6-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 5,
+     "step": "a",
+     "why": "path-of-exile-2-1-0-launches-dec-11-free-grinding-gear-games-path-of-exile-2-a-return-to-oriath-act-5-6-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 6,
+     "step": "a",
+     "why": "path-of-exile-2-1-0-launches-dec-11-free-grinding-gear-games-path-of-exile-2-a-return-to-oriath-act-5-6-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 2,
+     "step": "a",
+     "why": "path-of-exile-2-1-0-launches-dec-11-free-grinding-gear-games-path-of-exile-2-a-return-to-oriath-act-5-6-trailer.mp4 at 106.84 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "picture",
+     "slot": 3,
+     "step": "a",
+     "why": "path-of-exile-2-1-0-launches-dec-11-free-grinding-gear-games-path-of-exile-2-a-return-to-oriath-act-5-6-trailer.mp4 at 57.69 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "a",
+     "why": "path-of-exile-2-1-0-launches-dec-11-free-grinding-gear-games-path-of-exile-2-a-return-to-oriath-act-5-6-trailer.mp4 at 28.06 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "picture",
+     "slot": 5,
+     "step": "a",
+     "why": "path-of-exile-2-1-0-launches-dec-11-free-grinding-gear-games-path-of-exile-2-a-return-to-oriath-act-5-6-trailer.mp4 at 77.54 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "picture",
+     "slot": 6,
+     "step": "a",
+     "why": "path-of-exile-2-1-0-launches-dec-11-free-grinding-gear-games-path-of-exile-2-a-return-to-oriath-act-5-6-trailer.mp4 at 92.37 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "picture",
+     "slot": 3,
+     "step": "frames",
+     "why": "moved to path-of-exile-2-1-0-launches-dec-11-free-grinding-gear-games-path-of-exile-2-a-return-to-oriath-act-5-6-trailer.mp4 at 47.28 s (too dark)"
+    },
+    {
+     "kind": "picture",
+     "slot": 5,
+     "step": "frames",
+     "why": "moved to path-of-exile-2-1-0-launches-dec-11-free-grinding-gear-games-path-of-exile-2-a-return-to-oriath-act-5-6-trailer.mp4 at 70.86 s (too dark)"
+    },
+    {
+     "kind": "sound",
+     "slot": "reel",
+     "step": "d",
+     "why": "audio split not applied (music stem not clean (leftover 28.2% > 5.0%)) on a trailer track under 6 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or "
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 572,
+  "queue_wait_secs": 1,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1250,
+  "peak_mem_mb": 2851,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 130594,
+  "peak_disk_mb": 132143,
+  "min_disk_free_mb": 113963,
+  "setup_min": 0.18,
+  "story": "path-of-exile-2-1-0-out-now-launch-trailer-ign",
+  "job_sha": "656ecfb2fcbb056726d9d7299c58976891191612",
+  "dispatches": 1,
+  "sound": "bed:launch (trailer sound refused: music stem not clean (leftover 28.2% > 5.0%))",
+  "footage": true,
+  "upload_secs": 5.0
+ },
+ {
+  "name": "resident-evil-re-veronica-autumn-2027-denfaminico-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-11T22:33Z",
+  "stages": {
+   "checks": 8.2,
+   "montage": 36.0,
+   "text": 47.8,
+   "audio": 0.7,
+   "outro": 12.0
+  },
+  "total": 104.7,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-11T22:32Z",
+  "finished_at": "2026-12-11T22:33Z",
+  "render_min": 1.75,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "re-veronica-announcement-trailer.mp4",
+    "start": 70.9,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.85,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 1,
+    "file": "re-veronica-announcement-trailer.mp4",
+    "start": 2.65,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.85,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "re-veronica-announcement-trailer.mp4",
+    "start": 107.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.85,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "re-veronica-announcement-trailer.mp4",
+    "start": 32.68,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.85,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 4,
+    "file": "re-veronica-announcement-trailer.mp4",
+    "start": 17.81,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.85,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 5,
+    "file": "re-veronica-announcement-trailer.mp4",
+    "start": 52.58,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.85,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 6,
+    "file": "re-veronica-announcement-trailer.mp4",
+    "start": 97.24,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.85,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 7,
+    "file": "re-veronica-announcement-trailer.mp4",
+    "start": 22.8,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.85,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 8,
+    "file": "re-veronica-announcement-trailer.mp4",
+    "start": 47.62,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.85,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 9,
+    "file": "resident-evil-re-veronica-autumn-2027-denfaminico-07-reveronica-2ndpv-multi-en-us-esrb-1080p.mp4",
+    "start": 10.46,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.42,
+    "rows": 1036,
+    "zoom": 1.85,
+    "lowbit": false
+   },
+   {
+    "shot": 10,
+    "file": "re-veronica-announcement-trailer.mp4",
+    "start": 67.47,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.85,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 11,
+    "file": "re-veronica-announcement-trailer.mp4",
+    "start": 82.36,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.85,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 12,
+    "file": "re-veronica-announcement-trailer.mp4",
+    "start": 103.79,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.85,
+    "rows": 1080,
+    "zoom": 1.78,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 1.85,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "tool": "cocktail-fork",
+   "clean": false,
+   "separate_secs": 10.5,
+   "audio_secs": 75.3,
+   "music_pct": 25.8,
+   "leak_pct": 57.3,
+   "thresholds": {
+    "leak_max_pct": 5.0,
+    "music_min_pct": 40.0
+   },
+   "cache": {
+    "hit": 0,
+    "miss": 7
+   },
+   "reason": "music stem not clean (leftover 57.3% > 5.0%)",
+   "secs": 14.1,
+   "ladder": "d",
+   "fallback": "bed:launch"
+  },
+  "cover_source": "key art",
+  "lifeless": {
+   "score": 29.7,
+   "still_share": 0.236,
+   "longest_still": 1.5,
+   "cuts_per_10s": 0.36,
+   "held_under_text": 0.0,
+   "secs": 28.0,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 27.2,
+   "shots": 82.3,
+   "checks": 211.8,
+   "render": 253.0,
+   "after": 74.6
+  },
+  "softgate": {
+   "warnings": 14,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 1,
+     "step": "a",
+     "why": "re-veronica-announcement-trailer.mp4: shot ended before the first video frame (2.60 s); moved to 2.65 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 2,
+     "step": "a",
+     "why": "re-veronica-announcement-trailer.mp4: shot ended before the first video frame (2.60 s); moved to 2.65 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 3,
+     "step": "a",
+     "why": "re-veronica-announcement-trailer.mp4: shot ended before the first video frame (2.60 s); moved to 2.65 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "a",
+     "why": "re-veronica-announcement-trailer.mp4: shot ended before the first video frame (2.60 s); moved to 2.65 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 5,
+     "step": "a",
+     "why": "re-veronica-announcement-trailer.mp4: shot ended before the first video frame (2.60 s); moved to 2.65 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 6,
+     "step": "a",
+     "why": "re-veronica-announcement-trailer.mp4: shot ended before the first video frame (2.60 s); moved to 2.65 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 7,
+     "step": "a",
+     "why": "re-veronica-announcement-trailer.mp4: shot ended before the first video frame (2.60 s); moved to 2.65 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 8,
+     "step": "a",
+     "why": "re-veronica-announcement-trailer.mp4: shot ended before the first video frame (2.60 s); moved to 2.65 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 9,
+     "step": "a",
+     "why": "re-veronica-announcement-trailer.mp4: shot ended before the first video frame (2.60 s); moved to 2.65 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 10,
+     "step": "a",
+     "why": "re-veronica-announcement-trailer.mp4: shot ended before the first video frame (2.60 s); moved to 2.65 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 11,
+     "step": "a",
+     "why": "re-veronica-announcement-trailer.mp4: shot ended before the first video frame (2.60 s); moved to 2.65 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 12,
+     "step": "a",
+     "why": "re-veronica-announcement-trailer.mp4: shot ended before the first video frame (2.60 s); moved to 2.65 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 2,
+     "step": "a",
+     "why": "re-veronica-announcement-trailer.mp4 at 107.0 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "picture",
+     "slot": 3,
+     "step": "a",
+     "why": "re-veronica-announcement-trailer.mp4 at 32.68 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "a",
+     "why": "re-veronica-announcement-trailer.mp4 at 17.81 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "picture",
+     "slot": 5,
+     "step": "a",
+     "why": "re-veronica-announcement-trailer.mp4 at 52.58 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "picture",
+     "slot": 6,
+     "step": "a",
+     "why": "re-veronica-announcement-trailer.mp4 at 97.24 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "picture",
+     "slot": 7,
+     "step": "a",
+     "why": "re-veronica-announcement-trailer.mp4 at 22.8 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "picture",
+     "slot": 8,
+     "step": "a",
+     "why": "re-veronica-announcement-trailer.mp4 at 47.62 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "picture",
+     "slot": 9,
+     "step": "a",
+     "why": "resident-evil-re-veronica-autumn-2027-denfaminico-07-reveronica-2ndpv-multi-en-us-esrb-1080p.mp4 at 10.46 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "picture",
+     "slot": 10,
+     "step": "a",
+     "why": "re-veronica-announcement-trailer.mp4 at 67.47 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "picture",
+     "slot": 11,
+     "step": "a",
+     "why": "re-veronica-announcement-trailer.mp4 at 82.36 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "picture",
+     "slot": 12,
+     "step": "a",
+     "why": "re-veronica-announcement-trailer.mp4 at 117.1 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "picture",
+     "slot": 0,
+     "step": "frames",
+     "why": "kept: soft or blurred (2.6); soft or blurred (3.5); source text: [text]; too dark"
+    },
+    {
+     "kind": "picture",
+     "slot": 1,
+     "step": "frames",
+     "why": "kept: black; no clear subject (67% empty); too dark"
+    },
+    {
+     "kind": "picture",
+     "slot": 2,
+     "step": "frames",
+     "why": "kept: source text: sure won help ourselves; source text: sure wont sure wont; too dark"
+    },
+    {
+     "kind": "picture",
+     "slot": 3,
+     "step": "frames",
+     "why": "kept: too dark"
+    },
+    {
+     "kind": "picture",
+     "slot": 5,
+     "step": "frames",
+     "why": "kept: source text: Welcome Paris Its nice; source text: its freezing freezing [text]"
+    },
+    {
+     "kind": "picture",
+     "slot": 6,
+     "step": "frames",
+     "why": "kept: source text: Its likea rolled through; source text: like rolled through like; too dark"
+    },
+    {
+     "kind": "picture",
+     "slot": 7,
+     "step": "frames",
+     "why": "kept: too dark"
+    },
+    {
+     "kind": "picture",
+     "slot": 8,
+     "step": "frames",
+     "why": "kept: source text: [text]"
+    },
+    {
+     "kind": "picture",
+     "slot": 9,
+     "step": "frames",
+     "why": "kept: source text: charged you with bringing"
+    },
+    {
+     "kind": "picture",
+     "slot": 10,
+     "step": "frames",
+     "why": "kept: source text: hate say but your; too dark"
+    },
+    {
+     "kind": "picture",
+     "slot": 11,
+     "step": "frames",
+     "why": "kept: source text: French what French what; source text: French what chaos French; too dark"
+    },
+    {
+     "kind": "picture",
+     "slot": 12,
+     "step": "frames",
+     "why": "kept: source text: [text]; too dark"
+    },
+    {
+     "kind": "picture",
+     "slot": 12,
+     "step": "a",
+     "why": "blocked (end slate): moved to re-veronica-announcement-trailer.mp4 at 103.79 s (evenly spaced)"
+    },
+    {
+     "kind": "sound",
+     "slot": "reel",
+     "step": "d",
+     "why": "audio split not applied (music stem not clean (leftover 57.3% > 5.0%)) on a trailer track under 12 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 650,
+  "queue_wait_secs": 64,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1280,
+  "peak_mem_mb": 3444,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 130610,
+  "peak_disk_mb": 132283,
+  "min_disk_free_mb": 113823,
+  "setup_min": 0.17,
+  "story": "resident-evil-re-veronica-autumn-2027-denfaminico",
+  "job_sha": "a86619c61ebc8f1793dbede48aaa8f840f1b13ff",
+  "dispatches": 1,
+  "sound": "bed:launch (trailer sound refused: music stem not clean (leftover 57.3% > 5.0%))",
+  "footage": true,
+  "upload_secs": 5.0
  }
 ]

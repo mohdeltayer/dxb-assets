@@ -1439,7 +1439,20 @@ def source_quality(shots):
 SOURCES = None             # the last reel()'s per-shot source record, written into its render-times entry
 
 
-def sources_record(shots, q=None):
+def shipped_zoom(w, rows, fill, show=False):
+    """The enlargement that ships (Mohammad, 12 Dec 2026, item 4): in the band (showcase) layout the picture is scaled
+    into the box (SHOWCASE), never past SHOW_MAX_ZOOM; a box narrower than 16:9 crops to its height; full screen is
+    the 9:16 fill. `fill` is the source measure H / rows (what filling 9:16 would take)."""
+    if not show or not SHOWCASE or not w or not rows:
+        return fill
+    _, _, bw, bh = SHOWCASE
+    z = bh / rows if bw * 9 < bh * 16 - 32 else min(bw / w, bh / rows)
+    if SHOW_MAX_ZOOM:
+        z = min(z, float(SHOW_MAX_ZOOM))
+    return round(z, 2)
+
+
+def sources_record(shots, q=None, show=False):
     """Per shot: what the footage was (adv-20261110-picture-quality-on-server, item 1). Until 10 Nov nothing recorded
     the size of a Reel's footage, so a soft Reel could not be told from a good one. Footage: file, start, width and
     height of the source, fps, video Mbps, rows of picture after the letterbox crop, enlargement to 9:16 and the
@@ -1461,8 +1474,9 @@ def sources_record(shots, q=None):
             continue
         r = q.get(i) or {}
         out.append({'shot': i, 'file': f, 'start': s, 'width': w, 'height': h, 'fps': round(fps, 2),
-                    'mbps': round(bps / 1e6, 2) if bps else None, 'rows': r.get('rows'), 'zoom': r.get('zoom'),
-                    'lowbit': bool(r.get('bitrate'))})
+                    'mbps': round(bps / 1e6, 2) if bps else None, 'rows': r.get('rows'),
+                    'zoom': shipped_zoom(w, r.get('rows'), r.get('zoom'), show),   # what shipped (12 Dec 2026)
+                    'zoom_fill': r.get('zoom'), 'lowbit': bool(r.get('bitrate'))})
     return out
 
 
@@ -2156,7 +2170,10 @@ def _record_times(name, profile, stages):
         led[-1]['sources'] = SOURCES
         zs = [x['zoom'] for x in SOURCES if x.get('zoom')]
         hs = [x['height'] for x in SOURCES if x.get('height')]
+        zf = [x.get('zoom_fill') for x in SOURCES if x.get('zoom_fill')]
         led[-1]['source_summary'] = {'min_height': min(hs) if hs else None, 'max_zoom': max(zs) if zs else None,
+                                     'max_zoom_basis': 'shipped (band box, capped) since 12 Dec 2026',
+                                     'max_fill_zoom': max(zf) if zf else None,
                                      'lowbit_shots': sum(1 for x in SOURCES if x.get('lowbit'))}
         SOURCES = None
     led[-1]['final_enc'] = ' '.join(FINAL_ENC) if (profile or 'standard') == 'standard' else (profile or '')
@@ -2784,7 +2801,7 @@ def reel(shots, headline, label, lines, source, date, out, theme='stylized', sou
         global SOURCES
         qg = quality_gate(shots, lowres_ok, blocky_ok, boxed=bool(show))   # bitrate floor, block check, named lowres_ok (24 Oct 2026)
         try:                                        # what the footage was, for render-times.json (10 Nov 2026)
-            SOURCES = sources_record(shots, qg if isinstance(qg, dict) else None)
+            SOURCES = sources_record(shots, qg if isinstance(qg, dict) else None, show=bool(show))
         except Exception as e:                      # noqa: BLE001  never holds a render
             print(f'source record: skipped ({e})', flush=True)
             SOURCES = None

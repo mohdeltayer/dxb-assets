@@ -75,6 +75,7 @@ def text(job, font=True):
         import textfit as TF                       # in ops/cadence.json "stations" until its replay passes; on, it
         if TF.enabled():                           # fits the lines, hook and credits first and marks them fitted
             rec = TF.fit_job(job)
+            print(f"render_job: text fit station: {rec['result']}{': ' + rec['what'] if rec.get('what') else ''}", flush=True)
             if rec['result'] != 'pass':
                 _note('text fit', 'text_fit', f"{rec['result']}: {rec['what']}")
     except Exception as e:                         # noqa: BLE001  a station never stops a story

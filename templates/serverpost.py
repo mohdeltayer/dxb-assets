@@ -249,18 +249,23 @@ def next_slot(now, extra=(), publer=None):
     scheduled and posted (Mohammad, 23 Nov 2026): with a Publer read, its posts decide; the repository's logs stand in
     only while the server has no posting key."""
     import workorder as W
+    return _first_free(now, taken_posts(now, extra, publer), W)
+
+
+def taken_posts(now, extra=(), publer=None):
+    """The Reel posts the slot must keep its spacing from: Publer's when read, else the repository's records
+    (commitments, the format ledger, the submission and published logs, this ledger's ready and scheduled rows)."""
+    import workorder as W
     if publer is not None:
         import publercheck as PC
         times = [t(PC.norm_post(p)['at']) for p in publer if not PC.is_quick(PC.norm_post(p)['labels'])]
-        posts = [{'at': x} for x in times if x] + [{'at': x} for x in extra]
-        return _first_free(now, posts, W)
+        return [{'at': x} for x in times if x] + [{'at': x} for x in extra]
     rows = load(os.path.join(REPO, 'newsroom', 'commitments.json'), {}) or {}
     rows = rows.get('rows', []) if isinstance(rows, dict) else rows
     led = load(os.path.join(REPO, 'templates', 'assets', 'format-ledger.json'), []) or []
     held = [t(r.get('slot')) for r in jsonl(LEDGER) if r.get('state') in ('ready', 'scheduled') and t(r.get('slot'))]
-    posts = W.merge_posts(W.posts_from_commitments(rows, led), W.posts_from_logs(SUBMISSIONS, PUBLISHED),
-                          [{'at': x, 'state': 'scheduled', 'labels': set(), 'networks': {}} for x in list(extra) + held])
-    return _first_free(now, posts, W)
+    return W.merge_posts(W.posts_from_commitments(rows, led), W.posts_from_logs(SUBMISSIONS, PUBLISHED),
+                         [{'at': x, 'state': 'scheduled', 'labels': set(), 'networks': {}} for x in list(extra) + held])
 
 
 def _first_free(now, posts, W):
@@ -612,13 +617,46 @@ def rerender(base, job, d, current_out):
     return path, j['out'], moved
 
 
+def _date_on():
+    try:
+        import stations as ST_
+        return ST_.enabled('date')
+    except Exception:                                   # noqa: BLE001
+        return False
+
+
+def _story_of_base(base):
+    job = load(os.path.join(REPO, 'jobs', 'done', base + '.json'))
+    sid = job.get('story') if isinstance(job, dict) else None
+    st = load(os.path.join(STORIES, f'{sid}.json'), None) if sid else None
+    return dict(st, id=sid) if isinstance(st, dict) else {}
+
+
+def _line_order(items, now):
+    """Station E, E2 (date station on): nearest deadline first, Big before Small, so the nearest deadline takes the
+    earliest free slot; the render time breaks ties as before."""
+    import station_date as SD
+    keyed = []
+    for base, e in items:
+        st = _story_of_base(base)
+        if st and not st.get('deadline'):
+            d = SD.story_deadline(st, now)
+            st['deadline'] = SD.iso(d) if d else None
+        keyed.append((SD.order_key(st), e['_at'], base, e))
+    return [(b, e) for _k, _a, b, e in sorted(keyed, key=lambda x: (x[0], x[1]))]
+
+
 def sweep(now=None, dry=False, key=None):
     now = now or now_utc()
     ledger = jsonl(LEDGER)
     subs = jsonl(SUBMISSIONS)
     taken = []
     actions = []
-    for base, e in sorted(candidates(now).items(), key=lambda kv: kv[1]['_at']):
+    date_on = _date_on()                                        # station E (11 Dec 2026), off until its replay passes
+    items = sorted(candidates(now).items(), key=lambda kv: kv[1]['_at'])
+    if date_on:
+        items = _line_order(items, now)
+    for base, e in items:
         job = load(os.path.join(REPO, 'jobs', 'done', base + '.json'))
         if not isinstance(job, dict):
             continue
@@ -635,8 +673,23 @@ def sweep(now=None, dry=False, key=None):
                 re.search(r'dropped|held|pulled|parked', str(story.get('status', '')), re.I):
             continue
         mine = [r for r in ledger if r.get('base') == base]
-        if any(r.get('out') == out and r.get('state') in ('held', 'duplicate', 'ready', 'scheduled') for r in mine):
-            continue                                            # this Reel was decided already
+        decided = [r for r in mine if r.get('out') == out and r.get('state') in ('held', 'duplicate', 'ready', 'scheduled')]
+        reslot = ''
+        if decided:
+            last = decided[-1]
+            # E4 (date station on): a ready Reel whose slot passed with no submit is given the next free slot again;
+            # anything else decided stays decided
+            if not (date_on and last.get('state') == 'ready' and t(last.get('slot')) and t(last['slot']) <= now
+                    and not any(r.get('state') in ('held', 'duplicate', 'scheduled') for r in decided)):
+                continue                                        # this Reel was decided already
+            try:                                                # not a Reel the desks stopped, nor past its deadline
+                import station_date as SD
+                ok, _why = SD.reslot_ok(story, sid, now)
+            except Exception:                                   # noqa: BLE001
+                ok = False
+            if not ok:
+                continue                                        # the built-unscheduled alarm carries it
+            reslot = f're-slotted: the ready slot {last["slot"]} passed with the Reel unscheduled (E4)'
         pr = prior(sid, ledger, subs, now)
         if pr and pr[0] in ('posted', 'unknown'):
             if pr[0] == 'posted' and any(r.get('state') in ('scheduled', 'ready') for r in mine) and \
@@ -728,10 +781,24 @@ def sweep(now=None, dry=False, key=None):
                if k == 'story'] if act == 'replace' else []
         if old:
             replace_at = min((t(p['at']) for p in old if t(p['at'])), default=replace_at)
+        dnotes = [reslot] if reslot else []
         if replace_at and replace_at > now + dt.timedelta(minutes=2):
             slot = replace_at                                   # v2 takes v1's minute (rule 3)
         else:
             slot = next_slot(now, taken, posts)
+            if date_on:                                         # E2: before the story's deadline when a gap allows
+                try:
+                    import station_date as SD
+                    dl = SD.story_deadline(dict(story, id=sid), now)
+                    slot, dn = SD.before_deadline(now, slot, dl, [p['at'] for p in taken_posts(now, taken, posts)
+                                                                  if p.get('at')], LEAD_MIN)
+                    if dn:
+                        dnotes.append(dn)
+                except Exception as ex:                         # noqa: BLE001  the station never holds a Reel
+                    dnotes.append(f'date station: {type(ex).__name__}')
+        if date_on and posts is None:                           # E4: no Publer read: the slot is from the records
+            dnotes.append('slot from the records (' + (f'Publer not read: {why_ctx}' if key and why_ctx else
+                                                      'no Publer read on the server') + ')')
         taken.append(slot)
         labels = labels_for(job, dict(story, id=sid), qc)
         if 'follow-up' in line and 'followup' not in labels:     # same game, another fact (11 Dec 2026)
@@ -748,6 +815,9 @@ def sweep(now=None, dry=False, key=None):
             row['note'] = note or 'no director verdict'
         elif note:
             row['note'] = note
+        if dnotes:
+            row['note'] = '; '.join([x for x in [row.get('note', '')] + dnotes if x])
+            row['date'] = '; '.join(dnotes)[:240]
         if dry:
             actions.append(dict(row, state='(dry) schedule'))
             continue
