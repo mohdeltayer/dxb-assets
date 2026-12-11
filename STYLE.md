@@ -1682,3 +1682,14 @@ schedules built Reels until PUBLER_POST_KEY is on the repository. Detail: docs/h
 
 ## Same game, different fact (Mohammad, 11 Dec 2026)
 The Publer gate (templates/publercheck.py) holds a Reel only when the game and the news fact are the same; the game's own names and company or outlet names never count as the fact; same game, another fact passes as a follow-up (label followup). Replay: GOTY GTA VI, Iraq ban, GTA VI Online summer 2027, Cyberpunk Night City Stories pass; Stranger Than Heaven final trailer stays held. Off switch: restore similarity/topic_terms in publercheck.py from the commit before this one.
+
+## Weekend rollout Block 1: the factory line (Mohammad, 11 Dec 2026)
+Each queue works like a factory line: five stations (assets, text fit, duplicate, date and deadline, sound), each
+checks its point, fixes it itself, records "pass", "fixed: what" or "fallback: why" with the time and hands the story
+on; nothing goes back to the start, and a station reads its limits from the story's template. Record:
+`templates/stations.py` (story file "stations", dashboard field "stations"). Each station is off in ops/cadence.json
+"stations" until its replay passes (`python3 ops/replay/run.py <station>` on ops/replay-set.json: it fixes its cases
+and no earlier case comes back), switched on a few hours apart (assets, text fit, duplicate tonight; date, sound
+Saturday), one fyi card each. Daily count by cause against the 10 Dec baseline (21 dropped, 3 held: old 8, wrong
+asset 5, text fit 4, duplicate 4): `python3 templates/stations.py count <day> --write`, on the dashboard and in the
+morning digest. Additive: no existing check is removed or weakened; the four hard stops are unchanged.

@@ -1017,3 +1017,14 @@ docs/history.md under the same heading.
    read only by the keeper (`ops/backoffice/keeper/platformwatch.py`), never a story. A new entry that mentions scheduled
    tasks, connectors, artifacts, Claude Code, models, usage or limits becomes one fyi card in the inbox with its date,
    its text and one line on what in our setup it could affect. Off: ops/cadence.json "platform_watch": false.
+
+## Weekend rollout Block 1: the factory line (Mohammad, 11 Dec 2026)
+Each queue works like a factory line: five stations (assets, text fit, duplicate, date and deadline, sound), each
+checks its point, fixes it itself, records "pass", "fixed: what" or "fallback: why" with the time and hands the story
+on; nothing goes back to the start, and a station reads its limits from the story's template. Record:
+`templates/stations.py` (story file "stations", dashboard field "stations"). Each station is off in ops/cadence.json
+"stations" until its replay passes (`python3 ops/replay/run.py <station>` on ops/replay-set.json: it fixes its cases
+and no earlier case comes back), switched on a few hours apart (assets, text fit, duplicate tonight; date, sound
+Saturday), one fyi card each. Daily count by cause against the 10 Dec baseline (21 dropped, 3 held: old 8, wrong
+asset 5, text fit 4, duplicate 4): `python3 templates/stations.py count <day> --write`, on the dashboard and in the
+morning digest. Additive: no existing check is removed or weakened; the four hard stops are unchanged.

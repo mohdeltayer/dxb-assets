@@ -27,5 +27,20 @@
  "quick_watermark": true,
  "quick_watermark_note": "10 Dec 2026 (Mohammad, quick-post image): every X and Threads quick-post image goes through quick-image.yml (templates/quickmark.py: watermark on the picture, strip below it); false makes the workflow return nothing and Production 2 posts text only. Never an unmarked image.",
  "platform_watch": true,
- "platform_watch_note": "10 Dec 2026 (Mohammad, platform change watch): the keeper reads the Claude changelog (a system feed, never a story) and posts one fyi card per new entry about scheduled tasks, connectors, artifacts, Claude Code, models, usage or limits; false stops the reads and the cards"
+ "platform_watch_note": "10 Dec 2026 (Mohammad, platform change watch): the keeper reads the Claude changelog (a system feed, never a story) and posts one fyi card per new entry about scheduled tasks, connectors, artifacts, Claude Code, models, usage or limits; false stops the reads and the cards",
+ "stations": {
+  "assets": false,
+  "text_fit": false,
+  "duplicate": false,
+  "date": false,
+  "sound": false
+ },
+ "stations_note": "Weekend rollout Block 1 (Mohammad, 11 Dec 2026): each station off until its replay passes (python3 ops/replay/run.py <station>); switched on a few hours apart in the order assets, text_fit, duplicate, date, sound. Record: templates/stations.py.",
+ "station_budget_min": {
+  "assets": 4,
+  "text_fit": 1,
+  "duplicate": 1,
+  "date": 1,
+  "sound": 2
+ }
 }
