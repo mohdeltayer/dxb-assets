@@ -31,43 +31,48 @@
  "shots": [
   [
    "ark-dragontopia-launch-trailer-ps5-playstation-dragontopia-release.mp4",
-   0.0,
+   43.15,
    3.8,
-   null
+   [
+    [
+     0.0,
+     0.606
+    ]
+   ]
   ],
   [
    "ark-dragontopia-launch-trailer-ps5-playstation-dragontopia-release.mp4",
-   0.0,
+   3.07,
    2.56,
    null
   ],
   [
    "ark-dragontopia-launch-trailer-ps5-playstation-dragontopia-release.mp4",
-   0.0,
+   3.07,
    2.56,
    null
   ],
   [
    "ark-dragontopia-launch-trailer-ps5-playstation-dragontopia-release.mp4",
-   0.0,
+   3.07,
    2.2,
    null
   ],
   [
    "ark-dragontopia-launch-trailer-ps5-playstation-dragontopia-release.mp4",
-   0.0,
+   3.07,
    2.2,
    null
   ],
   [
    "ark-dragontopia-launch-trailer-ps5-playstation-dragontopia-release.mp4",
-   0.0,
+   3.07,
    2.49,
    null
   ],
   [
    "ark-dragontopia-launch-trailer-ps5-playstation-dragontopia-release.mp4",
-   0.0,
+   3.07,
    2.49,
    null
   ]
@@ -138,7 +143,7 @@
  "source": "PlayStation، ولقطات من Studio Wildcard",
  "date": "12 Dec 2026",
  "theme": "gold",
- "style": null,
+ "style": "lines",
  "template": "trailer",
  "skin": "house",
  "cut": false,
@@ -194,15 +199,6 @@
    "station": "text_fit"
   }
  ],
- "shots_auto": [
-  0,
-  1,
-  2,
-  3,
-  4,
-  5,
-  6
- ],
  "game_aliases": [
   "ARK",
   "Dragontopia"
@@ -210,5 +206,36 @@
  "rerender": {
   "reason": "first render refused at the text check (cover hook did not name ARK: Dragontopia; headline grew to three lines)",
   "note": "game aliases added, two-line headline"
+ },
+ "opener": {
+  "auto": true
+ },
+ "layout": "showcase",
+ "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+ "showcase_bg": "flat",
+ "showcase_rows": 3,
+ "showcase_fit": "full",
+ "story_blocks": true,
+ "head_size": 76,
+ "jingle": "launch",
+ "sound": "launch",
+ "freshness": {
+  "assets": [
+   {
+    "file": "ark-dragontopia-launch-trailer-ps5-playstation-dragontopia-release.mp4",
+    "kind": "video",
+    "date": "2033-11-27",
+    "how": "steam upload stamp"
+   },
+   {
+    "file": "ark-dragontopia-launch-trailer-ps5-playstation-gargantar-release.mp4",
+    "kind": "video",
+    "date": "2017-10-28",
+    "how": "steam upload stamp"
+   }
+  ],
+  "latest_release": "2026-07-03",
+  "actions": [],
+  "secs": 0.7
  }
 }
