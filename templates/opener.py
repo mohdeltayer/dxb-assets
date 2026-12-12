@@ -147,7 +147,10 @@ def grid_problems(frame):
     for f in faces:
         if (f[3] - f[1]) < 0.03:                 # a face in a crowd, not the subject
             continue
-        if f[1] < g0 - 0.002 or f[3] > g1 + 0.002 or f[0] < 0.0 or f[2] > 1.0:
+        if f[0] < 0.004 or f[2] > 0.996 or f[1] < 0.004 or f[3] > 0.996:
+            out.append('a face cut by the frame')
+            break
+        if f[1] < g0 - 0.002 or f[3] > g1 + 0.002:
             out.append('a face outside the 3:4 grid window')
             break
     return out
@@ -758,7 +761,15 @@ def card_png(job, opt, path, strength=1.0, shift=0, shade=False):
     if placed[-1][2] > reel.GRID_TOP + W * 4 // 3 or top < reel.GRID_TOP:
         raise ValueError('opener: text outside the 3:4 grid window')
     im.save(path)
-    return path, (L, top, W - R, placed[-1][2] + 20)
+    x0_ = L
+    if one_pattern():                              # rule 5 (12 Dec 2026): the text's own width, right-aligned, so a face on
+        wid = [probe.textlength(t, font=A.F(rows[k][2], rows[k][1]), **G.AR) for k, t, _ in placed if k != 'plat']
+        if plats and 'plat' in rows:               # the left of a short hook is not counted as under it
+            fc_ = A.F('Bold', PC.CHIP)
+            wid += [sum(probe.textlength(nm, font=fc_) + 36 for nm in row) + PC.GAP * (len(row) - 1)
+                    for row in PC._rows(plats)]
+        x0_ = max(L, int(W - R - max(wid + [0]) - 24))
+    return path, (x0_, top, W - R, placed[-1][2] + 20)
 
 
 MOTION_FPS = 8
@@ -1684,8 +1695,12 @@ def build(job, upath, video, resolved=None):
                 continue
             if one:                                 # rules 3 and 4 (12 Dec 2026): one clear subject, 2x at most, the face
                 why4 = ([f'needs {SCALES.get(n, 0):.2f}x to fill (over {COVER_MAX_ZOOM:.0f}x)'] if n in OVER else [])
-                why4 += [w for w in v['why'] if w.startswith(('face cut', 'figure cut', 'no clear subject', 'mostly empty',
-                                                             'soft or blurred', 'black'))]
+                why4 += [w for w in v['why'] if w.startswith(('no clear subject', 'mostly empty', 'soft or blurred',
+                                                             'black'))]   # the face is judged on the crop itself below:
+                                                    # the face whole, the hair or body may run off (RE Veronica, 11 Dec)
+                if not why4 and ww < 0.8 and ladder_tier(kind_) > 0 and v.get('subject') not in ('face', 'figure'):
+                    why4 = ['no subject seen in the crop (a slice of wide art)']   # rule 3: one clear subject, never a
+                                                    # fragment of a wide picture the detectors cannot read (Silksong hero)
                 if not why4:                        # and the art's logo whole, in the frame and in the 3:4 grid window
                     why4 = logo_problems(art_logos(art, focus, raw=True)) + grid_problems(fr)
                 if why4:

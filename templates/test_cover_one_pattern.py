@@ -211,6 +211,8 @@ class RuleFour(unittest.TestCase):
             self.assertTrue(O.grid_problems('x.png'))
             FP.detect = lambda paths: [{'faces': [(0.4, 0.3, 0.6, 0.42)], 'face': None}]
             self.assertEqual(O.grid_problems('x.png'), [])
+            FP.detect = lambda paths: [{'faces': [(0.8, 0.3, 1.0, 0.42)], 'face': None}]   # cut by the right edge
+            self.assertEqual(O.grid_problems('x.png'), ['a face cut by the frame'])
         finally:
             FP.detect = keep
 
