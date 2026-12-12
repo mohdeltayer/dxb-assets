@@ -1,0 +1,102 @@
+# Sample only (12 Dec 2026): renders samples/roundup-cards (the "roundup cards" Reel on the HTML motion route) and
+# commits the video, its strip and render.json back to the branch it ran on. Never posts, never uploads to Publer,
+# never touches main. The Dubai font comes from the private dxb-fonts repo exactly as render.yml fetches it: a temp
+# folder outside the workspace, never printed, never committed, deleted at the end. Dispatch only.
+name: sample-roundup-cards
+
+permissions:
+  contents: write
+
+on:
+  workflow_dispatch:
+
+jobs:
+  render:
+    if: github.ref != 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout: |
+            templates
+            samples
+
+      - name: Runner
+        run: |
+          {
+            echo "T_START=$(date +%s)"
+            echo "DUBAI_FONTS=$RUNNER_TEMP/dubai-fonts"
+          } >> "$GITHUB_ENV"
+
+      - name: Fonts (temp folder, outside the workspace)
+        env:
+          FONTS_TOKEN: ${{ secrets.FONTS_TOKEN }}
+        run: |
+          repo="$RUNNER_TEMP/dxb-fonts"
+          git clone -q --depth 1 "https://x-access-token:${FONTS_TOKEN}@github.com/mohdeltayer/dxb-fonts.git" "$repo"
+          mkdir -p "$DUBAI_FONTS"
+          unzip -q -C -j -o "$repo/dubai.zip" '*.ttf' -d "$DUBAI_FONTS"
+          rm -rf "$repo"
+          for w in Light Regular Medium Bold; do test -f "$DUBAI_FONTS/Dubai-$w.ttf" || { echo "Dubai-$w.ttf missing from dubai.zip"; exit 1; }; done
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+
+      - name: Tools
+        timeout-minutes: 8
+        run: |
+          sudo systemctl stop unattended-upgrades apt-daily.service apt-daily-upgrade.service apt-daily.timer apt-daily-upgrade.timer 2>/dev/null || true
+          APT="sudo DEBIAN_FRONTEND=noninteractive apt-get -o DPkg::Lock::Timeout=120 -o Acquire::Retries=3 -o Acquire::http::Timeout=30"
+          if ! command -v ffmpeg >/dev/null; then $APT update -qq 2>&1 | tail -3; timeout 150 $APT install -y -q --no-install-recommends ffmpeg 2>&1 | tail -3 || true; fi
+          if ! command -v ffmpeg >/dev/null; then
+            curl -sSL --retry 3 --max-time 180 -o "$RUNNER_TEMP/ff.tar.xz" https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-linux64-gpl.tar.xz
+            tar -xJf "$RUNNER_TEMP/ff.tar.xz" -C "$RUNNER_TEMP" && sudo cp "$RUNNER_TEMP"/ffmpeg-master-latest-linux64-gpl/bin/ff* /usr/local/bin/
+          fi
+          command -v ffmpeg
+          python -m pip install -q --timeout 60 --retries 3 pillow numpy soundfile pedalboard
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+
+      - name: HyperFrames install (pinned, as render.yml)
+        timeout-minutes: 5
+        run: |
+          mkdir -p "$RUNNER_TEMP/hf" && cd "$RUNNER_TEMP/hf"
+          npm i -s --no-audit --no-fund hyperframes@0.8.143
+          npx hyperframes browser ensure
+          echo "HF_CLI=$RUNNER_TEMP/hf/node_modules/.bin/hyperframes" >> "$GITHUB_ENV"
+
+      - name: Build
+        run: |
+          start=$(date +%s)
+          python samples/roundup-cards/build.py "$RUNNER_TEMP/out"
+          secs=$(( $(date +%s) - start ))
+          python -c "import json; p='$RUNNER_TEMP/out/render.json'; d=json.load(open(p)); d['build_step_secs']=$secs; d['job_secs_incl_setup']=$(( $(date +%s) - T_START )); d['runner']='github-hosted ubuntu-latest, $(nproc) cores'; json.dump(d, open(p,'w'), indent=1)"
+          cat "$RUNNER_TEMP/out/render.json"
+
+      - name: Commit to this branch
+        run: |
+          rm -rf "$DUBAI_FONTS"
+          git config user.name "dxb-render"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for i in 1 2 3 4 5; do
+            git fetch -q --depth=1 --filter=blob:none origin "$GITHUB_REF_NAME"
+            git reset -q --hard "origin/$GITHUB_REF_NAME"
+            mkdir -p samples/roundup-cards/out
+            cp "$RUNNER_TEMP"/out/roundup-cards-12dec.mp4 "$RUNNER_TEMP"/out/roundup-cards-12dec-strip.jpg \
+               "$RUNNER_TEMP"/out/render.json "$RUNNER_TEMP"/out/composition.html samples/roundup-cards/out/
+            git add --sparse -f samples/roundup-cards/out
+            git commit -q -m "Sample: roundup cards Reel rendered on the runner" -m "$(cat samples/roundup-cards/out/render.json | tr -d '\n' | cut -c1-400)"
+            if git push -q origin "HEAD:$GITHUB_REF_NAME"; then exit 0; fi
+            sleep $(( i * 5 ))
+          done
+          echo "push failed five times"; exit 1
+
+      - name: Clean the font
+        if: always()
+        run: rm -rf "$DUBAI_FONTS" 2>/dev/null || true
