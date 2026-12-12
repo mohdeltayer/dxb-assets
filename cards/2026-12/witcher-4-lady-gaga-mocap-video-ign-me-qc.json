@@ -1,6 +1,6 @@
 {
  "name": "witcher-4-lady-gaga-mocap-video-ign-me",
- "out": "cards/2026-12/witcher-4-lady-gaga-mocap-video-ign-me-reel-v1.mp4",
+ "out": "cards/2026-12/witcher-4-lady-gaga-mocap-video-ign-me-reel-v2.mp4",
  "verdict": "pass",
  "warnings": [
   {
@@ -12,57 +12,15 @@
    "detail": "shot 1: tgaa-witcher4.mp4 at 3.74 s: soft or blurred (3.0); soft or blurred (3.3); no clean moment among 6 candidates, kept"
   },
   {
-   "stage": "headline",
-   "detail": "headline cut to two lines at the fixed 76 px: «ليدي غاغا تنشر كواليس تصوير\nشخصيتها في The Witcher 4» -> «ليدي غاغا تنشر كواليس تصوير شخصيتها»"
-  },
-  {
    "stage": "pace",
    "detail": "pace: nothing changes for 5.0 s at 0.0, 4.9 s at 8.8 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
   },
   {
-   "stage": "headline",
-   "detail": "headline cut to two lines at the fixed 76 px: «ليدي غاغا تنشر كواليس تصوير\nشخصيتها في The Witcher 4» -> «ليدي غاغا تنشر كواليس تصوير شخصيتها»"
-  },
-  {
    "stage": "credit",
    "detail": "credit ladder step 6 (two lines): «المصدر: حساب ليدي غاغا الرسمي على X · اللقطات: CD Projekt» -> «المصدر: حساب ليدي غاغا الرسمي على X / اللقطات: CD Projekt» at 40 px"
-  },
-  {
-   "stage": "opener",
-   "detail": "NameError: name 'W' is not defined"
   }
  ],
  "ladder": [
-  {
-   "kind": "picture",
-   "slot": 1,
-   "step": "a",
-   "why": "tgaa-witcher4.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
-  },
-  {
-   "kind": "picture",
-   "slot": 2,
-   "step": "a",
-   "why": "tgaa-witcher4.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
-  },
-  {
-   "kind": "picture",
-   "slot": 3,
-   "step": "a",
-   "why": "tgaa-witcher4.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
-  },
-  {
-   "kind": "picture",
-   "slot": 4,
-   "step": "a",
-   "why": "tgaa-witcher4.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
-  },
-  {
-   "kind": "picture",
-   "slot": 5,
-   "step": "a",
-   "why": "tgaa-witcher4.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
-  },
   {
    "kind": "picture",
    "slot": 2,
@@ -136,234 +94,26 @@
    "why": "audio split not applied (music only 30.4% of the track (< 40.0%)) on a trailer track under 5 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or our b"
   }
  ],
- "job_to_pass_min": 9.0,
- "at": "2026-12-12T11:20:14Z",
+ "job_to_pass_min": 18.8,
+ "at": "2026-12-12T13:02:26Z",
  "findings": [],
  "notes": [
-  "first frame: shot 0 tgaa-witcher4.mp4 starts at 0.0 s, the video at 3.02 s; its first 3.02 s are lost",
   "length 17.8 s before the end card (target 12 to 20 s)",
   "pace: nothing changes for 5.0 s at 0.0, 4.9 s at 8.8 (change every 4 s)",
-  "render_job: audio split: not applied, audio as rendered; reason music only 30.4% of the track (< 40.0%); music_pct 30.4; leak_pct 0.1; cache {'hit': 0, 'miss': 7}; separate_secs 8.5; secs 11.8",
-  "render_job: lifeless: {\"score\": 21.0, \"still_share\": 0.051, \"longest_still\": 0.9, \"cuts_per_10s\": 0.0, \"held_under_text\": 0.0, \"secs\": 17.7, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}",
-  "estimate: headline: 27 characters on one line with a Latin name: about 22 fit; cut or rebreak (estimate; the server font check is final)",
-  "estimate: headline: 24 characters on one line with a Latin name: about 22 fit; cut or rebreak (estimate; the server font check is final)"
+  "render_job: audio split: not applied, audio as rendered; reason music only 30.4% of the track (< 40.0%); music_pct 30.4; leak_pct 0.1; cache {'hit': 7, 'miss': 0}; separate_secs 3.0; secs 4.1",
+  "render_job: lifeless: {\"score\": 29.2, \"still_share\": 0.158, \"longest_still\": 2.4, \"cuts_per_10s\": 0.5, \"held_under_text\": 0.0, \"secs\": 20.2, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
  ],
  "autofixed": [
   {
-   "where": "shot 0",
-   "rule": "variety",
-   "what": "hook moved 61.19 -> 113.49 s: opener 61.2 s was used by witcher-4-one-million-wishlists-steam-thewitcher at 61.2 s within 14 days"
-  },
-  {
-   "where": "shot 0",
-   "rule": "auto_shots",
-   "what": "tgaa-witcher4.mp4 at 113.49 s for 3.8 s, focus 0.483"
-  },
-  {
-   "where": "shot 1",
-   "rule": "shot_timing",
-   "what": "starts after the scene cut at 3.70 s and keeps 1.53 s",
-   "before": [
-    "tgaa-witcher4.mp4",
-    3.07,
-    2.2,
-    [
-     [
-      0.0,
-      0.0
-     ],
-     [
-      0.631,
-      0.347
-     ]
-    ]
-   ],
-   "after": [
-    "tgaa-witcher4.mp4",
-    3.74,
-    1.53,
-    [
-     [
-      0.0,
-      0.0
-     ],
-     [
-      0.631,
-      0.347
-     ]
-    ]
-   ]
-  },
-  {
-   "where": "shot 0",
-   "rule": "fill",
-   "what": "lengthened 3.80 to 4.47 s to keep the time shot 1 gave up",
-   "before": 3.8,
-   "after": 4.47
-  },
-  {
-   "where": "shot 2",
-   "rule": "shot_timing",
-   "what": "starts after the scene cut at 3.70 s and keeps 1.53 s",
-   "before": [
-    "tgaa-witcher4.mp4",
-    3.07,
-    2.2,
-    [
-     [
-      0.0,
-      0.0
-     ],
-     [
-      0.631,
-      0.347
-     ]
-    ]
-   ],
-   "after": [
-    "tgaa-witcher4.mp4",
-    3.74,
-    1.53,
-    [
-     [
-      0.0,
-      0.0
-     ],
-     [
-      0.631,
-      0.347
-     ]
-    ]
-   ]
-  },
-  {
-   "where": "shot 2",
-   "rule": "fill",
-   "what": "0.67 s shorter in all: no neighbouring shot stays clean with the time"
-  },
-  {
-   "where": "shot 3",
-   "rule": "shot_timing",
-   "what": "starts after the scene cut at 3.70 s and keeps 1.53 s",
-   "before": [
-    "tgaa-witcher4.mp4",
-    3.07,
-    2.2,
-    [
-     [
-      0.0,
-      0.0
-     ],
-     [
-      0.631,
-      0.347
-     ]
-    ]
-   ],
-   "after": [
-    "tgaa-witcher4.mp4",
-    3.74,
-    1.53,
-    [
-     [
-      0.0,
-      0.0
-     ],
-     [
-      0.631,
-      0.347
-     ]
-    ]
-   ]
-  },
-  {
-   "where": "shot 3",
-   "rule": "fill",
-   "what": "0.67 s shorter in all: no neighbouring shot stays clean with the time"
-  },
-  {
-   "where": "shot 4",
-   "rule": "shot_timing",
-   "what": "starts after the scene cut at 3.70 s and keeps 1.75 s",
-   "before": [
-    "tgaa-witcher4.mp4",
-    3.07,
-    2.42,
-    [
-     [
-      0.0,
-      0.0
-     ],
-     [
-      0.631,
-      0.37
-     ]
-    ]
-   ],
-   "after": [
-    "tgaa-witcher4.mp4",
-    3.74,
-    1.75,
-    [
-     [
-      0.0,
-      0.0
-     ],
-     [
-      0.631,
-      0.37
-     ]
-    ]
-   ]
-  },
-  {
-   "where": "shot 4",
-   "rule": "fill",
-   "what": "0.67 s shorter in all: no neighbouring shot stays clean with the time"
-  },
-  {
-   "where": "shot 5",
-   "rule": "shot_timing",
-   "what": "starts after the scene cut at 3.70 s and keeps 1.75 s",
-   "before": [
-    "tgaa-witcher4.mp4",
-    3.07,
-    2.42,
-    [
-     [
-      0.0,
-      0.0
-     ],
-     [
-      0.631,
-      0.37
-     ]
-    ]
-   ],
-   "after": [
-    "tgaa-witcher4.mp4",
-    3.74,
-    1.75,
-    [
-     [
-      0.0,
-      0.0
-     ],
-     [
-      0.631,
-      0.37
-     ]
-    ]
-   ]
-  },
-  {
-   "where": "shot 5",
-   "rule": "fill",
-   "what": "0.67 s shorter in all: no neighbouring shot stays clean with the time"
+   "where": "person",
+   "rule": "person",
+   "what": "kept: the plate names a person the story names; plate = photo + name + role",
+   "before": "[[\"witcher-4-lady-gaga-mocap-video-ign-me-person.jpg\", \"ليدي غاغا (Lady Gaga)\", \"المغنية التي تؤدي دور أوريليا فاندرهوف\", 0.0, 3.5, {\"focus\": [0.5, 0.3], \"credit\": \"الصورة: Carlos M. Vazquez II، ويكيميديا كومنز، CC BY 2.0\"}]]",
+   "after": "[[\"witcher-4-lady-gaga-mocap-video-ign-me-person.jpg\", \"ليدي غاغا (Lady Gaga)\", \"المغنية التي تؤدي دور أوريليا فاندرهوف\", 0.0, 3.5, {\"focus\": [0.5, 0.3], \"credit\": \"الصورة: Carlos M. Vazquez II، ويكيميديا كومنز، CC BY 2.0\"}]]"
   }
  ],
- "job_sha": "ef2081e7d9702fede0b328a0b3660927a46bc06f",
- "dispatches": 2,
+ "job_sha": "a0bae6e83b18a8cb2971cc6fe5b1a5bc62efed6c",
+ "dispatches": 3,
  "source_summary": {
   "min_height": 1080,
   "max_zoom": 0.56,
@@ -378,37 +128,20 @@
   "cards/2026-12/witcher-4-lady-gaga-mocap-video-ign-me-look-2.jpg",
   "cards/2026-12/witcher-4-lady-gaga-mocap-video-ign-me-look-3.jpg"
  ],
- "person_shown": "n/a",
+ "person_shown": true,
  "sound": "trailer-music (ladder b: audio split not applied (music only 30.4% of the track (< 40.0%)) on a trailer track under 5 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or our bed.)",
- "shot_read": {
-  "secs": 0.4,
-  "files": {
-   "tgaa-witcher4.mp4": {
-    "secs": 0.0,
-    "cached": true,
-    "stages": {
-     "decode": 25.4,
-     "autofocus": 35.7,
-     "ocr": 37.5,
-     "smear": 52.2,
-     "scenes": 52.4
-    },
-    "incomplete": null
-   }
-  }
- },
+ "shot_read": null,
  "stations": {},
  "job_path": "jobs/done/witcher-4-lady-gaga-mocap-video-ign-me.json",
  "stage_minutes": {
-  "queue": 0.03,
-  "setup": 0.22,
-  "fetch": 0.41,
-  "shots": 1.33,
-  "checks": 2.71,
-  "render": 2.91,
+  "queue": 11.82,
+  "setup": 0.18,
+  "fetch": 0.42,
+  "shots": 0.23,
+  "checks": 1.68,
+  "render": 2.83,
   "after": 0.69,
-  "upload": 0.08,
-  "job": 8.05
+  "job": 5.88
  },
  "job_after_autofix": {
   "name": "witcher-4-lady-gaga-mocap-video-ign-me",
@@ -420,7 +153,7 @@
   "skin_why": "genre rpg",
   "built_by": "server-slip",
   "render_lane": "server",
-  "out": "cards/2026-12/witcher-4-lady-gaga-mocap-video-ign-me-reel-v1.mp4",
+  "out": "cards/2026-12/witcher-4-lady-gaga-mocap-video-ign-me-reel-v2.mp4",
   "split_fallback": "ladder",
   "footage": [
    {
@@ -435,6 +168,12 @@
     "steam": 5660540,
     "trailer": "The Witcher 4 — Cinematic Reveal Trailer | The Game Awards 2024",
     "trailer_id": "5660540"
+   },
+   {
+    "file": "witcher-4-lady-gaga-mocap-video-ign-me-person.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Lady_Gaga_at_Joe_Biden%27s_inauguration_%28cropped_5%29.jpg/1280px-Lady_Gaga_at_Joe_Biden%27s_inauguration_%28cropped_5%29.jpg",
+    "kind": "person",
+    "note": "Wikimedia Commons, Carlos M. Vazquez II, CC BY 2.0"
    }
   ],
   "shots": [
@@ -563,7 +302,7 @@
    ]
   ],
   "spoken": "نشرت ليدي غاغا مقطع كواليس مدته 25 ثانية من تصوير شخصيتها في The Witcher 4، وكتبت: «أراكم في Cintra». وتؤدي المغنية دور أوريليا فاندرهوف، حاكمة Cintra، في اللعبة التي تطورها CD Projekt Red وتصدر في عام 2028.",
-  "headline": "ليدي غاغا تنشر كواليس تصوير\nشخصيتها في The Witcher 4",
+  "headline": "نشرت ليدي غاغا كواليس\nدورها في The Witcher 4",
   "label": "رسمي",
   "game": "The Witcher 4",
   "game_short": "The Witcher 4",
@@ -623,21 +362,6 @@
    "fitted": true,
    "result": "pass"
   },
-  "stations": {
-   "text_fit": {
-    "result": "pass",
-    "at": "2026-12-12T11:10:58Z"
-   },
-   "assets": {
-    "result": "fixed",
-    "at": "2026-12-12T11:10:58Z",
-    "what": "1 kept key art of another game skipped"
-   },
-   "sound": {
-    "result": "pass",
-    "at": "2026-12-12T11:10:58Z"
-   }
-  },
   "stations_log": [
    {
     "result": "pass",
@@ -665,15 +389,6 @@
   "art_skip": [
    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/dd1c19c4e41b120ddfa35734cc31f79254c25082/library_capsule_2x.jpg?t=1793900434"
   ],
-  "line": {
-   "hash": "2dfa519c33db266e",
-   "done": [
-    "assets",
-    "sound",
-    "text_fit"
-   ],
-   "at": "2026-12-12T11:10:58Z"
-  },
   "sound_station": [
    {
     "result": "pass",
@@ -710,6 +425,30 @@
    "latest_release": null,
    "actions": [],
    "secs": 0.5
-  }
+  },
+  "person": [
+   [
+    "witcher-4-lady-gaga-mocap-video-ign-me-person.jpg",
+    "ليدي غاغا (Lady Gaga)",
+    "المغنية التي تؤدي دور أوريليا فاندرهوف",
+    0.0,
+    3.5,
+    {
+     "focus": [
+      0.5,
+      0.3
+     ],
+     "credit": "الصورة: Carlos M. Vazquez II، ويكيميديا كومنز، CC BY 2.0"
+    }
+   ]
+  ],
+  "version": 2,
+  "rerender": {
+   "reason": "render 2 of 2: v1 header lost the game (fixed in render_job) and no photo of the person",
+   "note": "credited Commons photo with name plate; header kept whole"
+  },
+  "person_fix": [
+   "kept: the plate names a person the story names; plate = photo + name + role"
+  ]
  }
 }
