@@ -44,7 +44,7 @@
   "sound": 2
  },
  "station_budget_note": "E3 (Mohammad, 11 Dec 2026): minutes per station; when a budget runs out the station takes its fallback, records it and hands the story on (stations.budgeted). Enforced with the date station on.",
- "line": false,
+ "line": true,
  "line_note": "The continuous line (Mohammad, 12 Dec 2026, order Stations: work as a continuous line, part 1): true makes every station a worker with its own queue (templates/line.py, driver .github/workflows/line.yml on every keeper tick): date, duplicate, the slip build, assets and text fit side by side, sound, the render (one job per free render slot, server-lanes.json), schedule; nearest deadline first, Big before Small; the hand-over is the story's record (newsroom/line/stories), so a restart picks each story up where it was. false (default): slipwatch, slip.yml and server-post work as before.",
  "date_relay_back_h": 6,
  "date_relay_back_note": "Station E, E1 (11 Dec 2026): when a story's only dated times are a relay's or our own read (digest, read, via, relayed by, citing), its first report is taken this many hours before the earliest of them, never before the start of that day (templates/station_date.py). Only with the date station on.",
