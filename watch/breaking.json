@@ -1,10 +1,32 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-12T10:52:12Z",
- "seq": 1651,
+ "generated_at": "2026-12-12T11:45:15Z",
+ "seq": 1652,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 42256,
+   "source": "PlayStation (YouTube)",
+   "source_kind": "youtube",
+   "title": "Digimon Story Time Stranger: A Hero’s Eternal Legacy - Story Trailer | PS5 Games",
+   "url": "https://www.youtube.com/watch?v=aIUBZ6_AIZA",
+   "published": "2026-12-12T11:30Z",
+   "first_seen": "2026-12-12T11:45:15Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i2.ytimg.com/vi/aIUBZ6_AIZA/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=aIUBZ6_AIZA"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1652
+  }
+ ],
  "recent": [
   {
    "id": 42094,
@@ -814,34 +836,13 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1600
-  },
-  {
-   "id": 41292,
-   "source": "PlayStation (YouTube)",
-   "source_kind": "youtube",
-   "title": "Resident Evil Requiem: Echoes of Spencer - Reveal Trailer | PS5 Games",
-   "url": "https://www.youtube.com/watch?v=mzuLJehhojg",
-   "published": "2026-12-11T11:30Z",
-   "first_seen": "2026-12-11T11:45:05Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i2.ytimg.com/vi/mzuLJehhojg/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=mzuLJehhojg"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1598
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-12T10:50:14Z",
+  "last_poll_at": "2026-12-12T11:45:15Z",
   "sources_enabled": 112,
-  "sources_ok": 111,
+  "sources_ok": 112,
   "sources_failing": 0,
   "failed": []
  }
