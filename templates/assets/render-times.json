@@ -313443,5 +313443,147 @@
   "sound": "bed:stats (numbers Reel: our bed, the trailer track ignored (station F1))",
   "footage": true,
   "upload_secs": 7.0
+ },
+ {
+  "name": "path-of-exile-2-578k-steam-peak-denfaminico-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-12T10:29Z",
+  "stages": {
+   "checks": 2.7,
+   "montage": 14.5,
+   "text": 29.2,
+   "audio": 0.5,
+   "outro": 8.4
+  },
+  "total": 55.2,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-12T10:28Z",
+  "finished_at": "2026-12-12T10:29Z",
+  "render_min": 0.92,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "path-of-exile-2-1-0-launches-dec-11-free-grinding-gear-games-path-of-exile-2-a-return-to-oriath-act-5-6-trailer.mp4",
+    "start": 102.26,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.76,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "path-of-exile-2-1-0-launches-dec-11-free-grinding-gear-games-path-of-exile-2-a-return-to-oriath-act-5-6-trailer.mp4",
+    "start": 3.07,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.76,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "path-of-exile-2-1-0-launches-dec-11-free-grinding-gear-games-path-of-exile-2-a-return-to-oriath-act-5-6-trailer.mp4",
+    "start": 47.34,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.76,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 0.56,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 1.78,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "passing frame",
+  "lifeless": {
+   "score": 33.1,
+   "still_share": 0.16,
+   "longest_still": 2.9,
+   "cuts_per_10s": 0.5,
+   "held_under_text": 0.12,
+   "secs": 20.0,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 50.9,
+   "shots": 24.5,
+   "checks": 72.2,
+   "render": 228.9,
+   "after": 30.9
+  },
+  "softgate": {
+   "warnings": 3,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 2,
+     "step": "a",
+     "why": "path-of-exile-2-1-0-launches-dec-11-free-grinding-gear-games-path-of-exile-2-a-return-to-oriath-act-5-6-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 3,
+     "step": "a",
+     "why": "path-of-exile-2-1-0-launches-dec-11-free-grinding-gear-games-path-of-exile-2-a-return-to-oriath-act-5-6-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 3,
+     "step": "a",
+     "why": "path-of-exile-2-1-0-launches-dec-11-free-grinding-gear-games-path-of-exile-2-a-return-to-oriath-act-5-6-trailer.mp4 at 57.76 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "picture",
+     "slot": 0,
+     "step": "frames",
+     "why": "moved to path-of-exile-2-1-0-launches-dec-11-free-grinding-gear-games-path-of-exile-2-a-return-to-oriath-act-5-6-trailer.mp4 at 102.26 s (mostly empty (92%); soft or blurred (1.2); soft or blurred (1.9); soft or blurred (2.2); too dark)"
+    },
+    {
+     "kind": "picture",
+     "slot": 3,
+     "step": "frames",
+     "why": "moved to path-of-exile-2-1-0-launches-dec-11-free-grinding-gear-games-path-of-exile-2-a-return-to-oriath-act-5-6-trailer.mp4 at 47.34 s (too dark)"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 408,
+  "queue_wait_secs": 474,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1259,
+  "peak_mem_mb": 3094,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 131197,
+  "peak_disk_mb": 132466,
+  "min_disk_free_mb": 113640,
+  "setup_min": 0.12,
+  "story": "path-of-exile-2-578k-steam-peak-denfaminico",
+  "job_sha": "89e0c258b3d7ab394a816defcc4320fb305acec1",
+  "dispatches": 1,
+  "sound": "bed:neon_c (numbers Reel: our bed, the trailer track ignored (station F1))",
+  "footage": true
  }
 ]
