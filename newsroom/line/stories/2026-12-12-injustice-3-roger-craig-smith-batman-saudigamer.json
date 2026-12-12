@@ -119,7 +119,7 @@
    }
   ]
  },
- "job": null,
+ "job": "jobs/live/injustice-3-roger-craig-smith-batman-saudigamer.json",
  "done": {
   "date": {
    "result": "pass",
@@ -132,14 +132,33 @@
    "note": "publer gate (build, server: repository logs and snapshot, 49 posts): 2026-12-12-injustice-3-roger-craig-smith-batman-saudigamer: no scheduled or recent post of this story, game and topic",
    "at": "2026-12-12T13:44:41Z",
    "secs": 0.11
-  }
- },
- "inflight": {
+  },
   "template": {
-   "token": "2026-12-12T13:45:00Z",
-   "since": "2026-12-12T13:45:00Z"
+   "result": "pass",
+   "note": "story file and job built (slip.yml, 34 s)",
+   "at": "2026-12-12T13:46:00Z",
+   "secs": 60.85
+  },
+  "text_fit": {
+   "result": "pass",
+   "note": "",
+   "at": "2026-12-12T13:46:01Z",
+   "secs": 0.15
+  },
+  "assets": {
+   "result": "fixed",
+   "note": "1 kept key art of another game skipped",
+   "at": "2026-12-12T13:46:01Z",
+   "secs": 0.51
+  },
+  "sound": {
+   "result": "pass",
+   "note": "",
+   "at": "2026-12-12T13:46:01Z",
+   "secs": 0.01
   }
  },
+ "inflight": {},
  "work": {},
  "stopped": null,
  "finished_at": null,
