@@ -75,13 +75,50 @@
     "hook_short": "موسيقى Until Dawn 2 من تأليف Blanck Mass"
    },
    "texts_sha": "b57702b49aa3f628"
-  }
+  },
+  "big": false,
+  "deadline": "2026-12-13T04:08:00Z",
+  "stations": {
+   "date": {
+    "result": "pass",
+    "at": "2026-12-12T06:17:17Z",
+    "what": "deadline 13 Dec 04:08Z (24 h from the first report, 21 h 50 min left)"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "pass",
+    "at": "2026-12-12T06:17:17Z",
+    "what": "deadline 13 Dec 04:08Z (24 h from the first report, 21 h 50 min left)",
+    "station": "date"
+   }
+  ]
  },
  "job": null,
- "done": {},
- "inflight": {},
+ "done": {
+  "date": {
+   "result": "pass",
+   "note": "deadline 13 Dec 04:08Z (24 h from the first report, 21 h 50 min left)",
+   "at": "2026-12-12T06:17:17Z",
+   "secs": 0.0
+  },
+  "duplicate": {
+   "result": "pass",
+   "note": "publer gate (build, server: repository logs and snapshot, 52 posts): 2026-12-12-until-dawn-2-music-blanck-mass-ella-boh-playstation-blog: no scheduled or recent post of this story, game and topic",
+   "at": "2026-12-12T06:17:17Z",
+   "secs": 0.09
+  }
+ },
+ "inflight": {
+  "template": {
+   "token": "2026-12-12T06:17:32Z",
+   "since": "2026-12-12T06:17:32Z"
+  }
+ },
  "work": {},
  "stopped": null,
  "finished_at": null,
- "first_report_at": "2026-12-12T04:08:00Z"
+ "first_report_at": "2026-12-12T04:08:00Z",
+ "deadline": "2026-12-13T04:08:00Z",
+ "big": false
 }
