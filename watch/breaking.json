@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-12T08:52:06Z",
- "seq": 1649,
+ "generated_at": "2026-12-12T09:52:06Z",
+ "seq": 1650,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [],
  "recent": [
@@ -847,32 +847,14 @@
    "media": [],
    "breaking_source": true,
    "breaking_seq": 1596
-  },
-  {
-   "id": 41059,
-   "source": "Nintendo Japan",
-   "source_kind": "official",
-   "title": "月の涙は、唯一人のために流れる。マルチプレイアクション『The Duskbloods』の発売日が2027年3月18日に決定。特別本体やamiiboもご紹介。",
-   "url": "https://www.nintendo.com/jp/topics/article/b9d4c45d-0bb6-4fe8-b5b2-af40195958a5",
-   "published": "2026-12-11T09:01Z",
-   "first_seen": "2026-12-11T09:10:14Z",
-   "media": [],
-   "breaking_source": true,
-   "breaking_seq": 1594
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-12T08:50:14Z",
+  "last_poll_at": "2026-12-12T09:50:14Z",
   "sources_enabled": 112,
-  "sources_ok": 106,
-  "sources_failing": 5,
-  "failed": [
-   "Activision (YouTube) (HTTP 503, 2x)",
-   "Bungie (YouTube) (HTTP 503, 3x)",
-   "PlayStation MENA (YouTube) (HTTP 503, 3x)",
-   "Square Enix (YouTube) (HTTP 503, 3x)",
-   "Ubisoft (YouTube) (HTTP 503, 3x)"
-  ]
+  "sources_ok": 112,
+  "sources_failing": 0,
+  "failed": []
  }
 }
