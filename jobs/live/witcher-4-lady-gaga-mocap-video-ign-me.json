@@ -164,7 +164,16 @@
  "stations": {
   "text_fit": {
    "result": "pass",
-   "at": "2026-12-12T11:10:31Z"
+   "at": "2026-12-12T11:10:58Z"
+  },
+  "assets": {
+   "result": "fixed",
+   "at": "2026-12-12T11:10:58Z",
+   "what": "1 kept key art of another game skipped"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-12T11:10:58Z"
   }
  },
  "stations_log": [
@@ -172,6 +181,41 @@
    "result": "pass",
    "at": "2026-12-12T11:10:31Z",
    "station": "text_fit"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-12T11:10:58Z",
+   "what": "1 kept key art of another game skipped",
+   "station": "assets"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-12T11:10:58Z",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-12T11:10:58Z",
+   "station": "sound"
+  }
+ ],
+ "max_zoom": 2.0,
+ "art_skip": [
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/dd1c19c4e41b120ddfa35734cc31f79254c25082/library_capsule_2x.jpg?t=1793900434"
+ ],
+ "line": {
+  "hash": "2dfa519c33db266e",
+  "done": [
+   "assets",
+   "sound",
+   "text_fit"
+  ],
+  "at": "2026-12-12T11:10:58Z"
+ },
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
   }
  ]
 }

@@ -118,7 +118,7 @@
    }
   ]
  },
- "job": null,
+ "job": "jobs/live/witcher-4-lady-gaga-mocap-video-ign-me.json",
  "done": {
   "date": {
    "result": "pass",
@@ -131,14 +131,33 @@
    "note": "publer gate (build, server: repository logs and snapshot, 49 posts): 2026-12-12-witcher-4-lady-gaga-mocap-video-ign-me: follow-up: the same game is in Publer (logs, 2026-12-11T07:30:00Z) with another news fact; it passes, labelled followup ",
    "at": "2026-12-12T11:09:30Z",
    "secs": 0.08
-  }
- },
- "inflight": {
+  },
   "template": {
-   "token": "2026-12-12T11:09:38Z",
-   "since": "2026-12-12T11:09:38Z"
+   "result": "pass",
+   "note": "story file and job built (slip.yml, 48 s)",
+   "at": "2026-12-12T11:10:58Z",
+   "secs": 80.47
+  },
+  "text_fit": {
+   "result": "pass",
+   "note": "",
+   "at": "2026-12-12T11:10:58Z",
+   "secs": 0.03
+  },
+  "assets": {
+   "result": "fixed",
+   "note": "1 kept key art of another game skipped",
+   "at": "2026-12-12T11:10:58Z",
+   "secs": 0.29
+  },
+  "sound": {
+   "result": "pass",
+   "note": "",
+   "at": "2026-12-12T11:10:58Z",
+   "secs": 0.0
   }
  },
+ "inflight": {},
  "work": {},
  "stopped": null,
  "finished_at": null,
