@@ -238,8 +238,8 @@
    "why": "2.7 s of 3.9 s: shot 8 lengthened by 1.3 s"
   }
  ],
- "job_to_pass_min": 12.1,
- "at": "2026-12-12T10:24:04Z",
+ "job_to_pass_min": 28.1,
+ "at": "2026-12-12T10:46:22Z",
  "findings": [],
  "notes": [
   "first frame: shot 0 tgaa-witcher4.mp4 starts at 0.0 s, the video at 3.02 s; its first 3.02 s are lost",
@@ -696,15 +696,14 @@
  "stations": {},
  "job_path": "jobs/done/witcher-4-one-million-wishlists-steam-thewitcher.json",
  "stage_minutes": {
-  "queue": 0.03,
+  "queue": 15.67,
   "setup": 0.13,
-  "fetch": 0.51,
-  "shots": 2.4,
-  "checks": 4.32,
-  "render": 3.31,
-  "after": 0.97,
-  "upload": 0.12,
-  "job": 11.52
+  "fetch": 0.4,
+  "shots": 2.38,
+  "checks": 4.4,
+  "render": 3.5,
+  "after": 1.19,
+  "job": 11.88
  },
  "job_after_autofix": {
   "name": "witcher-4-one-million-wishlists-steam-thewitcher",
