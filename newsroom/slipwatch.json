@@ -1,25 +1,4 @@
 {
- "2026-12-09-stranger-than-heaven-final-story-trailer-dec-17-show-sega": {
-  "sha": "ef9c572375843c8a0c1ea7ccc969f05f3f567d4a",
-  "first_seen": "2026-12-09T02:12:24Z",
-  "state": "dropped",
-  "missing": [],
-  "note": "old: 25 h, duplicate of the special-show slip"
- },
- "2026-12-08-nickelodeon-cozy-adventures-announced-steam": {
-  "sha": "f78fb07c5312a4d76a1d7d849794bfdc6b6d0f4e",
-  "first_seen": "2026-12-09T02:15:18Z",
-  "dispatched_at": "2026-12-09T02:15:18Z",
-  "state": "built",
-  "missing": []
- },
- "2026-12-09-pokemon-pokopia-update-3-0-0-expansion-pass-2": {
-  "sha": "0015aae0858b357306b3f1156d7835b1e3bb5b6e",
-  "first_seen": "2026-12-09T03:22:22Z",
-  "state": "built",
-  "dispatched_at": "2026-12-09T04:12:25Z",
-  "missing": []
- },
  "2026-12-09-sbox-free-to-play-dec-15-borealis-renderer-facepunch": {
   "sha": "ec6b4b745a641b1328e35305b0583cafd3df6223",
   "first_seen": "2026-12-09T04:12:25Z",
@@ -724,7 +703,7 @@
   "first_seen": "2026-12-11T11:12:23Z",
   "state": "missing",
   "missing": [
-   "first reported 2026-12-10T13:04:00Z, 37 h ago: older than 24 h with nothing new; drop it, or \"update\": {\"new\": \"<what is new since then>\"}"
+   "first reported 2026-12-10T13:04:00Z, 39 h ago: older than 24 h with nothing new; drop it, or \"update\": {\"new\": \"<what is new since then>\"}"
   ]
  },
  "2026-12-11-it-takes-another-two-announced-2028-hazelight-games-press": {
@@ -817,7 +796,7 @@
   "first_seen": "2026-12-11T19:12:24Z",
   "state": "missing",
   "missing": [
-   "publer gate (build, server: repository logs and snapshot, 56 posts): 2026-12-11-hollow-knight-silksong-sea-of-sorrow-out-now-steam: the same game and topic is already published (logs, 2026-12-11T14:00:00Z); skip it, or declare \"update\": {\"new\": \"<what is new>\"}"
+   "publer gate (build, server: repository logs and snapshot, 54 posts): 2026-12-11-hollow-knight-silksong-sea-of-sorrow-out-now-steam: the same game and topic is already published (logs, 2026-12-11T14:00:00Z); skip it, or declare \"update\": {\"new\": \"<what is new>\"}"
   ]
  },
  "2026-12-11-minecraft-switch-2-mouse-mode-nintendo": {
@@ -864,11 +843,35 @@
   }
  },
  "2026-12-12-warframe-tau-189k-steam-peak-denfaminico": {
-  "sha": "c9db7fc982bb29fbef5f5c358712cdfb9418b3f2",
+  "sha": "84f18a51e26a35ad3f95841050d985d275bdf97a",
   "first_seen": "2026-12-12T02:12:23Z",
-  "state": "missing",
+  "state": "dispatched",
+  "dispatched_at": "2026-12-12T03:52:21Z",
+  "missing": [],
+  "first_report_at": "2026-12-12T01:20:00Z",
+  "deadline": "2026-12-13T03:52:21Z",
+  "big": false,
+  "date": {
+   "result": "pass",
+   "at": "2026-12-12T03:52:21Z",
+   "what": "deadline 13 Dec 03:52Z (an update with no time: 24 h from the door, 24 h 00 min left)"
+  }
+ },
+ "2026-12-12-ff7-revelation-battle-for-the-planet-trailer": {
+  "sha": "4666626e4885e957ae4717b2346817129bcd5f31",
+  "first_seen": "2026-12-12T03:12:29Z",
+  "state": "failed",
+  "dispatched_at": "2026-12-12T03:12:29Z",
   "missing": [
-   "publer gate (build, server: repository logs and snapshot, 56 posts): 2026-12-12-warframe-tau-189k-steam-peak-denfaminico: the same game and topic is already published (logs, 2026-12-10T04:40:00Z); skip it, or declare \"update\": {\"new\": \"<what is new>\"}"
-  ]
+   "trailer news: the footage found is «1st_Trailer_16x9_Steam_Storefront_USA_ESRB-RP_v2», not the trailer the story is about (ff7). Trailer news shows that trailer: an official copy (publisher, Steam, press site, the platform store), or the story waits, or it is built as a full job (not a slip) on the official key art with motion"
+  ],
+  "first_report_at": "2026-12-12T02:24:00Z",
+  "deadline": "2026-12-13T02:24:00Z",
+  "big": true,
+  "date": {
+   "result": "pass",
+   "at": "2026-12-12T03:12:29Z",
+   "what": "deadline 13 Dec 02:24Z (24 h from the first report, 23 h 11 min left), Big"
+  }
  }
 }

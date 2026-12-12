@@ -4687,3 +4687,17 @@ them, and the schedule waited for the next tick's sweep. Now (switch ops/cadence
    at once took 1.21x and 1.32x their solo time, 4.8 of 16 GB); (3) the line reads render_slots at every pass, so the
    build station widens by itself. Risks noted: the line holds a render until a slot is free (no GitHub overflow while
    on), so a stalled runner holds the queue; slip.yml reads the slip from the desk again (unchanged).
+## Fill withdrawn, 12 Dec 2026
+The advisor's block "PICTURE: FILL THE SCREEN BY DEFAULT" (12 Dec, restoring the 7 Nov "fills 9:16" default) was a mistake
+and is withdrawn. The approved layout (1 Dec and 7 Dec 2026, "The Reel layout, locked") supersedes the 7 Nov default and
+every "fill, not band" or "full frame" line written before it: a full-screen cover, then the trailer at full width in its
+own 16:9 shape, uncropped, the headline above for the whole Reel and the story lines below on the designed band. A
+trailer is never cropped to fill 9:16 and never shown smaller than full width. Do not raise the fill default again.
+The fill work (branch fill-default) never reached main: no Reel was built or posted in it. Kept, because it does not
+change the look: the 4K to 1080p mezzanine on the approved layout (already on main since 4 Dec) and the 2x cap for stills
+and band pictures (reel.SHOW_MAX_ZOOM, assets station B7, on). [Fill withdrawn, 12 Dec 2026]
+Timeline: the order came 12 Dec morning; built on branch fill-default (filldefault.py, render_job fill_decide and
+band_test, fillcheck band_problem); replays 48918273029, 48920607985, 48925068814 showed fill adding 3 to 6 minutes a job
+on the GitHub runner (Mega Man 9:15 to 14:57, Ghost Haunting timed out), mostly the shot-by-shot crop read. Mohammad
+withdrew the order the same morning; the branch was left unmerged and the replay cancelled. ARK Dragontopia, held for
+fill, went out in its approved-layout v1 render at 08:15 Dubai.

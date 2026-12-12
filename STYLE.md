@@ -631,7 +631,7 @@ as any change to a rule (Mohammad, 13 Oct 2026, review priority 1).
 ## Full frame (adv-20261030-one-piece-fortnite-hold, 30 Oct 2026)
 - No blurred fill or pillarbox box for footage. A source that cannot fill 9:16 within the 2x cap takes the full-frame treatment: footage as large as the cap allows between designed bands in the template colour.
 - Main footage under 60% of the frame height, or over 5% blur, fails `fillcheck.py` in render_job.check (storybeat page exempt from the 60% part only).
-- Band layout only for a weak source (7 Nov 2026): a 16:9 source fills 9:16 cropped to the subject; a band after the headline fails unless `lowres_ok` names the sources tried (two or more, or "A, B: result"); the headline stays in the band; a credit line alone in a band is empty space.
+- (Superseded by the 1 and 7 Dec layout, 12 Dec 2026.) Band layout only for a weak source (7 Nov 2026): a 16:9 source fills 9:16 cropped to the subject; a band after the headline fails unless `lowres_ok` names the sources tried (two or more, or "A, B: result"); the headline stays in the band; a credit line alone in a band is empty space.
 - Trailer layout (Mohammad, 8 Nov 2026, corrected twice, from the next Reel): the normal Reel is the 16:9 trailer cropped to the subject, filling 9:16. The showcase layout (trailer at its own width in the middle; chip and headline in the top band for the whole Reel; story lines, key facts and credit as text in the bottom band; no empty band, no blur) only when the trailer itself is the news, or the source fails the quality gate enlarged (under 1080p, over the 2x cap, lowbit, blocky) and no better official copy exists (publisher's site and the game's other trailers checked). Low quality is the trigger, not aspect ratio. Not to repeat: the Fortnite Pirate Shop Reel of 8 Nov. Built into reel.py 9 Nov: `"layout": "showcase"` with `"showcase_reason"` naming the case (a bare true stops); the lines run back to back from frame 0, the strip becomes the key facts row, credits sit in the bottom band; fillcheck refuses an empty band whatever lowres_ok says, and reads the finished Reel (no run of empty rows over 160 px in the safe zone).
 - Headline in the safe band, never over a face or the shot's subject. Collaboration stories use the game's official trailer.
 
@@ -1142,7 +1142,7 @@ none refuses, holds or delays a Reel, and none adds a stop; the four hard stops 
    the autofocus detector; a shot that does not show it moves to a curated stretch tagged for it, then to a clean read
    stretch whose frame shows it. No match: the shot stands, unless it is a romance stretch, which moves to the nearest
    clean action shot.
-3. Fill, not band: a 16:9 source with 960 or more picture rows fills 9:16 at up to 2x and keeps the crop when the shot
+3. (Superseded by the 1 and 7 Dec layout, see "The 1 and 7 Dec layout stands", 12 Dec 2026.) Fill, not band: a 16:9 source with 960 or more picture rows fills 9:16 at up to 2x and keeps the crop when the shot
    scan stops at its cap or finds no clean stretch (`render_job.band_or_fill`); the band (showcase) layout is for a
    source that cannot fill. The GTA VI car-physics Reel of 27 Nov took the band wrongly.
 4. Fallback when no clean, matching shot exists: another shot of the same trailer, another official trailer of the
@@ -1776,3 +1776,12 @@ when they run moves. Every station works on its own queue (templates/line.py, sw
 default), assets and text fit side by side before the render, sound's plan before it, F2, F3 and qc inside it. The
 render skips a station the line stamped for that exact job version. Detail: CLAUDE.md and docs/history.md under the
 same heading.
+## The 1 and 7 Dec layout stands; "fill the screen" withdrawn (Mohammad, 12 Dec 2026)
+The advisor's block "PICTURE: FILL THE SCREEN BY DEFAULT" (12 Dec, restoring the 7 Nov "fills 9:16" default) was a mistake
+and is withdrawn. The approved layout (1 Dec and 7 Dec 2026, "The Reel layout, locked") supersedes the 7 Nov default and
+every "fill, not band" or "full frame" line written before it: a full-screen cover, then the trailer at full width in its
+own 16:9 shape, uncropped, the headline above for the whole Reel and the story lines below on the designed band. A
+trailer is never cropped to fill 9:16 and never shown smaller than full width. Do not raise the fill default again.
+The fill work (branch fill-default) never reached main: no Reel was built or posted in it. Kept, because it does not
+change the look: the 4K to 1080p mezzanine on the approved layout (already on main since 4 Dec) and the 2x cap for stills
+and band pictures (reel.SHOW_MAX_ZOOM, assets station B7, on). [Fill withdrawn, 12 Dec 2026]
