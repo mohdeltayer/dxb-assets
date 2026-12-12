@@ -3881,6 +3881,8 @@ def run(job, draft=False):
 if __name__ == '__main__':
     step, path = sys.argv[1], sys.argv[2]
     job = json.load(open(path))
+    reel.HEAD_NAMES = [n for n in [job.get('game'), job.get('game_short')] + list(job.get('game_aliases') or [])
+                       if isinstance(n, str) and n.strip()]   # every step: a cut header keeps the game (12 Dec 2026)
     try:                                        # the continuous line (12 Dec 2026, switch "line"): the stations the line
         import line as LN_                      # already did for exactly this job version are skipped, nothing twice
         _line_done = LN_.mark_loaded(job)
