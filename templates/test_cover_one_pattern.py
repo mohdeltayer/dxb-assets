@@ -62,15 +62,16 @@ class OffSwitch(unittest.TestCase):
         with Switch(False):
             self.assertIsNone(O.fallback_cover({'name': 'x'}, '/nonexistent', '/nonexistent.mp4'))
 
-    def test_off_rebuild_still_skips_its_own_art(self):
+    def test_rebuild_keeps_its_own_art_either_way(self):
         keep = (FP.recent_covers, FP.recent_covers_all, FP.dhash, O.steam_screens)
         O.steam_screens = lambda job, n=4: []
         FP.recent_covers = lambda g, d=14: [{'url': 'u1', 'name': 'job-a', 'at': '2026-12-11', 'kind_used': 'story image'}]
         FP.recent_covers_all = lambda d=1, skip_game=None: []
         FP.dhash = lambda p, size=8: None
         try:
-            with Switch(False):
-                self.assertEqual(O.fresh_only({'game': 'G', 'name': 'job-a'}, [('story image (official)', 'p', 'u1')]), [])
+            with Switch(False):              # main's rule since 13 Dec 2026 (cover crash fix): a rebuild keeps its own art
+                self.assertEqual(len(O.fresh_only({'game': 'G', 'name': 'job-a'}, [('story image (official)', 'p', 'u1')])), 1)
+                self.assertEqual(O.fresh_only({'game': 'G', 'name': 'job-b'}, [('story image (official)', 'p', 'u1')]), [])
             with Switch(True):               # a rebuild keeps its own art; another story's cover still counts
                 self.assertEqual(len(O.fresh_only({'game': 'G', 'name': 'job-a'}, [('story image (official)', 'p', 'u1')])), 1)
                 # round 2, 3c (13 Dec 2026): the repeat rule never bars a game's only official art

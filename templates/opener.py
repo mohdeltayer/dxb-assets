@@ -1204,7 +1204,7 @@ def cover_sources(job, upath, tmp):
         for u, f in person_page_photos(job, art_dir):   # official photo on its primary page before the game art
             add('person photo (primary page)', f, u)
         if out:
-            return fresh_only(job, out)
+            return with_screens(job, fresh_only(job, out))
     kind_ = art_subject(job)                    # the image comes from the thing the story is about (Mohammad, 7 Dec
     if kind_:                                   # 2026): a DLC, update, edition or event uses its own official art first
         for it in job.get('footage') or []:
@@ -1265,7 +1265,23 @@ def cover_sources(job, upath, tmp):
         add('key art (Steam hero)', FP.fetch(u, art_dir), u)
     if one_pattern():                           # rule 7 (12 Dec 2026): story art, then the wide key or hero art, then box
         out = sorted(out, key=lambda c: ladder_tier(c[0]))   # art (cropped into its artwork); the order inside a rung kept
+        return with_screens(job, fresh_only(job, out))
     return fresh_only(job, out)
+
+
+def with_screens(job, out):
+    """Round 2 (13 Dec 2026, 3b and 3c): after the art, the game's official Steam screenshots, so a cover whose art fails
+    (a cut logo, no subject the detectors find, a face under the hook) tries another official picture of the same game
+    before it falls back. Never ahead of the art; a screenshot already in the list is not added twice."""
+    have = {u for _, _, u in out if u}
+    try:
+        extra = [c for c in steam_screens(job) if c[2] not in have]
+    except Exception as e:                       # noqa: BLE001
+        print(f'opener: steam screenshots: {type(e).__name__}', flush=True)
+        extra = []
+    if extra:
+        print(f'opener: {len(extra)} official Steam screenshot(s) after the art', flush=True)
+    return list(out) + extra
 
 
 def is_people(job):
@@ -1367,7 +1383,7 @@ def fresh_only(job, out, days=14, bits=10):
     one, is left out; with every candidate used, [] (the cover then comes from a clean trailer frame)."""
     import framepick as FP
     used = FP.recent_covers(job.get('game'), days) if job.get('game') else []
-    if one_pattern() and used:                  # rule 1 (12 Dec 2026): a rebuild of the same story keeps its own art; only
+    if used:                                    # rule 1 (12 Dec 2026): a rebuild of the same story keeps its own art; only
         used = [u for u in used if not job.get('name') or u.get('name') != job.get('name')]   # other stories' covers count
     other = [] if job.get('cover_repeat_ok') else FP.recent_covers_all(1, skip_game=job.get('game'))
     if other:                                   # guard 3 (order 9 Dec 2026): never the same art on two covers within 24 hours,
@@ -2204,7 +2220,8 @@ def _build(job, upath, video, resolved=None):
                                'key art' if n >= 200 else 'passing frame' if v['ok'] else 'best frame (fails the rules)')
         if one:                                     # the one cover pattern's record (12 Dec 2026)
             rung = (ladder_tier(v.get('note', '')) if n >= 400 else 4 if n == 299 else 3)
-            job['cover_rung'] = f'{rung + 1}: {RUNG_NAMES[rung]}'
+            job['cover_rung'] = (f'{rung + 1}: {RUNG_NAMES[rung]}' if not str(v.get('note', '')).startswith('screenshot')
+                                 else '3: official screenshot')
             job['cover_art'] = (str(v.get('note') or '') + (f" {v['url']}" if v.get('url') else '') if n >= 400 else
                                 f'{os.path.basename(str(sh[0]))} at {float(sh[1] or 0):.2f} s' if n < 200 else
                                 str(v.get('note') or 'designed'))
