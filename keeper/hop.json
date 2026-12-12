@@ -1,0 +1,48 @@
+{
+ "generated_at": "2026-12-12T19:27:29Z",
+ "alarms": [
+  {
+   "key": "slip|2026-12-10-wow-forever-raid-harder-than-expected-pc-gamer",
+   "kind": "slip",
+   "line": "2026-12-10-wow-forever-raid-harder-than-expected-pc-gamer on the desk 2715 min, not built: dispatched, waiting for slip.yml",
+   "clears": "the writer fixes the slip and pushes it (the server picks it up), or adds \"dropped\": \"<reason>\""
+  },
+  {
+   "key": "slip|2026-12-11-hollow-knight-silksong-sea-of-sorrow-out-now-steam",
+   "kind": "slip",
+   "line": "2026-12-11-hollow-knight-silksong-sea-of-sorrow-out-now-steam on the desk 1455 min, not built: in the continuous line (newsroom/line/stories)",
+   "clears": "the writer fixes the slip and pushes it (the server picks it up), or adds \"dropped\": \"<reason>\""
+  },
+  {
+   "key": "slip|2026-12-12-ff7-revelation-battle-for-the-planet-trailer",
+   "kind": "slip",
+   "line": "2026-12-12-ff7-revelation-battle-for-the-planet-trailer on the desk 975 min, not built: trailer news: the footage found is «1st_Trailer_16x9_Steam_Storefront_USA_ESRB-RP_v2», not the trailer the story is about (ff7). Trailer news shows that trailer",
+   "clears": "the writer fixes the slip and pushes it (the server picks it up), or adds \"dropped\": \"<reason>\""
+  },
+  {
+   "key": "cover|mega-man-dual-override-release-date-dec-16-broadcast-capcom|2026-12-11T19:34Z",
+   "kind": "cover-fallback",
+   "line": "mega-man-dual-override-release-date-dec-16-broadcast-capcom (2026-12-11T19:34Z): cover from key art; why: frames:",
+   "clears": "look at the cover; the alarm drops after 24 hours"
+  },
+  {
+   "key": "cover|until-dawn-2-music-blanck-mass-ella-boh-playstation-blog|2026-12-12T09:12Z",
+   "kind": "cover-fallback",
+   "line": "until-dawn-2-music-blanck-mass-ella-boh-playstation-blog (2026-12-12T09:12Z): cover from key art; why: frames:",
+   "clears": "look at the cover; the alarm drops after 24 hours"
+  },
+  {
+   "key": "cover|witcher-4-lady-gaga-mocap-video-ign-me|2026-12-12T13:00Z",
+   "kind": "cover-fallback",
+   "line": "witcher-4-lady-gaga-mocap-video-ign-me (2026-12-12T13:00Z): cover from best frame; why: frames: face under our text; figure cut by the edge; figure under our text | key art: 4 found, none sharp with the hook off faces | logo: none found",
+   "clears": "look at the cover; the alarm drops after 24 hours"
+  },
+  {
+   "key": "serverpost|ready|marathon-march-2027-6v6-deathmatch-skill-trees-bungie",
+   "kind": "serverpost-ready",
+   "line": "schedule marathon-march-2027-6v6-deathmatch-skill-trees-bungie at Sat 12 Dec 23:15 Dubai through the Publer connector: instagram Sat 12 Dec 23:15 Dubai; x Sat 12 Dec 23:15 Dubai; threads Sat 12 Dec 23:15 Dubai (texts and labels in the story file; no director verdict 24 min after the render; the server checks passed; slot from the records (no Publer read on the server); check Publer first (scheduled and the last 48 hours published, publercheck.py), schedule through the Publer connector at the slot with the labels (each network at its time in \"networks\"; X and Threads with the story's reel_x and reel_threads when a quick post went out), then serverpost.py scheduled); first run publercheck.py gate <story> --stage schedule on a fresh read of the scheduled posts and 2 days of published ones: a stop or offer means it is already there",
+   "clears": "serverpost.py scheduled <story> --slot <ISO> after the submit reads complete"
+  }
+ ],
+ "raised": 0
+}
