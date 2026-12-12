@@ -15,7 +15,7 @@
    }
   ],
   "first_report": "PlayStation Blog, 11 Dec 2026, after the Until Dawn 2 Live showcase (digest 04:08Z, 12 Dec 2026)",
-  "first_report_at": "2026-12-12T04:08:00Z",
+  "first_report_at": "2026-12-11T00:00:00Z",
   "first_report_search": [
    "watch digest seq 1645 (04:52Z), official list",
    "PlayStation Blog, 11 Dec 2026"
@@ -76,13 +76,45 @@
    },
    "texts_sha": "081d20e026decb7c",
    "note": "model review not run: no ANTHROPIC_API_KEY on the server; the mechanical house pass only (Latin-first lines, digits, dashes, hashtags)"
-  }
+  },
+  "big": false,
+  "deadline": "2026-12-12T00:00:00Z",
+  "stations": {
+   "date": {
+    "result": "fallback",
+    "at": "2026-12-12T05:11:58Z",
+    "what": "old at the door: first report 11 Dec 00:00Z, 29 h before; deadline 12 Dec 00:00Z passed"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "fallback",
+    "at": "2026-12-12T05:11:58Z",
+    "what": "old at the door: first report 11 Dec 00:00Z, 29 h before; deadline 12 Dec 00:00Z passed",
+    "station": "date"
+   }
+  ]
  },
  "job": null,
- "done": {},
+ "done": {
+  "date": {
+   "result": "fallback",
+   "note": "first reported 2026-12-11T00:00:00Z, 29 h ago: older than 24 h with nothing new; drop it, or \"update\": {\"new\": \"<what is new since then>\"}",
+   "at": "2026-12-12T05:11:58Z",
+   "secs": 0.0
+  }
+ },
  "inflight": {},
  "work": {},
- "stopped": null,
+ "stopped": {
+  "station": "date",
+  "reason": "old",
+  "note": "first reported 2026-12-11T00:00:00Z, 29 h ago: older than 24 h with nothing new; drop it, or \"update\": {\"new\": \"<what is new since then>\"}",
+  "at": "2026-12-12T05:11:58Z"
+ },
  "finished_at": null,
- "first_report_at": "2026-12-12T04:08:00Z"
+ "first_report_at": "2026-12-11T00:00:00Z",
+ "deadline": "2026-12-12T00:00:00Z",
+ "big": false,
+ "outcome": "stopped: old"
 }
