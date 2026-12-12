@@ -1146,6 +1146,8 @@ def fresh_only(job, out, days=14, bits=10):
     one, is left out; with every candidate used, [] (the cover then comes from a clean trailer frame)."""
     import framepick as FP
     used = FP.recent_covers(job.get('game'), days) if job.get('game') else []
+    if used:                                    # a rebuild of the same story keeps its own art; only other stories' covers
+        used = [u for u in used if not job.get('name') or u.get('name') != job.get('name')]   # count (13 Dec 2026)
     other = [] if job.get('cover_repeat_ok') else FP.recent_covers_all(1, skip_game=job.get('game'))
     if other:                                   # guard 3 (order 9 Dec 2026): never the same art on two covers within 24 hours,
         def _taken(path, url):                  # whatever the game; with no other official art, reuse is allowed
