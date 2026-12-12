@@ -248,13 +248,13 @@
    "why": "another stretch of the same file: clean point at 34.53 s (opener 55.0 s was used by stranger-than-heaven-minami-trailer-jan-15-automaton at 55.0 s within 14 days)"
   }
  ],
- "job_to_pass_min": 14.1,
- "at": "2026-12-12T15:27:28Z",
+ "job_to_pass_min": 24.6,
+ "at": "2026-12-12T15:40:33Z",
  "findings": [],
  "notes": [
   "first frame: shot 0 stranger-than-heaven-special-show-dec-17-sega-stranger-than-heaven-teaser-trailer.mp4 starts at 0.0 s, the video at 3.02 s; its first 3.02 s are lost",
   "length 26.0 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
-  "render_job: audio split: applied; music_pct 94.6; leak_pct 0.1; cache {'hit': 0, 'miss': 9}; separate_secs 12.0; secs 16.8",
+  "render_job: audio split: applied; music_pct 94.6; leak_pct 0.1; cache {'hit': 9, 'miss': 0}; separate_secs 3.2; secs 5.2",
   "render_job: lifeless: {\"score\": 17.3, \"still_share\": 0.154, \"longest_still\": 1.1, \"cuts_per_10s\": 1.54, \"held_under_text\": 0.0, \"secs\": 25.9, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}",
   "estimate: headline: 3 lines: the live path sets three lines at 60 px (estimate)"
  ],
@@ -273,7 +273,7 @@
    }
   }
  ],
- "job_sha": "0db99bf5cb816f4c61a83fd810f1f9b1a6dbddba",
+ "job_sha": "3948a19b98ca3af9cbfa4e913a3d33f4891387e2",
  "dispatches": 2,
  "source_summary": {
   "min_height": 1080,
@@ -311,15 +311,14 @@
  "stations": {},
  "job_path": "jobs/done/game-pass-january-2027-six-games-pure-xbox.json",
  "stage_minutes": {
-  "queue": 0.03,
-  "setup": 0.18,
-  "fetch": 1.58,
-  "shots": 5.37,
-  "checks": 1.51,
-  "render": 3.7,
-  "after": 0.94,
-  "upload": 0.1,
-  "job": 13.12
+  "queue": 11.45,
+  "setup": 0.17,
+  "fetch": 0.86,
+  "shots": 5.36,
+  "checks": 1.48,
+  "render": 3.56,
+  "after": 0.98,
+  "job": 12.25
  },
  "job_after_autofix": {
   "name": "game-pass-january-2027-six-games-pure-xbox",
@@ -547,11 +546,11 @@
   "stations": {
    "text_fit": {
     "result": "pass",
-    "at": "2026-12-12T15:13:05Z"
+    "at": "2026-12-12T15:15:47Z"
    },
    "assets": {
     "result": "pass",
-    "at": "2026-12-12T15:13:05Z"
+    "at": "2026-12-12T15:15:47Z"
    },
    "sound": {
     "result": "pass",
@@ -578,6 +577,16 @@
     "result": "pass",
     "at": "2026-12-12T15:13:05Z",
     "station": "sound"
+   },
+   {
+    "result": "pass",
+    "at": "2026-12-12T15:15:47Z",
+    "station": "assets"
+   },
+   {
+    "result": "pass",
+    "at": "2026-12-12T15:15:47Z",
+    "station": "text_fit"
    }
   ],
   "max_zoom": 2.0,
@@ -588,7 +597,7 @@
     "sound",
     "text_fit"
    ],
-   "at": "2026-12-12T15:13:05Z"
+   "at": "2026-12-12T15:15:47Z"
   },
   "sound_station": [
    {
