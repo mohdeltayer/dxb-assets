@@ -4721,3 +4721,26 @@ Record at the order: 10 guide Reels in the 14 days to 12 Dec (Dubai days): 28 No
 spotlight: Saturday 19 Dec, 19:30 Dubai. Unchanged: the news gap and spacing rules, variety, the stations, official
 pictures only. [Arabic guide weekly, 12 Dec 2026]
 Why: on 10 to 12 Dec the guide went out five times in under 48 hours as the desks' gap filler (Production 1's own hourly and half-hourly runs among them). The 29 Nov count comes from the bank notes ("used 26 Nov and 29 Nov"), not a Publer read.
+
+## Same picture, 12 Dec 2026
+Case: until-dawn-2-music-blanck-mass-ella-boh-playstation-blog-reel-v1 (12 Dec 07:49Z) showed six stills that were all
+the same skull key art (with and without the logo, two crops, the red Digital Deluxe version, the Deluxe pack shot);
+"no image twice" compared files, so it passed them, and the body header was cut to «يؤلف Blanck Mass موسيقى».
+1. "No image twice" (assets station B3) compares what the picture shows: the same artwork in another crop, size, colour
+   grade or edition, or with and without a logo, is one picture (`templates/samepic.py`: a perceptual hash, then local
+   features with a geometric check; the model's look is a second opinion once its key is set).
+2. One distinct picture: it is shown once, held with gentle motion for its beat; the other beats take other official
+   material of the story, in order: an unused still of another artwork, the primary page's own images (B1, full size,
+   1000 px or more), the job's official video. Never versions of one picture to fill time.
+3. Nothing else official: the Reel is shorter (fewer beats, a line whose shots are gone leaves with them); under about
+   8 s of story the story goes out as a quick post, not a Reel (`station_assets.same_art`, MIN_REEL_S).
+4. The primary page is read for images first (B1); a story about people shows them (the people rule: official photo
+   with name and role, or the name and role on a plate).
+5. A header cut to two lines never drops the game's name (`reel.headline_cuts`, `reel.HEAD_NAMES` from the job's game
+   names): with no cut that keeps it, the header keeps every word. Text fit passed v1 because it reads the job's
+   two written lines; the cut is made later at render, when the real font finds the first line too wide at the
+   fixed 76 px.
+Replay: "Until Dawn 2 music v1" in ops/replay-set.json for assets and text_fit. Unchanged: official pictures only,
+the 2x cap, the 1 and 7 Dec layout, the four hard stops. [Same picture, 12 Dec 2026]
+
+Why: Mohammad's order of 12 Dec after the Until Dawn 2 music v1 Reel. Count at the order: since 1 Dec, the Reels whose still pictures could be read (4 with three or more stills on screen) had one with three or more stills of the same artwork (this one); v2 built from the PlayStation Blog article's own pictures.
