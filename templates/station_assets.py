@@ -649,6 +649,146 @@ def distinct_images(job, notes):
     return n
 
 
+MIN_REEL_S = 8.0          # under this much story the Reel gives way to the quick post (Mohammad, 12 Dec 2026)
+
+
+def _src(it):
+    """Where a still can be read before the fetch: its URL, else its repo path."""
+    u = it.get('url')
+    if isinstance(u, str) and u.startswith('http'):
+        return u
+    r = it.get('repo') or it.get('path')
+    if isinstance(r, str):
+        p = r if os.path.isabs(r) else os.path.join(ROOT, r)
+        return p if os.path.exists(p) else None
+    return None
+
+
+def _remap(job, keep):
+    """Shots kept by index; lines and credits follow; a line whose shots are all gone leaves with them."""
+    new = {old: i for i, old in enumerate(keep)}
+    job['shots'] = [job['shots'][i] for i in keep]
+    for key in ('lines', 'credits'):
+        out = []
+        for x in job.get(key) or []:
+            if not (isinstance(x, list) and len(x) > 1 and isinstance(x[0], int) and isinstance(x[1], int)):
+                out.append(x)
+                continue
+            ks = [new[i] for i in range(x[0], x[1] + 1) if i in new]
+            if not ks:
+                continue
+            out.append([ks[0], ks[-1]] + list(x[2:]))
+        if job.get(key) is not None:
+            job[key] = out
+
+
+def same_art(job, story, notes, fallback, net=True):
+    """B3 by what the picture shows (Mohammad, 12 Dec 2026): two stills of the same artwork (another crop, size, colour
+    grade or edition, with or without the logo; templates/samepic.py) are one picture. The first shot of an artwork
+    keeps it; a later shot of the same artwork takes, in order, an unused still of another artwork, an official image
+    of the story's primary page (B1) that shows another artwork, a stretch of the job's own official video; with none
+    the shot leaves and the Reel is shorter (a line whose shots are all gone leaves with them). Under MIN_REEL_S of
+    story the Reel gives way to the quick post. Returns the number of changes."""
+    shots = job.get('shots') or []
+    items = {it['file']: it for it in _foot(job) if _is_still(it)}
+    still_idx = [i for i, sh in enumerate(shots) if isinstance(sh, list) and sh and sh[0] in items]
+    if len(still_idx) < 2 and not any(f not in {shots[i][0] for i in still_idx} for f in items):
+        return 0
+    try:
+        import samepic as SP
+    except Exception as e:                          # noqa: BLE001
+        notes.append(f'same-artwork check not run: {type(e).__name__}')
+        return 0
+    files = list(items)
+    pics = {f: SP.Pic(_src(items[f])) if _src(items[f]) else None for f in files}
+    readable = [f for f in files if pics[f] is not None and pics[f].ok]
+    gs, _ = SP.groups([pics[f] for f in readable])
+    group = {}
+    for k, g in enumerate(gs):
+        for i in g:
+            group[readable[i]] = k
+    for f in files:                                 # unreadable stills stand alone, by file
+        group.setdefault(f, 'f:' + f)
+    used_groups, used_pics, n, drop = set(), [], 0, []
+    on_shot = {shots[i][0] for i in still_idx}
+    b1 = None
+    vids = [it['file'] for it in _foot(job) if _is_video(it)]
+    vid_k = 0
+
+    def new_art(pic):
+        return pic is not None and pic.ok and not any(SP.same(pic, u)[0] for u in used_pics)
+    for i in still_idx:
+        f = shots[i][0]
+        g = group[f]
+        if g not in used_groups:
+            used_groups.add(g)
+            if pics.get(f) is not None:
+                used_pics.append(pics[f])
+            continue
+        alt = next((s for s in files if group[s] not in used_groups and s not in on_shot), None)
+        if alt:
+            notes.append(f'{f} is the same artwork as an earlier still: the shot takes {alt}')
+            shots[i][0] = alt
+            on_shot.add(alt)
+            used_groups.add(group[alt])
+            if pics.get(alt) is not None:
+                used_pics.append(pics[alt])
+            n += 1
+            continue
+        if b1 is None:
+            b1 = primary_images(job, story, limit=14) if net else []
+        took = None
+        while b1:
+            u, page = b1.pop(0)
+            if re.search(r'[?&](?:fit|resize|w|width)=', u):
+                u = u.split('?')[0]                 # the full picture, not the page's thumbnail of it
+            if any(u == x.get('url') for x in _foot(job)):
+                continue
+            p = SP.Pic(u)
+            if p.ok and (max(p.size) < 1000 or min(p.size) < 500):
+                continue                            # an avatar, an icon or a thumbnail is not a picture of the story
+            if new_art(p):
+                took = (u, page, p)
+                break
+        if took:
+            u, page, p = took
+            name = f"{job.get('name') or 'story'}-b1-{len(used_pics)}.jpg"
+            job.setdefault('footage', []).append({'file': name, 'url': u, 'kind': 'still',
+                                                  'note': f'official image of the story\'s primary page {page} (B1)'})
+            notes.append(f'{f} is the same artwork as an earlier still: the shot takes the primary page image {u}')
+            shots[i][0] = name
+            used_pics.append(p)
+            n += 1
+            continue
+        if vids:
+            v = vids[vid_k % len(vids)]
+            start = 2.0 + 4.0 * (vid_k // len(vids))
+            vid_k += 1
+            notes.append(f'{f} is the same artwork as an earlier still: the shot takes the official video {v} at {start:.0f} s')
+            shots[i] = [v, start] + list(shots[i][2:3]) + [[[0.0, 0.5]]]
+            n += 1
+            continue
+        drop.append(i)
+    if drop:
+        keep = [i for i in range(len(shots)) if i not in drop]
+        before = len(job.get('lines') or [])
+        _remap(job, keep)
+        lost = before - len(job.get('lines') or [])
+        notes.append(f'{len(drop)} shot(s) of an artwork already shown left out (no other official picture or video)'
+                     + (f'; {lost} line(s) went with them' if lost else '') + ': the Reel is shorter')
+        n += len(drop)
+    secs = sum(float(sh[2]) for sh in job.get('shots') or [] if isinstance(sh, list) and len(sh) > 2
+               and isinstance(sh[2], (int, float)))
+    if drop and secs < MIN_REEL_S:
+        job['quick_only'] = True
+        job['quick_only_reason'] = (f'one distinct official picture and nothing else official: {secs:.1f} s of story, '
+                                    f'under {MIN_REEL_S:.0f} s; the story goes out as a quick post, not a Reel')
+        fallback.append(job['quick_only_reason'])
+    job['distinct_pictures'] = len(used_pics) + len({group[sh[0]] for sh in job.get('shots') or []
+                                                     if isinstance(sh, list) and sh and str(group.get(sh[0], '')).startswith('f:')})
+    return n
+
+
 # ------------------------------------------------------------------------------------------------------- B7
 def scale_plan(job, sizes):
     """B7 on known source sizes {file: (width, height, rows)}: (body scales after the cap, fixes). The band layout's
@@ -719,6 +859,11 @@ def run(job, story=None, net=True, warn=None):
             job['cover_base_art_note'] = 'no official picture of the news itself found: base game footage, credited'
             fallback.append('no official picture of ' + ', '.join(subjects(job, story)) + ': base game footage credited (ladder)')
     distinct_images(job, notes)
+    if not job.get('quick_only'):
+        try:
+            same_art(job, story, notes, fallback, net=net)
+        except Exception as e:                      # noqa: BLE001
+            notes.append(f'same-artwork check failed: {type(e).__name__}: {e}'[:160])
     job['max_zoom'] = MAX_FILL                      # B7: reel and opener cap the picture at 2x (render_job reads it)
     if not _foot(job) and not job.get('quick_only'):
         fallback.append('no footage or stills: key art, then the logo cover (ladder)')
@@ -835,6 +980,12 @@ def _named_expect(case, before, after, notes, rec):
                         or re.search(re.escape(g.replace(' Remake', '')), txt, re.I)):
                     bad.append((si, g))
         return not bad, f'beats whose picture is another game: {bad}'
+    if c.startswith('Until Dawn 2 music'):          # 12 Dec 2026: six versions of one key art
+        stills = [sh[0] for sh in after.get('shots') or [] if isinstance(sh, list) and sh
+                  and str(sh[0]).lower().endswith(STILL)]
+        d = after.get('distinct_pictures')
+        ok = bool(stills) and d == len(stills)
+        return ok, f'{len(stills)} still shots, {d} distinct artworks (v1: 6 shots, 1 artwork)'
     if c.startswith('KOTOR'):
         cap = max([v for v in after.get('_replay_scales', {}).values() if v] or [0])
         was = max([v for v in before.values() if v] or [0])
