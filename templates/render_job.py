@@ -1429,6 +1429,10 @@ def games_named(job):
         clause = re.split(r'[،,.؛:]', sp[:m.start()])[-1]   # characters, not games (9 Dec 2026: «شخصيات مثل SpongeBob
         if re.search(r'(شخصي|بطل|البطلة|الممثل|المغني|الفريق)', clause):   # و Garfield» pulled in a Garfield Kart trailer)
             continue
+        if re.search(r'(?:^|\s)(?:[وب]?(?:ال)?(?:وضع|أوضاع|طور|أطوار|نظام|ميزة|خاصية|خريطة|خرائط|ساحة|ساحات|مهمة|مهمات|'
+                     r'تحديث|حزمة|توسعة|موسم|سلاح|فئة|حدث|فعالية)|[بل]?كل)(?:\s+\S+){0,2}\s*$', clause):
+            continue                            # a mode, map or feature of the story's game, not another game (12 Dec 2026:
+                                                # «وضع المشاهدة Theater» pulled in Step Theater, «طور Deathmatch» another game)
         near = clause[-40:] + ' ' + re.split(r'[،,.؛]', sp[m.end():])[0][:60]   # 10 Dec 2026: «فوز Orion بمسابقة»
         if re.search(r'(شخصي|بطل|حامٍ|حام |اللاعب|لاعب |فوز|ينضم|سينضم|انضم|المخرج|المدير|يُدعى|يدعى)', near):
             continue                            # and «سينضم فيه Dracula إلى الشخصيات» pulled in two other games' trailers
