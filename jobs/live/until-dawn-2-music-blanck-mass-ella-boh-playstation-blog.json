@@ -12,52 +12,78 @@
  "split_fallback": "ladder",
  "footage": [
   {
-   "file": "until-dawn-2-music-blanck-mass-ella-boh-playstation-blog-ps-1.mp4",
-   "url": "https://gmedia.playstation.com/is/content/SIEPDC/global_pdc/en/games/pdps/u/un/until-dawn-2/hero/Until-Dawn-2-video-hero-desktop-01-04sep26.mp4"
+   "file": "ud2-still-0.jpg",
+   "url": "https://image.api.playstation.com/vulcan/ap/rnd/202608/2808/11724ec4ada8ca3839a90c66372f9c2f5e97499f0cfbc231.jpg",
+   "kind": "still",
+   "game": "Until Dawn 2"
+  },
+  {
+   "file": "ud2-still-1.jpg",
+   "url": "https://image.api.playstation.com/vulcan/ap/rnd/202608/2808/13775ce3240f462359faf5f6bc4da4feae40cce33a19550d.jpg",
+   "kind": "still",
+   "game": "Until Dawn 2"
+  },
+  {
+   "file": "ud2-still-2.jpg",
+   "url": "https://image.api.playstation.com/vulcan/ap/rnd/202608/2808/70820dbf07d00a2d3a4e2299c3eafb9b0f6516e8ccf4561b.jpg",
+   "kind": "still",
+   "game": "Until Dawn 2"
+  },
+  {
+   "file": "ud2-still-3.jpg",
+   "url": "https://image.api.playstation.com/vulcan/ap/rnd/202608/2808/95e963538eda69f0b1581018de22e849a43ad7c4b5991397.jpg",
+   "kind": "still",
+   "game": "Until Dawn 2"
+  },
+  {
+   "file": "ud2-still-4.jpg",
+   "url": "https://image.api.playstation.com/vulcan/ap/rnd/202608/2808/aa3ee4d61823a1a923107ae10d048778340a9334300c5efd.jpg",
+   "kind": "still",
+   "game": "Until Dawn 2"
+  },
+  {
+   "file": "ud2-still-5.jpg",
+   "url": "https://image.api.playstation.com/vulcan/ap/rnd/202608/2808/c1e74a1c64742ebe1c11b8d29848b53dea394c0ff7ca3f4e.jpg",
+   "kind": "still",
+   "game": "Until Dawn 2"
   }
  ],
  "shots": [
   [
-   "until-dawn-2-music-blanck-mass-ella-boh-playstation-blog-ps-1.mp4",
-   0.0,
+   "ud2-still-0.jpg",
+   0,
    3.8,
-   null
+   0.5
   ],
   [
-   "until-dawn-2-music-blanck-mass-ella-boh-playstation-blog-ps-1.mp4",
-   0.0,
-   2.53,
-   null
+   "ud2-still-1.jpg",
+   0,
+   3.8,
+   0.5
   ],
   [
-   "until-dawn-2-music-blanck-mass-ella-boh-playstation-blog-ps-1.mp4",
-   0.0,
-   2.53,
-   null
+   "ud2-still-2.jpg",
+   0,
+   3.8,
+   0.5
   ],
   [
-   "until-dawn-2-music-blanck-mass-ella-boh-playstation-blog-ps-1.mp4",
-   0.0,
-   2.42,
-   null
+   "ud2-still-3.jpg",
+   0,
+   3.8,
+   0.5
   ],
   [
-   "until-dawn-2-music-blanck-mass-ella-boh-playstation-blog-ps-1.mp4",
-   0.0,
-   2.42,
-   null
+   "ud2-still-4.jpg",
+   0,
+   3.8,
+   0.5
   ],
   [
-   "until-dawn-2-music-blanck-mass-ella-boh-playstation-blog-ps-1.mp4",
-   0.0,
-   2.53,
-   null
-  ],
-  [
-   "until-dawn-2-music-blanck-mass-ella-boh-playstation-blog-ps-1.mp4",
-   0.0,
-   2.53,
-   null
+   "ud2-still-5.jpg",
+   0,
+   3.8,
+   0.5
   ]
  ],
  "lines": [
@@ -130,10 +156,7 @@
  "template": "trailer",
  "skin": "house",
  "cut": false,
- "track": [
-  "until-dawn-2-music-blanck-mass-ella-boh-playstation-blog-ps-1.mp4",
-  0.0
- ],
+ "track": "bed",
  "track_from_first_shot": true,
  "angle": {
   "why_now": "PlayStation Blog post at 20:08 PT on 11 Dec (04:08Z on 12 Dec), after the Until Dawn 2 Live showcase.",
@@ -220,13 +243,9 @@
    "what": ""
   }
  ],
- "shots_auto": [
-  0,
-  1,
-  2,
-  3,
-  4,
-  5,
-  6
- ]
+ "bed_reason": "render 1: the only official video (the PlayStation page hero loop) has no audio and no clean stretch; official stills from the PlayStation game page",
+ "rerender": {
+  "reason": "render 1 failed (audio filter, no clean stretch)",
+  "note": "second attempt steps down to official stills and our bed (10 Dec limits)"
+ }
 }
