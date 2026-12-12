@@ -1575,6 +1575,8 @@ def _station_b_caps(job):
     """The assets station's caps the render applies (B7 2x cap, kept art of another game skipped)."""
     if job.get('max_zoom'):
         reel.SHOW_MAX_ZOOM = float(job['max_zoom'])
+    reel.HEAD_NAMES = [n for n in [job.get('game'), job.get('game_short')] + list(job.get('game_aliases') or [])
+                       if isinstance(n, str) and n.strip()]   # the game only (12 Dec 2026)
     if job.get('art_skip'):
         import framepick as FP_
         FP_.SKIP.update(job['art_skip'])

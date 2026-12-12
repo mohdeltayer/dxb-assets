@@ -196,10 +196,20 @@ def grid_corner_clear(im, what='head'):
 CUT_TAIL = {'و', 'في', 'على', 'عبر', 'من', 'مع', 'إلى', 'الى', 'بلا', 'عن', 'بعد', 'قبل', 'حتى', 'منذ', 'ل', 'أو', 'ثم'}
 
 
-def headline_cuts(h):
+def headline_cuts(h, names=None):
     """Shorter forms of a headline, longest first (order 9 Dec 2026, guard 4: cut words rather than shrink): the
     platform and source words dropped, then words dropped from the end down to a word that can close a headline (never
-    a connector or preposition), never below four words. The game name is kept by the caller's text rules."""
+    a connector or preposition), never below four words. A cut never drops the game's name (Mohammad, 12 Dec 2026,
+    Until Dawn 2: «يؤلف Blanck Mass موسيقى» lost «لعبة Until Dawn 2»): with `names` (HEAD_NAMES when None), every form
+    offered still carries one of them; none left, nothing is offered and the header keeps every word."""
+    names = HEAD_NAMES if names is None else names
+    def keeps(t):
+        if not names:
+            return True
+        low = t.lower()
+        return any(str(n).lower() in low for n in names if str(n).strip())
+    if names and not keeps(' '.join(str(h).split())):
+        names = []                             # a header that never named the game is judged as before
     import textrules as TR
     out, flat = [], ' '.join(str(h).split())
     for rx in (TR.SOURCE_RE,):                 # a trailing «بحسب ...» first (the platform regex can orphan a Latin word)
@@ -218,7 +228,7 @@ def headline_cuts(h):
             continue                           # never an Arabic word left without the name it governs (9 Dec 2026,
                                                # Injustice 3: «قبل حفل The Game Awards» cut to «قبل حفل»)
         out.append(' '.join(ws[:k]).rstrip(' ،,'))
-    return out
+    return [t for t in out if keeps(t)]
 
 
 def head_layer(headline, label, path, source, date, country=None, hs=HEAD_SIZE, hst=None,
@@ -854,6 +864,7 @@ SHOWCASE = None                          # the picture box (x, y, w, h) while re
 SHOW_LINE = (56, 72)                     # story line size and step in the bottom band; locked (Mohammad, 4 Dec 2026)
 SHOW_HEAD = 76                           # the header above the trailer in the new layout; locked (4 Dec 2026)
 FIXED_TYPE = False                       # set by reel() for the new layout: the header never shrinks to fit
+HEAD_NAMES = []                          # the story's game names (render_job): a cut header keeps one (12 Dec 2026)
 HEAD_TWO = False                         # set by reel() for the hero layout: the header is cut to two lines (5 Dec 2026)
 PLATFORMS = []                           # chip labels for the first seconds (render_job sets them from the job, 4 Dec 2026)
 PLAT_SECS = 4.0                          # how long the platform chips stay in the body

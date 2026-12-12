@@ -1086,6 +1086,14 @@ def replay_case(case, job, story):
         return {'result': rec['result'], 'what': rec['what'] + (f' | left: {bad}' if bad else '') +
                 (f' | missing: {miss}' if miss else ''), 'expect_met': met, 'applies': True, 'drops': False,
                 'lines': [t for t, _ in _job_lines(j)]}
+    if str(case.get('case', '')).startswith('Until Dawn 2 music'):   # 12 Dec 2026: the body header lost the game
+        import reel as RL                       # the cut is made at render with the real font (reel.headline_cuts):
+        names = [n for n in [(job or {}).get('game'), (job or {}).get('game_short')]
+                 + list((job or {}).get('game_aliases') or []) if n]
+        cuts = RL.headline_cuts((job or {}).get('headline') or '', names)
+        bad = [c for c in cuts if not any(n.lower() in c.lower() for n in names)]
+        return {'result': 'fixed', 'applies': True, 'drops': False, 'expect_met': not bad,
+                'what': f'header cuts offered {len(cuts)}, without the game {len(bad)} (v1 cut: «يؤلف Blanck Mass موسيقى»)'}
     j = copy.deepcopy(job or {})
     if case.get('input'):
         j = copy.deepcopy(case['input'])
