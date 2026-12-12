@@ -3814,8 +3814,10 @@ def run(job, draft=False):
         OP.cover_hook(job)                      # never guarded: a cover hook cut or unfitting stops the Reel (5 Dec 2026)
         before_ = _probe_dur(video)
         note = SG_.guarded('opener', OP.build, job, C.U, video, shot_list)
-        if note is None and OP.one_pattern():   # rule 1 (Mohammad, 12 Dec 2026): never the body as the first frame
-            note = SG_.guarded('opener fallback', OP.fallback_cover, job, C.U, video)
+        if not note and _probe_dur(video) - before_ < 0.5:   # a Reel never goes out without a cover (Mohammad, 13 Dec
+            note = SG_.guarded('opener', OP.safe_cover, job, C.U, video)   # 2026): the story's own picture on our ground
+        if note is None and OP.one_pattern():   # rule 1 (Mohammad, 12 Dec 2026): never the body as the first frame; the
+            note = SG_.guarded('opener fallback', OP.fallback_cover, job, C.U, video)   # name only with no picture at all
         added_ = round(max(0.0, _probe_dur(video) - before_), 3)
         if job.get('voice_open') and isinstance(job['voice_open'], dict) and added_ > 0.05:
             job['voice_open']['offset'] = round(float(job['voice_open'].get('offset', 0.0)) + added_, 3)   # the cover sits

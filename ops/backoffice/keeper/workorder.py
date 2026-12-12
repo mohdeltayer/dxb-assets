@@ -297,6 +297,20 @@ def tpl_of(p):
     return None
 
 
+GUIDE_DAYS = 7               # «دليل اللاعب العربي» is a weekly spotlight, never a gap filler (Mohammad, 12 Dec 2026)
+
+
+def is_guide(p):
+    """An Arabic player's guide piece (evergreen guide on a game's Arabic support), by its story label or text."""
+    for l in p.get('labels', ()):
+        l = l.lower()
+        if l.startswith('story:') and 'arabic' in l and 'kind:evergreen' in {x.lower() for x in p.get('labels', ())}:
+            return True
+        if l in ('guide:arabic', 'kind:guide'):
+            return True
+    return 'دليل اللاعب العربي' in str(p.get('text') or '')
+
+
 def kind_of(p):
     for l in p.get('labels', ()):
         if l.lower().startswith('kind:'):
@@ -359,6 +373,11 @@ def problems_for(p, before, F):
             n = sum(1 for q in seq if tpl_of(q) == tpl and q['at'].astimezone(DUBAI).date() == day)
             if n >= F.DAY_MAX:
                 out.append('%s %d times on Dubai day %s (at most %d)' % (tpl, n + 1, day, F.DAY_MAX))
+    if is_guide(p):
+        last_g = [q for q in before if is_guide(q)]
+        if last_g and (p['at'] - last_g[-1]['at']) < dt.timedelta(days=GUIDE_DAYS):
+            out.append('Arabic player\'s guide %.1f days after the last one (once a week at most, never a gap filler)'
+                       % ((p['at'] - last_g[-1]['at']).total_seconds() / 86400))
     if kind == 'evergreen':
         if before and kind_of(before[-1]) == 'evergreen':
             out.append('two evergreen posts in a row')
