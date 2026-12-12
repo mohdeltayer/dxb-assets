@@ -57,14 +57,21 @@
  "made_by": "p2",
  "stations": {
   "text_fit": {
-   "result": "fixed",
-   "at": "2026-12-12T20:10:37Z",
-   "what": "lines 1-6: re-broken at whole clauses; lines 1-6: a long clause re-broken at a phrase boundary; lines 1-6: reading time: two whole clauses share one line; lines 1-6: reading time: a line is still short of its shots; the render lengthens the"
+   "result": "pass",
+   "at": "2026-12-12T20:11:19Z"
   },
   "date": {
    "result": "pass",
    "at": "2026-12-12T20:09:39Z",
    "what": "deadline 13 Dec 20:09Z (an update with no time: 24 h from the door, 24 h 00 min left)"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-12T20:11:19Z"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-12T20:11:19Z"
   }
  },
  "stations_log": [
@@ -79,6 +86,21 @@
    "at": "2026-12-12T20:09:39Z",
    "what": "deadline 13 Dec 20:09Z (an update with no time: 24 h from the door, 24 h 00 min left)",
    "station": "date"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-12T20:11:19Z",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-12T20:11:19Z",
+   "station": "assets"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-12T20:11:19Z",
+   "station": "sound"
   }
  ],
  "first_report_at": "2026-12-12T19:00:00Z",
