@@ -57,12 +57,20 @@
  "stations": {
   "text_fit": {
    "result": "pass",
-   "at": "2026-12-12T18:12:12Z"
+   "at": "2026-12-12T18:12:59Z"
   },
   "date": {
    "result": "pass",
    "at": "2026-12-12T18:11:35Z",
    "what": "deadline 13 Dec 18:11Z (an update with no time: 24 h from the door, 24 h 00 min left)"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-12T18:12:59Z"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-12T18:12:59Z"
   }
  },
  "stations_log": [
@@ -76,6 +84,21 @@
    "at": "2026-12-12T18:11:35Z",
    "what": "deadline 13 Dec 18:11Z (an update with no time: 24 h from the door, 24 h 00 min left)",
    "station": "date"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-12T18:12:59Z",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-12T18:12:59Z",
+   "station": "assets"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-12T18:12:59Z",
+   "station": "sound"
   }
  ],
  "first_report_at": "2026-12-12T12:00:00Z",
