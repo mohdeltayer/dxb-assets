@@ -73,7 +73,10 @@ def text(job, font=True):
             _note('person', 'person', c, before, json.dumps(job.get('person'), ensure_ascii=False))
     try:                                           # station C, text fit (Weekend rollout Block 1, 11 Dec 2026): off
         import textfit as TF                       # in ops/cadence.json "stations" until its replay passes; on, it
-        if TF.enabled():                           # fits the lines, hook and credits first and marks them fitted
+        import line as LN_                         # the continuous line fitted this job version already: not twice
+        if TF.enabled() and LN_.skip('text_fit'):
+            print('render_job: text fit station: done by the line for this job version, not run again', flush=True)
+        elif TF.enabled():                         # fits the lines, hook and credits first and marks them fitted
             rec = TF.fit_job(job)
             print(f"render_job: text fit station: {rec['result']}{': ' + rec['what'] if rec.get('what') else ''}", flush=True)
             if rec['result'] != 'pass':

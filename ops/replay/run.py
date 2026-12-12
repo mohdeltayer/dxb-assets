@@ -1,6 +1,7 @@
 """Replay one station on the replay set (Mohammad, 11 Dec 2026, Weekend rollout Block 1: replay before live).
 
   python3 ops/replay/run.py <station> [--group named|stopped_10dec|published_60|fixture|all] [--out <file>]
+  python3 ops/replay/run.py line [--n 20]      (the continuous line: ops/replay/line.py)
 
 A station with its own fixture (FIXTURES, e.g. ops/replay/textfit-fixture.json for text_fit) also runs it as the
 group "fixture"; a named case the set marks missing is then covered by that fixture (the named case reports it).
@@ -131,6 +132,11 @@ def summarise(report):
 
 
 def main(argv):
+    if argv[:1] == ['line']:                   # the continuous line (12 Dec 2026): its own replay, ops/replay/line.py
+        spec = importlib.util.spec_from_file_location('line_replay', os.path.join(ROOT, 'ops', 'replay', 'line.py'))
+        m = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(m)
+        return m.main(argv[1:])
     if not argv or argv[0] not in MODULES:
         print(__doc__)
         return 2

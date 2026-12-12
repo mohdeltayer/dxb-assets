@@ -1103,3 +1103,27 @@ exempt from F1 and F2. F5: the label is the render's (qc.json "sound", the log's
 qc.json without a sound reads the render-times entry before the old default. The keeper's bed alarm counts bed-auto as
 our bed and leaves out numbers Reels on our bed by F1. Every step is stamped in job["stations"]["sound"]. Replay:
 `python3 ops/replay/run.py sound` (fixture ops/replay/sound-fixture.json).
+
+## The continuous line (Mohammad, 12 Dec 2026, order "Stations: work as a continuous line", part 1)
+Every station is a worker with its own queue (`templates/line.py`). It takes the next story (nearest deadline first, Big
+before Small, `station_date.order_key`), does its check and fix inside its budget (`stations.budgeted`; out of time: its
+fallback, and it hands on), writes its record and puts the story in the next queue, then takes its next story at once,
+never waiting for the stations after it. Order: date, duplicate, the slip build (slip.yml, under "template"), assets and
+text fit side by side on their own copies of the job (joined by keys; a key both changed: text fit runs again on the
+assets result, said in its note; both records kept), sound (F4, F1 before the render), build, schedule. F2, F3 and qc
+need the encoded sound, so they stay inside the render: the build station is render-live, one job per free render slot
+(server-lanes.json render_slots, never overflowed by the line), its result read from the render's commit (jobs/done and
+qc.json). Schedule is `serverpost.sweep(only=...)` for that story (Director wait and slot rules unchanged); the tick's
+general sweep leaves line stories to it. Hand-over by the story's record, newsroom/line/stories/<id>.json: a restart
+rebuilds every queue from the records (each story at the station it reached; a render in flight is polled again, never
+started twice). State for the dashboard: newsroom/line/state.json. The render skips the stations the line stamped for
+exactly that job version (job "line": {"hash", "done"}; `line.mark_loaded`, `line.skip`; its own text step carries
+the stamp forward); an edited job has another hash and every station runs in the render as before. Driver: line.yml on
+every keeper tick, 9 minutes a pass, GitHub-hosted (a dxb-render job would hold a render runner); it captures slips
+every 2 minutes (slipwatch with the line on enters them, server-post's slip step stands down) and syncs records to main
+every 45 s. Switch: ops/cadence.json "line" (false); off, slipwatch, slip.yml and server-post work exactly as before.
+Unchanged: every station's own rule and switch, the four hard stops, no YouTube downloads, nothing waits for Mohammad.
+Replay (`python3 ops/replay/run.py line`, ops/replay/results/line.json): the last 20 rendered stories, same result 20 of
+20; first station to scheduled, sum 5497 min old against 753 min modelled on the line (919 with every pre-render
+station at its full budget), median 55.0 against 35.8; without the two stories scheduled by hand a day later, 1489
+against 660. Wider render: a second render slot is a second runner instance (docs/history.md, same heading).

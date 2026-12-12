@@ -105,7 +105,8 @@ def writer_problems(slip, now):
     """The slip check without the network, after the server's own fills: what only the writer can fix."""
     import slip as S
     slip, _ = S.fill_age(slip)
-    slip = date_door(slip, now)                       # station E at the door (behind "stations": {"date"})
+    if not _line_on():                                # with the continuous line on, its date worker does this (12 Dec)
+        slip = date_door(slip, now)                   # station E at the door (behind "stations": {"date"})
     slip, _ = S.server_grammar(slip)                  # the server runs the grammar stage when the slip has none (9 Dec 2026)
     slip, _ = S.grammar_fix(slip)
     slip, _ = S.autofix(slip)
@@ -144,6 +145,16 @@ def server_posts(now):
     if not ctx:
         raise RuntimeError(why)
     return SP.publer_posts(key, ctx[0], now)
+
+
+def _line_on():
+    """The continuous line (Mohammad, 12 Dec 2026; ops/cadence.json "line"): slips enter the line after the writer's
+    checks; its date and duplicate workers take them from there, so slipwatch neither gates nor dispatches."""
+    try:
+        import line as LN_
+        return LN_.enabled()
+    except Exception:                                 # noqa: BLE001
+        return False
 
 
 def _date_on():
@@ -229,7 +240,7 @@ def run(dry=False, now=None):
             e['missing'] = res.get('problems') or []
             state[sid] = e
             continue
-        if e.get('state') in ('dispatched', 'failed') and e.get('dispatched_at'):
+        if e.get('state') in ('dispatched', 'failed', 'line') and e.get('dispatched_at'):
             state[sid] = e                            # waiting for slip.yml's result, or failed there: the writer edits
             continue
         try:
@@ -257,6 +268,14 @@ def run(dry=False, now=None):
         if hard:
             e.update(state='missing', missing=hard[:4])
             state[sid] = e
+            continue
+        if _line_on():                                # the continuous line: the story enters at its date station
+            import line as LN_
+            LN_.enter(LN_.Store(), sid, slip=slip, at=_iso(now))
+            e.update(state='line', entered_at=_iso(now), dispatched_at=_iso(now), missing=[])
+            state[sid] = e
+            ready.append(sid)
+            print(f'slipwatch: line {sid}')
             continue
         if posts is None and posts_err is None:
             try:
@@ -293,7 +312,7 @@ def run(dry=False, now=None):
         ready.append(sid)
         if not _date_on():
             print(f'slipwatch: dispatch {sid}')
-    if _date_on():                                    # E2: nearest deadline first, Big before Small
+    if _date_on() and not _line_on():                 # E2: nearest deadline first, Big before Small
         import station_date as SD_
         ready = [x['id'] for x in SD_.order([dict(state.get(r) or {}, id=r) for r in ready])]
         for sid in ready:
@@ -325,7 +344,7 @@ def stuck(state=None, now=None, minutes=STUCK_MIN):
         if age > minutes:
             what = '; '.join(str(x)[:160] for x in e.get('missing') or []) or {
                 'dispatched': 'dispatched, waiting for slip.yml', 'new': 'not handled yet',
-                'failed': 'slip.yml failed'}.get(e.get('state'), e.get('state') or '?')
+                'failed': 'slip.yml failed', 'line': 'in the continuous line (newsroom/line/stories)'}.get(e.get('state'), e.get('state') or '?')
             out.append((sid, age, what))
     return out
 

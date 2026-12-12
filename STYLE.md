@@ -1769,3 +1769,10 @@ exempt from F1 and F2. F5: the label is the render's (qc.json "sound", the log's
 qc.json without a sound reads the render-times entry before the old default. The keeper's bed alarm counts bed-auto as
 our bed and leaves out numbers Reels on our bed by F1. Every step is stamped in job["stations"]["sound"]. Replay:
 `python3 ops/replay/run.py sound` (fixture ops/replay/sound-fixture.json).
+
+## The continuous line (Mohammad, 12 Dec 2026)
+Nothing a viewer sees changes: the stations run the same rules in the same results (replay 20 of 20 identical); only
+when they run moves. Every station works on its own queue (templates/line.py, switch ops/cadence.json "line", off by
+default), assets and text fit side by side before the render, sound's plan before it, F2, F3 and qc inside it. The
+render skips a station the line stamped for that exact job version. Detail: CLAUDE.md and docs/history.md under the
+same heading.

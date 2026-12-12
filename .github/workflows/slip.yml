@@ -172,6 +172,11 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           job="${{ steps.build.outputs.job }}"
+          # the continuous line (12 Dec 2026, ops/cadence.json "line"): its build station starts the render once the
+          # assets, text fit and sound stations have worked on the job, one job per free render slot
+          if [ "$LANE" = "live" ] && python3 -c "import json,sys; sys.exit(0 if json.load(open('ops/cadence.json')).get('line') is True else 1)" 2>/dev/null; then
+            echo "line on: the render is started by the line's build station" | tee -a "$GITHUB_STEP_SUMMARY"; exit 0
+          fi
           if [ "$LANE" = "test" ]; then
             gh workflow run render.yml --repo "$GITHUB_REPOSITORY" --ref main -f job="$job"
           else

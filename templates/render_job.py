@@ -1523,6 +1523,10 @@ def station_b(job):
     import stations as ST_
     if not ST_.enabled('assets'):
         return
+    if _line_skip('assets'):                    # the line's assets station did it for this job version (12 Dec 2026)
+        print('render_job: assets station: done by the line for this job version, not run again', flush=True)
+        _station_b_caps(job)
+        return
     import softgate as SG_
     import station_assets as SA_
     story = {}
@@ -1556,6 +1560,19 @@ def station_b(job):
             ST_.stamp(job, 'assets', 'fallback', f'station error {type(e).__name__}: the job as it came')
         except Exception:                       # noqa: BLE001
             pass
+    _station_b_caps(job)
+
+
+def _line_skip(station):
+    try:
+        import line as LN_
+        return LN_.skip(station)
+    except Exception:                           # noqa: BLE001
+        return False
+
+
+def _station_b_caps(job):
+    """The assets station's caps the render applies (B7 2x cap, kept art of another game skipped)."""
     if job.get('max_zoom'):
         reel.SHOW_MAX_ZOOM = float(job['max_zoom'])
     if job.get('art_skip'):
@@ -3188,6 +3205,8 @@ def sound_station(job, step, video=None):
     log = lambda m: print(m, flush=True)
     try:
         if step == 'plan':
+            if _line_skip('sound'):             # the line's sound station planned this job version (12 Dec 2026)
+                return None
             return SS_.plan(job, log=log)
         if step == 'loudness' and video:
             rec = SS_.loudness(job, video, log=log)
@@ -3860,6 +3879,14 @@ def run(job, draft=False):
 if __name__ == '__main__':
     step, path = sys.argv[1], sys.argv[2]
     job = json.load(open(path))
+    try:                                        # the continuous line (12 Dec 2026, switch "line"): the stations the line
+        import line as LN_                      # already did for exactly this job version are skipped, nothing twice
+        _line_done = LN_.mark_loaded(job)
+        if _line_done:
+            print('render_job: line: done before the render for this job version: ' + ', '.join(sorted(_line_done)),
+                  flush=True)
+    except Exception:                           # noqa: BLE001  never in the way of a render
+        pass
     import autoshots as AS                      # "shots": "auto" and [file, "auto", secs, focus] (gates-fix C)
     AS.expand(job)
     if step in ('check', 'run'):
@@ -3886,7 +3913,14 @@ if __name__ == '__main__':
         if '--fix' in sys.argv[3:]:            # the mechanical fixes first, written back to the job file (item B)
             import autofix as AF
             before = json.dumps(job, sort_keys=True)
+            try:                                # the continuous line's stamp is carried to the fixed version
+                import line as LN_
+                _stamped = bool(LN_.valid_stamp(job))
+            except Exception:                   # noqa: BLE001
+                LN_, _stamped = None, False
             AF.text(job)
+            if LN_ is not None and _stamped:
+                LN_.restamp(job, True)
             if AF.LOG:
                 AF.save_log(os.environ.get('AUTOFIX_JSON'))
                 if '--dry' not in sys.argv[3:] and json.dumps(job, sort_keys=True) != before:

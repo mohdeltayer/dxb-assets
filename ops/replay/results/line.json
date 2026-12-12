@@ -1,0 +1,1430 @@
+{
+ "generated_at": "2026-12-12T02:33:40Z",
+ "summary": {
+  "stories": 20,
+  "same_result": 20,
+  "different": [],
+  "total_old_min": 5496.7,
+  "total_line_min": 753.2,
+  "total_line_at_full_budgets_min": 919.2,
+  "note_outliers": "stories whose old time exceeds 6 h (the sweep window) were scheduled by hand on a later day, not by the pipeline; the totals without them are given apart",
+  "outliers": [
+   "2026-12-10-death-stranding-directors-cut-arabic-steam",
+   "2026-12-10-tekken-8-arabic-steam"
+  ],
+  "total_old_without_outliers_min": 1489.3,
+  "total_line_without_outliers_min": 660.4,
+  "median_old_min": 55.0,
+  "median_line_min": 35.8
+ },
+ "model": {
+  "render_slots": 2,
+  "startup_s": 785.0,
+  "background_renders": 58,
+  "director_wait_s": 1200,
+  "poll_s": 20,
+  "budgets_min": {
+   "assets": 4.0,
+   "text_fit": 1.0,
+   "sound": 2.0,
+   "date": 1.0,
+   "duplicate": 1.0
+  }
+ },
+ "timing": [
+  {
+   "story": "2026-12-11-ark-dragontopia-launch-trailer-ps5-playstation",
+   "start": "2026-12-12T01:22:22Z",
+   "old_min": 50.1,
+   "line_min": 35.0,
+   "line_budgets_min": 43.0,
+   "old_end": "2026-12-12T02:12:27Z",
+   "line_end": "2026-12-12T01:57:24Z",
+   "old_render_wait_min": 25.2
+  },
+  {
+   "story": "2026-12-11-metro-2039-98-percent-console-60fps-4a-games-kotaku",
+   "start": "2026-12-11T21:12:26Z",
+   "old_min": 120.1,
+   "line_min": 36.4,
+   "line_budgets_min": 44.4,
+   "old_end": "2026-12-11T23:12:30Z",
+   "line_end": "2026-12-11T21:48:48Z",
+   "old_render_wait_min": 94.1
+  },
+  {
+   "story": "2026-12-11-resident-evil-re-veronica-autumn-2027-denfaminico",
+   "start": "2026-12-11T22:22:27Z",
+   "old_min": 40.0,
+   "line_min": 35.6,
+   "line_budgets_min": 43.6,
+   "old_end": "2026-12-11T23:02:30Z",
+   "line_end": "2026-12-11T22:58:04Z",
+   "old_render_wait_min": 9.1
+  },
+  {
+   "story": "2026-12-11-path-of-exile-2-1-0-out-now-launch-trailer-ign",
+   "start": "2026-12-11T22:12:32Z",
+   "old_min": 30.1,
+   "line_min": 35.2,
+   "line_budgets_min": 43.2,
+   "old_end": "2026-12-11T22:42:36Z",
+   "line_end": "2026-12-11T22:47:45Z",
+   "old_render_wait_min": 5.9
+  },
+  {
+   "story": "2026-12-11-ghost-haunting-release-march-10-2027-daedalic-gematsu",
+   "start": "2026-12-11T20:52:29Z",
+   "old_min": 60.0,
+   "line_min": 35.8,
+   "line_budgets_min": 43.8,
+   "old_end": "2026-12-11T21:52:32Z",
+   "line_end": "2026-12-11T21:28:17Z",
+   "old_render_wait_min": 30.0
+  },
+  {
+   "story": "2026-12-11-007-first-light-5-million-copies-new-missions-io-interactive",
+   "start": "2026-12-11T19:12:24Z",
+   "old_min": 62.1,
+   "line_min": 37.3,
+   "line_budgets_min": 48.3,
+   "old_end": "2026-12-11T20:14:30Z",
+   "line_end": "2026-12-11T19:49:43Z",
+   "old_render_wait_min": 38.1
+  },
+  {
+   "story": "2026-12-11-mega-man-dual-override-release-date-dec-16-broadcast-capcom",
+   "start": "2026-12-11T18:52:22Z",
+   "old_min": 70.1,
+   "line_min": 47.7,
+   "line_budgets_min": 57.7,
+   "old_end": "2026-12-11T20:02:30Z",
+   "line_end": "2026-12-11T19:40:06Z",
+   "old_render_wait_min": 40.1
+  },
+  {
+   "story": "2026-12-11-crossfire-ps5-2027-trailer-game-awards-push-square",
+   "start": "2026-12-11T18:52:22Z",
+   "old_min": 37.0,
+   "line_min": 36.9,
+   "line_budgets_min": 49.1,
+   "old_end": "2026-12-11T19:29:23Z",
+   "line_end": "2026-12-11T19:29:16Z",
+   "old_render_wait_min": 28.2
+  },
+  {
+   "story": "2026-12-10-death-stranding-directors-cut-arabic-steam",
+   "start": "2026-12-10T05:52:26Z",
+   "old_min": 2183.8,
+   "line_min": 42.3,
+   "line_budgets_min": 43.2,
+   "old_end": "2026-12-11T18:16:13Z",
+   "line_end": "2026-12-10T06:34:45Z",
+   "old_render_wait_min": 37.1
+  },
+  {
+   "story": "2026-12-10-tekken-8-arabic-steam",
+   "start": "2026-12-10T05:52:26Z",
+   "old_min": 1823.6,
+   "line_min": 50.5,
+   "line_budgets_min": 50.5,
+   "old_end": "2026-12-11T12:16:00Z",
+   "line_end": "2026-12-10T06:42:54Z",
+   "old_render_wait_min": 29.1
+  },
+  {
+   "story": "2026-12-11-warrants-a-ready-or-not-story-announced-2027-void-games-press",
+   "start": "2026-12-11T09:12:24Z",
+   "old_min": 29.9,
+   "line_min": 36.2,
+   "line_budgets_min": 44.2,
+   "old_end": "2026-12-11T09:42:20Z",
+   "line_end": "2026-12-11T09:48:33Z",
+   "old_render_wait_min": 4.1
+  },
+  {
+   "story": "2026-12-11-tga-2026-game-of-the-year-gta-vi",
+   "start": "2026-12-11T05:22:20Z",
+   "old_min": 233.7,
+   "line_min": 35.0,
+   "line_budgets_min": 43.0,
+   "old_end": "2026-12-11T09:16:01Z",
+   "line_end": "2026-12-11T05:57:17Z",
+   "old_render_wait_min": 21.2
+  },
+  {
+   "story": "2026-12-11-duskbloods-collectors-edition-march-18-nintendo-of-america",
+   "start": "2026-12-11T08:12:22Z",
+   "old_min": 36.0,
+   "line_min": 35.5,
+   "line_budgets_min": 43.5,
+   "old_end": "2026-12-11T08:48:23Z",
+   "line_end": "2026-12-11T08:47:51Z",
+   "old_render_wait_min": 1.2
+  },
+  {
+   "story": "2026-12-11-lords-of-the-fallen-ii-release-april-29-2027-gematsu-famitsu",
+   "start": "2026-12-11T08:12:22Z",
+   "old_min": 30.1,
+   "line_min": 35.1,
+   "line_budgets_min": 47.0,
+   "old_end": "2026-12-11T08:42:25Z",
+   "line_end": "2026-12-11T08:47:29Z",
+   "old_render_wait_min": 8.1
+  },
+  {
+   "story": "2026-12-11-windblown-1-0-march-4-2027-famitsu",
+   "start": "2026-12-11T07:12:25Z",
+   "old_min": 60.0,
+   "line_min": 35.2,
+   "line_budgets_min": 43.2,
+   "old_end": "2026-12-11T08:12:27Z",
+   "line_end": "2026-12-11T07:47:39Z",
+   "old_render_wait_min": 22.1
+  },
+  {
+   "story": "2026-12-11-witchfire-release-february-16-2027-game-awards-games-press",
+   "start": "2026-12-11T02:12:24Z",
+   "old_min": 260.1,
+   "line_min": 35.8,
+   "line_budgets_min": 53.2,
+   "old_end": "2026-12-11T06:32:28Z",
+   "line_end": "2026-12-11T02:48:14Z",
+   "old_render_wait_min": 237.0
+  },
+  {
+   "story": "2026-12-11-bioshock-remake-early-2028-certain-affinity-xbox-wire",
+   "start": "2026-12-11T02:12:24Z",
+   "old_min": 240.0,
+   "line_min": 35.8,
+   "line_budgets_min": 43.8,
+   "old_end": "2026-12-11T06:12:24Z",
+   "line_end": "2026-12-11T02:48:11Z",
+   "old_render_wait_min": 214.1
+  },
+  {
+   "story": "2026-12-11-ace-attorney-new-game-announced-capcom-famitsu",
+   "start": "2026-12-11T05:12:24Z",
+   "old_min": 40.1,
+   "line_min": 35.3,
+   "line_budgets_min": 43.3,
+   "old_end": "2026-12-11T05:52:29Z",
+   "line_end": "2026-12-11T05:47:43Z",
+   "old_render_wait_min": 13.1
+  },
+  {
+   "story": "2026-12-11-exodus-demo-out-now-april-7-2027-push-square",
+   "start": "2026-12-11T03:12:29Z",
+   "old_min": 50.0,
+   "line_min": 40.9,
+   "line_budgets_min": 47.5,
+   "old_end": "2026-12-11T04:02:26Z",
+   "line_end": "2026-12-11T03:53:25Z",
+   "old_render_wait_min": 25.9
+  },
+  {
+   "story": "2026-12-11-clutch-release-march-8-2027-push-square",
+   "start": "2026-12-11T03:12:29Z",
+   "old_min": 39.9,
+   "line_min": 35.7,
+   "line_budgets_min": 43.7,
+   "old_end": "2026-12-11T03:52:24Z",
+   "line_end": "2026-12-11T03:48:09Z",
+   "old_render_wait_min": 15.0
+  }
+ ],
+ "same": [
+  {
+   "story": "2026-12-11-ark-dragontopia-launch-trailer-ps5-playstation",
+   "same": true,
+   "diffs": [],
+   "stations_old": {
+    "assets": {
+     "result": "pass",
+     "what": ""
+    },
+    "text_fit": {
+     "result": "pass",
+     "what": ""
+    },
+    "sound": {
+     "result": "pass",
+     "what": ""
+    }
+   },
+   "stations_line": {
+    "assets": {
+     "result": "pass",
+     "what": ""
+    },
+    "text_fit": {
+     "result": "pass",
+     "what": ""
+    },
+    "sound": {
+     "result": "pass",
+     "what": ""
+    }
+   },
+   "line_record": {
+    "date": "pass",
+    "duplicate": "pass",
+    "template": "pass",
+    "text_fit": "pass",
+    "assets": "pass",
+    "sound": "pass",
+    "build": "pass",
+    "schedule": "pass"
+   },
+   "drained": true,
+   "secs_line": {
+    "date": 0.0,
+    "duplicate": 0.02,
+    "assets": 0.0,
+    "text_fit": 0.0,
+    "sound": 0.0
+   },
+   "secs_old": {
+    "text_fit": 0.047408828000243375,
+    "sound": 5.6071000017254846e-05,
+    "assets": 0.0009667990002526494
+   },
+   "render_qc": "pass",
+   "schedule_state": "ready"
+  },
+  {
+   "story": "2026-12-11-metro-2039-98-percent-console-60fps-4a-games-kotaku",
+   "same": true,
+   "diffs": [],
+   "stations_old": {
+    "assets": {
+     "result": "pass",
+     "what": ""
+    },
+    "text_fit": {
+     "result": "fixed",
+     "what": "lines 1-5: re-broken at whole clauses; lines 1-5: smaller text block: 48 px; lines 1-5: a long clause re-broken at a phrase boundary"
+    },
+    "sound": {
+     "result": "pass",
+     "what": "F1 numbers Reel on our bed"
+    }
+   },
+   "stations_line": {
+    "assets": {
+     "result": "pass",
+     "what": ""
+    },
+    "text_fit": {
+     "result": "fixed",
+     "what": "lines 1-5: re-broken at whole clauses; lines 1-5: smaller text block: 48 px; lines 1-5: a long clause re-broken at a phrase boundary"
+    },
+    "sound": {
+     "result": "pass",
+     "what": "F1 numbers Reel on our bed"
+    }
+   },
+   "line_record": {
+    "date": "pass",
+    "duplicate": "pass",
+    "template": "pass",
+    "text_fit": "fixed",
+    "assets": "pass",
+    "sound": "pass",
+    "build": "pass",
+    "schedule": "pass"
+   },
+   "drained": true,
+   "secs_line": {
+    "date": 0.0,
+    "duplicate": 0.02,
+    "assets": 0.0,
+    "text_fit": 0.01,
+    "sound": 0.0
+   },
+   "secs_old": {
+    "text_fit": 0.03493851299981543,
+    "sound": 4.366000030131545e-05,
+    "assets": 0.00018924699998024153
+   },
+   "render_qc": "pass",
+   "schedule_state": "ready"
+  },
+  {
+   "story": "2026-12-11-resident-evil-re-veronica-autumn-2027-denfaminico",
+   "same": true,
+   "diffs": [],
+   "stations_old": {
+    "assets": {
+     "result": "pass",
+     "what": ""
+    },
+    "text_fit": {
+     "result": "pass",
+     "what": ""
+    },
+    "sound": {
+     "result": "pass",
+     "what": ""
+    }
+   },
+   "stations_line": {
+    "assets": {
+     "result": "pass",
+     "what": ""
+    },
+    "text_fit": {
+     "result": "pass",
+     "what": ""
+    },
+    "sound": {
+     "result": "pass",
+     "what": ""
+    }
+   },
+   "line_record": {
+    "date": "fixed",
+    "duplicate": "pass",
+    "template": "pass",
+    "text_fit": "pass",
+    "assets": "pass",
+    "sound": "pass",
+    "build": "pass",
+    "schedule": "pass"
+   },
+   "drained": true,
+   "secs_line": {
+    "date": 0.0,
+    "duplicate": 0.02,
+    "assets": 0.0,
+    "text_fit": 0.0,
+    "sound": 0.0
+   },
+   "secs_old": {
+    "text_fit": 0.020692169000085414,
+    "sound": 4.555299983621808e-05,
+    "assets": 0.00019778800015046727
+   },
+   "render_qc": "pass",
+   "schedule_state": "ready"
+  },
+  {
+   "story": "2026-12-11-path-of-exile-2-1-0-out-now-launch-trailer-ign",
+   "same": true,
+   "diffs": [],
+   "stations_old": {
+    "assets": {
+     "result": "pass",
+     "what": ""
+    },
+    "text_fit": {
+     "result": "pass",
+     "what": ""
+    },
+    "sound": {
+     "result": "pass",
+     "what": ""
+    }
+   },
+   "stations_line": {
+    "assets": {
+     "result": "pass",
+     "what": ""
+    },
+    "text_fit": {
+     "result": "pass",
+     "what": ""
+    },
+    "sound": {
+     "result": "pass",
+     "what": ""
+    }
+   },
+   "line_record": {
+    "date": "pass",
+    "duplicate": "pass",
+    "template": "pass",
+    "text_fit": "pass",
+    "assets": "pass",
+    "sound": "pass",
+    "build": "pass",
+    "schedule": "pass"
+   },
+   "drained": true,
+   "secs_line": {
+    "date": 0.0,
+    "duplicate": 0.02,
+    "assets": 0.0,
+    "text_fit": 0.0,
+    "sound": 0.0
+   },
+   "secs_old": {
+    "text_fit": 0.015186757999799738,
+    "sound": 4.067500003657187e-05,
+    "assets": 0.00014396699998542317
+   },
+   "render_qc": "pass",
+   "schedule_state": "ready"
+  },
+  {
+   "story": "2026-12-11-ghost-haunting-release-march-10-2027-daedalic-gematsu",
+   "same": true,
+   "diffs": [],
+   "stations_old": {
+    "assets": {
+     "result": "pass",
+     "what": ""
+    },
+    "text_fit": {
+     "result": "fixed",
+     "what": "lines 1-5: re-broken at whole clauses; lines 1-5: smaller text block: 48 px; lines 1-5: reading time: two whole clauses share one line"
+    },
+    "sound": {
+     "result": "pass",
+     "what": ""
+    }
+   },
+   "stations_line": {
+    "assets": {
+     "result": "pass",
+     "what": ""
+    },
+    "text_fit": {
+     "result": "fixed",
+     "what": "lines 1-5: re-broken at whole clauses; lines 1-5: smaller text block: 48 px; lines 1-5: reading time: two whole clauses share one line"
+    },
+    "sound": {
+     "result": "pass",
+     "what": ""
+    }
+   },
+   "line_record": {
+    "date": "pass",
+    "duplicate": "pass",
+    "template": "pass",
+    "assets": "pass",
+    "text_fit": "fixed",
+    "sound": "pass",
+    "build": "pass",
+    "schedule": "pass"
+   },
+   "drained": true,
+   "secs_line": {
+    "date": 0.0,
+    "duplicate": 0.02,
+    "assets": 0.0,
+    "text_fit": 0.02,
+    "sound": 0.0
+   },
+   "secs_old": {
+    "text_fit": 0.05059088600000905,
+    "sound": 4.941499992128229e-05,
+    "assets": 0.000208122000003641
+   },
+   "render_qc": "pass",
+   "schedule_state": "ready"
+  },
+  {
+   "story": "2026-12-11-007-first-light-5-million-copies-new-missions-io-interactive",
+   "same": true,
+   "diffs": [],
+   "stations_old": {
+    "assets": {
+     "result": "pass",
+     "what": ""
+    },
+    "text_fit": {
+     "result": "fixed",
+     "what": "lines 1-4: reading time: two whole clauses share one line"
+    },
+    "sound": {
+     "result": "fixed",
+     "what": "F1 numbers Reel: our bed, the trailer track 007-first-light-crown-of-aleph-reveal-ign.mp4 ignored"
+    }
+   },
+   "stations_line": {
+    "assets": {
+     "result": "pass",
+     "what": ""
+    },
+    "text_fit": {
+     "result": "fixed",
+     "what": "lines 1-4: reading time: two whole clauses share one line"
+    },
+    "sound": {
+     "result": "fixed",
+     "what": "F1 numbers Reel: our bed, the trailer track 007-first-light-crown-of-aleph-reveal-ign.mp4 ignored"
+    }
+   },
+   "line_record": {
+    "date": "pass",
+    "duplicate": "pass",
+    "template": "pass",
+    "assets": "pass",
+    "text_fit": "fixed",
+    "sound": "fixed",
+    "build": "pass",
+    "schedule": "pass"
+   },
+   "drained": true,
+   "secs_line": {
+    "date": 0.0,
+    "duplicate": 0.02,
+    "assets": 0.0,
+    "text_fit": 0.01,
+    "sound": 0.0
+   },
+   "secs_old": {
+    "text_fit": 0.019259908000094583,
+    "sound": 4.554900033326703e-05,
+    "assets": 0.00013745199976256117
+   },
+   "render_qc": "pass",
+   "schedule_state": "scheduled"
+  },
+  {
+   "story": "2026-12-11-mega-man-dual-override-release-date-dec-16-broadcast-capcom",
+   "same": true,
+   "diffs": [],
+   "stations_old": {
+    "assets": {
+     "result": "pass",
+     "what": ""
+    },
+    "text_fit": {
+     "result": "pass",
+     "what": ""
+    },
+    "sound": {
+     "result": "pass",
+     "what": ""
+    }
+   },
+   "stations_line": {
+    "assets": {
+     "result": "pass",
+     "what": ""
+    },
+    "text_fit": {
+     "result": "pass",
+     "what": ""
+    },
+    "sound": {
+     "result": "pass",
+     "what": ""
+    }
+   },
+   "line_record": {
+    "date": "pass",
+    "duplicate": "pass",
+    "template": "pass",
+    "assets": "pass",
+    "text_fit": "pass",
+    "sound": "pass",
+    "build": "pass",
+    "schedule": "pass"
+   },
+   "drained": true,
+   "secs_line": {
+    "date": 0.0,
+    "duplicate": 0.02,
+    "assets": 0.0,
+    "text_fit": 0.0,
+    "sound": 0.0
+   },
+   "secs_old": {
+    "text_fit": 0.019962384999871574,
+    "sound": 4.24969998675806e-05,
+    "assets": 0.00016795699957583565
+   },
+   "render_qc": "pass",
+   "schedule_state": "ready"
+  },
+  {
+   "story": "2026-12-11-crossfire-ps5-2027-trailer-game-awards-push-square",
+   "same": true,
+   "diffs": [],
+   "stations_old": {
+    "assets": {
+     "result": "pass",
+     "what": ""
+    },
+    "text_fit": {
+     "result": "pass",
+     "what": ""
+    },
+    "sound": {
+     "result": "pass",
+     "what": ""
+    }
+   },
+   "stations_line": {
+    "assets": {
+     "result": "pass",
+     "what": ""
+    },
+    "text_fit": {
+     "result": "pass",
+     "what": ""
+    },
+    "sound": {
+     "result": "pass",
+     "what": ""
+    }
+   },
+   "line_record": {
+    "date": "pass",
+    "duplicate": "pass",
+    "template": "pass",
+    "text_fit": "pass",
+    "assets": "pass",
+    "sound": "pass",
+    "build": "pass",
+    "schedule": "pass"
+   },
+   "drained": true,
+   "secs_line": {
+    "date": 0.0,
+    "duplicate": 0.02,
+    "assets": 0.0,
+    "text_fit": 0.0,
+    "sound": 0.0
+   },
+   "secs_old": {
+    "text_fit": 0.021733736999976827,
+    "sound": 4.447999981493922e-05,
+    "assets": 0.0001710020001155499
+   },
+   "render_qc": "pass",
+   "schedule_state": "scheduled"
+  },
+  {
+   "story": "2026-12-10-death-stranding-directors-cut-arabic-steam",
+   "same": true,
+   "diffs": [],
+   "stations_old": {
+    "assets": {
+     "result": "pass",
+     "what": ""
+    },
+    "text_fit": {
+     "result": "pass",
+     "what": ""
+    },
+    "sound": {
+     "result": "pass",
+     "what": ""
+    }
+   },
+   "stations_line": {
+    "assets": {
+     "result": "pass",
+     "what": ""
+    },
+    "text_fit": {
+     "result": "pass",
+     "what": ""
+    },
+    "sound": {
+     "result": "pass",
+     "what": ""
+    }
+   },
+   "line_record": {
+    "date": "pass",
+    "duplicate": "pass",
+    "template": "pass",
+    "text_fit": "pass",
+    "assets": "pass",
+    "sound": "pass",
+    "build": "pass",
+    "schedule": "pass"
+   },
+   "drained": true,
+   "secs_line": {
+    "date": 0.0,
+    "duplicate": 0.02,
+    "assets": 0.0,
+    "text_fit": 0.0,
+    "sound": 0.0
+   },
+   "secs_old": {
+    "text_fit": 0.015402196000195545,
+    "sound": 4.759600005854736e-05,
+    "assets": 0.0001782059998731711
+   },
+   "render_qc": "pass",
+   "schedule_state": "scheduled"
+  },
+  {
+   "story": "2026-12-10-tekken-8-arabic-steam",
+   "same": true,
+   "diffs": [],
+   "stations_old": {
+    "assets": {
+     "result": "pass",
+     "what": ""
+    },
+    "text_fit": {
+     "result": "fixed",
+     "what": "lines 1-2: reading time: two whole clauses share one line"
+    },
+    "sound": {
+     "result": "pass",
+     "what": ""
+    }
+   },
+   "stations_line": {
+    "assets": {
+     "result": "pass",
+     "what": ""
+    },
+    "text_fit": {
+     "result": "fixed",
+     "what": "lines 1-2: reading time: two whole clauses share one line"
+    },
+    "sound": {
+     "result": "pass",
+     "what": ""
+    }
+   },
+   "line_record": {
+    "date": "pass",
+    "duplicate": "pass",
+    "template": "pass",
+    "text_fit": "fixed",
+    "assets": "pass",
+    "sound": "pass",
+    "build": "pass",
+    "schedule": "pass"
+   },
+   "drained": true,
+   "secs_line": {
+    "date": 0.0,
+    "duplicate": 0.02,
+    "assets": 0.0,
+    "text_fit": 0.01,
+    "sound": 0.0
+   },
+   "secs_old": {
+    "text_fit": 0.019889299000169558,
+    "sound": 4.7308999910455896e-05,
+    "assets": 0.000903728000139381
+   },
+   "render_qc": "pass",
+   "schedule_state": "scheduled"
+  },
+  {
+   "story": "2026-12-11-warrants-a-ready-or-not-story-announced-2027-void-games-press",
+   "same": true,
+   "diffs": [],
+   "stations_old": {
+    "assets": {
+     "result": "pass",
+     "what": ""
+    },
+    "text_fit": {
+     "result": "fixed",
+     "what": "lines 1-5: re-broken at whole clauses; lines 1-5: a long clause re-broken at a phrase boundary"
+    },
+    "sound": {
+     "result": "pass",
+     "what": ""
+    }
+   },
+   "stations_line": {
+    "assets": {
+     "result": "pass",
+     "what": ""
+    },
+    "text_fit": {
+     "result": "fixed",
+     "what": "lines 1-5: re-broken at whole clauses; lines 1-5: a long clause re-broken at a phrase boundary"
+    },
+    "sound": {
+     "result": "pass",
+     "what": ""
+    }
+   },
+   "line_record": {
+    "date": "pass",
+    "duplicate": "pass",
+    "template": "pass",
+    "assets": "pass",
+    "text_fit": "fixed",
+    "sound": "pass",
+    "build": "pass",
+    "schedule": "pass"
+   },
+   "drained": true,
+   "secs_line": {
+    "date": 0.0,
+    "duplicate": 0.02,
+    "assets": 0.0,
+    "text_fit": 0.03,
+    "sound": 0.0
+   },
+   "secs_old": {
+    "text_fit": 0.04880817000002935,
+    "sound": 4.804199988939217e-05,
+    "assets": 0.00022324700012177345
+   },
+   "render_qc": "pass",
+   "schedule_state": "scheduled"
+  },
+  {
+   "story": "2026-12-11-tga-2026-game-of-the-year-gta-vi",
+   "same": true,
+   "diffs": [],
+   "stations_old": {
+    "assets": {
+     "result": "pass",
+     "what": ""
+    },
+    "text_fit": {
+     "result": "pass",
+     "what": ""
+    },
+    "sound": {
+     "result": "pass",
+     "what": ""
+    }
+   },
+   "stations_line": {
+    "assets": {
+     "result": "pass",
+     "what": ""
+    },
+    "text_fit": {
+     "result": "pass",
+     "what": ""
+    },
+    "sound": {
+     "result": "pass",
+     "what": ""
+    }
+   },
+   "line_record": {
+    "date": "pass",
+    "duplicate": "pass",
+    "template": "pass",
+    "text_fit": "pass",
+    "assets": "pass",
+    "sound": "pass",
+    "build": "pass",
+    "schedule": "pass"
+   },
+   "drained": true,
+   "secs_line": {
+    "date": 0.0,
+    "duplicate": 0.01,
+    "assets": 0.0,
+    "text_fit": 0.0,
+    "sound": 0.0
+   },
+   "secs_old": {
+    "text_fit": 0.01678961400011758,
+    "sound": 3.797099998337217e-05,
+    "assets": 0.00023286600026040105
+   },
+   "render_qc": "pass",
+   "schedule_state": "scheduled"
+  },
+  {
+   "story": "2026-12-11-duskbloods-collectors-edition-march-18-nintendo-of-america",
+   "same": true,
+   "diffs": [],
+   "stations_old": {
+    "assets": {
+     "result": "fixed",
+     "what": "first shot on the official duskbloods-release-march-18-2027-game-informer-nintendo-1.mp4, not an outlet's picture (pbs.twimg.com)"
+    },
+    "text_fit": {
+     "result": "pass",
+     "what": ""
+    },
+    "sound": {
+     "result": "pass",
+     "what": ""
+    }
+   },
+   "stations_line": {
+    "assets": {
+     "result": "fixed",
+     "what": "first shot on the official duskbloods-release-march-18-2027-game-informer-nintendo-1.mp4, not an outlet's picture (pbs.twimg.com)"
+    },
+    "text_fit": {
+     "result": "pass",
+     "what": ""
+    },
+    "sound": {
+     "result": "pass",
+     "what": ""
+    }
+   },
+   "line_record": {
+    "date": "pass",
+    "duplicate": "pass",
+    "template": "pass",
+    "assets": "fixed",
+    "text_fit": "pass",
+    "sound": "pass",
+    "build": "pass",
+    "schedule": "pass"
+   },
+   "drained": true,
+   "secs_line": {
+    "date": 0.0,
+    "duplicate": 0.01,
+    "assets": 0.0,
+    "text_fit": 0.0,
+    "sound": 0.0
+   },
+   "secs_old": {
+    "text_fit": 0.01618465000001379,
+    "sound": 3.658600007838686e-05,
+    "assets": 0.0003500259999782429
+   },
+   "render_qc": "pass",
+   "schedule_state": "scheduled"
+  },
+  {
+   "story": "2026-12-11-lords-of-the-fallen-ii-release-april-29-2027-gematsu-famitsu",
+   "same": true,
+   "diffs": [],
+   "stations_old": {
+    "assets": {
+     "result": "pass",
+     "what": ""
+    },
+    "text_fit": {
+     "result": "pass",
+     "what": ""
+    },
+    "sound": {
+     "result": "pass",
+     "what": ""
+    }
+   },
+   "stations_line": {
+    "assets": {
+     "result": "pass",
+     "what": ""
+    },
+    "text_fit": {
+     "result": "pass",
+     "what": ""
+    },
+    "sound": {
+     "result": "pass",
+     "what": ""
+    }
+   },
+   "line_record": {
+    "date": "pass",
+    "duplicate": "pass",
+    "template": "pass",
+    "assets": "pass",
+    "text_fit": "pass",
+    "sound": "pass",
+    "build": "pass",
+    "schedule": "pass"
+   },
+   "drained": true,
+   "secs_line": {
+    "date": 0.0,
+    "duplicate": 0.02,
+    "assets": 0.0,
+    "text_fit": 0.0,
+    "sound": 0.0
+   },
+   "secs_old": {
+    "text_fit": 0.014101188000040565,
+    "sound": 3.480599980321131e-05,
+    "assets": 0.00013830399984726682
+   },
+   "render_qc": "pass",
+   "schedule_state": "ready"
+  },
+  {
+   "story": "2026-12-11-windblown-1-0-march-4-2027-famitsu",
+   "same": true,
+   "diffs": [],
+   "stations_old": {
+    "assets": {
+     "result": "pass",
+     "what": ""
+    },
+    "text_fit": {
+     "result": "pass",
+     "what": ""
+    },
+    "sound": {
+     "result": "pass",
+     "what": ""
+    }
+   },
+   "stations_line": {
+    "assets": {
+     "result": "pass",
+     "what": ""
+    },
+    "text_fit": {
+     "result": "pass",
+     "what": ""
+    },
+    "sound": {
+     "result": "pass",
+     "what": ""
+    }
+   },
+   "line_record": {
+    "date": "pass",
+    "duplicate": "pass",
+    "template": "pass",
+    "text_fit": "pass",
+    "assets": "pass",
+    "sound": "pass",
+    "build": "pass",
+    "schedule": "pass"
+   },
+   "drained": true,
+   "secs_line": {
+    "date": 0.0,
+    "duplicate": 0.02,
+    "assets": 0.0,
+    "text_fit": 0.0,
+    "sound": 0.0
+   },
+   "secs_old": {
+    "text_fit": 0.020177231000161555,
+    "sound": 4.751900041810586e-05,
+    "assets": 0.0001972820000446518
+   },
+   "render_qc": "pass",
+   "schedule_state": "ready"
+  },
+  {
+   "story": "2026-12-11-witchfire-release-february-16-2027-game-awards-games-press",
+   "same": true,
+   "diffs": [],
+   "stations_old": {
+    "assets": {
+     "result": "pass",
+     "what": ""
+    },
+    "text_fit": {
+     "result": "pass",
+     "what": ""
+    },
+    "sound": {
+     "result": "pass",
+     "what": ""
+    }
+   },
+   "stations_line": {
+    "assets": {
+     "result": "pass",
+     "what": ""
+    },
+    "text_fit": {
+     "result": "pass",
+     "what": ""
+    },
+    "sound": {
+     "result": "pass",
+     "what": ""
+    }
+   },
+   "line_record": {
+    "date": "fixed",
+    "duplicate": "pass",
+    "template": "pass",
+    "assets": "pass",
+    "text_fit": "pass",
+    "sound": "pass",
+    "build": "pass",
+    "schedule": "pass"
+   },
+   "drained": true,
+   "secs_line": {
+    "date": 0.0,
+    "duplicate": 0.02,
+    "assets": 0.0,
+    "text_fit": 0.0,
+    "sound": 0.0
+   },
+   "secs_old": {
+    "text_fit": 0.02000963499995123,
+    "sound": 3.632300013123313e-05,
+    "assets": 0.0001727000003484136
+   },
+   "render_qc": "pass",
+   "schedule_state": "ready"
+  },
+  {
+   "story": "2026-12-11-bioshock-remake-early-2028-certain-affinity-xbox-wire",
+   "same": true,
+   "diffs": [],
+   "stations_old": {
+    "assets": {
+     "result": "pass",
+     "what": ""
+    },
+    "text_fit": {
+     "result": "pass",
+     "what": ""
+    },
+    "sound": {
+     "result": "pass",
+     "what": ""
+    }
+   },
+   "stations_line": {
+    "assets": {
+     "result": "pass",
+     "what": ""
+    },
+    "text_fit": {
+     "result": "pass",
+     "what": ""
+    },
+    "sound": {
+     "result": "pass",
+     "what": ""
+    }
+   },
+   "line_record": {
+    "date": "fallback",
+    "duplicate": "pass",
+    "template": "pass",
+    "text_fit": "pass",
+    "assets": "pass",
+    "sound": "pass",
+    "build": "pass",
+    "schedule": "pass"
+   },
+   "drained": true,
+   "secs_line": {
+    "date": 0.0,
+    "duplicate": 0.02,
+    "assets": 0.0,
+    "text_fit": 0.0,
+    "sound": 0.0
+   },
+   "secs_old": {
+    "text_fit": 0.020506807999936427,
+    "sound": 7.857799982957658e-05,
+    "assets": 0.0001828380000006291
+   },
+   "render_qc": "pass",
+   "schedule_state": "ready"
+  },
+  {
+   "story": "2026-12-11-ace-attorney-new-game-announced-capcom-famitsu",
+   "same": true,
+   "diffs": [],
+   "stations_old": {
+    "assets": {
+     "result": "pass",
+     "what": ""
+    },
+    "text_fit": {
+     "result": "pass",
+     "what": ""
+    },
+    "sound": {
+     "result": "pass",
+     "what": ""
+    }
+   },
+   "stations_line": {
+    "assets": {
+     "result": "pass",
+     "what": ""
+    },
+    "text_fit": {
+     "result": "pass",
+     "what": ""
+    },
+    "sound": {
+     "result": "pass",
+     "what": ""
+    }
+   },
+   "line_record": {
+    "date": "pass",
+    "duplicate": "pass",
+    "template": "pass",
+    "text_fit": "pass",
+    "assets": "pass",
+    "sound": "pass",
+    "build": "pass",
+    "schedule": "pass"
+   },
+   "drained": true,
+   "secs_line": {
+    "date": 0.0,
+    "duplicate": 0.02,
+    "assets": 0.0,
+    "text_fit": 0.0,
+    "sound": 0.0
+   },
+   "secs_old": {
+    "text_fit": 0.017922510000062175,
+    "sound": 3.897299984600977e-05,
+    "assets": 0.0002294660002917226
+   },
+   "render_qc": "pass",
+   "schedule_state": "ready"
+  },
+  {
+   "story": "2026-12-11-exodus-demo-out-now-april-7-2027-push-square",
+   "same": true,
+   "diffs": [],
+   "stations_old": {
+    "assets": {
+     "result": "pass",
+     "what": ""
+    },
+    "text_fit": {
+     "result": "pass",
+     "what": ""
+    },
+    "sound": {
+     "result": "pass",
+     "what": ""
+    }
+   },
+   "stations_line": {
+    "assets": {
+     "result": "pass",
+     "what": ""
+    },
+    "text_fit": {
+     "result": "pass",
+     "what": ""
+    },
+    "sound": {
+     "result": "pass",
+     "what": ""
+    }
+   },
+   "line_record": {
+    "date": "fixed",
+    "duplicate": "pass",
+    "template": "pass",
+    "assets": "pass",
+    "text_fit": "pass",
+    "sound": "pass",
+    "build": "pass",
+    "schedule": "pass"
+   },
+   "drained": true,
+   "secs_line": {
+    "date": 0.0,
+    "duplicate": 0.02,
+    "assets": 0.0,
+    "text_fit": 0.0,
+    "sound": 0.0
+   },
+   "secs_old": {
+    "text_fit": 0.019912744999601273,
+    "sound": 4.495599978326936e-05,
+    "assets": 0.00017659900004218798
+   },
+   "render_qc": "pass",
+   "schedule_state": "ready"
+  },
+  {
+   "story": "2026-12-11-clutch-release-march-8-2027-push-square",
+   "same": true,
+   "diffs": [],
+   "stations_old": {
+    "assets": {
+     "result": "pass",
+     "what": ""
+    },
+    "text_fit": {
+     "result": "fixed",
+     "what": "lines 1-5: re-broken at whole clauses; lines 1-5: smaller text block: 48 px; lines 1-5: a long clause re-broken at a phrase boundary; lines 1-5: reading time: two whole clauses share one line; lines 1-5: reading time: a line is still short "
+    },
+    "sound": {
+     "result": "pass",
+     "what": ""
+    }
+   },
+   "stations_line": {
+    "assets": {
+     "result": "pass",
+     "what": ""
+    },
+    "text_fit": {
+     "result": "fixed",
+     "what": "lines 1-5: re-broken at whole clauses; lines 1-5: smaller text block: 48 px; lines 1-5: a long clause re-broken at a phrase boundary; lines 1-5: reading time: two whole clauses share one line; lines 1-5: reading time: a line is still short "
+    },
+    "sound": {
+     "result": "pass",
+     "what": ""
+    }
+   },
+   "line_record": {
+    "date": "fixed",
+    "duplicate": "pass",
+    "template": "pass",
+    "text_fit": "fixed",
+    "assets": "pass",
+    "sound": "pass",
+    "build": "pass",
+    "schedule": "pass"
+   },
+   "drained": true,
+   "secs_line": {
+    "date": 0.0,
+    "duplicate": 0.02,
+    "assets": 0.0,
+    "text_fit": 0.03,
+    "sound": 0.0
+   },
+   "secs_old": {
+    "text_fit": 0.044662092000180564,
+    "sound": 4.568900021695299e-05,
+    "assets": 0.00019311799997012713
+   },
+   "render_qc": "pass",
+   "schedule_state": "ready"
+  }
+ ],
+ "skipped": [
+  {
+   "story": "2026-12-11-tga-2026-mohammad-take",
+   "missing": [
+    "job",
+    "slip",
+    "render",
+    "slipwatch"
+   ]
+  },
+  {
+   "story": "2026-12-11-007-first-light-crown-of-aleph-00-mission-february-2027-io-interactive",
+   "missing": [
+    "slip",
+    "slipwatch"
+   ]
+  },
+  {
+   "story": "2026-12-11-gray-zone-warfare-escape-from-tarkov-allied-ops-bundle-madfinger",
+   "missing": [
+    "slip",
+    "slipwatch"
+   ]
+  },
+  {
+   "story": "2026-12-11-hollow-knight-silksong-sea-of-sorrow-out-now-free-team-cherry",
+   "missing": [
+    "slip",
+    "slipwatch"
+   ]
+  }
+ ]
+}

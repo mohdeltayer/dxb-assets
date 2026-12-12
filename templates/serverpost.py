@@ -646,8 +646,20 @@ def _line_order(items, now):
     return [(b, e) for _k, _a, b, e in sorted(keyed, key=lambda x: (x[0], x[1]))]
 
 
-def sweep(now=None, dry=False, key=None):
+def _line_owned():
+    """The continuous line (12 Dec 2026, switch "line"): a story the line holds is scheduled by its schedule station
+    (sweep with only=), so the tick's general sweep leaves it alone and nothing is scheduled twice."""
+    try:
+        import line as LN_
+        return LN_.owns if LN_.enabled() else None
+    except Exception:                                   # noqa: BLE001
+        return None
+
+
+def sweep(now=None, dry=False, key=None, only=None):
+    """only: a set of job bases, the line's schedule station for one story (no quick-post pass then)."""
     now = now or now_utc()
+    owned = None if only else _line_owned()
     ledger = jsonl(LEDGER)
     subs = jsonl(SUBMISSIONS)
     taken = []
@@ -657,6 +669,8 @@ def sweep(now=None, dry=False, key=None):
     if date_on:
         items = _line_order(items, now)
     for base, e in items:
+        if (only is not None and base not in only) or (owned and owned(base)):
+            continue
         job = load(os.path.join(REPO, 'jobs', 'done', base + '.json'))
         if not isinstance(job, dict):
             continue
@@ -845,6 +859,8 @@ def sweep(now=None, dry=False, key=None):
     if not dry:
         for a in actions:
             append(LEDGER, a)
+    if only is not None:
+        return actions
     try:                                                    # quick posts (split by platform, 24 Nov 2026)
         qctx = qposts = None
         if key and not dry:

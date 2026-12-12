@@ -4640,3 +4640,50 @@ exempt from F1 and F2. F5: the label is the render's (qc.json "sound", the log's
 qc.json without a sound reads the render-times entry before the old default. The keeper's bed alarm counts bed-auto as
 our bed and leaves out numbers Reels on our bed by F1. Every step is stamped in job["stations"]["sound"]. Replay:
 `python3 ops/replay/run.py sound` (fixture ops/replay/sound-fixture.json).
+
+## The continuous line (Mohammad, 12 Dec 2026)
+Order "Stations: work as a continuous line", part 1. Before: a slip passed the door (slipwatch: date, grammar, gate) on
+a keeper tick, slip.yml built the story file and job and dispatched render-live, and inside the render the assets
+station, text fit (the text step), the render, sound and qc ran in one pass; one story held the render slot for all of
+them, and the schedule waited for the next tick's sweep. Now (switch ops/cadence.json "line", false by default):
+
+1. templates/line.py. Workers: date (station_date.door, then slip.age_problem as slipwatch ran them), duplicate
+   (publercheck.gate on the server's Publer read, else server_gate), template (slip.yml; with the line on slip.yml does
+   not start the render), assets (station_assets.run) and text_fit (textfit.fit_job) at once on their own copies,
+   joined by `merge` (a key both changed: text fit runs again on the merged job), sound (station_sound.plan: F4, F1),
+   build (render-live, capacity = server-lanes.json render_slots), schedule (serverpost.sweep only that story). The
+   other keys of the dashboard's line (capture, score, route, facts, brief, picture, final, publish_check) pass a story
+   through. Queues: nearest deadline first, Big before Small (station_date.order_key). Budgets: stations.budgeted with
+   ops/cadence.json station_budget_min; late is a fallback, handed on as it came. A stop (old, overlap, render, hold)
+   takes the story out with its reason; a quick-only story finishes at the template step.
+2. Records: newsroom/line/stories/<id>.json (done per station with result, note, time and seconds; inflight; the
+   parallel copies; stopped or finished); the story file's stations record too when it exists (never created: slipwatch
+   reads a story file as built). State: newsroom/line/state.json in the shape templates/stationstatus.py reads.
+3. Restart: Line.rebuild reads every record; `next_stations` gives each story's station from its record alone.
+4. The render: render_job marks at load the stations the line did for that job version (job "line": {"hash", "done"},
+   the hash of the job without its records); station_b, sound_station plan and autofix's text fit skip them; station_b
+   still applies the 2x cap and the skipped art; the text step's --fix rewrite re-stamps the hash. Any other edit
+   changes the hash and the render runs every station as before.
+5. Driver: .github/workflows/line.yml, on keeper-server (every 10 minutes) and by hand, 9 minutes a pass, concurrency
+   group "line". GitHub-hosted: a job on the dxb-render label would occupy a render runner and render_route would count
+   it as a holder. It captures slips every 2 minutes (slipwatch enters them into the line; server-post's slip step
+   stands down while the line is on), and commits records every 45 s (`git_sync`: the line's files win a conflict,
+   the logs keep every row). Nothing to install on dxb-render-1.
+6. Replay (ops/replay/line.py; `python3 ops/replay/run.py line`; results ops/replay/results/line.json), the last 20
+   stories that reached a render (2026-12-10 05:52Z to 2026-12-12 02:12Z): (a) the stations' own code run in today's
+   render order and through the real engine: 20 of 20 identical (every station result and note, and the job that goes to
+   the encode); the render, qc and schedule read only that job, so their recorded results stand. (b) First station
+   (slipwatch's hand-over) to the schedule decision: recorded old sum 5497 min, median 55.0; the line modelled on the
+   same stories 753 min, median 35.8 (919 min with every pre-render station at its full budget). Two stories (Death
+   Stranding and Tekken 8 Arabic) were scheduled by hand a day later; without them 1489 against 660. Model: slip build as
+   recorded; render = recorded encode plus 13 minutes of start-up (the lower quartile of slip-to-render waits), on 2
+   render slots that the other 58 renders of the window still hold at their recorded times; schedule = render end plus
+   the Director's 20 minutes plus one 20-second poll. The gain is the render queue and the tick waits; old waits caused
+   by an offline runner cannot be told apart from queueing in the records and count as gain.
+7. A second render slot (Mohammad): (1) on dxb-render-1, register a second runner instance with scripts/runner-add.sh
+   (or on a second box: install the runner, labels self-hosted, linux, dxb-render, its own work folder and the font
+   fetch as runner-setup.sh does); (2) leave templates/assets/server-lanes.json "runners": "auto" (it counts instances
+   from recent jobs) or set it to the number, and set "render_slots" to the renders the box can hold (the 19 Nov test: two
+   at once took 1.21x and 1.32x their solo time, 4.8 of 16 GB); (3) the line reads render_slots at every pass, so the
+   build station widens by itself. Risks noted: the line holds a render until a slot is free (no GitHub overflow while
+   on), so a stalled runner holds the queue; slip.yml reads the slip from the desk again (unchanged).

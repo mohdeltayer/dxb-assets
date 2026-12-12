@@ -1,0 +1,66 @@
+# The continuous line (Mohammad, 12 Dec 2026, order "Stations: work as a continuous line", part 1; templates/line.py).
+# Every station is a worker with its own queue; this is the driver. It runs on every keeper tick (the server's timer
+# sends keeper-server every 10 minutes) for 9 minutes, so the line runs almost without a break, and stops cleanly:
+# every story's place is in its record (newsroom/line/stories), so the next pass picks each one up where it was.
+# GitHub-hosted on purpose: a job on the dxb-render label would hold a render runner instance and render_route would
+# count it as a holder, so renders would overflow. Nothing is installed on dxb-render-1 for this.
+# Off unless ops/cadence.json "line" is true (the job then exits in seconds).
+name: line
+
+permissions:
+  contents: write
+  actions: write
+
+on:
+  repository_dispatch:
+    types: [keeper-server]
+  workflow_dispatch:
+    inputs:
+      minutes:
+        description: 'how long the workers run in this pass'
+        required: false
+        default: '9'
+
+concurrency:
+  group: line
+  cancel-in-progress: false
+
+jobs:
+  line:
+    if: github.repository == 'mohdeltayer/dxb-assets'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout: |
+            templates
+            jobs
+            newsroom
+            ops
+            arabic
+      - name: Switch
+        id: sw
+        run: |
+          if python3 -c "import json,sys; sys.exit(0 if json.load(open('ops/cadence.json')).get('line') is True else 1)"; then
+            echo "on=true" >> "$GITHUB_OUTPUT"
+          else
+            echo 'line off (ops/cadence.json "line"): nothing to do' | tee -a "$GITHUB_STEP_SUMMARY"
+          fi
+      - name: Tools
+        if: steps.sw.outputs.on == 'true'
+        run: python3 -m pip install -q numpy pillow
+      - name: Run the line
+        if: steps.sw.outputs.on == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          QUEUE_READ_TOKEN: ${{ secrets.QUEUE_READ_TOKEN }}
+          PUBLER_POST_KEY: ${{ secrets.PUBLER_POST_KEY }}
+          MINUTES: ${{ inputs.minutes || '9' }}
+        run: |
+          git config user.name "dxb-line"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python3 templates/line.py run --minutes "$MINUTES" 2>&1 | tee "$RUNNER_TEMP/line.txt"
+          python3 templates/line.py state | tee -a "$GITHUB_STEP_SUMMARY"

@@ -52,6 +52,10 @@ jobs:
           QUEUE_READ_TOKEN: ${{ secrets.QUEUE_READ_TOKEN }}
           PUBLER_POST_KEY: ${{ secrets.PUBLER_POST_KEY }}
         run: |
+          # the continuous line (12 Dec 2026, ops/cadence.json "line"): line.yml captures the slips itself every two minutes
+          if python3 -c "import json,sys; sys.exit(0 if json.load(open('ops/cadence.json')).get('line') is True else 1)" 2>/dev/null; then
+            echo "line on: slips are captured by line.yml" | tee "$RUNNER_TEMP/slips.txt"; exit 0
+          fi
           python3 templates/slipwatch.py run | tee "$RUNNER_TEMP/slips.txt" | tee -a "$GITHUB_STEP_SUMMARY" || echo "slipwatch failed" >> "$GITHUB_STEP_SUMMARY"
       - name: Sweep
         id: sweep
