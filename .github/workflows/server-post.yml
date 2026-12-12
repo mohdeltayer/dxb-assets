@@ -51,10 +51,14 @@ jobs:
         env:
           QUEUE_READ_TOKEN: ${{ secrets.QUEUE_READ_TOKEN }}
           PUBLER_POST_KEY: ${{ secrets.PUBLER_POST_KEY }}
+          GH_TOKEN: ${{ github.token }}
         run: |
-          # the continuous line (12 Dec 2026, ops/cadence.json "line"): line.yml captures the slips itself every two minutes
+          # the continuous line (12 Dec 2026, ops/cadence.json "line"): line.yml captures the slips itself every two minutes;
+          # this keeper tick starts its 9-minute pass (one at a time: line.yml's concurrency group queues the next)
           if python3 -c "import json,sys; sys.exit(0 if json.load(open('ops/cadence.json')).get('line') is True else 1)" 2>/dev/null; then
-            echo "line on: slips are captured by line.yml" | tee "$RUNNER_TEMP/slips.txt"; exit 0
+            gh workflow run line.yml --repo "$GITHUB_REPOSITORY" --ref main && echo "line on: line.yml pass dispatched" | tee "$RUNNER_TEMP/slips.txt" \
+              || { echo "line dispatch failed: slipwatch runs this tick" | tee "$RUNNER_TEMP/slips.txt"; python3 templates/slipwatch.py run | tee -a "$RUNNER_TEMP/slips.txt" || true; }
+            exit 0
           fi
           python3 templates/slipwatch.py run | tee "$RUNNER_TEMP/slips.txt" | tee -a "$GITHUB_STEP_SUMMARY" || echo "slipwatch failed" >> "$GITHUB_STEP_SUMMARY"
       - name: Sweep
