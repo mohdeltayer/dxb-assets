@@ -1825,3 +1825,8 @@ the same skull key art (with and without the logo, two crops, the red Digital De
    fixed 76 px.
 Replay: "Until Dawn 2 music v1" in ops/replay-set.json for assets and text_fit. Unchanged: official pictures only,
 the 2x cap, the 1 and 7 Dec layout, the four hard stops. [Same picture, 12 Dec 2026]
+
+## A Reel never goes out without a cover (Mohammad, 13 Dec 2026)
+The cover step never leaves a Reel without its opening card. If the normal cover cannot be built, the story's own
+official picture is shown whole on our ground with the hook and the jingle (opener.safe_cover). A rebuild of a story
+keeps its own cover art. Detail: CLAUDE.md under the same heading.

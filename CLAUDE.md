@@ -1176,3 +1176,12 @@ the same skull key art (with and without the logo, two crops, the red Digital De
    fixed 76 px.
 Replay: "Until Dawn 2 music v1" in ops/replay-set.json for assets and text_fit. Unchanged: official pictures only,
 the 2x cap, the 1 and 7 Dec layout, the four hard stops. [Same picture, 12 Dec 2026]
+
+## A Reel never goes out without a cover (Mohammad, 13 Dec 2026, covers round 2, item 1)
+Case: 007, Crossfire, Humankind II, Lords of the Fallen II, Game Pass and The Witcher 4 wishlists went out with the body
+as the first frame: the cover step crashed (`opener.band_frame` had no frame size, a NameError; Rayman's hook glued «و»
+to a Latin name). Fixed: band_frame takes reel's size; a glued prefix on the cover hook is spaced («و Xbox»); when the
+cover step still fails, `opener.safe_cover` puts the story's own official picture (a still in its footage, else a frame
+of its first clip) whole on our ground with the hook and the jingle ahead of the Reel. A rebuild keeps its own cover
+art (the repeat rule counts other stories' covers only). Render replay 49020777055: 10 of 10 pass, each with a cover.
+Unchanged: today's covers, the one-pattern switch (off), the four hard stops.

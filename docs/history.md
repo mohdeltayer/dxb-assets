@@ -4744,3 +4744,15 @@ Replay: "Until Dawn 2 music v1" in ops/replay-set.json for assets and text_fit. 
 the 2x cap, the 1 and 7 Dec layout, the four hard stops. [Same picture, 12 Dec 2026]
 
 Why: Mohammad's order of 12 Dec after the Until Dawn 2 music v1 Reel. Count at the order: since 1 Dec, the Reels whose still pictures could be read (4 with three or more stills on screen) had one with three or more stills of the same artwork (this one); v2 built from the PlayStation Blog article's own pictures.
+
+## Cover crash fix, 13 Dec 2026
+Mohammad's covers round 2, item 1. Six Reels (007 First Light, Crossfire, Humankind II, Lords of the Fallen II, Game
+Pass January, The Witcher 4 wishlists) and earlier ones (Duskbloods, Professor Layton, Warframe, the GOTY Reel) went
+out with the body first: qc warnings read "opener: NameError: name 'W' is not defined" (band_frame, added 10 Dec for the
+2x band cover, used W and H that the module never defined); Rayman Legends Retold's cover stopped on «وXbox» (glued
+prefix). The 10 Dec TypeError (game_short as a list) was already fixed in build. Fix: band_frame reads reel.W and
+reel.H; _tidy spaces a one-letter prefix before a Latin word on the cover hook; render_job calls opener.safe_cover when
+build returns nothing and the Reel did not grow (the official picture whole on the template ground, the text layer, the
+jingle, joined ahead; never a frame of our own Reel); fresh_only leaves the story's own earlier covers out of the repeat
+rule (a rebuild keeps its art). Render replay 49020777055 on the ten latest jobs: 10 of 10 pass, every one with a cover
+(Game Pass, Witcher 4 wishlists, Humankind II, Lords of the Fallen II and 007 included).
