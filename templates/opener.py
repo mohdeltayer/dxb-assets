@@ -223,6 +223,7 @@ def _tidy(v):
     t = '\n'.join(' '.join(ln.split()) for ln in str(v).split('\n') if ln.strip())
     t = re.sub(r'^[\u0621-\u064A]+\s*:\s*', '', t)
     t = re.sub(r'(^|\s)لـ\s*(?=[A-Za-z])', r'\1للعبة ', t)   # «لـ Marvel's» flips at a line end (5 Dec 2026)
+    t = re.sub(r'(^|\s)([وفبك])ـ?(?=[A-Za-z])', r'\1\2 ', t)   # «وXbox» flips on screen: «و Xbox» (13 Dec 2026: a glued prefix crashed the Rayman cover)
     if re.match(r'[A-Za-z&]', t):
         t = 'لعبة ' + t
     return t
@@ -866,8 +867,10 @@ def band_frame(im, out):
     picture place, never a blur of itself (Mohammad, 10 Dec 2026, rule 10)."""
     from PIL import Image
     import fast_ar as A
-    g = A._waves(W, H, 'stylized', seed=7).convert('RGB')
-    k = min(W / im.width, 1.5)
+    import reel
+    W, H = reel.W, reel.H                       # the module had no W/H: NameError, the Reel went out with no cover
+    g = A._waves(W, H, 'stylized', seed=7).convert('RGB')   # (007, Humankind II, Lords of the Fallen II, Game Pass,
+    k = min(W / im.width, 1.5)                              # The Witcher 4 wishlists; fixed 13 Dec 2026)
     fw, fh = round(im.width * k), round(im.height * k)
     fr = im.resize((fw, fh), Image.LANCZOS)
     g.paste(fr, ((W - fw) // 2, 580 if fh <= 620 else max(520, (H - fh) // 2)))
@@ -1781,6 +1784,88 @@ def build(job, upath, video, resolved=None):
     return (f'opening card «{kind_text(job) if not opt.get("text") else opt["text"]}», jingle {style}, on {sh[0]} at {float(sh[1] or 0):.2f} s, '
             f'focus {focus:.2f}; behind the text luma {mean:.0f}, spread {spread:.0f}, shadow x{min(strength, 1.9):.2f} '
             f'(tried {tried})')
+
+
+def safe_cover(job, upath, video):
+    """The last-resort cover (Mohammad, 13 Dec 2026, round 2 item 1: a Reel never goes out without a cover). Runs only
+    when build() failed. The story's own official picture (a still in its footage, else a frame of its first footage
+    clip) whole on the template ground (band_frame), the cover text layer over it when it draws, the jingle, joined
+    ahead of the Reel. Every step has a plainer fallback; the picture is never a frame of our own Reel."""
+    import reel
+    from PIL import Image
+    W, H = reel.W, reel.H
+    tmp = tempfile.mkdtemp(prefix='safecover-')
+    try:
+        v, a = _probe(video)
+        num, den = (v.get('r_frame_rate') or '30/1').split('/')
+        fps = float(num) / float(den or 1)
+        secs = SECS
+        src, how = None, ''
+        foot = [f for f in job.get('footage') or [] if isinstance(f, dict) and f.get('file')
+                and os.path.exists(os.path.join(upath, f['file']))]
+        stills = [f for f in foot if str(f['file']).lower().endswith(('.jpg', '.jpeg', '.png', '.webp'))
+                  and '-gfx-' not in f['file'] and f.get('kind') != 'voice']
+        stills.sort(key=lambda f: 0 if f.get('kind') == 'keyart' else 1)
+        for f in stills:
+            try:
+                src = Image.open(os.path.join(upath, f['file'])).convert('RGB')
+                how = f"still {f['file']}"
+                break
+            except Exception:                   # noqa: BLE001
+                src = None
+        if src is None:
+            clips = [f for f in foot if str(f['file']).lower().endswith(('.mp4', '.mov', '.mkv', '.webm', '.m4v'))]
+            shots = [s for s in job.get('shots') or [] if isinstance(s, (list, tuple)) and len(s) > 1
+                     and isinstance(s[1], (int, float)) and any(c['file'] == s[0] for c in clips)]
+            tries = ([(s[0], float(s[1]) + 1.0) for s in shots[:3]] + [(c['file'], 8.0) for c in clips[:2]])
+            for fn, t in tries:
+                fr = f'{tmp}/grab.png'
+                r = subprocess.run(['ffmpeg', '-nostdin', '-y', '-v', 'error', '-ss', f'{t:.3f}', '-i',
+                                    os.path.join(upath, fn), '-frames:v', '1', fr])
+                if r.returncode == 0 and os.path.exists(fr):
+                    src, how = Image.open(fr).convert('RGB'), f'frame of {fn} at {t:.1f} s'
+                    break
+        if src is None:
+            raise RuntimeError('no official picture on disk for the last-resort cover')
+        frame = f'{tmp}/frame.png'
+        band_frame(src, frame)
+        layers = []
+        try:
+            opt = job['opener'] if isinstance(job.get('opener'), dict) else {}
+            png, _ = card_png(job, opt, f'{tmp}/card.png')
+            layers = ['-loop', '1', '-t', f'{secs:.3f}', '-i', png]
+        except HookUnreadable:
+            raise
+        except Exception as e:                  # noqa: BLE001
+            print(f'opener: last-resort cover without its text layer ({type(e).__name__}: {e})', flush=True)
+        ar = int(a['sample_rate']) if a else 48000
+        ch = int(a.get('channels') or 2) if a else 2
+        try:
+            a_src = None if job.get('voice_open') else jingle_wav(job.get('jingle') or flavour(job), secs, tmp)
+        except Exception:                       # noqa: BLE001
+            a_src = None
+        vin = ['-loop', '1', '-framerate', f'{fps:.3f}', '-t', f'{secs:.3f}', '-i', frame]
+        ain = (['-t', f'{secs:.3f}', '-i', a_src] if a_src else
+               ['-f', 'lavfi', '-t', f'{secs:.3f}', '-i', f'anullsrc=r={ar}:cl=stereo'])
+        ai = 2 if layers else 1
+        vf = (f"[0:v]scale={W}:{H}:flags=lanczos,fps={fps:.3f},setsar=1,format=yuv420p[bg];"
+              + ("[bg][1:v]overlay=0:0[v]" if layers else "[bg]null[v]"))
+        af = f"[{ai}:a]aresample={ar},aformat=channel_layouts={'stereo' if ch == 2 else 'mono'}[a]"
+        subprocess.run(['ffmpeg', '-nostdin', '-y', '-v', 'error', *vin, *layers, *ain,
+                        '-filter_complex', vf + ';' + af, '-map', '[v]', '-map', '[a]', '-t', f'{secs:.3f}',
+                        '-c:v', 'libx264', *reel.FINAL_ENC, '-pix_fmt', 'yuv420p', '-r', f'{fps:.3f}',
+                        '-c:a', 'aac', '-b:a', '192k', '-ar', str(ar), '-ac', str(ch), f'{tmp}/opener.mp4'], check=True)
+        subprocess.run(['ffmpeg', '-nostdin', '-y', '-v', 'error', '-i', f'{tmp}/opener.mp4', '-i', os.path.abspath(video),
+                        '-filter_complex', f'[0:v]fps={fps:.3f},setsar=1[v0];[1:v]fps={fps:.3f},setsar=1[v1];'
+                        f'[0:a]aresample={ar}[a0];[1:a]aresample={ar}[a1];[v0][a0][v1][a1]concat=n=2:v=1:a=1[v][a]',
+                        '-map', '[v]', '-map', '[a]', '-c:v', 'libx264', *reel.FINAL_ENC, '-pix_fmt', 'yuv420p',
+                        '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', f'{tmp}/joined.mp4'], check=True)
+        shutil.move(f'{tmp}/joined.mp4', video)
+        job['cover_fallback'] = 'last-resort'
+        job['cover_reason'] = f'the cover step failed; last-resort cover on {how}'
+        return f'last-resort cover on {how}' + ('' if layers else ' (no text layer)')
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
 
 
 if __name__ == '__main__' and sys.argv[1:2] == ['limit']:   # opener.py limit (needs the Dubai font)
