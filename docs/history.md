@@ -4756,3 +4756,6 @@ build returns nothing and the Reel did not grow (the official picture whole on t
 jingle, joined ahead; never a frame of our own Reel); fresh_only leaves the story's own earlier covers out of the repeat
 rule (a rebuild keeps its art). Render replay 49020777055 on the ten latest jobs: 10 of 10 pass, every one with a cover
 (Game Pass, Witcher 4 wishlists, Humankind II, Lords of the Fallen II and 007 included).
+
+## Mode and feature names are not other games (12 Dec 2026, 21:45Z)
+Case: the Halo: Campaign Evolved Firefight Reel (render 2 of 2) ran four shots of Step Theater, an unrelated cartoon game, because the spoken «وضع المشاهدة Theater» was read as a second game and game_footage added its Steam trailer; Marathon's Deathmatch story fell the same way earlier that day. Both were dropped (footage). Fix: render_job.games_named skips a Latin name within two words after a mode, map or feature word, or after «كل». Replay of the last 10 jobs: 8 pass; Halo and Marathon reached qc and timed out at the replay's 15-minute cap with 35 replay jobs running (Halo times out on main as well).
