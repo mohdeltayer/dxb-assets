@@ -312812,5 +312812,239 @@
   "sound": "bed:launch (no official video with usable sound: the PlayStation page hero loop has no audio; the story's pictures are the PlayStation Blog's own)",
   "footage": false,
   "upload_secs": 6.0
+ },
+ {
+  "name": "minecraft-switch-2-mouse-mode-nintendo-reel-v2.mp4",
+  "profile": "standard",
+  "at": "2026-12-12T09:14Z",
+  "stages": {
+   "checks": 4.6,
+   "montage": 18.9,
+   "text": 90.3,
+   "audio": 0.5,
+   "outro": 26.0
+  },
+  "total": 140.3,
+  "lane": "runner",
+  "queued_at": "2026-12-12T09:12Z",
+  "finished_at": "2026-12-12T09:14Z",
+  "render_min": 2.34,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "minecraft-mouse-mode-nintendo-hero.jpg",
+    "still": true,
+    "zoom": 1.88
+   },
+   {
+    "shot": 1,
+    "file": "minecraft-deep-freeze-game-drop-nintendo-1.mp4",
+    "start": 6.32,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 2.86,
+    "rows": 720,
+    "zoom": 0.84,
+    "zoom_fill": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 2,
+    "file": "minecraft-deep-freeze-game-drop-nintendo-1.mp4",
+    "start": 24.68,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 2.86,
+    "rows": 720,
+    "zoom": 0.84,
+    "zoom_fill": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 3,
+    "file": "minecraft-deep-freeze-game-drop-nintendo-1.mp4",
+    "start": 29.26,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 2.86,
+    "rows": 720,
+    "zoom": 0.84,
+    "zoom_fill": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 4,
+    "file": "minecraft-deep-freeze-game-drop-nintendo-1.mp4",
+    "start": 33.0,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 2.86,
+    "rows": 720,
+    "zoom": 0.84,
+    "zoom_fill": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 5,
+    "file": "minecraft-deep-freeze-game-drop-nintendo-1.mp4",
+    "start": 40.74,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 2.86,
+    "rows": 720,
+    "zoom": 0.84,
+    "zoom_fill": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 6,
+    "file": "minecraft-deep-freeze-game-drop-nintendo-1.mp4",
+    "start": 51.32,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 2.86,
+    "rows": 720,
+    "zoom": 0.84,
+    "zoom_fill": 2.67,
+    "lowbit": true
+   }
+  ],
+  "source_summary": {
+   "min_height": 720,
+   "max_zoom": 1.88,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 2.67,
+   "lowbit_shots": 6
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": true,
+   "tool": "cocktail-fork",
+   "clean": true,
+   "separate_secs": 10.4,
+   "audio_secs": 41.2,
+   "music_pct": 61.4,
+   "leak_pct": 0.5,
+   "thresholds": {
+    "leak_max_pct": 5.0,
+    "music_min_pct": 40.0
+   },
+   "cache": {
+    "hit": 0,
+    "miss": 3
+   },
+   "effects_shots": 6,
+   "mix_secs": 7.5,
+   "secs": 18.7,
+   "station": "F2",
+   "step_a": {
+    "applied": false,
+    "tool": "cocktail-fork",
+    "clean": false,
+    "separate_secs": 11.9,
+    "audio_secs": 48.2,
+    "music_pct": 35.8,
+    "leak_pct": 0.7,
+    "thresholds": {
+     "leak_max_pct": 5.0,
+     "music_min_pct": 40.0
+    },
+    "cache": {
+     "hit": 0,
+     "miss": 3
+    },
+    "reason": "music only 35.8% of the track (< 40.0%)",
+    "secs": 19.2
+   },
+   "stretch": {
+    "start": 24.5,
+    "end": 55.68,
+    "score": 0.7482,
+    "ref_score": 0.9032
+   }
+  },
+  "cover_source": "key art",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -18.47,
+   "input_tp": 0.0,
+   "gain_db": -1.0,
+   "target": -14.0,
+   "card_untouched_from": 32.176,
+   "result": "fixed",
+   "what": "body -18.5 LUFS, 0.0 dBTP: one gain of -1.00 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 34.4,
+   "still_share": 0.312,
+   "longest_still": 4.9,
+   "cuts_per_10s": 2.8,
+   "held_under_text": 0.0,
+   "secs": 32.1,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 5.8,
+   "shots": 10.2,
+   "checks": 42.8,
+   "render": 220.8,
+   "after": 33.2
+  },
+  "softgate": {
+   "warnings": 5,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 2,
+     "step": "frames",
+     "why": "moved to minecraft-deep-freeze-game-drop-nintendo-1.mp4 at 24.68 s (no clear subject (77% empty); soft or blurred (2.9); soft or blurred (3.7))"
+    },
+    {
+     "kind": "text",
+     "slot": "line 2",
+     "step": "a",
+     "why": "1.9 s of 4.8 s: shot 3 lengthened by 2.98 s"
+    },
+    {
+     "kind": "text",
+     "slot": "line 3",
+     "step": "a",
+     "why": "4.0 s of 5.6 s: shot 5 lengthened by 1.69 s"
+    },
+    {
+     "kind": "text",
+     "slot": "line 4",
+     "step": "a",
+     "why": "1.9 s of 5.1 s: shot 6 lengthened by 3.26 s"
+    },
+    {
+     "kind": "sound",
+     "slot": "reel",
+     "step": "f2",
+     "why": "music 35.8% of the track (< 40%) under 6 shot(s) from other moments; music-led stretch at 24.5 s (music 61.4%)"
+    }
+   ]
+  },
+  "runner": "actions",
+  "cores": 4,
+  "job_secs": 313,
+  "mem_total_mb": 15983,
+  "mem_start_mb": 1412,
+  "peak_mem_mb": 3990,
+  "disk_total_mb": 147813,
+  "disk_start_mb": 61304,
+  "peak_disk_mb": 63113,
+  "min_disk_free_mb": 84683,
+  "setup_min": 0.48,
+  "story": "minecraft-switch-2-mouse-mode-nintendo"
  }
 ]
