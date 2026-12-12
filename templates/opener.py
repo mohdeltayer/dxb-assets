@@ -1338,7 +1338,7 @@ def art_rank(v, shift):
             v.get('subject') in ('face', 'figure'), bool(v.get('ok')))
 
 
-def hook_shift(frame, box, verify=None, logos=()):
+def hook_shift(frame, box, verify=None, logos=(), low=False):
     """Pixels to move the hook block down (7 Dec 2026, 2): the calmest band in the upper half, never across a face or
     read text. Detail is measured as edge strength under the block (a logo, a face, a busy figure all score high);
     0 keeps the hook under the chip. None when every place in the upper half crosses a face."""
@@ -1370,6 +1370,8 @@ def hook_shift(frame, box, verify=None, logos=()):
     edges = Image.open(frame).convert('L').resize((W // 4, H // 4)).filter(ImageFilter.FIND_EDGES)
     x0, y0, x1, y1 = box
     limit = min(int(H * HOOK_HALF), reel.GRID_TOP + W * 4 // 3) - 10
+    if low:                                     # rule 5 (12 Dec 2026, one cover pattern): the calmest area anywhere in the
+        limit = reel.GRID_TOP + W * 4 // 3 - 10 # 3:4 grid window, the lower part too when the face fills the upper part
     cands = []
     for s in range(0, max(1, limit - int(y1)) + 1, 20):
         hit = lambda os_: [o for o in os_ if o[0] * W < x1 and o[2] * W > x0 and o[1] * H < y1 + s and o[3] * H > y0 + s]
@@ -1470,6 +1472,10 @@ def logo_file(job, upath, tmp):
     m = re.match(r'steam:(\d+)', str(job.get('footage_source') or ''))
     if m and int(m.group(1)) not in apps:
         apps.append(int(m.group(1)))
+    if not apps and one_pattern():              # rung 4 (12 Dec 2026): the game's own logo, from the app the store names
+        a_ = steam_app(job.get('game_short') or job.get('game')) or steam_app(job.get('game'))
+        if a_:
+            apps.append(int(a_))
     for app in apps[:2]:
         for k_, url in enumerate(FP.steam_assets(app)['logo']):   # the store's own asset list first (hashed paths)
             try:
@@ -1660,7 +1666,7 @@ def build(job, upath, video, resolved=None):
             fr = place(art, focus, n)
             mean, spread = frame_score(fr, box)
             v = dict(v, rules_ok=v['ok'], note=kind_, motion=(False, 0.0, kind_), url=url_, src=art)
-            sft_ = hook_shift(fr, box, verify=clear_of(art, focus, mask), logos=art_logos(art, focus))   # a clean place for the hook in the upper
+            sft_ = hook_shift(fr, box, verify=clear_of(art, focus, mask), logos=art_logos(art, focus), low=one)   # a clean place for the hook in the upper
                                                     # half (7 Dec 2026, 2), confirmed by the cover judge itself
             v['shift'] = sft_
             if sft_ is not None:                    # the judge read the crop with the hook moved: under-text is cleared
@@ -1943,7 +1949,7 @@ def build(job, upath, video, resolved=None):
                   'the most readable one is used', flush=True)
         frame = f'{tmp}/f{i}.png'                   # the opening card is a still frame of the news (2 Dec 2026)
         sft = (v['shift'] if ka_pick and 'shift' in v else   # the place the key art was chosen with (7 Dec 2026)
-               hook_shift(frame, box))              # the hook clear of faces and the art's own logo (7 Dec 2026, 2)
+               hook_shift(frame, box, low=one))     # the hook clear of faces and the art's own logo (7 Dec 2026, 2)
         shade = False
         if one and n != 299:                        # rule 5: read the place the hook takes; a soft shade behind the text
             png_, box_ = card_png(job, opt, f'{tmp}/card-probe.png', shift=sft or 0)   # only when it does not read
