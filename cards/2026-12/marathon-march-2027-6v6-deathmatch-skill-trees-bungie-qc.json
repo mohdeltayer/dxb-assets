@@ -310,13 +310,13 @@
    "why": "audio split not applied (music only 16.4% of the track (< 40.0%)) on a trailer track under 13 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or our "
   }
  ],
- "job_to_pass_min": 15.4,
- "at": "2026-12-12T18:28:44Z",
+ "job_to_pass_min": 21.7,
+ "at": "2026-12-12T18:43:45Z",
  "findings": [],
  "notes": [
   "first frame: shot 0 marathon-march-2027-6v6-deathmatch-skill-trees-bungie-marathon-symbiosis-gameplay-enus.mp4 starts at 0.0 s, the video at 3.02 s; its first 3.02 s are lost",
   "length 30.4 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
-  "render_job: audio split: not applied, audio as rendered; reason music only 16.4% of the track (< 40.0%); music_pct 16.4; leak_pct 2.4; cache {'hit': 0, 'miss': 8}; separate_secs 12.1; secs 15.9",
+  "render_job: audio split: not applied, audio as rendered; reason music only 16.4% of the track (< 40.0%); music_pct 16.4; leak_pct 2.4; cache {'hit': 8, 'miss': 0}; separate_secs 2.9; secs 3.7",
   "render_job: lifeless: {\"score\": 19.9, \"still_share\": 0.192, \"longest_still\": 1.4, \"cuts_per_10s\": 1.6, \"held_under_text\": 0.0, \"secs\": 31.3, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
  ],
  "autofixed": [
@@ -372,23 +372,23 @@
  "person_shown": "n/a",
  "sound": "trailer-music (ladder b: audio split not applied (music only 16.4% of the track (< 40.0%)) on a trailer track under 13 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or our bed.)",
  "shot_read": {
-  "secs": 127.2,
+  "secs": 46.5,
   "files": {
    "marathon-march-2027-6v6-deathmatch-skill-trees-bungie-marathon-symbiosis-gameplay-enus.mp4": {
-    "secs": 46.6,
+    "secs": 46.5,
     "cached": false,
     "stages": {
-     "decode": 24.3,
-     "autofocus": 41.2,
-     "ocr": 41.2,
-     "smear": 46.2,
-     "scenes": 46.5
+     "decode": 24.4,
+     "autofocus": 40.7,
+     "ocr": 40.7,
+     "smear": 46.1,
+     "scenes": 46.4
     },
     "incomplete": "0 of 219 frames not read in 45 s"
    },
    "marathon-march-2027-6v6-deathmatch-skill-trees-bungie-marathon-symbiosis-expedition-en.mp4": {
-    "secs": 40.0,
-    "cached": false,
+    "secs": 0.0,
+    "cached": true,
     "stages": {
      "decode": 18.8,
      "autofocus": 30.6,
@@ -399,8 +399,8 @@
     "incomplete": null
    },
    "marathon-march-2027-6v6-deathmatch-skill-trees-bungie-marathon-accolades-en.mp4": {
-    "secs": 28.3,
-    "cached": false,
+    "secs": 0.0,
+    "cached": true,
     "stages": {
      "decode": 13.7,
      "autofocus": 24.5,
@@ -411,8 +411,8 @@
     "incomplete": null
    },
    "deathmatch-reveal-trailer.mp4": {
-    "secs": 12.4,
-    "cached": false,
+    "secs": 0.0,
+    "cached": true,
     "stages": {
      "decode": 5.3,
      "autofocus": 12.1,
@@ -427,15 +427,14 @@
  "stations": {},
  "job_path": "jobs/done/marathon-march-2027-6v6-deathmatch-skill-trees-bungie.json",
  "stage_minutes": {
-  "queue": 0.03,
+  "queue": 6.73,
   "setup": 0.2,
-  "fetch": 1.17,
+  "fetch": 0.68,
   "shots": 5.28,
-  "checks": 2.35,
-  "render": 4.48,
-  "after": 1.33,
-  "upload": 0.12,
-  "job": 14.63
+  "checks": 2.32,
+  "render": 4.34,
+  "after": 1.34,
+  "job": 13.97
  },
  "job_after_autofix": {
   "name": "marathon-march-2027-6v6-deathmatch-skill-trees-bungie",
