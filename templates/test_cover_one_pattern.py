@@ -46,7 +46,8 @@ class OffSwitch(unittest.TestCase):
     def test_off_reads_cadence(self):
         keep = os.environ.pop('COVER_ONE_PATTERN', None)
         try:
-            self.assertFalse(O.one_pattern())
+            c = json.load(open(O.CADENCE, encoding='utf-8'))
+            self.assertEqual(O.one_pattern(), bool(c.get('cover_one_pattern')))
         finally:
             if keep is not None:
                 os.environ['COVER_ONE_PATTERN'] = keep
@@ -62,7 +63,8 @@ class OffSwitch(unittest.TestCase):
             self.assertIsNone(O.fallback_cover({'name': 'x'}, '/nonexistent', '/nonexistent.mp4'))
 
     def test_off_rebuild_still_skips_its_own_art(self):
-        keep = (FP.recent_covers, FP.recent_covers_all, FP.dhash)
+        keep = (FP.recent_covers, FP.recent_covers_all, FP.dhash, O.steam_screens)
+        O.steam_screens = lambda job, n=4: []
         FP.recent_covers = lambda g, d=14: [{'url': 'u1', 'name': 'job-a', 'at': '2026-12-11', 'kind_used': 'story image'}]
         FP.recent_covers_all = lambda d=1, skip_game=None: []
         FP.dhash = lambda p, size=8: None
@@ -71,9 +73,13 @@ class OffSwitch(unittest.TestCase):
                 self.assertEqual(O.fresh_only({'game': 'G', 'name': 'job-a'}, [('story image (official)', 'p', 'u1')]), [])
             with Switch(True):               # a rebuild keeps its own art; another story's cover still counts
                 self.assertEqual(len(O.fresh_only({'game': 'G', 'name': 'job-a'}, [('story image (official)', 'p', 'u1')])), 1)
-                self.assertEqual(O.fresh_only({'game': 'G', 'name': 'job-b'}, [('story image (official)', 'p', 'u1')]), [])
+                # round 2, 3c (13 Dec 2026): the repeat rule never bars a game's only official art
+                self.assertEqual(len(O.fresh_only({'game': 'G', 'name': 'job-b'}, [('story image (official)', 'p', 'u1')])), 1)
+                O.steam_screens = lambda job, n=4: [('screenshot (Steam, official)', 's', 'u2')]
+                self.assertEqual(O.fresh_only({'game': 'G', 'name': 'job-b'}, [('story image (official)', 'p', 'u1')]),
+                                 [('screenshot (Steam, official)', 's', 'u2')])
         finally:
-            FP.recent_covers, FP.recent_covers_all, FP.dhash = keep
+            FP.recent_covers, FP.recent_covers_all, FP.dhash, O.steam_screens = keep
 
 
 class RuleOne(unittest.TestCase):
@@ -148,9 +154,12 @@ class RuleTwo(unittest.TestCase):
         self.assertNotIn(400, O.OVER)
 
     def test_past_2x_is_never_the_cover(self):
-        im = Image.new('RGB', (600, 900), (10, 10, 10))   # a 600x900 capsule needs 2.13x to fill 9:16
+        im = Image.new('RGB', (450, 800), (10, 10, 10))   # needs 2.4x to fill 9:16: over the cover's 2.2x
         O.place_one(im, 0.5, os.path.join(self.tmp, 'f.png'), 401)
         self.assertIn(401, O.OVER)
+        im = Image.new('RGB', (600, 900), (10, 10, 10))   # 2.13x: a cover still may take it (round 2, 3a)
+        O.place_one(im, 0.5, os.path.join(self.tmp, 'g.png'), 402)
+        self.assertNotIn(402, O.OVER)
 
     def test_ladder_order(self):
         kinds = ['key art (Steam portrait)', 'key art (kept)', 'story image (official)', 'key art (store hero)',
@@ -219,3 +228,44 @@ class RuleFour(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+class RoundTwo(unittest.TestCase):
+    """Covers, one pattern, round 2 (Mohammad, 13 Dec 2026)."""
+
+    def test_glued_prefix_spaced(self):
+        self.assertEqual(O._tidy('وصلت Rayman إلى Switch وXbox'), 'وصلت Rayman إلى Switch و Xbox')
+
+    def test_today_when_nothing_meets_the_rule(self):
+        calls = []
+
+        def fake(job, upath, video, resolved=None):
+            calls.append(O.one_pattern())
+            if O.one_pattern():
+                raise O.TodayCover('art: key art: needs 2.4x')
+            return 'today note'
+        keep = O._build
+        O._build = fake
+        try:
+            with Switch(True):
+                j = {'name': 'x'}
+                self.assertEqual(O.build(j, '/u', '/v.mp4'), 'today note')
+                self.assertEqual(calls, [True, False])
+                self.assertEqual(j['cover_fallback'], 'today')
+                self.assertTrue(O.one_pattern())        # the switch reads on again afterwards
+        finally:
+            O._build = keep
+
+    def test_lettering_moves_the_crop(self):
+        keep = O.logo_blobs
+        O.logo_blobs = lambda art: [(0.52, 0.29, 0.95, 0.40)]   # METRO on its square store art
+        try:
+            f = O.lettering_safe_focus('x', 0.5625, 0.3)
+            x0 = f * (1 - 0.5625)
+            self.assertTrue(x0 <= 0.52 and x0 + 0.5625 >= 0.95 or x0 >= 0.95 or x0 + 0.5625 <= 0.52)
+        finally:
+            O.logo_blobs = keep
+
+    def test_cut_lettering_fails_rule_four(self):
+        self.assertTrue(O.logo_problems([(0.6, 0.3, 1.4, 0.4)]))
+        self.assertFalse(O.logo_problems([(1.1, 0.3, 1.4, 0.4)]))
