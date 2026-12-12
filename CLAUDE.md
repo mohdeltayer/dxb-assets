@@ -1088,3 +1088,18 @@ built and not scheduled over 30 minutes is the work-order alarm "built-unschedul
 (events.md rows with a Dubai time, ops/cadence.json "live_events") the Instagram silence alarm runs at every hour, and
 a board line keeping Instagram clear with no hold from Mohammad is the alarm "ig-kept-clear". Never a stop; the four
 hard stops and the 24-hour drop are unchanged. Replay: `python3 ops/replay/run.py date`.
+
+Station F, sound (Mohammad, 11 Dec 2026, F1 to F5; `templates/station_sound.py`, switch "sound", off). F1: charts,
+sales and numbers Reels (template numbers, story class numbers, kind famitsu, or news kind numbers, sales, chart) take
+our bed; a trailer track in such a job is ignored (render_job.run and check, before anything reads the track). F2: when
+the audio split does not apply because the music is under 40% of the track stretch and the track runs under shots from
+other moments, the trailer's mix is not shipped: one try on a music-led stretch of the same trailer (the window of the
+Reel's length that reads least like effects, split once inside the station's budget), then our bed, labelled
+sound:bed-auto; this takes the place of the ladder's steps b and c for that case only (inside audio_split, before the
+music_only branch and sfxplan.guard). F3: the body evened to -14 LUFS with one plain gain, never past -1 dBTP, the end
+card and its jingle untouched (once the sound is final, on run, famitsu and breaking; the full trailer keeps its own
+pass to the same standard). F4: full_trailer, voiced (voice_master, narration, voice_open) and music_only jobs are
+exempt from F1 and F2. F5: the label is the render's (qc.json "sound", the log's last "render_job: sound:" line); a
+qc.json without a sound reads the render-times entry before the old default. The keeper's bed alarm counts bed-auto as
+our bed and leaves out numbers Reels on our bed by F1. Every step is stamped in job["stations"]["sound"]. Replay:
+`python3 ops/replay/run.py sound` (fixture ops/replay/sound-fixture.json).

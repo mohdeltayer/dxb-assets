@@ -620,11 +620,13 @@ def bed_alarms(times, now):
     for e in times or []:
         if not isinstance(e, dict) or not e.get('footage') or not isinstance(e.get('sound'), str):
             continue
+        if 'station F1' in e['sound']:          # a numbers Reel on our bed by order (sound station F1, 11 Dec 2026)
+            continue
         at = t(e.get('finished_at') or e.get('at'))
         if at and now - at <= dt.timedelta(hours=24):
             rows.append(e)
     last = rows[-BED_RUN:]
-    if len(last) < BED_RUN or not all(e['sound'].startswith('bed:') for e in last):
+    if len(last) < BED_RUN or not all(e['sound'].startswith(('bed:', 'bed-auto:')) for e in last):
         return []
     names = ', '.join(str(e.get('story') or e.get('name') or '?') for e in last)
     return [{'key': 'hop|bed|' + str(last[-1].get('story') or last[-1].get('name') or '?'), 'kind': 'bed',

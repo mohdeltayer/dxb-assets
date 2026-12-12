@@ -158,7 +158,8 @@ def sound_of(job, log=None):
     if tr and tr != 'bed':
         return 'trailer-voiced' if (job.get('speech_ok') or job.get('speech_keep')) else 'trailer'
     why = str(job.get('bed_reason') or '').strip()
-    return f"bed:{job.get('sound') or 'neon'}" + (f' ({why})' if why else '')
+    kind = 'bed-auto' if job.get('bed_auto') else 'bed'   # sound station F2's automatic bed (11 Dec 2026)
+    return f"{kind}:{job.get('sound') or 'neon'}" + (f' ({why})' if why else '')
 
 
 def person_shown(job):

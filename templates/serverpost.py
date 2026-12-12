@@ -554,7 +554,16 @@ def labels_for(job, story, qc):
     tpl = 'showcase' if job.get('layout') == 'showcase' else (job.get('template') or 'trailer')
     # the sound label is what was rendered (qc.json reads the render log's last "render_job: sound:" line), never the
     # job's request (Mohammad, 10 Dec 2026, rule 11: KOTOR v1 was labelled sound:trailer over our bed)
-    snd = (re.split(r'[:\s(]', str((qc or {}).get('sound') or '').strip()) or [''])[0] or 'trailer'
+    rendered = str((qc or {}).get('sound') or '').strip()
+    if not rendered:                            # sound station F5 (11 Dec 2026): a qc.json without a sound reads the
+        try:                                    # render's own render-times entry before the old default (on with the
+            import stations as ST_              # station only)
+            if ST_.enabled('sound'):
+                import station_sound as SS_
+                rendered = SS_.rendered_sound(job.get('out')) or ''
+        except Exception:                       # noqa: BLE001
+            rendered = ''
+    snd = (re.split(r'[:\s(]', rendered) or [''])[0] or 'trailer'
     if job.get('voice_master') or job.get('narration'):
         snd = 'voiced'
     g = story.get('genre')
