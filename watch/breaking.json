@@ -1,10 +1,11 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-12T20:05:19Z",
- "seq": 1665,
+ "generated_at": "2026-12-12T20:52:12Z",
+ "seq": 1666,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [
+ "items": [],
+ "recent": [
   {
    "id": 42485,
    "source": "Xbox (YouTube)",
@@ -25,9 +26,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1665
-  }
- ],
- "recent": [
+  },
   {
    "id": 42460,
    "source": "Xbox (YouTube)",
@@ -333,84 +332,13 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1630
-  },
-  {
-   "id": 41878,
-   "source": "Xbox Wire",
-   "source_kind": "official",
-   "title": "Brave the Flooded Banks of the Tigris in Gallipoli’s new Hanna Expedition",
-   "url": "https://news.xbox.com/en-us/2026/12/11/brave-the-flooded-banks-of-the-tigris-in-gallipolis-new-hanna-expedition/",
-   "published": "2026-12-11T20:30Z",
-   "first_seen": "2026-12-11T20:30:15Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Hanna_flooded-2730ca0a0bf43d711c47.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Hanna_5_Rain_Overlay-b00a073a2839b2e86328.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Gurkhas-8a11163c6ce1be0978ba.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://store-images.s-microsoft.com/image/apps.50187.14411885924193841.1121eba1-e3aa-40be-b04c-39f4abd8fc81.af83172e-eb35-42ac-8281-bd2e84d9db2f?w=400&h=600"
-    },
-    {
-     "type": "image",
-     "url": "https://assets.onestore.ms/cdnfiles/sfw-service-web-onestore-onerf-2017-11-8-12/store/common/images/xpalogo_black.png"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1628
-  },
-  {
-   "id": 41876,
-   "source": "Xbox (YouTube)",
-   "source_kind": "youtube",
-   "title": "KINGDOM HEARTS IV - TGA 2026 Trailer",
-   "url": "https://www.youtube.com/watch?v=bkChkHmGjg0",
-   "published": "2026-12-11T20:13Z",
-   "first_seen": "2026-12-11T20:20:05Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i3.ytimg.com/vi/bkChkHmGjg0/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=bkChkHmGjg0"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1627
-  },
-  {
-   "id": 41874,
-   "source": "Nintendo of America (YouTube)",
-   "source_kind": "youtube",
-   "title": "A Hero for the Ages.",
-   "url": "https://www.youtube.com/shorts/ok_tVfv5iOM",
-   "published": "2026-12-11T20:00Z",
-   "first_seen": "2026-12-11T20:10:14Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i4.ytimg.com/vi/ok_tVfv5iOM/hqdefault.jpg"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1626
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-12T20:05:14Z",
+  "last_poll_at": "2026-12-12T20:50:14Z",
   "sources_enabled": 112,
-  "sources_ok": 111,
+  "sources_ok": 112,
   "sources_failing": 0,
   "failed": []
  }
