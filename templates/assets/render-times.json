@@ -316768,5 +316768,223 @@
   "sound": "trailer-music (ladder b: audio split not applied (music only 28.9% of the track (< 40.0%)) on a trailer track under 7 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or our bed.)",
   "footage": true,
   "upload_secs": 6.0
+ },
+ {
+  "name": "fortnite-winterfest-2026-trailer-dec-17-ign-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-12T18:04Z",
+  "stages": {
+   "checks": 4.1,
+   "montage": 17.7,
+   "text": 26.8,
+   "audio": 0.5,
+   "outro": 8.9
+  },
+  "total": 57.9,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-12T18:03Z",
+  "finished_at": "2026-12-12T18:04Z",
+  "render_min": 0.97,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "fortnite-winterfest-2026-trailer-dec-17-ign-ign.mp4",
+    "start": 7.69,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24.0,
+    "mbps": 9.98,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 1,
+    "file": "fortnite-winterfest-2026-trailer-dec-17-ign-ign.mp4",
+    "start": 24.48,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24.0,
+    "mbps": 9.98,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "fortnite-winterfest-2026-trailer-dec-17-ign-ign.mp4",
+    "start": 38.44,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24.0,
+    "mbps": 9.98,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "fortnite-winterfest-2026-trailer-dec-17-ign-ign.mp4",
+    "start": 46.3,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24.0,
+    "mbps": 9.98,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 4,
+    "file": "fortnite-winterfest-2026-trailer-dec-17-ign-ign.mp4",
+    "start": 65.76,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24.0,
+    "mbps": 9.98,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 5,
+    "file": "fortnite-winterfest-2026-trailer-dec-17-ign-ign.mp4",
+    "start": 89.48,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24.0,
+    "mbps": 9.98,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 6,
+    "file": "fortnite-winterfest-2026-trailer-dec-17-ign-ign.mp4",
+    "start": 108.58,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24.0,
+    "mbps": 9.98,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 7,
+    "file": "fortnite-winterfest-2026-trailer-dec-17-ign-ign.mp4",
+    "start": 111.47,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24.0,
+    "mbps": 9.98,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 0.56,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 1.78,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "tool": "cocktail-fork",
+   "clean": false,
+   "separate_secs": 8.3,
+   "audio_secs": 50.5,
+   "music_pct": 30.4,
+   "leak_pct": 5.8,
+   "thresholds": {
+    "leak_max_pct": 5.0,
+    "music_min_pct": 40.0
+   },
+   "cache": {
+    "hit": 0,
+    "miss": 6
+   },
+   "reason": "music stem not clean (leftover 5.8% > 5.0%)",
+   "secs": 11.3,
+   "ladder": "d",
+   "fallback": "bed:launch"
+  },
+  "cover_source": "key art",
+  "lifeless": {
+   "score": 33.9,
+   "still_share": 0.291,
+   "longest_still": 2.1,
+   "cuts_per_10s": 0.5,
+   "held_under_text": 0.0,
+   "secs": 19.9,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 72.7,
+   "shots": 54.9,
+   "checks": 110.0,
+   "render": 102.1,
+   "after": 48.0
+  },
+  "softgate": {
+   "warnings": 4,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 1,
+     "step": "frames",
+     "why": "moved to fortnite-winterfest-2026-trailer-dec-17-ign-ign.mp4 at 24.48 s (face cut by the edge; soft or blurred (3.9))"
+    },
+    {
+     "kind": "picture",
+     "slot": 7,
+     "step": "a",
+     "why": "blocked (end slate): moved to fortnite-winterfest-2026-trailer-dec-17-ign-ign.mp4 at 111.47 s (evenly spaced)"
+    },
+    {
+     "kind": "text",
+     "slot": "line 1",
+     "step": "a",
+     "why": "2.6 s of 3.8 s: shot 2 lengthened by 1.3 s"
+    },
+    {
+     "kind": "sound",
+     "slot": "reel",
+     "step": "d",
+     "why": "audio split not applied (music stem not clean (leftover 5.8% > 5.0%)) on a trailer track under 7 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or o"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 389,
+  "queue_wait_secs": 2,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1216,
+  "peak_mem_mb": 2761,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 126333,
+  "peak_disk_mb": 127553,
+  "min_disk_free_mb": 118553,
+  "setup_min": 0.17,
+  "story": "fortnite-winterfest-2026-trailer-dec-17-ign",
+  "job_sha": "e1a100c29c6fa1dd4736f3d09a8a3ab70c87e45b",
+  "dispatches": 2,
+  "sound": "bed:launch (trailer sound refused: music stem not clean (leftover 5.8% > 5.0%))",
+  "footage": true
  }
 ]
