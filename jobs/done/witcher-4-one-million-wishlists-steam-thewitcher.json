@@ -30,69 +30,164 @@
  "shots": [
   [
    "tgaa-witcher4.mp4",
-   "auto",
-   3.8,
-   null
+   61.19,
+   4.47,
+   [
+    [
+     0.0,
+     0.623
+    ]
+   ]
   ],
   [
    "tgaa-witcher4.mp4",
-   "auto",
-   2.2,
-   null
+   3.74,
+   1.53,
+   [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.631,
+     0.347
+    ]
+   ]
   ],
   [
    "tgaa-witcher4.mp4",
-   "auto",
-   2.2,
-   null
+   3.74,
+   1.53,
+   [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.631,
+     0.347
+    ]
+   ]
   ],
   [
    "tgaa-witcher4.mp4",
-   "auto",
-   2.64,
-   null
+   3.74,
+   1.97,
+   [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.631,
+     0.379
+    ]
+   ]
   ],
   [
    "tgaa-witcher4.mp4",
-   "auto",
-   2.64,
-   null
+   3.74,
+   1.97,
+   [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.631,
+     0.379
+    ]
+   ]
   ],
   [
    "tgaa-witcher4.mp4",
-   "auto",
-   2.31,
-   null
+   3.74,
+   1.64,
+   [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.631,
+     0.324
+    ]
+   ]
   ],
   [
    "tgaa-witcher4.mp4",
-   "auto",
-   2.31,
-   null
+   3.74,
+   1.64,
+   [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.631,
+     0.324
+    ]
+   ]
   ],
   [
    "tgaa-witcher4.mp4",
-   "auto",
-   2.56,
-   null
+   3.74,
+   1.89,
+   [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.631,
+     0.335
+    ]
+   ]
   ],
   [
    "tgaa-witcher4.mp4",
-   "auto",
-   2.56,
-   null
+   3.74,
+   1.89,
+   [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.631,
+     0.335
+    ]
+   ]
   ],
   [
    "tgaa-witcher4.mp4",
-   "auto",
-   2.2,
-   null
+   3.74,
+   1.53,
+   [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.631,
+     0.347
+    ]
+   ]
   ],
   [
    "tgaa-witcher4.mp4",
-   "auto",
-   2.2,
-   null
+   3.74,
+   1.53,
+   [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.631,
+     0.347
+    ]
+   ]
   ]
  ],
  "lines": [
@@ -161,9 +256,9 @@
   [
    0,
    10,
-   "المصدر: حساب The Witcher الرسمي على X،\nولقطات من سي دي بروجيكت ريد (CD Projekt Red)",
+   "المصدر: حساب The Witcher الرسمي على X · اللقطات: CD Projekt",
    {
-    "size": 40,
+    "size": 32,
     "band": true
    }
   ]
@@ -185,9 +280,9 @@
  "source": "حساب The Witcher الرسمي على X، ولقطات من سي دي بروجيكت ريد (CD Projekt Red)",
  "date": "12 Dec 2026",
  "theme": "spectacle",
- "style": null,
+ "style": "lines",
  "template": "trailer",
- "skin": "fantasy",
+ "skin": "house",
  "cut": false,
  "track": "bed",
  "angle": {
@@ -287,5 +382,36 @@
    "result": "fixed",
    "what": "numbers Reel: our bed, the trailer track tgaa-witcher4.mp4 ignored"
   }
- ]
+ ],
+ "opener": {
+  "auto": true
+ },
+ "layout": "showcase",
+ "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+ "showcase_bg": "flat",
+ "showcase_rows": 3,
+ "showcase_fit": "full",
+ "story_blocks": true,
+ "head_size": 76,
+ "jingle": "stats",
+ "sound": "stats",
+ "freshness": {
+  "assets": [
+   {
+    "file": "tgaa-witcher4.mp4",
+    "kind": "video",
+    "date": "2026-12-11",
+    "how": "published"
+   },
+   {
+    "file": "witcher-4-one-million-wishlists-steam-thewitcher-the-witcher-4-cinematic-reveal-trailer-the-game-awards-2024.mp4",
+    "kind": "video",
+    "date": "2028-08-28",
+    "how": "steam upload stamp"
+   }
+  ],
+  "latest_release": null,
+  "actions": [],
+  "secs": 0.5
+ }
 }
