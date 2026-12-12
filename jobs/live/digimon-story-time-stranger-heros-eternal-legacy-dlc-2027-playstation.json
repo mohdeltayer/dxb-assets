@@ -258,7 +258,15 @@
  "stations": {
   "text_fit": {
    "result": "pass",
-   "at": "2026-12-12T12:11:16Z"
+   "at": "2026-12-12T12:11:27Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-12T12:11:27Z"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-12T12:11:27Z"
   }
  },
  "stations_log": [
@@ -266,6 +274,37 @@
    "result": "pass",
    "at": "2026-12-12T12:11:16Z",
    "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-12T12:11:27Z",
+   "station": "assets"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-12T12:11:27Z",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-12T12:11:27Z",
+   "station": "sound"
+  }
+ ],
+ "max_zoom": 2.0,
+ "line": {
+  "hash": "b79732141839e1f3",
+  "done": [
+   "assets",
+   "sound",
+   "text_fit"
+  ],
+  "at": "2026-12-12T12:11:27Z"
+ },
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
   }
  ]
 }
