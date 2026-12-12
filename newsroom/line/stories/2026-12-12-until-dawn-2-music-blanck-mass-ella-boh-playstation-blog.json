@@ -107,18 +107,25 @@
    "note": "publer gate (build, server: repository logs and snapshot, 52 posts): 2026-12-12-until-dawn-2-music-blanck-mass-ella-boh-playstation-blog: no scheduled or recent post of this story, game and topic",
    "at": "2026-12-12T06:17:17Z",
    "secs": 0.09
-  }
- },
- "inflight": {
+  },
   "template": {
-   "token": "2026-12-12T06:17:32Z",
-   "since": "2026-12-12T06:17:32Z"
+   "result": "fallback",
+   "note": "slip.yml gave no result in 30 minutes",
+   "at": "2026-12-12T06:47:37Z",
+   "secs": 1805.21
   }
  },
+ "inflight": {},
  "work": {},
- "stopped": null,
+ "stopped": {
+  "station": "template",
+  "reason": "other",
+  "note": "slip.yml gave no result in 30 minutes",
+  "at": "2026-12-12T06:47:37Z"
+ },
  "finished_at": null,
  "first_report_at": "2026-12-12T04:08:00Z",
  "deadline": "2026-12-13T04:08:00Z",
- "big": false
+ "big": false,
+ "outcome": "stopped: other"
 }
