@@ -189,11 +189,7 @@
  "template": "trailer",
  "skin": "fantasy",
  "cut": false,
- "track": [
-  "tgaa-witcher4.mp4",
-  0.0
- ],
- "track_from_first_shot": true,
+ "track": "bed",
  "angle": {
   "why_now": "The official Witcher account said on 11 Dec that The Witcher 4 passed 1 million wishlists in under 24 hours after its store page opened.",
   "what_it_means_here": "A huge early number for a game due in 2028; it shows how much players are waiting for CD Projekt Red's next Witcher."
@@ -230,7 +226,17 @@
  "stations": {
   "text_fit": {
    "result": "pass",
-   "at": "2026-12-12T10:11:34Z"
+   "at": "2026-12-12T10:11:41Z"
+  },
+  "assets": {
+   "result": "fixed",
+   "at": "2026-12-12T10:11:41Z",
+   "what": "1 kept key art of another game skipped"
+  },
+  "sound": {
+   "result": "fixed",
+   "at": "2026-12-12T10:11:41Z",
+   "what": "F1 numbers Reel: our bed, the trailer track tgaa-witcher4.mp4 ignored"
   }
  },
  "stations_log": [
@@ -238,6 +244,48 @@
    "result": "pass",
    "at": "2026-12-12T10:11:34Z",
    "station": "text_fit"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-12T10:11:41Z",
+   "what": "1 kept key art of another game skipped",
+   "station": "assets"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-12T10:11:41Z",
+   "station": "text_fit"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-12T10:11:41Z",
+   "what": "F1 numbers Reel: our bed, the trailer track tgaa-witcher4.mp4 ignored",
+   "station": "sound"
+  }
+ ],
+ "art_skip": [
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/dd1c19c4e41b120ddfa35734cc31f79254c25082/library_capsule_2x.jpg?t=1793900434"
+ ],
+ "max_zoom": 2.0,
+ "line": {
+  "hash": "4a8c4f8e5f81c5c0",
+  "done": [
+   "assets",
+   "sound",
+   "text_fit"
+  ],
+  "at": "2026-12-12T10:11:41Z"
+ },
+ "track_ignored": [
+  "tgaa-witcher4.mp4",
+  0.0
+ ],
+ "bed_reason": "numbers Reel: our bed, the trailer track ignored (station F1)",
+ "sound_station": [
+  {
+   "rule": "F1",
+   "result": "fixed",
+   "what": "numbers Reel: our bed, the trailer track tgaa-witcher4.mp4 ignored"
   }
  ]
 }

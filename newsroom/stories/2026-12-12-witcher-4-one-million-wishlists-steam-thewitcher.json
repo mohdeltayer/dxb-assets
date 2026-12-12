@@ -60,12 +60,22 @@
  "stations": {
   "text_fit": {
    "result": "pass",
-   "at": "2026-12-12T10:11:34Z"
+   "at": "2026-12-12T10:11:41Z"
   },
   "date": {
    "result": "pass",
    "at": "2026-12-12T10:10:59Z",
    "what": "deadline 13 Dec 10:10Z (an update with no time: 24 h from the door, 24 h 00 min left), Big"
+  },
+  "assets": {
+   "result": "fixed",
+   "at": "2026-12-12T10:11:41Z",
+   "what": "1 kept key art of another game skipped"
+  },
+  "sound": {
+   "result": "fixed",
+   "at": "2026-12-12T10:11:41Z",
+   "what": "numbers Reel: our bed, the trailer track tgaa-witcher4.mp4 ignored"
   }
  },
  "stations_log": [
@@ -79,6 +89,23 @@
    "at": "2026-12-12T10:10:59Z",
    "what": "deadline 13 Dec 10:10Z (an update with no time: 24 h from the door, 24 h 00 min left), Big",
    "station": "date"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-12T10:11:41Z",
+   "station": "text_fit"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-12T10:11:41Z",
+   "what": "1 kept key art of another game skipped",
+   "station": "assets"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-12T10:11:41Z",
+   "what": "numbers Reel: our bed, the trailer track tgaa-witcher4.mp4 ignored",
+   "station": "sound"
   }
  ],
  "first_report_at": "2026-12-11T08:51:00Z",

@@ -113,7 +113,7 @@
    }
   ]
  },
- "job": null,
+ "job": "jobs/live/witcher-4-one-million-wishlists-steam-thewitcher.json",
  "done": {
   "date": {
    "result": "pass",
@@ -126,14 +126,33 @@
    "note": "publer gate (build, server: repository logs and snapshot, 51 posts): 2026-12-12-witcher-4-one-million-wishlists-steam-thewitcher: follow-up: the same game is in Publer (logs, 2026-12-11T07:30:00Z) with another news fact; it passes, labelled",
    "at": "2026-12-12T10:10:38Z",
    "secs": 0.08
-  }
- },
- "inflight": {
+  },
   "template": {
-   "token": "2026-12-12T10:10:41Z",
-   "since": "2026-12-12T10:10:41Z"
+   "result": "pass",
+   "note": "story file and job built (slip.yml, 48 s)",
+   "at": "2026-12-12T10:11:41Z",
+   "secs": 60.53
+  },
+  "text_fit": {
+   "result": "pass",
+   "note": "",
+   "at": "2026-12-12T10:11:41Z",
+   "secs": 0.1
+  },
+  "assets": {
+   "result": "fixed",
+   "note": "1 kept key art of another game skipped",
+   "at": "2026-12-12T10:11:41Z",
+   "secs": 0.33
+  },
+  "sound": {
+   "result": "fixed",
+   "note": "numbers Reel: our bed, the trailer track tgaa-witcher4.mp4 ignored",
+   "at": "2026-12-12T10:11:41Z",
+   "secs": 0.0
   }
  },
+ "inflight": {},
  "work": {},
  "stopped": null,
  "finished_at": null,
