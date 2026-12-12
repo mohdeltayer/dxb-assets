@@ -4640,3 +4640,18 @@ exempt from F1 and F2. F5: the label is the render's (qc.json "sound", the log's
 qc.json without a sound reads the render-times entry before the old default. The keeper's bed alarm counts bed-auto as
 our bed and leaves out numbers Reels on our bed by F1. Every step is stamped in job["stations"]["sound"]. Replay:
 `python3 ops/replay/run.py sound` (fixture ops/replay/sound-fixture.json).
+
+## Fill withdrawn, 12 Dec 2026
+The advisor's block "PICTURE: FILL THE SCREEN BY DEFAULT" (12 Dec, restoring the 7 Nov "fills 9:16" default) was a mistake
+and is withdrawn. The approved layout (1 Dec and 7 Dec 2026, "The Reel layout, locked") supersedes the 7 Nov default and
+every "fill, not band" or "full frame" line written before it: a full-screen cover, then the trailer at full width in its
+own 16:9 shape, uncropped, the headline above for the whole Reel and the story lines below on the designed band. A
+trailer is never cropped to fill 9:16 and never shown smaller than full width. Do not raise the fill default again.
+The fill work (branch fill-default) never reached main: no Reel was built or posted in it. Kept, because it does not
+change the look: the 4K to 1080p mezzanine on the approved layout (already on main since 4 Dec) and the 2x cap for stills
+and band pictures (reel.SHOW_MAX_ZOOM, assets station B7, on). [Fill withdrawn, 12 Dec 2026]
+Timeline: the order came 12 Dec morning; built on branch fill-default (filldefault.py, render_job fill_decide and
+band_test, fillcheck band_problem); replays 48918273029, 48920607985, 48925068814 showed fill adding 3 to 6 minutes a job
+on the GitHub runner (Mega Man 9:15 to 14:57, Ghost Haunting timed out), mostly the shot-by-shot crop read. Mohammad
+withdrew the order the same morning; the branch was left unmerged and the replay cancelled. ARK Dragontopia, held for
+fill, went out in its approved-layout v1 render at 08:15 Dubai.

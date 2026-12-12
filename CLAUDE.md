@@ -491,7 +491,7 @@ none refuses, holds or delays a Reel, and none adds a stop; the four hard stops 
    the autofocus detector; a shot that does not show it moves to a curated stretch tagged for it, then to a clean read
    stretch whose frame shows it. No match: the shot stands, unless it is a romance stretch, which moves to the nearest
    clean action shot.
-3. Fill, not band: a 16:9 source with 960 or more picture rows fills 9:16 at up to 2x and keeps the crop when the shot
+3. (Superseded by the 1 and 7 Dec layout, see "The 1 and 7 Dec layout stands", 12 Dec 2026.) Fill, not band: a 16:9 source with 960 or more picture rows fills 9:16 at up to 2x and keeps the crop when the shot
    scan stops at its cap or finds no clean stretch (`render_job.band_or_fill`); the band (showcase) layout is for a
    source that cannot fill. The GTA VI car-physics Reel of 27 Nov took the band wrongly.
 4. Fallback when no clean, matching shot exists: another shot of the same trailer, another official trailer of the
@@ -1103,3 +1103,13 @@ exempt from F1 and F2. F5: the label is the render's (qc.json "sound", the log's
 qc.json without a sound reads the render-times entry before the old default. The keeper's bed alarm counts bed-auto as
 our bed and leaves out numbers Reels on our bed by F1. Every step is stamped in job["stations"]["sound"]. Replay:
 `python3 ops/replay/run.py sound` (fixture ops/replay/sound-fixture.json).
+
+## The 1 and 7 Dec layout stands; "fill the screen" withdrawn (Mohammad, 12 Dec 2026)
+The advisor's block "PICTURE: FILL THE SCREEN BY DEFAULT" (12 Dec, restoring the 7 Nov "fills 9:16" default) was a mistake
+and is withdrawn. The approved layout (1 Dec and 7 Dec 2026, "The Reel layout, locked") supersedes the 7 Nov default and
+every "fill, not band" or "full frame" line written before it: a full-screen cover, then the trailer at full width in its
+own 16:9 shape, uncropped, the headline above for the whole Reel and the story lines below on the designed band. A
+trailer is never cropped to fill 9:16 and never shown smaller than full width. Do not raise the fill default again.
+The fill work (branch fill-default) never reached main: no Reel was built or posted in it. Kept, because it does not
+change the look: the 4K to 1080p mezzanine on the approved layout (already on main since 4 Dec) and the 2x cap for stills
+and band pictures (reel.SHOW_MAX_ZOOM, assets station B7, on). [Fill withdrawn, 12 Dec 2026]
