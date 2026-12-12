@@ -903,6 +903,11 @@ def designed_opener(job, video):
         print(f'render_job: opener: {note}', flush=True)
     except Exception as e:                      # noqa: BLE001
         print(f'render_job: opener not joined: {type(e).__name__}: {e}', flush=True)
+        if OP.one_pattern():                    # rule 1 (Mohammad, 12 Dec 2026): the Reel still opens on a cover
+            try:
+                print(f'render_job: opener: {OP.fallback_cover(job, C.U, video)}', flush=True)
+            except Exception as e2:             # noqa: BLE001
+                print(f'render_job: fallback cover not joined: {type(e2).__name__}: {e2}', flush=True)
     if job.get('voice_open'):                   # Mohammad's voice as the opening sound (5 Dec 2026, D)
         import voiceopen as VO
         VO.apply(job, video, C.U, ROOT)
@@ -955,6 +960,21 @@ def vertical_source(job):
             return False
         seen = True
     return seen
+
+
+def cover_first(job):
+    """Rule 1 (Mohammad, 12 Dec 2026, the one cover pattern, ops/cadence.json "cover_one_pattern"): every Reel opens on
+    a cover; the body layout is never the first frame or the grid tile. With the switch on, a job without an opener (a
+    strict job, "opener": false) gets one; a voiced Reel keeps its own opening (the voice is master). Off: nothing.
+    Returns True when it set the opener."""
+    import opener as OP
+    if not isinstance(job, dict) or not OP.one_pattern() or job.get('voice_master') or job.get('full_trailer'):
+        return False
+    if job.get('opener'):
+        return False
+    job['opener'] = {'auto': True}
+    print('render_job: cover: every Reel opens on a cover (one cover pattern, 12 Dec 2026)', flush=True)
+    return True
 
 
 def default_layout(job):
@@ -3631,6 +3651,7 @@ def run(job, draft=False):
         SG_.guarded('person plate', PF.fix, job)
     if SG_.soft(job):
         SG_.guarded('new layout', default_layout, job)   # the new default layout on every lane (2 Dec 2026)
+    cover_first(job)                            # rule 1 of the one cover pattern (switch; off: nothing)
     SG_.guarded('chip', piece_label, job)        # the chip matches the kind of piece (2 Dec 2026)
     if job.get('opener') and not draft:          # one flavour per Reel: opening jingle, bed and end card (2 Dec 2026)
         import opener as OP_
@@ -3793,6 +3814,8 @@ def run(job, draft=False):
         OP.cover_hook(job)                      # never guarded: a cover hook cut or unfitting stops the Reel (5 Dec 2026)
         before_ = _probe_dur(video)
         note = SG_.guarded('opener', OP.build, job, C.U, video, shot_list)
+        if note is None and OP.one_pattern():   # rule 1 (Mohammad, 12 Dec 2026): never the body as the first frame
+            note = SG_.guarded('opener fallback', OP.fallback_cover, job, C.U, video)
         added_ = round(max(0.0, _probe_dur(video) - before_), 3)
         if job.get('voice_open') and isinstance(job['voice_open'], dict) and added_ > 0.05:
             job['voice_open']['offset'] = round(float(job['voice_open'].get('offset', 0.0)) + added_, 3)   # the cover sits
@@ -3803,6 +3826,9 @@ def run(job, draft=False):
         print(f'render_job: opener: {note or "not joined (see warnings)"}', flush=True)
         if job.get('cover_source'):              # where every cover came from (Mohammad, 7 Dec 2026, 3)
             _times_note(job, 'cover_source', job['cover_source'])
+        for k_ in ('cover_rung', 'cover_art', 'cover_rule4'):   # the one cover pattern's record (12 Dec 2026)
+            if job.get(k_):
+                _times_note(job, k_, str(job[k_])[:300])
         if job.get('cover_fallback'):            # each fallback cover is counted (Mohammad, 6 Dec 2026 evening)
             _times_note(job, 'cover_fallback', job['cover_fallback'])
             _times_note(job, 'cover_reason', str(job.get('cover_reason') or '')[:400])

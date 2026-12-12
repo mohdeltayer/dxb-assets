@@ -53,5 +53,7 @@
  "footage_exact_game": true,
  "footage_exact_game_note": "11 Dec 2026 (Mohammad, Ace Attorney reveal on Phoenix Wright footage): footage resolves the exact game (templates/exactgame.py). Acts only while the assets station is on (\"stations\": {\"assets\": true}, Weekend rollout Block 1); false turns this part off inside the station.",
  "assets_b5_wait": true,
- "assets_b5_wait_note": "11 Dec 2026 (Mohammad, station B, B5): true makes a Reel about a new character, collaboration or DLC with no official picture of it anywhere wait while the quick post goes out; false (default) builds it on the base game, credited. A new game with nothing of its own always waits. Only with the assets station on."
+ "assets_b5_wait_note": "11 Dec 2026 (Mohammad, station B, B5): true makes a Reel about a new character, collaboration or DLC with no official picture of it anywhere wait while the quick post goes out; false (default) builds it on the base game, credited. A new game with nothing of its own always waits. Only with the assets station on.",
+ "cover_one_pattern": false,
+ "cover_one_pattern_note": "12 Dec 2026 (Mohammad, one cover pattern): true makes every Reel open on one official picture full screen (templates/opener.py one_pattern): no window, band or blurred copy; the ladder story art, wide key or hero art, box art cropped into its artwork, a trailer frame facing the camera, the logo on our ground; 2x at most, the face and the art's logo whole and inside the 3:4 grid window, else the next picture; a soft shade behind the hook only when nothing reads; a failed cover falls back to the logo on our ground, never the body first. false: the covers exactly as before."
 }
