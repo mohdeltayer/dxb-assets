@@ -1785,3 +1785,22 @@ trailer is never cropped to fill 9:16 and never shown smaller than full width. D
 The fill work (branch fill-default) never reached main: no Reel was built or posted in it. Kept, because it does not
 change the look: the 4K to 1080p mezzanine on the approved layout (already on main since 4 Dec) and the 2x cap for stills
 and band pictures (reel.SHOW_MAX_ZOOM, assets station B7, on). [Fill withdrawn, 12 Dec 2026]
+
+## Arabic player's guide: a weekly spotlight, not a gap filler (Mohammad, 12 Dec 2026)
+1. «دليل اللاعب العربي» is published at most once in any seven days: one Reel at the week's guide slot (ops/cadence.json
+   "arabic_guide": Saturday 19:30 Dubai). A week with nothing worth spotlighting is skipped.
+2. It is not a gap filler. The server and both desks never use it to fill a gap. The guide rows in newsroom/evergreen.md
+   are weekly material ("weekly guide material"), not "ready" bank pieces, and never count toward buffer_target.
+3. A real spotlight: one Reel may cover several titles that gained or have Arabic support (interface, subtitles, dub shown
+   per title), strongest first, each with its own official picture; one big title may have the whole Reel.
+4. A game adding Arabic as news this week (announced or released) is a normal news story with the «بالعربية» chip, on its
+   own day; this rule covers the evergreen guide pieces only.
+5. Gap filling without the guide: the next verified news story first; then the other evergreen kinds (lists, retro, on
+   this day, explainers), no kind more than once a Dubai day; if nothing suitable is ready, the gap stays and the gap alarm
+   reports it. A gap is better than a repeated filler.
+6. The keeper flags a guide posted within 7 days of the last one (ops/backoffice/keeper/workorder.py is_guide, GUIDE_DAYS).
+Record at the order: 10 guide Reels in the 14 days to 12 Dec (Dubai days): 28 Nov 1 (Horizon Zero Dawn Remastered), 29 Nov
+4 (EA SPORTS FC 26, Ghost of Tsushima, Watch Dogs: Legion, ELDEN RING NIGHTREIGN), 10 Dec 1 (Marvel's Spider-Man 2),
+11 Dec 2 (Sackboy, TEKKEN 8), 12 Dec 2 (DEATH STRANDING DIRECTOR'S CUT, Avatar: Frontiers of Pandora). First weekly
+spotlight: Saturday 19 Dec, 19:30 Dubai. Unchanged: the news gap and spacing rules, variety, the stations, official
+pictures only. [Arabic guide weekly, 12 Dec 2026]

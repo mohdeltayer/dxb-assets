@@ -53,5 +53,11 @@
  "footage_exact_game": true,
  "footage_exact_game_note": "11 Dec 2026 (Mohammad, Ace Attorney reveal on Phoenix Wright footage): footage resolves the exact game (templates/exactgame.py). Acts only while the assets station is on (\"stations\": {\"assets\": true}, Weekend rollout Block 1); false turns this part off inside the station.",
  "assets_b5_wait": true,
- "assets_b5_wait_note": "11 Dec 2026 (Mohammad, station B, B5): true makes a Reel about a new character, collaboration or DLC with no official picture of it anywhere wait while the quick post goes out; false (default) builds it on the base game, credited. A new game with nothing of its own always waits. Only with the assets station on."
+ "assets_b5_wait_note": "11 Dec 2026 (Mohammad, station B, B5): true makes a Reel about a new character, collaboration or DLC with no official picture of it anywhere wait while the quick post goes out; false (default) builds it on the base game, credited. A new game with nothing of its own always waits. Only with the assets station on.",
+ "arabic_guide": {
+  "max_per_days": 7,
+  "slot": "Saturday 19:30",
+  "gap_fill": false
+ },
+ "arabic_guide_note": "12 Dec 2026 (Mohammad): «دليل اللاعب العربي» is a weekly spotlight, never a gap filler. At most one guide Reel in any 7 days, at this slot (Dubai), several titles in one Reel (strongest first, each with its own official picture, interface/subtitles/dub per title) or one big title; a week with nothing worth it is skipped. Guide rows in newsroom/evergreen.md are weekly material and never count toward buffer_target. A game adding Arabic this week is news (chip «بالعربية»), not this piece. The keeper flags a guide within 7 days of the last (workorder.GUIDE_DAYS)."
 }

@@ -160,6 +160,7 @@ slot with no post 20 minutes before it).
 7. Records: `python3 templates/formats.py add`; nothing else is needed after publishing (Publer is the record).
 8. Board: one handoff on `desk/board.md` and `desk/board.json`: "scheduled: <story>, <slot Dubai>, job status complete
    HH:MMZ on <platforms>" (no id suffixes needed).
+   The Arabic player's guide («دليل اللاعب العربي») is never a gap filler: once a week at most, Saturday 19:30 Dubai (CLAUDE.md, 12 Dec 2026); gaps take the next news story, then another evergreen kind (once a day each), else stay empty.
    Keep at least 6 finished undated Reels (ops/cadence.json buffer_target) as Publer drafts labelled kind:evergreen, listed in `newsroom/evergreen.md` (Status "ready"); fewer is a keeper alarm, and a
    run that builds no news builds a bank piece (the idle card's bank step is mandatory then).
 
