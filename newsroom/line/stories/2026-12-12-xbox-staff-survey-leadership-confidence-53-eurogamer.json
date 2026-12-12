@@ -87,13 +87,50 @@
    },
    "texts_sha": "ba59ed628ea5ea04",
    "note": "model review not run: no ANTHROPIC_API_KEY on the server; the mechanical house pass only (Latin-first lines, digits, dashes, hashtags)"
-  }
+  },
+  "big": false,
+  "deadline": "2026-12-13T11:44:00Z",
+  "stations": {
+   "date": {
+    "result": "pass",
+    "at": "2026-12-12T22:10:25Z",
+    "what": "deadline 13 Dec 11:44Z (24 h from the first report, 13 h 33 min left)"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "pass",
+    "at": "2026-12-12T22:10:25Z",
+    "what": "deadline 13 Dec 11:44Z (24 h from the first report, 13 h 33 min left)",
+    "station": "date"
+   }
+  ]
  },
  "job": null,
- "done": {},
- "inflight": {},
+ "done": {
+  "date": {
+   "result": "pass",
+   "note": "deadline 13 Dec 11:44Z (24 h from the first report, 13 h 33 min left)",
+   "at": "2026-12-12T22:10:25Z",
+   "secs": 0.0
+  },
+  "duplicate": {
+   "result": "pass",
+   "note": "publer gate (build, server: repository logs and snapshot, 38 posts): 2026-12-12-xbox-staff-survey-leadership-confidence-53-eurogamer: follow-up: the same game is in Publer (logs, 2026-12-11T00:30:00Z) with another news fact; it passes, labe",
+   "at": "2026-12-12T22:10:25Z",
+   "secs": 0.06
+  }
+ },
+ "inflight": {
+  "template": {
+   "token": "2026-12-12T22:10:44Z",
+   "since": "2026-12-12T22:10:44Z"
+  }
+ },
  "work": {},
  "stopped": null,
  "finished_at": null,
- "first_report_at": "2026-12-12T11:44:00Z"
+ "first_report_at": "2026-12-12T11:44:00Z",
+ "deadline": "2026-12-13T11:44:00Z",
+ "big": false
 }
