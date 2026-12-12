@@ -8,7 +8,7 @@
  "skin_why": "genre rpg",
  "built_by": "server-slip",
  "render_lane": "server",
- "out": "cards/2026-12/path-of-exile-2-578k-steam-peak-denfaminico-reel-v1.mp4",
+ "out": "cards/2026-12/path-of-exile-2-578k-steam-peak-denfaminico-reel-v2.mp4",
  "split_fallback": "ladder",
  "footage": [
   {
@@ -42,7 +42,7 @@
   [
    "path-of-exile-2-1-0-launches-dec-11-free-grinding-gear-games-path-of-exile-2-a-return-to-oriath-act-5-6-trailer.mp4",
    115.61,
-   3.8,
+   5.0,
    [
     [
      0.0,
@@ -59,19 +59,43 @@
   [
    "path-of-exile-2-1-0-launches-dec-11-free-grinding-gear-games-path-of-exile-2-a-return-to-oriath-act-5-6-trailer.mp4",
    3.07,
-   2.2,
+   5.8,
    null
   ],
   [
    "path-of-exile-2-1-0-launches-dec-11-free-grinding-gear-games-path-of-exile-2-a-return-to-oriath-act-5-6-trailer.mp4",
-   3.07,
-   2.2,
+   48.0,
+   3.6,
    null
   ]
  ],
  "lines": [
   [
+   0,
+   0,
+   [
+    [
+     "سجّلت Path of Exile 2 ذروة\nبلغت 578 ألف لاعب على Steam",
+     {
+      "size": 54
+     }
+    ]
+   ]
+  ],
+  [
    2,
+   2,
+   [
+    [
+     "بعد صدور نسختها الكاملة مجانًا\nفي 11 ديسمبر، بحسب موقع SteamDB",
+     {
+      "size": 54
+     }
+    ]
+   ]
+  ],
+  [
+   3,
    3,
    [
     [
@@ -95,7 +119,7 @@
   ]
  ],
  "spoken": "سجّلت Path of Exile 2 ذروة بلغت 578 ألف لاعب متزامن على Steam بعد صدور نسختها الكاملة مجانًا في 11 ديسمبر، بحسب موقع SteamDB. وأصبحت اللعبة متاحة مجانًا بالكامل.",
- "headline": "سجّلت Path of Exile 2 ذروة\nتبلغ 578 ألف لاعب على Steam",
+ "headline": "سجّلت Path of Exile 2\nذروة تبلغ 578 ألف لاعب",
  "label": "تقرير",
  "game": "Path of Exile 2",
  "game_short": "Path of Exile 2",
@@ -171,22 +195,7 @@
  ],
  "text_fit": {
   "fitted": true,
-  "result": "pass"
- },
- "stations": {
-  "text_fit": {
-   "result": "pass",
-   "at": "2026-12-12T10:16:25Z"
-  },
-  "assets": {
-   "result": "pass",
-   "at": "2026-12-12T10:16:25Z"
-  },
-  "sound": {
-   "result": "fixed",
-   "at": "2026-12-12T10:16:25Z",
-   "what": "F1 numbers Reel: our bed, the trailer track path-of-exile-2-1-0-launches-dec-11-free-grinding-gear-games-path-of-exile-2-a-return-to-oriath-act-5-6-trailer.mp4 ignored"
-  }
+  "by": "p1 hand break, render 2"
  },
  "stations_log": [
   {
@@ -212,15 +221,6 @@
   }
  ],
  "max_zoom": 2.0,
- "line": {
-  "hash": "ea12b4a297adb7ba",
-  "done": [
-   "assets",
-   "sound",
-   "text_fit"
-  ],
-  "at": "2026-12-12T10:16:25Z"
- },
  "track_ignored": [
   "path-of-exile-2-1-0-launches-dec-11-free-grinding-gear-games-path-of-exile-2-a-return-to-oriath-act-5-6-trailer.mp4",
   0.0
@@ -275,5 +275,10 @@
   "latest_release": "2026-12-11",
   "actions": [],
   "secs": 0.9
+ },
+ "version": 2,
+ "rerender": {
+  "reason": "render 2 of 2: v1 lines broke «على Steam» alone and split «11 / ديسمبر»",
+  "note": "lines set by hand at whole clauses; last shot moved off the repeated stretch"
  }
 }

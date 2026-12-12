@@ -313980,5 +313980,134 @@
   "job_sha": "0cd2fafd18547bba9f54525800f936cbbf7b7c0a",
   "dispatches": 2,
   "upload_secs": 6.0
+ },
+ {
+  "name": "path-of-exile-2-578k-steam-peak-denfaminico-reel-v2.mp4",
+  "profile": "standard",
+  "at": "2026-12-12T10:49Z",
+  "stages": {
+   "checks": 2.7,
+   "montage": 15.4,
+   "text": 29.7,
+   "audio": 0.3,
+   "outro": 20.4
+  },
+  "total": 68.5,
+  "lane": "runner",
+  "queued_at": "2026-12-12T10:48Z",
+  "finished_at": "2026-12-12T10:49Z",
+  "render_min": 1.14,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "path-of-exile-2-1-0-launches-dec-11-free-grinding-gear-games-path-of-exile-2-a-return-to-oriath-act-5-6-trailer.mp4",
+    "start": 9.46,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.76,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "path-of-exile-2-1-0-launches-dec-11-free-grinding-gear-games-path-of-exile-2-a-return-to-oriath-act-5-6-trailer.mp4",
+    "start": 3.07,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.76,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "path-of-exile-2-1-0-launches-dec-11-free-grinding-gear-games-path-of-exile-2-a-return-to-oriath-act-5-6-trailer.mp4",
+    "start": 48.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.76,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 0.56,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 1.78,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "passing frame",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -18.66,
+   "input_tp": -6.21,
+   "gain_db": 4.66,
+   "target": -14.0,
+   "card_untouched_from": 20.133,
+   "result": "fixed",
+   "what": "body -18.7 LUFS, -6.2 dBTP: one gain of +4.66 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 32.1,
+   "still_share": 0.235,
+   "longest_still": 3.0,
+   "cuts_per_10s": 1.0,
+   "held_under_text": 0.0,
+   "secs": 20.0,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 61.8,
+   "shots": 30.7,
+   "checks": 47.2,
+   "render": 207.3,
+   "after": 29.1
+  },
+  "softgate": {
+   "warnings": 5,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 0,
+     "step": "frames",
+     "why": "kept: mostly empty (92%); soft or blurred (1.2); soft or blurred (2.1); too dark"
+    },
+    {
+     "kind": "picture",
+     "slot": 0,
+     "step": "a",
+     "why": "blocked (end slate): moved to path-of-exile-2-1-0-launches-dec-11-free-grinding-gear-games-path-of-exile-2-a-return-to-oriath-act-5-6-trailer.mp4 at 9.46 s (evenly spaced)"
+    }
+   ]
+  },
+  "runner": "actions",
+  "cores": 4,
+  "job_secs": 376,
+  "mem_total_mb": 15700,
+  "mem_start_mb": 1082,
+  "peak_mem_mb": 4120,
+  "disk_total_mb": 147813,
+  "disk_start_mb": 57579,
+  "peak_disk_mb": 58803,
+  "min_disk_free_mb": 88994,
+  "setup_min": 0.62,
+  "story": "path-of-exile-2-578k-steam-peak-denfaminico"
  }
 ]
