@@ -8,7 +8,7 @@
  "skin_why": "genre shooter: its kit is not built yet (skins.KITS scifi, fantasy)",
  "built_by": "server-slip",
  "render_lane": "server",
- "out": "cards/2026-12/destiny-2-preservation-projects-shut-down-gamesradar-reel-v1.mp4",
+ "out": "cards/2026-12/destiny-2-preservation-projects-shut-down-gamesradar-reel-v2.mp4",
  "split_fallback": "ladder",
  "footage": [
   {
@@ -18,90 +18,50 @@
    "start": 0,
    "seconds": 120,
    "trailer_id": "1085660"
-  },
-  {
-   "file": "project-dawn-surface-project-dawn.mp4",
-   "steam": 2475800,
-   "trailer": "Surface: Project Dawn",
-   "start": 0,
-   "seconds": 90,
-   "trailer_id": "2475800",
-   "game": "Project Dawn"
-  },
-  {
-   "file": "destiny-2-preservation-projects-shut-down-gamesradar-newart-0.jpg",
-   "note": "official still of the new content, from https://www.gamesradar.com/games/destiny/destiny-2-preservation-projects-shut-down-after-meeting-with-bungie-this-is-actually-the-best-possible-outcome/",
-   "url": "https://cdn.mos.cms.futurecdn.net/H2iMzCRCe9KpwgV8DvaiH3-1920-80.jpg"
-  },
-  {
-   "file": "destiny-2-preservation-projects-shut-down-gamesradar-newart-1.jpg",
-   "note": "official still of the new content, from https://www.gamesradar.com/games/destiny/destiny-2-preservation-projects-shut-down-after-meeting-with-bungie-this-is-actually-the-best-possible-outcome/",
-   "url": "https://cdn.mos.cms.futurecdn.net/H2iMzCRCe9KpwgV8DvaiH3-1200-80.jpg"
   }
  ],
  "shots": [
   [
-   "destiny-2-preservation-projects-shut-down-gamesradar-newart-0.jpg",
-   null,
+   "destiny-2-preservation-projects-shut-down-gamesradar-d2collection-en.mp4",
+   6.0,
    3.0,
    0.5
   ],
   [
-   "destiny-2-preservation-projects-shut-down-gamesradar-newart-1.jpg",
-   null,
+   "destiny-2-preservation-projects-shut-down-gamesradar-d2collection-en.mp4",
+   22.0,
    3.0,
    0.5
   ],
   [
-   "project-dawn-surface-project-dawn.mp4",
-   43.52,
-   3.8,
-   0.62
+   "destiny-2-preservation-projects-shut-down-gamesradar-d2collection-en.mp4",
+   38.0,
+   3.0,
+   0.5
   ],
   [
-   "project-dawn-surface-project-dawn.mp4",
-   37.65,
-   2.2,
-   [
-    [
-     0.0,
-     0.468
-    ]
-   ]
+   "destiny-2-preservation-projects-shut-down-gamesradar-d2collection-en.mp4",
+   55.0,
+   3.0,
+   0.5
   ],
   [
-   "project-dawn-surface-project-dawn.mp4",
-   40.45,
-   2.2,
-   [
-    [
-     0.0,
-     0.634
-    ]
-   ]
+   "destiny-2-preservation-projects-shut-down-gamesradar-d2collection-en.mp4",
+   72.0,
+   3.0,
+   0.5
   ],
   [
-   "project-dawn-surface-project-dawn.mp4",
-   33.78,
-   2.2,
-   0.17
-  ],
-  [
-   "project-dawn-surface-project-dawn.mp4",
-   51.05,
-   2.2,
-   [
-    [
-     0.0,
-     0.562
-    ]
-   ]
+   "destiny-2-preservation-projects-shut-down-gamesradar-d2collection-en.mp4",
+   90.0,
+   3.0,
+   0.5
   ]
  ],
  "lines": [
   [
    1,
-   3,
+   2,
    [
     [
      "وفق تقرير غيمز رادار، قال\nالقائمون على المشاريع إن الإيقاف",
@@ -112,8 +72,8 @@
    ]
   ],
   [
-   4,
-   6,
+   3,
+   5,
    [
     [
      "كان طوعيًا، وليس بقرار من Bungie\nأو من شركة Sony المالكة لها",
@@ -127,17 +87,8 @@
  "credits": [
   [
    0,
-   1,
-   "المصدر: GamesRadar · اللقطات: صورة رسمية للمحتوى الجديد",
-   {
-    "size": 40,
-    "band": true
-   }
-  ],
-  [
-   2,
-   6,
-   "المصدر: GamesRadar · اللقطات: من اللعبة الأساسية لا من العرض الجديد",
+   5,
+   "المصدر: GamesRadar · اللقطات: العرض الرسمي للعبة Destiny 2",
    {
     "size": 40,
     "band": true
@@ -238,5 +189,10 @@
   "secs": 0.5
  },
  "stylised": false,
- "showcase_fallback": false
+ "showcase_fallback": false,
+ "game_footage": false,
+ "rerender": {
+  "reason": "v1 body was Surface: Project Dawn footage (another game, matched on the words Project Dawn) and two GamesRadar photos; v2 runs on the official Destiny 2 trailer only, with the one-pattern cover",
+  "note": "Mohammad 13 Dec 2026, cover one pattern order; second and last render of this story"
+ }
 }
