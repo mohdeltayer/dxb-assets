@@ -485,6 +485,21 @@ def _switch(name, default=True):
     return default if v is None else bool(v)
 
 
+class _AgeStills(Exception):
+    """The age lane chose a stills Reel: the footage resolver is skipped (13 Dec 2026)."""
+
+
+def first_seen(sid, root=None):
+    """When the server first saw the slip (newsroom/slipwatch.json), for the age lane: a story first seen after its 24
+    hours is not picked up. None when the slip was never seen (it is being seen now)."""
+    try:
+        st = json.load(open(os.path.join(root or ROOT, 'newsroom', 'slipwatch.json'), encoding='utf-8'))
+        st = st.get('slips', st) if isinstance(st, dict) else {}
+        return (st.get(sid) or {}).get('first_seen')
+    except (OSError, ValueError, AttributeError):
+        return None
+
+
 def stills_fallback(slip, name, n=5):
     """Order of 10 Dec 2026, item 12 (switch "slip_stills_fallback"): when the footage source has no decode-clean
     official video (Twin Peaks, Ananta), the slip builds on the source's official stills instead of failing. Steam: the
@@ -1233,9 +1248,32 @@ def build(slip, lane='live', resolve=True, root=ROOT, now=None):
                 res['flags'].append(line)
         except Exception as e:                      # noqa: BLE001  the check never breaks the lane
             res['flags'].append(f'publer check not run: {type(e).__name__}: {e}')
+    age = None
     if lane == 'live':                              # dated from the first report anywhere (Mohammad, 6 Dec 2026)
+        import agelane as AL
         ap = age_problem(slip, now)
-        if ap:
+        if AL.on() and slip.get('first_report_at') and len(slip.get('first_report_search') or []) >= 2:
+            # age picks the line, never the end (Mohammad, 13 Dec 2026): stills at 6 h left, the tray at 3, quick at 1
+            age = AL.lane(slip['first_report_at'], now or dt.datetime.now(UTC), seen=first_seen(slip.get('id')))
+            if age['lane'] == 'not_picked_up':
+                res['problems'].append(ap or age['reason'])
+                return res
+            if age['reason']:
+                res['flags'].append('age: ' + age['reason'])
+            res['age_lane'] = age['lane']
+            if age['lane'] == 'quick':
+                q = AL.to_quick(slip, age['reason'], now or dt.datetime.now(UTC), root=root, run=resolve)
+                res.update(state='quick_only', quick_only=True, quick_only_reason=age['reason'],
+                           story=os.path.relpath(os.path.join(root, 'newsroom', 'stories', slip['id'] + '.json'), root),
+                           quick_image=q['image'])
+                return res
+            if age['lane'] == 'tray':
+                img = AL.to_tray(slip, age['reason'], now or dt.datetime.now(UTC), root=root,
+                                 image=None if resolve else '')
+                res.update(state='tray', tray=True, tray_reason=age['reason'], quick_image=img,
+                           story=os.path.relpath(os.path.join(root, 'newsroom', 'stories', slip['id'] + '.json'), root))
+                return res
+        elif ap:
             res['problems'].append(ap)
             return res
     pp = person_problem(slip)                       # people stories show the person: a full job, not a slip (6 Dec 2026)
@@ -1247,10 +1285,26 @@ def build(slip, lane='live', resolve=True, root=ROOT, now=None):
         res['problems'].append(tp)
         return res
     stills = None
+    if resolve and age and age['lane'] == 'stills':  # 6 h left, no render started: a stills Reel (13 Dec 2026)
+        import agelane as AL
+        stills, _src = AL.official_stills(slip)
+        if len(stills) < 2:                         # one picture is not a Reel (assets station, unchanged): quick
+            stills = []
+        if not stills:
+            q = AL.to_quick(slip, AL.MOVE['quick'] + ': fewer than two official stills for a stills Reel (' + age['reason'] + ')',
+                            now or dt.datetime.now(UTC), root=root)
+            res.update(state='quick_only', quick_only=True, quick_only_reason=q['row']['note'], quick_image=q['image'],
+                       story=os.path.relpath(os.path.join(root, 'newsroom', 'stories', slip['id'] + '.json'), root))
+            return res
+        res['flags'].append(f'age: built on {len(stills)} official stills ({age["reason"]})')
     if resolve:
         try:
             import footage as FT
+            if stills:                              # the age lane chose stills: the resolver is not asked
+                raise _AgeStills('age lane: stills')
             r = FT.resolve(slip['footage'], name=name, max_n=3, game=slip.get('game'))   # the game's library first
+        except _AgeStills:
+            r = {'candidates': []}
         except (Exception, SystemExit) as e:        # no drop without a hard stop (Mohammad, 13 Dec 2026, item 1: the
             page = official_page(slip)              # Xbox survey slip pointed at a console page and ended here): the
             stills = []                             # story's official stills, then a quick post, never a failed slip
@@ -1365,6 +1419,10 @@ def build(slip, lane='live', resolve=True, root=ROOT, now=None):
     if isinstance((slip.get('stations') or {}).get('date'), dict):   # station E: first report, deadline, Big (A1)
         import station_date as SD_
         SD_.story_stamp(story, slip)
+    if age and age['lane'] == 'stills':             # the age lane's move, on the station status (13 Dec 2026)
+        import stations as ST_
+        ST_.stamp(story, 'date', 'fallback', age['reason'])
+        story['age_lane'] = 'stills'
     json.dump(story, open(spath, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     jpath = os.path.join(jdir, name + '.json')
     json.dump(job, open(jpath, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)

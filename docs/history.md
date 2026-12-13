@@ -4773,3 +4773,23 @@ medium stories without footage go to the roundup tray; every hand-off story gets
 
 
 Text fit, long Latin names (13 Dec 05:20Z). Case: Wandering Sword failed the render's text check twice on the cover hook «تأجلت Wandering Sword» (21 characters), which the estimate (24 a line) passed and the 84 px font check refused. The estimate now counts each Latin letter 1.3 and a row with Latin fits at 24.5 weighted (textfit.LATIN_WEIGHT, LATIN_ROW_MAX), calibrated on four server checks: «تُتم سلسلة Mega Man», «لعبة The Witcher 4», «لعبة Wandering Sword» pass; «تأجلت Wandering Sword» fails. The story went out on «تأجل إصدار / لعبة Wandering Sword», checked by prerender mode text first.
+
+
+## Age picks the line, never the end (13 Dec 2026)
+
+Order (Mohammad, 13 Dec 2026): "nothing gets dropped ... Close the last gap: age." Until now a slip past 24 hours from its
+first report was marked dropped (reason old) by slipwatch.autoexpire, slip.age_problem and the line's date station.
+
+Built: templates/agelane.py (lane, order_key, official_stills, to_tray, to_quick, tray_sweep, replay). slip.build takes
+the lane (stills at 6 h left, the tray at 3 h, quick at 1 h or past); slipwatch.autoexpire sweeps open slips (a stalled
+or failed slip is sent once more at 6 h left; tray at 3 h; quick at 1 h) and the tray (1 h left, no roundup: quick);
+line.h_date records the move and slip.yml's result finishes the line record as quick_only or tray. station_date.order_key:
+Big before Small, then the shortest time left. stationstatus: moves_today on the date station. slip.yml and server-post
+commit the story files, the tray and the quick-post rows (merged, never copied over). Switch "no_drop_on_age".
+
+Replay (11 stories that ended "old", 10 to 12 Dec, ops/replay/agelane-fixture.json): 3 stills Reels (Back 4 Blood 2,
+Judas, Persona 6, on the game's own Steam stills at 6 h left), 6 to the tray then quick posts at 1 h left (GTA VI Online,
+007 First Light Doja Cat, Armored Core, Legolas, Project Sanguis, Spyro; the tray never held four at once; Legolas and
+Sanguis with no official image found, text only), 1 held by the duplicate station (Famitsu weekly DQM, the same game and
+topic published 10 Dec 14:15Z), 1 not picked up (KOTOR voice cast, first seen 38.9 h after its first report). Seven of
+the eleven had sat in "dispatched" with no slip.yml result to the end of their 24 hours (Game Awards night).

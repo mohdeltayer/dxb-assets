@@ -654,6 +654,16 @@ def h_date(rec, job):
         if after.get(k) not in (None, ''):
             upd[k] = after[k]
     p = S.age_problem(after, now)
+    import agelane as AL
+    if AL.on() and after.get('first_report_at') and len(after.get('first_report_search') or []) >= 2:
+        # age picks the line, never the end (Mohammad, 13 Dec 2026); slip.build takes the lane at the next station
+        lane = AL.lane(after['first_report_at'], now, seen=S.first_seen(rec['id']) or rec.get('entered_at'))
+        if lane['lane'] == 'not_picked_up':
+            return {'result': e['result'], 'note': lane['reason'], 'stop': 'old', 'updates': upd}
+        if lane['lane'] != 'reel':
+            upd['age_lane'] = lane['lane']
+            return {'result': 'fallback', 'note': lane['reason'], 'updates': upd}
+        return {'result': e['result'], 'note': e.get('what', ''), 'updates': upd}
     if p:
         return {'result': e['result'], 'note': p, 'stop': 'old', 'updates': upd}
     return {'result': e['result'], 'note': e.get('what', ''), 'updates': upd}
@@ -711,7 +721,10 @@ class Template:
             return {'result': 'pass', 'note': 'story file and job built (slip.yml, %s s)' % r.get('build_secs', '?'),
                     'updates': {'job': r.get('job')}}
         if st == 'quick_only':
-            return {'result': 'fallback', 'note': 'quick only: the Reel waits (exact game rule)', 'finish': 'quick_only'}
+            why = r.get('quick_only_reason') or 'quick only: the Reel waits (exact game rule)'
+            return {'result': 'fallback', 'note': why, 'finish': 'quick_only'}
+        if st == 'tray':                              # moved to roundup by the age lane (13 Dec 2026)
+            return {'result': 'fallback', 'note': r.get('tray_reason') or 'moved to roundup', 'finish': 'tray'}
         return {'result': 'fallback', 'stop': 'other', 'note': 'slip.yml: ' + '; '.join(r.get('problems') or [st or '?'])}
 
 
@@ -808,7 +821,8 @@ def git_sync(log=print):
     """Commit the line's files and push, rebasing on main; on a conflict the line's own files win and the logs keep
     every row of both sides (as server-post does)."""
     paths = ['newsroom/line', 'jobs/live', 'newsroom/stories', 'newsroom/serverpost.jsonl', 'newsroom/submissions.jsonl',
-             'newsroom/slipwatch.json', 'newsroom/publer-gate.jsonl', 'newsroom/publer-48h.json']
+             'newsroom/slipwatch.json', 'newsroom/publer-gate.jsonl', 'newsroom/publer-48h.json',
+             'newsroom/tray.json', 'newsroom/quickpost.jsonl']   # the age lane's moves (13 Dec 2026)
     g = ['git', '-C', ROOT]
     subprocess.run(g + ['add', '--sparse', '-A'] + paths, capture_output=True)
     if subprocess.run(g + ['diff', '--cached', '--quiet']).returncode:

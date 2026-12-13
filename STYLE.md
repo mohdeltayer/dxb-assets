@@ -1836,3 +1836,18 @@ Only the four hard stops end a story. A short cover hook that loses a number, a 
 shots, a spent render budget: each takes its station's fallback (full hook or headline; official stills; quick post).
 Small stories without footage go to the roundup tray. Every hand-off story is recorded as Reel, quick post, tray or a
 hard stop by name. Detail: CLAUDE.md under the same heading.
+
+## Age picks the line, never the end (Mohammad, 13 Dec 2026)
+Nothing is dropped for age. A story captured inside its 24 hours (first seen by us no later than 24 hours after its first
+report anywhere) ends only as published or on one of the four hard stops. Its hours left choose its line
+(templates/agelane.py): 6 h or less with no render started, a stills Reel on its official stills (two or more; one
+picture is a quick post, as the assets station says); 3 h or less, the roundup tray; 1 h or less, or already past, a
+quick post on X and Threads with the official image, watermark and strip (quick-image.yml, written ready in
+newsroom/quickpost.jsonl for the connector). A slip stalled in "dispatched" or failed is sent once more at 6 h left; a
+tray item with 1 h left and no roundup goes out as a quick post. Queues: Big before Small, then the shortest time left
+first. Every move is on the station status ("moved to stills", "moved to roundup", "moved to quick", with the reason);
+"dropped" appears only next to a hard stop. Official images only: the story's official pages, a press wire, the
+platform stores or the game's own Steam app, never an outlet's page. Unchanged: every check, the four hard stops, the
+Reel layout, the duplicate station (a story the Publer gate holds is recorded as overlap, never moved), and a story
+first seen after its 24 hours is not picked up. Switch: ops/cadence.json "no_drop_on_age" (on). Replay of the 11
+stories that ended "old" from 10 to 12 Dec: `python3 templates/agelane.py replay` (ops/replay/results/agelane.json).

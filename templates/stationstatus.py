@@ -169,6 +169,14 @@ def build(now=None, root=ROOT):
                       'last_note': _short(last[5]), 'last_at': _iso(last[1])})
         if key == 'date':
             d['waiting'] = waiting_door
+            # the age lane's moves today (13 Dec 2026): never "dropped" for age
+            mv = {'moved to stills': 0, 'moved to roundup': 0, 'moved to quick': 0}
+            for e in mine:
+                if e[1] >= day0:
+                    for k in mv:
+                        if str(e[5]).startswith(k):
+                            mv[k] += 1
+            d['moves_today'] = mv
         if key == 'build':
             d['waiting'] = waiting_build
         if key == 'schedule':

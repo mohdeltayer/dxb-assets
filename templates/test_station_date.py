@@ -119,7 +119,12 @@ class Deadline(unittest.TestCase):
         c = {'id': 'c', 'deadline': '2026-12-11T10:50:00Z', 'big': True}
         d = {'id': 'd', 'deadline': '2026-12-11T09:55:00Z'}
         e = {'id': 'e'}                                         # evergreen: last
-        self.assertEqual([x['id'] for x in SD.order([a, b, c, d, e])], ['d', 'c', 'b', 'a', 'e'])
+        import agelane as AL
+        from unittest import mock
+        with mock.patch.object(AL, 'on', return_value=False):   # the hour, then Big (11 Dec 2026)
+            self.assertEqual([x['id'] for x in SD.order([a, b, c, d, e])], ['d', 'c', 'b', 'a', 'e'])
+        with mock.patch.object(AL, 'on', return_value=True):    # Big first, then the shortest time left (13 Dec 2026)
+            self.assertEqual([x['id'] for x in SD.order([a, b, c, d, e])], ['c', 'd', 'b', 'a', 'e'])
 
     def test_big(self):
         self.assertTrue(SD.is_big({'slip': {'tier': 0}}))
