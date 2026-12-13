@@ -1888,3 +1888,11 @@ alone, the body untouched: jobs/cover/<name>.json with "cover_only": {"from", "o
 (render_job.cover_only_run cuts the old held cover at its first hard cut and joins the new one). Answered inbox cards are
 read and acted on at the start of every run, before building (both run prompts). Unchanged: the 1 and 7 Dec body layout,
 hook wording, official pictures only, the four hard stops, nothing dropped.
+
+## Roundup template «حصاد اليوم» (Mohammad, 12 Dec 2026, on main 13 Dec 2026)
+Roundups from the tray (four or more items inside their 24 hours, at most twice a Dubai day) are built on the roundup
+cards template: jobs/roundup/<name>.json {"name", "date_label", "chip", "stories": [{"game", "lines", "highlight",
+"picture" (official, whole), "credit"}]}, rendered by roundup-cards.yml (templates/roundupcards.py: our indigo and wave
+lines, one full-width card per story using the lower third, one bar with one highlighted word, a progress line, the
+digest bed and a tick per card, the end card). The list template stays for other lists. Covers: round 2 on with 2.15x;
+round 3 (screenshots and wide art held to the trailer-frame cover judge) is the next fix.
