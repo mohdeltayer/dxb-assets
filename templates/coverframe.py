@@ -29,7 +29,7 @@ import tempfile
 HERE = os.path.dirname(os.path.abspath(__file__))
 TOP_CALM = 1 / 3            # our text's third: the character sits in the lower two thirds
 STEPS = 9                   # window positions tried across a candidate
-FRAMES_PER_FILE = 10        # trailer moments per footage file (two files at most)
+FRAMES_PER_FILE = 20        # trailer moments per footage file (three files at most)
 REEL_FRAMES = 8             # moments of the Reel's own finished file
 
 
@@ -76,11 +76,16 @@ def candidates(job, upath, tmp):
     frames of the Reel's own footage."""
     import opener as OP
     import framepick as FP
-    try:
-        srcs = OP.cover_sources(job, upath, tmp)
-    except Exception as e:                      # noqa: BLE001
-        print(f'coverframe: cover sources: {type(e).__name__}: {e}', flush=True)
-        srcs = []
+    def sources():
+        try:
+            return OP.cover_sources(job, upath, tmp)
+        except Exception as e:                  # noqa: BLE001
+            print(f'coverframe: cover sources: {type(e).__name__}: {e}', flush=True)
+            return []
+    srcs = sources()
+    if not srcs and not job.get('cover_repeat_ok'):   # the 14-day repeat rule never leaves a story with no picture
+        job['cover_repeat_ok'] = True
+        srcs = sources()
     for p in FP.keyart(job, upath) if not srcs else []:
         srcs.append(('key art', p, None))
     story = [s for s in srcs if s[0].startswith(('story', 'event', 'person', 'dlc', 'update', 'edition'))
@@ -91,11 +96,14 @@ def candidates(job, upath, tmp):
     vids = [it for it in job.get('footage') or [] if isinstance(it, dict) and it.get('kind') not in ('voice',)
             and not it.get('stand_in') and str(it.get('file', '')).lower().endswith(('.mp4', '.mov', '.mkv', '.webm', '.m4v'))
             and os.path.exists(os.path.join(upath, it['file']))]
-    if not OP.stand_in(job):                    # another game's footage is never this story's cover
-        for i, it in enumerate(vids[:2]):
+    other = OP.stand_in(job)
+    same = not other or FP.game_key(other).startswith(FP.game_key(job.get('game_short') or job.get('game') or '')[:8])
+    if same:                                    # another game's footage is never this story's cover (exact game only)
+        for i, it in enumerate(vids[:3]):
             for f, t in _frames(os.path.join(upath, it['file']), FRAMES_PER_FILE, tmp, f'tr{i}'):
                 out.append(('trailer frame', f, f'{it["file"]} at {t} s'))
     out += [(k, p, u or '') for k, p, u in screens]
+    out = [(k, FP.unbar(p), u) for k, p, u in out]   # a letterboxed frame is never used as it comes (black bars off)
     src = job.get('_reel_src')
     if src and os.path.exists(src):
         rows = OP._reel_picture_rows(src, float(job.get('_reel_t0') or 0))
@@ -213,7 +221,9 @@ def pick(cands, mask, text_rect, cap, deadline):
         tried.append({'kind': kind, 'note': note, 'why': v['why'] or ['passed'], 'subject': v['subject']})
         if v['ok'] and v['character']:
             return c, tried
-        if best is None or v['score'] > best['verdict']['score']:
+        rank = lambda c_: (not any('letters' in w or 'lettering' in w for w in c_['verdict']['why']),
+                           c_['verdict']['character'], -len(c_['verdict']['why']), c_['verdict']['score'])
+        if best is None or rank(c) > rank(best):
             best = c
     return best, tried
 
@@ -230,6 +240,45 @@ def place(choice, out):
 
 
 # ---- station 3: text fit -----------------------------------------------------------------------------------------
+
+def fit_hook(job):
+    """Station 3 (text fit): our hook at the fixed size, two lines; one that does not fit is shortened to a complete
+    form that still names the game (a clause of the hook or headline, the game's short name), never moved or cut.
+    Returns the form used, or None when none fits (the hook check then stops it as before)."""
+    import re
+    import opener as OP
+    try:
+        OP.cover_hook(job)
+        return None
+    except OP.HookUnreadable:
+        pass
+    game, short = str(job.get('game') or ''), str(job.get('game_short') or '')
+    base = [str(job.get(k) or '') for k in ('opener_hook', 'hook', 'hook_short', 'headline')]
+    forms = []
+    for t in base:
+        t = t.replace('\n', ' ').strip()
+        if not t:
+            continue
+        parts = [t] + [x.strip() for x in re.split(r'[،,:؛]\s+| - ', t) if x.strip()]
+        for x in parts:
+            forms.append(x)
+            if short and game and game in x and short != game:
+                forms.append(x.replace(game, short))
+    names = [n for n in (game, short, *(job.get('game_aliases') or []), *(job.get('hook_names') or [])) if n]
+    keep = job.get('hook_short')
+    for f in dict.fromkeys(forms):
+        if not any(n and n in f for n in names) or len(f.split()) < 3:
+            continue
+        job['hook_short'] = f
+        try:
+            OP.cover_hook(job)
+            print(f'coverframe: text fit: the hook shortened to «{f}»', flush=True)
+            return f
+        except OP.HookUnreadable:
+            continue
+    job['hook_short'] = keep
+    return None
+
 
 def text_layer(job, tmp):
     """Our chip and hook at their fixed place (opener.card_png, no shift); (png, mask, text_rect in 0..1)."""
@@ -276,7 +325,7 @@ def final_problems(still, picture, text_rect, png):
 
 # ---- the cover ---------------------------------------------------------------------------------------------------
 
-def build(job, upath, video=None, proof=None, budget=240):
+def build(job, upath, video=None, proof=None, budget=300):
     """The cover under the one frame. With `video`: joined ahead of it (in place), returns a note. With `proof`: the
     cover still written to `proof` (+ .json), returns the record. None when no official picture or frame exists at
     all (then the caller's last rung, our ground, recorded as a fallback)."""
@@ -286,8 +335,11 @@ def build(job, upath, video=None, proof=None, budget=240):
     tmp = tempfile.mkdtemp(prefix='coverframe-')
     rec = {'stations': {}}
     try:
+        short = fit_hook(job)
         png, mask, rect = text_layer(job, tmp)
-        rec['stations']['text_fit'] = {'result': 'pass', 'what': 'chip top right, hook under it, fixed place and size'}
+        rec['stations']['text_fit'] = {'result': 'fixed' if short else 'pass',
+                                       'what': (f'hook shortened to «{short}»; ' if short else '') +
+                                               'chip top right, hook under it, fixed place and size'}
         cands = candidates(job, upath, tmp)
         kinds = {}
         for k, _, _ in cands:

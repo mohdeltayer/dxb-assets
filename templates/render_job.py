@@ -3670,6 +3670,7 @@ def cover_frame_proof_run(job):
     SG_.guarded('chip', piece_label, job)
     for item in job.get('footage', []):
         SG_.guarded('fetch', fetch, item)
+    CF.fit_hook(job)
     OP.cover_hook(job)
     rec = CF.build(job, C.U, proof=job['cover_frame_proof'])
     print('COVER_FRAME_PROOF ' + json.dumps(rec, ensure_ascii=False)[:2000], flush=True)
@@ -3711,6 +3712,9 @@ def cover_only_run(job):
     else:
         shutil.copyfile(src, body)
     print(f'render_job: cover only: old cover {cut:.2f} s cut off ({"none" if not cut else "held picture"})', flush=True)
+    import coverframe as CF_
+    if CF_.one_frame():
+        CF_.fit_hook(job)
     OP.cover_hook(job)
     job['_reel_src'], job['_reel_t0'] = src, cut  # the one frame reads the Reel's own footage last (13 Dec 2026)
     clean = out + '.clean.mp4'                  # the body before any cover, kept so a name cover can be undone
@@ -3959,6 +3963,9 @@ def run(job, draft=False):
     if job.get('opener') and not draft:         # the opening card of the new default layout (Mohammad, 1 Dec 2026)
         import opener as OP
         import softgate as SG_
+        import coverframe as CF_
+        if CF_.one_frame():                     # station 3 (13 Dec 2026): a hook that does not fit is shortened first
+            CF_.fit_hook(job)
         OP.cover_hook(job)                      # never guarded: a cover hook cut or unfitting stops the Reel (5 Dec 2026)
         before_ = _probe_dur(video)
         clean_ = video + '.clean.mp4'           # rule 1 (Mohammad, 13 Dec 2026, DokeV): the name on our ground is never
