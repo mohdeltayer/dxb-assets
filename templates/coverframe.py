@@ -352,8 +352,8 @@ def fit_hook(job):
             if short and game and game in x and short != game:
                 forms.append(x.replace(game, short))
             if game and game in x:              # a long Latin name leaves a line opening on Latin: its main word alone
-                for mw in re.findall(r'[A-Za-z0-9]{5,}', game):
-                    forms.append(x.replace(game, mw))
+                for mw in re.findall(r'[A-Za-z0-9]{5,}', game)[::-1][:1]:   # its last main word, the one that tells
+                    forms.append(x.replace(game, mw))                         # it apart (Veronica, not Resident)
     names = [n for n in (game, short, *(job.get('game_aliases') or []), *(job.get('hook_names') or [])) if n]
     names += [w for n in list(names) for w in re.findall(r'[A-Za-z0-9]{5,}', n)]   # a name's main word counts too
     keep = job.get('hook_short')
