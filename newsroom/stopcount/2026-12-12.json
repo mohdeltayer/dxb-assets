@@ -1,0 +1,61 @@
+{
+ "date": "2026-12-12",
+ "at": "2026-12-13T15:34:42Z",
+ "stopped": 5,
+ "dropped": 5,
+ "held": 0,
+ "by_reason": {
+  "footage": 2,
+  "credit": 1,
+  "overlap": 1,
+  "other": 1
+ },
+ "by_station": {
+  "assets": 2,
+  "text_fit": 1,
+  "duplicate": 1,
+  "other": 1
+ },
+ "by_cause": {
+  "wrong asset": 2,
+  "text fit": 1,
+  "duplicate": 1,
+  "other": 1
+ },
+ "baseline": {
+  "date": "2026-12-10",
+  "dropped": 13,
+  "held": 3,
+  "stopped": 16,
+  "by_cause": {
+   "old": 2,
+   "wrong asset": 7,
+   "text fit": 0,
+   "duplicate": 2
+  },
+  "note": "the 16 stopped stories of 10 Dec in our records (Mohammad, 12 Dec 2026: use 16, not the 24 of the project doc); other 5 (render 3, unverified 2)"
+ },
+ "stories": {
+  "2026-12-12-digimon-story-time-stranger-heros-eternal-legacy-dlc-2027-playstation": {
+   "state": "dropped",
+   "reason": "overlap"
+  },
+  "2026-12-12-ff7-revelation-battle-for-the-planet-trailer": {
+   "state": "dropped",
+   "reason": "footage"
+  },
+  "2026-12-12-injustice-3-roger-craig-smith-batman-saudigamer": {
+   "state": "dropped",
+   "reason": "credit"
+  },
+  "2026-12-12-kotor-remake-original-voice-cast-returns-games-press": {
+   "state": "dropped",
+   "reason": "other"
+  },
+  "2026-12-12-marathon-march-2027-6v6-deathmatch-skill-trees-bungie": {
+   "state": "dropped",
+   "reason": "footage"
+  }
+ },
+ "line": "stopped 5 (dropped 5, held 0) against 10 Dec 16: old 0 (10 Dec 2), wrong asset 2 (10 Dec 7), text fit 1 (10 Dec 0), duplicate 1 (10 Dec 2), other 1"
+}
