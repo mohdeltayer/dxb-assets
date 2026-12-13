@@ -1601,8 +1601,6 @@ def _station_b_caps(job):
     """The assets station's caps the render applies (B7 2x cap, kept art of another game skipped)."""
     if job.get('max_zoom'):
         reel.SHOW_MAX_ZOOM = float(job['max_zoom'])
-    reel.HEAD_NAMES = [n for n in [job.get('game'), job.get('game_short')] + list(job.get('game_aliases') or [])
-                       if isinstance(n, str) and n.strip()]   # the game only (12 Dec 2026)
     if job.get('art_skip'):
         import framepick as FP_
         FP_.SKIP.update(job['art_skip'])
@@ -3901,11 +3899,10 @@ def run(job, draft=False):
         OP.cover_hook(job)                      # never guarded: a cover hook cut or unfitting stops the Reel (5 Dec 2026)
         before_ = _probe_dur(video)
         note = SG_.guarded('opener', OP.build, job, C.U, video, shot_list)
-        if not note and _probe_dur(video) - before_ < 0.5:   # a Reel never goes out without a cover (Mohammad, 12 and 13
-            if OP.one_pattern():                            # Dec 2026): one pattern on, the logo on our ground (rule 1);
-                note = SG_.guarded('opener fallback', OP.fallback_cover, job, C.U, video)
-            else:                                           # off, the story's own picture whole on our ground
-                note = SG_.guarded('opener', OP.safe_cover, job, C.U, video)
+        if not note and _probe_dur(video) - before_ < 0.5:   # a Reel never goes out without a cover (Mohammad, 13 Dec
+            note = SG_.guarded('opener', OP.safe_cover, job, C.U, video)   # 2026): the story's own picture on our ground
+        if note is None and OP.one_pattern():   # rule 1 (Mohammad, 12 Dec 2026): never the body as the first frame; the
+            note = SG_.guarded('opener fallback', OP.fallback_cover, job, C.U, video)   # name only with no picture at all
         added_ = round(max(0.0, _probe_dur(video) - before_), 3)
         if job.get('voice_open') and isinstance(job['voice_open'], dict) and added_ > 0.05:
             job['voice_open']['offset'] = round(float(job['voice_open'].get('offset', 0.0)) + added_, 3)   # the cover sits
@@ -3995,8 +3992,6 @@ def run(job, draft=False):
 if __name__ == '__main__':
     step, path = sys.argv[1], sys.argv[2]
     job = json.load(open(path))
-    reel.HEAD_NAMES = [n for n in [job.get('game'), job.get('game_short')] + list(job.get('game_aliases') or [])
-                       if isinstance(n, str) and n.strip()]   # every step: a cut header keeps the game (12 Dec 2026)
     try:                                        # the continuous line (12 Dec 2026, switch "line"): the stations the line
         import line as LN_                      # already did for exactly this job version are skipped, nothing twice
         _line_done = LN_.mark_loaded(job)
