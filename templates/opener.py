@@ -2456,6 +2456,148 @@ def safe_cover(job, upath, video):
         shutil.rmtree(tmp, ignore_errors=True)
 
 
+RUNG_RANK = {'none': 0, 'name': 1, 'picture': 2}   # a cover-only rebuild never goes down this order (Mohammad, 13 Dec 2026)
+
+
+def name_on_ground(job):
+    """True when the cover just built is the game's name or logo on our ground (rung 5, or the designed fallback with
+    no picture under it). Such a cover is never a silent pass (Mohammad, 13 Dec 2026, DokeV)."""
+    src = str(job.get('cover_source') or '')
+    return (str(job.get('cover_rung') or '').startswith('5') or src.startswith('designed (logo on our ground)')
+            or src.startswith('designed (fallback'))
+
+
+def _reel_picture_rows(video, t0=0.0, n=8):
+    """The rows of a finished Reel that carry the trailer (they change from frame to frame; our bands and text hold
+    still): (y0, y1) of the tallest run, else None."""
+    import numpy as np
+    from PIL import Image
+    tmp = tempfile.mkdtemp(prefix='reelrows-')
+    try:
+        dur = float(_probe(video)[0].get('duration') or 0) or 15.0
+        fr = []
+        for k in range(n):
+            t = t0 + (dur - t0 - 3.0) * (0.08 + 0.84 * k / max(1, n - 1))
+            out = f'{tmp}/r{k}.png'
+            subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-y', '-ss', f'{max(0.0, t):.2f}', '-i', video,
+                            '-frames:v', '1', '-vf', 'scale=270:480', out])
+            if os.path.exists(out):
+                fr.append(np.asarray(Image.open(out).convert('L'), dtype='float32'))
+        if len(fr) < 3:
+            return None
+        sd = np.stack(fr).std(axis=0).mean(axis=1)
+        live = sd > max(8.0, float(np.percentile(sd, 30)) * 2)
+        best, cur = None, None
+        for y, on in enumerate(list(live) + [False]):
+            if on and cur is None:
+                cur = y
+            elif not on and cur is not None:
+                if best is None or y - cur > best[1] - best[0]:
+                    best = (cur, y)
+                cur = None
+        if not best or best[1] - best[0] < 100:    # under about 400 px of 1920: no trailer box found
+            return None
+        return best[0] * 4, best[1] * 4
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
+
+
+def own_frame_cover(job, upath, video, reel_src=None, reel_t0=0.0):
+    """Rule 1 of the 13 Dec 2026 cover fix (DokeV): before the name or logo on our ground, a frame of the Reel's own
+    trailer (its footage on disk), else of its finished file (`reel_src`, the trailer rows only), that passes the cover
+    judge (a face or a whole figure, no readable text, the hook off the subject), full screen at most COVER_MAX_ZOOM,
+    with the hook layer and the jingle, joined ahead of `video` (in place). Returns a note, or None when no frame passes
+    (the caller then keeps the old cover)."""
+    import reel
+    import framepick as FP
+    from PIL import Image
+    W, H = reel.W, reel.H
+    tmp = tempfile.mkdtemp(prefix='ownframe-')
+    try:
+        opt = job['opener'] if isinstance(job.get('opener'), dict) else {}
+        png, _ = card_png(job, opt, f'{tmp}/card.png')
+        mask = FP.mask_from(png)
+        cands = []
+        for it in job.get('footage') or []:
+            f = os.path.join(upath, str(it.get('file', '')))
+            if it.get('kind') in ('voice',) or not f.lower().endswith(('.mp4', '.mov', '.mkv', '.webm', '.m4v')) \
+                    or not os.path.exists(f):
+                continue
+            try:
+                d = float(_probe(f)[0].get('duration') or 0) or 60.0
+            except Exception:                   # noqa: BLE001
+                continue
+            cands += [(f, d * (0.06 + 0.84 * k / 13), None, os.path.basename(f)) for k in range(14)]
+        rows = _reel_picture_rows(reel_src, reel_t0) if reel_src and os.path.exists(reel_src) else None
+        if rows:
+            d = float(_probe(reel_src)[0].get('duration') or 0) or 15.0
+            cands += [(reel_src, reel_t0 + (d - reel_t0 - 3.0) * (0.05 + 0.85 * k / 11), rows, 'the finished Reel')
+                      for k in range(12)]
+        best = None
+        for i, (f, t, rws, name) in enumerate(cands):
+            if not FP.budget_left():
+                break
+            fr = f'{tmp}/c{i}.png'
+            vf = [] if not rws else ['-vf', f'crop=iw:{rws[1] - rws[0]}:0:{rws[0]}']
+            subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-y', '-ss', f'{max(0.0, t):.2f}', '-i', f,
+                            '-frames:v', '1', *vf, fr])
+            if not os.path.exists(fr):
+                continue
+            fr = FP.unbar(fr)
+            iw, ih = Image.open(fr).size
+            k = max(W / iw, H / ih)
+            if k > COVER_MAX_ZOOM:              # the 2.15x cover cap holds; the finished file's trailer rows are 1080 wide
+                continue
+            ww = min(1.0, ih * W / H / iw)
+            focus, v = FP.best_window(fr, ww, mask, 0.5, steps=11, text=True, strict=True, cover=True)
+            if v['ok'] and v.get('subject') in ('face', 'figure'):
+                key = (v.get('subject') == 'face', v['score'])
+                if best is None or key > best[0]:
+                    best = (key, fr, focus, ww, f'{name} at {t:.1f} s', v)
+                if v.get('subject') == 'face':
+                    break
+        if not best:
+            return None
+        _, fr, focus, ww, how, v = best
+        im = Image.open(fr).convert('RGB')
+        iw, ih = im.size
+        cw = round(iw * ww)
+        x0 = round((iw - cw) * focus)
+        im.crop((x0, 0, x0 + cw, ih)).resize((W, H), Image.LANCZOS).save(f'{tmp}/frame.png')
+        vv, a = _probe(video)
+        num, den = (vv.get('r_frame_rate') or '30/1').split('/')
+        fps = float(num) / float(den or 1)
+        secs = float(opt.get('hold') or KEYART_HOLD)
+        ar = int(a['sample_rate']) if a else 48000
+        ch = int(a.get('channels') or 2) if a else 2
+        a_src = None if job.get('voice_open') else jingle_wav(job.get('jingle') or flavour(job), secs, tmp)
+        ain = (['-t', f'{secs:.3f}', '-i', a_src] if a_src else
+               ['-f', 'lavfi', '-t', f'{secs:.3f}', '-i', f'anullsrc=r={ar}:cl=stereo'])
+        subprocess.run(['ffmpeg', '-nostdin', '-y', '-v', 'error', '-loop', '1', '-framerate', f'{fps:.3f}', '-t',
+                        f'{secs:.3f}', '-i', f'{tmp}/frame.png', '-loop', '1', '-t', f'{secs:.3f}', '-i', png, *ain,
+                        '-filter_complex', f"[0:v]scale={W}:{H},fps={fps:.3f},setsar=1,format=yuv420p[bg];"
+                        f"[bg][1:v]overlay=0:0[v];[2:a]aresample={ar},aformat=channel_layouts="
+                        f"{'stereo' if ch == 2 else 'mono'}[a]", '-map', '[v]', '-map', '[a]', '-t', f'{secs:.3f}',
+                        '-c:v', 'libx264', *reel.FINAL_ENC, '-pix_fmt', 'yuv420p', '-r', f'{fps:.3f}', '-c:a', 'aac',
+                        '-b:a', '192k', '-ar', str(ar), '-ac', str(ch), f'{tmp}/opener.mp4'], check=True)
+        subprocess.run(['ffmpeg', '-nostdin', '-y', '-v', 'error', '-i', f'{tmp}/opener.mp4', '-i', os.path.abspath(video),
+                        '-filter_complex', f'[0:v]fps={fps:.3f},setsar=1[v0];[1:v]fps={fps:.3f},setsar=1[v1];'
+                        f'[0:a]aresample={ar}[a0];[1:a]aresample={ar}[a1];[v0][a0][v1][a1]concat=n=2:v=1:a=1[v][a]',
+                        '-map', '[v]', '-map', '[a]', '-c:v', 'libx264', *reel.FINAL_ENC, '-pix_fmt', 'yuv420p',
+                        '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', f'{tmp}/joined.mp4'], check=True)
+        shutil.move(f'{tmp}/joined.mp4', video)
+        job['cover_source'] = 'own frame'
+        job['cover_rung'] = f'4: {RUNG_NAMES[3]} (own frame)'
+        job['cover_art'] = how
+        job['cover_rule4'] = 'met'
+        job['cover_fallback'] = 'own frame'
+        job['cover_reason'] = f"the ladder reached the name on our ground; a {v.get('subject')} frame of {how} passed"
+        print(f"opener: own frame cover: {how} ({v.get('subject')}, focus {focus:.2f})", flush=True)
+        return f'own frame cover: {how}'
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
+
+
 if __name__ == '__main__' and sys.argv[1:2] == ['limit']:   # opener.py limit (needs the Dubai font)
     print('HOOK_LIMIT_JSON: ' + json.dumps(chars_per_line(), ensure_ascii=False))
     sys.exit(0)

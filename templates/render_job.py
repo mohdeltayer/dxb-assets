@@ -3681,6 +3681,7 @@ def cover_only_run(job):
     for item in job.get('footage', []):
         SG_.guarded('fetch', fetch, item)
     cut = old_cover_end(src)
+    old_rung = 'picture' if cut > 0 else 'none'   # the cover the Reel already had (13 Dec 2026, DokeV: never worse)
     os.makedirs(os.path.dirname(out) or '.', exist_ok=True)
     body = out + '.body.mp4'
     if cut > 0:
@@ -3691,18 +3692,57 @@ def cover_only_run(job):
         shutil.copyfile(src, body)
     print(f'render_job: cover only: old cover {cut:.2f} s cut off ({"none" if not cut else "held picture"})', flush=True)
     OP.cover_hook(job)
+    clean = out + '.clean.mp4'                  # the body before any cover, kept so a name cover can be undone
+    shutil.copyfile(body, clean)
     before = _probe_dur(body)
     shots = [s for s in job.get('shots') or [] if isinstance(s, (list, tuple))]
     note = SG_.guarded('opener', OP.build, job, C.U, body, shots)
     if not note and _probe_dur(body) - before < 0.5:
-        note = SG_.guarded('opener fallback', OP.fallback_cover, job, C.U, body)
-    if _probe_dur(body) - before < 0.5:
+        note = None
+    kept = False
+    if note is None or OP.name_on_ground(job):  # rule 1 (Mohammad, 13 Dec 2026): name on ground is never a silent pass
+        print('render_job: cover only: the ladder reached the name on our ground; own frame next', flush=True)
+        shutil.copyfile(clean, body)
+        for k_ in ('cover_source', 'cover_rung', 'cover_art', 'cover_rule4', 'cover_fallback', 'cover_reason'):
+            job.pop(k_, None)
+        note = SG_.guarded('own frame cover', OP.own_frame_cover, job, C.U, body, src, cut)
+        if not note and old_rung == 'picture':  # rule 2: never worse than before: the old Reel stands as it was
+            shutil.copyfile(src, body)
+            kept = True
+            job['cover_source'], job['cover_rung'] = 'kept: the old cover', 'kept'
+            job['cover_fallback'] = 'kept old cover'
+            job['cover_reason'] = 'no own frame passed the cover judge; the rebuilt cover would have been the name on our ground'
+            note = 'kept the old cover (the new one would have been a lower rung)'
+        elif not note:                          # the Reel had no cover: the story's own picture on our ground, then the name
+            note = SG_.guarded('opener', OP.safe_cover, job, C.U, body)
+            if not note:
+                note = SG_.guarded('opener fallback', OP.fallback_cover, job, C.U, body)
+    os.remove(clean)
+    if not kept and _probe_dur(body) - before < 0.5:
         raise SystemExit('render_job: cover only: no cover could be built; the old Reel stands')
+    new_rung = ('picture' if kept or not OP.name_on_ground(job) else 'name')
     shutil.move(body, out)
     fr = re.sub(r'\.mp4$', '', out) + '-cover.jpg'
     subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-y', '-ss', '0.3', '-i', out, '-frames:v', '1', '-q:v', '3', fr])
     rec = {k: job.get(k) for k in ('cover_source', 'cover_rung', 'cover_art', 'cover_rule4', 'cover_fallback') if job.get(k)}
     print('render_job: cover only: ' + str(note) + ' | ' + json.dumps(rec, ensure_ascii=False), flush=True)
+    dec = subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-i', out, '-f', 'null', '-'], capture_output=True, text=True)
+    d_new, d_old = _probe_dur(out), _probe_dur(src)
+    final_ok = not dec.stderr.strip() and d_new > d_old - cut + 0.4
+    stations = {                                # rule 3: the Picture and Final file stations, recorded like any render
+        'picture': {'result': ('fallback' if job.get('cover_fallback') else 'pass'),
+                    'what': f"cover only: old {old_rung}, new {new_rung}; {job.get('cover_rung') or ''} "
+                            f"{job.get('cover_art') or ''}; {job.get('cover_reason') or ''}"[:300]},
+        'final': {'result': 'pass' if final_ok else 'fallback',
+                  'what': f'decode {"clean" if not dec.stderr.strip() else "errors: " + dec.stderr.strip()[:120]}; '
+                          f'{d_new:.2f} s (was {d_old:.2f} s, old cover {cut:.2f} s)'},
+    }
+    with open(re.sub(r'\.mp4$', '', out) + '-cover.json', 'w') as fh:
+        json.dump({'name': job.get('name'), 'old_rung': old_rung, 'new_rung': new_rung, 'kept': kept,
+                   'record': rec, 'stations': stations}, fh, ensure_ascii=False, indent=1)
+    print('render_job: cover only stations: ' + json.dumps(stations, ensure_ascii=False), flush=True)
+    if not final_ok:
+        raise SystemExit('render_job: cover only: the final file failed its check; the old Reel stands')
     print(f'COVER_ONLY_DONE {out} {fr}', flush=True)
 
 def run(job, draft=False):
@@ -3898,7 +3938,22 @@ def run(job, draft=False):
         import softgate as SG_
         OP.cover_hook(job)                      # never guarded: a cover hook cut or unfitting stops the Reel (5 Dec 2026)
         before_ = _probe_dur(video)
+        clean_ = video + '.clean.mp4'           # rule 1 (Mohammad, 13 Dec 2026, DokeV): the name on our ground is never
+        shutil.copyfile(video, clean_)          # a silent pass; a frame of the Reel's own trailer comes first
         note = SG_.guarded('opener', OP.build, job, C.U, video, shot_list)
+        if note and OP.one_pattern() and OP.name_on_ground(job):
+            name_note, name_rec = note, {k: job.get(k) for k in ('cover_source', 'cover_rung', 'cover_art', 'cover_rule4',
+                                                                  'cover_fallback', 'cover_reason')}
+            shutil.copyfile(clean_, video)
+            note = SG_.guarded('own frame cover', OP.own_frame_cover, job, C.U, video)
+            if not note:                         # no own frame: the story's own picture on our ground, else the name
+                note = SG_.guarded('opener', OP.safe_cover, job, C.U, video)
+            if not note:
+                shutil.copyfile(clean_, video)
+                note = SG_.guarded('opener', OP.build, job, C.U, video, shot_list) or name_note
+                job.update({k: v for k, v in name_rec.items() if v})
+                job['cover_fallback'] = 'designed'   # recorded as a fallback on the station board, never as passed
+        os.remove(clean_)
         if not note and _probe_dur(video) - before_ < 0.5:   # a Reel never goes out without a cover (Mohammad, 13 Dec
             note = SG_.guarded('opener', OP.safe_cover, job, C.U, video)   # 2026): the story's own picture on our ground
         if note is None and OP.one_pattern():   # rule 1 (Mohammad, 12 Dec 2026): never the body as the first frame; the

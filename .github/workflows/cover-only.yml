@@ -149,6 +149,7 @@ jobs:
           path: |
             cards/**/*-reel-v*.mp4
             cards/**/*-cover.jpg
+            cards/**/*-cover.json
             ${{ runner.temp }}/render.log
           retention-days: 3
           if-no-files-found: ignore
