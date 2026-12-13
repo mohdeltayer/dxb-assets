@@ -5,7 +5,7 @@
  "kind_news": "explainer",
  "label": "دليل",
  "template": "trailer",
- "skin": "fantasy",
+ "skin": "house",
  "built_by": "production-1",
  "render_lane": "server",
  "game": "The Witcher 4",
@@ -26,10 +26,82 @@
    "own_trailer": true
   }
  ],
- "shots": "auto",
+ "shots": [
+  [
+   "w4-tga2026-world-on-the-brink.mp4",
+   113.49,
+   4.17,
+   [
+    [
+     0.0,
+     0.483
+    ]
+   ]
+  ],
+  [
+   "w4-tga2026-world-on-the-brink.mp4",
+   3.74,
+   2.33,
+   [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.631,
+     0.352
+    ]
+   ]
+  ],
+  [
+   "w4-tga2026-world-on-the-brink.mp4",
+   3.74,
+   2.33,
+   [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.631,
+     0.352
+    ]
+   ]
+  ],
+  [
+   "w4-tga2026-world-on-the-brink.mp4",
+   3.74,
+   2.33,
+   [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.631,
+     0.352
+    ]
+   ]
+  ],
+  [
+   "w4-tga2026-world-on-the-brink.mp4",
+   3.74,
+   2.33,
+   [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.631,
+     0.352
+    ]
+   ]
+  ]
+ ],
  "track": [
   "w4-tga2026-world-on-the-brink.mp4",
-  0.0
+  113.49
  ],
  "track_from_first_shot": true,
  "lines": [
@@ -109,5 +181,31 @@
   "why": "evergreen bank 3 of 6 (Mohammad, 13 Dec 2026, item 3): a short explainer on a current big game, from our verified story files (Game*Spark 11 Dec on the TGA trailer and 2028; Lady Gaga on X 11 Dec; The Witcher account on X 11 Dec, 1 million wishlists); post after 16 Dec (variety: three Witcher 4 posts on 11 and 12 Dec)"
  },
  "first_report_at": "2026-12-13T05:10:00Z",
- "out": "cards/2026-12/witcher-4-what-we-know-ciri-2028-explainer-reel-v1.mp4"
+ "out": "cards/2026-12/witcher-4-what-we-know-ciri-2028-explainer-reel-v1.mp4",
+ "opener": {
+  "auto": true
+ },
+ "layout": "showcase",
+ "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+ "showcase_bg": "flat",
+ "showcase_rows": 3,
+ "showcase_fit": "full",
+ "story_blocks": true,
+ "head_size": 76,
+ "style": "lines",
+ "jingle": "neon",
+ "sound": "neon",
+ "freshness": {
+  "assets": [
+   {
+    "file": "w4-tga2026-world-on-the-brink.mp4",
+    "kind": "video",
+    "date": "2026-12-11",
+    "how": "steam upload stamp"
+   }
+  ],
+  "latest_release": null,
+  "actions": [],
+  "secs": 0.5
+ }
 }
