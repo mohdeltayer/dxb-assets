@@ -281,9 +281,16 @@
  },
  "stations": {
   "text_fit": {
-   "result": "fixed",
-   "at": "2026-12-13T04:10:06Z",
-   "what": "«ووشيا» -> «فنون القتال الصينية (Wuxia)» (glossary: Wuxia)"
+   "result": "pass",
+   "at": "2026-12-13T04:10:44Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-13T04:10:44Z"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-13T04:10:44Z"
   }
  },
  "stations_log": [
@@ -292,6 +299,37 @@
    "at": "2026-12-13T04:10:06Z",
    "what": "«ووشيا» -> «فنون القتال الصينية (Wuxia)» (glossary: Wuxia)",
    "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-13T04:10:44Z",
+   "station": "assets"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-13T04:10:44Z",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-13T04:10:44Z",
+   "station": "sound"
+  }
+ ],
+ "max_zoom": 2.0,
+ "line": {
+  "hash": "cb678206e22a8aab",
+  "done": [
+   "assets",
+   "sound",
+   "text_fit"
+  ],
+  "at": "2026-12-13T04:10:44Z"
+ },
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
   }
  ]
 }
