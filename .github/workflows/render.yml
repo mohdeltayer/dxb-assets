@@ -295,6 +295,13 @@ jobs:
         run: |
           out=$(python -c "import json; print(json.load(open('$JOB'))['out'])")
           echo "OUT=$out" >> "$GITHUB_ENV"
+          # station Final file (13 Dec 2026): full decode, smear, body loudness, length, first frame; fixes in place
+          # (re-encode, re-level the body, trim a black lead-in); only broken video that cannot be fixed stops the Reel
+          if python -c "import json,sys; sys.exit(0 if (json.load(open('ops/cadence.json')).get('stations') or {}).get('final') else 1)" 2>/dev/null && [ -f "$out" ]; then
+            python templates/finalfile.py run "$out" --story "$(python -c "import json; print(json.load(open('$JOB')).get('story') or '')")" | tee -a "$GITHUB_STEP_SUMMARY" \
+              || { echo "final file: broken video, not fixable (hard stop)"; exit 1; }
+            tail -n 1 newsroom/stations/final.jsonl > "$RUNNER_TEMP/final-row.jsonl" 2>/dev/null || true
+          fi
           # B8 test runs (build branch, jobs/test/): outputs under cards/test/ only, no render-times entry
           TEST=0; case "$JOB" in jobs/test/*) TEST=1;; esac
           if [ $TEST = 1 ]; then case "$out" in cards/test/*) ;; *) echo "a test job writes under cards/test/ only"; exit 1;; esac; fi
@@ -330,6 +337,7 @@ jobs:
             if [ $TEST = 0 ] && [ -f "$RUNNER_TEMP/blocked-new.json" ]; then python templates/blocked.py merge "$RUNNER_TEMP/blocked-new.json" && looks="$looks templates/assets/blocked-stretches.json"; fi
             if [ -f "$RUNNER_TEMP/art-picks.json" ]; then python templates/framepick.py merge "$RUNNER_TEMP/art-picks.json" && looks="$looks templates/assets/game-art.json"; fi   # the per-game art file (3 Dec 2026)
             if [ -f "$base-quality.json" ]; then python templates/quality.py flag "$base-quality.json" "$JOB" && looks="$looks newsroom/quality-flags.jsonl" || true; fi   # flagged Reels for the board and the digest (8 Dec 2026)
+            if [ $TEST != 1 ] && [ -s "$RUNNER_TEMP/final-row.jsonl" ]; then mkdir -p newsroom/stations; cat "$RUNNER_TEMP/final-row.jsonl" >> newsroom/stations/final.jsonl; looks="$looks newsroom/stations/final.jsonl"; fi   # station Final file (13 Dec 2026)
             if [ $TEST = 1 ]; then git add --sparse -f $files; else git add --sparse -f $files templates/assets/render-times.json $looks; fi
             mkdir -p jobs/done; cp "$RUNNER_TEMP/job-rendered.json" "$JOB_DONE"; git add --sparse -f "$JOB_DONE"
             if [ -f "$JOB" ]; then git rm -q "$JOB"; fi

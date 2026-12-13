@@ -822,7 +822,7 @@ def git_sync(log=print):
     every row of both sides (as server-post does)."""
     paths = ['newsroom/line', 'jobs/live', 'newsroom/stories', 'newsroom/serverpost.jsonl', 'newsroom/submissions.jsonl',
              'newsroom/slipwatch.json', 'newsroom/publer-gate.jsonl', 'newsroom/publer-48h.json',
-             'newsroom/tray.json', 'newsroom/quickpost.jsonl']   # the age lane's moves (13 Dec 2026)
+             'newsroom/tray.json', 'newsroom/quickpost.jsonl', 'newsroom/stations']   # age lane, station log (13 Dec 2026)
     g = ['git', '-C', ROOT]
     subprocess.run(g + ['add', '--sparse', '-A'] + paths, capture_output=True)
     if subprocess.run(g + ['diff', '--cached', '--quiet']).returncode:

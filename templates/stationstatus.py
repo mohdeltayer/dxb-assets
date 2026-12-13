@@ -35,22 +35,22 @@ DUBAI = dt.timezone(dt.timedelta(hours=4))
 # the whole line, in order (Mohammad, 12 Dec 2026). built: the switch in ops/cadence.json that turns it on, or a
 # constant for a stage that always runs (the render, the schedule step); None for a station not built yet.
 LINE = [
-    ('capture', 'Capture', None),
+    ('capture', 'Capture', ('stations', 'capture')),
     ('date', 'Date and identity', ('stations', 'date')),
-    ('score', 'Score', None),
+    ('score', 'Score', ('stations', 'score')),
     ('duplicate', 'Duplicate', ('stations', 'duplicate')),
-    ('route', 'Route', None),
-    ('facts', 'Facts', None),
-    ('template', 'Type and template', None),
-    ('brief', 'Brief and words', None),
+    ('route', 'Route', ('stations', 'route')),
+    ('facts', 'Facts', ('stations', 'facts')),
+    ('template', 'Type and template', ('stations', 'template')),
+    ('brief', 'Brief and words', ('stations', 'brief')),
     ('assets', 'Assets', ('stations', 'assets')),
     ('text_fit', 'Text fit', ('stations', 'text_fit')),
-    ('picture', 'Picture', ('fill_default',)),
+    ('picture', 'Picture', ('stations', 'picture')),
     ('sound', 'Sound', ('stations', 'sound')),
     ('build', 'Build', True),
-    ('final', 'Final file', None),
+    ('final', 'Final file', ('stations', 'final')),
     ('schedule', 'Schedule', True),
-    ('publish_check', 'Publish check', None),
+    ('publish_check', 'Publish check', ('stations', 'publish_check')),
 ]
 RESULT = {'pass': 'passed', 'fixed': 'fixed', 'fallback': 'fallback'}
 
@@ -120,6 +120,16 @@ def events(root=ROOT):
                 out.append((k, at, name, name.replace('-', ' ')[:90], v.get('result'), v.get('what', '')))
         out.append(('build', at, name, name.replace('-', ' ')[:90],
                     'pass' if q.get('verdict') == 'pass' else 'fallback', 'qc ' + str(q.get('verdict'))))
+    try:                                         # the station log (13 Dec 2026: capture, final, publish check, the
+        sys.path.insert(0, HERE)                 # judgment stations, schedule): newsroom/stations/<station>.jsonl
+        import keysless as KL
+        for st, at, sid, res, what in KL.events(root):
+            t = _ts(at)
+            if t:
+                d = _load(os.path.join(root, 'newsroom', 'stories', f'{sid}.json'), {}) or {}
+                out.append((st, t, sid, _title(sid, d), res, what))
+    except Exception:                            # noqa: BLE001
+        pass
     return out
 
 
@@ -161,7 +171,9 @@ def build(now=None, root=ROOT):
                 today['done'] += 1
                 if e[4] in today:
                     today[e[4]] += 1
-        d = {'name': name, 'order': order, 'on': switch_on(spec, cadence), 'state': 'idle',
+        on = switch_on(spec, cadence)
+        d = {'name': name, 'order': order, 'on': on, 'built': spec is not None,
+             'status': 'not built' if spec is None else ('on' if on else 'off'), 'state': 'idle',
              'today': today, 'waiting': 0, 'budget_min': budgets.get(key), 'updated_at': _iso(now)}
         if mine:
             last = mine[-1]

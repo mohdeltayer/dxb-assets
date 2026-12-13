@@ -1218,3 +1218,25 @@ platform stores or the game's own Steam app, never an outlet's page. Unchanged: 
 Reel layout, the duplicate station (a story the Publer gate holds is recorded as overlap, never moved), and a story
 first seen after its 24 hours is not picked up. Switch: ops/cadence.json "no_drop_on_age" (on). Replay of the 11
 stories that ended "old" from 10 to 12 Dec: `python3 templates/agelane.py replay` (ops/replay/results/agelane.json).
+
+## Nothing waits for a key (Mohammad, 13 Dec 2026)
+The keys are the last part. Every station runs now without them (templates/keysless.py, finalfile.py):
+1. Schedule, through the session's Publer connector, first in every hourly and half-hourly run: `keysless.py backlog`
+   lists every Reel rendered (qc pass, 72 h) and not recorded as scheduled; each is read in Publer by the game's name
+   (a timed-out list is searched by name, then the records decide, one retry on the next run) and scheduled on
+   Instagram, X and Threads at the next free slot under ops/cadence.json, the Publer gate unchanged. A built Reel is
+   never left past one run with a readable Publer.
+2. Publish check, through the connector, every run: each passed slot reads Published on all three; a failed post is
+   rescheduled once, then reported with Publer's reason.
+3. Capture (slipwatch: every slip taken in, once, with its first report) and Final file (render-live and render, before
+   the commit: full decode, smear, the body's loudness at -14 LUFS under -1 dBTP with the end card untouched, length,
+   first frame; fixes by re-encode, re-level and a trimmed black lead-in; only broken video that cannot be fixed stops)
+   run on the server.
+4. The judgment stations (score, route, template, brief, facts, picture) are run by the session, one record per story
+   (`keysless.py judge` does the mechanical part; the session checks, fixes and logs). None sends a story back. Their
+   contract is keysless.JUDGES; with the model key they move to the server unchanged.
+5. The station board: all sixteen report from the story records, the render's qc.json and newsroom/stations/*.jsonl;
+   a station shows "not built" until built, "off" only when built and switched off.
+Switches: ops/cadence.json "stations" (capture, score, route, facts, template, brief, picture, final, publish_check).
+Unchanged: every check, the four hard stops, nothing dropped, the Reel layout, the five Block 1 stations, no keys or
+tokens in any chat or file. Replays: ops/replay/results/final.json (10 Reels) and judgment.json (19 stories).

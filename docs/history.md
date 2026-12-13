@@ -4793,3 +4793,28 @@ Judas, Persona 6, on the game's own Steam stills at 6 h left), 6 to the tray the
 Sanguis with no official image found, text only), 1 held by the duplicate station (Famitsu weekly DQM, the same game and
 topic published 10 Dec 14:15Z), 1 not picked up (KOTOR voice cast, first seen 38.9 h after its first report). Seven of
 the eleven had sat in "dispatched" with no slip.yml result to the end of their 24 hours (Game Awards night).
+
+
+## Nothing waits for a key (13 Dec 2026)
+The keys are the last part. Every station runs now without them (templates/keysless.py, finalfile.py):
+1. Schedule, through the session's Publer connector, first in every hourly and half-hourly run: `keysless.py backlog`
+   lists every Reel rendered (qc pass, 72 h) and not recorded as scheduled; each is read in Publer by the game's name
+   (a timed-out list is searched by name, then the records decide, one retry on the next run) and scheduled on
+   Instagram, X and Threads at the next free slot under ops/cadence.json, the Publer gate unchanged. A built Reel is
+   never left past one run with a readable Publer.
+2. Publish check, through the connector, every run: each passed slot reads Published on all three; a failed post is
+   rescheduled once, then reported with Publer's reason.
+3. Capture (slipwatch: every slip taken in, once, with its first report) and Final file (render-live and render, before
+   the commit: full decode, smear, the body's loudness at -14 LUFS under -1 dBTP with the end card untouched, length,
+   first frame; fixes by re-encode, re-level and a trimmed black lead-in; only broken video that cannot be fixed stops)
+   run on the server.
+4. The judgment stations (score, route, template, brief, facts, picture) are run by the session, one record per story
+   (`keysless.py judge` does the mechanical part; the session checks, fixes and logs). None sends a story back. Their
+   contract is keysless.JUDGES; with the model key they move to the server unchanged.
+5. The station board: all sixteen report from the story records, the render's qc.json and newsroom/stations/*.jsonl;
+   a station shows "not built" until built, "off" only when built and switched off.
+Switches: ops/cadence.json "stations" (capture, score, route, facts, template, brief, picture, final, publish_check).
+Unchanged: every check, the four hard stops, nothing dropped, the Reel layout, the five Block 1 stations, no keys or
+tokens in any chat or file. Replays: ops/replay/results/final.json (10 Reels) and judgment.json (19 stories).
+
+Replay results. Final file on the last 10 Reels scheduled: 6 fixed (bodies at -16 to -20 LUFS lifted to about -14: F3 does not reach the target on most Reels), 2 passed, 2 flagged (quiet bodies held by a -1 dBTP peak: Minecraft, Digimon, with a smear flag at 0.3 to 1.0 s on Digimon), no stop. A first version cut Minecraft to -20.7 LUFS through the peak rule; fixed before going on. Judgment stations on the 19 story files of 12 and 13 Dec: score 19 pass; route 13 pass, 6 fallback (stills or quick at their age, three not picked up); template 17 pass, 2 fixed; brief 12 pass, 7 fixed (hooks opening on a Latin name, spoken over three sentences, first person); facts 13 pass, 6 fixed (تقرير without «لم تؤكد», no first report); picture not read without --net.

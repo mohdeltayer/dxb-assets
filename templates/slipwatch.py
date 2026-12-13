@@ -304,6 +304,18 @@ def run(dry=False, now=None):
             e.update(state='unread', missing=[f'slip not readable: {type(ex).__name__}: {str(ex)[:120]}'])
             state[sid] = e
             continue
+        if not e.get('captured_at'):                  # station Capture (13 Dec 2026): every story taken in, once
+            try:
+                cfg = json.load(open(os.path.join(ROOT, 'ops', 'cadence.json'), encoding='utf-8'))
+                if (cfg.get('stations') or {}).get('capture'):
+                    import keysless as KL_
+                    fr = slip.get('first_report_at')
+                    KL_.log('capture', sid, 'pass' if fr else 'fallback',
+                            f'taken in {_iso(now)}; first report {fr}' if fr else
+                            f'taken in {_iso(now)}; no first_report_at on the slip (the date station reads its own)')
+                    e['captured_at'] = _iso(now)
+            except Exception:                         # noqa: BLE001  the record never stops the door
+                pass
         if slip.get('dropped'):                       # the writer or the editor dropped it, with the reason
             e.update(state='dropped', missing=[], note=str(slip['dropped'])[:200])
             state[sid] = e
