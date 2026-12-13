@@ -196,6 +196,28 @@ def letter_problems(boxes, win, text_rect):
     return sorted(set(out))
 
 
+SLATE = ('esrb', 'pegi', 'cero', 'usk', 'rated', 'rating', 'pending', 'pre-order', 'preorder', 'wishlist',
+         'copyright', 'reserved', 'presents', 'available', 'trademark')
+
+
+def slate_problems(path, win):
+    """A rating card, a pre-order or wishlist slate, a copyright line or a publisher slate inside the window is never a
+    cover (Minecraft, pass 4: an ESRB card)."""
+    import framepick as FP
+    try:
+        ws = FP.words(path)
+    except Exception:                           # noqa: BLE001
+        return []
+    for w, *b in ws:
+        x0, y0, x1, y1 = _rel(b, win)
+        if x1 <= 0 or x0 >= 1 or y1 <= 0 or y0 >= 1:
+            continue
+        t = ''.join(c for c in w.lower() if c.isalnum() or c == '-')
+        if len(t) >= 3 and any(t.startswith(k) for k in SLATE):
+            return [f'a slate or rating card in the picture ("{w}")']
+    return []
+
+
 def judge(path, win, mask, text_rect, boxes):
     """The verdict on one window: the cover judge (a face or a whole figure facing us, sharp, not cut) plus the frame's
     own rules: the character in the lower two thirds, no cut letters, our text clear of lettering."""
@@ -207,6 +229,7 @@ def judge(path, win, mask, text_rect, boxes):
         if (b[1] + b[3]) / 2 < TOP_CALM:
             why.append('the character sits in our text\'s third')
     why += letter_problems(boxes, win, text_rect)
+    why += slate_problems(path, win)
     char = False
     if v.get('box'):
         b = _rel(v['box'], win)
