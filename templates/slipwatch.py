@@ -195,6 +195,12 @@ def autoexpire(state, token, now):
                                   token, raw=True))
         except Exception:                             # noqa: BLE001  unreadable: left to the normal pass
             continue
+        if isinstance(raw, dict) and raw.get('encoding') == 'base64' and 'content' in raw:
+            import base64                             # the contents API's metadata came back instead of the raw file
+            try:                                      # (13 Dec 2026: the sweep had skipped every slip read this way)
+                raw = json.loads(base64.b64decode(raw['content']).decode('utf-8'))
+            except (ValueError, UnicodeDecodeError):
+                continue
         if not isinstance(raw, dict) or (raw.get('update') or {}).get('new') or raw.get('repeat_ok'):
             continue
         try:

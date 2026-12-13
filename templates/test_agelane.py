@@ -152,3 +152,17 @@ class Sweep(unittest.TestCase):
         self.assertEqual(state['s-late']['state'], 'expired')
         for e in state.values():
             self.assertNotIn('dropped', str(e.get('note', '')))
+
+
+class Base64Read(unittest.TestCase):
+    def test_sweep_reads_the_contents_api_metadata(self):
+        import base64
+        import slipwatch as SW
+        meta = json.dumps({'encoding': 'base64', 'sha': 'x', 'content': base64.b64encode(
+            json.dumps(dict(SLIP, id='s-old', first_report_at=AL.iso(F))).encode()).decode()})
+        state = {'s-old': {'state': 'missing', 'first_seen': AL.iso(at(30))}}
+        with mock.patch.object(SW, '_switch', return_value=True), mock.patch.object(AL, 'on', return_value=True), \
+                mock.patch.object(SW, '_get', return_value=meta), mock.patch.object(AL, 'tray_sweep', return_value=[]), \
+                mock.patch.object(SW, 'date_door', side_effect=lambda s, n: s):
+            SW.autoexpire(state, 'tok', at(40))
+        self.assertEqual(state['s-old']['state'], 'expired')
