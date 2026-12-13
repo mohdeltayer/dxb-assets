@@ -371,11 +371,19 @@ def fit_hook(job):
         if not any(n and n in f for n in names) or len(f.split()) < 2 or not re.match(r'[\u0600-\u06FF]', f):
             continue
         job['hook_short'] = f
+        hn = job.get('hook_names')
+        extra = [w for w in re.findall(r'[A-Za-z0-9]{5,}', game) if w in f and game not in f]
+        if extra:                               # the game's distinguishing word names it (Veronica): the hook names check
+            job['hook_names'] = list(hn or []) + extra    # takes it as the job's own hook name
         try:
             OP.cover_hook(job)
             print(f'coverframe: text fit: the hook shortened to «{f}»', flush=True)
             return f
         except OP.HookUnreadable:
+            if hn is None:
+                job.pop('hook_names', None)
+            else:
+                job['hook_names'] = hn
             continue
     job['hook_short'] = keep
     return None
