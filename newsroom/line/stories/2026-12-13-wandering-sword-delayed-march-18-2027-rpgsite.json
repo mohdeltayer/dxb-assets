@@ -101,13 +101,50 @@
    },
    "texts_sha": "79f6f60d5558646d",
    "note": "model review not run: no ANTHROPIC_API_KEY on the server; the mechanical house pass only (Latin-first lines, digits, dashes, hashtags)"
-  }
+  },
+  "big": false,
+  "deadline": "2026-12-13T07:20:00Z",
+  "stations": {
+   "date": {
+    "result": "pass",
+    "at": "2026-12-13T04:09:08Z",
+    "what": "deadline 13 Dec 07:20Z (24 h from the first report, 3 h 10 min left)"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "pass",
+    "at": "2026-12-13T04:09:08Z",
+    "what": "deadline 13 Dec 07:20Z (24 h from the first report, 3 h 10 min left)",
+    "station": "date"
+   }
+  ]
  },
  "job": null,
- "done": {},
- "inflight": {},
+ "done": {
+  "date": {
+   "result": "pass",
+   "note": "deadline 13 Dec 07:20Z (24 h from the first report, 3 h 10 min left)",
+   "at": "2026-12-13T04:09:08Z",
+   "secs": 0.0
+  },
+  "duplicate": {
+   "result": "pass",
+   "note": "publer gate (build, server: repository logs and snapshot, 36 posts): 2026-12-13-wandering-sword-delayed-march-18-2027-rpgsite: no scheduled or recent post of this story, game and topic",
+   "at": "2026-12-13T04:09:08Z",
+   "secs": 0.08
+  }
+ },
+ "inflight": {
+  "template": {
+   "token": "2026-12-13T04:09:24Z",
+   "since": "2026-12-13T04:09:24Z"
+  }
+ },
  "work": {},
  "stopped": null,
  "finished_at": null,
- "first_report_at": "2026-12-12T07:20:00Z"
+ "first_report_at": "2026-12-12T07:20:00Z",
+ "deadline": "2026-12-13T07:20:00Z",
+ "big": false
 }
