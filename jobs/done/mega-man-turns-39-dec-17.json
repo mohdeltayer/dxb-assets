@@ -29,7 +29,43 @@
    "game": "Mega Man"
   }
  ],
- "shots": "auto",
+ "shots": [
+  [
+   "mm39-legacy-announce.mp4",
+   37.75,
+   3.5,
+   [
+    [
+     0.0,
+     0.499
+    ]
+   ]
+  ],
+  [
+   "mm39-legacy-announce.mp4",
+   3.07,
+   3.0,
+   null
+  ],
+  [
+   "mm39-legacy-announce.mp4",
+   3.07,
+   3.0,
+   null
+  ],
+  [
+   "mm39-legacy-announce.mp4",
+   3.07,
+   3.0,
+   null
+  ],
+  [
+   "mm39-legacy-announce.mp4",
+   3.07,
+   3.0,
+   null
+  ]
+ ],
  "track": "bed",
  "sound": "retro",
  "bed_reason": "on this day piece on the original 8-bit game: our retro bed (sound ladder: retro stories)",
@@ -39,7 +75,7 @@
    0,
    [
     [
-     "صدرت أول لعبة Mega Man في اليابان\nفي 17 ديسمبر 1987 على جهاز Famicom",
+     "صدرت أول لعبة Mega Man\nفي اليابان في 17 ديسمبر 1987\nعلى جهاز Famicom،",
      {
       "size": 54
      }
@@ -113,5 +149,66 @@
  },
  "first_report_at": "2026-12-13T05:00:00Z",
  "dated": "2026-12-17",
- "out": "cards/2026-12/mega-man-turns-39-dec-17-reel-v1.mp4"
+ "out": "cards/2026-12/mega-man-turns-39-dec-17-reel-v1.mp4",
+ "text_fit": {
+  "fitted": true,
+  "result": "fixed"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fixed",
+   "at": "2026-12-13T04:38:44Z",
+   "what": "lines 1-4: re-broken at whole clauses; lines 1-4: a long clause re-broken at a phrase boundary; lines 1-4: reading time: two whole clauses share one line; lines 1-4: reading time: a line is still short of its shots; the render lengthens the"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-13T04:39:09Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-13T04:39:09Z"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fixed",
+   "at": "2026-12-13T04:38:44Z",
+   "what": "lines 1-4: re-broken at whole clauses; lines 1-4: a long clause re-broken at a phrase boundary; lines 1-4: reading time: two whole clauses share one line; lines 1-4: reading time: a line is still short of its shots; the render lengthens the",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-13T04:39:09Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-13T04:39:09Z",
+   "station": "assets"
+  }
+ ],
+ "opener": {
+  "auto": true
+ },
+ "jingle": "retro",
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "max_zoom": 2.0,
+ "freshness": {
+  "assets": [
+   {
+    "file": "mm39-legacy-announce.mp4",
+    "kind": "video",
+    "date": "2025-06-30",
+    "how": "steam upload stamp"
+   }
+  ],
+  "latest_release": "2015-08-24",
+  "actions": [],
+  "secs": 0.3
+ }
 }
