@@ -74,13 +74,13 @@
   ],
   [
    "tw-sth-cast.mp4",
-   30.0,
+   20.0,
    4.2,
    null
   ],
   [
    "tw-sth-cast.mp4",
-   60.0,
+   95.0,
    4.2,
    null
   ],
@@ -100,7 +100,7 @@
  "lines": [
   [
    0,
-   1,
+   0,
    [
     [
      "سيصل تحديث Firefight المجاني\nإلى Halo: Campaign Evolved",
@@ -111,11 +111,11 @@
    ]
   ],
   [
-   2,
+   1,
    2,
    [
     [
-     "يوم 15 ديسمبر، وستبث كابكوم\nيوم 16 ديسمبر عرضًا ستكشف",
+     "يوم 15 ديسمبر وستكشف كابكوم\nموعد Mega Man: Dual Override في بث",
      {
       "size": 48
      }
@@ -124,10 +124,10 @@
   ],
   [
    3,
-   4,
+   3,
    [
     [
-     "فيه موعد إصدار Mega Man: Dual Override\nوستقدم سيغا",
+     "خاص يوم 16 ديسمبر وستقدم سيغا عرضًا\nخاصًا للعبة STRANGER THAN HEAVEN",
      {
       "size": 48
      }
@@ -135,11 +135,11 @@
    ]
   ],
   [
-   5,
+   4,
    5,
    [
     [
-     "يوم 17 ديسمبر عرضًا خاصًا\nللعبة STRANGER THAN HEAVEN",
+     "يوم 17 ديسمبر وستبدأ فعالية Winterfest\nفي Fortnite في اليوم نفسه، بحسب Polygon",
      {
       "size": 48
      }
@@ -183,7 +183,7 @@
  ],
  "headline": "تنتظر اللاعبين هذا الأسبوع\nأربعة مواعيد",
  "opener_hook": "تنتظر اللاعبين أربعة مواعيد\nمن Halo إلى Fortnite",
- "spoken": "سيصل تحديث Firefight المجاني إلى Halo: Campaign Evolved يوم 15 ديسمبر، وستبث كابكوم يوم 16 ديسمبر عرضًا ستكشف فيه موعد إصدار Mega Man: Dual Override. وستقدم سيغا يوم 17 ديسمبر الساعة 6 مساءً بتوقيت الإمارات عرضًا خاصًا للعبة STRANGER THAN HEAVEN، وستبدأ فعالية Winterfest في لعبة Fortnite في اليوم نفسه، بحسب موقع Polygon.",
+ "spoken": "سيصل تحديث Firefight المجاني إلى Halo: Campaign Evolved يوم 15 ديسمبر، وستكشف كابكوم موعد Mega Man: Dual Override في بث خاص يوم 16 ديسمبر. وستقدم سيغا عرضًا خاصًا للعبة STRANGER THAN HEAVEN يوم 17 ديسمبر، وستبدأ فعالية Winterfest في Fortnite في اليوم نفسه، بحسب موقع Polygon.",
  "game": "multi",
  "game_footage": false,
  "texts": {
@@ -199,25 +199,9 @@
   "tw-halo-available-now.mp4",
   12.0
  ],
- "out": "cards/2026-12/this-week-dec-14-20-halo-mega-man-stranger-than-heaven-fortnite-reel-v1.mp4",
- "hook_short": "تنتظر اللاعبين هذا الأسبوع أربعة مواعيد",
- "text_fit": {
-  "fitted": true,
-  "result": "fixed"
- },
- "stations": {
-  "text_fit": {
-   "result": "fixed",
-   "at": "2026-12-13T04:38:19Z",
-   "what": "cover hook: hook_short «تنتظر اللاعبين هذا الأسبوع أربعة مواعيد» (shortened by rule; the hook is drawn first when it fits)"
-  }
- },
- "stations_log": [
-  {
-   "result": "fixed",
-   "at": "2026-12-13T04:38:19Z",
-   "what": "cover hook: hook_short «تنتظر اللاعبين هذا الأسبوع أربعة مواعيد» (shortened by rule; the hook is drawn first when it fits)",
-   "station": "text_fit"
-  }
- ]
+ "out": "cards/2026-12/this-week-dec-14-20-halo-mega-man-stranger-than-heaven-fortnite-reel-v2.mp4",
+ "rerender": {
+  "reason": "render 1 put Mega Man shots under the Halo and STRANGER THAN HEAVEN lines (six story blocks for four games)",
+  "note": "four lines, one game each"
+ }
 }
