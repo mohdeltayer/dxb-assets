@@ -28,6 +28,9 @@ import tempfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 TOP_CALM = 1 / 3            # our text's third: the character sits in the lower two thirds
+FACE_MIN_H = 0.07           # a face at least 7% of the frame's height (large and clear)
+FIG_MIN_H = 0.45            # a whole figure in stylised art at least 45% of the height
+STYLE, VEHICLE = [False], [False]   # set per job by build(): stylised art, a racing game
 STEPS = 9                   # window positions tried across a candidate
 FRAMES_PER_FILE = 20        # trailer moments per footage file (three files at most)
 REEL_FRAMES = 8             # moments of the Reel's own finished file
@@ -93,11 +96,19 @@ def candidates(job, upath, tmp):
     art = [s for s in srcs if s not in story and not s[0].startswith('screenshot')]
     screens = [s for s in srcs if s[0].startswith('screenshot')]
     out = [(k, p, u or '') for k, p, u in story + art]
+    for it in job.get('footage') or []:         # the job's own official stills (a press image of the news itself)
+        f = os.path.join(upath, str(it.get('file', '')))
+        if isinstance(it, dict) and it.get('kind') in ('still', 'keyart') and os.path.exists(f) and \
+                f.lower().endswith(('.jpg', '.jpeg', '.png', '.webp')) and '-gfx-' not in f and \
+                f not in [p for _, p, _ in out]:
+            out.insert(len(story), ('official still', f, it.get('url') or ''))
     vids = [it for it in job.get('footage') or [] if isinstance(it, dict) and it.get('kind') not in ('voice',)
             and not it.get('stand_in') and str(it.get('file', '')).lower().endswith(('.mp4', '.mov', '.mkv', '.webm', '.m4v'))
             and os.path.exists(os.path.join(upath, it['file']))]
     other = OP.stand_in(job)
-    same = not other or FP.game_key(other).startswith(FP.game_key(job.get('game_short') or job.get('game') or '')[:8])
+    gk = FP.game_key(job.get('game_short') or job.get('game') or '')
+    own = lambda it: bool(gk) and gk.replace(' ', '-') in str(it.get('file', '')).lower()
+    same = not other or (gk and gk in FP.game_key(other)) or any(own(it) for it in vids)
     if same:                                    # another game's footage is never this story's cover (exact game only)
         for i, it in enumerate(vids[:3]):
             for f, t in _frames(os.path.join(upath, it['file']), FRAMES_PER_FILE, tmp, f'tr{i}'):
@@ -187,8 +198,23 @@ def judge(path, win, mask, text_rect, boxes):
         if (b[1] + b[3]) / 2 < TOP_CALM:
             why.append('the character sits in our text\'s third')
     why += letter_problems(boxes, win, text_rect)
-    char = v.get('subject') in ('face', 'figure') and not any(w.startswith(('no character', 'figure too small',
-                                                                             'no face toward')) for w in why)
+    char = False
+    if v.get('box'):
+        b = _rel(v['box'], win)
+        hgt = b[3] - b[1]
+        if v.get('subject') == 'face':          # (a, Mohammad) a face large and clear: at least 7% of the frame's height
+            char = hgt >= FACE_MIN_H
+            if not char:
+                why.append(f'face too small ({hgt:.0%} of the height)')
+        elif v.get('subject') == 'figure' and STYLE[0]:   # stylised art, where the face model sees no face: a whole
+            char = hgt >= FIG_MIN_H                       # figure, large
+            if not char:
+                why.append(f'figure too small ({hgt:.0%} of the height)')
+            why = [w for w in why if not w.startswith('no face toward')]
+        elif v.get('subject') == 'figure' and VEHICLE[0]:  # a racing game's car is its character
+            char = hgt >= 0.25
+    if not char and not any(w.startswith(('no character', 'face too small', 'figure too small')) for w in why):
+        why.append('no character in focus (a face toward us, or a whole figure in stylised art)')
     return {'ok': not why, 'why': why, 'character': char, 'subject': v.get('subject'),
             'score': v['score'] - 1.5 * len(why) + (1.0 if char else 0.0), 'box': v.get('box')}
 
@@ -260,6 +286,10 @@ def fit_hook(job):
         if not t:
             continue
         parts = [t] + [x.strip() for x in re.split(r'[،,:؛]\s+| - ', t) if x.strip()]
+        w = t.split()
+        for i in range(len(w) - 1, 2, -1):      # the hook up to a trailing phrase (في، على، إلى، مع، من، بعد، عبر)
+            if w[i] in ('في', 'على', 'إلى', 'مع', 'من', 'بعد', 'عبر', 'خلال'):
+                parts.append(' '.join(w[:i]))
         for x in parts:
             forms.append(x)
             if short and game and game in x and short != game:
@@ -308,7 +338,7 @@ def final_problems(still, picture, text_rect, png):
     out = []
     a = np.asarray(Image.open(picture).convert('L'), dtype='float32')
     for name, band in (('top', a[:40]), ('bottom', a[-40:]), ('left', a[:, :30]), ('right', a[:, -30:])):
-        if band.std() < 3.0:
+        if band.std() < 2.0 and band.mean() < 14:   # a black bar, not a dark scene
             out.append(f'a flat band at the {name} (not full screen)')
             break
     v = FP.judge(picture, (0, 0, 1, 1), FP.mask_from(png), text=False, strict=False, cover=True)
@@ -335,6 +365,12 @@ def build(job, upath, video=None, proof=None, budget=300):
     tmp = tempfile.mkdtemp(prefix='coverframe-')
     rec = {'stations': {}}
     try:
+        try:
+            import shotgate as SGT
+            STYLE[0] = bool(SGT.stylised(job))
+        except Exception:                       # noqa: BLE001
+            STYLE[0] = False
+        VEHICLE[0] = any(g in str(job.get('genre') or '').lower() for g in ('racing', 'driving', 'motorsport'))
         short = fit_hook(job)
         png, mask, rect = text_layer(job, tmp)
         rec['stations']['text_fit'] = {'result': 'fixed' if short else 'pass',
