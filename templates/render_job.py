@@ -3630,6 +3630,83 @@ def full_trailer_run(job, draft=False):
     print(f"render_job: {job['name']} done in {time.time() - t0:.0f} s (full trailer): {out}", flush=True)
 
 
+
+def old_cover_end(path):
+    """Where the old cover ends in a finished Reel: the first hard cut between 0.3 and 3.3 s after a still opening
+    (the cover is a held picture); 0.0 when the Reel opened on its body (no cover). Used by cover_only_run."""
+    import tempfile
+    import numpy as np
+    from PIL import Image
+    tmp = tempfile.mkdtemp(prefix='oldcover-')
+    try:
+        r = subprocess.run(['ffmpeg', '-nostdin', '-v', 'info', '-t', '3.4', '-i', path, '-vf',
+                            "select='gt(scene,0.15)',showinfo", '-f', 'null', '-'], capture_output=True, text=True)
+        cuts = [float(x) for x in re.findall(r'pts_time:([0-9.]+)', r.stderr) if 0.3 <= float(x) <= 3.3]
+        if not cuts:
+            return 0.0
+        cut = cuts[0]
+        frames = []
+        for t in (0.05, max(0.1, cut - 0.12)):
+            fr = f'{tmp}/f{t:.2f}.png'
+            subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-y', '-ss', f'{t:.3f}', '-i', path, '-frames:v', '1',
+                            '-vf', 'scale=270:480', fr], check=True)
+            frames.append(np.asarray(Image.open(fr).convert('L'), dtype='float32'))
+        still = float(np.abs(frames[0] - frames[1]).mean())
+        return cut if still < 12.0 else 0.0     # a moving opening was the body itself, not a held cover
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
+
+
+def cover_only_run(job):
+    """Rebuild only the cover of a finished Reel (Mohammad, 13 Dec 2026: the one cover pattern for every Reel scheduled
+    and not yet published). job["cover_only"] = {"from": <finished Reel>, "out": <new Reel>}. The old cover (a held
+    picture before the first cut) is cut off, the cover is built with today's rules (opener.build, the one-pattern
+    fallback when it fails) and joined ahead of the unchanged body. The body, its sound and the end card are not
+    re-rendered."""
+    import opener as OP
+    import softgate as SG_
+    co = job['cover_only']
+    src, out = co['from'], co['out']
+    if str(src).startswith('http'):             # the finished Reel by its public URL
+        local = os.path.join(C.U, 'cover-only-src.mp4')
+        os.makedirs(C.U, exist_ok=True)
+        urllib.request.urlretrieve(src, local)
+        src = local
+    reel.SOFT = SG_.soft(job)
+    if SG_.soft(job):
+        SG_.guarded('new layout', default_layout, job)
+    if not job.get('opener'):
+        job['opener'] = {'auto': True}
+    cover_first(job)
+    SG_.guarded('chip', piece_label, job)
+    job['jingle'] = OP.flavour(job)
+    for item in job.get('footage', []):
+        SG_.guarded('fetch', fetch, item)
+    cut = old_cover_end(src)
+    os.makedirs(os.path.dirname(out) or '.', exist_ok=True)
+    body = out + '.body.mp4'
+    if cut > 0:
+        subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-y', '-ss', f'{cut:.3f}', '-i', src, '-c:v', 'libx264',
+                        *reel.FINAL_ENC, '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart',
+                        body], check=True)
+    else:
+        shutil.copyfile(src, body)
+    print(f'render_job: cover only: old cover {cut:.2f} s cut off ({"none" if not cut else "held picture"})', flush=True)
+    OP.cover_hook(job)
+    before = _probe_dur(body)
+    shots = [s for s in job.get('shots') or [] if isinstance(s, (list, tuple))]
+    note = SG_.guarded('opener', OP.build, job, C.U, body, shots)
+    if not note and _probe_dur(body) - before < 0.5:
+        note = SG_.guarded('opener fallback', OP.fallback_cover, job, C.U, body)
+    if _probe_dur(body) - before < 0.5:
+        raise SystemExit('render_job: cover only: no cover could be built; the old Reel stands')
+    shutil.move(body, out)
+    fr = re.sub(r'\.mp4$', '', out) + '-cover.jpg'
+    subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-y', '-ss', '0.3', '-i', out, '-frames:v', '1', '-q:v', '3', fr])
+    rec = {k: job.get(k) for k in ('cover_source', 'cover_rung', 'cover_art', 'cover_rule4', 'cover_fallback') if job.get(k)}
+    print('render_job: cover only: ' + str(note) + ' | ' + json.dumps(rec, ensure_ascii=False), flush=True)
+    print(f'COVER_ONLY_DONE {out} {fr}', flush=True)
+
 def run(job, draft=False):
     if job.get('full_trailer'):                 # full-trailer mode: its own path, nothing below touches it
         return full_trailer_run(job, draft)
@@ -3641,6 +3718,8 @@ def run(job, draft=False):
         print(f'render_job: cover proof: {out}: {note or "no key art, photo or event art: a trailer frame would be the cover"}',
               flush=True)
         return
+    if job.get('cover_only'):                   # a new cover on a finished Reel, the body untouched (Mohammad, 13 Dec 2026)
+        return cover_only_run(job)
     if job.get('kind') == 'famitsu':
         return famitsu(job, draft)
     if job.get('kind') == 'breaking':
