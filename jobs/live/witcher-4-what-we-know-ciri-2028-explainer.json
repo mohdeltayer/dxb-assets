@@ -107,12 +107,24 @@
  "lines": [
   [
    0,
-   1,
+   0,
    [
     [
      "ستقود سيري لعبة The Witcher 4\nبعد أن أصبحت من صائدي الوحوش",
      {
-      "size": 54
+      "size": 56
+     }
+    ]
+   ]
+  ],
+  [
+   1,
+   1,
+   [
+    [
+     "وستصدر اللعبة في عام 2028\nمن تطوير سي دي بروجيكت ريد",
+     {
+      "size": 56
      }
     ]
    ]
@@ -122,33 +134,21 @@
    3,
    [
     [
-     "وستصدر اللعبة في عام 2028\nمن تطوير سي دي بروجيكت ريد",
+     "وتؤدي المغنية ليدي غاغا\nدور أوريليا فاندرهوف حاكمة Cintra",
      {
-      "size": 54
+      "size": 56
      }
     ]
    ]
   ],
   [
    4,
-   5,
-   [
-    [
-     "وتؤدي المغنية ليدي غاغا\nدور أوريليا فاندرهوف حاكمة Cintra",
-     {
-      "size": 54
-     }
-    ]
-   ]
-  ],
-  [
-   6,
-   7,
+   4,
    [
     [
      "وتجاوزت إضافاتها إلى قوائم الأمنيات\nمليونًا في أقل من 24 ساعة",
      {
-      "size": 54
+      "size": 56
      }
     ]
    ]
@@ -207,5 +207,9 @@
   "latest_release": null,
   "actions": [],
   "secs": 0.5
+ },
+ "rerender": {
+  "reason": "last try: render crashed, line ranges ran past the 5 shots",
+  "note": "lines remapped to shots 0-4, 56 px; the earlier attempt stopped at the text check before rendering"
  }
 }
