@@ -4759,3 +4759,14 @@ rule (a rebuild keeps its art). Render replay 49020777055 on the ten latest jobs
 
 ## Mode and feature names are not other games (12 Dec 2026, 21:45Z)
 Case: the Halo: Campaign Evolved Firefight Reel (render 2 of 2) ran four shots of Step Theater, an unrelated cartoon game, because the spoken «وضع المشاهدة Theater» was read as a second game and game_footage added its Steam trailer; Marathon's Deathmatch story fell the same way earlier that day. Both were dropped (footage). Fix: render_job.games_named skips a Latin name within two words after a mode, map or feature word, or after «كل». Replay of the last 10 jobs: 8 pass; Halo and Marathon reached qc and timed out at the replay's 15-minute cap with 35 replay jobs running (Halo times out on main as well).
+
+## No drop without a hard stop (13 Dec 2026)
+Case: no post from 22:30 Saturday to after 07:30 Sunday Dubai; Reels per day 31, 24, 12 (10 to 12 Dec). Overnight Halo
+Firefight (another game in four shots, then the two-render cap), Skull and Bones (hook_short dropped the 17, three
+stops) and the Xbox staff survey (footage pointed at a console page, slip.yml crashed on the resolver's SystemExit) were
+dropped; Wandering Sword stopped the same way as Skull and Bones at 04:11Z. Mohammad's order: only the four hard stops
+end a story. Code: textfit.complete_hook (fit_hook replaces an incomplete hook_short: the full hook, a complete short
+form, else the plain headline); slip.build catches the resolver's SystemExit and builds on official stills, else
+slip.quick_only; render_job.games_named (12 Dec) keeps mode and map names out of the added games. Process: a spent
+render budget, a story with nothing of its own game, and a report with no footage go out as a quick post; small and
+medium stories without footage go to the roundup tray; every hand-off story gets a recorded result.

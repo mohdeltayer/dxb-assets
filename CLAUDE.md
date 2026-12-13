@@ -1185,3 +1185,21 @@ cover step still fails, `opener.safe_cover` puts the story's own official pictur
 of its first clip) whole on our ground with the hook and the jingle ahead of the Reel. A rebuild keeps its own cover
 art (the repeat rule counts other stories' covers only). Render replay 49020777055: 10 of 10 pass, each with a cover.
 Unchanged: today's covers, the one-pattern switch (off), the four hard stops.
+
+## No drop without a hard stop (Mohammad, 13 Dec 2026)
+Only the four hard stops end a story (wrong fact, graphic content, unreadable text, broken video). Every other problem
+is fixed at its station or takes that station's fallback, and every story from the hand-off gets a recorded result:
+Reel, quick post, roundup tray, or a hard stop by name. 1. Another game in the shots: the assets station removes those
+shots (a mode, map or feature name is never another game, render_job.games_named) and continues on what is left, then
+stills, then key art; nothing of the right game left: a quick post with its official image. A story whose two renders
+are spent goes out as a quick post. 2. A cover hook never ends a story: a hook_short that drops the full hook's number,
+unit or subject is replaced by the full hook, a complete shortened form or the plain headline (textfit.complete_hook,
+on the slip lane and the render's text step). 3. A footage source the resolver refuses or that gives nothing builds on
+the story's official stills, else a quick post (slip.build, slip.quick_only); never a failed slip. 4. Old: a story is
+seen and decided within its first hours; one older than 24 hours from its first report is not built as a Reel and is
+recorded with when it was first seen and what it waited for. 5. Small and medium stories without good footage go to
+the roundup tray (newsroom/tray.json); the roundup is built in today's list template twice a day when the tray holds
+four or more. 6. The daily count (templates/outcomes.py) reports stories in, Reels out, quick posts out, to the tray,
+hard stops by name, and anything else, which should be zero. 7. The evergreen bank keeps 6 ready pieces without the
+Arabic guides (on this day, top lists from our own numbers, explainers on a current big game, what is coming this
+week; no kind twice a day); they fill a gap only when no news is ready. Detail: docs/history.md under the same heading.

@@ -1830,3 +1830,9 @@ the 2x cap, the 1 and 7 Dec layout, the four hard stops. [Same picture, 12 Dec 2
 The cover step never leaves a Reel without its opening card. If the normal cover cannot be built, the story's own
 official picture is shown whole on our ground with the hook and the jingle (opener.safe_cover). A rebuild of a story
 keeps its own cover art. Detail: CLAUDE.md under the same heading.
+
+## No drop without a hard stop (Mohammad, 13 Dec 2026)
+Only the four hard stops end a story. A short cover hook that loses a number, a refused footage source, another game's
+shots, a spent render budget: each takes its station's fallback (full hook or headline; official stills; quick post).
+Small stories without footage go to the roundup tray. Every hand-off story is recorded as Reel, quick post, tray or a
+hard stop by name. Detail: CLAUDE.md under the same heading.

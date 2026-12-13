@@ -520,6 +520,24 @@ def stills_fallback(slip, name, n=5):
     return out
 
 
+def quick_only(res, slip, root, why):
+    """The story goes out as a quick post with its official image (X and Threads), never dropped (exact game rule, 11 Dec
+    2026; no drop without a hard stop, 13 Dec 2026): the story file is written with quick_only, no job, no Reel."""
+    sdir = os.path.join(root, 'newsroom', 'stories')
+    os.makedirs(sdir, exist_ok=True)
+    spath = os.path.join(sdir, slip['id'] + '.json')
+    story = story_file(slip, why)
+    story.update(quick_only=True, quick_only_reason=why)
+    if os.path.exists(spath):
+        old = json.load(open(spath, encoding='utf-8'))
+        old.update({k: v for k, v in story.items() if k not in ('status',) and v not in (None, '', [])})
+        story = old
+    json.dump(story, open(spath, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    res['flags'].append('warning: ' + why)
+    res.update(state='quick_only', quick_only=True, quick_only_reason=why, story=os.path.relpath(spath, root))
+    return res
+
+
 def stills_job(job, foot, stills):
     """The job's footage shots moved onto the stills, in turn, the same shot count and lengths, so the lines keep
     their spans; our bed under them."""
@@ -1233,13 +1251,23 @@ def build(slip, lane='live', resolve=True, root=ROOT, now=None):
         try:
             import footage as FT
             r = FT.resolve(slip['footage'], name=name, max_n=3, game=slip.get('game'))   # the game's library first
-        except Exception as e:                      # the slip is failed with the reason, never left without a result
-            res['problems'].append(f'footage: the resolver stopped on {slip["footage"]}: {type(e).__name__}: {e}')
-            return res
+        except (Exception, SystemExit) as e:        # no drop without a hard stop (Mohammad, 13 Dec 2026, item 1: the
+            page = official_page(slip)              # Xbox survey slip pointed at a console page and ended here): the
+            stills = []                             # story's official stills, then a quick post, never a failed slip
+            for src in dict.fromkeys(x for x in (page, str(slip.get('footage') or '')) if x):
+                stills = stills_fallback(dict(slip, footage=src), name)
+                if stills:
+                    break
+            if not stills:
+                return quick_only(res, slip, root, f'quick only: the footage source {slip["footage"]} gave nothing '
+                                  f'({type(e).__name__}: {e}) and no official stills were found')
+            res['flags'].append(f'footage: the resolver stopped on {slip["footage"]} ({type(e).__name__}: {e}); built '
+                                f'on {len(stills)} official stills instead (no drop without a hard stop, 13 Dec 2026)')
+            r = {'candidates': []}
         cands, egnotes, rejected, newgame = exact_footage(slip, r)   # the exact game, never the series (11 Dec 2026)
         res['flags'] += egnotes
-        c = None
-        if not cands and egnotes:               # the ladder: the reveal trailer, the new game's stills, quick post only
+        c = {'job': dict(stills[0]), 'name': 'stills'} if stills else None
+        if not cands and egnotes and not stills:               # the ladder: the reveal trailer, the new game's stills, quick post only
             import exactgame as EG
             view = EG.slip_view(slip, KIND_OF_LABEL.get(slip.get('label'), 'reveal'))
             app = EG.steam_search(slip.get('game'), EG.job_aliases(view), newgame, EG.story_date(view))
@@ -1260,20 +1288,7 @@ def build(slip, lane='live', resolve=True, root=ROOT, now=None):
                 else:                           # quick post only: the story file is written, no job, no Reel
                     why = ('quick only: no footage or official stills of the game itself (' + '; '.join(egnotes) +
                            '); the Reel is never built on another game\'s footage (exact game rule, 11 Dec 2026)')
-                    sdir = os.path.join(root, 'newsroom', 'stories')
-                    os.makedirs(sdir, exist_ok=True)
-                    spath = os.path.join(sdir, slip['id'] + '.json')
-                    story = story_file(slip, why)
-                    story.update(quick_only=True, quick_only_reason=why)
-                    if os.path.exists(spath):
-                        old = json.load(open(spath, encoding='utf-8'))
-                        old.update({k: v for k, v in story.items() if k not in ('status',) and v not in (None, '', [])})
-                        story = old
-                    json.dump(story, open(spath, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-                    res['flags'].append('warning: ' + why)
-                    res.update(state='quick_only', quick_only=True, quick_only_reason=why,
-                               story=os.path.relpath(spath, root))
-                    return res
+                    return quick_only(res, slip, root, why)
         pick = slip.get('footage_pick')
         if cands and cands[0].get('library') and pick is not None:   # the library wins over a page pick (20 Nov 2026)
             res['flags'].append(f'footage_pick {pick} ignored: the footage library has {cands[0].get("name")} for this game')

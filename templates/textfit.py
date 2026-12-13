@@ -867,6 +867,15 @@ def fit_hook(job):
     if not full:
         return False, [], False
     short = job.get('hook_short') if isinstance(job.get('hook_short'), str) else None
+    if short and _OP is not None:                   # a hook never ends a story (Mohammad, 13 Dec 2026, item 1: Halo,
+        try:                                        # Skull and Bones and Wandering Sword stopped on a hook_short that
+            bad = _OP.hook_complete_problem(job) or _OP.hook_names_problem(job)   # dropped the full hook's number)
+        except Exception:                           # noqa: BLE001
+            bad = None
+        if bad:
+            fixed = complete_hook(job, full, short)
+            if fixed:
+                return True, [fixed], False
     if hook_fits(full) or (short and hook_fits(short)):
         return False, [], False
     cands = [t for t, _, _ in shorten(full, _seen_latin(job, []) | {m.group(1) for m in BRACKET.finditer(full)})]
@@ -884,6 +893,37 @@ def fit_hook(job):
         job['hook_short'] = c
         return True, [f'cover hook: hook_short «{c}» (shortened by rule; the hook is drawn first when it fits)'], False
     return False, ['cover hook: no form fits two lines by the estimate; the cover\'s own font check decides'], False
+
+
+def complete_hook(job, full, short):
+    """A hook_short that drops the full hook's number, unit or subject is replaced, never refused (Mohammad, 13 Dec 2026,
+    item 1): first the full hook itself (hook_short removed) when it fits two lines, then a rule-shortened form or the
+    headline that keeps every number and the subject, and last the plain headline as the whole hook. Returns the note."""
+    def ok(trial):
+        try:
+            return not (_OP.hook_complete_problem(trial) or _OP.hook_names_problem(trial))
+        except Exception:                            # noqa: BLE001
+            return False
+    if hook_fits(full):
+        trial = {k: v for k, v in job.items() if k != 'hook_short'}
+        if ok(trial):
+            job.pop('hook_short', None)
+            return f'cover hook: hook_short «{short}» dropped a number or the subject; the full hook is used'
+    head = ' '.join(str(job.get('headline') or '').split())
+    cands = [t for t, _, _ in shorten(full, _seen_latin(job, []) | {m.group(1) for m in BRACKET.finditer(full)})] + [head]
+    for c in cands:
+        if c and c != full and hook_fits(c) and ok(dict(job, hook_short=c)):
+            job['hook_short'] = c
+            return f'cover hook: hook_short «{short}» dropped a number or the subject; «{c}» in its place'
+    if head:                                         # the plain headline as the hook: it names the game and its number
+        for k in ('opener_hook', 'hook'):
+            if isinstance(job.get(k), str):
+                job[k] = str(job.get('headline'))
+        if isinstance(job.get('opener'), dict) and job['opener'].get('hook'):
+            job['opener']['hook'] = str(job.get('headline'))
+        job.pop('hook_short', None)
+        return 'cover hook: no complete short form; the plain headline is the hook'
+    return None
 
 
 def fit_credits(job):
