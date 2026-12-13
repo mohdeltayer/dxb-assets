@@ -846,15 +846,29 @@ def hook_fits(text):
         return False
     if is_latin(t.split()[0]):
         t = 'لعبة ' + t
-    per = HOOK_CHARS['latin'] if re.search('[A-Za-z]', t) else HOOK_CHARS['arabic']
-    if len(t) <= per + 1:
+    if _hook_row_ok(t):
         return True
     us = units(t)
     for i in range(1, len(us)):
         a, b = ' '.join(us[:i]), ' '.join(us[i:])
-        if len(a) <= per + 1 and len(b) <= per + 1 and AR.match(b[:1] or 'a'):
+        if _hook_row_ok(a) and _hook_row_ok(b) and AR.match(b[:1] or 'a'):
             return True
     return False
+
+
+# Latin letters run wider than the character count suggests at 84 px Dubai Bold (13 Dec 2026, Wandering Sword: the
+# estimate passed «تأجلت Wandering Sword» (21 characters) and the server's font check refused it; «لعبة Wandering Sword»
+# passed). Each Latin letter counts 1.3; a row with Latin fits at 24.5 weighted, calibrated on four server checks:
+# «تُتم سلسلة Mega Man» and «لعبة The Witcher 4» pass, «لعبة Wandering Sword» passes, «تأجلت Wandering Sword» fails.
+LATIN_WEIGHT = 0.3
+LATIN_ROW_MAX = 24.5
+
+
+def _hook_row_ok(row):
+    latin = len(re.findall('[A-Za-z]', row))
+    if latin:
+        return len(row) + LATIN_WEIGHT * latin <= LATIN_ROW_MAX
+    return len(row) <= HOOK_CHARS['arabic'] + 1
 
 
 def fit_hook(job):

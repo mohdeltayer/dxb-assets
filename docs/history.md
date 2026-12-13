@@ -4770,3 +4770,6 @@ form, else the plain headline); slip.build catches the resolver's SystemExit and
 slip.quick_only; render_job.games_named (12 Dec) keeps mode and map names out of the added games. Process: a spent
 render budget, a story with nothing of its own game, and a report with no footage go out as a quick post; small and
 medium stories without footage go to the roundup tray; every hand-off story gets a recorded result.
+
+
+Text fit, long Latin names (13 Dec 05:20Z). Case: Wandering Sword failed the render's text check twice on the cover hook «تأجلت Wandering Sword» (21 characters), which the estimate (24 a line) passed and the 84 px font check refused. The estimate now counts each Latin letter 1.3 and a row with Latin fits at 24.5 weighted (textfit.LATIN_WEIGHT, LATIN_ROW_MAX), calibrated on four server checks: «تُتم سلسلة Mega Man», «لعبة The Witcher 4», «لعبة Wandering Sword» pass; «تأجلت Wandering Sword» fails. The story went out on «تأجل إصدار / لعبة Wandering Sword», checked by prerender mode text first.

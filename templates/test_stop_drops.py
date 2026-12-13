@@ -11,8 +11,8 @@ import opener as O      # noqa: E402
 import slip as S        # noqa: E402
 import textfit as TF    # noqa: E402
 
-JOB = {'name': 'ws', 'game': 'Wandering Sword', 'headline': 'تأجل إصدار Wandering Sword\nإلى 18 مارس 2027',
-       'opener_hook': 'تأجلت Wandering Sword\nإلى 18 مارس 2027', 'hook_short': 'تأجلت Wandering Sword إلى مارس'}
+JOB = {'name': 'mm', 'game': 'Mega Man', 'headline': 'تأجل إصدار Mega Man\nإلى 18 مارس 2027',
+       'opener_hook': 'تأجلت Mega Man\nإلى 18 مارس 2027', 'hook_short': 'تأجلت Mega Man إلى مارس'}
 
 
 class Hook(unittest.TestCase):
@@ -25,9 +25,15 @@ class Hook(unittest.TestCase):
         self.assertIn('dropped a number', what[0])
 
     def test_complete_short_hook_is_kept(self):
-        j = dict(JOB, hook_short='تأجلت Wandering Sword\nإلى 18 مارس 2027')
+        j = dict(JOB, hook_short='تأجلت Mega Man\nإلى 18 مارس 2027')
         TF.fit_hook(j)
-        self.assertEqual(j['hook_short'], 'تأجلت Wandering Sword\nإلى 18 مارس 2027')
+        self.assertEqual(j['hook_short'], 'تأجلت Mega Man\nإلى 18 مارس 2027')
+
+    def test_long_latin_name_is_measured_wider(self):
+        # 13 Dec 2026: the server's font check refused «تأجلت Wandering Sword» and passed «لعبة Wandering Sword»
+        self.assertFalse(TF.hook_fits('تأجلت Wandering Sword\nإلى 18 مارس 2027'))
+        self.assertTrue(TF.hook_fits('تأجل إصدار\nلعبة Wandering Sword'))
+        self.assertTrue(TF.hook_fits('ستقود سيري\nلعبة The Witcher 4'))
 
 
 class Footage(unittest.TestCase):
