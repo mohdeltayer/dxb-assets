@@ -127,19 +127,28 @@ def candidates(job, upath, tmp):
 # ---- station 2: picture ------------------------------------------------------------------------------------------
 
 def windows(path, cap):
-    """The 9:16 windows of a picture at full size (x0, y0, x1, y1 in 0..1) with the enlargement each needs; [] when
-    the picture needs more than `cap` to fill 1080x1920."""
+    """The 9:16 windows of a picture (x0, y0, x1, y1 in 0..1), each with the enlargement it needs: the full-height
+    window sliding across, and zoomed-in windows (up to `cap`) that may also move up or down, so a face near the top
+    can come down out of our text's third (13 Dec 2026, pass 4). [] with the smallest enlargement when even the full
+    window needs more than `cap`."""
     import reel
     iw, ih = _size(path)
     W, H = reel.W, reel.H
-    k = max(W / iw, H / ih)
-    if k > cap:
-        return [], k
-    if iw / ih >= W / H:                        # wider than 9:16: the window slides across
-        ww = ih * W / H / iw
-        return [((1 - ww) * s / (STEPS - 1), 0.0, (1 - ww) * s / (STEPS - 1) + ww, 1.0) for s in range(STEPS)], k
-    wh = iw * H / W / ih                        # taller (a portrait capsule): it slides down
-    return [(0.0, (1 - wh) * s / (STEPS - 1), 1.0, (1 - wh) * s / (STEPS - 1) + wh) for s in range(STEPS)], k
+    k0 = max(W / iw, H / ih)
+    if k0 > cap:
+        return [], k0
+    out = []
+    for s in (1.0, 0.9, 0.8):                   # the window's share of the full-size fit
+        k = k0 / s
+        if k > cap + 1e-6:
+            continue
+        ww, wh = W / k / iw, H / k / ih          # the window's size as a share of the picture
+        xs = [(1 - ww) * t / (STEPS - 1) for t in range(STEPS)] if ww < 1 else [0.0]
+        ys = [(1 - wh) * t / 2 for t in range(3)] if wh < 0.999 else [0.0]
+        for y in ys:
+            for x in xs:
+                out.append(((round(x, 4), round(y, 4), round(x + ww, 4), round(y + wh, 4)), round(k, 3)))
+    return out, k0
 
 
 def lettering(path):
@@ -238,12 +247,13 @@ def pick(cands, mask, text_rect, cap, deadline):
             continue
         boxes = lettering(path)
         top = None
-        for w in wins:
+        for w, kz in wins:
             v = judge(path, w, mask, text_rect, boxes)
-            if top is None or (v['ok'], v['score']) > (top[1]['ok'], top[1]['score']):
-                top = (w, v)
-        w, v = top
-        c = {'kind': kind, 'path': path, 'note': note, 'win': w, 'zoom': round(k, 2), 'verdict': v}
+            key = (v['ok'] and v['character'], v['ok'], v['character'], v['score'] - 0.3 * (kz - k))
+            if top is None or key > top[2]:
+                top = (w, v, key, kz)
+        w, v, _, kz = top
+        c = {'kind': kind, 'path': path, 'note': note, 'win': w, 'zoom': round(kz, 2), 'verdict': v}
         tried.append({'kind': kind, 'note': note, 'why': v['why'] or ['passed'], 'subject': v['subject']})
         if v['ok'] and v['character']:
             return c, tried
@@ -251,6 +261,20 @@ def pick(cands, mask, text_rect, cap, deadline):
                            c_['verdict']['character'], -len(c_['verdict']['why']), c_['verdict']['score'])
         if best is None or rank(c) > rank(best):
             best = c
+    if best is None:                            # nothing fills inside the cap: the first picture anyway, full screen,
+        for kind, path, note in cands:          # never a window or our ground (d)
+            try:
+                wins, k = windows(path, 3.0)
+            except Exception:                   # noqa: BLE001
+                continue
+            if wins:
+                w, kz = wins[len(wins) // 2]
+                best = {'kind': kind, 'path': path, 'note': note, 'win': w, 'zoom': round(kz, 2),
+                        'verdict': {'ok': False, 'why': [f'every picture over the {cap:.2f}x cap'], 'character': False,
+                                    'subject': None, 'score': -9, 'box': None}}
+                break
+    print(f'coverframe: picture: {len(cands)} candidates, {len(tried)} judged, '
+          f'choice {best["kind"] if best else None}', flush=True)
     return best, tried
 
 
@@ -295,6 +319,7 @@ def fit_hook(job):
             if short and game and game in x and short != game:
                 forms.append(x.replace(game, short))
     names = [n for n in (game, short, *(job.get('game_aliases') or []), *(job.get('hook_names') or [])) if n]
+    names += [w for n in list(names) for w in re.findall(r'[A-Za-z0-9]{5,}', n)]   # a name's main word counts too
     keep = job.get('hook_short')
     for f in dict.fromkeys(forms):
         if not any(n and n in f for n in names) or len(f.split()) < 3:

@@ -15,14 +15,14 @@ def _img(tmp, w, h):
 
 def test_windows_landscape_and_cap(tmp_path):
     wins, k = CF.windows(_img(str(tmp_path), 1920, 1080), 2.15)
-    assert wins and abs(k - 1920 / 1080) < 0.01 and all(w[1] == 0.0 and w[3] == 1.0 for w in wins)
+    assert wins and abs(k - 1920 / 1080) < 0.01 and all(z <= 2.15 for _, z in wins) and any(w[1] > 0 for w, _ in wins)
     wins, k = CF.windows(_img(str(tmp_path), 1280, 720), 2.15)
     assert wins == [] and k > 2.15                 # a 720p frame needs 2.67x: never past the cap
 
 
 def test_windows_portrait_slides_down(tmp_path):
     wins, k = CF.windows(_img(str(tmp_path), 900, 1800), 2.15)
-    assert wins and all(w[0] == 0.0 and w[2] == 1.0 for w in wins)
+    assert wins and all(z <= 2.15 for _, z in wins)
 
 
 def test_letters_cut_and_on_text():
