@@ -4818,3 +4818,18 @@ Unchanged: every check, the four hard stops, nothing dropped, the Reel layout, t
 tokens in any chat or file. Replays: ops/replay/results/final.json (10 Reels) and judgment.json (19 stories).
 
 Replay results. Final file on the last 10 Reels scheduled: 6 fixed (bodies at -16 to -20 LUFS lifted to about -14: F3 does not reach the target on most Reels), 2 passed, 2 flagged (quiet bodies held by a -1 dBTP peak: Minecraft, Digimon, with a smear flag at 0.3 to 1.0 s on Digimon), no stop. A first version cut Minecraft to -20.7 LUFS through the peak rule; fixed before going on. Judgment stations on the 19 story files of 12 and 13 Dec: score 19 pass; route 13 pass, 6 fallback (stills or quick at their age, three not picked up); template 17 pass, 2 fixed; brief 12 pass, 7 fixed (hooks opening on a Latin name, spoken over three sentences, first person); facts 13 pass, 6 fixed (تقرير without «لم تؤكد», no first report); picture not read without --net.
+
+## One cover pattern, on (Mohammad, 13 Dec 2026)
+His "Yes, switch it on" on card prod-20261212-cover-one-pattern-samples (12 Dec 20:13Z) sat unacted for 15 hours; on
+13 Dec he ordered it carried out. ops/cadence.json "cover_one_pattern": true (templates/opener.py one_pattern, round 2
+logic, branch cover-one-pattern up to 799914b90). Every Reel opens on one official picture full screen, one clear subject,
+the hook in the empty area: no window, no blurred copy, no card behind the picture; never the body as the first frame (a
+failed cover falls back to the game's logo or name on our ground). Decisions closed the same day: (a) a cover picture may
+be enlarged up to 2.15x (opener.COVER_MAX_ZOOM) so Steam's 600x900 portrait art fills; covers only, the 2x cap stays for
+everything else; (b) voiced Reels open on the same cover (render_job.default_layout; the voice and captions move by the
+cover's length); (c) the crash fix stays as merged. Platform chips: none on the cover (most jobs carry no platform list, so
+"on every game Reel" could not hold); they stay under the header in the body. A finished Reel's cover can be rebuilt
+alone, the body untouched: jobs/cover/<name>.json with "cover_only": {"from", "out"}, dispatched with cover-only.yml
+(render_job.cover_only_run cuts the old held cover at its first hard cut and joins the new one). Answered inbox cards are
+read and acted on at the start of every run, before building (both run prompts). Unchanged: the 1 and 7 Dec body layout,
+hook wording, official pictures only, the four hard stops, nothing dropped.
