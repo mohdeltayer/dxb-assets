@@ -1896,3 +1896,21 @@ cards template: jobs/roundup/<name>.json {"name", "date_label", "chip", "stories
 lines, one full-width card per story using the lower third, one bar with one highlighted word, a progress line, the
 digest bed and a tick per card, the end card). The list template stays for other lists. Covers: round 2 on with 2.15x;
 round 3 (screenshots and wide art held to the trailer-frame cover judge) is the next fix.
+
+## A cover is never made worse (Mohammad, 13 Dec 2026, after DokeV)
+Case: the DokeV Reel, rendered 10 Dec with a picture cover, went out about 17:00 Dubai on 13 Dec with the game's name on
+our ground: the cover-only rebuild reached the last rung and replaced the picture. Autofixes, never a stop.
+1. Name or logo on our ground is never a silent pass. When the ladder reaches it, the cover step first takes a frame of
+   the Reel's own trailer (its footage on disk, 14 moments a file) or of its finished file (the trailer rows only), judged
+   by the cover rules (a face or a whole figure, no readable text, the hook off the subject, at most 2.15x)
+   (`opener.own_frame_cover`); in a cover-only rebuild, with no frame passing, the cover the Reel already had stays; in a
+   full render, the story's own picture on our ground (`safe_cover`). The name on our ground is left only for a story
+   with no official picture and no footage at all, and then it is recorded as a fallback, never as passed.
+2. A cover-only rebuild never makes a cover worse: the old cover's rung (a held picture, or none) is read first
+   (`render_job.old_cover_end`); a new cover on a lower rung is dropped and the old Reel stands (`opener.RUNG_RANK`).
+3. Cover-only rebuilds go through the Picture and Final file stations like any render: `<out>-cover.json` carries the
+   old and new rung and both station results (the Final file check decodes the whole file and compares its length), and
+   the session logs them with `keysless.py log picture|final`.
+4. Replay case: DokeV (`ops/replay-cases.json`, dir cover). Tests: `templates/test_cover_never_worse.py`.
+Unchanged: cover_one_pattern on, the body layout of 1 and 7 Dec, official pictures only, the four hard stops, nothing
+dropped. Off: revert the commit (no switch: it only adds rungs above the name).
