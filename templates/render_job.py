@@ -3655,6 +3655,26 @@ def old_cover_end(path):
         shutil.rmtree(tmp, ignore_errors=True)
 
 
+def cover_frame_proof_run(job):
+    """The one cover frame as a still (coverframe.build with proof): the job's layout, chip and footage as a render
+    would have them, then the four stations; writes job["cover_frame_proof"] and its .json. Nothing is rendered."""
+    import coverframe as CF
+    import opener as OP
+    import softgate as SG_
+    reel.SOFT = SG_.soft(job)
+    if SG_.soft(job):
+        SG_.guarded('new layout', default_layout, job)
+    if not job.get('opener'):
+        job['opener'] = {'auto': True}
+    cover_first(job)
+    SG_.guarded('chip', piece_label, job)
+    for item in job.get('footage', []):
+        SG_.guarded('fetch', fetch, item)
+    OP.cover_hook(job)
+    rec = CF.build(job, C.U, proof=job['cover_frame_proof'])
+    print('COVER_FRAME_PROOF ' + json.dumps(rec, ensure_ascii=False)[:2000], flush=True)
+
+
 def cover_only_run(job):
     """Rebuild only the cover of a finished Reel (Mohammad, 13 Dec 2026: the one cover pattern for every Reel scheduled
     and not yet published). job["cover_only"] = {"from": <finished Reel>, "out": <new Reel>}. The old cover (a held
@@ -3692,6 +3712,7 @@ def cover_only_run(job):
         shutil.copyfile(src, body)
     print(f'render_job: cover only: old cover {cut:.2f} s cut off ({"none" if not cut else "held picture"})', flush=True)
     OP.cover_hook(job)
+    job['_reel_src'], job['_reel_t0'] = src, cut  # the one frame reads the Reel's own footage last (13 Dec 2026)
     clean = out + '.clean.mp4'                  # the body before any cover, kept so a name cover can be undone
     shutil.copyfile(body, clean)
     before = _probe_dur(body)
@@ -3758,6 +3779,8 @@ def run(job, draft=False):
         return
     if job.get('cover_only'):                   # a new cover on a finished Reel, the body untouched (Mohammad, 13 Dec 2026)
         return cover_only_run(job)
+    if job.get('cover_frame_proof'):            # the one cover frame as a still, for the replay (13 Dec 2026)
+        return cover_frame_proof_run(job)
     if job.get('kind') == 'famitsu':
         return famitsu(job, draft)
     if job.get('kind') == 'breaking':

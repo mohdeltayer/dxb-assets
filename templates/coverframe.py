@@ -1,0 +1,379 @@
+"""The one cover frame (advisor on Mohammad's delegation, 13 Dec 2026; replaces the 21:57 and 21:58 blocks).
+
+The picture full screen, edge to edge; a character in focus in the lower two thirds; our chip top right with the hook
+under it, the same position and size on every cover, two lines at most, a soft shadow behind the letters only. No band,
+no blur, no dimming, no window, no logo or name on our ground, no headline at the bottom, no platform chips.
+
+Four stations own their part, each records passed / fixed (with what) / fallback (with why) in job["cover_frame"]:
+1 assets   the candidates in order: the story's own art, wide key art, trailer frames, official screenshots, frames
+           of the Reel's own footage (exact game, official sources only), with at least one character candidate
+           whenever one exists anywhere in that list.
+2 picture  (a, Mohammad) the first candidate with a character in focus: a face or a whole figure, large, clear, facing
+           us; a game with no characters may use its most recognisable object or scene, with the reason recorded.
+           (b, Mohammad) no cut letters in the picture, at 9:16 and at the 3:4 grid crop. (c) the top third calm for
+           our text, never past 2.15x. (d) none passes: the best one anyway, full screen.
+3 text fit our text at its fixed place and size (opener.card_png), two lines; never on a logo in the picture; a hook
+           that does not fit is shortened to its complete form by opener.cover_hook, never moved.
+4 final    the finished first frame read at 9:16 and at the 3:4 grid crop: full screen, a character, our text in place,
+           no cut letter, no text on a logo; a failure re-runs the cover on the next candidate, at most twice, then
+           the best full-screen candidate. Never the window, never our ground while a picture exists.
+
+Switch: ops/cadence.json "cover_one_frame" (off: opener as before).
+"""
+import json
+import os
+import shutil
+import subprocess
+import tempfile
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+TOP_CALM = 1 / 3            # our text's third: the character sits in the lower two thirds
+STEPS = 9                   # window positions tried across a candidate
+FRAMES_PER_FILE = 10        # trailer moments per footage file (two files at most)
+REEL_FRAMES = 8             # moments of the Reel's own finished file
+
+
+def one_frame():
+    try:
+        with open(os.path.join(HERE, '..', 'ops', 'cadence.json')) as fh:
+            return bool(json.load(fh).get('cover_one_frame'))
+    except Exception:                           # noqa: BLE001
+        return False
+
+
+def _size(path):
+    from PIL import Image
+    with Image.open(path) as im:
+        return im.size
+
+
+# ---- station 1: assets -------------------------------------------------------------------------------------------
+
+def _frames(path, n, tmp, tag, crop=None, t0=0.0):
+    """n frames spread across a video (8% to 88%), as PNG paths; crop=(y0, y1) keeps only those rows."""
+    try:
+        r = subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', path],
+                           capture_output=True, text=True)
+        d = float(r.stdout.strip() or 0)
+    except Exception:                           # noqa: BLE001
+        d = 0
+    if d <= 1:
+        return []
+    out = []
+    for k in range(n):
+        t = t0 + (d - t0 - 2.5) * (0.08 + 0.80 * k / max(1, n - 1))
+        f = os.path.join(tmp, f'{tag}-{k}.png')
+        vf = ['-vf', f'crop=iw:{crop[1] - crop[0]}:0:{crop[0]}'] if crop else []
+        subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-y', '-ss', f'{max(0.0, t):.2f}', '-i', path,
+                        '-frames:v', '1', *vf, f])
+        if os.path.exists(f):
+            out.append((f, round(t, 2)))
+    return out
+
+
+def candidates(job, upath, tmp):
+    """[(kind, path, note)] in the order of the frame: story art, wide key art, trailer frames, official screenshots,
+    frames of the Reel's own footage."""
+    import opener as OP
+    import framepick as FP
+    try:
+        srcs = OP.cover_sources(job, upath, tmp)
+    except Exception as e:                      # noqa: BLE001
+        print(f'coverframe: cover sources: {type(e).__name__}: {e}', flush=True)
+        srcs = []
+    for p in FP.keyart(job, upath) if not srcs else []:
+        srcs.append(('key art', p, None))
+    story = [s for s in srcs if s[0].startswith(('story', 'event', 'person', 'dlc', 'update', 'edition'))
+             or ' art (official)' in s[0]]
+    art = [s for s in srcs if s not in story and not s[0].startswith('screenshot')]
+    screens = [s for s in srcs if s[0].startswith('screenshot')]
+    out = [(k, p, u or '') for k, p, u in story + art]
+    vids = [it for it in job.get('footage') or [] if isinstance(it, dict) and it.get('kind') not in ('voice',)
+            and not it.get('stand_in') and str(it.get('file', '')).lower().endswith(('.mp4', '.mov', '.mkv', '.webm', '.m4v'))
+            and os.path.exists(os.path.join(upath, it['file']))]
+    if not OP.stand_in(job):                    # another game's footage is never this story's cover
+        for i, it in enumerate(vids[:2]):
+            for f, t in _frames(os.path.join(upath, it['file']), FRAMES_PER_FILE, tmp, f'tr{i}'):
+                out.append(('trailer frame', f, f'{it["file"]} at {t} s'))
+    out += [(k, p, u or '') for k, p, u in screens]
+    src = job.get('_reel_src')
+    if src and os.path.exists(src):
+        rows = OP._reel_picture_rows(src, float(job.get('_reel_t0') or 0))
+        if rows:
+            for f, t in _frames(src, REEL_FRAMES, tmp, 'reel', crop=rows, t0=float(job.get('_reel_t0') or 0)):
+                out.append(('the Reel\'s own footage', f, f'finished Reel at {t} s'))
+    return out
+
+
+# ---- station 2: picture ------------------------------------------------------------------------------------------
+
+def windows(path, cap):
+    """The 9:16 windows of a picture at full size (x0, y0, x1, y1 in 0..1) with the enlargement each needs; [] when
+    the picture needs more than `cap` to fill 1080x1920."""
+    import reel
+    iw, ih = _size(path)
+    W, H = reel.W, reel.H
+    k = max(W / iw, H / ih)
+    if k > cap:
+        return [], k
+    if iw / ih >= W / H:                        # wider than 9:16: the window slides across
+        ww = ih * W / H / iw
+        return [((1 - ww) * s / (STEPS - 1), 0.0, (1 - ww) * s / (STEPS - 1) + ww, 1.0) for s in range(STEPS)], k
+    wh = iw * H / W / ih                        # taller (a portrait capsule): it slides down
+    return [(0.0, (1 - wh) * s / (STEPS - 1), 1.0, (1 - wh) * s / (STEPS - 1) + wh) for s in range(STEPS)], k
+
+
+def lettering(path):
+    """Text and lettering boxes in the picture (0..1): read words, the detector's text boxes, bright logo blobs."""
+    import framepick as FP
+    import opener as OP
+    boxes = []
+    try:
+        boxes += [tuple(b) for _, *b in FP.words(path)]
+    except Exception:                           # noqa: BLE001
+        pass
+    try:
+        boxes += [tuple(b[:4]) for b in FP.detect([path])[0].get('text', [])]
+    except Exception:                           # noqa: BLE001
+        pass
+    try:
+        boxes += OP.logo_blobs(path)
+    except Exception:                           # noqa: BLE001
+        pass
+    return [b for b in boxes if b[2] > b[0] and b[3] > b[1]]
+
+
+def _rel(b, win):
+    """A box in picture coordinates as a box in the window's coordinates (0..1 of the window)."""
+    w, h = win[2] - win[0], win[3] - win[1]
+    return ((b[0] - win[0]) / w, (b[1] - win[1]) / h, (b[2] - win[0]) / w, (b[3] - win[1]) / h)
+
+
+def letter_problems(boxes, win, text_rect):
+    """(b, Mohammad) a logo or any lettering whole or wholly out, at 9:16 and at the 3:4 grid crop; our text never on
+    top of it."""
+    import reel
+    g0, g1 = reel.GRID_TOP / reel.H, (reel.GRID_TOP + reel.W * 4 // 3) / reel.H
+    out = []
+    for b in boxes:
+        x0, y0, x1, y1 = _rel(b, win)
+        if x1 <= 0 or x0 >= 1 or y1 <= 0 or y0 >= 1:
+            continue                            # wholly out of the 9:16 frame
+        if x0 < -0.003 or x1 > 1.003 or y0 < -0.003 or y1 > 1.003:
+            out.append('letters cut by the 9:16 edge')
+        elif (y0 < g0 < y1) or (y0 < g1 < y1):
+            out.append('letters cut by the 3:4 grid crop')
+        elif not (x1 < text_rect[0] or x0 > text_rect[2] or y1 < text_rect[1] or y0 > text_rect[3]):
+            out.append('our text on lettering in the picture')
+    return sorted(set(out))
+
+
+def judge(path, win, mask, text_rect, boxes):
+    """The verdict on one window: the cover judge (a face or a whole figure facing us, sharp, not cut) plus the frame's
+    own rules: the character in the lower two thirds, no cut letters, our text clear of lettering."""
+    import framepick as FP
+    v = FP.judge(path, win, mask, sides='lr' if win[1] == 0.0 else 'tb', text=False, strict=True, cover=True)
+    why = [w for w in v['why'] if not w.startswith('text cut by the edge')]   # lettering is judged below, both crops
+    if v.get('subject') in ('face', 'figure') and v.get('box'):
+        b = _rel(v['box'], win)
+        if (b[1] + b[3]) / 2 < TOP_CALM:
+            why.append('the character sits in our text\'s third')
+    why += letter_problems(boxes, win, text_rect)
+    char = v.get('subject') in ('face', 'figure') and not any(w.startswith(('no character', 'figure too small',
+                                                                             'no face toward')) for w in why)
+    return {'ok': not why, 'why': why, 'character': char, 'subject': v.get('subject'),
+            'score': v['score'] - 1.5 * len(why) + (1.0 if char else 0.0), 'box': v.get('box')}
+
+
+def pick(cands, mask, text_rect, cap, deadline):
+    """(a) the first candidate where a character passes, (d) else the best one, full screen. Returns (choice, tried)
+    with choice = dict(kind, path, note, win, zoom, verdict) or None when no candidate can fill the frame."""
+    import time
+    tried, best = [], None
+    for kind, path, note in cands:
+        if time.time() > deadline:
+            tried.append({'kind': kind, 'note': note, 'why': ['time budget spent']})
+            break
+        try:
+            wins, k = windows(path, cap)
+        except Exception as e:                  # noqa: BLE001
+            tried.append({'kind': kind, 'note': note, 'why': [f'unreadable ({type(e).__name__})']})
+            continue
+        if not wins:
+            tried.append({'kind': kind, 'note': note, 'why': [f'needs {k:.2f}x, over {cap:.2f}x']})
+            continue
+        boxes = lettering(path)
+        top = None
+        for w in wins:
+            v = judge(path, w, mask, text_rect, boxes)
+            if top is None or (v['ok'], v['score']) > (top[1]['ok'], top[1]['score']):
+                top = (w, v)
+        w, v = top
+        c = {'kind': kind, 'path': path, 'note': note, 'win': w, 'zoom': round(k, 2), 'verdict': v}
+        tried.append({'kind': kind, 'note': note, 'why': v['why'] or ['passed'], 'subject': v['subject']})
+        if v['ok'] and v['character']:
+            return c, tried
+        if best is None or v['score'] > best['verdict']['score']:
+            best = c
+    return best, tried
+
+
+def place(choice, out):
+    """The chosen window, full screen 1080x1920."""
+    from PIL import Image
+    import reel
+    im = Image.open(choice['path']).convert('RGB')
+    iw, ih = im.size
+    x0, y0, x1, y1 = choice['win']
+    im.crop((round(x0 * iw), round(y0 * ih), round(x1 * iw), round(y1 * ih))).resize((reel.W, reel.H), Image.LANCZOS).save(out)
+    return out
+
+
+# ---- station 3: text fit -----------------------------------------------------------------------------------------
+
+def text_layer(job, tmp):
+    """Our chip and hook at their fixed place (opener.card_png, no shift); (png, mask, text_rect in 0..1)."""
+    import numpy as np
+    from PIL import Image
+    import framepick as FP
+    import opener as OP
+    opt = job['opener'] if isinstance(job.get('opener'), dict) else {}
+    png, _ = OP.card_png(job, opt, os.path.join(tmp, 'card.png'))
+    mask = FP.mask_from(png)
+    a = np.asarray(Image.open(png).split()[3]) > 40
+    ys, xs = np.where(a)
+    W, H = a.shape[1], a.shape[0]
+    rect = ((xs.min() / W, ys.min() / H, xs.max() / W, ys.max() / H) if len(xs) else (0.1, 0.1, 0.9, 0.3))
+    return png, mask, rect
+
+
+# ---- station 4: final file ---------------------------------------------------------------------------------------
+
+def final_problems(still, picture, text_rect, png):
+    """The finished first frame read at 9:16 and at the 3:4 grid crop: full screen (no flat band at any edge), a
+    character, our text in its fixed place, no cut letter, no text on a logo."""
+    import numpy as np
+    from PIL import Image
+    import framepick as FP
+    import reel
+    out = []
+    a = np.asarray(Image.open(picture).convert('L'), dtype='float32')
+    for name, band in (('top', a[:40]), ('bottom', a[-40:]), ('left', a[:, :30]), ('right', a[:, -30:])):
+        if band.std() < 3.0:
+            out.append(f'a flat band at the {name} (not full screen)')
+            break
+    v = FP.judge(picture, (0, 0, 1, 1), FP.mask_from(png), text=False, strict=False, cover=True)
+    if v.get('subject') not in ('face', 'figure'):
+        out.append('no character in the first frame')
+    out += letter_problems(lettering(picture), (0.0, 0.0, 1.0, 1.0), text_rect)
+    al = np.asarray(Image.open(png).split()[3]) > 40
+    ys = np.where(al.any(axis=1))[0]
+    g0 = reel.GRID_TOP
+    if len(ys) and (ys.min() < g0 or ys.max() > reel.H * 0.5):
+        out.append('our text outside its place (inside the grid crop, upper half)')
+    return sorted(set(out))
+
+
+# ---- the cover ---------------------------------------------------------------------------------------------------
+
+def build(job, upath, video=None, proof=None, budget=240):
+    """The cover under the one frame. With `video`: joined ahead of it (in place), returns a note. With `proof`: the
+    cover still written to `proof` (+ .json), returns the record. None when no official picture or frame exists at
+    all (then the caller's last rung, our ground, recorded as a fallback)."""
+    import time
+    import opener as OP
+    import reel
+    tmp = tempfile.mkdtemp(prefix='coverframe-')
+    rec = {'stations': {}}
+    try:
+        png, mask, rect = text_layer(job, tmp)
+        rec['stations']['text_fit'] = {'result': 'pass', 'what': 'chip top right, hook under it, fixed place and size'}
+        cands = candidates(job, upath, tmp)
+        kinds = {}
+        for k, _, _ in cands:
+            kinds[k] = kinds.get(k, 0) + 1
+        rec['stations']['assets'] = {'result': 'pass' if cands else 'fallback',
+                                     'what': (', '.join(f'{v} {k}' for k, v in kinds.items()) or
+                                              'no official picture and no footage')}
+        if not cands:
+            return None
+        cap = getattr(OP, 'COVER_MAX_ZOOM', 2.15)
+        deadline = time.time() + budget
+        order = list(cands)
+        tries, choice, final = 0, None, []
+        while order and tries < 3:
+            choice, tried = pick(order, mask, rect, cap, deadline)
+            rec.setdefault('tried', []).extend(tried)
+            if not choice:
+                break
+            pic = place(choice, os.path.join(tmp, f'pic{tries}.png'))
+            final = final_problems(None, pic, rect, png)
+            if not final:
+                break
+            rec.setdefault('final_retries', []).append({'candidate': choice['kind'], 'why': final})
+            tries += 1
+            order = [c for c in order if c[1] != choice['path']]
+        if not choice:
+            return None
+        v = choice['verdict']
+        pic = place(choice, os.path.join(tmp, 'picture.png'))
+        final = final_problems(None, pic, rect, png)
+        rec['stations']['picture'] = {
+            'result': 'pass' if v['ok'] and v['character'] else 'fallback',
+            'what': (f"{choice['kind']} ({choice['note'] or os.path.basename(choice['path'])}), {choice['zoom']}x, "
+                     f"subject {v['subject'] or 'none'}" + ('' if v['ok'] else '; best available: ' + '; '.join(v['why'][:3])))}
+        rec['stations']['final'] = {'result': 'pass' if not final else 'fallback',
+                                    'what': 'first frame clean at 9:16 and 3:4' if not final else '; '.join(final)}
+        from PIL import Image
+        still = os.path.join(tmp, 'still.png')
+        base = Image.open(pic).convert('RGBA')
+        base.alpha_composite(Image.open(png).convert('RGBA').resize(base.size))
+        base.convert('RGB').save(still)
+        rec.update({'kind': choice['kind'], 'note': choice['note'], 'zoom': choice['zoom'], 'subject': v['subject'],
+                    'why': v['why']})
+        job['cover_source'] = f"one frame: {choice['kind']}"
+        job['cover_rung'] = f"one frame: {choice['kind']}"
+        job['cover_art'] = choice['note'] or os.path.basename(choice['path'])
+        job['cover_scale'] = choice['zoom']
+        job['cover_frame'] = rec
+        if v['ok'] and v['character'] and not final:
+            job.pop('cover_fallback', None)
+        else:
+            job['cover_fallback'] = 'best full-screen candidate'
+            job['cover_reason'] = '; '.join((v['why'] or []) + final)[:300]
+        if proof:
+            os.makedirs(os.path.dirname(proof) or '.', exist_ok=True)
+            Image.open(still).convert('RGB').save(proof, quality=92)
+            with open(os.path.splitext(proof)[0] + '.json', 'w') as fh:
+                json.dump(dict(rec, name=job.get('name')), fh, ensure_ascii=False, indent=1)
+            print('coverframe: proof ' + json.dumps(rec['stations'], ensure_ascii=False), flush=True)
+            return rec
+        vv, a = OP._probe(video)
+        num, den = (vv.get('r_frame_rate') or '30/1').split('/')
+        fps = float(num) / float(den or 1)
+        opt = job['opener'] if isinstance(job.get('opener'), dict) else {}
+        secs = float(opt.get('hold') or OP.KEYART_HOLD)
+        ar = int(a['sample_rate']) if a else 48000
+        ch = int(a.get('channels') or 2) if a else 2
+        a_src = None if job.get('voice_open') else OP.jingle_wav(job.get('jingle') or OP.flavour(job), secs, tmp)
+        ain = (['-t', f'{secs:.3f}', '-i', a_src] if a_src else
+               ['-f', 'lavfi', '-t', f'{secs:.3f}', '-i', f'anullsrc=r={ar}:cl=stereo'])
+        subprocess.run(['ffmpeg', '-nostdin', '-y', '-v', 'error', '-loop', '1', '-framerate', f'{fps:.3f}', '-t',
+                        f'{secs:.3f}', '-i', still, *ain, '-filter_complex',
+                        f"[0:v]scale={reel.W}:{reel.H},fps={fps:.3f},setsar=1,format=yuv420p[v];[1:a]aresample={ar},"
+                        f"aformat=channel_layouts={'stereo' if ch == 2 else 'mono'}[a]", '-map', '[v]', '-map', '[a]',
+                        '-t', f'{secs:.3f}', '-c:v', 'libx264', *reel.FINAL_ENC, '-pix_fmt', 'yuv420p', '-r', f'{fps:.3f}',
+                        '-c:a', 'aac', '-b:a', '192k', '-ar', str(ar), '-ac', str(ch), os.path.join(tmp, 'opener.mp4')],
+                       check=True)
+        subprocess.run(['ffmpeg', '-nostdin', '-y', '-v', 'error', '-i', os.path.join(tmp, 'opener.mp4'), '-i',
+                        os.path.abspath(video), '-filter_complex',
+                        f'[0:v]fps={fps:.3f},setsar=1[v0];[1:v]fps={fps:.3f},setsar=1[v1];'
+                        f'[0:a]aresample={ar}[a0];[1:a]aresample={ar}[a1];[v0][a0][v1][a1]concat=n=2:v=1:a=1[v][a]',
+                        '-map', '[v]', '-map', '[a]', '-c:v', 'libx264', *reel.FINAL_ENC, '-pix_fmt', 'yuv420p',
+                        '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', os.path.join(tmp, 'joined.mp4')],
+                       check=True)
+        shutil.move(os.path.join(tmp, 'joined.mp4'), video)
+        print('coverframe: ' + json.dumps(rec['stations'], ensure_ascii=False), flush=True)
+        return f"one frame cover: {choice['kind']} ({rec['stations']['picture']['result']})"
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)

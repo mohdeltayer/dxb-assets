@@ -1818,6 +1818,13 @@ def build(job, upath, video, resolved=None):
     """Join the opening card ahead of the finished Reel `video` (in place). Returns a note for the log. With the one
     pattern on and no picture meeting it, today's cover for that story (never the name on our ground while an official
     picture exists; round 2, 13 Dec 2026)."""
+    import coverframe as CF
+    if CF.one_frame() and not job.get('cover_frame_off'):   # the one cover frame (13 Dec 2026): its four stations own
+        note = CF.build(job, upath, video)                  # the cover; None only with no picture or frame at all
+        if note:
+            return note
+        print('opener: one frame: no official picture or frame at all; the last rung (our ground), as a fallback',
+              flush=True)
     try:
         return _build(job, upath, video, resolved)
     except TodayCover as e:
