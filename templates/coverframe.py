@@ -138,7 +138,7 @@ def windows(path, cap):
     if k0 > cap:
         return [], k0
     out = []
-    for s in (1.0, 0.9, 0.8):                   # the window's share of the full-size fit
+    for s in (1.0, 0.85):                       # the window's share of the full-size fit
         k = k0 / s
         if k > cap + 1e-6:
             continue
@@ -247,11 +247,20 @@ def pick(cands, mask, text_rect, cap, deadline):
             continue
         boxes = lettering(path)
         top = None
-        for w, kz in wins:
-            v = judge(path, w, mask, text_rect, boxes)
-            key = (v['ok'] and v['character'], v['ok'], v['character'], v['score'] - 0.3 * (kz - k))
-            if top is None or key > top[2]:
-                top = (w, v, key, kz)
+        full = [x for x in wins if abs(x[1] - k) < 1e-3]
+        zoomed = [x for x in wins if abs(x[1] - k) >= 1e-3]
+        for group in (full, zoomed):            # full-height windows first; zoomed ones only when they can help
+            if group is zoomed and top and (top[1]['ok'] or not top[1]['character'] and
+                                            not any(w_.startswith(('face', 'figure', 'the character'))
+                                                    for w_ in top[1]['why'])):
+                break
+            for w, kz in group:
+                v = judge(path, w, mask, text_rect, boxes)
+                key = (v['ok'] and v['character'], v['ok'], v['character'], v['score'] - 0.3 * (kz - k))
+                if top is None or key > top[2]:
+                    top = (w, v, key, kz)
+                if time.time() > deadline:
+                    break
         w, v, _, kz = top
         c = {'kind': kind, 'path': path, 'note': note, 'win': w, 'zoom': round(kz, 2), 'verdict': v}
         tried.append({'kind': kind, 'note': note, 'why': v['why'] or ['passed'], 'subject': v['subject']})
@@ -380,7 +389,7 @@ def final_problems(still, picture, text_rect, png):
 
 # ---- the cover ---------------------------------------------------------------------------------------------------
 
-def build(job, upath, video=None, proof=None, budget=300):
+def build(job, upath, video=None, proof=None, budget=480):
     """The cover under the one frame. With `video`: joined ahead of it (in place), returns a note. With `proof`: the
     cover still written to `proof` (+ .json), returns the record. None when no official picture or frame exists at
     all (then the caller's last rung, our ground, recorded as a fallback)."""
