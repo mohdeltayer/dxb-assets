@@ -368,7 +368,7 @@ def fit_hook(job):
                 broken.append(' '.join(w[:i]) + '\n' + ' '.join(w[i:]))
     forms = broken
     for f in dict.fromkeys(forms):
-        if not any(n and n in f for n in names) or len(f.split()) < 3:
+        if not any(n and n in f for n in names) or len(f.split()) < 2 or not re.match(r'[\u0600-\u06FF]', f):
             continue
         job['hook_short'] = f
         try:
