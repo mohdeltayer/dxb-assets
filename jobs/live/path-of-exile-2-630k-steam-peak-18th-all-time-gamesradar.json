@@ -133,11 +133,7 @@
  "template": "numbers",
  "skin": "fantasy",
  "cut": false,
- "track": [
-  "path-of-exile-2-1-0-launches-dec-11-free-grinding-gear-games-path-of-exile-2-a-return-to-oriath-act-5-6-trailer.mp4",
-  0.0
- ],
- "track_from_first_shot": true,
+ "track": "bed",
  "angle": {
   "why_now": "New Steam peak just under 630,000 two days after the free 1.0 launch (GamesRadar 13 Dec 14:45Z); earlier 578k figure already covered.",
   "what_it_means_here": "A free action RPG now ranks 18th among Steam's biggest peaks ever."
@@ -197,7 +193,16 @@
  "stations": {
   "text_fit": {
    "result": "pass",
-   "at": "2026-12-13T15:45:00Z"
+   "at": "2026-12-13T15:45:12Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-13T15:45:13Z"
+  },
+  "sound": {
+   "result": "fixed",
+   "at": "2026-12-13T15:45:13Z",
+   "what": "F1 numbers Reel: our bed, the trailer track path-of-exile-2-1-0-launches-dec-11-free-grinding-gear-games-path-of-exile-2-a-return-to-oriath-act-5-6-trailer.mp4 ignored"
   }
  },
  "stations_log": [
@@ -205,6 +210,44 @@
    "result": "pass",
    "at": "2026-12-13T15:45:00Z",
    "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-13T15:45:13Z",
+   "station": "assets"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-13T15:45:12Z",
+   "station": "text_fit"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-13T15:45:13Z",
+   "what": "F1 numbers Reel: our bed, the trailer track path-of-exile-2-1-0-launches-dec-11-free-grinding-gear-games-path-of-exile-2-a-return-to-oriath-act-5-6-trailer.mp4 ignored",
+   "station": "sound"
+  }
+ ],
+ "max_zoom": 2.0,
+ "line": {
+  "hash": "53a2b2dce4a09dc4",
+  "done": [
+   "assets",
+   "sound",
+   "text_fit"
+  ],
+  "at": "2026-12-13T15:45:13Z"
+ },
+ "track_ignored": [
+  "path-of-exile-2-1-0-launches-dec-11-free-grinding-gear-games-path-of-exile-2-a-return-to-oriath-act-5-6-trailer.mp4",
+  0.0
+ ],
+ "bed_reason": "numbers Reel: our bed, the trailer track ignored (station F1)",
+ "sound_station": [
+  {
+   "rule": "F1",
+   "result": "fixed",
+   "what": "numbers Reel: our bed, the trailer track path-of-exile-2-1-0-launches-dec-11-free-grinding-gear-games-path-of-exile-2-a-return-to-oriath-act-5-6-trailer.mp4 ignored"
   }
  ]
 }
