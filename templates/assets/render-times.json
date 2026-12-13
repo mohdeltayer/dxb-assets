@@ -318861,5 +318861,202 @@
   "setup_min": 0.75,
   "story": "this-week-dec-14-20-halo-mega-man-stranger-than-heaven-fortnite",
   "upload_secs": 7.0
+ },
+ {
+  "name": "mega-man-turns-39-dec-17-reel-v2.mp4",
+  "profile": "standard",
+  "at": "2026-12-13T05:05Z",
+  "stages": {
+   "checks": 2.8,
+   "montage": 43.2,
+   "text": 65.6,
+   "audio": 1.2,
+   "outro": 47.7
+  },
+  "total": 160.4,
+  "lane": "runner",
+  "queued_at": "2026-12-13T05:03Z",
+  "finished_at": "2026-12-13T05:05Z",
+  "render_min": 2.67,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "mm39-legacy-announce.mp4",
+    "start": 38.55,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97,
+    "mbps": 5.59,
+    "rows": 1080,
+    "zoom": 1.78,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 1,
+    "file": "mm39-legacy-announce.mp4",
+    "start": 17.4,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97,
+    "mbps": 5.59,
+    "rows": 1080,
+    "zoom": 1.78,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "mm39-legacy-announce.mp4",
+    "start": 11.34,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97,
+    "mbps": 5.59,
+    "rows": 1080,
+    "zoom": 1.78,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "mm39-legacy-announce.mp4",
+    "start": 28.6,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97,
+    "mbps": 5.59,
+    "rows": 1080,
+    "zoom": 1.78,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 4,
+    "file": "mm39-legacy-announce.mp4",
+    "start": 24.34,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97,
+    "mbps": 5.59,
+    "rows": 1080,
+    "zoom": 1.78,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 1.78,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 1.78,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "key art",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -19.77,
+   "input_tp": -6.48,
+   "gain_db": 5.48,
+   "target": -14.0,
+   "card_untouched_from": 26.767,
+   "result": "fixed",
+   "what": "body -19.8 LUFS, -6.5 dBTP: one gain of +5.48 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 7.7,
+   "still_share": 0.082,
+   "longest_still": 0.9,
+   "cuts_per_10s": 8.24,
+   "held_under_text": 0.019,
+   "secs": 26.7,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 13.3,
+   "shots": 79.6,
+   "checks": 148.6,
+   "render": 220.1,
+   "after": 36.5
+  },
+  "softgate": {
+   "warnings": 8,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": "reel",
+     "step": "a",
+     "why": "fill, not band: stylised art: the person, vehicle and animal detector cannot frame its characters (crop fix, 26 Nov 2026), but the source fills 9:16 at up to 2x; crop kept"
+    },
+    {
+     "kind": "picture",
+     "slot": 2,
+     "step": "frames",
+     "why": "moved to mm39-legacy-announce.mp4 at 11.34 s (no clear subject (65% empty))"
+    },
+    {
+     "kind": "picture",
+     "slot": 3,
+     "step": "frames",
+     "why": "window moved to focus 0.20"
+    },
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "frames",
+     "why": "moved to mm39-legacy-announce.mp4 at 24.34 s (figure cut by the edge; no clear subject (85% empty); soft or blurred (2.4))"
+    },
+    {
+     "kind": "text",
+     "slot": "reel",
+     "step": "a",
+     "why": "soft shade under line group(s) [1]: bright footage behind them"
+    },
+    {
+     "kind": "text",
+     "slot": "line 1",
+     "step": "a",
+     "why": "-0.5 s of 5.4 s: shot 0 lengthened by 6.03 s"
+    },
+    {
+     "kind": "text",
+     "slot": "line 2",
+     "step": "a",
+     "why": "2.5 s of 3.1 s: shot 1 lengthened by 0.69 s"
+    },
+    {
+     "kind": "text",
+     "slot": "line 3",
+     "step": "a",
+     "why": "2.3 s of 4.9 s: shot 2 lengthened by 2.68 s"
+    },
+    {
+     "kind": "text",
+     "slot": "line 4",
+     "step": "a",
+     "why": "2.6 s of 4.0 s: shot 3 lengthened by 1.55 s"
+    }
+   ]
+  },
+  "runner": "actions",
+  "cores": 4,
+  "job_secs": 499,
+  "mem_total_mb": 15983,
+  "mem_start_mb": 1269,
+  "peak_mem_mb": 3201,
+  "disk_total_mb": 147813,
+  "disk_start_mb": 61188,
+  "peak_disk_mb": 65294,
+  "min_disk_free_mb": 82502,
+  "setup_min": 0.55,
+  "story": "mega-man-turns-39-dec-17"
  }
 ]
