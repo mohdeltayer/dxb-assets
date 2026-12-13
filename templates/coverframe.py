@@ -28,7 +28,8 @@ import tempfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 TOP_CALM = 1 / 3            # our text's third: the character sits in the lower two thirds
-FACE_MIN_H = 0.07           # a face at least 7% of the frame's height (large and clear)
+FACE_MIN_H = 0.12      # (a) a face large and clear: 12% of the height (reel.FACE_MIN); pass 5 showed 7-8% 'faces'
+#                         in scenery, statues and UI screenshots (Mortal Kombat, HUMANKIND II, Metro)
 FIG_MIN_H = 0.45            # a whole figure in stylised art at least 45% of the height
 STYLE, VEHICLE = [False], [False]   # set per job by build(): stylised art, a racing game
 STEPS = 9                   # window positions tried across a candidate
@@ -237,7 +238,7 @@ def judge(path, win, mask, text_rect, boxes):
         if v.get('subject') == 'face':          # (a, Mohammad) a face large and clear: at least 7% of the frame's height
             char = hgt >= FACE_MIN_H
             if not char:
-                why.append(f'face too small ({hgt:.0%} of the height)')
+                why.append(f'face too small ({hgt:.0%} of the height, 12% at least)')
         elif v.get('subject') == 'figure' and STYLE[0]:   # stylised art, where the face model sees no face: a whole
             char = hgt >= FIG_MIN_H                       # figure, large
             if not char:
@@ -350,6 +351,9 @@ def fit_hook(job):
             forms.append(x)
             if short and game and game in x and short != game:
                 forms.append(x.replace(game, short))
+            if game and game in x:              # a long Latin name leaves a line opening on Latin: its main word alone
+                for mw in re.findall(r'[A-Za-z0-9]{5,}', game):
+                    forms.append(x.replace(game, mw))
     names = [n for n in (game, short, *(job.get('game_aliases') or []), *(job.get('hook_names') or [])) if n]
     names += [w for n in list(names) for w in re.findall(r'[A-Za-z0-9]{5,}', n)]   # a name's main word counts too
     keep = job.get('hook_short')

@@ -107,9 +107,9 @@ jobs:
       # install leaves HF_CLI unset, so the insert keeps its current card and the design pass renders as before.
       # Sound ladder (audit 21 Nov 2026, item 2): the same Cocktail Fork install as render.yml, so a replay runs the
       # split, the music-only step and the franchise step as live does. A failed install leaves COCKTAIL_DIR unset.
-      - name: Cover frame (10 minutes)
+      - name: Cover frame (15 minutes)
         id: render
-        timeout-minutes: 10
+        timeout-minutes: 15
         continue-on-error: true
         run: |
           start=$(date +%s)
