@@ -357,6 +357,16 @@ def fit_hook(job):
     names = [n for n in (game, short, *(job.get('game_aliases') or []), *(job.get('hook_names') or [])) if n]
     names += [w for n in list(names) for w in re.findall(r'[A-Za-z0-9]{5,}', n)]   # a name's main word counts too
     keep = job.get('hook_short')
+    broken = []
+    for f in dict.fromkeys(forms):              # each form also with its break before an Arabic word (a line never opens
+        broken.append(f)                        # on Latin; the wrap alone may break it elsewhere: RE Veronica, pass 6)
+        if '\n' in f:
+            continue
+        w = f.split()
+        for i in range(1, len(w)):
+            if re.match(r'[\u0600-\u06FF]', w[i]):
+                broken.append(' '.join(w[:i]) + '\n' + ' '.join(w[i:]))
+    forms = broken
     for f in dict.fromkeys(forms):
         if not any(n and n in f for n in names) or len(f.split()) < 3:
             continue
