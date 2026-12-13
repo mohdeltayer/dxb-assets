@@ -1,7 +1,7 @@
 {
  "id": "2026-12-13-path-of-exile-2-630k-steam-peak-18th-all-time-gamesradar",
  "title": "ذروة Path of Exile 2 تقارب\nألف 630 لاعب على Steam",
- "entered_at": "2026-12-13T15:11:18Z",
+ "entered_at": "2026-12-13T15:43:32Z",
  "slip": {
   "id": "2026-12-13-path-of-exile-2-630k-steam-peak-18th-all-time-gamesradar",
   "name": "path-of-exile-2-630k-steam-peak-18th-all-time-gamesradar",
@@ -19,12 +19,11 @@
     "url": "https://store.steampowered.com/app/2694490/"
    }
   ],
-  "first_report": "GamesRadar 13 Dec 14:45Z (earlier peak 578,569 reported 11 Dec 23:04Z)",
-  "first_report_at": "2026-12-11T23:04:00Z",
+  "first_report": "GamesRadar 13 Dec 14:45Z (the 630,000 figure; an earlier 578,569 peak was a separate story)",
+  "first_report_at": "2026-12-13T14:45:00Z",
   "first_report_search": [
-   "GamesRadar 13 Dec 14:45Z (earlier peak 578,569 reported 11 Dec 23:04Z)",
-   "GamesRadar, 13 Dec 14:45Z: PoE2 1.0 free launch almost 630,000 concurrent on Steam, 18th highest all-time peak https://www.gamesradar.com/games/action-rpg/path-of-exile-2s-1-0-free-to-play-launch-reaches-almost-630-000-concurrent-players-on-steam-the-18th-highest-all-time-peak-of-any-game/",
-   "Steam store page, Path of Exile 2 (app 2694490) https://store.steampowered.com/app/2694490/"
+   "GamesRadar 13 Dec 14:45Z: the almost 630,000 peak first reported here",
+   "Steam store page app 2694490 (no peak figure on the page)"
   ],
   "credit": "المصدر: GamesRadar، بحسب بيانات Steam",
   "footage": "steam:2694490",
@@ -64,13 +63,13 @@
   "update": {
    "new": "a Steam peak of almost 630,000, 18th highest ever, up from 578,569"
   },
-  "note": "p2 15:2xZ: GamesRadar article body not readable (only headline); 'almost 630,000' and '18th' taken from the headline, no exact figure used. Update to the 12 Dec 578k slip. Publer read timed out, server gate checks duplicates.",
+  "note": "p2 15:2xZ: GamesRadar article body not readable (only headline); 'almost 630,000' and '18th' taken from the headline, no exact figure used. Update to the 12 Dec 578k slip. Publer read timed out, server gate checks duplicates. | p1 15:50Z: first_report rewritten so the date station reads the 630k report (13 Dec 14:45Z), not the earlier 578k one (11 Dec); the line had stopped it as old by mistake.",
   "expires": "2026-12-14T14:45Z",
   "date": "13 Dec 14:45Z",
   "schema": 1,
   "grammar_review": {
    "by": "server-mechanical",
-   "at": "2026-12-13T15:11:19Z",
+   "at": "2026-12-13T15:43:33Z",
    "required_edits": 1,
    "fields": {
     "headline": "3abfb1372a83",
@@ -95,19 +94,19 @@
    "texts_sha": "14e1c4c72b663024",
    "note": "model review not run: no ANTHROPIC_API_KEY on the server; the mechanical house pass only (Latin-first lines, digits, dashes, hashtags)"
   },
-  "deadline": "2026-12-14T15:11:19Z",
+  "deadline": "2026-12-14T15:43:33Z",
   "stations": {
    "date": {
-    "result": "fixed",
-    "at": "2026-12-13T15:11:19Z",
-    "what": "earliest report in first_report; first report 11 Dec 23:04Z (was 13 Dec 14:45Z: a later time); deadline 14 Dec 15:11Z (an update with no time: 24 h from the door, 24 h 00 min left)"
+    "result": "pass",
+    "at": "2026-12-13T15:43:33Z",
+    "what": "deadline 14 Dec 15:43Z (an update with no time: 24 h from the door, 24 h 00 min left)"
    }
   },
   "stations_log": [
    {
-    "result": "fixed",
-    "at": "2026-12-13T15:11:19Z",
-    "what": "earliest report in first_report; first report 11 Dec 23:04Z (was 13 Dec 14:45Z: a later time); deadline 14 Dec 15:11Z (an update with no time: 24 h from the door, 24 h 00 min left)",
+    "result": "pass",
+    "at": "2026-12-13T15:43:33Z",
+    "what": "deadline 14 Dec 15:43Z (an update with no time: 24 h from the door, 24 h 00 min left)",
     "station": "date"
    }
   ]
@@ -115,23 +114,23 @@
  "job": null,
  "done": {
   "date": {
-   "result": "fixed",
-   "note": "not picked up: first seen 2026-12-13T15:11:18Z, 40.1 h after the first report (a story first seen after its 24 hours is not taken, unchanged)",
-   "at": "2026-12-13T15:11:19Z",
+   "result": "pass",
+   "note": "deadline 14 Dec 15:43Z (an update with no time: 24 h from the door, 24 h 00 min left)",
+   "at": "2026-12-13T15:43:33Z",
    "secs": 0.0
+  },
+  "duplicate": {
+   "result": "pass",
+   "note": "publer gate (build, server: repository logs and snapshot, 30 posts): 2026-12-13-path-of-exile-2-630k-steam-peak-18th-all-time-gamesradar: follow-up: the same game is in Publer (logs, 2026-12-12T01:00:00Z) with another news fact; it passes, ",
+   "at": "2026-12-13T15:43:33Z",
+   "secs": 0.12
   }
  },
  "inflight": {},
  "work": {},
- "stopped": {
-  "station": "date",
-  "reason": "old",
-  "note": "not picked up: first seen 2026-12-13T15:11:18Z, 40.1 h after the first report (a story first seen after its 24 hours is not taken, unchanged)",
-  "at": "2026-12-13T15:11:19Z"
- },
+ "stopped": null,
  "finished_at": null,
  "big": false,
- "first_report_at": "2026-12-11T23:04:00Z",
- "deadline": "2026-12-14T15:11:19Z",
- "outcome": "stopped: old"
+ "first_report_at": "2026-12-13T14:45:00Z",
+ "deadline": "2026-12-14T15:43:33Z"
 }
