@@ -1699,7 +1699,7 @@ def build(job, upath, video, resolved=None):
                 rejected.append((kind_, 'the hook would sit on a face everywhere'))
                 continue
             if one:                                 # rules 3 and 4 (12 Dec 2026): one clear subject, 2x at most, the face
-                why4 = ([f'needs {SCALES.get(n, 0):.2f}x to fill (over {COVER_MAX_ZOOM:.0f}x)'] if n in OVER else [])
+                why4 = ([f'needs {SCALES.get(n, 0):.2f}x to fill (over {COVER_MAX_ZOOM:.2f}x)'] if n in OVER else [])
                 why4 += [w for w in v['why'] if w.startswith(('no clear subject', 'mostly empty', 'soft or blurred',
                                                              'black'))]   # the face is judged on the crop itself below:
                                                     # the face whole, the hair or body may run off (RE Veronica, 11 Dec)
@@ -1811,7 +1811,7 @@ def build(job, upath, video, resolved=None):
             fr = place(full, focus, n)
             mean, spread = frame_score(fr, box)
             if one and not ours:                    # rule 4 (12 Dec 2026): 2x at most, every face inside the grid window
-                why4 = ([f'needs {SCALES.get(n, 0):.2f}x to fill (over {COVER_MAX_ZOOM:.0f}x)'] if n in OVER else [])
+                why4 = ([f'needs {SCALES.get(n, 0):.2f}x to fill (over {COVER_MAX_ZOOM:.2f}x)'] if n in OVER else [])
                 if v['ok'] and not why4:
                     why4 = grid_problems(fr)
                 if why4:
