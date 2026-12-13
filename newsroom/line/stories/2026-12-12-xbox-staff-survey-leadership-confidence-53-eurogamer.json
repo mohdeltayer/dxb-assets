@@ -1,7 +1,7 @@
 {
  "id": "2026-12-12-xbox-staff-survey-leadership-confidence-53-eurogamer",
  "title": "تراجعت ثقة موظفي Xbox\nبالقيادة إلى 53 من 100",
- "entered_at": "2026-12-12T22:10:19Z",
+ "entered_at": "2026-12-13T06:44:38Z",
  "slip": {
   "id": "2026-12-12-xbox-staff-survey-leadership-confidence-53-eurogamer",
   "name": "xbox-staff-survey-leadership-confidence-53",
@@ -59,7 +59,7 @@
   "note": "p2 22:2xZ: figures read from search summaries of Eurogamer/Kotaku (Eurogamer page blocked for fetch): leadership confidence 53/100 (-2), belonging 47 (-4), thriving 72 (-3), response 74%->69%. Eurogamer says it has not independently reviewed the survey and asked Microsoft for comment. Checked in slips: no earlier Xbox survey story. Footage: no game; Xbox official stills/video from the Xbox Series X store page, credited; if none decodes the server falls back to official stills.",
   "grammar_review": {
    "by": "server-mechanical",
-   "at": "2026-12-12T22:10:20Z",
+   "at": "2026-12-13T06:44:44Z",
    "required_edits": 1,
    "fields": {
     "headline": "9cd97c8c63a2",
@@ -93,15 +93,15 @@
   "stations": {
    "date": {
     "result": "pass",
-    "at": "2026-12-12T22:10:25Z",
-    "what": "deadline 13 Dec 11:44Z (24 h from the first report, 13 h 33 min left)"
+    "at": "2026-12-13T06:44:44Z",
+    "what": "deadline 13 Dec 11:44Z (24 h from the first report, 4 h 59 min left)"
    }
   },
   "stations_log": [
    {
     "result": "pass",
-    "at": "2026-12-12T22:10:25Z",
-    "what": "deadline 13 Dec 11:44Z (24 h from the first report, 13 h 33 min left)",
+    "at": "2026-12-13T06:44:44Z",
+    "what": "deadline 13 Dec 11:44Z (24 h from the first report, 4 h 59 min left)",
     "station": "date"
    }
   ]
@@ -109,35 +109,29 @@
  "job": null,
  "done": {
   "date": {
-   "result": "pass",
-   "note": "deadline 13 Dec 11:44Z (24 h from the first report, 13 h 33 min left)",
-   "at": "2026-12-12T22:10:25Z",
+   "result": "fallback",
+   "note": "moved to stills: 5.0 h left of the 24 from the first report 2026-12-12T11:44:00Z, no render started",
+   "at": "2026-12-13T06:44:44Z",
    "secs": 0.0
   },
   "duplicate": {
    "result": "pass",
-   "note": "publer gate (build, server: repository logs and snapshot, 38 posts): 2026-12-12-xbox-staff-survey-leadership-confidence-53-eurogamer: follow-up: the same game is in Publer (logs, 2026-12-11T00:30:00Z) with another news fact; it passes, labe",
-   "at": "2026-12-12T22:10:25Z",
+   "note": "publer gate (build, server: repository logs and snapshot, 33 posts): 2026-12-12-xbox-staff-survey-leadership-confidence-53-eurogamer: follow-up: the same game is in Publer (logs, 2026-12-11T10:00:00Z) with another news fact; it passes, labe",
+   "at": "2026-12-13T06:44:44Z",
    "secs": 0.06
-  },
-  "template": {
-   "result": "fallback",
-   "note": "slip.yml gave no result in 30 minutes",
-   "at": "2026-12-12T22:40:46Z",
-   "secs": 1802.92
   }
  },
- "inflight": {},
- "work": {},
- "stopped": {
-  "station": "template",
-  "reason": "other",
-  "note": "slip.yml gave no result in 30 minutes",
-  "at": "2026-12-12T22:40:46Z"
+ "inflight": {
+  "template": {
+   "token": "2026-12-13T06:45:01Z",
+   "since": "2026-12-13T06:45:01Z"
+  }
  },
+ "work": {},
+ "stopped": null,
  "finished_at": null,
  "first_report_at": "2026-12-12T11:44:00Z",
  "deadline": "2026-12-13T11:44:00Z",
  "big": false,
- "outcome": "stopped: other"
+ "age_lane": "stills"
 }

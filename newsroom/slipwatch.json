@@ -170,9 +170,11 @@
  "2026-12-10-wow-forever-raid-harder-than-expected-pc-gamer": {
   "sha": "d93c59e4459aed9d6147ab82e43390988330c332",
   "first_seen": "2026-12-10T22:12:24Z",
-  "state": "dispatched",
+  "state": "quick_only",
   "dispatched_at": "2026-12-10T22:12:24Z",
-  "missing": []
+  "missing": [],
+  "age_lane": "quick",
+  "note": "moved to quick: 33.3 h past the 24 from the first report 2026-12-10T21:26:00Z"
  },
  "2026-12-10-destiny-2-preservation-projects-shut-down-gamesradar": {
   "sha": "e3692b11aaab52636b714d1adce47a2a6c034a50",
@@ -534,10 +536,12 @@
  "2026-12-11-hollow-knight-silksong-sea-of-sorrow-out-now-steam": {
   "sha": "4b3a5d168da97b56b5024d75e6e35a76f606ac67",
   "first_seen": "2026-12-11T19:12:24Z",
-  "state": "line",
+  "state": "quick_only",
   "missing": [],
   "entered_at": "2026-12-12T04:16:48Z",
-  "dispatched_at": "2026-12-12T04:16:48Z"
+  "dispatched_at": "2026-12-12T04:16:48Z",
+  "age_lane": "quick",
+  "note": "moved to quick: 15.7 h past the 24 from the first report 2026-12-11T15:03:00Z"
  },
  "2026-12-11-minecraft-switch-2-mouse-mode-nintendo": {
   "sha": "0a82b80000e47637606623caf87a60526e2bf23e",
@@ -716,9 +720,11 @@
   "sha": "39db61d8d2e9a6c0070fbe52012ce5e8668b81a0",
   "first_seen": "2026-12-12T22:12:20Z",
   "state": "line",
-  "entered_at": "2026-12-12T22:12:20Z",
-  "dispatched_at": "2026-12-12T22:12:20Z",
-  "missing": []
+  "entered_at": "2026-12-13T06:44:38Z",
+  "missing": [],
+  "age_lane": "stills",
+  "note": "moved to stills: 5.0 h left of the 24 from the first report 2026-12-12T11:44:00Z, no render started",
+  "dispatched_at": "2026-12-13T06:44:38Z"
  },
  "2026-12-13-wandering-sword-delayed-march-18-2027-rpgsite": {
   "sha": "b98d2dda972f8290ae19f9ef065837d0726a0df5",
@@ -731,9 +737,9 @@
  "2026-12-13-sega-universe-vote-2027-pc-gamer": {
   "sha": "09786d3365ce97b00cd34212d67a851eb9c490d7",
   "first_seen": "2026-12-13T05:10:26Z",
-  "state": "missing",
-  "missing": [
-   "first reported 2026-12-08T03:00:00Z, 124 h ago: older than 24 h with nothing new; drop it, or \"update\": {\"new\": \"<what is new since then>\"}"
-  ]
+  "state": "expired",
+  "missing": [],
+  "reason": "old",
+  "note": "not picked up: first seen 2026-12-13T05:10:26Z, 122.2 h after the first report (a story first seen after its 24 hours is not taken, unchanged)"
  }
 }
