@@ -269,9 +269,16 @@
  },
  "stations": {
   "text_fit": {
-   "result": "fixed",
-   "at": "2026-12-14T14:12:35Z",
-   "what": "lines 1-6: re-broken at whole clauses; lines 1-6: a long clause re-broken at a phrase boundary; lines 1-6: reading time: two whole clauses share one line"
+   "result": "pass",
+   "at": "2026-12-14T14:13:12Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-14T14:13:12Z"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-14T14:13:12Z"
   }
  },
  "stations_log": [
@@ -280,6 +287,37 @@
    "at": "2026-12-14T14:12:35Z",
    "what": "lines 1-6: re-broken at whole clauses; lines 1-6: a long clause re-broken at a phrase boundary; lines 1-6: reading time: two whole clauses share one line",
    "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-14T14:13:12Z",
+   "station": "assets"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-14T14:13:12Z",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-14T14:13:12Z",
+   "station": "sound"
+  }
+ ],
+ "max_zoom": 2.0,
+ "line": {
+  "hash": "cd060b4627373832",
+  "done": [
+   "assets",
+   "sound",
+   "text_fit"
+  ],
+  "at": "2026-12-14T14:13:12Z"
+ },
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
   }
  ]
 }
