@@ -33,9 +33,14 @@
  "shots": [
   [
    "silksong-sea-of-sorrow-launch-trailer-team-cherry.mp4",
-   "auto",
+   67.42,
    3.8,
-   null
+   [
+    [
+     0.0,
+     0.296
+    ]
+   ]
   ],
   [
    "hollow-knight-silksong-253k-steam-peak-sea-of-sorrow-thegamer-gfx-figure.png",
@@ -45,15 +50,25 @@
   ],
   [
    "silksong-sea-of-sorrow-launch-trailer-team-cherry.mp4",
-   "auto",
+   30.01,
    2.71,
-   null
+   [
+    [
+     0.0,
+     0.523
+    ]
+   ]
   ],
   [
    "silksong-sea-of-sorrow-launch-trailer-team-cherry.mp4",
-   "auto",
+   62.98,
    2.71,
-   null
+   [
+    [
+     0.0,
+     0.296
+    ]
+   ]
   ]
  ],
  "lines": [
@@ -98,15 +113,11 @@
  "source": "TheGamer، بحسب بيانات SteamDB",
  "date": "14 Dec 10:40Z",
  "theme": "playful",
- "style": null,
+ "style": "lines",
  "template": "numbers",
- "skin": "fantasy",
+ "skin": "house",
  "cut": false,
- "track": [
-  "silksong-sea-of-sorrow-launch-trailer-team-cherry.mp4",
-  0.0
- ],
- "track_from_first_shot": true,
+ "track": "bed",
  "angle": {
   "why_now": "TheGamer 14 Dec 10:40Z reports the 253,276 Steam peak of 11 Dec, the game's best since launch, driven by the free Sea of Sorrow DLC.",
   "what_it_means_here": "A year-old single-player indie is back near a quarter-million concurrent players because of a free expansion."
@@ -166,14 +177,98 @@
  "stations": {
   "text_fit": {
    "result": "pass",
-   "at": "2026-12-14T11:13:05Z"
+   "at": "2026-12-14T11:12:37Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-14T11:12:37Z"
+  },
+  "sound": {
+   "result": "fixed",
+   "at": "2026-12-14T11:12:37Z",
+   "what": "F1 numbers Reel: our bed, the trailer track silksong-sea-of-sorrow-launch-trailer-team-cherry.mp4 ignored"
   }
  },
  "stations_log": [
   {
    "result": "pass",
-   "at": "2026-12-14T11:13:05Z",
+   "at": "2026-12-14T11:12:18Z",
    "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-14T11:12:37Z",
+   "station": "assets"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-14T11:12:37Z",
+   "station": "text_fit"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-14T11:12:37Z",
+   "what": "F1 numbers Reel: our bed, the trailer track silksong-sea-of-sorrow-launch-trailer-team-cherry.mp4 ignored",
+   "station": "sound"
   }
- ]
+ ],
+ "max_zoom": 2.0,
+ "line": {
+  "hash": "0bd2983016283685",
+  "done": [
+   "assets",
+   "sound",
+   "text_fit"
+  ],
+  "at": "2026-12-14T11:12:37Z"
+ },
+ "track_ignored": [
+  "silksong-sea-of-sorrow-launch-trailer-team-cherry.mp4",
+  0.0
+ ],
+ "bed_reason": "numbers Reel: our bed, the trailer track ignored (station F1)",
+ "sound_station": [
+  {
+   "rule": "F1",
+   "result": "fixed",
+   "what": "numbers Reel: our bed, the trailer track silksong-sea-of-sorrow-launch-trailer-team-cherry.mp4 ignored"
+  }
+ ],
+ "opener": {
+  "auto": true
+ },
+ "layout": "showcase",
+ "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+ "showcase_bg": "flat",
+ "showcase_rows": 3,
+ "showcase_fit": "full",
+ "story_blocks": true,
+ "head_size": 76,
+ "jingle": "neon_c",
+ "sound": "neon_c",
+ "freshness": {
+  "assets": [
+   {
+    "file": "silksong-sea-of-sorrow-launch-trailer-team-cherry.mp4",
+    "kind": "video",
+    "date": "2026-11-27",
+    "how": "published"
+   },
+   {
+    "file": "hollow-knight-silksong-cherry-time-nov-27-nintendo-everythin-release-trailer-english.mp4",
+    "kind": "video",
+    "date": "2025-08-22",
+    "how": "steam upload stamp"
+   },
+   {
+    "file": "hollow-knight-silksong-cherry-time-nov-27-nintendo-everythin-reveal-trailer.mp4",
+    "kind": "video",
+    "date": "2025-06-29",
+    "how": "steam upload stamp"
+   }
+  ],
+  "latest_release": "2025-09-04",
+  "actions": [],
+  "secs": 0.9
+ }
 }
