@@ -1,10 +1,44 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-14T19:52:13Z",
- "seq": 1726,
+ "generated_at": "2026-12-14T20:30:19Z",
+ "seq": 1727,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 44262,
+   "source": "Nintendo US",
+   "source_kind": "page",
+   "title": "12/14/26 Join the Delibird Gift Collection event in Pokémon Pokopia About the event Delibird, the Delivery Pokémon, is coming to town! You can befriend them by",
+   "url": "https://www.nintendo.com/us/whatsnew/join-the-delibird-gift-collection-event-in-pokemon-pokopia/",
+   "published": null,
+   "first_seen": "2026-12-14T20:30:14Z",
+   "media": [],
+   "breaking_source": true,
+   "breaking_seq": 1727
+  },
+  {
+   "id": 44263,
+   "source": "Xbox (YouTube)",
+   "source_kind": "youtube",
+   "title": "Doomsday x Fortnite Reload | Trailer",
+   "url": "https://www.youtube.com/watch?v=xD8fqsy8718",
+   "published": "2026-12-14T20:15Z",
+   "first_seen": "2026-12-14T20:30:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i1.ytimg.com/vi/xD8fqsy8718/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=xD8fqsy8718"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1727
+  }
+ ],
  "recent": [
   {
    "id": 44201,
@@ -371,9 +405,9 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-14T19:50:14Z",
+  "last_poll_at": "2026-12-14T20:30:14Z",
   "sources_enabled": 112,
-  "sources_ok": 110,
+  "sources_ok": 111,
   "sources_failing": 0,
   "failed": []
  }
