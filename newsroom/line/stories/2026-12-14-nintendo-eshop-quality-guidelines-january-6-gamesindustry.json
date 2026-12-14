@@ -115,18 +115,25 @@
    "note": "publer gate (build, server: repository logs and snapshot, 16 posts): 2026-12-14-nintendo-eshop-quality-guidelines-january-6-gamesindustry: no scheduled or recent post of this story, game and topic",
    "at": "2026-12-14T19:09:39Z",
    "secs": 0.09
-  }
- },
- "inflight": {
+  },
   "template": {
-   "token": "2026-12-14T19:09:45Z",
-   "since": "2026-12-14T19:09:45Z"
+   "result": "fallback",
+   "note": "slip.yml: text: line 1: game names stay in Latin letters, as the publisher writes them: «Nintendo eShop», never in Arabic letters (names-ar rule; Burning Sword case, 19 Nov 2026); text: line 6: game names stay in Latin letters, as the publi",
+   "at": "2026-12-14T19:10:46Z",
+   "secs": 61.01
   }
  },
+ "inflight": {},
  "work": {},
- "stopped": null,
+ "stopped": {
+  "station": "template",
+  "reason": "other",
+  "note": "slip.yml: text: line 1: game names stay in Latin letters, as the publisher writes them: «Nintendo eShop», never in Arabic letters (names-ar rule; Burning Sword case, 19 Nov 2026); text: line 6: game names stay in Latin letters, as the publi",
+  "at": "2026-12-14T19:10:46Z"
+ },
  "finished_at": null,
  "big": true,
  "first_report_at": "2026-12-14T18:13:00Z",
- "deadline": "2026-12-15T19:09:38Z"
+ "deadline": "2026-12-15T19:09:38Z",
+ "outcome": "stopped: other"
 }
