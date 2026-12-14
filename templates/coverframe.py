@@ -145,7 +145,7 @@ def windows(path, cap):
             continue
         ww, wh = W / k / iw, H / k / ih          # the window's size as a share of the picture
         xs = [(1 - ww) * t / (STEPS - 1) for t in range(STEPS)] if ww < 1 else [0.0]
-        ys = [(1 - wh) * t / 2 for t in range(3)] if wh < 0.999 else [0.0]
+        ys = [(1 - wh) * t / 4 for t in range(5)] if wh < 0.999 else [0.0]
         for y in ys:
             for x in xs:
                 out.append(((round(x, 4), round(y, 4), round(x + ww, 4), round(y + wh, 4)), round(k, 3)))
@@ -252,6 +252,24 @@ def judge(path, win, mask, text_rect, boxes):
             'score': v['score'] - 1.5 * len(why) + (1.0 if char else 0.0), 'box': v.get('box')}
 
 
+OFFICIAL_ART = ('story image', 'event art', 'person photo', 'key art', 'official still')
+
+
+def fallback_rank(c):
+    """The order among candidates none of which passes (advisor, 14 Dec 2026, on the replay grid): never our text on a
+    face, never an empty or soft frame, a whole face before a cut one, then official art before a trailer frame when
+    neither has a character, then the judge's own score."""
+    why = c['verdict']['why']
+    has = lambda *k: any(w.startswith(k) or any(x in w for x in k) for w in why)
+    text_on_face = has('face under our text', "the character sits in our text's third")
+    soft = has('soft or blurred', 'too dark')
+    empty = not c['verdict']['character'] and c['verdict'].get('subject') is None
+    official = c['kind'].startswith(OFFICIAL_ART)
+    return (not has('letters', 'lettering', 'slate'), not text_on_face, not (soft or empty),
+            c['verdict']['character'], not has('face cut', 'figure cut'),
+            official and not c['verdict']['character'], -len(why), c['verdict']['score'])
+
+
 def pick(cands, mask, text_rect, cap, deadline):
     """(a) the first candidate where a character passes, (d) else the best one, full screen. Returns (choice, tried)
     with choice = dict(kind, path, note, win, zoom, verdict) or None when no candidate can fill the frame."""
@@ -290,8 +308,7 @@ def pick(cands, mask, text_rect, cap, deadline):
         tried.append({'kind': kind, 'note': note, 'why': v['why'] or ['passed'], 'subject': v['subject']})
         if v['ok'] and v['character']:
             return c, tried
-        rank = lambda c_: (not any('letters' in w or 'lettering' in w for w in c_['verdict']['why']),
-                           c_['verdict']['character'], -len(c_['verdict']['why']), c_['verdict']['score'])
+        rank = fallback_rank
         if best is None or rank(c) > rank(best):
             best = c
     if best is None:                            # nothing fills inside the cap: the first picture anyway, full screen,
@@ -330,13 +347,24 @@ def fit_hook(job):
     Returns the form used, or None when none fits (the hook check then stops it as before)."""
     import re
     import opener as OP
+    game, short = str(job.get('game') or ''), str(job.get('game_short') or '')
     try:
-        OP.cover_hook(job)
-        return None
+        _, t0 = OP.cover_hook(job)
+        if len(str(t0).split()) >= 2:           # a one-word hook («أرقام») is never the cover's hook (advisor, 14 Dec)
+            return None
+        print(f'coverframe: text fit: the hook «{t0}» is one word; a complete form is written', flush=True)
+        job.pop('opener_hook', None)
+        if isinstance(job.get('hook'), str) and len(job['hook'].split()) < 2:
+            job.pop('hook')
     except OP.HookUnreadable:
         pass
-    game, short = str(job.get('game') or ''), str(job.get('game_short') or '')
     base = [str(job.get(k) or '') for k in ('opener_hook', 'hook', 'hook_short', 'headline')]
+    for sent in re.split(r'[.!؟]\s*', str(job.get('spoken') or '')):  # the story's own sentences, and what follows
+        sent = sent.strip()                                          # «أن» in them (Crimson Desert: every hook
+        if sent:                                                     # opened on a number, the cover said «أرقام»)
+            base.append(sent)
+            if ' أن ' in sent:
+                base.append(sent.split(' أن ', 1)[1])
     forms = []
     for t in base:
         t = t.replace('\n', ' ').strip()
@@ -345,7 +373,7 @@ def fit_hook(job):
         parts = [t] + [x.strip() for x in re.split(r'[،,:؛]\s+| - ', t) if x.strip()]
         w = t.split()
         for i in range(len(w) - 1, 2, -1):      # the hook up to a trailing phrase (في، على، إلى، مع، من، بعد، عبر)
-            if w[i] in ('في', 'على', 'إلى', 'مع', 'من', 'بعد', 'عبر', 'خلال'):
+            if w[i] in ('في', 'على', 'إلى', 'مع', 'من', 'بعد', 'عبر', 'خلال', 'حول', 'بحسب', 'حسب'):
                 parts.append(' '.join(w[:i]))
         for x in parts:
             forms.append(x)
