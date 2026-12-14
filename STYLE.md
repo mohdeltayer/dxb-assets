@@ -1920,3 +1920,32 @@ No story waits more than 20 minutes at a station: the server passes it forward, 
 
 ## "Ready" is not a finished state (14 Dec 2026)
 Every run submits every ready Reel first (`keysless.py ready`); ready over 20 minutes and not in Publer turns Schedule red. Detail: CLAUDE.md under the same heading.
+
+## Copy and fact edit, final viewing, risk (Mohammad and the advisor, 14 Dec 2026; on 18:45Z)
+Station line v2, stages 1 and 2 ("Digital Lounge station line", version 2). Switched on by Mohammad ("Switch both stages
+on now") after the replay: nWay stopped for its label, Silksong 253k sent back for its line and passed corrected, 0 false
+holds; the ten recent Reels were sent back for real faults, not passed.
+1. Copy and fact edit, before any build (`templates/copyedit.py`, `templates/sourcetext.py`). A fresh helper that did
+   not write the story sees only the source text and the finished Arabic (hook, headline, label, lines, captions, X and
+   Threads). The server part checks every number, date, Latin name and currency against the source, and the label
+   against a fixed table («حوار» only for an interview; a closure, layoffs or shutdown take «تقرير» or «رسمي»; «رسمي»
+   needs a primary page that was read). Mechanical faults (grammar, spelling, glossary) are fixed on the spot; editorial
+   faults go back to the writer (`copyedit.py faults <story>`) and a new helper reads again; two send-backs, then HELD
+   with the reason. Approval is bound to the exact words (`ce-<hash>`); the build does not start without it (the line's
+   Build station, render-live's route job, slip.yml). The waiting clock never passes it.
+2. Final viewing, before any submit (`templates/finalview.py`). A fresh helper gets the finished file read back (frames
+   with OCR, the narration's words), the captions and the source, and asks what an ordinary Arab viewer would believe
+   happened and whether the source supports it. It fixes nothing: each fault goes to the station that owns it; two
+   send-backs, then HELD. Approval is bound to the file's sha and the captions (`fv-...`). `finalview.py submit_gate`
+   before every submit (Reel, quick post, cover-only rebuild, the ready-first pass): copy edit not held, no hold row, not a
+   superseded version, a current approval, risk cleared. Every submit is logged with its approval (newsroom/submits.jsonl).
+3. Risk (`templates/risk.py`): ROUTINE posts after the viewing approves; RISKY (closures, layoffs, leaks, rumours, money
+   figures, accusations, disputes, deaths) gets an inbox approval card and a push, and posts after 30 minutes with no
+   answer, on the certainty ladder with the source named; EXCEPTIONAL (could defame, privacy, disputed evidence) is held
+   until he answers.
+4. Who runs the helpers: the session's hourly and half-hourly runs (`copyedit.py pending`, packet, reader, ingest;
+   `finalview.py packet`, viewer, ingest), until the server has a model key. Target under 2 minutes a station (replay:
+   reader 11 to 51 s, viewer 18 to 27 s, read-back 7 to 12 s).
+Unchanged: every existing check, the four hard stops, nothing dropped for being late or stuck, the 1 and 7 Dec layout,
+the cover ruling, the waiting clock. Production never deletes a published post. Off: ops/cadence.json "copy_edit",
+"final_viewing", "risk_ping": false. Replay: ops/replay/results/copy_view.json.
