@@ -51,12 +51,21 @@
  "stations": {
   "text_fit": {
    "result": "pass",
-   "at": "2026-12-14T11:12:18Z"
+   "at": "2026-12-14T11:12:37Z"
   },
   "date": {
    "result": "pass",
    "at": "2026-12-14T11:11:52Z",
    "what": "deadline 15 Dec 11:11Z (an update with no time: 24 h from the door, 24 h 00 min left), Big"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-14T11:12:37Z"
+  },
+  "sound": {
+   "result": "fixed",
+   "at": "2026-12-14T11:12:37Z",
+   "what": "numbers Reel: our bed, the trailer track silksong-sea-of-sorrow-launch-trailer-team-cherry.mp4 ignored"
   }
  },
  "stations_log": [
@@ -70,6 +79,22 @@
    "at": "2026-12-14T11:11:52Z",
    "what": "deadline 15 Dec 11:11Z (an update with no time: 24 h from the door, 24 h 00 min left), Big",
    "station": "date"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-14T11:12:37Z",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-14T11:12:37Z",
+   "station": "assets"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-14T11:12:37Z",
+   "what": "numbers Reel: our bed, the trailer track silksong-sea-of-sorrow-launch-trailer-team-cherry.mp4 ignored",
+   "station": "sound"
   }
  ],
  "first_report_at": "2026-12-14T10:40:00Z",
