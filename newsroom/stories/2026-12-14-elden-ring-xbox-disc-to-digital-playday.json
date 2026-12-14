@@ -59,12 +59,21 @@
  "stations": {
   "text_fit": {
    "result": "pass",
-   "at": "2026-12-14T23:13:02Z"
+   "at": "2026-12-14T23:14:05Z"
   },
   "date": {
    "result": "fixed",
    "at": "2026-12-14T23:12:26Z",
    "what": "only a relay's or a read time before it (14 Dec 22:41Z): 6 h before it, within its day; first report 14 Dec 16:41Z (was 14 Dec 22:41Z: a relay's time); deadline 15 Dec 23:12Z (an update with no time: 24 h from the door, 24 h 00 min left), B"
+  },
+  "assets": {
+   "result": "fallback",
+   "at": "2026-12-14T23:14:05Z",
+   "what": "no official picture of Disc to Digital (trailer, primary page, Steam): the story goes out as a quick post and the Reel waits (B5)"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-14T23:14:05Z"
   }
  },
  "stations_log": [
@@ -78,6 +87,22 @@
    "at": "2026-12-14T23:12:26Z",
    "what": "only a relay's or a read time before it (14 Dec 22:41Z): 6 h before it, within its day; first report 14 Dec 16:41Z (was 14 Dec 22:41Z: a relay's time); deadline 15 Dec 23:12Z (an update with no time: 24 h from the door, 24 h 00 min left), B",
    "station": "date"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-14T23:14:05Z",
+   "station": "text_fit"
+  },
+  {
+   "result": "fallback",
+   "at": "2026-12-14T23:14:05Z",
+   "what": "no official picture of Disc to Digital (trailer, primary page, Steam): the story goes out as a quick post and the Reel waits (B5)",
+   "station": "assets"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-14T23:14:05Z",
+   "station": "sound"
   }
  ],
  "first_report_at": "2026-12-14T16:41:00Z",
