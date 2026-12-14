@@ -322385,5 +322385,148 @@
   "sound": "bed:launch",
   "footage": true,
   "upload_secs": 6.0
+ },
+ {
+  "name": "ps-plus-dec-2026-astro-bot-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-14T07:20Z",
+  "stages": {
+   "checks": 5.2,
+   "montage": 14.6,
+   "text": 27.7,
+   "audio": 0.0,
+   "outro": 9.8
+  },
+  "total": 57.3,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-14T07:19Z",
+  "finished_at": "2026-12-14T07:20Z",
+  "render_min": 0.95,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "ps-plus-dec-2026-astro-bot-construction-derby.mp4",
+    "start": 4.43,
+    "width": 1280,
+    "height": 720,
+    "fps": 59.94,
+    "mbps": 3.02,
+    "rows": 720,
+    "zoom": 0.84,
+    "zoom_fill": 2.67,
+    "lowbit": false
+   },
+   {
+    "shot": 1,
+    "file": "ps-plus-dec-2026-astro-bot-sky-garden.mp4",
+    "start": 2.87,
+    "width": 1280,
+    "height": 720,
+    "fps": 59.94,
+    "mbps": 2.51,
+    "rows": 720,
+    "zoom": 0.84,
+    "zoom_fill": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 2,
+    "file": "ps-plus-dec-2026-astro-bot-construction-derby.mp4",
+    "start": 10.27,
+    "width": 1280,
+    "height": 720,
+    "fps": 59.94,
+    "mbps": 3.02,
+    "rows": 720,
+    "zoom": 0.84,
+    "zoom_fill": 2.67,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "ps-plus-dec-2026-astro-bot-sky-garden.mp4",
+    "start": 2.95,
+    "width": 1280,
+    "height": 720,
+    "fps": 59.94,
+    "mbps": 2.51,
+    "rows": 720,
+    "zoom": 0.84,
+    "zoom_fill": 2.67,
+    "lowbit": true
+   }
+  ],
+  "source_summary": {
+   "min_height": 720,
+   "max_zoom": 0.84,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 2.67,
+   "lowbit_shots": 2
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "key art",
+  "lifeless": {
+   "score": 7.5,
+   "still_share": 0.065,
+   "longest_still": 0.9,
+   "cuts_per_10s": 2.35,
+   "held_under_text": 0.0,
+   "secs": 17.0,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 2.6,
+   "shots": 38.1,
+   "checks": 60.1,
+   "render": 102.0,
+   "after": 24.9
+  },
+  "softgate": {
+   "warnings": 7,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 1,
+     "step": "a",
+     "why": "blocked (end slate): moved to ps-plus-dec-2026-astro-bot-sky-garden.mp4 at 2.87 s (evenly spaced)"
+    },
+    {
+     "kind": "picture",
+     "slot": 3,
+     "step": "d",
+     "why": "blocked (end slate): moved to ps-plus-dec-2026-astro-bot-sky-garden.mp4 at 2.95 s (past the blocked range)"
+    },
+    {
+     "kind": "text",
+     "slot": "reel",
+     "step": "a",
+     "why": "soft shade under line group(s) [0, 1]: bright footage behind them"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 228,
+  "queue_wait_secs": 2,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1171,
+  "peak_mem_mb": 2262,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 123108,
+  "peak_disk_mb": 123833,
+  "min_disk_free_mb": 122273,
+  "setup_min": 0.13,
+  "story": "ps-plus-dec-2026-astro-bot",
+  "job_sha": "1d16066ed34001a716202ac2f3d9472ffbd2a396",
+  "dispatches": 1,
+  "sound": "bed:launch",
+  "footage": true
  }
 ]
