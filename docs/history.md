@@ -4865,3 +4865,14 @@ Advisor order, recorded on the in-force card, given with the covers ruling (opti
 
 ## "Ready" is not a finished state (14 Dec 2026)
 Mohammad, 14 Dec 2026, after nothing published from 13:46 Dubai while Reels sat ready. Built: keysless.ready (the ledger rows whose latest state is ready, with minutes waited), keysless.py ready, waitclock.ready_waits (the Schedule station's longest wait, red past 20 min; the pass logs each READY first), test_waitclock (ready turns Schedule red). The run prompts open with the ready submit. Cleared the same day: Game Pass January 2027 (published 12 Dec, recorded), Marathon (held: past its 24 h), Diablo at 30 (held: dated 31 Dec), Silksong 253k (held: hard stop, a wrong fact on screen).
+
+## The interview chip only for interviews (14 Dec 2026)
+
+Case: the nWay closure Reel (14 Dec, v2, 19:41 Dubai) carried the INTERVIEW chip «حوار» though it was an IGN report with
+the studio head's LinkedIn post. `render_job.piece_label` gave «حوار» to any job whose kind was person and whose text had
+a speaking verb («أكد»), overriding the job's تقرير. Now (`render_job.is_interview`): an interview kind is always «حوار»; a
+people or quote piece (template people or quote, or a quote kind) keeps the old rule (a speaking verb); a story that only
+names a person (kind person on any other template) takes «حوار» only when its text says the person spoke to an outlet or in
+an interview (INTERVIEW_WORDS: مقابلة، حوار، interview، لموقع، لمجلة، لصحيفة، لقناة، لبودكاست، لبرنامج). Read on all 583 jobs in
+jobs/done before the change: 9 had read as interviews, one changes (nWay). Tests in templates/test_default_layout.py.
+The 10-job render replay ran before merge (render-replay.yml). Unchanged: the reviews chip, عاجل, the four hard stops.

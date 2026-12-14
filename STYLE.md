@@ -1187,7 +1187,7 @@ refusals; a long shot no trim could fix is a warning. A shot checked by eye can 
   VI, storybook), retro and on this day, editions, tribute, the T0 breaking card.
 - The chip matches the kind of piece, whatever template builds it: review roundups and reviews carry «التقييمات», never
   «تقرير», on the chip, the opening card and the caption's first word.
-- Interview pieces carry the chip «حوار»; the opening card reads «مقابلة».
+- Interview pieces carry the chip «حوار»; the opening card reads «مقابلة». A story that only names a person takes «حوار» only when the person spoke to an outlet or in an interview («لموقع»، «في مقابلة»); a statement in a post or press release stays «تقرير» or «رسمي» (14 Dec 2026).
 
 ## Blurred backdrop behind the window (Mohammad, 3 Dec 2026)
 
