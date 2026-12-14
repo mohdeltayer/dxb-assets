@@ -207,3 +207,16 @@ class LineHook(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+def test_mechanical_fix_never_applied_twice(tmp_path):
+    import json as _j
+    import copyedit as CE
+    jp, sp = tmp_path / 'j.json', tmp_path / 's.json'
+    jp.write_text(_j.dumps({'a': 'تصدر الإضافة'}, ensure_ascii=False))
+    sp.write_text(_j.dumps({'x': 'تصدر الإضافة', 'y': 'وستصدر الإضافة'}, ensure_ascii=False))
+    for _ in range(3):
+        CE._apply_fix(str(jp), str(sp), 'x', 'تصدر الإضافة', 'ستصدر الإضافة')
+    s = _j.loads(sp.read_text())
+    assert s == {'x': 'ستصدر الإضافة', 'y': 'وستصدر الإضافة'}
+    assert _j.loads(jp.read_text()) == {'a': 'ستصدر الإضافة'}

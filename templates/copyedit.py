@@ -449,8 +449,11 @@ def _apply_fix(job_p, st_p, field, old, new):
         raw = open(p).read()
         d = json.loads(raw)
         s = json.dumps(d, ensure_ascii=False)
-        if s.count(json.dumps(old, ensure_ascii=False)[1:-1]) >= 1:
-            s2 = s.replace(json.dumps(old, ensure_ascii=False)[1:-1], json.dumps(new, ensure_ascii=False)[1:-1])
+        o, n = json.dumps(old, ensure_ascii=False)[1:-1], json.dumps(new, ensure_ascii=False)[1:-1]
+        if s.count(o) >= 1:
+            # never apply a fix inside words that already carry it: «تصدر» -> «ستصدر» must leave «ستصدر» alone,
+            # or the same fix on three captions writes «سسستصدر» (Forza, 14 Dec 2026)
+            s2 = n.join(part.replace(o, n) for part in s.split(n)) if o in n else s.replace(o, n)
             if s2 != s:
                 json.dump(json.loads(s2), open(p, 'w'), ensure_ascii=False, indent=1)
                 done = True
