@@ -95,14 +95,50 @@
    },
    "texts_sha": "a2cb4ba6467721d3",
    "note": "model review not run: no ANTHROPIC_API_KEY on the server; the mechanical house pass only (Latin-first lines, digits, dashes, hashtags)"
-  }
+  },
+  "deadline": "2026-12-15T18:09:16Z",
+  "stations": {
+   "date": {
+    "result": "pass",
+    "at": "2026-12-14T18:09:16Z",
+    "what": "deadline 15 Dec 18:09Z (an update with no time: 24 h from the door, 24 h 00 min left), Big"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "pass",
+    "at": "2026-12-14T18:09:16Z",
+    "what": "deadline 15 Dec 18:09Z (an update with no time: 24 h from the door, 24 h 00 min left), Big",
+    "station": "date"
+   }
+  ]
  },
  "job": null,
- "done": {},
- "inflight": {},
+ "done": {
+  "date": {
+   "result": "fallback",
+   "note": "moved to quick: 0.2 h left of the 24 from the first report 2026-12-13T18:19:00Z",
+   "at": "2026-12-14T18:09:16Z",
+   "secs": 0.0
+  },
+  "duplicate": {
+   "result": "pass",
+   "note": "publer gate (build, server: repository logs and snapshot, 17 posts): 2026-12-14-simpsons-hit-and-run-remaster-gameplay-april-19-activision: no scheduled or recent post of this story, game and topic",
+   "at": "2026-12-14T18:09:17Z",
+   "secs": 0.06
+  }
+ },
+ "inflight": {
+  "template": {
+   "token": "2026-12-14T18:09:32Z",
+   "since": "2026-12-14T18:09:32Z"
+  }
+ },
  "work": {},
  "stopped": null,
  "finished_at": null,
  "big": true,
- "first_report_at": "2026-12-13T18:19:00Z"
+ "first_report_at": "2026-12-13T18:19:00Z",
+ "deadline": "2026-12-15T18:09:16Z",
+ "age_lane": "quick"
 }
