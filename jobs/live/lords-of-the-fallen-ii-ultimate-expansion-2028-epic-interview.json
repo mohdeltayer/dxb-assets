@@ -13,7 +13,7 @@
  "footage": [
   {
    "file": "lords-of-the-fallen-ii-ultimate-expansion-2028-epic-interview-keyart.jpg",
-   "url": "https://store.fastly.steamstatic.com/public/shared/images/responsive/steam_share_image.jpg",
+   "url": "https://store.akamai.steamstatic.com/public/shared/images/responsive/steam_share_image.jpg",
    "kind": "keyart",
    "subject": true
   }
@@ -128,7 +128,7 @@
    5,
    [
     [
-     "للعبة Lords of the Fallen II\nستصدر في 2028، وإنها ستكون ضمن",
+     "للعبة Lords of the Fallen II\nستصدر في 2028، وإنها ستكون",
      {
       "size": 54
      }
@@ -140,7 +140,7 @@
    8,
    [
     [
-     "النسخة Ultimate، وستضيف منطقة\nجديدة وزعماء وأعداء ومهمات ومعدات",
+     "ضمن النسخة Ultimate، وستضيف منطقة\nجديدة وزعماء وأعداء ومهمات ومعدات",
      {
       "size": 54
      }
@@ -188,9 +188,9 @@
   [
    0,
    14,
-   "المصدر: مقابلة CI Games على متجر Epic · اللقطات: CI Games",
+   "المصدر: مقابلة CI Games على متجر Epic،\nولقطات من CI Games",
    {
-    "size": 34,
+    "size": 40,
     "band": true
    }
   ]
@@ -238,7 +238,7 @@
   "one spoken paragraph, lines cut from it in order": "yes: slip.beats() keeps every word in order; the text check confirms it",
   "names match names-ar": "yes: slip.name_flags() run; flags listed on the result for the editor",
   "release verbs and house rules": "yes: slip.problems() (Arabic first, no em dash, Western digits, hashtags only on Instagram)",
-  "footage first, official": "yes: https://store.fastly.steamstatic.com/public/shared/images/responsive/steam_share_image.jpg from the resolver, decode clean",
+  "footage first, official": "yes: https://store.akamai.steamstatic.com/public/shared/images/responsive/steam_share_image.jpg from the resolver, decode clean",
   "credit on every clip": "yes: one credit over every shot",
   "sound": "yes: trailer sound from the first shot, split per shot on the server",
   "picture matches the lines": "n/a: shots are picked by the server; the editor reviews the look frames at the ticket"
@@ -269,58 +269,16 @@
  "stations": {
   "text_fit": {
    "result": "pass",
-   "at": "2026-12-14T12:12:55Z",
+   "at": "2026-12-14T12:21:58Z",
    "what": "cover hook: no form fits two lines by the estimate; the cover's own font check decides"
-  },
-  "assets": {
-   "result": "fixed",
-   "at": "2026-12-14T12:12:56Z",
-   "what": "same-artwork check failed: ModuleNotFoundError: No module named 'cv2'"
-  },
-  "sound": {
-   "result": "pass",
-   "at": "2026-12-14T12:12:56Z"
   }
  },
  "stations_log": [
   {
    "result": "pass",
-   "at": "2026-12-14T12:12:31Z",
+   "at": "2026-12-14T12:21:58Z",
    "what": "cover hook: no form fits two lines by the estimate; the cover's own font check decides",
    "station": "text_fit"
-  },
-  {
-   "result": "fixed",
-   "at": "2026-12-14T12:12:56Z",
-   "what": "same-artwork check failed: ModuleNotFoundError: No module named 'cv2'",
-   "station": "assets"
-  },
-  {
-   "result": "pass",
-   "at": "2026-12-14T12:12:55Z",
-   "what": "cover hook: no form fits two lines by the estimate; the cover's own font check decides",
-   "station": "text_fit"
-  },
-  {
-   "result": "pass",
-   "at": "2026-12-14T12:12:56Z",
-   "station": "sound"
-  }
- ],
- "max_zoom": 2.0,
- "line": {
-  "hash": "b16fa2293c42f354",
-  "done": [
-   "assets",
-   "sound",
-   "text_fit"
-  ],
-  "at": "2026-12-14T12:12:56Z"
- },
- "sound_station": [
-  {
-   "result": "pass",
-   "what": ""
   }
  ]
 }
