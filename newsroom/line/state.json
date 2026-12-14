@@ -52,13 +52,16 @@
   "last": {}
  },
  "template": {
-  "state": "working",
-  "story": "سيتأخر تحديث Eclipse\nفي World of Warcraft",
-  "since": "2026-12-14T21:11:42Z",
-  "queue": [
-   "2026-12-14-wow-eclipse-12-2-delayed-mid-february-blizzard"
-  ],
-  "last": {}
+  "state": "idle",
+  "story": "",
+  "since": null,
+  "queue": [],
+  "last": {
+   "story": "سيتأخر تحديث Eclipse\nفي World of Warcraft",
+   "result": "pass",
+   "note": "story file and job built (slip.yml, 14 s)",
+   "at": "2026-12-14T21:12:02Z"
+  }
  },
  "brief": {
   "state": "idle",
@@ -72,14 +75,24 @@
   "story": "",
   "since": null,
   "queue": [],
-  "last": {}
+  "last": {
+   "story": "سيتأخر تحديث Eclipse\nفي World of Warcraft",
+   "result": "fixed",
+   "note": "same-artwork check failed: ModuleNotFoundError: No module named 'cv2'",
+   "at": "2026-12-14T21:12:02Z"
+  }
  },
  "text_fit": {
   "state": "idle",
   "story": "",
   "since": null,
   "queue": [],
-  "last": {}
+  "last": {
+   "story": "سيتأخر تحديث Eclipse\nفي World of Warcraft",
+   "result": "pass",
+   "note": "",
+   "at": "2026-12-14T21:12:02Z"
+  }
  },
  "picture": {
   "state": "idle",
@@ -93,11 +106,16 @@
   "story": "",
   "since": null,
   "queue": [],
-  "last": {}
+  "last": {
+   "story": "سيتأخر تحديث Eclipse\nفي World of Warcraft",
+   "result": "pass",
+   "note": "",
+   "at": "2026-12-14T21:12:02Z"
+  }
  },
  "build": {
-  "state": "idle",
-  "story": "",
+  "state": "waiting",
+  "story": "سيتأخر تحديث Eclipse\nفي World of Warcraft",
   "since": null,
   "queue": [],
   "last": {}
@@ -112,7 +130,7 @@
  "schedule": {
   "state": "working",
   "story": "استوديو nWay يغلق أبوابه\nبعد Power Rangers",
-  "since": "2026-12-14T21:11:40Z",
+  "since": "2026-12-14T21:12:42Z",
   "queue": [
    "2026-12-14-nway-studio-shutting-down-power-rangers-ign"
   ],
