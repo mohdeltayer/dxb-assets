@@ -8,7 +8,7 @@
  "skin_why": "genre fighting: its kit is not built yet (skins.KITS scifi, fantasy)",
  "built_by": "server-slip",
  "render_lane": "server",
- "out": "cards/2026-12/nway-studio-shutting-down-power-rangers-ign-reel-v1.mp4",
+ "out": "cards/2026-12/nway-studio-shutting-down-power-rangers-ign-reel-v2.mp4",
  "split_fallback": "ladder",
  "footage": [
   {
@@ -175,7 +175,7 @@
    3,
    [
     [
-     "سيغلق استوديو nWay،\nمطوّر لعبة Power Rangers: Battle",
+     "سيغلق استوديو nWay أبوابه،\nبحسب موقع IGN",
      {
       "size": 54
      }
@@ -187,7 +187,7 @@
    5,
    [
     [
-     "لعبة for the Grid،\nأبوابه، بحسب موقع IGN",
+     "وهو مطوّر لعبة Power Rangers القتالية",
      {
       "size": 54
      }
@@ -199,7 +199,7 @@
    9,
    [
     [
-     "وأكد رئيس الاستوديو ستيف كوروكي\nالخبر في منشور على LinkedIn،",
+     "وأكد رئيس الاستوديو ستيف كوروكي\nالخبر في منشور على LinkedIn",
      {
       "size": 54
      }
@@ -230,9 +230,9 @@
    }
   ]
  ],
- "spoken": "سيغلق استوديو nWay، مطوّر لعبة Power Rangers: Battle for the Grid، أبوابه، بحسب موقع IGN. وأكد رئيس الاستوديو ستيف كوروكي الخبر في منشور على LinkedIn، بعد أن أُعلن سحب اللعبة من المتاجر وإغلاق خوادمها هذا الشهر.",
- "headline": "استوديو nWay يغلق أبوابه\nبعد Power Rangers",
- "label": "حوار",
+ "spoken": "سيغلق استوديو nWay أبوابه، بحسب موقع IGN، وهو مطوّر لعبة Power Rangers القتالية. وأكد رئيس الاستوديو ستيف كوروكي الخبر في منشور على LinkedIn، بعد أن أُعلن سحب اللعبة من المتاجر وإغلاق خوادمها هذا الشهر.",
+ "headline": "سيغلق استوديو nWay\nمطوّر Power Rangers",
+ "label": "تقرير",
  "game": "Power Rangers: Battle for the Grid",
  "game_short": "Power Rangers",
  "game_key": "power rangers battle for the grid",
@@ -386,5 +386,10 @@
   "latest_release": "2019-09-24",
   "actions": [],
   "secs": 0.5
+ },
+ "version": 2,
+ "rerender": {
+  "reason": "chip and lines",
+  "note": "v1 chip read حوار on a closure report (تقرير); the game name was split across two lines («Battle / لعبة for the Grid»): unreadable text. Second and last render."
  }
 }
