@@ -162,19 +162,26 @@
    "note": "rendered injustice-3-roger-craig-smith-batman-saudigamer-reel-v1.mp4, qc pass",
    "at": "2026-12-12T14:29:58Z",
    "secs": 2618.85
-  }
- },
- "inflight": {
+  },
   "schedule": {
-   "token": "2026-12-12T14:30:14Z",
-   "since": "2026-12-12T14:30:14Z"
+   "result": "fallback",
+   "note": "not scheduled (p1, 14 Dec 03:11Z, recorded on the line 13:00Z): wrong-fact risk, 13-14 Dec reports place Roger Craig Smith as Batman in the next Arkham game, not Injustice 3, no WB Games primary; cover was the Injustice 2 poster; first repo",
+   "at": "2026-12-14T12:45:05Z",
+   "secs": 0.0
   }
  },
+ "inflight": {},
  "work": {},
- "stopped": null,
+ "stopped": {
+  "station": "schedule",
+  "reason": "unverified",
+  "note": "not scheduled (p1, 14 Dec 03:11Z, recorded on the line 13:00Z): wrong-fact risk, 13-14 Dec reports place Roger Craig Smith as Batman in the next Arkham game, not Injustice 3, no WB Games primary; cover was the Injustice 2 poster; first repo",
+  "at": "2026-12-14T12:45:05Z"
+ },
  "finished_at": null,
  "big": true,
  "first_report_at": "2026-12-12T11:47:00Z",
  "deadline": "2026-12-13T13:44:41Z",
- "out": "cards/2026-12/injustice-3-roger-craig-smith-batman-saudigamer-reel-v1.mp4"
+ "out": "cards/2026-12/injustice-3-roger-craig-smith-batman-saudigamer-reel-v1.mp4",
+ "outcome": "stopped: unverified (wrong-fact risk, hard stop)"
 }
