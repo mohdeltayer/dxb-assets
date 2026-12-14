@@ -217,9 +217,16 @@
  },
  "stations": {
   "text_fit": {
-   "result": "fixed",
-   "at": "2026-12-14T13:12:16Z",
-   "what": "lines 1-5: re-broken at whole clauses; lines 1-5: reading time: two whole clauses share one line"
+   "result": "pass",
+   "at": "2026-12-14T13:12:44Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-14T13:12:45Z"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-14T13:12:45Z"
   }
  },
  "stations_log": [
@@ -228,6 +235,37 @@
    "at": "2026-12-14T13:12:16Z",
    "what": "lines 1-5: re-broken at whole clauses; lines 1-5: reading time: two whole clauses share one line",
    "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-14T13:12:45Z",
+   "station": "assets"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-14T13:12:44Z",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-14T13:12:45Z",
+   "station": "sound"
+  }
+ ],
+ "max_zoom": 2.0,
+ "line": {
+  "hash": "61027cd5dd0e7ebd",
+  "done": [
+   "assets",
+   "sound",
+   "text_fit"
+  ],
+  "at": "2026-12-14T13:12:45Z"
+ },
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
   }
  ]
 }

@@ -57,12 +57,21 @@
  "stations": {
   "text_fit": {
    "result": "pass",
-   "at": "2026-12-14T13:12:22Z"
+   "at": "2026-12-14T13:12:44Z"
   },
   "date": {
    "result": "pass",
    "at": "2026-12-14T13:11:46Z",
    "what": "deadline 15 Dec 13:11Z (an update with no time: 24 h from the door, 24 h 00 min left), Big"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-14T13:12:45Z"
+  },
+  "sound": {
+   "result": "fixed",
+   "at": "2026-12-14T13:12:45Z",
+   "what": "numbers Reel: our bed, the trailer track path-of-exile-2-1-0-launches-dec-11-free-grinding-gear-games-path-of-exile-2-a-return-to-oriath-act-5-6-trailer.mp4 ignored"
   }
  },
  "stations_log": [
@@ -76,6 +85,22 @@
    "at": "2026-12-14T13:11:46Z",
    "what": "deadline 15 Dec 13:11Z (an update with no time: 24 h from the door, 24 h 00 min left), Big",
    "station": "date"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-14T13:12:44Z",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-14T13:12:45Z",
+   "station": "assets"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-14T13:12:45Z",
+   "what": "numbers Reel: our bed, the trailer track path-of-exile-2-1-0-launches-dec-11-free-grinding-gear-games-path-of-exile-2-a-return-to-oriath-act-5-6-trailer.mp4 ignored",
+   "station": "sound"
   }
  ],
  "first_report_at": "2026-12-14T03:14:00Z",
