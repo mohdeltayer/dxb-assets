@@ -294,11 +294,11 @@
  "stations": {
   "text_fit": {
    "result": "pass",
-   "at": "2026-12-14T23:14:04Z"
+   "at": "2026-12-14T23:20:01Z"
   },
   "assets": {
    "result": "fallback",
-   "at": "2026-12-14T23:14:05Z",
+   "at": "2026-12-14T23:20:01Z",
    "what": "no official picture of Disc to Digital (trailer, primary page, Steam): the story goes out as a quick post and the Reel waits (B5)"
   },
   "sound": {
@@ -327,6 +327,17 @@
    "result": "pass",
    "at": "2026-12-14T23:14:05Z",
    "station": "sound"
+  },
+  {
+   "result": "fallback",
+   "at": "2026-12-14T23:20:01Z",
+   "what": "no official picture of Disc to Digital (trailer, primary page, Steam): the story goes out as a quick post and the Reel waits (B5)",
+   "station": "assets"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-14T23:20:01Z",
+   "station": "text_fit"
   }
  ],
  "quick_only": true,
@@ -339,7 +350,7 @@
    "sound",
    "text_fit"
   ],
-  "at": "2026-12-14T23:14:05Z"
+  "at": "2026-12-14T23:20:01Z"
  },
  "sound_station": [
   {
