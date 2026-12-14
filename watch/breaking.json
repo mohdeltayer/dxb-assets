@@ -1,10 +1,40 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-14T21:52:06Z",
- "seq": 1731,
+ "generated_at": "2026-12-14T22:00:12Z",
+ "seq": 1732,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 44331,
+   "source": "Xbox Wire",
+   "source_kind": "official",
+   "title": "Judas – A Fresh Look at Ken Levine’s Next Game Coming to XBOX in 2027",
+   "url": "https://news.xbox.com/en-us/2026/12/14/judas-fresh-look-ken-levine-next-game/",
+   "published": "2026-12-14T22:00Z",
+   "first_seen": "2026-12-14T22:00:05Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/gameplay_deputy_ally-e9272af819b45b0ae8bf.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/gameplay_hope_ambush_v2-81e3ddbd8382894aa060.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/tom_hope_bribe-d6252a0fc836c5229c13.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://store-images.s-microsoft.com/image/apps.62078.14473603253217009.d93eadeb-b85c-4ca0-856a-7f4ca11df9e6.35ca1a31-18ff-4049-9372-f2f21605836b?w=400&h=600"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1732
+  }
+ ],
  "recent": [
   {
    "id": 44292,
@@ -463,7 +493,7 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-14T21:50:14Z",
+  "last_poll_at": "2026-12-14T22:00:05Z",
   "sources_enabled": 112,
   "sources_ok": 112,
   "sources_failing": 0,
