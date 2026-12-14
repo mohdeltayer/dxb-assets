@@ -43,3 +43,29 @@ def test_grid_cut():
 
 def test_switch_default_off():
     assert CF.one_frame() is False
+
+
+def test_option_c_two_places(monkeypatch):
+    """Option C (advisor ruling, 14 Dec 2026): our text at the top by default; a face in the top third takes the one
+    fixed lower place; never a free position."""
+    import coverframe as CF
+    calls = []
+
+    def fake(path, win, mask, rect, boxes):
+        calls.append(rect)
+        hm = 0.25 if path == 'high' else 0.55
+        return {'ok': True, 'why': [], 'character': True, 'subject': 'face', 'score': 1.0, 'box': None, 'head_mid': hm}
+    monkeypatch.setattr(CF, 'judge', fake)
+    layers = {'top': ('t.png', None, (0.1, 0.13, 0.9, 0.27)), 'low': ('l.png', None, (0.1, 0.40, 0.9, 0.54))}
+    v = CF.judge2('high', (0, 0, 1, 1), layers, [])
+    assert v['pos'] == 'low' and calls[-1] == layers['low'][2]
+    v = CF.judge2('mid', (0, 0, 1, 1), layers, [])
+    assert v['pos'] == 'top' and calls[-1] == layers['top'][2]
+    v = CF.judge2('high', (0, 0, 1, 1), {'top': layers['top']}, [])   # no low place: the top one, never free
+    assert v['pos'] == 'top'
+
+
+def test_eyes_rule_withdrawn():
+    import inspect
+    import coverframe as CF
+    assert 'eyes in the top 40%' not in inspect.getsource(CF.judge)

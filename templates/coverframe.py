@@ -35,6 +35,10 @@ STYLE, VEHICLE = [False], [False]   # set per job by build(): stylised art, a ra
 STEPS = 9                   # window positions tried across a candidate
 FRAMES_PER_FILE = 20        # trailer moments per footage file (three files at most)
 REEL_FRAMES = 8             # moments of the Reel's own finished file
+LOW_TOP = 0.40              # option C (advisor ruling, 14 Dec 2026): the one fixed lower place for our text, its top at
+#                             40% of the height, used only when the character's face sits in the top third; same size
+FACE_TOP_THIRD = 1 / 3      # the whole head's centre above this line: the face is in the top third
+LOW_MAX = 0.62              # the low text block ends above this line (inside the 3:4 grid crop)
 
 
 def one_frame():
@@ -228,8 +232,8 @@ def judge(path, win, mask, text_rect, boxes):
     import framepick as FP
     v = FP.judge(path, win, mask, sides='lr' if win[1] == 0.0 else 'tb', text=False, strict=True, cover=True)
     why = [w for w in v['why'] if not w.startswith('text cut by the edge')]   # lettering is judged below, both crops
-    if v.get('subject') in ('face', 'figure') and v.get('box'):
-        b = _rel(v['box'], win)
+    if v.get('subject') == 'figure' and v.get('box') and text_rect[1] < 0.3:
+        b = _rel(v['box'], win)                 # a figure without a face: kept out of the top text's third
         if (b[1] + b[3]) / 2 < TOP_CALM:
             why.append('the character sits in our text\'s third')
     why += letter_problems(boxes, win, text_rect)
@@ -238,8 +242,8 @@ def judge(path, win, mask, text_rect, boxes):
         b = _rel(v['box'], win)                     # height again above for forehead and hair, a fifth each side
         hh, hw = b[3] - b[1], b[2] - b[0]          # (advisor, 14 Dec 2026: our headline sat on Hitman's head)
         head = (b[0] - 0.2 * hw, b[1] - 0.5 * hh, b[2] + 0.2 * hw, b[3])
-        if b[1] + 0.4 * hh < 0.40:              # the eyes sit in the lower 60% of the frame (advisor, 14 Dec 2026)
-            why.append('eyes in the top 40%')
+        # "eyes in the lower 60%" (pass 9) withdrawn by the advisor's ruling of 14 Dec 2026 (option C): it cannot be
+        # met at 2.15x. A face in the top third takes our text at the one fixed lower place instead (pick, LOW_TOP).
         if not (head[2] < text_rect[0] or head[0] > text_rect[2] or head[3] < text_rect[1] or head[1] > text_rect[3]):
             why.append('face under our text')
     char = False
@@ -260,7 +264,17 @@ def judge(path, win, mask, text_rect, boxes):
     if not char and not any(w.startswith(('no character', 'face too small', 'figure too small')) for w in why):
         why.append('no character in focus (a face toward us, or a whole figure in stylised art)')
     return {'ok': not why, 'why': why, 'character': char, 'subject': v.get('subject'),
-            'score': v['score'] - 1.5 * len(why) + (1.0 if char else 0.0), 'box': v.get('box')}
+            'score': v['score'] - 1.5 * len(why) + (1.0 if char else 0.0), 'box': v.get('box'),
+            'head_mid': head_mid(v, win)}
+
+
+def head_mid(v, win):
+    """The whole head's vertical centre in the window (0..1), or None without a face."""
+    if v.get('subject') != 'face' or not v.get('box'):
+        return None
+    b = _rel(v['box'], win)
+    hh = b[3] - b[1]
+    return ((b[1] - 0.5 * hh) + b[3]) / 2
 
 
 OFFICIAL_ART = ('story image', 'event art', 'person photo', 'key art', 'official still')
@@ -282,7 +296,21 @@ def fallback_rank(c):
             not (soft or empty), not has('face cut', 'figure cut'), official, -len(why), c['verdict']['score'])
 
 
-def pick(cands, mask, text_rect, cap, deadline):
+def judge2(path, win, layers, boxes):
+    """Option C (advisor ruling, 14 Dec 2026): our text at the top by default; when the character's face is in the
+    top third, at the one fixed lower place under it, same size. Two places only, never free; never on a face."""
+    top, low = layers['top'], layers.get('low')
+    v = judge(path, win, top[1], top[2], boxes)
+    v['pos'] = 'top'
+    hm = v.get('head_mid')
+    if low and hm is not None and hm < FACE_TOP_THIRD:
+        v2 = judge(path, win, low[1], low[2], boxes)
+        v2['pos'] = 'low'
+        return v2
+    return v
+
+
+def pick(cands, layers, cap, deadline):
     """(a) the first candidate where a character passes, (d) else the best one, full screen. Returns (choice, tried)
     with choice = dict(kind, path, note, win, zoom, verdict) or None when no candidate can fill the frame."""
     import time
@@ -309,7 +337,7 @@ def pick(cands, mask, text_rect, cap, deadline):
                                                     for w_ in top[1]['why'])):
                 break
             for w, kz in group:
-                v = judge(path, w, mask, text_rect, boxes)
+                v = judge2(path, w, layers, boxes)
                 clean = v['character'] and not any(w_.startswith(('face under', 'eyes in', 'face cut', 'the character'))
                                                     for w_ in v['why'])
                 key = (v['ok'] and v['character'], clean, v['ok'], v['character'], v['score'] - 0.3 * (kz - k))
@@ -433,14 +461,12 @@ def fit_hook(job):
     return None
 
 
-def text_layer(job, tmp):
-    """Our chip and hook at their fixed place (opener.card_png, no shift); (png, mask, text_rect in 0..1)."""
+def _layer(job, opt, path, shift=0):
     import numpy as np
     from PIL import Image
     import framepick as FP
     import opener as OP
-    opt = job['opener'] if isinstance(job.get('opener'), dict) else {}
-    png, _ = OP.card_png(job, opt, os.path.join(tmp, 'card.png'))
+    png, _ = OP.card_png(job, opt, path, shift=shift)
     mask = FP.mask_from(png)
     a = np.asarray(Image.open(png).split()[3]) > 40
     ys, xs = np.where(a)
@@ -449,9 +475,28 @@ def text_layer(job, tmp):
     return png, mask, rect
 
 
+def text_layers(job, tmp):
+    """Our chip and hook at their two fixed places (option C): {"top": (png, mask, rect), "low": (...)}; the low place
+    is the top one moved down so its block starts at LOW_TOP, same size. "low" is left out when it would not fit
+    inside the grid crop."""
+    import reel
+    opt = job['opener'] if isinstance(job.get('opener'), dict) else {}
+    top = _layer(job, opt, os.path.join(tmp, 'card.png'))
+    out = {'top': top}
+    shift = int(round((LOW_TOP - top[2][1]) * reel.H))
+    if shift > 0 and top[2][3] + shift / reel.H <= LOW_MAX:
+        out['low'] = _layer(job, opt, os.path.join(tmp, 'card-low.png'), shift=shift)
+    return out
+
+
+def text_layer(job, tmp):
+    """The top place only (png, mask, text_rect in 0..1): kept for callers of the single place."""
+    return text_layers(job, tmp)['top']
+
+
 # ---- station 4: final file ---------------------------------------------------------------------------------------
 
-def final_problems(still, picture, text_rect, png):
+def final_problems(still, picture, text_rect, png, pos='top'):
     """The finished first frame read at 9:16 and at the 3:4 grid crop: full screen (no flat band at any edge), a
     character, our text in its fixed place, no cut letter, no text on a logo."""
     import numpy as np
@@ -477,8 +522,10 @@ def final_problems(still, picture, text_rect, png):
     al = np.asarray(Image.open(png).split()[3]) > 40
     ys = np.where(al.any(axis=1))[0]
     g0 = reel.GRID_TOP
-    if len(ys) and (ys.min() < g0 or ys.max() > reel.H * 0.5):
-        out.append('our text outside its place (inside the grid crop, upper half)')
+    lim = reel.H * (LOW_MAX + 0.005 if pos == 'low' else 0.5)
+    if len(ys) and (ys.min() < g0 or ys.max() > lim):
+        out.append('our text outside its place (inside the grid crop, ' +
+                   ('the fixed lower place)' if pos == 'low' else 'upper half)'))
     return sorted(set(out))
 
 
@@ -501,10 +548,12 @@ def build(job, upath, video=None, proof=None, budget=480):
             STYLE[0] = False
         VEHICLE[0] = any(g in str(job.get('genre') or '').lower() for g in ('racing', 'driving', 'motorsport'))
         short = fit_hook(job)
-        png, mask, rect = text_layer(job, tmp)
+        layers = text_layers(job, tmp)
         rec['stations']['text_fit'] = {'result': 'fixed' if short else 'pass',
                                        'what': (f'hook shortened to «{short}»; ' if short else '') +
-                                               'chip top right, hook under it, fixed place and size'}
+                                               'chip top right, hook under it, fixed size; two places (top, or under a '
+                                               'face in the top third)' + ('' if 'low' in layers else
+                                                                            '; the lower place does not fit: top only')}
         cands = candidates(job, upath, tmp)
         kinds = {}
         for k, _, _ in cands:
@@ -519,12 +568,14 @@ def build(job, upath, video=None, proof=None, budget=480):
         order = list(cands)
         tries, choice, final = 0, None, []
         while order and tries < 3:
-            choice, tried = pick(order, mask, rect, cap, deadline)
+            choice, tried = pick(order, layers, cap, deadline)
             rec.setdefault('tried', []).extend(tried)
             if not choice:
                 break
             pic = place(choice, os.path.join(tmp, f'pic{tries}.png'))
-            final = final_problems(None, pic, rect, png)
+            pos = choice['verdict'].get('pos', 'top')
+            png, mask, rect = layers[pos]
+            final = final_problems(None, pic, rect, png, pos)
             if not final:
                 break
             rec.setdefault('final_retries', []).append({'candidate': choice['kind'], 'why': final})
@@ -533,8 +584,10 @@ def build(job, upath, video=None, proof=None, budget=480):
         if not choice:
             return None
         v = choice['verdict']
+        pos = v.get('pos', 'top')
+        png, mask, rect = layers[pos]
         pic = place(choice, os.path.join(tmp, 'picture.png'))
-        final = final_problems(None, pic, rect, png)
+        final = final_problems(None, pic, rect, png, pos)
         try:                                    # (4) the finished frame's hook is a complete phrase naming the game
             _, ht = OP.cover_hook(job)
             if len(str(ht).split()) < 2:
@@ -553,7 +606,7 @@ def build(job, upath, video=None, proof=None, budget=480):
         base.alpha_composite(Image.open(png).convert('RGBA').resize(base.size))
         base.convert('RGB').save(still)
         rec.update({'kind': choice['kind'], 'note': choice['note'], 'zoom': choice['zoom'], 'subject': v['subject'],
-                    'why': v['why']})
+                    'why': v['why'], 'text_place': pos})
         job['cover_source'] = f"one frame: {choice['kind']}"
         job['cover_rung'] = f"one frame: {choice['kind']}"
         job['cover_art'] = choice['note'] or os.path.basename(choice['path'])
