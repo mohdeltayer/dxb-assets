@@ -100,64 +100,35 @@
   "stations": {
    "date": {
     "result": "fixed",
-    "at": "2026-12-14T12:12:00Z",
-    "what": "only a relay's or a read time before it (14 Dec 11:25Z): 6 h before it, within its day; first report 14 Dec 05:25Z (was 14 Dec 11:25Z: a relay's time); deadline 15 Dec 05:25Z (24 h from the first report, 17 h 12 min left)"
+    "at": "2026-12-14T12:21:17Z",
+    "what": "only a relay's or a read time before it (14 Dec 11:25Z): 6 h before it, within its day; first report 14 Dec 05:25Z (was 14 Dec 11:25Z: a relay's time); deadline 15 Dec 05:25Z (24 h from the first report, 17 h 03 min left)"
    }
   },
   "stations_log": [
    {
     "result": "fixed",
-    "at": "2026-12-14T12:12:00Z",
-    "what": "only a relay's or a read time before it (14 Dec 11:25Z): 6 h before it, within its day; first report 14 Dec 05:25Z (was 14 Dec 11:25Z: a relay's time); deadline 15 Dec 05:25Z (24 h from the first report, 17 h 12 min left)",
+    "at": "2026-12-14T12:21:17Z",
+    "what": "only a relay's or a read time before it (14 Dec 11:25Z): 6 h before it, within its day; first report 14 Dec 05:25Z (was 14 Dec 11:25Z: a relay's time); deadline 15 Dec 05:25Z (24 h from the first report, 17 h 03 min left)",
     "station": "date"
    }
   ]
  },
- "job": "jobs/live/lords-of-the-fallen-ii-ultimate-expansion-2028-epic-interview.json",
+ "job": null,
  "done": {
   "date": {
    "result": "fixed",
-   "note": "only a relay's or a read time before it (14 Dec 11:25Z): 6 h before it, within its day; first report 14 Dec 05:25Z (was 14 Dec 11:25Z: a relay's time); deadline 15 Dec 05:25Z (24 h from the first report, 17 h 12 min left)",
-   "at": "2026-12-14T12:12:00Z",
-   "secs": 0.0
+   "note": "only a relay's or a read time before it (14 Dec 11:25Z): 6 h before it, within its day; first report 14 Dec 05:25Z (was 14 Dec 11:25Z: a relay's time); deadline 15 Dec 05:25Z (24 h from the first report, 17 h 03 min left)",
+   "at": "2026-12-14T12:21:17Z",
+   "secs": 0.03
   },
   "duplicate": {
    "result": "pass",
    "note": "publer gate (build, server: repository logs and snapshot, 16 posts): 2026-12-14-lords-of-the-fallen-ii-ultimate-expansion-2028-epic-interview: no scheduled or recent post of this story, game and topic",
-   "at": "2026-12-14T12:12:00Z",
-   "secs": 0.06
-  },
-  "template": {
-   "result": "pass",
-   "note": "story file and job built (slip.yml, 11 s)",
-   "at": "2026-12-14T12:12:55Z",
-   "secs": 40.75
-  },
-  "text_fit": {
-   "result": "pass",
-   "note": "cover hook: no form fits two lines by the estimate; the cover's own font check decides",
-   "at": "2026-12-14T12:12:55Z",
-   "secs": 0.12
-  },
-  "assets": {
-   "result": "fixed",
-   "note": "same-artwork check failed: ModuleNotFoundError: No module named 'cv2'",
-   "at": "2026-12-14T12:12:56Z",
-   "secs": 0.55
-  },
-  "sound": {
-   "result": "pass",
-   "note": "",
-   "at": "2026-12-14T12:12:56Z",
-   "secs": 0.0
+   "at": "2026-12-14T12:21:17Z",
+   "secs": 0.13
   }
  },
- "inflight": {
-  "build": {
-   "token": "2026-12-14T12:13:17Z",
-   "since": "2026-12-14T12:13:17Z"
-  }
- },
+ "inflight": {},
  "work": {},
  "stopped": null,
  "finished_at": null,
