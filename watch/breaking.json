@@ -1,17 +1,20 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-14T04:52:12Z",
- "seq": 1699,
+ "generated_at": "2026-12-14T05:52:06Z",
+ "seq": 1700,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [],
  "recent": [],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-14T04:50:14Z",
+  "last_poll_at": "2026-12-14T05:50:14Z",
   "sources_enabled": 112,
-  "sources_ok": 111,
-  "sources_failing": 0,
-  "failed": []
+  "sources_ok": 98,
+  "sources_failing": 2,
+  "failed": [
+   "Electronic Arts (YouTube) (HTTP 503, 2x)",
+   "Nintendo of America (YouTube) (HTTP 503, 2x)"
+  ]
  }
 }
