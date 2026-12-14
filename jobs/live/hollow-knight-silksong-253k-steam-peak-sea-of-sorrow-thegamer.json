@@ -102,7 +102,11 @@
  "template": "numbers",
  "skin": "fantasy",
  "cut": false,
- "track": "bed",
+ "track": [
+  "silksong-sea-of-sorrow-launch-trailer-team-cherry.mp4",
+  0.0
+ ],
+ "track_from_first_shot": true,
  "angle": {
   "why_now": "TheGamer 14 Dec 10:40Z reports the 253,276 Steam peak of 11 Dec, the game's best since launch, driven by the free Sea of Sorrow DLC.",
   "what_it_means_here": "A year-old single-player indie is back near a quarter-million concurrent players because of a free expansion."
@@ -162,61 +166,14 @@
  "stations": {
   "text_fit": {
    "result": "pass",
-   "at": "2026-12-14T11:12:37Z"
-  },
-  "assets": {
-   "result": "pass",
-   "at": "2026-12-14T11:12:37Z"
-  },
-  "sound": {
-   "result": "fixed",
-   "at": "2026-12-14T11:12:37Z",
-   "what": "F1 numbers Reel: our bed, the trailer track silksong-sea-of-sorrow-launch-trailer-team-cherry.mp4 ignored"
+   "at": "2026-12-14T11:13:05Z"
   }
  },
  "stations_log": [
   {
    "result": "pass",
-   "at": "2026-12-14T11:12:18Z",
+   "at": "2026-12-14T11:13:05Z",
    "station": "text_fit"
-  },
-  {
-   "result": "pass",
-   "at": "2026-12-14T11:12:37Z",
-   "station": "assets"
-  },
-  {
-   "result": "pass",
-   "at": "2026-12-14T11:12:37Z",
-   "station": "text_fit"
-  },
-  {
-   "result": "fixed",
-   "at": "2026-12-14T11:12:37Z",
-   "what": "F1 numbers Reel: our bed, the trailer track silksong-sea-of-sorrow-launch-trailer-team-cherry.mp4 ignored",
-   "station": "sound"
-  }
- ],
- "max_zoom": 2.0,
- "line": {
-  "hash": "0bd2983016283685",
-  "done": [
-   "assets",
-   "sound",
-   "text_fit"
-  ],
-  "at": "2026-12-14T11:12:37Z"
- },
- "track_ignored": [
-  "silksong-sea-of-sorrow-launch-trailer-team-cherry.mp4",
-  0.0
- ],
- "bed_reason": "numbers Reel: our bed, the trailer track ignored (station F1)",
- "sound_station": [
-  {
-   "rule": "F1",
-   "result": "fixed",
-   "what": "numbers Reel: our bed, the trailer track silksong-sea-of-sorrow-launch-trailer-team-cherry.mp4 ignored"
   }
  ]
 }
