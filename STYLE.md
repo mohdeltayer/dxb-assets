@@ -1917,3 +1917,6 @@ dropped. Off: revert the commit (no switch: it only adds rungs above the name).
 
 ## The waiting clock (14 Dec 2026)
 No story waits more than 20 minutes at a station: the server passes it forward, chat-run stations on defaults (Small, the standard template, the plain headline as the hook, the first verified official picture); Facts stays strict. Detail: CLAUDE.md under the same heading.
+
+## "Ready" is not a finished state (14 Dec 2026)
+Every run submits every ready Reel first (`keysless.py ready`); ready over 20 minutes and not in Publer turns Schedule red. Detail: CLAUDE.md under the same heading.

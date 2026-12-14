@@ -167,11 +167,22 @@ def chat_waits(now, root=ROOT):
     return out
 
 
+def ready_waits(now, root=ROOT):
+    """[("schedule", minutes, story id, title)] for Reels whose latest schedule row is "ready" (Mohammad, 14 Dec 2026:
+    "ready" is not a finished state; past the limit the Schedule station turns red)."""
+    try:
+        import keysless as KL
+        rows = KL.ready(root=root, t=now)
+    except Exception:                                   # noqa: BLE001
+        return []
+    return [('schedule', r['minutes'], r['story'] or r['base'], str(r['story'] or r['base'])) for r in rows]
+
+
 def longest(now=None, root=ROOT):
     """{station: {"min", "story"}}: the longest wait at each station now."""
     now = now or dt.datetime.now(UTC)
     best = {}
-    for st, m, sid, title in line_waits(now, root) + chat_waits(now, root):
+    for st, m, sid, title in line_waits(now, root) + chat_waits(now, root) + ready_waits(now, root):
         if st not in best or m > best[st]['min']:
             best[st] = {'min': round(m, 1), 'story': title.replace('\n', ' ')[:90], 'id': sid}
     return best
@@ -220,6 +231,9 @@ def pass_forward(now=None, root=ROOT, log=print, dry=False):
     lim = limit_min(c)
     rows = []
     import keysless as KL
+    for st, m, sid, title in ready_waits(now, root):   # first, every pass: the Reels waiting for a submit
+        log('waitclock: READY %s for %d min: submit it now on Instagram, X and Threads%s' %
+            (sid, m, ' (Schedule is red)' if m > lim else ''))
     for st, m, sid, title in chat_waits(now, root):
         if m <= lim or st in STRICT:
             continue

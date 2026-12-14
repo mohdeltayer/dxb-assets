@@ -84,3 +84,18 @@ def test_inflight_is_not_waiting():
         assert not any(st == 'build' for st, *_ in WC.line_waits(NOW, r))
     finally:
         shutil.rmtree(r)
+
+
+def test_ready_reel_turns_schedule_red():
+    """14 Dec 2026: "ready" is not finished; a Reel ready over 20 min and not in Publer is a Schedule wait."""
+    r = _root()
+    try:
+        t = (NOW - dt.timedelta(minutes=35)).strftime('%Y-%m-%dT%H:%M:%SZ')
+        with open(os.path.join(r, 'newsroom', 'serverpost.jsonl'), 'w') as f:
+            f.write(json.dumps({'at': t, 'story': 's-ready', 'base': 'b', 'out': 'cards/x-reel-v1.mp4', 'state': 'ready'}) + '\n')
+            f.write(json.dumps({'at': t, 'story': 's-done', 'base': 'c', 'out': 'cards/y-reel-v1.mp4', 'state': 'ready'}) + '\n')
+            f.write(json.dumps({'at': t, 'story': 's-done', 'base': 'c', 'out': 'cards/y-reel-v1.mp4', 'state': 'scheduled'}) + '\n')
+        lw = WC.longest(NOW, r)
+        assert lw['schedule']['id'] == 's-ready' and lw['schedule']['min'] >= 35
+    finally:
+        shutil.rmtree(r)

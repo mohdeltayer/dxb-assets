@@ -176,6 +176,36 @@ def backlog(hours=72, root=ROOT, t=None):
     return sorted(rows, key=lambda r: r['render_at'] or '')
 
 
+def ready(root=ROOT, t=None, hours=48):
+    """"Ready" is not a finished state (Mohammad, 14 Dec 2026, after nothing published from 13:46 Dubai while Reels sat
+    ready): every Reel whose latest schedule-ledger row is "ready" (no later scheduled, published, held or duplicate row
+    for the same file), with when it first became ready. Every run and every waiting-clock pass submits these first."""
+    t = t or now()
+    since = iso(t - dt.timedelta(hours=hours))
+    last, first = {}, {}
+    for r in _jsonl(os.path.join(root, 'newsroom', 'serverpost.jsonl')):
+        key = r.get('out') or r.get('base') or r.get('story')
+        if not key or str(r.get('at', '')) < since:
+            continue
+        st = r.get('state')
+        if st == 'ready':
+            if last.get(key, {}).get('state') != 'ready':
+                first[key] = r.get('at')
+        last[key] = r
+    out = []
+    for key, r in last.items():
+        if r.get('state') != 'ready':
+            continue
+        f = first.get(key) or r.get('at')
+        try:
+            age = (t - dt.datetime.fromisoformat(str(f).replace('Z', '+00:00'))).total_seconds() / 60.0
+        except ValueError:
+            age = 0.0
+        out.append({'story': r.get('story'), 'base': r.get('base'), 'out': r.get('out'), 'slot': r.get('slot'),
+                    'ready_since': f, 'minutes': round(age, 1), 'labels': r.get('labels')})
+    return sorted(out, key=lambda x: x['ready_since'] or '')
+
+
 # ------------------------------------------------------------------------------------------------ part 4: judges
 def _subject(ref, root=ROOT):
     if os.path.exists(ref):
@@ -268,6 +298,13 @@ def main(argv):
         print(f'{len(rows)} rendered, not recorded as scheduled')
         if '--json' in argv:
             json.dump(rows, open(argv[argv.index('--json') + 1], 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+        return 0
+    if argv[:1] == ['ready']:
+        rows = ready()
+        for r in rows:
+            print(f"READY {r['minutes']:6.1f} min  {r['story']}  {r['out']}  (slot in the record {r['slot']})")
+        print(f'{len(rows)} ready, waiting for a submit: submit each now (Instagram, X, Threads), then '
+              '`serverpost.py scheduled <story> --slot <ISO>`, or a "held" row in newsroom/serverpost.jsonl with the reason')
         return 0
     if argv[:1] == ['log'] and len(argv) >= 4:
         print(json.dumps(log(argv[1], argv[2], argv[3], argv[4] if len(argv) > 4 else ''), ensure_ascii=False))

@@ -1294,3 +1294,14 @@ as the hook; the first verified official picture. Facts stays strict: never a de
 station board shows each station's longest wait (`longest_wait_min`) and turns red past 20 minutes. Switch:
 ops/cadence.json "line_wait_clock" (on), limit "line_wait_min" (20). Unchanged: the 1 and 7 Dec body layout, official
 pictures only, the four hard stops, nothing dropped.
+
+## "Ready" is not a finished state (Mohammad, 14 Dec 2026)
+Case: nothing published from 13:46 Dubai on 14 Dec while Reels sat "ready, waits for a hand submit"; Publer answered
+(the advisor tested it at 17:50). Every run (hourly, half-hourly) and every waiting-clock pass submits all ready Reels
+before it does anything else: `python3 templates/keysless.py ready` lists every Reel whose latest schedule-ledger row is
+"ready" (newsroom/serverpost.jsonl), with how long it has waited; each goes to Instagram, X and Threads at the next free
+minute under the cadence (then 30 minutes apart), the Publer gate first, then `serverpost.py scheduled`; a Reel that
+cannot go (a hard stop, a dated bank piece, already in Publer) gets a "held" or "scheduled" row with the reason, so it
+leaves the list. A Reel ready for more than 20 minutes and not in Publer turns the Schedule station red on the board
+(waitclock.ready_waits, longest_wait_min). Unchanged: the gate before scheduling, cadence spacing, the four hard stops,
+nothing dropped.
