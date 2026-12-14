@@ -20,7 +20,7 @@
    }
   ],
   "first_report": "Digest outlet item 14 Dec 2026 11:25Z (Lords Of The Fallen 2 expansion arrives 2028 as pre-orders start strong). Facts below come from search summaries of the Epic Games Store interview with CI Games marketing manager Rod Diaz; the full page was not readable (403). Not found in Publer scheduled; Publer published list timed out twice.",
-  "first_report_at": "2026-12-14T11:25:00Z",
+  "first_report_at": "2026-12-14T05:25:00Z",
   "first_report_search": [
    "digest outlets 14 Dec 11:25Z",
    "web search 14 Dec 12:2xZ"
@@ -94,13 +94,50 @@
    },
    "texts_sha": "6704515e8452b4b5",
    "note": "model review not run: no ANTHROPIC_API_KEY on the server; the mechanical house pass only (Latin-first lines, digits, dashes, hashtags)"
-  }
+  },
+  "big": false,
+  "deadline": "2026-12-15T05:25:00Z",
+  "stations": {
+   "date": {
+    "result": "fixed",
+    "at": "2026-12-14T12:12:00Z",
+    "what": "only a relay's or a read time before it (14 Dec 11:25Z): 6 h before it, within its day; first report 14 Dec 05:25Z (was 14 Dec 11:25Z: a relay's time); deadline 15 Dec 05:25Z (24 h from the first report, 17 h 12 min left)"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "fixed",
+    "at": "2026-12-14T12:12:00Z",
+    "what": "only a relay's or a read time before it (14 Dec 11:25Z): 6 h before it, within its day; first report 14 Dec 05:25Z (was 14 Dec 11:25Z: a relay's time); deadline 15 Dec 05:25Z (24 h from the first report, 17 h 12 min left)",
+    "station": "date"
+   }
+  ]
  },
  "job": null,
- "done": {},
- "inflight": {},
+ "done": {
+  "date": {
+   "result": "fixed",
+   "note": "only a relay's or a read time before it (14 Dec 11:25Z): 6 h before it, within its day; first report 14 Dec 05:25Z (was 14 Dec 11:25Z: a relay's time); deadline 15 Dec 05:25Z (24 h from the first report, 17 h 12 min left)",
+   "at": "2026-12-14T12:12:00Z",
+   "secs": 0.0
+  },
+  "duplicate": {
+   "result": "pass",
+   "note": "publer gate (build, server: repository logs and snapshot, 16 posts): 2026-12-14-lords-of-the-fallen-ii-ultimate-expansion-2028-epic-interview: no scheduled or recent post of this story, game and topic",
+   "at": "2026-12-14T12:12:00Z",
+   "secs": 0.06
+  }
+ },
+ "inflight": {
+  "template": {
+   "token": "2026-12-14T12:12:15Z",
+   "since": "2026-12-14T12:12:15Z"
+  }
+ },
  "work": {},
  "stopped": null,
  "finished_at": null,
- "first_report_at": "2026-12-14T11:25:00Z"
+ "first_report_at": "2026-12-14T05:25:00Z",
+ "deadline": "2026-12-15T05:25:00Z",
+ "big": false
 }
