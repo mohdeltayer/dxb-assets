@@ -338,7 +338,7 @@ def submit_gate(ref, file=None, root=ROOT):
     if code == 4:
         return 4, why, None
     rows = held_rows(sid, os.path.basename(job_p or '').replace('.json', ''), root)
-    if rows and rows[-1].get('state') == 'held':
+    if rows and rows[-1].get('state') == 'held' and not is_quick(file):   # the Reel ledger's hold never stops its quick post
         return 4, f"held: {str(rows[-1].get('note', ''))[:200]}", None
     cur = None if is_quick(file) else video_of(job, root)
     video = file or cur
