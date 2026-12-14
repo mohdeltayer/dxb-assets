@@ -400,6 +400,11 @@ def hook_forms(job, opt):
                 print(f'opener: {f[0]} «{t[:60]}» opens on a number; passed over (write it to open on a word)', flush=True)
                 continue
             out.append((f[0], t))
+    if not out and job.get('headline') and full and full[0] != 'headline':
+        t = _tidy(job['headline'])              # every form opened on a digit (14 Dec 2026: Silksong 253k, Path of Exile
+        if not re.match(r'[0-9]', t):           # 2 958k went out with the bare kind word «أرقام»): the headline next
+            print('opener: every hook form opens on a number; the headline takes the cover', flush=True)
+            out.append(('headline', t))
     return out
 
 

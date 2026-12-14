@@ -80,3 +80,11 @@ class CutFace(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+def test_digit_hooks_give_way_to_headline():
+    """14 Dec 2026: Silksong 253k and Path of Exile 2 958k covers showed only «أرقام»: every hook form opened on a digit."""
+    import opener as O
+    j = {'headline': 'تقترب Path of Exile 2\nمن مليون لاعب متزامن', 'opener_hook': '958 ألف لاعب في\nPath of Exile 2',
+         'hook_short': '958 ألف لاعب في Path of Exile 2'}
+    assert O.hook_forms(j, {}) == [('headline', 'تقترب Path of Exile 2\nمن مليون لاعب متزامن')]
