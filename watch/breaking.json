@@ -1,10 +1,23 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-14T18:52:13Z",
- "seq": 1724,
+ "generated_at": "2026-12-14T19:30:18Z",
+ "seq": 1725,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 44201,
+   "source": "Nintendo US",
+   "source_kind": "page",
+   "title": "12/14/26 Time to put on your puzzle-solving hat! Professor Layton and the New World of Steam is out now. Ready for a puzzle-filled fantasy adventure? In this al",
+   "url": "https://www.nintendo.com/us/whatsnew/time-to-put-on-your-puzzle-solving-hat-professor-layton-and-the-new-world-of-steam-is-out-now/",
+   "published": null,
+   "first_seen": "2026-12-14T19:30:14Z",
+   "media": [],
+   "breaking_source": true,
+   "breaking_seq": 1725
+  }
+ ],
  "recent": [
   {
    "id": 44144,
@@ -359,9 +372,9 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-14T18:50:04Z",
+  "last_poll_at": "2026-12-14T19:30:14Z",
   "sources_enabled": 112,
-  "sources_ok": 112,
+  "sources_ok": 110,
   "sources_failing": 0,
   "failed": []
  }
