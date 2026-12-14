@@ -17,7 +17,32 @@
    "trailer_id": "1173770"
   }
  ],
- "shots": "auto",
+ "shots": [
+  [
+   "final-fantasy-turns-39-dec-18-esrb-en-out-now-trailer.mp4",
+   0.0,
+   3.5,
+   null
+  ],
+  [
+   "final-fantasy-turns-39-dec-18-esrb-en-out-now-trailer.mp4",
+   0.0,
+   3.0,
+   null
+  ],
+  [
+   "final-fantasy-turns-39-dec-18-esrb-en-out-now-trailer.mp4",
+   0.0,
+   3.0,
+   null
+  ],
+  [
+   "final-fantasy-turns-39-dec-18-esrb-en-out-now-trailer.mp4",
+   0.0,
+   3.0,
+   null
+  ]
+ ],
  "theme": "stylized",
  "out": "cards/2026-12/final-fantasy-turns-39-dec-18-reel-v1.mp4",
  "headline": "تُتم سلسلة Final Fantasy\nعامها التاسع والثلاثين",
@@ -26,10 +51,10 @@
  "lines": [
   [
    0,
-   1,
+   0,
    [
     [
-     "صدرت أول لعبة Final Fantasy في اليابان\nيوم 18 ديسمبر 1987 على جهاز Famicom",
+     "صدرت أول لعبة Final Fantasy\nفي اليابان",
      {
       "size": 54
      }
@@ -37,11 +62,23 @@
    ]
   ],
   [
+   1,
    2,
+   [
+    [
+     "يوم 18 ديسمبر 1987\nعلى جهاز Famicom من تطوير",
+     {
+      "size": 54
+     }
+    ]
+   ]
+  ],
+  [
+   3,
    3,
    [
     [
-     "من تطوير شركة سكوير،\nوابتكرها المخرج هيرونوبو ساكاغوتشي",
+     "شركة سكوير، وابتكرها\nالمخرج هيرونوبو ساكاغوتشي",
      {
       "size": 54
      }
@@ -54,9 +91,9 @@
   [
    0,
    9,
-   "المصدر: سكوير إنكس (Square Enix)\nاللقطات: نسخة Pixel Remaster الرسمية",
+   "المصدر: Square Enix · اللقطات: نسخة Pixel Remaster الرسمية",
    {
-    "size": 40,
+    "size": 34,
     "band": true
    }
   ]
@@ -91,5 +128,11 @@
   "auto": true
  },
  "built_by": "p1",
- "render_lane": "server"
+ "render_lane": "server",
+ "shots_auto": [
+  0,
+  1,
+  2,
+  3
+ ]
 }
