@@ -1,0 +1,73 @@
+{
+ "story": "2026-12-14-witcher-4-geralt-pass-baton-ciri-famitsu",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-14T18:25:14Z",
+   "by": "sonnet-reader-r1",
+   "hash_read": "9af15907da95e371a5f2cb0c21fcc5699e9f9f249fe25cd8eb2e47797302f03e",
+   "claims": 7,
+   "mechanical_fixed": [
+    {
+     "field": "line6",
+     "from": "وتصدر اللعبة في 2028",
+     "to": "وستصدر اللعبة في 2028"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "unsupported",
+     "field": "post_instagram",
+     "text": "سجّلا مشهد الميدالية معًا للمرة الأولى",
+     "why": "The source says the two actors recorded a scene together for the first time; it does not say that scene was the medallion scene. The Arabic ties the first-time recording to the medallion scene, which the source does not state.",
+     "fix": ""
+    },
+    {
+     "kind": "grammar",
+     "field": "post_instagram",
+     "text": "وتصدر اللعبة في 2028",
+     "why": "House release verb: a future release date takes ستصدر. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "وستصدر اللعبة في 2028"
+    },
+    {
+     "kind": "grammar",
+     "field": "post_x",
+     "text": "وتصدر اللعبة في 2028",
+     "why": "House release verb: a future release date takes ستصدر. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "وستصدر اللعبة في 2028"
+    },
+    {
+     "kind": "grammar",
+     "field": "post_threads",
+     "text": "وتصدر اللعبة في 2028",
+     "why": "House release verb: a future release date takes ستصدر. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "وستصدر اللعبة في 2028"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-14T18:26:31Z",
+   "by": "sonnet-reader-r2",
+   "hash_read": "6f0588ef5f5017d03b98eccbf6b98567c1c87c0fb052999723285e3dfe020f3c",
+   "claims": 6,
+   "mechanical_fixed": [
+    {
+     "field": "line3",
+     "from": "مشهد تسليمه لها\nالميدالية",
+     "to": "مشهد تسليمه الميدالية\nلها"
+    }
+   ],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "interview",
+ "approval": {
+  "id": "ce-6f0588ef5f50",
+  "hash": "6f0588ef5f5017d03b98eccbf6b98567c1c87c0fb052999723285e3dfe020f3c",
+  "at": "2026-12-14T18:26:31Z",
+  "by": "sonnet-reader-r2",
+  "round": 2
+ }
+}
