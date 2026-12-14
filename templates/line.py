@@ -538,9 +538,10 @@ class Line:
         """Start what the capacity allows, then poll what is in flight. Never blocks on one story."""
         cap = self.capacity.get(station, 1)
         late = self._waited_too_long(station)             # the waiting clock (14 Dec 2026): past capacity once late
+        not_ready = []                                    # a station's ready() said wait (the copy edit, 14 Dec 2026)
         while len(self.inflight[station]) < cap or late:
             sid = late.pop(0) if late else self._pop(station)
-            if not sid:
+            if not sid or sid in not_ready:
                 break
             with self.cv:
                 if sid in self.queues[station]:
@@ -549,6 +550,16 @@ class Line:
             if not rec or station not in next_stations(rec):
                 continue
             arg = copy.deepcopy(rec)
+            ready = getattr(self.h[station], 'ready', None)
+            if ready:
+                ok, why = ready(arg)
+                if ok == 'held':
+                    self.finish_step(station, sid, {'result': 'fallback', 'stop': 'hold', 'note': why}, 0)
+                    continue
+                if not ok:
+                    not_ready.append(sid)
+                    self._set(station, 'waiting', sid)
+                    continue
             if len(self.inflight[station]) >= cap:
                 arg['wait_pass'] = True                   # Build: lane auto, so it may overflow to the runner
                 self.log('line: %s %s waited past the clock: started past capacity' % (station, sid))
@@ -565,6 +576,11 @@ class Line:
                 self.store.put(rec)
             self.trace.append((station, sid, 'start', time.monotonic()))
             self._set(station, 'working', sid)
+        if not_ready:
+            with self.cv:
+                for sid in not_ready:
+                    if sid not in self.queues[station]:
+                        self.queues[station].append(sid)
         for sid, tok in list(self.inflight[station].items()):
             rec = self.store.get(sid)
             try:
@@ -794,6 +810,18 @@ class Build:
 
     def __init__(self, sync=None):
         self.sync = sync or (lambda: None)
+
+    def ready(self, rec):
+        """The copy edit (14 Dec 2026, switch "copy_edit"): the build starts only with an approval for these exact
+        words; a held story stops here with the reason; without one it stays queued."""
+        try:
+            import copyedit as CE
+            code, why = CE.gate(rec['job'])
+        except Exception as e:                            # noqa: BLE001  never blocks the line on its own error
+            return True, 'copy edit gate not read: %s' % type(e).__name__
+        if code == 4:
+            return 'held', why
+        return code == 0, why
 
     def start(self, rec):
         self.sync()                                       # the stamped job must be on main before the render reads it

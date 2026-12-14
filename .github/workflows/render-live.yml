@@ -64,8 +64,13 @@ jobs:
           sparse-checkout: |
             templates/render_route.py
             templates/jobpath.py
+            templates/copyedit.py
+            templates/sourcetext.py
             templates/assets/server-lanes.json
             jobs/live
+            newsroom/stories
+            newsroom/copyedit
+            ops/cadence.json
           sparse-checkout-cone-mode: false
       - name: Job
         id: job
@@ -73,6 +78,8 @@ jobs:
           printf '%s' "$JOB_INPUT" | grep -Eq '^(jobs/live/)?[A-Za-z0-9][A-Za-z0-9._-]*$' || { echo "job must be a name or jobs/live/<name>.json"; exit 1; }
           j=$(python3 templates/jobpath.py live "$JOB_INPUT") || exit 1
           echo "job=$j" >> "$GITHUB_OUTPUT"; echo "job: $j"
+      - name: Copy edit approval (the build refuses to start without one, 14 Dec 2026, switch copy_edit)
+        run: python3 templates/copyedit.py gate "${{ steps.job.outputs.job }}"
       - name: Stagger
         run: sleep $(( $(printf '%s' "$JOB_INPUT" | cksum | cut -d' ' -f1) % 25 ))
       - name: Server slot or overflow

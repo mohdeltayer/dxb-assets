@@ -925,13 +925,31 @@ def main(argv):
         base = (prev[-1].get('base') if prev else None) or re.sub(r'^\d{4}-\d{2}-\d{2}-', '', sid)
         job = load(os.path.join(REPO, 'jobs', 'done', base + '.json'), {}) or {}
         labels = labels_for(job, story, qc_of(job.get('out', '')) if job.get('out') else None)
+        approval, gwhy = fv_approval(sid, job)
+        if approval is False:
+            note = f'{note}; NO FINAL VIEWING APPROVAL ({gwhy})'
         record_schedule(sid, slot, labels, 'scheduled', note, 'connector')
         append(LEDGER, {'at': iso(now_utc()), 'story': sid, 'base': base, 'out': job.get('out'), 'state': 'scheduled',
-                        'slot': iso(slot), 'labels': labels, 'note': note, 'director': (prev[-1].get('director') if prev else None)})
+                        'slot': iso(slot), 'labels': labels, 'note': note, 'director': (prev[-1].get('director') if prev else None),
+                        'approval': approval or None})
         print(f'serverpost: {sid} recorded as scheduled at {iso(slot)}')
         return 0
     print(__doc__)
     return 2
+
+
+def fv_approval(sid, job):
+    """The final viewing approval a submit used (14 Dec 2026): (id, why); (None, 'off') with the switch off; (False, why)
+    when the file was submitted without one (logged in newsroom/submits.jsonl either way)."""
+    try:
+        import finalview as FV
+        code, why, aid = FV.submit_gate(sid, os.path.join(REPO, job['out']) if job.get('out') else None)
+        FV.submitted_log(sid, 'instagram,x,threads', aid, why)
+        if why == 'final_viewing off':
+            return None, why
+        return (aid if code == 0 else False), why
+    except Exception as e:                        # noqa: BLE001
+        return None, f'gate not read: {type(e).__name__}'
 
 
 if __name__ == '__main__':
