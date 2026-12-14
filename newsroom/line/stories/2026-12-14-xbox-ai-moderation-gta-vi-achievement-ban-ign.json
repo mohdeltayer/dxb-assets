@@ -115,7 +115,7 @@
    }
   ]
  },
- "job": null,
+ "job": "jobs/live/xbox-ai-moderation-gta-vi-achievement-ban-ign.json",
  "done": {
   "date": {
    "result": "pass",
@@ -128,14 +128,33 @@
    "note": "publer gate (build, server: repository logs and snapshot, 16 posts): 2026-12-14-xbox-ai-moderation-gta-vi-achievement-ban-ign: no scheduled or recent post of this story, game and topic",
    "at": "2026-12-14T12:25:20Z",
    "secs": 0.06
-  }
- },
- "inflight": {
+  },
   "template": {
-   "token": "2026-12-14T12:25:22Z",
-   "since": "2026-12-14T12:25:22Z"
+   "result": "pass",
+   "note": "story file and job built (slip.yml, 17 s)",
+   "at": "2026-12-14T12:26:02Z",
+   "secs": 40.41
+  },
+  "text_fit": {
+   "result": "pass",
+   "note": "",
+   "at": "2026-12-14T12:26:02Z",
+   "secs": 0.02
+  },
+  "assets": {
+   "result": "pass",
+   "note": "",
+   "at": "2026-12-14T12:26:02Z",
+   "secs": 0.03
+  },
+  "sound": {
+   "result": "pass",
+   "note": "",
+   "at": "2026-12-14T12:26:02Z",
+   "secs": 0.0
   }
  },
+ "inflight": {},
  "work": {},
  "stopped": null,
  "finished_at": null,
