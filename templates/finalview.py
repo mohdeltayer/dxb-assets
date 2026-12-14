@@ -78,7 +78,7 @@ def cap_hash(c):
 
 
 def is_quick(path):
-    return bool(path) and '/cards/quick/' in path.replace(os.sep, '/')
+    return bool(path) and '/cards/quick/' in '/' + os.path.abspath(path).replace(os.sep, '/').lstrip('/')
 
 
 def video_of(job, root=ROOT):
@@ -269,8 +269,9 @@ def ingest(ref, viewer, by, file=None, secs=None, root=ROOT):
     rb = None
     for d in (os.path.join('/tmp', f'finalview-{sid}'), os.environ.get('FINALVIEW_DIR') or ''):
         rb = rb or (CE.load(os.path.join(d, 'readback.json'), None) if d else None)
-    if not rb or rb.get('sha') != sha(video):
-        rb = readback(ref, video, None, root)
+    if not rb or rb.get('sha') != sha(video) or \
+            rb.get('cap_hash') != cap_hash(captions(story, job, quick=is_quick(video))):
+        rb = readback(ref, video, None, root)   # a stale read-back (another file of the story, old captions) is redone
     rec = record(sid + ('.quick' if is_quick(video) else ''), root)
     rec['story'] = sid + ('.quick' if is_quick(video) else '')
     cleared = {str(x.get('text')) for x in viewer.get('flags') or [] if x.get('cleared')}
