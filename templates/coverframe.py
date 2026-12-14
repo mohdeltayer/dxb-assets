@@ -231,6 +231,12 @@ def judge(path, win, mask, text_rect, boxes):
             why.append('the character sits in our text\'s third')
     why += letter_problems(boxes, win, text_rect)
     why += slate_problems(path, win)
+    if v.get('subject') == 'face' and v.get('box'):  # the whole head, not the detector's eyes-to-chin box: half its
+        b = _rel(v['box'], win)                     # height again above for forehead and hair, a fifth each side
+        hh, hw = b[3] - b[1], b[2] - b[0]          # (advisor, 14 Dec 2026: our headline sat on Hitman's head)
+        head = (b[0] - 0.2 * hw, b[1] - 0.5 * hh, b[2] + 0.2 * hw, b[3])
+        if not (head[2] < text_rect[0] or head[0] > text_rect[2] or head[3] < text_rect[1] or head[1] > text_rect[3]):
+            why.append('face under our text')
     char = False
     if v.get('box'):
         b = _rel(v['box'], win)
@@ -396,6 +402,8 @@ def fit_hook(job):
                 broken.append(' '.join(w[:i]) + '\n' + ' '.join(w[i:]))
     forms = broken
     for f in dict.fromkeys(forms):
+        if re.search(r'(?:ألف|آلاف|مليون|ملايين|مليار)\s+\d', f):   # «ملايين 7»: a unit before its number is a
+            continue                                                   # broken line, never a hook (Crimson Desert)
         if not any(n and n in f for n in names) or len(f.split()) < 2 or not re.match(r'[\u0600-\u06FF]', f):
             continue
         job['hook_short'] = f
