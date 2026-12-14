@@ -143,18 +143,25 @@
    "note": "",
    "at": "2026-12-14T16:11:01Z",
    "secs": 0.01
-  }
- },
- "inflight": {
+  },
   "build": {
-   "token": "2026-12-14T16:11:21Z",
-   "since": "2026-12-14T16:11:21Z"
+   "result": "fallback",
+   "note": "no render result 75 minutes after the dispatch",
+   "at": "2026-12-14T17:26:21Z",
+   "secs": 4500.6
   }
  },
+ "inflight": {},
  "work": {},
- "stopped": null,
+ "stopped": {
+  "station": "build",
+  "reason": "render",
+  "note": "no render result 75 minutes after the dispatch",
+  "at": "2026-12-14T17:26:21Z"
+ },
  "finished_at": null,
  "big": true,
  "first_report_at": "2026-12-14T15:19:00Z",
- "deadline": "2026-12-15T15:19:00Z"
+ "deadline": "2026-12-15T15:19:00Z",
+ "outcome": "stopped: render"
 }
