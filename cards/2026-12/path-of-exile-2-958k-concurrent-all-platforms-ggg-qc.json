@@ -190,8 +190,8 @@
    "why": "blocked (end slate): moved to path-of-exile-2-1-0-launches-dec-11-free-grinding-gear-games-path-of-exile-2-a-return-to-oriath-act-5-6-trailer.mp4 at 51.28 s (evenly spaced)"
   }
  ],
- "job_to_pass_min": 12.3,
- "at": "2026-12-14T13:25:17Z",
+ "job_to_pass_min": 17.4,
+ "at": "2026-12-14T13:38:09Z",
  "findings": [],
  "notes": [
   "first frame: shot 0 path-of-exile-2-1-0-launches-dec-11-free-grinding-gear-games-path-of-exile-2-a-return-to-oriath-act-5-6-trailer.mp4 starts at 0.0 s, the video at 3.02 s; its first 3.02 s are lost",
@@ -213,7 +213,7 @@
    "what": "path-of-exile-2-1-0-launches-dec-11-free-grinding-gear-games-path-of-exile-2-a-return-to-oriath-act-5-6-trailer.mp4 at 115.61 s for 3.8 s, focus 0.259"
   }
  ],
- "job_sha": "b39d2dbbb4824fcae59b9f18082c2251043e85c9",
+ "job_sha": "6c4cd43abaf74437b29054bb48e2f615b879fa34",
  "dispatches": 2,
  "source_summary": {
   "min_height": 1080,
@@ -251,15 +251,14 @@
  "stations": {},
  "job_path": "jobs/done/path-of-exile-2-958k-concurrent-all-platforms-ggg.json",
  "stage_minutes": {
-  "queue": 0.03,
-  "setup": 0.13,
-  "fetch": 0.95,
-  "shots": 1.13,
+  "queue": 4.78,
+  "setup": 0.17,
+  "fetch": 0.99,
+  "shots": 1.08,
   "checks": 2.48,
-  "render": 5.57,
-  "after": 1.51,
-  "upload": 0.17,
-  "job": 11.65
+  "render": 5.9,
+  "after": 1.38,
+  "job": 11.83
  },
  "job_after_autofix": {
   "name": "path-of-exile-2-958k-concurrent-all-platforms-ggg",
@@ -515,16 +514,16 @@
   "stations": {
    "text_fit": {
     "result": "pass",
-    "at": "2026-12-14T13:12:44Z"
+    "at": "2026-12-14T13:20:27Z"
    },
    "assets": {
     "result": "pass",
-    "at": "2026-12-14T13:12:45Z"
+    "at": "2026-12-14T13:20:27Z"
    },
    "sound": {
     "result": "fixed",
-    "at": "2026-12-14T13:12:45Z",
-    "what": "F1 numbers Reel: our bed, the trailer track path-of-exile-2-1-0-launches-dec-11-free-grinding-gear-games-path-of-exile-2-a-return-to-oriath-act-5-6-trailer.mp4 ignored"
+    "at": "2026-12-14T13:20:27Z",
+    "what": "F1 numbers Reel: our bed, the trailer track path-of-exile-2-1-0-launches-dec-11-free-grinding-gear-games-path-of-exile-2-a-return-to-oriath-act-5-6-trailer.mp4 ignored; F1 numbers Reel on our bed"
    }
   },
   "stations_log": [
@@ -548,17 +547,33 @@
     "at": "2026-12-14T13:12:45Z",
     "what": "F1 numbers Reel: our bed, the trailer track path-of-exile-2-1-0-launches-dec-11-free-grinding-gear-games-path-of-exile-2-a-return-to-oriath-act-5-6-trailer.mp4 ignored",
     "station": "sound"
+   },
+   {
+    "result": "pass",
+    "at": "2026-12-14T13:20:27Z",
+    "station": "assets"
+   },
+   {
+    "result": "pass",
+    "at": "2026-12-14T13:20:27Z",
+    "station": "text_fit"
+   },
+   {
+    "result": "fixed",
+    "at": "2026-12-14T13:20:27Z",
+    "what": "F1 numbers Reel: our bed, the trailer track path-of-exile-2-1-0-launches-dec-11-free-grinding-gear-games-path-of-exile-2-a-return-to-oriath-act-5-6-trailer.mp4 ignored; F1 numbers Reel on our bed",
+    "station": "sound"
    }
   ],
   "max_zoom": 2.0,
   "line": {
-   "hash": "32761eb6431f9fc5",
+   "hash": "b9b71e766cbcca5e",
    "done": [
     "assets",
     "sound",
     "text_fit"
    ],
-   "at": "2026-12-14T13:12:45Z"
+   "at": "2026-12-14T13:20:27Z"
   },
   "track_ignored": [
    "path-of-exile-2-1-0-launches-dec-11-free-grinding-gear-games-path-of-exile-2-a-return-to-oriath-act-5-6-trailer.mp4",
@@ -570,6 +585,11 @@
     "rule": "F1",
     "result": "fixed",
     "what": "numbers Reel: our bed, the trailer track path-of-exile-2-1-0-launches-dec-11-free-grinding-gear-games-path-of-exile-2-a-return-to-oriath-act-5-6-trailer.mp4 ignored"
+   },
+   {
+    "rule": "F1",
+    "result": "pass",
+    "what": "numbers Reel on our bed"
    }
   ],
   "opener": {
@@ -613,7 +633,7 @@
    ],
    "latest_release": "2026-12-11",
    "actions": [],
-   "secs": 0.7
+   "secs": 0.8
   }
  }
 }
