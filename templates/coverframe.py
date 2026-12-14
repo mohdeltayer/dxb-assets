@@ -140,15 +140,15 @@ def windows(path, cap):
     iw, ih = _size(path)
     W, H = reel.W, reel.H
     k0 = max(W / iw, H / ih)
-    if k0 > cap:
+    if round(k0, 2) > cap:                      # 2.153x is 2.15x (Hitman's store hero, pass 9, 14 Dec 2026)
         return [], k0
     out = []
-    scales = [1.0, 0.85]
+    scales = [1.0, 0.85, round(k0 / cap, 3)] if k0 / cap < 0.85 else [1.0, 0.85]   # the cap itself: the most room
     if k0 < cap / 1.25:                         # a big picture (portrait key art): tighter crops around the character,
         scales = [1.0, 0.85, 0.72, 0.62, 0.54]  # up to the cap (advisor, 14 Dec 2026)
     for s in scales:                            # the window's share of the full-size fit
         k = k0 / s
-        if k > cap + 1e-6:
+        if k > cap + 0.005:
             continue
         ww, wh = W / k / iw, H / k / ih          # the window's size as a share of the picture
         xs = [(1 - ww) * t / (STEPS - 1) for t in range(STEPS)] if ww < 1 else [0.0]
@@ -246,6 +246,9 @@ def judge(path, win, mask, text_rect, boxes):
         # met at 2.15x. A face in the top third takes our text at the one fixed lower place instead (pick, LOW_TOP).
         if not (head[2] < text_rect[0] or head[0] > text_rect[2] or head[3] < text_rect[1] or head[1] > text_rect[3]):
             why.append('face under our text')
+    if v.get('subject') == 'face' and not STYLE[0] and not _face_confirmed(path):
+        v = dict(v, subject=None, box=None)     # a 'face' in fire, rock or foliage (Path of Exile 2, ARK, pass 9)
+        why.append('no character (a face the person detector does not confirm)')
     char = False
     if v.get('box'):
         b = _rel(v['box'], win)
@@ -275,6 +278,20 @@ def head_mid(v, win):
     b = _rel(v['box'], win)
     hh = b[3] - b[1]
     return ((b[1] - 0.5 * hh) + b[3]) / 2
+
+
+def _face_confirmed(path):
+    """A face counts when YuNet is sure of it (0.85) or a person box holds its centre (14 Dec 2026, pass 9: the face
+    model found faces in Path of Exile 2's fire and in ARK's rocks)."""
+    import framepick as FP
+    d = FP.detect([path])[0]
+    f = d.get('face')
+    if not f or len(f) > 4:
+        return False
+    if (d.get('face_sc') or 0) >= 0.85:
+        return True
+    cx, cy = (f[0] + f[2]) / 2, (f[1] + f[3]) / 2
+    return any(int(b[4]) == 0 and b[0] <= cx <= b[2] and b[1] <= cy <= b[3] for b in d.get('boxes', []) if len(b) > 4)
 
 
 OFFICIAL_ART = ('story image', 'event art', 'person photo', 'key art', 'official still')

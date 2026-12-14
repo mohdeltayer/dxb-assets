@@ -165,7 +165,7 @@ def detect(paths):
             print(f'framepick: figure detector unavailable ({why[0][:140]})', file=sys.stderr)
         mp = reel.detect_faces(todo, what='framepick') if os.environ.get('FRAMEPICK_MEDIAPIPE') else [None] * len(todo)
         for p, b, yf, f, tx in zip(todo, boxes, yunet, mp, texts):
-            face = None
+            face, face_sc = None, None
             if f:
                 w, h = Image.open(p).size
                 cx, hs, cy = f[0], f[1], (f[3] if len(f) > 3 else 0.4)
@@ -173,6 +173,7 @@ def detect(paths):
                 face = (cx - fw / 2, cy - hs / 2, cx + fw / 2, cy + hs / 2)
             elif yf:                             # YuNet (OpenCV), the largest face it is sure of
                 face = tuple(max(yf, key=_area)[:4])
+                face_sc = max(yf, key=_area)[4] if len(max(yf, key=_area)) > 4 else None
             else:                                # a head stands for the face: the top of the largest person (stylised art)
                 ps = [x for x in b if x[4] == 0 and x[5] >= 0.5 and x[3] - x[1] >= 0.25]
                 if ps:
@@ -183,7 +184,8 @@ def detect(paths):
                     face = (cx - hw, y0, cx + hw, y0 + min(bh * 0.22, hw * 2.6), 'proxy')
             tx = [t for t in tx if t[2] - t[0] >= TEXT_MIN_W and (t[2] - t[0]) >= 1.5 * (t[3] - t[1])]
             _DET[_key(p)] = {'boxes': [x for x in b if x[5] >= (0.15 if x[4] == 0 else 0.30)], 'face': face, 'text': tx,
-                             'faces': [tuple(x[:4]) for x in yf or []]}   # every face found (5 Dec 2026, the cut king)
+                             'faces': [tuple(x[:4]) for x in yf or []],
+                             'face_sc': face_sc}   # the chosen face's YuNet score (coverframe's check, 14 Dec 2026)   # every face found (5 Dec 2026, the cut king)
         SPENT[0] += time.time() - t0
     return [_DET[_key(p)] for p in paths]
 
