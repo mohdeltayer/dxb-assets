@@ -31,14 +31,38 @@
    ],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-14T18:47:04Z",
+   "by": "sonnet-reader-r2b",
+   "hash_read": "91b6638e7ea46f14d0d44249905d9a990847dfd39fa9d49e0c3b479755339fbd",
+   "claims": 4,
+   "mechanical_fixed": [
+    {
+     "field": "headline",
+     "from": "دقيقة 15 من لعب Racers Paradise",
+     "to": "15 دقيقة من لعب Racers Paradise"
+    }
+   ],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-14T18:47:45Z",
+   "by": "sonnet-reader-r3",
+   "hash_read": "316cac1aff9add10e324841b0fb8f5159f34c866f6a0df3e78666bbbb3ba537b",
+   "claims": 5,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
  "approval": {
-  "id": "ce-ff99c5da11d3",
-  "hash": "ff99c5da11d38f8585f9dcb794e617ba44e6ded9ed0f78fd3682a0918e6a0d7c",
-  "at": "2026-12-14T18:25:14Z",
-  "by": "sonnet-reader-r1",
-  "round": 1
+  "id": "ce-316cac1aff9a",
+  "hash": "316cac1aff9add10e324841b0fb8f5159f34c866f6a0df3e78666bbbb3ba537b",
+  "at": "2026-12-14T18:47:45Z",
+  "by": "sonnet-reader-r3",
+  "round": 3
  },
  "event": "other"
 }
