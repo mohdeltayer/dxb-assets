@@ -161,19 +161,24 @@
    "secs": 302.1
   },
   "schedule": {
-   "result": "pass",
-   "note": "scheduled 2026-12-14T13:56:00Z",
-   "at": "2026-12-14T13:53:03Z",
-   "secs": 1622.51
+   "result": "fallback",
+   "note": "no director verdict and the same game went out in the last 48 hours (2026-12-13-path-of-exile-2-630k-steam-peak-18th-all-time-gamesradar): a duplicate or a follow-up? a director pass schedules it",
+   "at": "2026-12-14T13:57:33Z",
+   "secs": 1892.23
   }
  },
  "inflight": {},
  "work": {},
- "stopped": null,
- "finished_at": "2026-12-14T13:53:03Z",
+ "stopped": {
+  "station": "schedule",
+  "reason": "hold",
+  "note": "no director verdict and the same game went out in the last 48 hours (2026-12-13-path-of-exile-2-630k-steam-peak-18th-all-time-gamesradar): a duplicate or a follow-up? a director pass schedules it",
+  "at": "2026-12-14T13:57:33Z"
+ },
+ "finished_at": null,
  "big": true,
  "first_report_at": "2026-12-14T03:14:00Z",
  "deadline": "2026-12-15T13:11:05Z",
  "out": "cards/2026-12/path-of-exile-2-958k-concurrent-all-platforms-ggg-reel-v1.mp4",
- "outcome": "scheduled"
+ "outcome": "stopped: hold"
 }

@@ -88,12 +88,7 @@
   "story": "",
   "since": null,
   "queue": [],
-  "last": {
-   "story": "استوديو nWay يغلق أبوابه\nبعد Power Rangers",
-   "result": "pass",
-   "note": "rendered nway-studio-shutting-down-power-rangers-ign-reel-v1.mp4, qc pass",
-   "at": "2026-12-14T13:50:02Z"
-  }
+  "last": {}
  },
  "final": {
   "state": "idle",
@@ -105,15 +100,15 @@
  "schedule": {
   "state": "working",
   "story": "استوديو nWay يغلق أبوابه\nبعد Power Rangers",
-  "since": "2026-12-14T13:57:04Z",
+  "since": "2026-12-14T13:57:33Z",
   "queue": [
    "2026-12-14-nway-studio-shutting-down-power-rangers-ign"
   ],
   "last": {
    "story": "لعبة Path of Exile 2 تقترب\nمن مليون لاعب متزامن",
-   "result": "pass",
-   "note": "scheduled 2026-12-14T13:56:00Z",
-   "at": "2026-12-14T13:53:03Z"
+   "result": "fallback",
+   "note": "no director verdict and the same game went out in the last 48 hours (2026-12-13-path-of-exile-2-630k-steam-peak-18th-all-time-gamesradar): a duplicate or a follow-up? a director pass schedules it",
+   "at": "2026-12-14T13:57:33Z"
   }
  },
  "publish_check": {
