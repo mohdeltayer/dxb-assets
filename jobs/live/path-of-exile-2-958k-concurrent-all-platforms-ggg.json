@@ -8,7 +8,6 @@
  "skin_why": "genre rpg",
  "built_by": "server-slip",
  "render_lane": "server",
- "out": "cards/2026-12/path-of-exile-2-958k-concurrent-all-platforms-ggg-reel-v1.mp4",
  "split_fallback": "ladder",
  "footage": [
   {
@@ -151,7 +150,7 @@
    10,
    [
     [
-     "أي بعد ثلاثة أيام تقريبًا من\nإطلاق النسخة الكاملة 1.0 مجانًا",
+     "بعد ثلاثة أيام تقريبًا من\nإطلاق النسخة الكاملة 1.0 مجانًا",
      {
       "size": 54
      }
@@ -170,8 +169,8 @@
    }
   ]
  ],
- "spoken": "أعلنت غرايندينغ غير غيمز أن عدد اللاعبين المتزامنين في Path of Exile 2 بلغ 958 ألف لاعب على كل المنصات صباح الرابع عشر من ديسمبر، أي بعد ثلاثة أيام تقريبًا من إطلاق النسخة الكاملة 1.0 مجانًا.",
- "headline": "لعبة Path of Exile 2 تقترب\nمن مليون لاعب متزامن",
+ "spoken": "أعلنت غرايندينغ غير غيمز أن عدد اللاعبين المتزامنين في Path of Exile 2 بلغ 958 ألف لاعب على كل المنصات صباح الرابع عشر من ديسمبر. وجاء الرقم بعد ثلاثة أيام تقريبًا من إطلاق النسخة الكاملة 1.0 مجانًا.",
+ "headline": "تقترب Path of Exile 2\nمن مليون لاعب متزامن",
  "label": "رسمي",
  "game": "Path of Exile 2",
  "game_short": "Path of Exile 2",
@@ -217,8 +216,8 @@
   "sound": "yes: trailer sound from the first shot, split per shot on the server",
   "picture matches the lines": "n/a: shots are picked by the server; the editor reviews the look frames at the ticket"
  },
- "opener_hook": "958 ألف لاعب في\nPath of Exile 2",
- "hook_short": "958 ألف لاعب في Path of Exile 2",
+ "opener_hook": "قرابة مليون لاعب\nفي Path of Exile 2",
+ "hook_short": "قرابة مليون لاعب في Path of Exile 2",
  "hook_names": [
   "Path of Exile 2"
  ],
@@ -248,21 +247,6 @@
  "text_fit": {
   "fitted": true,
   "result": "pass"
- },
- "stations": {
-  "text_fit": {
-   "result": "pass",
-   "at": "2026-12-14T13:20:27Z"
-  },
-  "assets": {
-   "result": "pass",
-   "at": "2026-12-14T13:20:27Z"
-  },
-  "sound": {
-   "result": "fixed",
-   "at": "2026-12-14T13:20:27Z",
-   "what": "F1 numbers Reel: our bed, the trailer track path-of-exile-2-1-0-launches-dec-11-free-grinding-gear-games-path-of-exile-2-a-return-to-oriath-act-5-6-trailer.mp4 ignored; F1 numbers Reel on our bed"
-  }
  },
  "stations_log": [
   {
@@ -304,15 +288,6 @@
   }
  ],
  "max_zoom": 2.0,
- "line": {
-  "hash": "b9b71e766cbcca5e",
-  "done": [
-   "assets",
-   "sound",
-   "text_fit"
-  ],
-  "at": "2026-12-14T13:20:27Z"
- },
  "track_ignored": [
   "path-of-exile-2-1-0-launches-dec-11-free-grinding-gear-games-path-of-exile-2-a-return-to-oriath-act-5-6-trailer.mp4",
   0.0
@@ -372,5 +347,18 @@
   "latest_release": "2026-12-11",
   "actions": [],
   "secs": 0.8
+ },
+ "blocked": [
+  [
+   "path-of-exile-2-1-0-launches-dec-11-free-grinding-gear-games-path-of-exile-2-a-return-to-oriath-act-5-6-trailer.mp4",
+   16.5,
+   20.0,
+   "black stretch (v1 shot 6 at 18.17 s)"
+  ]
+ ],
+ "version": 2,
+ "rerender": {
+  "reason": "second render, steps down",
+  "note": "v1 cover showed only «أرقام» (both hooks opened on a digit and were passed over); shot 6 on a black stretch; spoken one sentence"
  }
 }
