@@ -139,13 +139,16 @@ def windows(path, cap):
     if k0 > cap:
         return [], k0
     out = []
-    for s in (1.0, 0.85):                       # the window's share of the full-size fit
+    scales = [1.0, 0.85]
+    if k0 < cap / 1.25:                         # a big picture (portrait key art): tighter crops around the character,
+        scales = [1.0, 0.85, 0.72, 0.62, 0.54]  # up to the cap (advisor, 14 Dec 2026)
+    for s in scales:                            # the window's share of the full-size fit
         k = k0 / s
         if k > cap + 1e-6:
             continue
         ww, wh = W / k / iw, H / k / ih          # the window's size as a share of the picture
         xs = [(1 - ww) * t / (STEPS - 1) for t in range(STEPS)] if ww < 1 else [0.0]
-        ys = [(1 - wh) * t / 4 for t in range(5)] if wh < 0.999 else [0.0]
+        ys = [(1 - wh) * t / 6 for t in range(7)] if wh < 0.999 else [0.0]
         for y in ys:
             for x in xs:
                 out.append(((round(x, 4), round(y, 4), round(x + ww, 4), round(y + wh, 4)), round(k, 3)))
@@ -235,6 +238,8 @@ def judge(path, win, mask, text_rect, boxes):
         b = _rel(v['box'], win)                     # height again above for forehead and hair, a fifth each side
         hh, hw = b[3] - b[1], b[2] - b[0]          # (advisor, 14 Dec 2026: our headline sat on Hitman's head)
         head = (b[0] - 0.2 * hw, b[1] - 0.5 * hh, b[2] + 0.2 * hw, b[3])
+        if b[1] + 0.4 * hh < 0.40:              # the eyes sit in the lower 60% of the frame (advisor, 14 Dec 2026)
+            why.append('eyes in the top 40%')
         if not (head[2] < text_rect[0] or head[0] > text_rect[2] or head[3] < text_rect[1] or head[1] > text_rect[3]):
             why.append('face under our text')
     char = False
@@ -271,9 +276,10 @@ def fallback_rank(c):
     soft = has('soft or blurred', 'too dark')
     empty = not c['verdict']['character'] and c['verdict'].get('subject') is None
     official = c['kind'].startswith(OFFICIAL_ART)
-    return (not has('letters', 'lettering', 'slate'), not text_on_face, not (soft or empty),
-            c['verdict']['character'], not has('face cut', 'figure cut'),
-            official and not c['verdict']['character'], -len(why), c['verdict']['score'])
+    char = c['verdict']['character']
+    clean_char = char and not text_on_face and not has('eyes in the top', 'face cut')
+    return (not has('letters', 'lettering', 'slate'), clean_char, char and official, char, not text_on_face,
+            not (soft or empty), not has('face cut', 'figure cut'), official, -len(why), c['verdict']['score'])
 
 
 def pick(cands, mask, text_rect, cap, deadline):
@@ -299,12 +305,14 @@ def pick(cands, mask, text_rect, cap, deadline):
         zoomed = [x for x in wins if abs(x[1] - k) >= 1e-3]
         for group in (full, zoomed):            # full-height windows first; zoomed ones only when they can help
             if group is zoomed and top and (top[1]['ok'] or not top[1]['character'] and
-                                            not any(w_.startswith(('face', 'figure', 'the character'))
+                                            not any(w_.startswith(('face', 'figure', 'the character', 'eyes'))
                                                     for w_ in top[1]['why'])):
                 break
             for w, kz in group:
                 v = judge(path, w, mask, text_rect, boxes)
-                key = (v['ok'] and v['character'], v['ok'], v['character'], v['score'] - 0.3 * (kz - k))
+                clean = v['character'] and not any(w_.startswith(('face under', 'eyes in', 'face cut', 'the character'))
+                                                    for w_ in v['why'])
+                key = (v['ok'] and v['character'], clean, v['ok'], v['character'], v['score'] - 0.3 * (kz - k))
                 if top is None or key > top[2]:
                     top = (w, v, key, kz)
                 if time.time() > deadline:
@@ -459,6 +467,12 @@ def final_problems(still, picture, text_rect, png):
     v = FP.judge(picture, (0, 0, 1, 1), FP.mask_from(png), text=False, strict=False, cover=True)
     if v.get('subject') not in ('face', 'figure'):
         out.append('no character in the first frame')
+    if v.get('subject') == 'face' and v.get('box'):   # (4) no text on a face, on the finished frame: the whole head
+        b = v['box']
+        hh, hw = b[3] - b[1], b[2] - b[0]
+        head = (b[0] - 0.2 * hw, b[1] - 0.5 * hh, b[2] + 0.2 * hw, b[3])
+        if not (head[2] < text_rect[0] or head[0] > text_rect[2] or head[3] < text_rect[1] or head[1] > text_rect[3]):
+            out.append('our text on a face')
     out += letter_problems(lettering(picture), (0.0, 0.0, 1.0, 1.0), text_rect)
     al = np.asarray(Image.open(png).split()[3]) > 40
     ys = np.where(al.any(axis=1))[0]
@@ -521,6 +535,12 @@ def build(job, upath, video=None, proof=None, budget=480):
         v = choice['verdict']
         pic = place(choice, os.path.join(tmp, 'picture.png'))
         final = final_problems(None, pic, rect, png)
+        try:                                    # (4) the finished frame's hook is a complete phrase naming the game
+            _, ht = OP.cover_hook(job)
+            if len(str(ht).split()) < 2:
+                final.append(f'a one-word hook («{ht}»)')
+        except OP.HookUnreadable:
+            final.append('the hook does not fit whole')
         rec['stations']['picture'] = {
             'result': 'pass' if v['ok'] and v['character'] else 'fallback',
             'what': (f"{choice['kind']} ({choice['note'] or os.path.basename(choice['path'])}), {choice['zoom']}x, "
