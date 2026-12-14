@@ -4859,3 +4859,6 @@ our ground: the cover-only rebuild reached the last rung and replaced the pictur
 4. Replay case: DokeV (`ops/replay-cases.json`, dir cover). Tests: `templates/test_cover_never_worse.py`.
 Unchanged: cover_one_pattern on, the body layout of 1 and 7 Dec, official pictures only, the four hard stops, nothing
 dropped. Off: revert the commit (no switch: it only adds rungs above the name).
+
+## The waiting clock (14 Dec 2026)
+Advisor order, recorded on the in-force card, given with the covers ruling (option C). Case: on 14 Dec the Lords of the Fallen II and Xbox suspension slips sat 28 minutes and more at the chat-run stations with no record, and the Injustice 3 Batman story sat at Schedule from 13 Dec until 14 Dec 13:00Z. Built: templates/waitclock.py (waits, pass_forward, longest), the line driver calls it at every sync, Line.work_external starts a story past capacity once it has waited past the clock (a render on lane auto), stationstatus writes longest_wait_min, longest_wait_story and wait_red, and the inbox page draws the wait and turns the station red past 20 minutes (page version 19). Tests: templates/test_waitclock.py (4) and test_line.py (9) pass. Switch: ops/cadence.json line_wait_clock (on 14 Dec), line_wait_min 20. The same day Injustice 3 left Schedule as stopped, unverified (a wrong-fact risk, decided 14 Dec 03:11Z).

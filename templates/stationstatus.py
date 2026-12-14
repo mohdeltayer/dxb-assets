@@ -203,7 +203,20 @@ def build(now=None, root=ROOT):
                 d.update({'last_story': str(la.get('story', ''))[:90],
                           'last_result': RESULT.get(la.get('result'), str(la.get('result') or '')),
                           'last_note': _short(la.get('note')), 'last_at': la['at']})
+        d['longest_wait_min'] = 0
+        d['longest_wait_story'] = ''
         docs[key] = d
+    try:                                         # the waiting clock (14 Dec 2026): the longest wait, red past 20 min
+        sys.path.insert(0, HERE)
+        import waitclock as WC
+        lim = WC.limit_min(cadence)
+        for k, v in WC.longest(now, root).items():
+            if k in docs:
+                docs[k]['longest_wait_min'] = v['min']
+                docs[k]['longest_wait_story'] = v['story']
+                docs[k]['wait_red'] = v['min'] > lim
+    except Exception as e:                       # noqa: BLE001
+        print('stationstatus: waitclock: %s: %s' % (type(e).__name__, e))
     return {'generated_at': _iso(now), 'docs': docs}
 
 

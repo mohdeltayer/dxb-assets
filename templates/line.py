@@ -537,15 +537,23 @@ class Line:
     def work_external(self, station):
         """Start what the capacity allows, then poll what is in flight. Never blocks on one story."""
         cap = self.capacity.get(station, 1)
-        while len(self.inflight[station]) < cap:
-            sid = self._pop(station)
+        late = self._waited_too_long(station)             # the waiting clock (14 Dec 2026): past capacity once late
+        while len(self.inflight[station]) < cap or late:
+            sid = late.pop(0) if late else self._pop(station)
             if not sid:
                 break
+            with self.cv:
+                if sid in self.queues[station]:
+                    self.queues[station].remove(sid)
             rec = self.store.get(sid)
             if not rec or station not in next_stations(rec):
                 continue
+            arg = copy.deepcopy(rec)
+            if len(self.inflight[station]) >= cap:
+                arg['wait_pass'] = True                   # Build: lane auto, so it may overflow to the runner
+                self.log('line: %s %s waited past the clock: started past capacity' % (station, sid))
             try:
-                tok = self.h[station].start(copy.deepcopy(rec))
+                tok = self.h[station].start(arg)
             except Exception as e:                        # noqa: BLE001
                 self.finish_step(station, sid, {'result': 'fallback', 'stop': 'render' if station == 'build' else 'other',
                                                 'note': 'could not start: %s: %s' % (type(e).__name__, e)}, 0)
@@ -577,6 +585,27 @@ class Line:
             self._set(station, 'working', first)
         elif self.state[station]['state'] == 'working':
             self._set(station, 'idle')
+
+    def _waited_too_long(self, station):
+        """Queued stories at this external station that have waited past the clock (ops/cadence.json
+        "line_wait_clock", "line_wait_min"); empty when the clock is off."""
+        try:
+            import waitclock as WC
+            c = WC.cadence()
+            if not WC.enabled(c):
+                return []
+            lim = WC.limit_min(c)
+            now = self.clock()
+            out = []
+            with self.cv:
+                for sid in list(self.queues[station]):
+                    rec = self.store.get(sid)
+                    s = WC.queue_since(rec, station) if rec else None
+                    if s and (now - s).total_seconds() / 60.0 > lim:
+                        out.append(sid)
+            return out
+        except Exception:                                # noqa: BLE001
+            return []
 
     # -- threads ----------------------------------------------------------------------------------------------
     def _loop(self, station):
@@ -769,8 +798,9 @@ class Build:
     def start(self, rec):
         self.sync()                                       # the stamped job must be on main before the render reads it
         base = os.path.basename(rec['job'])[:-5]
+        lane = 'auto' if rec.get('wait_pass') else 'server'   # waited past the clock: may overflow (14 Dec 2026)
         _gh(['workflow', 'run', 'render-live.yml', '--repo', os.environ.get('GITHUB_REPOSITORY',
-             'mohdeltayer/dxb-assets'), '--ref', 'main', '-f', 'job=' + base, '-f', 'lane=server'])
+             'mohdeltayer/dxb-assets'), '--ref', 'main', '-f', 'job=' + base, '-f', 'lane=' + lane])
         return now_iso()
 
     def poll(self, rec, token):
@@ -906,6 +936,20 @@ def run_driver(minutes=9.0, capture_every_s=120, sync_every_s=45):
                     print('line: capture: %s: %s' % (type(e).__name__, e))
             if time.monotonic() - last_sync >= sync_every_s:
                 last_sync = time.monotonic()
+                try:                                      # the waiting clock (14 Dec 2026): records, then the queues
+                    import waitclock as WC
+                    with store.lock:
+                        moved = WC.pass_forward(log=lambda m: None)
+                    for st, sid, _ in moved:
+                        rec = store.get(sid)
+                        if rec:
+                            with ln.cv:
+                                if st in ln.queues and sid in ln.queues[st]:
+                                    ln.queues[st].remove(sid)
+                            for s2 in next_stations(rec):
+                                ln._push(s2, sid)
+                except Exception as e:                    # noqa: BLE001
+                    print('line: waitclock: %s: %s' % (type(e).__name__, e))
                 sync()
                 ln.rebuild_new()
             time.sleep(2)

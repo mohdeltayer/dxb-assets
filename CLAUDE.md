@@ -1281,3 +1281,16 @@ our ground: the cover-only rebuild reached the last rung and replaced the pictur
 4. Replay case: DokeV (`ops/replay-cases.json`, dir cover). Tests: `templates/test_cover_never_worse.py`.
 Unchanged: cover_one_pattern on, the body layout of 1 and 7 Dec, official pictures only, the four hard stops, nothing
 dropped. Off: revert the commit (no switch: it only adds rungs above the name).
+
+## The waiting clock (advisor order, 14 Dec 2026, recorded on the in-force card)
+A story waiting more than 20 minutes for any station is passed forward by the server (`templates/waitclock.py`; the line
+driver runs it at every sync and every session run does it first: `python3 templates/waitclock.py run`). Waiting means
+queued and not started. The line's own stations (date, duplicate, assets, text fit, sound) record "fallback: passed
+forward by the server" and the story goes on as it came; the started-and-polled stations (the slip build, the render,
+schedule) start it past their capacity, and a render passed forward goes out on lane auto (it may overflow to the
+runner). The chat-run stations (Score, Route, Type and template, Brief and words, Picture) pass on defaults, recorded
+"passed on default: ...": Small; the lane its hours left give; the standard template for its type; the plain headline
+as the hook; the first verified official picture. Facts stays strict: never a default, it stays red until decided. The
+station board shows each station's longest wait (`longest_wait_min`) and turns red past 20 minutes. Switch:
+ops/cadence.json "line_wait_clock" (on), limit "line_wait_min" (20). Unchanged: the 1 and 7 Dec body layout, official
+pictures only, the four hard stops, nothing dropped.

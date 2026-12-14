@@ -1914,3 +1914,6 @@ our ground: the cover-only rebuild reached the last rung and replaced the pictur
 4. Replay case: DokeV (`ops/replay-cases.json`, dir cover). Tests: `templates/test_cover_never_worse.py`.
 Unchanged: cover_one_pattern on, the body layout of 1 and 7 Dec, official pictures only, the four hard stops, nothing
 dropped. Off: revert the commit (no switch: it only adds rungs above the name).
+
+## The waiting clock (14 Dec 2026)
+No story waits more than 20 minutes at a station: the server passes it forward, chat-run stations on defaults (Small, the standard template, the plain headline as the hook, the first verified official picture); Facts stays strict. Detail: CLAUDE.md under the same heading.
