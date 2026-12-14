@@ -1,10 +1,33 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-14T15:20:21Z",
- "seq": 1714,
+ "generated_at": "2026-12-14T15:25:06Z",
+ "seq": 1715,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 43926,
+   "source": "PlayStation (YouTube)",
+   "source_kind": "youtube",
+   "title": "Stardust: Wish of Witch - Launch Trailer | PS5 Games",
+   "url": "https://www.youtube.com/watch?v=ueYDBKHQXx4",
+   "published": "2026-12-14T15:15Z",
+   "first_seen": "2026-12-14T15:25:05Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i2.ytimg.com/vi/ueYDBKHQXx4/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=ueYDBKHQXx4"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1715
+  }
+ ],
+ "recent": [
   {
    "id": 43921,
    "source": "Marvel Entertainment (YouTube)",
@@ -25,9 +48,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1714
-  }
- ],
- "recent": [
+  },
   {
    "id": 43895,
    "source": "PlayStation (YouTube)",
@@ -197,7 +218,7 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-14T15:20:14Z",
+  "last_poll_at": "2026-12-14T15:25:05Z",
   "sources_enabled": 112,
   "sources_ok": 109,
   "sources_failing": 0,
