@@ -2013,3 +2013,8 @@ post it as a reel + story." Switch: ops/cadence.json "quick_then_reel" (on).
    <id> quick`), never after a failure.
 6. The dashboard record keeps "kind" and "published_at" for each output, so the Posted today counts are right.
 This replaces, for Reel stories, "Quick first" item 4: the Instagram Story now follows the Reel, not the quick post.
+
+## Lane split: Buffer for quick posts, Publer for Reels and Stories (15 Dec 2026, one-week test)
+Quick posts (X and Threads): Production 2 through Buffer. Reels and Instagram Stories: Production 1 through Publer,
+unchanged. A quick post Production 2 hands back on the desk board after a Buffer failure is sent by Production 1
+through Publer after a board check. Audit: two lines in `outcomes.py 1`. Detail: CLAUDE.md under the same heading.

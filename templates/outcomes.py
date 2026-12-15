@@ -119,5 +119,10 @@ if __name__ == '__main__':
             print(SR.audit_line())
         except Exception as e:                         # noqa: BLE001
             print(f'stale records: not read ({e})')
+        try:                                           # lane split test (15 Dec 2026): Buffer quick, Publer Reels and Stories
+            import lanes as LN
+            print('\n'.join(LN.lines()))
+        except Exception as e:                         # noqa: BLE001
+            print(f'lanes: not read ({e})')
         for o in res['else']:
             print(f"else {o['day']} {o['story']}: {o['reason']}: {o['note']}")

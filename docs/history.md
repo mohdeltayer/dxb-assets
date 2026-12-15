@@ -4970,3 +4970,18 @@ post it as a reel + story." Switch: ops/cadence.json "quick_then_reel" (on).
    <id> quick`), never after a failure.
 6. The dashboard record keeps "kind" and "published_at" for each output, so the Posted today counts are right.
 This replaces, for Reel stories, "Quick first" item 4: the Instagram Story now follows the Reel, not the quick post.
+
+## Lane split: quick posts through Buffer, Reels and Stories through Publer (Mohammad via the advisor, 15 Dec 2026; one-week test to 22 Dec)
+Order text: "one-week test, split by lane. From now, Production 2 posts the quick posts on X and Threads through Buffer. You stop posting quick posts, except one that Production 2 hands you on the desk board after a Buffer failure. You keep Reels and Instagram Stories through Publer, unchanged. Do not use the Buffer connector for posting. Before any quick post you are handed, check the desk board so nothing goes out twice. In the daily desk audit add two lines: quick posts sent through Buffer and how many failed; Reels and Stories sent through Publer and how many failed."
+1. Production 2 posts the X and Threads quick posts through Buffer. Production 1 stops posting quick posts, except one
+   that Production 2 hands it on the desk board after a Buffer failure; before sending a handed post, Production 1
+   checks the desk board (and Publer) so nothing goes out twice, then sends it through Publer with the usual gates.
+2. Production 1 keeps Reels and Instagram Stories through Publer, unchanged (copy edit, final viewing, risk, cadence,
+   one post per submit call). Production 1 never posts through the Buffer connector.
+3. Ledger newsroom/lanes.jsonl (templates/lanes.py): Production 2 logs every Buffer quick post sent or failed
+   (`lanes.py log buffer quick <story> <x|threads> sent|failed "<reason>" --by p2`); every Publer submit Production 1
+   logs with `finalview.py submitted ... --file F` writes its own row; a Publer failure is logged by hand.
+4. The daily desk audit (`python3 templates/outcomes.py 1`) prints two lines: quick posts sent through Buffer and how
+   many failed; Reels and Stories sent through Publer and how many failed.
+Switch: ops/cadence.json "quick_lane" ("buffer_p2"; "publer" is the old lane). Unchanged: quick first, a quick post
+never replaces the Reel, the four hard stops, nothing dropped.
