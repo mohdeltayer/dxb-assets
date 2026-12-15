@@ -1,10 +1,29 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-15T17:20:08Z",
- "seq": 1789,
+ "generated_at": "2026-12-15T17:25:15Z",
+ "seq": 1790,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 45558,
+   "source": "Marvel Entertainment (YouTube)",
+   "source_kind": "youtube",
+   "title": "Winston Duke is King M’Baku 👑",
+   "url": "https://www.youtube.com/shorts/DVH6rLgHF84",
+   "published": "2026-12-15T17:15Z",
+   "first_seen": "2026-12-15T17:25:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i1.ytimg.com/vi/DVH6rLgHF84/hqdefault.jpg"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1790
+  }
+ ],
+ "recent": [
   {
    "id": 45557,
    "source": "PlayStation (YouTube)",
@@ -25,9 +44,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1789
-  }
- ],
- "recent": [
+  },
   {
    "id": 45555,
    "source": "Xbox (YouTube)",
@@ -1342,53 +1359,11 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1722
-  },
-  {
-   "id": 44049,
-   "source": "PlayStation (YouTube)",
-   "source_kind": "youtube",
-   "title": "Live TV on PS5 - The Holidays Hit Different",
-   "url": "https://www.youtube.com/watch?v=ohOABLRVKgk",
-   "published": "2026-12-14T17:00Z",
-   "first_seen": "2026-12-14T17:20:14Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i4.ytimg.com/vi/ohOABLRVKgk/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=ohOABLRVKgk"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1720
-  },
-  {
-   "id": 44048,
-   "source": "PlayStation (YouTube)",
-   "source_kind": "youtube",
-   "title": "They Are Here: Alien Abduction Horror - Release Date Announcement Trailer | PS5 Games",
-   "url": "https://www.youtube.com/watch?v=iGXOvzJ_lPg",
-   "published": "2026-12-14T17:15Z",
-   "first_seen": "2026-12-14T17:20:14Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i2.ytimg.com/vi/iGXOvzJ_lPg/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=iGXOvzJ_lPg"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1720
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-15T17:20:04Z",
+  "last_poll_at": "2026-12-15T17:25:14Z",
   "sources_enabled": 112,
   "sources_ok": 111,
   "sources_failing": 1,
