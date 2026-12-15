@@ -1,22 +1,23 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-15T04:20:18Z",
- "seq": 1744,
+ "generated_at": "2026-12-15T04:52:13Z",
+ "seq": 1745,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [
+ "items": [],
+ "recent": [
   {
-   "id": 44632,
+   "id": 44634,
    "source": "Marvel Entertainment (YouTube)",
    "source_kind": "youtube",
-   "title": "Aww 🥰",
-   "url": "https://www.youtube.com/shorts/LHVajzNuj0s",
-   "published": "2026-12-15T04:11Z",
+   "title": "Florence Pugh struts down the carpet at the World Premiere of Avengers: Doomsday 💋",
+   "url": "https://www.youtube.com/shorts/-9NfGSjH_Y4",
+   "published": "2026-12-15T03:55Z",
    "first_seen": "2026-12-15T04:20:14Z",
    "media": [
     {
      "type": "image",
-     "url": "https://i1.ytimg.com/vi/LHVajzNuj0s/hqdefault.jpg"
+     "url": "https://i2.ytimg.com/vi/-9NfGSjH_Y4/hqdefault.jpg"
     }
    ],
    "breaking_source": true,
@@ -40,24 +41,22 @@
    "breaking_seq": 1744
   },
   {
-   "id": 44634,
+   "id": 44632,
    "source": "Marvel Entertainment (YouTube)",
    "source_kind": "youtube",
-   "title": "Florence Pugh struts down the carpet at the World Premiere of Avengers: Doomsday 💋",
-   "url": "https://www.youtube.com/shorts/-9NfGSjH_Y4",
-   "published": "2026-12-15T03:55Z",
+   "title": "Aww 🥰",
+   "url": "https://www.youtube.com/shorts/LHVajzNuj0s",
+   "published": "2026-12-15T04:11Z",
    "first_seen": "2026-12-15T04:20:14Z",
    "media": [
     {
      "type": "image",
-     "url": "https://i2.ytimg.com/vi/-9NfGSjH_Y4/hqdefault.jpg"
+     "url": "https://i1.ytimg.com/vi/LHVajzNuj0s/hqdefault.jpg"
     }
    ],
    "breaking_source": true,
    "breaking_seq": 1744
-  }
- ],
- "recent": [
+  },
   {
    "id": 44602,
    "source": "Marvel Entertainment (YouTube)",
@@ -712,10 +711,13 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-15T04:20:14Z",
+  "last_poll_at": "2026-12-15T04:50:14Z",
   "sources_enabled": 112,
-  "sources_ok": 110,
-  "sources_failing": 0,
-  "failed": []
+  "sources_ok": 95,
+  "sources_failing": 2,
+  "failed": [
+   "Electronic Arts (YouTube) (HTTP 503, 2x)",
+   "Marvel Entertainment (YouTube) (HTTP 503, 2x)"
+  ]
  }
 }
