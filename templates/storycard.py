@@ -69,6 +69,9 @@ def tokens(text):
     for w in text.split(' '):
         if out and LATIN_START.match(w):
             out[-1] += ' ' + w
+            # an «Arabic (Latin)» name stays whole: the Arabic word before the bracket's own word joins it too
+            if w.startswith('(') and len(out) > 1 and ' ' not in out[-2] and len(out[-1].split(' ')) == 2:
+                out[-2:] = [out[-2] + ' ' + out[-1]]
         else:
             out.append(w)
     return out
