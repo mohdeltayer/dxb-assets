@@ -143,10 +143,7 @@
  "template": "trailer",
  "skin": "house",
  "cut": false,
- "track": [
-  "2026-12-15-until-dawn-2-30fps-all-ps5-no-graphics-modes-play-ps-1.mp4",
-  0.0
- ],
+ "track": "bed",
  "track_from_first_shot": true,
  "angle": null,
  "decision_log": {
@@ -247,5 +244,10 @@
   6,
   7,
   8
- ]
+ ],
+ "bed_reason": "the official PlayStation hero clip has no audio track (ffmpeg: [1:a] matches no streams)",
+ "rerender": {
+  "reason": "failure after the encode, not a spent render (Mohammad 15 Dec): both runs encoded the picture, then crashed laying the trailer sound because the clip has no audio",
+  "note": "same job, sound set to our bed; texts unchanged (copy edit ce-2a69881da3b4)"
+ }
 }
