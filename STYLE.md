@@ -1953,3 +1953,25 @@ the cover ruling, the waiting clock. Production never deletes a published post. 
 ## Article text only; failures after the encode (15 Dec 2026)
 
 **Article text only** (Mohammad, 15 Dec 2026). Every source page is read as its headline, publication date and article body only (`sourcetext.article`: reader comments, related links, adverts, navigation, share blocks and review widgets removed by page structure, never cut to a length). Reader comments are never a source, for facts or for the risk level, on any site. The copy edit, the final viewing and the risk check read the same clean text. Test: templates/test_article_text.py (the Push Square Until Dawn 2 page; an injected comment must not change the risk). A failure after the encode is not a failed render: the failed step is run again on the same file (up to three times) and re-encoded only when the file itself is broken or gone; it never counts against the two-render limit.
+
+## Quick first, Reel after; Stories fed from the quick lane (15 Dec 2026)
+Case: on 15 Dec quick posts ran at about the Reels' rate, one every 90 minutes. The order is now quick first.
+1. Every story that passes Commission gets its X and Threads quick post as soon as its two lines (x, threads) pass the
+   copy and fact edit and its official image is made (quick-image.yml: official picture, our watermark and strip).
+   It never waits for the Reel, the render or the tray; the Reel follows on its own path with its own checks.
+2. Small stories in the roundup tray go out as a quick post at once and stay eligible for a roundup Reel.
+3. Pace: one quick post every 30 minutes from 08:00 to 24:00 Dubai (ops/cadence.json "quick_target_min"), at least
+   10 minutes apart ("quick_spacing_min"), never two in a row on one game; quick posts are submitted on every run,
+   before Reels. The scout's digest and the server watch are read on every half-hourly run, not only hourly.
+4. Instagram Stories: the strongest quick posts also go to Instagram as a Story at the same minute as the quick post:
+   every story marked Big, then the best of the rest, at most 8 a Dubai day, at least 60 minutes apart, spread across
+   the day (ops/cadence.json "story_lane", "story_max_per_day", "story_spacing_min"; label lane:story). The card is
+   templates/storycard.py v2 (story file "story_card"): a large headline and a smaller supporting line, no break inside
+   a date or phrase, the picture near full width with the block centred, the source named once.
+5. Risky stories still go to Mohammad first (risk.py card; posts after 30 minutes without an answer); exceptional ones
+   are held. The final viewing reads the finished quick-post image and the finished Story card before either is
+   submitted (finalview.py packet/ingest/gate with --file).
+6. Dashboard: every story row carries "published": [{"kind": "reel"|"quick"|"story", "published_at": ISO}], one entry
+   per form that published.
+Switches: ops/cadence.json "quick_first", "story_lane" (both on). Unchanged: the Reel lane and its checks, official
+images with our watermark and strip, the four endings.
