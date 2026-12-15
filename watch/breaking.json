@@ -1,10 +1,33 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-15T13:05:09Z",
- "seq": 1772,
+ "generated_at": "2026-12-15T13:15:06Z",
+ "seq": 1773,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 45251,
+   "source": "PlayStation (YouTube)",
+   "source_kind": "youtube",
+   "title": "Cast n Chill - Release Date Trailer | PS5 Games",
+   "url": "https://www.youtube.com/watch?v=UWzN4_ZZP_o",
+   "published": "2026-12-15T13:00Z",
+   "first_seen": "2026-12-15T13:15:05Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i2.ytimg.com/vi/UWzN4_ZZP_o/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=UWzN4_ZZP_o"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1773
+  }
+ ],
+ "recent": [
   {
    "id": 45238,
    "source": "PlayStation Blog",
@@ -41,9 +64,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1772
-  }
- ],
- "recent": [
+  },
   {
    "id": 45170,
    "source": "PlayStation Blog",
@@ -1233,48 +1254,11 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1710
-  },
-  {
-   "id": 43762,
-   "source": "PlayStation Blog",
-   "source_kind": "official",
-   "title": "PBA Pro Bowling 2027 rolls onto PS5 December 17",
-   "url": "https://blog.playstation.com/2026/12/14/pba-pro-bowling-2027-rolls-onto-ps5-december-17/",
-   "published": "2026-12-14T13:00Z",
-   "first_seen": "2026-12-14T13:05:15Z",
-   "media": [
-    {
-     "type": "video",
-     "url": "https://blog.playstation.com/uploads/2026/12/3cdd9a7360c57dd6aeb2201019fa5562ed20a482.mp4"
-    },
-    {
-     "type": "video",
-     "url": "https://blog.playstation.com/uploads/2026/12/b5aef02a8132a0c5a3a8b7020e0e769e699cf474.mp4"
-    },
-    {
-     "type": "video",
-     "url": "https://blog.playstation.com/uploads/2026/12/04a8e22e475300e0569ce8c582dcd008941a17bd.mp4"
-    },
-    {
-     "type": "image",
-     "url": "https://blog.playstation.com/tachyon/2026/12/c9499f2408715989710acc96609e91368ea6e4dd.png"
-    },
-    {
-     "type": "image",
-     "url": "https://blog.playstation.com/tachyon/2026/12/b2733253d54f9ba8ae1db5b5b848dc1ad52bc99d.png"
-    },
-    {
-     "type": "image",
-     "url": "https://blog.playstation.com/tachyon/2026/12/3996953c3d1e12be2b9601f5c9697ab8f1ac9e05.png"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1708
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-15T13:05:05Z",
+  "last_poll_at": "2026-12-15T13:15:05Z",
   "sources_enabled": 112,
   "sources_ok": 110,
   "sources_failing": 0,
