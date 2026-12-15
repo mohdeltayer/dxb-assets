@@ -1,11 +1,15 @@
 {
  "name": "kotor-remake-drops-dnd-mechanics-party-tactical-pc-gamer",
- "out": "cards/2026-12/kotor-remake-drops-dnd-mechanics-party-tactical-pc-gamer-reel-v2.mp4",
+ "out": "cards/2026-12/kotor-remake-drops-dnd-mechanics-party-tactical-pc-gamer-reel-v3.mp4",
  "verdict": "pass",
  "warnings": [
   {
    "stage": "build gate",
    "detail": "story file: \"subject_person\" is null or {\"name\", \"role\", \"photo_source\"} with all three filled"
+  },
+  {
+   "stage": "assets station",
+   "detail": "caption line «اللقطات من اللعبة الأصلية لعام 2003.» added"
   },
   {
    "stage": "frames",
@@ -53,7 +57,7 @@
   },
   {
    "stage": "smear",
-   "detail": "ValueError: /home/runner/actions-runner/_work/dxb-assets/dxb-assets/cards/2026-12/kotor-remake-drops-dnd-mechanics-party-tactical-pc-gamer-reel-v2.mp4: blocky smear at 22.97 to 23.33 s (peak 15.8); look at the frames, then re-fetch the source or pass block_ok=[[t0, t1, reason]]"
+   "detail": "ValueError: /home/runner/actions-runner/_work/dxb-assets/dxb-assets/cards/2026-12/kotor-remake-drops-dnd-mechanics-party-tactical-pc-gamer-reel-v3.mp4: blocky smear at 22.97 to 23.33 s (peak 15.8); look at the frames, then re-fetch the source or pass block_ok=[[t0, t1, reason]]"
   }
  ],
  "ladder": [
@@ -130,18 +134,18 @@
    "why": "blocked (end slate): moved to kotor-remake-microsoft-store-page-trailer-gematsu-kotor-gameplay.mp4 at 25.08 s (past the blocked range)"
   }
  ],
- "job_to_pass_min": 14.7,
- "at": "2026-12-15T20:11:52Z",
+ "job_to_pass_min": 8.6,
+ "at": "2026-12-15T20:32:55Z",
  "findings": [],
  "notes": [
   "length 24.6 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
   "pace: nothing changes for 4.6 s at 7.1, 5.4 s at 11.9 (change every 4 s)",
-  "render_job: audio split: applied; music_pct 46.2; leak_pct 0.2; cache {'hit': 2, 'miss': 0}; separate_secs 2.9; secs 5.4",
+  "render_job: audio split: applied; music_pct 46.2; leak_pct 0.2; cache {'hit': 2, 'miss': 0}; separate_secs 2.8; secs 5.2",
   "render_job: lifeless: {\"score\": 16.3, \"still_share\": 0.215, \"longest_still\": 1.6, \"cuts_per_10s\": 3.52, \"held_under_text\": 0.0, \"secs\": 25.6, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
  ],
  "autofixed": [],
- "job_sha": "ebf8e059a79479e5db2dc54728c7a4013bbd4520",
- "dispatches": 6,
+ "job_sha": "1fb4f1e906e0a4a36986bbe9c5397be3725740b5",
+ "dispatches": 7,
  "source_summary": {
   "min_height": 1080,
   "max_zoom": 0.56,
@@ -159,17 +163,21 @@
  "person_shown": "n/a",
  "sound": "trailer",
  "shot_read": null,
- "stations": {},
+ "stations": {
+  "assets": {
+   "result": "fixed",
+   "what": "caption line «اللقطات من اللعبة الأصلية لعام 2003.» added"
+  }
+ },
  "job_path": "jobs/done/kotor-remake-drops-dnd-mechanics-party-tactical-pc-gamer.json",
  "stage_minutes": {
-  "queue": 7.52,
-  "setup": 0.22,
-  "fetch": 0.12,
-  "shots": 0.17,
-  "checks": 1.46,
-  "render": 3.29,
-  "after": 0.81,
-  "upload": 0.13,
-  "job": 5.85
+  "queue": 0.03,
+  "setup": 0.2,
+  "fetch": 0.11,
+  "shots": 0.18,
+  "checks": 1.5,
+  "render": 4.6,
+  "after": 0.83,
+  "job": 7.23
  }
 }
