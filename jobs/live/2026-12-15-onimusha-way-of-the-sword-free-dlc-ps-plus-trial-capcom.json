@@ -240,11 +240,7 @@
  "template": "numbers",
  "skin": "house",
  "cut": false,
- "track": [
-  "onimusha-way-of-the-sword-ps-plus-trial-true-gaming-07-pv5-multi-re-en-us-esrb-fullhd.mp4",
-  0.0
- ],
- "track_from_first_shot": true,
+ "track": "bed",
  "angle": null,
  "decision_log": {
   "source": "server slip build (adv-20261117-server-news-line-editor-model Phase 1)",
@@ -302,7 +298,16 @@
  "stations": {
   "text_fit": {
    "result": "pass",
-   "at": "2026-12-15T09:12:22Z"
+   "at": "2026-12-15T09:13:02Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-15T09:13:01Z"
+  },
+  "sound": {
+   "result": "fixed",
+   "at": "2026-12-15T09:13:02Z",
+   "what": "F1 numbers Reel: our bed, the trailer track onimusha-way-of-the-sword-ps-plus-trial-true-gaming-07-pv5-multi-re-en-us-esrb-fullhd.mp4 ignored"
   }
  },
  "stations_log": [
@@ -310,6 +315,44 @@
    "result": "pass",
    "at": "2026-12-15T09:12:22Z",
    "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-15T09:13:01Z",
+   "station": "assets"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-15T09:13:02Z",
+   "station": "text_fit"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-15T09:13:02Z",
+   "what": "F1 numbers Reel: our bed, the trailer track onimusha-way-of-the-sword-ps-plus-trial-true-gaming-07-pv5-multi-re-en-us-esrb-fullhd.mp4 ignored",
+   "station": "sound"
+  }
+ ],
+ "max_zoom": 2.0,
+ "line": {
+  "hash": "334bc972baba39db",
+  "done": [
+   "assets",
+   "sound",
+   "text_fit"
+  ],
+  "at": "2026-12-15T09:13:02Z"
+ },
+ "track_ignored": [
+  "onimusha-way-of-the-sword-ps-plus-trial-true-gaming-07-pv5-multi-re-en-us-esrb-fullhd.mp4",
+  0.0
+ ],
+ "bed_reason": "numbers Reel: our bed, the trailer track ignored (station F1)",
+ "sound_station": [
+  {
+   "rule": "F1",
+   "result": "fixed",
+   "what": "numbers Reel: our bed, the trailer track onimusha-way-of-the-sword-ps-plus-trial-true-gaming-07-pv5-multi-re-en-us-esrb-fullhd.mp4 ignored"
   }
  ],
  "quick_only": true,
