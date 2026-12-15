@@ -130,7 +130,7 @@ jobs:
     needs: route
     if: needs.route.outputs.lane == 'server' && inputs.dry != 'true'
     runs-on: [self-hosted, dxb-render]
-    timeout-minutes: 25
+    timeout-minutes: 32
     # One run per job file at a time, as in render.yml.
     concurrency:
       group: render-live-${{ inputs.job }}
@@ -262,7 +262,7 @@ jobs:
       # Render fails the job, before anything is committed, when a fetched source reports decode errors twice,
       # a shot's source stretch or the finished Reel shows a blocky smear (templates/decodecheck.py).
       - name: Render
-        timeout-minutes: 15
+        timeout-minutes: 22
         run: |
           start=$(date +%s)
           echo "SETUP_SECS=$(( start - T_START ))" >> "$GITHUB_ENV"

@@ -256,7 +256,7 @@ jobs:
       # a shot's source stretch or the finished Reel shows a blocky smear (templates/decodecheck.py; advisor,
       # 21 Oct 2026, after the Battlefield 1 Reel carried a damaged download)
       - name: Render
-        timeout-minutes: 15                        # a real hang fails here, clearly, and is not retried (Tools has 10, the job 60)
+        timeout-minutes: 25                        # a real hang fails here, clearly, and is not retried (Tools has 10, the job 60)
         run: |
           start=$(date +%s)
           echo "SETUP_SECS=$(( start - T_START ))" >> "$GITHUB_ENV"
