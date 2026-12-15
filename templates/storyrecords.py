@@ -145,6 +145,8 @@ def commission(sid, what, root=ROOT):
     recs = load(root)
     r = recs.get(sid) or {}
     r['commission'] = 'quick' if what == 'quick' else 'reel'
+    r.setdefault('state', 'building')
+    r.setdefault('since', iso(now()))
     if r['commission'] == 'quick' and r.get('state') == 'quick_out':
         r['state'] = 'published'
     recs[sid] = r
