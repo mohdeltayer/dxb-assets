@@ -357,8 +357,14 @@ def ingest(ref, viewer, by, file=None, secs=None, root=ROOT):
     cleared = {str(x.get('text')) for x in viewer.get('flags') or [] if x.get('cleared')}
     faults, notes = [], []
     for f in viewer.get('faults') or []:              # a minor point never blocks: kept as a note with the round
+        said = re.sub(r'\bnot (?:a |an )?(?:subtitles?|dialogue|captions?)(?: text)?', ' ', str(f.get('text', '')) + ' ' + str(f.get('why', '')), flags=re.I)
+        # burnt-in subtitles or dialogue always block; text that is part of the game's own art (a logo, a skin's print,
+        # a sign in the scene) the viewer marked minor stays a note (Palworld v2, 15 Dec 2026: «FLY» on a Pal's skin)
+        burnt = re.search(r'subtitle|dialogue|caption|burnt|burned', said, re.I) and not (
+            re.search(r'\b(?:design|logo|logotype|skin|sign|signage|printed on|emblem)\b', said, re.I)
+            and not re.search(r'subtitle|dialogue|caption', said, re.I))
         minor = (str(f.get('severity', '')).lower() in ('minor', 'note') or str(f.get('kind', '')).lower() == 'note'
-                 ) and not re.search(r'subtitle|dialogue text|burnt|burned', str(f.get('text', '')) + ' ' + str(f.get('why', '')), re.I) \
+                 ) and not burnt \
             or re.match(r'\s*minor\b', str(f.get('why', '')), re.I)
         (notes if minor else faults).append(f)
     for fl in rb['flags']:
