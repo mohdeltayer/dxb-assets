@@ -155,6 +155,10 @@ def texts(job, story):
         v = st.get(k) or jt.get(k)
         if isinstance(v, str) and v.strip():
             t[f'post_{k}'] = v
+    sc = (story or {}).get('story_card') or {}       # the Instagram Story card's own words (15 Dec 2026)
+    for k in ('headline', 'support'):
+        if isinstance(sc.get(k), str) and sc[k].strip():
+            t[f'story_{k}'] = sc[k].replace('\n', ' ')
     if 'label' not in t and (story or {}).get('label'):
         t['label'] = story['label']
     shown = shown_label(job) if job else None      # the chip the render will draw (render_job.piece_label)
