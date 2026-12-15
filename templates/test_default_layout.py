@@ -79,6 +79,22 @@ class Chip(unittest.TestCase):
         import opener as O
         self.assertEqual(O.kind_text(j), 'مقابلة')
 
+    def test_statement_in_a_post_is_not_an_interview(self):     # nWay closure, 14 Dec 2026
+        j = {'label': 'تقرير', 'template': 'trailer', 'kind_news': 'person', 'story_class': 'trailer',
+             'spoken': 'سيغلق استوديو nWay أبوابه، بحسب موقع IGN. وأكد رئيس الاستوديو ستيف كوروكي الخبر في منشور '
+                       'على LinkedIn، بعد أن أُعلن سحب اللعبة من المتاجر.'}
+        self.assertIsNone(R.piece_label(j))
+        self.assertEqual(j['label'], 'تقرير')
+
+    def test_person_story_told_to_an_outlet_is_hiwar(self):
+        j = {'label': 'تقرير', 'template': 'trailer', 'kind_news': 'person',
+             'spoken': 'قال المخرج لموقع IGN إن اللعبة ستصدر العام المقبل.'}
+        self.assertEqual(R.piece_label(j), 'حوار')
+
+    def test_interview_kind_is_hiwar(self):
+        self.assertEqual(R.piece_label({'label': 'رسمي', 'template': 'trailer', 'kind_news': 'interview',
+                                        'spoken': 'تحدث المنتج عن اللعبة.'}), 'حوار')
+
     def test_hire_without_speech_untouched(self):
         self.assertIsNone(R.piece_label({'label': 'رسمي', 'template': 'people', 'spoken': 'عُيّن رئيسًا للاستوديو.'}))
 

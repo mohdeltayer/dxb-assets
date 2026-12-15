@@ -294,6 +294,9 @@ review (template reviewscores, kind reviews or scores, or Metacritic, OpenCritic
 text) carries «التقييمات», never «تقرير», on the chip and the opening card («التقييمات» then «للعبة <game>»), with the
 stats jingle; an interview piece (a people or quote story with the person speaking or interviewed) carries the
 INTERVIEW chip «حوار» and the opening card says «مقابلة»; عاجل is never changed. Captions open with the same word.
+A story that only names a person on another template takes «حوار» only when its text says the person spoke to an outlet
+or in an interview («لموقع»، «في مقابلة»); a statement in a post or a press release stays a report (14 Dec 2026, nWay:
+«أكد رئيس الاستوديو ... في منشور على LinkedIn» had taken «حوار»; `render_job.is_interview`, INTERVIEW_WORDS).
 
 **Blurred backdrop behind the window** (Mohammad, 3 Dec 2026). In the new layout the bands above and below the 16:9
 window are a blurred copy of the same clip (`showcase_bg` "blur", the default from `default_layout`): the clip enlarged

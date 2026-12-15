@@ -4894,3 +4894,13 @@ holds; the ten recent Reels were sent back for real faults, not passed.
 Unchanged: every existing check, the four hard stops, nothing dropped for being late or stuck, the 1 and 7 Dec layout,
 the cover ruling, the waiting clock. Production never deletes a published post. Off: ops/cadence.json "copy_edit",
 "final_viewing", "risk_ping": false. Replay: ops/replay/results/copy_view.json.
+## The interview chip only for interviews (14 Dec 2026)
+
+Case: the nWay closure Reel (14 Dec, v2, 19:41 Dubai) carried the INTERVIEW chip «حوار» though it was an IGN report with
+the studio head's LinkedIn post. `render_job.piece_label` gave «حوار» to any job whose kind was person and whose text had
+a speaking verb («أكد»), overriding the job's تقرير. Now (`render_job.is_interview`): an interview kind is always «حوار»; a
+people or quote piece (template people or quote, or a quote kind) keeps the old rule (a speaking verb); a story that only
+names a person (kind person on any other template) takes «حوار» only when its text says the person spoke to an outlet or in
+an interview (INTERVIEW_WORDS: مقابلة، حوار، interview، لموقع، لمجلة، لصحيفة، لقناة، لبودكاست، لبرنامج). Read on all 583 jobs in
+jobs/done before the change: 9 had read as interviews, one changes (nWay). Tests in templates/test_default_layout.py.
+The 10-job render replay ran before merge (render-replay.yml). Unchanged: the reviews chip, عاجل, the four hard stops.

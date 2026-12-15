@@ -867,12 +867,25 @@ def is_review(job):
 SPEAK_WORDS = re.compile(r'\bقال|قالت|صرح|صرّح|أوضح|أكد|في مقابلة|في حوار|لموقع|مقابلة|حوار|interview', re.I)
 
 
+# Words that say the person spoke TO an outlet or in an interview (14 Dec 2026, nWay closure: «وأكد رئيس الاستوديو ...
+# في منشور على LinkedIn» on a trailer-template report took the «حوار» chip because the story's kind was "person").
+INTERVIEW_WORDS = re.compile(r'مقابلة|حوار|interview|لموقع|لمجلة|لصحيفة|لقناة|لبودكاست|لبرنامج', re.I)
+
+
 def is_interview(job):
-    """An interview piece: a people or quote story whose text has the person speaking or interviewed."""
+    """An interview piece. An interview kind is one; a people or quote piece (template people or quote, or a quote kind)
+    is one when its text has the person speaking (قال، أكد ...) or interviewed; a story that only names a person (kind
+    person on another template) is one only when its text says the person spoke to an outlet or in an interview
+    («لموقع»، «في مقابلة»): a statement in a post or a press release is a report, not an interview (14 Dec 2026)."""
     kinds = {str(job.get(k) or '').lower() for k in ('kind', 'kind_news', 'story_class')}
-    if not (job.get('template') in ('people', 'quote') or kinds & {'interview', 'quote', 'person'}):
-        return False
-    return bool(SPEAK_WORDS.search(' '.join(str(job.get(k) or '') for k in ('headline', 'spoken'))))
+    text = ' '.join(str(job.get(k) or '') for k in ('headline', 'spoken'))
+    if 'interview' in kinds:
+        return True
+    if job.get('template') in ('people', 'quote') or 'quote' in kinds:
+        return bool(SPEAK_WORDS.search(text))
+    if 'person' in kinds:
+        return bool(INTERVIEW_WORDS.search(text))
+    return False
 
 
 def piece_label(job):
