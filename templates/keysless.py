@@ -190,7 +190,7 @@ def ready(root=ROOT, t=None, hours=48):
     for the same file), with when it first became ready. Every run and every waiting-clock pass submits these first."""
     t = t or now()
     since = iso(t - dt.timedelta(hours=hours))
-    last, first = {}, {}
+    last, first, done_story = {}, {}, {}
     for r in _jsonl(os.path.join(root, 'newsroom', 'serverpost.jsonl')):
         key = r.get('out') or r.get('base') or r.get('story')
         if not key or str(r.get('at', '')) < since:
@@ -200,9 +200,14 @@ def ready(root=ROOT, t=None, hours=48):
             if last.get(key, {}).get('state') != 'ready':
                 first[key] = r.get('at')
         last[key] = r
+        if st in ('scheduled', 'published', 'held', 'duplicate') and r.get('story'):
+            done_story[r['story']] = max(done_story.get(r['story'], ''), str(r.get('at', '')))
     out = []
     for key, r in last.items():
         if r.get('state') != 'ready':
+            continue
+        # a later version of the same story scheduled, published or held settles the older version's ready row
+        if r.get('story') and done_story.get(r['story'], '') > str(r.get('at', '')):
             continue
         f = first.get(key) or r.get('at')
         try:
