@@ -60,9 +60,13 @@ def sha(path):
     return h.hexdigest()
 
 
-def captions(story, job, quick=False):
+def captions(story, job, quick=False, lane=''):
     """The caption each platform will carry: Instagram the caption; X and Threads the Reel's own texts when a quick post
-    went out (reel_x, reel_threads), else the story's x and threads. A quick post: X and Threads only."""
+    went out (reel_x, reel_threads), else the story's x and threads. A quick post: X and Threads only. A Story card
+    (cards/story/, 15 Dec 2026) carries no caption: its own two lines from "story_card" stand in."""
+    if lane == '.story':
+        sc = (story or {}).get('story_card') or (job or {}).get('story_card') or {}
+        return {k: v for k, v in {'story': '\n'.join(x for x in (sc.get('headline'), sc.get('support')) if x)}.items() if v}
     st = (story or {}).get('texts') or (job or {}).get('texts') or {}
     if quick:
         return {k: v for k, v in {'x': st.get('quick_x') or st.get('x') or '',
@@ -77,8 +81,15 @@ def cap_hash(c):
     return hashlib.sha256(json.dumps(c, ensure_ascii=False, sort_keys=True).encode('utf-8')).hexdigest()
 
 
+def lane_of(path):
+    """'.quick' for a quick-post image, '.story' for an Instagram Story card, '' for the Reel."""
+    p = '/' + os.path.abspath(path).replace(os.sep, '/').lstrip('/') if path else ''
+    return '.quick' if '/cards/quick/' in p else '.story' if '/cards/story/' in p else ''
+
+
 def is_quick(path):
-    return bool(path) and '/cards/quick/' in '/' + os.path.abspath(path).replace(os.sep, '/').lstrip('/')
+    """A side lane (quick-post image or Story card): its own approval, never superseded by or held with the Reel."""
+    return bool(lane_of(path))
 
 
 def video_of(job, root=ROOT):
@@ -188,7 +199,7 @@ def readback(ref, file=None, outdir=None, root=ROOT):
     tess = ensure_ocr()
     fr = frames(video, outdir)
     reads = [{'t': ts, 'frame': os.path.basename(p), 'ocr': ocr(p, tess)} for ts, p in fr]
-    caps = captions(story, job, quick=is_quick(video))
+    caps = captions(story, job, quick=is_quick(video), lane=lane_of(video))
     src = ST.text_of(ST.get(sid, root=root))
     flags = []
     cover = reads[0]['ocr'] if reads else ''
@@ -270,10 +281,10 @@ def ingest(ref, viewer, by, file=None, secs=None, root=ROOT):
     for d in (os.path.join('/tmp', f'finalview-{sid}'), os.environ.get('FINALVIEW_DIR') or ''):
         rb = rb or (CE.load(os.path.join(d, 'readback.json'), None) if d else None)
     if not rb or rb.get('sha') != sha(video) or \
-            rb.get('cap_hash') != cap_hash(captions(story, job, quick=is_quick(video))):
+            rb.get('cap_hash') != cap_hash(captions(story, job, quick=is_quick(video), lane=lane_of(video))):
         rb = readback(ref, video, None, root)   # a stale read-back (another file of the story, old captions) is redone
-    rec = record(sid + ('.quick' if is_quick(video) else ''), root)
-    rec['story'] = sid + ('.quick' if is_quick(video) else '')
+    rec = record(sid + lane_of(video), root)
+    rec['story'] = sid + lane_of(video)
     cleared = {str(x.get('text')) for x in viewer.get('flags') or [] if x.get('cleared')}
     faults, notes = [], []
     for f in viewer.get('faults') or []:              # a minor point never blocks: kept as a note with the round
@@ -350,10 +361,10 @@ def submit_gate(ref, file=None, root=ROOT):
     if rec.get('state') == 'held':
         return 4, f"held by the final viewing: {(rec.get('held') or {}).get('reason', '')}", None
     ap = rec.get('approval') or {}
-    rec = record(sid + ('.quick' if is_quick(video) else ''), root) if is_quick(video) else rec
+    rec = record(sid + lane_of(video), root) if is_quick(video) else rec
     ap = rec.get('approval') or {}
     if rec.get('state') != 'approved' or ap.get('sha') != sha(video) or \
-            ap.get('cap_hash') != cap_hash(captions(story, job, quick=is_quick(video))):
+            ap.get('cap_hash') != cap_hash(captions(story, job, quick=is_quick(video), lane=lane_of(video))):
         return 3, ('the approval is void: the file or a caption changed after it was given' if ap else
                    f"no final viewing approval yet (state {rec.get('state')})"), None
     import risk as RK
