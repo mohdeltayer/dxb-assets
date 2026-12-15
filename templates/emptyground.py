@@ -113,9 +113,44 @@ def check(video, until=3.0, cover_secs=None):
     return faults
 
 
+def backdrop_on(root=None):
+    """ops/cadence.json "body_backdrop" is "blur" (the default)."""
+    root = root or os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    try:
+        return json.load(open(os.path.join(root, 'ops', 'cadence.json'), encoding='utf-8')).get('body_backdrop', 'blur') != 'ground'
+    except Exception:                           # noqa: BLE001
+        return True
+
+
+def body_ground(video, end_card=2.2):
+    """(Mohammad, 15 Dec 2026, 7) With the blurred backdrop on, a footage Reel's body never shows the plain ground above
+    and below the trailer: three body frames (30, 50 and 70% of the body) are read; two or more with more than 25% of
+    the frame our plain ground fail. Returns the fault or None."""
+    try:
+        dur = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', video],
+                                   capture_output=True, text=True, timeout=60).stdout.strip())
+    except Exception:                           # noqa: BLE001
+        return None
+    body = max(0.0, dur - end_card)
+    tmp, hits = tempfile.mkdtemp(prefix='bground-'), []
+    for q in (0.3, 0.5, 0.7):
+        t = body * q
+        p = os.path.join(tmp, f'b{q}.png')
+        subprocess.run(['ffmpeg', '-nostdin', '-y', '-v', 'error', '-ss', f'{t:.2f}', '-i', video, '-frames:v', '1', p],
+                       check=False)
+        if os.path.exists(p):
+            s = empty_share(p)
+            if s > 0.25:
+                hits.append(f'{t:.1f} s ({round(s * 100)}%)')
+    return ('plain ground above and below the trailer at ' + ', '.join(hits)) if len(hits) >= 2 else None
+
+
 def main(argv):
     if not argv:
         print(__doc__)
+        return 0
+    if argv[0] == 'body':
+        print(json.dumps({'body_ground': body_ground(argv[1])}, ensure_ascii=False))
         return 0
     if argv[0] == 'share':
         for p in argv[1:]:

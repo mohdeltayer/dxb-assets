@@ -2055,7 +2055,8 @@ FINAL_ENC = ['-preset', 'medium', '-crf', '18']
 INTER_ENC = ['-preset', 'ultrafast', '-qp', '0']
 CACHE = 'cache'                      # uploads/cache/<key>.mkv
 CACHE_PICTURE = True
-PROFILES = {'breaking': dict(finish=False, enc=['-preset', 'veryfast', '-crf', '20'], music=False)}
+PROFILES = {'breaking': dict(finish=True, enc=['-preset', 'veryfast', '-crf', '20'], music=False)}   # 15 Dec 2026: the
+# breaking profile only saves time (faster encode, no demucs); the picture finish stays, it is part of the look
 TIMES = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'assets', 'render-times.json')
 
 

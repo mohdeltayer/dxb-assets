@@ -159,6 +159,10 @@ def run(path, story=None, log=True):
     try:                                               # less than the full frame fails Final file; the render is kept
         import emptyground as EG                       # so the cover station rebuilds the cover alone (cover-only)
         cf = EG.check(path, until=1.0)
+        if EG.backdrop_on():                           # (Mohammad, 15 Dec 2026, 7): the blurred backdrop, never the
+            bg = EG.body_ground(path)                  # plain ground, behind footage in the body
+            if bg:
+                cf.append('BODY: ' + bg)
         if cf:
             cover_fail = '; '.join(cf)
     except Exception as e:                             # noqa: BLE001

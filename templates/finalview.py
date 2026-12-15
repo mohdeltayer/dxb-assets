@@ -237,6 +237,15 @@ def readback(ref, file=None, outdir=None, root=ROOT):
         except Exception as e:                     # noqa: BLE001
             flags.append({'kind': 'cover_not_full', 'where': 'cover', 'text': f'cover check could not run: {e}'[:120],
                           'why': 'a cover that was not measured is not passed'})
+        try:
+            import emptyground as EG2
+            bg = EG2.body_ground(video) if EG2.backdrop_on(root) else None
+            if bg:
+                flags.append({'kind': 'cover_not_full', 'where': 'body', 'text': bg,
+                              'why': 'the body must show the blurred clip behind the trailer, never the plain ground '
+                                     '(body_backdrop blur, Mohammad 15 Dec 2026); the viewer cannot clear this'})
+        except Exception:                          # noqa: BLE001
+            pass
         n = renders_of(job, root)
         if n > 2 and not job.get('renders_card'):  # (e): more than two renders of one version need an inbox card
             flags.append({'kind': 'renders', 'where': 'job', 'text': f'{n} renders of {os.path.basename(video)}',
