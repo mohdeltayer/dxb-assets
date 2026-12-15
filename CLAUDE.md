@@ -1377,3 +1377,25 @@ renders spent, 2 with no proof of publish), and 3 old "status" records given a "
    to "overdue" for the publish check to prove or close. Never "published" without proof.
 3. The daily desk audit (`outcomes.py`) prints "stale records": records over 24 hours not published, dropped, done,
    bank or held with a reason. Target zero.
+
+## A quick post never replaces the Reel (Mohammad via the advisor, 15 Dec 2026, 20:04 Dubai)
+His words: "posting news quickly doesn't drop posting the reels. I can post a story about a new trailer quickly and then
+post it as a reel + story." Switch: ops/cadence.json "quick_then_reel" (on).
+1. One story, three outputs, one record. A story worth a Reel (a new trailer, a reveal, a date, a big number, an
+   official announcement): (a) the quick post on X and Threads first, as soon as the facts pass the copy edit; (b) the
+   Reel next, through the full line (every station, the final viewing), to Instagram, X and Threads; (c) the Instagram
+   Story after the Reel is live, on the approved Story card. quick_at, reel_at and story_at, each with its Publer
+   evidence, on the same record (templates/storyrecords.py).
+2. A quick post does not close the story: the record stays "quick_out" (Reel owed) until the Reel is published or the
+   story takes an allowed ending (Not for us at the start, Held with a reason, Stopped). "Published as a quick post" is
+   not an ending for a story commissioned as a Reel.
+3. A failed render never downgrades a story to quick-post-only. The station that hit the failure names the fault, fixes
+   it and retries; if the first route cannot work, a simpler template (stills, split, our graphics, the fast profile),
+   never no Reel.
+4. Timing: the Reel within 3 hours of the quick post (`storyrecords.py owed`; the audit line counts a Reel owed over 3
+   hours). Anything new since the quick post (a statement, a number, a date) is in the Reel; its X and Threads text is
+   written fresh, never the quick post's text again.
+5. Small stories never worth a Reel stay quick-post-only, decided at Commission (station 2: `storyrecords.py commission
+   <id> quick`), never after a failure.
+6. The dashboard record keeps "kind" and "published_at" for each output, so the Posted today counts are right.
+This replaces, for Reel stories, "Quick first" item 4: the Instagram Story now follows the Reel, not the quick post.

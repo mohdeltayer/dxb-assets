@@ -5,7 +5,13 @@ A record lives in newsroom/records.json under its story id:
   {"state": ..., "since": ISO, "slot": ISO|null, "note": "...", "published": [{"kind", "published_at", "url"}],
    "published_at": ISO (the first form that went live), "replaced_by": id, "reason": "..."}
 
-States: building, built, scheduled, published, held (with a reason), bank (an evergreen piece not yet used), dropped
+Quick then Reel (Mohammad, 15 Dec 2026, "posting news quickly doesn't drop posting the reels"): one story, three
+outputs, one record. "commission" is "reel" (the default: a story worth a Reel) or "quick" (decided at Commission,
+station 2, never after a failure). A quick post on a Reel story writes quick_at and leaves the record open in state
+"quick_out" (Reel owed); the Reel writes reel_at and closes it "published"; the Instagram Story writes story_at. Each
+carries its Publer evidence (url). A quick-commissioned story closes "published" on its quick post.
+
+States: building, built, scheduled, quick_out (Reel owed), published, held (with a reason), bank (an evergreen piece not yet used), dropped
 (with a reason), done (replaced by a newer version, "replaced_by" names it), overdue (still "scheduled" or "built" more
 than 2 hours past its slot with no proof of publish: the publish check must decide it).
 
@@ -15,6 +21,8 @@ they record a slot; finalview.submitted_log does the same for an Instagram Story
 
     python3 templates/storyrecords.py scheduled <id> --kind reel|quick|story --slot <ISO>
     python3 templates/storyrecords.py published <id> --kind reel|quick|story --at <ISO> [--url U]
+    python3 templates/storyrecords.py commission <id> reel|quick   # station 2: the outputs this story gets
+    python3 templates/storyrecords.py owed             # Reel stories whose quick post is out and Reel is not
     python3 templates/storyrecords.py replaced <old id> <new id>
     python3 templates/storyrecords.py bank <id> [--note N]
     python3 templates/storyrecords.py held <id> --reason R
@@ -37,6 +45,7 @@ KINDS = ('reel', 'quick', 'story')
 CLOSED = ('published', 'dropped', 'done', 'bank')
 OVERDUE_H = 2
 STALE_H = 24
+REEL_DUE_H = 3          # the Reel within 3 hours of the quick post
 
 
 def now():
@@ -110,12 +119,48 @@ def release(sid, kind='reel', at=None, url=None, root=ROOT):
     forms[kind] = dict(forms.get(kind) or {}, state='published')
     first = pub[0]['published_at']
     old = r.get('state')
-    r.update(state='published', since=at, published=pub, published_at=first, forms=forms)
-    if old and old != 'published':
-        r['note'] = f'{kind} live {at} (was: {old})'
+    k = kind if kind in KINDS else 'reel'
+    r[k + '_at'] = at
+    if url:
+        r[k + '_url'] = url
+    reel_live = any(p.get('kind') == 'reel' for p in pub)
+    if reel_live or r.get('commission') == 'quick':
+        state = 'published'
+    elif old in ('published',) and not reel_live and r.get('commission') != 'quick':
+        state = 'quick_out'
+    else:
+        state = 'quick_out' if k in ('quick', 'story') else 'published'
+    r.update(state=state, since=at if state != old else r.get('since', at), published=pub, published_at=first,
+             forms=forms)
+    if old != state:
+        r['note'] = (f'{k} live {at}; Reel owed' if state == 'quick_out' else f'{k} live {at}') + \
+            (f' (was: {old})' if old else '')
     recs[sid] = r
     save(recs, root)
     return r
+
+
+def commission(sid, what, root=ROOT):
+    """Station 2 decides the outputs: "reel" (quick post, Reel, Story) or "quick" (a small story, quick post only)."""
+    recs = load(root)
+    r = recs.get(sid) or {}
+    r['commission'] = 'quick' if what == 'quick' else 'reel'
+    if r['commission'] == 'quick' and r.get('state') == 'quick_out':
+        r['state'] = 'published'
+    recs[sid] = r
+    save(recs, root)
+    return r
+
+
+def owed(at=None, root=ROOT):
+    """[(story id, hours since the quick post)] for Reel stories whose Reel is not live yet."""
+    at = at or now()
+    out = []
+    for sid, r in load(root).items():
+        if r.get('state') == 'quick_out' and r.get('commission') != 'quick':
+            t = _t(r.get('quick_at')) or _t(r.get('since'))
+            out.append((sid, round((at - t).total_seconds() / 3600, 1) if t else None))
+    return sorted(out, key=lambda x: -(x[1] or 0))
 
 
 def replaced(old_id, new_id, root=ROOT):
@@ -171,7 +216,10 @@ def stale(at=None, root=ROOT, recs=None):
 
 
 def audit_line(at=None, root=ROOT):
+    late = [(sid, h) for sid, h in owed(at, root) if h is not None and h > REEL_DUE_H]
     s = stale(at, root)
+    if late:
+        s = s + [(sid, f'Reel owed {h} h after its quick post') for sid, h in late if sid not in dict(s)]
     head = ', '.join(f'{sid} ({st})' for sid, st in s[:5])
     return f'stale records (over 24 h, not published, dropped, done, bank or held with a reason): {len(s)}' + \
         (f' (target 0): {head}' + (' ...' if len(s) > 5 else '') if s else ' (target 0)')
@@ -185,7 +233,8 @@ def rows(since=None, root=ROOT):
         if t0 and (_t(r.get('since')) or t0) < t0:
             continue
         row = {'state': r.get('state'), 'since': r.get('since'), 'updated_at': r.get('since'), 'note': r.get('note', '')}
-        for k in ('published', 'published_at', 'replaced_by', 'reason'):
+        for k in ('published', 'published_at', 'replaced_by', 'reason', 'commission', 'quick_at', 'reel_at', 'story_at',
+                  'quick_url', 'reel_url', 'story_url'):
             if r.get(k):
                 row[k] = r[k]
         out.append({'id': sid, 'data': row})
@@ -206,6 +255,11 @@ def main(argv):
     elif cmd == 'published' and len(argv) >= 2:
         print(json.dumps(release(argv[1], _arg(argv, '--kind', 'reel'), _arg(argv, '--at'), _arg(argv, '--url')),
                          ensure_ascii=False))
+    elif cmd == 'commission' and len(argv) >= 3:
+        print(json.dumps(commission(argv[1], argv[2]), ensure_ascii=False))
+    elif cmd == 'owed':
+        for sid, h in owed():
+            print(f'Reel owed: {sid} ({h} h since the quick post)')
     elif cmd == 'replaced' and len(argv) >= 3:
         print(json.dumps(replaced(argv[1], argv[2]), ensure_ascii=False))
     elif cmd == 'bank' and len(argv) >= 2:

@@ -86,5 +86,7 @@
  "story_spacing_min": 60,
  "quick_first": true,
  "quick_first_note": "Quick first, Reel after (Mohammad via advisor, 15 Dec 2026): every story that passes Commission gets its X and Threads quick post as soon as its two lines pass the copy and fact edit and its official image (quick-image.yml) is ready, never waiting for the Reel, the render or the tray; tray stories go out as quick posts at once and stay eligible for a roundup. Target one every quick_target_min from 08:00 to 24:00 Dubai, at least quick_spacing_min apart, never two in a row on one game; submitted on every run before Reels; the digest and server watch read on every half-hourly run. false: the old order.",
- "quick_target_min": 30
+ "quick_target_min": 30,
+ "quick_then_reel": true,
+ "quick_then_reel_note": "One story, three outputs, one record (Mohammad via the advisor, 15 Dec 2026, 20:04 Dubai: 'posting news quickly doesn't drop posting the reels'). A story worth a Reel gets the quick post first, the Reel next through the full line (target within 3 hours of the quick post, fresh X and Threads text, anything new since the quick post carried), then the Instagram Story after the Reel is live. quick_at, reel_at, story_at on one record (templates/storyrecords.py). A quick post never closes a Reel story; a failed render never downgrades it (the station fixes and retries, then a simpler template: stills, split, our graphics). Quick-only only when Commission (station 2) decides it."
 }
