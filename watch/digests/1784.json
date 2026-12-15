@@ -1,0 +1,95 @@
+{
+ "schema": 1,
+ "file": "digest",
+ "generated_at": "2026-12-15T16:52:15Z",
+ "seq": 1784,
+ "kind": "hourly",
+ "since": "2026-12-15T15:52:06Z",
+ "official": [
+  {
+   "id": 45427,
+   "source": "PlayStation (YouTube)",
+   "source_kind": "youtube",
+   "title": "Monster Jam Mania - Announcement Trailer | PS5 Games",
+   "url": "https://www.youtube.com/watch?v=QWeSB4uojvQ",
+   "published": "2026-12-15T16:00Z",
+   "first_seen": "2026-12-15T16:15:04Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i2.ytimg.com/vi/QWeSB4uojvQ/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=QWeSB4uojvQ"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1783,
+   "digest_seq": 1784,
+   "big": false,
+   "footage": [
+    {
+     "link": "https://video.akamai.steamstatic.com/store_trailers/3873070/967468199/6b155152a7fb70ddbfcfabb36a395dc7d4cbf602/1796375060/hls_264_master.m3u8?t=1797350405",
+     "from": "steam",
+     "resolution": "1920x1080",
+     "length": 67.7,
+     "job": {
+      "file": "monster-jam-mania-monster-jam-mania-announcement-trailer.mp4",
+      "steam": 3873070,
+      "trailer": "Monster Jam Mania™ - Announcement Trailer",
+      "start": 0,
+      "seconds": 120,
+      "trailer_id": "3873070"
+     },
+     "decode_clean": true,
+     "checked": true,
+     "logo": "clean"
+    }
+   ],
+   "footage_meta": {
+    "game": "Monster Jam Mania",
+    "looked": [
+     "Steam (app 3873070)"
+    ],
+    "rejected": []
+   }
+  }
+ ],
+ "outlets": [],
+ "failed": [],
+ "not_covered": [
+  {
+   "name": "Official X accounts",
+   "reason": "the public timeline answers 429 to repeated reads (removed 21 Nov 2026); read by the Grok Fast Watch, the scout digest and the Verifier"
+  },
+  {
+   "name": "Konami JP topics",
+   "reason": "the list is drawn by script (the page carries one topic); Konami is read through Google News (konami.com) since 21 Nov 2026"
+  },
+  {
+   "name": "Activision YouTube uploads",
+   "reason": "the Activision channel feed is read but has had no upload since June 2024; Call of Duty news comes from the Call of Duty channel"
+  },
+  {
+   "name": "PS Store UAE/Saudi, Xbox and Steam regional prices",
+   "reason": "price watching is its own job (scout audit section 6), not part of this service"
+  },
+  {
+   "name": "Sony Group press, GitHub releases",
+   "reason": "answer 403 to a script (Epic Games is read through Google News since 21 Nov 2026)"
+  },
+  {
+   "name": "Saudi Esports Federation, GEA, UAE gaming bodies",
+   "reason": "refuse automated reads or carry no feed"
+  }
+ ],
+ "watcher": {
+  "host": "dxb-render-1",
+  "last_poll_at": "2026-12-15T16:50:05Z",
+  "sources_enabled": 112,
+  "sources_ok": 111,
+  "sources_failing": 0,
+  "failed": []
+ }
+}
