@@ -60,13 +60,22 @@
  "stations": {
   "text_fit": {
    "result": "fixed",
-   "at": "2026-12-15T08:11:04Z",
-   "what": "lines 1-6: re-broken at whole clauses; lines 1-6: smaller text block: 48 px"
+   "at": "2026-12-15T08:11:54Z",
+   "what": "lines 1-5: rewrapped"
   },
   "date": {
    "result": "fixed",
    "at": "2026-12-15T08:10:57Z",
    "what": "only a relay's or a read time before it (15 Dec 07:30Z): 6 h before it, within its day; first report 15 Dec 01:30Z (was 15 Dec 07:30Z: a relay's time); deadline 16 Dec 08:10Z (an update with no time: 24 h from the door, 24 h 00 min left), B"
+  },
+  "assets": {
+   "result": "fallback",
+   "at": "2026-12-15T08:11:54Z",
+   "what": "no official picture of Spyro (trailer, primary page, Steam): the story goes out as a quick post and the Reel waits (B5)"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-15T08:11:54Z"
   }
  },
  "stations_log": [
@@ -81,6 +90,23 @@
    "at": "2026-12-15T08:10:57Z",
    "what": "only a relay's or a read time before it (15 Dec 07:30Z): 6 h before it, within its day; first report 15 Dec 01:30Z (was 15 Dec 07:30Z: a relay's time); deadline 16 Dec 08:10Z (an update with no time: 24 h from the door, 24 h 00 min left), B",
    "station": "date"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-15T08:11:54Z",
+   "what": "lines 1-5: rewrapped",
+   "station": "text_fit"
+  },
+  {
+   "result": "fallback",
+   "at": "2026-12-15T08:11:54Z",
+   "what": "no official picture of Spyro (trailer, primary page, Steam): the story goes out as a quick post and the Reel waits (B5)",
+   "station": "assets"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-15T08:11:54Z",
+   "station": "sound"
   }
  ],
  "first_report_at": "2026-12-15T01:30:00Z",

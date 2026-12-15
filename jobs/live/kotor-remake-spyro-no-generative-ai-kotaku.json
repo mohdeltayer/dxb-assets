@@ -142,7 +142,7 @@
     [
      "حتى في البرمجة،\nوقالا إن البشر وحدهم يصنعونها",
      {
-      "size": 54
+      "size": 48
      }
     ]
    ]
@@ -154,7 +154,7 @@
     [
      "وقال فريق Toys for Bob الشيء نفسه\nعن لعبة Spyro: A Realm Beyond",
      {
-      "size": 54
+      "size": 48
      }
     ]
    ]
@@ -166,7 +166,7 @@
     [
      "ولم تنشر الشركتان بيانًا\nمنفصلًا بحسب ما وجدنا",
      {
-      "size": 54
+      "size": 48
      }
     ]
    ]
@@ -250,8 +250,17 @@
  "stations": {
   "text_fit": {
    "result": "fixed",
-   "at": "2026-12-15T08:11:04Z",
-   "what": "lines 1-6: re-broken at whole clauses; lines 1-6: smaller text block: 48 px"
+   "at": "2026-12-15T08:11:54Z",
+   "what": "lines 1-5: rewrapped"
+  },
+  "assets": {
+   "result": "fallback",
+   "at": "2026-12-15T08:11:54Z",
+   "what": "no official picture of Spyro (trailer, primary page, Steam): the story goes out as a quick post and the Reel waits (B5)"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-15T08:11:54Z"
   }
  },
  "stations_log": [
@@ -260,6 +269,41 @@
    "at": "2026-12-15T08:11:04Z",
    "what": "lines 1-6: re-broken at whole clauses; lines 1-6: smaller text block: 48 px",
    "station": "text_fit"
+  },
+  {
+   "result": "fallback",
+   "at": "2026-12-15T08:11:54Z",
+   "what": "no official picture of Spyro (trailer, primary page, Steam): the story goes out as a quick post and the Reel waits (B5)",
+   "station": "assets"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-15T08:11:54Z",
+   "what": "lines 1-5: rewrapped",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-15T08:11:54Z",
+   "station": "sound"
+  }
+ ],
+ "quick_only": true,
+ "quick_only_reason": "no official picture of Spyro (trailer, primary page, Steam): the story goes out as a quick post and the Reel waits (B5)",
+ "max_zoom": 2.0,
+ "line": {
+  "hash": "1214923d16c49201",
+  "done": [
+   "assets",
+   "sound",
+   "text_fit"
+  ],
+  "at": "2026-12-15T08:11:54Z"
+ },
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
   }
  ]
 }
