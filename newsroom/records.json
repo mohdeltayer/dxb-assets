@@ -1206,21 +1206,27 @@
    },
    "reel": {
     "slot": "2026-12-15T22:05:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-15T22:05:00Z (was: quick_out)",
+  "note": "reel live 2026-12-15T22:08:12Z (was: scheduled)",
   "published": [
    {
     "kind": "quick",
     "published_at": "2026-12-15T07:40:00Z"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-15T22:12:55Z"
    }
   ],
   "published_at": "2026-12-15T07:40:00Z",
   "quick_at": "2026-12-15T07:40:00Z",
-  "since": "2026-12-15T21:12:45Z",
+  "reel_at": "2026-12-15T22:12:55Z",
+  "since": "2026-12-15T22:08:12Z",
   "slot": "2026-12-15T22:05:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-15-kotor-remake-spyro-no-generative-ai-kotaku": {
   "commission": "reel",
