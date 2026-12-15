@@ -29,8 +29,8 @@
   }
  ],
  "ladder": [],
- "job_to_pass_min": 5.1,
- "at": "2026-12-15T02:23:48Z",
+ "job_to_pass_min": 9.1,
+ "at": "2026-12-15T02:28:48Z",
  "findings": [],
  "notes": [
   "length 45.2 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
@@ -98,15 +98,14 @@
  "stations": {},
  "job_path": "jobs/done/wow-eclipse-12-2-delayed-mid-february-blizzard.json",
  "stage_minutes": {
-  "queue": 0.03,
-  "setup": 0.15,
-  "fetch": 0.8,
-  "shots": 0.05,
-  "checks": 0.12,
-  "render": 3.05,
-  "after": 0.35,
-  "upload": 0.08,
-  "job": 4.38
+  "queue": 4.65,
+  "setup": 0.13,
+  "fetch": 0.16,
+  "shots": 0.06,
+  "checks": 0.11,
+  "render": 3.08,
+  "after": 0.34,
+  "job": 3.75
  },
  "job_after_autofix": {
   "name": "wow-eclipse-12-2-delayed-mid-february-blizzard",
