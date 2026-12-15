@@ -12,14 +12,6 @@
    "detail": "no official footage found for Xbox Wire, PC Gamer, Dungeons & Dragons: those blocks keep the story's footage"
   },
   {
-   "stage": "headline",
-   "detail": "headline cut to two lines at the fixed 76 px: «سيعتمد ريميك KOTOR على\nقتال فوري مع إيقاف تكتيكي» -> «سيعتمد ريميك KOTOR على قتال فوري مع إيقاف»"
-  },
-  {
-   "stage": "headline",
-   "detail": "headline cut to two lines at the fixed 76 px: «سيعتمد ريميك KOTOR على\nقتال فوري مع إيقاف تكتيكي» -> «سيعتمد ريميك KOTOR على قتال فوري مع إيقاف»"
-  },
-  {
    "stage": "credit",
    "detail": "credit ladder step 6 (two lines): «المصدر: PC Gamer · اللقطات: من اللعبة الأصلية لعام 2003» -> «المصدر: PC Gamer / اللقطات: من اللعبة الأصلية لعام 2003» at 40 px"
   },
@@ -29,11 +21,11 @@
   },
   {
    "stage": "smear",
-   "detail": "ValueError: /home/runner/actions-runner/_work/dxb-assets/dxb-assets/cards/2026-12/kotor-remake-drops-dnd-mechanics-party-tactical-pc-gamer-reel-v1.mp4: blocky smear at 25.10 to 25.50 s (peak 25.7); look at the frames, then re-fetch the source or pass block_ok=[[t0, t1, reason]]"
+   "detail": "ValueError: /home/runner/actions-runner/_work/dxb-assets/dxb-assets/cards/2026-12/kotor-remake-drops-dnd-mechanics-party-tactical-pc-gamer-reel-v1.mp4: blocky smear at 25.10 to 25.47 s (peak 25.7); look at the frames, then re-fetch the source or pass block_ok=[[t0, t1, reason]]"
   },
   {
    "stage": "fill",
-   "detail": "ValueError: an empty band in the finished Reel (no empty band at any second, Mohammad 8 Nov 2026): 1.70 s: 196 px of empty band from y 592; 4.34 s: 196 px of empty band from y 592; 18.86 s: 236 px of empty band from y 592. Keep the headline in the top band and a line in the bottom band at every second (showcase layout), or fill the frame cropped to the subject."
+   "detail": "ValueError: an empty band in the finished Reel (no empty band at any second, Mohammad 8 Nov 2026): 1.70 s: 200 px of empty band from y 588; 4.34 s: 200 px of empty band from y 588; 18.86 s: 240 px of empty band from y 588. Keep the headline in the top band and a line in the bottom band at every second (showcase layout), or fill the frame cropped to the subject."
   }
  ],
  "ladder": [
@@ -134,20 +126,19 @@
    "why": "audio split not applied (breaking: speed first) on a trailer track under 14 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or our bed.; our bed"
   }
  ],
- "job_to_pass_min": 7.7,
- "at": "2026-12-15T17:25:30Z",
+ "job_to_pass_min": 8.1,
+ "at": "2026-12-15T18:13:08Z",
  "findings": [],
  "notes": [
   "length 31.0 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
   "source quality: kotor-remake-microsoft-store-page-trailer-gematsu-kotor-opening-crawl.mp4: low bitrate 1.0 Mbps (floor 1.2 Mbps for 640x272 at 30 fps) (lowbit)",
   "render_job: audio split: not applied, audio as rendered; reason breaking: speed first",
   "render_job: audio split fallback: our bed (audio split not applied (breaking: speed first) on a trailer track under 14 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or our bed.); bed:breaking",
-  "render_job: lifeless: {\"score\": 31.8, \"still_share\": 0.238, \"longest_still\": 1.9, \"cuts_per_10s\": 0.31, \"held_under_text\": 0.0, \"secs\": 31.9, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}",
-  "estimate: headline: 25 characters on one line with a Latin name: about 22 fit; cut or rebreak (estimate; the server font check is final)"
+  "render_job: lifeless: {\"score\": 31.8, \"still_share\": 0.238, \"longest_still\": 1.9, \"cuts_per_10s\": 0.31, \"held_under_text\": 0.0, \"secs\": 31.9, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
  ],
  "autofixed": [],
- "job_sha": "11802f4c9f15632984450f2095f356b36a8f69a0",
- "dispatches": 3,
+ "job_sha": "a3c1f8c22bec893930eaea9833df395da3fdaecf",
+ "dispatches": 4,
  "source_summary": {
   "min_height": 272,
   "max_zoom": 1.69,
@@ -168,14 +159,13 @@
  "stations": {},
  "job_path": "jobs/done/kotor-remake-drops-dnd-mechanics-party-tactical-pc-gamer.json",
  "stage_minutes": {
-  "queue": 0.02,
-  "setup": 0.12,
-  "fetch": 0.21,
-  "shots": 0.11,
-  "checks": 1.43,
-  "render": 3.62,
-  "after": 1.21,
-  "upload": 0.15,
-  "job": 6.58
+  "queue": 0.03,
+  "setup": 0.13,
+  "fetch": 0.23,
+  "shots": 0.12,
+  "checks": 1.5,
+  "render": 3.78,
+  "after": 1.25,
+  "job": 6.88
  }
 }
