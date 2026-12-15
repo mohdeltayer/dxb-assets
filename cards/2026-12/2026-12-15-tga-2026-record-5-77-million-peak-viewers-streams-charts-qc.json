@@ -1,229 +1,382 @@
 {
  "name": "2026-12-15-tga-2026-record-5-77-million-peak-viewers-streams-charts",
- "out": "cards/2026-12/2026-12-15-tga-2026-record-5-77-million-peak-viewers-streams-charts-reel-v1.mp4",
+ "out": "cards/2026-12/2026-12-15-tga-2026-record-5-77-million-peak-viewers-streams-charts-reel-v2.mp4",
  "verdict": "pass",
  "warnings": [
   {
    "stage": "game footage",
-   "detail": "no official footage found for Streams Charts, Spark, GTA VI: those blocks keep the story's footage"
+   "detail": "no official footage found for Streams Charts, Game, Spark: those blocks keep the story's footage"
+  },
+  {
+   "stage": "shot gate",
+   "detail": "shot 4 (gta6-launch-master.mp4 27.19 s): crosses the trailer's scene cut at 27.83 s (shot 27.19 to 30.09 s; up to the cut it holds 0.60 s); is letterboxed on this stretch (960 of 1080 rows of picture); no clean start of 2.90 s within 12 s: pick another stretch or shorten the shot shot_timing",
+   "shot": 4
+  },
+  {
+   "stage": "shot gate",
+   "detail": "shot 5 (gta6-launch-master.mp4 30.47 s): crosses the trailer's scene cut at 32.80 s (shot 30.47 to 33.37 s; up to the cut it holds 2.29 s); is letterboxed on this stretch (960 of 1080 rows of picture); no clean start of 2.90 s within 12 s: pick another stretch or shorten the shot shot_timing",
+   "shot": 5
+  },
+  {
+   "stage": "headline",
+   "detail": "headline cut to two lines at the fixed 76 px: «حفل The Game Awards\nيسجّل 5.77 مليون مشاهد\nفي ذروته» -> «حفل The Game Awards يسجّل 5.77 مليون مشاهد»"
   },
   {
    "stage": "credit",
-   "detail": "credit ladder step 6 (two lines): «المصدر: Streams Charts · اللقطات: GTA VI الفائزة بلعبة العام» -> «المصدر: Streams Charts / اللقطات: GTA VI الفائزة بلعبة العام» at 40 px"
+   "detail": "source line ladder: «Streams Charts، عبر Game*Spark، والصور من الموقع الرسمي لحفل The Game Awards‏  ·  ‏15 ديسمبر 09:15Z» -> «المصدر: Streams Charts‏  ·  ‏15 ديسمبر 09:15Z» at 32 px (drawn pixels inside x 96 to 910)"
+  },
+  {
+   "stage": "pace",
+   "detail": "pace: nothing changes for 4.4 s at 0.0, 4.5 s at 4.6, 5.2 s at 9.4, 6.7 s at 14.8 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
+  },
+  {
+   "stage": "headline",
+   "detail": "headline cut to two lines at the fixed 76 px: «حفل The Game Awards\nيسجّل 5.77 مليون مشاهد\nفي ذروته» -> «حفل The Game Awards يسجّل 5.77 مليون مشاهد»"
+  },
+  {
+   "stage": "credit",
+   "detail": "source line ladder: «Streams Charts، عبر Game*Spark، والصور من الموقع الرسمي لحفل The Game Awards‏  ·  ‏15 ديسمبر 09:15Z» -> «المصدر: Streams Charts‏  ·  ‏15 ديسمبر 09:15Z» at 32 px (drawn pixels inside x 96 to 910)"
+  },
+  {
+   "stage": "credit",
+   "detail": "credit ladder step 6 (two lines): «المصدر: Streams Charts عبر Game*Spark · الصور: الموقع الرسمي لحفل The Game Awards» -> «المصدر: Streams Charts عبر Game*Spark / الصور: الموقع الرسمي لحفل The Game Awards» at 40 px"
+  },
+  {
+   "stage": "credit",
+   "detail": "credit ladder step 6 (two lines): «المصدر: Streams Charts عبر Game*Spark · اللقطات: GTA VI، الفائزة بلعبة العام في الحفل» -> «المصدر: Streams Charts عبر Game*Spark / اللقطات: GTA VI, الفائزة بلعبة العام في الحفل» at 40 px"
   },
   {
    "stage": "credit",
    "detail": "credit row opened on 'Streams Char': «المصدر:» put in front"
+  },
+  {
+   "stage": "lifeless",
+   "detail": "lifeless score 71.1 (still_share 0.738, longest still 6.3 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
   }
  ],
  "ladder": [
   {
    "kind": "picture",
-   "slot": 0,
-   "step": "a",
-   "why": "gta6-launch-master.mp4 at 57.15 s: a proven stretch from the footage library"
-  },
-  {
-   "kind": "picture",
-   "slot": 2,
-   "step": "a",
-   "why": "gta6-launch-master.mp4 at 39.1 s: a proven stretch from the footage library"
-  },
-  {
-   "kind": "picture",
-   "slot": 3,
-   "step": "a",
-   "why": "gta6-launch-master.mp4 at 47.3 s: a proven stretch from the footage library"
-  },
-  {
-   "kind": "picture",
    "slot": 4,
    "step": "a",
-   "why": "gta6-launch-master.mp4 at 36.55 s: a proven stretch from the footage library"
+   "why": "letterbox, cut: kept as a crop, check waived"
   },
   {
    "kind": "picture",
    "slot": 5,
    "step": "a",
-   "why": "gta6-launch-master.mp4 at 42.8 s: a proven stretch from the footage library"
-  },
-  {
-   "kind": "picture",
-   "slot": 6,
-   "step": "a",
-   "why": "gta6-launch-master.mp4 at 50.3 s: a proven stretch from the footage library"
-  },
-  {
-   "kind": "picture",
-   "slot": 7,
-   "step": "a",
-   "why": "gta6-launch-master.mp4 at 68.54 s: a proven stretch from the footage library"
-  },
-  {
-   "kind": "picture",
-   "slot": 8,
-   "step": "a",
-   "why": "gta6-launch-master.mp4 at 61.22 s: a proven stretch from the footage library"
-  },
-  {
-   "kind": "picture",
-   "slot": 9,
-   "step": "a",
-   "why": "gta6-launch-master.mp4 at 72.26 s: a proven stretch from the footage library"
-  },
-  {
-   "kind": "picture",
-   "slot": 10,
-   "step": "a",
-   "why": "gta6-launch-master.mp4 at 54.91 s for 2.2 s: no clean stretch read, evenly spaced crop"
-  },
-  {
-   "kind": "picture",
-   "slot": 11,
-   "step": "a",
-   "why": "gta6-launch-master.mp4 at 65.07 s for 2.21 s: no clean stretch read, evenly spaced crop"
-  },
-  {
-   "kind": "picture",
-   "slot": 12,
-   "step": "a",
-   "why": "gta6-launch-master.mp4 at 71.24 s for 2.21 s: no clean stretch read, evenly spaced crop"
-  },
-  {
-   "kind": "picture",
-   "slot": 13,
-   "step": "a",
-   "why": "gta6-launch-master.mp4 at 77.42 s for 2.2 s: no clean stretch read, evenly spaced crop"
-  },
-  {
-   "kind": "picture",
-   "slot": 14,
-   "step": "a",
-   "why": "gta6-launch-master.mp4 at 83.59 s for 2.2 s: no clean stretch read, evenly spaced crop"
-  },
-  {
-   "kind": "picture",
-   "slot": 12,
-   "step": "a",
-   "why": "gtavi-trailer-2.mp4 at 7.42 s: moved off a repeated moment (respread)"
-  },
-  {
-   "kind": "picture",
-   "slot": 0,
-   "step": "a",
-   "why": "blocked (two women in costume on a club stage): moved to gta6-launch-master.mp4 at 30.07 s (evenly spaced)"
-  },
-  {
-   "kind": "picture",
-   "slot": 2,
-   "step": "a",
-   "why": "blocked (couple in a shower; a dancer in a red-lit club): moved to gta6-launch-master.mp4 at 27.19 s (evenly spaced)"
+   "why": "letterbox, cut: kept as a crop, check waived"
   },
   {
    "kind": "picture",
    "slot": 4,
-   "step": "a",
-   "why": "blocked (couple in a shower; a dancer in a red-lit club): moved to gta6-launch-master.mp4 at 10.43 s (evenly spaced)"
+   "step": "frames",
+   "why": "moved to gta6-launch-master.mp4 at 10.34 s (face cut by the edge; soft or blurred (2.1); too dark)"
   },
   {
    "kind": "picture",
    "slot": 5,
+   "step": "frames",
+   "why": "moved to gta6-launch-master.mp4 at 6.99 s (soft or blurred (1.5); soft or blurred (1.6))"
+  },
+  {
+   "kind": "text",
+   "slot": "line 1",
    "step": "a",
-   "why": "blocked (kissing in a shower; suggestive dancing in a pink-lit club): moved to gta6-launch-master.mp4 at 40.83 s (evenly spaced)"
-  },
-  {
-   "kind": "picture",
-   "slot": 6,
-   "step": "a",
-   "why": "blocked (prison shower: bare legs with an ankle monitor (final viewing, 15 Dec)): moved to gta6-launch-master.mp4 at 7.04 s (evenly spaced)"
-  },
-  {
-   "kind": "picture",
-   "slot": 9,
-   "step": "a",
-   "why": "blocked (dancer in a sequin dress; dancers in a club tank): moved to gta6-launch-master.mp4 at 3.68 s (evenly spaced)"
-  },
-  {
-   "kind": "picture",
-   "slot": 13,
-   "step": "b",
-   "why": "blocked (title card: GTA VI logo and OUT NOW end slate): moved to gtavi-trailer-2.mp4 at 13.8 s (evenly spaced)"
-  },
-  {
-   "kind": "picture",
-   "slot": 14,
-   "step": "b",
-   "why": "blocked (end slate): moved to gtavi-trailer-2.mp4 at 20.55 s (evenly spaced)"
+   "why": "4.1 s of 5.1 s: shot 2 lengthened by 1.12 s"
   }
  ],
- "job_to_pass_min": 13.5,
- "at": "2026-12-15T17:57:10Z",
+ "job_to_pass_min": 7.8,
+ "at": "2026-12-15T19:07:08Z",
  "findings": [],
  "notes": [
-  "length 36.8 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "length 26.9 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "pace: nothing changes for 4.4 s at 0.0, 4.5 s at 4.6, 5.2 s at 9.4, 6.7 s at 14.8 (change every 4 s)",
   "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
-  "smear check: exempt 2.40 to 8.60 s (our own cards)",
-  "render_job: lifeless: {\"score\": 24.7, \"still_share\": 0.145, \"longest_still\": 3.1, \"cuts_per_10s\": 1.78, \"held_under_text\": 0.061, \"secs\": 39.3, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+  "smear check: exempt 3.40 to 10.56 s (our own cards)",
+  "render_job: lifeless: {\"score\": 71.1, \"still_share\": 0.738, \"longest_still\": 6.3, \"cuts_per_10s\": 0.36, \"held_under_text\": 0.004, \"secs\": 27.9, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}",
+  "estimate: headline: 3 lines: the live path sets three lines at 60 px (estimate)"
  ],
- "autofixed": [],
- "job_sha": "aee6fb11b1c33754293f582ea5a5f29385faf2b2",
- "dispatches": 5,
+ "autofixed": [
+  {
+   "where": "lines 1-3",
+   "rule": "lines",
+   "what": "line 2 does not fit two visual lines at 56 px: cut again as 3 full sentences or clauses across the same shots (23 Nov 2026)",
+   "before": [
+    "حقق الحفل رقمًا قياسيًا للعام الخامس على التوالي،",
+    "وارتفعت الذروة بنسبة 32.7 بالمئة عن العام الماضي، وبُثّ الحفل على أكثر من 6,700 قناة.",
+    "وفازت GTA VI بثماني جوائز بينها لعبة العام، وهي الأكثر في الحفل."
+   ],
+   "after": [
+    "حقق الحفل رقمًا قياسيًا للعام\nالخامس على التوالي، وارتفعت الذروة",
+    "بنسبة 32.7 بالمئة عن العام الماضي،\nوبُثّ الحفل على أكثر من 6,700 قناة",
+    "وفازت GTA VI بثماني جوائز بينها\nلعبة العام، وهي الأكثر في الحفل"
+   ]
+  }
+ ],
+ "job_sha": "0eb37d87be23abea822966547836131d186ed304",
+ "dispatches": 6,
  "source_summary": {
   "min_height": 1080,
-  "max_zoom": 0.56,
+  "max_zoom": 1.39,
   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
-  "max_fill_zoom": 2.22,
+  "max_fill_zoom": 2.0,
   "lowbit_shots": 0
  },
  "quality": "base",
- "final_enc": "breaking",
+ "final_enc": "-preset medium -crf 18",
  "look_frames": [
   "cards/2026-12/2026-12-15-tga-2026-record-5-77-million-peak-viewers-streams-charts-look-1.jpg",
   "cards/2026-12/2026-12-15-tga-2026-record-5-77-million-peak-viewers-streams-charts-look-2.jpg",
   "cards/2026-12/2026-12-15-tga-2026-record-5-77-million-peak-viewers-streams-charts-look-3.jpg"
  ],
  "person_shown": "n/a",
- "sound": "bed:breaking (numbers Reel: our bed, the trailer track ignored (station F1))",
- "shot_read": {
-  "secs": 0.0,
-  "files": {
-   "gta6-launch-master.mp4": {
-    "secs": 0.0,
-    "cached": true,
-    "stages": {
-     "decode": 11.8,
-     "autofocus": 25.5,
-     "ocr": 25.5,
-     "smear": 26.5,
-     "scenes": 26.7
-    },
-    "incomplete": null
-   },
-   "gtavi-trailer-2.mp4": {
-    "secs": 0.0,
-    "cached": true,
-    "stages": {
-     "decode": 22.5,
-     "autofocus": 48.7,
-     "ocr": 48.7,
-     "smear": 53.6,
-     "scenes": 54.0
-    },
-    "incomplete": null
-   }
-  }
- },
+ "sound": "bed:neon_c (numbers Reel: our bed, the trailer track ignored (station F1))",
+ "shot_read": null,
  "stations": {},
  "job_path": "jobs/done/2026-12-15-tga-2026-record-5-77-million-peak-viewers-streams-charts.json",
  "stage_minutes": {
   "queue": 0.03,
-  "setup": 0.13,
-  "fetch": 2.63,
-  "shots": 0.09,
-  "checks": 0.68,
-  "render": 7.62,
-  "after": 1.35,
-  "upload": 0.15,
-  "job": 12.38
+  "setup": 0.18,
+  "fetch": 0.22,
+  "shots": 1.33,
+  "checks": 2.28,
+  "render": 2.23,
+  "after": 0.39,
+  "job": 6.47
+ },
+ "job_after_autofix": {
+  "name": "2026-12-15-tga-2026-record-5-77-million-peak-viewers-streams-charts",
+  "story": "2026-12-15-tga-2026-record-5-77-million-peak-viewers-streams-charts",
+  "footage_source": "https://thegameawards.com/",
+  "kind_news": "numbers",
+  "story_class": "numbers",
+  "story_class_why": "kind numbers",
+  "skin_why": "genre industry: its kit is not built yet (skins.KITS scifi, fantasy)",
+  "built_by": "server-slip",
+  "render_lane": "server",
+  "out": "cards/2026-12/2026-12-15-tga-2026-record-5-77-million-peak-viewers-streams-charts-reel-v2.mp4",
+  "footage": [
+   {
+    "file": "tga-2026-cover-art-logo.jpg",
+    "repo": "live/2026-12-15/tga/tga-2026-cover-art-logo.jpg",
+    "kind": "keyart",
+    "subject": true,
+    "note": "official The Game Awards art (thegameawards.com mobile background) with the show's official logotype SVG, composed 9:16 for the cover"
+   },
+   {
+    "file": "tga-2026-keyart.jpg",
+    "repo": "live/2026-12-15/tga/tga-2026-keyart.jpg",
+    "kind": "still",
+    "note": "thegameawards.com og:image, 2026 key art 16:9"
+   },
+   {
+    "file": "tga-2026-statue.jpg",
+    "repo": "live/2026-12-15/tga/tga-2026-statue.jpg",
+    "kind": "still",
+    "note": "thegameawards.com official statue art"
+   },
+   {
+    "file": "tga-2026-statue-portrait.jpg",
+    "repo": "live/2026-12-15/tga/tga-2026-statue-portrait.jpg",
+    "kind": "still",
+    "note": "thegameawards.com official mobile art"
+   },
+   {
+    "file": "tga-2026-ground.jpg",
+    "repo": "live/2026-12-15/tga/tga-2026-ground.jpg",
+    "kind": "still",
+    "note": "thegameawards.com official page background, under the figure card"
+   },
+   {
+    "file": "gta6-launch-master.mp4",
+    "repo": "live/2026-11-20/gta6-launch-1080.mp4",
+    "stand_in": "GTA VI",
+    "game": "GTA VI",
+    "note": "Rockstar's official launch trailer, only on the line about GTA VI's eight awards, credited on screen"
+   }
+  ],
+  "shots": [
+   [
+    "tga-2026-keyart.jpg",
+    0.0,
+    3.0,
+    0.5
+   ],
+   [
+    "2026-12-15-tga-2026-record-5-77-million-peak-viewers-streams-charts-gfx-figure.png",
+    0.0,
+    4.2,
+    null
+   ],
+   [
+    "tga-2026-statue-portrait.jpg",
+    0.0,
+    4.7,
+    0.6
+   ],
+   [
+    "tga-2026-statue.jpg",
+    0.0,
+    7.3,
+    0.5
+   ],
+   [
+    "gta6-launch-master.mp4",
+    27.19,
+    2.9,
+    null
+   ],
+   [
+    "gta6-launch-master.mp4",
+    30.47,
+    2.9,
+    null
+   ]
+  ],
+  "lines": [
+   [
+    2,
+    2,
+    [
+     [
+      "حقق الحفل رقمًا قياسيًا للعام\nالخامس على التوالي، وارتفعت الذروة",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    3,
+    3,
+    [
+     [
+      "بنسبة 32.7 بالمئة عن العام الماضي،\nوبُثّ الحفل على أكثر من 6,700 قناة",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    4,
+    5,
+    [
+     [
+      "وفازت GTA VI بثماني جوائز بينها\nلعبة العام، وهي الأكثر في الحفل",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    3,
+    "المصدر: Streams Charts عبر Game*Spark · الصور: الموقع الرسمي لحفل The Game Awards",
+    {
+     "size": 34,
+     "band": true
+    }
+   ],
+   [
+    4,
+    5,
+    "المصدر: Streams Charts عبر Game*Spark · اللقطات: GTA VI، الفائزة بلعبة العام في الحفل",
+    {
+     "size": 34,
+     "band": true
+    }
+   ]
+  ],
+  "spoken": "حقق الحفل رقمًا قياسيًا للعام الخامس على التوالي، بحسب منصة Streams Charts التي نقلت أرقامها Game*Spark. وارتفعت الذروة بنسبة 32.7 بالمئة عن العام الماضي، وبُثّ الحفل على أكثر من 6,700 قناة. وفازت GTA VI بثماني جوائز بينها لعبة العام، وهي الأكثر في الحفل.",
+  "headline": "حفل The Game Awards\nيسجّل 5.77 مليون مشاهد\nفي ذروته",
+  "label": "تقرير",
+  "game": "The Game Awards 2026",
+  "game_short": "The Game Awards",
+  "game_key": "the game awards 2026",
+  "genre": [
+   "industry"
+  ],
+  "texts": {
+   "instagram": "تقرير: The Game Awards 2026 يحقق 5.77 مليون مشاهد في الذروة\n\nسجّل الحفل ذروة بلغت 5.77 مليون مشاهد متزامن، بزيادة 32.7% عن العام الماضي، وهو رقم قياسي للعام الخامس على التوالي. بُثّ على أكثر من 6,700 قناة بإجمالي نحو 22.6 مليون ساعة مشاهدة، وتجاوزت قناته الرسمية على يوتيوب 2.2 مليون مشاهد متزامن. وفازت GTA VI بثماني جوائز بينها لعبة العام.\n\nالمصدر: Streams Charts، عبر Game*Spark.\n\n#ألعاب #أخبار_الألعاب #TheGameAwards #GTAVI",
+   "x": "تقرير: سجّل حفل The Game Awards 2026 ذروة بلغت 5.77 مليون مشاهد متزامن، بزيادة 32.7% عن العام الماضي، وهو رقم قياسي للعام الخامس على التوالي، بحسب Streams Charts عبر Game*Spark.",
+   "threads": "تقرير: سجّل حفل The Game Awards 2026 ذروة بلغت 5.77 مليون مشاهد متزامن، بزيادة 32.7% عن العام الماضي، وهو رقم قياسي للعام الخامس على التوالي.\n\nوبُثّ الحفل على أكثر من 6,700 قناة، وبلغ إجمالي وقت المشاهدة نحو 22.6 مليون ساعة، وتجاوزت قناته الرسمية على يوتيوب 2.2 مليون مشاهد متزامن.\n\nالمصدر: Streams Charts، عبر Game*Spark",
+   "reel_x": "تقرير: بُثّ حفل The Game Awards 2026 على أكثر من 6,700 قناة وبلغت ذروته 5.77 مليون مشاهد متزامن، بحسب Streams Charts.",
+   "reel_threads": "تقرير: بُثّ حفل The Game Awards 2026 على أكثر من 6,700 قناة، وبلغت ذروته 5.77 مليون مشاهد متزامن، بإجمالي نحو 22.6 مليون ساعة مشاهدة. وفي الفيديو تفاصيل الذروة.\n\nالمصدر: Streams Charts، عبر Game*Spark"
+  },
+  "source": "Streams Charts، عبر Game*Spark، والصور من الموقع الرسمي لحفل The Game Awards",
+  "date": "15 Dec 09:15Z",
+  "theme": "cold",
+  "style": null,
+  "template": "numbers",
+  "skin": "house",
+  "cut": false,
+  "track": "bed",
+  "angle": {
+   "why_now": "Game*Spark 15 Dec 09:15Z: Streams Charts reports the TGA 2026 peak of 5.77M concurrent viewers, +32.7% on 2025, a record for the fifth year running.",
+   "what_it_means_here": "Big number for a general games reader; GTA VI, the night's 8-award winner, is the Gulf audience's most followed game."
+  },
+  "decision_log": {
+   "source": "server slip build (adv-20261117-server-news-line-editor-model Phase 1)",
+   "template": "numbers: kind numbers",
+   "skin": "house: genre industry: its kit is not built yet (skins.KITS scifi, fantasy)",
+   "footage": "official The Game Awards art (thegameawards.com) for the cover and body; GTA VI launch trailer only on the awards line, credited",
+   "shots": "server-picked clean stretches in source order (autoshots)",
+   "music": "the trailer's own sound from the first shot (sound ladder: split, music only, franchise theme, our bed)"
+  },
+  "reel_check": {
+   "source read and first report noted": "yes: Streams Charts: أرقام مشاهدة The Game Awards 2026 (كما نقلتها Game*Spark، الصفحة قُرئت كاملة؛ صفحة Streams Charts نفسها لم تُفتح) (http://www.gamespark.jp/article/2026/12/15/176158.html); first report: Game*Spark (JP) 15 Dec 09:15Z, citing Streams Charts",
+   "not already posted (ledger find)": "yes: ledger.py find recorded in the story file at build",
+   "angle before lines": "yes: angle in the slip",
+   "one spoken paragraph, lines cut from it in order": "yes: slip.beats() keeps every word in order; the text check confirms it",
+   "names match names-ar": "yes: slip.name_flags() run; flags listed on the result for the editor",
+   "release verbs and house rules": "yes: slip.problems() (Arabic first, no em dash, Western digits, hashtags only on Instagram)",
+   "footage first, official": "yes: steam None from the resolver, decode clean",
+   "credit on every clip": "yes: one credit over every shot",
+   "sound": "yes: trailer sound from the first shot, split per shot on the server",
+   "picture matches the lines": "n/a: shots are picked by the server; the editor reviews the look frames at the ticket"
+  },
+  "opener_hook": "حفل The Game Awards\nيسجّل 5.77 مليون مشاهد",
+  "hook_short": "حفل TGA يسجّل 5.77 مليون مشاهد",
+  "hook_names": [
+   "TGA",
+   "The Game Awards"
+  ],
+  "game_aliases": [
+   "TGA 2026",
+   "TGA",
+   "The Game Awards",
+   "The Game Awards 2026"
+  ],
+  "gfx": [
+   {
+    "file": "2026-12-15-tga-2026-record-5-77-million-peak-viewers-streams-charts-gfx-figure.png",
+    "kind": "fact",
+    "value": "5.77 مليون",
+    "label": "المشاهدون في وقت واحد"
+   }
+  ],
+  "max_zoom": 2.0,
+  "bed_reason": "numbers Reel: our bed, the trailer track ignored (station F1)",
+  "hook": "حفل The Game Awards\nيسجّل 5.77 مليون مشاهد",
+  "blocked_add": [
+   [
+    "gta6-launch-master.mp4",
+    51.2,
+    53.3,
+    "prison shower: bare legs with an ankle monitor (final viewing, 15 Dec)"
+   ]
+  ],
+  "story_image": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/main/live/2026-12-15/tga/tga-2026-cover-art-logo.jpg",
+  "cover_subject": "The Game Awards",
+  "ground_still": "tga-2026-ground.jpg",
+  "rerender": {
+   "reason": "advisor hold 15 Dec 22:45 Dubai: v1 cover was a 16:9 GTA VI band on empty ground; numbers story on the breaking profile",
+   "note": "v2: standard profile, full-screen cover on the show's official art and logo, headline names the subject first, GTA VI footage only on its own line with an on-screen credit"
+  }
  }
 }
