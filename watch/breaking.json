@@ -1,10 +1,11 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-15T07:25:19Z",
- "seq": 1753,
+ "generated_at": "2026-12-15T07:52:06Z",
+ "seq": 1754,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [
+ "items": [],
+ "recent": [
   {
    "id": 44805,
    "source": "Marvel Entertainment (YouTube)",
@@ -25,9 +26,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1753
-  }
- ],
- "recent": [
+  },
   {
    "id": 44794,
    "source": "Marvel Entertainment (YouTube)",
@@ -889,9 +888,9 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-15T07:25:14Z",
+  "last_poll_at": "2026-12-15T07:50:14Z",
   "sources_enabled": 112,
-  "sources_ok": 90,
+  "sources_ok": 86,
   "sources_failing": 22,
   "failed": [
    "Activision (YouTube) (HTTP 503, 2x)",
@@ -901,21 +900,21 @@
    "CD PROJEKT RED (YouTube) (HTTP 503, 3x)",
    "Call of Duty (YouTube) (HTTP 503, 3x)",
    "Capcom USA (YouTube) (HTTP 503, 3x)",
-   "Electronic Arts (YouTube) (HTTP 503, 6x)",
-   "Fortnite (YouTube) (HTTP 503, 2x)",
+   "Electronic Arts (YouTube) (HTTP 503, 7x)",
+   "Fortnite (YouTube) (HTTP 503, 3x)",
    "Konami (YouTube) (HTTP 503, 3x)",
+   "Marvel Entertainment (YouTube) (HTTP 503, 2x)",
    "Nintendo of America (YouTube) (HTTP 503, 3x)",
-   "PlayStation (YouTube) (HTTP 503, 2x)",
+   "PlayStation (YouTube) (HTTP 503, 3x)",
    "PlayStation MENA (YouTube) (HTTP 503, 3x)",
    "PlayStation Middle East (YouTube) (HTTP 503, 3x)",
-   "Pokemon (YouTube) (HTTP 503, 2x)",
-   "Riot Games (YouTube) (HTTP 503, 2x)",
-   "Rockstar Games (YouTube) (HTTP 503, 2x)",
+   "Pokemon (YouTube) (HTTP 503, 3x)",
+   "Riot Games (YouTube) (HTTP 503, 3x)",
+   "Rockstar Games (YouTube) (HTTP 503, 3x)",
    "SEGA (YouTube) (HTTP 503, 3x)",
    "Square Enix (YouTube) (HTTP 503, 3x)",
    "Steam (YouTube) (HTTP 503, 3x)",
-   "Ubisoft (YouTube) (HTTP 503, 3x)",
-   "Xbox (YouTube) (HTTP 503, 2x)"
+   "Ubisoft (YouTube) (HTTP 503, 3x)"
   ]
  }
 }
