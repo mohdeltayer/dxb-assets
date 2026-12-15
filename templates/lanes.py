@@ -50,8 +50,8 @@ def _day(at):
 
 
 def log(lane, kind, story, network, result, reason='', by='p1', root=ROOT):
-    if lane not in ('buffer', 'publer') or kind not in ('quick', 'reel', 'story') or result not in ('sent', 'failed'):
-        raise SystemExit('lanes: lane buffer|publer, kind quick|reel|story, result sent|failed')
+    if lane not in ('buffer', 'publer') or kind not in ('quick', 'reel', 'story') or result not in ('sent', 'failed', 'withdrawn'):
+        raise SystemExit('lanes: lane buffer|publer, kind quick|reel|story, result sent|failed|withdrawn')
     row = {'at': dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'), 'lane': lane, 'kind': kind,
            'story': story, 'network': network, 'result': result, 'reason': reason, 'by': by}
     with open(_path(root, 'lanes.jsonl'), 'a') as f:
@@ -64,6 +64,11 @@ def count(day=None, root=ROOT):
     15 Dec 2026, 22:29 Dubai, Buffer is the only scheduler; rows with lane "publer" are history."""
     day = day or dt.datetime.now(DUBAI).date().isoformat()
     rows = [r for r in _rows(_path(root, 'lanes.jsonl')) if _day(r.get('at')) == day]
+    last = {}                                       # "withdrawn" (15 Dec 2026, TGA viewers v1): a post scheduled and
+    for r in rows:                                  # pulled to drafts before it went out is not counted as sent
+        last[(r.get('lane'), r.get('kind'), r.get('story'), r.get('network'))] = r.get('result')
+    rows = [r for r in rows if r.get('result') != 'withdrawn' and
+            last.get((r.get('lane'), r.get('kind'), r.get('story'), r.get('network'))) != 'withdrawn']
     quick = [r for r in rows if r.get('kind') == 'quick' and r.get('by', 'p2') == 'p2' and r.get('lane') == 'buffer']
     handed = [r for r in rows if r.get('kind') == 'quick' and r.get('by') == 'p1']
     rs = [r for r in rows if r.get('kind') in ('reel', 'story') and r.get('lane') == 'buffer']
