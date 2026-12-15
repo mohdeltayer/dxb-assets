@@ -4041,6 +4041,8 @@ def run(job, draft=False):
         print(f'render_job: opener: {note or "not joined (see warnings)"}', flush=True)
         if job.get('cover_source'):              # where every cover came from (Mohammad, 7 Dec 2026, 3)
             _times_note(job, 'cover_source', job['cover_source'])
+        if job.get('cover_whole'):               # a boxed or band cover is recorded so the viewing can fail it
+            _times_note(job, 'cover_whole', True)   # (15 Dec 2026, KOTOR v2: key art in a box on its blurred copy)
         for k_ in ('cover_rung', 'cover_art', 'cover_rule4'):   # the one cover pattern's record (12 Dec 2026)
             if job.get(k_):
                 _times_note(job, k_, str(job[k_])[:300])

@@ -246,6 +246,10 @@ def readback(ref, file=None, outdir=None, root=ROOT):
                                      '(body_backdrop blur, Mohammad 15 Dec 2026); the viewer cannot clear this'})
         except Exception:                          # noqa: BLE001
             pass
+        if cover_boxed(job, root):                 # (15 Dec 2026) the render recorded a boxed or band cover
+            flags.append({'kind': 'cover_not_full', 'where': 'cover', 'text': 'cover picture shown whole in a box or band',
+                          'why': 'the cover must be one picture full screen, no window, box or band (cover_one_pattern); '
+                                 'the cover station rebuilds it; the viewer cannot clear this'})
         n = renders_of(job, root)
         if n > 2 and not job.get('renders_card'):  # (e): more than two renders of one version need an inbox card
             flags.append({'kind': 'renders', 'where': 'job', 'text': f'{n} renders of {os.path.basename(video)}',
@@ -286,6 +290,17 @@ def renders_of(job, root=ROOT):
         return sum(1 for r in d if isinstance(r, dict) and r.get('name') == out)
     except Exception:                              # noqa: BLE001
         return 0
+
+
+def cover_boxed(job, root=ROOT):
+    """True when the latest render of the job's output file recorded a cover shown whole (render-times "cover_whole")."""
+    try:
+        out = os.path.basename(str(job.get('out') or ''))
+        d = json.load(open(os.path.join(root, 'templates', 'assets', 'render-times.json'), encoding='utf-8'))
+        rows = [r for r in d if isinstance(r, dict) and r.get('name') == out]
+        return bool(rows and rows[-1].get('cover_whole'))
+    except Exception:                              # noqa: BLE001
+        return False
 
 
 def renders_carded(ref, card, root=ROOT):

@@ -2061,3 +2061,12 @@ e. More than two renders of the same output file (render-times.json) fail the fi
    three sampled body frames (`emptyground.body_ground`). Switch: ops/cadence.json "body_backdrop": "blur" ("ground"
    restores the 7 Dec flat band). Every profile, breaking included. The full-trailer mode (10 Dec) keeps its own ground
    until Mohammad says otherwise.
+
+## The server read no switches (found 15 Dec 2026, 20:25Z)
+The live render job on the server (render-live.yml, job "live") checked out templates, jobs, newsroom/stories and arabic,
+not ops: every switch read from ops/cadence.json fell back to off there (cover_one_pattern, the Block 1 stations, the
+Final file step), while the GitHub runner, cover-only and replay workflows read it. Found when the TGA viewers v4 and
+KOTOR v2 server renders recorded no cover rung and KOTOR's cover came out as key art in a box on its blurred copy.
+Fixed: the live job checks out ops. While the one cover pattern is on, every cover path fills the frame, past 2.15x
+the pick goes to the next picture, never a box or a band; a boxed or band cover is recorded (render-times "cover_whole")
+and final viewing fails it.

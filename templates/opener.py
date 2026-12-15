@@ -1899,8 +1899,9 @@ def _build(job, upath, video, resolved=None):
             SCALES[n_] = round(k_, 2)               # the enlargement, read by the quality step (Mohammad, 8 Dec 2026)
             if one:                                 # rule 2 (12 Dec 2026): the picture fills the cover edge to edge
                 return place_one(im_, focus, fr_, n_)
-            if switch_on() and k_ <= COVER_MAX_ZOOM + 1e-6:   # (15 Dec 2026, b) the switch on: full screen, every
-                return place_one(im_, focus, fr_, n_)          # path, the today fallback included, never a band or window
+            if switch_on():                         # (15 Dec 2026, b) the switch on: full screen on every path, the
+                return place_one(im_, focus, fr_, n_)   # today fallback included; past 2.15x the pick goes to OVER (the
+                                                    # next picture), never a band, a box or a window
             if n_ >= 200 and (k_ > MAX_ENLARGE or FORCE_WHOLE):   # key art past 1.5x (or the job asks) is shown whole and
                 whole_art(im_, fr_, focus)          # smaller in its own frame on its blurred copy (8 Dec 2026)
                 cw_ = round(ih_ * 0.8) if iw_ / ih_ > 1.3 else iw_
