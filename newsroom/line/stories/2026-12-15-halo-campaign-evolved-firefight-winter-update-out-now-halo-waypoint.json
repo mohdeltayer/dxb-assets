@@ -153,19 +153,26 @@
    "note": "rendered 2026-12-15-halo-campaign-evolved-firefight-winter-update-out-now-halo-waypoint-reel-v1.mp4, qc pass",
    "at": "2026-12-15T13:22:14Z",
    "secs": 40.58
-  }
- },
- "inflight": {
+  },
   "schedule": {
-   "token": "2026-12-15T13:22:29Z",
-   "since": "2026-12-15T13:22:29Z"
+   "result": "fallback",
+   "note": "publer check: 2026-12-15-halo-campaign-evolved-firefight-winter-update-out-now-halo-waypoint: the same game and topic is already published (logs, 2026-12-14T14:41:00Z); skip it, or declare \"update\": {\"new\": \"<what is new>\"}",
+   "at": "2026-12-15T13:40:10Z",
+   "secs": 1061.03
   }
  },
+ "inflight": {},
  "work": {},
- "stopped": null,
+ "stopped": {
+  "station": "schedule",
+  "reason": "overlap",
+  "note": "publer check: 2026-12-15-halo-campaign-evolved-firefight-winter-update-out-now-halo-waypoint: the same game and topic is already published (logs, 2026-12-14T14:41:00Z); skip it, or declare \"update\": {\"new\": \"<what is new>\"}",
+  "at": "2026-12-15T13:40:10Z"
+ },
  "finished_at": null,
  "first_report_at": "2026-12-15T10:14:00Z",
  "deadline": "2026-12-16T13:00:31Z",
  "big": false,
- "out": "cards/2026-12/2026-12-15-halo-campaign-evolved-firefight-winter-update-out-now-halo-waypoint-reel-v1.mp4"
+ "out": "cards/2026-12/2026-12-15-halo-campaign-evolved-firefight-winter-update-out-now-halo-waypoint-reel-v1.mp4",
+ "outcome": "stopped: overlap"
 }
