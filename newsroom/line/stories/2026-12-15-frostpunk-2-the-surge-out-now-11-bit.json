@@ -111,7 +111,7 @@
    }
   ]
  },
- "job": null,
+ "job": "jobs/live/frostpunk-2-the-surge-out-now-11-bit.json",
  "done": {
   "date": {
    "result": "pass",
@@ -124,14 +124,33 @@
    "note": "publer gate (build, server: repository logs and snapshot, 20 posts): 2026-12-15-frostpunk-2-the-surge-out-now-11-bit: no scheduled or recent post of this story, game and topic",
    "at": "2026-12-15T06:09:02Z",
    "secs": 0.06
-  }
- },
- "inflight": {
+  },
   "template": {
-   "token": "2026-12-15T06:09:12Z",
-   "since": "2026-12-15T06:09:12Z"
+   "result": "pass",
+   "note": "story file and job built (slip.yml, 38 s)",
+   "at": "2026-12-15T06:10:53Z",
+   "secs": 101.49
+  },
+  "text_fit": {
+   "result": "pass",
+   "note": "",
+   "at": "2026-12-15T06:10:53Z",
+   "secs": 0.11
+  },
+  "assets": {
+   "result": "fixed",
+   "note": "first shot and cover on 3 official image(s) from the primary page https://store.steampowered.com/news/app/1601580; same-artwork check failed: ModuleNotFoundError: No module named 'cv2'",
+   "at": "2026-12-15T06:10:55Z",
+   "secs": 1.52
+  },
+  "sound": {
+   "result": "pass",
+   "note": "",
+   "at": "2026-12-15T06:10:55Z",
+   "secs": 0.0
   }
  },
+ "inflight": {},
  "work": {},
  "stopped": null,
  "finished_at": null,

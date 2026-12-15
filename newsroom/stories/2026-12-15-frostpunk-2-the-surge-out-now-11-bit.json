@@ -54,12 +54,21 @@
  "stations": {
   "text_fit": {
    "result": "pass",
-   "at": "2026-12-15T06:09:55Z"
+   "at": "2026-12-15T06:10:53Z"
   },
   "date": {
    "result": "pass",
    "at": "2026-12-15T06:09:29Z",
    "what": "deadline 16 Dec 06:09Z (an update with no time: 24 h from the door, 24 h 00 min left)"
+  },
+  "assets": {
+   "result": "fixed",
+   "at": "2026-12-15T06:10:55Z",
+   "what": "first shot and cover on 3 official image(s) from the primary page https://store.steampowered.com/news/app/1601580; same-artwork check failed: ModuleNotFoundError: No module named 'cv2'"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-15T06:10:55Z"
   }
  },
  "stations_log": [
@@ -73,6 +82,22 @@
    "at": "2026-12-15T06:09:29Z",
    "what": "deadline 16 Dec 06:09Z (an update with no time: 24 h from the door, 24 h 00 min left)",
    "station": "date"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-15T06:10:53Z",
+   "station": "text_fit"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-15T06:10:55Z",
+   "what": "first shot and cover on 3 official image(s) from the primary page https://store.steampowered.com/news/app/1601580; same-artwork check failed: ModuleNotFoundError: No module named 'cv2'",
+   "station": "assets"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-15T06:10:55Z",
+   "station": "sound"
   }
  ],
  "first_report_at": "2026-12-14T18:00:00Z",

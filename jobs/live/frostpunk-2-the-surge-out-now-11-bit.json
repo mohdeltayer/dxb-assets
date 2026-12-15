@@ -34,14 +34,37 @@
    "start": 0,
    "seconds": 120,
    "trailer_id": "1601580"
+  },
+  {
+   "file": "frostpunk-2-the-surge-out-now-11-bit-primary-0.png",
+   "url": "https://store.fastly.steamstatic.com/public/shared/images/responsive/header_menu_hamburger.png",
+   "page": "https://store.steampowered.com/news/app/1601580",
+   "note": "official image of the news from its primary page (https://store.steampowered.com/news/app/1601580)",
+   "shows": "The Surge",
+   "kind": "keyart",
+   "subject": true
+  },
+  {
+   "file": "frostpunk-2-the-surge-out-now-11-bit-primary-1.jpg",
+   "url": "https://cdn.fastly.steamstatic.com/store/home/store_home_share.jpg",
+   "page": "https://store.steampowered.com/?snr=1_2108_9__global-responsive-menu",
+   "note": "official image of the news from its primary page (https://store.steampowered.com/?snr=1_2108_9__global-responsive-menu)",
+   "shows": "The Surge"
+  },
+  {
+   "file": "frostpunk-2-the-surge-out-now-11-bit-primary-2.webp",
+   "url": "https://cdn.fastly.steamstatic.com/store/home/gc_fan.webp",
+   "page": "https://store.steampowered.com/?snr=1_2108_9__global-responsive-menu",
+   "note": "official image of the news from its primary page (https://store.steampowered.com/?snr=1_2108_9__global-responsive-menu)",
+   "shows": "The Surge"
   }
  ],
  "shots": [
   [
-   "frostpunk-2-the-surge-out-now-11-bit-launch-trailer.mp4",
-   "auto",
+   "frostpunk-2-the-surge-out-now-11-bit-primary-0.png",
+   null,
    3.8,
-   null
+   0.5
   ],
   [
    "frostpunk-2-the-surge-out-now-11-bit-launch-trailer.mp4",
@@ -270,7 +293,16 @@
  "stations": {
   "text_fit": {
    "result": "pass",
-   "at": "2026-12-15T06:09:55Z"
+   "at": "2026-12-15T06:10:53Z"
+  },
+  "assets": {
+   "result": "fixed",
+   "at": "2026-12-15T06:10:55Z",
+   "what": "first shot and cover on 3 official image(s) from the primary page https://store.steampowered.com/news/app/1601580; same-artwork check failed: ModuleNotFoundError: No module named 'cv2'"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-15T06:10:55Z"
   }
  },
  "stations_log": [
@@ -278,6 +310,38 @@
    "result": "pass",
    "at": "2026-12-15T06:09:55Z",
    "station": "text_fit"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-15T06:10:55Z",
+   "what": "first shot and cover on 3 official image(s) from the primary page https://store.steampowered.com/news/app/1601580; same-artwork check failed: ModuleNotFoundError: No module named 'cv2'",
+   "station": "assets"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-15T06:10:53Z",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-15T06:10:55Z",
+   "station": "sound"
+  }
+ ],
+ "max_zoom": 2.0,
+ "line": {
+  "hash": "3669070b52a0763f",
+  "done": [
+   "assets",
+   "sound",
+   "text_fit"
+  ],
+  "at": "2026-12-15T06:10:55Z"
+ },
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
   }
  ]
 }
