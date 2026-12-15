@@ -1949,3 +1949,7 @@ holds; the ten recent Reels were sent back for real faults, not passed.
 Unchanged: every existing check, the four hard stops, nothing dropped for being late or stuck, the 1 and 7 Dec layout,
 the cover ruling, the waiting clock. Production never deletes a published post. Off: ops/cadence.json "copy_edit",
 "final_viewing", "risk_ping": false. Replay: ops/replay/results/copy_view.json.
+
+## Article text only; failures after the encode (15 Dec 2026)
+
+**Article text only** (Mohammad, 15 Dec 2026). Every source page is read as its headline, publication date and article body only (`sourcetext.article`: reader comments, related links, adverts, navigation, share blocks and review widgets removed by page structure, never cut to a length). Reader comments are never a source, for facts or for the risk level, on any site. The copy edit, the final viewing and the risk check read the same clean text. Test: templates/test_article_text.py (the Push Square Until Dawn 2 page; an injected comment must not change the risk). A failure after the encode is not a failed render: the failed step is run again on the same file (up to three times) and re-encoded only when the file itself is broken or gone; it never counts against the two-render limit.

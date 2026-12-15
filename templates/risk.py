@@ -97,13 +97,9 @@ def classify(sid, root=ROOT):
     _, job_p, st_p, job, story, t = CE.gather(sid, root)
     slip = load(os.path.join(root, 'newsroom', 'slips', f'{CE.resolve(sid, root)[0]}.json'), {}) or {}
     named = str(slip.get('risk') or (story or {}).get('risk') or (job or {}).get('risk') or '').lower()
-    rec = ST.get(CE.resolve(sid, root)[0], root=root) or {}
-    # each page's article, not its comment thread: the first 4000 characters of every page (15 Dec 2026, a reader's
-    # «harassment» under the Push Square article held Until Dawn 2 as exceptional)
-    src = ST.text_of({**rec, 'pages': [{**pg, 'text': (pg.get('text') or '')[:4000]} for pg in rec.get('pages') or []]})
-    # page furniture (nav, footer links: «Privacy», «Privacy & Cookies», «Halo Insider») is never a claim: lines of three
-    # words or fewer are left out of the source text before the risk words are read (15 Dec 2026, Halo and Metroid)
-    src = '\n'.join(l for l in src.splitlines() if len(l.split()) > 3)
+    # the clean article text of every source page (sourcetext.article: headline and body; comments, related links,
+    # adverts and navigation removed by page structure), the same text the copy edit and the final viewing read
+    src = ST.text_of(ST.get(CE.resolve(sid, root)[0], root=root) or {})
     words = '\n'.join(t.values())
     if named in LEVELS:
         return named, 'set at commission'
@@ -114,7 +110,7 @@ def classify(sid, root=ROOT):
     if lab in ('تسريب', 'شائعة'):
         return 'risky', f'label «{lab}»'
     for why, pat in RISKY:
-        m = pat.search(words) or pat.search(src[:6000])
+        m = pat.search(words) or pat.search(src)
         if m:
             return 'risky', f'{why} («{m.group(0).strip()}»)'
     return 'routine', 'official dates, trailers, platform news or updates'
