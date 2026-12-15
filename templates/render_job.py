@@ -1591,6 +1591,43 @@ def assets_station(job):
         raise SystemExit('render_job: quick only (assets station): ' + str(job.get('quick_only_reason') or 'marked quick only'))
 
 
+def orphan_shots(job):
+    """Shots and lines whose file a station dropped from the job's footage (KOTOR v3, 15 Dec 2026: the assets station
+    dropped the stand-in footage, the shots still named it, the encode crashed on the missing file). The shots go, the
+    lines move with the shots left; with no picture left at all the render stops with the station's reason, never a
+    crash."""
+    have = {str(it.get('file')) for it in job.get('footage') or []}
+    shots = job.get('shots')
+    if not isinstance(shots, list) or not shots:
+        return
+    def ok(sh):
+        f = str(sh[0]) if isinstance(sh, (list, tuple)) and sh else ''
+        return (not f) or f in have or '-gfx-' in f or f.startswith(('__', '/')) or os.path.exists(C.U + f)
+    keep = [i for i, sh in enumerate(shots) if ok(sh)]
+    if len(keep) == len(shots):
+        return
+    gone = [shots[i][0] for i in range(len(shots)) if i not in keep]
+    if not keep:
+        raise SystemExit('render_job: no picture left after the stations dropped ' + ', '.join(sorted(set(map(str, gone))))
+                         + ': the story goes out as a quick post and its Reel is rebuilt on official stills or key art')
+    remap = {old: new for new, old in enumerate(keep)}
+    job['shots'] = [shots[i] for i in keep]
+    lines = []
+    for ln in job.get('lines') or []:
+        if isinstance(ln, list) and len(ln) >= 3 and isinstance(ln[0], int):
+            a = next((remap[i] for i in range(ln[0], ln[1] + 1) if i in remap), None)
+            b = next((remap[i] for i in range(ln[1], ln[0] - 1, -1) if i in remap), None)
+            if a is None:
+                a = b = max(0, min(len(keep) - 1, remap.get(max([k for k in remap if k < ln[0]], default=0), 0)))
+            lines.append([a, b] + ln[2:])
+        else:
+            lines.append(ln)
+    if job.get('lines'):
+        job['lines'] = lines
+    import softgate as SG_
+    SG_.warn('orphan shots', f'{len(gone)} shot(s) on dropped footage removed: ' + ', '.join(sorted(set(map(str, gone))))[:200])
+
+
 def assets_report(job):
     """render_job.check: what the assets station will drop (printed; the fix runs in the render)."""
     import exactgame as EG_
@@ -3859,6 +3896,7 @@ def run(job, draft=False):
     station_b(job)                              # assets station B1 to B8 (Weekend rollout Block 1; off: nothing)
     if job.get('kind') not in ('breaking', 'famitsu') and not VM:
         assets_station(job)                     # the exact game, stand-in notes (11 Dec 2026); quick only stops here
+    orphan_shots(job)                           # a shot on footage a station dropped never reaches the encode (15 Dec)
     if not draft and job.get('kind') not in ('breaking', 'famitsu') and not VM:
         try:                                    # step 1, freshness: dates, newest official assets, the item's own art
             import freshness as FR_             # (Mohammad, 8 Dec 2026; 2 minutes at most, never a stop)
