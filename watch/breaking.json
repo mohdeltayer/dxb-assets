@@ -1,10 +1,29 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-15T19:15:18Z",
- "seq": 1798,
+ "generated_at": "2026-12-15T19:20:05Z",
+ "seq": 1799,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 45693,
+   "source": "Marvel Entertainment (YouTube)",
+   "source_kind": "youtube",
+   "title": "Tenoch Huerta brings the excitement at the World Premiere of Avengers: Doomsday!",
+   "url": "https://www.youtube.com/shorts/ggIZVcQRvdI",
+   "published": "2026-12-15T19:00Z",
+   "first_seen": "2026-12-15T19:20:05Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i4.ytimg.com/vi/ggIZVcQRvdI/hqdefault.jpg"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1799
+  }
+ ],
+ "recent": [
   {
    "id": 45692,
    "source": "Nintendo US",
@@ -16,9 +35,7 @@
    "media": [],
    "breaking_source": true,
    "breaking_seq": 1798
-  }
- ],
- "recent": [
+  },
   {
    "id": 45679,
    "source": "Marvel Entertainment (YouTube)",
@@ -1422,7 +1439,7 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-15T19:15:15Z",
+  "last_poll_at": "2026-12-15T19:20:05Z",
   "sources_enabled": 112,
   "sources_ok": 111,
   "sources_failing": 1,
