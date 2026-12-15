@@ -312,10 +312,9 @@
  ],
  "quick_only": true,
  "quick_only_reason": "both renders spent (05:00Z and 05:19Z timed out at 15 min in the encode); quick post on X and Threads with the official Side by Side key art",
- "profile": "breaking",
  "rerender": {
   "reason": "quick_then_reel (Mohammad, 15 Dec 2026): a failed render never downgrades a story; second render steps down to the fast profile",
-  "note": "first render: Render step timed out at 15 min; render 2 on the server timed out at 22 min (fast profile): sent to the runner lane"
+  "note": "first render: Render step timed out at 15 min; render 2 on the server timed out at 22 min (fast profile): sent to the runner lane; the fast profile failed the font check (lines out of the safe zone): back to the normal profile with the 22/25-minute render limit"
  },
  "opener": {
   "auto": true
