@@ -1,10 +1,48 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-15T22:52:13Z",
- "seq": 1813,
+ "generated_at": "2026-12-15T23:00:18Z",
+ "seq": 1814,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 45927,
+   "source": "Xbox Wire",
+   "source_kind": "official",
+   "title": "Warriors of the Nile 2 – A Crash Course in Egyptian Tactics",
+   "url": "https://news.xbox.com/en-us/2026/12/15/warriors-of-the-nile-2-a-crash-course-in-egyptian-tactics/",
+   "published": "2026-12-15T23:00Z",
+   "first_seen": "2026-12-15T23:00:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/ss2-5da070dbf7844ab2ec2d.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/ss4-879748809fa675c89fbf.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/ss3-70ef733e50979e89b0a7.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/ss1-f031c1c1556e6b2e011b.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://store-images.s-microsoft.com/image/apps.21670.13726410043032566.52b0e277-975c-4463-b50b-a8b38e5d13f4.7fc4a38e-230e-4412-97e5-6c4f5955fce1?w=400&h=600"
+    },
+    {
+     "type": "image",
+     "url": "https://assets.onestore.ms/cdnfiles/sfw-service-web-onestore-onerf-2017-11-8-12/store/common/images/xpalogo_black.png"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1814
+  }
+ ],
  "recent": [
   {
    "id": 45848,
@@ -1509,7 +1547,7 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-15T22:50:14Z",
+  "last_poll_at": "2026-12-15T23:00:14Z",
   "sources_enabled": 112,
   "sources_ok": 111,
   "sources_failing": 1,
