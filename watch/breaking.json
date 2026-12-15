@@ -1,10 +1,46 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-15T20:20:20Z",
- "seq": 1804,
+ "generated_at": "2026-12-15T20:35:22Z",
+ "seq": 1805,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 45782,
+   "source": "Marvel Entertainment (YouTube)",
+   "source_kind": "youtube",
+   "title": "Hannah John-Kamen graces the carpet at the World Premiere of Avengers: Doomsday 🤍",
+   "url": "https://www.youtube.com/shorts/8dgo_rfNzfc",
+   "published": "2026-12-15T20:30Z",
+   "first_seen": "2026-12-15T20:35:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i1.ytimg.com/vi/8dgo_rfNzfc/hqdefault.jpg"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1805
+  }
+ ],
+ "recent": [
+  {
+   "id": 45761,
+   "source": "Marvel Entertainment (YouTube)",
+   "source_kind": "youtube",
+   "title": "She walked into the room and made it brighter ⭐️",
+   "url": "https://www.youtube.com/shorts/VYbLy_LN--E",
+   "published": "2026-12-15T20:00Z",
+   "first_seen": "2026-12-15T20:20:15Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i3.ytimg.com/vi/VYbLy_LN--E/hqdefault.jpg"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1804
+  },
   {
    "id": 45760,
    "source": "Marvel Entertainment (YouTube)",
@@ -22,25 +58,6 @@
    "breaking_source": true,
    "breaking_seq": 1804
   },
-  {
-   "id": 45761,
-   "source": "Marvel Entertainment (YouTube)",
-   "source_kind": "youtube",
-   "title": "She walked into the room and made it brighter ⭐️",
-   "url": "https://www.youtube.com/shorts/VYbLy_LN--E",
-   "published": "2026-12-15T20:00Z",
-   "first_seen": "2026-12-15T20:20:15Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i3.ytimg.com/vi/VYbLy_LN--E/hqdefault.jpg"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1804
-  }
- ],
- "recent": [
   {
    "id": 45727,
    "source": "Marvel Entertainment (YouTube)",
@@ -1475,46 +1492,13 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1728
-  },
-  {
-   "id": 44263,
-   "source": "Xbox (YouTube)",
-   "source_kind": "youtube",
-   "title": "Doomsday x Fortnite Reload | Trailer",
-   "url": "https://www.youtube.com/watch?v=xD8fqsy8718",
-   "published": "2026-12-14T20:15Z",
-   "first_seen": "2026-12-14T20:30:14Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i1.ytimg.com/vi/xD8fqsy8718/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=xD8fqsy8718"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1727
-  },
-  {
-   "id": 44262,
-   "source": "Nintendo US",
-   "source_kind": "page",
-   "title": "12/14/26 Join the Delibird Gift Collection event in Pokémon Pokopia About the event Delibird, the Delivery Pokémon, is coming to town! You can befriend them by",
-   "url": "https://www.nintendo.com/us/whatsnew/join-the-delibird-gift-collection-event-in-pokemon-pokopia/",
-   "published": null,
-   "first_seen": "2026-12-14T20:30:14Z",
-   "media": [],
-   "breaking_source": true,
-   "breaking_seq": 1727
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-15T20:20:15Z",
+  "last_poll_at": "2026-12-15T20:35:14Z",
   "sources_enabled": 112,
-  "sources_ok": 110,
+  "sources_ok": 111,
   "sources_failing": 1,
   "failed": [
    "Manga Productions (ValueError: no items found, page changed?, 4x)"
