@@ -1,10 +1,46 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-15T21:10:09Z",
- "seq": 1807,
+ "generated_at": "2026-12-15T21:25:16Z",
+ "seq": 1808,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 45835,
+   "source": "Marvel Entertainment (YouTube)",
+   "source_kind": "youtube",
+   "title": "“I completely ruined this interview.” 💛❤️",
+   "url": "https://www.youtube.com/shorts/xr3oYTy1BtM",
+   "published": "2026-12-15T21:15Z",
+   "first_seen": "2026-12-15T21:25:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i1.ytimg.com/vi/xr3oYTy1BtM/hqdefault.jpg"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1808
+  }
+ ],
+ "recent": [
+  {
+   "id": 45830,
+   "source": "Marvel Entertainment (YouTube)",
+   "source_kind": "youtube",
+   "title": "God of Thunder himself ⚡️ Chris Hemsworth at the Avengers: Doomsday World Premiere.",
+   "url": "https://www.youtube.com/shorts/sLC4lp0YK-c",
+   "published": "2026-12-15T20:45Z",
+   "first_seen": "2026-12-15T21:10:05Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i4.ytimg.com/vi/sLC4lp0YK-c/hqdefault.jpg"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1807
+  },
   {
    "id": 45829,
    "source": "Marvel Entertainment (YouTube)",
@@ -22,25 +58,6 @@
    "breaking_source": true,
    "breaking_seq": 1807
   },
-  {
-   "id": 45830,
-   "source": "Marvel Entertainment (YouTube)",
-   "source_kind": "youtube",
-   "title": "God of Thunder himself ⚡️ Chris Hemsworth at the Avengers: Doomsday World Premiere.",
-   "url": "https://www.youtube.com/shorts/sLC4lp0YK-c",
-   "published": "2026-12-15T20:45Z",
-   "first_seen": "2026-12-15T21:10:05Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i4.ytimg.com/vi/sLC4lp0YK-c/hqdefault.jpg"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1807
-  }
- ],
- "recent": [
   {
    "id": 45782,
    "source": "Marvel Entertainment (YouTube)",
@@ -1471,7 +1488,7 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-15T21:10:05Z",
+  "last_poll_at": "2026-12-15T21:25:14Z",
   "sources_enabled": 112,
   "sources_ok": 111,
   "sources_failing": 1,
