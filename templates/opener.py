@@ -55,6 +55,19 @@ def one_pattern():
         return False
 
 
+def switch_on():
+    """The cover_one_pattern switch itself, read even after the one pattern gave up for a story (TODAY): no profile and
+    no fallback may draw a cover smaller than the frame while it is on (advisor order, 15 Dec 2026, b; the TGA viewers
+    cover went out as a 16:9 band on our ground after the pattern gave up on the server render)."""
+    env = os.environ.get('COVER_ONE_PATTERN')
+    if env in ('0', '1'):
+        return env == '1'
+    try:
+        return bool(json.load(open(CADENCE, encoding='utf-8')).get('cover_one_pattern', False))
+    except Exception:                           # noqa: BLE001
+        return False
+
+
 def ladder_tier(kind):
     """The rung of the cover ladder a cover source sits on (rule 7): 0 the story's own official art (the person's
     photo, the DLC's or event's own art, the story's official picture); 1 the game's wide key art or hero art; 2 a
@@ -1886,6 +1899,8 @@ def _build(job, upath, video, resolved=None):
             SCALES[n_] = round(k_, 2)               # the enlargement, read by the quality step (Mohammad, 8 Dec 2026)
             if one:                                 # rule 2 (12 Dec 2026): the picture fills the cover edge to edge
                 return place_one(im_, focus, fr_, n_)
+            if switch_on() and k_ <= COVER_MAX_ZOOM + 1e-6:   # (15 Dec 2026, b) the switch on: full screen, every
+                return place_one(im_, focus, fr_, n_)          # path, the today fallback included, never a band or window
             if n_ >= 200 and (k_ > MAX_ENLARGE or FORCE_WHOLE):   # key art past 1.5x (or the job asks) is shown whole and
                 whole_art(im_, fr_, focus)          # smaller in its own frame on its blurred copy (8 Dec 2026)
                 cw_ = round(ih_ * 0.8) if iw_ / ih_ > 1.3 else iw_
@@ -2421,7 +2436,12 @@ def safe_cover(job, upath, video):
         if src is None:
             raise RuntimeError('no official picture on disk for the last-resort cover')
         frame = f'{tmp}/frame.png'
-        band_frame(src, frame)
+        k_sc = max(W / src.width, H / src.height)
+        if switch_on() and k_sc <= COVER_MAX_ZOOM + 1e-6:   # (15 Dec 2026, b) full screen, never the band, while the
+            fill_crop(src, 0.5, W, H)[0].save(frame)       # one cover pattern is on
+            how += ', full screen'
+        else:
+            band_frame(src, frame)
         layers = []
         try:
             opt = job['opener'] if isinstance(job.get('opener'), dict) else {}

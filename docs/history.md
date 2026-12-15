@@ -5011,3 +5011,41 @@ wherever a rule, card, task or note says Publer, read Buffer. Old Publer records
    viewing, risk ping and every station rule are unchanged; only the last step's tool changed.
 8. The first Reel through Buffer was a watched test (KOTOR combat, 22:40 Dubai); the normal line resumes once it passes.
 Switch: ops/cadence.json "scheduler": "buffer".
+
+## The TGA viewers cover: route, cover, picture, viewing, repeat renders (advisor order, 15 Dec 2026, 22:45 Dubai)
+Case: the TGA 5.77 million viewers Reel (a Streams Charts report, numbers template) went to Buffer at 23:00 Dubai with its
+cover a 16:9 band of GTA VI footage on our empty ground and the hook across the picture's edge; pulled to drafts at 22:46,
+nothing posted. It had taken the breaking profile as a render step-down, rendered four times as reel-v1, and on the server
+the one cover pattern gave up and its fallback drew the frame whole on our ground (rule 10, the frame needed just over 2x).
+a. (Withdrawn the same evening, see "Breaking only saves time" below: no story is barred from the breaking profile.)
+b. Cover: while "cover_one_pattern" is on, every cover path, every profile and the pattern's own today fallback fill the
+   frame (`opener.switch_on`, place and safe_cover: a picture up to 2.15x fills, never a band or window). A cover whose
+   picture fills less than the frame fails Final file (`finalfile.run` "cover_fail", `templates/emptyground.py`) and the
+   final viewing (flag cover_not_full, which no viewer can clear); the cover is rebuilt with cover-only.yml.
+c. Picture: covers as in b. The body keeps the trailer at full width in its own 16:9 shape (see the backdrop below).
+d. Final viewing: in the cover's frames (the first second), more than 40% of the frame empty ground, or a line of our text
+   across the picture's edge, fails. The body's designed bands are the layout and are not measured.
+e. More than two renders of the same output file (render-times.json) fail the final viewing (flag renders) until
+   `finalview.py renders-carded <job> <card id>` records the inbox card saying what keeps failing.
+
+## Breaking only saves time; the blurred backdrop restored (Mohammad via the advisor, 15 Dec 2026, 22:46 and 22:49 Dubai)
+1. "Breaking doesn't mean bad." The breaking profile may only save time: a faster encode (reel.PROFILES enc), no draft
+   render, and the optional extras skipped (design pass frame and kit, the audio split, the animated card motion). It never
+   lowers the look and never skips a check. Removed bypasses (the profile only; the T0 breaking card, kind "breaking", is its
+   own template): render_job.shot_gate; frame_pick (now a 45 s budget instead of skipped); hook_pick and the track from the
+   first shot; tries_ladder and content_ladder; the text step's story-block check; shotgate.problems; softgate's showcase
+   fallback; reel.PROFILES "finish": the picture finish now runs. No story is barred from the
+   profile (the 22:45 route rule is withdrawn). The cover rule, the fill rule, the header in its band, copy edit, text
+   fit, Final file and final viewing run on every breaking Reel. Kept: qc's 12 s length floor does not apply (a short
+   breaking Reel is not a weaker look).
+2. The blurred backdrop (his 3 Dec decision, restored): on every Reel whose body shows footage in the 16:9 window, the
+   area above and below the trailer is the same clip scaled to fill 9:16, blurred and dimmed, moving with it; the trailer
+   keeps its place and size; the soft shade behind the headline and lines stays. `render_job.backdrop_dim` reads three
+   frames of each shot before the encode and dims further when the brightest band would read above luma 70 (about half
+   brightness, down to 0.25). The plain indigo ground with wave lines is only for our own graphics with no footage and the
+   end card; the cover is not affected. Why it went: commit e3bd84a ("The fixed Reel layout", 7 Dec) hard-set
+   showcase_bg "flat" in render_job.default_layout; that line now reads the switch, so no job default can bring it back.
+   Final file and final viewing fail a footage Reel whose body shows plain ground above and below the trailer in two of
+   three sampled body frames (`emptyground.body_ground`). Switch: ops/cadence.json "body_backdrop": "blur" ("ground"
+   restores the 7 Dec flat band). Every profile, breaking included. The full-trailer mode (10 Dec) keeps its own ground
+   until Mohammad says otherwise.

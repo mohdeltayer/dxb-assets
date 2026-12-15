@@ -162,7 +162,7 @@ def showcase_ok(job):
     and not opted out with "showcase_fallback": false."""
     if not isinstance(job, dict) or job.get('layout') or job.get('showcase_fallback') is False:
         return False
-    if job.get('kind') == 'breaking' or job.get('profile') == 'breaking' or job.get('series') or job.get('intro'):
+    if job.get('kind') == 'breaking' or job.get('series') or job.get('intro'):   # breaking profile: same ladder (15 Dec)
         return False
     if job.get('template') in SHOWCASE_OUT or any(job.get(k) for k in SHOWCASE_BLOCKERS):
         return False

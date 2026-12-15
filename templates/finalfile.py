@@ -155,12 +155,27 @@ def run(path, story=None, log=True):
     if isinstance(c['smear'], list) and c['smear']:
         flags.append('smear at ' + ', '.join(f'{a:.1f}-{b:.1f} s' for a, b, *_ in c['smear'][:3]) +
                      ': the render re-fetches the source')
+    cover_fail = None                                  # (advisor order, 15 Dec 2026, b): a cover whose picture fills
+    try:                                               # less than the full frame fails Final file; the render is kept
+        import emptyground as EG                       # so the cover station rebuilds the cover alone (cover-only)
+        cf = EG.check(path, until=1.0)
+        if EG.backdrop_on():                           # (Mohammad, 15 Dec 2026, 7): the blurred backdrop, never the
+            bg = EG.body_ground(path)                  # plain ground, behind footage in the body
+            if bg:
+                cf.append('BODY: ' + bg)
+        if cf:
+            cover_fail = '; '.join(cf)
+    except Exception as e:                             # noqa: BLE001
+        cover_fail = f'cover not measured ({type(e).__name__})'
     if c['duration'] and not MIN_S <= c['duration'] <= MAX_S:
         flags.append(f'length {c["duration"]:.1f} s outside {MIN_S:.0f} to {MAX_S:.0f} s')
     shutil.rmtree(tmp, ignore_errors=True)
-    result = 'fallback' if (stop or flags) and not fixed else ('fixed' if fixed else 'pass')
+    result = 'fallback' if (stop or flags or cover_fail) and not fixed else ('fixed' if fixed else 'pass')
+    if cover_fail:
+        result = 'fallback'
+        flags.insert(0, f'COVER FAILS: {cover_fail} (the cover must be one picture full screen; rebuild with cover-only.yml)')
     what = stop or '; '.join(fixed + flags) or (f'decode clean, {c["lufs"]} LUFS, {c["duration"]:.1f} s' if c['duration'] else 'clean')
-    rec = {'result': result, 'what': what, 'stop': bool(stop), 'check': c}
+    rec = {'result': result, 'what': what, 'stop': bool(stop), 'check': c, 'cover_fail': cover_fail}
     if log and story:
         try:
             import keysless as KL

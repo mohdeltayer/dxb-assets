@@ -13,7 +13,7 @@ class Default(unittest.TestCase):
     def test_trailer_job_takes_fixed_layout(self):   # Mohammad, 7 Dec 2026: full width 16:9, never cropped, flat bands
         j = {'template': 'trailer', 'shots': S, 'spoken': 'جملة.'}
         self.assertTrue(R.default_layout(j))
-        self.assertEqual((j['layout'], j['showcase_fit'], j['showcase_bg']), ('showcase', 'full', 'flat'))
+        self.assertEqual((j['layout'], j['showcase_fit'], j['showcase_bg']), ('showcase', 'full', R.body_backdrop()))
         self.assertTrue(j['opener'])
 
     def test_blur_never_kept(self):
@@ -21,7 +21,7 @@ class Default(unittest.TestCase):
              'showcase_bg': 'blur'}
         self.assertTrue(R.default_layout(j))
         self.assertEqual(j['showcase_reason'], 'the trailer itself is the news')
-        self.assertEqual(j['showcase_bg'], 'flat')
+        self.assertEqual(j['showcase_bg'], R.body_backdrop())
 
     def test_full_crop_needs_reason(self):
         j = {'template': 'trailer', 'shots': S, 'full_crop': True}

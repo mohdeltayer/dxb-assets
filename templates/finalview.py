@@ -46,7 +46,8 @@ OWNERS = {'label': 'copy_edit', 'unsupported': 'copy_edit', 'quantity': 'copy_ed
           'date': 'copy_edit', 'name': 'copy_edit', 'attribution': 'copy_edit', 'certainty': 'copy_edit',
           'meaning': 'copy_edit', 'caption': 'copy_edit', 'wrong_game': 'assets', 'cover': 'picture',
           'footage': 'assets', 'graphic': 'assets', 'unreadable': 'text_fit', 'broken': 'final', 'sound': 'sound',
-          'burnt_text': 'picture', 'repeat': 'copy_edit'}
+          'burnt_text': 'picture', 'repeat': 'copy_edit', 'cover_not_full': 'cover', 'renders': 'route'}
+HARD_FLAGS = ('burnt_text', 'cover_not_full', 'renders')   # the viewer cannot clear these (advisor, 15 Dec 2026)
 
 
 def now():
@@ -226,6 +227,30 @@ def readback(ref, file=None, outdir=None, root=ROOT):
             flags.append({'kind': 'burnt_text', 'where': f"{r['t']}s", 'text': m.group(0)[:80],
                           'why': 'English subtitles or dialogue text burnt into the picture: the picture station moves '
                                  'the shot to a clean stretch (or the job blocks it); the viewer cannot clear this'})
+    if not is_quick(video):                        # the cover (advisor order, 15 Dec 2026, d): more than 40% of the
+        try:                                       # frame empty ground, or a headline across the picture's edge, in the
+            import emptyground as EG               # cover's frames fails; the body's designed bands are the layout
+            for w in EG.check(video, until=1.0):
+                flags.append({'kind': 'cover_not_full', 'where': 'cover', 'text': w,
+                              'why': 'the cover must be one picture full screen (cover_one_pattern): the cover station '
+                                     'rebuilds it; the viewer cannot clear this'})
+        except Exception as e:                     # noqa: BLE001
+            flags.append({'kind': 'cover_not_full', 'where': 'cover', 'text': f'cover check could not run: {e}'[:120],
+                          'why': 'a cover that was not measured is not passed'})
+        try:
+            import emptyground as EG2
+            bg = EG2.body_ground(video) if EG2.backdrop_on(root) else None
+            if bg:
+                flags.append({'kind': 'cover_not_full', 'where': 'body', 'text': bg,
+                              'why': 'the body must show the blurred clip behind the trailer, never the plain ground '
+                                     '(body_backdrop blur, Mohammad 15 Dec 2026); the viewer cannot clear this'})
+        except Exception:                          # noqa: BLE001
+            pass
+        n = renders_of(job, root)
+        if n > 2 and not job.get('renders_card'):  # (e): more than two renders of one version need an inbox card
+            flags.append({'kind': 'renders', 'where': 'job', 'text': f'{n} renders of {os.path.basename(video)}',
+                          'why': 'more than two renders of the same version: an inbox card saying what keeps failing '
+                                 '(finalview.py renders-carded <job> <card id>) before any station passes it'})
     rb = {'story': sid, 'file': os.path.relpath(video, root) if video.startswith(root) else video, 'sha': sha(video),
           'captions': caps, 'cap_hash': cap_hash(caps), 'frames': reads, 'speech': spoken_words(job),
           'sheet': sheet(fr, os.path.join(outdir, 'sheet.jpg')) if fr else None, 'dir': outdir, 'flags': flags,
@@ -251,6 +276,25 @@ Return ONE JSON object only:
  "text": "what is shown", "why": "..."}],
  "flags": [{"text": "...", "cleared": true, "why": "..."}],
  "verdict": "approve" or "send_back"}"""
+
+
+def renders_of(job, root=ROOT):
+    """How many renders of the job's current output file render-times.json records (advisor order, 15 Dec 2026, e)."""
+    try:
+        out = os.path.basename(str(job.get('out') or ''))
+        d = json.load(open(os.path.join(root, 'templates', 'assets', 'render-times.json'), encoding='utf-8'))
+        return sum(1 for r in d if isinstance(r, dict) and r.get('name') == out)
+    except Exception:                              # noqa: BLE001
+        return 0
+
+
+def renders_carded(ref, card, root=ROOT):
+    """Record the inbox card that says what keeps failing (e), on the job file."""
+    sid, job_p, st_p, job, story, t = CE.gather(ref, root)
+    j = json.load(open(job_p, encoding='utf-8'))
+    j['renders_card'] = {'card': card, 'renders': renders_of(j, root), 'at': now()}
+    json.dump(j, open(job_p, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    return j['renders_card']
 
 
 def packet(ref, file=None, outdir=None, root=ROOT):
@@ -303,7 +347,7 @@ def ingest(ref, viewer, by, file=None, secs=None, root=ROOT):
             or re.match(r'\s*minor\b', str(f.get('why', '')), re.I)
         (notes if minor else faults).append(f)
     for fl in rb['flags']:
-        if fl.get('text') not in cleared or fl.get('kind') == 'burnt_text':
+        if fl.get('text') not in cleared or fl.get('kind') in HARD_FLAGS:
             faults.append(dict(fl, why=fl['why'] + ' (not cleared by the viewer)'))
     for f in faults:
         f['owner'] = OWNERS.get(str(f.get('kind')), 'copy_edit')
@@ -416,6 +460,9 @@ def submitted(ref, network, file=None, root=ROOT):
 def main(argv):
     file = argv[argv.index('--file') + 1] if '--file' in argv else None
     out = argv[argv.index('--out') + 1] if '--out' in argv else None
+    if len(argv) >= 3 and argv[0] == 'renders-carded':
+        print(json.dumps(renders_carded(argv[1], argv[2]), ensure_ascii=False))
+        return 0
     if len(argv) >= 2 and argv[0] == 'readback':
         rb = readback(argv[1], file, out)
         print(json.dumps({k: rb[k] for k in ('story', 'file', 'sha', 'sheet', 'flags', 'event', 'ocr')},
