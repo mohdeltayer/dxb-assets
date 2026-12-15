@@ -1,10 +1,11 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-15T19:40:19Z",
- "seq": 1801,
+ "generated_at": "2026-12-15T19:52:14Z",
+ "seq": 1802,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [
+ "items": [],
+ "recent": [
   {
    "id": 45716,
    "source": "Marvel Entertainment (YouTube)",
@@ -21,9 +22,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1801
-  }
- ],
- "recent": [
+  },
   {
    "id": 45696,
    "source": "Marvel Entertainment (YouTube)",
@@ -1461,7 +1460,7 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-15T19:40:15Z",
+  "last_poll_at": "2026-12-15T19:50:14Z",
   "sources_enabled": 112,
   "sources_ok": 110,
   "sources_failing": 1,
