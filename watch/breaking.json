@@ -1,10 +1,23 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-15T02:52:06Z",
- "seq": 1739,
+ "generated_at": "2026-12-15T03:15:16Z",
+ "seq": 1740,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 44572,
+   "source": "Nintendo US",
+   "source_kind": "page",
+   "title": "12/14/26 New updates for the Nintendo Classics library of games! Read more",
+   "url": "https://www.nintendo.com/us/whatsnew/new-updates-for-the-nintendo-classics-library-of-games-dec-2026/",
+   "published": null,
+   "first_seen": "2026-12-15T03:15:14Z",
+   "media": [],
+   "breaking_source": true,
+   "breaking_seq": 1740
+  }
+ ],
  "recent": [
   {
    "id": 44465,
@@ -525,9 +538,9 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-15T02:50:14Z",
+  "last_poll_at": "2026-12-15T03:15:14Z",
   "sources_enabled": 112,
-  "sources_ok": 112,
+  "sources_ok": 111,
   "sources_failing": 0,
   "failed": []
  }
