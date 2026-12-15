@@ -1,10 +1,84 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-15T03:15:16Z",
- "seq": 1740,
+ "generated_at": "2026-12-15T03:25:18Z",
+ "seq": 1741,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 44583,
+   "source": "Marvel Entertainment (YouTube)",
+   "source_kind": "youtube",
+   "title": "Anthony Mackie and Simu Liu have have made it to the World Premiere of Avengers: Doomsday 🤝",
+   "url": "https://www.youtube.com/shorts/vU_QVCuxkx0",
+   "published": "2026-12-15T03:20Z",
+   "first_seen": "2026-12-15T03:25:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i3.ytimg.com/vi/vU_QVCuxkx0/hqdefault.jpg"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1741
+  },
+  {
+   "id": 44584,
+   "source": "Marvel Entertainment (YouTube)",
+   "source_kind": "youtube",
+   "title": "In loving memory of Sir Patrick Stewart.",
+   "url": "https://www.youtube.com/watch?v=DA6n5sc-V_w",
+   "published": "2026-12-15T03:16Z",
+   "first_seen": "2026-12-15T03:25:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i1.ytimg.com/vi/DA6n5sc-V_w/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=DA6n5sc-V_w"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1741
+  },
+  {
+   "id": 44585,
+   "source": "Marvel Entertainment (YouTube)",
+   "source_kind": "youtube",
+   "title": "James Marsden arrives at the World Premiere of Avengers: Doomsday.",
+   "url": "https://www.youtube.com/shorts/pw2geJ4SxyU",
+   "published": "2026-12-15T03:16Z",
+   "first_seen": "2026-12-15T03:25:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i1.ytimg.com/vi/pw2geJ4SxyU/hqdefault.jpg"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1741
+  },
+  {
+   "id": 44586,
+   "source": "Marvel Entertainment (YouTube)",
+   "source_kind": "youtube",
+   "title": "Welcome to the World Premiere of Avengers: Doomsday at the Intuit Dome!",
+   "url": "https://www.youtube.com/shorts/S8MVyrOQOIo",
+   "published": "2026-12-15T03:13Z",
+   "first_seen": "2026-12-15T03:25:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i4.ytimg.com/vi/S8MVyrOQOIo/hqdefault.jpg"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1741
+  }
+ ],
+ "recent": [
   {
    "id": 44572,
    "source": "Nintendo US",
@@ -16,9 +90,7 @@
    "media": [],
    "breaking_source": true,
    "breaking_seq": 1740
-  }
- ],
- "recent": [
+  },
   {
    "id": 44465,
    "source": "Nintendo of America (YouTube)",
@@ -538,9 +610,9 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-15T03:15:14Z",
+  "last_poll_at": "2026-12-15T03:25:14Z",
   "sources_enabled": 112,
-  "sources_ok": 111,
+  "sources_ok": 110,
   "sources_failing": 0,
   "failed": []
  }
