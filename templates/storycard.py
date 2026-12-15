@@ -101,13 +101,22 @@ def text_forms(text, source):
     return forms
 
 
-def layout_text(d, text, width):
+def layout_text(d, text, width, max_h):
+    """The largest size whose rows fit the column, the row cap and the height left after the picture's minimum; a size
+    that leaves one short word alone on a row is passed over while a smaller size avoids it."""
+    fallback = None
     for size in SIZES:
         fnt = QM.font('Bold', size)
         rows = wrap(d, text, fnt, width)
-        if len(rows) <= MAX_ROWS and all(d.textlength(r, font=fnt, **AR) <= width for r in rows):
+        if len(rows) > MAX_ROWS or round(size * LEAD) * len(rows) > max_h:
+            continue
+        if not all(d.textlength(r, font=fnt, **AR) <= width for r in rows):
+            continue
+        lone = any(len(r.split()) == 1 and len(r) < 8 for r in rows)
+        if not lone:
             return size, fnt, rows
-    return None, None, None
+        fallback = fallback or (size, fnt, rows)
+    return fallback or (None, None, None)
 
 
 def contain(im, bw, bh, max_zoom=2.0):
@@ -170,12 +179,13 @@ def build(image, text, label, source, out):
 
     # 3. the lines: measured first, they take what they need between the picture and the divider
     form = None
+    max_text_h = (sy - 56) - (cbox[3] + 34 + PIC_MIN_H + 40)
     for form, body in text_forms(text, src):
-        size, fnt, rows = layout_text(d, body, col)
+        size, fnt, rows = layout_text(d, body, col, max_text_h)
         if rows:
             break
     if not rows:
-        problems.append('text does not fit nine rows at 44 px')
+        problems.append('text does not fit nine rows at 44 px beside a 360 px picture')
         return None, boxes, problems
     lh = round(size * LEAD)
     text_h = lh * len(rows)
