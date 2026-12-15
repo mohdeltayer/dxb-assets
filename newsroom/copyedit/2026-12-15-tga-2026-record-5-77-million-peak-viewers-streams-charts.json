@@ -37,14 +37,51 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-15T18:56:33Z",
+   "by": "sonnet-reader-ad9295",
+   "hash_read": "ba70de45463d94c1efb81dd83d549b1255544ae35e5509afa555516fec7364b4",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "number",
+     "field": "post_instagram",
+     "text": "22.6 مليون",
+     "why": "not found in the source text (not cleared by the reader)"
+    },
+    {
+     "kind": "number",
+     "field": "post_instagram",
+     "text": "2.2 مليون",
+     "why": "not found in the source text (not cleared by the reader)"
+    },
+    {
+     "kind": "number",
+     "field": "post_reel_threads",
+     "text": "22.6 مليون",
+     "why": "not found in the source text (not cleared by the reader)"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-15T18:57:15Z",
+   "by": "sonnet-reader-adfed8",
+   "hash_read": "ba70de45463d94c1efb81dd83d549b1255544ae35e5509afa555516fec7364b4",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
+ "event": "interview",
  "approval": {
-  "id": "ce-5ac2a547a0e7",
-  "hash": "5ac2a547a0e7317bb5fa796bdf5b17b65d7a49be4dd839935a6953e12ec9ae8b",
-  "at": "2026-12-15T16:46:05Z",
-  "by": "sonnet-reader-ac41",
-  "round": 4
- },
- "event": "other"
+  "id": "ce-ba70de45463d",
+  "hash": "ba70de45463d94c1efb81dd83d549b1255544ae35e5509afa555516fec7364b4",
+  "at": "2026-12-15T18:57:15Z",
+  "by": "sonnet-reader-adfed8",
+  "round": 6
+ }
 }

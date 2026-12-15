@@ -550,11 +550,13 @@ def ingest(ref, reader, by, secs=None, root=ROOT):
     c = check(ref, root)                          # the words after the mechanical fixes
     hard = c['hard']
     open_flags = []
-    cleared = {str(x.get('text')) for x in reader.get('flags') or [] if x.get('cleared')}
+    cleared = {str(x.get('text')).strip() for x in reader.get('flags') or [] if x.get('cleared')}
     for fl in c['flags']:
         if fl.get('kind') == 'source':
             continue
-        if fl.get('text') not in cleared:
+        # a reader may write the field after the text, «22.6 مليون (post_instagram)» (15 Dec 2026, TGA v2): that clears
+        # that field's flag only; a bare text clears it in every field
+        if str(fl.get('text')).strip() not in cleared and f"{fl.get('text')} ({fl.get('field')})" not in cleared:
             open_flags.append(dict(fl, kind=fl['kind'] if fl['kind'] in EDITORIAL else 'unsupported',
                                    why=fl['why'] + ' (not cleared by the reader)'))
     faults = hard + edit + open_flags
