@@ -1,10 +1,41 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-15T16:55:23Z",
- "seq": 1785,
+ "generated_at": "2026-12-15T17:00:16Z",
+ "seq": 1786,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 45519,
+   "source": "Xbox Wire",
+   "source_kind": "official",
+   "title": "Introducing Trivia For You: New Trivia Every Day, Endless Topics to Explore",
+   "url": "https://news.xbox.com/en-us/2026/12/15/trivia-for-you-daily-game-pc/",
+   "published": "2026-12-15T17:00Z",
+   "first_seen": "2026-12-15T17:00:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Trivia_3840x2160_Screenshot04-8079fe3cf7d78c7d7d2a.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Trivia_3840x2160_Screenshot03-ba67178fef84a6b8c01b.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Trivia_3840x2160_Screenshot05-2109ce5b5617930fde0c.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Trivia_3840x2160_Screenshot06-e15b991e8246775831a9.jpg"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1786
+  }
+ ],
+ "recent": [
   {
    "id": 45500,
    "source": "Marvel Entertainment (YouTube)",
@@ -21,9 +52,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1785
-  }
- ],
- "recent": [
+  },
   {
    "id": 45427,
    "source": "PlayStation (YouTube)",
@@ -1289,7 +1318,7 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-15T16:55:14Z",
+  "last_poll_at": "2026-12-15T17:00:14Z",
   "sources_enabled": 112,
   "sources_ok": 111,
   "sources_failing": 1,
