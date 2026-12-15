@@ -51,12 +51,21 @@
  "stations": {
   "text_fit": {
    "result": "pass",
-   "at": "2026-12-15T03:11:48Z"
+   "at": "2026-12-15T03:12:37Z"
   },
   "date": {
    "result": "pass",
    "at": "2026-12-15T03:11:02Z",
    "what": "deadline 16 Dec 03:11Z (an update with no time: 24 h from the door, 24 h 00 min left), Big"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-15T03:12:38Z"
+  },
+  "sound": {
+   "result": "fixed",
+   "at": "2026-12-15T03:12:38Z",
+   "what": "numbers Reel: our bed, the trailer track monster-hunter-wilds-ps5-coupon-80-off-famitsu-07-mhwilds-tu3-multi-en-us-esrb-1080p.mp4 ignored"
   }
  },
  "stations_log": [
@@ -70,6 +79,22 @@
    "at": "2026-12-15T03:11:02Z",
    "what": "deadline 16 Dec 03:11Z (an update with no time: 24 h from the door, 24 h 00 min left), Big",
    "station": "date"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-15T03:12:37Z",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-15T03:12:38Z",
+   "station": "assets"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-15T03:12:38Z",
+   "what": "numbers Reel: our bed, the trailer track monster-hunter-wilds-ps5-coupon-80-off-famitsu-07-mhwilds-tu3-multi-en-us-esrb-1080p.mp4 ignored",
+   "station": "sound"
   }
  ],
  "first_report_at": "2026-12-15T02:00:00Z",

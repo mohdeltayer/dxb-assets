@@ -294,11 +294,7 @@
  "template": "numbers",
  "skin": "fantasy",
  "cut": false,
- "track": [
-  "monster-hunter-wilds-ps5-coupon-80-off-famitsu-07-mhwilds-tu3-multi-en-us-esrb-1080p.mp4",
-  0.0
- ],
- "track_from_first_shot": true,
+ "track": "bed",
  "angle": {
   "why_now": "Inside Games 15 Dec 02:00Z: the Ascendance PC beta peaked at 60,686 on Steam (SteamDB), about one eighth of Wilds' first beta; the base game hit 39,100, its best in a month.",
   "what_it_means_here": "Monster Hunter is a big franchise for Gulf players; the beta ends today (15 Dec, 13:59 JST), so the numbers are final."
@@ -363,7 +359,16 @@
  "stations": {
   "text_fit": {
    "result": "pass",
-   "at": "2026-12-15T03:11:48Z"
+   "at": "2026-12-15T03:12:37Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-15T03:12:38Z"
+  },
+  "sound": {
+   "result": "fixed",
+   "at": "2026-12-15T03:12:38Z",
+   "what": "F1 numbers Reel: our bed, the trailer track monster-hunter-wilds-ps5-coupon-80-off-famitsu-07-mhwilds-tu3-multi-en-us-esrb-1080p.mp4 ignored"
   }
  },
  "stations_log": [
@@ -371,6 +376,44 @@
    "result": "pass",
    "at": "2026-12-15T03:11:48Z",
    "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-15T03:12:38Z",
+   "station": "assets"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-15T03:12:37Z",
+   "station": "text_fit"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-15T03:12:38Z",
+   "what": "F1 numbers Reel: our bed, the trailer track monster-hunter-wilds-ps5-coupon-80-off-famitsu-07-mhwilds-tu3-multi-en-us-esrb-1080p.mp4 ignored",
+   "station": "sound"
+  }
+ ],
+ "max_zoom": 2.0,
+ "line": {
+  "hash": "78f08efe6c2af4de",
+  "done": [
+   "assets",
+   "sound",
+   "text_fit"
+  ],
+  "at": "2026-12-15T03:12:38Z"
+ },
+ "track_ignored": [
+  "monster-hunter-wilds-ps5-coupon-80-off-famitsu-07-mhwilds-tu3-multi-en-us-esrb-1080p.mp4",
+  0.0
+ ],
+ "bed_reason": "numbers Reel: our bed, the trailer track ignored (station F1)",
+ "sound_station": [
+  {
+   "rule": "F1",
+   "result": "fixed",
+   "what": "numbers Reel: our bed, the trailer track monster-hunter-wilds-ps5-coupon-80-off-famitsu-07-mhwilds-tu3-multi-en-us-esrb-1080p.mp4 ignored"
   }
  ]
 }
