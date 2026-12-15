@@ -1,6 +1,6 @@
 {
  "name": "2026-12-15-tga-2026-record-5-77-million-peak-viewers-streams-charts",
- "out": "cards/2026-12/2026-12-15-tga-2026-record-5-77-million-peak-viewers-streams-charts-reel-v3.mp4",
+ "out": "cards/2026-12/2026-12-15-tga-2026-record-5-77-million-peak-viewers-streams-charts-reel-v4.mp4",
  "verdict": "pass",
  "warnings": [
   {
@@ -51,7 +51,7 @@
   },
   {
    "stage": "lifeless",
-   "detail": "lifeless score 71.5 (still_share 0.747, longest still 6.5 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
+   "detail": "lifeless score 69.1 (still_share 0.744, longest still 6.5 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
   }
  ],
  "ladder": [
@@ -80,20 +80,20 @@
    "why": "moved to gta6-launch-master.mp4 at 6.99 s (soft or blurred (1.5); soft or blurred (1.6))"
   }
  ],
- "job_to_pass_min": 7.4,
- "at": "2026-12-15T19:19:30Z",
+ "job_to_pass_min": 7.7,
+ "at": "2026-12-15T20:04:54Z",
  "findings": [],
  "notes": [
   "length 26.8 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
   "pace: nothing changes for 4.4 s at 0.0, 5.9 s at 8.4, 6.7 s at 14.6 (change every 4 s)",
   "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
   "smear check: exempt 3.40 to 9.60 s (our own cards)",
-  "render_job: lifeless: {\"score\": 71.5, \"still_share\": 0.747, \"longest_still\": 6.5, \"cuts_per_10s\": 0.36, \"held_under_text\": 0.0, \"secs\": 27.7, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}",
+  "render_job: lifeless: {\"score\": 69.1, \"still_share\": 0.744, \"longest_still\": 6.5, \"cuts_per_10s\": 0.72, \"held_under_text\": 0.0, \"secs\": 27.7, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}",
   "estimate: headline: 3 lines: the live path sets three lines at 60 px (estimate)"
  ],
  "autofixed": [],
- "job_sha": "6956b22ec9ee5395b64f284f7b5901d60fba905f",
- "dispatches": 7,
+ "job_sha": "3af6df5d49dcb2c4e01837218c568fdc0124bfea",
+ "dispatches": 8,
  "source_summary": {
   "min_height": 1080,
   "max_zoom": 2.67,
@@ -116,12 +116,11 @@
  "stage_minutes": {
   "queue": 0.03,
   "setup": 0.15,
-  "fetch": 0.14,
-  "shots": 1.27,
-  "checks": 2.15,
-  "render": 2.25,
-  "after": 0.4,
-  "upload": 0.08,
-  "job": 6.22
+  "fetch": 0.1,
+  "shots": 1.33,
+  "checks": 2.2,
+  "render": 2.45,
+  "after": 0.39,
+  "job": 6.47
  }
 }
