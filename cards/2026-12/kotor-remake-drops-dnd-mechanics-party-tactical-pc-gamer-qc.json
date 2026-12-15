@@ -21,19 +21,15 @@
   },
   {
    "stage": "credit",
-   "detail": "credit ladder step 6 (two lines): «المصدر: PC Gamer و GameSpot · اللقطات: Saber Interactive» -> «المصدر: PC Gamer و GameSpot / اللقطات: Saber Interactive» at 40 px"
+   "detail": "credit ladder step 6 (two lines): «المصدر: PC Gamer · اللقطات: من اللعبة الأصلية لعام 2003» -> «المصدر: PC Gamer / اللقطات: من اللعبة الأصلية لعام 2003» at 40 px"
   },
   {
    "stage": "credit",
-   "detail": "credit row opened on 'PC Gamer و G': «المصدر:» put in front"
-  },
-  {
-   "stage": "credit",
-   "detail": "credit ladder step 6 (two lines): «المصدر: PC Gamer و GameSpot‏  ·  ‏14 ديسمبر 14:00Z» -> «المصدر: PC Gamer / و GameSpot‏ · ‏14 ديسمبر 14:00Z» at 40 px"
+   "detail": "credit row opened on 'PC Gamer\\u200f  ·': «المصدر:» put in front"
   },
   {
    "stage": "smear",
-   "detail": "ValueError: /home/runner/actions-runner/_work/dxb-assets/dxb-assets/cards/2026-12/kotor-remake-drops-dnd-mechanics-party-tactical-pc-gamer-reel-v1.mp4: blocky smear at 25.10 to 25.53 s (peak 25.7); look at the frames, then re-fetch the source or pass block_ok=[[t0, t1, reason]]"
+   "detail": "ValueError: /home/runner/actions-runner/_work/dxb-assets/dxb-assets/cards/2026-12/kotor-remake-drops-dnd-mechanics-party-tactical-pc-gamer-reel-v1.mp4: blocky smear at 25.10 to 25.50 s (peak 25.7); look at the frames, then re-fetch the source or pass block_ok=[[t0, t1, reason]]"
   },
   {
    "stage": "fill",
@@ -138,8 +134,8 @@
    "why": "audio split not applied (breaking: speed first) on a trailer track under 14 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or our bed.; our bed"
   }
  ],
- "job_to_pass_min": 8.2,
- "at": "2026-12-15T16:52:34Z",
+ "job_to_pass_min": 7.7,
+ "at": "2026-12-15T17:25:30Z",
  "findings": [],
  "notes": [
   "length 31.0 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
@@ -150,8 +146,8 @@
   "estimate: headline: 25 characters on one line with a Latin name: about 22 fit; cut or rebreak (estimate; the server font check is final)"
  ],
  "autofixed": [],
- "job_sha": "7a99873b5f79bcfeab1a3e9e784c1549462071d8",
- "dispatches": 2,
+ "job_sha": "11802f4c9f15632984450f2095f356b36a8f69a0",
+ "dispatches": 3,
  "source_summary": {
   "min_height": 272,
   "max_zoom": 1.69,
@@ -172,14 +168,13 @@
  "stations": {},
  "job_path": "jobs/done/kotor-remake-drops-dnd-mechanics-party-tactical-pc-gamer.json",
  "stage_minutes": {
-  "queue": 0.4,
+  "queue": 0.02,
   "setup": 0.12,
-  "fetch": 0.19,
-  "shots": 0.12,
-  "checks": 1.47,
-  "render": 3.77,
-  "after": 1.23,
-  "upload": 0.13,
-  "job": 6.8
+  "fetch": 0.21,
+  "shots": 0.11,
+  "checks": 1.43,
+  "render": 3.62,
+  "after": 1.21,
+  "job": 6.58
  }
 }
