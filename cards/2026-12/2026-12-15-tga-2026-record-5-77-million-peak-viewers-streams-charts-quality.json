@@ -1,11 +1,8 @@
 {
- "label": "qc:check",
- "flags": [
-  "cover picture enlarged 2.02x (accepted up to 1.5x)",
-  "cover looks soft (detail 0.72, minimum 1.2)"
- ],
+ "label": "qc:ok",
+ "flags": [],
  "numbers": {
-  "cover_scale": 2.02,
+  "cover_scale": 0.56,
   "body_scales": [
    [
     "gta6-launch-master.mp4",
@@ -16,7 +13,7 @@
     0.56
    ]
   ],
-  "cover_detail": 0.72,
+  "cover_detail": 3.51,
   "text_px": {
    "hook": 84,
    "header": 76,
@@ -25,5 +22,5 @@
   "lines_per_card": 2
  },
  "look": "not configured (no ANTHROPIC_API_KEY on this runner)",
- "secs": 1.5
+ "secs": 1.7
 }
