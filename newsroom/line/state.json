@@ -104,15 +104,16 @@
   }
  },
  "build": {
-  "state": "working",
-  "story": "سيتأخر تحديث Eclipse\nفي World of Warcraft",
-  "since": "2026-12-15T02:24:08Z",
-  "queue": [
-   "2026-12-14-elden-ring-xbox-disc-to-digital-playday",
-   "2026-12-15-nintendo-europe-eshop-top-14-november-ocarina-first-nintendo-everything",
-   "2026-12-14-wow-eclipse-12-2-delayed-mid-february-blizzard"
-  ],
-  "last": {}
+  "state": "waiting",
+  "story": "لعبة Ocarina of Time يتصدر\nمبيعات eShop في أوروبا",
+  "since": null,
+  "queue": [],
+  "last": {
+   "story": "سيتأخر تحديث Eclipse\nفي World of Warcraft",
+   "result": "pass",
+   "note": "rendered wow-eclipse-12-2-delayed-mid-february-blizzard-reel-v1.mp4, qc pass",
+   "at": "2026-12-15T02:24:29Z"
+  }
  },
  "final": {
   "state": "idle",
@@ -124,9 +125,10 @@
  "schedule": {
   "state": "working",
   "story": "استوديو nWay يغلق أبوابه\nبعد Power Rangers",
-  "since": "2026-12-15T02:23:58Z",
+  "since": "2026-12-15T02:24:58Z",
   "queue": [
-   "2026-12-14-nway-studio-shutting-down-power-rangers-ign"
+   "2026-12-14-nway-studio-shutting-down-power-rangers-ign",
+   "2026-12-14-wow-eclipse-12-2-delayed-mid-february-blizzard"
   ],
   "last": {}
  },
