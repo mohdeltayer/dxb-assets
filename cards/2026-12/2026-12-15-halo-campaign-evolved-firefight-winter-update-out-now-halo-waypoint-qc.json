@@ -130,7 +130,7 @@
   }
  ],
  "job_to_pass_min": 11.3,
- "at": "2026-12-15T13:21:31Z",
+ "at": "2026-12-15T13:32:48Z",
  "findings": [],
  "notes": [
   "first frame: shot 0 halo-studios-not-shutting-down-insider-gaming-available-now.mp4 starts at 0.0 s, the video at 1.49 s; its first 1.49 s are lost",
@@ -149,7 +149,7 @@
   "first frame: shot 13 halo-studios-not-shutting-down-insider-gaming-available-now.mp4 starts at 0.0 s, the video at 1.49 s; its first 1.49 s are lost",
   "first frame: shot 14 halo-studios-not-shutting-down-insider-gaming-available-now.mp4 starts at 0.0 s, the video at 1.49 s; its first 1.49 s are lost",
   "length 31.9 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
-  "render_job: audio split: not applied, audio as rendered; reason music only 14.0% of the track (< 40.0%); music_pct 14.0; leak_pct 1.0; cache {'hit': 0, 'miss': 9}; separate_secs 13.4; secs 17.9",
+  "render_job: audio split: not applied, audio as rendered; reason music only 14.0% of the track (< 40.0%); music_pct 14.0; leak_pct 1.0; cache {'hit': 9, 'miss': 0}; separate_secs 3.2; secs 4.2",
   "render_job: lifeless: {\"score\": 34.6, \"still_share\": 0.296, \"longest_still\": 3.7, \"cuts_per_10s\": 1.52, \"held_under_text\": 0.0, \"secs\": 32.8, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}",
   "estimate: headline: 23 characters on one line with a Latin name: about 22 fit; cut or rebreak (estimate; the server font check is final)"
  ],
@@ -309,15 +309,14 @@
  "stations": {},
  "job_path": "jobs/done/2026-12-15-halo-campaign-evolved-firefight-winter-update-out-now-halo-waypoint.json",
  "stage_minutes": {
-  "queue": 0.03,
-  "setup": 0.2,
-  "fetch": 1.13,
-  "shots": 1.8,
-  "checks": 2.81,
-  "render": 3.51,
+  "queue": 0.83,
+  "setup": 0.18,
+  "fetch": 0.68,
+  "shots": 1.76,
+  "checks": 2.79,
+  "render": 3.2,
   "after": 1.35,
-  "upload": 0.12,
-  "job": 10.62
+  "job": 9.8
  },
  "job_after_autofix": {
   "name": "2026-12-15-halo-campaign-evolved-firefight-winter-update-out-now-halo-waypoint",
@@ -769,7 +768,7 @@
    "actions": [
     "update story: the item's own art from https://www.halowaypoint.com/news/firefight-winter-update-firefight-theater-and-more (2026-12-15-halo-campaign-evolved-firefight-winter-update-out-now-halo-waypoint-ownart.jpg)"
    ],
-   "secs": 2.8
+   "secs": 2.5
   },
   "stylised": false,
   "showcase_fallback": false
