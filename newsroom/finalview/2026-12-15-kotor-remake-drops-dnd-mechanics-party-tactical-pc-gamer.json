@@ -1,0 +1,59 @@
+{
+ "story": "2026-12-15-kotor-remake-drops-dnd-mechanics-party-tactical-pc-gamer",
+ "state": "sent_back",
+ "rounds": [
+  {
+   "at": "2026-12-15T17:17:49Z",
+   "by": "sonnet-viewer-af8e",
+   "file": "cards/2026-12/kotor-remake-drops-dnd-mechanics-party-tactical-pc-gamer-reel-v1.mp4",
+   "sha": "dd2fad59ac3e92a525f3ea55ad26bd330357a47fc1e9bf1ece3e48afa09e2786",
+   "cap_hash": "f655da4d089d6956c281091a124a7ab3b7b9ee134450e5e405e490033b175b08",
+   "believes": [
+    "The KOTOR remake will use real-time combat with tactical pause, officially confirmed by Xbox Wire",
+    "The footage shown is from the remake, supplied by Saber Interactive",
+    "PC Gamer reports the remake is not based on D&D rules but remains party-based and tactical"
+   ],
+   "faults": [
+    {
+     "kind": "footage",
+     "severity": "blocking",
+     "where": "frame 5.5s-30.5s",
+     "text": "Gameplay with 2003 original UI (turn-based combat panel, 'Disengage', old graphics, opening crawl, 'Resume the bombardment' cutscene) credited 'اللقطات: Saber Interactive'",
+     "why": "This is footage of the original Knights of the Old Republic, not the Saber remake, yet it is credited to the remake's developer and shown under a story about the remake's new real-time combat. A viewer would believe it is remake gameplay. Needs a stand-in note or the remake's own footage.",
+     "owner": "assets"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "cover",
+     "severity": "minor",
+     "where": "cover",
+     "text": "Darth Malak original box art",
+     "why": "Original game key art on a remake story, not marked as such; same franchise so not another game."
+    },
+    {
+     "kind": "attribution",
+     "severity": "minor",
+     "where": "frame 3.0s",
+     "text": "المصدر: GameSpot و PC Gamer",
+     "why": "The supplied sources are Xbox Wire (primary) and PC Gamer; GameSpot is not in the source text."
+    },
+    {
+     "kind": "label",
+     "severity": "minor",
+     "where": "x",
+     "text": "رسمي: ... وذكرت PC Gamer أنه لن يقوم على قواعد D&D",
+     "why": "The رسمي label covers a PC Gamer-reported claim in the same post."
+    },
+    {
+     "kind": "unsupported",
+     "severity": "minor",
+     "where": "cover",
+     "text": "Platform chips PC, Switch 2, Xbox Series X|S, PS5",
+     "why": "The source text shows no platform list."
+    }
+   ],
+   "result": "sent_back"
+  }
+ ]
+}
