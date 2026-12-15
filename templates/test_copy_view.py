@@ -220,3 +220,9 @@ def test_mechanical_fix_never_applied_twice(tmp_path):
     s = _j.loads(sp.read_text())
     assert s == {'x': 'ستصدر الإضافة', 'y': 'وستصدر الإضافة'}
     assert _j.loads(jp.read_text()) == {'a': 'ستصدر الإضافة'}
+
+
+def test_risk_ignores_privacy_policy_footer():
+    import risk
+    assert not risk.EXCEPTIONAL.search('Trademarks are property of their owners.\nPrivacy Policy\n| Legal')
+    assert risk.EXCEPTIONAL.search('a breach of player privacy')

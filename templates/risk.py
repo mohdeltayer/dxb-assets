@@ -32,7 +32,7 @@ LEVELS = ('routine', 'risky', 'exceptional')
 
 EXCEPTIONAL = re.compile(
     r'\b(?:harass\w*|sexual(?:ly)? (?:assault|misconduct)|abuse[ds]?|arrest(?:ed)?|charged with|criminal|fraud|'
-    r'defam\w*|libel|doxx\w*|privacy|personal (?:data|information|details)|home address|allegations? against|'
+    r'defam\w*|libel|doxx\w*|privacy(?! (?:policy|notice|statement|settings|choices))|personal (?:data|information|details)|home address|allegations? against|'
     r'accused of (?:rape|assault|abuse|harassment|fraud|theft))\b|تحرش|اعتداء|اعتقال|القبض على|احتيال|تشهير|'
     r'خصوصية|بيانات شخصية', re.I)
 RISKY = [
