@@ -1,10 +1,29 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-15T18:20:06Z",
- "seq": 1794,
+ "generated_at": "2026-12-15T18:35:19Z",
+ "seq": 1795,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 45657,
+   "source": "Marvel Entertainment (YouTube)",
+   "source_kind": "youtube",
+   "title": "Hello from Hayley Atwell at the World Premiere of Avengers: Doomsday 👋",
+   "url": "https://www.youtube.com/shorts/GGfyzxubkKQ",
+   "published": "2026-12-15T18:25Z",
+   "first_seen": "2026-12-15T18:35:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i4.ytimg.com/vi/GGfyzxubkKQ/hqdefault.jpg"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1795
+  }
+ ],
+ "recent": [
   {
    "id": 45644,
    "source": "Marvel Entertainment (YouTube)",
@@ -21,9 +40,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1794
-  }
- ],
- "recent": [
+  },
   {
    "id": 45618,
    "source": "Marvel Entertainment (YouTube)",
@@ -1372,53 +1389,11 @@
    "media": [],
    "breaking_source": true,
    "breaking_seq": 1725
-  },
-  {
-   "id": 44144,
-   "source": "PlayStation (YouTube)",
-   "source_kind": "youtube",
-   "title": "Duskfade - Coliseum Free Update | PS5 Games",
-   "url": "https://www.youtube.com/watch?v=jlRrDSKwpXc",
-   "published": "2026-12-14T18:15Z",
-   "first_seen": "2026-12-14T18:30:14Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i3.ytimg.com/vi/jlRrDSKwpXc/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=jlRrDSKwpXc"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1723
-  },
-  {
-   "id": 44134,
-   "source": "PlayStation (YouTube)",
-   "source_kind": "youtube",
-   "title": "Frostpunk 2 -The Surge Launch Trailer | PS5 Games",
-   "url": "https://www.youtube.com/watch?v=8nmi57pga7k",
-   "published": "2026-12-14T18:00Z",
-   "first_seen": "2026-12-14T18:20:14Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i1.ytimg.com/vi/8nmi57pga7k/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=8nmi57pga7k"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1722
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-15T18:20:04Z",
+  "last_poll_at": "2026-12-15T18:35:14Z",
   "sources_enabled": 112,
   "sources_ok": 111,
   "sources_failing": 1,
