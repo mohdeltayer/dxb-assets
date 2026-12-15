@@ -391,12 +391,12 @@ def submitted(ref, network, file=None, root=ROOT):
     code, why, aid = submit_gate(ref, file, root)
     sid = CE.resolve(ref, root)[0]
     submitted_log(sid, network, aid, why, root)
-    if ',' not in str(network):                        # lane split test (15 Dec 2026): one ledger row per post
+    if ',' not in str(network):                        # one ledger row per post, via buffer (15 Dec 2026, 22:29 Dubai)
         try:
             import lanes as LN
             lane = lane_of(file) if file else ''
             kind = 'story' if (lane == '.story' or 'story' in str(network)) else ('quick' if lane == '.quick' else 'reel')
-            LN.log('publer', kind, sid, network, 'sent', '' if code == 0 else why[:120], 'p1', root)
+            LN.log('buffer', kind, sid, network, 'sent', '' if code == 0 else why[:120], 'p1', root)
         except Exception:                              # noqa: BLE001
             pass
     return code, why, aid

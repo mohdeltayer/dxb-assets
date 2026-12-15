@@ -1413,3 +1413,29 @@ This replaces, for Reel stories, "Quick first" item 4: the Instagram Story now f
    many failed; Reels and Stories sent through Publer and how many failed.
 Switch: ops/cadence.json "quick_lane" ("buffer_p2"; "publer" is the old lane). Unchanged: quick first, a quick post
 never replaces the Reel, the four hard stops, nothing dropped.
+
+## Buffer is the only scheduler; Publer is cancelled (Mohammad via the advisor, 15 Dec 2026, 22:29 Dubai)
+This replaces the same evening's "Lane split" line about keeping Reels on Publer, and it overrides every rule above:
+wherever a rule, card, task or note says Publer, read Buffer. Old Publer records stay as history; nothing is removed.
+1. Never use Publer again, connector or API.
+2. Lanes: Production 1 posts Reels (Instagram, X and Threads at the same minute) and Instagram Stories. Production 2
+   posts the X and Threads quick posts. Production 1 sends a quick post only when Production 2 hands it over on the
+   desk board, after checking the board and Buffer so nothing goes out twice.
+3. How (Buffer connector): get_account once, then list_channels; the channels named the_digilounge on instagram,
+   twitter and threads; never the youtube channel. upload_asset once per video from its public dxb-assets raw link
+   (if it returns processing, list_assets until ready) and reuse the asset id on all three. One create_post per
+   channel: schedulingType automatic, mode customScheduled, dueAt in Dubai time (+04:00); never addToQueue. Instagram
+   Reel: metadata.instagram type "reel", shouldShareToFeed true, the caption as text; Instagram Story: type "story".
+   X and Threads: the short text with the same video.
+4. Source: Instagram firstComment with the Arabic source line (if Buffer refuses it as a paid feature, the source line
+   goes at the end of the caption and Mohammad is told once); X: the source link as the second thread item; Threads:
+   the source stays in the text.
+5. Tags replace labels: template, skin, sound, genre (tpl:, skin:, sound:, genre:); list_tags first and reuse the
+   spelling, create_tag only for a new value.
+6. Evidence: after each slot, list_posts for the post and confirm status sent on all three channels. An error: retry
+   once, then Buffer's exact error on the desk board and in an inbox card. The published log (newsroom/lanes.jsonl,
+   lane "buffer") and the story record (`storyrecords.py published <id> --kind ... --via buffer`) carry "via buffer".
+7. Never delete a published post. Never write channel ids, tokens or keys in any file, card or log. Copy edit, final
+   viewing, risk ping and every station rule are unchanged; only the last step's tool changed.
+8. The first Reel through Buffer was a watched test (KOTOR combat, 22:40 Dubai); the normal line resumes once it passes.
+Switch: ops/cadence.json "scheduler": "buffer".

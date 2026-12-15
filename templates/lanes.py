@@ -3,7 +3,7 @@
 Buffer, posted by Production 2; Reels and Instagram Stories stay on Publer, posted by Production 1.
 
 One ledger, newsroom/lanes.jsonl, one row per post sent or failed:
-  {"at", "lane": "buffer"|"publer", "kind": "quick"|"reel"|"story", "story", "network", "result": "sent"|"failed",
+  {"at", "lane": "buffer" ("publer" rows before 15 Dec 2026 22:29 Dubai are history), "kind": "quick"|"reel"|"story", "story", "network", "result": "sent"|"failed",
    "reason", "by"}
 Production 2 logs its Buffer rows. Every Publer submit Production 1 logs with `finalview.py submitted <story> <network>
 --file F` writes its "publer" row here by itself (kind from the file's lane: cards/quick quick, cards/story story, else
@@ -60,28 +60,33 @@ def log(lane, kind, story, network, result, reason='', by='p1', root=ROOT):
 
 
 def count(day=None, root=ROOT):
+    """Counts by form, whatever the tool: quick posts (Production 2) and Reels and Stories (Production 1). Since
+    15 Dec 2026, 22:29 Dubai, Buffer is the only scheduler; rows with lane "publer" are history."""
     day = day or dt.datetime.now(DUBAI).date().isoformat()
     rows = [r for r in _rows(_path(root, 'lanes.jsonl')) if _day(r.get('at')) == day]
-    buf = [r for r in rows if r.get('lane') == 'buffer']
-    pub = [r for r in rows if r.get('lane') == 'publer' and r.get('kind') in ('reel', 'story')]
-    handed = [r for r in rows if r.get('lane') == 'publer' and r.get('kind') == 'quick']
+    quick = [r for r in rows if r.get('kind') == 'quick' and r.get('by', 'p2') == 'p2' and r.get('lane') == 'buffer']
+    handed = [r for r in rows if r.get('kind') == 'quick' and r.get('by') == 'p1']
+    rs = [r for r in rows if r.get('kind') in ('reel', 'story') and r.get('lane') == 'buffer']
+    old = [r for r in rows if r.get('kind') in ('reel', 'story') and r.get('lane') == 'publer']
     return {
         'day': day,
-        'buffer_sent': sum(r.get('result') == 'sent' for r in buf),
-        'buffer_failed': sum(r.get('result') == 'failed' for r in buf),
-        'publer_reels': sum(r.get('kind') == 'reel' and r.get('result') == 'sent' for r in pub),
-        'publer_stories': sum(r.get('kind') == 'story' and r.get('result') == 'sent' for r in pub),
-        'publer_failed': sum(r.get('result') == 'failed' for r in pub),
+        'quick_sent': sum(r.get('result') == 'sent' for r in quick),
+        'quick_failed': sum(r.get('result') == 'failed' for r in quick),
+        'reels': sum(r.get('kind') == 'reel' and r.get('result') == 'sent' for r in rs),
+        'stories': sum(r.get('kind') == 'story' and r.get('result') == 'sent' for r in rs),
+        'rs_failed': sum(r.get('result') == 'failed' for r in rs),
         'handed_back': len(handed),
+        'publer_history': sum(r.get('result') == 'sent' for r in old),
     }
 
 
 def lines(day=None, root=ROOT):
     c = count(day, root)
-    return [f"quick posts through Buffer ({c['day']} Dubai): {c['buffer_sent']} sent, {c['buffer_failed']} failed"
-            + (f"; {c['handed_back']} handed back and sent through Publer" if c['handed_back'] else ''),
-            f"Reels and Stories through Publer ({c['day']} Dubai): {c['publer_reels']} Reel posts and "
-            f"{c['publer_stories']} Stories sent, {c['publer_failed']} failed"]
+    old = f"; before the switch, {c['publer_history']} through Publer (history)" if c['publer_history'] else ''
+    return [f"quick posts through Buffer, Production 2 ({c['day']} Dubai): {c['quick_sent']} sent, {c['quick_failed']} failed"
+            + (f"; {c['handed_back']} handed back and sent by Production 1" if c['handed_back'] else ''),
+            f"Reels and Stories through Buffer, Production 1 ({c['day']} Dubai): {c['reels']} Reel posts and "
+            f"{c['stories']} Stories sent, {c['rs_failed']} failed{old}"]
 
 
 if __name__ == '__main__':

@@ -2018,3 +2018,8 @@ This replaces, for Reel stories, "Quick first" item 4: the Instagram Story now f
 Quick posts (X and Threads): Production 2 through Buffer. Reels and Instagram Stories: Production 1 through Publer,
 unchanged. A quick post Production 2 hands back on the desk board after a Buffer failure is sent by Production 1
 through Publer after a board check. Audit: two lines in `outcomes.py 1`. Detail: CLAUDE.md under the same heading.
+
+## Buffer is the only scheduler (15 Dec 2026, 22:29 Dubai)
+Publer is cancelled: every Publer step means Buffer. Reels on Instagram (type reel, shared to feed), X and Threads at the
+same minute; Instagram Stories (type story); one asset upload reused; source in the Instagram first comment, the X
+second thread item, the Threads text; tags tpl:, skin:, sound:, genre:. Detail: CLAUDE.md under the same heading.

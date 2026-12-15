@@ -371,3 +371,9 @@ logs each one: `python3 templates/lanes.py log buffer quick <story id> <x|thread
 On a Buffer failure Production 2 writes one desk-board line "- HH:MMZ p2 handoff quick <story id> <network>: Buffer
 failed (<reason>)"; Production 1 checks the board and Publer, sends it through Publer once and logs it. Production 1
 posts Reels and Instagram Stories through Publer only, and no quick posts otherwise. Switch: ops/cadence.json "quick_lane".
+
+## 4n. Buffer is the only scheduler (Mohammad via the advisor, 15 Dec 2026, 22:29 Dubai)
+Publer is cancelled; every Publer step in this file means Buffer (CLAUDE.md "Buffer is the only scheduler"). Production 2:
+X and Threads quick posts through Buffer (one create_post per channel, customScheduled, dueAt +04:00), logged with
+lanes.py as before. Production 1: Reels and Instagram Stories through Buffer. Duplicate checks read Buffer (list_posts)
+instead of Publer. Never post to the youtube channel; never write channel ids in a file.

@@ -107,16 +107,17 @@ def scheduled(sid, kind='reel', slot=None, root=ROOT):
     return _set(sid, 'scheduled', f'{kind} scheduled for {slot}', root=root, slot=slot, forms=forms)
 
 
-def release(sid, kind='reel', at=None, url=None, root=ROOT):
+def release(sid, kind='reel', at=None, url=None, root=ROOT, via=None):
     """The Release station: the post is confirmed live. Writes state "published" and "published_at" in this step."""
     at = at or iso(now())
     recs = load(root)
     r = recs.get(sid) or {}
     pub = [p for p in (r.get('published') or []) if p.get('kind') != kind]
-    pub.append({'kind': kind if kind in KINDS else 'reel', 'published_at': at, **({'url': url} if url else {})})
+    pub.append({'kind': kind if kind in KINDS else 'reel', 'published_at': at, **({'url': url} if url else {}),
+                **({'via': via} if via else {})})
     pub.sort(key=lambda p: p.get('published_at') or '')
     forms = dict(r.get('forms') or {})
-    forms[kind] = dict(forms.get(kind) or {}, state='published')
+    forms[kind] = dict(forms.get(kind) or {}, state='published', **({'via': via} if via else {}))
     first = pub[0]['published_at']
     old = r.get('state')
     k = kind if kind in KINDS else 'reel'
@@ -255,7 +256,7 @@ def main(argv):
     if cmd == 'scheduled' and len(argv) >= 2:
         print(json.dumps(scheduled(argv[1], _arg(argv, '--kind', 'reel'), _arg(argv, '--slot')), ensure_ascii=False))
     elif cmd == 'published' and len(argv) >= 2:
-        print(json.dumps(release(argv[1], _arg(argv, '--kind', 'reel'), _arg(argv, '--at'), _arg(argv, '--url')),
+        print(json.dumps(release(argv[1], _arg(argv, '--kind', 'reel'), _arg(argv, '--at'), _arg(argv, '--url'), via=_arg(argv, '--via')),
                          ensure_ascii=False))
     elif cmd == 'commission' and len(argv) >= 3:
         print(json.dumps(commission(argv[1], argv[2]), ensure_ascii=False))
