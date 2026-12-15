@@ -20,6 +20,10 @@ on:
         description: 'Source name, Arabic first; empty = the quick-post image record'
         required: false
         default: ''
+      name:
+        description: 'Output file name (default: the story id); a corrected sample takes its own name'
+        required: false
+        default: ''
       sample:
         description: 'true = a sample for Mohammad (allowed with story_lane off)'
         required: false
@@ -42,6 +46,7 @@ jobs:
       IMG_URL: ${{ inputs.image }}
       IMG_SOURCE: ${{ inputs.source }}
       SAMPLE: ${{ inputs.sample }}
+      OUT_NAME: ${{ inputs.name }}
     steps:
       - name: Guard
         run: |
@@ -86,7 +91,9 @@ jobs:
       - name: Card
         run: |
           month=$(date -u +%Y-%m)
-          out="cards/story/$month/$STORY.jpg"
+          nm="${OUT_NAME:-$STORY}"
+          printf '%s' "$nm" | grep -Eq '^[a-z0-9][a-z0-9-]{2,160}$' || { echo "name: lower case letters, digits and dashes"; exit 1; }
+          out="cards/story/$month/$nm.jpg"
           mkdir -p "$RUNNER_TEMP/out/cards/story/$month"
           args=(--story "$STORY" --out "$RUNNER_TEMP/out/$out" --json "$RUNNER_TEMP/out/${out%.jpg}.json")
           [ -z "$IMG_URL" ] || args+=(--image "$IMG_URL")

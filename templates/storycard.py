@@ -140,98 +140,145 @@ def rounded(im, r=26):
     return mask
 
 
-def build(image, text, label, source, out):
+HEAD_SIZES = (76, 72, 68, 64, 60, 56)          # headline: one or two rows, large, ink
+SUP_SIZES = (42, 40, 38, 36)                   # supporting line: clearly smaller and lighter, at most two rows
+GAP = {'chip': 30, 'pic': 40, 'head': 22, 'rule': 30, 'src': 24}
+ATTRIB = re.compile(r'،?\s*(?:بحسب|حسب|وفق ما (?:نقلته|ذكرته)|نقلًا عن)\s+[^.،]+[.،]?')
+
+
+def no_attribution(t):
+    """Rule 4 (advisor, 15 Dec 2026): the source is named once, on the source line; «حسب ...» leaves the body."""
+    t = ATTRIB.sub(lambda m: '، ' if m.group(0).rstrip().endswith('،') else '', t or '').strip(' ،')
+    return re.sub(r'\s+([،.])', r'\1', re.sub(r'\s+', ' ', t)).strip()
+
+
+def split_levels(text):
+    """Headline = the first sentence, supporting line = the second (each without «حسب ...»)."""
+    parts = [p.strip() for p in re.split(r'(?<=[.!؟])\s+', text_lines(text)) if p.strip()]
+    head = no_attribution(parts[0]).rstrip('.') if parts else ''
+    sup = no_attribution(' '.join(parts[1:2])) if len(parts) > 1 else ''
+    return head, sup
+
+
+def fit_block(d, text, width, sizes, max_rows, weight):
+    """Rows for one text block: hand breaks («\n») are kept as they are; otherwise the token wrap (dates, names and
+    «حسب X» whole, no row opening on Latin). The largest size whose rows all fit wins."""
+    for size in sizes:
+        fnt = QM.font(weight, size)
+        if '\n' in text:
+            rows = [r.strip() for r in text.split('\n') if r.strip()]
+        else:
+            rows = wrap(d, text, fnt, width)
+        if len(rows) <= max_rows and all(d.textlength(r, font=fnt, **AR) <= width for r in rows):
+            return size, fnt, rows
+    return None, None, None
+
+
+def contain(im, bw, bh, max_zoom=2.0):
+    w, h = im.size
+    s = min(bw / w, bh / h, max_zoom)
+    return im.resize((max(1, round(w * s)), max(1, round(h * s))), Image.LANCZOS)
+
+
+def rounded(im, r=26):
+    mask = Image.new('L', im.size, 0)
+    ImageDraw.Draw(mask).rounded_rectangle((0, 0, im.width - 1, im.height - 1), r, fill=255)
+    return mask
+
+
+def build(image, headline, support, label, source, out):
+    """Two levels of text (advisor, 15 Dec 2026): headline (1 or 2 rows, large) and one supporting line (smaller, lighter).
+    Picture nearly full width; the whole block (chip, picture, headline, support, source, mark) centred vertically in
+    the Stories safe area."""
     x0, y0, x1, y1 = SAFE
     col = x1 - x0
     card = Image.new('RGB', (W, H), GROUND)
     d = ImageDraw.Draw(card)
-    boxes, problems = {}, []
-
-    # 1. chip, right aligned at the top of the safe area
+    problems = []
     label = label if label in RUNG else 'جديد'
-    cf = QM.font('Bold', 40)
-    tw = d.textlength(label, font=cf, **AR)
-    ch, pad = 66, 26
-    cbox = (x1 - round(tw) - 2 * pad, y0, x1, y0 + ch)
-    colr = RUNG[label]
-    d.rounded_rectangle(cbox, 14, fill=colr)
-    d.text(((cbox[0] + cbox[2]) / 2, y0 + ch / 2), label, font=cf, anchor='mm',
-           fill=GROUND if colr in DARK_TEXT else INK, **AR)
-    boxes['chip'] = cbox
-
-    # 4 first (fixed foot): mark and name, then the source line above it
-    ms = 64
-    mark, mask = QM.round_mark(ms)
-    fy = y1 - ms
-    card.paste(mark, (x1 - ms, fy), mask)
-    nf = QM.font('Bold', 36)
-    d.text((x1 - ms - 18, fy + ms / 2), QM.NAME, font=nf, fill=INK, anchor='rm', **AR)
-    nw = d.textlength(QM.NAME, font=nf, **AR)
-    boxes['mark'] = (round(x1 - ms - 18 - nw), fy, x1, y1)
     src = source.strip()
     if not src.startswith('المصدر'):
         src = 'المصدر: ' + src
-    sf_size = 38
+
+    hs, hf, hrows = fit_block(d, headline, col, HEAD_SIZES, 2, 'Bold')
+    if not hrows:
+        hs, hf, hrows = fit_block(d, headline, col, HEAD_SIZES[-2:], 3, 'Bold')
+        if hrows:
+            problems.append('headline needs three rows: shorten it or break it by hand')
+        else:
+            return None, {'problems': ['headline does not fit']}, ['headline does not fit three rows at 56 px']
+    ss, sfnt, srows = (None, None, [])
+    if support:
+        ss, sfnt, srows = fit_block(d, support, col, SUP_SIZES, 2, 'Medium')
+        if not srows:
+            return None, {'problems': ['support line too long']}, ['supporting line does not fit two rows at 36 px']
+    sf_size = 36
     sf = QM.font('Medium', sf_size)
-    while d.textlength(src, font=sf, **AR) > col and sf_size > 30:
+    while d.textlength(src, font=sf, **AR) > col and sf_size > 28:
         sf_size -= 2
         sf = QM.font('Medium', sf_size)
     if d.textlength(src, font=sf, **AR) > col and '(' in src:
         src = re.sub(r'\s*\([^)]*\)', '', src)
-    sy = fy - 30 - sf_size
-    d.text((x1, sy + sf_size / 2), src, font=sf, fill=BODY, anchor='rm', **AR)
-    sw = d.textlength(src, font=sf, **AR)
-    boxes['source'] = (round(x1 - sw), sy, x1, sy + sf_size)
-    if sw > col:
-        problems.append('source line wider than the column')
-    d.rectangle((x0, sy - 28, x1, sy - 25), fill=(0x2B, 0x2A, 0x5C))     # thin divider above the source
 
-    # 3. the lines: measured first, they take what they need between the picture and the divider
-    form = None
-    max_text_h = (sy - 56) - (cbox[3] + 34 + PIC_MIN_H + 40)
-    for form, body in text_forms(text, src):
-        size, fnt, rows = layout_text(d, body, col, max_text_h)
-        if rows:
-            break
-    if not rows:
-        problems.append('text does not fit nine rows at 44 px beside a 360 px picture')
-        return None, boxes, problems
-    lh = round(size * LEAD)
-    text_h = lh * len(rows)
-    text_bottom = sy - 56
-    text_top = text_bottom - text_h
-
-    # 2. the picture in the space left between the chip and the text
-    pic_top = cbox[3] + 34
-    pic_h = text_top - 40 - pic_top
-    if pic_h < PIC_MIN_H:
-        problems.append(f'picture would be {pic_h} px tall (minimum {PIC_MIN_H})')
+    chip_h, ms = 66, 64
+    hlh, slh = round(hs * 1.30), round((ss or 40) * 1.40)
+    text_h = hlh * len(hrows) + (GAP['head'] + slh * len(srows) if srows else 0)
+    fixed = chip_h + GAP['chip'] + GAP['pic'] + text_h + GAP['rule'] + 3 + GAP['src'] + sf_size + GAP['src'] + ms
     im = QM.fetch(image).convert('RGB')
-    pic = contain(im, col, max(pic_h, PIC_MIN_H))
-    px = x0 + (col - pic.width) // 2
-    py = pic_top + (max(pic_h, PIC_MIN_H) - pic.height) // 2
-    card.paste(pic, (px, py), rounded(pic))
-    boxes['picture'] = (px, py, px + pic.width, py + pic.height)
-    boxes['picture_scale'] = round(pic.width / im.width, 3)
+    room = (y1 - y0) - fixed
+    if room < PIC_MIN_H:
+        problems.append(f'picture would be {room} px tall (minimum {PIC_MIN_H})')
+    pic = contain(im, col, max(room, PIC_MIN_H))
+    total = fixed + pic.height
+    y = y0 + max(0, ((y1 - y0) - total) // 2)          # the whole block centred vertically
+    boxes = {}
 
-    for i, r in enumerate(rows):
-        cy = text_top + i * lh + lh / 2
-        d.text((x1, cy), r, font=fnt, fill=INK, anchor='rm', **AR)
+    tw = d.textlength(label, font=QM.font('Bold', 40), **AR)
+    cbox = (x1 - round(tw) - 52, y, x1, y + chip_h)
+    colr = RUNG[label]
+    d.rounded_rectangle(cbox, 14, fill=colr)
+    d.text(((cbox[0] + cbox[2]) / 2, y + chip_h / 2), label, font=QM.font('Bold', 40), anchor='mm',
+           fill=GROUND if colr in DARK_TEXT else INK, **AR)
+    boxes['chip'] = cbox
+    y += chip_h + GAP['chip']
+
+    px = x0 + (col - pic.width) // 2
+    card.paste(pic, (px, y), rounded(pic))
+    boxes['picture'] = (px, y, px + pic.width, y + pic.height)
+    y += pic.height + GAP['pic']
+
+    top = y
+    for r in hrows:
+        d.text((x1, y + hlh / 2), r, font=hf, fill=INK, anchor='rm', **AR)
+        y += hlh
+    if srows:
+        y += GAP['head']
+        for r in srows:
+            d.text((x1, y + slh / 2), r, font=sfnt, fill=BODY, anchor='rm', **AR)
+            y += slh
+    boxes['text'] = (x0, top, x1, y)
+    for i, r in enumerate(hrows + srows):
         if LATIN_START.match(r):
             problems.append(f'row {i + 1} opens on a Latin word, digit or bracket: {r[:30]}')
-        if d.textlength(r, font=fnt, **AR) > col:
-            problems.append(f'row {i + 1} wider than the column')
-    boxes['text'] = (x0, text_top, x1, text_bottom)
+    y += GAP['rule']
+    d.rectangle((x0, y, x1, y + 2), fill=(0x2B, 0x2A, 0x5C))
+    y += 3 + GAP['src']
+    d.text((x1, y + sf_size / 2), src, font=sf, fill=BODY, anchor='rm', **AR)
+    sw = d.textlength(src, font=sf, **AR)
+    boxes['source'] = (round(x1 - sw), y, x1, y + sf_size)
+    y += sf_size + GAP['src']
+    mark, mask = QM.round_mark(ms)
+    card.paste(mark, (x1 - ms, y), mask)
+    nf = QM.font('Bold', 34)
+    d.text((x1 - ms - 18, y + ms / 2), QM.NAME, font=nf, fill=INK, anchor='rm', **AR)
+    boxes['mark'] = (round(x1 - ms - 18 - d.textlength(QM.NAME, font=nf, **AR)), y, x1, y + ms)
 
     for k, b in boxes.items():
-        if isinstance(b, tuple) and (b[0] < x0 or b[1] < y0 or b[2] > x1 or b[3] > y1):
+        if b[0] < x0 or b[1] < y0 or b[2] > x1 or b[3] > y1:
             problems.append(f'{k} outside the Stories safe area: {b}')
-    if boxes['picture'][3] > text_top:
-        problems.append('picture overlaps the text')
-
-    info = {'out': out, 'size': [W, H], 'safe': SAFE, 'label': label, 'text_px': size, 'rows': rows, 'text_form': form,
-            'picture': boxes['picture'], 'picture_scale': boxes['picture_scale'], 'source': src,
-            'boxes': {k: v for k, v in boxes.items() if isinstance(v, tuple)}, 'problems': problems}
+    info = {'out': out, 'size': [W, H], 'safe': SAFE, 'label': label, 'headline_px': hs, 'headline': hrows,
+            'support_px': ss, 'support': srows, 'picture': boxes['picture'],
+            'picture_scale': round(pic.width / im.width, 3), 'source': src, 'boxes': boxes, 'problems': problems}
     if problems:
         return None, info, problems
     os.makedirs(os.path.dirname(os.path.abspath(out)) or '.', exist_ok=True)
@@ -244,31 +291,27 @@ def build(image, text, label, source, out):
 
 
 def from_story(sid, repo=QM.REPO):
-    """Image, text, label and source of a quick post: the story file and the quick-post image's record."""
+    """Picture, headline, supporting line, label and source. The story's own "story_card" {"headline", "support"}
+    (hand breaks allowed) comes first; else the quick post's first and second sentences, without «حسب ...»."""
     st = json.load(open(os.path.join(repo, 'newsroom', 'stories', sid + '.json'), encoding='utf-8'))
     t = st.get('texts') or {}
+    sc = st.get('story_card') or {}
     text = t.get('quick_x') or st.get('quick_x') or t.get('x') or st.get('x')
+    head, sup = (sc.get('headline'), sc.get('support', '')) if sc.get('headline') else split_levels(text)
     label = st.get('label') or st.get('chip') or 'جديد'
-    rec = None
-    for row in reversed(open(os.path.join(repo, 'newsroom', 'quickpost.jsonl'), encoding='utf-8').read().splitlines()):
-        r = json.loads(row)
-        if r.get('story') == sid and r.get('card'):
-            rec = os.path.join(repo, r['card'][:-4] + '.json')
-            break
-    if not rec:
-        import glob
-        hits = sorted(glob.glob(os.path.join(repo, 'cards', 'quick', '*', sid + '.json')))
-        rec = hits[-1] if hits else None
-    meta = json.load(open(rec, encoding='utf-8')) if rec and os.path.exists(rec) else {}
-    return {'image': meta.get('from') or st.get('story_image'), 'text': text_lines(text), 'label': label,
-            'source': meta.get('source') or st.get('credit') or ''}
+    import glob
+    hits = sorted(glob.glob(os.path.join(repo, 'cards', 'quick', '*', sid + '.json')))
+    meta = json.load(open(hits[-1], encoding='utf-8')) if hits else {}
+    return {'image': sc.get('image') or meta.get('from') or st.get('story_image'), 'headline': head, 'support': sup,
+            'label': label, 'source': sc.get('source') or meta.get('source') or st.get('credit') or ''}
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--story')
     ap.add_argument('--image')
-    ap.add_argument('--text')
+    ap.add_argument('--headline')
+    ap.add_argument('--support')
     ap.add_argument('--label')
     ap.add_argument('--source')
     ap.add_argument('--out', required=True)
@@ -276,20 +319,22 @@ def main():
     a = ap.parse_args()
     src = from_story(a.story) if a.story else {}
     image = a.image or src.get('image')
-    text = text_lines(a.text) if a.text else src.get('text')
+    head = a.headline or src.get('headline')
+    sup = a.support if a.support is not None else src.get('support', '')
     label = a.label or src.get('label') or 'جديد'
     source = a.source or src.get('source') or ''
-    if not (image and text and source):
-        print('storycard: needs an official image, the quick post text and a source')
+    if not (image and head and source):
+        print('storycard: needs an official image, a headline and a source')
         return 2
-    out, info, problems = build(image, text, label, source, a.out)
+    out, info, problems = build(image, head, sup, label, source, a.out)
     if a.json:
         with open(a.json, 'w', encoding='utf-8') as f:
             json.dump(info, f, ensure_ascii=False, indent=1)
     if problems:
         print('storycard: not written:', '; '.join(problems))
         return 2
-    print(f'storycard: {out} {info["label"]}, {len(info["rows"])} rows at {info["text_px"]} px, picture '
+    print(f'storycard: {out} {info["label"]}, headline {len(info["headline"])} rows at {info["headline_px"]} px, '
+          f'support {len(info["support"])} rows at {info["support_px"]} px, picture '
           f'{info["picture"][2] - info["picture"][0]}x{info["picture"][3] - info["picture"][1]}')
     return 0
 
