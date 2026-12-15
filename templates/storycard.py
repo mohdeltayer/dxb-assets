@@ -65,8 +65,14 @@ def text_lines(x):
 def tokens(text):
     """Words, with every Latin word, digit or bracket glued to the word before it: a row can only break before an
     Arabic word, so no row ever opens on Latin (a long title travels whole with the Arabic word that names it)."""
-    out = []
+    months = ('يناير', 'فبراير', 'مارس', 'أبريل', 'مايو', 'يونيو', 'يوليو', 'أغسطس', 'سبتمبر', 'أكتوبر', 'نوفمبر', 'ديسمبر')
+    out, glue = [], False
     for w in text.split(' '):
+        if out and (glue or (w.strip('،.') in months and out[-1].split(' ')[-1].isdigit())):
+            out[-1] += ' ' + w                       # a date stays whole, «حسب» stays with its source
+            glue = False
+            continue
+        glue = w in ('حسب', 'بحسب', 'عبر')
         if out and LATIN_START.match(w):
             out[-1] += ' ' + w
             # an «Arabic (Latin)» name stays whole: the Arabic word before the bracket's own word joins it too
