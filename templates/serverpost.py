@@ -596,6 +596,12 @@ def record_schedule(story, slot, labels, state, note, by, nets=None):
         append(SUBMISSIONS, {'commitment': story, 'platform': p, 'story': story, 'state': state, 'at': at,
                              'labels': ','.join(labels), 'slot': iso(when), 'job_status': 'complete' if state == 'scheduled' else None,
                              'by': by, 'note': note})
+    if state == 'scheduled':                           # the story record (storyrecords, 15 Dec 2026)
+        try:
+            import storyrecords as SR
+            SR.scheduled(story, 'reel', iso(slot) if not isinstance(slot, str) else slot)
+        except Exception:                              # noqa: BLE001
+            pass
 
 
 def rerender(base, job, d, current_out):
@@ -659,6 +665,13 @@ def _line_owned():
 def sweep(now=None, dry=False, key=None, only=None):
     """only: a set of job bases, the line's schedule station for one story (no quick-post pass then)."""
     now = now or now_utc()
+    if not dry and not only:                           # no record stays scheduled or built 2 h past its slot (15 Dec 2026)
+        try:
+            import storyrecords as SR
+            for sid in SR.sweep(now):
+                print(f'serverpost: story record overdue (no proof of publish 2 h past its slot): {sid}')
+        except Exception as e:                         # noqa: BLE001
+            print(f'serverpost: story records not swept: {e}')
     owned = None if only else _line_owned()
     ledger = jsonl(LEDGER)
     subs = jsonl(SUBMISSIONS)

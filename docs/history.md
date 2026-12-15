@@ -4932,3 +4932,19 @@ Case: on 15 Dec quick posts ran at about the Reels' rate, one every 90 minutes. 
    per form that published.
 Switches: ops/cadence.json "quick_first", "story_lane" (both on). Unchanged: the Reel lane and its checks, official
 images with our watermark and strip, the four endings.
+
+## Story records close themselves (Mohammad via the advisor, 15 Dec 2026)
+Case: the dashboard "stories" collection held 105 records from 9 to 15 Dec in "scheduled", "built", "held" or "failed"
+although the stories had gone out or been abandoned days before. Cleanup on 15 Dec, records only (nothing rebuilt,
+rescheduled or reposted), proof read from Publer (530 published posts, 9 to 15 Dec): 90 closed as published with the
+real published_at, 2 as bank, 4 as done (replaced or not a story), 9 as dropped (5 held whose story is now too old, 2
+renders spent, 2 with no proof of publish), and 3 old "status" records given a "state". No held record remains.
+1. templates/storyrecords.py keeps one record per story in newsroom/records.json: building, built, scheduled,
+   published, held (with a reason), bank, dropped (with a reason), done (replaced, "replaced_by" names the new one),
+   overdue. The Release station writes "published" and "published_at" in the same step that confirms the post is live
+   (keysless.log publish_check pass); serverpost and quickpost record "scheduled" with the slot; an Instagram Story
+   submit records the story form. A replaced version: `storyrecords.py replaced <old> <new>`. Bank pieces: state "bank".
+2. No record stays "scheduled" or "built" more than 2 hours past its slot: serverpost.sweep (every keeper tick) moves it
+   to "overdue" for the publish check to prove or close. Never "published" without proof.
+3. The daily desk audit (`outcomes.py`) prints "stale records": records over 24 hours not published, dropped, done,
+   bank or held with a reason. Target zero.

@@ -323,6 +323,11 @@ def record(sid, slot, note):
         f.write(json.dumps({'at': dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'), 'story': sid,
                             'base': base_of(sid), 'state': 'scheduled', 'slot': slot, 'networks': ['x', 'threads'],
                             'note': note}, ensure_ascii=False) + '\n')
+    try:                                               # the story record (storyrecords, 15 Dec 2026)
+        import storyrecords as SR
+        SR.scheduled(sid, 'quick', slot)
+    except Exception:                                  # noqa: BLE001
+        pass
 
 
 def plan(sid):

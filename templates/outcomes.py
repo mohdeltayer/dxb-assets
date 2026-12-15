@@ -114,5 +114,10 @@ if __name__ == '__main__':
         print(json.dumps(res, ensure_ascii=False, indent=1))
     else:
         print(table(res))
+        try:                                           # the daily desk audit line (15 Dec 2026): target zero
+            import storyrecords as SR
+            print(SR.audit_line())
+        except Exception as e:                         # noqa: BLE001
+            print(f'stale records: not read ({e})')
         for o in res['else']:
             print(f"else {o['day']} {o['story']}: {o['reason']}: {o['note']}")

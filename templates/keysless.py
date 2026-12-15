@@ -94,7 +94,7 @@ def _jsonl(p):
 
 
 # ------------------------------------------------------------------------------------------------ the station log
-def log(station, story, result, what='', at=None, root=ROOT):
+def log(station, story, result, what='', at=None, root=ROOT, kind=None):
     if station not in STATIONS:
         raise ValueError(f'station must be one of {STATIONS}')
     if result not in RESULTS:
@@ -106,6 +106,14 @@ def log(station, story, result, what='', at=None, root=ROOT):
     row = {'at': at or iso(now()), 'story': story, 'result': result, 'what': str(what)[:300]}
     with open(os.path.join(d, station + '.jsonl'), 'a', encoding='utf-8') as f:
         f.write(json.dumps(row, ensure_ascii=False) + '\n')
+    if station == 'publish_check' and result == 'pass':    # the Release station closes the record in this step
+        try:
+            import storyrecords as SR
+            k = kind or ('story' if re.search(r'\bstory\b', str(what), re.I) and 'quick' not in str(what).lower()
+                         else 'quick' if 'quick' in str(what).lower() else 'reel')
+            SR.release(story, k, at=row['at'], root=root)
+        except Exception as e:                         # noqa: BLE001  a record write never stops the station log
+            print(f'keysless: story record not written: {e}', file=sys.stderr)
     return row
 
 
@@ -307,7 +315,9 @@ def main(argv):
               '`serverpost.py scheduled <story> --slot <ISO>`, or a "held" row in newsroom/serverpost.jsonl with the reason')
         return 0
     if argv[:1] == ['log'] and len(argv) >= 4:
-        print(json.dumps(log(argv[1], argv[2], argv[3], argv[4] if len(argv) > 4 else ''), ensure_ascii=False))
+        kind = argv[argv.index('--kind') + 1] if '--kind' in argv else None
+        pos = [a for i, a in enumerate(argv) if a != '--kind' and (i == 0 or argv[i - 1] != '--kind')]
+        print(json.dumps(log(pos[1], pos[2], pos[3], pos[4] if len(pos) > 4 else '', kind=kind), ensure_ascii=False))
         return 0
     if argv[:1] == ['judge'] and len(argv) >= 2:
         r = judge(argv[1], net='--net' in argv)

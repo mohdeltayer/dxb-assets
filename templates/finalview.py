@@ -379,6 +379,12 @@ def submitted_log(sid, network, aid, why, root=ROOT):
     with open(p, 'a') as f:
         f.write(json.dumps({'at': now(), 'story': sid, 'network': network, 'approval': aid, 'gate': why},
                            ensure_ascii=False) + '\n')
+    if 'story' in str(network):                        # an Instagram Story submitted: its record (storyrecords)
+        try:
+            import storyrecords as SR
+            SR.scheduled(sid, 'story', None, root=root)
+        except Exception:                              # noqa: BLE001
+            pass
 
 
 def submitted(ref, network, file=None, root=ROOT):
