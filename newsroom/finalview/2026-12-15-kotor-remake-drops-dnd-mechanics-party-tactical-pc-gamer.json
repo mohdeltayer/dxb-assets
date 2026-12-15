@@ -98,14 +98,65 @@
     }
    ],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-15T18:04:32Z",
+   "by": "sonnet-viewer-acb6",
+   "file": "cards/2026-12/kotor-remake-drops-dnd-mechanics-party-tactical-pc-gamer-reel-v1.mp4",
+   "sha": "4f470b725c9698244e8efae6b7b28cc150c3251bd46915cadaa22239af475f1c",
+   "cap_hash": "98a228448d989c6b461bff80818511d73ff97a0492885546634e9a4bb2357470",
+   "believes": [
+    "The Star Wars: KOTOR remake will use real-time combat with tactical pause, per Xbox Wire's description",
+    "PC Gamer reports the remake will not be based on Dungeons & Dragons rules but stays party-based and tactical",
+    "The pictures are from the original 2003 game, not the remake; no release date given"
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "caption",
+     "severity": "minor",
+     "where": "frame 30.5s",
+     "text": "Header ends «على قتال فوري مع إيقاف» without «تكتيكي»",
+     "why": "The two-line header drops its last word, so the pause reads as dangling; the full phrase appears in the lines and captions. The meaning is not changed."
+    },
+    {
+     "kind": "attribution",
+     "severity": "minor",
+     "where": "frame 3.0s-8.0s",
+     "text": "Source line shows only «المصدر: PC Gamer»",
+     "why": "The combat fact comes from the Xbox Wire page, named in the line only at 10.5s to 13.0s. Both outlets are named in the captions, and the 15.5s to 18.0s lines name PC Gamer."
+    },
+    {
+     "kind": "label",
+     "severity": "minor",
+     "where": "cover",
+     "text": "Chip «رسمي»",
+     "why": "The Xbox Wire page, the company's own, confirms the real-time action combat with tactical pause on screen. The D&D point is PC Gamer's, attributed on screen, so the chip is acceptable."
+    },
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 3.0s, 8.0s, 25.5s",
+     "text": "Crawl, swoop-bike minigame with a timer, and burnt-in game subtitles",
+     "why": "The footage is honestly credited as the 2003 original. The shots do not show the remake's combat. Pillarbox bars on some shots."
+    },
+    {
+     "kind": "cover",
+     "severity": "minor",
+     "where": "cover",
+     "text": "Darth Malak-style key art with hook «ريميك KOTOR بقتال فوري»",
+     "why": "This is the original game's art, not remake art, and the cover is not credited. It is the right franchise. The hook is shorter than the headline but not false."
+    }
+   ],
+   "result": "approved"
   }
  ],
  "approval": {
-  "id": "fv-4f470b725c-f655da",
+  "id": "fv-4f470b725c-98a228",
   "sha": "4f470b725c9698244e8efae6b7b28cc150c3251bd46915cadaa22239af475f1c",
-  "cap_hash": "f655da4d089d6956c281091a124a7ab3b7b9ee134450e5e405e490033b175b08",
+  "cap_hash": "98a228448d989c6b461bff80818511d73ff97a0492885546634e9a4bb2357470",
   "file": "cards/2026-12/kotor-remake-drops-dnd-mechanics-party-tactical-pc-gamer-reel-v1.mp4",
-  "at": "2026-12-15T17:43:24Z",
-  "by": "sonnet-viewer-a5b4"
+  "at": "2026-12-15T18:04:32Z",
+  "by": "sonnet-viewer-acb6"
  }
 }
