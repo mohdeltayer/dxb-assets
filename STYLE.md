@@ -2004,7 +2004,7 @@ post it as a reel + story." Switch: ops/cadence.json "quick_then_reel" (on).
    story takes an allowed ending (Not for us at the start, Held with a reason, Stopped). "Published as a quick post" is
    not an ending for a story commissioned as a Reel.
 3. A failed render never downgrades a story to quick-post-only. The station that hit the failure names the fault, fixes
-   it and retries; if the first route cannot work, a simpler template (stills, split, our graphics, the fast profile),
+   it and retries; if the first route cannot work, a simpler template (stills, split, our graphics, the fast profile only for verified official news, never a numbers or report story),
    never no Reel.
 4. Timing: the Reel within 3 hours of the quick post (`storyrecords.py owed`; the audit line counts a Reel owed over 3
    hours). Anything new since the quick post (a statement, a number, a date) is in the Reel; its X and Threads text is
@@ -2023,3 +2023,22 @@ through Publer after a board check. Audit: two lines in `outcomes.py 1`. Detail:
 Publer is cancelled: every Publer step means Buffer. Reels on Instagram (type reel, shared to feed), X and Threads at the
 same minute; Instagram Stories (type story); one asset upload reused; source in the Instagram first comment, the X
 second thread item, the Threads text; tags tpl:, skin:, sound:, genre:. Detail: CLAUDE.md under the same heading.
+
+## The TGA viewers cover: route, cover, picture, viewing, repeat renders (advisor order, 15 Dec 2026, 22:45 Dubai)
+Case: the TGA 5.77 million viewers Reel (a Streams Charts report, numbers template) went to Buffer at 23:00 Dubai with its
+cover a 16:9 band of GTA VI footage on our empty ground and the hook across the picture's edge; pulled to drafts at 22:46,
+nothing posted. It had taken the breaking profile as a render step-down, rendered four times as reel-v1, and on the server
+the one cover pattern gave up and its fallback drew the frame whole on our ground (rule 10, the frame needed just over 2x).
+a. Route (`render_job.route_profile`, in run() and check()): the breaking profile is only for verified, official,
+   unscheduled news. A numbers, review, list, roundup, evergreen or other designed story, or one labelled تقرير، تسريب،
+   شائعة or دليل, never takes it: the profile is dropped, the standard render runs and job "profile_refused" says why.
+b. Cover: while "cover_one_pattern" is on, every cover path, every profile and the pattern's own today fallback fill the
+   frame (`opener.switch_on`, place and safe_cover: a picture up to 2.15x fills, never a band or window). A cover whose
+   picture fills less than the frame fails Final file (`finalfile.run` "cover_fail", `templates/emptyground.py`) and the
+   final viewing (flag cover_not_full, which no viewer can clear); the cover is rebuilt with cover-only.yml.
+c. Picture: covers as in b. The body keeps the locked 1 and 7 Dec layout (trailer at full width in its own 16:9 shape);
+   the order's "a source with zoom_fill at or under 2.0 must fill" would change that layout and is put to Mohammad.
+d. Final viewing: in the cover's frames (the first second), more than 40% of the frame empty ground, or a line of our text
+   across the picture's edge, fails. The body's designed bands are the layout and are not measured.
+e. More than two renders of the same output file (render-times.json) fail the final viewing (flag renders) until
+   `finalview.py renders-carded <job> <card id>` records the inbox card saying what keeps failing.

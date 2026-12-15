@@ -736,6 +736,38 @@ def place(job):
                         first=0.0 if job.get('layout') == 'showcase' else 3.6)
 
 
+BREAKING_LABELS = ('عاجل', 'رسمي', 'جديد', 'متوفر الآن', 'تحديث')   # verified and official only
+NOT_BREAKING = ('numbers', 'reviewscores', 'reviews', 'scores', 'list', 'famitsu', 'roundup', 'evergreen', 'retro',
+                'explainer', 'debate', 'quote', 'people', 'edition', 'series')
+
+
+def breaking_refused(job):
+    """Route (advisor order, 15 Dec 2026, a): the breaking profile is only for verified, official, unscheduled news.
+    A numbers or report story never takes it (the TGA 5.77 million viewers Reel, a Streams Charts report on the numbers
+    template, took it as a render step-down). Returns the reason it is refused, or None."""
+    if job.get('profile') != 'breaking':
+        return None
+    label = str(job.get('label') or '').strip()
+    kinds = {str(job.get(k) or '').lower() for k in ('template', 'story_class', 'kind', 'news_kind', 'class')}
+    hit = sorted(kinds & set(NOT_BREAKING))
+    if hit:
+        return f'a {hit[0]} story never takes the breaking profile'
+    if label in ('تقرير', 'تسريب', 'شائعة', 'دليل') or (label and label not in BREAKING_LABELS):
+        return f'the label «{label}» is not verified official news'
+    if job.get('evergreen') or job.get('scheduled_event'):
+        return 'evergreen or scheduled pieces never take the breaking profile'
+    return None
+
+
+def route_profile(job):
+    """Drop a breaking profile the route refuses (standard render instead), recorded on the job and printed."""
+    why = breaking_refused(job)
+    if why:
+        job['profile_refused'] = {'profile': job.pop('profile'), 'why': why}
+        print(f'render_job: route: breaking profile refused ({why}); the standard render', flush=True)
+    return why
+
+
 def profile_of(job):
     """reel()'s profile for a job (T0, 27 Oct 2026): "profile" exactly as written in the job, opt-in only. A job without
     the key, the «عاجل» label included, renders the standard way, exactly as before (Mohammad has not yet seen the
@@ -1079,6 +1111,7 @@ def look(job):
 def check(job, collect=None):
     """Every pre-render check. Raises at the first failure; with `collect` (a list) each failing stage is appended there
     as a string and the rest still run, so one pass reports everything (adv-20261117-gates-fix-not-refuse A)."""
+    route_profile(job)                          # route (15 Dec 2026, a)
     if job.get('kind') == 'breaking':
         return BK.check(job)
     sound_station(job, 'plan')                 # station F1: a numbers Reel's trailer track is ignored (off: nothing)
@@ -3759,6 +3792,7 @@ def cover_only_run(job):
     print(f'COVER_ONLY_DONE {out} {fr}', flush=True)
 
 def run(job, draft=False):
+    route_profile(job)                          # (advisor order, 15 Dec 2026, a): before anything reads the profile
     if job.get('full_trailer'):                 # full-trailer mode: its own path, nothing below touches it
         return full_trailer_run(job, draft)
     if job.get('cover_proof'):                  # the cover alone as an image, no Reel (Mohammad, 7 Dec 2026, 6)

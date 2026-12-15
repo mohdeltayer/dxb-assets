@@ -5011,3 +5011,22 @@ wherever a rule, card, task or note says Publer, read Buffer. Old Publer records
    viewing, risk ping and every station rule are unchanged; only the last step's tool changed.
 8. The first Reel through Buffer was a watched test (KOTOR combat, 22:40 Dubai); the normal line resumes once it passes.
 Switch: ops/cadence.json "scheduler": "buffer".
+
+## The TGA viewers cover: route, cover, picture, viewing, repeat renders (advisor order, 15 Dec 2026, 22:45 Dubai)
+Case: the TGA 5.77 million viewers Reel (a Streams Charts report, numbers template) went to Buffer at 23:00 Dubai with its
+cover a 16:9 band of GTA VI footage on our empty ground and the hook across the picture's edge; pulled to drafts at 22:46,
+nothing posted. It had taken the breaking profile as a render step-down, rendered four times as reel-v1, and on the server
+the one cover pattern gave up and its fallback drew the frame whole on our ground (rule 10, the frame needed just over 2x).
+a. Route (`render_job.route_profile`, in run() and check()): the breaking profile is only for verified, official,
+   unscheduled news. A numbers, review, list, roundup, evergreen or other designed story, or one labelled تقرير، تسريب،
+   شائعة or دليل, never takes it: the profile is dropped, the standard render runs and job "profile_refused" says why.
+b. Cover: while "cover_one_pattern" is on, every cover path, every profile and the pattern's own today fallback fill the
+   frame (`opener.switch_on`, place and safe_cover: a picture up to 2.15x fills, never a band or window). A cover whose
+   picture fills less than the frame fails Final file (`finalfile.run` "cover_fail", `templates/emptyground.py`) and the
+   final viewing (flag cover_not_full, which no viewer can clear); the cover is rebuilt with cover-only.yml.
+c. Picture: covers as in b. The body keeps the locked 1 and 7 Dec layout (trailer at full width in its own 16:9 shape);
+   the order's "a source with zoom_fill at or under 2.0 must fill" would change that layout and is put to Mohammad.
+d. Final viewing: in the cover's frames (the first second), more than 40% of the frame empty ground, or a line of our text
+   across the picture's edge, fails. The body's designed bands are the layout and are not measured.
+e. More than two renders of the same output file (render-times.json) fail the final viewing (flag renders) until
+   `finalview.py renders-carded <job> <card id>` records the inbox card saying what keeps failing.
