@@ -313,8 +313,8 @@
   "quick_only": true,
   "quick_only_reason": "both renders spent (05:00Z and 05:19Z timed out at 15 min in the encode); quick post on X and Threads with the official Side by Side key art",
   "rerender": {
-    "reason": "blurred backdrop restored (Mohammad, 15 Dec 22:49 Dubai) and the Instagram Reel never went out (Publer cancelled); first line no longer repeats the headline",
-    "note": "v2: spoken and lines 1-4 rewritten, body on the blur"
+    "reason": "the server render timed out again at 22 min (muxer error at 21:57Z); a failed render never downgrades a story: the fast profile (time only, every check still runs) on the GitHub runner",
+    "note": "v2 on the blurred backdrop; same words (copy edit approved ce-f546af219f7a)"
   },
   "opener": {
     "auto": true
@@ -351,5 +351,6 @@
     ],
     "secs": 1.1,
     "caption_note": "الصورة: صورة رسمية عامة للعبة، لا من المحتوى الجديد."
-  }
+  },
+  "profile": "breaking"
 }
