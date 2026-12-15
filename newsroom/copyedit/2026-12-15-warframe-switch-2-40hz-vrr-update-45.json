@@ -30,6 +30,23 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-15T18:44:06Z",
+   "by": "sonnet-reader-aaca",
+   "hash_read": "4797a813ce42032e3528b2cd03ebc6d275d947160be7e9160b899751a50af69d",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "spoken",
+     "text": "وفي وضع التلفاز يدعم الوضعان معدل التحديث المتغير (VRR)",
+     "why": "The sentence before names the handheld and docked modes, so «الوضعان» reads as those two; the source gives VRR for docked only (the 40Hz and 60Hz modes). A viewer could think handheld has VRR. The Instagram and Threads texts already name the modes correctly.",
+     "fix": "يدعم وضعا 40 و60 هرتز"
+    }
+   ],
+   "result": "sent_back"
   }
  ],
  "event": "death"
