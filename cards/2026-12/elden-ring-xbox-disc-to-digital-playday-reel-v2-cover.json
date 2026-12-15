@@ -1,0 +1,22 @@
+{
+ "name": "elden-ring-xbox-disc-to-digital-playday",
+ "old_rung": "picture",
+ "new_rung": "picture",
+ "kept": false,
+ "record": {
+  "cover_source": "key art",
+  "cover_rung": "today's cover (fallback)",
+  "cover_rule4": "not met: art: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/library_600x900_2x.jpg art (official): needs 2.29x to fill (over 2.15x) | frames: black; figure cut by the edge; figure too small or partial (a hand, a back, a crowd); mostly empty (84%)",
+  "cover_fallback": "today"
+ },
+ "stations": {
+  "picture": {
+   "result": "fallback",
+   "what": "cover only: old picture, new picture; today's cover (fallback) ; "
+  },
+  "final": {
+   "result": "pass",
+   "what": "decode clean; 32.30 s (was 32.33 s, old cover 1.03 s)"
+  }
+ }
+}
