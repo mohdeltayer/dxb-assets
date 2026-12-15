@@ -155,7 +155,10 @@ def texts(job, story):
             t[k] = v
     st = (story or {}).get('texts') or {}
     jt = (job or {}).get('texts') or {}
+    reel_txt = any((st.get(k) or jt.get(k)) for k in ('reel_x', 'reel_threads'))
     for k in ('instagram', 'x', 'threads', 'reel_x', 'reel_threads', 'quick_x', 'quick_threads'):
+        if reel_txt and k in ('x', 'threads', 'quick_x', 'quick_threads'):
+            continue                               # the quick posts are live already; the Reel's own texts are read
         v = st.get(k) or jt.get(k)
         if isinstance(v, str) and v.strip():
             t[f'post_{k}'] = v
