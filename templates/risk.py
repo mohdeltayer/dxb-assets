@@ -32,7 +32,7 @@ LEVELS = ('routine', 'risky', 'exceptional')
 
 EXCEPTIONAL = re.compile(
     r'\b(?:harass\w*|sexual(?:ly)? (?:assault|misconduct)|abuse[ds]?|arrest(?:ed)?|charged with|criminal|fraud|'
-    r'defam\w*|libel|doxx\w*|privacy(?! (?:policy|notice|statement|settings|choices))|personal (?:data|information|details)|home address|allegations? against|'
+    r'defam\w*|libel|doxx\w*|(?<!health )privacy(?! (?:policy|notice|statement|settings|choices|act|center|centre|& cookies|and cookies|preferences))|(?<!my )personal (?:data|information|details)|home address|allegations? against|'
     r'accused of (?:rape|assault|abuse|harassment|fraud|theft))\b|تحرش|اعتداء|اعتقال|القبض على|احتيال|تشهير|'
     r'خصوصية|بيانات شخصية', re.I)
 RISKY = [
@@ -40,7 +40,7 @@ RISKY = [
                            r'|إغلاق|يغلق|سيغلق|أغلق', re.I)),
     ('layoffs', re.compile(r'\blay(?:s|ing)? off\b|\blayoffs?\b|\blaid off\b|\bjob cuts\b|تسريح', re.I)),
     ('leak', re.compile(r'\bleak\w*|\bdatamin\w*|تسريب|تسرب', re.I)),
-    ('rumour', re.compile(r'\brumou?r\w*|\binsider\b|\ballegedly\b|شائعة|إشاعة', re.I)),
+    ('rumour', re.compile(r'\brumou?r\w*|(?<!halo )(?<!xbox )\binsider\b|\ballegedly\b|شائعة|إشاعة', re.I)),
     ('death', re.compile(r'\b(?:died|passed away|death of)\b|وفاة|توفي|رحيل', re.I)),
     ('accusation or dispute', re.compile(r'\blawsuit\w*|\bsue[ds]?\b|\bsuing\b|\baccus\w*|\ballegation\w*|\bdispute\w*|'
                                          r'\bcourt\b|\blegal action\b|دعوى|قضية|يتهم|اتهام|نزاع|محكمة', re.I)),
