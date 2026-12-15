@@ -98,6 +98,9 @@ def classify(sid, root=ROOT):
     slip = load(os.path.join(root, 'newsroom', 'slips', f'{CE.resolve(sid, root)[0]}.json'), {}) or {}
     named = str(slip.get('risk') or (story or {}).get('risk') or (job or {}).get('risk') or '').lower()
     src = ST.text_of(ST.get(CE.resolve(sid, root)[0], root=root))
+    # page furniture (nav, footer links: «Privacy», «Privacy & Cookies», «Halo Insider») is never a claim: lines of three
+    # words or fewer are left out of the source text before the risk words are read (15 Dec 2026, Halo and Metroid)
+    src = '\n'.join(l for l in src.splitlines() if len(l.split()) > 3)
     words = '\n'.join(t.values())
     if named in LEVELS:
         return named, 'set at commission'
