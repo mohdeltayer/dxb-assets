@@ -1,10 +1,29 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-15T19:20:05Z",
- "seq": 1799,
+ "generated_at": "2026-12-15T19:25:21Z",
+ "seq": 1800,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 45696,
+   "source": "Marvel Entertainment (YouTube)",
+   "source_kind": "youtube",
+   "title": "The sun is shining at the Avengers: Doomsday World Premiere.",
+   "url": "https://www.youtube.com/shorts/zd5PgwNCcWw",
+   "published": "2026-12-15T19:15Z",
+   "first_seen": "2026-12-15T19:25:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i3.ytimg.com/vi/zd5PgwNCcWw/hqdefault.jpg"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1800
+  }
+ ],
+ "recent": [
   {
    "id": 45693,
    "source": "Marvel Entertainment (YouTube)",
@@ -21,9 +40,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1799
-  }
- ],
- "recent": [
+  },
   {
    "id": 45692,
    "source": "Nintendo US",
@@ -1439,7 +1456,7 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-15T19:20:05Z",
+  "last_poll_at": "2026-12-15T19:25:14Z",
   "sources_enabled": 112,
   "sources_ok": 111,
   "sources_failing": 1,
