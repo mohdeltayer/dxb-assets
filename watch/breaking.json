@@ -1,10 +1,29 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-15T18:10:10Z",
- "seq": 1793,
+ "generated_at": "2026-12-15T18:20:06Z",
+ "seq": 1794,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 45644,
+   "source": "Marvel Entertainment (YouTube)",
+   "source_kind": "youtube",
+   "title": "Kathryn Newton stuns on the green carpet of the World Premiere of Avengers: Doomsday ✨",
+   "url": "https://www.youtube.com/shorts/TubeNjENRkc",
+   "published": "2026-12-15T18:15Z",
+   "first_seen": "2026-12-15T18:20:04Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i1.ytimg.com/vi/TubeNjENRkc/hqdefault.jpg"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1794
+  }
+ ],
+ "recent": [
   {
    "id": 45618,
    "source": "Marvel Entertainment (YouTube)",
@@ -21,9 +40,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1793
-  }
- ],
- "recent": [
+  },
   {
    "id": 45617,
    "source": "Nintendo of America (YouTube)",
@@ -1401,7 +1418,7 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-15T18:10:05Z",
+  "last_poll_at": "2026-12-15T18:20:04Z",
   "sources_enabled": 112,
   "sources_ok": 111,
   "sources_failing": 1,
