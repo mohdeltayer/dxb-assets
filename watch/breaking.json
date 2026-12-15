@@ -1,10 +1,28 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-15T05:20:11Z",
- "seq": 1746,
+ "generated_at": "2026-12-15T05:52:06Z",
+ "seq": 1747,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [
+ "items": [],
+ "recent": [
+  {
+   "id": 44683,
+   "source": "Marvel Entertainment (YouTube)",
+   "source_kind": "youtube",
+   "title": "Wyatt Russell 🤝 U.S. Agent at the World Premiere of Avengers: Doomsday",
+   "url": "https://www.youtube.com/shorts/4XLSHNbyLeQ",
+   "published": "2026-12-15T05:01Z",
+   "first_seen": "2026-12-15T05:20:04Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i1.ytimg.com/vi/4XLSHNbyLeQ/hqdefault.jpg"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1746
+  },
   {
    "id": 44682,
    "source": "Marvel Entertainment (YouTube)",
@@ -22,25 +40,6 @@
    "breaking_source": true,
    "breaking_seq": 1746
   },
-  {
-   "id": 44683,
-   "source": "Marvel Entertainment (YouTube)",
-   "source_kind": "youtube",
-   "title": "Wyatt Russell 🤝 U.S. Agent at the World Premiere of Avengers: Doomsday",
-   "url": "https://www.youtube.com/shorts/4XLSHNbyLeQ",
-   "published": "2026-12-15T05:01Z",
-   "first_seen": "2026-12-15T05:20:04Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i1.ytimg.com/vi/4XLSHNbyLeQ/hqdefault.jpg"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1746
-  }
- ],
- "recent": [
   {
    "id": 44634,
    "source": "Marvel Entertainment (YouTube)",
@@ -746,17 +745,19 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-15T05:20:04Z",
+  "last_poll_at": "2026-12-15T05:50:14Z",
   "sources_enabled": 112,
-  "sources_ok": 100,
-  "sources_failing": 7,
+  "sources_ok": 89,
+  "sources_failing": 9,
   "failed": [
    "Blizzard (YouTube) (HTTP 503, 2x)",
-   "Electronic Arts (YouTube) (HTTP 503, 3x)",
+   "Bungie (YouTube) (HTTP 503, 2x)",
+   "Electronic Arts (YouTube) (HTTP 503, 4x)",
    "Konami (YouTube) (HTTP 503, 2x)",
    "Nintendo of America (YouTube) (HTTP 503, 2x)",
    "PlayStation MENA (YouTube) (HTTP 503, 2x)",
    "PlayStation Middle East (YouTube) (HTTP 503, 2x)",
+   "Square Enix (YouTube) (HTTP 503, 2x)",
    "Xbox (YouTube) (HTTP 503, 3x)"
   ]
  }
