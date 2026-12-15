@@ -80,8 +80,11 @@
  "final_viewing": true,
  "risk_ping": true,
  "copy_edit_note": "Copy and fact edit before any build, final viewing before any submit, risk ping to Mohammad (station line v2, stages 1 and 2, 14 Dec 2026): on since 14 Dec 2026, 18:45Z (Mohammad: Switch both stages on now).",
- "story_lane": false,
- "story_lane_note": "Instagram Story cards for the strongest quick posts (Mohammad, 15 Dec 2026): Big or the day's strongest, at most 8 a Dubai day, 60 min apart, same minute as the X and Threads quick post, label lane:story; off until he says yes (samples only)",
+ "story_lane": true,
+ "story_lane_note": "Instagram Story cards fed from the quick lane (Mohammad via advisor, 15 Dec 2026, order 'quick first'): every story marked Big, then the best of the rest, at most story_max_per_day a Dubai day, story_spacing_min apart, spread across the day, at the same minute as the X and Threads quick post, label lane:story; the card is templates/storycard.py v2 (headline and supporting line, no break inside a date or phrase, picture near full width, block centred, source once); final viewing on the finished card before submit.",
  "story_max_per_day": 8,
- "story_spacing_min": 60
+ "story_spacing_min": 60,
+ "quick_first": true,
+ "quick_first_note": "Quick first, Reel after (Mohammad via advisor, 15 Dec 2026): every story that passes Commission gets its X and Threads quick post as soon as its two lines pass the copy and fact edit and its official image (quick-image.yml) is ready, never waiting for the Reel, the render or the tray; tray stories go out as quick posts at once and stay eligible for a roundup. Target one every quick_target_min from 08:00 to 24:00 Dubai, at least quick_spacing_min apart, never two in a row on one game; submitted on every run before Reels; the digest and server watch read on every half-hourly run. false: the old order.",
+ "quick_target_min": 30
 }
