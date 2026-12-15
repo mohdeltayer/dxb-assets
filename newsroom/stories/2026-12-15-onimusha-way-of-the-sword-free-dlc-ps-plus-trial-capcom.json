@@ -50,12 +50,21 @@
  "stations": {
   "text_fit": {
    "result": "pass",
-   "at": "2026-12-15T09:12:22Z"
+   "at": "2026-12-15T09:13:02Z"
   },
   "date": {
    "result": "pass",
    "at": "2026-12-15T09:11:38Z",
    "what": "deadline 16 Dec 08:20Z (24 h from the first report, 23 h 08 min left)"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-15T09:13:01Z"
+  },
+  "sound": {
+   "result": "fixed",
+   "at": "2026-12-15T09:13:02Z",
+   "what": "numbers Reel: our bed, the trailer track onimusha-way-of-the-sword-ps-plus-trial-true-gaming-07-pv5-multi-re-en-us-esrb-fullhd.mp4 ignored"
   }
  },
  "stations_log": [
@@ -69,6 +78,22 @@
    "at": "2026-12-15T09:11:38Z",
    "what": "deadline 16 Dec 08:20Z (24 h from the first report, 23 h 08 min left)",
    "station": "date"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-15T09:13:01Z",
+   "station": "assets"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-15T09:13:02Z",
+   "station": "text_fit"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-15T09:13:02Z",
+   "what": "numbers Reel: our bed, the trailer track onimusha-way-of-the-sword-ps-plus-trial-true-gaming-07-pv5-multi-re-en-us-esrb-fullhd.mp4 ignored",
+   "station": "sound"
   }
  ],
  "first_report_at": "2026-12-15T08:20:00Z",
