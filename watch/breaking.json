@@ -1,10 +1,32 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-15T08:52:06Z",
- "seq": 1760,
+ "generated_at": "2026-12-15T09:05:24Z",
+ "seq": 1761,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 44931,
+   "source": "Marvel Entertainment (YouTube)",
+   "source_kind": "youtube",
+   "title": "Paul Rudd Talks the Size of Avengers: Doomsday | World Premiere",
+   "url": "https://www.youtube.com/watch?v=0Krt3P8D-SQ",
+   "published": "2026-12-15T09:00Z",
+   "first_seen": "2026-12-15T09:05:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i1.ytimg.com/vi/0Krt3P8D-SQ/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=0Krt3P8D-SQ"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1761
+  }
+ ],
  "recent": [
   {
    "id": 44891,
@@ -1056,15 +1078,11 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-15T08:50:14Z",
+  "last_poll_at": "2026-12-15T09:05:14Z",
   "sources_enabled": 112,
-  "sources_ok": 101,
-  "sources_failing": 10,
+  "sources_ok": 105,
+  "sources_failing": 6,
   "failed": [
-   "Bethesda (YouTube) (HTTP 503, 3x)",
-   "CD PROJEKT RED (YouTube) (HTTP 503, 3x)",
-   "Call of Duty (YouTube) (HTTP 503, 3x)",
-   "Capcom USA (YouTube) (HTTP 503, 3x)",
    "Fortnite (YouTube) (HTTP 503, 3x)",
    "Pokemon (YouTube) (HTTP 503, 3x)",
    "Riot Games (YouTube) (HTTP 503, 3x)",
