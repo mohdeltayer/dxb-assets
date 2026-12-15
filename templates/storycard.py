@@ -7,7 +7,7 @@ and the reply box):
   1. the chip on the certainty ladder (رسمي، جديد، متوفر الآن، تقرير، تسريب، شائعة، عاجل ...), one colour per rung;
   2. the story's official image in the upper part, shown whole (contained, never stretched, never cropped), at most
      2x enlarged, with soft rounded corners; no text is ever laid on the picture, so no text sits on a face;
-  3. the quick post's own lines below it, large, right to left (Dubai Bold, 64 px down to 50 px; the picture gives up
+  3. the quick post's own lines below it, large, right to left (Dubai Bold, 64 px down to 48 px, up to nine rows; the picture gives up
      height before the type shrinks); the leading «رسمي:» style label is dropped because the chip carries it;
   4. «المصدر: ...» and our mark with «ديجيتال لاونج» at the foot of the safe area.
 
@@ -44,8 +44,8 @@ RUNG = {'رسمي': AZURE, 'جديد': AZURE, 'متوفر الآن': AZURE, 'ت�
         'شائعة': (0x9C, 0x98, 0xC8), 'عاجل': (0xD3, 0x2F, 0x2F)}
 DARK_TEXT = {(0xFF, 0xB3, 0x00), (0xFF, 0x7A, 0x1A), AZURE}
 SIZES = (64, 60, 56, 53, 50, 48)
-MAX_ROWS = 8
-PIC_MIN_H = 420
+MAX_ROWS = 9
+PIC_MIN_H = 360
 LEAD = 1.42
 AR = QM.AR
 LATIN_START = re.compile(r'^[\sA-Za-z0-9(\[«"\'.:-]')
@@ -169,7 +169,7 @@ def build(image, text, label, source, out):
         if rows:
             break
     if not rows:
-        problems.append('text does not fit eight rows at 48 px')
+        problems.append('text does not fit nine rows at 48 px')
         return None, boxes, problems
     lh = round(size * LEAD)
     text_h = lh * len(rows)

@@ -25,6 +25,9 @@ on:
         required: false
         default: 'false'
 
+permissions:
+  contents: write
+
 concurrency:
   group: story-card-${{ inputs.story }}
   cancel-in-progress: false
@@ -106,13 +109,15 @@ jobs:
           r['out'] = os.environ['OUT']
           json.dump(r, open(p, 'w'), ensure_ascii=False, indent=1)
           PY
+          pushed=no
           for i in 1 2 3 4 5; do
             git fetch -q --depth 1 --filter=blob:none origin main && git reset -q --hard origin/main
             mkdir -p "$(dirname "$OUT")"
             cp "$RUNNER_TEMP/out/$OUT" "$RUNNER_TEMP/out/${OUT%.jpg}.json" "$(dirname "$OUT")/"
             git add --sparse -f "$OUT" "${OUT%.jpg}.json"
             git commit -q -m "Story card: $STORY ($(( $(date +%s) - T0 ))s)" || exit 0
-            git push -q origin HEAD:main && break
+            git push -q origin HEAD:main && { pushed=yes; break; }
             sleep $((i * 2))
           done
+          [ "$pushed" = yes ] || { echo "push failed: the card is not on main"; exit 1; }
           echo "### $STORY: https://raw.githubusercontent.com/mohdeltayer/dxb-assets/main/$OUT" >> "$GITHUB_STEP_SUMMARY"
