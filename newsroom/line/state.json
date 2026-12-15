@@ -85,13 +85,17 @@
  },
  "build": {
   "state": "working",
-  "story": "لعبة Elden Ring\nتنضم إلى برنامج Disc to Digital",
-  "since": "2026-12-15T04:02:38Z",
+  "story": "تجربة Ascendance تتجاوز 60 ألف لاعب\nعلى Steam في يومها الأول",
+  "since": "2026-12-15T04:03:18Z",
   "queue": [
-   "2026-12-14-elden-ring-xbox-disc-to-digital-playday",
    "2026-12-15-monster-hunter-wilds-ascendance-beta-60k-steam-peak-inside-games"
   ],
-  "last": {}
+  "last": {
+   "story": "لعبة Elden Ring\nتنضم إلى برنامج Disc to Digital",
+   "result": "fallback",
+   "note": "no render result 75 minutes after the dispatch",
+   "at": "2026-12-15T04:02:58Z"
+  }
  },
  "final": {
   "state": "idle",
@@ -101,14 +105,18 @@
   "last": {}
  },
  "schedule": {
-  "state": "idle",
-  "story": "",
-  "since": null,
+  "state": "working",
+  "story": "استوديو nWay يغلق أبوابه\nبعد Power Rangers",
+  "since": "2026-12-15T04:03:20Z",
   "queue": [
-   "2026-12-14-nway-studio-shutting-down-power-rangers-ign",
-   "2026-12-15-nintendo-europe-eshop-top-14-november-ocarina-first-nintendo-everything"
+   "2026-12-14-nway-studio-shutting-down-power-rangers-ign"
   ],
-  "last": {}
+  "last": {
+   "story": "لعبة Ocarina of Time يتصدر\nمبيعات eShop في أوروبا",
+   "result": "pass",
+   "note": "scheduled 2026-12-15T04:20:00Z",
+   "at": "2026-12-15T04:02:40Z"
+  }
  },
  "publish_check": {
   "state": "idle",
