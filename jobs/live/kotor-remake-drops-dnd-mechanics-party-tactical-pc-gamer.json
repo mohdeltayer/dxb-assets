@@ -16,7 +16,9 @@
    "steam": 32370,
    "trailer": "KOTOR Gameplay",
    "trailer_id": "32370",
-   "stand_in": "Star Wars: Knights of the Old Republic (2003)"
+   "stand_in": "Star Wars: Knights of the Old Republic (2003)",
+   "exact_game_ok": true,
+   "note": "The 2003 original as stand-in, every shot checked by eye (15 Dec 2026), credited on screen."
   }
  ],
  "shots": [
@@ -201,8 +203,8 @@
  "quick_only": true,
  "quick_only_reason": "KOTOR Reel posted 14 Dec 19:35Z and the only footage on file is the 2003 original (app 32370): a quick post on Xbox Wire's official art",
  "rerender": {
-  "reason": "v2 cover was the key art in a box on its blurred copy: the server render read no switches (ops missing from its checkout)",
-  "note": "v3: same texts and shots; the server now reads cover_one_pattern"
+  "reason": "v3 attempt crashed: the assets station (now on, on the server) dropped the 2003 stand-in footage the shots use",
+  "note": "v3: exact_game_ok on the checked stand-in footage"
  },
  "hook_short": "ريميك KOTOR بقتال مباشر",
  "opener": {
