@@ -1,10 +1,29 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-15T19:25:21Z",
- "seq": 1800,
+ "generated_at": "2026-12-15T19:40:19Z",
+ "seq": 1801,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 45716,
+   "source": "Marvel Entertainment (YouTube)",
+   "source_kind": "youtube",
+   "title": "Our Sue Storm 💙 Vanessa Kirby at the World Premiere of Avengers: Doomsday.",
+   "url": "https://www.youtube.com/shorts/A4wqx5U4PZE",
+   "published": "2026-12-15T19:30Z",
+   "first_seen": "2026-12-15T19:40:15Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i2.ytimg.com/vi/A4wqx5U4PZE/hqdefault.jpg"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1801
+  }
+ ],
+ "recent": [
   {
    "id": 45696,
    "source": "Marvel Entertainment (YouTube)",
@@ -21,9 +40,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1800
-  }
- ],
- "recent": [
+  },
   {
    "id": 45693,
    "source": "Marvel Entertainment (YouTube)",
@@ -1440,25 +1457,13 @@
    "media": [],
    "breaking_source": true,
    "breaking_seq": 1727
-  },
-  {
-   "id": 44201,
-   "source": "Nintendo US",
-   "source_kind": "page",
-   "title": "12/14/26 Time to put on your puzzle-solving hat! Professor Layton and the New World of Steam is out now. Ready for a puzzle-filled fantasy adventure? In this al",
-   "url": "https://www.nintendo.com/us/whatsnew/time-to-put-on-your-puzzle-solving-hat-professor-layton-and-the-new-world-of-steam-is-out-now/",
-   "published": null,
-   "first_seen": "2026-12-14T19:30:14Z",
-   "media": [],
-   "breaking_source": true,
-   "breaking_seq": 1725
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-15T19:25:14Z",
+  "last_poll_at": "2026-12-15T19:40:15Z",
   "sources_enabled": 112,
-  "sources_ok": 111,
+  "sources_ok": 110,
   "sources_failing": 1,
   "failed": [
    "Manga Productions (ValueError: no items found, page changed?, 3x)"
