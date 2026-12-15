@@ -1,10 +1,48 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-15T12:52:13Z",
- "seq": 1771,
+ "generated_at": "2026-12-15T13:05:09Z",
+ "seq": 1772,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 45238,
+   "source": "PlayStation Blog",
+   "source_kind": "official",
+   "title": "Cast n Chill brings laid-back fishing to PS5 on December 21",
+   "url": "https://blog.playstation.com/2026/12/15/cast-n-chill-brings-laid-back-fishing-to-ps5-on-december-21/",
+   "published": "2026-12-15T13:00Z",
+   "first_seen": "2026-12-15T13:05:05Z",
+   "media": [
+    {
+     "type": "video",
+     "url": "https://blog.playstation.com/uploads/2026/12/b693b1720978c155d46a2b4165d4a2b3c448369e.mp4"
+    },
+    {
+     "type": "video",
+     "url": "https://blog.playstation.com/uploads/2026/12/cdae2a97251b545e3da0d02c25b7d0b180c606a7.mp4"
+    },
+    {
+     "type": "video",
+     "url": "https://blog.playstation.com/uploads/2026/12/ca16953c27b91dd10ca888c3b6aac6f9d8eebc86.mp4"
+    },
+    {
+     "type": "image",
+     "url": "https://blog.playstation.com/content/themes/playstation-2018/images/placeholder.svg"
+    },
+    {
+     "type": "image",
+     "url": "https://live.staticflickr.com/65535/55701834811_d2a648c0c6_k.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://live.staticflickr.com/65535/55702233660_5b32a5e632_k.jpg"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1772
+  }
+ ],
  "recent": [
   {
    "id": 45170,
@@ -1236,9 +1274,9 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-15T12:50:14Z",
+  "last_poll_at": "2026-12-15T13:05:05Z",
   "sources_enabled": 112,
-  "sources_ok": 111,
+  "sources_ok": 110,
   "sources_failing": 0,
   "failed": []
  }
