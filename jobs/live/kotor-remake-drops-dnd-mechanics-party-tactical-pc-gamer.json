@@ -160,7 +160,7 @@
     [
      "ونقلت PC Gamer عن فريق التطوير",
      {
-      "size": 54
+      "size": 44
      }
     ]
    ]
@@ -172,7 +172,7 @@
     [
      "أن اللعبة تبقى قائمة\nعلى الفريق وتكتيكية.",
      {
-      "size": 54
+      "size": 44
      }
     ]
    ]
@@ -184,7 +184,7 @@
     [
      "ولم تؤكد الشركة هذا الخبر\nفي بيان مستقل بحسب ما وجدنا",
      {
-      "size": 54
+      "size": 44
      }
     ]
    ]
@@ -269,13 +269,21 @@
  "subject_person": false,
  "text_fit": {
   "fitted": true,
-  "result": "fallback"
+  "result": "fixed"
  },
  "stations": {
   "text_fit": {
-   "result": "fallback",
-   "at": "2026-12-15T07:11:44Z",
-   "what": "lines 1-6: re-broken at whole clauses; lines 1-6: fallback: a clause too long for the block cut at a phrase boundary; lines 1-6: a long clause re-broken at a phrase boundary"
+   "result": "fixed",
+   "at": "2026-12-15T07:12:14Z",
+   "what": "lines 1-6: rewrapped"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-15T07:12:15Z"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-15T07:12:15Z"
   }
  },
  "stations_log": [
@@ -284,6 +292,38 @@
    "at": "2026-12-15T07:11:44Z",
    "what": "lines 1-6: re-broken at whole clauses; lines 1-6: fallback: a clause too long for the block cut at a phrase boundary; lines 1-6: a long clause re-broken at a phrase boundary",
    "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-15T07:12:15Z",
+   "station": "assets"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-15T07:12:14Z",
+   "what": "lines 1-6: rewrapped",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-15T07:12:15Z",
+   "station": "sound"
+  }
+ ],
+ "max_zoom": 2.0,
+ "line": {
+  "hash": "01ac084040574adc",
+  "done": [
+   "assets",
+   "sound",
+   "text_fit"
+  ],
+  "at": "2026-12-15T07:12:15Z"
+ },
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
   }
  ]
 }

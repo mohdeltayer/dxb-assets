@@ -58,14 +58,22 @@
  "made_by": "p2",
  "stations": {
   "text_fit": {
-   "result": "fallback",
-   "at": "2026-12-15T07:11:44Z",
-   "what": "lines 1-6: re-broken at whole clauses; lines 1-6: fallback: a clause too long for the block cut at a phrase boundary; lines 1-6: a long clause re-broken at a phrase boundary"
+   "result": "fixed",
+   "at": "2026-12-15T07:12:14Z",
+   "what": "lines 1-6: rewrapped"
   },
   "date": {
    "result": "pass",
    "at": "2026-12-15T07:11:33Z",
    "what": "deadline 16 Dec 07:11Z (an update with no time: 24 h from the door, 24 h 00 min left), Big"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-15T07:12:15Z"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-15T07:12:15Z"
   }
  },
  "stations_log": [
@@ -80,6 +88,22 @@
    "at": "2026-12-15T07:11:33Z",
    "what": "deadline 16 Dec 07:11Z (an update with no time: 24 h from the door, 24 h 00 min left), Big",
    "station": "date"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-15T07:12:14Z",
+   "what": "lines 1-6: rewrapped",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-15T07:12:15Z",
+   "station": "assets"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-15T07:12:15Z",
+   "station": "sound"
   }
  ],
  "first_report_at": "2026-12-14T14:00:00Z",
