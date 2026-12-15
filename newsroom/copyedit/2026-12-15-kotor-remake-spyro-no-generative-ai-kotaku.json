@@ -1,6 +1,6 @@
 {
  "story": "2026-12-15-kotor-remake-spyro-no-generative-ai-kotaku",
- "state": "sent_back",
+ "state": "approved",
  "rounds": [
   {
    "at": "2026-12-15T15:33:11Z",
@@ -18,7 +18,23 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-15T15:33:55Z",
+   "by": "sonnet-reader-a00f",
+   "hash_read": "6619101994f04979c99a3aa1123b341d408195e3c3a19ceea4b7c6a2f495eac9",
+   "claims": 5,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
- "event": "interview"
+ "event": "interview",
+ "approval": {
+  "id": "ce-6619101994f0",
+  "hash": "6619101994f04979c99a3aa1123b341d408195e3c3a19ceea4b7c6a2f495eac9",
+  "at": "2026-12-15T15:33:55Z",
+  "by": "sonnet-reader-a00f",
+  "round": 2
+ }
 }
