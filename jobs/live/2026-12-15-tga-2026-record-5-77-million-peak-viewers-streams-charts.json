@@ -229,11 +229,7 @@
  "template": "numbers",
  "skin": "house",
  "cut": false,
- "track": [
-  "gta6-launch-master.mp4",
-  0.0
- ],
- "track_from_first_shot": true,
+ "track": "bed",
  "angle": {
   "why_now": "Game*Spark 15 Dec 09:15Z: Streams Charts reports the TGA 2026 peak of 5.77M concurrent viewers, +32.7% on 2025, a record for the fifth year running.",
   "what_it_means_here": "Big number for a general games reader; GTA VI, the night's 8-award winner, is the Gulf audience's most followed game."
@@ -289,7 +285,16 @@
  "stations": {
   "text_fit": {
    "result": "pass",
-   "at": "2026-12-15T10:10:09Z"
+   "at": "2026-12-15T10:11:07Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-15T10:11:07Z"
+  },
+  "sound": {
+   "result": "fixed",
+   "at": "2026-12-15T10:11:07Z",
+   "what": "F1 numbers Reel: our bed, the trailer track gta6-launch-master.mp4 ignored"
   }
  },
  "stations_log": [
@@ -297,6 +302,44 @@
    "result": "pass",
    "at": "2026-12-15T10:10:09Z",
    "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-15T10:11:07Z",
+   "station": "assets"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-15T10:11:07Z",
+   "station": "text_fit"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-15T10:11:07Z",
+   "what": "F1 numbers Reel: our bed, the trailer track gta6-launch-master.mp4 ignored",
+   "station": "sound"
+  }
+ ],
+ "max_zoom": 2.0,
+ "line": {
+  "hash": "1cd4687b9fcf0694",
+  "done": [
+   "assets",
+   "sound",
+   "text_fit"
+  ],
+  "at": "2026-12-15T10:11:07Z"
+ },
+ "track_ignored": [
+  "gta6-launch-master.mp4",
+  0.0
+ ],
+ "bed_reason": "numbers Reel: our bed, the trailer track ignored (station F1)",
+ "sound_station": [
+  {
+   "rule": "F1",
+   "result": "fixed",
+   "what": "numbers Reel: our bed, the trailer track gta6-launch-master.mp4 ignored"
   }
  ]
 }

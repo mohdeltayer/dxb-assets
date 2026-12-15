@@ -51,12 +51,21 @@
  "stations": {
   "text_fit": {
    "result": "pass",
-   "at": "2026-12-15T10:10:09Z"
+   "at": "2026-12-15T10:11:07Z"
   },
   "date": {
    "result": "fixed",
    "at": "2026-12-15T10:10:08Z",
    "what": "only a relay's or a read time before it (15 Dec 09:15Z): 6 h before it, within its day; first report 15 Dec 03:15Z (was 15 Dec 09:15Z: a relay's time); deadline 16 Dec 10:10Z (an update with no time: 24 h from the door, 24 h 00 min left), B"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-15T10:11:07Z"
+  },
+  "sound": {
+   "result": "fixed",
+   "at": "2026-12-15T10:11:07Z",
+   "what": "numbers Reel: our bed, the trailer track gta6-launch-master.mp4 ignored"
   }
  },
  "stations_log": [
@@ -70,6 +79,22 @@
    "at": "2026-12-15T10:10:08Z",
    "what": "only a relay's or a read time before it (15 Dec 09:15Z): 6 h before it, within its day; first report 15 Dec 03:15Z (was 15 Dec 09:15Z: a relay's time); deadline 16 Dec 10:10Z (an update with no time: 24 h from the door, 24 h 00 min left), B",
    "station": "date"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-15T10:11:07Z",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-15T10:11:07Z",
+   "station": "assets"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-15T10:11:07Z",
+   "what": "numbers Reel: our bed, the trailer track gta6-launch-master.mp4 ignored",
+   "station": "sound"
   }
  ],
  "first_report_at": "2026-12-15T03:15:00Z",
