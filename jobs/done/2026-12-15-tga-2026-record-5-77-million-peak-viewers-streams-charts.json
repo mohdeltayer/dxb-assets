@@ -8,7 +8,7 @@
  "skin_why": "genre industry: its kit is not built yet (skins.KITS scifi, fantasy)",
  "built_by": "server-slip",
  "render_lane": "server",
- "out": "cards/2026-12/2026-12-15-tga-2026-record-5-77-million-peak-viewers-streams-charts-reel-v2.mp4",
+ "out": "cards/2026-12/2026-12-15-tga-2026-record-5-77-million-peak-viewers-streams-charts-reel-v3.mp4",
  "footage": [
   {
    "file": "tga-2026-cover-art-logo.jpg",
@@ -24,16 +24,16 @@
    "note": "thegameawards.com og:image, 2026 key art 16:9"
   },
   {
-   "file": "tga-2026-statue.jpg",
-   "repo": "live/2026-12-15/tga/tga-2026-statue.jpg",
+   "file": "tga-2026-statue-lit.jpg",
+   "repo": "live/2026-12-15/tga/tga-2026-statue-lit.jpg",
    "kind": "still",
-   "note": "thegameawards.com official statue art"
+   "note": "thegameawards.com official statue art, light grade (it is very dark)"
   },
   {
-   "file": "tga-2026-statue-portrait.jpg",
-   "repo": "live/2026-12-15/tga/tga-2026-statue-portrait.jpg",
+   "file": "tga-2026-statue-wide.jpg",
+   "repo": "live/2026-12-15/tga/tga-2026-statue-wide.jpg",
    "kind": "still",
-   "note": "thegameawards.com official mobile art"
+   "note": "thegameawards.com official mobile art, cropped 16:9 around the statue"
   },
   {
    "file": "tga-2026-ground.jpg",
@@ -63,13 +63,13 @@
    null
   ],
   [
-   "tga-2026-statue-portrait.jpg",
+   "tga-2026-statue-wide.jpg",
    0.0,
-   4.7,
+   6.6,
    0.6
   ],
   [
-   "tga-2026-statue.jpg",
+   "tga-2026-statue-lit.jpg",
    0.0,
    7.3,
    0.5
@@ -93,9 +93,9 @@
    2,
    [
     [
-     "حقق الحفل رقمًا قياسيًا للعام\nالخامس على التوالي، وارتفعت الذروة",
+     "حقق الحفل رقمًا قياسيًا\nللعام الخامس على التوالي،\nبحسب منصة Streams Charts.",
      {
-      "size": 54
+      "size": 56
      }
     ]
    ]
@@ -105,9 +105,9 @@
    3,
    [
     [
-     "بنسبة 32.7 بالمئة عن العام الماضي،\nوبُثّ الحفل على أكثر من 6,700 قناة",
+     "وارتفعت الذروة بنسبة 32.7 بالمئة\nعن العام الماضي، وبُثّ الحفل\nعلى أكثر من 6,700 قناة.",
      {
-      "size": 54
+      "size": 56
      }
     ]
    ]
@@ -117,9 +117,9 @@
    5,
    [
     [
-     "وفازت GTA VI بثماني جوائز بينها\nلعبة العام، وهي الأكثر في الحفل",
+     "وفازت GTA VI بثماني جوائز بينها\nلعبة العام، وهي الأكثر في الحفل.",
      {
-      "size": 54
+      "size": 56
      }
     ]
    ]
@@ -145,7 +145,7 @@
    }
   ]
  ],
- "spoken": "حقق الحفل رقمًا قياسيًا للعام الخامس على التوالي، بحسب منصة Streams Charts التي نقلت أرقامها Game*Spark. وارتفعت الذروة بنسبة 32.7 بالمئة عن العام الماضي، وبُثّ الحفل على أكثر من 6,700 قناة. وفازت GTA VI بثماني جوائز بينها لعبة العام، وهي الأكثر في الحفل.",
+ "spoken": "حقق الحفل رقمًا قياسيًا للعام الخامس على التوالي، بحسب منصة Streams Charts. وارتفعت الذروة بنسبة 32.7 بالمئة عن العام الماضي، وبُثّ الحفل على أكثر من 6,700 قناة. وفازت GTA VI بثماني جوائز بينها لعبة العام، وهي الأكثر في الحفل.",
  "headline": "حفل The Game Awards\nيسجّل 5.77 مليون مشاهد\nفي ذروته",
  "label": "تقرير",
  "game": "The Game Awards 2026",
@@ -210,7 +210,7 @@
    "file": "2026-12-15-tga-2026-record-5-77-million-peak-viewers-streams-charts-gfx-figure.png",
    "kind": "fact",
    "value": "5.77 مليون",
-   "label": "المشاهدون في وقت واحد"
+   "label": "ذروة المشاهدين في وقت واحد"
   }
  ],
  "max_zoom": 2.0,
@@ -228,7 +228,7 @@
  "cover_subject": "The Game Awards",
  "ground_still": "tga-2026-ground.jpg",
  "rerender": {
-  "reason": "advisor hold 15 Dec 22:45 Dubai: v1 cover was a 16:9 GTA VI band on empty ground; numbers story on the breaking profile",
-  "note": "v2: standard profile, full-screen cover on the show's official art and logo, headline names the subject first, GTA VI footage only on its own line with an on-screen credit"
+  "reason": "v2 viewed: the portrait statue still sat as a narrow strip on empty ground, the dark statue art unreadable, the header dropped «في ذروته»",
+  "note": "v3: both stills 16:9 (crop, light grade), the figure card says «ذروة», the line over the card one short line"
  }
 }
