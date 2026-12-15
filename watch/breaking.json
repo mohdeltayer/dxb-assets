@@ -1,10 +1,32 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-15T15:52:06Z",
- "seq": 1782,
+ "generated_at": "2026-12-15T16:15:09Z",
+ "seq": 1783,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 45427,
+   "source": "PlayStation (YouTube)",
+   "source_kind": "youtube",
+   "title": "Monster Jam Mania - Announcement Trailer | PS5 Games",
+   "url": "https://www.youtube.com/watch?v=QWeSB4uojvQ",
+   "published": "2026-12-15T16:00Z",
+   "first_seen": "2026-12-15T16:15:04Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i2.ytimg.com/vi/QWeSB4uojvQ/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=QWeSB4uojvQ"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1783
+  }
+ ],
  "recent": [
   {
    "id": 45418,
@@ -1246,48 +1268,11 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1719
-  },
-  {
-   "id": 43958,
-   "source": "Xbox Wire",
-   "source_kind": "official",
-   "title": "Star Wars: Knights of the Old Republic — Jennifer Hale Returns to Voice Bastila Shan in Upcoming Remake",
-   "url": "https://news.xbox.com/en-us/2026/12/14/star-wars-knights-of-the-old-republic-jennifer-hale-returns/",
-   "published": "2026-12-14T16:00Z",
-   "first_seen": "2026-12-14T16:00:15Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/5-65016f383f63839cccae.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/6-ec2a1bb377ebd47b9945.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/1-cf21db5469814905ab2a.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/3-b26bae87e56521fdca77.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/7-f588f6cc23f692143f20.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/4-bb337bcf63054f401131.jpg"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1717
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-15T15:50:15Z",
+  "last_poll_at": "2026-12-15T16:15:04Z",
   "sources_enabled": 112,
   "sources_ok": 111,
   "sources_failing": 0,
