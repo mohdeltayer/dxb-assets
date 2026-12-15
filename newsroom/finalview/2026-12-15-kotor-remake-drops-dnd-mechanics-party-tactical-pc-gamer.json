@@ -186,14 +186,59 @@
     }
    ],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-15T20:41:23Z",
+   "by": "sonnet-viewer-acbb91",
+   "file": "cards/2026-12/kotor-remake-drops-dnd-mechanics-party-tactical-pc-gamer-reel-v4.mp4",
+   "sha": "9f4f24e83f2276dff35a58b000f3cb367f8a17ae04a57bbbb89b617613242e40",
+   "cap_hash": "26fe07458bb82c7294e6476264db0c4985432b5434d4c02375f761e3dbc43036",
+   "believes": [
+    "The KOTOR remake will use real-time action combat with a tactical pause, per Xbox Wire",
+    "PC Gamer reports the remake is no longer built on Dungeons & Dragons rules but stays party-based",
+    "The footage shown is from the 2003 original, not the remake",
+    "No release date has been announced"
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "unsupported",
+     "severity": "minor",
+     "where": "frame 23.0s",
+     "text": "ولم يُعلن موعد الإصدار بعد",
+     "why": "The supplied source text does not mention a release date either way; it is an absence claim only, and consistent with the source."
+    },
+    {
+     "kind": "attribution",
+     "severity": "minor",
+     "where": "frame 3.0s to 23.0s",
+     "text": "المصدر: Xbox",
+     "why": "The on-screen source line names only Xbox, while the D&D and party-based lines come from PC Gamer, who are named in the caption text itself."
+    },
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 13.0s",
+     "text": "Original game footage with a timer and touch-control overlay",
+     "why": "This looks like a mobile or port capture of the 2003 game; it is credited as the original game, so it is not misleading."
+    },
+    {
+     "kind": "label",
+     "severity": "minor",
+     "where": "cover",
+     "text": "تقرير",
+     "why": "Xbox Wire is official for the combat claim, so رسمي could apply, but the D&D claim is PC Gamer's, so تقرير is the safer and honest label."
+    }
+   ],
+   "result": "approved"
   }
  ],
  "approval": {
-  "id": "fv-c2884ba2f5-98a228",
-  "sha": "c2884ba2f5ca35107a3751a9b7a17986d52be4d49fa7700cfa55104b929810b0",
-  "cap_hash": "98a228448d989c6b461bff80818511d73ff97a0492885546634e9a4bb2357470",
-  "file": "cards/2026-12/kotor-remake-drops-dnd-mechanics-party-tactical-pc-gamer-reel-v1.mp4",
-  "at": "2026-12-15T18:31:24Z",
-  "by": "sonnet-viewer-af4c"
+  "id": "fv-9f4f24e83f-26fe07",
+  "sha": "9f4f24e83f2276dff35a58b000f3cb367f8a17ae04a57bbbb89b617613242e40",
+  "cap_hash": "26fe07458bb82c7294e6476264db0c4985432b5434d4c02375f761e3dbc43036",
+  "file": "cards/2026-12/kotor-remake-drops-dnd-mechanics-party-tactical-pc-gamer-reel-v4.mp4",
+  "at": "2026-12-15T20:41:23Z",
+  "by": "sonnet-viewer-acbb91"
  }
 }
