@@ -232,7 +232,8 @@ def headline_cuts(h, names=None):
 
 
 def head_layer(headline, label, path, source, date, country=None, hs=HEAD_SIZE, hst=None,
-               vivid=False, theme='cold', seed=0, style='lines', meta_path=None, skin=None, chip_path=None, band_to=None):
+               vivid=False, theme='cold', seed=0, style='lines', meta_path=None, skin=None, chip_path=None, band_to=None,
+               waves=True):
     """Chip and headline on a soft band at the top; the credit line (rule, source · date)
     is written to `meta_path` as its own layer when given, else drawn with the head. `vivid`
     colours the chip with the theme and lays the theme's wave lines in the band. `skin` (a game
@@ -352,7 +353,7 @@ def head_layer(headline, label, path, source, date, country=None, hs=HEAD_SIZE, 
     if skin:                               # the kit's decoration and its plate behind chip and headline
         SK.top(im, lo(meta_y + 140), skin, seed)
         SK.plate(im, (max(L - 20, hl - 28), HEAD_TOP - 18, W - R + 20, end + 14), skin)
-    elif vivid:
+    elif vivid and waves:                  # no wave lines over the blurred backdrop (Mohammad, 15 Dec 2026)
         _colour(im, lo(meta_y + 140), theme, seed, style)
     t = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(t)
     G._head(d, headline, HEAD_TOP, label, country, hs, hst, right=R, left=hl, chip=chip, chip_size=CHIP_SIZE)
@@ -2839,7 +2840,7 @@ def reel(shots, headline, label, lines, source, date, out, theme='stylized', sou
                           hst=head_size + 20, vivid=vivid, theme=theme, seed=sum(map(ord, out)), style=style,
                           meta_path=f'{tmp}/meta.png', skin=skin,
                           chip_path=os.path.join(apart['dir'], 'chip.png') if apart and apart.get('chip') else None,
-                          band_to=(by - 4) if show else None),
+                          band_to=(by - 4) if show else None, waves=not (show and showcase_bg == 'blur')),
                0, end if show else head_secs)]
     kept = []                               # the design pass's layers, left out of the burn (apart)
     if apart and apart.get('chip') and os.path.exists(os.path.join(apart['dir'], 'chip.json')):
