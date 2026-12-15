@@ -8,7 +8,7 @@
  "skin_why": "genre rpg",
  "built_by": "server-slip",
  "render_lane": "server",
- "out": "cards/2026-12/kotor-remake-drops-dnd-mechanics-party-tactical-pc-gamer-reel-v1.mp4",
+ "out": "cards/2026-12/kotor-remake-drops-dnd-mechanics-party-tactical-pc-gamer-reel-v2.mp4",
  "split_fallback": "ladder",
  "footage": [
   {
@@ -191,59 +191,7 @@
   "Knights of the Old Republic Remake"
  ],
  "subject_person": false,
- "text_fit": {
-  "fitted": true,
-  "result": "fixed"
- },
- "stations": {
-  "text_fit": {
-   "result": "fixed",
-   "at": "2026-12-15T07:12:14Z",
-   "what": "lines 1-6: rewrapped"
-  },
-  "assets": {
-   "result": "pass",
-   "at": "2026-12-15T07:12:15Z"
-  },
-  "sound": {
-   "result": "pass",
-   "at": "2026-12-15T07:12:15Z"
-  }
- },
- "stations_log": [
-  {
-   "result": "fallback",
-   "at": "2026-12-15T07:11:44Z",
-   "what": "lines 1-6: re-broken at whole clauses; lines 1-6: fallback: a clause too long for the block cut at a phrase boundary; lines 1-6: a long clause re-broken at a phrase boundary",
-   "station": "text_fit"
-  },
-  {
-   "result": "pass",
-   "at": "2026-12-15T07:12:15Z",
-   "station": "assets"
-  },
-  {
-   "result": "fixed",
-   "at": "2026-12-15T07:12:14Z",
-   "what": "lines 1-6: rewrapped",
-   "station": "text_fit"
-  },
-  {
-   "result": "pass",
-   "at": "2026-12-15T07:12:15Z",
-   "station": "sound"
-  }
- ],
  "max_zoom": 2.0,
- "line": {
-  "hash": "01ac084040574adc",
-  "done": [
-   "assets",
-   "sound",
-   "text_fit"
-  ],
-  "at": "2026-12-15T07:12:15Z"
- },
  "sound_station": [
   {
    "result": "pass",
@@ -253,16 +201,13 @@
  "quick_only": true,
  "quick_only_reason": "KOTOR Reel posted 14 Dec 19:35Z and the only footage on file is the 2003 original (app 32370): a quick post on Xbox Wire's official art",
  "rerender": {
-  "reason": "advisor review 15 Dec 22:40 Dubai: chip, wording, repeated first line, burnt-in subtitles, window cover, source spelling",
-  "note": "تقرير; القتال المباشر; first line gives who said it; gameplay stretches without subtitles (cutscene 0-8 s and swoop race blocked); full-screen cover on the portrait key art (2.13x); بي سي غيمر (PC Gamer)"
+  "reason": "the blurred backdrop is restored (Mohammad, 15 Dec 2026, 22:49 Dubai); KOTOR rebuilt with it before scheduling",
+  "note": "v2: same texts and shots, the body on the blurred clip"
  },
  "hook_short": "ريميك KOTOR بقتال مباشر",
  "opener": {
   "auto": true
  },
- "layout": "showcase",
- "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
- "showcase_bg": "flat",
  "showcase_rows": 3,
  "showcase_fit": "full",
  "story_blocks": true,
