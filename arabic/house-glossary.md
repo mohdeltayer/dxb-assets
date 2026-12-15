@@ -26,6 +26,7 @@ has said so; everything else is a working suggestion.
 
 | English | Arabic | Context / excluded meanings | Status |
 |---|---|---|---|
+| Real-time combat | القتال المباشر | not «القتال الفوري»; contrast with turn-based: «قتال مباشر بدل نظام الأدوار» only when the source says the old system was turn-based | Approved 15 Dec 2026 (advisor review, KOTOR remake Reel) |
 | Docked (Switch) | وضع التلفاز | not وضع الإرساء, not "التوصيل بالقاعدة" (DeepL's literal) | Suggested 27 Sep 2026 |
 | Handheld mode | الوضع المحمول | | Suggested 27 Sep 2026 |
 | Locked 30fps | معدل ثابت يبلغ 30 إطارًا في الثانية | only when the source measured stability | Suggested 27 Sep 2026 |

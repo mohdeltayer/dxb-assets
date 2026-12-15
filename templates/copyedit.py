@@ -149,6 +149,10 @@ def texts(job, story):
         t['opener_hook'] = op['hook']
     for i, line in enumerate(_lines(job or {})):
         t[f'line{i + 1}'] = line
+    for k in ('spoken', 'source'):                 # the Reel's lines are cut from spoken at render, and the source line
+        v = (job or {}).get(k)                     # is on screen: both are read (advisor review, 15 Dec 2026, KOTOR)
+        if isinstance(v, str) and v.strip():
+            t[k] = v
     st = (story or {}).get('texts') or {}
     jt = (job or {}).get('texts') or {}
     for k in ('instagram', 'x', 'threads', 'reel_x', 'reel_threads', 'quick_x', 'quick_threads'):
@@ -324,7 +328,10 @@ def label_of(t):
 def caption_labels(t):
     """The label word a post opens with («رسمي: ...»), per post field."""
     out = {}
+    reel = any(k in t for k in ('post_reel_x', 'post_reel_threads'))
     for k, v in t.items():
+        if reel and k in ('post_x', 'post_threads', 'post_quick_x', 'post_quick_threads'):
+            continue                               # the quick posts are already live with their own label
         if k.startswith('post_'):
             m = re.match(r'\s*([^\s:]+(?:\s+الآن)?)\s*:', v)
             if m and m.group(1) in CHIPS:
@@ -349,11 +356,56 @@ def label_faults(t, src, story, rec_pages):
             faults.append({'kind': 'certainty', 'field': 'label', 'text': lab,
                            'why': '«رسمي» needs a primary source (the company, platform or store) that was read; only '
                                   'outlets were read: «تقرير» with the outlet named'})
+    if lab == 'رسمي':                          # the chip matches who is named on screen (15 Dec 2026, KOTOR review)
+        on_screen = ' '.join(str(t.get(k) or '') for k in ('source',))
+        prim, outl = [], []
+        for sp in (story or {}).get('sources') or []:
+            nm = re.split(r'[:,(]', str(sp.get('name') or ''))[0].strip()
+            if nm:
+                (prim if sp.get('role') == 'primary' else outl).append(nm)
+        named_out = [o for o in outl if o and o.lower() in on_screen.lower()]
+        named_prim = [q for q in prim if q and q.lower() in on_screen.lower()]
+        if on_screen and named_out and not named_prim:
+            faults.append({'kind': 'label', 'field': 'label', 'text': lab,
+                           'why': f'«رسمي» while the source on screen is an outlet ({", ".join(named_out)}): «رسمي» only '
+                                  'when the studio or publisher published it itself; otherwise «تقرير», or «حوار» with '
+                                  'the speaker named by role'})
     for field, cl in caption_labels(t).items():
         if lab and cl != lab and not (cl in ('جديد', 'رسمي') and lab in ('جديد', 'رسمي')):
             faults.append({'kind': 'label', 'field': field, 'text': cl,
                            'why': f'the post opens on «{cl}» while the Reel\'s label is «{lab}»'})
     return faults, ev
+
+
+def _words(s):
+    out = []
+    for w in re.findall(r'[\w\u0600-\u06FF]+', str(s or '')):
+        w = re.sub(r'^(?:وال|بال|لل|ال)(?=\w{2,})', '', w)    # «القتال» and «قتال» are one word here
+        if len(w) > 2:
+            out.append(w)
+    return out
+
+
+def repeat_faults(t):
+    """One fact, one place (advisor review, 15 Dec 2026, KOTOR): the first story line never repeats the headline, and
+    no line is a single word. The first line is the first sentence of `spoken` (the render cuts the lines from it),
+    else line1."""
+    out = []
+    head = _words(t.get('headline'))
+    first = re.split(r'(?<=[.!؟])\s+', str(t.get('spoken') or t.get('line1') or '').strip())[0]
+    if head and first:
+        fw = set(_words(first))
+        same = [w for w in head if w in fw]
+        if len(same) / len(head) >= 0.5:
+            out.append({'kind': 'repeat', 'field': 'spoken' if t.get('spoken') else 'line1', 'text': first,
+                        'why': 'the first line repeats the headline (' + ' '.join(same) + '): it gives the next fact '
+                               '(who said it, what changes, what is not confirmed)'})
+    for k, v in t.items():
+        if k.startswith('line') and isinstance(v, str):
+            for row in v.split('\n'):
+                if len(row.split()) == 1:
+                    out.append({'kind': 'repeat', 'field': k, 'text': row, 'why': 'a row with a single word'})
+    return out
 
 
 def check(ref, root=ROOT):
@@ -364,6 +416,7 @@ def check(ref, root=ROOT):
     names = [x for x in [(job or {}).get('game'), (story or {}).get('game'), (job or {}).get('game_short')]
              + list((job or {}).get('game_aliases') or []) if isinstance(x, str)]
     hard, ev = label_faults(t, src, story, rec.get('pages') or [])
+    hard += repeat_faults(t)
     flags = []
     if src:
         flags = number_flags(t, src, names) + date_flags(t, src) + name_flags(t, src, story) + currency_flags(t, src)

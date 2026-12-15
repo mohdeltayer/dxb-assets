@@ -45,7 +45,8 @@ ARA_URL = 'https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/main/ar
 OWNERS = {'label': 'copy_edit', 'unsupported': 'copy_edit', 'quantity': 'copy_edit', 'number': 'copy_edit',
           'date': 'copy_edit', 'name': 'copy_edit', 'attribution': 'copy_edit', 'certainty': 'copy_edit',
           'meaning': 'copy_edit', 'caption': 'copy_edit', 'wrong_game': 'assets', 'cover': 'picture',
-          'footage': 'assets', 'graphic': 'assets', 'unreadable': 'text_fit', 'broken': 'final', 'sound': 'sound'}
+          'footage': 'assets', 'graphic': 'assets', 'unreadable': 'text_fit', 'broken': 'final', 'sound': 'sound',
+          'burnt_text': 'picture', 'repeat': 'copy_edit'}
 
 
 def now():
@@ -189,6 +190,9 @@ def chips_in(text):
     return [c for c in CE.CHIPS if c in (text or '')]
 
 
+BURNT = re.compile(r'\b[a-z]{2,}(?:[ ,.\'!?]+[a-z]{2,}){4,}')   # five or more English words in a row
+
+
 def readback(ref, file=None, outdir=None, root=ROOT):
     """The finished file read back: frames, their OCR, the narration's words, the captions and the code's flags."""
     sid, job_p, st_p, job, story, t = CE.gather(ref, root)
@@ -216,6 +220,12 @@ def readback(ref, file=None, outdir=None, root=ROOT):
             flags.append({'kind': 'caption', 'where': k, 'text': m.group(1),
                           'why': f'the {k} caption opens on «{m.group(1)}» but the Reel shows «{on_cover[0]}»'})
     # numbers on screen are read by the viewer on the frames: OCR misreads digits too often to flag them (14 Dec 2026)
+    for r in reads[1:]:                            # burnt-in subtitles or dialogue text in the picture (advisor review,
+        m = BURNT.search(r['ocr'] or '')           # 15 Dec 2026, KOTOR): an English sentence our own layer never writes
+        if m:
+            flags.append({'kind': 'burnt_text', 'where': f"{r['t']}s", 'text': m.group(0)[:80],
+                          'why': 'English subtitles or dialogue text burnt into the picture: the picture station moves '
+                                 'the shot to a clean stretch (or the job blocks it); the viewer cannot clear this'})
     rb = {'story': sid, 'file': os.path.relpath(video, root) if video.startswith(root) else video, 'sha': sha(video),
           'captions': caps, 'cap_hash': cap_hash(caps), 'frames': reads, 'speech': spoken_words(job),
           'sheet': sheet(fr, os.path.join(outdir, 'sheet.jpg')) if fr else None, 'dir': outdir, 'flags': flags,
@@ -288,11 +298,12 @@ def ingest(ref, viewer, by, file=None, secs=None, root=ROOT):
     cleared = {str(x.get('text')) for x in viewer.get('flags') or [] if x.get('cleared')}
     faults, notes = [], []
     for f in viewer.get('faults') or []:              # a minor point never blocks: kept as a note with the round
-        minor = str(f.get('severity', '')).lower() in ('minor', 'note') or str(f.get('kind', '')).lower() == 'note' \
+        minor = (str(f.get('severity', '')).lower() in ('minor', 'note') or str(f.get('kind', '')).lower() == 'note'
+                 ) and not re.search(r'subtitle|dialogue text|burnt|burned', str(f.get('text', '')) + ' ' + str(f.get('why', '')), re.I) \
             or re.match(r'\s*minor\b', str(f.get('why', '')), re.I)
         (notes if minor else faults).append(f)
     for fl in rb['flags']:
-        if fl.get('text') not in cleared:
+        if fl.get('text') not in cleared or fl.get('kind') == 'burnt_text':
             faults.append(dict(fl, why=fl['why'] + ' (not cleared by the viewer)'))
     for f in faults:
         f['owner'] = OWNERS.get(str(f.get('kind')), 'copy_edit')
