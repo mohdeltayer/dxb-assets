@@ -1,10 +1,23 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-16T01:52:06Z",
- "seq": 1823,
+ "generated_at": "2026-12-16T02:05:07Z",
+ "seq": 1824,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 46066,
+   "source": "PlayStation Blog",
+   "source_kind": "official",
+   "title": "(Philippines Only) Level Up Your Holidays! PlayStation Holiday Sale 2026 Brings Savings on PlayStation 5 Peripherals and Games",
+   "url": "https://blog.playstation.com/2026/12/15/20261216-sale/",
+   "published": "2026-12-16T02:00Z",
+   "first_seen": "2026-12-16T02:05:05Z",
+   "media": [],
+   "breaking_source": true,
+   "breaking_seq": 1824
+  }
+ ],
  "recent": [
   {
    "id": 46004,
@@ -1614,9 +1627,9 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-16T01:50:14Z",
+  "last_poll_at": "2026-12-16T02:05:05Z",
   "sources_enabled": 112,
-  "sources_ok": 111,
+  "sources_ok": 110,
   "sources_failing": 0,
   "failed": []
  }
