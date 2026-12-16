@@ -8,7 +8,7 @@
  "skin_why": "genre action: its kit is not built yet (skins.KITS scifi, fantasy)",
  "built_by": "server-slip",
  "render_lane": "server",
- "out": "cards/2026-12/2026-12-16-pragmata-3-million-sold-capcom-reel-v2.mp4",
+ "out": "cards/2026-12/2026-12-16-pragmata-3-million-sold-capcom-reel-v3.mp4",
  "split_fallback": "ladder",
  "footage": [
   {
@@ -51,8 +51,8 @@
   ],
   [
    "2026-12-16-pragmata-3-million-sold-capcom-06-pragmata-pv5-multi-geforce-2k-en-esrb-demo-available-now.mp4",
-   11.0,
-   3.5,
+   38.0,
+   1.6,
    null
   ],
   [
@@ -70,13 +70,7 @@
   [
    "2026-12-16-pragmata-3-million-sold-capcom-06-pragmata-pv5-multi-geforce-2k-en-esrb-demo-available-now.mp4",
    64.0,
-   2.4,
-   null
-  ],
-  [
-   "2026-12-16-pragmata-3-million-sold-capcom-06-pragmata-pv5-multi-geforce-2k-en-esrb-demo-available-now.mp4",
-   72.0,
-   3.0,
+   2.6,
    null
   ],
   [
@@ -100,13 +94,13 @@
   [
    "2026-12-16-pragmata-3-million-sold-capcom-06-pragmata-pv5-multi-geforce-2k-en-esrb-demo-available-now.mp4",
    85.6,
-   2.0,
+   2.3,
    null
   ],
   [
    "2026-12-16-pragmata-3-million-sold-capcom-06-pragmata-pv5-multi-geforce-2k-en-esrb-demo-available-now.mp4",
-   101.6,
-   1.8,
+   101.2,
+   2.6,
    null
   ]
  ],
@@ -137,22 +131,10 @@
   ],
   [
    5,
-   6,
-   [
-    [
-     "وكانت اللعبة قد باعت\nمليون نسخة في أول يومين",
-     {
-      "size": 54
-     }
-    ]
-   ]
-  ],
-  [
    7,
-   8,
    [
     [
-     "من صدورها في 17 أبريل،\nومليوني نسخة خلال 16 يومًا",
+     "وكانت اللعبة قد باعت مليون نسخة\nفي أول يومين من صدورها في 17 أبريل،\nومليوني نسخة خلال 16 يومًا.",
      {
       "size": 54
      }
@@ -160,8 +142,8 @@
    ]
   ],
   [
-   9,
-   11,
+   8,
+   10,
    [
     [
      "وأضافت كابكوم إليها محتوى مجانيًا\nبالتعاون مع سلسلة Mega Man",
@@ -249,18 +231,25 @@
  ],
  "text_fit": {
   "fitted": true,
-  "result": "pass"
+  "result": "fixed"
  },
  "stations": {
   "text_fit": {
-   "result": "pass",
-   "at": "2026-12-16T05:16:09Z"
+   "result": "fixed",
+   "at": "2026-12-16T05:51:59Z",
+   "what": "lines 1-5: reading time: two whole clauses share one line; lines 1-5: reading time: a line is still short of its shots; the render lengthens the shot under it"
   }
  },
  "stations_log": [
   {
    "result": "pass",
    "at": "2026-12-16T05:16:09Z",
+   "station": "text_fit"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-16T05:51:59Z",
+   "what": "lines 1-5: reading time: two whole clauses share one line; lines 1-5: reading time: a line is still short of its shots; the render lengthens the shot under it",
    "station": "text_fit"
   }
  ],
@@ -278,7 +267,7 @@
   ],
   [
    "2026-12-16-pragmata-3-million-sold-capcom-06-pragmata-pv5-multi-geforce-2k-en-esrb-demo-available-now.mp4",
-   11.0,
+   38.0,
    "checked by eye on a 2 s contact sheet of PV5: no subtitles, slates or HUD text"
   ],
   [
@@ -294,11 +283,6 @@
   [
    "2026-12-16-pragmata-3-million-sold-capcom-06-pragmata-pv5-multi-geforce-2k-en-esrb-demo-available-now.mp4",
    64.0,
-   "checked by eye on a 2 s contact sheet of PV5: no subtitles, slates or HUD text"
-  ],
-  [
-   "2026-12-16-pragmata-3-million-sold-capcom-06-pragmata-pv5-multi-geforce-2k-en-esrb-demo-available-now.mp4",
-   72.0,
    "checked by eye on a 2 s contact sheet of PV5: no subtitles, slates or HUD text"
   ],
   [
@@ -323,12 +307,12 @@
   ],
   [
    "2026-12-16-pragmata-3-million-sold-capcom-06-pragmata-pv5-multi-geforce-2k-en-esrb-demo-available-now.mp4",
-   101.6,
+   101.2,
    "checked by eye on a 2 s contact sheet of PV5: no subtitles, slates or HUD text"
   ]
  ],
  "rerender": {
-  "reason": "v1 strip: English dialogue subtitles burnt into several PV6 shots",
-  "note": "v2: 12 eye-checked subtitle-free stretches of PV5 (demo trailer), frame_ok, texts unchanged"
+  "reason": "v2 final viewing sent back: a subtitle ('Let's do our best!') in the 72 s shot, and plain bands behind two dark shots (11 s, 72 s)",
+  "note": "v3: both shots replaced (38 s moon base in, 72 s out), lines remapped over 11 shots; texts unchanged"
  }
 }
