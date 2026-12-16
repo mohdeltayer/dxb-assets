@@ -235,6 +235,11 @@ Status: **Approved** (Mohammad, in the glossary or on a card) · **In use** (con
 | PRIDE (PRIDE Fighting Championships, Japan) | PRIDE in Latin as the expansion's name (PRIDE FC EXPANSION), «بطولة PRIDE اليابانية» | Proposed 15 Nov 2026 (DeepL wrote «برايد» (PRIDE); flagged as uncertain in the grammar stage) |
 | Ultimate add-on bundle (EA SPORTS UFC 6) | حزمة Ultimate add-on bundle (caption), «حزمة إضافاتها» on screen | Proposed 15 Nov 2026 |
 
+### Proposed 16 Dec 2026 (Squadron 42 release date)
+| Latin | Arabic | Status |
+|---|---|---|
+| Cloud Imperium Games (Star Citizen and Squadron 42 developer) | كلاود إمبيريوم غيمز | Proposed 16 Dec 2026 (used on 11 Oct 2026 for the Squadron 42 Steam page story; caption «كلاود إمبيريوم غيمز (Cloud Imperium Games)» at first mention, «الاستوديو» after) |
+
 ## 2. Terms
 
 | English | Arabic | Not | Status |
