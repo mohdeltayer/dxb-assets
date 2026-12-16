@@ -1,10 +1,11 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-16T14:25:13Z",
- "seq": 1839,
+ "generated_at": "2026-12-16T14:52:13Z",
+ "seq": 1840,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [
+ "items": [],
+ "recent": [
   {
    "id": 46873,
    "source": "PlayStation (YouTube)",
@@ -25,9 +26,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1839
-  }
- ],
- "recent": [
+  },
   {
    "id": 46859,
    "source": "Xbox (YouTube)",
@@ -779,77 +778,16 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1780
-  },
-  {
-   "id": 45376,
-   "source": "PlayStation (YouTube)",
-   "source_kind": "youtube",
-   "title": "Terranigma - New Arrangements Revealed | PS5 Games",
-   "url": "https://www.youtube.com/watch?v=cm4m01fLyuU",
-   "published": "2026-12-15T14:30Z",
-   "first_seen": "2026-12-15T14:50:14Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i4.ytimg.com/vi/cm4m01fLyuU/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=cm4m01fLyuU"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1778
-  },
-  {
-   "id": 45375,
-   "source": "PlayStation (YouTube)",
-   "source_kind": "youtube",
-   "title": "Human Fall Flat - Viking + 10th Anniversary Launch Trailer | PS5 & PS4 Games",
-   "url": "https://www.youtube.com/watch?v=BKN3SEExQes",
-   "published": "2026-12-15T14:45Z",
-   "first_seen": "2026-12-15T14:50:14Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i3.ytimg.com/vi/BKN3SEExQes/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=BKN3SEExQes"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1778
-  },
-  {
-   "id": 45359,
-   "source": "PlayStation (YouTube)",
-   "source_kind": "youtube",
-   "title": "WheelMates - Release Date Trailer | PS5 Games",
-   "url": "https://www.youtube.com/watch?v=3QrgGXVG_KA",
-   "published": "2026-12-15T14:15Z",
-   "first_seen": "2026-12-15T14:35:05Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i4.ytimg.com/vi/3QrgGXVG_KA/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=3QrgGXVG_KA"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1777
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-16T14:25:13Z",
+  "last_poll_at": "2026-12-16T14:50:05Z",
   "sources_enabled": 112,
-  "sources_ok": 111,
-  "sources_failing": 0,
-  "failed": []
+  "sources_ok": 108,
+  "sources_failing": 1,
+  "failed": [
+   "Games Press (timeout, 2x)"
+  ]
  }
 }
