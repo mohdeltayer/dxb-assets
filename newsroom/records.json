@@ -1528,13 +1528,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-16T18:05:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-16T18:05:00Z",
-  "since": "2026-12-16T17:37:48Z",
+  "note": "quick live 2026-12-16T18:11:37Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-16T18:11:37Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-16T18:11:37Z",
+  "quick_at": "2026-12-16T18:11:37Z",
+  "since": "2026-12-16T18:11:37Z",
   "slot": "2026-12-16T18:05:00Z",
-  "state": "scheduled"
+  "state": "quick_out"
  },
  "2026-12-16-gothic-1-remake-1-million-sold-thq-nordic": {
   "forms": {
