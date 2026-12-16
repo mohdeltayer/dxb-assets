@@ -109,7 +109,7 @@
    }
   ]
  },
- "job": null,
+ "job": "jobs/live/marathon-free-starter-edition.json",
  "done": {
   "date": {
    "result": "pass",
@@ -122,14 +122,33 @@
    "note": "publer gate (build, server: repository logs and snapshot, 18 posts): 2026-12-16-marathon-free-starter-edition-march-bungie: no scheduled or recent post of this story, game and topic",
    "at": "2026-12-16T23:15:33Z",
    "secs": 0.43
-  }
- },
- "inflight": {
+  },
   "template": {
-   "token": "2026-12-16T23:15:50Z",
-   "since": "2026-12-16T23:15:50Z"
+   "result": "pass",
+   "note": "story file and job built (slip.yml, 58 s)",
+   "at": "2026-12-16T23:17:50Z",
+   "secs": 120.44
+  },
+  "text_fit": {
+   "result": "pass",
+   "note": "",
+   "at": "2026-12-16T23:17:50Z",
+   "secs": 0.05
+  },
+  "assets": {
+   "result": "fixed",
+   "note": "1 kept key art of another game skipped",
+   "at": "2026-12-16T23:17:51Z",
+   "secs": 0.58
+  },
+  "sound": {
+   "result": "pass",
+   "note": "",
+   "at": "2026-12-16T23:17:51Z",
+   "secs": 0.04
   }
  },
+ "inflight": {},
  "work": {},
  "stopped": null,
  "finished_at": null,
