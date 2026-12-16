@@ -1,0 +1,131 @@
+{
+ "stories": 300,
+ "verdicts": {
+  "ERROR": 22,
+  "QUARANTINED": 93,
+  "REVIEW": 75,
+  "BLOCK": 110
+ },
+ "by_layout": {
+  "scene|BLOCK": 109,
+  "scene|QUARANTINED": 73,
+  "scene|REVIEW": 66,
+  "solo|QUARANTINED": 18,
+  "scene|ERROR": 13,
+  "solo|REVIEW": 7,
+  "solo|ERROR": 5,
+  "duo|ERROR": 4,
+  "duo|REVIEW": 2,
+  "duo|QUARANTINED": 2,
+  "duo|BLOCK": 1
+ },
+ "attempts": {
+  "0": 66,
+  "3": 116,
+  "2": 115,
+  "1": 3
+ },
+ "fit_sizes": {
+  "112": 42,
+  "100": 14,
+  "96": 16,
+  "104": 11,
+  "108": 13
+ },
+ "top_reasons": [
+  [
+   "REVIEW",
+   "preflight",
+   "DETAIL_UNVERIFIED",
+   55
+  ],
+  [
+   "ERROR",
+   "fit",
+   "Exactly two lines",
+   15
+  ],
+  [
+   "REVIEW",
+   "preflight",
+   "UNEXPECTED_FACE;DETAIL_UNVERIFIED",
+   9
+  ],
+  [
+   "REVIEW",
+   "preflight",
+   "FACE_COUNT",
+   7
+  ],
+  [
+   "ERROR",
+   "fit",
+   "Invalid line",
+   7
+  ],
+  [
+   "QUARANTINED",
+   "preflight",
+   "FACE_OUTSIDE;EYE_POSITION;OCCLUSION;OCCL",
+   5
+  ],
+  [
+   "QUARANTINED",
+   "preflight",
+   "FACE_OUTSIDE;EYE_POSITION",
+   4
+  ],
+  [
+   "QUARANTINED",
+   "preflight",
+   "FACE_OUTSIDE;EYE_POSITION;OCCLUSION",
+   3
+  ],
+  [
+   "QUARANTINED",
+   "preflight",
+   "FACE_OUTSIDE;EYE_POSITION;CROPPED_SUBJEC",
+   3
+  ],
+  [
+   "QUARANTINED",
+   "fit",
+   "[[], [{\"width\": 1386, \"height\": 109, \"ov",
+   3
+  ],
+  [
+   "REVIEW",
+   "preflight",
+   "EYE_POSITION",
+   2
+  ],
+  [
+   "QUARANTINED",
+   "preflight",
+   "FACE_OUTSIDE;EYE_POSITION;FACE_OUTSIDE;E",
+   2
+  ],
+  [
+   "QUARANTINED",
+   "fit",
+   "[[], [{\"width\": 1197, \"height\": 109, \"ov",
+   2
+  ],
+  [
+   "BLOCK",
+   "fit",
+   "[[], [{\"width\": 1077, \"height\": 109, \"ov",
+   2
+  ],
+  [
+   "QUARANTINED",
+   "fit",
+   "[[], [{\"width\": 1084, \"height\": 137, \"ov",
+   1
+  ]
+ ],
+ "seconds_p50": 0.266,
+ "seconds_p95": 4.012,
+ "peak_mib_max": 318.09,
+ "peak_mib_p95": 314.88
+}

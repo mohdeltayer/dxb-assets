@@ -1,0 +1,41 @@
+ "jobs": 602,
+ "noto": {
+  "first_try_pass": 125,
+  "rate": 0.208,
+  "outcomes": {
+   "BLOCK SIZE": 415,
+   "PASS": 125,
+   "BLOCK MORE_THAN_TWO_LINES": 24,
+   "BLOCK ARABIC_FIRST": 23,
+   "BLOCK NO_ARABIC_FIRST_BREAK": 15
+  },
+  "sizes": {
+   "112": 41,
+   "108": 20,
+   "104": 21,
+   "100": 19,
+   "96": 24
+  }
+ },
+ "dubai": {
+  "first_try_pass": 307,
+  "rate": 0.51,
+  "outcomes": {
+   "PASS": 307,
+   "BLOCK SIZE": 233,
+   "BLOCK MORE_THAN_TWO_LINES": 24,
+   "BLOCK ARABIC_FIRST": 23,
+   "BLOCK NO_ARABIC_FIRST_BREAK": 15
+  },
+  "sizes": {
+   "112": 152,
+   "108": 28,
+   "104": 45,
+   "100": 46,
+   "96": 36
+  }
+ },
+ "noto_vs_dubai": {
+  "BLOCK/PASS": 182,
+  "PASS/PASS": 125,
+  "BLOCK/BLOCK": 295
