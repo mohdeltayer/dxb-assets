@@ -1,10 +1,33 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-16T15:25:16Z",
- "seq": 1844,
+ "generated_at": "2026-12-16T15:30:22Z",
+ "seq": 1845,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 46976,
+   "source": "Marvel Entertainment (YouTube)",
+   "source_kind": "youtube",
+   "title": "Epic Avengers and MCU Team-Ups! | Compilation",
+   "url": "https://www.youtube.com/watch?v=1-weD4HZ_UM",
+   "published": "2026-12-16T15:00Z",
+   "first_seen": "2026-12-16T15:30:15Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i2.ytimg.com/vi/1-weD4HZ_UM/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=1-weD4HZ_UM"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1845
+  }
+ ],
+ "recent": [
   {
    "id": 46971,
    "source": "Xbox (YouTube)",
@@ -25,9 +48,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1844
-  }
- ],
- "recent": [
+  },
   {
    "id": 46960,
    "source": "Nintendo of America (YouTube)",
@@ -875,7 +896,7 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-16T15:25:14Z",
+  "last_poll_at": "2026-12-16T15:30:15Z",
   "sources_enabled": 112,
   "sources_ok": 110,
   "sources_failing": 1,
