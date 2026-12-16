@@ -1508,15 +1508,34 @@
  "2026-12-16-ps-plus-extra-six-games-leaving-january-19-push-square": {
   "commission": "reel",
   "forms": {
+   "quick": {
+    "state": "published",
+    "via": "buffer"
+   },
    "reel": {
     "slot": "2026-12-16T08:30:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-16T08:30:00Z (was: building)",
-  "since": "2026-12-16T08:13:40Z",
+  "note": "reel live 2026-12-16T08:31:06Z (was: quick_out)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-16T08:14:03Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-16T08:42:52Z"
+   }
+  ],
+  "published_at": "2026-12-16T08:14:03Z",
+  "quick_at": "2026-12-16T08:14:03Z",
+  "reel_at": "2026-12-16T08:42:52Z",
+  "since": "2026-12-16T08:31:06Z",
   "slot": "2026-12-16T08:30:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-31-diablo-turns-30": {
   "note": "evergreen bank piece dated 31 Dec, qc pass, not yet used (was: built). Ready for 31 Dec only; official Diablo IV stills, qc pass",
