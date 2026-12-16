@@ -31,55 +31,55 @@
  "shots": [
   [
    "squadron-42-release-date-june-2027-squadron-42-the-oath-trailer.mp4",
-   "auto",
+   0.0,
    3.8,
    null
   ],
   [
    "squadron-42-release-date-june-2027-squadron-42-the-oath-trailer.mp4",
-   "auto",
+   0.0,
    2.53,
    null
   ],
   [
    "squadron-42-release-date-june-2027-squadron-42-the-oath-trailer.mp4",
-   "auto",
+   0.0,
    2.53,
    null
   ],
   [
    "squadron-42-release-date-june-2027-squadron-42-the-oath-trailer.mp4",
-   "auto",
+   0.0,
    2.2,
    null
   ],
   [
    "squadron-42-release-date-june-2027-squadron-42-the-oath-trailer.mp4",
-   "auto",
+   0.0,
    2.2,
    null
   ],
   [
    "squadron-42-release-date-june-2027-squadron-42-the-oath-trailer.mp4",
-   "auto",
+   0.0,
    2.53,
    null
   ],
   [
    "squadron-42-release-date-june-2027-squadron-42-the-oath-trailer.mp4",
-   "auto",
+   0.0,
    2.53,
    null
   ],
   [
    "squadron-42-release-date-june-2027-squadron-42-the-oath-trailer.mp4",
-   "auto",
+   0.0,
    2.39,
    null
   ],
   [
    "squadron-42-release-date-june-2027-squadron-42-the-oath-trailer.mp4",
-   "auto",
+   0.0,
    2.39,
    null
   ]
@@ -87,7 +87,7 @@
  "lines": [
   [
    1,
-   2,
+   3,
    [
     [
      "حدد استوديو كلاود إمبيريوم غيمز\nموعد صدور مغامرته الفضائية الفردية",
@@ -98,23 +98,11 @@
    ]
   ],
   [
-   3,
    4,
-   [
-    [
-     "في عالم Star Citizen\nعلى صفحة اللعبة في Steam.",
-     {
-      "size": 54
-     }
-    ]
-   ]
-  ],
-  [
-   5,
    6,
    [
     [
-     "وكانت اللعبة قد أُعلن عنها\nلأول مرة في 2012.",
+     "في عالم Star Citizen على صفحة\nاللعبة في Steam. وكانت اللعبة\nقد أُعلن عنها لأول مرة في 2012.",
      {
       "size": 54
      }
@@ -126,9 +114,9 @@
   [
    0,
    8,
-   "المصدر: كلاود إمبيريوم غيمز (Cloud Imperium Games)،\nولقطات من Cloud Imperium Games",
+   "المصدر: Cloud Imperium Games · اللقطات: Cloud Imperium Games",
    {
-    "size": 40,
+    "size": 30,
     "band": true
    }
   ]
@@ -194,8 +182,9 @@
  },
  "stations": {
   "text_fit": {
-   "result": "pass",
-   "at": "2026-12-16T19:19:37Z"
+   "result": "fixed",
+   "at": "2026-12-16T19:21:45Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it"
   },
   "assets": {
    "result": "pass",
@@ -227,6 +216,12 @@
    "result": "pass",
    "at": "2026-12-16T19:19:37Z",
    "station": "sound"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-16T19:21:45Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it",
+   "station": "text_fit"
   }
  ],
  "names_to_review": [
@@ -248,5 +243,16 @@
    "what": ""
   }
  ],
- "risk": "routine"
+ "risk": "routine",
+ "shots_auto": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ]
 }
