@@ -38,5 +38,31 @@
   "rpg"
  ],
  "big": false,
- "kind_news": "news"
+ "kind_news": "news",
+ "stations": {
+  "date": {
+   "result": "pass",
+   "at": "2026-12-16T17:25:16Z",
+   "what": "deadline 17 Dec 15:06Z (24 h from the first report, 21 h 40 min left)"
+  },
+  "duplicate": {
+   "result": "pass",
+   "at": "2026-12-16T17:25:16Z",
+   "what": "publer gate (build, server: repository logs and snapshot, 17 posts): 2026-12-16-gothic-1-remake-1-million-sold-thq-nordic: no scheduled or recent post of this story, game and topic"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "pass",
+   "at": "2026-12-16T17:25:16Z",
+   "what": "deadline 17 Dec 15:06Z (24 h from the first report, 21 h 40 min left)",
+   "station": "date"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-16T17:25:16Z",
+   "what": "publer gate (build, server: repository logs and snapshot, 17 posts): 2026-12-16-gothic-1-remake-1-million-sold-thq-nordic: no scheduled or recent post of this story, game and topic",
+   "station": "duplicate"
+  }
+ ]
 }
