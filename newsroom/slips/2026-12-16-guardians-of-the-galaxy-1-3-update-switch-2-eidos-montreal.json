@@ -1,19 +1,16 @@
 {
  "id": "2026-12-16-guardians-of-the-galaxy-1-3-update-switch-2-eidos-montreal",
- "state": "failed",
- "problems": [
-  "text: texts instagram: game names stay in Latin letters, as the publisher writes them: «Marvel's Guardians of the Galaxy», never in Arabic letters (names-ar rule; Burning Sword case, 19 Nov 2026)",
-  "text: texts threads: game names stay in Latin letters, as the publisher writes them: «Marvel's Guardians of the Galaxy», never in Arabic letters (names-ar rule; Burning Sword case, 19 Nov 2026)"
- ],
+ "state": "built",
+ "problems": [],
  "flags": [
   "grammar: stamped on the server by server-mechanical (0 edit(s)); model review not run: no ANTHROPIC_API_KEY on the server; the mechanical house pass only (Latin-first lines, digits, dashes, hashtags)",
-  "date station: pass: deadline 17 Dec 00:00Z (24 h from the first report, 6 h 29 min left)",
-  "name not in names-ar: «عن إعلان مارفل (Marvel)» (spoken); add it there as Proposed",
+  "date station: pass: deadline 17 Dec 00:00Z (24 h from the first report, 6 h 27 min left)",
   "publer gate (build, server: repository logs and snapshot, 17 posts): 2026-12-16-guardians-of-the-galaxy-1-3-update-switch-2-eidos-montreal: no scheduled or recent post of this story, game and topic",
-  "text fit: fixed: lines 1-5: re-broken at whole clauses; lines 1-5: a long clause re-broken at a phrase boundary; lines 1-5: reading time: two whole clauses share one line; lines 1-5: reading time: a line is still short of its shots; the render lengthens the",
-  "text fixed mechanically: spoken: names not in names-ar written in Latin: Marvel; line: names not in names-ar written in Latin: Marvel"
+  "text fit: fixed: lines 1-4: re-broken at whole clauses; lines 1-4: a long clause re-broken at a phrase boundary; lines 1-4: reading time: two whole clauses share one line; lines 1-4: reading time: a line is still short of its shots; the render lengthens the",
+  "warning: text: line 1: on screen 5.1 s of the 5.3 s it needs: add 0.1 s of related footage to its shots, shorten it, or move it",
+  "ledger: earlier stories on this game: 2026-12-06-marvels-iron-man-marvel-games-definitive-game, 2026-12-09-marvel-rivals-season-11-5-doomsday-dracula-dec-11-netease, 2026-12-10-marvels-spider-man-2-arabic-dub-steam, moonlight-peaks-ps5-launch-nov-17-20261115, ps5-qssr-update-spider-man-2-control-resonant-arc-raiders-20261114 (an update or a duplicate? the editor decides)"
  ],
- "at": "2026-12-16T17:30:42Z",
+ "at": "2026-12-16T17:32:45Z",
  "age_lane": "reel",
  "footage": {
   "name": "ESRB EN - Launch trailer 2",
@@ -25,14 +22,11 @@
   "duration": 120.07,
   "decode_clean": true
  },
- "names_to_review": [
-  "Marvel"
- ],
  "job": "jobs/live/guardians-of-the-galaxy-1-3-switch-2.json",
  "story": "newsroom/stories/2026-12-16-guardians-of-the-galaxy-1-3-update-switch-2-eidos-montreal.json",
  "lines": 4,
- "shots": 13,
- "run": "49859914418",
+ "shots": 11,
+ "run": "49860386243",
  "lane": "live",
- "build_secs": 44
+ "build_secs": 53
 }
