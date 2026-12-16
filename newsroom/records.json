@@ -1554,13 +1554,22 @@
   "forms": {
    "quick": {
     "slot": "2026-12-16T17:35:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-16T17:35:00Z",
-  "since": "2026-12-16T17:37:47Z",
+  "note": "quick live 2026-12-16T17:35:11Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-16T17:44:22Z"
+   }
+  ],
+  "published_at": "2026-12-16T17:44:22Z",
+  "quick_at": "2026-12-16T17:44:22Z",
+  "since": "2026-12-16T17:35:11Z",
   "slot": "2026-12-16T17:35:00Z",
-  "state": "scheduled"
+  "state": "quick_out"
  },
  "2026-12-16-pragmata-3-million-sold-capcom": {
   "commission": "reel",
