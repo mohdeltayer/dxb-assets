@@ -1488,3 +1488,12 @@ KOTOR v2 server renders recorded no cover rung and KOTOR's cover came out as key
 Fixed: the live job checks out ops. While the one cover pattern is on, every cover path fills the frame, past 2.15x
 the pick goes to the next picture, never a box or a band; a boxed or band cover is recorded (render-times "cover_whole")
 and final viewing fails it.
+
+## A story Mohammad names goes to the front (Mohammad, 16 Dec 2026, 13:00 Dubai)
+Case: he asked early on 16 Dec for the Warframe Switch 2 story (40 Hz mode and docked VRR, first reported by GoNintendo
+22:23 Dubai on 15 Dec); the 07:22 card listed it as Next and at 13:00 there was no quick post and no render (the copy
+edit had sent it back twice and the run stopped to ask about a third read). From now on a story he asks for by name
+goes to the front of the queue, ahead of everything else, and gets a story record (`storyrecords.py commission <id>
+reel`) the moment he asks. Its quick post is handed to Production 2, or sent by Production 1 when Production 2's next
+run is more than 20 minutes away; the Reel is built next and scheduled in Buffer. A send-back on such a story is fixed
+and read again in the same run, never parked. Unchanged: the stages, the risk check, the four hard stops.

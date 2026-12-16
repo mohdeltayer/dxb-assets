@@ -5063,3 +5063,12 @@ and final viewing fails it.
 ## Console and feature updates are filed; every unfiled item has a reason (16 Dec 2026)
 
 (Mohammad, 16 Dec 2026; case: Warframe on Switch 2 adding a 40 Hz mode and docked VRR, GoNintendo 22:23 Dubai on 15 Dec, listed under Not filed with no reason). 1. Performance and feature updates for a known game on a current console are stories, filed as minor: new frame-rate or display modes (40 Hz, 60 or 120 fps, VRR, HDR), resolution upgrades, native Switch 2, PS5 Pro or Xbox versions, cross-play or cross-save added, Arabic language added; the primary is the developer's patch notes or post when it can be found. 2. Every item under Not filed carries its own reason in three or four words ("already filed <date>", "no new fact", "not gaming", "opinion only", "spoilers", "list only"); an item with no reason is not allowed, and when the only reason would be "minor" it is filed as minor (production decides what is too small). 3. A console or platform update is never skipped only because it is small; when unsure, file it as minor. 4. Overnight, never more than 3 hours between digests while new items exist. 5. The Warframe item was filed in the next digest, dated from its first report (GoNintendo, 15 Dec 2026, 22:23 Dubai), with the developer's own notes as primary where reachable. Permanent.
+
+## A story Mohammad names goes to the front (Mohammad, 16 Dec 2026, 13:00 Dubai)
+Case: he asked early on 16 Dec for the Warframe Switch 2 story (40 Hz mode and docked VRR, first reported by GoNintendo
+22:23 Dubai on 15 Dec); the 07:22 card listed it as Next and at 13:00 there was no quick post and no render (the copy
+edit had sent it back twice and the run stopped to ask about a third read). From now on a story he asks for by name
+goes to the front of the queue, ahead of everything else, and gets a story record (`storyrecords.py commission <id>
+reel`) the moment he asks. Its quick post is handed to Production 2, or sent by Production 1 when Production 2's next
+run is more than 20 minutes away; the Reel is built next and scheduled in Buffer. A send-back on such a story is fixed
+and read again in the same run, never parked. Unchanged: the stages, the risk check, the four hard stops.
