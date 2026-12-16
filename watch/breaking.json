@@ -1,10 +1,11 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-16T01:10:19Z",
- "seq": 1822,
+ "generated_at": "2026-12-16T01:52:06Z",
+ "seq": 1823,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [
+ "items": [],
+ "recent": [
   {
    "id": 46004,
    "source": "Nintendo Japan",
@@ -16,9 +17,7 @@
    "media": [],
    "breaking_source": true,
    "breaking_seq": 1822
-  }
- ],
- "recent": [
+  },
   {
    "id": 45973,
    "source": "Nintendo of America (YouTube)",
@@ -1611,34 +1610,13 @@
    "media": [],
    "breaking_source": true,
    "breaking_seq": 1740
-  },
-  {
-   "id": 44465,
-   "source": "Nintendo of America (YouTube)",
-   "source_kind": "youtube",
-   "title": "Super NES – Nintendo Classics – December 2026 Game Updates",
-   "url": "https://www.youtube.com/watch?v=zGwI1e2INY8",
-   "published": "2026-12-15T01:00Z",
-   "first_seen": "2026-12-15T01:15:04Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i3.ytimg.com/vi/zGwI1e2INY8/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=zGwI1e2INY8"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1737
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-16T01:10:15Z",
+  "last_poll_at": "2026-12-16T01:50:14Z",
   "sources_enabled": 112,
-  "sources_ok": 112,
+  "sources_ok": 111,
   "sources_failing": 0,
   "failed": []
  }
