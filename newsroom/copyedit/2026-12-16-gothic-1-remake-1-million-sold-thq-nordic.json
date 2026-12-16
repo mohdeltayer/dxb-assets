@@ -1,6 +1,6 @@
 {
  "story": "2026-12-16-gothic-1-remake-1-million-sold-thq-nordic",
- "state": "approved",
+ "state": "sent_back",
  "rounds": [
   {
    "at": "2026-12-16T17:19:33Z",
@@ -10,14 +10,30 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-16T17:36:58Z",
+   "by": "sonnet-abf3dc1e",
+   "hash_read": "5640bdac9f394f879a1fefccb018ae2f3890ead4a21f1993204d9d44666f98c9",
+   "claims": 4,
+   "mechanical_fixed": [
+    {
+     "field": "headline",
+     "from": "مبيعات Gothic 1 Remake\nتتجاوز مليون نسخة",
+     "to": "تجاوزت مبيعات Gothic 1 Remake\nمليون نسخة"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "glossary",
+     "field": "opener_hook",
+     "text": "مبيعات Gothic 1 Remake\nتتجاوز مليون نسخة",
+     "why": "Same as the headline: noun first and present tense for something that has happened. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "تجاوزت مبيعات Gothic 1 Remake\nمليون نسخة"
+    }
+   ],
+   "result": "sent_back"
   }
  ],
- "approval": {
-  "id": "ce-597a93af0c16",
-  "hash": "597a93af0c16fb5e1870222ebb5f21c308bafb5fb3eb692511ae81f87afe4971",
-  "at": "2026-12-16T17:19:33Z",
-  "by": "sonnet-a620c526",
-  "round": 1
- },
  "event": "other"
 }
