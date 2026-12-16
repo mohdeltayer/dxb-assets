@@ -47,18 +47,18 @@
  "slip": {
   "tier": 3,
   "expires": "2026-12-17T18:00Z",
-  "built_at": "2026-12-16T17:33:26Z"
+  "built_at": "2026-12-16T17:35:01Z"
  },
  "stations": {
   "text_fit": {
    "result": "fixed",
-   "at": "2026-12-16T17:33:26Z",
+   "at": "2026-12-16T17:35:01Z",
    "what": "lines 1-4: re-broken at whole clauses; lines 1-4: a long clause re-broken at a phrase boundary; lines 1-4: reading time: two whole clauses share one line; lines 1-4: reading time: a line is still short of its shots; the render lengthens the"
   },
   "date": {
    "result": "pass",
-   "at": "2026-12-16T17:32:45Z",
-   "what": "deadline 17 Dec 00:00Z (24 h from the first report, 6 h 27 min left)"
+   "at": "2026-12-16T17:34:36Z",
+   "what": "deadline 17 Dec 00:00Z (24 h from the first report, 6 h 25 min left)"
   }
  },
  "stations_log": [
@@ -73,11 +73,23 @@
    "at": "2026-12-16T17:32:45Z",
    "what": "deadline 17 Dec 00:00Z (24 h from the first report, 6 h 27 min left)",
    "station": "date"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-16T17:35:01Z",
+   "what": "lines 1-4: re-broken at whole clauses; lines 1-4: a long clause re-broken at a phrase boundary; lines 1-4: reading time: two whole clauses share one line; lines 1-4: reading time: a line is still short of its shots; the render lengthens the",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-16T17:34:36Z",
+   "what": "deadline 17 Dec 00:00Z (24 h from the first report, 6 h 25 min left)",
+   "station": "date"
   }
  ],
  "deadline": "2026-12-17T00:00:00Z",
  "ledger_find": {
-  "at": "2026-12-16T17:33:26Z",
+  "at": "2026-12-16T17:35:02Z",
   "words": [
    "marvel",
    "s"
