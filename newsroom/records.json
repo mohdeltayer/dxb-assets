@@ -1559,7 +1559,8 @@
   "forms": {
    "quick": {
     "slot": "2026-12-16T19:35:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "reel": {
     "slot": "2026-12-16T18:45:00Z",
@@ -1573,9 +1574,14 @@
     "kind": "reel",
     "published_at": "2026-12-16T18:46:08Z",
     "via": "buffer"
+   },
+   {
+    "kind": "quick",
+    "published_at": "2026-12-16T19:42:45Z"
    }
   ],
   "published_at": "2026-12-16T18:46:08Z",
+  "quick_at": "2026-12-16T19:42:45Z",
   "reel_at": "2026-12-16T18:46:08Z",
   "since": "2026-12-16T18:46:08Z",
   "slot": "2026-12-16T18:45:00Z",
@@ -1613,21 +1619,27 @@
    },
    "reel": {
     "slot": "2026-12-16T19:15:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-16T19:15:00Z (was: quick_out)",
+  "note": "reel live 2026-12-16T19:16:06Z (was: scheduled)",
   "published": [
    {
     "kind": "quick",
     "published_at": "2026-12-16T17:44:22Z"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-16T19:42:45Z"
    }
   ],
   "published_at": "2026-12-16T17:44:22Z",
   "quick_at": "2026-12-16T17:44:22Z",
-  "since": "2026-12-16T18:34:04Z",
+  "reel_at": "2026-12-16T19:42:45Z",
+  "since": "2026-12-16T19:16:06Z",
   "slot": "2026-12-16T19:15:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-16-pragmata-3-million-sold-capcom": {
   "commission": "reel",
