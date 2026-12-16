@@ -108,7 +108,7 @@
    }
   ]
  },
- "job": null,
+ "job": "jobs/live/guardians-of-the-galaxy-1-3-switch-2.json",
  "done": {
   "date": {
    "result": "pass",
@@ -121,14 +121,33 @@
    "note": "publer gate (build, server: repository logs and snapshot, 17 posts): 2026-12-16-guardians-of-the-galaxy-1-3-update-switch-2-eidos-montreal: no scheduled or recent post of this story, game and topic",
    "at": "2026-12-16T17:33:55Z",
    "secs": 0.53
-  }
- },
- "inflight": {
+  },
   "template": {
-   "token": "2026-12-16T17:34:17Z",
-   "since": "2026-12-16T17:34:17Z"
+   "result": "pass",
+   "note": "story file and job built (slip.yml, 40 s)",
+   "at": "2026-12-16T17:36:02Z",
+   "secs": 105.4
+  },
+  "text_fit": {
+   "result": "pass",
+   "note": "cover hook: no form fits two lines by the estimate; the cover's own font check decides",
+   "at": "2026-12-16T17:36:02Z",
+   "secs": 0.04
+  },
+  "assets": {
+   "result": "pass",
+   "note": "",
+   "at": "2026-12-16T17:36:02Z",
+   "secs": 0.12
+  },
+  "sound": {
+   "result": "pass",
+   "note": "",
+   "at": "2026-12-16T17:36:02Z",
+   "secs": 0.01
   }
  },
+ "inflight": {},
  "work": {},
  "stopped": null,
  "finished_at": null,

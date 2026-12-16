@@ -233,9 +233,17 @@
  },
  "stations": {
   "text_fit": {
-   "result": "fixed",
-   "at": "2026-12-16T17:35:01Z",
-   "what": "lines 1-4: re-broken at whole clauses; lines 1-4: a long clause re-broken at a phrase boundary; lines 1-4: reading time: two whole clauses share one line; lines 1-4: reading time: a line is still short of its shots; the render lengthens the"
+   "result": "pass",
+   "at": "2026-12-16T17:36:02Z",
+   "what": "cover hook: no form fits two lines by the estimate; the cover's own font check decides"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-16T17:36:02Z"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-16T17:36:02Z"
   }
  },
  "stations_log": [
@@ -244,6 +252,38 @@
    "at": "2026-12-16T17:35:01Z",
    "what": "lines 1-4: re-broken at whole clauses; lines 1-4: a long clause re-broken at a phrase boundary; lines 1-4: reading time: two whole clauses share one line; lines 1-4: reading time: a line is still short of its shots; the render lengthens the",
    "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-16T17:36:02Z",
+   "station": "assets"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-16T17:36:02Z",
+   "what": "cover hook: no form fits two lines by the estimate; the cover's own font check decides",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-16T17:36:02Z",
+   "station": "sound"
+  }
+ ],
+ "max_zoom": 2.0,
+ "line": {
+  "hash": "a75df6917df5875a",
+  "done": [
+   "assets",
+   "sound",
+   "text_fit"
+  ],
+  "at": "2026-12-16T17:36:02Z"
+ },
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
   }
  ]
 }
