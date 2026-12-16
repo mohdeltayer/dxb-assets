@@ -1373,9 +1373,13 @@
    "quick": {
     "state": "published",
     "via": "buffer"
+   },
+   "reel": {
+    "slot": "2026-12-16T04:20:00Z",
+    "state": "scheduled"
    }
   },
-  "note": "quick live 2026-12-15T20:16:00Z; Reel owed",
+  "note": "reel scheduled for 2026-12-16T04:20:00Z (was: quick_out)",
   "published": [
    {
     "kind": "quick",
@@ -1385,8 +1389,9 @@
   ],
   "published_at": "2026-12-15T20:16:00Z",
   "quick_at": "2026-12-15T20:16:00Z",
-  "since": "2026-12-15T20:16:00Z",
-  "state": "quick_out"
+  "since": "2026-12-16T04:01:01Z",
+  "slot": "2026-12-16T04:20:00Z",
+  "state": "scheduled"
  },
  "2026-12-15-tga-2026-record-5-77-million-peak-viewers-streams-charts": {
   "commission": "reel",
