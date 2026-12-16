@@ -1,6 +1,6 @@
 {
  "name": "vampire-survivors-terraria-final-update-poncle-steam",
- "out": "cards/2026-12/vampire-survivors-terraria-final-update-poncle-steam-reel-v2.mp4",
+ "out": "cards/2026-12/vampire-survivors-terraria-final-update-poncle-steam-reel-v3.mp4",
  "verdict": "pass",
  "warnings": [
   {
@@ -8,40 +8,28 @@
    "detail": "no ledger search recorded: python3 newsroom/ledger.py find <words> --record 2026-12-15-vampire-survivors-terraria-final-update-poncle-steam"
   },
   {
-   "stage": "assets station",
-   "detail": "first shot and cover on 3 official image(s) from the primary page https://store.steampowered.com/news/app/1794680"
-  },
-  {
    "stage": "shot scan",
    "detail": "footage scan stopped at its cap (180 s); shots as written, automatic slots from the footage library or evenly spaced"
   },
   {
    "stage": "frames",
-   "detail": "shot 2: vampire-survivors-terraria-final-update-poncle-steam-vampire-survivors-final-update.mp4 at 19.34 s: source text: aul NEIGHBOURHOOD [text]; no clean moment among 2 candidates, kept"
+   "detail": "shot 1: vampire-survivors-terraria-final-update-poncle-steam-vampire-survivors-final-update.mp4 at 4.7 s: soft or blurred (3.0); no clean moment among 4 candidates, kept"
   },
   {
    "stage": "frames",
-   "detail": "shot 3: vampire-survivors-terraria-final-update-poncle-steam-vampire-survivors-final-update.mp4 at 14.0 s: source text: VAMPIRE SURVIVORS VAMPIRE SURVIVORS; no clean moment among 2 candidates, kept"
+   "detail": "shot 2: vampire-survivors-terraria-final-update-poncle-steam-vampire-survivors-final-update.mp4 at 36.4 s: no clear subject (100% empty); soft or blurred (2.2); too dark; washed out; no clean moment among 4 candidates, kept"
   },
   {
    "stage": "frames",
-   "detail": "shot 4: vampire-survivors-terraria-final-update-poncle-steam-vampire-survivors-final-update.mp4 at 26.0 s: source text: CTERRARIA [text]; source text: [text]; no clean moment among 2 candidates, kept"
+   "detail": "shot 4: vampire-survivors-terraria-final-update-poncle-steam-vampire-survivors-final-update.mp4 at 43.9 s: soft or blurred (1.5); no clean moment among 4 candidates, kept"
   },
   {
    "stage": "frames",
-   "detail": "shot 5: vampire-survivors-terraria-final-update-poncle-steam-vampire-survivors-final-update.mp4 at 36.0 s: too dark; no clean moment among 2 candidates, kept"
+   "detail": "shot 5: vampire-survivors-terraria-final-update-poncle-steam-vampire-survivors-final-update.mp4 at 9.9 s: black; no clear subject (84% empty); soft or blurred (3.3); no clean moment among 4 candidates, kept"
   },
   {
-   "stage": "frames",
-   "detail": "shot 6: vampire-survivors-terraria-final-update-poncle-steam-vampire-survivors-final-update.mp4 at 30.25 s: source text: [text]; no clean moment among 2 candidates, kept"
-  },
-  {
-   "stage": "frames",
-   "detail": "shot 9: vampire-survivors-terraria-final-update-poncle-steam-vampire-survivors-final-update.mp4 at 10.65 s: too dark; no clean moment among 2 candidates, kept"
-  },
-  {
-   "stage": "frames",
-   "detail": "shot 11: vampire-survivors-terraria-final-update-poncle-steam-vampire-survivors-final-update.mp4 at 56.48 s: source text: Final Now poncle ight; source text: Now TEAM poncle All; source text: TEAM poncle rights reserved; no clean moment among 0 candidates, kept"
+   "stage": "pace",
+   "detail": "pace: nothing changes for 4.7 s at 3.6, 4.7 s at 15.4, 4.4 s at 20.3 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
   },
   {
    "stage": "credit",
@@ -53,104 +41,63 @@
   },
   {
    "stage": "smear",
-   "detail": "ValueError: /home/runner/actions-runner/_work/dxb-assets/dxb-assets/cards/2026-12/vampire-survivors-terraria-final-update-poncle-steam-reel-v2.mp4: blocky smear at 15.93 to 16.27 s (peak 16.0); look at the frames, then re-fetch the source or pass block_ok=[[t0, t1, reason]]"
+   "detail": "ValueError: /home/runner/actions-runner/_work/dxb-assets/dxb-assets/cards/2026-12/vampire-survivors-terraria-final-update-poncle-steam-reel-v3.mp4: blocky smear at 10.50 to 10.83 s (peak 16.1), 15.17 to 15.60 s (peak 26.0); look at the frames, then re-fetch the source or pass block_ok=[[t0, t1, reason]]"
   }
  ],
  "ladder": [
   {
    "kind": "picture",
-   "slot": 2,
-   "step": "a",
-   "why": "vampire-survivors-terraria-final-update-poncle-steam-vampire-survivors-final-update.mp4 at 19.34 s: moved off a repeated moment (respread)"
-  },
-  {
-   "kind": "picture",
-   "slot": 6,
-   "step": "a",
-   "why": "vampire-survivors-terraria-final-update-poncle-steam-vampire-survivors-final-update.mp4 at 30.25 s: moved off a repeated moment (respread)"
-  },
-  {
-   "kind": "picture",
-   "slot": 9,
-   "step": "a",
-   "why": "vampire-survivors-terraria-final-update-poncle-steam-vampire-survivors-final-update.mp4 at 10.65 s: moved off a repeated moment (respread)"
-  },
-  {
-   "kind": "picture",
-   "slot": 11,
-   "step": "a",
-   "why": "vampire-survivors-terraria-final-update-poncle-steam-vampire-survivors-final-update.mp4 at 56.48 s: moved off a repeated moment (respread)"
+   "slot": 1,
+   "step": "frames",
+   "why": "kept: soft or blurred (3.0)"
   },
   {
    "kind": "picture",
    "slot": 2,
    "step": "frames",
-   "why": "kept: source text: aul NEIGHBOURHOOD [text]"
-  },
-  {
-   "kind": "picture",
-   "slot": 3,
-   "step": "frames",
-   "why": "kept: source text: VAMPIRE SURVIVORS VAMPIRE SURVIVORS"
+   "why": "kept: no clear subject (100% empty); soft or blurred (2.2); too dark; washed out"
   },
   {
    "kind": "picture",
    "slot": 4,
    "step": "frames",
-   "why": "kept: source text: CTERRARIA [text]; source text: [text]"
+   "why": "kept: soft or blurred (1.5)"
   },
   {
    "kind": "picture",
    "slot": 5,
    "step": "frames",
-   "why": "kept: too dark"
+   "why": "kept: black; no clear subject (84% empty); soft or blurred (3.3)"
   },
   {
    "kind": "picture",
-   "slot": 6,
-   "step": "frames",
-   "why": "kept: source text: [text]"
-  },
-  {
-   "kind": "picture",
-   "slot": 9,
-   "step": "frames",
-   "why": "kept: too dark"
-  },
-  {
-   "kind": "picture",
-   "slot": 11,
-   "step": "frames",
-   "why": "kept: source text: Final Now poncle ight; source text: Now TEAM poncle All; source text: TEAM poncle rights reserved"
-  },
-  {
-   "kind": "picture",
-   "slot": 10,
+   "slot": 7,
    "step": "a",
-   "why": "blocked (end slate): moved to vampire-survivors-terraria-final-update-poncle-steam-vampire-survivors-final-update.mp4 at 2.37 s (evenly spaced)"
-  },
-  {
-   "kind": "picture",
-   "slot": 11,
-   "step": "c",
-   "why": "blocked (end slate): the official still vampire-survivors-terraria-final-update-poncle-steam-primary-0.png with slow motion"
+   "why": "blocked (end slate): moved to vampire-survivors-terraria-final-update-poncle-steam-vampire-survivors-final-update.mp4 at 29.32 s (evenly spaced)"
   },
   {
    "kind": "text",
-   "slot": "reel",
+   "slot": "line 1",
    "step": "a",
-   "why": "soft shade under line group(s) [3]: bright footage behind them"
+   "why": "4.4 s of 4.6 s: shot 1 lengthened by 0.29 s"
   }
  ],
- "job_to_pass_min": 13.1,
- "at": "2026-12-16T04:48:25Z",
+ "job_to_pass_min": 12.7,
+ "at": "2026-12-16T05:05:18Z",
  "findings": [],
  "notes": [
-  "length 32.4 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
-  "render_job: audio split: applied; music_pct 61.0; leak_pct 0.2; cache {'hit': 0, 'miss': 2}; separate_secs 8.8; secs 15.5",
-  "render_job: lifeless: {\"score\": 25.1, \"still_share\": 0.252, \"longest_still\": 3.3, \"cuts_per_10s\": 5.11, \"held_under_text\": 0.0, \"secs\": 33.3, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+  "first frame: shot 0 vampire-survivors-terraria-final-update-poncle-steam-vampire-survivors-final-update.mp4 starts at 1.1 s, the video at 2.42 s; its first 1.32 s are lost",
+  "length 29.2 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "pace: nothing changes for 4.7 s at 3.6, 4.7 s at 15.4, 4.4 s at 20.3 (change every 4 s)",
+  "render_job: audio split: applied; music_pct 47.5; leak_pct 0.9; cache {'hit': 0, 'miss': 2}; separate_secs 9.8; secs 17.1",
+  "render_job: lifeless: {\"score\": 11.8, \"still_share\": 0.179, \"longest_still\": 0.9, \"cuts_per_10s\": 8.97, \"held_under_text\": 0.0, \"secs\": 30.1, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
  ],
  "autofixed": [
+  {
+   "where": "text fit",
+   "rule": "text_fit",
+   "what": "fixed: lines 1-6: reading time: two whole clauses share one line; lines 1-6: reading time: a line is still short of its shots; the render lengthens the shot under it; cover hook: no form fits two lines by the estimate; the cover's own font check d"
+  },
   {
    "where": "credit 1",
    "rule": "credit_width",
@@ -165,11 +112,11 @@
    }
   }
  ],
- "job_sha": "e11e15aa4da4a27a740468fce1a1e573d6674298",
- "dispatches": 3,
+ "job_sha": "2901a27ea540b44c43d329760e4e6c59ec18129a",
+ "dispatches": 4,
  "source_summary": {
   "min_height": 1080,
-  "max_zoom": 9.06,
+  "max_zoom": 0.56,
   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
   "max_fill_zoom": 1.78,
   "lowbit_shots": 0
@@ -186,21 +133,20 @@
  "shot_read": null,
  "stations": {
   "assets": {
-   "result": "fixed",
-   "what": "first shot and cover on 3 official image(s) from the primary page https://store.steampowered.com/news/app/1794680"
+   "result": "pass",
+   "what": ""
   }
  },
  "job_path": "jobs/done/vampire-survivors-terraria-final-update-poncle-steam.json",
  "stage_minutes": {
   "queue": 0.03,
-  "setup": 0.22,
-  "fetch": 0.17,
-  "shots": 3.11,
-  "checks": 1.52,
-  "render": 6.23,
-  "after": 1.06,
-  "upload": 0.1,
-  "job": 12.1
+  "setup": 0.2,
+  "fetch": 0.13,
+  "shots": 3.1,
+  "checks": 1.48,
+  "render": 5.93,
+  "after": 0.86,
+  "job": 11.5
  },
  "job_after_autofix": {
   "name": "vampire-survivors-terraria-final-update-poncle-steam",
@@ -212,7 +158,7 @@
   "skin_why": "genre roguelike: its kit is not built yet (skins.KITS scifi, fantasy)",
   "built_by": "server-slip",
   "render_lane": "server",
-  "out": "cards/2026-12/vampire-survivors-terraria-final-update-poncle-steam-reel-v2.mp4",
+  "out": "cards/2026-12/vampire-survivors-terraria-final-update-poncle-steam-reel-v3.mp4",
   "split_fallback": "ladder",
   "footage": [
    {
@@ -221,87 +167,65 @@
     "trailer": "Vampire Survivors: Final Update",
     "start": 0,
     "seconds": 120,
-    "trailer_id": "5241360"
+    "trailer_id": "5241360",
+    "shows": "Vampire Survivors Final Update, the Terraria collaboration",
+    "subject": true
    }
   ],
   "shots": [
    [
     "vampire-survivors-terraria-final-update-poncle-steam-vampire-survivors-final-update.mp4",
-    2.0,
+    1.1,
+    3.5,
+    null
+   ],
+   [
+    "vampire-survivors-terraria-final-update-poncle-steam-vampire-survivors-final-update.mp4",
+    4.7,
+    5.1,
+    null
+   ],
+   [
+    "vampire-survivors-terraria-final-update-poncle-steam-vampire-survivors-final-update.mp4",
+    36.4,
+    2.9,
+    null
+   ],
+   [
+    "vampire-survivors-terraria-final-update-poncle-steam-vampire-survivors-final-update.mp4",
+    39.4,
+    4.4,
+    null
+   ],
+   [
+    "vampire-survivors-terraria-final-update-poncle-steam-vampire-survivors-final-update.mp4",
+    43.9,
+    5.3,
+    null
+   ],
+   [
+    "vampire-survivors-terraria-final-update-poncle-steam-vampire-survivors-final-update.mp4",
+    9.9,
     3.6,
     null
    ],
    [
     "vampire-survivors-terraria-final-update-poncle-steam-vampire-survivors-final-update.mp4",
-    6.0,
-    3.0,
+    13.6,
+    2.2,
     null
    ],
    [
     "vampire-survivors-terraria-final-update-poncle-steam-vampire-survivors-final-update.mp4",
-    8.0,
-    3.0,
-    null
-   ],
-   [
-    "vampire-survivors-terraria-final-update-poncle-steam-vampire-survivors-final-update.mp4",
-    14.0,
-    3.0,
-    null
-   ],
-   [
-    "vampire-survivors-terraria-final-update-poncle-steam-vampire-survivors-final-update.mp4",
-    26.0,
-    2.6,
-    null
-   ],
-   [
-    "vampire-survivors-terraria-final-update-poncle-steam-vampire-survivors-final-update.mp4",
-    36.0,
-    2.6,
-    null
-   ],
-   [
-    "vampire-survivors-terraria-final-update-poncle-steam-vampire-survivors-final-update.mp4",
-    38.0,
-    2.9,
-    null
-   ],
-   [
-    "vampire-survivors-terraria-final-update-poncle-steam-vampire-survivors-final-update.mp4",
-    40.0,
-    2.9,
-    null
-   ],
-   [
-    "vampire-survivors-terraria-final-update-poncle-steam-vampire-survivors-final-update.mp4",
-    44.0,
-    2.9,
-    null
-   ],
-   [
-    "vampire-survivors-terraria-final-update-poncle-steam-vampire-survivors-final-update.mp4",
-    46.0,
-    2.9,
-    null
-   ],
-   [
-    "vampire-survivors-terraria-final-update-poncle-steam-vampire-survivors-final-update.mp4",
-    48.0,
-    2.8,
-    null
-   ],
-   [
-    "vampire-survivors-terraria-final-update-poncle-steam-vampire-survivors-final-update.mp4",
-    50.0,
-    2.8,
+    49.3,
+    2.7,
     null
    ]
   ],
   "lines": [
    [
     1,
-    2,
+    1,
     [
      [
       "أعلن استوديو poncle عن توسعة\nجديدة للعبة Vampire Survivors",
@@ -312,11 +236,11 @@
     ]
    ],
    [
-    3,
+    2,
     3,
     [
      [
-      "باسم Final Update.",
+      "باسم Final Update. وهي تعاون\nمع لعبة Terraria، وستصدر في فبراير 2027",
       {
        "size": 48
       }
@@ -325,19 +249,7 @@
    ],
    [
     4,
-    5,
-    [
-     [
-      "وهي تعاون مع لعبة Terraria،\nوستصدر في فبراير 2027",
-      {
-       "size": 48
-      }
-     ]
-    ]
-   ],
-   [
-    6,
-    7,
+    4,
     [
      [
       "بسعر منخفض كالعادة، مع أسلحة\nودروع للشخصيات مستوحاة منها.",
@@ -348,23 +260,11 @@
     ]
    ],
    [
-    8,
-    9,
+    5,
+    7,
     [
      [
-      "وبمناسبة مرور خمس سنوات\nعلى اللعبة،",
-      {
-       "size": 48
-      }
-     ]
-    ]
-   ],
-   [
-    10,
-    11,
-    [
-     [
-      "حصلت نسخة الحاسب على دعم رسمي\nللمودات عبر Steam Workshop.",
+      "وبمناسبة مرور خمس سنوات على اللعبة،\nحصلت نسخة الحاسب على دعم رسمي\nللمودات عبر Steam Workshop.",
       {
        "size": 48
       }
@@ -446,13 +346,13 @@
   ],
   "text_fit": {
    "fitted": true,
-   "result": "pass"
+   "result": "fixed"
   },
   "stations": {
    "text_fit": {
-    "result": "pass",
-    "at": "2026-12-16T04:36:04Z",
-    "what": "cover hook: no form fits two lines by the estimate; the cover's own font check decides"
+    "result": "fixed",
+    "at": "2026-12-16T04:53:32Z",
+    "what": "lines 1-6: reading time: two whole clauses share one line; lines 1-6: reading time: a line is still short of its shots; the render lengthens the shot under it; cover hook: no form fits two lines by the estimate; the cover's own font check d"
    }
   },
   "stations_log": [
@@ -463,9 +363,9 @@
     "station": "text_fit"
    },
    {
-    "result": "pass",
-    "at": "2026-12-16T04:36:04Z",
-    "what": "cover hook: no form fits two lines by the estimate; the cover's own font check decides",
+    "result": "fixed",
+    "at": "2026-12-16T04:53:32Z",
+    "what": "lines 1-6: reading time: two whole clauses share one line; lines 1-6: reading time: a line is still short of its shots; the render lengthens the shot under it; cover hook: no form fits two lines by the estimate; the cover's own font check d",
     "station": "text_fit"
    }
   ],
@@ -473,68 +373,48 @@
   "frame_ok": [
    [
     "vampire-survivors-terraria-final-update-poncle-steam-vampire-survivors-final-update.mp4",
-    2.0,
-    "checked by eye on a 2 s contact sheet of the DLC trailer: clean animated or gameplay frame, no text card"
+    1.1,
+    "checked by eye on a 2 s contact sheet of the DLC trailer: animated frame, outside the text cards (16 to 36 s) and the end slate"
    ],
    [
     "vampire-survivors-terraria-final-update-poncle-steam-vampire-survivors-final-update.mp4",
-    6.0,
-    "checked by eye on a 2 s contact sheet of the DLC trailer: clean animated or gameplay frame, no text card"
+    4.7,
+    "checked by eye on a 2 s contact sheet of the DLC trailer: animated frame, outside the text cards (16 to 36 s) and the end slate"
    ],
    [
     "vampire-survivors-terraria-final-update-poncle-steam-vampire-survivors-final-update.mp4",
-    8.0,
-    "checked by eye on a 2 s contact sheet of the DLC trailer: clean animated or gameplay frame, no text card"
+    36.4,
+    "checked by eye on a 2 s contact sheet of the DLC trailer: animated frame, outside the text cards (16 to 36 s) and the end slate"
    ],
    [
     "vampire-survivors-terraria-final-update-poncle-steam-vampire-survivors-final-update.mp4",
-    14.0,
-    "checked by eye on a 2 s contact sheet of the DLC trailer: clean animated or gameplay frame, no text card"
+    39.4,
+    "checked by eye on a 2 s contact sheet of the DLC trailer: animated frame, outside the text cards (16 to 36 s) and the end slate"
    ],
    [
     "vampire-survivors-terraria-final-update-poncle-steam-vampire-survivors-final-update.mp4",
-    26.0,
-    "checked by eye on a 2 s contact sheet of the DLC trailer: clean animated or gameplay frame, no text card"
+    43.9,
+    "checked by eye on a 2 s contact sheet of the DLC trailer: animated frame, outside the text cards (16 to 36 s) and the end slate"
    ],
    [
     "vampire-survivors-terraria-final-update-poncle-steam-vampire-survivors-final-update.mp4",
-    36.0,
-    "checked by eye on a 2 s contact sheet of the DLC trailer: clean animated or gameplay frame, no text card"
+    9.9,
+    "checked by eye on a 2 s contact sheet of the DLC trailer: animated frame, outside the text cards (16 to 36 s) and the end slate"
    ],
    [
     "vampire-survivors-terraria-final-update-poncle-steam-vampire-survivors-final-update.mp4",
-    38.0,
-    "checked by eye on a 2 s contact sheet of the DLC trailer: clean animated or gameplay frame, no text card"
+    13.6,
+    "checked by eye on a 2 s contact sheet of the DLC trailer: animated frame, outside the text cards (16 to 36 s) and the end slate"
    ],
    [
     "vampire-survivors-terraria-final-update-poncle-steam-vampire-survivors-final-update.mp4",
-    40.0,
-    "checked by eye on a 2 s contact sheet of the DLC trailer: clean animated or gameplay frame, no text card"
-   ],
-   [
-    "vampire-survivors-terraria-final-update-poncle-steam-vampire-survivors-final-update.mp4",
-    44.0,
-    "checked by eye on a 2 s contact sheet of the DLC trailer: clean animated or gameplay frame, no text card"
-   ],
-   [
-    "vampire-survivors-terraria-final-update-poncle-steam-vampire-survivors-final-update.mp4",
-    46.0,
-    "checked by eye on a 2 s contact sheet of the DLC trailer: clean animated or gameplay frame, no text card"
-   ],
-   [
-    "vampire-survivors-terraria-final-update-poncle-steam-vampire-survivors-final-update.mp4",
-    48.0,
-    "checked by eye on a 2 s contact sheet of the DLC trailer: clean animated or gameplay frame, no text card"
-   ],
-   [
-    "vampire-survivors-terraria-final-update-poncle-steam-vampire-survivors-final-update.mp4",
-    50.0,
-    "checked by eye on a 2 s contact sheet of the DLC trailer: clean animated or gameplay frame, no text card"
+    49.3,
+    "checked by eye on a 2 s contact sheet of the DLC trailer: animated frame, outside the text cards (16 to 36 s) and the end slate"
    ]
   ],
   "rerender": {
-   "reason": "v1: the render added Terraria's own Steam trailer (game_footage) and moved shots onto its logo slate, dark frames and English promo cards",
-   "note": "v2: game_footage false, the same eye-checked shots of the DLC trailer locked with frame_ok; texts unchanged"
+   "reason": "v2 final viewing sent back: a placeholder image from the Steam news page (three grey bars) opened and closed the body, and two shots landed on the trailer's English text cards",
+   "note": "v3: footage item marked as showing the Terraria collaboration (the assets station no longer reaches for page images), game_footage false, 9 eye-checked shots outside the text cards and end slate; texts unchanged"
   }
  }
 }
