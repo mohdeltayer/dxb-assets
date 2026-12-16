@@ -153,13 +153,26 @@
    "note": "",
    "at": "2026-12-16T04:04:03Z",
    "secs": 0.01
+  },
+  "build": {
+   "result": "pass",
+   "note": "rendered outside the line (session build); reel live 04:45Z via buffer",
+   "at": "2026-12-16T04:20:00Z",
+   "secs": 0
+  },
+  "schedule": {
+   "result": "pass",
+   "note": "scheduled in Buffer for 04:20Z, published 04:45:50Z (records.json)",
+   "at": "2026-12-16T04:22:58Z",
+   "secs": 0
   }
  },
  "inflight": {},
  "work": {},
  "stopped": null,
- "finished_at": null,
+ "finished_at": "2026-12-16T15:50:00Z",
  "big": false,
  "first_report_at": "2026-12-15T16:14:00Z",
- "deadline": "2026-12-17T04:01:36Z"
+ "deadline": "2026-12-17T04:01:36Z",
+ "outcome": "published"
 }
