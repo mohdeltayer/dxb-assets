@@ -1,0 +1,38 @@
+{
+ "story": "2026-12-16-guardians-of-the-galaxy-1-3-update-switch-2-eidos-montreal",
+ "state": "sent_back",
+ "rounds": [
+  {
+   "at": "2026-12-16T18:33:14Z",
+   "by": "sonnet-fresh",
+   "file": "cards/2026-12/guardians-of-the-galaxy-1-3-switch-2-reel-v1.mp4",
+   "sha": "0218850a1e6cb62c5edc46851072afc0d0547ab7ac94626038f44978943adf1a",
+   "cap_hash": "e66d6ca03edd96eed32537f91ea396a38a01a58e1b00a086cf17bdc95df8ecd5",
+   "believes": [
+    "Patch 1.3 is out for Marvel's Guardians of the Galaxy on Switch 2",
+    "It improves frame rate in all modes, loading times, LOD at distance and mirrors, and fixes bugs and crashes",
+    "RPG Site reported this from an official announcement"
+   ],
+   "faults": [
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 10.5s",
+     "text": "Burnt-in 'NVIDIA DLSS AI PERFORMANCE BOOST' and 'HDR & wide color gamut' labels in base-game footage",
+     "why": "Old trailer text could be read as part of the patch; the footage is credited as base game, so not blocking.",
+     "owner": "assets"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "label",
+     "severity": "minor",
+     "where": "cover",
+     "text": "Chip تقرير with text citing an official announcement",
+     "why": "Conservative label; the source says Marvel announced it, so it is fine."
+    }
+   ],
+   "result": "sent_back"
+  }
+ ]
+}
