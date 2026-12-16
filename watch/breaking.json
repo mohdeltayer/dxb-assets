@@ -1,10 +1,49 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-16T22:52:12Z",
- "seq": 1866,
+ "generated_at": "2026-12-16T23:05:09Z",
+ "seq": 1867,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 47415,
+   "source": "Xbox (YouTube)",
+   "source_kind": "youtube",
+   "title": "Mega Man: Dual Override - Pre-Order Trailer",
+   "url": "https://www.youtube.com/watch?v=SKqYJreayKw",
+   "published": "2026-12-16T23:00Z",
+   "first_seen": "2026-12-16T23:05:04Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i4.ytimg.com/vi/SKqYJreayKw/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=SKqYJreayKw"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1867
+  },
+  {
+   "id": 47416,
+   "source": "Marvel Entertainment (YouTube)",
+   "source_kind": "youtube",
+   "title": "A can't miss movie event on the big screen.",
+   "url": "https://www.youtube.com/shorts/cP49gfyqa3k",
+   "published": "2026-12-16T22:45Z",
+   "first_seen": "2026-12-16T23:05:04Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i4.ytimg.com/vi/cP49gfyqa3k/hqdefault.jpg"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1867
+  }
+ ],
  "recent": [
   {
    "id": 47405,
@@ -740,48 +779,11 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1815
-  },
-  {
-   "id": 45927,
-   "source": "Xbox Wire",
-   "source_kind": "official",
-   "title": "Warriors of the Nile 2 – A Crash Course in Egyptian Tactics",
-   "url": "https://news.xbox.com/en-us/2026/12/15/warriors-of-the-nile-2-a-crash-course-in-egyptian-tactics/",
-   "published": "2026-12-15T23:00Z",
-   "first_seen": "2026-12-15T23:00:14Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/ss2-5da070dbf7844ab2ec2d.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/ss4-879748809fa675c89fbf.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/ss3-70ef733e50979e89b0a7.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/ss1-f031c1c1556e6b2e011b.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://store-images.s-microsoft.com/image/apps.21670.13726410043032566.52b0e277-975c-4463-b50b-a8b38e5d13f4.7fc4a38e-230e-4412-97e5-6c4f5955fce1?w=400&h=600"
-    },
-    {
-     "type": "image",
-     "url": "https://assets.onestore.ms/cdnfiles/sfw-service-web-onestore-onerf-2017-11-8-12/store/common/images/xpalogo_black.png"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1814
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-16T22:50:04Z",
+  "last_poll_at": "2026-12-16T23:05:04Z",
   "sources_enabled": 112,
   "sources_ok": 111,
   "sources_failing": 0,
