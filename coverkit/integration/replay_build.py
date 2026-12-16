@@ -8,6 +8,12 @@ YuNet faces scored >= .80 and >= 64 px: none -> scene, one -> solo, two or more 
 are only pre-approved variants: 1 the same art re-aimed, 2 the game's other official art, 3 the story's approved
 shorter hook (hook_short) or, without one, the scene layout. The real play mark (templates/digi-mark.jpg) is the logo.
 No post is made and nothing is scheduled.
+
+Blocker A (16 Dec 2026, 20:06 Dubai order): with PLATES=aim (the default from this commit) the plate is built by
+aim.py instead: the subject aimed into the kit's own boxes, printed text kept out of the picture, logo-free sources first
+(Steam hero, the job's official stills and kept art, frames of the game's own Steam trailers, Steam screenshots, the
+portrait capsule last). Its layout comes from the builder (the kit's faces confirmed on the plate), and correction 1 is
+the builder's next-best plate from another source. PLATES=fill keeps the 16 Dec plates for comparison.
 """
 import io
 import json
@@ -19,6 +25,8 @@ from pathlib import Path
 REPO = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(REPO / 'templates'))
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import os  # noqa: E402
+import aim  # noqa: E402
 import coverhook  # noqa: E402
 from fit import Type  # noqa: E402
 
@@ -67,6 +75,38 @@ def art_urls(game, keep, j=None):
     return out
 
 
+def aim_sources(game, keep, j, frames_dir):
+    """Logo-free first: Steam hero, the job's official stills and kept art, trailer frames, screenshots, portrait last."""
+    import opener
+    app = None
+    try:
+        app = opener.steam_app(game)
+    except Exception:   # noqa: BLE001
+        pass
+    a = opener.steam_art(app) if app else {}
+    srcs = [(a['hero'], 'steam hero')] if a.get('hero') else []
+    srcs += [(u, 'official still') for u, _ in art_urls(game, keep, j) if 'steamstatic' not in u]
+    vids = []
+    for it in (j.get('footage') or []):        # the job's own official trailer files (the footage the Reel was cut from)
+        if not isinstance(it, dict) or it.get('kind') in ('voice',):
+            continue
+        u = it.get('url') if isinstance(it.get('url'), str) else None
+        if not u and isinstance(it.get('repo'), str) and it['repo'].endswith('.mp4'):
+            u = 'https://raw.githubusercontent.com/mohdeltayer/dxb-assets/main/' + it['repo']
+        if u and u.lower().split('?')[0].endswith(('.mp4', '.m3u8', '.mov', '.webm')) and 'youtube' not in u:
+            vids.append(u)
+    for k, u in enumerate(dict.fromkeys(vids).keys()):
+        if k >= 2:
+            break
+        srcs += [(f, 'job trailer frame') for f in aim.video_frames(u, Path(frames_dir) / 'job', f'{Path(str(u)).stem[:40]}-{k}', n=8)]
+    if app:
+        srcs += [(f, 'steam trailer frame') for f in aim.trailer_frames(app, Path(frames_dir) / str(app), movies=1, n=10)]
+        srcs += [(u, 'steam screenshot') for u in aim.steam_shots(app, 4)]
+    if a.get('portrait'):
+        srcs.append((a['portrait'], 'steam portrait'))
+    return srcs, app
+
+
 def plate(url, focus, out):
     from PIL import Image, ImageOps
     import opener
@@ -110,42 +150,64 @@ def build(outdir, limit=300):
             jobs.append((p.stat().st_mtime, p, j))
     jobs.sort(key=lambda t: t[0], reverse=True)
     seen, made, skipped = set(), [], []
+    want = None
+    if os.environ.get('REPLAY_ITEMS'):         # the same stories as an earlier replay, for a like-for-like comparison
+        want = [x.strip() for x in Path(os.environ['REPLAY_ITEMS']).read_text().split() if x.strip()]
+        limit = len(want)
     for _, p, j in jobs:
         if len(made) >= limit:
             break
         story = (j.get('story') or p.stem).split('/')[-1]
         base = p.stem.rsplit('-v', 1)[0] if p.stem.rsplit('-v', 1)[-1].isdigit() else p.stem
-        if base in seen:
+        if base in seen or (want is not None and base not in want):
             continue
         seen.add(base)
         game = j['game'].strip()
+        mode = os.environ.get('PLATES', 'aim')
+        corr = []
         try:
-            urls = art_urls(game, keep, j)
-            if not urls:
-                raise ValueError('no official art found')
-            meta = plate(urls[0][0], urls[0][1], outdir / f'{base}.png')
+            if mode == 'aim':
+                srcs, app = aim_sources(game, keep, j, outdir / '.frames')
+                if not srcs:
+                    raise ValueError('no official art found')
+                dec = aim.aim(srcs, outdir / f'{base}.png', outdir / '.aim')
+                layout = dec['layout']
+                rest = [x for x in srcs if x[0] != dec['src'] and not str(x[0]).startswith(str(dec['src'])[:200])]
+                try:
+                    aim.aim(rest, outdir / f'{base}--alt.png', outdir / '.aim')
+                    corr.append({'plate': f'{base}--alt.png'})
+                except Exception:   # noqa: BLE001
+                    pass
+                meta = {'plate_source': dec['source'], 'plate_scale': dec['scale'], 'plate_conf': dec['confidence']}
+                urls = [(dec['src'], 0.5)]
+                n = faces(outdir / f'{base}.png', net)
+            else:
+                urls = art_urls(game, keep, j)
+                if not urls:
+                    raise ValueError('no official art found')
+                meta = plate(urls[0][0], urls[0][1], outdir / f'{base}.png')
+                n = faces(outdir / f'{base}.png', net)
+                layout = 'scene' if n == 0 else 'solo' if n == 1 else 'duo'
         except Exception as e:   # noqa: BLE001
-            skipped.append({'item': base, 'game': game, 'why': f'{type(e).__name__}: {e}'[:120]})
+            skipped.append({'item': base, 'game': game, 'why': f'{type(e).__name__}: {e}'[:300]})
             continue
-        n = faces(outdir / f'{base}.png', net)
-        layout = 'scene' if n == 0 else 'solo' if n == 1 else 'duo'
         hook = coverhook.run(j, font)
         lines = hook.get('lines') or (coverhook.story_lines(j)[0] + ['', ''])[:2]
         chip = j.get('chip') or j.get('label')
         badge = chip if chip in BADGES else CHIP.get(chip, 'جديد')
-        corr = []
-        alt_focus = 0.25 if (urls[0][1] or 0.5) >= 0.5 else 0.75
-        try:
-            plate(urls[0][0], alt_focus, outdir / f'{base}--reaim.png')
-            corr.append({'plate': f'{base}--reaim.png'})
-        except Exception:   # noqa: BLE001
-            pass
-        if len(urls) > 1:
+        if mode != 'aim':
+            alt_focus = 0.25 if (urls[0][1] or 0.5) >= 0.5 else 0.75
             try:
-                plate(urls[1][0], urls[1][1], outdir / f'{base}--alt.png')
-                corr.append({'plate': f'{base}--alt.png'})
+                plate(urls[0][0], alt_focus, outdir / f'{base}--reaim.png')
+                corr.append({'plate': f'{base}--reaim.png'})
             except Exception:   # noqa: BLE001
                 pass
+            if len(urls) > 1:
+                try:
+                    plate(urls[1][0], urls[1][1], outdir / f'{base}--alt.png')
+                    corr.append({'plate': f'{base}--alt.png'})
+                except Exception:   # noqa: BLE001
+                    pass
         short = coverhook.run({'hook': j.get('hook_short')}, font) if j.get('hook_short') else None
         if short and short.get('lines') and short['lines'] != lines:
             corr.append({'lines': short['lines']})
