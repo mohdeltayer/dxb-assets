@@ -1,10 +1,29 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-16T23:30:15Z",
- "seq": 1868,
+ "generated_at": "2026-12-16T23:35:08Z",
+ "seq": 1869,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 47426,
+   "source": "Marvel Entertainment (YouTube)",
+   "source_kind": "youtube",
+   "title": "The time has come.",
+   "url": "https://www.youtube.com/shorts/St-RZq3G9IU",
+   "published": "2026-12-16T23:15Z",
+   "first_seen": "2026-12-16T23:35:05Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i4.ytimg.com/vi/St-RZq3G9IU/hqdefault.jpg"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1869
+  }
+ ],
+ "recent": [
   {
    "id": 47425,
    "source": "Marvel Entertainment (YouTube)",
@@ -21,9 +40,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1868
-  }
- ],
- "recent": [
+  },
   {
    "id": 47416,
    "source": "Marvel Entertainment (YouTube)",
@@ -783,7 +800,7 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-16T23:30:15Z",
+  "last_poll_at": "2026-12-16T23:35:05Z",
   "sources_enabled": 112,
   "sources_ok": 111,
   "sources_failing": 0,
