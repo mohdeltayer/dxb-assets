@@ -93,7 +93,7 @@
    }
   ]
  },
- "job": null,
+ "job": "jobs/live/dokev-2028-gameplay-update.json",
  "done": {
   "date": {
    "result": "pass",
@@ -106,6 +106,30 @@
    "note": "publer gate (build, server: repository logs and snapshot, 17 posts): 2026-12-16-dokev-gameplay-trailer-pearl-abyss: no scheduled or recent post of this story, game and topic",
    "at": "2026-12-16T17:33:54Z",
    "secs": 0.52
+  },
+  "template": {
+   "result": "pass",
+   "note": "story file and job built (slip.yml, 18 s)",
+   "at": "2026-12-16T17:34:17Z",
+   "secs": 2.48
+  },
+  "text_fit": {
+   "result": "pass",
+   "note": "",
+   "at": "2026-12-16T17:34:17Z",
+   "secs": 0.03
+  },
+  "assets": {
+   "result": "fixed",
+   "note": "same-artwork check failed: ModuleNotFoundError: No module named 'cv2'",
+   "at": "2026-12-16T17:34:21Z",
+   "secs": 0.37
+  },
+  "sound": {
+   "result": "pass",
+   "note": "",
+   "at": "2026-12-16T17:34:21Z",
+   "secs": 0.0
   }
  },
  "inflight": {},
