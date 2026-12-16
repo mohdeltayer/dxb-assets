@@ -9,47 +9,27 @@
   },
   {
    "stage": "build gate",
+   "detail": "credits: footage shots 0, 1, 2, 3 have no on-screen credit; add \"credits\": [[first, last, \"المصدر: ...\"]] covering every clip that is not ours"
+  },
+  {
+   "stage": "build gate",
    "detail": "spoken: 1 sentence: the paragraph is 2 to 3 sentences, each ending on a full stop"
   },
   {
-   "stage": "frames",
-   "detail": "shot 2: guardians-of-the-galaxy-1-3-switch-2-esrb-en-pc-tech-trailer-guardians.mp4 at 36.48 s: source text: [text] [text]; source text: [text] [text] [text] [text]; no clean moment among 8 candidates, kept"
+   "stage": "reading",
+   "detail": "lines too fast to read; add related footage or move the line:\n  \"يحسّن التحديث معدل الإطارات…\" 4.9s of 6.9s"
   },
   {
-   "stage": "frames",
-   "detail": "shot 3: guardians-of-the-galaxy-1-3-switch-2-esrb-en-pc-tech-trailer-guardians.mp4 at 27.61 s: source text: GUARDIANG ings could this; source text: Vis Thewonderfulan things tech; source text: terrible ings ith ASS; no clean moment among 8 candidates, kept"
+   "stage": "look",
+   "detail": "theme emerald would be the third in a row (pif-savvy-entertainment-ea, gothic-1-remake-1-million-sold); pick the next nearest to the game's palette from cold, stylized, playful, spectacle, gold (no three in a row, 9 Nov 2026); rendering with theme playful, the one rested longest"
   },
   {
-   "stage": "frames",
-   "detail": "shot 4: guardians-of-the-galaxy-1-3-switch-2-esrb-en-pc-tech-trailer-guardians.mp4 at 19.77 s: source text: [text]; source text: [text] [text]; no clean moment among 8 candidates, kept"
-  },
-  {
-   "stage": "frames",
-   "detail": "shot 6: guardians-of-the-galaxy-1-3-switch-2-esrb-en-pc-tech-trailer-guardians.mp4 at 39.49 s: source text: [text]; source text: [text] [text]; no clean moment among 8 candidates, kept"
-  },
-  {
-   "stage": "credit",
-   "detail": "credit under 40 px: no form fits at 40 px, 38 px used: المصدر: RPG Site، ولقطات من Marvel · اللقطات: صورة رسمية للمحتوى الجديد"
-  },
-  {
-   "stage": "credit",
-   "detail": "credit ladder step 6 (two lines): «المصدر: RPG Site، ولقطات من Marvel · اللقطات: صورة رسمية للمحتوى الجديد» -> «المصدر: RPG Site / اللقطات: Marvel · اللقطات: صورة رسمية للمحتوى الجديد» at 38 px"
-  },
-  {
-   "stage": "credit",
-   "detail": "credit under 40 px: no form fits at 40 px, 32 px used: المصدر: RPG Site، ولقطات من Marvel · اللقطات: من اللعبة الأساسية لا من العرض الجديد"
-  },
-  {
-   "stage": "credit",
-   "detail": "credit ladder step 6 (two lines): «المصدر: RPG Site، ولقطات من Marvel · اللقطات: من اللعبة الأساسية لا من العرض الجديد» -> «المصدر: RPG Site / اللقطات: Marvel · اللقطات: من اللعبة الأساسية لا من العرض الجديد» at 32 px"
+   "stage": "pace",
+   "detail": "pace: nothing changes for 5.7 s at 4.1, 16.0 s at 11.5 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
   },
   {
    "stage": "credit",
    "detail": "credit row opened on 'RPG Site\\u200f  ·': «المصدر:» put in front"
-  },
-  {
-   "stage": "smear",
-   "detail": "ValueError: /home/runner/actions-runner/_work/dxb-assets/dxb-assets/cards/2026-12/guardians-of-the-galaxy-1-3-switch-2-reel-v1.mp4: blocky smear at 12.77 to 13.40 s (peak 52.9); look at the frames, then re-fetch the source or pass block_ok=[[t0, t1, reason]]"
   }
  ],
  "ladder": [
@@ -57,103 +37,84 @@
    "kind": "picture",
    "slot": "reel",
    "step": "b",
-   "why": "trailer news: 1 official still(s) of the new content (3 s each, push-in only) from https://www.rpgsite.net/news/21962-marvels-guardians-of-the-galaxy-patch-1-3-switch-2-performance-visual-improvements-notes-lod, then 6 shot(s) of the game's own trailers credited as the base game; older footage: guar"
+   "why": "trailer news: 1 official still(s) of the new content (3 s each, push-in only) from https://www.rpgsite.net/news/21962-marvels-guardians-of-the-galaxy-patch-1-3-switch-2-performance-visual-improvements-notes-lod, then 3 shot(s) of the game's own trailers credited as the base game; older footage: guar"
   },
   {
    "kind": "picture",
-   "slot": 2,
-   "step": "frames",
-   "why": "kept: source text: [text] [text]; source text: [text] [text] [text] [text]"
+   "slot": 3,
+   "step": "a",
+   "why": "guardians-of-the-galaxy-1-3-switch-2-esrb-en-launch-trailer-2.mp4 at 58.91 s for 3.0 s: no clean stretch read, evenly spaced crop"
   },
   {
    "kind": "picture",
    "slot": 3,
    "step": "frames",
-   "why": "kept: source text: GUARDIANG ings could this; source text: Vis Thewonderfulan things tech; source text: terrible ings ith ASS"
+   "why": "moved to guardians-of-the-galaxy-1-3-switch-2-esrb-en-launch-trailer-2.mp4 at 46.88 s (source text: Actually back Actually back; source text: putti under putti under; source text: puttin Ander arr puttin)"
   },
   {
-   "kind": "picture",
-   "slot": 4,
-   "step": "frames",
-   "why": "kept: source text: [text]; source text: [text] [text]"
+   "kind": "text",
+   "slot": "line 1",
+   "step": "a",
+   "why": "4.9 s of 6.9 s: shot 3 lengthened by 2.16 s"
   },
   {
-   "kind": "picture",
-   "slot": 6,
-   "step": "frames",
-   "why": "kept: source text: [text]; source text: [text] [text]"
+   "kind": "text",
+   "slot": "line 1",
+   "step": "a",
+   "why": "4.9 s of 6.9 s: shot 3 lengthened by 2.16 s"
+  },
+  {
+   "kind": "text",
+   "slot": "line 1",
+   "step": "a",
+   "why": "4.9 s of 6.9 s: shot 3 lengthened by 2.16 s"
+  },
+  {
+   "kind": "text",
+   "slot": "line 1",
+   "step": "a",
+   "why": "4.9 s of 6.9 s: shot 3 lengthened by 2.16 s"
+  },
+  {
+   "kind": "text",
+   "slot": "line 1",
+   "step": "a",
+   "why": "4.9 s of 6.9 s: shot 3 lengthened by 2.16 s"
+  },
+  {
+   "kind": "text",
+   "slot": "line 1",
+   "step": "a",
+   "why": "4.9 s of 6.9 s: shot 3 lengthened by 2.16 s"
   }
  ],
- "job_to_pass_min": 24.6,
- "at": "2026-12-16T18:23:27Z",
+ "job_to_pass_min": 7.2,
+ "at": "2026-12-16T18:42:02Z",
  "findings": [],
  "notes": [
-  "first frame: shot 6 guardians-of-the-galaxy-1-3-switch-2-esrb-en-launch-trailer-2.mp4 starts at 0.0 s, the video at 2.02 s; its first 2.02 s are lost",
-  "length 17.3 s before the end card (target 12 to 20 s)",
-  "render_job: audio split: applied; music_pct 47.8; leak_pct 0.2; cache {'hit': 0, 'miss': 4}; separate_secs 9.1; secs 13.6",
-  "render_job: lifeless: {\"score\": 20.0, \"still_share\": 0.203, \"longest_still\": 2.6, \"cuts_per_10s\": 4.95, \"held_under_text\": 0.0, \"secs\": 18.2, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+  "first frame: shot 0 guardians-of-the-galaxy-1-3-switch-2-esrb-en-launch-trailer-2.mp4 starts at 0.0 s, the video at 2.02 s; its first 2.02 s are lost",
+  "first frame: shot 1 guardians-of-the-galaxy-1-3-switch-2-esrb-en-launch-trailer-2.mp4 starts at 0.0 s, the video at 2.02 s; its first 2.02 s are lost",
+  "first frame: shot 2 guardians-of-the-galaxy-1-3-switch-2-esrb-en-launch-trailer-2.mp4 starts at 0.0 s, the video at 2.02 s; its first 2.02 s are lost",
+  "first frame: shot 3 guardians-of-the-galaxy-1-3-switch-2-esrb-en-launch-trailer-2.mp4 starts at 0.0 s, the video at 2.02 s; its first 2.02 s are lost",
+  "length 27.5 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "pace: nothing changes for 5.7 s at 4.1, 16.0 s at 11.5 (change every 4 s)",
+  "render_job: audio split: applied; music_pct 54.0; leak_pct 1.0; cache {'hit': 0, 'miss': 3}; separate_secs 9.6; secs 14.6",
+  "render_job: lifeless: {\"score\": 24.1, \"still_share\": 0.183, \"longest_still\": 3.8, \"cuts_per_10s\": 8.1, \"held_under_text\": 0.0, \"secs\": 28.4, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
  ],
  "autofixed": [
   {
    "where": "shot 1",
    "rule": "auto_shots",
-   "what": "guardians-of-the-galaxy-1-3-switch-2-esrb-en-launch-trailer-2.mp4 at 91.34 s for 3.8 s, focus 0.919"
-  },
-  {
-   "where": "shot 5",
-   "rule": "auto_shots",
-   "what": "guardians-of-the-galaxy-1-3-switch-2-esrb-en-launch-trailer-2.mp4 at 67.25 s for 2.2 s, focus 0.332"
+   "what": "guardians-of-the-galaxy-1-3-switch-2-esrb-en-launch-trailer-2.mp4 at 91.34 s for 3.5 s, focus 0.919"
   },
   {
    "where": "shot 2",
    "rule": "auto_shots",
-   "what": "guardians-of-the-galaxy-1-3-switch-2-esrb-en-pc-tech-trailer-guardians.mp4 at 36.48 s for 2.3 s, focus 0.347"
-  },
-  {
-   "where": "shot 3",
-   "rule": "auto_shots",
-   "what": "guardians-of-the-galaxy-1-3-switch-2-esrb-en-pc-tech-trailer-guardians.mp4 at 30.61 s for 2.3 s, focus 0.867"
-  },
-  {
-   "where": "shot 4",
-   "rule": "auto_shots",
-   "what": "guardians-of-the-galaxy-1-3-switch-2-esrb-en-pc-tech-trailer-guardians.mp4 at 19.77 s for 2.3 s, focus 0.412"
-  },
-  {
-   "where": "shot 6",
-   "rule": "auto_shots",
-   "what": "guardians-of-the-galaxy-1-3-switch-2-esrb-en-pc-tech-trailer-guardians.mp4 at 39.49 s for 2.1 s, focus 0.24 (shortened from 2.1 s: no free clean stretch that long)"
-  },
-  {
-   "where": "shot 3",
-   "rule": "subject_drift",
-   "what": "moved from 30.61 to 27.61 s, the nearest stretch of the same source with the subject inside",
-   "before": [
-    "guardians-of-the-galaxy-1-3-switch-2-esrb-en-pc-tech-trailer-guardians.mp4",
-    30.61,
-    2.31,
-    [
-     [
-      0.0,
-      0.867
-     ]
-    ]
-   ],
-   "after": [
-    "guardians-of-the-galaxy-1-3-switch-2-esrb-en-pc-tech-trailer-guardians.mp4",
-    27.61,
-    2.31,
-    [
-     [
-      0.0,
-      0.867
-     ]
-    ]
-   ]
+   "what": "guardians-of-the-galaxy-1-3-switch-2-esrb-en-launch-trailer-2.mp4 at 67.25 s for 2.2 s, focus 0.332 (shortened from 3.0 s: no free clean stretch that long)"
   }
  ],
- "job_sha": "1d991fcd1cc4ebdd6848c9d251be446907ca9963",
- "dispatches": 2,
+ "job_sha": "ec41dcd8ed303ce831985bea95284c207cd79887",
+ "dispatches": 3,
  "source_summary": {
   "min_height": 1080,
   "max_zoom": 2.4,
@@ -184,30 +145,6 @@
      "scenes": 41.6
     },
     "incomplete": null
-   },
-   "guardians-of-the-galaxy-1-3-switch-2-esrb-en-pc-tech-trailer-guardians.mp4": {
-    "secs": 0.0,
-    "cached": true,
-    "stages": {
-     "decode": 10.8,
-     "autofocus": 28.4,
-     "ocr": 28.4,
-     "smear": 28.4,
-     "scenes": 28.7
-    },
-    "incomplete": null
-   },
-   "guardians-of-the-galaxy-1-3-switch-2-esrb-en-accolades-trailer.mp4": {
-    "secs": 0.0,
-    "cached": true,
-    "stages": {
-     "decode": 4.3,
-     "autofocus": 12.2,
-     "ocr": 12.2,
-     "smear": 12.2,
-     "scenes": 12.3
-    },
-    "incomplete": null
    }
   }
  },
@@ -219,15 +156,14 @@
  },
  "job_path": "jobs/done/guardians-of-the-galaxy-1-3-switch-2.json",
  "stage_minutes": {
-  "queue": 13.03,
-  "setup": 0.18,
-  "fetch": 0.45,
-  "shots": 2.07,
-  "checks": 3.14,
-  "render": 3.58,
-  "after": 0.68,
-  "upload": 0.1,
-  "job": 9.95
+  "queue": 0.03,
+  "setup": 0.2,
+  "fetch": 0.27,
+  "shots": 0.29,
+  "checks": 0.91,
+  "render": 3.77,
+  "after": 0.48,
+  "job": 5.73
  },
  "job_after_autofix": {
   "name": "guardians-of-the-galaxy-1-3-switch-2",
@@ -251,20 +187,9 @@
     "trailer_id": "1088850"
    },
    {
-    "file": "guardians-of-the-galaxy-1-3-switch-2-esrb-en-pc-tech-trailer-guardians.mp4",
-    "steam": 1088850,
-    "trailer": "ESRB EN- PC Tech Trailer Guardians",
-    "start": 0,
-    "seconds": 120,
-    "trailer_id": "1088850"
-   },
-   {
-    "file": "guardians-of-the-galaxy-1-3-switch-2-esrb-en-accolades-trailer.mp4",
-    "steam": 1088850,
-    "trailer": "ESRB EN Accolades Trailer",
-    "start": 0,
-    "seconds": 120,
-    "trailer_id": "1088850"
+    "file": "guardians-of-the-galaxy-1-3-switch-2-newart-0.jpg",
+    "note": "official still of the new content, from https://www.rpgsite.net/news/21962-marvels-guardians-of-the-galaxy-patch-1-3-switch-2-performance-visual-improvements-notes-lod",
+    "url": "https://images.rpgsite.net/articles/thumbnail/a3ecf1c/21962/original/marvels-guardians-of-the-galaxy-update-1-3-switch-2-performance-improvements.png"
    },
    {
     "file": "guardians-of-the-galaxy-1-3-switch-2-newart-0.jpg",
@@ -282,44 +207,11 @@
    [
     "guardians-of-the-galaxy-1-3-switch-2-esrb-en-launch-trailer-2.mp4",
     91.34,
-    3.8,
+    3.5,
     [
      [
       0.0,
       0.919
-     ]
-    ]
-   ],
-   [
-    "guardians-of-the-galaxy-1-3-switch-2-esrb-en-pc-tech-trailer-guardians.mp4",
-    36.48,
-    2.31,
-    [
-     [
-      0.0,
-      0.347
-     ]
-    ]
-   ],
-   [
-    "guardians-of-the-galaxy-1-3-switch-2-esrb-en-pc-tech-trailer-guardians.mp4",
-    27.61,
-    2.31,
-    [
-     [
-      0.0,
-      0.867
-     ]
-    ]
-   ],
-   [
-    "guardians-of-the-galaxy-1-3-switch-2-esrb-en-pc-tech-trailer-guardians.mp4",
-    19.77,
-    2.3,
-    [
-     [
-      0.0,
-      0.412
      ]
     ]
    ],
@@ -335,15 +227,10 @@
     ]
    ],
    [
-    "guardians-of-the-galaxy-1-3-switch-2-esrb-en-pc-tech-trailer-guardians.mp4",
-    39.49,
-    2.13,
-    [
-     [
-      0.0,
-      0.24
-     ]
-    ]
+    "guardians-of-the-galaxy-1-3-switch-2-esrb-en-launch-trailer-2.mp4",
+    0.0,
+    3.0,
+    null
    ]
   ],
   "lines": [
@@ -360,8 +247,8 @@
     ]
    ],
    [
-    4,
-    6,
+    3,
+    3,
     [
      [
       "ويصلح أخطاء وأعطالًا، بحسب ما\nنقله موقع RPG Site عن إعلان رسمي",
@@ -370,26 +257,6 @@
       }
      ]
     ]
-   ]
-  ],
-  "credits": [
-   [
-    0,
-    0,
-    "المصدر: RPG Site، ولقطات من Marvel · اللقطات: صورة رسمية للمحتوى الجديد",
-    {
-     "size": 40,
-     "band": true
-    }
-   ],
-   [
-    1,
-    6,
-    "المصدر: RPG Site، ولقطات من Marvel · اللقطات: من اللعبة الأساسية لا من العرض الجديد",
-    {
-     "size": 40,
-     "band": true
-    }
    ]
   ],
   "spoken": "يحسّن التحديث معدل الإطارات في كل الأوضاع وأوقات التحميل ومستوى التفاصيل عن بُعد والمرايا، ويصلح أخطاء وأعطالًا، بحسب ما نقله موقع RPG Site عن إعلان رسمي.",
@@ -472,7 +339,7 @@
    },
    "assets": {
     "result": "pass",
-    "at": "2026-12-16T18:13:23Z"
+    "at": "2026-12-16T18:36:09Z"
    }
   },
   "stations_log": [
@@ -513,6 +380,11 @@
     "result": "pass",
     "at": "2026-12-16T18:13:23Z",
     "station": "assets"
+   },
+   {
+    "result": "pass",
+    "at": "2026-12-16T18:36:09Z",
+    "station": "assets"
    }
   ],
   "opener": {
@@ -544,30 +416,42 @@
      "how": "steam upload stamp"
     },
     {
-     "file": "guardians-of-the-galaxy-1-3-switch-2-esrb-en-pc-tech-trailer-guardians.mp4",
-     "kind": "video",
-     "date": "2025-06-22",
-     "how": "steam upload stamp"
-    },
-    {
-     "file": "guardians-of-the-galaxy-1-3-switch-2-esrb-en-accolades-trailer.mp4",
-     "kind": "video",
-     "date": "2025-06-22",
-     "how": "steam upload stamp"
+     "file": "guardians-of-the-galaxy-1-3-switch-2-newart-0.jpg",
+     "kind": "image",
+     "date": "2026-12-16",
+     "how": "last-modified"
     }
    ],
    "latest_release": "2021-10-26",
    "actions": [
     "update story: no art of the item found in time; the game's newest general key art, the caption says so"
    ],
-   "secs": 0.6,
+   "secs": 0.5,
    "caption_note": "الصورة: صورة رسمية عامة للعبة، لا من المحتوى الجديد."
   },
   "stylised": false,
   "showcase_fallback": false,
   "rerender": {
-   "reason": "render crashed on the date format (2026-12-16); date fixed to 16 Dec 2026",
-   "note": "server autofix had added an outlet picture (RPG Site) and a three-line headline repeating the game; both reverted to the approved words and official footage only"
-  }
+   "reason": "second render, step down",
+   "note": "final viewing sent back the PC tech trailer's burnt-in NVIDIA DLSS and HDR labels; that trailer removed"
+  },
+  "shots_auto": [
+   3
+  ],
+  "distinct_pictures": 0,
+  "credits": [
+   [
+    0,
+    0,
+    "اللقطات: صورة رسمية للمحتوى الجديد",
+    {}
+   ],
+   [
+    1,
+    3,
+    "اللقطات: من اللعبة الأساسية لا من العرض الجديد",
+    {}
+   ]
+  ]
  }
 }
