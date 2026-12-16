@@ -1,6 +1,6 @@
 {
  "name": "vampire-survivors-terraria-final-update-poncle-steam",
- "out": "cards/2026-12/vampire-survivors-terraria-final-update-poncle-steam-reel-v3.mp4",
+ "out": "cards/2026-12/vampire-survivors-terraria-final-update-poncle-steam-reel-v4.mp4",
  "verdict": "pass",
  "warnings": [
   {
@@ -21,10 +21,6 @@
   },
   {
    "stage": "frames",
-   "detail": "shot 4: vampire-survivors-terraria-final-update-poncle-steam-vampire-survivors-final-update.mp4 at 43.9 s: soft or blurred (1.5); no clean moment among 4 candidates, kept"
-  },
-  {
-   "stage": "frames",
    "detail": "shot 5: vampire-survivors-terraria-final-update-poncle-steam-vampire-survivors-final-update.mp4 at 9.9 s: black; no clear subject (84% empty); soft or blurred (3.3); no clean moment among 4 candidates, kept"
   },
   {
@@ -41,7 +37,7 @@
   },
   {
    "stage": "smear",
-   "detail": "ValueError: /home/runner/actions-runner/_work/dxb-assets/dxb-assets/cards/2026-12/vampire-survivors-terraria-final-update-poncle-steam-reel-v3.mp4: blocky smear at 10.50 to 10.83 s (peak 16.1), 15.17 to 15.60 s (peak 26.0); look at the frames, then re-fetch the source or pass block_ok=[[t0, t1, reason]]"
+   "detail": "ValueError: /home/runner/actions-runner/_work/dxb-assets/dxb-assets/cards/2026-12/vampire-survivors-terraria-final-update-poncle-steam-reel-v4.mp4: blocky smear at 10.50 to 10.83 s (peak 16.1), 15.17 to 15.60 s (peak 26.0); look at the frames, then re-fetch the source or pass block_ok=[[t0, t1, reason]]"
   }
  ],
  "ladder": [
@@ -59,12 +55,6 @@
   },
   {
    "kind": "picture",
-   "slot": 4,
-   "step": "frames",
-   "why": "kept: soft or blurred (1.5)"
-  },
-  {
-   "kind": "picture",
    "slot": 5,
    "step": "frames",
    "why": "kept: black; no clear subject (84% empty); soft or blurred (3.3)"
@@ -73,24 +63,30 @@
    "kind": "picture",
    "slot": 7,
    "step": "a",
-   "why": "blocked (end slate): moved to vampire-survivors-terraria-final-update-poncle-steam-vampire-survivors-final-update.mp4 at 29.32 s (evenly spaced)"
+   "why": "blocked (end slate): moved to vampire-survivors-terraria-final-update-poncle-steam-vampire-survivors-final-update.mp4 at 29.51 s (evenly spaced)"
   },
   {
    "kind": "text",
    "slot": "line 1",
    "step": "a",
    "why": "4.4 s of 4.6 s: shot 1 lengthened by 0.29 s"
+  },
+  {
+   "kind": "text",
+   "slot": "line 3",
+   "step": "a",
+   "why": "3.9 s of 4.6 s: shot 4 lengthened by 0.72 s"
   }
  ],
- "job_to_pass_min": 12.7,
- "at": "2026-12-16T05:05:18Z",
+ "job_to_pass_min": 12.5,
+ "at": "2026-12-16T05:25:58Z",
  "findings": [],
  "notes": [
   "first frame: shot 0 vampire-survivors-terraria-final-update-poncle-steam-vampire-survivors-final-update.mp4 starts at 1.1 s, the video at 2.42 s; its first 1.32 s are lost",
-  "length 29.2 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "length 28.9 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
   "pace: nothing changes for 4.7 s at 3.6, 4.7 s at 15.4, 4.4 s at 20.3 (change every 4 s)",
-  "render_job: audio split: applied; music_pct 47.5; leak_pct 0.9; cache {'hit': 0, 'miss': 2}; separate_secs 9.8; secs 17.1",
-  "render_job: lifeless: {\"score\": 11.8, \"still_share\": 0.179, \"longest_still\": 0.9, \"cuts_per_10s\": 8.97, \"held_under_text\": 0.0, \"secs\": 30.1, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+  "render_job: audio split: applied; music_pct 47.3; leak_pct 0.9; cache {'hit': 0, 'miss': 2}; separate_secs 9.1; secs 14.9",
+  "render_job: lifeless: {\"score\": 12.1, \"still_share\": 0.185, \"longest_still\": 0.9, \"cuts_per_10s\": 8.39, \"held_under_text\": 0.0, \"secs\": 29.8, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
  ],
  "autofixed": [
   {
@@ -112,8 +108,8 @@
    }
   }
  ],
- "job_sha": "2901a27ea540b44c43d329760e4e6c59ec18129a",
- "dispatches": 4,
+ "job_sha": "756d8eb55a3b779ae0946c6218c9d5bd3461e1fd",
+ "dispatches": 5,
  "source_summary": {
   "min_height": 1080,
   "max_zoom": 0.56,
@@ -140,14 +136,13 @@
  "job_path": "jobs/done/vampire-survivors-terraria-final-update-poncle-steam.json",
  "stage_minutes": {
   "queue": 0.03,
-  "setup": 0.2,
-  "fetch": 0.13,
-  "shots": 3.1,
-  "checks": 1.48,
-  "render": 5.93,
+  "setup": 0.22,
+  "fetch": 0.14,
+  "shots": 3.11,
+  "checks": 1.61,
+  "render": 5.71,
   "after": 0.86,
-  "upload": 0.08,
-  "job": 11.5
+  "job": 11.45
  },
  "job_after_autofix": {
   "name": "vampire-survivors-terraria-final-update-poncle-steam",
@@ -159,7 +154,7 @@
   "skin_why": "genre roguelike: its kit is not built yet (skins.KITS scifi, fantasy)",
   "built_by": "server-slip",
   "render_lane": "server",
-  "out": "cards/2026-12/vampire-survivors-terraria-final-update-poncle-steam-reel-v3.mp4",
+  "out": "cards/2026-12/vampire-survivors-terraria-final-update-poncle-steam-reel-v4.mp4",
   "split_fallback": "ladder",
   "footage": [
    {
@@ -201,7 +196,7 @@
    [
     "vampire-survivors-terraria-final-update-poncle-steam-vampire-survivors-final-update.mp4",
     43.9,
-    5.3,
+    4.6,
     null
    ],
    [
@@ -218,8 +213,8 @@
    ],
    [
     "vampire-survivors-terraria-final-update-poncle-steam-vampire-survivors-final-update.mp4",
-    49.3,
-    2.7,
+    48.6,
+    2.4,
     null
    ]
   ],
@@ -352,7 +347,7 @@
   "stations": {
    "text_fit": {
     "result": "fixed",
-    "at": "2026-12-16T04:53:32Z",
+    "at": "2026-12-16T05:14:16Z",
     "what": "lines 1-6: reading time: two whole clauses share one line; lines 1-6: reading time: a line is still short of its shots; the render lengthens the shot under it; cover hook: no form fits two lines by the estimate; the cover's own font check d"
    }
   },
@@ -365,7 +360,7 @@
    },
    {
     "result": "fixed",
-    "at": "2026-12-16T04:53:32Z",
+    "at": "2026-12-16T05:14:16Z",
     "what": "lines 1-6: reading time: two whole clauses share one line; lines 1-6: reading time: a line is still short of its shots; the render lengthens the shot under it; cover hook: no form fits two lines by the estimate; the cover's own font check d",
     "station": "text_fit"
    }
@@ -375,47 +370,47 @@
    [
     "vampire-survivors-terraria-final-update-poncle-steam-vampire-survivors-final-update.mp4",
     1.1,
-    "checked by eye on a 2 s contact sheet of the DLC trailer: animated frame, outside the text cards (16 to 36 s) and the end slate"
+    "checked by eye on a 2 s contact sheet of the DLC trailer: animated frame, outside the text cards (16 to 36 s) and the end slate (from 51.5 s)"
    ],
    [
     "vampire-survivors-terraria-final-update-poncle-steam-vampire-survivors-final-update.mp4",
     4.7,
-    "checked by eye on a 2 s contact sheet of the DLC trailer: animated frame, outside the text cards (16 to 36 s) and the end slate"
+    "checked by eye on a 2 s contact sheet of the DLC trailer: animated frame, outside the text cards (16 to 36 s) and the end slate (from 51.5 s)"
    ],
    [
     "vampire-survivors-terraria-final-update-poncle-steam-vampire-survivors-final-update.mp4",
     36.4,
-    "checked by eye on a 2 s contact sheet of the DLC trailer: animated frame, outside the text cards (16 to 36 s) and the end slate"
+    "checked by eye on a 2 s contact sheet of the DLC trailer: animated frame, outside the text cards (16 to 36 s) and the end slate (from 51.5 s)"
    ],
    [
     "vampire-survivors-terraria-final-update-poncle-steam-vampire-survivors-final-update.mp4",
     39.4,
-    "checked by eye on a 2 s contact sheet of the DLC trailer: animated frame, outside the text cards (16 to 36 s) and the end slate"
+    "checked by eye on a 2 s contact sheet of the DLC trailer: animated frame, outside the text cards (16 to 36 s) and the end slate (from 51.5 s)"
    ],
    [
     "vampire-survivors-terraria-final-update-poncle-steam-vampire-survivors-final-update.mp4",
     43.9,
-    "checked by eye on a 2 s contact sheet of the DLC trailer: animated frame, outside the text cards (16 to 36 s) and the end slate"
+    "checked by eye on a 2 s contact sheet of the DLC trailer: animated frame, outside the text cards (16 to 36 s) and the end slate (from 51.5 s)"
    ],
    [
     "vampire-survivors-terraria-final-update-poncle-steam-vampire-survivors-final-update.mp4",
     9.9,
-    "checked by eye on a 2 s contact sheet of the DLC trailer: animated frame, outside the text cards (16 to 36 s) and the end slate"
+    "checked by eye on a 2 s contact sheet of the DLC trailer: animated frame, outside the text cards (16 to 36 s) and the end slate (from 51.5 s)"
    ],
    [
     "vampire-survivors-terraria-final-update-poncle-steam-vampire-survivors-final-update.mp4",
     13.6,
-    "checked by eye on a 2 s contact sheet of the DLC trailer: animated frame, outside the text cards (16 to 36 s) and the end slate"
+    "checked by eye on a 2 s contact sheet of the DLC trailer: animated frame, outside the text cards (16 to 36 s) and the end slate (from 51.5 s)"
    ],
    [
     "vampire-survivors-terraria-final-update-poncle-steam-vampire-survivors-final-update.mp4",
-    49.3,
-    "checked by eye on a 2 s contact sheet of the DLC trailer: animated frame, outside the text cards (16 to 36 s) and the end slate"
+    48.6,
+    "checked by eye on a 2 s contact sheet of the DLC trailer: animated frame, outside the text cards (16 to 36 s) and the end slate (from 51.5 s)"
    ]
   ],
   "rerender": {
-   "reason": "v2 final viewing sent back: a placeholder image from the Steam news page (three grey bars) opened and closed the body, and two shots landed on the trailer's English text cards",
-   "note": "v3: footage item marked as showing the Terraria collaboration (the assets station no longer reaches for page images), game_footage false, 9 eye-checked shots outside the text cards and end slate; texts unchanged"
+   "reason": "v3 final viewing (second send-back): the last shot ran into the end slate, the render moved it onto the trailer's '30+ NEW PLAYABLE CHARACTERS!' card",
+   "note": "v4: last shot 48.6 to 51.0 s, clear of the end slate; nothing else changed"
   }
  }
 }
