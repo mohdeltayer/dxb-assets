@@ -340594,5 +340594,145 @@
   "sound": "bed:neon_c (numbers Reel: our bed, the trailer track ignored (station F1))",
   "footage": true,
   "upload_secs": 6.0
+ },
+ {
+  "name": "2026-12-16-pragmata-3-million-sold-capcom-reel-v4.mp4",
+  "profile": "standard",
+  "at": "2026-12-16T06:17Z",
+  "stages": {
+   "checks": 1.9,
+   "montage": 31.5,
+   "text": 60.4,
+   "audio": 0.0,
+   "outro": 17.2
+  },
+  "total": 111.1,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-16T06:15Z",
+  "finished_at": "2026-12-16T06:17Z",
+  "render_min": 1.85,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "pragmata-ss-2.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 1,
+    "file": "pragmata-ss-0.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 2,
+    "file": "pragmata-ss-3.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 3,
+    "file": "pragmata-ss-4.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 4,
+    "file": "pragmata-ss-5.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 5,
+    "file": "pragmata-ss-6.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 6,
+    "file": "pragmata-ss-8.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 7,
+    "file": "pragmata-ss-1.jpg",
+    "still": true,
+    "zoom": 1.78
+   }
+  ],
+  "source_summary": {
+   "min_height": null,
+   "max_zoom": 1.78,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": null,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "key art",
+  "cover_rung": "3: official screenshot",
+  "cover_art": "screenshot (Steam, official) https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/62486c0475c7bf1a14889d61a51ad24f09e5f044/ss_62486c0475c7bf1a14889d61a51ad24f09e5f044.1920x1080.jpg?t=1791454600",
+  "cover_rule4": "met",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -19.99,
+   "input_tp": -6.78,
+   "gain_db": 5.78,
+   "target": -14.0,
+   "card_untouched_from": 34.1,
+   "result": "fixed",
+   "what": "body -20.0 LUFS, -6.8 dBTP: one gain of +5.78 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 74.7,
+   "still_share": 0.885,
+   "longest_still": 5.2,
+   "cuts_per_10s": 0.29,
+   "held_under_text": 0.0,
+   "secs": 34.0,
+   "storybook": false,
+   "mode": "report-only",
+   "over": true
+  },
+  "pipeline": {
+   "fetch": 3.2,
+   "shots": 0.3,
+   "checks": 0.3,
+   "render": 216.0,
+   "after": 15.7
+  },
+  "softgate": {
+   "warnings": 7,
+   "ladder": [
+    {
+     "kind": "text",
+     "slot": "line 2",
+     "step": "a",
+     "why": "5.8 s of 7.3 s: shot 5 lengthened by 1.64 s"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 236,
+  "queue_wait_secs": 1,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1218,
+  "peak_mem_mb": 2322,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 117754,
+  "peak_disk_mb": 118606,
+  "min_disk_free_mb": 127500,
+  "setup_min": 0.17,
+  "story": "2026-12-16-pragmata-3-million-sold-capcom",
+  "job_sha": "63372ba4e3a64a3f0baf056135d3b8b048b07d90",
+  "dispatches": 4,
+  "sound": "bed:neon_c",
+  "footage": false
  }
 ]
