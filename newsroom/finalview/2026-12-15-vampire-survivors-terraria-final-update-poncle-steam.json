@@ -1,0 +1,53 @@
+{
+ "story": "2026-12-15-vampire-survivors-terraria-final-update-poncle-steam",
+ "state": "sent_back",
+ "rounds": [
+  {
+   "at": "2026-12-16T04:51:27Z",
+   "by": "sonnet-viewer-ab91df5",
+   "file": "cards/2026-12/vampire-survivors-terraria-final-update-poncle-steam-reel-v2.mp4",
+   "sha": "f884bf65487e778c67edbff9893ba7b6621c70801d633adc496caf87882121da",
+   "cap_hash": "5c772148ea5e7dd6b3ac150af9ca7745a01b1663d52b840e84601e6b20217e10",
+   "believes": [
+    "Vampire Survivors' next expansion, Final Update, is a Terraria collaboration announced officially by poncle, releasing in February 2027 at a low price with weapons and armour inspired by Terraria",
+    "The PC version also got official Steam Workshop mod support for the game's five-year anniversary"
+   ],
+   "faults": [
+    {
+     "kind": "broken",
+     "severity": "blocking",
+     "where": "frame 3.0s",
+     "text": "Footage window shows only a blank grey placeholder (three horizontal bars) over a smeared background, with the line 'أعلن استوديو poncle عن توسعة جديدة'",
+     "why": "The first body shot (about 2.5 s) and the closing shot at 33.0s show no game footage, only an empty placeholder graphic, so the window reads as an empty or broken frame",
+     "owner": "final"
+    },
+    {
+     "kind": "broken",
+     "severity": "blocking",
+     "where": "frame 33.0s",
+     "text": "Same blank placeholder with three bars under the line 'على دعم رسمي للمودات عبر Steam Workshop'",
+     "why": "The Reel ends on an empty frame before the end card instead of a picture of the story",
+     "owner": "final"
+    },
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 18.0s",
+     "text": "Burnt-in '80+ NEW WEAPONS AND EVOLUTIONS' in the trailer frame",
+     "why": "English promo text from the trailer is visible, but it matches the line and the source",
+     "owner": "assets"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 20.5s",
+     "text": "Pale pink abstract frame under 'مع أسلحة ودروع للشخصيات مستوحاة منها'",
+     "why": "The picture does not show weapons or armour; it is generic art"
+    }
+   ],
+   "result": "sent_back"
+  }
+ ]
+}
