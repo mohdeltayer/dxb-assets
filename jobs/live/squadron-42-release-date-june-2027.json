@@ -87,7 +87,7 @@
  "lines": [
   [
    1,
-   3,
+   2,
    [
     [
      "حدد استوديو كلاود إمبيريوم غيمز\nموعد صدور مغامرته الفضائية الفردية",
@@ -98,11 +98,23 @@
    ]
   ],
   [
+   3,
    4,
+   [
+    [
+     "في عالم Star Citizen\nعلى صفحة اللعبة في Steam.",
+     {
+      "size": 54
+     }
+    ]
+   ]
+  ],
+  [
+   5,
    6,
    [
     [
-     "في عالم Star Citizen على صفحة\nاللعبة في Steam. وكانت اللعبة\nقد أُعلن عنها لأول مرة في 2012.",
+     "وكانت اللعبة قد أُعلن عنها\nلأول مرة في 2012.",
      {
       "size": 54
      }
@@ -137,7 +149,7 @@
   "threads": "رسمي: ستصدر Squadron 42 يوم 30 يونيو 2027 على PC.\n\nحددت كلاود إمبيريوم غيمز (Cloud Imperium Games) الموعد على صفحة اللعبة في Steam، واللعبة مغامرة فضائية فردية في عالم Star Citizen.\n\nالمصدر: كلاود إمبيريوم غيمز"
  },
  "source": "كلاود إمبيريوم غيمز (Cloud Imperium Games)، ولقطات من Cloud Imperium Games",
- "date": "2026-12-16",
+ "date": "16 Dec 2026",
  "theme": "cold",
  "style": null,
  "template": "trailer",
@@ -254,5 +266,9 @@
   6,
   7,
   8
- ]
+ ],
+ "rerender": {
+  "reason": "both runs crashed on the ISO date before encode",
+  "note": "date set to 16 Dec 2026; fast_ar.arabic_date now reads ISO dates too"
+ }
 }
