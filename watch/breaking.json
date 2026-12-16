@@ -1,10 +1,75 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-16T15:00:23Z",
- "seq": 1841,
+ "generated_at": "2026-12-16T15:10:22Z",
+ "seq": 1842,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 46942,
+   "source": "PlayStation (YouTube)",
+   "source_kind": "youtube",
+   "title": "Arcade Archives Ridge Racer 2 - Out Now | PS5 Games",
+   "url": "https://www.youtube.com/watch?v=GokXWUoo9nk",
+   "published": "2026-12-16T15:00Z",
+   "first_seen": "2026-12-16T15:10:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i4.ytimg.com/vi/GokXWUoo9nk/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=GokXWUoo9nk"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1842
+  },
+  {
+   "id": 46943,
+   "source": "PlayStation (YouTube)",
+   "source_kind": "youtube",
+   "title": "Where Winds Meet: Beyond - Jiangnan Expansion Gameplay Trailer | PS5 Games",
+   "url": "https://www.youtube.com/watch?v=8wonJxyZZVw",
+   "published": "2026-12-16T15:00Z",
+   "first_seen": "2026-12-16T15:10:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i1.ytimg.com/vi/8wonJxyZZVw/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=8wonJxyZZVw"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1842
+  }
+ ],
+ "recent": [
+  {
+   "id": 46922,
+   "source": "Xbox (YouTube)",
+   "source_kind": "youtube",
+   "title": "Monster Jam Mania™ – Announcement Trailer",
+   "url": "https://www.youtube.com/watch?v=n0EvBeANmpQ",
+   "published": "2026-12-16T14:37Z",
+   "first_seen": "2026-12-16T15:00:15Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i3.ytimg.com/vi/n0EvBeANmpQ/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=n0EvBeANmpQ"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1841
+  },
   {
    "id": 46909,
    "source": "Xbox Wire",
@@ -34,29 +99,6 @@
    "breaking_source": true,
    "breaking_seq": 1841
   },
-  {
-   "id": 46922,
-   "source": "Xbox (YouTube)",
-   "source_kind": "youtube",
-   "title": "Monster Jam Mania™ – Announcement Trailer",
-   "url": "https://www.youtube.com/watch?v=n0EvBeANmpQ",
-   "published": "2026-12-16T14:37Z",
-   "first_seen": "2026-12-16T15:00:15Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i3.ytimg.com/vi/n0EvBeANmpQ/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=n0EvBeANmpQ"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1841
-  }
- ],
- "recent": [
   {
    "id": 46873,
    "source": "PlayStation (YouTube)",
@@ -812,10 +854,12 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-16T15:00:15Z",
+  "last_poll_at": "2026-12-16T15:10:14Z",
   "sources_enabled": 112,
   "sources_ok": 110,
-  "sources_failing": 0,
-  "failed": []
+  "sources_failing": 1,
+  "failed": [
+   "KAI-YOU (JP, Google News) (HTTP 429, 2x)"
+  ]
  }
 }
