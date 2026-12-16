@@ -1184,13 +1184,22 @@
   "forms": {
    "quick": {
     "slot": "2026-12-16T18:35:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-16T18:35:00Z",
-  "since": "2026-12-16T17:37:48Z",
+  "note": "quick live 2026-12-16T18:35:09Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-16T18:36:43Z"
+   }
+  ],
+  "published_at": "2026-12-16T18:36:43Z",
+  "quick_at": "2026-12-16T18:36:43Z",
+  "since": "2026-12-16T18:35:09Z",
   "slot": "2026-12-16T18:35:00Z",
-  "state": "scheduled"
+  "state": "quick_out"
  },
  "2026-12-15-blackfrost-long-dark-2-gameplay-reveal-dec-16-hinterland": {
   "commission": "quick",
