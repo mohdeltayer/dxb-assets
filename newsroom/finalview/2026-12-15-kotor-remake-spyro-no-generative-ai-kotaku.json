@@ -1,6 +1,6 @@
 {
  "story": "2026-12-15-kotor-remake-spyro-no-generative-ai-kotaku",
- "state": "sent_back",
+ "state": "held",
  "rounds": [
   {
    "at": "2026-12-15T15:41:17Z",
@@ -114,6 +114,49 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-16T01:44:07Z",
+   "by": "sonnet-viewer-spy4-0145",
+   "file": "cards/2026-12/kotor-remake-spyro-no-generative-ai-kotaku-reel-v4.mp4",
+   "sha": "1cd686d3385f7aa3fc21bcc65f9cf7dcf2247fdac0fdbccf52b39a65a5984e20",
+   "cap_hash": "0af9d22cdc91e2005896935487c52551855a957a29b3dfe25f05d5a091be355e",
+   "believes": [
+    "Kotaku reports that the directors of the Star Wars: Knights of the Old Republic remake say the game uses no generative AI, even in coding, and only humans make it.",
+    "The Toys for Bob team says the same about the new Spyro: A Realm Beyond.",
+    "It is a report from Kotaku (تقرير), not an official company announcement."
+   ],
+   "faults": [
+    {
+     "kind": "certainty",
+     "severity": "minor",
+     "where": "cover",
+     "text": "ريميك KOTOR بلا ذكاء اصطناعي",
+     "why": "The source says no generative AI; the cover drops the word التوليدي, a slight broadening. The body and captions state it correctly.",
+     "owner": "copy_edit"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "cover",
+     "text": "Cover and frames 5.5s to 13s show the old 2003 KOTOR (low-poly models, old HUD) under the remake story",
+     "why": "Footage is credited in the body line as the original 2003 game, which is honest, but the cover frame carries no credit and could be taken for the remake."
+    },
+    {
+     "kind": "caption",
+     "severity": "minor",
+     "where": "frame 3.0s",
+     "text": "Spyro footage shows while the line says Kotaku quoted the KOTOR remake directors",
+     "why": "Picture and line do not match for a moment; the story is about both games, so no false belief results."
+    }
+   ],
+   "result": "held"
   }
- ]
+ ],
+ "held": {
+  "at": "2026-12-16T01:44:07Z",
+  "reason": "certainty (copy_edit): ريميك KOTOR بلا ذكاء اصطناعي"
+ }
 }
