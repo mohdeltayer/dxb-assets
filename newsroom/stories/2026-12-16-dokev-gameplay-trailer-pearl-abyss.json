@@ -42,17 +42,17 @@
  "slip": {
   "tier": 1,
   "expires": "2026-12-17T14:00Z",
-  "built_at": "2026-12-16T17:33:33Z"
+  "built_at": "2026-12-16T17:34:40Z"
  },
  "stations": {
   "text_fit": {
    "result": "pass",
-   "at": "2026-12-16T17:33:33Z"
+   "at": "2026-12-16T17:34:40Z"
   },
   "date": {
    "result": "pass",
-   "at": "2026-12-16T17:33:33Z",
-   "what": "deadline 17 Dec 14:00Z (24 h from the first report, 20 h 26 min left), Big"
+   "at": "2026-12-16T17:34:39Z",
+   "what": "deadline 17 Dec 14:00Z (24 h from the first report, 20 h 25 min left), Big"
   }
  },
  "stations_log": [
@@ -77,11 +77,22 @@
    "at": "2026-12-16T17:33:33Z",
    "what": "deadline 17 Dec 14:00Z (24 h from the first report, 20 h 26 min left), Big",
    "station": "date"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-16T17:34:40Z",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-16T17:34:39Z",
+   "what": "deadline 17 Dec 14:00Z (24 h from the first report, 20 h 25 min left), Big",
+   "station": "date"
   }
  ],
  "deadline": "2026-12-17T14:00:00Z",
  "ledger_find": {
-  "at": "2026-12-16T17:33:34Z",
+  "at": "2026-12-16T17:34:40Z",
   "words": [
    "dokev"
   ],
