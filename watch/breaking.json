@@ -1,22 +1,33 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-16T18:05:05Z",
- "seq": 1855,
+ "generated_at": "2026-12-16T18:15:15Z",
+ "seq": 1856,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
   {
-   "id": 47141,
-   "source": "Bungie",
-   "source_kind": "official",
-   "title": "Marathon Free Starter Edition Announcement",
-   "url": "https://www.bungie.net/7/en/News/Article/marathon_free_starter_edition_announcement",
+   "id": 47143,
+   "source": "PlayStation (YouTube)",
+   "source_kind": "youtube",
+   "title": "Astroneer - 10 Year Anniversary | PS5 & PS4 Games",
+   "url": "https://www.youtube.com/watch?v=PMbtvGhwkXw",
    "published": "2026-12-16T18:00Z",
-   "first_seen": "2026-12-16T18:05:05Z",
-   "media": [],
+   "first_seen": "2026-12-16T18:15:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i1.ytimg.com/vi/PMbtvGhwkXw/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=PMbtvGhwkXw"
+    }
+   ],
    "breaking_source": true,
-   "breaking_seq": 1855
-  },
+   "breaking_seq": 1856
+  }
+ ],
+ "recent": [
   {
    "id": 47142,
    "source": "Nintendo of America (YouTube)",
@@ -37,9 +48,19 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1855
-  }
- ],
- "recent": [
+  },
+  {
+   "id": 47141,
+   "source": "Bungie",
+   "source_kind": "official",
+   "title": "Marathon Free Starter Edition Announcement",
+   "url": "https://www.bungie.net/7/en/News/Article/marathon_free_starter_edition_announcement",
+   "published": "2026-12-16T18:00Z",
+   "first_seen": "2026-12-16T18:05:05Z",
+   "media": [],
+   "breaking_source": true,
+   "breaking_seq": 1855
+  },
   {
    "id": 47130,
    "source": "PlayStation (YouTube)",
@@ -908,49 +929,11 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1794
-  },
-  {
-   "id": 45618,
-   "source": "Marvel Entertainment (YouTube)",
-   "source_kind": "youtube",
-   "title": "Lewis Pullman has pulled up to the World Premiere of Avengers: Doomsday 🔥",
-   "url": "https://www.youtube.com/shorts/lLKapVlh98A",
-   "published": "2026-12-15T18:00Z",
-   "first_seen": "2026-12-15T18:10:05Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i1.ytimg.com/vi/lLKapVlh98A/hqdefault.jpg"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1793
-  },
-  {
-   "id": 45617,
-   "source": "Nintendo of America (YouTube)",
-   "source_kind": "youtube",
-   "title": "Fortnite – Winterfest Trailer – Nintendo Switch 2",
-   "url": "https://www.youtube.com/watch?v=KkJ7-I_JqGc",
-   "published": "2026-12-15T18:00Z",
-   "first_seen": "2026-12-15T18:05:05Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i4.ytimg.com/vi/KkJ7-I_JqGc/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=KkJ7-I_JqGc"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1792
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-16T18:05:05Z",
+  "last_poll_at": "2026-12-16T18:15:14Z",
   "sources_enabled": 112,
   "sources_ok": 112,
   "sources_failing": 0,
