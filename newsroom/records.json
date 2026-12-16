@@ -1456,27 +1456,48 @@
    },
    "reel": {
     "slot": "2026-12-16T09:30:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-16T09:30:00Z (was: quick_out)",
+  "note": "reel live 2026-12-16T09:31:18Z (was: scheduled)",
   "published": [
    {
     "kind": "quick",
     "published_at": "2026-12-15T19:28:30Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-16T09:46:44Z"
    }
   ],
   "published_at": "2026-12-15T19:28:30Z",
   "quick_at": "2026-12-15T19:28:30Z",
-  "since": "2026-12-16T09:15:23Z",
+  "reel_at": "2026-12-16T09:46:44Z",
+  "since": "2026-12-16T09:31:18Z",
   "slot": "2026-12-16T09:30:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-15-warframe-switch-2-40hz-vrr-update-45": {
   "commission": "reel",
-  "since": "2026-12-15T18:40:17Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "state": "published",
+    "via": "buffer"
+   }
+  },
+  "note": "quick live 2026-12-16T09:45:04Z; Reel owed (was: building)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-16T09:46:44Z"
+   }
+  ],
+  "published_at": "2026-12-16T09:46:44Z",
+  "quick_at": "2026-12-16T09:46:44Z",
+  "since": "2026-12-16T09:45:04Z",
+  "state": "quick_out"
  },
  "2026-12-16-pragmata-3-million-sold-capcom": {
   "commission": "reel",
