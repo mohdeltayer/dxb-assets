@@ -39,75 +39,135 @@
  "shots": [
   [
    "2026-12-16-pragmata-3-million-sold-capcom-06-pragmata-pv6-multi-2k-en-esrb.mp4",
-   "auto",
+   101.25,
    3.8,
-   null
+   [
+    [
+     0.0,
+     0.356
+    ]
+   ]
   ],
   [
    "2026-12-16-pragmata-3-million-sold-capcom-06-pragmata-pv6-multi-2k-en-esrb.mp4",
-   "auto",
+   2.61,
    2.46,
-   null
+   [
+    [
+     0.0,
+     0.496
+    ]
+   ]
   ],
   [
    "2026-12-16-pragmata-3-million-sold-capcom-06-pragmata-pv6-multi-2k-en-esrb.mp4",
-   "auto",
+   2.61,
    2.46,
-   null
+   [
+    [
+     0.0,
+     0.496
+    ]
+   ]
   ],
   [
    "2026-12-16-pragmata-3-million-sold-capcom-06-pragmata-pv6-multi-2k-en-esrb.mp4",
-   "auto",
+   110.99,
    2.71,
-   null
+   [
+    [
+     0.0,
+     0.827
+    ]
+   ]
   ],
   [
    "2026-12-16-pragmata-3-million-sold-capcom-06-pragmata-pv6-multi-2k-en-esrb.mp4",
-   "auto",
+   86.64,
    2.71,
-   null
+   [
+    [
+     0.0,
+     0.592
+    ]
+   ]
   ],
   [
    "2026-12-16-pragmata-3-million-sold-capcom-06-pragmata-pv6-multi-2k-en-esrb.mp4",
-   "auto",
+   2.61,
    2.42,
-   null
+   [
+    [
+     0.0,
+     0.525
+    ]
+   ]
   ],
   [
    "2026-12-16-pragmata-3-million-sold-capcom-06-pragmata-pv6-multi-2k-en-esrb.mp4",
-   "auto",
+   2.61,
    2.42,
-   null
+   [
+    [
+     0.0,
+     0.525
+    ]
+   ]
   ],
   [
    "2026-12-16-pragmata-3-million-sold-capcom-06-pragmata-pv6-multi-2k-en-esrb.mp4",
-   "auto",
+   2.61,
    2.6,
-   null
+   [
+    [
+     0.0,
+     0.486
+    ]
+   ]
   ],
   [
    "2026-12-16-pragmata-3-million-sold-capcom-06-pragmata-pv6-multi-2k-en-esrb.mp4",
-   "auto",
+   2.61,
    2.6,
-   null
+   [
+    [
+     0.0,
+     0.486
+    ]
+   ]
   ],
   [
    "2026-12-16-pragmata-3-million-sold-capcom-06-pragmata-pv6-multi-2k-en-esrb.mp4",
-   "auto",
+   2.61,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.448
+    ]
+   ]
   ],
   [
    "2026-12-16-pragmata-3-million-sold-capcom-06-pragmata-pv6-multi-2k-en-esrb.mp4",
-   "auto",
+   2.61,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.448
+    ]
+   ]
   ],
   [
    "2026-12-16-pragmata-3-million-sold-capcom-06-pragmata-pv6-multi-2k-en-esrb.mp4",
-   "auto",
+   2.61,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.448
+    ]
+   ]
   ]
  ],
  "lines": [
@@ -201,15 +261,11 @@
  "source": "جيماتسو (Gematsu) نقلًا عن كابكوم",
  "date": "16 Dec 2026",
  "theme": "gold",
- "style": null,
+ "style": "lines",
  "template": "trailer",
  "skin": "house",
  "cut": false,
- "track": [
-  "2026-12-16-pragmata-3-million-sold-capcom-06-pragmata-pv6-multi-2k-en-esrb.mp4",
-  0.0
- ],
- "track_from_first_shot": true,
+ "track": "bed",
  "angle": null,
  "decision_log": {
   "source": "server slip build (adv-20261117-server-news-line-editor-model Phase 1)",
@@ -255,6 +311,15 @@
   "text_fit": {
    "result": "pass",
    "at": "2026-12-16T05:16:09Z"
+  },
+  "sound": {
+   "result": "fixed",
+   "at": "2026-12-16T05:18:20Z",
+   "what": "F1 numbers Reel: our bed, the trailer track 2026-12-16-pragmata-3-million-sold-capcom-06-pragmata-pv6-multi-2k-en-esrb.mp4 ignored"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-16T05:18:20Z"
   }
  },
  "stations_log": [
@@ -262,6 +327,67 @@
    "result": "pass",
    "at": "2026-12-16T05:16:09Z",
    "station": "text_fit"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-16T05:18:20Z",
+   "what": "F1 numbers Reel: our bed, the trailer track 2026-12-16-pragmata-3-million-sold-capcom-06-pragmata-pv6-multi-2k-en-esrb.mp4 ignored",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-16T05:18:20Z",
+   "station": "assets"
   }
- ]
+ ],
+ "opener": {
+  "auto": true
+ },
+ "layout": "showcase",
+ "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+ "showcase_bg": "blur",
+ "showcase_rows": 3,
+ "showcase_fit": "full",
+ "story_blocks": true,
+ "head_size": 76,
+ "jingle": "neon_c",
+ "sound": "neon_c",
+ "track_ignored": [
+  "2026-12-16-pragmata-3-million-sold-capcom-06-pragmata-pv6-multi-2k-en-esrb.mp4",
+  0.0
+ ],
+ "bed_reason": "numbers Reel: our bed, the trailer track ignored (station F1)",
+ "sound_station": [
+  {
+   "rule": "F1",
+   "result": "fixed",
+   "what": "numbers Reel: our bed, the trailer track 2026-12-16-pragmata-3-million-sold-capcom-06-pragmata-pv6-multi-2k-en-esrb.mp4 ignored"
+  }
+ ],
+ "max_zoom": 2.0,
+ "freshness": {
+  "assets": [
+   {
+    "file": "2026-12-16-pragmata-3-million-sold-capcom-06-pragmata-pv6-multi-2k-en-esrb.mp4",
+    "kind": "video",
+    "date": "2026-04-15",
+    "how": "steam upload stamp"
+   },
+   {
+    "file": "2026-12-16-pragmata-3-million-sold-capcom-06-pragmata-pv1-multi-2k-en-esrb.mp4",
+    "kind": "video",
+    "date": "2025-06-25",
+    "how": "steam upload stamp"
+   },
+   {
+    "file": "2026-12-16-pragmata-3-million-sold-capcom-06-pragmata-pv5-multi-geforce-2k-en-esrb-demo-available-now.mp4",
+    "kind": "video",
+    "date": "2026-04-27",
+    "how": "steam upload stamp"
+   }
+  ],
+  "latest_release": "2026-04-16",
+  "actions": [],
+  "secs": 0.6
+ }
 }
