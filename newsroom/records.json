@@ -1236,13 +1236,14 @@
    },
    "reel": {
     "slot": "2026-12-16T02:30:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "state": "published"
    }
   },
-  "note": "reel scheduled for 2026-12-16T02:30:00Z (was: quick_out)",
+  "note": "reel live 2026-12-16T02:32:16Z (was: scheduled)",
   "published": [
    {
     "kind": "quick",
@@ -1251,13 +1252,18 @@
    {
     "kind": "story",
     "published_at": "2026-12-15T16:50:20Z"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-16T02:42:52Z"
    }
   ],
   "published_at": "2026-12-15T15:40:00Z",
   "quick_at": "2026-12-15T15:40:00Z",
-  "since": "2026-12-16T02:11:15Z",
+  "reel_at": "2026-12-16T02:42:52Z",
+  "since": "2026-12-16T02:32:16Z",
   "slot": "2026-12-16T02:30:00Z",
-  "state": "scheduled",
+  "state": "published",
   "story_at": "2026-12-15T16:50:20Z"
  },
  "2026-12-15-metroid-ravenous-direct-january-7-nintendo-today": {
