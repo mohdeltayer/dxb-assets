@@ -1,6 +1,6 @@
 {
  "name": "kotor-remake-spyro-no-generative-ai-kotaku",
- "out": "cards/2026-12/kotor-remake-spyro-no-generative-ai-kotaku-reel-v3.mp4",
+ "out": "cards/2026-12/kotor-remake-spyro-no-generative-ai-kotaku-reel-v4.mp4",
  "verdict": "pass",
  "warnings": [
   {
@@ -65,7 +65,11 @@
   },
   {
    "stage": "credit",
-   "detail": "credit ladder step 6 (two lines): «المصدر: Kotaku · اللقطات: KOTOR الأصلية لعام 2003» -> «المصدر: Kotaku / اللقطات: KOTOR الأصلية لعام 2003» at 40 px"
+   "detail": "credit under 40 px: no form fits at 40 px, 32 px used: المصدر: Kotaku · اللقطات: KOTOR الأصلية لعام 2003 و Spyro: A Realm Beyond"
+  },
+  {
+   "stage": "credit",
+   "detail": "credit ladder step 6 (two lines): «المصدر: Kotaku · اللقطات: KOTOR الأصلية لعام 2003 و Spyro: A Realm Beyond» -> «المصدر: Kotaku / اللقطات: KOTOR الأصلية لعام 2003 و Spyro: A Realm Beyond» at 32 px"
   },
   {
    "stage": "credit",
@@ -73,7 +77,7 @@
   },
   {
    "stage": "smear",
-   "detail": "ValueError: /home/runner/actions-runner/_work/dxb-assets/dxb-assets/cards/2026-12/kotor-remake-spyro-no-generative-ai-kotaku-reel-v3.mp4: blocky smear at 0.33 to 1.00 s (peak 36.0); look at the frames, then re-fetch the source or pass block_ok=[[t0, t1, reason]]"
+   "detail": "ValueError: /home/runner/actions-runner/_work/dxb-assets/dxb-assets/cards/2026-12/kotor-remake-spyro-no-generative-ai-kotaku-reel-v4.mp4: blocky smear at 0.33 to 1.00 s (peak 36.0); look at the frames, then re-fetch the source or pass block_ok=[[t0, t1, reason]]"
   }
  ],
  "ladder": [
@@ -186,12 +190,12 @@
    "why": "music 33.2% of the track (< 40%) under 13 shot(s) from other moments; no music-led stretch: no stretch reads more music-led than the refused one (0.886 against 0.978); our bed"
   }
  ],
- "job_to_pass_min": 16.1,
- "at": "2026-12-16T00:59:20Z",
+ "job_to_pass_min": 14.8,
+ "at": "2026-12-16T01:28:19Z",
  "findings": [],
  "notes": [
   "length 30.0 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
-  "render_job: audio split: not applied, audio as rendered; reason music only 33.2% of the track (< 40.0%); music_pct 33.2; leak_pct 0.5; cache {'hit': 0, 'miss': 5}; separate_secs 12.4; secs 17.3",
+  "render_job: audio split: not applied, audio as rendered; reason music only 33.2% of the track (< 40.0%); music_pct 33.2; leak_pct 0.5; cache {'hit': 5, 'miss': 0}; separate_secs 3.0; secs 4.0",
   "render_job: lifeless: {\"score\": 17.6, \"still_share\": 0.216, \"longest_still\": 1.9, \"cuts_per_10s\": 5.48, \"held_under_text\": 0.0, \"secs\": 31.0, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}",
   "estimate: headline: 31 characters on one line with a Latin name: about 22 fit; cut or rebreak (estimate; the server font check is final)",
   "estimate: headline: 23 characters on one line with a Latin name: about 22 fit; cut or rebreak (estimate; the server font check is final)"
@@ -210,8 +214,8 @@
    "after": "ريميك Star Wars: Knights of the Old Republic\nأن اللعبة لا تستخدم"
   }
  ],
- "job_sha": "57c368024b8996341eb6613cb7dfab380c05f9bb",
- "dispatches": 4,
+ "job_sha": "13a559b9664cd7f33b706d590bb78b9540972341",
+ "dispatches": 5,
  "source_summary": {
   "min_height": 1080,
   "max_zoom": 0.56,
@@ -238,14 +242,13 @@
  "job_path": "jobs/done/kotor-remake-spyro-no-generative-ai-kotaku.json",
  "stage_minutes": {
   "queue": 0.03,
-  "setup": 0.2,
+  "setup": 0.18,
   "fetch": 0.3,
-  "shots": 5.11,
-  "checks": 1.67,
-  "render": 6.24,
+  "shots": 5.06,
+  "checks": 1.71,
+  "render": 5.25,
   "after": 1.34,
-  "upload": 0.08,
-  "job": 14.67
+  "job": 13.67
  },
  "job_after_autofix": {
   "name": "kotor-remake-spyro-no-generative-ai-kotaku",
@@ -257,7 +260,7 @@
   "skin_why": "genre rpg",
   "built_by": "server-slip",
   "render_lane": "server",
-  "out": "cards/2026-12/kotor-remake-spyro-no-generative-ai-kotaku-reel-v3.mp4",
+  "out": "cards/2026-12/kotor-remake-spyro-no-generative-ai-kotaku-reel-v4.mp4",
   "split_fallback": "ladder",
   "footage": [
    {
@@ -415,17 +418,8 @@
   "credits": [
    [
     0,
-    8,
-    "المصدر: Kotaku · اللقطات: KOTOR الأصلية لعام 2003",
-    {
-     "size": 40,
-     "band": true
-    }
-   ],
-   [
-    9,
     13,
-    "المصدر: Kotaku · اللقطات: Spyro: A Realm Beyond",
+    "المصدر: Kotaku · اللقطات: KOTOR الأصلية لعام 2003 و Spyro: A Realm Beyond",
     {
      "size": 40,
      "band": true
@@ -499,7 +493,7 @@
   "stations": {
    "text_fit": {
     "result": "fixed",
-    "at": "2026-12-16T00:44:24Z",
+    "at": "2026-12-16T01:14:25Z",
     "what": "lines 1-4: rewrapped"
    },
    "assets": {
@@ -550,7 +544,7 @@
    },
    {
     "result": "fixed",
-    "at": "2026-12-16T00:44:24Z",
+    "at": "2026-12-16T01:14:25Z",
     "what": "lines 1-4: rewrapped",
     "station": "text_fit"
    }
@@ -618,8 +612,8 @@
    ]
   ],
   "rerender": {
-   "reason": "final viewing send-back 1 on v2: a black beat at 18 s and the 2003 note over the Spyro footage",
-   "note": "v3: both footage files explicit, shots chosen by eye (KOTOR 2003 for lines 1-3, the Spyro reveal for line 4), a credit per range, no job-wide stand-in note, the Spyro opening and black cuts blocked"
+   "reason": "v3 moved shots between games (game_shots follows the game each block names), so per-range credits did not match the picture",
+   "note": "v4: one credit naming both sources for the whole Reel; words unchanged"
   }
  }
 }
