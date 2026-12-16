@@ -1710,13 +1710,22 @@
   "forms": {
    "quick": {
     "slot": "2026-12-16T20:05:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-16T20:05:00Z",
-  "since": "2026-12-16T19:21:10Z",
+  "note": "quick live 2026-12-16T20:06:34Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-16T20:12:45Z"
+   }
+  ],
+  "published_at": "2026-12-16T20:12:45Z",
+  "quick_at": "2026-12-16T20:12:45Z",
+  "since": "2026-12-16T20:06:34Z",
   "slot": "2026-12-16T20:05:00Z",
-  "state": "scheduled"
+  "state": "quick_out"
  },
  "2026-12-31-diablo-turns-30": {
   "note": "evergreen bank piece dated 31 Dec, qc pass, not yet used (was: built). Ready for 31 Dec only; official Diablo IV stills, qc pass",
