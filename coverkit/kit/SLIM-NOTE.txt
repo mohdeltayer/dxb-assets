@@ -1,0 +1,7 @@
+Arabic Reel Cover Production System v1.3, slim copy made by the newsroom advisor on 16 December 2026.
+
+Why: the original ZIP is 32.6 MB and was refused by the chat upload for size.
+
+What was removed: only the diagnostic images under reports/ (QA tiles, region and mismatch pictures, phone previews) and the Python cache. They are outputs, not inputs. No code, test, example, font, model, licence or document was changed or removed. The text, CSV and JSON files in reports/ are kept.
+
+Effect: sha256sum -c SHA256SUMS reports the removed report images as missing; every remaining file still matches. All 94 tests pass from this slim copy (sh check.sh).

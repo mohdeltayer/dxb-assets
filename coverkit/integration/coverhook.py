@@ -1,0 +1,131 @@
+"""cover_hook step of the writing station (cover kit v1.3, step 5): fit the two cover lines before any artwork.
+
+1. Two approved lines come from the story: the slip's/job's cover hook ("hook", "opener_hook"; a "\\n" splits it),
+   else the headline. One line is broken into two at the word boundary that balances the measured ink, never inside
+   a Latin run, a number with its unit or an «Arabic (Latin)» name.
+2. kit fit.py measures them: two lines, Arabic word first on each, no opening question, the largest shared size from
+   112 down to 96 (ladder 112/108/104/100/96) inside 952 x 164 each.
+3. On failure the writer gets per-line feedback (overflow in px and roughly how many characters to cut at the size
+   measured) for ONE rewrite. A rewrite whose numbers or Latin names differ from the approved lines changes a fact
+   and goes back to copy edit (`fact_change`); a rewrite counts as a correction attempt (corrections.py).
+No size below 96, no third line, no squashing, no truncated titles (kit README A).
+"""
+import json
+import re
+import sys
+from pathlib import Path
+
+KIT = Path(__file__).resolve().parents[1] / 'kit'
+sys.path.insert(0, str(KIT))
+from fit import Type, deskfit, copy_errors  # noqa: E402
+
+LATIN = re.compile(r'[A-Za-z0-9][A-Za-z0-9:&!\'’.+\-/]*')
+NUM = re.compile(r'\d+(?:[.,]\d+)?')
+
+
+def story_lines(job):
+    """The approved cover text for a story, as two lines when it already has them."""
+    op = job.get('opener') if isinstance(job.get('opener'), dict) else {}
+    for t in (job.get('opener_hook'), job.get('hook'), op.get('hook'), job.get('headline')):
+        if isinstance(t, str) and t.strip():
+            t = t.replace('\u200e', '').replace('\u200f', '')   # our LRM/RLM marks; the kit takes U+2066/2069 only
+            parts = [p.strip() for p in t.replace('\r', '').split('\n') if p.strip()]
+            return parts, t
+    return [], ''
+
+
+def _units(text):
+    """Words, with Latin runs, numbers+unit and «X (Y)» names glued so no break falls inside them."""
+    w = text.split()
+    out = []
+    i = 0
+    while i < len(w):
+        cur = w[i]
+        if '(' in cur and ')' not in cur:
+            while i + 1 < len(w) and ')' not in cur:
+                i += 1
+                cur += ' ' + w[i]
+        elif LATIN.fullmatch(cur.strip('،.:')) and not NUM.fullmatch(cur):
+            while i + 1 < len(w) and LATIN.fullmatch(w[i + 1].strip('،.:')) and not NUM.fullmatch(w[i + 1]):
+                i += 1
+                cur += ' ' + w[i]
+        elif NUM.fullmatch(cur.strip('،.:')) and i + 1 < len(w):
+            i += 1
+            cur += ' ' + w[i]
+        out.append(cur)
+        i += 1
+    return out
+
+
+def two_lines(text, font):
+    """Break one line into two at the boundary with the smallest larger-line ink width, Arabic first on each."""
+    u = _units(text)
+    best = None
+    for k in range(1, len(u)):
+        a, b = ' '.join(u[:k]), ' '.join(u[k:])
+        if copy_errors([a, b]):
+            continue
+        try:
+            wid = max(font.ink(a, 112).width, font.ink(b, 112).width)
+        except ValueError:
+            continue
+        if best is None or wid < best[0]:
+            best = (wid, [a, b])
+    return best[1] if best else None
+
+
+def feedback(fit, lines):
+    """Per-line overflow for the one rewrite: px over and characters to cut, at the size measured."""
+    rows = []
+    for s, r in zip(lines, fit.get('lines') or []):
+        over = r.get('overflowX', 0)
+        per = (r['width'] / max(len(s), 1)) if r.get('width') else 0
+        rows.append({'line': s, 'overflowX': over, 'overflowY': r.get('overflowY', 0),
+                     'cutChars': int(-(-over // per)) if over and per else 0})
+    for e in fit.get('copyErrors', []):
+        rows.append({'copyError': e})
+    return rows
+
+
+def fact_change(before, after):
+    """True when a rewrite changes a number or a Latin name: the rewrite goes back to copy edit."""
+    def facts(ls):
+        t = ' '.join(ls)
+        return sorted(NUM.findall(t)), sorted(m.group(0).strip('.,:').lower() for m in LATIN.finditer(t) if not NUM.fullmatch(m.group(0)))
+    return facts(before) != facts(after)
+
+
+def run(job, font=None):
+    """First try only: what the writer would get back. Returns status PASS/BLOCK, fit size, lines and feedback."""
+    font = font or Type()
+    lines, raw = story_lines(job)
+    out = {'source_text': raw, 'input_lines': len(lines)}
+    if not lines:
+        return dict(out, status='BLOCK', reason='NO_COVER_TEXT')
+    if len(lines) == 1:
+        lines = two_lines(lines[0], font)
+        out['broken_from_one_line'] = True
+        if not lines:
+            return dict(out, status='BLOCK', reason='NO_ARABIC_FIRST_BREAK')
+    elif len(lines) > 2:
+        return dict(out, status='BLOCK', reason='MORE_THAN_TWO_LINES', lines=lines)
+    try:
+        f = deskfit(font, lines)
+    except ValueError as e:
+        return dict(out, status='BLOCK', reason='INPUT: ' + str(e)[:80], lines=lines)
+    out.update(lines=lines, status=f['status'], fitSize=f['fitSize'], copyErrors=f['copyErrors'])
+    if f['status'] != 'PASS':
+        out['reason'] = 'ARABIC_FIRST' if f['copyErrors'] else 'SIZE'
+        out['feedback'] = feedback(f, lines)
+    return out
+
+
+if __name__ == '__main__':
+    import argparse
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument('jobs', nargs='+')
+    p.add_argument('--font')
+    a = p.parse_args()
+    font = Type(a.font) if a.font else Type()
+    for j in a.jobs:
+        print(json.dumps(dict(job=Path(j).stem, **run(json.loads(Path(j).read_text()), font)), ensure_ascii=False))

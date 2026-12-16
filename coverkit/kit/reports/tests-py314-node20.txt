@@ -1,0 +1,75 @@
+Python 3.14.8
+v20.20.2
+PASS: solo, duo, scene (locked v1.0)
+30 tests passed
+solo PASS
+duo PASS
+scene PASS
+real badge collision BLOCK
+one pixel BLOCK
+wrong words BLOCK
+too wide BLOCK
+washed out BLOCK
+missing face REVIEW
+stale signoff REVIEW
+detail cropped BLOCK
+missing PNG ERROR
+wrong size ERROR
+coordinate drift BLOCK
+14 visual tests passed
+test_badge (__main__.Audit.test_badge) ... ok
+test_bidi (__main__.Audit.test_bidi) ... ok
+test_blank (__main__.Audit.test_blank) ... ok
+test_demo (__main__.Audit.test_demo) ... ok
+test_duplicate (__main__.Audit.test_duplicate) ... ok
+test_glyph (__main__.Audit.test_glyph) ... ok
+test_happy (__main__.Audit.test_happy) ... ok
+test_no_clobber (__main__.Audit.test_no_clobber) ... ok
+test_no_release_on_bad_preview (__main__.Audit.test_no_release_on_bad_preview) ... ok
+test_palette (__main__.Audit.test_palette) ... ok
+test_recompose (__main__.Audit.test_recompose) ... ok
+test_revision (__main__.Audit.test_revision) ... ok
+test_stale (__main__.Audit.test_stale) ... ok
+test_templates (__main__.Audit.test_templates) ... ok
+test_tiny_detail (__main__.Audit.test_tiny_detail) ... ok
+test_unfilled (__main__.Audit.test_unfilled) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 13.792s
+
+OK
+test_ai_box (__main__.Kit.test_ai_box) ... ok
+test_ai_clear (__main__.Kit.test_ai_clear) ... ok
+test_ai_clear_release (__main__.Kit.test_ai_clear_release) ... ok
+test_ambiguous (__main__.Kit.test_ambiguous) ... ok
+test_attestation (__main__.Kit.test_attestation) ... ok
+test_brand (__main__.Kit.test_brand) ... ok
+test_custom_table (__main__.Kit.test_custom_table) ... ok
+test_delivery (__main__.Kit.test_delivery) ... ok
+test_exception (__main__.Kit.test_exception) ... ok
+test_exhaust (__main__.Kit.test_exhaust) ... ok
+test_full_replay (__main__.Kit.test_full_replay) ... ok
+test_hooks (__main__.Kit.test_hooks) ... ok
+test_ladder (__main__.Kit.test_ladder) ... ok
+test_manual_not_renderable (__main__.Kit.test_manual_not_renderable) ... ok
+test_no_face (__main__.Kit.test_no_face) ... ok
+test_owner (__main__.Kit.test_owner) ... ok
+test_release (__main__.Kit.test_release) ... ok
+test_restart (__main__.Kit.test_restart) ... ok
+test_risky (__main__.Kit.test_risky) ... ok
+test_self (__main__.Kit.test_self) ... ok
+test_shades (__main__.Kit.test_shades) ... ok
+test_shadow (__main__.Kit.test_shadow) ... ok
+test_square (__main__.Kit.test_square) ... ok
+test_static_supplied (__main__.Kit.test_static_supplied) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 29.732s
+
+OK
+..........
+----------------------------------------------------------------------
+Ran 10 tests in 0.114s
+
+OK
+PASS: all suites completed. Local fixtures only; not production approval.

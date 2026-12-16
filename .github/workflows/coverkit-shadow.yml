@@ -1,0 +1,90 @@
+# Cover kit v1.3, SHADOW MODE ONLY (advisor order, 16 Dec 2026). Runs only on pushes to the feature branch; it changes
+# nothing on main, schedules nothing, renders no Reel and calls no Buffer. Two jobs:
+#  - worker-readback (on the render server dxb-render-1): what that worker actually reads from ops/cadence.json
+#    (bootId, configHash, readOK, effective switch per station), the authority ledger's secret created there once,
+#    kept outside every checkout (~/.dxb-coverauth, mode 0600), never printed; facts and a self-test only.
+#  - dubai-fit (GitHub runner): the licensed Dubai Bold fetched read-only into a temp folder outside the workspace
+#    (never committed, uploaded or printed; deleted at the end), kit fit.py --badges with it, and the cover_hook first-try
+#    fit rate over every finished job with Dubai against the bundled Noto figures; kit tests and integration tests.
+name: coverkit-shadow
+
+permissions:
+  contents: read
+
+on:
+  push:
+    branches: [feature/cover-kit-v1-3]
+    paths: ['coverkit/**', '.github/workflows/coverkit-shadow.yml']
+
+concurrency:
+  group: coverkit-shadow
+  cancel-in-progress: false
+
+jobs:
+  worker-readback:
+    runs-on: [self-hosted, dxb-render]
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 1
+          sparse-checkout: |
+            ops
+            coverkit/integration
+      - name: Feature-switch readback (this worker)
+        run: |
+          git fetch -q --depth 1 origin main
+          python3 coverkit/integration/flags.py --generator shadow-readback --expect "$(git show origin/main:ops/cadence.json | sha256sum | cut -d' ' -f1)" | tee "$RUNNER_TEMP/readback.json"
+      - name: Authority ledger on this server (secret created once, never printed)
+        run: |
+          python3 coverkit/integration/authority.py init
+          python3 coverkit/integration/authority.py facts
+          python3 coverkit/integration/authority.py selftest
+
+  dubai-fit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 1
+          sparse-checkout: |
+            ops
+            coverkit
+            jobs/done
+            templates
+      - name: Fonts (read-only temp folder, outside the workspace)
+        env:
+          FONTS_TOKEN: ${{ secrets.FONTS_TOKEN }}
+        run: |
+          repo="$RUNNER_TEMP/dxb-fonts"
+          git clone -q --depth 1 "https://x-access-token:${FONTS_TOKEN}@github.com/mohdeltayer/dxb-fonts.git" "$repo"
+          mkdir -p "$RUNNER_TEMP/dubai"
+          unzip -q -C -j -o "$repo/dubai.zip" 'Dubai-Bold.ttf' -d "$RUNNER_TEMP/dubai"
+          rm -rf "$repo"
+          chmod 0444 "$RUNNER_TEMP/dubai/Dubai-Bold.ttf" && chmod 0555 "$RUNNER_TEMP/dubai"
+          echo "DUBAI=$RUNNER_TEMP/dubai/Dubai-Bold.ttf" >> "$GITHUB_ENV"
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - name: Install (pinned kit requirements) and ffmpeg
+        run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg libraqm0 > /dev/null
+          python -m pip -q install -r coverkit/kit/requirements.txt
+          python -c "from PIL import features; assert features.check('raqm')"
+      - name: Worker readback (this runner)
+        run: python coverkit/integration/flags.py --generator shadow-runner
+      - name: Kit tests (94) and integration tests
+        run: |
+          (cd coverkit/kit && sh check.sh) 2>&1 | tail -5
+          python -W ignore coverkit/integration/test_integration.py 2>&1 | tail -4
+      - name: Dubai Bold, 16 channel chips
+        run: |
+          python coverkit/kit/fit.py --font "$DUBAI" --badges coverkit/kit/channel-badges.json > "$RUNNER_TEMP/badges-dubai.json" || true
+          python coverkit/kit/fit.py --badges coverkit/kit/channel-badges.json > "$RUNNER_TEMP/badges-noto.json" || true
+          python coverkit/integration/fontreport.py badges "$RUNNER_TEMP/badges-noto.json" "$RUNNER_TEMP/badges-dubai.json"
+      - name: cover_hook first-try fit over every finished job, Dubai against Noto
+        run: python coverkit/integration/fontreport.py hooks "$DUBAI"
+      - name: Remove fonts
+        if: always()
+        run: chmod -R u+w "$RUNNER_TEMP/dubai" 2>/dev/null; rm -rf "$RUNNER_TEMP/dubai" "$RUNNER_TEMP/dxb-fonts"
