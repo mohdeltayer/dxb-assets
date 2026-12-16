@@ -1,6 +1,6 @@
 {
  "story": "2026-12-15-vampire-survivors-terraria-final-update-poncle-steam",
- "state": "sent_back",
+ "state": "held",
  "rounds": [
   {
    "at": "2026-12-16T04:51:27Z",
@@ -72,6 +72,34 @@
    ],
    "notes": [],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-16T05:29:32Z",
+   "by": "sonnet-viewer-af4b9a9",
+   "file": "cards/2026-12/vampire-survivors-terraria-final-update-poncle-steam-reel-v4.mp4",
+   "sha": "572ab299a58a0e18155095c0c3975b3bb89d8cdbe23eff799d777e375c0cbef5",
+   "cap_hash": "5c772148ea5e7dd6b3ac150af9ca7745a01b1663d52b840e84601e6b20217e10",
+   "believes": [
+    "poncle announced a new Vampire Survivors expansion, Final Update, a Terraria collaboration",
+    "It is due in February 2027 at a low price, with many Terraria-inspired weapons and armour",
+    "For the 5th anniversary the PC version got official mod support through Steam Workshop"
+   ],
+   "faults": [
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 28.0s",
+     "text": "Final shot shows a pixel-art crowd with burnt-in English text '30+ NEW PLAYABLE CHARACTERS'",
+     "why": "Footage is Vampire Survivors but shows another promo's text, not Workshop or the expansion; harmless to the claim.",
+     "owner": "assets"
+    }
+   ],
+   "notes": [],
+   "result": "held"
   }
- ]
+ ],
+ "held": {
+  "at": "2026-12-16T05:29:32Z",
+  "reason": "footage (assets): Final shot shows a pixel-art crowd with burnt-in English text '30+ NEW PLAYABLE CHARACTERS'"
+ }
 }
