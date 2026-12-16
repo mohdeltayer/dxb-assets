@@ -1,10 +1,32 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-16T21:52:14Z",
- "seq": 1861,
+ "generated_at": "2026-12-16T22:05:32Z",
+ "seq": 1862,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 47357,
+   "source": "Marvel Entertainment (YouTube)",
+   "source_kind": "youtube",
+   "title": "Marvel Contest of Champions at the Avengers: Doomsday World Premiere",
+   "url": "https://www.youtube.com/watch?v=7Phoh6ZDFtk",
+   "published": "2026-12-16T22:00Z",
+   "first_seen": "2026-12-16T22:05:24Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i4.ytimg.com/vi/7Phoh6ZDFtk/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=7Phoh6ZDFtk"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1862
+  }
+ ],
  "recent": [
   {
    "id": 47144,
@@ -673,28 +695,11 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1812
-  },
-  {
-   "id": 45847,
-   "source": "Marvel Entertainment (YouTube)",
-   "source_kind": "youtube",
-   "title": "“You are a team of scrappy antiheroes.”",
-   "url": "https://www.youtube.com/shorts/oOndF3JFNC4",
-   "published": "2026-12-15T21:45Z",
-   "first_seen": "2026-12-15T21:55:04Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i4.ytimg.com/vi/oOndF3JFNC4/hqdefault.jpg"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1811
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-16T21:50:15Z",
+  "last_poll_at": "2026-12-16T22:05:24Z",
   "sources_enabled": 112,
   "sources_ok": 112,
   "sources_failing": 0,
