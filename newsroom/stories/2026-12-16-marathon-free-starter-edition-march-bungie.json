@@ -63,8 +63,13 @@
   },
   "date": {
    "result": "pass",
-   "at": "2026-12-16T23:14:23Z",
-   "what": "deadline 17 Dec 18:00Z (24 h from the first report, 18 h 45 min left)"
+   "at": "2026-12-16T23:15:32Z",
+   "what": "deadline 17 Dec 18:00Z (24 h from the first report, 18 h 44 min left)"
+  },
+  "duplicate": {
+   "result": "pass",
+   "at": "2026-12-16T23:15:33Z",
+   "what": "publer gate (build, server: repository logs and snapshot, 18 posts): 2026-12-16-marathon-free-starter-edition-march-bungie: no scheduled or recent post of this story, game and topic"
   }
  },
  "stations_log": [
@@ -78,6 +83,18 @@
    "at": "2026-12-16T23:14:23Z",
    "what": "deadline 17 Dec 18:00Z (24 h from the first report, 18 h 45 min left)",
    "station": "date"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-16T23:15:32Z",
+   "what": "deadline 17 Dec 18:00Z (24 h from the first report, 18 h 44 min left)",
+   "station": "date"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-16T23:15:33Z",
+   "what": "publer gate (build, server: repository logs and snapshot, 18 posts): 2026-12-16-marathon-free-starter-edition-march-bungie: no scheduled or recent post of this story, game and topic",
+   "station": "duplicate"
   }
  ],
  "first_report_at": "2026-12-16T18:00:00Z",
