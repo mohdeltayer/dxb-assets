@@ -1479,9 +1479,13 @@
    "quick": {
     "state": "published",
     "via": "buffer"
+   },
+   "reel": {
+    "slot": "2026-12-16T07:10:00Z",
+    "state": "scheduled"
    }
   },
-  "note": "quick live 2026-12-16T04:15:00Z; Reel owed",
+  "note": "reel scheduled for 2026-12-16T07:10:00Z (was: quick_out)",
   "published": [
    {
     "kind": "quick",
@@ -1491,8 +1495,9 @@
   ],
   "published_at": "2026-12-16T04:15:00Z",
   "quick_at": "2026-12-16T04:15:00Z",
-  "since": "2026-12-16T04:15:00Z",
-  "state": "quick_out"
+  "since": "2026-12-16T06:52:37Z",
+  "slot": "2026-12-16T07:10:00Z",
+  "state": "scheduled"
  },
  "2026-12-31-diablo-turns-30": {
   "note": "evergreen bank piece dated 31 Dec, qc pass, not yet used (was: built). Ready for 31 Dec only; official Diablo IV stills, qc pass",
