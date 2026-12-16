@@ -1324,21 +1324,28 @@
    },
    "reel": {
     "slot": "2026-12-15T18:00:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "over 2 h past its slot 2026-12-15T18:00:00Z with no proof of publish (was: scheduled)",
+  "note": "reel live 2026-12-15T18:04:21Z (was: overdue)",
   "published": [
    {
     "kind": "quick",
     "published_at": "2026-12-15T16:50:19Z"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-15T18:04:21Z",
+    "via": "buffer"
    }
   ],
   "published_at": "2026-12-15T16:50:19Z",
   "quick_at": "2026-12-15T16:50:19Z",
-  "since": "2026-12-15T20:02:31Z",
+  "reel_at": "2026-12-15T18:04:21Z",
+  "since": "2026-12-15T18:04:21Z",
   "slot": "2026-12-15T18:00:00Z",
-  "state": "overdue"
+  "state": "published"
  },
  "2026-12-15-palworld-side-by-side-1-1-out-now-pocketpair": {
   "commission": "reel",
