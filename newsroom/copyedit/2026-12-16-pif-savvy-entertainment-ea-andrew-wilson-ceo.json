@@ -1,6 +1,6 @@
 {
  "story": "2026-12-16-pif-savvy-entertainment-ea-andrew-wilson-ceo",
- "state": "sent_back",
+ "state": "approved",
  "rounds": [
   {
    "at": "2026-12-16T16:13:49Z",
@@ -41,7 +41,23 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-16T17:40:39Z",
+   "by": "sonnet-a673b3f4",
+   "hash_read": "337e57950abc5f50fa285a3cde2c62e74f46f1685562d41813916098d97530d8",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
- "event": "other"
+ "event": "other",
+ "approval": {
+  "id": "ce-337e57950abc",
+  "hash": "337e57950abc5f50fa285a3cde2c62e74f46f1685562d41813916098d97530d8",
+  "at": "2026-12-16T17:40:39Z",
+  "by": "sonnet-a673b3f4",
+  "round": 3
+ }
 }

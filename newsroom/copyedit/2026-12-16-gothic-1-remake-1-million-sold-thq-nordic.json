@@ -1,6 +1,6 @@
 {
  "story": "2026-12-16-gothic-1-remake-1-million-sold-thq-nordic",
- "state": "sent_back",
+ "state": "approved",
  "rounds": [
   {
    "at": "2026-12-16T17:19:33Z",
@@ -33,7 +33,29 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-16T17:40:39Z",
+   "by": "sonnet-ac4770a2",
+   "hash_read": "8270895e3b40e8651492aa153ed3b2599f517ad8c3ec3e34a990eb6058fbdfcb",
+   "claims": 4,
+   "mechanical_fixed": [
+    {
+     "field": "hook_short",
+     "from": "مليون نسخة من Gothic 1 Remake",
+     "to": "تجاوزت Gothic 1 Remake مليون نسخة"
+    }
+   ],
+   "faults": [],
+   "result": "approved"
   }
  ],
- "event": "other"
+ "event": "other",
+ "approval": {
+  "id": "ce-8270895e3b40",
+  "hash": "8270895e3b40e8651492aa153ed3b2599f517ad8c3ec3e34a990eb6058fbdfcb",
+  "at": "2026-12-16T17:40:39Z",
+  "by": "sonnet-ac4770a2",
+  "round": 3
+ }
 }
