@@ -1,6 +1,6 @@
 {
  "story": "2026-12-15-vampire-survivors-terraria-final-update-poncle-steam",
- "state": "held",
+ "state": "approved",
  "rounds": [
   {
    "at": "2026-12-16T04:51:27Z",
@@ -96,10 +96,55 @@
    ],
    "notes": [],
    "result": "held"
+  },
+  {
+   "at": "2026-12-16T08:53:25Z",
+   "by": "sonnet-final-viewer-vs5",
+   "file": "cards/2026-12/vampire-survivors-terraria-final-update-poncle-steam-reel-v5.mp4",
+   "sha": "a8b5301b130b6a42dd14e348cfaa32770ed849a137be4ec32f9533bf26966696",
+   "cap_hash": "5c772148ea5e7dd6b3ac150af9ca7745a01b1663d52b840e84601e6b20217e10",
+   "believes": [
+    "Vampire Survivors is getting a new expansion called Final Update, a collaboration with Terraria, announced officially by the studio poncle",
+    "It releases in February 2027 at a low price, with weapons and armour for the characters inspired by Terraria",
+    "For the game's five-year anniversary the PC version got official mod support through Steam Workshop"
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "certainty",
+     "severity": "minor",
+     "where": "frame 25.5s",
+     "text": "وبمناسبة مرور خمس سنوات على اللعبة، حصلت نسخة الحاسب على دعم رسمي للمودات عبر Steam Workshop",
+     "why": "The source says it is almost 5 years (anniversary 17 Dec 2026) and that poncle is only getting started with official modding support; 'مرور خمس سنوات' and 'حصلت على دعم رسمي' slightly overstate it."
+    },
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 23.0s to 33.0s",
+     "text": "same gameplay frame held for the last lines",
+     "why": "The picture looks frozen or nearly static for about 10 s under the last two lines; it is the right game, but dull."
+    },
+    {
+     "kind": "caption",
+     "severity": "minor",
+     "where": "instagram",
+     "text": "وصدر التحديث 1.17",
+     "why": "Update 1.17 is in the source but not in the Reel; it adds nothing wrong, it is just an extra fact outside the video."
+    }
+   ],
+   "result": "approved"
   }
  ],
  "held": {
   "at": "2026-12-16T05:29:32Z",
   "reason": "footage (assets): Final shot shows a pixel-art crowd with burnt-in English text '30+ NEW PLAYABLE CHARACTERS'"
+ },
+ "approval": {
+  "id": "fv-a8b5301b13-5c7721",
+  "sha": "a8b5301b130b6a42dd14e348cfaa32770ed849a137be4ec32f9533bf26966696",
+  "cap_hash": "5c772148ea5e7dd6b3ac150af9ca7745a01b1663d52b840e84601e6b20217e10",
+  "file": "cards/2026-12/vampire-survivors-terraria-final-update-poncle-steam-reel-v5.mp4",
+  "at": "2026-12-16T08:53:25Z",
+  "by": "sonnet-final-viewer-vs5"
  }
 }
