@@ -206,9 +206,16 @@
  },
  "stations": {
   "text_fit": {
-   "result": "fixed",
-   "at": "2026-12-16T19:15:45Z",
-   "what": "cover hook: hook_short «ستصدر Squadron 42 في يونيو 2027» dropped a number or the subject; the full hook is used"
+   "result": "pass",
+   "at": "2026-12-16T19:16:40Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-16T19:16:40Z"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-16T19:16:40Z"
   }
  },
  "stations_log": [
@@ -217,9 +224,40 @@
    "at": "2026-12-16T19:15:45Z",
    "what": "cover hook: hook_short «ستصدر Squadron 42 في يونيو 2027» dropped a number or the subject; the full hook is used",
    "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-16T19:16:40Z",
+   "station": "assets"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-16T19:16:40Z",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-16T19:16:40Z",
+   "station": "sound"
   }
  ],
  "names_to_review": [
   "Cloud Imperium Games"
+ ],
+ "max_zoom": 2.0,
+ "line": {
+  "hash": "c7dc58f7bd8fc03a",
+  "done": [
+   "assets",
+   "sound",
+   "text_fit"
+  ],
+  "at": "2026-12-16T19:16:40Z"
+ },
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
  ]
 }
