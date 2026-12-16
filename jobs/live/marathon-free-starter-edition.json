@@ -218,7 +218,16 @@
  "stations": {
   "text_fit": {
    "result": "pass",
-   "at": "2026-12-16T23:22:24Z"
+   "at": "2026-12-16T23:22:51Z"
+  },
+  "assets": {
+   "result": "fixed",
+   "at": "2026-12-16T23:22:51Z",
+   "what": "1 kept key art of another game skipped"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-16T23:22:51Z"
   }
  },
  "stations_log": [
@@ -226,6 +235,41 @@
    "result": "pass",
    "at": "2026-12-16T23:22:24Z",
    "station": "text_fit"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-16T23:22:51Z",
+   "what": "1 kept key art of another game skipped",
+   "station": "assets"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-16T23:22:51Z",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-16T23:22:51Z",
+   "station": "sound"
+  }
+ ],
+ "max_zoom": 2.0,
+ "art_skip": [
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/721960/portrait.png?t=1568077890"
+ ],
+ "line": {
+  "hash": "a43da5a09f6142ab",
+  "done": [
+   "assets",
+   "sound",
+   "text_fit"
+  ],
+  "at": "2026-12-16T23:22:51Z"
+ },
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
   }
  ]
 }

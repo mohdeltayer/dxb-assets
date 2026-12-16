@@ -109,7 +109,7 @@
    }
   ]
  },
- "job": null,
+ "job": "jobs/live/marathon-free-starter-edition.json",
  "done": {
   "date": {
    "result": "pass",
@@ -122,14 +122,33 @@
    "note": "a session gate row of the last 2 hours stands",
    "at": "2026-12-16T23:21:14Z",
    "secs": 0.0
-  }
- },
- "inflight": {
+  },
   "template": {
-   "token": "2026-12-16T23:21:31Z",
-   "since": "2026-12-16T23:21:31Z"
+   "result": "pass",
+   "note": "story file and job built (slip.yml, 49 s)",
+   "at": "2026-12-16T23:22:51Z",
+   "secs": 80.35
+  },
+  "text_fit": {
+   "result": "pass",
+   "note": "",
+   "at": "2026-12-16T23:22:51Z",
+   "secs": 0.02
+  },
+  "assets": {
+   "result": "fixed",
+   "note": "1 kept key art of another game skipped",
+   "at": "2026-12-16T23:22:51Z",
+   "secs": 0.41
+  },
+  "sound": {
+   "result": "pass",
+   "note": "",
+   "at": "2026-12-16T23:22:51Z",
+   "secs": 0.0
   }
  },
+ "inflight": {},
  "work": {},
  "stopped": null,
  "finished_at": null,

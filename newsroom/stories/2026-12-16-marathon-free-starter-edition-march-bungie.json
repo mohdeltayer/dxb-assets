@@ -59,12 +59,21 @@
  "stations": {
   "text_fit": {
    "result": "pass",
-   "at": "2026-12-16T23:22:24Z"
+   "at": "2026-12-16T23:22:51Z"
   },
   "date": {
    "result": "pass",
    "at": "2026-12-16T23:21:48Z",
    "what": "deadline 17 Dec 18:00Z (24 h from the first report, 18 h 38 min left)"
+  },
+  "assets": {
+   "result": "fixed",
+   "at": "2026-12-16T23:22:51Z",
+   "what": "1 kept key art of another game skipped"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-16T23:22:51Z"
   }
  },
  "stations_log": [
@@ -111,6 +120,22 @@
    "at": "2026-12-16T23:21:48Z",
    "what": "deadline 17 Dec 18:00Z (24 h from the first report, 18 h 38 min left)",
    "station": "date"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-16T23:22:51Z",
+   "station": "text_fit"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-16T23:22:51Z",
+   "what": "1 kept key art of another game skipped",
+   "station": "assets"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-16T23:22:51Z",
+   "station": "sound"
   }
  ],
  "first_report_at": "2026-12-16T18:00:00Z",
