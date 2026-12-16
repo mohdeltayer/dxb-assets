@@ -43,7 +43,7 @@ jobs:
 
   dubai-fit:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 200
     steps:
       - uses: actions/checkout@v5
         with:
@@ -85,6 +85,21 @@ jobs:
           python coverkit/integration/fontreport.py badges "$RUNNER_TEMP/badges-noto.json" "$RUNNER_TEMP/badges-dubai.json"
       - name: cover_hook first-try fit over every finished job, Dubai against Noto
         run: python coverkit/integration/fontreport.py hooks "$DUBAI"
+      - name: Shadow replay, about 300 historical stories, with Dubai Bold (no post, no render, no Buffer)
+        timeout-minutes: 150
+        env:
+          COVER_FONT: ${{ env.DUBAI }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/replay"
+          python coverkit/integration/replay_build.py "$RUNNER_TEMP/replay/in" 300 2>&1 | grep -v WARN | tail -3
+          (cd coverkit/kit && python shadow.py "$RUNNER_TEMP/replay/in" "$RUNNER_TEMP/replay/run.csv" --work "$RUNNER_TEMP/replay/work")
+          python coverkit/integration/replay_report.py "$RUNNER_TEMP/replay/run.csv" "$RUNNER_TEMP/replay/replay-index.json" "$RUNNER_TEMP/replay/work" "$RUNNER_TEMP/replay/report"
+          cp "$RUNNER_TEMP/replay/run.csv" "$RUNNER_TEMP/replay/replay-index.json" "$RUNNER_TEMP/replay/report/"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: coverkit-replay-dubai
+          path: ${{ runner.temp }}/replay/report
+          retention-days: 7
       - name: Remove fonts
         if: always()
         run: chmod -R u+w "$RUNNER_TEMP/dubai" 2>/dev/null; rm -rf "$RUNNER_TEMP/dubai" "$RUNNER_TEMP/dxb-fonts"

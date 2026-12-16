@@ -97,7 +97,9 @@ def build(outdir, limit=300):
     shutil.copy(REPO / 'templates/digi-mark.jpg', outdir / 'mark.jpg')
     keep = json.loads((REPO / 'templates/assets/game-art.json').read_text())
     net = cv.FaceDetectorYN.create(str(REPO / 'coverkit/kit/yunet.onnx'), '', (900, 1600), 0.6)
-    font = Type()
+    import os
+    cover_font = os.environ.get('COVER_FONT')   # the licensed face on the runner (read-only temp file), else bundled Noto
+    font = Type(cover_font) if cover_font else Type()
     jobs = []
     for p in (REPO / 'jobs/done').glob('*.json'):
         try:
@@ -152,6 +154,8 @@ def build(outdir, limit=300):
         corr = corr[:3]
         side = {'storyId': story, 'layout': layout, 'lines': lines, 'badge': badge, 'logo': 'mark.jpg',
                 'risk': 'routine', 'generatorSession': 'shadow-replay', 'corrections': corr}
+        if cover_font:
+            side['fontPath'] = cover_font
         (outdir / f'{base}.json').write_text(json.dumps(side, ensure_ascii=False))
         made.append({'item': base, 'story': story, 'game': game, 'genre': j.get('genre'), 'faces': n, 'layout': layout,
                      'hook_first_try': hook.get('status'), 'hook_reason': hook.get('reason'), 'art': urls[0][0],
