@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-16T05:52:13Z",
- "seq": 1829,
+ "generated_at": "2026-12-16T06:52:14Z",
+ "seq": 1830,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [],
  "recent": [
@@ -1343,99 +1343,37 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1752
-  },
-  {
-   "id": 44752,
-   "source": "Marvel Entertainment (YouTube)",
-   "source_kind": "youtube",
-   "title": "Chris Hemsworth on Thor's Journey to Doomsday | Avengers: Doomsday World Premiere",
-   "url": "https://www.youtube.com/watch?v=N_6cdz9mk6Y",
-   "published": "2026-12-15T06:15Z",
-   "first_seen": "2026-12-15T06:30:14Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i3.ytimg.com/vi/N_6cdz9mk6Y/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=N_6cdz9mk6Y"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1750
-  },
-  {
-   "id": 44749,
-   "source": "Marvel Entertainment (YouTube)",
-   "source_kind": "youtube",
-   "title": "Robert Downey Jr. on Returning to the MCU as Doctor Doom! | Avengers: Doomsday World Premiere",
-   "url": "https://www.youtube.com/watch?v=JOIYVrnuGgM",
-   "published": "2026-12-15T06:00Z",
-   "first_seen": "2026-12-15T06:20:04Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i3.ytimg.com/vi/JOIYVrnuGgM/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=JOIYVrnuGgM"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1749
-  },
-  {
-   "id": 44733,
-   "source": "Marvel Entertainment (YouTube)",
-   "source_kind": "youtube",
-   "title": "Team up and stand together.",
-   "url": "https://www.youtube.com/shorts/W7GI1rvoAps",
-   "published": "2026-12-15T05:35Z",
-   "first_seen": "2026-12-15T06:00:14Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i4.ytimg.com/vi/W7GI1rvoAps/hqdefault.jpg"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1748
-  },
-  {
-   "id": 44732,
-   "source": "Marvel Entertainment (YouTube)",
-   "source_kind": "youtube",
-   "title": "AVENGERS: DOOMSDAY WORLD PREMIERE RED CARPET",
-   "url": "https://www.youtube.com/watch?v=Dj0l04Qd2Qc",
-   "published": "2026-12-15T05:39Z",
-   "first_seen": "2026-12-15T06:00:14Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i1.ytimg.com/vi/Dj0l04Qd2Qc/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=Dj0l04Qd2Qc"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1748
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-16T05:50:14Z",
+  "last_poll_at": "2026-12-16T06:50:14Z",
   "sources_enabled": 112,
-  "sources_ok": 90,
-  "sources_failing": 4,
+  "sources_ok": 87,
+  "sources_failing": 22,
   "failed": [
-   "Electronic Arts (YouTube) (HTTP 503, 2x)",
+   "Bethesda (YouTube) (HTTP 503, 2x)",
+   "Blizzard (YouTube) (HTTP 503, 2x)",
+   "Bungie (YouTube) (HTTP 503, 2x)",
+   "CD PROJEKT RED (YouTube) (HTTP 503, 2x)",
+   "Call of Duty (YouTube) (HTTP 503, 2x)",
+   "Capcom USA (YouTube) (HTTP 503, 2x)",
+   "EA SPORTS FC (YouTube) (HTTP 503, 2x)",
+   "Electronic Arts (YouTube) (HTTP 503, 4x)",
    "Epic Games site (Google News) (HTTP 429, 2x)",
-   "PlayStation (YouTube) (HTTP 503, 2x)",
-   "Xbox (YouTube) (HTTP 503, 2x)"
+   "Fortnite (YouTube) (HTTP 503, 2x)",
+   "Konami (YouTube) (HTTP 503, 2x)",
+   "Nintendo of America (YouTube) (HTTP 503, 3x)",
+   "PlayStation (YouTube) (HTTP 503, 4x)",
+   "PlayStation MENA (YouTube) (HTTP 503, 2x)",
+   "PlayStation Middle East (YouTube) (HTTP 503, 2x)",
+   "Pokemon (YouTube) (HTTP 503, 2x)",
+   "Rockstar Games (YouTube) (HTTP 503, 2x)",
+   "SEGA (YouTube) (HTTP 503, 2x)",
+   "Square Enix (YouTube) (HTTP 503, 2x)",
+   "Steam (YouTube) (HTTP 503, 2x)",
+   "Ubisoft (YouTube) (HTTP 503, 2x)",
+   "Xbox (YouTube) (HTTP 503, 3x)"
   ]
  }
 }
