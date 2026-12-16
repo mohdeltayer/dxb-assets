@@ -45,3 +45,8 @@ no_source with what it searched; the editor runs its own search and confirms (`"
 Single outlet; no primary read; no written primary; the date only in a video; an Arabic relay that was traced; waiting
 for a statement; age under 48 hours when Arabic outlets have not carried it; no trailer (stills or the showcase
 layout); variety (it decides the order, not whether a story runs). Excluded sources (8 Nov) stay excluded.
+
+
+## Filing rule (Mohammad, 16 Dec 2026)
+
+Console and feature updates for a known game (40 Hz, 60 or 120 fps, VRR, HDR, resolution, native Switch 2, PS5 Pro or Xbox versions, cross-play or cross-save, Arabic added) are filed as minor, with the developer's patch notes or post as primary. Every Not filed item carries a three or four word reason ("already filed <date>", "no new fact", "not gaming", "opinion only", "spoilers", "list only"); "minor" is never a reason: file it. Overnight digests at most 3 hours apart while new items exist.

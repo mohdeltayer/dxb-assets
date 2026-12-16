@@ -63,6 +63,8 @@ handoffs come before the scout and only Mohammad drops one. No silent holds: a c
 currency the store returns (Xbox and PS Store UAE in USD, Xbox Saudi in SAR), never converted. Lists:
 `newsroom/sources.md`. [Coverage over caution; Scout additive trial]
 
+**Console and feature updates are filed; every unfiled item has a reason** (Mohammad, 16 Dec 2026; case: Warframe on Switch 2 adding a 40 Hz mode and docked VRR, GoNintendo 22:23 Dubai on 15 Dec, listed under Not filed with no reason). 1. Performance and feature updates for a known game on a current console are stories, filed as minor: new frame-rate or display modes (40 Hz, 60 or 120 fps, VRR, HDR), resolution upgrades, native Switch 2, PS5 Pro or Xbox versions, cross-play or cross-save added, Arabic language added; the primary is the developer's patch notes or post when it can be found. 2. Every item under Not filed carries its own reason in three or four words ("already filed <date>", "no new fact", "not gaming", "opinion only", "spoilers", "list only"); an item with no reason is not allowed, and when the only reason would be "minor" it is filed as minor (production decides what is too small). 3. A console or platform update is never skipped only because it is small; when unsure, file it as minor. 4. Overnight, never more than 3 hours between digests while new items exist.
+
 **Excluded:** Al Jazeera and every affiliated outlet, institute or platform, on any topic, also through republishers.
 [Verify against primary sources]
 
