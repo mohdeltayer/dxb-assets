@@ -1,10 +1,11 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-16T18:30:15Z",
- "seq": 1857,
+ "generated_at": "2026-12-16T18:52:14Z",
+ "seq": 1858,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [
+ "items": [],
+ "recent": [
   {
    "id": 47144,
    "source": "Nintendo US",
@@ -16,9 +17,7 @@
    "media": [],
    "breaking_source": true,
    "breaking_seq": 1857
-  }
- ],
- "recent": [
+  },
   {
    "id": 47143,
    "source": "PlayStation (YouTube)",
@@ -907,28 +906,11 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1797
-  },
-  {
-   "id": 45657,
-   "source": "Marvel Entertainment (YouTube)",
-   "source_kind": "youtube",
-   "title": "Hello from Hayley Atwell at the World Premiere of Avengers: Doomsday 👋",
-   "url": "https://www.youtube.com/shorts/GGfyzxubkKQ",
-   "published": "2026-12-15T18:25Z",
-   "first_seen": "2026-12-15T18:35:14Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i4.ytimg.com/vi/GGfyzxubkKQ/hqdefault.jpg"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1795
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-16T18:30:15Z",
+  "last_poll_at": "2026-12-16T18:50:14Z",
   "sources_enabled": 112,
   "sources_ok": 112,
   "sources_failing": 0,
