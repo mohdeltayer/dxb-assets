@@ -1,0 +1,125 @@
+{
+ "stories": 266,
+ "verdicts": {
+  "BLOCK": 108,
+  "ERROR": 21,
+  "REVIEW": 119,
+  "TECHNICAL_PASS": 18
+ },
+ "by_layout": {
+  "scene|REVIEW": 115,
+  "scene|BLOCK": 108,
+  "solo|TECHNICAL_PASS": 18,
+  "scene|ERROR": 17,
+  "solo|ERROR": 4,
+  "solo|REVIEW": 4
+ },
+ "attempts": {
+  "0": 171,
+  "1": 68,
+  "2": 27
+ },
+ "fit_sizes": {
+  "112": 81,
+  "100": 14,
+  "96": 14,
+  "108": 14,
+  "104": 18
+ },
+ "top_reasons": [
+  [
+   "REVIEW",
+   "preflight",
+   "DETAIL_UNVERIFIED",
+   113
+  ],
+  [
+   "TECHNICAL_PASS",
+   "preflight",
+   "",
+   18
+  ],
+  [
+   "ERROR",
+   "fit",
+   "Exactly two lines",
+   13
+  ],
+  [
+   "ERROR",
+   "fit",
+   "Invalid line",
+   8
+  ],
+  [
+   "BLOCK",
+   "fit",
+   "[[], [{\"width\": 1001, \"height\": 94, \"ove",
+   3
+  ],
+  [
+   "BLOCK",
+   "fit",
+   "[[], [{\"width\": 1143, \"height\": 94, \"ove",
+   3
+  ],
+  [
+   "REVIEW",
+   "preflight",
+   "EYE_POSITION",
+   2
+  ],
+  [
+   "BLOCK",
+   "fit",
+   "[[], [{\"width\": 1090, \"height\": 94, \"ove",
+   2
+  ],
+  [
+   "BLOCK",
+   "fit",
+   "[[], [{\"width\": 1179, \"height\": 109, \"ov",
+   1
+  ],
+  [
+   "BLOCK",
+   "fit",
+   "[[], [{\"width\": 1122, \"height\": 115, \"ov",
+   1
+  ],
+  [
+   "BLOCK",
+   "fit",
+   "[[], [{\"width\": 1054, \"height\": 96, \"ove",
+   1
+  ],
+  [
+   "BLOCK",
+   "fit",
+   "[[], [{\"width\": 1773, \"height\": 112, \"ov",
+   1
+  ],
+  [
+   "BLOCK",
+   "fit",
+   "[[], [{\"width\": 1738, \"height\": 133, \"ov",
+   1
+  ],
+  [
+   "BLOCK",
+   "fit",
+   "[[], [{\"width\": 457, \"height\": 94, \"over",
+   1
+  ],
+  [
+   "BLOCK",
+   "fit",
+   "[[], [{\"width\": 1059, \"height\": 133, \"ov",
+   1
+  ]
+ ],
+ "seconds_p50": 0.758,
+ "seconds_p95": 1.312,
+ "peak_mib_max": 317.37,
+ "peak_mib_p95": 278.72
+}
