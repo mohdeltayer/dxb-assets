@@ -1453,9 +1453,13 @@
    "quick": {
     "state": "published",
     "via": "buffer"
+   },
+   "reel": {
+    "slot": "2026-12-16T09:30:00Z",
+    "state": "scheduled"
    }
   },
-  "note": "quick live 2026-12-15T19:28:30Z; Reel owed",
+  "note": "reel scheduled for 2026-12-16T09:30:00Z (was: quick_out)",
   "published": [
    {
     "kind": "quick",
@@ -1465,8 +1469,9 @@
   ],
   "published_at": "2026-12-15T19:28:30Z",
   "quick_at": "2026-12-15T19:28:30Z",
-  "since": "2026-12-15T19:28:30Z",
-  "state": "quick_out"
+  "since": "2026-12-16T09:15:23Z",
+  "slot": "2026-12-16T09:30:00Z",
+  "state": "scheduled"
  },
  "2026-12-15-warframe-switch-2-40hz-vrr-update-45": {
   "commission": "reel",
