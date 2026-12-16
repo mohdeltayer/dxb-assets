@@ -12,66 +12,105 @@
  "split_fallback": "ladder",
  "footage": [
   {
-   "file": "gothic-1-remake-ps5-japan-delay-famitsu-launch-trailer.mp4",
+   "file": "gothic-1-remake-1-million-sold-fresh-showcase-2025-trailer.mp4",
    "steam": 1297900,
-   "trailer": "Launch Trailer",
-   "trailer_id": "1297900"
+   "trailer": "Showcase 2025 Trailer",
+   "start": 0,
+   "seconds": 120,
+   "published": "2034-09-26"
   },
   {
    "file": "gothic-1-remake-ps5-japan-delay-famitsu-accolades-trailer.mp4",
    "steam": 1297900,
    "trailer": "Accolades Trailer",
    "trailer_id": "1297900"
-  },
-  {
-   "file": "gothic-1-remake-ps5-japan-delay-famitsu-pre-order-trailer.mp4",
-   "steam": 1297900,
-   "trailer": "Pre-Order Trailer",
-   "trailer_id": "1297900"
   }
  ],
  "shots": [
   [
-   "gothic-1-remake-ps5-japan-delay-famitsu-launch-trailer.mp4",
-   "auto",
+   "gothic-1-remake-1-million-sold-fresh-showcase-2025-trailer.mp4",
+   3.25,
    3.8,
-   null
+   [
+    [
+     0.0,
+     0.487
+    ]
+   ]
   ],
   [
-   "gothic-1-remake-ps5-japan-delay-famitsu-launch-trailer.mp4",
-   "auto",
+   "gothic-1-remake-1-million-sold-fresh-showcase-2025-trailer.mp4",
+   6.0,
    2.35,
-   null
+   [
+    [
+     0.0,
+     0.516
+    ]
+   ]
   ],
   [
-   "gothic-1-remake-ps5-japan-delay-famitsu-launch-trailer.mp4",
-   "auto",
+   "gothic-1-remake-1-million-sold-fresh-showcase-2025-trailer.mp4",
+   10.0,
    2.35,
-   null
+   [
+    [
+     0.0,
+     0.456
+    ]
+   ]
   ],
   [
-   "gothic-1-remake-ps5-japan-delay-famitsu-launch-trailer.mp4",
-   "auto",
+   "gothic-1-remake-1-million-sold-fresh-showcase-2025-trailer.mp4",
+   14.0,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.453
+    ]
+   ]
   ],
   [
-   "gothic-1-remake-ps5-japan-delay-famitsu-launch-trailer.mp4",
-   "auto",
+   "gothic-1-remake-1-million-sold-fresh-showcase-2025-trailer.mp4",
+   18.0,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.301
+    ],
+    [
+     1.263,
+     0.767
+    ]
+   ]
   ],
   [
-   "gothic-1-remake-ps5-japan-delay-famitsu-launch-trailer.mp4",
-   "auto",
+   "gothic-1-remake-1-million-sold-fresh-showcase-2025-trailer.mp4",
+   22.0,
    2.56,
-   null
+   [
+    [
+     0.0,
+     0.544
+    ]
+   ]
   ],
   [
-   "gothic-1-remake-ps5-japan-delay-famitsu-launch-trailer.mp4",
-   "auto",
-   2.56,
-   null
+   "gothic-1-remake-1-million-sold-fresh-showcase-2025-trailer.mp4",
+   26.0,
+   1.26,
+   [
+    [
+     0.0,
+     0.279
+    ],
+    [
+     1.296,
+     0.498
+    ]
+   ]
   ]
  ],
  "lines": [
@@ -140,13 +179,13 @@
  "source": "ثي إتش كيو نورديك (THQ Nordic)",
  "date": "16 Dec 2026",
  "theme": "emerald",
- "style": null,
+ "style": "lines",
  "template": "trailer",
- "skin": "fantasy",
+ "skin": "house",
  "cut": false,
  "track": [
-  "gothic-1-remake-ps5-japan-delay-famitsu-launch-trailer.mp4",
-  0.0
+  "gothic-1-remake-1-million-sold-fresh-showcase-2025-trailer.mp4",
+  2.0
  ],
  "track_from_first_shot": true,
  "angle": null,
@@ -184,6 +223,14 @@
   "text_fit": {
    "result": "pass",
    "at": "2026-12-16T17:37:56Z"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-16T18:01:09Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-16T18:01:09Z"
   }
  },
  "stations_log": [
@@ -191,10 +238,67 @@
    "result": "pass",
    "at": "2026-12-16T17:37:56Z",
    "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-16T18:01:09Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-16T18:01:09Z",
+   "station": "assets"
   }
  ],
  "hook_names": [
   "Gothic",
   "Gothic 1 Remake"
- ]
+ ],
+ "opener": {
+  "auto": true
+ },
+ "layout": "showcase",
+ "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+ "showcase_bg": "blur",
+ "showcase_rows": 3,
+ "showcase_fit": "full",
+ "story_blocks": true,
+ "head_size": 76,
+ "jingle": "launch",
+ "sound": "launch",
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "max_zoom": 2.0,
+ "freshness": {
+  "assets": [
+   {
+    "file": "gothic-1-remake-ps5-japan-delay-famitsu-launch-trailer.mp4",
+    "kind": "video",
+    "date": "2026-06-02",
+    "how": "steam upload stamp"
+   },
+   {
+    "file": "gothic-1-remake-ps5-japan-delay-famitsu-accolades-trailer.mp4",
+    "kind": "video",
+    "date": "2026-06-22",
+    "how": "steam upload stamp"
+   },
+   {
+    "file": "gothic-1-remake-ps5-japan-delay-famitsu-pre-order-trailer.mp4",
+    "kind": "video",
+    "date": "2026-04-01",
+    "how": "steam upload stamp"
+   }
+  ],
+  "latest_release": "2026-06-05",
+  "actions": [
+   "newer official trailer first: «Showcase 2025 Trailer» (2034-09-26); older than the release (2026-06-05): gothic-1-remake-ps5-japan-delay-famitsu-launch-trailer.mp4, gothic-1-remake-ps5-japan-delay-famitsu-pre-order-trailer.mp4",
+   "older videos left out (the server picks the shots)"
+  ],
+  "secs": 1.2
+ }
 }
