@@ -4,28 +4,46 @@
   "shooter",
   "sci-fi"
  ],
- "skin": "scifi",
+ "skin": "house",
  "game": "Warframe",
  "game_key": "warframe",
  "game_short": "Warframe",
  "theme": "stylized",
  "track": [
   "warframe-tau-launch-trailer.mp4",
-  6.5
+  6.3
  ],
  "track_from_first_shot": true,
  "shots": [
   [
    "warframe-tau-launch-trailer.mp4",
    6.3,
-   3.5,
-   null
+   2.19,
+   [
+    [
+     0.0,
+     0.566
+    ],
+    [
+     2.233,
+     0.631
+    ]
+   ]
   ],
   [
    "warframe-tau-launch-trailer.mp4",
    9.8,
-   2.4,
-   null
+   3.71,
+   [
+    [
+     0.0,
+     0.631
+    ],
+    [
+     0.5,
+     0.361
+    ]
+   ]
   ],
   [
    "wf-ss-0.jpg",
@@ -34,32 +52,54 @@
    null
   ],
   [
-   "warframe-tau-launch-trailer.mp4",
-   14.4,
+   "wf-ss-3.jpg",
+   null,
    2.2,
    null
   ],
   [
    "wf-ss-1.jpg",
    null,
-   2.6,
+   3.57,
    null
   ],
   [
    "warframe-tau-launch-trailer.mp4",
    19.2,
-   2.1,
-   null
+   1.13,
+   [
+    [
+     0.0,
+     0.414
+    ],
+    [
+     1.167,
+     0.077
+    ]
+   ]
   ],
   [
    "warframe-tau-launch-trailer.mp4",
-   21.3,
+   21.55,
    1.9,
-   null
+   [
+    [
+     0.0,
+     0.292
+    ],
+    [
+     0.567,
+     0.171
+    ],
+    [
+     1.6,
+     1.0
+    ]
+   ]
   ],
   [
-   "warframe-tau-launch-trailer.mp4",
-   23.2,
+   "wf-hero.jpg",
+   null,
    3.0,
    null
   ],
@@ -67,18 +107,36 @@
    "warframe-tau-launch-trailer.mp4",
    26.2,
    2.0,
-   null
+   [
+    [
+     0.0,
+     0.534
+    ],
+    [
+     0.867,
+     0.207
+    ]
+   ]
   ],
   [
    "warframe-tau-launch-trailer.mp4",
-   28.2,
-   1.8,
-   null
+   28.77,
+   1.23,
+   [
+    [
+     0.0,
+     0.165
+    ],
+    [
+     0.533,
+     0.545
+    ]
+   ]
   ],
   [
    "wf-ss-2.jpg",
    null,
-   3.2,
+   3.77,
    null
   ],
   [
@@ -142,6 +200,22 @@
    "shows": "Warframe",
    "game": "Warframe",
    "exact_game_ok": true
+  },
+  {
+   "file": "wf-ss-3.jpg",
+   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/230410/ss_29355e0546599c72002b34b42fe952329df61c2e.1920x1080.jpg?t=1796961151",
+   "credit": "صورة رسمية من صفحة اللعبة على Steam",
+   "shows": "Warframe",
+   "game": "Warframe",
+   "exact_game_ok": true
+  },
+  {
+   "file": "wf-hero.jpg",
+   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/230410/library_hero.jpg",
+   "credit": "صورة رسمية من صفحة اللعبة على Steam",
+   "shows": "Warframe",
+   "game": "Warframe",
+   "exact_game_ok": true
   }
  ],
  "name": "warframe-switch-2-40hz-vrr-update-45",
@@ -191,7 +265,7 @@
   "GoNintendo 15 Dec citing RPG Site"
  ],
  "built_by": "p1",
- "out": "cards/2026-12/warframe-switch-2-40hz-vrr-update-45-reel-v2.mp4",
+ "out": "cards/2026-12/warframe-switch-2-40hz-vrr-update-45-reel-v3.mp4",
  "text_fit": {
   "fitted": true,
   "result": "pass"
@@ -200,6 +274,14 @@
   "text_fit": {
    "result": "pass",
    "at": "2026-12-16T09:12:24Z"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-16T10:02:17Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-16T10:02:17Z"
   }
  },
  "stations_log": [
@@ -207,6 +289,16 @@
    "result": "pass",
    "at": "2026-12-16T09:12:24Z",
    "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-16T10:02:17Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-16T10:02:17Z",
+   "station": "assets"
   }
  ],
  "names_to_review": [
@@ -287,7 +379,83 @@
   ]
  ],
  "rerender": {
-  "reason": "v1 final viewing: the code flag found plain dark ground around the trailer at 10.1 s and 16.8 s (two near-black trailer moments, so the blurred backdrop went dark)",
-  "note": "v2: those two shots (trailer 12.2 s and 16.6 s) replaced by two official Warframe Steam screenshots; texts and timing unchanged"
+  "reason": "v2 final viewing: the body-ground check still read plain ground at 30% and 50% of the body, two dark trailer scenes (14.4 s and 23.2 s) whose blurred backdrop reads as flat",
+  "note": "v3: those two shots replaced by an official Steam screenshot and Warframe's Steam key art; texts and timing unchanged"
+ },
+ "opener": {
+  "auto": true
+ },
+ "layout": "showcase",
+ "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+ "showcase_bg": "blur",
+ "showcase_rows": 3,
+ "showcase_fit": "full",
+ "story_blocks": true,
+ "head_size": 76,
+ "style": "lines",
+ "jingle": "neon",
+ "sound": "neon",
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "distinct_pictures": 7,
+ "max_zoom": 2.0,
+ "freshness": {
+  "assets": [
+   {
+    "file": "warframe-tau-launch-trailer.mp4",
+    "kind": "video",
+    "date": "2026-12-09",
+    "how": "published"
+   },
+   {
+    "file": "wf-ss-4.jpg",
+    "kind": "image",
+    "date": "2021-12-15",
+    "how": "last-modified"
+   },
+   {
+    "file": "wf-ss-5.jpg",
+    "kind": "image",
+    "date": "2021-12-15",
+    "how": "last-modified"
+   },
+   {
+    "file": "wf-ss-2.jpg",
+    "kind": "image",
+    "date": "2021-12-15",
+    "how": "last-modified"
+   },
+   {
+    "file": "wf-ss-0.jpg",
+    "kind": "image",
+    "date": "2021-12-15",
+    "how": "last-modified"
+   },
+   {
+    "file": "wf-ss-1.jpg",
+    "kind": "image",
+    "date": "2021-12-15",
+    "how": "last-modified"
+   },
+   {
+    "file": "wf-ss-3.jpg",
+    "kind": "image",
+    "date": "2021-12-15",
+    "how": "last-modified"
+   },
+   {
+    "file": "wf-hero.jpg",
+    "kind": "image",
+    "date": "2025-10-15",
+    "how": "last-modified"
+   }
+  ],
+  "latest_release": null,
+  "actions": [],
+  "secs": 0.1
  }
 }
