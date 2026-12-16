@@ -49,22 +49,22 @@
  "source_type": "primary",
  "footage": "Official video from the resolver (steam:2807960): 2807960",
  "beat": "news",
- "spoken": "أعلن صندوق الاستثمارات العامة السعودي عن شركة Savvy Entertainment، التي تنوي ضم إلكترونيك آرتس (EA) إلى جانب Scopely و ESL FACEIT Group. ويتولى أندرو ويلسون (Andrew Wilson) رئاستها التنفيذية مع بقائه الرئيس التنفيذي لشركة EA. وإعادة الهيكلة مقترحة، وستتم على مراحل مع استيفاء المتطلبات التنظيمية والقانونية.",
+ "spoken": "تنوي الشركة الجديدة ضم شركة EA إلى جانب Scopely و ESL FACEIT Group، في إعادة هيكلة مقترحة تتم على مراحل. ويتولى أندرو ويلسون (Andrew Wilson) رئاستها التنفيذية مع بقائه الرئيس التنفيذي لشركة EA، بحسب بيان الصندوق.",
  "slip": {
   "tier": 1,
   "expires": "2026-12-17T13:00Z",
-  "built_at": "2026-12-16T17:31:13Z"
+  "built_at": "2026-12-16T17:33:57Z"
  },
  "stations": {
   "text_fit": {
-   "result": "pass",
-   "at": "2026-12-16T17:31:13Z",
-   "what": "cover hook: no form fits two lines by the estimate; the cover's own font check decides"
+   "result": "fixed",
+   "at": "2026-12-16T17:33:57Z",
+   "what": "lines 1-5: re-broken at whole clauses; lines 1-5: a long clause re-broken at a phrase boundary; lines 1-5: smaller text block: 48 px; lines 1-5: reading time: two whole clauses share one line; cover hook: no form fits two lines by the estim"
   },
   "date": {
    "result": "fixed",
-   "at": "2026-12-16T17:30:37Z",
-   "what": "only a relay's or a read time before it (16 Dec 13:16Z): 6 h before it, within its day; first report 16 Dec 07:16Z (was 16 Dec 13:16Z: a relay's time); deadline 17 Dec 07:16Z (24 h from the first report, 13 h 45 min left), Big"
+   "at": "2026-12-16T17:33:29Z",
+   "what": "only a relay's or a read time before it (16 Dec 13:16Z): 6 h before it, within its day; first report 16 Dec 07:16Z (was 16 Dec 13:16Z: a relay's time); deadline 17 Dec 07:16Z (24 h from the first report, 13 h 42 min left), Big"
   }
  },
  "stations_log": [
@@ -79,11 +79,23 @@
    "at": "2026-12-16T17:30:37Z",
    "what": "only a relay's or a read time before it (16 Dec 13:16Z): 6 h before it, within its day; first report 16 Dec 07:16Z (was 16 Dec 13:16Z: a relay's time); deadline 17 Dec 07:16Z (24 h from the first report, 13 h 45 min left), Big",
    "station": "date"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-16T17:33:57Z",
+   "what": "lines 1-5: re-broken at whole clauses; lines 1-5: a long clause re-broken at a phrase boundary; lines 1-5: smaller text block: 48 px; lines 1-5: reading time: two whole clauses share one line; cover hook: no form fits two lines by the estim",
+   "station": "text_fit"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-16T17:33:29Z",
+   "what": "only a relay's or a read time before it (16 Dec 13:16Z): 6 h before it, within its day; first report 16 Dec 07:16Z (was 16 Dec 13:16Z: a relay's time); deadline 17 Dec 07:16Z (24 h from the first report, 13 h 42 min left), Big",
+   "station": "date"
   }
  ],
  "deadline": "2026-12-17T07:16:00Z",
  "ledger_find": {
-  "at": "2026-12-16T17:31:14Z",
+  "at": "2026-12-16T17:33:57Z",
   "words": [
    "battlefield",
    "6"
