@@ -33,7 +33,7 @@
    }
   ],
   "first_report": "Entertainment Weekly exclusive, relayed by PlayGround.ru on Steam news 16 Dec 2026 15:50Z",
-  "first_report_at": "2026-12-16T15:50:00Z",
+  "first_report_at": "2026-12-16T09:50:00Z",
   "first_report_search": [
    "Steam news app 4045720 (read): earliest relay 15:50Z citing Entertainment Weekly",
    "Steam store page app 4045720 (read): release date 30 Jun 2027, Official Release Date Trailer",
@@ -88,14 +88,49 @@
    },
    "texts_sha": "445c2e3849e05302",
    "note": "model review not run: no ANTHROPIC_API_KEY on the server; the mechanical house pass only (Latin-first lines, digits, dashes, hashtags)"
-  }
+  },
+  "deadline": "2026-12-17T09:50:00Z",
+  "stations": {
+   "date": {
+    "result": "fixed",
+    "at": "2026-12-16T19:18:02Z",
+    "what": "only a relay's or a read time before it (16 Dec 15:50Z): 6 h before it, within its day; first report 16 Dec 09:50Z (was 16 Dec 15:50Z: a relay's time); deadline 17 Dec 09:50Z (24 h from the first report, 14 h 31 min left), Big"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "fixed",
+    "at": "2026-12-16T19:18:02Z",
+    "what": "only a relay's or a read time before it (16 Dec 15:50Z): 6 h before it, within its day; first report 16 Dec 09:50Z (was 16 Dec 15:50Z: a relay's time); deadline 17 Dec 09:50Z (24 h from the first report, 14 h 31 min left), Big",
+    "station": "date"
+   }
+  ]
  },
  "job": null,
- "done": {},
- "inflight": {},
+ "done": {
+  "date": {
+   "result": "fixed",
+   "note": "only a relay's or a read time before it (16 Dec 15:50Z): 6 h before it, within its day; first report 16 Dec 09:50Z (was 16 Dec 15:50Z: a relay's time); deadline 17 Dec 09:50Z (24 h from the first report, 14 h 31 min left), Big",
+   "at": "2026-12-16T19:18:02Z",
+   "secs": 0.0
+  },
+  "duplicate": {
+   "result": "pass",
+   "note": "a session gate row of the last 2 hours stands",
+   "at": "2026-12-16T19:18:03Z",
+   "secs": 0.01
+  }
+ },
+ "inflight": {
+  "template": {
+   "token": "2026-12-16T19:18:17Z",
+   "since": "2026-12-16T19:18:17Z"
+  }
+ },
  "work": {},
  "stopped": null,
  "finished_at": null,
  "big": true,
- "first_report_at": "2026-12-16T15:50:00Z"
+ "first_report_at": "2026-12-16T09:50:00Z",
+ "deadline": "2026-12-17T09:50:00Z"
 }
