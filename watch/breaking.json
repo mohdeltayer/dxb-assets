@@ -1,10 +1,28 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-15T23:52:11Z",
- "seq": 1818,
+ "generated_at": "2026-12-16T00:00:18Z",
+ "seq": 1819,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 45963,
+   "source": "Marvel Entertainment (YouTube)",
+   "source_kind": "youtube",
+   "title": "“Daddy’s about to talk.”",
+   "url": "https://www.youtube.com/shorts/PWCyH0drnNQ",
+   "published": "2026-12-15T23:45Z",
+   "first_seen": "2026-12-16T00:00:15Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i1.ytimg.com/vi/PWCyH0drnNQ/hqdefault.jpg"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1819
+  }
+ ],
  "recent": [
   {
    "id": 45960,
@@ -1601,7 +1619,7 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-15T23:50:04Z",
+  "last_poll_at": "2026-12-16T00:00:15Z",
   "sources_enabled": 112,
   "sources_ok": 111,
   "sources_failing": 1,
