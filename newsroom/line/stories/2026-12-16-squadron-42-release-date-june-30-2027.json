@@ -149,19 +149,26 @@
    "note": "rendered squadron-42-release-date-june-2027-reel-v1.mp4, qc pass",
    "at": "2026-12-16T19:59:25Z",
    "secs": 2296.81
-  }
- },
- "inflight": {
+  },
   "schedule": {
-   "token": "2026-12-16T19:59:29Z",
-   "since": "2026-12-16T19:59:29Z"
+   "result": "fallback",
+   "note": "held: final viewing hard flag cover_not_full (body backdrop read as plain ground at 11.1 s and 15.5 s): the trailer is dark space footage and its blurred backdrop at dim 0.5 matches our ground; the official screenshots are as dark (mean 36 ",
+   "at": "2026-12-16T20:03:57Z",
+   "secs": 268.02
   }
  },
+ "inflight": {},
  "work": {},
- "stopped": null,
+ "stopped": {
+  "station": "schedule",
+  "reason": "hold",
+  "note": "held: final viewing hard flag cover_not_full (body backdrop read as plain ground at 11.1 s and 15.5 s): the trailer is dark space footage and its blurred backdrop at dim 0.5 matches our ground; the official screenshots are as dark (mean 36 ",
+  "at": "2026-12-16T20:03:57Z"
+ },
  "finished_at": null,
  "big": true,
  "first_report_at": "2026-12-16T09:50:00Z",
  "deadline": "2026-12-17T09:50:00Z",
- "out": "cards/2026-12/squadron-42-release-date-june-2027-reel-v1.mp4"
+ "out": "cards/2026-12/squadron-42-release-date-june-2027-reel-v1.mp4",
+ "outcome": "stopped: hold"
 }
