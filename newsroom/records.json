@@ -1376,22 +1376,28 @@
    },
    "reel": {
     "slot": "2026-12-16T04:20:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-16T04:20:00Z (was: quick_out)",
+  "note": "reel live 2026-12-16T04:22:58Z (was: scheduled)",
   "published": [
    {
     "kind": "quick",
     "published_at": "2026-12-15T20:16:00Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-16T04:45:50Z"
    }
   ],
   "published_at": "2026-12-15T20:16:00Z",
   "quick_at": "2026-12-15T20:16:00Z",
-  "since": "2026-12-16T04:01:01Z",
+  "reel_at": "2026-12-16T04:45:50Z",
+  "since": "2026-12-16T04:22:58Z",
   "slot": "2026-12-16T04:20:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-15-tga-2026-record-5-77-million-peak-viewers-streams-charts": {
   "commission": "reel",
