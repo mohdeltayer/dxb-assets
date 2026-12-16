@@ -1,10 +1,61 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-16T14:52:13Z",
- "seq": 1840,
+ "generated_at": "2026-12-16T15:00:23Z",
+ "seq": 1841,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 46909,
+   "source": "Xbox Wire",
+   "source_kind": "official",
+   "title": "How to Build an XBOX Controller With XBOX Design Lab",
+   "url": "https://news.xbox.com/en-us/2026/12/16/xbox-design-lab-how-to-build-controller-2026/",
+   "published": "2026-12-16T15:00Z",
+   "first_seen": "2026-12-16T15:00:15Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/GoW-Controller-1-fb0e8207190d6a098bba.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Design-Lab-Example-338c4c29675084c3d5fb.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/COD-MW4-Desktop-cdb7a55ed403cc45ef4a.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/05/XBOX-Adaptive-Thumbstick-Topper-Goal-Post-shape-f98e6dd1f60a0135ea56.jpg"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1841
+  },
+  {
+   "id": 46922,
+   "source": "Xbox (YouTube)",
+   "source_kind": "youtube",
+   "title": "Monster Jam Mania™ – Announcement Trailer",
+   "url": "https://www.youtube.com/watch?v=n0EvBeANmpQ",
+   "published": "2026-12-16T14:37Z",
+   "first_seen": "2026-12-16T15:00:15Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i3.ytimg.com/vi/n0EvBeANmpQ/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=n0EvBeANmpQ"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1841
+  }
+ ],
  "recent": [
   {
    "id": 46873,
@@ -757,37 +808,14 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1781
-  },
-  {
-   "id": 45377,
-   "source": "Xbox Wire",
-   "source_kind": "official",
-   "title": "How to Ensure a Fun, Safe and Welcoming Gaming Experience for Your Kids on XBOX This Holiday Season",
-   "url": "https://news.xbox.com/en-us/2026/12/15/xbox-family-settings-holiday-2026/",
-   "published": "2026-12-15T15:00Z",
-   "first_seen": "2026-12-15T15:00:15Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2024/11/Image-9ae3b21c2f8be3f12c10.jpeg"
-    },
-    {
-     "type": "image",
-     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2024/11/00fe8142-2311-47b2-9ef9-109e6d554559-2f012bec014cf0aeba6b.jpg"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1780
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-16T14:50:05Z",
+  "last_poll_at": "2026-12-16T15:00:15Z",
   "sources_enabled": 112,
-  "sources_ok": 108,
-  "sources_failing": 1,
-  "failed": [
-   "Games Press (timeout, 2x)"
-  ]
+  "sources_ok": 110,
+  "sources_failing": 0,
+  "failed": []
  }
 }
