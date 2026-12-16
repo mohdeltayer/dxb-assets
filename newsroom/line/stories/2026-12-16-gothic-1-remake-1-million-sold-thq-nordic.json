@@ -108,7 +108,7 @@
    }
   ]
  },
- "job": null,
+ "job": "jobs/live/gothic-1-remake-1-million-sold.json",
  "done": {
   "date": {
    "result": "pass",
@@ -121,14 +121,33 @@
    "note": "publer gate (build, server: repository logs and snapshot, 17 posts): 2026-12-16-gothic-1-remake-1-million-sold-thq-nordic: no scheduled or recent post of this story, game and topic",
    "at": "2026-12-16T17:25:16Z",
    "secs": 0.11
-  }
- },
- "inflight": {
+  },
   "template": {
-   "token": "2026-12-16T17:25:32Z",
-   "since": "2026-12-16T17:25:32Z"
+   "result": "pass",
+   "note": "story file and job built (slip.yml, 50 s)",
+   "at": "2026-12-16T17:27:12Z",
+   "secs": 100.21
+  },
+  "text_fit": {
+   "result": "pass",
+   "note": "",
+   "at": "2026-12-16T17:27:12Z",
+   "secs": 0.18
+  },
+  "assets": {
+   "result": "pass",
+   "note": "",
+   "at": "2026-12-16T17:27:12Z",
+   "secs": 0.26
+  },
+  "sound": {
+   "result": "pass",
+   "note": "",
+   "at": "2026-12-16T17:27:12Z",
+   "secs": 0.01
   }
  },
+ "inflight": {},
  "work": {},
  "stopped": null,
  "finished_at": null,
