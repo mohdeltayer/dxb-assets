@@ -1,10 +1,70 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-16T17:20:18Z",
- "seq": 1852,
+ "generated_at": "2026-12-16T17:30:22Z",
+ "seq": 1853,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 47121,
+   "source": "Xbox Wire",
+   "source_kind": "official",
+   "title": "Achievement Unlocked: The Story Behind Fiesta Online on XBOX",
+   "url": "https://news.xbox.com/en-us/2026/12/16/achievement-unlocked-the-story-behind-fiesta-online/",
+   "published": "2026-12-16T17:30Z",
+   "first_seen": "2026-12-16T17:30:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/FiestaUnicorn_1920x1080-37537a957c36855fc95c.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/screen_4-b5f37fe08199009b026c.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/screen_28_1920x1080-32ab1e71910ba7fd5120.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/screen_12-31301f5368ccb251be41.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/screen_20-dbef1fcd45665f1df2d9.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/screen_19-7f2e12f61dc748a51431.jpg"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1853
+  },
+  {
+   "id": 47130,
+   "source": "PlayStation (YouTube)",
+   "source_kind": "youtube",
+   "title": "Armatus - Launch Trailer | PS5 Games",
+   "url": "https://www.youtube.com/watch?v=7iblWufbAPI",
+   "published": "2026-12-16T17:00Z",
+   "first_seen": "2026-12-16T17:30:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i4.ytimg.com/vi/7iblWufbAPI/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=7iblWufbAPI"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1853
+  }
+ ],
+ "recent": [
   {
    "id": 47119,
    "source": "Xbox (YouTube)",
@@ -25,9 +85,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1852
-  }
- ],
- "recent": [
+  },
   {
    "id": 47105,
    "source": "Marvel Entertainment (YouTube)",
@@ -855,28 +913,11 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1792
-  },
-  {
-   "id": 45558,
-   "source": "Marvel Entertainment (YouTube)",
-   "source_kind": "youtube",
-   "title": "Winston Duke is King M’Baku 👑",
-   "url": "https://www.youtube.com/shorts/DVH6rLgHF84",
-   "published": "2026-12-15T17:15Z",
-   "first_seen": "2026-12-15T17:25:14Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i1.ytimg.com/vi/DVH6rLgHF84/hqdefault.jpg"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1790
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-16T17:20:14Z",
+  "last_poll_at": "2026-12-16T17:30:14Z",
   "sources_enabled": 112,
   "sources_ok": 112,
   "sources_failing": 0,
