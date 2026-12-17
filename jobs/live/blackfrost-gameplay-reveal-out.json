@@ -200,7 +200,16 @@
  "stations": {
   "text_fit": {
    "result": "pass",
-   "at": "2026-12-17T09:14:34Z"
+   "at": "2026-12-17T09:15:15Z"
+  },
+  "assets": {
+   "result": "fixed",
+   "at": "2026-12-17T09:15:15Z",
+   "what": "same-artwork check failed: ModuleNotFoundError: No module named 'cv2'"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-17T09:15:15Z"
   }
  },
  "stations_log": [
@@ -208,9 +217,41 @@
    "result": "pass",
    "at": "2026-12-17T09:14:34Z",
    "station": "text_fit"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-17T09:15:15Z",
+   "what": "same-artwork check failed: ModuleNotFoundError: No module named 'cv2'",
+   "station": "assets"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-17T09:15:15Z",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-17T09:15:15Z",
+   "station": "sound"
   }
  ],
  "names_to_review": [
   "Hinterland"
+ ],
+ "max_zoom": 2.0,
+ "line": {
+  "hash": "6bb6ee51bcab0e31",
+  "done": [
+   "assets",
+   "sound",
+   "text_fit"
+  ],
+  "at": "2026-12-17T09:15:15Z"
+ },
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
  ]
 }
