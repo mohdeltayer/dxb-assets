@@ -1,12 +1,8 @@
 {
  "name": "stranger-than-heaven-demo",
- "out": "cards/2026-12/stranger-than-heaven-demo-reel-v3.mp4",
+ "out": "cards/2026-12/stranger-than-heaven-demo-reel-v4.mp4",
  "verdict": "pass",
  "warnings": [
-  {
-   "stage": "frames",
-   "detail": "shot 2: stranger-than-heaven-special-show-dec-17-sega-stranger-than-heaven-teaser-trailer.mp4 at 22.34 s: source text: [text]; no clean moment among 6 candidates, kept"
-  },
   {
    "stage": "headline",
    "detail": "headline over three lines at the fixed 76 px; it steps down (write it shorter): صدرت تجربة مجانية\nللعبة Stranger Than Heaven"
@@ -29,16 +25,14 @@
   },
   {
    "stage": "smear",
-   "detail": "ValueError: /home/runner/actions-runner/_work/dxb-assets/dxb-assets/cards/2026-12/stranger-than-heaven-demo-reel-v3.mp4: blocky smear at 13.87 to 14.50 s (peak 20.9); look at the frames, then re-fetch the source or pass block_ok=[[t0, t1, reason]]"
+   "detail": "ValueError: /home/runner/actions-runner/_work/dxb-assets/dxb-assets/cards/2026-12/stranger-than-heaven-demo-reel-v4.mp4: blocky smear at 14.00 to 14.33 s (peak 13.7); look at the frames, then re-fetch the source or pass block_ok=[[t0, t1, reason]]"
+  },
+  {
+   "stage": "lifeless",
+   "detail": "lifeless score 42.5 (still_share 0.479, longest still 4.4 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
   }
  ],
  "ladder": [
-  {
-   "kind": "picture",
-   "slot": 2,
-   "step": "frames",
-   "why": "kept: source text: [text]"
-  },
   {
    "kind": "text",
    "slot": "line 1",
@@ -46,14 +40,14 @@
    "why": "2.2 s of 4.0 s: shot 1 lengthened by 1.86 s"
   }
  ],
- "job_to_pass_min": 6.7,
- "at": "2026-12-17T16:41:25Z",
+ "job_to_pass_min": 5.7,
+ "at": "2026-12-17T16:49:54Z",
  "findings": [],
  "notes": [
   "length 18.5 s before the end card (target 12 to 20 s)",
   "pace: nothing changes for 4.4 s at 0.0, 4.1 s at 4.6, 4.3 s at 9.0, 5.2 s at 13.3 (change every 4 s)",
-  "render_job: audio split: applied; music_pct 98.1; leak_pct 0.1; cache {'hit': 0, 'miss': 3}; separate_secs 5.6; secs 10.3",
-  "render_job: lifeless: {\"score\": 34.0, \"still_share\": 0.289, \"longest_still\": 4.4, \"cuts_per_10s\": 2.06, \"held_under_text\": 0.0, \"secs\": 19.4, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}",
+  "render_job: audio split: applied; music_pct 98.1; leak_pct 0.1; cache {'hit': 2, 'miss': 0}; separate_secs 2.6; secs 4.4",
+  "render_job: lifeless: {\"score\": 42.5, \"still_share\": 0.479, \"longest_still\": 4.4, \"cuts_per_10s\": 2.06, \"held_under_text\": 0.0, \"secs\": 19.4, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}",
   "estimate: headline: 26 characters on one line with a Latin name: about 22 fit; cut or rebreak (estimate; the server font check is final)"
  ],
  "autofixed": [
@@ -108,8 +102,8 @@
    "after": 4.91
   }
  ],
- "job_sha": "635e7414aa951963f0a9ca0129eb659c2ab0bc30",
- "dispatches": 4,
+ "job_sha": "d50efef93b616c5085f70090d6fb54a445d161f6",
+ "dispatches": 5,
  "source_summary": {
   "min_height": 1080,
   "max_zoom": 1.78,
@@ -135,15 +129,14 @@
  },
  "job_path": "jobs/done/stranger-than-heaven-demo.json",
  "stage_minutes": {
-  "queue": 0.03,
-  "setup": 0.18,
-  "fetch": 0.29,
-  "shots": 0.72,
-  "checks": 1.43,
-  "render": 2.94,
-  "after": 0.41,
-  "upload": 0.17,
-  "job": 5.82
+  "queue": 0.05,
+  "setup": 0.17,
+  "fetch": 0.31,
+  "shots": 0.56,
+  "checks": 0.9,
+  "render": 2.76,
+  "after": 0.32,
+  "job": 4.88
  },
  "job_after_autofix": {
   "name": "stranger-than-heaven-demo",
@@ -155,7 +148,7 @@
   "skin_why": "genre action: its kit is not built yet (skins.KITS scifi, fantasy)",
   "built_by": "server-slip",
   "render_lane": "server",
-  "out": "cards/2026-12/stranger-than-heaven-demo-reel-v3.mp4",
+  "out": "cards/2026-12/stranger-than-heaven-demo-reel-v4.mp4",
   "split_fallback": "ladder",
   "footage": [
    {
@@ -177,6 +170,14 @@
     "game": "STRANGER THAN HEAVEN",
     "shows": "STRANGER THAN HEAVEN street scene",
     "note": "official Steam screenshot, checked by eye (no blood)"
+   },
+   {
+    "file": "sth-ss-stage.jpg",
+    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4260840/34f79225201d7b3101c919ff4f54f6b3a66d7997/ss_34f79225201d7b3101c919ff4f54f6b3a66d7997.1920x1080.jpg",
+    "kind": "still",
+    "game": "STRANGER THAN HEAVEN",
+    "shows": "STRANGER THAN HEAVEN theatre stage",
+    "note": "official Steam screenshot, checked by eye"
    }
   ],
   "shots": [
@@ -211,15 +212,10 @@
     ]
    ],
    [
-    "stranger-than-heaven-special-show-dec-17-sega-stranger-than-heaven-teaser-trailer.mp4",
-    22.34,
+    "sth-ss-stage.jpg",
+    0,
     4.91,
-    [
-     [
-      0.0,
-      0.96
-     ]
-    ]
+    0.5
    ],
    [
     "sth-ss-street.jpg",
@@ -346,7 +342,7 @@
    },
    "assets": {
     "result": "pass",
-    "at": "2026-12-17T16:35:29Z"
+    "at": "2026-12-17T16:44:57Z"
    },
    "sound": {
     "result": "pass",
@@ -389,6 +385,11 @@
    {
     "result": "pass",
     "at": "2026-12-17T16:35:29Z",
+    "station": "assets"
+   },
+   {
+    "result": "pass",
+    "at": "2026-12-17T16:44:57Z",
     "station": "assets"
    }
   ],
@@ -446,15 +447,21 @@
      "kind": "image",
      "date": "2026-05-05",
      "how": "last-modified"
+    },
+    {
+     "file": "sth-ss-stage.jpg",
+     "kind": "image",
+     "date": "2026-05-05",
+     "how": "last-modified"
     }
    ],
    "latest_release": "2027-01-14",
    "actions": [],
-   "secs": 0.8
+   "secs": 0.9
   },
   "rerender": {
-   "reason": "graphic hard stop twice in the cast trailer's fight (v1 63 s, v2 75 s): the cast trailer is dropped; shot 3 is the official street screenshot checked by eye",
-   "note": "texts unchanged since copy edit round 3"
+   "reason": "graphic hard stop: the red spray was in the teaser at about 26 s (shot 2), not only the cast trailer; teaser 22-32 s blocked, shot 2 now an official stage screenshot checked by eye",
+   "note": "fifth render of this story, over the render limit, to clear a hard stop; texts unchanged since copy edit round 3"
   },
   "blocked_add": [
    [
@@ -462,7 +469,14 @@
     55.0,
     90.0,
     "sword fight with blood spray (final viewing, 17 Dec, v1 and v2)"
+   ],
+   [
+    "stranger-than-heaven-special-show-dec-17-sega-stranger-than-heaven-teaser-trailer.mp4",
+    22.0,
+    32.0,
+    "street fight with a red blood-like spray (final viewing, v1 and v3)"
    ]
-  ]
+  ],
+  "distinct_pictures": 2
  }
 }

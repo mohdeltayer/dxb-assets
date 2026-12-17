@@ -8,7 +8,7 @@
  "skin_why": "genre action: its kit is not built yet (skins.KITS scifi, fantasy)",
  "built_by": "server-slip",
  "render_lane": "server",
- "out": "cards/2026-12/stranger-than-heaven-demo-reel-v3.mp4",
+ "out": "cards/2026-12/stranger-than-heaven-demo-reel-v4.mp4",
  "split_fallback": "ladder",
  "footage": [
   {
@@ -30,6 +30,14 @@
    "game": "STRANGER THAN HEAVEN",
    "shows": "STRANGER THAN HEAVEN street scene",
    "note": "official Steam screenshot, checked by eye (no blood)"
+  },
+  {
+   "file": "sth-ss-stage.jpg",
+   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4260840/34f79225201d7b3101c919ff4f54f6b3a66d7997/ss_34f79225201d7b3101c919ff4f54f6b3a66d7997.1920x1080.jpg",
+   "kind": "still",
+   "game": "STRANGER THAN HEAVEN",
+   "shows": "STRANGER THAN HEAVEN theatre stage",
+   "note": "official Steam screenshot, checked by eye"
   }
  ],
  "shots": [
@@ -64,15 +72,10 @@
    ]
   ],
   [
-   "stranger-than-heaven-special-show-dec-17-sega-stranger-than-heaven-teaser-trailer.mp4",
-   22.34,
+   "sth-ss-stage.jpg",
+   0,
    4.91,
-   [
-    [
-     0.0,
-     0.96
-    ]
-   ]
+   0.5
   ],
   [
    "sth-ss-street.jpg",
@@ -199,7 +202,7 @@
   },
   "assets": {
    "result": "pass",
-   "at": "2026-12-17T16:35:29Z"
+   "at": "2026-12-17T16:44:57Z"
   },
   "sound": {
    "result": "pass",
@@ -242,6 +245,11 @@
   {
    "result": "pass",
    "at": "2026-12-17T16:35:29Z",
+   "station": "assets"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-17T16:44:57Z",
    "station": "assets"
   }
  ],
@@ -299,15 +307,21 @@
     "kind": "image",
     "date": "2026-05-05",
     "how": "last-modified"
+   },
+   {
+    "file": "sth-ss-stage.jpg",
+    "kind": "image",
+    "date": "2026-05-05",
+    "how": "last-modified"
    }
   ],
   "latest_release": "2027-01-14",
   "actions": [],
-  "secs": 0.8
+  "secs": 0.9
  },
  "rerender": {
-  "reason": "graphic hard stop twice in the cast trailer's fight (v1 63 s, v2 75 s): the cast trailer is dropped; shot 3 is the official street screenshot checked by eye",
-  "note": "texts unchanged since copy edit round 3"
+  "reason": "graphic hard stop: the red spray was in the teaser at about 26 s (shot 2), not only the cast trailer; teaser 22-32 s blocked, shot 2 now an official stage screenshot checked by eye",
+  "note": "fifth render of this story, over the render limit, to clear a hard stop; texts unchanged since copy edit round 3"
  },
  "blocked_add": [
   [
@@ -315,6 +329,13 @@
    55.0,
    90.0,
    "sword fight with blood spray (final viewing, 17 Dec, v1 and v2)"
+  ],
+  [
+   "stranger-than-heaven-special-show-dec-17-sega-stranger-than-heaven-teaser-trailer.mp4",
+   22.0,
+   32.0,
+   "street fight with a red blood-like spray (final viewing, v1 and v3)"
   ]
- ]
+ ],
+ "distinct_pictures": 2
 }
