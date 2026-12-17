@@ -1,0 +1,51 @@
+{
+ "stories": 22,
+ "verdicts": {
+  "REVIEW": 20,
+  "TECHNICAL_PASS": 2
+ },
+ "by_layout": {
+  "scene|REVIEW": 17,
+  "solo|REVIEW": 3,
+  "solo|TECHNICAL_PASS": 2
+ },
+ "attempts": {
+  "0": 22
+ },
+ "fit_sizes": {
+  "112": 17,
+  "96": 2,
+  "100": 2,
+  "104": 1
+ },
+ "top_reasons": [
+  [
+   "REVIEW",
+   "preflight",
+   "DETAIL_UNVERIFIED",
+   17
+  ],
+  [
+   "REVIEW",
+   "preflight",
+   "EYE_POSITION",
+   2
+  ],
+  [
+   "TECHNICAL_PASS",
+   "preflight",
+   "",
+   2
+  ],
+  [
+   "REVIEW",
+   "preflight",
+   "WORD_COUNT",
+   1
+  ]
+ ],
+ "seconds_p50": 1.126,
+ "seconds_p95": 1.293,
+ "peak_mib_max": 279.16,
+ "peak_mib_p95": 278.84
+}
