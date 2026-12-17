@@ -12,6 +12,7 @@ Nothing is uploaded or scheduled.
 """
 import hashlib
 import json
+import os
 import subprocess
 import sys
 import time
@@ -88,6 +89,7 @@ def finish(work, decision):
     story, rev = job['storyId'], 'shadow-r1'
     auth = work / 'authority-home'   # a server-style ledger for this reference run (its own secret, outside the checkout)
     A.init(auth)
+    os.environ['DXB_COVERAUTH_ALLOW_UNPROVEN'] = '1'   # reference probe only: asserted names, its own ledger
     t = time.time()
     A.sign(story, rev, 'write', job['generatorSession'], 'PASS', d=auth, now=t - 40)
     A.sign(story, rev, 'copy_fact', 'p2-copy-session', 'PASS', d=auth, now=t - 30)

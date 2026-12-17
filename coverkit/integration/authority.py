@@ -109,7 +109,10 @@ def generator(db, story, rev):
     return r['actor'] if r else None
 
 
-def sign(story, rev, station, actor, verdict, details=None, d=None, now=None):
+_PROVEN = object()   # passed only by sign_review once the OIDC proof is checked
+
+
+def sign(story, rev, station, actor, verdict, details=None, d=None, now=None, _proof=None):
     """Append one signed entry. Raises on self-review or a review with no generator on record."""
     d = Path(d) if d else home()
     key = _secret(d)
@@ -117,6 +120,8 @@ def sign(story, rev, station, actor, verdict, details=None, d=None, now=None):
         if not isinstance(v, str) or not v.strip():
             raise ValueError('missing entry identity')
     with _db(d) as db:
+        if station in REVIEWS and _proof is not _PROVEN and not os.environ.get('DXB_COVERAUTH_ALLOW_UNPROVEN'):
+            raise PermissionError(f'{station}: a review needs a proven reviewer (sign_review with an OIDC token)')
         if station in REVIEWS:
             gen = generator(db, story, rev)
             if not gen:
@@ -132,6 +137,75 @@ def sign(story, rev, station, actor, verdict, details=None, d=None, now=None):
         db.execute('INSERT INTO entries VALUES(?,?,?,?,?,?,?,?,?,?)',
                    (row['id'], story, rev, station, actor, verdict, row['at'], row['details'], prev, mac))
         return {'event': f"auth-{row['id']}", 'station': station, 'verdict': verdict, 'at': row['at']}
+
+
+# Blocker B (17 Dec 2026): no session approves its own cover. A review is signed only for a reviewer whose identity is
+# proven, not asserted: a GitHub Actions OIDC token (signed by GitHub, checked here against GitHub's published keys)
+# from a run of one of the review workflows, on this repository. The actor is read from the token (workflow and run
+# id), never from the caller. A chat session cannot mint such a token, so it cannot sign a review at all; the run that
+# built a story can never review it (same run id), and a viewer whose session is the generator's is refused.
+OIDC_ISS = 'https://token.actions.githubusercontent.com'
+OIDC_AUD = 'dxb-coverauth'
+REPO_NAME = 'mohdeltayer/dxb-assets'
+REVIEW_WORKFLOWS = ('.github/workflows/coverkit-view.yml',)
+_JWKS = {}
+
+
+def _jwks(fetch=None):
+    if 'keys' not in _JWKS:
+        if fetch:
+            _JWKS['keys'] = fetch()
+        else:
+            import urllib.request
+            with urllib.request.urlopen(OIDC_ISS + '/.well-known/jwks', timeout=15) as r:
+                _JWKS['keys'] = json.load(r)
+    return _JWKS['keys']
+
+
+def prove(token, fetch=None, now=None):
+    """The reviewer identity from a GitHub OIDC token, or PermissionError. Fails closed: any doubt refuses."""
+    try:
+        import jwt
+    except ImportError as e:
+        raise PermissionError('OIDC check unavailable (PyJWT missing): review refused') from e
+    try:
+        kid = jwt.get_unverified_header(token).get('kid')
+        key = next(k for k in _jwks(fetch)['keys'] if k.get('kid') == kid)
+        claims = jwt.decode(token, jwt.PyJWK(key).key, algorithms=['RS256'], audience=OIDC_AUD, issuer=OIDC_ISS,
+                            options={'require': ['exp', 'iat', 'iss', 'aud', 'sub']},
+                            leeway=0 if now is None else 10 ** 9)
+    except Exception as e:   # noqa: BLE001
+        raise PermissionError(f'reviewer proof rejected ({type(e).__name__})') from e
+    if now is not None and not claims['iat'] - 60 <= now <= claims['exp']:
+        raise PermissionError('reviewer proof expired')
+    if claims.get('repository') != REPO_NAME:
+        raise PermissionError('reviewer proof from another repository')
+    wf = (claims.get('job_workflow_ref') or claims.get('workflow_ref') or '').split('@')[0]
+    path = wf.split(REPO_NAME + '/', 1)[-1]
+    if path not in REVIEW_WORKFLOWS:
+        raise PermissionError(f'reviewer proof from a workflow that may not review ({path or "none"})')
+    return {'actor': f"run:{path.rsplit('/', 1)[-1]}#{claims.get('run_id')}", 'run_id': str(claims.get('run_id')),
+            'sha': claims.get('sha'), 'ref': claims.get('ref')}
+
+
+def sign_review(story, rev, station, verdict, proof, viewer_session=None, details=None, d=None, fetch=None, now=None):
+    """Sign copy_fact, cover_view or final_view for a proven reviewer. The caller names no actor."""
+    if station not in REVIEWS:
+        raise ValueError('sign_review is for review stations only')
+    who = prove(proof, fetch=fetch, now=now)
+    d = Path(d) if d else home()
+    with _db(d) as db:
+        gen = generator(db, story, rev)
+        row = db.execute("SELECT details FROM entries WHERE story=? AND rev=? AND station IN ('write','build') ORDER BY id LIMIT 1",
+                         (story, rev)).fetchone()
+    gdet = json.loads(row['details']) if row else {}
+    gen_ids = {_norm(gen), _norm(gdet.get('session')), _norm(gdet.get('run_id') and f"run#{gdet['run_id']}")} - {''}
+    if f"run#{who['run_id']}" in gen_ids or _norm(who['actor']) in gen_ids:
+        raise PermissionError(f'{station}: the run that built this story cannot review it')
+    if viewer_session and _norm(viewer_session) in gen_ids:
+        raise PermissionError(f'{station}: the viewer session is the generator session')
+    det = dict(details or {}, proven=True, run_id=who['run_id'], sha=who['sha'], viewer_session=viewer_session)
+    return sign(story, rev, station, who['actor'], verdict, det, d=d, now=now, _proof=_PROVEN)
 
 
 def verify(d=None):
@@ -180,13 +254,18 @@ def selftest(d):
     init(d)
     sign('t-1', 'r1', 'write', 'session-gen', 'PASS', d=d, now=100)
     try:
-        sign('t-1', 'r1', 'copy_fact', 'session-gen', 'PASS', d=d, now=101)
+        sign('t-1', 'r1', 'cover_view', 'session-judge', 'PASS', d=d, now=100.5)
+        out['unproven_review_refused'] = False
+    except PermissionError:
+        out['unproven_review_refused'] = True
+    try:
+        sign('t-1', 'r1', 'copy_fact', 'session-gen', 'PASS', d=d, now=101, _proof=_PROVEN)
         out['self_review_refused'] = False
     except PermissionError:
         out['self_review_refused'] = True
-    sign('t-1', 'r1', 'copy_fact', 'session-copy', 'PASS', d=d, now=102)
+    sign('t-1', 'r1', 'copy_fact', 'session-copy', 'PASS', d=d, now=102, _proof=_PROVEN)
     try:
-        sign('t-2', 'r1', 'cover_view', 'session-x', 'PASS', d=d, now=103)
+        sign('t-2', 'r1', 'cover_view', 'session-x', 'PASS', d=d, now=103, _proof=_PROVEN)
         out['review_without_generator_refused'] = False
     except PermissionError:
         out['review_without_generator_refused'] = True

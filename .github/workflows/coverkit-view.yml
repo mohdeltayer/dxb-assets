@@ -1,0 +1,53 @@
+# Cover kit v1.3, blocker B (17 Dec 2026), SHADOW ONLY: signs cover reviews for a reviewer proven by GitHub, never by a
+# name a session asserts. A viewer that is not the generator pushes coverkit/views/<story>.json; this run, on the
+# render server where the authority ledger lives, gets an OIDC token from GitHub and authority.sign_review checks it.
+# It changes nothing on main, renders nothing, posts nothing.
+name: coverkit-view
+
+permissions:
+  contents: read
+  id-token: write
+
+on:
+  push:
+    branches: [feature/cover-kit-v1-3]
+    paths: ['coverkit/views/*.json']
+
+concurrency:
+  group: coverkit-view
+  cancel-in-progress: false
+
+jobs:
+  sign:
+    runs-on: [self-hosted, dxb-render]
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 2
+          sparse-checkout: |
+            coverkit/integration
+            coverkit/views
+      - name: Verifier libraries (temp venv, not the server's Python)
+        run: |
+          python3 -m venv "$RUNNER_TEMP/v" && "$RUNNER_TEMP/v/bin/pip" -q install 'PyJWT==2.10.1' 'cryptography==44.0.2'
+      - name: Sign each new view with this run's GitHub identity
+        run: |
+          git diff --name-only HEAD~1 HEAD -- 'coverkit/views/*.json' > "$RUNNER_TEMP/views.txt" || true
+          while read -r f; do
+            [ -f "$f" ] || continue
+            tok=$(curl -s -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=dxb-coverauth" | python3 -c 'import json,sys;print(json.load(sys.stdin)["value"])')
+            TOKEN="$tok" "$RUNNER_TEMP/v/bin/python" - "$f" <<'PY'
+          import json, os, sys
+          sys.path.insert(0, 'coverkit/integration')
+          import authority as A
+          v = json.load(open(sys.argv[1]))
+          try:
+              r = A.sign_review(v['story'], v['rev'], 'cover_view', v['verdict'], os.environ['TOKEN'],
+                                viewer_session=v.get('viewer_session'),
+                                details={'cover_sha256': v.get('cover_sha256'), 'reasons': v.get('reasons', [])[:6]})
+              print(json.dumps({'file': sys.argv[1], 'signed': r}))
+          except PermissionError as e:
+              print(json.dumps({'file': sys.argv[1], 'refused': str(e)}))
+          PY
+          done < "$RUNNER_TEMP/views.txt"

@@ -136,9 +136,9 @@ class Authority(Base):
         d = self.d / 'auth2'
         A.init(d)
         A.sign(STORY, REV, 'write', GEN, 'PASS', d=d, now=100)
-        A.sign(STORY, REV, 'copy_fact', 'session-copy', 'PASS', d=d, now=110)
+        A.sign(STORY, REV, 'copy_fact', 'session-copy', 'PASS', d=d, now=110, _proof=A._PROVEN)
         A.sign(STORY, REV, 'build', GEN, 'PASS', d=d, now=120)
-        A.sign(STORY, REV, 'cover_view', 'session-judge', 'PASS', d=d, now=130)
+        A.sign(STORY, REV, 'cover_view', 'session-judge', 'PASS', d=d, now=130, _proof=A._PROVEN)   # proof path: test_authority_b
         rec = A.record_for_release(STORY, REV, 'routine', 'session-judge', 'a' * 64, d=d, now=140)
         self.assertEqual(rec['generatorSession'], GEN)
         self.assertEqual(rec['judgeSession'], 'session-judge')
