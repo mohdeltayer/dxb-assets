@@ -1657,17 +1657,26 @@
   "forms": {
    "quick": {
     "slot": "2026-12-17T04:30:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "reel": {
     "slot": "2026-12-17T04:45:00Z",
     "state": "scheduled"
    }
   },
-  "note": "reel scheduled for 2026-12-17T04:45:00Z",
-  "since": "2026-12-17T04:04:01Z",
+  "note": "quick live 2026-12-17T04:42:56Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-17T04:42:56Z"
+   }
+  ],
+  "published_at": "2026-12-17T04:42:56Z",
+  "quick_at": "2026-12-17T04:42:56Z",
+  "since": "2026-12-17T04:42:56Z",
   "slot": "2026-12-17T04:45:00Z",
-  "state": "scheduled"
+  "state": "quick_out"
  },
  "2026-12-16-pif-savvy-entertainment-ea-andrew-wilson-ceo": {
   "commission": "reel",
