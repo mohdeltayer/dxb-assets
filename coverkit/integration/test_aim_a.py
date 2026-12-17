@@ -39,3 +39,19 @@ class PlateA(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+class SceneSubject(unittest.TestCase):
+    def test_scene_without_subject_refused(self):
+        self.assertTrue(any('no subject' in w for w in aim.plate_problems(busy(), [], layout='scene', subs=[])))
+
+    def test_scene_subject_cut_refused(self):
+        sub = {'box': [800, 400, 600, 900], 'cls': 'person', 'score': .9}
+        self.assertTrue(any('cut' in w for w in aim.plate_problems(busy(), [], layout='scene', subs=[sub])))
+
+    def test_scene_whole_subject_passes_that_rule(self):
+        sub = {'box': [300, 500, 400, 800], 'cls': 'person', 'score': .9}
+        self.assertFalse(any('no subject' in w or 'person cut' in w for w in aim.plate_problems(busy(), [], layout='scene', subs=[sub])))
+
+    def test_detector_missing_keeps_old_rule(self):
+        self.assertFalse(any('no subject' in w for w in aim.plate_problems(busy(), [], layout='scene', subs=None)))

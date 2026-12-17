@@ -318,7 +318,7 @@ MURK_EDGE = 12.0        # detail (mean edge energy) of the plate below the headl
                         # no-subject rejects, loses 1 of 54 accepted covers); mean brightness alone caught none
 
 
-def plate_problems(plate, faces_src=None, s=1.0, x0=0.0, y0=0.0, layout='scene'):
+def plate_problems(plate, faces_src=None, s=1.0, x0=0.0, y0=0.0, layout='scene', subs=None):
     """Reasons the plate fails A, [] when clean. faces_src: source faces (source pixels), mapped onto the plate; any
     face partly on the canvas is cut. A scene plate's strongest salient region must not run off the canvas edge."""
     from PIL import ImageStat
@@ -345,6 +345,20 @@ def plate_problems(plate, faces_src=None, s=1.0, x0=0.0, y0=0.0, layout='scene')
         if on > 0 and (bx0 < EDGE_PAD or by0 < EDGE_PAD or bx1 > W - EDGE_PAD or by1 > H - EDGE_PAD):
             why.append(f'face cut by the edge ({on / area:.0%} on canvas)')
             break
+    if subs is not None and layout == 'scene':  # fourth pass: people, animals, vehicles found by the detector (a face cover crops its body by design)
+        on = []
+        for d in subs:
+            x, y, w, h = d['box']
+            bx0, by0, bx1, by1 = x * s + x0, y * s + y0, (x + w) * s + x0, (y + h) * s + y0
+            area = max(1.0, (bx1 - bx0) * (by1 - by0))
+            vis = max(0, min(bx1, W) - max(bx0, 0)) * max(0, min(by1, H) - max(by0, 0)) / area
+            if area >= 0.03 * W * H and 0.2 < vis < 0.85:
+                why.append(f"{d['cls']} cut by the edge ({vis:.0%} on canvas)")
+                break
+            if vis >= 0.85 and vis * area >= 0.03 * W * H:
+                on.append(d)
+        if layout == 'scene' and not on and not any('cut' in w for w in why):
+            why.append('no subject (no person, animal or vehicle whole on the canvas)')
     if layout == 'scene':
         import art
         r = art.salient(plate, [[0, 0, W, H]])
@@ -372,6 +386,10 @@ def aim(sources, out, work=None, budget_ocr=10):
             tried.append({'source': note, 'why': f'too small ({im.width}x{im.height})'})
             continue
         loaded.append((src, note, im, source_faces(im)))
+    import subjects as SJ
+    subs_of = {}
+    for src, note, im, faces in loaded[:16]:
+        subs_of[id(im)] = SJ.detect(im) if SJ.available() else None
     ocr = [0]
 
     def finish(cands, kind):
@@ -379,7 +397,7 @@ def aim(sources, out, work=None, budget_ocr=10):
             if ocr[0] >= budget_ocr:
                 return None
             plate = render(im, s, x0, y0)
-            bad = plate_problems(plate, fs, s, x0, y0, layout)
+            bad = plate_problems(plate, fs, s, x0, y0, layout, subs_of.get(id(im)))
             if bad:
                 tried.append({'source': note, 'why': '; '.join(bad), 'layout': layout})
                 continue
@@ -403,7 +421,7 @@ def aim(sources, out, work=None, budget_ocr=10):
             x0, y0 = clamp_offset(im, s, x0, y0)
             quick = render(im, s, x0, y0, fast=True)
             ok, rows = kit_faces_ok(quick, layout)
-            if ok and not plate_problems(quick, faces, s, x0, y0, layout):
+            if ok and not plate_problems(quick, faces, s, x0, y0, layout, subs_of.get(id(im))):
                 faced.append((1.0 if layout == 'duo' else 0.9, layout, s, x0, y0, src, note, im, faces))
                 break
     r = finish(faced, 'f')
@@ -418,7 +436,7 @@ def aim(sources, out, work=None, budget_ocr=10):
             if score > 0.25:
                 ranked.append((score, layout, s, x0, y0, src, note, im, faces))
         for cand in sorted(ranked, key=lambda t: -t[0])[:8]:   # the best placement that is neither dark, empty nor cut
-            if not plate_problems(render(im, *cand[2:5], fast=True), faces, *cand[2:5], 'scene'):
+            if not plate_problems(render(im, *cand[2:5], fast=True), faces, *cand[2:5], 'scene', subs_of.get(id(im))):
                 best = cand
                 break
         if ranked and not best:
