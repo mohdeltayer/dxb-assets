@@ -1,10 +1,33 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-17T16:20:18Z",
- "seq": 1909,
+ "generated_at": "2026-12-17T16:30:12Z",
+ "seq": 1910,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 48608,
+   "source": "PlayStation (YouTube)",
+   "source_kind": "youtube",
+   "title": "Stranger Than Heaven - Prologue Demo Trailer | PS5 Games",
+   "url": "https://www.youtube.com/watch?v=Yx2D2nubGrE",
+   "published": "2026-12-17T16:15Z",
+   "first_seen": "2026-12-17T16:30:11Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i2.ytimg.com/vi/Yx2D2nubGrE/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=Yx2D2nubGrE"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1910
+  }
+ ],
+ "recent": [
   {
    "id": 48607,
    "source": "Marvel Entertainment (YouTube)",
@@ -21,9 +44,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1909
-  }
- ],
- "recent": [
+  },
   {
    "id": 48600,
    "source": "PlayStation (YouTube)",
@@ -1201,9 +1222,9 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-17T16:20:04Z",
+  "last_poll_at": "2026-12-17T16:30:11Z",
   "sources_enabled": 112,
-  "sources_ok": 111,
+  "sources_ok": 110,
   "sources_failing": 1,
   "failed": [
    "Rockstar (Google News) (HTTP 429, 2x)"
