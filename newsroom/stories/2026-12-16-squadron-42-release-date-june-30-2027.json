@@ -52,9 +52,8 @@
  "made_by": "p1",
  "stations": {
   "text_fit": {
-   "result": "fixed",
-   "at": "2026-12-17T03:51:20Z",
-   "what": "cover hook: hook_short «ستصدر Squadron 42 في يونيو 2027» dropped a number or the subject; the full hook is used"
+   "result": "pass",
+   "at": "2026-12-17T03:52:01Z"
   },
   "date": {
    "result": "fallback",
@@ -62,12 +61,13 @@
    "what": "moved to stills: 6.0 h left of the 24 from the first report 2026-12-16T09:50:00Z, no render started"
   },
   "assets": {
-   "result": "pass",
-   "at": "2026-12-16T19:19:37Z"
+   "result": "fixed",
+   "at": "2026-12-17T03:52:02Z",
+   "what": "same-artwork check failed: ModuleNotFoundError: No module named 'cv2'"
   },
   "sound": {
    "result": "pass",
-   "at": "2026-12-16T19:19:37Z"
+   "at": "2026-12-17T03:52:02Z"
   },
   "duplicate": {
    "result": "pass",
@@ -159,6 +159,22 @@
    "at": "2026-12-17T03:51:20Z",
    "what": "moved to stills: 6.0 h left of the 24 from the first report 2026-12-16T09:50:00Z, no render started",
    "station": "date"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-17T03:52:01Z",
+   "station": "text_fit"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-17T03:52:02Z",
+   "what": "same-artwork check failed: ModuleNotFoundError: No module named 'cv2'",
+   "station": "assets"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-17T03:52:02Z",
+   "station": "sound"
   }
  ],
  "first_report_at": "2026-12-16T09:50:00Z",

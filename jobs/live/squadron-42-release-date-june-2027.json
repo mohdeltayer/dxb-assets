@@ -214,9 +214,17 @@
  },
  "stations": {
   "text_fit": {
+   "result": "pass",
+   "at": "2026-12-17T03:52:01Z"
+  },
+  "assets": {
    "result": "fixed",
-   "at": "2026-12-17T03:51:20Z",
-   "what": "cover hook: hook_short «ستصدر Squadron 42 في يونيو 2027» dropped a number or the subject; the full hook is used"
+   "at": "2026-12-17T03:52:02Z",
+   "what": "same-artwork check failed: ModuleNotFoundError: No module named 'cv2'"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-17T03:52:02Z"
   }
  },
  "stations_log": [
@@ -225,6 +233,38 @@
    "at": "2026-12-17T03:51:20Z",
    "what": "cover hook: hook_short «ستصدر Squadron 42 في يونيو 2027» dropped a number or the subject; the full hook is used",
    "station": "text_fit"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-17T03:52:02Z",
+   "what": "same-artwork check failed: ModuleNotFoundError: No module named 'cv2'",
+   "station": "assets"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-17T03:52:01Z",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-17T03:52:02Z",
+   "station": "sound"
+  }
+ ],
+ "max_zoom": 2.0,
+ "line": {
+  "hash": "505541fc1941a7a0",
+  "done": [
+   "assets",
+   "sound",
+   "text_fit"
+  ],
+  "at": "2026-12-17T03:52:02Z"
+ },
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
   }
  ]
 }
