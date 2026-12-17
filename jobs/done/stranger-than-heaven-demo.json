@@ -8,7 +8,7 @@
  "skin_why": "genre action: its kit is not built yet (skins.KITS scifi, fantasy)",
  "built_by": "server-slip",
  "render_lane": "server",
- "out": "cards/2026-12/stranger-than-heaven-demo-reel-v1.mp4",
+ "out": "cards/2026-12/stranger-than-heaven-demo-reel-v2.mp4",
  "split_fallback": "ladder",
  "footage": [
   {
@@ -66,7 +66,7 @@
   ],
   [
    "stranger-than-heaven-special-show-dec-17-sega-stranger-than-heaven-cast-story-reveal-trailer-en-202607.mp4",
-   63.31,
+   75.41,
    5.2,
    [
     [
@@ -194,7 +194,7 @@
   },
   "assets": {
    "result": "pass",
-   "at": "2026-12-17T16:07:49Z"
+   "at": "2026-12-17T16:24:28Z"
   },
   "sound": {
    "result": "pass",
@@ -227,6 +227,11 @@
   {
    "result": "pass",
    "at": "2026-12-17T16:07:49Z",
+   "station": "assets"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-17T16:24:28Z",
    "station": "assets"
   }
  ],
@@ -291,7 +296,15 @@
   "secs": 0.8
  },
  "rerender": {
-  "reason": "renders 1 and 2 stopped at the text check before any encode: the game's full English name does not fit a cover line at 84 px nor the header at 60 px",
-  "note": "header and cover hook name SEGA; story lines, captions and the footage credit name STRANGER THAN HEAVEN"
- }
+  "reason": "graphic hard stop: final viewing found a blood spray at 10.5 s (cast trailer 63.3 s); stretch blocked, shot moves to a clean moment",
+  "note": "texts unchanged since copy edit round 3"
+ },
+ "blocked_add": [
+  [
+   "stranger-than-heaven-special-show-dec-17-sega-stranger-than-heaven-cast-story-reveal-trailer-en-202607.mp4",
+   62.0,
+   70.0,
+   "blood spray from a sword hit (final viewing, 17 Dec)"
+  ]
+ ]
 }
