@@ -30,14 +30,44 @@
     }
    ],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-17T11:22:09Z",
+   "by": "sonnet-helper-aa6df32",
+   "file": "cards/2026-12/melty-blood-lumina-700k-reel-v2.mp4",
+   "sha": "98fe65d02f5619254200b9cf082927f68861be2d85ce34d56c547e7c08d3c478",
+   "cap_hash": "8175567669b7a2026aa9f4afa93f2d9065e797718e8baa46eeec1c06e76b7646",
+   "believes": [
+    "MELTY BLOOD: TYPE LUMINA has passed 700 thousand copies sold, announced by the game's team on Steam, who thanked players",
+    "It came out in September 2021",
+    "The next game in the series, TWI-LUMINA, comes out on 22 April 2027"
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 10.5s",
+     "text": "Gameplay shown while the line speaks of the next game TWI-LUMINA",
+     "why": "The pictures come from the official game trailer (Type Lumina style), not clearly from TWI-LUMINA; this is illustration only and the credit says 'official trailer of the game'."
+    },
+    {
+     "kind": "quantity",
+     "severity": "minor",
+     "where": "frame 15.5s",
+     "text": "22 April 2027",
+     "why": "The publisher's Steam news post says April 22, 2027, which matches the Reel; the Steam store page lists Apr 21, 2027 (probably a time zone difference). The date is taken from the publisher's post, so it is supported."
+    }
+   ],
+   "result": "approved"
   }
  ],
  "approval": {
-  "id": "fv-e05f2877c3-817556",
-  "sha": "e05f2877c3dafaf60cc36e8b7d04b01b03aa68cdd89f4c0f47b837d03a701e3b",
+  "id": "fv-98fe65d02f-817556",
+  "sha": "98fe65d02f5619254200b9cf082927f68861be2d85ce34d56c547e7c08d3c478",
   "cap_hash": "8175567669b7a2026aa9f4afa93f2d9065e797718e8baa46eeec1c06e76b7646",
-  "file": "../ce/melty-quick.jpg",
-  "at": "2026-12-17T10:21:17Z",
-  "by": "sonnet-helper-a3a2e4f"
+  "file": "cards/2026-12/melty-blood-lumina-700k-reel-v2.mp4",
+  "at": "2026-12-17T11:22:09Z",
+  "by": "sonnet-helper-aa6df32"
  }
 }

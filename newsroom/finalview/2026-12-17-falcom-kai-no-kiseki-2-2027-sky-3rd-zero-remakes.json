@@ -1,6 +1,6 @@
 {
  "story": "2026-12-17-falcom-kai-no-kiseki-2-2027-sky-3rd-zero-remakes",
- "state": "sent_back",
+ "state": "approved",
  "rounds": [
   {
    "at": "2026-12-17T08:27:51Z",
@@ -53,6 +53,44 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-17T11:21:44Z",
+   "by": "sonnet-helper-a692990",
+   "file": "cards/2026-12/falcom-kai2-reel-v2.mp4",
+   "sha": "f309302a22588ab34efa8a931e44f07b4309e96728838a1cf668f6dc6dca81f9",
+   "cap_hash": "abc3d09127375c83051930d60b40bcbba90bc966177411e553c5f879c2f2498b",
+   "believes": [
+    "Falcom officially announced Kai no Kiseki II -Welcome to NO WORLD- for 2027 on Switch 2, PS5 and Steam, with no price yet",
+    "It concludes the Calvard Republic story of the Trails series",
+    "Falcom also announced full remakes of Trails in the Sky the 3rd and Trails from Zero"
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 18.0s",
+     "text": "Remake line shown over Kai no Kiseki II trailer footage",
+     "why": "Footage is Falcom official imagery but it is the new game's art, not the remakes; credited as official Falcom images, so not misleading."
+    },
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "frame 18.0s",
+     "text": "Trailing full stop sits at the visual start of the line 'Trails from Zero.'",
+     "why": "Bidi punctuation quirk in a mixed Latin/Arabic line; still readable."
+    }
+   ],
+   "result": "approved"
   }
- ]
+ ],
+ "approval": {
+  "id": "fv-f309302a22-abc3d0",
+  "sha": "f309302a22588ab34efa8a931e44f07b4309e96728838a1cf668f6dc6dca81f9",
+  "cap_hash": "abc3d09127375c83051930d60b40bcbba90bc966177411e553c5f879c2f2498b",
+  "file": "cards/2026-12/falcom-kai2-reel-v2.mp4",
+  "at": "2026-12-17T11:21:44Z",
+  "by": "sonnet-helper-a692990"
+ }
 }
