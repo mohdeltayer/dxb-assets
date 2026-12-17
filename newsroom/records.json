@@ -1848,22 +1848,28 @@
    },
    "reel": {
     "slot": "2026-12-17T11:45:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-17T11:45:00Z (was: held)",
+  "note": "reel live 2026-12-17T11:45:51Z (was: scheduled)",
   "published": [
    {
     "kind": "quick",
     "published_at": "2026-12-17T07:12:56Z"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-17T12:13:05Z"
    }
   ],
   "published_at": "2026-12-17T07:12:56Z",
   "quick_at": "2026-12-17T07:12:56Z",
   "reason": "quick live 17 Dec 07:00Z; stills Reel rendered twice (v1, v2, qc pass) but the final-viewing check flags plain ground at 13.8 s and 19.3 s on both, the same stills-layout fault that holds Guardians and Squadron 42; renders spent, waits for Mohammad's word on that check",
-  "since": "2026-12-17T11:23:01Z",
+  "reel_at": "2026-12-17T12:13:05Z",
+  "since": "2026-12-17T11:45:51Z",
   "slot": "2026-12-17T11:45:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-17-gungrave-gore-blood-heat-march-25-2027-sega": {
   "commission": "reel",
