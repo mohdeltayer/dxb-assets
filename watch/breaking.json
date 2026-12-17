@@ -1,10 +1,32 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-17T15:52:06Z",
- "seq": 1906,
+ "generated_at": "2026-12-17T16:05:21Z",
+ "seq": 1907,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 48565,
+   "source": "Xbox (YouTube)",
+   "source_kind": "youtube",
+   "title": "STRANGER THAN HEAVEN - Prologue Demo Trailer",
+   "url": "https://www.youtube.com/watch?v=V6o8fgXTbOo",
+   "published": "2026-12-17T16:00Z",
+   "first_seen": "2026-12-17T16:05:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i3.ytimg.com/vi/V6o8fgXTbOo/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=V6o8fgXTbOo"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1907
+  }
+ ],
  "recent": [
   {
    "id": 48514,
@@ -1142,34 +1164,13 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1848
-  },
-  {
-   "id": 47015,
-   "source": "PlayStation (YouTube)",
-   "source_kind": "youtube",
-   "title": "Rideshare \"Stimulator\" - Stimulation Depth Trailer | PS5 Games",
-   "url": "https://www.youtube.com/watch?v=p9BF8Tq3sx4",
-   "published": "2026-12-16T16:00Z",
-   "first_seen": "2026-12-16T16:05:04Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i1.ytimg.com/vi/p9BF8Tq3sx4/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=p9BF8Tq3sx4"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1847
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-17T15:50:14Z",
+  "last_poll_at": "2026-12-17T16:05:14Z",
   "sources_enabled": 112,
-  "sources_ok": 110,
+  "sources_ok": 111,
   "sources_failing": 1,
   "failed": [
    "Rockstar (Google News) (HTTP 429, 2x)"
