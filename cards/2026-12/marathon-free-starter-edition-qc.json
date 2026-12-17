@@ -220,12 +220,12 @@
    "why": "3.8 s of 4.5 s: shot 7 lengthened by 0.85 s"
   }
  ],
- "job_to_pass_min": 13.1,
- "at": "2026-12-16T23:51:08Z",
+ "job_to_pass_min": 24.4,
+ "at": "2026-12-17T00:04:34Z",
  "findings": [],
  "notes": [
   "length 19.0 s before the end card (target 12 to 20 s)",
-  "render_job: audio split: applied; music_pct 64.3; leak_pct 0.5; cache {'hit': 6, 'miss': 0}; separate_secs 2.7; secs 4.6",
+  "render_job: audio split: applied; music_pct 64.3; leak_pct 0.5; cache {'hit': 6, 'miss': 0}; separate_secs 2.7; secs 4.8",
   "render_job: lifeless: {\"score\": 15.4, \"still_share\": 0.185, \"longest_still\": 1.7, \"cuts_per_10s\": 5.0, \"held_under_text\": 0.0, \"secs\": 20.0, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}",
   "estimate: headline: 23 characters on one line with a Latin name: about 22 fit; cut or rebreak (estimate; the server font check is final)"
  ],
@@ -291,15 +291,14 @@
  },
  "job_path": "jobs/done/marathon-free-starter-edition.json",
  "stage_minutes": {
-  "queue": 0.03,
-  "setup": 0.17,
+  "queue": 10.93,
+  "setup": 0.18,
   "fetch": 0.24,
-  "shots": 5.66,
-  "checks": 1.58,
-  "render": 3.83,
-  "after": 0.78,
-  "upload": 0.08,
-  "job": 12.1
+  "shots": 5.54,
+  "checks": 1.72,
+  "render": 4.19,
+  "after": 0.77,
+  "job": 12.47
  },
  "job_after_autofix": {
   "name": "marathon-free-starter-edition",
@@ -479,7 +478,7 @@
   "stations": {
    "text_fit": {
     "result": "fixed",
-    "at": "2026-12-16T23:38:49Z",
+    "at": "2026-12-16T23:51:52Z",
     "what": "lines 1-4: reading time: two whole clauses share one line; lines 1-4: reading time: source «بانجي (Bungie)» moved to the credit line; lines 1-4: reading time: a line is still short of its shots; the render lengthens the shot under it; lines"
    }
   },
@@ -497,7 +496,7 @@
    },
    {
     "result": "fixed",
-    "at": "2026-12-16T23:38:49Z",
+    "at": "2026-12-16T23:51:52Z",
     "what": "lines 1-4: reading time: two whole clauses share one line; lines 1-4: reading time: source «بانجي (Bungie)» moved to the credit line; lines 1-4: reading time: a line is still short of its shots; the render lengthens the shot under it; lines",
     "station": "text_fit"
    }
