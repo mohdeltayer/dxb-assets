@@ -101,8 +101,8 @@ def aim_sources(game, keep, j, frames_dir):
             break
         srcs += [(f, 'job trailer frame') for f in aim.video_frames(u, Path(frames_dir) / 'job', f'{Path(str(u)).stem[:40]}-{k}', n=8)]
     if app:
-        srcs += [(f, 'steam trailer frame') for f in aim.trailer_frames(app, Path(frames_dir) / str(app), movies=1, n=10)]
-        srcs += [(u, 'steam screenshot') for u in aim.steam_shots(app, 4)]
+        srcs += [(u, 'steam screenshot') for u in aim.steam_shots(app, 10)]   # screenshots pass the viewer most (22 of 32)
+        srcs += [(f, 'steam trailer frame') for f in aim.trailer_frames(app, Path(frames_dir) / str(app), movies=2, n=16)]
     if a.get('portrait'):
         srcs.append((a['portrait'], 'steam portrait'))
     return srcs, app

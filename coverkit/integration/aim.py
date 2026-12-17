@@ -313,7 +313,7 @@ DARK_LUMA = 40          # plate mean luma under this is too dark to read at grid
 EMPTY_SHARE = 0.62      # share of flat cells (wall, sky, fog, black) over this is an empty plate
 FLAT_STD = 5.0
 EDGE_PAD = 6            # px: a face or subject box within this of the canvas edge counts as cut
-MURK_EDGE = 15.0        # detail (mean edge energy) of the plate below the headline, at 216x384, under this is murky:
+MURK_EDGE = 12.0        # detail (mean edge energy) of the plate below the headline, at 216x384, under this is murky (15 in replay 2 lost good covers):
                         # calibrated on the 17 Dec replay's independent viewing (catches 23 of 37 dark, 11 of 28
                         # no-subject rejects, loses 1 of 54 accepted covers); mean brightness alone caught none
 
@@ -410,7 +410,7 @@ def aim(sources, out, work=None, budget_ocr=10):
     if r:
         return r
     scened = []
-    for src, note, im, faces in loaded[:10]:
+    for src, note, im, faces in loaded[:16]:
         best, ranked = None, []
         for layout, s, x0, y0 in placements_scene(im):
             ok, conf, inside = kit_scene_score(render(im, s, x0, y0, fast='quarter'), check_faces=False)
@@ -430,7 +430,11 @@ def aim(sources, out, work=None, budget_ocr=10):
             scened.append(best)
         else:
             tried.append({'source': note, 'why': 'no salient detail inside the detail box', 'faces': len(faces)})
-    scened.sort(key=lambda t: -t[0])
+    # A scene's saliency did not predict the viewer (17 Dec: 45 of 181 scenes passed, at any confidence); the source
+    # did: Steam screenshots 22 of 32, Steam hero 30 of 71, Steam trailer frames 26 of 80, job trailer frames 5 of 38.
+    weight = {'steam screenshot': 1.0, 'official still': 0.8, 'steam hero': 0.7, 'steam trailer frame': 0.55,
+              'job trailer frame': 0.3, 'steam portrait': 0.3}
+    scened.sort(key=lambda t: -(t[0] * weight.get(t[6], 0.5)))
     r = finish(scened[:6], 's')
     if r:
         return r
