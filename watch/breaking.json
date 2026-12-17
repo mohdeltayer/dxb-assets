@@ -1,10 +1,11 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-17T23:10:08Z",
- "seq": 1931,
+ "generated_at": "2026-12-17T23:52:11Z",
+ "seq": 1932,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [
+ "items": [],
+ "recent": [
   {
    "id": 49065,
    "source": "Nintendo of America (YouTube)",
@@ -21,9 +22,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1931
-  }
- ],
- "recent": [
+  },
   {
    "id": 49037,
    "source": "Xbox (YouTube)",
@@ -1193,47 +1192,13 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1871
-  },
-  {
-   "id": 47426,
-   "source": "Marvel Entertainment (YouTube)",
-   "source_kind": "youtube",
-   "title": "The time has come.",
-   "url": "https://www.youtube.com/shorts/St-RZq3G9IU",
-   "published": "2026-12-16T23:15Z",
-   "first_seen": "2026-12-16T23:35:05Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i4.ytimg.com/vi/St-RZq3G9IU/hqdefault.jpg"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1869
-  },
-  {
-   "id": 47425,
-   "source": "Marvel Entertainment (YouTube)",
-   "source_kind": "youtube",
-   "title": "It's almost time.",
-   "url": "https://www.youtube.com/shorts/msKBSARCHlU",
-   "published": "2026-12-16T23:00Z",
-   "first_seen": "2026-12-16T23:30:15Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i2.ytimg.com/vi/msKBSARCHlU/hqdefault.jpg"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1868
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-17T23:10:04Z",
+  "last_poll_at": "2026-12-17T23:50:04Z",
   "sources_enabled": 112,
-  "sources_ok": 112,
+  "sources_ok": 111,
   "sources_failing": 0,
   "failed": []
  }
