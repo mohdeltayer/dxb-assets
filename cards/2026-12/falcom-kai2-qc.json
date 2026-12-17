@@ -1,6 +1,6 @@
 {
  "name": "falcom-kai2-reel",
- "out": "cards/2026-12/falcom-kai2-reel-v1.mp4",
+ "out": "cards/2026-12/falcom-kai2-reel-v2.mp4",
  "verdict": "pass",
  "warnings": [
   {
@@ -17,32 +17,39 @@
   },
   {
    "stage": "pace",
-   "detail": "pace: nothing changes for 4.4 s at 0.0, 4.7 s at 12.0, 7.0 s at 19.7 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
+   "detail": "pace: nothing changes for 4.6 s at 0.0, 4.9 s at 4.8, 4.9 s at 10.0, 4.2 s at 15.2, 7.4 s at 19.3 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
   },
   {
    "stage": "lifeless",
-   "detail": "lifeless score 78.5 (still_share 0.902, longest still 6.2 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
+   "detail": "lifeless score 79.1 (still_share 0.917, longest still 6.6 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
   }
  ],
- "ladder": [],
- "job_to_pass_min": 4.4,
- "at": "2026-12-17T08:25:09Z",
+ "ladder": [
+  {
+   "kind": "text",
+   "slot": "line 3",
+   "step": "a",
+   "why": "3.6 s of 4.1 s: shot 3 lengthened by 0.62 s"
+  }
+ ],
+ "job_to_pass_min": 4.5,
+ "at": "2026-12-17T08:33:21Z",
  "findings": [],
  "notes": [
   "length 26.7 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
-  "pace: nothing changes for 4.4 s at 0.0, 4.7 s at 12.0, 7.0 s at 19.7 (change every 4 s)",
+  "pace: nothing changes for 4.6 s at 0.0, 4.9 s at 4.8, 4.9 s at 10.0, 4.2 s at 15.2, 7.4 s at 19.3 (change every 4 s)",
   "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
-  "render_job: lifeless: {\"score\": 78.5, \"still_share\": 0.902, \"longest_still\": 6.2, \"cuts_per_10s\": 0.36, \"held_under_text\": 0.004, \"secs\": 27.6, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}"
+  "render_job: lifeless: {\"score\": 79.1, \"still_share\": 0.917, \"longest_still\": 6.6, \"cuts_per_10s\": 0.36, \"held_under_text\": 0.0, \"secs\": 27.6, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}"
  ],
  "autofixed": [
   {
    "where": "text fit",
    "rule": "text_fit",
-   "what": "fixed: lines 1-4: re-broken at whole clauses; lines 1-4: a long clause re-broken at a phrase boundary; lines 1-4: reading time: a line is still short of its shots; the render lengthens the shot under it"
+   "what": "fixed: lines 1-4: re-broken at whole clauses; lines 1-4: a long clause re-broken at a phrase boundary; lines 1-4: reading time: filler word dropped; lines 1-4: reading time: a line is still short of its shots; the render lengthens the shot under i"
   }
  ],
- "job_sha": "e7db79e63f8a39fc366661e6400d23b0774c8c02",
- "dispatches": 2,
+ "job_sha": "52796097163ed939b04576c31b0afab1e5dbf64b",
+ "dispatches": 3,
  "source_summary": {
   "min_height": null,
   "max_zoom": 2.67,
@@ -70,13 +77,12 @@
  "stage_minutes": {
   "queue": 0.03,
   "setup": 0.13,
-  "fetch": 0.02,
+  "fetch": 0.03,
   "shots": 0.01,
-  "checks": 0.03,
-  "render": 2.94,
-  "after": 0.18,
-  "upload": 0.1,
-  "job": 3.18
+  "checks": 0.04,
+  "render": 2.92,
+  "after": 0.21,
+  "job": 3.2
  },
  "job_after_autofix": {
   "name": "falcom-kai2-reel",
@@ -134,10 +140,10 @@
    ],
    [
     3,
-    4,
+    3,
     [
      [
-      "ولم يُعلن سعرها بعد.\nوأعلنت فالكوم أيضًا إعادة صنع كاملة",
+      "ولم يُعلن سعرها بعد.\nوأعلنت فالكوم إعادة صنع كاملة",
       {
        "size": 54
       }
@@ -145,8 +151,8 @@
     ]
    ],
    [
-    5,
-    5,
+    4,
+    4,
     [
      [
       "للعبتي Trails in the Sky the 3rd\nو Trails from Zero.",
@@ -176,16 +182,16 @@
     "game": "Kai no Kiseki II -Welcome to NO WORLD-"
    },
    {
-    "file": "kai2-09.jpg",
-    "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/8e057963712dc3f6ed973e6b48632e1093779f19/live/2026-12-17/falcom/kai2-09.jpg",
+    "file": "kai2-01.jpg",
+    "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/8e057963712dc3f6ed973e6b48632e1093779f19/live/2026-12-17/falcom/kai2-01.jpg",
     "kind": "still",
     "note": "official Falcom screenshot, Kai no Kiseki II teaser site, 17 Dec 2026",
     "shows": "Kai no Kiseki II -Welcome to NO WORLD-",
     "game": "Kai no Kiseki II -Welcome to NO WORLD-"
    },
    {
-    "file": "kai2-01.jpg",
-    "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/8e057963712dc3f6ed973e6b48632e1093779f19/live/2026-12-17/falcom/kai2-01.jpg",
+    "file": "kai2-08.jpg",
+    "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/c65466243265e79294cc69478833bf3f9cc21157/live/2026-12-17/falcom/kai2-08.jpg",
     "kind": "still",
     "note": "official Falcom screenshot, Kai no Kiseki II teaser site, 17 Dec 2026",
     "shows": "Kai no Kiseki II -Welcome to NO WORLD-",
@@ -198,21 +204,13 @@
     "note": "official Falcom screenshot, Kai no Kiseki II teaser site, 17 Dec 2026",
     "shows": "Kai no Kiseki II -Welcome to NO WORLD-",
     "game": "Kai no Kiseki II -Welcome to NO WORLD-"
-   },
-   {
-    "file": "kai2-10.jpg",
-    "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/8e057963712dc3f6ed973e6b48632e1093779f19/live/2026-12-17/falcom/kai2-10.jpg",
-    "kind": "still",
-    "note": "official Falcom screenshot, Kai no Kiseki II teaser site, 17 Dec 2026",
-    "shows": "Kai no Kiseki II -Welcome to NO WORLD-",
-    "game": "Kai no Kiseki II -Welcome to NO WORLD-"
    }
   ],
   "shots": [
    [
     "kai2-02.jpg",
     0,
-    4.8,
+    5.0,
     0.5
    ],
    [
@@ -222,27 +220,21 @@
     0.5
    ],
    [
-    "kai2-09.jpg",
+    "kai2-01.jpg",
     0,
-    3.6,
+    5.6,
     0.5
    ],
    [
-    "kai2-01.jpg",
+    "kai2-08.jpg",
     0,
-    3.4,
+    4.2,
     0.5
    ],
    [
     "kai2-07.jpg",
     0,
-    3.4,
-    0.5
-   ],
-   [
-    "kai2-10.jpg",
-    0,
-    7.0,
+    7.4,
     0.5
    ]
   ],
@@ -297,8 +289,8 @@
   "stations": {
    "text_fit": {
     "result": "fixed",
-    "at": "2026-12-17T08:21:48Z",
-    "what": "lines 1-4: re-broken at whole clauses; lines 1-4: a long clause re-broken at a phrase boundary; lines 1-4: reading time: a line is still short of its shots; the render lengthens the shot under it"
+    "at": "2026-12-17T08:29:58Z",
+    "what": "lines 1-4: re-broken at whole clauses; lines 1-4: a long clause re-broken at a phrase boundary; lines 1-4: reading time: filler word dropped; lines 1-4: reading time: a line is still short of its shots; the render lengthens the shot under i"
    }
   },
   "stations_log": [
@@ -313,13 +305,19 @@
     "at": "2026-12-17T08:21:48Z",
     "what": "lines 1-4: re-broken at whole clauses; lines 1-4: a long clause re-broken at a phrase boundary; lines 1-4: reading time: a line is still short of its shots; the render lengthens the shot under it",
     "station": "text_fit"
+   },
+   {
+    "result": "fixed",
+    "at": "2026-12-17T08:29:58Z",
+    "what": "lines 1-4: re-broken at whole clauses; lines 1-4: a long clause re-broken at a phrase boundary; lines 1-4: reading time: filler word dropped; lines 1-4: reading time: a line is still short of its shots; the render lengthens the shot under i",
+    "station": "text_fit"
    }
   ],
-  "out": "cards/2026-12/falcom-kai2-reel-v1.mp4",
-  "version": 1,
+  "out": "cards/2026-12/falcom-kai2-reel-v2.mp4",
+  "version": 2,
   "rerender": {
-   "reason": "two earlier dispatches stopped before any encode (assets station read, then a missing out path)",
-   "note": "first encode of this Reel"
+   "reason": "final viewing: plain ground flagged at 13.8 s and 19.2 s (blurred backdrop of the dark screenshots 09 and 10 reads as plain)",
+   "note": "second render steps down: five brighter official screenshots, same words"
   },
   "text_fit": {
    "fitted": true,

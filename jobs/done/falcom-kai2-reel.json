@@ -54,10 +54,10 @@
   ],
   [
    3,
-   4,
+   3,
    [
     [
-     "ولم يُعلن سعرها بعد.\nوأعلنت فالكوم أيضًا إعادة صنع كاملة",
+     "ولم يُعلن سعرها بعد.\nوأعلنت فالكوم إعادة صنع كاملة",
      {
       "size": 54
      }
@@ -65,8 +65,8 @@
    ]
   ],
   [
-   5,
-   5,
+   4,
+   4,
    [
     [
      "للعبتي Trails in the Sky the 3rd\nو Trails from Zero.",
@@ -96,16 +96,16 @@
    "game": "Kai no Kiseki II -Welcome to NO WORLD-"
   },
   {
-   "file": "kai2-09.jpg",
-   "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/8e057963712dc3f6ed973e6b48632e1093779f19/live/2026-12-17/falcom/kai2-09.jpg",
+   "file": "kai2-01.jpg",
+   "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/8e057963712dc3f6ed973e6b48632e1093779f19/live/2026-12-17/falcom/kai2-01.jpg",
    "kind": "still",
    "note": "official Falcom screenshot, Kai no Kiseki II teaser site, 17 Dec 2026",
    "shows": "Kai no Kiseki II -Welcome to NO WORLD-",
    "game": "Kai no Kiseki II -Welcome to NO WORLD-"
   },
   {
-   "file": "kai2-01.jpg",
-   "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/8e057963712dc3f6ed973e6b48632e1093779f19/live/2026-12-17/falcom/kai2-01.jpg",
+   "file": "kai2-08.jpg",
+   "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/c65466243265e79294cc69478833bf3f9cc21157/live/2026-12-17/falcom/kai2-08.jpg",
    "kind": "still",
    "note": "official Falcom screenshot, Kai no Kiseki II teaser site, 17 Dec 2026",
    "shows": "Kai no Kiseki II -Welcome to NO WORLD-",
@@ -118,21 +118,13 @@
    "note": "official Falcom screenshot, Kai no Kiseki II teaser site, 17 Dec 2026",
    "shows": "Kai no Kiseki II -Welcome to NO WORLD-",
    "game": "Kai no Kiseki II -Welcome to NO WORLD-"
-  },
-  {
-   "file": "kai2-10.jpg",
-   "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/8e057963712dc3f6ed973e6b48632e1093779f19/live/2026-12-17/falcom/kai2-10.jpg",
-   "kind": "still",
-   "note": "official Falcom screenshot, Kai no Kiseki II teaser site, 17 Dec 2026",
-   "shows": "Kai no Kiseki II -Welcome to NO WORLD-",
-   "game": "Kai no Kiseki II -Welcome to NO WORLD-"
   }
  ],
  "shots": [
   [
    "kai2-02.jpg",
    0,
-   4.8,
+   5.0,
    0.5
   ],
   [
@@ -142,27 +134,21 @@
    0.5
   ],
   [
-   "kai2-09.jpg",
+   "kai2-01.jpg",
    0,
-   3.6,
+   5.6,
    0.5
   ],
   [
-   "kai2-01.jpg",
+   "kai2-08.jpg",
    0,
-   3.4,
+   4.2,
    0.5
   ],
   [
    "kai2-07.jpg",
    0,
-   3.4,
-   0.5
-  ],
-  [
-   "kai2-10.jpg",
-   0,
-   7.0,
+   7.4,
    0.5
   ]
  ],
@@ -217,8 +203,8 @@
  "stations": {
   "text_fit": {
    "result": "fixed",
-   "at": "2026-12-17T08:21:48Z",
-   "what": "lines 1-4: re-broken at whole clauses; lines 1-4: a long clause re-broken at a phrase boundary; lines 1-4: reading time: a line is still short of its shots; the render lengthens the shot under it"
+   "at": "2026-12-17T08:29:58Z",
+   "what": "lines 1-4: re-broken at whole clauses; lines 1-4: a long clause re-broken at a phrase boundary; lines 1-4: reading time: filler word dropped; lines 1-4: reading time: a line is still short of its shots; the render lengthens the shot under i"
   }
  },
  "stations_log": [
@@ -233,13 +219,19 @@
    "at": "2026-12-17T08:21:48Z",
    "what": "lines 1-4: re-broken at whole clauses; lines 1-4: a long clause re-broken at a phrase boundary; lines 1-4: reading time: a line is still short of its shots; the render lengthens the shot under it",
    "station": "text_fit"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-17T08:29:58Z",
+   "what": "lines 1-4: re-broken at whole clauses; lines 1-4: a long clause re-broken at a phrase boundary; lines 1-4: reading time: filler word dropped; lines 1-4: reading time: a line is still short of its shots; the render lengthens the shot under i",
+   "station": "text_fit"
   }
  ],
- "out": "cards/2026-12/falcom-kai2-reel-v1.mp4",
- "version": 1,
+ "out": "cards/2026-12/falcom-kai2-reel-v2.mp4",
+ "version": 2,
  "rerender": {
-  "reason": "two earlier dispatches stopped before any encode (assets station read, then a missing out path)",
-  "note": "first encode of this Reel"
+  "reason": "final viewing: plain ground flagged at 13.8 s and 19.2 s (blurred backdrop of the dark screenshots 09 and 10 reads as plain)",
+  "note": "second render steps down: five brighter official screenshots, same words"
  },
  "text_fit": {
   "fitted": true,
