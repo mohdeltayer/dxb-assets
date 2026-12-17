@@ -1,10 +1,53 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-17T17:52:06Z",
- "seq": 1915,
+ "generated_at": "2026-12-17T18:25:22Z",
+ "seq": 1916,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 48823,
+   "source": "Xbox (YouTube)",
+   "source_kind": "youtube",
+   "title": "\"STRANGER THAN HEAVEN\" Main Theme Lyric Video",
+   "url": "https://www.youtube.com/watch?v=MKYVv_9HqE4",
+   "published": "2026-12-17T18:07Z",
+   "first_seen": "2026-12-17T18:25:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i2.ytimg.com/vi/MKYVv_9HqE4/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=MKYVv_9HqE4"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1916
+  },
+  {
+   "id": 48824,
+   "source": "Xbox (YouTube)",
+   "source_kind": "youtube",
+   "title": "Lords of the Fallen II: Aggression System Gameplay Trailer - Pre-order Now",
+   "url": "https://www.youtube.com/watch?v=8OuTKi3kbNo",
+   "published": "2026-12-17T18:00Z",
+   "first_seen": "2026-12-17T18:25:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i1.ytimg.com/vi/8OuTKi3kbNo/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=8OuTKi3kbNo"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1916
+  }
+ ],
  "recent": [
   {
    "id": 48700,
@@ -1134,67 +1177,13 @@
    "media": [],
    "breaking_source": true,
    "breaking_seq": 1857
-  },
-  {
-   "id": 47143,
-   "source": "PlayStation (YouTube)",
-   "source_kind": "youtube",
-   "title": "Astroneer - 10 Year Anniversary | PS5 & PS4 Games",
-   "url": "https://www.youtube.com/watch?v=PMbtvGhwkXw",
-   "published": "2026-12-16T18:00Z",
-   "first_seen": "2026-12-16T18:15:14Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i1.ytimg.com/vi/PMbtvGhwkXw/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=PMbtvGhwkXw"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1856
-  },
-  {
-   "id": 47142,
-   "source": "Nintendo of America (YouTube)",
-   "source_kind": "youtube",
-   "title": "Yooka-Laylee and the Impossible Lair: Definitive Edition – Launch Trailer – Nintendo Switch 2",
-   "url": "https://www.youtube.com/watch?v=frr6b9WaZoM",
-   "published": "2026-12-16T18:00Z",
-   "first_seen": "2026-12-16T18:05:05Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i3.ytimg.com/vi/frr6b9WaZoM/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=frr6b9WaZoM"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1855
-  },
-  {
-   "id": 47141,
-   "source": "Bungie",
-   "source_kind": "official",
-   "title": "Marathon Free Starter Edition Announcement",
-   "url": "https://www.bungie.net/7/en/News/Article/marathon_free_starter_edition_announcement",
-   "published": "2026-12-16T18:00Z",
-   "first_seen": "2026-12-16T18:05:05Z",
-   "media": [],
-   "breaking_source": true,
-   "breaking_seq": 1855
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-17T17:50:14Z",
+  "last_poll_at": "2026-12-17T18:25:14Z",
   "sources_enabled": 112,
-  "sources_ok": 110,
+  "sources_ok": 111,
   "sources_failing": 1,
   "failed": [
    "The Game Awards (Google News) (HTTP 429, 2x)"
