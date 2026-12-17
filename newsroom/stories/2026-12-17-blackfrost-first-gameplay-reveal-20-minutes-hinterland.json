@@ -55,8 +55,8 @@
   },
   "date": {
    "result": "pass",
-   "at": "2026-12-17T09:14:34Z",
-   "what": "deadline 18 Dec 09:14Z (an update with no time: 24 h from the door, 24 h 00 min left)"
+   "at": "2026-12-17T09:22:04Z",
+   "what": "deadline 18 Dec 09:22Z (an update with no time: 24 h from the door, 24 h 00 min left)"
   },
   "assets": {
    "result": "fixed",
@@ -66,6 +66,11 @@
   "sound": {
    "result": "pass",
    "at": "2026-12-17T09:15:15Z"
+  },
+  "duplicate": {
+   "result": "pass",
+   "at": "2026-12-17T09:22:04Z",
+   "what": "a session gate row of the last 2 hours stands"
   }
  },
  "stations_log": [
@@ -95,6 +100,18 @@
    "result": "pass",
    "at": "2026-12-17T09:15:15Z",
    "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-17T09:22:04Z",
+   "what": "deadline 18 Dec 09:22Z (an update with no time: 24 h from the door, 24 h 00 min left)",
+   "station": "date"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-17T09:22:04Z",
+   "what": "a session gate row of the last 2 hours stands",
+   "station": "duplicate"
   }
  ],
  "first_report_at": "2026-12-16T20:53:57Z",
