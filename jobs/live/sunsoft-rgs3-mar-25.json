@@ -198,9 +198,17 @@
  },
  "stations": {
   "text_fit": {
-   "result": "fallback",
-   "at": "2026-12-17T11:04:06Z",
-   "what": "«تصل» -> «ستصدر» (glossary: Release verbs); lines 1-4: re-broken at whole clauses; lines 1-4: fallback: a clause too long for the block cut at a phrase boundary; lines 1-4: smaller text block: 44 px; lines 1-4: reading time: two whole claus"
+   "result": "pass",
+   "at": "2026-12-17T11:14:04Z"
+  },
+  "assets": {
+   "result": "fixed",
+   "at": "2026-12-17T11:14:04Z",
+   "what": "same-artwork check failed: ModuleNotFoundError: No module named 'cv2'"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-17T11:14:04Z"
   }
  },
  "stations_log": [
@@ -209,9 +217,41 @@
    "at": "2026-12-17T11:04:06Z",
    "what": "«تصل» -> «ستصدر» (glossary: Release verbs); lines 1-4: re-broken at whole clauses; lines 1-4: fallback: a clause too long for the block cut at a phrase boundary; lines 1-4: smaller text block: 44 px; lines 1-4: reading time: two whole claus",
    "station": "text_fit"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-17T11:14:04Z",
+   "what": "same-artwork check failed: ModuleNotFoundError: No module named 'cv2'",
+   "station": "assets"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-17T11:14:04Z",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-17T11:14:04Z",
+   "station": "sound"
   }
  ],
  "names_to_review": [
   "Sun Corporation"
+ ],
+ "max_zoom": 2.0,
+ "line": {
+  "hash": "3f75e9d5934f4d2e",
+  "done": [
+   "assets",
+   "sound",
+   "text_fit"
+  ],
+  "at": "2026-12-17T11:14:04Z"
+ },
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
  ]
 }
