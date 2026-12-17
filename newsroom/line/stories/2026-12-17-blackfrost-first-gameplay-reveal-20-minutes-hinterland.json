@@ -1,7 +1,7 @@
 {
  "id": "2026-12-17-blackfrost-first-gameplay-reveal-20-minutes-hinterland",
  "title": "كشفت هينترلاند أول لقطات\nلعب من BLACKFROST",
- "entered_at": "2026-12-17T09:14:11Z",
+ "entered_at": "2026-12-17T09:21:57Z",
  "slip": {
   "id": "2026-12-17-blackfrost-first-gameplay-reveal-20-minutes-hinterland",
   "name": "blackfrost-gameplay-reveal-out",
@@ -59,7 +59,7 @@
   "date": "2026-12-17",
   "grammar_review": {
    "by": "server-mechanical",
-   "at": "2026-12-17T09:14:12Z",
+   "at": "2026-12-17T09:21:59Z",
    "required_edits": 0,
    "fields": {
     "headline": "59f471ee877b",
@@ -83,69 +83,13 @@
    },
    "texts_sha": "e172fa1a06416917",
    "note": "model review not run: no ANTHROPIC_API_KEY on the server; the mechanical house pass only (Latin-first lines, digits, dashes, hashtags)"
-  },
-  "big": false,
-  "deadline": "2026-12-18T09:14:13Z",
-  "stations": {
-   "date": {
-    "result": "pass",
-    "at": "2026-12-17T09:14:13Z",
-    "what": "deadline 18 Dec 09:14Z (an update with no time: 24 h from the door, 24 h 00 min left)"
-   }
-  },
-  "stations_log": [
-   {
-    "result": "pass",
-    "at": "2026-12-17T09:14:13Z",
-    "what": "deadline 18 Dec 09:14Z (an update with no time: 24 h from the door, 24 h 00 min left)",
-    "station": "date"
-   }
-  ]
- },
- "job": "jobs/live/blackfrost-gameplay-reveal-out.json",
- "done": {
-  "date": {
-   "result": "pass",
-   "note": "deadline 18 Dec 09:14Z (an update with no time: 24 h from the door, 24 h 00 min left)",
-   "at": "2026-12-17T09:14:13Z",
-   "secs": 0.0
-  },
-  "duplicate": {
-   "result": "pass",
-   "note": "publer gate (build, server: repository logs and snapshot, 15 posts): 2026-12-17-blackfrost-first-gameplay-reveal-20-minutes-hinterland: no scheduled or recent post of this story, game and topic",
-   "at": "2026-12-17T09:14:13Z",
-   "secs": 0.2
-  },
-  "template": {
-   "result": "pass",
-   "note": "story file and job built (slip.yml, 15 s)",
-   "at": "2026-12-17T09:15:15Z",
-   "secs": 60.32
-  },
-  "text_fit": {
-   "result": "pass",
-   "note": "",
-   "at": "2026-12-17T09:15:15Z",
-   "secs": 0.04
-  },
-  "assets": {
-   "result": "fixed",
-   "note": "same-artwork check failed: ModuleNotFoundError: No module named 'cv2'",
-   "at": "2026-12-17T09:15:15Z",
-   "secs": 0.34
-  },
-  "sound": {
-   "result": "pass",
-   "note": "",
-   "at": "2026-12-17T09:15:15Z",
-   "secs": 0.03
   }
  },
+ "job": null,
+ "done": {},
  "inflight": {},
  "work": {},
  "stopped": null,
  "finished_at": null,
- "first_report_at": "2026-12-16T20:53:57Z",
- "deadline": "2026-12-18T09:14:13Z",
- "big": false
+ "first_report_at": "2026-12-16T20:53:57Z"
 }
