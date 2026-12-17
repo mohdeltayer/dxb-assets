@@ -1868,8 +1868,16 @@
  },
  "2026-12-17-circana-us-november-gta-vi-biggest-launch": {
   "commission": "reel",
-  "since": "2026-12-17T15:50:53Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-17T16:30:00Z",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-17T16:30:00Z (was: building)",
+  "since": "2026-12-17T16:13:02Z",
+  "slot": "2026-12-17T16:30:00Z",
+  "state": "scheduled"
  },
  "2026-12-17-falcom-kai-no-kiseki-2-2027-sky-3rd-zero-remakes": {
   "commission": "reel",
@@ -1995,13 +2003,22 @@
   "forms": {
    "quick": {
     "slot": "2026-12-17T16:00:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-17T16:00:00Z",
-  "since": "2026-12-17T15:50:53Z",
+  "note": "quick live 2026-12-17T16:00:24Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-17T16:12:38Z"
+   }
+  ],
+  "published_at": "2026-12-17T16:12:38Z",
+  "quick_at": "2026-12-17T16:12:38Z",
+  "since": "2026-12-17T16:00:24Z",
   "slot": "2026-12-17T16:00:00Z",
-  "state": "scheduled"
+  "state": "quick_out"
  },
  "2026-12-17-street-fighter-6-balance-patch-dec-17-capcom": {
   "commission": "quick",
