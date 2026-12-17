@@ -33,63 +33,113 @@
  "shots": [
   [
    "mega-man-dual-override-boat-man-07-mmdo-pv01-multi-en-us-esrb-1080p.mp4",
-   "auto",
+   53.45,
    3.8,
-   null
+   [
+    [
+     0.0,
+     0.468
+    ]
+   ]
   ],
   [
    "mega-man-dual-override-boat-man-07-mmdo-pv01-multi-en-us-esrb-1080p.mp4",
-   "auto",
+   57.25,
    2.67,
-   null
+   [
+    [
+     0.0,
+     0.468
+    ]
+   ]
   ],
   [
    "mega-man-dual-override-boat-man-07-mmdo-pv01-multi-en-us-esrb-1080p.mp4",
-   "auto",
+   21.94,
    2.67,
-   null
+   [
+    [
+     0.0,
+     0.513
+    ]
+   ]
   ],
   [
    "mega-man-dual-override-boat-man-07-mmdo-pv01-multi-en-us-esrb-1080p.mp4",
-   "auto",
+   25.09,
    2.6,
-   null
+   [
+    [
+     0.0,
+     0.476
+    ]
+   ]
   ],
   [
    "mega-man-dual-override-boat-man-07-mmdo-pv01-multi-en-us-esrb-1080p.mp4",
-   "auto",
+   41.77,
    2.6,
-   null
+   [
+    [
+     0.0,
+     0.488
+    ]
+   ]
   ],
   [
    "mega-man-dual-override-boat-man-07-mmdo-pv01-multi-en-us-esrb-1080p.mp4",
-   "auto",
+   47.44,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.47
+    ]
+   ]
   ],
   [
    "mega-man-dual-override-boat-man-07-mmdo-pv01-multi-en-us-esrb-1080p.mp4",
-   "auto",
+   61.31,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.449
+    ]
+   ]
   ],
   [
    "mega-man-dual-override-boat-man-07-mmdo-pv01-multi-en-us-esrb-1080p.mp4",
-   "auto",
+   44.58,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.488
+    ]
+   ]
   ],
   [
    "mega-man-dual-override-boat-man-07-mmdo-pv01-multi-en-us-esrb-1080p.mp4",
-   "auto",
+   39.57,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.799
+    ]
+   ]
   ],
   [
    "mega-man-dual-override-boat-man-07-mmdo-pv01-multi-en-us-esrb-1080p.mp4",
-   "auto",
+   27.84,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.607
+    ]
+   ]
   ]
  ],
  "lines": [
@@ -171,7 +221,7 @@
  "source": "كابكوم (Capcom)",
  "date": "2026-12-17",
  "theme": "gold",
- "style": null,
+ "style": "lines",
  "template": "trailer",
  "skin": "house",
  "cut": false,
@@ -221,6 +271,14 @@
   "text_fit": {
    "result": "pass",
    "at": "2026-12-17T03:13:47Z"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-17T03:18:16Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-17T03:18:18Z"
   }
  },
  "stations_log": [
@@ -228,7 +286,61 @@
    "result": "pass",
    "at": "2026-12-17T03:13:47Z",
    "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-17T03:18:16Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-17T03:18:18Z",
+   "station": "assets"
   }
  ],
- "risk": "routine"
+ "risk": "routine",
+ "opener": {
+  "auto": true
+ },
+ "layout": "showcase",
+ "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+ "showcase_bg": "blur",
+ "showcase_rows": 3,
+ "showcase_fit": "full",
+ "story_blocks": true,
+ "head_size": 76,
+ "jingle": "neon",
+ "sound": "neon",
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "max_zoom": 2.0,
+ "freshness": {
+  "assets": [
+   {
+    "file": "mega-man-dual-override-boat-man-07-mmdo-pv01-multi-en-us-esrb-1080p.mp4",
+    "kind": "video",
+    "date": "2026-10-16",
+    "how": "steam upload stamp"
+   },
+   {
+    "file": "mega-man-dual-override-boat-man-07-mmdo-pv0-multi-en-us-esrb-1080p-mp4.mp4",
+    "kind": "video",
+    "date": "2022-04-04",
+    "how": "steam upload stamp"
+   },
+   {
+    "file": "mega-man-dual-override-boat-man-07-mmdo-pv02-multi-en-us-esrb-1080p.mp4",
+    "kind": "video",
+    "date": "2026-10-16",
+    "how": "steam upload stamp"
+   }
+  ],
+  "latest_release": "2027-04-22",
+  "actions": [],
+  "secs": 0.8
+ }
 }
