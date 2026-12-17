@@ -180,9 +180,17 @@
  },
  "stations": {
   "text_fit": {
+   "result": "pass",
+   "at": "2026-12-17T05:46:18Z"
+  },
+  "assets": {
    "result": "fixed",
-   "at": "2026-12-17T05:45:40Z",
-   "what": "lines 1-3: re-broken at whole clauses; lines 1-3: a long clause re-broken at a phrase boundary"
+   "at": "2026-12-17T05:46:18Z",
+   "what": "same-artwork check failed: ModuleNotFoundError: No module named 'cv2'"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-17T05:46:18Z"
   }
  },
  "stations_log": [
@@ -191,6 +199,38 @@
    "at": "2026-12-17T05:45:40Z",
    "what": "lines 1-3: re-broken at whole clauses; lines 1-3: a long clause re-broken at a phrase boundary",
    "station": "text_fit"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-17T05:46:18Z",
+   "what": "same-artwork check failed: ModuleNotFoundError: No module named 'cv2'",
+   "station": "assets"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-17T05:46:18Z",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-17T05:46:18Z",
+   "station": "sound"
+  }
+ ],
+ "max_zoom": 2.0,
+ "line": {
+  "hash": "050e325bc2e92f95",
+  "done": [
+   "assets",
+   "sound",
+   "text_fit"
+  ],
+  "at": "2026-12-17T05:46:18Z"
+ },
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
   }
  ]
 }
