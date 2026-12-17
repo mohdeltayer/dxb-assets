@@ -3,12 +3,12 @@
  "story": "2026-12-17-melty-blood-type-lumina-700000-sold-french-bread",
  "footage_source": "steam:1372280",
  "kind_news": "numbers",
- "story_class": "numbers",
- "story_class_why": "a figure in the headline (700 نسخة)",
+ "story_class": "trailer",
+ "story_class_why": "p1 step-down: the figure card fails the plain-ground viewing check; the figure stays in the headline",
  "skin_why": "genre fighting: its kit is not built yet (skins.KITS scifi, fantasy)",
  "built_by": "server-slip",
  "render_lane": "server",
- "out": "cards/2026-12/melty-blood-lumina-700k-reel-v1.mp4",
+ "out": "cards/2026-12/melty-blood-lumina-700k-reel-v2.mp4",
  "split_fallback": "ladder",
  "footage": [
   {
@@ -33,81 +33,91 @@
    ]
   ],
   [
-   "melty-blood-lumina-700k-gfx-figure.png",
-   0.0,
-   4.71,
-   null
-  ],
-  [
    "melty-blood-lumina-700k-melty-blood-type-lumina-englidh.mp4",
-   3.07,
-   1.69,
+   90.14,
+   2.8,
    [
     [
      0.0,
-     0.563
-    ],
-    [
-     1.732,
-     0.498
+     0.0
     ]
    ]
   ],
   [
    "melty-blood-lumina-700k-melty-blood-type-lumina-englidh.mp4",
-   3.07,
-   1.69,
+   43.33,
+   2.3,
    [
     [
      0.0,
-     0.563
-    ],
-    [
-     1.732,
-     0.498
+     0.426
     ]
    ]
   ],
   [
    "melty-blood-lumina-700k-melty-blood-type-lumina-englidh.mp4",
-   3.07,
-   1.69,
+   35.92,
+   2.08,
    [
     [
      0.0,
-     0.563
-    ],
-    [
-     1.732,
-     0.489
+     0.465
     ]
    ]
   ],
   [
    "melty-blood-lumina-700k-melty-blood-type-lumina-englidh.mp4",
-   3.07,
-   1.69,
+   48.33,
+   3.4,
    [
     [
      0.0,
-     0.563
+     0.409
     ],
     [
-     1.732,
-     0.489
+     0.516,
+     0.77
+    ],
+    [
+     1.3,
+     0.4
     ]
    ]
   ]
  ],
  "lines": [
   [
-   2,
-   5,
+   0,
+   1,
    [
     [
-     "وستصدر اللعبة التالية\nفي السلسلة MELTY BLOOD: TWI-LUMINA\nيوم 22 أبريل 2027.",
+     "أعلن فريق اللعبة الرقم على Steam،\nوشكر اللاعبين على دعمهم",
      {
-      "size": 44
+      "size": 54
+     }
+    ]
+   ]
+  ],
+  [
+   2,
+   2,
+   [
+    [
+     "منذ صدور TYPE LUMINA\nفي سبتمبر 2021.",
+     {
+      "size": 54
+     }
+    ]
+   ]
+  ],
+  [
+   3,
+   4,
+   [
+    [
+     "وستصدر اللعبة التالية\nفي السلسلة، TWI-LUMINA،\nيوم 22 أبريل 2027.",
+     {
+      "size": 54
      }
     ]
    ]
@@ -124,7 +134,7 @@
    }
   ]
  ],
- "spoken": "شكر فريق لعبة القتال MELTY BLOOD: TYPE LUMINA اللاعبين على دعمهم للعبة منذ صدورها في سبتمبر 2021. وستصدر اللعبة التالية في السلسلة MELTY BLOOD: TWI-LUMINA يوم 22 أبريل 2027.",
+ "spoken": "أعلن فريق اللعبة الرقم على Steam، وشكر اللاعبين على دعمهم منذ صدور TYPE LUMINA في سبتمبر 2021. وستصدر اللعبة التالية في السلسلة، TWI-LUMINA، يوم 22 أبريل 2027.",
  "headline": "تخطت MELTY BLOOD\nحاجز 700 ألف نسخة",
  "label": "رسمي",
  "game": "MELTY BLOOD: TYPE LUMINA",
@@ -143,7 +153,7 @@
  "date": "2026-12-17",
  "theme": "stylized",
  "style": "lines",
- "template": "numbers",
+ "template": "trailer",
  "skin": "house",
  "cut": false,
  "track": "bed",
@@ -180,37 +190,20 @@
   "Switch",
   "Xbox One"
  ],
- "gfx": [
-  {
-   "file": "melty-blood-lumina-700k-gfx-figure.png",
-   "kind": "fact",
-   "value": "700,000",
-   "label": "المبيعات",
-   "note": "نسخة حول العالم"
-  }
- ],
- "ground_footage": [
-  "melty-blood-lumina-700k-melty-blood-type-lumina-englidh.mp4",
-  4.0,
-  60.0
- ],
- "text_fit": {
-  "fitted": true,
-  "result": "fallback"
- },
  "stations": {
   "text_fit": {
-   "result": "pass",
-   "at": "2026-12-17T10:31:27Z"
+   "result": "fixed",
+   "at": "2026-12-17T10:45:02Z",
+   "what": "lines 1-2: re-broken at whole clauses; lines 1-2: a long clause re-broken at a phrase boundary; lines 1-2: reading time: two whole clauses share one line; lines 1-2: reading time: a line is still short of its shots; the render lengthens the"
   },
   "sound": {
    "result": "fixed",
-   "at": "2026-12-17T10:31:33Z",
-   "what": "F1 numbers Reel: our bed, the trailer track melty-blood-lumina-700k-melty-blood-type-lumina-englidh.mp4 ignored"
+   "at": "2026-12-17T10:45:05Z",
+   "what": "F1 numbers Reel: our bed, the trailer track melty-blood-lumina-700k-melty-blood-type-lumina-englidh.mp4 ignored; F1 numbers Reel on our bed"
   },
   "assets": {
    "result": "pass",
-   "at": "2026-12-17T10:31:33Z"
+   "at": "2026-12-17T10:45:05Z"
   }
  },
  "stations_log": [
@@ -234,6 +227,23 @@
   {
    "result": "pass",
    "at": "2026-12-17T10:31:33Z",
+   "station": "assets"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-17T10:45:02Z",
+   "what": "lines 1-2: re-broken at whole clauses; lines 1-2: a long clause re-broken at a phrase boundary; lines 1-2: reading time: two whole clauses share one line; lines 1-2: reading time: a line is still short of its shots; the render lengthens the",
+   "station": "text_fit"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-17T10:45:05Z",
+   "what": "F1 numbers Reel: our bed, the trailer track melty-blood-lumina-700k-melty-blood-type-lumina-englidh.mp4 ignored; F1 numbers Reel on our bed",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-17T10:45:05Z",
    "station": "assets"
   }
  ],
@@ -259,6 +269,11 @@
    "rule": "F1",
    "result": "fixed",
    "what": "numbers Reel: our bed, the trailer track melty-blood-lumina-700k-melty-blood-type-lumina-englidh.mp4 ignored"
+  },
+  {
+   "rule": "F1",
+   "result": "pass",
+   "what": "numbers Reel on our bed"
   }
  ],
  "max_zoom": 2.0,
@@ -273,6 +288,29 @@
   ],
   "latest_release": "2021-09-29",
   "actions": [],
-  "secs": 0.5
- }
+  "secs": 0.7
+ },
+ "step_down": "second render: trailer template on the official Steam trailer, no figure card (v1 card frames showed plain ground behind the window)",
+ "rerender": {
+  "reason": "v2 attempt failed before encoding",
+  "note": "the 10:40Z server run stopped on the lines format (seconds where shot numbers belong); no v2 file was made. Same stepped-down v2, lines now by shot."
+ },
+ "text_fit": {
+  "fitted": true,
+  "result": "fixed"
+ },
+ "cut_ok": [
+  [
+   "melty-blood-lumina-700k-melty-blood-type-lumina-englidh.mp4",
+   48.33,
+   "never refuse: no clean stretch read, evenly spaced fallback"
+  ]
+ ],
+ "drift_ok": [
+  [
+   "melty-blood-lumina-700k-melty-blood-type-lumina-englidh.mp4",
+   48.33,
+   "never refuse: no clean stretch read, evenly spaced fallback"
+  ]
+ ]
 }
