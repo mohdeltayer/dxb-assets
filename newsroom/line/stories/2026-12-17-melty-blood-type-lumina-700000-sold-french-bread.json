@@ -115,7 +115,7 @@
    }
   ]
  },
- "job": null,
+ "job": "jobs/live/melty-blood-lumina-700k.json",
  "done": {
   "date": {
    "result": "pass",
@@ -128,14 +128,33 @@
    "note": "publer gate (build, server: repository logs and snapshot, 15 posts): 2026-12-17-melty-blood-type-lumina-700000-sold-french-bread: no scheduled or recent post of this story, game and topic",
    "at": "2026-12-17T10:16:14Z",
    "secs": 0.64
-  }
- },
- "inflight": {
+  },
   "template": {
-   "token": "2026-12-17T10:16:33Z",
-   "since": "2026-12-17T10:16:33Z"
+   "result": "pass",
+   "note": "story file and job built (slip.yml, 40 s)",
+   "at": "2026-12-17T10:27:09Z",
+   "secs": 636.28
+  },
+  "text_fit": {
+   "result": "pass",
+   "note": "",
+   "at": "2026-12-17T10:27:09Z",
+   "secs": 0.62
+  },
+  "assets": {
+   "result": "pass",
+   "note": "",
+   "at": "2026-12-17T10:27:10Z",
+   "secs": 0.75
+  },
+  "sound": {
+   "result": "fixed",
+   "note": "numbers Reel: our bed, the trailer track melty-blood-lumina-700k-melty-blood-type-lumina-englidh.mp4 ignored",
+   "at": "2026-12-17T10:27:10Z",
+   "secs": 0.01
   }
  },
+ "inflight": {},
  "work": {},
  "stopped": null,
  "finished_at": null,
