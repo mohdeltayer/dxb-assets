@@ -1,0 +1,41 @@
+diff --git a/templates/finalview.py b/templates/finalview.py
+index 7fbc082fdc27..3e6a0a712115 100644
+--- a/templates/finalview.py
++++ b/templates/finalview.py
+@@ -447,6 +447,14 @@ def submit_gate(ref, file=None, root=ROOT):
+     rc, rwhy = RK.clear(sid, root)
+     if rc:
+         return rc, rwhy, None
++    try:                                        # cover kit v1.3, blocker B (ops/cadence.json "cover_kit"; shadow logs only)
++        sys.path.insert(0, os.path.join(root, 'coverkit', 'integration'))
++        import live as CK_
++        ck, ckwhy = CK_.post_check(sid, os.path.basename(video), root)
++        if ck:
++            return ck, ckwhy, None
++    except ImportError:
++        pass
+     return 0, f"approved {ap['id']} by {ap.get('by')} at {ap.get('at')}; risk: {rwhy}", ap['id']
+ 
+ 
+diff --git a/templates/render_job.py b/templates/render_job.py
+index 865914488e44..fabead2ae13e 100644
+--- a/templates/render_job.py
++++ b/templates/render_job.py
+@@ -4116,6 +4116,17 @@ def run(job, draft=False):
+     if not draft:
+         _times_note(job, 'softgate', {'warnings': len(SG_.WARNINGS), 'ladder': SG_.LADDER})
+     print(f"render_job: {job['name']} done in {time.time() - t0:.0f} s (fetch {fetched:.0f} s): {video}", flush=True)
++    if not draft:                               # cover kit v1.3 (ops/cadence.json "cover_kit"; shadow records only)
++        try:
++            sys.path.insert(0, os.path.join(ROOT, 'coverkit', 'integration'))
++            import live as CK_
++            CK_.render_check(job, video, ROOT)
++        except ImportError:
++            pass
++        except Exception as e:                  # noqa: BLE001  enforce: CK_.CoverFault; shadow never raises
++            if type(e).__name__ == 'CoverFault':
++                raise
++            print(f'render_job: coverkit: {type(e).__name__}: {e}', flush=True)
+     return video
+ 
+ 
