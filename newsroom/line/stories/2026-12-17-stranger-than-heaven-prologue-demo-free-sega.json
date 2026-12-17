@@ -87,14 +87,49 @@
    },
    "texts_sha": "431930e8fd009998",
    "note": "model review not run: no ANTHROPIC_API_KEY on the server; the mechanical house pass only (Latin-first lines, digits, dashes, hashtags)"
-  }
+  },
+  "deadline": "2026-12-18T14:31:00Z",
+  "stations": {
+   "date": {
+    "result": "pass",
+    "at": "2026-12-17T15:44:46Z",
+    "what": "deadline 18 Dec 14:31Z (24 h from the first report, 22 h 46 min left), Big"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "pass",
+    "at": "2026-12-17T15:44:46Z",
+    "what": "deadline 18 Dec 14:31Z (24 h from the first report, 22 h 46 min left), Big",
+    "station": "date"
+   }
+  ]
  },
  "job": null,
- "done": {},
- "inflight": {},
+ "done": {
+  "date": {
+   "result": "pass",
+   "note": "deadline 18 Dec 14:31Z (24 h from the first report, 22 h 46 min left), Big",
+   "at": "2026-12-17T15:44:46Z",
+   "secs": 0.0
+  },
+  "duplicate": {
+   "result": "pass",
+   "note": "publer gate (build, server: repository logs and snapshot, 18 posts): 2026-12-17-stranger-than-heaven-prologue-demo-free-sega: no scheduled or recent post of this story, game and topic",
+   "at": "2026-12-17T15:44:46Z",
+   "secs": 0.38
+  }
+ },
+ "inflight": {
+  "template": {
+   "token": "2026-12-17T15:45:02Z",
+   "since": "2026-12-17T15:45:02Z"
+  }
+ },
  "work": {},
  "stopped": null,
  "finished_at": null,
  "big": true,
- "first_report_at": "2026-12-17T14:31:00Z"
+ "first_report_at": "2026-12-17T14:31:00Z",
+ "deadline": "2026-12-18T14:31:00Z"
 }
