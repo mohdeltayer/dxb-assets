@@ -1,0 +1,31 @@
+{
+ "stories": 300,
+ "covers_composed": 152,
+ "stopped_at_hook_before_art": 27,
+ "no_clean_plate": 121,
+ "kit_verdicts": {
+  "REVIEW": 132,
+  "TECHNICAL_PASS": 20
+ },
+ "kit_fit_blocks": 0,
+ "viewer": {
+  "accept": 54,
+  "reject": 98,
+  "reasons": {
+   "dark_or_empty": 37,
+   "no_subject": 28,
+   "text_collision": 15,
+   "other": 3,
+   "cut_subject": 14,
+   "wrong_game": 1
+  }
+ },
+ "previous_replay_16dec": {
+  "composed": 137,
+  "of": 266,
+  "viewer_accept": 45,
+  "fit_blocks": 108
+ },
+ "calibration": "edge energy of the composed cover at 216x384 under 12 catches 27/37 dark and 6/28 no_subject rejects, losing 1 of 54 accepts; mean luma under 40 caught none (dark rejects sit at luma 61)",
+ "repeat": "24 of 37 dark rejects are one GTA VI launch-trailer frame (0:07) reused across 23 stories"
+}
