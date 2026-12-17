@@ -1,22 +1,61 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-17T00:30:09Z",
- "seq": 1872,
+ "generated_at": "2026-12-17T00:35:18Z",
+ "seq": 1873,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
   {
-   "id": 47455,
+   "id": 47459,
+   "source": "Xbox Wire",
+   "source_kind": "official",
+   "title": "Mega Man: Dual Override Launches April 23, 2027, for XBOX Series X|S",
+   "url": "https://news.xbox.com/en-us/2026/12/16/mega-man-dual-override-launches-april-23-2027-for-xbox/",
+   "published": "2026-12-17T00:30Z",
+   "first_seen": "2026-12-17T00:35:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/v2-ed35c3c7676451c061fe.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Art-52b9f65e788c55324b44.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/g_01-faed88ba076d76d1fe56.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://i0.wp.com/xboxwire.thesourcemediaassets.com/sites/2/2026/12/02-3420065cfd03609414a9-1024x576.jpg?ssl=1"
+    },
+    {
+     "type": "image",
+     "url": "https://i0.wp.com/xboxwire.thesourcemediaassets.com/sites/2/2026/12/03-81c66f358b14a907d8a2-1024x576.jpg?ssl=1"
+    },
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/MegaManIcons-f35144d245f03bbf8587.jpg"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1873
+  }
+ ],
+ "recent": [
+  {
+   "id": 47457,
    "source": "Marvel Entertainment (YouTube)",
    "source_kind": "youtube",
-   "title": "Avengers: Doomsday ⏳ | The Countdown to Doom | In Cinemas 16 December",
-   "url": "https://www.youtube.com/shorts/ZC1FwG6Z_IM",
-   "published": "2026-12-17T00:27Z",
+   "title": "Avengers: Doomsday 💥 | Unexpected Alliances | In Cinemas 16 December",
+   "url": "https://www.youtube.com/shorts/0xsNfsBqM8Q",
+   "published": "2026-12-17T00:18Z",
    "first_seen": "2026-12-17T00:30:04Z",
    "media": [
     {
      "type": "image",
-     "url": "https://i3.ytimg.com/vi/ZC1FwG6Z_IM/hqdefault.jpg"
+     "url": "https://i1.ytimg.com/vi/0xsNfsBqM8Q/hqdefault.jpg"
     }
    ],
    "breaking_source": true,
@@ -44,24 +83,22 @@
    "breaking_seq": 1872
   },
   {
-   "id": 47457,
+   "id": 47455,
    "source": "Marvel Entertainment (YouTube)",
    "source_kind": "youtube",
-   "title": "Avengers: Doomsday 💥 | Unexpected Alliances | In Cinemas 16 December",
-   "url": "https://www.youtube.com/shorts/0xsNfsBqM8Q",
-   "published": "2026-12-17T00:18Z",
+   "title": "Avengers: Doomsday ⏳ | The Countdown to Doom | In Cinemas 16 December",
+   "url": "https://www.youtube.com/shorts/ZC1FwG6Z_IM",
+   "published": "2026-12-17T00:27Z",
    "first_seen": "2026-12-17T00:30:04Z",
    "media": [
     {
      "type": "image",
-     "url": "https://i1.ytimg.com/vi/0xsNfsBqM8Q/hqdefault.jpg"
+     "url": "https://i3.ytimg.com/vi/ZC1FwG6Z_IM/hqdefault.jpg"
     }
    ],
    "breaking_source": true,
    "breaking_seq": 1872
-  }
- ],
- "recent": [
+  },
   {
    "id": 47451,
    "source": "Marvel Entertainment (YouTube)",
@@ -825,7 +862,7 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-17T00:30:04Z",
+  "last_poll_at": "2026-12-17T00:35:14Z",
   "sources_enabled": 112,
   "sources_ok": 111,
   "sources_failing": 1,
