@@ -51,12 +51,21 @@
  "stations": {
   "text_fit": {
    "result": "pass",
-   "at": "2026-12-17T09:14:34Z"
+   "at": "2026-12-17T09:15:15Z"
   },
   "date": {
    "result": "pass",
    "at": "2026-12-17T09:14:34Z",
    "what": "deadline 18 Dec 09:14Z (an update with no time: 24 h from the door, 24 h 00 min left)"
+  },
+  "assets": {
+   "result": "fixed",
+   "at": "2026-12-17T09:15:15Z",
+   "what": "same-artwork check failed: ModuleNotFoundError: No module named 'cv2'"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-17T09:15:15Z"
   }
  },
  "stations_log": [
@@ -70,6 +79,22 @@
    "at": "2026-12-17T09:14:34Z",
    "what": "deadline 18 Dec 09:14Z (an update with no time: 24 h from the door, 24 h 00 min left)",
    "station": "date"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-17T09:15:15Z",
+   "station": "text_fit"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-17T09:15:15Z",
+   "what": "same-artwork check failed: ModuleNotFoundError: No module named 'cv2'",
+   "station": "assets"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-17T09:15:15Z",
+   "station": "sound"
   }
  ],
  "first_report_at": "2026-12-16T20:53:57Z",
