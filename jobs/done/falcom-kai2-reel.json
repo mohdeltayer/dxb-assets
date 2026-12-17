@@ -30,7 +30,7 @@
  "lines": [
   [
    0,
-   1,
+   0,
    [
     [
      "ستصل اللعبة إلى أجهزة Switch 2\nو PS5 و Steam،",
@@ -41,8 +41,8 @@
    ]
   ],
   [
+   1,
    2,
-   3,
    [
     [
      "وهي خاتمة قصة جمهورية كالفارد\nفي سلسلة Trails، بحسب فالكوم.",
@@ -53,11 +53,11 @@
    ]
   ],
   [
-   4,
+   3,
    4,
    [
     [
-     "ولم يُعلن سعرها بعد.",
+     "ولم يُعلن سعرها بعد.\nوأعلنت فالكوم أيضًا إعادة صنع كاملة",
      {
       "size": 54
      }
@@ -69,7 +69,7 @@
    5,
    [
     [
-     "وأعلنت فالكوم أيضًا إعادة صنع كاملة\nللعبتي Trails in the Sky the 3rd و Trails from Zero.",
+     "للعبتي Trails in the Sky the 3rd\nو Trails from Zero.",
      {
       "size": 54
      }
@@ -217,7 +217,7 @@
  "stations": {
   "text_fit": {
    "result": "fixed",
-   "at": "2026-12-17T08:19:53Z",
+   "at": "2026-12-17T08:21:48Z",
    "what": "lines 1-4: re-broken at whole clauses; lines 1-4: a long clause re-broken at a phrase boundary; lines 1-4: reading time: a line is still short of its shots; the render lengthens the shot under it"
   }
  },
@@ -227,6 +227,12 @@
    "at": "2026-12-17T08:19:53Z",
    "what": "lines 1-4: re-broken at whole clauses; lines 1-4: a long clause re-broken at a phrase boundary; lines 1-4: reading time: a line is still short of its shots; the render lengthens the shot under it",
    "station": "text_fit"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-17T08:21:48Z",
+   "what": "lines 1-4: re-broken at whole clauses; lines 1-4: a long clause re-broken at a phrase boundary; lines 1-4: reading time: a line is still short of its shots; the render lengthens the shot under it",
+   "station": "text_fit"
   }
  ],
  "out": "cards/2026-12/falcom-kai2-reel-v1.mp4",
@@ -234,5 +240,9 @@
  "rerender": {
   "reason": "two earlier dispatches stopped before any encode (assets station read, then a missing out path)",
   "note": "first encode of this Reel"
+ },
+ "text_fit": {
+  "fitted": true,
+  "result": "fixed"
  }
 }
