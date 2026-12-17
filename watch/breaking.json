@@ -1,10 +1,11 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-17T22:15:09Z",
- "seq": 1929,
+ "generated_at": "2026-12-17T22:52:12Z",
+ "seq": 1930,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [
+ "items": [],
+ "recent": [
   {
    "id": 49037,
    "source": "Xbox (YouTube)",
@@ -25,9 +26,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1929
-  }
- ],
- "recent": [
+  },
   {
    "id": 48965,
    "source": "Xbox Wire",
@@ -1248,111 +1247,11 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1867
-  },
-  {
-   "id": 47405,
-   "source": "Marvel Entertainment (YouTube)",
-   "source_kind": "youtube",
-   "title": "Fashion Cam on the Green Carpet | Marvel Studios' Avengers: Doomsday World Premiere",
-   "url": "https://www.youtube.com/watch?v=73YNz5twvuM",
-   "published": "2026-12-16T22:32Z",
-   "first_seen": "2026-12-16T22:50:04Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i4.ytimg.com/vi/73YNz5twvuM/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=73YNz5twvuM"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1865
-  },
-  {
-   "id": 47400,
-   "source": "PlayStation (YouTube)",
-   "source_kind": "youtube",
-   "title": "The History of Mega Man - Celebrating 39 Years | PlayStation",
-   "url": "https://www.youtube.com/watch?v=80Hk3Dc4XsE",
-   "published": "2026-12-16T22:30Z",
-   "first_seen": "2026-12-16T22:45:14Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i1.ytimg.com/vi/80Hk3Dc4XsE/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=80Hk3Dc4XsE"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1864
-  },
-  {
-   "id": 47399,
-   "source": "PlayStation (YouTube)",
-   "source_kind": "youtube",
-   "title": "Mega Man: Dual Override - New Robot Masters Lineup Trailer | PS5 & PS4 Games",
-   "url": "https://www.youtube.com/watch?v=ymuWnBRNisc",
-   "published": "2026-12-16T22:30Z",
-   "first_seen": "2026-12-16T22:45:14Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i2.ytimg.com/vi/ymuWnBRNisc/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=ymuWnBRNisc"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1864
-  },
-  {
-   "id": 47385,
-   "source": "PlayStation Blog",
-   "source_kind": "official",
-   "title": "Mega Man: Dual Override launches April 23 on PS5 & PS4",
-   "url": "https://blog.playstation.com/2026/12/16/mega-man-dual-override-launches-april-23-on-ps5-ps4/",
-   "published": "2026-12-16T22:31Z",
-   "first_seen": "2026-12-16T22:35:05Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://live.staticflickr.com/65535/55701886092_f8a65390bb_4k.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://blog.playstation.com/content/themes/playstation-2018/images/placeholder.svg"
-    },
-    {
-     "type": "image",
-     "url": "https://live.staticflickr.com/65535/55702988218_01ece2c380_4k.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://live.staticflickr.com/65535/55703274575_e437401ab1_4k.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://live.staticflickr.com/65535/55703274445_f106dd2ab8_4k.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://live.staticflickr.com/65535/55702876871_bced3eab58_4k.jpg"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1863
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-17T22:15:04Z",
+  "last_poll_at": "2026-12-17T22:50:14Z",
   "sources_enabled": 112,
   "sources_ok": 111,
   "sources_failing": 0,
