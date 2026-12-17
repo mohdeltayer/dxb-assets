@@ -1,0 +1,47 @@
+{
+ "story": "2026-12-17-famitsu-dec7-13-sales",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-17T13:18:53Z",
+   "by": "sonnet-helper-a8f0465",
+   "hash_read": "54a94841e9167ee6082c649baa04f4169a42ed4fde779ae77ea75230aaf3169f",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "post_instagram",
+     "text": "الأرقام للنسخ المطبوعة في اليابان",
+     "why": "The source says the estimated sales are package software, download cards and console pre-installed versions combined. It does not say the figures are for printed (physical) copies only, and the hardware figures are consoles, not copies.",
+     "fix": ""
+    },
+    {
+     "kind": "certainty",
+     "field": "post_instagram",
+     "text": "باعت لعبة Professor Layton and the New World of Steam نحو 129 ألف نسخة",
+     "why": "The source states that all figures are estimates (推定販売本数, 推計値 based on information available at the time of counting). The Arabic gives 77,522, 51,264, 22,834, 17,084 and 81,532 as exact sales with no word saying they are Famitsu's estimates. The writer should say the numbers are Famitsu's estimates.",
+     "fix": ""
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-17T13:19:16Z",
+   "by": "sonnet-helper-ad98833",
+   "hash_read": "dedf6977d76e20081acb0f2458ed68a0bfaf197873f52c800595c1c9726d20e9",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-dedf6977d76e",
+  "hash": "dedf6977d76e20081acb0f2458ed68a0bfaf197873f52c800595c1c9726d20e9",
+  "at": "2026-12-17T13:19:16Z",
+  "by": "sonnet-helper-ad98833",
+  "round": 2
+ }
+}
