@@ -1,6 +1,6 @@
 {
  "id": "2026-12-16-squadron-42-release-date-june-30-2027",
- "title": "ستصدر Squadron 42 في 30 يونيو 2027 على PC",
+ "title": "ستصدر Squadron 42 يوم 30 يونيو 2027",
  "status": "building",
  "lane": "digital-lounge",
  "game": "Squadron 42",
@@ -31,7 +31,7 @@
  ],
  "first_report": "Entertainment Weekly exclusive, relayed by PlayGround.ru on Steam news 16 Dec 2026 15:50Z",
  "source_type": "primary",
- "footage": "Official video from the resolver (steam:4045720): 4045720",
+ "footage": "Official video from the resolver (steam:4045720): https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4045720/2f838a5350a7271a5530a2eb7cd076a70d4ef2d5/ss_2f838a5350a7271a5530a2eb7cd076a70d4ef2d5.1920x1080.jpg",
  "beat": "news",
  "angle": null,
  "spoken": "حدد استوديو كلاود إمبيريوم غيمز (Cloud Imperium Games) موعد صدور مغامرته الفضائية الفردية في عالم Star Citizen على صفحة اللعبة في Steam. وكانت اللعبة قد أُعلن عنها لأول مرة في 2012.",
@@ -47,17 +47,18 @@
  "slip": {
   "tier": 1,
   "expires": "2026-12-17T15:50Z",
-  "built_at": "2026-12-16T19:19:08Z"
+  "built_at": "2026-12-17T03:51:20Z"
  },
  "made_by": "p1",
  "stations": {
   "text_fit": {
-   "result": "pass",
-   "at": "2026-12-16T19:19:37Z"
+   "result": "fixed",
+   "at": "2026-12-17T03:51:20Z",
+   "what": "cover hook: hook_short «ستصدر Squadron 42 في يونيو 2027» dropped a number or the subject; the full hook is used"
   },
   "date": {
    "result": "fallback",
-   "at": "2026-12-17T03:50:58Z",
+   "at": "2026-12-17T03:51:20Z",
    "what": "moved to stills: 6.0 h left of the 24 from the first report 2026-12-16T09:50:00Z, no render started"
   },
   "assets": {
@@ -140,13 +141,31 @@
    "at": "2026-12-17T03:50:59Z",
    "what": "publer gate (build, server: repository logs and snapshot, 17 posts): 2026-12-16-squadron-42-release-date-june-30-2027: no scheduled or recent post of this story, game and topic",
    "station": "duplicate"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-17T03:51:20Z",
+   "what": "cover hook: hook_short «ستصدر Squadron 42 في يونيو 2027» dropped a number or the subject; the full hook is used",
+   "station": "text_fit"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-17T03:51:19Z",
+   "what": "only a relay's or a read time before it (16 Dec 15:50Z): 6 h before it, within its day; first report 16 Dec 09:50Z (was 16 Dec 15:50Z: a relay's time); deadline 17 Dec 09:50Z (24 h from the first report, 5 h 58 min left), Big",
+   "station": "date"
+  },
+  {
+   "result": "fallback",
+   "at": "2026-12-17T03:51:20Z",
+   "what": "moved to stills: 6.0 h left of the 24 from the first report 2026-12-16T09:50:00Z, no render started",
+   "station": "date"
   }
  ],
  "first_report_at": "2026-12-16T09:50:00Z",
  "deadline": "2026-12-17T09:50:00Z",
  "big": true,
  "ledger_find": {
-  "at": "2026-12-16T19:19:08Z",
+  "at": "2026-12-17T03:51:20Z",
   "words": [
    "squadron",
    "42"
@@ -155,5 +174,6 @@
    "2026-10-11-squadron-42-steam-page"
   ]
  },
- "risk": "routine"
+ "risk": "routine",
+ "age_lane": "stills"
 }
