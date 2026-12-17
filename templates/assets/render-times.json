@@ -345358,5 +345358,228 @@
   "sound": "bed:launch (no official video: Falcom's teaser site has screenshots and a key visual only, no trailer yet)",
   "footage": false,
   "upload_secs": 7.0
+ },
+ {
+  "name": "melty-blood-lumina-700k-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-17T10:26Z",
+  "stages": {
+   "checks": 3.4,
+   "montage": 18.9,
+   "text": 24.0,
+   "audio": 0.4,
+   "outro": 18.1
+  },
+  "total": 64.7,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-17T10:25Z",
+  "finished_at": "2026-12-17T10:26Z",
+  "render_min": 1.08,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "melty-blood-lumina-700k-melty-blood-type-lumina-englidh.mp4",
+    "start": 16.45,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.66,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "melty-blood-lumina-700k-melty-blood-type-lumina-englidh.mp4",
+    "start": 3.07,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.66,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "melty-blood-lumina-700k-melty-blood-type-lumina-englidh.mp4",
+    "start": 71.3,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.66,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 4,
+    "file": "melty-blood-lumina-700k-melty-blood-type-lumina-englidh.mp4",
+    "start": 43.33,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.66,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 5,
+    "file": "melty-blood-lumina-700k-melty-blood-type-lumina-englidh.mp4",
+    "start": 31.34,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.66,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 0.56,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 1.78,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "key art",
+  "cover_rung": "2: wide key art",
+  "cover_art": "key art (Steam hero) https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1372280/library_hero_2x.jpg?t=1795762576",
+  "cover_rule4": "met",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -19.27,
+   "input_tp": -3.82,
+   "gain_db": 2.82,
+   "target": -14.0,
+   "card_untouched_from": 16.9,
+   "result": "fixed",
+   "what": "body -19.3 LUFS, -3.8 dBTP: one gain of +2.82 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 25.3,
+   "still_share": 0.256,
+   "longest_still": 3.3,
+   "cuts_per_10s": 5.36,
+   "held_under_text": 0.0,
+   "secs": 16.8,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 13.4,
+   "shots": 88.2,
+   "checks": 145.9,
+   "render": 214.2,
+   "after": 29.6
+  },
+  "softgate": {
+   "warnings": 7,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 2,
+     "step": "a",
+     "why": "melty-blood-lumina-700k-melty-blood-type-lumina-englidh.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 3,
+     "step": "a",
+     "why": "melty-blood-lumina-700k-melty-blood-type-lumina-englidh.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "a",
+     "why": "melty-blood-lumina-700k-melty-blood-type-lumina-englidh.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 5,
+     "step": "a",
+     "why": "melty-blood-lumina-700k-melty-blood-type-lumina-englidh.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 3,
+     "step": "a",
+     "why": "melty-blood-lumina-700k-melty-blood-type-lumina-englidh.mp4 at 71.3 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "a",
+     "why": "melty-blood-lumina-700k-melty-blood-type-lumina-englidh.mp4 at 43.33 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "picture",
+     "slot": 5,
+     "step": "a",
+     "why": "melty-blood-lumina-700k-melty-blood-type-lumina-englidh.mp4 at 31.34 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "picture",
+     "slot": 0,
+     "step": "frames",
+     "why": "kept: soft or blurred (3.4)"
+    },
+    {
+     "kind": "picture",
+     "slot": 3,
+     "step": "frames",
+     "why": "kept: source text: CIRCUIT [text] [text] [text]; source text: KOHAKU KOHAKU [text]; source text: mars mare"
+    },
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "frames",
+     "why": "kept: source text: AKIHA HIT AKIHA [text]; source text: SKILL BONUS AKIHA TOHNO; source text: [text]"
+    },
+    {
+     "kind": "picture",
+     "slot": 5,
+     "step": "frames",
+     "why": "kept: source text: CIEL HIT DRIVE CIEL; source text: The fre ewilled Princess; source text: ewilled Princess the The"
+    },
+    {
+     "kind": "text",
+     "slot": "line 1",
+     "step": "a",
+     "why": "5.3 s of 5.9 s: shot 5 lengthened by 0.65 s"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 492,
+  "queue_wait_secs": 2,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1273,
+  "peak_mem_mb": 3201,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 118443,
+  "peak_disk_mb": 119300,
+  "min_disk_free_mb": 126806,
+  "setup_min": 0.2,
+  "story": "melty-blood-lumina-700k",
+  "job_sha": "aa939a1d8a52b2f79ddafaf92c3a3bb6393c28cf",
+  "dispatches": 1,
+  "sound": "bed:stats (numbers Reel: our bed, the trailer track ignored (station F1))",
+  "footage": true
  }
 ]

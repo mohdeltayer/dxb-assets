@@ -23,39 +23,80 @@
  "shots": [
   [
    "melty-blood-lumina-700k-melty-blood-type-lumina-englidh.mp4",
-   "auto",
-   3.8,
-   null
+   16.45,
+   3.2,
+   [
+    [
+     0.0,
+     0.393
+    ]
+   ]
   ],
   [
    "melty-blood-lumina-700k-gfx-figure.png",
    0.0,
-   4.2,
+   4.71,
    null
   ],
   [
    "melty-blood-lumina-700k-melty-blood-type-lumina-englidh.mp4",
-   "auto",
-   2.2,
-   null
+   3.07,
+   1.69,
+   [
+    [
+     0.0,
+     0.563
+    ],
+    [
+     1.732,
+     0.498
+    ]
+   ]
   ],
   [
    "melty-blood-lumina-700k-melty-blood-type-lumina-englidh.mp4",
-   "auto",
-   2.2,
-   null
+   3.07,
+   1.69,
+   [
+    [
+     0.0,
+     0.563
+    ],
+    [
+     1.732,
+     0.498
+    ]
+   ]
   ],
   [
    "melty-blood-lumina-700k-melty-blood-type-lumina-englidh.mp4",
-   "auto",
-   2.6,
-   null
+   3.07,
+   1.69,
+   [
+    [
+     0.0,
+     0.563
+    ],
+    [
+     1.732,
+     0.489
+    ]
+   ]
   ],
   [
    "melty-blood-lumina-700k-melty-blood-type-lumina-englidh.mp4",
-   "auto",
-   2.6,
-   null
+   3.07,
+   1.69,
+   [
+    [
+     0.0,
+     0.563
+    ],
+    [
+     1.732,
+     0.489
+    ]
+   ]
   ]
  ],
  "lines": [
@@ -76,7 +117,7 @@
   [
    0,
    5,
-   "المصدر: فريق MELTY BLOOD على Steam،\nواللقطات من العرض الرسمي للعبة",
+   "المصدر: فريق MELTY BLOOD على Steam\nاللقطات: العرض الرسمي للعبة",
    {
     "size": 40,
     "band": true
@@ -101,15 +142,11 @@
  "source": "فريق MELTY BLOOD على Steam، واللقطات من العرض الرسمي للعبة",
  "date": "2026-12-17",
  "theme": "stylized",
- "style": null,
+ "style": "lines",
  "template": "numbers",
  "skin": "house",
  "cut": false,
- "track": [
-  "melty-blood-lumina-700k-melty-blood-type-lumina-englidh.mp4",
-  0.0
- ],
- "track_from_first_shot": true,
+ "track": "bed",
  "angle": null,
  "decision_log": {
   "source": "server slip build (adv-20261117-server-news-line-editor-model Phase 1)",
@@ -163,9 +200,17 @@
  },
  "stations": {
   "text_fit": {
-   "result": "fallback",
-   "at": "2026-12-17T10:18:09Z",
-   "what": "lines 1-2: re-broken at whole clauses; lines 1-2: fallback: the clause whole on 3 rows at 44 px"
+   "result": "pass",
+   "at": "2026-12-17T10:20:32Z"
+  },
+  "sound": {
+   "result": "fixed",
+   "at": "2026-12-17T10:20:38Z",
+   "what": "F1 numbers Reel: our bed, the trailer track melty-blood-lumina-700k-melty-blood-type-lumina-englidh.mp4 ignored"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-17T10:20:38Z"
   }
  },
  "stations_log": [
@@ -174,6 +219,60 @@
    "at": "2026-12-17T10:18:09Z",
    "what": "lines 1-2: re-broken at whole clauses; lines 1-2: fallback: the clause whole on 3 rows at 44 px",
    "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-17T10:20:32Z",
+   "station": "text_fit"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-17T10:20:38Z",
+   "what": "F1 numbers Reel: our bed, the trailer track melty-blood-lumina-700k-melty-blood-type-lumina-englidh.mp4 ignored",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-17T10:20:38Z",
+   "station": "assets"
   }
- ]
+ ],
+ "opener": {
+  "auto": true
+ },
+ "layout": "showcase",
+ "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+ "showcase_bg": "blur",
+ "showcase_rows": 3,
+ "showcase_fit": "full",
+ "story_blocks": true,
+ "head_size": 76,
+ "jingle": "stats",
+ "sound": "stats",
+ "track_ignored": [
+  "melty-blood-lumina-700k-melty-blood-type-lumina-englidh.mp4",
+  0.0
+ ],
+ "bed_reason": "numbers Reel: our bed, the trailer track ignored (station F1)",
+ "sound_station": [
+  {
+   "rule": "F1",
+   "result": "fixed",
+   "what": "numbers Reel: our bed, the trailer track melty-blood-lumina-700k-melty-blood-type-lumina-englidh.mp4 ignored"
+  }
+ ],
+ "max_zoom": 2.0,
+ "freshness": {
+  "assets": [
+   {
+    "file": "melty-blood-lumina-700k-melty-blood-type-lumina-englidh.mp4",
+    "kind": "video",
+    "date": "2025-06-23",
+    "how": "steam upload stamp"
+   }
+  ],
+  "latest_release": "2021-09-29",
+  "actions": [],
+  "secs": 0.5
+ }
 }
