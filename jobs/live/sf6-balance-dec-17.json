@@ -13,9 +13,29 @@
  "footage": [
   {
    "file": "sf6-balance-dec-17-keyart.jpg",
-   "url": "https://www.streetfighter.com/6/buckler/assets/images/battle_change/sns/update.jpg",
+   "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1364780/library_hero.jpg",
    "kind": "keyart",
    "subject": true
+  },
+  {
+   "file": "sf6-balance-dec-17-still-1.jpg",
+   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1364780/ss_387137f8cccb048c35a8685634372e97785d40aa.1920x1080.jpg"
+  },
+  {
+   "file": "sf6-balance-dec-17-still-2.jpg",
+   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1364780/ss_a381f1b3b450c18900d47b991ce8e7456e9cdba5.1920x1080.jpg"
+  },
+  {
+   "file": "sf6-balance-dec-17-still-3.jpg",
+   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1364780/ss_f62ce93269a6d8e0027853358af4d6368e2c4b93.1920x1080.jpg"
+  },
+  {
+   "file": "sf6-balance-dec-17-still-4.jpg",
+   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1364780/ss_d186566a92ada8cdb08b04769a8c95cd1e380006.1920x1080.jpg"
+  },
+  {
+   "file": "sf6-balance-dec-17-still-5.jpg",
+   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1364780/ss_ed46aaa9ed94dd6f35a703070f8df16cee5aef61.1920x1080.jpg"
   }
  ],
  "shots": [
@@ -26,25 +46,31 @@
    0.5
   ],
   [
-   "sf6-balance-dec-17-keyart.jpg",
+   "sf6-balance-dec-17-still-1.jpg",
    null,
-   2.22,
+   2.2,
    0.5
   ],
   [
-   "sf6-balance-dec-17-keyart.jpg",
+   "sf6-balance-dec-17-still-2.jpg",
    null,
-   2.22,
+   2.2,
    0.5
   ],
   [
-   "sf6-balance-dec-17-keyart.jpg",
+   "sf6-balance-dec-17-still-3.jpg",
    null,
-   2.22,
+   2.2,
    0.5
   ],
   [
-   "sf6-balance-dec-17-keyart.jpg",
+   "sf6-balance-dec-17-still-4.jpg",
+   null,
+   2.2,
+   0.5
+  ],
+  [
+   "sf6-balance-dec-17-still-5.jpg",
    null,
    2.2,
    0.5
@@ -52,26 +78,38 @@
   [
    "sf6-balance-dec-17-keyart.jpg",
    null,
-   2.2,
+   2.78,
    0.5
   ],
   [
-   "sf6-balance-dec-17-keyart.jpg",
+   "sf6-balance-dec-17-still-1.jpg",
    null,
-   2.28,
+   2.78,
    0.5
   ],
   [
-   "sf6-balance-dec-17-keyart.jpg",
+   "sf6-balance-dec-17-still-2.jpg",
    null,
-   2.28,
+   2.25,
+   0.5
+  ],
+  [
+   "sf6-balance-dec-17-still-3.jpg",
+   null,
+   2.25,
+   0.5
+  ],
+  [
+   "sf6-balance-dec-17-still-4.jpg",
+   null,
+   2.25,
    0.5
   ]
  ],
  "lines": [
   [
    1,
-   2,
+   3,
    [
     [
      "لن تتوقف الشاشة بعد الآن عند صد\nضربة Drive Impact صدًا مثاليًا،",
@@ -82,11 +120,11 @@
    ]
   ],
   [
-   3,
+   4,
    5,
    [
     [
-     "وانخفض ما يكسبه اللاعب\nمن شريط Drive عند صد هذه\nالضربة من 20,000 إلى 10,000،",
+     "بحسب قائمة تعديلات\nتحديث 17 ديسمبر",
      {
       "size": 54
      }
@@ -95,10 +133,22 @@
   ],
   [
    6,
-   11,
+   7,
    [
     [
-     "وعند صدها صدًا مثاليًا\nمن 20,000 إلى 13,000.",
+     "وانخفض ما يكسبه اللاعب\nمن شريط Drive عند صد هذه الضربة",
+     {
+      "size": 54
+     }
+    ]
+   ]
+  ],
+  [
+   8,
+   10,
+   [
+    [
+     "من 20,000 إلى 10,000، وعند صدها\nصدًا مثاليًا من 20,000 إلى 13,000",
      {
       "size": 54
      }
@@ -109,8 +159,8 @@
  "credits": [
   [
    0,
-   7,
-   "المصدر: كابكوم (Capcom)، قائمة تعديلات تحديث 17 ديسمبر",
+   10,
+   "المصدر: كابكوم (Capcom)",
    {
     "size": 40,
     "band": true
@@ -134,7 +184,7 @@
  },
  "source": "كابكوم (Capcom)",
  "date": "2026-12-17",
- "theme": "stylized",
+ "theme": "cold",
  "style": null,
  "template": "trailer",
  "skin": "house",
@@ -157,7 +207,7 @@
   "one spoken paragraph, lines cut from it in order": "yes: slip.beats() keeps every word in order; the text check confirms it",
   "names match names-ar": "yes: slip.name_flags() run; flags listed on the result for the editor",
   "release verbs and house rules": "yes: slip.problems() (Arabic first, no em dash, Western digits, hashtags only on Instagram)",
-  "footage first, official": "yes: https://www.streetfighter.com/6/buckler/assets/images/battle_change/sns/update.jpg from the resolver, decode clean",
+  "footage first, official": "yes: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1364780/library_hero.jpg from the resolver, decode clean",
   "credit on every clip": "yes: one credit over every shot",
   "sound": "yes: trailer sound from the first shot, split per shot on the server",
   "picture matches the lines": "n/a: shots are picked by the server; the editor reviews the look frames at the ticket"
@@ -176,68 +226,19 @@
  },
  "text_fit": {
   "fitted": true,
-  "result": "fixed"
+  "result": "pass"
  },
  "stations": {
   "text_fit": {
-   "result": "fixed",
-   "at": "2026-12-17T05:58:16Z",
-   "what": "lines 1-4: re-broken at whole clauses; lines 1-4: a long clause re-broken at a phrase boundary; lines 1-4: reading time: two whole clauses share one line; lines 1-4: reading time: source «قائمة تعديلات تحديث 17 ديسمبر» moved to the credit l"
-  },
-  "assets": {
-   "result": "fixed",
-   "at": "2026-12-17T05:46:18Z",
-   "what": "same-artwork check failed: ModuleNotFoundError: No module named 'cv2'"
-  },
-  "sound": {
    "result": "pass",
-   "at": "2026-12-17T05:46:18Z"
+   "at": "2026-12-17T18:02:13Z"
   }
  },
  "stations_log": [
   {
-   "result": "fixed",
-   "at": "2026-12-17T05:45:40Z",
-   "what": "lines 1-3: re-broken at whole clauses; lines 1-3: a long clause re-broken at a phrase boundary",
-   "station": "text_fit"
-  },
-  {
-   "result": "fixed",
-   "at": "2026-12-17T05:46:18Z",
-   "what": "same-artwork check failed: ModuleNotFoundError: No module named 'cv2'",
-   "station": "assets"
-  },
-  {
    "result": "pass",
-   "at": "2026-12-17T05:46:18Z",
+   "at": "2026-12-17T18:02:13Z",
    "station": "text_fit"
-  },
-  {
-   "result": "pass",
-   "at": "2026-12-17T05:46:18Z",
-   "station": "sound"
-  },
-  {
-   "result": "fixed",
-   "at": "2026-12-17T05:58:16Z",
-   "what": "lines 1-4: re-broken at whole clauses; lines 1-4: a long clause re-broken at a phrase boundary; lines 1-4: reading time: two whole clauses share one line; lines 1-4: reading time: source «قائمة تعديلات تحديث 17 ديسمبر» moved to the credit l",
-   "station": "text_fit"
-  }
- ],
- "max_zoom": 2.0,
- "line": {
-  "hash": "050e325bc2e92f95",
-  "done": [
-   "assets",
-   "sound",
-   "text_fit"
-  ],
-  "at": "2026-12-17T05:46:18Z"
- },
- "sound_station": [
-  {
-   "result": "pass",
-   "what": ""
   }
  ]
 }

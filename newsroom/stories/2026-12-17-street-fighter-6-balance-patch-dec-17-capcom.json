@@ -36,7 +36,7 @@
  ],
  "first_report": "Capcom Battle Change List for the 12.17.2026 update, seen 04:30Z",
  "source_type": "primary",
- "footage": "Official video from the resolver (none): https://www.streetfighter.com/6/buckler/assets/images/battle_change/sns/update.jpg",
+ "footage": "Official video from the resolver (none): https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1364780/library_hero.jpg",
  "beat": "news",
  "angle": null,
  "spoken": "لن تتوقف الشاشة بعد الآن عند صد ضربة Drive Impact صدًا مثاليًا، بحسب قائمة تعديلات تحديث 17 ديسمبر. وانخفض ما يكسبه اللاعب من شريط Drive عند صد هذه الضربة من 20,000 إلى 10,000، وعند صدها صدًا مثاليًا من 20,000 إلى 13,000.",
@@ -50,17 +50,17 @@
  "slip": {
   "tier": 2,
   "expires": "2026-12-18T04:30Z",
-  "built_at": "2026-12-17T05:45:40Z"
+  "built_at": "2026-12-17T18:02:13Z"
  },
  "made_by": "p1",
  "stations": {
   "text_fit": {
    "result": "pass",
-   "at": "2026-12-17T05:46:18Z"
+   "at": "2026-12-17T18:02:13Z"
   },
   "date": {
    "result": "fallback",
-   "at": "2026-12-17T18:01:46Z",
+   "at": "2026-12-17T18:02:13Z",
    "what": "moved to stills: 6.0 h left of the 24 from the first report 2026-12-17T00:00:00Z, no render started"
   },
   "assets": {
@@ -118,13 +118,30 @@
    "at": "2026-12-17T18:01:46Z",
    "what": "publer gate (build, server: repository logs and snapshot, 19 posts): 2026-12-17-street-fighter-6-balance-patch-dec-17-capcom: no scheduled or recent post of this story, game and topic",
    "station": "duplicate"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-17T18:02:13Z",
+   "station": "text_fit"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-17T18:02:11Z",
+   "what": "only a relay's or a read time before it (17 Dec 04:30Z): 6 h before it, within its day; first report 17 Dec 00:00Z (was 17 Dec 04:30Z: a relay's time); deadline 18 Dec 00:00Z (24 h from the first report, 5 h 57 min left)",
+   "station": "date"
+  },
+  {
+   "result": "fallback",
+   "at": "2026-12-17T18:02:13Z",
+   "what": "moved to stills: 6.0 h left of the 24 from the first report 2026-12-17T00:00:00Z, no render started",
+   "station": "date"
   }
  ],
  "first_report_at": "2026-12-17T00:00:00Z",
  "deadline": "2026-12-18T00:00:00Z",
  "big": false,
  "ledger_find": {
-  "at": "2026-12-17T05:45:40Z",
+  "at": "2026-12-17T18:02:13Z",
   "words": [
    "street",
    "fighter"
@@ -142,5 +159,6 @@
    "2026-12-10-street-fighter-6-8-million-capcom",
    "2026-12-11-street-fighter-6-tifa-gameplay-trailer-jan-26-capcom"
   ]
- }
+ },
+ "age_lane": "stills"
 }
