@@ -1,0 +1,72 @@
+# Cover kit v1.3, the two-day shadow beside live Reels (17 Dec 2026 order, step 6). SHADOW ONLY. A session that ran
+# shadow_live.py pushes coverkit/shadow/items-<day>.txt; this run makes the kit's own cover for each of those stories
+# (the finished jobs read from main, Dubai Bold read-only, never committed or uploaded), so the live cover and the
+# kit's cover can be viewed side by side. It changes nothing on main, renders no Reel, posts nothing.
+name: coverkit-shadow-live
+
+permissions:
+  contents: read
+
+on:
+  push:
+    branches: [feature/cover-kit-v1-3]
+    paths: ['coverkit/shadow/items-*.txt']
+
+concurrency:
+  group: coverkit-shadow-live
+  cancel-in-progress: false
+
+jobs:
+  kit-covers:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 2
+          sparse-checkout: |
+            ops
+            coverkit
+            templates
+      - name: The live jobs, from main
+        run: |
+          git fetch -q --depth 1 origin main
+          git checkout origin/main -- jobs/done templates/assets/game-art.json
+          f=$(git diff --name-only HEAD~1 HEAD -- 'coverkit/shadow/items-*.txt' | tail -1)
+          echo "ITEMS=$f" >> "$GITHUB_ENV"
+      - name: Fonts (read-only temp folder, outside the workspace)
+        env:
+          FONTS_TOKEN: ${{ secrets.FONTS_TOKEN }}
+        run: |
+          repo="$RUNNER_TEMP/dxb-fonts"
+          git clone -q --depth 1 "https://x-access-token:${FONTS_TOKEN}@github.com/mohdeltayer/dxb-fonts.git" "$repo"
+          mkdir -p "$RUNNER_TEMP/dubai"
+          unzip -q -C -j -o "$repo/dubai.zip" 'Dubai-Bold.ttf' -d "$RUNNER_TEMP/dubai"
+          rm -rf "$repo"
+          chmod 0444 "$RUNNER_TEMP/dubai/Dubai-Bold.ttf" && chmod 0555 "$RUNNER_TEMP/dubai"
+          echo "DUBAI=$RUNNER_TEMP/dubai/Dubai-Bold.ttf" >> "$GITHUB_ENV"
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - name: Install
+        run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg libraqm0 tesseract-ocr > /dev/null
+          python -m pip -q install -r coverkit/kit/requirements.txt
+      - name: The kit's cover for each live story
+        env:
+          COVER_FONT: ${{ env.DUBAI }}
+          PLATES: aim
+        run: |
+          mkdir -p "$RUNNER_TEMP/sh"
+          REPLAY_ITEMS="$ITEMS" python coverkit/integration/replay_build.py "$RUNNER_TEMP/sh/in" 300 2>&1 | grep -v WARN | tail -3
+          (cd coverkit/kit && python shadow.py "$RUNNER_TEMP/sh/in" "$RUNNER_TEMP/sh/run.csv" --work "$RUNNER_TEMP/sh/work")
+          python coverkit/integration/replay_report.py "$RUNNER_TEMP/sh/run.csv" "$RUNNER_TEMP/sh/replay-index.json" "$RUNNER_TEMP/sh/work" "$RUNNER_TEMP/sh/report"
+          cp "$RUNNER_TEMP/sh/run.csv" "$RUNNER_TEMP/sh/replay-index.json" "$RUNNER_TEMP/sh/report/"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: coverkit-shadow-live
+          path: ${{ runner.temp }}/sh/report
+          retention-days: 7
+      - name: Remove fonts
+        if: always()
+        run: chmod -R u+w "$RUNNER_TEMP/dubai" 2>/dev/null; rm -rf "$RUNNER_TEMP/dubai"
