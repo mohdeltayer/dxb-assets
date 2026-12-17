@@ -1,10 +1,48 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-17T12:52:06Z",
- "seq": 1896,
+ "generated_at": "2026-12-17T13:05:11Z",
+ "seq": 1897,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 48293,
+   "source": "PlayStation Blog",
+   "source_kind": "official",
+   "title": "An inside look at how PS5 is tested for quality and reliability",
+   "url": "https://blog.playstation.com/2026/12/17/an-inside-look-at-how-ps5-is-tested-for-quality-and-reliability/",
+   "published": "2026-12-17T13:00Z",
+   "first_seen": "2026-12-17T13:05:04Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://live.staticflickr.com/65535/55703360320_b8540c10d0_k.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://live.staticflickr.com/65535/55703071813_0cf99ecce5_k.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://live.staticflickr.com/65535/55701970137_1f4a583e8c_c.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://live.staticflickr.com/65535/55703071808_0d7c54c68c_k.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://live.staticflickr.com/65535/55703147399_94fd93b2c7_b.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://live.staticflickr.com/65535/55703147249_176df4b65e_k.jpg"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1897
+  }
+ ],
  "recent": [
   {
    "id": 48237,
@@ -1155,12 +1193,10 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-17T12:50:14Z",
+  "last_poll_at": "2026-12-17T13:05:04Z",
   "sources_enabled": 112,
-  "sources_ok": 108,
-  "sources_failing": 1,
-  "failed": [
-   "KAI-YOU (JP, Google News) (HTTP 429, 2x)"
-  ]
+  "sources_ok": 111,
+  "sources_failing": 0,
+  "failed": []
  }
 }
