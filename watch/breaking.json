@@ -1,10 +1,49 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-17T19:15:18Z",
- "seq": 1920,
+ "generated_at": "2026-12-17T19:30:22Z",
+ "seq": 1921,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 48891,
+   "source": "Xbox Wire",
+   "source_kind": "official",
+   "title": "Fell & Sell’s Console Release Brings Player-Driven Updates and More",
+   "url": "https://news.xbox.com/en-us/2026/12/17/fell-sells-console-release/",
+   "published": "2026-12-17T19:30Z",
+   "first_seen": "2026-12-17T19:30:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/In-line-asset1-1ec34d785fcaf25dcb2b.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/In-line-asset2-040a5842a2780b62fcdc.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/In-line-asset3-a3d7e320cbfc36697dae.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/In-line-asset4-9181c16d5f03932b07d0.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/In-line-asset5-bcdf72e9770d6e3dcedf.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/In-line-asset6-7370cb41cf8aa12622e9.jpg"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1921
+  }
+ ],
+ "recent": [
   {
    "id": 48882,
    "source": "PlayStation (YouTube)",
@@ -25,9 +64,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1920
-  }
- ],
- "recent": [
+  },
   {
    "id": 48843,
    "source": "PlayStation (YouTube)",
@@ -1232,12 +1269,10 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-17T19:15:15Z",
+  "last_poll_at": "2026-12-17T19:30:14Z",
   "sources_enabled": 112,
-  "sources_ok": 110,
-  "sources_failing": 1,
-  "failed": [
-   "The Game Awards (Google News) (HTTP 429, 2x)"
-  ]
+  "sources_ok": 112,
+  "sources_failing": 0,
+  "failed": []
  }
 }
