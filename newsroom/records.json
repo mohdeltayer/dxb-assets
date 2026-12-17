@@ -1817,13 +1817,22 @@
   "forms": {
    "quick": {
     "slot": "2026-12-17T09:40:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-17T09:40:00Z",
-  "since": "2026-12-17T09:16:29Z",
+  "note": "quick live 2026-12-17T09:40:13Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-17T09:42:40Z"
+   }
+  ],
+  "published_at": "2026-12-17T09:42:40Z",
+  "quick_at": "2026-12-17T09:42:40Z",
+  "since": "2026-12-17T09:40:13Z",
   "slot": "2026-12-17T09:40:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-17-falcom-kai-no-kiseki-2-2027-sky-3rd-zero-remakes": {
   "commission": "reel",
