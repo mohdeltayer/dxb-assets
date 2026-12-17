@@ -1,0 +1,179 @@
+{
+ "name": "melty-blood-lumina-700k",
+ "story": "2026-12-17-melty-blood-type-lumina-700000-sold-french-bread",
+ "footage_source": "steam:1372280",
+ "kind_news": "reveal",
+ "story_class": "numbers",
+ "story_class_why": "a figure in the headline (700 نسخة)",
+ "skin_why": "genre fighting: its kit is not built yet (skins.KITS scifi, fantasy)",
+ "built_by": "server-slip",
+ "render_lane": "server",
+ "out": "cards/2026-12/melty-blood-lumina-700k-reel-v1.mp4",
+ "split_fallback": "ladder",
+ "footage": [
+  {
+   "file": "melty-blood-lumina-700k-melty-blood-type-lumina-englidh.mp4",
+   "steam": 1372280,
+   "trailer": "MELTY BLOOD: TYPE LUMINA_Englidh",
+   "start": 0,
+   "seconds": 120,
+   "trailer_id": "1372280"
+  }
+ ],
+ "shots": [
+  [
+   "melty-blood-lumina-700k-melty-blood-type-lumina-englidh.mp4",
+   "auto",
+   3.8,
+   null
+  ],
+  [
+   "melty-blood-lumina-700k-gfx-figure.png",
+   0.0,
+   4.2,
+   null
+  ],
+  [
+   "melty-blood-lumina-700k-melty-blood-type-lumina-englidh.mp4",
+   "auto",
+   2.2,
+   null
+  ],
+  [
+   "melty-blood-lumina-700k-melty-blood-type-lumina-englidh.mp4",
+   "auto",
+   2.2,
+   null
+  ],
+  [
+   "melty-blood-lumina-700k-melty-blood-type-lumina-englidh.mp4",
+   "auto",
+   2.6,
+   null
+  ],
+  [
+   "melty-blood-lumina-700k-melty-blood-type-lumina-englidh.mp4",
+   "auto",
+   2.6,
+   null
+  ]
+ ],
+ "lines": [
+  [
+   2,
+   5,
+   [
+    [
+     "وستصدر اللعبة التالية\nفي السلسلة MELTY BLOOD: TWI-LUMINA\nيوم 22 أبريل 2027.",
+     {
+      "size": 44
+     }
+    ]
+   ]
+  ]
+ ],
+ "credits": [
+  [
+   0,
+   5,
+   "المصدر: فريق MELTY BLOOD على Steam،\nولقطات من FRENCH-BREAD",
+   {
+    "size": 40,
+    "band": true
+   }
+  ]
+ ],
+ "spoken": "شكر فريق لعبة القتال MELTY BLOOD: TYPE LUMINA اللاعبين على Steam بعد أن تجاوزت مبيعاتها 700 ألف نسخة حول العالم منذ صدورها في سبتمبر 2021. وستصدر اللعبة التالية في السلسلة MELTY BLOOD: TWI-LUMINA يوم 22 أبريل 2027.",
+ "headline": "تجاوزت مبيعات MELTY BLOOD\nألف 700 نسخة",
+ "label": "رسمي",
+ "game": "MELTY BLOOD: TYPE LUMINA",
+ "game_short": "MELTY BLOOD",
+ "game_key": "melty blood type lumina",
+ "genre": [
+  "fighting",
+  "anime"
+ ],
+ "texts": {
+  "instagram": "مبيعات MELTY BLOOD: TYPE LUMINA تتخطى 700 ألف نسخة\n\nشكر فريق لعبة القتال MELTY BLOOD: TYPE LUMINA اللاعبين على Steam بعد أن تجاوزت مبيعاتها 700 ألف نسخة حول العالم منذ صدورها في سبتمبر 2021. وستصدر اللعبة التالية في السلسلة MELTY BLOOD: TWI-LUMINA يوم 22 أبريل 2027.\n\nالمصدر: فريق MELTY BLOOD على Steam.\n\n#ألعاب #أخبار_الألعاب #MeltyBlood #TYPEMOON",
+  "x": "رسمي: تجاوزت مبيعات لعبة القتال MELTY BLOOD: TYPE LUMINA حول العالم 700 ألف نسخة، وستصدر MELTY BLOOD: TWI-LUMINA يوم 22 أبريل 2027، بحسب فريق اللعبة على Steam.",
+  "threads": "رسمي: تجاوزت مبيعات لعبة القتال MELTY BLOOD: TYPE LUMINA حول العالم 700 ألف نسخة.\n\nوستصدر اللعبة التالية في السلسلة MELTY BLOOD: TWI-LUMINA يوم 22 أبريل 2027.\n\nالمصدر: إعلان فريق اللعبة على Steam"
+ },
+ "source": "فريق MELTY BLOOD على Steam، ولقطات من FRENCH-BREAD",
+ "date": "2026-12-17",
+ "theme": "stylized",
+ "style": null,
+ "template": "numbers",
+ "skin": "house",
+ "cut": false,
+ "track": [
+  "melty-blood-lumina-700k-melty-blood-type-lumina-englidh.mp4",
+  0.0
+ ],
+ "track_from_first_shot": true,
+ "angle": null,
+ "decision_log": {
+  "source": "server slip build (adv-20261117-server-news-line-editor-model Phase 1)",
+  "template": "numbers: a figure in the headline (700 نسخة)",
+  "skin": "house: genre fighting: its kit is not built yet (skins.KITS scifi, fantasy)",
+  "footage": "melty-blood-lumina-700k-melty-blood-type-lumina-englidh.mp4 from the resolver (steam:1372280)",
+  "shots": "server-picked clean stretches in source order (autoshots)",
+  "music": "the trailer's own sound from the first shot (sound ladder: split, music only, franchise theme, our bed)"
+ },
+ "reel_check": {
+  "source read and first report noted": "yes: MELTY BLOOD: TYPE LUMINA official Steam announcement (https://store.steampowered.com/news/app/1372280); first report: Official MELTY BLOOD: TYPE LUMINA Steam announcement, 17 Dec 2026 04:04Z",
+  "not already posted (ledger find)": "yes: ledger.py find recorded in the story file at build",
+  "angle before lines": "yes: plain news; the spoken paragraph carries hook and payoff",
+  "one spoken paragraph, lines cut from it in order": "yes: slip.beats() keeps every word in order; the text check confirms it",
+  "names match names-ar": "yes: slip.name_flags() run; flags listed on the result for the editor",
+  "release verbs and house rules": "yes: slip.problems() (Arabic first, no em dash, Western digits, hashtags only on Instagram)",
+  "footage first, official": "yes: steam 1372280 from the resolver, decode clean",
+  "credit on every clip": "yes: one credit over every shot",
+  "sound": "yes: trailer sound from the first shot, split per shot on the server",
+  "picture matches the lines": "n/a: shots are picked by the server; the editor reviews the look frames at the ticket"
+ },
+ "opener_hook": "تجاوزت مبيعات MELTY BLOOD\n700 ألف نسخة",
+ "hook_short": "تخطت MELTY BLOOD 700 ألف نسخة",
+ "game_aliases": [
+  "MELTY BLOOD TYPE LUMINA",
+  "Melty Blood"
+ ],
+ "platforms": [
+  "PC",
+  "PS4",
+  "Switch",
+  "Xbox One"
+ ],
+ "gfx": [
+  {
+   "file": "melty-blood-lumina-700k-gfx-figure.png",
+   "kind": "fact",
+   "value": "700",
+   "label": "المبيعات",
+   "note": "نسخة"
+  }
+ ],
+ "ground_footage": [
+  "melty-blood-lumina-700k-melty-blood-type-lumina-englidh.mp4",
+  4.0,
+  60.0
+ ],
+ "text_fit": {
+  "fitted": true,
+  "result": "fallback"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fallback",
+   "at": "2026-12-17T10:17:15Z",
+   "what": "lines 1-2: re-broken at whole clauses; lines 1-2: fallback: the clause whole on 3 rows at 44 px"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fallback",
+   "at": "2026-12-17T10:17:15Z",
+   "what": "lines 1-2: re-broken at whole clauses; lines 1-2: fallback: the clause whole on 3 rows at 44 px",
+   "station": "text_fit"
+  }
+ ]
+}
