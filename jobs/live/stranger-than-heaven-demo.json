@@ -33,27 +33,47 @@
  "shots": [
   [
    "stranger-than-heaven-special-show-dec-17-sega-stranger-than-heaven-teaser-trailer.mp4",
-   "auto",
+   56.1,
    3.8,
-   null
+   [
+    [
+     0.0,
+     0.54
+    ]
+   ]
   ],
   [
    "stranger-than-heaven-special-show-dec-17-sega-stranger-than-heaven-teaser-trailer.mp4",
-   "auto",
+   78.49,
    4.8,
-   null
+   [
+    [
+     0.0,
+     0.367
+    ]
+   ]
   ],
   [
    "stranger-than-heaven-special-show-dec-17-sega-stranger-than-heaven-teaser-trailer.mp4",
-   "auto",
+   11.32,
    3.0,
-   null
+   [
+    [
+     0.0,
+     0.515
+    ]
+   ]
   ],
   [
-   "stranger-than-heaven-special-show-dec-17-sega-stranger-than-heaven-teaser-trailer.mp4",
-   "auto",
+   "stranger-than-heaven-special-show-dec-17-sega-stranger-than-heaven-cast-story-reveal-trailer-en-202607.mp4",
+   63.31,
    5.2,
-   null
+   [
+    [
+     0.0,
+     0.855
+    ]
+   ]
   ]
  ],
  "lines": [
@@ -123,13 +143,13 @@
  "source": "سيغا (SEGA)",
  "date": "17 Dec 2026",
  "theme": "playful",
- "style": null,
+ "style": "lines",
  "template": "trailer",
  "skin": "house",
  "cut": false,
  "track": [
   "stranger-than-heaven-special-show-dec-17-sega-stranger-than-heaven-teaser-trailer.mp4",
-  0.0
+  56.1
  ],
  "track_from_first_shot": true,
  "angle": null,
@@ -174,7 +194,7 @@
   },
   "assets": {
    "result": "pass",
-   "at": "2026-12-17T15:46:23Z"
+   "at": "2026-12-17T16:07:49Z"
   },
   "sound": {
    "result": "pass",
@@ -203,6 +223,11 @@
    "result": "pass",
    "at": "2026-12-17T15:46:23Z",
    "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-17T16:07:49Z",
+   "station": "assets"
   }
  ],
  "max_zoom": 2.0,
@@ -227,5 +252,42 @@
   "SEGA",
   "STRANGER THAN HEAVEN"
  ],
- "cover_note": "the full game name cannot fit a cover line at 84 px; the cover hook names SEGA, the body header names the game"
+ "cover_note": "the full game name cannot fit a cover line at 84 px; the cover hook names SEGA, the body header names the game",
+ "opener": {
+  "auto": true
+ },
+ "layout": "showcase",
+ "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+ "showcase_bg": "blur",
+ "showcase_rows": 3,
+ "showcase_fit": "full",
+ "story_blocks": true,
+ "head_size": 76,
+ "jingle": "launch",
+ "sound": "launch",
+ "freshness": {
+  "assets": [
+   {
+    "file": "stranger-than-heaven-special-show-dec-17-sega-stranger-than-heaven-teaser-trailer.mp4",
+    "kind": "video",
+    "date": "2021-06-02",
+    "how": "steam upload stamp"
+   },
+   {
+    "file": "stranger-than-heaven-special-show-dec-17-sega-stranger-than-heaven-cast-story-reveal-trailer-en-202607.mp4",
+    "kind": "video",
+    "date": "2026-07-23",
+    "how": "steam upload stamp"
+   },
+   {
+    "file": "stranger-than-heaven-special-show-dec-17-sega-stranger-than-heaven-tupac-cast-reveal-trailer-en.mp4",
+    "kind": "video",
+    "date": "2026-06-06",
+    "how": "steam upload stamp"
+   }
+  ],
+  "latest_release": "2027-01-14",
+  "actions": [],
+  "secs": 0.8
+ }
 }
