@@ -1799,22 +1799,28 @@
    },
    "reel": {
     "slot": "2026-12-17T12:45:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-17T12:45:00Z",
+  "note": "reel live 2026-12-17T12:48:25Z (was: scheduled)",
   "published": [
    {
     "kind": "quick",
     "published_at": "2026-12-16T20:12:45Z"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-17T13:32:26Z"
    }
   ],
   "published_at": "2026-12-16T20:12:45Z",
   "quick_at": "2026-12-16T20:12:45Z",
   "reason": "Reel held: plain-ground check (cover_not_full) fires on dark space footage, raised as a check fault 20:04Z; quick post live 20:06Z; waits for Mohammad",
-  "since": "2026-12-17T12:13:17Z",
+  "reel_at": "2026-12-17T13:32:26Z",
+  "since": "2026-12-17T12:48:25Z",
   "slot": "2026-12-17T12:45:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-17-blackfrost-first-gameplay-reveal-20-minutes-hinterland": {
   "commission": "quick",
@@ -1881,21 +1887,27 @@
    },
    "reel": {
     "slot": "2026-12-17T13:15:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-17T13:15:00Z (was: quick_out)",
+  "note": "reel live 2026-12-17T13:16:12Z (was: scheduled)",
   "published": [
    {
     "kind": "quick",
     "published_at": "2026-12-17T09:12:42Z"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-17T13:32:26Z"
    }
   ],
   "published_at": "2026-12-17T09:12:42Z",
   "quick_at": "2026-12-17T09:12:42Z",
-  "since": "2026-12-17T11:59:27Z",
+  "reel_at": "2026-12-17T13:32:26Z",
+  "since": "2026-12-17T13:16:12Z",
   "slot": "2026-12-17T13:15:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-17-melty-blood-type-lumina-700000-sold-french-bread": {
   "commission": "reel",
@@ -1919,13 +1931,13 @@
    },
    {
     "kind": "reel",
-    "published_at": "2026-12-17T12:43:00Z"
+    "published_at": "2026-12-17T13:32:26Z"
    }
   ],
   "published_at": "2026-12-17T11:01:25Z",
   "quick_at": "2026-12-17T11:01:25Z",
   "reason": "held: quick post scheduled 11:00Z; Reel rendered twice (v1 numbers card, v2 trailer step-down, both qc pass) but the final-viewing plain-ground check fails both: it matches our indigo by colour and reads the trailer's dark-blue blurred night scenes as our ground; waits for Mohammad's answer on the check",
-  "reel_at": "2026-12-17T12:43:00Z",
+  "reel_at": "2026-12-17T13:32:26Z",
   "since": "2026-12-17T12:15:54Z",
   "slot": "2026-12-17T12:15:00Z",
   "state": "published"
