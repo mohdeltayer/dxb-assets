@@ -35,7 +35,7 @@
  ],
  "first_report": "Bungie, Marathon Steam community announcement, 16 Dec 2026 18:00Z (X post 18:01Z)",
  "source_type": "primary",
- "footage": "Official video from the resolver (steam:3065800): 3065800",
+ "footage": "Official video from the resolver (steam:3065800): https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3065800/library_hero.jpg",
  "beat": "news",
  "angle": null,
  "spoken": "ستتيح النسخة المجانية الانضمام إلى الأصدقاء وتجربة كثير مما تقدمه اللعبة، مع إمكانية الترقية إلى النسخة الكاملة في أي وقت. وستُطرح مع تحديث Evolved، ولن يتغير شيء لمن يملك اللعبة، بحسب بانجي (Bungie).",
@@ -51,7 +51,7 @@
  "slip": {
   "tier": 2,
   "expires": "2026-12-17T19:00Z",
-  "built_at": "2026-12-16T23:22:24Z"
+  "built_at": "2026-12-17T12:01:26Z"
  },
  "made_by": "p2",
  "quick_only": true,
@@ -59,11 +59,11 @@
  "stations": {
   "text_fit": {
    "result": "pass",
-   "at": "2026-12-16T23:22:51Z"
+   "at": "2026-12-17T12:01:26Z"
   },
   "date": {
    "result": "fallback",
-   "at": "2026-12-17T12:00:45Z",
+   "at": "2026-12-17T12:01:26Z",
    "what": "moved to stills: 6.0 h left of the 24 from the first report 2026-12-16T18:00:00Z, no render started"
   },
   "assets": {
@@ -74,11 +74,6 @@
   "sound": {
    "result": "pass",
    "at": "2026-12-16T23:22:51Z"
-  },
-  "duplicate": {
-   "result": "pass",
-   "at": "2026-12-17T12:00:45Z",
-   "what": "publer gate (build, server: repository logs and snapshot, 19 posts): 2026-12-16-marathon-free-starter-edition-march-bungie: no scheduled or recent post of this story, game and topic"
   }
  },
  "stations_log": [
@@ -143,23 +138,28 @@
    "station": "sound"
   },
   {
-   "result": "fallback",
-   "at": "2026-12-17T12:00:45Z",
-   "what": "moved to stills: 6.0 h left of the 24 from the first report 2026-12-16T18:00:00Z, no render started",
-   "station": "date"
+   "result": "pass",
+   "at": "2026-12-17T12:01:26Z",
+   "station": "text_fit"
   },
   {
    "result": "pass",
-   "at": "2026-12-17T12:00:45Z",
-   "what": "publer gate (build, server: repository logs and snapshot, 19 posts): 2026-12-16-marathon-free-starter-edition-march-bungie: no scheduled or recent post of this story, game and topic",
-   "station": "duplicate"
+   "at": "2026-12-17T12:01:24Z",
+   "what": "deadline 17 Dec 18:00Z (24 h from the first report, 5 h 58 min left)",
+   "station": "date"
+  },
+  {
+   "result": "fallback",
+   "at": "2026-12-17T12:01:26Z",
+   "what": "moved to stills: 6.0 h left of the 24 from the first report 2026-12-16T18:00:00Z, no render started",
+   "station": "date"
   }
  ],
  "first_report_at": "2026-12-16T18:00:00Z",
  "deadline": "2026-12-17T18:00:00Z",
  "big": false,
  "ledger_find": {
-  "at": "2026-12-16T23:22:24Z",
+  "at": "2026-12-17T12:01:26Z",
   "words": [
    "marathon"
   ],
@@ -170,5 +170,6 @@
    "2026-12-03-marathon-open-play-week-dec-8-15-steam",
    "2026-12-12-marathon-march-2027-6v6-deathmatch-skill-trees-bungie"
   ]
- }
+ },
+ "age_lane": "stills"
 }
