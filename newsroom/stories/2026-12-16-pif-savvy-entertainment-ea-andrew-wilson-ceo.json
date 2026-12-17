@@ -62,9 +62,14 @@
    "what": "lines 1-5: re-broken at whole clauses; lines 1-5: a long clause re-broken at a phrase boundary; lines 1-5: smaller text block: 48 px; lines 1-5: reading time: two whole clauses share one line; cover hook: no form fits two lines by the estim"
   },
   "date": {
-   "result": "fixed",
-   "at": "2026-12-16T17:37:37Z",
-   "what": "only a relay's or a read time before it (16 Dec 13:16Z): 6 h before it, within its day; first report 16 Dec 07:16Z (was 16 Dec 13:16Z: a relay's time); deadline 17 Dec 07:16Z (24 h from the first report, 13 h 38 min left), Big"
+   "result": "fallback",
+   "at": "2026-12-17T01:16:28Z",
+   "what": "moved to stills: 6.0 h left of the 24 from the first report 2026-12-16T07:16:00Z, no render started"
+  },
+  "duplicate": {
+   "result": "fallback",
+   "at": "2026-12-17T01:16:28Z",
+   "what": "publer gate (build, server: repository logs and snapshot, 18 posts): 2026-12-16-pif-savvy-entertainment-ea-andrew-wilson-ceo: this story is already live (logs, 2026-12-16T19:15:00Z); a rebuild is never a second post: offer it on the desk bo"
   }
  },
  "stations_log": [
@@ -115,6 +120,18 @@
    "at": "2026-12-16T17:37:37Z",
    "what": "only a relay's or a read time before it (16 Dec 13:16Z): 6 h before it, within its day; first report 16 Dec 07:16Z (was 16 Dec 13:16Z: a relay's time); deadline 17 Dec 07:16Z (24 h from the first report, 13 h 38 min left), Big",
    "station": "date"
+  },
+  {
+   "result": "fallback",
+   "at": "2026-12-17T01:16:28Z",
+   "what": "moved to stills: 6.0 h left of the 24 from the first report 2026-12-16T07:16:00Z, no render started",
+   "station": "date"
+  },
+  {
+   "result": "fallback",
+   "at": "2026-12-17T01:16:28Z",
+   "what": "publer gate (build, server: repository logs and snapshot, 18 posts): 2026-12-16-pif-savvy-entertainment-ea-andrew-wilson-ceo: this story is already live (logs, 2026-12-16T19:15:00Z); a rebuild is never a second post: offer it on the desk bo",
+   "station": "duplicate"
   }
  ],
  "deadline": "2026-12-17T07:16:00Z",
