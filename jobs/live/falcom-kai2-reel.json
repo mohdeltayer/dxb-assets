@@ -83,43 +83,58 @@
    "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/8e057963712dc3f6ed973e6b48632e1093779f19/live/2026-12-17/falcom/kai2-02.jpg",
    "kind": "still",
    "note": "official Falcom screenshot, Kai no Kiseki II teaser site, 17 Dec 2026",
-   "subject": true
+   "subject": true,
+   "shows": "Kai no Kiseki II -Welcome to NO WORLD-",
+   "game": "Kai no Kiseki II -Welcome to NO WORLD-"
   },
   {
    "file": "kai2-04.jpg",
    "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/8e057963712dc3f6ed973e6b48632e1093779f19/live/2026-12-17/falcom/kai2-04.jpg",
    "kind": "still",
-   "note": "official Falcom screenshot, Kai no Kiseki II teaser site, 17 Dec 2026"
+   "note": "official Falcom screenshot, Kai no Kiseki II teaser site, 17 Dec 2026",
+   "shows": "Kai no Kiseki II -Welcome to NO WORLD-",
+   "game": "Kai no Kiseki II -Welcome to NO WORLD-"
   },
   {
    "file": "kai2-09.jpg",
    "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/8e057963712dc3f6ed973e6b48632e1093779f19/live/2026-12-17/falcom/kai2-09.jpg",
    "kind": "still",
-   "note": "official Falcom screenshot, Kai no Kiseki II teaser site, 17 Dec 2026"
+   "note": "official Falcom screenshot, Kai no Kiseki II teaser site, 17 Dec 2026",
+   "shows": "Kai no Kiseki II -Welcome to NO WORLD-",
+   "game": "Kai no Kiseki II -Welcome to NO WORLD-"
   },
   {
    "file": "kai2-01.jpg",
    "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/8e057963712dc3f6ed973e6b48632e1093779f19/live/2026-12-17/falcom/kai2-01.jpg",
    "kind": "still",
-   "note": "official Falcom screenshot, Kai no Kiseki II teaser site, 17 Dec 2026"
+   "note": "official Falcom screenshot, Kai no Kiseki II teaser site, 17 Dec 2026",
+   "shows": "Kai no Kiseki II -Welcome to NO WORLD-",
+   "game": "Kai no Kiseki II -Welcome to NO WORLD-"
   },
   {
    "file": "kai2-07.jpg",
    "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/8e057963712dc3f6ed973e6b48632e1093779f19/live/2026-12-17/falcom/kai2-07.jpg",
    "kind": "still",
-   "note": "official Falcom screenshot, Kai no Kiseki II teaser site, 17 Dec 2026"
+   "note": "official Falcom screenshot, Kai no Kiseki II teaser site, 17 Dec 2026",
+   "shows": "Kai no Kiseki II -Welcome to NO WORLD-",
+   "game": "Kai no Kiseki II -Welcome to NO WORLD-"
   },
   {
    "file": "kai2-10.jpg",
    "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/8e057963712dc3f6ed973e6b48632e1093779f19/live/2026-12-17/falcom/kai2-10.jpg",
    "kind": "still",
-   "note": "official Falcom screenshot, Kai no Kiseki II teaser site, 17 Dec 2026"
+   "note": "official Falcom screenshot, Kai no Kiseki II teaser site, 17 Dec 2026",
+   "shows": "Kai no Kiseki II -Welcome to NO WORLD-",
+   "game": "Kai no Kiseki II -Welcome to NO WORLD-"
   },
   {
    "file": "kai2-visual.jpg",
    "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/8e057963712dc3f6ed973e6b48632e1093779f19/live/2026-12-17/falcom/kai2-visual.jpg",
    "kind": "keyart",
-   "note": "official Falcom key visual, Kai no Kiseki II teaser site, 17 Dec 2026"
+   "note": "official Falcom key visual, Kai no Kiseki II teaser site, 17 Dec 2026",
+   "shows": "Kai no Kiseki II -Welcome to NO WORLD-",
+   "game": "Kai no Kiseki II -Welcome to NO WORLD-",
+   "subject": true
   }
  ],
  "shots": [
@@ -201,19 +216,21 @@
   "fitted": true,
   "result": "fixed"
  },
- "stations": {
-  "text_fit": {
-   "result": "fixed",
-   "at": "2026-12-17T08:16:48Z",
-   "what": "lines 1-4: re-broken at whole clauses; lines 1-4: a long clause re-broken at a phrase boundary; lines 1-4: reading time: a line is still short of its shots; the render lengthens the shot under it"
-  }
+ "render_lane": "server",
+ "stills_reason": {
+  "why": "no_footage",
+  "tried": [
+   "Falcom Kai no Kiseki II teaser site (screenshots and key visual only, no video)",
+   "Falcom news page 17 Dec (no video)",
+   "Steam store search (no app yet)"
+  ]
  },
- "stations_log": [
-  {
-   "result": "fixed",
-   "at": "2026-12-17T08:16:48Z",
-   "what": "lines 1-4: re-broken at whole clauses; lines 1-4: a long clause re-broken at a phrase boundary; lines 1-4: reading time: a line is still short of its shots; the render lengthens the shot under it",
-   "station": "text_fit"
-  }
- ]
+ "reel_check": {
+  "family": "announcement",
+  "hook": "Kai no Kiseki II comes in 2027",
+  "why_now": "announced 17 Dec by Falcom",
+  "players_here": "Switch 2, PS5 and Steam; price not announced",
+  "payoff": "two Trails remakes also announced",
+  "sensitive": "none"
+ }
 }
