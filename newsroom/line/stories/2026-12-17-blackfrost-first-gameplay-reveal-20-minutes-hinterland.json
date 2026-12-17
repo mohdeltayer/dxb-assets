@@ -102,7 +102,7 @@
    }
   ]
  },
- "job": null,
+ "job": "jobs/live/blackfrost-gameplay-reveal-out.json",
  "done": {
   "date": {
    "result": "pass",
@@ -115,14 +115,33 @@
    "note": "a session gate row of the last 2 hours stands",
    "at": "2026-12-17T09:22:04Z",
    "secs": 0.01
-  }
- },
- "inflight": {
+  },
   "template": {
-   "token": "2026-12-17T09:22:21Z",
-   "since": "2026-12-17T09:22:21Z"
+   "result": "pass",
+   "note": "story file and job built (slip.yml, 24 s)",
+   "at": "2026-12-17T09:23:41Z",
+   "secs": 80.14
+  },
+  "text_fit": {
+   "result": "pass",
+   "note": "",
+   "at": "2026-12-17T09:23:41Z",
+   "secs": 0.03
+  },
+  "assets": {
+   "result": "fixed",
+   "note": "same-artwork check failed: ModuleNotFoundError: No module named 'cv2'",
+   "at": "2026-12-17T09:23:41Z",
+   "secs": 0.24
+  },
+  "sound": {
+   "result": "pass",
+   "note": "",
+   "at": "2026-12-17T09:23:41Z",
+   "secs": 0.01
   }
  },
+ "inflight": {},
  "work": {},
  "stopped": null,
  "finished_at": null,
