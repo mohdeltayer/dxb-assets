@@ -8,7 +8,7 @@
  "skin_why": "genre action: its kit is not built yet (skins.KITS scifi, fantasy)",
  "built_by": "server-slip",
  "render_lane": "server",
- "out": "cards/2026-12/stranger-than-heaven-demo-reel-v2.mp4",
+ "out": "cards/2026-12/stranger-than-heaven-demo-reel-v3.mp4",
  "split_fallback": "ladder",
  "footage": [
   {
@@ -18,16 +18,18 @@
    "trailer_id": "4260840"
   },
   {
-   "file": "stranger-than-heaven-special-show-dec-17-sega-stranger-than-heaven-cast-story-reveal-trailer-en-202607.mp4",
-   "steam": 4260840,
-   "trailer": "STRANGER THAN HEAVEN | Cast & Story Reveal Trailer (EN)_202607",
-   "trailer_id": "4260840"
-  },
-  {
    "file": "stranger-than-heaven-special-show-dec-17-sega-stranger-than-heaven-tupac-cast-reveal-trailer-en.mp4",
    "steam": 4260840,
    "trailer": "STRANGER THAN HEAVEN | Tupac & Cast Reveal Trailer (EN)",
    "trailer_id": "4260840"
+  },
+  {
+   "file": "sth-ss-street.jpg",
+   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4260840/f65464e2f5e566b75133e70b66835eaa1426b346/ss_f65464e2f5e566b75133e70b66835eaa1426b346.1920x1080.jpg",
+   "kind": "still",
+   "game": "STRANGER THAN HEAVEN",
+   "shows": "STRANGER THAN HEAVEN street scene",
+   "note": "official Steam screenshot, checked by eye (no blood)"
   }
  ],
  "shots": [
@@ -38,42 +40,45 @@
    [
     [
      0.0,
-     0.54
+     0.453
     ]
    ]
   ],
   [
    "stranger-than-heaven-special-show-dec-17-sega-stranger-than-heaven-teaser-trailer.mp4",
-   78.49,
-   4.8,
+   65.25,
+   2.89,
    [
     [
      0.0,
-     0.367
+     0.228
+    ],
+    [
+     2.933,
+     0.269
+    ],
+    [
+     4.535,
+     0.956
     ]
    ]
   ],
   [
    "stranger-than-heaven-special-show-dec-17-sega-stranger-than-heaven-teaser-trailer.mp4",
-   11.32,
-   3.0,
+   22.34,
+   4.91,
    [
     [
      0.0,
-     0.515
+     0.96
     ]
    ]
   ],
   [
-   "stranger-than-heaven-special-show-dec-17-sega-stranger-than-heaven-cast-story-reveal-trailer-en-202607.mp4",
-   75.41,
+   "sth-ss-street.jpg",
+   0,
    5.2,
-   [
-    [
-     0.0,
-     0.855
-    ]
-   ]
+   0.5
   ]
  ],
  "lines": [
@@ -194,7 +199,7 @@
   },
   "assets": {
    "result": "pass",
-   "at": "2026-12-17T16:24:28Z"
+   "at": "2026-12-17T16:35:29Z"
   },
   "sound": {
    "result": "pass",
@@ -232,6 +237,11 @@
   {
    "result": "pass",
    "at": "2026-12-17T16:24:28Z",
+   "station": "assets"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-17T16:35:29Z",
    "station": "assets"
   }
  ],
@@ -279,16 +289,16 @@
     "how": "steam upload stamp"
    },
    {
-    "file": "stranger-than-heaven-special-show-dec-17-sega-stranger-than-heaven-cast-story-reveal-trailer-en-202607.mp4",
-    "kind": "video",
-    "date": "2026-07-23",
-    "how": "steam upload stamp"
-   },
-   {
     "file": "stranger-than-heaven-special-show-dec-17-sega-stranger-than-heaven-tupac-cast-reveal-trailer-en.mp4",
     "kind": "video",
     "date": "2026-06-06",
     "how": "steam upload stamp"
+   },
+   {
+    "file": "sth-ss-street.jpg",
+    "kind": "image",
+    "date": "2026-05-05",
+    "how": "last-modified"
    }
   ],
   "latest_release": "2027-01-14",
@@ -296,15 +306,15 @@
   "secs": 0.8
  },
  "rerender": {
-  "reason": "graphic hard stop: final viewing found a blood spray at 10.5 s (cast trailer 63.3 s); stretch blocked, shot moves to a clean moment",
+  "reason": "graphic hard stop twice in the cast trailer's fight (v1 63 s, v2 75 s): the cast trailer is dropped; shot 3 is the official street screenshot checked by eye",
   "note": "texts unchanged since copy edit round 3"
  },
  "blocked_add": [
   [
    "stranger-than-heaven-special-show-dec-17-sega-stranger-than-heaven-cast-story-reveal-trailer-en-202607.mp4",
-   62.0,
-   70.0,
-   "blood spray from a sword hit (final viewing, 17 Dec)"
+   55.0,
+   90.0,
+   "sword fight with blood spray (final viewing, 17 Dec, v1 and v2)"
   ]
  ]
 }
