@@ -14,7 +14,7 @@ permissions:
 on:
   push:
     branches: [feature/cover-kit-v1-3]
-    paths: ['coverkit/**', '.github/workflows/coverkit-shadow.yml']
+    paths: ['coverkit/**', '!coverkit/views/**', '!coverkit/shadow/**', '!coverkit/evidence/**', '.github/workflows/coverkit-shadow.yml']
 
 concurrency:
   group: coverkit-shadow
