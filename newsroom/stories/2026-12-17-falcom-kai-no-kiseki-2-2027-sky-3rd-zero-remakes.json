@@ -55,14 +55,23 @@
  "made_by": "p1",
  "stations": {
   "text_fit": {
-   "result": "fallback",
-   "at": "2026-12-17T06:17:29Z",
-   "what": "lines 1-6: re-broken at whole clauses; lines 1-6: fallback: a clause too long for the block cut at a phrase boundary; lines 1-6: a long clause re-broken at a phrase boundary; lines 1-6: reading time: two whole clauses share one line"
+   "result": "fixed",
+   "at": "2026-12-17T06:18:06Z",
+   "what": "lines 1-5: re-broken at whole clauses; lines 1-5: a long clause re-broken at a phrase boundary; lines 1-5: reading time: two whole clauses share one line"
   },
   "date": {
    "result": "pass",
    "at": "2026-12-17T06:17:28Z",
    "what": "deadline 18 Dec 00:00Z (24 h from the first report, 17 h 42 min left)"
+  },
+  "assets": {
+   "result": "fallback",
+   "at": "2026-12-17T06:18:08Z",
+   "what": "one distinct official picture and nothing else official: 3.8 s of story, under 8 s; the story goes out as a quick post, not a Reel; 13 shot(s) of an artwork already shown left out (no other official picture or video); 5 line(s) went with th"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-17T06:18:08Z"
   }
  },
  "stations_log": [
@@ -77,6 +86,23 @@
    "at": "2026-12-17T06:17:28Z",
    "what": "deadline 18 Dec 00:00Z (24 h from the first report, 17 h 42 min left)",
    "station": "date"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-17T06:18:06Z",
+   "what": "lines 1-5: re-broken at whole clauses; lines 1-5: a long clause re-broken at a phrase boundary; lines 1-5: reading time: two whole clauses share one line",
+   "station": "text_fit"
+  },
+  {
+   "result": "fallback",
+   "at": "2026-12-17T06:18:08Z",
+   "what": "one distinct official picture and nothing else official: 3.8 s of story, under 8 s; the story goes out as a quick post, not a Reel; 13 shot(s) of an artwork already shown left out (no other official picture or video); 5 line(s) went with th",
+   "station": "assets"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-17T06:18:08Z",
+   "station": "sound"
   }
  ],
  "first_report_at": "2026-12-17T00:00:00Z",
