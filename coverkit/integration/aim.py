@@ -313,6 +313,7 @@ DARK_LUMA = 40          # plate mean luma under this is too dark to read at grid
 EMPTY_SHARE = 0.62      # share of flat cells (wall, sky, fog, black) over this is an empty plate
 FLAT_STD = 5.0
 EDGE_PAD = 6            # px: a face or subject box within this of the canvas edge counts as cut
+SUBJECT_MODE = 'off'      # 'off' (replay 3 settings, the best: 55 of 132), 'rank' (replay 5: 46 of 124), 'require' (replay 4: 26 of 54)
 SUBJECT_REQUIRED = False  # replay 4 (17 Dec): requiring a detected subject kept 26 good covers of 54, replay 3 had 55 of
                           # 132; the detector ranks scenes instead (a whole subject first) and still refuses a cut figure
 MURK_EDGE = 12.0        # detail (mean edge energy) of the plate below the headline, at 216x384, under this is murky (15 in replay 2 lost good covers):
@@ -388,10 +389,11 @@ def aim(sources, out, work=None, budget_ocr=10):
             tried.append({'source': note, 'why': f'too small ({im.width}x{im.height})'})
             continue
         loaded.append((src, note, im, source_faces(im)))
-    import subjects as SJ
     subs_of = {}
-    for src, note, im, faces in loaded[:16]:
-        subs_of[id(im)] = SJ.detect(im) if SJ.available() else None
+    if SUBJECT_MODE != 'off':
+        import subjects as SJ
+        for src, note, im, faces in loaded[:16]:
+            subs_of[id(im)] = SJ.detect(im) if SJ.available() else None
     ocr = [0]
 
     def finish(cands, kind):
