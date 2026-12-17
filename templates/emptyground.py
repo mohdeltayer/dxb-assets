@@ -15,6 +15,7 @@ import subprocess
 import sys
 import tempfile
 
+STILL_LEVELS = 10     # a row whose mean colour moves more than this between body frames is picture, not our ground
 LIMIT = 0.40          # more than 40% of the frame empty ground fails (advisor order, 15 Dec 2026, d)
 
 
@@ -125,23 +126,40 @@ def backdrop_on(root=None):
 def body_ground(video, end_card=2.2):
     """(Mohammad, 15 Dec 2026, 7) With the blurred backdrop on, a footage Reel's body never shows the plain ground above
     and below the trailer: three body frames (30, 50 and 70% of the body) are read; two or more with more than 25% of
-    the frame our plain ground fail. Returns the fault or None."""
+    the frame our plain ground fail. Returns the fault or None.
+    Static ground only (Mohammad, 17 Dec 2026, card prod-20261217-plain-ground-check, "Fix the check"): a row counts
+    as our ground only when it is ground-coloured in all three frames AND its colour holds still between them (our
+    ground is static; a blurred copy of the clip moves and changes with the shots). A dark-blue night trailer's blurred
+    backdrop no longer reads as plain ground; a Reel that truly shows our ground still fails."""
+    import numpy as np
     try:
         dur = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', video],
                                    capture_output=True, text=True, timeout=60).stdout.strip())
     except Exception:                           # noqa: BLE001
         return None
     body = max(0.0, dur - end_card)
-    tmp, hits = tempfile.mkdtemp(prefix='bground-'), []
+    tmp, frames_ = tempfile.mkdtemp(prefix='bground-'), []
     for q in (0.3, 0.5, 0.7):
         t = body * q
         p = os.path.join(tmp, f'b{q}.png')
         subprocess.run(['ffmpeg', '-nostdin', '-y', '-v', 'error', '-ss', f'{t:.2f}', '-i', video, '-frames:v', '1', p],
                        check=False)
         if os.path.exists(p):
-            s = empty_share(p)
-            if s > 0.25:
-                hits.append(f'{t:.1f} s ({round(s * 100)}%)')
+            frames_.append((t, _arr(p)))
+    if len(frames_) < 2:
+        return None
+    arrs = [a for _, a in frames_]
+    grs = [ground_rows(a) for a in arrs]
+    means = [a.mean(axis=1) for a in arrs]                             # (rows, 3) mean colour per row
+    hits = []
+    for i, (t, a) in enumerate(frames_):
+        moved = np.zeros_like(grs[i])
+        for j in range(len(arrs)):
+            if j != i:                                                 # ground-coloured in both, but its colour moved
+                moved |= grs[j] & (np.abs(means[i] - means[j]).max(axis=1) > STILL_LEVELS)
+        s = float((grs[i] & ~moved).mean())
+        if s > 0.25:
+            hits.append(f'{t:.1f} s ({round(s * 100)}%)')
     return ('plain ground above and below the trailer at ' + ', '.join(hits)) if len(hits) >= 2 else None
 
 

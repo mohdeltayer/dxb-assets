@@ -1478,7 +1478,7 @@ e. More than two renders of the same output file (render-times.json) fail the fi
    Final file and final viewing fail a footage Reel whose body shows plain ground above and below the trailer in two of
    three sampled body frames (`emptyground.body_ground`). Switch: ops/cadence.json "body_backdrop": "blur" ("ground"
    restores the 7 Dec flat band). Every profile, breaking included. The full-trailer mode (10 Dec) keeps its own ground
-   until Mohammad says otherwise.
+   until Mohammad says otherwise. Static ground only (Mohammad, 17 Dec 2026, card prod-20261217-plain-ground-check, "Fix the check"): a row counts as our ground only when its colour holds still between the sampled body frames (STILL_LEVELS 10); a dark blurred clip moves and no longer reads as plain ground. Replay of 32 recent Reels: 11 earlier false fails now pass (MELTY BLOOD v1 and v2, Kai no Kiseki II v1 and v2, Squadron 42, Guardians 1.3, Warframe v1 and v2, Pragmata v1 and v2, Tainted Grail v1; each checked by eye as a blurred backdrop), Onimusha v4 still fails, no pass turned into a fail.
 
 ## The server read no switches (found 15 Dec 2026, 20:25Z)
 The live render job on the server (render-live.yml, job "live") checked out templates, jobs, newsroom/stories and arabic,
