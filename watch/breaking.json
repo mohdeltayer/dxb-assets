@@ -1,10 +1,54 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-17T18:25:22Z",
- "seq": 1916,
+ "generated_at": "2026-12-17T18:30:17Z",
+ "seq": 1917,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 48831,
+   "source": "PlayStation (YouTube)",
+   "source_kind": "youtube",
+   "title": "Upcoming Games in 2027 | PS5 Games",
+   "url": "https://www.youtube.com/watch?v=wBrkvY-mpi0",
+   "published": "2026-12-17T18:00Z",
+   "first_seen": "2026-12-17T18:30:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i4.ytimg.com/vi/wBrkvY-mpi0/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=wBrkvY-mpi0"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1917
+  }
+ ],
+ "recent": [
+  {
+   "id": 48824,
+   "source": "Xbox (YouTube)",
+   "source_kind": "youtube",
+   "title": "Lords of the Fallen II: Aggression System Gameplay Trailer - Pre-order Now",
+   "url": "https://www.youtube.com/watch?v=8OuTKi3kbNo",
+   "published": "2026-12-17T18:00Z",
+   "first_seen": "2026-12-17T18:25:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i1.ytimg.com/vi/8OuTKi3kbNo/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=8OuTKi3kbNo"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1916
+  },
   {
    "id": 48823,
    "source": "Xbox (YouTube)",
@@ -26,29 +70,6 @@
    "breaking_source": true,
    "breaking_seq": 1916
   },
-  {
-   "id": 48824,
-   "source": "Xbox (YouTube)",
-   "source_kind": "youtube",
-   "title": "Lords of the Fallen II: Aggression System Gameplay Trailer - Pre-order Now",
-   "url": "https://www.youtube.com/watch?v=8OuTKi3kbNo",
-   "published": "2026-12-17T18:00Z",
-   "first_seen": "2026-12-17T18:25:14Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i1.ytimg.com/vi/8OuTKi3kbNo/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=8OuTKi3kbNo"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1916
-  }
- ],
- "recent": [
   {
    "id": 48700,
    "source": "Xbox Wire",
@@ -1165,23 +1186,11 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1862
-  },
-  {
-   "id": 47144,
-   "source": "Nintendo US",
-   "source_kind": "page",
-   "title": "12/16/26 Victory is only the beginning in Fortnite Infinite The next era is here. Win a Battle Royale match to become an Infinite: drop into the middle of a liv",
-   "url": "https://www.nintendo.com/us/whatsnew/victory-is-only-the-beginning-in-fortnite-infinite/",
-   "published": null,
-   "first_seen": "2026-12-16T18:30:15Z",
-   "media": [],
-   "breaking_source": true,
-   "breaking_seq": 1857
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-17T18:25:14Z",
+  "last_poll_at": "2026-12-17T18:30:14Z",
   "sources_enabled": 112,
   "sources_ok": 111,
   "sources_failing": 1,
