@@ -1,10 +1,28 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-17T22:52:12Z",
- "seq": 1930,
+ "generated_at": "2026-12-17T23:10:08Z",
+ "seq": 1931,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 49065,
+   "source": "Nintendo of America (YouTube)",
+   "source_kind": "youtube",
+   "title": "Adventure as the hero, Link, and his trusty fairy, Navi.",
+   "url": "https://www.youtube.com/shorts/Uw2Dcw76JQY",
+   "published": "2026-12-17T23:00Z",
+   "first_seen": "2026-12-17T23:10:04Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i2.ytimg.com/vi/Uw2Dcw76JQY/hqdefault.jpg"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1931
+  }
+ ],
  "recent": [
   {
    "id": 49037,
@@ -1209,51 +1227,13 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1868
-  },
-  {
-   "id": 47416,
-   "source": "Marvel Entertainment (YouTube)",
-   "source_kind": "youtube",
-   "title": "A can't miss movie event on the big screen.",
-   "url": "https://www.youtube.com/shorts/cP49gfyqa3k",
-   "published": "2026-12-16T22:45Z",
-   "first_seen": "2026-12-16T23:05:04Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i4.ytimg.com/vi/cP49gfyqa3k/hqdefault.jpg"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1867
-  },
-  {
-   "id": 47415,
-   "source": "Xbox (YouTube)",
-   "source_kind": "youtube",
-   "title": "Mega Man: Dual Override - Pre-Order Trailer",
-   "url": "https://www.youtube.com/watch?v=SKqYJreayKw",
-   "published": "2026-12-16T23:00Z",
-   "first_seen": "2026-12-16T23:05:04Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i4.ytimg.com/vi/SKqYJreayKw/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=SKqYJreayKw"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1867
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-17T22:50:14Z",
+  "last_poll_at": "2026-12-17T23:10:04Z",
   "sources_enabled": 112,
-  "sources_ok": 111,
+  "sources_ok": 112,
   "sources_failing": 0,
   "failed": []
  }
