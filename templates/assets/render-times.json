@@ -346012,5 +346012,120 @@
   "sound": "bed:stats (numbers Reel: our bed, the trailer track ignored (station F1))",
   "footage": true,
   "upload_secs": 5.0
+ },
+ {
+  "name": "gungrave-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-17T11:48Z",
+  "stages": {
+   "checks": 1.0,
+   "montage": 19.1,
+   "text": 32.0,
+   "audio": 0.6,
+   "outro": 18.0
+  },
+  "total": 70.7,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-17T11:47Z",
+  "finished_at": "2026-12-17T11:48Z",
+  "render_min": 1.18,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "gg-1.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 1,
+    "file": "gg-10.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 2,
+    "file": "gg-7.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 3,
+    "file": "gg-4.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 4,
+    "file": "gg-5.jpg",
+    "still": true,
+    "zoom": 1.78
+   }
+  ],
+  "source_summary": {
+   "min_height": null,
+   "max_zoom": 1.78,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": null,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "key art",
+  "cover_rung": "3: official screenshot",
+  "cover_art": "screenshot (Steam, official) https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4039300/e002dadd0a55a319f5a8655b0be192469a0b2e0d/ss_e002dadd0a55a319f5a8655b0be192469a0b2e0d.1920x1080.jpg?t=1795077417",
+  "cover_rule4": "met",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -19.44,
+   "input_tp": -6.06,
+   "gain_db": 5.06,
+   "target": -14.0,
+   "card_untouched_from": 25.1,
+   "result": "fixed",
+   "what": "body -19.4 LUFS, -6.1 dBTP: one gain of +5.06 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 75.4,
+   "still_share": 0.896,
+   "longest_still": 5.4,
+   "cuts_per_10s": 0.4,
+   "held_under_text": 0.0,
+   "secs": 25.0,
+   "storybook": false,
+   "mode": "report-only",
+   "over": true
+  },
+  "pipeline": {
+   "fetch": 0.4,
+   "shots": 0.3,
+   "checks": 0.8,
+   "render": 171.8,
+   "after": 11.9
+  },
+  "softgate": {
+   "warnings": 4,
+   "ladder": []
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 185,
+  "queue_wait_secs": 1,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1209,
+  "peak_mem_mb": 2112,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 118509,
+  "peak_disk_mb": 119416,
+  "min_disk_free_mb": 126690,
+  "setup_min": 0.13,
+  "story": "gungrave-reel",
+  "job_sha": "8de0e03f6c23699f582310f4a11213ac76226f15",
+  "dispatches": 1,
+  "sound": "bed:neon (no official video we may fetch: the trailer is on YouTube only and the Steam page has screenshots only)",
+  "footage": false
  }
 ]
