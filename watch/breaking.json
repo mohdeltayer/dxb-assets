@@ -1,10 +1,29 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-17T15:20:19Z",
- "seq": 1904,
+ "generated_at": "2026-12-17T15:25:16Z",
+ "seq": 1905,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 48514,
+   "source": "PlayStation (YouTube)",
+   "source_kind": "youtube",
+   "title": "Extreme temperatures, dust, drops… Just how much can a PS5 console take?",
+   "url": "https://www.youtube.com/shorts/co6G81wOYhY",
+   "published": "2026-12-17T15:18Z",
+   "first_seen": "2026-12-17T15:25:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i4.ytimg.com/vi/co6G81wOYhY/hqdefault.jpg"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1905
+  }
+ ],
+ "recent": [
   {
    "id": 48509,
    "source": "Marvel Entertainment (YouTube)",
@@ -25,9 +44,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1904
-  }
- ],
- "recent": [
+  },
   {
    "id": 48464,
    "source": "PlayStation (YouTube)",
@@ -1168,35 +1185,16 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1845
-  },
-  {
-   "id": 46971,
-   "source": "Xbox (YouTube)",
-   "source_kind": "youtube",
-   "title": "Police Simulator | Faremont City's Most Wanted Views Trailer",
-   "url": "https://www.youtube.com/watch?v=O00C1F-fo-o",
-   "published": "2026-12-16T15:00Z",
-   "first_seen": "2026-12-16T15:25:14Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i4.ytimg.com/vi/O00C1F-fo-o/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=O00C1F-fo-o"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1844
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-17T15:20:14Z",
+  "last_poll_at": "2026-12-17T15:25:14Z",
   "sources_enabled": 112,
-  "sources_ok": 110,
-  "sources_failing": 0,
-  "failed": []
+  "sources_ok": 111,
+  "sources_failing": 1,
+  "failed": [
+   "Rockstar (Google News) (HTTP 429, 2x)"
+  ]
  }
 }
