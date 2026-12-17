@@ -59,7 +59,7 @@
  "stations": {
   "text_fit": {
    "result": "pass",
-   "at": "2026-12-17T12:01:26Z"
+   "at": "2026-12-17T12:02:18Z"
   },
   "date": {
    "result": "fallback",
@@ -68,12 +68,12 @@
   },
   "assets": {
    "result": "fixed",
-   "at": "2026-12-16T23:22:51Z",
-   "what": "1 kept key art of another game skipped"
+   "at": "2026-12-17T12:02:19Z",
+   "what": "1 kept key art of another game skipped; same-artwork check failed: ModuleNotFoundError: No module named 'cv2'"
   },
   "sound": {
    "result": "pass",
-   "at": "2026-12-16T23:22:51Z"
+   "at": "2026-12-17T12:02:19Z"
   }
  },
  "stations_log": [
@@ -153,6 +153,22 @@
    "at": "2026-12-17T12:01:26Z",
    "what": "moved to stills: 6.0 h left of the 24 from the first report 2026-12-16T18:00:00Z, no render started",
    "station": "date"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-17T12:02:18Z",
+   "station": "text_fit"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-17T12:02:19Z",
+   "what": "1 kept key art of another game skipped; same-artwork check failed: ModuleNotFoundError: No module named 'cv2'",
+   "station": "assets"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-17T12:02:19Z",
+   "station": "sound"
   }
  ],
  "first_report_at": "2026-12-16T18:00:00Z",
