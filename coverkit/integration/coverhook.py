@@ -181,6 +181,47 @@ def candidates(job):
     return out
 
 
+def _latin_runs(text):
+    out, cur = [], []
+    for w in text.split():
+        if LATIN.fullmatch(w.strip('،.:')):
+            cur.append(w.strip('،.:'))
+        else:
+            if cur:
+                out.append(' '.join(cur))
+            cur = []
+    if cur:
+        out.append(' '.join(cur))
+    return out
+
+
+def cut_titles(lines, job):
+    """Latin runs that are a cut piece of the game's name (several words of it, not the whole name, not a listed short
+    form or alias): «Stranger Than» for Stranger Than Heaven. A single distinctive word («Layton») is a short form."""
+    names = _names(job)
+    full = [n for n in names if len(n.split()) >= 2]
+    ok = {n.lower() for n in names}
+    bad = []
+    for run in _latin_runs(' '.join(lines)):
+        r = run.lower()
+        if r in ok or len(run.split()) < 2:
+            continue
+        if any(r != f.lower() and set(r.split()) <= set(f.lower().split()) for f in full):
+            bad.append(run)                       # «Stranger Than», «Lords II»: words of the name, not the name
+    return bad
+
+
+def restore_titles(lines, job):
+    """Put the full game name back where a writer cut it (the fit is then measured at the real size)."""
+    out = []
+    for ln in lines:
+        for run in cut_titles([ln], job):
+            full = next(f for f in _names(job) if set(run.lower().split()) <= set(f.lower().split()))
+            ln = ln.replace(run, full, 1)
+        out.append(ln)
+    return out
+
+
 def write(job, font=None):
     """Pre-art cover hook: the first candidate that fits two lines at 96 px or more, Arabic word first on each.
     Returns {status, lines, fitSize, from, tried}; BLOCK with per-line feedback for the writer when none fits."""
@@ -193,6 +234,9 @@ def write(job, font=None):
             lines = [arabic_first(x, job) for x in lines]
         if not lines or len(lines) != 2:
             tried.append({'from': tag, 'why': 'NO_ARABIC_FIRST_BREAK'})
+            continue
+        if cut_titles(lines, job):                # no truncated titles (kit README A)
+            tried.append({'from': tag, 'why': 'TRUNCATED_TITLE', 'runs': cut_titles(lines, job)})
             continue
         try:
             f = deskfit(font, lines)
