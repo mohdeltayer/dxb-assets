@@ -151,6 +151,7 @@ def build(outdir, limit=300):
             jobs.append((p.stat().st_mtime, p, j))
     jobs.sort(key=lambda t: t[0], reverse=True)
     seen, made, skipped = set(), [], []
+    used = set()                                # the live 24-hour rule: one picture never covers two stories
     written = {}                                # blocker C: hooks a writer wrote short before the art (item -> 2 lines)
     wf = HERE / 'written-hooks.json'
     if wf.exists():
@@ -185,7 +186,11 @@ def build(outdir, limit=300):
                 srcs, app = aim_sources(game, keep, j, outdir / '.frames')
                 if not srcs:
                     raise ValueError('no official art found')
+                srcs = [x for x in srcs if str(x[0]) not in used] or srcs[:0]
+                if not srcs:
+                    raise ValueError('every source already covered another story')
                 dec = aim.aim(srcs, outdir / f'{base}.png', outdir / '.aim')
+                used.add(str(dec['src']))
                 layout = dec['layout']
                 rest = [x for x in srcs if x[0] != dec['src'] and not str(x[0]).startswith(str(dec['src'])[:200])]
                 try:

@@ -313,6 +313,9 @@ DARK_LUMA = 40          # plate mean luma under this is too dark to read at grid
 EMPTY_SHARE = 0.62      # share of flat cells (wall, sky, fog, black) over this is an empty plate
 FLAT_STD = 5.0
 EDGE_PAD = 6            # px: a face or subject box within this of the canvas edge counts as cut
+MURK_EDGE = 15.0        # detail (mean edge energy) of the plate below the headline, at 216x384, under this is murky:
+                        # calibrated on the 17 Dec replay's independent viewing (catches 23 of 37 dark, 11 of 28
+                        # no-subject rejects, loses 1 of 54 accepted covers); mean brightness alone caught none
 
 
 def plate_problems(plate, faces_src=None, s=1.0, x0=0.0, y0=0.0, layout='scene'):
@@ -324,8 +327,14 @@ def plate_problems(plate, faces_src=None, s=1.0, x0=0.0, y0=0.0, layout='scene')
     luma = ImageStat.Stat(g).mean[0]
     flat = sum(ImageStat.Stat(g.crop((i * 8, j * 8, i * 8 + 8, j * 8 + 8))).stddev[0] < FLAT_STD
                for i in range(9) for j in range(16)) / 144
+    from PIL import ImageFilter
+    small = plate.convert('L').resize((216, 384))
+    low = small.crop((0, int(384 * 0.42), 216, 384))
+    murk = ImageStat.Stat(low.filter(ImageFilter.FIND_EDGES)).mean[0]
     if luma < DARK_LUMA:
         why.append(f'dark plate (luma {luma:.0f})')
+    elif murk < MURK_EDGE:
+        why.append(f'murky plate (detail {murk:.1f})')
     if flat > EMPTY_SHARE:
         why.append(f'empty plate ({flat:.0%} flat)')
     for f in faces_src or []:
