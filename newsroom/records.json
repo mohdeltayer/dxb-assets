@@ -1545,13 +1545,22 @@
   "forms": {
    "quick": {
     "slot": "2026-12-17T14:50:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-17T14:50:00Z (was: building)",
-  "since": "2026-12-17T14:43:11Z",
+  "note": "quick live 2026-12-17T14:50:07Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-17T15:12:43Z"
+   }
+  ],
+  "published_at": "2026-12-17T15:12:43Z",
+  "quick_at": "2026-12-17T15:12:43Z",
+  "since": "2026-12-17T14:50:07Z",
   "slot": "2026-12-17T14:50:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-16-dokev-gameplay-trailer-pearl-abyss": {
   "commission": "reel",
