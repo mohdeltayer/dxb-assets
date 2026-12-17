@@ -56,9 +56,9 @@
    "at": "2026-12-16T19:19:37Z"
   },
   "date": {
-   "result": "fixed",
-   "at": "2026-12-16T19:18:42Z",
-   "what": "only a relay's or a read time before it (16 Dec 15:50Z): 6 h before it, within its day; first report 16 Dec 09:50Z (was 16 Dec 15:50Z: a relay's time); deadline 17 Dec 09:50Z (24 h from the first report, 14 h 31 min left), Big"
+   "result": "fallback",
+   "at": "2026-12-17T03:50:58Z",
+   "what": "moved to stills: 6.0 h left of the 24 from the first report 2026-12-16T09:50:00Z, no render started"
   },
   "assets": {
    "result": "pass",
@@ -67,6 +67,11 @@
   "sound": {
    "result": "pass",
    "at": "2026-12-16T19:19:37Z"
+  },
+  "duplicate": {
+   "result": "pass",
+   "at": "2026-12-17T03:50:59Z",
+   "what": "publer gate (build, server: repository logs and snapshot, 17 posts): 2026-12-16-squadron-42-release-date-june-30-2027: no scheduled or recent post of this story, game and topic"
   }
  },
  "stations_log": [
@@ -123,6 +128,18 @@
    "result": "pass",
    "at": "2026-12-16T19:19:37Z",
    "station": "sound"
+  },
+  {
+   "result": "fallback",
+   "at": "2026-12-17T03:50:58Z",
+   "what": "moved to stills: 6.0 h left of the 24 from the first report 2026-12-16T09:50:00Z, no render started",
+   "station": "date"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-17T03:50:59Z",
+   "what": "publer gate (build, server: repository logs and snapshot, 17 posts): 2026-12-16-squadron-42-release-date-june-30-2027: no scheduled or recent post of this story, game and topic",
+   "station": "duplicate"
   }
  ],
  "first_report_at": "2026-12-16T09:50:00Z",
