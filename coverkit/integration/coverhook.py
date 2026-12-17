@@ -120,6 +120,94 @@ def run(job, font=None):
     return out
 
 
+# Blocker C (17 Dec 2026): the cover hook is written short and Arabic-first before any art is loaded.
+LABEL = re.compile(r'^\s*(?:رسمي|رسميًا|تقرير|تسريب|شائعة|عاجل|جديد|تحديث|حصري)\s*[:：]\s*')
+BRACKET = re.compile(r'\s*\([^)]*[A-Za-z][^)]*\)')
+
+
+def normalise(text):
+    """Our marks out, a leading chip word with a colon out (the chip carries it), «Arabic (Latin)» to the Arabic."""
+    t = text.replace('\u200e', '').replace('\u200f', '').replace('\r', '')
+    t = '\n'.join(LABEL.sub('', ln).strip() for ln in t.split('\n'))
+    return '\n'.join(BRACKET.sub('', ln).strip() for ln in t.split('\n') if ln.strip())
+
+
+def _names(job):
+    out = [job.get('game'), job.get('game_short')] + list(job.get('game_aliases') or [])
+    return sorted({n.strip() for n in out if isinstance(n, str) and n.strip()}, key=len, reverse=True)
+
+
+def arabic_first(line, job):
+    """A line that opens on a Latin game name gets «لعبة» before it; any other Latin or digit opening is left to the
+    break or the writer."""
+    s = line.strip()
+    if not s or not copy_errors([s]):
+        return s
+    for n in _names(job):
+        if s.lower().startswith(n.lower()):
+            return 'لعبة ' + s
+    if LATIN.match(s):
+        return 'لعبة ' + s if job.get('game') and s.split()[0].lower() in job['game'].lower() else s
+    return s
+
+
+def clauses(text):
+    """Shorter forms of a line by whole clauses: up to the first «،» or «:», then before « و» / « بعد » / « مع »."""
+    out = []
+    for sep in ('،', ':', ' بعد ', ' مع ', ' و'):
+        if sep in text:
+            head = text.split(sep, 1)[0].strip()
+            if len(head.split()) >= 3:
+                out.append(head)
+    return out
+
+
+def candidates(job):
+    """The cover text a writer approved, in order: the written cover hook, the hook, hook_short, the headline, then
+    whole-clause shortenings of each. Every candidate is a story text; nothing new is written here."""
+    op = job.get('opener') if isinstance(job.get('opener'), dict) else {}
+    seen, out = set(), []
+    for key, t in (('cover_hook', job.get('cover_hook')), ('opener_hook', job.get('opener_hook')), ('hook', job.get('hook')),
+                   ('opener.hook', op.get('hook')), ('hook_short', job.get('hook_short')), ('headline', job.get('headline'))):
+        if isinstance(t, list):
+            t = '\n'.join(t)
+        if not isinstance(t, str) or not t.strip():
+            continue
+        t = normalise(t)
+        for form, tag in [(t, key)] + [(c, key + ':clause') for c in clauses(t.replace('\n', ' '))]:
+            if form not in seen:
+                seen.add(form)
+                out.append((tag, form))
+    return out
+
+
+def write(job, font=None):
+    """Pre-art cover hook: the first candidate that fits two lines at 96 px or more, Arabic word first on each.
+    Returns {status, lines, fitSize, from, tried}; BLOCK with per-line feedback for the writer when none fits."""
+    font = font or Type()
+    tried, first = [], None
+    for tag, text in candidates(job):
+        parts = [p.strip() for p in text.split('\n') if p.strip()]
+        lines = parts if len(parts) == 2 else two_lines(' '.join(parts), font)
+        if lines:
+            lines = [arabic_first(x, job) for x in lines]
+        if not lines or len(lines) != 2:
+            tried.append({'from': tag, 'why': 'NO_ARABIC_FIRST_BREAK'})
+            continue
+        try:
+            f = deskfit(font, lines)
+        except ValueError as e:
+            tried.append({'from': tag, 'why': 'INPUT: ' + str(e)[:60]})
+            continue
+        if f['status'] == 'PASS':
+            return {'status': 'PASS', 'lines': lines, 'fitSize': f['fitSize'], 'from': tag, 'tried': tried}
+        why = 'ARABIC_FIRST' if f['copyErrors'] else 'SIZE'
+        tried.append({'from': tag, 'why': why, 'lines': lines})
+        if first is None:
+            first = {'lines': lines, 'feedback': feedback(f, lines)}
+    return {'status': 'BLOCK', 'reason': 'NO_CANDIDATE_FITS', 'tried': tried, **(first or {})}
+
+
 if __name__ == '__main__':
     import argparse
     p = argparse.ArgumentParser(description=__doc__)

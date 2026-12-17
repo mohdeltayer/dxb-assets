@@ -24,7 +24,8 @@ from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(REPO / 'templates'))
-sys.path.insert(0, str(Path(__file__).resolve().parent))
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
 import os  # noqa: E402
 import aim  # noqa: E402
 import coverhook  # noqa: E402
@@ -150,9 +151,16 @@ def build(outdir, limit=300):
             jobs.append((p.stat().st_mtime, p, j))
     jobs.sort(key=lambda t: t[0], reverse=True)
     seen, made, skipped = set(), [], []
+    written = {}                                # blocker C: hooks a writer wrote short before the art (item -> 2 lines)
+    wf = HERE / 'written-hooks.json'
+    if wf.exists():
+        written = json.loads(wf.read_text())
     want = None
     if os.environ.get('REPLAY_ITEMS'):         # the same stories as an earlier replay, for a like-for-like comparison
         want = [x.strip() for x in Path(os.environ['REPLAY_ITEMS']).read_text().split() if x.strip()]
+        if os.environ.get('SHARDS'):            # a matrix shard of the same list, so 300 stories finish inside the step limit
+            k, n = int(os.environ.get('SHARD', 0)), int(os.environ['SHARDS'])
+            want = want[k::n]
         limit = len(want)
     for _, p, j in jobs:
         if len(made) >= limit:
@@ -163,6 +171,13 @@ def build(outdir, limit=300):
             continue
         seen.add(base)
         game = j['game'].strip()
+        if written.get(base):
+            j = dict(j, cover_hook=written[base])
+        hook = coverhook.write(j, font)          # blocker C: the hook is fitted before any art is fetched
+        if hook['status'] != 'PASS':
+            skipped.append({'item': base, 'game': game, 'stage': 'hook', 'why': 'hook does not fit before art',
+                            'feedback': hook.get('feedback')})
+            continue
         mode = os.environ.get('PLATES', 'aim')
         corr = []
         try:
@@ -191,8 +206,7 @@ def build(outdir, limit=300):
         except Exception as e:   # noqa: BLE001
             skipped.append({'item': base, 'game': game, 'why': f'{type(e).__name__}: {e}'[:300]})
             continue
-        hook = coverhook.run(j, font)
-        lines = hook.get('lines') or (coverhook.story_lines(j)[0] + ['', ''])[:2]
+        lines = hook['lines']
         chip = j.get('chip') or j.get('label')
         badge = chip if chip in BADGES else CHIP.get(chip, 'جديد')
         if mode != 'aim':
@@ -220,7 +234,7 @@ def build(outdir, limit=300):
             side['fontPath'] = cover_font
         (outdir / f'{base}.json').write_text(json.dumps(side, ensure_ascii=False))
         made.append({'item': base, 'story': story, 'game': game, 'genre': j.get('genre'), 'faces': n, 'layout': layout,
-                     'hook_first_try': hook.get('status'), 'hook_reason': hook.get('reason'), 'art': urls[0][0],
+                     'hook_first_try': hook.get('status'), 'hook_from': hook.get('from'), 'hook_fit': hook.get('fitSize'), 'art': urls[0][0],
                      'published_reel': j.get('out'), 'chip': chip, **meta})
     meta_dir = outdir.parent
     (meta_dir / 'replay-index.json').write_text(json.dumps({'made': made, 'skipped': skipped}, ensure_ascii=False, indent=1))

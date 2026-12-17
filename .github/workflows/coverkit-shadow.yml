@@ -44,6 +44,10 @@ jobs:
   dubai-fit:
     runs-on: ubuntu-latest
     timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2]
     steps:
       - uses: actions/checkout@v5
         with:
@@ -85,12 +89,14 @@ jobs:
           python coverkit/integration/fontreport.py badges "$RUNNER_TEMP/badges-noto.json" "$RUNNER_TEMP/badges-dubai.json"
       - name: cover_hook first-try fit over every finished job, Dubai against Noto
         run: python coverkit/integration/fontreport.py hooks "$DUBAI"
-      - name: Shadow replay, the same 300 stories as 16 Dec, blocker A plates (aim.py), Dubai Bold (no post, no render, no Buffer)
+      - name: Shadow replay, the same 300 stories as 16 Dec in 3 shards, blocker A plates (aim.py, dark/empty/cut refused) and blocker C hooks fitted before art, Dubai Bold (no post, no render, no Buffer)
         timeout-minutes: 270
         env:
           COVER_FONT: ${{ env.DUBAI }}
           PLATES: aim
           REPLAY_ITEMS: coverkit/evidence/replay-dubai/items.txt
+          SHARD: ${{ matrix.shard }}
+          SHARDS: 3
         run: |
           mkdir -p "$RUNNER_TEMP/replay"
           python coverkit/integration/replay_build.py "$RUNNER_TEMP/replay/in" 300 2>&1 | grep -v WARN | tail -3
@@ -99,7 +105,7 @@ jobs:
           cp "$RUNNER_TEMP/replay/run.csv" "$RUNNER_TEMP/replay/replay-index.json" "$RUNNER_TEMP/replay/report/"
       - uses: actions/upload-artifact@v4
         with:
-          name: coverkit-replay-dubai-aim
+          name: coverkit-replay-dubai-aim-c-${{ matrix.shard }}
           path: ${{ runner.temp }}/replay/report
           retention-days: 7
       - name: Remove fonts

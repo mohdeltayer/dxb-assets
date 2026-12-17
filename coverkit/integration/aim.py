@@ -308,6 +308,44 @@ def kit_scene_score(plate, check_faces=True):
     return bool(r['accepted']), float(c['confidence']), inside
 
 
+# Blocker A (17 Dec 2026): no dark or empty plate, no face or subject cut by the canvas edge.
+DARK_LUMA = 40          # plate mean luma under this is too dark to read at grid size
+EMPTY_SHARE = 0.62      # share of flat cells (wall, sky, fog, black) over this is an empty plate
+FLAT_STD = 5.0
+EDGE_PAD = 6            # px: a face or subject box within this of the canvas edge counts as cut
+
+
+def plate_problems(plate, faces_src=None, s=1.0, x0=0.0, y0=0.0, layout='scene'):
+    """Reasons the plate fails A, [] when clean. faces_src: source faces (source pixels), mapped onto the plate; any
+    face partly on the canvas is cut. A scene plate's strongest salient region must not run off the canvas edge."""
+    from PIL import ImageStat
+    why = []
+    g = plate.convert('L').resize((9 * 8, 16 * 8))
+    luma = ImageStat.Stat(g).mean[0]
+    flat = sum(ImageStat.Stat(g.crop((i * 8, j * 8, i * 8 + 8, j * 8 + 8))).stddev[0] < FLAT_STD
+               for i in range(9) for j in range(16)) / 144
+    if luma < DARK_LUMA:
+        why.append(f'dark plate (luma {luma:.0f})')
+    if flat > EMPTY_SHARE:
+        why.append(f'empty plate ({flat:.0%} flat)')
+    for f in faces_src or []:
+        x, y, w, h = f['box']
+        bx0, by0, bx1, by1 = x * s + x0, y * s + y0, (x + w) * s + x0, (y + h) * s + y0
+        on = max(0, min(bx1, W) - max(bx0, 0)) * max(0, min(by1, H) - max(by0, 0))
+        area = max(1.0, (bx1 - bx0) * (by1 - by0))
+        if on > 0 and (bx0 < EDGE_PAD or by0 < EDGE_PAD or bx1 > W - EDGE_PAD or by1 > H - EDGE_PAD):
+            why.append(f'face cut by the edge ({on / area:.0%} on canvas)')
+            break
+    if layout == 'scene':
+        import art
+        r = art.salient(plate, [[0, 0, W, H]])
+        if r['candidates']:
+            bx, by, bw, bh = r['candidates'][0]['box']
+            if bx <= EDGE_PAD or bx + bw >= W - EDGE_PAD:
+                why.append('subject cut by the side edge')
+    return why
+
+
 def aim(sources, out, work=None, budget_ocr=10):
     """sources: [(url or path, note)], logo-free first. Faces first across every source (a solo or duo the kit itself
     confirms), then the scene layout (the kit's saliency aimed into detailContain; the kit leaves a scene to its review).
@@ -328,10 +366,14 @@ def aim(sources, out, work=None, budget_ocr=10):
     ocr = [0]
 
     def finish(cands, kind):
-        for n, (conf, layout, s, x0, y0, src, note, im) in enumerate(cands):
+        for n, (conf, layout, s, x0, y0, src, note, im, fs) in enumerate(cands):
             if ocr[0] >= budget_ocr:
                 return None
             plate = render(im, s, x0, y0)
+            bad = plate_problems(plate, fs, s, x0, y0, layout)
+            if bad:
+                tried.append({'source': note, 'why': '; '.join(bad), 'layout': layout})
+                continue
             p = work / f'{Path(out).stem}-{kind}{n}.png'
             plate.save(p)
             ocr[0] += 1
@@ -350,21 +392,28 @@ def aim(sources, out, work=None, budget_ocr=10):
             continue
         for layout, s, x0, y0 in placements_face(im, faces):
             x0, y0 = clamp_offset(im, s, x0, y0)
-            ok, rows = kit_faces_ok(render(im, s, x0, y0, fast=True), layout)
-            if ok:
-                faced.append((1.0 if layout == 'duo' else 0.9, layout, s, x0, y0, src, note, im))
+            quick = render(im, s, x0, y0, fast=True)
+            ok, rows = kit_faces_ok(quick, layout)
+            if ok and not plate_problems(quick, faces, s, x0, y0, layout):
+                faced.append((1.0 if layout == 'duo' else 0.9, layout, s, x0, y0, src, note, im, faces))
                 break
     r = finish(faced, 'f')
     if r:
         return r
     scened = []
     for src, note, im, faces in loaded[:10]:
-        best = None
+        best, ranked = None, []
         for layout, s, x0, y0 in placements_scene(im):
             ok, conf, inside = kit_scene_score(render(im, s, x0, y0, fast='quarter'), check_faces=False)
             score = conf if inside else 0.0
-            if score > 0.25 and (best is None or score > best[0]):
-                best = (score, layout, s, x0, y0, src, note, im)
+            if score > 0.25:
+                ranked.append((score, layout, s, x0, y0, src, note, im, faces))
+        for cand in sorted(ranked, key=lambda t: -t[0])[:8]:   # the best placement that is neither dark, empty nor cut
+            if not plate_problems(render(im, *cand[2:5], fast=True), faces, *cand[2:5], 'scene'):
+                best = cand
+                break
+        if ranked and not best:
+            tried.append({'source': note, 'why': 'every salient placement dark, empty or cut'})
         if best and faces:                      # a source with faces: the kept placement must show the kit none
             ok, conf, inside = kit_scene_score(render(im, *best[2:5], fast=True))
             best = best if inside else None
@@ -373,7 +422,7 @@ def aim(sources, out, work=None, budget_ocr=10):
         else:
             tried.append({'source': note, 'why': 'no salient detail inside the detail box', 'faces': len(faces)})
     scened.sort(key=lambda t: -t[0])
-    r = finish(scened[:4], 's')
+    r = finish(scened[:6], 's')
     if r:
         return r
     raise ValueError(json.dumps({'why': 'no clean placement', 'tried': tried}, ensure_ascii=False)[:900])
