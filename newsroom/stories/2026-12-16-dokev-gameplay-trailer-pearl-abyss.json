@@ -50,9 +50,14 @@
    "at": "2026-12-16T17:34:40Z"
   },
   "date": {
+   "result": "fallback",
+   "at": "2026-12-17T08:00:58Z",
+   "what": "moved to stills: 6.0 h left of the 24 from the first report 2026-12-16T14:00:00Z, no render started"
+  },
+  "duplicate": {
    "result": "pass",
-   "at": "2026-12-16T17:34:39Z",
-   "what": "deadline 17 Dec 14:00Z (24 h from the first report, 20 h 25 min left), Big"
+   "at": "2026-12-17T08:00:58Z",
+   "what": "publer gate (build, server: repository logs and snapshot, 15 posts): 2026-12-16-dokev-gameplay-trailer-pearl-abyss: no scheduled or recent post of this story, game and topic"
   }
  },
  "stations_log": [
@@ -88,6 +93,18 @@
    "at": "2026-12-16T17:34:39Z",
    "what": "deadline 17 Dec 14:00Z (24 h from the first report, 20 h 25 min left), Big",
    "station": "date"
+  },
+  {
+   "result": "fallback",
+   "at": "2026-12-17T08:00:58Z",
+   "what": "moved to stills: 6.0 h left of the 24 from the first report 2026-12-16T14:00:00Z, no render started",
+   "station": "date"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-17T08:00:58Z",
+   "what": "publer gate (build, server: repository logs and snapshot, 15 posts): 2026-12-16-dokev-gameplay-trailer-pearl-abyss: no scheduled or recent post of this story, game and topic",
+   "station": "duplicate"
   }
  ],
  "deadline": "2026-12-17T14:00:00Z",
