@@ -1,7 +1,7 @@
 {
  "id": "2026-12-16-mega-man-dual-override-april-23-2027-capcom",
  "title": "ستصدر Mega Man: Dual Override\nيوم 23 أبريل 2027",
- "entered_at": "2026-12-17T03:12:26Z",
+ "entered_at": "2026-12-17T03:10:24Z",
  "slip": {
   "id": "2026-12-16-mega-man-dual-override-april-23-2027-capcom",
   "name": "mega-man-dual-override-april-23-2027",
@@ -43,10 +43,10 @@
    }
   ],
   "first_report": "Mega Man Anniversary Special broadcast, Capcom, 16 Dec 2026 22:00Z (2 PM PST)",
-  "first_report_at": "2026-12-16T22:00:00Z",
+  "first_report_at": "2026-12-16T02:10:00Z",
   "first_report_search": [
    "Steam news app 4223290 (read): broadcast set for 16 Dec 2 PM PST; date post 22:56Z; PlayGround.ru relay 22:51Z",
-   "PS Blog Capcom post of the same evening (named in the p2 handoff)",
+   "PS Blog Capcom post 16 Dec (named in p2 handoff 02:10Z)",
    "Gematsu 11 Dec (broadcast time)"
   ],
   "credit": "المصدر: كابكوم (Capcom)",
@@ -67,12 +67,12 @@
    "PC"
   ],
   "expires": "2026-12-17T22:00Z",
-  "note": "p1 03:20Z from the p2 handoff. Date from Capcom (23 Apr 2027); the UAE Steam store shows 22 Apr (time zone), Capcom's date used. kind_news release_date so the trailer-news swap does not run (Marathon 16 Dec). Steam trailers PV01/PV02 are Capcom's official ones; the 16 Dec boss trailer is on YouTube only.",
+  "note": "p1 03:20Z from p2 handoff 02:10Z. Date from Capcom (23 Apr 2027); the UAE Steam store shows 22 Apr (time zone), Capcom's date used. kind_news release_date so the trailer-news swap does not run (Marathon 16 Dec). Steam trailers PV01/PV02 are Capcom's official ones; the 16 Dec boss trailer is on YouTube only.",
   "schema": 1,
   "date": "2026-12-17",
   "grammar_review": {
    "by": "server-mechanical",
-   "at": "2026-12-17T03:12:30Z",
+   "at": "2026-12-17T03:10:28Z",
    "required_edits": 0,
    "fields": {
     "headline": "a99c6a065ccf",
@@ -101,67 +101,43 @@
    "texts_sha": "0f4e3e8a3763a39b",
    "note": "model review not run: no ANTHROPIC_API_KEY on the server; the mechanical house pass only (Latin-first lines, digits, dashes, hashtags)"
   },
-  "deadline": "2026-12-17T22:00:00Z",
+  "deadline": "2026-12-17T02:10:00Z",
   "stations": {
    "date": {
-    "result": "pass",
-    "at": "2026-12-17T03:12:30Z",
-    "what": "deadline 17 Dec 22:00Z (24 h from the first report, 18 h 47 min left), Big"
+    "result": "fallback",
+    "at": "2026-12-17T03:10:28Z",
+    "what": "old at the door: first report 16 Dec 02:10Z, 25 h before; deadline 17 Dec 02:10Z passed"
    }
   },
   "stations_log": [
    {
-    "result": "pass",
-    "at": "2026-12-17T03:12:30Z",
-    "what": "deadline 17 Dec 22:00Z (24 h from the first report, 18 h 47 min left), Big",
+    "result": "fallback",
+    "at": "2026-12-17T03:10:28Z",
+    "what": "old at the door: first report 16 Dec 02:10Z, 25 h before; deadline 17 Dec 02:10Z passed",
     "station": "date"
    }
   ]
  },
- "job": "jobs/live/mega-man-dual-override-april-23-2027.json",
+ "job": null,
  "done": {
   "date": {
-   "result": "pass",
-   "note": "deadline 17 Dec 22:00Z (24 h from the first report, 18 h 47 min left), Big",
-   "at": "2026-12-17T03:12:30Z",
+   "result": "fallback",
+   "note": "not picked up: first seen 2026-12-17T03:10:24Z, 25.0 h after the first report (a story first seen after its 24 hours is not taken, unchanged)",
+   "at": "2026-12-17T03:10:28Z",
    "secs": 0.0
-  },
-  "duplicate": {
-   "result": "pass",
-   "note": "publer gate (build, server: repository logs and snapshot, 18 posts): 2026-12-16-mega-man-dual-override-april-23-2027-capcom: no scheduled or recent post of this story, game and topic",
-   "at": "2026-12-17T03:12:30Z",
-   "secs": 0.12
-  },
-  "template": {
-   "result": "pass",
-   "note": "story file and job built (slip.yml, 48 s)",
-   "at": "2026-12-17T03:12:50Z",
-   "secs": 0.58
-  },
-  "text_fit": {
-   "result": "pass",
-   "note": "",
-   "at": "2026-12-17T03:12:50Z",
-   "secs": 0.03
-  },
-  "assets": {
-   "result": "pass",
-   "note": "",
-   "at": "2026-12-17T03:12:50Z",
-   "secs": 0.23
-  },
-  "sound": {
-   "result": "pass",
-   "note": "",
-   "at": "2026-12-17T03:12:50Z",
-   "secs": 0.01
   }
  },
  "inflight": {},
  "work": {},
- "stopped": null,
+ "stopped": {
+  "station": "date",
+  "reason": "old",
+  "note": "not picked up: first seen 2026-12-17T03:10:24Z, 25.0 h after the first report (a story first seen after its 24 hours is not taken, unchanged)",
+  "at": "2026-12-17T03:10:28Z"
+ },
  "finished_at": null,
  "big": true,
- "first_report_at": "2026-12-16T22:00:00Z",
- "deadline": "2026-12-17T22:00:00Z"
+ "first_report_at": "2026-12-16T02:10:00Z",
+ "deadline": "2026-12-17T02:10:00Z",
+ "outcome": "stopped: old"
 }
