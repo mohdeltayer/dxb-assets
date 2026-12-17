@@ -1812,6 +1812,19 @@
   "slot": "2026-12-16T20:05:00Z",
   "state": "held"
  },
+ "2026-12-17-blackfrost-first-gameplay-reveal-20-minutes-hinterland": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-17T09:40:00Z",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-17T09:40:00Z",
+  "since": "2026-12-17T09:16:29Z",
+  "slot": "2026-12-17T09:40:00Z",
+  "state": "scheduled"
+ },
  "2026-12-17-falcom-kai-no-kiseki-2-2027-sky-3rd-zero-remakes": {
   "commission": "reel",
   "forms": {
@@ -1840,13 +1853,22 @@
   "forms": {
    "quick": {
     "slot": "2026-12-17T09:10:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-17T09:10:00Z",
-  "since": "2026-12-17T08:49:40Z",
+  "note": "quick live 2026-12-17T09:10:10Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-17T09:12:42Z"
+   }
+  ],
+  "published_at": "2026-12-17T09:12:42Z",
+  "quick_at": "2026-12-17T09:12:42Z",
+  "since": "2026-12-17T09:10:10Z",
   "slot": "2026-12-17T09:10:00Z",
-  "state": "scheduled"
+  "state": "quick_out"
  },
  "2026-12-17-street-fighter-6-balance-patch-dec-17-capcom": {
   "commission": "quick",
