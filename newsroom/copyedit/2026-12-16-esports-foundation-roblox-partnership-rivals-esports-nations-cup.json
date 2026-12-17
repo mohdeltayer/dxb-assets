@@ -1,0 +1,83 @@
+{
+ "story": "2026-12-16-esports-foundation-roblox-partnership-rivals-esports-nations-cup",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-17T03:04:10Z",
+   "by": "sonnet-reader-a23277f",
+   "hash_read": "67e31a190f4d5c5823071926e080637777074c430034807594e21914b5a937f2",
+   "claims": 7,
+   "mechanical_fixed": [
+    {
+     "field": "line2",
+     "from": "ويتنافس",
+     "to": "وسيتنافس"
+    },
+    {
+     "field": "post_reel_threads",
+     "from": "يتنافس فيها 32 لاعبًا",
+     "to": "سيتنافس فيها 32 لاعبًا"
+    },
+    {
+     "field": "headline",
+     "from": "تنضم لعبة RIVALS",
+     "to": "ستنضم لعبة RIVALS"
+    },
+    {
+     "field": "hook_short",
+     "from": "تنضم RIVALS",
+     "to": "ستنضم RIVALS"
+    },
+    {
+     "field": "post_instagram",
+     "from": "لعبة RIVALS تنضم إلى",
+     "to": "ستنضم لعبة RIVALS إلى"
+    },
+    {
+     "field": "post_instagram",
+     "from": "#ألعاب #الرياضات_الإلكترونية #Roblox #RIVALS",
+     "to": "#ألعاب #أخبار_الألعاب #Roblox #RIVALS"
+    },
+    {
+     "field": "post_instagram",
+     "from": "لاعباً",
+     "to": "لاعبًا"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "grammar",
+     "field": "spoken",
+     "text": "ويتنافس فيها 32 لاعبًا",
+     "why": "Future event in the present tense; house rule requires سـ. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "وسيتنافس فيها 32 لاعبًا"
+    },
+    {
+     "kind": "grammar",
+     "field": "opener_hook",
+     "text": "تنضم لعبة RIVALS",
+     "why": "Same tense rule as the headline. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "ستنضم لعبة RIVALS"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-17T03:04:57Z",
+   "by": "sonnet-reader-a5126b5",
+   "hash_read": "67e31a190f4d5c5823071926e080637777074c430034807594e21914b5a937f2",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-67e31a190f4d",
+  "hash": "67e31a190f4d5c5823071926e080637777074c430034807594e21914b5a937f2",
+  "at": "2026-12-17T03:04:57Z",
+  "by": "sonnet-reader-a5126b5",
+  "round": 2
+ }
+}
