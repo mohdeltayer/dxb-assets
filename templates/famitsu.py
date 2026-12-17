@@ -26,6 +26,10 @@ import flex  # noqa: E402
 
 # Japanese title as Famitsu prints it -> English title as the publisher uses it.
 TITLES = {
+    'レイトン教授と蒸気の新世界': 'Professor Layton and the New World of Steam',   # Level-5 (17 Dec 2026)
+    'レイトン教授と蒸気の新世界 Nintendo Switch 2 Edition':
+        'Professor Layton and the New World of Steam Nintendo Switch 2 Edition',
+    '進撃の巨人3': 'Attack on Titan 3',   # Koei Tecmo, released 10 Dec 2026 (17 Dec 2026)
     'ドラゴンクエストモンスターズ4 枯れ木の国のビアンカ・フローラ': 'Dragon Quest Monsters: The Withered World',   # Square Enix (10 Dec 2026)
     'モンスターハンターワイルズ デラックスエディション': 'Monster Hunter Wilds Deluxe Edition',   # Capcom (10 Dec 2026)
     '楽園追放 -The Stellar Angel-': 'Expelled from Paradise -The Stellar Angel-',   # Toei Animation; Nintendo US store (3 Dec 2026)
