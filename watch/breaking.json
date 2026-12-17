@@ -1,10 +1,24 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-17T20:25:20Z",
- "seq": 1924,
+ "generated_at": "2026-12-17T20:30:12Z",
+ "seq": 1925,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 48944,
+   "source": "The Game Awards (Google News)",
+   "source_kind": "gnews",
+   "title": "205 Million Global Livestreams: The Biggest TGA Yet - The Game Awards",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVzA4T25xd2Vqckl6LWR2Smg2bWlaQmpVbmdRbWRheXM0Y2VnWlBheDNlZFVmQnBva2pNLWhON3Zkbjk3SHkxMlViZzF1ajlCNmIzZFprRThJeW1tX3hfekNkb2trYXFnNXVfRF9DTlQ5NlV3d0dkLXdTWVp2djQ1eVFIeENEbFZa?oc=5",
+   "published": "2026-12-17T00:00Z",
+   "first_seen": "2026-12-17T20:30:04Z",
+   "media": [],
+   "breaking_source": true,
+   "breaking_seq": 1925
+  }
+ ],
+ "recent": [
   {
    "id": 48943,
    "source": "Marvel Entertainment (YouTube)",
@@ -21,9 +35,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1924
-  }
- ],
- "recent": [
+  },
   {
    "id": 48925,
    "source": "Nintendo of America (YouTube)",
@@ -1307,7 +1319,7 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-17T20:25:14Z",
+  "last_poll_at": "2026-12-17T20:30:04Z",
   "sources_enabled": 112,
   "sources_ok": 111,
   "sources_failing": 0,
