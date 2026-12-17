@@ -313,6 +313,8 @@ DARK_LUMA = 40          # plate mean luma under this is too dark to read at grid
 EMPTY_SHARE = 0.62      # share of flat cells (wall, sky, fog, black) over this is an empty plate
 FLAT_STD = 5.0
 EDGE_PAD = 6            # px: a face or subject box within this of the canvas edge counts as cut
+SUBJECT_REQUIRED = False  # replay 4 (17 Dec): requiring a detected subject kept 26 good covers of 54, replay 3 had 55 of
+                          # 132; the detector ranks scenes instead (a whole subject first) and still refuses a cut figure
 MURK_EDGE = 12.0        # detail (mean edge energy) of the plate below the headline, at 216x384, under this is murky (15 in replay 2 lost good covers):
                         # calibrated on the 17 Dec replay's independent viewing (catches 23 of 37 dark, 11 of 28
                         # no-subject rejects, loses 1 of 54 accepted covers); mean brightness alone caught none
@@ -357,7 +359,7 @@ def plate_problems(plate, faces_src=None, s=1.0, x0=0.0, y0=0.0, layout='scene',
                 break
             if vis >= 0.85 and vis * area >= 0.03 * W * H:
                 on.append(d)
-        if layout == 'scene' and not on and not any('cut' in w for w in why):
+        if SUBJECT_REQUIRED and not on and not any('cut' in w for w in why):
             why.append('no subject (no person, animal or vehicle whole on the canvas)')
     if layout == 'scene':
         import art
@@ -435,6 +437,18 @@ def aim(sources, out, work=None, budget_ocr=10):
             score = conf if inside else 0.0
             if score > 0.25:
                 ranked.append((score, layout, s, x0, y0, src, note, im, faces))
+        def has_subject(c):
+            sb = subs_of.get(id(im)) or []
+            _, _, sc, cx, cy = c[:5]
+            for d in sb:
+                x, y, w, h = d['box']
+                bx0, by0, bx1, by1 = x * sc + cx, y * sc + cy, (x + w) * sc + cx, (y + h) * sc + cy
+                a = max(1.0, (bx1 - bx0) * (by1 - by0))
+                vis = max(0, min(bx1, W) - max(bx0, 0)) * max(0, min(by1, H) - max(by0, 0)) / a
+                if vis >= 0.85 and vis * a >= 0.03 * W * H:
+                    return True
+            return False
+        ranked = [(t[0] * (1.5 if has_subject(t) else 1.0),) + t[1:] for t in ranked]
         for cand in sorted(ranked, key=lambda t: -t[0])[:8]:   # the best placement that is neither dark, empty nor cut
             if not plate_problems(render(im, *cand[2:5], fast=True), faces, *cand[2:5], 'scene', subs_of.get(id(im))):
                 best = cand

@@ -42,8 +42,13 @@ if __name__ == '__main__':
 
 
 class SceneSubject(unittest.TestCase):
-    def test_scene_without_subject_refused(self):
-        self.assertTrue(any('no subject' in w for w in aim.plate_problems(busy(), [], layout='scene', subs=[])))
+    def test_scene_without_subject_refused_only_when_required(self):
+        self.assertFalse(any('no subject' in w for w in aim.plate_problems(busy(), [], layout='scene', subs=[])))
+        aim.SUBJECT_REQUIRED = True
+        try:
+            self.assertTrue(any('no subject' in w for w in aim.plate_problems(busy(), [], layout='scene', subs=[])))
+        finally:
+            aim.SUBJECT_REQUIRED = False
 
     def test_scene_subject_cut_refused(self):
         sub = {'box': [800, 400, 600, 900], 'cls': 'person', 'score': .9}
