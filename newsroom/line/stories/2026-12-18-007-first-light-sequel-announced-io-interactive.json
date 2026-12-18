@@ -1,7 +1,7 @@
 {
  "id": "2026-12-18-007-first-light-sequel-announced-io-interactive",
  "title": "لعبة 007 First Light\nجزء جديد قيد التطوير",
- "entered_at": "2026-12-18T21:15:08Z",
+ "entered_at": "2026-12-18T21:18:25Z",
  "slip": {
   "id": "2026-12-18-007-first-light-sequel-announced-io-interactive",
   "name": "007-first-light-sequel-announced",
@@ -61,7 +61,7 @@
   "instagram": "رسمي: جزء جديد من 007 First Light قيد التطوير\n\nأعلنت IO Interactive وAmazon MGM Studios أن الجزء الجديد سيطوّره ويصدره الاستوديو بالتعاون مع Amazon MGM Studios. ولم يُعلن بعد عن الاسم أو الموعد أو المنصات.\n\nالمصدر: بيان IO Interactive.\n\n#ألعاب #أخبار_الألعاب #007FirstLight",
   "grammar_review": {
    "by": "server-mechanical",
-   "at": "2026-12-18T21:15:09Z",
+   "at": "2026-12-18T21:18:26Z",
    "required_edits": 2,
    "fields": {
     "headline": "1c1461723952",
@@ -85,73 +85,14 @@
    },
    "texts_sha": "a74130704a8f7ffd",
    "note": "model review not run: no ANTHROPIC_API_KEY on the server; the mechanical house pass only (Latin-first lines, digits, dashes, hashtags)"
-  },
-  "deadline": "2026-12-19T12:00:00Z",
-  "stations": {
-   "date": {
-    "result": "pass",
-    "at": "2026-12-18T21:15:10Z",
-    "what": "deadline 19 Dec 12:00Z (24 h from the first report, 14 h 44 min left)"
-   }
-  },
-  "stations_log": [
-   {
-    "result": "pass",
-    "at": "2026-12-18T21:15:10Z",
-    "what": "deadline 19 Dec 12:00Z (24 h from the first report, 14 h 44 min left)",
-    "station": "date"
-   }
-  ]
- },
- "job": "jobs/live/007-first-light-sequel-announced.json",
- "done": {
-  "date": {
-   "result": "pass",
-   "note": "deadline 19 Dec 12:00Z (24 h from the first report, 14 h 44 min left)",
-   "at": "2026-12-18T21:15:10Z",
-   "secs": 0.0
-  },
-  "duplicate": {
-   "result": "pass",
-   "note": "publer gate (build, server: repository logs and snapshot, 11 posts): 2026-12-18-007-first-light-sequel-announced-io-interactive: no scheduled or recent post of this story, game and topic",
-   "at": "2026-12-18T21:15:11Z",
-   "secs": 0.45
-  },
-  "template": {
-   "result": "pass",
-   "note": "story file and job built (slip.yml, 16 s)",
-   "at": "2026-12-18T21:16:48Z",
-   "secs": 81.99
-  },
-  "text_fit": {
-   "result": "pass",
-   "note": "",
-   "at": "2026-12-18T21:16:48Z",
-   "secs": 0.01
-  },
-  "assets": {
-   "result": "fixed",
-   "note": "same-artwork check failed: ModuleNotFoundError: No module named 'cv2'",
-   "at": "2026-12-18T21:16:49Z",
-   "secs": 1.17
-  },
-  "sound": {
-   "result": "pass",
-   "note": "",
-   "at": "2026-12-18T21:16:49Z",
-   "secs": 0.01
   }
  },
+ "job": null,
+ "done": {},
  "inflight": {},
  "work": {},
  "stopped": null,
  "finished_at": null,
  "big": false,
- "first_report_at": "2026-12-18T12:00:00Z",
- "deadline": "2026-12-19T12:00:00Z",
- "waiting": {
-  "station": "build",
-  "why": "the approval is void: a word changed after it was given (read again)",
-  "since": "2026-12-18T21:16:49Z"
- }
+ "first_report_at": "2026-12-18T12:00:00Z"
 }
