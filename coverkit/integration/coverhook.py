@@ -141,7 +141,13 @@ def unglue(line):
     s = re.sub(r'(^|\s)لـ\s*(?=[A-Za-z0-9])', r'\1للعبة ', line)
     s = re.sub(r'(^|\s)([وبف])ـ\s*(?=[A-Za-z0-9])', r'\1\2 ', s)
     s = re.sub(r'(^|\s)([وبفل])(?=[A-Za-z0-9])', r'\1\2 ', s)
-    return re.sub(r'^[\s:：\-–]+', '', s).strip()
+    return line_end(re.sub(r'^[\s:：\-–]+', '', s).strip())
+
+
+def line_end(line):
+    """No colon, comma or dash at a line's end: after a Latin name it draws at the line's start in right-to-left text
+    («:Roadwarden», replay 7); the line break already separates the two halves."""
+    return line.rstrip().rstrip(':：،,;؛-–').rstrip()
 
 
 def _names(job):
@@ -243,7 +249,7 @@ def write(job, font=None):
         parts = [p.strip() for p in text.split('\n') if p.strip()]
         lines = parts if len(parts) == 2 else two_lines(' '.join(parts), font)
         if lines:
-            lines = [arabic_first(x, job) for x in lines]
+            lines = [line_end(arabic_first(x, job)) for x in lines]
         if not lines or len(lines) != 2:
             tried.append({'from': tag, 'why': 'NO_ARABIC_FIRST_BREAK'})
             continue

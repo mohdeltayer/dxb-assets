@@ -38,3 +38,9 @@ def test_unglue_prefixes():
     assert H.unglue('Fortnite وHalo') == 'Fortnite و Halo'
     assert H.unglue(': موعد جديد') == 'موعد جديد'
     assert H.unglue('بـSwitch 2') == 'ب Switch 2'
+
+
+def test_no_colon_at_line_end():
+    assert H.line_end('لعبة Retail Hell:') == 'لعبة Retail Hell'
+    assert H.line_end('من صانع Roadwarden،') == 'من صانع Roadwarden'
+    assert H.unglue('لعبة Retail Hell:') == 'لعبة Retail Hell'
