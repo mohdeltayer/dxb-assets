@@ -143,25 +143,25 @@
    "note": "",
    "at": "2026-12-18T04:30:35Z",
    "secs": 0.06
-  },
-  "build": {
-   "result": "fallback",
-   "note": "render failed: text check: 1 problem; cover hook: names no subject; every cover hook carries the game's or the person's name (Starfield, Starfield, Starfield); rewrite opener_hook «إضافات من بيثيسدا\nتصل إلى Game Pass»",
-   "at": "2026-12-18T12:43:07Z",
-   "secs": 361.25
   }
  },
  "inflight": {},
  "work": {},
- "stopped": {
-  "station": "build",
-  "reason": "render",
-  "note": "render failed: text check: 1 problem; cover hook: names no subject; every cover hook carries the game's or the person's name (Starfield, Starfield, Starfield); rewrite opener_hook «إضافات من بيثيسدا\nتصل إلى Game Pass»",
-  "at": "2026-12-18T12:43:07Z"
- },
+ "stopped": null,
  "finished_at": null,
  "big": false,
  "first_report_at": "2026-12-17T17:00:00Z",
  "deadline": "2026-12-18T17:00:00Z",
- "outcome": "stopped: render"
+ "history": [
+  {
+   "reopened_at": "2026-12-18T12:55:00Z",
+   "after": {
+    "result": "fallback",
+    "note": "render failed: text check: 1 problem; cover hook: names no subject; every cover hook carries the game's or the person's name (Starfield, Starfield, Starfield); rewrite opener_hook «إضافات من بيثيسدا\nتصل إلى Game Pass»",
+    "at": "2026-12-18T12:43:07Z",
+    "secs": 361.25
+   },
+   "why": "hook and headline rewritten to name Starfield; copy edit approved round 3; second render"
+  }
+ ]
 }
