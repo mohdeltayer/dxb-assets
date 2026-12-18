@@ -2147,16 +2147,27 @@
   "state": "published"
  },
  "2026-12-18-dave-the-diver-official-mod-kit-curseforge": {
+  "commission": "quick",
   "forms": {
    "quick": {
     "slot": "2026-12-18T13:50:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-18T13:50:00+04:00",
-  "since": "2026-12-18T09:17:29Z",
+  "note": "quick live 2026-12-18T10:45:00Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-18T09:50:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-18T09:50:00Z",
+  "quick_at": "2026-12-18T09:50:00Z",
+  "since": "2026-12-18T10:45:00Z",
   "slot": "2026-12-18T13:50:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-18-dragon-quest-monsters-4-free-update-early-jan-2027": {
   "commission": "quick",
@@ -2170,6 +2181,19 @@
   "since": "2026-12-18T10:42:26Z",
   "slot": "2026-12-18T12:35:00+04:00",
   "state": "overdue"
+ },
+ "2026-12-18-palworld-epic-store-removed-fortnite-collab-canceled": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-18T15:50:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-18T15:50:00+04:00 (was: building)",
+  "since": "2026-12-18T11:16:46Z",
+  "slot": "2026-12-18T15:50:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-18-steam-winter-sale-2026-starts-jan-4": {
   "forms": {
@@ -2188,13 +2212,31 @@
   "forms": {
    "quick": {
     "slot": "2026-12-18T14:45:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
+   },
+   "reel": {
+    "state": "published"
    }
   },
-  "note": "quick scheduled for 2026-12-18T14:45:00+04:00",
-  "since": "2026-12-18T10:23:03Z",
+  "note": "quick live 2026-12-18T10:45:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-18T10:45:00Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-18T11:09:19Z"
+   }
+  ],
+  "published_at": "2026-12-18T10:45:00Z",
+  "quick_at": "2026-12-18T10:45:00Z",
+  "reel_at": "2026-12-18T11:09:19Z",
+  "since": "2026-12-18T10:45:00Z",
   "slot": "2026-12-18T14:45:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-31-diablo-turns-30": {
   "note": "evergreen bank piece dated 31 Dec, qc pass, not yet used (was: built). Ready for 31 Dec only; official Diablo IV stills, qc pass",
