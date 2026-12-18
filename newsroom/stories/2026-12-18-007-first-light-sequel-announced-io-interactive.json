@@ -41,7 +41,7 @@
  "slip": {
   "tier": 1,
   "expires": "2026-12-19T11:00Z",
-  "built_at": "2026-12-18T21:16:03Z"
+  "built_at": "2026-12-18T21:19:16Z"
  },
  "made_by": "p2",
  "quick_only": true,
@@ -54,17 +54,18 @@
  "stations": {
   "date": {
    "result": "pass",
-   "at": "2026-12-18T21:18:30Z",
-   "what": "deadline 19 Dec 12:00Z (24 h from the first report, 14 h 41 min left)"
+   "at": "2026-12-18T21:19:15Z",
+   "what": "deadline 19 Dec 12:00Z (24 h from the first report, 14 h 40 min left)"
   },
   "duplicate": {
    "result": "pass",
-   "at": "2026-12-18T21:18:30Z",
-   "what": "a session gate row of the last 2 hours stands"
+   "at": "2026-12-18T21:15:11Z",
+   "what": "publer gate (build, server: repository logs and snapshot, 11 posts): 2026-12-18-007-first-light-sequel-announced-io-interactive: no scheduled or recent post of this story, game and topic"
   },
   "text_fit": {
-   "result": "pass",
-   "at": "2026-12-18T21:16:48Z"
+   "result": "fixed",
+   "at": "2026-12-18T21:19:16Z",
+   "what": "cover hook: hook_short «جزء جديد من 007» dropped a number or the subject; the full hook is used"
   },
   "assets": {
    "result": "fixed",
@@ -118,23 +119,23 @@
    "station": "sound"
   },
   {
-   "result": "pass",
-   "at": "2026-12-18T21:18:30Z",
-   "what": "deadline 19 Dec 12:00Z (24 h from the first report, 14 h 41 min left)",
-   "station": "date"
+   "result": "fixed",
+   "at": "2026-12-18T21:19:16Z",
+   "what": "cover hook: hook_short «جزء جديد من 007» dropped a number or the subject; the full hook is used",
+   "station": "text_fit"
   },
   {
    "result": "pass",
-   "at": "2026-12-18T21:18:30Z",
-   "what": "a session gate row of the last 2 hours stands",
-   "station": "duplicate"
+   "at": "2026-12-18T21:19:15Z",
+   "what": "deadline 19 Dec 12:00Z (24 h from the first report, 14 h 40 min left)",
+   "station": "date"
   }
  ],
  "first_report_at": "2026-12-18T12:00:00Z",
  "deadline": "2026-12-19T12:00:00Z",
  "big": false,
  "ledger_find": {
-  "at": "2026-12-18T21:16:03Z",
+  "at": "2026-12-18T21:19:17Z",
   "words": [
    "007",
    "first"

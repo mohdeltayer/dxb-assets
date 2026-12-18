@@ -157,57 +157,17 @@
  },
  "stations": {
   "text_fit": {
-   "result": "pass",
-   "at": "2026-12-18T21:16:48Z"
-  },
-  "assets": {
    "result": "fixed",
-   "at": "2026-12-18T21:16:49Z",
-   "what": "same-artwork check failed: ModuleNotFoundError: No module named 'cv2'"
-  },
-  "sound": {
-   "result": "pass",
-   "at": "2026-12-18T21:16:49Z"
+   "at": "2026-12-18T21:19:16Z",
+   "what": "cover hook: hook_short «جزء جديد من 007» dropped a number or the subject; the full hook is used"
   }
  },
  "stations_log": [
   {
    "result": "fixed",
-   "at": "2026-12-18T21:16:03Z",
+   "at": "2026-12-18T21:19:16Z",
    "what": "cover hook: hook_short «جزء جديد من 007» dropped a number or the subject; the full hook is used",
    "station": "text_fit"
-  },
-  {
-   "result": "fixed",
-   "at": "2026-12-18T21:16:49Z",
-   "what": "same-artwork check failed: ModuleNotFoundError: No module named 'cv2'",
-   "station": "assets"
-  },
-  {
-   "result": "pass",
-   "at": "2026-12-18T21:16:48Z",
-   "station": "text_fit"
-  },
-  {
-   "result": "pass",
-   "at": "2026-12-18T21:16:49Z",
-   "station": "sound"
-  }
- ],
- "max_zoom": 2.0,
- "line": {
-  "hash": "30a9a6257df757f6",
-  "done": [
-   "assets",
-   "sound",
-   "text_fit"
-  ],
-  "at": "2026-12-18T21:16:49Z"
- },
- "sound_station": [
-  {
-   "result": "pass",
-   "what": ""
   }
  ]
 }
