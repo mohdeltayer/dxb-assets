@@ -443,6 +443,21 @@ jobs:
               sleep $(( i * 5 ))
             done
           fi
+          # the failed render's result goes to main, so the line's build station reads it at once with its reason
+          # (quick only, text, render) instead of waiting 75 minutes for a jobs/done that never comes (18 Dec 2026)
+          if [ -f "$RUNNER_TEMP/qc.json" ]; then
+            git config user.name "dxb-render"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            for i in 1 2 3; do
+              git fetch -q --depth=1 --filter=blob:none origin "$GITHUB_REF_NAME" && git reset -q --hard "origin/$GITHUB_REF_NAME"
+              python templates/renderfail.py write "$JOB" "$RUNNER_TEMP/qc.json" --log "$RUNNER_TEMP/all.log" \
+                --run "$GITHUB_RUN_ID" || break
+              git add --sparse -f newsroom/render-fail/
+              git commit -q -m "Render result for $(basename "$JOB" .json): failed (read by the line)" || break
+              git push -q origin "HEAD:$GITHUB_REF_NAME" && break
+              sleep $(( i * 5 ))
+            done
+          fi
 
       - name: Clean up
         if: always()

@@ -405,6 +405,8 @@ class Line:
         rec = self.store.get(sid) if sid else None
         self.state[station].update(state=state, story=(rec or {}).get('title', sid)[:90] if sid else '',
                                    since=now_iso(self.clock()) if state == 'working' else None)
+        if state != 'waiting':
+            self.state[station].pop('why', None)
         self._write_state()
 
     def _write_state(self):
@@ -559,6 +561,7 @@ class Line:
                 if not ok:
                     not_ready.append(sid)
                     self._set(station, 'waiting', sid)
+                    self._note_wait(station, sid, why)    # said on the record and the board, never silent (18 Dec)
                     continue
             if len(self.inflight[station]) >= cap:
                 arg['wait_pass'] = True                   # Build: lane auto, so it may overflow to the runner
@@ -573,6 +576,7 @@ class Line:
                 self.inflight[station][sid] = tok
                 rec = self.store.get(sid)
                 rec.setdefault('inflight', {})[station] = {'token': tok, 'since': now_iso(self.clock())}
+                rec.pop('waiting', None)
                 self.store.put(rec)
             self.trace.append((station, sid, 'start', time.monotonic()))
             self._set(station, 'working', sid)
@@ -601,6 +605,22 @@ class Line:
             self._set(station, 'working', first)
         elif self.state[station]['state'] == 'working':
             self._set(station, 'idle')
+
+    def _note_wait(self, station, sid, why):
+        """A story a station's ready() keeps back (the build's copy edit gate) carries the reason on its record and on
+        the station's state, from the first time it is kept back (18 Dec 2026: Bethesda DLC sat six hours behind a void
+        copy edit approval and the board only said "queued server side")."""
+        with self.cv:
+            rec = self.store.get(sid)
+            if not rec:
+                return
+            w = rec.get('waiting') or {}
+            if w.get('station') != station or w.get('why') != why:
+                rec['waiting'] = {'station': station, 'why': why, 'since': now_iso(self.clock())}
+                self.store.put(rec)
+                self.log('line: %s %s kept back: %s' % (station, sid, why))
+            self.state[station]['why'] = '%s: %s' % (sid, why)
+        self._write_state()
 
     def _waited_too_long(self, station):
         """Queued stories at this external station that have waited past the clock (ops/cadence.json
@@ -843,6 +863,11 @@ class Build:
                             'updates': {'out': out}}
                 return {'result': 'pass', 'note': 'rendered %s, qc %s' % (os.path.basename(out), q.get('verdict')),
                         'updates': {'out': out}}
+        fail = _origin('newsroom/render-fail/%s.json' % base)  # a failed render's own result (18 Dec 2026)
+        if fail and _t(fail.get('at')) and _t(token) and _t(fail['at']) >= _t(token) - dt.timedelta(minutes=1):
+            if fail.get('quick_only'):
+                return {'result': 'fallback', 'note': fail.get('reason') or 'quick only', 'finish': 'quick_only'}
+            return {'result': 'fallback', 'stop': 'render', 'note': 'render failed: %s' % (fail.get('reason') or '?')}
         if _t(token) and dt.datetime.now(UTC) - _t(token) > dt.timedelta(minutes=75):
             return {'result': 'fallback', 'stop': 'render', 'note': 'no render result 75 minutes after the dispatch'}
         return None
