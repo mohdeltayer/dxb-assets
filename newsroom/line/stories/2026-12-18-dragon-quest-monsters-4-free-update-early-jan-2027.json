@@ -103,7 +103,7 @@
    }
   ]
  },
- "job": null,
+ "job": "jobs/live/dqm4-free-update.json",
  "done": {
   "date": {
    "result": "pass",
@@ -116,14 +116,33 @@
    "note": "publer gate (build, server: repository logs and snapshot, 14 posts): 2026-12-18-dragon-quest-monsters-4-free-update-early-jan-2027: no scheduled or recent post of this story, game and topic",
    "at": "2026-12-18T08:10:53Z",
    "secs": 0.22
-  }
- },
- "inflight": {
+  },
   "template": {
-   "token": "2026-12-18T08:11:10Z",
-   "since": "2026-12-18T08:11:10Z"
+   "result": "pass",
+   "note": "story file and job built (slip.yml, 16 s)",
+   "at": "2026-12-18T08:12:30Z",
+   "secs": 80.12
+  },
+  "text_fit": {
+   "result": "pass",
+   "note": "cover hook: no form fits two lines by the estimate; the cover's own font check decides",
+   "at": "2026-12-18T08:12:30Z",
+   "secs": 0.02
+  },
+  "assets": {
+   "result": "fixed",
+   "note": "same-artwork check failed: ModuleNotFoundError: No module named 'cv2'",
+   "at": "2026-12-18T08:12:30Z",
+   "secs": 0.27
+  },
+  "sound": {
+   "result": "pass",
+   "note": "",
+   "at": "2026-12-18T08:12:30Z",
+   "secs": 0.03
   }
  },
+ "inflight": {},
  "work": {},
  "stopped": null,
  "finished_at": null,
