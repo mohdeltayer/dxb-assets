@@ -2231,16 +2231,37 @@
   "state": "published"
  },
  "2026-12-18-fate-extra-record-demo-out-ps5-playstation-blog": {
+  "commission": "quick",
   "forms": {
    "quick": {
     "slot": "2026-12-18T20:50:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
+   },
+   "story": {
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-18T20:50:00+04:00",
-  "since": "2026-12-18T16:15:58Z",
+  "note": "quick live 2026-12-18T16:50:10Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-18T16:50:10Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2026-12-18T16:50:16Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-18T16:50:10Z",
+  "quick_at": "2026-12-18T16:50:10Z",
+  "since": "2026-12-18T16:50:10Z",
   "slot": "2026-12-18T20:50:00+04:00",
-  "state": "scheduled"
+  "state": "published",
+  "story_at": "2026-12-18T16:50:16Z"
  },
  "2026-12-18-heroes-might-magic-olden-era-dragons-update": {
   "commission": "quick",
