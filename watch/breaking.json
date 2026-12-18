@@ -1,10 +1,32 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-18T16:52:14Z",
- "seq": 1960,
+ "generated_at": "2026-12-18T17:00:20Z",
+ "seq": 1961,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 50240,
+   "source": "Xbox Wire",
+   "source_kind": "official",
+   "title": "3.5 Ounces of Fun: The Making of the XBOX Nano Controller",
+   "url": "https://news.xbox.com/en-us/2026/12/18/xbox-nano-controller-making-of/",
+   "published": "2026-12-18T17:00Z",
+   "first_seen": "2026-12-18T17:00:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Famly-Render-fcfbc5735e8835fe0bd5.png"
+    },
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Nano-Front-fdfdc285fe46f1dca3dc.png"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1961
+  }
+ ],
  "recent": [
   {
    "id": 50073,
@@ -671,50 +693,13 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1913
-  },
-  {
-   "id": 48648,
-   "source": "Xbox Wire",
-   "source_kind": "official",
-   "title": "Six Bethesda DLC Packs Arrive for XBOX Game Pass",
-   "url": "https://news.xbox.com/en-us/2026/12/17/bethesda-dlc-xbox-game-pass/",
-   "published": "2026-12-17T17:00Z",
-   "first_seen": "2026-12-17T17:00:15Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://store-images.s-microsoft.com/image/apps.4818.14069770394742460.24ecbf87-d7cc-4aa3-b208-d1bb12cb1681.671f16a7-fee8-49fc-b70c-69f7bdc03feb?w=400&h=600"
-    },
-    {
-     "type": "image",
-     "url": "https://store-images.s-microsoft.com/image/apps.25655.14463384356800651.4d1962a2-4e49-47f0-83d3-6601998caa6b.b1a039ee-16e4-40f4-8d45-1462cb4fb4a7?w=400&h=600"
-    },
-    {
-     "type": "image",
-     "url": "https://store-images.s-microsoft.com/image/apps.26785.69373219787994544.20c5dcb0-d2f8-41e6-9cff-2b9800d5eb13.b368f569-62cd-420e-a905-e94a38a9d77e?w=400&h=600"
-    },
-    {
-     "type": "image",
-     "url": "https://store-images.s-microsoft.com/image/apps.57782.67276384407235884.e9586290-f7dd-45a3-a551-2214441ffe55.17215b8d-a9ca-4ac6-9cd9-8842746d679c?w=400&h=600"
-    },
-    {
-     "type": "image",
-     "url": "https://store-images.s-microsoft.com/image/apps.44240.64793413389423150.8107c816-22d0-4a72-b18e-a2ad421f4277.a6f7194b-2e6e-43b4-b8bc-4340faaa93e8?w=400&h=600"
-    },
-    {
-     "type": "image",
-     "url": "https://store-images.s-microsoft.com/image/apps.47797.69855364956487790.3cc0b052-77c0-4c87-8382-ca94da389a3e.f9de0452-9b3f-4df6-838a-d663fbb976bc?w=400&h=600"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1912
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-18T16:50:04Z",
+  "last_poll_at": "2026-12-18T17:00:14Z",
   "sources_enabled": 112,
-  "sources_ok": 111,
+  "sources_ok": 110,
   "sources_failing": 0,
   "failed": []
  }
