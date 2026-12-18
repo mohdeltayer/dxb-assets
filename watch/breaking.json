@@ -1,10 +1,45 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-18T19:20:19Z",
- "seq": 1973,
+ "generated_at": "2026-12-18T19:35:18Z",
+ "seq": 1974,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 50395,
+   "source": "PlayStation Blog",
+   "source_kind": "official",
+   "title": "Official PlayStation Podcast Episode 555: GOTY and Holiday Cheer",
+   "url": "https://blog.playstation.com/2026/12/18/official-playstation-podcast-episode-555-goty-and-holiday-cheer/",
+   "published": "2026-12-18T19:32Z",
+   "first_seen": "2026-12-18T19:35:14Z",
+   "media": [
+    {
+     "type": "audio",
+     "url": "https://traffic.libsyn.com/playstation/Episode_555.mp3"
+    },
+    {
+     "type": "image",
+     "url": "https://blog.playstation.com/tachyon/2026/09/1c3481bf10fb1f00372ad48b52fcb3e181dfb759.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://blog.playstation.com/tachyon/2026/12/71c0b26470af2c34c80b5819db58d66359ccca0c.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://blog.playstation.com/tachyon/2026/10/33a0f09765588a834a618c82eab846d6613433a4.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://blog.playstation.com/tachyon/2024/11/ffbf3dfa1a09770e562560053f40c215838e3643.jpeg"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1974
+  }
+ ],
+ "recent": [
   {
    "id": 50386,
    "source": "Marvel Entertainment (YouTube)",
@@ -21,9 +56,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1973
-  }
- ],
- "recent": [
+  },
   {
    "id": 50377,
    "source": "Nintendo US",
@@ -685,50 +718,13 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1923
-  },
-  {
-   "id": 48891,
-   "source": "Xbox Wire",
-   "source_kind": "official",
-   "title": "Fell & Sell’s Console Release Brings Player-Driven Updates and More",
-   "url": "https://news.xbox.com/en-us/2026/12/17/fell-sells-console-release/",
-   "published": "2026-12-17T19:30Z",
-   "first_seen": "2026-12-17T19:30:14Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/In-line-asset1-1ec34d785fcaf25dcb2b.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/In-line-asset2-040a5842a2780b62fcdc.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/In-line-asset3-a3d7e320cbfc36697dae.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/In-line-asset4-9181c16d5f03932b07d0.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/In-line-asset5-bcdf72e9770d6e3dcedf.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/In-line-asset6-7370cb41cf8aa12622e9.jpg"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1921
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-18T19:20:14Z",
+  "last_poll_at": "2026-12-18T19:35:14Z",
   "sources_enabled": 112,
-  "sources_ok": 111,
+  "sources_ok": 112,
   "sources_failing": 0,
   "failed": []
  }
