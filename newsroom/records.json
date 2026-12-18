@@ -1871,21 +1871,27 @@
    },
    "reel": {
     "slot": "2026-12-18T16:10:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-18T16:10:00Z",
+  "note": "reel live 2026-12-18T16:12:00Z (was: scheduled)",
   "published": [
    {
     "kind": "quick",
     "published_at": "2026-12-18T06:20:15Z"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-18T16:16:13Z"
    }
   ],
   "published_at": "2026-12-18T06:20:15Z",
   "quick_at": "2026-12-18T06:20:15Z",
-  "since": "2026-12-18T16:09:19Z",
+  "reel_at": "2026-12-18T16:16:13Z",
+  "since": "2026-12-18T16:12:00Z",
   "slot": "2026-12-18T16:10:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-17-blackfrost-first-gameplay-reveal-20-minutes-hinterland": {
   "commission": "quick",
