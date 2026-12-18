@@ -2144,8 +2144,20 @@
  },
  "2026-12-18-007-first-light-sequel-announced-io-interactive": {
   "commission": "quick",
-  "since": "2026-12-18T21:09:53Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-19T01:25:00+04:00",
+    "state": "scheduled"
+   },
+   "story": {
+    "slot": "2026-12-19T01:25:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "story scheduled for 2026-12-19T01:25:00+04:00",
+  "since": "2026-12-18T21:14:07Z",
+  "slot": "2026-12-19T01:25:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-18-ace-combat-8-demo-steam-bandai-namco": {
   "commission": "reel",
@@ -2294,13 +2306,33 @@
   "forms": {
    "quick": {
     "slot": "2026-12-19T00:20:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
+   },
+   "story": {
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-19T00:20:00+04:00",
-  "since": "2026-12-18T20:09:02Z",
+  "note": "quick live 2026-12-18T20:20:04Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-18T20:20:04Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2026-12-18T20:20:11Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-18T20:20:04Z",
+  "quick_at": "2026-12-18T20:20:04Z",
+  "since": "2026-12-18T20:20:04Z",
   "slot": "2026-12-19T00:20:00+04:00",
-  "state": "scheduled"
+  "state": "quick_out",
+  "story_at": "2026-12-18T20:20:11Z"
  },
  "2026-12-18-palworld-epic-store-removed-fortnite-collab-canceled": {
   "commission": "quick",
