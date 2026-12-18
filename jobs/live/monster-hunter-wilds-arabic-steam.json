@@ -165,8 +165,8 @@
   "sound": "yes: trailer sound from the first shot, split per shot on the server",
   "picture matches the lines": "n/a: shots are picked by the server; the editor reviews the look frames at the ticket"
  },
- "opener_hook": "Monster Hunter\nWilds بالعربية",
- "hook_short": "Monster Hunter\nWilds بالعربية",
+ "opener_hook": "تدعم Wilds\nالترجمة العربية",
+ "hook_short": "تدعم Wilds\nالترجمة العربية",
  "opener": {
   "auto": true
  },
@@ -207,5 +207,8 @@
  "rerender": {
   "reason": "cover hook lost the game name word Wilds and body lines were not standalone sentences",
   "note": "hook rewritten Arabic-first, two body lines made complete sentences; full render replaces failed cover-only v3"
- }
+ },
+ "hook_names": [
+  "Wilds"
+ ]
 }
