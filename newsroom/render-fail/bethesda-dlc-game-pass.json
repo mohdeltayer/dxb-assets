@@ -1,0 +1,22 @@
+{
+ "job": "bethesda-dlc-game-pass",
+ "at": "2026-12-18T12:42:36Z",
+ "run": "50296715880",
+ "verdict": "fail",
+ "findings": [
+  {
+   "check": "render",
+   "detail": "text check: 1 problem"
+  },
+  {
+   "where": "cover hook",
+   "rule": "hook_names_subject",
+   "text": "",
+   "fix": "",
+   "detail": "cover hook: names no subject; every cover hook carries the game's or the person's name (Starfield, Starfield, Starfield); rewrite opener_hook «إضافات من بيثيسدا\nتصل إلى Game Pass»",
+   "check": "text"
+  }
+ ],
+ "quick_only": false,
+ "reason": "text check: 1 problem; cover hook: names no subject; every cover hook carries the game's or the person's name (Starfield, Starfield, Starfield); rewrite opener_hook «إضافات من بيثيسدا\nتصل إلى Game Pass»"
+}

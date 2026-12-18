@@ -198,6 +198,8 @@ def build(now=None, root=ROOT):
             d['waiting'] = len(ls.get('queue') or [])
             if ls.get('state') == 'working' and ls.get('story'):
                 d.update({'state': 'working', 'story': str(ls['story'])[:90], 'since': ls.get('since')})
+            if ls.get('state') == 'waiting' and ls.get('why'):   # kept back, with the reason (18 Dec 2026)
+                d.update({'state': 'waiting', 'story': str(ls.get('story', ''))[:90], 'kept_back': _short(ls['why'])})
             la = ls.get('last') or {}
             if la.get('at'):
                 d.update({'last_story': str(la.get('story', ''))[:90],

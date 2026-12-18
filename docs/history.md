@@ -5072,3 +5072,17 @@ goes to the front of the queue, ahead of everything else, and gets a story recor
 reel`) the moment he asks. Its quick post is handed to Production 2, or sent by Production 1 when Production 2's next
 run is more than 20 minutes away; the Reel is built next and scheduled in Buffer. A send-back on such a story is fixed
 and read again in the same run, never parked. Unchanged: the stages, the risk check, the four hard stops.
+
+## Production 2's Reel slips were not built (18 Dec 2026)
+Mohammad, 16:25 Dubai: the Bethesda DLC Game Pass slip had been queued server side for about 6 hours; one render today.
+Found: (1) Bethesda passed every line station to sound at 04:30Z, then the build station kept it back because its copy
+edit approval (P2's reader, 04:31Z) matches no committed version of the job's words (slip.yml rebuilt the job four
+times between 04:23 and 04:31Z; the approved hash is none of them). The build's ready() said wait, the line wrote
+nothing, the waiting clock never passes a copy edit, and the board said "queued server side". (2) Steam Winter Sale,
+Dragon Quest Monsters 4 and Dave the Diver did render: each render-live run failed in under a minute (two quick only at
+the assets station, one picture under 8 s of story; one cover hook too long for two lines at 84 px). A failed render
+writes no jobs/done, so the line waited 75 minutes and wrote "no render result". (3) Squadron 42's Reel went live on
+17 Dec; the age lane re-entered the story at 03:50Z the same morning and its second build waited on a void approval.
+Changed: renderfail.py and the render-live failure step; line.Build.poll reads the result; the build's kept-back
+reason is on the record, the state and the station board. Squadron 42's line record closed as published. Bethesda
+re-read by a fresh helper on its current words, then built by the line.
