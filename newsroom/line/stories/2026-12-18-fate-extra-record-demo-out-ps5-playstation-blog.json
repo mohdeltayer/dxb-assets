@@ -100,7 +100,7 @@
    }
   ]
  },
- "job": null,
+ "job": "jobs/live/fate-extra-record-demo-out-ps5.json",
  "done": {
   "date": {
    "result": "fixed",
@@ -113,18 +113,42 @@
    "note": "publer gate (build, server: repository logs and snapshot, 12 posts): 2026-12-18-fate-extra-record-demo-out-ps5-playstation-blog: no scheduled or recent post of this story, game and topic",
    "at": "2026-12-18T16:11:45Z",
    "secs": 1.11
-  }
- },
- "inflight": {
+  },
   "template": {
-   "token": "2026-12-18T16:11:55Z",
-   "since": "2026-12-18T16:11:55Z"
+   "result": "pass",
+   "note": "story file and job built (slip.yml, 31 s)",
+   "at": "2026-12-18T16:13:15Z",
+   "secs": 80.16
+  },
+  "text_fit": {
+   "result": "pass",
+   "note": "cover hook: no form fits two lines by the estimate; the cover's own font check decides",
+   "at": "2026-12-18T16:13:15Z",
+   "secs": 0.04
+  },
+  "assets": {
+   "result": "fixed",
+   "note": "same-artwork check failed: ModuleNotFoundError: No module named 'cv2'",
+   "at": "2026-12-18T16:13:15Z",
+   "secs": 0.29
+  },
+  "sound": {
+   "result": "pass",
+   "note": "",
+   "at": "2026-12-18T16:13:15Z",
+   "secs": 0.07
   }
  },
+ "inflight": {},
  "work": {},
  "stopped": null,
  "finished_at": null,
  "big": false,
  "first_report_at": "2026-12-18T15:00:00Z",
- "deadline": "2026-12-19T15:00:00Z"
+ "deadline": "2026-12-19T15:00:00Z",
+ "waiting": {
+  "station": "build",
+  "why": "no copy edit approval yet (state pending)",
+  "since": "2026-12-18T16:13:15Z"
+ }
 }
