@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-18T07:52:12Z",
- "seq": 1944,
+ "generated_at": "2026-12-18T08:52:13Z",
+ "seq": 1945,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [],
  "recent": [
@@ -906,47 +906,22 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1895
-  },
-  {
-   "id": 47949,
-   "source": "Xbox (YouTube)",
-   "source_kind": "youtube",
-   "title": "GUNGRAVE G.O.R.E: BLOOD HEAT - Release Date Trailer",
-   "url": "https://www.youtube.com/watch?v=x3hS9E0AZq4",
-   "published": "2026-12-17T07:00Z",
-   "first_seen": "2026-12-17T08:05:14Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i1.ytimg.com/vi/x3hS9E0AZq4/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=x3hS9E0AZq4"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1890
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-18T07:50:14Z",
+  "last_poll_at": "2026-12-18T08:50:14Z",
   "sources_enabled": 112,
-  "sources_ok": 84,
-  "sources_failing": 11,
+  "sources_ok": 103,
+  "sources_failing": 7,
   "failed": [
    "Activision (YouTube) (HTTP 503, 2x)",
    "Bethesda (YouTube) (HTTP 503, 3x)",
    "Bungie (YouTube) (HTTP 503, 3x)",
    "CD PROJEKT RED (YouTube) (HTTP 503, 3x)",
-   "Electronic Arts (YouTube) (HTTP 503, 5x)",
    "Free Fire (Garena) (ValueError: no items found, page changed?, 4x)",
-   "Marvel Entertainment (YouTube) (HTTP 503, 5x)",
-   "Nintendo of America (YouTube) (HTTP 503, 2x)",
-   "PlayStation (YouTube) (HTTP 503, 2x)",
-   "Riot Games (YouTube) (HTTP 503, 3x)",
-   "Xbox (YouTube) (HTTP 503, 2x)"
+   "Games Press (timeout, 2x)",
+   "Riot Games (YouTube) (HTTP 503, 3x)"
   ]
  }
 }
