@@ -66,17 +66,41 @@
   [
    "ace-combat-8-katabuchi-ace9-famitsu-ace-combat-8-wings-of-theve.mp4",
    "auto",
-   2.2,
+   2.27,
+   null
+  ],
+  [
+   "ace-combat-8-katabuchi-ace9-famitsu-ace-combat-8-wings-of-theve.mp4",
+   "auto",
+   2.27,
+   null
+  ],
+  [
+   "ace-combat-8-katabuchi-ace9-famitsu-ace-combat-8-wings-of-theve.mp4",
+   "auto",
+   2.27,
+   null
+  ],
+  [
+   "ace-combat-8-katabuchi-ace9-famitsu-ace-combat-8-wings-of-theve.mp4",
+   "auto",
+   2.6,
+   null
+  ],
+  [
+   "ace-combat-8-katabuchi-ace9-famitsu-ace-combat-8-wings-of-theve.mp4",
+   "auto",
+   2.6,
    null
   ]
  ],
  "lines": [
   [
    1,
-   2,
+   3,
    [
     [
-     "وتنتقل بيانات الحفظ من التجربة",
+     "تدعو بانداي نامكو\nاللاعبين إلى أولى خطواتهم",
      {
       "size": 54
      }
@@ -84,11 +108,23 @@
    ]
   ],
   [
-   3,
    4,
+   6,
    [
     [
-     "إلى اللعبة الكاملة،\nبحسب إعلان الشركة",
+     "في سماء Strangereal\nضمن معركة مصير FCU،\nعبر التجربة الجديدة على Steam.",
+     {
+      "size": 54
+     }
+    ]
+   ]
+  ],
+  [
+   7,
+   8,
+   [
+    [
+     "وتنتقل بيانات الحفظ\nمن التجربة إلى اللعبة الكاملة",
      {
       "size": 54
      }
@@ -99,7 +135,7 @@
  "credits": [
   [
    0,
-   4,
+   8,
    "المصدر: بانداي نامكو (Bandai Namco)",
    {
     "size": 40,
@@ -107,7 +143,7 @@
    }
   ]
  ],
- "spoken": "أطلقت بانداي نامكو تجربة للعبة ACE COMBAT 8: WINGS OF THEVE على Steam. وتنتقل بيانات الحفظ من التجربة إلى اللعبة الكاملة، بحسب إعلان الشركة.",
+ "spoken": "تدعو بانداي نامكو اللاعبين إلى أولى خطواتهم في سماء Strangereal ضمن معركة مصير FCU، عبر التجربة الجديدة على Steam. وتنتقل بيانات الحفظ من التجربة إلى اللعبة الكاملة.",
  "headline": "صدرت تجربة\nللعبة ACE COMBAT 8",
  "label": "رسمي",
  "game": "ACE COMBAT 8: WINGS OF THEVE",
@@ -167,18 +203,20 @@
  ],
  "text_fit": {
   "fitted": true,
-  "result": "pass"
+  "result": "fixed"
  },
  "stations": {
   "text_fit": {
-   "result": "pass",
-   "at": "2026-12-18T04:25:17Z"
+   "result": "fixed",
+   "at": "2026-12-18T04:27:52Z",
+   "what": "lines 1-3: re-broken at whole clauses; lines 1-3: a long clause re-broken at a phrase boundary; lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the"
   }
  },
  "stations_log": [
   {
-   "result": "pass",
-   "at": "2026-12-18T04:25:17Z",
+   "result": "fixed",
+   "at": "2026-12-18T04:27:52Z",
+   "what": "lines 1-3: re-broken at whole clauses; lines 1-3: a long clause re-broken at a phrase boundary; lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the",
    "station": "text_fit"
   }
  ]
