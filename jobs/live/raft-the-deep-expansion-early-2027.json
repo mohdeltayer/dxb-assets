@@ -1,0 +1,164 @@
+{
+ "name": "raft-the-deep-expansion-early-2027",
+ "story": "2026-12-18-raft-the-deep-expansion-early-2027-steam",
+ "footage_source": "none",
+ "kind_news": "reveal",
+ "story_class": "trailer",
+ "story_class_why": "kind none: no figure or person leads the story, so a plain announcement",
+ "skin_why": "genre survival: its kit is not built yet (skins.KITS scifi, fantasy)",
+ "built_by": "server-slip",
+ "render_lane": "server",
+ "out": "cards/2026-12/raft-the-deep-expansion-early-2027-reel-v1.mp4",
+ "split_fallback": "ladder",
+ "footage": [
+  {
+   "file": "raft-the-deep-expansion-early-2027-keyart.jpg",
+   "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/648800/capsule_616x353.jpg?t=1727184011",
+   "kind": "keyart",
+   "subject": true
+  }
+ ],
+ "shots": [
+  [
+   "raft-the-deep-expansion-early-2027-keyart.jpg",
+   null,
+   3.8,
+   0.5
+  ],
+  [
+   "raft-the-deep-expansion-early-2027-keyart.jpg",
+   null,
+   2.35,
+   0.5
+  ],
+  [
+   "raft-the-deep-expansion-early-2027-keyart.jpg",
+   null,
+   2.35,
+   0.5
+  ],
+  [
+   "raft-the-deep-expansion-early-2027-keyart.jpg",
+   null,
+   2.53,
+   0.5
+  ],
+  [
+   "raft-the-deep-expansion-early-2027-keyart.jpg",
+   null,
+   2.53,
+   0.5
+  ]
+ ],
+ "lines": [
+  [
+   1,
+   2,
+   [
+    [
+     "أعلن مطورو Raft توسعة\nجديدة باسم The Deep،",
+     {
+      "size": 54
+     }
+    ]
+   ]
+  ],
+  [
+   3,
+   4,
+   [
+    [
+     "وتصل في أوائل 2027،\nبحسب إعلان اللعبة على Steam",
+     {
+      "size": 54
+     }
+    ]
+   ]
+  ]
+ ],
+ "credits": [
+  [
+   0,
+   4,
+   "المصدر: إعلان Raft على Steam",
+   {
+    "size": 40,
+    "band": true
+   }
+  ]
+ ],
+ "spoken": "أعلن مطورو Raft توسعة جديدة باسم The Deep، وتصل في أوائل 2027، بحسب إعلان اللعبة على Steam.",
+ "headline": "لعبة Raft\nتوسعة The Deep في أوائل 2027",
+ "label": "رسمي",
+ "game": "Raft",
+ "game_short": "Raft",
+ "game_key": "raft",
+ "genre": [
+  "survival",
+  "adventure"
+ ],
+ "texts": {
+  "instagram": "رسمي: توسعة The Deep لـ Raft في أوائل 2027\n\nأعلن مطورو اللعبة التوسعة مع عرض كشف عنها، وتأخذ اللاعبين بجرس غوص إلى مياه فيها ألغاز وأطلال غارقة.\n\nالمصدر: إعلان Raft على Steam.\n\n#ألعاب #أخبار_الألعاب #Raft",
+  "x": "رسمي: أعلن مطورو لعبة Raft توسعة جديدة باسم The Deep، تصل في أوائل 2027، مع عرض كشف عنها، بحسب إعلان اللعبة على Steam.",
+  "threads": "رسمي: أعلن مطورو لعبة Raft توسعة جديدة باسم The Deep، وتصل في أوائل 2027.\n\nوتقول اللعبة إن التوسعة تأخذ اللاعبين بجرس غوص إلى مياه فيها ألغاز خطرة وأطلال غارقة. وأُرفق بالإعلان عرض كشف عن التوسعة.\n\nالمصدر: إعلان Raft على Steam\nلعبة https://store.steampowered.com/news/app/648800/view/618845604788830831"
+ },
+ "source": "إعلان Raft على Steam",
+ "date": "2026-12-18",
+ "theme": "gold",
+ "style": null,
+ "template": "trailer",
+ "skin": "house",
+ "cut": false,
+ "track": "bed",
+ "track_from_first_shot": true,
+ "angle": null,
+ "decision_log": {
+  "source": "server slip build (adv-20261117-server-news-line-editor-model Phase 1)",
+  "template": "trailer: kind none: no figure or person leads the story, so a plain announcement",
+  "skin": "house: genre survival: its kit is not built yet (skins.KITS scifi, fantasy)",
+  "footage": "raft-the-deep-expansion-early-2027-keyart.jpg from the resolver (none)",
+  "shots": "server-picked clean stretches in source order (autoshots)",
+  "music": "the trailer's own sound from the first shot (sound ladder: split, music only, franchise theme, our bed)"
+ },
+ "reel_check": {
+  "source read and first report noted": "yes: Raft, Steam announcement: Raft: The Deep - Expansion Coming Early 2027, read in full (https://store.steampowered.com/news/app/648800/view/618845604788830831); first report: Raft Steam announcement 18 Dec 2026 16:02Z (20:02 Dubai), read in full; Game*Spark (JP) reported it 21:00Z. No earlier report found",
+  "not already posted (ledger find)": "yes: ledger.py find recorded in the story file at build",
+  "angle before lines": "yes: plain news; the spoken paragraph carries hook and payoff",
+  "one spoken paragraph, lines cut from it in order": "yes: slip.beats() keeps every word in order; the text check confirms it",
+  "names match names-ar": "yes: slip.name_flags() run; flags listed on the result for the editor",
+  "release verbs and house rules": "yes: slip.problems() (Arabic first, no em dash, Western digits, hashtags only on Instagram)",
+  "footage first, official": "yes: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/648800/capsule_616x353.jpg?t=1727184011 from the resolver, decode clean",
+  "credit on every clip": "yes: one credit over every shot",
+  "sound": "yes: trailer sound from the first shot, split per shot on the server",
+  "picture matches the lines": "n/a: shots are picked by the server; the editor reviews the look frames at the ticket"
+ },
+ "opener_hook": "Raft\nتوسعة The Deep في أوائل 2027",
+ "hook_short": "توسعة جديدة لـ Raft",
+ "game_aliases": [
+  "Raft"
+ ],
+ "bed_reason": "stills only: the footage source has no decode-clean official video",
+ "stills_reason": {
+  "why": "no_footage",
+  "tried": [
+   "none"
+  ]
+ },
+ "text_fit": {
+  "fitted": true,
+  "result": "pass"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "pass",
+   "at": "2026-12-18T22:11:52Z"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "pass",
+   "at": "2026-12-18T22:11:52Z",
+   "station": "text_fit"
+  }
+ ]
+}
