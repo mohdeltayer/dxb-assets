@@ -45,5 +45,31 @@
  },
  "made_by": "p2",
  "quick_only": true,
- "quick_only_reason": "quick only: the footage source none gave nothing (SystemExit: footage: not an allowed source: 'none' (steam:<appid>, or https on store.steampowered.com, www.nintendo.com, www.ign.com, www.playstation.com, assets.ign.com, assets.nintendo.com)) and no official stills were found"
+ "quick_only_reason": "quick only: the footage source none gave nothing (SystemExit: footage: not an allowed source: 'none' (steam:<appid>, or https on store.steampowered.com, www.nintendo.com, www.ign.com, www.playstation.com, assets.ign.com, assets.nintendo.com)) and no official stills were found",
+ "stations": {
+  "date": {
+   "result": "pass",
+   "at": "2026-12-18T11:15:12Z",
+   "what": "deadline 19 Dec 10:07Z (24 h from the first report, 22 h 51 min left)"
+  },
+  "duplicate": {
+   "result": "pass",
+   "at": "2026-12-18T11:15:12Z",
+   "what": "a session gate row of the last 2 hours stands"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "pass",
+   "at": "2026-12-18T11:15:12Z",
+   "what": "deadline 19 Dec 10:07Z (24 h from the first report, 22 h 51 min left)",
+   "station": "date"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-18T11:15:12Z",
+   "what": "a session gate row of the last 2 hours stands",
+   "station": "duplicate"
+  }
+ ]
 }
