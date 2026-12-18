@@ -1,10 +1,32 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-18T02:52:13Z",
- "seq": 1937,
+ "generated_at": "2026-12-18T03:15:18Z",
+ "seq": 1938,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 49305,
+   "source": "PlayStation (YouTube)",
+   "source_kind": "youtube",
+   "title": "Vindictus: Defying Fate - Open Beta Test Trailer | PS5 Games",
+   "url": "https://www.youtube.com/watch?v=1vq8MpMoGoo",
+   "published": "2026-12-18T03:00Z",
+   "first_seen": "2026-12-18T03:15:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i2.ytimg.com/vi/1vq8MpMoGoo/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=1vq8MpMoGoo"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1938
+  }
+ ],
  "recent": [
   {
    "id": 49122,
@@ -943,9 +965,9 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-18T02:50:04Z",
+  "last_poll_at": "2026-12-18T03:15:14Z",
   "sources_enabled": 112,
-  "sources_ok": 112,
+  "sources_ok": 110,
   "sources_failing": 0,
   "failed": []
  }
