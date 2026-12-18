@@ -1,6 +1,6 @@
 {
  "story": "2026-12-17-bethesda-dlc-xbox-game-pass-xbox-wire",
- "state": "sent_back",
+ "state": "approved",
  "rounds": [
   {
    "at": "2026-12-18T04:31:10Z",
@@ -60,7 +60,23 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-18T14:44:12Z",
+   "by": "p2-reader-sonnet-a6976",
+   "hash_read": "a948b8f5d6353416d57663da8bda32fd206f0905edecc80ec803000458a91f87",
+   "claims": 4,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
- "event": "other"
+ "event": "other",
+ "approval": {
+  "id": "ce-a948b8f5d635",
+  "hash": "a948b8f5d6353416d57663da8bda32fd206f0905edecc80ec803000458a91f87",
+  "at": "2026-12-18T14:44:12Z",
+  "by": "p2-reader-sonnet-a6976",
+  "round": 6
+ }
 }
