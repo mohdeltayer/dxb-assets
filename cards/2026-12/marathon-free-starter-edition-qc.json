@@ -5,31 +5,31 @@
  "warnings": [
   {
    "stage": "assets station",
-   "detail": "1 kept key art of another game skipped; marathon-free-starter-edition-keyart.jpg is the same artwork as an earlier still: the shot takes the primary page image https://shared.fastly.steamstatic.com/store_item_assets/steam/clusters/seasonalsales/abee02b9e86b7bfe8b48db81/c4bc9c971cac6f5daf955d52ff687a3a2bb2a5e5/share_image_english.jpg?t=1797545956; 4 shot(s) of an artwork already shown left out (no "
+   "detail": "1 kept key art of another game skipped; marathon-free-starter-edition-keyart.jpg is the same artwork as an earlier still: the shot takes the primary page image https://shared.fastly.steamstatic.com/store_item_assets/steam/clusters/seasonalsales/abee02b9e86b7bfe8b48db81/c4bc9c971cac6f5daf955d52ff687a3a2bb2a5e5/share_image_english.jpg?t=1797545956"
   },
   {
    "stage": "pace",
-   "detail": "pace: nothing changes for 6.1 s at 0.0 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
+   "detail": "pace: nothing changes for 6.1 s at 0.0, 5.2 s at 21.9 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
   },
   {
    "stage": "lifeless",
-   "detail": "lifeless score 70.9 (still_share 0.827, longest still 6.1 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
+   "detail": "lifeless score 75.9 (still_share 0.893, longest still 6.1 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
   }
  ],
  "ladder": [],
- "job_to_pass_min": 20.2,
- "at": "2026-12-18T15:15:00Z",
+ "job_to_pass_min": 5.2,
+ "at": "2026-12-18T15:22:44Z",
  "findings": [],
  "notes": [
-  "length 18.2 s before the end card (target 12 to 20 s)",
-  "pace: nothing changes for 6.1 s at 0.0 (change every 4 s)",
+  "length 27.1 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "pace: nothing changes for 6.1 s at 0.0, 5.2 s at 21.9 (change every 4 s)",
   "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
-  "render_job: lifeless: {\"score\": 70.9, \"still_share\": 0.827, \"longest_still\": 6.1, \"cuts_per_10s\": 1.05, \"held_under_text\": 0.0, \"secs\": 19.1, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}",
+  "render_job: lifeless: {\"score\": 75.9, \"still_share\": 0.893, \"longest_still\": 6.1, \"cuts_per_10s\": 0.71, \"held_under_text\": 0.004, \"secs\": 28.0, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}",
   "estimate: headline: 23 characters on one line with a Latin name: about 22 fit; cut or rebreak (estimate; the server font check is final)"
  ],
  "autofixed": [],
- "job_sha": "5a37574b178da56ae2bcefafd78a9b8e37fbf921",
- "dispatches": 4,
+ "job_sha": "cac6694a6424a01ebac879a3f50cd26527646871",
+ "dispatches": 5,
  "source_summary": {
   "min_height": null,
   "max_zoom": 3.1,
@@ -50,19 +50,18 @@
  "stations": {
   "assets": {
    "result": "fixed",
-   "what": "1 kept key art of another game skipped; marathon-free-starter-edition-keyart.jpg is the same artwork as an earlier still: the shot takes the primary page image https://shared.fastly.steamstatic.com/store_item_assets/steam/clusters/seasonalsales/abee02b9e86b7bfe8b48db81/c4bc9c971cac6f5daf955d52ff687a3a2bb2a5e5/share_image_english.jpg?t=1797545956; 4 shot(s) of an artwork already shown left out (no other official picture or video); 2 line(s) went with them: the Reel is shorter"
+   "what": "1 kept key art of another game skipped; marathon-free-starter-edition-keyart.jpg is the same artwork as an earlier still: the shot takes the primary page image https://shared.fastly.steamstatic.com/store_item_assets/steam/clusters/seasonalsales/abee02b9e86b7bfe8b48db81/c4bc9c971cac6f5daf955d52ff687a3a2bb2a5e5/share_image_english.jpg?t=1797545956"
   }
  },
  "job_path": "jobs/done/marathon-free-starter-edition.json",
  "stage_minutes": {
-  "queue": 16.27,
+  "queue": 0.03,
   "setup": 0.13,
   "fetch": 0.05,
   "shots": 0.01,
-  "checks": 0.11,
-  "render": 2.63,
-  "after": 0.16,
-  "upload": 0.13,
-  "job": 2.97
+  "checks": 0.09,
+  "render": 2.86,
+  "after": 0.21,
+  "job": 3.22
  }
 }
