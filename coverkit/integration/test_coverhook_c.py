@@ -31,3 +31,10 @@ class HookC(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+def test_unglue_prefixes():
+    assert H.unglue('لـ Helldivers 2') == 'للعبة Helldivers 2'
+    assert H.unglue('Fortnite وHalo') == 'Fortnite و Halo'
+    assert H.unglue(': موعد جديد') == 'موعد جديد'
+    assert H.unglue('بـSwitch 2') == 'ب Switch 2'

@@ -129,7 +129,19 @@ def normalise(text):
     """Our marks out, a leading chip word with a colon out (the chip carries it), «Arabic (Latin)» to the Arabic."""
     t = text.replace('\u200e', '').replace('\u200f', '').replace('\r', '')
     t = '\n'.join(LABEL.sub('', ln).strip() for ln in t.split('\n'))
-    return '\n'.join(BRACKET.sub('', ln).strip() for ln in t.split('\n') if ln.strip())
+    t = '\n'.join(unglue(BRACKET.sub('', ln).strip()) for ln in t.split('\n') if ln.strip())
+    return '\n'.join(ln for ln in t.split('\n') if ln)
+
+
+def unglue(line):
+    """House rule: no Arabic prefix glued to a Latin name on screen. «لـ Helldivers 2» (its «لـ» drew as a stray J at a
+    line end, replay 6) becomes «للعبة Helldivers 2»; «بـ»/«وـ» lose the tatweel; «وHalo» becomes «و Halo»; a stray
+    leading colon or dash goes."""
+    import re
+    s = re.sub(r'(^|\s)لـ\s*(?=[A-Za-z0-9])', r'\1للعبة ', line)
+    s = re.sub(r'(^|\s)([وبف])ـ\s*(?=[A-Za-z0-9])', r'\1\2 ', s)
+    s = re.sub(r'(^|\s)([وبفل])(?=[A-Za-z0-9])', r'\1\2 ', s)
+    return re.sub(r'^[\s:：\-–]+', '', s).strip()
 
 
 def _names(job):

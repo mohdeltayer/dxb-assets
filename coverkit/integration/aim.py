@@ -525,6 +525,8 @@ def aim(sources, out, work=None, budget_ocr=10):
     raise ValueError(json.dumps({'why': 'no clean placement', 'tried': tried}, ensure_ascii=False)[:900])
 
 
+SLATE = ('wishlist', 'pre-order', 'preorder', 'available now', 'coming soon', 'out now', 'play now', 'buy now',
+         'early access', 'free to play', 'rated', 'demo')
 GROUND = (20, 19, 50)          # the house indigo (#141332), the quick-post strip's ground
 
 
@@ -556,6 +558,11 @@ def logo_cover(logo, out):
     base = Image.composite(Image.new('RGB', (W, H), (54, 66, 160)), base, glow)
     base.paste(lg, (cx - lg.width // 2, cy - lg.height // 2), lg)
     base.save(out)
+    if 'header' in str(logo):                   # header art carries store slates («WISHLIST NOW»): never on a cover
+        said = ' '.join(w[0] for w in words(out, conf=60)).lower()
+        bad = [w for w in SLATE if w in said]
+        if bad:
+            raise ValueError('header art carries ' + ', '.join(bad))
     return {'layout': 'scene', 'source': 'logo cover', 'src': str(logo)[:300], 'scale': round(k, 3),
             'confidence': 0.0, 'fallback': 'logo cover'}
 

@@ -89,12 +89,23 @@ def steam_name_ok(app, game, j=None):
     return EG.name_match(name, game, al) or EG.base_of(name, game, al)
 
 
-def logo_url(app):
+def logo_urls(app):
+    """Every logo address the store lists for the app (hashed paths first), then the old fixed ones."""
     import framepick as FP
+    out = []
     try:
-        return (FP.steam_assets(app).get('logo') or [None])[0]
+        out = list(FP.steam_assets(app).get('logo') or [])
     except Exception:   # noqa: BLE001
-        return None
+        pass
+    for u in (f'https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/{app}/logo_2x.png',
+              f'https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/{app}/logo.png'):
+        if u not in out:
+            out.append(u)
+    try:                                         # a new app with no logo file: its official header art, shown whole
+        out += [u for u in (FP.steam_assets(app).get('header') or []) if u not in out]
+    except Exception:   # noqa: BLE001
+        pass
+    return out
 
 
 def aim_sources(game, keep, j, frames_dir):
@@ -215,10 +226,15 @@ def build(outdir, limit=300):
                 try:
                     dec = aim.aim(srcs, outdir / f'{base}.png', outdir / '.aim')
                 except ValueError as e:          # no face and no clean key art or screenshot: the logo cover (fallback)
-                    lu = logo_url(app) if app else None
-                    if not lu:
-                        raise ValueError(f'no clean placement and no logo: {e}'[:300])
-                    dec = aim.logo_cover(lu, outdir / f'{base}.png')
+                    dec, why = None, []
+                    for lu in (logo_urls(app) if app else []):
+                        try:                     # a 404 at one address is the next address, never the end
+                            dec = aim.logo_cover(lu, outdir / f'{base}.png')
+                            break
+                        except Exception as le:   # noqa: BLE001
+                            why.append(type(le).__name__)
+                    if dec is None:
+                        raise ValueError(f'no clean placement and no logo ({",".join(why) or "no app"}): {e}'[:300])
                 used.add(str(dec['src']))
                 layout = dec['layout']
                 rest = [x for x in srcs if x[0] != dec['src'] and not str(x[0]).startswith(str(dec['src'])[:200])]
