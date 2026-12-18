@@ -1,10 +1,33 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-18T15:05:18Z",
- "seq": 1957,
+ "generated_at": "2026-12-18T15:20:15Z",
+ "seq": 1958,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 50073,
+   "source": "PlayStation (YouTube)",
+   "source_kind": "youtube",
+   "title": "Fate/Extra Record - Demo Announcement Trailer | PS5 & PS4 Games",
+   "url": "https://www.youtube.com/watch?v=cXjWs5MMA5w",
+   "published": "2026-12-18T15:00Z",
+   "first_seen": "2026-12-18T15:20:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i4.ytimg.com/vi/cXjWs5MMA5w/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=cXjWs5MMA5w"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1958
+  }
+ ],
+ "recent": [
   {
    "id": 50072,
    "source": "PlayStation Blog",
@@ -41,9 +64,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1957
-  }
- ],
- "recent": [
+  },
   {
    "id": 50071,
    "source": "Xbox Wire",
@@ -822,32 +843,11 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1905
-  },
-  {
-   "id": 48509,
-   "source": "Marvel Entertainment (YouTube)",
-   "source_kind": "youtube",
-   "title": "Snowy NYC with Spidey | 10 Hour LoFi | Your Friendly Neighborhood Spider-Man",
-   "url": "https://www.youtube.com/watch?v=H6MxKOsw0qo",
-   "published": "2026-12-17T15:00Z",
-   "first_seen": "2026-12-17T15:20:14Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i1.ytimg.com/vi/H6MxKOsw0qo/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=H6MxKOsw0qo"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1904
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-18T15:05:14Z",
+  "last_poll_at": "2026-12-18T15:20:14Z",
   "sources_enabled": 112,
   "sources_ok": 111,
   "sources_failing": 0,
