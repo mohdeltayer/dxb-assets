@@ -137,10 +137,13 @@
  "inflight": {},
  "work": {},
  "stopped": null,
- "finished_at": "2026-12-18T13:06:00Z",
+ "finished_at": null,
  "first_report_at": "2026-12-17T01:00:00Z",
  "deadline": "2026-12-18T01:00:00Z",
  "big": false,
- "outcome": "published",
- "note": "closed by P1 2026-12-18T13:06:00Z: quick live 2026-12-17T11:30:24Z (was: scheduled) (records.json); still queued at build in the line"
+ "waiting": {
+  "station": "build",
+  "why": "the approval is void: a word changed after it was given (read again)",
+  "since": "2026-12-18T12:37:03Z"
+ }
 }

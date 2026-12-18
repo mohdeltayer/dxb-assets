@@ -148,10 +148,13 @@
  "inflight": {},
  "work": {},
  "stopped": null,
- "finished_at": "2026-12-18T13:06:00Z",
+ "finished_at": null,
  "first_report_at": "2026-12-17T00:00:00Z",
  "deadline": "2026-12-18T00:00:00Z",
  "big": false,
- "outcome": "published",
- "note": "closed by P1 2026-12-18T13:06:00Z: reel live 2026-12-17T11:45:51Z (was: scheduled) (records.json); still queued at build in the line"
+ "waiting": {
+  "station": "build",
+  "why": "no copy edit approval yet (state pending)",
+  "since": "2026-12-18T12:37:03Z"
+ }
 }
