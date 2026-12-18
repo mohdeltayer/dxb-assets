@@ -99,7 +99,7 @@
    }
   ]
  },
- "job": null,
+ "job": "jobs/live/steam-winter-sale-2026.json",
  "done": {
   "date": {
    "result": "pass",
@@ -112,14 +112,33 @@
    "note": "publer gate (build, server: repository logs and snapshot, 15 posts): 2026-12-18-steam-winter-sale-2026-starts-jan-4: no scheduled or recent post of this story, game and topic",
    "at": "2026-12-18T06:12:12Z",
    "secs": 0.53
-  }
- },
- "inflight": {
+  },
   "template": {
-   "token": "2026-12-18T06:12:28Z",
-   "since": "2026-12-18T06:12:28Z"
+   "result": "pass",
+   "note": "story file and job built (slip.yml, 16 s)",
+   "at": "2026-12-18T06:13:29Z",
+   "secs": 61.3
+  },
+  "text_fit": {
+   "result": "pass",
+   "note": "",
+   "at": "2026-12-18T06:13:30Z",
+   "secs": 0.03
+  },
+  "assets": {
+   "result": "fixed",
+   "note": "same-artwork check failed: ModuleNotFoundError: No module named 'cv2'",
+   "at": "2026-12-18T06:13:30Z",
+   "secs": 0.58
+  },
+  "sound": {
+   "result": "pass",
+   "note": "",
+   "at": "2026-12-18T06:13:30Z",
+   "secs": 0.06
   }
  },
+ "inflight": {},
  "work": {},
  "stopped": null,
  "finished_at": null,
