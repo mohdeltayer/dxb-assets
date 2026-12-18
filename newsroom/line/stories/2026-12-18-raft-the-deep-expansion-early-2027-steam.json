@@ -115,38 +115,38 @@
   "template": {
    "result": "pass",
    "note": "story file and job built (slip.yml, 20 s)",
-   "at": "2026-12-18T22:12:42Z",
-   "secs": 80.33
+   "at": "2026-12-18T22:14:54Z",
+   "secs": 212.9
   },
   "text_fit": {
    "result": "pass",
    "note": "",
-   "at": "2026-12-18T22:12:42Z",
-   "secs": 0.05
+   "at": "2026-12-18T22:14:55Z",
+   "secs": 0.61
   },
   "assets": {
    "result": "fixed",
    "note": "same-artwork check failed: ModuleNotFoundError: No module named 'cv2'",
-   "at": "2026-12-18T22:12:42Z",
-   "secs": 0.54
+   "at": "2026-12-18T22:14:55Z",
+   "secs": 0.89
   },
   "sound": {
    "result": "pass",
    "note": "",
-   "at": "2026-12-18T22:12:42Z",
-   "secs": 0.05
+   "at": "2026-12-18T22:14:55Z",
+   "secs": 0.01
   }
  },
- "inflight": {
-  "build": {
-   "token": "2026-12-18T22:14:07Z",
-   "since": "2026-12-18T22:14:07Z"
-  }
- },
+ "inflight": {},
  "work": {},
  "stopped": null,
  "finished_at": null,
  "big": false,
  "first_report_at": "2026-12-18T16:02:00Z",
- "deadline": "2026-12-19T16:02:00Z"
+ "deadline": "2026-12-19T16:02:00Z",
+ "waiting": {
+  "station": "build",
+  "why": "no copy edit approval yet (state pending)",
+  "since": "2026-12-18T22:14:55Z"
+ }
 }
