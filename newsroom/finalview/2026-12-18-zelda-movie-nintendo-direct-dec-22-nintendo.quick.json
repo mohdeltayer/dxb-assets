@@ -1,0 +1,73 @@
+{
+ "story": "2026-12-18-zelda-movie-nintendo-direct-dec-22-nintendo.quick",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-18T14:10:01Z",
+   "by": "sonnet-helper-2",
+   "file": "cards/quick/2026-12/2026-12-18-zelda-movie-nintendo-direct-dec-22-nintendo.jpg",
+   "sha": "664266390b0da21076993fc3d303ed21d83aef9758c6986d3ee7abce3a040020",
+   "cap_hash": "aa03cc598583a13dc1b26eee6d16218d9313f64f3d4a184ea1cb579688d30005",
+   "believes": [
+    "Nintendo has announced a Direct presentation for The Legend of Zelda on 22 December 2026, with footage from the film"
+   ],
+   "faults": [
+    {
+     "kind": "cover",
+     "severity": "minor",
+     "where": "frame 0s",
+     "text": "Classic Zelda game logo with Japanese subtitle",
+     "why": "This is Nintendo's own Direct key art, the same as on the official page, so it is the right subject. It is not a movie-specific logo.",
+     "owner": "picture"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "frame 0s",
+     "text": "Zelda logo, 'Direct' and 2026.12.22 only; no Arabic headline, chip or time on the frame",
+     "why": "The on-screen text gives only the date; the time and the film come from the captions. The date matches the source, so this is minor."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-18T14:14:25Z",
+   "by": "sonnet-helper-3",
+   "file": "cards/quick/2026-12/2026-12-18-zelda-movie-nintendo-direct-dec-22-nintendo.jpg",
+   "sha": "664266390b0da21076993fc3d303ed21d83aef9758c6986d3ee7abce3a040020",
+   "cap_hash": "aa03cc598583a13dc1b26eee6d16218d9313f64f3d4a184ea1cb579688d30005",
+   "believes": [
+    "Nintendo officially announced a Direct dedicated to The Legend of Zelda movie on 22 December 2026",
+    "The Direct will include footage from the film"
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "label",
+     "severity": "minor",
+     "where": "frame 0s",
+     "text": "No chip/label (e.g. «رسمي») and no headline text is visible on the frame; only the logo, 'Direct', the date 2026.12.22 and the source footer",
+     "why": "The captions say «رسمي», which the source supports (Nintendo's own page and account), but the Reel itself shows no label. It does not mislead."
+    },
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 0s",
+     "text": "The logo is the Legend of Zelda series logo with 'Direct 2026.12.22', not obviously a film logo",
+     "why": "It matches Nintendo's own Direct page for the film, so the right subject is shown. It is a still image only, with no motion or extra footage."
+    }
+   ],
+   "result": "approved"
+  }
+ ],
+ "approval": {
+  "id": "fv-664266390b-aa03cc",
+  "sha": "664266390b0da21076993fc3d303ed21d83aef9758c6986d3ee7abce3a040020",
+  "cap_hash": "aa03cc598583a13dc1b26eee6d16218d9313f64f3d4a184ea1cb579688d30005",
+  "file": "cards/quick/2026-12/2026-12-18-zelda-movie-nintendo-direct-dec-22-nintendo.jpg",
+  "at": "2026-12-18T14:14:25Z",
+  "by": "sonnet-helper-3"
+ }
+}
