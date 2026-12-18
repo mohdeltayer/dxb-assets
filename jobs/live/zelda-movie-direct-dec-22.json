@@ -28,21 +28,15 @@
  ],
  "lines": [
   [
-   1,
-   5,
+   0,
+   0,
    [
     [
      "سيُبث العرض\nيوم الثلاثاء 22 ديسمبر،",
      {
       "size": 54
      }
-    ]
-   ]
-  ],
-  [
-   5.5,
-   9.5,
-   [
+    ],
     [
      "في السادسة مساءً بتوقيت دبي،\nبحسب نينتيندو",
      {
@@ -183,5 +177,9 @@
    "what": ""
   }
  ],
- "one_card_reel": "Mohammad 18 Dec 16:47Z card prod-20261218-zelda-one-card-reel: allow a one-card Reel (official card, date, Dubai time); one 10 s shot so the same-artwork rule does not cut it"
+ "one_card_reel": "Mohammad 18 Dec 16:47Z card prod-20261218-zelda-one-card-reel: allow a one-card Reel (official card, date, Dubai time); one 10 s shot so the same-artwork rule does not cut it",
+ "rerender": {
+  "reason": "job fault",
+  "note": "line groups used seconds instead of shot indexes; reel.place raised IndexError at 17:15Z; words unchanged, now [0,0,[...]]"
+ }
 }
