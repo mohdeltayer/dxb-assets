@@ -1844,6 +1844,18 @@
   "slot": "2026-12-17T12:45:00Z",
   "state": "published"
  },
+ "2026-12-17-bethesda-dlc-xbox-game-pass-xbox-wire": {
+  "forms": {
+   "quick": {
+    "slot": "2026-12-18T05:40:00Z",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-18T05:40:00Z",
+  "since": "2026-12-18T05:11:12Z",
+  "slot": "2026-12-18T05:40:00Z",
+  "state": "scheduled"
+ },
  "2026-12-17-blackfrost-first-gameplay-reveal-20-minutes-hinterland": {
   "commission": "quick",
   "forms": {
@@ -2098,13 +2110,26 @@
   "forms": {
    "quick": {
     "slot": "2026-12-18T04:50:00Z",
+    "state": "published",
+    "via": "buffer"
+   },
+   "reel": {
+    "slot": "2026-12-18T05:30:00Z",
     "state": "scheduled"
    }
   },
-  "note": "quick scheduled for 2026-12-18T04:50:00Z",
-  "since": "2026-12-18T04:33:29Z",
-  "slot": "2026-12-18T04:50:00Z",
-  "state": "scheduled"
+  "note": "quick live 2026-12-18T04:50:00Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-18T05:11:12Z"
+   }
+  ],
+  "published_at": "2026-12-18T05:11:12Z",
+  "quick_at": "2026-12-18T05:11:12Z",
+  "since": "2026-12-18T04:50:00Z",
+  "slot": "2026-12-18T05:30:00Z",
+  "state": "quick_out"
  },
  "2026-12-31-diablo-turns-30": {
   "note": "evergreen bank piece dated 31 Dec, qc pass, not yet used (was: built). Ready for 31 Dec only; official Diablo IV stills, qc pass",
