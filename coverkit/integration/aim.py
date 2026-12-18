@@ -145,7 +145,7 @@ def placements_face(im, faces):
     return out
 
 
-def trailer_frames(app, folder, movies=2, every=4.0, n=12):
+def trailer_frames(app, folder, movies=2, every=4.0, n=12, game=None):
     """Frames of the game's own Steam trailers (official), every few seconds from 4 s in, 1920 wide: wide shots give the
     small faces the kit's boxes want. HLS read by ffmpeg (no YouTube, no sign-in)."""
     import subprocess
@@ -159,11 +159,58 @@ def trailer_frames(app, folder, movies=2, every=4.0, n=12):
     except Exception:   # noqa: BLE001
         return []
     out = []
-    for m in mv[:movies]:
+    for m in pick_movies(mv, movies, game=game):
         src = m.get('hls_h264') or (m.get('mp4') or {}).get('max')
         if src:
             out += video_frames(src, folder, f"t{m.get('id')}", every=every, n=n)
     return out
+
+
+# Wrong game on the cover (replay 3, 17 Dec: Street Fighter 6 opened on its Tifa guest trailer, Tekken 8 on a collab
+# trailer's city): a cover is never cut from a trailer about a guest, an outfit, a collab or a season pass. Steam lists
+# movies newest first, so the base game's own launch or announce trailer sits near the end.
+MOVIE_BAD = ('outfit', 'costume', 'skin', 'collab', 'crossover', ' x ', '_x_', 'dlc', 'pack', 'season', 'year',
+             'character', 'guest', 'bundle', 'pass', 'ost', 'soundtrack', 'accolade', 'review', 'interview', 'dev ')
+GENERIC = {'official', 'launch', 'new', 'first', 'extended', 'full', 'story', 'reveal', 'announce', 'release', 'the',
+           'world', 'premiere', 'final', 'campaign', 'multiplayer', 'mode', 'online', 'early', 'beta', 'pc', 'ps5', 'switch'}
+MOVIE_GOOD = ('launch', 'announce', 'reveal', 'release', 'official trailer', 'story trailer', 'overview')
+
+
+def game_tokens(game):
+    """How a trailer file names its game: the name squashed («streetfighter6») and its initials with digits («sf6»)."""
+    import re
+    ws = re.findall(r'[a-z0-9]+', str(game or '').lower())
+    full = ''.join(ws)
+    ini = ''.join(w if w.isdigit() else w[0] for w in ws)
+    return {t for t in (full, ini) if len(t) >= 3}
+
+
+def pick_movies(mv, movies=2, base_game=True, game=None):
+    """The base game's own trailers for a cover: never a guest, outfit, collab or season trailer; a trailer that names
+    the game first (launch or announce before others), then the oldest the list holds."""
+    import re
+    toks = game_tokens(game) if game else set()
+
+    def named(m):
+        return bool(toks) and any(t in re.sub(r'[^a-z0-9]', '', str(m.get('name', '')).lower()) for t in toks)
+
+    def bad(name):
+        n = ' ' + str(name or '').lower().replace('_', ' ') + ' '
+        if any(b in n for b in MOVIE_BAD):
+            return True
+        # a character's own trailer: one name word right before "gameplay trailer" once the game's name is taken out
+        # («SF6_TIFA_Gameplaytrailer», «SF6_Ed_GamePlay_Trailer»); generic words before it are not a name
+        rawc = ' ' + re.sub(r'[^a-z0-9]+', ' ', str(name or '').lower()) + ' '
+        for t in toks:
+            rawc = rawc.replace(' ' + t + ' ', ' ')
+        m = re.search(r'(?:^|\s)([a-z]{2,})\s+game\s?play\s?trailer', rawc)
+        return base_game and bool(m) and m.group(1) not in GENERIC
+    keep = [m for m in mv if not bad(m.get('name'))]
+    isgood = lambda m: any(g in str(m.get('name', '')).lower().replace('_', ' ') for g in MOVIE_GOOD)
+    if toks and sum(map(named, keep)) >= movies:     # enough trailers that name the game: only those
+        keep = [m for m in keep if named(m)]
+    order = sorted(range(len(keep)), key=lambda i: (not named(keep[i]) if toks else False, not isgood(keep[i]), -i))
+    return [keep[i] for i in order][:movies]
 
 
 def video_frames(src, folder, tag, every=4.0, n=12, start=8):
@@ -316,6 +363,7 @@ EDGE_PAD = 6            # px: a face or subject box within this of the canvas ed
 SUBJECT_MODE = 'off'      # 'off' (replay 3 settings, the best: 55 of 132), 'rank' (replay 5: 46 of 124), 'require' (replay 4: 26 of 54)
 SUBJECT_REQUIRED = False  # replay 4 (17 Dec): requiring a detected subject kept 26 good covers of 54, replay 3 had 55 of
                           # 132; the detector ranks scenes instead (a whole subject first) and still refuses a cut figure
+SCENE_FROM_FRAMES = False   # viewer pass by source (17 Dec): Steam screenshots 22/32, hero 30/71, trailer frames 26/80, job frames 5/38
 MURK_EDGE = 12.0        # detail (mean edge energy) of the plate below the headline, at 216x384, under this is murky (15 in replay 2 lost good covers):
                         # calibrated on the 17 Dec replay's independent viewing (catches 23 of 37 dark, 11 of 28
                         # no-subject rejects, loses 1 of 54 accepted covers); mean brightness alone caught none
@@ -433,6 +481,8 @@ def aim(sources, out, work=None, budget_ocr=10):
         return r
     scened = []
     for src, note, im, faces in loaded[:16]:
+        if not SCENE_FROM_FRAMES and 'trailer frame' in note:
+            continue                            # a scene cover comes from key art or a screenshot, never a trailer frame
         best, ranked = None, []
         for layout, s, x0, y0 in placements_scene(im):
             ok, conf, inside = kit_scene_score(render(im, s, x0, y0, fast='quarter'), check_faces=False)
@@ -473,6 +523,41 @@ def aim(sources, out, work=None, budget_ocr=10):
     if r:
         return r
     raise ValueError(json.dumps({'why': 'no clean placement', 'tried': tried}, ensure_ascii=False)[:900])
+
+
+GROUND = (20, 19, 50)          # the house indigo (#141332), the quick-post strip's ground
+
+
+def logo_cover(logo, out):
+    """The last rung for a story with no face cover and no clean key art or screenshot: the game's official logo on the
+    house ground, inside the scene layout's detail box, a soft glow behind it. Recorded as a fallback, never a pass."""
+    from PIL import Image, ImageDraw, ImageFilter
+    if isinstance(logo, Image.Image):
+        lg = logo.convert('RGBA')
+    elif str(logo).startswith('http'):
+        import urllib.request
+        req = urllib.request.Request(logo, headers={'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) dxb-coverkit-shadow'})
+        lg = Image.open(io.BytesIO(urllib.request.urlopen(req, timeout=25).read())).convert('RGBA')
+    else:
+        lg = Image.open(logo).convert('RGBA')
+    bb = lg.getbbox()
+    if bb:
+        lg = lg.crop(bb)
+    if lg.width < 120:
+        raise ValueError(f'logo too small ({lg.width}x{lg.height})')
+    bx, by, bw, bh = SCENE['detailContain']
+    k = min(bw / lg.width, bh / lg.height, 2.15)
+    lg = lg.resize((max(1, int(lg.width * k)), max(1, int(lg.height * k))), Image.LANCZOS)
+    base = Image.new('RGB', (W, H), GROUND)
+    glow = Image.new('L', (W, H), 0)
+    cx, cy = bx + bw // 2, by + bh // 2
+    ImageDraw.Draw(glow).ellipse([cx - 420, cy - 300, cx + 420, cy + 300], fill=90)
+    glow = glow.filter(ImageFilter.GaussianBlur(120))
+    base = Image.composite(Image.new('RGB', (W, H), (54, 66, 160)), base, glow)
+    base.paste(lg, (cx - lg.width // 2, cy - lg.height // 2), lg)
+    base.save(out)
+    return {'layout': 'scene', 'source': 'logo cover', 'src': str(logo)[:300], 'scale': round(k, 3),
+            'confidence': 0.0, 'fallback': 'logo cover'}
 
 
 if __name__ == '__main__':

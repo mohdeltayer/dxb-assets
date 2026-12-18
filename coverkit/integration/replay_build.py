@@ -76,6 +76,27 @@ def art_urls(game, keep, j=None):
     return out
 
 
+def steam_name_ok(app, game, j=None):
+    """The wrong-game check on a picture's source: the Steam app's store name must be the job's game or one of its
+    aliases (templates/exactgame.name_match), or its base game for a DLC or edition story. Unreadable: kept."""
+    import exactgame as EG
+    try:
+        u = f'https://store.steampowered.com/api/appdetails?appids={int(app)}&filters=basic'
+        name = ((json.loads(fetch(u, 15))[str(int(app))].get('data') or {}).get('name')) or ''
+    except Exception:   # noqa: BLE001
+        return True
+    al = list((j or {}).get('game_aliases') or []) + [x for x in [(j or {}).get('game_short')] if x]
+    return EG.name_match(name, game, al) or EG.base_of(name, game, al)
+
+
+def logo_url(app):
+    import framepick as FP
+    try:
+        return (FP.steam_assets(app).get('logo') or [None])[0]
+    except Exception:   # noqa: BLE001
+        return None
+
+
 def aim_sources(game, keep, j, frames_dir):
     """Logo-free first: Steam hero, the job's official stills and kept art, trailer frames, screenshots, portrait last."""
     import opener
@@ -84,6 +105,8 @@ def aim_sources(game, keep, j, frames_dir):
         app = opener.steam_app(game)
     except Exception:   # noqa: BLE001
         pass
+    if app and not steam_name_ok(app, game, j):
+        app = None                               # wrong game: the store's own name is not this game
     a = opener.steam_art(app) if app else {}
     srcs = [(a['hero'], 'steam hero')] if a.get('hero') else []
     srcs += [(u, 'official still') for u, _ in art_urls(game, keep, j) if 'steamstatic' not in u]
@@ -102,7 +125,7 @@ def aim_sources(game, keep, j, frames_dir):
         srcs += [(f, 'job trailer frame') for f in aim.video_frames(u, Path(frames_dir) / 'job', f'{Path(str(u)).stem[:40]}-{k}', n=8)]
     if app:
         srcs += [(u, 'steam screenshot') for u in aim.steam_shots(app, 10)]   # screenshots pass the viewer most (22 of 32)
-        srcs += [(f, 'steam trailer frame') for f in aim.trailer_frames(app, Path(frames_dir) / str(app), movies=2, n=16)]
+        srcs += [(f, 'steam trailer frame') for f in aim.trailer_frames(app, Path(frames_dir) / str(app), movies=2, n=16, game=game)]
     if a.get('portrait'):
         srcs.append((a['portrait'], 'steam portrait'))
     return srcs, app
@@ -189,7 +212,13 @@ def build(outdir, limit=300):
                 srcs = [x for x in srcs if str(x[0]) not in used] or srcs[:0]
                 if not srcs:
                     raise ValueError('every source already covered another story')
-                dec = aim.aim(srcs, outdir / f'{base}.png', outdir / '.aim')
+                try:
+                    dec = aim.aim(srcs, outdir / f'{base}.png', outdir / '.aim')
+                except ValueError as e:          # no face and no clean key art or screenshot: the logo cover (fallback)
+                    lu = logo_url(app) if app else None
+                    if not lu:
+                        raise ValueError(f'no clean placement and no logo: {e}'[:300])
+                    dec = aim.logo_cover(lu, outdir / f'{base}.png')
                 used.add(str(dec['src']))
                 layout = dec['layout']
                 rest = [x for x in srcs if x[0] != dec['src'] and not str(x[0]).startswith(str(dec['src'])[:200])]
@@ -198,7 +227,8 @@ def build(outdir, limit=300):
                     corr.append({'plate': f'{base}--alt.png'})
                 except Exception:   # noqa: BLE001
                     pass
-                meta = {'plate_source': dec['source'], 'plate_scale': dec['scale'], 'plate_conf': dec['confidence']}
+                meta = {'plate_source': dec['source'], 'plate_scale': dec['scale'], 'plate_conf': dec['confidence'],
+                        **({'fallback': dec['fallback']} if dec.get('fallback') else {})}
                 urls = [(dec['src'], 0.5)]
                 n = faces(outdir / f'{base}.png', net)
             else:
