@@ -227,12 +227,18 @@ def build(outdir, limit=300):
                     dec = aim.aim(srcs, outdir / f'{base}.png', outdir / '.aim')
                 except ValueError as e:          # no face and no clean key art or screenshot: the logo cover (fallback)
                     dec, why = None, []
+                    other_title = False
                     for lu in (logo_urls(app) if app else []):
+                        if other_title and 'header' in lu:   # the app's logo names another title: its header art
+                            why.append('header skipped (logo names another title)')   # carries the same name
+                            continue
                         try:                     # a 404 at one address is the next address, never the end
-                            dec = aim.logo_cover(lu, outdir / f'{base}.png')
+                            dec = aim.logo_cover(lu, outdir / f'{base}.png', game,
+                                                  list(j.get('game_aliases') or []) + [x for x in [j.get('game_short')] if x])
                             break
                         except Exception as le:   # noqa: BLE001
                             why.append(type(le).__name__)
+                            other_title = other_title or 'another title' in str(le)
                     if dec is None:
                         raise ValueError(f'no clean placement and no logo ({",".join(why) or "no app"}): {e}'[:300])
                 used.add(str(dec['src']))

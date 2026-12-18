@@ -530,9 +530,74 @@ SLATE = ('wishlist', 'pre-order', 'preorder', 'available now', 'coming soon', 'o
 GROUND = (20, 19, 50)          # the house indigo (#141332), the quick-post strip's ground
 
 
-def logo_cover(logo, out):
+def _tokens(s):
+    import re
+    return {w for w in re.findall(r'[a-z0-9]+', (s or '').lower()) if len(w) >= 3}
+
+
+def logo_text(lg):
+    """The words a logo file says: the logo alone on black and on white, twice its size, tesseract (sparse text), words
+    of four letters or more at confidence 40, kept only when one of them reads at 65. Read on the plate the glow and ground defeat it (Wild Wild Eden)."""
+    import subprocess
+    import tempfile
+    from PIL import Image
+    out, best = set(), 0.0
+    sizes = [lg]                                    # tesseract on stylised type is fragile: the file as it is and
+    for wd in (400, 600):                           # two fixed widths, both grounds, words pooled (WWE read at one
+        sizes.append(lg.resize((wd, max(1, int(lg.height * wd / max(1, lg.width)))), Image.LANCZOS))   # size only)
+    for pic, bg in [(p, c) for p in sizes for c in ((0, 0, 0), (255, 255, 255))]:
+        b = Image.new('RGB', pic.size, bg)
+        b.paste(pic, (0, 0), pic)
+        g = b.convert('L').resize((pic.width * 2, pic.height * 2))
+        with tempfile.NamedTemporaryFile(suffix='.png') as tf:
+            g.save(tf.name)
+            r = subprocess.run(['tesseract', tf.name, '-', '--psm', '11', 'tsv'], capture_output=True, text=True)
+        for ln in r.stdout.splitlines()[1:]:
+            f = ln.split('\t')
+            if len(f) == 12 and f[11].strip() and float(f[10]) >= 40:
+                w = ''.join(ch for ch in f[11] if ch.isalpha()).lower()
+                if len(w) >= 4 and any(v in w for v in 'aeiouy'):
+                    out.add(w)
+                    best = max(best, float(f[10]))
+    return out if best >= 65 else set()            # one clear word at least, else the logo is not read
+
+
+def logo_names_other(read, game, aliases=()):
+    """The words read on a logo name another title (replay 7: Wild Wild Eden's Steam logo reads «Project Survival»).
+    Only clear reads count: two or more words, none of them in the game's name or aliases. A stylised logo tesseract
+    cannot read passes."""
+    if not game:
+        return ''
+    read = {w.lower() for w in read if len(w) >= 4}
+    if len(read) < 2:
+        return ''
+    mine = _tokens(game)
+    for a in aliases or ():
+        mine |= _tokens(a)
+    if any(r in mine or any(r in m or m in r for m in mine if len(m) >= 4) for r in read):
+        return ''
+    return ' '.join(sorted(read))[:80]
+
+
+def flat_placeholder(lg):
+    """A store placeholder, not a logo (replay 7, one EA logo address): an opaque rectangle (no transparent ground,
+    which every real logo file has) in one flat mid grey. A flat white or black logo on a transparent ground passes."""
+    from PIL import ImageStat
+    a = lg.getchannel('A')
+    if not a.getbbox():
+        return True
+    opaque = sum(1 for v in a.getdata() if v > 245) / float(lg.width * lg.height)
+    if opaque < 0.97:
+        return False
+    st = ImageStat.Stat(lg.convert('RGB'))
+    mean = st.mean
+    return max(st.stddev) < 8 and max(mean) - min(mean) < 12 and 50 < sum(mean) / 3 < 210
+
+
+def logo_cover(logo, out, game=None, aliases=()):
     """The last rung for a story with no face cover and no clean key art or screenshot: the game's official logo on the
-    house ground, inside the scene layout's detail box, a soft glow behind it. Recorded as a fallback, never a pass."""
+    house ground, inside the scene layout's detail box, a soft glow behind it. Recorded as a fallback, never a pass.
+    Refused: a flat grey placeholder, or a logo whose clear words name another title."""
     from PIL import Image, ImageDraw, ImageFilter
     if isinstance(logo, Image.Image):
         lg = logo.convert('RGBA')
@@ -547,6 +612,11 @@ def logo_cover(logo, out):
         lg = lg.crop(bb)
     if lg.width < 120:
         raise ValueError(f'logo too small ({lg.width}x{lg.height})')
+    if flat_placeholder(lg):
+        raise ValueError('logo is a flat placeholder')
+    other = logo_names_other(logo_text(lg), game, aliases) if game else ''   # read at full size, before the fit
+    if other:
+        raise ValueError('logo reads another title: ' + other)
     bx, by, bw, bh = SCENE['detailContain']
     k = min(bw / lg.width, bh / lg.height, 2.15)
     lg = lg.resize((max(1, int(lg.width * k)), max(1, int(lg.height * k))), Image.LANCZOS)
