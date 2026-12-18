@@ -1,10 +1,48 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-18T12:52:15Z",
- "seq": 1949,
+ "generated_at": "2026-12-18T13:05:08Z",
+ "seq": 1950,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 49937,
+   "source": "PlayStation Blog",
+   "source_kind": "official",
+   "title": "PS Blog Game of the Year 2026: The Winners",
+   "url": "https://blog.playstation.com/2026/12/18/ps-blog-game-of-the-year-2026-the-winners/",
+   "published": "2026-12-18T13:01Z",
+   "first_seen": "2026-12-18T13:05:04Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://blog.playstation.com/tachyon/2026/12/f6ff0d87efac0c1b9fc54b684f0fe915525a00e7.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://blog.playstation.com/tachyon/2026/12/95854956659e96e3fb0649cfc414a512b29bc9e3.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://blog.playstation.com/tachyon/2026/12/015b0226e5f79d9dce87c95f26e12a61d6e839be.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://blog.playstation.com/tachyon/2026/12/01d8ea82cc0571d10d793d9883a7d063ad37b1ce.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://blog.playstation.com/tachyon/2026/12/9f9bde68db0c7b57c324662f82e42cf046ee410c.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://blog.playstation.com/tachyon/2026/12/58ad258a4998595f124beb46f34b8c7bb7196e49.jpg"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1950
+  }
+ ],
  "recent": [
   {
    "id": 49412,
@@ -811,48 +849,11 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1899
-  },
-  {
-   "id": 48293,
-   "source": "PlayStation Blog",
-   "source_kind": "official",
-   "title": "An inside look at how PS5 is tested for quality and reliability",
-   "url": "https://blog.playstation.com/2026/12/17/an-inside-look-at-how-ps5-is-tested-for-quality-and-reliability/",
-   "published": "2026-12-17T13:00Z",
-   "first_seen": "2026-12-17T13:05:04Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://live.staticflickr.com/65535/55703360320_b8540c10d0_k.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://live.staticflickr.com/65535/55703071813_0cf99ecce5_k.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://live.staticflickr.com/65535/55701970137_1f4a583e8c_c.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://live.staticflickr.com/65535/55703071808_0d7c54c68c_k.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://live.staticflickr.com/65535/55703147399_94fd93b2c7_b.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://live.staticflickr.com/65535/55703147249_176df4b65e_k.jpg"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1897
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-18T12:50:14Z",
+  "last_poll_at": "2026-12-18T13:05:04Z",
   "sources_enabled": 112,
   "sources_ok": 112,
   "sources_failing": 0,
