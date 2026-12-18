@@ -63,9 +63,17 @@
    "what": "publer gate (build, server: repository logs and snapshot, 11 posts): 2026-12-18-007-first-light-sequel-announced-io-interactive: no scheduled or recent post of this story, game and topic"
   },
   "text_fit": {
+   "result": "pass",
+   "at": "2026-12-18T21:16:48Z"
+  },
+  "assets": {
    "result": "fixed",
-   "at": "2026-12-18T21:16:03Z",
-   "what": "cover hook: hook_short «جزء جديد من 007» dropped a number or the subject; the full hook is used"
+   "at": "2026-12-18T21:16:49Z",
+   "what": "same-artwork check failed: ModuleNotFoundError: No module named 'cv2'"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-18T21:16:49Z"
   }
  },
  "stations_log": [
@@ -92,6 +100,22 @@
    "at": "2026-12-18T21:16:02Z",
    "what": "deadline 19 Dec 12:00Z (24 h from the first report, 14 h 43 min left)",
    "station": "date"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-18T21:16:48Z",
+   "station": "text_fit"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-18T21:16:49Z",
+   "what": "same-artwork check failed: ModuleNotFoundError: No module named 'cv2'",
+   "station": "assets"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-18T21:16:49Z",
+   "station": "sound"
   }
  ],
  "first_report_at": "2026-12-18T12:00:00Z",

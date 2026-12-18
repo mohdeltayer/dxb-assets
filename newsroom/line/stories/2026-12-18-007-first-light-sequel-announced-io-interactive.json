@@ -103,7 +103,7 @@
    }
   ]
  },
- "job": null,
+ "job": "jobs/live/007-first-light-sequel-announced.json",
  "done": {
   "date": {
    "result": "pass",
@@ -116,18 +116,42 @@
    "note": "publer gate (build, server: repository logs and snapshot, 11 posts): 2026-12-18-007-first-light-sequel-announced-io-interactive: no scheduled or recent post of this story, game and topic",
    "at": "2026-12-18T21:15:11Z",
    "secs": 0.45
-  }
- },
- "inflight": {
+  },
   "template": {
-   "token": "2026-12-18T21:15:26Z",
-   "since": "2026-12-18T21:15:26Z"
+   "result": "pass",
+   "note": "story file and job built (slip.yml, 16 s)",
+   "at": "2026-12-18T21:16:48Z",
+   "secs": 81.99
+  },
+  "text_fit": {
+   "result": "pass",
+   "note": "",
+   "at": "2026-12-18T21:16:48Z",
+   "secs": 0.01
+  },
+  "assets": {
+   "result": "fixed",
+   "note": "same-artwork check failed: ModuleNotFoundError: No module named 'cv2'",
+   "at": "2026-12-18T21:16:49Z",
+   "secs": 1.17
+  },
+  "sound": {
+   "result": "pass",
+   "note": "",
+   "at": "2026-12-18T21:16:49Z",
+   "secs": 0.01
   }
  },
+ "inflight": {},
  "work": {},
  "stopped": null,
  "finished_at": null,
  "big": false,
  "first_report_at": "2026-12-18T12:00:00Z",
- "deadline": "2026-12-19T12:00:00Z"
+ "deadline": "2026-12-19T12:00:00Z",
+ "waiting": {
+  "station": "build",
+  "why": "the approval is void: a word changed after it was given (read again)",
+  "since": "2026-12-18T21:16:49Z"
+ }
 }

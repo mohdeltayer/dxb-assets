@@ -52,17 +52,15 @@
   "last": {}
  },
  "template": {
-  "state": "working",
-  "story": "لعبة 007 First Light\nجزء جديد قيد التطوير",
-  "since": "2026-12-18T21:16:27Z",
-  "queue": [
-   "2026-12-18-007-first-light-sequel-announced-io-interactive"
-  ],
+  "state": "idle",
+  "story": "",
+  "since": null,
+  "queue": [],
   "last": {
-   "story": "تحديث مجاني\nلـ Dragon Quest Monsters 4\nفي يناير",
-   "result": "fallback",
-   "note": "moved to quick: fewer than two official stills for a stills Reel (moved to stills: 6.0 h left of the 24 from the first report 2026-12-18T03:00:00Z, no render started) (a quick post exists already)",
-   "at": "2026-12-18T21:09:05Z"
+   "story": "لعبة 007 First Light\nجزء جديد قيد التطوير",
+   "result": "pass",
+   "note": "story file and job built (slip.yml, 16 s)",
+   "at": "2026-12-18T21:16:48Z"
   }
  },
  "brief": {
@@ -77,14 +75,24 @@
   "story": "",
   "since": null,
   "queue": [],
-  "last": {}
+  "last": {
+   "story": "لعبة 007 First Light\nجزء جديد قيد التطوير",
+   "result": "fixed",
+   "note": "same-artwork check failed: ModuleNotFoundError: No module named 'cv2'",
+   "at": "2026-12-18T21:16:49Z"
+  }
  },
  "text_fit": {
   "state": "idle",
   "story": "",
   "since": null,
   "queue": [],
-  "last": {}
+  "last": {
+   "story": "لعبة 007 First Light\nجزء جديد قيد التطوير",
+   "result": "pass",
+   "note": "",
+   "at": "2026-12-18T21:16:48Z"
+  }
  },
  "picture": {
   "state": "idle",
@@ -98,14 +106,22 @@
   "story": "",
   "since": null,
   "queue": [],
-  "last": {}
+  "last": {
+   "story": "لعبة 007 First Light\nجزء جديد قيد التطوير",
+   "result": "pass",
+   "note": "",
+   "at": "2026-12-18T21:16:49Z"
+  }
  },
  "build": {
   "state": "waiting",
   "story": "عدّلت كابكوم توازن اللعب\nفي Street Fighter 6",
   "since": null,
   "queue": [
-   "2026-12-17-falcom-kai-no-kiseki-2-2027-sky-3rd-zero-remakes"
+   "2026-12-17-sunsoft-retro-game-selection-3-march-25-2027",
+   "2026-12-17-blackfrost-first-gameplay-reveal-20-minutes-hinterland",
+   "2026-12-18-fate-extra-record-demo-out-ps5-playstation-blog",
+   "2026-12-18-007-first-light-sequel-announced-io-interactive"
   ],
   "last": {},
   "why": "2026-12-17-street-fighter-6-balance-patch-dec-17-capcom: the approval is void: a word changed after it was given (read again)"
@@ -120,7 +136,7 @@
  "schedule": {
   "state": "working",
   "story": "استوديو nWay يغلق أبوابه\nبعد Power Rangers",
-  "since": "2026-12-18T21:16:44Z",
+  "since": "2026-12-18T21:17:25Z",
   "queue": [
    "2026-12-14-nway-studio-shutting-down-power-rangers-ign",
    "2026-12-15-until-dawn-2-30fps-all-ps5-no-graphics-modes-playstation",
