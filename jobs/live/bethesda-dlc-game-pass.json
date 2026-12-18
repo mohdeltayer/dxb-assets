@@ -38,24 +38,6 @@
    "trailer_id": "1716740"
   },
   {
-   "file": "prey-prey-accolades-fr.mp4",
-   "steam": 480490,
-   "trailer": "Prey Accolades FR",
-   "start": 0,
-   "seconds": 90,
-   "trailer_id": "480490",
-   "game": "Prey"
-  },
-  {
-   "file": "the-evil-within-the-world-within.mp4",
-   "steam": 268050,
-   "trailer": "The World Within",
-   "start": 0,
-   "seconds": 90,
-   "trailer_id": "268050",
-   "game": "The Evil Within"
-  },
-  {
    "file": "bethesda-dlc-game-pass-newart-0.jpg",
    "note": "official still of the new content, from https://news.xbox.com/en-us/2026/12/17/bethesda-dlc-xbox-game-pass/",
    "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2024/08/Starfield-Shattered-Space-Hero-9e0b7ed5175e67a52190.jpg"
@@ -121,7 +103,7 @@
   [
    "starfield-50-percent-steam-uae-free-lanes-update.mp4",
    70.63,
-   2.67,
+   2.95,
    [
     [
      0.0,
@@ -132,7 +114,7 @@
   [
    "starfield-50-percent-steam-uae-free-lanes-update.mp4",
    87.41,
-   1.0,
+   1.3,
    [
     [
      0.0,
@@ -469,5 +451,23 @@
   "secs": 1.0
  },
  "stylised": false,
- "showcase_fallback": false
+ "showcase_fallback": false,
+ "blocked_add": [
+  [
+   "the-evil-within-the-world-within.mp4",
+   0,
+   90,
+   "blood on a face (final viewing)"
+  ],
+  [
+   "prey-prey-accolades-fr.mp4",
+   0,
+   90,
+   "burnt-in French review quotes, garbled text (final viewing)"
+  ]
+ ],
+ "rerender": {
+  "reason": "final viewing found blood (The Evil Within) and garbled burnt-in French quotes (Prey FR) in the body",
+  "note": "both trailers removed; body from Starfield footage, credit line already says base game footage"
+ }
 }
