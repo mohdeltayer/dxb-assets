@@ -1,0 +1,22 @@
+{
+ "name": "zelda-movie-direct-dec-22",
+ "old_rung": "picture",
+ "new_rung": "picture",
+ "kept": false,
+ "record": {
+  "cover_source": "key art",
+  "cover_rung": "today's cover (fallback)",
+  "cover_rule4": "not met: art: story image (official): the hook would sit on a face everywhere; key art (press kit): the hook would sit on a face everywhere | frames: needs 5.58x to fill (over 2.15x); no character (an object, a hand or scenery); source text: THE LEGEND LEGEND [text]; text cut by the edge",
+  "cover_fallback": "today"
+ },
+ "stations": {
+  "picture": {
+   "result": "fallback",
+   "what": "cover only: old picture, new picture; today's cover (fallback) ; "
+  },
+  "final": {
+   "result": "pass",
+   "what": "decode clean; 22.62 s (was 22.60 s, old cover 1.00 s)"
+  }
+ }
+}
