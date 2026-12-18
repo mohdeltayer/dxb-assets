@@ -49,9 +49,9 @@
    "what": "cover hook: no form fits two lines by the estimate; the cover's own font check decides"
   },
   "date": {
-   "result": "pass",
-   "at": "2026-12-18T08:11:33Z",
-   "what": "deadline 19 Dec 03:00Z (24 h from the first report, 18 h 48 min left)"
+   "result": "fallback",
+   "at": "2026-12-18T21:01:22Z",
+   "what": "moved to stills: 6.0 h left of the 24 from the first report 2026-12-18T03:00:00Z, no render started"
   },
   "assets": {
    "result": "fixed",
@@ -61,6 +61,11 @@
   "sound": {
    "result": "pass",
    "at": "2026-12-18T08:20:20Z"
+  },
+  "duplicate": {
+   "result": "pass",
+   "at": "2026-12-18T21:01:22Z",
+   "what": "publer gate (build, server: repository logs and snapshot, 11 posts): 2026-12-18-dragon-quest-monsters-4-free-update-early-jan-2027: no scheduled or recent post of this story, game and topic"
   }
  },
  "stations_log": [
@@ -109,6 +114,18 @@
    "result": "pass",
    "at": "2026-12-18T08:20:20Z",
    "station": "sound"
+  },
+  {
+   "result": "fallback",
+   "at": "2026-12-18T21:01:22Z",
+   "what": "moved to stills: 6.0 h left of the 24 from the first report 2026-12-18T03:00:00Z, no render started",
+   "station": "date"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-18T21:01:22Z",
+   "what": "publer gate (build, server: repository logs and snapshot, 11 posts): 2026-12-18-dragon-quest-monsters-4-free-update-early-jan-2027: no scheduled or recent post of this story, game and topic",
+   "station": "duplicate"
   }
  ],
  "first_report_at": "2026-12-18T03:00:00Z",
