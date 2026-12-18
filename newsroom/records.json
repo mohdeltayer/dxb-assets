@@ -2316,7 +2316,7 @@
     "via": "buffer"
    }
   },
-  "note": "quick live 2026-12-18T06:45:00Z; Reel owed (was: overdue)",
+  "note": "held: Reel not buildable: assets station found one distinct official picture and 3.8 s of story (under 8 s); the one-card exception was Mohammad's word for Zelda only; needs his word or P1, or a second official picture (was: quick_out)",
   "published": [
    {
     "kind": "quick",
@@ -2326,9 +2326,10 @@
   ],
   "published_at": "2026-12-18T06:45:00Z",
   "quick_at": "2026-12-18T06:45:00Z",
-  "since": "2026-12-18T06:45:00Z",
+  "reason": "Reel not buildable: assets station found one distinct official picture and 3.8 s of story (under 8 s); the one-card exception was Mohammad's word for Zelda only; needs his word or P1, or a second official picture",
+  "since": "2026-12-18T18:32:19Z",
   "slot": "2026-12-18T10:45:00+04:00",
-  "state": "quick_out"
+  "state": "held"
  },
  "2026-12-18-toxic-crusaders-steam-april-1-2027-demo": {
   "commission": "quick",
@@ -2369,12 +2370,17 @@
     "state": "published",
     "via": "buffer"
    },
+   "reel": {
+    "slot": "2026-12-18T18:55:00Z",
+    "state": "published",
+    "via": "buffer"
+   },
    "story": {
     "state": "published",
     "via": "buffer"
    }
   },
-  "note": "quick live 2026-12-18T14:35:00Z; Reel owed (was: scheduled)",
+  "note": "reel live 2026-12-18T18:55:00Z (was: scheduled)",
   "published": [
    {
     "kind": "quick",
@@ -2384,13 +2390,19 @@
     "kind": "story",
     "published_at": "2026-12-18T17:31:02Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-18T18:55:00Z",
+    "via": "buffer"
    }
   ],
   "published_at": "2026-12-18T15:10:07Z",
   "quick_at": "2026-12-18T15:10:07Z",
-  "since": "2026-12-18T14:35:00Z",
-  "slot": "2026-12-18T18:35:00+04:00",
-  "state": "quick_out",
+  "reel_at": "2026-12-18T18:55:00Z",
+  "since": "2026-12-18T18:55:00Z",
+  "slot": "2026-12-18T18:55:00Z",
+  "state": "published",
   "story_at": "2026-12-18T17:31:02Z"
  },
  "2026-12-31-diablo-turns-30": {
