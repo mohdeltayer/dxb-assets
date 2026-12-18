@@ -1,0 +1,48 @@
+{
+ "story": "2026-12-18-ace-combat-8-demo-steam-bandai-namco",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-18T04:26:35Z",
+   "by": "p2-reader-sonnet",
+   "hash_read": "245ba614883c3e5c9298f7c4756c937a65b9ed74eeefe53cd52eac05465cdb76",
+   "claims": 5,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-18T04:26:35Z",
+   "by": "p2-reader-sonnet",
+   "hash_read": "ba824d0fdef6b735bc14f0251e6f600211d05ea94a87ac7b489f0af89e639151",
+   "claims": 5,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "repeat",
+     "field": "spoken",
+     "text": "أطلقت بانداي نامكو تجربة للعبة ACE COMBAT 8: WINGS OF THEVE على Steam.",
+     "why": "the first line repeats the headline (تجربة عبة ACE COMBAT): it gives the next fact (who said it, what changes, what is not confirmed)"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-18T04:30:42Z",
+   "by": "p2-reader-sonnet-2",
+   "hash_read": "53f924fbac964323b7242c0dec443d07aaee5c39e3bdf88c888cd9be2e33ec61",
+   "claims": 5,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-53f924fbac96",
+  "hash": "53f924fbac964323b7242c0dec443d07aaee5c39e3bdf88c888cd9be2e33ec61",
+  "at": "2026-12-18T04:30:42Z",
+  "by": "p2-reader-sonnet-2",
+  "round": 3
+ }
+}
