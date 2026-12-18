@@ -84,3 +84,10 @@ if __name__ == '__main__':
         if n.startswith('test_'):
             f()
             print('ok', n)
+
+
+def test_no_lone_word_row_when_a_smaller_size_fits():
+    import textfit as TF
+    t = 'تضم توسعة Starfield: Shattered Space'          # 18 Dec 2026: re-broken as «تضم» alone over the Latin run
+    assert TF.wrap(t, 54) is None                        # the caller steps down
+    assert TF.wrap(t, 44) == [t]

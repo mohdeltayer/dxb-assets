@@ -82,6 +82,9 @@ BRACKET = re.compile(r'\s*\(([A-Za-z0-9][^()]*)\)')
 # ---------------------------------------------------------------------------------------------------------------
 # the switch and the record
 # ---------------------------------------------------------------------------------------------------------------
+MIN_LONE = 44                               # the smallest size tried before a lone-word row is allowed
+
+
 def enabled(cadence=None):
     return ST.enabled(STATION, cadence)
 
@@ -172,10 +175,11 @@ def row_fits(text, size):
     return len(text) <= LC.chars_at(size) + SLACK     # linecut._ok_line's estimate, so the station is no stricter
 
 
-def wrap(text, size, rows=ROWS):
+def wrap(text, size, rows=ROWS, lone=None):
     """The text as at most `rows` visual lines at `size`, broken only between units, every visual line after the first
     opening on an Arabic word, a break after a comma preferred and a break after a particle avoided. None when no
-    such wrap exists."""
+    such wrap exists. A row of one word alone (18 Dec 2026: «تضم» over «توسعة Starfield: Shattered Space», which the
+    copy edit refuses) is used only when no size down to MIN_LONE sets the text without one."""
     t = ' '.join(_toks(text))
     if not t:
         return None
@@ -192,24 +196,38 @@ def wrap(text, size, rows=ROWS):
                   40 if _bare(last) in LC.NO_BREAK_AFTER or _bare(last) in OPENERS else 0)
         return c
 
+    allow_lone = bool(lone)
+
     def ok(parts):
-        return all(row_fits(p, size) for p in parts) and all(AR.match(p.lstrip('«"“(')[:1] or 'a') for p in parts[1:])
+        return (all(row_fits(p, size) for p in parts) and
+                all(AR.match(p.lstrip('«"“(')[:1] or 'a') for p in parts[1:]) and
+                (allow_lone or all(len(p.split()) > 1 for p in parts)))
     n = len(us)
-    for i in range(1, n):
-        p2 = [' '.join(us[:i]), ' '.join(us[i:])]
-        if ok(p2):
-            c = cost(p2)
-            if score is None or c < score:
-                best, score = p2, c
-    if best or rows < 3:
-        return best
-    for i in range(1, n):
-        for j in range(i + 1, n):
-            p3 = [' '.join(us[:i]), ' '.join(us[i:j]), ' '.join(us[j:])]
-            if ok(p3):
-                c = cost(p3)
+
+    def search():
+        nonlocal best, score
+        for i in range(1, n):
+            p2 = [' '.join(us[:i]), ' '.join(us[i:])]
+            if ok(p2):
+                c = cost(p2)
                 if score is None or c < score:
-                    best, score = p3, c
+                    best, score = p2, c
+        if best or rows < 3:
+            return
+        for i in range(1, n):
+            for j in range(i + 1, n):
+                p3 = [' '.join(us[:i]), ' '.join(us[i:j]), ' '.join(us[j:])]
+                if ok(p3):
+                    c = cost(p3)
+                    if score is None or c < score:
+                        best, score = p3, c
+    search()
+    if best is None and not allow_lone:
+        smaller = [s for s in getattr(LC, 'SIZES', (44,)) if MIN_LONE <= s < size]
+        if any(wrap(t, s, rows, lone=False) for s in smaller):
+            return None                       # a smaller size sets it without a lone word: the caller steps down
+        allow_lone = True
+        search()
     return best
 
 
