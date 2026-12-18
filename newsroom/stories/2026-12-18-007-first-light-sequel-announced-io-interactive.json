@@ -50,5 +50,31 @@
   "headline": "جزء جديد من ‎007 First Light‎ قيد التطوير",
   "support": "أعلنته IO Interactive وAmazon MGM Studios"
  },
- "date": "2026-12-18"
+ "date": "2026-12-18",
+ "stations": {
+  "date": {
+   "result": "pass",
+   "at": "2026-12-18T21:15:10Z",
+   "what": "deadline 19 Dec 12:00Z (24 h from the first report, 14 h 44 min left)"
+  },
+  "duplicate": {
+   "result": "pass",
+   "at": "2026-12-18T21:15:11Z",
+   "what": "publer gate (build, server: repository logs and snapshot, 11 posts): 2026-12-18-007-first-light-sequel-announced-io-interactive: no scheduled or recent post of this story, game and topic"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "pass",
+   "at": "2026-12-18T21:15:10Z",
+   "what": "deadline 19 Dec 12:00Z (24 h from the first report, 14 h 44 min left)",
+   "station": "date"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-18T21:15:11Z",
+   "what": "publer gate (build, server: repository logs and snapshot, 11 posts): 2026-12-18-007-first-light-sequel-announced-io-interactive: no scheduled or recent post of this story, game and topic",
+   "station": "duplicate"
+  }
+ ]
 }
