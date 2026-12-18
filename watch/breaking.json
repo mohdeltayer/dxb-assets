@@ -1,10 +1,49 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-18T15:00:15Z",
- "seq": 1956,
+ "generated_at": "2026-12-18T15:05:18Z",
+ "seq": 1957,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 50072,
+   "source": "PlayStation Blog",
+   "source_kind": "official",
+   "title": "Fate/Extra Record demo launches on PS5 today",
+   "url": "https://blog.playstation.com/2026/12/18/fate-extra-record-demo-launches-on-ps5-today/",
+   "published": "2026-12-18T15:01Z",
+   "first_seen": "2026-12-18T15:05:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://blog.playstation.com/content/themes/playstation-2018/images/placeholder.svg"
+    },
+    {
+     "type": "image",
+     "url": "https://blog.playstation.com/tachyon/2026/12/1a40c16b0dab3b1ffdc4200b0a67c478da39a9cc.png"
+    },
+    {
+     "type": "image",
+     "url": "https://blog.playstation.com/tachyon/2026/12/272b4967269e041cabf20e507648092ddb894b57.png"
+    },
+    {
+     "type": "image",
+     "url": "https://blog.playstation.com/tachyon/2026/12/986bef827cbd2d7ebfeeadf2499f14f683c1f9de.png"
+    },
+    {
+     "type": "image",
+     "url": "https://blog.playstation.com/tachyon/2026/12/6491d87213cf12ccbef11f234c45838f72e905ad.png"
+    },
+    {
+     "type": "image",
+     "url": "https://live.staticflickr.com/65535/55710769717_7d94b7bb4b_k.jpg"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1957
+  }
+ ],
+ "recent": [
   {
    "id": 50071,
    "source": "Xbox Wire",
@@ -41,9 +80,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1956
-  }
- ],
- "recent": [
+  },
   {
    "id": 50036,
    "source": "Nintendo of America (YouTube)",
@@ -810,7 +847,7 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-18T15:00:14Z",
+  "last_poll_at": "2026-12-18T15:05:14Z",
   "sources_enabled": 112,
   "sources_ok": 111,
   "sources_failing": 0,
