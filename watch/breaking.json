@@ -1,10 +1,33 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-18T14:05:18Z",
- "seq": 1953,
+ "generated_at": "2026-12-18T14:20:22Z",
+ "seq": 1954,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 50036,
+   "source": "Nintendo of America (YouTube)",
+   "source_kind": "youtube",
+   "title": "The Legend of Zelda (Movie) Direct 12.22.2026",
+   "url": "https://www.youtube.com/watch?v=vCSXGgZgC1g",
+   "published": "2026-12-16T18:09Z",
+   "first_seen": "2026-12-18T14:20:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i3.ytimg.com/vi/vCSXGgZgC1g/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=vCSXGgZgC1g"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1954
+  }
+ ],
+ "recent": [
   {
    "id": 50002,
    "source": "PlayStation Blog",
@@ -41,9 +64,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1953
-  }
- ],
- "recent": [
+  },
   {
    "id": 49947,
    "source": "PlayStation (YouTube)",
@@ -844,51 +865,13 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1901
-  },
-  {
-   "id": 48393,
-   "source": "Marvel Entertainment (YouTube)",
-   "source_kind": "youtube",
-   "title": "Locked in.",
-   "url": "https://www.youtube.com/shorts/guSBi4FH2tU",
-   "published": "2026-12-17T14:00Z",
-   "first_seen": "2026-12-17T14:10:14Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i4.ytimg.com/vi/guSBi4FH2tU/hqdefault.jpg"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1900
-  },
-  {
-   "id": 48392,
-   "source": "PlayStation (YouTube)",
-   "source_kind": "youtube",
-   "title": "Disgaea 7: Vows of the Virtueless - New Story Content Trailer | PS5 & PS4 Games",
-   "url": "https://www.youtube.com/watch?v=iTLW-nCYeFI",
-   "published": "2026-12-17T14:00Z",
-   "first_seen": "2026-12-17T14:10:14Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i2.ytimg.com/vi/iTLW-nCYeFI/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=iTLW-nCYeFI"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1900
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-18T14:05:14Z",
+  "last_poll_at": "2026-12-18T14:20:14Z",
   "sources_enabled": 112,
-  "sources_ok": 112,
+  "sources_ok": 111,
   "sources_failing": 0,
   "failed": []
  }
