@@ -8,7 +8,7 @@
  "skin_why": "genre adventure: its kit is not built yet (skins.KITS scifi, fantasy)",
  "built_by": "server-slip",
  "render_lane": "server",
- "out": "cards/2026-12/zelda-movie-direct-dec-22-reel-v1.mp4",
+ "out": "cards/2026-12/zelda-movie-direct-dec-22-reel-v2.mp4",
  "split_fallback": "ladder",
  "footage": [
   {
@@ -102,8 +102,8 @@
   "sound": "yes: trailer sound from the first shot, split per shot on the server",
   "picture matches the lines": "n/a: shots are picked by the server; the editor reviews the look frames at the ticket"
  },
- "opener_hook": "Direct خاص\nبفيلم Zelda",
- "hook_short": "Direct فيلم Zelda",
+ "opener_hook": "عرض Direct خاص\nبفيلم Zelda",
+ "hook_short": "عرض Direct بفيلم Zelda",
  "game_aliases": [
   "The Legend of Zelda",
   "Legend of Zelda",
@@ -181,5 +181,11 @@
  "rerender": {
   "reason": "job fault",
   "note": "line groups used seconds instead of shot indexes; reel.place raised IndexError at 17:15Z; words unchanged, now [0,0,[...]]"
+ },
+ "reel_x": "رسمي: عرض Direct الخاص بفيلم The Legend of Zelda يوم الثلاثاء 22 ديسمبر، في السادسة مساءً بتوقيت دبي، وفيه لقطات من الفيلم، بحسب نينتيندو (Nintendo).",
+ "reel_threads": "رسمي: ستبث نينتيندو (Nintendo) يوم الثلاثاء 22 ديسمبر، في السادسة مساءً بتوقيت دبي، عرض Direct خاصًا بفيلم The Legend of Zelda.\n\nوتقول إن العرض سيتضمن لقطات من الفيلم.\n\nالمصدر: نينتيندو (Nintendo)",
+ "cover_rebuilt": {
+  "from": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/main/cards/2026-12/zelda-movie-direct-dec-22-reel-v1.mp4",
+  "out": "cards/2026-12/zelda-movie-direct-dec-22-reel-v2.mp4"
  }
 }
