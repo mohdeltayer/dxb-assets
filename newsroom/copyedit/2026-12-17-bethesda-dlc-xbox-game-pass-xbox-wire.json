@@ -1,6 +1,6 @@
 {
  "story": "2026-12-17-bethesda-dlc-xbox-game-pass-xbox-wire",
- "state": "approved",
+ "state": "held",
  "rounds": [
   {
    "at": "2026-12-18T04:31:10Z",
@@ -78,14 +78,27 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-18T15:47:24Z",
+   "by": "helper-sonnet-beth-ce",
+   "hash_read": "c8b4616f161f78127cca11d84be1f655cb900d7e3d6b8774bd01dc4982d5ddc4",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "repeat",
+     "field": "line2",
+     "text": "تضم",
+     "why": "a row with a single word"
+    }
+   ],
+   "result": "held"
   }
  ],
  "event": "other",
- "approval": {
-  "id": "ce-a948b8f5d635",
-  "hash": "a948b8f5d6353416d57663da8bda32fd206f0905edecc80ec803000458a91f87",
-  "at": "2026-12-18T15:32:04Z",
-  "by": "p2-reader-a097067",
-  "round": 7
+ "held": {
+  "at": "2026-12-18T15:47:24Z",
+  "reason": "repeat: تضم (a row with a single word)"
  }
 }
