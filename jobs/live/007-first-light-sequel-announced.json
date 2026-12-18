@@ -1,0 +1,173 @@
+{
+ "name": "007-first-light-sequel-announced",
+ "story": "2026-12-18-007-first-light-sequel-announced-io-interactive",
+ "footage_source": "none",
+ "kind_news": "reveal",
+ "story_class": "trailer",
+ "story_class_why": "kind none: no figure or person leads the story, so a plain announcement",
+ "skin_why": "genre action: its kit is not built yet (skins.KITS scifi, fantasy)",
+ "built_by": "server-slip",
+ "render_lane": "server",
+ "out": "cards/2026-12/007-first-light-sequel-announced-reel-v1.mp4",
+ "split_fallback": "ladder",
+ "footage": [
+  {
+   "file": "007-first-light-sequel-announced-keyart.jpg",
+   "url": "https://cms.ioi.dk/media/42go2mm4/sequel_announcementlogo_1500.jpg?width=1200&quality=78&hmac=8a75020e361f511d127f7c5528412f674ac8361b84e32354654d3d6b20b4ce3f",
+   "kind": "keyart",
+   "subject": true
+  }
+ ],
+ "shots": [
+  [
+   "007-first-light-sequel-announced-keyart.jpg",
+   null,
+   3.8,
+   0.5
+  ],
+  [
+   "007-first-light-sequel-announced-keyart.jpg",
+   null,
+   2.64,
+   0.5
+  ],
+  [
+   "007-first-light-sequel-announced-keyart.jpg",
+   null,
+   2.64,
+   0.5
+  ],
+  [
+   "007-first-light-sequel-announced-keyart.jpg",
+   null,
+   2.2,
+   0.5
+  ],
+  [
+   "007-first-light-sequel-announced-keyart.jpg",
+   null,
+   2.2,
+   0.5
+  ],
+  [
+   "007-first-light-sequel-announced-keyart.jpg",
+   null,
+   2.2,
+   0.5
+  ]
+ ],
+ "lines": [
+  [
+   1,
+   2,
+   [
+    [
+     "أعلنت IO Interactive\nو Amazon MGM Studios أن جزءاً",
+     {
+      "size": 54
+     }
+    ]
+   ]
+  ],
+  [
+   3,
+   5,
+   [
+    [
+     "جديداً من 007 First Light قيد\nالتطوير، بحسب بيان الاستوديو",
+     {
+      "size": 54
+     }
+    ]
+   ]
+  ]
+ ],
+ "credits": [
+  [
+   0,
+   5,
+   "المصدر: بيان IO Interactive،\nولقطات من آي أو إنترأكتيف (IO Interactive) (IO Interactive)",
+   {
+    "size": 40,
+    "band": true
+   }
+  ]
+ ],
+ "spoken": "أعلنت IO Interactive و Amazon MGM Studios أن جزءاً جديداً من 007 First Light قيد التطوير، بحسب بيان الاستوديو.",
+ "headline": "لعبة 007 First Light\nجزء جديد قيد التطوير",
+ "label": "رسمي",
+ "game": "007 First Light",
+ "game_short": "007 First Light",
+ "game_key": "007 first light",
+ "genre": [
+  "action",
+  "adventure"
+ ],
+ "texts": {
+  "instagram": "رسمي: جزء جديد من 007 First Light قيد التطوير\n\nأعلنت IO Interactive وAmazon MGM Studios أن الجزء الجديد سيطوّره ويصدره الاستوديو بالتعاون مع Amazon MGM Studios. ولم يُعلن بعد عن الاسم أو الموعد أو المنصات.\n\nالمصدر: بيان IO Interactive.\n\n#ألعاب #أخبار_الألعاب #007FirstLight",
+  "x": "رسمي: أعلنت IO Interactive وAmazon MGM Studios أن جزءاً جديداً من لعبة 007 First Light قيد التطوير، وستطوّره IO Interactive وتنشره بالتعاون مع Amazon MGM Studios. لم يُعلن بعد عن الاسم أو الموعد أو المنصات.",
+  "threads": "رسمي: أعلنت IO Interactive وAmazon MGM Studios أن جزءاً جديداً من لعبة 007 First Light قيد التطوير.\n\nستطوّره IO Interactive وتنشره بالتعاون مع Amazon MGM Studios. ولم يُعلن بعد عن الاسم أو الموعد أو المنصات.\n\nوباعت اللعبة الأولى أكثر من 5 ملايين نسخة حتى 15 ديسمبر، بحسب البيان.\n\nالمصدر: بيان IO Interactive"
+ },
+ "source": "بيان IO Interactive، ولقطات من آي أو إنترأكتيف (IO Interactive) (IO Interactive)",
+ "date": "2026-12-18",
+ "theme": "gold",
+ "style": null,
+ "template": "trailer",
+ "skin": "house",
+ "cut": false,
+ "track": "bed",
+ "track_from_first_shot": true,
+ "angle": null,
+ "decision_log": {
+  "source": "server slip build (adv-20261117-server-news-line-editor-model Phase 1)",
+  "template": "trailer: kind none: no figure or person leads the story, so a plain announcement",
+  "skin": "house: genre action: its kit is not built yet (skins.KITS scifi, fantasy)",
+  "footage": "007-first-light-sequel-announced-keyart.jpg from the resolver (none)",
+  "shots": "server-picked clean stretches in source order (autoshots)",
+  "music": "the trailer's own sound from the first shot (sound ladder: split, music only, franchise theme, our bed)"
+ },
+ "reel_check": {
+  "source read and first report noted": "yes: IO Interactive press release, 007 First Light Sequel Announced (ioi.dk), read in full (https://www.ioi.dk/007firstlightgame/news/2026/007-first-light-sequel-announced); first report: IO Interactive press release dated 18 Dec 2026 (page stamp 12:00Z), read in full; IGN, Game Informer, Kotaku and others reported it the same day (IGN about 14:00Z). Earlier June 2026 talk of a sequel was unofficial; this is the first official confirmation",
+  "not already posted (ledger find)": "yes: ledger.py find recorded in the story file at build",
+  "angle before lines": "yes: plain news; the spoken paragraph carries hook and payoff",
+  "one spoken paragraph, lines cut from it in order": "yes: slip.beats() keeps every word in order; the text check confirms it",
+  "names match names-ar": "yes: slip.name_flags() run; flags listed on the result for the editor",
+  "release verbs and house rules": "yes: slip.problems() (Arabic first, no em dash, Western digits, hashtags only on Instagram)",
+  "footage first, official": "yes: https://cms.ioi.dk/media/42go2mm4/sequel_announcementlogo_1500.jpg?width=1200&quality=78&hmac=8a75020e361f511d127f7c5528412f674ac8361b84e32354654d3d6b20b4ce3f from the resolver, decode clean",
+  "credit on every clip": "yes: one credit over every shot",
+  "sound": "yes: trailer sound from the first shot, split per shot on the server",
+  "picture matches the lines": "n/a: shots are picked by the server; the editor reviews the look frames at the ticket"
+ },
+ "opener_hook": "007 First Light\nجزء جديد قيد التطوير",
+ "game_aliases": [
+  "007 First Light",
+  "007: First Light",
+  "First Light"
+ ],
+ "bed_reason": "stills only: the footage source has no decode-clean official video",
+ "stills_reason": {
+  "why": "no_footage",
+  "tried": [
+   "none"
+  ]
+ },
+ "text_fit": {
+  "fitted": true,
+  "result": "fixed"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fixed",
+   "at": "2026-12-18T21:16:03Z",
+   "what": "cover hook: hook_short «جزء جديد من 007» dropped a number or the subject; the full hook is used"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fixed",
+   "at": "2026-12-18T21:16:03Z",
+   "what": "cover hook: hook_short «جزء جديد من 007» dropped a number or the subject; the full hook is used",
+   "station": "text_fit"
+  }
+ ]
+}

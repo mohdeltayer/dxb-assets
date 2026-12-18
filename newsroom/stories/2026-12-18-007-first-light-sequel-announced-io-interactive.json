@@ -1,6 +1,6 @@
 {
  "id": "2026-12-18-007-first-light-sequel-announced-io-interactive",
- "title": "جزء جديد من 007 First Light قيد التطوير",
+ "title": "لعبة 007 First Light جزء جديد قيد التطوير",
  "status": "building",
  "lane": "digital-lounge",
  "game": "007 First Light",
@@ -27,10 +27,10 @@
  ],
  "first_report": "IO Interactive press release dated 18 Dec 2026 (page stamp 12:00Z), read in full; IGN, Game Informer, Kotaku and others reported it the same day (IGN about 14:00Z). Earlier June 2026 talk of a sequel was unofficial; this is the first official confirmation",
  "source_type": "primary",
- "footage": "quick only: no trailer or footage exists for the sequel; the official announcement image is used",
+ "footage": "Official video from the resolver (none): https://cms.ioi.dk/media/42go2mm4/sequel_announcementlogo_1500.jpg?width=1200&quality=78&hmac=8a75020e361f511d127f7c5528412f674ac8361b84e32354654d3d6b20b4ce3f",
  "beat": "news",
  "angle": null,
- "spoken": "أعلنت IO Interactive وAmazon MGM Studios أن جزءاً جديداً من 007 First Light قيد التطوير، بحسب بيان الاستوديو.",
+ "spoken": "أعلنت IO Interactive و Amazon MGM Studios أن جزءاً جديداً من 007 First Light قيد التطوير، بحسب بيان الاستوديو.",
  "texts": {
   "instagram": "رسمي: جزء جديد من 007 First Light قيد التطوير\n\nأعلنت IO Interactive وAmazon MGM Studios أن الجزء الجديد سيطوّره ويصدره الاستوديو بالتعاون مع Amazon MGM Studios. ولم يُعلن بعد عن الاسم أو الموعد أو المنصات.\n\nالمصدر: بيان IO Interactive.\n\n#ألعاب #أخبار_الألعاب #007FirstLight",
   "x": "رسمي: أعلنت IO Interactive وAmazon MGM Studios أن جزءاً جديداً من لعبة 007 First Light قيد التطوير، وستطوّره IO Interactive وتنشره بالتعاون مع Amazon MGM Studios. لم يُعلن بعد عن الاسم أو الموعد أو المنصات.",
@@ -41,7 +41,7 @@
  "slip": {
   "tier": 1,
   "expires": "2026-12-19T11:00Z",
-  "built_at": "2026-12-18T21:20:00Z"
+  "built_at": "2026-12-18T21:16:03Z"
  },
  "made_by": "p2",
  "quick_only": true,
@@ -54,13 +54,18 @@
  "stations": {
   "date": {
    "result": "pass",
-   "at": "2026-12-18T21:15:10Z",
-   "what": "deadline 19 Dec 12:00Z (24 h from the first report, 14 h 44 min left)"
+   "at": "2026-12-18T21:16:02Z",
+   "what": "deadline 19 Dec 12:00Z (24 h from the first report, 14 h 43 min left)"
   },
   "duplicate": {
    "result": "pass",
    "at": "2026-12-18T21:15:11Z",
    "what": "publer gate (build, server: repository logs and snapshot, 11 posts): 2026-12-18-007-first-light-sequel-announced-io-interactive: no scheduled or recent post of this story, game and topic"
+  },
+  "text_fit": {
+   "result": "fixed",
+   "at": "2026-12-18T21:16:03Z",
+   "what": "cover hook: hook_short «جزء جديد من 007» dropped a number or the subject; the full hook is used"
   }
  },
  "stations_log": [
@@ -75,6 +80,39 @@
    "at": "2026-12-18T21:15:11Z",
    "what": "publer gate (build, server: repository logs and snapshot, 11 posts): 2026-12-18-007-first-light-sequel-announced-io-interactive: no scheduled or recent post of this story, game and topic",
    "station": "duplicate"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-18T21:16:03Z",
+   "what": "cover hook: hook_short «جزء جديد من 007» dropped a number or the subject; the full hook is used",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-18T21:16:02Z",
+   "what": "deadline 19 Dec 12:00Z (24 h from the first report, 14 h 43 min left)",
+   "station": "date"
   }
- ]
+ ],
+ "first_report_at": "2026-12-18T12:00:00Z",
+ "deadline": "2026-12-19T12:00:00Z",
+ "big": false,
+ "ledger_find": {
+  "at": "2026-12-18T21:16:03Z",
+  "words": [
+   "007",
+   "first"
+  ],
+  "hits": [
+   "2026-09-21-007-first-light",
+   "2026-10-02-007-extended-ops",
+   "2026-10-14-007-first-light-switch-2-date",
+   "2026-10-19-007-first-light-40-off-steam",
+   "2026-11-02-suda51-travis-touchdown-will-return-famitsu",
+   "2026-12-10-007-first-light-you-only-live-once-free-dlc-gematsu",
+   "2026-12-11-007-first-light-5-million-copies-new-missions-io-interactive",
+   "2026-12-11-007-first-light-crown-of-aleph-00-mission-february-2027-io-interactive",
+   "2026-12-15-007-first-light-included-with-prime-amazon-luna"
+  ]
+ }
 }
