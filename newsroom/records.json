@@ -2154,17 +2154,41 @@
   "forms": {
    "quick": {
     "slot": "2026-12-19T01:25:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": "2026-12-19T01:25:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
+<<<<<<< Updated upstream
   "note": "over 2 h past its slot 2026-12-19T01:25:00+04:00 with no proof of publish (was: scheduled)",
   "since": "2026-12-18T23:27:34Z",
   "slot": "2026-12-19T01:25:00+04:00",
   "state": "overdue"
+=======
+  "note": "quick live 2026-12-18T21:25:04Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-18T21:25:04Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2026-12-18T21:25:12Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-18T21:25:04Z",
+  "quick_at": "2026-12-18T21:25:04Z",
+  "since": "2026-12-18T21:25:04Z",
+  "slot": "2026-12-19T01:25:00+04:00",
+  "state": "published",
+  "story_at": "2026-12-18T21:25:12Z"
+>>>>>>> Stashed changes
  },
  "2026-12-18-ace-combat-8-demo-steam-bandai-namco": {
   "commission": "reel",
@@ -2370,17 +2394,34 @@
   "forms": {
    "quick": {
     "slot": "2026-12-19T02:30:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": "2026-12-19T02:30:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "story scheduled for 2026-12-19T02:30:00+04:00",
-  "since": "2026-12-18T22:16:13Z",
+  "note": "quick live 2026-12-18T22:30:30Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-18T22:30:30Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2026-12-18T22:30:30Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-18T22:30:30Z",
+  "quick_at": "2026-12-18T22:30:30Z",
+  "since": "2026-12-18T22:30:30Z",
   "slot": "2026-12-19T02:30:00+04:00",
-  "state": "scheduled"
+  "state": "quick_out",
+  "story_at": "2026-12-18T22:30:30Z"
  },
  "2026-12-18-steam-winter-sale-2026-starts-jan-4": {
   "forms": {
@@ -2438,8 +2479,20 @@
  },
  "2026-12-18-valve-third-party-demo-events-steam-next-fest": {
   "commission": "quick",
-  "since": "2026-12-18T23:09:19Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-19T03:57:00+04:00",
+    "state": "scheduled"
+   },
+   "story": {
+    "slot": null,
+    "state": "scheduled"
+   }
+  },
+  "note": "story scheduled for None",
+  "since": "2026-12-18T23:51:01Z",
+  "slot": "2026-12-19T03:57:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-18-zelda-movie-nintendo-direct-dec-22-nintendo": {
   "commission": "reel",
