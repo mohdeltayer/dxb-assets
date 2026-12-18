@@ -1,8 +1,10 @@
 {
- "label": "qc:ok",
- "flags": [],
+ "label": "qc:check",
+ "flags": [
+  "cover picture enlarged 1.55x (accepted up to 1.5x)"
+ ],
  "numbers": {
-  "cover_scale": 0.85,
+  "cover_scale": 1.55,
   "body_scales": [
    [
     "monster-hunter-wilds-ps5-coupon-80-off-famitsu-08-mhwilds-tu4-5-multi-en-us-esrb-1080p.mp4",
@@ -17,7 +19,7 @@
     0.56
    ]
   ],
-  "cover_detail": 2.23,
+  "cover_detail": 2.28,
   "text_px": {
    "hook": 84,
    "header": 76,
@@ -26,5 +28,5 @@
   "lines_per_card": 2
  },
  "look": "not configured (no ANTHROPIC_API_KEY on this runner)",
- "secs": 2.0
+ "secs": 2.1
 }
