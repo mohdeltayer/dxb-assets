@@ -39,17 +39,17 @@
  "slip": {
   "tier": 2,
   "expires": "2026-12-19T18:00Z",
-  "built_at": "2026-12-18T23:11:12Z"
+  "built_at": "2026-12-18T23:11:59Z"
  },
  "made_by": "p2",
  "stations": {
   "text_fit": {
    "result": "pass",
-   "at": "2026-12-18T23:11:12Z"
+   "at": "2026-12-18T23:11:59Z"
   },
   "date": {
    "result": "pass",
-   "at": "2026-12-18T23:11:11Z",
+   "at": "2026-12-18T23:11:58Z",
    "what": "deadline 19 Dec 18:34Z (24 h from the first report, 19 h 22 min left)"
   }
  },
@@ -64,13 +64,24 @@
    "at": "2026-12-18T23:11:11Z",
    "what": "deadline 19 Dec 18:34Z (24 h from the first report, 19 h 22 min left)",
    "station": "date"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-18T23:11:59Z",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-18T23:11:58Z",
+   "what": "deadline 19 Dec 18:34Z (24 h from the first report, 19 h 22 min left)",
+   "station": "date"
   }
  ],
  "first_report_at": "2026-12-18T18:34:00Z",
  "deadline": "2026-12-19T18:34:00Z",
  "big": false,
  "ledger_find": {
-  "at": "2026-12-18T23:11:12Z",
+  "at": "2026-12-18T23:11:59Z",
   "words": [
    "steam"
   ],
