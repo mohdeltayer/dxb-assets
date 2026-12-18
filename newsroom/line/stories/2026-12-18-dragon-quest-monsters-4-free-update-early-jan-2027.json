@@ -85,14 +85,49 @@
    },
    "texts_sha": "bdf46a43b52e588c",
    "note": "model review not run: no ANTHROPIC_API_KEY on the server; the mechanical house pass only (Latin-first lines, digits, dashes, hashtags)"
-  }
+  },
+  "deadline": "2026-12-19T03:00:00Z",
+  "stations": {
+   "date": {
+    "result": "pass",
+    "at": "2026-12-18T08:10:52Z",
+    "what": "deadline 19 Dec 03:00Z (24 h from the first report, 18 h 49 min left)"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "pass",
+    "at": "2026-12-18T08:10:52Z",
+    "what": "deadline 19 Dec 03:00Z (24 h from the first report, 18 h 49 min left)",
+    "station": "date"
+   }
+  ]
  },
  "job": null,
- "done": {},
- "inflight": {},
+ "done": {
+  "date": {
+   "result": "pass",
+   "note": "deadline 19 Dec 03:00Z (24 h from the first report, 18 h 49 min left)",
+   "at": "2026-12-18T08:10:52Z",
+   "secs": 0.0
+  },
+  "duplicate": {
+   "result": "pass",
+   "note": "publer gate (build, server: repository logs and snapshot, 14 posts): 2026-12-18-dragon-quest-monsters-4-free-update-early-jan-2027: no scheduled or recent post of this story, game and topic",
+   "at": "2026-12-18T08:10:53Z",
+   "secs": 0.22
+  }
+ },
+ "inflight": {
+  "template": {
+   "token": "2026-12-18T08:11:10Z",
+   "since": "2026-12-18T08:11:10Z"
+  }
+ },
  "work": {},
  "stopped": null,
  "finished_at": null,
  "big": false,
- "first_report_at": "2026-12-18T03:00:00Z"
+ "first_report_at": "2026-12-18T03:00:00Z",
+ "deadline": "2026-12-19T03:00:00Z"
 }
