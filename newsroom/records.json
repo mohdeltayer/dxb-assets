@@ -1848,13 +1848,22 @@
   "forms": {
    "quick": {
     "slot": "2026-12-18T05:40:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-18T05:40:00Z",
-  "since": "2026-12-18T05:11:12Z",
+  "note": "quick live 2026-12-18T05:40:05Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-18T06:20:15Z"
+   }
+  ],
+  "published_at": "2026-12-18T06:20:15Z",
+  "quick_at": "2026-12-18T06:20:15Z",
+  "since": "2026-12-18T05:40:05Z",
   "slot": "2026-12-18T05:40:00Z",
-  "state": "scheduled"
+  "state": "quick_out"
  },
  "2026-12-17-blackfrost-first-gameplay-reveal-20-minutes-hinterland": {
   "commission": "quick",
@@ -2115,21 +2124,39 @@
    },
    "reel": {
     "slot": "2026-12-18T05:30:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick live 2026-12-18T04:50:00Z; Reel owed (was: scheduled)",
+  "note": "reel live 2026-12-18T05:31:21Z (was: quick_out)",
   "published": [
    {
     "kind": "quick",
     "published_at": "2026-12-18T05:11:12Z"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-18T06:20:15Z"
    }
   ],
   "published_at": "2026-12-18T05:11:12Z",
   "quick_at": "2026-12-18T05:11:12Z",
-  "since": "2026-12-18T04:50:00Z",
+  "reel_at": "2026-12-18T06:20:15Z",
+  "since": "2026-12-18T05:31:21Z",
   "slot": "2026-12-18T05:30:00Z",
-  "state": "quick_out"
+  "state": "published"
+ },
+ "2026-12-18-steam-winter-sale-2026-starts-jan-4": {
+  "forms": {
+   "quick": {
+    "slot": "2026-12-18T10:45:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-18T10:45:00+04:00",
+  "since": "2026-12-18T06:20:15Z",
+  "slot": "2026-12-18T10:45:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-31-diablo-turns-30": {
   "note": "evergreen bank piece dated 31 Dec, qc pass, not yet used (was: built). Ready for 31 Dec only; official Diablo IV stills, qc pass",
