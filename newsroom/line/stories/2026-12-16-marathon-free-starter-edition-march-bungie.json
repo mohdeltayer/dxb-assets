@@ -146,19 +146,33 @@
    "note": "",
    "at": "2026-12-17T12:09:56Z",
    "secs": 0.01
-  }
- },
- "inflight": {
+  },
   "build": {
-   "token": "2026-12-18T12:37:03Z",
-   "since": "2026-12-18T12:37:03Z"
+   "result": "pass",
+   "note": "rendered marathon-free-starter-edition-reel-v1.mp4, qc pass",
+   "at": "2026-12-18T12:37:06Z",
+   "secs": 3.4
+  },
+  "schedule": {
+   "result": "fallback",
+   "note": "Reel held after 2 renders: both carry the Expedition trailer's burnt-in English title cards (NEW PVE MODE EXPEDITION, COOP); the trailer-news rule (newfootage.about_new, word تحديث) swapped the clean Symbiosis Gameplay shots picked by eye f",
+   "at": "2026-12-18T12:37:17Z",
+   "secs": 0.62
   }
  },
+ "inflight": {},
  "work": {},
- "stopped": null,
+ "stopped": {
+  "station": "schedule",
+  "reason": "hold",
+  "note": "Reel held after 2 renders: both carry the Expedition trailer's burnt-in English title cards (NEW PVE MODE EXPEDITION, COOP); the trailer-news rule (newfootage.about_new, word تحديث) swapped the clean Symbiosis Gameplay shots picked by eye f",
+  "at": "2026-12-18T12:37:17Z"
+ },
  "finished_at": null,
  "first_report_at": "2026-12-16T18:00:00Z",
  "deadline": "2026-12-17T18:00:00Z",
  "big": false,
- "age_lane": "stills"
+ "age_lane": "stills",
+ "out": "cards/2026-12/marathon-free-starter-edition-reel-v1.mp4",
+ "outcome": "stopped: hold"
 }
