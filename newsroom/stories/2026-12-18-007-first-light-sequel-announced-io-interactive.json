@@ -54,13 +54,13 @@
  "stations": {
   "date": {
    "result": "pass",
-   "at": "2026-12-18T21:16:02Z",
-   "what": "deadline 19 Dec 12:00Z (24 h from the first report, 14 h 43 min left)"
+   "at": "2026-12-18T21:18:30Z",
+   "what": "deadline 19 Dec 12:00Z (24 h from the first report, 14 h 41 min left)"
   },
   "duplicate": {
    "result": "pass",
-   "at": "2026-12-18T21:15:11Z",
-   "what": "publer gate (build, server: repository logs and snapshot, 11 posts): 2026-12-18-007-first-light-sequel-announced-io-interactive: no scheduled or recent post of this story, game and topic"
+   "at": "2026-12-18T21:18:30Z",
+   "what": "a session gate row of the last 2 hours stands"
   },
   "text_fit": {
    "result": "pass",
@@ -116,6 +116,18 @@
    "result": "pass",
    "at": "2026-12-18T21:16:49Z",
    "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-18T21:18:30Z",
+   "what": "deadline 19 Dec 12:00Z (24 h from the first report, 14 h 41 min left)",
+   "station": "date"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-18T21:18:30Z",
+   "what": "a session gate row of the last 2 hours stands",
+   "station": "duplicate"
   }
  ],
  "first_report_at": "2026-12-18T12:00:00Z",

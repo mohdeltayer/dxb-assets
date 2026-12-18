@@ -85,14 +85,49 @@
    },
    "texts_sha": "a74130704a8f7ffd",
    "note": "model review not run: no ANTHROPIC_API_KEY on the server; the mechanical house pass only (Latin-first lines, digits, dashes, hashtags)"
-  }
+  },
+  "deadline": "2026-12-19T12:00:00Z",
+  "stations": {
+   "date": {
+    "result": "pass",
+    "at": "2026-12-18T21:18:30Z",
+    "what": "deadline 19 Dec 12:00Z (24 h from the first report, 14 h 41 min left)"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "pass",
+    "at": "2026-12-18T21:18:30Z",
+    "what": "deadline 19 Dec 12:00Z (24 h from the first report, 14 h 41 min left)",
+    "station": "date"
+   }
+  ]
  },
  "job": null,
- "done": {},
- "inflight": {},
+ "done": {
+  "date": {
+   "result": "pass",
+   "note": "deadline 19 Dec 12:00Z (24 h from the first report, 14 h 41 min left)",
+   "at": "2026-12-18T21:18:30Z",
+   "secs": 0.0
+  },
+  "duplicate": {
+   "result": "pass",
+   "note": "a session gate row of the last 2 hours stands",
+   "at": "2026-12-18T21:18:30Z",
+   "secs": 0.01
+  }
+ },
+ "inflight": {
+  "template": {
+   "token": "2026-12-18T21:18:46Z",
+   "since": "2026-12-18T21:18:46Z"
+  }
+ },
  "work": {},
  "stopped": null,
  "finished_at": null,
  "big": false,
- "first_report_at": "2026-12-18T12:00:00Z"
+ "first_report_at": "2026-12-18T12:00:00Z",
+ "deadline": "2026-12-19T12:00:00Z"
 }
