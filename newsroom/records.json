@@ -2174,50 +2174,90 @@
   "forms": {
    "quick": {
     "slot": "2026-12-18T12:35:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "over 2 h past its slot 2026-12-18T12:35:00+04:00 with no proof of publish (was: scheduled)",
-  "since": "2026-12-18T10:42:26Z",
+  "note": "quick live 2026-12-18T08:35:00Z (was: overdue)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-18T08:35:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-18T08:35:00Z",
+  "quick_at": "2026-12-18T08:35:00Z",
+  "since": "2026-12-18T08:35:00Z",
   "slot": "2026-12-18T12:35:00+04:00",
-  "state": "overdue"
+  "state": "published"
  },
  "2026-12-18-heroes-might-magic-olden-era-dragons-update": {
+  "commission": "quick",
   "forms": {
    "quick": {
     "slot": "2026-12-18T17:05:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-18T17:05:00+04:00",
-  "since": "2026-12-18T12:48:47Z",
+  "note": "quick live 2026-12-18T13:09:00Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-18T13:10:13Z"
+   }
+  ],
+  "published_at": "2026-12-18T13:10:13Z",
+  "quick_at": "2026-12-18T13:10:13Z",
+  "since": "2026-12-18T13:09:00Z",
   "slot": "2026-12-18T17:05:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-18-palworld-epic-store-removed-fortnite-collab-canceled": {
   "commission": "quick",
   "forms": {
    "quick": {
     "slot": "2026-12-18T15:50:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-18T15:50:00+04:00 (was: building)",
-  "since": "2026-12-18T11:16:46Z",
+  "note": "quick live 2026-12-18T11:50:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-18T11:50:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-18T11:50:00Z",
+  "quick_at": "2026-12-18T11:50:00Z",
+  "since": "2026-12-18T11:50:00Z",
   "slot": "2026-12-18T15:50:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-18-steam-winter-sale-2026-starts-jan-4": {
   "forms": {
    "quick": {
     "slot": "2026-12-18T10:45:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "over 2 h past its slot 2026-12-18T10:45:00+04:00 with no proof of publish (was: scheduled)",
-  "since": "2026-12-18T08:52:41Z",
+  "note": "quick live 2026-12-18T06:45:00Z; Reel owed (was: overdue)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-18T06:45:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-18T06:45:00Z",
+  "quick_at": "2026-12-18T06:45:00Z",
+  "since": "2026-12-18T06:45:00Z",
   "slot": "2026-12-18T10:45:00+04:00",
-  "state": "overdue"
+  "state": "quick_out"
  },
  "2026-12-18-toxic-crusaders-steam-april-1-2027-demo": {
   "commission": "quick",
