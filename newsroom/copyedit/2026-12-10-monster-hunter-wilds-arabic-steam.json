@@ -1,0 +1,39 @@
+{
+ "story": "2026-12-10-monster-hunter-wilds-arabic-steam",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-18T20:20:43Z",
+   "by": "helper-sonnet-2",
+   "hash_read": "7fc41abc35d83454ac41b42f008bd0985e00c5715779502ba1ded22bc49c0562",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "repeat",
+     "field": "spoken",
+     "text": "تدعم لعبة Monster Hunter Wilds على الحاسب اللغة العربية في الواجهة والترجمة، من دون دبلجة عربية، حسب صفحتها في متجر Steam.",
+     "why": "the first line repeats the headline (تدعم Monster Hunter Wilds عربية): it gives the next fact (who said it, what changes, what is not confirmed)"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-18T20:21:38Z",
+   "by": "helper-sonnet-3",
+   "hash_read": "440d86ff6811f6b6e33f95cf7779c1779ae7d78e280cd4c023ea1f0c9659d114",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-440d86ff6811",
+  "hash": "440d86ff6811f6b6e33f95cf7779c1779ae7d78e280cd4c023ea1f0c9659d114",
+  "at": "2026-12-18T20:21:38Z",
+  "by": "helper-sonnet-3",
+  "round": 2
+ }
+}
