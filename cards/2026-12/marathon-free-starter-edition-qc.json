@@ -5,7 +5,7 @@
  "warnings": [
   {
    "stage": "assets station",
-   "detail": "1 kept key art of another game skipped; marathon-free-starter-edition-still-3.jpg is the same artwork as an earlier still: the shot takes the primary page image https://shared.fastly.steamstatic.com/store_item_assets/steam/clusters/seasonalsales/abee02b9e86b7bfe8b48db81/c4bc9c971cac6f5daf955d52ff687a3a2bb2a5e5/share_image_english.jpg?t=1797545956; 5 shot(s) of an artwork already shown left out (no"
+   "detail": "1 kept key art of another game skipped; marathon-free-starter-edition-keyart.jpg is the same artwork as an earlier still: the shot takes the primary page image https://shared.fastly.steamstatic.com/store_item_assets/steam/clusters/seasonalsales/abee02b9e86b7bfe8b48db81/c4bc9c971cac6f5daf955d52ff687a3a2bb2a5e5/share_image_english.jpg?t=1797545956; 4 shot(s) of an artwork already shown left out (no "
   },
   {
    "stage": "pace",
@@ -13,30 +13,23 @@
   },
   {
    "stage": "lifeless",
-   "detail": "lifeless score 72.4 (still_share 0.862, longest still 6.1 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
+   "detail": "lifeless score 70.9 (still_share 0.827, longest still 6.1 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
   }
  ],
- "ladder": [
-  {
-   "kind": "text",
-   "slot": "line 2",
-   "step": "a",
-   "why": "3.8 s of 4.9 s: shot 5 lengthened by 1.21 s"
-  }
- ],
- "job_to_pass_min": 4.0,
- "at": "2026-12-18T14:47:52Z",
+ "ladder": [],
+ "job_to_pass_min": 20.2,
+ "at": "2026-12-18T15:15:00Z",
  "findings": [],
  "notes": [
-  "length 17.9 s before the end card (target 12 to 20 s)",
+  "length 18.2 s before the end card (target 12 to 20 s)",
   "pace: nothing changes for 6.1 s at 0.0 (change every 4 s)",
   "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
-  "render_job: lifeless: {\"score\": 72.4, \"still_share\": 0.862, \"longest_still\": 6.1, \"cuts_per_10s\": 1.06, \"held_under_text\": 0.0, \"secs\": 18.8, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}",
+  "render_job: lifeless: {\"score\": 70.9, \"still_share\": 0.827, \"longest_still\": 6.1, \"cuts_per_10s\": 1.05, \"held_under_text\": 0.0, \"secs\": 19.1, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}",
   "estimate: headline: 23 characters on one line with a Latin name: about 22 fit; cut or rebreak (estimate; the server font check is final)"
  ],
  "autofixed": [],
- "job_sha": "739b75eff7453446cab5dc630dacfc5da19996e0",
- "dispatches": 3,
+ "job_sha": "5a37574b178da56ae2bcefafd78a9b8e37fbf921",
+ "dispatches": 4,
  "source_summary": {
   "min_height": null,
   "max_zoom": 3.1,
@@ -57,19 +50,19 @@
  "stations": {
   "assets": {
    "result": "fixed",
-   "what": "1 kept key art of another game skipped; marathon-free-starter-edition-still-3.jpg is the same artwork as an earlier still: the shot takes the primary page image https://shared.fastly.steamstatic.com/store_item_assets/steam/clusters/seasonalsales/abee02b9e86b7bfe8b48db81/c4bc9c971cac6f5daf955d52ff687a3a2bb2a5e5/share_image_english.jpg?t=1797545956; 5 shot(s) of an artwork already shown left out (no other official picture or video); 2 line(s) went with them: the Reel is shorter"
+   "what": "1 kept key art of another game skipped; marathon-free-starter-edition-keyart.jpg is the same artwork as an earlier still: the shot takes the primary page image https://shared.fastly.steamstatic.com/store_item_assets/steam/clusters/seasonalsales/abee02b9e86b7bfe8b48db81/c4bc9c971cac6f5daf955d52ff687a3a2bb2a5e5/share_image_english.jpg?t=1797545956; 4 shot(s) of an artwork already shown left out (no other official picture or video); 2 line(s) went with them: the Reel is shorter"
   }
  },
  "job_path": "jobs/done/marathon-free-starter-edition.json",
  "stage_minutes": {
-  "queue": 0.03,
+  "queue": 16.27,
   "setup": 0.13,
-  "fetch": 0.06,
+  "fetch": 0.05,
   "shots": 0.01,
   "checks": 0.11,
-  "render": 2.67,
-  "after": 0.17,
-  "upload": 0.1,
-  "job": 3.02
+  "render": 2.63,
+  "after": 0.16,
+  "upload": 0.13,
+  "job": 2.97
  }
 }

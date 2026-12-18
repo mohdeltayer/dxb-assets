@@ -1,4 +1,22 @@
 {
+ "--help": {
+  "forms": {
+   "reel": {
+    "state": "published"
+   }
+  },
+  "note": "reel live 2026-12-18T15:10:07Z",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-18T15:10:07Z"
+   }
+  ],
+  "published_at": "2026-12-18T15:10:07Z",
+  "reel_at": "2026-12-18T15:10:07Z",
+  "since": "2026-12-18T15:10:07Z",
+  "state": "published"
+ },
  "2026-12-09-fallout-reality-show": {
   "note": "posted under story:2026-12-09-fallout-shelter-the-experiment-prime-video-jan-13 (was: scheduled). 23:00 Dubai on Instagram, X and Threads; caption says the footage and cover art are from Fallout 76",
   "published": [
@@ -2295,13 +2313,22 @@
   "forms": {
    "quick": {
     "slot": "2026-12-18T18:35:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-18T18:35:00+04:00",
-  "since": "2026-12-18T14:17:54Z",
+  "note": "quick live 2026-12-18T14:35:00Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-18T15:10:07Z"
+   }
+  ],
+  "published_at": "2026-12-18T15:10:07Z",
+  "quick_at": "2026-12-18T15:10:07Z",
+  "since": "2026-12-18T14:35:00Z",
   "slot": "2026-12-18T18:35:00+04:00",
-  "state": "scheduled"
+  "state": "quick_out"
  },
  "2026-12-31-diablo-turns-30": {
   "note": "evergreen bank piece dated 31 Dec, qc pass, not yet used (was: built). Ready for 31 Dec only; official Diablo IV stills, qc pass",
