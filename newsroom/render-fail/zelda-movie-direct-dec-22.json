@@ -1,9 +1,18 @@
 {
  "job": "zelda-movie-direct-dec-22",
- "at": "2026-12-18T15:45:17Z",
- "run": "50329452794",
+ "at": "2026-12-18T17:15:46Z",
+ "run": "50346983364",
  "verdict": "fail",
- "findings": [],
- "quick_only": true,
- "reason": "quick only: one distinct official picture and nothing else official: 6.0 s of story, under 8 s; the story goes out as a quick post, not a Reel"
+ "findings": [
+  {
+   "check": "render",
+   "detail": "softgate: warning: {\"stage\": \"reading fix\", \"detail\": \"IndexError: list index out of range\"}"
+  },
+  {
+   "check": "render",
+   "detail": "IndexError: list index out of range"
+  }
+ ],
+ "quick_only": false,
+ "reason": "softgate: warning: {\"stage\": \"reading fix\", \"detail\": \"IndexError: list index out of range\"}; IndexError: list index out of range"
 }
