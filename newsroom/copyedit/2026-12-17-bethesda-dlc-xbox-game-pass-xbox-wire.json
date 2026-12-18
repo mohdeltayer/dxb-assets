@@ -10,14 +10,39 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-18T12:26:01Z",
+   "by": "p1-reader-sonnet-a0b5",
+   "hash_read": "e6dccba57074071730f5a6e1a756a930cbcfe51fa3f845d801870624590cf94f",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "repeat",
+     "field": "spoken",
+     "text": "بدأت مايكروسوفت إضافة مجموعة من إضافات بيثيسدا (Bethesda) إلى Xbox Game Pass، وتضم Starfield: Shattered Space و DOOM Eternal: The Ancient Gods و Wolfenstein II: The Freedom Chronicles.",
+     "why": "the first line repeats the headline (Starfield إضافات بيثيسدا إلى Game): it gives the next fact (who said it, what changes, what is not confirmed)"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-18T12:27:02Z",
+   "by": "p1-reader-sonnet-af71",
+   "hash_read": "a369dfc4fd6624125fe1de70ed6a6c877534587204fea7cd1c11a72a6706a4fc",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
+ "event": "other",
  "approval": {
-  "id": "ce-ae042730d9b8",
-  "hash": "ae042730d9b8b439a5c0cd528e0b20a7fef7e9bbcdf757b3511237abee6708a6",
-  "at": "2026-12-18T04:31:10Z",
-  "by": "p2-reader-sonnet-2",
-  "round": 1
- },
- "event": "other"
+  "id": "ce-a369dfc4fd66",
+  "hash": "a369dfc4fd6624125fe1de70ed6a6c877534587204fea7cd1c11a72a6706a4fc",
+  "at": "2026-12-18T12:27:02Z",
+  "by": "p1-reader-sonnet-af71",
+  "round": 3
+ }
 }
