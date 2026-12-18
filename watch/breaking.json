@@ -1,10 +1,29 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-18T20:00:22Z",
- "seq": 1978,
+ "generated_at": "2026-12-18T20:10:08Z",
+ "seq": 1979,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 50414,
+   "source": "Marvel Entertainment (YouTube)",
+   "source_kind": "youtube",
+   "title": "It’s Chip Zdarsky’s House of Ideas. We’re just living in it.",
+   "url": "https://www.youtube.com/shorts/eGcY3Zsb-6g",
+   "published": "2026-12-18T20:00Z",
+   "first_seen": "2026-12-18T20:10:04Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i2.ytimg.com/vi/eGcY3Zsb-6g/hqdefault.jpg"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1979
+  }
+ ],
+ "recent": [
   {
    "id": 50403,
    "source": "Xbox Wire",
@@ -33,9 +52,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1978
-  }
- ],
- "recent": [
+  },
   {
    "id": 50402,
    "source": "Marvel Entertainment (YouTube)",
@@ -764,34 +781,13 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1924
-  },
-  {
-   "id": 48925,
-   "source": "Nintendo of America (YouTube)",
-   "source_kind": "youtube",
-   "title": "Tiny Bookshop: Arts & Crafts Expansion – Launch Trailer – Nintendo Switch",
-   "url": "https://www.youtube.com/watch?v=Rna-aIqOpd4",
-   "published": "2026-12-17T20:00Z",
-   "first_seen": "2026-12-17T20:10:04Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i3.ytimg.com/vi/Rna-aIqOpd4/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=Rna-aIqOpd4"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1923
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-18T20:00:14Z",
+  "last_poll_at": "2026-12-18T20:10:04Z",
   "sources_enabled": 112,
-  "sources_ok": 111,
+  "sources_ok": 112,
   "sources_failing": 0,
   "failed": []
  }
