@@ -1,10 +1,48 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-18T17:52:06Z",
- "seq": 1968,
+ "generated_at": "2026-12-18T18:05:23Z",
+ "seq": 1969,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 50312,
+   "source": "PlayStation Blog",
+   "source_kind": "official",
+   "title": "Share of the Week: Grand Theft Auto VI – Jason and Lucia",
+   "url": "https://blog.playstation.com/2026/12/18/share-of-the-week-grand-theft-auto-vi-jason-and-lucia/",
+   "published": "2026-12-18T18:00Z",
+   "first_seen": "2026-12-18T18:05:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://live.staticflickr.com/65535/55714086446_955b20a980_k.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://live.staticflickr.com/65535/55714499535_cd88ca7e81_b.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://live.staticflickr.com/65535/55714499510_86afa72df1_k.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://live.staticflickr.com/65535/55714499505_19fc3db356_b.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://live.staticflickr.com/65535/55714283464_bc3e1fe568_k.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://live.staticflickr.com/65535/55713104667_f4bb1b5c64_b.jpg"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1969
+  }
+ ],
  "recent": [
   {
    "id": 50300,
@@ -747,9 +785,9 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-18T17:50:04Z",
+  "last_poll_at": "2026-12-18T18:05:14Z",
   "sources_enabled": 112,
-  "sources_ok": 111,
+  "sources_ok": 112,
   "sources_failing": 0,
   "failed": []
  }
