@@ -1,10 +1,29 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-18T19:15:19Z",
- "seq": 1972,
+ "generated_at": "2026-12-18T19:20:19Z",
+ "seq": 1973,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 50386,
+   "source": "Marvel Entertainment (YouTube)",
+   "source_kind": "youtube",
+   "title": "This definitely isn’t Chip trying to manifest writing ‘Amazing Spider-Man.’",
+   "url": "https://www.youtube.com/shorts/q0G1ZcYvYho",
+   "published": "2026-12-18T19:00Z",
+   "first_seen": "2026-12-18T19:20:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i2.ytimg.com/vi/q0G1ZcYvYho/hqdefault.jpg"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1973
+  }
+ ],
+ "recent": [
   {
    "id": 50377,
    "source": "Nintendo US",
@@ -16,9 +35,7 @@
    "media": [],
    "breaking_source": true,
    "breaking_seq": 1972
-  }
- ],
- "recent": [
+  },
   {
    "id": 50327,
    "source": "Marvel Entertainment (YouTube)",
@@ -709,7 +726,7 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-18T19:15:14Z",
+  "last_poll_at": "2026-12-18T19:20:14Z",
   "sources_enabled": 112,
   "sources_ok": 111,
   "sources_failing": 0,
