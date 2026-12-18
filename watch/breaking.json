@@ -1,10 +1,48 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-18T13:52:14Z",
- "seq": 1952,
+ "generated_at": "2026-12-18T14:05:18Z",
+ "seq": 1953,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 50002,
+   "source": "PlayStation Blog",
+   "source_kind": "official",
+   "title": "Final Fantasy X: 25th Anniversary Interview",
+   "url": "https://blog.playstation.com/2026/12/18/final-fantasy-x-25th-anniversary-interview/",
+   "published": "2026-12-18T14:01Z",
+   "first_seen": "2026-12-18T14:05:14Z",
+   "media": [
+    {
+     "type": "video",
+     "url": "https://blog.playstation.com/uploads/2026/12/215d2effb892c5c35919cc9044ce57d97692e3de.mp4"
+    },
+    {
+     "type": "video",
+     "url": "https://blog.playstation.com/uploads/2026/12/9cac1fcc78d3df98ff0b8152b8d15f56b2cc8a1c.mp4"
+    },
+    {
+     "type": "video",
+     "url": "https://blog.playstation.com/uploads/2026/12/253adb4788af2f80856177e7dab4bb37b4f728d1.mp4"
+    },
+    {
+     "type": "video",
+     "url": "https://blog.playstation.com/uploads/2026/12/c550dcd956044cfa8ed3bbffd432efc7acfad454.mp4"
+    },
+    {
+     "type": "video",
+     "url": "https://blog.playstation.com/uploads/2086/12/362d12831e8604dc25503301a5329cf033c535d3.mp4"
+    },
+    {
+     "type": "video",
+     "url": "https://blog.playstation.com/uploads/2086/12/0ab78993e0b8617c83126dd1f8bbca31340984a2.mp4"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 1953
+  }
+ ],
  "recent": [
   {
    "id": 49947,
@@ -844,32 +882,11 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1900
-  },
-  {
-   "id": 48382,
-   "source": "Xbox (YouTube)",
-   "source_kind": "youtube",
-   "title": "Conscript - Director's Cut Update Launch Trailer",
-   "url": "https://www.youtube.com/watch?v=r9Byg6VbGQY",
-   "published": "2026-12-17T14:00Z",
-   "first_seen": "2026-12-17T14:05:04Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i3.ytimg.com/vi/r9Byg6VbGQY/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=r9Byg6VbGQY"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1899
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-18T13:50:14Z",
+  "last_poll_at": "2026-12-18T14:05:14Z",
   "sources_enabled": 112,
   "sources_ok": 112,
   "sources_failing": 0,
