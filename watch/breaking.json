@@ -1,10 +1,11 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-19T01:45:08Z",
- "seq": 1992,
+ "generated_at": "2026-12-19T01:52:06Z",
+ "seq": 1993,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [
+ "items": [],
+ "recent": [
   {
    "id": 50576,
    "source": "Xbox Wire",
@@ -16,9 +17,7 @@
    "media": [],
    "breaking_source": true,
    "breaking_seq": 1992
-  }
- ],
- "recent": [
+  },
   {
    "id": 50569,
    "source": "Nintendo of America (YouTube)",
@@ -806,7 +805,7 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-19T01:45:04Z",
+  "last_poll_at": "2026-12-19T01:50:04Z",
   "sources_enabled": 112,
   "sources_ok": 111,
   "sources_failing": 0,
