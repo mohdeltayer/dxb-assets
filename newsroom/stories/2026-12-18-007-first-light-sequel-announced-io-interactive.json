@@ -27,10 +27,10 @@
  ],
  "first_report": "IO Interactive press release dated 18 Dec 2026 (page stamp 12:00Z), read in full; IGN, Game Informer, Kotaku and others reported it the same day (IGN about 14:00Z). Earlier June 2026 talk of a sequel was unofficial; this is the first official confirmation",
  "source_type": "primary",
- "footage": "Official video from the resolver (none): https://cms.ioi.dk/media/42go2mm4/sequel_announcementlogo_1500.jpg?width=1200&quality=78&hmac=8a75020e361f511d127f7c5528412f674ac8361b84e32354654d3d6b20b4ce3f",
+ "footage": "Official video from the resolver (steam:3768760): https://assets.ign.com/videos/mediaconvert/2026/12/11/1920/180b1222-8b49-4ef1-9192-b46942567b44-1796954599.mp4",
  "beat": "news",
  "angle": null,
- "spoken": "أعلنت IO Interactive و Amazon MGM Studios أن جزءاً جديداً من 007 First Light قيد التطوير، بحسب بيان الاستوديو.",
+ "spoken": "أكدت IO Interactive و Amazon MGM Studios أن جزءاً جديداً قيد التطوير، وستطوّره IO Interactive وتنشره بالتعاون مع Amazon MGM Studios، بحسب بيان الاستوديو.",
  "texts": {
   "instagram": "رسمي: جزء جديد من 007 First Light قيد التطوير\n\nأعلنت IO Interactive وAmazon MGM Studios أن الجزء الجديد سيطوّره ويصدره الاستوديو بالتعاون مع Amazon MGM Studios. ولم يُعلن بعد عن الاسم أو الموعد أو المنصات.\n\nالمصدر: بيان IO Interactive.\n\n#ألعاب #أخبار_الألعاب #007FirstLight",
   "x": "رسمي: أعلنت IO Interactive وAmazon MGM Studios أن جزءاً جديداً من لعبة 007 First Light قيد التطوير، وستطوّره IO Interactive وتنشره بالتعاون مع Amazon MGM Studios. لم يُعلن بعد عن الاسم أو الموعد أو المنصات.",
@@ -41,7 +41,7 @@
  "slip": {
   "tier": 1,
   "expires": "2026-12-19T11:00Z",
-  "built_at": "2026-12-18T21:19:16Z"
+  "built_at": "2026-12-19T03:39:20Z"
  },
  "made_by": "p2",
  "quick_only": true,
@@ -54,8 +54,8 @@
  "stations": {
   "date": {
    "result": "pass",
-   "at": "2026-12-18T21:19:15Z",
-   "what": "deadline 19 Dec 12:00Z (24 h from the first report, 14 h 40 min left)"
+   "at": "2026-12-19T03:38:50Z",
+   "what": "deadline 19 Dec 12:00Z (24 h from the first report, 8 h 21 min left)"
   },
   "duplicate": {
    "result": "pass",
@@ -63,8 +63,9 @@
    "what": "publer gate (build, server: repository logs and snapshot, 11 posts): 2026-12-18-007-first-light-sequel-announced-io-interactive: no scheduled or recent post of this story, game and topic"
   },
   "text_fit": {
-   "result": "pass",
-   "at": "2026-12-18T21:20:06Z"
+   "result": "fixed",
+   "at": "2026-12-19T03:39:20Z",
+   "what": "cover hook: hook_short «جزء جديد من 007» dropped a number or the subject; the full hook is used"
   },
   "assets": {
    "result": "fixed",
@@ -144,13 +145,25 @@
    "result": "pass",
    "at": "2026-12-18T21:20:07Z",
    "station": "sound"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-19T03:39:20Z",
+   "what": "cover hook: hook_short «جزء جديد من 007» dropped a number or the subject; the full hook is used",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-19T03:38:50Z",
+   "what": "deadline 19 Dec 12:00Z (24 h from the first report, 8 h 21 min left)",
+   "station": "date"
   }
  ],
  "first_report_at": "2026-12-18T12:00:00Z",
  "deadline": "2026-12-19T12:00:00Z",
  "big": false,
  "ledger_find": {
-  "at": "2026-12-18T21:19:17Z",
+  "at": "2026-12-19T03:39:20Z",
   "words": [
    "007",
    "first"
