@@ -98,7 +98,7 @@
    }
   ]
  },
- "job": null,
+ "job": "jobs/live/raft-the-deep-expansion-early-2027.json",
  "done": {
   "date": {
    "result": "pass",
@@ -111,18 +111,42 @@
    "note": "publer gate (build, server: repository logs and snapshot, 12 posts): 2026-12-18-raft-the-deep-expansion-early-2027-steam: no scheduled or recent post of this story, game and topic",
    "at": "2026-12-19T03:36:58Z",
    "secs": 0.3
-  }
- },
- "inflight": {
+  },
   "template": {
-   "token": "2026-12-19T03:37:05Z",
-   "since": "2026-12-19T03:37:05Z"
+   "result": "pass",
+   "note": "story file and job built (slip.yml, 45 s)",
+   "at": "2026-12-19T03:38:06Z",
+   "secs": 61.78
+  },
+  "text_fit": {
+   "result": "pass",
+   "note": "",
+   "at": "2026-12-19T03:38:06Z",
+   "secs": 0.02
+  },
+  "assets": {
+   "result": "fixed",
+   "note": "first shot and cover on 3 official image(s) from the primary page https://store.steampowered.com/news/app/648800/view/618845604788830831; same-artwork check failed: ModuleNotFoundError: No module named 'cv2'",
+   "at": "2026-12-19T03:38:09Z",
+   "secs": 2.78
+  },
+  "sound": {
+   "result": "pass",
+   "note": "",
+   "at": "2026-12-19T03:38:09Z",
+   "secs": 0.07
   }
  },
+ "inflight": {},
  "work": {},
  "stopped": null,
  "finished_at": null,
  "big": false,
  "first_report_at": "2026-12-18T16:02:00Z",
- "deadline": "2026-12-19T16:02:00Z"
+ "deadline": "2026-12-19T16:02:00Z",
+ "waiting": {
+  "station": "build",
+  "why": "the approval is void: a word changed after it was given (read again)",
+  "since": "2026-12-19T03:38:09Z"
+ }
 }
