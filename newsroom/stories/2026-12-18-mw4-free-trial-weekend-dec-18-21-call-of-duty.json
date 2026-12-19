@@ -40,7 +40,7 @@
  "slip": {
   "tier": 2,
   "expires": "2026-12-19T18:00Z",
-  "built_at": "2026-12-19T03:38:09Z"
+  "built_at": "2026-12-19T03:40:01Z"
  },
  "made_by": "p2",
  "quick_only": true,
@@ -52,13 +52,13 @@
  "stations": {
   "text_fit": {
    "result": "fixed",
-   "at": "2026-12-19T03:38:09Z",
+   "at": "2026-12-19T03:40:01Z",
    "what": "cover hook: no complete short form; the plain headline is the hook"
   },
   "date": {
    "result": "pass",
-   "at": "2026-12-19T03:37:32Z",
-   "what": "deadline 19 Dec 18:00Z (24 h from the first report, 14 h 22 min left)"
+   "at": "2026-12-19T03:39:30Z",
+   "what": "deadline 19 Dec 18:00Z (24 h from the first report, 14 h 20 min left)"
   }
  },
  "stations_log": [
@@ -73,13 +73,25 @@
    "at": "2026-12-19T03:37:32Z",
    "what": "deadline 19 Dec 18:00Z (24 h from the first report, 14 h 22 min left)",
    "station": "date"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-19T03:40:01Z",
+   "what": "cover hook: no complete short form; the plain headline is the hook",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-19T03:39:30Z",
+   "what": "deadline 19 Dec 18:00Z (24 h from the first report, 14 h 20 min left)",
+   "station": "date"
   }
  ],
  "first_report_at": "2026-12-18T18:00:00Z",
  "deadline": "2026-12-19T18:00:00Z",
  "big": false,
  "ledger_find": {
-  "at": "2026-12-19T03:38:09Z",
+  "at": "2026-12-19T03:40:01Z",
   "words": [
    "call",
    "duty"
