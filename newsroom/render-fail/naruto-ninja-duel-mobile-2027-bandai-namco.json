@@ -1,0 +1,22 @@
+{
+ "job": "naruto-ninja-duel-mobile-2027-bandai-namco",
+ "at": "2026-12-19T03:15:31Z",
+ "run": "50436398529",
+ "verdict": "fail",
+ "findings": [
+  {
+   "check": "render",
+   "detail": "text check: 1 problem"
+  },
+  {
+   "where": "cover hook",
+   "rule": "hook_names_subject",
+   "text": "",
+   "fix": "",
+   "detail": "cover hook: names no subject; every cover hook carries the game's or the person's name (NARUTO Ninja Duel, NARUTO Ninja Duel, NARUTO Ninja Duel); rewrite opener_hook «لعبة هواتف جديدة\nبإصدار عالمي في 2027»",
+   "check": "text"
+  }
+ ],
+ "quick_only": false,
+ "reason": "text check: 1 problem; cover hook: names no subject; every cover hook carries the game's or the person's name (NARUTO Ninja Duel, NARUTO Ninja Duel, NARUTO Ninja Duel); rewrite opener_hook «لعبة هواتف جديدة\nبإصدار عالمي في 2027»"
+}
