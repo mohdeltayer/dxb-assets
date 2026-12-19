@@ -54,9 +54,9 @@
    "at": "2026-12-19T04:08:45Z"
   },
   "date": {
-   "result": "pass",
-   "at": "2026-12-19T04:08:04Z",
-   "what": "deadline 20 Dec 02:59Z (24 h from the first report, 22 h 50 min left)"
+   "result": "fallback",
+   "at": "2026-12-19T21:00:19Z",
+   "what": "moved to stills: 6.0 h left of the 24 from the first report 2026-12-19T02:59:00Z, no render started"
   },
   "assets": {
    "result": "fixed",
@@ -66,6 +66,11 @@
   "sound": {
    "result": "pass",
    "at": "2026-12-19T04:08:52Z"
+  },
+  "duplicate": {
+   "result": "pass",
+   "at": "2026-12-19T21:00:20Z",
+   "what": "publer gate (build, server: repository logs and snapshot, 8 posts): 2026-12-19-myriasands-deckbuilder-rpg-pc-mobile-2027-nyota-games: no scheduled or recent post of this story, game and topic"
   }
  },
  "stations_log": [
@@ -95,6 +100,18 @@
    "result": "pass",
    "at": "2026-12-19T04:08:52Z",
    "station": "sound"
+  },
+  {
+   "result": "fallback",
+   "at": "2026-12-19T21:00:19Z",
+   "what": "moved to stills: 6.0 h left of the 24 from the first report 2026-12-19T02:59:00Z, no render started",
+   "station": "date"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-19T21:00:20Z",
+   "what": "publer gate (build, server: repository logs and snapshot, 8 posts): 2026-12-19-myriasands-deckbuilder-rpg-pc-mobile-2027-nyota-games: no scheduled or recent post of this story, game and topic",
+   "station": "duplicate"
   }
  ],
  "first_report_at": "2026-12-19T02:59:00Z",
