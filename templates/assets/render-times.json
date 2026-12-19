@@ -349766,5 +349766,204 @@
   "job_sha": "72ea0f107559b3238199695f9eaf1cfa4ff54de4",
   "dispatches": 1,
   "upload_secs": 5.0
+ },
+ {
+  "name": "raft-the-deep-expansion-early-2027-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-19T03:56Z",
+  "stages": {
+   "checks": 3.4,
+   "montage": 19.2,
+   "text": 20.5,
+   "audio": 0.3,
+   "outro": 26.5
+  },
+  "total": 69.8,
+  "lane": "runner",
+  "queued_at": "2026-12-19T03:55Z",
+  "finished_at": "2026-12-19T03:56Z",
+  "render_min": 1.16,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "raft-the-deep-expansion-early-2027-primary-0.png",
+    "still": true,
+    "zoom": 9.06
+   },
+   {
+    "shot": 1,
+    "file": "raft-the-deep-expansion-early-2027-raft-the-final-chapter-trailer.mp4",
+    "start": 10.02,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97,
+    "mbps": 5.78,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "raft-the-deep-expansion-early-2027-raft-the-final-chapter-trailer.mp4",
+    "start": 29.46,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97,
+    "mbps": 5.78,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "raft-the-deep-expansion-early-2027-raft-the-final-chapter-trailer.mp4",
+    "start": 48.9,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97,
+    "mbps": 5.78,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 4,
+    "file": "raft-the-deep-expansion-early-2027-raft-the-final-chapter-trailer.mp4",
+    "start": 61.31,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97,
+    "mbps": 5.78,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 5,
+    "file": "raft-the-deep-expansion-early-2027-raft-the-final-chapter-trailer.mp4",
+    "start": 87.58,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97,
+    "mbps": 5.78,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 6,
+    "file": "raft-the-deep-expansion-early-2027-raft-the-final-chapter-trailer.mp4",
+    "start": 102.98,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97,
+    "mbps": 5.78,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 9.06,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 1.78,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": true,
+   "tool": "cocktail-fork",
+   "clean": true,
+   "separate_secs": 10.2,
+   "audio_secs": 41.0,
+   "music_pct": 78.9,
+   "leak_pct": 0.1,
+   "thresholds": {
+    "leak_max_pct": 5.0,
+    "music_min_pct": 40.0
+   },
+   "cache": {
+    "hit": 0,
+    "miss": 6
+   },
+   "effects_shots": 6,
+   "mix_secs": 3.6,
+   "secs": 14.3
+  },
+  "cover_source": "passing frame",
+  "cover_rung": "4: trailer frame",
+  "cover_art": "raft-the-deep-expansion-early-2027-raft-the-final-chapter-trailer.mp4 at 61.31 s",
+  "cover_rule4": "met",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -14.73,
+   "input_tp": -0.66,
+   "gain_db": -0.34,
+   "target": -14.0,
+   "card_untouched_from": 17.667,
+   "result": "fixed",
+   "what": "body -14.7 LUFS, -0.7 dBTP: one gain of -0.34 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 35.9,
+   "still_share": 0.386,
+   "longest_still": 3.3,
+   "cuts_per_10s": 1.7,
+   "held_under_text": 0.0,
+   "secs": 17.6,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 44.8,
+   "shots": 44.3,
+   "checks": 75.0,
+   "render": 233.9,
+   "after": 38.4
+  },
+  "softgate": {
+   "warnings": 6,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": "reel",
+     "step": "c",
+     "why": "trailer news: no new trailer or official still reachable; older footage stays, credited as the base game: raft-the-deep-expansion-early-2027-raft-the-final-chapter-trailer.mp4 2025-06-22 (steam upload stamp), raft-the-deep-expansion-early-2027-raft-the-second-chapter-trailer.mp4 2025-06-22 (steam up"
+    },
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "frames",
+     "why": "moved to raft-the-deep-expansion-early-2027-raft-the-final-chapter-trailer.mp4 at 61.31 s (soft or blurred (2.3); soft or blurred (2.6))"
+    },
+    {
+     "kind": "text",
+     "slot": "reel",
+     "step": "a",
+     "why": "soft shade under line group(s) [2]: bright footage behind them"
+    }
+   ]
+  },
+  "runner": "actions",
+  "cores": 4,
+  "job_secs": 437,
+  "mem_total_mb": 15982,
+  "mem_start_mb": 1886,
+  "peak_mem_mb": 3068,
+  "disk_total_mb": 147813,
+  "disk_start_mb": 62222,
+  "peak_disk_mb": 63190,
+  "min_disk_free_mb": 84606,
+  "setup_min": 0.53,
+  "story": "raft-the-deep-expansion-early-2027"
  }
 ]
