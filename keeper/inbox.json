@@ -1,0 +1,105 @@
+{
+ "generated_at": "2026-12-19T22:52:25Z",
+ "cards": [
+  {
+   "id": "platform-desktop-3p-mcp-file-transfers",
+   "kind": "fyi",
+   "to": "mohammad",
+   "from": "keeper platform watch",
+   "title": "Platform change: You can now send and save files with managed MCP servers",
+   "summary": "16 Dec 2026 15:21Z (connectors, models). Could affect: the Publer, ElevenLabs, DeepL and AgentMail connectors every posting and narration step uses; the session models, the Haiku scout and the server grammar stage (ANTHROPIC_API_KEY).",
+   "body": "Claude changelog, 16 Dec 2026 15:21Z\nYou can now send and save files with managed MCP servers\n\nIn Claude Desktop on third-party (3P), you can now send files to the HTTP servers among your managed Model Context Protocol (MCP) servers and save the files they return.\n\nCould affect in our setup: the Publer, ElevenLabs, DeepL and AgentMail connectors every posting and narration step uses; the session models, the Haiku scout and the server grammar stage (ANTHROPIC_API_KEY).\nSource: https://claude.com/changelog/desktop-3p-mcp-file-transfers",
+   "created_at": "2026-12-17T03:32:32Z"
+  },
+  {
+   "id": "platform-mcp-tunnels-is-generally-available",
+   "kind": "fyi",
+   "to": "mohammad",
+   "from": "keeper platform watch",
+   "title": "Platform change: MCP tunnels are now generally available on Claude Enterprise",
+   "summary": "16 Dec 2026 17:38Z (connectors). Could affect: the Publer, ElevenLabs, DeepL and AgentMail connectors every posting and narration step uses.",
+   "body": "Claude changelog, 16 Dec 2026 17:38Z\nMCP tunnels are now generally available on Claude Enterprise\n\nConnect Claude to MCP servers inside your private network with MCP tunnels, now generally available on Claude Enterprise.\n\nCould affect in our setup: the Publer, ElevenLabs, DeepL and AgentMail connectors every posting and narration step uses.\nSource: https://claude.com/changelog/mcp-tunnels-is-generally-available",
+   "created_at": "2026-12-17T05:52:23Z"
+  },
+  {
+   "id": "platform-mcp-tasks-on-claude-managed-agents",
+   "kind": "fyi",
+   "to": "mohammad",
+   "from": "keeper platform watch",
+   "title": "Platform change: MCP Tasks is now available in beta on Claude Managed Agents",
+   "summary": "14 Dec 2026 18:55Z (connectors). Could affect: the Publer, ElevenLabs, DeepL and AgentMail connectors every posting and narration step uses.",
+   "body": "Claude changelog, 14 Dec 2026 18:55Z\nMCP Tasks is now available in beta on Claude Managed Agents\n\nIn beta, an MCP server can now run a long call as an MCP Task for up to 24 hours while your agent keeps working.\n\nCould affect in our setup: the Publer, ElevenLabs, DeepL and AgentMail connectors every posting and narration step uses.\nSource: https://claude.com/changelog/mcp-tasks-on-claude-managed-agents",
+   "created_at": "2026-12-18T01:52:29Z"
+  },
+  {
+   "id": "platform-smart-reports-mcp",
+   "kind": "fyi",
+   "to": "mohammad",
+   "from": "keeper platform watch",
+   "title": "Platform change: Smart Reports MCP is now available in beta",
+   "summary": "17 Dec 2026 20:15Z (connectors). Could affect: the Publer, ElevenLabs, DeepL and AgentMail connectors every posting and narration step uses.",
+   "body": "Claude changelog, 17 Dec 2026 20:15Z\nSmart Reports MCP is now available in beta\n\nSmart Reports MCP lets Claude Enterprise admins ask Claude in a chat how their organization uses Claude.\n\nCould affect in our setup: the Publer, ElevenLabs, DeepL and AgentMail connectors every posting and narration step uses.\nSource: https://claude.com/changelog/smart-reports-mcp",
+   "created_at": "2026-12-18T08:27:35Z"
+  },
+  {
+   "id": "platform-claude-sheets-is-generally-available",
+   "kind": "fyi",
+   "to": "mohammad",
+   "from": "keeper platform watch",
+   "title": "Platform change: Claude Sheets is now generally available",
+   "summary": "17 Dec 2026 13:56Z (models). Could affect: the session models, the Haiku scout and the server grammar stage (ANTHROPIC_API_KEY).",
+   "body": "Claude changelog, 17 Dec 2026 13:56Z\nClaude Sheets is now generally available\n\nAsk for a tracker, budget, or financial model, and Claude builds a working sheet that you, your team, and Claude can edit together.\n\nCould affect in our setup: the session models, the Haiku scout and the server grammar stage (ANTHROPIC_API_KEY).\nSource: https://claude.com/changelog/claude-sheets-is-generally-available",
+   "created_at": "2026-12-18T12:02:35Z"
+  },
+  {
+   "id": "platform-your-library",
+   "kind": "fyi",
+   "to": "mohammad",
+   "from": "keeper platform watch",
+   "title": "Platform change: Your library is now available",
+   "summary": "18 Dec 2026 17:44Z (artifacts). Could affect: the inbox page and its stories database (ArtifactData writes from every run).",
+   "body": "Claude changelog, 18 Dec 2026 17:44Z\nYour library is now available\n\nYour library now keeps chats and artifacts together on Free, Pro, Max, and Ultra plans, on the web and Claude Desktop.\n\nCould affect in our setup: the inbox page and its stories database (ArtifactData writes from every run).\nSource: https://claude.com/changelog/your-library",
+   "created_at": "2026-12-19T05:52:24Z"
+  },
+  {
+   "id": "platform-government-usage-and-spend-views",
+   "kind": "fyi",
+   "to": "mohammad",
+   "from": "keeper platform watch",
+   "title": "Platform change: Usage and estimated spend views are now available in Claude for Government",
+   "summary": "18 Dec 2026 17:58Z (usage or limits). Could affect: how many runs, renders and narrated Reels a day the sessions can carry.",
+   "body": "Claude changelog, 18 Dec 2026 17:58Z\nUsage and estimated spend views are now available in Claude for Government\n\nOrganization Owners in Claude for Government can now see usage and estimated spend, and pull the same figures through the Analytics API, both in beta.\n\nCould affect in our setup: how many runs, renders and narrated Reels a day the sessions can carry.\nSource: https://claude.com/changelog/government-usage-and-spend-views",
+   "created_at": "2026-12-19T06:12:27Z"
+  },
+  {
+   "id": "platform-proxy-for-self-hosted-claude-code",
+   "kind": "fyi",
+   "to": "mohammad",
+   "from": "keeper platform watch",
+   "title": "Platform change: The self-hosted Agent Proxy for Claude Code is now available in beta",
+   "summary": "18 Dec 2026 21:13Z (Claude Code). Could affect: the Production 1 and 2 cloud sessions, their GitHub access (gh api) and the repo checkouts.",
+   "body": "Claude changelog, 18 Dec 2026 21:13Z\nThe self-hosted Agent Proxy for Claude Code is now available in beta\n\nThe self-hosted Agent Proxy for Claude Code is now in beta, and it lets sessions on your self-hosted runners use your internal APIs and tools without being given your services' credentials.\n\nCould affect in our setup: the Production 1 and 2 cloud sessions, their GitHub access (gh api) and the repo checkouts.\nSource: https://claude.com/changelog/proxy-for-self-hosted-claude-code",
+   "created_at": "2026-12-19T09:22:31Z"
+  },
+  {
+   "id": "platform-files-now-work-with-connectors",
+   "kind": "fyi",
+   "to": "mohammad",
+   "from": "keeper platform watch",
+   "title": "Platform change: Transfer files with connectors",
+   "summary": "18 Dec 2026 12:00Z (connectors). Could affect: the Publer, ElevenLabs, DeepL and AgentMail connectors every posting and narration step uses.",
+   "body": "Claude changelog, 18 Dec 2026 12:00Z\nTransfer files with connectors\n\nNow generally available, you can ask Claude to send your files to supported connected apps and save files from those apps.\n\nCould affect in our setup: the Publer, ElevenLabs, DeepL and AgentMail connectors every posting and narration step uses.\nSource: https://claude.com/changelog/files-now-work-with-connectors",
+   "created_at": "2026-12-19T17:22:26Z"
+  },
+  {
+   "id": "platform-mcp-tool-images-on-the-messages-api",
+   "kind": "fyi",
+   "to": "mohammad",
+   "from": "keeper platform watch",
+   "title": "Platform change: Claude can now see images returned through the MCP connector",
+   "summary": "18 Dec 2026 12:00Z (connectors). Could affect: the Publer, ElevenLabs, DeepL and AgentMail connectors every posting and narration step uses.",
+   "body": "Claude changelog, 18 Dec 2026 12:00Z\nClaude can now see images returned through the MCP connector\n\nIn beta on the Messages API, Claude now gets the actual image when a tool on a remote MCP server returns one, instead of a line of text.\n\nCould affect in our setup: the Publer, ElevenLabs, DeepL and AgentMail connectors every posting and narration step uses.\nSource: https://claude.com/changelog/mcp-tool-images-on-the-messages-api",
+   "created_at": "2026-12-19T17:22:26Z"
+  }
+ ]
+}

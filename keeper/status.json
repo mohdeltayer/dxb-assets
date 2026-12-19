@@ -1,0 +1,124 @@
+{
+ "generated_at": "2026-12-19T22:52:25Z",
+ "mode": "alarm-only",
+ "line": "overdue commitments: 0, at risk: 0",
+ "overdue": 0,
+ "at_risk": 0,
+ "six": [
+  "coverage: GAP 442 min since the last post (Sat 19 Dec 19:30 Dubai); build or bank; no-build is not an allowed outcome; watch-digest branch: seq 2017 at Sun 20 Dec 02:52 Dubai, 0 min old",
+  "closest promise to failure: none (every open promise is scheduled or held)",
+  "oldest owner request not started: not read by the keeper (the inbox is read by the sessions)",
+  "submissions with uncertain outcome: none",
+  "destinations that failed independently: none",
+  "confirmed future coverage: none scheduled",
+  "published posts not yet in the shared log: none",
+  "bank: at risk, 0 undated ready Reels (minimum 6), 5 ready but tied to one day not counted",
+  "publer: not read (no key file; evidence from production only)",
+  "build desk: paused (ops/cadence.json build_desk); no started-line or release alarms",
+  "build started line: board not read (no token for dxb-queue)",
+  "hop alarm slip: 2026-12-17-gungrave-gore-blood-heat-march-25-2027-sega on the desk 3726 min, not built: quick_only",
+  "hop alarm slip: 2026-12-18-dave-the-diver-official-mod-kit-curseforge on the desk 2261 min, not built: quick_only",
+  "hop alarm slip: 2026-12-18-dragon-quest-monsters-4-free-update-early-jan-2027 on the desk 2320 min, not built: quick_only",
+  "hop alarm slip: 2026-12-18-heroes-might-magic-olden-era-dragons-update on the desk 2081 min, not built: tray",
+  "hop alarm slip: 2026-12-18-palworld-epic-store-removed-fortnite-collab-canceled on the desk 2141 min, not built: quick_only",
+  "hop alarm slip: 2026-12-18-steam-winter-sale-2026-starts-jan-4 on the desk 2440 min, not built: quick_only",
+  "hop alarm slip: 2026-12-18-toxic-crusaders-steam-april-1-2027-demo on the desk 2192 min, not built: quick_only",
+  "hop alarm slip: 2026-12-18-zelda-movie-nintendo-direct-dec-22-nintendo on the desk 1964 min, not built: tray",
+  "hop alarm slip: 2026-12-19-1000xresist-free-epic-24-hours on the desk 339 min, not built: quick_only",
+  "hop alarm slip: 2026-12-19-halo-film-warcraft-series-skydance-xbox-wire on the desk 1242 min, not built: quick_only",
+  "hop alarm slip: 2026-12-19-myriasands-deckbuilder-rpg-pc-mobile-2027-nyota-games on the desk 1124 min, not built: quick_only"
+ ],
+ "rows": [
+  {
+   "id": "tga-2026-nominees-1700",
+   "title": "The Game Awards 2026 nominees reveal: list Reel (GOTY nominees) and most-nominated numbers Reel, T0, names from the official stream or thegameawards.com only",
+   "kind": "breaking",
+   "slot": "Tue 17 Nov 21:00 to 22:00 Dubai (17:00Z to 18:00Z), reserved",
+   "slot_dubai": null,
+   "fallback": "card-only",
+   "held": false,
+   "production": "queued",
+   "delivery": {
+    "instagram": "not_submitted",
+    "x": "not_submitted",
+    "threads": "not_submitted"
+   },
+   "stage": "no slot",
+   "commitment": "open",
+   "alarm": "bad-row",
+   "note": "row has no readable slot",
+   "minutes_to_slot": null,
+   "would_apply": null
+  }
+ ],
+ "bank_ready": 0,
+ "watch_digest": {
+  "line": "watch-digest branch: seq 2017 at Sun 20 Dec 02:52 Dubai, 0 min old",
+  "seq": 2017
+ },
+ "coverage": "coverage: GAP 442 min since the last post (Sat 19 Dec 19:30 Dubai); build or bank; no-build is not an allowed outcome; watch-digest branch: seq 2017 at Sun 20 Dec 02:52 Dubai, 0 min old",
+ "coverage_gap_min": 442,
+ "desk": [
+  "build desk: paused (ops/cadence.json build_desk); no started-line or release alarms",
+  "build started line: board not read (no token for dxb-queue)"
+ ],
+ "commitments_sha": "a30d55e7f899",
+ "alarms_now": [],
+ "hop": [
+  {
+   "kind": "slip",
+   "line": "2026-12-17-gungrave-gore-blood-heat-march-25-2027-sega on the desk 3726 min, not built: quick_only",
+   "clears": "the writer fixes the slip and pushes it (the server picks it up), or adds \"dropped\": \"<reason>\""
+  },
+  {
+   "kind": "slip",
+   "line": "2026-12-18-dave-the-diver-official-mod-kit-curseforge on the desk 2261 min, not built: quick_only",
+   "clears": "the writer fixes the slip and pushes it (the server picks it up), or adds \"dropped\": \"<reason>\""
+  },
+  {
+   "kind": "slip",
+   "line": "2026-12-18-dragon-quest-monsters-4-free-update-early-jan-2027 on the desk 2320 min, not built: quick_only",
+   "clears": "the writer fixes the slip and pushes it (the server picks it up), or adds \"dropped\": \"<reason>\""
+  },
+  {
+   "kind": "slip",
+   "line": "2026-12-18-heroes-might-magic-olden-era-dragons-update on the desk 2081 min, not built: tray",
+   "clears": "the writer fixes the slip and pushes it (the server picks it up), or adds \"dropped\": \"<reason>\""
+  },
+  {
+   "kind": "slip",
+   "line": "2026-12-18-palworld-epic-store-removed-fortnite-collab-canceled on the desk 2141 min, not built: quick_only",
+   "clears": "the writer fixes the slip and pushes it (the server picks it up), or adds \"dropped\": \"<reason>\""
+  },
+  {
+   "kind": "slip",
+   "line": "2026-12-18-steam-winter-sale-2026-starts-jan-4 on the desk 2440 min, not built: quick_only",
+   "clears": "the writer fixes the slip and pushes it (the server picks it up), or adds \"dropped\": \"<reason>\""
+  },
+  {
+   "kind": "slip",
+   "line": "2026-12-18-toxic-crusaders-steam-april-1-2027-demo on the desk 2192 min, not built: quick_only",
+   "clears": "the writer fixes the slip and pushes it (the server picks it up), or adds \"dropped\": \"<reason>\""
+  },
+  {
+   "kind": "slip",
+   "line": "2026-12-18-zelda-movie-nintendo-direct-dec-22-nintendo on the desk 1964 min, not built: tray",
+   "clears": "the writer fixes the slip and pushes it (the server picks it up), or adds \"dropped\": \"<reason>\""
+  },
+  {
+   "kind": "slip",
+   "line": "2026-12-19-1000xresist-free-epic-24-hours on the desk 339 min, not built: quick_only",
+   "clears": "the writer fixes the slip and pushes it (the server picks it up), or adds \"dropped\": \"<reason>\""
+  },
+  {
+   "kind": "slip",
+   "line": "2026-12-19-halo-film-warcraft-series-skydance-xbox-wire on the desk 1242 min, not built: quick_only",
+   "clears": "the writer fixes the slip and pushes it (the server picks it up), or adds \"dropped\": \"<reason>\""
+  },
+  {
+   "kind": "slip",
+   "line": "2026-12-19-myriasands-deckbuilder-rpg-pc-mobile-2027-nyota-games on the desk 1124 min, not built: quick_only",
+   "clears": "the writer fixes the slip and pushes it (the server picks it up), or adds \"dropped\": \"<reason>\""
+  }
+ ]
+}
