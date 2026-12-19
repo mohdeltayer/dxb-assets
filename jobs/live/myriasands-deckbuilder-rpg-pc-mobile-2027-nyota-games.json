@@ -89,10 +89,10 @@
  "lines": [
   [
    1,
-   2,
+   4,
    [
     [
-     "كشف استوديو Nyota Games\nعن لعبته الأولى، وهي لعبة تقمص",
+     "كشف استوديو Nyota Games\nعن لعبته الأولى، وهي لعبة تقمص\nأدوار فانتازية تجمع بين بناء الأوراق",
      {
       "size": 54
      }
@@ -100,23 +100,11 @@
    ]
   ],
   [
-   3,
    5,
-   [
-    [
-     "أدوار فانتازية تجمع بين بناء\nالأوراق والاستكشاف بنمط الروغلايك",
-     {
-      "size": 54
-     }
-    ]
-   ]
-  ],
-  [
    6,
-   7,
    [
     [
-     "وتصدر على الحاسب\nوالهواتف في 2027",
+     "والاستكشاف بنمط الروغلايك\nوتصدر على الحاسب",
      {
       "size": 54
      }
@@ -124,11 +112,11 @@
    ]
   ],
   [
-   8,
+   7,
    10,
    [
     [
-     "وبدأ التسجيل في أول تجربة\nمغلقة، ويستمر حتى 14 فبراير",
+     "والهواتف في 2027 وبدأ التسجيل في أول\nتجربة مغلقة، ويستمر حتى 14 فبراير",
      {
       "size": 54
      }
@@ -140,7 +128,7 @@
   [
    0,
    10,
-   "المصدر: بيان Nyota Games،\nولقطات من Nyota Games",
+   "المصدر: بيان Nyota Games · اللقطات: Nyota Games",
    {
     "size": 40,
     "band": true
@@ -211,12 +199,13 @@
  },
  "text_fit": {
   "fitted": true,
-  "result": "pass"
+  "result": "fixed"
  },
  "stations": {
   "text_fit": {
-   "result": "pass",
-   "at": "2026-12-19T04:08:45Z"
+   "result": "fixed",
+   "at": "2026-12-19T04:17:06Z",
+   "what": "lines 1-4: re-broken at whole clauses; lines 1-4: a long clause re-broken at a phrase boundary; lines 1-4: reading time: two whole clauses share one line; lines 1-4: reading time: a line is still short of its shots; the render lengthens the"
   },
   "assets": {
    "result": "fixed",
@@ -249,6 +238,12 @@
    "result": "pass",
    "at": "2026-12-19T04:08:52Z",
    "station": "sound"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-19T04:17:06Z",
+   "what": "lines 1-4: re-broken at whole clauses; lines 1-4: a long clause re-broken at a phrase boundary; lines 1-4: reading time: two whole clauses share one line; lines 1-4: reading time: a line is still short of its shots; the render lengthens the",
+   "station": "text_fit"
   }
  ],
  "max_zoom": 2.0,
