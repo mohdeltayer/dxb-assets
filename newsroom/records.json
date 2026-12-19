@@ -140,34 +140,68 @@
   "forms": {
    "quick": {
     "slot": "2026-12-19T08:30:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": "2026-12-19T08:30:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "story scheduled for 2026-12-19T08:30:00+04:00",
-  "since": "2026-12-19T04:17:14Z",
+  "note": "quick live 2026-12-19T04:30:05Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-19T04:30:05Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2026-12-19T04:30:26Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-19T04:30:05Z",
+  "quick_at": "2026-12-19T04:30:05Z",
+  "since": "2026-12-19T04:30:05Z",
   "slot": "2026-12-19T08:30:00+04:00",
-  "state": "scheduled"
+  "state": "published",
+  "story_at": "2026-12-19T04:30:26Z"
  },
  "2026-12-19-naruto-ninja-duel-mobile-2027-bandai-namco": {
   "commission": "quick",
   "forms": {
    "quick": {
     "slot": "2026-12-19T07:25:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": null,
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "over 2 h past its slot 2026-12-19T07:25:00+04:00 with no proof of publish (was: scheduled)",
-  "since": "2026-12-19T05:27:34Z",
+  "note": "quick live 2026-12-19T03:25:04Z (was: overdue)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-19T03:25:04Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2026-12-19T03:25:12Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-19T03:25:04Z",
+  "quick_at": "2026-12-19T03:25:04Z",
+  "since": "2026-12-19T03:25:04Z",
   "slot": "2026-12-19T07:25:00+04:00",
-  "state": "overdue"
+  "state": "published",
+  "story_at": "2026-12-19T03:25:12Z"
  },
  "2026-12-19-vampire-party-free-48-hours-steam-poncle": {
   "commission": "reel",
