@@ -73,6 +73,30 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-19T10:19:08Z",
+   "by": "final-viewer-fate-extra-record-demo-out-ps5",
+   "file": "fate-extra-record-demo-out-ps5-reel-v1.mp4",
+   "sha": "a68f9525c2bd167ddba5d9baf81b3262bf3685212efb1411c95faf9fd19ff273",
+   "cap_hash": "33cb2c72fe425305c483eb735bd50974357345c732c208cb19b44a9419534050",
+   "believes": [
+    "The Fate/Extra Record demo is now available on PS5 in the PlayStation Store, announced officially",
+    "The demo lets you play the first week of the story and saves carry over to the full game",
+    "The full game releases on 28 January"
+   ],
+   "faults": [
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "frame 3.0s, 5.5s, 8.0s, 13.0s, 15.5s, 18.0s",
+     "text": "English subtitles burnt into the trailer footage (e.g. 'Who is he to insult my Master like that?', 'I will be with you until the very end', Shinji Matou dialogue)",
+     "why": "Burnt-in subtitles come from the source trailer/game footage, not the Reel; they are readable and do not contradict the source. Minor.",
+     "owner": "text_fit"
+    }
+   ],
+   "notes": [],
+   "result": "sent_back"
   }
  ]
 }
