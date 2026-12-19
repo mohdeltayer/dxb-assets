@@ -1,10 +1,28 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-19T19:52:06Z",
- "seq": 2012,
+ "generated_at": "2026-12-19T20:05:20Z",
+ "seq": 2013,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 51109,
+   "source": "Marvel Entertainment (YouTube)",
+   "source_kind": "youtube",
+   "title": "Let's get started.",
+   "url": "https://www.youtube.com/shorts/zm2N_Ao5MCc",
+   "published": "2026-12-19T19:45Z",
+   "first_seen": "2026-12-19T20:05:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i3.ytimg.com/vi/zm2N_Ao5MCc/hqdefault.jpg"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 2013
+  }
+ ],
  "recent": [
   {
    "id": 50965,
@@ -251,42 +269,13 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1979
-  },
-  {
-   "id": 50403,
-   "source": "Xbox Wire",
-   "source_kind": "official",
-   "title": "CarX Street Beyond the Limits Arrives with Elite Tournaments",
-   "url": "https://news.xbox.com/en-us/2026/12/18/carx-street-beyond-the-limits-arrives-with-elite-tournaments/",
-   "published": "2026-12-18T20:00Z",
-   "first_seen": "2026-12-18T20:00:14Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Street_PC_1_17_0_1920x1080_screen_01-50587a6d1c5cc02206b2.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Street_PC_1_17_0_1920x1080_screen_06-4f13bfa1ac8b1d36e3a8.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Street_PC_1_17_0_1920x1080_screen_07-805fd807f5dcfc9e9bde.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://store-images.s-microsoft.com/image/apps.44727.13748475895353384.edb6d90f-93c0-4d7c-9f8f-8df10f7bd832.b08ee5d4-a5b0-4673-a378-61ab8252841f?w=400&h=600"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1978
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-19T19:50:24Z",
+  "last_poll_at": "2026-12-19T20:05:14Z",
   "sources_enabled": 112,
-  "sources_ok": 110,
+  "sources_ok": 111,
   "sources_failing": 0,
   "failed": []
  }
