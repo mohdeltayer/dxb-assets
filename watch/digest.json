@@ -1,66 +1,76 @@
 {
  "schema": 1,
  "file": "digest",
- "generated_at": "2026-12-19T20:52:13Z",
- "seq": 2015,
+ "generated_at": "2026-12-19T21:52:13Z",
+ "seq": 2016,
  "kind": "hourly",
- "since": "2026-12-19T19:52:06Z",
+ "since": "2026-12-19T20:52:13Z",
  "official": [
   {
-   "id": 51120,
-   "source": "Marvel Entertainment (YouTube)",
-   "source_kind": "youtube",
-   "title": "All hail Doom. Avengers: Doomsday is the #1 movie in the world.",
-   "url": "https://www.youtube.com/shorts/y8vFyRJViVQ",
-   "published": "2026-12-19T20:30Z",
-   "first_seen": "2026-12-19T20:40:14Z",
-   "media": [
+   "id": 51134,
+   "source": "Square Enix (Google News)",
+   "source_kind": "gnews",
+   "title": "FINAL FANTASY VII - Square Enix Store",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOalJ2OW9BZUJ6SkNocHRhMW9fUzZnVDI4bE92ZFZwblFkb2c0SnBObnd2ckhtSGpURkpRYmluU2JVOUdNREh0VDFzOVBFcndWMkxEZ1NCa1ZDV3VzTDJNVXlJZXMyLWhyUDdnSnd2SmdxbzNPUWdsNklSb3NITnMzQi1jNXM?oc=5",
+   "published": "2026-12-19T11:24Z",
+   "first_seen": "2026-12-19T21:40:14Z",
+   "media": [],
+   "breaking_source": false,
+   "breaking_seq": null,
+   "digest_seq": 2016,
+   "big": true,
+   "big_reason": "names Final Fantasy (watch list)",
+   "footage": [
     {
-     "type": "image",
-     "url": "https://i2.ytimg.com/vi/y8vFyRJViVQ/hqdefault.jpg"
+     "link": "https://video.akamai.steamstatic.com/store_trailers/3837340/97986851/842d97bb1ed7f7d0335d71b0e1672bdd5789f02d/1770600384/hls_264_master.m3u8?t=1771952618",
+     "from": "steam",
+     "resolution": "1920x1080",
+     "length": 60.0,
+     "job": {
+      "file": "final-fantasy-vii-esrb-en-gameplay.mp4",
+      "steam": 3837340,
+      "trailer": "ESRB EN - gameplay",
+      "start": 0,
+      "seconds": 120,
+      "trailer_id": "3837340"
+     },
+     "decode_clean": true,
+     "checked": true,
+     "logo": "clean"
     }
    ],
-   "breaking_source": true,
-   "breaking_seq": 2014,
-   "digest_seq": 2015,
-   "big": true,
-   "big_reason": "names DOOM (watch list)",
-   "footage": "none",
    "footage_meta": {
-    "game": "All hail Doom. Avengers: Doomsday is the #1 movie in the world.",
+    "game": "FINAL FANTASY VII",
     "looked": [
-     "Steam (no match for 'All hail Doom. Avengers: Doomsday is the #1 movie in the world.')"
-    ]
+     "Steam (app 3837340)"
+    ],
+    "rejected": []
    }
   },
   {
-   "id": 51109,
-   "source": "Marvel Entertainment (YouTube)",
-   "source_kind": "youtube",
-   "title": "Let's get started.",
-   "url": "https://www.youtube.com/shorts/zm2N_Ao5MCc",
-   "published": "2026-12-19T19:45Z",
-   "first_seen": "2026-12-19T20:05:14Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i3.ytimg.com/vi/zm2N_Ao5MCc/hqdefault.jpg"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 2013,
-   "digest_seq": 2015,
+   "id": 51133,
+   "source": "Famitsu",
+   "source_kind": "page",
+   "title": "実写映画版『SHIROBAKO』メインキャスト5人は乃木坂46メンバーに。みゃーもり役は賀喜遥香。アニメ制作に情熱を燃やす女性たちを演じる",
+   "url": "https://www.famitsu.com/article/202612/98009",
+   "published": null,
+   "first_seen": "2026-12-19T21:35:04Z",
+   "media": [],
+   "breaking_source": false,
+   "breaking_seq": null,
+   "digest_seq": 2016,
    "big": false
   }
  ],
  "outlets": [
   {
-   "count": 3,
-   "published": "2026-12-19T19:41Z",
-   "title": "Megabonk Creator Finally Reveals Their Secret Identity",
-   "url": "https://www.polygon.com/megabonk-vedinad-creator-dani-revealed/",
+   "count": 4,
+   "published": "2026-12-19T19:28Z",
+   "title": "Megabonk Developer's Secret Identity Revealed to Be YouTuber DaniDev",
+   "url": "https://www.ign.com/articles/megabonk-developers-secret-identity-revealed-to-be-youtuber-danidev",
    "sources": [
     "Destructoid",
+    "IGN",
     "Polygon",
     "Steam News (hub)"
    ],
@@ -68,10 +78,16 @@
    "media": [
     {
      "type": "image",
-     "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/09/knight.jpg"
+     "url": "https://assets-prd.ignimgs.com/2025/10/06/megabonk-quickreview-blogroll-1759785792647.jpg"
     }
    ],
    "items": [
+    {
+     "source": "IGN",
+     "title": "Megabonk Developer's Secret Identity Revealed to Be YouTuber DaniDev",
+     "url": "https://www.ign.com/articles/megabonk-developers-secret-identity-revealed-to-be-youtuber-danidev",
+     "published": "2026-12-19T19:28Z"
+    },
     {
      "source": "Polygon",
      "title": "Megabonk Creator Finally Reveals Their Secret Identity",
@@ -92,67 +108,40 @@
     }
    ],
    "big": true,
-   "big_reason": "3 outlets within 2 hours",
+   "big_reason": "4 outlets within 2 hours",
    "footage": "none",
    "footage_meta": {
-    "game": "Megabonk Creator Finally",
+    "game": "Megabonk Developer's Secret Identity",
     "looked": [
-     "Steam (no match for 'Megabonk Creator Finally')"
+     "Steam (no match for \"Megabonk Developer's Secret Identity\")"
     ]
    }
   },
   {
-   "count": 2,
-   "published": "2026-12-19T17:00Z",
-   "title": "Of course The Blood of Dawnwalker won Best RPG at The Game Awards—it's the conventional pick",
-   "url": "https://www.pcgamer.com/games/rpg/of-course-the-blood-of-dawnwalker-won-best-rpg-at-the-game-awards-its-the-conventional-pick/",
+   "count": 1,
+   "published": "2026-12-19T21:33Z",
+   "title": "Your life is literally your money in Coinflict, a competitive Pokemon influenced roguelite RPG about betting it all on the contents of your wallet",
+   "url": "https://www.rockpapershotgun.com/your-life-is-literally-your-money-in-coinflict-a-competitive-pokemon-influenced-roguelite-rpg-about-betting-it-all-on-the-contents-of-your-wallet",
    "sources": [
-    "PC Gamer",
-    "Steam News (hub)"
+    "Rock Paper Shotgun"
    ],
    "ar_relay": false,
    "media": [
     {
      "type": "image",
-     "url": "https://cdn.mos.cms.futurecdn.net/DcXuqGA5nFsLVHWEtHP64d-1920-80.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://cdn.mos.cms.futurecdn.net/ckZUwfxbakq5yXMJMfSmBW-1920-80.png"
-    },
-    {
-     "type": "image",
-     "url": "https://cdn.mos.cms.futurecdn.net/CUXsZt3zZgszJMhs78Y52G-1920-80.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://cdn.mos.cms.futurecdn.net/5wgbndFhTNAgEjedLRiHTK-1920-80.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://cdn.mos.cms.futurecdn.net/xBvMyyTKsr7tJFmSV7naRn-1920-80.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://cdn.mos.cms.futurecdn.net/f2wevQQK2ztHPfa53T8Xec-1920-80.jpg"
+     "url": "https://assetsio.gnwcdn.com/coinflict.jpg?width=690&quality=85&format=jpg&auto=webp"
     }
    ],
    "items": [
     {
-     "source": "PC Gamer",
-     "title": "Of course The Blood of Dawnwalker won Best RPG at The Game Awards—it's the conventional pick",
-     "url": "https://www.pcgamer.com/games/rpg/of-course-the-blood-of-dawnwalker-won-best-rpg-at-the-game-awards-its-the-conventional-pick/",
-     "published": "2026-12-19T17:00Z"
-    },
-    {
-     "source": "Steam News (hub)",
-     "title": "Vote The Blood of Dawnwalker in the Steam Awards 2026!",
-     "url": "https://store.steampowered.com/news/app/3751260/view/681895907197714932",
-     "published": "2026-12-19T20:26Z"
+     "source": "Rock Paper Shotgun",
+     "title": "Your life is literally your money in Coinflict, a competitive Pokemon influenced roguelite RPG about betting it all on the contents of your wallet",
+     "url": "https://www.rockpapershotgun.com/your-life-is-literally-your-money-in-coinflict-a-competitive-pokemon-influenced-roguelite-rpg-about-betting-it-all-on-the-contents-of-your-wallet",
+     "published": "2026-12-19T21:33Z"
     }
    ],
    "big": true,
-   "big_reason": "names The Game Awards (watch list)",
+   "big_reason": "names Pokemon (watch list)",
    "footage": "none",
    "footage_meta": {
     "game": "",
@@ -163,42 +152,62 @@
   },
   {
    "count": 1,
-   "published": "2026-12-19T20:30Z",
-   "title": "Newly Discovered GTA 6 Glitch Lets You Keep And Customize The Tank",
-   "url": "https://kotaku.com/newly-discovered-gta-6-glitch-lets-you-keep-and-customize-the-tank-2001011124",
+   "published": "2026-12-19T21:01Z",
+   "title": "أفضل منشورات وحسابات Snapmatic التي ينبغي متابعتها في GTA 6",
+   "url": "https://www.saudigamer.com/gta-6-best-snapmatic-posts-users/",
    "sources": [
-    "Kotaku"
+    "Saudi Gamer (AR)"
    ],
-   "ar_relay": false,
+   "ar_relay": true,
    "media": [
     {
      "type": "image",
-     "url": "https://kotaku.com/app/uploads/2026/11/gta-6-1-1280x720.jpg"
+     "url": "https://www.saudigamer.com/wp-content/uploads/2026/12/1-33.webp"
+    },
+    {
+     "type": "image",
+     "url": "https://www.saudigamer.com/wp-content/uploads/2026/12/2-27.webp"
+    },
+    {
+     "type": "image",
+     "url": "https://www.saudigamer.com/wp-content/uploads/2026/12/3-25.webp"
+    },
+    {
+     "type": "image",
+     "url": "https://www.saudigamer.com/wp-content/uploads/2026/12/4-18.webp"
+    },
+    {
+     "type": "image",
+     "url": "https://www.saudigamer.com/wp-content/uploads/2026/12/5-14.webp"
+    },
+    {
+     "type": "image",
+     "url": "https://www.saudigamer.com/wp-content/uploads/2026/12/6-9.webp"
     }
    ],
    "items": [
     {
-     "source": "Kotaku",
-     "title": "Newly Discovered GTA 6 Glitch Lets You Keep And Customize The Tank",
-     "url": "https://kotaku.com/newly-discovered-gta-6-glitch-lets-you-keep-and-customize-the-tank-2001011124",
-     "published": "2026-12-19T20:30Z"
+     "source": "Saudi Gamer (AR)",
+     "title": "أفضل منشورات وحسابات Snapmatic التي ينبغي متابعتها في GTA 6",
+     "url": "https://www.saudigamer.com/gta-6-best-snapmatic-posts-users/",
+     "published": "2026-12-19T21:01Z"
     }
    ],
    "big": true,
    "big_reason": "names GTA (watch list)",
    "footage": "none",
    "footage_meta": {
-    "game": "Newly Discovered GTA 6 Glitch Lets You Keep And Customize The Tank",
+    "game": "أفضل منشورات وحسابات Snapmatic التي ينبغي متابعتها في GTA 6",
     "looked": [
-     "Steam (no match for 'Newly Discovered GTA 6 Glitch Lets You Keep And Customize The Tank')"
+     "Steam (no match for 'أفضل منشورات وحسابات Snapmatic التي ينبغي متابعتها في GTA 6')"
     ]
    }
   },
   {
    "count": 1,
-   "published": "2026-12-18T22:10Z",
-   "title": "World of Warcraft: Forever Hotfix Is Now Live With 2 New Cosmetics",
-   "url": "https://store.steampowered.com/news/group/1450625/view/240543238432228021",
+   "published": "2026-12-19T21:01Z",
+   "title": "New Starfield Mod is a Game-Changer",
+   "url": "https://store.steampowered.com/news/group/1450625/view/240543238432228155",
    "sources": [
     "Steam News (hub)"
    ],
@@ -206,131 +215,60 @@
    "media": [
     {
      "type": "image",
-     "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/12/world-of-warcraft-forever-4k-forest-gathering-artwork-with-game-logo-composite.jpg"
+     "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/12/starfield-ray-tracing-mod.jpg"
     }
    ],
    "items": [
     {
      "source": "Steam News (hub)",
-     "title": "World of Warcraft: Forever Hotfix Is Now Live With 2 New Cosmetics",
-     "url": "https://store.steampowered.com/news/group/1450625/view/240543238432228021",
-     "published": "2026-12-18T22:10Z"
-    },
-    {
-     "source": "Steam News (hub)",
-     "title": "World of Warcraft: Forever Patch Adds New Raid Items",
-     "url": "https://store.steampowered.com/news/group/1450625/view/240543238432228094",
-     "published": "2026-12-19T13:11Z"
-    },
-    {
-     "source": "Steam News (hub)",
-     "title": "World of Warcraft Officially Adding 2 Long-Requested Customization Options in New Patch",
-     "url": "https://store.steampowered.com/news/group/1450625/view/240543238432228132",
-     "published": "2026-12-19T17:01Z"
-    },
-    {
-     "source": "Steam News (hub)",
-     "title": "World of Warcraft: Forever Players Discover Brand-New Secret Quest Chain",
-     "url": "https://store.steampowered.com/news/group/1450625/view/240543238432228149",
-     "published": "2026-12-19T20:01Z"
+     "title": "New Starfield Mod is a Game-Changer",
+     "url": "https://store.steampowered.com/news/group/1450625/view/240543238432228155",
+     "published": "2026-12-19T21:01Z"
     }
    ],
    "big": true,
-   "big_reason": "names World of Warcraft (watch list)",
+   "big_reason": "names Starfield (watch list)",
    "footage": "none",
    "footage_meta": {
-    "game": "World of Warcraft: Forever Hotfix Is Now Live With 2 New Cosmetics",
+    "game": "New Starfield Mod is a Game-Changer",
     "looked": [
-     "Steam (no match for 'World of Warcraft: Forever Hotfix Is Now Live With 2 New Cosmetics')"
+     "Steam (no match for 'New Starfield Mod is a Game-Changer')"
     ]
    }
   },
   {
    "count": 1,
-   "published": "2026-12-19T20:00Z",
-   "title": "Feature: Going Platinum: God of War Ragnarok, a Tremendous Sequel and a Pleasure to Plat",
-   "url": "https://www.pushsquare.com/features/going-platinum-god-of-war-ragnarok-a-tremendous-sequel-and-a-pleasure-to-plat",
-   "sources": [
-    "Push Square"
-   ],
-   "ar_relay": false,
-   "media": [
-    {
-     "type": "image",
-     "url": "https://images.pushsquare.com/a7c0c9111738a/small.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://images.pushsquare.com/a7c0c9111738a/large.jpg"
-    }
-   ],
-   "items": [
-    {
-     "source": "Push Square",
-     "title": "Feature: Going Platinum: God of War Ragnarok, a Tremendous Sequel and a Pleasure to Plat",
-     "url": "https://www.pushsquare.com/features/going-platinum-god-of-war-ragnarok-a-tremendous-sequel-and-a-pleasure-to-plat",
-     "published": "2026-12-19T20:00Z"
-    }
-   ],
-   "big": true,
-   "big_reason": "names God of War (watch list)",
-   "footage": "none",
-   "footage_meta": {
-    "game": "",
-    "looked": [
-     "Steam (no match for '')"
-    ]
-   }
-  },
-  {
-   "count": 1,
-   "published": "2026-12-19T19:51Z",
-   "title": "Zelda Meets Hades In Action RPG Available For 90% Off",
-   "url": "https://store.steampowered.com/news/group/38666666/view/759583093144159038",
-   "sources": [
-    "Steam News (hub)"
-   ],
-   "ar_relay": false,
-   "media": [
-    {
-     "type": "image",
-     "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/sparklite-game.jpg"
-    }
-   ],
-   "items": [
-    {
-     "source": "Steam News (hub)",
-     "title": "Zelda Meets Hades In Action RPG Available For 90% Off",
-     "url": "https://store.steampowered.com/news/group/38666666/view/759583093144159038",
-     "published": "2026-12-19T19:51Z"
-    }
-   ],
-   "big": true,
-   "big_reason": "names Zelda (watch list)",
-   "footage": "none",
-   "footage_meta": {
-    "game": "Zelda Meets Hades In Action RPG Available For 90% Off",
-    "looked": [
-     "Steam (no match for 'Zelda Meets Hades In Action RPG Available For 90% Off')"
-    ]
-   }
-  },
-  {
-   "count": 1,
-   "published": "2026-12-19T19:48Z",
-   "title": "قبلة بين جيسون ولوسيا قد تكون أقوى وسيلة للهروب من الشرطة في GTA 6",
-   "url": "https://www.saudigamer.com/gta-6-players-discover-jason-and-lucia-kissing-hack-to-evade-cops/",
+   "published": "2026-12-19T21:00Z",
+   "title": "الجانب المظلم لولاية ليونيدا: أشباح وأسرار مرعبة في GTA 6",
+   "url": "https://www.saudigamer.com/ghosts-and-terrifying-secrets-in-gta-6/",
    "sources": [
     "Saudi Gamer (AR)"
    ],
    "ar_relay": true,
-   "media": [],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://www.saudigamer.com/wp-content/uploads/2026/12/fire-cleanses-gta-6-1400x788.webp"
+    },
+    {
+     "type": "image",
+     "url": "https://www.saudigamer.com/wp-content/uploads/2026/12/a396fe222c74eccfc77524e32c34358c.webp"
+    },
+    {
+     "type": "image",
+     "url": "https://www.saudigamer.com/wp-content/uploads/2026/12/maxresdefault-2.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://www.saudigamer.com/wp-content/uploads/2026/12/ghost-ship-gta-6-easter-egg-1400x1050.avif"
+    }
+   ],
    "items": [
     {
      "source": "Saudi Gamer (AR)",
-     "title": "قبلة بين جيسون ولوسيا قد تكون أقوى وسيلة للهروب من الشرطة في GTA 6",
-     "url": "https://www.saudigamer.com/gta-6-players-discover-jason-and-lucia-kissing-hack-to-evade-cops/",
-     "published": "2026-12-19T19:48Z"
+     "title": "الجانب المظلم لولاية ليونيدا: أشباح وأسرار مرعبة في GTA 6",
+     "url": "https://www.saudigamer.com/ghosts-and-terrifying-secrets-in-gta-6/",
+     "published": "2026-12-19T21:00Z"
     }
    ],
    "big": true,
@@ -353,183 +291,235 @@
     }
    ],
    "footage_meta": {
-    "game": "قبلة بين جيسون ولوسيا قد تكون أقوى وسيلة للهروب من الشرطة في GTA 6",
+    "game": "الجانب المظلم لولاية ليونيدا: أشباح وأسرار مرعبة في GTA 6",
     "looked": [
      "IGN https://www.ign.com/videos/jason-duval-is-credited-on-the-official-real-dimez-song-release-from-gta-6",
-     "Steam (no match for 'قبلة بين جيسون ولوسيا قد تكون أقوى وسيلة للهروب من الشرطة في GTA 6')"
+     "Steam (no match for 'الجانب المظلم لولاية ليونيدا: أشباح وأسرار مرعبة في GTA 6')"
     ],
     "rejected": []
    }
   },
   {
    "count": 1,
-   "published": "2026-12-19T20:18Z",
-   "title": "مبتكر Naruto يكشف تفاصيل القصة المصورة الجديدة ويعد بإصدارها في عام 2027",
-   "url": "https://me.ign.com/ar/naruto-2/198573/mbtkr-naruto-ykshf-tfsyl-lqs-lmswr-ljdyd-wyd-bsdrh-fy-m-2027",
+   "published": "2026-12-19T20:56Z",
+   "title": "لعبة The Witcher 4 ستخفي أسرارًا لن تنكشف إلا بعد سنوات!",
+   "url": "https://www.vga4a.com/archives/343701",
    "sources": [
-    "IGN Middle East (AR)"
+    "VGA4A (AR)"
    ],
    "ar_relay": true,
    "media": [
     {
      "type": "image",
-     "url": "https://sm.ign.com/ign_mear/news/n/naruto-cre/naruto-creator-reveals-story-details-for-new-manga-promises_9ehb.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://sm.ign.com/t/ign_mear/news/n/naruto-cre/naruto-creator-reveals-story-details-for-new-manga-promises_9ehb.640.jpg"
+     "url": "https://i0.wp.com/www.vga4a.com/wp-content/uploads/2026/12/Screenshot-2026-12-11-022121.webp?fit=1348%2C765&ssl=1"
     }
    ],
    "items": [
     {
-     "source": "IGN Middle East (AR)",
-     "title": "مبتكر Naruto يكشف تفاصيل القصة المصورة الجديدة ويعد بإصدارها في عام 2027",
-     "url": "https://me.ign.com/ar/naruto-2/198573/mbtkr-naruto-ykshf-tfsyl-lqs-lmswr-ljdyd-wyd-bsdrh-fy-m-2027",
-     "published": "2026-12-19T20:18Z"
+     "source": "VGA4A (AR)",
+     "title": "لعبة The Witcher 4 ستخفي أسرارًا لن تنكشف إلا بعد سنوات!",
+     "url": "https://www.vga4a.com/archives/343701",
+     "published": "2026-12-19T20:56Z"
     }
    ],
-   "big": false
+   "big": true,
+   "big_reason": "names The Witcher (watch list)",
+   "footage": "none",
+   "footage_meta": {
+    "game": "لعبة The Witcher 4 ستخفي أسرارًا لن تنكشف إلا بعد سنوات!",
+    "looked": [
+     "Steam (no match for 'لعبة The Witcher 4 ستخفي أسرارًا لن تنكشف إلا بعد سنوات!')"
+    ]
+   }
   },
   {
-   "count": 1,
-   "published": "2026-12-19T20:18Z",
-   "title": "IGN Awards 2026: The Best Anime Series of the Year",
-   "url": "https://me.ign.com/ar/witch-hat-atelier/198325/ign-awards-2026-the-best-anime-series-of-the-year",
+   "count": 4,
+   "published": "2026-12-18T23:22Z",
+   "title": "Valve won't let Steam devs set up alternatives to the Next Fest it canceled amid flood of AI slop",
+   "url": "https://www.gamesradar.com/games/valve-says-it-wont-let-steam-devs-set-up-alternatives-to-the-next-fest-it-canceled-as-ai-slop-floods-the-store/",
    "sources": [
-    "IGN Middle East (AR)"
-   ],
-   "ar_relay": true,
-   "media": [
-    {
-     "type": "image",
-     "url": "https://sm.ign.com/ign_mear/gallery/i/ign-awards/ign-awards-2026-the-best-anime-series-of-the-year_ymja.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://sm.ign.com/t/ign_mear/gallery/i/ign-awards/ign-awards-2026-the-best-anime-series-of-the-year_ymja.640.jpg"
-    }
-   ],
-   "items": [
-    {
-     "source": "IGN Middle East (AR)",
-     "title": "IGN Awards 2026: The Best Anime Series of the Year",
-     "url": "https://me.ign.com/ar/witch-hat-atelier/198325/ign-awards-2026-the-best-anime-series-of-the-year",
-     "published": "2026-12-19T20:18Z"
-    }
-   ],
-   "big": false
-  },
-  {
-   "count": 1,
-   "published": "2026-12-19T20:15Z",
-   "title": "All 2026 Holiday Break Gifts of the Lotus Alerts and rewards in Warframe",
-   "url": "https://www.destructoid.com/all-2026-holiday-break-gifts-of-the-lotus-alerts-and-rewards-in-warframe/",
-   "sources": [
-    "Destructoid"
+    "Destructoid",
+    "GamesRadar",
+    "Rock Paper Shotgun",
+    "Steam News (hub)"
    ],
    "ar_relay": false,
    "media": [
     {
      "type": "image",
-     "url": "https://www.destructoid.com/wp-content/uploads/2026/12/holiday-break-gift-of-the-lotus-alerts-v0-xj40pqfc778i1.webp?quality=89&w=840&resize=1024%2C576"
+     "url": "https://cdn.mos.cms.futurecdn.net/Akh2QCcXR3ysWNXUPDdn2g-1920-80.jpg"
     }
    ],
    "items": [
+    {
+     "source": "GamesRadar",
+     "title": "Valve won't let Steam devs set up alternatives to the Next Fest it canceled amid flood of AI slop",
+     "url": "https://www.gamesradar.com/games/valve-says-it-wont-let-steam-devs-set-up-alternatives-to-the-next-fest-it-canceled-as-ai-slop-floods-the-store/",
+     "published": "2026-12-18T23:22Z"
+    },
+    {
+     "source": "Steam News (hub)",
+     "title": "Valve won't let Steam devs set up alternatives to the Next Fest it canceled amid flood of AI slop",
+     "url": "https://store.steampowered.com/news/group/38509069/view/394791526213878490",
+     "published": "2026-12-18T23:31Z"
+    },
+    {
+     "source": "Rock Paper Shotgun",
+     "title": "Valve say no to devs wanting to set up their own Steam Next Fest style events citing their ongoing backlog problem they won't say is probably due to AI still",
+     "url": "https://www.rockpapershotgun.com/valve-say-no-to-devs-wanting-to-set-up-their-own-steam-next-fest-style-events-citing-their-ongoing-backlog-problem-they-wont-say-is-probably-due-to-ai-still",
+     "published": "2026-12-19T16:52Z"
+    },
     {
      "source": "Destructoid",
-     "title": "All 2026 Holiday Break Gifts of the Lotus Alerts and rewards in Warframe",
-     "url": "https://www.destructoid.com/all-2026-holiday-break-gifts-of-the-lotus-alerts-and-rewards-in-warframe/",
-     "published": "2026-12-19T20:15Z"
+     "title": "Valve doesn’t want to let anyone replace Next Fest, but still won’t say why it was canceled",
+     "url": "https://www.destructoid.com/valve-does-not-allow-third-party-next-fest/",
+     "published": "2026-12-19T21:15Z"
     }
    ],
    "big": false
   },
   {
-   "count": 1,
-   "published": "2026-12-19T20:09Z",
-   "title": "Guild Wars 3 reveals final playable race: glowing elves with a 'sorrowful' history that ended 'well before the age of Guild Wars 1 and 2'",
-   "url": "https://www.pcgamer.com/games/mmo/guild-wars-3-reveals-final-playable-race-glowing-elves-with-a-sorrowful-history-that-ended-well-before-the-age-of-guild-wars-1-and-2/",
+   "count": 2,
+   "published": "2026-12-18T22:45Z",
+   "title": "Warhammer 40,000: Dawn of War 4 Is The Best At Forcing You Out Of Your Strategy Comfort Zone",
+   "url": "https://kotaku.com/warhammer-40000-dawn-of-war-4-is-the-best-at-forcing-you-out-of-your-strategy-comfort-zone-2001010829",
    "sources": [
-    "PC Gamer"
+    "Kotaku",
+    "Steam News (hub)"
    ],
    "ar_relay": false,
    "media": [
     {
      "type": "image",
-     "url": "https://cdn.mos.cms.futurecdn.net/mJes9DSxmpjnH8fCVxz7Qk-1920-80.png"
-    },
-    {
-     "type": "image",
-     "url": "https://cdn.mos.cms.futurecdn.net/6offQUY4CXebir2TC27dMd-1920-80.jpg"
+     "url": "https://kotaku.com/app/uploads/2026/12/daw4kotakureview-1280x720.jpg"
     }
    ],
    "items": [
     {
-     "source": "PC Gamer",
-     "title": "Guild Wars 3 reveals final playable race: glowing elves with a 'sorrowful' history that ended 'well before the age of Guild Wars 1 and 2'",
-     "url": "https://www.pcgamer.com/games/mmo/guild-wars-3-reveals-final-playable-race-glowing-elves-with-a-sorrowful-history-that-ended-well-before-the-age-of-guild-wars-1-and-2/",
-     "published": "2026-12-19T20:09Z"
+     "source": "Kotaku",
+     "title": "Warhammer 40,000: Dawn of War 4 Is The Best At Forcing You Out Of Your Strategy Comfort Zone",
+     "url": "https://kotaku.com/warhammer-40000-dawn-of-war-4-is-the-best-at-forcing-you-out-of-your-strategy-comfort-zone-2001010829",
+     "published": "2026-12-18T22:45Z"
+    },
+    {
+     "source": "Steam News (hub)",
+     "title": "$5 Drunken Goddess Reflux Is Now Steam's #1 Best-Seller, Ahead Of Warhammer 40,000: Dawn of War IV",
+     "url": "https://store.steampowered.com/news/group/1450625/view/240543238432228151",
+     "published": "2026-12-19T20:51Z"
     }
    ],
    "big": false
   },
   {
    "count": 1,
-   "published": "2026-12-19T20:06Z",
-   "title": "ريميك BioShock يتجاوز مليون قائمة أمنيات خلال أيام",
-   "url": "https://www.saudigamer.com/bioshock-remake-passes-1-million-wishlists/",
+   "published": "2026-12-19T21:30Z",
+   "title": "「ジョジョ」ガシャポンフィギュア「JOJO球」第5弾！花京院典明、吉良吉影などの特徴的な立ち姿を再現",
+   "url": "https://www.inside-games.jp/article/2026/12/20/193004.html",
    "sources": [
-    "Saudi Gamer (AR)"
+    "Inside Games (JP)"
    ],
-   "ar_relay": true,
+   "ar_relay": false,
    "media": [],
    "items": [
     {
-     "source": "Saudi Gamer (AR)",
-     "title": "ريميك BioShock يتجاوز مليون قائمة أمنيات خلال أيام",
-     "url": "https://www.saudigamer.com/bioshock-remake-passes-1-million-wishlists/",
-     "published": "2026-12-19T20:06Z"
+     "source": "Inside Games (JP)",
+     "title": "「ジョジョ」ガシャポンフィギュア「JOJO球」第5弾！花京院典明、吉良吉影などの特徴的な立ち姿を再現",
+     "url": "https://www.inside-games.jp/article/2026/12/20/193004.html",
+     "published": "2026-12-19T21:30Z"
     }
    ],
    "big": false
   },
   {
    "count": 1,
-   "published": "2026-12-19T20:00Z",
-   "title": "FFXIV Dawntrail: The Art of Succession Relics of Eternity Gets Into Really Interesting Parts",
-   "url": "https://www.siliconera.com/ffxiv-dawntrail-the-art-of-succession-relics-of-eternity-gets-into-really-interesting-parts/",
+   "published": "2026-12-19T21:10Z",
+   "title": "雪遊びする「プーさん」たち！陶器のようなツヤツヤ彩色が特徴のプラ製フィギュア全4種がガシャポン展開",
+   "url": "https://www.inside-games.jp/article/2026/12/20/193003.html",
    "sources": [
-    "Siliconera"
+    "Inside Games (JP)"
+   ],
+   "ar_relay": false,
+   "media": [],
+   "items": [
+    {
+     "source": "Inside Games (JP)",
+     "title": "雪遊びする「プーさん」たち！陶器のようなツヤツヤ彩色が特徴のプラ製フィギュア全4種がガシャポン展開",
+     "url": "https://www.inside-games.jp/article/2026/12/20/193003.html",
+     "published": "2026-12-19T21:10Z"
+    }
+   ],
+   "big": false
+  },
+  {
+   "count": 1,
+   "published": "2026-12-19T21:00Z",
+   "title": "This Modded Version of PS2's The Getaway Shows How Groundbreaking It Was",
+   "url": "https://www.pushsquare.com/news/2026/12/this-modded-version-of-ps2s-the-getaway-shows-how-groundbreaking-it-was",
+   "sources": [
+    "Push Square"
    ],
    "ar_relay": false,
    "media": [
     {
      "type": "image",
-     "url": "https://www.siliconera.com/wp-content/uploads/2026/12/91lovbh1lzl-sl1500.jpg?resize=731%2C1024"
+     "url": "https://images.pushsquare.com/ae2236ed5a280/small.jpg"
     },
     {
      "type": "image",
-     "url": "https://www.siliconera.com/wp-content/uploads/2026/12/en-1-sample-page-notfinal-19887496398697698.png?resize=1024%2C724"
-    },
-    {
-     "type": "image",
-     "url": "https://www.siliconera.com/wp-content/uploads/2026/12/en-4-sample-page-notfinal-19889397454072279.png?resize=1024%2C724"
-    },
-    {
-     "type": "image",
-     "url": "https://www.siliconera.com/wp-content/uploads/2026/12/en-2-sample-page-notfinal-19889357222855561.png?resize=1024%2C724"
-    },
-    {
-     "type": "image",
-     "url": "https://www.siliconera.com/wp-content/uploads/2026/12/en-3-sample-page-notfinal-19887492051227797.png?resize=1024%2C724"
+     "url": "https://images.pushsquare.com/ae2236ed5a280/large.jpg"
     }
    ],
    "items": [
     {
-     "source": "Siliconera",
-     "title": "FFXIV Dawntrail: The Art of Succession Relics of Eternity Gets Into Really Interesting Parts",
-     "url": "https://www.siliconera.com/ffxiv-dawntrail-the-art-of-succession-relics-of-eternity-gets-into-really-interesting-parts/",
-     "published": "2026-12-19T20:00Z"
+     "source": "Push Square",
+     "title": "This Modded Version of PS2's The Getaway Shows How Groundbreaking It Was",
+     "url": "https://www.pushsquare.com/news/2026/12/this-modded-version-of-ps2s-the-getaway-shows-how-groundbreaking-it-was",
+     "published": "2026-12-19T21:00Z"
+    }
+   ],
+   "big": false
+  },
+  {
+   "count": 1,
+   "published": "2026-12-19T21:00Z",
+   "title": "名探偵コナン「めじるしアクセサリー」第4弾！キック力増強シューズ、トランプ銃など全6種",
+   "url": "https://www.inside-games.jp/article/2026/12/20/193002.html",
+   "sources": [
+    "Inside Games (JP)"
+   ],
+   "ar_relay": false,
+   "media": [],
+   "items": [
+    {
+     "source": "Inside Games (JP)",
+     "title": "名探偵コナン「めじるしアクセサリー」第4弾！キック力増強シューズ、トランプ銃など全6種",
+     "url": "https://www.inside-games.jp/article/2026/12/20/193002.html",
+     "published": "2026-12-19T21:00Z"
+    }
+   ],
+   "big": false
+  },
+  {
+   "count": 1,
+   "published": "2026-12-19T20:57Z",
+   "title": "BioShock Creator Gives Vague Answer About Whether A Remake Is Needed",
+   "url": "https://www.thegamer.com/bioshock-creator-ken-levine-not-involved-in-remake/",
+   "sources": [
+    "TheGamer"
+   ],
+   "ar_relay": false,
+   "media": [
+    {
+     "type": "image",
+     "url": "https://static0.thegamerimages.com/wordpress/wp-content/uploads/2026/12/bioshockremakekeyart.jpg"
+    }
+   ],
+   "items": [
+    {
+     "source": "TheGamer",
+     "title": "BioShock Creator Gives Vague Answer About Whether A Remake Is Needed",
+     "url": "https://www.thegamer.com/bioshock-creator-ken-levine-not-involved-in-remake/",
+     "published": "2026-12-19T20:57Z"
     }
    ],
    "big": false
@@ -564,7 +554,7 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-19T20:50:04Z",
+  "last_poll_at": "2026-12-19T21:50:04Z",
   "sources_enabled": 112,
   "sources_ok": 112,
   "sources_failing": 0,
