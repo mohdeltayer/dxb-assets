@@ -1,0 +1,38 @@
+{
+ "story": "2026-12-18-raft-the-deep-expansion-early-2027-steam",
+ "state": "sent_back",
+ "rounds": [
+  {
+   "at": "2026-12-19T04:19:21Z",
+   "by": "helper-fv-raft",
+   "file": "raft-the-deep-expansion-early-2027-reel-v1.mp4",
+   "sha": "bf2767918966fb0001fa925e1edd64415e99068b10b9f648fbb6b832a7d897a9",
+   "cap_hash": "dda93f352f1de397338abed86e21e396dfac2fd9d2fab8502ff8c2f812a082f6",
+   "believes": [
+    "Raft's developers officially announced a new expansion called The Deep, coming early 2027",
+    "The expansion takes players via a diving bell into waters with dangerous puzzles and sunken ruins",
+    "The announcement came from Raft's Steam post, with a reveal trailer"
+   ],
+   "faults": [
+    {
+     "kind": "footage",
+     "severity": "blocking",
+     "where": "frame 3.0s and 5.5s",
+     "text": "Footage band is empty: blurred dark background with three grey/white bars and no game picture, identical in both frames (about 5 seconds)",
+     "why": "Looks like a placeholder or broken video segment. The rest of the Reel shows Raft footage in that band.",
+     "owner": "assets"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 15.5s",
+     "text": "Dark teal facility interior with a red laser and silhouetted figures",
+     "why": "Not clearly recognisable as Raft. The on-screen note says the footage is from the base game, so this is probably an interior of the base game, but I can't confirm it."
+    }
+   ],
+   "result": "sent_back"
+  }
+ ]
+}
