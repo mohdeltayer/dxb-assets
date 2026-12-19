@@ -1,4 +1,22 @@
 {
+ "--help": {
+  "forms": {
+   "reel": {
+    "state": "published"
+   }
+  },
+  "note": "reel live 2026-12-19T18:08:27Z",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-19T18:08:27Z"
+   }
+  ],
+  "published_at": "2026-12-19T18:08:27Z",
+  "reel_at": "2026-12-19T18:08:27Z",
+  "since": "2026-12-19T18:08:27Z",
+  "state": "published"
+ },
  "2026-12-18-007-first-light-sequel-announced-io-interactive": {
   "commission": "quick",
   "forms": {
@@ -128,17 +146,34 @@
   "forms": {
    "quick": {
     "slot": "2026-12-19T21:35:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": null,
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "story scheduled for None",
-  "since": "2026-12-19T17:20:13Z",
+  "note": "quick live 2026-12-19T17:35:08Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-19T17:35:08Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2026-12-19T17:36:14Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-19T17:35:08Z",
+  "quick_at": "2026-12-19T17:35:08Z",
+  "since": "2026-12-19T17:35:08Z",
   "slot": "2026-12-19T21:35:00+04:00",
-  "state": "scheduled"
+  "state": "published",
+  "story_at": "2026-12-19T17:36:14Z"
  },
  "2026-12-19-halo-film-warcraft-series-skydance-xbox-wire": {
   "commission": "quick",
