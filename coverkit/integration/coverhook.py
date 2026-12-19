@@ -261,11 +261,39 @@ def isolate_marks(line, job=None):
     return RUN.sub(wrap, line)
 
 
+def lone_words(lines, job):
+    """Single Latin words that are one word of a longer game name and not a listed short form («Requiem» for Resident
+    Evil Requiem, «Vampire» for Vampire Survivors; replay 10 viewers). Returns [(word, full name)]."""
+    ok = {n.lower() for n in _names(job)}
+    full = [n for n in _names(job) if len(n.split()) >= 2]
+    out = []
+    for run in _latin_runs(' '.join(lines)):
+        if len(run.split()) != 1 or run.lower() in ok:
+            continue
+        for f in full:
+            if run.lower() in f.lower().split():
+                out.append((run, f))
+                break
+    return out
+
+
+def with_full_names(lines, job):
+    """The same lines with each lone word of the game's name put back as the full name."""
+    import re as _re
+    out = []
+    for ln in lines:
+        for word, f in lone_words([ln], job):
+            if f.lower() not in ln.lower():
+                ln = _re.sub(r'(?<![A-Za-z])' + _re.escape(word) + r'(?![A-Za-z])', f, ln, count=1)
+        out.append(ln)
+    return out
+
+
 def write(job, font=None):
     """Pre-art cover hook: the first candidate that fits two lines at 96 px or more, Arabic word first on each.
     Returns {status, lines, fitSize, from, tried}; BLOCK with per-line feedback for the writer when none fits."""
     font = font or Type()
-    tried, first = [], None
+    tried, first, reserve = [], None, None
     for tag, text in candidates(job):
         parts = [p.strip() for p in text.split('\n') if p.strip()]
         lines = parts if len(parts) == 2 else two_lines(' '.join(parts), font)
@@ -277,11 +305,27 @@ def write(job, font=None):
         if cut_titles(lines, job):                # no truncated titles (kit README A)
             tried.append({'from': tag, 'why': 'TRUNCATED_TITLE', 'runs': cut_titles(lines, job)})
             continue
+        if lone_words(lines, job):                # replay 10: «Requiem» alone reads as another game; the full name when it fits
+            fuller = [isolate_marks(x, job) for x in with_full_names(lines, job)]
+            try:
+                ff = deskfit(font, fuller)
+            except ValueError:
+                ff = None
+            if ff and ff['status'] == 'PASS':
+                return {'status': 'PASS', 'lines': fuller, 'fitSize': ff['fitSize'], 'from': tag + ':full-name', 'tried': tried}
+            short_name = [w for w, _ in lone_words(lines, job)]
+        else:
+            short_name = None
         lines = [isolate_marks(x, job) for x in lines]   # after the title checks, which read bare Latin runs
         try:
             f = deskfit(font, lines)
         except ValueError as e:
             tried.append({'from': tag, 'why': 'INPUT: ' + str(e)[:60]})
+            continue
+        if f['status'] == 'PASS' and short_name:     # fits only with a lone word: kept in reserve, later candidates first
+            tried.append({'from': tag, 'why': 'SHORT_NAME', 'runs': short_name})
+            if reserve is None:
+                reserve = {'status': 'PASS', 'lines': lines, 'fitSize': f['fitSize'], 'from': tag + ':short-name'}
             continue
         if f['status'] == 'PASS':
             return {'status': 'PASS', 'lines': lines, 'fitSize': f['fitSize'], 'from': tag, 'tried': tried}
@@ -289,6 +333,8 @@ def write(job, font=None):
         tried.append({'from': tag, 'why': why, 'lines': lines})
         if first is None:
             first = {'lines': lines, 'feedback': feedback(f, lines)}
+    if reserve:                                   # no candidate with the whole name fits: the short name stands
+        return dict(reserve, tried=tried)
     return {'status': 'BLOCK', 'reason': 'NO_CANDIDATE_FITS', 'tried': tried, **(first or {})}
 
 

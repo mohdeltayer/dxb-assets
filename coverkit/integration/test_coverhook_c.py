@@ -56,3 +56,19 @@ def test_edge_mark_isolated():
     r = H.write({'game': 'skate.', 'headline': 'لعبة skate. تتخلى عن المواسم وعملة Tix'})
     assert r['status'] == 'PASS', r
     assert any('\u2066skate.\u2069' in x for x in r['lines']), r['lines']
+
+
+def test_lone_word_gets_full_name():
+    """Replay 10: «Requiem» alone for Resident Evil Requiem; the full name goes back when it fits."""
+    job = {'game': 'Resident Evil Requiem'}
+    assert H.lone_words(['لعبة Requiem'], job) == [('Requiem', 'Resident Evil Requiem')]
+    assert H.lone_words(['لعبة Requiem'], {'game': 'Resident Evil Requiem', 'game_short': 'Requiem'}) == []
+    r = H.write({'game': 'Hades II', 'cover_hook': 'صدرت اليوم\nلعبة Hades'})
+    assert r['status'] == 'PASS', r
+    assert 'Hades II' in ' '.join(r['lines']), r['lines']
+    r = H.write({'game': 'Hades II', 'cover_hook': 'صدرت اليوم\nلعبة Hades', 'hook': 'صدرت اليوم\nلعبة Hades II'})
+    assert r['lines'][1].endswith('Hades II'), r
+    r = H.write({'game': 'Vampire Survivors', 'cover_hook': 'تحديث مجاني\nللعبة Vampire'})
+    assert r['status'] == 'PASS' and r['from'].endswith(':short-name'), r   # nothing else fits: the short name stands
+    long = H.write({'game': 'Professor Layton and the New World of Steam', 'cover_hook': 'تصدّرت Layton\nمبيعات اليابان'})
+    assert long['status'] == 'PASS' and 'Layton' in ' '.join(long['lines'])
