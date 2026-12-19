@@ -12,10 +12,10 @@
   "since": null,
   "queue": [],
   "last": {
-   "story": "لعبة Raft\nتوسعة The Deep في أوائل 2027",
+   "story": "لعبة Modern Warfare 4\nتجربة مجانية حتى 21 ديسمبر",
    "result": "pass",
-   "note": "deadline 19 Dec 16:02Z (24 h from the first report, 12 h 21 min left)",
-   "at": "2026-12-19T03:40:28Z"
+   "note": "deadline 19 Dec 18:00Z (24 h from the first report, 14 h 17 min left)",
+   "at": "2026-12-19T03:42:28Z"
   }
  },
  "score": {
@@ -31,10 +31,10 @@
   "since": null,
   "queue": [],
   "last": {
-   "story": "لعبة Raft\nتوسعة The Deep في أوائل 2027",
+   "story": "لعبة Modern Warfare 4\nتجربة مجانية حتى 21 ديسمبر",
    "result": "pass",
    "note": "a session gate row of the last 2 hours stands",
-   "at": "2026-12-19T03:40:28Z"
+   "at": "2026-12-19T03:42:28Z"
   }
  },
  "route": {
@@ -53,12 +53,17 @@
  },
  "template": {
   "state": "working",
-  "story": "لعبة Raft\nتوسعة The Deep في أوائل 2027",
-  "since": "2026-12-19T03:41:59Z",
+  "story": "لعبة Modern Warfare 4\nتجربة مجانية حتى 21 ديسمبر",
+  "since": "2026-12-19T03:43:01Z",
   "queue": [
-   "2026-12-18-raft-the-deep-expansion-early-2027-steam"
+   "2026-12-18-mw4-free-trial-weekend-dec-18-21-call-of-duty"
   ],
-  "last": {}
+  "last": {
+   "story": "لعبة Raft\nتوسعة The Deep في أوائل 2027",
+   "result": "pass",
+   "note": "story file and job built (slip.yml, 47 s)",
+   "at": "2026-12-19T03:42:19Z"
+  }
  },
  "brief": {
   "state": "idle",
@@ -72,14 +77,24 @@
   "story": "",
   "since": null,
   "queue": [],
-  "last": {}
+  "last": {
+   "story": "لعبة Raft\nتوسعة The Deep في أوائل 2027",
+   "result": "fixed",
+   "note": "first shot and cover on 3 official image(s) from the primary page https://store.steampowered.com/news/app/648800/view/618845604788830831; same-artwork check failed: ModuleNotFoundError: No module named 'cv2'",
+   "at": "2026-12-19T03:42:21Z"
+  }
  },
  "text_fit": {
   "state": "idle",
   "story": "",
   "since": null,
   "queue": [],
-  "last": {}
+  "last": {
+   "story": "لعبة Raft\nتوسعة The Deep في أوائل 2027",
+   "result": "pass",
+   "note": "",
+   "at": "2026-12-19T03:42:19Z"
+  }
  },
  "picture": {
   "state": "idle",
@@ -93,15 +108,27 @@
   "story": "",
   "since": null,
   "queue": [],
-  "last": {}
+  "last": {
+   "story": "لعبة Raft\nتوسعة The Deep في أوائل 2027",
+   "result": "pass",
+   "note": "",
+   "at": "2026-12-19T03:42:21Z"
+  }
  },
  "build": {
   "state": "waiting",
-  "story": "أعلنت فالكوم Kai no Kiseki II\nوإعادة صنع لعبتين من Trails",
+  "story": "لعبة 007 First Light\nجزء جديد قيد التطوير",
   "since": null,
-  "queue": [],
+  "queue": [
+   "2026-12-17-blackfrost-first-gameplay-reveal-20-minutes-hinterland",
+   "2026-12-18-fate-extra-record-demo-out-ps5-playstation-blog",
+   "2026-12-17-sunsoft-retro-game-selection-3-march-25-2027",
+   "2026-12-17-street-fighter-6-balance-patch-dec-17-capcom",
+   "2026-12-17-falcom-kai-no-kiseki-2-2027-sky-3rd-zero-remakes",
+   "2026-12-18-raft-the-deep-expansion-early-2027-steam"
+  ],
   "last": {},
-  "why": "2026-12-17-falcom-kai-no-kiseki-2-2027-sky-3rd-zero-remakes: no copy edit approval yet (state pending)"
+  "why": "2026-12-18-raft-the-deep-expansion-early-2027-steam: the approval is void: a word changed after it was given (read again)"
  },
  "final": {
   "state": "idle",
@@ -113,7 +140,7 @@
  "schedule": {
   "state": "working",
   "story": "استوديو nWay يغلق أبوابه\nبعد Power Rangers",
-  "since": "2026-12-19T03:42:03Z",
+  "since": "2026-12-19T03:42:44Z",
   "queue": [
    "2026-12-14-nway-studio-shutting-down-power-rangers-ign",
    "2026-12-15-until-dawn-2-30fps-all-ps5-no-graphics-modes-playstation",
