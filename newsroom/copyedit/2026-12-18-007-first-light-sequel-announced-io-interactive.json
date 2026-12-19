@@ -19,14 +19,29 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-19T03:43:16Z",
+   "by": "helper-sonnet-a02cb4",
+   "hash_read": "6c03c322b4bf1bfb06db1ab423304a7a5114872bf25be194dc788c519f258268",
+   "claims": 3,
+   "mechanical_fixed": [
+    {
+     "field": "source",
+     "from": "آي أو إنترأكتيف (IO Interactive) (IO Interactive)",
+     "to": "آي أو إنترأكتيف (IO Interactive)"
+    }
+   ],
+   "faults": [],
+   "result": "approved"
   }
  ],
  "approval": {
-  "id": "ce-65ec8dd47d48",
-  "hash": "65ec8dd47d48ab00f9227a63593d810182c6ea7c37ee993b3096d22f77a8b277",
-  "at": "2026-12-18T21:13:49Z",
-  "by": "sonnet-helper-2",
-  "round": 2
+  "id": "ce-6c03c322b4bf",
+  "hash": "6c03c322b4bf1bfb06db1ab423304a7a5114872bf25be194dc788c519f258268",
+  "at": "2026-12-19T03:43:16Z",
+  "by": "helper-sonnet-a02cb4",
+  "round": 3
  },
  "event": "other"
 }
