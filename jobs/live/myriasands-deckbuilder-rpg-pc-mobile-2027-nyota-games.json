@@ -216,7 +216,16 @@
  "stations": {
   "text_fit": {
    "result": "pass",
-   "at": "2026-12-19T04:08:05Z"
+   "at": "2026-12-19T04:08:45Z"
+  },
+  "assets": {
+   "result": "fixed",
+   "at": "2026-12-19T04:08:52Z",
+   "what": "same-artwork check failed: ModuleNotFoundError: No module named 'cv2'"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-19T04:08:52Z"
   }
  },
  "stations_log": [
@@ -224,6 +233,38 @@
    "result": "pass",
    "at": "2026-12-19T04:08:05Z",
    "station": "text_fit"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-19T04:08:52Z",
+   "what": "same-artwork check failed: ModuleNotFoundError: No module named 'cv2'",
+   "station": "assets"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-19T04:08:45Z",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-19T04:08:52Z",
+   "station": "sound"
+  }
+ ],
+ "max_zoom": 2.0,
+ "line": {
+  "hash": "ab6565beeff37c39",
+  "done": [
+   "assets",
+   "sound",
+   "text_fit"
+  ],
+  "at": "2026-12-19T04:08:52Z"
+ },
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
   }
  ]
 }

@@ -110,7 +110,7 @@
    }
   ]
  },
- "job": null,
+ "job": "jobs/live/myriasands-deckbuilder-rpg-pc-mobile-2027-nyota-games.json",
  "done": {
   "date": {
    "result": "pass",
@@ -123,18 +123,42 @@
    "note": "publer gate (build, server: repository logs and snapshot, 12 posts): 2026-12-19-myriasands-deckbuilder-rpg-pc-mobile-2027-nyota-games: no scheduled or recent post of this story, game and topic",
    "at": "2026-12-19T04:07:10Z",
    "secs": 0.08
-  }
- },
- "inflight": {
+  },
   "template": {
-   "token": "2026-12-19T04:07:25Z",
-   "since": "2026-12-19T04:07:25Z"
+   "result": "pass",
+   "note": "story file and job built (slip.yml, 16 s)",
+   "at": "2026-12-19T04:08:45Z",
+   "secs": 80.86
+  },
+  "text_fit": {
+   "result": "pass",
+   "note": "",
+   "at": "2026-12-19T04:08:45Z",
+   "secs": 0.02
+  },
+  "assets": {
+   "result": "fixed",
+   "note": "same-artwork check failed: ModuleNotFoundError: No module named 'cv2'",
+   "at": "2026-12-19T04:08:52Z",
+   "secs": 7.02
+  },
+  "sound": {
+   "result": "pass",
+   "note": "",
+   "at": "2026-12-19T04:08:52Z",
+   "secs": 0.0
   }
  },
+ "inflight": {},
  "work": {},
  "stopped": null,
  "finished_at": null,
  "big": false,
  "first_report_at": "2026-12-19T02:59:00Z",
- "deadline": "2026-12-20T02:59:00Z"
+ "deadline": "2026-12-20T02:59:00Z",
+ "waiting": {
+  "station": "build",
+  "why": "no copy edit approval yet (state pending)",
+  "since": "2026-12-19T04:09:04Z"
+ }
 }
