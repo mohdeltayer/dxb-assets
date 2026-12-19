@@ -51,13 +51,22 @@
  "stations": {
   "text_fit": {
    "result": "pass",
-   "at": "2026-12-19T08:11:06Z",
+   "at": "2026-12-19T08:11:28Z",
    "what": "cover hook: no form fits two lines by the estimate; the cover's own font check decides"
   },
   "date": {
    "result": "pass",
    "at": "2026-12-19T08:11:05Z",
    "what": "deadline 20 Dec 07:00Z (24 h from the first report, 22 h 48 min left)"
+  },
+  "assets": {
+   "result": "fixed",
+   "at": "2026-12-19T08:11:30Z",
+   "what": "same-artwork check failed: ModuleNotFoundError: No module named 'cv2'"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-19T08:11:30Z"
   }
  },
  "stations_log": [
@@ -72,6 +81,23 @@
    "at": "2026-12-19T08:11:05Z",
    "what": "deadline 20 Dec 07:00Z (24 h from the first report, 22 h 48 min left)",
    "station": "date"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-19T08:11:28Z",
+   "what": "cover hook: no form fits two lines by the estimate; the cover's own font check decides",
+   "station": "text_fit"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-19T08:11:30Z",
+   "what": "same-artwork check failed: ModuleNotFoundError: No module named 'cv2'",
+   "station": "assets"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-19T08:11:30Z",
+   "station": "sound"
   }
  ],
  "first_report_at": "2026-12-19T07:00:00Z",

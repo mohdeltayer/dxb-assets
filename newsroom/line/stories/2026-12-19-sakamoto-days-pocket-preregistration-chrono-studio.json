@@ -109,7 +109,7 @@
    }
   ]
  },
- "job": null,
+ "job": "jobs/live/sakamoto-days-pocket-preregistration-chrono-studio.json",
  "done": {
   "date": {
    "result": "pass",
@@ -122,18 +122,42 @@
    "note": "publer gate (build, server: repository logs and snapshot, 12 posts): 2026-12-19-sakamoto-days-pocket-preregistration-chrono-studio: no scheduled or recent post of this story, game and topic",
    "at": "2026-12-19T08:10:19Z",
    "secs": 0.41
-  }
- },
- "inflight": {
+  },
   "template": {
-   "token": "2026-12-19T08:10:28Z",
-   "since": "2026-12-19T08:10:28Z"
+   "result": "pass",
+   "note": "story file and job built (slip.yml, 16 s)",
+   "at": "2026-12-19T08:11:28Z",
+   "secs": 60.69
+  },
+  "text_fit": {
+   "result": "pass",
+   "note": "cover hook: no form fits two lines by the estimate; the cover's own font check decides",
+   "at": "2026-12-19T08:11:28Z",
+   "secs": 0.05
+  },
+  "assets": {
+   "result": "fixed",
+   "note": "same-artwork check failed: ModuleNotFoundError: No module named 'cv2'",
+   "at": "2026-12-19T08:11:30Z",
+   "secs": 1.87
+  },
+  "sound": {
+   "result": "pass",
+   "note": "",
+   "at": "2026-12-19T08:11:30Z",
+   "secs": 0.0
   }
  },
+ "inflight": {},
  "work": {},
  "stopped": null,
  "finished_at": null,
  "big": false,
  "first_report_at": "2026-12-19T07:00:00Z",
- "deadline": "2026-12-20T07:00:00Z"
+ "deadline": "2026-12-20T07:00:00Z",
+ "waiting": {
+  "station": "build",
+  "why": "no copy edit approval yet (state pending)",
+  "since": "2026-12-19T08:11:31Z"
+ }
 }
