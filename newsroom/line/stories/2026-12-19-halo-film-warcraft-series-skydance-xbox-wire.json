@@ -1,7 +1,7 @@
 {
  "id": "2026-12-19-halo-film-warcraft-series-skydance-xbox-wire",
  "title": "لعبة Halo فيلم سينمائي\nو Warcraft مسلسل",
- "entered_at": "2026-12-19T02:15:31Z",
+ "entered_at": "2026-12-19T02:17:31Z",
  "slip": {
   "id": "2026-12-19-halo-film-warcraft-series-skydance-xbox-wire",
   "name": "halo-film-warcraft-series-skydance-xbox-wire",
@@ -61,7 +61,7 @@
   "note": "p2 quick desk 02:15Z; Big. Primary read via fetch summary (Cloudflare blocks direct reads); halo/warcraft figures from the summary, no quotes used. Reel owed if footage exists, otherwise close as quick-only.",
   "grammar_review": {
    "by": "server-mechanical",
-   "at": "2026-12-19T02:15:32Z",
+   "at": "2026-12-19T02:17:32Z",
    "required_edits": 2,
    "fields": {
     "headline": "6292319e2f74",
@@ -90,15 +90,15 @@
   "stations": {
    "date": {
     "result": "pass",
-    "at": "2026-12-19T02:15:33Z",
-    "what": "deadline 20 Dec 01:42Z (24 h from the first report, 23 h 26 min left), Big"
+    "at": "2026-12-19T02:17:32Z",
+    "what": "deadline 20 Dec 01:42Z (24 h from the first report, 23 h 24 min left), Big"
    }
   },
   "stations_log": [
    {
     "result": "pass",
-    "at": "2026-12-19T02:15:33Z",
-    "what": "deadline 20 Dec 01:42Z (24 h from the first report, 23 h 26 min left), Big",
+    "at": "2026-12-19T02:17:32Z",
+    "what": "deadline 20 Dec 01:42Z (24 h from the first report, 23 h 24 min left), Big",
     "station": "date"
    }
   ]
@@ -107,29 +107,27 @@
  "done": {
   "date": {
    "result": "pass",
-   "note": "deadline 20 Dec 01:42Z (24 h from the first report, 23 h 26 min left), Big",
-   "at": "2026-12-19T02:15:33Z",
-   "secs": 0.0
+   "note": "deadline 20 Dec 01:42Z (24 h from the first report, 23 h 24 min left), Big",
+   "at": "2026-12-19T02:17:32Z",
+   "secs": 0.01
   },
   "duplicate": {
    "result": "pass",
-   "note": "publer gate (build, server: repository logs and snapshot, 12 posts): 2026-12-19-halo-film-warcraft-series-skydance-xbox-wire: no scheduled or recent post of this story, game and topic",
-   "at": "2026-12-19T02:15:33Z",
-   "secs": 0.2
-  },
-  "template": {
-   "result": "fallback",
-   "note": "quick only: the footage source none gave nothing (SystemExit: footage: not an allowed source: 'none' (steam:<appid>, or https on store.steampowered.com, www.nintendo.com, www.ign.com, www.playstation.com, assets.ign.com, assets.nintendo.com",
-   "at": "2026-12-19T02:16:43Z",
-   "secs": 60.28
+   "note": "a session gate row of the last 2 hours stands",
+   "at": "2026-12-19T02:17:32Z",
+   "secs": 0.0
   }
  },
- "inflight": {},
+ "inflight": {
+  "template": {
+   "token": "2026-12-19T02:17:44Z",
+   "since": "2026-12-19T02:17:44Z"
+  }
+ },
  "work": {},
  "stopped": null,
- "finished_at": "2026-12-19T02:16:43Z",
+ "finished_at": null,
  "big": true,
  "first_report_at": "2026-12-19T01:42:00Z",
- "deadline": "2026-12-20T01:42:00Z",
- "outcome": "quick_only"
+ "deadline": "2026-12-20T01:42:00Z"
 }
