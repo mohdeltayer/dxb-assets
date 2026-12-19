@@ -43,13 +43,23 @@
   "forms": {
    "reel": {
     "slot": "2026-12-19T13:45:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "over 2 h past its slot 2026-12-19T13:45:00Z with no proof of publish (was: scheduled)",
-  "since": "2026-12-19T15:52:27Z",
+  "note": "reel live 2026-12-19T16:02:39Z (was: overdue)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-19T16:02:39Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-19T16:02:39Z",
+  "reel_at": "2026-12-19T16:02:39Z",
+  "since": "2026-12-19T16:02:39Z",
   "slot": "2026-12-19T13:45:00Z",
-  "state": "overdue"
+  "state": "published"
  },
  "2026-12-18-raft-the-deep-expansion-early-2027-steam": {
   "commission": "quick",
@@ -157,14 +167,15 @@
    },
    "reel": {
     "slot": "2026-12-19T14:15:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "state": "published",
     "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-19T14:15:00Z (was: quick_out)",
+  "note": "reel live 2026-12-19T14:15:00Z (was: scheduled)",
   "published": [
    {
     "kind": "quick",
@@ -175,13 +186,19 @@
     "kind": "story",
     "published_at": "2026-12-19T09:00:00Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-19T14:15:00Z",
+    "via": "buffer"
    }
   ],
   "published_at": "2026-12-19T09:00:00Z",
   "quick_at": "2026-12-19T09:00:00Z",
-  "since": "2026-12-19T13:20:33Z",
+  "reel_at": "2026-12-19T14:15:00Z",
+  "since": "2026-12-19T14:15:00Z",
   "slot": "2026-12-19T14:15:00Z",
-  "state": "scheduled",
+  "state": "published",
   "story_at": "2026-12-19T09:00:00Z"
  },
  "2026-12-19-myriasands-deckbuilder-rpg-pc-mobile-2027-nyota-games": {
