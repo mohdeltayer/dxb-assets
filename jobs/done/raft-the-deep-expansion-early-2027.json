@@ -34,50 +34,119 @@
    "start": 0,
    "seconds": 120,
    "trailer_id": "648800"
+  },
+  {
+   "file": "raft-the-deep-expansion-early-2027-primary-0.png",
+   "url": "https://store.fastly.steamstatic.com/public/shared/images/responsive/header_menu_hamburger.png",
+   "page": "https://store.steampowered.com/news/app/648800/view/618845604788830831",
+   "note": "official image of the news from its primary page (https://store.steampowered.com/news/app/648800/view/618845604788830831)",
+   "shows": "The Deep",
+   "kind": "keyart",
+   "subject": true
+  },
+  {
+   "file": "raft-the-deep-expansion-early-2027-primary-1.jpg",
+   "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/clusters/seasonalsales/abee02b9e86b7bfe8b48db81/c4bc9c971cac6f5daf955d52ff687a3a2bb2a5e5/share_image_english.jpg?t=1797545956",
+   "page": "https://store.steampowered.com/?snr=1_2108_9__global-responsive-menu",
+   "note": "official image of the news from its primary page (https://store.steampowered.com/?snr=1_2108_9__global-responsive-menu)",
+   "shows": "The Deep"
+  },
+  {
+   "file": "raft-the-deep-expansion-early-2027-primary-2.webp",
+   "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/clusters/seasonalsales/abee02b9e86b7bfe8b48db81/f2ea79d720e1b9d11b888e8a14ba11cc8c367236/page_bg_english.webp?t=1797545956",
+   "page": "https://store.steampowered.com/?snr=1_2108_9__global-responsive-menu",
+   "note": "official image of the news from its primary page (https://store.steampowered.com/?snr=1_2108_9__global-responsive-menu)",
+   "shows": "The Deep"
   }
  ],
  "shots": [
   [
-   "raft-the-deep-expansion-early-2027-raft-the-final-chapter-trailer.mp4",
-   20,
+   "raft-the-deep-expansion-early-2027-primary-0.png",
+   null,
    3.8,
-   null
+   0.5
   ],
   [
    "raft-the-deep-expansion-early-2027-raft-the-final-chapter-trailer.mp4",
    34,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.067
+    ],
+    [
+     0.916,
+     0.142
+    ]
+   ]
   ],
   [
    "raft-the-deep-expansion-early-2027-raft-the-final-chapter-trailer.mp4",
    46,
-   2.2,
-   null
+   3.15,
+   [
+    [
+     0.0,
+     0.349
+    ]
+   ]
   ],
   [
    "raft-the-deep-expansion-early-2027-raft-the-final-chapter-trailer.mp4",
-   58,
-   2.2,
-   null
+   58.95,
+   1.25,
+   [
+    [
+     0.0,
+     0.39
+    ],
+    [
+     0.907,
+     0.453
+    ]
+   ]
   ],
   [
    "raft-the-deep-expansion-early-2027-raft-the-final-chapter-trailer.mp4",
    70,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.5
+    ]
+   ]
   ],
   [
    "raft-the-deep-expansion-early-2027-raft-the-final-chapter-trailer.mp4",
-   82,
-   2.46,
-   null
+   82.84,
+   1.62,
+   [
+    [
+     0.0,
+     0.719
+    ],
+    [
+     0.797,
+     0.127
+    ]
+   ]
   ],
   [
    "raft-the-deep-expansion-early-2027-raft-the-final-chapter-trailer.mp4",
    94,
    2.46,
-   null
+   [
+    [
+     0.0,
+     0.586
+    ],
+    [
+     0.809,
+     0.424
+    ]
+   ]
   ]
  ],
  "lines": [
@@ -122,7 +191,7 @@
   [
    0,
    6,
-   "المصدر: إعلان Raft على Steam",
+   "المصدر: إعلان Raft على Steam · اللقطات: من اللعبة الأساسية لا من العرض الجديد",
    {
     "size": 40,
     "band": true
@@ -147,13 +216,13 @@
  "source": "إعلان Raft على Steam",
  "date": "2026-12-18",
  "theme": "gold",
- "style": null,
+ "style": "lines",
  "template": "trailer",
  "skin": "house",
  "cut": false,
  "track": [
   "raft-the-deep-expansion-early-2027-raft-the-final-chapter-trailer.mp4",
-  0.0
+  34.0
  ],
  "track_from_first_shot": true,
  "angle": null,
@@ -190,6 +259,15 @@
   "text_fit": {
    "result": "pass",
    "at": "2026-12-19T03:48:00Z"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-19T04:21:53Z"
+  },
+  "assets": {
+   "result": "fixed",
+   "at": "2026-12-19T04:21:54Z",
+   "what": "first shot and cover on 3 official image(s) from the primary page https://store.steampowered.com/news/app/648800/view/618845604788830831"
   }
  },
  "stations_log": [
@@ -197,10 +275,84 @@
    "result": "pass",
    "at": "2026-12-19T03:48:00Z",
    "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-19T04:21:53Z",
+   "station": "sound"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-19T04:21:54Z",
+   "what": "first shot and cover on 3 official image(s) from the primary page https://store.steampowered.com/news/app/648800/view/618845604788830831",
+   "station": "assets"
   }
  ],
  "rerender": {
   "reason": "footage band empty 3.0 to 5.5 s (final viewing blocking: broken frame); automatic shot read failed ('N/A') and fell back to evenly spaced shots",
   "note": "explicit shot starts inside the Final Chapter trailer; words unchanged"
+ },
+ "opener": {
+  "auto": true
+ },
+ "layout": "showcase",
+ "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+ "showcase_bg": "blur",
+ "showcase_rows": 3,
+ "showcase_fit": "full",
+ "story_blocks": true,
+ "head_size": 76,
+ "jingle": "launch",
+ "sound": "launch",
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "distinct_pictures": 1,
+ "max_zoom": 2.0,
+ "freshness": {
+  "assets": [
+   {
+    "file": "raft-the-deep-expansion-early-2027-raft-the-final-chapter-trailer.mp4",
+    "kind": "video",
+    "date": "2025-06-22",
+    "how": "steam upload stamp"
+   },
+   {
+    "file": "raft-the-deep-expansion-early-2027-raft-the-second-chapter-trailer.mp4",
+    "kind": "video",
+    "date": "2025-06-22",
+    "how": "steam upload stamp"
+   },
+   {
+    "file": "raft-the-deep-expansion-early-2027-raft-the-renovation-update-trailer.mp4",
+    "kind": "video",
+    "date": "2025-06-22",
+    "how": "steam upload stamp"
+   },
+   {
+    "file": "raft-the-deep-expansion-early-2027-primary-0.png",
+    "kind": "keyart",
+    "date": "2023-06-28",
+    "how": "last-modified"
+   },
+   {
+    "file": "raft-the-deep-expansion-early-2027-primary-1.jpg",
+    "kind": "image",
+    "date": "2026-11-23",
+    "how": "last-modified"
+   },
+   {
+    "file": "raft-the-deep-expansion-early-2027-primary-2.webp",
+    "kind": "image",
+    "date": "2026-12-09",
+    "how": "last-modified"
+   }
+  ],
+  "latest_release": "2022-06-20",
+  "actions": [],
+  "secs": 0.5
  }
 }
