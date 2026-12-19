@@ -12,12 +12,6 @@
  "split_fallback": "ladder",
  "footage": [
   {
-   "file": "fate-extra-record-demo-out-ps5-keyart.jpg",
-   "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2155070/library_hero.jpg",
-   "kind": "keyart",
-   "subject": true
-  },
-  {
    "file": "fate-extra-record-demo-out-ps5-still-1.jpg",
    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2155070/acf51529af68cc35a0f37d6131d146021f500460/ss_acf51529af68cc35a0f37d6131d146021f500460.1920x1080.jpg"
   },
@@ -40,39 +34,57 @@
  ],
  "shots": [
   [
-   "fate-extra-record-demo-out-ps5-keyart.jpg",
+   "fate-extra-record-demo-out-ps5-still-1.jpg",
    null,
    3.8,
    0.5
   ],
   [
-   "fate-extra-record-demo-out-ps5-still-1.jpg",
-   null,
-   3.4,
-   0.5
-  ],
-  [
    "fate-extra-record-demo-out-ps5-still-2.jpg",
    null,
-   3.4,
+   2.64,
    0.5
   ],
   [
    "fate-extra-record-demo-out-ps5-still-3.jpg",
    null,
-   3.4,
+   2.64,
    0.5
   ],
   [
    "fate-extra-record-demo-out-ps5-still-4.jpg",
    null,
-   3.5,
+   2.28,
    0.5
   ],
   [
    "fate-extra-record-demo-out-ps5-still-5.jpg",
    null,
-   3.5,
+   2.28,
+   0.5
+  ],
+  [
+   "fate-extra-record-demo-out-ps5-still-1.jpg",
+   null,
+   2.2,
+   0.5
+  ],
+  [
+   "fate-extra-record-demo-out-ps5-still-2.jpg",
+   null,
+   2.2,
+   0.5
+  ],
+  [
+   "fate-extra-record-demo-out-ps5-still-3.jpg",
+   null,
+   2.42,
+   0.5
+  ],
+  [
+   "fate-extra-record-demo-out-ps5-still-4.jpg",
+   null,
+   2.42,
    0.5
   ]
  ],
@@ -130,7 +142,7 @@
   [
    0,
    8,
-   "المصدر: PlayStation Blog، والصور من صفحة اللعبة على Steam",
+   "المصدر: PlayStation Blog،\nولقطات من Aniplex",
    {
     "size": 40,
     "band": true
@@ -152,9 +164,9 @@
   "x": "رسمي: تتيح النسخة التجريبية على PS5 لعب الأسبوع الأول من القصة كاملا مع أي من البطلين، وتنتقل ملفات الحفظ إلى اللعبة الكاملة التي تصدر في 28 يناير، بحسب PlayStation Blog.",
   "threads": "رسمي: أصبحت النسخة التجريبية من Fate/Extra Record متاحة الآن على PS5 في متجر PlayStation.\n\nتتيح التجربة لعب الأسبوع الأول من القصة كاملا مع أي من البطلين وأي من الشخصيات الثلاث Saber وArcher وCaster، وتنتقل ملفات الحفظ إلى اللعبة الكاملة التي تصدر في 28 يناير.\n\nالمصدر: PlayStation Blog"
  },
- "source": "PlayStation Blog، والصور من صفحة اللعبة على Steam",
+ "source": "PlayStation Blog، ولقطات من Aniplex",
  "date": "2026-12-18",
- "theme": "gold",
+ "theme": "stylized",
  "style": null,
  "template": "trailer",
  "skin": "fantasy",
@@ -166,7 +178,7 @@
   "source": "server slip build (adv-20261117-server-news-line-editor-model Phase 1)",
   "template": "trailer: kind none: no figure or person leads the story, so a plain announcement",
   "skin": "fantasy: genre rpg",
-  "footage": "fate-extra-record-demo-dec-18-xseed-games-press-pv-en.mp4 from the resolver (steam:2155070)",
+  "footage": "fate-extra-record-demo-out-ps5-still-1.jpg from the resolver (steam:2155070)",
   "shots": "server-picked clean stretches in source order (autoshots)",
   "music": "the trailer's own sound from the first shot (sound ladder: split, music only, franchise theme, our bed)"
  },
@@ -177,13 +189,13 @@
   "one spoken paragraph, lines cut from it in order": "yes: slip.beats() keeps every word in order; the text check confirms it",
   "names match names-ar": "yes: slip.name_flags() run; flags listed on the result for the editor",
   "release verbs and house rules": "yes: slip.problems() (Arabic first, no em dash, Western digits, hashtags only on Instagram)",
-  "footage first, official": "yes: steam 2155070 from the resolver, decode clean",
+  "footage first, official": "yes: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2155070/acf51529af68cc35a0f37d6131d146021f500460/ss_acf51529af68cc35a0f37d6131d146021f500460.1920x1080.jpg from the resolver, decode clean",
   "credit on every clip": "yes: one credit over every shot",
   "sound": "yes: trailer sound from the first shot, split per shot on the server",
   "picture matches the lines": "n/a: shots are picked by the server; the editor reviews the look frames at the ticket"
  },
  "opener_hook": "Fate/Extra Record\nتجربتها متاحة الآن",
- "hook_short": "تجربة متاحة الآن\nFate/Extra Record",
+ "hook_short": "تجربة Fate/Extra Record\nمتاحة الآن",
  "game_aliases": [
   "Fate/Extra Record",
   "Fate/EXTRA Record"
@@ -191,46 +203,30 @@
  "platforms": [
   "PS5"
  ],
+ "bed_reason": "stills only: the footage source has no decode-clean official video",
+ "stills_reason": {
+  "why": "no_footage",
+  "tried": [
+   "steam:2155070"
+  ]
+ },
+ "text_fit": {
+  "fitted": true,
+  "result": "pass"
+ },
  "stations": {
   "text_fit": {
    "result": "pass",
-   "at": "2026-12-19T06:22:12Z",
+   "at": "2026-12-19T09:01:30Z",
    "what": "cover hook: no form fits two lines by the estimate; the cover's own font check decides"
   }
  },
  "stations_log": [
   {
    "result": "pass",
-   "at": "2026-12-19T03:52:46Z",
-   "what": "cover hook: no form fits two lines by the estimate; the cover's own font check decides",
-   "station": "text_fit"
-  },
-  {
-   "result": "pass",
-   "at": "2026-12-19T06:22:12Z",
+   "at": "2026-12-19T09:01:30Z",
    "what": "cover hook: no form fits two lines by the estimate; the cover's own font check decides",
    "station": "text_fit"
   }
- ],
- "shots_auto": [
-  0,
-  1,
-  2,
-  3,
-  4,
-  5,
-  6,
-  7,
-  8
- ],
- "stills_reason": {
-  "why": "no_footage",
-  "tried": [
-   "steam:2155070 trailer (burnt-in English subtitles, final viewing blocking)"
-  ]
- },
- "rerender": {
-  "reason": "final viewing blocking: burnt-in English trailer subtitles on every footage shot; automatic shot read failed (all shots at 0.0 s)",
-  "note": "stills template: official Steam key art and screenshots, our bed; words unchanged"
- }
+ ]
 }

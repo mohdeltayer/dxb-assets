@@ -27,7 +27,7 @@
  ],
  "first_report": "PlayStation Blog post by Aniplex, 18 Dec 2026 at 15:01 UTC (15:01Z), read in full; the demo date itself was announced earlier (our 4 Dec story), the launch is new",
  "source_type": "primary",
- "footage": "Official video from the resolver (steam:2155070): 2155070",
+ "footage": "Official video from the resolver (steam:2155070): https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2155070/acf51529af68cc35a0f37d6131d146021f500460/ss_acf51529af68cc35a0f37d6131d146021f500460.1920x1080.jpg",
  "beat": "news",
  "angle": null,
  "spoken": "تتوفر النسخة التجريبية على PS5 في متجر PlayStation. وتتيح لعب الأسبوع الأول من القصة كاملاً، وتنتقل ملفات الحفظ إلى اللعبة الكاملة التي تصدر في 28 يناير، بحسب PlayStation Blog.",
@@ -41,18 +41,18 @@
  "slip": {
   "tier": 2,
   "expires": "2026-12-19T15:01Z",
-  "built_at": "2026-12-19T03:52:46Z"
+  "built_at": "2026-12-19T09:01:30Z"
  },
  "made_by": "p2",
  "stations": {
   "text_fit": {
    "result": "pass",
-   "at": "2026-12-19T03:52:46Z",
+   "at": "2026-12-19T09:01:30Z",
    "what": "cover hook: no form fits two lines by the estimate; the cover's own font check decides"
   },
   "date": {
    "result": "fallback",
-   "at": "2026-12-19T09:00:52Z",
+   "at": "2026-12-19T09:01:30Z",
    "what": "moved to stills: 6.0 h left of the 24 from the first report 2026-12-18T15:00:00Z, no render started"
   },
   "assets": {
@@ -159,13 +159,31 @@
    "at": "2026-12-19T09:00:52Z",
    "what": "publer gate (build, server: repository logs and snapshot, 12 posts): 2026-12-18-fate-extra-record-demo-out-ps5-playstation-blog: no scheduled or recent post of this story, game and topic",
    "station": "duplicate"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-19T09:01:30Z",
+   "what": "cover hook: no form fits two lines by the estimate; the cover's own font check decides",
+   "station": "text_fit"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-19T09:01:29Z",
+   "what": "earliest report in first_report; first report 18 Dec 15:00Z (was 18 Dec 15:01Z: a later time); deadline 19 Dec 15:00Z (24 h from the first report, 5 h 58 min left)",
+   "station": "date"
+  },
+  {
+   "result": "fallback",
+   "at": "2026-12-19T09:01:30Z",
+   "what": "moved to stills: 6.0 h left of the 24 from the first report 2026-12-18T15:00:00Z, no render started",
+   "station": "date"
   }
  ],
  "first_report_at": "2026-12-18T15:00:00Z",
  "deadline": "2026-12-19T15:00:00Z",
  "big": false,
  "ledger_find": {
-  "at": "2026-12-19T03:52:46Z",
+  "at": "2026-12-19T09:01:30Z",
   "words": [
    "fate",
    "extra"
@@ -177,5 +195,6 @@
  "story_card": {
   "headline": "النسخة التجريبية من Fate/Extra Record متاحة الآن",
   "support": "وتنتقل ملفات الحفظ إلى اللعبة الكاملة، بحسب PlayStation Blog"
- }
+ },
+ "age_lane": "stills"
 }
