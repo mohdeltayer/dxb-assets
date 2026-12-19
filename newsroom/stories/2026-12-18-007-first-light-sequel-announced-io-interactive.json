@@ -30,7 +30,7 @@
  "footage": "Official video from the resolver (steam:3768760): https://assets.ign.com/videos/mediaconvert/2026/12/11/1920/180b1222-8b49-4ef1-9192-b46942567b44-1796954599.mp4",
  "beat": "news",
  "angle": null,
- "spoken": "أكدت IO Interactive و Amazon MGM Studios أن جزءاً جديداً قيد التطوير، وستطوّره IO Interactive وتنشره بالتعاون مع Amazon MGM Studios، بحسب بيان الاستوديو.",
+ "spoken": "أكدت IO Interactive و Amazon MGM Studios أن جزءاً جديداً قيد التطوير. وستطوّره IO Interactive وتنشره بالتعاون مع Amazon MGM Studios، بحسب بيان الاستوديو.",
  "texts": {
   "instagram": "رسمي: جزء جديد من 007 First Light قيد التطوير\n\nأعلنت IO Interactive وAmazon MGM Studios أن الجزء الجديد سيطوّره ويصدره الاستوديو بالتعاون مع Amazon MGM Studios. ولم يُعلن بعد عن الاسم أو الموعد أو المنصات.\n\nالمصدر: بيان IO Interactive.\n\n#ألعاب #أخبار_الألعاب #007FirstLight",
   "x": "رسمي: أعلنت IO Interactive وAmazon MGM Studios أن جزءاً جديداً من لعبة 007 First Light قيد التطوير، وستطوّره IO Interactive وتنشره بالتعاون مع Amazon MGM Studios. لم يُعلن بعد عن الاسم أو الموعد أو المنصات.",
@@ -41,7 +41,7 @@
  "slip": {
   "tier": 1,
   "expires": "2026-12-19T11:00Z",
-  "built_at": "2026-12-19T03:39:20Z"
+  "built_at": "2026-12-19T03:46:57Z"
  },
  "made_by": "p2",
  "quick_only": true,
@@ -54,8 +54,8 @@
  "stations": {
   "date": {
    "result": "pass",
-   "at": "2026-12-19T03:38:50Z",
-   "what": "deadline 19 Dec 12:00Z (24 h from the first report, 8 h 21 min left)"
+   "at": "2026-12-19T03:46:17Z",
+   "what": "deadline 19 Dec 12:00Z (24 h from the first report, 8 h 13 min left)"
   },
   "duplicate": {
    "result": "pass",
@@ -64,7 +64,7 @@
   },
   "text_fit": {
    "result": "fixed",
-   "at": "2026-12-19T03:39:20Z",
+   "at": "2026-12-19T03:46:57Z",
    "what": "cover hook: hook_short «جزء جديد من 007» dropped a number or the subject; the full hook is used"
   },
   "assets": {
@@ -157,13 +157,25 @@
    "at": "2026-12-19T03:38:50Z",
    "what": "deadline 19 Dec 12:00Z (24 h from the first report, 8 h 21 min left)",
    "station": "date"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-19T03:46:57Z",
+   "what": "cover hook: hook_short «جزء جديد من 007» dropped a number or the subject; the full hook is used",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-19T03:46:17Z",
+   "what": "deadline 19 Dec 12:00Z (24 h from the first report, 8 h 13 min left)",
+   "station": "date"
   }
  ],
  "first_report_at": "2026-12-18T12:00:00Z",
  "deadline": "2026-12-19T12:00:00Z",
  "big": false,
  "ledger_find": {
-  "at": "2026-12-19T03:39:20Z",
+  "at": "2026-12-19T03:46:57Z",
   "words": [
    "007",
    "first"
