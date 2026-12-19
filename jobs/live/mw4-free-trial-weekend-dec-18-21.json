@@ -40,7 +40,13 @@
   [
    "circana-october-cod-mw4-top-seller-s1.mp4",
    "auto",
-   2.2,
+   2.74,
+   null
+  ],
+  [
+   "circana-october-cod-mw4-top-seller-s1.mp4",
+   "auto",
+   2.74,
    null
   ],
   [
@@ -52,13 +58,7 @@
   [
    "circana-october-cod-mw4-top-seller-s1.mp4",
    "auto",
-   2.53,
-   null
-  ],
-  [
-   "circana-october-cod-mw4-top-seller-s1.mp4",
-   "auto",
-   2.53,
+   2.2,
    null
   ],
   [
@@ -80,7 +80,7 @@
    2,
    [
     [
-     "تشمل التجربة بعض قوائم اللعب",
+     "تشمل التجربة بعض قوائم اللعب\nالجماعي وتجربة DMZ كاملة",
      {
       "size": 54
      }
@@ -92,7 +92,7 @@
    4,
    [
     [
-     "الجماعي وتجربة DMZ كاملة\nوأول مهمتين من الحملة،",
+     "كما تتيح أول مهمتين من الحملة،",
      {
       "size": 54
      }
@@ -123,7 +123,7 @@
    }
   ]
  ],
- "spoken": "تشمل التجربة بعض قوائم اللعب الجماعي وتجربة DMZ كاملة وأول مهمتين من الحملة، من 18 إلى 21 ديسمبر، بحسب قناة Call of Duty.",
+ "spoken": "تشمل التجربة بعض قوائم اللعب الجماعي وتجربة DMZ كاملة. كما تتيح أول مهمتين من الحملة، من 18 إلى 21 ديسمبر، بحسب قناة Call of Duty.",
  "headline": "لعبة Modern Warfare 4\nتجربة مجانية حتى 21 ديسمبر",
  "label": "رسمي",
  "game": "Call of Duty: Modern Warfare 4",
@@ -183,57 +183,17 @@
  },
  "stations": {
   "text_fit": {
-   "result": "pass",
-   "at": "2026-12-19T03:44:01Z",
-   "what": "cover hook: no form fits two lines by the estimate; the cover's own font check decides"
-  },
-  "assets": {
-   "result": "pass",
-   "at": "2026-12-19T03:44:01Z"
-  },
-  "sound": {
-   "result": "pass",
-   "at": "2026-12-19T03:44:01Z"
+   "result": "fixed",
+   "at": "2026-12-19T03:44:55Z",
+   "what": "cover hook: no complete short form; the plain headline is the hook"
   }
  },
  "stations_log": [
   {
    "result": "fixed",
-   "at": "2026-12-19T03:43:39Z",
+   "at": "2026-12-19T03:44:55Z",
    "what": "cover hook: no complete short form; the plain headline is the hook",
    "station": "text_fit"
-  },
-  {
-   "result": "pass",
-   "at": "2026-12-19T03:44:01Z",
-   "station": "assets"
-  },
-  {
-   "result": "pass",
-   "at": "2026-12-19T03:44:01Z",
-   "what": "cover hook: no form fits two lines by the estimate; the cover's own font check decides",
-   "station": "text_fit"
-  },
-  {
-   "result": "pass",
-   "at": "2026-12-19T03:44:01Z",
-   "station": "sound"
-  }
- ],
- "max_zoom": 2.0,
- "line": {
-  "hash": "58b595843bf44421",
-  "done": [
-   "assets",
-   "sound",
-   "text_fit"
-  ],
-  "at": "2026-12-19T03:44:01Z"
- },
- "sound_station": [
-  {
-   "result": "pass",
-   "what": ""
   }
  ]
 }
