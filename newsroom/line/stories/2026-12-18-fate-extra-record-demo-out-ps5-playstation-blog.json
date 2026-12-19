@@ -137,25 +137,18 @@
    "note": "",
    "at": "2026-12-18T16:16:32Z",
    "secs": 0.01
-  },
-  "build": {
-   "result": "fallback",
-   "note": "render failed: text check: 1 problem; cover hook: unreadable text, the hook does not fit two lines at 84 px and is never cut; write a shorter \"hook_short\" (opener_hook «لعبة Fate/Extra Record تجربتها متاحة الآن»: opener: the hook «لعبة Fate",
-   "at": "2026-12-19T03:45:37Z",
-   "secs": 104.06
   }
  },
  "inflight": {},
  "work": {},
- "stopped": {
-  "station": "build",
-  "reason": "render",
-  "note": "render failed: text check: 1 problem; cover hook: unreadable text, the hook does not fit two lines at 84 px and is never cut; write a shorter \"hook_short\" (opener_hook «لعبة Fate/Extra Record تجربتها متاحة الآن»: opener: the hook «لعبة Fate",
-  "at": "2026-12-19T03:45:37Z"
- },
+ "stopped": null,
  "finished_at": null,
  "big": false,
  "first_report_at": "2026-12-18T15:00:00Z",
  "deadline": "2026-12-19T15:00:00Z",
- "outcome": "stopped: render"
+ "waiting": {
+  "station": "build",
+  "why": "the approval is void: a word changed after it was given (read again)",
+  "since": "2026-12-18T16:16:39Z"
+ }
 }
