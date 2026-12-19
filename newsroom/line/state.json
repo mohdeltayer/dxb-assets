@@ -114,19 +114,22 @@
   }
  },
  "build": {
-  "state": "working",
-  "story": "ناروتو: لعبة هواتف جديدة\nبإصدار عالمي في 2027",
-  "since": "2026-12-19T03:14:56Z",
+  "state": "waiting",
+  "story": "أعلنت فالكوم Kai no Kiseki II\nوإعادة صنع لعبتين من Trails",
+  "since": null,
   "queue": [
    "2026-12-17-sunsoft-retro-game-selection-3-march-25-2027",
    "2026-12-17-blackfrost-first-gameplay-reveal-20-minutes-hinterland",
    "2026-12-18-007-first-light-sequel-announced-io-interactive",
-   "2026-12-18-fate-extra-record-demo-out-ps5-playstation-blog",
-   "2026-12-17-street-fighter-6-balance-patch-dec-17-capcom",
-   "2026-12-17-falcom-kai-no-kiseki-2-2027-sky-3rd-zero-remakes",
-   "2026-12-19-naruto-ninja-duel-mobile-2027-bandai-namco"
+   "2026-12-18-fate-extra-record-demo-out-ps5-playstation-blog"
   ],
-  "last": {}
+  "last": {
+   "story": "ناروتو: لعبة هواتف جديدة\nبإصدار عالمي في 2027",
+   "result": "fallback",
+   "note": "render failed: text check: 1 problem; cover hook: names no subject; every cover hook carries the game's or the person's name (NARUTO Ninja Duel, NARUTO Ninja Duel, NARUTO Ninja Duel); rewrite opener_hook «لعبة هواتف جديدة\nبإصدار عالمي في 20",
+   "at": "2026-12-19T03:16:18Z"
+  },
+  "why": "2026-12-17-falcom-kai-no-kiseki-2-2027-sky-3rd-zero-remakes: no copy edit approval yet (state pending)"
  },
  "final": {
   "state": "idle",
@@ -138,7 +141,7 @@
  "schedule": {
   "state": "working",
   "story": "استوديو nWay يغلق أبوابه\nبعد Power Rangers",
-  "since": "2026-12-19T03:15:09Z",
+  "since": "2026-12-19T03:17:32Z",
   "queue": [
    "2026-12-14-nway-studio-shutting-down-power-rangers-ign",
    "2026-12-15-until-dawn-2-30fps-all-ps5-no-graphics-modes-playstation",
