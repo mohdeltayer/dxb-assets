@@ -24,10 +24,10 @@
  ],
  "first_report": "Raft Steam announcement 18 Dec 2026 16:02Z (20:02 Dubai), read in full; Game*Spark (JP) reported it 21:00Z. No earlier report found",
  "source_type": "primary",
- "footage": "Official video from the resolver (none): https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/648800/capsule_616x353.jpg?t=1727184011",
+ "footage": "Official video from the resolver (steam:648800): 648800",
  "beat": "news",
  "angle": null,
- "spoken": "تقول اللعبة إن جرس غوص يأخذ اللاعبين إلى مياه فيها ألغاز خطرة وأطلال غارقة. وتصل التوسعة في أوائل 2027.",
+ "spoken": "أعلن مطورو Raft توسعة جديدة باسم The Deep، وتصل في أوائل 2027، بحسب إعلان اللعبة على Steam.",
  "texts": {
   "instagram": "رسمي: توسعة The Deep لـ Raft في أوائل 2027\n\nأعلن مطورو اللعبة التوسعة مع عرض كشف عنها، وتأخذ اللاعبين بجرس غوص إلى مياه فيها ألغاز وأطلال غارقة.\n\nالمصدر: إعلان Raft على Steam.\n\n#ألعاب #أخبار_الألعاب #Raft",
   "x": "رسمي: أعلن مطورو لعبة Raft توسعة جديدة باسم The Deep، تصل في أوائل 2027، مع عرض كشف عنها، بحسب إعلان اللعبة على Steam.",
@@ -38,17 +38,17 @@
  "slip": {
   "tier": 1,
   "expires": "2026-12-19T16:00Z",
-  "built_at": "2026-12-18T22:11:52Z"
+  "built_at": "2026-12-19T03:37:24Z"
  },
  "made_by": "p2",
  "stations": {
   "text_fit": {
    "result": "pass",
-   "at": "2026-12-18T22:12:42Z"
+   "at": "2026-12-19T03:37:24Z"
   },
   "date": {
    "result": "pass",
-   "at": "2026-12-19T03:36:58Z",
+   "at": "2026-12-19T03:36:53Z",
    "what": "deadline 19 Dec 16:02Z (24 h from the first report, 12 h 25 min left)"
   },
   "assets": {
@@ -59,11 +59,6 @@
   "sound": {
    "result": "pass",
    "at": "2026-12-18T22:12:42Z"
-  },
-  "duplicate": {
-   "result": "pass",
-   "at": "2026-12-19T03:36:58Z",
-   "what": "publer gate (build, server: repository logs and snapshot, 12 posts): 2026-12-18-raft-the-deep-expansion-early-2027-steam: no scheduled or recent post of this story, game and topic"
   }
  },
  "stations_log": [
@@ -96,27 +91,25 @@
   },
   {
    "result": "pass",
-   "at": "2026-12-19T03:36:58Z",
-   "what": "deadline 19 Dec 16:02Z (24 h from the first report, 12 h 25 min left)",
-   "station": "date"
+   "at": "2026-12-19T03:37:24Z",
+   "station": "text_fit"
   },
   {
    "result": "pass",
-   "at": "2026-12-19T03:36:58Z",
-   "what": "publer gate (build, server: repository logs and snapshot, 12 posts): 2026-12-18-raft-the-deep-expansion-early-2027-steam: no scheduled or recent post of this story, game and topic",
-   "station": "duplicate"
+   "at": "2026-12-19T03:36:53Z",
+   "what": "deadline 19 Dec 16:02Z (24 h from the first report, 12 h 25 min left)",
+   "station": "date"
   }
  ],
  "first_report_at": "2026-12-18T16:02:00Z",
  "deadline": "2026-12-19T16:02:00Z",
  "big": false,
  "ledger_find": {
-  "at": "2026-12-18T22:11:52Z",
+  "at": "2026-12-19T03:37:24Z",
   "words": [
    "raft"
   ],
   "hits": [
-   "2026-10-26-tomb-raider-legacy-of-atlantis-tr30-teaser",
    "2026-10-27-minecraft-switch-2-launch-today",
    "2026-10-30-world-of-warcraft-forever-launch-november-5-dubai",
    "2026-10-31-cheating-bans-ai-explainer",
@@ -133,6 +126,7 @@
    "2026-12-10-wow-forever-raid-harder-than-expected-pc-gamer",
    "2026-12-11-minecraft-switch-2-mouse-mode-nintendo",
    "2026-12-14-wow-eclipse-12-2-delayed-mid-february-blizzard",
+   "2026-12-19-halo-film-warcraft-series-skydance-xbox-wire",
    "bitcraft-online-1-0-launch-aed-32-25-20261114",
    "minecraft-dungeons-2-humblers-awaken-dlc-december-1",
    "minecraft-first-2027-drop-throwing-disc-offhand-20261115"
