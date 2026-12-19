@@ -301,8 +301,9 @@ def build(outdir, limit=300):
                 'risk': 'routine', 'generatorSession': 'shadow-replay', 'corrections': corr}
         # Replay 9 (19 Dec 2026): 22 of 43 viewer rejects were a white headline on pale or busy art. The kit's local
         # shade darkens only a soft halo round the glyphs, so pale art beyond it still glares at grid size; the kit's
-        # «minimum» mode lays one even band under both lines, as strong as the contrast floor needs. COVER_SHADE=local undoes it.
-        side['shading'] = 'local' if os.environ.get('COVER_SHADE', 'band') == 'local' else 'minimum'
+        # «minimum» mode lays one even band under both lines. Replay 10 (19 Dec) with the band: picture covers 13 of 50 passed
+        # (replay 9 with the local halo: 20 of 50), text over the picture 31 rejects (22). The band is off; COVER_SHADE=band tries it.
+        side['shading'] = 'local' if os.environ.get('COVER_SHADE', 'local') != 'band' else 'minimum'
         if cover_font:
             side['fontPath'] = cover_font
         (outdir / f'{base}.json').write_text(json.dumps(side, ensure_ascii=False))
