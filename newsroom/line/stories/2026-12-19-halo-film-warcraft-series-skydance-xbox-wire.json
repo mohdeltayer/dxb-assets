@@ -116,18 +116,20 @@
    "note": "a session gate row of the last 2 hours stands",
    "at": "2026-12-19T02:17:32Z",
    "secs": 0.0
-  }
- },
- "inflight": {
+  },
   "template": {
-   "token": "2026-12-19T02:17:44Z",
-   "since": "2026-12-19T02:17:44Z"
+   "result": "fallback",
+   "note": "quick only: the footage source none gave nothing (SystemExit: footage: not an allowed source: 'none' (steam:<appid>, or https on store.steampowered.com, www.nintendo.com, www.ign.com, www.playstation.com, assets.ign.com, assets.nintendo.com",
+   "at": "2026-12-19T02:19:04Z",
+   "secs": 80.6
   }
  },
+ "inflight": {},
  "work": {},
  "stopped": null,
- "finished_at": null,
+ "finished_at": "2026-12-19T02:19:04Z",
  "big": true,
  "first_report_at": "2026-12-19T01:42:00Z",
- "deadline": "2026-12-20T01:42:00Z"
+ "deadline": "2026-12-20T01:42:00Z",
+ "outcome": "quick_only"
 }
