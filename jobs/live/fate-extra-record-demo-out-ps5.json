@@ -142,9 +142,9 @@
   [
    0,
    8,
-   "المصدر: PlayStation Blog،\nولقطات من صفحة اللعبة على Steam",
+   "المصدر: PlayStation Blog · اللقطات: صفحة اللعبة على Steam",
    {
-    "size": 40,
+    "size": 34,
     "band": true
    }
   ]
@@ -217,7 +217,7 @@
  "stations": {
   "text_fit": {
    "result": "pass",
-   "at": "2026-12-19T09:02:04Z",
+   "at": "2026-12-19T11:20:47Z",
    "what": "cover hook: no form fits two lines by the estimate; the cover's own font check decides"
   },
   "assets": {
@@ -253,6 +253,12 @@
    "result": "pass",
    "at": "2026-12-19T09:02:05Z",
    "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-19T11:20:47Z",
+   "what": "cover hook: no form fits two lines by the estimate; the cover's own font check decides",
+   "station": "text_fit"
   }
  ],
  "max_zoom": 2.0,
