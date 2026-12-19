@@ -1,0 +1,78 @@
+{
+ "story": "2026-12-18-fate-extra-record-demo-out-ps5-playstation-blog",
+ "state": "sent_back",
+ "rounds": [
+  {
+   "at": "2026-12-19T08:18:46Z",
+   "by": "helper-sonnet-0818",
+   "file": "/tmp/tmp.NheZ9MSm7a/scratch/fate-extra-record-demo-out-ps5-reel-v1.mp4",
+   "sha": "a68f9525c2bd167ddba5d9baf81b3262bf3685212efb1411c95faf9fd19ff273",
+   "cap_hash": "33cb2c72fe425305c483eb735bd50974357345c732c208cb19b44a9419534050",
+   "believes": [
+    "The Fate/Extra Record demo is out now on PS5 through the PlayStation Store.",
+    "The demo lets you play the first week of the story with either protagonist, and saves carry over to the full game, which releases on January 28.",
+    "The announcement comes from PlayStation Blog, and the clips come from Aniplex."
+   ],
+   "faults": [
+    {
+     "kind": "unreadable",
+     "severity": "blocking",
+     "where": "frame 3.0s",
+     "text": "Burnt-in English subtitle: \"Who is he to insult my Master like that?\"",
+     "why": "The trailer clip carries its own English subtitle, so the Arabic Reel shows English dialogue text that competes with the Arabic captions and is not part of the news.",
+     "owner": "text_fit"
+    },
+    {
+     "kind": "unreadable",
+     "severity": "blocking",
+     "where": "frame 5.5s",
+     "text": "Burnt-in English subtitle: \"A scant amount of time remains\"",
+     "why": "Burnt-in English trailer subtitle on the footage.",
+     "owner": "text_fit"
+    },
+    {
+     "kind": "unreadable",
+     "severity": "blocking",
+     "where": "frame 8s",
+     "text": "Burnt-in English subtitle: \"The omnipotent wish granter...\"",
+     "why": "Burnt-in English trailer subtitle on the footage.",
+     "owner": "text_fit"
+    },
+    {
+     "kind": "unreadable",
+     "severity": "blocking",
+     "where": "frame 13s",
+     "text": "Burnt-in English subtitle: \"I will be with you until the very end\"",
+     "why": "Burnt-in English trailer subtitle that overlaps the battle HUD.",
+     "owner": "text_fit"
+    },
+    {
+     "kind": "unreadable",
+     "severity": "blocking",
+     "where": "frame 15.5s",
+     "text": "Burnt-in English subtitle: \"but there can be no more successful candidates\"",
+     "why": "Burnt-in English trailer subtitle on the footage.",
+     "owner": "text_fit"
+    },
+    {
+     "kind": "unreadable",
+     "severity": "blocking",
+     "where": "frame 18s",
+     "text": "English in-game dialogue box: \"Seriously? You didn't get your memories back? Talk about messing up right out the gate! Hahaha! That's hilarious!\"",
+     "why": "In-game English dialogue text. A first-time Arabic viewer could read it as a quote from the news, and it has nothing to do with the demo announcement.",
+     "owner": "text_fit"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "label",
+     "severity": "minor",
+     "where": "cover",
+     "text": "«رسمي» chip",
+     "why": "The announcement is on PlayStation Blog, the platform holder's blog, and the source text doesn't say the publisher itself announced it. This is acceptable, but it is the weakest part of the label."
+    }
+   ],
+   "result": "sent_back"
+  }
+ ]
+}
