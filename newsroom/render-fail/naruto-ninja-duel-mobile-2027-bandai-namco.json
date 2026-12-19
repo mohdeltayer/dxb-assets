@@ -1,7 +1,7 @@
 {
  "job": "naruto-ninja-duel-mobile-2027-bandai-namco",
- "at": "2026-12-19T03:21:27Z",
- "run": "50437002907",
+ "at": "2026-12-19T04:00:32Z",
+ "run": "50439890339",
  "verdict": "fail",
  "findings": [
   {
@@ -10,13 +10,13 @@
   },
   {
    "where": "cover hook",
-   "rule": "hook_names_subject",
+   "rule": "font_check",
    "text": "",
    "fix": "",
-   "detail": "cover hook: names no subject; every cover hook carries the game's or the person's name (NARUTO Ninja Duel, NARUTO Ninja Duel, NARUTO Ninja Duel); rewrite opener_hook «لعبة هواتف جديدة\nبإصدار عالمي في 2027»",
+   "detail": "cover hook: unreadable text, the hook does not fit two lines at 84 px and is never cut; write a shorter \"hook_short\" (opener_hook «لعبة NARUTO Ninja Duel ناروتو: لعبة هواتف جديدة بإصدار عالمي في 2027»: opener: the hook «لعبة NARUTO Ninja Duel ناروتو: لعبة هواتف جديدة بإصدار عالمي في 2027» does not fit 2 lines at 84 px)",
    "check": "text"
   }
  ],
  "quick_only": false,
- "reason": "text check: 1 problem; cover hook: names no subject; every cover hook carries the game's or the person's name (NARUTO Ninja Duel, NARUTO Ninja Duel, NARUTO Ninja Duel); rewrite opener_hook «لعبة هواتف جديدة\nبإصدار عالمي في 2027»"
+ "reason": "text check: 1 problem; cover hook: unreadable text, the hook does not fit two lines at 84 px and is never cut; write a shorter \"hook_short\" (opener_hook «لعبة NARUTO Ninja Duel ناروتو: لعبة هواتف جديدة بإصدار عالمي في 2027»: opener: the hook «لعبة NARUTO Ninja Duel ناروتو: لعبة هواتف جديدة بإصدار عالمي في 2027» does not fit 2 lines at 84 px)"
 }
