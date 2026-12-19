@@ -60,3 +60,20 @@ class SceneSubject(unittest.TestCase):
 
     def test_detector_missing_keeps_old_rule(self):
         self.assertFalse(any('no subject' in w for w in aim.plate_problems(busy(), [], layout='scene', subs=None)))
+
+
+def test_dark_logo_gets_light_glow(tmp_path):
+    """Replay 9: a dark logo on the indigo ground read as empty; it now sits on a pale glow."""
+    from PIL import Image, ImageDraw
+    import aim as A
+    lg = Image.new('RGBA', (600, 200), (0, 0, 0, 0))
+    ImageDraw.Draw(lg).rectangle([40, 40, 560, 160], fill=(15, 15, 20, 255))
+    out = tmp_path / 'c.png'
+    d = A.logo_cover(lg, out)
+    assert d['dark_logo'] is True
+    im = Image.open(out).convert('L')
+    assert im.getpixel((540, 200)) < 60          # the ground stays indigo away from the glow
+    assert A.logo_luma(lg) < A.DARK_LOGO
+    light = Image.new('RGBA', (600, 200), (0, 0, 0, 0))
+    ImageDraw.Draw(light).rectangle([40, 40, 560, 160], fill=(240, 240, 240, 255))
+    assert A.logo_cover(light, tmp_path / 'l.png')['dark_logo'] is False

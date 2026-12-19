@@ -594,6 +594,17 @@ def flat_placeholder(lg):
     return max(st.stddev) < 8 and max(mean) - min(mean) < 12 and 50 < sum(mean) / 3 < 210
 
 
+DARK_LOGO = 90                  # alpha-weighted mean luma of the logo's ink under this reads as dark on the ground
+LIGHT_GLOW = (178, 186, 228)    # a pale indigo glow behind a dark logo, so it stands off the ground
+
+
+def logo_luma(lg):
+    """Mean luma of the logo's visible ink, weighted by its alpha."""
+    a = np.asarray(lg.getchannel('A'), float) / 255.0
+    y = np.asarray(lg.convert('L'), float)
+    return float((a * y).sum() / max(a.sum(), 1.0))
+
+
 def logo_cover(logo, out, game=None, aliases=()):
     """The last rung for a story with no face cover and no clean key art or screenshot: the game's official logo on the
     house ground, inside the scene layout's detail box, a soft glow behind it. Recorded as a fallback, never a pass.
@@ -623,9 +634,10 @@ def logo_cover(logo, out, game=None, aliases=()):
     base = Image.new('RGB', (W, H), GROUND)
     glow = Image.new('L', (W, H), 0)
     cx, cy = bx + bw // 2, by + bh // 2
-    ImageDraw.Draw(glow).ellipse([cx - 420, cy - 300, cx + 420, cy + 300], fill=90)
+    dark = logo_luma(lg) < DARK_LOGO      # replay 9: 10 viewer rejects were dark logos lost on the indigo ground
+    ImageDraw.Draw(glow).ellipse([cx - 420, cy - 300, cx + 420, cy + 300], fill=200 if dark else 90)
     glow = glow.filter(ImageFilter.GaussianBlur(120))
-    base = Image.composite(Image.new('RGB', (W, H), (54, 66, 160)), base, glow)
+    base = Image.composite(Image.new('RGB', (W, H), LIGHT_GLOW if dark else (54, 66, 160)), base, glow)
     base.paste(lg, (cx - lg.width // 2, cy - lg.height // 2), lg)
     base.save(out)
     if 'header' in str(logo):                   # header art carries store slates («WISHLIST NOW»): never on a cover
@@ -634,7 +646,7 @@ def logo_cover(logo, out, game=None, aliases=()):
         if bad:
             raise ValueError('header art carries ' + ', '.join(bad))
     return {'layout': 'scene', 'source': 'logo cover', 'src': str(logo)[:300], 'scale': round(k, 3),
-            'confidence': 0.0, 'fallback': 'logo cover'}
+            'confidence': 0.0, 'fallback': 'logo cover', 'dark_logo': dark}
 
 
 if __name__ == '__main__':
