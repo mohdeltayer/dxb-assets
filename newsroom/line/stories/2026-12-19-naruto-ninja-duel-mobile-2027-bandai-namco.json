@@ -147,25 +147,18 @@
    "note": "",
    "at": "2026-12-19T03:11:03Z",
    "secs": 0.01
-  },
-  "build": {
-   "result": "fallback",
-   "note": "render failed: text check: 1 problem; cover hook: names no subject; every cover hook carries the game's or the person's name (NARUTO Ninja Duel, NARUTO Ninja Duel, NARUTO Ninja Duel); rewrite opener_hook «لعبة هواتف جديدة\nبإصدار عالمي في 20",
-   "at": "2026-12-19T03:16:18Z",
-   "secs": 103.0
   }
  },
  "inflight": {},
  "work": {},
- "stopped": {
-  "station": "build",
-  "reason": "render",
-  "note": "render failed: text check: 1 problem; cover hook: names no subject; every cover hook carries the game's or the person's name (NARUTO Ninja Duel, NARUTO Ninja Duel, NARUTO Ninja Duel); rewrite opener_hook «لعبة هواتف جديدة\nبإصدار عالمي في 20",
-  "at": "2026-12-19T03:16:18Z"
- },
+ "stopped": null,
  "finished_at": null,
  "big": false,
  "first_report_at": "2026-12-19T02:00:00Z",
  "deadline": "2026-12-20T02:00:00Z",
- "outcome": "stopped: render"
+ "waiting": {
+  "station": "build",
+  "why": "no copy edit approval yet (state pending)",
+  "since": "2026-12-19T03:11:03Z"
+ }
 }
