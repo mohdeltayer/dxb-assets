@@ -54,9 +54,9 @@
    "at": "2026-12-18T09:12:20Z"
   },
   "date": {
-   "result": "pass",
-   "at": "2026-12-18T09:11:48Z",
-   "what": "deadline 19 Dec 08:01Z (24 h from the first report, 22 h 49 min left)"
+   "result": "fallback",
+   "at": "2026-12-19T02:02:43Z",
+   "what": "moved to stills: 6.0 h left of the 24 from the first report 2026-12-18T08:01:00Z, no render started"
   },
   "assets": {
    "result": "fixed",
@@ -66,6 +66,11 @@
   "sound": {
    "result": "pass",
    "at": "2026-12-18T09:12:20Z"
+  },
+  "duplicate": {
+   "result": "pass",
+   "at": "2026-12-19T02:02:44Z",
+   "what": "publer gate (build, server: repository logs and snapshot, 12 posts): 2026-12-18-dave-the-diver-official-mod-kit-curseforge: no scheduled or recent post of this story, game and topic"
   }
  },
  "stations_log": [
@@ -95,6 +100,18 @@
    "result": "pass",
    "at": "2026-12-18T09:12:20Z",
    "station": "sound"
+  },
+  {
+   "result": "fallback",
+   "at": "2026-12-19T02:02:43Z",
+   "what": "moved to stills: 6.0 h left of the 24 from the first report 2026-12-18T08:01:00Z, no render started",
+   "station": "date"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-19T02:02:44Z",
+   "what": "publer gate (build, server: repository logs and snapshot, 12 posts): 2026-12-18-dave-the-diver-official-mod-kit-curseforge: no scheduled or recent post of this story, game and topic",
+   "station": "duplicate"
   }
  ],
  "first_report_at": "2026-12-18T08:01:00Z",
