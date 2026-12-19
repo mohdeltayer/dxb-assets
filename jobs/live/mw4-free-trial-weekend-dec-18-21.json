@@ -183,9 +183,9 @@
  },
  "stations": {
   "text_fit": {
-   "result": "pass",
-   "at": "2026-12-19T03:59:55Z",
-   "what": "cover hook: no form fits two lines by the estimate; the cover's own font check decides"
+   "result": "fixed",
+   "at": "2026-12-19T04:29:52Z",
+   "what": "cover hook: no complete short form; the plain headline is the hook"
   }
  },
  "stations_log": [
@@ -200,6 +200,12 @@
    "at": "2026-12-19T03:59:55Z",
    "what": "cover hook: no form fits two lines by the estimate; the cover's own font check decides",
    "station": "text_fit"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-19T04:29:52Z",
+   "what": "cover hook: no complete short form; the plain headline is the hook",
+   "station": "text_fit"
   }
  ],
  "shots_auto": [
@@ -210,6 +216,5 @@
   4,
   5,
   6
- ],
- "hook_short": "Modern Warfare 4\nتجربة مجانية"
+ ]
 }
