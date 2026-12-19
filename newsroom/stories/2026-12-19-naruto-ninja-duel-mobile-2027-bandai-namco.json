@@ -50,14 +50,27 @@
  "made_by": "p2",
  "stations": {
   "text_fit": {
-   "result": "fixed",
-   "at": "2026-12-19T03:10:24Z",
-   "what": "cover hook: no complete short form; the plain headline is the hook"
+   "result": "pass",
+   "at": "2026-12-19T03:11:03Z"
   },
   "date": {
    "result": "pass",
-   "at": "2026-12-19T03:10:24Z",
+   "at": "2026-12-19T03:10:46Z",
    "what": "deadline 20 Dec 02:00Z (24 h from the first report, 22 h 49 min left)"
+  },
+  "duplicate": {
+   "result": "pass",
+   "at": "2026-12-19T03:10:46Z",
+   "what": "publer gate (build, server: repository logs and snapshot, 12 posts): 2026-12-19-naruto-ninja-duel-mobile-2027-bandai-namco: no scheduled or recent post of this story, game and topic"
+  },
+  "assets": {
+   "result": "fixed",
+   "at": "2026-12-19T03:11:03Z",
+   "what": "same-artwork check failed: ModuleNotFoundError: No module named 'cv2'"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-19T03:11:03Z"
   }
  },
  "stations_log": [
@@ -72,6 +85,34 @@
    "at": "2026-12-19T03:10:24Z",
    "what": "deadline 20 Dec 02:00Z (24 h from the first report, 22 h 49 min left)",
    "station": "date"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-19T03:10:46Z",
+   "what": "deadline 20 Dec 02:00Z (24 h from the first report, 22 h 49 min left)",
+   "station": "date"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-19T03:10:46Z",
+   "what": "publer gate (build, server: repository logs and snapshot, 12 posts): 2026-12-19-naruto-ninja-duel-mobile-2027-bandai-namco: no scheduled or recent post of this story, game and topic",
+   "station": "duplicate"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-19T03:11:03Z",
+   "station": "text_fit"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-19T03:11:03Z",
+   "what": "same-artwork check failed: ModuleNotFoundError: No module named 'cv2'",
+   "station": "assets"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-19T03:11:03Z",
+   "station": "sound"
   }
  ],
  "first_report_at": "2026-12-19T02:00:00Z",
