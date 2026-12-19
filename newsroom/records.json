@@ -290,13 +290,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-19T18:25:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-19T18:25:00+04:00 (was: building)",
-  "since": "2026-12-19T14:12:39Z",
+  "note": "quick live 2026-12-19T14:25:05Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-19T14:25:05Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-19T14:25:05Z",
+  "quick_at": "2026-12-19T14:25:05Z",
+  "since": "2026-12-19T14:25:05Z",
   "slot": "2026-12-19T18:25:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-19-vampire-party-free-48-hours-steam-poncle": {
   "commission": "reel",
