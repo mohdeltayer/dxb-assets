@@ -137,19 +137,28 @@
    "note": "",
    "at": "2026-12-19T09:08:43Z",
    "secs": 0.01
+  },
+  "build": {
+   "result": "pass",
+   "note": "rendered fate-extra-record-demo-out-ps5-reel-v1.mp4, qc pass",
+   "at": "2026-12-19T11:20:29Z",
+   "secs": 0.53
+  },
+  "schedule": {
+   "result": "fallback",
+   "note": "ready for the connector, slot 2026-12-19T11:45:00Z",
+   "at": "2026-12-19T11:20:48Z",
+   "secs": 2.04
   }
  },
  "inflight": {},
  "work": {},
  "stopped": null,
- "finished_at": null,
+ "finished_at": "2026-12-19T11:20:48Z",
  "big": false,
  "first_report_at": "2026-12-18T15:00:00Z",
  "deadline": "2026-12-19T15:00:00Z",
  "age_lane": "stills",
- "waiting": {
-  "station": "build",
-  "why": "the approval is void: a word changed after it was given (read again)",
-  "since": "2026-12-19T09:08:43Z"
- }
+ "out": "cards/2026-12/fate-extra-record-demo-out-ps5-reel-v1.mp4",
+ "outcome": "ready"
 }
