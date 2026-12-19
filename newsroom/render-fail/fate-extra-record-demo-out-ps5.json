@@ -1,22 +1,30 @@
 {
  "job": "fate-extra-record-demo-out-ps5",
- "at": "2026-12-19T04:08:41Z",
- "run": "50440385336",
+ "at": "2026-12-19T08:28:36Z",
+ "run": "50465017777",
  "verdict": "fail",
  "findings": [
   {
    "check": "render",
-   "detail": "text check: 1 problem"
+   "detail": "response = self.parent.error("
   },
   {
-   "where": "cover hook",
-   "rule": "font_check",
-   "text": "",
-   "fix": "",
-   "detail": "cover hook: unreadable text, the hook does not fit two lines at 84 px and is never cut; write a shorter \"hook_short\" (opener_hook «لعبة Fate/Extra Record تجربتها متاحة الآن»: opener: the hook «لعبة Fate/Extra Record تجربتها متاحة الآن» does not fit 2 lines at 84 px | hook_short «تجربة Fate/Extra Record متاحة الآن»: opener: the hook «تجربة Fate/Extra Record متاحة الآن» does not fit 2 lines at 84 px)",
-   "check": "text"
+   "check": "render",
+   "detail": "File \"/home/runner/.local/share/uv/python/cpython-3.11.17-linux-x86_64-gnu/lib/python3.11/urllib/request.py\", line 563, in error"
+  },
+  {
+   "check": "render",
+   "detail": "File \"/home/runner/.local/share/uv/python/cpython-3.11.17-linux-x86_64-gnu/lib/python3.11/urllib/request.py\", line 643, in http_error_default"
+  },
+  {
+   "check": "render",
+   "detail": "raise HTTPError(req.full_url, code, msg, hdrs, fp)"
+  },
+  {
+   "check": "render",
+   "detail": "urllib.error.HTTPError: HTTP Error 404: Not Found"
   }
  ],
  "quick_only": false,
- "reason": "text check: 1 problem; cover hook: unreadable text, the hook does not fit two lines at 84 px and is never cut; write a shorter \"hook_short\" (opener_hook «لعبة Fate/Extra Record تجربتها متاحة الآن»: opener: the hook «لعبة Fate/Extra Record تجربتها متاحة الآن» does not fit 2 lines at 84 px | hook_short «تجربة Fate/Extra Record متاحة الآن»: opener: the hook «تجربة Fate/Extra Record متاحة الآن» does n"
+ "reason": "response = self.parent.error(; File \"/home/runner/.local/share/uv/python/cpython-3.11.17-linux-x86_64-gnu/lib/python3.11/urllib/request.py\", line 563, in error; File \"/home/runner/.local/share/uv/python/cpython-3.11.17-linux-x86_64-gnu/lib/python3.11/urllib/request.py\", line 643, in http_error_default; raise HTTPError(req.full_url, code, msg, hdrs, fp); urllib.error.HTTPError: HTTP Error 404: Not "
 }
