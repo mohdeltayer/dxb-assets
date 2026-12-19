@@ -57,9 +57,9 @@
    "at": "2026-12-18T14:09:44Z"
   },
   "date": {
-   "result": "pass",
-   "at": "2026-12-18T14:08:49Z",
-   "what": "deadline 19 Dec 14:00Z (24 h from the first report, 23 h 51 min left), Big"
+   "result": "fallback",
+   "at": "2026-12-19T08:00:54Z",
+   "what": "moved to stills: 6.0 h left of the 24 from the first report 2026-12-18T14:00:00Z, no render started"
   },
   "assets": {
    "result": "fixed",
@@ -69,6 +69,11 @@
   "sound": {
    "result": "pass",
    "at": "2026-12-18T14:09:44Z"
+  },
+  "duplicate": {
+   "result": "fallback",
+   "at": "2026-12-19T08:00:55Z",
+   "what": "publer gate (build, server: repository logs and snapshot, 12 posts): 2026-12-18-zelda-movie-nintendo-direct-dec-22-nintendo: this story is already live (logs, 2026-12-18T18:55:00Z); a rebuild is never a second post: offer it on the desk boa"
   }
  },
  "stations_log": [
@@ -98,6 +103,18 @@
    "result": "pass",
    "at": "2026-12-18T14:09:44Z",
    "station": "sound"
+  },
+  {
+   "result": "fallback",
+   "at": "2026-12-19T08:00:54Z",
+   "what": "moved to stills: 6.0 h left of the 24 from the first report 2026-12-18T14:00:00Z, no render started",
+   "station": "date"
+  },
+  {
+   "result": "fallback",
+   "at": "2026-12-19T08:00:55Z",
+   "what": "publer gate (build, server: repository logs and snapshot, 12 posts): 2026-12-18-zelda-movie-nintendo-direct-dec-22-nintendo: this story is already live (logs, 2026-12-18T18:55:00Z); a rebuild is never a second post: offer it on the desk boa",
+   "station": "duplicate"
   }
  ],
  "first_report_at": "2026-12-18T14:00:00Z",
