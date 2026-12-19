@@ -1,6 +1,6 @@
 {
  "story": "2026-12-18-raft-the-deep-expansion-early-2027-steam",
- "state": "sent_back",
+ "state": "held",
  "rounds": [
   {
    "at": "2026-12-19T04:19:21Z",
@@ -80,6 +80,47 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-19T06:18:29Z",
+   "by": "helper-sonnet-fv1",
+   "file": "cards/2026-12/raft-the-deep-expansion-early-2027-reel-v1.mp4",
+   "sha": "a26fcc847872be08c52e7ba7bd273a4517410f1cbf4229bfd2a5624bdca44bc3",
+   "cap_hash": "dda93f352f1de397338abed86e21e396dfac2fd9d2fab8502ff8c2f812a082f6",
+   "believes": [
+    "Raft's developers announced an expansion called The Deep, due early 2027."
+   ],
+   "faults": [
+    {
+     "kind": "broken",
+     "severity": "blocking",
+     "where": "frame 3.0s",
+     "text": "grey placeholder with three white bars instead of footage",
+     "why": "empty video slot",
+     "owner": "final"
+    },
+    {
+     "kind": "broken",
+     "severity": "blocking",
+     "where": "frame 5.5s",
+     "text": "same placeholder",
+     "why": "empty video slot lasts several seconds",
+     "owner": "final"
+    },
+    {
+     "kind": "renders",
+     "where": "job",
+     "text": "3 renders of raft-the-deep-expansion-early-2027-reel-v1.mp4",
+     "why": "more than two renders of the same version: an inbox card saying what keeps failing (finalview.py renders-carded <job> <card id>) before any station passes it (not cleared by the viewer)",
+     "owner": "route"
+    }
+   ],
+   "notes": [],
+   "result": "held"
   }
- ]
+ ],
+ "held": {
+  "at": "2026-12-19T06:18:29Z",
+  "reason": "broken (final): grey placeholder with three white bars instead of footage; broken (final): same placeholder; renders (route): 3 renders of raft-the-deep-expansion-early-2027-reel-v1.mp4"
+ }
 }
