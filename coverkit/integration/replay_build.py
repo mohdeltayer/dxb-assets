@@ -223,9 +223,16 @@ def build(outdir, limit=300):
                 srcs = [x for x in srcs if str(x[0]) not in used] or srcs[:0]
                 if not srcs:
                     raise ValueError('every source already covered another story')
+                # Mohammad, 19 Dec 2026 (replay 7 question, yes): a story with no face cover goes to the logo cover
+                # before any Steam screenshot. Face covers and key art stay first; screenshots only when no logo works.
+                shots_last = os.environ.get('LOGO_BEFORE_SHOTS', '1') != '0'
+                main = [x for x in srcs if not (shots_last and x[1] == 'steam screenshot')] or ([] if shots_last else srcs)
+                shots = [x for x in srcs if shots_last and x[1] == 'steam screenshot']
                 try:
-                    dec = aim.aim(srcs, outdir / f'{base}.png', outdir / '.aim')
-                except ValueError as e:          # no face and no clean key art or screenshot: the logo cover (fallback)
+                    if not main:
+                        raise ValueError('only screenshots: the logo cover first')
+                    dec = aim.aim(main, outdir / f'{base}.png', outdir / '.aim')
+                except ValueError as e:          # no face and no clean key art: the logo cover, then screenshots
                     dec, why = None, []
                     other_title = False
                     for lu in (logo_urls(app) if app else []):
@@ -239,6 +246,11 @@ def build(outdir, limit=300):
                         except Exception as le:   # noqa: BLE001
                             why.append(type(le).__name__)
                             other_title = other_title or 'another title' in str(le)
+                    if dec is None and shots:
+                        try:
+                            dec = aim.aim(shots, outdir / f'{base}.png', outdir / '.aim')
+                        except ValueError as se:
+                            why.append(f'screenshots: {se}'[:120])
                     if dec is None:
                         raise ValueError(f'no clean placement and no logo ({",".join(why) or "no app"}): {e}'[:300])
                 used.add(str(dec['src']))
