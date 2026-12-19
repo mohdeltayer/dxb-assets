@@ -44,3 +44,15 @@ def test_no_colon_at_line_end():
     assert H.line_end('لعبة Retail Hell:') == 'لعبة Retail Hell'
     assert H.line_end('من صانع Roadwarden،') == 'من صانع Roadwarden'
     assert H.unglue('لعبة Retail Hell:') == 'لعبة Retail Hell'
+
+
+def test_edge_mark_isolated():
+    """Replay 8, tile 45: the full stop of «skate.» flipped to the start of the name in right-to-left text."""
+    job = {'game': 'skate.'}
+    assert H.isolate_marks('لعبة skate. تتخلى', job) == 'لعبة \u2066skate.\u2069 تتخلى'
+    assert H.isolate_marks('تتخلى عنها skate.', job) == 'تتخلى عنها \u2066skate.\u2069'
+    assert H.isolate_marks('عرض The Witcher 4', {'game': 'The Witcher 4'}) == 'عرض The Witcher 4'
+    assert H.isolate_marks('وصلت Mario Kart.', {}) == 'وصلت Mario Kart.'
+    r = H.write({'game': 'skate.', 'headline': 'لعبة skate. تتخلى عن المواسم وعملة Tix'})
+    assert r['status'] == 'PASS', r
+    assert any('\u2066skate.\u2069' in x for x in r['lines']), r['lines']

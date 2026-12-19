@@ -240,6 +240,27 @@ def restore_titles(lines, job):
     return out
 
 
+EDGE_MARKS = '.!?:\'’-+/'
+RUN = re.compile(r'[A-Za-z0-9][A-Za-z0-9:&!\'’.+\-/]*(?: [A-Za-z0-9][A-Za-z0-9:&!\'’.+\-/]*)*')
+
+
+def isolate_marks(line, job=None):
+    """A Latin run with a mark at its edge inside a right-to-left line goes in U+2066/U+2069, so the mark stays on its
+    side: «لعبة skate. تتخلى» drew as «.skate» (replay 8, tile 45). Runs that are the game's name are isolated wherever
+    they stand; any other run only when its mark is followed by more text on the line (a sentence-final mark at the
+    line's end already draws on the correct side). Lines that already carry an isolate are left as written."""
+    if '\u2066' in line:
+        return line
+    names = {n.lower() for n in _names(job or {}) if n[-1] in EDGE_MARKS or n[0] in EDGE_MARKS}
+
+    def wrap(m):
+        r = m.group(0)
+        if r.lower() in names or (r[-1] in EDGE_MARKS and line[m.end():].strip()):
+            return '\u2066' + r + '\u2069'
+        return r
+    return RUN.sub(wrap, line)
+
+
 def write(job, font=None):
     """Pre-art cover hook: the first candidate that fits two lines at 96 px or more, Arabic word first on each.
     Returns {status, lines, fitSize, from, tried}; BLOCK with per-line feedback for the writer when none fits."""
@@ -256,6 +277,7 @@ def write(job, font=None):
         if cut_titles(lines, job):                # no truncated titles (kit README A)
             tried.append({'from': tag, 'why': 'TRUNCATED_TITLE', 'runs': cut_titles(lines, job)})
             continue
+        lines = [isolate_marks(x, job) for x in lines]   # after the title checks, which read bare Latin runs
         try:
             f = deskfit(font, lines)
         except ValueError as e:
