@@ -1,10 +1,29 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-19T20:05:20Z",
- "seq": 2013,
+ "generated_at": "2026-12-19T20:40:19Z",
+ "seq": 2014,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 51120,
+   "source": "Marvel Entertainment (YouTube)",
+   "source_kind": "youtube",
+   "title": "All hail Doom. Avengers: Doomsday is the #1 movie in the world.",
+   "url": "https://www.youtube.com/shorts/y8vFyRJViVQ",
+   "published": "2026-12-19T20:30Z",
+   "first_seen": "2026-12-19T20:40:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i2.ytimg.com/vi/y8vFyRJViVQ/hqdefault.jpg"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 2014
+  }
+ ],
+ "recent": [
   {
    "id": 51109,
    "source": "Marvel Entertainment (YouTube)",
@@ -21,9 +40,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 2013
-  }
- ],
- "recent": [
+  },
   {
    "id": 50965,
    "source": "PlayStation (YouTube)",
@@ -177,105 +194,13 @@
    ],
    "breaking_source": true,
    "breaking_seq": 1982
-  },
-  {
-   "id": 50429,
-   "source": "Xbox Wire",
-   "source_kind": "official",
-   "title": "Take on the Horde in Arcade Slay-Em-Up Outbreak Vengeance, Available Now",
-   "url": "https://news.xbox.com/en-us/2026/12/18/take-on-the-horde-in-arcade-slay-em-up-outbreak-vengeance/",
-   "published": "2026-12-18T20:30Z",
-   "first_seen": "2026-12-18T20:30:14Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/OVScreenshot1-491b49d8e2d21cb82765.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/OVScreenshot2-455373fee93e780ad692.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/OVScreenshot4-da92316bf8035ec8ba6c.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/OVScreenshot5-b9fe5212886fdbafb5e4.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/OVScreenshot3-58247b95f7ab10ad1035.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://store-images.s-microsoft.com/image/apps.1566.13839690905070839.a9adc97d-f759-47ea-992f-026955d0c28e.c929ca79-465d-4447-999a-23cf94f242f4?w=400&h=600"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1981
-  },
-  {
-   "id": 50428,
-   "source": "Marvel Entertainment (YouTube)",
-   "source_kind": "youtube",
-   "title": "The countdown is over.",
-   "url": "https://www.youtube.com/shorts/VGqKKe-68dE",
-   "published": "2026-12-18T20:15Z",
-   "first_seen": "2026-12-18T20:25:14Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i3.ytimg.com/vi/VGqKKe-68dE/hqdefault.jpg"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1980
-  },
-  {
-   "id": 50427,
-   "source": "Xbox (YouTube)",
-   "source_kind": "youtube",
-   "title": "Palworld: Side by Side - Update Release Trailer",
-   "url": "https://www.youtube.com/watch?v=2nMrW5KEVQ0",
-   "published": "2026-12-18T20:03Z",
-   "first_seen": "2026-12-18T20:25:14Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i3.ytimg.com/vi/2nMrW5KEVQ0/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=2nMrW5KEVQ0"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1980
-  },
-  {
-   "id": 50414,
-   "source": "Marvel Entertainment (YouTube)",
-   "source_kind": "youtube",
-   "title": "It’s Chip Zdarsky’s House of Ideas. We’re just living in it.",
-   "url": "https://www.youtube.com/shorts/eGcY3Zsb-6g",
-   "published": "2026-12-18T20:00Z",
-   "first_seen": "2026-12-18T20:10:04Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i2.ytimg.com/vi/eGcY3Zsb-6g/hqdefault.jpg"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 1979
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-19T20:05:14Z",
+  "last_poll_at": "2026-12-19T20:40:14Z",
   "sources_enabled": 112,
-  "sources_ok": 111,
+  "sources_ok": 112,
   "sources_failing": 0,
   "failed": []
  }
