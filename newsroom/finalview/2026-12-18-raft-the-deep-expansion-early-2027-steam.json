@@ -241,10 +241,42 @@
     }
    ],
    "result": "held"
+  },
+  {
+   "at": "2026-12-19T13:19:26Z",
+   "by": "helper-raft",
+   "file": "cards/2026-12/raft-the-deep-expansion-early-2027-reel-v1.mp4",
+   "sha": "561c62ebcfd4e901bdd09732720fbb9a578312cbc8a08bb081b857adb4e1e15e",
+   "cap_hash": "dda93f352f1de397338abed86e21e396dfac2fd9d2fab8502ff8c2f812a082f6",
+   "believes": [
+    "The Raft developers officially announced a new expansion called The Deep",
+    "The expansion takes players by diving bell to waters with puzzles and sunken ruins",
+    "It arrives in early 2027, according to the Steam announcement of Raft"
+   ],
+   "faults": [
+    {
+     "kind": "broken",
+     "severity": "blocking",
+     "where": "frame 3.0s",
+     "text": "No game footage is shown. The middle of the frame is a blurred grey placeholder with three white rounded bars, like an empty loading or UI frame.",
+     "why": "A viewer sees an empty or broken video area for the whole segment, and the disclosed footage never appears.",
+     "owner": "final"
+    },
+    {
+     "kind": "broken",
+     "severity": "blocking",
+     "where": "frame 5.5s",
+     "text": "The same placeholder of three bars on a blurred grey background still fills the footage area.",
+     "why": "About 5 seconds (3s to 5.5s and beyond) of the Reel has no footage and looks like a rendering failure, not a deliberate design.",
+     "owner": "final"
+    }
+   ],
+   "notes": [],
+   "result": "held"
   }
  ],
  "held": {
-  "at": "2026-12-19T12:19:01Z",
-  "reason": "broken (final): Grey/dark blurred background with three white-grey bars (menu/hamburger-style icon) and no game footage; broken (final): Same grey placeholder with three bars, identical to 3.0s"
+  "at": "2026-12-19T13:19:26Z",
+  "reason": "broken (final): No game footage is shown. The middle of the frame is a blurred grey placeholder with three white rounded bars, like an empty loading or UI frame.; broken (final): The same placeholder of three bars on a blurred grey background still fills the footage area."
  }
 }
