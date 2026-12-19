@@ -194,10 +194,57 @@
    ],
    "notes": [],
    "result": "held"
+  },
+  {
+   "at": "2026-12-19T12:19:01Z",
+   "by": "fv-raft-0512",
+   "file": "raft-the-deep-expansion-early-2027-reel-v1.mp4",
+   "sha": "561c62ebcfd4e901bdd09732720fbb9a578312cbc8a08bb081b857adb4e1e15e",
+   "cap_hash": "dda93f352f1de397338abed86e21e396dfac2fd9d2fab8502ff8c2f812a082f6",
+   "believes": [
+    "Raft's developers officially announced a new expansion called The Deep, coming early 2027",
+    "The expansion takes players by diving bell to waters with dangerous puzzles and sunken ruins",
+    "A reveal trailer was released"
+   ],
+   "faults": [
+    {
+     "kind": "broken",
+     "severity": "blocking",
+     "where": "frame 3.0s",
+     "text": "Grey/dark blurred background with three white-grey bars (menu/hamburger-style icon) and no game footage",
+     "why": "Placeholder/menu-icon frame instead of footage; the picture area is empty",
+     "owner": "final"
+    },
+    {
+     "kind": "broken",
+     "severity": "blocking",
+     "where": "frame 5.5s",
+     "text": "Same grey placeholder with three bars, identical to 3.0s",
+     "why": "About 5 seconds of the Reel (roughly 2-7s) show no footage, only a grey placeholder/menu icon",
+     "owner": "final"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 15.5s",
+     "text": "Snowmobile near a lit dome underwater, labelled as from the base game",
+     "why": "The on-screen note says the clips come from the base game, not the new trailer. This scene (snowmobile, domes) does not clearly look like base Raft, so the label may be wrong. It does look like Raft's art style."
+    },
+    {
+     "kind": "caption",
+     "severity": "minor",
+     "where": "instagram",
+     "text": "Captions say 'مع عرض كشف عنها' while the Reel states the clips are not from the new trailer",
+     "why": "Consistent and disclosed, so only a minor mismatch in impression"
+    }
+   ],
+   "result": "held"
   }
  ],
  "held": {
-  "at": "2026-12-19T10:19:22Z",
-  "reason": "footage (assets): Grey striped background with three grey/white bars and no game footage, under the headline and caption; footage (assets): Same grey striped placeholder with three bars, identical to the 3.0s frame, no game footage"
+  "at": "2026-12-19T12:19:01Z",
+  "reason": "broken (final): Grey/dark blurred background with three white-grey bars (menu/hamburger-style icon) and no game footage; broken (final): Same grey placeholder with three bars, identical to 3.0s"
  }
 }
