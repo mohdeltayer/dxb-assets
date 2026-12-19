@@ -48,8 +48,8 @@
   },
   "date": {
    "result": "pass",
-   "at": "2026-12-18T22:11:51Z",
-   "what": "deadline 19 Dec 16:02Z (24 h from the first report, 17 h 50 min left)"
+   "at": "2026-12-19T03:36:58Z",
+   "what": "deadline 19 Dec 16:02Z (24 h from the first report, 12 h 25 min left)"
   },
   "assets": {
    "result": "fixed",
@@ -59,6 +59,11 @@
   "sound": {
    "result": "pass",
    "at": "2026-12-18T22:12:42Z"
+  },
+  "duplicate": {
+   "result": "pass",
+   "at": "2026-12-19T03:36:58Z",
+   "what": "publer gate (build, server: repository logs and snapshot, 12 posts): 2026-12-18-raft-the-deep-expansion-early-2027-steam: no scheduled or recent post of this story, game and topic"
   }
  },
  "stations_log": [
@@ -88,6 +93,18 @@
    "result": "pass",
    "at": "2026-12-18T22:12:42Z",
    "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-19T03:36:58Z",
+   "what": "deadline 19 Dec 16:02Z (24 h from the first report, 12 h 25 min left)",
+   "station": "date"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-19T03:36:58Z",
+   "what": "publer gate (build, server: repository logs and snapshot, 12 posts): 2026-12-18-raft-the-deep-expansion-early-2027-steam: no scheduled or recent post of this story, game and topic",
+   "station": "duplicate"
   }
  ],
  "first_report_at": "2026-12-18T16:02:00Z",
