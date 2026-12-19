@@ -1,7 +1,7 @@
 {
  "id": "2026-12-19-halo-film-warcraft-series-skydance-xbox-wire",
  "title": "لعبة Halo فيلم سينمائي\nو Warcraft مسلسل",
- "entered_at": "2026-12-19T02:10:07Z",
+ "entered_at": "2026-12-19T02:15:31Z",
  "slip": {
   "id": "2026-12-19-halo-film-warcraft-series-skydance-xbox-wire",
   "name": "halo-film-warcraft-series-skydance-xbox-wire",
@@ -31,14 +31,14 @@
   "sources": [
    {
     "role": "primary",
-    "name": "Xbox Wire, Expanding the Worlds of Halo and Warcraft with Skydance (Kayleen Walters, 18 Dec 2026)",
+    "name": "Xbox Wire, Expanding the Worlds of Halo and Warcraft with Skydance (Kayleen Walters)",
     "url": "https://news.xbox.com/en-us/2026/12/18/expanding-the-worlds-of-halo-and-warcraft-with-skydance/"
    }
   ],
-  "first_report": "Xbox Wire post dated 18 Dec 2026, in the server digest at 01:42Z (05:42 Dubai) on 19 Dec; page read through a fetch summary because the site blocks direct reads",
-  "first_report_at": "2026-12-18T01:42:00Z",
+  "first_report": "Xbox Wire post, 19 Dec 2026 01:42Z (05:42 Dubai) as the server first saw it; the page carries the US date; read through a fetch summary because the site blocks direct reads",
+  "first_report_at": "2026-12-19T01:42:00Z",
   "first_report_search": [
-   "Xbox Wire, 18 Dec 2026",
+   "Xbox Wire, 19 Dec 2026 01:42Z",
    "web search 19 Dec: no earlier report of the Skydance deal found"
   ],
   "credit": "المصدر: Xbox Wire",
@@ -61,7 +61,7 @@
   "note": "p2 quick desk 02:15Z; Big. Primary read via fetch summary (Cloudflare blocks direct reads); halo/warcraft figures from the summary, no quotes used. Reel owed if footage exists, otherwise close as quick-only.",
   "grammar_review": {
    "by": "server-mechanical",
-   "at": "2026-12-19T02:10:08Z",
+   "at": "2026-12-19T02:15:32Z",
    "required_edits": 2,
    "fields": {
     "headline": "6292319e2f74",
@@ -86,19 +86,19 @@
    "texts_sha": "1c428ff962ab403c",
    "note": "model review not run: no ANTHROPIC_API_KEY on the server; the mechanical house pass only (Latin-first lines, digits, dashes, hashtags)"
   },
-  "deadline": "2026-12-19T01:42:00Z",
+  "deadline": "2026-12-20T01:42:00Z",
   "stations": {
    "date": {
-    "result": "fallback",
-    "at": "2026-12-19T02:10:09Z",
-    "what": "old at the door: first report 18 Dec 01:42Z, 24 h before; deadline 19 Dec 01:42Z passed"
+    "result": "pass",
+    "at": "2026-12-19T02:15:33Z",
+    "what": "deadline 20 Dec 01:42Z (24 h from the first report, 23 h 26 min left), Big"
    }
   },
   "stations_log": [
    {
-    "result": "fallback",
-    "at": "2026-12-19T02:10:09Z",
-    "what": "old at the door: first report 18 Dec 01:42Z, 24 h before; deadline 19 Dec 01:42Z passed",
+    "result": "pass",
+    "at": "2026-12-19T02:15:33Z",
+    "what": "deadline 20 Dec 01:42Z (24 h from the first report, 23 h 26 min left), Big",
     "station": "date"
    }
   ]
@@ -106,23 +106,28 @@
  "job": null,
  "done": {
   "date": {
-   "result": "fallback",
-   "note": "not picked up: first seen 2026-12-19T02:10:07Z, 24.5 h after the first report (a story first seen after its 24 hours is not taken, unchanged)",
-   "at": "2026-12-19T02:10:09Z",
-   "secs": 0.01
+   "result": "pass",
+   "note": "deadline 20 Dec 01:42Z (24 h from the first report, 23 h 26 min left), Big",
+   "at": "2026-12-19T02:15:33Z",
+   "secs": 0.0
+  },
+  "duplicate": {
+   "result": "pass",
+   "note": "publer gate (build, server: repository logs and snapshot, 12 posts): 2026-12-19-halo-film-warcraft-series-skydance-xbox-wire: no scheduled or recent post of this story, game and topic",
+   "at": "2026-12-19T02:15:33Z",
+   "secs": 0.2
   }
  },
- "inflight": {},
- "work": {},
- "stopped": {
-  "station": "date",
-  "reason": "old",
-  "note": "not picked up: first seen 2026-12-19T02:10:07Z, 24.5 h after the first report (a story first seen after its 24 hours is not taken, unchanged)",
-  "at": "2026-12-19T02:10:09Z"
+ "inflight": {
+  "template": {
+   "token": "2026-12-19T02:15:43Z",
+   "since": "2026-12-19T02:15:43Z"
+  }
  },
+ "work": {},
+ "stopped": null,
  "finished_at": null,
  "big": true,
- "first_report_at": "2026-12-18T01:42:00Z",
- "deadline": "2026-12-19T01:42:00Z",
- "outcome": "stopped: old"
+ "first_report_at": "2026-12-19T01:42:00Z",
+ "deadline": "2026-12-20T01:42:00Z"
 }

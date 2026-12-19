@@ -11,7 +11,12 @@
   "story": "",
   "since": null,
   "queue": [],
-  "last": {}
+  "last": {
+   "story": "لعبة Halo فيلم سينمائي\nو Warcraft مسلسل",
+   "result": "pass",
+   "note": "deadline 20 Dec 01:42Z (24 h from the first report, 23 h 26 min left), Big",
+   "at": "2026-12-19T02:15:33Z"
+  }
  },
  "score": {
   "state": "idle",
@@ -25,7 +30,12 @@
   "story": "",
   "since": null,
   "queue": [],
-  "last": {}
+  "last": {
+   "story": "لعبة Halo فيلم سينمائي\nو Warcraft مسلسل",
+   "result": "pass",
+   "note": "publer gate (build, server: repository logs and snapshot, 12 posts): 2026-12-19-halo-film-warcraft-series-skydance-xbox-wire: no scheduled or recent post of this story, game and topic",
+   "at": "2026-12-19T02:15:33Z"
+  }
  },
  "route": {
   "state": "idle",
@@ -42,10 +52,12 @@
   "last": {}
  },
  "template": {
-  "state": "idle",
-  "story": "",
-  "since": null,
-  "queue": [],
+  "state": "working",
+  "story": "لعبة Halo فيلم سينمائي\nو Warcraft مسلسل",
+  "since": "2026-12-19T02:15:43Z",
+  "queue": [
+   "2026-12-19-halo-film-warcraft-series-skydance-xbox-wire"
+  ],
   "last": {}
  },
  "brief": {
@@ -85,17 +97,15 @@
  },
  "build": {
   "state": "waiting",
-  "story": "عدّلت كابكوم توازن اللعب\nفي Street Fighter 6",
+  "story": "كشفت هينترلاند أول لقطات\nلعب من BLACKFROST",
   "since": null,
   "queue": [
-   "2026-12-17-sunsoft-retro-game-selection-3-march-25-2027",
-   "2026-12-17-blackfrost-first-gameplay-reveal-20-minutes-hinterland",
    "2026-12-18-007-first-light-sequel-announced-io-interactive",
    "2026-12-17-falcom-kai-no-kiseki-2-2027-sky-3rd-zero-remakes",
    "2026-12-18-fate-extra-record-demo-out-ps5-playstation-blog"
   ],
   "last": {},
-  "why": "2026-12-17-street-fighter-6-balance-patch-dec-17-capcom: the approval is void: a word changed after it was given (read again)"
+  "why": "2026-12-17-blackfrost-first-gameplay-reveal-20-minutes-hinterland: the approval is void: a word changed after it was given (read again)"
  },
  "final": {
   "state": "idle",
@@ -107,7 +117,7 @@
  "schedule": {
   "state": "working",
   "story": "استوديو nWay يغلق أبوابه\nبعد Power Rangers",
-  "since": "2026-12-19T02:14:42Z",
+  "since": "2026-12-19T02:15:44Z",
   "queue": [
    "2026-12-14-nway-studio-shutting-down-power-rangers-ign",
    "2026-12-15-until-dawn-2-30fps-all-ps5-no-graphics-modes-playstation",
