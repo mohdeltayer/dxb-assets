@@ -279,7 +279,8 @@
    },
    "reel": {
     "slot": "2026-12-19T10:45:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": null,
@@ -287,7 +288,7 @@
     "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-19T10:45:00Z (was: quick_out)",
+  "note": "reel live 2026-12-19T10:45:00Z (was: scheduled)",
   "published": [
    {
     "kind": "quick",
@@ -298,13 +299,37 @@
     "kind": "story",
     "published_at": "2026-12-19T06:30:36Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-19T10:45:00Z",
+    "via": "buffer"
    }
   ],
   "published_at": "2026-12-19T06:30:11Z",
   "quick_at": "2026-12-19T06:30:11Z",
-  "since": "2026-12-19T10:20:14Z",
+  "reel_at": "2026-12-19T10:45:00Z",
+  "since": "2026-12-19T10:45:00Z",
   "slot": "2026-12-19T10:45:00Z",
-  "state": "scheduled",
+  "state": "published",
   "story_at": "2026-12-19T06:30:36Z"
+ },
+ "vampire-party": {
+  "forms": {
+   "reel": {
+    "state": "published"
+   }
+  },
+  "note": "reel live 2026-12-19T11:23:29Z",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-19T11:23:29Z"
+   }
+  ],
+  "published_at": "2026-12-19T11:23:29Z",
+  "reel_at": "2026-12-19T11:23:29Z",
+  "since": "2026-12-19T11:23:29Z",
+  "state": "published"
  }
 }
