@@ -1,7 +1,7 @@
 {
  "id": "2026-12-18-raft-the-deep-expansion-early-2027-steam",
  "title": "لعبة Raft\nتوسعة The Deep في أوائل 2027",
- "entered_at": "2026-12-19T03:36:55Z",
+ "entered_at": "2026-12-18T22:10:55Z",
  "slip": {
   "id": "2026-12-18-raft-the-deep-expansion-early-2027-steam",
   "name": "raft-the-deep-expansion-early-2027",
@@ -37,7 +37,7 @@
    "Game*Spark JP 21:00Z"
   ],
   "credit": "المصدر: إعلان Raft على Steam",
-  "footage": "steam:648800",
+  "footage": "none",
   "image": "https://clan.akamai.steamstatic.com/images/30560232/1ab5202db6817047dac3201e0896eb20bdaa16da.png",
   "headline": "لعبة Raft\nتوسعة The Deep في أوائل 2027",
   "hook": "Raft\nتوسعة The Deep في أوائل 2027",
@@ -56,7 +56,7 @@
   "instagram": "رسمي: توسعة The Deep لـ Raft في أوائل 2027\n\nأعلن مطورو اللعبة التوسعة مع عرض كشف عنها، وتأخذ اللاعبين بجرس غوص إلى مياه فيها ألغاز وأطلال غارقة.\n\nالمصدر: إعلان Raft على Steam.\n\n#ألعاب #أخبار_الألعاب #Raft",
   "grammar_review": {
    "by": "server-mechanical",
-   "at": "2026-12-19T03:36:58Z",
+   "at": "2026-12-18T22:10:56Z",
    "required_edits": 2,
    "fields": {
     "headline": "c042eeef9c22",
@@ -85,15 +85,15 @@
   "stations": {
    "date": {
     "result": "pass",
-    "at": "2026-12-19T03:36:58Z",
-    "what": "deadline 19 Dec 16:02Z (24 h from the first report, 12 h 25 min left)"
+    "at": "2026-12-18T22:10:57Z",
+    "what": "deadline 19 Dec 16:02Z (24 h from the first report, 17 h 51 min left)"
    }
   },
   "stations_log": [
    {
     "result": "pass",
-    "at": "2026-12-19T03:36:58Z",
-    "what": "deadline 19 Dec 16:02Z (24 h from the first report, 12 h 25 min left)",
+    "at": "2026-12-18T22:10:57Z",
+    "what": "deadline 19 Dec 16:02Z (24 h from the first report, 17 h 51 min left)",
     "station": "date"
    }
   ]
@@ -102,51 +102,53 @@
  "done": {
   "date": {
    "result": "pass",
-   "note": "deadline 19 Dec 16:02Z (24 h from the first report, 12 h 25 min left)",
-   "at": "2026-12-19T03:36:58Z",
-   "secs": 0.0
+   "note": "deadline 19 Dec 16:02Z (24 h from the first report, 17 h 51 min left)",
+   "at": "2026-12-18T22:10:57Z",
+   "secs": 0.02
   },
   "duplicate": {
    "result": "pass",
-   "note": "publer gate (build, server: repository logs and snapshot, 12 posts): 2026-12-18-raft-the-deep-expansion-early-2027-steam: no scheduled or recent post of this story, game and topic",
-   "at": "2026-12-19T03:36:58Z",
-   "secs": 0.3
+   "note": "publer gate (build, server: repository logs and snapshot, 11 posts): 2026-12-18-raft-the-deep-expansion-early-2027-steam: no scheduled or recent post of this story, game and topic",
+   "at": "2026-12-18T22:10:58Z",
+   "secs": 1.09
   },
   "template": {
    "result": "pass",
-   "note": "story file and job built (slip.yml, 45 s)",
-   "at": "2026-12-19T03:38:06Z",
-   "secs": 61.78
+   "note": "story file and job built (slip.yml, 20 s)",
+   "at": "2026-12-18T22:14:54Z",
+   "secs": 212.9
   },
   "text_fit": {
    "result": "pass",
    "note": "",
-   "at": "2026-12-19T03:38:06Z",
-   "secs": 0.02
+   "at": "2026-12-18T22:14:55Z",
+   "secs": 0.61
   },
   "assets": {
    "result": "fixed",
-   "note": "first shot and cover on 3 official image(s) from the primary page https://store.steampowered.com/news/app/648800/view/618845604788830831; same-artwork check failed: ModuleNotFoundError: No module named 'cv2'",
-   "at": "2026-12-19T03:38:09Z",
-   "secs": 2.78
+   "note": "same-artwork check failed: ModuleNotFoundError: No module named 'cv2'",
+   "at": "2026-12-18T22:14:55Z",
+   "secs": 0.89
   },
   "sound": {
    "result": "pass",
    "note": "",
-   "at": "2026-12-19T03:38:09Z",
-   "secs": 0.07
+   "at": "2026-12-18T22:14:55Z",
+   "secs": 0.01
+  },
+  "build": {
+   "result": "fallback",
+   "note": "quick only: one distinct official picture and nothing else official: 6.2 s of story, under 8 s; the story goes out as a quick post, not a Reel",
+   "at": "2026-12-18T22:17:16Z",
+   "secs": 42.48
   }
  },
  "inflight": {},
  "work": {},
  "stopped": null,
- "finished_at": null,
+ "finished_at": "2026-12-18T22:17:16Z",
  "big": false,
  "first_report_at": "2026-12-18T16:02:00Z",
  "deadline": "2026-12-19T16:02:00Z",
- "waiting": {
-  "station": "build",
-  "why": "the approval is void: a word changed after it was given (read again)",
-  "since": "2026-12-19T03:38:09Z"
- }
+ "outcome": "quick_only"
 }

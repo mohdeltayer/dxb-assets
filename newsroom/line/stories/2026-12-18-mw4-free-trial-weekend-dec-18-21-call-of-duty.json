@@ -1,14 +1,14 @@
 {
  "id": "2026-12-18-mw4-free-trial-weekend-dec-18-21-call-of-duty",
  "title": "لعبة Modern Warfare 4\nتجربة مجانية حتى 21 ديسمبر",
- "entered_at": "2026-12-19T03:36:55Z",
+ "entered_at": "2026-12-18T19:12:47Z",
  "slip": {
   "id": "2026-12-18-mw4-free-trial-weekend-dec-18-21-call-of-duty",
   "name": "mw4-free-trial-weekend-dec-18-21",
   "label": "رسمي",
   "tier": 2,
   "by": "p2",
-  "commission": "reel",
+  "commission": "quick",
   "risk": "routine",
   "big": false,
   "kind_news": "free_trial",
@@ -41,7 +41,7 @@
    "GoNintendo 18:17Z (relay of the Activision text)"
   ],
   "credit": "المصدر: قناة Call of Duty على يوتيوب",
-  "footage": "steam:4435490",
+  "footage": "none",
   "image": "https://i.ytimg.com/vi/HvL6mwhTRGY/maxresdefault.jpg",
   "headline": "لعبة Modern Warfare 4\nتجربة مجانية حتى 21 ديسمبر",
   "hook": "Modern Warfare 4\nتجربة مجانية حتى 21 ديسمبر",
@@ -60,7 +60,7 @@
   "instagram": "رسمي: تجربة مجانية للعبة Call of Duty: Modern Warfare 4 من 18 إلى 21 ديسمبر\n\nذكرت قناة Call of Duty الرسمية أن التجربة تشمل بعض قوائم اللعب الجماعي وتجربة DMZ كاملة بنمطيها PvP وPvE وأول مهمتين من الحملة. ويتاح الإصدار الكامل بسعر يبدأ من 48.99 دولارا لفترة محدودة.\n\nالمصدر: قناة Call of Duty على يوتيوب.\n\n#ألعاب #أخبار_الألعاب #CallofDuty #MW4",
   "grammar_review": {
    "by": "server-mechanical",
-   "at": "2026-12-19T03:36:57Z",
+   "at": "2026-12-18T19:12:50Z",
    "required_edits": 1,
    "fields": {
     "headline": "998048bd413e",
@@ -89,15 +89,15 @@
   "stations": {
    "date": {
     "result": "pass",
-    "at": "2026-12-19T03:36:58Z",
-    "what": "deadline 19 Dec 18:00Z (24 h from the first report, 14 h 23 min left)"
+    "at": "2026-12-18T19:12:50Z",
+    "what": "deadline 19 Dec 18:00Z (24 h from the first report, 22 h 47 min left)"
    }
   },
   "stations_log": [
    {
     "result": "pass",
-    "at": "2026-12-19T03:36:58Z",
-    "what": "deadline 19 Dec 18:00Z (24 h from the first report, 14 h 23 min left)",
+    "at": "2026-12-18T19:12:50Z",
+    "what": "deadline 19 Dec 18:00Z (24 h from the first report, 22 h 47 min left)",
     "station": "date"
    }
   ]
@@ -106,27 +106,29 @@
  "done": {
   "date": {
    "result": "pass",
-   "note": "deadline 19 Dec 18:00Z (24 h from the first report, 14 h 23 min left)",
-   "at": "2026-12-19T03:36:58Z",
-   "secs": 0.0
+   "note": "deadline 19 Dec 18:00Z (24 h from the first report, 22 h 47 min left)",
+   "at": "2026-12-18T19:12:50Z",
+   "secs": 0.02
   },
   "duplicate": {
    "result": "pass",
    "note": "publer gate (build, server: repository logs and snapshot, 12 posts): 2026-12-18-mw4-free-trial-weekend-dec-18-21-call-of-duty: no scheduled or recent post of this story, game and topic",
-   "at": "2026-12-19T03:36:58Z",
-   "secs": 0.23
-  }
- },
- "inflight": {
+   "at": "2026-12-18T19:12:50Z",
+   "secs": 0.29
+  },
   "template": {
-   "token": "2026-12-19T03:37:06Z",
-   "since": "2026-12-19T03:37:06Z"
+   "result": "fallback",
+   "note": "quick only: the footage source none gave nothing (SystemExit: footage: not an allowed source: 'none' (steam:<appid>, or https on store.steampowered.com, www.nintendo.com, www.ign.com, www.playstation.com, assets.ign.com, assets.nintendo.com",
+   "at": "2026-12-18T19:13:35Z",
+   "secs": 40.92
   }
  },
+ "inflight": {},
  "work": {},
  "stopped": null,
- "finished_at": null,
+ "finished_at": "2026-12-18T19:13:35Z",
  "big": false,
  "first_report_at": "2026-12-18T18:00:00Z",
- "deadline": "2026-12-19T18:00:00Z"
+ "deadline": "2026-12-19T18:00:00Z",
+ "outcome": "quick_only"
 }
