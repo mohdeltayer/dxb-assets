@@ -61,10 +61,15 @@
  ],
  "shots": [
   [
-   "raft-the-deep-expansion-early-2027-primary-0.png",
-   null,
+   "raft-the-deep-expansion-early-2027-raft-the-final-chapter-trailer.mp4",
+   22,
    3.8,
-   0.5
+   [
+    [
+     0.0,
+     0.2
+    ]
+   ]
   ],
   [
    "raft-the-deep-expansion-early-2027-raft-the-final-chapter-trailer.mp4",
@@ -152,22 +157,10 @@
  "lines": [
   [
    1,
-   2,
-   [
-    [
-     "تنقل التوسعة اللاعبين بجرس غوص",
-     {
-      "size": 54
-     }
-    ]
-   ]
-  ],
-  [
    3,
-   4,
    [
     [
-     "إلى مياه فيها ألغاز\nخطرة وخرائب غارقة",
+     "تنقل التوسعة اللاعبين بجرس غوص\nإلى مياه فيها ألغاز خطرة وخرائب غارقة.",
      {
       "size": 54
      }
@@ -175,7 +168,7 @@
    ]
   ],
   [
-   5,
+   4,
    6,
    [
     [
@@ -253,12 +246,13 @@
  ],
  "text_fit": {
   "fitted": true,
-  "result": "pass"
+  "result": "fixed"
  },
  "stations": {
   "text_fit": {
-   "result": "pass",
-   "at": "2026-12-19T03:48:00Z"
+   "result": "fixed",
+   "at": "2026-12-19T08:21:35Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it"
   },
   "sound": {
    "result": "pass",
@@ -286,11 +280,17 @@
    "at": "2026-12-19T04:21:54Z",
    "what": "first shot and cover on 3 official image(s) from the primary page https://store.steampowered.com/news/app/648800/view/618845604788830831",
    "station": "assets"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-19T08:21:35Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it",
+   "station": "text_fit"
   }
  ],
  "rerender": {
-  "reason": "footage band empty 3.0 to 5.5 s (final viewing blocking: broken frame); automatic shot read failed ('N/A') and fell back to evenly spaced shots",
-  "note": "explicit shot starts inside the Final Chapter trailer; words unchanged"
+  "reason": "footage band empty 3.0 to 5.5 s: shot 1 was Steam's menu icon (header_menu_hamburger.png), not game art (final viewing blocking, broken frame)",
+  "note": "shot 1 replaced by a Final Chapter trailer shot at 22 s; every other shot and all words unchanged; inbox card p2-20261219-raft-renders"
  },
  "opener": {
   "auto": true
@@ -354,5 +354,10 @@
   "latest_release": "2022-06-20",
   "actions": [],
   "secs": 0.5
+ },
+ "renders_card": {
+  "card": "p2-20261219-raft-renders",
+  "renders": 3,
+  "at": "2026-12-19T08:19:41Z"
  }
 }
