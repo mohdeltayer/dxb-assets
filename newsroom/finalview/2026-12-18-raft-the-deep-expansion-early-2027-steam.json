@@ -33,6 +33,53 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-19T05:18:24Z",
+   "by": "sonnet-helper-1",
+   "file": "cards/2026-12/raft-the-deep-expansion-early-2027-reel-v1.mp4",
+   "sha": "a26fcc847872be08c52e7ba7bd273a4517410f1cbf4229bfd2a5624bdca44bc3",
+   "cap_hash": "dda93f352f1de397338abed86e21e396dfac2fd9d2fab8502ff8c2f812a082f6",
+   "believes": [
+    "Raft's developers officially announced a new expansion called The Deep, arriving in early 2027, per a Steam announcement",
+    "The expansion takes players in a diving bell to waters with puzzles and sunken ruins",
+    "The footage is from the base game, not the new reveal trailer"
+   ],
+   "faults": [
+    {
+     "kind": "broken",
+     "severity": "blocking",
+     "where": "frame 3.0s",
+     "text": "Title, chip and caption are shown, but the picture area holds only blurred grey bands and three white rounded bars, like a loading placeholder. There is no game footage.",
+     "why": "A first-time viewer sees an empty or broken video slot for the first part of the Reel instead of Raft footage.",
+     "owner": "final"
+    },
+    {
+     "kind": "broken",
+     "severity": "blocking",
+     "where": "frame 5.5s",
+     "text": "The same grey-band placeholder with three white bars, identical to the 3.0s frame, with no footage.",
+     "why": "The empty slot lasts at least about 2.5 s, and it covers the whole caption line about the diving bell. The viewer sees a stuck or failed render.",
+     "owner": "final"
+    },
+    {
+     "kind": "renders",
+     "where": "job",
+     "text": "3 renders of raft-the-deep-expansion-early-2027-reel-v1.mp4",
+     "why": "more than two renders of the same version: an inbox card saying what keeps failing (finalview.py renders-carded <job> <card id>) before any station passes it (not cleared by the viewer)",
+     "owner": "route"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "cover",
+     "severity": "minor",
+     "where": "cover",
+     "text": "The cover reads «توسعة جديدة للعبة Raft» over Raft gameplay, and the chip says «رسمي».",
+     "why": "It is the right game and the chip fits, since the company's own Steam post confirms it. The name The Deep is not on the cover, but it appears in the following frames."
+    }
+   ],
+   "result": "sent_back"
   }
  ]
 }
