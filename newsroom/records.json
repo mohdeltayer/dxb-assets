@@ -97,16 +97,33 @@
   "forms": {
    "quick": {
     "slot": "2026-12-19T06:56:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": "2026-12-19T06:56:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "story scheduled for 2026-12-19T06:56:00+04:00",
-  "since": "2026-12-19T02:58:38Z",
+  "note": "quick live 2026-12-19T02:56:00Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-19T02:56:00Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2026-12-19T02:56:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-19T02:56:00Z",
+  "quick_at": "2026-12-19T02:56:00Z",
+  "since": "2026-12-19T02:56:00Z",
   "slot": "2026-12-19T06:56:00+04:00",
-  "state": "scheduled"
+  "state": "quick_out",
+  "story_at": "2026-12-19T02:56:00Z"
  }
 }
