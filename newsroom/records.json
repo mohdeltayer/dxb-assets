@@ -496,17 +496,34 @@
   "forms": {
    "quick": {
     "slot": "2026-12-20T18:25:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": null,
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-20T18:25:00+04:00",
-  "since": "2026-12-20T14:14:04Z",
+  "note": "quick live 2026-12-20T14:25:02Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-20T14:25:02Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2026-12-20T14:25:11Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-20T14:25:02Z",
+  "quick_at": "2026-12-20T14:25:02Z",
+  "since": "2026-12-20T14:25:02Z",
   "slot": "2026-12-20T18:25:00+04:00",
-  "state": "scheduled"
+  "state": "published",
+  "story_at": "2026-12-20T14:25:11Z"
  },
  "2026-12-20-persona-4-revival-pc-requirements-steam": {
   "forms": {
@@ -542,8 +559,20 @@
  },
  "2026-12-20-resident-evil-requiem-top-rated-ps-store-vga4a": {
   "commission": "quick",
-  "since": "2026-12-20T14:32:39Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-20T18:55:00+04:00",
+    "state": "scheduled"
+   },
+   "story": {
+    "slot": null,
+    "state": "scheduled"
+   }
+  },
+  "note": "story scheduled for None",
+  "since": "2026-12-20T14:39:58Z",
+  "slot": "2026-12-20T18:55:00+04:00",
+  "state": "scheduled"
  },
  "vampire-party": {
   "forms": {
