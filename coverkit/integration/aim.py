@@ -363,6 +363,12 @@ EDGE_PAD = 6            # px: a face or subject box within this of the canvas ed
 SUBJECT_MODE = 'off'      # 'off' (replay 3 settings, the best: 55 of 132), 'rank' (replay 5: 46 of 124), 'require' (replay 4: 26 of 54)
 SUBJECT_REQUIRED = False  # replay 4 (17 Dec): requiring a detected subject kept 26 good covers of 54, replay 3 had 55 of
                           # 132; the detector ranks scenes instead (a whole subject first) and still refuses a cut figure
+# Mohammad, 20 Dec 2026 (16:56 Dubai, verdict on replay 12): the target cover is a full picture with a recognisable
+# character, face and head fully in frame (the KOTOR tile). A picture with no visible character fails; the logo cover is
+# the fallback only. CHARACTER_RULE on: a scene plate is kept only with a whole person on the canvas (head not cut),
+# trailer frames may give one, and the subject detector runs on every source. COVER_CHARACTER=0 restores replay 12.
+CHARACTER_RULE = os.environ.get('COVER_CHARACTER', '1') != '0'
+PERSON_MIN = 0.04       # share of the canvas a character must fill to count as recognisable
 SCENE_FROM_FRAMES = False   # viewer pass by source (17 Dec): Steam screenshots 22/32, hero 30/71, trailer frames 26/80, job frames 5/38
 MURK_EDGE = 12.0        # detail (mean edge energy) of the plate below the headline, at 216x384, under this is murky (15 in replay 2 lost good covers):
                         # calibrated on the 17 Dec replay's independent viewing (catches 23 of 37 dark, 11 of 28
@@ -420,6 +426,22 @@ def plate_problems(plate, faces_src=None, s=1.0, x0=0.0, y0=0.0, layout='scene',
     return why
 
 
+def character_on(subs, s, x0, y0):
+    """True when a detected person's head is on the canvas (top edge inside, the middle of the box inside both sides;
+    legs may run off the bottom) and the visible figure is large enough to recognise (PERSON_MIN of the canvas)."""
+    for d in subs or []:
+        if d['cls'] != 'person':
+            continue
+        x, y, w, h = d['box']
+        bx0, by0, bx1, by1 = x * s + x0, y * s + y0, (x + w) * s + x0, (y + h) * s + y0
+        bw = bx1 - bx0
+        vis = (min(bx1, W) - max(bx0, 0)) * (min(by1, H) - max(by0, 0))
+        if by0 >= EDGE_PAD and by0 < H * 0.6 and bx0 + 0.2 * bw >= EDGE_PAD and bx1 - 0.2 * bw <= W - EDGE_PAD \
+                and vis >= PERSON_MIN * W * H:
+            return True
+    return False
+
+
 def aim(sources, out, work=None, budget_ocr=10):
     """sources: [(url or path, note)], logo-free first. Faces first across every source (a solo or duo the kit itself
     confirms), then the scene layout (the kit's saliency aimed into detailContain; the kit leaves a scene to its review).
@@ -438,9 +460,9 @@ def aim(sources, out, work=None, budget_ocr=10):
             continue
         loaded.append((src, note, im, source_faces(im)))
     subs_of = {}
-    if SUBJECT_MODE != 'off':
+    if SUBJECT_MODE != 'off' or CHARACTER_RULE:
         import subjects as SJ
-        for src, note, im, faces in loaded[:16]:
+        for src, note, im, faces in loaded[:40 if CHARACTER_RULE else 16]:
             subs_of[id(im)] = SJ.detect(im) if SJ.available() else None
     ocr = [0]
 
@@ -480,8 +502,11 @@ def aim(sources, out, work=None, budget_ocr=10):
     if r:
         return r
     scened = []
-    for src, note, im, faces in loaded[:16]:
-        if not SCENE_FROM_FRAMES and 'trailer frame' in note:
+    for src, note, im, faces in loaded[:40 if CHARACTER_RULE else 16]:
+        if CHARACTER_RULE and not any(d['cls'] == 'person' for d in subs_of.get(id(im)) or []):
+            tried.append({'source': note, 'why': 'no character in the picture'})
+            continue
+        if not SCENE_FROM_FRAMES and not CHARACTER_RULE and 'trailer frame' in note:
             continue                            # a scene cover comes from key art or a screenshot, never a trailer frame
         best, ranked = None, []
         for layout, s, x0, y0 in placements_scene(im):
@@ -500,6 +525,8 @@ def aim(sources, out, work=None, budget_ocr=10):
                 if vis >= 0.85 and vis * a >= 0.03 * W * H:
                     return True
             return False
+        if CHARACTER_RULE:
+            ranked = [t for t in ranked if character_on(subs_of.get(id(im)), *t[2:5])]
         ranked = [(t[0] * (1.5 if has_subject(t) else 1.0),) + t[1:] for t in ranked]
         for cand in sorted(ranked, key=lambda t: -t[0])[:8]:   # the best placement that is neither dark, empty nor cut
             if not plate_problems(render(im, *cand[2:5], fast=True), faces, *cand[2:5], 'scene', subs_of.get(id(im))):
@@ -518,6 +545,8 @@ def aim(sources, out, work=None, budget_ocr=10):
     # did: Steam screenshots 22 of 32, Steam hero 30 of 71, Steam trailer frames 26 of 80, job trailer frames 5 of 38.
     weight = {'steam screenshot': 1.0, 'official still': 0.8, 'steam hero': 0.7, 'steam trailer frame': 0.55,
               'job trailer frame': 0.3, 'steam portrait': 0.3}
+    if CHARACTER_RULE:
+        weight['steam trailer frame'] = weight['job trailer frame'] = 0.7
     scened.sort(key=lambda t: -(t[0] * weight.get(t[6], 0.5)))
     r = finish(scened[:6], 's')
     if r:

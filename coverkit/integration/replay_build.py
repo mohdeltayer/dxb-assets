@@ -225,15 +225,19 @@ def build(outdir, limit=300):
                     raise ValueError('every source already covered another story')
                 # Mohammad, 19 Dec 2026 (replay 7 question, yes): a story with no face cover goes to the logo cover
                 # before any Steam screenshot. Face covers and key art stay first; screenshots only when no logo works.
-                shots_last = os.environ.get('LOGO_BEFORE_SHOTS', '1') != '0'
+                # Mohammad, 20 Dec 2026 (verdict on replay 12): a character cover from any source first, screenshots
+                # included; the logo cover only when none has a character; a picture with no character is never kept.
+                shots_last = os.environ.get('LOGO_BEFORE_SHOTS', '1') != '0' and not aim.CHARACTER_RULE
                 main = [x for x in srcs if not (shots_last and x[1] == 'steam screenshot')] or ([] if shots_last else srcs)
                 shots = [x for x in srcs if shots_last and x[1] == 'steam screenshot']
+                tried_sources = []
                 try:
                     if not main:
                         raise ValueError('only screenshots: the logo cover first')
                     dec = aim.aim(main, outdir / f'{base}.png', outdir / '.aim')
                 except ValueError as e:          # no face and no clean key art: the logo cover, then screenshots
                     dec, why = None, []
+                    tried_sources = sorted({x[1] for x in main})   # the brief names the sources tried
                     other_title = False
                     for lu in (logo_urls(app) if app else []):
                         if other_title and 'header' in lu:   # the app's logo names another title: its header art
@@ -261,7 +265,11 @@ def build(outdir, limit=300):
                     corr.append({'plate': f'{base}--alt.png'})
                 except Exception:   # noqa: BLE001
                     pass
+                if dec.get('fallback') == 'logo cover':
+                    dec['sources_tried'] = tried_sources
                 meta = {'plate_source': dec['source'], 'plate_scale': dec['scale'], 'plate_conf': dec['confidence'],
+                        'character': dec.get('fallback') != 'logo cover',
+                        **({'sources_tried': dec['sources_tried']} if 'sources_tried' in dec else {}),
                         **({'fallback': dec['fallback']} if dec.get('fallback') else {})}
                 urls = [(dec['src'], 0.5)]
                 n = faces(outdir / f'{base}.png', net)
