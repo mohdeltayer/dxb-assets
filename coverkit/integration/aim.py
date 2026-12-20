@@ -262,6 +262,25 @@ def placements_scene(im):
     return out
 
 
+def placements_character(im, subs):
+    """Candidate (layout, s, x0, y0) that aim a detected person's head onto the kit's detail centre (Mohammad, 20 Dec:
+    a character with the head in frame). Biggest figures first; zooms from filling the canvas to 1.5x of that."""
+    sc = cover_scale(im)
+    cx, cy = SCENE['detailCenter']
+    out = []
+    for d in sorted([d for d in subs or [] if d['cls'] == 'person'], key=lambda d: -d['box'][2] * d['box'][3])[:3]:
+        x, y, w, h = d['box']
+        hx, hy = x + w / 2, y + min(h, w) * 0.18           # the head: top of the box, centred
+        for z in (1.0, 1.2, 1.5):
+            s = sc * z
+            if s > MAX_ZOOM:
+                break
+            x0, y0 = clamp_offset(im, s, cx - hx * s, cy - 60 - hy * s)
+            if character_on([d], s, x0, y0):
+                out.append(('scene', s, x0, y0))
+    return out
+
+
 def words(png, conf=70):
     """(word, l, t, r, b) normalised: tesseract on the plate and on its inverted, contrast-stretched copy (stylised
     titles), the same two passes framepick uses for live covers, without the render stack."""
@@ -368,7 +387,7 @@ SUBJECT_REQUIRED = False  # replay 4 (17 Dec): requiring a detected subject kept
 # the fallback only. CHARACTER_RULE on: a scene plate is kept only with a whole person on the canvas (head not cut),
 # trailer frames may give one, and the subject detector runs on every source. COVER_CHARACTER=0 restores replay 12.
 CHARACTER_RULE = os.environ.get('COVER_CHARACTER', '1') != '0'
-PERSON_MIN = 0.04       # share of the canvas a character must fill to count as recognisable
+PERSON_MIN = 0.08       # share of the canvas a character must fill to count as recognisable (4% let a hazy silhouette through)
 SCENE_FROM_FRAMES = False   # viewer pass by source (17 Dec): Steam screenshots 22/32, hero 30/71, trailer frames 26/80, job frames 5/38
 MURK_EDGE = 12.0        # detail (mean edge energy) of the plate below the headline, at 216x384, under this is murky (15 in replay 2 lost good covers):
                         # calibrated on the 17 Dec replay's independent viewing (catches 23 of 37 dark, 11 of 28
@@ -409,6 +428,9 @@ def plate_problems(plate, faces_src=None, s=1.0, x0=0.0, y0=0.0, layout='scene',
             bx0, by0, bx1, by1 = x * s + x0, y * s + y0, (x + w) * s + x0, (y + h) * s + y0
             area = max(1.0, (bx1 - bx0) * (by1 - by0))
             vis = max(0, min(bx1, W) - max(bx0, 0)) * max(0, min(by1, H) - max(by0, 0)) / area
+            if CHARACTER_RULE and d['cls'] == 'person' and character_on([d], s, x0, y0):
+                on.append(d)             # Mohammad, 20 Dec: the head in frame is what counts; a body may be cropped
+                continue
             if area >= 0.03 * W * H and 0.2 < vis < 0.85:
                 why.append(f"{d['cls']} cut by the edge ({vis:.0%} on canvas)")
                 break
@@ -416,7 +438,8 @@ def plate_problems(plate, faces_src=None, s=1.0, x0=0.0, y0=0.0, layout='scene',
                 on.append(d)
         if SUBJECT_REQUIRED and not on and not any('cut' in w for w in why):
             why.append('no subject (no person, animal or vehicle whole on the canvas)')
-    if layout == 'scene':
+    person_in = CHARACTER_RULE and subs is not None and any(d['cls'] == 'person' and character_on([d], s, x0, y0) for d in subs)
+    if layout == 'scene' and not person_in:      # with a character in frame, the character is the subject
         import art
         r = art.salient(plate, [[0, 0, W, H]])
         if r['candidates']:
@@ -501,6 +524,18 @@ def aim(sources, out, work=None, budget_ocr=10):
     r = finish(faced, 'f')
     if r:
         return r
+    if CHARACTER_RULE:                          # a whole-headed character aimed at the detail centre, before saliency
+        chars = []
+        for src, note, im, faces in loaded[:40]:
+            for layout, s, x0, y0 in placements_character(im, subs_of.get(id(im))):
+                if not plate_problems(render(im, s, x0, y0, fast=True), faces, s, x0, y0, layout, subs_of.get(id(im))):
+                    chars.append((0.8, layout, s, x0, y0, src, note, im, faces))
+                    break
+        chars.sort(key=lambda t: -{'steam hero': 1.0, 'official still': 0.95, 'steam screenshot': 0.9}.get(t[6], 0.7))
+        r = finish(chars[:6], 'c')
+        if r:
+            r['character'] = 'person'
+            return r
     scened = []
     for src, note, im, faces in loaded[:40 if CHARACTER_RULE else 16]:
         if CHARACTER_RULE and not any(d['cls'] == 'person' for d in subs_of.get(id(im)) or []):
