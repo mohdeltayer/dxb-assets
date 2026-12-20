@@ -1,0 +1,67 @@
+{
+ "story": "2026-12-20-soulcalibur-30th-anniversary-video-thegamer.quick",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-20T16:12:41Z",
+   "by": "sonnet-viewer-1",
+   "file": "cards/quick/2026-12/2026-12-20-soulcalibur-30th-anniversary-video-thegamer.jpg",
+   "sha": "648d4915251d3dff281c96d5a85fe0780c1272abb516a241d4ef80a2ebfcbb9a",
+   "cap_hash": "4c33100360ca4ca5e0c2d698a6d534d1b0b8031dfc4c9e62d2904b4a1a540abf",
+   "believes": [
+    "The official Soul Calibur account posted a video for the series' 30th anniversary, with no new game announced, and some fans read it as a hint at a new entry (Story card)",
+    "The Reel frame shows only Soul Calibur VI art (Soulcalibur character vs Geralt) with no headline, and a footer crediting Steam as the source"
+   ],
+   "faults": [
+    {
+     "kind": "attribution",
+     "severity": "blocking",
+     "where": "frame 0s",
+     "text": "Footer reads «المصدر: Steam» on the Reel frame",
+     "why": "The source is TheGamer, not Steam. The captions and the Story card say TheGamer. A first-time viewer would think Steam reported or announced this.",
+     "owner": "copy_edit"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "frame 0s",
+     "text": "The frame has no headline or label, only artwork and a small footer",
+     "why": "A viewer gets no information about the news from the frame itself."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-20T16:13:48Z",
+   "by": "sonnet-viewer-3",
+   "file": "cards/quick/2026-12/2026-12-20-soulcalibur-30th-anniversary-video-thegamer.jpg",
+   "sha": "a1f2f13e7c104f987c00af9c1a9e4a9d129ac6cae378ed2cd8de430c822a602a",
+   "cap_hash": "4c33100360ca4ca5e0c2d698a6d534d1b0b8031dfc4c9e62d2904b4a1a540abf",
+   "believes": [
+    "The official Soul Calibur account posted a video for the series' 30th anniversary",
+    "No new game was announced, but some fans read the video as a hint at a new entry (per TheGamer)"
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "cover",
+     "severity": "minor",
+     "where": "cover",
+     "text": "Soul Calibur VI key art: Siegfried on the left and Geralt of Rivia on the right, with no headline text",
+     "why": "It is Soul Calibur artwork (Geralt is a guest fighter in SCVI), so it is the right game. A first-time viewer might notice the Witcher character, but that is not misleading. The cover has no headline text, only the source footer and the date."
+    }
+   ],
+   "result": "approved"
+  }
+ ],
+ "approval": {
+  "id": "fv-a1f2f13e7c-4c3310",
+  "sha": "a1f2f13e7c104f987c00af9c1a9e4a9d129ac6cae378ed2cd8de430c822a602a",
+  "cap_hash": "4c33100360ca4ca5e0c2d698a6d534d1b0b8031dfc4c9e62d2904b4a1a540abf",
+  "file": "cards/quick/2026-12/2026-12-20-soulcalibur-30th-anniversary-video-thegamer.jpg",
+  "at": "2026-12-20T16:13:48Z",
+  "by": "sonnet-viewer-3"
+ }
+}
