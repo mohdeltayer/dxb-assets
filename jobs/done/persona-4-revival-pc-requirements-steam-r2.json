@@ -102,22 +102,10 @@
   ],
   [
    3,
-   4,
-   [
-    [
-     "الحد الأدنى بطاقة GTX 1070\nوذاكرة 16 جيجابايت.",
-     {
-      "size": 54
-     }
-    ]
-   ]
-  ],
-  [
-   5,
    5,
    [
     [
-     "لتشغيل بدقة 1080p\nبمعدل 30 إطاراً في الثانية.",
+     "الحد الأدنى بطاقة GTX 1070\nوذاكرة 16 جيجابايت لتشغيل\nبدقة 1080p بمعدل 30 إطاراً في الثانية.",
      {
       "size": 54
      }
@@ -231,5 +219,24 @@
  "rerender": {
   "reason": "fresh job: v1 copy-edit record HELD (number 1080) and v1 render showed wrong-game footage",
   "note": "stills only from the official Steam page; 1080p supported by the Steam page requirements text added as primary source text; direct job -r2"
- }
+ },
+ "text_fit": {
+  "fitted": true,
+  "result": "fixed"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fixed",
+   "at": "2026-12-20T16:19:20Z",
+   "what": "lines 1-4: reading time: two whole clauses share one line; lines 1-4: reading time: a line is still short of its shots; the render lengthens the shot under it"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fixed",
+   "at": "2026-12-20T16:19:20Z",
+   "what": "lines 1-4: reading time: two whole clauses share one line; lines 1-4: reading time: a line is still short of its shots; the render lengthens the shot under it",
+   "station": "text_fit"
+  }
+ ]
 }

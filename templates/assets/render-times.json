@@ -353237,5 +353237,151 @@
   "sound": "bed:launch (stills only: the footage source has no decode-clean official video)",
   "footage": false,
   "upload_secs": 5.0
+ },
+ {
+  "name": "persona-4-revival-pc-requirements-steam-r2-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-20T16:21Z",
+  "stages": {
+   "checks": 1.7,
+   "montage": 20.5,
+   "text": 47.5,
+   "audio": 0.6,
+   "outro": 20.6
+  },
+  "total": 90.9,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-20T16:19Z",
+  "finished_at": "2026-12-20T16:21Z",
+  "render_min": 1.51,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "persona-4-revival-pc-requirements-steam-keyart.jpg",
+    "still": true,
+    "zoom": 3.1
+   },
+   {
+    "shot": 1,
+    "file": "persona-4-revival-pc-requirements-steam-still-1.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 2,
+    "file": "persona-4-revival-pc-requirements-steam-still-2.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 3,
+    "file": "persona-4-revival-pc-requirements-steam-still-3.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 4,
+    "file": "persona-4-revival-pc-requirements-steam-still-4.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 5,
+    "file": "persona-4-revival-pc-requirements-steam-still-5.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 6,
+    "file": "persona-4-revival-pc-requirements-steam-b1-6.jpg",
+    "still": true,
+    "zoom": 2.37
+   }
+  ],
+  "source_summary": {
+   "min_height": null,
+   "max_zoom": 3.1,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": null,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "key art",
+  "cover_rung": "2: wide key art",
+  "cover_art": "key art (Steam hero) https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2839040/library_hero_2x.jpg?t=1712771854",
+  "cover_rule4": "met",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -19.42,
+   "input_tp": -5.66,
+   "gain_db": 4.66,
+   "target": -14.0,
+   "card_untouched_from": 28.667,
+   "result": "fixed",
+   "what": "body -19.4 LUFS, -5.7 dBTP: one gain of +4.66 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 71.3,
+   "still_share": 0.881,
+   "longest_still": 5.0,
+   "cuts_per_10s": 0.7,
+   "held_under_text": 0.0,
+   "secs": 28.6,
+   "storybook": false,
+   "mode": "report-only",
+   "over": true
+  },
+  "pipeline": {
+   "fetch": 9.5,
+   "shots": 3.6,
+   "checks": 4.4,
+   "render": 173.6,
+   "after": 10.9
+  },
+  "softgate": {
+   "warnings": 4,
+   "ladder": [
+    {
+     "kind": "text",
+     "slot": "line 1",
+     "step": "a",
+     "why": "3.4 s of 5.4 s: shot 2 lengthened by 2.1 s"
+    },
+    {
+     "kind": "text",
+     "slot": "line 2",
+     "step": "a",
+     "why": "6.1 s of 7.0 s: shot 5 lengthened by 1.03 s"
+    },
+    {
+     "kind": "text",
+     "slot": "line 3",
+     "step": "a",
+     "why": "2.5 s of 4.5 s: shot 6 lengthened by 2.11 s"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 203,
+  "queue_wait_secs": 1,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1239,
+  "peak_mem_mb": 2405,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 104102,
+  "peak_disk_mb": 105204,
+  "min_disk_free_mb": 140902,
+  "setup_min": 0.15,
+  "story": "persona-4-revival-pc-requirements-steam-r2",
+  "job_sha": "6f128cafcbe5bc2ebb68ae5bf831d94d0f5344af",
+  "dispatches": 1,
+  "sound": "bed:launch (stills only: the footage source has no decode-clean official video)",
+  "footage": false
  }
 ]
