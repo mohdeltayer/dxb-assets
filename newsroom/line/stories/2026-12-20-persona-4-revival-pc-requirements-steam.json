@@ -145,18 +145,25 @@
    "note": "",
    "at": "2026-12-20T04:31:38Z",
    "secs": 0.04
-  }
- },
- "inflight": {
+  },
   "build": {
-   "token": "2026-12-20T04:37:43Z",
-   "since": "2026-12-20T04:37:43Z"
+   "result": "fallback",
+   "note": "render failed: text check: 1 problem; cover hook: unreadable text, the hook does not fit two lines at 84 px and is never cut; write a shorter \"hook_short\" (headline «متطلبات Persona 4 Revival على الحاسب»: opener: the hook «متطلبات Persona 4",
+   "at": "2026-12-20T04:39:23Z",
+   "secs": 100.73
   }
  },
+ "inflight": {},
  "work": {},
- "stopped": null,
+ "stopped": {
+  "station": "build",
+  "reason": "render",
+  "note": "render failed: text check: 1 problem; cover hook: unreadable text, the hook does not fit two lines at 84 px and is never cut; write a shorter \"hook_short\" (headline «متطلبات Persona 4 Revival على الحاسب»: opener: the hook «متطلبات Persona 4",
+  "at": "2026-12-20T04:39:23Z"
+ },
  "finished_at": null,
  "big": true,
  "first_report_at": "2026-12-20T00:00:00Z",
- "deadline": "2026-12-21T00:00:00Z"
+ "deadline": "2026-12-21T00:00:00Z",
+ "outcome": "stopped: render"
 }
