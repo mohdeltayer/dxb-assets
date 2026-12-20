@@ -57,8 +57,8 @@
   },
   "date": {
    "result": "fixed",
-   "at": "2026-12-20T04:31:24Z",
-   "what": "only a relay's or a read time before it (20 Dec 02:51Z): 6 h before it, within its day; first report 20 Dec 00:00Z (was 20 Dec 02:51Z: a relay's time); deadline 21 Dec 00:00Z (24 h from the first report, 19 h 28 min left), Big"
+   "at": "2026-12-20T04:40:09Z",
+   "what": "only a relay's or a read time before it (20 Dec 02:51Z): 6 h before it, within its day; first report 20 Dec 00:00Z (was 20 Dec 02:51Z: a relay's time); deadline 21 Dec 00:00Z (24 h from the first report, 19 h 19 min left), Big"
   },
   "assets": {
    "result": "fixed",
@@ -68,6 +68,11 @@
   "sound": {
    "result": "pass",
    "at": "2026-12-20T04:31:38Z"
+  },
+  "duplicate": {
+   "result": "pass",
+   "at": "2026-12-20T04:40:09Z",
+   "what": "a session gate row of the last 2 hours stands"
   }
  },
  "stations_log": [
@@ -97,6 +102,18 @@
    "result": "pass",
    "at": "2026-12-20T04:31:38Z",
    "station": "sound"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-20T04:40:09Z",
+   "what": "only a relay's or a read time before it (20 Dec 02:51Z): 6 h before it, within its day; first report 20 Dec 00:00Z (was 20 Dec 02:51Z: a relay's time); deadline 21 Dec 00:00Z (24 h from the first report, 19 h 19 min left), Big",
+   "station": "date"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-20T04:40:09Z",
+   "what": "a session gate row of the last 2 hours stands",
+   "station": "duplicate"
   }
  ],
  "first_report_at": "2026-12-20T00:00:00Z",
