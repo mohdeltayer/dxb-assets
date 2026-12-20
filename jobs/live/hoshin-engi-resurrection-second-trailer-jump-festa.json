@@ -31,73 +31,73 @@
  "shots": [
   [
    "hoshin-engi-resurrection-second-trailer-jump-festa-2ndtrailer-en.mp4",
-   "auto",
+   0.0,
    3.8,
    null
   ],
   [
    "hoshin-engi-resurrection-second-trailer-jump-festa-2ndtrailer-en.mp4",
-   "auto",
+   0.0,
    2.2,
    null
   ],
   [
    "hoshin-engi-resurrection-second-trailer-jump-festa-2ndtrailer-en.mp4",
-   "auto",
+   0.0,
    2.2,
    null
   ],
   [
    "hoshin-engi-resurrection-second-trailer-jump-festa-2ndtrailer-en.mp4",
-   "auto",
+   0.0,
    2.39,
    null
   ],
   [
    "hoshin-engi-resurrection-second-trailer-jump-festa-2ndtrailer-en.mp4",
-   "auto",
+   0.0,
    2.39,
    null
   ],
   [
    "hoshin-engi-resurrection-second-trailer-jump-festa-2ndtrailer-en.mp4",
-   "auto",
+   0.0,
    2.31,
    null
   ],
   [
    "hoshin-engi-resurrection-second-trailer-jump-festa-2ndtrailer-en.mp4",
-   "auto",
+   0.0,
    2.31,
    null
   ],
   [
    "hoshin-engi-resurrection-second-trailer-jump-festa-2ndtrailer-en.mp4",
-   "auto",
+   0.0,
    2.25,
    null
   ],
   [
    "hoshin-engi-resurrection-second-trailer-jump-festa-2ndtrailer-en.mp4",
-   "auto",
+   0.0,
    2.25,
    null
   ],
   [
    "hoshin-engi-resurrection-second-trailer-jump-festa-2ndtrailer-en.mp4",
-   "auto",
+   0.0,
    2.25,
    null
   ],
   [
    "hoshin-engi-resurrection-second-trailer-jump-festa-2ndtrailer-en.mp4",
-   "auto",
+   0.0,
    2.53,
    null
   ],
   [
    "hoshin-engi-resurrection-second-trailer-jump-festa-2ndtrailer-en.mp4",
-   "auto",
+   0.0,
    2.53,
    null
   ]
@@ -105,60 +105,36 @@
  "lines": [
   [
    1,
-   2,
-   [
-    [
-     "تدور القصة بعد مشروع Hoshin",
-     {
-      "size": 54
-     }
-    ]
-   ]
-  ],
-  [
-   3,
-   4,
-   [
-    [
-     "عدو جديد هو King Dragon\nيهدد عالم البشر",
-     {
-      "size": 54
-     }
-    ]
-   ]
-  ],
-  [
-   5,
    6,
    [
     [
-     "يواجهه البطل Toshin\nوشريكته Chuchue Doji بتكليف من Taikobo",
+     "تدور القصة بعد مشروع Hoshin عدو جديد\nهو King Dragon يهدد عالم البشر يواجهه\nالبطل Toshin وشريكته Chuchue Doji بتكليف",
      {
-      "size": 54
+      "size": 44
      }
     ]
    ]
   ],
   [
    7,
-   9,
+   10,
    [
     [
-     "لعبة روغ لايت أكشن\nمن تطوير LASTWONDER",
+     "من Taikobo لعبة روغ لايت\nأكشن من تطوير LASTWONDER\nتنشرها Shueisha Games",
      {
-      "size": 54
+      "size": 44
      }
     ]
    ]
   ],
   [
-   10,
+   11,
    11,
    [
     [
-     "تنشرها Shueisha Games\nوتصدر في 2027 على Steam",
+     "وتصدر في 2027 على Steam",
      {
-      "size": 54
+      "size": 44
      }
     ]
    ]
@@ -168,15 +144,15 @@
   [
    0,
    11,
-   "المصدر: صفحة اللعبة في متجر Steam،\nولقطات من Shueisha Games",
+   "المصدر: صفحة اللعبة في متجر Steam · اللقطات: Shueisha Games",
    {
-    "size": 40,
+    "size": 32,
     "band": true
    }
   ]
  ],
  "spoken": "تدور القصة بعد مشروع Hoshin، حين يهدد عالم البشر عدو جديد هو King Dragon. ويواجهه البطل Toshin وشريكته Chuchue Doji بتكليف من معلمهما Taikobo. واللعبة روغ لايت أكشن تطورها LASTWONDER وتنشرها Shueisha Games، وتصدر في 2027 على Steam.",
- "headline": "عرض ثانٍ للعبة\nHOSHiN ENGi Re:surrection",
+ "headline": "عرض ثانٍ للعبة HOSHiN ENGi Re:surrection",
  "label": "جديد",
  "game": "HOSHiN ENGi Re:surrection",
  "game_short": "HOSHiN ENGi Re:surrection",
@@ -234,13 +210,13 @@
  ],
  "text_fit": {
   "fitted": true,
-  "result": "pass"
+  "result": "fallback"
  },
  "stations": {
   "text_fit": {
-   "result": "pass",
-   "at": "2026-12-20T20:19:20Z",
-   "what": "cover hook: no form fits two lines by the estimate; the cover's own font check decides"
+   "result": "fallback",
+   "at": "2026-12-20T20:23:17Z",
+   "what": "lines 1-5: re-broken at whole clauses; lines 1-5: fallback: a clause too long for the block cut at a phrase boundary; lines 1-5: a long clause re-broken at a phrase boundary; lines 1-5: reading time: two whole clauses share one line; cover "
   }
  },
  "stations_log": [
@@ -249,6 +225,26 @@
    "at": "2026-12-20T20:19:20Z",
    "what": "cover hook: no form fits two lines by the estimate; the cover's own font check decides",
    "station": "text_fit"
+  },
+  {
+   "result": "fallback",
+   "at": "2026-12-20T20:23:17Z",
+   "what": "lines 1-5: re-broken at whole clauses; lines 1-5: fallback: a clause too long for the block cut at a phrase boundary; lines 1-5: a long clause re-broken at a phrase boundary; lines 1-5: reading time: two whole clauses share one line; cover ",
+   "station": "text_fit"
   }
+ ],
+ "shots_auto": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
  ]
 }
