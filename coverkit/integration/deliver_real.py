@@ -58,7 +58,7 @@ def prepare(jobfile, mp4, work):
            'layout': 'scene' if n == 0 else 'solo' if n == 1 else 'duo',
            'layoutFile': str(KIT / 'arabic-reel-cover-layouts.json'), 'lines': hook['lines'], 'fontPx': hook['fitSize'],
            'plate': 'plate.png', 'logo': 'mark.jpg', 'still': 'cover.png', 'badgeTable': str(KIT / 'channel-badges.json'),
-           'badge': {'text': badge, 'background': a, 'foreground': b}, 'shading': 'local' if os.environ.get('COVER_SHADE', 'local') != 'band' else 'minimum'}
+           'badge': {'text': badge, 'background': a, 'foreground': b}, 'shading': {'band': 'minimum', 'local': 'local'}.get(os.environ.get('COVER_SHADE', 'glow'), 'glow')}
     (work / 'job.json').write_text(json.dumps(job, ensure_ascii=False, sort_keys=True))
     compose(work / 'job.json').save(work / 'cover.png')
     r = evaluate(work / 'job.json')

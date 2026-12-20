@@ -302,8 +302,8 @@ def build(outdir, limit=300):
         # Replay 9 (19 Dec 2026): 22 of 43 viewer rejects were a white headline on pale or busy art. The kit's local
         # shade darkens only a soft halo round the glyphs, so pale art beyond it still glares at grid size; the kit's
         # «minimum» mode lays one even band under both lines. Replay 10 (19 Dec) with the band: picture covers 13 of 50 passed
-        # (replay 9 with the local halo: 20 of 50), text over the picture 31 rejects (22). The band is off; COVER_SHADE=band tries it.
-        side['shading'] = 'local' if os.environ.get('COVER_SHADE', 'local') != 'band' else 'minimum'
+        # (replay 9 with the local halo: 20 of 50), text over the picture 31 rejects (22). The band is off. Replay 11 (20 Dec, Mohammad: «a subtle highlight over the text»): the glow, a soft dark shadow that hugs the letters; COVER_SHADE=local or band for the older modes.
+        side['shading'] = {'band': 'minimum', 'local': 'local'}.get(os.environ.get('COVER_SHADE', 'glow'), 'glow')
         if cover_font:
             side['fontPath'] = cover_font
         (outdir / f'{base}.json').write_text(json.dumps(side, ensure_ascii=False))
