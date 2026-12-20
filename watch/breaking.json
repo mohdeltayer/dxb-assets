@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-20T14:52:12Z",
- "seq": 2035,
+ "generated_at": "2026-12-20T15:52:13Z",
+ "seq": 2036,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [],
  "recent": [
@@ -81,34 +81,13 @@
    ],
    "breaking_source": true,
    "breaking_seq": 2013
-  },
-  {
-   "id": 50965,
-   "source": "PlayStation (YouTube)",
-   "source_kind": "youtube",
-   "title": "cyubeVR - Update 60 Launch Trailer | PS VR2 Games",
-   "url": "https://www.youtube.com/watch?v=YuSQ1P_imwE",
-   "published": "2026-12-19T15:00Z",
-   "first_seen": "2026-12-19T15:20:04Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i2.ytimg.com/vi/YuSQ1P_imwE/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=YuSQ1P_imwE"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 2007
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-20T14:50:14Z",
+  "last_poll_at": "2026-12-20T15:50:14Z",
   "sources_enabled": 112,
-  "sources_ok": 112,
+  "sources_ok": 111,
   "sources_failing": 0,
   "failed": []
  }
