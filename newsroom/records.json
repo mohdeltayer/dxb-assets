@@ -456,17 +456,34 @@
   "forms": {
    "quick": {
     "slot": "2026-12-20T19:05:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": "2026-12-20T19:05:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "story scheduled for 2026-12-20T19:05:00+04:00",
-  "since": "2026-12-20T14:41:28Z",
+  "note": "quick live 2026-12-20T15:07:43Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-20T15:07:43Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2026-12-20T15:09:27Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-20T15:07:43Z",
+  "quick_at": "2026-12-20T15:07:43Z",
+  "since": "2026-12-20T15:07:43Z",
   "slot": "2026-12-20T19:05:00+04:00",
-  "state": "scheduled"
+  "state": "quick_out",
+  "story_at": "2026-12-20T15:09:27Z"
  },
  "2026-12-20-efootball-wec26-jordan-world-champion-iesf": {
   "commission": "quick",
@@ -623,17 +640,34 @@
   "forms": {
    "quick": {
     "slot": "2026-12-20T18:55:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": null,
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "story scheduled for None",
-  "since": "2026-12-20T14:39:58Z",
+  "note": "quick live 2026-12-20T14:55:05Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-20T14:55:05Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2026-12-20T14:55:11Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-20T14:55:05Z",
+  "quick_at": "2026-12-20T14:55:05Z",
+  "since": "2026-12-20T14:55:05Z",
   "slot": "2026-12-20T18:55:00+04:00",
-  "state": "scheduled"
+  "state": "published",
+  "story_at": "2026-12-20T14:55:11Z"
  },
  "vampire-party": {
   "forms": {
