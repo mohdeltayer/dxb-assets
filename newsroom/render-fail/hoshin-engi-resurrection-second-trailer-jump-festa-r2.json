@@ -1,22 +1,26 @@
 {
  "job": "hoshin-engi-resurrection-second-trailer-jump-festa-r2",
- "at": "2026-12-20T22:19:17Z",
- "run": "50687561565",
+ "at": "2026-12-20T23:30:20Z",
+ "run": "50693875203",
  "verdict": "fail",
  "findings": [
   {
    "check": "render",
-   "detail": "text check: 1 problem"
+   "detail": "autoshots: shot 0: no free clean stretch of 2.0 s or more (2 clean stretches read in hoshin-engi-resurrection-second-trailer-jump-festa-2ndtrailer-en.mp4, none free in any footage; add footage)"
   },
   {
-   "where": "cover hook",
-   "rule": "font_check",
-   "text": "",
-   "fix": "",
-   "detail": "cover hook: unreadable text, the hook does not fit two lines at 84 px and is never cut; write a shorter \"hook_short\" (opener_hook «عرض ثانٍ للعبة HOSHiN ENGi Re:surrection»: opener: the hook «عرض ثانٍ للعبة HOSHiN ENGi Re:surrection» does not fit 2 lines at 84 px | hook_short «عرض ثانٍ للعبة HOSHiN ENGi Re:surrection»: opener: the hook «عرض ثانٍ للعبة HOSHiN ENGi Re:surrection» does not fit 2 lines at 84 px)",
-   "check": "text"
+   "check": "render",
+   "detail": "autoshots: 0 shot time(s) picked on the server"
+  },
+  {
+   "check": "render",
+   "detail": "raise ValueError(f'headline fits neither {HEAD_LINES} nor {HEAD_LINES + 1} lines at {HEAD_FLOOR} px; '"
+  },
+  {
+   "check": "render",
+   "detail": "ValueError: headline fits neither 2 nor 3 lines at 60 px; cut it to a few words: عرض ثانٍ للعبة HOSHiN ENGi Re:surrection"
   }
  ],
  "quick_only": false,
- "reason": "text check: 1 problem; cover hook: unreadable text, the hook does not fit two lines at 84 px and is never cut; write a shorter \"hook_short\" (opener_hook «عرض ثانٍ للعبة HOSHiN ENGi Re:surrection»: opener: the hook «عرض ثانٍ للعبة HOSHiN ENGi Re:surrection» does not fit 2 lines at 84 px | hook_short «عرض ثانٍ للعبة HOSHiN ENGi Re:surrection»: opener: the hook «عرض ثانٍ للعبة HOSHiN ENGi Re:surrecti"
+ "reason": "autoshots: shot 0: no free clean stretch of 2.0 s or more (2 clean stretches read in hoshin-engi-resurrection-second-trailer-jump-festa-2ndtrailer-en.mp4, none free in any footage; add footage); autoshots: 0 shot time(s) picked on the server; raise ValueError(f'headline fits neither {HEAD_LINES} nor {HEAD_LINES + 1} lines at {HEAD_FLOOR} px; '; ValueError: headline fits neither 2 nor 3 lines at 60"
 }
