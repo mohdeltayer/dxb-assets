@@ -547,22 +547,29 @@
    },
    "story": {
     "slot": "2026-12-20T21:45:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
   "note": "quick live 2026-12-20T17:25:00Z (was: scheduled)",
   "published": [
    {
     "kind": "quick",
-    "published_at": "2026-12-20T17:25:00Z",
+    "published_at": "2026-12-20T17:45:00Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2026-12-20T17:45:00Z",
     "via": "buffer"
    }
   ],
-  "published_at": "2026-12-20T17:25:00Z",
-  "quick_at": "2026-12-20T17:25:00Z",
+  "published_at": "2026-12-20T17:45:00Z",
+  "quick_at": "2026-12-20T17:45:00Z",
   "since": "2026-12-20T17:25:00Z",
   "slot": "2026-12-20T21:45:00+04:00",
-  "state": "published"
+  "state": "published",
+  "story_at": "2026-12-20T17:45:00Z"
  },
  "2026-12-20-graveyard-keeper-free-epic-24-hours": {
   "commission": "quick",
@@ -574,7 +581,8 @@
    },
    "story": {
     "slot": "2026-12-20T21:25:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
   "note": "quick live 2026-12-20T17:25:00Z (was: scheduled)",
@@ -583,13 +591,19 @@
     "kind": "quick",
     "published_at": "2026-12-20T17:25:00Z",
     "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2026-12-20T17:25:00Z",
+    "via": "buffer"
    }
   ],
   "published_at": "2026-12-20T17:25:00Z",
   "quick_at": "2026-12-20T17:25:00Z",
   "since": "2026-12-20T17:25:00Z",
   "slot": "2026-12-20T21:25:00+04:00",
-  "state": "published"
+  "state": "published",
+  "story_at": "2026-12-20T17:25:00Z"
  },
  "2026-12-20-injustice-3-preorder-beta-march-harley-quinn-faq": {
   "note": "held: copy edit sent back twice (certainty of the March beta: source says planned, subject to change); next run rewrites with planned wording and one new read",
