@@ -1,0 +1,22 @@
+{
+ "job": "persona-4-revival-pc-requirements-steam",
+ "at": "2026-12-20T04:38:38Z",
+ "run": "50581716582",
+ "verdict": "fail",
+ "findings": [
+  {
+   "check": "render",
+   "detail": "text check: 1 problem"
+  },
+  {
+   "where": "cover hook",
+   "rule": "font_check",
+   "text": "",
+   "fix": "",
+   "detail": "cover hook: unreadable text, the hook does not fit two lines at 84 px and is never cut; write a shorter \"hook_short\" (headline «متطلبات Persona 4 Revival على الحاسب»: opener: the hook «متطلبات Persona 4 Revival على الحاسب» does not fit 2 lines at 84 px)",
+   "check": "text"
+  }
+ ],
+ "quick_only": false,
+ "reason": "text check: 1 problem; cover hook: unreadable text, the hook does not fit two lines at 84 px and is never cut; write a shorter \"hook_short\" (headline «متطلبات Persona 4 Revival على الحاسب»: opener: the hook «متطلبات Persona 4 Revival على الحاسب» does not fit 2 lines at 84 px)"
+}
