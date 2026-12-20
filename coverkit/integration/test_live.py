@@ -43,8 +43,10 @@ class Wiring(unittest.TestCase):
 
     def test_enforce_faults(self):
         self.set('enforce')
-        with self.assertRaises(live.CoverFault):
-            live.render_check({'game': 'X', 'hook': 'صدرت اللعبة\nاليوم'}, self.black, self.root)
+        r = live.render_check({'name': 'x', 'game': 'X', 'hook': 'صدرت اللعبة\nاليوم'}, self.black, self.root)
+        self.assertFalse(r['pass'])                 # the render goes on; the fault is recorded, never raised
+        self.assertTrue(r['fault'])
+        self.assertIn('"job": "x"', (self.root / 'newsroom' / 'coverkit-faults.jsonl').read_text())
         self.assertEqual(live.post_check('s', 'v1', self.root, d=self.root / 'no-auth')[0], 3)
 
     def test_unreadable_config_never_enforces(self):

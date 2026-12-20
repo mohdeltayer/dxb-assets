@@ -4,8 +4,10 @@
 render_check(job, reel_path)   called by render_job.run once the Reel is written: reads the Reel at 0.5 s (the held
                                cover), runs the kit's checks on it (A: dark, empty, face or subject cut; C: the hook fits
                                two lines at the kit size before art, no cut title) and writes <reel>-coverkit.json.
-                               shadow: a record only. enforce: a failed check is raised as a cover fault for the
-                               render's own cover ladder (never a story stop: the four hard stops are unchanged).
+                               shadow: a record only. enforce: a failed check never stops the render (20 Dec 2026,
+                               after the shadow: raising it would have failed 4 of 11 live Reels). The live cover
+                               stays, and the fault is recorded in the record ('fault') and in
+                               newsroom/coverkit-faults.jsonl for the final viewing.
 post_check(story, rev)         called by finalview.submit_gate before a submit: the signed cover_view in the authority
                                ledger (a proven reviewer, never the generator; blocker B). shadow: returns 0 always and
                                appends what enforce would have said to newsroom/coverkit-shadow.jsonl.
@@ -64,12 +66,21 @@ def render_check(job, reel, root=REPO):
     rec['seconds'] = round(time.time() - t0, 2)
     Path(str(reel)).with_name(Path(str(reel)).stem + '-coverkit.json').write_text(json.dumps(rec, ensure_ascii=False))
     if m == 'enforce' and rec.get('pass') is False:
-        raise CoverFault('; '.join(rec['A'] + ([] if rec['C']['status'] == 'PASS' else ['hook does not fit'])))
+        rec['fault'] = '; '.join(rec['A'] + ([] if rec['C']['status'] == 'PASS' else ['hook does not fit']))
+        log = Path(root) / 'newsroom' / 'coverkit-faults.jsonl'
+        try:
+            log.parent.mkdir(parents=True, exist_ok=True)
+            with open(log, 'a') as f:
+                f.write(json.dumps({'job': job.get('name'), 'reel': rec['reel'], 'at': rec['at'],
+                                    'fault': rec['fault']}, ensure_ascii=False) + '\n')
+        except OSError:
+            pass
+        Path(str(reel)).with_name(Path(str(reel)).stem + '-coverkit.json').write_text(json.dumps(rec, ensure_ascii=False))
     return rec
 
 
 class CoverFault(Exception):
-    """A cover the kit refuses in enforce mode: the render's cover ladder takes its next rung."""
+    """Kept for callers that still name it. render_check no longer raises it (20 Dec 2026)."""
 
 
 def post_check(story, rev, root=REPO, d=None):

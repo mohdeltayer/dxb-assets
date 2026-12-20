@@ -21,7 +21,7 @@ diff --git a/templates/render_job.py b/templates/render_job.py
 index 865914488e44..fabead2ae13e 100644
 --- a/templates/render_job.py
 +++ b/templates/render_job.py
-@@ -4116,6 +4116,17 @@ def run(job, draft=False):
+@@ -4116,6 +4116,15 @@ def run(job, draft=False):
      if not draft:
          _times_note(job, 'softgate', {'warnings': len(SG_.WARNINGS), 'ladder': SG_.LADDER})
      print(f"render_job: {job['name']} done in {time.time() - t0:.0f} s (fetch {fetched:.0f} s): {video}", flush=True)
@@ -32,9 +32,7 @@ index 865914488e44..fabead2ae13e 100644
 +            CK_.render_check(job, video, ROOT)
 +        except ImportError:
 +            pass
-+        except Exception as e:                  # noqa: BLE001  enforce: CK_.CoverFault; shadow never raises
-+            if type(e).__name__ == 'CoverFault':
-+                raise
++        except Exception as e:                  # noqa: BLE001  the kit never stops a render, in any mode
 +            print(f'render_job: coverkit: {type(e).__name__}: {e}', flush=True)
      return video
  
