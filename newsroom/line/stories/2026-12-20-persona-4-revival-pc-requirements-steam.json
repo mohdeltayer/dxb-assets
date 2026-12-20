@@ -145,11 +145,22 @@
    "note": "",
    "at": "2026-12-20T04:41:41Z",
    "secs": 0.04
+  },
+  "build": {
+   "result": "fallback",
+   "note": "held by the copy edit: number: 1080 (not found in the source text (not cleared by the reader)); number: 1080 (not found in the source text (not cleared by the reader)); number: 1080 (not found in the source text (not cleared by the reader))",
+   "at": "2026-12-20T06:19:10Z",
+   "secs": 0
   }
  },
  "inflight": {},
  "work": {},
- "stopped": null,
+ "stopped": {
+  "station": "build",
+  "reason": "hold",
+  "note": "held by the copy edit: number: 1080 (not found in the source text (not cleared by the reader)); number: 1080 (not found in the source text (not cleared by the reader)); number: 1080 (not found in the source text (not cleared by the reader))",
+  "at": "2026-12-20T06:19:10Z"
+ },
  "finished_at": null,
  "big": true,
  "first_report_at": "2026-12-20T00:00:00Z",
@@ -158,5 +169,6 @@
   "station": "build",
   "why": "the approval is void: a word changed after it was given (read again)",
   "since": "2026-12-20T04:41:41Z"
- }
+ },
+ "outcome": "stopped: hold"
 }
