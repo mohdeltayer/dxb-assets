@@ -142,6 +142,11 @@ def rounded(im, r=26):
 
 HEAD_SIZES = (76, 72, 68, 64, 60, 56)          # headline: one or two rows, large, ink
 SUP_SIZES = (42, 40, 38, 36)                   # supporting line: clearly smaller and lighter, at most two rows
+# Mohammad, 20 Dec 2026 (19:11 and 19:17 Dubai): the card may carry a little more text, the same amount as the Threads
+# post and no more: up to three short supporting sentences (the key fact, the number or date, what is not confirmed),
+# each a complete sentence opening on an Arabic word, each starting its own row. A story with one fact keeps one line.
+SUP_SENTENCES = 3
+SUP_ROWS = 5                                   # three sentences; a long one may wrap (the safe-area check still decides)
 GAP = {'chip': 30, 'pic': 40, 'head': 22, 'rule': 30, 'src': 24}
 ATTRIB = re.compile(r'،?\s*(?:بحسب|حسب|وفق ما (?:نقلته|ذكرته)|نقلًا عن)\s+[^.،]+[.،]?')
 
@@ -186,6 +191,33 @@ def rounded(im, r=26):
     return mask
 
 
+def support_sentences(support):
+    """The supporting text as sentences: one per line («\n»), else split after . ! ؟ (at most SUP_SENTENCES)."""
+    if isinstance(support, (list, tuple)):
+        parts = [str(s).strip() for s in support]
+    elif '\n' in (support or ''):
+        parts = [s.strip() for s in support.split('\n')]
+    else:
+        parts = [s.strip() for s in re.split(r'(?<=[.!؟])\s+', support or '')]
+    return [p for p in parts if p]
+
+
+def fit_support(d, sentences, width):
+    """Rows for up to three sentences, each wrapped on its own and starting its own row; the largest size whose rows
+    all fit in SUP_ROWS wins. Returns size, font, rows and the index of the first row of each sentence."""
+    if len(sentences) > SUP_SENTENCES:
+        return None, None, None, None
+    for size in SUP_SIZES:
+        fnt = QM.font('Medium', size)
+        rows, starts = [], []
+        for s in sentences:
+            starts.append(len(rows))
+            rows += wrap(d, s, fnt, width)
+        if len(rows) <= SUP_ROWS and all(d.textlength(r, font=fnt, **AR) <= width for r in rows):
+            return size, fnt, rows, starts
+    return None, None, None, None
+
+
 def build(image, headline, support, label, source, out):
     """Two levels of text (advisor, 15 Dec 2026): headline (1 or 2 rows, large) and one supporting line (smaller, lighter).
     Picture nearly full width; the whole block (chip, picture, headline, support, source, mark) centred vertically in
@@ -207,9 +239,16 @@ def build(image, headline, support, label, source, out):
             problems.append('headline needs three rows: shorten it or break it by hand')
         else:
             return None, {'problems': ['headline does not fit']}, ['headline does not fit three rows at 56 px']
-    ss, sfnt, srows = (None, None, [])
-    if support:
-        ss, sfnt, srows = fit_block(d, support, col, SUP_SIZES, 2, 'Medium')
+    ss, sfnt, srows, sstarts = (None, None, [], [])
+    sents = support_sentences(support)
+    if len(sents) > 1:
+        ss, sfnt, srows, sstarts = fit_support(d, sents, col)
+        if not srows:
+            return None, {'problems': ['support too long']}, [
+                f'support: at most {SUP_SENTENCES} sentences in {SUP_ROWS} rows at 36 px']
+    elif sents:
+        ss, sfnt, srows = fit_block(d, sents[0], col, SUP_SIZES, 2, 'Medium')
+        sstarts = [0]
         if not srows:
             return None, {'problems': ['support line too long']}, ['supporting line does not fit two rows at 36 px']
     sf_size = 36
@@ -222,7 +261,8 @@ def build(image, headline, support, label, source, out):
 
     chip_h, ms = 66, 64
     hlh, slh = round(hs * 1.30), round((ss or 40) * 1.40)
-    text_h = hlh * len(hrows) + (GAP['head'] + slh * len(srows) if srows else 0)
+    sgap = 10                                        # a little air between supporting sentences
+    text_h = hlh * len(hrows) + (GAP['head'] + slh * len(srows) + sgap * (len(sstarts) - 1) if srows else 0)
     fixed = chip_h + GAP['chip'] + GAP['pic'] + text_h + GAP['rule'] + 3 + GAP['src'] + sf_size + GAP['src'] + ms
     im = QM.fetch(image).convert('RGB')
     room = (y1 - y0) - fixed
@@ -253,7 +293,9 @@ def build(image, headline, support, label, source, out):
         y += hlh
     if srows:
         y += GAP['head']
-        for r in srows:
+        for i, r in enumerate(srows):
+            if i and i in sstarts:
+                y += sgap
             d.text((x1, y + slh / 2), r, font=sfnt, fill=BODY, anchor='rm', **AR)
             y += slh
     boxes['text'] = (x0, top, x1, y)
@@ -311,7 +353,7 @@ def main():
     ap.add_argument('--story')
     ap.add_argument('--image')
     ap.add_argument('--headline')
-    ap.add_argument('--support')
+    ap.add_argument('--support', help='supporting sentences, one per line (at most three)')
     ap.add_argument('--label')
     ap.add_argument('--source')
     ap.add_argument('--out', required=True)

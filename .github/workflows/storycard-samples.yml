@@ -1,0 +1,56 @@
+# Story card samples (Mohammad, 20 Dec 2026, 19:11 and 19:17 Dubai): up to three supporting sentences, the same amount
+# as the Threads post. Branch feature/story-card-more-text only. Renders the samples in
+# templates/samples/storycard-more-text.json with the Dubai font and uploads them as a run artifact.
+# Never commits, never posts; the live story-card workflow on main is unchanged.
+name: storycard-samples
+
+on:
+  push:
+    branches: [feature/story-card-more-text]
+    paths:
+      - 'templates/storycard.py'
+      - 'templates/samples/**'
+      - '.github/workflows/storycard-samples.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  samples:
+    if: github.repository == 'mohdeltayer/dxb-assets'
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout: |
+            templates/storycard.py
+            templates/quickmark.py
+            templates/digi-mark.jpg
+            templates/samples/
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Fonts and tools
+        env:
+          FONTS_TOKEN: ${{ secrets.FONTS_TOKEN }}
+        run: |
+          repo="$RUNNER_TEMP/dxb-fonts"; f="$RUNNER_TEMP/dubai-fonts"
+          ( git clone -q --depth 1 "https://x-access-token:${FONTS_TOKEN}@github.com/mohdeltayer/dxb-fonts.git" "$repo" \
+            && mkdir -p "$f" && unzip -q -C -j -o "$repo/dubai.zip" '*.ttf' -d "$f" && rm -rf "$repo" ) & fonts=$!
+          timeout 90 python -m pip install -q --timeout 30 --only-binary :all: pillow==11.0.0 & tools=$!
+          wait $fonts && wait $tools
+          python -c "from PIL import features; assert features.check('raqm'), 'no raqm: Arabic would not shape'"
+          ls "$f"/Dubai-Bold.ttf >/dev/null
+          echo "DUBAI_FONTS=$f" >> "$GITHUB_ENV"
+      - name: Samples
+        run: timeout 180 python templates/samples/storycard_samples.py "$RUNNER_TEMP/samples"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: storycard-samples
+          path: ${{ runner.temp }}/samples/
+          retention-days: 14
