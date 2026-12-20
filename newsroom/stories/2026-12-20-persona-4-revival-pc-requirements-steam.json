@@ -53,7 +53,7 @@
  "stations": {
   "text_fit": {
    "result": "pass",
-   "at": "2026-12-20T04:40:58Z"
+   "at": "2026-12-20T04:41:41Z"
   },
   "date": {
    "result": "fixed",
@@ -62,12 +62,12 @@
   },
   "assets": {
    "result": "fixed",
-   "at": "2026-12-20T04:31:38Z",
+   "at": "2026-12-20T04:41:41Z",
    "what": "same-artwork check failed: ModuleNotFoundError: No module named 'cv2'"
   },
   "sound": {
    "result": "pass",
-   "at": "2026-12-20T04:31:38Z"
+   "at": "2026-12-20T04:41:41Z"
   },
   "duplicate": {
    "result": "pass",
@@ -125,6 +125,22 @@
    "at": "2026-12-20T04:40:57Z",
    "what": "only a relay's or a read time before it (20 Dec 02:51Z): 6 h before it, within its day; first report 20 Dec 00:00Z (was 20 Dec 02:51Z: a relay's time); deadline 21 Dec 00:00Z (24 h from the first report, 19 h 19 min left), Big",
    "station": "date"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-20T04:41:41Z",
+   "station": "text_fit"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-20T04:41:41Z",
+   "what": "same-artwork check failed: ModuleNotFoundError: No module named 'cv2'",
+   "station": "assets"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-20T04:41:41Z",
+   "station": "sound"
   }
  ],
  "first_report_at": "2026-12-20T00:00:00Z",
