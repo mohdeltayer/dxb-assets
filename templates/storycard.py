@@ -270,7 +270,9 @@ def build(image, headline, support, label, source, out):
         problems.append(f'picture would be {room} px tall (minimum {PIC_MIN_H})')
     pic = contain(im, col, max(room, PIC_MIN_H))
     total = fixed + pic.height
-    y = y0 + max(0, ((y1 - y0) - total) // 2)          # the whole block centred vertically
+    # Mohammad, 20 Dec 2026: balance the block on the screen, not on the safe area, so no large empty band sits
+    # below it (the reply bar reserves more than the top bar); it still never leaves the safe area.
+    y = min(max(y0, (H - total) // 2), max(y0, y1 - total))
     boxes = {}
 
     tw = d.textlength(label, font=QM.font('Bold', 40), **AR)
