@@ -53,14 +53,45 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-20T05:21:44Z",
+   "by": "helper-sonnet-r3",
+   "hash_read": "e323aea56de1163613b9aa9dac15eb1ef3a8a58d9b465d68d92b147494582d39",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "number",
+     "field": "spoken",
+     "text": "1080",
+     "why": "not found in the source text (not cleared by the reader)"
+    },
+    {
+     "kind": "number",
+     "field": "spoken",
+     "text": "1080",
+     "why": "not found in the source text (not cleared by the reader)"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-20T05:22:59Z",
+   "by": "helper-sonnet-r4",
+   "hash_read": "e323aea56de1163613b9aa9dac15eb1ef3a8a58d9b465d68d92b147494582d39",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
  "event": "other",
  "approval": {
-  "id": "ce-0600138cba28",
-  "hash": "0600138cba28a9f3980ed48286a5ada1aa2502346bddaa093a8282a55c5d7173",
-  "at": "2026-12-20T04:37:11Z",
-  "by": "helper-sonnet-3",
-  "round": 3
+  "id": "ce-e323aea56de1",
+  "hash": "e323aea56de1163613b9aa9dac15eb1ef3a8a58d9b465d68d92b147494582d39",
+  "at": "2026-12-20T05:22:59Z",
+  "by": "helper-sonnet-r4",
+  "round": 5
  }
 }
