@@ -502,18 +502,18 @@
   "note": "quick live 2026-12-20T19:50:00Z (was: scheduled)",
   "published": [
    {
-    "kind": "story",
+    "kind": "quick",
     "published_at": "2026-12-20T19:50:00Z",
     "via": "buffer"
    },
    {
-    "kind": "quick",
-    "published_at": "2026-12-20T19:50:05Z",
+    "kind": "story",
+    "published_at": "2026-12-20T19:50:00Z",
     "via": "buffer"
    }
   ],
   "published_at": "2026-12-20T19:50:00Z",
-  "quick_at": "2026-12-20T19:50:05Z",
+  "quick_at": "2026-12-20T19:50:00Z",
   "since": "2026-12-20T19:50:00Z",
   "slot": "2026-12-20T23:50:00+04:00",
   "state": "published",
@@ -669,22 +669,29 @@
    },
    "story": {
     "slot": null,
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
   "note": "quick live 2026-12-20T20:10:08Z; Reel owed (was: overdue)",
   "published": [
    {
     "kind": "quick",
-    "published_at": "2026-12-20T20:10:08Z",
+    "published_at": "2026-12-20T20:10:00Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2026-12-20T20:10:00Z",
     "via": "buffer"
    }
   ],
-  "published_at": "2026-12-20T20:10:08Z",
-  "quick_at": "2026-12-20T20:10:08Z",
+  "published_at": "2026-12-20T20:10:00Z",
+  "quick_at": "2026-12-20T20:10:00Z",
   "since": "2026-12-20T20:10:08Z",
   "slot": "2026-12-21T00:10:00+04:00",
-  "state": "quick_out"
+  "state": "quick_out",
+  "story_at": "2026-12-20T20:10:00Z"
  },
  "2026-12-20-injustice-3-preorder-beta-march-harley-quinn-faq": {
   "note": "held: copy edit sent back twice (certainty of the March beta: source says planned, subject to change); next run rewrites with planned wording and one new read",
@@ -731,18 +738,18 @@
   "note": "quick live 2026-12-20T19:30:00Z (was: scheduled)",
   "published": [
    {
-    "kind": "story",
+    "kind": "quick",
     "published_at": "2026-12-20T19:30:00Z",
     "via": "buffer"
    },
    {
-    "kind": "quick",
-    "published_at": "2026-12-20T19:30:31Z",
+    "kind": "story",
+    "published_at": "2026-12-20T19:30:00Z",
     "via": "buffer"
    }
   ],
   "published_at": "2026-12-20T19:30:00Z",
-  "quick_at": "2026-12-20T19:30:31Z",
+  "quick_at": "2026-12-20T19:30:00Z",
   "since": "2026-12-20T19:30:00Z",
   "slot": "2026-12-20T23:30:00+04:00",
   "state": "published",
@@ -875,17 +882,34 @@
   "forms": {
    "quick": {
     "slot": "2026-12-21T02:25:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": "2026-12-21T02:25:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "story scheduled for 2026-12-21T02:25:00+04:00",
-  "since": "2026-12-20T22:15:10Z",
+  "note": "quick live 2026-12-20T22:25:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-20T22:25:00Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2026-12-20T22:25:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-20T22:25:00Z",
+  "quick_at": "2026-12-20T22:25:00Z",
+  "since": "2026-12-20T22:25:00Z",
   "slot": "2026-12-21T02:25:00+04:00",
-  "state": "scheduled"
+  "state": "published",
+  "story_at": "2026-12-20T22:25:00Z"
  },
  "2026-12-20-resident-evil-requiem-datamine-second-dlc-hound-mode-my-nintendo-news": {
   "forms": {
@@ -998,22 +1022,29 @@
    },
    "story": {
     "slot": "2026-12-21T01:35:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
   "note": "quick live 2026-12-20T21:35:03Z (was: scheduled)",
   "published": [
    {
     "kind": "quick",
-    "published_at": "2026-12-20T21:35:03Z",
+    "published_at": "2026-12-20T21:35:00Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2026-12-20T21:35:00Z",
     "via": "buffer"
    }
   ],
-  "published_at": "2026-12-20T21:35:03Z",
-  "quick_at": "2026-12-20T21:35:03Z",
+  "published_at": "2026-12-20T21:35:00Z",
+  "quick_at": "2026-12-20T21:35:00Z",
   "since": "2026-12-20T21:35:03Z",
   "slot": "2026-12-21T01:35:00+04:00",
-  "state": "published"
+  "state": "published",
+  "story_at": "2026-12-20T21:35:00Z"
  },
  "2026-12-20-witcher-4-hints-future-sequels-vga4a": {
   "commission": "quick",
