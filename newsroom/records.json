@@ -528,13 +528,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-20T19:35:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-20T19:35:00+04:00",
-  "since": "2026-12-20T14:41:20Z",
+  "note": "quick live 2026-12-20T15:35:04Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-20T15:35:04Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-20T15:35:04Z",
+  "quick_at": "2026-12-20T15:35:04Z",
+  "since": "2026-12-20T15:35:04Z",
   "slot": "2026-12-20T19:35:00+04:00",
-  "state": "scheduled"
+  "state": "quick_out"
  },
  "2026-12-20-megabonk-creator-vedinad-is-danidev": {
   "commission": "quick",
@@ -640,17 +650,34 @@
   "forms": {
    "quick": {
     "slot": "2026-12-20T19:20:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": "2026-12-20T19:20:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "story scheduled for 2026-12-20T19:20:00+04:00",
-  "since": "2026-12-20T14:41:29Z",
+  "note": "quick live 2026-12-20T15:20:10Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-20T15:20:10Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2026-12-20T15:20:16Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-20T15:20:10Z",
+  "quick_at": "2026-12-20T15:20:10Z",
+  "since": "2026-12-20T15:20:10Z",
   "slot": "2026-12-20T19:20:00+04:00",
-  "state": "scheduled"
+  "state": "quick_out",
+  "story_at": "2026-12-20T15:20:16Z"
  },
  "2026-12-20-resident-evil-requiem-top-rated-ps-store-vga4a": {
   "commission": "quick",
