@@ -587,12 +587,16 @@
     "state": "published",
     "via": "buffer"
    },
+   "reel": {
+    "state": "published",
+    "via": "buffer"
+   },
    "story": {
     "state": "published",
     "via": "buffer"
    }
   },
-  "note": "quick live 2026-12-20T04:50:00Z; Reel owed (was: scheduled)",
+  "note": "reel live 2026-12-20T16:55:00Z (was: quick_out)",
   "published": [
    {
     "kind": "quick",
@@ -603,14 +607,32 @@
     "kind": "story",
     "published_at": "2026-12-20T04:50:00Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-20T16:55:00Z",
+    "via": "buffer"
    }
   ],
   "published_at": "2026-12-20T04:50:00Z",
   "quick_at": "2026-12-20T04:50:00Z",
-  "since": "2026-12-20T04:50:00Z",
+  "reel_at": "2026-12-20T16:55:00Z",
+  "since": "2026-12-20T16:55:00Z",
   "slot": "2026-12-20T08:50:00+04:00",
-  "state": "quick_out",
+  "state": "published",
   "story_at": "2026-12-20T04:50:00Z"
+ },
+ "2026-12-20-persona-4-revival-pc-requirements-steam-r2": {
+  "forms": {
+   "reel": {
+    "slot": "2026-12-20T16:55:00Z",
+    "state": "scheduled"
+   }
+  },
+  "note": "reel scheduled for 2026-12-20T16:55:00Z",
+  "since": "2026-12-20T16:25:43Z",
+  "slot": "2026-12-20T16:55:00Z",
+  "state": "scheduled"
  },
  "2026-12-20-queens-domain-500k-copies-steam": {
   "commission": "quick",
