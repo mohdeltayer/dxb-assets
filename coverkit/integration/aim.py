@@ -594,7 +594,7 @@ def flat_placeholder(lg):
     return max(st.stddev) < 8 and max(mean) - min(mean) < 12 and 50 < sum(mean) / 3 < 210
 
 
-DARK_LOGO = 90                  # alpha-weighted mean luma of the logo's ink under this reads as dark on the ground
+DARK_LOGO = 110                 # (90 until replay 11: Quake, Titan Quest II, BG3 still read dim) alpha-weighted mean luma of the logo's ink under this reads as dark on the ground
 LIGHT_GLOW = (178, 186, 228)    # a pale indigo glow behind a dark logo, so it stands off the ground
 
 
@@ -629,6 +629,10 @@ def logo_cover(logo, out, game=None, aliases=()):
     if other:
         raise ValueError('logo reads another title: ' + other)
     bx, by, bw, bh = SCENE['detailContain']
+    if 'header' in str(logo):
+        # Opaque store header art (replay 11: 9 of 12 dim-logo rejects were a 920x430 header held to 600x280 on the
+        # ground). It takes the full width between the badge and the headline instead: 952 wide, rows 560 to 1060.
+        bx, by, bw, bh = 64, 560, 952, 500
     k = min(bw / lg.width, bh / lg.height, 2.15)
     lg = lg.resize((max(1, int(lg.width * k)), max(1, int(lg.height * k))), Image.LANCZOS)
     base = Image.new('RGB', (W, H), GROUND)
