@@ -108,7 +108,7 @@
    }
   ]
  },
- "job": null,
+ "job": "jobs/live/persona-4-revival-pc-requirements-steam.json",
  "done": {
   "date": {
    "result": "fixed",
@@ -121,18 +121,42 @@
    "note": "publer gate (build, server: repository logs and snapshot, 8 posts): 2026-12-20-persona-4-revival-pc-requirements-steam: no scheduled or recent post of this story, game and topic",
    "at": "2026-12-20T04:30:56Z",
    "secs": 0.34
-  }
- },
- "inflight": {
+  },
   "template": {
-   "token": "2026-12-20T04:30:58Z",
-   "since": "2026-12-20T04:30:58Z"
+   "result": "pass",
+   "note": "story file and job built (slip.yml, 17 s)",
+   "at": "2026-12-20T04:31:38Z",
+   "secs": 40.18
+  },
+  "text_fit": {
+   "result": "pass",
+   "note": "",
+   "at": "2026-12-20T04:31:38Z",
+   "secs": 0.01
+  },
+  "assets": {
+   "result": "fixed",
+   "note": "same-artwork check failed: ModuleNotFoundError: No module named 'cv2'",
+   "at": "2026-12-20T04:31:38Z",
+   "secs": 0.3
+  },
+  "sound": {
+   "result": "pass",
+   "note": "",
+   "at": "2026-12-20T04:31:38Z",
+   "secs": 0.04
   }
  },
+ "inflight": {},
  "work": {},
  "stopped": null,
  "finished_at": null,
  "big": true,
  "first_report_at": "2026-12-20T00:00:00Z",
- "deadline": "2026-12-21T00:00:00Z"
+ "deadline": "2026-12-21T00:00:00Z",
+ "waiting": {
+  "station": "build",
+  "why": "no copy edit approval yet (state pending)",
+  "since": "2026-12-20T04:31:38Z"
+ }
 }
