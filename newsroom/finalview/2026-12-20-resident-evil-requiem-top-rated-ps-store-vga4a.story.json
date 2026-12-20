@@ -1,0 +1,36 @@
+{
+ "story": "2026-12-20-resident-evil-requiem-top-rated-ps-store-vga4a.story",
+ "state": "sent_back",
+ "rounds": [
+  {
+   "at": "2026-12-20T14:37:36Z",
+   "by": "helper-sonnet",
+   "file": "cards/story/2026-12/2026-12-20-resident-evil-requiem-top-rated-ps-store-vga4a.jpg",
+   "sha": "0a92c659476eaf23f193ce08a180bee0754f4321079c359c486dc5ad83532251",
+   "cap_hash": "a0051125459d67d3035cea243dcc0811d9c69f19bfaef9a9eddb89ef991980f3",
+   "believes": [
+    "The highest-rated horror game on PS Store this year scored 4.88/5 from about 113k ratings, per Steam. The pictured woman is from that game, which is not named."
+   ],
+   "faults": [
+    {
+     "kind": "attribution",
+     "severity": "blocking",
+     "where": "cover",
+     "text": "المصدر: متجر Steam",
+     "why": "Source is VGA4A, reporting PlayStation Store ratings. Steam is not mentioned and contradicts the PS Store claim.",
+     "owner": "copy_edit"
+    },
+    {
+     "kind": "meaning",
+     "severity": "blocking",
+     "where": "cover",
+     "text": "لعبة الرعب الأعلى تقييمًا على PS Store هذا العام",
+     "why": "Source says Requiem is the highest-rated 2026 release overall on PS Store, not the top horror game. It also never names the game, so the headline reads as a narrower, different claim.",
+     "owner": "copy_edit"
+    }
+   ],
+   "notes": [],
+   "result": "sent_back"
+  }
+ ]
+}
