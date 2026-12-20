@@ -485,6 +485,12 @@
   "state": "quick_out",
   "story_at": "2026-12-20T15:09:27Z"
  },
+ "2026-12-20-detroit-become-human-20m-copies": {
+  "note": "dropped: duplicate: already posted 16 Dec",
+  "reason": "duplicate: already posted 16 Dec",
+  "since": "2026-12-20T18:15:15Z",
+  "state": "dropped"
+ },
  "2026-12-20-efootball-wec26-jordan-world-champion-iesf": {
   "commission": "quick",
   "forms": {
@@ -520,42 +526,70 @@
  },
  "2026-12-20-fortnite-family-guy-classic-characters": {
   "commission": "quick",
-  "since": "2026-12-20T18:09:17Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-20T22:25:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-20T22:25:00+04:00 (was: building)",
+  "since": "2026-12-20T18:15:15Z",
+  "slot": "2026-12-20T22:25:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-20-game-pass-eight-games-leave-dec-31": {
   "commission": "quick",
   "forms": {
    "quick": {
     "slot": "2026-12-20T21:45:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": "2026-12-20T21:45:00+04:00",
     "state": "scheduled"
    }
   },
-  "note": "story scheduled for 2026-12-20T21:45:00+04:00",
-  "since": "2026-12-20T17:18:19Z",
+  "note": "quick live 2026-12-20T17:25:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-20T17:25:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-20T17:25:00Z",
+  "quick_at": "2026-12-20T17:25:00Z",
+  "since": "2026-12-20T17:25:00Z",
   "slot": "2026-12-20T21:45:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-20-graveyard-keeper-free-epic-24-hours": {
   "commission": "quick",
   "forms": {
    "quick": {
     "slot": "2026-12-20T21:25:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": "2026-12-20T21:25:00+04:00",
     "state": "scheduled"
    }
   },
-  "note": "story scheduled for 2026-12-20T21:25:00+04:00",
-  "since": "2026-12-20T17:18:19Z",
+  "note": "quick live 2026-12-20T17:25:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-20T17:25:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-20T17:25:00Z",
+  "quick_at": "2026-12-20T17:25:00Z",
+  "since": "2026-12-20T17:25:00Z",
   "slot": "2026-12-20T21:25:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-20-injustice-3-preorder-beta-march-harley-quinn-faq": {
   "note": "held: copy edit sent back twice (certainty of the March beta: source says planned, subject to change); next run rewrites with planned wording and one new read",
