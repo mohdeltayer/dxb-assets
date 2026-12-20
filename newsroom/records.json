@@ -607,17 +607,34 @@
   "forms": {
    "quick": {
     "slot": "2026-12-20T19:50:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": "2026-12-20T19:50:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "story scheduled for 2026-12-20T19:50:00+04:00",
-  "since": "2026-12-20T15:15:35Z",
+  "note": "quick live 2026-12-20T15:50:06Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-20T15:50:06Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2026-12-20T15:50:13Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-20T15:50:06Z",
+  "quick_at": "2026-12-20T15:50:06Z",
+  "since": "2026-12-20T15:50:06Z",
   "slot": "2026-12-20T19:50:00+04:00",
-  "state": "scheduled"
+  "state": "published",
+  "story_at": "2026-12-20T15:50:13Z"
  },
  "2026-12-20-resident-evil-requiem-datamine-second-dlc-hound-mode-my-nintendo-news": {
   "forms": {
