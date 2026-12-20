@@ -490,17 +490,34 @@
   "forms": {
    "quick": {
     "slot": "2026-12-20T23:50:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": null,
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "story scheduled for None",
-  "since": "2026-12-20T19:16:31Z",
+  "note": "quick live 2026-12-20T19:50:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-20T19:50:00Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2026-12-20T19:50:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-20T19:50:00Z",
+  "quick_at": "2026-12-20T19:50:00Z",
+  "since": "2026-12-20T19:50:00Z",
   "slot": "2026-12-20T23:50:00+04:00",
-  "state": "scheduled"
+  "state": "published",
+  "story_at": "2026-12-20T19:50:00Z"
  },
  "2026-12-20-detroit-become-human-20m-copies": {
   "note": "dropped: duplicate: already posted 16 Dec",
@@ -692,17 +709,34 @@
   "forms": {
    "quick": {
     "slot": "2026-12-20T23:30:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": null,
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "story scheduled for None",
-  "since": "2026-12-20T19:16:31Z",
+  "note": "quick live 2026-12-20T19:30:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-20T19:30:00Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2026-12-20T19:30:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-20T19:30:00Z",
+  "quick_at": "2026-12-20T19:30:00Z",
+  "since": "2026-12-20T19:30:00Z",
   "slot": "2026-12-20T23:30:00+04:00",
-  "state": "scheduled"
+  "state": "published",
+  "story_at": "2026-12-20T19:30:00Z"
  },
  "2026-12-20-megabonk-creator-vedinad-is-danidev": {
   "commission": "quick",
