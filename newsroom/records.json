@@ -502,18 +502,18 @@
   "note": "quick live 2026-12-20T19:50:00Z (was: scheduled)",
   "published": [
    {
-    "kind": "quick",
+    "kind": "story",
     "published_at": "2026-12-20T19:50:00Z",
     "via": "buffer"
    },
    {
-    "kind": "story",
-    "published_at": "2026-12-20T19:50:00Z",
+    "kind": "quick",
+    "published_at": "2026-12-20T19:50:05Z",
     "via": "buffer"
    }
   ],
   "published_at": "2026-12-20T19:50:00Z",
-  "quick_at": "2026-12-20T19:50:00Z",
+  "quick_at": "2026-12-20T19:50:05Z",
   "since": "2026-12-20T19:50:00Z",
   "slot": "2026-12-20T23:50:00+04:00",
   "state": "published",
@@ -664,17 +664,27 @@
   "forms": {
    "quick": {
     "slot": "2026-12-21T00:10:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": null,
     "state": "scheduled"
    }
   },
-  "note": "over 2 h past its slot 2026-12-21T00:10:00+04:00 with no proof of publish (was: scheduled)",
-  "since": "2026-12-20T22:12:36Z",
+  "note": "quick live 2026-12-20T20:10:08Z; Reel owed (was: overdue)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-20T20:10:08Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-20T20:10:08Z",
+  "quick_at": "2026-12-20T20:10:08Z",
+  "since": "2026-12-20T20:10:08Z",
   "slot": "2026-12-21T00:10:00+04:00",
-  "state": "overdue"
+  "state": "quick_out"
  },
  "2026-12-20-injustice-3-preorder-beta-march-harley-quinn-faq": {
   "note": "held: copy edit sent back twice (certainty of the March beta: source says planned, subject to change); next run rewrites with planned wording and one new read",
@@ -721,18 +731,18 @@
   "note": "quick live 2026-12-20T19:30:00Z (was: scheduled)",
   "published": [
    {
-    "kind": "quick",
+    "kind": "story",
     "published_at": "2026-12-20T19:30:00Z",
     "via": "buffer"
    },
    {
-    "kind": "story",
-    "published_at": "2026-12-20T19:30:00Z",
+    "kind": "quick",
+    "published_at": "2026-12-20T19:30:31Z",
     "via": "buffer"
    }
   ],
   "published_at": "2026-12-20T19:30:00Z",
-  "quick_at": "2026-12-20T19:30:00Z",
+  "quick_at": "2026-12-20T19:30:31Z",
   "since": "2026-12-20T19:30:00Z",
   "slot": "2026-12-20T23:30:00+04:00",
   "state": "published",
@@ -983,17 +993,27 @@
   "forms": {
    "quick": {
     "slot": "2026-12-21T01:35:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": "2026-12-21T01:35:00+04:00",
     "state": "scheduled"
    }
   },
-  "note": "story scheduled for 2026-12-21T01:35:00+04:00",
-  "since": "2026-12-20T21:18:58Z",
+  "note": "quick live 2026-12-20T21:35:03Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-20T21:35:03Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-20T21:35:03Z",
+  "quick_at": "2026-12-20T21:35:03Z",
+  "since": "2026-12-20T21:35:03Z",
   "slot": "2026-12-21T01:35:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-20-witcher-4-hints-future-sequels-vga4a": {
   "commission": "quick",
