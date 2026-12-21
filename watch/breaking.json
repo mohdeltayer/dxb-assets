@@ -1,10 +1,32 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-21T15:10:19Z",
- "seq": 2068,
+ "generated_at": "2026-12-21T15:52:06Z",
+ "seq": 2069,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [
+ "items": [],
+ "recent": [
+  {
+   "id": 52385,
+   "source": "PlayStation (YouTube)",
+   "source_kind": "youtube",
+   "title": "S.T.A.L.K.E.R. 2: Heart of Chornobyl - PS5 Mods Community Spotlight | PS5 Games",
+   "url": "https://www.youtube.com/watch?v=VRMTEPDWgBE",
+   "published": "2026-12-21T15:00Z",
+   "first_seen": "2026-12-21T15:10:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i3.ytimg.com/vi/VRMTEPDWgBE/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=VRMTEPDWgBE"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 2068
+  },
   {
    "id": 52373,
    "source": "PlayStation Blog",
@@ -34,29 +56,6 @@
    "breaking_source": true,
    "breaking_seq": 2068
   },
-  {
-   "id": 52385,
-   "source": "PlayStation (YouTube)",
-   "source_kind": "youtube",
-   "title": "S.T.A.L.K.E.R. 2: Heart of Chornobyl - PS5 Mods Community Spotlight | PS5 Games",
-   "url": "https://www.youtube.com/watch?v=VRMTEPDWgBE",
-   "published": "2026-12-21T15:00Z",
-   "first_seen": "2026-12-21T15:10:14Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i3.ytimg.com/vi/VRMTEPDWgBE/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=VRMTEPDWgBE"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 2068
-  }
- ],
- "recent": [
   {
    "id": 52326,
    "source": "Xbox Wire",
@@ -268,9 +267,9 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-21T15:10:14Z",
+  "last_poll_at": "2026-12-21T15:50:14Z",
   "sources_enabled": 112,
-  "sources_ok": 111,
+  "sources_ok": 112,
   "sources_failing": 0,
   "failed": []
  }
