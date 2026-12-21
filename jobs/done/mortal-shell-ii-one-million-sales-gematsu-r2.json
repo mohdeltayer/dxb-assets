@@ -101,22 +101,10 @@
  "lines": [
   [
    1,
-   2,
-   [
-    [
-     "أعلنت Playstack و Cold Symmetry\nرقم المبيعات الجديد.",
-     {
-      "size": 54
-     }
-    ]
-   ]
-  ],
-  [
-   3,
    4,
    [
     [
-     "وجاء الإعلان عبر حساب اللعبة الرسمي.",
+     "أعلنت Playstack و Cold Symmetry\nرقم المبيعات الجديد.\nوجاء الإعلان عبر حساب اللعبة الرسمي،",
      {
       "size": 54
      }
@@ -219,8 +207,8 @@
  "stations": {
   "text_fit": {
    "result": "fixed",
-   "at": "2026-12-21T20:40:51Z",
-   "what": "lines 1-4: re-broken at whole clauses; lines 1-4: reading time: two whole clauses share one line; lines 1-4: reading time: source «Gematsu» moved to the credit line; lines 1-4: reading time: a line is still short of its shots; the render le"
+   "at": "2026-12-21T20:57:28Z",
+   "what": "lines 1-4: reading time: two whole clauses share one line"
   }
  },
  "stations_log": [
@@ -233,6 +221,12 @@
    "result": "fixed",
    "at": "2026-12-21T20:40:51Z",
    "what": "lines 1-4: re-broken at whole clauses; lines 1-4: reading time: two whole clauses share one line; lines 1-4: reading time: source «Gematsu» moved to the credit line; lines 1-4: reading time: a line is still short of its shots; the render le",
+   "station": "text_fit"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-21T20:57:28Z",
+   "what": "lines 1-4: reading time: two whole clauses share one line",
    "station": "text_fit"
   }
  ]
