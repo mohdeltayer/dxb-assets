@@ -7,34 +7,14 @@
  "story_class_why": "kind update",
  "skin_why": "genre action: its kit is not built yet (skins.KITS scifi, fantasy)",
  "built_by": "server-slip",
- "render_lane": "hosted",
- "out": "cards/2026-12/stalker-2-ps5-mods-20gb-playstation-blog-r2-reel-v1.mp4",
+ "render_lane": "server",
+ "out": "cards/2026-12/stalker-2-ps5-mods-20gb-playstation-blog-r2-reel-v2.mp4",
  "split_fallback": "ladder",
  "footage": [
   {
    "file": "stalker-2-two-years-270m-hours-40-off-games-press-s-t-a-l-k-e-r-2-cost-of-hope-launch-trailer.mp4",
    "steam": 1643320,
    "trailer": "S.T.A.L.K.E.R. 2: Cost of Hope — Launch Trailer",
-   "trailer_id": "1643320"
-  },
-  {
-   "file": "stalker-2-two-years-270m-hours-40-off-games-press-s-t-a-l-k-e-r-2-heart-of-chornobyl-back-to-the-zone-showcase.mp4",
-   "steam": 1643320,
-   "trailer": "S.T.A.L.K.E.R. 2: Heart of Chornobyl — Back to the Zone Showcase | Update 2.0",
-   "trailer_id": "1643320"
-  },
-  {
-   "file": "stalker-2-two-years-270m-hours-40-off-games-press-s-t-a-l-k-e-r-2-cost-of-hope-2-0-update-accolades-trailer.mp4",
-   "steam": 1643320,
-   "trailer": "S.T.A.L.K.E.R.2: Cost of Hope & 2.0 Update — Accolades Trailer",
-   "trailer_id": "1643320"
-  },
-  {
-   "file": "stalker-2-ps5-mods-20gb-playstation-blog-r2-s-t-a-l-k-e-r-2-heart-of-chornobyl-2-years-of-the-zone.mp4",
-   "steam": 1643320,
-   "trailer": "S.T.A.L.K.E.R. 2: Heart of Chornobyl — 2 Years Of The Zone",
-   "start": 0,
-   "seconds": 120,
    "trailer_id": "1643320"
   }
  ],
@@ -124,45 +104,45 @@
   ],
   [
    "stalker-2-two-years-270m-hours-40-off-games-press-s-t-a-l-k-e-r-2-cost-of-hope-launch-trailer.mp4",
-   3.07,
+   74.0,
    2.2,
    [
     [
      0.0,
-     0.498
+     0.372
     ]
    ]
   ],
   [
    "stalker-2-two-years-270m-hours-40-off-games-press-s-t-a-l-k-e-r-2-cost-of-hope-launch-trailer.mp4",
-   3.07,
+   80.0,
    2.2,
    [
     [
      0.0,
-     0.498
+     0.768
     ]
    ]
   ],
   [
    "stalker-2-two-years-270m-hours-40-off-games-press-s-t-a-l-k-e-r-2-cost-of-hope-launch-trailer.mp4",
-   3.07,
+   62.0,
    2.2,
    [
     [
      0.0,
-     0.498
+     0.846
     ]
    ]
   ],
   [
    "stalker-2-two-years-270m-hours-40-off-games-press-s-t-a-l-k-e-r-2-cost-of-hope-launch-trailer.mp4",
-   3.07,
+   51.5,
    2.2,
    [
     [
      0.0,
-     0.498
+     0.687
     ]
    ]
   ]
@@ -299,7 +279,7 @@
   },
   "assets": {
    "result": "pass",
-   "at": "2026-12-21T21:30:07Z"
+   "at": "2026-12-21T22:38:53Z"
   }
  },
  "stations_log": [
@@ -322,6 +302,11 @@
   {
    "result": "pass",
    "at": "2026-12-21T21:30:07Z",
+   "station": "assets"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-21T22:38:53Z",
    "station": "assets"
   }
  ],
@@ -373,7 +358,11 @@
   ],
   "latest_release": "2024-11-20",
   "actions": [],
-  "secs": 1.0
+  "secs": 0.6
  },
- "lane_reason": "the server render step timed out at 22 minutes (run 50903487113)"
+ "lane_reason": "the server render step timed out at 22 minutes (run 50903487113)",
+ "rerender": {
+  "reason": "wrong_subject",
+  "note": "clean shots for the title cards; hosted render hit the 22-minute limit, unused footage removed, server lane"
+ }
 }
