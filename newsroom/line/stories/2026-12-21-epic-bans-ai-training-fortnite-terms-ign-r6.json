@@ -107,7 +107,7 @@
    }
   ]
  },
- "job": null,
+ "job": "jobs/live/epic-bans-ai-training-fortnite-terms-ign-r6.json",
  "done": {
   "date": {
    "result": "pass",
@@ -120,18 +120,42 @@
    "note": "publer gate (build, server: repository logs and snapshot, 10 posts): 2026-12-21-epic-bans-ai-training-fortnite-terms-ign-r6: no scheduled or recent post of this story, game and topic",
    "at": "2026-12-21T16:51:34Z",
    "secs": 1.33
-  }
- },
- "inflight": {
+  },
   "template": {
-   "token": "2026-12-21T16:51:51Z",
-   "since": "2026-12-21T16:51:51Z"
+   "result": "pass",
+   "note": "story file and job built (slip.yml, 60 s)",
+   "at": "2026-12-21T16:53:52Z",
+   "secs": 121.05
+  },
+  "text_fit": {
+   "result": "pass",
+   "note": "",
+   "at": "2026-12-21T16:53:52Z",
+   "secs": 0.02
+  },
+  "assets": {
+   "result": "pass",
+   "note": "",
+   "at": "2026-12-21T16:53:52Z",
+   "secs": 0.08
+  },
+  "sound": {
+   "result": "pass",
+   "note": "",
+   "at": "2026-12-21T16:53:52Z",
+   "secs": 0.0
   }
  },
+ "inflight": {},
  "work": {},
  "stopped": null,
  "finished_at": null,
  "big": false,
  "first_report_at": "2026-12-21T12:04:00Z",
- "deadline": "2026-12-22T16:51:33Z"
+ "deadline": "2026-12-22T16:51:33Z",
+ "waiting": {
+  "station": "build",
+  "why": "no copy edit approval yet (state pending)",
+  "since": "2026-12-21T16:53:52Z"
+ }
 }
