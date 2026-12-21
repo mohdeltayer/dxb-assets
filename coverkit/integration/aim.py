@@ -388,6 +388,19 @@ SUBJECT_REQUIRED = False  # replay 4 (17 Dec): requiring a detected subject kept
 # trailer frames may give one, and the subject detector runs on every source. COVER_CHARACTER=0 restores replay 12.
 CHARACTER_RULE = os.environ.get('COVER_CHARACTER', '1') != '0'
 PERSON_MIN = 0.08       # share of the canvas a character must fill to count as recognisable (4% let a hazy silhouette through)
+# Replay 15 (Mohammad, 21 Dec 2026, 21:02 Dubai: dark, small, cut and false characters). Calibrated on the replay 14
+# covers rebuilt from their chosen art against the three viewings (64 character scenes: 33 failed, 31 passed); together
+# these catch 23 of the 33 fails and drop 8 of the 31 passes. COVER_STRICT=0 restores replay 14.
+STRICT = os.environ.get('COVER_STRICT', '1') != '0'
+if STRICT:
+    PERSON_MIN = 0.15   # 7 of 8 'too small / tiny' fails were under 15% of the canvas; 2 passes were
+CHAR_DARK = 50          # mean luma of the character's box on the plate under this is too dark (8 'too dark' fails, 0 passes)
+HEAD_FLAT = 20          # luma spread across the head under this is an unreadable head (every viewer pass was 22 or more)
+HEAD_TOP = 60           # px: the top of a character's box must sit this far below the top edge (Tarkov: cut at 14 px)
+HEAD_SIDE = 0.15        # the middle 70% of the character's box stays inside both sides by HEAD_PAD
+HEAD_PAD = 24
+FACE_HEAD = (0.3, 0.6)  # a face's head runs 0.3 of the face width beyond each side and 0.6 of its height above it
+PERSON_SCORE = 0.5      # a 'person' the detector is less sure of than this is not a character (dark vehicles, crowds)
 SCENE_FROM_FRAMES = False   # viewer pass by source (17 Dec): Steam screenshots 22/32, hero 30/71, trailer frames 26/80, job frames 5/38
 MURK_EDGE = 12.0        # detail (mean edge energy) of the plate below the headline, at 216x384, under this is murky (15 in replay 2 lost good covers):
                         # calibrated on the 17 Dec replay's independent viewing (catches 23 of 37 dark, 11 of 28
@@ -421,6 +434,12 @@ def plate_problems(plate, faces_src=None, s=1.0, x0=0.0, y0=0.0, layout='scene',
         if on > 0 and (bx0 < EDGE_PAD or by0 < EDGE_PAD or bx1 > W - EDGE_PAD or by1 > H - EDGE_PAD):
             why.append(f'face cut by the edge ({on / area:.0%} on canvas)')
             break
+        if STRICT and on > 0 and layout != 'scene':
+            fw, fh = bx1 - bx0, by1 - by0         # the whole head, hair included, stays inside the frame
+            if bx0 - FACE_HEAD[0] * fw < HEAD_PAD or bx1 + FACE_HEAD[0] * fw > W - HEAD_PAD \
+                    or by0 - FACE_HEAD[1] * fh < HEAD_PAD:
+                why.append('head cut by the edge (hair or crown off the frame)')
+                break
     if subs is not None and layout == 'scene':  # fourth pass: people, animals, vehicles found by the detector (a face cover crops its body by design)
         on = []
         for d in subs:
@@ -439,6 +458,10 @@ def plate_problems(plate, faces_src=None, s=1.0, x0=0.0, y0=0.0, layout='scene',
         if SUBJECT_REQUIRED and not on and not any('cut' in w for w in why):
             why.append('no subject (no person, animal or vehicle whole on the canvas)')
     person_in = CHARACTER_RULE and subs is not None and any(d['cls'] == 'person' and character_on([d], s, x0, y0) for d in subs)
+    if STRICT and person_in and layout == 'scene':
+        dk = character_dark(plate, [d for d in subs if d['cls'] == 'person' and character_on([d], s, x0, y0)], s, x0, y0)
+        if dk:
+            why.append(dk)
     if layout == 'scene' and not person_in:      # with a character in frame, the character is the subject
         import art
         r = art.salient(plate, [[0, 0, W, H]])
@@ -451,7 +474,9 @@ def plate_problems(plate, faces_src=None, s=1.0, x0=0.0, y0=0.0, layout='scene',
 
 def character_on(subs, s, x0, y0):
     """True when a detected person's head is on the canvas (top edge inside, the middle of the box inside both sides;
-    legs may run off the bottom) and the visible figure is large enough to recognise (PERSON_MIN of the canvas)."""
+    legs may run off the bottom) and the visible figure is large enough to recognise (PERSON_MIN of the canvas).
+    STRICT (replay 15): the top sits HEAD_TOP below the edge and the middle 70% of the box stays HEAD_PAD inside."""
+    top, side, pad = (HEAD_TOP, HEAD_SIDE, HEAD_PAD) if STRICT else (EDGE_PAD, 0.2, EDGE_PAD)
     for d in subs or []:
         if d['cls'] != 'person':
             continue
@@ -459,10 +484,52 @@ def character_on(subs, s, x0, y0):
         bx0, by0, bx1, by1 = x * s + x0, y * s + y0, (x + w) * s + x0, (y + h) * s + y0
         bw = bx1 - bx0
         vis = (min(bx1, W) - max(bx0, 0)) * (min(by1, H) - max(by0, 0))
-        if by0 >= EDGE_PAD and by0 < H * 0.6 and bx0 + 0.2 * bw >= EDGE_PAD and bx1 - 0.2 * bw <= W - EDGE_PAD \
+        if by0 >= top and by0 < H * 0.6 and bx0 + side * bw >= pad and bx1 - side * bw <= W - pad \
                 and vis >= PERSON_MIN * W * H:
             return True
     return False
+
+
+def character_dark(plate, persons, s, x0, y0):
+    """Reason the biggest in-frame character is too dark or its head unreadable, '' when it reads. The head is the top
+    of the box, centred, 0.36 of the box's shorter side tall (the same measure the replay 14 calibration used)."""
+    from PIL import ImageStat
+    if not persons:
+        return ''
+    g = plate.convert('L')
+    def box(d):
+        x, y, w, h = d['box']
+        return x * s + x0, y * s + y0, (x + w) * s + x0, (y + h) * s + y0
+    bx0, by0, bx1, by1 = max((box(d) for d in persons), key=lambda b: (b[2] - b[0]) * (b[3] - b[1]))
+    hh = min(bx1 - bx0, by1 - by0) * 0.36
+    hx = (bx0 + bx1) / 2
+    clip = lambda a, b, c, e: (int(max(0, a)), int(max(0, b)), int(min(W, c)), int(min(H, e)))
+    body = clip(bx0, by0, bx1, by1)
+    head = clip(hx - hh / 2, by0, hx + hh / 2, by0 + hh)
+    if body[2] - body[0] < 4 or body[3] - body[1] < 4 or head[2] - head[0] < 4 or head[3] - head[1] < 4:
+        return ''
+    bl = ImageStat.Stat(g.crop(body)).mean[0]
+    hs = ImageStat.Stat(g.crop(head)).stddev[0]
+    if bl < CHAR_DARK:
+        return f'character too dark (luma {bl:.0f})'
+    if hs < HEAD_FLAT:
+        return f'character head unreadable (spread {hs:.0f})'
+    return ''
+
+
+def real_person(d, size):
+    """False for a detector 'person' that is not a character (replay 14: a fist, a first-person gun or hands, a crowd at
+    the foot of a landscape, dark vehicles): a weak score, or a box that rises from the bottom of the source and starts in
+    its lower half. Calibrated on replay 14: 12 of 33 fails, 3 of 31 passes."""
+    if not STRICT or d['cls'] != 'person':
+        return True
+    x, y, w, h = d['box']
+    sw, sh = size
+    if d.get('score', 1.0) < PERSON_SCORE:
+        return False
+    if (y + h) >= 0.95 * sh and y >= 0.48 * sh:
+        return False
+    return True
 
 
 def aim(sources, out, work=None, budget_ocr=10):
@@ -486,7 +553,8 @@ def aim(sources, out, work=None, budget_ocr=10):
     if SUBJECT_MODE != 'off' or CHARACTER_RULE:
         import subjects as SJ
         for src, note, im, faces in loaded[:40 if CHARACTER_RULE else 16]:
-            subs_of[id(im)] = SJ.detect(im) if SJ.available() else None
+            found = SJ.detect(im) if SJ.available() else None
+            subs_of[id(im)] = None if found is None else [d for d in found if real_person(d, im.size)]
     ocr = [0]
 
     def finish(cands, kind):
