@@ -670,7 +670,8 @@
    },
    "reel": {
     "slot": "2026-12-21T04:50:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": null,
@@ -678,7 +679,7 @@
     "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-21T04:50:00Z",
+  "note": "reel live 2026-12-21T04:50:00Z (was: scheduled)",
   "published": [
    {
     "kind": "quick",
@@ -689,13 +690,18 @@
     "kind": "story",
     "published_at": "2026-12-20T20:10:00Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-21T05:18:16Z"
    }
   ],
   "published_at": "2026-12-20T20:10:00Z",
   "quick_at": "2026-12-20T20:10:00Z",
-  "since": "2026-12-21T04:17:34Z",
+  "reel_at": "2026-12-21T05:18:16Z",
+  "since": "2026-12-21T04:50:00Z",
   "slot": "2026-12-21T04:50:00Z",
-  "state": "scheduled",
+  "state": "published",
   "story_at": "2026-12-20T20:10:00Z"
  },
  "2026-12-20-injustice-3-preorder-beta-march-harley-quinn-faq": {
