@@ -144,18 +144,25 @@
    "note": "",
    "at": "2026-12-21T16:58:49Z",
    "secs": 0.0
-  }
- },
- "inflight": {
+  },
   "build": {
-   "token": "2026-12-21T17:01:04Z",
-   "since": "2026-12-21T17:01:04Z"
+   "result": "fallback",
+   "note": "render failed: render failed: TEXTCHECK_JSON: {\"job\": \"epic-bans-ai-training-fortnite-terms-ign-r7\", \"ok\": true, \"problems\": []} | softgate: warning: {\"stage\": \"build gate\", \"detail\": \"story file: \\\"subject_person\\\" is null or {\\\"name\\\", \\\"",
+   "at": "2026-12-21T17:02:46Z",
+   "secs": 102.76
   }
  },
+ "inflight": {},
  "work": {},
- "stopped": null,
+ "stopped": {
+  "station": "build",
+  "reason": "render",
+  "note": "render failed: render failed: TEXTCHECK_JSON: {\"job\": \"epic-bans-ai-training-fortnite-terms-ign-r7\", \"ok\": true, \"problems\": []} | softgate: warning: {\"stage\": \"build gate\", \"detail\": \"story file: \\\"subject_person\\\" is null or {\\\"name\\\", \\\"",
+  "at": "2026-12-21T17:02:46Z"
+ },
  "finished_at": null,
  "big": false,
  "first_report_at": "2026-12-21T12:04:00Z",
- "deadline": "2026-12-22T16:55:34Z"
+ "deadline": "2026-12-22T16:55:34Z",
+ "outcome": "stopped: render"
 }
