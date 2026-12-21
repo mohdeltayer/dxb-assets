@@ -98,6 +98,38 @@ def wrap(d, text, fnt, width):
     return rows
 
 
+ARABIC_START = re.compile(r'^[\u0600-\u06FF]')
+
+
+def wrap_balanced(d, text, fnt, width):
+    """wrap(), then no word left alone on the last row (Mohammad, 21 Dec 2026, on the KOTOR sample): words move down
+    from the row above until the last row holds two or more, every row still fits and still opens on Arabic.
+    Returns the rows and whether a lone word remains (only when no move could fix it)."""
+    toks = tokens(text)
+    rows, cur = [], []
+    for t in toks:
+        trial = ' '.join(cur + [t])
+        if cur and d.textlength(trial, font=fnt, **AR) > width:
+            rows.append(cur)
+            cur = [t]
+        else:
+            cur = cur + [t]
+    if cur:
+        rows.append(cur)
+    lone = lambda r: len(' '.join(r).split()) == 1
+    if len(rows) >= 2 and lone(rows[-1]):
+        prev, last = rows[-2], rows[-1]
+        for k in range(1, len(prev)):
+            a, b = prev[:-k], prev[-k:] + last
+            sa, sb = ' '.join(a), ' '.join(b)
+            if (d.textlength(sb, font=fnt, **AR) <= width and ARABIC_START.match(sb)
+                    and len(sa.split()) >= 2):
+                rows[-2], rows[-1] = a, b
+                break
+    out = [' '.join(r) for r in rows]
+    return out, len(out) >= 2 and len(out[-1].split()) == 1
+
+
 def text_forms(text, source):
     """The quick post's text as written, then the same text without a closing «، بحسب X» clause when the source line
     already names X (the card says it once, in the source line). Nothing else is ever cut or reworded."""
@@ -167,16 +199,21 @@ def split_levels(text):
 
 def fit_block(d, text, width, sizes, max_rows, weight):
     """Rows for one text block: hand breaks («\n») are kept as they are; otherwise the token wrap (dates, names and
-    «حسب X» whole, no row opening on Latin). The largest size whose rows all fit wins."""
+    «حسب X» whole, no row opening on Latin). The largest size whose rows all fit, with no word alone on a row, wins."""
+    fallback = None
     for size in sizes:
         fnt = QM.font(weight, size)
         if '\n' in text:
             rows = [r.strip() for r in text.split('\n') if r.strip()]
         else:
-            rows = wrap(d, text, fnt, width)
+            rows, alone = wrap_balanced(d, text, fnt, width)
+            if alone:
+                fallback = fallback or ((size, fnt, rows) if len(rows) <= max_rows and all(
+                    d.textlength(r, font=fnt, **AR) <= width for r in rows) else None)
+                continue
         if len(rows) <= max_rows and all(d.textlength(r, font=fnt, **AR) <= width for r in rows):
             return size, fnt, rows
-    return None, None, None
+    return fallback or (None, None, None)
 
 
 def contain(im, bw, bh, max_zoom=2.0):
@@ -202,20 +239,30 @@ def support_sentences(support):
     return [p for p in parts if p]
 
 
+def support_is_desk_line(support):
+    """The desk's single line arrives as plain text; the Threads lines arrive as a list."""
+    return not isinstance(support, (list, tuple))
+
+
 def fit_support(d, sentences, width):
     """Rows for up to three sentences, each wrapped on its own and starting its own row; the largest size whose rows
     all fit in SUP_ROWS wins. Returns size, font, rows and the index of the first row of each sentence."""
     if len(sentences) > SUP_SENTENCES:
         return None, None, None, None
+    fallback = None
     for size in SUP_SIZES:
         fnt = QM.font('Medium', size)
-        rows, starts = [], []
+        rows, starts, alone = [], [], False
         for s in sentences:
             starts.append(len(rows))
-            rows += wrap(d, s, fnt, width)
+            r, a = wrap_balanced(d, s, fnt, width)
+            rows += r
+            alone = alone or a
         if len(rows) <= SUP_ROWS and all(d.textlength(r, font=fnt, **AR) <= width for r in rows):
-            return size, fnt, rows, starts
-    return None, None, None, None
+            if not alone:
+                return size, fnt, rows, starts
+            fallback = fallback or (size, fnt, rows, starts)
+    return fallback or (None, None, None, None)
 
 
 def build(image, headline, support, label, source, out):
@@ -249,6 +296,8 @@ def build(image, headline, support, label, source, out):
     elif sents:
         ss, sfnt, srows = fit_block(d, sents[0], col, SUP_SIZES, 2, 'Medium')
         sstarts = [0]
+        if not srows and not support_is_desk_line(support):
+            ss, sfnt, srows, sstarts = fit_support(d, sents, col)
         if not srows:
             return None, {'problems': ['support line too long']}, ['supporting line does not fit two rows at 36 px']
     sf_size = 36
@@ -334,20 +383,40 @@ def build(image, headline, support, label, source, out):
     return out, info, []
 
 
+def threads_support(threads):
+    """Mohammad, 20 Dec 2026 (19:17 Dubai): the card carries the same context as the Threads post, no more. The
+    supporting sentences are the Threads post's body (after the lead, before «المصدر»), each without «حسب ...»; used
+    only when that is one to three sentences, each opening on an Arabic word. Otherwise None (the desk's line stands)."""
+    if not threads:
+        return None
+    paras = [p.strip() for p in re.split(r'\n\s*\n', threads) if p.strip()]
+    body = [p for p in paras[1:] if not p.startswith(('المصدر', 'http'))]
+    sents = [no_attribution(x) for x in re.split(r'(?<=[.!؟])\s+', ' '.join(body).strip()) if x.strip()]
+    sents = [x if x.endswith(('.', '!', '؟')) else x + '.' for x in sents if x.strip(' .')]
+    if not 1 <= len(sents) <= SUP_SENTENCES or not all(ARABIC_START.match(x) for x in sents):
+        return None
+    return sents
+
+
 def from_story(sid, repo=QM.REPO):
     """Picture, headline, supporting line, label and source. The story's own "story_card" {"headline", "support"}
-    (hand breaks allowed) comes first; else the quick post's first and second sentences, without «حسب ...»."""
+    (hand breaks allowed) comes first; else the quick post's first and second sentences, without «حسب ...». The
+    supporting lines come from the Threads post's body when it gives one to three Arabic-opening sentences."""
     st = json.load(open(os.path.join(repo, 'newsroom', 'stories', sid + '.json'), encoding='utf-8'))
     t = st.get('texts') or {}
     sc = st.get('story_card') or {}
     text = t.get('quick_x') or st.get('quick_x') or t.get('x') or st.get('x')
     head, sup = (sc.get('headline'), sc.get('support', '')) if sc.get('headline') else split_levels(text)
+    lines = threads_support(t.get('threads') or st.get('threads'))
+    desk = sup
+    sup = lines or sup
     label = st.get('label') or st.get('chip') or 'جديد'
     import glob
     hits = sorted(glob.glob(os.path.join(repo, 'cards', 'quick', '*', sid + '.json')))
     meta = json.load(open(hits[-1], encoding='utf-8')) if hits else {}
     return {'image': sc.get('image') or meta.get('from') or st.get('story_image'), 'headline': head, 'support': sup,
-            'label': label, 'source': sc.get('source') or meta.get('source') or st.get('credit') or ''}
+            'label': label, 'source': sc.get('source') or meta.get('source') or st.get('credit') or '',
+            'support_desk': desk}
 
 
 def main():
@@ -371,6 +440,11 @@ def main():
         print('storycard: needs an official image, a headline and a source')
         return 2
     out, info, problems = build(image, head, sup, label, source, a.out)
+    if (any('support' in p for p in problems) and a.support is None and src.get('support_desk') is not None
+            and sup != src['support_desk']):
+        # the Threads lines do not fit this card: the desk's own line stands, as before 21 Dec
+        print('storycard: Threads lines do not fit (' + '; '.join(problems) + '); using the desk line')
+        out, info, problems = build(image, head, src['support_desk'], label, source, a.out)
     if a.json:
         with open(a.json, 'w', encoding='utf-8') as f:
             json.dump(info, f, ensure_ascii=False, indent=1)
