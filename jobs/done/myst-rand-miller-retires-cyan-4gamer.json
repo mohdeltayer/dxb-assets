@@ -31,57 +31,102 @@
  "shots": [
   [
    "myst-rand-miller-retires-cyan-4gamer-teaser-trailer.mp4",
-   "auto",
+   42.14,
    3.8,
-   null
+   [
+    [
+     0.0,
+     0.507
+    ]
+   ]
   ],
   [
    "myst-rand-miller-retires-cyan-4gamer-teaser-trailer.mp4",
-   "auto",
+   2.82,
    2.71,
-   null
+   [
+    [
+     0.0,
+     0.382
+    ]
+   ]
   ],
   [
    "myst-rand-miller-retires-cyan-4gamer-teaser-trailer.mp4",
-   "auto",
+   2.82,
    2.71,
-   null
+   [
+    [
+     0.0,
+     0.382
+    ]
+   ]
   ],
   [
    "myst-rand-miller-retires-cyan-4gamer-teaser-trailer.mp4",
-   "auto",
+   2.82,
    2.64,
-   null
+   [
+    [
+     0.0,
+     0.382
+    ]
+   ]
   ],
   [
    "myst-rand-miller-retires-cyan-4gamer-teaser-trailer.mp4",
-   "auto",
+   2.82,
    2.64,
-   null
+   [
+    [
+     0.0,
+     0.382
+    ]
+   ]
   ],
   [
    "myst-rand-miller-retires-cyan-4gamer-teaser-trailer.mp4",
-   "auto",
+   2.82,
    2.71,
-   null
+   [
+    [
+     0.0,
+     0.382
+    ]
+   ]
   ],
   [
    "myst-rand-miller-retires-cyan-4gamer-teaser-trailer.mp4",
-   "auto",
+   2.82,
    2.71,
-   null
+   [
+    [
+     0.0,
+     0.382
+    ]
+   ]
   ],
   [
    "myst-rand-miller-retires-cyan-4gamer-teaser-trailer.mp4",
-   "auto",
+   2.82,
    2.71,
-   null
+   [
+    [
+     0.0,
+     0.382
+    ]
+   ]
   ],
   [
    "myst-rand-miller-retires-cyan-4gamer-teaser-trailer.mp4",
-   "auto",
+   2.82,
    2.71,
-   null
+   [
+    [
+     0.0,
+     0.382
+    ]
+   ]
   ]
  ],
  "lines": [
@@ -138,7 +183,7 @@
   [
    0,
    8,
-   "المصدر: فورجايمر (4Gamer)،\nولقطات من Cyan Worlds",
+   "المصدر: 4Gamer · اللقطات: من اللعبة الأساسية لا من العرض الجديد",
    {
     "size": 40,
     "band": true
@@ -162,13 +207,13 @@
  "source": "فورجايمر (4Gamer)، ولقطات من Cyan Worlds",
  "date": "21 Dec 2026",
  "theme": "gold",
- "style": null,
+ "style": "lines",
  "template": "trailer",
  "skin": "house",
  "cut": false,
  "track": [
   "myst-rand-miller-retires-cyan-4gamer-teaser-trailer.mp4",
-  0.0
+  42.14
  ],
  "track_from_first_shot": true,
  "angle": {
@@ -207,7 +252,15 @@
  "stations": {
   "text_fit": {
    "result": "pass",
-   "at": "2026-12-21T15:20:07Z"
+   "at": "2026-12-21T15:23:21Z"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-21T15:23:26Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-21T15:23:27Z"
   }
  },
  "stations_log": [
@@ -215,8 +268,61 @@
    "result": "pass",
    "at": "2026-12-21T15:20:07Z",
    "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-21T15:23:21Z",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-21T15:23:26Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-21T15:23:27Z",
+   "station": "assets"
   }
  ],
  "subject_person": null,
- "new_game": false
+ "new_game": false,
+ "opener": {
+  "auto": true
+ },
+ "layout": "showcase",
+ "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+ "showcase_bg": "blur",
+ "showcase_rows": 3,
+ "showcase_fit": "full",
+ "story_blocks": true,
+ "head_size": 76,
+ "jingle": "neon_c",
+ "sound": "neon_c",
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "max_zoom": 2.0,
+ "freshness": {
+  "assets": [
+   {
+    "file": "myst-rand-miller-retires-cyan-4gamer-teaser-trailer.mp4",
+    "kind": "video",
+    "date": "2025-06-23",
+    "how": "steam upload stamp"
+   },
+   {
+    "file": "myst-rand-miller-retires-cyan-4gamer-gameplay-trailer.mp4",
+    "kind": "video",
+    "date": "2025-06-23",
+    "how": "steam upload stamp"
+   }
+  ],
+  "latest_release": "2021-08-26",
+  "actions": [],
+  "secs": 0.5
+ }
 }
