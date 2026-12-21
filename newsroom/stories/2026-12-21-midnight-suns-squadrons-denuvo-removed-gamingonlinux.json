@@ -1,31 +1,31 @@
 {
  "lane": "digital-lounge",
  "status": "building",
- "source_type": "outlet",
+ "source_type": "secondary",
  "made_by": "p2",
  "risk": "routine",
- "template": "news",
- "kind_news": "news",
+ "template": "trailer",
+ "kind_news": "reveal",
  "label": "تقرير",
  "chip": "تقرير",
  "angle": {
-  "why_now": "",
-  "what_it_means_here": ""
+  "why_now": "GamingOnLinux reported on 21 Dec 2026 that Denuvo was removed from Marvel's Midnight Suns and Star Wars: Squadrons.",
+  "what_it_means_here": "A DRM removal report; the footage is Midnight Suns' official Steam trailer, no Squadrons footage."
  },
  "quick_only": true,
  "id": "2026-12-21-midnight-suns-squadrons-denuvo-removed-gamingonlinux",
- "title": "إزالة Denuvo من Midnight Suns وStar Wars: Squadrons",
+ "title": "أُزيلت حماية Denuvo من لعبة Midnight Suns و Squadrons",
  "game": "Marvel's Midnight Suns",
- "game_key": "marvels-midnight-suns",
+ "game_key": "marvel s midnight suns",
  "companies": [
-  "Firaxis",
-  "EA"
+  "Firaxis"
  ],
  "genre": [
-  "pc"
+  "rpg",
+  "strategy"
  ],
- "beat": "pc",
- "big": true,
+ "beat": "news",
+ "big": false,
  "sources": [
   {
    "role": "outlet",
@@ -34,22 +34,66 @@
   },
   {
    "role": "outlet",
-   "name": "Steam News (hub)",
+   "name": "Steam News",
    "url": "https://store.steampowered.com/news/group/4218320/view/448834719639930195"
   }
  ],
  "first_report": "GamingOnLinux, 21 Dec 2026 08:57 UTC.",
  "first_report_at": "2026-12-21T08:57:00Z",
- "deadline": "2026-12-22T09:00:00Z",
+ "deadline": "2026-12-22T08:57:00Z",
  "texts": {
-  "x": "تقرير: ذكر موقع GamingOnLinux أن حماية Denuvo أُزيلت من لعبتي Marvel's Midnight Suns وStar Wars: Squadrons، وأن اللعبتين أصبحتا بلا Denuvo. ويشير الموقع إلى أن ذلك يسهّل تبديل إصدارات Proton على لينكس.",
-  "threads": "تقرير: ذكر موقع GamingOnLinux أن حماية Denuvo أُزيلت من لعبتي Marvel's Midnight Suns وStar Wars: Squadrons، وأن اللعبتين أصبحتا الآن بلا Denuvo.\n\nويقول الموقع إن ذلك يسهّل تبديل إصدارات Proton على أنظمة لينكس لأن اللاعب لن يتعرض للحظر.\n\nالمصدر: GamingOnLinux\nhttps://www.gamingonlinux.com/2026/12/marvels-midnight-suns-and-star-wars-squadrons-had-denuvo-removed/",
-  "instagram": ""
+  "instagram": "تقرير: أُزيلت حماية Denuvo من لعبتي Marvel's Midnight Suns وStar Wars: Squadrons، بحسب موقع GamingOnLinux. ويقول الموقع إن ذلك يسهّل تبديل إصدارات Proton على لينكس.\n\nاللقطات من الإعلان الرسمي للعبة Midnight Suns.\n\nالمصدر: GamingOnLinux.\n\n#ألعاب #أخبار_الألعاب #MidnightSuns #Denuvo",
+  "x": "تقرير: ذكر موقع GamingOnLinux أن حماية Denuvo أُزيلت من لعبتي Marvel's Midnight Suns وStar Wars: Squadrons. ويشير الموقع إلى أن ذلك يسهّل تبديل إصدارات Proton على لينكس.",
+  "threads": "تقرير: ذكر موقع GamingOnLinux أن حماية Denuvo أُزيلت من لعبتي Marvel's Midnight Suns وStar Wars: Squadrons.\n\nويقول الموقع إن ذلك يسهّل تبديل إصدارات Proton على أنظمة لينكس.\n\nالمصدر: GamingOnLinux\nلعبة https://www.gamingonlinux.com/2026/12/marvels-midnight-suns-and-star-wars-squadrons-had-denuvo-removed/",
+  "reel_x": "تقرير: في هذا الفيديو لقطات من Marvel's Midnight Suns، إحدى لعبتين أُزيلت منهما حماية Denuvo، بحسب موقع GamingOnLinux.",
+  "reel_threads": "تقرير: أُزيلت حماية Denuvo من Marvel's Midnight Suns وStar Wars: Squadrons، بحسب موقع GamingOnLinux.\n\nالمصدر: GamingOnLinux\nلعبة https://www.gamingonlinux.com/2026/12/marvels-midnight-suns-and-star-wars-squadrons-had-denuvo-removed/",
+  "hook_short": "أُزيلت حماية Denuvo\nمن Midnight Suns"
  },
  "story_card": {
   "headline": "حماية Denuvo أُزيلت من\nلعبتي Midnight Suns وSquadrons",
   "support": "بحسب GamingOnLinux: اللعبتان أصبحتا بلا Denuvo",
   "source": "GamingOnLinux"
  },
- "art": "https://cdn.akamai.steamstatic.com/steam/apps/368260/header.jpg"
+ "art": "https://cdn.akamai.steamstatic.com/steam/apps/368260/header.jpg",
+ "footage": "Official video from the resolver (steam:368260): 368260",
+ "spoken": "بحسب موقع GamingOnLinux، أُزيلت حماية Denuvo من لعبتي Marvel's Midnight Suns و Star Wars: Squadrons. ويقول الموقع إن ذلك يسهّل تبديل إصدارات Proton على لينكس.",
+ "slip": {
+  "tier": 2,
+  "expires": "2026-12-22T09:00Z",
+  "built_at": "2026-12-21T14:45:12Z"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "pass",
+   "at": "2026-12-21T14:45:12Z"
+  },
+  "date": {
+   "result": "pass",
+   "at": "2026-12-21T14:44:35Z",
+   "what": "deadline 22 Dec 08:57Z (24 h from the first report, 18 h 12 min left)"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "pass",
+   "at": "2026-12-21T14:45:12Z",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-21T14:44:35Z",
+   "what": "deadline 22 Dec 08:57Z (24 h from the first report, 18 h 12 min left)",
+   "station": "date"
+  }
+ ],
+ "subject_person": null,
+ "ledger_find": {
+  "at": "2026-12-21T14:45:13Z",
+  "words": [
+   "midnight",
+   "suns",
+   "denuvo"
+  ],
+  "hits": []
+ }
 }
