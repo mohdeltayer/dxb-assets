@@ -1,0 +1,61 @@
+{
+ "story": "2026-12-22-rainbow-six-siege-x-doom-tachanka-trailer-ign",
+ "state": "sent_back",
+ "rounds": [
+  {
+   "at": "2026-12-21T23:38:06Z",
+   "by": "helper-sonnet-fv-r6",
+   "file": "cards/2026-12/rainbow-six-siege-x-doom-tachanka-trailer-ign-reel-v1.mp4",
+   "sha": "be866e66f8a1ddd2f1bdff9f8b0b0cc754ee34654bed18370344c2e466c01a55",
+   "cap_hash": "04558e9889a479652f5e040d38a3de9d1b8fcda406c54b2255a5199df80b92a3",
+   "believes": [
+    "Rainbow Six Siege has a crossover with Doom that gives Tachanka a Doom Slayer Elite outfit, with a matching gadget and weapon",
+    "The first look is a teaser trailer published by IGN",
+    "The bloody skull-headed monster on the cover, and the demon being blown apart, belong to this Rainbow Six Siege outfit reveal"
+   ],
+   "faults": [
+    {
+     "kind": "graphic",
+     "severity": "blocking",
+     "where": "cover",
+     "text": "Close-up of a Doom demon with a blood-covered skinned skull head, bloody flesh and exposed guts at the bottom",
+     "why": "Clear blood and gore, and it is the first thing a viewer sees.",
+     "owner": "assets"
+    },
+    {
+     "kind": "cover",
+     "severity": "blocking",
+     "where": "cover",
+     "text": "«زي Doom Slayer في R6 Siege» over a Doom monster (looks like a Revenant)",
+     "why": "Wrong subject: it is neither the Doom Slayer outfit, Tachanka nor Rainbow Six Siege. A viewer would take the monster for the outfit.",
+     "owner": "picture"
+    },
+    {
+     "kind": "graphic",
+     "severity": "blocking",
+     "where": "frame 5.5s",
+     "text": "A demon is shot and bursts apart, with flying chunks and a dark reddish spray",
+     "why": "Gore from a creature being blown apart, although dark and partly blurred.",
+     "owner": "assets"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 3.0s",
+     "text": "Doom title card footage, «AN ID SOFTWARE GAME», candles and a dim figure",
+     "why": "Doom material rather than Rainbow Six Siege, under text about Tachanka's outfit."
+    },
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 5.5s",
+     "text": "First-person Doom-style combat against demons",
+     "why": "Looks like Doom gameplay, not Rainbow Six Siege, and could be taken for Siege. Cut it for the gore anyway."
+    }
+   ],
+   "result": "sent_back"
+  }
+ ]
+}
