@@ -187,8 +187,8 @@
   "sound": "yes: trailer sound from the first shot, split per shot on the server",
   "picture matches the lines": "n/a: shots are picked by the server; the editor reviews the look frames at the ticket"
  },
- "opener_hook": "لعبة God Save\nBirmingham قادمة",
- "hook_short": "لعبة God Save\nBirmingham قادمة",
+ "opener_hook": "لعبة God Save\nBirmingham",
+ "hook_short": "لعبة God Save\nBirmingham",
  "platforms": [
   "pc"
  ],
@@ -216,5 +216,9 @@
    "what": "lines 1-4: reading time: two whole clauses share one line; cover hook: no form fits two lines by the estimate; the cover's own font check decides",
    "station": "text_fit"
   }
- ]
+ ],
+ "rerender": {
+  "reason": "unreadable_text",
+  "note": "cover hook too long for two lines twice; hook cut to the game name"
+ }
 }
