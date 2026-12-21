@@ -1,0 +1,53 @@
+{
+ "story": "2026-12-21-myst-rand-miller-retires-cyan-4gamer",
+ "state": "sent_back",
+ "rounds": [
+  {
+   "at": "2026-12-21T06:13:30Z",
+   "by": "helper-sonnet",
+   "hash_read": "57d6124e20176d590a179f263c3ab675a382781eace0171b1569996d67fb6a5a",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "number",
+     "field": "post_x",
+     "text": "4",
+     "why": "not found in the source text (not cleared by the reader)"
+    },
+    {
+     "kind": "number",
+     "field": "post_threads",
+     "text": "4",
+     "why": "not found in the source text (not cleared by the reader)"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-21T06:14:31Z",
+   "by": "helper-myst2",
+   "hash_read": "e2c107292ac8335ebf2a1ea72eb417858c18c0f836308862c0242df2e9fd0bd7",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "unsupported",
+     "field": "post_threads",
+     "text": "ويقول الاستوديو إنه سيواصل تطوير ألعاب جديدة، منها مشروع بالاسم الرمزي Mudfish",
+     "why": "Source does not quote the studio saying it will keep developing new games (plural). It says one new Myst-world project, Mudfish, was revealed in development at Mysterium in July 2026. Attribution to the studio now and the plural 'games' go beyond the source.",
+     "fix": ""
+    },
+    {
+     "kind": "label",
+     "field": "label",
+     "text": "تقرير",
+     "why": "The source says Cyan Worlds itself announced Miller's retirement and the new leadership (発表した), so this is company-confirmed; تقرير with 'بحسب موقع فورجايمر' makes it read as an unconfirmed outlet report. «رسمي» fits better.",
+     "fix": ""
+    }
+   ],
+   "result": "sent_back"
+  }
+ ],
+ "event": "other"
+}
