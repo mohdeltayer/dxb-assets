@@ -1,6 +1,6 @@
 {
  "story": "2026-12-21-uma-musume-service-resume-dec-23-inside-games",
- "state": "sent_back",
+ "state": "approved",
  "rounds": [
   {
    "at": "2026-12-21T05:11:42Z",
@@ -18,7 +18,23 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-21T05:12:24Z",
+   "by": "helper-ad6a",
+   "hash_read": "29deda698bd842ab239155281d01ba51b2519a2403da35001f0f7f55cb2968c0",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
- "event": "other"
+ "event": "other",
+ "approval": {
+  "id": "ce-29deda698bd8",
+  "hash": "29deda698bd842ab239155281d01ba51b2519a2403da35001f0f7f55cb2968c0",
+  "at": "2026-12-21T05:12:24Z",
+  "by": "helper-ad6a",
+  "round": 2
+ }
 }

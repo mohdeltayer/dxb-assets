@@ -1,6 +1,6 @@
 {
  "story": "2026-12-21-steam-2026-releases-pass-30000-automaton",
- "state": "sent_back",
+ "state": "approved",
  "rounds": [
   {
    "at": "2026-12-21T05:11:42Z",
@@ -18,7 +18,23 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-21T05:12:24Z",
+   "by": "helper-a2ee",
+   "hash_read": "47ebd142cf7f7f951cb407236d085f7f8fc5006dcc0b3fccaf759ddd4e06e2ed",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
- "event": "other"
+ "event": "other",
+ "approval": {
+  "id": "ce-47ebd142cf7f",
+  "hash": "47ebd142cf7f7f951cb407236d085f7f8fc5006dcc0b3fccaf759ddd4e06e2ed",
+  "at": "2026-12-21T05:12:24Z",
+  "by": "helper-a2ee",
+  "round": 2
+ }
 }
