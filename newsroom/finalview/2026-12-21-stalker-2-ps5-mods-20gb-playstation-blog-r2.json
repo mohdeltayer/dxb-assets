@@ -1,6 +1,6 @@
 {
  "story": "2026-12-21-stalker-2-ps5-mods-20gb-playstation-blog-r2",
- "state": "sent_back",
+ "state": "approved",
  "rounds": [
   {
    "at": "2026-12-21T22:08:06Z",
@@ -42,6 +42,46 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-21T23:18:20Z",
+   "by": "helper-sonnet-fv-st2",
+   "file": "/tmp/claude-0/-home-user-dxb-queue/c68f097e-c5a6-56f6-8c46-60243e4eef6d/scratchpad/stalker-2-ps5-mods-20gb-playstation-blog-r2-reel-v2.mp4",
+   "sha": "91dc986af08a0719f1acc94a0fa9b3c530ba4bed1b2964a1c0014cde7bcee449",
+   "cap_hash": "c114422b4c42c144cfb08fcddf5645a2eb7d17fe47da38116caf3a4d8e8eb15e",
+   "believes": [
+    "GSC Game World has officially brought mod support to STALKER 2 on PS5.",
+    "Mods are installed from a dedicated browser inside the game.",
+    "Update 2.1.5 raises the space for mod data to 20 GB.",
+    "Using mods disables achievements.",
+    "The studio plans to give modmakers an internal debug tool in early 2027."
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "caption",
+     "severity": "minor",
+     "where": "x",
+     "text": "رسمي: في هذا الفيديو لقطات من STALKER 2، التي وصل دعم المودات إليها...",
+     "why": "Accurate, but it opens by describing the footage instead of stating the news, so 'رسمي' reads as if it labels the video."
+    },
+    {
+     "kind": "unsupported",
+     "severity": "minor",
+     "where": "frame 10.5s-15.5s",
+     "text": "ويرفع التحديث 2.1.5 مساحة بيانات المودات إلى 20 جيجابايت",
+     "why": "Correct, but it omits the source's note that this adds to the game's size on every PS5. Nothing false is implied."
+    }
+   ],
+   "result": "approved"
   }
- ]
+ ],
+ "approval": {
+  "id": "fv-91dc986af0-c11442",
+  "sha": "91dc986af08a0719f1acc94a0fa9b3c530ba4bed1b2964a1c0014cde7bcee449",
+  "cap_hash": "c114422b4c42c144cfb08fcddf5645a2eb7d17fe47da38116caf3a4d8e8eb15e",
+  "file": "/tmp/claude-0/-home-user-dxb-queue/c68f097e-c5a6-56f6-8c46-60243e4eef6d/scratchpad/stalker-2-ps5-mods-20gb-playstation-blog-r2-reel-v2.mp4",
+  "at": "2026-12-21T23:18:20Z",
+  "by": "helper-sonnet-fv-st2"
+ }
 }
