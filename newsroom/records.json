@@ -1260,17 +1260,34 @@
   "forms": {
    "quick": {
     "slot": "2026-12-21T09:10:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": "2026-12-21T09:10:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "story scheduled for 2026-12-21T09:10:00+04:00",
-  "since": "2026-12-21T04:13:15Z",
+  "note": "quick live 2026-12-21T05:10:10Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-21T05:10:10Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2026-12-21T05:10:10Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-21T05:10:10Z",
+  "quick_at": "2026-12-21T05:10:10Z",
+  "since": "2026-12-21T05:10:10Z",
   "slot": "2026-12-21T09:10:00+04:00",
-  "state": "scheduled"
+  "state": "published",
+  "story_at": "2026-12-21T05:10:10Z"
  },
  "2026-12-21-ps1-classics-steam-no-credits-pcgamer": {
   "forms": {
