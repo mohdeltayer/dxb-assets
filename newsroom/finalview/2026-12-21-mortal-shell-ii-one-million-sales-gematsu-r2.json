@@ -1,0 +1,45 @@
+{
+ "story": "2026-12-21-mortal-shell-ii-one-million-sales-gematsu-r2",
+ "state": "sent_back",
+ "rounds": [
+  {
+   "at": "2026-12-21T21:13:46Z",
+   "by": "helper-sonnet-fv-ms",
+   "file": "cards/2026-12/mortal-shell-ii-one-million-sales-gematsu-r2-reel-v1.mp4",
+   "sha": "d568f5eac54e2399625979101a5c8c3e6a75f4fb77df57324d37f298202aaa1d",
+   "cap_hash": "c293184f4451f7b9fddbd4fbba0d13e0cb0bab9324b2763a7c9b37bc75e7be8b",
+   "believes": [
+    "مبيعات Mortal Shell II تجاوزت مليون نسخة",
+    "أعلنت Playstack و Cold Symmetry الرقم عبر حساب اللعبة الرسمي، بحسب Gematsu",
+    "اللعبة تكملة مستقلة لـ Mortal Shell صدرت في 20 أغسطس وتتوفر على PS5 و Xbox Series والحاسوب عبر Steam"
+   ],
+   "faults": [
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 13.0s-15.5s",
+     "text": "IMPERVIOUS LUTE / SHELL / 10 NEW TARSTONES",
+     "why": "English promo titles burned into the footage could suggest new content is being announced with the milestone. The Arabic text makes no such claim.",
+     "owner": "assets"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "cover",
+     "text": "مليون نسخة Mortal Shell II",
+     "why": "The cover line does not say sold or surpassed, though the headline inside the Reel says it clearly."
+    },
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "frame 13.0s-18.0s",
+     "text": "صدرت / في 20 أغسطس.",
+     "why": "The release sentence is split across two cards, so the date card stands alone."
+    }
+   ],
+   "result": "sent_back"
+  }
+ ]
+}
