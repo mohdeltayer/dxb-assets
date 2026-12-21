@@ -1,6 +1,6 @@
 {
  "story": "2026-12-21-nintendo-ai-game-data-compression-patent-4gamer",
- "state": "sent_back",
+ "state": "approved",
  "rounds": [
   {
    "at": "2026-12-21T07:13:16Z",
@@ -18,7 +18,23 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-21T07:13:52Z",
+   "by": "sonnet-reader-6",
+   "hash_read": "02157aaa74a7d9f2f5727a235fed684246e8f43ecd518c069be0ad49b2ff71c0",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
- "event": "other"
+ "event": "other",
+ "approval": {
+  "id": "ce-02157aaa74a7",
+  "hash": "02157aaa74a7d9f2f5727a235fed684246e8f43ecd518c069be0ad49b2ff71c0",
+  "at": "2026-12-21T07:13:52Z",
+  "by": "sonnet-reader-6",
+  "round": 2
+ }
 }

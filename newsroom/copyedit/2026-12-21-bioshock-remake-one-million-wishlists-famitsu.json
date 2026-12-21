@@ -1,6 +1,6 @@
 {
  "story": "2026-12-21-bioshock-remake-one-million-wishlists-famitsu",
- "state": "sent_back",
+ "state": "approved",
  "rounds": [
   {
    "at": "2026-12-21T07:13:16Z",
@@ -25,7 +25,23 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-21T07:13:51Z",
+   "by": "sonnet-reader-5",
+   "hash_read": "9d139a136e7f132f32f1192f8c8d9c5934d7a60d106b1bba44294dd155a0a52d",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
- "event": "other"
+ "event": "other",
+ "approval": {
+  "id": "ce-9d139a136e7f",
+  "hash": "9d139a136e7f132f32f1192f8c8d9c5934d7a60d106b1bba44294dd155a0a52d",
+  "at": "2026-12-21T07:13:51Z",
+  "by": "sonnet-reader-5",
+  "round": 2
+ }
 }
