@@ -100,7 +100,7 @@
    2,
    [
     [
-     "بحسب نينتندو لايف،\nقالت كابكوم إن مبيعات السلسلة\nتجاوزت 5 ملايين نسخة.",
+     "بحسب نينتندو لايف، قالت كابكوم\nإن مبيعات سلسلة Monster Hunter Stories\nتجاوزت 5 ملايين نسخة.",
      {
       "size": 54
      }
@@ -112,7 +112,7 @@
    4,
    [
     [
-     "وباع الجزء الثاني نحو 2.7 مليون نسخة.",
+     "وباع الجزء الثاني منها\nنحو 2.7 مليون نسخة،\nبحسب بيانات كابكوم.",
      {
       "size": 54
      }
@@ -124,7 +124,7 @@
    9,
    [
     [
-     "وتخفض كابكوم الجزء الثالث 45 بالمئة\nإلى 38.49 دولاراً في أمريكا.",
+     "وتخفض كابكوم الجزء الثالث\n45 بالمئة إلى 38.49 دولاراً\nفي أمريكا.",
      {
       "size": 54
      }
@@ -143,8 +143,8 @@
    }
   ]
  ],
- "spoken": "بحسب نينتندو لايف، قالت كابكوم إن مبيعات السلسلة تجاوزت 5 ملايين نسخة. وباع الجزء الثاني نحو 2.7 مليون نسخة، بحسب بيانات كابكوم. وتخفض كابكوم الجزء الثالث 45% إلى 38.49 دولاراً في أمريكا.",
- "headline": "لعبة Monster Hunter Stories\nتتجاوز 5 ملايين نسخة",
+ "spoken": "بحسب نينتندو لايف، قالت كابكوم إن مبيعات سلسلة Monster Hunter Stories تجاوزت 5 ملايين نسخة. وباع الجزء الثاني منها نحو 2.7 مليون نسخة، بحسب بيانات كابكوم. وتخفض كابكوم الجزء الثالث 45 بالمئة إلى 38.49 دولاراً في أمريكا.",
+ "headline": "خصم 45 بالمئة\nعلى الجزء الثالث",
  "label": "تقرير",
  "game": "Monster Hunter Stories",
  "game_short": "Monster Hunter Stories",
@@ -193,8 +193,8 @@
   "sound": "yes: trailer sound from the first shot, split per shot on the server",
   "picture matches the lines": "n/a: shots are picked by the server; the editor reviews the look frames at the ticket"
  },
- "opener_hook": "خمسة ملايين\nلسلسلة Monster Hunter",
- "hook_short": "خمسة ملايين\nلسلسلة Monster Hunter",
+ "opener_hook": "خمسة ملايين\nMonster Hunter Stories",
+ "hook_short": "خمسة ملايين\nMonster Hunter Stories",
  "game_aliases": [
   "Monster Hunter Stories",
   "Monster Hunter"
@@ -251,5 +251,9 @@
    "what": "lines 1-3: reading time: source «بيانات كابكوم» moved to the credit line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it; lines 1-3: source «بيانات كابكوم»: added to the credit; cover hoo",
    "station": "text_fit"
   }
- ]
+ ],
+ "rerender": {
+  "reason": "first dispatch refused by the text check (percent sign on screen, cover hook too wide)",
+  "note": "fixed: percent spelt out, shorter hook; no render happened yet"
+ }
 }
