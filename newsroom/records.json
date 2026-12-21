@@ -708,18 +708,35 @@
   "forms": {
    "quick": {
     "slot": "2026-12-21T15:22:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": null,
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-21T15:22:00+04:00",
+  "note": "quick live 2026-12-21T11:22:02Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-21T11:22:02Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2026-12-21T11:35:07Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-21T11:22:02Z",
+  "quick_at": "2026-12-21T11:22:02Z",
   "reason": "copy edit sent back twice (certainty of the March beta: source says planned, subject to change); next run rewrites with planned wording and one new read",
-  "since": "2026-12-21T11:17:04Z",
+  "since": "2026-12-21T11:22:02Z",
   "slot": "2026-12-21T15:22:00+04:00",
-  "state": "scheduled"
+  "state": "quick_out",
+  "story_at": "2026-12-21T11:35:07Z"
  },
  "2026-12-20-kill-the-clock-full-release-steam-famitsu": {
   "commission": "reel",
