@@ -1,0 +1,31 @@
+{
+ "story": "2026-12-21-bioshock-remake-one-million-wishlists-famitsu",
+ "state": "sent_back",
+ "rounds": [
+  {
+   "at": "2026-12-21T07:13:16Z",
+   "by": "sonnet-reader-2",
+   "hash_read": "9d139a136e7f132f32f1192f8c8d9c5934d7a60d106b1bba44294dd155a0a52d",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "attribution",
+     "field": "post_threads",
+     "text": "نقلاً عن 2K وLightkeeper",
+     "why": "The source does not say Famitsu cited 2K or Lightkeeper. Lightkeeper appears only in a related-article line about a different game (BioShock Memento Mori). The tweet's author is not named in the source.",
+     "fix": ""
+    },
+    {
+     "kind": "quantity",
+     "field": "post_threads",
+     "text": "في 11 ديسمبر",
+     "why": "The source gives no reveal date, only 'about 10 days'. 11 December is inferred from the page date, and 'about' makes it uncertain.",
+     "fix": ""
+    }
+   ],
+   "result": "sent_back"
+  }
+ ],
+ "event": "other"
+}
