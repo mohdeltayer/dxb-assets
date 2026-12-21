@@ -144,13 +144,25 @@
    "note": "",
    "at": "2026-12-21T16:47:07Z",
    "secs": 0.02
+  },
+  "build": {
+   "result": "fallback",
+   "note": "render failed: render failed: softgate: warning: {\"stage\": \"build gate\", \"detail\": \"story file: \\\"subject_person\\\" is null or {\\\"name\\\", \\\"role\\\", \\\"photo_source\\\"} with all three filled\"} | softgate: warning: {\"stage\": \"build gate\", \"detai",
+   "at": "2026-12-21T16:47:13Z",
+   "secs": 0.69
   }
  },
  "inflight": {},
  "work": {},
- "stopped": null,
+ "stopped": {
+  "station": "build",
+  "reason": "render",
+  "note": "render failed: render failed: softgate: warning: {\"stage\": \"build gate\", \"detail\": \"story file: \\\"subject_person\\\" is null or {\\\"name\\\", \\\"role\\\", \\\"photo_source\\\"} with all three filled\"} | softgate: warning: {\"stage\": \"build gate\", \"detai",
+  "at": "2026-12-21T16:47:13Z"
+ },
  "finished_at": null,
  "big": false,
  "first_report_at": "2026-12-21T12:04:00Z",
- "deadline": "2026-12-22T16:41:58Z"
+ "deadline": "2026-12-22T16:41:58Z",
+ "outcome": "stopped: render"
 }
