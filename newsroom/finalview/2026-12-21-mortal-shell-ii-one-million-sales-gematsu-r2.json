@@ -1,6 +1,6 @@
 {
  "story": "2026-12-21-mortal-shell-ii-one-million-sales-gematsu-r2",
- "state": "sent_back",
+ "state": "approved",
  "rounds": [
   {
    "at": "2026-12-21T21:13:46Z",
@@ -40,6 +40,45 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-21T21:19:43Z",
+   "by": "helper-sonnet-fv-mortal-2119",
+   "file": "cards/2026-12/mortal-shell-ii-one-million-sales-gematsu-r2-reel-v1.mp4",
+   "sha": "d568f5eac54e2399625979101a5c8c3e6a75f4fb77df57324d37f298202aaa1d",
+   "cap_hash": "c293184f4451f7b9fddbd4fbba0d13e0cb0bab9324b2763a7c9b37bc75e7be8b",
+   "believes": [
+    "Mortal Shell II has sold more than one million copies.",
+    "Publisher Playstack and developer Cold Symmetry announced it through the game's official account, as reported by Gematsu.",
+    "It is a standalone sequel to Mortal Shell, released on 20 August, available on PS5, Xbox Series and PC via Steam.",
+    "The footage shows Mortal Shell II and comes from Playstack."
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "cover",
+     "text": "مليون / نسخة Mortal Shell II",
+     "why": "Clipped phrasing with no verb or preposition and an awkward line break. The figure and game are still clear."
+    },
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "frame 8.0s",
+     "text": "وجاء الإعلان عبر حساب اللعبة الرسمي، بحسب Gematsu،",
+     "why": "The sentence ends on a comma before an unrelated sentence begins. Punctuation only."
+    }
+   ],
+   "result": "approved"
   }
- ]
+ ],
+ "approval": {
+  "id": "fv-d568f5eac5-c29318",
+  "sha": "d568f5eac54e2399625979101a5c8c3e6a75f4fb77df57324d37f298202aaa1d",
+  "cap_hash": "c293184f4451f7b9fddbd4fbba0d13e0cb0bab9324b2763a7c9b37bc75e7be8b",
+  "file": "cards/2026-12/mortal-shell-ii-one-million-sales-gematsu-r2-reel-v1.mp4",
+  "at": "2026-12-21T21:19:43Z",
+  "by": "helper-sonnet-fv-mortal-2119"
+ }
 }
