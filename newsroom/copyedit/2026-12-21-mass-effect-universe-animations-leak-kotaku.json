@@ -1,6 +1,6 @@
 {
  "story": "2026-12-21-mass-effect-universe-animations-leak-kotaku",
- "state": "sent_back",
+ "state": "approved",
  "rounds": [
   {
    "at": "2026-12-21T17:13:37Z",
@@ -25,7 +25,23 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-21T17:15:12Z",
+   "by": "helper-sonnet-reader2",
+   "hash_read": "ff77e3cc41f49d01411b5c81955a96c7a695d91324a16b05a8f8e64de8523943",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
- "event": "other"
+ "event": "other",
+ "approval": {
+  "id": "ce-ff77e3cc41f4",
+  "hash": "ff77e3cc41f49d01411b5c81955a96c7a695d91324a16b05a8f8e64de8523943",
+  "at": "2026-12-21T17:15:12Z",
+  "by": "helper-sonnet-reader2",
+  "round": 2
+ }
 }
