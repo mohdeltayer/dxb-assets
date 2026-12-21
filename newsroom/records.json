@@ -1853,17 +1853,34 @@
   "forms": {
    "quick": {
     "slot": "2026-12-22T00:30:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": "2026-12-22T00:30:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "story scheduled for 2026-12-22T00:30:00+04:00",
-  "since": "2026-12-21T20:09:13Z",
+  "note": "quick live 2026-12-21T20:30:23Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-21T20:30:23Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2026-12-21T20:30:48Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-21T20:30:23Z",
+  "quick_at": "2026-12-21T20:30:23Z",
+  "since": "2026-12-21T20:30:23Z",
   "slot": "2026-12-22T00:30:00+04:00",
-  "state": "scheduled"
+  "state": "quick_out",
+  "story_at": "2026-12-21T20:30:48Z"
  },
  "2026-12-21-myst-rand-miller-retires-cyan-4gamer": {
   "commission": "quick",
@@ -2471,6 +2488,13 @@
   "since": "2026-12-21T21:10:57Z",
   "state": "building"
  },
+ "2026-12-22-batman-arkham-bruce-wayne-ue5-rumour-wccftech": {
+  "commission": "quick",
+  "note": "held: copy-edit label rule reads Kevin Conroy's death in the source as a death story and refuses the rumour label (was: building)",
+  "reason": "copy-edit label rule reads Kevin Conroy's death in the source as a death story and refuses the rumour label",
+  "since": "2026-12-21T21:20:00Z",
+  "state": "held"
+ },
  "2026-12-22-bleszinski-devs-use-ai-scarlet-letter-vgc": {
   "commission": "quick",
   "since": "2026-12-21T20:15:48Z",
@@ -2493,20 +2517,57 @@
   "slot": "2026-12-22T01:30:00+04:00",
   "state": "scheduled"
  },
+ "2026-12-22-crimson-desert-support-through-2027-gamerant": {
+  "commission": "quick",
+  "since": "2026-12-21T21:18:11Z",
+  "state": "building"
+ },
  "2026-12-22-god-save-birmingham-devolver-publisher-march-2027": {
   "commission": "quick",
-  "since": "2026-12-21T21:10:56Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-22T03:50:00+04:00",
+    "state": "scheduled"
+   },
+   "story": {
+    "slot": "2026-12-22T03:50:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "story scheduled for 2026-12-22T03:50:00+04:00",
+  "since": "2026-12-21T21:16:24Z",
+  "slot": "2026-12-22T03:50:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-22-id-software-perfect-dark-concept-exploration-ign": {
   "commission": "quick",
-  "since": "2026-12-21T20:11:45Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-22T02:30:00+04:00",
+    "state": "scheduled"
+   },
+   "story": {
+    "slot": "2026-12-22T02:30:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "story scheduled for 2026-12-22T02:30:00+04:00",
+  "since": "2026-12-21T21:16:23Z",
+  "slot": "2026-12-22T02:30:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-22-limited-run-cancels-castlevania-rondo-hellblade-2-siliconera": {
   "commission": "quick",
-  "since": "2026-12-21T21:10:55Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-22T02:10:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-22T02:10:00+04:00 (was: building)",
+  "since": "2026-12-21T21:16:23Z",
+  "slot": "2026-12-22T02:10:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-22-ming-joins-weibo-gaming-lpl-2027-insidergaming": {
   "commission": "quick",
@@ -2515,7 +2576,20 @@
  },
  "2026-12-22-nintendo-play-the-hits-eshop-sale-jan-3": {
   "commission": "quick",
-  "since": "2026-12-21T21:10:57Z",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-22T02:50:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-22T02:50:00+04:00 (was: building)",
+  "since": "2026-12-21T21:16:24Z",
+  "slot": "2026-12-22T02:50:00+04:00",
+  "state": "scheduled"
+ },
+ "2026-12-22-nitrate-games-indie-showcase-march-1-2027-ign": {
+  "commission": "quick",
+  "since": "2026-12-21T21:18:11Z",
   "state": "building"
  },
  "2026-12-22-palworld-buckley-horizontal-content-plans-gamesradar": {
@@ -2523,34 +2597,74 @@
   "forms": {
    "quick": {
     "slot": "2026-12-22T00:50:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": null,
     "state": "scheduled"
    }
   },
-  "note": "story scheduled for None",
-  "since": "2026-12-21T20:16:52Z",
+  "note": "quick live 2026-12-21T20:50:15Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-21T20:50:15Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-21T20:50:15Z",
+  "quick_at": "2026-12-21T20:50:15Z",
+  "since": "2026-12-21T20:50:15Z",
   "slot": "2026-12-22T00:50:00+04:00",
-  "state": "scheduled"
+  "state": "published"
+ },
+ "2026-12-22-path-of-exile-2-most-weekly-users-steam-us-tweaktown": {
+  "commission": "quick",
+  "since": "2026-12-21T21:18:12Z",
+  "state": "building"
+ },
+ "2026-12-22-persona-5-phantom-x-elizabeth-dec-24-siliconera": {
+  "commission": "quick",
+  "since": "2026-12-21T21:18:12Z",
+  "state": "building"
+ },
+ "2026-12-22-saturday-am-battle-manga-ps5-2027-gematsu": {
+  "commission": "quick",
+  "since": "2026-12-21T21:18:12Z",
+  "state": "building"
+ },
+ "2026-12-22-ubisoft-winter-sale-eso-holiday-sale": {
+  "commission": "quick",
+  "since": "2026-12-21T21:18:13Z",
+  "state": "building"
  },
  "2026-12-22-wow-forever-class-balance-pace-to-slow-gamerant": {
   "commission": "quick",
   "forms": {
    "quick": {
     "slot": "2026-12-22T01:10:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": null,
     "state": "scheduled"
    }
   },
-  "note": "story scheduled for None",
-  "since": "2026-12-21T20:19:45Z",
+  "note": "quick live 2026-12-21T21:10:06Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-21T21:10:06Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-21T21:10:06Z",
+  "quick_at": "2026-12-21T21:10:06Z",
+  "since": "2026-12-21T21:10:06Z",
   "slot": "2026-12-22T01:10:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-22-zelda-direct-reminder-one-hour": {
   "forms": {
