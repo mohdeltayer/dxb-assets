@@ -1,7 +1,7 @@
 {
  "job": "god-save-birmingham-devolver-publisher-march-2027",
- "at": "2026-12-21T22:35:32Z",
- "run": "50915695778",
+ "at": "2026-12-21T22:37:33Z",
+ "run": "50916061159",
  "verdict": "fail",
  "findings": [
   {
@@ -13,10 +13,10 @@
    "rule": "font_check",
    "text": "",
    "fix": "",
-   "detail": "cover hook: unreadable text, the hook does not fit two lines at 84 px and is never cut; write a shorter \"hook_short\" (opener_hook «لعبة God Save Birmingham قادمة»: opener: the hook «لعبة God Save Birmingham قادمة» does not fit 2 lines at 84 px | hook_short «لعبة God Save Birmingham قادمة»: opener: the hook «لعبة God Save Birmingham قادمة» does not fit 2 lines at 84 px)",
+   "detail": "cover hook: unreadable text, the hook does not fit two lines at 84 px and is never cut; write a shorter \"hook_short\" (opener_hook «لعبة God Save Birmingham»: opener line opens on 'God Save Bir', not an Arabic word | hook_short «لعبة God Save Birmingham»: opener line opens on 'God Save Bir', not an Arabic word)",
    "check": "text"
   }
  ],
  "quick_only": false,
- "reason": "text check: 1 problem; cover hook: unreadable text, the hook does not fit two lines at 84 px and is never cut; write a shorter \"hook_short\" (opener_hook «لعبة God Save Birmingham قادمة»: opener: the hook «لعبة God Save Birmingham قادمة» does not fit 2 lines at 84 px | hook_short «لعبة God Save Birmingham قادمة»: opener: the hook «لعبة God Save Birmingham قادمة» does not fit 2 lines at 84 px)"
+ "reason": "text check: 1 problem; cover hook: unreadable text, the hook does not fit two lines at 84 px and is never cut; write a shorter \"hook_short\" (opener_hook «لعبة God Save Birmingham»: opener line opens on 'God Save Bir', not an Arabic word | hook_short «لعبة God Save Birmingham»: opener line opens on 'God Save Bir', not an Arabic word)"
 }
