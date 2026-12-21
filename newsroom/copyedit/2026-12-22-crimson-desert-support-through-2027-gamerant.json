@@ -1,6 +1,6 @@
 {
  "story": "2026-12-22-crimson-desert-support-through-2027-gamerant",
- "state": "approved",
+ "state": "held",
  "rounds": [
   {
    "at": "2026-12-21T21:19:09Z",
@@ -53,14 +53,50 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-21T23:39:44Z",
+   "by": "helper-sonnet-ce-cd2",
+   "hash_read": "4c33ea5ed6647697fc95e726600c7336d462b6b25c0868b6fd443fdb4f12eebe",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "certainty",
+     "field": "headline",
+     "text": "سيستمر دعم\nلعبة Crimson Desert طوال 2027",
+     "why": "The source reports an intention ('the developer intends to continue supporting'). The headline states it as a certain future fact, with no attribution."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-21T23:40:12Z",
+   "by": "helper-sonnet-ce-cd3",
+   "hash_read": "9f89d9fc3624cfe34a6fb0f522d5660b16064651be010c6b44aabfb441e2433d",
+   "claims": 6,
+   "mechanical_fixed": [
+    {
+     "field": "opener_hook",
+     "from": "دعم مستمر\nفي Crimson Desert",
+     "to": "دعم مستمر\nللعبة Crimson Desert"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "grammar",
+     "field": "hook_short",
+     "text": "دعم مستمر\nفي Crimson Desert",
+     "why": "المصدر «دعم» يتعدى باللام لا بـ«في»؛ الصيغة الحالية تعني دعمًا داخل اللعبة لا دعمًا لها. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "دعم مستمر\nللعبة Crimson Desert"
+    }
+   ],
+   "result": "held"
   }
  ],
  "event": "interview",
- "approval": {
-  "id": "ce-0b3533764d7b",
-  "hash": "0b3533764d7ba94b2d181f81ce64ce81792acad133ea618e8fddeb0047b556fb",
-  "at": "2026-12-21T23:29:33Z",
-  "by": "helper-sonnet-ce-cd1",
-  "round": 3
+ "held": {
+  "at": "2026-12-21T23:40:12Z",
+  "reason": "grammar: دعم مستمر\nفي Crimson Desert (المصدر «دعم» يتعدى باللام لا بـ«في»؛ الصيغة الحالية تعني دعمًا داخل اللعبة لا دعمًا لها. (the fix could not be placed on the exact words: the writer fixes it))"
  }
 }
