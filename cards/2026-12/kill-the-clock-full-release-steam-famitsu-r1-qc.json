@@ -85,7 +85,7 @@
   },
   {
    "stage": "smear",
-   "detail": "ValueError: /home/runner/actions-runner/_work/dxb-assets/dxb-assets/cards/2026-12/kill-the-clock-full-release-steam-famitsu-r1-reel-v1.mp4: blocky smear at 13.20 to 13.47 s (peak 32.8); look at the frames, then re-fetch the source or pass block_ok=[[t0, t1, reason]]"
+   "detail": "ValueError: /home/runner/actions-runner/_work/dxb-assets/dxb-assets/cards/2026-12/kill-the-clock-full-release-steam-famitsu-r1-reel-v1.mp4: blocky smear at 13.20 to 13.47 s (peak 32.8), 23.70 to 24.13 s (peak 30.6); look at the frames, then re-fetch the source or pass block_ok=[[t0, t1, reason]]"
   }
  ],
  "ladder": [
@@ -174,20 +174,26 @@
    "why": "blocked (blood-splatter-and-bloodied-same-victim): moved to kill-the-clock-full-release-steam-famitsu-r1-fullrelease-en.mp4 at 12.75 s (past the blocked range)"
   },
   {
+   "kind": "picture",
+   "slot": 11,
+   "step": "a",
+   "why": "blocked (blood splatter behind the Chapter 3 and 4 card): moved to kill-the-clock-full-release-steam-famitsu-r1-fullrelease-en.mp4 at 4.66 s (evenly spaced)"
+  },
+  {
    "kind": "text",
    "slot": "line 3",
    "step": "a",
    "why": "4.4 s of 5.9 s: shot 11 lengthened by 1.61 s"
   }
  ],
- "job_to_pass_min": 11.7,
- "at": "2026-12-21T04:11:49Z",
+ "job_to_pass_min": 11.6,
+ "at": "2026-12-21T04:29:14Z",
  "findings": [],
  "notes": [
   "length 27.1 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
   "pace: nothing changes for 4.1 s at 23.0 (change every 4 s)",
-  "render_job: audio split: applied; music_pct 99.9; leak_pct 0.0; cache {'hit': 0, 'miss': 2}; separate_secs 7.2; secs 11.6",
-  "render_job: lifeless: {\"score\": 23.4, \"still_share\": 0.418, \"longest_still\": 1.1, \"cuts_per_10s\": 2.5, \"held_under_text\": 0.0, \"secs\": 28.0, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}",
+  "render_job: audio split: applied; music_pct 99.9; leak_pct 0.0; cache {'hit': 0, 'miss': 2}; separate_secs 6.3; secs 10.9",
+  "render_job: lifeless: {\"score\": 29.6, \"still_share\": 0.443, \"longest_still\": 1.8, \"cuts_per_10s\": 2.14, \"held_under_text\": 0.0, \"secs\": 28.0, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}",
   "estimate: headline: 23 characters on one line with a Latin name: about 22 fit; cut or rebreak (estimate; the server font check is final)"
  ],
  "autofixed": [
@@ -199,8 +205,8 @@
    "after": "لعبة Kill the Clock\nلغز جريمة في حلقة زمنية"
   }
  ],
- "job_sha": "4a4cf31a0a53d209e66af71bf0b37e851d4da31c",
- "dispatches": 4,
+ "job_sha": "7a930947dc19ed09b3f88257b899f86feec98822",
+ "dispatches": 5,
  "source_summary": {
   "min_height": 1080,
   "max_zoom": 0.56,
@@ -230,11 +236,10 @@
   "setup": 0.17,
   "fetch": 0.12,
   "shots": 3.05,
-  "checks": 1.68,
-  "render": 4.34,
-  "after": 1.03,
-  "upload": 0.12,
-  "job": 10.23
+  "checks": 1.66,
+  "render": 4.31,
+  "after": 1.0,
+  "job": 10.15
  },
  "job_after_autofix": {
   "kind_news": "news",
@@ -446,17 +451,16 @@
    ],
    [
     "kill-the-clock-full-release-steam-famitsu-r1-fullrelease-en.mp4",
-    50.6,
-    52.2,
-    "black frame"
-   ],
-   [
-    "kill-the-clock-full-release-steam-famitsu-r1-fullrelease-en.mp4",
-    52.4,
+    47.4,
     58,
-    "gun and blood-drip title"
+    "blood splatter card, black frame, gun and blood-drip title"
    ]
   ],
+  "renders_card": {
+   "card": "p2reel-20261221-kill-the-clock-renders",
+   "renders": 3,
+   "at": "2026-12-21T04:14:27Z"
+  },
   "text_fit": {
    "fitted": true,
    "result": "pass"
@@ -464,14 +468,14 @@
   "stations": {
    "text_fit": {
     "result": "pass",
-    "at": "2026-12-21T04:01:22Z",
+    "at": "2026-12-21T04:18:52Z",
     "what": "cover hook: no form fits two lines by the estimate; the cover's own font check decides"
    }
   },
   "stations_log": [
    {
     "result": "pass",
-    "at": "2026-12-21T04:01:22Z",
+    "at": "2026-12-21T04:18:52Z",
     "what": "cover hook: no form fits two lines by the estimate; the cover's own font check decides",
     "station": "text_fit"
    }
