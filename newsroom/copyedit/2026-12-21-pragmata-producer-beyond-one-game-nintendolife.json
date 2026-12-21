@@ -10,14 +10,29 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-21T14:24:50Z",
+   "by": "helper-sonnet-ce1",
+   "hash_read": "f04a642629800d1090e69220528ef325c04d27679b4912acc2dfa3ff575f9674",
+   "claims": 4,
+   "mechanical_fixed": [
+    {
+     "field": "story_support",
+     "from": "غيمز رادار",
+     "to": "جيمز رادار"
+    }
+   ],
+   "faults": [],
+   "result": "approved"
   }
  ],
  "approval": {
-  "id": "ce-44015d2fa914",
-  "hash": "44015d2fa91492b19a43a430288aea40b678878ab89fd272b7af8a24dba27789",
-  "at": "2026-12-21T03:12:48Z",
-  "by": "sonnet-helper-pragmata",
-  "round": 1
+  "id": "ce-f04a64262980",
+  "hash": "f04a642629800d1090e69220528ef325c04d27679b4912acc2dfa3ff575f9674",
+  "at": "2026-12-21T14:24:50Z",
+  "by": "helper-sonnet-ce1",
+  "round": 2
  },
  "event": "interview"
 }
