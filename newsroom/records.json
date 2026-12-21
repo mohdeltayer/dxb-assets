@@ -1,22 +1,4 @@
 {
- "--help": {
-  "forms": {
-   "reel": {
-    "state": "published"
-   }
-  },
-  "note": "reel live 2026-12-19T18:08:27Z",
-  "published": [
-   {
-    "kind": "reel",
-    "published_at": "2026-12-19T18:08:27Z"
-   }
-  ],
-  "published_at": "2026-12-19T18:08:27Z",
-  "reel_at": "2026-12-19T18:08:27Z",
-  "since": "2026-12-19T18:08:27Z",
-  "state": "published"
- },
  "2026-12-16-marathon-free-starter-edition-march-bungie": {
   "note": "held: Reel file v1 re-viewed 04:20Z by me (all Marathon, no gore, readable; minor: subtitle fragments end on commas); final viewing by fresh helper in progress, gate blocked by older held row (was: dropped)",
   "reason": "Reel file v1 re-viewed 04:20Z by me (all Marathon, no gore, readable; minor: subtitle fragments end on commas); final viewing by fresh helper in progress, gate blocked by older held row",
@@ -1147,6 +1129,11 @@
   "state": "published",
   "story_at": "2026-12-20T16:25:00Z"
  },
+ "2026-12-21-007-first-light-sequel-not-linked-pattinson-films-eurogamer": {
+  "commission": "quick",
+  "since": "2026-12-21T18:10:00Z",
+  "state": "building"
+ },
  "2026-12-21-bioshock-remake-one-million-wishlists-famitsu": {
   "commission": "reel",
   "forms": {
@@ -1298,13 +1285,33 @@
   "forms": {
    "quick": {
     "slot": "2026-12-21T21:30:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
+   },
+   "story": {
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-21T21:30:00+04:00 (was: building)",
-  "since": "2026-12-21T17:16:39Z",
+  "note": "quick live 2026-12-21T17:30:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-21T17:30:00Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2026-12-21T17:30:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-21T17:30:00Z",
+  "quick_at": "2026-12-21T17:30:00Z",
+  "since": "2026-12-21T17:30:00Z",
   "slot": "2026-12-21T21:30:00+04:00",
-  "state": "scheduled"
+  "state": "published",
+  "story_at": "2026-12-21T17:30:00Z"
  },
  "2026-12-21-epic-bans-ai-training-fortnite-terms-ign": {
   "commission": "quick",
@@ -2105,21 +2112,21 @@
   "published": [
    {
     "kind": "quick",
-    "published_at": "2026-12-21T16:35:21Z",
+    "published_at": "2026-12-21T16:35:00Z",
     "via": "buffer"
    },
    {
     "kind": "story",
-    "published_at": "2026-12-21T16:35:53Z",
+    "published_at": "2026-12-21T16:35:00Z",
     "via": "buffer"
    }
   ],
-  "published_at": "2026-12-21T16:35:21Z",
-  "quick_at": "2026-12-21T16:35:21Z",
+  "published_at": "2026-12-21T16:35:00Z",
+  "quick_at": "2026-12-21T16:35:00Z",
   "since": "2026-12-21T16:35:21Z",
   "slot": "2026-12-21T20:35:00+04:00",
   "state": "published",
-  "story_at": "2026-12-21T16:35:53Z"
+  "story_at": "2026-12-21T16:35:00Z"
  },
  "2026-12-21-steam-2026-releases-pass-30000-automaton": {
   "commission": "quick",
@@ -2160,13 +2167,33 @@
   "forms": {
    "quick": {
     "slot": "2026-12-21T21:40:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
+   },
+   "story": {
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-21T21:40:00+04:00 (was: building)",
-  "since": "2026-12-21T17:18:29Z",
+  "note": "quick live 2026-12-21T17:40:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-21T17:40:00Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2026-12-21T17:40:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-21T17:40:00Z",
+  "quick_at": "2026-12-21T17:40:00Z",
+  "since": "2026-12-21T17:40:00Z",
   "slot": "2026-12-21T21:40:00+04:00",
-  "state": "scheduled"
+  "state": "published",
+  "story_at": "2026-12-21T17:40:00Z"
  },
  "2026-12-21-uma-musume-service-resume-dec-23-inside-games": {
   "commission": "quick",
@@ -2318,6 +2345,24 @@
   "published_at": "2026-12-19T11:23:29Z",
   "reel_at": "2026-12-19T11:23:29Z",
   "since": "2026-12-19T11:23:29Z",
+  "state": "published"
+ },
+ "--help": {
+  "forms": {
+   "reel": {
+    "state": "published"
+   }
+  },
+  "note": "reel live 2026-12-19T18:08:27Z",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-19T18:08:27Z"
+   }
+  ],
+  "published_at": "2026-12-19T18:08:27Z",
+  "reel_at": "2026-12-19T18:08:27Z",
+  "since": "2026-12-19T18:08:27Z",
   "state": "published"
  }
 }
