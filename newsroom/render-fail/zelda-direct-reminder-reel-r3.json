@@ -1,22 +1,22 @@
 {
  "job": "zelda-direct-reminder-reel-r3",
- "at": "2026-12-21T19:31:05Z",
- "run": "50880902995",
+ "at": "2026-12-21T19:33:51Z",
+ "run": "50881487861",
  "verdict": "fail",
  "findings": [
   {
    "check": "render",
-   "detail": "text check: 1 problem"
+   "detail": "decode errors in zelda-film-title-teaser.mp4 (2, first: [null @ 0x572e9ed5c700] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 500 >= 500); downloading again"
   },
   {
-   "where": "cover hook",
-   "rule": "font_check",
-   "text": "",
-   "fix": "",
-   "detail": "cover hook: unreadable text, the hook does not fit two lines at 84 px and is never cut; write a shorter \"hook_short\" (opener_hook «تذكير Direct Zelda»: opener line opens on 'Direct Zelda', not an Arabic word | hook_short «غدًا Direct Zelda»: opener line opens on 'Direct Zelda', not an Arabic word)",
-   "check": "text"
+   "check": "render",
+   "detail": "raise ValueError(f\"{item['file']}: still damaged after a fresh download ({len(errs)} errors, first: {errs[0]}); \""
+  },
+  {
+   "check": "render",
+   "detail": "ValueError: zelda-film-title-teaser.mp4: still damaged after a fresh download (2 errors, first: [null @ 0x561ddbad2700] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 500 >= 500); use another copy or drop the shots from the damaged stretch"
   }
  ],
  "quick_only": false,
- "reason": "text check: 1 problem; cover hook: unreadable text, the hook does not fit two lines at 84 px and is never cut; write a shorter \"hook_short\" (opener_hook «تذكير Direct Zelda»: opener line opens on 'Direct Zelda', not an Arabic word | hook_short «غدًا Direct Zelda»: opener line opens on 'Direct Zelda', not an Arabic word)"
+ "reason": "decode errors in zelda-film-title-teaser.mp4 (2, first: [null @ 0x572e9ed5c700] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 500 >= 500); downloading again; raise ValueError(f\"{item['file']}: still damaged after a fresh download ({len(errs)} errors, first: {errs[0]}); \"; ValueError: zelda-film-title-teaser.mp4: still damaged after a fresh download (2 errors,"
 }
