@@ -97,22 +97,22 @@
  "lines": [
   [
    1,
-   2,
+   3,
    [
     [
      "بحسب نينتندو لايف، قالت كابكوم\nإن مبيعات سلسلة Monster Hunter Stories\nتجاوزت 5 ملايين نسخة.",
      {
-      "size": 54
+      "size": 44
      }
     ]
    ]
   ],
   [
-   3,
+   4,
    4,
    [
     [
-     "وباع الجزء الثاني منها\nنحو 2.7 مليون نسخة،\nبحسب بيانات كابكوم.",
+     "وباع الجزء الثاني منها\nنحو 2.7 مليون نسخة.",
      {
       "size": 54
      }
@@ -124,7 +124,7 @@
    9,
    [
     [
-     "وتخفض كابكوم الجزء الثالث\n45 بالمئة إلى 38.49 دولاراً\nفي أمريكا.",
+     "وتخفض كابكوم الجزء الثالث 45 بالمئة\nإلى 38.49 دولاراً في أمريكا.",
      {
       "size": 54
      }
@@ -144,7 +144,7 @@
   ]
  ],
  "spoken": "بحسب نينتندو لايف، قالت كابكوم إن مبيعات سلسلة Monster Hunter Stories تجاوزت 5 ملايين نسخة. وباع الجزء الثاني منها نحو 2.7 مليون نسخة، بحسب بيانات كابكوم. وتخفض كابكوم الجزء الثالث 45 بالمئة إلى 38.49 دولاراً في أمريكا.",
- "headline": "خصم 45 بالمئة\nعلى الجزء الثالث",
+ "headline": "لعبة Monster Hunter Stories\nخصم 45 بالمئة\nعلى الجزء الثالث",
  "label": "تقرير",
  "game": "Monster Hunter Stories",
  "game_short": "Monster Hunter Stories",
@@ -229,13 +229,13 @@
  "reel_threads": "تقرير: تجاوزت مبيعات سلسلة Monster Hunter Stories خمسة ملايين نسخة، بحسب كابكوم (Capcom).\n\nوتخفض الشركة الجزء الثالث 45% إلى 38.49 دولاراً في أمريكا.\n\nالمصدر: نينتندو لايف (Nintendo Life)\nhttps://www.nintendolife.com/news/2026/12/capcom-discounts-monster-hunter-stories-3-to-celebrate-spin-off-series-surpassing-five-million-sales",
  "text_fit": {
   "fitted": true,
-  "result": "fixed"
+  "result": "fallback"
  },
  "stations": {
   "text_fit": {
-   "result": "fixed",
-   "at": "2026-12-21T13:01:36Z",
-   "what": "lines 1-3: reading time: source «بيانات كابكوم» moved to the credit line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it; lines 1-3: source «بيانات كابكوم»: added to the credit; cover hoo"
+   "result": "fallback",
+   "at": "2026-12-21T13:06:20Z",
+   "what": "lines 1-3: re-broken at whole clauses; lines 1-3: fallback: the clause whole on 3 rows at 44 px; lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: source «بيانات كابكوم» moved to the credit line; lines 1-3:"
   }
  },
  "stations_log": [
@@ -249,6 +249,12 @@
    "result": "fixed",
    "at": "2026-12-21T13:01:36Z",
    "what": "lines 1-3: reading time: source «بيانات كابكوم» moved to the credit line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it; lines 1-3: source «بيانات كابكوم»: added to the credit; cover hoo",
+   "station": "text_fit"
+  },
+  {
+   "result": "fallback",
+   "at": "2026-12-21T13:06:20Z",
+   "what": "lines 1-3: re-broken at whole clauses; lines 1-3: fallback: the clause whole on 3 rows at 44 px; lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: source «بيانات كابكوم» moved to the credit line; lines 1-3:",
    "station": "text_fit"
   }
  ],
