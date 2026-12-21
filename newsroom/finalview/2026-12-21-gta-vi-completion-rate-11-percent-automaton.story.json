@@ -38,6 +38,37 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-21T02:14:01Z",
+   "by": "helper-sonnet",
+   "file": "cards/story/2026-12/2026-12-21-gta-vi-completion-rate-11-percent-automaton.jpg",
+   "sha": "4e09c7c45f971cd75367c19634c6e8217bdf3321a54dd145efdf41c4c7b431f0",
+   "cap_hash": "a6f70324c2155d8963d79c9b4a51049e08b9ecf676c5012e80f2a3e7ac963976",
+   "believes": [
+    "About 11% of PS5 and Xbox players have finished GTA VI, going by trophy and achievement unlock rates, as reported by Automaton.",
+    "This is a report built on trophy and achievement statistics, not an official announcement from Rockstar."
+   ],
+   "faults": [
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "cover",
+     "text": "نحو 11% من لاعبي PS5 وXbox أنهوا GTA VI",
+     "why": "The 11% is the unlock rate of the completion trophy and achievement (11.0%, 11.47%, 11.4%). It is not a count of all players. The subtitle says 'بحسب نسب الكؤوس والإنجازات', which covers this, and the source calls it the main-story completion rate. The headline does not say 'about a month after release', but that is not misleading.",
+     "owner": "copy_edit"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "caption",
+     "severity": "minor",
+     "where": "cover",
+     "text": "Headline wraps as 'PS5 / وXbox' and the layout leaves a large empty area under the source line",
+     "why": "The text is fully readable and uncut. This is a layout point only."
+    }
+   ],
+   "result": "sent_back"
   }
  ]
 }
