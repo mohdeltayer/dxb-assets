@@ -1091,13 +1091,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-21T07:30:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-21T07:30:00+04:00",
-  "since": "2026-12-21T03:15:43Z",
+  "note": "quick live 2026-12-21T03:30:15Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-21T03:30:15Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-21T03:30:15Z",
+  "quick_at": "2026-12-21T03:30:15Z",
+  "since": "2026-12-21T03:30:15Z",
   "slot": "2026-12-21T07:30:00+04:00",
-  "state": "scheduled"
+  "state": "quick_out"
  },
  "2026-12-21-gta-vi-completion-rate-11-percent-automaton": {
   "commission": "quick",
@@ -1172,22 +1182,51 @@
   "forms": {
    "quick": {
     "slot": "2026-12-21T08:10:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": null,
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "story scheduled for None",
-  "since": "2026-12-21T03:15:44Z",
+  "note": "quick live 2026-12-21T04:10:01Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-21T04:10:01Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2026-12-21T04:10:09Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-21T04:10:01Z",
+  "quick_at": "2026-12-21T04:10:01Z",
+  "since": "2026-12-21T04:10:01Z",
   "slot": "2026-12-21T08:10:00+04:00",
-  "state": "scheduled"
+  "state": "published",
+  "story_at": "2026-12-21T04:10:09Z"
  },
  "2026-12-21-ps-store-japan-big-winter-sale-famitsu": {
   "commission": "quick",
-  "since": "2026-12-21T04:09:12Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-21T09:10:00+04:00",
+    "state": "scheduled"
+   },
+   "story": {
+    "slot": "2026-12-21T09:10:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "story scheduled for 2026-12-21T09:10:00+04:00",
+  "since": "2026-12-21T04:13:15Z",
+  "slot": "2026-12-21T09:10:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-21-ps1-classics-steam-no-credits-pcgamer": {
   "forms": {
@@ -1275,17 +1314,34 @@
   "forms": {
    "quick": {
     "slot": "2026-12-21T07:50:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": null,
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "story scheduled for None",
-  "since": "2026-12-21T03:15:44Z",
+  "note": "quick live 2026-12-21T03:50:03Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-21T03:50:03Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2026-12-21T03:50:09Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-21T03:50:03Z",
+  "quick_at": "2026-12-21T03:50:03Z",
+  "since": "2026-12-21T03:50:03Z",
   "slot": "2026-12-21T07:50:00+04:00",
-  "state": "scheduled"
+  "state": "quick_out",
+  "story_at": "2026-12-21T03:50:09Z"
  },
  "vampire-party": {
   "forms": {
