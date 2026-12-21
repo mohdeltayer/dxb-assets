@@ -1,26 +1,30 @@
 {
  "job": "hoshin-engi-resurrection-second-trailer-jump-festa-r2",
- "at": "2026-12-20T23:30:20Z",
- "run": "50693875203",
+ "at": "2026-12-21T03:19:04Z",
+ "run": "50720182165",
  "verdict": "fail",
  "findings": [
   {
    "check": "render",
-   "detail": "autoshots: shot 0: no free clean stretch of 2.0 s or more (2 clean stretches read in hoshin-engi-resurrection-second-trailer-jump-festa-2ndtrailer-en.mp4, none free in any footage; add footage)"
+   "detail": "response = self.parent.error("
   },
   {
    "check": "render",
-   "detail": "autoshots: 0 shot time(s) picked on the server"
+   "detail": "File \"/home/runner/.local/share/uv/python/cpython-3.11.17-linux-x86_64-gnu/lib/python3.11/urllib/request.py\", line 563, in error"
   },
   {
    "check": "render",
-   "detail": "raise ValueError(f'headline fits neither {HEAD_LINES} nor {HEAD_LINES + 1} lines at {HEAD_FLOOR} px; '"
+   "detail": "File \"/home/runner/.local/share/uv/python/cpython-3.11.17-linux-x86_64-gnu/lib/python3.11/urllib/request.py\", line 643, in http_error_default"
   },
   {
    "check": "render",
-   "detail": "ValueError: headline fits neither 2 nor 3 lines at 60 px; cut it to a few words: عرض ثانٍ للعبة HOSHiN ENGi Re:surrection"
+   "detail": "raise HTTPError(req.full_url, code, msg, hdrs, fp)"
+  },
+  {
+   "check": "render",
+   "detail": "urllib.error.HTTPError: HTTP Error 404: Not Found"
   }
  ],
  "quick_only": false,
- "reason": "autoshots: shot 0: no free clean stretch of 2.0 s or more (2 clean stretches read in hoshin-engi-resurrection-second-trailer-jump-festa-2ndtrailer-en.mp4, none free in any footage; add footage); autoshots: 0 shot time(s) picked on the server; raise ValueError(f'headline fits neither {HEAD_LINES} nor {HEAD_LINES + 1} lines at {HEAD_FLOOR} px; '; ValueError: headline fits neither 2 nor 3 lines at 60"
+ "reason": "response = self.parent.error(; File \"/home/runner/.local/share/uv/python/cpython-3.11.17-linux-x86_64-gnu/lib/python3.11/urllib/request.py\", line 563, in error; File \"/home/runner/.local/share/uv/python/cpython-3.11.17-linux-x86_64-gnu/lib/python3.11/urllib/request.py\", line 643, in http_error_default; raise HTTPError(req.full_url, code, msg, hdrs, fp); urllib.error.HTTPError: HTTP Error 404: Not "
 }
