@@ -1,0 +1,433 @@
+{
+ "name": "midnight-suns-squadrons-denuvo-removed-gamingonlinux",
+ "out": "cards/2026-12/midnight-suns-squadrons-denuvo-removed-gamingonlinux-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "game footage",
+   "detail": "no official footage found for Denuvo, Proton: those blocks keep the story's footage"
+  },
+  {
+   "stage": "headline",
+   "detail": "headline cut to two lines at the fixed 76 px: «لعبة Midnight Suns\nتبديل Proton أسهل\nبعد إزالة Denuvo» -> «لعبة Midnight Suns تبديل Proton أسهل»"
+  },
+  {
+   "stage": "pace",
+   "detail": "pace: nothing changes for 4.6 s at 4.3 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
+  },
+  {
+   "stage": "headline",
+   "detail": "headline cut to two lines at the fixed 76 px: «لعبة Midnight Suns\nتبديل Proton أسهل\nبعد إزالة Denuvo» -> «لعبة Midnight Suns تبديل Proton أسهل»"
+  },
+  {
+   "stage": "credit",
+   "detail": "credit ladder step 6 (two lines): «المصدر: GamingOnLinux، ولقطات من Steam و Star Wars: Squadrons» -> «المصدر: GamingOnLinux / اللقطات: Steam و Star Wars: Squadrons» at 40 px"
+  },
+  {
+   "stage": "credit",
+   "detail": "credit row opened on 'GamingOnLinu': «المصدر:» put in front"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 0,
+   "step": "frames",
+   "why": "moved to midnight-suns-squadrons-denuvo-removed-gamingonlinux-launch-en-esrb.mp4 at 69.66 s (no clear subject (69% empty); soft or blurred (2.5))"
+  },
+  {
+   "kind": "picture",
+   "slot": 1,
+   "step": "frames",
+   "why": "moved to star-wars-squadrons-accolades-trailer.mp4 at 13.11 s (no clear subject (74% empty); no clear subject (76% empty); source text: DREAM FOR STAR WARS; source text: DREAM GAME FOR STAR; source text: EMPIREL EMPIREL; too dark)"
+  },
+  {
+   "kind": "picture",
+   "slot": 2,
+   "step": "frames",
+   "why": "moved to midnight-suns-squadrons-denuvo-removed-gamingonlinux-launch-en-esrb.mp4 at 98.86 s (soft or blurred (2.0))"
+  },
+  {
+   "kind": "picture",
+   "slot": 3,
+   "step": "a",
+   "why": "blocked (end slate): moved to midnight-suns-squadrons-denuvo-removed-gamingonlinux-launch-en-esrb.mp4 at 103.55 s (evenly spaced)"
+  }
+ ],
+ "job_to_pass_min": 8.7,
+ "at": "2026-12-21T14:55:05Z",
+ "findings": [],
+ "notes": [
+  "first frame: shot 0 midnight-suns-squadrons-denuvo-removed-gamingonlinux-launch-en-esrb.mp4 starts at 0.0 s, the video at 1.35 s; its first 1.35 s are lost",
+  "first frame: shot 1 midnight-suns-squadrons-denuvo-removed-gamingonlinux-launch-en-esrb.mp4 starts at 0.0 s, the video at 1.35 s; its first 1.35 s are lost",
+  "first frame: shot 2 midnight-suns-squadrons-denuvo-removed-gamingonlinux-launch-en-esrb.mp4 starts at 0.0 s, the video at 1.35 s; its first 1.35 s are lost",
+  "first frame: shot 3 midnight-suns-squadrons-denuvo-removed-gamingonlinux-launch-en-esrb.mp4 starts at 0.0 s, the video at 1.35 s; its first 1.35 s are lost",
+  "length 13.8 s before the end card (target 12 to 20 s)",
+  "pace: nothing changes for 4.6 s at 4.3 (change every 4 s)",
+  "render_job: audio split: applied; music_pct 44.5; leak_pct 0.5; cache {'hit': 0, 'miss': 4}; separate_secs 7.8; secs 11.4",
+  "render_job: lifeless: {\"score\": 7.7, \"still_share\": 0.088, \"longest_still\": 0.9, \"cuts_per_10s\": 8.78, \"held_under_text\": 0.0, \"secs\": 14.8, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}",
+  "estimate: headline: 3 lines: the live path sets three lines at 60 px (estimate)"
+ ],
+ "autofixed": [
+  {
+   "where": "shot 0",
+   "rule": "variety",
+   "what": "hook moved 15.31 -> 76.85 s: cover at 15.3 s is 5 bits from pragmata-producer-beyond-one-game-nintendolife's cover (under 12)"
+  },
+  {
+   "where": "shot 0",
+   "rule": "auto_shots",
+   "what": "midnight-suns-squadrons-denuvo-removed-gamingonlinux-launch-en-esrb.mp4 at 76.85 s for 3.8 s, focus 0.729"
+  },
+  {
+   "where": "shot 1",
+   "rule": "auto_shots",
+   "what": "midnight-suns-squadrons-denuvo-removed-gamingonlinux-launch-en-esrb.mp4 at 80.65 s for 2.2 s, focus 0.729"
+  },
+  {
+   "where": "shot 2",
+   "rule": "auto_shots",
+   "what": "midnight-suns-squadrons-denuvo-removed-gamingonlinux-launch-en-esrb.mp4 at 108.81 s for 2.2 s, focus 0.541"
+  },
+  {
+   "where": "shot 3",
+   "rule": "auto_shots",
+   "what": "midnight-suns-squadrons-denuvo-removed-gamingonlinux-launch-en-esrb.mp4 at 114.31 s for 2.2 s, focus 0.539"
+  },
+  {
+   "where": "shot 1",
+   "rule": "subject_cut",
+   "what": "focus [[0.0, 0.729]] to 0.97: the subject stays inside the window",
+   "before": [
+    "midnight-suns-squadrons-denuvo-removed-gamingonlinux-launch-en-esrb.mp4",
+    80.65,
+    2.2,
+    [
+     [
+      0.0,
+      0.729
+     ]
+    ]
+   ],
+   "after": [
+    "midnight-suns-squadrons-denuvo-removed-gamingonlinux-launch-en-esrb.mp4",
+    80.65,
+    2.2,
+    0.97
+   ]
+  }
+ ],
+ "job_sha": "810269431d4a2dda72cf014ae05688b94c73da54",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 0.56,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": 1.78,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/midnight-suns-squadrons-denuvo-removed-gamingonlinux-look-1.jpg",
+  "cards/2026-12/midnight-suns-squadrons-denuvo-removed-gamingonlinux-look-2.jpg",
+  "cards/2026-12/midnight-suns-squadrons-denuvo-removed-gamingonlinux-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "trailer",
+ "shot_read": {
+  "secs": 35.6,
+  "files": {
+   "midnight-suns-squadrons-denuvo-removed-gamingonlinux-launch-en-esrb.mp4": {
+    "secs": 34.8,
+    "cached": false,
+    "stages": {
+     "decode": 15.5,
+     "autofocus": 33.9,
+     "ocr": 33.9,
+     "smear": 34.5,
+     "scenes": 34.8
+    },
+    "incomplete": null
+   }
+  }
+ },
+ "stations": {
+  "assets": {
+   "result": "pass",
+   "what": ""
+  }
+ },
+ "job_path": "jobs/done/midnight-suns-squadrons-denuvo-removed-gamingonlinux.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.18,
+  "fetch": 0.73,
+  "shots": 0.81,
+  "checks": 1.85,
+  "render": 3.08,
+  "after": 0.47,
+  "job": 6.93
+ },
+ "job_after_autofix": {
+  "name": "midnight-suns-squadrons-denuvo-removed-gamingonlinux",
+  "story": "2026-12-21-midnight-suns-squadrons-denuvo-removed-gamingonlinux",
+  "footage_source": "steam:368260",
+  "kind_news": "reveal",
+  "story_class": "trailer",
+  "story_class_why": "kind none: no figure or person leads the story, so a plain announcement",
+  "skin_why": "genre rpg",
+  "built_by": "server-slip",
+  "render_lane": "server",
+  "out": "cards/2026-12/midnight-suns-squadrons-denuvo-removed-gamingonlinux-reel-v1.mp4",
+  "split_fallback": "ladder",
+  "footage": [
+   {
+    "file": "midnight-suns-squadrons-denuvo-removed-gamingonlinux-launch-en-esrb.mp4",
+    "steam": 368260,
+    "trailer": "Launch - EN - ESRB",
+    "start": 0,
+    "seconds": 120,
+    "trailer_id": "368260"
+   },
+   {
+    "file": "midnight-suns-squadrons-denuvo-removed-gamingonlinux-card-gameplay-en-esrb.mp4",
+    "steam": 368260,
+    "trailer": "Card Gameplay - EN - ESRB",
+    "start": 0,
+    "seconds": 120,
+    "trailer_id": "368260"
+   },
+   {
+    "file": "midnight-suns-squadrons-denuvo-removed-gamingonlinux-accolades-en-esrb.mp4",
+    "steam": 368260,
+    "trailer": "Accolades - EN - ESRB",
+    "start": 0,
+    "seconds": 120,
+    "trailer_id": "368260"
+   },
+   {
+    "file": "star-wars-squadrons-accolades-trailer.mp4",
+    "steam": 1222730,
+    "trailer": "Accolades Trailer",
+    "start": 0,
+    "seconds": 90,
+    "trailer_id": "1222730",
+    "game": "Star Wars: Squadrons"
+   }
+  ],
+  "shots": [
+   [
+    "midnight-suns-squadrons-denuvo-removed-gamingonlinux-launch-en-esrb.mp4",
+    76.85,
+    3.8,
+    [
+     [
+      0.0,
+      0.729
+     ]
+    ]
+   ],
+   [
+    "midnight-suns-squadrons-denuvo-removed-gamingonlinux-launch-en-esrb.mp4",
+    80.65,
+    2.2,
+    0.97
+   ],
+   [
+    "midnight-suns-squadrons-denuvo-removed-gamingonlinux-launch-en-esrb.mp4",
+    108.81,
+    2.2,
+    [
+     [
+      0.0,
+      0.541
+     ]
+    ]
+   ],
+   [
+    "midnight-suns-squadrons-denuvo-removed-gamingonlinux-launch-en-esrb.mp4",
+    114.31,
+    2.2,
+    [
+     [
+      0.0,
+      0.539
+     ]
+    ]
+   ]
+  ],
+  "lines": [
+   [
+    1,
+    3,
+    [
+     [
+      "ويقول الموقع إن ذلك يسهّل\nتبديل إصدارات Proton على لينكس",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    3,
+    "المصدر: GamingOnLinux، ولقطات من Steam و Star Wars: Squadrons",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ],
+  "spoken": "بحسب موقع GamingOnLinux، أُزيلت حماية Denuvo من لعبتي Marvel's Midnight Suns و Star Wars: Squadrons. ويقول الموقع إن ذلك يسهّل تبديل إصدارات Proton على لينكس.",
+  "headline": "لعبة Midnight Suns\nتبديل Proton أسهل\nبعد إزالة Denuvo",
+  "label": "تقرير",
+  "game": "Marvel's Midnight Suns",
+  "game_short": "Midnight Suns",
+  "game_key": "marvel s midnight suns",
+  "genre": [
+   "rpg",
+   "strategy"
+  ],
+  "texts": {
+   "instagram": "تقرير: أُزيلت حماية Denuvo من لعبتي Marvel's Midnight Suns وStar Wars: Squadrons، بحسب موقع GamingOnLinux. ويقول الموقع إن ذلك يسهّل تبديل إصدارات Proton على لينكس.\n\nاللقطات من الإعلان الرسمي للعبة Midnight Suns.\n\nالمصدر: GamingOnLinux.\n\n#ألعاب #أخبار_الألعاب #MidnightSuns #Denuvo",
+   "x": "تقرير: ذكر موقع GamingOnLinux أن حماية Denuvo أُزيلت من لعبتي Marvel's Midnight Suns وStar Wars: Squadrons. ويشير الموقع إلى أن ذلك يسهّل تبديل إصدارات Proton على لينكس.",
+   "threads": "تقرير: ذكر موقع GamingOnLinux أن حماية Denuvo أُزيلت من لعبتي Marvel's Midnight Suns وStar Wars: Squadrons.\n\nويقول الموقع إن ذلك يسهّل تبديل إصدارات Proton على أنظمة لينكس.\n\nالمصدر: GamingOnLinux\nلعبة https://www.gamingonlinux.com/2026/12/marvels-midnight-suns-and-star-wars-squadrons-had-denuvo-removed/"
+  },
+  "source": "GamingOnLinux، ولقطات من Steam",
+  "date": "21 Dec 2026",
+  "theme": "stylized",
+  "style": "lines",
+  "template": "trailer",
+  "skin": "house",
+  "cut": false,
+  "track": [
+   "midnight-suns-squadrons-denuvo-removed-gamingonlinux-launch-en-esrb.mp4",
+   76.85
+  ],
+  "track_from_first_shot": true,
+  "angle": {
+   "why_now": "GamingOnLinux reported on 21 Dec 2026 that Denuvo was removed from Marvel's Midnight Suns and Star Wars: Squadrons.",
+   "what_it_means_here": "A DRM removal report; the footage is Midnight Suns' official Steam trailer, no Squadrons footage."
+  },
+  "decision_log": {
+   "source": "server slip build (adv-20261117-server-news-line-editor-model Phase 1)",
+   "template": "trailer: kind none: no figure or person leads the story, so a plain announcement",
+   "skin": "fantasy: genre rpg",
+   "footage": "midnight-suns-squadrons-denuvo-removed-gamingonlinux-launch-en-esrb.mp4 from the resolver (steam:368260)",
+   "shots": "server-picked clean stretches in source order (autoshots)",
+   "music": "the trailer's own sound from the first shot (sound ladder: split, music only, franchise theme, our bed)"
+  },
+  "reel_check": {
+   "source read and first report noted": "yes: GamingOnLinux (https://www.gamingonlinux.com/2026/12/marvels-midnight-suns-and-star-wars-squadrons-had-denuvo-removed/); first report: GamingOnLinux, 21 Dec 2026 08:57 UTC.",
+   "not already posted (ledger find)": "yes: ledger.py find recorded in the story file at build",
+   "angle before lines": "yes: angle in the slip",
+   "one spoken paragraph, lines cut from it in order": "yes: slip.beats() keeps every word in order; the text check confirms it",
+   "names match names-ar": "yes: slip.name_flags() run; flags listed on the result for the editor",
+   "release verbs and house rules": "yes: slip.problems() (Arabic first, no em dash, Western digits, hashtags only on Instagram)",
+   "footage first, official": "yes: steam 368260 from the resolver, decode clean",
+   "credit on every clip": "yes: one credit over every shot",
+   "sound": "yes: trailer sound from the first shot, split per shot on the server",
+   "picture matches the lines": "n/a: shots are picked by the server; the editor reviews the look frames at the ticket"
+  },
+  "hook_short": "أُزيلت حماية Denuvo\nمن Midnight Suns",
+  "game_aliases": [
+   "Marvel's Midnight Suns",
+   "Midnight Suns"
+  ],
+  "text_fit": {
+   "fitted": true,
+   "result": "pass"
+  },
+  "stations": {
+   "text_fit": {
+    "result": "pass",
+    "at": "2026-12-21T14:47:54Z"
+   },
+   "sound": {
+    "result": "pass",
+    "at": "2026-12-21T14:47:59Z"
+   },
+   "assets": {
+    "result": "pass",
+    "at": "2026-12-21T14:48:01Z"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "pass",
+    "at": "2026-12-21T14:45:12Z",
+    "station": "text_fit"
+   },
+   {
+    "result": "pass",
+    "at": "2026-12-21T14:47:54Z",
+    "station": "text_fit"
+   },
+   {
+    "result": "pass",
+    "at": "2026-12-21T14:47:59Z",
+    "station": "sound"
+   },
+   {
+    "result": "pass",
+    "at": "2026-12-21T14:48:01Z",
+    "station": "assets"
+   }
+  ],
+  "subject_person": null,
+  "opener": {
+   "auto": true
+  },
+  "layout": "showcase",
+  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+  "showcase_bg": "blur",
+  "showcase_rows": 3,
+  "showcase_fit": "full",
+  "story_blocks": true,
+  "head_size": 76,
+  "jingle": "neon_c",
+  "sound": "neon_c",
+  "sound_station": [
+   {
+    "result": "pass",
+    "what": ""
+   }
+  ],
+  "max_zoom": 2.0,
+  "freshness": {
+   "assets": [
+    {
+     "file": "midnight-suns-squadrons-denuvo-removed-gamingonlinux-launch-en-esrb.mp4",
+     "kind": "video",
+     "date": "2025-06-21",
+     "how": "steam upload stamp"
+    },
+    {
+     "file": "midnight-suns-squadrons-denuvo-removed-gamingonlinux-card-gameplay-en-esrb.mp4",
+     "kind": "video",
+     "date": "2025-06-21",
+     "how": "steam upload stamp"
+    },
+    {
+     "file": "midnight-suns-squadrons-denuvo-removed-gamingonlinux-accolades-en-esrb.mp4",
+     "kind": "video",
+     "date": "2025-06-21",
+     "how": "steam upload stamp"
+    },
+    {
+     "file": "star-wars-squadrons-accolades-trailer.mp4",
+     "kind": "video",
+     "date": "2025-06-23",
+     "how": "steam upload stamp"
+    }
+   ],
+   "latest_release": "2022-12-01",
+   "actions": [],
+   "secs": 0.6
+  }
+ }
+}
