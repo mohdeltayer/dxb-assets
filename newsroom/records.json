@@ -1196,17 +1196,34 @@
   "forms": {
    "quick": {
     "slot": "2026-12-21T19:25:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": null,
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "story scheduled for None",
-  "since": "2026-12-21T15:15:46Z",
+  "note": "quick live 2026-12-21T15:25:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-21T15:25:00Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2026-12-21T15:25:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-21T15:25:00Z",
+  "quick_at": "2026-12-21T15:25:00Z",
+  "since": "2026-12-21T15:25:00Z",
   "slot": "2026-12-21T19:25:00+04:00",
-  "state": "scheduled"
+  "state": "published",
+  "story_at": "2026-12-21T15:25:00Z"
  },
  "2026-12-21-cygames-no-ai-creative-works-automaton": {
   "commission": "quick",
@@ -1281,18 +1298,35 @@
   "forms": {
    "quick": {
     "slot": "2026-12-21T18:40:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": null,
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "story scheduled for None",
+  "note": "quick live 2026-12-21T14:40:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-21T14:40:00Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2026-12-21T14:40:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-21T14:40:00Z",
+  "quick_at": "2026-12-21T14:40:00Z",
   "reason": "carried once: cover showed Rocket League under a Fortnite headline; needs a Fortnite official image",
-  "since": "2026-12-21T14:12:53Z",
+  "since": "2026-12-21T14:40:00Z",
   "slot": "2026-12-21T18:40:00+04:00",
-  "state": "scheduled"
+  "state": "published",
+  "story_at": "2026-12-21T14:40:00Z"
  },
  "2026-12-21-epic-vogel-ai-gta-scale-3-4-months-gamespark": {
   "commission": "quick",
@@ -1988,23 +2022,52 @@
   "forms": {
    "quick": {
     "slot": "2026-12-21T18:20:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": null,
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "story scheduled for None",
+  "note": "quick live 2026-12-21T14:20:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-21T14:20:00Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2026-12-21T14:20:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-21T14:20:00Z",
+  "quick_at": "2026-12-21T14:20:00Z",
   "reason": "risky card sent 13:13Z; sends at 13:43Z or on Post; gates approved",
-  "since": "2026-12-21T14:09:37Z",
+  "since": "2026-12-21T14:20:00Z",
   "slot": "2026-12-21T18:20:00+04:00",
-  "state": "scheduled"
+  "state": "published",
+  "story_at": "2026-12-21T14:20:00Z"
  },
  "2026-12-21-stalker-2-ps5-mods-20gb-playstation-blog": {
   "commission": "quick",
-  "since": "2026-12-21T16:14:21Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-21T20:35:00+04:00",
+    "state": "scheduled"
+   },
+   "story": {
+    "slot": "2026-12-21T20:35:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "story scheduled for 2026-12-21T20:35:00+04:00",
+  "since": "2026-12-21T16:16:56Z",
+  "slot": "2026-12-21T20:35:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-21-steam-2026-releases-pass-30000-automaton": {
   "commission": "quick",
