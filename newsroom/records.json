@@ -743,13 +743,22 @@
   "forms": {
    "reel": {
     "slot": "2026-12-21T14:30:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-21T14:30:00Z (was: building)",
-  "since": "2026-12-21T14:02:38Z",
+  "note": "reel live 2026-12-21T14:30:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-21T14:46:43Z"
+   }
+  ],
+  "published_at": "2026-12-21T14:46:43Z",
+  "reel_at": "2026-12-21T14:46:43Z",
+  "since": "2026-12-21T14:30:00Z",
   "slot": "2026-12-21T14:30:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-20-kill-the-clock-full-release-steam-famitsu": {
   "commission": "reel",
@@ -1148,7 +1157,8 @@
    },
    "reel": {
     "slot": "2026-12-21T13:30:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": null,
@@ -1167,10 +1177,15 @@
     "kind": "story",
     "published_at": "2026-12-21T07:45:12Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-21T14:46:43Z"
    }
   ],
   "published_at": "2026-12-21T07:45:12Z",
   "quick_at": "2026-12-21T07:45:12Z",
+  "reel_at": "2026-12-21T14:46:43Z",
   "since": "2026-12-21T07:45:12Z",
   "slot": "2026-12-21T11:45:00+04:00",
   "state": "published",
@@ -1546,6 +1561,10 @@
     "state": "published",
     "via": "buffer"
    },
+   "reel": {
+    "slot": "2026-12-21T15:30:00Z",
+    "state": "scheduled"
+   },
    "story": {
     "slot": "2026-12-21T14:30:00+04:00",
     "state": "published",
@@ -1582,7 +1601,8 @@
    },
    "reel": {
     "slot": "2026-12-21T14:00:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": null,
@@ -1601,10 +1621,15 @@
     "kind": "story",
     "published_at": "2026-12-21T07:30:38Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-21T14:46:43Z"
    }
   ],
   "published_at": "2026-12-21T07:30:38Z",
   "quick_at": "2026-12-21T07:30:38Z",
+  "reel_at": "2026-12-21T14:46:43Z",
   "since": "2026-12-21T07:30:38Z",
   "slot": "2026-12-21T11:30:00+04:00",
   "state": "published",

@@ -1,0 +1,106 @@
+{
+ "story": "2026-12-21-midnight-suns-squadrons-denuvo-removed-gamingonlinux",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-21T14:58:31Z",
+   "by": "helper-sonnet-fv2",
+   "file": "cards/2026-12/midnight-suns-squadrons-denuvo-removed-gamingonlinux-reel-v1.mp4",
+   "sha": "8a53fc3427449807d04de411b454bf609ef28b36cadeb14f682ece1c1934a9e8",
+   "cap_hash": "2b94516141fd96dd4feba5eeab5e488cefb26be2a3724bff0e0028fc22c488c4",
+   "believes": [
+    "Denuvo DRM was removed from Marvel's Midnight Suns (and also Star Wars: Squadrons), according to GamingOnLinux",
+    "The site says this makes switching Proton versions on Linux easier",
+    "It is a report (not an official announcement), sourced to GamingOnLinux"
+   ],
+   "faults": [
+    {
+     "kind": "wrong_game",
+     "severity": "blocking",
+     "where": "frame 5.5s",
+     "text": "Star Wars: Squadrons footage (asteroid field, TIE fighter) under the persistent headline 'لعبة Midnight Suns تبديل Proton أسهل'",
+     "why": "Hard stop: footage of a different game than Midnight Suns sits under a headline naming only Midnight Suns. The sentence below names both games and the footer credits Squadrons footage, which softens it, but a viewer still sees a starfighter scene labelled as Midnight Suns.",
+     "owner": "assets"
+    },
+    {
+     "kind": "wrong_game",
+     "severity": "blocking",
+     "where": "frame 8.0s",
+     "text": "Star Wars: Squadrons starship close-up under the same 'لعبة Midnight Suns' headline",
+     "why": "Same as the 5.5s frame: two of the six frames show Squadrons, not Midnight Suns.",
+     "owner": "assets"
+    },
+    {
+     "kind": "caption",
+     "severity": "blocking",
+     "where": "instagram",
+     "text": "اللقطات من الإعلان الرسمي للعبة Midnight Suns",
+     "why": "The Reel's own footer credits 'Steam و Star Wars: Squadrons', and about 5s of the footage is Squadrons, so the caption's footage claim contradicts the video.",
+     "owner": "copy_edit"
+    },
+    {
+     "kind": "caption",
+     "severity": "blocking",
+     "where": "x",
+     "text": "في هذا الفيديو لقطات من Marvel's Midnight Suns",
+     "why": "The video also contains Star Wars: Squadrons footage, so this says something different from the Reel.",
+     "owner": "copy_edit"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "cover",
+     "severity": "minor",
+     "where": "cover",
+     "text": "First frame: Midnight Suns characters in a blue energy fight. The white-haired character is cut off at the left edge. The right character is helmeted with a partly hidden face.",
+     "why": "Right game, no graphic content, but no single character has face and head fully in frame and clearly visible."
+    },
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "cover",
+     "text": "Hook: 'أُزيلت حماية Denuvo من Midnight Suns'",
+     "why": "Accurate but names only one of the two games, and the 'بحسب GamingOnLinux' attribution only arrives in the next frame. The hook is complete as a sentence, and the full claim is finished by 5.5s."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-21T14:59:52Z",
+   "by": "helper-sonnet-fv3",
+   "file": "cards/2026-12/midnight-suns-squadrons-denuvo-removed-gamingonlinux-reel-v1.mp4",
+   "sha": "8a53fc3427449807d04de411b454bf609ef28b36cadeb14f682ece1c1934a9e8",
+   "cap_hash": "8794e10f624bbdeb75e4cccb2dffab253350a4fb890e2a6f51d517e97683ded4",
+   "believes": [
+    "Denuvo DRM was removed from Marvel's Midnight Suns and Star Wars: Squadrons, according to GamingOnLinux",
+    "Removing it makes switching Proton versions on Linux easier, per the site"
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "frame 3.0s",
+     "text": "Title card reads 'لعبة Midnight Suns تبديل Proton أسهل' and names only Midnight Suns",
+     "why": "The source covers two games; the Squadrons footage and captions follow, so a viewer is not misled."
+    },
+    {
+     "kind": "caption",
+     "severity": "minor",
+     "where": "frame 3.0s",
+     "text": "Credit line 'اللقطات: Steam و Star Wars: Squadrons'",
+     "why": "It does not name Midnight Suns as a footage source, and the Instagram caption says the clips are from the official announcements. Wording differs slightly but nothing is false."
+    }
+   ],
+   "result": "approved"
+  }
+ ],
+ "approval": {
+  "id": "fv-8a53fc3427-8794e1",
+  "sha": "8a53fc3427449807d04de411b454bf609ef28b36cadeb14f682ece1c1934a9e8",
+  "cap_hash": "8794e10f624bbdeb75e4cccb2dffab253350a4fb890e2a6f51d517e97683ded4",
+  "file": "cards/2026-12/midnight-suns-squadrons-denuvo-removed-gamingonlinux-reel-v1.mp4",
+  "at": "2026-12-21T14:59:52Z",
+  "by": "helper-sonnet-fv3"
+ }
+}
