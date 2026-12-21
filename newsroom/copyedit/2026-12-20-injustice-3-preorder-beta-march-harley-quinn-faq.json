@@ -1,6 +1,6 @@
 {
  "story": "2026-12-20-injustice-3-preorder-beta-march-harley-quinn-faq",
- "state": "sent_back",
+ "state": "approved",
  "rounds": [
   {
    "at": "2026-12-20T14:37:06Z",
@@ -49,7 +49,23 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-21T11:11:43Z",
+   "by": "helper-sonnet-A",
+   "hash_read": "4f8a7a1ac6a9f78d753f6c07e4df7180975b4abefe260af23489973e385af6be",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
- "event": "other"
+ "event": "other",
+ "approval": {
+  "id": "ce-4f8a7a1ac6a9",
+  "hash": "4f8a7a1ac6a9f78d753f6c07e4df7180975b4abefe260af23489973e385af6be",
+  "at": "2026-12-21T11:11:43Z",
+  "by": "helper-sonnet-A",
+  "round": 3
+ }
 }
