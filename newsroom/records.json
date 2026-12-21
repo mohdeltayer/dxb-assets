@@ -668,13 +668,17 @@
     "state": "published",
     "via": "buffer"
    },
+   "reel": {
+    "slot": "2026-12-21T04:50:00Z",
+    "state": "scheduled"
+   },
    "story": {
     "slot": null,
     "state": "published",
     "via": "buffer"
    }
   },
-  "note": "quick live 2026-12-20T20:10:08Z; Reel owed (was: overdue)",
+  "note": "reel scheduled for 2026-12-21T04:50:00Z (was: quick_out)",
   "published": [
    {
     "kind": "quick",
@@ -689,9 +693,9 @@
   ],
   "published_at": "2026-12-20T20:10:00Z",
   "quick_at": "2026-12-20T20:10:00Z",
-  "since": "2026-12-20T20:10:08Z",
-  "slot": "2026-12-21T00:10:00+04:00",
-  "state": "quick_out",
+  "since": "2026-12-21T03:26:49Z",
+  "slot": "2026-12-21T04:50:00Z",
+  "state": "scheduled",
   "story_at": "2026-12-20T20:10:00Z"
  },
  "2026-12-20-injustice-3-preorder-beta-march-harley-quinn-faq": {
@@ -1180,6 +1184,22 @@
   "slot": "2026-12-21T08:10:00+04:00",
   "state": "scheduled"
  },
+ "2026-12-21-ps1-classics-steam-no-credits-pcgamer": {
+  "forms": {
+   "quick": {
+    "slot": "2026-12-21T08:50:00+04:00",
+    "state": "scheduled"
+   },
+   "story": {
+    "slot": null,
+    "state": "scheduled"
+   }
+  },
+  "note": "story scheduled for None",
+  "since": "2026-12-21T03:20:38Z",
+  "slot": "2026-12-21T08:50:00+04:00",
+  "state": "scheduled"
+ },
  "2026-12-21-sony-tariff-refund-lawsuit-dismissed-gamefile": {
   "forms": {
    "quick": {
@@ -1279,21 +1299,5 @@
   "reel_at": "2026-12-19T11:23:29Z",
   "since": "2026-12-19T11:23:29Z",
   "state": "published"
- },
- "2026-12-21-ps1-classics-steam-no-credits-pcgamer": {
-  "forms": {
-   "quick": {
-    "slot": "2026-12-21T08:50:00+04:00",
-    "state": "scheduled"
-   },
-   "story": {
-    "slot": null,
-    "state": "scheduled"
-   }
-  },
-  "note": "story scheduled for None",
-  "since": "2026-12-21T03:20:38Z",
-  "slot": "2026-12-21T08:50:00+04:00",
-  "state": "scheduled"
  }
 }
