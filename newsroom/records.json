@@ -1580,7 +1580,8 @@
    },
    "reel": {
     "slot": "2026-12-21T15:30:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": "2026-12-21T14:30:00+04:00",
@@ -1599,10 +1600,15 @@
     "kind": "story",
     "published_at": "2026-12-21T10:30:00Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-21T15:45:02Z"
    }
   ],
   "published_at": "2026-12-21T10:30:00Z",
   "quick_at": "2026-12-21T10:30:00Z",
+  "reel_at": "2026-12-21T15:45:02Z",
   "since": "2026-12-21T10:30:10Z",
   "slot": "2026-12-21T14:30:00+04:00",
   "state": "published",
@@ -1738,7 +1744,7 @@
     "via": "buffer"
    }
   },
-  "note": "quick live 2026-12-21T10:00:23Z (was: scheduled)",
+  "note": "held: Reel commissioned; copy edit sent back once (first spoken line repeated the headline); rebuild with new headline not finished in this run (was: published)",
   "published": [
    {
     "kind": "quick",
@@ -1753,9 +1759,10 @@
   ],
   "published_at": "2026-12-21T10:00:23Z",
   "quick_at": "2026-12-21T10:00:23Z",
-  "since": "2026-12-21T10:00:23Z",
+  "reason": "Reel commissioned; copy edit sent back once (first spoken line repeated the headline); rebuild with new headline not finished in this run",
+  "since": "2026-12-21T15:44:42Z",
   "slot": "2026-12-21T14:00:00+04:00",
-  "state": "published",
+  "state": "held",
   "story_at": "2026-12-21T10:00:23Z"
  },
  "2026-12-21-playstation-store-holiday-sale-up-to-75-playstation-blog": {
@@ -1775,7 +1782,8 @@
    },
    "reel": {
     "slot": "2026-12-21T15:00:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": null,
@@ -1794,10 +1802,15 @@
     "kind": "story",
     "published_at": "2026-12-21T04:10:09Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-21T15:45:02Z"
    }
   ],
   "published_at": "2026-12-21T04:10:01Z",
   "quick_at": "2026-12-21T04:10:01Z",
+  "reel_at": "2026-12-21T15:45:02Z",
   "since": "2026-12-21T04:10:01Z",
   "slot": "2026-12-21T08:10:00+04:00",
   "state": "published",
