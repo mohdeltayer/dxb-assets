@@ -104,7 +104,7 @@
    }
   ]
  },
- "job": null,
+ "job": "jobs/live/dune-awakening-companions-early-2027-crossplay-january-steam-r2.json",
  "done": {
   "date": {
    "result": "pass",
@@ -117,18 +117,42 @@
    "note": "publer gate (build, server: repository logs and snapshot, 10 posts): 2026-12-21-dune-awakening-companions-early-2027-crossplay-january-steam-r2: no scheduled or recent post of this story, game and topic",
    "at": "2026-12-21T19:31:40Z",
    "secs": 0.25
-  }
- },
- "inflight": {
+  },
   "template": {
-   "token": "2026-12-21T19:31:50Z",
-   "since": "2026-12-21T19:31:50Z"
+   "result": "pass",
+   "note": "story file and job built (slip.yml, 44 s)",
+   "at": "2026-12-21T19:33:30Z",
+   "secs": 100.09
+  },
+  "text_fit": {
+   "result": "pass",
+   "note": "",
+   "at": "2026-12-21T19:33:30Z",
+   "secs": 0.05
+  },
+  "assets": {
+   "result": "pass",
+   "note": "",
+   "at": "2026-12-21T19:33:30Z",
+   "secs": 0.19
+  },
+  "sound": {
+   "result": "pass",
+   "note": "",
+   "at": "2026-12-21T19:33:30Z",
+   "secs": 0.04
   }
  },
+ "inflight": {},
  "work": {},
  "stopped": null,
  "finished_at": null,
  "big": false,
  "first_report_at": "2026-12-21T15:11:00Z",
- "deadline": "2026-12-22T19:31:40Z"
+ "deadline": "2026-12-22T19:31:40Z",
+ "waiting": {
+  "station": "build",
+  "why": "no copy edit approval yet (state pending)",
+  "since": "2026-12-21T19:33:30Z"
+ }
 }
