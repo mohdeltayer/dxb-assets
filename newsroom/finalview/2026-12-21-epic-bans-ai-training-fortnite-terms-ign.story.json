@@ -1,0 +1,59 @@
+{
+ "story": "2026-12-21-epic-bans-ai-training-fortnite-terms-ign.story",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-21T14:11:47Z",
+   "by": "helper-sonnet",
+   "file": "cards/story/2026-12/2026-12-21-epic-bans-ai-training-fortnite-terms-ign.jpg",
+   "sha": "766b3c1535619e2b39240e7294f67f1ac0ec2866c36bc9a193f0da600888b86e",
+   "cap_hash": "d64be4e35419715bdf7737fe130390f70f6cb979bd29210b3449ef1f4b885be5",
+   "believes": [
+    "Epic is banning AI training on Fortnite content, per a report (label تقرير fits)",
+    "Tim Sweeney defended the decision, saying Fortnite includes works owned by others besides Epic's"
+   ],
+   "faults": [
+    {
+     "kind": "caption",
+     "severity": "minor",
+     "where": "frame 0s",
+     "text": "Story caption adds 'new terms take effect 21 January 2027', which is not shown on the frame (the frame's subtitle is Sweeney's defence)",
+     "why": "The date is supported by the Dataconomy source, so it is not unsupported; it is only absent from the picture. Label تقرير, names (Epic, Tim Sweeney, Fortnite), source IGN and the Fortnite island image all match the source.",
+     "owner": "copy_edit"
+    }
+   ],
+   "notes": [],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-21T14:12:19Z",
+   "by": "helper-sonnet",
+   "file": "cards/story/2026-12/2026-12-21-epic-bans-ai-training-fortnite-terms-ign.jpg",
+   "sha": "766b3c1535619e2b39240e7294f67f1ac0ec2866c36bc9a193f0da600888b86e",
+   "cap_hash": "fb4c04441c1fcdddb0697f57c0d50fda913bdd438a95a6d1c99a4682108c10de",
+   "believes": [
+    "Epic Games is banning use of Fortnite content to train AI, per a report",
+    "Tim Sweeney defended the decision, saying Fortnite contains works owned by others alongside Epic's own"
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "cover",
+     "text": "Aerial view of a Fortnite-style island map",
+     "why": "Plausibly Fortnite map art; fits the story. No fault, noted only because OCR found no text on the frame."
+    }
+   ],
+   "result": "approved"
+  }
+ ],
+ "approval": {
+  "id": "fv-766b3c1535-fb4c04",
+  "sha": "766b3c1535619e2b39240e7294f67f1ac0ec2866c36bc9a193f0da600888b86e",
+  "cap_hash": "fb4c04441c1fcdddb0697f57c0d50fda913bdd438a95a6d1c99a4682108c10de",
+  "file": "cards/story/2026-12/2026-12-21-epic-bans-ai-training-fortnite-terms-ign.jpg",
+  "at": "2026-12-21T14:12:19Z",
+  "by": "helper-sonnet"
+ }
+}
