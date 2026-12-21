@@ -1,29 +1,22 @@
 {
  "job": "monster-hunter-stories-5-million-mhs3-45-off-nintendolife",
- "at": "2026-12-21T13:02:25Z",
- "run": "50806123277",
+ "at": "2026-12-21T13:06:28Z",
+ "run": "50806949430",
  "verdict": "fail",
  "findings": [
   {
    "check": "render",
-   "detail": "text check: 2 problems"
-  },
-  {
-   "where": "line 4",
-   "rule": "sign",
-   "text": "وتخفض كابكوم الجزء الثالث 45%",
-   "fix": "the '%' flips to the far side in right-to-left text: spell it out («10 بالمئة», «New Game Plus») or drop it",
-   "check": "text"
+   "detail": "text check: 1 problem"
   },
   {
    "where": "cover hook",
    "rule": "font_check",
    "text": "",
    "fix": "",
-   "detail": "cover hook: unreadable text, the hook does not fit two lines at 84 px and is never cut; write a shorter \"hook_short\" (opener_hook «خمسة ملايين لسلسلة Monster Hunter»: opener: the hook «خمسة ملايين لسلسلة Monster Hunter» does not fit 2 lines at 84 px | hook_short «خمسة ملايين لسلسلة Monster Hunter»: opener: the hook «خمسة ملايين لسلسلة Monster Hunter» does not fit 2 lines at 84 px)",
+   "detail": "cover hook: unreadable text, the hook does not fit two lines at 84 px and is never cut; write a shorter \"hook_short\" (opener_hook «خمسة ملايين Monster Hunter Stories»: opener: the hook «خمسة ملايين Monster Hunter Stories» does not fit 2 lines at 84 px | hook_short «خمسة ملايين Monster Hunter Stories»: opener: the hook «خمسة ملايين Monster Hunter Stories» does not fit 2 lines at 84 px)",
    "check": "text"
   }
  ],
  "quick_only": false,
- "reason": "text check: 2 problems; sign; cover hook: unreadable text, the hook does not fit two lines at 84 px and is never cut; write a shorter \"hook_short\" (opener_hook «خمسة ملايين لسلسلة Monster Hunter»: opener: the hook «خمسة ملايين لسلسلة Monster Hunter» does not fit 2 lines at 84 px | hook_short «خمسة ملايين لسلسلة Monster Hunter»: opener: the hook «خمسة ملايين لسلسلة Monster Hunter» does not fit 2 li"
+ "reason": "text check: 1 problem; cover hook: unreadable text, the hook does not fit two lines at 84 px and is never cut; write a shorter \"hook_short\" (opener_hook «خمسة ملايين Monster Hunter Stories»: opener: the hook «خمسة ملايين Monster Hunter Stories» does not fit 2 lines at 84 px | hook_short «خمسة ملايين Monster Hunter Stories»: opener: the hook «خمسة ملايين Monster Hunter Stories» does not fit 2 lines"
 }
