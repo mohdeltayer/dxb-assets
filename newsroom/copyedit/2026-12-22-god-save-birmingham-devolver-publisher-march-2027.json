@@ -1,6 +1,6 @@
 {
  "story": "2026-12-22-god-save-birmingham-devolver-publisher-march-2027",
- "state": "approved",
+ "state": "sent_back",
  "rounds": [
   {
    "at": "2026-12-21T21:11:51Z",
@@ -62,14 +62,29 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-21T23:19:27Z",
+   "by": "helper-sonnet-copy-reel-gs5",
+   "hash_read": "217217e8c8d0a3329660dd846a19fa23baee99c1637d3efeed3ab4d0a1887702",
+   "claims": 10,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "opener_hook",
+     "text": "لعبة God Save\nفي Birmingham",
+     "why": "Inserting «في» splits the title: a viewer would take the game to be called «God Save». The source title is «God Save Birmingham». The writer should keep the title whole."
+    },
+    {
+     "kind": "meaning",
+     "field": "hook_short",
+     "text": "لعبة God Save\nفي Birmingham",
+     "why": "Same split of the title: the game reads as «God Save», located in Birmingham. The title is «God Save Birmingham»."
+    }
+   ],
+   "result": "sent_back"
   }
  ],
- "event": "other",
- "approval": {
-  "id": "ce-aa2b8d3c9e73",
-  "hash": "aa2b8d3c9e737115f82dcdb1f43f9a8f0179239eed26cfaf4e2ece852a9858c4",
-  "at": "2026-12-21T22:36:08Z",
-  "by": "helper-sonnet-copy-reel-gs4",
-  "round": 6
- }
+ "event": "other"
 }

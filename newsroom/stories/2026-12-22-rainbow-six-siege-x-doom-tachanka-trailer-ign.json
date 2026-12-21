@@ -3,22 +3,26 @@
  "status": "tray",
  "template": "trailer",
  "beat": "news",
- "angle": null,
+ "angle": {
+  "why_now": "نشر موقع IGN أمس أول عرض تشويقي رسمي لهذا التعاون بين اللعبتين.",
+  "what_it_means_here": "محبو Rainbow Six Siege وDoom سيتعرفون على شكل الزي الجديد."
+ },
  "made_by": "p2",
  "commission": "quick",
  "source_type": "secondary",
  "id": "2026-12-22-rainbow-six-siege-x-doom-tachanka-trailer-ign",
- "title": "R6 Siege x Doom Tachanka outfit trailer",
+ "title": "يظهر زي Doom Slayer في Rainbow Six Siege",
  "game": "Rainbow Six Siege",
- "game_key": "rainbow-six-siege",
+ "game_key": "rainbow six siege",
  "companies": [
   "Ubisoft"
  ],
  "subject_person": null,
  "genre": [
-  "fps"
+  "shooter",
+  "action"
  ],
- "kind_news": "news",
+ "kind_news": "reveal",
  "label": "تقرير",
  "chip": "تقرير",
  "sources": [
@@ -28,15 +32,49 @@
    "url": "https://www.ign.com/videos/rainbow-six-siege-x-doom-official-teaser-trailer"
   }
  ],
- "first_report": "IGN, 21 Dec 2026",
- "footage": "none (quick only: official still)",
+ "first_report": "IGN, 21 Dec 2026 20:00 UTC",
+ "footage": "Official video from the resolver (https://www.ign.com/videos/rainbow-six-siege-x-doom-official-teaser-trailer): https://assets.ign.com/videos/mediaconvert/2026/12/18/1280/f11fa25f-8fef-4389-85a0-664656c97017-1797631656.mp4",
  "art": "https://i.ytimg.com/vi/fRN2OLy5_TM/maxresdefault.jpg",
  "texts": {
+  "instagram": "تقرير: تعاون Rainbow Six Siege مع Doom يقدم زي Doom Slayer للشخصية Tachanka، بحسب IGN.\n\n#ألعاب #أخبار_الألعاب #RainbowSixSiege #Doom",
   "x": "تقرير: تعاون Rainbow Six Siege مع Doom يمنح Tachanka زي Doom Slayer من فئة Elite، بحسب IGN.",
-  "threads": "تقرير: عرض جديد من تعاون Rainbow Six Siege مع Doom يقدم زي Doom Slayer من فئة Elite للشخصية Tachanka، مع أداة وسلاح بالطابع نفسه.\n\nالمصدر: IGN\nhttps://www.ign.com/videos/rainbow-six-siege-x-doom-official-teaser-trailer",
-  "quick_x": "تقرير: تعاون Rainbow Six Siege مع Doom يمنح Tachanka زي Doom Slayer من فئة Elite، بحسب IGN.",
-  "quick_threads": "تقرير: عرض جديد من تعاون Rainbow Six Siege مع Doom يقدم زي Doom Slayer من فئة Elite للشخصية Tachanka، مع أداة وسلاح بالطابع نفسه.\n\nالمصدر: IGN\nhttps://www.ign.com/videos/rainbow-six-siege-x-doom-official-teaser-trailer",
-  "hook": "زي Doom Slayer\nيصل إلى Rainbow Six Siege",
-  "hook_short": "زي Doom Slayer يصل إلى Rainbow Six Siege"
- }
+  "threads": "تقرير: عرض جديد من تعاون Rainbow Six Siege مع Doom يقدم زي Doom Slayer من فئة Elite للشخصية Tachanka، مع أداة وسلاح بالطابع نفسه.\n\nالمصدر: IGN\nالرابط: https://www.ign.com/videos/rainbow-six-siege-x-doom-official-teaser-trailer",
+  "reel_x": "تقرير: في هذا الفيديو أولى لقطات زي Doom Slayer للشخصية Tachanka في Rainbow Six Siege، بحسب IGN.",
+  "reel_threads": "تقرير: لقطات من تعاون Rainbow Six Siege مع Doom، وفيها Tachanka بزي Doom Slayer.\n\nالمصدر: IGN\nالرابط: https://www.ign.com/videos/rainbow-six-siege-x-doom-official-teaser-trailer",
+  "hook": "زي Doom Slayer\nفي R6 Siege",
+  "hook_short": "زي Doom Slayer\nفي R6 Siege"
+ },
+ "spoken": "يحصل Tachanka على زي من فئة Elite ضمن تعاون مع لعبة Doom. وتأتي مع الزي أداة وسلاح بالطابع نفسه. وظهرت أولى لقطاته في عرض تشويقي نشره موقع IGN.",
+ "slip": {
+  "tier": 2,
+  "expires": "2026-12-22T19:00Z",
+  "built_at": "2026-12-21T23:20:29Z"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "pass",
+   "at": "2026-12-21T23:20:29Z"
+  },
+  "date": {
+   "result": "pass",
+   "at": "2026-12-21T23:20:24Z",
+   "what": "deadline 22 Dec 20:00Z (24 h from the first report, 20 h 39 min left)"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "pass",
+   "at": "2026-12-21T23:20:29Z",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-21T23:20:24Z",
+   "what": "deadline 22 Dec 20:00Z (24 h from the first report, 20 h 39 min left)",
+   "station": "date"
+  }
+ ],
+ "first_report_at": "2026-12-21T20:00:00Z",
+ "deadline": "2026-12-22T20:00:00Z",
+ "big": false
 }
