@@ -357068,5 +357068,388 @@
   "sound": "bed:neon (trailer sound refused: music stem not clean (leftover 5.5% > 5.0%))",
   "footage": true,
   "upload_secs": 10.0
+ },
+ {
+  "name": "pragmata-producer-beyond-one-game-nintendolife-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-21T14:36Z",
+  "stages": {
+   "checks": 5.4,
+   "montage": 33.0,
+   "text": 33.1,
+   "audio": 0.7,
+   "outro": 23.6
+  },
+  "total": 95.8,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-21T14:34Z",
+  "finished_at": "2026-12-21T14:36Z",
+  "render_min": 1.6,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "2026-12-16-pragmata-3-million-sold-capcom-06-pragmata-pv6-multi-2k-en-esrb.mp4",
+    "start": 101.25,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.75,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 1,
+    "file": "2026-12-16-pragmata-3-million-sold-capcom-06-pragmata-pv5-multi-geforce-2k-en-esrb-demo-available-now.mp4",
+    "start": 3.07,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.26,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "2026-12-16-pragmata-3-million-sold-capcom-06-pragmata-pv5-multi-geforce-2k-en-esrb-demo-available-now.mp4",
+    "start": 80.82,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.26,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "2026-12-16-pragmata-3-million-sold-capcom-06-pragmata-pv5-multi-geforce-2k-en-esrb-demo-available-now.mp4",
+    "start": 41.97,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.26,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 4,
+    "file": "2026-12-16-pragmata-3-million-sold-capcom-06-pragmata-pv5-multi-geforce-2k-en-esrb-demo-available-now.mp4",
+    "start": 61.27,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.26,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 5,
+    "file": "2026-12-16-pragmata-3-million-sold-capcom-06-pragmata-pv5-multi-geforce-2k-en-esrb-demo-available-now.mp4",
+    "start": 32.28,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.26,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 6,
+    "file": "2026-12-16-pragmata-3-million-sold-capcom-06-pragmata-pv5-multi-geforce-2k-en-esrb-demo-available-now.mp4",
+    "start": 75.64,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.26,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 7,
+    "file": "2026-12-16-pragmata-3-million-sold-capcom-06-pragmata-pv5-multi-geforce-2k-en-esrb-demo-available-now.mp4",
+    "start": 13.05,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.26,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 8,
+    "file": "2026-12-16-pragmata-3-million-sold-capcom-06-pragmata-pv5-multi-geforce-2k-en-esrb-demo-available-now.mp4",
+    "start": 46.93,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.26,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 0.56,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 1.78,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": true,
+   "tool": "cocktail-fork",
+   "clean": true,
+   "separate_secs": 6.7,
+   "audio_secs": 58.6,
+   "music_pct": 41.6,
+   "leak_pct": 2.7,
+   "thresholds": {
+    "leak_max_pct": 5.0,
+    "music_min_pct": 40.0
+   },
+   "cache": {
+    "hit": 6,
+    "miss": 2
+   },
+   "effects_shots": 9,
+   "mix_secs": 3.8,
+   "secs": 11.5,
+   "station": "F2",
+   "step_a": {
+    "applied": false,
+    "tool": "cocktail-fork",
+    "clean": false,
+    "separate_secs": 11.0,
+    "audio_secs": 58.6,
+    "music_pct": 23.8,
+    "leak_pct": 0.6,
+    "thresholds": {
+     "leak_max_pct": 5.0,
+     "music_min_pct": 40.0
+    },
+    "cache": {
+     "hit": 0,
+     "miss": 8
+    },
+    "reason": "music only 23.8% of the track (< 40.0%)",
+    "secs": 14.8
+   },
+   "stretch": {
+    "start": 85.5,
+    "end": 105.85,
+    "score": 0.719,
+    "ref_score": 0.8388
+   }
+  },
+  "cover_source": "key art",
+  "cover_rung": "3: official screenshot",
+  "cover_art": "screenshot (Steam, official) https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/62486c0475c7bf1a14889d61a51ad24f09e5f044/ss_62486c0475c7bf1a14889d61a51ad24f09e5f044.1920x1080.jpg?t=1791454600",
+  "cover_rule4": "met",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -15.46,
+   "input_tp": -0.48,
+   "gain_db": -0.52,
+   "target": -14.0,
+   "card_untouched_from": 21.367,
+   "result": "fixed",
+   "what": "body -15.5 LUFS, -0.5 dBTP: one gain of -0.52 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 11.4,
+   "still_share": 0.169,
+   "longest_still": 0.9,
+   "cuts_per_10s": 3.29,
+   "held_under_text": 0.0,
+   "secs": 21.3,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 60.0,
+   "shots": 137.5,
+   "checks": 225.0,
+   "render": 285.5,
+   "after": 49.8
+  },
+  "softgate": {
+   "warnings": 8,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 1,
+     "step": "a",
+     "why": "2026-12-16-pragmata-3-million-sold-capcom-06-pragmata-pv5-multi-geforce-2k-en-esrb-demo-available-now.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 2,
+     "step": "a",
+     "why": "2026-12-16-pragmata-3-million-sold-capcom-06-pragmata-pv5-multi-geforce-2k-en-esrb-demo-available-now.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 3,
+     "step": "a",
+     "why": "2026-12-16-pragmata-3-million-sold-capcom-06-pragmata-pv5-multi-geforce-2k-en-esrb-demo-available-now.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "a",
+     "why": "2026-12-16-pragmata-3-million-sold-capcom-06-pragmata-pv5-multi-geforce-2k-en-esrb-demo-available-now.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 5,
+     "step": "a",
+     "why": "2026-12-16-pragmata-3-million-sold-capcom-06-pragmata-pv5-multi-geforce-2k-en-esrb-demo-available-now.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 6,
+     "step": "a",
+     "why": "2026-12-16-pragmata-3-million-sold-capcom-06-pragmata-pv5-multi-geforce-2k-en-esrb-demo-available-now.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 7,
+     "step": "a",
+     "why": "2026-12-16-pragmata-3-million-sold-capcom-06-pragmata-pv5-multi-geforce-2k-en-esrb-demo-available-now.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 8,
+     "step": "a",
+     "why": "2026-12-16-pragmata-3-million-sold-capcom-06-pragmata-pv5-multi-geforce-2k-en-esrb-demo-available-now.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 2,
+     "step": "a",
+     "why": "2026-12-16-pragmata-3-million-sold-capcom-06-pragmata-pv5-multi-geforce-2k-en-esrb-demo-available-now.mp4 at 80.82 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "picture",
+     "slot": 3,
+     "step": "a",
+     "why": "2026-12-16-pragmata-3-million-sold-capcom-06-pragmata-pv5-multi-geforce-2k-en-esrb-demo-available-now.mp4 at 41.97 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "a",
+     "why": "2026-12-16-pragmata-3-million-sold-capcom-06-pragmata-pv5-multi-geforce-2k-en-esrb-demo-available-now.mp4 at 61.27 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "picture",
+     "slot": 5,
+     "step": "a",
+     "why": "2026-12-16-pragmata-3-million-sold-capcom-06-pragmata-pv5-multi-geforce-2k-en-esrb-demo-available-now.mp4 at 32.28 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "picture",
+     "slot": 6,
+     "step": "a",
+     "why": "2026-12-16-pragmata-3-million-sold-capcom-06-pragmata-pv5-multi-geforce-2k-en-esrb-demo-available-now.mp4 at 75.64 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "picture",
+     "slot": 7,
+     "step": "a",
+     "why": "2026-12-16-pragmata-3-million-sold-capcom-06-pragmata-pv5-multi-geforce-2k-en-esrb-demo-available-now.mp4 at 13.05 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "picture",
+     "slot": 8,
+     "step": "a",
+     "why": "2026-12-16-pragmata-3-million-sold-capcom-06-pragmata-pv5-multi-geforce-2k-en-esrb-demo-available-now.mp4 at 46.93 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "picture",
+     "slot": 0,
+     "step": "frames",
+     "why": "kept: mostly empty (100%); soft or blurred (2.5); washed out"
+    },
+    {
+     "kind": "picture",
+     "slot": 1,
+     "step": "frames",
+     "why": "kept: black; no clear subject (100% empty); soft or blurred (0.0)"
+    },
+    {
+     "kind": "picture",
+     "slot": 3,
+     "step": "frames",
+     "why": "kept: source text: And yin [text] [text]; source text: Whatthe hell And why"
+    },
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "frames",
+     "why": "kept: source text: KOs calling ityoud make; source text: ing ityoud make lousy; source text: ityoud mak friend alling"
+    },
+    {
+     "kind": "picture",
+     "slot": 5,
+     "step": "frames",
+     "why": "kept: source text: [text]"
+    },
+    {
+     "kind": "picture",
+     "slot": 7,
+     "step": "frames",
+     "why": "kept: black; soft or blurred (4.0)"
+    },
+    {
+     "kind": "picture",
+     "slot": 8,
+     "step": "frames",
+     "why": "kept: source text: While was preparing depart; source text: While was preparing for; source text: preparing While preparing todepart"
+    },
+    {
+     "kind": "sound",
+     "slot": "reel",
+     "step": "f2",
+     "why": "music 23.8% of the track (< 40%) under 8 shot(s) from other moments; music-led stretch at 85.5 s (music 41.6%)"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 759,
+  "queue_wait_secs": 1,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1386,
+  "peak_mem_mb": 2896,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 104627,
+  "peak_disk_mb": 106184,
+  "min_disk_free_mb": 139922,
+  "setup_min": 0.18,
+  "story": "pragmata-producer-beyond-one-game-nintendolife",
+  "job_sha": "a1b8bfa4f681ca48030ed360e1a25f02698c62b3",
+  "dispatches": 1,
+  "sound": "trailer (station F2: music 23.8% of the track (< 40%) under 8 shot(s) from other moments; music-led stretch at 85.5 s (music 41.6%))",
+  "footage": true
  }
 ]
