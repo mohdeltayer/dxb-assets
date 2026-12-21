@@ -1082,8 +1082,20 @@
  },
  "2026-12-21-gta-vi-completion-rate-11-percent-automaton": {
   "commission": "quick",
-  "since": "2026-12-21T02:09:33Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-21T06:25:00+04:00",
+    "state": "scheduled"
+   },
+   "story": {
+    "slot": "2026-12-21T06:25:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "story scheduled for 2026-12-21T06:25:00+04:00",
+  "since": "2026-12-21T02:15:55Z",
+  "slot": "2026-12-21T06:25:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-21-gta-vi-ken-levine-next-gen-saudigamer": {
   "forms": {
@@ -1122,14 +1134,34 @@
   "forms": {
    "quick": {
     "slot": "2026-12-21T05:20:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
+   },
+   "story": {
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-21T05:20:00+04:00 (was: held)",
+  "note": "quick live 2026-12-21T01:20:00Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-21T01:20:00Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2026-12-21T01:20:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-21T01:20:00Z",
+  "quick_at": "2026-12-21T01:20:00Z",
   "reason": "risky: inbox card p2q-20261221-sony-tariff-ruling open since 00:13Z, 30 minute timer; copy edit and final view approved; next p2-quick run submits it unless Mohammad holds",
-  "since": "2026-12-21T01:09:34Z",
+  "since": "2026-12-21T01:20:00Z",
   "slot": "2026-12-21T05:20:00+04:00",
-  "state": "scheduled"
+  "state": "quick_out",
+  "story_at": "2026-12-21T01:20:00Z"
  },
  "2026-12-21-spider-man-2-steam-33-off-jan-4": {
   "forms": {
@@ -1153,7 +1185,7 @@
    },
    {
     "kind": "story",
-    "published_at": "2026-12-21T00:45:00Z",
+    "published_at": "2026-12-21T00:45:30Z",
     "via": "buffer"
    }
   ],
@@ -1162,7 +1194,7 @@
   "since": "2026-12-21T00:45:00Z",
   "slot": "2026-12-21T04:45:00+04:00",
   "state": "quick_out",
-  "story_at": "2026-12-21T00:45:00Z"
+  "story_at": "2026-12-21T00:45:30Z"
  },
  "vampire-party": {
   "forms": {
