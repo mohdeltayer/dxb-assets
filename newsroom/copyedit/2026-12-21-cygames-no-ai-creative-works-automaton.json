@@ -1,6 +1,6 @@
 {
  "story": "2026-12-21-cygames-no-ai-creative-works-automaton",
- "state": "approved",
+ "state": "sent_back",
  "rounds": [
   {
    "at": "2026-12-21T05:11:42Z",
@@ -10,14 +10,24 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-21T05:14:16Z",
+   "by": "helper-ae67",
+   "hash_read": "1abd6282fb8786f3685df73bc42578a28a52f4e721ec17ff41727720da0c54df",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "story_headline",
+     "text": "لا نية لدى Cygames لاستخدام الذكاء الاصطناعي",
+     "why": "Drops the scope «في أعمالها الإبداعية» and «حالياً». Read alone, it says Cygames has no intention of using AI at all, but the source says it is continuing AI research and development for efficiency, and the denial covers only creative works at this time.",
+     "fix": ""
+    }
+   ],
+   "result": "sent_back"
   }
  ],
- "approval": {
-  "id": "ce-82cc819fa53a",
-  "hash": "82cc819fa53ad0cdcec133aa615504f5b562f163ceae00e8cba0345dfc165461",
-  "at": "2026-12-21T05:11:42Z",
-  "by": "helper-a4dc",
-  "round": 1
- },
  "event": "layoffs"
 }
