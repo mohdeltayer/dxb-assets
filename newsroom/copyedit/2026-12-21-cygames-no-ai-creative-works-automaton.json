@@ -1,6 +1,6 @@
 {
  "story": "2026-12-21-cygames-no-ai-creative-works-automaton",
- "state": "sent_back",
+ "state": "approved",
  "rounds": [
   {
    "at": "2026-12-21T05:11:42Z",
@@ -27,7 +27,23 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-21T05:14:35Z",
+   "by": "helper-abc9",
+   "hash_read": "f08f8514f74fc5d73d4274638406bcf05bedc9a2105b0e74686ba1e8737379b4",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
- "event": "layoffs"
+ "event": "layoffs",
+ "approval": {
+  "id": "ce-f08f8514f74f",
+  "hash": "f08f8514f74fc5d73d4274638406bcf05bedc9a2105b0e74686ba1e8737379b4",
+  "at": "2026-12-21T05:14:35Z",
+  "by": "helper-abc9",
+  "round": 3
+ }
 }
