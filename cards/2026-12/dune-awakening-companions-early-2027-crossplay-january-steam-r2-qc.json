@@ -42,8 +42,8 @@
    "why": "music 6.4% of the track (< 40%) under 12 shot(s) from other moments; no music-led stretch: no stretch reads more music-led than the refused one (0.947 against 1.015); our bed"
   }
  ],
- "job_to_pass_min": 10.2,
- "at": "2026-12-21T20:29:50Z",
+ "job_to_pass_min": 19.8,
+ "at": "2026-12-21T20:39:26Z",
  "findings": [],
  "notes": [
   "first frame: shot 0 dune-awakening-blood-and-ice-out-now-steam-dune-awakening-blood-and-ice-free-expansion-announcement-tra.mp4 starts at 0.0 s, the video at 1.86 s; its first 1.86 s are lost",
@@ -60,7 +60,7 @@
   "first frame: shot 11 dune-awakening-blood-and-ice-out-now-steam-dune-awakening-blood-and-ice-free-expansion-announcement-tra.mp4 starts at 0.0 s, the video at 1.86 s; its first 1.86 s are lost",
   "first frame: shot 12 dune-awakening-blood-and-ice-out-now-steam-dune-awakening-blood-and-ice-free-expansion-announcement-tra.mp4 starts at 0.0 s, the video at 1.86 s; its first 1.86 s are lost",
   "length 26.4 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
-  "render_job: audio split: not applied, audio as rendered; reason music stem not clean (leftover 50.5% > 5.0%); music_pct 6.4; leak_pct 50.5; cache {'hit': 0, 'miss': 3}; separate_secs 8.7; secs 12.6",
+  "render_job: audio split: not applied, audio as rendered; reason music stem not clean (leftover 50.5% > 5.0%); music_pct 6.4; leak_pct 50.5; cache {'hit': 3, 'miss': 0}; separate_secs 2.8; secs 4.0",
   "render_job: lifeless: {\"score\": 25.5, \"still_share\": 0.153, \"longest_still\": 1.4, \"cuts_per_10s\": 0.36, \"held_under_text\": 0.0, \"secs\": 27.4, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
  ],
  "autofixed": [
@@ -149,11 +149,11 @@
  "person_shown": "n/a",
  "sound": "bed-auto:neon (station F2: music 6.4% of the track (< 40%) under 12 shot(s) from other moments; no music-led stretch: no stretch reads more music-led than the refused one (0.947 against 1.015); our bed)",
  "shot_read": {
-  "secs": 34.2,
+  "secs": 0.0,
   "files": {
    "dune-awakening-blood-and-ice-out-now-steam-dune-awakening-blood-and-ice-launch-trailer.mp4": {
-    "secs": 34.1,
-    "cached": false,
+    "secs": 0.0,
+    "cached": true,
     "stages": {
      "decode": 14.9,
      "autofocus": 30.5,
@@ -185,15 +185,14 @@
  },
  "job_path": "jobs/done/dune-awakening-companions-early-2027-crossplay-january-steam-r2.json",
  "stage_minutes": {
-  "queue": 0.03,
+  "queue": 10.02,
   "setup": 0.2,
-  "fetch": 0.78,
-  "shots": 0.78,
-  "checks": 1.98,
-  "render": 3.91,
-  "after": 1.09,
-  "upload": 0.52,
-  "job": 8.55
+  "fetch": 0.63,
+  "shots": 0.48,
+  "checks": 1.69,
+  "render": 3.65,
+  "after": 1.15,
+  "job": 7.6
  },
  "job_after_autofix": {
   "name": "dune-awakening-companions-early-2027-crossplay-january-steam-r2",
@@ -502,12 +501,12 @@
   "stations": {
    "text_fit": {
     "result": "fixed",
-    "at": "2026-12-21T20:21:02Z",
+    "at": "2026-12-21T20:31:37Z",
     "what": "lines 1-4: re-broken at whole clauses; lines 1-4: a long clause re-broken at a phrase boundary; lines 1-4: reading time: two whole clauses share one line"
    },
    "assets": {
     "result": "pass",
-    "at": "2026-12-21T20:21:08Z"
+    "at": "2026-12-21T20:31:43Z"
    },
    "sound": {
     "result": "pass",
@@ -547,13 +546,13 @@
    },
    {
     "result": "fixed",
-    "at": "2026-12-21T20:21:02Z",
+    "at": "2026-12-21T20:31:37Z",
     "what": "lines 1-4: re-broken at whole clauses; lines 1-4: a long clause re-broken at a phrase boundary; lines 1-4: reading time: two whole clauses share one line",
     "station": "text_fit"
    },
    {
     "result": "pass",
-    "at": "2026-12-21T20:21:08Z",
+    "at": "2026-12-21T20:31:43Z",
     "station": "assets"
    }
   ],
@@ -618,7 +617,7 @@
    ],
    "latest_release": "2025-06-10",
    "actions": [],
-   "secs": 0.6
+   "secs": 0.7
   }
  }
 }
