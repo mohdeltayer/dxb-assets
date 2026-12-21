@@ -705,10 +705,21 @@
   "story_at": "2026-12-20T20:10:00Z"
  },
  "2026-12-20-injustice-3-preorder-beta-march-harley-quinn-faq": {
-  "note": "held: copy edit sent back twice (certainty of the March beta: source says planned, subject to change); next run rewrites with planned wording and one new read",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-21T15:22:00+04:00",
+    "state": "scheduled"
+   },
+   "story": {
+    "slot": null,
+    "state": "scheduled"
+   }
+  },
+  "note": "story scheduled for None",
   "reason": "copy edit sent back twice (certainty of the March beta: source says planned, subject to change); next run rewrites with planned wording and one new read",
-  "since": "2026-12-20T14:38:19Z",
-  "state": "held"
+  "since": "2026-12-21T11:13:42Z",
+  "slot": "2026-12-21T15:22:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-20-kill-the-clock-full-release-steam-famitsu": {
   "commission": "reel",
@@ -1170,17 +1181,34 @@
   "forms": {
    "quick": {
     "slot": "2026-12-21T14:55:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": "2026-12-21T14:55:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "story scheduled for 2026-12-21T14:55:00+04:00",
-  "since": "2026-12-21T10:47:13Z",
+  "note": "quick live 2026-12-21T10:55:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-21T10:55:00Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2026-12-21T10:55:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-21T10:55:00Z",
+  "quick_at": "2026-12-21T10:55:00Z",
+  "since": "2026-12-21T10:55:00Z",
   "slot": "2026-12-21T14:55:00+04:00",
-  "state": "scheduled"
+  "state": "published",
+  "story_at": "2026-12-21T10:55:00Z"
  },
  "2026-12-21-epic-vogel-ai-gta-scale-3-4-months-gamespark": {
   "commission": "quick",
@@ -1460,21 +1488,21 @@
   "published": [
    {
     "kind": "quick",
-    "published_at": "2026-12-21T10:30:10Z",
+    "published_at": "2026-12-21T10:30:00Z",
     "via": "buffer"
    },
    {
     "kind": "story",
-    "published_at": "2026-12-21T10:30:10Z",
+    "published_at": "2026-12-21T10:30:00Z",
     "via": "buffer"
    }
   ],
-  "published_at": "2026-12-21T10:30:10Z",
-  "quick_at": "2026-12-21T10:30:10Z",
+  "published_at": "2026-12-21T10:30:00Z",
+  "quick_at": "2026-12-21T10:30:00Z",
   "since": "2026-12-21T10:30:10Z",
   "slot": "2026-12-21T14:30:00+04:00",
   "state": "published",
-  "story_at": "2026-12-21T10:30:10Z"
+  "story_at": "2026-12-21T10:30:00Z"
  },
  "2026-12-21-monster-hunter-stories-5-million-mhs3-45-off-nintendolife": {
   "commission": "quick",
