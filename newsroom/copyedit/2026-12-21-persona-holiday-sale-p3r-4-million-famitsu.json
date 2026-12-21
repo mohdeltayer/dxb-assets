@@ -1,6 +1,6 @@
 {
  "story": "2026-12-21-persona-holiday-sale-p3r-4-million-famitsu",
- "state": "approved",
+ "state": "sent_back",
  "rounds": [
   {
    "at": "2026-12-21T09:14:05Z",
@@ -19,14 +19,23 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-21T15:41:56Z",
+   "by": "helper-sonnet",
+   "hash_read": "b5b733b354a9e931a2645ae3bfa39b58050e51323317f6b2c041226e21c4905e",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "repeat",
+     "field": "spoken",
+     "text": "ذكر موقع فاميتسو أن مبيعات Persona 3 Reload تجاوزت 4 ملايين نسخة عالمياً.",
+     "why": "the first line repeats the headline (مبيعات Persona Reload ملايين نسخة): it gives the next fact (who said it, what changes, what is not confirmed)"
+    }
+   ],
+   "result": "sent_back"
   }
  ],
- "approval": {
-  "id": "ce-43dcd45842b4",
-  "hash": "43dcd45842b4abc6b1774418a9bfb640646d8cdebedd6d0c19f873f173682b30",
-  "at": "2026-12-21T09:19:11Z",
-  "by": "sonnet-reader",
-  "round": 2
- },
  "event": "other"
 }
