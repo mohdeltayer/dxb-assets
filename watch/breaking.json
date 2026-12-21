@@ -1,10 +1,33 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-21T18:10:19Z",
- "seq": 2076,
+ "generated_at": "2026-12-21T18:50:08Z",
+ "seq": 2077,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 52616,
+   "source": "Xbox (YouTube)",
+   "source_kind": "youtube",
+   "title": "Tagah Character Trailer | Avatar Legends: The Fighting Game",
+   "url": "https://www.youtube.com/watch?v=ZGayuopOv6Q",
+   "published": "2026-12-21T18:39Z",
+   "first_seen": "2026-12-21T18:50:04Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i3.ytimg.com/vi/ZGayuopOv6Q/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=ZGayuopOv6Q"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 2077
+  }
+ ],
+ "recent": [
   {
    "id": 52579,
    "source": "Xbox (YouTube)",
@@ -25,9 +48,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 2076
-  }
- ],
- "recent": [
+  },
   {
    "id": 52567,
    "source": "Xbox Wire",
@@ -392,7 +413,7 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-21T18:10:14Z",
+  "last_poll_at": "2026-12-21T18:50:04Z",
   "sources_enabled": 112,
   "sources_ok": 112,
   "sources_failing": 0,
