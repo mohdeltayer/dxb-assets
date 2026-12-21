@@ -1,0 +1,24 @@
+{
+ "story": "2026-12-21-fortnite-holiday-special-kim-kardashian-tonight",
+ "state": "sent_back",
+ "rounds": [
+  {
+   "at": "2026-12-21T18:16:31Z",
+   "by": "helper-sonnet-reader",
+   "hash_read": "0392ff211d4675dd532600d7cc1438988d88e447bdd97f5393dc14a9e687a594",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "story_headline",
+     "text": "حلقة أعياد خاصة",
+     "why": "The source says 'a holiday special' only. 'حلقة' (episode) states a format the source does not give; it could be an in-game event, show or video. The same word appears in post_x, post_threads and the quick variants.",
+     "fix": ""
+    }
+   ],
+   "result": "sent_back"
+  }
+ ],
+ "event": "interview"
+}
