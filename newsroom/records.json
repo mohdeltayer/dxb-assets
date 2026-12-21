@@ -2075,17 +2075,34 @@
   "forms": {
    "quick": {
     "slot": "2026-12-21T20:35:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": "2026-12-21T20:35:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "story scheduled for 2026-12-21T20:35:00+04:00",
-  "since": "2026-12-21T16:16:56Z",
+  "note": "quick live 2026-12-21T16:35:21Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-21T16:35:21Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2026-12-21T16:35:53Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-21T16:35:21Z",
+  "quick_at": "2026-12-21T16:35:21Z",
+  "since": "2026-12-21T16:35:21Z",
   "slot": "2026-12-21T20:35:00+04:00",
-  "state": "scheduled"
+  "state": "published",
+  "story_at": "2026-12-21T16:35:53Z"
  },
  "2026-12-21-steam-2026-releases-pass-30000-automaton": {
   "commission": "quick",
@@ -2123,8 +2140,16 @@
  },
  "2026-12-21-the-alters-switch-2-usk-rating-nintendo-life": {
   "commission": "quick",
-  "since": "2026-12-21T17:11:45Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-21T21:40:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-21T21:40:00+04:00 (was: building)",
+  "since": "2026-12-21T17:18:29Z",
+  "slot": "2026-12-21T21:40:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-21-uma-musume-service-resume-dec-23-inside-games": {
   "commission": "quick",
@@ -2215,17 +2240,34 @@
   "forms": {
    "quick": {
     "slot": "2026-12-21T20:20:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": "2026-12-21T20:20:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "story scheduled for 2026-12-21T20:20:00+04:00",
-  "since": "2026-12-21T16:14:20Z",
+  "note": "quick live 2026-12-21T16:20:12Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-21T16:20:12Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2026-12-21T16:20:20Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-21T16:20:12Z",
+  "quick_at": "2026-12-21T16:20:12Z",
+  "since": "2026-12-21T16:20:12Z",
   "slot": "2026-12-21T20:20:00+04:00",
-  "state": "scheduled"
+  "state": "published",
+  "story_at": "2026-12-21T16:20:20Z"
  },
  "2026-12-22-zelda-direct-reminder-one-hour": {
   "forms": {
