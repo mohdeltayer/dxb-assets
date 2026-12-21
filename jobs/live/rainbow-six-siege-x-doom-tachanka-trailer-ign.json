@@ -8,7 +8,7 @@
  "skin_why": "genre shooter: its kit is not built yet (skins.KITS scifi, fantasy)",
  "built_by": "server-slip",
  "render_lane": "server",
- "out": "cards/2026-12/rainbow-six-siege-x-doom-tachanka-trailer-ign-reel-v1.mp4",
+ "out": "cards/2026-12/rainbow-six-siege-x-doom-tachanka-trailer-ign-reel-v2.mp4",
  "split_fallback": "ladder",
  "footage": [
   {
@@ -16,15 +16,6 @@
    "url": "https://assets.ign.com/videos/mediaconvert/2026/12/18/1280/f11fa25f-8fef-4389-85a0-664656c97017-1797631656.mp4",
    "referer": "https://www.ign.com/",
    "shows": "Doom Slayer (Tachanka Elite outfit), per the source: official teaser"
-  },
-  {
-   "file": "doom-doom-launch-trailer.mp4",
-   "steam": 379720,
-   "trailer": "DOOM Launch Trailer",
-   "start": 0,
-   "seconds": 90,
-   "trailer_id": "379720",
-   "game": "Doom"
   }
  ],
  "shots": [
@@ -159,7 +150,7 @@
   [
    0,
    7,
-   "المصدر: IGN، ولقطات من يوبيسوفت (Ubisoft) و Doom",
+   "المصدر: IGN، ولقطات من يوبيسوفت (Ubisoft)",
    {
     "size": 40,
     "band": true
@@ -296,5 +287,17 @@
   "latest_release": "2016-05-12",
   "actions": [],
   "secs": 0.6
- }
+ },
+ "rerender": {
+  "reason": "graphic",
+  "note": "cover and two body frames came from the added DOOM 2016 launch trailer (gore); only the official IGN teaser now, 2.0 to 49.0 s"
+ },
+ "blocked_add": [
+  [
+   "doom-doom-launch-trailer.mp4",
+   0,
+   90,
+   "gore"
+  ]
+ ]
 }
