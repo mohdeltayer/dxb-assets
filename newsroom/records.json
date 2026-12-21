@@ -1084,39 +1084,80 @@
   "forms": {
    "quick": {
     "slot": "2026-12-21T03:35:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": null,
+    "state": "published",
+    "via": "buffer"
+   }
+  },
+  "note": "quick live 2026-12-20T23:35:00Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-20T23:35:00Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2026-12-20T23:35:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-20T23:35:00Z",
+  "quick_at": "2026-12-20T23:35:00Z",
+  "since": "2026-12-20T23:35:00Z",
+  "slot": "2026-12-21T03:35:00+04:00",
+  "state": "quick_out",
+  "story_at": "2026-12-20T23:35:00Z"
+ },
+ "2026-12-21-sony-tariff-refund-lawsuit-dismissed-gamefile": {
+  "forms": {
+   "quick": {
+    "slot": "2026-12-21T05:20:00+04:00",
     "state": "scheduled"
    }
   },
-  "note": "story scheduled for None",
-  "since": "2026-12-20T23:14:22Z",
-  "slot": "2026-12-21T03:35:00+04:00",
-  "state": "scheduled"
- },
- "2026-12-21-sony-tariff-refund-lawsuit-dismissed-gamefile": {
-  "note": "held: risky: inbox card p2q-20261221-sony-tariff-ruling open since 00:13Z, 30 minute timer; copy edit and final view approved; next p2-quick run submits it unless Mohammad holds",
+  "note": "quick scheduled for 2026-12-21T05:20:00+04:00 (was: held)",
   "reason": "risky: inbox card p2q-20261221-sony-tariff-ruling open since 00:13Z, 30 minute timer; copy edit and final view approved; next p2-quick run submits it unless Mohammad holds",
-  "since": "2026-12-21T00:13:58Z",
-  "state": "held"
+  "since": "2026-12-21T01:09:34Z",
+  "slot": "2026-12-21T05:20:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-21-spider-man-2-steam-33-off-jan-4": {
   "forms": {
    "quick": {
     "slot": "2026-12-21T04:45:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": null,
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "story scheduled for None",
-  "since": "2026-12-21T00:13:46Z",
+  "note": "quick live 2026-12-21T00:45:00Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-21T00:45:00Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2026-12-21T00:45:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-21T00:45:00Z",
+  "quick_at": "2026-12-21T00:45:00Z",
+  "since": "2026-12-21T00:45:00Z",
   "slot": "2026-12-21T04:45:00+04:00",
-  "state": "scheduled"
+  "state": "quick_out",
+  "story_at": "2026-12-21T00:45:00Z"
  },
  "vampire-party": {
   "forms": {
