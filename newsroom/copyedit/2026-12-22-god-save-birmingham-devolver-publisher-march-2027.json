@@ -19,14 +19,39 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-21T22:31:31Z",
+   "by": "helper-sonnet-copy-reel-gs1",
+   "hash_read": "bae4cbeb1af9cfad6adfef84602adcb3265345dc59a4424a58417df508d8c6d8",
+   "claims": 10,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "unsupported",
+     "field": "headline",
+     "text": "تنضم إلى Devolver",
+     "why": "The source only lists Devolver Digital as publisher. It reports no joining, signing or new deal, so a reader would take this as a new development (possibly an acquisition)."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-21T22:31:50Z",
+   "by": "helper-sonnet-copy-reel-gs2",
+   "hash_read": "b36298d7eb230816958f782ccab6bdba308f759e91fd6866da1abe432e38f144",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
+ "event": "other",
  "approval": {
-  "id": "ce-ca2109c4ccef",
-  "hash": "ca2109c4ccefcd7cd591342161b845f7c08c726b8408b7e964b969d0506dd9cf",
-  "at": "2026-12-21T21:14:30Z",
-  "by": "helper-sonnet-copy-p2q-2",
-  "round": 2
- },
- "event": "other"
+  "id": "ce-b36298d7eb23",
+  "hash": "b36298d7eb230816958f782ccab6bdba308f759e91fd6866da1abe432e38f144",
+  "at": "2026-12-21T22:31:50Z",
+  "by": "helper-sonnet-copy-reel-gs2",
+  "round": 4
+ }
 }
