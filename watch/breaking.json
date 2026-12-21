@@ -1,10 +1,33 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-21T13:05:16Z",
- "seq": 2061,
+ "generated_at": "2026-12-21T13:25:05Z",
+ "seq": 2062,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 52278,
+   "source": "PlayStation (YouTube)",
+   "source_kind": "youtube",
+   "title": "CarX Drift Racing Online 2 - Release Date Announcement | PS5 Games",
+   "url": "https://www.youtube.com/watch?v=xnBhEvK_gvQ",
+   "published": "2026-12-21T13:00Z",
+   "first_seen": "2026-12-21T13:25:05Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i1.ytimg.com/vi/xnBhEvK_gvQ/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=xnBhEvK_gvQ"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 2062
+  }
+ ],
+ "recent": [
   {
    "id": 52277,
    "source": "PlayStation Blog",
@@ -41,9 +64,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 2061
-  }
- ],
- "recent": [
+  },
   {
    "id": 51961,
    "source": "PlayStation (YouTube)",
@@ -102,7 +123,7 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-21T13:05:14Z",
+  "last_poll_at": "2026-12-21T13:25:05Z",
   "sources_enabled": 112,
   "sources_ok": 110,
   "sources_failing": 0,
