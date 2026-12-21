@@ -1102,17 +1102,34 @@
   "forms": {
    "quick": {
     "slot": "2026-12-21T10:15:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": "2026-12-21T10:15:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "story scheduled for 2026-12-21T10:15:00+04:00",
-  "since": "2026-12-21T05:20:00Z",
+  "note": "quick live 2026-12-21T06:15:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-21T06:15:00Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2026-12-21T06:15:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-21T06:15:00Z",
+  "quick_at": "2026-12-21T06:15:00Z",
+  "since": "2026-12-21T06:15:00Z",
   "slot": "2026-12-21T10:15:00+04:00",
-  "state": "scheduled"
+  "state": "published",
+  "story_at": "2026-12-21T06:15:00Z"
  },
  "2026-12-21-gentle-mates-win-project-blender-phase-3-insidergaming": {
   "forms": {
@@ -1141,17 +1158,34 @@
   "forms": {
    "quick": {
     "slot": "2026-12-21T09:30:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": "2026-12-21T09:30:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "story scheduled for 2026-12-21T09:30:00+04:00",
-  "since": "2026-12-21T05:20:01Z",
+  "note": "quick live 2026-12-21T05:30:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-21T05:30:00Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2026-12-21T05:30:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-21T05:30:00Z",
+  "quick_at": "2026-12-21T05:30:00Z",
+  "since": "2026-12-21T05:30:00Z",
   "slot": "2026-12-21T09:30:00+04:00",
-  "state": "scheduled"
+  "state": "published",
+  "story_at": "2026-12-21T05:30:00Z"
  },
  "2026-12-21-gta-vi-completion-rate-11-percent-automaton": {
   "commission": "quick",
@@ -1223,13 +1257,37 @@
  },
  "2026-12-21-hyrule-warriors-age-of-calamity-switch-2-box-art-nintendolife": {
   "commission": "quick",
-  "since": "2026-12-21T06:11:26Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-21T11:00:00+04:00",
+    "state": "scheduled"
+   },
+   "story": {
+    "slot": "2026-12-21T11:00:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "story scheduled for 2026-12-21T11:00:00+04:00",
+  "since": "2026-12-21T06:17:23Z",
+  "slot": "2026-12-21T11:00:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-21-myst-rand-miller-retires-cyan-4gamer": {
   "commission": "quick",
-  "since": "2026-12-21T06:11:23Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-21T10:30:00+04:00",
+    "state": "scheduled"
+   },
+   "story": {
+    "slot": "2026-12-21T10:30:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "story scheduled for 2026-12-21T10:30:00+04:00",
+  "since": "2026-12-21T06:17:23Z",
+  "slot": "2026-12-21T10:30:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-21-pragmata-producer-beyond-one-game-nintendolife": {
   "commission": "quick",
@@ -1303,22 +1361,51 @@
   "forms": {
    "quick": {
     "slot": "2026-12-21T08:50:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": null,
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "story scheduled for None",
-  "since": "2026-12-21T03:20:38Z",
+  "note": "quick live 2026-12-21T04:50:00Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-21T04:50:00Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2026-12-21T04:50:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-21T04:50:00Z",
+  "quick_at": "2026-12-21T04:50:00Z",
+  "since": "2026-12-21T04:50:00Z",
   "slot": "2026-12-21T08:50:00+04:00",
-  "state": "scheduled"
+  "state": "quick_out",
+  "story_at": "2026-12-21T04:50:00Z"
  },
  "2026-12-21-rayman-legends-retold-hidden-message-removed-automaton": {
   "commission": "quick",
-  "since": "2026-12-21T06:11:25Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-21T10:45:00+04:00",
+    "state": "scheduled"
+   },
+   "story": {
+    "slot": "2026-12-21T10:45:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "story scheduled for 2026-12-21T10:45:00+04:00",
+  "since": "2026-12-21T06:17:23Z",
+  "slot": "2026-12-21T10:45:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-21-sony-tariff-refund-lawsuit-dismissed-gamefile": {
   "forms": {
@@ -1391,34 +1478,68 @@
   "forms": {
    "quick": {
     "slot": "2026-12-21T10:00:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": "2026-12-21T10:00:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "story scheduled for 2026-12-21T10:00:00+04:00",
-  "since": "2026-12-21T05:20:00Z",
+  "note": "quick live 2026-12-21T06:00:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-21T06:00:00Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2026-12-21T06:00:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-21T06:00:00Z",
+  "quick_at": "2026-12-21T06:00:00Z",
+  "since": "2026-12-21T06:00:00Z",
   "slot": "2026-12-21T10:00:00+04:00",
-  "state": "scheduled"
+  "state": "published",
+  "story_at": "2026-12-21T06:00:00Z"
  },
  "2026-12-21-uma-musume-service-resume-dec-23-inside-games": {
   "commission": "quick",
   "forms": {
    "quick": {
     "slot": "2026-12-21T09:45:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": "2026-12-21T09:45:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "story scheduled for 2026-12-21T09:45:00+04:00",
-  "since": "2026-12-21T05:20:01Z",
+  "note": "quick live 2026-12-21T05:45:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-21T05:45:00Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2026-12-21T05:45:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-21T05:45:00Z",
+  "quick_at": "2026-12-21T05:45:00Z",
+  "since": "2026-12-21T05:45:00Z",
   "slot": "2026-12-21T09:45:00+04:00",
-  "state": "scheduled"
+  "state": "published",
+  "story_at": "2026-12-21T05:45:00Z"
  },
  "2026-12-21-virtus-pro-parts-ways-pubg-ewc-roster-insidergaming": {
   "forms": {
