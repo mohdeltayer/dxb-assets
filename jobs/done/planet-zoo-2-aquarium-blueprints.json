@@ -47,57 +47,102 @@
  "shots": [
   [
    "planet-zoo-2-aquarium-blueprints-planet-zoo-2-feature-focus-awesome-aquatics-en.mp4",
-   "auto",
-   3.8,
-   null
+   96.51,
+   1.2,
+   [
+    [
+     0.0,
+     0.169
+    ]
+   ]
   ],
   [
    "planet-zoo-2-aquarium-blueprints-planet-zoo-2-feature-focus-awesome-aquatics-en.mp4",
-   "auto",
+   3.07,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.22
+    ]
+   ]
   ],
   [
    "planet-zoo-2-aquarium-blueprints-planet-zoo-2-feature-focus-awesome-aquatics-en.mp4",
-   "auto",
+   3.07,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.22
+    ]
+   ]
   ],
   [
    "planet-zoo-2-aquarium-blueprints-planet-zoo-2-feature-focus-awesome-aquatics-en.mp4",
-   "auto",
+   3.07,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.22
+    ]
+   ]
   ],
   [
    "planet-zoo-2-aquarium-blueprints-planet-zoo-2-feature-focus-awesome-aquatics-en.mp4",
-   "auto",
+   3.07,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.22
+    ]
+   ]
   ],
   [
    "planet-zoo-2-aquarium-blueprints-planet-zoo-2-feature-focus-awesome-aquatics-en.mp4",
-   "auto",
+   3.07,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.22
+    ]
+   ]
   ],
   [
    "planet-zoo-2-aquarium-blueprints-planet-zoo-2-feature-focus-awesome-aquatics-en.mp4",
-   "auto",
+   3.07,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.22
+    ]
+   ]
   ],
   [
    "planet-zoo-2-aquarium-blueprints-planet-zoo-2-feature-focus-awesome-aquatics-en.mp4",
-   "auto",
+   3.07,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.22
+    ]
+   ]
   ],
   [
    "planet-zoo-2-aquarium-blueprints-planet-zoo-2-feature-focus-awesome-aquatics-en.mp4",
-   "auto",
+   3.07,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.22
+    ]
+   ]
   ]
  ],
  "lines": [
@@ -166,13 +211,13 @@
  "source": "فرونتير (Frontier)",
  "date": "22 Dec 2026",
  "theme": "stylized",
- "style": null,
+ "style": "lines",
  "template": "trailer",
  "skin": "house",
  "cut": false,
  "track": [
   "planet-zoo-2-aquarium-blueprints-planet-zoo-2-feature-focus-awesome-aquatics-en.mp4",
-  0.0
+  96.51
  ],
  "track_from_first_shot": true,
  "angle": {
@@ -209,6 +254,14 @@
   "text_fit": {
    "result": "pass",
    "at": "2026-12-22T17:21:27Z"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-22T17:24:46Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-22T17:24:46Z"
   }
  },
  "stations_log": [
@@ -216,7 +269,67 @@
    "result": "pass",
    "at": "2026-12-22T17:21:27Z",
    "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-22T17:24:46Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-22T17:24:46Z",
+   "station": "assets"
   }
  ],
- "hook": "أحواض اللاعبين\nفي Planet Zoo 2"
+ "hook": "أحواض اللاعبين\nفي Planet Zoo 2",
+ "opener": {
+  "auto": true
+ },
+ "layout": "showcase",
+ "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+ "showcase_bg": "blur",
+ "showcase_rows": 3,
+ "showcase_fit": "full",
+ "story_blocks": true,
+ "head_size": 76,
+ "jingle": "launch",
+ "sound": "launch",
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "max_zoom": 2.0,
+ "freshness": {
+  "assets": [
+   {
+    "file": "planet-zoo-2-aquarium-blueprints-planet-zoo-2-feature-focus-awesome-aquatics-en.mp4",
+    "kind": "video",
+    "date": "2037-11-17",
+    "how": "steam upload stamp"
+   },
+   {
+    "file": "planet-zoo-2-aquarium-blueprints-planet-zoo-2-launch-trailer-en.mp4",
+    "kind": "video",
+    "date": "2026-10-13",
+    "how": "steam upload stamp"
+   },
+   {
+    "file": "planet-zoo-2-aquarium-blueprints-planet-zoo-2-gameplay-trailer-en.mp4",
+    "kind": "video",
+    "date": "2024-07-01",
+    "how": "steam upload stamp"
+   },
+   {
+    "file": "planet-zoo-2-aquarium-blueprints-planet-zoo-2-announce-trailer-en.mp4",
+    "kind": "video",
+    "date": "2026-05-28",
+    "how": "steam upload stamp"
+   }
+  ],
+  "latest_release": "2026-10-13",
+  "actions": [],
+  "secs": 0.8
+ }
 }
