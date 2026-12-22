@@ -1,0 +1,77 @@
+{
+ "story": "2026-12-22-kousai-toshi-key-steam-release.quick",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-22T13:19:11Z",
+   "by": "sonnet-viewer-3",
+   "file": "cards/quick/2026-12/2026-12-22-kousai-toshi-key-steam-release.jpg",
+   "sha": "70b7c18f1b96e5d8f90737f128ec9350e74f38185021eb5e5eaf47cc6336ff8a",
+   "cap_hash": "489323ddf3c63ccf96ad296a63df701d6bf51751bbf01f96e9ec00587090f456",
+   "believes": [
+    "Key's visual novel Kousai Toshi is now out on Steam",
+    "It has a 20% discount until 4 January 2027",
+    "It supports English, Japanese and Simplified Chinese",
+    "This is official, sourced to Steam"
+   ],
+   "faults": [
+    {
+     "kind": "cover",
+     "severity": "minor",
+     "where": "cover",
+     "text": "Digital Lounge watermark over the lower left of the key art",
+     "why": "It covers part of the logo's background graphic. The title, the subtitle and the characters stay readable.",
+     "owner": "picture"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "attribution",
+     "severity": "minor",
+     "where": "threads",
+     "text": "المصدر: Steam (بخصم 20% حتى 4 يناير 2027)",
+     "why": "The supplied Steam text does not mention the discount. The secondary source (Automaton) supports it: 20% from 21 December 2026 to 4 January 2027."
+    },
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "x",
+     "text": "دعم الإنجليزية واليابانية والصينية المبسطة (same line in threads)",
+     "why": "Voice acting is Japanese only and the captions do not say so. The language support stated is still correct."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-22T13:20:25Z",
+   "by": "sonnet-viewer-4",
+   "file": "cards/quick/2026-12/2026-12-22-kousai-toshi-key-steam-release.jpg",
+   "sha": "c331688c65bc21e729304ae00d66383b7e4a472db1b6e93d1db8df90013bc144",
+   "cap_hash": "489323ddf3c63ccf96ad296a63df701d6bf51751bbf01f96e9ec00587090f456",
+   "believes": [
+    "Key's visual novel Kousai Toshi is now available on Steam",
+    "It is 20% off until 4 January 2027",
+    "It supports English, Japanese and Simplified Chinese"
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "attribution",
+     "severity": "minor",
+     "where": "threads",
+     "text": "المصدر: Steam (also on the card), next to the 20% discount until 4 January 2027",
+     "why": "The Steam page text in SOURCE does not mention the discount; it comes from the secondary source (Automaton), which reports it as part of Key's announcement. The claim itself is supported."
+    }
+   ],
+   "result": "approved"
+  }
+ ],
+ "approval": {
+  "id": "fv-c331688c65-489323",
+  "sha": "c331688c65bc21e729304ae00d66383b7e4a472db1b6e93d1db8df90013bc144",
+  "cap_hash": "489323ddf3c63ccf96ad296a63df701d6bf51751bbf01f96e9ec00587090f456",
+  "file": "cards/quick/2026-12/2026-12-22-kousai-toshi-key-steam-release.jpg",
+  "at": "2026-12-22T13:20:25Z",
+  "by": "sonnet-viewer-4"
+ }
+}
