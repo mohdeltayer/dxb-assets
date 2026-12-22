@@ -1,0 +1,37 @@
+{
+ "story": "2026-12-22-steam-client-update-workshop-fix.quick",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-22T21:16:10Z",
+   "by": "a721e4ea3658770d5",
+   "file": "cards/quick/2026-12/2026-12-22-steam-client-update-workshop-fix.jpg",
+   "sha": "4330c7dfd01d6ef774aa9dc237d879cfd64c50aefd279dc642b229e38eedf52f",
+   "cap_hash": "439b7ef52a8ef146fcb7d74421c7bd07ec5448cc4b6b7fad91614871fe8518a1",
+   "believes": [
+    "Valve officially released a Steam client update",
+    "It fixes Workshop items showing as 0 B and downloading again",
+    "It fixes the Steam overlay not appearing in some older games on Windows"
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "caption",
+     "severity": "minor",
+     "where": "x",
+     "text": "يصلح ظهور عناصر Workshop بحجم 0 B وإعادة تنزيلها",
+     "why": "The source limits this to cases where the client started with an empty appcache/appinfo.vdf file; the caption (x and threads) omits that condition."
+    }
+   ],
+   "result": "approved"
+  }
+ ],
+ "approval": {
+  "id": "fv-4330c7dfd0-439b7e",
+  "sha": "4330c7dfd01d6ef774aa9dc237d879cfd64c50aefd279dc642b229e38eedf52f",
+  "cap_hash": "439b7ef52a8ef146fcb7d74421c7bd07ec5448cc4b6b7fad91614871fe8518a1",
+  "file": "cards/quick/2026-12/2026-12-22-steam-client-update-workshop-fix.jpg",
+  "at": "2026-12-22T21:16:10Z",
+  "by": "a721e4ea3658770d5"
+ }
+}
