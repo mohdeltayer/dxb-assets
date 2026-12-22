@@ -7,11 +7,16 @@
   "last": {}
  },
  "date": {
-  "state": "working",
-  "story": "الإعلان عن لعبة\nلعبة So Much Tea",
-  "since": "2026-12-22T00:15:18Z",
+  "state": "idle",
+  "story": "",
+  "since": null,
   "queue": [],
-  "last": {}
+  "last": {
+   "story": "الإعلان عن لعبة\nلعبة So Much Tea",
+   "result": "pass",
+   "note": "deadline 22 Dec 22:16Z (24 h from the first report, 22 h 00 min left)",
+   "at": "2026-12-22T00:15:34Z"
+  }
  },
  "score": {
   "state": "idle",
@@ -25,7 +30,12 @@
   "story": "",
   "since": null,
   "queue": [],
-  "last": {}
+  "last": {
+   "story": "الإعلان عن لعبة\nلعبة So Much Tea",
+   "result": "pass",
+   "note": "publer gate (build, server: repository logs and snapshot, 17 posts): 2026-12-22-so-much-tea-announcement-steam: no scheduled or recent post of this story, game and topic",
+   "at": "2026-12-22T00:15:34Z"
+  }
  },
  "route": {
   "state": "idle",
@@ -42,10 +52,12 @@
   "last": {}
  },
  "template": {
-  "state": "idle",
-  "story": "",
-  "since": null,
-  "queue": [],
+  "state": "working",
+  "story": "الإعلان عن لعبة\nلعبة So Much Tea",
+  "since": "2026-12-22T00:15:57Z",
+  "queue": [
+   "2026-12-22-so-much-tea-announcement-steam"
+  ],
   "last": {}
  },
  "brief": {
@@ -85,15 +97,11 @@
  },
  "build": {
   "state": "waiting",
-  "story": "لعبة SAKAMOTO DAYS POCKET\nلعبة هواتف جديدة",
+  "story": "تدافع Epic عن منع\nتدريب AI على Fortnite",
   "since": null,
-  "queue": [
-   "2026-12-21-epic-bans-ai-training-fortnite-terms-ign-r3",
-   "2026-12-21-epic-bans-ai-training-fortnite-terms-ign-r5",
-   "2026-12-21-epic-bans-ai-training-fortnite-terms-ign-r6"
-  ],
+  "queue": [],
   "last": {},
-  "why": "2026-12-19-sakamoto-days-pocket-preregistration-chrono-studio: no copy edit approval yet (state pending)"
+  "why": "2026-12-21-epic-bans-ai-training-fortnite-terms-ign-r6: no copy edit approval yet (state pending)"
  },
  "final": {
   "state": "idle",
@@ -105,7 +113,7 @@
  "schedule": {
   "state": "working",
   "story": "استوديو nWay يغلق أبوابه\nبعد Power Rangers",
-  "since": "2026-12-22T00:15:16Z",
+  "since": "2026-12-22T00:15:57Z",
   "queue": [
    "2026-12-14-nway-studio-shutting-down-power-rangers-ign",
    "2026-12-15-until-dawn-2-30fps-all-ps5-no-graphics-modes-playstation",

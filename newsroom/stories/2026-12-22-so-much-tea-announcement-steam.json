@@ -40,5 +40,31 @@
   "threads": "رسمي: أعلن استوديو BURG ENTERTAINMENT عن لعبة So Much Tea بعرض إعلاني.\n\nهي لعبة محاكاة هادئة بمنظور الشخص الأول، تقطف فيها أوراق الشاي بيدك ثم تجففها وتفرزها وتبيع الشاي للأرواح، وتستعين بمساعدين من الحيوانات.\n\nقادمة إلى PC، ولم يُعلن موعدها بعد.\n\nالمصدر: صفحة اللعبة على Steam\nhttps://store.steampowered.com/app/5773860/",
   "quick_x": "رسمي: الإعلان عن So Much Tea، لعبة محاكاة هادئة بمنظور الشخص الأول على PC، تقطف فيها أوراق الشاي وتبيع الشاي للأرواح.",
   "quick_threads": "رسمي: أعلن استوديو BURG ENTERTAINMENT عن لعبة So Much Tea بعرض إعلاني.\n\nهي لعبة محاكاة هادئة بمنظور الشخص الأول، تقطف فيها أوراق الشاي بيدك ثم تجففها وتفرزها وتبيع الشاي للأرواح، وتستعين بمساعدين من الحيوانات.\n\nقادمة إلى PC، ولم يُعلن موعدها بعد.\n\nالمصدر: صفحة اللعبة على Steam\nhttps://store.steampowered.com/app/5773860/"
- }
+ },
+ "stations": {
+  "date": {
+   "result": "pass",
+   "at": "2026-12-22T00:15:34Z",
+   "what": "deadline 22 Dec 22:16Z (24 h from the first report, 22 h 00 min left)"
+  },
+  "duplicate": {
+   "result": "pass",
+   "at": "2026-12-22T00:15:34Z",
+   "what": "publer gate (build, server: repository logs and snapshot, 17 posts): 2026-12-22-so-much-tea-announcement-steam: no scheduled or recent post of this story, game and topic"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "pass",
+   "at": "2026-12-22T00:15:34Z",
+   "what": "deadline 22 Dec 22:16Z (24 h from the first report, 22 h 00 min left)",
+   "station": "date"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-22T00:15:34Z",
+   "what": "publer gate (build, server: repository logs and snapshot, 17 posts): 2026-12-22-so-much-tea-announcement-steam: no scheduled or recent post of this story, game and topic",
+   "station": "duplicate"
+  }
+ ]
 }
