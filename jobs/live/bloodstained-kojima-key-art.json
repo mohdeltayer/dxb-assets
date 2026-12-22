@@ -7,7 +7,9 @@
  "skin": "house",
  "cut": false,
  "track_from_first_shot": true,
- "opener": {},
+ "opener": {
+  "auto": true
+ },
  "layout": "showcase",
  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
  "showcase_bg": "blur",
@@ -15,8 +17,8 @@
  "showcase_fit": "full",
  "story_blocks": true,
  "head_size": 76,
- "style": null,
- "jingle": "neon",
+ "style": "lines",
+ "jingle": "neon_c",
  "max_zoom": 2.0,
  "name": "bloodstained-kojima-key-art",
  "story": "2026-12-22-bloodstained-scarlet-engagement-kojima-key-art",
@@ -47,7 +49,7 @@
   [
    "bloodstained-tgs.mp4",
    3.6,
-   3.2,
+   3.02,
    [
     [
      0.0,
@@ -57,7 +59,7 @@
   ],
   [
    "bloodstained-tgs.mp4",
-   9.6,
+   9.14,
    2.4,
    [
     [
@@ -91,7 +93,7 @@
   [
    "bloodstained-tgs.mp4",
    54.2,
-   3.6,
+   2.11,
    [
     [
      0.0,
@@ -128,7 +130,7 @@
    1,
    [
     [
-     "تعاونت الفنانة من جديد مع كوجي إيغاراشي\n(Koji Igarashi)، صانع Bloodstained.",
+     "تعاونت الفنانة من جديد\nمع Koji Igarashi،\nصانع Bloodstained.",
      {
       "size": 54
      }
@@ -140,7 +142,7 @@
    4,
    [
     [
-     "وتعرف الفنانة برسومها لسلسلة Castlevania،\nوتعود للعمل مع كوجي إيغاراشي (Koji Igarashi).",
+     "وتعرف الفنانة برسومها\nلسلسلة Castlevania، وتعود للعمل\nمع Koji Igarashi.",
      {
       "size": 54
      }
@@ -152,7 +154,7 @@
    6,
    [
     [
-     "ومن المقرر أن تصدر اللعبة في 2027\nعلى PS5 وعلى Xbox Series X|S وعلى PC.",
+     "ومن المقرر أن تصدر\nاللعبة في 2027 على PS5\nوعلى Xbox Series X|S وعلى PC.",
      {
       "size": 54
      }
@@ -171,7 +173,7 @@
    }
   ]
  ],
- "spoken": "تعاونت الفنانة من جديد مع كوجي إيغاراشي (Koji Igarashi)، صانع Bloodstained. وتعرف الفنانة برسومها لسلسلة Castlevania، وتعود للعمل مع كوجي إيغاراشي (Koji Igarashi). ومن المقرر أن تصدر اللعبة في 2027 على PS5 وعلى Xbox Series X|S وعلى PC.",
+ "spoken": "تعاونت الفنانة من جديد مع Koji Igarashi، صانع Bloodstained. وتعرف الفنانة برسومها لسلسلة Castlevania، وتعود للعمل مع Koji Igarashi. ومن المقرر أن تصدر اللعبة في 2027 على PS5 وعلى Xbox Series X|S وعلى PC.",
  "headline": "رسمت Ayami Kojima\nبطلي Bloodstained",
  "opener_hook": "رسمت Ayami Kojima\nبطلي Bloodstained",
  "hook_short": "رسمت Ayami Kojima\nبطلي Bloodstained",
@@ -204,5 +206,65 @@
   "credit on every clip": "yes",
   "sound": "yes: trailer sound",
   "picture matches the lines": "yes: the named game's own trailer"
+ },
+ "text_fit": {
+  "fitted": true,
+  "result": "fixed"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fixed",
+   "at": "2026-12-22T22:43:31Z",
+   "what": "lines 1-3: re-broken at whole clauses; lines 1-3: a long clause re-broken at a phrase boundary; lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-22T22:43:36Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-22T22:43:37Z"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fixed",
+   "at": "2026-12-22T22:43:31Z",
+   "what": "lines 1-3: re-broken at whole clauses; lines 1-3: a long clause re-broken at a phrase boundary; lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-22T22:43:36Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-22T22:43:37Z",
+   "station": "assets"
+  }
+ ],
+ "names_to_review": [
+  "Koji Igarashi"
+ ],
+ "sound": "neon_c",
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "freshness": {
+  "assets": [
+   {
+    "file": "bloodstained-tgs.mp4",
+    "kind": "video",
+    "date": "2026-09-14",
+    "how": "steam upload stamp"
+   }
+  ],
+  "latest_release": null,
+  "actions": [],
+  "secs": 0.5
  }
 }
