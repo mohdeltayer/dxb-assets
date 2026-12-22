@@ -1,0 +1,46 @@
+{
+ "story": "2026-12-22-nintendo-museum-zelda-stained-glass-goods.quick",
+ "state": "sent_back",
+ "rounds": [
+  {
+   "at": "2026-12-22T08:15:45Z",
+   "by": "a9384794",
+   "file": "cards/quick/2026-12/2026-12-22-nintendo-museum-zelda-stained-glass-goods.jpg",
+   "sha": "9d6eed688d73fb5da8bee30d19c1cad9debb3de8789110328b4e171f7196591d",
+   "cap_hash": "3788922fd2d97ff6fa0239ee94300e67ae688cfa1f4ae8dd2b677797dc39c41d",
+   "believes": [
+    "Nintendo is holding, or has announced, a Legend of Zelda Direct presentation on 22 December 2026",
+    "Nintendo itself is the source of the news in the picture",
+    "Only from the caption: the Nintendo Museum starts selling new goods on 23 December inspired by its Zelda stained glass"
+   ],
+   "faults": [
+    {
+     "kind": "wrong_game",
+     "severity": "blocking",
+     "where": "cover",
+     "text": "THE LEGEND OF ZELDA logo, 'Direct' badge, 2026.12.22",
+     "why": "This is art for a Zelda Direct broadcast, a different subject from museum merchandise. The source mentions no Direct. A first-time viewer would believe the news is a Zelda Direct today. No museum, stained glass or goods appear.",
+     "owner": "assets"
+    },
+    {
+     "kind": "unsupported",
+     "severity": "blocking",
+     "where": "frame 0s",
+     "text": "Direct 2026.12.22 as the only large content, with no Arabic headline",
+     "why": "The picture asserts an event and date the source does not support, and nothing on screen says the story is about goods going on sale at the Nintendo Museum on 23 December.",
+     "owner": "copy_edit"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "attribution",
+     "severity": "minor",
+     "where": "frame 0s",
+     "text": "المصدر: Nintendo",
+     "why": "The captions and source link credit Famitsu. The source does quote a Nintendo Museum notice, but the on-screen credit reads as if it covers the Direct art and differs from the captions."
+    }
+   ],
+   "result": "sent_back"
+  }
+ ]
+}
