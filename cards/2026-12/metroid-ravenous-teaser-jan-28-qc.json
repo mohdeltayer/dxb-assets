@@ -1,6 +1,6 @@
 {
  "name": "metroid-ravenous-teaser-jan-28",
- "out": "cards/2026-12/metroid-ravenous-teaser-jan-28-reel-v3.mp4",
+ "out": "cards/2026-12/metroid-ravenous-teaser-jan-28-reel-v4.mp4",
  "verdict": "pass",
  "warnings": [
   {
@@ -24,8 +24,8 @@
    "why": "kept: mostly empty (93%); soft or blurred (1.9); source text: NINTENDO; source text: NINTENDO NINTENDO; source text: NINTENDO SWITCH NINTENDO SWITCH; too dark"
   }
  ],
- "job_to_pass_min": 3.7,
- "at": "2026-12-22T04:21:31Z",
+ "job_to_pass_min": 4.4,
+ "at": "2026-12-22T04:27:48Z",
  "findings": [],
  "notes": [
   "length 2.4 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
@@ -34,13 +34,128 @@
  ],
  "autofixed": [
   {
-   "where": "text fit",
-   "rule": "text_fit",
-   "what": "fallback: fallback: the fit left a line empty; the lines kept as written"
+   "where": "shot 0",
+   "rule": "shot_timing",
+   "what": "trimmed to 2.38 s, the clean part before the scene cut at 2.42 s",
+   "before": [
+    "metroid-ravenous-teaser.mp4",
+    0.0,
+    15.0,
+    [
+     [
+      0.0,
+      0.458
+     ],
+     [
+      1.45,
+      0.224
+     ],
+     [
+      2.417,
+      0.184
+     ],
+     [
+      3.117,
+      0.484
+     ],
+     [
+      3.817,
+      0.626
+     ],
+     [
+      5.117,
+      0.442
+     ],
+     [
+      5.967,
+      0.41
+     ],
+     [
+      6.533,
+      0.396
+     ],
+     [
+      7.333,
+      0.043
+     ],
+     [
+      8.0,
+      0.106
+     ],
+     [
+      8.833,
+      0.413
+     ],
+     [
+      12.567,
+      0.479
+     ]
+    ]
+   ],
+   "after": [
+    "metroid-ravenous-teaser.mp4",
+    0.0,
+    2.38,
+    [
+     [
+      0.0,
+      0.458
+     ],
+     [
+      1.45,
+      0.224
+     ],
+     [
+      2.417,
+      0.184
+     ],
+     [
+      3.117,
+      0.484
+     ],
+     [
+      3.817,
+      0.626
+     ],
+     [
+      5.117,
+      0.442
+     ],
+     [
+      5.967,
+      0.41
+     ],
+     [
+      6.533,
+      0.396
+     ],
+     [
+      7.333,
+      0.043
+     ],
+     [
+      8.0,
+      0.106
+     ],
+     [
+      8.833,
+      0.413
+     ],
+     [
+      12.567,
+      0.479
+     ]
+    ]
+   ]
+  },
+  {
+   "where": "shot 0",
+   "rule": "fill",
+   "what": "12.62 s shorter in all: no neighbouring shot stays clean with the time"
   }
  ],
- "job_sha": "b224d95a181cd395aab7518da88e20c6d0d57c28",
- "dispatches": 3,
+ "job_sha": "f12c283e1aeaae21491a44d92d6aa36d9429cf37",
+ "dispatches": 4,
  "source_summary": {
   "min_height": 1080,
   "max_zoom": 0.56,
@@ -68,13 +183,13 @@
  "stage_minutes": {
   "queue": 0.03,
   "setup": 0.1,
-  "fetch": 0.03,
-  "shots": 0.12,
-  "checks": 0.73,
-  "render": 1.41,
+  "fetch": 0.02,
+  "shots": 0.42,
+  "checks": 1.04,
+  "render": 1.22,
   "after": 0.15,
   "upload": 0.05,
-  "job": 2.45
+  "job": 2.87
  },
  "job_after_autofix": {
   "name": "metroid-ravenous-teaser-jan-28",
@@ -248,10 +363,10 @@
   "person_photo": "none",
   "subject_person": null,
   "lowres_ok": "the supplied 1920x1080 teaser, looked at",
-  "out": "cards/2026-12/metroid-ravenous-teaser-jan-28-reel-v3.mp4",
+  "out": "cards/2026-12/metroid-ravenous-teaser-jan-28-reel-v4.mp4",
   "rerender": {
-   "reason": "layout_cover_and_backdrop",
-   "note": "third dispatch: the showcase layout with a blank line holder, so the teaser runs uncut over the blurred backdrop with no text under it (renderer refused an empty lines list)"
+   "reason": "factual_error",
+   "note": "v3 ran only 2.4 s of the 15 s teaser; v4 runs the whole teaser uncut with its own sound"
   },
   "note": "Mohammad's T0 (inbox card adv-20261222-t0-metroid-ravenous-teaser): the supplied teaser uncut with its own sound, no story lines under the video.",
   "sound": "launch",
@@ -268,11 +383,11 @@
    },
    "assets": {
     "result": "pass",
-    "at": "2026-12-22T02:32:19Z"
+    "at": "2026-12-22T04:24:52Z"
    },
    "text_fit": {
     "result": "fallback",
-    "at": "2026-12-22T04:18:57Z",
+    "at": "2026-12-22T04:24:50Z",
     "what": "fallback: the fit left a line empty; the lines kept as written"
    }
   },
@@ -292,6 +407,17 @@
     "at": "2026-12-22T04:18:57Z",
     "what": "fallback: the fit left a line empty; the lines kept as written",
     "station": "text_fit"
+   },
+   {
+    "result": "fallback",
+    "at": "2026-12-22T04:24:50Z",
+    "what": "fallback: the fit left a line empty; the lines kept as written",
+    "station": "text_fit"
+   },
+   {
+    "result": "pass",
+    "at": "2026-12-22T04:24:52Z",
+    "station": "assets"
    }
   ],
   "freshness": {
