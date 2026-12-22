@@ -1,6 +1,6 @@
 {
  "story": "2026-12-22-ace-combat-8-original-soundtrack-cd-2027",
- "state": "sent_back",
+ "state": "approved",
  "rounds": [
   {
    "at": "2026-12-22T15:51:08Z",
@@ -94,6 +94,51 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-22T18:56:30Z",
+   "by": "sonnet-fv-ace1",
+   "file": "cards/2026-12/ace-combat-8-soundtrack-cd-2027-reel-v3.mp4",
+   "sha": "17b11295c6bd1873e000459504776825e79a440e2b418f291b8b6bb142d2138f",
+   "cap_hash": "b7396a136c8f39434732926331ef7061f92edde8eaa277b8a9bb419b12e2ff7b",
+   "believes": [
+    "Bandai Namco officially announced that the ACE COMBAT 8: WINGS OF THEVE soundtrack will be released on CD in 2027",
+    "It is a 6-CD set with more than 100 tracks",
+    "The music ranges across orchestral, folk and rock"
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "cover",
+     "severity": "minor",
+     "where": "cover",
+     "text": "أقراص موسيقى لعبة ACE COMBAT",
+     "why": "The cover omits the number 8. The headline in later frames and all captions name ACE COMBAT 8."
+    },
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 3.0s",
+     "text": "ACE COMBAT 30th ANNIVERSARY emblem",
+     "why": "A series anniversary badge that the source does not mention. A viewer might link the CD set to the anniversary, but no on-screen text claims it."
+    },
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "frame 8.0s",
+     "text": "تضم المجموعة 6 أقراص CD وأكثر من 100 مقطوعة",
+     "why": "The body text is very faint in what looks like a fade transition. The same sentence is clear at 10.5s and 13.0s."
+    }
+   ],
+   "result": "approved"
   }
- ]
+ ],
+ "approval": {
+  "id": "fv-17b11295c6-b7396a",
+  "sha": "17b11295c6bd1873e000459504776825e79a440e2b418f291b8b6bb142d2138f",
+  "cap_hash": "b7396a136c8f39434732926331ef7061f92edde8eaa277b8a9bb419b12e2ff7b",
+  "file": "cards/2026-12/ace-combat-8-soundtrack-cd-2027-reel-v3.mp4",
+  "at": "2026-12-22T18:56:30Z",
+  "by": "sonnet-fv-ace1"
+ }
 }
