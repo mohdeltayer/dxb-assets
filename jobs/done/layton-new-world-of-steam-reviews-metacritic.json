@@ -9,6 +9,14 @@
  "out": "cards/2026-12/layton-new-world-of-steam-reviews-metacritic-reel-v1.mp4",
  "footage": [
   {
+   "file": "layton-new-world-of-steam-reviews-metacritic-fresh-trailer.mp4",
+   "steam": 3384600,
+   "trailer": "Trailer",
+   "start": 0,
+   "seconds": 120,
+   "published": "2036-10-23"
+  },
+  {
    "file": "layton-launch-trailer.mp4",
    "steam": 3384600,
    "trailer": "Launch Traier",
@@ -18,8 +26,8 @@
  "shots": [
   [
    "layton-launch-trailer.mp4",
-   46.0,
-   2.8,
+   46.87,
+   1.93,
    [
     [
      0,
@@ -30,7 +38,7 @@
   [
    "layton-launch-trailer.mp4",
    6.0,
-   2.6,
+   2.04,
    [
     [
      0,
@@ -41,7 +49,7 @@
   [
    "layton-launch-trailer.mp4",
    20.5,
-   2.6,
+   1.74,
    [
     [
      0,
@@ -52,7 +60,7 @@
   [
    "layton-launch-trailer.mp4",
    22.5,
-   2.6,
+   2.11,
    [
     [
      0,
@@ -62,8 +70,8 @@
   ],
   [
    "layton-launch-trailer.mp4",
-   26.0,
-   2.6,
+   26.64,
+   1.96,
    [
     [
      0,
@@ -74,7 +82,7 @@
   [
    "layton-launch-trailer.mp4",
    38.0,
-   2.6,
+   1.26,
    [
     [
      0,
@@ -85,7 +93,7 @@
   [
    "layton-launch-trailer.mp4",
    72.0,
-   2.4,
+   1.89,
    [
     [
      0,
@@ -96,7 +104,7 @@
   [
    "layton-launch-trailer.mp4",
    126.0,
-   2.4,
+   2.91,
    [
     [
      0,
@@ -166,8 +174,8 @@
   ]
  ],
  "spoken": "نالت لعبة الألغاز معدل 78 على Metacritic بنسخة Switch 2. أما نسخة PC فمعدلها 77، بحسب موقع Game*Spark. ويشيد النقاد بتنوع الألغاز والموسيقى، مع ملاحظات على القصة.",
- "headline": "Professor Layton الجديدة\nتنال تقييمات إيجابية",
- "label": "تقرير",
+ "headline": "لعبة Professor Layton الجديدة\nتنال تقييمات إيجابية",
+ "label": "التقييمات",
  "game": "Professor Layton and the New World of Steam",
  "game_short": "Professor Layton",
  "game_key": "professor layton and the new world of steam",
@@ -186,13 +194,13 @@
  "source": "المصدر: Game*Spark",
  "date": "2026-12-22",
  "theme": "cold",
- "style": null,
+ "style": "lines",
  "template": "trailer",
  "skin": "house",
  "cut": false,
  "track": [
   "layton-launch-trailer.mp4",
-  20.0
+  46.0
  ],
  "track_from_first_shot": true,
  "angle": {
@@ -222,7 +230,7 @@
  },
  "layout": "showcase",
  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
- "showcase_bg": "flat",
+ "showcase_bg": "blur",
  "showcase_rows": 3,
  "head_size": 76,
  "jingle": "stats",
@@ -235,5 +243,68 @@
  ],
  "opener_hook": "تقييمات لعبة\nProfessor Layton",
  "hook_short": "تقييمات لعبة\nProfessor Layton",
- "new_game": false
+ "new_game": false,
+ "text_fit": {
+  "fitted": true,
+  "result": "pass"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "pass",
+   "at": "2026-12-22T12:38:18Z",
+   "what": "cover hook: no form fits two lines by the estimate; the cover's own font check decides"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-22T12:38:23Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-22T12:38:23Z"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "pass",
+   "at": "2026-12-22T12:38:18Z",
+   "what": "cover hook: no form fits two lines by the estimate; the cover's own font check decides",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-22T12:38:23Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-22T12:38:23Z",
+   "station": "assets"
+  }
+ ],
+ "showcase_fit": "full",
+ "story_blocks": true,
+ "label_was": "تقرير",
+ "sound": "stats",
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "max_zoom": 2.0,
+ "freshness": {
+  "assets": [
+   {
+    "file": "layton-launch-trailer.mp4",
+    "kind": "video",
+    "date": "2024-09-27",
+    "how": "steam upload stamp"
+   }
+  ],
+  "latest_release": "2026-12-09",
+  "actions": [
+   "newer official trailer first: «Trailer» (2036-10-23); older than the release (2026-12-09): layton-launch-trailer.mp4"
+  ],
+  "secs": 0.9
+ }
 }
