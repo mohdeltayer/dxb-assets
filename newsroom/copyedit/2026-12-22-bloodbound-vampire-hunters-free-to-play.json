@@ -1,0 +1,41 @@
+{
+ "story": "2026-12-22-bloodbound-vampire-hunters-free-to-play",
+ "state": "sent_back",
+ "rounds": [
+  {
+   "at": "2026-12-22T17:16:48Z",
+   "by": "helper-a94fa951",
+   "hash_read": "ac614e13c484c41502e2acbd085b7aa2077a56f33c03819dd3d5b3eeba9caa8c",
+   "claims": 4,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "unsupported",
+     "field": "post_threads",
+     "text": "https://store.steampowered.com/app/909750/",
+     "why": "The source never gives app ID 909750 or this store page (it gives a Steam news group link and an announcement link), so the «المصدر: Steam» link cannot be confirmed to be this game's page. Use a link from the source, or confirm the app ID outside this read."
+    },
+    {
+     "kind": "unsupported",
+     "field": "post_quick_threads",
+     "text": "https://store.steampowered.com/app/909750/",
+     "why": "The source never gives app ID 909750 or this store page (it gives a Steam news group link and an announcement link), so the «المصدر: Steam» link cannot be confirmed to be this game's page. Use a link from the source, or confirm the app ID outside this read."
+    },
+    {
+     "kind": "number",
+     "field": "post_threads",
+     "text": "909750",
+     "why": "not found in the source text (not cleared by the reader)"
+    },
+    {
+     "kind": "number",
+     "field": "post_quick_threads",
+     "text": "909750",
+     "why": "not found in the source text (not cleared by the reader)"
+    }
+   ],
+   "result": "sent_back"
+  }
+ ],
+ "event": "other"
+}
