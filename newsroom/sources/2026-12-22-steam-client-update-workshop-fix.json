@@ -1,0 +1,14 @@
+{
+ "story": "2026-12-22-steam-client-update-workshop-fix",
+ "pages": [
+  {
+   "url": "https://store.steampowered.com/news/app/593110/view/760708993051002418",
+   "role": "primary",
+   "name": "Steam",
+   "fetched_at": "2026-12-22T21:14:08Z",
+   "chars": 909,
+   "text": "Steam Client Update - December 22nd\n[p]A new Steam Client update has been released and will be automatically downloaded.[/p][p][/p][p][b]General[/b][/p][list][*][p]Fixed an issue where Steam Workshop items could show as 0 B and download again, or not be recognized by games, when the Steam client started with an empty appcache/appinfo.vdf file. This seems to be caused by some third-party tools that are badly holding/recreating this file.[/p][/*][*][p]Fixed a case where the initial page load fails when Start Up Location is not set to Library.[/p][/*][/list][p][/p][p][b]Windows[/b][/p][list][*][p]Fixed a case where the in-game overlay might not show up on older games that first render a launcher/startup logo with DirectDraw then later create a 3D surface.[/p][/*][/list][p][/p][p][b]Linux[/b][/p][list][*][p]Fixed Vulkan crashes launching Proton games when running Steam through Flatpak.[/p][/*][/list]",
+   "via": "added"
+  }
+ ]
+}
