@@ -56,6 +56,45 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-22T00:28:07Z",
+   "by": "helper-sonnet-fv-r6b",
+   "file": "cards/2026-12/rainbow-six-siege-x-doom-tachanka-trailer-ign-reel-v2.mp4",
+   "sha": "ea059cef1357ebaecd8bfac951409e3bb0d097653b01799716934166478e77b9",
+   "cap_hash": "04558e9889a479652f5e040d38a3de9d1b8fcda406c54b2255a5199df80b92a3",
+   "believes": [
+    "Rainbow Six Siege has a crossover with Doom that gives Tachanka a Doom Slayer Elite outfit, with a themed gadget and weapon",
+    "The first look came in a teaser trailer published on IGN",
+    "From the cover alone: the Doom Slayer outfit, or something coming to R6 Siege, is this bloody skull-headed cyborg monster"
+   ],
+   "faults": [
+    {
+     "kind": "cover",
+     "severity": "blocking",
+     "where": "cover",
+     "text": "Skull-headed Doom demon with shoulder cannons (looks like a Revenant from Doom 2016) under «زي Doom Slayer في R6 Siege»",
+     "why": "The cover shows an enemy monster from a Doom game, not the Doom Slayer, Tachanka or Rainbow Six Siege. A first-time viewer would take this creature for the outfit or for R6 Siege content, which the source does not support.",
+     "owner": "picture"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "graphic",
+     "severity": "minor",
+     "where": "cover",
+     "text": "Bloody red skull, blood spatter on the armour and exposed intestines below the chest plate",
+     "why": "Clear blood and gore on the thumbnail. Rated minor only because the packet's blocking list does not include graphic content; it should be removed along with the wrong-subject cover."
+    },
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 5.5s",
+     "text": "ESRB 'MATURE 17+' rating card (Blood, Drug Reference, Strong Language, Violence) fills the footage window",
+     "why": "A trailer rating slate instead of footage, shown under the line about Tachanka's outfit. It shows no actual blood, but it adds nothing and mentions blood and drugs."
+    }
+   ],
+   "result": "sent_back"
   }
  ]
 }
