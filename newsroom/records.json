@@ -2587,17 +2587,27 @@
   "forms": {
    "quick": {
     "slot": "2026-12-22T08:00:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": "2026-12-22T08:00:00+04:00",
     "state": "scheduled"
    }
   },
-  "note": "story scheduled for 2026-12-22T08:00:00+04:00",
-  "since": "2026-12-22T02:19:47Z",
+  "note": "quick live 2026-12-22T04:00:10Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-22T04:00:10Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-22T04:00:10Z",
+  "quick_at": "2026-12-22T04:00:10Z",
+  "since": "2026-12-22T04:00:10Z",
   "slot": "2026-12-22T08:00:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-22-ancient-magic-switch-delayed-jan-14-gonintendo": {
   "commission": "quick",
@@ -2655,17 +2665,27 @@
   "forms": {
    "quick": {
     "slot": "2026-12-22T08:17:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": "2026-12-22T17:45:00+04:00",
     "state": "scheduled"
    }
   },
-  "note": "story scheduled for 2026-12-22T17:45:00+04:00",
-  "since": "2026-12-22T03:22:40Z",
+  "note": "quick live 2026-12-22T04:17:02Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-22T04:17:02Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-22T04:17:02Z",
+  "quick_at": "2026-12-22T04:17:02Z",
+  "since": "2026-12-22T04:17:02Z",
   "slot": "2026-12-22T17:45:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-22-bleszinski-devs-use-ai-scarlet-letter-vgc": {
   "commission": "quick",
@@ -2770,13 +2790,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-22T07:50:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-22T07:50:00+04:00 (was: building)",
-  "since": "2026-12-21T22:22:41Z",
+  "note": "quick live 2026-12-22T03:50:02Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-22T03:50:02Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-22T03:50:02Z",
+  "quick_at": "2026-12-22T03:50:02Z",
+  "since": "2026-12-22T03:50:02Z",
   "slot": "2026-12-22T07:50:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-22-crimson-desert-support-through-2027-gamerant": {
   "commission": "reel",
@@ -2807,8 +2837,20 @@
  },
  "2026-12-22-cyberconnect2-midwest-furfest-talk-famitsu": {
   "commission": "quick",
-  "since": "2026-12-22T04:13:04Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-22T09:07:00+04:00",
+    "state": "scheduled"
+   },
+   "story": {
+    "slot": "2026-12-22T20:30:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "story scheduled for 2026-12-22T20:30:00+04:00",
+  "since": "2026-12-22T04:22:02Z",
+  "slot": "2026-12-22T20:30:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-22-cybersprawl-survivors-party-mode-sale-jan-4-steam": {
   "commission": "quick",
@@ -2832,13 +2874,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-22T07:30:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-22T07:30:00+04:00 (was: building)",
-  "since": "2026-12-21T22:16:53Z",
+  "note": "quick live 2026-12-22T03:30:20Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-22T03:30:20Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-22T03:30:20Z",
+  "quick_at": "2026-12-22T03:30:20Z",
+  "since": "2026-12-22T03:30:20Z",
   "slot": "2026-12-22T07:30:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-22-epic-free-mahjong-roguelike-until-dec-23-denfaminico": {
   "commission": "quick",
@@ -2859,8 +2911,20 @@
  },
  "2026-12-22-famitsu-game-of-the-year-2026-creators-vote": {
   "commission": "quick",
-  "since": "2026-12-22T04:13:03Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-22T08:29:00+04:00",
+    "state": "scheduled"
+   },
+   "story": {
+    "slot": "2026-12-22T19:50:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "story scheduled for 2026-12-22T19:50:00+04:00",
+  "since": "2026-12-22T04:22:01Z",
+  "slot": "2026-12-22T19:50:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-22-fashion-mall-story-switch-switch-2-dec-24-gonintendo": {
   "commission": "reel",
@@ -2911,13 +2975,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-22T08:10:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-22T08:10:00+04:00 (was: building)",
-  "since": "2026-12-21T23:09:23Z",
+  "note": "quick live 2026-12-22T04:10:03Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-22T04:10:03Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-22T04:10:03Z",
+  "quick_at": "2026-12-22T04:10:03Z",
+  "since": "2026-12-22T04:10:03Z",
   "slot": "2026-12-22T08:10:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-22-god-save-birmingham-devolver-publisher-march-2027": {
   "commission": "reel",
@@ -3131,22 +3205,29 @@
    },
    "story": {
     "slot": "2026-12-22T08:55:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "story scheduled for 2026-12-22T08:55:00+04:00 (was: quick_out)",
+  "note": "story live 2026-12-22T04:18:37Z; Reel owed (was: scheduled)",
   "published": [
    {
     "kind": "quick",
     "published_at": "2026-12-22T02:25:04Z",
     "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2026-12-22T04:18:37Z",
+    "via": "buffer"
    }
   ],
   "published_at": "2026-12-22T02:25:04Z",
   "quick_at": "2026-12-22T02:25:04Z",
-  "since": "2026-12-22T04:09:46Z",
+  "since": "2026-12-22T04:18:37Z",
   "slot": "2026-12-22T08:55:00+04:00",
-  "state": "scheduled"
+  "state": "quick_out",
+  "story_at": "2026-12-22T04:18:37Z"
  },
  "2026-12-22-ming-joins-weibo-gaming-lpl-2027-insidergaming": {
   "commission": "quick",
@@ -3202,17 +3283,27 @@
   "forms": {
    "quick": {
     "slot": "2026-12-22T07:57:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": "2026-12-22T17:25:00+04:00",
     "state": "scheduled"
    }
   },
-  "note": "story scheduled for 2026-12-22T17:25:00+04:00",
-  "since": "2026-12-22T03:22:40Z",
+  "note": "quick live 2026-12-22T03:57:02Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-22T03:57:02Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-22T03:57:02Z",
+  "quick_at": "2026-12-22T03:57:02Z",
+  "since": "2026-12-22T03:57:02Z",
   "slot": "2026-12-22T17:25:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-22-nagoshi-famitsu-year-end-stream-dec-27-insidegames": {
   "commission": "quick",
@@ -3423,8 +3514,20 @@
  },
  "2026-12-22-playway-winter-sale-steam-jan-4": {
   "commission": "quick",
-  "since": "2026-12-22T04:13:04Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-22T08:50:00+04:00",
+    "state": "scheduled"
+   },
+   "story": {
+    "slot": "2026-12-22T20:10:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "story scheduled for 2026-12-22T20:10:00+04:00",
+  "since": "2026-12-22T04:22:01Z",
+  "slot": "2026-12-22T20:10:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-22-pragmata-cup-noodle-costumes-gamespark": {
   "commission": "quick",
@@ -3444,7 +3547,7 @@
   "state": "scheduled"
  },
  "2026-12-22-pukey-goddess-shot-trick-3-million-copies": {
-  "commission": "reel",
+  "commission": "quick",
   "since": "2026-12-22T04:13:04Z",
   "state": "building"
  },
@@ -3480,17 +3583,27 @@
   "forms": {
    "quick": {
     "slot": "2026-12-22T08:07:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": "2026-12-22T18:05:00+04:00",
     "state": "scheduled"
    }
   },
-  "note": "story scheduled for 2026-12-22T18:05:00+04:00",
-  "since": "2026-12-22T03:44:14Z",
+  "note": "quick live 2026-12-22T04:07:01Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-22T04:07:01Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-22T04:07:01Z",
+  "quick_at": "2026-12-22T04:07:01Z",
+  "since": "2026-12-22T04:07:01Z",
   "slot": "2026-12-22T18:05:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-22-rgg-studio-head-yokoyama-apology-female-fans-gameinformer": {
   "commission": "quick",
