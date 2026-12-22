@@ -1,0 +1,98 @@
+{
+ "story": "2026-12-22-uma-musume-resume-time-compensation.quick",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-22T11:14:31Z",
+   "by": "sonnet-viewer-uma-musume-resume-time-compensation",
+   "file": "cards/quick/2026-12/2026-12-22-uma-musume-resume-time-compensation.jpg",
+   "sha": "7f8675af0cc036aacf4105ac2da7687a6bfb575089418dc17098af9d4c6b8818",
+   "cap_hash": "b8650f19b88246ebc09fae257ffb684f0a0b9cfec782f70bc9241b1536bba9aa",
+   "believes": [
+    "Uma Musume, including the English/global game an Arabic viewer is likely to know, was down and returns tomorrow, 23 December, at about 6 a.m. Dubai time",
+    "Anyone who starts the game before 7 January 2027 gets 5000 gems as compensation"
+   ],
+   "faults": [
+    {
+     "kind": "meaning",
+     "severity": "blocking",
+     "where": "x",
+     "text": "Uma Musume تعود غدًا 23 ديسمبر ... 5000 جوهرة",
+     "why": "The outage and compensation are for the Japanese version only, and the caption never says so. The source is Japanese-language coverage of the Japanese service and supports nothing about the global game; paired with English-subtitled footage, a viewer would take it to be the global version. Outside check: GameTora's outage page says the other servers are unaffected (https://gametora.com/umamusume/jp-server-outage-december-2026).",
+     "owner": "copy_edit"
+    },
+    {
+     "kind": "meaning",
+     "severity": "blocking",
+     "where": "threads",
+     "text": "Uma Musume تعود غدًا 23 ديسمبر ... 5000 جوهرة",
+     "why": "Same omission of the Japanese version as in the X caption.",
+     "owner": "copy_edit"
+    },
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 0s",
+     "text": "I want to catch up to her! To be closer... Closer!",
+     "why": "Right game, but the burned-in English subtitle is unrelated to the news and points to the English version.",
+     "owner": "assets"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "certainty",
+     "severity": "minor",
+     "where": "x",
+     "text": "تعود غدًا",
+     "why": "The source says the return is scheduled (予定); the caption states it as settled. «من المقرر أن تعود» would match. Same in Threads."
+    },
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "cover",
+     "text": "Image with only brand, source and date",
+     "why": "No headline or chip on screen, so the image alone does not say what happened; the caption carries the whole story."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-22T11:15:41Z",
+   "by": "sonnet-viewer-uma2",
+   "file": "cards/quick/2026-12/2026-12-22-uma-musume-resume-time-compensation.jpg",
+   "sha": "ce4198c968165586c1786ebaa5f0485bbcf2eed7a59174661918fa6253c3fa61",
+   "cap_hash": "462ddf65bc17fb40559879e08ecf67ca0df8b784f61e12fd0848d34e86143d81",
+   "believes": [
+    "The Japanese version of Uma Musume is scheduled to come back tomorrow, 23 December, around 6 a.m. Dubai time.",
+    "Compensation includes 5000 jewels for players who start the game before the 7 January 2027 deadline.",
+    "This is a report citing Denfaminicogamer, dated 22 December 2026."
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "cover",
+     "severity": "minor",
+     "where": "cover",
+     "text": "Key art carries the English 'Umamusume: Pretty Derby' logo, apparently the global version's art",
+     "why": "The story is about the Japanese version. It is the same game and both captions say 'Japanese version', so a viewer is not misled about the subject."
+    },
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "cover",
+     "text": "The card shows only art, branding, source and date, with no headline or label",
+     "why": "The image alone does not say what happened; the captions carry the story and the 'تقرير' label."
+    }
+   ],
+   "result": "approved"
+  }
+ ],
+ "approval": {
+  "id": "fv-ce4198c968-462ddf",
+  "sha": "ce4198c968165586c1786ebaa5f0485bbcf2eed7a59174661918fa6253c3fa61",
+  "cap_hash": "462ddf65bc17fb40559879e08ecf67ca0df8b784f61e12fd0848d34e86143d81",
+  "file": "cards/quick/2026-12/2026-12-22-uma-musume-resume-time-compensation.jpg",
+  "at": "2026-12-22T11:15:41Z",
+  "by": "sonnet-viewer-uma2"
+ }
+}
