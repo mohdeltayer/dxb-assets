@@ -42,7 +42,7 @@
  "jingle": "launch",
  "sound": "launch",
  "game_short": "Forza",
- "out": "cards/2026-12/forza-horizon-6-legendary-explorers-reel-v1.mp4",
+ "out": "cards/2026-12/forza-horizon-6-legendary-explorers-reel-v2.mp4",
  "shots": [
   [
    "forza-horizon-6-racers-paradise-reveal-trailer.mp4",
@@ -106,19 +106,7 @@
    0,
    [
     [
-     "تبدأ سلسلة Legendary Explorers\nيوم 31 ديسمبر بمحتوى جديد\nعن استكشاف اليابان.",
-     {
-      "size": 44
-     }
-    ]
-   ]
-  ],
-  [
-   1,
-   3,
-   [
-    [
-     "ويصل إلى Legend Island\nسباق The Marathon،\nوهو أطول سباقات الشوارع في اللعبة.",
+     "تبدأ السلسلة الجديدة\nيوم 31 ديسمبر.",
      {
       "size": 50
      }
@@ -126,11 +114,23 @@
    ]
   ],
   [
-   4,
+   1,
+   2,
+   [
+    [
+     "ويصل سباق The Marathon،\nأطول سباقات الشوارع في اللعبة.",
+     {
+      "size": 50
+     }
+    ]
+   ]
+  ],
+  [
+   3,
    4,
    [
     [
-     "وتسبق السلسلة توسعة Racers Paradise\nالمقررة يوم 21 يناير.",
+     "وتصدر توسعة Racers Paradise\nيوم 21 يناير.",
      {
       "size": 50
      }
@@ -138,7 +138,7 @@
    ]
   ]
  ],
- "spoken": "تبدأ سلسلة Legendary Explorers يوم 31 ديسمبر بمحتوى جديد عن استكشاف اليابان. ويصل إلى Legend Island سباق The Marathon، وهو أطول سباقات الشوارع في اللعبة. وتسبق السلسلة توسعة Racers Paradise المقررة يوم 21 يناير.",
+ "spoken": "تبدأ السلسلة الجديدة يوم 31 ديسمبر. ويصل سباق The Marathon، أطول سباقات الشوارع في اللعبة. وتصدر توسعة Racers Paradise يوم 21 يناير.",
  "credits": [
   [
    0,
@@ -162,23 +162,8 @@
   "reel_x": "رسمي: سلسلة Legendary Explorers تبدأ في Forza Horizon 6 يوم 31 ديسمبر، ومعها سباق The Marathon الأطول بين سباقات الشوارع في اللعبة.",
   "reel_threads": "رسمي: سلسلة Legendary Explorers تبدأ في Forza Horizon 6 يوم 31 ديسمبر، ومعها سباق The Marathon الأطول بين سباقات الشوارع في اللعبة.\n\nالمصدر: Forza على Steam\nhttps://store.steampowered.com/news/app/2483190/view/364392227660628294"
  },
- "text_fit": {
-  "fitted": true,
-  "result": "fallback"
- },
- "stations": {
-  "text_fit": {
-   "result": "fallback",
-   "at": "2026-12-22T20:32:47Z",
-   "what": "lines 1-3: re-broken at whole clauses; lines 1-3: fallback: the clause whole on 3 rows at 44 px; lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens th"
-  }
- },
- "stations_log": [
-  {
-   "result": "fallback",
-   "at": "2026-12-22T20:32:47Z",
-   "what": "lines 1-3: re-broken at whole clauses; lines 1-3: fallback: the clause whole on 3 rows at 44 px; lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens th",
-   "station": "text_fit"
-  }
- ]
+ "rerender": {
+  "reason": "fault",
+  "note": "v1 split the first sentence across two screens (date cut in half); shorter lines"
+ }
 }
