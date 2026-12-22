@@ -376173,5 +376173,110 @@
   "sound": "bed-auto:launch (station F2: music 13.7% of the track (< 40%) under 8 shot(s) from other moments; no music-led stretch: no stretch reads more music-led than the refused one (0.911 against 0.931); our bed)",
   "footage": true,
   "upload_secs": 4.0
+ },
+ {
+  "name": "codexium-gameplay-trailer-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-22T17:41Z",
+  "stages": {
+   "checks": 1.0,
+   "montage": 25.9,
+   "text": 24.3,
+   "audio": 0.8,
+   "outro": 20.8
+  },
+  "total": 72.8,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-22T17:39Z",
+  "finished_at": "2026-12-22T17:41Z",
+  "render_min": 1.21,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "codexium-gameplay-trailer.mp4",
+    "start": 0.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.67,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 0.56,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 1.78,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "job sets audio_split false"
+  },
+  "cover_source": "passing frame",
+  "cover_rung": "4: trailer frame",
+  "cover_art": "codexium-gameplay-trailer.mp4 at 15.16 s",
+  "cover_rule4": "met",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -16.48,
+   "input_tp": -2.79,
+   "gain_db": 1.79,
+   "target": -14.0,
+   "card_untouched_from": 30.567,
+   "result": "fixed",
+   "what": "body -16.5 LUFS, -2.8 dBTP: one gain of +1.79 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 6.8,
+   "still_share": 0.089,
+   "longest_still": 0.6,
+   "cuts_per_10s": 5.25,
+   "held_under_text": 0.023,
+   "secs": 30.5,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 10.9,
+   "shots": 6.5,
+   "checks": 81.5,
+   "render": 164.2,
+   "after": 20.2
+  },
+  "softgate": {
+   "warnings": 7,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 0,
+     "step": "frames",
+     "why": "kept: mostly empty (99%); soft or blurred (0.7); source text: Lab Enter the Zone; source text: the and start LAB; source text: the drilling LAB DRILL"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 284,
+  "queue_wait_secs": 2,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1177,
+  "peak_mem_mb": 2218,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 106299,
+  "peak_disk_mb": 108239,
+  "min_disk_free_mb": 137867,
+  "setup_min": 0.12,
+  "story": "codexium-gameplay-trailer",
+  "job_sha": "08b043eeb89ea253dfa5fc2a028a0e8441ff5a51",
+  "dispatches": 1,
+  "sound": "trailer",
+  "footage": true
  }
 ]

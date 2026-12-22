@@ -1,0 +1,265 @@
+{
+ "name": "codexium-gameplay-trailer",
+ "out": "cards/2026-12/codexium-gameplay-trailer-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "no ledger search recorded: python3 newsroom/ledger.py find <words> --record 2026-12-22-codexium-gameplay-trailer"
+  },
+  {
+   "stage": "build gate",
+   "detail": "story file: \"first_report\" missing"
+  },
+  {
+   "stage": "build gate",
+   "detail": "story file: \"footage\" missing"
+  },
+  {
+   "stage": "build gate",
+   "detail": "story file: \"subject_person\" missing: null, or {\"name\", \"role\", \"photo_source\"} when a person is the subject (adv-20261111-person-stories-gate)"
+  },
+  {
+   "stage": "build gate",
+   "detail": "spoken: write \"spoken\": the story as one paragraph of 2 to 3 Arabic sentences told to a friend, then cut the lines from it in order (Mohammad, 15 Nov 2026)"
+  },
+  {
+   "stage": "build gate",
+   "detail": "reel_check has 6 answers; at least 8 lines of reel-check.md"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 0: codexium-gameplay-trailer.mp4 at 0.0 s: mostly empty (99%); soft or blurred (0.7); source text: Lab Enter the Zone; source text: the and start LAB; source text: the drilling LAB DRILL; no clean moment among 4 candidates, kept"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 0,
+   "step": "frames",
+   "why": "kept: mostly empty (99%); soft or blurred (0.7); source text: Lab Enter the Zone; source text: the and start LAB; source text: the drilling LAB DRILL"
+  }
+ ],
+ "job_to_pass_min": 5.8,
+ "at": "2026-12-22T17:43:08Z",
+ "findings": [],
+ "notes": [
+  "length 28.0 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "pace: nothing changes for 28.0 s at 0.0 (change every 4 s)",
+  "render_job: audio split: not applied, audio as rendered; reason job sets audio_split false",
+  "render_job: lifeless: {\"score\": 6.8, \"still_share\": 0.089, \"longest_still\": 0.6, \"cuts_per_10s\": 5.25, \"held_under_text\": 0.023, \"secs\": 30.5, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+ ],
+ "autofixed": [
+  {
+   "where": "text fit",
+   "rule": "text_fit",
+   "what": "fallback: fallback: the fit left a line empty; the lines kept as written"
+  }
+ ],
+ "job_sha": "08b043eeb89ea253dfa5fc2a028a0e8441ff5a51",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 0.56,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": 1.78,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/codexium-gameplay-trailer-look-1.jpg",
+  "cards/2026-12/codexium-gameplay-trailer-look-2.jpg",
+  "cards/2026-12/codexium-gameplay-trailer-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "trailer",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "pass",
+   "what": ""
+  }
+ },
+ "job_path": "jobs/done/codexium-gameplay-trailer.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.12,
+  "fetch": 0.18,
+  "shots": 0.11,
+  "checks": 1.38,
+  "render": 2.72,
+  "after": 0.34,
+  "job": 4.73
+ },
+ "job_after_autofix": {
+  "render_lane": "server",
+  "skin": "house",
+  "jingle": "launch",
+  "template": "trailer",
+  "theme": "spectacle",
+  "style": "lines",
+  "cut": false,
+  "audio_split": false,
+  "speech_keep": false,
+  "sfx_ok": "one uncut stretch, picture and sound from the same seconds",
+  "layout": "showcase",
+  "showcase_bg": "blur",
+  "showcase_fit": "full",
+  "showcase_rows": 3,
+  "head_size": 76,
+  "person_photo": "none",
+  "subject_person": null,
+  "built_by": "production-2",
+  "track_from_first_shot": true,
+  "story_class": "trailer",
+  "name": "codexium-gameplay-trailer",
+  "story": "2026-12-22-codexium-gameplay-trailer",
+  "game": "CODEXIUM",
+  "game_key": "codexium",
+  "game_short": "CODEXIUM",
+  "genre": [
+   "shooter",
+   "indie"
+  ],
+  "label": "رسمي",
+  "chip": "رسمي",
+  "kind_news": "trailer",
+  "story_class_why": "trailer hand-over: the official trailer itself, one uncut stretch, its own sound",
+  "headline": "أول عرض لأسلوب اللعب\nفي CODEXIUM",
+  "source": "المصدر: Pacivane",
+  "date": "2026-12-22",
+  "texts": {
+   "instagram": "رسمي: أول عرض لأسلوب اللعب في CODEXIUM: The Girl Who Did Not Sing\n\nنشر المطور Pacivane عرضًا من نسخة قيد التطوير للعبة CODEXIUM، وهي لعبة تصويب وبقاء تُلعب منفردًا أو تعاونيًا، وتستكشف فيها منشآت مهجورة وتكشف أسرارها.\n\nاللعبة قادمة إلى PC عبر Steam، ولم يُعلن موعد إصدارها ولا سعرها.\n\nالمصدر: صفحة اللعبة على Steam وموقع Game*Spark\n\n#ألعاب #أخبار_الألعاب #CODEXIUM #Steam",
+   "reel_x": "رسمي: أول عرض لأسلوب اللعب في CODEXIUM، لعبة تصويب وبقاء تُلعب منفردًا أو تعاونيًا. اللعبة قادمة إلى Steam ولم يُعلن موعدها. المصدر: صفحة اللعبة على Steam وموقع Game*Spark.",
+   "reel_threads": "رسمي: أول عرض لأسلوب اللعب في CODEXIUM، لعبة تصويب وبقاء تُلعب منفردًا أو تعاونيًا. اللعبة قادمة إلى Steam ولم يُعلن موعدها.\n\nالمصدر: صفحة اللعبة على Steam وموقع Game*Spark\nhttps://store.steampowered.com/app/3864870/"
+  },
+  "footage": [
+   {
+    "file": "codexium-gameplay-trailer.mp4",
+    "repo": "live/2026-12-22/codexium-gameplay-trailer.mp4",
+    "own_trailer": true,
+    "published": "2026-12-22"
+   }
+  ],
+  "shots": [
+   [
+    "codexium-gameplay-trailer.mp4",
+    0.0,
+    28.0,
+    [
+     [
+      0,
+      0.5
+     ]
+    ]
+   ]
+  ],
+  "lines": [
+   [
+    0,
+    0,
+    [
+     [
+      " ",
+      {}
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    0,
+    "المصدر: Pacivane على Steam",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ],
+  "track": [
+   "codexium-gameplay-trailer.mp4",
+   0.0
+  ],
+  "opener": {
+   "cover_footage": true,
+   "cover_at": [
+    [
+     "codexium-gameplay-trailer.mp4",
+     3.5
+    ]
+   ]
+  },
+  "cover_at": [
+   [
+    "codexium-gameplay-trailer.mp4",
+    3.5
+   ]
+  ],
+  "opener_hook": "عرض اللعب الأول\nفي CODEXIUM",
+  "hook_short": "عرض اللعب الأول\nفي CODEXIUM",
+  "showcase_reason": "the trailer itself at its own width, uncut (step 5B)",
+  "cut_ok": [
+   [
+    "codexium-gameplay-trailer.mp4",
+    0.0,
+    "the first 28 s of the trailer as one uncut stretch (blood effects start after 29 s); its own scene cuts are part of the trailer"
+   ]
+  ],
+  "drift_ok": [
+   [
+    "codexium-gameplay-trailer.mp4",
+    0.0,
+    "the first 28 s of the trailer as one uncut stretch (blood effects start after 29 s); its own scene cuts are part of the trailer"
+   ]
+  ],
+  "letterbox_ok": [
+   [
+    "codexium-gameplay-trailer.mp4",
+    0.0,
+    "the first 28 s of the trailer as one uncut stretch (blood effects start after 29 s); its own scene cuts are part of the trailer"
+   ]
+  ],
+  "frame_ok": [
+   [
+    "codexium-gameplay-trailer.mp4",
+    0.0,
+    "the first 28 s of the trailer as one uncut stretch (blood effects start after 29 s); its own scene cuts are part of the trailer"
+   ]
+  ],
+  "reel_check": {
+   "source read and first report noted": "yes: Steam page and GameSpark, 23 Dec JST",
+   "not already posted (ledger find)": "yes: trailer hand-over",
+   "footage first, official": "yes: the game's Steam trailer",
+   "sound": "yes: the trailer's own sound",
+   "credit on every clip": "yes",
+   "picture matches the lines": "yes: no story lines"
+  },
+  "out": "cards/2026-12/codexium-gameplay-trailer-reel-v1.mp4",
+  "new_game": false,
+  "pace_ok": true,
+  "pace_reason": "the first 28 s of the trailer as one uncut stretch (blood effects start after 29 s); its own scene cuts are part of the trailer",
+  "footage_source": "Steam page trailer \"CODEXIUM Gameplay Trailer Development Build\" (app 3864870)",
+  "hook": "عرض اللعب الأول\nفي CODEXIUM",
+  "text_fit": {
+   "fitted": true,
+   "result": "fallback"
+  },
+  "stations": {
+   "text_fit": {
+    "result": "fallback",
+    "at": "2026-12-22T17:38:14Z",
+    "what": "fallback: the fit left a line empty; the lines kept as written"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "fallback",
+    "at": "2026-12-22T17:38:14Z",
+    "what": "fallback: the fit left a line empty; the lines kept as written",
+    "station": "text_fit"
+   }
+  ]
+ }
+}
