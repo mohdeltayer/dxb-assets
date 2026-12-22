@@ -79,14 +79,73 @@
    },
    "texts_sha": "43cd4143d274415d",
    "note": "model review not run: no ANTHROPIC_API_KEY on the server; the mechanical house pass only (Latin-first lines, digits, dashes, hashtags)"
+  },
+  "deadline": "2026-12-23T16:00:00Z",
+  "stations": {
+   "date": {
+    "result": "pass",
+    "at": "2026-12-22T16:20:54Z",
+    "what": "deadline 23 Dec 16:00Z (24 h from the first report, 23 h 39 min left)"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "pass",
+    "at": "2026-12-22T16:20:54Z",
+    "what": "deadline 23 Dec 16:00Z (24 h from the first report, 23 h 39 min left)",
+    "station": "date"
+   }
+  ]
+ },
+ "job": "jobs/live/2026-12-22-dawn-of-war-4-22-million-battles.json",
+ "done": {
+  "date": {
+   "result": "pass",
+   "note": "deadline 23 Dec 16:00Z (24 h from the first report, 23 h 39 min left)",
+   "at": "2026-12-22T16:20:55Z",
+   "secs": 0.0
+  },
+  "duplicate": {
+   "result": "pass",
+   "note": "publer gate (build, server: repository logs and snapshot, 41 posts): 2026-12-22-dawn-of-war-4-22-million-battles: no scheduled or recent post of this story, game and topic",
+   "at": "2026-12-22T16:20:55Z",
+   "secs": 0.56
+  },
+  "template": {
+   "result": "pass",
+   "note": "story file and job built (slip.yml, 47 s)",
+   "at": "2026-12-22T16:22:29Z",
+   "secs": 80.3
+  },
+  "text_fit": {
+   "result": "pass",
+   "note": "",
+   "at": "2026-12-22T16:22:29Z",
+   "secs": 0.07
+  },
+  "assets": {
+   "result": "pass",
+   "note": "",
+   "at": "2026-12-22T16:22:29Z",
+   "secs": 0.15
+  },
+  "sound": {
+   "result": "fixed",
+   "note": "numbers Reel: our bed, the trailer track dawn-of-war-iv-commander-edition-steam-dawn-of-war-iv-gameplay-overview-trailer.mp4 ignored",
+   "at": "2026-12-22T16:22:29Z",
+   "secs": 0.02
   }
  },
- "job": null,
- "done": {},
  "inflight": {},
  "work": {},
  "stopped": null,
  "finished_at": null,
  "big": false,
- "first_report_at": "2026-12-22T16:00:00Z"
+ "first_report_at": "2026-12-22T16:00:00Z",
+ "deadline": "2026-12-23T16:00:00Z",
+ "waiting": {
+  "station": "build",
+  "why": "the approval is void: a word changed after it was given (read again)",
+  "since": "2026-12-22T16:22:29Z"
+ }
 }
