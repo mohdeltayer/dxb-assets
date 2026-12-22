@@ -1,6 +1,6 @@
 {
  "story": "2026-12-22-wow-holiday-build-a-bundle",
- "state": "sent_back",
+ "state": "approved",
  "rounds": [
   {
    "at": "2026-12-22T08:11:30Z",
@@ -59,7 +59,23 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-22T08:12:49Z",
+   "by": "a3c6789c",
+   "hash_read": "331051f067a663323bcd8e6b1a2efab484bb34485719d949863f3ae0af9b507b",
+   "claims": 5,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
- "event": "other"
+ "event": "other",
+ "approval": {
+  "id": "ce-331051f067a6",
+  "hash": "331051f067a663323bcd8e6b1a2efab484bb34485719d949863f3ae0af9b507b",
+  "at": "2026-12-22T08:12:49Z",
+  "by": "a3c6789c",
+  "round": 2
+ }
 }
