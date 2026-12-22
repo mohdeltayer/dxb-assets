@@ -1,0 +1,53 @@
+{
+ "story": "2026-12-22-ace-combat-8-original-soundtrack-cd-2027",
+ "state": "sent_back",
+ "rounds": [
+  {
+   "at": "2026-12-22T15:51:08Z",
+   "by": "ad3bc5a854901e7a7",
+   "file": "cards/2026-12/ace-combat-8-soundtrack-cd-2027-reel-v1.mp4",
+   "sha": "d02b374088776acb87da447d1f63164b0e5e6225e62e76e90c875dc21fa5c0e5",
+   "cap_hash": "b7396a136c8f39434732926331ef7061f92edde8eaa277b8a9bb419b12e2ff7b",
+   "believes": [
+    "Bandai Namco has officially announced a CD release of the ACE COMBAT 8 soundtrack in 2027",
+    "The set has 6 CDs with more than 100 tracks",
+    "The music ranges across orchestral, folk and rock",
+    "From the cover alone: ACE COMBAT (possibly the whole series) music is coming on 6 discs"
+   ],
+   "faults": [
+    {
+     "kind": "cover",
+     "severity": "blocking",
+     "where": "cover",
+     "text": "موسيقى ACE COMBAT: على 6 أقراص",
+     "why": "The game number 8 is missing and the colon is left dangling, so the headline looks cut. The cover alone reads as a series-wide Ace Combat music collection, but the source is only the ACE COMBAT 8: WINGS OF THEVE soundtrack. Fix: ACE COMBAT 8.",
+     "owner": "picture"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 3s",
+     "text": "ACE COMBAT 30th ANNIVERSARY badge",
+     "why": "Series art, not ACE COMBAT 8 art, and the source mentions no anniversary. A viewer could think this is a 30th anniversary set, especially after the cover without the 8."
+    },
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 10.5s and 13s",
+     "text": "9/10 SHACKNEWS, 9/10 GAMINGBOLT, \"A HIGH-ADRENALINE DELIGHT\"",
+     "why": "Review scores and a quote from trailer footage, unrelated to the soundtrack. The outlet names are partly hidden or faded (SHACKNEWS behind the jet, GAMINGBOLT cut off)."
+    },
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "frame 8s",
+     "text": "تضم المجموعة 6 أقراص CD وأكثر من 100 مقطوعة.",
+     "why": "The text is very faint in this frame, apparently mid-fade. It is fully readable at 10.5s."
+    }
+   ],
+   "result": "sent_back"
+  }
+ ]
+}
