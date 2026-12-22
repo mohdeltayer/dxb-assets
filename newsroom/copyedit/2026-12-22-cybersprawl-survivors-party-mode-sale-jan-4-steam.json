@@ -1,0 +1,70 @@
+{
+ "story": "2026-12-22-cybersprawl-survivors-party-mode-sale-jan-4-steam",
+ "state": "sent_back",
+ "rounds": [
+  {
+   "at": "2026-12-22T01:12:34Z",
+   "by": "ae9b4e4331908147b",
+   "hash_read": "ecc87ca6b08fc0fcb5dbda67e6f0aa7131b8ab8d1a4e7a5aaf95376b0b41ee61",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "unsupported",
+     "field": "post_x",
+     "text": "CyberSprawl: Survivors",
+     "why": "The source text calls the game only 'CyberSprawl'. The subtitle 'Survivors' is not supported by the packet source."
+    },
+    {
+     "kind": "unsupported",
+     "field": "post_quick_x",
+     "text": "CyberSprawl: Survivors",
+     "why": "The source text calls the game only 'CyberSprawl'. The subtitle 'Survivors' is not supported by the packet source."
+    },
+    {
+     "kind": "unsupported",
+     "field": "post_threads",
+     "text": "CyberSprawl: Survivors",
+     "why": "The source text calls the game only 'CyberSprawl'. The subtitle 'Survivors' is not supported by the packet source."
+    },
+    {
+     "kind": "unsupported",
+     "field": "post_quick_threads",
+     "text": "CyberSprawl: Survivors",
+     "why": "The source text calls the game only 'CyberSprawl'. The subtitle 'Survivors' is not supported by the packet source."
+    },
+    {
+     "kind": "name",
+     "field": "post_x",
+     "text": "CyberSprawl: Survivors",
+     "why": "this name is not in the source text (not cleared by the reader)"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-22T01:13:01Z",
+   "by": "a8b3775714e9e30f0",
+   "hash_read": "5f9405385e1d2f9e7dd2eb4b56468d0fc549f18ad693e7b2bc0986619656b01b",
+   "claims": 7,
+   "mechanical_fixed": [
+    {
+     "field": "post_threads",
+     "from": "وعليها خصم 40%",
+     "to": "وعلى اللعبة خصم 40%"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "grammar",
+     "field": "post_quick_threads",
+     "text": "وعليها خصم 40%",
+     "why": "The feminine pronoun in «وعليها» has no clear antecedent: the previous sentence's subject is «تحديث» (masculine) and the game is not called «لعبة» there, so it reads as referring to «شاشة». Name the game. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "وعلى اللعبة خصم 40%"
+    }
+   ],
+   "result": "sent_back"
+  }
+ ],
+ "event": "other"
+}
