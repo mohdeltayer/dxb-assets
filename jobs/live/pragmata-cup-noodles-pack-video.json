@@ -66,7 +66,7 @@
   [
    "pragmata-cupnoodles-pack.mp4",
    4.5,
-   49.6,
+   39.8,
    [
     [
      0,
@@ -161,5 +161,9 @@
    "what": "fallback: the fit left a line empty; the lines kept as written",
    "station": "text_fit"
   }
- ]
+ ],
+ "rerender": {
+  "reason": "layout",
+  "note": "v1 did not render: the stretch ran into the end slate (last 9 s), which the server blocks; the uncut stretch now ends at 44.3 s"
+ }
 }
