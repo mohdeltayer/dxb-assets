@@ -182,11 +182,7 @@
  "template": "numbers",
  "skin": "house",
  "cut": false,
- "track": [
-  "dawn-of-war-iv-commander-edition-steam-dawn-of-war-iv-gameplay-overview-trailer.mp4",
-  0.0
- ],
- "track_from_first_shot": true,
+ "track": "bed",
  "angle": null,
  "decision_log": {
   "source": "server slip build (adv-20261117-server-news-line-editor-model Phase 1)",
@@ -236,7 +232,16 @@
  "stations": {
   "text_fit": {
    "result": "pass",
-   "at": "2026-12-22T16:22:14Z"
+   "at": "2026-12-22T16:22:29Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-22T16:22:29Z"
+  },
+  "sound": {
+   "result": "fixed",
+   "at": "2026-12-22T16:22:29Z",
+   "what": "F1 numbers Reel: our bed, the trailer track dawn-of-war-iv-commander-edition-steam-dawn-of-war-iv-gameplay-overview-trailer.mp4 ignored"
   }
  },
  "stations_log": [
@@ -244,6 +249,44 @@
    "result": "pass",
    "at": "2026-12-22T16:22:14Z",
    "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-22T16:22:29Z",
+   "station": "assets"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-22T16:22:29Z",
+   "station": "text_fit"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-22T16:22:29Z",
+   "what": "F1 numbers Reel: our bed, the trailer track dawn-of-war-iv-commander-edition-steam-dawn-of-war-iv-gameplay-overview-trailer.mp4 ignored",
+   "station": "sound"
+  }
+ ],
+ "max_zoom": 2.0,
+ "line": {
+  "hash": "0b196f3b4cd5d381",
+  "done": [
+   "assets",
+   "sound",
+   "text_fit"
+  ],
+  "at": "2026-12-22T16:22:29Z"
+ },
+ "track_ignored": [
+  "dawn-of-war-iv-commander-edition-steam-dawn-of-war-iv-gameplay-overview-trailer.mp4",
+  0.0
+ ],
+ "bed_reason": "numbers Reel: our bed, the trailer track ignored (station F1)",
+ "sound_station": [
+  {
+   "rule": "F1",
+   "result": "fixed",
+   "what": "numbers Reel: our bed, the trailer track dawn-of-war-iv-commander-edition-steam-dawn-of-war-iv-gameplay-overview-trailer.mp4 ignored"
   }
  ]
 }
