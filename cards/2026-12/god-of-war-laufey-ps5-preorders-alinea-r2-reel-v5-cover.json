@@ -1,0 +1,22 @@
+{
+ "name": "god-of-war-laufey-ps5-preorders-r2-cover",
+ "old_rung": "picture",
+ "new_rung": "picture",
+ "kept": false,
+ "record": {
+  "cover_source": "key art",
+  "cover_rung": "today's cover (fallback)",
+  "cover_rule4": "not met: art: none passed | frames: none passed",
+  "cover_fallback": "today"
+ },
+ "stations": {
+  "picture": {
+   "result": "fallback",
+   "what": "cover only: old picture, new picture; today's cover (fallback) ; frames: face under our text | key art: 2 found, none sharp with the hook off faces | logo: none found"
+  },
+  "final": {
+   "result": "pass",
+   "what": "decode clean; 24.03 s (was 22.50 s, old cover 1.00 s)"
+  }
+ }
+}
