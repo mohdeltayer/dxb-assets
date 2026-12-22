@@ -1,10 +1,49 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-22T16:00:20Z",
- "seq": 2105,
+ "generated_at": "2026-12-22T16:05:10Z",
+ "seq": 2106,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 53700,
+   "source": "PlayStation Blog",
+   "source_kind": "official",
+   "title": "10 PlayStation PS Plus Classics added in 2026 worth revisiting",
+   "url": "https://blog.playstation.com/2026/12/22/10-playstation-ps-plus-classics-added-in-2026-worth-revisiting/",
+   "published": "2026-12-22T16:00Z",
+   "first_seen": "2026-12-22T16:05:04Z",
+   "media": [
+    {
+     "type": "video",
+     "url": "https://blog.playstation.com/uploads/2048/12/7d4315d6abf85faac6524beaeebf27f0693696e9.mp4"
+    },
+    {
+     "type": "video",
+     "url": "https://blog.playstation.com/uploads/2048/12/97058e60a9cde9fafdade66a0778d18edc54421f.mp4"
+    },
+    {
+     "type": "video",
+     "url": "https://blog.playstation.com/uploads/2048/12/29f8641b991fcbdeffb661c8fb2b4cd33a95eb9c.mp4"
+    },
+    {
+     "type": "video",
+     "url": "https://blog.playstation.com/uploads/2048/12/683f83fe527d8a9684f6fb4a3cdbd3556680a93b.mp4"
+    },
+    {
+     "type": "video",
+     "url": "https://blog.playstation.com/uploads/2048/12/5ad36e64c61de9aedb49fc692ff1267625dada5a.mp4"
+    },
+    {
+     "type": "video",
+     "url": "https://blog.playstation.com/uploads/2048/12/8effea346fe96c041241f03205d30d4a728d7c26.mp4"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 2106
+  }
+ ],
+ "recent": [
   {
    "id": 53699,
    "source": "Nintendo US",
@@ -16,9 +55,7 @@
    "media": [],
    "breaking_source": true,
    "breaking_seq": 2105
-  }
- ],
- "recent": [
+  },
   {
    "id": 53590,
    "source": "Nintendo of America (YouTube)",
@@ -259,9 +296,9 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-22T16:00:14Z",
+  "last_poll_at": "2026-12-22T16:05:04Z",
   "sources_enabled": 112,
-  "sources_ok": 112,
+  "sources_ok": 111,
   "sources_failing": 0,
   "failed": []
  }
