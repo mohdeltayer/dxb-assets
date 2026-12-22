@@ -46,15 +46,16 @@
  },
  "footage": [
   {
-   "file": "zelda-movie-first-trailer-whole.mp4",
-   "repo": "live/2026-12-22/zelda-movie-first-trailer-whole.mp4",
+   "file": "zelda-movie-first-trailer-asis.mp4",
+   "repo": "live/2026-12-22/zelda-movie-first-trailer-asis.mp4",
    "own_trailer": true,
-   "published": "2026-12-22"
+   "published": "2026-12-22",
+   "stream": true
   }
  ],
  "shots": [
   [
-   "zelda-movie-first-trailer-whole.mp4",
+   "zelda-movie-first-trailer-asis.mp4",
    0.0,
    138.5,
    [
@@ -89,21 +90,21 @@
   ]
  ],
  "track": [
-  "zelda-movie-first-trailer-whole.mp4",
+  "zelda-movie-first-trailer-asis.mp4",
   0.0
  ],
  "opener": {
   "cover_footage": true,
   "cover_at": [
    [
-    "zelda-movie-first-trailer-whole.mp4",
+    "zelda-movie-first-trailer-asis.mp4",
     86.5
    ]
   ]
  },
  "cover_at": [
   [
-   "zelda-movie-first-trailer-whole.mp4",
+   "zelda-movie-first-trailer-asis.mp4",
    86.5
   ]
  ],
@@ -112,28 +113,28 @@
  "showcase_reason": "the trailer itself at its own width, uncut (step 5B)",
  "cut_ok": [
   [
-   "zelda-movie-first-trailer-whole.mp4",
+   "zelda-movie-first-trailer-asis.mp4",
    0.0,
    "Mohammad: trailer posted as is"
   ]
  ],
  "drift_ok": [
   [
-   "zelda-movie-first-trailer-whole.mp4",
+   "zelda-movie-first-trailer-asis.mp4",
    0.0,
    "Mohammad: trailer posted as is"
   ]
  ],
  "letterbox_ok": [
   [
-   "zelda-movie-first-trailer-whole.mp4",
+   "zelda-movie-first-trailer-asis.mp4",
    0.0,
    "Mohammad: trailer posted as is"
   ]
  ],
  "frame_ok": [
   [
-   "zelda-movie-first-trailer-whole.mp4",
+   "zelda-movie-first-trailer-asis.mp4",
    0.0,
    "Mohammad: trailer posted as is"
   ]
@@ -149,7 +150,7 @@
   "names match names-ar": "yes: Latin names as printed",
   "picture matches the lines": "yes: no story lines"
  },
- "out": "cards/2026-12/zelda-movie-first-trailer-reel-v2.mp4",
+ "out": "cards/2026-12/zelda-movie-first-trailer-reel-v3.mp4",
  "new_game": false,
  "pace_ok": true,
  "pace_reason": "the trailer runs as one uncut stretch with its own sound",
@@ -162,7 +163,7 @@
  "lowres_ok": "the supplied 1920x1080 trailer, looked at",
  "rerender": {
   "reason": "factual_error",
-  "note": "Mohammad corrected the card at 18:32 Dubai: the whole file as is, studio logo cards and title card included; v1 was trimmed. The source file carries 9.2 s of black after the trailer only so the server end-slate block falls outside the shot."
+  "note": "v2 dropped the first 0.4 s (clean opening step); v3 leaves the start no room to move, so the whole file runs from second 0"
  },
  "note": "Mohammad T0: the trailer as is, the whole file, its own sound; only the source line under it.",
  "text_fit": {
@@ -172,14 +173,14 @@
  "stations": {
   "text_fit": {
    "result": "fallback",
-   "at": "2026-12-22T14:44:33Z",
+   "at": "2026-12-22T15:04:03Z",
    "what": "fallback: the fit left a line empty; the lines kept as written"
   }
  },
  "stations_log": [
   {
    "result": "fallback",
-   "at": "2026-12-22T14:44:33Z",
+   "at": "2026-12-22T15:04:03Z",
    "what": "fallback: the fit left a line empty; the lines kept as written",
    "station": "text_fit"
   }
