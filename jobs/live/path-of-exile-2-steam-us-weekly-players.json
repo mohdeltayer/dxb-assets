@@ -222,7 +222,7 @@
  "max_zoom": 2.0,
  "person_photo": "none",
  "subject_person": null,
- "theme": "dark",
+ "theme": "gold",
  "style": null,
  "hook_names": [
   "PoE 2",
@@ -246,5 +246,9 @@
    "what": "lines 1-3: re-broken at whole clauses; lines 1-3: a long clause re-broken at a phrase boundary; lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the",
    "station": "text_fit"
   }
- ]
+ ],
+ "rerender": {
+  "reason": "missing_field",
+  "note": "first render failed: KeyError 'dark' (no such theme)"
+ }
 }
