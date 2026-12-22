@@ -6,7 +6,7 @@
  "template": "trailer",
  "skin": "house",
  "skin_why": "genre shooter: its kit is not built yet (skins.KITS scifi, fantasy)",
- "style": null,
+ "style": "lines",
  "cut": false,
  "layout": "showcase",
  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
@@ -28,7 +28,7 @@
  "story_class": "news",
  "story_class_why": "usage figures",
  "built_by": "p2-direct",
- "out": "cards/2026-12/battlefield-6-133-million-matches-reel-v2.mp4",
+ "out": "cards/2026-12/battlefield-6-133-million-matches-reel-v3.mp4",
  "footage": [
   {
    "file": "battlefield-6-frozen-aces-dec-8-steam-battlefield-6-season-5-las-vegas-official-gameplay-trailer.mp4",
@@ -119,34 +119,34 @@
   ],
   [
    "battlefield-6-frozen-aces-dec-8-steam-battlefield-6-season-5-las-vegas-official-gameplay-trailer.mp4",
-   38.29,
+   7.32,
    1.8,
    [
     [
      0.0,
-     0.694
+     0.86
     ]
    ]
   ],
   [
-   "battlefield-6-frozen-aces-dec-8-steam-battlefield-6-season-5-las-vegas-official-gameplay-trailer.mp4",
-   40.49,
+   "battlefield-6-frozen-aces-dec-8-steam-battlefield-6-season-5-las-vegas-gameplay-trailer-ww.mp4",
+   26.58,
    2.6,
    [
     [
      0.0,
-     0.694
+     0.232
     ]
    ]
   ],
   [
    "battlefield-6-frozen-aces-dec-8-steam-battlefield-6-season-5-las-vegas-official-gameplay-trailer.mp4",
-   42.69,
+   97.18,
    2.2,
    [
     [
      0.0,
-     0.694
+     0.696
     ]
    ]
   ],
@@ -268,23 +268,63 @@
   "fitted": true,
   "result": "fixed"
  },
+ "rerender": {
+  "reason": "graphic",
+  "note": "v2 casino shots 38.29 to 44.89 show a body; replaced with other stretches"
+ },
+ "showcase_fit": "full",
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
  "stations": {
-  "text_fit": {
-   "result": "fixed",
-   "at": "2026-12-22T15:20:17Z",
-   "what": "lines 1-3: rewrapped; cover hook: no form fits two lines by the estimate; the cover's own font check decides"
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-22T17:45:12Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-22T17:45:13Z"
   }
  },
  "stations_log": [
   {
-   "result": "fixed",
-   "at": "2026-12-22T15:20:17Z",
-   "what": "lines 1-3: rewrapped; cover hook: no form fits two lines by the estimate; the cover's own font check decides",
-   "station": "text_fit"
+   "result": "pass",
+   "at": "2026-12-22T17:45:12Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-22T17:45:13Z",
+   "station": "assets"
   }
  ],
- "rerender": {
-  "reason": "graphic",
-  "note": "casino shot at 45.56 s has bodies and possible blood; replaced"
+ "max_zoom": 2.0,
+ "freshness": {
+  "assets": [
+   {
+    "file": "battlefield-6-frozen-aces-dec-8-steam-battlefield-6-season-5-las-vegas-official-gameplay-trailer.mp4",
+    "kind": "video",
+    "date": "2026-10-13",
+    "how": "steam upload stamp"
+   },
+   {
+    "file": "battlefield-6-frozen-aces-dec-8-steam-battlefield-6-season-5-las-vegas-gameplay-trailer-ww.mp4",
+    "kind": "video",
+    "date": "2026-11-10",
+    "how": "steam upload stamp"
+   },
+   {
+    "file": "battlefield-6-frozen-aces-dec-8-steam-battlefield-6-game-of-the-year-edition-trailer.mp4",
+    "kind": "video",
+    "date": "2029-05-31",
+    "how": "steam upload stamp"
+   }
+  ],
+  "latest_release": "2025-10-10",
+  "actions": [],
+  "secs": 0.6
  }
 }
