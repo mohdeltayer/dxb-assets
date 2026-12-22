@@ -29,14 +29,68 @@
     }
    ],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-22T07:09:44Z",
+   "by": "a47be207",
+   "file": "cards/quick/2026-12/2026-12-22-god-of-war-laufey-ps5-preorders-alinea-estimate.jpg",
+   "sha": "1047bb1e6336713aea9a1eb0ae4b88101f33961625fa39d21b1a112674af511f",
+   "cap_hash": "4b41ea4520cb4cc09c6465fd9dc6f66fa8066d024eed1b59dfb66b82eb94fad1",
+   "believes": [
+    "A report (تقرير): God of War Laufey leads PS5 pre-orders among 2027 games with an estimated $20 million in revenue, per Alinea Analytics as relayed by Twisted Voxel (from the captions)",
+    "The single frame shows only key art of an armoured blonde character, with Digital Lounge branding, the date 22 December 2026 and an image credit to PlayStation; it states no news itself"
+   ],
+   "faults": [
+    {
+     "kind": "broken",
+     "severity": "blocking",
+     "where": "frame 0.0s",
+     "text": "Only key art, outlet branding, date and «المصدر: بلايستيشن (PlayStation)»; no headline, no «تقرير» chip, no game name, no $20 million figure",
+     "why": "A first-time viewer cannot tell which game this is about or what happened. The only supplied frame carries no news text. It is also a very wide 720x288 strip, not a vertical Reel frame. If this file is only the raw source image and not the rendered Reel, then the Reel itself was not supplied and could not be checked.",
+     "owner": "final"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "attribution",
+     "severity": "minor",
+     "where": "frame 0.0s",
+     "text": "المصدر: بلايستيشن (PlayStation)",
+     "why": "This reads as though PlayStation were the news source, while the figures are Alinea Analytics estimates via Twisted Voxel. It is probably meant as the image credit, which the frame does not say."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-22T07:09:56Z",
+   "by": "a25766c8",
+   "file": "cards/quick/2026-12/2026-12-22-god-of-war-laufey-ps5-preorders-alinea-estimate.jpg",
+   "sha": "1047bb1e6336713aea9a1eb0ae4b88101f33961625fa39d21b1a112674af511f",
+   "cap_hash": "4b41ea4520cb4cc09c6465fd9dc6f66fa8066d024eed1b59dfb66b82eb94fad1",
+   "believes": [
+    "تقرير: God of War Laufey هي الأعلى في الطلبات المسبقة على PS5 بين ألعاب 2027",
+    "عائدات الطلبات المسبقة نحو 20 مليون دولار بحسب تقديرات Alinea Analytics التي نقلها Twisted Voxel",
+    "الصورة فنّ رسمي للعبة مصدرها بلايستيشن، بتاريخ 22 ديسمبر 2026"
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "caption",
+     "severity": "minor",
+     "where": "x",
+     "text": "تتصدر الطلبات المسبقة على PS5 بين ألعاب 2027",
+     "why": "The source figures are estimated worldwide cumulative pre-order revenue as of 15 December 2026; the captions give no as-of date. The claim is still labelled a report and an estimate, and it matches the source headline."
+    }
+   ],
+   "result": "approved"
   }
  ],
  "approval": {
-  "id": "fv-719c9a25a7-4b41ea",
-  "sha": "719c9a25a7cfa453d24693cf75a16c6fe937def81fde5b8b17c1dd80c2cc85db",
+  "id": "fv-1047bb1e63-4b41ea",
+  "sha": "1047bb1e6336713aea9a1eb0ae4b88101f33961625fa39d21b1a112674af511f",
   "cap_hash": "4b41ea4520cb4cc09c6465fd9dc6f66fa8066d024eed1b59dfb66b82eb94fad1",
   "file": "cards/quick/2026-12/2026-12-22-god-of-war-laufey-ps5-preorders-alinea-estimate.jpg",
-  "at": "2026-12-22T06:18:26Z",
-  "by": "a5486873"
+  "at": "2026-12-22T07:09:56Z",
+  "by": "a25766c8"
  }
 }
