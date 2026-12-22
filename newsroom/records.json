@@ -6022,8 +6022,16 @@
  },
  "2026-12-22-tarkov-season-2-untar-pvp-season-only": {
   "commission": "quick",
-  "since": "2026-12-22T14:21:43Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-22T18:47:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-22T18:47:00+04:00 (was: building)",
+  "since": "2026-12-22T14:22:54Z",
+  "slot": "2026-12-22T18:47:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-22-tes-vi-schreier-2028-comment": {
   "commission": "quick",
@@ -6411,13 +6419,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-22T18:17:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-22T18:17:00+04:00 (was: building)",
-  "since": "2026-12-22T14:17:18Z",
+  "note": "quick live 2026-12-22T14:17:11Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-22T14:17:11Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-22T14:17:11Z",
+  "quick_at": "2026-12-22T14:17:11Z",
+  "since": "2026-12-22T14:17:11Z",
   "slot": "2026-12-22T18:17:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-22-yuzo-koshiro-7th-dragon-track-ai-restoration": {
   "commission": "quick",
