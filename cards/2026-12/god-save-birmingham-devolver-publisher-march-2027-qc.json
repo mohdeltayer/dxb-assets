@@ -1,6 +1,6 @@
 {
  "name": "god-save-birmingham-devolver-publisher-march-2027",
- "out": "cards/2026-12/god-save-birmingham-devolver-publisher-march-2027-reel-v1.mp4",
+ "out": "cards/2026-12/god-save-birmingham-devolver-publisher-march-2027-reel-v3.mp4",
  "verdict": "pass",
  "warnings": [
   {
@@ -141,6 +141,12 @@
   },
   {
    "kind": "picture",
+   "slot": 3,
+   "step": "d",
+   "why": "blocked (blood on planks (v1 cover frame)): moved to god-save-birmingham-devolver-publisher-march-2027-god-save-birmingham-early-access-announce-trailer.mp4 at 22.05 s (past the blocked range)"
+  },
+  {
+   "kind": "picture",
    "slot": 4,
    "step": "d",
    "why": "blocked (possible blood on hand (final view)): moved to god-save-birmingham-devolver-publisher-march-2027-god-save-birmingham-early-access-announce-trailer.mp4 at 40.35 s (past the blocked range)"
@@ -164,19 +170,19 @@
    "why": "audio split not applied (music stem not clean (leftover 8.7% > 5.0%)) on a trailer track under 10 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or "
   }
  ],
- "job_to_pass_min": 12.2,
- "at": "2026-12-22T02:51:48Z",
+ "job_to_pass_min": 12.0,
+ "at": "2026-12-22T03:48:16Z",
  "findings": [],
  "notes": [
   "length 21.8 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
-  "render_job: audio split: not applied, audio as rendered; reason music stem not clean (leftover 8.7% > 5.0%); music_pct 66.2; leak_pct 8.7; cache {'hit': 1, 'miss': 3}; separate_secs 6.7; secs 9.7",
+  "render_job: audio split: not applied, audio as rendered; reason music stem not clean (leftover 8.7% > 5.0%); music_pct 66.2; leak_pct 8.7; cache {'hit': 4, 'miss': 0}; separate_secs 2.7; secs 3.7",
   "render_job: audio split fallback: our bed (audio split not applied (music stem not clean (leftover 8.7% > 5.0%)) on a trailer track under 10 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or our bed.); bed:launch",
-  "render_job: lifeless: {\"score\": 10.0, \"still_share\": 0.107, \"longest_still\": 1.1, \"cuts_per_10s\": 2.47, \"held_under_text\": 0.025, \"secs\": 24.3, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}",
+  "render_job: lifeless: {\"score\": 11.7, \"still_share\": 0.167, \"longest_still\": 1.0, \"cuts_per_10s\": 3.08, \"held_under_text\": 0.0, \"secs\": 22.7, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}",
   "estimate: headline: 31 characters on one line with a Latin name: about 22 fit; cut or rebreak (estimate; the server font check is final)"
  ],
  "autofixed": [],
- "job_sha": "89899623fb1df64bc6e749469ef60ed974c42790",
- "dispatches": 5,
+ "job_sha": "469c0fea74869cdbb8bed7f618391964aa602961",
+ "dispatches": 6,
  "source_summary": {
   "min_height": 1080,
   "max_zoom": 0.56,
@@ -204,12 +210,11 @@
  "stage_minutes": {
   "queue": 0.03,
   "setup": 0.18,
-  "fetch": 0.22,
+  "fetch": 0.21,
   "shots": 3.05,
   "checks": 1.28,
-  "render": 4.66,
-  "after": 1.02,
-  "upload": 0.02,
-  "job": 10.23
+  "render": 4.54,
+  "after": 1.07,
+  "job": 10.17
  }
 }
