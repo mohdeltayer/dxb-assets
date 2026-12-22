@@ -374053,5 +374053,106 @@
   "sound": "bed-auto:neon_c (station F2: music 11.4% of the track (< 40%) under 8 shot(s) from other moments; the stretch at 30.0 s refused (music stem not clean (leftover 42.5% > 5.0%)); our bed)",
   "footage": true,
   "upload_secs": 94.0
+ },
+ {
+  "name": "zelda-movie-first-trailer-reel-v3.mp4",
+  "profile": "standard",
+  "at": "2026-12-22T15:12Z",
+  "stages": {
+   "checks": 18.4,
+   "montage": 91.2,
+   "text": 183.0,
+   "audio": 1.9,
+   "outro": 173.3
+  },
+  "total": 467.6,
+  "lane": "runner",
+  "queued_at": "2026-12-22T15:05Z",
+  "finished_at": "2026-12-22T15:12Z",
+  "render_min": 7.79,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "zelda-movie-first-trailer-asis.mp4",
+    "start": 0.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24.0,
+    "mbps": 3.25,
+    "rows": 804,
+    "zoom": 0.56,
+    "zoom_fill": 2.39,
+    "lowbit": true
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 0.56,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 2.39,
+   "lowbit_shots": 1
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "job sets audio_split false"
+  },
+  "cover_source": "best frame (fails the rules)",
+  "cover_rung": "today's cover (fallback)",
+  "cover_rule4": "not met: art: none passed | frames: face under our text; figure cut by the edge; needs 2.40x to fill (over 2.15x)",
+  "cover_fallback": "today",
+  "cover_reason": "frames: face under our text; figure cut by the edge | key art: none found | logo: none found",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -18.31,
+   "input_tp": -2.18,
+   "gain_db": 1.18,
+   "target": -14.0,
+   "card_untouched_from": 141.067,
+   "result": "fixed",
+   "what": "body -18.3 LUFS, -2.2 dBTP: one gain of +1.18 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 39.7,
+   "still_share": 0.327,
+   "longest_still": 8.0,
+   "cuts_per_10s": 3.48,
+   "held_under_text": 0.001,
+   "secs": 141.0,
+   "storybook": false,
+   "mode": "report-only",
+   "over": true
+  },
+  "pipeline": {
+   "fetch": 8.9,
+   "shots": 6.9,
+   "checks": 25.1,
+   "render": 681.2,
+   "after": 72.5
+  },
+  "softgate": {
+   "warnings": 7,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 0,
+     "step": "frames",
+     "why": "kept: black; no clear subject (72% empty); no clear subject (90% empty); soft or blurred (1.9); source text: EXCLUSIVELY THEATRES APRIL PREMIUM; source text: THIS APRIL THIS APRIL"
+    }
+   ]
+  },
+  "runner": "actions",
+  "cores": 4,
+  "job_secs": 795,
+  "mem_total_mb": 15983,
+  "mem_start_mb": 1646,
+  "peak_mem_mb": 3637,
+  "disk_total_mb": 147813,
+  "disk_start_mb": 62113,
+  "peak_disk_mb": 67715,
+  "min_disk_free_mb": 80082,
+  "setup_min": 0.45,
+  "story": "zelda-movie-first-trailer"
  }
 ]
