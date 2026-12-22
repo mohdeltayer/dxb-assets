@@ -19,14 +19,57 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-22T03:38:40Z",
+   "by": "sonnet-helper-a2ca708f",
+   "hash_read": "fe70b9917a58a3520907b2aff31f7473ec34bb0949eebdf75c39b97725e1970b",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "headline",
+     "text": "تصل يوم 24 ديسمبر",
+     "why": "The Arabic gives the arrival date with no platform. The source supports only the arrival on Switch and Switch 2, so a viewer could take this as the game's general release. The writer should name the platforms."
+    },
+    {
+     "kind": "meaning",
+     "field": "opener_hook",
+     "text": "تصل 24 ديسمبر",
+     "why": "The Arabic gives the arrival date with no platform. The source supports only the arrival on Switch and Switch 2, so a viewer could take this as the game's general release. The writer should name the platforms."
+    },
+    {
+     "kind": "meaning",
+     "field": "hook_short",
+     "text": "تصل 24 ديسمبر",
+     "why": "The Arabic gives the arrival date with no platform. The source supports only the arrival on Switch and Switch 2, so a viewer could take this as the game's general release. The writer should name the platforms."
+    },
+    {
+     "kind": "meaning",
+     "field": "story_headline",
+     "text": "تصل يوم 24 ديسمبر",
+     "why": "The Arabic gives the arrival date with no platform. The source supports only the arrival on Switch and Switch 2, so a viewer could take this as the game's general release. The writer should name the platforms."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-22T03:38:58Z",
+   "by": "sonnet-helper-a21c5de2",
+   "hash_read": "6d532f73eb521be86f7907441fcad24fe789beab8d8ac14fbacd785b76eece81",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
+ "event": "other",
  "approval": {
-  "id": "ce-fa8e4abe0ae4",
-  "hash": "fa8e4abe0ae4be41eb33aaeeb62fbd6ea75e6c7eeeb76a322a2c5605e2aa3b0a",
-  "at": "2026-12-22T01:17:40Z",
-  "by": "a64999bd8fd15eaba",
-  "round": 2
- },
- "event": "other"
+  "id": "ce-6d532f73eb52",
+  "hash": "6d532f73eb521be86f7907441fcad24fe789beab8d8ac14fbacd785b76eece81",
+  "at": "2026-12-22T03:38:58Z",
+  "by": "sonnet-helper-a21c5de2",
+  "round": 4
+ }
 }
