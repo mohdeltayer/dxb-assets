@@ -1,7 +1,8 @@
 {
  "label": "qc:check",
  "flags": [
-  "cover picture enlarged 1.78x (accepted up to 1.5x)"
+  "cover picture enlarged 1.78x (accepted up to 1.5x)",
+  "cover looks soft (detail 0.65, minimum 1.2)"
  ],
  "numbers": {
   "cover_scale": 1.78,
@@ -11,7 +12,7 @@
     0.56
    ]
   ],
-  "cover_detail": 1.6,
+  "cover_detail": 0.65,
   "text_px": {
    "hook": 84,
    "header": 76,
@@ -20,5 +21,5 @@
   "lines_per_card": 2
  },
  "look": "not configured (no ANTHROPIC_API_KEY on this runner)",
- "secs": 1.6
+ "secs": 1.4
 }
