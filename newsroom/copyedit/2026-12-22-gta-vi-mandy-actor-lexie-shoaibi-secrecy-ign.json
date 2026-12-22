@@ -1,6 +1,6 @@
 {
  "story": "2026-12-22-gta-vi-mandy-actor-lexie-shoaibi-secrecy-ign",
- "state": "sent_back",
+ "state": "approved",
  "rounds": [
   {
    "at": "2026-12-22T01:12:34Z",
@@ -35,7 +35,23 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-22T05:34:35Z",
+   "by": "af50e74bed4a12361",
+   "hash_read": "68fbafd44f6768912de2d8cf4900abdc2bc75bcbaecee9756d4aef5639956da0",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
- "event": "interview"
+ "event": "interview",
+ "approval": {
+  "id": "ce-68fbafd44f67",
+  "hash": "68fbafd44f6768912de2d8cf4900abdc2bc75bcbaecee9756d4aef5639956da0",
+  "at": "2026-12-22T05:34:35Z",
+  "by": "af50e74bed4a12361",
+  "round": 4
+ }
 }
