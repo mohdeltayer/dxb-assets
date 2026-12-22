@@ -33,7 +33,7 @@
   "rpg"
  ],
  "chip": "تقرير",
- "out": "cards/2026-12/bloodstained-kojima-key-art-reel.mp4",
+ "out": "cards/2026-12/bloodstained-kojima-key-art-reel-v2.mp4",
  "built_by": "production-2",
  "footage": [
   {
@@ -130,7 +130,7 @@
    1,
    [
     [
-     "تعاونت الفنانة من جديد\nمع Koji Igarashi،\nصانع Bloodstained.",
+     "تعاونت الفنانة من جديد\nمع Koji Igarashi.",
      {
       "size": 54
      }
@@ -173,7 +173,7 @@
    }
   ]
  ],
- "spoken": "تعاونت الفنانة من جديد مع Koji Igarashi، صانع Bloodstained. وتعرف الفنانة برسومها لسلسلة Castlevania، وتعود للعمل مع Koji Igarashi. ومن المقرر أن تصدر اللعبة في 2027 على PS5 وعلى Xbox Series X|S وعلى PC.",
+ "spoken": "تعاونت الفنانة من جديد مع Koji Igarashi. وتعرف الفنانة برسومها لسلسلة Castlevania، وتعود للعمل مع Koji Igarashi. ومن المقرر أن تصدر اللعبة في 2027 على PS5 وعلى Xbox Series X|S وعلى PC.",
  "headline": "رسمت Ayami Kojima\nبطلي Bloodstained",
  "opener_hook": "رسمت Ayami Kojima\nبطلي Bloodstained",
  "hook_short": "رسمت Ayami Kojima\nبطلي Bloodstained",
@@ -207,43 +207,6 @@
   "sound": "yes: trailer sound",
   "picture matches the lines": "yes: the named game's own trailer"
  },
- "text_fit": {
-  "fitted": true,
-  "result": "fixed"
- },
- "stations": {
-  "text_fit": {
-   "result": "fixed",
-   "at": "2026-12-22T22:43:31Z",
-   "what": "lines 1-3: re-broken at whole clauses; lines 1-3: a long clause re-broken at a phrase boundary; lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the"
-  },
-  "sound": {
-   "result": "pass",
-   "at": "2026-12-22T22:43:36Z"
-  },
-  "assets": {
-   "result": "pass",
-   "at": "2026-12-22T22:43:37Z"
-  }
- },
- "stations_log": [
-  {
-   "result": "fixed",
-   "at": "2026-12-22T22:43:31Z",
-   "what": "lines 1-3: re-broken at whole clauses; lines 1-3: a long clause re-broken at a phrase boundary; lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the",
-   "station": "text_fit"
-  },
-  {
-   "result": "pass",
-   "at": "2026-12-22T22:43:36Z",
-   "station": "sound"
-  },
-  {
-   "result": "pass",
-   "at": "2026-12-22T22:43:37Z",
-   "station": "assets"
-  }
- ],
  "names_to_review": [
   "Koji Igarashi"
  ],
@@ -252,6 +215,32 @@
   {
    "result": "pass",
    "what": ""
+  }
+ ],
+ "theme": "spectacle",
+ "blocked_add": [
+  [
+   "bloodstained-tgs.mp4",
+   23,
+   53,
+   "blood on screen; close chest shot"
+  ]
+ ],
+ "rerender": {
+  "reason": "graphic",
+  "note": "v1 showed blood on the floor at 5.5 s; stretch 23 to 53 s blocked; first line shortened (needs a new copy edit before dispatch)"
+ },
+ "stations": {
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-22T23:29:01Z"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "pass",
+   "at": "2026-12-22T23:29:01Z",
+   "station": "assets"
   }
  ],
  "freshness": {
@@ -266,6 +255,5 @@
   "latest_release": null,
   "actions": [],
   "secs": 0.5
- },
- "theme": "spectacle"
+ }
 }
