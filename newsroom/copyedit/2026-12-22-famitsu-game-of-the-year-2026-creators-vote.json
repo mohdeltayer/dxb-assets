@@ -1,0 +1,68 @@
+{
+ "story": "2026-12-22-famitsu-game-of-the-year-2026-creators-vote",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-22T04:14:11Z",
+   "by": "aca33e68b6bc3586f",
+   "hash_read": "6746e170fb67a2de9d21ed3b10ae142b704c9c83aca4c0fe62307de3f20937a7",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "post_x",
+     "text": "بين صنّاع الألعاب",
+     "why": "The source says the 186 voters were game creators AND game-loving celebrities (ゲームクリエイター&ゲーム好き著名人186人), including voice actors, VTubers and manga artists. «بين صنّاع الألعاب» tells the reader this is a ranking among game creators only; the source gives no creators-only ranking. The Threads posts already name both groups."
+    },
+    {
+     "kind": "meaning",
+     "field": "post_quick_x",
+     "text": "بين صنّاع الألعاب",
+     "why": "The source says the 186 voters were game creators AND game-loving celebrities (ゲームクリエイター&ゲーム好き著名人186人), including voice actors, VTubers and manga artists. «بين صنّاع الألعاب» tells the reader this is a ranking among game creators only; the source gives no creators-only ranking. The Threads posts already name both groups."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-22T04:14:58Z",
+   "by": "a42921dc4d9fe345e",
+   "hash_read": "d5a7e6ebe15b696501827f03418fc79920ea1f0b297d1a0f6c4f3c3827c6786f",
+   "claims": 6,
+   "mechanical_fixed": [
+    {
+     "field": "post_x",
+     "from": "لأكثر ألعاب 2026",
+     "to": "لأكثر ألعاب 2026 إمتاعًا"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "grammar",
+     "field": "post_quick_x",
+     "text": "لأكثر ألعاب 2026",
+     "why": "اسم التفضيل «أكثر» بلا تمييز، فالعبارة ناقصة ولا تقول أكثر الألعاب ماذا (المصدر: اللعبة التي انغمسوا فيها أكثر). (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "لأكثر ألعاب 2026 إمتاعًا"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-22T04:15:29Z",
+   "by": "a2dbd7f56f2abce04",
+   "hash_read": "75d5b511331da75ce9bff46f2ef1b4f6601c6e590fc9c7411c2fa45cbd7ca059",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-75d5b511331d",
+  "hash": "75d5b511331da75ce9bff46f2ef1b4f6601c6e590fc9c7411c2fa45cbd7ca059",
+  "at": "2026-12-22T04:15:29Z",
+  "by": "a2dbd7f56f2abce04",
+  "round": 3
+ }
+}

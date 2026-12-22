@@ -1,0 +1,47 @@
+{
+ "story": "2026-12-22-media-city-qatar-esports-forum-doha-jan-10-12",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-22T04:14:11Z",
+   "by": "a7185f715dafe20b7",
+   "hash_read": "2d379a72141ed1bba43c5bb98926901e3c91dc5062234993f7da11961a9e9081",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "post_threads",
+     "text": "يليه مؤتمر على مدى يومين",
+     "why": "The source runs these in parallel, not in sequence: the hackathon starts 10 January and ends with pitches on 12 January, and the conference is 'Alongside the hackathon' on 11-12 January. «يليه» tells the reader the conference comes after the hackathon, so the hackathon looks like a one-day opener.",
+     "fix": ""
+    },
+    {
+     "kind": "meaning",
+     "field": "post_quick_threads",
+     "text": "يليه مؤتمر على مدى يومين",
+     "why": "The source runs these in parallel, not in sequence: the hackathon starts 10 January and ends with pitches on 12 January, and the conference is 'Alongside the hackathon' on 11-12 January. «يليه» tells the reader the conference comes after the hackathon, so the hackathon looks like a one-day opener.",
+     "fix": ""
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-22T04:14:58Z",
+   "by": "a42921dc4d9fe345e",
+   "hash_read": "2d379a72141ed1bba43c5bb98926901e3c91dc5062234993f7da11961a9e9081",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-2d379a72141e",
+  "hash": "2d379a72141ed1bba43c5bb98926901e3c91dc5062234993f7da11961a9e9081",
+  "at": "2026-12-22T04:14:58Z",
+  "by": "a42921dc4d9fe345e",
+  "round": 2
+ }
+}
