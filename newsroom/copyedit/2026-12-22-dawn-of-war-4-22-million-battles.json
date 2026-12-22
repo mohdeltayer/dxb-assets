@@ -59,14 +59,43 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-22T16:38:18Z",
+   "by": "a710dac0e7ccfd321",
+   "hash_read": "4114e536c8ebcdf499a29d363062509cafea2cd9e2421288e71a29d3763bb644",
+   "claims": 6,
+   "mechanical_fixed": [
+    {
+     "field": "post_reel_x",
+     "from": "2.7 مليون مرة وأكثر",
+     "to": "أكثر من 2.7 مليون مرة"
+    },
+    {
+     "field": "post_reel_x",
+     "from": "إلى جانب أكثر من 22 مليون معركة",
+     "to": "إلى جانب خوضهم أكثر من 22 مليون معركة"
+    }
+   ],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-22T16:38:37Z",
+   "by": "aebd7e8f8b7031c6b",
+   "hash_read": "740c2e84fa476739cbf5f0584ceb0ba3c81200a02816c133ff6366a9a686a079",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
  "event": "other",
  "approval": {
-  "id": "ce-ac7904f320e9",
-  "hash": "ac7904f320e9fdd00b08b7f4c8f8841e0c1de871d365b1656cec2f1286eeb5f8",
-  "at": "2026-12-22T16:35:58Z",
-  "by": "a9c6669d2e353a9a0",
-  "round": 5
+  "id": "ce-740c2e84fa47",
+  "hash": "740c2e84fa476739cbf5f0584ceb0ba3c81200a02816c133ff6366a9a686a079",
+  "at": "2026-12-22T16:38:37Z",
+  "by": "aebd7e8f8b7031c6b",
+  "round": 7
  }
 }
