@@ -23,7 +23,7 @@
   "reel_x": "في هذا الفيديو: العرض التشويقي الجديد للعبة Metroid Ravenous، التي ستصدر على Switch 2 يوم 28 يناير 2027، والطلب المسبق متاح الآن.",
   "reel_threads": "في هذا الفيديو: العرض التشويقي الجديد للعبة Metroid Ravenous. ستصدر اللعبة على Switch 2 يوم 28 يناير 2027، والطلب المسبق متاح الآن.\n\nالمصدر: نينتيندو (Nintendo)"
  },
- "jingle": "neon_c",
+ "jingle": "launch",
  "footage": [
   {
    "file": "metroid-ravenous-teaser.mp4",
@@ -55,8 +55,57 @@
   [
    "metroid-ravenous-teaser.mp4",
    0.0,
-   15.0,
-   null
+   2.38,
+   [
+    [
+     0.0,
+     0.458
+    ],
+    [
+     1.45,
+     0.224
+    ],
+    [
+     2.417,
+     0.184
+    ],
+    [
+     3.117,
+     0.484
+    ],
+    [
+     3.817,
+     0.626
+    ],
+    [
+     5.117,
+     0.442
+    ],
+    [
+     5.967,
+     0.41
+    ],
+    [
+     6.533,
+     0.396
+    ],
+    [
+     7.333,
+     0.043
+    ],
+    [
+     8.0,
+     0.106
+    ],
+    [
+     8.833,
+     0.413
+    ],
+    [
+     12.567,
+     0.479
+    ]
+   ]
   ]
  ],
  "lines": [],
@@ -85,7 +134,7 @@
  "showcase_fit": "full",
  "showcase_rows": 3,
  "head_size": 76,
- "max_zoom": 1.0,
+ "max_zoom": 2.0,
  "opener": {
   "cover_footage": true,
   "cover_at": [
@@ -115,5 +164,47 @@
   "reason": "layout_cover_and_backdrop",
   "note": "the full-trailer layout drew a band cover and plain ground; rebuilt as one uncut shot with a full-screen cover and the blurred backdrop"
  },
- "note": "Mohammad's T0 (inbox card adv-20261222-t0-metroid-ravenous-teaser): the supplied teaser uncut with its own sound, no story lines under the video."
+ "note": "Mohammad's T0 (inbox card adv-20261222-t0-metroid-ravenous-teaser): the supplied teaser uncut with its own sound, no story lines under the video.",
+ "sound": "launch",
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "stations": {
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-22T02:32:19Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-22T02:32:19Z"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "pass",
+   "at": "2026-12-22T02:32:19Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-22T02:32:19Z",
+   "station": "assets"
+  }
+ ],
+ "freshness": {
+  "assets": [
+   {
+    "file": "metroid-ravenous-teaser.mp4",
+    "kind": "video",
+    "date": "2026-12-22",
+    "how": "published"
+   }
+  ],
+  "latest_release": null,
+  "actions": [],
+  "secs": 0.0
+ }
 }
