@@ -24,14 +24,44 @@
     }
    ],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-22T15:20:01Z",
+   "by": "aeef6921c1fe3e5d1",
+   "file": "cards/2026-12/zelda-movie-first-trailer-reel-v3.mp4",
+   "sha": "3e2af89cf2a58350f3317896147a0b7c950fa5e100c7d11ccba8639ee0fe6ed2",
+   "cap_hash": "fd97cabef5b6ac55621823efc5601be0e602e8a74a5a8b03fbf754c6378ab72b",
+   "believes": [
+    "An official first trailer for a live-action The Legend of Zelda film has been released, with Nintendo as the source.",
+    "The film involves Sony / Columbia Pictures and Nintendo (from the logo cards).",
+    "From the captions: the trailer appeared in today's Nintendo Direct, and the film comes exclusively to cinemas on 30 April 2027, including premium formats and IMAX."
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 30.5s",
+     "text": "Almost black picture in the video window",
+     "why": "Looks like a dark shot or transition in the trailer. The headline, chip and source line remain, so it is not a broken frame."
+    },
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "frame 3.0s-33.0s",
+     "text": "المصدر: نينتيندو (Nintendo)",
+     "why": "The source line is small and faint, but still readable."
+    }
+   ],
+   "result": "approved"
   }
  ],
  "approval": {
-  "id": "fv-cf5b3538bb-fd97ca",
-  "sha": "cf5b3538bbef7af7142e351fd1d2e0c1c258622e4ace1d75624a7156378e137a",
+  "id": "fv-3e2af89cf2-fd97ca",
+  "sha": "3e2af89cf2a58350f3317896147a0b7c950fa5e100c7d11ccba8639ee0fe6ed2",
   "cap_hash": "fd97cabef5b6ac55621823efc5601be0e602e8a74a5a8b03fbf754c6378ab72b",
-  "file": "cards/2026-12/zelda-movie-first-trailer-reel-v1.mp4",
-  "at": "2026-12-22T14:39:37Z",
-  "by": "af9321c0c6c8de7e5"
+  "file": "cards/2026-12/zelda-movie-first-trailer-reel-v3.mp4",
+  "at": "2026-12-22T15:20:01Z",
+  "by": "aeef6921c1fe3e5d1"
  }
 }
