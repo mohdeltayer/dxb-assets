@@ -1,10 +1,45 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-22T19:52:18Z",
- "seq": 2113,
+ "generated_at": "2026-12-22T20:15:18Z",
+ "seq": 2114,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 53924,
+   "source": "Xbox (YouTube)",
+   "source_kind": "youtube",
+   "title": "The true Mythic Achievement is eating only one #XBOX #Holidays",
+   "url": "https://www.youtube.com/shorts/ju2eK-6SuyM",
+   "published": "2026-12-22T20:00Z",
+   "first_seen": "2026-12-22T20:15:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i3.ytimg.com/vi/ju2eK-6SuyM/hqdefault.jpg"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 2114
+  },
+  {
+   "id": 53925,
+   "source": "Marvel Entertainment (YouTube)",
+   "source_kind": "youtube",
+   "title": "A brief #MarvelComics history of Reed Richards and Doctor Doom.",
+   "url": "https://www.youtube.com/shorts/fEGEC1SlGsk",
+   "published": "2026-12-22T20:00Z",
+   "first_seen": "2026-12-22T20:15:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i3.ytimg.com/vi/fEGEC1SlGsk/hqdefault.jpg"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 2114
+  }
+ ],
  "recent": [
   {
    "id": 53891,
@@ -232,30 +267,13 @@
    ],
    "breaking_source": true,
    "breaking_seq": 2085
-  },
-  {
-   "id": 52666,
-   "source": "Marvel Entertainment (YouTube)",
-   "source_kind": "youtube",
-   "title": "This Cast is Delightfully Unhinged 😆",
-   "url": "https://www.youtube.com/shorts/03RhXuU3QUw",
-   "published": "2026-12-21T20:00Z",
-   "first_seen": "2026-12-21T20:05:14Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i1.ytimg.com/vi/03RhXuU3QUw/hqdefault.jpg"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 2080
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-22T19:50:14Z",
+  "last_poll_at": "2026-12-22T20:15:14Z",
   "sources_enabled": 112,
-  "sources_ok": 110,
+  "sources_ok": 111,
   "sources_failing": 0,
   "failed": []
  }
