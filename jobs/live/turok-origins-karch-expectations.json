@@ -45,12 +45,7 @@
    "turok-story.mp4",
    16.0,
    3.0,
-   [
-    [
-     0.0,
-     0.5
-    ]
-   ]
+   0.25
   ],
   [
    "turok-story.mp4",
@@ -65,7 +60,7 @@
   ],
   [
    "turok-story.mp4",
-   69.0,
+   70.75,
    2.8,
    [
     [
@@ -87,7 +82,7 @@
   ],
   [
    "turok-story.mp4",
-   77.0,
+   77.5,
    2.8,
    [
     [
@@ -111,22 +106,10 @@
  "lines": [
   [
    0,
-   1,
-   [
-    [
-     "ولا يتوقع مات كارتش (Matt Karch)\nأن تقلب اللعبة الموازين.",
-     {
-      "size": 54
-     }
-    ]
-   ]
-  ],
-  [
-   2,
    3,
    [
     [
-     "لكنه يراها جيدة حقًا،\nويصفها بأنها لعبة جميلة.",
+     "ولا يتوقع Matt Karch\nأن تقلب اللعبة الموازين. لكنه يراها\nجيدة حقًا، ويصفها بأنها لعبة جميلة.",
      {
       "size": 54
      }
@@ -157,8 +140,8 @@
    }
   ]
  ],
- "spoken": "ولا يتوقع مات كارتش (Matt Karch) أن تقلب اللعبة الموازين. لكنه يراها جيدة حقًا، ويصفها بأنها لعبة جميلة. وهي لعبة تصويب تعاونية من منظور الشخص الثالث، وموعدها المقرر 2027.",
- "headline": "توقعات Saber من\nTurok: Origins",
+ "spoken": "ولا يتوقع Matt Karch أن تقلب اللعبة الموازين. لكنه يراها جيدة حقًا، ويصفها بأنها لعبة جميلة. وهي لعبة تصويب تعاونية من منظور الشخص الثالث، وموعدها المقرر 2027.",
+ "headline": "توقعات Saber من Turok: Origins",
  "opener_hook": "توقعات Saber من\nTurok: Origins",
  "hook_short": "توقعات Saber من\nTurok: Origins",
  "texts": {
@@ -191,5 +174,65 @@
   "sound": "yes: trailer sound",
   "picture matches the lines": "yes: the named game's own trailer"
  },
- "game_short": "Turok: Origins"
+ "game_short": "Turok: Origins",
+ "text_fit": {
+  "fitted": true,
+  "result": "fixed"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fixed",
+   "at": "2026-12-22T23:39:37Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-22T23:39:42Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-22T23:39:42Z"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fixed",
+   "at": "2026-12-22T23:39:37Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-22T23:39:42Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-22T23:39:42Z",
+   "station": "assets"
+  }
+ ],
+ "names_to_review": [
+  "Matt Karch"
+ ],
+ "sound": "neon_c",
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "freshness": {
+  "assets": [
+   {
+    "file": "turok-story.mp4",
+    "kind": "video",
+    "date": "2032-03-14",
+    "how": "steam upload stamp"
+   }
+  ],
+  "latest_release": null,
+  "actions": [],
+  "secs": 0.6
+ }
 }
