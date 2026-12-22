@@ -23,49 +23,54 @@
  "shots": [
   [
    "2026-12-23-oneshot-pancake-episode-free-steam-oneshot-trailer-en.mp4",
-   "auto",
+   43.86,
    3.8,
-   null
+   [
+    [
+     0.0,
+     0.399
+    ]
+   ]
   ],
   [
    "2026-12-23-oneshot-pancake-episode-free-steam-oneshot-trailer-en.mp4",
-   "auto",
+   2.91,
    2.25,
    null
   ],
   [
    "2026-12-23-oneshot-pancake-episode-free-steam-oneshot-trailer-en.mp4",
-   "auto",
+   2.91,
    2.25,
    null
   ],
   [
    "2026-12-23-oneshot-pancake-episode-free-steam-oneshot-trailer-en.mp4",
-   "auto",
+   2.91,
    2.25,
    null
   ],
   [
    "2026-12-23-oneshot-pancake-episode-free-steam-oneshot-trailer-en.mp4",
-   "auto",
+   2.91,
    2.2,
    null
   ],
   [
    "2026-12-23-oneshot-pancake-episode-free-steam-oneshot-trailer-en.mp4",
-   "auto",
+   2.91,
    2.2,
    null
   ],
   [
    "2026-12-23-oneshot-pancake-episode-free-steam-oneshot-trailer-en.mp4",
-   "auto",
+   2.91,
    2.2,
    null
   ],
   [
    "2026-12-23-oneshot-pancake-episode-free-steam-oneshot-trailer-en.mp4",
-   "auto",
+   2.91,
    2.2,
    null
   ]
@@ -112,9 +117,9 @@
   [
    0,
    7,
-   "المصدر: صفحة اللعبة على Steam،\nولقطات من Future Cat Games",
+   "المصدر: صفحة اللعبة على Steam · اللقطات: Future Cat Games",
    {
-    "size": 40,
+    "size": 32,
     "band": true
    }
   ]
@@ -136,7 +141,7 @@
  "source": "صفحة اللعبة على Steam، ولقطات من Future Cat Games",
  "date": "2026-12-23",
  "theme": "playful",
- "style": null,
+ "style": "lines",
  "template": "trailer",
  "skin": "house",
  "cut": false,
@@ -182,7 +187,7 @@
   },
   "assets": {
    "result": "pass",
-   "at": "2026-12-22T23:19:27Z"
+   "at": "2026-12-22T23:20:17Z"
   },
   "sound": {
    "result": "pass",
@@ -209,6 +214,11 @@
    "result": "pass",
    "at": "2026-12-22T23:19:27Z",
    "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-22T23:20:17Z",
+   "station": "assets"
   }
  ],
  "max_zoom": 2.0,
@@ -226,5 +236,30 @@
    "result": "pass",
    "what": ""
   }
- ]
+ ],
+ "opener": {
+  "auto": true
+ },
+ "layout": "showcase",
+ "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+ "showcase_bg": "blur",
+ "showcase_rows": 3,
+ "showcase_fit": "full",
+ "story_blocks": true,
+ "head_size": 76,
+ "jingle": "launch",
+ "sound": "launch",
+ "freshness": {
+  "assets": [
+   {
+    "file": "2026-12-23-oneshot-pancake-episode-free-steam-oneshot-trailer-en.mp4",
+    "kind": "video",
+    "date": "2026-07-28",
+    "how": "steam upload stamp"
+   }
+  ],
+  "latest_release": "2016-12-08",
+  "actions": [],
+  "secs": 0.5
+ }
 }
