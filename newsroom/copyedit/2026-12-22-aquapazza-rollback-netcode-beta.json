@@ -1,0 +1,57 @@
+{
+ "story": "2026-12-22-aquapazza-rollback-netcode-beta",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-22T10:13:33Z",
+   "by": "ce-aquapazza-rollback-netcode-beta",
+   "hash_read": "c61dd36044d49a1a7de730675a5744b62f5ca26c46a3f20ace82f2916843b4fe",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "certainty",
+     "field": "post_x",
+     "text": "متاحة من 22 ديسمبر حتى 5 يناير 2027",
+     "why": "The source gives 5 January 2027 as scheduled only (予定) and says the period may change or end without notice; the Arabic states it as fixed."
+    },
+    {
+     "kind": "certainty",
+     "field": "post_threads",
+     "text": "متاحة من 22 ديسمبر حتى 5 يناير 2027",
+     "why": "The source gives 5 January 2027 as scheduled only (予定) and says the period may change or end without notice; the Arabic states it as fixed."
+    },
+    {
+     "kind": "certainty",
+     "field": "post_quick_x",
+     "text": "متاحة من 22 ديسمبر حتى 5 يناير 2027",
+     "why": "The source gives 5 January 2027 as scheduled only (予定) and says the period may change or end without notice; the Arabic states it as fixed."
+    },
+    {
+     "kind": "certainty",
+     "field": "post_quick_threads",
+     "text": "متاحة من 22 ديسمبر حتى 5 يناير 2027",
+     "why": "The source gives 5 January 2027 as scheduled only (予定) and says the period may change or end without notice; the Arabic states it as fixed."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-22T10:15:17Z",
+   "by": "ce2-aquapazza-rollback-netcode-beta",
+   "hash_read": "bca87b9af05e591d144c18be163e1df1338190ad2c06870bd0924b7ac3f4ac33",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-bca87b9af05e",
+  "hash": "bca87b9af05e591d144c18be163e1df1338190ad2c06870bd0924b7ac3f4ac33",
+  "at": "2026-12-22T10:15:17Z",
+  "by": "ce2-aquapazza-rollback-netcode-beta",
+  "round": 2
+ }
+}

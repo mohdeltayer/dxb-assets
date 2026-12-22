@@ -1,0 +1,84 @@
+{
+ "story": "2026-12-22-mega-man-40th-anniversary-famitsu-feature.quick",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-22T10:15:20Z",
+   "by": "fv-mega-man-40th-anniversary-famitsu-feature",
+   "file": "cards/quick/2026-12/2026-12-22-mega-man-40th-anniversary-famitsu-feature.jpg",
+   "sha": "1dc5310e09504656262513d4a5eb9a9d89114b13013ae8cd3900b81422d6151c",
+   "cap_hash": "56e4565ed7488159ea4328a3f0a2e7f714648124db72f12b8d4f2d06458e8444",
+   "believes": [
+    "مجلة Famitsu خصصت ملفًا للذكرى الأربعين لسلسلة Mega Man يستعرض أجزاءها السابقة",
+    "الملف فيه معلومات جديدة عن أحدث لعبة، وهذه المعلومات هي التي تحدد (تكشف الآن) موعد إصدارها",
+    "الصورة لقطة من لعبة Mega Man الجديدة"
+   ],
+   "faults": [
+    {
+     "kind": "caption",
+     "severity": "blocking",
+     "where": "x",
+     "text": "مع معلومات جديدة عن أحدث لعبة تحدد موعد إصدارها",
+     "why": "The clause «تحدد موعد إصدارها» reads as the new information setting or announcing the release date. The source (発売日が決定した最新作の新情報も) says there is new information on the latest title, whose release date has ALREADY been decided. It does not say this feature sets or reveals the date. A wording such as «عن أحدث لعبة التي تحدد موعد إصدارها» would carry the source's meaning.",
+     "owner": "copy_edit"
+    },
+    {
+     "kind": "caption",
+     "severity": "blocking",
+     "where": "threads",
+     "text": "مع معلومات جديدة عن أحدث لعبة تحدد موعد إصدارها",
+     "why": "Same sentence as the X caption: it suggests the Famitsu information is what sets the release date, which the source does not support.",
+     "owner": "copy_edit"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "unsupported",
+     "severity": "minor",
+     "where": "cover",
+     "text": "Single game screenshot with brand, date and «المصدر: Steam»; no headline or «تقرير» chip",
+     "why": "The image alone does not tell the viewer the story; it relies on the captions. Nothing on it is false. No Instagram caption is included in the packet."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-22T10:17:04Z",
+   "by": "fv2-mega",
+   "file": "cards/quick/2026-12/2026-12-22-mega-man-40th-anniversary-famitsu-feature.jpg",
+   "sha": "1dc5310e09504656262513d4a5eb9a9d89114b13013ae8cd3900b81422d6151c",
+   "cap_hash": "4fc72537af5bc3f4a0e2b925bd50c94f45e59cef710626a836bd8e0173210eea",
+   "believes": [
+    "Famitsu has a feature for the 40th anniversary of the Mega Man series that looks back at its earlier games.",
+    "The feature includes new information on the latest Mega Man game, whose release date has been announced.",
+    "The picture shows gameplay from a Mega Man game, presumably the newest one."
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "attribution",
+     "severity": "minor",
+     "where": "frame 0s",
+     "text": "المصدر: Steam",
+     "why": "The footer credits Steam, evidently for the screenshot, while the story comes from Famitsu. A viewer of the image alone could take Steam as the news source. The captions name Famitsu."
+    },
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "cover",
+     "text": "Gameplay screenshot with only the outlet brand, source credit and date; no headline or label",
+     "why": "The image alone does not say what the news is. The captions carry it, and nothing on the image is misleading."
+    }
+   ],
+   "result": "approved"
+  }
+ ],
+ "approval": {
+  "id": "fv-1dc5310e09-4fc725",
+  "sha": "1dc5310e09504656262513d4a5eb9a9d89114b13013ae8cd3900b81422d6151c",
+  "cap_hash": "4fc72537af5bc3f4a0e2b925bd50c94f45e59cef710626a836bd8e0173210eea",
+  "file": "cards/quick/2026-12/2026-12-22-mega-man-40th-anniversary-famitsu-feature.jpg",
+  "at": "2026-12-22T10:17:04Z",
+  "by": "fv2-mega"
+ }
+}
