@@ -1,6 +1,6 @@
 {
  "name": "metroid-ravenous-teaser-jan-28",
- "out": "cards/2026-12/metroid-ravenous-teaser-jan-28-reel-v4.mp4",
+ "out": "cards/2026-12/metroid-ravenous-teaser-jan-28-reel-v5.mp4",
  "verdict": "pass",
  "warnings": [
   {
@@ -9,11 +9,15 @@
   },
   {
    "stage": "frames",
-   "detail": "shot 0: metroid-ravenous-teaser.mp4 at 0.0 s: mostly empty (93%); soft or blurred (1.9); source text: NINTENDO; source text: NINTENDO NINTENDO; source text: NINTENDO SWITCH NINTENDO SWITCH; too dark; no clean moment among 4 candidates, kept"
+   "detail": "shot 0: metroid-ravenous-teaser.mp4 at 0.0 s: a publisher slate or title card; mostly empty (93%); soft or blurred (1.9); source text: NINTENDO SWITCH METROID Available; source text: NINTENDO SWITCH NINTENDO SWITCH; too dark; no clean moment among 0 candidates, kept"
   },
   {
-   "stage": "length",
-   "detail": "length 2.4 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them; under 12 s fails: add a beat of footage"
+   "stage": "inside the file",
+   "detail": "shot 0: 0.0 -> 0.0 s (file 15.00 s)"
+  },
+  {
+   "stage": "pace",
+   "detail": "pace: nothing changes for 15.0 s at 0.0 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
   }
  ],
  "ladder": [
@@ -21,141 +25,27 @@
    "kind": "picture",
    "slot": 0,
    "step": "frames",
-   "why": "kept: mostly empty (93%); soft or blurred (1.9); source text: NINTENDO; source text: NINTENDO NINTENDO; source text: NINTENDO SWITCH NINTENDO SWITCH; too dark"
+   "why": "kept: a publisher slate or title card; mostly empty (93%); soft or blurred (1.9); source text: NINTENDO SWITCH METROID Available; source text: NINTENDO SWITCH NINTENDO SWITCH; too dark"
   }
  ],
- "job_to_pass_min": 4.4,
- "at": "2026-12-22T04:27:48Z",
+ "job_to_pass_min": 3.8,
+ "at": "2026-12-22T04:33:23Z",
  "findings": [],
  "notes": [
-  "length 2.4 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "length 15.0 s before the end card (target 12 to 20 s)",
+  "pace: nothing changes for 15.0 s at 0.0 (change every 4 s)",
   "render_job: audio split: not applied, audio as rendered; reason job sets audio_split false",
-  "render_job: lifeless: {\"score\": 33.4, \"still_share\": 0.521, \"longest_still\": 2.4, \"cuts_per_10s\": 4.17, \"held_under_text\": 0.0, \"secs\": 4.8, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+  "render_job: lifeless: {\"score\": 20.1, \"still_share\": 0.223, \"longest_still\": 2.4, \"cuts_per_10s\": 7.43, \"held_under_text\": 0.006, \"secs\": 17.5, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
  ],
  "autofixed": [
   {
-   "where": "shot 0",
-   "rule": "shot_timing",
-   "what": "trimmed to 2.38 s, the clean part before the scene cut at 2.42 s",
-   "before": [
-    "metroid-ravenous-teaser.mp4",
-    0.0,
-    15.0,
-    [
-     [
-      0.0,
-      0.458
-     ],
-     [
-      1.45,
-      0.224
-     ],
-     [
-      2.417,
-      0.184
-     ],
-     [
-      3.117,
-      0.484
-     ],
-     [
-      3.817,
-      0.626
-     ],
-     [
-      5.117,
-      0.442
-     ],
-     [
-      5.967,
-      0.41
-     ],
-     [
-      6.533,
-      0.396
-     ],
-     [
-      7.333,
-      0.043
-     ],
-     [
-      8.0,
-      0.106
-     ],
-     [
-      8.833,
-      0.413
-     ],
-     [
-      12.567,
-      0.479
-     ]
-    ]
-   ],
-   "after": [
-    "metroid-ravenous-teaser.mp4",
-    0.0,
-    2.38,
-    [
-     [
-      0.0,
-      0.458
-     ],
-     [
-      1.45,
-      0.224
-     ],
-     [
-      2.417,
-      0.184
-     ],
-     [
-      3.117,
-      0.484
-     ],
-     [
-      3.817,
-      0.626
-     ],
-     [
-      5.117,
-      0.442
-     ],
-     [
-      5.967,
-      0.41
-     ],
-     [
-      6.533,
-      0.396
-     ],
-     [
-      7.333,
-      0.043
-     ],
-     [
-      8.0,
-      0.106
-     ],
-     [
-      8.833,
-      0.413
-     ],
-     [
-      12.567,
-      0.479
-     ]
-    ]
-   ]
-  },
-  {
-   "where": "shot 0",
-   "rule": "fill",
-   "what": "12.62 s shorter in all: no neighbouring shot stays clean with the time"
+   "where": "text fit",
+   "rule": "text_fit",
+   "what": "fallback: fallback: the fit left a line empty; the lines kept as written"
   }
  ],
- "job_sha": "f12c283e1aeaae21491a44d92d6aa36d9429cf37",
- "dispatches": 4,
+ "job_sha": "dc37cd445d3a2dbc795b74c2896ce9da4cc12246",
+ "dispatches": 5,
  "source_summary": {
   "min_height": 1080,
   "max_zoom": 0.56,
@@ -182,14 +72,13 @@
  "job_path": "jobs/done/metroid-ravenous-teaser-jan-28.json",
  "stage_minutes": {
   "queue": 0.03,
-  "setup": 0.1,
-  "fetch": 0.02,
-  "shots": 0.42,
-  "checks": 1.04,
-  "render": 1.22,
-  "after": 0.15,
-  "upload": 0.05,
-  "job": 2.87
+  "setup": 0.13,
+  "fetch": 0.03,
+  "shots": 0.08,
+  "checks": 0.32,
+  "render": 1.72,
+  "after": 0.23,
+  "job": 2.38
  },
  "job_after_autofix": {
   "name": "metroid-ravenous-teaser-jan-28",
@@ -248,7 +137,7 @@
    [
     "metroid-ravenous-teaser.mp4",
     0.0,
-    2.38,
+    15.0,
     [
      [
       0.0,
@@ -363,10 +252,10 @@
   "person_photo": "none",
   "subject_person": null,
   "lowres_ok": "the supplied 1920x1080 teaser, looked at",
-  "out": "cards/2026-12/metroid-ravenous-teaser-jan-28-reel-v4.mp4",
+  "out": "cards/2026-12/metroid-ravenous-teaser-jan-28-reel-v5.mp4",
   "rerender": {
    "reason": "factual_error",
-   "note": "v3 ran only 2.4 s of the 15 s teaser; v4 runs the whole teaser uncut with its own sound"
+   "note": "v3 and v4 were trimmed to 2.4 s at the teaser first scene cut; v5 waives the cut guard so the whole 15 s teaser runs"
   },
   "note": "Mohammad's T0 (inbox card adv-20261222-t0-metroid-ravenous-teaser): the supplied teaser uncut with its own sound, no story lines under the video.",
   "sound": "launch",
@@ -387,7 +276,7 @@
    },
    "text_fit": {
     "result": "fallback",
-    "at": "2026-12-22T04:24:50Z",
+    "at": "2026-12-22T04:30:52Z",
     "what": "fallback: the fit left a line empty; the lines kept as written"
    }
   },
@@ -418,6 +307,12 @@
     "result": "pass",
     "at": "2026-12-22T04:24:52Z",
     "station": "assets"
+   },
+   {
+    "result": "fallback",
+    "at": "2026-12-22T04:30:52Z",
+    "what": "fallback: the fit left a line empty; the lines kept as written",
+    "station": "text_fit"
    }
   ],
   "freshness": {
@@ -436,6 +331,27 @@
   "text_fit": {
    "fitted": true,
    "result": "fallback"
-  }
+  },
+  "cut_ok": [
+   [
+    "metroid-ravenous-teaser.mp4",
+    0.0,
+    "the whole teaser runs as one uncut stretch; its own scene cuts are part of the trailer"
+   ]
+  ],
+  "drift_ok": [
+   [
+    "metroid-ravenous-teaser.mp4",
+    0.0,
+    "the whole teaser runs as one uncut stretch; its own scene cuts are part of the trailer"
+   ]
+  ],
+  "letterbox_ok": [
+   [
+    "metroid-ravenous-teaser.mp4",
+    0.0,
+    "the whole teaser runs as one uncut stretch; its own scene cuts are part of the trailer"
+   ]
+  ]
  }
 }

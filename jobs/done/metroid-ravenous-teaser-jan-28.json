@@ -55,7 +55,7 @@
   [
    "metroid-ravenous-teaser.mp4",
    0.0,
-   2.38,
+   15.0,
    [
     [
      0.0,
@@ -170,10 +170,10 @@
  "person_photo": "none",
  "subject_person": null,
  "lowres_ok": "the supplied 1920x1080 teaser, looked at",
- "out": "cards/2026-12/metroid-ravenous-teaser-jan-28-reel-v4.mp4",
+ "out": "cards/2026-12/metroid-ravenous-teaser-jan-28-reel-v5.mp4",
  "rerender": {
   "reason": "factual_error",
-  "note": "v3 ran only 2.4 s of the 15 s teaser; v4 runs the whole teaser uncut with its own sound"
+  "note": "v3 and v4 were trimmed to 2.4 s at the teaser first scene cut; v5 waives the cut guard so the whole 15 s teaser runs"
  },
  "note": "Mohammad's T0 (inbox card adv-20261222-t0-metroid-ravenous-teaser): the supplied teaser uncut with its own sound, no story lines under the video.",
  "sound": "launch",
@@ -194,7 +194,7 @@
   },
   "text_fit": {
    "result": "fallback",
-   "at": "2026-12-22T04:24:50Z",
+   "at": "2026-12-22T04:30:52Z",
    "what": "fallback: the fit left a line empty; the lines kept as written"
   }
  },
@@ -225,6 +225,12 @@
    "result": "pass",
    "at": "2026-12-22T04:24:52Z",
    "station": "assets"
+  },
+  {
+   "result": "fallback",
+   "at": "2026-12-22T04:30:52Z",
+   "what": "fallback: the fit left a line empty; the lines kept as written",
+   "station": "text_fit"
   }
  ],
  "freshness": {
@@ -243,5 +249,26 @@
  "text_fit": {
   "fitted": true,
   "result": "fallback"
- }
+ },
+ "cut_ok": [
+  [
+   "metroid-ravenous-teaser.mp4",
+   0.0,
+   "the whole teaser runs as one uncut stretch; its own scene cuts are part of the trailer"
+  ]
+ ],
+ "drift_ok": [
+  [
+   "metroid-ravenous-teaser.mp4",
+   0.0,
+   "the whole teaser runs as one uncut stretch; its own scene cuts are part of the trailer"
+  ]
+ ],
+ "letterbox_ok": [
+  [
+   "metroid-ravenous-teaser.mp4",
+   0.0,
+   "the whole teaser runs as one uncut stretch; its own scene cuts are part of the trailer"
+  ]
+ ]
 }
