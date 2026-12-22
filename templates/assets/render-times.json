@@ -367551,5 +367551,253 @@
   "sound": "trailer",
   "footage": true,
   "upload_secs": 4.0
+ },
+ {
+  "name": "monster-hunter-outlanders-first-month-revenue-japan-reel-v2.mp4",
+  "profile": "standard",
+  "at": "2026-12-22T06:48Z",
+  "stages": {
+   "checks": 5.5,
+   "montage": 27.6,
+   "text": 21.8,
+   "audio": 0.6,
+   "outro": 13.2
+  },
+  "total": 68.7,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-22T06:47Z",
+  "finished_at": "2026-12-22T06:48Z",
+  "render_min": 1.14,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "mho-official-launch-trailer-ign.mp4",
+    "start": 59.1,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 17.74,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 1,
+    "file": "mho-official-launch-trailer-ign.mp4",
+    "start": 55.1,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 17.74,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "mho-official-launch-trailer-ign.mp4",
+    "start": 73.93,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 17.74,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "mho-official-launch-trailer-ign.mp4",
+    "start": 29.4,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 17.74,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 4,
+    "file": "mho-official-launch-trailer-ign.mp4",
+    "start": 86.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 17.74,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 5,
+    "file": "mho-official-launch-trailer-ign.mp4",
+    "start": 91.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 17.74,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 6,
+    "file": "mho-official-launch-trailer-ign.mp4",
+    "start": 7.1,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 17.74,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 0.56,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 1.78,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": true,
+   "tool": "cocktail-fork",
+   "clean": true,
+   "separate_secs": 2.8,
+   "audio_secs": 41.8,
+   "music_pct": 60.0,
+   "leak_pct": 0.1,
+   "thresholds": {
+    "leak_max_pct": 5.0,
+    "music_min_pct": 40.0
+   },
+   "cache": {
+    "hit": 4,
+    "miss": 1
+   },
+   "effects_shots": 7,
+   "mix_secs": 0.9,
+   "secs": 4.5
+  },
+  "cover_source": "best frame (fails the rules)",
+  "cover_rung": "today's cover (fallback)",
+  "cover_rule4": "not met: art: none passed | frames: face under our text; figure cut by the edge; no character (an object, a hand or scenery)",
+  "cover_fallback": "today",
+  "cover_reason": "frames: face under our text; figure cut by the edge; no character (an object, a hand or scenery) | key art: none found | logo: none found",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -12.11,
+   "input_tp": -0.64,
+   "gain_db": -1.89,
+   "target": -14.0,
+   "card_untouched_from": 18.867,
+   "result": "fixed",
+   "what": "body -12.1 LUFS, -0.6 dBTP: one gain of -1.89 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 8.3,
+   "still_share": 0.106,
+   "longest_still": 0.7,
+   "cuts_per_10s": 7.45,
+   "held_under_text": 0.037,
+   "secs": 18.8,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 121.0,
+   "shots": 182.7,
+   "checks": 77.9,
+   "render": 219.5,
+   "after": 46.0
+  },
+  "softgate": {
+   "warnings": 9,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 2,
+     "step": "a",
+     "why": "mho-official-launch-trailer-ign.mp4 at 73.93 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "picture",
+     "slot": 0,
+     "step": "frames",
+     "why": "kept: a publisher slate or title card; source text: development Does not represent; source text: represent final Does represent"
+    },
+    {
+     "kind": "picture",
+     "slot": 1,
+     "step": "frames",
+     "why": "kept: source text: final final quall"
+    },
+    {
+     "kind": "picture",
+     "slot": 2,
+     "step": "frames",
+     "why": "kept: a publisher slate or title card; soft or blurred (2.4); source text: Does not represent final; source text: development Does not represent; source text: final quat final quat"
+    },
+    {
+     "kind": "picture",
+     "slot": 3,
+     "step": "frames",
+     "why": "kept: a publisher slate or title card; source text: ANEW development Does not; source text: development Does not final"
+    },
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "frames",
+     "why": "kept: a publisher slate or title card; source text: development Does not represent; source text: resent final resent final"
+    },
+    {
+     "kind": "picture",
+     "slot": 5,
+     "step": "frames",
+     "why": "kept: a publisher slate or title card; soft or blurred (3.3); source text: development Does not represent"
+    },
+    {
+     "kind": "picture",
+     "slot": 6,
+     "step": "frames",
+     "why": "kept: a publisher slate or title card; source text: development Does not represent"
+    },
+    {
+     "kind": "text",
+     "slot": "reel",
+     "step": "a",
+     "why": "soft shade under line group(s) [0]: bright footage behind them"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 647,
+  "queue_wait_secs": 2,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1387,
+  "peak_mem_mb": 2431,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 105008,
+  "peak_disk_mb": 106664,
+  "min_disk_free_mb": 139442,
+  "setup_min": 0.18,
+  "story": "monster-hunter-outlanders-first-month-revenue-japan",
+  "job_sha": "a069e49a430050f44ab6191a8fba39f12f7f1bbf",
+  "dispatches": 2,
+  "sound": "trailer",
+  "footage": true
  }
 ]
