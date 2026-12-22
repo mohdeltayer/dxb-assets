@@ -1,0 +1,57 @@
+{
+ "stories": 75,
+ "verdicts": {
+  "REVIEW": 74,
+  "TECHNICAL_PASS": 1
+ },
+ "by_layout": {
+  "scene|REVIEW": 74,
+  "scene|TECHNICAL_PASS": 1
+ },
+ "attempts": {
+  "0": 75
+ },
+ "fit_sizes": {
+  "112": 58,
+  "100": 6,
+  "96": 5,
+  "104": 4,
+  "108": 2
+ },
+ "top_reasons": [
+  [
+   "REVIEW",
+   "preflight",
+   "DETAIL_UNVERIFIED",
+   49
+  ],
+  [
+   "REVIEW",
+   "preflight",
+   "UNEXPECTED_FACE;DETAIL_UNVERIFIED",
+   23
+  ],
+  [
+   "REVIEW",
+   "preflight",
+   "WORD_COUNT;UNEXPECTED_FACE;DETAIL_UNVERI",
+   1
+  ],
+  [
+   "TECHNICAL_PASS",
+   "preflight",
+   "",
+   1
+  ],
+  [
+   "REVIEW",
+   "preflight",
+   "WORD_COUNT;DETAIL_UNVERIFIED",
+   1
+  ]
+ ],
+ "seconds_p50": 1.392,
+ "seconds_p95": 1.576,
+ "peak_mib_max": 273.68,
+ "peak_mib_p95": 273.17
+}

@@ -1,6 +1,6 @@
 # Choosing a cover by eye: design for the live line
 
-Status: design only (22 Dec 2026). Nothing here is built or switched on. Replay 16 is the proof of the method in shadow.
+Status: design only (22 Dec 2026). Nothing here is built or switched on. Replay 16 tested the method in shadow.
 
 ## Why
 
@@ -15,6 +15,17 @@ the face and head fully in frame, clearly lit), so the picture is chosen by look
 - Fails: a gameplay screenshot cut down to a phone shape. A back view, a tiny figure, a face in shadow, a head running
   into an edge, a HUD, or the headline over the only face.
 - So which picture is used matters more than how it is cropped.
+
+## What replay 16 measured (22 Dec 2026)
+
+228 stories, the same as replay 14, judged twice by fresh viewers under the brief used for replays 14 and 15.
+On target: 161 (70.6%) and 158 (69.3%). Replay 14 had 45%, replay 15 had 28%. Both viewings pass the same 148 covers.
+Both fail the same 42: 25 for a head cut by an edge, 9 too small or lost in a busy scene, 4 too dark or unreadable, 2 with no
+character, 2 logos too thin.
+
+The lesson for step 2: the chooser's own reviewers were told a tight face crop is fine, and the rule says it is not. Whoever
+chooses, reviews or scores must work from the same words: the whole head, with hair, hat, ears
+and horns, inside the frame. These covers also had two rounds of review, so a live choice made in one go will score lower.
 
 ## The steps
 
