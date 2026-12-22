@@ -12,13 +12,9 @@
  "chip": "رسمي",
  "kind_news": "trailer",
  "render_lane": "server",
- "template": "showcase",
  "skin": "house",
- "theme": "stylized",
  "headline": "عرض تشويقي جديد\nلـ Metroid Ravenous",
  "source": "المصدر: نينتيندو (Nintendo)",
- "credit": "اللقطات: Nintendo",
- "lines": [],
  "date": "2026-12-22",
  "texts": {
   "instagram": "رسمي: عرض تشويقي جديد للعبة Metroid Ravenous\n\nستصدر Metroid Ravenous على Switch 2 يوم 28 يناير 2027، والطلب المسبق متاح الآن.\n\nالمصدر: نينتيندو (Nintendo)\n\n#ألعاب #أخبار_الألعاب #Metroid #MetroidRavenous #NintendoSwitch2",
@@ -27,7 +23,6 @@
   "reel_x": "في هذا الفيديو: العرض التشويقي الجديد للعبة Metroid Ravenous، التي ستصدر على Switch 2 يوم 28 يناير 2027، والطلب المسبق متاح الآن.",
   "reel_threads": "في هذا الفيديو: العرض التشويقي الجديد للعبة Metroid Ravenous. ستصدر اللعبة على Switch 2 يوم 28 يناير 2027، والطلب المسبق متاح الآن.\n\nالمصدر: نينتيندو (Nintendo)"
  },
- "out": "cards/2026-12/metroid-ravenous-teaser-jan-28-reel-v1.mp4",
  "jingle": "neon_c",
  "footage": [
   {
@@ -37,16 +32,6 @@
    "published": "2026-12-22"
   }
  ],
- "full_trailer": {
-  "file": "metroid-ravenous-teaser.mp4",
-  "start": 0.0,
-  "end": 15.0,
-  "cover_at": 12.0,
-  "cover_secs": 0.8,
-  "crop": "none"
- },
- "note": "Mohammad's T0 (inbox card adv-20261222-t0-metroid-ravenous-teaser): the supplied teaser uncut with its own sound, no story lines under the video.",
- "built_by": "production-2",
  "reel_check": {
   "source read and first report noted": "yes: Nintendo store page and news article read, teaser supplied 22 Dec 05:58 Dubai",
   "not already posted (ledger find)": "yes: no Metroid teaser post in Buffer",
@@ -57,5 +42,78 @@
   "release verbs and house rules": "yes: no em dash, Western digits",
   "names match names-ar": "yes: Latin name as printed",
   "picture matches the lines": "yes: no story lines"
- }
+ },
+ "footage_source": "Nintendo Metroid Ravenous teaser supplied by Mohammad (inbox card adv-20261222-t0-metroid-ravenous-teaser)",
+ "story_class": "trailer",
+ "story_class_why": "T0 from Mohammad: the teaser itself, one uncut stretch, its own sound",
+ "built_by": "production-2",
+ "template": "trailer",
+ "theme": "spectacle",
+ "style": "lines",
+ "cut": false,
+ "shots": [
+  [
+   "metroid-ravenous-teaser.mp4",
+   0.0,
+   15.0,
+   null
+  ]
+ ],
+ "lines": [],
+ "credits": [
+  [
+   0,
+   0,
+   "المصدر: نينتيندو (Nintendo)",
+   {
+    "size": 40,
+    "band": true
+   }
+  ]
+ ],
+ "track": [
+  "metroid-ravenous-teaser.mp4",
+  0.0
+ ],
+ "track_from_first_shot": true,
+ "audio_split": false,
+ "speech_keep": false,
+ "sfx_ok": "one uncut stretch, picture and sound from the same seconds",
+ "layout": "showcase",
+ "showcase_reason": "T0: the teaser itself at its own width, uncut and uncropped (Mohammad, 22 Dec 2026)",
+ "showcase_bg": "blur",
+ "showcase_fit": "full",
+ "showcase_rows": 3,
+ "head_size": 76,
+ "max_zoom": 1.0,
+ "opener": {
+  "cover_footage": true,
+  "cover_at": [
+   [
+    "metroid-ravenous-teaser.mp4",
+    12.0
+   ]
+  ]
+ },
+ "cover_at": [
+  [
+   "metroid-ravenous-teaser.mp4",
+   12.0
+  ]
+ ],
+ "opener_hook": "تشويقة جديدة\nلـ Metroid Ravenous",
+ "hook_short": "تشويقة جديدة\nلـ Metroid Ravenous",
+ "game_aliases": [
+  "Metroid Ravenous",
+  "Metroid"
+ ],
+ "person_photo": "none",
+ "subject_person": null,
+ "lowres_ok": "the supplied 1920x1080 teaser, looked at",
+ "out": "cards/2026-12/metroid-ravenous-teaser-jan-28-reel-v2.mp4",
+ "rerender": {
+  "reason": "layout_cover_and_backdrop",
+  "note": "the full-trailer layout drew a band cover and plain ground; rebuilt as one uncut shot with a full-screen cover and the blurred backdrop"
+ },
+ "note": "Mohammad's T0 (inbox card adv-20261222-t0-metroid-ravenous-teaser): the supplied teaser uncut with its own sound, no story lines under the video."
 }

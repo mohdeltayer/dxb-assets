@@ -1,0 +1,72 @@
+{
+ "story": "2026-12-22-metroid-ravenous-teaser-preorders-jan-28",
+ "state": "sent_back",
+ "rounds": [
+  {
+   "at": "2026-12-22T02:26:33Z",
+   "by": "a94c7da0b26b83ff4",
+   "file": "cards/2026-12/metroid-ravenous-teaser-jan-28-reel-v1.mp4",
+   "sha": "8fb0d11d644b30ee786c066896d83f7713b7b48c50660627c791dbee8d53b793",
+   "cap_hash": "61e12f23df0176cdcc91e894b00ec8da40281a2cba4fb26dc7d323c4346a9e2a",
+   "believes": [
+    "Nintendo has officially released a new teaser for Metroid Ravenous",
+    "Metroid Ravenous comes to Nintendo Switch 2 on 28 January 2027",
+    "Pre-orders are open now"
+   ],
+   "faults": [
+    {
+     "kind": "cover_not_full",
+     "where": "cover",
+     "text": "empty ground 55% at 0.1 s (more than 40%)",
+     "why": "the cover must be one picture full screen (cover_one_pattern): the cover station rebuilds it; the viewer cannot clear this (not cleared by the viewer)",
+     "owner": "cover"
+    },
+    {
+     "kind": "cover_not_full",
+     "where": "cover",
+     "text": "headline crosses the picture edge at 0.1 s",
+     "why": "the cover must be one picture full screen (cover_one_pattern): the cover station rebuilds it; the viewer cannot clear this (not cleared by the viewer)",
+     "owner": "cover"
+    },
+    {
+     "kind": "cover_not_full",
+     "where": "cover",
+     "text": "empty ground 55% at 0.9 s (more than 40%)",
+     "why": "the cover must be one picture full screen (cover_one_pattern): the cover station rebuilds it; the viewer cannot clear this (not cleared by the viewer)",
+     "owner": "cover"
+    },
+    {
+     "kind": "cover_not_full",
+     "where": "cover",
+     "text": "headline crosses the picture edge at 0.9 s",
+     "why": "the cover must be one picture full screen (cover_one_pattern): the cover station rebuilds it; the viewer cannot clear this (not cleared by the viewer)",
+     "owner": "cover"
+    },
+    {
+     "kind": "cover_not_full",
+     "where": "body",
+     "text": "plain ground above and below the trailer at 4.7 s (55%), 7.8 s (55%), 10.9 s (55%)",
+     "why": "the body must show the blurred clip behind the trailer, never the plain ground (body_backdrop blur, Mohammad 15 Dec 2026); the viewer cannot clear this (not cleared by the viewer)",
+     "owner": "cover"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "cover",
+     "severity": "minor",
+     "where": "cover",
+     "text": "Teaser in a middle band with plain patterned ground above and below",
+     "why": "Confirms the code flag on empty ground: the cover is not one full-screen picture. It does not change what a viewer believes. The cover station has to rebuild it."
+    },
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 0.4s to 15.5s",
+     "text": "Plain ground, not a blurred clip, above and below the trailer in every frame viewed",
+     "why": "Confirms the body backdrop code flag. It is a layout rule, not a factual error."
+    }
+   ],
+   "result": "sent_back"
+  }
+ ]
+}
