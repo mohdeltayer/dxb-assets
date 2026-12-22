@@ -1,6 +1,6 @@
 {
  "story": "2026-12-22-bloodstained-scarlet-engagement-kojima-key-art",
- "state": "sent_back",
+ "state": "approved",
  "rounds": [
   {
    "at": "2026-12-22T23:00:50Z",
@@ -25,6 +25,52 @@
    ],
    "notes": [],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-22T23:39:37Z",
+   "by": "sonnet-fv-bl1",
+   "file": "cards/2026-12/bloodstained-kojima-key-art-reel-v2.mp4",
+   "sha": "6c12b3584b96a9cffcde7901f1556870b60f72b3e575e6d7ec2aac877d44e857",
+   "cap_hash": "2ccee9841de397fb37be42f827b48f5edf6656b0d9eaf521473ac80dff4b8503",
+   "believes": [
+    "Ayami Kojima, known for Castlevania art, drew the two protagonists of Bloodstained: The Scarlet Engagement",
+    "Kojima is working with Koji Igarashi again",
+    "The game is due in 2027 on PS5, Xbox Series X|S and PC",
+    "Game Informer is the source and the footage is from 505 Games"
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 3.0s-20.5s",
+     "text": "Game footage only; Kojima's key art is never shown",
+     "why": "The story is about the illustration, but the footage is credited to 505 Games and is clearly 3D game footage, so it is not mistaken for the art."
+    },
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 10.5s",
+     "text": "Faint in-progress gameplay notice baked into the footage, on a painted-style dragon scene",
+     "why": "Small, partly legible trailer watermark; it does not change the story."
+    },
+    {
+     "kind": "graphic",
+     "severity": "minor",
+     "where": "frame 5.5s and 8.0s",
+     "text": "A small dark-red object or detail at the character's raised hand (5.5s); a pinkish-red monster being hit with a damage number (8.0s)",
+     "why": "Inspected at frame resolution: no identifiable blood splash, wound or gore. These read as a held item or glove detail and a fantasy enemy with combat effects."
+    }
+   ],
+   "result": "approved"
   }
- ]
+ ],
+ "approval": {
+  "id": "fv-6c12b3584b-2ccee9",
+  "sha": "6c12b3584b96a9cffcde7901f1556870b60f72b3e575e6d7ec2aac877d44e857",
+  "cap_hash": "2ccee9841de397fb37be42f827b48f5edf6656b0d9eaf521473ac80dff4b8503",
+  "file": "cards/2026-12/bloodstained-kojima-key-art-reel-v2.mp4",
+  "at": "2026-12-22T23:39:37Z",
+  "by": "sonnet-fv-bl1"
+ }
 }
