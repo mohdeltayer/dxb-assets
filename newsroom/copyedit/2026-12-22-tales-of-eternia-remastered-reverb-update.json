@@ -1,0 +1,61 @@
+{
+ "story": "2026-12-22-tales-of-eternia-remastered-reverb-update",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-22T22:12:50Z",
+   "by": "helper-tales-of-eternia-re",
+   "hash_read": "f666ed2033afd0a5522ccf1e286bde25733446d21ff6be1ce618b1c6dc36cf94",
+   "claims": 4,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "attribution",
+     "field": "post_x",
+     "text": "بحسب أخبار Steam",
+     "why": "The source title shows the item is from RPG Site; Steam News is only the platform hosting it. RPG Site is not credited.",
+     "fix": ""
+    },
+    {
+     "kind": "attribution",
+     "field": "post_threads",
+     "text": "بحسب أخبار Steam.\n\nالمصدر: أخبار Steam",
+     "why": "Both the in-text credit and the source line name Steam News and omit RPG Site, the publisher of the item.",
+     "fix": ""
+    },
+    {
+     "kind": "attribution",
+     "field": "post_quick_x",
+     "text": "بحسب أخبار Steam",
+     "why": "Same: RPG Site is the publisher, Steam News only hosts it.",
+     "fix": ""
+    },
+    {
+     "kind": "attribution",
+     "field": "post_quick_threads",
+     "text": "بحسب أخبار Steam.\n\nالمصدر: أخبار Steam",
+     "why": "Same: in-text credit and source line omit RPG Site.",
+     "fix": ""
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-22T22:13:24Z",
+   "by": "helper2-tales-of-ete",
+   "hash_read": "f666ed2033afd0a5522ccf1e286bde25733446d21ff6be1ce618b1c6dc36cf94",
+   "claims": 4,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-f666ed2033af",
+  "hash": "f666ed2033afd0a5522ccf1e286bde25733446d21ff6be1ce618b1c6dc36cf94",
+  "at": "2026-12-22T22:13:24Z",
+  "by": "helper2-tales-of-ete",
+  "round": 2
+ }
+}
