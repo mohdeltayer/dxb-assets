@@ -41,6 +41,37 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-22T20:24:29Z",
+   "by": "fv-helper-a9552c92",
+   "file": "cards/2026-12/fortnite-smiling-friends-trailer-reel-v3.mp4",
+   "sha": "a005a51a28fec0a1a0cd5b924cf124af9c51fa095d709975aecd29d8b81ff094",
+   "cap_hash": "fc5c69b92143e4b26e3bfa4e821af0fc4bdd13e6bbf86d56399adc1ac9234066",
+   "believes": [
+    "Fortnite has officially announced that Smiling Friends characters are coming to the game",
+    "The teaser shows the characters on a phone call with their boss, who assigns them to make the Fortnite world smile"
+   ],
+   "faults": [
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "frame 5.5s-33s",
+     "text": "Small English subtitles from the source video, thin white over the phone and yellow hand",
+     "why": "Low contrast in places and hard to read on a phone. The Arabic headline, chip and source line are clear.",
+     "owner": "text_fit"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 3s-33s",
+     "text": "All sampled body frames show the same phone-call shot",
+     "why": "Visually static. It is the official teaser and the right property, but no Fortnite gameplay or character skins appear in the sampled frames."
+    }
+   ],
+   "result": "sent_back"
   }
  ]
 }
