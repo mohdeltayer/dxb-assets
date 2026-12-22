@@ -13,7 +13,7 @@
  "showcase_bg": "blur",
  "showcase_fit": "full",
  "showcase_rows": 3,
- "head_size": 60,
+ "head_size": 76,
  "person_photo": "none",
  "subject_person": null,
  "built_by": "production-2",
@@ -32,7 +32,7 @@
  "chip": "رسمي",
  "kind_news": "trailer",
  "story_class_why": "trailer hand-over: the official trailer itself, one uncut stretch, its own sound",
- "headline": "الإعلان عن اللعبة التعاونية My Million Dollars Beer Plan",
+ "headline": "الإعلان عن اللعبة\nالتعاونية Beer Plan",
  "source": "المصدر: North Ruins",
  "date": "2026-12-22",
  "texts": {
@@ -126,7 +126,7 @@
   "credit on every clip": "yes",
   "picture matches the lines": "yes: no story lines"
  },
- "out": "cards/2026-12/my-million-dollars-beer-plan-announcement-trailer-reel-v2.mp4",
+ "out": "cards/2026-12/my-million-dollars-beer-plan-announcement-trailer-reel-v3.mp4",
  "footage_source": "Steam page trailer \"Announce Trailer\" (app 5767510)",
  "hook": "لعبة المليون\nBeer Plan",
  "frame_ok": [
@@ -138,6 +138,10 @@
  ],
  "risk": "routine",
  "risk_note": "the classifier matched the $1,000,000 prize inside the game's premise (game fiction, not a sales or money figure of the news); the Arabic states no amount (p2-reel, 22 Dec)",
+ "rerender": {
+  "reason": "fault",
+  "note": "v1 and v2 showed only «الإعلان»: a long Latin name cannot open a second line, so the renderer cut words; headline uses the short name"
+ },
  "text_fit": {
   "fitted": true,
   "result": "fallback"
@@ -145,26 +149,16 @@
  "stations": {
   "text_fit": {
    "result": "fallback",
-   "at": "2026-12-22T20:45:12Z",
+   "at": "2026-12-22T21:03:59Z",
    "what": "fallback: the fit left a line empty; the lines kept as written"
   }
  },
  "stations_log": [
   {
    "result": "fallback",
-   "at": "2026-12-22T20:25:05Z",
-   "what": "fallback: the fit left a line empty; the lines kept as written",
-   "station": "text_fit"
-  },
-  {
-   "result": "fallback",
-   "at": "2026-12-22T20:45:12Z",
+   "at": "2026-12-22T21:03:59Z",
    "what": "fallback: the fit left a line empty; the lines kept as written",
    "station": "text_fit"
   }
- ],
- "rerender": {
-  "reason": "fault",
-  "note": "v1 showed only the first word of the headline on screen; headline broken into two lines and set smaller"
- }
+ ]
 }
