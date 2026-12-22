@@ -106,7 +106,7 @@
    }
   ]
  },
- "job": null,
+ "job": "jobs/live/so-much-tea-announcement-steam.json",
  "done": {
   "date": {
    "result": "pass",
@@ -119,18 +119,42 @@
    "note": "publer gate (build, server: repository logs and snapshot, 17 posts): 2026-12-22-so-much-tea-announcement-steam: no scheduled or recent post of this story, game and topic",
    "at": "2026-12-22T00:15:34Z",
    "secs": 0.22
-  }
- },
- "inflight": {
+  },
   "template": {
-   "token": "2026-12-22T00:15:37Z",
-   "since": "2026-12-22T00:15:37Z"
+   "result": "pass",
+   "note": "story file and job built (slip.yml, 39 s)",
+   "at": "2026-12-22T00:16:57Z",
+   "secs": 80.78
+  },
+  "text_fit": {
+   "result": "pass",
+   "note": "",
+   "at": "2026-12-22T00:16:57Z",
+   "secs": 0.05
+  },
+  "assets": {
+   "result": "pass",
+   "note": "",
+   "at": "2026-12-22T00:16:57Z",
+   "secs": 0.12
+  },
+  "sound": {
+   "result": "pass",
+   "note": "",
+   "at": "2026-12-22T00:16:57Z",
+   "secs": 0.03
   }
  },
+ "inflight": {},
  "work": {},
  "stopped": null,
  "finished_at": null,
  "big": false,
  "first_report_at": "2026-12-21T22:16:00Z",
- "deadline": "2026-12-22T22:16:00Z"
+ "deadline": "2026-12-22T22:16:00Z",
+ "waiting": {
+  "station": "build",
+  "why": "the approval is void: a word changed after it was given (read again)",
+  "since": "2026-12-22T00:16:58Z"
+ }
 }
