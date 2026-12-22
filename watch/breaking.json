@@ -1,10 +1,11 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-22T17:00:15Z",
- "seq": 2108,
+ "generated_at": "2026-12-22T17:52:07Z",
+ "seq": 2109,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [
+ "items": [],
+ "recent": [
   {
    "id": 53773,
    "source": "Xbox Wire",
@@ -41,9 +42,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 2108
-  }
- ],
- "recent": [
+  },
   {
    "id": 53700,
    "source": "PlayStation Blog",
@@ -238,102 +237,11 @@
    "media": [],
    "breaking_source": true,
    "breaking_seq": 2075
-  },
-  {
-   "id": 52522,
-   "source": "PlayStation (YouTube)",
-   "source_kind": "youtube",
-   "title": "Avatar Legends: The Fighting Game - Patch 5.0 Features | PS5 Games",
-   "url": "https://www.youtube.com/watch?v=fO9nLtc4ej8",
-   "published": "2026-12-21T17:00Z",
-   "first_seen": "2026-12-21T17:20:04Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i3.ytimg.com/vi/fO9nLtc4ej8/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=fO9nLtc4ej8"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 2073
-  },
-  {
-   "id": 52521,
-   "source": "Nintendo of America (YouTube)",
-   "source_kind": "youtube",
-   "title": "Fortnite Reload – Doomsday Trailer – Nintendo Switch 2",
-   "url": "https://www.youtube.com/watch?v=yQp2XzK9eyk",
-   "published": "2026-12-21T17:00Z",
-   "first_seen": "2026-12-21T17:15:14Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i2.ytimg.com/vi/yQp2XzK9eyk/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=yQp2XzK9eyk"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 2072
-  },
-  {
-   "id": 52520,
-   "source": "Nintendo US",
-   "source_kind": "page",
-   "title": "12/21/26 Play the Hits: Save on a variety of must-play digital games! Play the Hits: Score deals on select digital games! Get to know the hits with must-play Ni",
-   "url": "https://www.nintendo.com/us/whatsnew/play-the-hits-save-on-a-variety-of-must-play-digital-games/",
-   "published": null,
-   "first_seen": "2026-12-21T17:15:14Z",
-   "media": [],
-   "breaking_source": true,
-   "breaking_seq": 2072
-  },
-  {
-   "id": 52503,
-   "source": "PlayStation Blog",
-   "source_kind": "official",
-   "title": "Tagah Joins Avatar Legends: The Fighting Game on PS5",
-   "url": "https://blog.playstation.com/2026/12/21/tagah-joins-avatar-legends-the-fighting-game-on-ps5/",
-   "published": "2026-12-21T17:00Z",
-   "first_seen": "2026-12-21T17:10:14Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://blog.playstation.com/content/themes/playstation-2018/images/placeholder.svg"
-    },
-    {
-     "type": "image",
-     "url": "https://live.staticflickr.com/65535/55710414725_5be7c81a97_4k.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://live.staticflickr.com/65535/55710414755_d65727c87f_4k.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://live.staticflickr.com/65535/55710414720_de03bb1bdc_4k.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://live.staticflickr.com/65535/55710414805_3c325bf836_4k.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://live.staticflickr.com/65535/55710414700_638bf6495f_4k.jpg"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 2071
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-22T17:00:14Z",
+  "last_poll_at": "2026-12-22T17:50:15Z",
   "sources_enabled": 112,
   "sources_ok": 111,
   "sources_failing": 0,
