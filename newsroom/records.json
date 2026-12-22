@@ -2679,13 +2679,22 @@
   "forms": {
    "reel": {
     "slot": "2026-12-22T09:00:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-22T09:00:00Z",
-  "since": "2026-12-22T08:17:45Z",
+  "note": "reel live 2026-12-22T09:01:29Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-22T09:08:50Z"
+   }
+  ],
+  "published_at": "2026-12-22T09:08:50Z",
+  "reel_at": "2026-12-22T09:08:50Z",
+  "since": "2026-12-22T09:01:29Z",
   "slot": "2026-12-22T09:00:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-22-batman-arkham-bruce-wayne-ue5-rumour-wccftech": {
   "commission": "quick",
