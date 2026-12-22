@@ -1,0 +1,282 @@
+{
+ "name": "fortnite-smiling-friends-trailer",
+ "out": "cards/2026-12/fortnite-smiling-friends-trailer-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "no ledger search recorded: python3 newsroom/ledger.py find <words> --record 2026-12-22-fortnite-smiling-friends-trailer"
+  },
+  {
+   "stage": "build gate",
+   "detail": "story file: \"first_report\" missing"
+  },
+  {
+   "stage": "build gate",
+   "detail": "story file: \"footage\" missing"
+  },
+  {
+   "stage": "build gate",
+   "detail": "story file: \"subject_person\" missing: null, or {\"name\", \"role\", \"photo_source\"} when a person is the subject (adv-20261111-person-stories-gate)"
+  },
+  {
+   "stage": "build gate",
+   "detail": "spoken: write \"spoken\": the story as one paragraph of 2 to 3 Arabic sentences told to a friend, then cut the lines from it in order (Mohammad, 15 Nov 2026)"
+  },
+  {
+   "stage": "build gate",
+   "detail": "reel_check has 6 answers; at least 8 lines of reel-check.md"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 0: fortnite-smiling-friends-teaser.mp4 at 0.0 s: no clear subject (74% empty); source text: Boss dont know get; source text: Ine FRIENDS and Cartoon; no clean moment among 0 candidates, kept"
+  },
+  {
+   "stage": "lifeless",
+   "detail": "lifeless score 61.9 (still_share 0.659, longest still 5.3 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 0,
+   "step": "frames",
+   "why": "kept: no clear subject (74% empty); source text: Boss dont know get; source text: Ine FRIENDS and Cartoon"
+  },
+  {
+   "kind": "text",
+   "slot": "reel",
+   "step": "a",
+   "why": "soft shade under line group(s) [0]: bright footage behind them"
+  }
+ ],
+ "job_to_pass_min": 5.2,
+ "at": "2026-12-22T19:25:58Z",
+ "findings": [],
+ "notes": [
+  "length 47.6 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "pace: nothing changes for 47.6 s at 0.0 (change every 4 s)",
+  "source quality: fortnite-smiling-friends-teaser.mp4: low bitrate 0.7 Mbps (floor 3.0 Mbps for 1280x720 at 30 fps) (lowbit)",
+  "render_job: audio split: not applied, audio as rendered; reason job sets audio_split false",
+  "render_job: lifeless: {\"score\": 61.9, \"still_share\": 0.659, \"longest_still\": 5.3, \"cuts_per_10s\": 0.8, \"held_under_text\": 0.0, \"secs\": 50.1, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}"
+ ],
+ "autofixed": [
+  {
+   "where": "text fit",
+   "rule": "text_fit",
+   "what": "fallback: fallback: the fit left a line empty; the lines kept as written"
+  },
+  {
+   "where": "headline",
+   "rule": "text",
+   "what": "«لعبة» put before a Latin-only line",
+   "before": "Smiling Friends\nتصل إلى Fortnite",
+   "after": "لعبة Smiling Friends\nتصل إلى Fortnite"
+  }
+ ],
+ "job_sha": "b07165d34f8d62cc1c2b067ca8f77648aba7dc11",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 720,
+  "max_zoom": 0.84,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": 2.67,
+  "lowbit_shots": 1
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/fortnite-smiling-friends-trailer-look-1.jpg",
+  "cards/2026-12/fortnite-smiling-friends-trailer-look-2.jpg",
+  "cards/2026-12/fortnite-smiling-friends-trailer-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "trailer",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "pass",
+   "what": ""
+  }
+ },
+ "job_path": "jobs/done/fortnite-smiling-friends-trailer.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.13,
+  "fetch": 0.05,
+  "shots": 0.05,
+  "checks": 0.35,
+  "render": 3.0,
+  "after": 0.37,
+  "job": 3.83
+ },
+ "job_after_autofix": {
+  "render_lane": "server",
+  "skin": "house",
+  "jingle": "launch",
+  "template": "trailer",
+  "theme": "spectacle",
+  "style": "lines",
+  "cut": false,
+  "audio_split": false,
+  "speech_keep": false,
+  "sfx_ok": "one uncut stretch, picture and sound from the same seconds",
+  "layout": "showcase",
+  "showcase_bg": "blur",
+  "showcase_fit": "full",
+  "showcase_rows": 3,
+  "head_size": 76,
+  "person_photo": "none",
+  "subject_person": null,
+  "built_by": "production-2",
+  "track_from_first_shot": true,
+  "story_class": "trailer",
+  "name": "fortnite-smiling-friends-trailer",
+  "story": "2026-12-22-fortnite-smiling-friends-trailer",
+  "game": "Fortnite",
+  "game_key": "fortnite",
+  "game_short": "Fortnite",
+  "genre": [
+   "shooter"
+  ],
+  "label": "رسمي",
+  "chip": "رسمي",
+  "kind_news": "trailer",
+  "story_class_why": "trailer hand-over: the official trailer itself, one uncut stretch, its own sound",
+  "headline": "لعبة Smiling Friends\nتصل إلى Fortnite",
+  "source": "المصدر: Fortnite",
+  "date": "2026-12-22",
+  "texts": {
+   "instagram": "رسمي: وصول Smiling Friends إلى Fortnite\n\nنشرت Fortnite عرضًا تشويقيًا لتعاونها مع المسلسل الكرتوني Smiling Friends، يتلقى فيه Charlie وPim وAllan وGlep مكالمة من مديرهم يكلفهم فيها برسم الابتسامة على عالم Fortnite.\n\nويظهر في نهاية العرض تاريخ 22 ديسمبر.\n\nالمصدر: حساب Fortnite الرسمي على X\n\n#ألعاب #أخبار_الألعاب #Fortnite #SmilingFriends",
+   "reel_x": "رسمي: شخصيات Smiling Friends تصل إلى Fortnite، وعرضها التشويقي يكلفها برسم الابتسامة على عالم اللعبة. المصدر: حساب Fortnite الرسمي.",
+   "reel_threads": "رسمي: شخصيات Smiling Friends تصل إلى Fortnite، وعرضها التشويقي يكلفها برسم الابتسامة على عالم اللعبة.\n\nالمصدر: حساب Fortnite الرسمي على X\nhttps://x.com/Fortnite/status/2134816190908489969"
+  },
+  "footage": [
+   {
+    "file": "fortnite-smiling-friends-teaser.mp4",
+    "repo": "live/2026-12-22/fortnite-smiling-friends-teaser.mp4",
+    "own_trailer": true,
+    "published": "2026-12-21",
+    "stream": true
+   }
+  ],
+  "shots": [
+   [
+    "fortnite-smiling-friends-teaser.mp4",
+    0.0,
+    47.6,
+    [
+     [
+      0,
+      0.45
+     ]
+    ]
+   ]
+  ],
+  "lines": [
+   [
+    0,
+    0,
+    [
+     [
+      " ",
+      {}
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    0,
+    "المصدر: Fortnite",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ],
+  "track": [
+   "fortnite-smiling-friends-teaser.mp4",
+   0.0
+  ],
+  "opener": {
+   "cover_footage": true,
+   "cover_at": [
+    [
+     "fortnite-smiling-friends-teaser.mp4",
+     0.6
+    ]
+   ]
+  },
+  "cover_at": [
+   [
+    "fortnite-smiling-friends-teaser.mp4",
+    0.6
+   ]
+  ],
+  "opener_hook": "وصول Smiling Friends\nإلى Fortnite",
+  "hook_short": "وصول Smiling Friends\nإلى Fortnite",
+  "showcase_reason": "the trailer itself at its own width, uncut (step 5B)",
+  "cut_ok": [
+   [
+    "fortnite-smiling-friends-teaser.mp4",
+    0.0,
+    "the whole 48 s teaser as one uncut stretch, picture and sound from the same seconds"
+   ]
+  ],
+  "drift_ok": [
+   [
+    "fortnite-smiling-friends-teaser.mp4",
+    0.0,
+    "the whole 48 s teaser as one uncut stretch, picture and sound from the same seconds"
+   ]
+  ],
+  "letterbox_ok": [
+   [
+    "fortnite-smiling-friends-teaser.mp4",
+    0.0,
+    "the whole 48 s teaser as one uncut stretch, picture and sound from the same seconds"
+   ]
+  ],
+  "frame_ok": [
+   [
+    "fortnite-smiling-friends-teaser.mp4",
+    0.0,
+    "the whole 48 s teaser as one uncut stretch, picture and sound from the same seconds"
+   ]
+  ],
+  "reel_check": {
+   "source read and first report noted": "yes: Fortnite's X post and video",
+   "not already posted (ledger find)": "yes: trailer hand-over",
+   "footage first, official": "yes: Fortnite's own teaser",
+   "sound": "yes: the teaser's own sound",
+   "credit on every clip": "yes",
+   "picture matches the lines": "yes: no story lines"
+  },
+  "out": "cards/2026-12/fortnite-smiling-friends-trailer-reel-v1.mp4",
+  "pace_ok": true,
+  "pace_reason": "the whole 48 s teaser as one uncut stretch, picture and sound from the same seconds",
+  "hook": "وصول Smiling Friends\nإلى Fortnite",
+  "footage_source": "Fortnite's official teaser on its X account (21 Dec)",
+  "text_fit": {
+   "fitted": true,
+   "result": "fallback"
+  },
+  "stations": {
+   "text_fit": {
+    "result": "fallback",
+    "at": "2026-12-22T19:21:58Z",
+    "what": "fallback: the fit left a line empty; the lines kept as written"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "fallback",
+    "at": "2026-12-22T19:21:58Z",
+    "what": "fallback: the fit left a line empty; the lines kept as written",
+    "station": "text_fit"
+   }
+  ]
+ }
+}
