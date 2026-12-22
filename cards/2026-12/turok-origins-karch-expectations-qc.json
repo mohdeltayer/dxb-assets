@@ -1,0 +1,423 @@
+{
+ "name": "turok-origins-karch-expectations",
+ "out": "cards/2026-12/turok-origins-karch-expectations-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "no ledger search recorded: python3 newsroom/ledger.py find <words> --record 2026-12-23-turok-origins-karch-expectations"
+  },
+  {
+   "stage": "build gate",
+   "detail": "story file: \"first_report\" missing"
+  },
+  {
+   "stage": "build gate",
+   "detail": "story file: \"footage\" missing"
+  },
+  {
+   "stage": "build gate",
+   "detail": "story file: \"source_type\" must be primary or secondary"
+  },
+  {
+   "stage": "build gate",
+   "detail": "report brief: angle \"why_now\" has 0 words (at least 8): say what the sighting usually means, the precedent and what is not confirmed, or it is not a Reel"
+  },
+  {
+   "stage": "build gate",
+   "detail": "report brief: angle \"what_it_means_here\" has 0 words (at least 8): say what the sighting usually means, the precedent and what is not confirmed, or it is not a Reel"
+  },
+  {
+   "stage": "build gate",
+   "detail": "story file: \"subject_person\" missing: null, or {\"name\", \"role\", \"photo_source\"} when a person is the subject (adv-20261111-person-stories-gate)"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 4: turok-story.mp4 at 77.5 s: soft or blurred (3.2); no clean moment among 4 candidates, kept"
+  },
+  {
+   "stage": "pace",
+   "detail": "pace: nothing changes for 4.4 s at 0.0 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
+  },
+  {
+   "stage": "credit",
+   "detail": "credit row opened on 'Kotaku\\u200f  ·  ': «المصدر:» put in front"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 3,
+   "step": "a",
+   "why": "turok-story.mp4 at 103.44 s: moved off a repeated moment (respread)"
+  },
+  {
+   "kind": "picture",
+   "slot": 1,
+   "step": "frames",
+   "why": "moved to turok-story.mp4 at 58.99 s (no clear subject (72% empty); soft or blurred (1.6); soft or blurred (2.7); soft or blurred (3.5))"
+  },
+  {
+   "kind": "picture",
+   "slot": 3,
+   "step": "frames",
+   "why": "moved to turok-story.mp4 at 113.18 s (soft or blurred (2.9); soft or blurred (3.8))"
+  },
+  {
+   "kind": "picture",
+   "slot": 4,
+   "step": "frames",
+   "why": "kept: soft or blurred (3.2)"
+  },
+  {
+   "kind": "picture",
+   "slot": 5,
+   "step": "frames",
+   "why": "moved to turok-story.mp4 at 92.81 s (soft or blurred (2.8))"
+  },
+  {
+   "kind": "text",
+   "slot": "line 1",
+   "step": "a",
+   "why": "4.1 s of 5.8 s: shot 1 lengthened by 1.79 s"
+  },
+  {
+   "kind": "text",
+   "slot": "line 2",
+   "step": "a",
+   "why": "3.2 s of 3.8 s: shot 3 lengthened by 0.64 s"
+  },
+  {
+   "kind": "text",
+   "slot": "line 3",
+   "step": "a",
+   "why": "4.5 s of 5.2 s: shot 5 lengthened by 0.76 s"
+  },
+  {
+   "kind": "sound",
+   "slot": "reel",
+   "step": "f2",
+   "why": "music 32.5% of the track (< 40%) under 5 shot(s) from other moments; no music-led stretch: no stretch reads more music-led than the refused one (0.853 against 0.919); our bed"
+  }
+ ],
+ "job_to_pass_min": 7.4,
+ "at": "2026-12-22T23:54:49Z",
+ "findings": [],
+ "notes": [
+  "length 21.6 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "pace: nothing changes for 4.4 s at 0.0 (change every 4 s)",
+  "render_job: audio split: not applied, audio as rendered; reason music stem not clean (leftover 5.3% > 5.0%); music_pct 32.5; leak_pct 5.3; cache {'hit': 0, 'miss': 6}; separate_secs 13.2; secs 16.7",
+  "render_job: lifeless: {\"score\": 17.6, \"still_share\": 0.16, \"longest_still\": 2.5, \"cuts_per_10s\": 3.11, \"held_under_text\": 0.0, \"secs\": 22.5, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+ ],
+ "autofixed": [
+  {
+   "where": "spoken",
+   "rule": "text",
+   "what": "names not in names-ar written in Latin: Matt Karch",
+   "before": "لا يتوقع مات كارتش (Matt Karch)، الرئيس التنفيذي لشركة Saber، أن تقلب اللعبة الموازين. لكنه يراها جيدة حقًا، ويصفها بأنها لعبة جميلة. وهي لعبة تصويب تعاونية من منظور الشخص الثالث، وموعدها المقرر 2027.",
+   "after": "لا يتوقع Matt Karch، الرئيس التنفيذي لشركة Saber، أن تقلب اللعبة الموازين. لكنه يراها جيدة حقًا، ويصفها بأنها لعبة جميلة. وهي لعبة تصويب تعاونية من منظور الشخص الثالث، وموعدها المقرر 2027."
+  },
+  {
+   "where": "line",
+   "rule": "text",
+   "what": "names not in names-ar written in Latin: Matt Karch",
+   "before": "لا يتوقع مات كارتش (Matt Karch)،\nالرئيس التنفيذي لشركة Saber،\nأن تقلب اللعبة الموازين.",
+   "after": "لا يتوقع Matt Karch،\nالرئيس التنفيذي لشركة Saber،\nأن تقلب اللعبة الموازين."
+  }
+ ],
+ "job_sha": "2ee7a29e2f0ffd8bd3a69c96e6dff2b8e1304aa4",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 0.56,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": 1.78,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/turok-origins-karch-expectations-look-1.jpg",
+  "cards/2026-12/turok-origins-karch-expectations-look-2.jpg",
+  "cards/2026-12/turok-origins-karch-expectations-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed-auto:neon_c (station F2: music 32.5% of the track (< 40%) under 5 shot(s) from other moments; no music-led stretch: no stretch reads more music-led than the refused one (0.853 against 0.919); our bed)",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "pass",
+   "what": ""
+  }
+ },
+ "job_path": "jobs/done/turok-origins-karch-expectations.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.2,
+  "fetch": 0.22,
+  "shots": 0.21,
+  "checks": 1.39,
+  "render": 3.52,
+  "after": 0.59,
+  "job": 5.93
+ },
+ "job_after_autofix": {
+  "render_lane": "server",
+  "story_class": "trailer",
+  "label": "تقرير",
+  "date": "2026-12-23",
+  "template": "trailer",
+  "skin": "house",
+  "cut": false,
+  "track_from_first_shot": true,
+  "opener": {
+   "auto": true
+  },
+  "layout": "showcase",
+  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+  "showcase_bg": "blur",
+  "showcase_rows": 3,
+  "showcase_fit": "full",
+  "story_blocks": true,
+  "head_size": 76,
+  "style": "lines",
+  "jingle": "neon_c",
+  "max_zoom": 2.0,
+  "name": "turok-origins-karch-expectations",
+  "story": "2026-12-23-turok-origins-karch-expectations",
+  "game": "Turok: Origins",
+  "genre": [
+   "shooter",
+   "action"
+  ],
+  "chip": "تقرير",
+  "out": "cards/2026-12/turok-origins-karch-expectations-reel-v1.mp4",
+  "built_by": "production-2",
+  "footage": [
+   {
+    "file": "turok-story.mp4",
+    "steam": 1967610,
+    "trailer": "Turok: Origins - Story Trailer",
+    "start": 0,
+    "seconds": 124,
+    "stream": true
+   }
+  ],
+  "shots": [
+   [
+    "turok-story.mp4",
+    16.0,
+    3.0,
+    0.25
+   ],
+   [
+    "turok-story.mp4",
+    48.5,
+    1.9,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "turok-story.mp4",
+    70.75,
+    2.8,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "turok-story.mp4",
+    72.0,
+    1.5,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "turok-story.mp4",
+    77.5,
+    2.8,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "turok-story.mp4",
+    81.4,
+    2.4,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ]
+  ],
+  "lines": [
+   [
+    0,
+    1,
+    [
+     [
+      "لا يتوقع Matt Karch،\nالرئيس التنفيذي لشركة Saber،\nأن تقلب اللعبة الموازين.",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    2,
+    3,
+    [
+     [
+      "لكنه يراها جيدة حقًا،\nويصفها بأنها لعبة جميلة.",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    4,
+    5,
+    [
+     [
+      "وهي لعبة تصويب تعاونية\nمن منظور الشخص الثالث،\nوموعدها المقرر 2027.",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    5,
+    "المصدر: Kotaku · اللقطات: Saber Interactive",
+    {
+     "size": 36,
+     "band": true
+    }
+   ]
+  ],
+  "spoken": "لا يتوقع Matt Karch، الرئيس التنفيذي لشركة Saber، أن تقلب اللعبة الموازين. لكنه يراها جيدة حقًا، ويصفها بأنها لعبة جميلة. وهي لعبة تصويب تعاونية من منظور الشخص الثالث، وموعدها المقرر 2027.",
+  "headline": "توقعات Saber من Turok: Origins",
+  "opener_hook": "توقعات Saber من\nTurok: Origins",
+  "hook_short": "توقعات Saber من\nTurok: Origins",
+  "texts": {
+   "instagram": "تقرير: قال رئيس Saber Interactive مات كارتش (Matt Karch) إنه لا يتوقع أن تقلب Turok: Origins الموازين، لكنه يراها جيدة حقًا، بحسب Kotaku نقلًا عن Game File.\n\nوأضاف أنها لعبة جميلة. وهي لعبة تصويب تعاونية من منظور الشخص الثالث، ومن المقرر أن تصدر في 2027.\n\nالمصدر: Kotaku\n\n#ألعاب #أخبار_الألعاب #Turok",
+   "x": "في هذا الفيديو لقطات من Turok: Origins، لعبة التصويب التعاونية من منظور الشخص الثالث التي يقول رئيس Saber إنه يراها جيدة حقًا، بحسب Kotaku. ومن المقرر أن تصدر في 2027.",
+   "threads": "في هذا الفيديو لقطات من Turok: Origins، لعبة التصويب التعاونية من منظور الشخص الثالث التي يقول رئيس Saber إنه يراها جيدة حقًا، بحسب Kotaku. ومن المقرر أن تصدر في 2027.\n\nالمصدر: Kotaku\nhttps://kotaku.com/turok-origins-is-it-going-to-set-the-world-on-fire-i-dont-think-we-have-that-expectation-but-we-think-its-really-good-2001012356",
+   "reel_x": "في هذا الفيديو لقطات من Turok: Origins، لعبة التصويب التعاونية من منظور الشخص الثالث التي يقول رئيس Saber إنه يراها جيدة حقًا، بحسب Kotaku. ومن المقرر أن تصدر في 2027.",
+   "reel_threads": "في هذا الفيديو لقطات من Turok: Origins، لعبة التصويب التعاونية من منظور الشخص الثالث التي يقول رئيس Saber إنه يراها جيدة حقًا، بحسب Kotaku. ومن المقرر أن تصدر في 2027.\n\nالمصدر: Kotaku\nhttps://kotaku.com/turok-origins-is-it-going-to-set-the-world-on-fire-i-dont-think-we-have-that-expectation-but-we-think-its-really-good-2001012356"
+  },
+  "source": "Kotaku، ولقطات من Saber Interactive",
+  "track": [
+   "turok-story.mp4",
+   16.0
+  ],
+  "decision_log": {
+   "footage": "official Steam story trailer",
+   "shots": "picked by eye; the blood splatter at 76 s and the close creature shots avoided",
+   "music": "the trailer's own sound",
+   "source": "p2-reel direct job"
+  },
+  "reel_check": {
+   "source read and first report noted": "yes: Kotaku 22 Dec",
+   "not already posted (ledger find)": "yes: quick post only",
+   "angle before lines": "yes: the CEO's own modest expectation",
+   "one spoken paragraph, lines cut from it in order": "yes",
+   "names match names-ar": "yes",
+   "release verbs and house rules": "yes",
+   "footage first, official": "yes: official Steam trailer",
+   "credit on every clip": "yes",
+   "sound": "yes: trailer sound",
+   "picture matches the lines": "yes: the named game's own trailer"
+  },
+  "game_short": "Turok: Origins",
+  "text_fit": {
+   "fitted": true,
+   "result": "fixed"
+  },
+  "stations": {
+   "text_fit": {
+    "result": "pass",
+    "at": "2026-12-22T23:48:41Z"
+   },
+   "sound": {
+    "result": "pass",
+    "at": "2026-12-22T23:39:42Z"
+   },
+   "assets": {
+    "result": "pass",
+    "at": "2026-12-22T23:39:42Z"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "fixed",
+    "at": "2026-12-22T23:39:37Z",
+    "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it",
+    "station": "text_fit"
+   },
+   {
+    "result": "pass",
+    "at": "2026-12-22T23:39:42Z",
+    "station": "sound"
+   },
+   {
+    "result": "pass",
+    "at": "2026-12-22T23:39:42Z",
+    "station": "assets"
+   },
+   {
+    "result": "pass",
+    "at": "2026-12-22T23:48:41Z",
+    "station": "text_fit"
+   }
+  ],
+  "names_to_review": [
+   "Matt Karch"
+  ],
+  "sound": "neon_c",
+  "sound_station": [
+   {
+    "result": "pass",
+    "what": ""
+   }
+  ],
+  "freshness": {
+   "assets": [
+    {
+     "file": "turok-story.mp4",
+     "kind": "video",
+     "date": "2032-03-14",
+     "how": "steam upload stamp"
+    }
+   ],
+   "latest_release": null,
+   "actions": [],
+   "secs": 0.6
+  },
+  "theme": "spectacle",
+  "game_aliases": [
+   "Turok: Origins",
+   "Turok"
+  ]
+ }
+}
