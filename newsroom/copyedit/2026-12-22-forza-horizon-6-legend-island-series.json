@@ -10,14 +10,51 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-22T20:26:58Z",
+   "by": "ce-helper-ad994954",
+   "hash_read": "d16af7e7d69e96b6f5d01c104522a77ed972f0c577f6f8e00e2047797f6191b9",
+   "claims": 10,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "unsupported",
+     "field": "line2",
+     "text": "سباق شوارع باسم The Marathon،\nهو الأطول في اللعبة",
+     "why": "The source says it is the longest Street Race in the game. «سباق شوارع ... هو الأطول في اللعبة» can be read as the longest race of any kind, which the source does not say. The limit to street races must be explicit, as it already is in post_reel_x."
+    },
+    {
+     "kind": "unsupported",
+     "field": "spoken",
+     "text": "سباق شوارع باسم The Marathon، هو الأطول في اللعبة",
+     "why": "The source says it is the longest Street Race in the game. «سباق شوارع ... هو الأطول في اللعبة» can be read as the longest race of any kind, which the source does not say. The limit to street races must be explicit, as it already is in post_reel_x."
+    },
+    {
+     "kind": "unsupported",
+     "field": "post_instagram",
+     "text": "سباق شوارع باسم The Marathon، هو الأطول في اللعبة",
+     "why": "The source says it is the longest Street Race in the game. «سباق شوارع ... هو الأطول في اللعبة» can be read as the longest race of any kind, which the source does not say. The limit to street races must be explicit, as it already is in post_reel_x."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-22T20:27:20Z",
+   "by": "ce-helper-aa74c79b",
+   "hash_read": "d16af7e7d69e96b6f5d01c104522a77ed972f0c577f6f8e00e2047797f6191b9",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
+ "event": "other",
  "approval": {
-  "id": "ce-4ef88e61273a",
-  "hash": "4ef88e61273a266f6ae7de807dc9fa5c54d7121e8ff18ae70e459ad7564533aa",
-  "at": "2026-12-22T19:14:42Z",
-  "by": "p2q-read-1912",
-  "round": 1
- },
- "event": "other"
+  "id": "ce-d16af7e7d69e",
+  "hash": "d16af7e7d69e96b6f5d01c104522a77ed972f0c577f6f8e00e2047797f6191b9",
+  "at": "2026-12-22T20:27:20Z",
+  "by": "ce-helper-aa74c79b",
+  "round": 3
+ }
 }
