@@ -1,6 +1,6 @@
 {
  "name": "rainbow-six-siege-x-doom-tachanka-trailer-ign",
- "out": "cards/2026-12/rainbow-six-siege-x-doom-tachanka-trailer-ign-reel-v1.mp4",
+ "out": "cards/2026-12/rainbow-six-siege-x-doom-tachanka-trailer-ign-reel-v2.mp4",
  "verdict": "pass",
  "warnings": [
   {
@@ -13,23 +13,11 @@
   },
   {
    "stage": "frames",
-   "detail": "shot 0: doom-doom-launch-trailer.mp4 at 17.08 s: black; no clear subject (91% empty); soft or blurred (2.0); source text: SOFTWARE SOFTWARE [text]; no clean moment among 6 candidates, kept"
+   "detail": "shot 0: doom-doom-launch-trailer.mp4 at 17.08 s: black; no clear subject (91% empty); soft or blurred (2.0); source text: SOFTWARE SOFTWARE [text]; no clean moment among 2 candidates, kept"
   },
   {
    "stage": "frames",
-   "detail": "shot 1: doom-doom-launch-trailer.mp4 at 38.83 s: no clear subject (100% empty); soft or blurred (2.1); no clean moment among 6 candidates, kept"
-  },
-  {
-   "stage": "frames",
-   "detail": "shot 2: rainbow-six-siege-x-doom-tachanka-trailer-ign-ign.mp4 at 17.7 s: soft or blurred (3.2); soft or blurred (3.8); too dark; no clean moment among 6 candidates, kept"
-  },
-  {
-   "stage": "frames",
-   "detail": "shot 3: rainbow-six-siege-x-doom-tachanka-trailer-ign-ign.mp4 at 23.86 s: soft or blurred (2.6); soft or blurred (3.5); soft or blurred (3.6); no clean moment among 6 candidates, kept"
-  },
-  {
-   "stage": "frames",
-   "detail": "shot 4: rainbow-six-siege-x-doom-tachanka-trailer-ign-ign.mp4 at 30.67 s: no clear subject (66% empty); soft or blurred (2.4); soft or blurred (3.7); too dark; no clean moment among 6 candidates, kept"
+   "detail": "shot 1: doom-doom-launch-trailer.mp4 at 38.83 s: no clear subject (100% empty); soft or blurred (2.1); no clean moment among 2 candidates, kept"
   },
   {
    "stage": "credit",
@@ -63,25 +51,37 @@
    "kind": "picture",
    "slot": 2,
    "step": "frames",
-   "why": "kept: soft or blurred (3.2); soft or blurred (3.8); too dark"
+   "why": "moved to rainbow-six-siege-x-doom-tachanka-trailer-ign-ign.mp4 at 20.08 s (soft or blurred (3.2); soft or blurred (3.8); too dark)"
   },
   {
    "kind": "picture",
    "slot": 3,
    "step": "frames",
-   "why": "kept: soft or blurred (2.6); soft or blurred (3.5); soft or blurred (3.6)"
+   "why": "moved to rainbow-six-siege-x-doom-tachanka-trailer-ign-ign.mp4 at 27.99 s (soft or blurred (2.6); soft or blurred (3.5); soft or blurred (3.6))"
   },
   {
    "kind": "picture",
    "slot": 4,
    "step": "frames",
-   "why": "kept: no clear subject (66% empty); soft or blurred (2.4); soft or blurred (3.7); too dark"
+   "why": "moved to rainbow-six-siege-x-doom-tachanka-trailer-ign-ign.mp4 at 41.83 s (no clear subject (66% empty); soft or blurred (2.4); soft or blurred (3.7); too dark)"
+  },
+  {
+   "kind": "picture",
+   "slot": 0,
+   "step": "b",
+   "why": "blocked (gore: flayed skull, exposed guts, demon blown apart (R6 x Doom final viewing)): moved to rainbow-six-siege-x-doom-tachanka-trailer-ign-ign.mp4 at 23.72 s (evenly spaced)"
+  },
+  {
+   "kind": "picture",
+   "slot": 1,
+   "step": "b",
+   "why": "blocked (gore: flayed skull, exposed guts, demon blown apart (R6 x Doom final viewing)): moved to rainbow-six-siege-x-doom-tachanka-trailer-ign-ign.mp4 at 0.3 s (evenly spaced)"
   },
   {
    "kind": "picture",
    "slot": 6,
    "step": "a",
-   "why": "blocked (end slate): moved to rainbow-six-siege-x-doom-tachanka-trailer-ign-ign.mp4 at 42.27 s (evenly spaced)"
+   "why": "blocked (end slate): moved to rainbow-six-siege-x-doom-tachanka-trailer-ign-ign.mp4 at 11.25 s (evenly spaced)"
   },
   {
    "kind": "text",
@@ -90,105 +90,37 @@
    "why": "soft shade under line group(s) [0]: bright footage behind them"
   },
   {
-   "kind": "text",
-   "slot": "line 2",
-   "step": "a",
-   "why": "2.6 s of 3.1 s: shot 5 lengthened by 0.69 s"
+   "kind": "sound",
+   "slot": "reel",
+   "step": "d",
+   "why": "audio split not applied (music stem not clean (leftover 5.3% > 5.0%)) on a trailer track under 7 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or o"
   }
  ],
- "job_to_pass_min": 8.8,
- "at": "2026-12-21T23:36:15Z",
+ "job_to_pass_min": 7.5,
+ "at": "2026-12-22T00:25:08Z",
  "findings": [],
  "notes": [
-  "length 17.6 s before the end card (target 12 to 20 s)",
+  "length 16.9 s before the end card (target 12 to 20 s)",
   "source quality: rainbow-six-siege-x-doom-tachanka-trailer-ign-ign.mp4: low bitrate 2.0 Mbps (floor 3.0 Mbps for 1280x720 at 30 fps) (lowbit)",
-  "render_job: audio split: applied; music_pct 79.1; leak_pct 1.7; cache {'hit': 0, 'miss': 3}; separate_secs 10.2; secs 14.3",
-  "render_job: lifeless: {\"score\": 11.2, \"still_share\": 0.049, \"longest_still\": 0.9, \"cuts_per_10s\": 1.62, \"held_under_text\": 0.0, \"secs\": 18.5, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+  "render_job: audio split: not applied, audio as rendered; reason music stem not clean (leftover 5.3% > 5.0%); music_pct 44.5; leak_pct 5.3; cache {'hit': 0, 'miss': 3}; separate_secs 7.3; secs 10.0",
+  "render_job: audio split fallback: our bed (audio split not applied (music stem not clean (leftover 5.3% > 5.0%)) on a trailer track under 7 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or our bed.); bed:neon_c",
+  "render_job: lifeless: {\"score\": 18.8, \"still_share\": 0.124, \"longest_still\": 1.2, \"cuts_per_10s\": 1.12, \"held_under_text\": 0.0, \"secs\": 17.8, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
  ],
  "autofixed": [
   {
-   "where": "shot 0",
-   "rule": "auto_shots",
-   "what": "rainbow-six-siege-x-doom-tachanka-trailer-ign-ign.mp4 at 5.60 s for 3.8 s, focus 0.447"
-  },
-  {
-   "where": "shot 1",
-   "rule": "auto_shots",
-   "what": "rainbow-six-siege-x-doom-tachanka-trailer-ign-ign.mp4 at 11.60 s for 2.2 s, focus 0.447"
-  },
-  {
-   "where": "shot 2",
-   "rule": "auto_shots",
-   "what": "rainbow-six-siege-x-doom-tachanka-trailer-ign-ign.mp4 at 17.70 s for 2.2 s, focus 0.433"
-  },
-  {
-   "where": "shot 3",
-   "rule": "auto_shots",
-   "what": "rainbow-six-siege-x-doom-tachanka-trailer-ign-ign.mp4 at 23.86 s for 2.2 s, focus 0.4"
-  },
-  {
-   "where": "shot 4",
-   "rule": "auto_shots",
-   "what": "rainbow-six-siege-x-doom-tachanka-trailer-ign-ign.mp4 at 30.67 s for 2.2 s, focus 0.446"
-  },
-  {
-   "where": "shot 5",
-   "rule": "auto_shots",
-   "what": "rainbow-six-siege-x-doom-tachanka-trailer-ign-ign.mp4 at 37.49 s for 2.2 s, focus 0.446"
-  },
-  {
-   "where": "shot 6",
-   "rule": "auto_shots",
-   "what": "rainbow-six-siege-x-doom-tachanka-trailer-ign-ign.mp4 at 44.31 s for 2.5 s, focus 0.446"
-  },
-  {
-   "where": "shot 7",
-   "rule": "auto_shots",
-   "what": "rainbow-six-siege-x-doom-tachanka-trailer-ign-ign.mp4 at 47.01 s for 2.5 s, focus 0.446"
-  },
-  {
-   "where": "shot 5",
-   "rule": "subject_drift",
-   "what": "trimmed to 1.40 s, its longest safe length before the subject leaves the 9:16 window",
-   "before": [
-    "rainbow-six-siege-x-doom-tachanka-trailer-ign-ign.mp4",
-    37.49,
-    2.2,
-    [
-     [
-      0.0,
-      0.446
-     ]
-    ]
-   ],
-   "after": [
-    "rainbow-six-siege-x-doom-tachanka-trailer-ign-ign.mp4",
-    37.49,
-    1.4,
-    [
-     [
-      0.0,
-      0.446
-     ]
-    ]
-   ]
-  },
-  {
-   "where": "shot 6",
-   "rule": "fill",
-   "what": "lengthened 2.46 to 3.26 s to keep the time shot 5 gave up",
-   "before": 2.46,
-   "after": 3.26
+   "where": "text fit",
+   "rule": "text_fit",
+   "what": "fixed: lines 1-3: reading time: two whole clauses share one line"
   }
  ],
- "job_sha": "b67b7dd64153586d9d900d1cbd32c101bb08e6d7",
- "dispatches": 2,
+ "job_sha": "519e4655f0ef6433926561360744072db2d3a6cb",
+ "dispatches": 3,
  "source_summary": {
   "min_height": 720,
   "max_zoom": 0.84,
   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
   "max_fill_zoom": 2.67,
-  "lowbit_shots": 6
+  "lowbit_shots": 8
  },
  "quality": "base",
  "final_enc": "-preset medium -crf 18",
@@ -198,24 +130,8 @@
   "cards/2026-12/rainbow-six-siege-x-doom-tachanka-trailer-ign-look-3.jpg"
  ],
  "person_shown": "n/a",
- "sound": "trailer",
- "shot_read": {
-  "secs": 12.1,
-  "files": {
-   "rainbow-six-siege-x-doom-tachanka-trailer-ign-ign.mp4": {
-    "secs": 12.0,
-    "cached": false,
-    "stages": {
-     "decode": 4.2,
-     "autofocus": 11.9,
-     "ocr": 11.9,
-     "smear": 11.9,
-     "scenes": 11.9
-    },
-    "incomplete": null
-   }
-  }
- },
+ "sound": "bed:neon_c (trailer sound refused: music stem not clean (leftover 5.3% > 5.0%))",
+ "shot_read": null,
  "stations": {
   "assets": {
    "result": "pass",
@@ -225,14 +141,13 @@
  "job_path": "jobs/done/rainbow-six-siege-x-doom-tachanka-trailer-ign.json",
  "stage_minutes": {
   "queue": 0.03,
-  "setup": 0.15,
+  "setup": 0.17,
   "fetch": 0.21,
-  "shots": 0.64,
-  "checks": 2.25,
-  "render": 3.35,
-  "after": 0.67,
-  "upload": 0.08,
-  "job": 7.13
+  "shots": 0.21,
+  "checks": 1.59,
+  "render": 3.22,
+  "after": 0.59,
+  "job": 5.83
  },
  "job_after_autofix": {
   "name": "rainbow-six-siege-x-doom-tachanka-trailer-ign",
@@ -244,7 +159,7 @@
   "skin_why": "genre shooter: its kit is not built yet (skins.KITS scifi, fantasy)",
   "built_by": "server-slip",
   "render_lane": "server",
-  "out": "cards/2026-12/rainbow-six-siege-x-doom-tachanka-trailer-ign-reel-v1.mp4",
+  "out": "cards/2026-12/rainbow-six-siege-x-doom-tachanka-trailer-ign-reel-v2.mp4",
   "split_fallback": "ladder",
   "footage": [
    {
@@ -252,15 +167,6 @@
     "url": "https://assets.ign.com/videos/mediaconvert/2026/12/18/1280/f11fa25f-8fef-4389-85a0-664656c97017-1797631656.mp4",
     "referer": "https://www.ign.com/",
     "shows": "Doom Slayer (Tachanka Elite outfit), per the source: official teaser"
-   },
-   {
-    "file": "doom-doom-launch-trailer.mp4",
-    "steam": 379720,
-    "trailer": "DOOM Launch Trailer",
-    "start": 0,
-    "seconds": 90,
-    "trailer_id": "379720",
-    "game": "Doom"
    }
   ],
   "shots": [
@@ -368,22 +274,10 @@
    ],
    [
     4,
-    5,
-    [
-     [
-      "وتأتي مع الزي أداة\nوسلاح بالطابع نفسه",
-      {
-       "size": 54
-      }
-     ]
-    ]
-   ],
-   [
-    6,
     7,
     [
      [
-      "وظهرت أولى لقطاته في عرض\nتشويقي نشره موقع IGN",
+      "وتأتي مع الزي أداة وسلاح بالطابع نفسه.\nوظهرت أولى لقطاته في عرض\nتشويقي نشره موقع IGN.",
       {
        "size": 54
       }
@@ -395,7 +289,7 @@
    [
     0,
     7,
-    "المصدر: IGN، ولقطات من يوبيسوفت (Ubisoft) و Doom",
+    "المصدر: IGN، ولقطات من يوبيسوفت (Ubisoft)",
     {
      "size": 40,
      "band": true
@@ -457,12 +351,13 @@
   "hook_short": "زي Doom Slayer\nفي R6 Siege",
   "text_fit": {
    "fitted": true,
-   "result": "pass"
+   "result": "fixed"
   },
   "stations": {
    "text_fit": {
-    "result": "pass",
-    "at": "2026-12-21T23:25:24Z"
+    "result": "fixed",
+    "at": "2026-12-22T00:19:06Z",
+    "what": "lines 1-3: reading time: two whole clauses share one line"
    },
    "sound": {
     "result": "pass",
@@ -493,6 +388,12 @@
     "result": "pass",
     "at": "2026-12-21T23:29:01Z",
     "station": "assets"
+   },
+   {
+    "result": "fixed",
+    "at": "2026-12-22T00:19:06Z",
+    "what": "lines 1-3: reading time: two whole clauses share one line",
+    "station": "text_fit"
    }
   ],
   "opener": {
@@ -532,6 +433,18 @@
    "latest_release": "2016-05-12",
    "actions": [],
    "secs": 0.6
-  }
+  },
+  "rerender": {
+   "reason": "graphic",
+   "note": "cover and two body frames came from the added DOOM 2016 launch trailer (gore); only the official IGN teaser now, 2.0 to 49.0 s"
+  },
+  "blocked_add": [
+   [
+    "doom-doom-launch-trailer.mp4",
+    0,
+    90,
+    "gore"
+   ]
+  ]
  }
 }
