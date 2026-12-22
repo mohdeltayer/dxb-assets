@@ -1,6 +1,6 @@
 {
  "name": "codexium-gameplay-trailer",
- "out": "cards/2026-12/codexium-gameplay-trailer-reel-v1.mp4",
+ "out": "cards/2026-12/codexium-gameplay-trailer-reel-v2.mp4",
  "verdict": "pass",
  "warnings": [
   {
@@ -29,7 +29,7 @@
   },
   {
    "stage": "frames",
-   "detail": "shot 0: codexium-gameplay-trailer.mp4 at 0.0 s: mostly empty (99%); soft or blurred (0.7); source text: Lab Enter the Zone; source text: the and start LAB; source text: the drilling LAB DRILL; no clean moment among 4 candidates, kept"
+   "detail": "shot 0: codexium-gameplay-trailer.mp4 at 0.0 s: mostly empty (99%); soft or blurred (0.7); source text: Lab Enter the HUNT; source text: Lab Enter the Zone; source text: the and start LAB; no clean moment among 4 candidates, kept"
   }
  ],
  "ladder": [
@@ -37,17 +37,23 @@
    "kind": "picture",
    "slot": 0,
    "step": "frames",
-   "why": "kept: mostly empty (99%); soft or blurred (0.7); source text: Lab Enter the Zone; source text: the and start LAB; source text: the drilling LAB DRILL"
+   "why": "kept: mostly empty (99%); soft or blurred (0.7); source text: Lab Enter the HUNT; source text: Lab Enter the Zone; source text: the and start LAB"
+  },
+  {
+   "kind": "text",
+   "slot": "reel",
+   "step": "a",
+   "why": "soft shade under line group(s) [0]: bright footage behind them"
   }
  ],
- "job_to_pass_min": 5.8,
- "at": "2026-12-22T17:43:08Z",
+ "job_to_pass_min": 5.1,
+ "at": "2026-12-22T17:59:22Z",
  "findings": [],
  "notes": [
-  "length 28.0 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
-  "pace: nothing changes for 28.0 s at 0.0 (change every 4 s)",
+  "length 14.0 s before the end card (target 12 to 20 s)",
+  "pace: nothing changes for 14.0 s at 0.0 (change every 4 s)",
   "render_job: audio split: not applied, audio as rendered; reason job sets audio_split false",
-  "render_job: lifeless: {\"score\": 6.8, \"still_share\": 0.089, \"longest_still\": 0.6, \"cuts_per_10s\": 5.25, \"held_under_text\": 0.023, \"secs\": 30.5, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+  "render_job: lifeless: {\"score\": 10.5, \"still_share\": 0.164, \"longest_still\": 0.6, \"cuts_per_10s\": 3.64, \"held_under_text\": 0.042, \"secs\": 16.5, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
  ],
  "autofixed": [
   {
@@ -56,8 +62,8 @@
    "what": "fallback: fallback: the fit left a line empty; the lines kept as written"
   }
  ],
- "job_sha": "08b043eeb89ea253dfa5fc2a028a0e8441ff5a51",
- "dispatches": 2,
+ "job_sha": "9e8aa4c9a27d1ee62e346625804ed9bf57a44f6c",
+ "dispatches": 3,
  "source_summary": {
   "min_height": 1080,
   "max_zoom": 0.56,
@@ -85,13 +91,12 @@
  "stage_minutes": {
   "queue": 0.03,
   "setup": 0.12,
-  "fetch": 0.18,
-  "shots": 0.11,
-  "checks": 1.38,
-  "render": 2.72,
-  "after": 0.34,
-  "upload": 0.05,
-  "job": 4.73
+  "fetch": 0.11,
+  "shots": 0.1,
+  "checks": 1.39,
+  "render": 1.94,
+  "after": 0.23,
+  "job": 3.78
  },
  "job_after_autofix": {
   "render_lane": "server",
@@ -147,7 +152,7 @@
    [
     "codexium-gameplay-trailer.mp4",
     0.0,
-    28.0,
+    14.0,
     [
      [
       0,
@@ -205,28 +210,28 @@
    [
     "codexium-gameplay-trailer.mp4",
     0.0,
-    "the first 28 s of the trailer as one uncut stretch (blood effects start after 29 s); its own scene cuts are part of the trailer"
+    "the first 14 s of the trailer as one uncut stretch (combat with blood starts after it); its own scene cuts are part of the trailer"
    ]
   ],
   "drift_ok": [
    [
     "codexium-gameplay-trailer.mp4",
     0.0,
-    "the first 28 s of the trailer as one uncut stretch (blood effects start after 29 s); its own scene cuts are part of the trailer"
+    "the first 14 s of the trailer as one uncut stretch (combat with blood starts after it); its own scene cuts are part of the trailer"
    ]
   ],
   "letterbox_ok": [
    [
     "codexium-gameplay-trailer.mp4",
     0.0,
-    "the first 28 s of the trailer as one uncut stretch (blood effects start after 29 s); its own scene cuts are part of the trailer"
+    "the first 14 s of the trailer as one uncut stretch (combat with blood starts after it); its own scene cuts are part of the trailer"
    ]
   ],
   "frame_ok": [
    [
     "codexium-gameplay-trailer.mp4",
     0.0,
-    "the first 28 s of the trailer as one uncut stretch (blood effects start after 29 s); its own scene cuts are part of the trailer"
+    "the first 14 s of the trailer as one uncut stretch (combat with blood starts after it); its own scene cuts are part of the trailer"
    ]
   ],
   "reel_check": {
@@ -237,12 +242,16 @@
    "credit on every clip": "yes",
    "picture matches the lines": "yes: no story lines"
   },
-  "out": "cards/2026-12/codexium-gameplay-trailer-reel-v1.mp4",
+  "out": "cards/2026-12/codexium-gameplay-trailer-reel-v2.mp4",
   "new_game": false,
   "pace_ok": true,
-  "pace_reason": "the first 28 s of the trailer as one uncut stretch (blood effects start after 29 s); its own scene cuts are part of the trailer",
+  "pace_reason": "the first 14 s of the trailer as one uncut stretch (combat with blood starts after it); its own scene cuts are part of the trailer",
   "footage_source": "Steam page trailer \"CODEXIUM Gameplay Trailer Development Build\" (app 3864870)",
   "hook": "عرض اللعب الأول\nفي CODEXIUM",
+  "rerender": {
+   "reason": "graphic",
+   "note": "v1 showed red blood splatter at 14 to 16 s of the trailer; stretch cut to the first 14 s"
+  },
   "text_fit": {
    "fitted": true,
    "result": "fallback"
@@ -250,14 +259,14 @@
   "stations": {
    "text_fit": {
     "result": "fallback",
-    "at": "2026-12-22T17:38:14Z",
+    "at": "2026-12-22T17:55:27Z",
     "what": "fallback: the fit left a line empty; the lines kept as written"
    }
   },
   "stations_log": [
    {
     "result": "fallback",
-    "at": "2026-12-22T17:38:14Z",
+    "at": "2026-12-22T17:55:27Z",
     "what": "fallback: the fit left a line empty; the lines kept as written",
     "station": "text_fit"
    }
