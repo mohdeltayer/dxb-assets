@@ -35,7 +35,7 @@
  "chip": "رسمي",
  "kind_news": "trailer",
  "story_class_why": "trailer hand-over: the official trailer itself, one uncut stretch, its own sound",
- "headline": "الوصول المبكر للعبة Steel Bounty\nيوم 12 يناير",
+ "headline": "وصول Steel Bounty المبكر\nيوم 12 يناير",
  "source": "المصدر: ستيم (Steam)",
  "date": "2026-12-22",
  "texts": {
@@ -51,12 +51,9 @@
  "footage": [
   {
    "file": "steel-bounty-ea-release-date.mp4",
-   "steam": 1574290,
-   "trailer": "EA release date",
+   "repo": "live/2026-12-22/steel-bounty-ea-release-date.mp4",
    "own_trailer": true,
-   "published": "2026-12-22",
-   "start": 0,
-   "seconds": 57
+   "published": "2026-12-22"
   }
  ],
  "shots": [
@@ -156,8 +153,14 @@
   "names match names-ar": "yes: Latin names as printed",
   "picture matches the lines": "yes: no story lines"
  },
- "out": "cards/2026-12/steel-bounty-early-access-date-trailer-reel-v1.mp4",
+ "out": "cards/2026-12/steel-bounty-early-access-date-trailer-reel-v2.mp4",
  "new_game": false,
+ "pace_ok": true,
+ "pace_reason": "the trailer runs as one uncut stretch with its own sound",
+ "rerender": {
+  "reason": "wrong_footage",
+  "note": "the server fetched the announcement trailer by name; the release date trailer is now a repo file, and the headline is shortened"
+ },
  "text_fit": {
   "fitted": true,
   "result": "fallback"
@@ -165,14 +168,14 @@
  "stations": {
   "text_fit": {
    "result": "fallback",
-   "at": "2026-12-22T12:20:21Z",
+   "at": "2026-12-22T12:55:41Z",
    "what": "fallback: the fit left a line empty; the lines kept as written"
   }
  },
  "stations_log": [
   {
    "result": "fallback",
-   "at": "2026-12-22T12:20:21Z",
+   "at": "2026-12-22T12:55:41Z",
    "what": "fallback: the fit left a line empty; the lines kept as written",
    "station": "text_fit"
   }
