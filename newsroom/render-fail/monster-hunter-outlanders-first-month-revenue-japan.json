@@ -1,18 +1,18 @@
 {
  "job": "monster-hunter-outlanders-first-month-revenue-japan",
- "at": "2026-12-22T05:31:42Z",
- "run": "50980405719",
+ "at": "2026-12-22T05:43:05Z",
+ "run": "50982150523",
  "verdict": "fail",
  "findings": [
   {
    "check": "render",
-   "detail": "Error marking filters as finished"
+   "detail": "raise ValueError(f'headline fits neither {HEAD_LINES} nor {HEAD_LINES + 1} lines at {HEAD_FLOOR} px; '"
   },
   {
    "check": "render",
-   "detail": "KeyError: 'theme'"
+   "detail": "ValueError: headline fits neither 2 nor 3 lines at 60 px; cut it to a few words: إيرادات Monster Hunter Outlanders"
   }
  ],
  "quick_only": false,
- "reason": "Error marking filters as finished; KeyError: 'theme'"
+ "reason": "raise ValueError(f'headline fits neither {HEAD_LINES} nor {HEAD_LINES + 1} lines at {HEAD_FLOOR} px; '; ValueError: headline fits neither 2 nor 3 lines at 60 px; cut it to a few words: إيرادات Monster Hunter Outlanders"
 }
