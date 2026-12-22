@@ -2689,22 +2689,28 @@
    },
    "reel": {
     "slot": "2026-12-22T11:00:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick live 2026-12-22T09:55:12Z; Reel owed (was: scheduled)",
+  "note": "reel live 2026-12-22T11:00:00Z (was: quick_out)",
   "published": [
    {
     "kind": "quick",
     "published_at": "2026-12-22T09:55:12Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-22T11:39:47Z"
    }
   ],
   "published_at": "2026-12-22T09:55:12Z",
   "quick_at": "2026-12-22T09:55:12Z",
-  "since": "2026-12-22T09:55:12Z",
+  "reel_at": "2026-12-22T11:39:47Z",
+  "since": "2026-12-22T11:00:00Z",
   "slot": "2026-12-22T11:00:00Z",
-  "state": "quick_out"
+  "state": "published"
  },
  "2026-12-22-aquapazza-rollback-netcode-beta": {
   "commission": "quick",
@@ -2957,12 +2963,12 @@
    },
    {
     "kind": "reel",
-    "published_at": "2026-12-22T10:58:33Z"
+    "published_at": "2026-12-22T11:39:46Z"
    }
   ],
   "published_at": "2026-12-22T09:01:53Z",
   "quick_at": "2026-12-22T09:01:53Z",
-  "reel_at": "2026-12-22T10:58:33Z",
+  "reel_at": "2026-12-22T11:39:46Z",
   "since": "2026-12-22T10:01:15Z",
   "slot": "2026-12-22T10:00:00Z",
   "state": "published"
@@ -3132,13 +3138,22 @@
   "forms": {
    "reel": {
     "slot": "2026-12-22T11:30:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-22T11:30:00Z",
-  "since": "2026-12-22T11:20:40Z",
+  "note": "reel live 2026-12-22T11:30:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-22T11:39:47Z"
+   }
+  ],
+  "published_at": "2026-12-22T11:39:47Z",
+  "reel_at": "2026-12-22T11:39:47Z",
+  "since": "2026-12-22T11:30:00Z",
   "slot": "2026-12-22T11:30:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-22-divinity-original-sin-2-cross-gen-multiplayer-gonintendo": {
   "commission": "quick",
@@ -4179,11 +4194,11 @@
   "published": [
    {
     "kind": "reel",
-    "published_at": "2026-12-22T08:02:55Z"
+    "published_at": "2026-12-22T11:39:47Z"
    }
   ],
-  "published_at": "2026-12-22T08:02:55Z",
-  "reel_at": "2026-12-22T08:02:55Z",
+  "published_at": "2026-12-22T11:39:47Z",
+  "reel_at": "2026-12-22T11:39:47Z",
   "since": "2026-12-22T08:00:00Z",
   "slot": "2026-12-22T08:00:00Z",
   "state": "published"
@@ -4215,12 +4230,12 @@
    },
    {
     "kind": "reel",
-    "published_at": "2026-12-22T08:40:20Z"
+    "published_at": "2026-12-22T11:39:47Z"
    }
   ],
   "published_at": "2026-12-22T06:13:00Z",
   "quick_at": "2026-12-22T06:13:00Z",
-  "reel_at": "2026-12-22T08:40:20Z",
+  "reel_at": "2026-12-22T11:39:47Z",
   "since": "2026-12-22T08:31:12Z",
   "slot": "2026-12-22T08:30:00Z",
   "state": "published"
@@ -4694,11 +4709,11 @@
   "published": [
    {
     "kind": "reel",
-    "published_at": "2026-12-22T10:58:33Z"
+    "published_at": "2026-12-22T11:39:46Z"
    }
   ],
-  "published_at": "2026-12-22T10:58:33Z",
-  "reel_at": "2026-12-22T10:58:33Z",
+  "published_at": "2026-12-22T11:39:46Z",
+  "reel_at": "2026-12-22T11:39:46Z",
   "since": "2026-12-22T10:30:58Z",
   "slot": "2026-12-22T10:30:00Z",
   "state": "published"
