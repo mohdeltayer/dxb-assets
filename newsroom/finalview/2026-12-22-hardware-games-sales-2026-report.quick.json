@@ -1,0 +1,44 @@
+{
+ "story": "2026-12-22-hardware-games-sales-2026-report.quick",
+ "state": "sent_back",
+ "rounds": [
+  {
+   "at": "2026-12-22T20:13:39Z",
+   "by": "p2q-view-2015-hardware-games-sales-2026-report",
+   "file": "cards/quick/2026-12/2026-12-22-hardware-games-sales-2026-report.jpg",
+   "sha": "ebe5f36c91c9bdf0386e8cfe91ee7e0fedefd8c98ce666dd37b5114b0132a71c",
+   "cap_hash": "521398f0b72b081dbf03d5113409b277cda82adf70075d250ab99bada2c1fedb",
+   "believes": [
+    "Nintendo led game hardware unit sales in 2026 in the US, UK and Japan, according to GoNintendo (from the captions)",
+    "From the card footer 'المصدر: نينتيندو (Nintendo)', that Nintendo itself is the source of this news"
+   ],
+   "faults": [
+    {
+     "kind": "attribution",
+     "severity": "blocking",
+     "where": "frame 0s",
+     "text": "المصدر: نينتيندو (Nintendo)",
+     "why": "The source is a GoNintendo article based on a Games Industry compilation, not Nintendo. A viewer would think Nintendo announced or confirmed these results, and the footer contradicts the captions, which say بحسب GoNintendo. If it is meant as an image credit, it is worded as the news source.",
+     "owner": "copy_edit"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "cover",
+     "severity": "minor",
+     "where": "cover",
+     "text": "Nintendo logo only, with no headline or «تقرير» label",
+     "why": "The image alone does not say what happened. The claim and the label appear only in the captions."
+    },
+    {
+     "kind": "attribution",
+     "severity": "minor",
+     "where": "x",
+     "text": "بحسب GoNintendo",
+     "why": "The original number-crunching is by Games Industry, which the captions do not name."
+    }
+   ],
+   "result": "sent_back"
+  }
+ ]
+}
