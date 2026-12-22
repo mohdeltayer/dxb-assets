@@ -1,0 +1,38 @@
+{
+ "story": "2026-12-22-sony-city-building-transfer.quick",
+ "state": "sent_back",
+ "rounds": [
+  {
+   "at": "2026-12-22T16:16:06Z",
+   "by": "helper-a111e43a",
+   "file": "cards/quick/2026-12/2026-12-22-sony-city-building-transfer.jpg",
+   "sha": "2c2e72453371ba97e852ad208e117fb4bc34faba7b1935d78f6c8a46f5c49693",
+   "cap_hash": "97e081d8febde1e96a1d3b736209006ce2bdc08886176f071d5b4b159f6247d6",
+   "believes": [
+    "Sony Life officially is moving to transfer the Sony City building in Tokyo to an undisclosed party, with an expected gain of about 270 billion yen",
+    "No sale agreement is signed yet and Sony Group will keep using the building",
+    "From the PS5 picture and the on-image source line: this is PlayStation news announced by PlayStation"
+   ],
+   "faults": [
+    {
+     "kind": "footage",
+     "severity": "blocking",
+     "where": "frame 0s",
+     "text": "A PS5 console and DualSense controller",
+     "why": "The story is a real estate transfer of the Sony City building by Sony Life. The picture shows an unrelated subject and suggests the news concerns PlayStation, which the source never mentions.",
+     "owner": "assets"
+    },
+    {
+     "kind": "attribution",
+     "severity": "blocking",
+     "where": "frame 0s",
+     "text": "المصدر: بلايستيشن (PlayStation)",
+     "why": "The source of the news is Sony Financial Group. A viewer would believe PlayStation announced it. If the line is meant as an image credit, it does not say so.",
+     "owner": "copy_edit"
+    }
+   ],
+   "notes": [],
+   "result": "sent_back"
+  }
+ ]
+}
