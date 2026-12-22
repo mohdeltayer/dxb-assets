@@ -365110,5 +365110,58 @@
   "sound": "bed-auto:neon (station F2: music 9.6% of the track (< 40%) under 9 shot(s) from other moments; no music-led stretch: no stretch reads more music-led than the refused one (0.773 against 0.854); our bed)",
   "footage": true,
   "upload_secs": 5.0
+ },
+ {
+  "name": "metroid-ravenous-teaser-jan-28-reel-v1.mp4",
+  "at": "2026-12-22T02:23:28Z",
+  "secs": 33.1,
+  "full_trailer": {
+   "source": {
+    "w": 1920,
+    "h": 1080,
+    "fps": 60.0,
+    "video_kbps": 5358,
+    "secs": 15.0
+   },
+   "kept": [
+    0.0,
+    15.0
+   ],
+   "crop": [
+    1920,
+    1080,
+    0,
+    0
+   ],
+   "picture": [
+    1080,
+    608
+   ],
+   "scale": 0.562,
+   "cover_at": 12.0,
+   "loudness_in": "-18.83",
+   "gain_db": 4.83,
+   "sound": "trailer (own sound, untouched; loudness only)",
+   "reel_secs": 17.82,
+   "render_secs": 26.3
+  },
+  "sound_label": "trailer",
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 35,
+  "queue_wait_secs": 1,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1256,
+  "peak_mem_mb": 1953,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 104463,
+  "peak_disk_mb": 104531,
+  "min_disk_free_mb": 141575,
+  "setup_min": 0.1,
+  "story": "metroid-ravenous-teaser-jan-28",
+  "job_sha": "a0ac3d68603c13ca8b695ef3e02d439febcbb2ec",
+  "dispatches": 1,
+  "sound": "trailer (own sound, untouched; loudness only)",
+  "footage": false
  }
 ]
