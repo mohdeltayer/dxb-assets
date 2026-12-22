@@ -75,46 +75,34 @@
    "kind": "picture",
    "slot": 1,
    "step": "b",
-   "why": "blocked (gore: flayed skull, exposed guts, demon blown apart (R6 x Doom final viewing)): moved to rainbow-six-siege-x-doom-tachanka-trailer-ign-ign.mp4 at 0.3 s (evenly spaced)"
+   "why": "blocked (gore: flayed skull, exposed guts, demon blown apart (R6 x Doom final viewing)): moved to rainbow-six-siege-x-doom-tachanka-trailer-ign-ign.mp4 at 11.53 s (evenly spaced)"
   },
   {
    "kind": "picture",
    "slot": 6,
    "step": "a",
-   "why": "blocked (end slate): moved to rainbow-six-siege-x-doom-tachanka-trailer-ign-ign.mp4 at 11.25 s (evenly spaced)"
-  },
-  {
-   "kind": "text",
-   "slot": "reel",
-   "step": "a",
-   "why": "soft shade under line group(s) [0]: bright footage behind them"
+   "why": "blocked (end slate): moved to rainbow-six-siege-x-doom-tachanka-trailer-ign-ign.mp4 at 16.72 s (evenly spaced)"
   },
   {
    "kind": "sound",
    "slot": "reel",
    "step": "d",
-   "why": "audio split not applied (music stem not clean (leftover 5.3% > 5.0%)) on a trailer track under 7 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or o"
+   "why": "audio split not applied (music stem not clean (leftover 5.2% > 5.0%)) on a trailer track under 7 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or o"
   }
  ],
- "job_to_pass_min": 7.5,
- "at": "2026-12-22T00:25:08Z",
+ "job_to_pass_min": 7.8,
+ "at": "2026-12-22T00:48:28Z",
  "findings": [],
  "notes": [
   "length 16.9 s before the end card (target 12 to 20 s)",
   "source quality: rainbow-six-siege-x-doom-tachanka-trailer-ign-ign.mp4: low bitrate 2.0 Mbps (floor 3.0 Mbps for 1280x720 at 30 fps) (lowbit)",
-  "render_job: audio split: not applied, audio as rendered; reason music stem not clean (leftover 5.3% > 5.0%); music_pct 44.5; leak_pct 5.3; cache {'hit': 0, 'miss': 3}; separate_secs 7.3; secs 10.0",
-  "render_job: audio split fallback: our bed (audio split not applied (music stem not clean (leftover 5.3% > 5.0%)) on a trailer track under 7 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or our bed.); bed:neon_c",
-  "render_job: lifeless: {\"score\": 18.8, \"still_share\": 0.124, \"longest_still\": 1.2, \"cuts_per_10s\": 1.12, \"held_under_text\": 0.0, \"secs\": 17.8, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+  "render_job: audio split: not applied, audio as rendered; reason music stem not clean (leftover 5.2% > 5.0%); music_pct 44.2; leak_pct 5.2; cache {'hit': 0, 'miss': 2}; separate_secs 6.5; secs 9.5",
+  "render_job: audio split fallback: our bed (audio split not applied (music stem not clean (leftover 5.2% > 5.0%)) on a trailer track under 7 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or our bed.); bed:neon_c",
+  "render_job: lifeless: {\"score\": 17.7, \"still_share\": 0.051, \"longest_still\": 0.9, \"cuts_per_10s\": 0.56, \"held_under_text\": 0.0, \"secs\": 17.8, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
  ],
- "autofixed": [
-  {
-   "where": "text fit",
-   "rule": "text_fit",
-   "what": "fixed: lines 1-3: reading time: two whole clauses share one line"
-  }
- ],
- "job_sha": "519e4655f0ef6433926561360744072db2d3a6cb",
- "dispatches": 3,
+ "autofixed": [],
+ "job_sha": "21987a9594c262c3a5bb74dce48cba7254cf1b96",
+ "dispatches": 4,
  "source_summary": {
   "min_height": 720,
   "max_zoom": 0.84,
@@ -130,7 +118,7 @@
   "cards/2026-12/rainbow-six-siege-x-doom-tachanka-trailer-ign-look-3.jpg"
  ],
  "person_shown": "n/a",
- "sound": "bed:neon_c (trailer sound refused: music stem not clean (leftover 5.3% > 5.0%))",
+ "sound": "bed:neon_c (trailer sound refused: music stem not clean (leftover 5.2% > 5.0%))",
  "shot_read": null,
  "stations": {
   "assets": {
@@ -143,309 +131,10 @@
   "queue": 0.03,
   "setup": 0.17,
   "fetch": 0.21,
-  "shots": 0.21,
-  "checks": 1.59,
-  "render": 3.22,
-  "after": 0.59,
-  "upload": 0.1,
-  "job": 5.83
- },
- "job_after_autofix": {
-  "name": "rainbow-six-siege-x-doom-tachanka-trailer-ign",
-  "story": "2026-12-22-rainbow-six-siege-x-doom-tachanka-trailer-ign",
-  "footage_source": "https://www.ign.com/videos/rainbow-six-siege-x-doom-official-teaser-trailer",
-  "kind_news": "reveal",
-  "story_class": "trailer",
-  "story_class_why": "kind reveal",
-  "skin_why": "genre shooter: its kit is not built yet (skins.KITS scifi, fantasy)",
-  "built_by": "server-slip",
-  "render_lane": "server",
-  "out": "cards/2026-12/rainbow-six-siege-x-doom-tachanka-trailer-ign-reel-v2.mp4",
-  "split_fallback": "ladder",
-  "footage": [
-   {
-    "file": "rainbow-six-siege-x-doom-tachanka-trailer-ign-ign.mp4",
-    "url": "https://assets.ign.com/videos/mediaconvert/2026/12/18/1280/f11fa25f-8fef-4389-85a0-664656c97017-1797631656.mp4",
-    "referer": "https://www.ign.com/",
-    "shows": "Doom Slayer (Tachanka Elite outfit), per the source: official teaser"
-   }
-  ],
-  "shots": [
-   [
-    "rainbow-six-siege-x-doom-tachanka-trailer-ign-ign.mp4",
-    5.6,
-    3.8,
-    [
-     [
-      0.0,
-      0.447
-     ]
-    ]
-   ],
-   [
-    "rainbow-six-siege-x-doom-tachanka-trailer-ign-ign.mp4",
-    11.6,
-    2.2,
-    [
-     [
-      0.0,
-      0.447
-     ]
-    ]
-   ],
-   [
-    "rainbow-six-siege-x-doom-tachanka-trailer-ign-ign.mp4",
-    17.7,
-    2.2,
-    [
-     [
-      0.0,
-      0.433
-     ]
-    ]
-   ],
-   [
-    "rainbow-six-siege-x-doom-tachanka-trailer-ign-ign.mp4",
-    23.86,
-    2.2,
-    [
-     [
-      0.0,
-      0.4
-     ]
-    ]
-   ],
-   [
-    "rainbow-six-siege-x-doom-tachanka-trailer-ign-ign.mp4",
-    30.67,
-    2.2,
-    [
-     [
-      0.0,
-      0.446
-     ]
-    ]
-   ],
-   [
-    "rainbow-six-siege-x-doom-tachanka-trailer-ign-ign.mp4",
-    37.49,
-    1.4,
-    [
-     [
-      0.0,
-      0.446
-     ]
-    ]
-   ],
-   [
-    "rainbow-six-siege-x-doom-tachanka-trailer-ign-ign.mp4",
-    44.31,
-    3.26,
-    [
-     [
-      0.0,
-      0.446
-     ]
-    ]
-   ],
-   [
-    "rainbow-six-siege-x-doom-tachanka-trailer-ign-ign.mp4",
-    47.01,
-    2.46,
-    [
-     [
-      0.0,
-      0.446
-     ]
-    ]
-   ]
-  ],
-  "lines": [
-   [
-    1,
-    3,
-    [
-     [
-      "يحصل Tachanka على زي من فئة Elite\nضمن تعاون مع لعبة Doom",
-      {
-       "size": 54
-      }
-     ]
-    ]
-   ],
-   [
-    4,
-    7,
-    [
-     [
-      "وتأتي مع الزي أداة وسلاح بالطابع نفسه.\nوظهرت أولى لقطاته في عرض\nتشويقي نشره موقع IGN.",
-      {
-       "size": 54
-      }
-     ]
-    ]
-   ]
-  ],
-  "credits": [
-   [
-    0,
-    7,
-    "المصدر: IGN، ولقطات من يوبيسوفت (Ubisoft)",
-    {
-     "size": 40,
-     "band": true
-    }
-   ]
-  ],
-  "spoken": "يحصل Tachanka على زي من فئة Elite ضمن تعاون مع لعبة Doom. وتأتي مع الزي أداة وسلاح بالطابع نفسه. وظهرت أولى لقطاته في عرض تشويقي نشره موقع IGN.",
-  "headline": "يظهر زي Doom Slayer\nفي Rainbow Six Siege",
-  "label": "تقرير",
-  "game": "Rainbow Six Siege",
-  "game_short": "R6 Siege",
-  "game_key": "rainbow six siege",
-  "genre": [
-   "shooter",
-   "action"
-  ],
-  "texts": {
-   "instagram": "تقرير: تعاون Rainbow Six Siege مع Doom يقدم زي Doom Slayer للشخصية Tachanka، بحسب IGN.\n\n#ألعاب #أخبار_الألعاب #RainbowSixSiege #Doom",
-   "x": "تقرير: تعاون Rainbow Six Siege مع Doom يمنح Tachanka زي Doom Slayer من فئة Elite، بحسب IGN.",
-   "threads": "تقرير: عرض جديد من تعاون Rainbow Six Siege مع Doom يقدم زي Doom Slayer من فئة Elite للشخصية Tachanka، مع أداة وسلاح بالطابع نفسه.\n\nالمصدر: IGN\nالرابط: https://www.ign.com/videos/rainbow-six-siege-x-doom-official-teaser-trailer"
-  },
-  "source": "IGN، ولقطات من يوبيسوفت (Ubisoft)",
-  "date": "22 Dec 2026",
-  "theme": "stylized",
-  "style": "lines",
-  "template": "trailer",
-  "skin": "house",
-  "cut": false,
-  "track": [
-   "rainbow-six-siege-x-doom-tachanka-trailer-ign-ign.mp4",
-   5.6
-  ],
-  "track_from_first_shot": true,
-  "angle": {
-   "why_now": "نشر موقع IGN أمس أول عرض تشويقي رسمي لهذا التعاون بين اللعبتين.",
-   "what_it_means_here": "محبو Rainbow Six Siege وDoom سيتعرفون على شكل الزي الجديد."
-  },
-  "decision_log": {
-   "source": "server slip build (adv-20261117-server-news-line-editor-model Phase 1)",
-   "template": "trailer: kind reveal",
-   "skin": "house: genre shooter: its kit is not built yet (skins.KITS scifi, fantasy)",
-   "footage": "rainbow-six-siege-x-doom-tachanka-trailer-ign-ign.mp4 from the resolver (https://www.ign.com/videos/rainbow-six-siege-x-doom-official-teaser-trailer)",
-   "shots": "server-picked clean stretches in source order (autoshots)",
-   "music": "the trailer's own sound from the first shot (sound ladder: split, music only, franchise theme, our bed)"
-  },
-  "reel_check": {
-   "source read and first report noted": "yes: IGN (https://www.ign.com/videos/rainbow-six-siege-x-doom-official-teaser-trailer); first report: IGN, 21 Dec 2026 20:00 UTC",
-   "not already posted (ledger find)": "yes: ledger.py find recorded in the story file at build",
-   "angle before lines": "yes: angle in the slip",
-   "one spoken paragraph, lines cut from it in order": "yes: slip.beats() keeps every word in order; the text check confirms it",
-   "names match names-ar": "yes: slip.name_flags() run; flags listed on the result for the editor",
-   "release verbs and house rules": "yes: slip.problems() (Arabic first, no em dash, Western digits, hashtags only on Instagram)",
-   "footage first, official": "yes: https://assets.ign.com/videos/mediaconvert/2026/12/18/1280/f11fa25f-8fef-4389-85a0-664656c97017-1797631656.mp4 from the resolver, decode clean",
-   "credit on every clip": "yes: one credit over every shot",
-   "sound": "yes: trailer sound from the first shot, split per shot on the server",
-   "picture matches the lines": "n/a: shots are picked by the server; the editor reviews the look frames at the ticket"
-  },
-  "opener_hook": "زي Doom Slayer\nفي R6 Siege",
-  "hook_short": "زي Doom Slayer\nفي R6 Siege",
-  "text_fit": {
-   "fitted": true,
-   "result": "fixed"
-  },
-  "stations": {
-   "text_fit": {
-    "result": "fixed",
-    "at": "2026-12-22T00:19:06Z",
-    "what": "lines 1-3: reading time: two whole clauses share one line"
-   },
-   "sound": {
-    "result": "pass",
-    "at": "2026-12-21T23:29:00Z"
-   },
-   "assets": {
-    "result": "pass",
-    "at": "2026-12-21T23:29:01Z"
-   }
-  },
-  "stations_log": [
-   {
-    "result": "pass",
-    "at": "2026-12-21T23:20:29Z",
-    "station": "text_fit"
-   },
-   {
-    "result": "pass",
-    "at": "2026-12-21T23:25:24Z",
-    "station": "text_fit"
-   },
-   {
-    "result": "pass",
-    "at": "2026-12-21T23:29:00Z",
-    "station": "sound"
-   },
-   {
-    "result": "pass",
-    "at": "2026-12-21T23:29:01Z",
-    "station": "assets"
-   },
-   {
-    "result": "fixed",
-    "at": "2026-12-22T00:19:06Z",
-    "what": "lines 1-3: reading time: two whole clauses share one line",
-    "station": "text_fit"
-   }
-  ],
-  "opener": {
-   "auto": true
-  },
-  "layout": "showcase",
-  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
-  "showcase_bg": "blur",
-  "showcase_rows": 3,
-  "showcase_fit": "full",
-  "story_blocks": true,
-  "head_size": 76,
-  "jingle": "neon_c",
-  "sound": "neon_c",
-  "sound_station": [
-   {
-    "result": "pass",
-    "what": ""
-   }
-  ],
-  "max_zoom": 2.0,
-  "freshness": {
-   "assets": [
-    {
-     "file": "rainbow-six-siege-x-doom-tachanka-trailer-ign-ign.mp4",
-     "kind": "video",
-     "date": "2026-12-18",
-     "how": "dated url"
-    },
-    {
-     "file": "doom-doom-launch-trailer.mp4",
-     "kind": "video",
-     "date": "2025-06-21",
-     "how": "steam upload stamp"
-    }
-   ],
-   "latest_release": "2016-05-12",
-   "actions": [],
-   "secs": 0.6
-  },
-  "rerender": {
-   "reason": "graphic",
-   "note": "cover and two body frames came from the added DOOM 2016 launch trailer (gore); only the official IGN teaser now, 2.0 to 49.0 s"
-  },
-  "blocked_add": [
-   [
-    "doom-doom-launch-trailer.mp4",
-    0,
-    90,
-    "gore"
-   ]
-  ]
+  "shots": 0.17,
+  "checks": 1.55,
+  "render": 3.24,
+  "after": 0.63,
+  "job": 5.82
  }
 }
