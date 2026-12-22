@@ -23,63 +23,113 @@
  "shots": [
   [
    "so-much-tea-announcement-steam-so-much-tea-announcement-trailer.mp4",
-   "auto",
+   7.02,
    3.8,
-   null
+   [
+    [
+     0.0,
+     0.476
+    ]
+   ]
   ],
   [
    "so-much-tea-announcement-steam-so-much-tea-announcement-trailer.mp4",
-   "auto",
+   12.13,
    2.42,
-   null
+   [
+    [
+     0.0,
+     0.771
+    ]
+   ]
   ],
   [
    "so-much-tea-announcement-steam-so-much-tea-announcement-trailer.mp4",
-   "auto",
+   16.56,
    2.42,
-   null
+   [
+    [
+     0.0,
+     0.347
+    ]
+   ]
   ],
   [
    "so-much-tea-announcement-steam-so-much-tea-announcement-trailer.mp4",
-   "auto",
+   22.3,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.347
+    ]
+   ]
   ],
   [
    "so-much-tea-announcement-steam-so-much-tea-announcement-trailer.mp4",
-   "auto",
+   29.8,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.818
+    ]
+   ]
   ],
   [
    "so-much-tea-announcement-steam-so-much-tea-announcement-trailer.mp4",
-   "auto",
+   40.23,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.524
+    ]
+   ]
   ],
   [
    "so-much-tea-announcement-steam-so-much-tea-announcement-trailer.mp4",
-   "auto",
+   43.05,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.524
+    ]
+   ]
   ],
   [
    "so-much-tea-announcement-steam-so-much-tea-announcement-trailer.mp4",
-   "auto",
+   49.67,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.524
+    ]
+   ]
   ],
   [
    "so-much-tea-announcement-steam-so-much-tea-announcement-trailer.mp4",
-   "auto",
+   55.66,
    2.31,
-   null
+   [
+    [
+     0.0,
+     0.524
+    ]
+   ]
   ],
   [
    "so-much-tea-announcement-steam-so-much-tea-announcement-trailer.mp4",
-   "auto",
+   51.87,
    2.31,
-   null
+   [
+    [
+     0.0,
+     0.524
+    ]
+   ]
   ]
  ],
  "lines": [
@@ -124,9 +174,9 @@
   [
    0,
    9,
-   "المصدر: صفحة اللعبة على Steam،\nولقطات من BURG ENTERTAINMENT",
+   "المصدر: صفحة اللعبة على Steam · اللقطات: BURG ENTERTAINMENT",
    {
-    "size": 40,
+    "size": 30,
     "band": true
    }
   ]
@@ -148,7 +198,7 @@
  "source": "صفحة اللعبة على Steam، ولقطات من BURG ENTERTAINMENT",
  "date": "2026-12-22",
  "theme": "gold",
- "style": null,
+ "style": "lines",
  "template": "trailer",
  "skin": "house",
  "cut": false,
@@ -190,11 +240,11 @@
  "stations": {
   "text_fit": {
    "result": "pass",
-   "at": "2026-12-22T00:16:57Z"
+   "at": "2026-12-22T01:21:50Z"
   },
   "assets": {
    "result": "pass",
-   "at": "2026-12-22T00:16:57Z"
+   "at": "2026-12-22T01:25:03Z"
   },
   "sound": {
    "result": "pass",
@@ -221,6 +271,16 @@
    "result": "pass",
    "at": "2026-12-22T00:16:57Z",
    "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-22T01:21:50Z",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-22T01:25:03Z",
+   "station": "assets"
   }
  ],
  "max_zoom": 2.0,
@@ -238,5 +298,30 @@
    "result": "pass",
    "what": ""
   }
- ]
+ ],
+ "opener": {
+  "auto": true
+ },
+ "layout": "showcase",
+ "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+ "showcase_bg": "blur",
+ "showcase_rows": 3,
+ "showcase_fit": "full",
+ "story_blocks": true,
+ "head_size": 76,
+ "jingle": "launch",
+ "sound": "launch",
+ "freshness": {
+  "assets": [
+   {
+    "file": "so-much-tea-announcement-steam-so-much-tea-announcement-trailer.mp4",
+    "kind": "video",
+    "date": "2026-12-20",
+    "how": "steam upload stamp"
+   }
+  ],
+  "latest_release": null,
+  "actions": [],
+  "secs": 0.6
+ }
 }
