@@ -79,14 +79,49 @@
    },
    "texts_sha": "43cd4143d274415d",
    "note": "model review not run: no ANTHROPIC_API_KEY on the server; the mechanical house pass only (Latin-first lines, digits, dashes, hashtags)"
-  }
+  },
+  "deadline": "2026-12-23T16:00:00Z",
+  "stations": {
+   "date": {
+    "result": "pass",
+    "at": "2026-12-22T16:20:54Z",
+    "what": "deadline 23 Dec 16:00Z (24 h from the first report, 23 h 39 min left)"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "pass",
+    "at": "2026-12-22T16:20:54Z",
+    "what": "deadline 23 Dec 16:00Z (24 h from the first report, 23 h 39 min left)",
+    "station": "date"
+   }
+  ]
  },
  "job": null,
- "done": {},
- "inflight": {},
+ "done": {
+  "date": {
+   "result": "pass",
+   "note": "deadline 23 Dec 16:00Z (24 h from the first report, 23 h 39 min left)",
+   "at": "2026-12-22T16:20:55Z",
+   "secs": 0.0
+  },
+  "duplicate": {
+   "result": "pass",
+   "note": "publer gate (build, server: repository logs and snapshot, 41 posts): 2026-12-22-dawn-of-war-4-22-million-battles: no scheduled or recent post of this story, game and topic",
+   "at": "2026-12-22T16:20:55Z",
+   "secs": 0.56
+  }
+ },
+ "inflight": {
+  "template": {
+   "token": "2026-12-22T16:21:09Z",
+   "since": "2026-12-22T16:21:09Z"
+  }
+ },
  "work": {},
  "stopped": null,
  "finished_at": null,
  "big": false,
- "first_report_at": "2026-12-22T16:00:00Z"
+ "first_report_at": "2026-12-22T16:00:00Z",
+ "deadline": "2026-12-23T16:00:00Z"
 }

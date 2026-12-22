@@ -24,5 +24,31 @@
  },
  "label": "رسمي",
  "chip": "رسمي",
- "commission": "reel"
+ "commission": "reel",
+ "stations": {
+  "date": {
+   "result": "pass",
+   "at": "2026-12-22T16:20:55Z",
+   "what": "deadline 23 Dec 16:00Z (24 h from the first report, 23 h 39 min left)"
+  },
+  "duplicate": {
+   "result": "pass",
+   "at": "2026-12-22T16:20:55Z",
+   "what": "publer gate (build, server: repository logs and snapshot, 41 posts): 2026-12-22-dawn-of-war-4-22-million-battles: no scheduled or recent post of this story, game and topic"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "pass",
+   "at": "2026-12-22T16:20:55Z",
+   "what": "deadline 23 Dec 16:00Z (24 h from the first report, 23 h 39 min left)",
+   "station": "date"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-22T16:20:55Z",
+   "what": "publer gate (build, server: repository logs and snapshot, 41 posts): 2026-12-22-dawn-of-war-4-22-million-battles: no scheduled or recent post of this story, game and topic",
+   "station": "duplicate"
+  }
+ ]
 }
