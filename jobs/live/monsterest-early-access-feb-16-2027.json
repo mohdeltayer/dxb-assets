@@ -18,51 +18,99 @@
  "shots": [
   [
    "monsterest-trailer-steam.mp4",
-   1.0,
+   2.68,
    3.5,
-   null
+   [
+    [
+     0.0,
+     0.483
+    ]
+   ]
   ],
   [
    "monsterest-trailer-steam.mp4",
    26.2,
-   3.6,
-   null
+   3.22,
+   [
+    [
+     0.0,
+     0.643
+    ],
+    [
+     3.263,
+     0.652
+    ]
+   ]
   ],
   [
    "monsterest-trailer-steam.mp4",
-   83.2,
+   83.45,
    3.0,
-   null
+   [
+    [
+     0.0,
+     0.134
+    ]
+   ]
   ],
   [
    "monsterest-trailer-steam.mp4",
    47.0,
    3.0,
-   null
+   [
+    [
+     0.0,
+     0.78
+    ]
+   ]
   ],
   [
    "monsterest-trailer-steam.mp4",
    50.0,
    3.4,
-   null
+   [
+    [
+     0.0,
+     0.469
+    ]
+   ]
   ],
   [
    "monsterest-trailer-steam.mp4",
    22.0,
-   2.2,
-   null
+   1.96,
+   [
+    [
+     0.0,
+     0.719
+    ],
+    [
+     1.997,
+     0.501
+    ]
+   ]
   ],
   [
    "monsterest-trailer-steam.mp4",
    89.8,
-   3.2,
-   null
+   3.44,
+   [
+    [
+     0.0,
+     0.635
+    ]
+   ]
   ],
   [
    "monsterest-trailer-steam.mp4",
    94.4,
    3.0,
-   null
+   [
+    [
+     0.0,
+     0.256
+    ]
+   ]
   ]
  ],
  "lines": [
@@ -161,5 +209,60 @@
   "credit on every clip": "yes: one credit over every shot",
   "sound": "yes: trailer sound",
   "picture matches the lines": "yes: the named game's own trailer"
+ },
+ "opener": {
+  "auto": true
+ },
+ "layout": "showcase",
+ "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+ "showcase_bg": "blur",
+ "showcase_rows": 3,
+ "showcase_fit": "full",
+ "story_blocks": true,
+ "head_size": 76,
+ "style": "lines",
+ "jingle": "neon",
+ "sound": "neon",
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "stations": {
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-22T06:33:11Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-22T06:33:11Z"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "pass",
+   "at": "2026-12-22T06:33:11Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-22T06:33:11Z",
+   "station": "assets"
+  }
+ ],
+ "max_zoom": 2.0,
+ "freshness": {
+  "assets": [
+   {
+    "file": "monsterest-trailer-steam.mp4",
+    "kind": "video",
+    "date": "2026-12-22",
+    "how": "steam upload stamp"
+   }
+  ],
+  "latest_release": "2027-02-15",
+  "actions": [],
+  "secs": 0.7
  }
 }
