@@ -2564,13 +2564,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-22T12:20:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-22T12:20:00+04:00 (was: building)",
-  "since": "2026-12-22T07:14:57Z",
+  "note": "quick live 2026-12-22T08:20:15Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-22T08:20:15Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-22T08:20:15Z",
+  "quick_at": "2026-12-22T08:20:15Z",
+  "since": "2026-12-22T08:20:15Z",
   "slot": "2026-12-22T12:20:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-22-alighieri-circle-surprise-switch-2-release-nintendoeverything": {
   "commission": "quick",
@@ -2648,8 +2658,16 @@
  },
  "2026-12-22-aniimo-season-2-december-24-update": {
   "commission": "quick",
-  "since": "2026-12-22T09:11:45Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-22T13:55:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-22T13:55:00+04:00",
+  "since": "2026-12-22T09:15:58Z",
+  "slot": "2026-12-22T13:55:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-22-assassins-creed-day-photo-mode-showcase-ubisoft": {
   "commission": "quick",
@@ -2763,8 +2781,16 @@
  },
  "2026-12-22-bleach-brave-souls-bankai-live-year-end-dec-29": {
   "commission": "quick",
-  "since": "2026-12-22T09:11:51Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-22T13:45:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-22T13:45:00+04:00",
+  "since": "2026-12-22T09:15:58Z",
+  "slot": "2026-12-22T13:45:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-22-bleszinski-devs-use-ai-scarlet-letter-vgc": {
   "commission": "quick",
@@ -2826,7 +2852,8 @@
   "forms": {
    "quick": {
     "slot": "2026-12-22T13:00:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "reel": {
     "slot": "2026-12-22T10:00:00Z",
@@ -2837,10 +2864,19 @@
     "state": "scheduled"
    }
   },
-  "note": "reel scheduled for 2026-12-22T10:00:00Z",
-  "since": "2026-12-22T09:12:48Z",
+  "note": "quick live 2026-12-22T09:01:53Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-22T09:01:53Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-22T09:01:53Z",
+  "quick_at": "2026-12-22T09:01:53Z",
+  "since": "2026-12-22T09:01:53Z",
   "slot": "2026-12-22T10:00:00Z",
-  "state": "scheduled"
+  "state": "quick_out"
  },
  "2026-12-22-cast-n-chill-out-now-xbox-series": {
   "commission": "reel",
@@ -3027,8 +3063,16 @@
  },
  "2026-12-22-doko-demo-issyo-dot-figure-charms": {
   "commission": "quick",
-  "since": "2026-12-22T09:11:53Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-22T14:40:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-22T14:40:00+04:00",
+  "since": "2026-12-22T09:16:00Z",
+  "slot": "2026-12-22T14:40:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-22-epic-free-mahjong-roguelike-until-dec-23-denfaminico": {
   "commission": "quick",
@@ -3089,18 +3133,28 @@
   "forms": {
    "quick": {
     "slot": "2026-12-22T12:45:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": "2026-12-22T12:45:00+04:00",
     "state": "scheduled"
    }
   },
-  "note": "story scheduled for 2026-12-22T12:45:00+04:00",
+  "note": "quick live 2026-12-22T08:45:20Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-22T08:45:20Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-22T08:45:20Z",
+  "quick_at": "2026-12-22T08:45:20Z",
   "reason": "risk card p2quick-20261222-fashion-mall-risk open; post after 01:46Z if no answer",
-  "since": "2026-12-22T02:19:48Z",
+  "since": "2026-12-22T08:45:20Z",
   "slot": "2026-12-22T12:45:00+04:00",
-  "state": "scheduled"
+  "state": "quick_out"
  },
  "2026-12-22-fc-27-winter-wildcards-team-2-dec-25-destructoid": {
   "commission": "quick",
@@ -3173,8 +3227,16 @@
  },
  "2026-12-22-ghosts-of-the-mountain-pass-demo-april-7": {
   "commission": "quick",
-  "since": "2026-12-22T09:11:47Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-22T14:05:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-22T14:05:00+04:00",
+  "since": "2026-12-22T09:15:58Z",
+  "slot": "2026-12-22T14:05:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-22-gigabyte-rtx-3070-ti-rev2-listing-videocardz": {
   "commission": "quick",
@@ -3289,8 +3351,16 @@
  },
  "2026-12-22-grape-stomper-budou-fumi-steam-release": {
   "commission": "quick",
-  "since": "2026-12-22T09:11:51Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-22T14:30:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-22T14:30:00+04:00",
+  "since": "2026-12-22T09:15:59Z",
+  "slot": "2026-12-22T14:30:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-22-gta-vi-mandy-actor-lexie-shoaibi-secrecy-ign": {
   "commission": "reel",
@@ -3383,10 +3453,17 @@
  },
  "2026-12-22-hearthstone-esports-2027-four-masters-tour": {
   "commission": "quick",
-  "note": "held: risk card p2quick-20261222-hearthstone-risk: no answer by 08:46Z, the next run posts it (X and Threads); copy edit and final view approved, card built (was: building)",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-22T13:25:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-22T13:25:00+04:00",
   "reason": "risk card p2quick-20261222-hearthstone-risk: no answer by 08:46Z, the next run posts it (X and Threads); copy edit and final view approved, card built",
-  "since": "2026-12-22T08:17:41Z",
-  "state": "held"
+  "since": "2026-12-22T09:16:00Z",
+  "slot": "2026-12-22T13:25:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-22-higgsfield-ai-video-concept-art-accusation-kotaku": {
   "commission": "quick",
@@ -3470,8 +3547,16 @@
  },
  "2026-12-22-ken-levine-arkane-not-stunned-ign": {
   "commission": "quick",
-  "since": "2026-12-22T09:11:49Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-22T13:35:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-22T13:35:00+04:00",
+  "since": "2026-12-22T09:15:57Z",
+  "slot": "2026-12-22T13:35:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-22-ken-levine-not-involved-bioshock-remake-pcgamer": {
   "commission": "quick",
@@ -3501,13 +3586,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-22T12:22:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-22T12:22:00+04:00 (was: building)",
-  "since": "2026-12-22T08:14:38Z",
+  "note": "quick live 2026-12-22T08:22:13Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-22T08:22:13Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-22T08:22:13Z",
+  "quick_at": "2026-12-22T08:22:13Z",
+  "since": "2026-12-22T08:22:13Z",
   "slot": "2026-12-22T12:22:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-22-koei-tecmo-holiday-sale-up-to-85": {
   "commission": "quick",
@@ -3855,8 +3950,16 @@
  },
  "2026-12-22-nanafushigi-horror-game-kodansha-game-lab": {
   "commission": "quick",
-  "since": "2026-12-22T09:11:48Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-22T14:50:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-22T14:50:00+04:00",
+  "since": "2026-12-22T09:16:00Z",
+  "slot": "2026-12-22T14:50:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-22-navinosuke-yo-kai-buster-demo-jan-7-gematsu": {
   "commission": "quick",
@@ -4200,13 +4303,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-22T12:52:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-22T12:52:00+04:00 (was: building)",
-  "since": "2026-12-22T08:16:47Z",
+  "note": "quick live 2026-12-22T08:52:10Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-22T08:52:10Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-22T08:52:10Z",
+  "quick_at": "2026-12-22T08:52:10Z",
+  "since": "2026-12-22T08:52:10Z",
   "slot": "2026-12-22T12:52:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-22-pukey-goddess-shot-trick-3-million-copies": {
   "commission": "quick",
@@ -4328,13 +4441,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-22T12:40:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-22T12:40:00+04:00 (was: building)",
-  "since": "2026-12-22T07:14:57Z",
+  "note": "quick live 2026-12-22T08:40:11Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-22T08:40:11Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-22T08:40:11Z",
+  "quick_at": "2026-12-22T08:40:11Z",
+  "since": "2026-12-22T08:40:11Z",
   "slot": "2026-12-22T12:40:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-22-romancing-saga-3-destinies-united-soundtrack-feb-24-gonintendo": {
   "commission": "quick",
@@ -4456,38 +4579,66 @@
  },
  "2026-12-22-sonic-35th-exhibition-goods-online": {
   "commission": "quick",
-  "since": "2026-12-22T09:11:50Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-22T14:20:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-22T14:20:00+04:00",
+  "since": "2026-12-22T09:15:59Z",
+  "slot": "2026-12-22T14:20:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-22-stardust-wish-of-witch-switch-2-update-crash-fix": {
   "commission": "quick",
   "forms": {
    "quick": {
     "slot": "2026-12-22T13:15:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": "2026-12-22T13:15:00+04:00",
     "state": "scheduled"
    }
   },
-  "note": "story scheduled for 2026-12-22T13:15:00+04:00",
-  "since": "2026-12-22T02:19:49Z",
+  "note": "quick live 2026-12-22T09:15:24Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-22T09:15:24Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-22T09:15:24Z",
+  "quick_at": "2026-12-22T09:15:24Z",
+  "since": "2026-12-22T09:15:24Z",
   "slot": "2026-12-22T13:15:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-22-steam-eleven-new-free-games-screenrant": {
   "commission": "quick",
   "forms": {
    "quick": {
     "slot": "2026-12-22T13:12:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-22T13:12:00+04:00 (was: building)",
-  "since": "2026-12-22T08:16:47Z",
+  "note": "quick live 2026-12-22T09:12:11Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-22T09:12:11Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-22T09:12:11Z",
+  "quick_at": "2026-12-22T09:12:11Z",
+  "since": "2026-12-22T09:12:11Z",
   "slot": "2026-12-22T13:12:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-22-steamos-3-10-3-beta-3-9-10-valve": {
   "commission": "quick",
@@ -4557,13 +4708,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-22T12:42:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-22T12:42:00+04:00 (was: building)",
-  "since": "2026-12-22T08:16:47Z",
+  "note": "quick live 2026-12-22T08:42:09Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-22T08:42:09Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-22T08:42:09Z",
+  "quick_at": "2026-12-22T08:42:09Z",
+  "since": "2026-12-22T08:42:09Z",
   "slot": "2026-12-22T12:42:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-22-ubisoft-winter-sale-eso-holiday-sale": {
   "commission": "quick",
@@ -4701,13 +4862,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-22T12:32:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-22T12:32:00+04:00 (was: building)",
-  "since": "2026-12-22T08:16:47Z",
+  "note": "quick live 2026-12-22T08:32:09Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-22T08:32:09Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-22T08:32:09Z",
+  "quick_at": "2026-12-22T08:32:09Z",
+  "since": "2026-12-22T08:32:09Z",
   "slot": "2026-12-22T12:32:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-22-wwe-fight-or-ride-roblox-fightful": {
   "commission": "quick",
@@ -4734,8 +4905,16 @@
  },
  "2026-12-22-yuzo-koshiro-7th-dragon-track-ai-restoration": {
   "commission": "quick",
-  "since": "2026-12-22T09:11:52Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-22T15:05:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-22T15:05:00+04:00",
+  "since": "2026-12-22T09:16:00Z",
+  "slot": "2026-12-22T15:05:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-22-zelda-direct-reminder-one-hour": {
   "forms": {
