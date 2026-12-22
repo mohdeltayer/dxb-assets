@@ -2,7 +2,7 @@
  "name": "path-of-exile-2-steam-us-weekly-players",
  "story": "2026-12-22-path-of-exile-2-most-weekly-users-steam-us-tweaktown",
  "render_lane": "server",
- "out": "cards/2026-12/path-of-exile-2-steam-us-weekly-players-reel-v1.mp4",
+ "out": "cards/2026-12/path-of-exile-2-steam-us-weekly-players-reel-v2.mp4",
  "story_class": "numbers",
  "story_class_why": "a top-of-chart ranking is the news, over the official launch trailer",
  "kind_news": "numbers",
@@ -64,7 +64,7 @@
   ],
   [
    "path-of-exile-2-full-release-steam.mp4",
-   186.2,
+   81.4,
    2.8,
    [
     [
@@ -157,7 +157,7 @@
   ]
  ],
  "spoken": "قفزت اللعبة من المركز 42 إلى الصدارة في عدد اللاعبين النشطين أسبوعيًا. وتعود الأرقام إلى شركة سيركانا (Circana) عن الأسبوع المنتهي يوم 12 ديسمبر. وشمل ذلك الأسبوع أول يومين من إطلاق الإصدار 1.0 المجاني.",
- "headline": "تصدرت Path of Exile 2 قائمة\nلاعبي Steam النشطين بأمريكا",
+ "headline": "تصدرت Path of Exile 2\nنشاط Steam بأمريكا",
  "opener_hook": "تصدرت PoE 2\nنشاط Steam بأمريكا",
  "hook_short": "تصدرت PoE 2\nنشاط Steam بأمريكا",
  "label": "تقرير",
@@ -232,23 +232,16 @@
   "fitted": true,
   "result": "fixed"
  },
- "stations": {
-  "text_fit": {
-   "result": "fixed",
-   "at": "2026-12-22T13:26:06Z",
-   "what": "lines 1-3: re-broken at whole clauses; lines 1-3: a long clause re-broken at a phrase boundary; lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the"
-  }
- },
- "stations_log": [
-  {
-   "result": "fixed",
-   "at": "2026-12-22T13:26:06Z",
-   "what": "lines 1-3: re-broken at whole clauses; lines 1-3: a long clause re-broken at a phrase boundary; lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the",
-   "station": "text_fit"
-  }
- ],
  "rerender": {
-  "reason": "missing_field",
-  "note": "first render failed: KeyError 'dark' (no such theme)"
- }
+  "reason": "text",
+  "note": "the headline was cut and lost «active» and «America»; one shot with red on the floor replaced"
+ },
+ "blocked_add": [
+  [
+   "path-of-exile-2-full-release-steam.mp4",
+   185.5,
+   189.5,
+   "possible blood on the floor"
+  ]
+ ]
 }
