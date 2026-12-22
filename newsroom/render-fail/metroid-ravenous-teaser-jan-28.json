@@ -1,22 +1,18 @@
 {
  "job": "metroid-ravenous-teaser-jan-28",
- "at": "2026-12-22T02:29:22Z",
- "run": "50954201393",
+ "at": "2026-12-22T02:34:12Z",
+ "run": "50954693097",
  "verdict": "fail",
  "findings": [
   {
    "check": "render",
-   "detail": "text check: 1 problem"
+   "detail": "raise ValueError('showcase: the bottom band carries the story lines; a Reel with no lines would leave it empty')"
   },
   {
-   "where": "cover hook",
-   "rule": "font_check",
-   "text": "",
-   "fix": "",
-   "detail": "cover hook: unreadable text, the hook does not fit two lines at 84 px and is never cut; write a shorter \"hook_short\" (opener_hook «تشويقة جديدة للعبة Metroid Ravenous»: opener: the hook «تشويقة جديدة للعبة Metroid Ravenous» does not fit 2 lines at 84 px | hook_short «تشويقة جديدة للعبة Metroid Ravenous»: opener: the hook «تشويقة جديدة للعبة Metroid Ravenous» does not fit 2 lines at 84 px)",
-   "check": "text"
+   "check": "render",
+   "detail": "ValueError: showcase: the bottom band carries the story lines; a Reel with no lines would leave it empty"
   }
  ],
  "quick_only": false,
- "reason": "text check: 1 problem; cover hook: unreadable text, the hook does not fit two lines at 84 px and is never cut; write a shorter \"hook_short\" (opener_hook «تشويقة جديدة للعبة Metroid Ravenous»: opener: the hook «تشويقة جديدة للعبة Metroid Ravenous» does not fit 2 lines at 84 px | hook_short «تشويقة جديدة للعبة Metroid Ravenous»: opener: the hook «تشويقة جديدة للعبة Metroid Ravenous» does not fit 2 l"
+ "reason": "raise ValueError('showcase: the bottom band carries the story lines; a Reel with no lines would leave it empty'); ValueError: showcase: the bottom band carries the story lines; a Reel with no lines would leave it empty"
 }
