@@ -187,8 +187,8 @@
   "sound": "yes: trailer sound from the first shot, split per shot on the server",
   "picture matches the lines": "n/a: shots are picked by the server; the editor reviews the look frames at the ticket"
  },
- "opener_hook": "لعبة God Save\nBirmingham",
- "hook_short": "لعبة God Save\nBirmingham",
+ "opener_hook": "ديفولفر ستنشر لعبة\nبقاء جديدة",
+ "hook_short": "ديفولفر ستنشر لعبة\nبقاء جديدة",
  "platforms": [
   "pc"
  ],
@@ -219,6 +219,10 @@
  ],
  "rerender": {
   "reason": "unreadable_text",
-  "note": "cover hook too long for two lines twice; hook cut to the game name"
- }
+  "note": "the full game name cannot sit on one cover line with an Arabic word; publisher story, hook names the publisher (hook_names)"
+ },
+ "hook_names": [
+  "ديفولفر",
+  "Devolver"
+ ]
 }
