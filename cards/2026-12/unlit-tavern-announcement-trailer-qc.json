@@ -1,0 +1,268 @@
+{
+ "name": "unlit-tavern-announcement-trailer",
+ "out": "cards/2026-12/unlit-tavern-announcement-trailer-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "story file missing: newsroom/stories/2026-12-22-unlit-tavern-announcement-trailer.json"
+  },
+  {
+   "stage": "build gate",
+   "detail": "spoken: write \"spoken\": the story as one paragraph of 2 to 3 Arabic sentences told to a friend, then cut the lines from it in order (Mohammad, 15 Nov 2026)"
+  },
+  {
+   "stage": "build gate",
+   "detail": "reel_check has 6 answers; at least 8 lines of reel-check.md"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 0: unlit-tavern-announcement-trailer.mp4 at 0.0 s: a publisher slate or title card; soft or blurred (3.2); source text: DREAD UNEXPLAINED THE TAVERN; source text: Take the sandwich starving; too dark; no clean moment among 0 candidates, kept"
+  },
+  {
+   "stage": "pace",
+   "detail": "pace: nothing changes for 73.2 s at 0.0 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
+  },
+  {
+   "stage": "lifeless",
+   "detail": "lifeless score 39.1 (still_share 0.332, longest still 5.7 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 0,
+   "step": "frames",
+   "why": "kept: a publisher slate or title card; soft or blurred (3.2); source text: DREAD UNEXPLAINED THE TAVERN; source text: Take the sandwich starving; too dark"
+  }
+ ],
+ "job_to_pass_min": 8.9,
+ "at": "2026-12-22T18:29:51Z",
+ "findings": [],
+ "notes": [
+  "length 73.2 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "pace: nothing changes for 73.2 s at 0.0 (change every 4 s)",
+  "render_job: audio split: not applied, audio as rendered; reason job sets audio_split false",
+  "render_job: lifeless: {\"score\": 39.1, \"still_share\": 0.332, \"longest_still\": 5.7, \"cuts_per_10s\": 2.51, \"held_under_text\": 0.032, \"secs\": 75.7, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}"
+ ],
+ "autofixed": [
+  {
+   "where": "text fit",
+   "rule": "text_fit",
+   "what": "fallback: fallback: the fit left a line empty; the lines kept as written"
+  },
+  {
+   "where": "headline",
+   "rule": "text",
+   "what": "a Latin-only line joined to the line before",
+   "before": "الإعلان عن لعبة الرعب\nThe Unlit Tavern",
+   "after": "الإعلان عن لعبة الرعب The Unlit Tavern"
+  }
+ ],
+ "job_sha": "c56018a72cb7a6b0dfb7d9882112f1e6adbed8ad",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 0.56,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": 1.78,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/unlit-tavern-announcement-trailer-look-1.jpg",
+  "cards/2026-12/unlit-tavern-announcement-trailer-look-2.jpg",
+  "cards/2026-12/unlit-tavern-announcement-trailer-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "trailer",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "pass",
+   "what": ""
+  }
+ },
+ "job_path": "jobs/done/unlit-tavern-announcement-trailer.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.12,
+  "fetch": 0.16,
+  "shots": 0.12,
+  "checks": 0.53,
+  "render": 5.55,
+  "after": 0.83,
+  "job": 7.18
+ },
+ "job_after_autofix": {
+  "render_lane": "server",
+  "skin": "house",
+  "jingle": "launch",
+  "template": "trailer",
+  "theme": "spectacle",
+  "style": "lines",
+  "cut": false,
+  "audio_split": false,
+  "speech_keep": false,
+  "sfx_ok": "one uncut stretch, picture and sound from the same seconds",
+  "layout": "showcase",
+  "showcase_bg": "blur",
+  "showcase_fit": "full",
+  "showcase_rows": 3,
+  "head_size": 76,
+  "person_photo": "none",
+  "subject_person": null,
+  "built_by": "production-2",
+  "track_from_first_shot": true,
+  "story_class": "trailer",
+  "name": "unlit-tavern-announcement-trailer",
+  "story": "2026-12-22-unlit-tavern-announcement-trailer",
+  "game": "The Unlit Tavern",
+  "game_key": "the unlit tavern",
+  "game_short": "The Unlit Tavern",
+  "genre": [
+   "horror",
+   "indie"
+  ],
+  "label": "رسمي",
+  "chip": "رسمي",
+  "kind_news": "trailer",
+  "story_class_why": "trailer hand-over: the official trailer itself, one uncut stretch, its own sound",
+  "headline": "الإعلان عن لعبة الرعب The Unlit Tavern",
+  "source": "المصدر: MystiveDev",
+  "date": "2026-12-22",
+  "texts": {
+   "instagram": "رسمي: الإعلان عن Dread Unexplained: The Unlit Tavern\n\nأعلن استوديو MystiveDev عن لعبة رعب نفسي من منظور الشخص الأول، تساعد فيها جدك على إدارة حانة ريفية نائية، فتطهو وتقدم الطلبات وتنظف بعد الإغلاق، إلى أن تبدأ الأبواب بالانفتاح على أماكن لا يفترض أن تكون موجودة.\n\nاللعبة قادمة إلى PC عبر Steam، ولم يُعلن موعد إصدارها بعد.\n\nالمصدر: MystiveDev\n\n#ألعاب #أخبار_الألعاب #ألعاب_الرعب #TheUnlitTavern",
+   "x": "رسمي: الإعلان عن Dread Unexplained: The Unlit Tavern، لعبة رعب نفسي من منظور الشخص الأول تدير فيها حانة ريفية نائية إلى أن تبدأ أبوابها بالانفتاح على أماكن غريبة. اللعبة قادمة إلى PC ولم يُعلن موعدها.",
+   "threads": "رسمي: الإعلان عن Dread Unexplained: The Unlit Tavern، لعبة رعب نفسي من منظور الشخص الأول تدير فيها حانة ريفية نائية إلى أن تبدأ أبوابها بالانفتاح على أماكن غريبة. اللعبة قادمة إلى PC ولم يُعلن موعدها.\n\nالمصدر: MystiveDev",
+   "reel_x": "رسمي: الإعلان عن Dread Unexplained: The Unlit Tavern، لعبة رعب نفسي من منظور الشخص الأول تدير فيها حانة ريفية نائية إلى أن تبدأ أبوابها بالانفتاح على أماكن غريبة. اللعبة قادمة إلى PC ولم يُعلن موعدها.",
+   "reel_threads": "رسمي: الإعلان عن Dread Unexplained: The Unlit Tavern، لعبة رعب نفسي من منظور الشخص الأول تدير فيها حانة ريفية نائية إلى أن تبدأ أبوابها بالانفتاح على أماكن غريبة. اللعبة قادمة إلى PC ولم يُعلن موعدها.\n\nالمصدر: MystiveDev على Games Press\nhttps://www.gamespress.com/en-US/The-Unlit-Tavern-announced-Steam-page-now-LIVE"
+  },
+  "footage": [
+   {
+    "file": "unlit-tavern-announcement-trailer.mp4",
+    "repo": "live/2026-12-22/unlit-tavern-announcement-trailer.mp4",
+    "own_trailer": true,
+    "published": "2026-12-22",
+    "stream": true
+   }
+  ],
+  "shots": [
+   [
+    "unlit-tavern-announcement-trailer.mp4",
+    0.0,
+    73.2,
+    [
+     [
+      0,
+      0.5
+     ]
+    ]
+   ]
+  ],
+  "lines": [
+   [
+    0,
+    0,
+    [
+     [
+      " ",
+      {}
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    0,
+    "المصدر: MystiveDev",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ],
+  "track": [
+   "unlit-tavern-announcement-trailer.mp4",
+   0.0
+  ],
+  "opener": {
+   "cover_footage": true,
+   "cover_at": [
+    [
+     "unlit-tavern-announcement-trailer.mp4",
+     20.5
+    ]
+   ]
+  },
+  "cover_at": [
+   [
+    "unlit-tavern-announcement-trailer.mp4",
+    20.5
+   ]
+  ],
+  "opener_hook": "رعب جديد\nThe Unlit Tavern",
+  "hook_short": "رعب جديد\nThe Unlit Tavern",
+  "showcase_reason": "the trailer itself at its own width, uncut (step 5B)",
+  "cut_ok": [
+   [
+    "unlit-tavern-announcement-trailer.mp4",
+    0.0,
+    "the whole trailer runs as one uncut stretch; its own scene cuts are part of the trailer"
+   ]
+  ],
+  "drift_ok": [
+   [
+    "unlit-tavern-announcement-trailer.mp4",
+    0.0,
+    "the whole trailer runs as one uncut stretch; its own scene cuts are part of the trailer"
+   ]
+  ],
+  "letterbox_ok": [
+   [
+    "unlit-tavern-announcement-trailer.mp4",
+    0.0,
+    "the whole trailer runs as one uncut stretch; its own scene cuts are part of the trailer"
+   ]
+  ],
+  "reel_check": {
+   "source read and first report noted": "yes: Games Press release and Steam page",
+   "not already posted (ledger find)": "yes: trailer hand-over, nothing live",
+   "footage first, official": "yes: the game's Steam trailer",
+   "sound": "yes: the trailer's own sound",
+   "credit on every clip": "yes",
+   "picture matches the lines": "yes: no story lines"
+  },
+  "out": "cards/2026-12/unlit-tavern-announcement-trailer-reel-v1.mp4",
+  "footage_source": "Steam page trailer \"Official Reveal Trailer\" (app 5846540)",
+  "hook": "رعب جديد\nThe Unlit Tavern",
+  "frame_ok": [
+   [
+    "unlit-tavern-announcement-trailer.mp4",
+    0.0,
+    "the whole trailer runs as one uncut stretch; its own scene cuts are part of the trailer"
+   ]
+  ],
+  "text_fit": {
+   "fitted": true,
+   "result": "fallback"
+  },
+  "stations": {
+   "text_fit": {
+    "result": "fallback",
+    "at": "2026-12-22T18:22:24Z",
+    "what": "fallback: the fit left a line empty; the lines kept as written"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "fallback",
+    "at": "2026-12-22T18:22:24Z",
+    "what": "fallback: the fit left a line empty; the lines kept as written",
+    "station": "text_fit"
+   }
+  ]
+ }
+}
