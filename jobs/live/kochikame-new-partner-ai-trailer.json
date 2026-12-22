@@ -19,7 +19,7 @@
  "max_zoom": 2.0,
  "person_photo": "none",
  "subject_person": null,
- "track_from_first_shot": true,
+ "track_from_first_shot": false,
  "story_class": "trailer",
  "built_by": "production-2",
  "name": "kochikame-new-partner-ai-trailer",
@@ -55,12 +55,10 @@
    "published": "2026-12-20"
   },
   {
-   "file": "kochikame-ai-cover.jpg",
-   "repo": "live/2026-12-22/kochikame-ai-cover.jpg",
-   "kind": "keyart",
-   "subject": true,
-   "shows": "Ryo-san of KochiKame, official trailer end card",
-   "published": "2026-12-20"
+   "file": "kochikame-ai-cover-frame.mp4",
+   "repo": "live/2026-12-22/kochikame-ai-cover-frame.mp4",
+   "published": "2026-12-20",
+   "shows": "Ryo-san of KochiKame, from the official trailer end card"
   }
  ],
  "shots": [
@@ -107,7 +105,13 @@
  "footage_source": "Shueisha Games official X account (ShueishaGamesON), trailer post of 20 Dec; the YouTube copy could not be fetched",
  "showcase_reason": "the trailer itself at its own width, uncut (step 5B)",
  "opener": {
-  "auto": true
+  "cover_footage": true,
+  "cover_at": [
+   [
+    "kochikame-ai-cover-frame.mp4",
+    0.5
+   ]
+  ]
  },
  "opener_hook": "شريكة جديدة\nفي KochiKame",
  "hook_short": "شريكة جديدة\nفي KochiKame",
@@ -143,7 +147,7 @@
   "names match names-ar": "yes: Latin names as printed",
   "picture matches the lines": "yes: no story lines"
  },
- "out": "cards/2026-12/kochikame-new-partner-ai-trailer-reel-v1.mp4",
+ "out": "cards/2026-12/kochikame-new-partner-ai-trailer-reel-v2.mp4",
  "frame_ok": [
   [
    "kochikame-ai-trailer.mp4",
@@ -151,23 +155,15 @@
    "one uncut stretch of the trailer itself, watched whole; step 5B, never trimmed"
   ]
  ],
- "text_fit": {
-  "fitted": true,
-  "result": "fallback"
- },
- "stations": {
-  "text_fit": {
-   "result": "fallback",
-   "at": "2026-12-22T10:35:36Z",
-   "what": "fallback: the fit left a line empty; the lines kept as written"
-  }
- },
- "stations_log": [
-  {
-   "result": "fallback",
-   "at": "2026-12-22T10:35:36Z",
-   "what": "fallback: the fit left a line empty; the lines kept as written",
-   "station": "text_fit"
-  }
- ]
+ "cover_at": [
+  [
+   "kochikame-ai-cover-frame.mp4",
+   0.5
+  ]
+ ],
+ "lowres_ok": "the cover is the official trailer end card, looked at",
+ "rerender": {
+  "reason": "layout",
+  "note": "v1 did not render: the sound was taken from the cover picture file; the cover is now a video frame of the official end card"
+ }
 }
