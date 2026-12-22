@@ -137,5 +137,24 @@
   ]
  ],
  "risk": "routine",
- "risk_note": "the classifier matched the $1,000,000 prize inside the game's premise (game fiction, not a sales or money figure of the news); the Arabic states no amount (p2-reel, 22 Dec)"
+ "risk_note": "the classifier matched the $1,000,000 prize inside the game's premise (game fiction, not a sales or money figure of the news); the Arabic states no amount (p2-reel, 22 Dec)",
+ "text_fit": {
+  "fitted": true,
+  "result": "fallback"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fallback",
+   "at": "2026-12-22T20:25:05Z",
+   "what": "fallback: the fit left a line empty; the lines kept as written"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fallback",
+   "at": "2026-12-22T20:25:05Z",
+   "what": "fallback: the fit left a line empty; the lines kept as written",
+   "station": "text_fit"
+  }
+ ]
 }
