@@ -1,6 +1,6 @@
 {
  "story": "2026-12-22-action-game-maker-g-ver-2-2-online",
- "state": "sent_back",
+ "state": "approved",
  "rounds": [
   {
    "at": "2026-12-22T07:13:27Z",
@@ -35,7 +35,23 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-22T07:13:47Z",
+   "by": "a425ff38",
+   "hash_read": "5511e01ee168438bc5876dfdbaaae59b0339b2c83bc03c45eb05f5cffd4c8322",
+   "claims": 5,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
- "event": "other"
+ "event": "other",
+ "approval": {
+  "id": "ce-5511e01ee168",
+  "hash": "5511e01ee168438bc5876dfdbaaae59b0339b2c83bc03c45eb05f5cffd4c8322",
+  "at": "2026-12-22T07:13:47Z",
+  "by": "a425ff38",
+  "round": 2
+ }
 }
