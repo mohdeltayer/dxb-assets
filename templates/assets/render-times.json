@@ -368138,5 +368138,225 @@
   "sound": "trailer",
   "footage": true,
   "upload_secs": 15.0
+ },
+ {
+  "name": "warframe-record-financial-year-2026-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-22T07:52Z",
+  "stages": {
+   "checks": 5.3,
+   "montage": 36.1,
+   "text": 29.9,
+   "audio": 0.7,
+   "outro": 20.8
+  },
+  "total": 92.9,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-22T07:50Z",
+  "finished_at": "2026-12-22T07:52Z",
+  "render_min": 1.55,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "warframe-tau-trailer-steam.mp4",
+    "start": 6.5,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.73,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 1,
+    "file": "warframe-tau-trailer-steam.mp4",
+    "start": 21.2,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.73,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "warframe-tau-trailer-steam.mp4",
+    "start": 12.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.73,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "warframe-tau-trailer-steam.mp4",
+    "start": 42.2,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.73,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 4,
+    "file": "warframe-tau-trailer-steam.mp4",
+    "start": 66.2,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.73,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 5,
+    "file": "warframe-tau-trailer-steam.mp4",
+    "start": 77.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.73,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 6,
+    "file": "warframe-tau-trailer-steam.mp4",
+    "start": 90.5,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.73,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 7,
+    "file": "warframe-tau-trailer-steam.mp4",
+    "start": 102.84,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.73,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 0.56,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 1.78,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "key art",
+  "cover_rung": "3: official screenshot",
+  "cover_art": "screenshot (Steam, official) https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/230410/ss_29355e0546599c72002b34b42fe952329df61c2e.1920x1080.jpg?t=1796961151",
+  "cover_rule4": "met",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -19.57,
+   "input_tp": -6.78,
+   "gain_db": 5.57,
+   "target": -14.0,
+   "card_untouched_from": 23.533,
+   "result": "fixed",
+   "what": "body -19.6 LUFS, -6.8 dBTP: one gain of +5.57 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 11.1,
+   "still_share": 0.124,
+   "longest_still": 1.3,
+   "cuts_per_10s": 5.98,
+   "held_under_text": 0.004,
+   "secs": 23.4,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 16.3,
+   "shots": 185.9,
+   "checks": 87.3,
+   "render": 221.7,
+   "after": 52.6
+  },
+  "softgate": {
+   "warnings": 12,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 1,
+     "step": "frames",
+     "why": "kept: black; no clear subject (100% empty); soft or blurred (0.0)"
+    },
+    {
+     "kind": "picture",
+     "slot": 3,
+     "step": "frames",
+     "why": "kept: too dark"
+    },
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "frames",
+     "why": "kept: black; no clear subject (100% empty); soft or blurred (0.0)"
+    },
+    {
+     "kind": "picture",
+     "slot": 7,
+     "step": "frames",
+     "why": "kept: too dark"
+    },
+    {
+     "kind": "picture",
+     "slot": 7,
+     "step": "a",
+     "why": "blocked (end slate): moved to warframe-tau-trailer-steam.mp4 at 102.84 s (evenly spaced)"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 564,
+  "queue_wait_secs": 2,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1398,
+  "peak_mem_mb": 2563,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 105173,
+  "peak_disk_mb": 106803,
+  "min_disk_free_mb": 139303,
+  "setup_min": 0.2,
+  "story": "warframe-record-financial-year-2026",
+  "job_sha": "825ecdec2e96d51043b2f7fbd2bfb5f130c8ec73",
+  "dispatches": 1,
+  "sound": "bed:neon_c (numbers Reel: our bed, the trailer track ignored (station F1))",
+  "footage": true
  }
 ]
