@@ -44,54 +44,84 @@
   "hook": "موسم جديد\nفي Aniimo",
   "hook_short": "موسم جديد\nفي Aniimo"
  },
- "jingle": "launch",
+ "jingle": "neon",
  "footage_source": "steam:4126040",
  "footage": [
   {
-   "file": "aniimo-season-2-trailer.mp4",
+   "file": "aniimo-season-2-december-24-update-fresh-gamescom-gameplay-en.mp4",
    "steam": 4126040,
-   "trailer": "Seanson 2",
-   "trailer_id": "4126040",
-   "subject": true,
-   "shows": "Aniimo, official Season 2 trailer"
+   "trailer": "Gamescom Gameplay-en",
+   "start": 0,
+   "seconds": 120,
+   "published": "2030-12-12"
   }
  ],
  "shots": [
   [
-   "aniimo-season-2-trailer.mp4",
-   "auto",
+   "aniimo-season-2-december-24-update-fresh-gamescom-gameplay-en.mp4",
+   2.68,
    2.6,
-   null
+   [
+    [
+     0.0,
+     0.623
+    ]
+   ]
   ],
   [
-   "aniimo-season-2-trailer.mp4",
-   "auto",
+   "aniimo-season-2-december-24-update-fresh-gamescom-gameplay-en.mp4",
+   6.0,
    2.4,
-   null
+   [
+    [
+     0.0,
+     0.496
+    ]
+   ]
   ],
   [
-   "aniimo-season-2-trailer.mp4",
-   "auto",
+   "aniimo-season-2-december-24-update-fresh-gamescom-gameplay-en.mp4",
+   10.0,
    2.6,
-   null
+   [
+    [
+     0.0,
+     0.5
+    ]
+   ]
   ],
   [
-   "aniimo-season-2-trailer.mp4",
-   "auto",
+   "aniimo-season-2-december-24-update-fresh-gamescom-gameplay-en.mp4",
+   14.0,
    2.4,
-   null
+   [
+    [
+     0.0,
+     0.604
+    ]
+   ]
   ],
   [
-   "aniimo-season-2-trailer.mp4",
-   "auto",
+   "aniimo-season-2-december-24-update-fresh-gamescom-gameplay-en.mp4",
+   17.5,
    2.6,
-   null
+   [
+    [
+     0.0,
+     0.982
+    ]
+   ]
   ],
   [
-   "aniimo-season-2-trailer.mp4",
-   "auto",
+   "aniimo-season-2-december-24-update-fresh-gamescom-gameplay-en.mp4",
+   22.0,
    2.4,
-   null
+   [
+    [
+     0.0,
+     0.327
+    ]
+   ]
   ]
  ],
  "lines": [
@@ -151,7 +181,7 @@
  "hook_short": "موسم جديد\nفي Aniimo",
  "showcase_reason": "default layout: opening card, then the trailer at 16:9 with the text in the bands",
  "track": [
-  "aniimo-season-2-trailer.mp4",
+  "aniimo-season-2-december-24-update-fresh-gamescom-gameplay-en.mp4",
   0.0
  ],
  "reel_check": {
@@ -170,5 +200,51 @@
   "footage": "official Season 2 trailer on Steam",
   "music": "the trailer's own sound"
  },
- "out": "cards/2026-12/aniimo-season-2-december-24-update-reel-v1.mp4"
+ "out": "cards/2026-12/aniimo-season-2-december-24-update-reel-v1.mp4",
+ "story_blocks": true,
+ "sound": "neon",
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "stations": {
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-22T09:47:04Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-22T09:47:05Z"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "pass",
+   "at": "2026-12-22T09:47:04Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-22T09:47:05Z",
+   "station": "assets"
+  }
+ ],
+ "freshness": {
+  "assets": [
+   {
+    "file": "aniimo-season-2-trailer.mp4",
+    "kind": "video",
+    "date": "2018-03-03",
+    "how": "steam upload stamp"
+   }
+  ],
+  "latest_release": "2026-09-15",
+  "actions": [
+   "newer official trailer first: «Gamescom Gameplay-en» (2030-12-12); older than the release (2026-09-15): aniimo-season-2-trailer.mp4",
+   "older videos left out (the server picks the shots)"
+  ],
+  "secs": 0.7
+ }
 }
