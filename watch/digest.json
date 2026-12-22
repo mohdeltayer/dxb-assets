@@ -1,881 +1,255 @@
 {
  "schema": 1,
  "file": "digest",
- "generated_at": "2026-12-22T00:52:14Z",
- "seq": 2086,
+ "generated_at": "2026-12-22T01:52:06Z",
+ "seq": 2088,
  "kind": "hourly",
- "since": "2026-12-21T23:52:15Z",
+ "since": "2026-12-22T00:52:14Z",
  "official": [
   {
-   "id": 52793,
-   "source": "Xbox (YouTube)",
-   "source_kind": "youtube",
-   "title": "Cast n Chill - Official Launch Trailer",
-   "url": "https://www.youtube.com/watch?v=2IUyaL-yKjA",
-   "published": "2026-12-22T00:00Z",
-   "first_seen": "2026-12-22T00:10:04Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i3.ytimg.com/vi/2IUyaL-yKjA/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=2IUyaL-yKjA"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 2085,
-   "digest_seq": 2086,
-   "big": false,
-   "footage": [
-    {
-     "link": "https://video.akamai.steamstatic.com/store_trailers/3483740/240568674/d940c681835364d44194d4f17fc0f439a63f1dfa/1750315702/hls_264_master.m3u8?t=1750089746",
-     "from": "steam",
-     "resolution": "1920x1080",
-     "length": 102.8,
-     "job": {
-      "file": "cast-n-chill-official-launch-trailer.mp4",
-      "steam": 3483740,
-      "trailer": "Official Launch Trailer",
-      "start": 0,
-      "seconds": 120,
-      "trailer_id": "3483740"
-     },
-     "decode_clean": true,
-     "checked": true,
-     "logo": "clean"
-    },
-    {
-     "link": "https://video.akamai.steamstatic.com/store_trailers/3483740/704835029/2a32bdfa56f04ea949ede7dd12d5de168ab8af8f/1764549871/hls_264_master.m3u8?t=1764550772",
-     "from": "steam",
-     "resolution": "1920x1080",
-     "length": 63.2,
-     "job": {
-      "file": "cast-n-chill-lake-hunkerdown-update.mp4",
-      "steam": 3483740,
-      "trailer": "Lake Hunkerdown Update",
-      "start": 0,
-      "seconds": 120,
-      "trailer_id": "3483740"
-     }
-    },
-    {
-     "link": "https://video.akamai.steamstatic.com/store_trailers/3483740/970513407/5aff37c94a6ad224cac871afe1b8761156466571/1782970464/hls_264_master.m3u8?t=1782971439",
-     "from": "steam",
-     "resolution": "1920x1080",
-     "length": 50.1,
-     "job": {
-      "file": "cast-n-chill-old-moose-cabin-update.mp4",
-      "steam": 3483740,
-      "trailer": "Old Moose Cabin Update",
-      "start": 0,
-      "seconds": 120,
-      "trailer_id": "3483740"
-     }
-    },
-    {
-     "link": "https://video.akamai.steamstatic.com/store_trailers/3483740/1909447617/0868b9417a7e6070ef7808050cea978df2fb10b1/1757032451/hls_264_master.m3u8?t=1782971440",
-     "from": "steam",
-     "resolution": "1920x1080",
-     "length": 44.9,
-     "job": {
-      "file": "cast-n-chill-autumnwood-lake-update.mp4",
-      "steam": 3483740,
-      "trailer": "Autumnwood Lake Update",
-      "start": 0,
-      "seconds": 120,
-      "trailer_id": "3483740"
-     }
-    }
-   ],
+   "id": 52811,
+   "source": "Blizzard (Google News)",
+   "source_kind": "gnews",
+   "title": "Hotfixes: December 21, 2026 — World of Warcraft - Blizzard News",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE95OWFrWW5RbGo3Y01tbHN0Qklydmk5S1JXYUlzbEFpeUpXUjlkems3LUh4cmlKczR3VDhCZTloOXdWVXZCYlV3X3Z1Z1h4ZUFmTmFvZXJpblN2ckhCdjQydW5uMlFELUZQTERyVy1IT0ZEcGJjV2pQdlV5cnEyTG8?oc=5",
+   "published": "2026-12-22T01:30Z",
+   "first_seen": "2026-12-22T01:35:14Z",
+   "media": [],
+   "breaking_source": false,
+   "breaking_seq": null,
+   "digest_seq": 2088,
+   "big": true,
+   "big_reason": "names World of Warcraft (watch list)",
+   "footage": "none",
    "footage_meta": {
-    "game": "Cast n Chill",
+    "game": "Hotfixes: December 21, 2026",
     "looked": [
-     "Steam (app 3483740)",
-     "https://www.nintendo.com/us/store/products/cast-n-chill-switch/"
-    ],
-    "rejected": []
+     "Steam (no match for 'Hotfixes: December 21, 2026')"
+    ]
    }
+  },
+  {
+   "id": 52810,
+   "source": "Nintendo Japan",
+   "source_kind": "official",
+   "title": "「Hello! インディー」ZUN × トビー・フォックス インタビュー（第2回）",
+   "url": "https://www.nintendo.com/jp/topics/article/b9883556-911d-4859-b695-3bbcad7d6aed",
+   "published": "2026-12-22T01:01Z",
+   "first_seen": "2026-12-22T01:05:14Z",
+   "media": [],
+   "breaking_source": true,
+   "breaking_seq": 2087,
+   "digest_seq": 2088,
+   "big": false
+  },
+  {
+   "id": 52825,
+   "source": "Famitsu",
+   "source_kind": "page",
+   "title": "『moon』30周年記念アンケートが開催。「大好きなキャラクター＆アニマルは？」といった人気投票から、今後の企画につながるかもしれない質問まで用意",
+   "url": "https://www.famitsu.com/article/202612/98154",
+   "published": null,
+   "first_seen": "2026-12-22T01:35:14Z",
+   "media": [],
+   "breaking_source": false,
+   "breaking_seq": null,
+   "digest_seq": 2088,
+   "big": false
+  },
+  {
+   "id": 52834,
+   "source": "Famitsu",
+   "source_kind": "page",
+   "title": "『プラグマタ』カップヌードル衣装のコラボ映像が突如公開。巨大謎肉ヘッドを被ったおしゃれなディアナ（？）",
+   "url": "https://www.famitsu.com/article/202612/98179",
+   "published": null,
+   "first_seen": "2026-12-22T01:50:04Z",
+   "media": [],
+   "breaking_source": false,
+   "breaking_seq": null,
+   "digest_seq": 2088,
+   "big": false
   }
  ],
  "outlets": [
   {
-   "count": 6,
-   "published": "2026-12-21T10:30Z",
-   "title": "Star Wars: Knights of the Old Republic Remake Will Make Changes Based On the Expanded Lore, Including KOTOR 2",
-   "url": "https://www.ign.com/articles/kotor-remake-writing-changes-kotor-2-books",
+   "count": 4,
+   "published": "2026-12-21T17:00Z",
+   "title": "Avatar Legends: The Fighting Game - Official Patch 5 Features Trailer",
+   "url": "https://www.ign.com/videos/avatar-legends-the-fighting-game-official-patch-5-features-trailer",
    "sources": [
     "GoNintendo",
-    "IGN",
-    "IGN Middle East (AR)",
-    "Insider Gaming",
-    "Steam News (hub)",
-    "True Gaming (AR)"
+    "IGN Videos",
+    "Nintendo Everything",
+    "Nintendo Life"
    ],
    "ar_relay": false,
    "media": [
     {
      "type": "image",
-     "url": "https://assets-prd.ignimgs.com/2026/12/13/kotor-2-1797139975596.jpg"
-    }
-   ],
-   "items": [
-    {
-     "source": "IGN",
-     "title": "Star Wars: Knights of the Old Republic Remake Will Make Changes Based On the Expanded Lore, Including KOTOR 2",
-     "url": "https://www.ign.com/articles/kotor-remake-writing-changes-kotor-2-books",
-     "published": "2026-12-21T10:30Z"
-    },
-    {
-     "source": "Steam News (hub)",
-     "title": "Star Wars: Knights of the Old Republic Remake Will Make Changes Based On the Expanded Lore, Including KOTOR 2",
-     "url": "https://store.steampowered.com/news/group/9869/view/431946223142831499",
-     "published": "2026-12-21T11:05Z"
-    },
-    {
-     "source": "IGN Middle East (AR)",
-     "title": "ريميك Star Wars: Knights of the Old Republic سيُجري تغييرات مستوحاة من القصص الموسعة بما فيها KOTOR 2",
-     "url": "https://me.ign.com/ar/star-wars-knights-of-the-old-republic-remake/198585/rymyk-star-wars-knights-of-the-old-republic-syujry-tgyyrt-mstwh-mn-lqss-lmws-bm-fyh-kotor-2",
-     "published": "2026-12-21T11:16Z"
-    },
-    {
-     "source": "True Gaming (AR)",
-     "title": "مطوّر ريميك Star Wars: Knights of the Old Republic Remake يتحدّث عن التغييرات والهدف منها",
-     "url": "https://www.true-gaming.net/home/646218/%d9%85%d8%b7%d9%88%d9%91%d8%b1-%d8%b1%d9%8a%d9%85%d9%8a%d9%83-star-wars-knights-of-the-old-republic-remake-%d9%8a%d8%aa%d8%ad%d8%af%d9%91%d8%ab-%d8%b9%d9%86-%d8%a7%d9%84%d8%aa%d8%ba%d9%8a%d9%8a%d8%b1/",
-     "published": "2026-12-21T12:27Z"
-    },
-    {
-     "source": "Insider Gaming",
-     "title": "Star Wars: KOTOR Remake Was “Rewritten From Scratch”",
-     "url": "https://insider-gaming.com/star-wars-kotor-remake-rewritten/",
-     "published": "2026-12-21T23:39Z"
-    },
-    {
-     "source": "GoNintendo",
-     "title": "Star Wars: Knights of the Old Republic Remake has been \"rewritten from scratch,\" but not with the \"intention of changing\" what you remember, says co-director",
-     "url": "https://gonintendo.com/contents/68430-star-wars-knights-of-the-old-republic-remake-has-been-rewritten-from-scratch-but-not",
-     "published": "2026-12-21T23:55Z"
-    }
-   ],
-   "big": true,
-   "big_reason": "4 outlets within 2 hours; names Star Wars (watch list)",
-   "footage": "none",
-   "footage_meta": {
-    "game": "Star Wars: KOTOR Remake Was “Rewritten From Scratch”",
-    "looked": [
-     "Steam (no match for 'Star Wars: KOTOR Remake Was “Rewritten From Scratch”')"
-    ]
-   }
-  },
-  {
-   "count": 5,
-   "published": "2026-12-21T05:45Z",
-   "title": "Capcom Discounts Monster Hunter Stories 3 To Celebrate Spin-Off Series Surpassing Five Million Sales",
-   "url": "https://www.nintendolife.com/news/2026/12/capcom-discounts-monster-hunter-stories-3-to-celebrate-spin-off-series-surpassing-five-million-sales",
-   "sources": [
-    "GoNintendo",
-    "Nintendo Life",
-    "Steam News (hub)",
-    "True Gaming (AR)",
-    "VGA4A (AR)"
-   ],
-   "ar_relay": false,
-   "media": [
-    {
-     "type": "image",
-     "url": "https://images.nintendolife.com/c1eec9049c62f/small.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://images.nintendolife.com/c1eec9049c62f/large.jpg"
-    }
-   ],
-   "items": [
-    {
-     "source": "Nintendo Life",
-     "title": "Capcom Discounts Monster Hunter Stories 3 To Celebrate Spin-Off Series Surpassing Five Million Sales",
-     "url": "https://www.nintendolife.com/news/2026/12/capcom-discounts-monster-hunter-stories-3-to-celebrate-spin-off-series-surpassing-five-million-sales",
-     "published": "2026-12-21T05:45Z"
-    },
-    {
-     "source": "GoNintendo",
-     "title": "Monster Hunter Stories franchise reaches 5 million sold",
-     "url": "https://gonintendo.com/contents/68414-monster-hunter-stories-franchise-reaches-5-million-sold",
-     "published": "2026-12-21T06:37Z"
-    },
-    {
-     "source": "True Gaming (AR)",
-     "title": "سلسلة العاب Monster Hunter Stories تصل حاجز الـ5 مليون نسخة مباعة",
-     "url": "https://www.true-gaming.net/home/646237/%d8%b3%d9%84%d8%b3%d9%84%d8%a9-%d8%a7%d9%84%d8%b9%d8%a7%d8%a8-monster-hunter-stories-%d8%aa%d8%b5%d9%84-%d8%ad%d8%a7%d8%ac%d8%b2-%d8%a7%d9%84%d9%805-%d9%85%d9%84%d9%8a%d9%88%d9%86-%d9%86%d8%b3%d8%ae/",
-     "published": "2026-12-21T14:17Z"
-    },
-    {
-     "source": "VGA4A (AR)",
-     "title": "سلسلة Halo تتجاوز 90 مليون نسخة مباعة وإنجاز مميز آخر 5 سنوات!",
-     "url": "https://www.vga4a.com/archives/343786",
-     "published": "2026-12-21T16:22Z"
-    },
-    {
-     "source": "Steam News (hub)",
-     "title": "The Monster Hunter Stories series surpassed 5 million copies sold across three entries",
-     "url": "https://store.steampowered.com/news/group/6070552/view/617719704881989342",
-     "published": "2026-12-21T23:21Z"
-    }
-   ],
-   "big": true,
-   "big_reason": "names Monster Hunter (watch list)",
-   "footage": "none",
-   "footage_meta": {
-    "game": "Monster Hunter Stories franchise reaches 5 million sold",
-    "looked": [
-     "Steam (no match for 'Monster Hunter Stories franchise reaches 5 million sold')"
-    ]
-   }
-  },
-  {
-   "count": 4,
-   "published": "2026-12-21T18:11Z",
-   "title": "New Bungie boss says 2027 ‘begins the journey to bring Destiny’s future into reality’ after live-service updates ended 6 months ago",
-   "url": "https://www.destructoid.com/new-bungie-boss-2027-journey-bring-destiny-future-reality/",
-   "sources": [
-    "Destructoid",
-    "PC Gamer",
-    "Steam News (hub)",
-    "TweakTown"
-   ],
-   "ar_relay": false,
-   "media": [
-    {
-     "type": "image",
-     "url": "https://www.destructoid.com/wp-content/uploads/2025/12/Stasis-Beyond-Light-Guardians-Destiny-2-D2-1200px.jpg?quality=89&w=840&resize=1024%2C576"
-    },
-    {
-     "type": "image",
-     "url": "https://www.destructoid.com/wp-content/uploads/2026/11/Marathon_Symbiosis_Destroyer_Art_FULL_3840x2160-1.jpg?quality=89&w=840&resize=1024%2C576"
-    }
-   ],
-   "items": [
-    {
-     "source": "Destructoid",
-     "title": "New Bungie boss says 2027 ‘begins the journey to bring Destiny’s future into reality’ after live-service updates ended 6 months ago",
-     "url": "https://www.destructoid.com/new-bungie-boss-2027-journey-bring-destiny-future-reality/",
-     "published": "2026-12-21T18:11Z"
-    },
-    {
-     "source": "PC Gamer",
-     "title": "'Next year begins the journey to bring Destiny's future into reality,' Bungie head of product says, and he's pretty upbeat about Marathon too",
-     "url": "https://www.pcgamer.com/games/fps/next-year-begins-the-journey-to-bring-destinys-future-into-reality-bungie-head-of-product-says-and-hes-pretty-upbeat-about-marathon-too/",
-     "published": "2026-12-21T22:16Z"
-    },
-    {
-     "source": "Steam News (hub)",
-     "title": "'Next year begins the journey to bring Destiny's future into reality,' Bungie head of product says, and he's pretty upbeat about Marathon too",
-     "url": "https://store.steampowered.com/news/group/1850/view/240543238432229178",
-     "published": "2026-12-21T22:25Z"
-    },
-    {
-     "source": "TweakTown",
-     "title": "Bungie hints at Destiny's future beyond Destiny 2, says work begins in 2027",
-     "url": "https://www.tweaktown.com/rss/click/news/115403/?c=news-mf",
-     "published": "2026-12-22T00:36Z"
-    }
-   ],
-   "big": true,
-   "big_reason": "names Destiny (watch list)",
-   "footage": "none",
-   "footage_meta": {
-    "game": "",
-    "looked": [
-     "Steam (no match for '')"
-    ]
-   }
-  },
-  {
-   "count": 4,
-   "published": "2026-12-21T11:24Z",
-   "title": "Noah Jupe's Mystery Role in Avengers: Secret Wars Might Have Just Been Confirmed",
-   "url": "https://www.ign.com/articles/noah-jupes-mystery-role-in-avengers-secret-wars-might-have-just-been-confirmed",
-   "sources": [
-    "IGN",
-    "IGN Middle East (AR)",
-    "IGN Middle East (EN)",
-    "Tbreak (Gulf)"
-   ],
-   "ar_relay": false,
-   "media": [
-    {
-     "type": "image",
-     "url": "https://assets-prd.ignimgs.com/2026/12/21/noah-1797852195288.jpg"
-    }
-   ],
-   "items": [
-    {
-     "source": "IGN",
-     "title": "Noah Jupe's Mystery Role in Avengers: Secret Wars Might Have Just Been Confirmed",
-     "url": "https://www.ign.com/articles/noah-jupes-mystery-role-in-avengers-secret-wars-might-have-just-been-confirmed",
-     "published": "2026-12-21T11:24Z"
-    },
-    {
-     "source": "IGN Middle East (EN)",
-     "title": "Noah Jupe's Mystery Role in Avengers: Secret Wars Might Have Just Been Confirmed",
-     "url": "https://me.ign.com/en/avengers-doomsday/250761/noah-jupes-mystery-role-in-avengers-secret-wars-might-have-just-been-confirmed",
-     "published": "2026-12-21T11:24Z"
-    },
-    {
-     "source": "IGN",
-     "title": "Popular Avengers: Doomsday Theory Explains How One Character Might Return in Secret Wars",
-     "url": "https://www.ign.com/articles/popular-avengers-doomsday-theory-explains-how-one-character-might-return-in-secret-wars",
-     "published": "2026-12-21T18:59Z"
-    },
-    {
-     "source": "Tbreak (Gulf)",
-     "title": "Noah Jupe Reportedly Plays Franklin Richards in Avengers: Secret Wars",
-     "url": "https://tbreak.com/avengers-secret-wars-noah-jupe-franklin-richards/",
-     "published": "2026-12-21T19:32Z"
-    },
-    {
-     "source": "IGN Middle East (AR)",
-     "title": "نظرية شائعة حول Avengers: Doomsday تفسّر كيف أن إحدى الشخصيات قد تعود في Secret Wars",
-     "url": "https://me.ign.com/ar/avengers-doomsday/198600/nzry-shy-hwl-avengers-doomsday-tfswr-kyf-n-hd-lshkhsyt-qd-twd-fy-secret-wars",
-     "published": "2026-12-21T20:24Z"
-    },
-    {
-     "source": "IGN",
-     "title": "Avengers: Doomsday Marketing Confirms Spoilery Fates of Various Marvel Heroes and Gives Hope for the Return of a Dead Character",
-     "url": "https://www.ign.com/articles/avengers-doomsday-marketing-confirms-spoilery-fates-of-various-marvel-heroes-and-gives-hope-for-the-return-of-a-dead-character",
-     "published": "2026-12-21T22:12Z"
-    }
-   ],
-   "big": true,
-   "big_reason": "3 outlets within 2 hours; names Marvel (watch list)",
-   "footage": "none",
-   "footage_meta": {
-    "game": "Noah Jupe's Mystery Role in Avengers: Secret Wars Might Have Just Been Confirmed",
-    "looked": [
-     "Steam (no match for \"Noah Jupe's Mystery Role in Avengers: Secret Wars Might Have Just Been Confirmed\")"
-    ]
-   }
-  },
-  {
-   "count": 2,
-   "published": "2026-12-21T20:04Z",
-   "title": "Doom studio head shoots down talk of a Fallout FPS, but confirms id Software once toyed with ideas for a new Perfect Dark game",
-   "url": "https://www.eurogamer.net/doom-studio-head-fallout-fps-perfect-dark",
-   "sources": [
-    "Eurogamer",
-    "Kotaku"
-   ],
-   "ar_relay": false,
-   "media": [
-    {
-     "type": "image",
-     "url": "https://assetsio.gnwcdn.com/close-up-of-Joanna-Dark-from-Perfect-Dark.jfif?width=690&quality=85&format=jpg&auto=webp"
-    }
-   ],
-   "items": [
-    {
-     "source": "Eurogamer",
-     "title": "Doom studio head shoots down talk of a Fallout FPS, but confirms id Software once toyed with ideas for a new Perfect Dark game",
-     "url": "https://www.eurogamer.net/doom-studio-head-fallout-fps-perfect-dark",
-     "published": "2026-12-21T20:04Z"
-    },
-    {
-     "source": "Kotaku",
-     "title": "Doom Maker Id Software Confirms It Explored Making A Perfect Dark Reboot",
-     "url": "https://kotaku.com/doom-maker-id-software-confirms-it-explored-making-a-perfect-dark-reboot-2001011804",
-     "published": "2026-12-21T23:45Z"
-    }
-   ],
-   "big": true,
-   "big_reason": "names Fallout (watch list)",
-   "footage": "none",
-   "footage_meta": {
-    "game": "Doom Maker Id Software Confirms It Explored Making A Perfect Dark Reboot",
-    "looked": [
-     "Steam (no match for 'Doom Maker Id Software Confirms It Explored Making A Perfect Dark Reboot')"
-    ]
-   }
-  },
-  {
-   "count": 1,
-   "published": "2026-12-22T00:18Z",
-   "title": "GTA 6 Pokes Fun At Fans With Self-Aware NPC Conspiracy",
-   "url": "https://www.thegamer.com/gta-6-grand-theft-auto-easter-egg-npc/",
-   "sources": [
-    "TheGamer"
-   ],
-   "ar_relay": false,
-   "media": [
-    {
-     "type": "image",
-     "url": "https://static0.thegamerimages.com/wordpress/wp-content/uploads/2026/12/gta-6-cal-in-front-of-a-murderboard-cpiracy.jpg"
-    }
-   ],
-   "items": [
-    {
-     "source": "TheGamer",
-     "title": "GTA 6 Pokes Fun At Fans With Self-Aware NPC Conspiracy",
-     "url": "https://www.thegamer.com/gta-6-grand-theft-auto-easter-egg-npc/",
-     "published": "2026-12-22T00:18Z"
-    }
-   ],
-   "big": true,
-   "big_reason": "names GTA (watch list)",
-   "footage": "none",
-   "footage_meta": {
-    "game": "GTA 6 Pokes Fun At Fans With Self-Aware NPC Conspiracy",
-    "looked": [
-     "Steam (no match for 'GTA 6 Pokes Fun At Fans With Self-Aware NPC Conspiracy')"
-    ]
-   }
-  },
-  {
-   "count": 1,
-   "published": "2026-12-22T00:13Z",
-   "title": "PlayStation Plus Gamers Can Grab A Free 85-Hour Square Enix Masterpiece Now",
-   "url": "https://store.steampowered.com/news/group/38666666/view/759583093144160130",
-   "sources": [
-    "Steam News (hub)"
-   ],
-   "ar_relay": false,
-   "media": [
-    {
-     "type": "image",
-     "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/07/playstation-plus-free-games-lineup-august-2026-update.jpg"
-    }
-   ],
-   "items": [
-    {
-     "source": "Steam News (hub)",
-     "title": "PlayStation Plus Gamers Can Grab A Free 85-Hour Square Enix Masterpiece Now",
-     "url": "https://store.steampowered.com/news/group/38666666/view/759583093144160130",
-     "published": "2026-12-22T00:13Z"
-    }
-   ],
-   "big": true,
-   "big_reason": "names PlayStation (watch list)",
-   "footage": "none",
-   "footage_meta": {
-    "game": "PlayStation Plus Gamers Can Grab A Free 85-Hour Square Enix Masterpiece Now",
-    "looked": [
-     "Steam (no match for 'PlayStation Plus Gamers Can Grab A Free 85-Hour Square Enix Masterpiece Now')"
-    ]
-   }
-  },
-  {
-   "count": 1,
-   "published": "2026-12-21T23:41Z",
-   "title": "GTA 6's Mandy Actor on the Game's Secrecy",
-   "url": "https://www.ign.com/videos/gta-6s-mandy-actor-on-the-games-secrecy",
-   "sources": [
-    "IGN Videos"
-   ],
-   "ar_relay": false,
-   "media": [
-    {
-     "type": "image",
-     "url": "https://assets-prd.ignimgs.com/2026/12/21/screenshot-2026-12-21-at-3-41-19-pm-1797896481418.png"
+     "url": "https://assets-prd.ignimgs.com/2026/12/16/avatarlegendsthefightinggamepatch5-0featurestrailer-ign-blogroll-1797437759200.jpg"
     }
    ],
    "items": [
     {
      "source": "IGN Videos",
-     "title": "GTA 6's Mandy Actor on the Game's Secrecy",
-     "url": "https://www.ign.com/videos/gta-6s-mandy-actor-on-the-games-secrecy",
-     "published": "2026-12-21T23:41Z"
+     "title": "Avatar Legends: The Fighting Game - Official Patch 5 Features Trailer",
+     "url": "https://www.ign.com/videos/avatar-legends-the-fighting-game-official-patch-5-features-trailer",
+     "published": "2026-12-21T17:00Z"
+    },
+    {
+     "source": "Nintendo Everything",
+     "title": "Avatar Legends: The Fighting Game 5.0 update out now, patch notes – new DLC, Nintendo Switch 2 cross-play, balance adjustments, more",
+     "url": "https://nintendoeverything.com/avatar-legends-the-fighting-game-5-0-update-out-now-patch-notes-new-dlc-nintendo-switch-2-cross-play-balance-adjustments-more/",
+     "published": "2026-12-21T17:44Z"
+    },
+    {
+     "source": "GoNintendo",
+     "title": "AVATAR LEGENDS: The Fighting Game \"Patch 5.0\" Now Live",
+     "url": "https://gonintendo.com/contents/68427-avatar-legends-the-fighting-game-patch-5-0-now-live",
+     "published": "2026-12-21T19:42Z"
+    },
+    {
+     "source": "Nintendo Life",
+     "title": "Avatar Legends: The Fighting Game Gets Switch 2 Crossplay And Much More In Patch 5.0",
+     "url": "https://www.nintendolife.com/news/2026/12/avatar-legends-the-fighting-game-gets-switch-2-crossplay-and-much-more-in-patch-5-0",
+     "published": "2026-12-22T01:30Z"
     }
    ],
-   "big": true,
-   "big_reason": "names GTA (watch list)",
+   "big": false,
    "footage": [
     {
-     "link": "https://assets.ign.com/videos/mediaconvert/2026/12/21/2560/ba477c18-291d-4cc1-a8f2-0b83a320aedc-1797896522.mp4",
+     "link": "https://assets.ign.com/videos/mediaconvert/2026/12/16/1920/33b84f3c-e60d-4e9d-971b-bbfcd70e61b1-1797436584.mp4",
      "from": "ign",
-     "resolution": "810x1440",
-     "length": 37.65,
+     "resolution": "1920x1080",
+     "length": 98.87,
      "job": {
-      "file": "gta-6s-mandy-actor-on-the-games-secrecy-ign.mp4",
-      "url": "https://assets.ign.com/videos/mediaconvert/2026/12/21/2560/ba477c18-291d-4cc1-a8f2-0b83a320aedc-1797896522.mp4",
+      "file": "avatar-legends-the-fighting-game-ign.mp4",
+      "url": "https://assets.ign.com/videos/mediaconvert/2026/12/16/1920/33b84f3c-e60d-4e9d-971b-bbfcd70e61b1-1797436584.mp4",
       "referer": "https://www.ign.com/"
      },
-     "page": "https://www.ign.com/videos/gta-6s-mandy-actor-on-the-games-secrecy",
+     "page": "https://www.ign.com/videos/avatar-legends-the-fighting-game-official-tagah-character-trailer",
      "decode_clean": true,
      "checked": true,
      "logo": "clean"
+    },
+    {
+     "link": "https://assets.ign.com/videos/mediaconvert/2026/12/16/1920/801a9564-02ad-444f-986b-dbae931b3881-1797437805.mp4",
+     "from": "ign",
+     "resolution": "1920x1080",
+     "length": 70.88,
+     "job": {
+      "file": "avatar-legends-the-fighting-game-ign.mp4",
+      "url": "https://assets.ign.com/videos/mediaconvert/2026/12/16/1920/801a9564-02ad-444f-986b-dbae931b3881-1797437805.mp4",
+      "referer": "https://www.ign.com/"
+     },
+     "page": "https://www.ign.com/videos/avatar-legends-the-fighting-game-official-patch-5-features-trailer"
+    },
+    {
+     "link": "https://video.akamai.steamstatic.com/store_trailers/2424420/2013296766/994678112893e3d665ced6b4d210e7a23f5129d6/1790802500/hls_264_master.m3u8?t=1790807747",
+     "from": "steam",
+     "resolution": "1920x1080",
+     "length": 285.5,
+     "job": {
+      "file": "avatar-legends-the-fighting-game-building-the-roster.mp4",
+      "steam": 2424420,
+      "trailer": "Building the Roster",
+      "start": 0,
+      "seconds": 120,
+      "trailer_id": "2424420"
+     }
+    },
+    {
+     "link": "https://video.akamai.steamstatic.com/store_trailers/2424420/984963148/0cdb59cdd52da9c94434578f2c41d33eeda3c2e6/1790803520/hls_264_master.m3u8?t=1790807747",
+     "from": "steam",
+     "resolution": "1920x1080",
+     "length": 276.9,
+     "job": {
+      "file": "avatar-legends-the-fighting-game-elements.mp4",
+      "steam": 2424420,
+      "trailer": "Elements",
+      "start": 0,
+      "seconds": 120,
+      "trailer_id": "2424420"
+     }
     }
    ],
    "footage_meta": {
-    "game": "GTA 6's Mandy Actor on the Game's Secrecy",
+    "game": "Avatar Legends: The Fighting Game",
     "looked": [
-     "IGN https://www.ign.com/videos/gta-6s-mandy-actor-on-the-games-secrecy",
-     "Steam (no match for \"GTA 6's Mandy Actor on the Game's Secrecy\")"
+     "IGN https://www.ign.com/videos/avatar-legends-the-fighting-game-official-patch-5-features-trailer",
+     "IGN https://www.ign.com/videos/avatar-legends-the-fighting-game-official-tagah-character-trailer",
+     "Steam (app 2424420)"
     ],
     "rejected": []
    }
   },
   {
-   "count": 1,
-   "published": "2026-12-21T23:11Z",
-   "title": "Avengers: Doomsday Plot Is a Little Too Similar to Super Smash Bros. Brawl's Story Mode, Fans Say",
-   "url": "https://www.ign.com/articles/avengers-doomsday-plot-is-a-little-too-similar-to-super-smash-bros-brawls-story-mode-fans-say",
-   "sources": [
-    "IGN"
-   ],
-   "ar_relay": false,
-   "media": [
-    {
-     "type": "image",
-     "url": "https://assets-prd.ignimgs.com/2026/12/21/avengers-smash-bros-1797893698648.png"
-    }
-   ],
-   "items": [
-    {
-     "source": "IGN",
-     "title": "Avengers: Doomsday Plot Is a Little Too Similar to Super Smash Bros. Brawl's Story Mode, Fans Say",
-     "url": "https://www.ign.com/articles/avengers-doomsday-plot-is-a-little-too-similar-to-super-smash-bros-brawls-story-mode-fans-say",
-     "published": "2026-12-21T23:11Z"
-    }
-   ],
-   "big": true,
-   "big_reason": "names Smash Bros (watch list)",
-   "footage": "none",
-   "footage_meta": {
-    "game": "",
-    "looked": [
-     "Steam (no match for '')"
-    ]
-   }
-  },
-  {
    "count": 3,
-   "published": "2026-12-21T14:03Z",
-   "title": "PlayStation Deletes Tweet About Physical Games After Getting Mega-Ratioed",
-   "url": "https://www.gamespot.com/articles/playstation-deletes-tweet-about-physical-games-after-getting-mega-ratioed/",
+   "published": "2026-12-21T19:16Z",
+   "title": "Update available for Divinity: Original Sin 2",
+   "url": "https://gonintendo.com/contents/68425-update-available-for-divinity-original-sin-2",
    "sources": [
-    "GameSpot",
-    "IGN",
-    "Kotaku"
+    "GoNintendo",
+    "Nintendo Life",
+    "Siliconera"
    ],
    "ar_relay": false,
    "media": [
     {
      "type": "image",
-     "url": "https://www.gamespot.com/wp-content/uploads/2026/12/PS.png?w=300"
+     "url": "https://gonintendo.com/attachments/image/90446/file/medium-281efe4f19a05f565927bf1a647c9485.jpg"
     }
    ],
    "items": [
     {
-     "source": "GameSpot",
-     "title": "PlayStation Deletes Tweet About Physical Games After Getting Mega-Ratioed",
-     "url": "https://www.gamespot.com/articles/playstation-deletes-tweet-about-physical-games-after-getting-mega-ratioed/",
-     "published": "2026-12-21T14:03Z"
+     "source": "GoNintendo",
+     "title": "Update available for Divinity: Original Sin 2",
+     "url": "https://gonintendo.com/contents/68425-update-available-for-divinity-original-sin-2",
+     "published": "2026-12-21T19:16Z"
     },
     {
-     "source": "IGN",
-     "title": "Playstation Deletes Nostalgic Christmas Tweet After Backlash Over Physical Games",
-     "url": "https://www.ign.com/articles/playstation-deletes-nostalgic-christmas-tweet-after-backlash-over-physical-games",
-     "published": "2026-12-21T20:44Z"
+     "source": "Siliconera",
+     "title": "Divinity: Original Sin 2 Gets Cross-Generation Multiplayer",
+     "url": "https://www.siliconera.com/divinity-original-sin-2-gets-cross-generation-multiplayer/",
+     "published": "2026-12-21T21:00Z"
     },
     {
-     "source": "Kotaku",
-     "title": "PlayStation Deletes Christmas Tweet Referencing Physical Games As Backlash To Sony Killing Discs Shows No Signs Of Stopping",
-     "url": "https://kotaku.com/playstation-deletes-christmas-tweet-referencing-physical-games-as-backlash-to-sony-killing-discs-shows-no-signs-of-stopping-2001011797",
-     "published": "2026-12-21T23:19Z"
+     "source": "Nintendo Life",
+     "title": "Divinity: Original Sin 2 Adds Cross-Gen Multiplayer In Surprise Game Update",
+     "url": "https://www.nintendolife.com/news/2026/12/divinity-original-sin-2-adds-cross-gen-multiplayer-in-surprise-game-update",
+     "published": "2026-12-22T00:55Z"
     }
    ],
    "big": false
   },
   {
-   "count": 1,
-   "published": "2026-12-22T00:40Z",
-   "title": "縁起が良さそう！「ちいかわ」お正月限定ノベルティ「5円なうさぎマスコット」が公式通販ちいかわマーケットにて2027年1月5日より配布",
-   "url": "https://www.inside-games.jp/article/2026/12/22/193128.html",
+   "count": 2,
+   "published": "2026-12-21T23:00Z",
+   "title": "Fashion Mall Story releasing on Nintendo Switch 2 and Switch this week",
+   "url": "https://nintendoeverything.com/fashion-mall-story-releasing-on-nintendo-switch-2-and-switch-this-week/",
    "sources": [
-    "Inside Games (JP)"
-   ],
-   "ar_relay": false,
-   "media": [],
-   "items": [
-    {
-     "source": "Inside Games (JP)",
-     "title": "縁起が良さそう！「ちいかわ」お正月限定ノベルティ「5円なうさぎマスコット」が公式通販ちいかわマーケットにて2027年1月5日より配布",
-     "url": "https://www.inside-games.jp/article/2026/12/22/193128.html",
-     "published": "2026-12-22T00:40Z"
-    }
-   ],
-   "big": false
-  },
-  {
-   "count": 1,
-   "published": "2026-12-22T00:30Z",
-   "title": "「ゴジラ」がプラスチックモデルキットで登場！1991年Ver.を再現、ボディに皮膚パーツを貼り付けていく独特構造",
-   "url": "https://www.inside-games.jp/article/2026/12/22/193127.html",
-   "sources": [
-    "Inside Games (JP)"
-   ],
-   "ar_relay": false,
-   "media": [],
-   "items": [
-    {
-     "source": "Inside Games (JP)",
-     "title": "「ゴジラ」がプラスチックモデルキットで登場！1991年Ver.を再現、ボディに皮膚パーツを貼り付けていく独特構造",
-     "url": "https://www.inside-games.jp/article/2026/12/22/193127.html",
-     "published": "2026-12-22T00:30Z"
-    }
-   ],
-   "big": false
-  },
-  {
-   "count": 1,
-   "published": "2026-12-22T00:17Z",
-   "title": "Physical Media Sales Are the Highest They've Been in Years - IGN Daily Fix",
-   "url": "https://www.ign.com/videos/physical-media-sales-are-the-highest-theyve-been-in-years-ign-daily-fix",
-   "sources": [
-    "IGN Videos"
+    "GoNintendo",
+    "Nintendo Everything"
    ],
    "ar_relay": false,
    "media": [
     {
      "type": "image",
-     "url": "https://assets-prd.ignimgs.com/2026/12/22/gettyimages-2186493403-1785487186283-1797898607419.jpg"
-    }
-   ],
-   "items": [
-    {
-     "source": "IGN Videos",
-     "title": "Physical Media Sales Are the Highest They've Been in Years - IGN Daily Fix",
-     "url": "https://www.ign.com/videos/physical-media-sales-are-the-highest-theyve-been-in-years-ign-daily-fix",
-     "published": "2026-12-22T00:17Z"
-    }
-   ],
-   "big": false
-  },
-  {
-   "count": 1,
-   "published": "2026-12-22T00:15Z",
-   "title": "プレバンでガンプラ3商品が再販！「クロスボーン・ガンダムＸ－０フルクロス」や「デナン・ゲー」も",
-   "url": "https://www.inside-games.jp/article/2026/12/22/193126.html",
-   "sources": [
-    "Inside Games (JP)"
-   ],
-   "ar_relay": false,
-   "media": [],
-   "items": [
-    {
-     "source": "Inside Games (JP)",
-     "title": "プレバンでガンプラ3商品が再販！「クロスボーン・ガンダムＸ－０フルクロス」や「デナン・ゲー」も",
-     "url": "https://www.inside-games.jp/article/2026/12/22/193126.html",
-     "published": "2026-12-22T00:15Z"
-    }
-   ],
-   "big": false
-  },
-  {
-   "count": 1,
-   "published": "2026-12-22T00:00Z",
-   "title": "Review: Silver Palace (PS5) - Sherlock Holmes Goes Gacha in This Surprisingly Good RPG",
-   "url": "https://www.pushsquare.com/reviews/ps5/silver-palace",
-   "sources": [
-    "Push Square"
-   ],
-   "ar_relay": false,
-   "media": [
-    {
-     "type": "image",
-     "url": "https://images.pushsquare.com/reviews/ps5/silver-palace/small.jpg"
+     "url": "https://nintendoeverything.com/wp-content/uploads/Fashion-Mall-Story-150x84.jpg"
     },
     {
      "type": "image",
-     "url": "https://images.pushsquare.com/reviews/ps5/silver-palace/large.jpg"
+     "url": "https://nintendoeverything.com/wp-content/uploads/Fashion-Mall-Story.jpg"
     }
    ],
    "items": [
     {
-     "source": "Push Square",
-     "title": "Review: Silver Palace (PS5) - Sherlock Holmes Goes Gacha in This Surprisingly Good RPG",
-     "url": "https://www.pushsquare.com/reviews/ps5/silver-palace",
-     "published": "2026-12-22T00:00Z"
-    }
-   ],
-   "big": false
-  },
-  {
-   "count": 1,
-   "published": "2026-12-22T00:00Z",
-   "title": "「GATE OF GATES」は，戦略が勝利につながるストラテジーディフェンスゲーム。ダークで重厚なストーリーにも注目［プレイレポ］",
-   "url": "https://www.4gamer.net/games/059/G105911/20261218019/",
-   "sources": [
-    "4Gamer (JP)"
-   ],
-   "ar_relay": false,
-   "media": [],
-   "items": [
-    {
-     "source": "4Gamer (JP)",
-     "title": "「GATE OF GATES」は，戦略が勝利につながるストラテジーディフェンスゲーム。ダークで重厚なストーリーにも注目［プレイレポ］",
-     "url": "https://www.4gamer.net/games/059/G105911/20261218019/",
-     "published": "2026-12-22T00:00Z"
-    }
-   ],
-   "big": false
-  },
-  {
-   "count": 1,
-   "published": "2026-12-22T00:00Z",
-   "title": "メモリ16GB版GeForce RTX 5060 Ti搭載のサイコム製ゲームPC計6製品が「FFXIV 白銀のワンダラー」の推奨認定を取得",
-   "url": "https://www.4gamer.net/games/148/G014821/20261221036/",
-   "sources": [
-    "4Gamer (JP)"
-   ],
-   "ar_relay": false,
-   "media": [],
-   "items": [
-    {
-     "source": "4Gamer (JP)",
-     "title": "メモリ16GB版GeForce RTX 5060 Ti搭載のサイコム製ゲームPC計6製品が「FFXIV 白銀のワンダラー」の推奨認定を取得",
-     "url": "https://www.4gamer.net/games/148/G014821/20261221036/",
-     "published": "2026-12-22T00:00Z"
-    }
-   ],
-   "big": false
-  },
-  {
-   "count": 1,
-   "published": "2026-12-22T00:00Z",
-   "title": "FortiGateの保護を最新の状態に維持する「NGFWサービスバンドル」",
-   "url": "https://ascii.jp/elem/000/004/462/4462618/?rss",
-   "sources": [
-    "ASCII (JP)"
-   ],
-   "ar_relay": false,
-   "media": [
-    {
-     "type": "image",
-     "url": "https://ascii.jp/img/2026/12/21/4568216/s/cfb4c19bfa14ea8c.jpg"
-    }
-   ],
-   "items": [
-    {
-     "source": "ASCII (JP)",
-     "title": "FortiGateの保護を最新の状態に維持する「NGFWサービスバンドル」",
-     "url": "https://ascii.jp/elem/000/004/462/4462618/?rss",
-     "published": "2026-12-22T00:00Z"
-    }
-   ],
-   "big": false
-  },
-  {
-   "count": 1,
-   "published": "2026-12-22T00:00Z",
-   "title": "営業会議を30分に短縮せよ！ ― SB C&SがZoom Phone×Salesforceで目指す営業プロセスの自動化",
-   "url": "https://ascii.jp/elem/000/004/460/4460361/?rss",
-   "sources": [
-    "ASCII (JP)"
-   ],
-   "ar_relay": false,
-   "media": [
-    {
-     "type": "image",
-     "url": "https://ascii.jp/img/2026/12/11/4564271/s/3539d938c2c3e588.jpg"
-    }
-   ],
-   "items": [
-    {
-     "source": "ASCII (JP)",
-     "title": "営業会議を30分に短縮せよ！ ― SB C&SがZoom Phone×Salesforceで目指す営業プロセスの自動化",
-     "url": "https://ascii.jp/elem/000/004/460/4460361/?rss",
-     "published": "2026-12-22T00:00Z"
-    }
-   ],
-   "big": false
-  },
-  {
-   "count": 1,
-   "published": "2026-12-22T00:00Z",
-   "title": "業務AIに必要なのは高性能・高コストなモデルより精度を高める「コンテキスト」 これからAIゲートウェイが必要な理由",
-   "url": "https://ascii.jp/elem/000/004/459/4459916/?rss",
-   "sources": [
-    "ASCII (JP)"
-   ],
-   "ar_relay": false,
-   "media": [
-    {
-     "type": "image",
-     "url": "https://ascii.jp/img/2026/12/10/4563497/s/63a8a20f05f1ea37.jpg"
-    }
-   ],
-   "items": [
-    {
-     "source": "ASCII (JP)",
-     "title": "業務AIに必要なのは高性能・高コストなモデルより精度を高める「コンテキスト」 これからAIゲートウェイが必要な理由",
-     "url": "https://ascii.jp/elem/000/004/459/4459916/?rss",
-     "published": "2026-12-22T00:00Z"
-    }
-   ],
-   "big": false
-  },
-  {
-   "count": 1,
-   "published": "2026-12-21T23:55Z",
-   "title": "The Half-Life 3 subreddit has gone feral",
-   "url": "https://www.pcgamer.com/games/fps/the-half-life-3-subreddit-has-gone-feral/",
-   "sources": [
-    "PC Gamer"
-   ],
-   "ar_relay": false,
-   "media": [
-    {
-     "type": "image",
-     "url": "https://cdn.mos.cms.futurecdn.net/prm6jtF2SJvdAsXF59cJp-1920-80.png"
+     "source": "Nintendo Everything",
+     "title": "Fashion Mall Story releasing on Nintendo Switch 2 and Switch this week",
+     "url": "https://nintendoeverything.com/fashion-mall-story-releasing-on-nintendo-switch-2-and-switch-this-week/",
+     "published": "2026-12-21T23:00Z"
     },
-    {
-     "type": "image",
-     "url": "https://cdn.mos.cms.futurecdn.net/gqdu6V8dADtUtXqhm37pwa-1920-80.png"
-    },
-    {
-     "type": "image",
-     "url": "https://cdn.mos.cms.futurecdn.net/FPU6aAKgk2ZZNM4s5gjEna-1920-80.png"
-    },
-    {
-     "type": "image",
-     "url": "https://cdn.mos.cms.futurecdn.net/TUPD4F9x6ivo8JWwKF5fxa-1920-80.png"
-    },
-    {
-     "type": "image",
-     "url": "https://cdn.mos.cms.futurecdn.net/tCXPMZXQjktJ53xHHfcuba-1920-80.png"
-    },
-    {
-     "type": "image",
-     "url": "https://cdn.mos.cms.futurecdn.net/6offQUY4CXebir2TC27dMd-1920-80.jpg"
-    }
-   ],
-   "items": [
-    {
-     "source": "PC Gamer",
-     "title": "The Half-Life 3 subreddit has gone feral",
-     "url": "https://www.pcgamer.com/games/fps/the-half-life-3-subreddit-has-gone-feral/",
-     "published": "2026-12-21T23:55Z"
-    }
-   ],
-   "big": false
-  },
-  {
-   "count": 1,
-   "published": "2026-12-21T23:51Z",
-   "title": "Fashion Mall Story comes to Switch & Switch 2 Dec. 24th, 2027",
-   "url": "https://gonintendo.com/contents/68429-fashion-mall-story-comes-to-switch-switch-2-dec-24th-2027",
-   "sources": [
-    "GoNintendo"
-   ],
-   "ar_relay": false,
-   "media": [
-    {
-     "type": "image",
-     "url": "https://gonintendo.com/attachments/image/90450/file/medium-cc11c4c5f477ea6c9f73fb994c9997bb.jpg"
-    }
-   ],
-   "items": [
     {
      "source": "GoNintendo",
      "title": "Fashion Mall Story comes to Switch & Switch 2 Dec. 24th, 2027",
@@ -887,34 +261,9 @@
   },
   {
    "count": 1,
-   "published": "2026-12-21T23:46Z",
-   "title": "CyberSprawl: Survivors Christmas Party • 2–4 Player Couch Co-op",
-   "url": "https://store.steampowered.com/news/group/46298694/view/662755701940029148",
-   "sources": [
-    "Steam News (hub)"
-   ],
-   "ar_relay": false,
-   "media": [
-    {
-     "type": "image",
-     "url": "https://clan.akamai.steamstatic.com/images/46298694/62af38af6083f01b05ef5998d1367f228e42113d.png"
-    }
-   ],
-   "items": [
-    {
-     "source": "Steam News (hub)",
-     "title": "CyberSprawl: Survivors Christmas Party • 2–4 Player Couch Co-op",
-     "url": "https://store.steampowered.com/news/group/46298694/view/662755701940029148",
-     "published": "2026-12-21T23:46Z"
-    }
-   ],
-   "big": false
-  },
-  {
-   "count": 1,
-   "published": "2026-12-21T23:45Z",
-   "title": "太もものペチペチ音から衣装の食い込みまで…にじさんじ“太もも”自慢なライバーをご紹介",
-   "url": "https://www.inside-games.jp/article/2026/12/22/193125.html",
+   "published": "2026-12-22T01:40Z",
+   "title": "「ポケモンパン」デコキャラシール第222弾が公開！ピカチュウやセレビィほか、イーブイ＆シャワーズなどペアデザイン含む全20種",
+   "url": "https://www.inside-games.jp/article/2026/12/22/193133.html",
    "sources": [
     "Inside Games (JP)"
    ],
@@ -923,93 +272,193 @@
    "items": [
     {
      "source": "Inside Games (JP)",
-     "title": "太もものペチペチ音から衣装の食い込みまで…にじさんじ“太もも”自慢なライバーをご紹介",
-     "url": "https://www.inside-games.jp/article/2026/12/22/193125.html",
-     "published": "2026-12-21T23:45Z"
+     "title": "「ポケモンパン」デコキャラシール第222弾が公開！ピカチュウやセレビィほか、イーブイ＆シャワーズなどペアデザイン含む全20種",
+     "url": "https://www.inside-games.jp/article/2026/12/22/193133.html",
+     "published": "2026-12-22T01:40Z"
     }
    ],
    "big": false
   },
   {
    "count": 1,
-   "published": "2026-12-21T23:43Z",
-   "title": "【無料】美少女たちがイカサマしまくる“麻雀×ローグライク”ゲーム『黄泉に落ちても麻雀』が無料配布中。12月23日1時までの「24時間限定」",
-   "url": "https://news.denfaminicogamer.jp/news/261222d",
+   "published": "2026-12-22T01:35Z",
+   "title": "『プラグマタ』のディアナ、カップヌードルになる―コラボで衝撃衣装が実装…カプコンいわくオシャレ、日清は「申し訳ございません」",
+   "url": "http://www.gamespark.jp/article/2026/12/22/176385.html",
    "sources": [
-    "Denfaminicogamer (JP)"
+    "Game*Spark (JP)"
+   ],
+   "ar_relay": false,
+   "media": [],
+   "items": [
+    {
+     "source": "Game*Spark (JP)",
+     "title": "『プラグマタ』のディアナ、カップヌードルになる―コラボで衝撃衣装が実装…カプコンいわくオシャレ、日清は「申し訳ございません」",
+     "url": "http://www.gamespark.jp/article/2026/12/22/176385.html",
+     "published": "2026-12-22T01:35Z"
+    }
+   ],
+   "big": false
+  },
+  {
+   "count": 1,
+   "published": "2026-12-22T01:35Z",
+   "title": "『プラグマタ』のディアナ、カップヌードルになる―コラボで衝撃衣装が実装…カプコンいわくオシャレ、日清は「申し訳ございません」",
+   "url": "http://www.gamespark.jp/article/2026/12/22/176385.html",
+   "sources": [
+    "Game*Spark (JP)"
+   ],
+   "ar_relay": false,
+   "media": [],
+   "items": [
+    {
+     "source": "Game*Spark (JP)",
+     "title": "『プラグマタ』のディアナ、カップヌードルになる―コラボで衝撃衣装が実装…カプコンいわくオシャレ、日清は「申し訳ございません」",
+     "url": "http://www.gamespark.jp/article/2026/12/22/176385.html",
+     "published": "2026-12-22T01:35Z"
+    }
+   ],
+   "big": false
+  },
+  {
+   "count": 1,
+   "published": "2026-12-22T01:30Z",
+   "title": "「ちいかわ」キラキラビーズ＆パステルカラーが可愛い！チャームつきマスコット全8種がプライズ展開、リボンはキャラクターの名前入り",
+   "url": "https://www.inside-games.jp/article/2026/12/22/193132.html",
+   "sources": [
+    "Inside Games (JP)"
+   ],
+   "ar_relay": false,
+   "media": [],
+   "items": [
+    {
+     "source": "Inside Games (JP)",
+     "title": "「ちいかわ」キラキラビーズ＆パステルカラーが可愛い！チャームつきマスコット全8種がプライズ展開、リボンはキャラクターの名前入り",
+     "url": "https://www.inside-games.jp/article/2026/12/22/193132.html",
+     "published": "2026-12-22T01:30Z"
+    }
+   ],
+   "big": false
+  },
+  {
+   "count": 1,
+   "published": "2026-12-22T01:28Z",
+   "title": "突如現れた『アランドラ』の怪しいSteam移植版、開発元マトリックスが「一切関与してない」と明言。“勝手移植”疑惑に、本家が動く",
+   "url": "https://automaton-media.com/articles/newsjp/20261222-486370/",
+   "sources": [
+    "Automaton (JP)"
    ],
    "ar_relay": false,
    "media": [
     {
      "type": "image",
-     "url": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/ss_4513a87412e9ff2280fc9df6dd22c669ef116a54.1920x1080-1024x576.jpg"
+     "url": "https://automaton-media.com/wp-content/uploads/2026/12/20261222-486370-header.jpg"
     }
    ],
    "items": [
     {
-     "source": "Denfaminicogamer (JP)",
-     "title": "【無料】美少女たちがイカサマしまくる“麻雀×ローグライク”ゲーム『黄泉に落ちても麻雀』が無料配布中。12月23日1時までの「24時間限定」",
-     "url": "https://news.denfaminicogamer.jp/news/261222d",
-     "published": "2026-12-21T23:43Z"
+     "source": "Automaton (JP)",
+     "title": "突如現れた『アランドラ』の怪しいSteam移植版、開発元マトリックスが「一切関与してない」と明言。“勝手移植”疑惑に、本家が動く",
+     "url": "https://automaton-media.com/articles/newsjp/20261222-486370/",
+     "published": "2026-12-22T01:28Z"
     }
    ],
    "big": false
   },
   {
    "count": 1,
-   "published": "2026-12-21T23:40Z",
-   "title": "Professor Layton and the New World of Steam Video Review",
-   "url": "https://www.ign.com/videos/professor-layton-and-the-new-world-of-steam-video-review",
+   "published": "2026-12-22T01:25Z",
+   "title": "『プラグマタ』のディアナ、カップヌードルになる―コラボで衝撃衣装が実装…カプコンいわくオシャレ、日清は「申し訳ございません」",
+   "url": "https://www.inside-games.jp/article/2026/12/22/193131.html",
    "sources": [
-    "IGN Videos"
+    "Inside Games (JP)"
+   ],
+   "ar_relay": false,
+   "media": [],
+   "items": [
+    {
+     "source": "Inside Games (JP)",
+     "title": "『プラグマタ』のディアナ、カップヌードルになる―コラボで衝撃衣装が実装…カプコンいわくオシャレ、日清は「申し訳ございません」",
+     "url": "https://www.inside-games.jp/article/2026/12/22/193131.html",
+     "published": "2026-12-22T01:25Z"
+    }
+   ],
+   "big": false
+  },
+  {
+   "count": 1,
+   "published": "2026-12-22T01:10Z",
+   "title": "マイメロディ、ポムポムプリンたちが水族館の人気者と戯れる！コップのフチに飾れるフィギュア「PUTITTO」全5種がカプセルトイにて展開",
+   "url": "https://www.inside-games.jp/article/2026/12/22/193130.html",
+   "sources": [
+    "Inside Games (JP)"
+   ],
+   "ar_relay": false,
+   "media": [],
+   "items": [
+    {
+     "source": "Inside Games (JP)",
+     "title": "マイメロディ、ポムポムプリンたちが水族館の人気者と戯れる！コップのフチに飾れるフィギュア「PUTITTO」全5種がカプセルトイにて展開",
+     "url": "https://www.inside-games.jp/article/2026/12/22/193130.html",
+     "published": "2026-12-22T01:10Z"
+    }
+   ],
+   "big": false
+  },
+  {
+   "count": 1,
+   "published": "2026-12-22T01:08Z",
+   "title": "STARDUST: Wish Of Witch update now available",
+   "url": "https://gonintendo.com/contents/68433-stardust-wish-of-witch-update-now-available",
+   "sources": [
+    "GoNintendo"
    ],
    "ar_relay": false,
    "media": [
     {
      "type": "image",
-     "url": "https://assets-prd.ignimgs.com/2026/12/21/professorlaytonand-thenewworldofsteam-blogroll-01-1797896411208.jpg"
+     "url": "https://gonintendo.com/attachments/image/90454/file/medium-b3956b7f11f49db3ef583f7711e79a7c.jpg"
     }
    ],
    "items": [
     {
-     "source": "IGN Videos",
-     "title": "Professor Layton and the New World of Steam Video Review",
-     "url": "https://www.ign.com/videos/professor-layton-and-the-new-world-of-steam-video-review",
-     "published": "2026-12-21T23:40Z"
+     "source": "GoNintendo",
+     "title": "STARDUST: Wish Of Witch update now available",
+     "url": "https://gonintendo.com/contents/68433-stardust-wish-of-witch-update-now-available",
+     "published": "2026-12-22T01:08Z"
     }
    ],
    "big": false
   },
   {
    "count": 1,
-   "published": "2026-12-21T23:30Z",
-   "title": "Avengers: Doomsday and Dune 3 Break Hollywood Record for Biggest Combined Death Toll",
-   "url": "https://www.polygon.com/avengers-doomsday-dune-3-dunesday-body-count-billions-dead/",
+   "published": "2026-12-22T01:06Z",
+   "title": "Caravan SandWitch \"Visual and Performance\" update now available",
+   "url": "https://gonintendo.com/contents/68432-caravan-sandwitch-visual-and-performance-update-now-available",
    "sources": [
-    "Polygon"
+    "GoNintendo"
    ],
    "ar_relay": false,
    "media": [
     {
      "type": "image",
-     "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/dun3-t3-0019r.jpeg"
+     "url": "https://gonintendo.com/attachments/image/90453/file/medium-4126ce3e19496579825504b73ef35d53.jpg"
     }
    ],
    "items": [
     {
-     "source": "Polygon",
-     "title": "Avengers: Doomsday and Dune 3 Break Hollywood Record for Biggest Combined Death Toll",
-     "url": "https://www.polygon.com/avengers-doomsday-dune-3-dunesday-body-count-billions-dead/",
-     "published": "2026-12-21T23:30Z"
+     "source": "GoNintendo",
+     "title": "Caravan SandWitch \"Visual and Performance\" update now available",
+     "url": "https://gonintendo.com/contents/68432-caravan-sandwitch-visual-and-performance-update-now-available",
+     "published": "2026-12-22T01:06Z"
     }
    ],
    "big": false
   },
   {
    "count": 1,
-   "published": "2026-12-21T23:30Z",
-   "title": "パソコン工房、MSI製RTX 5090搭載PCを25台限定販売 149万8000円から",
-   "url": "https://ascii.jp/elem/000/004/462/4462982/?rss",
+   "published": "2026-12-22T01:05Z",
+   "title": "【本日から】あわび176円、本ずわいがに319円！ はま寿司の年末年始フェア",
+   "url": "https://ascii.jp/elem/000/004/462/4462864/?rss",
    "sources": [
     "ASCII (JP)"
    ],
@@ -1017,118 +466,204 @@
    "media": [
     {
      "type": "image",
-     "url": "https://ascii.jp/img/2026/12/22/4568957/s/beff19e43efa13a7.jpg"
+     "url": "https://ascii.jp/img/2026/12/21/4568523/s/6b8c46e6383d5904.jpg"
     }
    ],
    "items": [
     {
      "source": "ASCII (JP)",
-     "title": "パソコン工房、MSI製RTX 5090搭載PCを25台限定販売 149万8000円から",
-     "url": "https://ascii.jp/elem/000/004/462/4462982/?rss",
-     "published": "2026-12-21T23:30Z"
+     "title": "【本日から】あわび176円、本ずわいがに319円！ はま寿司の年末年始フェア",
+     "url": "https://ascii.jp/elem/000/004/462/4462864/?rss",
+     "published": "2026-12-22T01:05Z"
     }
    ],
    "big": false
   },
   {
    "count": 1,
-   "published": "2026-12-21T23:27Z",
-   "title": "Avengers: Doomsday Post-Credits Scene Now Reportedly Included in All Showings, Not Just Infinity Vision",
-   "url": "https://www.ign.com/articles/avengers-doomsday-post-credits-scene-now-reportedly-included-in-all-showings-not-just-infinity-vision",
+   "published": "2026-12-21T06:49Z",
+   "title": "Super Famicom title \"Ancient Magic: Bazoe! Mahou Sekai\" heads to Switch in Japan Jan. 14th, 2027 (UPDATE)",
+   "url": "https://gonintendo.com/contents/64475-super-famicom-title-ancient-magic-bazoe-mahou-sekai-heads-to-switch-in-japan-jan",
    "sources": [
-    "IGN"
+    "GoNintendo"
    ],
    "ar_relay": false,
    "media": [
     {
      "type": "image",
-     "url": "https://assets-prd.ignimgs.com/2026/12/18/avengersdoomsday-blogroll-04-1797629431665.jpg"
+     "url": "https://gonintendo.com/attachments/image/85317/file/medium-db1c68f82f2009f62e0cfc13aeb713ad.png"
     }
    ],
    "items": [
     {
-     "source": "IGN",
-     "title": "Avengers: Doomsday Post-Credits Scene Now Reportedly Included in All Showings, Not Just Infinity Vision",
-     "url": "https://www.ign.com/articles/avengers-doomsday-post-credits-scene-now-reportedly-included-in-all-showings-not-just-infinity-vision",
-     "published": "2026-12-21T23:27Z"
+     "source": "GoNintendo",
+     "title": "Super Famicom title \"Ancient Magic: Bazoe! Mahou Sekai\" heads to Switch in Japan Jan. 14th, 2027 (UPDATE)",
+     "url": "https://gonintendo.com/contents/64475-super-famicom-title-ancient-magic-bazoe-mahou-sekai-heads-to-switch-in-japan-jan",
+     "published": "2026-12-21T06:49Z"
+    },
+    {
+     "source": "GoNintendo",
+     "title": "Nezori sees physical Switch release Jan. 14th, 2027",
+     "url": "https://gonintendo.com/contents/68431-nezori-sees-physical-switch-release-jan-14th-2027",
+     "published": "2026-12-22T01:04Z"
     }
    ],
    "big": false
   },
   {
    "count": 1,
-   "published": "2026-12-21T23:19Z",
-   "title": "OpenAI تطلق برنامج Voyager وتتيح نموذج GPT-Ada لشركاء مختارين!",
-   "url": "https://arabhardware.net/news/openai-voyager-gpt-ada",
+   "published": "2026-12-22T01:00Z",
+   "title": "指揮型戦略RPG「ディフェンスゲームの暴君になった: LAST STAGE」，コミケ109に初出展。7人のコスプレイヤーが登場",
+   "url": "https://www.4gamer.net/games/032/G103244/20261221045/",
    "sources": [
-    "Arab Hardware (AR)"
+    "4Gamer (JP)"
    ],
-   "ar_relay": true,
-   "media": [
-    {
-     "type": "image",
-     "url": "https://arabhardware.net/storage/media/2026/12/img-e1b6d91b0289-eFcFRfKy.webp"
-    }
-   ],
+   "ar_relay": false,
+   "media": [],
    "items": [
     {
-     "source": "Arab Hardware (AR)",
-     "title": "OpenAI تطلق برنامج Voyager وتتيح نموذج GPT-Ada لشركاء مختارين!",
-     "url": "https://arabhardware.net/news/openai-voyager-gpt-ada",
-     "published": "2026-12-21T23:19Z"
+     "source": "4Gamer (JP)",
+     "title": "指揮型戦略RPG「ディフェンスゲームの暴君になった: LAST STAGE」，コミケ109に初出展。7人のコスプレイヤーが登場",
+     "url": "https://www.4gamer.net/games/032/G103244/20261221045/",
+     "published": "2026-12-22T01:00Z"
     }
    ],
    "big": false
   },
   {
    "count": 1,
-   "published": "2026-12-21T23:07Z",
-   "title": "The Wanted Man - Official Trailer",
-   "url": "https://www.ign.com/videos/the-wanted-man-official-trailer",
+   "published": "2026-12-22T01:00Z",
+   "title": "【過去最安】ロックスター西部劇の名作『レッド・デッド・リデンプション』が60%オフで約2,700円。『RDR2』のその後のストーリーを見届けよ",
+   "url": "http://www.gamespark.jp/article/2026/12/22/176384.html",
    "sources": [
-    "IGN Videos"
+    "Game*Spark (JP)"
+   ],
+   "ar_relay": false,
+   "media": [],
+   "items": [
+    {
+     "source": "Game*Spark (JP)",
+     "title": "【過去最安】ロックスター西部劇の名作『レッド・デッド・リデンプション』が60%オフで約2,700円。『RDR2』のその後のストーリーを見届けよ",
+     "url": "http://www.gamespark.jp/article/2026/12/22/176384.html",
+     "published": "2026-12-22T01:00Z"
+    }
+   ],
+   "big": false
+  },
+  {
+   "count": 1,
+   "published": "2026-12-22T01:00Z",
+   "title": "【過去最安】ロックスター西部劇の名作『レッド・デッド・リデンプション』が60%オフで約2,700円。『RDR2』のその後のストーリーを見届けよ",
+   "url": "http://www.gamespark.jp/article/2026/12/22/176384.html",
+   "sources": [
+    "Game*Spark (JP)"
+   ],
+   "ar_relay": false,
+   "media": [],
+   "items": [
+    {
+     "source": "Game*Spark (JP)",
+     "title": "【過去最安】ロックスター西部劇の名作『レッド・デッド・リデンプション』が60%オフで約2,700円。『RDR2』のその後のストーリーを見届けよ",
+     "url": "http://www.gamespark.jp/article/2026/12/22/176384.html",
+     "published": "2026-12-22T01:00Z"
+    }
+   ],
+   "big": false
+  },
+  {
+   "count": 1,
+   "published": "2026-12-22T00:50Z",
+   "title": "インパクト抜群！「マツケン」×「ハローキティ」コラボソックスが、しまむらで2027年1月1日発売ーオンラインストア限定デザインも",
+   "url": "https://www.inside-games.jp/article/2026/12/22/193129.html",
+   "sources": [
+    "Inside Games (JP)"
+   ],
+   "ar_relay": false,
+   "media": [],
+   "items": [
+    {
+     "source": "Inside Games (JP)",
+     "title": "インパクト抜群！「マツケン」×「ハローキティ」コラボソックスが、しまむらで2027年1月1日発売ーオンラインストア限定デザインも",
+     "url": "https://www.inside-games.jp/article/2026/12/22/193129.html",
+     "published": "2026-12-22T00:50Z"
+    }
+   ],
+   "big": false
+  },
+  {
+   "count": 1,
+   "published": "2026-12-21T14:57Z",
+   "title": "ミネベアミツミ株式会社様にて、経理財務・経営管理部門向け「数字管理業務のためのAI活用研修」を実施しました",
+   "url": "https://ascii.jp/elem/000/004/462/4462986/?rss",
+   "sources": [
+    "ASCII (JP)"
    ],
    "ar_relay": false,
    "media": [
     {
      "type": "image",
-     "url": "https://assets-prd.ignimgs.com/2026/12/21/thewantedmantrailer-ign-blogroll-1797894431616.jpg"
+     "url": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg"
     }
    ],
    "items": [
     {
-     "source": "IGN Videos",
-     "title": "The Wanted Man - Official Trailer",
-     "url": "https://www.ign.com/videos/the-wanted-man-official-trailer",
-     "published": "2026-12-21T23:07Z"
+     "source": "ASCII (JP)",
+     "title": "ミネベアミツミ株式会社様にて、経理財務・経営管理部門向け「数字管理業務のためのAI活用研修」を実施しました",
+     "url": "https://ascii.jp/elem/000/004/462/4462986/?rss",
+     "published": "2026-12-21T14:57Z"
     }
    ],
-   "big": false,
-   "footage": [
+   "big": false
+  },
+  {
+   "count": 1,
+   "published": "2026-12-21T12:48Z",
+   "title": "社内ファイルサーバーの調査結果を、その場で確認。「CodeSense」が資料プレビューを強化",
+   "url": "https://ascii.jp/elem/000/004/462/4462987/?rss",
+   "sources": [
+    "ASCII (JP)"
+   ],
+   "ar_relay": false,
+   "media": [
     {
-     "link": "https://assets.ign.com/videos/mediaconvert/2026/12/21/1280/56755442-2f86-40b9-bc0c-f8c539e8b3ac-1797894454.mp4",
-     "from": "ign",
-     "resolution": "1280x720",
-     "length": 103.1,
-     "job": {
-      "file": "the-wanted-man-ign.mp4",
-      "url": "https://assets.ign.com/videos/mediaconvert/2026/12/21/1280/56755442-2f86-40b9-bc0c-f8c539e8b3ac-1797894454.mp4",
-      "referer": "https://www.ign.com/"
-     },
-     "page": "https://www.ign.com/videos/the-wanted-man-official-trailer",
-     "decode_clean": true,
-     "checked": true,
-     "logo": "clean"
+     "type": "image",
+     "url": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg"
     }
    ],
-   "footage_meta": {
-    "game": "The Wanted Man",
-    "looked": [
-     "IGN https://www.ign.com/videos/the-wanted-man-official-trailer",
-     "Steam (no match for 'The Wanted Man')"
-    ],
-    "rejected": []
-   }
+   "items": [
+    {
+     "source": "ASCII (JP)",
+     "title": "社内ファイルサーバーの調査結果を、その場で確認。「CodeSense」が資料プレビューを強化",
+     "url": "https://ascii.jp/elem/000/004/462/4462987/?rss",
+     "published": "2026-12-21T12:48Z"
+    }
+   ],
+   "big": false
+  },
+  {
+   "count": 1,
+   "published": "2026-12-21T11:13Z",
+   "title": "慶應SFCのAO入試の専用コースを新設 逆転コーチング、SFCに合格した大学生コーチが研究テーマの分野別に高1・高2から指導",
+   "url": "https://ascii.jp/elem/000/004/462/4462988/?rss",
+   "sources": [
+    "ASCII (JP)"
+   ],
+   "ar_relay": false,
+   "media": [
+    {
+     "type": "image",
+     "url": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg"
+    }
+   ],
+   "items": [
+    {
+     "source": "ASCII (JP)",
+     "title": "慶應SFCのAO入試の専用コースを新設 逆転コーチング、SFCに合格した大学生コーチが研究テーマの分野別に高1・高2から指導",
+     "url": "https://ascii.jp/elem/000/004/462/4462988/?rss",
+     "published": "2026-12-21T11:13Z"
+    }
+   ],
+   "big": false
   }
  ],
  "failed": [],
@@ -1160,9 +695,9 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-22T00:50:14Z",
+  "last_poll_at": "2026-12-22T01:50:04Z",
   "sources_enabled": 112,
-  "sources_ok": 112,
+  "sources_ok": 110,
   "sources_failing": 0,
   "failed": []
  }
