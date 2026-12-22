@@ -2,7 +2,7 @@
  "name": "path-of-exile-2-steam-us-weekly-players",
  "story": "2026-12-22-path-of-exile-2-most-weekly-users-steam-us-tweaktown",
  "render_lane": "server",
- "out": "cards/2026-12/path-of-exile-2-steam-us-weekly-players-reel-v2.mp4",
+ "out": "cards/2026-12/path-of-exile-2-steam-us-weekly-players-reel-v3.mp4",
  "story_class": "numbers",
  "story_class_why": "a top-of-chart ranking is the news, over the official launch trailer",
  "kind_news": "numbers",
@@ -53,7 +53,7 @@
   ],
   [
    "path-of-exile-2-full-release-steam.mp4",
-   98.2,
+   208.2,
    3.0,
    [
     [
@@ -86,7 +86,7 @@
   ],
   [
    "path-of-exile-2-full-release-steam.mp4",
-   204.2,
+   224.9,
    2.8,
    [
     [
@@ -209,7 +209,13 @@
   "picture matches the lines": "yes: gameplay"
  },
  "opener": {
-  "auto": true
+  "cover_footage": true,
+  "cover_at": [
+   [
+    "path-of-exile-2-full-release-steam.mp4",
+    82.0
+   ]
+  ]
  },
  "layout": "showcase",
  "showcase_reason": "default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
@@ -233,15 +239,33 @@
   "result": "fixed"
  },
  "rerender": {
-  "reason": "text",
-  "note": "the headline was cut and lost «active» and «America»; one shot with red on the floor replaced"
+  "reason": "graphic",
+  "note": "v2 showed blood at 10.5 s and a gory figure near 20 s; both shots replaced and the cover moved off the map to a character"
  },
  "blocked_add": [
+  [
+   "path-of-exile-2-full-release-steam.mp4",
+   98.2,
+   101.2,
+   "blood on the floor"
+  ],
+  [
+   "path-of-exile-2-full-release-steam.mp4",
+   204.2,
+   207.0,
+   "possible gore"
+  ],
   [
    "path-of-exile-2-full-release-steam.mp4",
    185.5,
    189.5,
    "possible blood on the floor"
+  ]
+ ],
+ "cover_at": [
+  [
+   "path-of-exile-2-full-release-steam.mp4",
+   82.0
   ]
  ]
 }
