@@ -191,6 +191,11 @@
   "assets": {
    "result": "pass",
    "at": "2026-12-22T02:32:19Z"
+  },
+  "text_fit": {
+   "result": "fallback",
+   "at": "2026-12-22T04:18:57Z",
+   "what": "fallback: the fit left a line empty; the lines kept as written"
   }
  },
  "stations_log": [
@@ -203,6 +208,12 @@
    "result": "pass",
    "at": "2026-12-22T02:32:19Z",
    "station": "assets"
+  },
+  {
+   "result": "fallback",
+   "at": "2026-12-22T04:18:57Z",
+   "what": "fallback: the fit left a line empty; the lines kept as written",
+   "station": "text_fit"
   }
  ],
  "freshness": {
@@ -217,5 +228,9 @@
   "latest_release": null,
   "actions": [],
   "secs": 0.0
+ },
+ "text_fit": {
+  "fitted": true,
+  "result": "fallback"
  }
 }

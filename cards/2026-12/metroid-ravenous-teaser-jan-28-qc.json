@@ -1,33 +1,314 @@
 {
  "name": "metroid-ravenous-teaser-jan-28",
- "out": "cards/2026-12/metroid-ravenous-teaser-jan-28-reel-v1.mp4",
+ "out": "cards/2026-12/metroid-ravenous-teaser-jan-28-reel-v3.mp4",
  "verdict": "pass",
- "warnings": [],
- "ladder": [],
- "job_to_pass_min": 2.2,
- "at": "2026-12-22T02:23:36Z",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "spoken: write \"spoken\": the story as one paragraph of 2 to 3 Arabic sentences told to a friend, then cut the lines from it in order (Mohammad, 15 Nov 2026)"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 0: metroid-ravenous-teaser.mp4 at 0.0 s: mostly empty (93%); soft or blurred (1.9); source text: NINTENDO; source text: NINTENDO NINTENDO; source text: NINTENDO SWITCH NINTENDO SWITCH; too dark; no clean moment among 4 candidates, kept"
+  },
+  {
+   "stage": "length",
+   "detail": "length 2.4 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them; under 12 s fails: add a beat of footage"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 0,
+   "step": "frames",
+   "why": "kept: mostly empty (93%); soft or blurred (1.9); source text: NINTENDO; source text: NINTENDO NINTENDO; source text: NINTENDO SWITCH NINTENDO SWITCH; too dark"
+  }
+ ],
+ "job_to_pass_min": 3.7,
+ "at": "2026-12-22T04:21:31Z",
  "findings": [],
- "notes": [],
- "autofixed": [],
- "job_sha": "a0ac3d68603c13ca8b695ef3e02d439febcbb2ec",
- "dispatches": 2,
- "source_summary": null,
- "quality": null,
- "final_enc": null,
+ "notes": [
+  "length 2.4 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "render_job: audio split: not applied, audio as rendered; reason job sets audio_split false",
+  "render_job: lifeless: {\"score\": 33.4, \"still_share\": 0.521, \"longest_still\": 2.4, \"cuts_per_10s\": 4.17, \"held_under_text\": 0.0, \"secs\": 4.8, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+ ],
+ "autofixed": [
+  {
+   "where": "text fit",
+   "rule": "text_fit",
+   "what": "fallback: fallback: the fit left a line empty; the lines kept as written"
+  }
+ ],
+ "job_sha": "b224d95a181cd395aab7518da88e20c6d0d57c28",
+ "dispatches": 3,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 0.56,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": 1.78,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
  "look_frames": [
   "cards/2026-12/metroid-ravenous-teaser-jan-28-look-1.jpg",
   "cards/2026-12/metroid-ravenous-teaser-jan-28-look-2.jpg",
   "cards/2026-12/metroid-ravenous-teaser-jan-28-look-3.jpg"
  ],
  "person_shown": "n/a",
- "sound": "trailer (own sound, untouched; loudness only)",
+ "sound": "trailer",
  "shot_read": null,
- "stations": {},
+ "stations": {
+  "assets": {
+   "result": "pass",
+   "what": ""
+  }
+ },
  "job_path": "jobs/done/metroid-ravenous-teaser-jan-28.json",
  "stage_minutes": {
-  "queue": 0.02,
+  "queue": 0.03,
   "setup": 0.1,
-  "upload": 0.08,
-  "job": 0.58
+  "fetch": 0.03,
+  "shots": 0.12,
+  "checks": 0.73,
+  "render": 1.41,
+  "after": 0.15,
+  "job": 2.45
+ },
+ "job_after_autofix": {
+  "name": "metroid-ravenous-teaser-jan-28",
+  "story": "2026-12-22-metroid-ravenous-teaser-preorders-jan-28",
+  "game": "Metroid Ravenous",
+  "game_key": "metroid ravenous",
+  "game_short": "Metroid",
+  "genre": [
+   "action",
+   "adventure"
+  ],
+  "label": "رسمي",
+  "chip": "رسمي",
+  "kind_news": "trailer",
+  "render_lane": "server",
+  "skin": "house",
+  "headline": "تشويقة جديدة\nمن Metroid Ravenous",
+  "source": "المصدر: نينتيندو (Nintendo)",
+  "date": "2026-12-22",
+  "texts": {
+   "instagram": "رسمي: عرض تشويقي جديد للعبة Metroid Ravenous\n\nستصدر Metroid Ravenous على Switch 2 يوم 28 يناير 2027، والطلب المسبق متاح الآن.\n\nالمصدر: نينتيندو (Nintendo)\n\n#ألعاب #أخبار_الألعاب #Metroid #MetroidRavenous #NintendoSwitch2",
+   "x": "رسمي: عرض تشويقي جديد للعبة Metroid Ravenous، التي ستصدر على Switch 2 يوم 28 يناير 2027، والطلب المسبق متاح الآن.",
+   "threads": "رسمي: عرض تشويقي جديد للعبة Metroid Ravenous، التي ستصدر على Switch 2 يوم 28 يناير 2027.\n\nالمصدر: نينتيندو (Nintendo)",
+   "reel_x": "في هذا الفيديو: العرض التشويقي الجديد للعبة Metroid Ravenous، التي ستصدر على Switch 2 يوم 28 يناير 2027، والطلب المسبق متاح الآن.",
+   "reel_threads": "في هذا الفيديو: العرض التشويقي الجديد للعبة Metroid Ravenous. ستصدر اللعبة على Switch 2 يوم 28 يناير 2027، والطلب المسبق متاح الآن.\n\nالمصدر: نينتيندو (Nintendo)"
+  },
+  "jingle": "launch",
+  "footage": [
+   {
+    "file": "metroid-ravenous-teaser.mp4",
+    "repo": "live/2026-12-22/metroid-ravenous-teaser.mp4",
+    "own_trailer": true,
+    "published": "2026-12-22"
+   }
+  ],
+  "reel_check": {
+   "source read and first report noted": "yes: Nintendo store page and news article read, teaser supplied 22 Dec 05:58 Dubai",
+   "not already posted (ledger find)": "yes: no Metroid teaser post in Buffer",
+   "angle before lines": "yes: the teaser itself, date and pre-orders",
+   "footage first, official": "yes: the supplied teaser, uncut",
+   "credit on every clip": "yes: source and footage credit on screen",
+   "sound": "yes: the teaser's own sound",
+   "release verbs and house rules": "yes: no em dash, Western digits",
+   "names match names-ar": "yes: Latin name as printed",
+   "picture matches the lines": "yes: no story lines"
+  },
+  "footage_source": "Nintendo Metroid Ravenous teaser supplied by Mohammad (inbox card adv-20261222-t0-metroid-ravenous-teaser)",
+  "story_class": "trailer",
+  "story_class_why": "T0 from Mohammad: the teaser itself, one uncut stretch, its own sound",
+  "built_by": "production-2",
+  "template": "trailer",
+  "theme": "spectacle",
+  "style": "lines",
+  "cut": false,
+  "shots": [
+   [
+    "metroid-ravenous-teaser.mp4",
+    0.0,
+    2.38,
+    [
+     [
+      0.0,
+      0.458
+     ],
+     [
+      1.45,
+      0.224
+     ],
+     [
+      2.417,
+      0.184
+     ],
+     [
+      3.117,
+      0.484
+     ],
+     [
+      3.817,
+      0.626
+     ],
+     [
+      5.117,
+      0.442
+     ],
+     [
+      5.967,
+      0.41
+     ],
+     [
+      6.533,
+      0.396
+     ],
+     [
+      7.333,
+      0.043
+     ],
+     [
+      8.0,
+      0.106
+     ],
+     [
+      8.833,
+      0.413
+     ],
+     [
+      12.567,
+      0.479
+     ]
+    ]
+   ]
+  ],
+  "lines": [
+   [
+    0,
+    0,
+    [
+     [
+      " ",
+      {}
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    0,
+    "المصدر: نينتيندو (Nintendo)",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ],
+  "track": [
+   "metroid-ravenous-teaser.mp4",
+   0.0
+  ],
+  "track_from_first_shot": true,
+  "audio_split": false,
+  "speech_keep": false,
+  "sfx_ok": "one uncut stretch, picture and sound from the same seconds",
+  "layout": "showcase",
+  "showcase_reason": "T0: the teaser itself at its own width, uncut and uncropped (Mohammad, 22 Dec 2026)",
+  "showcase_bg": "blur",
+  "showcase_fit": "full",
+  "showcase_rows": 3,
+  "head_size": 76,
+  "max_zoom": 2.0,
+  "opener": {
+   "cover_footage": true,
+   "cover_at": [
+    [
+     "metroid-ravenous-teaser.mp4",
+     12.0
+    ]
+   ]
+  },
+  "cover_at": [
+   [
+    "metroid-ravenous-teaser.mp4",
+    12.0
+   ]
+  ],
+  "opener_hook": "تشويقة جديدة\nمن Metroid Ravenous",
+  "hook_short": "تشويقة جديدة\nمن Metroid Ravenous",
+  "game_aliases": [
+   "Metroid Ravenous",
+   "Metroid"
+  ],
+  "person_photo": "none",
+  "subject_person": null,
+  "lowres_ok": "the supplied 1920x1080 teaser, looked at",
+  "out": "cards/2026-12/metroid-ravenous-teaser-jan-28-reel-v3.mp4",
+  "rerender": {
+   "reason": "layout_cover_and_backdrop",
+   "note": "third dispatch: the showcase layout with a blank line holder, so the teaser runs uncut over the blurred backdrop with no text under it (renderer refused an empty lines list)"
+  },
+  "note": "Mohammad's T0 (inbox card adv-20261222-t0-metroid-ravenous-teaser): the supplied teaser uncut with its own sound, no story lines under the video.",
+  "sound": "launch",
+  "sound_station": [
+   {
+    "result": "pass",
+    "what": ""
+   }
+  ],
+  "stations": {
+   "sound": {
+    "result": "pass",
+    "at": "2026-12-22T02:32:19Z"
+   },
+   "assets": {
+    "result": "pass",
+    "at": "2026-12-22T02:32:19Z"
+   },
+   "text_fit": {
+    "result": "fallback",
+    "at": "2026-12-22T04:18:57Z",
+    "what": "fallback: the fit left a line empty; the lines kept as written"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "pass",
+    "at": "2026-12-22T02:32:19Z",
+    "station": "sound"
+   },
+   {
+    "result": "pass",
+    "at": "2026-12-22T02:32:19Z",
+    "station": "assets"
+   },
+   {
+    "result": "fallback",
+    "at": "2026-12-22T04:18:57Z",
+    "what": "fallback: the fit left a line empty; the lines kept as written",
+    "station": "text_fit"
+   }
+  ],
+  "freshness": {
+   "assets": [
+    {
+     "file": "metroid-ravenous-teaser.mp4",
+     "kind": "video",
+     "date": "2026-12-22",
+     "how": "published"
+    }
+   ],
+   "latest_release": null,
+   "actions": [],
+   "secs": 0.0
+  },
+  "text_fit": {
+   "fitted": true,
+   "result": "fallback"
+  }
  }
 }
