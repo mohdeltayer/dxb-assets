@@ -14,8 +14,8 @@
  "showcase_rows": 3,
  "story_blocks": true,
  "head_size": 76,
- "jingle": "launch",
- "sound": "launch",
+ "jingle": "neon",
+ "sound": "neon",
  "game": "ACE COMBAT 8: WINGS OF THEVE",
  "game_key": "ace combat 8 wings of theve",
  "genre": [
@@ -23,8 +23,8 @@
   "flight"
  ],
  "track": [
-  "ace-combat-8-katabuchi-ace9-famitsu-ace-combat-8-wings-of-theve.mp4",
-  0.0
+  "ace-combat-8-katabuchi-ace9-famitsu-ace-combat-8-wings-of-theve-pre-order-trailer.mp4",
+  20.43
  ],
  "track_from_first_shot": true,
  "name": "ace-combat-8-soundtrack-cd-2027",
@@ -33,7 +33,7 @@
  "story_class": "news",
  "story_class_why": "soundtrack release",
  "built_by": "p2-direct",
- "out": "cards/2026-12/ace-combat-8-soundtrack-cd-2027-reel-v1.mp4",
+ "out": "cards/2026-12/ace-combat-8-soundtrack-cd-2027-reel-v3.mp4",
  "footage": [
   {
    "file": "ace-combat-8-katabuchi-ace9-famitsu-ace-combat-8-wings-of-theve.mp4",
@@ -51,14 +51,6 @@
    "file": "ace-combat-8-katabuchi-ace9-famitsu-ace-combat-8-wings-of-theve-pre-order-trailer.mp4",
    "steam": 2288340,
    "trailer": "ACE COMBAT 8: WINGS OF THEVE - Pre-Order Trailer",
-   "trailer_id": "2288340"
-  },
-  {
-   "file": "ace-combat-8-demo-ace-combat-8-wings-of-theve-accolades-trailer.mp4",
-   "steam": 2288340,
-   "trailer": "ACE COMBAT 8: WINGS OF THEVE | Accolades Trailer",
-   "start": 0,
-   "seconds": 120,
    "trailer_id": "2288340"
   }
  ],
@@ -97,40 +89,70 @@
    ]
   ],
   [
-   "ace-combat-8-katabuchi-ace9-famitsu-ace-combat-8-wings-of-theve.mp4",
-   0.0,
+   "ace-combat-8-katabuchi-ace9-famitsu-ace-combat-8-wings-of-theve-pre-order-trailer.mp4",
+   11.07,
    2.2,
-   null
+   [
+    [
+     0.0,
+     0.325
+    ]
+   ]
   ],
   [
-   "ace-combat-8-katabuchi-ace9-famitsu-ace-combat-8-wings-of-theve.mp4",
-   0.0,
+   "ace-combat-8-katabuchi-ace9-famitsu-ace-combat-8-wings-of-theve-pre-order-trailer.mp4",
+   11.07,
    2.27,
-   null
+   [
+    [
+     0.0,
+     0.28
+    ]
+   ]
   ],
   [
-   "ace-combat-8-katabuchi-ace9-famitsu-ace-combat-8-wings-of-theve.mp4",
-   0.0,
+   "ace-combat-8-katabuchi-ace9-famitsu-ace-combat-8-wings-of-theve-pre-order-trailer.mp4",
+   11.07,
    2.27,
-   null
+   [
+    [
+     0.0,
+     0.28
+    ]
+   ]
   ],
   [
-   "ace-combat-8-katabuchi-ace9-famitsu-ace-combat-8-wings-of-theve.mp4",
-   0.0,
+   "ace-combat-8-katabuchi-ace9-famitsu-ace-combat-8-wings-of-theve-pre-order-trailer.mp4",
+   11.07,
    2.27,
-   null
+   [
+    [
+     0.0,
+     0.28
+    ]
+   ]
   ],
   [
-   "ace-combat-8-katabuchi-ace9-famitsu-ace-combat-8-wings-of-theve.mp4",
-   0.0,
+   "ace-combat-8-katabuchi-ace9-famitsu-ace-combat-8-wings-of-theve-pre-order-trailer.mp4",
+   10.82,
    2.6,
-   null
+   [
+    [
+     0.0,
+     0.27
+    ]
+   ]
   ],
   [
-   "ace-combat-8-katabuchi-ace9-famitsu-ace-combat-8-wings-of-theve.mp4",
-   0.0,
+   "ace-combat-8-katabuchi-ace9-famitsu-ace-combat-8-wings-of-theve-pre-order-trailer.mp4",
+   10.82,
    2.6,
-   null
+   [
+    [
+     0.0,
+     0.27
+    ]
+   ]
   ]
  ],
  "lines": [
@@ -196,9 +218,9 @@
  "hook_names": [
   "ACE COMBAT"
  ],
- "opener_hook": "موسيقى ACE COMBAT:\nعلى 6 أقراص",
- "hook": "موسيقى ACE COMBAT:\nعلى 6 أقراص",
- "hook_short": "موسيقى ACE COMBAT:\nعلى 6 أقراص",
+ "opener_hook": "أقراص موسيقى\nلعبة ACE COMBAT",
+ "hook": "أقراص موسيقى\nلعبة ACE COMBAT",
+ "hook_short": "أقراص موسيقى\nلعبة ACE COMBAT",
  "opener": {
   "auto": true
  },
@@ -227,19 +249,63 @@
   "fitted": true,
   "result": "fixed"
  },
+ "rerender": {
+  "reason": "fault",
+  "note": "v2 footage at 10.5 to 13 s had review scores burned in; shots replaced with pre-order trailer stretches"
+ },
+ "showcase_fit": "full",
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
  "stations": {
-  "text_fit": {
-   "result": "fixed",
-   "at": "2026-12-22T15:34:35Z",
-   "what": "«تصل» -> «ستصدر» (glossary: Release verbs)"
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-22T18:42:56Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-22T18:42:56Z"
   }
  },
  "stations_log": [
   {
-   "result": "fixed",
-   "at": "2026-12-22T15:34:35Z",
-   "what": "«تصل» -> «ستصدر» (glossary: Release verbs)",
-   "station": "text_fit"
+   "result": "pass",
+   "at": "2026-12-22T18:42:56Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-22T18:42:56Z",
+   "station": "assets"
   }
- ]
+ ],
+ "max_zoom": 2.0,
+ "freshness": {
+  "assets": [
+   {
+    "file": "ace-combat-8-katabuchi-ace9-famitsu-ace-combat-8-wings-of-theve.mp4",
+    "kind": "video",
+    "date": "2037-09-01",
+    "how": "steam upload stamp"
+   },
+   {
+    "file": "ace-combat-8-katabuchi-ace9-famitsu-ace-combat-8-wings-of-theve-launch-trailer.mp4",
+    "kind": "video",
+    "date": "2026-10-06",
+    "how": "steam upload stamp"
+   },
+   {
+    "file": "ace-combat-8-katabuchi-ace9-famitsu-ace-combat-8-wings-of-theve-pre-order-trailer.mp4",
+    "kind": "video",
+    "date": "2026-11-06",
+    "how": "steam upload stamp"
+   }
+  ],
+  "latest_release": "2026-10-01",
+  "actions": [],
+  "secs": 0.7
+ }
 }
