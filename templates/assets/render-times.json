@@ -376774,5 +376774,106 @@
   "sound": "trailer",
   "footage": true,
   "upload_secs": 5.0
+ },
+ {
+  "name": "n-dimensions-announcement-trailer-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-22T18:36Z",
+  "stages": {
+   "checks": 0.9,
+   "montage": 53.4,
+   "text": 47.5,
+   "audio": 1.2,
+   "outro": 64.4
+  },
+  "total": 167.4,
+  "lane": "runner",
+  "queued_at": "2026-12-22T18:34Z",
+  "finished_at": "2026-12-22T18:36Z",
+  "render_min": 2.79,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "n-dimensions-announcement-trailer.mp4",
+    "start": 0.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.56,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 0.56,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 1.78,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "job sets audio_split false"
+  },
+  "cover_source": "best frame (fails the rules)",
+  "cover_rung": "today's cover (fallback)",
+  "cover_rule4": "not met: art: none passed | frames: no character (an object, a hand or scenery); no clear subject (66% empty); no clear subject (79% empty); source text: TINE [text] [text]",
+  "cover_fallback": "today",
+  "cover_reason": "frames: no character (an object, a hand or scenery); no clear subject (66% empty); no clear subject (79% empty); source text: TINE [text] [text] | key art: none found | logo: none found",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -9.48,
+   "input_tp": 0.21,
+   "gain_db": -4.52,
+   "target": -14.0,
+   "card_untouched_from": 56.967,
+   "result": "fixed",
+   "what": "body -9.5 LUFS, 0.2 dBTP: one gain of -4.52 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 15.9,
+   "still_share": 0.146,
+   "longest_still": 0.9,
+   "cuts_per_10s": 1.58,
+   "held_under_text": 0.002,
+   "secs": 56.9,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 6.2,
+   "shots": 6.8,
+   "checks": 23.0,
+   "render": 334.3,
+   "after": 31.7
+  },
+  "softgate": {
+   "warnings": 7,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 0,
+     "step": "frames",
+     "why": "kept: source text: FREEZE FREEZE [text] [text]; source text: NDIMENSIONS STERN FREITHS NDIMENSIONS; source text: [text] [text]"
+    }
+   ]
+  },
+  "runner": "actions",
+  "cores": 4,
+  "job_secs": 402,
+  "mem_total_mb": 15982,
+  "mem_start_mb": 1611,
+  "peak_mem_mb": 2694,
+  "disk_total_mb": 147813,
+  "disk_start_mb": 62114,
+  "peak_disk_mb": 65659,
+  "min_disk_free_mb": 82138,
+  "setup_min": 0.63,
+  "story": "n-dimensions-announcement-trailer"
  }
 ]
