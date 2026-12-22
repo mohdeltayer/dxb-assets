@@ -1,11 +1,11 @@
 {
  "id": "2026-12-23-oneshot-pancake-episode-free-steam",
  "lane": "digital-lounge",
- "template": "news",
+ "template": "trailer",
  "beat": "news",
  "made_by": "p2",
- "kind_news": "news",
- "source_type": "official",
+ "kind_news": "reveal",
+ "source_type": "primary",
  "sources": [
   {
    "role": "primary",
@@ -19,41 +19,88 @@
   }
  ],
  "status": "tray",
- "game": "OneShot: The Pancake Episode",
- "title": "حلقة فطائر مجانية من OneShot",
+ "game": "OneShot",
+ "title": "حلقة مجانية من لعبة OneShot على Steam",
  "label": "رسمي",
  "chip": "رسمي",
  "texts": {
+  "instagram": "رسمي: أصبحت OneShot: The Pancake Episode متاحة مجانًا على Steam، احتفالًا بالذكرى العاشرة للعبة OneShot.\n\n#ألعاب #أخبار_الألعاب #OneShot #Steam",
   "x": "رسمي: أصبحت OneShot: The Pancake Episode متاحة مجانًا على Steam، وهي حلقة جانبية عن درس طبخ لوصفة فطائر أم Niko، احتفالًا بالذكرى العاشرة للعبة OneShot.",
-  "threads": "رسمي: أصبحت OneShot: The Pancake Episode متاحة مجانًا على Steam، وهي حلقة جانبية عن درس طبخ لوصفة فطائر أم Niko، احتفالًا بالذكرى العاشرة للعبة OneShot.\n\nالمصدر: Steam\nhttps://store.steampowered.com/app/5628110/OneShot_The_Pancake_Episode/",
-  "quick_x": "رسمي: أصبحت OneShot: The Pancake Episode متاحة مجانًا على Steam، وهي حلقة جانبية عن درس طبخ لوصفة فطائر أم Niko، احتفالًا بالذكرى العاشرة للعبة OneShot.",
-  "quick_threads": "رسمي: أصبحت OneShot: The Pancake Episode متاحة مجانًا على Steam، وهي حلقة جانبية عن درس طبخ لوصفة فطائر أم Niko، احتفالًا بالذكرى العاشرة للعبة OneShot.\n\nالمصدر: Steam\nhttps://store.steampowered.com/app/5628110/OneShot_The_Pancake_Episode/"
+  "threads": "رسمي: أصبحت OneShot: The Pancake Episode متاحة مجانًا على Steam، وهي حلقة جانبية عن درس طبخ لوصفة فطائر أم Niko، احتفالًا بالذكرى العاشرة للعبة OneShot.\n\nالمصدر: Steam\nلعبة https://store.steampowered.com/app/5628110/OneShot_The_Pancake_Episode/",
+  "hook": "حلقة مجانية من\nOneShot",
+  "hook_short": "حلقة مجانية من\nOneShot"
  },
  "commission": "reel",
+ "game_key": "oneshot",
+ "companies": [
+  "Future Cat Games"
+ ],
+ "genre": [
+  "adventure"
+ ],
+ "first_report": "Steam store page, 22 Dec 2026",
+ "footage": "Official video from the resolver (steam:5628110): 420530",
+ "spoken": "تقدم The Pancake Episode درس طبخ تفاعليًا في مقهى لا يموت فيه أحد. ويشارك فيه Niko وصفة فطائر أم Niko. وتأتي احتفالًا بالذكرى العاشرة للعبة.",
+ "slip": {
+  "tier": 2,
+  "expires": "2026-12-25T00:00:00Z",
+  "built_at": "2026-12-22T23:18:56Z"
+ },
  "stations": {
+  "text_fit": {
+   "result": "pass",
+   "at": "2026-12-22T23:19:27Z"
+  },
   "date": {
    "result": "pass",
-   "at": "2026-12-22T23:17:52Z",
-   "what": "deadline 23 Dec 17:00Z (24 h from the first report, 17 h 42 min left)"
+   "at": "2026-12-22T23:18:30Z",
+   "what": "deadline 23 Dec 17:00Z (24 h from the first report, 17 h 41 min left)"
   },
-  "duplicate": {
+  "assets": {
    "result": "pass",
-   "at": "2026-12-22T23:17:52Z",
-   "what": "publer gate (build, server: repository logs and snapshot, 50 posts): 2026-12-23-oneshot-pancake-episode-free-steam: no scheduled or recent post of this story, game and topic"
+   "at": "2026-12-22T23:19:27Z"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-22T23:19:27Z"
   }
  },
  "stations_log": [
   {
    "result": "pass",
-   "at": "2026-12-22T23:17:52Z",
-   "what": "deadline 23 Dec 17:00Z (24 h from the first report, 17 h 42 min left)",
+   "at": "2026-12-22T23:18:56Z",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-22T23:18:30Z",
+   "what": "deadline 23 Dec 17:00Z (24 h from the first report, 17 h 41 min left)",
    "station": "date"
   },
   {
    "result": "pass",
-   "at": "2026-12-22T23:17:52Z",
-   "what": "publer gate (build, server: repository logs and snapshot, 50 posts): 2026-12-23-oneshot-pancake-episode-free-steam: no scheduled or recent post of this story, game and topic",
-   "station": "duplicate"
+   "at": "2026-12-22T23:19:27Z",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-22T23:19:27Z",
+   "station": "assets"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-22T23:19:27Z",
+   "station": "sound"
   }
- ]
+ ],
+ "first_report_at": "2026-12-22T17:00:00Z",
+ "deadline": "2026-12-23T17:00:00Z",
+ "big": false,
+ "ledger_find": {
+  "at": "2026-12-22T23:18:56Z",
+  "words": [
+   "oneshot"
+  ],
+  "hits": []
+ }
 }
