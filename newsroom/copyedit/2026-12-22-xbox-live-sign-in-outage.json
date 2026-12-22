@@ -1,0 +1,57 @@
+{
+ "story": "2026-12-22-xbox-live-sign-in-outage",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-22T12:16:00Z",
+   "by": "sonnet-reader",
+   "hash_read": "dfab55187c1301a36ff2d9bce988f2273c752d79fac70752c989a85f85ba8216",
+   "claims": 4,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "unsupported",
+     "field": "post_x",
+     "text": "ويعمل على إعادة الخدمة",
+     "why": "The source only says Xbox Support advised the issue is being investigated; nothing says Xbox is working to restore the service."
+    },
+    {
+     "kind": "unsupported",
+     "field": "post_threads",
+     "text": "ويعمل على إعادة الخدمة",
+     "why": "The source only says Xbox Support advised the issue is being investigated; nothing says Xbox is working to restore the service."
+    },
+    {
+     "kind": "unsupported",
+     "field": "post_quick_x",
+     "text": "ويعمل على إعادة الخدمة",
+     "why": "The source only says Xbox Support advised the issue is being investigated; nothing says Xbox is working to restore the service."
+    },
+    {
+     "kind": "unsupported",
+     "field": "post_quick_threads",
+     "text": "ويعمل على إعادة الخدمة",
+     "why": "The source only says Xbox Support advised the issue is being investigated; nothing says Xbox is working to restore the service."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-22T12:16:50Z",
+   "by": "sonnet-reader-2",
+   "hash_read": "dfab55187c1301a36ff2d9bce988f2273c752d79fac70752c989a85f85ba8216",
+   "claims": 4,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-dfab55187c13",
+  "hash": "dfab55187c1301a36ff2d9bce988f2273c752d79fac70752c989a85f85ba8216",
+  "at": "2026-12-22T12:16:50Z",
+  "by": "sonnet-reader-2",
+  "round": 2
+ }
+}

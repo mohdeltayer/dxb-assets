@@ -1,0 +1,119 @@
+{
+ "story": "2026-12-22-xbox-beaumont-2027-console-updates",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-22T12:16:00Z",
+   "by": "sonnet-reader",
+   "hash_read": "198da40b9368a0c1fff82d1b88c9da9348f93bd2c320716300ed0a928dcc016e",
+   "claims": 4,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "post_x",
+     "text": "وتحدث عن خطط الفريق ليناير وفبراير",
+     "why": "Beaumont only says he had a meeting that morning about the team's plans for January and February; he shares none of them (and says he does not want to drop feature ideas). «تحدث عن خطط» makes the reader think he described the plans. Say only that he mentioned a meeting about them, or drop it."
+    },
+    {
+     "kind": "meaning",
+     "field": "post_threads",
+     "text": "وتحدث عن خطط الفريق ليناير وفبراير",
+     "why": "Beaumont only says he had a meeting that morning about the team's plans for January and February; he shares none of them (and says he does not want to drop feature ideas). «تحدث عن خطط» makes the reader think he described the plans. Say only that he mentioned a meeting about them, or drop it."
+    },
+    {
+     "kind": "meaning",
+     "field": "post_quick_x",
+     "text": "وتحدث عن خطط الفريق ليناير وفبراير",
+     "why": "Beaumont only says he had a meeting that morning about the team's plans for January and February; he shares none of them (and says he does not want to drop feature ideas). «تحدث عن خطط» makes the reader think he described the plans. Say only that he mentioned a meeting about them, or drop it."
+    },
+    {
+     "kind": "meaning",
+     "field": "post_quick_threads",
+     "text": "وتحدث عن خطط الفريق ليناير وفبراير",
+     "why": "Beaumont only says he had a meeting that morning about the team's plans for January and February; he shares none of them (and says he does not want to drop feature ideas). «تحدث عن خطط» makes the reader think he described the plans. Say only that he mentioned a meeting about them, or drop it."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-22T12:16:50Z",
+   "by": "sonnet-reader-2",
+   "hash_read": "07f447ad21d022e03703c429ac70a99801ed737b65bfbda87979e2f93e9bd4ce",
+   "claims": 5,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "post_x",
+     "text": "لما يمكن أن يحدث في 2027",
+     "why": "The source remark answers a question about console updates («What is 2027 going to bring console updates?»). The Arabic never mentions consoles or their updates, so a reader takes it as excitement about anything Xbox in 2027 (games, hardware). The writer should state the console-update scope."
+    },
+    {
+     "kind": "meaning",
+     "field": "post_threads",
+     "text": "لما يمكن أن يحدث في 2027",
+     "why": "The source remark answers a question about console updates («What is 2027 going to bring console updates?»). The Arabic never mentions consoles or their updates, so a reader takes it as excitement about anything Xbox in 2027 (games, hardware). The writer should state the console-update scope."
+    },
+    {
+     "kind": "meaning",
+     "field": "post_quick_x",
+     "text": "لما يمكن أن يحدث في 2027",
+     "why": "The source remark answers a question about console updates («What is 2027 going to bring console updates?»). The Arabic never mentions consoles or their updates, so a reader takes it as excitement about anything Xbox in 2027 (games, hardware). The writer should state the console-update scope."
+    },
+    {
+     "kind": "meaning",
+     "field": "post_quick_threads",
+     "text": "لما يمكن أن يحدث في 2027",
+     "why": "The source remark answers a question about console updates («What is 2027 going to bring console updates?»). The Arabic never mentions consoles or their updates, so a reader takes it as excitement about anything Xbox in 2027 (games, hardware). The writer should state the console-update scope."
+    },
+    {
+     "kind": "grammar",
+     "field": "post_x",
+     "text": "إنهم أكثر حماسًا",
+     "why": "The plural pronoun «إنهم» has no plural antecedent; only Beaumont and the singular «فريق» precede it. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "إن الفريق أكثر حماسًا"
+    },
+    {
+     "kind": "grammar",
+     "field": "post_threads",
+     "text": "إنهم أكثر حماسًا",
+     "why": "The plural pronoun «إنهم» has no plural antecedent; only Beaumont and the singular «فريق» precede it. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "إن الفريق أكثر حماسًا"
+    },
+    {
+     "kind": "grammar",
+     "field": "post_quick_x",
+     "text": "إنهم أكثر حماسًا",
+     "why": "The plural pronoun «إنهم» has no plural antecedent; only Beaumont and the singular «فريق» precede it. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "إن الفريق أكثر حماسًا"
+    },
+    {
+     "kind": "grammar",
+     "field": "post_quick_threads",
+     "text": "إنهم أكثر حماسًا",
+     "why": "The plural pronoun «إنهم» has no plural antecedent; only Beaumont and the singular «فريق» precede it. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "إن الفريق أكثر حماسًا"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-22T12:17:23Z",
+   "by": "sonnet-reader-3",
+   "hash_read": "07f447ad21d022e03703c429ac70a99801ed737b65bfbda87979e2f93e9bd4ce",
+   "claims": 5,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-07f447ad21d0",
+  "hash": "07f447ad21d022e03703c429ac70a99801ed737b65bfbda87979e2f93e9bd4ce",
+  "at": "2026-12-22T12:17:23Z",
+  "by": "sonnet-reader-3",
+  "round": 3
+ }
+}
