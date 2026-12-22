@@ -3807,7 +3807,8 @@
    },
    "reel": {
     "slot": "2026-12-22T16:00:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
   "note": "quick live 2026-12-22T07:20:00Z (was: scheduled)",
@@ -3816,11 +3817,16 @@
     "kind": "quick",
     "published_at": "2026-12-22T07:20:00Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-22T16:07:19Z"
    }
   ],
   "published_at": "2026-12-22T07:20:00Z",
   "quick_at": "2026-12-22T07:20:00Z",
   "reason": "risk card p2quick-20261222-laufey-risk; post after 06:50Z with no answer",
+  "reel_at": "2026-12-22T16:07:19Z",
   "since": "2026-12-22T07:20:00Z",
   "slot": "2026-12-22T11:20:00+04:00",
   "state": "published"
@@ -5913,8 +5919,16 @@
  },
  "2026-12-22-roller-coaster-park-simulator": {
   "commission": "reel",
-  "since": "2026-12-22T14:09:16Z",
-  "state": "building"
+  "forms": {
+   "reel": {
+    "slot": "2026-12-22T17:00:00Z",
+    "state": "scheduled"
+   }
+  },
+  "note": "reel scheduled for 2026-12-22T17:00:00Z (was: building)",
+  "since": "2026-12-22T16:07:09Z",
+  "slot": "2026-12-22T17:00:00Z",
+  "state": "scheduled"
  },
  "2026-12-22-romancing-saga-3-destinies-united-soundtrack-feb-24-gonintendo": {
   "commission": "quick",
@@ -6819,13 +6833,22 @@
   "forms": {
    "reel": {
     "slot": "2026-12-22T15:40:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-22T15:40:00Z",
-  "since": "2026-12-22T15:20:34Z",
+  "note": "reel live 2026-12-22T15:43:09Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-22T16:07:19Z"
+   }
+  ],
+  "published_at": "2026-12-22T16:07:19Z",
+  "reel_at": "2026-12-22T16:07:19Z",
+  "since": "2026-12-22T15:43:09Z",
   "slot": "2026-12-22T15:40:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-22-zelda-oot-projected-outsell-mw4": {
   "commission": "quick",
