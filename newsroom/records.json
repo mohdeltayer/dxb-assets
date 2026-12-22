@@ -2862,13 +2862,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-22T22:50:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-22T22:50:00+04:00 (was: building)",
-  "since": "2026-12-22T14:17:02Z",
+  "note": "quick live 2026-12-22T18:50:17Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-22T18:50:17Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-22T18:50:17Z",
+  "quick_at": "2026-12-22T18:50:17Z",
+  "since": "2026-12-22T18:50:17Z",
   "slot": "2026-12-22T22:50:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-22-avatar-legends-patch-5-tagah-launch-trailer": {
   "commission": "reel",
@@ -2897,13 +2907,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-22T22:40:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-22T22:40:00+04:00 (was: building)",
-  "since": "2026-12-22T14:17:02Z",
+  "note": "quick live 2026-12-22T18:40:14Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-22T18:40:14Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-22T18:40:14Z",
+  "quick_at": "2026-12-22T18:40:14Z",
+  "since": "2026-12-22T18:40:14Z",
   "slot": "2026-12-22T22:40:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-22-batman-arkham-bruce-wayne-ue5-rumour-wccftech": {
   "commission": "quick",
@@ -3488,7 +3508,8 @@
   "forms": {
    "quick": {
     "slot": "2026-12-22T23:10:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "reel": {
     "slot": "2026-12-22T17:30:00Z",
@@ -3501,9 +3522,15 @@
    {
     "kind": "reel",
     "published_at": "2026-12-22T18:42:42Z"
+   },
+   {
+    "kind": "quick",
+    "published_at": "2026-12-22T19:10:17Z",
+    "via": "buffer"
    }
   ],
   "published_at": "2026-12-22T18:42:42Z",
+  "quick_at": "2026-12-22T19:10:17Z",
   "reel_at": "2026-12-22T18:42:42Z",
   "since": "2026-12-22T17:31:24Z",
   "slot": "2026-12-22T17:30:00Z",
@@ -3681,13 +3708,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-22T23:00:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-22T23:00:00+04:00 (was: building)",
-  "since": "2026-12-22T16:16:56Z",
+  "note": "quick live 2026-12-22T19:01:52Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-22T19:01:52Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-22T19:01:52Z",
+  "quick_at": "2026-12-22T19:01:52Z",
+  "since": "2026-12-22T19:01:52Z",
   "slot": "2026-12-22T23:00:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-22-dwproton-wuthering-waves-fix": {
   "commission": "quick",
@@ -3753,8 +3790,10 @@
  },
  "2026-12-22-elder-scrolls-6-2028-rumour": {
   "commission": "quick",
-  "since": "2026-12-22T19:12:25Z",
-  "state": "building"
+  "note": "dropped: duplicate: posted earlier today as tes-vi-schreier-2028-comment (was: building)",
+  "reason": "duplicate: posted earlier today as tes-vi-schreier-2028-comment",
+  "since": "2026-12-22T19:19:29Z",
+  "state": "dropped"
  },
  "2026-12-22-electric-callboy-bloodborne-elden-ring": {
   "commission": "quick",
@@ -3886,6 +3925,12 @@
   "since": "2026-12-22T04:29:03Z",
   "slot": "2026-12-22T19:50:00+04:00",
   "state": "published"
+ },
+ "2026-12-22-famitsu-super-popular-game-award-2026": {
+  "note": "dropped: already posted (Famitsu creators vote)",
+  "reason": "already posted (Famitsu creators vote)",
+  "since": "2026-12-22T19:19:29Z",
+  "state": "dropped"
  },
  "2026-12-22-farmbotic-open-playtest-steam": {
   "commission": "quick",
@@ -5543,13 +5588,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-22T22:20:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-22T22:20:00+04:00 (was: building)",
-  "since": "2026-12-22T14:17:02Z",
+  "note": "quick live 2026-12-22T18:20:15Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-22T18:20:15Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-22T18:20:15Z",
+  "quick_at": "2026-12-22T18:20:15Z",
+  "since": "2026-12-22T18:20:15Z",
   "slot": "2026-12-22T22:20:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-22-metroid-ravenous-teaser-preorders-jan-28": {
   "commission": "reel",
@@ -6543,10 +6598,11 @@
     "state": "scheduled"
    }
   },
-  "note": "quick scheduled for 2026-12-23T13:45:00+04:00 (was: building)",
-  "since": "2026-12-22T19:18:32Z",
+  "note": "dropped: duplicate: PS Store holiday sale already posted 22 Dec (was: scheduled)",
+  "reason": "duplicate: PS Store holiday sale already posted 22 Dec",
+  "since": "2026-12-22T19:19:29Z",
   "slot": "2026-12-23T13:45:00+04:00",
-  "state": "scheduled"
+  "state": "dropped"
  },
  "2026-12-22-pukey-goddess-new-goods-animate-preorder": {
   "commission": "quick",
@@ -7704,13 +7760,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-22T22:30:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-22T22:30:00+04:00 (was: building)",
-  "since": "2026-12-22T14:17:02Z",
+  "note": "quick live 2026-12-22T18:30:45Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-22T18:30:45Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-22T18:30:45Z",
+  "quick_at": "2026-12-22T18:30:45Z",
+  "since": "2026-12-22T18:30:45Z",
   "slot": "2026-12-22T22:30:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-22-white-album2-visual-enhanced-march-25": {
   "commission": "quick",
@@ -7978,8 +8044,10 @@
  },
  "2026-12-22-xqc-ai-clone-steam-demo": {
   "commission": "quick",
-  "since": "2026-12-22T19:12:25Z",
-  "state": "building"
+  "note": "dropped: duplicate: posted earlier today as xqc-accused-copying-indie-game (was: building)",
+  "reason": "duplicate: posted earlier today as xqc-accused-copying-indie-game",
+  "since": "2026-12-22T19:19:29Z",
+  "state": "dropped"
  },
  "2026-12-22-yubiten-android-out-now": {
   "commission": "quick",
