@@ -2592,22 +2592,29 @@
    },
    "story": {
     "slot": "2026-12-22T08:00:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
   "note": "quick live 2026-12-22T04:00:10Z (was: scheduled)",
   "published": [
+   {
+    "kind": "story",
+    "published_at": "2026-12-22T04:00:00Z",
+    "via": "buffer"
+   },
    {
     "kind": "quick",
     "published_at": "2026-12-22T04:00:10Z",
     "via": "buffer"
    }
   ],
-  "published_at": "2026-12-22T04:00:10Z",
+  "published_at": "2026-12-22T04:00:00Z",
   "quick_at": "2026-12-22T04:00:10Z",
   "since": "2026-12-22T04:00:10Z",
   "slot": "2026-12-22T08:00:00+04:00",
-  "state": "published"
+  "state": "published",
+  "story_at": "2026-12-22T04:00:00Z"
  },
  "2026-12-22-ancient-magic-switch-delayed-jan-14-gonintendo": {
   "commission": "quick",
@@ -2652,13 +2659,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-22T08:55:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-22T08:55:00+04:00 (was: building)",
-  "since": "2026-12-21T23:09:23Z",
+  "note": "quick live 2026-12-22T04:55:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-22T04:55:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-22T04:55:00Z",
+  "quick_at": "2026-12-22T04:55:00Z",
+  "since": "2026-12-22T04:55:00Z",
   "slot": "2026-12-22T08:55:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-22-beyblade-x-evobattle-digital-beybooster-vol-9-11-gonintendo": {
   "commission": "quick",
@@ -2670,7 +2687,8 @@
    },
    "story": {
     "slot": "2026-12-22T17:45:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
   "note": "quick live 2026-12-22T04:17:02Z (was: scheduled)",
@@ -2679,13 +2697,19 @@
     "kind": "quick",
     "published_at": "2026-12-22T04:17:02Z",
     "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2026-12-22T04:18:00Z",
+    "via": "buffer"
    }
   ],
   "published_at": "2026-12-22T04:17:02Z",
   "quick_at": "2026-12-22T04:17:02Z",
   "since": "2026-12-22T04:17:02Z",
   "slot": "2026-12-22T17:45:00+04:00",
-  "state": "published"
+  "state": "published",
+  "story_at": "2026-12-22T04:18:00Z"
  },
  "2026-12-22-bleszinski-devs-use-ai-scarlet-letter-vgc": {
   "commission": "quick",
@@ -3046,6 +3070,11 @@
   "slot": "2026-12-22T07:00:00Z",
   "state": "scheduled"
  },
+ "2026-12-22-granblue-fantasy-relink-sale-50-off-zeta-fediel-skins-ascii": {
+  "commission": "quick",
+  "since": "2026-12-22T05:10:37Z",
+  "state": "building"
+ },
  "2026-12-22-gta-vi-mandy-actor-lexie-shoaibi-secrecy-ign": {
   "commission": "quick",
   "forms": {
@@ -3085,13 +3114,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-22T08:40:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-22T08:40:00+04:00 (was: building)",
-  "since": "2026-12-21T23:09:23Z",
+  "note": "quick live 2026-12-22T04:40:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-22T04:40:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-22T04:40:00Z",
+  "quick_at": "2026-12-22T04:40:00Z",
+  "since": "2026-12-22T04:40:00Z",
   "slot": "2026-12-22T08:40:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-22-id-software-no-fallout-fps-eurogamer": {
   "commission": "quick",
@@ -3358,6 +3397,11 @@
   "slot": "2026-12-22T21:50:00+04:00",
   "state": "scheduled"
  },
+ "2026-12-22-monsterest-early-access-feb-16-2027-4gamer": {
+  "commission": "reel",
+  "since": "2026-12-22T05:10:35Z",
+  "state": "building"
+ },
  "2026-12-22-moon-30th-anniversary-fan-survey-onion-games": {
   "commission": "quick",
   "forms": {
@@ -3412,6 +3456,11 @@
   "slot": "2026-12-22T17:05:00+04:00",
   "state": "published"
  },
+ "2026-12-22-navinosuke-yo-kai-buster-demo-jan-7-gematsu": {
+  "commission": "quick",
+  "since": "2026-12-22T05:10:38Z",
+  "state": "building"
+ },
  "2026-12-22-nintendo-play-the-hits-eshop-sale-jan-3": {
   "commission": "quick",
   "forms": {
@@ -3457,6 +3506,11 @@
   "since": "2026-12-22T00:50:00Z",
   "slot": "2026-12-22T04:50:00+04:00",
   "state": "published"
+ },
+ "2026-12-22-no-im-not-a-human-moonshine-update-4gamer": {
+  "commission": "quick",
+  "since": "2026-12-22T05:10:36Z",
+  "state": "building"
  },
  "2026-12-22-palworld-buckley-horizontal-content-plans-gamesradar": {
   "commission": "quick",
@@ -3799,6 +3853,11 @@
   "slot": "2026-12-22T09:10:00+04:00",
   "state": "scheduled"
  },
+ "2026-12-22-tamagotchi-plaza-resort-free-update-bandai-namco": {
+  "commission": "quick",
+  "since": "2026-12-22T05:10:39Z",
+  "state": "building"
+ },
  "2026-12-22-ubisoft-winter-sale-eso-holiday-sale": {
   "commission": "quick",
   "forms": {
@@ -3887,6 +3946,11 @@
   "since": "2026-12-21T16:14:20Z",
   "slot": "2026-12-22T17:00:00+04:00",
   "state": "scheduled"
+ },
+ "2026-12-22-zun-toby-fox-hello-indie-interview-part-2-nintendo": {
+  "commission": "quick",
+  "since": "2026-12-22T05:10:33Z",
+  "state": "building"
  },
  "vampire-party": {
   "forms": {
