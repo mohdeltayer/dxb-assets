@@ -29,7 +29,7 @@
   ],
   [
    "god-of-war-laufey-story-trailer.mp4",
-   49.0,
+   48.5,
    2.4,
    [
     [
@@ -42,23 +42,13 @@
    "god-of-war-laufey-story-trailer.mp4",
    52.1,
    2.5,
-   [
-    [
-     0.0,
-     0.5
-    ]
-   ]
+   0.14
   ],
   [
    "god-of-war-laufey-story-trailer.mp4",
    56.5,
    1.9,
-   [
-    [
-     0.0,
-     0.5
-    ]
-   ]
+   0.31
   ],
   [
    "god-of-war-laufey-story-trailer.mp4",
@@ -75,12 +65,7 @@
    "god-of-war-laufey-story-trailer.mp4",
    64.2,
    3.4,
-   [
-    [
-     0.0,
-     0.5
-    ]
-   ]
+   0.36
   ],
   [
    "god-of-war-laufey-story-trailer.mp4",
@@ -108,21 +93,16 @@
    "god-of-war-laufey-story-trailer.mp4",
    74.6,
    2.6,
-   [
-    [
-     0.0,
-     0.5
-    ]
-   ]
+   0.33
   ]
  ],
  "lines": [
   [
    1,
-   3,
+   2,
    [
     [
-     "قدّرت Alinea Analytics عائدات\nحجوزات Laufey على PS5 بنحو 20 مليون دولار.",
+     "قدّرت Alinea Analytics\nعائدات حجوزات Laufey",
      {
       "size": 54
      }
@@ -130,11 +110,11 @@
    ]
   ],
   [
-   4,
+   3,
    6,
    [
     [
-     "ويشمل التقدير عائدات حجوزات اللعبة\nعلى PS5 حول العالم حتى 15 ديسمبر 2026.",
+     "على PS5 بنحو 20 مليون دولار. ويشمل\nالتقدير عائدات حجوزات اللعبة على PS5\nحول العالم حتى 15 ديسمبر 2026.",
      {
       "size": 54
      }
@@ -166,7 +146,7 @@
   ]
  ],
  "spoken": "قدّرت Alinea Analytics عائدات حجوزات Laufey على PS5 بنحو 20 مليون دولار. ويشمل التقدير عائدات حجوزات اللعبة على PS5 حول العالم حتى 15 ديسمبر 2026. ومن المقرر إطلاقها في 20 مايو 2027 بعد تأجيلها من فبراير.",
- "headline": "Laufey تتصدر حجوزات PS5\nبين ألعاب 2027 بحسب تقديرات",
+ "headline": "لعبة Laufey تتصدر حجوزات PS5\nبين ألعاب 2027 بحسب تقديرات",
  "opener_hook": "تتصدر Laufey حجوزات\nألعاب PS5 لـ2027",
  "hook_short": "تتصدر Laufey حجوزات\nألعاب PS5 لـ2027",
  "label": "تقرير",
@@ -193,11 +173,7 @@
  "template": "trailer",
  "skin": "house",
  "cut": false,
- "track": [
-  "god-of-war-laufey-story-trailer.mp4",
-  40.0
- ],
- "track_from_first_shot": true,
+ "track": "bed",
  "decision_log": {
   "footage": "official story trailer (game's own), the file the 11 Dec release-date Reel used",
   "shots": "picked by eye on a frame sheet: no rating card, logos, heart or blood shots",
@@ -226,9 +202,75 @@
  "showcase_fit": "full",
  "story_blocks": true,
  "head_size": 76,
- "jingle": "launch",
+ "jingle": "neon_c",
  "max_zoom": 2.0,
  "person_photo": "none",
  "subject_person": null,
- "theme": "gold"
+ "theme": "gold",
+ "text_fit": {
+  "fitted": true,
+  "result": "fixed"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fixed",
+   "at": "2026-12-22T08:26:43Z",
+   "what": "lines 1-3: re-broken at whole clauses; lines 1-3: a long clause re-broken at a phrase boundary; lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the"
+  },
+  "sound": {
+   "result": "fixed",
+   "at": "2026-12-22T08:26:49Z",
+   "what": "F1 numbers Reel: our bed, the trailer track god-of-war-laufey-story-trailer.mp4 ignored"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-22T08:26:49Z"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fixed",
+   "at": "2026-12-22T08:26:43Z",
+   "what": "lines 1-3: re-broken at whole clauses; lines 1-3: a long clause re-broken at a phrase boundary; lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the",
+   "station": "text_fit"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-22T08:26:49Z",
+   "what": "F1 numbers Reel: our bed, the trailer track god-of-war-laufey-story-trailer.mp4 ignored",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-22T08:26:49Z",
+   "station": "assets"
+  }
+ ],
+ "style": "lines",
+ "sound": "neon_c",
+ "track_ignored": [
+  "god-of-war-laufey-story-trailer.mp4",
+  40.0
+ ],
+ "bed_reason": "numbers Reel: our bed, the trailer track ignored (station F1)",
+ "sound_station": [
+  {
+   "rule": "F1",
+   "result": "fixed",
+   "what": "numbers Reel: our bed, the trailer track god-of-war-laufey-story-trailer.mp4 ignored"
+  }
+ ],
+ "freshness": {
+  "assets": [
+   {
+    "file": "god-of-war-laufey-story-trailer.mp4",
+    "kind": "video",
+    "date": "2026-12-11",
+    "how": "dated url"
+   }
+  ],
+  "latest_release": null,
+  "actions": [],
+  "secs": 0.0
+ }
 }
