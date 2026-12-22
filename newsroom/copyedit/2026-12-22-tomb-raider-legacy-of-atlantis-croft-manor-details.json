@@ -10,14 +10,39 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-22T10:36:23Z",
+   "by": "sonnet-reader-a627",
+   "hash_read": "2bcb7f5e5b927c5f4f385d6abacf83a31f03cbd5fd4495cefe6ae5fc4d96b2bc",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "repeat",
+     "field": "spoken",
+     "text": "تقول Crystal Dynamics إن قصر كروفت صار جزءًا أساسيًا من القصة.",
+     "why": "the first line repeats the headline (قصر كروفت قصة): it gives the next fact (who said it, what changes, what is not confirmed)"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-22T10:39:33Z",
+   "by": "sonnet-reader-af91",
+   "hash_read": "bee8a5945e9a000772f68193719e2b5bfce0cb29e72933d15f067b08caf143cd",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
+ "event": "other",
  "approval": {
-  "id": "ce-353cdb3e2ed2",
-  "hash": "353cdb3e2ed2fbdbda0a0901198cb3e108bd758553ed8f28818088d91646c1d3",
-  "at": "2026-12-22T10:13:33Z",
-  "by": "ce-tomb-raider-legacy-of-atlantis-croft-manor-details",
-  "round": 1
- },
- "event": "other"
+  "id": "ce-bee8a5945e9a",
+  "hash": "bee8a5945e9a000772f68193719e2b5bfce0cb29e72933d15f067b08caf143cd",
+  "at": "2026-12-22T10:39:33Z",
+  "by": "sonnet-reader-af91",
+  "round": 3
+ }
 }
