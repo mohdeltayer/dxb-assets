@@ -1,6 +1,6 @@
 {
  "name": "fortnite-smiling-friends-trailer",
- "out": "cards/2026-12/fortnite-smiling-friends-trailer-reel-v2.mp4",
+ "out": "cards/2026-12/fortnite-smiling-friends-trailer-reel-v3.mp4",
  "verdict": "pass",
  "warnings": [
   {
@@ -29,7 +29,7 @@
   },
   {
    "stage": "lifeless",
-   "detail": "lifeless score 62.0 (still_share 0.661, longest still 5.3 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
+   "detail": "lifeless score 63.2 (still_share 0.699, longest still 5.2 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
   }
  ],
  "ladder": [
@@ -46,15 +46,15 @@
    "why": "soft shade under line group(s) [0]: bright footage behind them"
   }
  ],
- "job_to_pass_min": 5.2,
- "at": "2026-12-22T19:32:23Z",
+ "job_to_pass_min": 4.4,
+ "at": "2026-12-22T20:21:42Z",
  "findings": [],
  "notes": [
   "length 47.6 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
   "pace: nothing changes for 47.6 s at 0.0 (change every 4 s)",
   "source quality: fortnite-smiling-friends-teaser.mp4: low bitrate 0.7 Mbps (floor 3.0 Mbps for 1280x720 at 30 fps) (lowbit)",
   "render_job: audio split: not applied, audio as rendered; reason job sets audio_split false",
-  "render_job: lifeless: {\"score\": 62.0, \"still_share\": 0.661, \"longest_still\": 5.3, \"cuts_per_10s\": 0.8, \"held_under_text\": 0.0, \"secs\": 50.1, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}"
+  "render_job: lifeless: {\"score\": 63.2, \"still_share\": 0.699, \"longest_still\": 5.2, \"cuts_per_10s\": 0.82, \"held_under_text\": 0.0, \"secs\": 48.5, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}"
  ],
  "autofixed": [
   {
@@ -63,8 +63,8 @@
    "what": "fallback: fallback: the fit left a line empty; the lines kept as written"
   }
  ],
- "job_sha": "e6aa7aff7fe9110cd070dcc870a13f8df0b71b9d",
- "dispatches": 3,
+ "job_sha": "9c2a0d5c75725f7aeccd7d0e95e7f77e3b527f8f",
+ "dispatches": 4,
  "source_summary": {
   "min_height": 720,
   "max_zoom": 0.84,
@@ -90,15 +90,14 @@
  },
  "job_path": "jobs/done/fortnite-smiling-friends-trailer.json",
  "stage_minutes": {
-  "queue": 0.02,
+  "queue": 0.03,
   "setup": 0.1,
   "fetch": 0.02,
-  "shots": 0.05,
-  "checks": 0.38,
-  "render": 3.07,
-  "after": 0.37,
-  "upload": 0.07,
-  "job": 3.9
+  "shots": 0.04,
+  "checks": 0.36,
+  "render": 2.02,
+  "after": 0.35,
+  "job": 2.8
  },
  "job_after_autofix": {
   "render_lane": "server",
@@ -148,6 +147,14 @@
     "own_trailer": true,
     "published": "2026-12-21",
     "stream": true
+   },
+   {
+    "file": "fortnite-smiling-friends-pim.png",
+    "repo": "live/2026-12-22/fortnite-smiling-friends-pim.png",
+    "kind": "keyart",
+    "subject": true,
+    "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/4b8889e6f42690d6397c5ce7392a29338f9cda7a/live/2026-12-22/fortnite-smiling-friends-pim.png",
+    "published": "2022-01-07"
    }
   ],
   "shots": [
@@ -191,20 +198,8 @@
    0.0
   ],
   "opener": {
-   "cover_footage": true,
-   "cover_at": [
-    [
-     "fortnite-smiling-friends-teaser.mp4",
-     0.6
-    ]
-   ]
+   "auto": true
   },
-  "cover_at": [
-   [
-    "fortnite-smiling-friends-teaser.mp4",
-    0.6
-   ]
-  ],
   "opener_hook": "وصول Smiling Friends\nإلى Fortnite",
   "hook_short": "وصول Smiling Friends\nإلى Fortnite",
   "showcase_reason": "the trailer itself at its own width, uncut (step 5B)",
@@ -244,14 +239,16 @@
    "credit on every clip": "yes",
    "picture matches the lines": "yes: no story lines"
   },
-  "out": "cards/2026-12/fortnite-smiling-friends-trailer-reel-v2.mp4",
+  "out": "cards/2026-12/fortnite-smiling-friends-trailer-reel-v3.mp4",
   "pace_ok": true,
   "pace_reason": "the whole 48 s teaser as one uncut stretch, picture and sound from the same seconds",
   "hook": "وصول Smiling Friends\nإلى Fortnite",
   "footage_source": "Fortnite's official teaser on its X account (21 Dec)",
+  "event_art": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/4b8889e6f42690d6397c5ce7392a29338f9cda7a/live/2026-12-22/fortnite-smiling-friends-pim.png",
+  "cover_subject": "Smiling Friends",
   "rerender": {
-   "reason": "factual_error",
-   "note": "v1 headline got the word for game put before Smiling Friends, which is a TV series"
+   "reason": "fault",
+   "note": "v2 cover was generic Fortnite art of another character (final viewing sent it back); the cover is now the official Smiling Friends still around Pim"
   },
   "text_fit": {
    "fitted": true,
@@ -260,14 +257,14 @@
   "stations": {
    "text_fit": {
     "result": "fallback",
-    "at": "2026-12-22T19:28:16Z",
+    "at": "2026-12-22T20:18:43Z",
     "what": "fallback: the fit left a line empty; the lines kept as written"
    }
   },
   "stations_log": [
    {
     "result": "fallback",
-    "at": "2026-12-22T19:28:16Z",
+    "at": "2026-12-22T20:18:43Z",
     "what": "fallback: the fit left a line empty; the lines kept as written",
     "station": "text_fit"
    }

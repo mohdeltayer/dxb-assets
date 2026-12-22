@@ -377702,5 +377702,116 @@
   "setup_min": 0.52,
   "story": "wuthering-waves-4-0-ps5-out-now",
   "upload_secs": 5.0
+ },
+ {
+  "name": "fortnite-smiling-friends-trailer-reel-v3.mp4",
+  "profile": "standard",
+  "at": "2026-12-22T20:20Z",
+  "stages": {
+   "checks": 4.8,
+   "montage": 21.6,
+   "text": 37.0,
+   "audio": 1.1,
+   "outro": 22.1
+  },
+  "total": 86.5,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-22T20:19Z",
+  "finished_at": "2026-12-22T20:20Z",
+  "render_min": 1.44,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "fortnite-smiling-friends-teaser.mp4",
+    "start": 0.0,
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "mbps": 0.71,
+    "rows": 720,
+    "zoom": 0.84,
+    "zoom_fill": 2.67,
+    "lowbit": true
+   }
+  ],
+  "source_summary": {
+   "min_height": 720,
+   "max_zoom": 0.84,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 2.67,
+   "lowbit_shots": 1
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "job sets audio_split false"
+  },
+  "cover_source": "key art",
+  "cover_rung": "1: story art",
+  "cover_art": "event art https://raw.githubusercontent.com/mohdeltayer/dxb-assets/4b8889e6f42690d6397c5ce7392a29338f9cda7a/live/2026-12-22/fortnite-smiling-friends-pim.png",
+  "cover_rule4": "met",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -13.73,
+   "input_tp": -3.59,
+   "gain_db": -0.27,
+   "target": -14.0,
+   "card_untouched_from": 48.633,
+   "result": "pass",
+   "what": "body -13.7 LUFS, within 0.3 dB of -14.0"
+  },
+  "lifeless": {
+   "score": 63.2,
+   "still_share": 0.699,
+   "longest_still": 5.2,
+   "cuts_per_10s": 0.82,
+   "held_under_text": 0.0,
+   "secs": 48.5,
+   "storybook": false,
+   "mode": "report-only",
+   "over": true
+  },
+  "pipeline": {
+   "fetch": 1.2,
+   "shots": 2.5,
+   "checks": 17.0,
+   "render": 126.0,
+   "after": 20.8
+  },
+  "softgate": {
+   "warnings": 6,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 0,
+     "step": "frames",
+     "why": "kept: no clear subject (74% empty); source text: Boss dont know get; source text: Ine FRIENDS and Cartoon"
+    },
+    {
+     "kind": "text",
+     "slot": "reel",
+     "step": "a",
+     "why": "soft shade under line group(s) [0]: bright footage behind them"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 168,
+  "queue_wait_secs": 2,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1289,
+  "peak_mem_mb": 2218,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 106661,
+  "peak_disk_mb": 109222,
+  "min_disk_free_mb": 136884,
+  "setup_min": 0.1,
+  "story": "fortnite-smiling-friends-trailer",
+  "job_sha": "9c2a0d5c75725f7aeccd7d0e95e7f77e3b527f8f",
+  "dispatches": 3,
+  "sound": "trailer",
+  "footage": true
  }
 ]
