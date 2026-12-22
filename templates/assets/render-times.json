@@ -369704,5 +369704,117 @@
   "sound": "trailer",
   "footage": true,
   "upload_secs": 4.0
+ },
+ {
+  "name": "danganronpa-2x2-azuma-scene-reel-v2.mp4",
+  "profile": "standard",
+  "at": "2026-12-22T10:30Z",
+  "stages": {
+   "checks": 0.9,
+   "montage": 19.9,
+   "text": 20.2,
+   "audio": 0.6,
+   "outro": 12.5
+  },
+  "total": 54.1,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-22T10:29Z",
+  "finished_at": "2026-12-22T10:30Z",
+  "render_min": 0.9,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "danganronpa-azuma-scene.mp4",
+    "start": 0.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 4.56,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": true
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 0.56,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 1.78,
+   "lowbit_shots": 1
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "job sets audio_split false"
+  },
+  "cover_source": "best frame (fails the rules)",
+  "cover_rung": "today's cover (fallback)",
+  "cover_rule4": "not met: art: none passed | frames: face under our text; figure cut by the edge; figure too small or partial (a hand, a back, a crowd); no character (an object, a hand or scenery)",
+  "cover_fallback": "today",
+  "cover_reason": "frames: face under our text; figure cut by the edge; figure too small or partial (a hand, a back, a crowd); no character (an object, a hand or scenery) | key art: none found | logo: none found",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -21.15,
+   "input_tp": -5.46,
+   "gain_db": 4.46,
+   "target": -14.0,
+   "card_untouched_from": 27.567,
+   "result": "fixed",
+   "what": "body -21.1 LUFS, -5.5 dBTP: one gain of +4.46 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 61.1,
+   "still_share": 0.735,
+   "longest_still": 4.7,
+   "cuts_per_10s": 1.09,
+   "held_under_text": 0.0,
+   "secs": 27.5,
+   "storybook": false,
+   "mode": "report-only",
+   "over": true
+  },
+  "pipeline": {
+   "fetch": 2.0,
+   "shots": 5.9,
+   "checks": 21.6,
+   "render": 197.0,
+   "after": 16.6
+  },
+  "softgate": {
+   "warnings": 10,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 0,
+     "step": "frames",
+     "why": "kept: black; no clear subject (98% empty); soft or blurred (0.4); source text: Chunsoft Ltd All Rights; source text: Chunsoft Ltd Chunsoft rved; source text: Chunsoft Ltd Rights Reserved"
+    },
+    {
+     "kind": "picture",
+     "slot": 0,
+     "step": "d",
+     "why": "blocked (end slate): moved to danganronpa-azuma-scene.mp4 at 0.0 s (past the blocked range)"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 244,
+  "queue_wait_secs": 1,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1297,
+  "peak_mem_mb": 2266,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 106805,
+  "peak_disk_mb": 108293,
+  "min_disk_free_mb": 137813,
+  "setup_min": 0.12,
+  "story": "danganronpa-2x2-azuma-scene",
+  "job_sha": "6681ba3aaab40b2e59cef30609ec2ee66e33a036",
+  "dispatches": 2,
+  "sound": "trailer",
+  "footage": true
  }
 ]
