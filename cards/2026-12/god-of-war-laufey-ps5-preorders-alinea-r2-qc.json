@@ -1,6 +1,6 @@
 {
  "name": "god-of-war-laufey-ps5-preorders-alinea-r2",
- "out": "cards/2026-12/god-of-war-laufey-ps5-preorders-alinea-r2-reel-v2.mp4",
+ "out": "cards/2026-12/god-of-war-laufey-ps5-preorders-alinea-r2-reel-v3.mp4",
  "verdict": "pass",
  "warnings": [
   {
@@ -40,21 +40,142 @@
    "why": "moved to god-of-war-laufey-story-trailer.mp4 at 94.27 s (soft or blurred (3.1); too dark)"
   },
   {
+   "kind": "picture",
+   "slot": 7,
+   "step": "a",
+   "why": "blocked (possible blood marks on the white top (final viewing 22 Dec)): moved to god-of-war-laufey-story-trailer.mp4 at 82.76 s (evenly spaced)"
+  },
+  {
    "kind": "text",
    "slot": "line 3",
    "step": "a",
-   "why": "3.5 s of 4.1 s: shot 8 lengthened by 0.79 s"
+   "why": "3.3 s of 4.1 s: shot 8 lengthened by 0.99 s"
   }
  ],
- "job_to_pass_min": 10.2,
- "at": "2026-12-22T08:50:22Z",
+ "job_to_pass_min": 11.9,
+ "at": "2026-12-22T09:44:39Z",
  "findings": [],
  "notes": [
-  "length 19.7 s before the end card (target 12 to 20 s)",
+  "length 19.5 s before the end card (target 12 to 20 s)",
   "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
-  "render_job: lifeless: {\"score\": 9.5, \"still_share\": 0.053, \"longest_still\": 0.9, \"cuts_per_10s\": 1.94, \"held_under_text\": 0.0, \"secs\": 20.6, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+  "render_job: lifeless: {\"score\": 6.6, \"still_share\": 0.064, \"longest_still\": 0.9, \"cuts_per_10s\": 2.94, \"held_under_text\": 0.0, \"secs\": 20.4, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
  ],
  "autofixed": [
+  {
+   "where": "shot 1",
+   "rule": "subject_drift",
+   "what": "moved from 49.00 to 48.50 s, the nearest stretch of the same source with the subject inside",
+   "before": [
+    "god-of-war-laufey-story-trailer.mp4",
+    49.0,
+    2.4,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   "after": [
+    "god-of-war-laufey-story-trailer.mp4",
+    48.5,
+    2.4,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ]
+  },
+  {
+   "where": "shot 2",
+   "rule": "subject_drift",
+   "what": "focus [[0.0, 0.5]] to 0.14: the subject stays inside the window",
+   "before": [
+    "god-of-war-laufey-story-trailer.mp4",
+    52.1,
+    2.5,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   "after": [
+    "god-of-war-laufey-story-trailer.mp4",
+    52.1,
+    2.5,
+    0.14
+   ]
+  },
+  {
+   "where": "shot 3",
+   "rule": "subject_cut",
+   "what": "focus [[0.0, 0.5]] to 0.31: the subject stays inside the window",
+   "before": [
+    "god-of-war-laufey-story-trailer.mp4",
+    56.5,
+    1.9,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   "after": [
+    "god-of-war-laufey-story-trailer.mp4",
+    56.5,
+    1.9,
+    0.31
+   ]
+  },
+  {
+   "where": "shot 5",
+   "rule": "subject_cut",
+   "what": "focus [[0.0, 0.5]] to 0.36: the subject stays inside the window",
+   "before": [
+    "god-of-war-laufey-story-trailer.mp4",
+    64.2,
+    3.4,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   "after": [
+    "god-of-war-laufey-story-trailer.mp4",
+    64.2,
+    3.4,
+    0.36
+   ]
+  },
+  {
+   "where": "shot 7",
+   "rule": "subject_cut",
+   "what": "focus [[0.0, 0.5]] to 0.27: the subject stays inside the window",
+   "before": [
+    "god-of-war-laufey-story-trailer.mp4",
+    70.5,
+    1.6,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   "after": [
+    "god-of-war-laufey-story-trailer.mp4",
+    70.5,
+    1.6,
+    0.27
+   ]
+  },
   {
    "where": "shot 8",
    "rule": "subject_cut",
@@ -78,8 +199,8 @@
    ]
   }
  ],
- "job_sha": "b22e3d9f7cbc054c99a98b36f94ae1a60a99d524",
- "dispatches": 3,
+ "job_sha": "700b3e7c32e7ef55bc5837ef238094a3df9902ca",
+ "dispatches": 4,
  "source_summary": {
   "min_height": 1080,
   "max_zoom": 0.56,
@@ -105,21 +226,20 @@
  },
  "job_path": "jobs/done/god-of-war-laufey-ps5-preorders-alinea-r2.json",
  "stage_minutes": {
-  "queue": 0.02,
-  "setup": 0.13,
-  "fetch": 3.2,
-  "shots": 0.62,
-  "checks": 2.01,
-  "render": 2.06,
-  "after": 0.98,
-  "upload": 0.07,
-  "job": 8.87
+  "queue": 0.03,
+  "setup": 0.17,
+  "fetch": 3.58,
+  "shots": 1.22,
+  "checks": 2.65,
+  "render": 2.28,
+  "after": 1.02,
+  "job": 10.75
  },
  "job_after_autofix": {
   "name": "god-of-war-laufey-ps5-preorders-alinea-r2",
   "story": "2026-12-22-god-of-war-laufey-ps5-preorders-alinea-estimate",
   "render_lane": "server",
-  "out": "cards/2026-12/god-of-war-laufey-ps5-preorders-alinea-r2-reel-v2.mp4",
+  "out": "cards/2026-12/god-of-war-laufey-ps5-preorders-alinea-r2-reel-v3.mp4",
   "story_class": "numbers",
   "story_class_why": "a pre-order estimate is the news, over the official story trailer",
   "kind_news": "numbers",
@@ -130,13 +250,20 @@
     "url": "https://assets.ign.com/videos/mediaconvert/2026/12/11/3840/50e16fbb-7cf5-495a-9f2f-396aebb08ad3-1796956236.mp4",
     "referer": "https://www.ign.com/",
     "trailer": "God of War Laufey Official Story Trailer"
+   },
+   {
+    "file": "laufey-cover-frame.jpg",
+    "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/402f5e8bb6e797f8620c1f385219bd5a7ddec35f/live/2026-12-22/laufey-cover-frame.jpg",
+    "kind": "keyart",
+    "subject": true,
+    "shows": "God of War Laufey, official story trailer frame at 16.0 s"
    }
   ],
   "shots": [
    [
     "god-of-war-laufey-story-trailer.mp4",
-    40.0,
-    3.0,
+    46.0,
+    2.8,
     [
      [
       0.0,
@@ -197,14 +324,9 @@
    ],
    [
     "god-of-war-laufey-story-trailer.mp4",
-    72.3,
-    1.8,
-    [
-     [
-      0.0,
-      0.5
-     ]
-    ]
+    70.5,
+    1.6,
+    0.27
    ],
    [
     "god-of-war-laufey-story-trailer.mp4",
@@ -328,7 +450,7 @@
   "sound": "neon_c",
   "track_ignored": [
    "god-of-war-laufey-story-trailer.mp4",
-   40.0
+   46.0
   ],
   "bed_reason": "numbers Reel: our bed, the trailer track ignored (station F1)",
   "sound_station": [
@@ -350,6 +472,12 @@
      "kind": "video",
      "date": "2026-12-11",
      "how": "dated url"
+    },
+    {
+     "file": "laufey-cover-frame.jpg",
+     "kind": "keyart",
+     "date": null,
+     "how": "unknown"
     }
    ],
    "latest_release": null,
@@ -357,43 +485,20 @@
    "secs": 0.0
   },
   "rerender": {
-   "reason": "text",
-   "note": "headline cut mid-sentence by the server; a sentence ran across screens; last shot ran into black"
+   "reason": "graphic",
+   "note": "official key art has blood: cover is now a clean official trailer frame; two shots with blood marks replaced"
   },
-  "text_fit": {
-   "fitted": true,
-   "result": "pass"
-  },
+  "distinct_pictures": 0,
   "stations": {
-   "text_fit": {
-    "result": "pass",
-    "at": "2026-12-22T08:41:21Z"
-   },
-   "sound": {
-    "result": "fixed",
-    "at": "2026-12-22T08:41:23Z",
-    "what": "F1 numbers Reel: our bed, the trailer track god-of-war-laufey-story-trailer.mp4 ignored; F1 numbers Reel on our bed"
-   },
    "assets": {
     "result": "pass",
-    "at": "2026-12-22T08:41:23Z"
+    "at": "2026-12-22T09:33:45Z"
    }
   },
   "stations_log": [
    {
     "result": "pass",
-    "at": "2026-12-22T08:41:21Z",
-    "station": "text_fit"
-   },
-   {
-    "result": "fixed",
-    "at": "2026-12-22T08:41:23Z",
-    "what": "F1 numbers Reel: our bed, the trailer track god-of-war-laufey-story-trailer.mp4 ignored; F1 numbers Reel on our bed",
-    "station": "sound"
-   },
-   {
-    "result": "pass",
-    "at": "2026-12-22T08:41:23Z",
+    "at": "2026-12-22T09:33:45Z",
     "station": "assets"
    }
   ]
