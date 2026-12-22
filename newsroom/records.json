@@ -3723,26 +3723,32 @@
    },
    "reel": {
     "slot": "2026-12-22T08:30:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": "2026-12-23T01:30:00+04:00",
     "state": "scheduled"
    }
   },
-  "note": "reel scheduled for 2026-12-22T08:30:00Z (was: quick_out)",
+  "note": "reel live 2026-12-22T08:31:12Z (was: scheduled)",
   "published": [
    {
     "kind": "quick",
     "published_at": "2026-12-22T06:13:00Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-22T08:40:20Z"
    }
   ],
   "published_at": "2026-12-22T06:13:00Z",
   "quick_at": "2026-12-22T06:13:00Z",
-  "since": "2026-12-22T07:04:42Z",
+  "reel_at": "2026-12-22T08:40:20Z",
+  "since": "2026-12-22T08:31:12Z",
   "slot": "2026-12-22T08:30:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-22-moon-30th-anniversary-fan-survey-onion-games": {
   "commission": "quick",
