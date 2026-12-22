@@ -82,6 +82,7 @@ jobs:
         run: |
           (cd coverkit/kit && sh check.sh) 2>&1 | tail -5
           python -W ignore coverkit/integration/test_integration.py 2>&1 | tail -4
+          python -W ignore coverkit/integration/test_choose.py 2>&1 | tail -4
       - name: Dubai Bold, 16 channel chips
         run: |
           python coverkit/kit/fit.py --font "$DUBAI" --badges coverkit/kit/channel-badges.json > "$RUNNER_TEMP/badges-dubai.json" || true
@@ -89,12 +90,13 @@ jobs:
           python coverkit/integration/fontreport.py badges "$RUNNER_TEMP/badges-noto.json" "$RUNNER_TEMP/badges-dubai.json"
       - name: cover_hook first-try fit over every finished job, Dubai against Noto
         run: python coverkit/integration/fontreport.py hooks "$DUBAI"
-      - name: Shadow replay, the same 300 stories as 16 Dec in 3 shards, blocker A plates (aim.py, dark/empty/cut refused) and blocker C hooks fitted before art, Dubai Bold (no post, no render, no Buffer)
+      - name: Shadow replay, the same 300 stories as 16 Dec in 3 shards, replay 16 plates chosen by eye (choices.json; choose.py) and blocker C hooks fitted before art, Dubai Bold (no post, no render, no Buffer)
         timeout-minutes: 270
         env:
           COVER_FONT: ${{ env.DUBAI }}
           PLATES: aim
           REPLAY_ITEMS: coverkit/evidence/replay-dubai/items.txt
+          CHOICES: coverkit/evidence/replay16/choices.json
           SHARD: ${{ matrix.shard }}
           SHARDS: 3
         run: |

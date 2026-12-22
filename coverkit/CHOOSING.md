@@ -1,0 +1,53 @@
+# Choosing a cover by eye: design for the live line
+
+Status: design only (22 Dec 2026). Nothing here is built or switched on. Replay 16 is the proof of the method in shadow.
+
+## Why
+
+Replays 10 to 15 tuned thresholds on a detector's box. The box does not know what a viewer sees: a back view, a speck, a
+fist and a face in shadow can all score well. Mohammad's rule is about seeing (a full picture, a recognisable character,
+the face and head fully in frame, clearly lit), so the picture is chosen by looking.
+
+## What separates a cover that passes from one that fails
+
+- Passes: one figure owns the frame, the head sits in the clear band above the headline, there is light on the face or
+  helmet, and the headline lies on the chest. Mostly made art: key art, portraits, a held shot in a trailer.
+- Fails: a gameplay screenshot cut down to a phone shape. A back view, a tiny figure, a face in shadow, a head running
+  into an edge, a HUD, or the headline over the only face.
+- So which picture is used matters more than how it is cropped.
+
+## The steps
+
+1. **Server, no key.** When a story's facts are fixed, `candidates.py` collects the official pictures (hero, portrait,
+   capsule, screenshots, page art) and the trailers' key frames. It writes one numbered contact sheet with a ruler on two
+   edges, plus `candidates.json` (number, address, second of the trailer, size). It judges nothing.
+2. **A Claude run looks.** The Reel desk already views every cover. It opens the sheet, picks one picture and writes one
+   line per story into `choice.json`:
+   `{"n": 11, "x": 0.50, "y": 0.20, "head": 0.28}`: which picture, where the centre of the head is, how tall the head is.
+   Optional: `bottom` (show nothing below this point: subtitles, a HUD), `lift` (a dark picture, at most 2.0), `s` and `yc`
+   (size and height asked for by eye), or `{"logo": true, "why": "..."}` when no picture has a character.
+3. **Server, no key.** `choose.py` cuts exactly that crop, the kit composes the cover and runs its own checks (size, text
+   fit, text over the headline, no picture used on another story).
+4. **The same run looks at the finished cover** and may correct the numbers, twice at most. Then it takes another picture,
+   and the logo only after that.
+5. **A different fresh viewer says pass or fail.** Whoever chose never approves its own cover. Only a pass is used.
+6. **If any step is late or fails, today's live cover goes out.** The kit never holds a Reel back.
+
+## Rules the server enforces, whatever the choice says
+
+- Only addresses that were on the server's own contact sheet: the choice gives a number, not a link.
+- One picture never covers two stories (kept in a used-pictures list, by address and second).
+- Numbers are clamped (zoom, lift, position), so a slip gives a weak cover, never a broken file.
+- No key, token or login is needed on the server, and none is stored there.
+
+## What it costs
+
+- One contact sheet and one finished cover per story for the chooser, one finished cover for the approver.
+- Trailers: only the key frames are read, so a sheet takes seconds to a couple of minutes, mostly the download. It should
+  run when the story is briefed, not when the Reel is due.
+
+## Open before it could be built
+
+- Games with no Steam page need their own source of official pictures (the publisher's page or the Reel's own footage).
+- Where `choice.json` travels: the desk's existing slip is the natural place, so no new permission is needed.
+- Breaking stories may be too fast for it. They would keep today's cover.

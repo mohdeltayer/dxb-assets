@@ -28,6 +28,7 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import os  # noqa: E402
 import aim  # noqa: E402
+import choose  # noqa: E402
 import coverhook  # noqa: E402
 from fit import Type  # noqa: E402
 
@@ -142,6 +143,35 @@ def aim_sources(game, keep, j, frames_dir):
     return srcs, app
 
 
+def chosen_plate(c, out):
+    """Replay 16 (Mohammad, 20 and 22 Dec 2026): the picture and the crop a viewer chose by eye (choose.py), never a
+    detector's box. A trailer frame is taken again from the same official video at the same second."""
+    src = c['src']
+    if c.get('t') is not None:
+        src = str(choose.frame(c['src'], c['t'], Path(str(out) + '.frame.png')))
+    im = aim.load(src)
+    p, s = choose.plate(im, c)
+    p.save(out)
+    return {'src': c['src'], 'source': 'chosen by eye: ' + str(c.get('kind')), 'layout': 'scene', 'scale': round(s, 3),
+            'confidence': None, 'head_box': choose.head_box(im, c), **({'t': c['t']} if c.get('t') is not None else {})}
+
+
+def make_logo(app, game, j, out, why):
+    """The logo cover from the first store address that works, else None; reasons are added to `why`."""
+    other_title = False
+    for lu in (logo_urls(app) if app else []):
+        if other_title and 'header' in lu:       # the app's logo names another title: its header art carries the same name
+            why.append('header skipped (logo names another title)')
+            continue
+        try:                                     # a 404 at one address is the next address, never the end
+            return aim.logo_cover(lu, out, game,
+                                  list(j.get('game_aliases') or []) + [x for x in [j.get('game_short')] if x])
+        except Exception as le:   # noqa: BLE001
+            why.append(type(le).__name__)
+            other_title = other_title or 'another title' in str(le)
+    return None
+
+
 def plate(url, focus, out):
     from PIL import Image, ImageOps
     import opener
@@ -190,6 +220,9 @@ def build(outdir, limit=300):
     wf = HERE / 'written-hooks.json'
     if wf.exists():
         written = json.loads(wf.read_text())
+    picks = None                                # replay 16: the viewer's choices (item -> picture and head, or logo)
+    if os.environ.get('CHOICES'):
+        picks = json.loads(Path(os.environ['CHOICES']).read_text())
     want = None
     if os.environ.get('REPLAY_ITEMS'):         # the same stories as an earlier replay, for a like-for-like comparison
         want = [x.strip() for x in Path(os.environ['REPLAY_ITEMS']).read_text().split() if x.strip()]
@@ -205,6 +238,9 @@ def build(outdir, limit=300):
         if base in seen or (want is not None and base not in want):
             continue
         seen.add(base)
+        if picks is not None and base not in picks:   # nobody looked at this story's pictures: never guessed at
+            skipped.append({'item': base, 'game': j['game'].strip(), 'stage': 'choice', 'why': 'no viewer choice'})
+            continue
         game = j['game'].strip()
         if written.get(base):
             j = dict(j, cover_hook=written[base])
@@ -216,7 +252,28 @@ def build(outdir, limit=300):
         mode = os.environ.get('PLATES', 'aim')
         corr = []
         try:
-            if mode == 'aim':
+            if picks is not None:
+                # chosen by eye: no search and no second plate; a story the viewer gave no picture gets the logo cover
+                c = picks[base]
+                why = []
+                if c.get('logo'):
+                    app = c.get('app')
+                    dec = make_logo(app, game, j, outdir / f'{base}.png', why)
+                    if dec is None:
+                        raise ValueError(f'no picture chosen and no logo ({",".join(why) or "no app"})')
+                    dec['sources_tried'] = ['viewer saw every official still and trailer frame']
+                else:
+                    if (key := f"{c['src']}@{c.get('t')}") in used:
+                        raise ValueError('the chosen picture already covers another story')
+                    dec = chosen_plate(c, outdir / f'{base}.png')
+                    used.add(key)
+                layout = dec['layout']
+                meta = {'plate_source': dec['source'], 'plate_scale': dec['scale'], 'plate_conf': dec['confidence'],
+                        'character': dec.get('fallback') != 'logo cover',
+                        **{k: dec[k] for k in ('sources_tried', 'fallback', 'head_box', 't') if dec.get(k) is not None}}
+                urls = [(dec['src'], 0.5)]
+                n = faces(outdir / f'{base}.png', net)
+            elif mode == 'aim':
                 srcs, app = aim_sources(game, keep, j, outdir / '.frames')
                 if not srcs:
                     raise ValueError('no official art found')
@@ -238,18 +295,7 @@ def build(outdir, limit=300):
                 except ValueError as e:          # no face and no clean key art: the logo cover, then screenshots
                     dec, why = None, []
                     tried_sources = sorted({x[1] for x in main})   # the brief names the sources tried
-                    other_title = False
-                    for lu in (logo_urls(app) if app else []):
-                        if other_title and 'header' in lu:   # the app's logo names another title: its header art
-                            why.append('header skipped (logo names another title)')   # carries the same name
-                            continue
-                        try:                     # a 404 at one address is the next address, never the end
-                            dec = aim.logo_cover(lu, outdir / f'{base}.png', game,
-                                                  list(j.get('game_aliases') or []) + [x for x in [j.get('game_short')] if x])
-                            break
-                        except Exception as le:   # noqa: BLE001
-                            why.append(type(le).__name__)
-                            other_title = other_title or 'another title' in str(le)
+                    dec = make_logo(app, game, j, outdir / f'{base}.png', why)
                     if dec is None and shots:
                         try:
                             dec = aim.aim(shots, outdir / f'{base}.png', outdir / '.aim')
@@ -286,7 +332,7 @@ def build(outdir, limit=300):
         lines = hook['lines']
         chip = j.get('chip') or j.get('label')
         badge = chip if chip in BADGES else CHIP.get(chip, 'جديد')
-        if mode != 'aim':
+        if mode != 'aim' and picks is None:
             alt_focus = 0.25 if (urls[0][1] or 0.5) >= 0.5 else 0.75
             try:
                 plate(urls[0][0], alt_focus, outdir / f'{base}--reaim.png')
