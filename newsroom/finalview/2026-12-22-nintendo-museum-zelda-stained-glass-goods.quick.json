@@ -1,6 +1,6 @@
 {
  "story": "2026-12-22-nintendo-museum-zelda-stained-glass-goods.quick",
- "state": "sent_back",
+ "state": "approved",
  "rounds": [
   {
    "at": "2026-12-22T08:15:45Z",
@@ -41,6 +41,50 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-22T08:17:04Z",
+   "by": "aa78bbe6",
+   "file": "cards/quick/2026-12/2026-12-22-nintendo-museum-zelda-stained-glass-goods.jpg",
+   "sha": "23d0f53c9d2a52bbb28bcf2e69b7b62c927519c06c94b64c312ef03371a29804",
+   "cap_hash": "3788922fd2d97ff6fa0239ee94300e67ae688cfa1f4ae8dd2b677797dc39c41d",
+   "believes": [
+    "The Nintendo Museum starts selling new merchandise on 23 December, inspired by the The Legend of Zelda stained glass displayed in the museum, as reported by Famitsu.",
+    "The picture shows the Nintendo Museum building and its logo, not the new goods."
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "attribution",
+     "severity": "minor",
+     "where": "cover",
+     "text": "Image footer says «المصدر: Nintendo» while both captions credit Famitsu",
+     "why": "A viewer may see two sources. The footer reads as the picture's credit, and the source text quotes a Nintendo Museum shop notice, so no false belief follows."
+    },
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "cover",
+     "text": "Museum exterior and logo only; no stained glass, goods or Zelda imagery, and no headline on the image",
+     "why": "It is the right venue and no wrong game is shown, but the image alone does not tell the news; the captions do."
+    },
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "cover",
+     "text": "Watermark «ديجيتال لاونج @the_digilounge» sits on a blurred grey patch overlapping the lower corner of the logo panel; the handle is faint",
+     "why": "Cosmetic. The Nintendo Museum logo and the footer remain readable."
+    }
+   ],
+   "result": "approved"
   }
- ]
+ ],
+ "approval": {
+  "id": "fv-23d0f53c9d-378892",
+  "sha": "23d0f53c9d2a52bbb28bcf2e69b7b62c927519c06c94b64c312ef03371a29804",
+  "cap_hash": "3788922fd2d97ff6fa0239ee94300e67ae688cfa1f4ae8dd2b677797dc39c41d",
+  "file": "cards/quick/2026-12/2026-12-22-nintendo-museum-zelda-stained-glass-goods.jpg",
+  "at": "2026-12-22T08:17:04Z",
+  "by": "aa78bbe6"
+ }
 }

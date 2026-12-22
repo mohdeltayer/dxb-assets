@@ -2651,13 +2651,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-22T11:15:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-22T11:15:00+04:00 (was: building)",
-  "since": "2026-12-22T00:18:18Z",
+  "note": "quick live 2026-12-22T07:15:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-22T07:15:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-22T07:15:00Z",
+  "quick_at": "2026-12-22T07:15:00Z",
+  "since": "2026-12-22T07:15:00Z",
   "slot": "2026-12-22T11:15:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-22-avatar-legends-patch-5-tagah-launch-trailer": {
   "commission": "reel",
@@ -2814,7 +2824,8 @@
   "forms": {
    "quick": {
     "slot": "2026-12-22T11:35:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "reel": {
     "slot": "2026-12-22T06:00:00Z",
@@ -2831,9 +2842,15 @@
    {
     "kind": "reel",
     "published_at": "2026-12-22T06:06:40Z"
+   },
+   {
+    "kind": "quick",
+    "published_at": "2026-12-22T07:35:00Z",
+    "via": "buffer"
    }
   ],
   "published_at": "2026-12-22T06:06:40Z",
+  "quick_at": "2026-12-22T07:35:00Z",
   "reel_at": "2026-12-22T06:06:40Z",
   "since": "2026-12-22T06:00:00Z",
   "slot": "2026-12-22T06:00:00Z",
@@ -2940,17 +2957,27 @@
   "forms": {
    "quick": {
     "slot": "2026-12-22T12:05:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": "2026-12-22T12:05:00+04:00",
     "state": "scheduled"
    }
   },
-  "note": "story scheduled for 2026-12-22T12:05:00+04:00",
-  "since": "2026-12-22T01:18:41Z",
+  "note": "quick live 2026-12-22T08:05:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-22T08:05:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-22T08:05:00Z",
+  "quick_at": "2026-12-22T08:05:00Z",
+  "since": "2026-12-22T08:05:00Z",
   "slot": "2026-12-22T12:05:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-22-divinity-original-sin-2-cross-gen-multiplayer-gonintendo": {
   "commission": "quick",
@@ -3144,14 +3171,24 @@
   "forms": {
    "quick": {
     "slot": "2026-12-22T11:20:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-22T11:20:00+04:00 (was: held)",
+  "note": "quick live 2026-12-22T07:20:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-22T07:20:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-22T07:20:00Z",
+  "quick_at": "2026-12-22T07:20:00Z",
   "reason": "risk card p2quick-20261222-laufey-risk; post after 06:50Z with no answer",
-  "since": "2026-12-22T07:11:54Z",
+  "since": "2026-12-22T07:20:00Z",
   "slot": "2026-12-22T11:20:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-22-god-save-birmingham-devolver-publisher-march-2027": {
   "commission": "reel",
@@ -3222,7 +3259,8 @@
   "forms": {
    "quick": {
     "slot": "2026-12-22T11:55:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "reel": {
     "slot": "2026-12-22T07:30:00Z",
@@ -3240,9 +3278,15 @@
     "kind": "reel",
     "published_at": "2026-12-22T07:30:00Z",
     "via": "buffer"
+   },
+   {
+    "kind": "quick",
+    "published_at": "2026-12-22T07:55:00Z",
+    "via": "buffer"
    }
   ],
   "published_at": "2026-12-22T07:30:00Z",
+  "quick_at": "2026-12-22T07:55:00Z",
   "reel_at": "2026-12-22T07:30:00Z",
   "since": "2026-12-22T07:30:00Z",
   "slot": "2026-12-22T07:30:00Z",
@@ -3253,36 +3297,58 @@
   "forms": {
    "quick": {
     "slot": "2026-12-22T12:15:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": "2026-12-22T12:15:00+04:00",
     "state": "scheduled"
    }
   },
-  "note": "story scheduled for 2026-12-22T12:15:00+04:00",
-  "since": "2026-12-22T01:18:41Z",
+  "note": "quick live 2026-12-22T08:15:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-22T08:15:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-22T08:15:00Z",
+  "quick_at": "2026-12-22T08:15:00Z",
+  "since": "2026-12-22T08:15:00Z",
   "slot": "2026-12-22T12:15:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-22-gta-vi-uk-boxed-chart-fifth-week-geekradar": {
   "commission": "quick",
   "forms": {
    "quick": {
     "slot": "2026-12-22T11:40:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-22T11:40:00+04:00 (was: held)",
+  "note": "quick live 2026-12-22T07:40:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-22T07:40:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-22T07:40:00Z",
+  "quick_at": "2026-12-22T07:40:00Z",
   "reason": "risk card p2quick-20261222-ukchart-risk; post after 06:50Z with no answer",
-  "since": "2026-12-22T07:11:55Z",
+  "since": "2026-12-22T07:40:00Z",
   "slot": "2026-12-22T11:40:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-22-hearthstone-esports-2027-four-masters-tour": {
   "commission": "quick",
-  "since": "2026-12-22T08:10:37Z",
-  "state": "building"
+  "note": "held: risk card p2quick-20261222-hearthstone-risk: no answer by 08:46Z, the next run posts it (X and Threads); copy edit and final view approved, card built (was: building)",
+  "reason": "risk card p2quick-20261222-hearthstone-risk: no answer by 08:46Z, the next run posts it (X and Threads); copy edit and final view approved, card built",
+  "since": "2026-12-22T08:17:41Z",
+  "state": "held"
  },
  "2026-12-22-higgsfield-ai-video-concept-art-accusation-kotaku": {
   "commission": "quick",
@@ -3405,13 +3471,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-22T12:10:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-22T12:10:00+04:00 (was: building)",
-  "since": "2026-12-22T07:14:57Z",
+  "note": "quick live 2026-12-22T08:10:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-22T08:10:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-22T08:10:00Z",
+  "quick_at": "2026-12-22T08:10:00Z",
+  "since": "2026-12-22T08:10:00Z",
   "slot": "2026-12-22T12:10:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-22-kotor-remake-script-rewritten-voiced-protagonist-variety": {
   "commission": "quick",
@@ -3764,8 +3840,16 @@
  },
  "2026-12-22-nintendo-museum-zelda-stained-glass-goods": {
   "commission": "quick",
-  "since": "2026-12-22T08:10:38Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-22T13:22:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-22T13:22:00+04:00 (was: building)",
+  "since": "2026-12-22T08:17:13Z",
+  "slot": "2026-12-22T13:22:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-22-nintendo-play-the-hits-eshop-sale-jan-3": {
   "commission": "quick",
@@ -3845,13 +3929,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-22T11:17:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-22T11:17:00+04:00 (was: building)",
-  "since": "2026-12-22T06:21:00Z",
+  "note": "quick live 2026-12-22T07:17:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-22T07:17:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-22T07:17:00Z",
+  "quick_at": "2026-12-22T07:17:00Z",
+  "since": "2026-12-22T07:17:00Z",
   "slot": "2026-12-22T11:17:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-22-palworld-buckley-horizontal-content-plans-gamesradar": {
   "commission": "quick",
@@ -3975,17 +4069,27 @@
   "forms": {
    "quick": {
     "slot": "2026-12-22T11:25:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": "2026-12-22T11:25:00+04:00",
     "state": "scheduled"
    }
   },
-  "note": "story scheduled for 2026-12-22T11:25:00+04:00",
-  "since": "2026-12-22T01:18:41Z",
+  "note": "quick live 2026-12-22T07:25:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-22T07:25:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-22T07:25:00Z",
+  "quick_at": "2026-12-22T07:25:00Z",
+  "since": "2026-12-22T07:25:00Z",
   "slot": "2026-12-22T11:25:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-22-playway-winter-sale-steam-jan-4": {
   "commission": "quick",
@@ -4009,22 +4113,40 @@
   "forms": {
    "quick": {
     "slot": "2026-12-22T11:45:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": "2026-12-22T11:45:00+04:00",
     "state": "scheduled"
    }
   },
-  "note": "story scheduled for 2026-12-22T11:45:00+04:00",
-  "since": "2026-12-22T02:19:47Z",
+  "note": "quick live 2026-12-22T07:45:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-22T07:45:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-22T07:45:00Z",
+  "quick_at": "2026-12-22T07:45:00Z",
+  "since": "2026-12-22T07:45:00Z",
   "slot": "2026-12-22T11:45:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-22-pukey-goddess-new-goods-animate-preorder": {
   "commission": "quick",
-  "since": "2026-12-22T08:10:38Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-22T12:52:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-22T12:52:00+04:00 (was: building)",
+  "since": "2026-12-22T08:16:47Z",
+  "slot": "2026-12-22T12:52:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-22-pukey-goddess-shot-trick-3-million-copies": {
   "commission": "quick",
@@ -4177,13 +4299,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-22T11:27:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-22T11:27:00+04:00 (was: building)",
-  "since": "2026-12-22T06:21:00Z",
+  "note": "quick live 2026-12-22T07:27:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-22T07:27:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-22T07:27:00Z",
+  "quick_at": "2026-12-22T07:27:00Z",
+  "since": "2026-12-22T07:27:00Z",
   "slot": "2026-12-22T11:27:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-22-saturday-am-battle-manga-ps5-2027-gematsu": {
   "commission": "quick",
@@ -4238,14 +4370,24 @@
   "forms": {
    "quick": {
     "slot": "2026-12-22T11:50:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-22T11:50:00+04:00 (was: held)",
+  "note": "quick live 2026-12-22T07:50:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-22T07:50:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-22T07:50:00Z",
+  "quick_at": "2026-12-22T07:50:00Z",
   "reason": "risk card p2quick-20261222-sombras-risk; post after 06:50Z with no answer",
-  "since": "2026-12-22T07:11:55Z",
+  "since": "2026-12-22T07:50:00Z",
   "slot": "2026-12-22T11:50:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-22-stardust-wish-of-witch-switch-2-update-crash-fix": {
   "commission": "quick",
@@ -4266,8 +4408,16 @@
  },
  "2026-12-22-steam-eleven-new-free-games-screenrant": {
   "commission": "quick",
-  "since": "2026-12-22T08:10:40Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-22T13:12:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-22T13:12:00+04:00 (was: building)",
+  "since": "2026-12-22T08:16:47Z",
+  "slot": "2026-12-22T13:12:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-22-steamos-3-10-3-beta-3-9-10-valve": {
   "commission": "quick",
@@ -4314,18 +4464,36 @@
   "forms": {
    "quick": {
     "slot": "2026-12-22T11:37:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-22T11:37:00+04:00 (was: building)",
-  "since": "2026-12-22T06:21:00Z",
+  "note": "quick live 2026-12-22T07:37:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-22T07:37:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-22T07:37:00Z",
+  "quick_at": "2026-12-22T07:37:00Z",
+  "since": "2026-12-22T07:37:00Z",
   "slot": "2026-12-22T11:37:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-22-trails-sky-2nd-first-sale-falcom-holiday": {
   "commission": "quick",
-  "since": "2026-12-22T08:10:41Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-22T12:42:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-22T12:42:00+04:00 (was: building)",
+  "since": "2026-12-22T08:16:47Z",
+  "slot": "2026-12-22T12:42:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-22-ubisoft-winter-sale-eso-holiday-sale": {
   "commission": "quick",
@@ -4352,8 +4520,10 @@
  },
  "2026-12-22-ubisoft-winter-sale-up-to-90": {
   "commission": "quick",
-  "since": "2026-12-22T08:10:41Z",
-  "state": "building"
+  "note": "dropped: already posted by us: 2026-12-22-ubisoft-winter-sale-eso-holiday-sale (quick post 05:10 Dubai) (was: building)",
+  "reason": "already posted by us: 2026-12-22-ubisoft-winter-sale-eso-holiday-sale (quick post 05:10 Dubai)",
+  "since": "2026-12-22T08:17:41Z",
+  "state": "dropped"
  },
  "2026-12-22-ugreen-honkai-star-rail-collection-uae-saudi": {
   "commission": "quick",
@@ -4406,18 +4576,28 @@
   "forms": {
    "quick": {
     "slot": "2026-12-22T11:30:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "reel": {
     "slot": "2026-12-22T09:30:00Z",
     "state": "scheduled"
    }
   },
-  "note": "reel scheduled for 2026-12-22T09:30:00Z",
+  "note": "quick live 2026-12-22T07:30:00Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-22T07:30:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-22T07:30:00Z",
+  "quick_at": "2026-12-22T07:30:00Z",
   "reason": "risk card p2quick-20261222-warframe-risk; post after 06:50Z with no answer",
-  "since": "2026-12-22T08:02:43Z",
+  "since": "2026-12-22T07:30:00Z",
   "slot": "2026-12-22T09:30:00Z",
-  "state": "scheduled"
+  "state": "quick_out"
  },
  "2026-12-22-wow-forever-class-balance-pace-to-slow-gamerant": {
   "commission": "quick",
@@ -4448,8 +4628,16 @@
  },
  "2026-12-22-wow-holiday-build-a-bundle": {
   "commission": "quick",
-  "since": "2026-12-22T08:10:38Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-22T12:32:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-22T12:32:00+04:00 (was: building)",
+  "since": "2026-12-22T08:16:47Z",
+  "slot": "2026-12-22T12:32:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-22-wwe-fight-or-ride-roblox-fightful": {
   "commission": "quick",
