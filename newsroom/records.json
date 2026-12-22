@@ -2318,13 +2318,22 @@
   "forms": {
    "reel": {
     "slot": "2026-12-22T00:50:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-22T00:50:00Z",
-  "since": "2026-12-21T23:18:49Z",
+  "note": "reel live 2026-12-22T00:50:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-22T00:56:23Z"
+   }
+  ],
+  "published_at": "2026-12-22T00:56:23Z",
+  "reel_at": "2026-12-22T00:56:23Z",
+  "since": "2026-12-22T00:50:00Z",
   "slot": "2026-12-22T00:50:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-21-steam-2026-releases-pass-30000-automaton": {
   "commission": "quick",
