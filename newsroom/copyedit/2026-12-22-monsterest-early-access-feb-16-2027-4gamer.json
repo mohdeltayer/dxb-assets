@@ -1,6 +1,6 @@
 {
  "story": "2026-12-22-monsterest-early-access-feb-16-2027-4gamer",
- "state": "sent_back",
+ "state": "approved",
  "rounds": [
   {
    "at": "2026-12-22T05:11:48Z",
@@ -35,7 +35,63 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-22T05:12:48Z",
+   "by": "helper-monsterest2",
+   "hash_read": "c90ddd4b6f69ff2f72b57c28633949543b056ed758a624f3d469223419aa34e5",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "label",
+     "field": "label",
+     "text": "تقرير",
+     "why": "The source says the developer team Sile itself announced the early-access date today (Sileは本日…発表した). «تقرير» tells the reader this is an unconfirmed press report; a date the developer announced itself takes «رسمي», and the announcer should be clear."
+    },
+    {
+     "kind": "label",
+     "field": "post_x",
+     "text": "تقرير",
+     "why": "The source says the developer team Sile itself announced the early-access date today (Sileは本日…発表した). «تقرير» tells the reader this is an unconfirmed press report; a date the developer announced itself takes «رسمي», and the announcer should be clear."
+    },
+    {
+     "kind": "label",
+     "field": "post_threads",
+     "text": "تقرير",
+     "why": "The source says the developer team Sile itself announced the early-access date today (Sileは本日…発表した). «تقرير» tells the reader this is an unconfirmed press report; a date the developer announced itself takes «رسمي», and the announcer should be clear."
+    },
+    {
+     "kind": "label",
+     "field": "post_quick_x",
+     "text": "تقرير",
+     "why": "The source says the developer team Sile itself announced the early-access date today (Sileは本日…発表した). «تقرير» tells the reader this is an unconfirmed press report; a date the developer announced itself takes «رسمي», and the announcer should be clear."
+    },
+    {
+     "kind": "label",
+     "field": "post_quick_threads",
+     "text": "تقرير",
+     "why": "The source says the developer team Sile itself announced the early-access date today (Sileは本日…発表した). «تقرير» tells the reader this is an unconfirmed press report; a date the developer announced itself takes «رسمي», and the announcer should be clear."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-22T05:13:27Z",
+   "by": "helper-monsterest-3",
+   "hash_read": "9477f7738d492483329a7b906310110db6eee5dfcc31689c41bb02b244d64366",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
- "event": "other"
+ "event": "other",
+ "approval": {
+  "id": "ce-9477f7738d49",
+  "hash": "9477f7738d492483329a7b906310110db6eee5dfcc31689c41bb02b244d64366",
+  "at": "2026-12-22T05:13:27Z",
+  "by": "helper-monsterest-3",
+  "round": 3
+ }
 }
