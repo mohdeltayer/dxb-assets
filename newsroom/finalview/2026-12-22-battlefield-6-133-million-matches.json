@@ -73,14 +73,44 @@
     }
    ],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-22T17:55:36Z",
+   "by": "sonnet-viewer-bf",
+   "file": "cards/2026-12/battlefield-6-133-million-matches-reel-v3.mp4",
+   "sha": "2c7ecfb4f46ac59253c00b07d23b30350cc3245358199585531a33ad60302060",
+   "cap_hash": "e6d896649855e8e93fe6ffc6d6397b476fe82174061ab935dba9c38fa3ee5b58",
+   "believes": [
+    "EA officially reported that players played more than 133 million matches in Battlefield 6 and REDSEC",
+    "Players logged more than 691 million hours",
+    "The figures cover online multiplayer from 1 January to 30 November 2026"
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "quantity",
+     "severity": "minor",
+     "where": "cover",
+     "text": "أرقام Battlefield 6: 133 مليون مباراة",
+     "why": "Drops «أكثر من» (source: 133 Million+) and names only Battlefield 6, while the total includes REDSEC. The following frames and captions state both correctly."
+    },
+    {
+     "kind": "caption",
+     "severity": "minor",
+     "where": "x",
+     "text": "691 مليون ساعة لعب وأكثر",
+     "why": "Awkward wording for «أكثر من 691 مليون ساعة»; the meaning is unchanged."
+    }
+   ],
+   "result": "approved"
   }
  ],
  "approval": {
-  "id": "fv-d4ef964dae-e6d896",
-  "sha": "d4ef964daea5789c4e8fbe300436c5accf9d08d70f2c2f29d89c0325537f577d",
+  "id": "fv-2c7ecfb4f4-e6d896",
+  "sha": "2c7ecfb4f46ac59253c00b07d23b30350cc3245358199585531a33ad60302060",
   "cap_hash": "e6d896649855e8e93fe6ffc6d6397b476fe82174061ab935dba9c38fa3ee5b58",
-  "file": "cards/2026-12/battlefield-6-133-million-matches-reel-v2.mp4",
-  "at": "2026-12-22T17:03:28Z",
-  "by": "adc06a496f6a8f74c"
+  "file": "cards/2026-12/battlefield-6-133-million-matches-reel-v3.mp4",
+  "at": "2026-12-22T17:55:36Z",
+  "by": "sonnet-viewer-bf"
  }
 }
