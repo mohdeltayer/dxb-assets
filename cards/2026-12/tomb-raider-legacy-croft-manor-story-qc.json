@@ -1,6 +1,6 @@
 {
  "name": "tomb-raider-legacy-croft-manor-story",
- "out": "cards/2026-12/tomb-raider-legacy-croft-manor-story-reel-v1.mp4",
+ "out": "cards/2026-12/tomb-raider-legacy-croft-manor-story-reel-v2.mp4",
  "verdict": "pass",
  "warnings": [
   {
@@ -240,31 +240,17 @@
    "why": "music 5.3% of the track (< 40%) under 8 shot(s) from other moments; the stretch at 17.5 s refused (music only 28.1% of the track (< 40.0%)); our bed"
   }
  ],
- "job_to_pass_min": 11.1,
- "at": "2026-12-22T10:55:56Z",
+ "job_to_pass_min": 9.1,
+ "at": "2026-12-22T12:06:18Z",
  "findings": [],
  "notes": [
   "length 18.4 s before the end card (target 12 to 20 s)",
-  "render_job: audio split: not applied, audio as rendered; reason music stem not clean (leftover 8.8% > 5.0%); music_pct 5.3; leak_pct 8.8; cache {'hit': 0, 'miss': 6}; separate_secs 9.2; secs 12.3",
-  "render_job: lifeless: {\"score\": 10.9, \"still_share\": 0.15, \"longest_still\": 1.0, \"cuts_per_10s\": 4.15, \"held_under_text\": 0.0, \"secs\": 19.3, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}",
-  "estimate: headline: 3 lines: the live path sets three lines at 60 px (estimate)"
+  "render_job: audio split: not applied, audio as rendered; reason music stem not clean (leftover 8.8% > 5.0%); music_pct 5.3; leak_pct 8.8; cache {'hit': 6, 'miss': 0}; separate_secs 2.4; secs 3.3",
+  "render_job: lifeless: {\"score\": 10.9, \"still_share\": 0.15, \"longest_still\": 1.0, \"cuts_per_10s\": 4.15, \"held_under_text\": 0.0, \"secs\": 19.3, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
  ],
- "autofixed": [
-  {
-   "where": "text fit",
-   "rule": "text_fit",
-   "what": "fixed: lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it"
-  },
-  {
-   "where": "headline",
-   "rule": "text",
-   "what": "game name put in the headline",
-   "before": "قصر كروفت\nفي قلب القصة",
-   "after": "لعبة Tomb Raider\nقصر كروفت\nفي قلب القصة"
-  }
- ],
- "job_sha": "3331bd9195013acc39e4b3621c7d1d7c9a30b25a",
- "dispatches": 2,
+ "autofixed": [],
+ "job_sha": "f7acd505d3547f2b906a4ca79efdae761facce73",
+ "dispatches": 3,
  "source_summary": {
   "min_height": 1080,
   "max_zoom": 0.56,
@@ -292,219 +278,11 @@
  "stage_minutes": {
   "queue": 0.03,
   "setup": 0.18,
-  "fetch": 0.3,
-  "shots": 0.65,
-  "checks": 2.4,
-  "render": 4.33,
-  "after": 1.0,
-  "upload": 0.07,
-  "job": 8.7
- },
- "job_after_autofix": {
-  "name": "tomb-raider-legacy-croft-manor-story",
-  "story": "2026-12-22-tomb-raider-legacy-of-atlantis-croft-manor-details",
-  "game": "Tomb Raider: Legacy of Atlantis",
-  "game_key": "tomb raider legacy of atlantis",
-  "game_short": "Tomb Raider",
-  "game_aliases": [
-   "Tomb Raider: Legacy of Atlantis",
-   "Tomb Raider"
-  ],
-  "genre": [
-   "adventure"
-  ],
-  "label": "رسمي",
-  "chip": "رسمي",
-  "kind_news": "news",
-  "render_lane": "server",
-  "skin": "house",
-  "theme": "emerald",
-  "template": "trailer",
-  "style": null,
-  "cut": false,
-  "built_by": "production-2",
-  "headline": "لعبة Tomb Raider\nقصر كروفت\nفي قلب القصة",
-  "source": "المصدر: بيان Crystal Dynamics عبر Games Press",
-  "date": "2026-12-22",
-  "texts": {
-   "instagram": "رسمي: قصر كروفت يصبح جزءًا أساسيًا من قصة Tomb Raider: Legacy of Atlantis\n\nفي حلقة وثائقية جديدة، تقول Crystal Dynamics إن Lara Croft تلجأ إلى بيتها بعدما يقتحمه مرتزقة يبحثون عن صندوق الألغاز Ashokan Puzzle Box، وإن لغز الصندوق يمهّد للقصة المقبلة في Tomb Raider: Catalyst.\n\nاللقطات من عرض القصة للعبة.\n\nالمصدر: بيان Crystal Dynamics عبر Games Press\n\n#ألعاب #أخبار_الألعاب #TombRaider #LegacyOfAtlantis",
-   "x": "رسمي: قصر كروفت صار جزءًا أساسيًا من قصة Tomb Raider: Legacy of Atlantis، بحسب Crystal Dynamics، ولغز صندوق Ashokan يمهّد للعبة Catalyst.",
-   "threads": "رسمي: قصر كروفت صار جزءًا أساسيًا من قصة Tomb Raider: Legacy of Atlantis، بحسب Crystal Dynamics، ولغز صندوق Ashokan يمهّد للعبة Catalyst.\n\nالمصدر: Games Press\nhttps://www.gamespress.com/en-US/Tomb-Raider-Devs-Give-More-Detail-on-Legacy-of-Atlantis-Catalyst-Conne",
-   "reel_x": "في هذا الفيديو: لقطات من Tomb Raider: Legacy of Atlantis، التي صار قصر كروفت جزءًا أساسيًا من قصتها، بحسب Crystal Dynamics.",
-   "reel_threads": "في هذا الفيديو: لقطات من Tomb Raider: Legacy of Atlantis، التي صار قصر كروفت جزءًا أساسيًا من قصتها، بحسب Crystal Dynamics.\n\nالمصدر: Games Press\nhttps://www.gamespress.com/en-US/Tomb-Raider-Devs-Give-More-Detail-on-Legacy-of-Atlantis-Catalyst-Conne",
-   "hook": "قصر كروفت\nفي Tomb Raider",
-   "hook_short": "قصر كروفت\nفي Tomb Raider"
-  },
-  "hook_short": "قصر كروفت\nفي Tomb Raider",
-  "opener_hook": "قصر كروفت\nفي Tomb Raider",
-  "footage_source": "Steam store page 3558670, Story Trailer",
-  "story_class": "trailer",
-  "story_class_why": "news story about the game; footage from its official story trailer",
-  "footage": [
-   {
-    "file": "tomb-raider-legacy-story-trailer.mp4",
-    "steam": 3558670,
-    "trailer": "Tomb Raider: Legacy of Atlantis Story Trailer",
-    "start": 0,
-    "seconds": 120
-   }
-  ],
-  "shots": [
-   [
-    "tomb-raider-legacy-story-trailer.mp4",
-    0.0,
-    2.4,
-    null
-   ],
-   [
-    "tomb-raider-legacy-story-trailer.mp4",
-    0.0,
-    2.4,
-    null
-   ],
-   [
-    "tomb-raider-legacy-story-trailer.mp4",
-    0.0,
-    2.4,
-    null
-   ],
-   [
-    "tomb-raider-legacy-story-trailer.mp4",
-    0.0,
-    2.4,
-    null
-   ],
-   [
-    "tomb-raider-legacy-story-trailer.mp4",
-    0.0,
-    2.4,
-    null
-   ],
-   [
-    "tomb-raider-legacy-story-trailer.mp4",
-    0.0,
-    2.4,
-    null
-   ],
-   [
-    "tomb-raider-legacy-story-trailer.mp4",
-    0.0,
-    2.4,
-    null
-   ],
-   [
-    "tomb-raider-legacy-story-trailer.mp4",
-    0.0,
-    2.4,
-    null
-   ],
-   [
-    "tomb-raider-legacy-story-trailer.mp4",
-    0.0,
-    2.4,
-    null
-   ]
-  ],
-  "shots_auto": [
-   0,
-   1,
-   2,
-   3,
-   4,
-   5,
-   6,
-   7,
-   8
-  ],
-  "lines": [
-   [
-    0,
-    2,
-    [
-     [
-      "بين كل مرحلة وأخرى، يعود اللاعبون\nإلى الحاضر ليواصلوا المعركة.",
-      {
-       "size": 54
-      }
-     ]
-    ]
-   ],
-   [
-    3,
-    5,
-    [
-     [
-      "يقتحم مرتزقة القصر بحثًا عن صندوق\nالألغاز Ashokan Puzzle Box.",
-      {
-       "size": 54
-      }
-     ]
-    ]
-   ],
-   [
-    6,
-    8,
-    [
-     [
-      "ويمهّد لغز الصندوق للقصة المقبلة\nفي Tomb Raider: Catalyst.",
-      {
-       "size": 54
-      }
-     ]
-    ]
-   ]
-  ],
-  "credits": [
-   [
-    0,
-    8,
-    "المصدر: Games Press · اللقطات: عرض القصة من Steam",
-    {
-     "size": 36,
-     "band": true
-    }
-   ]
-  ],
-  "spoken": "بين كل مرحلة وأخرى، يعود اللاعبون إلى الحاضر ليواصلوا المعركة. يقتحم مرتزقة القصر بحثًا عن صندوق الألغاز Ashokan Puzzle Box. ويمهّد لغز الصندوق للقصة المقبلة في Tomb Raider: Catalyst.",
-  "track": [
-   "tomb-raider-legacy-story-trailer.mp4",
-   0.0
-  ],
-  "track_from_first_shot": true,
-  "angle": {
-   "why_now": "Crystal Dynamics released a new mini documentary episode on 22 Dec.",
-   "what_it_means_here": "Croft Manor is now part of the story of the remake and leads into Tomb Raider: Catalyst."
-  },
-  "reel_check": {
-   "source read and first report noted": "yes: press release on Games Press",
-   "not already posted (ledger find)": "yes: quick post only, no Reel",
-   "angle before lines": "yes",
-   "footage first, official": "yes: Steam story trailer",
-   "credit on every clip": "yes",
-   "sound": "yes",
-   "release verbs and house rules": "yes",
-   "names match names-ar": "yes: Latin names as printed",
-   "picture matches the lines": "yes"
-  },
-  "out": "cards/2026-12/tomb-raider-legacy-croft-manor-story-reel-v1.mp4",
-  "text_fit": {
-   "fitted": true,
-   "result": "fixed"
-  },
-  "stations": {
-   "text_fit": {
-    "result": "fixed",
-    "at": "2026-12-22T10:47:01Z",
-    "what": "lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it"
-   }
-  },
-  "stations_log": [
-   {
-    "result": "fixed",
-    "at": "2026-12-22T10:47:01Z",
-    "what": "lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it",
-    "station": "text_fit"
-   }
-  ]
+  "fetch": 0.22,
+  "shots": 0.61,
+  "checks": 2.35,
+  "render": 3.94,
+  "after": 0.95,
+  "job": 8.07
  }
 }
