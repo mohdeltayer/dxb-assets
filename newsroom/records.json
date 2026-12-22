@@ -2970,22 +2970,28 @@
    },
    "reel": {
     "slot": "2026-12-22T19:30:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-22T19:30:00Z (was: quick_out)",
+  "note": "reel live 2026-12-22T19:31:24Z (was: scheduled)",
   "published": [
    {
     "kind": "quick",
     "published_at": "2026-12-22T14:22:11Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-22T19:35:51Z"
    }
   ],
   "published_at": "2026-12-22T14:22:11Z",
   "quick_at": "2026-12-22T14:22:11Z",
-  "since": "2026-12-22T17:55:53Z",
+  "reel_at": "2026-12-22T19:35:51Z",
+  "since": "2026-12-22T19:31:24Z",
   "slot": "2026-12-22T19:30:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-22-beyblade-x-evobattle-digital-beybooster-vol-9-11-gonintendo": {
   "commission": "quick",
@@ -6444,13 +6450,22 @@
    },
    "reel": {
     "slot": "2026-12-22T19:00:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-22T19:00:00Z",
-  "since": "2026-12-22T17:38:50Z",
+  "note": "reel live 2026-12-22T19:01:22Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-22T19:35:51Z"
+   }
+  ],
+  "published_at": "2026-12-22T19:35:51Z",
+  "reel_at": "2026-12-22T19:35:51Z",
+  "since": "2026-12-22T19:01:22Z",
   "slot": "2026-12-22T19:00:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-22-playstation-deletes-christmas-tweet-physical-games-ignme": {
   "commission": "quick",
@@ -7649,8 +7664,8 @@
     "state": "scheduled"
    }
   },
-  "note": "reel scheduled for 2026-12-22T20:00:00Z (was: building)",
-  "since": "2026-12-22T18:32:56Z",
+  "note": "reel scheduled for 2026-12-22T20:00:00Z",
+  "since": "2026-12-22T19:53:17Z",
   "slot": "2026-12-22T20:00:00Z",
   "state": "scheduled"
  },
@@ -7923,11 +7938,15 @@
    "quick": {
     "slot": "2026-12-23T12:15:00+04:00",
     "state": "scheduled"
+   },
+   "reel": {
+    "slot": "2026-12-23T00:00:00Z",
+    "state": "scheduled"
    }
   },
-  "note": "quick scheduled for 2026-12-23T12:15:00+04:00 (was: building)",
-  "since": "2026-12-22T19:18:30Z",
-  "slot": "2026-12-23T12:15:00+04:00",
+  "note": "reel scheduled for 2026-12-23T00:00:00Z",
+  "since": "2026-12-22T19:49:44Z",
+  "slot": "2026-12-23T00:00:00Z",
   "state": "scheduled"
  },
  "2026-12-22-wwe-fight-or-ride-roblox-fightful": {
