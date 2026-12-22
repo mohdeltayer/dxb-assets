@@ -1,0 +1,22 @@
+{
+ "name": "kochikame-new-partner-cover-ai",
+ "old_rung": "picture",
+ "new_rung": "picture",
+ "kept": false,
+ "record": {
+  "cover_source": "best frame (fails the rules)",
+  "cover_rung": "today's cover (fallback)",
+  "cover_rule4": "not met: art: none passed | frames: no character (an object, a hand or scenery); source text: [text] [text] [text]; text cut by the edge",
+  "cover_fallback": "today"
+ },
+ "stations": {
+  "picture": {
+   "result": "fallback",
+   "what": "cover only: old picture, new picture; today's cover (fallback) ; frames: no character (an object, a hand or scenery); source text: [text] [text] [text]; text cut by the edge | key art: none found | logo: none found"
+  },
+  "final": {
+   "result": "pass",
+   "what": "decode clean; 42.37 s (was 40.27 s, old cover 0.43 s)"
+  }
+ }
+}
