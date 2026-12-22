@@ -2,7 +2,7 @@
  "name": "god-of-war-laufey-ps5-preorders-alinea-r2",
  "story": "2026-12-22-god-of-war-laufey-ps5-preorders-alinea-estimate",
  "render_lane": "server",
- "out": "cards/2026-12/god-of-war-laufey-ps5-preorders-alinea-r2-reel-v5.mp4",
+ "out": "cards/2026-12/god-of-war-laufey-ps5-preorders-alinea-r2-reel-v6.mp4",
  "story_class": "numbers",
  "story_class_why": "a pre-order estimate is the news, over the official story trailer",
  "kind_news": "numbers",
@@ -25,7 +25,7 @@
  "shots": [
   [
    "god-of-war-laufey-story-trailer.mp4",
-   46.0,
+   39.9,
    2.8,
    [
     [
@@ -195,7 +195,13 @@
   "picture matches the lines": "yes: the named game's own trailer"
  },
  "opener": {
-  "auto": true
+  "cover_footage": true,
+  "cover_at": [
+   [
+    "laufey-cover-frame.jpg",
+    0.0
+   ]
+  ]
  },
  "layout": "showcase",
  "showcase_reason": "default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
@@ -249,20 +255,28 @@
  },
  "rerender": {
   "reason": "graphic",
-  "note": "official key art has blood: cover is now a clean official trailer frame; two shots with blood marks replaced"
+  "note": "the first shot (46.0 s) shows blood-stained clothing; replaced with the clean stretch at 39.9 s"
  },
  "distinct_pictures": 0,
- "stations": {
-  "assets": {
-   "result": "pass",
-   "at": "2026-12-22T09:33:45Z"
-  }
- },
- "stations_log": [
-  {
-   "result": "pass",
-   "at": "2026-12-22T09:33:45Z",
-   "station": "assets"
-  }
+ "cover_subject": "Laufey",
+ "cover_at": [
+  [
+   "laufey-cover-frame.jpg",
+   0.0
+  ]
+ ],
+ "blocked_add": [
+  [
+   "god-of-war-laufey-story-trailer.mp4",
+   42.9,
+   48.4,
+   "blood on clothing (final view)"
+  ],
+  [
+   "god-of-war-laufey-story-trailer.mp4",
+   77.5,
+   82.0,
+   "blood on hand"
+  ]
  ]
 }
