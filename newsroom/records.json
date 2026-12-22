@@ -3778,13 +3778,22 @@
   "forms": {
    "reel": {
     "slot": "2026-12-22T12:00:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-22T12:00:00Z (was: building)",
-  "since": "2026-12-22T11:39:08Z",
+  "note": "reel live 2026-12-22T12:01:07Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-22T12:11:21Z"
+   }
+  ],
+  "published_at": "2026-12-22T12:11:21Z",
+  "reel_at": "2026-12-22T12:11:21Z",
+  "since": "2026-12-22T12:01:07Z",
   "slot": "2026-12-22T12:00:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-22-id-software-no-fallout-fps-eurogamer": {
   "commission": "quick",
@@ -5264,9 +5273,13 @@
     "slot": "2026-12-22T14:25:00+04:00",
     "state": "published",
     "via": "buffer"
+   },
+   "reel": {
+    "slot": "2026-12-22T12:30:00Z",
+    "state": "scheduled"
    }
   },
-  "note": "held: final viewing sent v1 back: unreadable disclaimer at 3 s; fixed job in jobs/live, needs a new copy edit (headline changed) and one dispatch (was: quick_out)",
+  "note": "reel scheduled for 2026-12-22T12:30:00Z (was: held)",
   "published": [
    {
     "kind": "quick",
@@ -5277,9 +5290,9 @@
   "published_at": "2026-12-22T10:25:00Z",
   "quick_at": "2026-12-22T10:25:00Z",
   "reason": "final viewing sent v1 back: unreadable disclaimer at 3 s; fixed job in jobs/live, needs a new copy edit (headline changed) and one dispatch",
-  "since": "2026-12-22T10:58:33Z",
-  "slot": "2026-12-22T14:25:00+04:00",
-  "state": "held"
+  "since": "2026-12-22T12:11:20Z",
+  "slot": "2026-12-22T12:30:00Z",
+  "state": "scheduled"
  },
  "2026-12-22-touhou-nikudanmaku-free-trial-area-zero": {
   "commission": "quick",
