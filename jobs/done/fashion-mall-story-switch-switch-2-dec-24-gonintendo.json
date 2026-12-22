@@ -7,7 +7,7 @@
  "story_class_why": "a launch told over the game's Steam trailer",
  "built_by": "production-2",
  "render_lane": "server",
- "out": "cards/2026-12/fashion-mall-story-switch-switch-2-dec-24-gonintendo-reel-v1.mp4",
+ "out": "cards/2026-12/fashion-mall-story-switch-switch-2-dec-24-gonintendo-reel-v2.mp4",
  "split_fallback": "ladder",
  "footage": [
   {
@@ -287,7 +287,7 @@
  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
  "showcase_bg": "blur",
  "showcase_rows": 3,
- "showcase_fit": "full",
+ "showcase_fit": "hero",
  "story_blocks": true,
  "head_size": 76,
  "style": "lines",
@@ -312,5 +312,9 @@
   "latest_release": "2026-12-27",
   "actions": [],
   "secs": 0.7
+ },
+ "rerender": {
+  "reason": "layout_cover_and_backdrop",
+  "note": "v1 showed plain ground above and below the trailer (26 to 31%); v2 uses the larger picture box"
  }
 }
