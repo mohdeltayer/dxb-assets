@@ -55,13 +55,20 @@
    "trailer": "07_PV1_Multi",
    "start": 0,
    "seconds": 128
+  },
+  {
+   "file": "onimusha-cover-frame.jpg",
+   "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/5ddb24af6a431e023e5ce2e46be2450dd60b1579/live/2026-12-22/onimusha-cover-frame.jpg",
+   "kind": "keyart",
+   "subject": true,
+   "shows": "Onimusha: Way of the Sword, Capcom PV1 trailer frame at 52.0 s, Musashi face"
   }
  ],
  "shots": [
   [
    "onimusha-way-of-the-sword-pv1.mp4",
    51.0,
-   1.9,
+   1.7,
    [
     [
      0.0,
@@ -115,8 +122,8 @@
   ],
   [
    "onimusha-way-of-the-sword-pv1.mp4",
-   49.0,
-   1.9,
+   29.2,
+   1.6,
    [
     [
      0.0,
@@ -148,8 +155,8 @@
   ],
   [
    "onimusha-way-of-the-sword-pv1.mp4",
-   58.0,
-   1.7,
+   36.0,
+   1.9,
    [
     [
      0.0,
@@ -212,15 +219,15 @@
   "cover_footage": true,
   "cover_at": [
    [
-    "onimusha-way-of-the-sword-pv1.mp4",
-    52.2
+    "onimusha-cover-frame.jpg",
+    0.0
    ]
   ]
  },
  "cover_at": [
   [
-   "onimusha-way-of-the-sword-pv1.mp4",
-   52.2
+   "onimusha-cover-frame.jpg",
+   0.0
   ]
  ],
  "opener_hook": "صنّاع Onimusha\nيتمنون جزءًا أقرب",
@@ -245,11 +252,26 @@
   "sound": "yes: the trailer's own sound",
   "picture matches the lines": "yes: the game's own trailer"
  },
- "out": "cards/2026-12/onimusha-developers-hope-shorter-gap-mp1st-reel-v2.mp4",
+ "out": "cards/2026-12/onimusha-developers-hope-shorter-gap-mp1st-reel-v3.mp4",
  "new_game": false,
  "rerender": {
   "reason": "graphic",
-  "note": "v1 had blood, a publisher slate and subtitles; shots replaced with clean PV1 stretches picked by eye"
+  "note": "v2: flesh-textured demons at 3 and 18 s, cover without a face; shots and cover replaced"
  },
- "cover_subject": "Onimusha"
+ "cover_subject": "Onimusha",
+ "story_blocks": true,
+ "blocked_add": [
+  [
+   "onimusha-way-of-the-sword-pv1.mp4",
+   48.9,
+   51.0,
+   "flesh-textured demon (final view)"
+  ],
+  [
+   "onimusha-way-of-the-sword-pv1.mp4",
+   57.0,
+   72.0,
+   "red flesh demons, blood-like (final view)"
+  ]
+ ]
 }

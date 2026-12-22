@@ -46,22 +46,22 @@
   "hook": "صنّاع Onimusha\nيتمنون جزءًا أقرب",
   "hook_short": "صنّاع Onimusha\nيتمنون جزءًا أقرب"
  },
- "jingle": "neon",
- "footage_source": "steam:2638890, official PV7 trailer",
+ "jingle": "neon_c",
+ "footage_source": "steam:2638890, official PV1 trailer",
  "footage": [
   {
-   "file": "onimusha-way-of-the-sword-pv7.mp4",
+   "file": "onimusha-way-of-the-sword-pv1.mp4",
    "steam": 2638890,
-   "trailer": "07_PV7_Multi",
+   "trailer": "07_PV1_Multi",
    "start": 0,
-   "seconds": 125
+   "seconds": 128
   }
  ],
  "shots": [
   [
-   "onimusha-way-of-the-sword-pv7.mp4",
-   116.0,
-   2.6,
+   "onimusha-way-of-the-sword-pv1.mp4",
+   51.0,
+   1.9,
    [
     [
      0.0,
@@ -70,8 +70,8 @@
    ]
   ],
   [
-   "onimusha-way-of-the-sword-pv7.mp4",
-   68.3,
+   "onimusha-way-of-the-sword-pv1.mp4",
+   19.2,
    2.4,
    [
     [
@@ -81,19 +81,8 @@
    ]
   ],
   [
-   "onimusha-way-of-the-sword-pv7.mp4",
-   29.2,
-   2.6,
-   [
-    [
-     0.0,
-     0.5
-    ]
-   ]
-  ],
-  [
-   "onimusha-way-of-the-sword-pv7.mp4",
-   65.2,
+   "onimusha-way-of-the-sword-pv1.mp4",
+   38.2,
    2.4,
    [
     [
@@ -103,8 +92,8 @@
    ]
   ],
   [
-   "onimusha-way-of-the-sword-pv7.mp4",
-   83.2,
+   "onimusha-way-of-the-sword-pv1.mp4",
+   31.1,
    2.4,
    [
     [
@@ -114,8 +103,8 @@
    ]
   ],
   [
-   "onimusha-way-of-the-sword-pv7.mp4",
-   92.4,
+   "onimusha-way-of-the-sword-pv1.mp4",
+   26.1,
    2.4,
    [
     [
@@ -125,9 +114,9 @@
    ]
   ],
   [
-   "onimusha-way-of-the-sword-pv7.mp4",
-   32.2,
-   2.4,
+   "onimusha-way-of-the-sword-pv1.mp4",
+   49.0,
+   1.9,
    [
     [
      0.0,
@@ -136,9 +125,9 @@
    ]
   ],
   [
-   "onimusha-way-of-the-sword-pv7.mp4",
-   38.4,
-   2.4,
+   "onimusha-way-of-the-sword-pv1.mp4",
+   10.5,
+   2.84,
    [
     [
      0.0,
@@ -147,15 +136,21 @@
    ]
   ],
   [
-   "onimusha-way-of-the-sword-pv7.mp4",
-   11.2,
-   2.6,
+   "onimusha-way-of-the-sword-pv1.mp4",
+   21.7,
+   1.56,
    [
     [
      0.0,
      0.5
     ]
    ]
+  ],
+  [
+   "onimusha-way-of-the-sword-pv1.mp4",
+   58.0,
+   1.7,
+   0.89
   ]
  ],
  "lines": [
@@ -212,22 +207,22 @@
   "cover_footage": true,
   "cover_at": [
    [
-    "onimusha-way-of-the-sword-pv7.mp4",
-    117.0
+    "onimusha-way-of-the-sword-pv1.mp4",
+    52.2
    ]
   ]
  },
  "cover_at": [
   [
-   "onimusha-way-of-the-sword-pv7.mp4",
-   117.0
+   "onimusha-way-of-the-sword-pv1.mp4",
+   52.2
   ]
  ],
  "opener_hook": "صنّاع Onimusha\nيتمنون جزءًا أقرب",
  "hook_short": "صنّاع Onimusha\nيتمنون جزءًا أقرب",
  "track": [
-  "onimusha-way-of-the-sword-pv7.mp4",
-  28.0
+  "onimusha-way-of-the-sword-pv1.mp4",
+  19.2
  ],
  "angle": {
   "why_now": "The director and producer spoke about the next game in a new interview with GamesRadar this week",
@@ -245,10 +240,54 @@
   "sound": "yes: the trailer's own sound",
   "picture matches the lines": "yes: the game's own trailer"
  },
- "out": "cards/2026-12/onimusha-developers-hope-shorter-gap-mp1st-reel-v1.mp4",
+ "out": "cards/2026-12/onimusha-developers-hope-shorter-gap-mp1st-reel-v2.mp4",
  "new_game": false,
  "rerender": {
-  "reason": "missing_field",
-  "note": "earlier dispatches failed on job fields (person flag, new-game flag, Steam trailer name); trailer name fixed"
+  "reason": "graphic",
+  "note": "v1 had blood, a publisher slate and subtitles; shots replaced with clean PV1 stretches picked by eye"
+ },
+ "cover_subject": "Onimusha",
+ "story_blocks": true,
+ "sound": "neon_c",
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "stations": {
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-22T14:51:59Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-22T14:52:00Z"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "pass",
+   "at": "2026-12-22T14:51:59Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-22T14:52:00Z",
+   "station": "assets"
+  }
+ ],
+ "freshness": {
+  "assets": [
+   {
+    "file": "onimusha-way-of-the-sword-pv1.mp4",
+    "kind": "video",
+    "date": null,
+    "how": "unknown"
+   }
+  ],
+  "latest_release": "2026-09-03",
+  "actions": [],
+  "secs": 0.6
  }
 }

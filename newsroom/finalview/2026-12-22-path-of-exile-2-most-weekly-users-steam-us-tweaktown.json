@@ -1,0 +1,56 @@
+{
+ "story": "2026-12-22-path-of-exile-2-most-weekly-users-steam-us-tweaktown",
+ "state": "sent_back",
+ "rounds": [
+  {
+   "at": "2026-12-22T15:08:46Z",
+   "by": "poe-viewer-3",
+   "file": "../zf/poe3.mp4",
+   "sha": "54d5d8afaa14f76f05cd4e25609d007f4b1764b37bb97045df316019c8420439",
+   "cap_hash": "f80cf1221b243b4781fe02fb1eaad0922ddd2363b07a2254a942c4cbd264dcf0",
+   "believes": [
+    "Path of Exile 2 became the number one game on Steam in the United States by weekly active players.",
+    "It jumped from 42nd place to first.",
+    "The figures come from Circana and cover the week ending 12 December.",
+    "That week included the first two days of the free 1.0 release.",
+    "The footage is Path of Exile 2 material from Grinding Gear Games."
+   ],
+   "faults": [
+    {
+     "kind": "graphic",
+     "severity": "blocking",
+     "where": "frame 8.0s",
+     "text": "Dark red blood pooled and splattered on the stone stairs and platform in the middle of the gameplay shot.",
+     "why": "Visible blood and gore. The house rule makes any amount blocking.",
+     "owner": "assets"
+    },
+    {
+     "kind": "graphic",
+     "severity": "blocking",
+     "where": "cover",
+     "text": "Reddish-brown spray and droplets around the creature being hit inside the white ice burst (frame 0.4s).",
+     "why": "It reads as a blood spray when enlarged, though the low resolution and the reddish ground make it less certain than the 8.0s frame. The house rule makes any blood blocking.",
+     "owner": "assets"
+    },
+    {
+     "kind": "graphic",
+     "severity": "blocking",
+     "where": "frame 5.5s",
+     "text": "A large red, raw-looking mass (apparently a monster) beside the stone pillar.",
+     "why": "It may be bloody flesh or only the monster's red effect; the image cannot settle which. Flagged under the zero-tolerance blood rule, so replace or check this shot against the original footage.",
+     "owner": "assets"
+    },
+    {
+     "kind": "unsupported",
+     "severity": "blocking",
+     "where": "frame 3.0s",
+     "text": "Jumped from 42nd to first in weekly active players on Steam in the US (Circana), week ending 12 December, including the first two days of the free 1.0 release.",
+     "why": "The packet's source text is empty ('none could be read'), so the ranking, the numbers 42, 12 and 1.0, the two days, the free release and the Circana attribution cannot be checked. This does not show they are wrong; they are unverified.",
+     "owner": "copy_edit"
+    }
+   ],
+   "notes": [],
+   "result": "sent_back"
+  }
+ ]
+}
