@@ -368797,5 +368797,229 @@
   "sound": "bed:neon_c (numbers Reel: our bed, the trailer track ignored (station F1))",
   "footage": true,
   "upload_secs": 4.0
+ },
+ {
+  "name": "caravan-sandwitch-visual-performance-update-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-22T09:06Z",
+  "stages": {
+   "checks": 5.0,
+   "montage": 30.7,
+   "text": 24.6,
+   "audio": 0.7,
+   "outro": 21.9
+  },
+  "total": 82.8,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-22T09:04Z",
+  "finished_at": "2026-12-22T09:06Z",
+  "render_min": 1.38,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "caravan-sandwitch-launch-trailer.mp4",
+    "start": 1.2,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.5,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 1,
+    "file": "caravan-sandwitch-launch-trailer.mp4",
+    "start": 6.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.5,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "caravan-sandwitch-launch-trailer.mp4",
+    "start": 12.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.5,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "caravan-sandwitch-launch-trailer.mp4",
+    "start": 16.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.5,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 4,
+    "file": "caravan-sandwitch-launch-trailer.mp4",
+    "start": 19.41,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.5,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 5,
+    "file": "caravan-sandwitch-launch-trailer.mp4",
+    "start": 28.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.5,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 6,
+    "file": "caravan-sandwitch-launch-trailer.mp4",
+    "start": 56.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.5,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 7,
+    "file": "caravan-sandwitch-launch-trailer.mp4",
+    "start": 58.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.5,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 0.56,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 1.78,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": true,
+   "tool": "cocktail-fork",
+   "clean": true,
+   "separate_secs": 7.9,
+   "audio_secs": 33.7,
+   "music_pct": 90.1,
+   "leak_pct": 0.4,
+   "thresholds": {
+    "leak_max_pct": 5.0,
+    "music_min_pct": 40.0
+   },
+   "cache": {
+    "hit": 0,
+    "miss": 4
+   },
+   "effects_shots": 8,
+   "mix_secs": 3.3,
+   "secs": 12.2
+  },
+  "cover_source": "key art",
+  "cover_rung": "3: official screenshot",
+  "cover_art": "screenshot (Steam, official) https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1582650/ss_26066e029dfb7634a5a75427a89bb8778b17f9c2.1920x1080.jpg?t=1797869875",
+  "cover_rule4": "met",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -15.24,
+   "input_tp": -1.6,
+   "gain_db": 0.6,
+   "target": -14.0,
+   "card_untouched_from": 19.233,
+   "result": "fixed",
+   "what": "body -15.2 LUFS, -1.6 dBTP: one gain of +0.60 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 5.9,
+   "still_share": 0.047,
+   "longest_still": 0.9,
+   "cuts_per_10s": 4.19,
+   "held_under_text": 0.0,
+   "secs": 19.1,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 22.8,
+   "shots": 188.9,
+   "checks": 85.2,
+   "render": 214.8,
+   "after": 53.5
+  },
+  "softgate": {
+   "warnings": 10,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": "reel",
+     "step": "c",
+     "why": "trailer news: no new trailer or official still reachable; older footage stays, credited as the base game: caravan-sandwitch-launch-trailer.mp4 2025-06-23 (steam upload stamp)"
+    },
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "frames",
+     "why": "moved to caravan-sandwitch-launch-trailer.mp4 at 19.41 s (source text: Fragile Door Fragile Door)"
+    },
+    {
+     "kind": "text",
+     "slot": "reel",
+     "step": "a",
+     "why": "soft shade under line group(s) [0]: bright footage behind them"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 566,
+  "queue_wait_secs": 2,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1362,
+  "peak_mem_mb": 2620,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 105327,
+  "peak_disk_mb": 106693,
+  "min_disk_free_mb": 139413,
+  "setup_min": 0.18,
+  "story": "caravan-sandwitch-visual-performance-update",
+  "job_sha": "616fdaf29ff596684c2142faea9102492be3115a",
+  "dispatches": 1,
+  "sound": "trailer",
+  "footage": true
  }
 ]
