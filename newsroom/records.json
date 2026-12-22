@@ -3263,7 +3263,8 @@
    },
    "reel": {
     "slot": "2026-12-22T04:55:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": "2026-12-22T08:55:00+04:00",
@@ -3271,7 +3272,7 @@
     "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-22T04:55:00Z (was: quick_out)",
+  "note": "reel live 2026-12-22T04:55:00Z (was: scheduled)",
   "published": [
    {
     "kind": "quick",
@@ -3282,13 +3283,18 @@
     "kind": "story",
     "published_at": "2026-12-22T04:18:37Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-22T04:59:24Z"
    }
   ],
   "published_at": "2026-12-22T02:25:04Z",
   "quick_at": "2026-12-22T02:25:04Z",
-  "since": "2026-12-22T04:37:16Z",
+  "reel_at": "2026-12-22T04:59:24Z",
+  "since": "2026-12-22T04:55:00Z",
   "slot": "2026-12-22T04:55:00Z",
-  "state": "scheduled",
+  "state": "published",
   "story_at": "2026-12-22T04:18:37Z"
  },
  "2026-12-22-ming-joins-weibo-gaming-lpl-2027-insidergaming": {

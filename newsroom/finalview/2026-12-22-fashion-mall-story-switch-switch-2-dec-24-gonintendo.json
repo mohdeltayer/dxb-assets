@@ -46,6 +46,59 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-22T04:59:16Z",
+   "by": "a08e4f14e395fdec1",
+   "file": "cards/2026-12/fashion-mall-story-switch-switch-2-dec-24-gonintendo-reel-v2.mp4",
+   "sha": "66129b42cf05981265b1e9b4f8494dc27d087cba30f59d972a82a6964dd1eebf",
+   "cap_hash": "51cb0df278c567e663b5278dc1ce6df230417a2df142622d985cc4882fad0d6a",
+   "believes": [
+    "Kairosoft's Fashion Mall Story comes to Nintendo Switch on 24 December (reported by GoNintendo)",
+    "In the game you design new clothes, display them in your stores and build other shops to make your mall a fashion hub",
+    "On Switch 2 it supports 4K when docked",
+    "The captions add that it also releases on Switch 2 the same day"
+   ],
+   "faults": [
+    {
+     "kind": "cover_not_full",
+     "where": "body",
+     "text": "plain ground above and below the trailer at 5.9 s (26%), 9.8 s (27%), 13.7 s (31%)",
+     "why": "the body must show the blurred clip behind the trailer, never the plain ground (body_backdrop blur, Mohammad 15 Dec 2026); the viewer cannot clear this (not cleared by the viewer)",
+     "owner": "cover"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 5.5s-15.5s",
+     "text": "Dim, nearly plain dark ground above and below the trailer",
+     "why": "Only a very faint blur is visible, so the area looks almost empty. The trailer and all text remain clear. See the code flag."
+    },
+    {
+     "kind": "cover",
+     "severity": "minor",
+     "where": "cover",
+     "text": "Large character sprite cut off at the left edge; لعبة Fashion Mall without Story",
+     "why": "Looks cropped and shortens the game's name, though the art is clearly the same game and the body headline gives the full name."
+    },
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "frame 3.0s-18.0s",
+     "text": "على Switch يوم 24 ديسمبر",
+     "why": "The headline omits Switch 2 for the release date. The later Switch 2 line and the captions cover it."
+    },
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 18.0s",
+     "text": "Washed-out, near-white trailer picture (Great success!)",
+     "why": "Looks like a trailer fade; the headline and body text stay readable."
+    }
+   ],
+   "result": "sent_back"
   }
  ]
 }
