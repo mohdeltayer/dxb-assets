@@ -1,0 +1,45 @@
+{
+ "story": "2026-12-23-oneshot-pancake-episode-free-steam",
+ "state": "sent_back",
+ "rounds": [
+  {
+   "at": "2026-12-22T23:58:08Z",
+   "by": "sonnet-fv-os1",
+   "file": "cards/2026-12/2026-12-23-oneshot-pancake-episode-free-steam-reel-v1.mp4",
+   "sha": "77143b10d8132872bf5cf924e94d6e34cdad85da3c0849c78db979c94b0a0497",
+   "cap_hash": "f26c64bde34c7fb3d1ec79e0df89347db10780d6b375beb16db69a0f1556b1d0",
+   "believes": [
+    "A free OneShot episode called The Pancake Episode is now on Steam, officially, for the game's 10th anniversary",
+    "It is an interactive cooking lesson in a cafe where nobody dies, with Niko sharing the recipe for their mama's pancakes",
+    "The gameplay shown (dark forest, factory room, code screens saying 'You're already too late') is what this free episode looks like"
+   ],
+   "faults": [
+    {
+     "kind": "footage",
+     "severity": "blocking",
+     "where": "frame 3.0s, 5.5s, 8.0s, 10.5s, 13.0s, 15.5s",
+     "text": "Main-game OneShot footage (dark forest, 'You found me', wheat-field art, factory room, code screen 'You're already too late') under a headline and lines about The Pancake Episode",
+     "why": "The source describes a cooking lesson in OneShot Cafe, a coffee-shop AU where nobody dies. No frame shows a cafe, cooking or pancakes. A first-time viewer would believe these dark adventure scenes are the free episode, when they appear to be from the full game.",
+     "owner": "assets"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "caption",
+     "severity": "minor",
+     "where": "threads",
+     "text": "لعبة https://store.steampowered.com/app/5628110/...",
+     "why": "A stray word 'لعبة' sits before the link."
+    },
+    {
+     "kind": "cover",
+     "severity": "minor",
+     "where": "cover",
+     "text": "The «رسمي» chip sits over Niko's hat and the cover does not mention Steam or The Pancake Episode",
+     "why": "Cosmetic. The art shows the right character and the text is readable."
+    }
+   ],
+   "result": "sent_back"
+  }
+ ]
+}
