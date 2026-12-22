@@ -170,10 +170,10 @@
  "person_photo": "none",
  "subject_person": null,
  "lowres_ok": "the supplied 1920x1080 teaser, looked at",
- "out": "cards/2026-12/metroid-ravenous-teaser-jan-28-reel-v3.mp4",
+ "out": "cards/2026-12/metroid-ravenous-teaser-jan-28-reel-v4.mp4",
  "rerender": {
-  "reason": "layout_cover_and_backdrop",
-  "note": "third dispatch: the showcase layout with a blank line holder, so the teaser runs uncut over the blurred backdrop with no text under it (renderer refused an empty lines list)"
+  "reason": "factual_error",
+  "note": "v3 ran only 2.4 s of the 15 s teaser; v4 runs the whole teaser uncut with its own sound"
  },
  "note": "Mohammad's T0 (inbox card adv-20261222-t0-metroid-ravenous-teaser): the supplied teaser uncut with its own sound, no story lines under the video.",
  "sound": "launch",
@@ -190,11 +190,11 @@
   },
   "assets": {
    "result": "pass",
-   "at": "2026-12-22T02:32:19Z"
+   "at": "2026-12-22T04:24:52Z"
   },
   "text_fit": {
    "result": "fallback",
-   "at": "2026-12-22T04:18:57Z",
+   "at": "2026-12-22T04:24:50Z",
    "what": "fallback: the fit left a line empty; the lines kept as written"
   }
  },
@@ -214,6 +214,17 @@
    "at": "2026-12-22T04:18:57Z",
    "what": "fallback: the fit left a line empty; the lines kept as written",
    "station": "text_fit"
+  },
+  {
+   "result": "fallback",
+   "at": "2026-12-22T04:24:50Z",
+   "what": "fallback: the fit left a line empty; the lines kept as written",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-22T04:24:52Z",
+   "station": "assets"
   }
  ],
  "freshness": {
