@@ -2661,8 +2661,16 @@
  },
  "2026-12-22-avatar-legends-patch-5-tagah-launch-trailer": {
   "commission": "reel",
-  "since": "2026-12-22T07:11:52Z",
-  "state": "building"
+  "forms": {
+   "reel": {
+    "slot": "2026-12-22T09:00:00Z",
+    "state": "scheduled"
+   }
+  },
+  "note": "reel scheduled for 2026-12-22T09:00:00Z (was: building)",
+  "since": "2026-12-22T08:02:43Z",
+  "slot": "2026-12-22T09:00:00Z",
+  "state": "scheduled"
  },
  "2026-12-22-batman-arkham-bruce-wayne-ue5-rumour-wccftech": {
   "commission": "quick",
@@ -3218,17 +3226,27 @@
    },
    "reel": {
     "slot": "2026-12-22T07:30:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": "2026-12-22T11:55:00+04:00",
     "state": "scheduled"
    }
   },
-  "note": "reel scheduled for 2026-12-22T07:30:00Z",
-  "since": "2026-12-22T06:06:34Z",
+  "note": "reel live 2026-12-22T07:30:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-22T07:30:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-22T07:30:00Z",
+  "reel_at": "2026-12-22T07:30:00Z",
+  "since": "2026-12-22T07:30:00Z",
   "slot": "2026-12-22T07:30:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-22-gta-vi-npc-simulation-easter-egg-thegamer": {
   "commission": "quick",
@@ -3585,17 +3603,26 @@
    },
    "reel": {
     "slot": "2026-12-22T08:00:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": "2026-12-22T21:50:00+04:00",
     "state": "scheduled"
    }
   },
-  "note": "reel scheduled for 2026-12-22T08:00:00Z",
-  "since": "2026-12-22T07:01:48Z",
+  "note": "reel live 2026-12-22T08:00:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-22T08:02:55Z"
+   }
+  ],
+  "published_at": "2026-12-22T08:02:55Z",
+  "reel_at": "2026-12-22T08:02:55Z",
+  "since": "2026-12-22T08:00:00Z",
   "slot": "2026-12-22T08:00:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-22-monsterest-early-access-feb-16-2027-4gamer": {
   "commission": "reel",
@@ -4342,12 +4369,16 @@
    "quick": {
     "slot": "2026-12-22T11:30:00+04:00",
     "state": "scheduled"
+   },
+   "reel": {
+    "slot": "2026-12-22T09:30:00Z",
+    "state": "scheduled"
    }
   },
-  "note": "quick scheduled for 2026-12-22T11:30:00+04:00 (was: held)",
+  "note": "reel scheduled for 2026-12-22T09:30:00Z",
   "reason": "risk card p2quick-20261222-warframe-risk; post after 06:50Z with no answer",
-  "since": "2026-12-22T07:11:54Z",
-  "slot": "2026-12-22T11:30:00+04:00",
+  "since": "2026-12-22T08:02:43Z",
+  "slot": "2026-12-22T09:30:00Z",
   "state": "scheduled"
  },
  "2026-12-22-wow-forever-class-balance-pace-to-slow-gamerant": {

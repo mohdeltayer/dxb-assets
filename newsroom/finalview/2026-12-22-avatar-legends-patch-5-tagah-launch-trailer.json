@@ -1,6 +1,6 @@
 {
  "story": "2026-12-22-avatar-legends-patch-5-tagah-launch-trailer",
- "state": "sent_back",
+ "state": "approved",
  "rounds": [
   {
    "at": "2026-12-22T07:45:32Z",
@@ -40,6 +40,44 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-22T08:01:27Z",
+   "by": "fv-av1",
+   "file": "cards/2026-12/avatar-legends-patch-5-tagah-trailer-reel-v1.mp4",
+   "sha": "451ef2ed99b19af3e415d4e948e47a4353528172ce9913d961d8bb5125e16fc8",
+   "cap_hash": "0be3e38202ba91602dc56052bdb14d49050b23ccb0e86b0c725accc45e093408",
+   "believes": [
+    "The fighter Tagah has arrived in Avatar Legends: The Fighting Game, officially announced.",
+    "He came with Patch 5.0 on 21 December, is free to get until 27 December, then costs $6.99 (from the captions).",
+    "The same trailer shows extra paid content (Jharana Temple stage, Winter and Baby support packs) and new announcers."
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "caption",
+     "severity": "minor",
+     "where": "instagram",
+     "text": "يضيف تحديث Patch 5.0 المقاتل Tagah منذ 21 ديسمبر",
+     "why": "Awkward Arabic: present tense 'adds' with 'since 21 December'. The meaning and date still match the source."
+    },
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "frame 5.5s-33.0s",
+     "text": "المصدر: بلايستيشن (PlayStation)",
+     "why": "The source credit is small and low-contrast, especially over the light backgrounds (13.0s-18.0s, 30.5s-33.0s), though it can still be read."
+    }
+   ],
+   "result": "approved"
   }
- ]
+ ],
+ "approval": {
+  "id": "fv-451ef2ed99-0be3e3",
+  "sha": "451ef2ed99b19af3e415d4e948e47a4353528172ce9913d961d8bb5125e16fc8",
+  "cap_hash": "0be3e38202ba91602dc56052bdb14d49050b23ccb0e86b0c725accc45e093408",
+  "file": "cards/2026-12/avatar-legends-patch-5-tagah-trailer-reel-v1.mp4",
+  "at": "2026-12-22T08:01:27Z",
+  "by": "fv-av1"
+ }
 }
