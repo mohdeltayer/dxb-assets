@@ -2792,17 +2792,26 @@
    },
    "reel": {
     "slot": "2026-12-22T06:00:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": "2026-12-22T11:35:00+04:00",
     "state": "scheduled"
    }
   },
-  "note": "reel scheduled for 2026-12-22T06:00:00Z",
-  "since": "2026-12-22T03:37:26Z",
+  "note": "reel live 2026-12-22T06:00:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-22T06:06:40Z"
+   }
+  ],
+  "published_at": "2026-12-22T06:06:40Z",
+  "reel_at": "2026-12-22T06:06:40Z",
+  "since": "2026-12-22T06:00:00Z",
   "slot": "2026-12-22T06:00:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-22-cats-and-the-other-lives-steam-90-off-jan-4": {
   "commission": "quick",
@@ -3106,14 +3115,18 @@
     "slot": "2026-12-22T11:55:00+04:00",
     "state": "scheduled"
    },
+   "reel": {
+    "slot": "2026-12-22T07:30:00Z",
+    "state": "scheduled"
+   },
    "story": {
     "slot": "2026-12-22T11:55:00+04:00",
     "state": "scheduled"
    }
   },
-  "note": "story scheduled for 2026-12-22T11:55:00+04:00",
-  "since": "2026-12-22T01:18:41Z",
-  "slot": "2026-12-22T11:55:00+04:00",
+  "note": "reel scheduled for 2026-12-22T07:30:00Z",
+  "since": "2026-12-22T06:06:34Z",
+  "slot": "2026-12-22T07:30:00Z",
   "state": "scheduled"
  },
  "2026-12-22-gta-vi-npc-simulation-easter-egg-thegamer": {
