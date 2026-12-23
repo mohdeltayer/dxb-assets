@@ -9976,13 +9976,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-23T07:02:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "over 2 h past its slot 2026-12-23T07:02:00+04:00 with no proof of publish (was: scheduled)",
-  "since": "2026-12-23T05:02:35Z",
+  "note": "quick live 2026-12-23T12:50:00Z (was: overdue)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T12:50:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T12:50:00Z",
+  "quick_at": "2026-12-23T12:50:00Z",
+  "since": "2026-12-23T12:50:00Z",
   "slot": "2026-12-23T07:02:00+04:00",
-  "state": "overdue"
+  "state": "published"
  },
  "2026-12-23-football-manager-27-si-interview-ratings": {
   "commission": "quick",
@@ -10500,13 +10510,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-23T16:45:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-23T16:45:00+04:00 (was: building)",
-  "since": "2026-12-23T11:20:02Z",
+  "note": "quick live 2026-12-23T12:45:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T12:45:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T12:45:00Z",
+  "quick_at": "2026-12-23T12:45:00Z",
+  "since": "2026-12-23T12:45:00Z",
   "slot": "2026-12-23T16:45:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-23-melty-blood-twi-lumina-animate-art": {
   "commission": "quick",
@@ -10829,13 +10849,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-23T16:52:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-23T16:52:00+04:00 (was: building)",
-  "since": "2026-12-23T10:17:40Z",
+  "note": "quick live 2026-12-23T12:52:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T12:52:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T12:52:00Z",
+  "quick_at": "2026-12-23T12:52:00Z",
+  "since": "2026-12-23T12:52:00Z",
   "slot": "2026-12-23T16:52:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-23-pigeon-agents-free-steam": {
   "commission": "quick",
@@ -11904,6 +11934,11 @@
   "since": "2026-12-23T09:07:11Z",
   "slot": "2026-12-23T13:07:00+04:00",
   "state": "published"
+ },
+ "2026-12-23-vibedev-simulator-announcement-trailer": {
+  "commission": "reel",
+  "since": "2026-12-23T13:10:09Z",
+  "state": "building"
  },
  "2026-12-23-vindictus-defying-fate-noctia-character-trailer": {
   "commission": "reel",
