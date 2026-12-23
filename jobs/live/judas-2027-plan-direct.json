@@ -104,10 +104,10 @@
  "lines": [
   [
    1,
-   3,
+   2,
    [
     [
-     "سُئل كين ليفين (Ken Levine) إن كانت\n2027 سنة Judas، فأجاب: «هذه هي الخطة».",
+     "سُئل Ken Levine\nإن كانت 2027 سنة Judas،",
      {
       "size": 54
      }
@@ -116,10 +116,10 @@
   ],
   [
    3,
-   5,
+   4,
    [
     [
-     "ليفين هو مبتكر سلسلة BioShock،\nوهو من يقود تطوير Judas.",
+     "فأجاب: «هذه هي الخطة».\nليفين هو مبتكر سلسلة BioShock،",
      {
       "size": 54
      }
@@ -131,7 +131,7 @@
    7,
    [
     [
-     "وحدّد العرض الأخير للعبة\nسنة 2027 موعدًا لإصدارها.",
+     "وهو من يقود تطوير Judas. وحدّد العرض\nالأخير للعبة سنة 2027 موعدًا لإصدارها.",
      {
       "size": 54
      }
@@ -150,7 +150,7 @@
    }
   ]
  ],
- "spoken": "سُئل كين ليفين (Ken Levine) إن كانت 2027 سنة Judas، فأجاب: «هذه هي الخطة». ليفين هو مبتكر سلسلة BioShock، وهو من يقود تطوير Judas. وحدّد العرض الأخير للعبة سنة 2027 موعدًا لإصدارها.",
+ "spoken": "سُئل Ken Levine إن كانت 2027 سنة Judas، فأجاب: «هذه هي الخطة». ليفين هو مبتكر سلسلة BioShock، وهو من يقود تطوير Judas. وحدّد العرض الأخير للعبة سنة 2027 موعدًا لإصدارها.",
  "headline": "مطور Judas: إصدارها\nفي 2027 هو الخطة",
  "label": "تقرير",
  "chip": "تقرير",
@@ -275,5 +275,27 @@
  "jingle": "neon_c",
  "sound": "neon_c",
  "max_zoom": 2.0,
- "cover_subject": "Judas"
+ "cover_subject": "Judas",
+ "text_fit": {
+  "fitted": true,
+  "result": "fixed"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fixed",
+   "at": "2026-12-23T15:24:38Z",
+   "what": "lines 1-3: re-broken at whole clauses; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fixed",
+   "at": "2026-12-23T15:24:38Z",
+   "what": "lines 1-3: re-broken at whole clauses; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it",
+   "station": "text_fit"
+  }
+ ],
+ "names_to_review": [
+  "Ken Levine"
+ ]
 }
