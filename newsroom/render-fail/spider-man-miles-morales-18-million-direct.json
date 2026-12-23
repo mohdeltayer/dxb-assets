@@ -1,7 +1,7 @@
 {
  "job": "spider-man-miles-morales-18-million-direct",
- "at": "2026-12-23T12:40:03Z",
- "run": "51334034064",
+ "at": "2026-12-23T13:30:35Z",
+ "run": "51344104739",
  "verdict": "fail",
  "findings": [
   {
@@ -10,9 +10,9 @@
   },
   {
    "check": "render",
-   "detail": "ValueError: spider-man-miles-morales-launch.mp4: no Steam trailer starting 'Launch Trailer (US-EN)' on app 1817190"
+   "detail": "ValueError: spider-man-miles-morales-launch.mp4: no Steam trailer starting 'Launch Trailer (UK-EN)' on app 1817190"
   }
  ],
  "quick_only": false,
- "reason": "raise ValueError(f\"{item['file']}: no Steam trailer starting {item['trailer']!r} on app {item['steam']}\"); ValueError: spider-man-miles-morales-launch.mp4: no Steam trailer starting 'Launch Trailer (US-EN)' on app 1817190"
+ "reason": "raise ValueError(f\"{item['file']}: no Steam trailer starting {item['trailer']!r} on app {item['steam']}\"); ValueError: spider-man-miles-morales-launch.mp4: no Steam trailer starting 'Launch Trailer (UK-EN)' on app 1817190"
 }
