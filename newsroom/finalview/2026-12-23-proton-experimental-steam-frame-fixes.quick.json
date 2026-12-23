@@ -1,0 +1,29 @@
+{
+ "story": "2026-12-23-proton-experimental-steam-frame-fixes.quick",
+ "state": "sent_back",
+ "rounds": [
+  {
+   "at": "2026-12-23T11:15:47Z",
+   "by": "fv-helper-p2q-1115",
+   "file": "cards/quick/2026-12/2026-12-23-proton-experimental-steam-frame-fixes.jpg",
+   "sha": "a83f1ebe96de482eaa4ce2646af6a781b6a16a50d8a25912b9008ae2d8288f5e",
+   "cap_hash": "e9f1530649a6d4fdd2e2477b7fc732d585a34511b5d0e40caa86f2b74a536c2a",
+   "believes": [
+    "The 22 December Proton Experimental update fixed an Age of Empires II freeze on Steam Frame and Metro Redux stutter with DLSS.",
+    "Age of Empires II just got a new co-op mode (from the large banner in the image)."
+   ],
+   "faults": [
+    {
+     "kind": "unsupported",
+     "severity": "blocking",
+     "where": "frame 0s",
+     "text": "NEW CO-OP MODE!",
+     "why": "The large promotional banner announces a new co-op mode for Age of Empires II. The source and captions say nothing of this; a viewer would take it as the news. Use an image without the banner.",
+     "owner": "copy_edit"
+    }
+   ],
+   "notes": [],
+   "result": "sent_back"
+  }
+ ]
+}
