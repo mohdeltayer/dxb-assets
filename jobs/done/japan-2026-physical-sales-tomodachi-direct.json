@@ -6,7 +6,7 @@
  "story_class": "news",
  "built_by": "production-2",
  "render_lane": "server",
- "out": "cards/2026-12/japan-2026-physical-sales-tomodachi-direct-reel-v1.mp4",
+ "out": "cards/2026-12/japan-2026-physical-sales-tomodachi-direct-reel-v2.mp4",
  "footage": [
   {
    "file": "tl-store-video.mp4",
@@ -30,8 +30,8 @@
  "shots": [
   [
    "tl-store-video.mp4",
-   16.25,
-   3.0,
+   14.0,
+   2.6,
    [
     [
      0.0,
@@ -42,7 +42,7 @@
   [
    "tl-store-video.mp4",
    17.0,
-   2.61,
+   2.6,
    [
     [
      0.0,
@@ -53,31 +53,14 @@
   [
    "rhg-beach.jpg",
    null,
-   4.19,
+   5.0,
    0.5
   ],
   [
    "gta6-art.jpg",
    null,
-   3.6,
+   5.0,
    0.5
-  ],
-  [
-   "tl-store-video.mp4",
-   22.0,
-   2.0,
-   0.41
-  ],
-  [
-   "tl-store-video.mp4",
-   7.0,
-   1.7,
-   [
-    [
-     0.0,
-     0.5
-    ]
-   ]
   ]
  ],
  "lines": [
@@ -107,7 +90,7 @@
   ],
   [
    3,
-   5,
+   3,
    [
     [
      "أما GTA VI فحلّت ثامنة،\nبحسب أرقام Famitsu.",
@@ -141,15 +124,6 @@
    3,
    3,
    "المصدر: TheGamer عن Famitsu · الصورة: روكستار",
-   {
-    "size": 40,
-    "band": true
-   }
-  ],
-  [
-   4,
-   5,
-   "المصدر: TheGamer عن Famitsu · اللقطات: نينتيندو",
    {
     "size": 40,
     "band": true
@@ -192,15 +166,12 @@
  "showcase_fit": "full",
  "showcase_rows": 3,
  "head_size": 76,
- "story_blocks": true,
+ "story_blocks": false,
  "showcase_reason": "default layout: opening card, then the pictures at 16:9 with the text in the bands",
  "jingle": "neon_c",
  "max_zoom": 2.0,
  "story_image": "https://assets.nintendo.com/image/upload/f_jpg/q_auto/store/software/switch/70010000116663/643e769e09684f0ea35e25006f4f744c2747408742102e2a014cd6d1057bf575",
  "game_footage": false,
- "opener": {
-  "auto": true
- },
  "stills_reason": {
   "why": "sales",
   "tried": [
@@ -224,64 +195,8 @@
   "no graphic content in any shot": "yes: stretches viewed on a frame sheet"
  },
  "sound": "neon_c",
- "sound_station": [
-  {
-   "result": "pass",
-   "what": ""
-  }
- ],
- "stations": {
-  "sound": {
-   "result": "pass",
-   "at": "2026-12-23T18:40:43Z"
-  },
-  "assets": {
-   "result": "pass",
-   "at": "2026-12-23T18:40:46Z"
-  }
- },
- "stations_log": [
-  {
-   "result": "pass",
-   "at": "2026-12-23T18:40:43Z",
-   "station": "sound"
-  },
-  {
-   "result": "pass",
-   "at": "2026-12-23T18:40:46Z",
-   "station": "assets"
-  }
- ],
- "distinct_pictures": 2,
- "freshness": {
-  "assets": [
-   {
-    "file": "tl-store-video.mp4",
-    "kind": "video",
-    "date": "2026-03-25",
-    "how": "last-modified"
-   },
-   {
-    "file": "tl-plaza.jpg",
-    "kind": "keyart",
-    "date": "2026-09-30",
-    "how": "last-modified"
-   },
-   {
-    "file": "rhg-beach.jpg",
-    "kind": "image",
-    "date": null,
-    "how": "unknown"
-   },
-   {
-    "file": "gta6-art.jpg",
-    "kind": "image",
-    "date": "2026-11-25",
-    "how": "last-modified"
-   }
-  ],
-  "latest_release": null,
-  "actions": [],
-  "secs": 0.3
+ "rerender": {
+  "reason": "factual_error",
+  "note": "the GTA VI art ran under the Rhythm Heaven line; each game now stands under its own line"
  }
 }
