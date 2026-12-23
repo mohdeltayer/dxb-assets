@@ -391374,5 +391374,194 @@
   "sound": "bed:neon (stills of the new costumes with short base game stretches; no one trailer carries the news)",
   "footage": true,
   "upload_secs": 4.0
+ },
+ {
+  "name": "truck-simulator-ps5-2027-direct-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-23T19:45Z",
+  "stages": {
+   "checks": 5.3,
+   "montage": 30.7,
+   "text": 31.8,
+   "audio": 0.6,
+   "outro": 14.3
+  },
+  "total": 82.7,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-23T19:44Z",
+  "finished_at": "2026-12-23T19:45Z",
+  "render_min": 1.38,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "ets2-2022-trailer.mp4",
+    "start": 1.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.86,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 1,
+    "file": "ets2-2022-trailer.mp4",
+    "start": 14.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.86,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "ets2-2022-trailer.mp4",
+    "start": 34.55,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.86,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "ets2-2022-trailer.mp4",
+    "start": 42.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.86,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 4,
+    "file": "ets2-2022-trailer.mp4",
+    "start": 44.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.86,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 5,
+    "file": "ets2-2022-trailer.mp4",
+    "start": 20.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.86,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 6,
+    "file": "ets2-2022-trailer.mp4",
+    "start": 23.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.86,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 0.56,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 1.78,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "key art",
+  "cover_rung": "3: official screenshot",
+  "cover_art": "screenshot (Steam, official) https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/227300/edbff61a062a49d1d97269e53b8afbffde05bb24/ss_edbff61a062a49d1d97269e53b8afbffde05bb24.1920x1080.jpg?t=1797325380",
+  "cover_rule4": "met",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -19.52,
+   "input_tp": -6.78,
+   "gain_db": 5.52,
+   "target": -14.0,
+   "card_untouched_from": 21.267,
+   "result": "fixed",
+   "what": "body -19.5 LUFS, -6.8 dBTP: one gain of +5.52 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 5.7,
+   "still_share": 0.042,
+   "longest_still": 0.9,
+   "cuts_per_10s": 5.66,
+   "held_under_text": 0.0,
+   "secs": 21.2,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 10.2,
+   "shots": 186.4,
+   "checks": 68.2,
+   "render": 189.7,
+   "after": 46.4
+  },
+  "softgate": {
+   "warnings": 4,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 2,
+     "step": "frames",
+     "why": "moved to ets2-2022-trailer.mp4 at 34.55 s (source text: Trameri Trameri)"
+    },
+    {
+     "kind": "text",
+     "slot": "reel",
+     "step": "a",
+     "why": "soft shade under line group(s) [1]: bright footage behind them"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 502,
+  "queue_wait_secs": 2,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1243,
+  "peak_mem_mb": 3341,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 109168,
+  "peak_disk_mb": 110643,
+  "min_disk_free_mb": 135463,
+  "setup_min": 0.13,
+  "story": "truck-simulator-ps5-2027-direct",
+  "job_sha": "d7eb9877905720c6f415992779e1246e16361435",
+  "dispatches": 1,
+  "sound": "bed:neon_c (the news is a statement about console ports; the old game trailer's sound does not carry it)",
+  "footage": true
  }
 ]

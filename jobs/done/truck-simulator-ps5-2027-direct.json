@@ -102,7 +102,7 @@
    0,
    [
     [
-     "يشمل المشروع كذلك لعبة\nالمحاكاة American Truck.",
+     "يشمل المشروع لعبة المحاكاة American Truck.",
      {
       "size": 44
      }
@@ -116,7 +116,7 @@
     [
      "ولم تحدد SCS Software موعدًا بعد.\nلكنها تقول إنها ستبذل جهدها\nليكون صدور اللعبتين في 2027.",
      {
-      "size": 54
+      "size": 44
      }
     ]
    ]
@@ -128,7 +128,7 @@
     [
      "وتوضح أن نقلهما إلى الأجهزة الجديدة\nواجه عقبات تطوير لم تتوقعها.",
      {
-      "size": 54
+      "size": 44
      }
     ]
    ]
@@ -211,8 +211,8 @@
  "stations": {
   "text_fit": {
    "result": "fixed",
-   "at": "2026-12-23T19:37:37Z",
-   "what": "lines 1-3: re-broken at whole clauses; lines 1-3: smaller text block: 44 px; lines 1-3: reading time: two whole clauses share one line"
+   "at": "2026-12-23T19:40:01Z",
+   "what": "lines 1-3: reading time: filler word dropped"
   }
  },
  "stations_log": [
@@ -225,6 +225,12 @@
    "result": "fixed",
    "at": "2026-12-23T19:37:37Z",
    "what": "lines 1-3: re-broken at whole clauses; lines 1-3: smaller text block: 44 px; lines 1-3: reading time: two whole clauses share one line",
+   "station": "text_fit"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-23T19:40:01Z",
+   "what": "lines 1-3: reading time: filler word dropped",
    "station": "text_fit"
   }
  ]

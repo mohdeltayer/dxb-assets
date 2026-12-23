@@ -1,0 +1,328 @@
+{
+ "name": "truck-simulator-ps5-2027-direct",
+ "out": "cards/2026-12/truck-simulator-ps5-2027-direct-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "game footage",
+   "detail": "no official footage found for American Truck, SCS Software: those blocks keep the story's footage"
+  },
+  {
+   "stage": "shot scan",
+   "detail": "footage scan stopped at its cap (180 s); shots as written, automatic slots from the footage library or evenly spaced"
+  },
+  {
+   "stage": "pace",
+   "detail": "pace: nothing changes for 4.3 s at 0.0, 4.9 s at 15.4 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
+  },
+  {
+   "stage": "credit",
+   "detail": "credit ladder step 6 (two lines): «المصدر: Push Square · اللقطات: Euro Truck Simulator 2» -> «المصدر: Push Square / اللقطات: Euro Truck Simulator 2» at 40 px"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 2,
+   "step": "frames",
+   "why": "moved to ets2-2022-trailer.mp4 at 34.55 s (source text: Trameri Trameri)"
+  },
+  {
+   "kind": "text",
+   "slot": "reel",
+   "step": "a",
+   "why": "soft shade under line group(s) [1]: bright footage behind them"
+  }
+ ],
+ "job_to_pass_min": 9.6,
+ "at": "2026-12-23T19:48:34Z",
+ "findings": [],
+ "notes": [
+  "first frame: shot 0 ets2-2022-trailer.mp4 starts at 1.0 s, the video at 2.06 s; its first 1.06 s are lost",
+  "length 20.2 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "pace: nothing changes for 4.3 s at 0.0, 4.9 s at 15.4 (change every 4 s)",
+  "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
+  "render_job: lifeless: {\"score\": 5.7, \"still_share\": 0.042, \"longest_still\": 0.9, \"cuts_per_10s\": 5.66, \"held_under_text\": 0.0, \"secs\": 21.2, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}",
+  "estimate: headline: 24 characters on one line with a Latin name: about 22 fit; cut or rebreak (estimate; the server font check is final)"
+ ],
+ "autofixed": [
+  {
+   "where": "text fit",
+   "rule": "text_fit",
+   "what": "fixed: lines 1-3: reading time: filler word dropped"
+  }
+ ],
+ "job_sha": "d7eb9877905720c6f415992779e1246e16361435",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 0.56,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": 1.78,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/truck-simulator-ps5-2027-direct-look-1.jpg",
+  "cards/2026-12/truck-simulator-ps5-2027-direct-look-2.jpg",
+  "cards/2026-12/truck-simulator-ps5-2027-direct-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:neon_c (the news is a statement about console ports; the old game trailer's sound does not carry it)",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "pass",
+   "what": ""
+  }
+ },
+ "job_path": "jobs/done/truck-simulator-ps5-2027-direct.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.13,
+  "fetch": 0.17,
+  "shots": 3.11,
+  "checks": 1.23,
+  "render": 3.07,
+  "after": 0.77,
+  "job": 8.37
+ },
+ "job_after_autofix": {
+  "name": "truck-simulator-ps5-2027-direct",
+  "story": "2026-12-23-truck-simulator-ps5-ports-2027-hope",
+  "footage_source": "steam:227300",
+  "steam_app": 227300,
+  "kind_news": "news",
+  "story_class": "news",
+  "built_by": "production-2",
+  "render_lane": "server",
+  "out": "cards/2026-12/truck-simulator-ps5-2027-direct-reel-v1.mp4",
+  "footage": [
+   {
+    "file": "ets2-2022-trailer.mp4",
+    "url": "https://video.akamai.steamstatic.com/store_trailers/227300/455253/f717b44f949ed6c824778b30d516147bdaaad95a/1750482436/hls_264_master.m3u8?t=1683632053",
+    "stream": true,
+    "seconds": 60,
+    "start": 0
+   }
+  ],
+  "shots": [
+   [
+    "ets2-2022-trailer.mp4",
+    1.0,
+    4.0,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "ets2-2022-trailer.mp4",
+    14.0,
+    3.8,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "ets2-2022-trailer.mp4",
+    39.0,
+    3.0,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "ets2-2022-trailer.mp4",
+    42.0,
+    2.0,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "ets2-2022-trailer.mp4",
+    44.0,
+    3.0,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "ets2-2022-trailer.mp4",
+    20.0,
+    1.0,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "ets2-2022-trailer.mp4",
+    23.0,
+    3.0,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ]
+  ],
+  "lines": [
+   [
+    0,
+    0,
+    [
+     [
+      "يشمل المشروع لعبة المحاكاة American Truck.",
+      {
+       "size": 44
+      }
+     ]
+    ]
+   ],
+   [
+    1,
+    3,
+    [
+     [
+      "ولم تحدد SCS Software موعدًا بعد.\nلكنها تقول إنها ستبذل جهدها\nليكون صدور اللعبتين في 2027.",
+      {
+       "size": 44
+      }
+     ]
+    ]
+   ],
+   [
+    4,
+    6,
+    [
+     [
+      "وتوضح أن نقلهما إلى الأجهزة الجديدة\nواجه عقبات تطوير لم تتوقعها.",
+      {
+       "size": 44
+      }
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    6,
+    "المصدر: Push Square · اللقطات: Euro Truck Simulator 2",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ],
+  "spoken": "يشمل المشروع كذلك لعبة المحاكاة American Truck، ولم تحدد SCS Software موعدًا بعد. لكنها تقول إنها ستبذل جهدها ليكون صدور اللعبتين في 2027. وتوضح أن نقلهما إلى الأجهزة الجديدة واجه عقبات تطوير لم تتوقعها.",
+  "headline": "محاكي Euro Truck على PS5\nوالهدف عام 2027",
+  "hook_short": "محاكي Euro Truck\nPS5 في 2027؟",
+  "label": "تقرير",
+  "chip": "تقرير",
+  "game": "Euro Truck Simulator 2",
+  "game_short": "Euro Truck",
+  "game_key": "euro-truck-simulator-2",
+  "game_aliases": [
+   "Euro Truck Simulator 2",
+   "Euro Truck"
+  ],
+  "genre": [
+   "simulation"
+  ],
+  "texts": {
+   "instagram": "تقرير: تقول SCS Software إنها ستبذل جهدها لإصدار محاكيَي الشاحنات على PS5 في 2027\n\nلم تحدد الشركة بعد موعدًا لنسختي Euro Truck Simulator 2 وAmerican Truck Simulator على PS5، وتقول إن نقل اللعبتين إلى الأجهزة الجديدة واجه عقبات تطوير لم تتوقعها.\n\nالمصدر: Push Square\n\n#ألعاب #أخبار_الألعاب #EuroTruckSimulator2 #AmericanTruckSimulator #PS5",
+   "x": "تقرير: لا موعد بعد لمحاكيَي الشاحنات على PS5، لكن SCS Software تقول إنها ستبذل جهدها ليكون صدورهما في 2027.",
+   "threads": "تقرير: لا موعد بعد لمحاكيَي الشاحنات على PS5، لكن SCS Software تقول إنها ستبذل جهدها ليكون صدورهما في 2027.\n\nالمصدر: Push Square\nhttps://www.pushsquare.com/news/2026/12/thank-you-for-your-admirable-patience-truck-simulator-devs-give-update-on-ps5-ports",
+   "reel_x": "تقرير: لا موعد بعد لمحاكيَي الشاحنات على PS5، لكن SCS Software تقول إنها ستبذل جهدها ليكون صدورهما في 2027.",
+   "reel_threads": "تقرير: لا موعد بعد لمحاكيَي الشاحنات على PS5، لكن SCS Software تقول إنها ستبذل جهدها ليكون صدورهما في 2027.\n\nالمصدر: Push Square\nhttps://www.pushsquare.com/news/2026/12/thank-you-for-your-admirable-patience-truck-simulator-devs-give-update-on-ps5-ports"
+  },
+  "source": "المصدر: Push Square",
+  "date": "2026-12-23",
+  "theme": "stylized",
+  "style": "lines",
+  "template": "trailer",
+  "skin": "house",
+  "cut": false,
+  "track": "bed",
+  "bed_reason": "the news is a statement about console ports; the old game trailer's sound does not carry it",
+  "jingle": "neon",
+  "sound": "neon",
+  "layout": "showcase",
+  "showcase_bg": "blur",
+  "showcase_fit": "full",
+  "showcase_rows": 3,
+  "head_size": 76,
+  "story_blocks": true,
+  "showcase_reason": "default layout: opening card, then the trailer at 16:9 with the text in the bands",
+  "max_zoom": 2.0,
+  "opener": {
+   "auto": true
+  },
+  "decision_log": {
+   "new": "SCS says it will try to make 2027 the year of the PS5 versions",
+   "cover": "(d) the game's own official Steam art: nothing new can be shown; the hook carries 2027",
+   "beats": "truck and road footage from the official 2022 trailer"
+  },
+  "reel_check": {
+   "source read and first report noted": "yes: Push Square quoting SCS; SCS blog of 23 Dec points to the console update",
+   "not already posted (ledger find)": "yes: quick post on Threads only, no Reel",
+   "angle before lines": "yes: the 2027 aim, no date yet",
+   "footage first, official": "yes: Steam trailer of Euro Truck Simulator 2",
+   "credit on every clip": "yes",
+   "sound": "our bed",
+   "picture matches the lines": "yes: the game's trucks",
+   "no graphic content in any shot": "yes: driving footage viewed on a frame sheet"
+  },
+  "text_fit": {
+   "fitted": true,
+   "result": "fixed"
+  },
+  "stations": {
+   "text_fit": {
+    "result": "fixed",
+    "at": "2026-12-23T19:40:01Z",
+    "what": "lines 1-3: reading time: filler word dropped"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "pass",
+    "at": "2026-12-23T19:32:42Z",
+    "station": "text_fit"
+   },
+   {
+    "result": "fixed",
+    "at": "2026-12-23T19:37:37Z",
+    "what": "lines 1-3: re-broken at whole clauses; lines 1-3: smaller text block: 44 px; lines 1-3: reading time: two whole clauses share one line",
+    "station": "text_fit"
+   },
+   {
+    "result": "fixed",
+    "at": "2026-12-23T19:40:01Z",
+    "what": "lines 1-3: reading time: filler word dropped",
+    "station": "text_fit"
+   }
+  ]
+ }
+}
