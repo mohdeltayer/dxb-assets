@@ -1,6 +1,6 @@
 {
  "name": "umamusume-service-resumed-direct",
- "out": "cards/2026-12/umamusume-service-resumed-direct-reel-v1.mp4",
+ "out": "cards/2026-12/umamusume-service-resumed-direct-reel-v2.mp4",
  "verdict": "pass",
  "warnings": [
   {
@@ -34,14 +34,6 @@
   {
    "stage": "frames",
    "detail": "shot 5: umamusume-pretty-derby-launch-trailer.mp4 at 46.0 s: too dark; no clean moment among 4 candidates, kept"
-  },
-  {
-   "stage": "reading",
-   "detail": "lines too fast to read; add related footage or move the line:\n  \"عادت الخدمة يوم 23 ديسمبر…\" 5.0s of 6.1s"
-  },
-  {
-   "stage": "pace",
-   "detail": "pace: nothing changes for 9.8 s at 9.1 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
   }
  ],
  "ladder": [
@@ -62,56 +54,25 @@
    "slot": 5,
    "step": "frames",
    "why": "kept: too dark"
-  },
-  {
-   "kind": "text",
-   "slot": "line 1",
-   "step": "a",
-   "why": "5.0 s of 6.1 s: shot 3 lengthened by 1.24 s"
-  },
-  {
-   "kind": "text",
-   "slot": "line 1",
-   "step": "a",
-   "why": "5.0 s of 6.1 s: shot 3 lengthened by 1.24 s"
-  },
-  {
-   "kind": "text",
-   "slot": "line 1",
-   "step": "a",
-   "why": "5.0 s of 6.1 s: shot 3 lengthened by 1.24 s"
-  },
-  {
-   "kind": "text",
-   "slot": "line 1",
-   "step": "a",
-   "why": "5.0 s of 6.1 s: shot 3 lengthened by 1.24 s"
-  },
-  {
-   "kind": "text",
-   "slot": "line 1",
-   "step": "a",
-   "why": "5.0 s of 6.1 s: shot 3 lengthened by 1.24 s"
-  },
-  {
-   "kind": "text",
-   "slot": "line 1",
-   "step": "a",
-   "why": "5.0 s of 6.1 s: shot 3 lengthened by 1.24 s"
   }
  ],
- "job_to_pass_min": 7.6,
- "at": "2026-12-23T07:29:07Z",
+ "job_to_pass_min": 6.7,
+ "at": "2026-12-23T07:38:19Z",
  "findings": [],
  "notes": [
-  "length 26.9 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
-  "pace: nothing changes for 9.8 s at 9.1 (change every 4 s)",
-  "render_job: audio split: applied; music_pct 45.3; leak_pct 1.2; cache {'hit': 0, 'miss': 2}; separate_secs 9.6; secs 15.2",
-  "render_job: lifeless: {\"score\": 5.4, \"still_share\": 0.036, \"longest_still\": 0.9, \"cuts_per_10s\": 13.67, \"held_under_text\": 0.0, \"secs\": 27.8, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+  "length 17.8 s before the end card (target 12 to 20 s)",
+  "render_job: audio split: applied; music_pct 40.2; leak_pct 1.4; cache {'hit': 1, 'miss': 1}; separate_secs 2.3; secs 5.9",
+  "render_job: lifeless: {\"score\": 5.9, \"still_share\": 0.048, \"longest_still\": 0.9, \"cuts_per_10s\": 13.9, \"held_under_text\": 0.0, \"secs\": 18.7, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
  ],
- "autofixed": [],
- "job_sha": "e021ac1b7b1fba3cf4a883dd3f0a645d317f8284",
- "dispatches": 2,
+ "autofixed": [
+  {
+   "where": "text fit",
+   "rule": "text_fit",
+   "what": "fixed: lines 1-3: rewrapped"
+  }
+ ],
+ "job_sha": "91fa86d2ec64afd93d23c10242193e1f71e68cc2",
+ "dispatches": 3,
  "source_summary": {
   "min_height": 1080,
   "max_zoom": 0.56,
@@ -137,14 +98,306 @@
  },
  "job_path": "jobs/done/umamusume-service-resumed-direct.json",
  "stage_minutes": {
-  "queue": 0.03,
-  "setup": 0.17,
-  "fetch": 0.15,
-  "shots": 0.18,
-  "checks": 1.34,
-  "render": 3.68,
-  "after": 0.68,
-  "upload": 0.15,
-  "job": 6.03
+  "queue": 0.02,
+  "setup": 0.18,
+  "fetch": 0.11,
+  "shots": 0.17,
+  "checks": 1.28,
+  "render": 3.0,
+  "after": 0.63,
+  "job": 5.2
+ },
+ "job_after_autofix": {
+  "name": "umamusume-service-resumed-direct",
+  "story": "2026-12-23-uma-musume-service-resumed",
+  "footage_source": "steam:3224770",
+  "kind_news": "news",
+  "story_class": "news",
+  "built_by": "production-2",
+  "render_lane": "server",
+  "out": "cards/2026-12/umamusume-service-resumed-direct-reel-v2.mp4",
+  "footage": [
+   {
+    "file": "umamusume-pretty-derby-launch-trailer.mp4",
+    "steam": 3224770,
+    "trailer": "Launch Trailer",
+    "start": 0,
+    "seconds": 63,
+    "trailer_id": "3224770"
+   }
+  ],
+  "shots": [
+   [
+    "umamusume-pretty-derby-launch-trailer.mp4",
+    14.0,
+    2.6,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "umamusume-pretty-derby-launch-trailer.mp4",
+    16.2,
+    2.8,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "umamusume-pretty-derby-launch-trailer.mp4",
+    20.0,
+    3.0,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "umamusume-pretty-derby-launch-trailer.mp4",
+    30.0,
+    3.0,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "umamusume-pretty-derby-launch-trailer.mp4",
+    38.2,
+    2.8,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "umamusume-pretty-derby-launch-trailer.mp4",
+    46.0,
+    3.0,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "umamusume-pretty-derby-launch-trailer.mp4",
+    49.0,
+    3.0,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ]
+  ],
+  "lines": [
+   [
+    1,
+    3,
+    [
+     [
+      "عادت الخدمة يوم 23 ديسمبر\nبعد توقف دام نحو 16 يومًا.",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    3,
+    5,
+    [
+     [
+      "وبدأت الصيانة يوم 7 ديسمبر\nإثر وصول غير مصرّح به\nإلى خوادم.",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    5,
+    7,
+    [
+     [
+      "وتقدّم Cygames تعويضات تصل\nإلى 7340 جوهرة مع عناصر أخرى.",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    7,
+    "المصدر: ASCII",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ],
+  "spoken": "عادت الخدمة يوم 23 ديسمبر بعد توقف دام نحو 16 يومًا. وبدأت الصيانة يوم 7 ديسمبر إثر وصول غير مصرّح به إلى خوادم. وتقدّم Cygames تعويضات تصل إلى 7340 جوهرة مع عناصر أخرى.",
+  "headline": "لعبة Umamusume\nتعود للعمل",
+  "label": "تقرير",
+  "chip": "تقرير",
+  "game": "Umamusume: Pretty Derby",
+  "game_short": "Umamusume",
+  "game_key": "umamusume: pretty derby",
+  "game_aliases": [
+   "Umamusume: Pretty Derby",
+   "Umamusume",
+   "Uma Musume"
+  ],
+  "genre": [
+   "sports",
+   "mobile"
+  ],
+  "texts": {
+   "instagram": "تقرير: عودة Umamusume: Pretty Derby بعد الصيانة الطارئة\n\nعادت الخدمة يوم 23 ديسمبر الساعة 6 صباحًا بتوقيت دبي، بعد توقف دام نحو 16 يومًا إثر وصول غير مصرّح به إلى خوادم. وتقدّم Cygames تعويضات تصل إلى 7340 جوهرة مع عناصر أخرى، بحسب ASCII.\n\nالمصدر: ASCII\n\n#ألعاب #أخبار_الألعاب #Umamusume",
+   "x": "تقرير: عادت Umamusume: Pretty Derby إلى العمل يوم 23 ديسمبر، بعد صيانة طارئة بدأت يوم 7 ديسمبر إثر وصول غير مصرّح به إلى خوادم، بحسب ASCII.",
+   "reel_x": "تقرير: عودة Umamusume: Pretty Derby بعد توقف دام نحو 16 يومًا، مع تعويضات تصل إلى 7340 جوهرة، بحسب ASCII.",
+   "threads": "تقرير: عودة Umamusume: Pretty Derby بعد توقف دام نحو 16 يومًا، مع تعويضات تصل إلى 7340 جوهرة، بحسب ASCII.\n\nالمصدر: ASCII\nhttps://ascii.jp/elem/000/004/463/4463436/",
+   "reel_threads": "تقرير: عودة Umamusume: Pretty Derby بعد توقف دام نحو 16 يومًا، مع تعويضات تصل إلى 7340 جوهرة، بحسب ASCII.\n\nالمصدر: ASCII\nhttps://ascii.jp/elem/000/004/463/4463436/",
+   "hook": "عودة لعبة\nUmamusume",
+   "hook_short": "عودة لعبة\nUmamusume"
+  },
+  "hook": "عودة لعبة\nUmamusume",
+  "hook_short": "عودة لعبة\nUmamusume",
+  "opener_hook": "عودة لعبة\nUmamusume",
+  "source": "المصدر: ASCII",
+  "date": "2026-12-23",
+  "theme": "stylized",
+  "style": "lines",
+  "template": "trailer",
+  "skin": "house",
+  "cut": false,
+  "track": [
+   "umamusume-pretty-derby-launch-trailer.mp4",
+   14.0
+  ],
+  "layout": "showcase",
+  "showcase_bg": "blur",
+  "showcase_fit": "full",
+  "showcase_rows": 3,
+  "head_size": 76,
+  "story_blocks": true,
+  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+  "decision_log": {
+   "shots": "clean stretches of the official Steam trailer",
+   "source": "direct job by p2-reel"
+  },
+  "track_from_first_shot": true,
+  "event_art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3224770/library_hero_2x.jpg",
+  "cut_ok": [
+   [
+    "umamusume-pretty-derby-launch-trailer.mp4",
+    14.0,
+    "one stretch of the official trailer; its own cuts are part of it"
+   ],
+   [
+    "umamusume-pretty-derby-launch-trailer.mp4",
+    16.2,
+    "one stretch of the official trailer; its own cuts are part of it"
+   ],
+   [
+    "umamusume-pretty-derby-launch-trailer.mp4",
+    20.0,
+    "one stretch of the official trailer; its own cuts are part of it"
+   ],
+   [
+    "umamusume-pretty-derby-launch-trailer.mp4",
+    30.0,
+    "one stretch of the official trailer; its own cuts are part of it"
+   ],
+   [
+    "umamusume-pretty-derby-launch-trailer.mp4",
+    38.2,
+    "one stretch of the official trailer; its own cuts are part of it"
+   ],
+   [
+    "umamusume-pretty-derby-launch-trailer.mp4",
+    46.0,
+    "one stretch of the official trailer; its own cuts are part of it"
+   ],
+   [
+    "umamusume-pretty-derby-launch-trailer.mp4",
+    49.0,
+    "one stretch of the official trailer; its own cuts are part of it"
+   ]
+  ],
+  "frame_ok": [
+   [
+    "umamusume-pretty-derby-launch-trailer.mp4",
+    14.0,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "umamusume-pretty-derby-launch-trailer.mp4",
+    16.2,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "umamusume-pretty-derby-launch-trailer.mp4",
+    20.0,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "umamusume-pretty-derby-launch-trailer.mp4",
+    30.0,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "umamusume-pretty-derby-launch-trailer.mp4",
+    38.2,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "umamusume-pretty-derby-launch-trailer.mp4",
+    46.0,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "umamusume-pretty-derby-launch-trailer.mp4",
+    49.0,
+    "showcase layout shows the whole frame"
+   ]
+  ],
+  "text_fit": {
+   "fitted": true,
+   "result": "fixed"
+  },
+  "stations": {
+   "text_fit": {
+    "result": "fixed",
+    "at": "2026-12-23T07:32:54Z",
+    "what": "lines 1-3: rewrapped"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "fixed",
+    "at": "2026-12-23T07:32:54Z",
+    "what": "lines 1-3: rewrapped",
+    "station": "text_fit"
+   }
+  ]
  }
 }
