@@ -10,14 +10,45 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-23T01:21:11Z",
+   "by": "ac99d118a67a5f55f",
+   "hash_read": "586301cc0fe978c5f19cf91f75b06996b4e79274a0b75333d43c0b07888e94a3",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "opener_hook",
+     "text": "موعد قصة\nMetro 2039",
+     "why": "The source dates the premiere of the story trailer, not the story. Without «عرض», the viewer may think the story itself (story content or the game) arrives on that date."
+    },
+    {
+     "kind": "meaning",
+     "field": "hook_short",
+     "text": "موعد قصة\nMetro 2039",
+     "why": "Same as opener_hook: the date belongs to the story trailer, not the story."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-23T01:21:45Z",
+   "by": "a14291b007ae0a748",
+   "hash_read": "c302ade7c7b67eb2186ae9034aa96fac0e508c66441a8664cc1ba40d6458a9b2",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
+ "event": "other",
  "approval": {
-  "id": "ce-7d57f7af037b",
-  "hash": "7d57f7af037b6a8db337f7d29183f8bfd8c6b44ab76f4336dfc4b74a30f659ce",
-  "at": "2026-12-23T01:12:06Z",
-  "by": "a7b207d4d0a0d660e",
-  "round": 1
- },
- "event": "other"
+  "id": "ce-c302ade7c7b6",
+  "hash": "c302ade7c7b67eb2186ae9034aa96fac0e508c66441a8664cc1ba40d6458a9b2",
+  "at": "2026-12-23T01:21:45Z",
+  "by": "a14291b007ae0a748",
+  "round": 3
+ }
 }
