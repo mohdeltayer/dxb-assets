@@ -66,14 +66,29 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-23T19:38:56Z",
+   "by": "a5488fe01e67e7cce",
+   "hash_read": "d18d952e546ed266b310f31e4560fdc1a5946068245214035631d181bc599c2f",
+   "claims": 6,
+   "mechanical_fixed": [
+    {
+     "field": "line1",
+     "from": "American Truck،\nولم تحدد SCS Software موعدًا بعد.",
+     "to": "American Truck."
+    }
+   ],
+   "faults": [],
+   "result": "approved"
   }
  ],
  "event": "other",
  "approval": {
-  "id": "ce-20b19f721ace",
-  "hash": "20b19f721aceb9354264356cbdf57a9d96366c3ba355859f56a3f3a008ffbb80",
-  "at": "2026-12-23T19:35:52Z",
-  "by": "afd8e7a9db0e19149",
-  "round": 5
+  "id": "ce-d18d952e546e",
+  "hash": "d18d952e546ed266b310f31e4560fdc1a5946068245214035631d181bc599c2f",
+  "at": "2026-12-23T19:38:56Z",
+  "by": "a5488fe01e67e7cce",
+  "round": 6
  }
 }
