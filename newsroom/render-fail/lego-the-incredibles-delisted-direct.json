@@ -1,22 +1,14 @@
 {
  "job": "lego-the-incredibles-delisted-direct",
- "at": "2026-12-23T23:23:23Z",
- "run": "51462470188",
+ "at": "2026-12-23T23:30:45Z",
+ "run": "51463090676",
  "verdict": "fail",
  "findings": [
   {
    "check": "render",
-   "detail": "text check: 1 problem"
-  },
-  {
-   "where": "cover hook",
-   "rule": "font_check",
-   "text": "",
-   "fix": "",
-   "detail": "cover hook: unreadable text, the hook does not fit two lines at 84 px and is never cut; write a shorter \"hook_short\" (opener_hook «حُذفت من المتاجر LEGO The Incredibles»: opener: the hook «حُذفت من المتاجر LEGO The Incredibles» does not fit 2 lines at 84 px | hook_short «حُذفت من المتاجر LEGO The Incredibles»: opener: the hook «حُذفت من المتاجر LEGO The Incredibles» does not fit 2 lines at 84 px)",
-   "check": "text"
+   "detail": "KeyError: 'warm'"
   }
  ],
  "quick_only": false,
- "reason": "text check: 1 problem; cover hook: unreadable text, the hook does not fit two lines at 84 px and is never cut; write a shorter \"hook_short\" (opener_hook «حُذفت من المتاجر LEGO The Incredibles»: opener: the hook «حُذفت من المتاجر LEGO The Incredibles» does not fit 2 lines at 84 px | hook_short «حُذفت من المتاجر LEGO The Incredibles»: opener: the hook «حُذفت من المتاجر LEGO The Incredibles» does not"
+ "reason": "KeyError: 'warm'"
 }
