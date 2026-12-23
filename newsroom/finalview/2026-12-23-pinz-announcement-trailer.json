@@ -1,0 +1,44 @@
+{
+ "story": "2026-12-23-pinz-announcement-trailer",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-23T00:48:48Z",
+   "by": "sonnet-fv-pz2",
+   "file": "cards/2026-12/pinz-announcement-trailer-reel-v2.mp4",
+   "sha": "5d9483b8d9f3894153a963cebbb87c631848f10cae7718f4942927b0fcf340ed",
+   "cap_hash": "5a5c886da55048050d8b26d294fb6291d897c1c999733ff3a4d2127646344db4",
+   "believes": [
+    "PINZ, a new co-op game, has been officially revealed by Black Boat Games.",
+    "It is a first-person shooter for one to four players in which you play penguins, explore dangerous planets, rescue eggs and fight large bosses (from the captions).",
+    "It comes to PC via Steam in Q2 2027 (from the captions)."
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "broken",
+     "severity": "minor",
+     "where": "frame 13.0s",
+     "text": "Footage window is fully black; chip, headline and source line remain on screen",
+     "why": "It falls between the snowy cinematic and the gameplay footage, so it reads as a trailer fade. Only one sampled frame shows it, and it does not change what a viewer believes."
+    },
+    {
+     "kind": "cover",
+     "severity": "minor",
+     "where": "cover",
+     "text": "The «رسمي» chip sits on top of the PINZ logo",
+     "why": "Cosmetic overlap only. The chip, the headline and the game name are all still readable."
+    }
+   ],
+   "result": "approved"
+  }
+ ],
+ "approval": {
+  "id": "fv-5d9483b8d9-5a5c88",
+  "sha": "5d9483b8d9f3894153a963cebbb87c631848f10cae7718f4942927b0fcf340ed",
+  "cap_hash": "5a5c886da55048050d8b26d294fb6291d897c1c999733ff3a4d2127646344db4",
+  "file": "cards/2026-12/pinz-announcement-trailer-reel-v2.mp4",
+  "at": "2026-12-23T00:48:48Z",
+  "by": "sonnet-fv-pz2"
+ }
+}
