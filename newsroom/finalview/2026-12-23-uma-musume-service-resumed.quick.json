@@ -33,6 +33,29 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-23T03:15:52Z",
+   "by": "viewer2-uma-musume-service-resumed",
+   "file": "cards/quick/2026-12/2026-12-23-uma-musume-service-resumed.jpg",
+   "sha": "41037f78bcc2a9508aa5692f8595dfdebe36017c5580febdded21e0734dddf1d",
+   "cap_hash": "e92f35625da253beb4e359b99998037bb9ed57bd385ae71cd9ac7879a6896a36",
+   "believes": [
+    "لعبة Umamusume: Pretty Derby عادت للعمل يوم 23 ديسمبر الساعة 6 صباحًا بتوقيت دبي بعد صيانة طارئة بدأت يوم 7 ديسمبر، مع تعويضات تصل إلى 7340 جوهرة (من الكابشن)",
+    "من الصورة وحدها، لمن يقرأ الإنجليزية: قد يكون هذا «نهاية المشوار» لشخصية Mejiro McQueen"
+   ],
+   "faults": [
+    {
+     "kind": "meaning",
+     "severity": "blocking",
+     "where": "cover",
+     "text": "Is this the end of the line for Mejiro McQueen?",
+     "why": "A burned-in English subtitle from the source footage is the only headline-like text on the still. It asks whether this is the end for a character, which neither source says, and it reads as an ending or removal story when the news is that the service has resumed. Use a frame without the subtitle.",
+     "owner": "copy_edit"
+    }
+   ],
+   "notes": [],
+   "result": "sent_back"
   }
  ]
 }
