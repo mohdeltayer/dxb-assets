@@ -1,0 +1,272 @@
+{
+ "name": "kamiyogatari-trailer-02",
+ "out": "cards/2026-12/kamiyogatari-trailer-02-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "no ledger search recorded: python3 newsroom/ledger.py find <words> --record 2026-12-23-kamiyogatari-trailer-02"
+  },
+  {
+   "stage": "build gate",
+   "detail": "story file: \"first_report\" missing"
+  },
+  {
+   "stage": "build gate",
+   "detail": "story file: \"footage\" missing"
+  },
+  {
+   "stage": "build gate",
+   "detail": "story file: \"subject_person\" missing: null, or {\"name\", \"role\", \"photo_source\"} when a person is the subject (adv-20261111-person-stories-gate)"
+  },
+  {
+   "stage": "build gate",
+   "detail": "spoken: write \"spoken\": the story as one paragraph of 2 to 3 Arabic sentences told to a friend, then cut the lines from it in order (Mohammad, 15 Nov 2026)"
+  },
+  {
+   "stage": "build gate",
+   "detail": "reel_check has 6 answers; at least 8 lines of reel-check.md"
+  },
+  {
+   "stage": "source smear",
+   "detail": "blocky smear in the source: kamiyogatari-trailer-02.mp4 40.62 to 40.98 s (peak 95.5)"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 0: kamiyogatari-trailer-02.mp4 at 0.0 s: source text: [text]; source text: [text] [text]; no clean moment among 0 candidates, kept"
+  },
+  {
+   "stage": "inside the file",
+   "detail": "shot 0: 0.0 -> 0.0 s (file 78.02 s)"
+  },
+  {
+   "stage": "pace",
+   "detail": "pace: nothing changes for 78.0 s at 0.0 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
+  },
+  {
+   "stage": "smear",
+   "detail": "ValueError: /home/runner/actions-runner/_work/dxb-assets/dxb-assets/cards/2026-12/kamiyogatari-trailer-02-reel-v1.mp4: blocky smear at 41.63 to 41.97 s (peak 66.9); look at the frames, then re-fetch the source or pass block_ok=[[t0, t1, reason]]"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 0,
+   "step": "frames",
+   "why": "kept: source text: [text]; source text: [text] [text]"
+  }
+ ],
+ "job_to_pass_min": 8.7,
+ "at": "2026-12-23T09:28:36Z",
+ "findings": [],
+ "notes": [
+  "length 78.0 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "pace: nothing changes for 78.0 s at 0.0 (change every 4 s)",
+  "render_job: audio split: not applied, audio as rendered; reason job sets audio_split false",
+  "render_job: lifeless: {\"score\": 10.7, \"still_share\": 0.062, \"longest_still\": 1.9, \"cuts_per_10s\": 6.08, \"held_under_text\": 0.0, \"secs\": 78.9, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+ ],
+ "autofixed": [
+  {
+   "where": "text fit",
+   "rule": "text_fit",
+   "what": "fallback: fallback: the fit left a line empty; the lines kept as written"
+  }
+ ],
+ "job_sha": "6b7a698dd76493ac148df6aae38f6c9f2a261338",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 0.56,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": 1.78,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/kamiyogatari-trailer-02-look-1.jpg",
+  "cards/2026-12/kamiyogatari-trailer-02-look-2.jpg",
+  "cards/2026-12/kamiyogatari-trailer-02-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "trailer",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "pass",
+   "what": ""
+  }
+ },
+ "job_path": "jobs/done/kamiyogatari-trailer-02.json",
+ "stage_minutes": {
+  "queue": 0.02,
+  "setup": 0.12,
+  "fetch": 0.16,
+  "shots": 0.12,
+  "checks": 0.52,
+  "render": 5.49,
+  "after": 0.73,
+  "job": 7.02
+ },
+ "job_after_autofix": {
+  "render_lane": "server",
+  "skin": "house",
+  "jingle": "launch",
+  "template": "trailer",
+  "theme": "spectacle",
+  "style": "lines",
+  "cut": false,
+  "audio_split": false,
+  "speech_keep": false,
+  "sfx_ok": "one uncut stretch, picture and sound from the same seconds",
+  "layout": "showcase",
+  "showcase_bg": "blur",
+  "showcase_fit": "full",
+  "showcase_rows": 3,
+  "head_size": 76,
+  "person_photo": "none",
+  "built_by": "production-2",
+  "track_from_first_shot": true,
+  "story_class": "trailer",
+  "name": "kamiyogatari-trailer-02",
+  "story": "2026-12-23-kamiyogatari-trailer-02",
+  "game": "KAMIYOGATARI",
+  "game_key": "kamiyogatari",
+  "game_short": "KAMIYOGATARI",
+  "genre": [
+   "rpg",
+   "anime"
+  ],
+  "label": "رسمي",
+  "chip": "رسمي",
+  "kind_news": "trailer",
+  "story_class_why": "trailer hand-over: the official trailer itself, one uncut stretch, its own sound",
+  "headline": "عرض ثانٍ للعبة KAMIYOGATARI",
+  "source": "المصدر: Atelier Melon-Kissa",
+  "date": "2026-12-23",
+  "texts": {
+   "instagram": "رسمي: عرض ثانٍ للعبة KAMIYOGATARI\n\nنشر استوديو Atelier Melon-Kissa العرض الثاني للعبته KAMIYOGATARI، وهي لعبة تقمّص أدوار وحركة سريعة تعتمد على استدعاء الأرواح، وتدور في عالم ياباني خيالي مستقبلي. ويشارك في تأليف موسيقاها موتوي ساكورابا (Motoi Sakuraba) وهيروكي كيكوتا (Hiroki Kikuta).\n\nيخطط الاستوديو لإصدارها على PC عبر Steam في 2028، ويخطط أيضًا لنسخ Switch 2 وPS5 وPS4.\n\nالمصدر: Atelier Melon-Kissa\n\n#ألعاب #أخبار_الألعاب #KAMIYOGATARI #Steam",
+   "x": "رسمي: عرض ثانٍ للعبة KAMIYOGATARI من Atelier Melon-Kissa، وهي لعبة تقمّص أدوار وحركة سريعة تعتمد على استدعاء الأرواح في عالم ياباني خيالي مستقبلي. يخطط الاستوديو لإصدارها على PC في 2028.",
+   "threads": "رسمي: عرض ثانٍ للعبة KAMIYOGATARI من Atelier Melon-Kissa، وهي لعبة تقمّص أدوار وحركة سريعة تعتمد على استدعاء الأرواح في عالم ياباني خيالي مستقبلي. يخطط الاستوديو لإصدارها على PC في 2028.\n\nالمصدر: Atelier Melon-Kissa\nhttps://www.gamespress.com/en-US/KAMIYOGATARI-official-Trailer-02-released",
+   "reel_x": "رسمي: عرض ثانٍ للعبة KAMIYOGATARI من Atelier Melon-Kissa، وهي لعبة تقمّص أدوار وحركة سريعة تعتمد على استدعاء الأرواح في عالم ياباني خيالي مستقبلي. يخطط الاستوديو لإصدارها على PC في 2028.",
+   "reel_threads": "رسمي: عرض ثانٍ للعبة KAMIYOGATARI من Atelier Melon-Kissa، وهي لعبة تقمّص أدوار وحركة سريعة تعتمد على استدعاء الأرواح في عالم ياباني خيالي مستقبلي. يخطط الاستوديو لإصدارها على PC في 2028.\n\nالمصدر: Atelier Melon-Kissa\nhttps://www.gamespress.com/en-US/KAMIYOGATARI-official-Trailer-02-released"
+  },
+  "footage": [
+   {
+    "file": "kamiyogatari-trailer-02.mp4",
+    "repo": "live/2026-12-23/kamiyogatari-trailer-02.mp4",
+    "own_trailer": true,
+    "published": "2026-12-23",
+    "stream": true
+   }
+  ],
+  "shots": [
+   [
+    "kamiyogatari-trailer-02.mp4",
+    0.0,
+    78.0,
+    [
+     [
+      0,
+      0.5
+     ]
+    ]
+   ]
+  ],
+  "lines": [
+   [
+    0,
+    0,
+    [
+     [
+      " ",
+      {}
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    0,
+    "المصدر: Atelier Melon-Kissa",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ],
+  "track": [
+   "kamiyogatari-trailer-02.mp4",
+   0.0
+  ],
+  "opener_hook": "عرض جديد للعبة\nKAMIYOGATARI",
+  "hook_short": "عرض جديد للعبة\nKAMIYOGATARI",
+  "showcase_reason": "the trailer itself at its own width, uncut (step 5B)",
+  "reel_check": {
+   "source read and first report noted": "yes: developer's Games Press release and Steam page",
+   "not already posted (ledger find)": "yes: trailer hand-over, nothing live",
+   "footage first, official": "yes: the game's Steam trailer",
+   "sound": "yes: the trailer's own sound",
+   "credit on every clip": "yes",
+   "picture matches the lines": "yes: no story lines"
+  },
+  "out": "cards/2026-12/kamiyogatari-trailer-02-reel-v1.mp4",
+  "footage_source": "Steam page trailer \"KAMIYOGATARI | Trailer 02 EN\" (app 3987370), whole",
+  "hook": "عرض جديد للعبة\nKAMIYOGATARI",
+  "game_aliases": [
+   "KAMIYOGATARI"
+  ],
+  "cut_ok": [
+   [
+    "kamiyogatari-trailer-02.mp4",
+    0.0,
+    "one uncut stretch of the trailer, its own scene cuts are part of it"
+   ]
+  ],
+  "drift_ok": [
+   [
+    "kamiyogatari-trailer-02.mp4",
+    0.0,
+    "one uncut stretch of the trailer, its own scene cuts are part of it"
+   ]
+  ],
+  "letterbox_ok": [
+   [
+    "kamiyogatari-trailer-02.mp4",
+    0.0,
+    "one uncut stretch of the trailer, its own scene cuts are part of it"
+   ]
+  ],
+  "frame_ok": [
+   [
+    "kamiyogatari-trailer-02.mp4",
+    0.0,
+    "one uncut stretch of the trailer, its own scene cuts are part of it"
+   ]
+  ],
+  "decision_log": {
+   "shots": "the whole Steam trailer 0 to 78 s, uncut; a frame every 2 s looked at, no gore",
+   "music": "the trailer's own sound"
+  },
+  "text_fit": {
+   "fitted": true,
+   "result": "fallback"
+  },
+  "stations": {
+   "text_fit": {
+    "result": "fallback",
+    "at": "2026-12-23T09:21:18Z",
+    "what": "fallback: the fit left a line empty; the lines kept as written"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "fallback",
+    "at": "2026-12-23T09:21:18Z",
+    "what": "fallback: the fit left a line empty; the lines kept as written",
+    "station": "text_fit"
+   }
+  ]
+ }
+}
