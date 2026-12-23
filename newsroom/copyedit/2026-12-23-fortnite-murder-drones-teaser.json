@@ -1,6 +1,6 @@
 {
  "story": "2026-12-23-fortnite-murder-drones-teaser",
- "state": "sent_back",
+ "state": "approved",
  "rounds": [
   {
    "at": "2026-12-23T16:14:37Z",
@@ -35,7 +35,23 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-23T16:15:05Z",
+   "by": "helper-md-2",
+   "hash_read": "43db5bc3e75e0e206417c9aafd48d5ed789170c5590ca7b72ac10dea7ed9fbb9",
+   "claims": 5,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
- "event": "other"
+ "event": "other",
+ "approval": {
+  "id": "ce-43db5bc3e75e",
+  "hash": "43db5bc3e75e0e206417c9aafd48d5ed789170c5590ca7b72ac10dea7ed9fbb9",
+  "at": "2026-12-23T16:15:05Z",
+  "by": "helper-md-2",
+  "round": 2
+ }
 }
