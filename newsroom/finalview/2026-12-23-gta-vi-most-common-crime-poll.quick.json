@@ -1,0 +1,37 @@
+{
+ "story": "2026-12-23-gta-vi-most-common-crime-poll.quick",
+ "state": "sent_back",
+ "rounds": [
+  {
+   "at": "2026-12-23T07:16:42Z",
+   "by": "sonnet-view-0720z",
+   "file": "cards/quick/2026-12/2026-12-23-gta-vi-most-common-crime-poll.jpg",
+   "sha": "e8011d903a85094d51030958af089ee72b802d8b4bc8630bf5ba1fae0fddfba0",
+   "cap_hash": "cbdc5a75f5ed61a577bf78acb655a013ba2ee9b7ef9462878d61ac1968ff0c90",
+   "believes": [
+    "An Inside Games poll found that raiding gang hideouts and robbing stores and banks tied for the most common crime GTA VI players commit, at 33.8% each.",
+    "The picture is GTA VI cover art (Ultimate Edition)."
+   ],
+   "faults": [
+    {
+     "kind": "graphic",
+     "severity": "blocking",
+     "where": "cover",
+     "text": "Left-middle panel of the cover art: a woman in a cropped top and string bikini bottom, bare midriff and hips, posing with an arm raised to her hair.",
+     "why": "Under the strict standard of nothing sexually suggestive, this is suggestive for an Arabic news audience, even though it is official box art. A different official GTA VI image would avoid it.",
+     "owner": "assets"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "cover",
+     "severity": "minor",
+     "where": "cover",
+     "text": "ULTIMATE EDITION banner",
+     "why": "The story is a player poll and has nothing to do with the Ultimate Edition; a viewer might briefly think it is edition news."
+    }
+   ],
+   "result": "sent_back"
+  }
+ ]
+}
