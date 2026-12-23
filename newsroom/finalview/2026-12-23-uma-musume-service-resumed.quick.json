@@ -1,6 +1,6 @@
 {
  "story": "2026-12-23-uma-musume-service-resumed.quick",
- "state": "sent_back",
+ "state": "approved",
  "rounds": [
   {
    "at": "2026-12-23T03:14:19Z",
@@ -56,6 +56,44 @@
    ],
    "notes": [],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-23T03:17:48Z",
+   "by": "viewer3-uma",
+   "file": "cards/quick/2026-12/2026-12-23-uma-musume-service-resumed.jpg",
+   "sha": "2b5f9de76aa73d773bece251c6c889c8b444d036a4bcc33de5a17006c2deb3df",
+   "cap_hash": "e92f35625da253beb4e359b99998037bb9ed57bd385ae71cd9ac7879a6896a36",
+   "believes": [
+    "Umamusume: Pretty Derby came back on 23 December at 6 a.m. Dubai time, after emergency maintenance that began on 7 December because of unauthorized server access",
+    "Cygames is giving compensation of up to 7340 gems",
+    "The picture is an ordinary in-game screen used as illustration"
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "frame 0s",
+     "text": "English-language in-game UI beside news from Japanese outlets; captions name no version",
+     "why": "An Arabic viewer who plays the English release could assume that version was the one suspended and compensated. The source texts are Japanese and do not mention an English or global version, nor do they say the outage was Japan-only."
+    },
+    {
+     "kind": "attribution",
+     "severity": "minor",
+     "where": "threads",
+     "text": "بحسب ASCII وInside Games، with only the ASCII link; the image credits ASCII only",
+     "why": "The second outlet is named but not linked. The claims are still supported."
+    }
+   ],
+   "result": "approved"
   }
- ]
+ ],
+ "approval": {
+  "id": "fv-2b5f9de76a-e92f35",
+  "sha": "2b5f9de76aa73d773bece251c6c889c8b444d036a4bcc33de5a17006c2deb3df",
+  "cap_hash": "e92f35625da253beb4e359b99998037bb9ed57bd385ae71cd9ac7879a6896a36",
+  "file": "cards/quick/2026-12/2026-12-23-uma-musume-service-resumed.jpg",
+  "at": "2026-12-23T03:17:48Z",
+  "by": "viewer3-uma"
+ }
 }
