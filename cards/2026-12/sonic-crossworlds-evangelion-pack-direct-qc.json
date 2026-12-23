@@ -1,6 +1,6 @@
 {
  "name": "sonic-crossworlds-evangelion-pack-direct",
- "out": "cards/2026-12/sonic-crossworlds-evangelion-pack-direct-reel-v1.mp4",
+ "out": "cards/2026-12/sonic-crossworlds-evangelion-pack-direct-reel-v2.mp4",
  "verdict": "pass",
  "warnings": [
   {
@@ -32,8 +32,16 @@
    "detail": "story file: \"subject_person\" missing: null, or {\"name\", \"role\", \"photo_source\"} when a person is the subject (adv-20261111-person-stories-gate)"
   },
   {
+   "stage": "game footage",
+   "detail": "no official footage found for Season Pass Two, Asuka Shikinami Langley, Tokyo-III: those blocks keep the story's footage"
+  },
+  {
+   "stage": "reading",
+   "detail": "lines too fast to read; add related footage or move the line:\n  \"تصدر الحزمة يوم 13 يناير 2027.…\" 4.1s of 5.0s"
+  },
+  {
    "stage": "pace",
-   "detail": "pace: nothing changes for 5.4 s at 0.0 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
+   "detail": "pace: nothing changes for 8.9 s at 7.2 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
   }
  ],
  "ladder": [
@@ -41,19 +49,25 @@
    "kind": "picture",
    "slot": 3,
    "step": "a",
-   "why": "2026-12-23-sonic-racing-crossworlds-evangelion-pack-jan-13-launch.mp4 at 28.97 s for 3.0 s: no clean stretch read, evenly spaced crop"
+   "why": "2026-12-23-sonic-racing-crossworlds-evangelion-pack-jan-13-launch.mp4 at 20.1 s for 3.2 s: no clean stretch read, evenly spaced crop"
   },
   {
    "kind": "picture",
    "slot": 4,
    "step": "a",
-   "why": "2026-12-23-sonic-racing-crossworlds-evangelion-pack-jan-13-launch.mp4 at 82.01 s for 3.0 s: no clean stretch read, evenly spaced crop"
+   "why": "2026-12-23-sonic-racing-crossworlds-evangelion-pack-jan-13-launch.mp4 at 53.39 s for 3.2 s: no clean stretch read, evenly spaced crop"
+  },
+  {
+   "kind": "picture",
+   "slot": 5,
+   "step": "a",
+   "why": "2026-12-23-sonic-racing-crossworlds-evangelion-pack-jan-13-launch.mp4 at 90.68 s for 3.2 s: no clean stretch read, evenly spaced crop"
   },
   {
    "kind": "picture",
    "slot": "reel",
    "step": "a",
-   "why": "fill, not band: the shot scan found no clean stretch for 2 slot(s), but the source fills 9:16 at up to 2x; crop kept"
+   "why": "fill, not band: the shot scan found no clean stretch for 3 slot(s), but the source fills 9:16 at up to 2x; crop kept"
   },
   {
    "kind": "picture",
@@ -71,13 +85,19 @@
    "kind": "picture",
    "slot": 3,
    "step": "frames",
-   "why": "moved to 2026-12-23-sonic-racing-crossworlds-evangelion-pack-jan-13-launch.mp4 at 21.94 s (source text: [text] [text])"
+   "why": "moved to 2026-12-23-sonic-racing-crossworlds-evangelion-pack-jan-13-launch.mp4 at 13.26 s (soft or blurred (3.9))"
   },
   {
    "kind": "picture",
    "slot": 4,
    "step": "frames",
-   "why": "moved to 2026-12-23-sonic-racing-crossworlds-evangelion-pack-jan-13-launch.mp4 at 73.86 s (soft or blurred (3.7))"
+   "why": "moved to 2026-12-23-sonic-racing-crossworlds-evangelion-pack-jan-13-launch.mp4 at 43.48 s (soft or blurred (3.7))"
+  },
+  {
+   "kind": "picture",
+   "slot": 5,
+   "step": "frames",
+   "why": "moved to 2026-12-23-sonic-racing-crossworlds-evangelion-pack-jan-13-launch.mp4 at 86.67 s (face cut by the edge)"
   },
   {
    "kind": "text",
@@ -89,17 +109,41 @@
    "kind": "text",
    "slot": "line 1",
    "step": "a",
-   "why": "3.8 s of 4.6 s: shot 2 lengthened by 0.83 s"
+   "why": "4.1 s of 5.0 s: shot 3 lengthened by 1.01 s"
   },
   {
    "kind": "text",
-   "slot": "line 2",
+   "slot": "line 1",
    "step": "a",
-   "why": "5.3 s of 6.1 s: shot 4 lengthened by 0.82 s"
+   "why": "4.1 s of 5.0 s: shot 3 lengthened by 1.01 s"
+  },
+  {
+   "kind": "text",
+   "slot": "line 1",
+   "step": "a",
+   "why": "4.1 s of 5.0 s: shot 3 lengthened by 1.01 s"
+  },
+  {
+   "kind": "text",
+   "slot": "line 1",
+   "step": "a",
+   "why": "4.1 s of 5.0 s: shot 3 lengthened by 1.01 s"
+  },
+  {
+   "kind": "text",
+   "slot": "line 1",
+   "step": "a",
+   "why": "4.1 s of 5.0 s: shot 3 lengthened by 1.01 s"
+  },
+  {
+   "kind": "text",
+   "slot": "line 1",
+   "step": "a",
+   "why": "4.1 s of 5.0 s: shot 3 lengthened by 1.01 s"
   }
  ],
- "job_to_pass_min": 7.8,
- "at": "2026-12-23T06:28:52Z",
+ "job_to_pass_min": 7.5,
+ "at": "2026-12-23T06:41:50Z",
  "findings": [],
  "notes": [
   "first frame: shot 0 2026-12-23-sonic-racing-crossworlds-evangelion-pack-jan-13-launch.mp4 starts at 0.0 s, the video at 2.49 s; its first 2.49 s are lost",
@@ -107,10 +151,11 @@
   "first frame: shot 2 2026-12-23-sonic-racing-crossworlds-evangelion-pack-jan-13-launch.mp4 starts at 0.0 s, the video at 2.49 s; its first 2.49 s are lost",
   "first frame: shot 3 2026-12-23-sonic-racing-crossworlds-evangelion-pack-jan-13-launch.mp4 starts at 0.0 s, the video at 2.49 s; its first 2.49 s are lost",
   "first frame: shot 4 2026-12-23-sonic-racing-crossworlds-evangelion-pack-jan-13-launch.mp4 starts at 0.0 s, the video at 2.49 s; its first 2.49 s are lost",
-  "length 16.7 s before the end card (target 12 to 20 s)",
-  "pace: nothing changes for 5.4 s at 0.0 (change every 4 s)",
-  "render_job: audio split: applied; music_pct 89.9; leak_pct 0.2; cache {'hit': 0, 'miss': 5}; separate_secs 7.0; secs 10.8",
-  "render_job: lifeless: {\"score\": 6.0, \"still_share\": 0.051, \"longest_still\": 0.9, \"cuts_per_10s\": 10.73, \"held_under_text\": 0.0, \"secs\": 17.7, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+  "first frame: shot 5 2026-12-23-sonic-racing-crossworlds-evangelion-pack-jan-13-launch.mp4 starts at 0.0 s, the video at 2.49 s; its first 2.49 s are lost",
+  "length 22.1 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "pace: nothing changes for 8.9 s at 7.2 (change every 4 s)",
+  "render_job: audio split: applied; music_pct 90.5; leak_pct 0.3; cache {'hit': 1, 'miss': 4}; separate_secs 7.8; secs 12.2",
+  "render_job: lifeless: {\"score\": 14.4, \"still_share\": 0.098, \"longest_still\": 2.4, \"cuts_per_10s\": 11.43, \"held_under_text\": 0.0, \"secs\": 24.5, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
  ],
  "autofixed": [
   {
@@ -121,16 +166,16 @@
   {
    "where": "shot 1",
    "rule": "auto_shots",
-   "what": "2026-12-23-sonic-racing-crossworlds-evangelion-pack-jan-13-launch.mp4 at 34.06 s for 2.6 s, focus 0.127 (shortened from 3.0 s: no free clean stretch that long)"
+   "what": "2026-12-23-sonic-racing-crossworlds-evangelion-pack-jan-13-launch.mp4 at 34.06 s for 2.6 s, focus 0.127 (shortened from 3.2 s: no free clean stretch that long)"
   },
   {
    "where": "shot 2",
    "rule": "auto_shots",
-   "what": "2026-12-23-sonic-racing-crossworlds-evangelion-pack-jan-13-launch.mp4 at 56.85 s for 2.3 s, focus 0.5 (shortened from 3.0 s: no free clean stretch that long)"
+   "what": "2026-12-23-sonic-racing-crossworlds-evangelion-pack-jan-13-launch.mp4 at 56.85 s for 2.3 s, focus 0.5 (shortened from 3.2 s: no free clean stretch that long)"
   }
  ],
- "job_sha": "547d448fd9953363ee03eb6f759a77657e92e61d",
- "dispatches": 2,
+ "job_sha": "24c22ce58b92e6b5aaad674e01128b303ae7d085",
+ "dispatches": 3,
  "source_summary": {
   "min_height": 1080,
   "max_zoom": 0.56,
@@ -148,11 +193,11 @@
  "person_shown": "n/a",
  "sound": "trailer",
  "shot_read": {
-  "secs": 40.3,
+  "secs": 0.3,
   "files": {
    "2026-12-23-sonic-racing-crossworlds-evangelion-pack-jan-13-launch.mp4": {
-    "secs": 40.0,
-    "cached": false,
+    "secs": 0.0,
+    "cached": true,
     "stages": {
      "decode": 22.6,
      "autofocus": 32.9,
@@ -174,13 +219,12 @@
  "stage_minutes": {
   "queue": 0.03,
   "setup": 0.17,
-  "fetch": 0.27,
-  "shots": 0.67,
-  "checks": 1.89,
-  "render": 3.08,
-  "after": 0.56,
-  "upload": 0.07,
-  "job": 6.48
+  "fetch": 0.22,
+  "shots": 0.42,
+  "checks": 1.82,
+  "render": 3.1,
+  "after": 0.63,
+  "job": 6.18
  },
  "job_after_autofix": {
   "name": "sonic-crossworlds-evangelion-pack-direct",
@@ -212,7 +256,7 @@
   "opener_hook": "حزمة EVANGELION\nفي Sonic Racing",
   "source": "المصدر: Gematsu",
   "date": "2026-12-23",
-  "out": "cards/2026-12/sonic-crossworlds-evangelion-pack-direct-reel-v1.mp4",
+  "out": "cards/2026-12/sonic-crossworlds-evangelion-pack-direct-reel-v2.mp4",
   "texts": {
    "x": "تقرير: تصدر حزمة EVANGELION للعبة Sonic Racing: CrossWorlds يوم 13 يناير 2027، وتضيف Rei Ayanami وAsuka Shikinami Langley ومضمار Tokyo-III، وتدخل أيضًا ضمن Season Pass Two، بحسب Gematsu.",
    "threads": "تقرير: تصدر حزمة EVANGELION للعبة Sonic Racing: CrossWorlds يوم 13 يناير 2027، وتضيف Rei Ayanami وAsuka Shikinami Langley ومضمار Tokyo-III، وتدخل أيضًا ضمن Season Pass Two، بحسب Gematsu.\n\nالمصدر: Gematsu\nhttps://www.gematsu.com/2026/12/sonic-racing-crossworlds-dlc-evangelion-pack-launches-january-13-2027",
@@ -222,7 +266,7 @@
    "reel_x": "في الفيديو: مشاهد من Sonic Racing: CrossWorlds، التي تحصل على حزمة EVANGELION يوم 13 يناير 2027، بحسب Gematsu.",
    "reel_threads": "في الفيديو: مشاهد من Sonic Racing: CrossWorlds، التي تحصل على حزمة EVANGELION يوم 13 يناير 2027، بحسب Gematsu.\n\nالمصدر: Gematsu\nhttps://www.gematsu.com/2026/12/sonic-racing-crossworlds-dlc-evangelion-pack-launches-january-13-2027"
   },
-  "spoken": "تصدر الحزمة يوم 13 يناير 2027. وتدخل أيضًا ضمن Season Pass Two. وتضيف الحزمة الشخصيتين Rei Ayanami و Asuka Shikinami Langley ومضمار Tokyo-III.",
+  "spoken": "تصدر الحزمة يوم 13 يناير 2027، وتدخل أيضًا ضمن Season Pass Two. وتضيف الحزمة Rei Ayanami و Asuka Shikinami Langley. ويأتي معها أيضًا مضمار Tokyo-III.",
   "footage": [
    {
     "file": "2026-12-23-sonic-racing-crossworlds-evangelion-pack-jan-13-launch.mp4",
@@ -270,27 +314,33 @@
    [
     "2026-12-23-sonic-racing-crossworlds-evangelion-pack-jan-13-launch.mp4",
     0.0,
-    3.0,
+    3.2,
     null
    ],
    [
     "2026-12-23-sonic-racing-crossworlds-evangelion-pack-jan-13-launch.mp4",
     0.0,
-    3.0,
+    3.2,
+    null
+   ],
+   [
+    "2026-12-23-sonic-racing-crossworlds-evangelion-pack-jan-13-launch.mp4",
+    0.0,
+    3.2,
     null
    ]
   ],
   "auto_shots": {
-   "count": 5,
-   "secs": 3.0
+   "count": 6,
+   "secs": 3.2
   },
   "lines": [
    [
     1,
-    2,
+    3,
     [
      [
-      "تصدر الحزمة يوم 13 يناير 2027.\nوتدخل ضمن Season Pass Two.",
+      "تصدر الحزمة يوم 13 يناير 2027.\nوتدخل أيضًا\nضمن Season Pass Two.",
       {
        "size": 54
       }
@@ -302,9 +352,21 @@
     5,
     [
      [
-      "وتضيف الحزمة الشخصيتين Rei Ayanami\nو Asuka Shikinami Langley\nومضمار Tokyo-III.",
+      "وتضيف الحزمة Rei Ayanami\nو Asuka Shikinami Langley.",
       {
-       "size": 44
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    5,
+    6,
+    [
+     [
+      "ويأتي معها أيضًا\nمضمار Tokyo-III.",
+      {
+       "size": 54
       }
      ]
     ]
@@ -313,7 +375,7 @@
   "credits": [
    [
     0,
-    5,
+    6,
     "المصدر: Gematsu",
     {
      "size": 40,
@@ -328,8 +390,20 @@
   ],
   "track_from_first_shot": true,
   "opener": {
-   "auto": true
+   "cover_footage": true,
+   "cover_at": [
+    [
+     "2026-12-23-sonic-racing-crossworlds-evangelion-pack-jan-13-launch.mp4",
+     36.0
+    ]
+   ]
   },
+  "cover_at": [
+   [
+    "2026-12-23-sonic-racing-crossworlds-evangelion-pack-jan-13-launch.mp4",
+    36.0
+   ]
+  ],
   "layout": "showcase",
   "showcase_reason": "default layout: opening card, then the trailer at 16:9 with the text in the bands",
   "showcase_bg": "blur",
@@ -359,44 +433,8 @@
   },
   "shots_auto": [
    3,
-   4
-  ],
-  "text_fit": {
-   "fitted": true,
-   "result": "fallback"
-  },
-  "stations": {
-   "text_fit": {
-    "result": "fallback",
-    "at": "2026-12-23T06:22:10Z",
-    "what": "lines 1-2: re-broken at whole clauses; lines 1-2: fallback: the clause whole on 3 rows at 44 px; lines 1-2: reading time: filler word dropped; lines 1-2: reading time: a line is still short of its shots; the render lengthens the shot under "
-   },
-   "sound": {
-    "result": "pass",
-    "at": "2026-12-23T06:22:16Z"
-   },
-   "assets": {
-    "result": "pass",
-    "at": "2026-12-23T06:22:16Z"
-   }
-  },
-  "stations_log": [
-   {
-    "result": "fallback",
-    "at": "2026-12-23T06:22:10Z",
-    "what": "lines 1-2: re-broken at whole clauses; lines 1-2: fallback: the clause whole on 3 rows at 44 px; lines 1-2: reading time: filler word dropped; lines 1-2: reading time: a line is still short of its shots; the render lengthens the shot under ",
-    "station": "text_fit"
-   },
-   {
-    "result": "pass",
-    "at": "2026-12-23T06:22:16Z",
-    "station": "sound"
-   },
-   {
-    "result": "pass",
-    "at": "2026-12-23T06:22:16Z",
-    "station": "assets"
-   }
+   4,
+   5
   ],
   "jingle": "neon_c",
   "sound": "neon_c",
@@ -404,6 +442,28 @@
    {
     "result": "pass",
     "what": ""
+   }
+  ],
+  "stations": {
+   "sound": {
+    "result": "pass",
+    "at": "2026-12-23T06:35:30Z"
+   },
+   "assets": {
+    "result": "pass",
+    "at": "2026-12-23T06:35:31Z"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "pass",
+    "at": "2026-12-23T06:35:30Z",
+    "station": "sound"
+   },
+   {
+    "result": "pass",
+    "at": "2026-12-23T06:35:31Z",
+    "station": "assets"
    }
   ],
   "freshness": {
