@@ -1,0 +1,22 @@
+{
+ "job": "spider-man-miles-morales-18-million-direct",
+ "at": "2026-12-23T12:29:20Z",
+ "run": "51331937567",
+ "verdict": "fail",
+ "findings": [
+  {
+   "check": "render",
+   "detail": "text check: 1 problem"
+  },
+  {
+   "where": "cover hook",
+   "rule": "hook_complete",
+   "text": "",
+   "fix": "",
+   "detail": "cover hook: incomplete; a hook keeps its subject, number and unit: hook_short «مبيعات Miles Morales\nتقدر بـ18 مليونًا» drops the number 18 of the full hook; rewrite it",
+   "check": "text"
+  }
+ ],
+ "quick_only": false,
+ "reason": "text check: 1 problem; cover hook: incomplete; a hook keeps its subject, number and unit: hook_short «مبيعات Miles Morales\nتقدر بـ18 مليونًا» drops the number 18 of the full hook; rewrite it"
+}
