@@ -1,6 +1,6 @@
 {
  "story": "2026-12-23-brotato-workshop-suspended-malicious-mods",
- "state": "sent_back",
+ "state": "approved",
  "rounds": [
   {
    "at": "2026-12-23T18:10:42Z",
@@ -26,7 +26,45 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-23T22:21:14Z",
+   "by": "a5cbc7140432bbb66",
+   "hash_read": "234436c7b553f0a02212752483c0327d4efb5ee594f8c1a80a9a16b95a0c4f5b",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "line1",
+     "text": "إلى ورشة Steam",
+     "why": "The source suspends new additions to the Brotato Workshop on Steam only. The line names no game, so a viewer would take it that Valve suspended additions to the whole Steam Workshop."
+    },
+    {
+     "kind": "meaning",
+     "field": "spoken",
+     "text": "أوقفت Valve إضافة الجديد إلى ورشة Steam مؤقتًا.",
+     "why": "Same fault as line1: the spoken text says the Steam Workshop as a whole, not Brotato's workshop."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-23T22:21:33Z",
+   "by": "a7666e6180609c2d8",
+   "hash_read": "fbd1cfca706b0f806b3dfde2113b769748393754188cb4b5872abeea317a6708",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
- "event": "other"
+ "event": "other",
+ "approval": {
+  "id": "ce-fbd1cfca706b",
+  "hash": "fbd1cfca706b0f806b3dfde2113b769748393754188cb4b5872abeea317a6708",
+  "at": "2026-12-23T22:21:33Z",
+  "by": "a7666e6180609c2d8",
+  "round": 4
+ }
 }
