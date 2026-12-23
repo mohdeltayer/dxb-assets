@@ -1,6 +1,6 @@
 {
  "name": "ikki-tousen-rival-rumble-first-pv",
- "out": "cards/2026-12/ikki-tousen-rival-rumble-first-pv-reel-v1.mp4",
+ "out": "cards/2026-12/ikki-tousen-rival-rumble-first-pv-reel-v2.mp4",
  "verdict": "pass",
  "warnings": [
   {
@@ -18,10 +18,6 @@
   {
    "stage": "frames",
    "detail": "shot 0: ikki-tousen-rival-rumble-pv.mp4 at 0.0 s: black; no clear subject (100% empty); no clear subject (69% empty); no clear subject (88% empty); soft or blurred (0.0); soft or blurred (0.9); soft or blurred (3.0); too dark; no clean moment among 0 candidates, kept"
-  },
-  {
-   "stage": "inside the file",
-   "detail": "shot 0: 0.0 -> 0.0 s (file 17.13 s)"
   },
   {
    "stage": "headline",
@@ -42,6 +38,10 @@
   {
    "stage": "headline",
    "detail": "headline too long for 2 lines at 72 px; set at 60 px on 2 lines (cut it to a few words next time): أول عرض للعبة Ikki Tousen: Rival Rumble"
+  },
+  {
+   "stage": "lifeless",
+   "detail": "lifeless score 75.5 (still_share 0.857, longest still 16.8 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
   }
  ],
  "ladder": [
@@ -54,19 +54,18 @@
   {
    "kind": "picture",
    "slot": 0,
-   "step": "d",
-   "why": "blocked (end slate): moved to ikki-tousen-rival-rumble-pv.mp4 at 0.0 s (past the blocked range)"
+   "step": "c",
+   "why": "blocked (end slate): the official still ikki-tousen-rival-rumble-logo.png with slow motion"
   }
  ],
  "job_to_pass_min": 5.2,
- "at": "2026-12-23T05:28:22Z",
+ "at": "2026-12-23T05:48:34Z",
  "findings": [],
  "notes": [
   "length 17.1 s before the end card (target 12 to 20 s)",
   "pace: nothing changes for 17.1 s at 0.0 (change every 4 s)",
-  "source quality: ikki-tousen-rival-rumble-pv.mp4: low bitrate 0.7 Mbps (floor 3.0 Mbps for 1280x720 at 30 fps) (lowbit)",
   "render_job: audio split: not applied, audio as rendered; reason job sets audio_split false",
-  "render_job: lifeless: {\"score\": 30.1, \"still_share\": 0.393, \"longest_still\": 2.9, \"cuts_per_10s\": 3.57, \"held_under_text\": 0.026, \"secs\": 19.6, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+  "render_job: lifeless: {\"score\": 75.5, \"still_share\": 0.857, \"longest_still\": 16.8, \"cuts_per_10s\": 0.51, \"held_under_text\": 0.0, \"secs\": 19.6, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}"
  ],
  "autofixed": [
   {
@@ -75,14 +74,14 @@
    "what": "fallback: fallback: the fit left a line empty; the lines kept as written"
   }
  ],
- "job_sha": "d3a3a702e50b48da5ce519eb69bd9a3fcdd1066c",
- "dispatches": 2,
+ "job_sha": "b867af39a36fb22b721e0e34273e413dcf141503",
+ "dispatches": 3,
  "source_summary": {
-  "min_height": 720,
-  "max_zoom": 0.84,
+  "min_height": null,
+  "max_zoom": 4.8,
   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
-  "max_fill_zoom": 3.34,
-  "lowbit_shots": 1
+  "max_fill_zoom": null,
+  "lowbit_shots": 0
  },
  "quality": "base",
  "final_enc": "-preset medium -crf 18",
@@ -103,14 +102,13 @@
  "job_path": "jobs/done/ikki-tousen-rival-rumble-first-pv.json",
  "stage_minutes": {
   "queue": 0.03,
-  "setup": 0.12,
+  "setup": 0.1,
   "fetch": 0.04,
-  "shots": 0.04,
-  "checks": 0.23,
-  "render": 3.34,
-  "after": 0.18,
-  "upload": 0.05,
-  "job": 3.83
+  "shots": 0.05,
+  "checks": 0.14,
+  "render": 2.74,
+  "after": 0.12,
+  "job": 3.1
  },
  "job_after_autofix": {
   "render_lane": "server",
@@ -161,6 +159,12 @@
     "repo": "live/2026-12-23/ikki-tousen-rival-rumble-pv.mp4",
     "own_trailer": true,
     "published": "2026-12-23"
+   },
+   {
+    "file": "ikki-tousen-rival-rumble-logo.png",
+    "repo": "live/2026-12-23/ikki-tousen-rival-rumble-logo.png",
+    "kind": "logo",
+    "note": "the official logo cut from the official PV at 7.6 s"
    }
   ],
   "shots": [
@@ -204,20 +208,8 @@
    0.0
   ],
   "opener": {
-   "cover_footage": true,
-   "cover_at": [
-    [
-     "ikki-tousen-rival-rumble-pv.mp4",
-     13.6
-    ]
-   ]
+   "cover_footage": true
   },
-  "cover_at": [
-   [
-    "ikki-tousen-rival-rumble-pv.mp4",
-    13.6
-   ]
-  ],
   "opener_hook": "لعبة جديدة\nمن Ikki Tousen",
   "hook_short": "لعبة جديدة\nمن Ikki Tousen",
   "showcase_reason": "the trailer itself at its own width, uncut (step 5B)",
@@ -229,7 +221,7 @@
    "credit on every clip": "yes",
    "picture matches the lines": "yes: no story lines"
   },
-  "out": "cards/2026-12/ikki-tousen-rival-rumble-first-pv-reel-v1.mp4",
+  "out": "cards/2026-12/ikki-tousen-rival-rumble-first-pv-reel-v2.mp4",
   "footage_source": "the first PV in G123's official X post of 23 Dec (1280x720, 17 s)",
   "hook": "لعبة جديدة\nمن Ikki Tousen",
   "game_aliases": [
@@ -265,6 +257,10 @@
    ]
   ],
   "lowres_ok": "the official 1280x720 PV, looked at",
+  "rerender": {
+   "reason": "graphic",
+   "note": "v1 cover was a suggestive close crop of a character the source describes as a high-school student; v2 takes the official logo cover"
+  },
   "text_fit": {
    "fitted": true,
    "result": "fallback"
@@ -272,14 +268,14 @@
   "stations": {
    "text_fit": {
     "result": "fallback",
-    "at": "2026-12-23T05:24:23Z",
+    "at": "2026-12-23T05:45:22Z",
     "what": "fallback: the fit left a line empty; the lines kept as written"
    }
   },
   "stations_log": [
    {
     "result": "fallback",
-    "at": "2026-12-23T05:24:23Z",
+    "at": "2026-12-23T05:45:22Z",
     "what": "fallback: the fit left a line empty; the lines kept as written",
     "station": "text_fit"
    }

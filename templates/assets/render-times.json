@@ -383505,5 +383505,110 @@
   "sound": "bed-auto:neon_c (station F2: music 39.2% of the track (< 40%) under 5 shot(s) from other moments; the stretch at 34.0 s refused (music stem not clean (leftover 11.5% > 5.0%)); our bed)",
   "footage": true,
   "upload_secs": 4.0
+ },
+ {
+  "name": "ikki-tousen-rival-rumble-first-pv-reel-v2.mp4",
+  "profile": "standard",
+  "at": "2026-12-23T05:46Z",
+  "stages": {
+   "checks": 0.4,
+   "montage": 5.4,
+   "text": 13.1,
+   "audio": 0.2,
+   "outro": 12.1
+  },
+  "total": 31.3,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-23T05:45Z",
+  "finished_at": "2026-12-23T05:46Z",
+  "render_min": 0.52,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "ikki-tousen-rival-rumble-logo.png",
+    "still": true,
+    "zoom": 4.8
+   }
+  ],
+  "source_summary": {
+   "min_height": null,
+   "max_zoom": 4.8,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": null,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "job sets audio_split false"
+  },
+  "cover_source": "key art",
+  "cover_rung": "today's cover (fallback)",
+  "cover_rule4": "not met: art: none passed | frames: face cut by the edge; face under our text; figure cut by the edge; needs 3.38x to fill (over 2.15x)",
+  "cover_fallback": "today",
+  "cover_reason": "frames: face cut by the edge; face under our text; figure cut by the edge; no character (an object, a hand or scenery)",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -12.19,
+   "input_tp": 0.24,
+   "gain_db": -1.81,
+   "target": -14.0,
+   "card_untouched_from": 19.667,
+   "result": "fixed",
+   "what": "body -12.2 LUFS, 0.2 dBTP: one gain of -1.81 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 75.5,
+   "still_share": 0.857,
+   "longest_still": 16.8,
+   "cuts_per_10s": 0.51,
+   "held_under_text": 0.0,
+   "secs": 19.6,
+   "storybook": false,
+   "mode": "report-only",
+   "over": true
+  },
+  "pipeline": {
+   "fetch": 2.1,
+   "shots": 2.7,
+   "checks": 8.2,
+   "render": 165.1,
+   "after": 7.4
+  },
+  "softgate": {
+   "warnings": 9,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 0,
+     "step": "frames",
+     "why": "kept: black; no clear subject (100% empty); no clear subject (69% empty); no clear subject (88% empty); soft or blurred (0.0); soft or blurred (0.9); soft or blurred (3.0); too dark"
+    },
+    {
+     "kind": "picture",
+     "slot": 0,
+     "step": "c",
+     "why": "blocked (end slate): the official still ikki-tousen-rival-rumble-logo.png with slow motion"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 186,
+  "queue_wait_secs": 2,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1300,
+  "peak_mem_mb": 2340,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 108333,
+  "peak_disk_mb": 108561,
+  "min_disk_free_mb": 137545,
+  "setup_min": 0.1,
+  "story": "ikki-tousen-rival-rumble-first-pv",
+  "job_sha": "b867af39a36fb22b721e0e34273e413dcf141503",
+  "dispatches": 2,
+  "sound": "trailer",
+  "footage": true
  }
 ]
