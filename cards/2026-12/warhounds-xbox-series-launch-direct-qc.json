@@ -1,6 +1,6 @@
 {
  "name": "warhounds-xbox-series-launch-direct",
- "out": "cards/2026-12/warhounds-xbox-series-launch-direct-reel-v1.mp4",
+ "out": "cards/2026-12/warhounds-xbox-series-launch-direct-reel-v2.mp4",
  "verdict": "pass",
  "warnings": [
   {
@@ -37,7 +37,7 @@
   },
   {
    "stage": "frames",
-   "detail": "shot 0: warhounds-release-gameplay.mp4 at 3.0 s: source text: EVENTS Mine the objecth; source text: [text]; source text: all enemies the engine; no clean moment among 4 candidates, kept"
+   "detail": "shot 0: warhounds-release-gameplay.mp4 at 27.0 s: source text: DRAGON Kasper Danielsen BARRACKS; source text: EAST Manuel Alvarez LOCKER; source text: XRAY LiJunho LOCKER ROOM; no clean moment among 4 candidates, kept"
   },
   {
    "stage": "frames",
@@ -73,7 +73,7 @@
    "kind": "picture",
    "slot": 0,
    "step": "frames",
-   "why": "kept: source text: EVENTS Mine the objecth; source text: [text]; source text: all enemies the engine"
+   "why": "kept: source text: DRAGON Kasper Danielsen BARRACKS; source text: EAST Manuel Alvarez LOCKER; source text: XRAY LiJunho LOCKER ROOM"
   },
   {
    "kind": "picture",
@@ -148,17 +148,17 @@
    "why": "5.2 s of 5.3 s: shot 3 lengthened by 0.19 s"
   }
  ],
- "job_to_pass_min": 11.0,
- "at": "2026-12-23T14:05:16Z",
+ "job_to_pass_min": 10.4,
+ "at": "2026-12-23T14:18:23Z",
  "findings": [],
  "notes": [
   "length 19.8 s before the end card (target 12 to 20 s)",
   "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
-  "render_job: lifeless: {\"score\": 17.4, \"still_share\": 0.303, \"longest_still\": 0.9, \"cuts_per_10s\": 5.77, \"held_under_text\": 0.0, \"secs\": 20.8, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+  "render_job: lifeless: {\"score\": 15.5, \"still_share\": 0.251, \"longest_still\": 1.0, \"cuts_per_10s\": 3.59, \"held_under_text\": 0.0, \"secs\": 22.3, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
  ],
  "autofixed": [],
- "job_sha": "da89a56bc0ffc5631219cdf2d5f98a992b4064a8",
- "dispatches": 2,
+ "job_sha": "4b2bd49772a9fad05874a64ba545679e772a4717",
+ "dispatches": 3,
  "source_summary": {
   "min_height": 1080,
   "max_zoom": 0.56,
@@ -185,13 +185,12 @@
  "job_path": "jobs/done/warhounds-xbox-series-launch-direct.json",
  "stage_minutes": {
   "queue": 0.03,
-  "setup": 0.12,
-  "fetch": 0.54,
-  "shots": 3.12,
-  "checks": 1.78,
-  "render": 3.15,
-  "after": 0.82,
-  "upload": 0.07,
-  "job": 9.43
+  "setup": 0.13,
+  "fetch": 0.16,
+  "shots": 3.05,
+  "checks": 1.7,
+  "render": 3.03,
+  "after": 1.04,
+  "job": 8.98
  }
 }
