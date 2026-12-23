@@ -9714,20 +9714,31 @@
   "forms": {
    "quick": {
     "slot": "2026-12-23T17:50:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-23T17:50:00+04:00 (was: building)",
-  "since": "2026-12-23T12:19:44Z",
+  "note": "quick live 2026-12-23T17:50:00+04:00 (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T17:50:00+04:00",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T17:50:00+04:00",
+  "quick_at": "2026-12-23T17:50:00+04:00",
+  "since": "2026-12-23T17:50:00+04:00",
   "slot": "2026-12-23T17:50:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-23-cinder-city-global-beta-march-2027": {
   "commission": "reel",
   "forms": {
    "quick": {
     "slot": "2026-12-23T18:40:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "reel": {
     "slot": "2026-12-23T10:00:00Z",
@@ -9740,9 +9751,15 @@
    {
     "kind": "reel",
     "published_at": "2026-12-23T10:35:55Z"
+   },
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T18:40:00+04:00",
+    "via": "buffer"
    }
   ],
   "published_at": "2026-12-23T10:35:55Z",
+  "quick_at": "2026-12-23T18:40:00+04:00",
   "reel_at": "2026-12-23T10:35:55Z",
   "since": "2026-12-23T10:00:00Z",
   "slot": "2026-12-23T10:00:00Z",
@@ -9862,13 +9879,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-23T19:00:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-23T19:00:00+04:00 (was: building)",
-  "since": "2026-12-23T04:17:33Z",
+  "note": "quick live 2026-12-23T19:00:00+04:00 (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T19:00:00+04:00",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T19:00:00+04:00",
+  "quick_at": "2026-12-23T19:00:00+04:00",
+  "since": "2026-12-23T19:00:00+04:00",
   "slot": "2026-12-23T19:00:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-23-eiketsu-taisen-nige-jouzu-collab-2": {
   "commission": "quick",
@@ -9892,6 +9919,11 @@
   "since": "2026-12-23T10:32:14.011Z",
   "slot": "2026-12-23T13:37:00+04:00",
   "state": "published"
+ },
+ "2026-12-23-epic-fortune-seller-free": {
+  "commission": "quick",
+  "since": "2026-12-23T15:11:23Z",
+  "state": "building"
  },
  "2026-12-23-eternal-return-djmax-collab": {
   "commission": "quick",
@@ -9960,13 +9992,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-23T18:20:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-23T18:20:00+04:00 (was: building)",
-  "since": "2026-12-23T12:19:45Z",
+  "note": "quick live 2026-12-23T18:20:00+04:00 (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T18:20:00+04:00",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T18:20:00+04:00",
+  "quick_at": "2026-12-23T18:20:00+04:00",
+  "since": "2026-12-23T18:20:00+04:00",
   "slot": "2026-12-23T18:20:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-23-ff14-recommended-pc-chocobo-plush": {
   "commission": "quick",
@@ -10086,6 +10128,11 @@
   "since": "2026-12-23T11:30:58Z",
   "slot": "2026-12-23T11:30:00Z",
   "state": "published"
+ },
+ "2026-12-23-fortnite-murder-drones-teaser": {
+  "commission": "reel",
+  "since": "2026-12-23T15:11:23Z",
+  "state": "building"
  },
  "2026-12-23-friendly-stunstick-steam-jan-4": {
   "commission": "quick",
@@ -10448,8 +10495,10 @@
  },
  "2026-12-23-japan-2026-physical-sales-tomodachi-gta6": {
   "commission": "quick",
-  "since": "2026-12-23T14:13:33Z",
-  "state": "building"
+  "note": "dropped: not posted: budget (X 98 in 24 h); carried once already (was: building)",
+  "reason": "not posted: budget (X 98 in 24 h); carried once already",
+  "since": "2026-12-23T15:11:41Z",
+  "state": "dropped"
  },
  "2026-12-23-jinmenken-steam-page": {
   "commission": "quick",
@@ -10965,6 +11014,11 @@
   "slot": "2026-12-23T15:22:00+04:00",
   "state": "held"
  },
+ "2026-12-23-pearl-abyss-new-mmo": {
+  "commission": "quick",
+  "since": "2026-12-23T15:11:42Z",
+  "state": "building"
+ },
  "2026-12-23-persona-30th-felissimo-cat-mascots": {
   "commission": "quick",
   "forms": {
@@ -11073,13 +11127,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-23T18:30:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-23T18:30:00+04:00 (was: building)",
-  "since": "2026-12-23T12:19:45Z",
+  "note": "quick live 2026-12-23T18:30:00+04:00 (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T18:30:00+04:00",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T18:30:00+04:00",
+  "quick_at": "2026-12-23T18:30:00+04:00",
+  "since": "2026-12-23T18:30:00+04:00",
   "slot": "2026-12-23T18:30:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-23-portopia-phone-numbers-kojima": {
   "commission": "quick",
@@ -11109,13 +11173,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-23T18:50:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-23T18:50:00+04:00 (was: building)",
-  "since": "2026-12-23T04:17:33Z",
+  "note": "quick live 2026-12-23T18:50:00+04:00 (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T18:50:00+04:00",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T18:50:00+04:00",
+  "quick_at": "2026-12-23T18:50:00+04:00",
+  "since": "2026-12-23T18:50:00+04:00",
   "slot": "2026-12-23T18:50:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-23-poyapoya-release-window": {
   "commission": "quick",
@@ -11171,13 +11245,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-23T17:05:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-23T17:05:00+04:00 (was: building)",
-  "since": "2026-12-23T11:20:03Z",
+  "note": "quick live 2026-12-23T17:05:00+04:00 (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T17:05:00+04:00",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T17:05:00+04:00",
+  "quick_at": "2026-12-23T17:05:00+04:00",
+  "since": "2026-12-23T17:05:00+04:00",
   "slot": "2026-12-23T17:05:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-23-re-requiem-babymetal-grace-costume": {
   "commission": "quick",
@@ -11207,13 +11291,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-23T18:45:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-23T18:45:00+04:00 (was: building)",
-  "since": "2026-12-23T14:17:41Z",
+  "note": "quick live 2026-12-23T18:45:00+04:00 (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T18:45:00+04:00",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T18:45:00+04:00",
+  "quick_at": "2026-12-23T18:45:00+04:00",
+  "since": "2026-12-23T18:45:00+04:00",
   "slot": "2026-12-23T18:45:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-23-re-requiem-echoes-of-spencer-preorders": {
   "commission": "reel",
@@ -11254,13 +11348,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-23T18:25:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-23T18:25:00+04:00 (was: building)",
-  "since": "2026-12-23T14:10:27Z",
+  "note": "quick live 2026-12-23T18:25:00+04:00 (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T18:25:00+04:00",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T18:25:00+04:00",
+  "quick_at": "2026-12-23T18:25:00+04:00",
+  "since": "2026-12-23T18:25:00+04:00",
   "slot": "2026-12-23T18:25:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-23-re-requiem-echoes-of-spencer-story-timing": {
   "commission": "quick",
@@ -11288,26 +11392,46 @@
   "forms": {
    "quick": {
     "slot": "2026-12-23T18:20:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-23T18:20:00+04:00 (was: building)",
-  "since": "2026-12-23T04:17:33Z",
+  "note": "quick live 2026-12-23T18:20:00+04:00 (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T18:20:00+04:00",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T18:20:00+04:00",
+  "quick_at": "2026-12-23T18:20:00+04:00",
+  "since": "2026-12-23T18:20:00+04:00",
   "slot": "2026-12-23T18:20:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-23-realpolitiks-4-public-playtest": {
   "commission": "quick",
   "forms": {
    "quick": {
     "slot": "2026-12-23T18:00:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-23T18:00:00+04:00 (was: building)",
-  "since": "2026-12-23T12:19:44Z",
+  "note": "quick live 2026-12-23T18:00:00+04:00 (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T18:00:00+04:00",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T18:00:00+04:00",
+  "quick_at": "2026-12-23T18:00:00+04:00",
+  "since": "2026-12-23T18:00:00+04:00",
   "slot": "2026-12-23T18:00:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-23-root-letter-vivion-games": {
   "commission": "quick",
@@ -11775,13 +11899,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-23T18:55:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-23T18:55:00+04:00 (was: building)",
-  "since": "2026-12-23T14:17:41Z",
+  "note": "quick live 2026-12-23T18:55:00+04:00 (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T18:55:00+04:00",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T18:55:00+04:00",
+  "quick_at": "2026-12-23T18:55:00+04:00",
+  "since": "2026-12-23T18:55:00+04:00",
   "slot": "2026-12-23T18:55:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-23-story-of-seasons-grand-bazaar-one-million": {
   "commission": "reel",
@@ -11818,26 +11952,46 @@
   "forms": {
    "quick": {
     "slot": "2026-12-23T18:30:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-23T18:30:00+04:00 (was: building)",
-  "since": "2026-12-23T04:17:33Z",
+  "note": "quick live 2026-12-23T18:30:00+04:00 (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T18:30:00+04:00",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T18:30:00+04:00",
+  "quick_at": "2026-12-23T18:30:00+04:00",
+  "since": "2026-12-23T18:30:00+04:00",
   "slot": "2026-12-23T18:30:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-23-sunny-grove-delayed-june-2027": {
   "commission": "quick",
   "forms": {
    "quick": {
     "slot": "2026-12-23T18:35:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-23T18:35:00+04:00 (was: building)",
-  "since": "2026-12-23T14:17:41Z",
+  "note": "quick live 2026-12-23T18:35:00+04:00 (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T18:35:00+04:00",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T18:35:00+04:00",
+  "quick_at": "2026-12-23T18:35:00+04:00",
+  "since": "2026-12-23T18:35:00+04:00",
   "slot": "2026-12-23T18:35:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-23-sushisnk-steam-release": {
   "commission": "quick",
@@ -11881,13 +12035,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-23T18:00:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-23T18:00:00+04:00 (was: building)",
-  "since": "2026-12-23T04:17:32Z",
+  "note": "quick live 2026-12-23T18:00:00+04:00 (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T18:00:00+04:00",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T18:00:00+04:00",
+  "quick_at": "2026-12-23T18:00:00+04:00",
+  "since": "2026-12-23T18:00:00+04:00",
   "slot": "2026-12-23T18:00:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-23-tales-of-the-trade-steam-demo": {
   "commission": "quick",
@@ -11907,14 +12071,24 @@
   "forms": {
    "quick": {
     "slot": "2026-12-23T18:10:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "held: Reel held by p2-reel 23 Dec: cover headline must carry the full name TASK BAR & DRAGONS and it does not fit beside an Arabic word at the minimum size; copy editor refused the short form TASK BAR (was: scheduled)",
+  "note": "quick live 2026-12-23T18:10:00+04:00 (was: held)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T18:10:00+04:00",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T18:10:00+04:00",
+  "quick_at": "2026-12-23T18:10:00+04:00",
   "reason": "Reel held by p2-reel 23 Dec: cover headline must carry the full name TASK BAR & DRAGONS and it does not fit beside an Arabic word at the minimum size; copy editor refused the short form TASK BAR",
-  "since": "2026-12-23T06:36:45Z",
+  "since": "2026-12-23T18:10:00+04:00",
   "slot": "2026-12-23T18:10:00+04:00",
-  "state": "held"
+  "state": "published"
  },
  "2026-12-23-the-forest-watches-free-steam": {
   "commission": "quick",
@@ -12020,13 +12194,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-23T18:40:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-23T18:40:00+04:00 (was: building)",
-  "since": "2026-12-23T12:19:45Z",
+  "note": "quick live 2026-12-23T18:40:00+04:00 (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T18:40:00+04:00",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T18:40:00+04:00",
+  "quick_at": "2026-12-23T18:40:00+04:00",
+  "since": "2026-12-23T18:40:00+04:00",
   "slot": "2026-12-23T18:40:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-23-turok-origins-karch-expectations": {
   "commission": "reel",
@@ -12246,17 +12430,27 @@
   "forms": {
    "quick": {
     "slot": "2026-12-23T17:30:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "reel": {
     "slot": "2026-12-23T16:30:00Z",
     "state": "scheduled"
    }
   },
-  "note": "reel scheduled for 2026-12-23T16:30:00Z",
-  "since": "2026-12-23T14:22:02Z",
+  "note": "quick live 2026-12-23T17:30:00+04:00; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T17:30:00+04:00",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T17:30:00+04:00",
+  "quick_at": "2026-12-23T17:30:00+04:00",
+  "since": "2026-12-23T17:30:00+04:00",
   "slot": "2026-12-23T16:30:00Z",
-  "state": "scheduled"
+  "state": "quick_out"
  },
  "2026-12-23-warship-arsenal-early-access-dec-28": {
   "commission": "quick",
