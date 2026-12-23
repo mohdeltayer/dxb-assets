@@ -2649,12 +2649,12 @@
   "published": [
    {
     "kind": "quick",
-    "published_at": "2026-12-22T14:30:42Z",
+    "published_at": "2026-12-23T10:05:09Z",
     "via": "buffer"
    }
   ],
-  "published_at": "2026-12-22T14:30:42Z",
-  "quick_at": "2026-12-22T14:30:42Z",
+  "published_at": "2026-12-23T10:05:09Z",
+  "quick_at": "2026-12-23T10:05:09Z",
   "since": "2026-12-22T14:30:42Z",
   "slot": "2026-12-22T18:30:00+04:00",
   "state": "published"
@@ -4102,12 +4102,12 @@
   "published": [
    {
     "kind": "quick",
-    "published_at": "2026-12-22T13:50:00Z",
+    "published_at": "2026-12-23T09:25:05Z",
     "via": "buffer"
    }
   ],
-  "published_at": "2026-12-22T13:50:00Z",
-  "quick_at": "2026-12-22T13:50:00Z",
+  "published_at": "2026-12-23T09:25:05Z",
+  "quick_at": "2026-12-23T09:25:05Z",
   "since": "2026-12-22T13:50:00Z",
   "slot": "2026-12-22T17:50:00+04:00",
   "state": "published"
@@ -5344,12 +5344,12 @@
   "published": [
    {
     "kind": "quick",
-    "published_at": "2026-12-22T14:00:00Z",
+    "published_at": "2026-12-23T09:35:02Z",
     "via": "buffer"
    }
   ],
-  "published_at": "2026-12-22T14:00:00Z",
-  "quick_at": "2026-12-22T14:00:00Z",
+  "published_at": "2026-12-23T09:35:02Z",
+  "quick_at": "2026-12-23T09:35:02Z",
   "since": "2026-12-22T14:00:00Z",
   "slot": "2026-12-22T18:00:00+04:00",
   "state": "published"
@@ -5838,12 +5838,12 @@
   "published": [
    {
     "kind": "quick",
-    "published_at": "2026-12-22T14:20:12Z",
+    "published_at": "2026-12-23T09:55:03Z",
     "via": "buffer"
    }
   ],
-  "published_at": "2026-12-22T14:20:12Z",
-  "quick_at": "2026-12-22T14:20:12Z",
+  "published_at": "2026-12-23T09:55:03Z",
+  "quick_at": "2026-12-23T09:55:03Z",
   "since": "2026-12-22T14:20:12Z",
   "slot": "2026-12-22T18:20:00+04:00",
   "state": "published"
@@ -6628,12 +6628,12 @@
   "published": [
    {
     "kind": "quick",
-    "published_at": "2026-12-22T14:10:00Z",
+    "published_at": "2026-12-23T09:45:11Z",
     "via": "buffer"
    }
   ],
-  "published_at": "2026-12-22T14:10:00Z",
-  "quick_at": "2026-12-22T14:10:00Z",
+  "published_at": "2026-12-23T09:45:11Z",
+  "quick_at": "2026-12-23T09:45:11Z",
   "reason": "risky (spending figure); card p2quick-20261222-falcom-risk open, send after 11:46Z if no answer",
   "since": "2026-12-22T14:10:00Z",
   "slot": "2026-12-22T18:10:00+04:00",
@@ -7112,12 +7112,12 @@
   "published": [
    {
     "kind": "quick",
-    "published_at": "2026-12-22T13:40:00Z",
+    "published_at": "2026-12-23T09:15:18Z",
     "via": "buffer"
    }
   ],
-  "published_at": "2026-12-22T13:40:00Z",
-  "quick_at": "2026-12-22T13:40:00Z",
+  "published_at": "2026-12-23T09:15:18Z",
+  "quick_at": "2026-12-23T09:15:18Z",
   "since": "2026-12-22T13:40:00Z",
   "slot": "2026-12-22T17:40:00+04:00",
   "state": "published"
@@ -8219,13 +8219,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-23T13:55:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-23T13:55:00+04:00 (was: building)",
-  "since": "2026-12-22T19:18:32Z",
+  "note": "quick live 2026-12-23T09:55:11Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T09:55:11Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T09:55:11Z",
+  "quick_at": "2026-12-23T09:55:11Z",
+  "since": "2026-12-23T09:55:11Z",
   "slot": "2026-12-23T13:55:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-22-suikoden-star-leap-chapter-4-update": {
   "commission": "quick",
@@ -9384,8 +9394,16 @@
  },
  "2026-12-23-aonuma-majoras-mask-constraints-interview": {
   "commission": "quick",
-  "since": "2026-12-23T10:11:52Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T16:12:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-23T16:12:00+04:00 (was: building)",
+  "since": "2026-12-23T10:17:40Z",
+  "slot": "2026-12-23T16:12:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-23-apex-legends-end-of-year-sale": {
   "commission": "quick",
@@ -9513,13 +9531,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-23T13:51:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-23T13:51:00+04:00 (was: building)",
-  "since": "2026-12-23T09:17:55Z",
+  "note": "quick live 2026-12-23T09:51:10Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T09:51:10Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T09:51:10Z",
+  "quick_at": "2026-12-23T09:51:10Z",
+  "since": "2026-12-23T09:51:10Z",
   "slot": "2026-12-23T13:51:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-23-cinder-city-global-beta-march-2027": {
   "commission": "reel",
@@ -9545,8 +9573,16 @@
  },
  "2026-12-23-console-archives-raiden-dx-dec-24": {
   "commission": "quick",
-  "since": "2026-12-23T10:11:49Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T16:32:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-23T16:32:00+04:00 (was: building)",
+  "since": "2026-12-23T10:17:40Z",
+  "slot": "2026-12-23T16:32:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-23-danganronpa-2x2-character-trailer": {
   "commission": "quick",
@@ -9628,13 +9664,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-23T14:17:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-23T14:17:00+04:00 (was: building)",
-  "since": "2026-12-23T10:09:44Z",
+  "note": "quick live 2026-12-23T10:17:12Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T10:17:12Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T10:17:12Z",
+  "quick_at": "2026-12-23T10:17:12Z",
+  "since": "2026-12-23T10:17:12Z",
   "slot": "2026-12-23T14:17:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-23-evercade-magazine-4evercade": {
   "commission": "quick",
@@ -9717,8 +9763,16 @@
  },
  "2026-12-23-fight-for-beardlandia-early-access": {
   "commission": "quick",
-  "since": "2026-12-23T10:11:46Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T15:32:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-23T15:32:00+04:00 (was: building)",
+  "since": "2026-12-23T10:17:39Z",
+  "slot": "2026-12-23T15:32:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-23-firestone-world-domination-event": {
   "commission": "quick",
@@ -9752,8 +9806,16 @@
  },
  "2026-12-23-friendly-stunstick-steam-jan-4": {
   "commission": "quick",
-  "since": "2026-12-23T10:11:53Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T16:22:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-23T16:22:00+04:00 (was: building)",
+  "since": "2026-12-23T10:17:40Z",
+  "slot": "2026-12-23T16:22:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-23-gamediscoverco-top-new-games-2026": {
   "commission": "quick",
@@ -10026,8 +10088,16 @@
  },
  "2026-12-23-kenkaku-dochu-in-development": {
   "commission": "quick",
-  "since": "2026-12-23T10:11:47Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T15:52:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-23T15:52:00+04:00 (was: building)",
+  "since": "2026-12-23T10:17:39Z",
+  "slot": "2026-12-23T15:52:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-23-kotor-aspyr-romance-leak": {
   "note": "held: leaker claim on romance and sexuality in a cancelled version; sensitive for the outlet's Gulf audience; held by p2-quick, Mohammad may release it",
@@ -10073,8 +10143,16 @@
  },
  "2026-12-23-kuuki-yomi-world-korea-jan-28": {
   "commission": "quick",
-  "since": "2026-12-23T10:11:50Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T16:42:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-23T16:42:00+04:00 (was: building)",
+  "since": "2026-12-23T10:17:40Z",
+  "slot": "2026-12-23T16:42:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-23-melty-blood-twi-lumina-animate-art": {
   "commission": "quick",
@@ -10183,8 +10261,16 @@
  },
  "2026-12-23-nhk-kouhaku-mario-pokemon-stage": {
   "commission": "quick",
-  "since": "2026-12-23T10:11:47Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T15:12:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-23T15:12:00+04:00 (was: building)",
+  "since": "2026-12-23T10:17:39Z",
+  "slot": "2026-12-23T15:12:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-23-nintendo-playstation-source-files-found": {
   "commission": "quick",
@@ -10315,13 +10401,30 @@
  },
  "2026-12-23-paranormasight-alt-file25-walking-event": {
   "commission": "quick",
-  "since": "2026-12-23T10:11:45Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T15:22:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "held: copy edit sent it back twice; posts moved to Buffer draft, not sent (was: scheduled)",
+  "reason": "copy edit sent it back twice; posts moved to Buffer draft, not sent",
+  "since": "2026-12-23T10:18:40Z",
+  "slot": "2026-12-23T15:22:00+04:00",
+  "state": "held"
  },
  "2026-12-23-persona-30th-felissimo-cat-mascots": {
   "commission": "quick",
-  "since": "2026-12-23T10:11:53Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T16:52:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-23T16:52:00+04:00 (was: building)",
+  "since": "2026-12-23T10:17:40Z",
+  "slot": "2026-12-23T16:52:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-23-pigeon-agents-free-steam": {
   "commission": "quick",
@@ -10385,13 +10488,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-23T14:11:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-23T14:11:00+04:00 (was: building)",
-  "since": "2026-12-23T09:17:55Z",
+  "note": "quick live 2026-12-23T10:11:12Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T10:11:12Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T10:11:12Z",
+  "quick_at": "2026-12-23T10:11:12Z",
+  "since": "2026-12-23T10:11:12Z",
   "slot": "2026-12-23T14:11:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-23-power-pros-2026-player-data-update": {
   "commission": "quick",
@@ -10411,18 +10524,36 @@
   "forms": {
    "quick": {
     "slot": "2026-12-23T13:41:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-23T13:41:00+04:00 (was: building)",
-  "since": "2026-12-23T09:17:54Z",
+  "note": "quick live 2026-12-23T09:41:10Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T09:41:10Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T09:41:10Z",
+  "quick_at": "2026-12-23T09:41:10Z",
+  "since": "2026-12-23T09:41:10Z",
   "slot": "2026-12-23T13:41:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-23-princess-connect-resume-dec-24": {
   "commission": "quick",
-  "since": "2026-12-23T10:11:48Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T16:02:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-23T16:02:00+04:00 (was: building)",
+  "since": "2026-12-23T10:17:40Z",
+  "slot": "2026-12-23T16:02:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-23-re-requiem-babymetal-grace-costume": {
   "commission": "quick",
@@ -10510,13 +10641,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-23T14:01:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-23T14:01:00+04:00 (was: building)",
-  "since": "2026-12-23T09:17:55Z",
+  "note": "quick live 2026-12-23T10:04:15Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T10:04:15Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T10:04:15Z",
+  "quick_at": "2026-12-23T10:04:15Z",
+  "since": "2026-12-23T10:04:15Z",
   "slot": "2026-12-23T14:01:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-23-rotten-roll-sushi-demo-2027": {
   "commission": "quick",
@@ -10612,8 +10753,16 @@
  },
  "2026-12-23-sf6-zangief-actor-olivier-richters": {
   "commission": "quick",
-  "since": "2026-12-23T10:11:46Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T15:42:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-23T15:42:00+04:00 (was: building)",
+  "since": "2026-12-23T10:17:39Z",
+  "slot": "2026-12-23T15:42:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-23-shadowverse-online-championship-ends-ai": {
   "commission": "quick",
