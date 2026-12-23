@@ -1,6 +1,6 @@
 {
  "name": "silksong-steelslayer-expansion-direct",
- "out": "cards/2026-12/silksong-steelslayer-expansion-direct-reel-v1.mp4",
+ "out": "cards/2026-12/silksong-steelslayer-expansion-direct-reel-v2.mp4",
  "verdict": "pass",
  "warnings": [
   {
@@ -37,7 +37,7 @@
   },
   {
    "stage": "frames",
-   "detail": "shot 4: silksong-steelslayer-expansion-release-trailer.mp4 at 76.04 s: source text: [text]; no clean moment among 4 candidates, kept"
+   "detail": "shot 4: silksong-steelslayer-expansion-release-trailer.mp4 at 20.0 s: source text: [text]; no clean moment among 4 candidates, kept"
   },
   {
    "stage": "frames",
@@ -53,7 +53,7 @@
   },
   {
    "stage": "headline",
-   "detail": "headline cut to two lines at the fixed 76 px: «توسعة Steelslayer المجانية\nستصدر Silksong في 2027» -> «توسعة Steelslayer المجانية ستصدر Silksong»"
+   "detail": "headline cut to two lines at the fixed 76 px: «لعبة Silksong\nتوسعة Steelslayer\nمجانية في 2027» -> «لعبة Silksong توسعة Steelslayer مجانية»"
   },
   {
    "stage": "pace",
@@ -61,16 +61,10 @@
   },
   {
    "stage": "headline",
-   "detail": "headline cut to two lines at the fixed 76 px: «توسعة Steelslayer المجانية\nستصدر Silksong في 2027» -> «توسعة Steelslayer المجانية ستصدر Silksong»"
+   "detail": "headline cut to two lines at the fixed 76 px: «لعبة Silksong\nتوسعة Steelslayer\nمجانية في 2027» -> «لعبة Silksong توسعة Steelslayer مجانية»"
   }
  ],
  "ladder": [
-  {
-   "kind": "picture",
-   "slot": 4,
-   "step": "a",
-   "why": "silksong-steelslayer-expansion-release-trailer.mp4 at 76.04 s: moved off a repeated moment (respread)"
-  },
   {
    "kind": "picture",
    "slot": 0,
@@ -150,15 +144,15 @@
    "why": "3.6 s of 3.8 s: shot 3 lengthened by 0.29 s"
   }
  ],
- "job_to_pass_min": 8.1,
- "at": "2026-12-23T08:36:23Z",
+ "job_to_pass_min": 7.1,
+ "at": "2026-12-23T08:46:35Z",
  "findings": [],
  "notes": [
   "length 20.3 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
   "pace: nothing changes for 5.9 s at 6.2 (change every 4 s)",
-  "render_job: audio split: applied; music_pct 47.8; leak_pct 1.5; cache {'hit': 0, 'miss': 5}; separate_secs 6.9; secs 10.9",
-  "render_job: lifeless: {\"score\": 5.7, \"still_share\": 0.042, \"longest_still\": 0.9, \"cuts_per_10s\": 3.76, \"held_under_text\": 0.0, \"secs\": 21.3, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}",
-  "estimate: headline: 26 characters on one line with a Latin name: about 22 fit; cut or rebreak (estimate; the server font check is final)"
+  "render_job: audio split: applied; music_pct 47.8; leak_pct 1.5; cache {'hit': 4, 'miss': 0}; separate_secs 2.9; secs 4.7",
+  "render_job: lifeless: {\"score\": 5.7, \"still_share\": 0.042, \"longest_still\": 0.9, \"cuts_per_10s\": 3.29, \"held_under_text\": 0.0, \"secs\": 21.3, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}",
+  "estimate: headline: 3 lines: the live path sets three lines at 60 px (estimate)"
  ],
  "autofixed": [
   {
@@ -223,8 +217,8 @@
    "after": 4.6
   }
  ],
- "job_sha": "274a3802fab7a05b36d37a4c04bd0b2c39950a3f",
- "dispatches": 2,
+ "job_sha": "cb3e9f01dac8d694f26159b37b502d7d461847fe",
+ "dispatches": 3,
  "source_summary": {
   "min_height": 1080,
   "max_zoom": 0.56,
@@ -252,13 +246,12 @@
  "stage_minutes": {
   "queue": 0.03,
   "setup": 0.17,
-  "fetch": 0.23,
+  "fetch": 0.21,
   "shots": 0.69,
-  "checks": 2.18,
-  "render": 2.13,
-  "after": 0.66,
-  "upload": 0.08,
-  "job": 5.9
+  "checks": 2.22,
+  "render": 1.87,
+  "after": 0.71,
+  "job": 5.7
  },
  "job_after_autofix": {
   "name": "silksong-steelslayer-expansion-direct",
@@ -268,7 +261,7 @@
   "story_class": "news",
   "built_by": "production-2",
   "render_lane": "server",
-  "out": "cards/2026-12/silksong-steelslayer-expansion-direct-reel-v1.mp4",
+  "out": "cards/2026-12/silksong-steelslayer-expansion-direct-reel-v2.mp4",
   "footage": [
    {
     "file": "silksong-steelslayer-expansion-direct-ownart.jpg",
@@ -334,7 +327,7 @@
    ],
    [
     "silksong-steelslayer-expansion-release-trailer.mp4",
-    38.0,
+    20.0,
     3.0,
     [
      [
@@ -416,7 +409,7 @@
    ]
   ],
   "spoken": "تضم التوسعة مواجهات زعماء جديدة وأدوات إضافية. ويؤلف كريستوفر لاركن موسيقاها الجديدة. وهي مجانية لجميع لاعبي اللعبة.",
-  "headline": "توسعة Steelslayer المجانية\nستصدر Silksong في 2027",
+  "headline": "لعبة Silksong\nتوسعة Steelslayer\nمجانية في 2027",
   "label": "رسمي",
   "chip": "رسمي",
   "game": "Hollow Knight: Silksong",
@@ -489,7 +482,7 @@
    ],
    [
     "silksong-steelslayer-expansion-release-trailer.mp4",
-    38.0,
+    20.0,
     "one stretch of the official trailer; its own cuts are part of it"
    ],
    [
@@ -526,7 +519,7 @@
    ],
    [
     "silksong-steelslayer-expansion-release-trailer.mp4",
-    38.0,
+    20.0,
     "showcase layout shows the whole frame"
    ],
    [
@@ -541,43 +534,6 @@
    ]
   ],
   "subject_person": false,
-  "text_fit": {
-   "fitted": true,
-   "result": "fixed"
-  },
-  "stations": {
-   "text_fit": {
-    "result": "fixed",
-    "at": "2026-12-23T08:30:18Z",
-    "what": "«تصل» -> «ستصدر» (glossary: Release verbs); «وتصل» -> «وستصدر» (glossary: Release verbs)"
-   },
-   "sound": {
-    "result": "pass",
-    "at": "2026-12-23T08:30:23Z"
-   },
-   "assets": {
-    "result": "pass",
-    "at": "2026-12-23T08:30:23Z"
-   }
-  },
-  "stations_log": [
-   {
-    "result": "fixed",
-    "at": "2026-12-23T08:30:18Z",
-    "what": "«تصل» -> «ستصدر» (glossary: Release verbs); «وتصل» -> «وستصدر» (glossary: Release verbs)",
-    "station": "text_fit"
-   },
-   {
-    "result": "pass",
-    "at": "2026-12-23T08:30:23Z",
-    "station": "sound"
-   },
-   {
-    "result": "pass",
-    "at": "2026-12-23T08:30:23Z",
-    "station": "assets"
-   }
-  ],
   "opener": {
    "auto": true
   },
@@ -593,6 +549,12 @@
   "freshness": {
    "assets": [
     {
+     "file": "silksong-steelslayer-expansion-direct-ownart.jpg",
+     "kind": "keyart",
+     "date": null,
+     "how": "unknown"
+    },
+    {
      "file": "silksong-steelslayer-expansion-release-trailer.mp4",
      "kind": "video",
      "date": "2025-08-22",
@@ -600,10 +562,42 @@
     }
    ],
    "latest_release": "2025-09-04",
-   "actions": [
-    "dlc story: the item's own art from https://www.teamcherry.com.au/blog/holiday2026 (silksong-steelslayer-expansion-direct-ownart.jpg)"
-   ],
-   "secs": 1.1
-  }
+   "actions": [],
+   "secs": 1.0
+  },
+  "story_image": [
+   "https://cdn.akamai.steamstatic.com/steam/apps/1030300/library_hero_2x.jpg"
+  ],
+  "rerender": {
+   "reason": "unclear_text",
+   "note": "v1: the server cut the headline into a broken sentence and the cover used holiday art with another game's characters."
+  },
+  "text_fit": {
+   "fitted": true,
+   "result": "pass"
+  },
+  "stations": {
+   "text_fit": {
+    "result": "pass",
+    "at": "2026-12-23T08:40:41Z"
+   },
+   "assets": {
+    "result": "pass",
+    "at": "2026-12-23T08:40:47Z"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "pass",
+    "at": "2026-12-23T08:40:41Z",
+    "station": "text_fit"
+   },
+   {
+    "result": "pass",
+    "at": "2026-12-23T08:40:47Z",
+    "station": "assets"
+   }
+  ],
+  "distinct_pictures": 0
  }
 }

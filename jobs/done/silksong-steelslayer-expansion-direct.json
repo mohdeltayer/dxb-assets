@@ -28,7 +28,7 @@
  "shots": [
   [
    "silksong-steelslayer-expansion-release-trailer.mp4",
-   4.0,
+   3.25,
    3.0,
    [
     [
@@ -51,7 +51,7 @@
   [
    "silksong-steelslayer-expansion-release-trailer.mp4",
    32.0,
-   3.0,
+   1.4,
    [
     [
      0.0,
@@ -62,7 +62,7 @@
   [
    "silksong-steelslayer-expansion-release-trailer.mp4",
    34.0,
-   3.0,
+   4.6,
    [
     [
      0.0,
@@ -154,7 +154,7 @@
   ]
  ],
  "spoken": "تضم التوسعة مواجهات زعماء جديدة وأدوات إضافية. ويؤلف كريستوفر لاركن موسيقاها الجديدة. وهي مجانية لجميع لاعبي اللعبة.",
- "headline": "توسعة Steelslayer\nمجانية في 2027",
+ "headline": "لعبة Silksong\nتوسعة Steelslayer\nمجانية في 2027",
  "label": "رسمي",
  "chip": "رسمي",
  "game": "Hollow Knight: Silksong",
@@ -294,6 +294,12 @@
  "freshness": {
   "assets": [
    {
+    "file": "silksong-steelslayer-expansion-direct-ownart.jpg",
+    "kind": "keyart",
+    "date": null,
+    "how": "unknown"
+   },
+   {
     "file": "silksong-steelslayer-expansion-release-trailer.mp4",
     "kind": "video",
     "date": "2025-08-22",
@@ -301,10 +307,8 @@
    }
   ],
   "latest_release": "2025-09-04",
-  "actions": [
-   "dlc story: the item's own art from https://www.teamcherry.com.au/blog/holiday2026 (silksong-steelslayer-expansion-direct-ownart.jpg)"
-  ],
-  "secs": 1.1
+  "actions": [],
+  "secs": 1.0
  },
  "story_image": [
   "https://cdn.akamai.steamstatic.com/steam/apps/1030300/library_hero_2x.jpg"
@@ -312,5 +316,32 @@
  "rerender": {
   "reason": "unclear_text",
   "note": "v1: the server cut the headline into a broken sentence and the cover used holiday art with another game's characters."
- }
+ },
+ "text_fit": {
+  "fitted": true,
+  "result": "pass"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "pass",
+   "at": "2026-12-23T08:40:41Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-23T08:40:47Z"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "pass",
+   "at": "2026-12-23T08:40:41Z",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-23T08:40:47Z",
+   "station": "assets"
+  }
+ ],
+ "distinct_pictures": 0
 }
