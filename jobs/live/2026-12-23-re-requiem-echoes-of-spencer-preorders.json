@@ -196,8 +196,16 @@
  "stations": {
   "text_fit": {
    "result": "pass",
-   "at": "2026-12-23T00:17:15Z",
+   "at": "2026-12-23T00:17:48Z",
    "what": "cover hook: no form fits two lines by the estimate; the cover's own font check decides"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-23T00:17:48Z"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-23T00:17:48Z"
   }
  },
  "stations_log": [
@@ -206,6 +214,38 @@
    "at": "2026-12-23T00:17:15Z",
    "what": "cover hook: no form fits two lines by the estimate; the cover's own font check decides",
    "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-23T00:17:48Z",
+   "station": "assets"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-23T00:17:48Z",
+   "what": "cover hook: no form fits two lines by the estimate; the cover's own font check decides",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-23T00:17:48Z",
+   "station": "sound"
+  }
+ ],
+ "max_zoom": 2.0,
+ "line": {
+  "hash": "fc0c275a51d78c4b",
+  "done": [
+   "assets",
+   "sound",
+   "text_fit"
+  ],
+  "at": "2026-12-23T00:17:48Z"
+ },
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
   }
  ]
 }

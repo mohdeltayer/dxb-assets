@@ -94,7 +94,7 @@
    }
   ]
  },
- "job": null,
+ "job": "jobs/live/2026-12-23-re-requiem-echoes-of-spencer-preorders.json",
  "done": {
   "date": {
    "result": "pass",
@@ -107,18 +107,42 @@
    "note": "publer gate (build, server: repository logs and snapshot, 52 posts): 2026-12-23-re-requiem-echoes-of-spencer-preorders: no scheduled or recent post of this story, game and topic",
    "at": "2026-12-23T00:15:57Z",
    "secs": 0.25
-  }
- },
- "inflight": {
+  },
   "template": {
-   "token": "2026-12-23T00:16:08Z",
-   "since": "2026-12-23T00:16:08Z"
+   "result": "pass",
+   "note": "story file and job built (slip.yml, 56 s)",
+   "at": "2026-12-23T00:17:48Z",
+   "secs": 100.67
+  },
+  "text_fit": {
+   "result": "pass",
+   "note": "cover hook: no form fits two lines by the estimate; the cover's own font check decides",
+   "at": "2026-12-23T00:17:48Z",
+   "secs": 0.02
+  },
+  "assets": {
+   "result": "pass",
+   "note": "",
+   "at": "2026-12-23T00:17:48Z",
+   "secs": 0.1
+  },
+  "sound": {
+   "result": "pass",
+   "note": "",
+   "at": "2026-12-23T00:17:48Z",
+   "secs": 0.02
   }
  },
+ "inflight": {},
  "work": {},
  "stopped": null,
  "finished_at": null,
  "big": false,
  "first_report_at": "2026-12-23T00:00:00Z",
- "deadline": "2026-12-24T00:00:00Z"
+ "deadline": "2026-12-24T00:00:00Z",
+ "waiting": {
+  "station": "build",
+  "why": "the approval is void: a word changed after it was given (read again)",
+  "since": "2026-12-23T00:17:49Z"
+ }
 }
