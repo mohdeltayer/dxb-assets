@@ -1,7 +1,8 @@
 """Hook-first opening (Mohammad, 22 Dec 2026, inbox card adv-20261222-to-p1-cover-hook-first). SAMPLES ONLY: nothing
 uses it unless a job carries "hook_first"; without that key every cover is today's cover, unchanged.
 
-job["hook_first"] = {"block": "فيلم Zelda", "line": "أول عرض رسمي", "line_at": "above" | "below" (default)}
+job["hook_first"] = {"block": "فيلم Zelda", "line": "أول عرض رسمي", "line_at": "above" | "below" (default),
+                     "shade": "foot" for a bright picture (default: the soft band)}
 
 Frame 0 (the grid tile): the cover picture, a light soft band low in the frame and ONE block in the theme's accent with
 the hook. On play the band deepens (0 to 0.45 s), the chip presses in above (from 0.2 s, designpass.py's press) and the
@@ -94,8 +95,10 @@ def frame(job, t, lay=None):
     peak = BAND_LIGHT + (BAND_DEEP - BAND_LIGHT) * ease(t / 0.45)
     y0, y1 = lay['top'] - 30, BOTTOM + 25                   # full strength between; soft above and below
     col = Image.new('L', (1, H), 0)
+    foot = (spec(job) or {}).get('shade') == 'foot'         # a bright picture: the shade runs to the picture's foot with a
+    fade = 240 if foot else 180                             # longer fade, or it reads as a grey bar (Zelda, 23 Dec 2026)
     for y in range(H):
-        u = (1.0 if y0 <= y <= y1 else 1 - (y0 - y) / 180 if y < y0 else 1 - (y - y1) / 180)
+        u = (1.0 if y0 <= y and (foot or y <= y1) else 1 - (y0 - y) / fade if y < y0 else 1 - (y - y1) / 180)
         u = max(0.0, u)
         col.putpixel((0, y), int(255 * peak * u * u * (3 - 2 * u)))
     band = Image.new('RGBA', (W, H), BAND_COL + (255,))
