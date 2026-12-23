@@ -1,0 +1,37 @@
+{
+ "story": "2026-12-23-fellreign-free-demo",
+ "state": "sent_back",
+ "rounds": [
+  {
+   "at": "2026-12-23T14:59:07Z",
+   "by": "a2e0",
+   "file": "cards/2026-12/fellreign-free-demo-direct-reel-v2.mp4",
+   "sha": "efb3c35a3487b0ea77cb98d19a05ba8c65862d36eb30800748254eb0044c90a6",
+   "cap_hash": "83024933208aa955bdf029fa58ef72e8f4bb8c97a86934dac5f6d3f0e747675f",
+   "believes": [
+    "The developer, Hollow Bastion Studios, has released a free demo of Fellreign that can be played now on Steam.",
+    "In the game you pick one of 12 heroes and fight endless hordes.",
+    "The full game is planned for release on 28 January 2027."
+   ],
+   "faults": [
+    {
+     "kind": "cover_not_full",
+     "where": "body",
+     "text": "plain ground above and below the trailer at 6.6 s (40%), 10.9 s (38%)",
+     "why": "the body must show the blurred clip behind the trailer, never the plain ground (body_backdrop blur, Mohammad 15 Dec 2026); the viewer cannot clear this (not cleared by the viewer)",
+     "owner": "cover"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "caption",
+     "severity": "minor",
+     "where": "threads",
+     "text": "https://store.steampowered.com/app/5807050/",
+     "why": "The post announces the demo but links to the full game's Steam page; the press release gives a separate demo page (app 5809280). The link is still the right game."
+    }
+   ],
+   "result": "sent_back"
+  }
+ ]
+}
