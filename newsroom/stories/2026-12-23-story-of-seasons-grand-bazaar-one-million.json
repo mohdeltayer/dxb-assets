@@ -38,22 +38,17 @@
  "slip": {
   "tier": 2,
   "expires": "2026-12-25T00:00:00Z",
-  "built_at": "2026-12-23T02:15:28Z"
+  "built_at": "2026-12-23T02:17:27Z"
  },
  "stations": {
   "text_fit": {
    "result": "pass",
-   "at": "2026-12-23T02:15:28Z"
+   "at": "2026-12-23T02:17:27Z"
   },
   "date": {
    "result": "pass",
-   "at": "2026-12-23T02:16:14Z",
+   "at": "2026-12-23T02:16:56Z",
    "what": "deadline 24 Dec 01:11Z (24 h from the first report, 22 h 54 min left)"
-  },
-  "duplicate": {
-   "result": "pass",
-   "at": "2026-12-23T02:16:14Z",
-   "what": "a session gate row of the last 2 hours stands"
   }
  },
  "stations_log": [
@@ -70,22 +65,21 @@
   },
   {
    "result": "pass",
-   "at": "2026-12-23T02:16:14Z",
-   "what": "deadline 24 Dec 01:11Z (24 h from the first report, 22 h 54 min left)",
-   "station": "date"
+   "at": "2026-12-23T02:17:27Z",
+   "station": "text_fit"
   },
   {
    "result": "pass",
-   "at": "2026-12-23T02:16:14Z",
-   "what": "a session gate row of the last 2 hours stands",
-   "station": "duplicate"
+   "at": "2026-12-23T02:16:56Z",
+   "what": "deadline 24 Dec 01:11Z (24 h from the first report, 22 h 54 min left)",
+   "station": "date"
   }
  ],
  "first_report_at": "2026-12-23T01:11:00Z",
  "deadline": "2026-12-24T01:11:00Z",
  "big": false,
  "ledger_find": {
-  "at": "2026-12-23T02:15:28Z",
+  "at": "2026-12-23T02:17:27Z",
   "words": [
    "story",
    "seasons"
