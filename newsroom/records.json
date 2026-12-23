@@ -9619,7 +9619,8 @@
    },
    "reel": {
     "slot": "2026-12-23T15:00:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
   "note": "quick live 2026-12-23T11:37:12Z (was: scheduled)",
@@ -9628,10 +9629,15 @@
     "kind": "quick",
     "published_at": "2026-12-23T11:37:12Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-23T15:18:22Z"
    }
   ],
   "published_at": "2026-12-23T11:37:12Z",
   "quick_at": "2026-12-23T11:37:12Z",
+  "reel_at": "2026-12-23T15:18:22Z",
   "since": "2026-12-23T11:37:12Z",
   "slot": "2026-12-23T15:37:00+04:00",
   "state": "published"
@@ -12372,17 +12378,26 @@
   "forms": {
    "reel": {
     "slot": "2026-12-23T14:30:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": null,
     "state": "scheduled"
    }
   },
-  "note": "reel scheduled for 2026-12-23T14:30:00Z",
-  "since": "2026-12-23T14:17:51Z",
+  "note": "reel live 2026-12-23T14:32:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-23T15:18:22Z"
+   }
+  ],
+  "published_at": "2026-12-23T15:18:22Z",
+  "reel_at": "2026-12-23T15:18:22Z",
+  "since": "2026-12-23T14:32:00Z",
   "slot": "2026-12-23T14:30:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-23-vindictus-defying-fate-noctia-character-trailer": {
   "commission": "reel",
