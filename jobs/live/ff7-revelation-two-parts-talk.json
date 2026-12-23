@@ -77,22 +77,10 @@
  "lines": [
   [
    0,
-   0,
-   [
-    [
-     "يقول القائمون على السلسلة\nإن فكرة الجزأين نوقشت بشكل محدود.",
-     {
-      "size": 54
-     }
-    ]
-   ]
-  ],
-  [
-   1,
    1,
    [
     [
-     "لكن العمل صُمم ثلاثية\nمن حيث الأساس.",
+     "يقول القائمون على السلسلة إن فكرة\nالجزأين نوقشت بشكل محدود. لكن\nالعمل صُمم ثلاثية من حيث الأساس.",
      {
       "size": 54
      }
@@ -160,18 +148,25 @@
  },
  "text_fit": {
   "fitted": true,
-  "result": "pass"
+  "result": "fixed"
  },
  "stations": {
   "text_fit": {
-   "result": "pass",
-   "at": "2026-12-23T02:39:26Z"
+   "result": "fixed",
+   "at": "2026-12-23T02:52:37Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line"
   }
  },
  "stations_log": [
   {
    "result": "pass",
    "at": "2026-12-23T02:39:26Z",
+   "station": "text_fit"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-23T02:52:37Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line",
    "station": "text_fit"
   }
  ],
