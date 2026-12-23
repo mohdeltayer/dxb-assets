@@ -1,7 +1,7 @@
 {
  "name": "re-requiem-echoes-of-spencer-r2",
  "story": "2026-12-23-re-requiem-echoes-of-spencer-preorders",
- "footage_source": "Steam page trailer 07_RE9-EOS_PV1 (app 3764200), the Echoes of Spencer trailer",
+ "footage_source": "steam:3764200",
  "kind_news": "reveal",
  "story_class": "trailer",
  "story_class_why": "kind none: no figure or person leads the story, so a plain announcement",
@@ -17,15 +17,6 @@
    "start": 0,
    "seconds": 120,
    "trailer_id": "3764200"
-  },
-  {
-   "file": "canine-launch-trailer.mp4",
-   "steam": 2334780,
-   "trailer": "Launch trailer",
-   "start": 0,
-   "seconds": 90,
-   "trailer_id": "2334780",
-   "game": "Canine"
   }
  ],
  "shots": [
@@ -178,7 +169,7 @@
   [
    0,
    5,
-   "المصدر: كابكوم · ولقطات من Canine",
+   "المصدر: كابكوم",
    {
     "size": 40,
     "band": true
@@ -321,7 +312,8 @@
   "secs": 0.8
  },
  "rerender": {
-  "reason": "unclear_text",
-  "note": "line 2 replaced with the pre-order fact"
- }
+  "reason": "factual_error",
+  "note": "v1 ran another game (CANINE) under line 1: named-game footage switched off; line 2 replaced with the pre-order fact"
+ },
+ "game_footage": false
 }
