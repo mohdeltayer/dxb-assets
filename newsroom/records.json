@@ -9834,22 +9834,28 @@
    },
    "reel": {
     "slot": "2026-12-23T04:30:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick live 2026-12-23T02:32:11.515Z; Reel owed (was: scheduled)",
+  "note": "reel live 2026-12-23T04:31:21Z (was: quick_out)",
   "published": [
    {
     "kind": "quick",
     "published_at": "2026-12-23T02:32:11.515Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-23T04:45:22Z"
    }
   ],
   "published_at": "2026-12-23T02:32:11.515Z",
   "quick_at": "2026-12-23T02:32:11.515Z",
-  "since": "2026-12-23T02:32:11.515Z",
+  "reel_at": "2026-12-23T04:45:22Z",
+  "since": "2026-12-23T04:31:21Z",
   "slot": "2026-12-23T04:30:00Z",
-  "state": "quick_out"
+  "state": "published"
  },
  "2026-12-23-uma-musume-service-resumed": {
   "commission": "quick",
