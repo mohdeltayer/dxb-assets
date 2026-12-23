@@ -10,14 +10,57 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-23T06:22:52Z",
+   "by": "helper-sonnet-4",
+   "hash_read": "65f94e0085f7083508ffc0086c94447072c596333786cb5d2a5eebe6758f3bd4",
+   "claims": 10,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "headline",
+     "text": "لعبة TASK BAR",
+     "why": "The game's name is TASK BAR & DRAGONS. Cut to «TASK BAR», a viewer would believe that is the game's name (it also reads as the Windows taskbar). The writer should use the full name."
+    },
+    {
+     "kind": "meaning",
+     "field": "opener_hook",
+     "text": "لعبة TASK BAR",
+     "why": "The game's name is TASK BAR & DRAGONS. Cut to «TASK BAR», a viewer would believe that is the game's name (it also reads as the Windows taskbar). The writer should use the full name."
+    },
+    {
+     "kind": "meaning",
+     "field": "hook",
+     "text": "لعبة TASK BAR",
+     "why": "The game's name is TASK BAR & DRAGONS. Cut to «TASK BAR», a viewer would believe that is the game's name (it also reads as the Windows taskbar). The writer should use the full name."
+    },
+    {
+     "kind": "meaning",
+     "field": "hook_short",
+     "text": "لعبة TASK BAR",
+     "why": "The game's name is TASK BAR & DRAGONS. Cut to «TASK BAR», a viewer would believe that is the game's name (it also reads as the Windows taskbar). The writer should use the full name."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-23T06:23:21Z",
+   "by": "helper-sonnet-5",
+   "hash_read": "375b51947f50dd82861b5ea7bcc0b3ea9f2f317bfd6869eae20ba57336bb8bcb",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
+ "event": "other",
  "approval": {
-  "id": "ce-008fc418a58a",
-  "hash": "008fc418a58a8e2763ef2eb044379709e8f2a741e7fc55a781b006be8c05c710",
-  "at": "2026-12-23T04:14:05Z",
-  "by": "copy-helper-taskbar-and-dragons-early-access",
-  "round": 1
- },
- "event": "other"
+  "id": "ce-375b51947f50",
+  "hash": "375b51947f50dd82861b5ea7bcc0b3ea9f2f317bfd6869eae20ba57336bb8bcb",
+  "at": "2026-12-23T06:23:21Z",
+  "by": "helper-sonnet-5",
+  "round": 3
+ }
 }
