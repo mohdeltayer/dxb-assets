@@ -1,6 +1,6 @@
 {
  "name": "fellreign-free-demo-direct",
- "out": "cards/2026-12/fellreign-free-demo-direct-reel-v1.mp4",
+ "out": "cards/2026-12/fellreign-free-demo-direct-reel-v3.mp4",
  "verdict": "pass",
  "warnings": [
   {
@@ -24,8 +24,13 @@
    "detail": "reel_check has 7 answers; at least 8 lines of reel-check.md"
   },
   {
+   "stage": "shot gate",
+   "detail": "shot 0 (fellreign-gameplay-trailer.mp4 0.00 s): starts at 0.00 s, before the picture on the server's copy (1.51 s); no clean start of 3.80 s within 12 s: pick another stretch or shorten the shot shot_timing",
+   "shot": 0
+  },
+  {
    "stage": "frames",
-   "detail": "shot 1: fellreign-gameplay-trailer.mp4 at 18.0 s: source text: DIVINE VERDICT DIVINE VERDICT; too dark; no clean moment among 4 candidates, kept"
+   "detail": "shot 0: fellreign-gameplay-trailer.mp4 at 1.56 s: source text: [text] [text]; no clean moment among 4 candidates, kept"
   },
   {
    "stage": "frames",
@@ -33,7 +38,7 @@
   },
   {
    "stage": "frames",
-   "detail": "shot 3: fellreign-gameplay-trailer.mp4 at 36.0 s: source text: WARDEN THE EMBER THE; too dark; no clean moment among 4 candidates, kept"
+   "detail": "shot 5: fellreign-gameplay-trailer.mp4 at 6.0 s: source text: SURVIVE THE easy SURVIVE; no clean moment among 4 candidates, kept"
   },
   {
    "stage": "credit",
@@ -43,9 +48,21 @@
  "ladder": [
   {
    "kind": "picture",
-   "slot": 1,
+   "slot": 0,
+   "step": "a",
+   "why": "drift: kept as a crop, check waived"
+  },
+  {
+   "kind": "picture",
+   "slot": "reel",
+   "step": "a",
+   "why": "fill, not band: the subject leaves or is cut by the 9:16 window, but the source fills 9:16 at up to 2x; crop kept"
+  },
+  {
+   "kind": "picture",
+   "slot": 0,
    "step": "frames",
-   "why": "kept: source text: DIVINE VERDICT DIVINE VERDICT; too dark"
+   "why": "kept: source text: [text] [text]"
   },
   {
    "kind": "picture",
@@ -57,32 +74,39 @@
    "kind": "picture",
    "slot": 3,
    "step": "frames",
-   "why": "kept: source text: WARDEN THE EMBER THE; too dark"
+   "why": "moved to fellreign-gameplay-trailer.mp4 at 36.7 s (too dark)"
   },
   {
    "kind": "picture",
    "slot": 5,
    "step": "frames",
-   "why": "moved to fellreign-gameplay-trailer.mp4 at 40.05 s (black; no clear subject (80% empty); source text: ELI EIGN EIGN [text])"
+   "why": "kept: source text: SURVIVE THE easy SURVIVE"
   },
   {
    "kind": "picture",
    "slot": 4,
    "step": "a",
-   "why": "blocked (end slate): moved to fellreign-gameplay-trailer.mp4 at 43.7 s (evenly spaced)"
+   "why": "blocked (end slate): moved to fellreign-gameplay-trailer.mp4 at 40.65 s (evenly spaced)"
   }
  ],
- "job_to_pass_min": 8.4,
- "at": "2026-12-23T14:47:20Z",
+ "job_to_pass_min": 9.7,
+ "at": "2026-12-23T15:09:09Z",
  "findings": [],
  "notes": [
-  "length 19.5 s before the end card (target 12 to 20 s)",
+  "first frame: shot 0 fellreign-gameplay-trailer.mp4 starts at 0.0 s, the video at 1.85 s; its first 1.85 s are lost",
+  "length 15.4 s before the end card (target 12 to 20 s)",
   "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
-  "render_job: lifeless: {\"score\": 6.2, \"still_share\": 0.054, \"longest_still\": 0.9, \"cuts_per_10s\": 4.41, \"held_under_text\": 0.0, \"secs\": 20.4, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+  "render_job: lifeless: {\"score\": 19.6, \"still_share\": 0.212, \"longest_still\": 2.4, \"cuts_per_10s\": 5.59, \"held_under_text\": 0.0, \"secs\": 17.9, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
  ],
- "autofixed": [],
- "job_sha": "0c5663c8477cf7828fa687281581b9155624f6d2",
- "dispatches": 2,
+ "autofixed": [
+  {
+   "where": "text fit",
+   "rule": "text_fit",
+   "what": "fixed: lines 1-3: reading time: two whole clauses share one line"
+  }
+ ],
+ "job_sha": "11599240c6771bcb665e781e107f0dfc737b8ad3",
+ "dispatches": 3,
  "source_summary": {
   "min_height": 1080,
   "max_zoom": 0.56,
@@ -110,12 +134,289 @@
  "stage_minutes": {
   "queue": 0.03,
   "setup": 0.13,
-  "fetch": 0.29,
-  "shots": 0.21,
-  "checks": 1.86,
-  "render": 3.25,
-  "after": 0.75,
-  "upload": 0.07,
-  "job": 6.37
+  "fetch": 0.18,
+  "shots": 0.69,
+  "checks": 2.13,
+  "render": 4.72,
+  "after": 0.66,
+  "upload": 0.1,
+  "job": 8.4
+ },
+ "job_after_autofix": {
+  "name": "fellreign-free-demo-direct",
+  "story": "2026-12-23-fellreign-free-demo",
+  "footage_source": "steam:5807050",
+  "kind_news": "news",
+  "story_class": "news",
+  "built_by": "production-2",
+  "render_lane": "server",
+  "out": "cards/2026-12/fellreign-free-demo-direct-reel-v3.mp4",
+  "footage": [
+   {
+    "file": "fellreign-gameplay-trailer.mp4",
+    "steam": 5807050,
+    "trailer": "Fellreign Gameplay Trailer",
+    "start": 0,
+    "seconds": 56,
+    "published": "2026-12-23",
+    "own_trailer": true
+   }
+  ],
+  "shots": [
+   [
+    "fellreign-gameplay-trailer.mp4",
+    0.0,
+    3.8,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "fellreign-gameplay-trailer.mp4",
+    8.0,
+    3.8,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "fellreign-gameplay-trailer.mp4",
+    28.0,
+    2.2,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "fellreign-gameplay-trailer.mp4",
+    30.2,
+    2.2,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "fellreign-gameplay-trailer.mp4",
+    48.0,
+    2.2,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "fellreign-gameplay-trailer.mp4",
+    6.0,
+    2.0,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ]
+  ],
+  "lines": [
+   [
+    0,
+    2,
+    [
+     [
+      "صار بإمكانك تجربة اللعبة مجانًا\nعلى Steam. تختار فيها واحدًا\nمن 12 بطلًا وتقاتل حشودًا لا تنتهي.",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    3,
+    6,
+    [
+     [
+      "واللعبة الكاملة مخطط لإصدارها\nيوم 28 يناير 2027.",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    6,
+    "المصدر: Hollow Bastion Studios",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ],
+  "headline": "ديمو مجاني\nمن Fellreign",
+  "label": "رسمي",
+  "chip": "رسمي",
+  "game": "Fellreign",
+  "game_short": "Fellreign",
+  "game_key": "fellreign",
+  "game_aliases": [
+   "Fellreign"
+  ],
+  "genre": [
+   "indie",
+   "roguelite"
+  ],
+  "texts": {
+   "instagram": "رسمي: ديمو مجاني من Fellreign على Steam\n\nأطلق استوديو Hollow Bastion ديمو مجانيًا من Fellreign، وهي لعبة روغلايت خيالية مظلمة تختار فيها واحدًا من 12 بطلًا وتقاتل حشودًا لا تنتهي، وحدك أو مع غيرك عبر الإنترنت.\n\nاللعبة الكاملة مخطط لإصدارها يوم 28 يناير 2027.\n\nالمصدر: Hollow Bastion Studios\n\n#ألعاب #أخبار_الألعاب #Fellreign #Steam #ألعاب_مستقلة",
+   "x": "رسمي: يتوفر على Steam ديمو مجاني من Fellreign، وهي لعبة روغلايت خيالية مظلمة مليئة بالمقذوفات من استوديو Hollow Bastion، ويُخطط لإصدارها الكامل يوم 28 يناير 2027.",
+   "threads": "رسمي: يتوفر على Steam ديمو مجاني من Fellreign، وهي لعبة روغلايت خيالية مظلمة مليئة بالمقذوفات من استوديو Hollow Bastion، ويُخطط لإصدارها الكامل يوم 28 يناير 2027.\n\nالمصدر: Hollow Bastion Studios عبر Games Press\nhttps://www.gamespress.com/en-US/HOLLOW-BASTION-STUDIOS-RELEASES-FREE-FELLREIGN-DEMO-ON-STEAM",
+   "reel_x": "رسمي: ديمو Fellreign المجاني متاح على Steam، وهي لعبة روغلايت خيالية مظلمة من استوديو Hollow Bastion. اللعبة الكاملة مخطط لإصدارها يوم 28 يناير 2027.",
+   "reel_threads": "رسمي: أطلق استوديو Hollow Bastion ديمو مجانيًا على Steam من Fellreign، وهي لعبة روغلايت خيالية مظلمة فيها 12 بطلًا ولعب تعاوني عبر الإنترنت. اللعبة الكاملة مخطط لإصدارها يوم 28 يناير 2027.\n\nالمصدر: Hollow Bastion Studios\nhttps://store.steampowered.com/app/5807050/"
+  },
+  "hook": "ديمو مجاني\nمن Fellreign",
+  "hook_short": "ديمو مجاني\nمن Fellreign",
+  "opener_hook": "ديمو مجاني\nمن Fellreign",
+  "source": "المصدر: Hollow Bastion Studios",
+  "date": "2026-12-23",
+  "theme": "stylized",
+  "style": "lines",
+  "template": "trailer",
+  "skin": "house",
+  "cut": false,
+  "layout": "showcase",
+  "showcase_bg": "blur",
+  "showcase_fit": "full",
+  "showcase_rows": 3,
+  "head_size": 76,
+  "story_blocks": true,
+  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+  "cut_ok": [
+   [
+    "fellreign-gameplay-trailer.mp4",
+    0.0,
+    "one stretch of the official gameplay trailer; its own cuts are part of it"
+   ],
+   [
+    "fellreign-gameplay-trailer.mp4",
+    8.0,
+    "one stretch of the official gameplay trailer; its own cuts are part of it"
+   ],
+   [
+    "fellreign-gameplay-trailer.mp4",
+    28.0,
+    "one stretch of the official gameplay trailer; its own cuts are part of it"
+   ],
+   [
+    "fellreign-gameplay-trailer.mp4",
+    30.2,
+    "one stretch of the official gameplay trailer; its own cuts are part of it"
+   ],
+   [
+    "fellreign-gameplay-trailer.mp4",
+    48.0,
+    "one stretch of the official gameplay trailer; its own cuts are part of it"
+   ],
+   [
+    "fellreign-gameplay-trailer.mp4",
+    6.0,
+    "one stretch of the official gameplay trailer; its own cuts are part of it"
+   ]
+  ],
+  "frame_ok": [
+   [
+    "fellreign-gameplay-trailer.mp4",
+    0.0,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "fellreign-gameplay-trailer.mp4",
+    8.0,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "fellreign-gameplay-trailer.mp4",
+    28.0,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "fellreign-gameplay-trailer.mp4",
+    30.2,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "fellreign-gameplay-trailer.mp4",
+    48.0,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "fellreign-gameplay-trailer.mp4",
+    6.0,
+    "showcase layout shows the whole frame"
+   ]
+  ],
+  "reel_check": {
+   "source read and first report noted": "yes: Games Press, 23 Dec",
+   "not already posted (ledger find)": "yes: quick post only",
+   "angle before lines": "yes: free demo, full release date",
+   "footage first, official": "yes: the Steam page gameplay trailer",
+   "credit on every clip": "yes",
+   "sound": "yes: the trailer's own sound",
+   "picture matches the lines": "yes: the game's own gameplay"
+  },
+  "max_zoom": 2.0,
+  "spoken": "صار بإمكانك تجربة اللعبة مجانًا على Steam. تختار فيها واحدًا من 12 بطلًا وتقاتل حشودًا لا تنتهي. واللعبة الكاملة مخطط لإصدارها يوم 28 يناير 2027.",
+  "cover_footage": true,
+  "cover_at": [
+   [
+    "fellreign-gameplay-trailer.mp4",
+    36.3
+   ]
+  ],
+  "opener": {
+   "cover_footage": true,
+   "cover_at": [
+    [
+     "fellreign-gameplay-trailer.mp4",
+     36.3
+    ]
+   ]
+  },
+  "rerender": {
+   "reason": "picture",
+   "note": "dark shots left the backdrop reading as plain ground (cover_not_full); bright stretches used, and a footage cover because the art logo was clipped"
+  },
+  "text_fit": {
+   "fitted": true,
+   "result": "fixed"
+  },
+  "stations": {
+   "text_fit": {
+    "result": "fixed",
+    "at": "2026-12-23T15:00:35Z",
+    "what": "lines 1-3: reading time: two whole clauses share one line"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "fixed",
+    "at": "2026-12-23T15:00:35Z",
+    "what": "lines 1-3: reading time: two whole clauses share one line",
+    "station": "text_fit"
+   }
+  ]
  }
 }
