@@ -1,0 +1,22 @@
+{
+ "name": "spider-man-miles-morales-18-million-direct",
+ "old_rung": "none",
+ "new_rung": "picture",
+ "kept": false,
+ "record": {
+  "cover_source": "key art",
+  "cover_rung": "today's cover (fallback)",
+  "cover_rule4": "not met: art: none passed | frames: face under our text; figure cut by the edge",
+  "cover_fallback": "today"
+ },
+ "stations": {
+  "picture": {
+   "result": "fallback",
+   "what": "cover only: old none, new picture; today's cover (fallback) ; frames: face under our text; figure cut by the edge"
+  },
+  "final": {
+   "result": "pass",
+   "what": "decode clean; 25.67 s (was 23.13 s, old cover 0.00 s)"
+  }
+ }
+}
