@@ -1,10 +1,11 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-23T18:20:21Z",
- "seq": 2145,
+ "generated_at": "2026-12-23T18:52:16Z",
+ "seq": 2146,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [
+ "items": [],
+ "recent": [
   {
    "id": 55042,
    "source": "Marvel Entertainment (YouTube)",
@@ -21,9 +22,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 2145
-  }
- ],
- "recent": [
+  },
   {
    "id": 55022,
    "source": "Nintendo US",
@@ -245,62 +244,13 @@
    ],
    "breaking_source": true,
    "breaking_seq": 2112
-  },
-  {
-   "id": 53856,
-   "source": "Nintendo US",
-   "source_kind": "page",
-   "title": "12/22/26 Join the Mario Tennis Fever Open January 2027 Serve up the new year with the Mario Tennis™ Fever Open January 2027 tournament! Hit the court with us on",
-   "url": "https://www.nintendo.com/us/whatsnew/join-the-mario-tennis-fever-open-january-2027/",
-   "published": null,
-   "first_seen": "2026-12-22T18:30:14Z",
-   "media": [],
-   "breaking_source": true,
-   "breaking_seq": 2110
-  },
-  {
-   "id": 53855,
-   "source": "Xbox Wire",
-   "source_kind": "official",
-   "title": "Cast n Chill is a Fishing Game in No Hurry – Out Now on XBOX Series X|S",
-   "url": "https://news.xbox.com/en-us/2026/12/22/cast-n-chill-is-a-fishing-game-in-no-hurry/",
-   "published": "2026-12-22T18:30Z",
-   "first_seen": "2026-12-22T18:30:14Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/CastnChill-TheFork-HD-638407da5f2352a571a7.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/CastnChill-FrostbiteFlats-HD-eeaf2a633d8d3b4fe8a5.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/CastnChill-OldMooseCabin-Interior-HD-db07735a75ccead85081.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/CastnChill-Co-Op-HD-658567642544191ebc25.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/CastnChill-OldMooseCabin-Exterior-HD-e9a8758b6d00116462f3.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://store-images.s-microsoft.com/image/apps.27984.14099750867669652.829cb2e2-3fbb-4ecf-a530-e795712939c5.49c06d10-0361-4088-ba71-a476a8071c6a?w=400&h=600"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 2110
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-23T18:20:14Z",
+  "last_poll_at": "2026-12-23T18:50:14Z",
   "sources_enabled": 112,
-  "sources_ok": 110,
+  "sources_ok": 111,
   "sources_failing": 0,
   "failed": []
  }
