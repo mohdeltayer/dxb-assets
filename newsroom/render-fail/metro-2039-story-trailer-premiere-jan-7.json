@@ -1,9 +1,14 @@
 {
  "job": "metro-2039-story-trailer-premiere-jan-7",
- "at": "2026-12-23T01:23:39Z",
- "run": "51217669605",
+ "at": "2026-12-23T01:29:06Z",
+ "run": "51218067272",
  "verdict": "fail",
- "findings": [],
+ "findings": [
+  {
+   "check": "render",
+   "detail": "KeyError: 'theme'"
+  }
+ ],
  "quick_only": false,
- "reason": "render failed: metro-2039-story-trailer-premiere-jan-7 text ok | TEXTCHECK_JSON: {\"job\": \"metro-2039-story-trailer-premiere-jan-7\", \"ok\": true, \"problems\": []} | render_job: a person story (the text names an age or a person): set \"subject_person\": {\"name\", \"role\", \"photo_source\"} in the story file and the job | person_photo \"none\": \"searched\" needs at least 3 places, each \"<place>: <what it had>\" "
+ "reason": "KeyError: 'theme'"
 }
