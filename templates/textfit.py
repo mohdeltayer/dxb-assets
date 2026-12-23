@@ -82,6 +82,9 @@ BRACKET = re.compile(r'\s*\(([A-Za-z0-9][^()]*)\)')
 # ---------------------------------------------------------------------------------------------------------------
 # the switch and the record
 # ---------------------------------------------------------------------------------------------------------------
+MIN_LONE = 44                               # the smallest size tried before a lone-word row is allowed
+
+
 def enabled(cadence=None):
     return ST.enabled(STATION, cadence)
 
@@ -172,10 +175,11 @@ def row_fits(text, size):
     return len(text) <= LC.chars_at(size) + SLACK     # linecut._ok_line's estimate, so the station is no stricter
 
 
-def wrap(text, size, rows=ROWS):
+def wrap(text, size, rows=ROWS, lone=None):
     """The text as at most `rows` visual lines at `size`, broken only between units, every visual line after the first
     opening on an Arabic word, a break after a comma preferred and a break after a particle avoided. None when no
-    such wrap exists."""
+    such wrap exists. A row of one word alone (18 Dec 2026: «تضم» over «توسعة Starfield: Shattered Space», which the
+    copy edit refuses) is used only when no size down to MIN_LONE sets the text without one."""
     t = ' '.join(_toks(text))
     if not t:
         return None
@@ -192,24 +196,38 @@ def wrap(text, size, rows=ROWS):
                   40 if _bare(last) in LC.NO_BREAK_AFTER or _bare(last) in OPENERS else 0)
         return c
 
+    allow_lone = bool(lone)
+
     def ok(parts):
-        return all(row_fits(p, size) for p in parts) and all(AR.match(p.lstrip('«"“(')[:1] or 'a') for p in parts[1:])
+        return (all(row_fits(p, size) for p in parts) and
+                all(AR.match(p.lstrip('«"“(')[:1] or 'a') for p in parts[1:]) and
+                (allow_lone or all(len(p.split()) > 1 for p in parts)))
     n = len(us)
-    for i in range(1, n):
-        p2 = [' '.join(us[:i]), ' '.join(us[i:])]
-        if ok(p2):
-            c = cost(p2)
-            if score is None or c < score:
-                best, score = p2, c
-    if best or rows < 3:
-        return best
-    for i in range(1, n):
-        for j in range(i + 1, n):
-            p3 = [' '.join(us[:i]), ' '.join(us[i:j]), ' '.join(us[j:])]
-            if ok(p3):
-                c = cost(p3)
+
+    def search():
+        nonlocal best, score
+        for i in range(1, n):
+            p2 = [' '.join(us[:i]), ' '.join(us[i:])]
+            if ok(p2):
+                c = cost(p2)
                 if score is None or c < score:
-                    best, score = p3, c
+                    best, score = p2, c
+        if best or rows < 3:
+            return
+        for i in range(1, n):
+            for j in range(i + 1, n):
+                p3 = [' '.join(us[:i]), ' '.join(us[i:j]), ' '.join(us[j:])]
+                if ok(p3):
+                    c = cost(p3)
+                    if score is None or c < score:
+                        best, score = p3, c
+    search()
+    if best is None and not allow_lone:
+        smaller = [s for s in getattr(LC, 'SIZES', (44,)) if MIN_LONE <= s < size]
+        if any(wrap(t, s, rows, lone=False) for s in smaller):
+            return None                       # a smaller size sets it without a lone word: the caller steps down
+        allow_lone = True
+        search()
     return best
 
 
@@ -846,15 +864,29 @@ def hook_fits(text):
         return False
     if is_latin(t.split()[0]):
         t = 'لعبة ' + t
-    per = HOOK_CHARS['latin'] if re.search('[A-Za-z]', t) else HOOK_CHARS['arabic']
-    if len(t) <= per + 1:
+    if _hook_row_ok(t):
         return True
     us = units(t)
     for i in range(1, len(us)):
         a, b = ' '.join(us[:i]), ' '.join(us[i:])
-        if len(a) <= per + 1 and len(b) <= per + 1 and AR.match(b[:1] or 'a'):
+        if _hook_row_ok(a) and _hook_row_ok(b) and AR.match(b[:1] or 'a'):
             return True
     return False
+
+
+# Latin letters run wider than the character count suggests at 84 px Dubai Bold (13 Dec 2026, Wandering Sword: the
+# estimate passed «تأجلت Wandering Sword» (21 characters) and the server's font check refused it; «لعبة Wandering Sword»
+# passed). Each Latin letter counts 1.3; a row with Latin fits at 24.5 weighted, calibrated on four server checks:
+# «تُتم سلسلة Mega Man» and «لعبة The Witcher 4» pass, «لعبة Wandering Sword» passes, «تأجلت Wandering Sword» fails.
+LATIN_WEIGHT = 0.3
+LATIN_ROW_MAX = 24.5
+
+
+def _hook_row_ok(row):
+    latin = len(re.findall('[A-Za-z]', row))
+    if latin:
+        return len(row) + LATIN_WEIGHT * latin <= LATIN_ROW_MAX
+    return len(row) <= HOOK_CHARS['arabic'] + 1
 
 
 def fit_hook(job):
@@ -867,6 +899,15 @@ def fit_hook(job):
     if not full:
         return False, [], False
     short = job.get('hook_short') if isinstance(job.get('hook_short'), str) else None
+    if short and _OP is not None:                   # a hook never ends a story (Mohammad, 13 Dec 2026, item 1: Halo,
+        try:                                        # Skull and Bones and Wandering Sword stopped on a hook_short that
+            bad = _OP.hook_complete_problem(job) or _OP.hook_names_problem(job)   # dropped the full hook's number)
+        except Exception:                           # noqa: BLE001
+            bad = None
+        if bad:
+            fixed = complete_hook(job, full, short)
+            if fixed:
+                return True, [fixed], False
     if hook_fits(full) or (short and hook_fits(short)):
         return False, [], False
     cands = [t for t, _, _ in shorten(full, _seen_latin(job, []) | {m.group(1) for m in BRACKET.finditer(full)})]
@@ -884,6 +925,37 @@ def fit_hook(job):
         job['hook_short'] = c
         return True, [f'cover hook: hook_short «{c}» (shortened by rule; the hook is drawn first when it fits)'], False
     return False, ['cover hook: no form fits two lines by the estimate; the cover\'s own font check decides'], False
+
+
+def complete_hook(job, full, short):
+    """A hook_short that drops the full hook's number, unit or subject is replaced, never refused (Mohammad, 13 Dec 2026,
+    item 1): first the full hook itself (hook_short removed) when it fits two lines, then a rule-shortened form or the
+    headline that keeps every number and the subject, and last the plain headline as the whole hook. Returns the note."""
+    def ok(trial):
+        try:
+            return not (_OP.hook_complete_problem(trial) or _OP.hook_names_problem(trial))
+        except Exception:                            # noqa: BLE001
+            return False
+    if hook_fits(full):
+        trial = {k: v for k, v in job.items() if k != 'hook_short'}
+        if ok(trial):
+            job.pop('hook_short', None)
+            return f'cover hook: hook_short «{short}» dropped a number or the subject; the full hook is used'
+    head = ' '.join(str(job.get('headline') or '').split())
+    cands = [t for t, _, _ in shorten(full, _seen_latin(job, []) | {m.group(1) for m in BRACKET.finditer(full)})] + [head]
+    for c in cands:
+        if c and c != full and hook_fits(c) and ok(dict(job, hook_short=c)):
+            job['hook_short'] = c
+            return f'cover hook: hook_short «{short}» dropped a number or the subject; «{c}» in its place'
+    if head:                                         # the plain headline as the hook: it names the game and its number
+        for k in ('opener_hook', 'hook'):
+            if isinstance(job.get(k), str):
+                job[k] = str(job.get('headline'))
+        if isinstance(job.get('opener'), dict) and job['opener'].get('hook'):
+            job['opener']['hook'] = str(job.get('headline'))
+        job.pop('hook_short', None)
+        return 'cover hook: no complete short form; the plain headline is the hook'
+    return None
 
 
 def fit_credits(job):

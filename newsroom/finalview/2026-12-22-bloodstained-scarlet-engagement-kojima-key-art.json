@@ -1,0 +1,76 @@
+{
+ "story": "2026-12-22-bloodstained-scarlet-engagement-kojima-key-art",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-22T23:00:50Z",
+   "by": "sonnet-viewer-a9e6",
+   "file": "/tmp/claude-0/-home-user-dxb-queue/4c9f7bed-c436-52e0-9eb2-9b70ee917e39/scratchpad/bsr/reel.mp4",
+   "sha": "4aac2646c3f9b50a556e38d4b53e889d55f00989b0d538418f762e4e9a0f1028",
+   "cap_hash": "2ccee9841de397fb37be42f827b48f5edf6656b0d9eaf521473ac80dff4b8503",
+   "believes": [
+    "Ayami Kojima, known for Castlevania art, drew key art of the two protagonists of Bloodstained: The Scarlet Engagement, working again with Koji Igarashi",
+    "The game is planned for 2027 on PS5, Xbox Series X|S and PC",
+    "Game Informer reported it"
+   ],
+   "faults": [
+    {
+     "kind": "graphic",
+     "severity": "blocking",
+     "where": "frame 5.5s",
+     "text": "Dark red blood-like splatters on the floor under the fighting characters, beside purple pools, with a small red hit effect above the GUARD text",
+     "why": "Reads as blood in gameplay. Small and dim, but it is gore on screen; swap or trim this shot.",
+     "owner": "assets"
+    }
+   ],
+   "notes": [],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-22T23:39:37Z",
+   "by": "sonnet-fv-bl1",
+   "file": "cards/2026-12/bloodstained-kojima-key-art-reel-v2.mp4",
+   "sha": "6c12b3584b96a9cffcde7901f1556870b60f72b3e575e6d7ec2aac877d44e857",
+   "cap_hash": "2ccee9841de397fb37be42f827b48f5edf6656b0d9eaf521473ac80dff4b8503",
+   "believes": [
+    "Ayami Kojima, known for Castlevania art, drew the two protagonists of Bloodstained: The Scarlet Engagement",
+    "Kojima is working with Koji Igarashi again",
+    "The game is due in 2027 on PS5, Xbox Series X|S and PC",
+    "Game Informer is the source and the footage is from 505 Games"
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 3.0s-20.5s",
+     "text": "Game footage only; Kojima's key art is never shown",
+     "why": "The story is about the illustration, but the footage is credited to 505 Games and is clearly 3D game footage, so it is not mistaken for the art."
+    },
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 10.5s",
+     "text": "Faint in-progress gameplay notice baked into the footage, on a painted-style dragon scene",
+     "why": "Small, partly legible trailer watermark; it does not change the story."
+    },
+    {
+     "kind": "graphic",
+     "severity": "minor",
+     "where": "frame 5.5s and 8.0s",
+     "text": "A small dark-red object or detail at the character's raised hand (5.5s); a pinkish-red monster being hit with a damage number (8.0s)",
+     "why": "Inspected at frame resolution: no identifiable blood splash, wound or gore. These read as a held item or glove detail and a fantasy enemy with combat effects."
+    }
+   ],
+   "result": "approved"
+  }
+ ],
+ "approval": {
+  "id": "fv-6c12b3584b-2ccee9",
+  "sha": "6c12b3584b96a9cffcde7901f1556870b60f72b3e575e6d7ec2aac877d44e857",
+  "cap_hash": "2ccee9841de397fb37be42f827b48f5edf6656b0d9eaf521473ac80dff4b8503",
+  "file": "cards/2026-12/bloodstained-kojima-key-art-reel-v2.mp4",
+  "at": "2026-12-22T23:39:37Z",
+  "by": "sonnet-fv-bl1"
+ }
+}

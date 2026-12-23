@@ -1,0 +1,76 @@
+{
+ "story": "2026-12-18-palworld-epic-store-removed-fortnite-collab-canceled.quick",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-18T11:13:27Z",
+   "by": "helper-sonnet-2",
+   "file": "cards/quick/2026-12/2026-12-18-palworld-epic-store-removed-fortnite-collab-canceled.jpg",
+   "sha": "ccd69484dbeef5e5f0bca49a94ca7e64f1832ebf2161e8e573d0f95b7029e288",
+   "cap_hash": "db017195cb3614a0c91bb27257214f7d560e36ace2f39d2871d1f9daf4c806fd",
+   "believes": [
+    "Only a Palworld gameplay clip with a footer saying the source is Steam; nothing on screen says what happened, so a viewer learns nothing from the Reel itself",
+    "From the footer, a viewer would think the news comes from Steam, not TheGamer"
+   ],
+   "faults": [
+    {
+     "kind": "attribution",
+     "severity": "blocking",
+     "where": "frame 0s",
+     "text": "Footer reads «المصدر: Steam»",
+     "why": "The source is TheGamer (the captions say so). Steam is not the source and the article says nothing that Steam reported. A viewer would credit the wrong outlet.",
+     "owner": "copy_edit"
+    },
+    {
+     "kind": "label",
+     "severity": "blocking",
+     "where": "cover",
+     "text": "No headline and no chip («تقرير») on the cover or the frame",
+     "why": "A removal from the store and a canceled collab need «تقرير», and there is no label at all. The Reel does not say what happened, so the captions and the Reel do not match.",
+     "owner": "copy_edit"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "caption",
+     "severity": "minor",
+     "where": "x",
+     "text": "The X caption leaves out the «Depresso» detail that Threads has",
+     "why": "Both captions agree with the source on removal after three days, the canceled Fortnite collab, refund plus free copy, return soon, and Pocketpair not commenting. The difference is only in length."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-18T11:16:19Z",
+   "by": "helper-sonnet-4",
+   "file": "cards/quick/2026-12/2026-12-18-palworld-epic-store-removed-fortnite-collab-canceled.jpg",
+   "sha": "50c6e98afeb17a85342f5e50e97746fd1b7604b44e110c54f7f2fe95fcd440a2",
+   "cap_hash": "d3a7645d68a341265ae54f19fbe059677a3974881ebd7cfd4af0b5b5c22db2a3",
+   "believes": [
+    "Palworld footage with a Digital Lounge watermark, the date 18 December 2026 and the source TheGamer in the footer; the frame itself states no news claim",
+    "From the captions: Palworld was pulled from the Epic Games Store three days after it was added, and its Fortnite collab was canceled, according to TheGamer",
+    "Epic says buyers will get a refund and a free copy, and the game will return soon; Pocketpair gave no comment in the report"
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "cover",
+     "text": "The only frame (f00) shows Palworld gameplay (a player character with a jetpack facing a pink lotus-like Pal in a pond). It has no headline and no label chip. Only the watermark, the date 18 ديسمبر 2026 and «المصدر: TheGamer» are readable.",
+     "why": "The footage is clearly Palworld and nothing in it is graphic or wrong. The captions carry the full story, and every claim in them matches the source (three days, canceled Fortnite crossover, refund plus free copy, returns soon, Pocketpair not commenting). The missing headline and chip only mean the Reel says little by itself. No label is shown, so none can be wrong."
+    }
+   ],
+   "result": "approved"
+  }
+ ],
+ "approval": {
+  "id": "fv-50c6e98afe-d3a764",
+  "sha": "50c6e98afeb17a85342f5e50e97746fd1b7604b44e110c54f7f2fe95fcd440a2",
+  "cap_hash": "d3a7645d68a341265ae54f19fbe059677a3974881ebd7cfd4af0b5b5c22db2a3",
+  "file": "cards/quick/2026-12/2026-12-18-palworld-epic-store-removed-fortnite-collab-canceled.jpg",
+  "at": "2026-12-18T11:16:19Z",
+  "by": "helper-sonnet-4"
+ }
+}

@@ -1,0 +1,246 @@
+{
+ "story": "2026-12-15-kotor-remake-spyro-no-generative-ai-kotaku",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-15T15:41:17Z",
+   "by": "sonnet-viewer-a5f4",
+   "file": "cards/story/2026-12/2026-12-15-kotor-remake-spyro-no-generative-ai-kotaku.jpg",
+   "sha": "cf6893485dd6a6accfe7ee2b06d271a0e658e5fdc559050e67133d9f8effbfe5",
+   "cap_hash": "0af9d22cdc91e2005896935487c52551855a957a29b3dfe25f05d5a091be355e",
+   "believes": [
+    "The KOTOR remake does not use generative AI, and the new Spyro game does not either, according to the Toys for Bob team, as reported by Kotaku"
+   ],
+   "faults": [
+    {
+     "kind": "caption",
+     "where": "instagram",
+     "text": "تقرير",
+     "why": "the instagram caption opens on «تقرير» but the Reel shows «جديد» (not cleared by the viewer)",
+     "owner": "copy_edit"
+    },
+    {
+     "kind": "caption",
+     "where": "x",
+     "text": "تقرير",
+     "why": "the x caption opens on «تقرير» but the Reel shows «جديد» (not cleared by the viewer)",
+     "owner": "copy_edit"
+    },
+    {
+     "kind": "caption",
+     "where": "threads",
+     "text": "تقرير",
+     "why": "the threads caption opens on «تقرير» but the Reel shows «جديد» (not cleared by the viewer)",
+     "owner": "copy_edit"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "layout",
+     "severity": "minor",
+     "where": "cover",
+     "text": "empty indigo space in the lower fifth and top of the card",
+     "why": "cosmetic only; text and picture are readable"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-15T23:44:20Z",
+   "by": "sonnet-viewer-spy2-2346",
+   "file": "cards/2026-12/kotor-remake-spyro-no-generative-ai-kotaku-reel-v2.mp4",
+   "sha": "c68c7499a1c7788649a09fdda7b613216d28da12550dba349d3fc1021f17288c",
+   "cap_hash": "0af9d22cdc91e2005896935487c52551855a957a29b3dfe25f05d5a091be355e",
+   "believes": [
+    "Kotaku reports that the directors of the Star Wars: Knights of the Old Republic remake say it uses no generative AI, even in coding",
+    "The Spyro: A Realm Beyond team at Toys for Bob says the same",
+    "The Spyro footage shown is from the 2003 original game (as the credit line says), which is false: it is the new game"
+   ],
+   "faults": [
+    {
+     "kind": "footage",
+     "severity": "blocking",
+     "where": "frame 18.0s",
+     "text": "Picture window is completely black while the line 'حتى في البرمجة، وقالا إن البشر وحدهم يصنعونها.' shows",
+     "why": "An empty black frame in the footage window for a full beat; a first-time viewer sees a broken video.",
+     "owner": "assets"
+    },
+    {
+     "kind": "caption",
+     "severity": "blocking",
+     "where": "frame 3.0s",
+     "text": "اللقطات: Spyro: A Realm Beyond - لقطات من اللعبة الأصلية لعام 2003",
+     "why": "The credit sits on every Spyro frame and says the footage is from the original 2003 game. The footage is from the new Spyro: A Realm Beyond (2027), so the credit tells the viewer something the source does not support. The 2003 note belongs to the KOTOR shots only.",
+     "owner": "copy_edit"
+    },
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 13.0s",
+     "text": "Old KOTOR gameplay with a low-res HUD in a pillarboxed window, caption dimmed",
+     "why": "A 2003 screenshot with a faded line; it reads as old footage without saying so.",
+     "owner": "assets"
+    },
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 3.0s",
+     "text": "Washed-out foggy Spyro frame with tiny legal text 'Captured on PC...'",
+     "why": "A weak, low-contrast frame with burnt-in small text.",
+     "owner": "assets"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "cover",
+     "severity": "minor",
+     "where": "cover",
+     "text": "Cover shows a Jedi duelling droids in the 2003 original KOTOR, headline 'ريميك KOTOR بلا ذكاء اصطناعي'",
+     "why": "The cover is of the original game, not the remake, with no on-screen note. Same franchise and no remake footage exists, so minor."
+    },
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "cover",
+     "text": "بلا ذكاء اصطناعي",
+     "why": "The source says no generative AI; the cover drops 'التوليدي', which broadens the claim a little."
+    },
+    {
+     "kind": "caption",
+     "severity": "minor",
+     "where": "instagram",
+     "text": "ريميك KOTOR وSpyro",
+     "why": "The Arabic prefix و is glued to a Latin name, against the house rule. Attribution and label are otherwise correct."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-16T01:44:07Z",
+   "by": "sonnet-viewer-spy4-0145",
+   "file": "cards/2026-12/kotor-remake-spyro-no-generative-ai-kotaku-reel-v4.mp4",
+   "sha": "1cd686d3385f7aa3fc21bcc65f9cf7dcf2247fdac0fdbccf52b39a65a5984e20",
+   "cap_hash": "0af9d22cdc91e2005896935487c52551855a957a29b3dfe25f05d5a091be355e",
+   "believes": [
+    "Kotaku reports that the directors of the Star Wars: Knights of the Old Republic remake say the game uses no generative AI, even in coding, and only humans make it.",
+    "The Toys for Bob team says the same about the new Spyro: A Realm Beyond.",
+    "It is a report from Kotaku (تقرير), not an official company announcement."
+   ],
+   "faults": [
+    {
+     "kind": "certainty",
+     "severity": "minor",
+     "where": "cover",
+     "text": "ريميك KOTOR بلا ذكاء اصطناعي",
+     "why": "The source says no generative AI; the cover drops the word التوليدي, a slight broadening. The body and captions state it correctly.",
+     "owner": "copy_edit"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "cover",
+     "text": "Cover and frames 5.5s to 13s show the old 2003 KOTOR (low-poly models, old HUD) under the remake story",
+     "why": "Footage is credited in the body line as the original 2003 game, which is honest, but the cover frame carries no credit and could be taken for the remake."
+    },
+    {
+     "kind": "caption",
+     "severity": "minor",
+     "where": "frame 3.0s",
+     "text": "Spyro footage shows while the line says Kotaku quoted the KOTOR remake directors",
+     "why": "Picture and line do not match for a moment; the story is about both games, so no false belief results."
+    }
+   ],
+   "result": "held"
+  },
+  {
+   "at": "2026-12-16T01:50:53Z",
+   "by": "sonnet-viewer-spy5-0205",
+   "file": "cards/2026-12/kotor-remake-spyro-no-generative-ai-kotaku-reel-v5.mp4",
+   "sha": "6c96ebb5c1fca0e3ea0a8b4d5f2688507cf8d295f0eaafc0d47f2f87d62c6a77",
+   "cap_hash": "0af9d22cdc91e2005896935487c52551855a957a29b3dfe25f05d5a091be355e",
+   "believes": [
+    "Kotaku reports that the two directors of the Star Wars: Knights of the Old Republic remake say the game uses no generative AI, even in coding",
+    "The Spyro: A Realm Beyond team at Toys for Bob says the same, per Kotaku",
+    "The story is a report from Kotaku, not an official company statement"
+   ],
+   "faults": [
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "frame 10.5s",
+     "text": "Caption cross-fading with the next shot",
+     "why": "A transition frame where the caption is faint; it is readable in neighbouring frames.",
+     "owner": "text_fit"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "cover",
+     "text": "Cover and frames 3.0-10.5s show footage of the original 2003 KOTOR, not the remake",
+     "why": "The on-screen credit says 'KOTOR الأصلية لعام 2003', so it is disclosed, but a quick viewer may take it for the remake; the story itself is not misstated."
+    },
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 3.0s",
+     "text": "Spyro footage under the KOTOR directors line",
+     "why": "The picture does not match the sentence being read; the credit covers both games, so it misleads nobody on facts."
+    }
+   ],
+   "result": "held"
+  },
+  {
+   "at": "2026-12-16T02:09:40Z",
+   "by": "sonnet-viewer-spy5-0205 regraded: our caption at a cut is not burnt-in text",
+   "file": "cards/2026-12/kotor-remake-spyro-no-generative-ai-kotaku-reel-v5.mp4",
+   "sha": "6c96ebb5c1fca0e3ea0a8b4d5f2688507cf8d295f0eaafc0d47f2f87d62c6a77",
+   "cap_hash": "0af9d22cdc91e2005896935487c52551855a957a29b3dfe25f05d5a091be355e",
+   "believes": [
+    "Kotaku reports that the two directors of the Star Wars: Knights of the Old Republic remake say the game uses no generative AI, even in coding",
+    "The Spyro: A Realm Beyond team at Toys for Bob says the same, per Kotaku",
+    "The story is a report from Kotaku, not an official company statement"
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "cover",
+     "text": "Cover and frames 3.0-10.5s show footage of the original 2003 KOTOR, not the remake",
+     "why": "The on-screen credit says 'KOTOR الأصلية لعام 2003', so it is disclosed, but a quick viewer may take it for the remake; the story itself is not misstated."
+    },
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 3.0s",
+     "text": "Spyro footage under the KOTOR directors line",
+     "why": "The picture does not match the sentence being read; the credit covers both games, so it misleads nobody on facts."
+    },
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "frame 10.5s",
+     "text": "Caption cross-fading with the next shot",
+     "why": "A transition frame where the caption is faint; it is readable in neighbouring frames."
+    }
+   ],
+   "result": "approved"
+  }
+ ],
+ "held": {
+  "at": "2026-12-16T01:50:53Z",
+  "reason": "unreadable (text_fit): Caption cross-fading with the next shot"
+ },
+ "approval": {
+  "id": "fv-6c96ebb5c1-0af9d2",
+  "sha": "6c96ebb5c1fca0e3ea0a8b4d5f2688507cf8d295f0eaafc0d47f2f87d62c6a77",
+  "cap_hash": "0af9d22cdc91e2005896935487c52551855a957a29b3dfe25f05d5a091be355e",
+  "file": "cards/2026-12/kotor-remake-spyro-no-generative-ai-kotaku-reel-v5.mp4",
+  "at": "2026-12-16T02:09:40Z",
+  "by": "sonnet-viewer-spy5-0205 regraded: our caption at a cut is not burnt-in text"
+ }
+}

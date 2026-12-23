@@ -1,0 +1,105 @@
+{
+ "name": "diablo-turns-30-dec-31",
+ "out": "cards/2026-12/diablo-turns-30-dec-31-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "no ledger search recorded: python3 newsroom/ledger.py find <words> --record 2026-12-31-diablo-turns-30"
+  },
+  {
+   "stage": "build gate",
+   "detail": "story file: \"source_type\" missing"
+  },
+  {
+   "stage": "build gate",
+   "detail": "story file: \"footage\" missing"
+  },
+  {
+   "stage": "build gate",
+   "detail": "story file: \"beat\" missing"
+  },
+  {
+   "stage": "build gate",
+   "detail": "story file: \"subject_person\" missing: null, or {\"name\", \"role\", \"photo_source\"} when a person is the subject (adv-20261111-person-stories-gate)"
+  },
+  {
+   "stage": "build gate",
+   "detail": "stills job: footage first. Add \"stills_reason\": {\"why\": sales | business | people | delay | outage | no_footage, \"tried\": [footage sources looked at]} or use official footage"
+  },
+  {
+   "stage": "build gate",
+   "detail": "reel_check missing: fill newsroom/reel-check.md into the job as \"reel_check\""
+  },
+  {
+   "stage": "pace",
+   "detail": "pace: nothing changes for 4.2 s at 3.6 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
+  },
+  {
+   "stage": "source quality",
+   "detail": "source quality:\n  d30-keyart.jpg: a still enlarged 3.1x to fill 9:16; find a larger image or name the copies checked in lowres_ok"
+  },
+  {
+   "stage": "still zoom",
+   "detail": "d30-keyart.jpg: a still enlarged 3.1x to fill 9:16; find a larger image or name the copies checked in lowres_ok"
+  },
+  {
+   "stage": "credit",
+   "detail": "credit ladder step 6 (two lines): «المصدر: بليزارد (Blizzard) · الصور: لقطات رسمية من Diablo IV · ولقطات من Diablo» -> «المصدر: بليزارد (Blizzard) / الصور: لقطات رسمية من Diablo IV · اللقطات: Diablo» at 40 px"
+  },
+  {
+   "stage": "lifeless",
+   "detail": "lifeless score 56.2 (still_share 0.75, longest still 3.8 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "text",
+   "slot": "line 1",
+   "step": "a",
+   "why": "1.6 s of 4.1 s: shot 1 lengthened by 2.64 s"
+  }
+ ],
+ "job_to_pass_min": 5.1,
+ "at": "2026-12-13T07:51:54Z",
+ "findings": [],
+ "notes": [
+  "length 18.6 s before the end card (target 12 to 20 s)",
+  "pace: nothing changes for 4.2 s at 3.6 (change every 4 s)",
+  "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
+  "render_job: lifeless: {\"score\": 56.2, \"still_share\": 0.75, \"longest_still\": 3.8, \"cuts_per_10s\": 1.53, \"held_under_text\": 0.056, \"secs\": 19.6, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}"
+ ],
+ "autofixed": [],
+ "job_sha": "2a5077485fea6b70ca524b65c52117433d66eb23",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": null,
+  "max_zoom": 3.1,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": null,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/diablo-turns-30-dec-31-look-1.jpg",
+  "cards/2026-12/diablo-turns-30-dec-31-look-2.jpg",
+  "cards/2026-12/diablo-turns-30-dec-31-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:retro (on this day piece built on official stills (the Story Trailer has no clean stretch for a vertical cut): our retro bed)",
+ "shot_read": null,
+ "stations": {},
+ "job_path": "jobs/done/diablo-turns-30-dec-31.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.12,
+  "fetch": 0.16,
+  "shots": 0.06,
+  "checks": 0.02,
+  "render": 3.83,
+  "after": 0.23,
+  "upload": 0.08,
+  "job": 4.32
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "job": "hoshin-engi-resurrection-second-trailer-jump-festa-r2",
+ "at": "2026-12-21T03:19:04Z",
+ "run": "50720182165",
+ "verdict": "fail",
+ "findings": [
+  {
+   "check": "render",
+   "detail": "response = self.parent.error("
+  },
+  {
+   "check": "render",
+   "detail": "File \"/home/runner/.local/share/uv/python/cpython-3.11.17-linux-x86_64-gnu/lib/python3.11/urllib/request.py\", line 563, in error"
+  },
+  {
+   "check": "render",
+   "detail": "File \"/home/runner/.local/share/uv/python/cpython-3.11.17-linux-x86_64-gnu/lib/python3.11/urllib/request.py\", line 643, in http_error_default"
+  },
+  {
+   "check": "render",
+   "detail": "raise HTTPError(req.full_url, code, msg, hdrs, fp)"
+  },
+  {
+   "check": "render",
+   "detail": "urllib.error.HTTPError: HTTP Error 404: Not Found"
+  }
+ ],
+ "quick_only": false,
+ "reason": "response = self.parent.error(; File \"/home/runner/.local/share/uv/python/cpython-3.11.17-linux-x86_64-gnu/lib/python3.11/urllib/request.py\", line 563, in error; File \"/home/runner/.local/share/uv/python/cpython-3.11.17-linux-x86_64-gnu/lib/python3.11/urllib/request.py\", line 643, in http_error_default; raise HTTPError(req.full_url, code, msg, hdrs, fp); urllib.error.HTTPError: HTTP Error 404: Not "
+}

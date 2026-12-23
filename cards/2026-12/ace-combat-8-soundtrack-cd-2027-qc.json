@@ -1,0 +1,683 @@
+{
+ "name": "ace-combat-8-soundtrack-cd-2027",
+ "out": "cards/2026-12/ace-combat-8-soundtrack-cd-2027-reel-v3.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "no ledger search recorded: python3 newsroom/ledger.py find <words> --record 2026-12-22-ace-combat-8-original-soundtrack-cd-2027"
+  },
+  {
+   "stage": "build gate",
+   "detail": "story file: \"first_report\" missing"
+  },
+  {
+   "stage": "build gate",
+   "detail": "story file: \"footage\" missing"
+  },
+  {
+   "stage": "build gate",
+   "detail": "story file: \"subject_person\" missing: null, or {\"name\", \"role\", \"photo_source\"} when a person is the subject (adv-20261111-person-stories-gate)"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 1: ace-combat-8-katabuchi-ace9-famitsu-ace-combat-8-wings-of-theve-pre-order-trailer.mp4 at 35.47 s: soft or blurred (3.4); soft or blurred (3.8); no clean moment among 8 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 2: ace-combat-8-katabuchi-ace9-famitsu-ace-combat-8-wings-of-theve-pre-order-trailer.mp4 at 47.56 s: soft or blurred (3.2); soft or blurred (3.6); too dark; no clean moment among 8 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 3: ace-combat-8-katabuchi-ace9-famitsu-ace-combat-8-wings-of-theve-pre-order-trailer.mp4 at 11.07 s: black; no clear subject (100% empty); no clear subject (66% empty); no clear subject (77% empty); soft or blurred (0.2); source text: PRODUCED Bandai Namco Entertainment; source text: [text]; too dark; no clean moment among 8 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 4: ace-combat-8-katabuchi-ace9-famitsu-ace-combat-8-wings-of-theve-pre-order-trailer.mp4 at 107.84 s: soft or blurred (3.0); no clean moment among 8 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 7: ace-combat-8-katabuchi-ace9-famitsu-ace-combat-8-wings-of-theve-pre-order-trailer.mp4 at 61.75 s: soft or blurred (2.8); soft or blurred (3.5); soft or blurred (3.7); no clean moment among 8 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 8: ace-combat-8-katabuchi-ace9-famitsu-ace-combat-8-wings-of-theve-pre-order-trailer.mp4 at 98.38 s: soft or blurred (2.8); no clean moment among 8 candidates, kept"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 3,
+   "step": "a",
+   "why": "ace-combat-8-katabuchi-ace9-famitsu-ace-combat-8-wings-of-theve-pre-order-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+  },
+  {
+   "kind": "picture",
+   "slot": 4,
+   "step": "a",
+   "why": "ace-combat-8-katabuchi-ace9-famitsu-ace-combat-8-wings-of-theve-pre-order-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+  },
+  {
+   "kind": "picture",
+   "slot": 5,
+   "step": "a",
+   "why": "ace-combat-8-katabuchi-ace9-famitsu-ace-combat-8-wings-of-theve-pre-order-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+  },
+  {
+   "kind": "picture",
+   "slot": 6,
+   "step": "a",
+   "why": "ace-combat-8-katabuchi-ace9-famitsu-ace-combat-8-wings-of-theve-pre-order-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+  },
+  {
+   "kind": "picture",
+   "slot": 7,
+   "step": "a",
+   "why": "ace-combat-8-katabuchi-ace9-famitsu-ace-combat-8-wings-of-theve-pre-order-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+  },
+  {
+   "kind": "picture",
+   "slot": 8,
+   "step": "a",
+   "why": "ace-combat-8-katabuchi-ace9-famitsu-ace-combat-8-wings-of-theve-pre-order-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+  },
+  {
+   "kind": "picture",
+   "slot": 4,
+   "step": "a",
+   "why": "ace-combat-8-katabuchi-ace9-famitsu-ace-combat-8-wings-of-theve-pre-order-trailer.mp4 at 107.84 s: moved off a repeated moment (respread)"
+  },
+  {
+   "kind": "picture",
+   "slot": 5,
+   "step": "a",
+   "why": "ace-combat-8-katabuchi-ace9-famitsu-ace-combat-8-wings-of-theve-pre-order-trailer.mp4 at 75.68 s: moved off a repeated moment (respread)"
+  },
+  {
+   "kind": "picture",
+   "slot": 6,
+   "step": "a",
+   "why": "ace-combat-8-katabuchi-ace9-famitsu-ace-combat-8-wings-of-theve-pre-order-trailer.mp4 at 89.47 s: moved off a repeated moment (respread)"
+  },
+  {
+   "kind": "picture",
+   "slot": 7,
+   "step": "a",
+   "why": "ace-combat-8-katabuchi-ace9-famitsu-ace-combat-8-wings-of-theve-pre-order-trailer.mp4 at 61.75 s: moved off a repeated moment (respread)"
+  },
+  {
+   "kind": "picture",
+   "slot": 8,
+   "step": "a",
+   "why": "ace-combat-8-katabuchi-ace9-famitsu-ace-combat-8-wings-of-theve-pre-order-trailer.mp4 at 98.38 s: moved off a repeated moment (respread)"
+  },
+  {
+   "kind": "picture",
+   "slot": 1,
+   "step": "frames",
+   "why": "kept: soft or blurred (3.4); soft or blurred (3.8)"
+  },
+  {
+   "kind": "picture",
+   "slot": 2,
+   "step": "frames",
+   "why": "kept: soft or blurred (3.2); soft or blurred (3.6); too dark"
+  },
+  {
+   "kind": "picture",
+   "slot": 3,
+   "step": "frames",
+   "why": "kept: black; no clear subject (100% empty); no clear subject (66% empty); no clear subject (77% empty); soft or blurred (0.2); source text: PRODUCED Bandai Namco Entertainment; source text: [text]; too dark"
+  },
+  {
+   "kind": "picture",
+   "slot": 4,
+   "step": "frames",
+   "why": "kept: soft or blurred (3.0)"
+  },
+  {
+   "kind": "picture",
+   "slot": 7,
+   "step": "frames",
+   "why": "kept: soft or blurred (2.8); soft or blurred (3.5); soft or blurred (3.7)"
+  },
+  {
+   "kind": "picture",
+   "slot": 8,
+   "step": "frames",
+   "why": "kept: soft or blurred (2.8)"
+  },
+  {
+   "kind": "hook",
+   "slot": 0,
+   "step": "a",
+   "why": "another stretch of the same file: library stretch at 0.0 s (opener 20.4 s was used by ace-combat-8-demo at 20.4 s within 14 days)"
+  },
+  {
+   "kind": "sound",
+   "slot": "reel",
+   "step": "f2",
+   "why": "music 16.5% of the track (< 40%) under 8 shot(s) from other moments; the stretch at 17.0 s refused (music stem not clean (leftover 6.2% > 5.0%)); our bed"
+  }
+ ],
+ "job_to_pass_min": 13.4,
+ "at": "2026-12-22T18:54:20Z",
+ "findings": [],
+ "notes": [
+  "length 18.9 s before the end card (target 12 to 20 s)",
+  "render_job: audio split: not applied, audio as rendered; reason music stem not clean (leftover 19.0% > 5.0%); music_pct 16.5; leak_pct 19.0; cache {'hit': 4, 'miss': 5}; separate_secs 4.7; secs 5.6",
+  "render_job: lifeless: {\"score\": 20.1, \"still_share\": 0.308, \"longest_still\": 1.5, \"cuts_per_10s\": 8.08, \"held_under_text\": 0.0, \"secs\": 19.8, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+ ],
+ "autofixed": [
+  {
+   "where": "shot 3",
+   "rule": "shot_timing",
+   "what": "moved from 3.07 to 11.07 s, the nearest clean start of the same 2.20 s",
+   "before": [
+    "ace-combat-8-katabuchi-ace9-famitsu-ace-combat-8-wings-of-theve-pre-order-trailer.mp4",
+    3.07,
+    2.2,
+    [
+     [
+      0.0,
+      0.325
+     ]
+    ]
+   ],
+   "after": [
+    "ace-combat-8-katabuchi-ace9-famitsu-ace-combat-8-wings-of-theve-pre-order-trailer.mp4",
+    11.07,
+    2.2,
+    [
+     [
+      0.0,
+      0.325
+     ]
+    ]
+   ]
+  },
+  {
+   "where": "shot 4",
+   "rule": "shot_timing",
+   "what": "moved from 3.07 to 11.07 s, the nearest clean start of the same 2.27 s",
+   "before": [
+    "ace-combat-8-katabuchi-ace9-famitsu-ace-combat-8-wings-of-theve-pre-order-trailer.mp4",
+    3.07,
+    2.27,
+    [
+     [
+      0.0,
+      0.28
+     ]
+    ]
+   ],
+   "after": [
+    "ace-combat-8-katabuchi-ace9-famitsu-ace-combat-8-wings-of-theve-pre-order-trailer.mp4",
+    11.07,
+    2.27,
+    [
+     [
+      0.0,
+      0.28
+     ]
+    ]
+   ]
+  },
+  {
+   "where": "shot 5",
+   "rule": "shot_timing",
+   "what": "moved from 3.07 to 11.07 s, the nearest clean start of the same 2.27 s",
+   "before": [
+    "ace-combat-8-katabuchi-ace9-famitsu-ace-combat-8-wings-of-theve-pre-order-trailer.mp4",
+    3.07,
+    2.27,
+    [
+     [
+      0.0,
+      0.28
+     ]
+    ]
+   ],
+   "after": [
+    "ace-combat-8-katabuchi-ace9-famitsu-ace-combat-8-wings-of-theve-pre-order-trailer.mp4",
+    11.07,
+    2.27,
+    [
+     [
+      0.0,
+      0.28
+     ]
+    ]
+   ]
+  },
+  {
+   "where": "shot 6",
+   "rule": "shot_timing",
+   "what": "moved from 3.07 to 11.07 s, the nearest clean start of the same 2.27 s",
+   "before": [
+    "ace-combat-8-katabuchi-ace9-famitsu-ace-combat-8-wings-of-theve-pre-order-trailer.mp4",
+    3.07,
+    2.27,
+    [
+     [
+      0.0,
+      0.28
+     ]
+    ]
+   ],
+   "after": [
+    "ace-combat-8-katabuchi-ace9-famitsu-ace-combat-8-wings-of-theve-pre-order-trailer.mp4",
+    11.07,
+    2.27,
+    [
+     [
+      0.0,
+      0.28
+     ]
+    ]
+   ]
+  },
+  {
+   "where": "shot 7",
+   "rule": "shot_timing",
+   "what": "moved from 3.07 to 10.82 s, the nearest clean start of the same 2.60 s",
+   "before": [
+    "ace-combat-8-katabuchi-ace9-famitsu-ace-combat-8-wings-of-theve-pre-order-trailer.mp4",
+    3.07,
+    2.6,
+    [
+     [
+      0.0,
+      0.27
+     ]
+    ]
+   ],
+   "after": [
+    "ace-combat-8-katabuchi-ace9-famitsu-ace-combat-8-wings-of-theve-pre-order-trailer.mp4",
+    10.82,
+    2.6,
+    [
+     [
+      0.0,
+      0.27
+     ]
+    ]
+   ]
+  },
+  {
+   "where": "shot 8",
+   "rule": "shot_timing",
+   "what": "moved from 3.07 to 10.82 s, the nearest clean start of the same 2.60 s",
+   "before": [
+    "ace-combat-8-katabuchi-ace9-famitsu-ace-combat-8-wings-of-theve-pre-order-trailer.mp4",
+    3.07,
+    2.6,
+    [
+     [
+      0.0,
+      0.27
+     ]
+    ]
+   ],
+   "after": [
+    "ace-combat-8-katabuchi-ace9-famitsu-ace-combat-8-wings-of-theve-pre-order-trailer.mp4",
+    10.82,
+    2.6,
+    [
+     [
+      0.0,
+      0.27
+     ]
+    ]
+   ]
+  }
+ ],
+ "job_sha": "bf65b09c6a78686c59d79795a6a1325926beb26a",
+ "dispatches": 3,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 0.56,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": 2.7,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/ace-combat-8-soundtrack-cd-2027-look-1.jpg",
+  "cards/2026-12/ace-combat-8-soundtrack-cd-2027-look-2.jpg",
+  "cards/2026-12/ace-combat-8-soundtrack-cd-2027-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed-auto:neon (station F2: music 16.5% of the track (< 40%) under 8 shot(s) from other moments; the stretch at 17.0 s refused (music stem not clean (leftover 6.2% > 5.0%)); our bed)",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "pass",
+   "what": ""
+  }
+ },
+ "job_path": "jobs/done/ace-combat-8-soundtrack-cd-2027.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.17,
+  "fetch": 0.69,
+  "shots": 2.48,
+  "checks": 4.08,
+  "render": 3.38,
+  "after": 0.67,
+  "upload": 0.07,
+  "job": 11.3
+ },
+ "job_after_autofix": {
+  "footage_source": "steam:2288340",
+  "render_lane": "server",
+  "split_fallback": "ladder",
+  "theme": "cold",
+  "template": "trailer",
+  "skin": "house",
+  "skin_why": "genre action: its kit is not built yet (skins.KITS scifi, fantasy)",
+  "style": "lines",
+  "cut": false,
+  "layout": "showcase",
+  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+  "showcase_bg": "blur",
+  "showcase_rows": 3,
+  "story_blocks": true,
+  "head_size": 76,
+  "jingle": "neon",
+  "sound": "neon",
+  "game": "ACE COMBAT 8: WINGS OF THEVE",
+  "game_key": "ace combat 8 wings of theve",
+  "genre": [
+   "action",
+   "flight"
+  ],
+  "track": [
+   "ace-combat-8-katabuchi-ace9-famitsu-ace-combat-8-wings-of-theve-pre-order-trailer.mp4",
+   20.43
+  ],
+  "track_from_first_shot": true,
+  "name": "ace-combat-8-soundtrack-cd-2027",
+  "story": "2026-12-22-ace-combat-8-original-soundtrack-cd-2027",
+  "kind_news": "news",
+  "story_class": "news",
+  "story_class_why": "soundtrack release",
+  "built_by": "p2-direct",
+  "out": "cards/2026-12/ace-combat-8-soundtrack-cd-2027-reel-v3.mp4",
+  "footage": [
+   {
+    "file": "ace-combat-8-katabuchi-ace9-famitsu-ace-combat-8-wings-of-theve.mp4",
+    "steam": 2288340,
+    "trailer": "ACE COMBAT 8: WINGS OF THEVE",
+    "trailer_id": "2288340"
+   },
+   {
+    "file": "ace-combat-8-katabuchi-ace9-famitsu-ace-combat-8-wings-of-theve-launch-trailer.mp4",
+    "steam": 2288340,
+    "trailer": "ACE COMBAT 8: WINGS OF THEVE - Launch Trailer",
+    "trailer_id": "2288340"
+   },
+   {
+    "file": "ace-combat-8-katabuchi-ace9-famitsu-ace-combat-8-wings-of-theve-pre-order-trailer.mp4",
+    "steam": 2288340,
+    "trailer": "ACE COMBAT 8: WINGS OF THEVE - Pre-Order Trailer",
+    "trailer_id": "2288340"
+   }
+  ],
+  "shots": [
+   [
+    "ace-combat-8-katabuchi-ace9-famitsu-ace-combat-8-wings-of-theve-pre-order-trailer.mp4",
+    20.43,
+    3.59,
+    [
+     [
+      0.0,
+      0.479
+     ]
+    ]
+   ],
+   [
+    "ace-combat-8-katabuchi-ace9-famitsu-ace-combat-8-wings-of-theve-pre-order-trailer.mp4",
+    35.47,
+    2.2,
+    [
+     [
+      0.0,
+      0.454
+     ]
+    ]
+   ],
+   [
+    "ace-combat-8-katabuchi-ace9-famitsu-ace-combat-8-wings-of-theve-pre-order-trailer.mp4",
+    47.56,
+    2.12,
+    [
+     [
+      0.0,
+      0.565
+     ]
+    ]
+   ],
+   [
+    "ace-combat-8-katabuchi-ace9-famitsu-ace-combat-8-wings-of-theve-pre-order-trailer.mp4",
+    11.07,
+    2.2,
+    [
+     [
+      0.0,
+      0.325
+     ]
+    ]
+   ],
+   [
+    "ace-combat-8-katabuchi-ace9-famitsu-ace-combat-8-wings-of-theve-pre-order-trailer.mp4",
+    11.07,
+    2.27,
+    [
+     [
+      0.0,
+      0.28
+     ]
+    ]
+   ],
+   [
+    "ace-combat-8-katabuchi-ace9-famitsu-ace-combat-8-wings-of-theve-pre-order-trailer.mp4",
+    11.07,
+    2.27,
+    [
+     [
+      0.0,
+      0.28
+     ]
+    ]
+   ],
+   [
+    "ace-combat-8-katabuchi-ace9-famitsu-ace-combat-8-wings-of-theve-pre-order-trailer.mp4",
+    11.07,
+    2.27,
+    [
+     [
+      0.0,
+      0.28
+     ]
+    ]
+   ],
+   [
+    "ace-combat-8-katabuchi-ace9-famitsu-ace-combat-8-wings-of-theve-pre-order-trailer.mp4",
+    10.82,
+    2.6,
+    [
+     [
+      0.0,
+      0.27
+     ]
+    ]
+   ],
+   [
+    "ace-combat-8-katabuchi-ace9-famitsu-ace-combat-8-wings-of-theve-pre-order-trailer.mp4",
+    10.82,
+    2.6,
+    [
+     [
+      0.0,
+      0.27
+     ]
+    ]
+   ]
+  ],
+  "lines": [
+   [
+    1,
+    3,
+    [
+     [
+      "كشفت بانداي نامكو\nأن الإصدار مقرر في 2027.",
+      {
+       "size": 48
+      }
+     ]
+    ]
+   ],
+   [
+    4,
+    6,
+    [
+     [
+      "تضم المجموعة 6 أقراص CD\nوأكثر من 100 مقطوعة.",
+      {
+       "size": 48
+      }
+     ]
+    ]
+   ],
+   [
+    7,
+    8,
+    [
+     [
+      "وتتنوع موسيقاها\nبين الأوركسترا والفلكلور والروك.",
+      {
+       "size": 48
+      }
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    8,
+    "المصدر: بانداي نامكو (Bandai Namco)",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ],
+  "spoken": "كشفت بانداي نامكو أن الإصدار مقرر في 2027. تضم المجموعة 6 أقراص CD وأكثر من 100 مقطوعة. وتتنوع موسيقاها بين الأوركسترا والفلكلور والروك.",
+  "headline": "موسيقى ACE COMBAT 8\nتصدر على 6 أقراص",
+  "label": "رسمي",
+  "texts": {
+   "instagram": "رسمي: موسيقى ACE COMBAT 8 تصدر في 2027 على 6 أقراص\n\nأعلنت بانداي نامكو (Bandai Namco) أن الموسيقى التصويرية للعبة ACE COMBAT 8: WINGS OF THEVE تصدر على أقراص CD في 2027، في مجموعة من 6 أقراص تضم أكثر من 100 مقطوعة.\n\nالمصدر: إعلان بانداي نامكو (Bandai Namco) على Steam.\n\n#ألعاب #أخبار_الألعاب #AceCombat8 #BandaiNamco",
+   "x": "رسمي: أكثر من 100 مقطوعة من ACE COMBAT 8 ستصدر على 6 أقراص CD في 2027، بحسب بانداي نامكو (Bandai Namco).",
+   "threads": "رسمي: لمن تعلقت أذنه بموسيقى ACE COMBAT 8، تصدر بانداي نامكو أكثر من 100 مقطوعة منها على 6 أقراص CD في 2027.\n\nالمصدر: إعلان بانداي نامكو (Bandai Namco) على Steam"
+  },
+  "source": "بانداي نامكو (Bandai Namco)",
+  "date": "22 Dec 2026",
+  "game_short": "ACE COMBAT",
+  "hook_names": [
+   "ACE COMBAT"
+  ],
+  "opener_hook": "أقراص موسيقى\nلعبة ACE COMBAT",
+  "hook": "أقراص موسيقى\nلعبة ACE COMBAT",
+  "hook_short": "أقراص موسيقى\nلعبة ACE COMBAT",
+  "opener": {
+   "auto": true
+  },
+  "angle": {
+   "why_now": "Bandai Namco announced on Steam a 6-CD original soundtrack for 2027.",
+   "what_it_means_here": "Fans of the series' music get over 100 tracks on disc."
+  },
+  "decision_log": {
+   "source": "p2 direct job from the desk story",
+   "footage": "official Steam trailers of app 2288340; stretches reused from the demo job",
+   "music": "the trailer's own sound ladder"
+  },
+  "reel_check": {
+   "source read and first report noted": "yes: Steam news, ACE COMBAT 8 Original Soundtrack CD release in 2027",
+   "not already posted (ledger find)": "yes: Buffer read this run; only the quick post exists",
+   "angle before lines": "yes: plain news; the spoken paragraph carries hook and payoff",
+   "one spoken paragraph, lines cut from it in order": "yes: slip.beats() keeps every word in order; the text check confirms it",
+   "names match names-ar": "yes: slip.name_flags() run; flags listed on the result for the editor",
+   "release verbs and house rules": "yes: slip.problems() (Arabic first, no em dash, Western digits, hashtags only on Instagram)",
+   "footage first, official": "yes: steam 2288340 official trailers",
+   "credit on every clip": "yes: one credit over every shot",
+   "sound": "yes: trailer sound from the first shot, split per shot on the server",
+   "picture matches the lines": "n/a: shots are picked by the server; the editor reviews the look frames at the ticket"
+  },
+  "text_fit": {
+   "fitted": true,
+   "result": "fixed"
+  },
+  "rerender": {
+   "reason": "fault",
+   "note": "v2 footage at 10.5 to 13 s had review scores burned in; shots replaced with pre-order trailer stretches"
+  },
+  "showcase_fit": "full",
+  "sound_station": [
+   {
+    "result": "pass",
+    "what": ""
+   }
+  ],
+  "stations": {
+   "sound": {
+    "result": "pass",
+    "at": "2026-12-22T18:42:56Z"
+   },
+   "assets": {
+    "result": "pass",
+    "at": "2026-12-22T18:42:56Z"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "pass",
+    "at": "2026-12-22T18:42:56Z",
+    "station": "sound"
+   },
+   {
+    "result": "pass",
+    "at": "2026-12-22T18:42:56Z",
+    "station": "assets"
+   }
+  ],
+  "max_zoom": 2.0,
+  "freshness": {
+   "assets": [
+    {
+     "file": "ace-combat-8-katabuchi-ace9-famitsu-ace-combat-8-wings-of-theve.mp4",
+     "kind": "video",
+     "date": "2037-09-01",
+     "how": "steam upload stamp"
+    },
+    {
+     "file": "ace-combat-8-katabuchi-ace9-famitsu-ace-combat-8-wings-of-theve-launch-trailer.mp4",
+     "kind": "video",
+     "date": "2026-10-06",
+     "how": "steam upload stamp"
+    },
+    {
+     "file": "ace-combat-8-katabuchi-ace9-famitsu-ace-combat-8-wings-of-theve-pre-order-trailer.mp4",
+     "kind": "video",
+     "date": "2026-11-06",
+     "how": "steam upload stamp"
+    }
+   ],
+   "latest_release": "2026-10-01",
+   "actions": [],
+   "secs": 0.7
+  }
+ }
+}

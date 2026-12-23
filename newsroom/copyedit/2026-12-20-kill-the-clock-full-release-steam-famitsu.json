@@ -1,0 +1,94 @@
+{
+ "story": "2026-12-20-kill-the-clock-full-release-steam-famitsu",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-20T14:37:06Z",
+   "by": "sonnet-helper",
+   "hash_read": "900a0c7a939156182fe8f67061b436277161a923de26eea99b988d6faada3805",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "unsupported",
+     "field": "post_instagram",
+     "text": "وتضيف الفصلين الثالث والرابع",
+     "why": "The source says the game has 4 chapters in total and the story concludes in the full version, but never says chapters 3 and 4 are the added ones.",
+     "fix": ""
+    },
+    {
+     "kind": "unsupported",
+     "field": "post_x",
+     "text": "وتضيف الفصلين الثالث والرابع",
+     "why": "Same: which chapters are new is not stated in the source.",
+     "fix": ""
+    },
+    {
+     "kind": "unsupported",
+     "field": "post_threads",
+     "text": "وتضيف الفصلين الثالث والرابع",
+     "why": "Same: which chapters are new is not stated in the source.",
+     "fix": ""
+    },
+    {
+     "kind": "unsupported",
+     "field": "story_support",
+     "text": "تضيف الفصلين الثالث والرابع",
+     "why": "Same: which chapters are new is not stated in the source.",
+     "fix": ""
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-20T14:38:19Z",
+   "by": "sonnet-helper-2",
+   "hash_read": "900a0c7a939156182fe8f67061b436277161a923de26eea99b988d6faada3805",
+   "claims": 5,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-21T03:30:12Z",
+   "by": "helper-sonnet-ktc1",
+   "hash_read": "c0d76dff2f7628ef051fceedbb2510e1b310de9d9b60358c7332f46560dd45b3",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "attribution",
+     "field": "post_instagram",
+     "text": "صدرت النسخة الكاملة من Kill the Clock على Steam في 15 ديسمبر، بحسب صفحة اللعبة وفاميتسو",
+     "why": "The post credits both the game page and Famitsu for 15 December. Famitsu says 14 December (2026年12月14日正式リリース). Only the Steam page says 15 December. The sources conflict, and the Arabic hides the conflict and credits Famitsu with a date it does not give.",
+     "fix": ""
+    },
+    {
+     "kind": "quantity",
+     "field": "line1",
+     "text": "في 15 ديسمبر",
+     "why": "The date is stated flatly, but the sources disagree: Famitsu gives 14 December and Steam gives 15 December. The writer should either attribute the date to the Steam page or pick one date and say so. The same date appears in spoken, post_reel_x and post_reel_threads.",
+     "fix": ""
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-21T03:31:10Z",
+   "by": "helper-sonnet-ktc2",
+   "hash_read": "85d6c13dbaece8ee4da2adf292ff1c3d48d0cd05a3c5f2759e9ad7fd3d3a40be",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-85d6c13dbaec",
+  "hash": "85d6c13dbaece8ee4da2adf292ff1c3d48d0cd05a3c5f2759e9ad7fd3d3a40be",
+  "at": "2026-12-21T03:31:10Z",
+  "by": "helper-sonnet-ktc2",
+  "round": 4
+ }
+}

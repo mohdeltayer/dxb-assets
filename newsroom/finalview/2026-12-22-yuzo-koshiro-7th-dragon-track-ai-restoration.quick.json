@@ -1,0 +1,55 @@
+{
+ "story": "2026-12-22-yuzo-koshiro-7th-dragon-track-ai-restoration.quick",
+ "state": "sent_back",
+ "rounds": [
+  {
+   "at": "2026-12-22T09:14:12Z",
+   "by": "fv-koshiro",
+   "file": "cards/quick/2026-12/2026-12-22-yuzo-koshiro-7th-dragon-track-ai-restoration.jpg",
+   "sha": "780d1bb584c6ea95721b9e40d3492fbd2cce2b9c632a4bb9941061a3d82a8d59",
+   "cap_hash": "c5530acdbc7d9e9c5b69055391d03068c881fd3c1988b7ee69872b36b360e2e1",
+   "believes": [
+    "The story is about 7th Dragon III Code: VFD.",
+    "7th Dragon III is set to release on 15 October 2015 (large Japanese text), shown under a 22 December 2026 date.",
+    "Sega is the source of this news.",
+    "From the captions only: composer Yuzo Koshiro is using AI to remake a track he wrote for 7th Dragon about 18 years ago, because most of the old plug-ins no longer work (Automaton)."
+   ],
+   "faults": [
+    {
+     "kind": "wrong_game",
+     "severity": "blocking",
+     "where": "frame 0s",
+     "text": "7th Dragon III Code: VFD key art and logo",
+     "why": "The source is about the battle track 戦場-刀剣弾け散る from the original 7th Dragon, made around 2008. The picture is of a later, different entry in the series (2015).",
+     "owner": "assets"
+    },
+    {
+     "kind": "unsupported",
+     "severity": "blocking",
+     "where": "frame 0s",
+     "text": "2015年10月15日 発売決定!",
+     "why": "A large release-date announcement for another game. The source reports no release or announcement, only a track restoration experiment.",
+     "owner": "copy_edit"
+    },
+    {
+     "kind": "attribution",
+     "severity": "blocking",
+     "where": "frame 0s",
+     "text": "المصدر: سيغا",
+     "why": "The news comes from Koshiro's X posts as reported by Automaton, which the captions credit. Sega did not report or announce it. At most Sega owns the artwork, but the line reads as the news source.",
+     "owner": "copy_edit"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "frame 0s",
+     "text": "No Arabic headline or label chip on the only frame supplied",
+     "why": "Without the caption, the viewer cannot tell that the story is about Koshiro or AI."
+    }
+   ],
+   "result": "sent_back"
+  }
+ ]
+}

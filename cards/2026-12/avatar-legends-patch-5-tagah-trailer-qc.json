@@ -1,0 +1,279 @@
+{
+ "name": "avatar-legends-patch-5-tagah-trailer",
+ "out": "cards/2026-12/avatar-legends-patch-5-tagah-trailer-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "no ledger search recorded: python3 newsroom/ledger.py find <words> --record 2026-12-22-avatar-legends-patch-5-tagah-launch-trailer"
+  },
+  {
+   "stage": "build gate",
+   "detail": "story file: \"subject_person\" missing: null, or {\"name\", \"role\", \"photo_source\"} when a person is the subject (adv-20261111-person-stories-gate)"
+  },
+  {
+   "stage": "build gate",
+   "detail": "spoken: write \"spoken\": the story as one paragraph of 2 to 3 Arabic sentences told to a friend, then cut the lines from it in order (Mohammad, 15 Nov 2026)"
+  },
+  {
+   "stage": "shot scan",
+   "detail": "footage scan stopped at its cap (180 s); shots as written, automatic slots from the footage library or evenly spaced"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 0: avatar-legends-patch-5-tagah-trailer.mp4 at 0.0 s: source text: CLUDED WITH TAGAH CLUDED; source text: [text] [text] [text]; no clean moment among 0 candidates, kept"
+  },
+  {
+   "stage": "inside the file",
+   "detail": "shot 0: 0.0 -> 0.0 s (file 70.56 s)"
+  },
+  {
+   "stage": "pace",
+   "detail": "pace: nothing changes for 70.8 s at 0.0 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
+  },
+  {
+   "stage": "credit",
+   "detail": "credit ladder step 1 (full form): «المصدر: بلايستيشن (PlayStation)‏  ·  ‏22 ديسمبر 2026» -> «المصدر: بلايستيشن (PlayStation)‏ · ‏22 ديسمبر 2026» at 40 px"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 0,
+   "step": "frames",
+   "why": "kept: source text: CLUDED WITH TAGAH CLUDED; source text: [text] [text] [text]"
+  },
+  {
+   "kind": "picture",
+   "slot": 0,
+   "step": "d",
+   "why": "blocked (end slate): moved to avatar-legends-patch-5-tagah-trailer.mp4 at 0.0 s (past the blocked range)"
+  },
+  {
+   "kind": "text",
+   "slot": "reel",
+   "step": "a",
+   "why": "soft shade under line group(s) [0]: bright footage behind them"
+  }
+ ],
+ "job_to_pass_min": 7.7,
+ "at": "2026-12-22T07:27:52Z",
+ "findings": [],
+ "notes": [
+  "first frame: shot 0 avatar-legends-patch-5-tagah-trailer.mp4 starts at 0.0 s, the video at 3.02 s; its first 3.02 s are lost",
+  "length 70.8 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "pace: nothing changes for 70.8 s at 0.0 (change every 4 s)",
+  "render_job: audio split: not applied, audio as rendered; reason job sets audio_split false",
+  "render_job: lifeless: {\"score\": 36.2, \"still_share\": 0.196, \"longest_still\": 8.0, \"cuts_per_10s\": 2.1, \"held_under_text\": 0.0, \"secs\": 71.4, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+ ],
+ "autofixed": [
+  {
+   "where": "text fit",
+   "rule": "text_fit",
+   "what": "fallback: fallback: the fit left a line empty; the lines kept as written"
+  },
+  {
+   "where": "headline",
+   "rule": "text",
+   "what": "a Latin-only line joined to the line before",
+   "before": "وصل Tagah إلى\nAvatar Legends",
+   "after": "وصل Tagah إلى Avatar Legends"
+  }
+ ],
+ "job_sha": "cb27eb632e031db3b7d3aabdfbb0ea8454d29b2f",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 0.56,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": 1.78,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/avatar-legends-patch-5-tagah-trailer-look-1.jpg",
+  "cards/2026-12/avatar-legends-patch-5-tagah-trailer-look-2.jpg",
+  "cards/2026-12/avatar-legends-patch-5-tagah-trailer-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "trailer",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "pass",
+   "what": ""
+  }
+ },
+ "job_path": "jobs/done/avatar-legends-patch-5-tagah-trailer.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.12,
+  "fetch": 0.15,
+  "shots": 0.18,
+  "checks": 0.44,
+  "render": 4.89,
+  "after": 0.62,
+  "upload": 0.25,
+  "job": 6.3
+ },
+ "job_after_autofix": {
+  "name": "avatar-legends-patch-5-tagah-trailer",
+  "story": "2026-12-22-avatar-legends-patch-5-tagah-launch-trailer",
+  "game": "Avatar Legends: The Fighting Game",
+  "game_key": "avatar legends the fighting game",
+  "game_short": "Avatar Legends",
+  "genre": [
+   "fighting"
+  ],
+  "label": "رسمي",
+  "chip": "رسمي",
+  "kind_news": "trailer",
+  "render_lane": "server",
+  "skin": "house",
+  "headline": "وصل Tagah إلى Avatar Legends",
+  "source": "المصدر: بلايستيشن (PlayStation)",
+  "date": "2026-12-22",
+  "texts": {
+   "instagram": "رسمي: وصل المقاتل Tagah إلى Avatar Legends: The Fighting Game\n\nيضيف تحديث Patch 5.0 المقاتل Tagah منذ 21 ديسمبر. يمكن الحصول عليه مجانًا حتى 27 ديسمبر، ثم يصبح سعره 6.99 دولار.\n\nالمصدر: بلايستيشن (PlayStation)\n\n#ألعاب #أخبار_الألعاب #AvatarLegends #Avatar #PS5",
+   "x": "رسمي: وصل المقاتل Tagah إلى Avatar Legends: The Fighting Game مع تحديث Patch 5.0، ويمكن الحصول عليه مجانًا حتى 27 ديسمبر، ثم يصبح سعره 6.99 دولار.",
+   "threads": "رسمي: وصل المقاتل Tagah إلى Avatar Legends: The Fighting Game مع تحديث Patch 5.0، ويمكن الحصول عليه مجانًا حتى 27 ديسمبر، ثم يصبح سعره 6.99 دولار.\n\nالمصدر: بلايستيشن (PlayStation)",
+   "reel_x": "في هذا الفيديو: عرض تحديث Patch 5.0 للعبة Avatar Legends: The Fighting Game. يصل المقاتل Tagah مجانًا لمن يحصل عليه حتى 27 ديسمبر، ثم يصبح سعره 6.99 دولار.",
+   "reel_threads": "في هذا الفيديو: عرض تحديث Patch 5.0 للعبة Avatar Legends: The Fighting Game. يصل المقاتل Tagah مجانًا لمن يحصل عليه حتى 27 ديسمبر، ثم يصبح سعره 6.99 دولار.\n\nالمصدر: بلايستيشن (PlayStation)"
+  },
+  "jingle": "launch",
+  "footage": [
+   {
+    "file": "avatar-legends-patch-5-tagah-trailer.mp4",
+    "steam": 2424420,
+    "trailer": "Patch 5 Trailer",
+    "start": 0,
+    "seconds": 120,
+    "published": "2026-12-21"
+   }
+  ],
+  "reel_check": {
+   "source read and first report noted": "yes: PlayStation Blog 21 Dec and the Steam news post read",
+   "not already posted (ledger find)": "yes: handed over by the quick desk, nothing posted",
+   "angle before lines": "yes: the trailer itself",
+   "footage first, official": "yes: the game's Steam page trailer, uncut",
+   "credit on every clip": "yes: source on screen",
+   "sound": "yes: the trailer's own sound",
+   "release verbs and house rules": "yes: no em dash, Western digits",
+   "names match names-ar": "yes: Latin names as printed",
+   "picture matches the lines": "yes: no story lines"
+  },
+  "footage_source": "Steam store page, app 2424420, Patch 5 Trailer",
+  "story_class": "trailer",
+  "story_class_why": "trailer hand-over: the trailer itself, one uncut stretch, its own sound",
+  "built_by": "production-2",
+  "template": "trailer",
+  "theme": "spectacle",
+  "style": "lines",
+  "cut": false,
+  "shots": [
+   [
+    "avatar-legends-patch-5-tagah-trailer.mp4",
+    0.0,
+    70.8,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ]
+  ],
+  "lines": [
+   [
+    0,
+    0,
+    [
+     [
+      " ",
+      {}
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    0,
+    "المصدر: بلايستيشن (PlayStation)",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ],
+  "track": [
+   "avatar-legends-patch-5-tagah-trailer.mp4",
+   0.0
+  ],
+  "track_from_first_shot": true,
+  "audio_split": false,
+  "speech_keep": false,
+  "sfx_ok": "one uncut stretch, picture and sound from the same seconds",
+  "layout": "showcase",
+  "showcase_reason": "trailer hand-over: the trailer at its own width, uncut and uncropped (Mohammad, 22 Dec 2026)",
+  "showcase_bg": "blur",
+  "showcase_fit": "full",
+  "showcase_rows": 3,
+  "head_size": 76,
+  "max_zoom": 2.0,
+  "opener": {
+   "auto": true
+  },
+  "opener_hook": "وصل Tagah إلى\nAvatar Legends",
+  "hook_short": "وصل Tagah إلى\nAvatar Legends",
+  "game_aliases": [
+   "Avatar Legends: The Fighting Game",
+   "Avatar Legends"
+  ],
+  "person_photo": "none",
+  "subject_person": null,
+  "out": "cards/2026-12/avatar-legends-patch-5-tagah-trailer-reel-v1.mp4",
+  "note": "Trailer hand-over (quick desk, 07:13Z): the Patch 5.0 trailer uncut with its own sound, no story lines under the video.",
+  "cut_ok": [
+   [
+    "avatar-legends-patch-5-tagah-trailer.mp4",
+    0.0,
+    "the whole trailer runs as one uncut stretch; its own scene cuts are part of the trailer"
+   ]
+  ],
+  "drift_ok": [
+   [
+    "avatar-legends-patch-5-tagah-trailer.mp4",
+    0.0,
+    "the whole trailer runs as one uncut stretch; its own scene cuts are part of the trailer"
+   ]
+  ],
+  "letterbox_ok": [
+   [
+    "avatar-legends-patch-5-tagah-trailer.mp4",
+    0.0,
+    "the whole trailer runs as one uncut stretch; its own scene cuts are part of the trailer"
+   ]
+  ],
+  "text_fit": {
+   "fitted": true,
+   "result": "fallback"
+  },
+  "stations": {
+   "text_fit": {
+    "result": "fallback",
+    "at": "2026-12-22T07:21:20Z",
+    "what": "fallback: the fit left a line empty; the lines kept as written"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "fallback",
+    "at": "2026-12-22T07:21:20Z",
+    "what": "fallback: the fit left a line empty; the lines kept as written",
+    "station": "text_fit"
+   }
+  ]
+ }
+}

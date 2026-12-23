@@ -1,0 +1,256 @@
+{
+ "name": "oneshot-pancake-episode-r2",
+ "out": "cards/2026-12/oneshot-pancake-episode-r2-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "story file: \"subject_person\" missing: null, or {\"name\", \"role\", \"photo_source\"} when a person is the subject (adv-20261111-person-stories-gate)"
+  },
+  {
+   "stage": "build gate",
+   "detail": "spoken: write \"spoken\": the story as one paragraph of 2 to 3 Arabic sentences told to a friend, then cut the lines from it in order (Mohammad, 15 Nov 2026)"
+  },
+  {
+   "stage": "build gate",
+   "detail": "reel_check has 6 answers; at least 8 lines of reel-check.md"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 0: oneshot-pancake-episode-gameplay.mp4 at 0.0 s: source text: Sett Exit Sett Exit; source text: THe pancake episope pancake; no clean moment among 0 candidates, kept"
+  },
+  {
+   "stage": "pace",
+   "detail": "pace: nothing changes for 54.6 s at 0.0 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
+  },
+  {
+   "stage": "lifeless",
+   "detail": "lifeless score 62.0 (still_share 0.735, longest still 3.6 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 0,
+   "step": "frames",
+   "why": "kept: source text: Sett Exit Sett Exit; source text: THe pancake episope pancake"
+  }
+ ],
+ "job_to_pass_min": 5.4,
+ "at": "2026-12-23T00:49:35Z",
+ "findings": [],
+ "notes": [
+  "length 54.6 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "pace: nothing changes for 54.6 s at 0.0 (change every 4 s)",
+  "source quality: oneshot-pancake-episode-gameplay.mp4: low bitrate 3.5 Mbps (floor 5.0 Mbps for 1920x1080 at 60 fps) (lowbit)",
+  "render_job: audio split: not applied, audio as rendered; reason job sets audio_split false",
+  "render_job: lifeless: {\"score\": 62.0, \"still_share\": 0.735, \"longest_still\": 3.6, \"cuts_per_10s\": 0.18, \"held_under_text\": 0.0, \"secs\": 55.5, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}"
+ ],
+ "autofixed": [
+  {
+   "where": "text fit",
+   "rule": "text_fit",
+   "what": "fallback: fallback: the fit left a line empty; the lines kept as written"
+  }
+ ],
+ "job_sha": "d5633aaa47c13beac586013fae32a09ba062fa19",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 0.56,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": 1.78,
+  "lowbit_shots": 1
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/oneshot-pancake-episode-r2-look-1.jpg",
+  "cards/2026-12/oneshot-pancake-episode-r2-look-2.jpg",
+  "cards/2026-12/oneshot-pancake-episode-r2-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "trailer",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "pass",
+   "what": ""
+  }
+ },
+ "job_path": "jobs/done/oneshot-pancake-episode-r2.json",
+ "stage_minutes": {
+  "queue": 0.13,
+  "setup": 0.12,
+  "fetch": 0.09,
+  "shots": 0.09,
+  "checks": 0.4,
+  "render": 3.1,
+  "after": 0.38,
+  "upload": 0.07,
+  "job": 4.07
+ },
+ "job_after_autofix": {
+  "render_lane": "server",
+  "skin": "house",
+  "jingle": "launch",
+  "template": "trailer",
+  "theme": "spectacle",
+  "style": "lines",
+  "cut": false,
+  "audio_split": false,
+  "speech_keep": false,
+  "sfx_ok": "one uncut stretch, picture and sound from the same seconds",
+  "layout": "showcase",
+  "showcase_bg": "blur",
+  "showcase_fit": "full",
+  "showcase_rows": 3,
+  "head_size": 76,
+  "person_photo": "none",
+  "built_by": "production-2",
+  "track_from_first_shot": true,
+  "story_class": "trailer",
+  "name": "oneshot-pancake-episode-r2",
+  "story": "2026-12-23-oneshot-pancake-episode-free-steam",
+  "game": "OneShot",
+  "game_key": "oneshot",
+  "game_short": "OneShot",
+  "genre": [
+   "adventure",
+   "indie"
+  ],
+  "label": "رسمي",
+  "chip": "رسمي",
+  "kind_news": "trailer",
+  "story_class_why": "trailer hand-over: the official trailer itself, one uncut stretch, its own sound",
+  "headline": "حلقة مجانية من لعبة OneShot",
+  "source": "المصدر: Future Cat Games",
+  "date": "2026-12-23",
+  "texts": {
+   "instagram": "رسمي: حلقة مجانية من لعبة OneShot على Steam\n\nأصبحت OneShot: The Pancake Episode متاحة مجانًا على Steam، احتفالًا بالذكرى العاشرة للعبة OneShot. وهي درس طبخ تفاعلي في مقهى OneShot Cafe، العالم الموازي الذي لا يموت فيه أحد، يشارك فيه Niko وصفة فطائر أمه مع الجميع.\n\nالمصدر: صفحة اللعبة على Steam\n\n#ألعاب #أخبار_الألعاب #OneShot #Steam",
+   "x": "رسمي: أصبحت OneShot: The Pancake Episode متاحة مجانًا على Steam، وهي درس طبخ تفاعلي يشارك فيه Niko وصفة فطائر أمه، احتفالًا بالذكرى العاشرة للعبة OneShot.",
+   "threads": "رسمي: أصبحت OneShot: The Pancake Episode متاحة مجانًا على Steam، وهي درس طبخ تفاعلي يشارك فيه Niko وصفة فطائر أمه، احتفالًا بالذكرى العاشرة للعبة OneShot.\n\nالمصدر: Future Cat Games\nhttps://store.steampowered.com/app/5628110/",
+   "reel_x": "رسمي: أصبحت OneShot: The Pancake Episode متاحة مجانًا على Steam، وهي درس طبخ تفاعلي يشارك فيه Niko وصفة فطائر أمه، احتفالًا بالذكرى العاشرة للعبة OneShot.",
+   "reel_threads": "رسمي: أصبحت OneShot: The Pancake Episode متاحة مجانًا على Steam، وهي درس طبخ تفاعلي يشارك فيه Niko وصفة فطائر أمه، احتفالًا بالذكرى العاشرة للعبة OneShot.\n\nالمصدر: Future Cat Games\nhttps://store.steampowered.com/app/5628110/"
+  },
+  "footage": [
+   {
+    "file": "oneshot-pancake-episode-gameplay.mp4",
+    "repo": "live/2026-12-23/oneshot-pancake-episode-gameplay.mp4",
+    "own_trailer": true,
+    "published": "2026-12-22",
+    "stream": true
+   }
+  ],
+  "shots": [
+   [
+    "oneshot-pancake-episode-gameplay.mp4",
+    0.0,
+    54.6,
+    [
+     [
+      0,
+      0.5
+     ]
+    ]
+   ]
+  ],
+  "lines": [
+   [
+    0,
+    0,
+    [
+     [
+      " ",
+      {}
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    0,
+    "المصدر: Future Cat Games",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ],
+  "track": [
+   "oneshot-pancake-episode-gameplay.mp4",
+   0.0
+  ],
+  "opener_hook": "حلقة مجانية\nمن OneShot",
+  "hook_short": "حلقة مجانية\nمن OneShot",
+  "showcase_reason": "the trailer itself at its own width, uncut (step 5B)",
+  "reel_check": {
+   "source read and first report noted": "yes: Steam page and Denfaminicogamer",
+   "not already posted (ledger find)": "yes: trailer hand-over, nothing live",
+   "footage first, official": "yes: the game's Steam trailer",
+   "sound": "yes: the trailer's own sound",
+   "credit on every clip": "yes",
+   "picture matches the lines": "yes: no story lines"
+  },
+  "out": "cards/2026-12/oneshot-pancake-episode-r2-reel-v1.mp4",
+  "footage_source": "Steam page \"OneShot: The Pancake Episode Gameplay Trailer\" (app 5628110), whole",
+  "hook": "حلقة مجانية\nمن OneShot",
+  "game_aliases": [
+   "OneShot",
+   "OneShot: The Pancake Episode"
+  ],
+  "cut_ok": [
+   [
+    "oneshot-pancake-episode-gameplay.mp4",
+    0.0,
+    "one uncut stretch of the trailer, its own scene cuts are part of it"
+   ]
+  ],
+  "drift_ok": [
+   [
+    "oneshot-pancake-episode-gameplay.mp4",
+    0.0,
+    "one uncut stretch of the trailer, its own scene cuts are part of it"
+   ]
+  ],
+  "letterbox_ok": [
+   [
+    "oneshot-pancake-episode-gameplay.mp4",
+    0.0,
+    "one uncut stretch of the trailer, its own scene cuts are part of it"
+   ]
+  ],
+  "frame_ok": [
+   [
+    "oneshot-pancake-episode-gameplay.mp4",
+    0.0,
+    "one uncut stretch of the trailer, its own scene cuts are part of it"
+   ]
+  ],
+  "decision_log": {
+   "shots": "the episode's own Steam trailer 0 to 54.6 s, uncut; replaces the v1 job that ran the main game's trailer",
+   "music": "the trailer's own sound"
+  },
+  "event_art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5628110/4e1e16137cd82630ab4643bc4a22bce96ac0f1a3/library_capsule_2x.jpg",
+  "text_fit": {
+   "fitted": true,
+   "result": "fallback"
+  },
+  "stations": {
+   "text_fit": {
+    "result": "fallback",
+    "at": "2026-12-23T00:45:20Z",
+    "what": "fallback: the fit left a line empty; the lines kept as written"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "fallback",
+    "at": "2026-12-23T00:45:20Z",
+    "what": "fallback: the fit left a line empty; the lines kept as written",
+    "station": "text_fit"
+   }
+  ]
+ }
+}

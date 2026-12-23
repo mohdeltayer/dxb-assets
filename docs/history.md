@@ -4744,3 +4744,345 @@ Replay: "Until Dawn 2 music v1" in ops/replay-set.json for assets and text_fit. 
 the 2x cap, the 1 and 7 Dec layout, the four hard stops. [Same picture, 12 Dec 2026]
 
 Why: Mohammad's order of 12 Dec after the Until Dawn 2 music v1 Reel. Count at the order: since 1 Dec, the Reels whose still pictures could be read (4 with three or more stills on screen) had one with three or more stills of the same artwork (this one); v2 built from the PlayStation Blog article's own pictures.
+
+## Cover crash fix, 13 Dec 2026
+Mohammad's covers round 2, item 1. Six Reels (007 First Light, Crossfire, Humankind II, Lords of the Fallen II, Game
+Pass January, The Witcher 4 wishlists) and earlier ones (Duskbloods, Professor Layton, Warframe, the GOTY Reel) went
+out with the body first: qc warnings read "opener: NameError: name 'W' is not defined" (band_frame, added 10 Dec for the
+2x band cover, used W and H that the module never defined); Rayman Legends Retold's cover stopped on «وXbox» (glued
+prefix). The 10 Dec TypeError (game_short as a list) was already fixed in build. Fix: band_frame reads reel.W and
+reel.H; _tidy spaces a one-letter prefix before a Latin word on the cover hook; render_job calls opener.safe_cover when
+build returns nothing and the Reel did not grow (the official picture whole on the template ground, the text layer, the
+jingle, joined ahead; never a frame of our own Reel); fresh_only leaves the story's own earlier covers out of the repeat
+rule (a rebuild keeps its art). Render replay 49020777055 on the ten latest jobs: 10 of 10 pass, every one with a cover
+(Game Pass, Witcher 4 wishlists, Humankind II, Lords of the Fallen II and 007 included).
+
+## Mode and feature names are not other games (12 Dec 2026, 21:45Z)
+Case: the Halo: Campaign Evolved Firefight Reel (render 2 of 2) ran four shots of Step Theater, an unrelated cartoon game, because the spoken «وضع المشاهدة Theater» was read as a second game and game_footage added its Steam trailer; Marathon's Deathmatch story fell the same way earlier that day. Both were dropped (footage). Fix: render_job.games_named skips a Latin name within two words after a mode, map or feature word, or after «كل». Replay of the last 10 jobs: 8 pass; Halo and Marathon reached qc and timed out at the replay's 15-minute cap with 35 replay jobs running (Halo times out on main as well).
+
+## No drop without a hard stop (13 Dec 2026)
+Case: no post from 22:30 Saturday to after 07:30 Sunday Dubai; Reels per day 31, 24, 12 (10 to 12 Dec). Overnight Halo
+Firefight (another game in four shots, then the two-render cap), Skull and Bones (hook_short dropped the 17, three
+stops) and the Xbox staff survey (footage pointed at a console page, slip.yml crashed on the resolver's SystemExit) were
+dropped; Wandering Sword stopped the same way as Skull and Bones at 04:11Z. Mohammad's order: only the four hard stops
+end a story. Code: textfit.complete_hook (fit_hook replaces an incomplete hook_short: the full hook, a complete short
+form, else the plain headline); slip.build catches the resolver's SystemExit and builds on official stills, else
+slip.quick_only; render_job.games_named (12 Dec) keeps mode and map names out of the added games. Process: a spent
+render budget, a story with nothing of its own game, and a report with no footage go out as a quick post; small and
+medium stories without footage go to the roundup tray; every hand-off story gets a recorded result.
+
+
+Text fit, long Latin names (13 Dec 05:20Z). Case: Wandering Sword failed the render's text check twice on the cover hook «تأجلت Wandering Sword» (21 characters), which the estimate (24 a line) passed and the 84 px font check refused. The estimate now counts each Latin letter 1.3 and a row with Latin fits at 24.5 weighted (textfit.LATIN_WEIGHT, LATIN_ROW_MAX), calibrated on four server checks: «تُتم سلسلة Mega Man», «لعبة The Witcher 4», «لعبة Wandering Sword» pass; «تأجلت Wandering Sword» fails. The story went out on «تأجل إصدار / لعبة Wandering Sword», checked by prerender mode text first.
+
+
+## Age picks the line, never the end (13 Dec 2026)
+
+Order (Mohammad, 13 Dec 2026): "nothing gets dropped ... Close the last gap: age." Until now a slip past 24 hours from its
+first report was marked dropped (reason old) by slipwatch.autoexpire, slip.age_problem and the line's date station.
+
+Built: templates/agelane.py (lane, order_key, official_stills, to_tray, to_quick, tray_sweep, replay). slip.build takes
+the lane (stills at 6 h left, the tray at 3 h, quick at 1 h or past); slipwatch.autoexpire sweeps open slips (a stalled
+or failed slip is sent once more at 6 h left; tray at 3 h; quick at 1 h) and the tray (1 h left, no roundup: quick);
+line.h_date records the move and slip.yml's result finishes the line record as quick_only or tray. station_date.order_key:
+Big before Small, then the shortest time left. stationstatus: moves_today on the date station. slip.yml and server-post
+commit the story files, the tray and the quick-post rows (merged, never copied over). Switch "no_drop_on_age".
+
+Replay (11 stories that ended "old", 10 to 12 Dec, ops/replay/agelane-fixture.json): 3 stills Reels (Back 4 Blood 2,
+Judas, Persona 6, on the game's own Steam stills at 6 h left), 6 to the tray then quick posts at 1 h left (GTA VI Online,
+007 First Light Doja Cat, Armored Core, Legolas, Project Sanguis, Spyro; the tray never held four at once; Legolas and
+Sanguis with no official image found, text only), 1 held by the duplicate station (Famitsu weekly DQM, the same game and
+topic published 10 Dec 14:15Z), 1 not picked up (KOTOR voice cast, first seen 38.9 h after its first report). Seven of
+the eleven had sat in "dispatched" with no slip.yml result to the end of their 24 hours (Game Awards night).
+
+
+## Nothing waits for a key (13 Dec 2026)
+The keys are the last part. Every station runs now without them (templates/keysless.py, finalfile.py):
+1. Schedule, through the session's Publer connector, first in every hourly and half-hourly run: `keysless.py backlog`
+   lists every Reel rendered (qc pass, 72 h) and not recorded as scheduled; each is read in Publer by the game's name
+   (a timed-out list is searched by name, then the records decide, one retry on the next run) and scheduled on
+   Instagram, X and Threads at the next free slot under ops/cadence.json, the Publer gate unchanged. A built Reel is
+   never left past one run with a readable Publer.
+2. Publish check, through the connector, every run: each passed slot reads Published on all three; a failed post is
+   rescheduled once, then reported with Publer's reason.
+3. Capture (slipwatch: every slip taken in, once, with its first report) and Final file (render-live and render, before
+   the commit: full decode, smear, the body's loudness at -14 LUFS under -1 dBTP with the end card untouched, length,
+   first frame; fixes by re-encode, re-level and a trimmed black lead-in; only broken video that cannot be fixed stops)
+   run on the server.
+4. The judgment stations (score, route, template, brief, facts, picture) are run by the session, one record per story
+   (`keysless.py judge` does the mechanical part; the session checks, fixes and logs). None sends a story back. Their
+   contract is keysless.JUDGES; with the model key they move to the server unchanged.
+5. The station board: all sixteen report from the story records, the render's qc.json and newsroom/stations/*.jsonl;
+   a station shows "not built" until built, "off" only when built and switched off.
+Switches: ops/cadence.json "stations" (capture, score, route, facts, template, brief, picture, final, publish_check).
+Unchanged: every check, the four hard stops, nothing dropped, the Reel layout, the five Block 1 stations, no keys or
+tokens in any chat or file. Replays: ops/replay/results/final.json (10 Reels) and judgment.json (19 stories).
+
+Replay results. Final file on the last 10 Reels scheduled: 6 fixed (bodies at -16 to -20 LUFS lifted to about -14: F3 does not reach the target on most Reels), 2 passed, 2 flagged (quiet bodies held by a -1 dBTP peak: Minecraft, Digimon, with a smear flag at 0.3 to 1.0 s on Digimon), no stop. A first version cut Minecraft to -20.7 LUFS through the peak rule; fixed before going on. Judgment stations on the 19 story files of 12 and 13 Dec: score 19 pass; route 13 pass, 6 fallback (stills or quick at their age, three not picked up); template 17 pass, 2 fixed; brief 12 pass, 7 fixed (hooks opening on a Latin name, spoken over three sentences, first person); facts 13 pass, 6 fixed (تقرير without «لم تؤكد», no first report); picture not read without --net.
+
+## One cover pattern, on (Mohammad, 13 Dec 2026)
+His "Yes, switch it on" on card prod-20261212-cover-one-pattern-samples (12 Dec 20:13Z) sat unacted for 15 hours; on
+13 Dec he ordered it carried out. ops/cadence.json "cover_one_pattern": true (templates/opener.py one_pattern, round 2
+logic, branch cover-one-pattern up to 799914b90). Every Reel opens on one official picture full screen, one clear subject,
+the hook in the empty area: no window, no blurred copy, no card behind the picture; never the body as the first frame (a
+failed cover falls back to the game's logo or name on our ground). Decisions closed the same day: (a) a cover picture may
+be enlarged up to 2.15x (opener.COVER_MAX_ZOOM) so Steam's 600x900 portrait art fills; covers only, the 2x cap stays for
+everything else; (b) voiced Reels open on the same cover (render_job.default_layout; the voice and captions move by the
+cover's length); (c) the crash fix stays as merged. Platform chips: none on the cover (most jobs carry no platform list, so
+"on every game Reel" could not hold); they stay under the header in the body. A finished Reel's cover can be rebuilt
+alone, the body untouched: jobs/cover/<name>.json with "cover_only": {"from", "out"}, dispatched with cover-only.yml
+(render_job.cover_only_run cuts the old held cover at its first hard cut and joins the new one). Answered inbox cards are
+read and acted on at the start of every run, before building (both run prompts). Unchanged: the 1 and 7 Dec body layout,
+hook wording, official pictures only, the four hard stops, nothing dropped.
+
+## Roundup template «حصاد اليوم» (Mohammad, 12 Dec 2026, on main 13 Dec 2026)
+Roundups from the tray (four or more items inside their 24 hours, at most twice a Dubai day) are built on the roundup
+cards template: jobs/roundup/<name>.json {"name", "date_label", "chip", "stories": [{"game", "lines", "highlight",
+"picture" (official, whole), "credit"}]}, rendered by roundup-cards.yml (templates/roundupcards.py: our indigo and wave
+lines, one full-width card per story using the lower third, one bar with one highlighted word, a progress line, the
+digest bed and a tick per card, the end card). The list template stays for other lists. Covers: round 2 on with 2.15x;
+round 3 (screenshots and wide art held to the trailer-frame cover judge) is the next fix.
+
+## A cover is never made worse (Mohammad, 13 Dec 2026, after DokeV)
+Case: the DokeV Reel, rendered 10 Dec with a picture cover, went out about 17:00 Dubai on 13 Dec with the game's name on
+our ground: the cover-only rebuild reached the last rung and replaced the picture. Autofixes, never a stop.
+1. Name or logo on our ground is never a silent pass. When the ladder reaches it, the cover step first takes a frame of
+   the Reel's own trailer (its footage on disk, 14 moments a file) or of its finished file (the trailer rows only), judged
+   by the cover rules (a face or a whole figure, no readable text, the hook off the subject, at most 2.15x)
+   (`opener.own_frame_cover`); in a cover-only rebuild, with no frame passing, the cover the Reel already had stays; in a
+   full render, the story's own picture on our ground (`safe_cover`). The name on our ground is left only for a story
+   with no official picture and no footage at all, and then it is recorded as a fallback, never as passed.
+2. A cover-only rebuild never makes a cover worse: the old cover's rung (a held picture, or none) is read first
+   (`render_job.old_cover_end`); a new cover on a lower rung is dropped and the old Reel stands (`opener.RUNG_RANK`).
+3. Cover-only rebuilds go through the Picture and Final file stations like any render: `<out>-cover.json` carries the
+   old and new rung and both station results (the Final file check decodes the whole file and compares its length), and
+   the session logs them with `keysless.py log picture|final`.
+4. Replay case: DokeV (`ops/replay-cases.json`, dir cover). Tests: `templates/test_cover_never_worse.py`.
+Unchanged: cover_one_pattern on, the body layout of 1 and 7 Dec, official pictures only, the four hard stops, nothing
+dropped. Off: revert the commit (no switch: it only adds rungs above the name).
+
+## The waiting clock (14 Dec 2026)
+Advisor order, recorded on the in-force card, given with the covers ruling (option C). Case: on 14 Dec the Lords of the Fallen II and Xbox suspension slips sat 28 minutes and more at the chat-run stations with no record, and the Injustice 3 Batman story sat at Schedule from 13 Dec until 14 Dec 13:00Z. Built: templates/waitclock.py (waits, pass_forward, longest), the line driver calls it at every sync, Line.work_external starts a story past capacity once it has waited past the clock (a render on lane auto), stationstatus writes longest_wait_min, longest_wait_story and wait_red, and the inbox page draws the wait and turns the station red past 20 minutes (page version 19). Tests: templates/test_waitclock.py (4) and test_line.py (9) pass. Switch: ops/cadence.json line_wait_clock (on 14 Dec), line_wait_min 20. The same day Injustice 3 left Schedule as stopped, unverified (a wrong-fact risk, decided 14 Dec 03:11Z).
+
+## "Ready" is not a finished state (14 Dec 2026)
+Mohammad, 14 Dec 2026, after nothing published from 13:46 Dubai while Reels sat ready. Built: keysless.ready (the ledger rows whose latest state is ready, with minutes waited), keysless.py ready, waitclock.ready_waits (the Schedule station's longest wait, red past 20 min; the pass logs each READY first), test_waitclock (ready turns Schedule red). The run prompts open with the ready submit. Cleared the same day: Game Pass January 2027 (published 12 Dec, recorded), Marathon (held: past its 24 h), Diablo at 30 (held: dated 31 Dec), Silksong 253k (held: hard stop, a wrong fact on screen).
+
+## Copy and fact edit, final viewing, risk (Mohammad and the advisor, 14 Dec 2026; on 18:45Z)
+Station line v2, stages 1 and 2 ("Digital Lounge station line", version 2). Switched on by Mohammad ("Switch both stages
+on now") after the replay: nWay stopped for its label, Silksong 253k sent back for its line and passed corrected, 0 false
+holds; the ten recent Reels were sent back for real faults, not passed.
+1. Copy and fact edit, before any build (`templates/copyedit.py`, `templates/sourcetext.py`). A fresh helper that did
+   not write the story sees only the source text and the finished Arabic (hook, headline, label, lines, captions, X and
+   Threads). The server part checks every number, date, Latin name and currency against the source, and the label
+   against a fixed table («حوار» only for an interview; a closure, layoffs or shutdown take «تقرير» or «رسمي»; «رسمي»
+   needs a primary page that was read). Mechanical faults (grammar, spelling, glossary) are fixed on the spot; editorial
+   faults go back to the writer (`copyedit.py faults <story>`) and a new helper reads again; two send-backs, then HELD
+   with the reason. Approval is bound to the exact words (`ce-<hash>`); the build does not start without it (the line's
+   Build station, render-live's route job, slip.yml). The waiting clock never passes it.
+2. Final viewing, before any submit (`templates/finalview.py`). A fresh helper gets the finished file read back (frames
+   with OCR, the narration's words), the captions and the source, and asks what an ordinary Arab viewer would believe
+   happened and whether the source supports it. It fixes nothing: each fault goes to the station that owns it; two
+   send-backs, then HELD. Approval is bound to the file's sha and the captions (`fv-...`). `finalview.py submit_gate`
+   before every submit (Reel, quick post, cover-only rebuild, the ready-first pass): copy edit not held, no hold row, not a
+   superseded version, a current approval, risk cleared. Every submit is logged with its approval (newsroom/submits.jsonl).
+3. Risk (`templates/risk.py`): ROUTINE posts after the viewing approves; RISKY (closures, layoffs, leaks, rumours, money
+   figures, accusations, disputes, deaths) gets an inbox approval card and a push, and posts after 30 minutes with no
+   answer, on the certainty ladder with the source named; EXCEPTIONAL (could defame, privacy, disputed evidence) is held
+   until he answers.
+4. Who runs the helpers: the session's hourly and half-hourly runs (`copyedit.py pending`, packet, reader, ingest;
+   `finalview.py packet`, viewer, ingest), until the server has a model key. Target under 2 minutes a station (replay:
+   reader 11 to 51 s, viewer 18 to 27 s, read-back 7 to 12 s).
+Unchanged: every existing check, the four hard stops, nothing dropped for being late or stuck, the 1 and 7 Dec layout,
+the cover ruling, the waiting clock. Production never deletes a published post. Off: ops/cadence.json "copy_edit",
+"final_viewing", "risk_ping": false. Replay: ops/replay/results/copy_view.json.
+## The interview chip only for interviews (14 Dec 2026)
+
+Case: the nWay closure Reel (14 Dec, v2, 19:41 Dubai) carried the INTERVIEW chip «حوار» though it was an IGN report with
+the studio head's LinkedIn post. `render_job.piece_label` gave «حوار» to any job whose kind was person and whose text had
+a speaking verb («أكد»), overriding the job's تقرير. Now (`render_job.is_interview`): an interview kind is always «حوار»; a
+people or quote piece (template people or quote, or a quote kind) keeps the old rule (a speaking verb); a story that only
+names a person (kind person on any other template) takes «حوار» only when its text says the person spoke to an outlet or in
+an interview (INTERVIEW_WORDS: مقابلة، حوار، interview، لموقع، لمجلة، لصحيفة، لقناة، لبودكاست، لبرنامج). Read on all 583 jobs in
+jobs/done before the change: 9 had read as interviews, one changes (nWay). Tests in templates/test_default_layout.py.
+The 10-job render replay ran before merge (render-replay.yml). Unchanged: the reviews chip, عاجل, the four hard stops.
+
+## Article text only; failures after the encode (Mohammad, 15 Dec 2026)
+
+**Article text only** (Mohammad, 15 Dec 2026). Every source page is read as its headline, publication date and article body only (`sourcetext.article`: reader comments, related links, adverts, navigation, share blocks and review widgets removed by page structure, never cut to a length). Reader comments are never a source, for facts or for the risk level, on any site. The copy edit, the final viewing and the risk check read the same clean text. Test: templates/test_article_text.py (the Push Square Until Dawn 2 page; an injected comment must not change the risk). A failure after the encode is not a failed render: the failed step is run again on the same file (up to three times) and re-encoded only when the file itself is broken or gone; it never counts against the two-render limit.
+
+Case: Until Dawn 2 (15 Dec). The risk check marked it exceptional on «It's harassment or hate speech», a user-review report form on the PlayStation store page, and a 4000-character cut was tried as a fix; Mohammad withdrew the cut (it splits long articles, so true facts look unsupported and late risks are missed). Both Until Dawn 2 renders encoded the picture and then stopped laying the trailer sound (ffmpeg: «Stream specifier ':a' in filtergraph description [1:a]... matches no streams»: the PlayStation hero clip has no audio); they were treated as spent and the story was turned into a quick post, which Mohammad corrected. The job took our bed and rendered again.
+
+## Quick first, Reel after; Stories fed from the quick lane (Mohammad via the advisor, 15 Dec 2026)
+Case: on 15 Dec quick posts ran at about the Reels' rate, one every 90 minutes. The order is now quick first.
+1. Every story that passes Commission gets its X and Threads quick post as soon as its two lines (x, threads) pass the
+   copy and fact edit and its official image is made (quick-image.yml: official picture, our watermark and strip).
+   It never waits for the Reel, the render or the tray; the Reel follows on its own path with its own checks.
+2. Small stories in the roundup tray go out as a quick post at once and stay eligible for a roundup Reel.
+3. Pace: one quick post every 30 minutes from 08:00 to 24:00 Dubai (ops/cadence.json "quick_target_min"), at least
+   10 minutes apart ("quick_spacing_min"), never two in a row on one game; quick posts are submitted on every run,
+   before Reels. The scout's digest and the server watch are read on every half-hourly run, not only hourly.
+4. Instagram Stories: the strongest quick posts also go to Instagram as a Story at the same minute as the quick post:
+   every story marked Big, then the best of the rest, at most 8 a Dubai day, at least 60 minutes apart, spread across
+   the day (ops/cadence.json "story_lane", "story_max_per_day", "story_spacing_min"; label lane:story). The card is
+   templates/storycard.py v2 (story file "story_card"): a large headline and a smaller supporting line, no break inside
+   a date or phrase, the picture near full width with the block centred, the source named once.
+5. Risky stories still go to Mohammad first (risk.py card; posts after 30 minutes without an answer); exceptional ones
+   are held. The final viewing reads the finished quick-post image and the finished Story card before either is
+   submitted (finalview.py packet/ingest/gate with --file).
+6. Dashboard: every story row carries "published": [{"kind": "reel"|"quick"|"story", "published_at": ISO}], one entry
+   per form that published.
+Switches: ops/cadence.json "quick_first", "story_lane" (both on). Unchanged: the Reel lane and its checks, official
+images with our watermark and strip, the four endings.
+
+## Story records close themselves (Mohammad via the advisor, 15 Dec 2026)
+Case: the dashboard "stories" collection held 105 records from 9 to 15 Dec in "scheduled", "built", "held" or "failed"
+although the stories had gone out or been abandoned days before. Cleanup on 15 Dec, records only (nothing rebuilt,
+rescheduled or reposted), proof read from Publer (530 published posts, 9 to 15 Dec): 90 closed as published with the
+real published_at, 2 as bank, 4 as done (replaced or not a story), 9 as dropped (5 held whose story is now too old, 2
+renders spent, 2 with no proof of publish), and 3 old "status" records given a "state". No held record remains.
+1. templates/storyrecords.py keeps one record per story in newsroom/records.json: building, built, scheduled,
+   published, held (with a reason), bank, dropped (with a reason), done (replaced, "replaced_by" names the new one),
+   overdue. The Release station writes "published" and "published_at" in the same step that confirms the post is live
+   (keysless.log publish_check pass); serverpost and quickpost record "scheduled" with the slot; an Instagram Story
+   submit records the story form. A replaced version: `storyrecords.py replaced <old> <new>`. Bank pieces: state "bank".
+2. No record stays "scheduled" or "built" more than 2 hours past its slot: serverpost.sweep (every keeper tick) moves it
+   to "overdue" for the publish check to prove or close. Never "published" without proof.
+3. The daily desk audit (`outcomes.py`) prints "stale records": records over 24 hours not published, dropped, done,
+   bank or held with a reason. Target zero.
+
+## A quick post never replaces the Reel (Mohammad via the advisor, 15 Dec 2026, 20:04 Dubai)
+His words: "posting news quickly doesn't drop posting the reels. I can post a story about a new trailer quickly and then
+post it as a reel + story." Switch: ops/cadence.json "quick_then_reel" (on).
+1. One story, three outputs, one record. A story worth a Reel (a new trailer, a reveal, a date, a big number, an
+   official announcement): (a) the quick post on X and Threads first, as soon as the facts pass the copy edit; (b) the
+   Reel next, through the full line (every station, the final viewing), to Instagram, X and Threads; (c) the Instagram
+   Story after the Reel is live, on the approved Story card. quick_at, reel_at and story_at, each with its Publer
+   evidence, on the same record (templates/storyrecords.py).
+2. A quick post does not close the story: the record stays "quick_out" (Reel owed) until the Reel is published or the
+   story takes an allowed ending (Not for us at the start, Held with a reason, Stopped). "Published as a quick post" is
+   not an ending for a story commissioned as a Reel.
+3. A failed render never downgrades a story to quick-post-only. The station that hit the failure names the fault, fixes
+   it and retries; if the first route cannot work, a simpler template (stills, split, our graphics, the fast profile),
+   never no Reel.
+4. Timing: the Reel within 3 hours of the quick post (`storyrecords.py owed`; the audit line counts a Reel owed over 3
+   hours). Anything new since the quick post (a statement, a number, a date) is in the Reel; its X and Threads text is
+   written fresh, never the quick post's text again.
+5. Small stories never worth a Reel stay quick-post-only, decided at Commission (station 2: `storyrecords.py commission
+   <id> quick`), never after a failure.
+6. The dashboard record keeps "kind" and "published_at" for each output, so the Posted today counts are right.
+This replaces, for Reel stories, "Quick first" item 4: the Instagram Story now follows the Reel, not the quick post.
+
+## Lane split: quick posts through Buffer, Reels and Stories through Publer (Mohammad via the advisor, 15 Dec 2026; one-week test to 22 Dec)
+Order text: "one-week test, split by lane. From now, Production 2 posts the quick posts on X and Threads through Buffer. You stop posting quick posts, except one that Production 2 hands you on the desk board after a Buffer failure. You keep Reels and Instagram Stories through Publer, unchanged. Do not use the Buffer connector for posting. Before any quick post you are handed, check the desk board so nothing goes out twice. In the daily desk audit add two lines: quick posts sent through Buffer and how many failed; Reels and Stories sent through Publer and how many failed."
+1. Production 2 posts the X and Threads quick posts through Buffer. Production 1 stops posting quick posts, except one
+   that Production 2 hands it on the desk board after a Buffer failure; before sending a handed post, Production 1
+   checks the desk board (and Publer) so nothing goes out twice, then sends it through Publer with the usual gates.
+2. Production 1 keeps Reels and Instagram Stories through Publer, unchanged (copy edit, final viewing, risk, cadence,
+   one post per submit call). Production 1 never posts through the Buffer connector.
+3. Ledger newsroom/lanes.jsonl (templates/lanes.py): Production 2 logs every Buffer quick post sent or failed
+   (`lanes.py log buffer quick <story> <x|threads> sent|failed "<reason>" --by p2`); every Publer submit Production 1
+   logs with `finalview.py submitted ... --file F` writes its own row; a Publer failure is logged by hand.
+4. The daily desk audit (`python3 templates/outcomes.py 1`) prints two lines: quick posts sent through Buffer and how
+   many failed; Reels and Stories sent through Publer and how many failed.
+Switch: ops/cadence.json "quick_lane" ("buffer_p2"; "publer" is the old lane). Unchanged: quick first, a quick post
+never replaces the Reel, the four hard stops, nothing dropped.
+
+## Buffer is the only scheduler; Publer is cancelled (Mohammad via the advisor, 15 Dec 2026, 22:29 Dubai)
+This replaces the same evening's "Lane split" line about keeping Reels on Publer, and it overrides every rule above:
+wherever a rule, card, task or note says Publer, read Buffer. Old Publer records stay as history; nothing is removed.
+1. Never use Publer again, connector or API.
+2. Lanes: Production 1 posts Reels (Instagram, X and Threads at the same minute) and Instagram Stories. Production 2
+   posts the X and Threads quick posts. Production 1 sends a quick post only when Production 2 hands it over on the
+   desk board, after checking the board and Buffer so nothing goes out twice.
+3. How (Buffer connector): get_account once, then list_channels; the channels named the_digilounge on instagram,
+   twitter and threads; never the youtube channel. upload_asset once per video from its public dxb-assets raw link
+   (if it returns processing, list_assets until ready) and reuse the asset id on all three. One create_post per
+   channel: schedulingType automatic, mode customScheduled, dueAt in Dubai time (+04:00); never addToQueue. Instagram
+   Reel: metadata.instagram type "reel", shouldShareToFeed true, the caption as text; Instagram Story: type "story".
+   X and Threads: the short text with the same video.
+4. Source: Instagram firstComment with the Arabic source line (if Buffer refuses it as a paid feature, the source line
+   goes at the end of the caption and Mohammad is told once); X: the source link as the second thread item; Threads:
+   the source stays in the text.
+5. Tags replace labels: template, skin, sound, genre (tpl:, skin:, sound:, genre:); list_tags first and reuse the
+   spelling, create_tag only for a new value.
+6. Evidence: after each slot, list_posts for the post and confirm status sent on all three channels. An error: retry
+   once, then Buffer's exact error on the desk board and in an inbox card. The published log (newsroom/lanes.jsonl,
+   lane "buffer") and the story record (`storyrecords.py published <id> --kind ... --via buffer`) carry "via buffer".
+7. Never delete a published post. Never write channel ids, tokens or keys in any file, card or log. Copy edit, final
+   viewing, risk ping and every station rule are unchanged; only the last step's tool changed.
+8. The first Reel through Buffer was a watched test (KOTOR combat, 22:40 Dubai); the normal line resumes once it passes.
+Switch: ops/cadence.json "scheduler": "buffer".
+
+## The TGA viewers cover: route, cover, picture, viewing, repeat renders (advisor order, 15 Dec 2026, 22:45 Dubai)
+Case: the TGA 5.77 million viewers Reel (a Streams Charts report, numbers template) went to Buffer at 23:00 Dubai with its
+cover a 16:9 band of GTA VI footage on our empty ground and the hook across the picture's edge; pulled to drafts at 22:46,
+nothing posted. It had taken the breaking profile as a render step-down, rendered four times as reel-v1, and on the server
+the one cover pattern gave up and its fallback drew the frame whole on our ground (rule 10, the frame needed just over 2x).
+a. (Withdrawn the same evening, see "Breaking only saves time" below: no story is barred from the breaking profile.)
+b. Cover: while "cover_one_pattern" is on, every cover path, every profile and the pattern's own today fallback fill the
+   frame (`opener.switch_on`, place and safe_cover: a picture up to 2.15x fills, never a band or window). A cover whose
+   picture fills less than the frame fails Final file (`finalfile.run` "cover_fail", `templates/emptyground.py`) and the
+   final viewing (flag cover_not_full, which no viewer can clear); the cover is rebuilt with cover-only.yml.
+c. Picture: covers as in b. The body keeps the trailer at full width in its own 16:9 shape (see the backdrop below).
+d. Final viewing: in the cover's frames (the first second), more than 40% of the frame empty ground, or a line of our text
+   across the picture's edge, fails. The body's designed bands are the layout and are not measured.
+e. More than two renders of the same output file (render-times.json) fail the final viewing (flag renders) until
+   `finalview.py renders-carded <job> <card id>` records the inbox card saying what keeps failing.
+
+## Breaking only saves time; the blurred backdrop restored (Mohammad via the advisor, 15 Dec 2026, 22:46 and 22:49 Dubai)
+1. "Breaking doesn't mean bad." The breaking profile may only save time: a faster encode (reel.PROFILES enc), no draft
+   render, and the optional extras skipped (design pass frame and kit, the audio split, the animated card motion). It never
+   lowers the look and never skips a check. Removed bypasses (the profile only; the T0 breaking card, kind "breaking", is its
+   own template): render_job.shot_gate; frame_pick (now a 45 s budget instead of skipped); hook_pick and the track from the
+   first shot; tries_ladder and content_ladder; the text step's story-block check; shotgate.problems; softgate's showcase
+   fallback; reel.PROFILES "finish": the picture finish now runs. No story is barred from the
+   profile (the 22:45 route rule is withdrawn). The cover rule, the fill rule, the header in its band, copy edit, text
+   fit, Final file and final viewing run on every breaking Reel. Kept: qc's 12 s length floor does not apply (a short
+   breaking Reel is not a weaker look).
+2. The blurred backdrop (his 3 Dec decision, restored): on every Reel whose body shows footage in the 16:9 window, the
+   area above and below the trailer is the same clip scaled to fill 9:16, blurred and dimmed, moving with it; the trailer
+   keeps its place and size; the soft shade behind the headline and lines stays. `render_job.backdrop_dim` reads three
+   frames of each shot before the encode and dims further when the brightest band would read above luma 70 (about half
+   brightness, down to 0.25). The plain indigo ground with wave lines is only for our own graphics with no footage and the
+   end card; the cover is not affected. Why it went: commit e3bd84a ("The fixed Reel layout", 7 Dec) hard-set
+   showcase_bg "flat" in render_job.default_layout; that line now reads the switch, so no job default can bring it back.
+   Final file and final viewing fail a footage Reel whose body shows plain ground above and below the trailer in two of
+   three sampled body frames (`emptyground.body_ground`). Switch: ops/cadence.json "body_backdrop": "blur" ("ground"
+   restores the 7 Dec flat band). Every profile, breaking included. The full-trailer mode (10 Dec) keeps its own ground
+   until Mohammad says otherwise. Static ground only (Mohammad, 17 Dec 2026, card prod-20261217-plain-ground-check, "Fix the check"): a row counts as our ground only when its colour holds still between the sampled body frames (STILL_LEVELS 10); a dark blurred clip moves and no longer reads as plain ground. Replay of 32 recent Reels: 11 earlier false fails now pass (MELTY BLOOD v1 and v2, Kai no Kiseki II v1 and v2, Squadron 42, Guardians 1.3, Warframe v1 and v2, Pragmata v1 and v2, Tainted Grail v1; each checked by eye as a blurred backdrop), Onimusha v4 still fails, no pass turned into a fail.
+
+## The server read no switches (found 15 Dec 2026, 20:25Z)
+The live render job on the server (render-live.yml, job "live") checked out templates, jobs, newsroom/stories and arabic,
+not ops: every switch read from ops/cadence.json fell back to off there (cover_one_pattern, the Block 1 stations, the
+Final file step), while the GitHub runner, cover-only and replay workflows read it. Found when the TGA viewers v4 and
+KOTOR v2 server renders recorded no cover rung and KOTOR's cover came out as key art in a box on its blurred copy.
+Fixed: the live job checks out ops. While the one cover pattern is on, every cover path fills the frame, past 2.15x
+the pick goes to the next picture, never a box or a band; a boxed or band cover is recorded (render-times "cover_whole")
+and final viewing fails it.
+
+
+## Console and feature updates are filed; every unfiled item has a reason (16 Dec 2026)
+
+(Mohammad, 16 Dec 2026; case: Warframe on Switch 2 adding a 40 Hz mode and docked VRR, GoNintendo 22:23 Dubai on 15 Dec, listed under Not filed with no reason). 1. Performance and feature updates for a known game on a current console are stories, filed as minor: new frame-rate or display modes (40 Hz, 60 or 120 fps, VRR, HDR), resolution upgrades, native Switch 2, PS5 Pro or Xbox versions, cross-play or cross-save added, Arabic language added; the primary is the developer's patch notes or post when it can be found. 2. Every item under Not filed carries its own reason in three or four words ("already filed <date>", "no new fact", "not gaming", "opinion only", "spoilers", "list only"); an item with no reason is not allowed, and when the only reason would be "minor" it is filed as minor (production decides what is too small). 3. A console or platform update is never skipped only because it is small; when unsure, file it as minor. 4. Overnight, never more than 3 hours between digests while new items exist. 5. The Warframe item was filed in the next digest, dated from its first report (GoNintendo, 15 Dec 2026, 22:23 Dubai), with the developer's own notes as primary where reachable. Permanent.
+
+## A story Mohammad names goes to the front (Mohammad, 16 Dec 2026, 13:00 Dubai)
+Case: he asked early on 16 Dec for the Warframe Switch 2 story (40 Hz mode and docked VRR, first reported by GoNintendo
+22:23 Dubai on 15 Dec); the 07:22 card listed it as Next and at 13:00 there was no quick post and no render (the copy
+edit had sent it back twice and the run stopped to ask about a third read). From now on a story he asks for by name
+goes to the front of the queue, ahead of everything else, and gets a story record (`storyrecords.py commission <id>
+reel`) the moment he asks. Its quick post is handed to Production 2, or sent by Production 1 when Production 2's next
+run is more than 20 minutes away; the Reel is built next and scheduled in Buffer. A send-back on such a story is fixed
+and read again in the same run, never parked. Unchanged: the stages, the risk check, the four hard stops.
+
+## Production 2's Reel slips were not built (18 Dec 2026)
+Mohammad, 16:25 Dubai: the Bethesda DLC Game Pass slip had been queued server side for about 6 hours; one render today.
+Found: (1) Bethesda passed every line station to sound at 04:30Z, then the build station kept it back because its copy
+edit approval (P2's reader, 04:31Z) matches no committed version of the job's words (slip.yml rebuilt the job four
+times between 04:23 and 04:31Z; the approved hash is none of them). The build's ready() said wait, the line wrote
+nothing, the waiting clock never passes a copy edit, and the board said "queued server side". (2) Steam Winter Sale,
+Dragon Quest Monsters 4 and Dave the Diver did render: each render-live run failed in under a minute (two quick only at
+the assets station, one picture under 8 s of story; one cover hook too long for two lines at 84 px). A failed render
+writes no jobs/done, so the line waited 75 minutes and wrote "no render result". (3) Squadron 42's Reel went live on
+17 Dec; the age lane re-entered the story at 03:50Z the same morning and its second build waited on a void approval.
+Changed: renderfail.py and the render-live failure step; line.Build.poll reads the result; the build's kept-back
+reason is on the record, the state and the station board. Squadron 42's line record closed as published. Bethesda
+re-read by a fresh helper on its current words, then built by the line.

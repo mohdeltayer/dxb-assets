@@ -8,7 +8,7 @@
  "skin_why": "genre rpg",
  "built_by": "server-slip",
  "render_lane": "server",
- "out": "cards/2026-12/monster-hunter-wilds-arabic-steam-reel-v1.mp4",
+ "out": "cards/2026-12/monster-hunter-wilds-arabic-steam-reel-v3.mp4",
  "split_fallback": "ladder",
  "footage": [
   {
@@ -85,7 +85,7 @@
    3,
    [
     [
-     "وفيها يطارد الصياد وحوشًا\nعملاقة في أراضٍ متقلبة الطقس،",
+     "يطارد الصياد في اللعبة وحوشًا\nفي أراضٍ متقلبة الطقس.",
      {
       "size": 54
      }
@@ -97,7 +97,7 @@
    6,
    [
     [
-     "من تطوير كابكوم، وصدرت\nعلى الحاسب في 27 فبراير 2025",
+     "طورتها كابكوم، وصدرت على الحاسب\nفي 27 فبراير 2025.",
      {
       "size": 54
      }
@@ -116,7 +116,7 @@
    }
   ]
  ],
- "spoken": "تدعم لعبة Monster Hunter Wilds على الحاسب اللغة العربية في الواجهة والترجمة، من دون دبلجة عربية، حسب صفحتها في متجر Steam. وفيها يطارد الصياد وحوشًا عملاقة في أراضٍ متقلبة الطقس، من تطوير كابكوم، وصدرت على الحاسب في 27 فبراير 2025.",
+ "spoken": "تتوفر الواجهة والترجمة بالعربية على الحاسب، من دون دبلجة، حسب صفحة اللعبة في متجر Steam. يطارد الصياد في اللعبة وحوشًا في أراضٍ متقلبة الطقس. طورتها كابكوم، وصدرت على الحاسب في 27 فبراير 2025.",
  "headline": "تدعم Monster Hunter Wilds\nالترجمة العربية",
  "label": "دليل",
  "game": "Monster Hunter Wilds",
@@ -127,7 +127,7 @@
   "rpg"
  ],
  "texts": {
-  "instagram": "دليل اللاعب العربي: Monster Hunter Wilds بواجهة وترجمة عربية\n\nتعرض صفحة Monster Hunter Wilds في متجر Steam اللغة العربية في الواجهة والترجمة، من دون دبلجة عربية.\n\nوفيها يطارد الصياد وحوشًا عملاقة في أراضٍ متقلبة الطقس، من تطوير كابكوم (Capcom)، وصدرت على الحاسب في 27 فبراير 2025.\n\nاللقطات من صفحة اللعبة في متجر Steam.\n\nالمصدر: صفحة اللعبة في متجر Steam.\n\n#ألعاب #أخبار_الألعاب #MonsterHunterWilds #Steam",
+  "instagram": "دليل اللاعب العربي: Monster Hunter Wilds بواجهة وترجمة عربية\n\nتعرض صفحة Monster Hunter Wilds في متجر Steam اللغة العربية في الواجهة والترجمة، من دون دبلجة عربية.\n\nيطارد الصياد في اللعبة وحوشًا في أراضٍ متقلبة الطقس. طورتها كابكوم (Capcom)، وصدرت على الحاسب في 27 فبراير 2025.\n\nاللقطات من صفحة اللعبة في متجر Steam.\n\nالمصدر: صفحة اللعبة في متجر Steam.\n\n#ألعاب #أخبار_الألعاب #MonsterHunterWilds #Steam",
   "x": "دليل اللاعب العربي: Monster Hunter Wilds بواجهة وترجمة عربية على الحاسب، من دون دبلجة. المصدر: صفحة اللعبة في متجر Steam.",
   "threads": "دليل اللاعب العربي: Monster Hunter Wilds بواجهة وترجمة عربية على الحاسب، من دون دبلجة.\n\nالمصدر: صفحة اللعبة في متجر Steam"
  },
@@ -165,8 +165,8 @@
   "sound": "yes: trailer sound from the first shot, split per shot on the server",
   "picture matches the lines": "n/a: shots are picked by the server; the editor reviews the look frames at the ticket"
  },
- "opener_hook": "تدعم Monster Hunter\nالترجمة العربية",
- "hook_short": "تدعم Monster Hunter\nالترجمة العربية",
+ "opener_hook": "تدعم Wilds\nالترجمة العربية",
+ "hook_short": "تدعم Wilds\nالترجمة العربية",
  "opener": {
   "auto": true
  },
@@ -203,5 +203,12 @@
   "latest_release": "2025-02-27",
   "actions": [],
   "secs": 0.7
- }
+ },
+ "rerender": {
+  "reason": "cover hook lost the game name word Wilds and body lines were not standalone sentences",
+  "note": "hook rewritten Arabic-first, two body lines made complete sentences; full render replaces failed cover-only v3"
+ },
+ "hook_names": [
+  "Wilds"
+ ]
 }

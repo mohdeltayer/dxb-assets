@@ -1,0 +1,91 @@
+{
+ "story": "2026-12-16-ps-plus-extra-six-games-leaving-january-19-push-square",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-16T07:24:14Z",
+   "by": "sonnet-copyedit-reader-1",
+   "hash_read": "b62371513aea0c104d2fb4ce34182f131773ad922114eb244c61e9eff6d1ae78",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "unsupported",
+     "field": "line2",
+     "text": "ولم تؤكد سوني الخبر بعد.",
+     "why": "The source does not say Sony has not confirmed. Its headline says the removals are 'Confirmed', and it gives no hint of a pending confirmation. The Arabic makes a claim the source does not make and may contradict it, and it also names Sony, which the source never names.",
+     "fix": ""
+    },
+    {
+     "kind": "certainty",
+     "field": "label",
+     "text": "تقرير",
+     "why": "The source presents the removal as confirmed (a dated official-style list: 'will leave ... on 19th January 2027'). The label and the line «لم تؤكد سوني» make it quieter than the source and may be wrong. The writer should check the primary (PlayStation's own announcement) and, if it confirms, label it رسمي and drop the 'not confirmed' line; if the primary cannot be found, state only what Push Square reports, without claiming Sony has not confirmed.",
+     "fix": ""
+    },
+    {
+     "kind": "unsupported",
+     "field": "spoken",
+     "text": "ولم تؤكد سوني الخبر بعد.",
+     "why": "The same unsupported claim in the spoken text; the source never says Sony has not confirmed.",
+     "fix": ""
+    },
+    {
+     "kind": "unsupported",
+     "field": "post_instagram",
+     "text": "ولم تؤكد سوني (Sony) الخبر بعد",
+     "why": "The same unsupported claim in the Instagram caption.",
+     "fix": ""
+    },
+    {
+     "kind": "unsupported",
+     "field": "post_reel_x",
+     "text": "ولم تؤكد سوني (Sony) الخبر بعد",
+     "why": "The same unsupported claim in the X post.",
+     "fix": ""
+    },
+    {
+     "kind": "unsupported",
+     "field": "post_reel_threads",
+     "text": "ولم تؤكد سوني (Sony) الخبر بعد",
+     "why": "The same unsupported claim in the Threads post.",
+     "fix": ""
+    },
+    {
+     "kind": "meaning",
+     "field": "line3",
+     "text": "أبرزها",
+     "why": "The source gives no ranking, and the lines then list all six games, so 'the most prominent' misleads. The writer should use a neutral lead-in (for example, the games are).",
+     "fix": ""
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-16T07:26:06Z",
+   "by": "sonnet-copyedit-reader-2",
+   "hash_read": "148dc1c6b0203b23259a34536a2f8e7f2bd1c8f34159dc6d786e13b955322913",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-16T07:29:58Z",
+   "by": "sonnet-copyedit-reader-3",
+   "hash_read": "a0a11bd0dcabd3273c7f47385d06cb572908449d003aed5aa1cef6a618dcb9e7",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-a0a11bd0dcab",
+  "hash": "a0a11bd0dcabd3273c7f47385d06cb572908449d003aed5aa1cef6a618dcb9e7",
+  "at": "2026-12-16T07:29:58Z",
+  "by": "sonnet-copyedit-reader-3",
+  "round": 3
+ }
+}

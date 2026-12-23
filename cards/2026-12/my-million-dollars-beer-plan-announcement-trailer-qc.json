@@ -1,0 +1,268 @@
+{
+ "name": "my-million-dollars-beer-plan-announcement-trailer",
+ "out": "cards/2026-12/my-million-dollars-beer-plan-announcement-trailer-reel-v3.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "no ledger search recorded: python3 newsroom/ledger.py find <words> --record 2026-12-22-my-million-dollars-beer-plan-announcement-trailer"
+  },
+  {
+   "stage": "build gate",
+   "detail": "story file: \"footage\" missing"
+  },
+  {
+   "stage": "build gate",
+   "detail": "story file: \"subject_person\" missing: null, or {\"name\", \"role\", \"photo_source\"} when a person is the subject (adv-20261111-person-stories-gate)"
+  },
+  {
+   "stage": "build gate",
+   "detail": "spoken: write \"spoken\": the story as one paragraph of 2 to 3 Arabic sentences told to a friend, then cut the lines from it in order (Mohammad, 15 Nov 2026)"
+  },
+  {
+   "stage": "build gate",
+   "detail": "reel_check has 6 answers; at least 8 lines of reel-check.md"
+  },
+  {
+   "stage": "source smear",
+   "detail": "blocky smear in the source: my-million-dollars-beer-plan-announce-trailer.mp4 6.07 to 6.47 s (peak 30.7)"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 0: my-million-dollars-beer-plan-announce-trailer.mp4 at 0.0 s: black; no clear subject (100% empty); soft or blurred (0.5); source text: Fready and rag the; source text: MILLION ENTER THE CODE; no clean moment among 0 candidates, kept"
+  },
+  {
+   "stage": "inside the file",
+   "detail": "shot 0: 0.0 -> 0.0 s (file 42.32 s)"
+  },
+  {
+   "stage": "pace",
+   "detail": "pace: nothing changes for 42.3 s at 0.0 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 0,
+   "step": "frames",
+   "why": "kept: black; no clear subject (100% empty); soft or blurred (0.5); source text: Fready and rag the; source text: MILLION ENTER THE CODE"
+  }
+ ],
+ "job_to_pass_min": 6.5,
+ "at": "2026-12-22T21:09:02Z",
+ "findings": [],
+ "notes": [
+  "length 42.3 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "pace: nothing changes for 42.3 s at 0.0 (change every 4 s)",
+  "render_job: audio split: not applied, audio as rendered; reason job sets audio_split false",
+  "render_job: lifeless: {\"score\": 8.1, \"still_share\": 0.097, \"longest_still\": 0.9, \"cuts_per_10s\": 5.32, \"held_under_text\": 0.0, \"secs\": 43.2, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+ ],
+ "autofixed": [
+  {
+   "where": "text fit",
+   "rule": "text_fit",
+   "what": "fallback: fallback: the fit left a line empty; the lines kept as written"
+  }
+ ],
+ "job_sha": "c3f52f1b40700e61ddc6ff9df589cd40669717eb",
+ "dispatches": 4,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 0.56,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": 1.78,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/my-million-dollars-beer-plan-announcement-trailer-look-1.jpg",
+  "cards/2026-12/my-million-dollars-beer-plan-announcement-trailer-look-2.jpg",
+  "cards/2026-12/my-million-dollars-beer-plan-announcement-trailer-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "trailer",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "pass",
+   "what": ""
+  }
+ },
+ "job_path": "jobs/done/my-million-dollars-beer-plan-announcement-trailer.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.13,
+  "fetch": 0.07,
+  "shots": 0.11,
+  "checks": 0.4,
+  "render": 3.79,
+  "after": 0.44,
+  "upload": 0.08,
+  "job": 4.82
+ },
+ "job_after_autofix": {
+  "render_lane": "server",
+  "skin": "house",
+  "jingle": "launch",
+  "template": "trailer",
+  "theme": "spectacle",
+  "style": "lines",
+  "cut": false,
+  "audio_split": false,
+  "speech_keep": false,
+  "sfx_ok": "one uncut stretch, picture and sound from the same seconds",
+  "layout": "showcase",
+  "showcase_bg": "blur",
+  "showcase_fit": "full",
+  "showcase_rows": 3,
+  "head_size": 76,
+  "person_photo": "none",
+  "subject_person": null,
+  "built_by": "production-2",
+  "track_from_first_shot": true,
+  "story_class": "trailer",
+  "name": "my-million-dollars-beer-plan-announcement-trailer",
+  "story": "2026-12-22-my-million-dollars-beer-plan-announcement-trailer",
+  "game": "My Million Dollars Beer Plan",
+  "game_key": "my million dollars beer plan",
+  "game_short": "Beer Plan",
+  "genre": [
+   "simulation",
+   "indie"
+  ],
+  "label": "رسمي",
+  "chip": "رسمي",
+  "kind_news": "trailer",
+  "story_class_why": "trailer hand-over: the official trailer itself, one uncut stretch, its own sound",
+  "headline": "الإعلان عن اللعبة\nالتعاونية Beer Plan",
+  "source": "المصدر: North Ruins",
+  "date": "2026-12-22",
+  "texts": {
+   "instagram": "رسمي: الإعلان عن My Million Dollars Beer Plan\n\nأعلن استوديو North Ruins عن لعبة محاكاة تعاونية تبدأ بشراء 100 ألف زجاجة بحثًا عن الجائزة الكبرى تحت أحد الأغطية، ثم تطوير المعدات وأتمتة العمل، منفردًا أو مع ما يصل إلى ثلاثة أصدقاء.\n\nتصدر على PC عبر Steam يوم 29 يناير 2027.\n\nالمصدر: North Ruins\n\n#ألعاب #أخبار_الألعاب #ألعاب_تعاونية",
+   "x": "رسمي: الإعلان عن My Million Dollars Beer Plan، لعبة محاكاة تعاونية تبدأ بشراء 100 ألف زجاجة بحثًا عن الجائزة الكبرى تحت أحد الأغطية. تصدر على PC عبر Steam يوم 29 يناير 2027.",
+   "threads": "رسمي: الإعلان عن My Million Dollars Beer Plan، لعبة محاكاة تعاونية تبدأ بشراء 100 ألف زجاجة بحثًا عن الجائزة الكبرى تحت أحد الأغطية. تصدر على PC عبر Steam يوم 29 يناير 2027.\n\nالمصدر: North Ruins",
+   "reel_x": "رسمي: الإعلان عن My Million Dollars Beer Plan، لعبة محاكاة تعاونية تبدأ بشراء 100 ألف زجاجة بحثًا عن الجائزة الكبرى تحت أحد الأغطية. تصدر على PC عبر Steam يوم 29 يناير 2027.",
+   "reel_threads": "رسمي: الإعلان عن My Million Dollars Beer Plan، لعبة محاكاة تعاونية تبدأ بشراء 100 ألف زجاجة بحثًا عن الجائزة الكبرى تحت أحد الأغطية. تصدر على PC عبر Steam يوم 29 يناير 2027.\n\nالمصدر: صفحة اللعبة على Steam\nhttps://store.steampowered.com/app/5767510/"
+  },
+  "footage": [
+   {
+    "file": "my-million-dollars-beer-plan-announce-trailer.mp4",
+    "repo": "live/2026-12-22/my-million-dollars-beer-plan-announce-trailer.mp4",
+    "own_trailer": true,
+    "published": "2026-12-22",
+    "stream": true
+   }
+  ],
+  "shots": [
+   [
+    "my-million-dollars-beer-plan-announce-trailer.mp4",
+    0.0,
+    42.3,
+    [
+     [
+      0,
+      0.5
+     ]
+    ]
+   ]
+  ],
+  "lines": [
+   [
+    0,
+    0,
+    [
+     [
+      " ",
+      {}
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    0,
+    "المصدر: North Ruins",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ],
+  "track": [
+   "my-million-dollars-beer-plan-announce-trailer.mp4",
+   0.0
+  ],
+  "opener": {
+   "auto": true
+  },
+  "opener_hook": "لعبة المليون\nBeer Plan",
+  "hook_short": "لعبة المليون\nBeer Plan",
+  "showcase_reason": "the trailer itself at its own width, uncut (step 5B)",
+  "cut_ok": [
+   [
+    "my-million-dollars-beer-plan-announce-trailer.mp4",
+    0.0,
+    "the whole trailer runs as one uncut stretch; its own scene cuts are part of the trailer"
+   ]
+  ],
+  "drift_ok": [
+   [
+    "my-million-dollars-beer-plan-announce-trailer.mp4",
+    0.0,
+    "the whole trailer runs as one uncut stretch; its own scene cuts are part of the trailer"
+   ]
+  ],
+  "letterbox_ok": [
+   [
+    "my-million-dollars-beer-plan-announce-trailer.mp4",
+    0.0,
+    "the whole trailer runs as one uncut stretch; its own scene cuts are part of the trailer"
+   ]
+  ],
+  "reel_check": {
+   "source read and first report noted": "yes: the Steam page",
+   "not already posted (ledger find)": "yes: trailer hand-over, nothing live",
+   "footage first, official": "yes: the game's Steam trailer",
+   "sound": "yes: the trailer's own sound",
+   "credit on every clip": "yes",
+   "picture matches the lines": "yes: no story lines"
+  },
+  "out": "cards/2026-12/my-million-dollars-beer-plan-announcement-trailer-reel-v3.mp4",
+  "footage_source": "Steam page trailer \"Announce Trailer\" (app 5767510)",
+  "hook": "لعبة المليون\nBeer Plan",
+  "frame_ok": [
+   [
+    "my-million-dollars-beer-plan-announce-trailer.mp4",
+    0.0,
+    "the whole trailer runs as one uncut stretch; its own scene cuts are part of the trailer"
+   ]
+  ],
+  "risk": "routine",
+  "risk_note": "the classifier matched the $1,000,000 prize inside the game's premise (game fiction, not a sales or money figure of the news); the Arabic states no amount (p2-reel, 22 Dec)",
+  "rerender": {
+   "reason": "fault",
+   "note": "v1 and v2 showed only «الإعلان»: a long Latin name cannot open a second line, so the renderer cut words; headline uses the short name"
+  },
+  "text_fit": {
+   "fitted": true,
+   "result": "fallback"
+  },
+  "stations": {
+   "text_fit": {
+    "result": "fallback",
+    "at": "2026-12-22T21:03:59Z",
+    "what": "fallback: the fit left a line empty; the lines kept as written"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "fallback",
+    "at": "2026-12-22T21:03:59Z",
+    "what": "fallback: the fit left a line empty; the lines kept as written",
+    "station": "text_fit"
+   }
+  ]
+ }
+}

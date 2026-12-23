@@ -1,0 +1,89 @@
+{
+ "story": "2026-12-20-injustice-3-preorder-beta-march-harley-quinn-faq",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-20T14:37:06Z",
+   "by": "sonnet-helper",
+   "hash_read": "4f8a7a1ac6a9f78d753f6c07e4df7180975b4abefe260af23489973e385af6be",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "quantity",
+     "field": "post_x",
+     "text": "ويلزم الحجز قبل 22 مارس",
+     "why": "Source says pre-order \"by March 22, 2027\", meaning up to and including March 22. \"قبل 22 مارس\" means before the 22nd and would exclude the deadline day.",
+     "fix": "ويلزم الحجز بحلول 22 مارس"
+    },
+    {
+     "kind": "quantity",
+     "field": "post_threads",
+     "text": "ويلزم الحجز قبل 22 مارس",
+     "why": "Same as post_x: \"by March 22\" is not \"before March 22\".",
+     "fix": "ويلزم الحجز بحلول 22 مارس"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-20T14:38:19Z",
+   "by": "sonnet-helper-2",
+   "hash_read": "4f8a7a1ac6a9f78d753f6c07e4df7180975b4abefe260af23489973e385af6be",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "certainty",
+     "field": "story_headline",
+     "text": "هارلي كوين ونسخة تجريبية في مارس",
+     "why": "The source says the beta is 'planned for March 2027' and 'subject to change... may be modified, suspended, or canceled'. The headline presents March as fixed.",
+     "fix": ""
+    },
+    {
+     "kind": "certainty",
+     "field": "post_x",
+     "text": "دخول نسخة تجريبية في مارس 2027",
+     "why": "Same issue: 'تؤكد' plus a flat 'in March 2027' drops 'planned' and the subject-to-change caveat. The same wording appears in post_instagram and post_threads.",
+     "fix": ""
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-21T11:11:43Z",
+   "by": "helper-sonnet-A",
+   "hash_read": "4f8a7a1ac6a9f78d753f6c07e4df7180975b4abefe260af23489973e385af6be",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-21T11:12:30Z",
+   "by": "helper-sonnet-A2",
+   "hash_read": "a4a9606899e0146c404ca161e767c9f01bb52fbe5bb850cac8a34c39fc7ebf3d",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-21T11:17:04Z",
+   "by": "helper-sonnet-A4",
+   "hash_read": "2d55c5930d440e62ce73af51f12c3064f08ca8dd34fe9601ad26c03ff7768bbd",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-2d55c5930d44",
+  "hash": "2d55c5930d440e62ce73af51f12c3064f08ca8dd34fe9601ad26c03ff7768bbd",
+  "at": "2026-12-21T11:17:04Z",
+  "by": "helper-sonnet-A4",
+  "round": 5
+ }
+}

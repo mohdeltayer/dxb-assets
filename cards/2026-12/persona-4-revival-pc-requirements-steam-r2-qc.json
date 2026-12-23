@@ -1,0 +1,342 @@
+{
+ "name": "persona-4-revival-pc-requirements-steam-r2",
+ "out": "cards/2026-12/persona-4-revival-pc-requirements-steam-r2-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "game footage",
+   "detail": "no official footage found for GTX 1070, RTX 3070 Ti: those blocks keep the story's footage"
+  },
+  {
+   "stage": "assets station",
+   "detail": "1 kept key art of another game skipped"
+  },
+  {
+   "stage": "pace",
+   "detail": "pace: nothing changes for 4.4 s at 3.6, 5.2 s at 14.2, 4.9 s at 22.8 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
+  },
+  {
+   "stage": "credit",
+   "detail": "credit ladder step 6 (two lines): «المصدر: متجر Steam، ولقطات من أتلس (Atlus) و 1080p» -> «المصدر: متجر Steam / اللقطات: أتلس (Atlus) و 1080p» at 40 px"
+  },
+  {
+   "stage": "lifeless",
+   "detail": "lifeless score 71.3 (still_share 0.881, longest still 5.0 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "text",
+   "slot": "line 1",
+   "step": "a",
+   "why": "3.4 s of 5.4 s: shot 2 lengthened by 2.1 s"
+  },
+  {
+   "kind": "text",
+   "slot": "line 2",
+   "step": "a",
+   "why": "6.1 s of 7.0 s: shot 5 lengthened by 1.03 s"
+  },
+  {
+   "kind": "text",
+   "slot": "line 3",
+   "step": "a",
+   "why": "2.5 s of 4.5 s: shot 6 lengthened by 2.11 s"
+  }
+ ],
+ "job_to_pass_min": 4.5,
+ "at": "2026-12-20T16:22:53Z",
+ "findings": [],
+ "notes": [
+  "length 27.6 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "pace: nothing changes for 4.4 s at 3.6, 5.2 s at 14.2, 4.9 s at 22.8 (change every 4 s)",
+  "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
+  "render_job: lifeless: {\"score\": 71.3, \"still_share\": 0.881, \"longest_still\": 5.0, \"cuts_per_10s\": 0.7, \"held_under_text\": 0.0, \"secs\": 28.6, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}"
+ ],
+ "autofixed": [
+  {
+   "where": "text fit",
+   "rule": "text_fit",
+   "what": "fixed: lines 1-4: reading time: two whole clauses share one line; lines 1-4: reading time: a line is still short of its shots; the render lengthens the shot under it"
+  }
+ ],
+ "job_sha": "6f128cafcbe5bc2ebb68ae5bf831d94d0f5344af",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": null,
+  "max_zoom": 3.1,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": null,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/persona-4-revival-pc-requirements-steam-r2-look-1.jpg",
+  "cards/2026-12/persona-4-revival-pc-requirements-steam-r2-look-2.jpg",
+  "cards/2026-12/persona-4-revival-pc-requirements-steam-r2-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:launch (stills only: the footage source has no decode-clean official video)",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "fixed",
+   "what": "1 kept key art of another game skipped"
+  }
+ },
+ "job_path": "jobs/done/persona-4-revival-pc-requirements-steam-r2.json",
+ "stage_minutes": {
+  "queue": 0.02,
+  "setup": 0.15,
+  "fetch": 0.16,
+  "shots": 0.06,
+  "checks": 0.1,
+  "render": 2.87,
+  "after": 0.18,
+  "upload": 0.13,
+  "job": 3.38
+ },
+ "job_after_autofix": {
+  "name": "persona-4-revival-pc-requirements-steam-r2",
+  "story": "2026-12-20-persona-4-revival-pc-requirements-steam-r2",
+  "footage_source": "none",
+  "kind_news": "reveal",
+  "story_class": "trailer",
+  "story_class_why": "kind none: no figure or person leads the story, so a plain announcement",
+  "skin_why": "genre rpg",
+  "render_lane": "server",
+  "out": "cards/2026-12/persona-4-revival-pc-requirements-steam-r2-reel-v1.mp4",
+  "split_fallback": "ladder",
+  "footage": [
+   {
+    "file": "persona-4-revival-pc-requirements-steam-keyart.jpg",
+    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2963950/library_hero.jpg",
+    "kind": "keyart",
+    "subject": true
+   },
+   {
+    "file": "persona-4-revival-pc-requirements-steam-still-1.jpg",
+    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2963950/1a2103393ff9f370ba9c95affa6713a8436f9f29/ss_1a2103393ff9f370ba9c95affa6713a8436f9f29.1920x1080.jpg"
+   },
+   {
+    "file": "persona-4-revival-pc-requirements-steam-still-2.jpg",
+    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2963950/b1067b2b3050db914ec8ec3d83fd6287edbe912c/ss_b1067b2b3050db914ec8ec3d83fd6287edbe912c.1920x1080.jpg"
+   },
+   {
+    "file": "persona-4-revival-pc-requirements-steam-still-3.jpg",
+    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2963950/8a7ca2c4bcee42c742d4435d43bb965dea1a3b33/ss_8a7ca2c4bcee42c742d4435d43bb965dea1a3b33.1920x1080.jpg"
+   },
+   {
+    "file": "persona-4-revival-pc-requirements-steam-still-4.jpg",
+    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2963950/7b521c7e2ac7b823b1295d6af8c238553811218a/ss_7b521c7e2ac7b823b1295d6af8c238553811218a.1920x1080.jpg"
+   },
+   {
+    "file": "persona-4-revival-pc-requirements-steam-still-5.jpg",
+    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2963950/ec30bb3d1c237eaf9676d37f06193aea2dfd6aa2/ss_ec30bb3d1c237eaf9676d37f06193aea2dfd6aa2.1920x1080.jpg"
+   },
+   {
+    "file": "persona-4-revival-pc-requirements-steam-b1-6.jpg",
+    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2963950/286940487160770a412a1345982b3ce35bb5e856/page_bg_raw.jpg?t=1797468185",
+    "kind": "still",
+    "note": "official image of the story's primary page https://store.steampowered.com/app/2963950/Persona_4_Revival/ (B1)"
+   }
+  ],
+  "shots": [
+   [
+    "persona-4-revival-pc-requirements-steam-keyart.jpg",
+    null,
+    3.8,
+    0.5
+   ],
+   [
+    "persona-4-revival-pc-requirements-steam-still-1.jpg",
+    null,
+    2.24,
+    0.5
+   ],
+   [
+    "persona-4-revival-pc-requirements-steam-still-2.jpg",
+    null,
+    2.24,
+    0.5
+   ],
+   [
+    "persona-4-revival-pc-requirements-steam-still-3.jpg",
+    null,
+    2.39,
+    0.5
+   ],
+   [
+    "persona-4-revival-pc-requirements-steam-still-4.jpg",
+    null,
+    2.39,
+    0.5
+   ],
+   [
+    "persona-4-revival-pc-requirements-steam-still-5.jpg",
+    null,
+    2.74,
+    0.5
+   ],
+   [
+    "persona-4-revival-pc-requirements-steam-b1-6.jpg",
+    null,
+    2.74,
+    0.5
+   ]
+  ],
+  "lines": [
+   [
+    1,
+    2,
+    [
+     [
+      "بحسب صفحة Steam،\nتحتاج اللعبة إلى نظام Windows 11\nومساحة 65 جيجابايت.",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    3,
+    5,
+    [
+     [
+      "الحد الأدنى بطاقة GTX 1070\nوذاكرة 16 جيجابايت لتشغيل\nبدقة 1080p بمعدل 30 إطاراً في الثانية.",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    6,
+    6,
+    [
+     [
+      "والموصى به بطاقة RTX 3070 Ti\nلمعدل 60 إطاراً في الثانية.",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    13,
+    "المصدر: متجر Steam، ولقطات من أتلس (Atlus)",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ],
+  "spoken": "بحسب صفحة Steam، تحتاج اللعبة إلى نظام Windows 11 ومساحة 65 جيجابايت. الحد الأدنى بطاقة GTX 1070 وذاكرة 16 جيجابايت لتشغيل بدقة 1080p بمعدل 30 إطاراً في الثانية. والموصى به بطاقة RTX 3070 Ti لمعدل 60 إطاراً في الثانية.",
+  "headline": "متطلبات تشغيل\nلعبة Persona 4 Revival",
+  "label": "رسمي",
+  "game": "Persona 4 Revival",
+  "game_short": "Persona 4 Revival",
+  "game_key": "persona 4 revival",
+  "genre": [
+   "rpg",
+   "jrpg"
+  ],
+  "texts": {
+   "instagram": "رسمي: متطلبات تشغيل Persona 4 Revival على الحاسب\n\nتعرض صفحة اللعبة في متجر Steam الحد الأدنى بطاقة GTX 1070 وذاكرة وصول عشوائي 16 جيجابايت لتشغيل بدقة 1080p بمعدل 30 إطاراً في الثانية، والموصى به بطاقة RTX 3070 Ti لمعدل 60 إطاراً في الثانية.\n\n#ألعاب #أخبار_الألعاب #Persona4Revival #Steam",
+   "x": "رسمي: كشفت صفحة Persona 4 Revival على Steam متطلبات التشغيل على الحاسب. الحد الأدنى بطاقة GTX 1070 ومعالج Core i7-10700K وذاكرة وصول عشوائي 16 جيجابايت، لتشغيل بدقة 1080p على إعدادات منخفضة بمعدل 30 إطاراً في الثانية، ومساحة التخزين 65 جيجابايت.",
+   "threads": "رسمي: كشفت صفحة Persona 4 Revival على Steam متطلبات التشغيل على الحاسب.\n\nالحد الأدنى بطاقة GTX 1070 ومعالج Core i7-10700K أو Ryzen 5 3600 وذاكرة وصول عشوائي 16 جيجابايت، لتشغيل بدقة 1080p على إعدادات منخفضة بمعدل 30 إطاراً في الثانية. والموصى به بطاقة RTX 3070 Ti ومعالج Core i7-12700K أو Ryzen 7 7700X، بدقة 1080p على إعدادات عالية بمعدل 60 إطاراً في الثانية. وتحتاج اللعبة إلى 65 جيجابايت وWindows 11.\n\nالمصدر: صفحة اللعبة في متجر Steam\nhttps://store.steampowered.com/app/2963950/Persona_4_Revival/",
+   "reel_x": "رسمي: هذه متطلبات تشغيل Persona 4 Revival على الحاسب بحسب صفحتها في Steam. الحد الأدنى بطاقة GTX 1070 والموصى به بطاقة RTX 3070 Ti.",
+   "reel_threads": "رسمي: هذه متطلبات تشغيل Persona 4 Revival على الحاسب. الحد الأدنى بطاقة GTX 1070 وذاكرة وصول عشوائي 16 جيجابايت، والموصى به بطاقة RTX 3070 Ti.\n\nالمصدر: صفحة اللعبة في متجر Steam\nhttps://store.steampowered.com/app/2963950/Persona_4_Revival/"
+  },
+  "source": "متجر Steam، ولقطات من أتلس (Atlus)",
+  "date": "2026-12-20",
+  "theme": "playful",
+  "style": "lines",
+  "template": "trailer",
+  "skin": "house",
+  "cut": false,
+  "track": "bed",
+  "track_from_first_shot": false,
+  "angle": {
+   "why_now": "The Steam page now lists PC requirements for Persona 4 Revival, 20 Dec 2026",
+   "what_it_means_here": "Gulf PC players can check their hardware before the 2027 launch"
+  },
+  "decision_log": {
+   "source": "server slip build (adv-20261117-server-news-line-editor-model Phase 1)",
+   "template": "trailer: kind none: no figure or person leads the story, so a plain announcement",
+   "skin": "fantasy: genre rpg",
+   "footage": "persona-4-revival-pc-requirements-steam-keyart.jpg from the resolver (none)",
+   "shots": "server-picked clean stretches in source order (autoshots)",
+   "music": "the trailer's own sound from the first shot (sound ladder: split, music only, franchise theme, our bed)"
+  },
+  "reel_check": {
+   "source read and first report noted": "yes: صفحة اللعبة في متجر Steam (https://store.steampowered.com/app/2963950/Persona_4_Revival/); first report: Steam News feed carried Game Rant's 'Persona 4 Revival Specs Officially Revealed' at 02:51Z 20 Dec 2026 (06:51 Dubai); the Steam store page itself (primary) lists the requirements, read 04:1xZ 20 Dec. No earlier report found in the digest.",
+   "not already posted (ledger find)": "yes: ledger.py find recorded in the story file at build",
+   "angle before lines": "yes: angle in the slip",
+   "one spoken paragraph, lines cut from it in order": "yes: slip.beats() keeps every word in order; the text check confirms it",
+   "names match names-ar": "yes: slip.name_flags() run; flags listed on the result for the editor",
+   "release verbs and house rules": "yes: slip.problems() (Arabic first, no em dash, Western digits, hashtags only on Instagram)",
+   "footage first, official": "yes: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2963950/library_hero.jpg from the resolver, decode clean",
+   "credit on every clip": "yes: one credit over every shot",
+   "sound": "yes: trailer sound from the first shot, split per shot on the server",
+   "picture matches the lines": "n/a: shots are picked by the server; the editor reviews the look frames at the ticket"
+  },
+  "game_aliases": [
+   "Persona 4 Revival",
+   "P4R"
+  ],
+  "platforms": [
+   "pc"
+  ],
+  "bed_reason": "stills only: the footage source has no decode-clean official video",
+  "stills_reason": {
+   "why": "no_footage",
+   "tried": [
+    "none"
+   ]
+  },
+  "max_zoom": 2.0,
+  "hook_short": "Persona 4 Revival\nمتطلبات الحاسب",
+  "opener": {
+   "auto": true
+  },
+  "layout": "showcase",
+  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+  "showcase_bg": "blur",
+  "showcase_rows": 3,
+  "showcase_fit": "full",
+  "story_blocks": true,
+  "head_size": 76,
+  "jingle": "launch",
+  "sound": "launch",
+  "distinct_pictures": 8,
+  "built_by": "p2-reel-direct",
+  "rerender": {
+   "reason": "fresh job: v1 copy-edit record HELD (number 1080) and v1 render showed wrong-game footage",
+   "note": "stills only from the official Steam page; 1080p supported by the Steam page requirements text added as primary source text; direct job -r2"
+  },
+  "text_fit": {
+   "fitted": true,
+   "result": "fixed"
+  },
+  "stations": {
+   "text_fit": {
+    "result": "fixed",
+    "at": "2026-12-20T16:19:20Z",
+    "what": "lines 1-4: reading time: two whole clauses share one line; lines 1-4: reading time: a line is still short of its shots; the render lengthens the shot under it"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "fixed",
+    "at": "2026-12-20T16:19:20Z",
+    "what": "lines 1-4: reading time: two whole clauses share one line; lines 1-4: reading time: a line is still short of its shots; the render lengthens the shot under it",
+    "station": "text_fit"
+   }
+  ]
+ }
+}

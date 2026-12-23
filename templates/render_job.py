@@ -867,12 +867,25 @@ def is_review(job):
 SPEAK_WORDS = re.compile(r'\bقال|قالت|صرح|صرّح|أوضح|أكد|في مقابلة|في حوار|لموقع|مقابلة|حوار|interview', re.I)
 
 
+# Words that say the person spoke TO an outlet or in an interview (14 Dec 2026, nWay closure: «وأكد رئيس الاستوديو ...
+# في منشور على LinkedIn» on a trailer-template report took the «حوار» chip because the story's kind was "person").
+INTERVIEW_WORDS = re.compile(r'مقابلة|حوار|interview|لموقع|لمجلة|لصحيفة|لقناة|لبودكاست|لبرنامج', re.I)
+
+
 def is_interview(job):
-    """An interview piece: a people or quote story whose text has the person speaking or interviewed."""
+    """An interview piece. An interview kind is one; a people or quote piece (template people or quote, or a quote kind)
+    is one when its text has the person speaking (قال، أكد ...) or interviewed; a story that only names a person (kind
+    person on another template) is one only when its text says the person spoke to an outlet or in an interview
+    («لموقع»، «في مقابلة»): a statement in a post or a press release is a report, not an interview (14 Dec 2026)."""
     kinds = {str(job.get(k) or '').lower() for k in ('kind', 'kind_news', 'story_class')}
-    if not (job.get('template') in ('people', 'quote') or kinds & {'interview', 'quote', 'person'}):
-        return False
-    return bool(SPEAK_WORDS.search(' '.join(str(job.get(k) or '') for k in ('headline', 'spoken'))))
+    text = ' '.join(str(job.get(k) or '') for k in ('headline', 'spoken'))
+    if 'interview' in kinds:
+        return True
+    if job.get('template') in ('people', 'quote') or 'quote' in kinds:
+        return bool(SPEAK_WORDS.search(text))
+    if 'person' in kinds:
+        return bool(INTERVIEW_WORDS.search(text))
+    return False
 
 
 def piece_label(job):
@@ -897,12 +910,27 @@ def designed_opener(job, video):
     jingle flavour (opener.flavour), the picture from the job's shots or, with none, a still of the Reel itself. A
     failure leaves the Reel as rendered (templates never refuse)."""
     import opener as OP
+    if cover_apart(job):                        # the per-job switch: the cover beside the video, never in it
+        work = video + '.apart.mp4'
+        shutil.copyfile(video, work)
+        designed_opener(dict(job, cover_in_video=True, voice_open=None), work)
+        cover_aside(video, work)
+        job['jingle'] = OP.flavour(job)
+        if job.get('voice_open'):
+            import voiceopen as VO
+            VO.apply(job, video, C.U, ROOT)
+        return
     try:
         job['jingle'] = OP.flavour(job)
         note = OP.build(job, C.U, video, [s for s in job.get('shots') or [] if isinstance(s, (list, tuple))])
         print(f'render_job: opener: {note}', flush=True)
     except Exception as e:                      # noqa: BLE001
         print(f'render_job: opener not joined: {type(e).__name__}: {e}', flush=True)
+        if OP.one_pattern():                    # rule 1 (Mohammad, 12 Dec 2026): the Reel still opens on a cover
+            try:
+                print(f'render_job: opener: {OP.fallback_cover(job, C.U, video)}', flush=True)
+            except Exception as e2:             # noqa: BLE001
+                print(f'render_job: fallback cover not joined: {type(e2).__name__}: {e2}', flush=True)
     if job.get('voice_open'):                   # Mohammad's voice as the opening sound (5 Dec 2026, D)
         import voiceopen as VO
         VO.apply(job, video, C.U, ROOT)
@@ -957,6 +985,97 @@ def vertical_source(job):
     return seen
 
 
+def cover_first(job):
+    """Rule 1 (Mohammad, 12 Dec 2026, the one cover pattern, ops/cadence.json "cover_one_pattern"): every Reel opens on
+    a cover; the body layout is never the first frame or the grid tile. With the switch on, a job without an opener (a
+    strict job, "opener": false) gets one; a voiced Reel keeps its own opening (the voice is master). Off: nothing.
+    Returns True when it set the opener."""
+    import opener as OP
+    if not isinstance(job, dict) or not OP.one_pattern() or job.get('voice_master') or job.get('full_trailer'):
+        return False
+    if job.get('opener'):
+        return False
+    job['opener'] = {'auto': True}
+    print('render_job: cover: every Reel opens on a cover (one cover pattern, 12 Dec 2026)', flush=True)
+    return True
+
+
+def cover_apart(job):
+    """The per-job switch (Mohammad, 23 Dec 2026): "cover_in_video": false. The cover is still built, by the same ladder
+    and rules, but as a picture beside the Reel (<reel>-thumb.jpg, the grid thumbnail), and the video opens on the body.
+    Without the key, or with true, the cover opens the video as before."""
+    return isinstance(job, dict) and job.get('cover_in_video') is False
+
+
+def cover_aside(video, work):
+    """The cover built on `work`, a copy of the Reel, as <reel>-thumb.jpg; `video` itself is not touched."""
+    thumb = os.path.splitext(video)[0] + '-thumb.jpg'
+    try:
+        if _probe_dur(work) - _probe_dur(video) >= 0.5:
+            subprocess.run(['ffmpeg', '-nostdin', '-y', '-v', 'error', '-i', work, '-frames:v', '1', '-q:v', '2', thumb],
+                           check=True)
+    finally:
+        os.remove(work)
+    made = os.path.exists(thumb)
+    print('render_job: cover kept out of the video (cover_in_video false): '
+          + (os.path.basename(thumb) if made else 'NO COVER PICTURE WAS BUILT'), flush=True)
+    return thumb if made else None
+
+
+def body_backdrop():
+    """ops/cadence.json "body_backdrop": "blur" (default, Mohammad 3 Dec and 15 Dec 2026: the same clip scaled to fill
+    9:16, blurred and dimmed, moving with the trailer) or "ground" (the plain indigo band with wave lines)."""
+    try:
+        v = json.load(open(os.path.join(ROOT, 'ops', 'cadence.json'), encoding='utf-8')).get('body_backdrop', 'blur')
+    except Exception:                           # noqa: BLE001
+        v = 'blur'
+    return 'flat' if v == 'ground' else 'blur'
+
+
+BACKDROP_LUMA = 70.0    # the dimmed backdrop's brightest band reads at most about this mean luma behind white text
+
+
+def backdrop_dim(job, shot_list):
+    """Readability on the blurred backdrop (Mohammad, 15 Dec 2026, 3): three frames of each footage shot (start, middle,
+    end) are read in the bands above and below the trailer; the brightest one sets reel.SHOW_BG_DIM so that, dimmed, it
+    stays under BACKDROP_LUMA (from about half brightness down to 0.25 at most). Returns the dim used."""
+    import tempfile
+    import numpy as np
+    from PIL import Image
+    worst = 0.0
+    tmp = tempfile.mkdtemp(prefix='bgdim-')
+    try:
+        for i, sh in enumerate(shot_list or []):
+            if not isinstance(sh, (list, tuple)) or len(sh) < 3:
+                continue
+            f, st, d = sh[0], float(sh[1] or 0), float(sh[2] or 0)
+            src = C.U + str(f)
+            if not os.path.exists(src) or '-gfx-' in str(f):
+                continue
+            is_img = str(f).lower().endswith(('.jpg', '.jpeg', '.png', '.webp'))
+            for k, t in enumerate([0.0] if is_img else [st + 0.1, st + d / 2, st + max(0.1, d - 0.2)]):
+                fr = os.path.join(tmp, f'{i}-{k}.png')
+                if is_img:
+                    im = Image.open(src).convert('L')
+                else:
+                    subprocess.run(['ffmpeg', '-nostdin', '-y', '-v', 'error', '-ss', f'{t:.2f}', '-i', src, '-frames:v', '1',
+                                    '-vf', 'scale=320:-2', fr], timeout=60)
+                    if not os.path.exists(fr):
+                        continue
+                    im = Image.open(fr).convert('L')
+                a = np.asarray(im.resize((90, 160)), dtype=float)   # the clip as the backdrop fills 9:16
+                worst = max(worst, float(a[:48].mean()), float(a[-56:].mean()))
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
+    dim = reel.SHOW_BG_DIM
+    if worst * dim > BACKDROP_LUMA:
+        dim = max(0.25, round(BACKDROP_LUMA / worst, 2))
+        reel.SHOW_BG_DIM = dim
+    job['backdrop_dim'] = {'brightest': round(worst, 1), 'dim': dim}
+    print(f'render_job: backdrop: blurred clip behind the trailer, brightest band luma {worst:.0f}, dim {dim}', flush=True)
+    return dim
+
+
 def default_layout(job):
     """The new layout on every template (Mohammad, 1 and 2 Dec 2026): a 2 s opening card (a still frame of the news, the
     news kind and the game, the chip, the source and the jingle for its kind), then the footage at 16:9 uncropped in the
@@ -967,8 +1086,10 @@ def default_layout(job):
     takes the layout."""
     if not isinstance(job, dict):
         return False
-    if not job.get('opener') and not job.get('voice_master'):   # a voiced Reel opens on its first shot: the voice is master
-        job['opener'] = {'auto': True}           # every Reel opens on the opening card, the cover (2 Dec 2026)
+    import opener as OP_
+    if not job.get('opener') and (not job.get('voice_master') or OP_.one_pattern()):   # every Reel opens on the cover
+        job['opener'] = {'auto': True}           # (2 Dec 2026); voiced Reels too under the one cover pattern (Mohammad,
+                                                 # 13 Dec 2026, decision b): the voice moves by the cover's length
     if job.get('new_layout') is False or not job.get('shots') or designed(job):
         return False
     if job.get('full_crop') or job.get('layout') == 'full_crop':   # a deliberate full-screen crop (Mohammad, 7 Dec 2026):
@@ -995,8 +1116,9 @@ def default_layout(job):
     # key art cover held about a second, then the trailer at full width in its own 16:9 shape, never cropped; the
     # headline above in its band for the whole Reel; the story lines below in the one fixed size; credit and chips in
     # their places; the bands are the designed ground in the template colours, never a blur, never empty.
-    job['showcase_bg'] = 'flat'
-    job['showcase_rows'] = 3
+    job['showcase_bg'] = body_backdrop()         # (Mohammad, 15 Dec 2026, restoring his 3 Dec decision): the same clip
+    job['showcase_rows'] = 3                     # blurred and dimmed above and below the trailer; "ground" in the switch
+                                                 # restores the 7 Dec flat band (commit e3bd84a), never a job default
     job['showcase_fit'] = 'full'
     if job.get('spoken') and not job.get('voice_master'):
         job['story_blocks'] = True
@@ -1429,6 +1551,10 @@ def games_named(job):
         clause = re.split(r'[،,.؛:]', sp[:m.start()])[-1]   # characters, not games (9 Dec 2026: «شخصيات مثل SpongeBob
         if re.search(r'(شخصي|بطل|البطلة|الممثل|المغني|الفريق)', clause):   # و Garfield» pulled in a Garfield Kart trailer)
             continue
+        if re.search(r'(?:^|\s)(?:[وب]?(?:ال)?(?:وضع|أوضاع|طور|أطوار|نظام|ميزة|خاصية|خريطة|خرائط|ساحة|ساحات|مهمة|مهمات|'
+                     r'تحديث|حزمة|توسعة|موسم|سلاح|فئة|حدث|فعالية)|[بل]?كل)(?:\s+\S+){0,2}\s*$', clause):
+            continue                            # a mode, map or feature of the story's game, not another game (12 Dec 2026:
+                                                # «وضع المشاهدة Theater» pulled in Step Theater, «طور Deathmatch» another game)
         near = clause[-40:] + ' ' + re.split(r'[،,.؛]', sp[m.end():])[0][:60]   # 10 Dec 2026: «فوز Orion بمسابقة»
         if re.search(r'(شخصي|بطل|حامٍ|حام |اللاعب|لاعب |فوز|ينضم|سينضم|انضم|المخرج|المدير|يُدعى|يدعى)', near):
             continue                            # and «سينضم فيه Dracula إلى الشخصيات» pulled in two other games' trailers
@@ -1575,8 +1701,6 @@ def _station_b_caps(job):
     """The assets station's caps the render applies (B7 2x cap, kept art of another game skipped)."""
     if job.get('max_zoom'):
         reel.SHOW_MAX_ZOOM = float(job['max_zoom'])
-    reel.HEAD_NAMES = [n for n in [job.get('game'), job.get('game_short')] + list(job.get('game_aliases') or [])
-                       if isinstance(n, str) and n.strip()]   # the game only (12 Dec 2026)
     if job.get('art_skip'):
         import framepick as FP_
         FP_.SKIP.update(job['art_skip'])
@@ -2522,7 +2646,7 @@ def shot_gate(job):
     window. A shot whose focus is null is autofocused first (as the build would), so the window checked is the one the
     Reel uses. Every problem is listed at once; the job stops before anything is built."""
     import shotgate as SG
-    if job.get('kind') in ('famitsu', 'breaking') or profile_of(job) == 'breaking':
+    if job.get('kind') in ('famitsu', 'breaking'):   # the breaking PROFILE is checked like any Reel (15 Dec 2026)
         return
     import autofix as AF                       # the server fixes what it can before it refuses (adv-20261117-gates-fix-not-refuse B)
     if AF.enabled(job):
@@ -3604,6 +3728,123 @@ def full_trailer_run(job, draft=False):
     print(f"render_job: {job['name']} done in {time.time() - t0:.0f} s (full trailer): {out}", flush=True)
 
 
+
+def old_cover_end(path):
+    """Where the old cover ends in a finished Reel: the first hard cut between 0.3 and 3.3 s after a still opening
+    (the cover is a held picture); 0.0 when the Reel opened on its body (no cover). Used by cover_only_run."""
+    import tempfile
+    import numpy as np
+    from PIL import Image
+    tmp = tempfile.mkdtemp(prefix='oldcover-')
+    try:
+        r = subprocess.run(['ffmpeg', '-nostdin', '-v', 'info', '-t', '3.4', '-i', path, '-vf',
+                            "select='gt(scene,0.15)',showinfo", '-f', 'null', '-'], capture_output=True, text=True)
+        cuts = [float(x) for x in re.findall(r'pts_time:([0-9.]+)', r.stderr) if 0.3 <= float(x) <= 3.3]
+        if not cuts:
+            return 0.0
+        cut = cuts[0]
+        frames = []
+        for t in (0.05, max(0.1, cut - 0.12)):
+            fr = f'{tmp}/f{t:.2f}.png'
+            subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-y', '-ss', f'{t:.3f}', '-i', path, '-frames:v', '1',
+                            '-vf', 'scale=270:480', fr], check=True)
+            frames.append(np.asarray(Image.open(fr).convert('L'), dtype='float32'))
+        still = float(np.abs(frames[0] - frames[1]).mean())
+        return cut if still < 12.0 else 0.0     # a moving opening was the body itself, not a held cover
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
+
+
+def cover_only_run(job):
+    """Rebuild only the cover of a finished Reel (Mohammad, 13 Dec 2026: the one cover pattern for every Reel scheduled
+    and not yet published). job["cover_only"] = {"from": <finished Reel>, "out": <new Reel>}. The old cover (a held
+    picture before the first cut) is cut off, the cover is built with today's rules (opener.build, the one-pattern
+    fallback when it fails) and joined ahead of the unchanged body. The body, its sound and the end card are not
+    re-rendered."""
+    import opener as OP
+    import softgate as SG_
+    co = job['cover_only']
+    src, out = co['from'], co['out']
+    if str(src).startswith('http'):             # the finished Reel by its public URL
+        local = os.path.join(C.U, 'cover-only-src.mp4')
+        os.makedirs(C.U, exist_ok=True)
+        urllib.request.urlretrieve(src, local)
+        src = local
+    reel.SOFT = SG_.soft(job)
+    if SG_.soft(job):
+        SG_.guarded('new layout', default_layout, job)
+    if not job.get('opener'):
+        job['opener'] = {'auto': True}
+    cover_first(job)
+    SG_.guarded('chip', piece_label, job)
+    job['jingle'] = OP.flavour(job)
+    for item in job.get('footage', []):
+        SG_.guarded('fetch', fetch, item)
+    cut = old_cover_end(src)
+    old_rung = 'picture' if cut > 0 else 'none'   # the cover the Reel already had (13 Dec 2026, DokeV: never worse)
+    os.makedirs(os.path.dirname(out) or '.', exist_ok=True)
+    body = out + '.body.mp4'
+    if cut > 0:
+        subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-y', '-ss', f'{cut:.3f}', '-i', src, '-c:v', 'libx264',
+                        *reel.FINAL_ENC, '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart',
+                        body], check=True)
+    else:
+        shutil.copyfile(src, body)
+    print(f'render_job: cover only: old cover {cut:.2f} s cut off ({"none" if not cut else "held picture"})', flush=True)
+    OP.cover_hook(job)
+    clean = out + '.clean.mp4'                  # the body before any cover, kept so a name cover can be undone
+    shutil.copyfile(body, clean)
+    before = _probe_dur(body)
+    shots = [s for s in job.get('shots') or [] if isinstance(s, (list, tuple))]
+    note = SG_.guarded('opener', OP.build, job, C.U, body, shots)
+    if not note and _probe_dur(body) - before < 0.5:
+        note = None
+    kept = False
+    if note is None or OP.name_on_ground(job):  # rule 1 (Mohammad, 13 Dec 2026): name on ground is never a silent pass
+        print('render_job: cover only: the ladder reached the name on our ground; own frame next', flush=True)
+        shutil.copyfile(clean, body)
+        for k_ in ('cover_source', 'cover_rung', 'cover_art', 'cover_rule4', 'cover_fallback', 'cover_reason'):
+            job.pop(k_, None)
+        note = SG_.guarded('own frame cover', OP.own_frame_cover, job, C.U, body, src, cut)
+        if not note and old_rung == 'picture':  # rule 2: never worse than before: the old Reel stands as it was
+            shutil.copyfile(src, body)
+            kept = True
+            job['cover_source'], job['cover_rung'] = 'kept: the old cover', 'kept'
+            job['cover_fallback'] = 'kept old cover'
+            job['cover_reason'] = 'no own frame passed the cover judge; the rebuilt cover would have been the name on our ground'
+            note = 'kept the old cover (the new one would have been a lower rung)'
+        elif not note:                          # the Reel had no cover: the story's own picture on our ground, then the name
+            note = SG_.guarded('opener', OP.safe_cover, job, C.U, body)
+            if not note:
+                note = SG_.guarded('opener fallback', OP.fallback_cover, job, C.U, body)
+    os.remove(clean)
+    if not kept and _probe_dur(body) - before < 0.5:
+        raise SystemExit('render_job: cover only: no cover could be built; the old Reel stands')
+    new_rung = ('picture' if kept or not OP.name_on_ground(job) else 'name')
+    shutil.move(body, out)
+    fr = re.sub(r'\.mp4$', '', out) + '-cover.jpg'
+    subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-y', '-ss', '0.3', '-i', out, '-frames:v', '1', '-q:v', '3', fr])
+    rec = {k: job.get(k) for k in ('cover_source', 'cover_rung', 'cover_art', 'cover_rule4', 'cover_fallback') if job.get(k)}
+    print('render_job: cover only: ' + str(note) + ' | ' + json.dumps(rec, ensure_ascii=False), flush=True)
+    dec = subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-i', out, '-f', 'null', '-'], capture_output=True, text=True)
+    d_new, d_old = _probe_dur(out), _probe_dur(src)
+    final_ok = not dec.stderr.strip() and d_new > d_old - cut + 0.4
+    stations = {                                # rule 3: the Picture and Final file stations, recorded like any render
+        'picture': {'result': ('fallback' if job.get('cover_fallback') else 'pass'),
+                    'what': f"cover only: old {old_rung}, new {new_rung}; {job.get('cover_rung') or ''} "
+                            f"{job.get('cover_art') or ''}; {job.get('cover_reason') or ''}"[:300]},
+        'final': {'result': 'pass' if final_ok else 'fallback',
+                  'what': f'decode {"clean" if not dec.stderr.strip() else "errors: " + dec.stderr.strip()[:120]}; '
+                          f'{d_new:.2f} s (was {d_old:.2f} s, old cover {cut:.2f} s)'},
+    }
+    with open(re.sub(r'\.mp4$', '', out) + '-cover.json', 'w') as fh:
+        json.dump({'name': job.get('name'), 'old_rung': old_rung, 'new_rung': new_rung, 'kept': kept,
+                   'record': rec, 'stations': stations}, fh, ensure_ascii=False, indent=1)
+    print('render_job: cover only stations: ' + json.dumps(stations, ensure_ascii=False), flush=True)
+    if not final_ok:
+        raise SystemExit('render_job: cover only: the final file failed its check; the old Reel stands')
+    print(f'COVER_ONLY_DONE {out} {fr}', flush=True)
+
 def run(job, draft=False):
     if job.get('full_trailer'):                 # full-trailer mode: its own path, nothing below touches it
         return full_trailer_run(job, draft)
@@ -3615,6 +3856,8 @@ def run(job, draft=False):
         print(f'render_job: cover proof: {out}: {note or "no key art, photo or event art: a trailer frame would be the cover"}',
               flush=True)
         return
+    if job.get('cover_only'):                   # a new cover on a finished Reel, the body untouched (Mohammad, 13 Dec 2026)
+        return cover_only_run(job)
     if job.get('kind') == 'famitsu':
         return famitsu(job, draft)
     if job.get('kind') == 'breaking':
@@ -3633,6 +3876,7 @@ def run(job, draft=False):
         SG_.guarded('person plate', PF.fix, job)
     if SG_.soft(job):
         SG_.guarded('new layout', default_layout, job)   # the new default layout on every lane (2 Dec 2026)
+    cover_first(job)                            # rule 1 of the one cover pattern (switch; off: nothing)
     SG_.guarded('chip', piece_label, job)        # the chip matches the kind of piece (2 Dec 2026)
     if job.get('opener') and not draft:          # one flavour per Reel: opening jingle, bed and end card (2 Dec 2026)
         import opener as OP_
@@ -3690,13 +3934,16 @@ def run(job, draft=False):
         respread(job)                           # never the same moment twice (20 Nov 2026, Ace Combat 8: 12 shots at 3.07 s)
     if SG_.soft(job) and job.get('kind') not in ('breaking', 'famitsu') and not VM:
         SG_.guarded('game shots', game_shots, job)   # each block over the game it names (4 Dec 2026, point 4)
-    if not draft and job.get('kind') not in ('breaking',) and profile_of(job) != 'breaking' and not VM:
+    if not draft and job.get('kind') not in ('breaking',) and not VM:   # breaking profile: sampled, a smaller budget
+        if profile_of(job) == 'breaking':
+            import framepick as FPB
+            FPB.BUDGET = min(FPB.BUDGET, 45.0)
         SG_.guarded('frames', frame_pick, job)  # image and scene selection on every shot (Mohammad, 3 Dec 2026)
     if job.get('showcase_fit') == 'hero' and job.get('kind') not in ('breaking', 'famitsu'):
         if not VM:
             SG_.guarded('hero opening', hero_first, job)   # the body opens on the hero shot, sharp (Mohammad, 5 Dec 2026)
         SG_.guarded('hero crop', hero_crop, job)   # crop toward 5:4 around the subject, else full-width 16:9 (5 Dec 2026)
-    if SG_.soft(job) and job.get('kind') not in ('breaking', 'famitsu') and profile_of(job) != 'breaking' and not VM:
+    if SG_.soft(job) and job.get('kind') not in ('breaking', 'famitsu') and not VM:
         SG_.guarded('hook', hook_pick, job)     # story first, then a new cover (Mohammad, 23 Nov 2026)
         track_from_first_shot(job)
     SG_.guarded('shot rules', shot_rules, job)   # shot matches line, nothing intimate beyond a kiss (27 Nov 2026)
@@ -3713,7 +3960,7 @@ def run(job, draft=False):
                 json.dump(ve, open(os.path.join(os.environ['RUNNER_TEMP'], 'cover.json'), 'w'), ensure_ascii=False)
         except Exception as e:                  # noqa: BLE001  a ledger never holds a Reel
             print(f'render_job: cover ledger entry not written: {e}', flush=True)
-    if job.get('kind') != 'breaking' and profile_of(job) != 'breaking' and not VM:
+    if job.get('kind') != 'breaking' and not VM:
         SG_.guarded('tries', tries_ladder, job)         # three renders that did not get through: 16:9 (20 Nov 2026)
         SG_.guarded('content', content_ladder, job)     # the 16:9 fallback for burnt-in text (20 Nov 2026)
     if SG_.soft(job) and job.get('kind') != 'breaking' and not VM:
@@ -3753,6 +4000,8 @@ def run(job, draft=False):
         reel.HEAD_TOP = keep_top - reel.CHIP_DROP
         if job.get('person'):                   # people: the photo and name plate in the 16:9 window (2 Dec 2026)
             SG_.guarded('person in the window', person_window, job, shot_list, draft)
+    if job.get('layout') == 'showcase' and job.get('showcase_bg', 'blur') == 'blur':
+        SG_.guarded('backdrop dim', backdrop_dim, job, shot_list)   # white text holds on the blurred backdrop (15 Dec)
     try:
       done = reel.reel(shot_list, job['headline'], job['label'], place(job), job['source'], job['date'], out,
                      theme=job['theme'], style=style, sound=snd, sound_fixed=bool(job.get('jingle')), country=job.get('country'),
@@ -3793,8 +4042,34 @@ def run(job, draft=False):
         import opener as OP
         import softgate as SG_
         OP.cover_hook(job)                      # never guarded: a cover hook cut or unfitting stops the Reel (5 Dec 2026)
+        reel_ = video
+        if cover_apart(job):                    # the per-job switch (23 Dec 2026): the whole ladder runs on a copy
+            video = reel_ + '.apart.mp4'
+            shutil.copyfile(reel_, video)
         before_ = _probe_dur(video)
+        clean_ = video + '.clean.mp4'           # rule 1 (Mohammad, 13 Dec 2026, DokeV): the name on our ground is never
+        shutil.copyfile(video, clean_)          # a silent pass; a frame of the Reel's own trailer comes first
         note = SG_.guarded('opener', OP.build, job, C.U, video, shot_list)
+        if note and OP.one_pattern() and OP.name_on_ground(job):
+            name_note, name_rec = note, {k: job.get(k) for k in ('cover_source', 'cover_rung', 'cover_art', 'cover_rule4',
+                                                                  'cover_fallback', 'cover_reason')}
+            shutil.copyfile(clean_, video)
+            note = SG_.guarded('own frame cover', OP.own_frame_cover, job, C.U, video)
+            if not note:                         # no own frame: the story's own picture on our ground, else the name
+                note = SG_.guarded('opener', OP.safe_cover, job, C.U, video)
+            if not note:
+                shutil.copyfile(clean_, video)
+                note = SG_.guarded('opener', OP.build, job, C.U, video, shot_list) or name_note
+                job.update({k: v for k, v in name_rec.items() if v})
+                job['cover_fallback'] = 'designed'   # recorded as a fallback on the station board, never as passed
+        os.remove(clean_)
+        if not note and _probe_dur(video) - before_ < 0.5:   # a Reel never goes out without a cover (Mohammad, 13 Dec
+            note = SG_.guarded('opener', OP.safe_cover, job, C.U, video)   # 2026): the story's own picture on our ground
+        if note is None and OP.one_pattern():   # rule 1 (Mohammad, 12 Dec 2026): never the body as the first frame; the
+            note = SG_.guarded('opener fallback', OP.fallback_cover, job, C.U, video)   # name only with no picture at all
+        if video != reel_:
+            cover_aside(reel_, video)
+            video = reel_
         added_ = round(max(0.0, _probe_dur(video) - before_), 3)
         if job.get('voice_open') and isinstance(job['voice_open'], dict) and added_ > 0.05:
             job['voice_open']['offset'] = round(float(job['voice_open'].get('offset', 0.0)) + added_, 3)   # the cover sits
@@ -3805,6 +4080,11 @@ def run(job, draft=False):
         print(f'render_job: opener: {note or "not joined (see warnings)"}', flush=True)
         if job.get('cover_source'):              # where every cover came from (Mohammad, 7 Dec 2026, 3)
             _times_note(job, 'cover_source', job['cover_source'])
+        if job.get('cover_whole'):               # a boxed or band cover is recorded so the viewing can fail it
+            _times_note(job, 'cover_whole', True)   # (15 Dec 2026, KOTOR v2: key art in a box on its blurred copy)
+        for k_ in ('cover_rung', 'cover_art', 'cover_rule4'):   # the one cover pattern's record (12 Dec 2026)
+            if job.get(k_):
+                _times_note(job, k_, str(job[k_])[:300])
         if job.get('cover_fallback'):            # each fallback cover is counted (Mohammad, 6 Dec 2026 evening)
             _times_note(job, 'cover_fallback', job['cover_fallback'])
             _times_note(job, 'cover_reason', str(job.get('cover_reason') or '')[:400])
@@ -3881,8 +4161,6 @@ def run(job, draft=False):
 if __name__ == '__main__':
     step, path = sys.argv[1], sys.argv[2]
     job = json.load(open(path))
-    reel.HEAD_NAMES = [n for n in [job.get('game'), job.get('game_short')] + list(job.get('game_aliases') or [])
-                       if isinstance(n, str) and n.strip()]   # every step: a cut header keeps the game (12 Dec 2026)
     try:                                        # the continuous line (12 Dec 2026, switch "line"): the stations the line
         import line as LN_                      # already did for exactly this job version are skipped, nothing twice
         _line_done = LN_.mark_loaded(job)
@@ -3938,7 +4216,7 @@ if __name__ == '__main__':
             job = dict(job, _gate_spoken=True)   # the gate already lists the missing paragraph; the text check skips it
         import softgate as SG0
         if SG0.soft(job) and job.get('kind') not in ('breaking', 'famitsu') and job.get('spoken') \
-                and job.get('layout') in (None, 'showcase') and profile_of(job) != 'breaking':
+                and job.get('layout') in (None, 'showcase'):
             import copy                         # the lines the render will draw (Dragon Quest Monsters, 5 Dec 2026: an old
             drawn = copy.deepcopy(job)          # over-wide line that the new layout never draws stopped the job here):
             try:                                # the new layout and its story blocks, checked instead of the job's lines

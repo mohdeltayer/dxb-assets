@@ -1,0 +1,40 @@
+{
+ "story": "2026-12-21-nintendo-ai-game-data-compression-patent-4gamer",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-21T07:13:16Z",
+   "by": "sonnet-reader-4",
+   "hash_read": "02157aaa74a7d9f2f5727a235fed684246e8f43ecd518c069be0ad49b2ff71c0",
+   "claims": 10,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "story_headline",
+     "text": "نينتندو تقدم براءة اختراع لضغط بيانات الألعاب",
+     "why": "Reads as Nintendo submitting/presenting a patent, which can suggest one granted. The source is a patent APPLICATION (特許出願). The body texts say «طلب براءة اختراع» correctly.",
+     "fix": "نينتندو تتقدم بطلب براءة اختراع لضغط بيانات الألعاب"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-21T07:13:52Z",
+   "by": "sonnet-reader-6",
+   "hash_read": "02157aaa74a7d9f2f5727a235fed684246e8f43ecd518c069be0ad49b2ff71c0",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-02157aaa74a7",
+  "hash": "02157aaa74a7d9f2f5727a235fed684246e8f43ecd518c069be0ad49b2ff71c0",
+  "at": "2026-12-21T07:13:52Z",
+  "by": "sonnet-reader-6",
+  "round": 2
+ }
+}

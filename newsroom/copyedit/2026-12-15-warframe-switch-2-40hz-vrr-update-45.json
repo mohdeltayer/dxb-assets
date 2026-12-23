@@ -1,0 +1,87 @@
+{
+ "story": "2026-12-15-warframe-switch-2-40hz-vrr-update-45",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-15T18:41:25Z",
+   "by": "sonnet-reader-a8c4",
+   "hash_read": "32c91bfb4a886230d345d8862a87caad191c5b746f9b81bc06366790dbb3b483",
+   "claims": 10,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "post_reel_threads",
+     "text": "ويدعم وضع التلفاز معدل التحديث المتغير (VRR) مع شاشة 120 هرتز",
+     "why": "Reads as if docked VRR in general needs a 120Hz display. The notes say 60Hz mode now also supports VRR docked (no 120Hz condition); the 120Hz display is needed for the 40Hz docked mode's settings. The writer should say that the 40Hz mode in TV mode needs a 120Hz screen, and that VRR is supported in docked 40 and 60Hz.",
+     "fix": ""
+    },
+    {
+     "kind": "date",
+     "field": "spoken",
+     "text": "9 ديسمبر",
+     "why": "this day and month are not in the source text (not cleared by the reader)"
+    },
+    {
+     "kind": "date",
+     "field": "post_instagram",
+     "text": "9 ديسمبر",
+     "why": "this day and month are not in the source text (not cleared by the reader)"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-15T18:44:06Z",
+   "by": "sonnet-reader-aaca",
+   "hash_read": "4797a813ce42032e3528b2cd03ebc6d275d947160be7e9160b899751a50af69d",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "spoken",
+     "text": "وفي وضع التلفاز يدعم الوضعان معدل التحديث المتغير (VRR)",
+     "why": "The sentence before names the handheld and docked modes, so «الوضعان» reads as those two; the source gives VRR for docked only (the 40Hz and 60Hz modes). A viewer could think handheld has VRR. The Instagram and Threads texts already name the modes correctly.",
+     "fix": "يدعم وضعا 40 و60 هرتز"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-16T09:11:09Z",
+   "by": "sonnet-copyedit-reader-wf3",
+   "hash_read": "79f18c35a6212dddab01f509cc3d456572ed2b1266e49c2e96a243cb0cc8b7a4",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-16T09:14:00Z",
+   "by": "sonnet-copyedit-reader-wf4",
+   "hash_read": "07bdb2dcf4bda19f660fd2b6dc1a8e9c068c3d3a13c808f80e3cd57d4081b37a",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-16T09:23:37Z",
+   "by": "sonnet-copyedit-reader-wf5",
+   "hash_read": "ee6875484d2c3c2dbaea4eb77e24a272ce3f57da6e85f6dfd37002ff4a47530c",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "death",
+ "approval": {
+  "id": "ce-ee6875484d2c",
+  "hash": "ee6875484d2c3c2dbaea4eb77e24a272ce3f57da6e85f6dfd37002ff4a47530c",
+  "at": "2026-12-16T09:23:37Z",
+  "by": "sonnet-copyedit-reader-wf5",
+  "round": 5
+ }
+}

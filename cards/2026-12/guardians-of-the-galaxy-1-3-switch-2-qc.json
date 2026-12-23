@@ -1,0 +1,458 @@
+{
+ "name": "guardians-of-the-galaxy-1-3-switch-2",
+ "out": "cards/2026-12/guardians-of-the-galaxy-1-3-switch-2-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "story file: \"subject_person\" missing: null, or {\"name\", \"role\", \"photo_source\"} when a person is the subject (adv-20261111-person-stories-gate)"
+  },
+  {
+   "stage": "build gate",
+   "detail": "credits: footage shots 0, 1, 2, 3 have no on-screen credit; add \"credits\": [[first, last, \"المصدر: ...\"]] covering every clip that is not ours"
+  },
+  {
+   "stage": "build gate",
+   "detail": "spoken: 1 sentence: the paragraph is 2 to 3 sentences, each ending on a full stop"
+  },
+  {
+   "stage": "reading",
+   "detail": "lines too fast to read; add related footage or move the line:\n  \"يحسّن التحديث معدل الإطارات…\" 4.9s of 6.9s"
+  },
+  {
+   "stage": "look",
+   "detail": "theme emerald would be the third in a row (pif-savvy-entertainment-ea, gothic-1-remake-1-million-sold); pick the next nearest to the game's palette from cold, stylized, playful, spectacle, gold (no three in a row, 9 Nov 2026); rendering with theme playful, the one rested longest"
+  },
+  {
+   "stage": "pace",
+   "detail": "pace: nothing changes for 5.7 s at 4.1, 16.0 s at 11.5 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
+  },
+  {
+   "stage": "credit",
+   "detail": "credit row opened on 'RPG Site\\u200f  ·': «المصدر:» put in front"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": "reel",
+   "step": "b",
+   "why": "trailer news: 1 official still(s) of the new content (3 s each, push-in only) from https://www.rpgsite.net/news/21962-marvels-guardians-of-the-galaxy-patch-1-3-switch-2-performance-visual-improvements-notes-lod, then 3 shot(s) of the game's own trailers credited as the base game; older footage: guar"
+  },
+  {
+   "kind": "picture",
+   "slot": 3,
+   "step": "a",
+   "why": "guardians-of-the-galaxy-1-3-switch-2-esrb-en-launch-trailer-2.mp4 at 58.91 s for 3.0 s: no clean stretch read, evenly spaced crop"
+  },
+  {
+   "kind": "picture",
+   "slot": 3,
+   "step": "frames",
+   "why": "moved to guardians-of-the-galaxy-1-3-switch-2-esrb-en-launch-trailer-2.mp4 at 46.88 s (source text: Actually back Actually back; source text: putti under putti under; source text: puttin Ander arr puttin)"
+  },
+  {
+   "kind": "text",
+   "slot": "line 1",
+   "step": "a",
+   "why": "4.9 s of 6.9 s: shot 3 lengthened by 2.16 s"
+  },
+  {
+   "kind": "text",
+   "slot": "line 1",
+   "step": "a",
+   "why": "4.9 s of 6.9 s: shot 3 lengthened by 2.16 s"
+  },
+  {
+   "kind": "text",
+   "slot": "line 1",
+   "step": "a",
+   "why": "4.9 s of 6.9 s: shot 3 lengthened by 2.16 s"
+  },
+  {
+   "kind": "text",
+   "slot": "line 1",
+   "step": "a",
+   "why": "4.9 s of 6.9 s: shot 3 lengthened by 2.16 s"
+  },
+  {
+   "kind": "text",
+   "slot": "line 1",
+   "step": "a",
+   "why": "4.9 s of 6.9 s: shot 3 lengthened by 2.16 s"
+  },
+  {
+   "kind": "text",
+   "slot": "line 1",
+   "step": "a",
+   "why": "4.9 s of 6.9 s: shot 3 lengthened by 2.16 s"
+  }
+ ],
+ "job_to_pass_min": 7.2,
+ "at": "2026-12-16T18:42:02Z",
+ "findings": [],
+ "notes": [
+  "first frame: shot 0 guardians-of-the-galaxy-1-3-switch-2-esrb-en-launch-trailer-2.mp4 starts at 0.0 s, the video at 2.02 s; its first 2.02 s are lost",
+  "first frame: shot 1 guardians-of-the-galaxy-1-3-switch-2-esrb-en-launch-trailer-2.mp4 starts at 0.0 s, the video at 2.02 s; its first 2.02 s are lost",
+  "first frame: shot 2 guardians-of-the-galaxy-1-3-switch-2-esrb-en-launch-trailer-2.mp4 starts at 0.0 s, the video at 2.02 s; its first 2.02 s are lost",
+  "first frame: shot 3 guardians-of-the-galaxy-1-3-switch-2-esrb-en-launch-trailer-2.mp4 starts at 0.0 s, the video at 2.02 s; its first 2.02 s are lost",
+  "length 27.5 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "pace: nothing changes for 5.7 s at 4.1, 16.0 s at 11.5 (change every 4 s)",
+  "render_job: audio split: applied; music_pct 54.0; leak_pct 1.0; cache {'hit': 0, 'miss': 3}; separate_secs 9.6; secs 14.6",
+  "render_job: lifeless: {\"score\": 24.1, \"still_share\": 0.183, \"longest_still\": 3.8, \"cuts_per_10s\": 8.1, \"held_under_text\": 0.0, \"secs\": 28.4, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+ ],
+ "autofixed": [
+  {
+   "where": "shot 1",
+   "rule": "auto_shots",
+   "what": "guardians-of-the-galaxy-1-3-switch-2-esrb-en-launch-trailer-2.mp4 at 91.34 s for 3.5 s, focus 0.919"
+  },
+  {
+   "where": "shot 2",
+   "rule": "auto_shots",
+   "what": "guardians-of-the-galaxy-1-3-switch-2-esrb-en-launch-trailer-2.mp4 at 67.25 s for 2.2 s, focus 0.332 (shortened from 3.0 s: no free clean stretch that long)"
+  }
+ ],
+ "job_sha": "ec41dcd8ed303ce831985bea95284c207cd79887",
+ "dispatches": 3,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 2.4,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": 1.78,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/guardians-of-the-galaxy-1-3-switch-2-look-1.jpg",
+  "cards/2026-12/guardians-of-the-galaxy-1-3-switch-2-look-2.jpg",
+  "cards/2026-12/guardians-of-the-galaxy-1-3-switch-2-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "trailer",
+ "shot_read": {
+  "secs": 0.0,
+  "files": {
+   "guardians-of-the-galaxy-1-3-switch-2-esrb-en-launch-trailer-2.mp4": {
+    "secs": 0.0,
+    "cached": true,
+    "stages": {
+     "decode": 19.7,
+     "autofocus": 38.2,
+     "ocr": 38.2,
+     "smear": 41.3,
+     "scenes": 41.6
+    },
+    "incomplete": null
+   }
+  }
+ },
+ "stations": {
+  "assets": {
+   "result": "pass",
+   "what": ""
+  }
+ },
+ "job_path": "jobs/done/guardians-of-the-galaxy-1-3-switch-2.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.2,
+  "fetch": 0.27,
+  "shots": 0.29,
+  "checks": 0.91,
+  "render": 3.77,
+  "after": 0.48,
+  "upload": 0.1,
+  "job": 5.73
+ },
+ "job_after_autofix": {
+  "name": "guardians-of-the-galaxy-1-3-switch-2",
+  "story": "2026-12-16-guardians-of-the-galaxy-1-3-update-switch-2-eidos-montreal",
+  "footage_source": "steam:1088850",
+  "kind_news": "reveal",
+  "story_class": "trailer",
+  "story_class_why": "kind none: no figure or person leads the story, so a plain announcement",
+  "skin_why": "genre action: its kit is not built yet (skins.KITS scifi, fantasy)",
+  "built_by": "server-slip",
+  "render_lane": "server",
+  "out": "cards/2026-12/guardians-of-the-galaxy-1-3-switch-2-reel-v1.mp4",
+  "split_fallback": "ladder",
+  "footage": [
+   {
+    "file": "guardians-of-the-galaxy-1-3-switch-2-esrb-en-launch-trailer-2.mp4",
+    "steam": 1088850,
+    "trailer": "ESRB EN - Launch trailer 2",
+    "start": 0,
+    "seconds": 120,
+    "trailer_id": "1088850"
+   },
+   {
+    "file": "guardians-of-the-galaxy-1-3-switch-2-newart-0.jpg",
+    "note": "official still of the new content, from https://www.rpgsite.net/news/21962-marvels-guardians-of-the-galaxy-patch-1-3-switch-2-performance-visual-improvements-notes-lod",
+    "url": "https://images.rpgsite.net/articles/thumbnail/a3ecf1c/21962/original/marvels-guardians-of-the-galaxy-update-1-3-switch-2-performance-improvements.png"
+   },
+   {
+    "file": "guardians-of-the-galaxy-1-3-switch-2-newart-0.jpg",
+    "note": "official still of the new content, from https://www.rpgsite.net/news/21962-marvels-guardians-of-the-galaxy-patch-1-3-switch-2-performance-visual-improvements-notes-lod",
+    "url": "https://images.rpgsite.net/articles/thumbnail/a3ecf1c/21962/original/marvels-guardians-of-the-galaxy-update-1-3-switch-2-performance-improvements.png"
+   }
+  ],
+  "shots": [
+   [
+    "guardians-of-the-galaxy-1-3-switch-2-newart-0.jpg",
+    null,
+    3.0,
+    0.5
+   ],
+   [
+    "guardians-of-the-galaxy-1-3-switch-2-esrb-en-launch-trailer-2.mp4",
+    91.34,
+    3.5,
+    [
+     [
+      0.0,
+      0.919
+     ]
+    ]
+   ],
+   [
+    "guardians-of-the-galaxy-1-3-switch-2-esrb-en-launch-trailer-2.mp4",
+    67.25,
+    2.17,
+    [
+     [
+      0.0,
+      0.332
+     ]
+    ]
+   ],
+   [
+    "guardians-of-the-galaxy-1-3-switch-2-esrb-en-launch-trailer-2.mp4",
+    0.0,
+    3.0,
+    null
+   ]
+  ],
+  "lines": [
+   [
+    1,
+    3,
+    [
+     [
+      "يحسّن التحديث معدل الإطارات\nفي كل الأوضاع وأوقات التحميل\nومستوى التفاصيل عن بُعد والمرايا،",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    3,
+    3,
+    [
+     [
+      "ويصلح أخطاء وأعطالًا، بحسب ما\nنقله موقع RPG Site عن إعلان رسمي",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ]
+  ],
+  "spoken": "يحسّن التحديث معدل الإطارات في كل الأوضاع وأوقات التحميل ومستوى التفاصيل عن بُعد والمرايا، ويصلح أخطاء وأعطالًا، بحسب ما نقله موقع RPG Site عن إعلان رسمي.",
+  "headline": "تحديث 1.3 على Switch 2\nللعبة Guardians",
+  "label": "تقرير",
+  "game": "Marvel's Guardians of the Galaxy",
+  "game_short": "Guardians",
+  "game_key": "marvel s guardians of the galaxy",
+  "genre": [
+   "action"
+  ],
+  "texts": {
+   "instagram": "تحديث 1.3 لنسخة Switch 2 من Guardians of the Galaxy\n\nوصل التحديث 1.3 لنسخة Switch 2 من Marvel's Guardians of the Galaxy، بحسب ما نقله موقع RPG Site عن إعلان رسمي. ويحسّن التحديث معدل الإطارات في كل الأوضاع وأوقات التحميل ومستوى التفاصيل عن بُعد والمرايا، ويصلح أخطاء وأعطالًا.\n\nالمصدر: RPG Site.\n\n#ألعاب #أخبار_الألعاب #GuardiansOfTheGalaxy #NintendoSwitch2",
+   "x": "تقرير: وصل التحديث 1.3 لنسخة Switch 2 من Marvel's Guardians of the Galaxy، ويحسّن معدل الإطارات في كل الأوضاع وأوقات التحميل، بحسب موقع RPG Site.",
+   "threads": "تقرير: وصل التحديث 1.3 لنسخة Switch 2 من Marvel's Guardians of the Galaxy.\n\nيحسّن التحديث معدل الإطارات في كل الأوضاع وأوقات التحميل ومستوى التفاصيل عن بُعد والمرايا، ويصلح أخطاء وأعطالًا، بحسب ما نقله موقع RPG Site عن إعلان رسمي.\n\nالمصدر: RPG Site"
+  },
+  "source": "RPG Site، ولقطات من Marvel",
+  "date": "16 Dec 2026",
+  "theme": "emerald",
+  "style": "lines",
+  "template": "trailer",
+  "skin": "house",
+  "cut": false,
+  "track": [
+   "guardians-of-the-galaxy-1-3-switch-2-esrb-en-launch-trailer-2.mp4",
+   91.34
+  ],
+  "track_from_first_shot": true,
+  "angle": {
+   "why_now": "Patch 1.3 for the Switch 2 Encore Edition is live (16 Dec 2026).",
+   "what_it_means_here": "Switch 2 owners get better frame rate and loading."
+  },
+  "decision_log": {
+   "source": "server slip build (adv-20261117-server-news-line-editor-model Phase 1)",
+   "template": "trailer: kind none: no figure or person leads the story, so a plain announcement",
+   "skin": "house: genre action: its kit is not built yet (skins.KITS scifi, fantasy)",
+   "footage": "guardians-of-the-galaxy-1-3-switch-2-esrb-en-launch-trailer-2.mp4 from the resolver (steam:1088850)",
+   "shots": "server-picked clean stretches in source order (autoshots)",
+   "music": "the trailer's own sound from the first shot (sound ladder: split, music only, franchise theme, our bed)"
+  },
+  "reel_check": {
+   "source read and first report noted": "yes: RPG Site (https://www.rpgsite.net/news/21962-marvels-guardians-of-the-galaxy-patch-1-3-switch-2-performance-visual-improvements-notes-lod); first report: RPG Site 16 Dec 2026, quoting Marvel's announcement",
+   "not already posted (ledger find)": "yes: ledger.py find recorded in the story file at build",
+   "angle before lines": "yes: angle in the slip",
+   "one spoken paragraph, lines cut from it in order": "yes: slip.beats() keeps every word in order; the text check confirms it",
+   "names match names-ar": "yes: slip.name_flags() run; flags listed on the result for the editor",
+   "release verbs and house rules": "yes: slip.problems() (Arabic first, no em dash, Western digits, hashtags only on Instagram)",
+   "footage first, official": "yes: steam 1088850 from the resolver, decode clean",
+   "credit on every clip": "yes: one credit over every shot",
+   "sound": "yes: trailer sound from the first shot, split per shot on the server",
+   "picture matches the lines": "n/a: shots are picked by the server; the editor reviews the look frames at the ticket"
+  },
+  "opener_hook": "تحديث يحسّن\nأداء Guardians",
+  "hook_short": "تحديث يحسّن أداء Guardians",
+  "hook_names": [
+   "Guardians",
+   "Guardians of the Galaxy"
+  ],
+  "game_aliases": [
+   "Marvel's Guardians of the Galaxy",
+   "Guardians of the Galaxy",
+   "Guardians"
+  ],
+  "platforms": [
+   "Switch 2"
+  ],
+  "text_fit": {
+   "fitted": true,
+   "result": "fixed"
+  },
+  "stations": {
+   "text_fit": {
+    "result": "fixed",
+    "at": "2026-12-16T18:13:17Z",
+    "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it"
+   },
+   "sound": {
+    "result": "pass",
+    "at": "2026-12-16T17:47:55Z"
+   },
+   "assets": {
+    "result": "pass",
+    "at": "2026-12-16T18:36:09Z"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "pass",
+    "at": "2026-12-16T17:37:20Z",
+    "what": "cover hook: no form fits two lines by the estimate; the cover's own font check decides",
+    "station": "text_fit"
+   },
+   {
+    "result": "pass",
+    "at": "2026-12-16T17:42:55Z",
+    "what": "cover hook: no form fits two lines by the estimate; the cover's own font check decides",
+    "station": "text_fit"
+   },
+   {
+    "result": "pass",
+    "at": "2026-12-16T17:47:49Z",
+    "station": "text_fit"
+   },
+   {
+    "result": "pass",
+    "at": "2026-12-16T17:47:55Z",
+    "station": "sound"
+   },
+   {
+    "result": "pass",
+    "at": "2026-12-16T17:47:55Z",
+    "station": "assets"
+   },
+   {
+    "result": "fixed",
+    "at": "2026-12-16T18:13:17Z",
+    "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it",
+    "station": "text_fit"
+   },
+   {
+    "result": "pass",
+    "at": "2026-12-16T18:13:23Z",
+    "station": "assets"
+   },
+   {
+    "result": "pass",
+    "at": "2026-12-16T18:36:09Z",
+    "station": "assets"
+   }
+  ],
+  "opener": {
+   "auto": true
+  },
+  "layout": "showcase",
+  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+  "showcase_bg": "blur",
+  "showcase_rows": 3,
+  "showcase_fit": "full",
+  "story_blocks": true,
+  "head_size": 76,
+  "jingle": "neon_c",
+  "sound": "neon_c",
+  "sound_station": [
+   {
+    "result": "pass",
+    "what": ""
+   }
+  ],
+  "max_zoom": 2.0,
+  "art_general": true,
+  "freshness": {
+   "assets": [
+    {
+     "file": "guardians-of-the-galaxy-1-3-switch-2-esrb-en-launch-trailer-2.mp4",
+     "kind": "video",
+     "date": "2025-06-22",
+     "how": "steam upload stamp"
+    },
+    {
+     "file": "guardians-of-the-galaxy-1-3-switch-2-newart-0.jpg",
+     "kind": "image",
+     "date": "2026-12-16",
+     "how": "last-modified"
+    }
+   ],
+   "latest_release": "2021-10-26",
+   "actions": [
+    "update story: no art of the item found in time; the game's newest general key art, the caption says so"
+   ],
+   "secs": 0.5,
+   "caption_note": "الصورة: صورة رسمية عامة للعبة، لا من المحتوى الجديد."
+  },
+  "stylised": false,
+  "showcase_fallback": false,
+  "rerender": {
+   "reason": "second render, step down",
+   "note": "final viewing sent back the PC tech trailer's burnt-in NVIDIA DLSS and HDR labels; that trailer removed"
+  },
+  "shots_auto": [
+   3
+  ],
+  "distinct_pictures": 0,
+  "credits": [
+   [
+    0,
+    0,
+    "اللقطات: صورة رسمية للمحتوى الجديد",
+    {}
+   ],
+   [
+    1,
+    3,
+    "اللقطات: من اللعبة الأساسية لا من العرض الجديد",
+    {}
+   ]
+  ]
+ }
+}

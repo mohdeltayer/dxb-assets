@@ -181,15 +181,26 @@ def autoexpire(state, token, now):
     if not _switch('slip_autoexpire'):
         return []
     import slip as SL
+    import agelane as AL
+    age_on = AL.on()
     out = []
+    if age_on:                                        # tray items with 1 h or less left go out as quick posts (13 Dec 2026)
+        for sid, ok in AL.tray_sweep(now):
+            print(f'slipwatch: {sid}: moved to quick from the tray (image dispatched: {ok})')
     for sid, e in sorted(state.items()):
-        if e.get('state') in ('built', 'quick_only', 'dropped', 'expired'):   # quick_only: exact game rule, 11 Dec 2026
+        if e.get('state') in ('built', 'quick_only', 'dropped', 'expired', 'tray'):   # quick_only: exact game rule, 11 Dec
             continue
         try:
             raw = json.loads(_get(f'https://api.github.com/repos/mohdeltayer/dxb-queue/contents/desk/slips/{sid}.json?ref=desk',
                                   token, raw=True))
         except Exception:                             # noqa: BLE001  unreadable: left to the normal pass
             continue
+        if isinstance(raw, dict) and raw.get('encoding') == 'base64' and 'content' in raw:
+            import base64                             # the contents API's metadata came back instead of the raw file
+            try:                                      # (13 Dec 2026: the sweep had skipped every slip read this way)
+                raw = json.loads(base64.b64decode(raw['content']).decode('utf-8'))
+            except (ValueError, UnicodeDecodeError):
+                continue
         if not isinstance(raw, dict) or (raw.get('update') or {}).get('new') or raw.get('repeat_ok'):
             continue
         try:
@@ -198,6 +209,44 @@ def autoexpire(state, token, now):
             pass
         raw = date_door(raw, now)                     # E1: never a relay's time (date station on)
         first = _t(raw.get('first_report_at'))
+        if age_on and first:
+            # age picks the line, never the end (Mohammad, 13 Dec 2026): the tray at 3 h left, quick at 1 h left or past;
+            # stills at 6 h is slip.build's (the slip is built on its stills when it is dispatched)
+            inflight = e.get('state') in ('dispatched', 'line') and e.get('dispatched_at') and \
+                now - _t(e['dispatched_at']) < dt.timedelta(minutes=45)
+            lane = AL.lane(first, now, seen=e.get('first_seen'), render_started=bool(inflight))
+            dup = next((m for m in e.get('missing') or [] if 'publer gate' in str(m) and
+                        re.search(r'already|skip it|same game', str(m))), None)
+            if dup:                                   # the duplicate station decides, unchanged: never moved for age
+                if now - first > dt.timedelta(hours=24):
+                    e.update(state='expired', reason='overlap', note='duplicate (the Publer gate): ' + str(dup)[:220])
+                    state[sid] = e
+                    out.append(sid)
+                continue
+            if lane['lane'] == 'not_picked_up':
+                e.update(state='expired', reason='old', missing=[], note=lane['reason'])
+                state[sid] = e
+                out.append(sid)
+                print(f'slipwatch: {sid}: {lane["reason"]}')
+                continue
+            raw.setdefault('id', sid)
+            if lane['lane'] == 'stills' and not inflight and e.get('age_lane') != 'stills':
+                # a slip stalled in "dispatched" or failed: sent once more, and slip.build builds it on its stills
+                e.update(state='new', age_lane='stills', note=lane['reason'], missing=[])
+                e.pop('dispatched_at', None)
+            elif lane['lane'] == 'tray' and not inflight:
+                AL.to_tray(raw, lane['reason'], now)
+                e.update(state='tray', missing=[], age_lane='tray', note=lane['reason'])
+            elif lane['lane'] == 'quick' and not AL.has_quick(sid):
+                q = AL.to_quick(raw, lane['reason'], now)
+                e.update(state='quick_only', missing=[], age_lane='quick',
+                         note=lane['reason'] + ('' if q['dispatched'] else '; the image was not dispatched: P1 makes it'))
+            else:
+                continue
+            state[sid] = e
+            out.append(sid)
+            print(f'slipwatch: {sid}: {e["note"]}')
+            continue
         if not first or now - first <= dt.timedelta(hours=24):
             continue
         hours = int((now - first).total_seconds() // 3600)
@@ -231,7 +280,7 @@ def run(dry=False, now=None):
             state[sid] = {'sha': sha, 'first_seen': _iso(now), 'state': 'built', 'missing': [],
                           'note': 'story file already on main (built by hand)'}
             continue
-        if e.get('state') in ('dropped', 'built', 'quick_only', 'expired') and e.get('sha') == sha:
+        if e.get('state') in ('dropped', 'built', 'quick_only', 'expired', 'tray') and e.get('sha') == sha:
             continue                                  # done, or dropped by an editor (a note says why), until it changes
         if e.get('sha') != sha:                       # new, or edited since: handled again
             e = {'sha': sha, 'first_seen': e.get('first_seen') or _iso(now), 'state': 'new'}
@@ -255,6 +304,18 @@ def run(dry=False, now=None):
             e.update(state='unread', missing=[f'slip not readable: {type(ex).__name__}: {str(ex)[:120]}'])
             state[sid] = e
             continue
+        if not e.get('captured_at'):                  # station Capture (13 Dec 2026): every story taken in, once
+            try:
+                cfg = json.load(open(os.path.join(ROOT, 'ops', 'cadence.json'), encoding='utf-8'))
+                if (cfg.get('stations') or {}).get('capture'):
+                    import keysless as KL_
+                    fr = slip.get('first_report_at')
+                    KL_.log('capture', sid, 'pass' if fr else 'fallback',
+                            f'taken in {_iso(now)}; first report {fr}' if fr else
+                            f'taken in {_iso(now)}; no first_report_at on the slip (the date station reads its own)')
+                    e['captured_at'] = _iso(now)
+            except Exception:                         # noqa: BLE001  the record never stops the door
+                pass
         if slip.get('dropped'):                       # the writer or the editor dropped it, with the reason
             e.update(state='dropped', missing=[], note=str(slip['dropped'])[:200])
             state[sid] = e

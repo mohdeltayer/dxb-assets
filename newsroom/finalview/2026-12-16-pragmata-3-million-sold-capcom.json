@@ -1,0 +1,108 @@
+{
+ "story": "2026-12-16-pragmata-3-million-sold-capcom",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-16T05:49:40Z",
+   "by": "sonnet-viewer-aedd9c0",
+   "file": "cards/2026-12/2026-12-16-pragmata-3-million-sold-capcom-reel-v2.mp4",
+   "sha": "34c2f14a927a10a3559cbf4e2d37dac169ac21a7c3681fc042d950c7d08408c3",
+   "cap_hash": "bdd7d1914a15994b8225bb74e3f26d683a3b358db204ebf631ec3522ed93fcfd",
+   "believes": [
+    "Pragmata has sold more than 3 million copies worldwide, per Capcom as relayed by Gematsu",
+    "It sold 1 million in its first two days after the 17 April release and 2 million in 16 days",
+    "Capcom added free Mega Man collaboration content"
+   ],
+   "faults": [
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 18.0s",
+     "text": "burnt-in English subtitle \"Let's do our best!\" in trailer footage",
+     "why": "Game footage subtitle in English under Arabic lines; harmless, footage is the right game",
+     "owner": "assets"
+    },
+    {
+     "kind": "cover_not_full",
+     "where": "body",
+     "text": "plain ground above and below the trailer at 9.0 s (26%), 21.0 s (29%)",
+     "why": "the body must show the blurred clip behind the trailer, never the plain ground (body_backdrop blur, Mohammad 15 Dec 2026); the viewer cannot clear this (not cleared by the viewer)",
+     "owner": "cover"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 9.0s and 21.0s",
+     "text": "bands above and below the trailer look mostly plain dark with only faint blur",
+     "why": "Backdrop blur is weak, a layout-polish point; nothing misleading, text readable"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-16T06:08:40Z",
+   "by": "sonnet-viewer-a817a0c",
+   "file": "cards/2026-12/2026-12-16-pragmata-3-million-sold-capcom-reel-v3.mp4",
+   "sha": "bfb253dc9bf7ea531feb0dc447e999cab789b65285d8cc3d9f153a47445153a9",
+   "cap_hash": "bdd7d1914a15994b8225bb74e3f26d683a3b358db204ebf631ec3522ed93fcfd",
+   "believes": [
+    "Pragmata has passed 3 million copies sold worldwide, as reported by Gematsu citing Capcom",
+    "It sold 1 million in its first two days after the 17 April launch and 2 million in 16 days",
+    "Capcom added free Mega Man collaboration content"
+   ],
+   "faults": [
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 13.0s",
+     "text": "Burnt-in English game subtitles in the clip",
+     "why": "Native game subtitles under the footage; harmless illustration.",
+     "owner": "assets"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 8.0s",
+     "text": "Near-black footage in the window",
+     "why": "The trailer window is almost empty at this moment; brief and not misleading."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-16T06:21:41Z",
+   "by": "sonnet-viewer-a2d1912",
+   "file": "cards/2026-12/2026-12-16-pragmata-3-million-sold-capcom-reel-v4.mp4",
+   "sha": "0d1d2b7db65c8bb57663de4053fd15bf8c7d91885b14404a6d0a36f68bb754a3",
+   "cap_hash": "bdd7d1914a15994b8225bb74e3f26d683a3b358db204ebf631ec3522ed93fcfd",
+   "believes": [
+    "Pragmata has sold more than 3 million copies worldwide, as Gematsu relays from a Capcom announcement",
+    "It sold 1 million in its first two days after the 17 April release and 2 million in 16 days",
+    "Capcom added free Mega Man collaboration content"
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "label",
+     "severity": "minor",
+     "where": "cover",
+     "text": "chip تقرير",
+     "why": "Capcom itself announced the figure (Gematsu relays it), so رسمي could fit; تقرير is the more cautious label and the text names Gematsu and Capcom, so nothing is overstated."
+    }
+   ],
+   "result": "approved"
+  }
+ ],
+ "approval": {
+  "id": "fv-0d1d2b7db6-bdd7d1",
+  "sha": "0d1d2b7db65c8bb57663de4053fd15bf8c7d91885b14404a6d0a36f68bb754a3",
+  "cap_hash": "bdd7d1914a15994b8225bb74e3f26d683a3b358db204ebf631ec3522ed93fcfd",
+  "file": "cards/2026-12/2026-12-16-pragmata-3-million-sold-capcom-reel-v4.mp4",
+  "at": "2026-12-16T06:21:41Z",
+  "by": "sonnet-viewer-a2d1912"
+ }
+}

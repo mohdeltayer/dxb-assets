@@ -1,0 +1,110 @@
+# The roundup template «حصاد اليوم» (Mohammad, "Yes, make it a template", 12 Dec 2026; on main 13 Dec 2026). Renders
+# jobs/roundup/<name>.json with templates/roundupcards.py (HyperFrames pinned as render.yml, the Dubai font from the
+# private dxb-fonts repo in a temp folder, never printed or committed, the end card from outro.py) and commits the Reel
+# and its strip to cards/YYYY-MM/ on main. Never posts: scheduling stays with the session. Dispatch only:
+#   gh api -X POST repos/mohdeltayer/dxb-assets/actions/workflows/roundup-cards.yml/dispatches -f ref=main -f 'inputs[job]=<name>'
+name: roundup-cards
+
+permissions:
+  contents: write
+
+on:
+  workflow_dispatch:
+    inputs:
+      job:
+        description: 'Job name in jobs/roundup/ (without .json)'
+        required: true
+
+jobs:
+  render:
+    if: github.repository == 'mohdeltayer/dxb-assets' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout: |
+            templates
+            jobs/roundup
+
+      - name: Runner
+        run: |
+          printf '%s' "${{ inputs.job }}" | grep -Eq '^[A-Za-z0-9][A-Za-z0-9._-]*$' || { echo "bad job name"; exit 1; }
+          test -f "jobs/roundup/${{ inputs.job }}.json" || { echo "::error::jobs/roundup/${{ inputs.job }}.json is not on main"; exit 1; }
+          {
+            echo "T_START=$(date +%s)"
+            echo "DUBAI_FONTS=$RUNNER_TEMP/dubai-fonts"
+          } >> "$GITHUB_ENV"
+
+      - name: Fonts (temp folder, outside the workspace)
+        env:
+          FONTS_TOKEN: ${{ secrets.FONTS_TOKEN }}
+        run: |
+          repo="$RUNNER_TEMP/dxb-fonts"
+          git clone -q --depth 1 "https://x-access-token:${FONTS_TOKEN}@github.com/mohdeltayer/dxb-fonts.git" "$repo"
+          mkdir -p "$DUBAI_FONTS"
+          unzip -q -C -j -o "$repo/dubai.zip" '*.ttf' -d "$DUBAI_FONTS"
+          rm -rf "$repo"
+          for w in Light Regular Medium Bold; do test -f "$DUBAI_FONTS/Dubai-$w.ttf" || { echo "Dubai-$w.ttf missing from dubai.zip"; exit 1; }; done
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+
+      - name: Tools
+        timeout-minutes: 8
+        run: |
+          sudo systemctl stop unattended-upgrades apt-daily.service apt-daily-upgrade.service apt-daily.timer apt-daily-upgrade.timer 2>/dev/null || true
+          APT="sudo DEBIAN_FRONTEND=noninteractive apt-get -o DPkg::Lock::Timeout=120 -o Acquire::Retries=3 -o Acquire::http::Timeout=30"
+          if ! command -v ffmpeg >/dev/null; then $APT update -qq 2>&1 | tail -3; timeout 150 $APT install -y -q --no-install-recommends ffmpeg 2>&1 | tail -3 || true; fi
+          if ! command -v ffmpeg >/dev/null; then
+            curl -sSL --retry 3 --max-time 180 -o "$RUNNER_TEMP/ff.tar.xz" https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-linux64-gpl.tar.xz
+            tar -xJf "$RUNNER_TEMP/ff.tar.xz" -C "$RUNNER_TEMP" && sudo cp "$RUNNER_TEMP"/ffmpeg-master-latest-linux64-gpl/bin/ff* /usr/local/bin/
+          fi
+          command -v ffmpeg
+          python -m pip install -q --timeout 60 --retries 3 pillow numpy soundfile pedalboard
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+
+      - name: HyperFrames install (pinned, as render.yml)
+        timeout-minutes: 5
+        run: |
+          mkdir -p "$RUNNER_TEMP/hf" && cd "$RUNNER_TEMP/hf"
+          npm i -s --no-audit --no-fund hyperframes@0.8.143
+          npx hyperframes browser ensure
+          echo "HF_CLI=$RUNNER_TEMP/hf/node_modules/.bin/hyperframes" >> "$GITHUB_ENV"
+
+      - name: Build
+        run: |
+          start=$(date +%s)
+          python templates/roundupcards.py "jobs/roundup/${{ inputs.job }}.json" "$RUNNER_TEMP/out"
+          secs=$(( $(date +%s) - start ))
+          python -c "import json; p='$RUNNER_TEMP/out/render.json'; d=json.load(open(p)); d['build_step_secs']=$secs; d['job_secs_incl_setup']=$(( $(date +%s) - T_START )); d['runner']='github-hosted ubuntu-latest, $(nproc) cores'; json.dump(d, open(p,'w'), indent=1)"
+          cat "$RUNNER_TEMP/out/render.json"
+
+      - name: Commit to main
+        run: |
+          rm -rf "$DUBAI_FONTS"
+          git config user.name "dxb-render"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          month=$(TZ=Asia/Dubai date +%Y-%m)
+          for i in 1 2 3 4 5; do
+            git fetch -q --depth=1 --filter=blob:none origin main
+            git reset -q --hard origin/main
+            mkdir -p "cards/$month"
+            cp "$RUNNER_TEMP"/out/${{ inputs.job }}-reel-v1.mp4 "$RUNNER_TEMP"/out/${{ inputs.job }}-strip.jpg "cards/$month/"
+            cp "$RUNNER_TEMP"/out/render.json "cards/$month/${{ inputs.job }}-render.json"
+            git add --sparse -f "cards/$month"
+            git commit -q -m "Roundup Reel ${{ inputs.job }} (roundup-cards template)" -m "$(tr -d '\n' < "cards/$month/${{ inputs.job }}-render.json" | cut -c1-400)"
+            if git push -q origin HEAD:main; then exit 0; fi
+            sleep $(( i * 5 ))
+          done
+          echo "push failed five times"; exit 1
+
+      - name: Clean the font
+        if: always()
+        run: rm -rf "$DUBAI_FONTS" 2>/dev/null || true

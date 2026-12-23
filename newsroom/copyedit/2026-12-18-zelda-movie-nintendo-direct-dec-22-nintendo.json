@@ -1,0 +1,75 @@
+{
+ "story": "2026-12-18-zelda-movie-nintendo-direct-dec-22-nintendo",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-18T14:09:47Z",
+   "by": "sonnet-helper-1",
+   "hash_read": "398948867bae3ab6029f467dcaf5338367a3ab7f6a37d7a802ba4888df9d38b1",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "repeat",
+     "field": "spoken",
+     "text": "أعلنت نينتيندو أنها ستبث عرض Nintendo Direct مخصصًا لفيلم The Legend of Zelda يوم الثلاثاء 22 ديسمبر، في السادسة مساءً بتوقيت دبي.",
+     "why": "the first line repeats the headline (Direct Zelda): it gives the next fact (who said it, what changes, what is not confirmed)"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-18T14:17:33Z",
+   "by": "sonnet-helper-4",
+   "hash_read": "8acb68f8f6a4dd2be0317ba1d6582dd2fb9bf13f982b76dc011d124cbb1cc07f",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-18T15:38:51Z",
+   "by": "helper-sonnet-zelda",
+   "hash_read": "c2f626eb8dc3e7973e0b066f8c57c3bdc5b133fa2d11defb1b74ef740169037a",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-18T17:13:59Z",
+   "by": "sonnet-helper",
+   "hash_read": "24eb573baa881a1d0a003ade630c2f374947cc1779b1c6d173bca4f2bb8a2368",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-18T18:25:58Z",
+   "by": "helper-sonnet-zelda-cover-1827",
+   "hash_read": "24eb573baa881a1d0a003ade630c2f374947cc1779b1c6d173bca4f2bb8a2368",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-18T18:30:50Z",
+   "by": "helper-sonnet-zelda-texts-1832",
+   "hash_read": "24eb573baa881a1d0a003ade630c2f374947cc1779b1c6d173bca4f2bb8a2368",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-24eb573baa88",
+  "hash": "24eb573baa881a1d0a003ade630c2f374947cc1779b1c6d173bca4f2bb8a2368",
+  "at": "2026-12-18T18:30:50Z",
+  "by": "helper-sonnet-zelda-texts-1832",
+  "round": 6
+ }
+}

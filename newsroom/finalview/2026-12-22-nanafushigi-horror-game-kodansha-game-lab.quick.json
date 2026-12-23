@@ -1,0 +1,61 @@
+{
+ "story": "2026-12-22-nanafushigi-horror-game-kodansha-game-lab.quick",
+ "state": "sent_back",
+ "rounds": [
+  {
+   "at": "2026-12-22T09:14:34Z",
+   "by": "fv-kodansha",
+   "file": "cards/quick/2026-12/2026-12-22-nanafushigi-horror-game-kodansha-game-lab.jpg",
+   "sha": "d1f1e7b761ab2c2d7037881436f954e58a33bd7fa1513963142f352e5d8f4862",
+   "cap_hash": "c37fd69c29c02daa9729e672ec0d260875290994a7ffd8bdce410b6e242ccc8c",
+   "believes": [
+    "Kodansha Game Lab is releasing a new horror game supervised by Nov Oakami of the ghost-story unit Nanafushigi, in which you play a ghost-story teller visiting haunted places (captions)",
+    "The picture, with the Japanese title この顔を、読み取らないで and 'coming soon', is that game's teaser",
+    "The information comes from a statement published on PR TIMES (card footer), although the captions credit Famitsu"
+   ],
+   "faults": [
+    {
+     "kind": "unreadable",
+     "severity": "blocking",
+     "where": "cover",
+     "text": "المصدر: بيان □□□ (PR TIMES)",
+     "why": "The name of the source in the footer renders as three empty boxes (missing glyphs), so the viewer cannot read who issued the statement.",
+     "owner": "text_fit"
+    },
+    {
+     "kind": "attribution",
+     "severity": "blocking",
+     "where": "cover",
+     "text": "المصدر: بيان ... (PR TIMES)",
+     "why": "The card presents the story as a company statement on PR TIMES. The only source given is a Famitsu article, marked secondary, and both captions credit Famitsu. Nothing in the source text mentions PR TIMES.",
+     "owner": "copy_edit"
+    },
+    {
+     "kind": "cover",
+     "severity": "blocking",
+     "where": "cover",
+     "text": "Teaser art titled この顔を、読み取らないで / 近日公開 / FACE NOT FOUND",
+     "why": "The source text never names this title or shows that it is the Kodansha Game Lab game. Its body also refers to a different horror game involving Nov Oakami, announced by 灯白社, so the art may belong to another game. A viewer would take it as the game in the captions.",
+     "owner": "picture"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "cover",
+     "severity": "minor",
+     "where": "cover",
+     "text": "Large QR code in the artwork",
+     "why": "Viewers can scan it from an outlet's card and its destination was not checked (no QR decoder available). It appears to be part of the teaser art."
+    },
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "cover",
+     "text": "No Arabic headline or label chip; the only Arabic is the branding, footer source and date",
+     "why": "The image alone does not tell an Arabic viewer what the news is; it depends entirely on the caption."
+    }
+   ],
+   "result": "sent_back"
+  }
+ ]
+}

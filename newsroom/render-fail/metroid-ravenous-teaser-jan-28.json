@@ -1,0 +1,18 @@
+{
+ "job": "metroid-ravenous-teaser-jan-28",
+ "at": "2026-12-22T02:34:12Z",
+ "run": "50954693097",
+ "verdict": "fail",
+ "findings": [
+  {
+   "check": "render",
+   "detail": "raise ValueError('showcase: the bottom band carries the story lines; a Reel with no lines would leave it empty')"
+  },
+  {
+   "check": "render",
+   "detail": "ValueError: showcase: the bottom band carries the story lines; a Reel with no lines would leave it empty"
+  }
+ ],
+ "quick_only": false,
+ "reason": "raise ValueError('showcase: the bottom band carries the story lines; a Reel with no lines would leave it empty'); ValueError: showcase: the bottom band carries the story lines; a Reel with no lines would leave it empty"
+}

@@ -1,0 +1,77 @@
+{
+ "story": "2026-12-22-fortnite-smiling-friends-trailer",
+ "state": "sent_back",
+ "rounds": [
+  {
+   "at": "2026-12-22T19:53:31Z",
+   "by": "fv-helper-afd19054",
+   "file": "cards/2026-12/fortnite-smiling-friends-trailer-reel-v2.mp4",
+   "sha": "5ce71af5ba1473029aed636dd40f808599e83df17fd3b126744677459c9a7ca0",
+   "cap_hash": "fc5c69b92143e4b26e3bfa4e821af0fc4bdd13e6bbf86d56399adc1ac9234066",
+   "believes": [
+    "Fortnite has officially announced that the Smiling Friends characters are coming to the game.",
+    "In the trailer, their boss phones them and assigns them to make the world of Fortnite smile.",
+    "From the cover alone, a viewer who does not know the series may think Thor is part of this arrival."
+   ],
+   "faults": [
+    {
+     "kind": "cover",
+     "severity": "blocking",
+     "where": "cover",
+     "text": "Fortnite key art dominated by Thor, under «رسمي» and «وصول Smiling Friends إلى Fortnite»",
+     "why": "The game is right but the subject is wrong: the only large face is Thor, who has no link to this news in the source, and no Smiling Friends character appears. A viewer who does not know the series can take Thor for what is arriving. This is a judgment call: the large FORTNITE logo shows the art is generic game art.",
+     "owner": "picture"
+    },
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "frame 3.0s-33.0s",
+     "text": "Small English subtitles burned into the trailer",
+     "why": "White on yellow or pink is faint in places, and there is no Arabic rendering of the dialogue. The Arabic headline is clear.",
+     "owner": "text_fit"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 3.0s-33.0s",
+     "text": "The same phone close-up in every sampled frame",
+     "why": "Apart from hands and edges of heads, the Smiling Friends characters are never clearly seen, and no Fortnite imagery or the 22 December end screen appears in the sampled frames. The Instagram caption mentions that date as being at the end of the trailer, which the source supports."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-22T20:24:29Z",
+   "by": "fv-helper-a9552c92",
+   "file": "cards/2026-12/fortnite-smiling-friends-trailer-reel-v3.mp4",
+   "sha": "a005a51a28fec0a1a0cd5b924cf124af9c51fa095d709975aecd29d8b81ff094",
+   "cap_hash": "fc5c69b92143e4b26e3bfa4e821af0fc4bdd13e6bbf86d56399adc1ac9234066",
+   "believes": [
+    "Fortnite has officially announced that Smiling Friends characters are coming to the game",
+    "The teaser shows the characters on a phone call with their boss, who assigns them to make the Fortnite world smile"
+   ],
+   "faults": [
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "frame 5.5s-33s",
+     "text": "Small English subtitles from the source video, thin white over the phone and yellow hand",
+     "why": "Low contrast in places and hard to read on a phone. The Arabic headline, chip and source line are clear.",
+     "owner": "text_fit"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 3s-33s",
+     "text": "All sampled body frames show the same phone-call shot",
+     "why": "Visually static. It is the official teaser and the right property, but no Fortnite gameplay or character skins appear in the sampled frames."
+    }
+   ],
+   "result": "sent_back"
+  }
+ ]
+}

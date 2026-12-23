@@ -1,0 +1,66 @@
+{
+ "story": "2026-12-22-tomb-raider-legacy-of-atlantis-croft-manor-details",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-22T10:13:33Z",
+   "by": "ce-tomb-raider-legacy-of-atlantis-croft-manor-details",
+   "hash_read": "353cdb3e2ed2fbdbda0a0901198cb3e108bd758553ed8f28818088d91646c1d3",
+   "claims": 5,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-22T10:36:23Z",
+   "by": "sonnet-reader-a627",
+   "hash_read": "2bcb7f5e5b927c5f4f385d6abacf83a31f03cbd5fd4495cefe6ae5fc4d96b2bc",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "repeat",
+     "field": "spoken",
+     "text": "تقول Crystal Dynamics إن قصر كروفت صار جزءًا أساسيًا من القصة.",
+     "why": "the first line repeats the headline (قصر كروفت قصة): it gives the next fact (who said it, what changes, what is not confirmed)"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-22T10:39:33Z",
+   "by": "sonnet-reader-af91",
+   "hash_read": "bee8a5945e9a000772f68193719e2b5bfce0cb29e72933d15f067b08caf143cd",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-22T10:47:16Z",
+   "by": "ces-tr",
+   "hash_read": "a3afe84ef6bd201ac3dc2bc2111502cff20a3425cdbf226a90969f6dce298b57",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-22T11:20:40Z",
+   "by": "a0c1688994a09eca8",
+   "hash_read": "eb3b8017b7b521d2a7a83b9e83fd84bd9a98148a087917b96c056b52805b41a9",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-eb3b8017b7b5",
+  "hash": "eb3b8017b7b521d2a7a83b9e83fd84bd9a98148a087917b96c056b52805b41a9",
+  "at": "2026-12-22T11:20:40Z",
+  "by": "a0c1688994a09eca8",
+  "round": 5
+ }
+}

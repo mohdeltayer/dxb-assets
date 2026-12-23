@@ -1,0 +1,18 @@
+{
+ "job": "gta-vi-mandy-actor-lexie-shoaibi-secrecy-ign",
+ "at": "2026-12-22T05:50:21Z",
+ "run": "50983616141",
+ "verdict": "fail",
+ "findings": [
+  {
+   "check": "render",
+   "detail": "raise ValueError(f'{what} line glues an Arabic prefix to a Latin word ({m.group(0)!r}), which flips on '"
+  },
+  {
+   "check": "render",
+   "detail": "ValueError: credit line glues an Arabic prefix to a Latin word ('وD'), which flips on screen; reword with a space («لجهاز Switch 2», «و Zelda» or «وسلسلة Zelda»): المصدر: IGN وDexerto وComplex‏  ·  ‏22 ديسمبر 2026"
+  }
+ ],
+ "quick_only": false,
+ "reason": "raise ValueError(f'{what} line glues an Arabic prefix to a Latin word ({m.group(0)!r}), which flips on '; ValueError: credit line glues an Arabic prefix to a Latin word ('وD'), which flips on screen; reword with a space («لجهاز Switch 2», «و Zelda» or «وسلسلة Zelda»): المصدر: IGN وDexerto وComplex‏  ·  ‏22 ديسمبر 2026"
+}

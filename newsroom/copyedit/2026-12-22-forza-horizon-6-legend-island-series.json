@@ -1,0 +1,91 @@
+{
+ "story": "2026-12-22-forza-horizon-6-legend-island-series",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-22T19:14:42Z",
+   "by": "p2q-read-1912",
+   "hash_read": "4ef88e61273a266f6ae7de807dc9fa5c54d7121e8ff18ae70e459ad7564533aa",
+   "claims": 3,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-22T20:26:58Z",
+   "by": "ce-helper-ad994954",
+   "hash_read": "d16af7e7d69e96b6f5d01c104522a77ed972f0c577f6f8e00e2047797f6191b9",
+   "claims": 10,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "unsupported",
+     "field": "line2",
+     "text": "سباق شوارع باسم The Marathon،\nهو الأطول في اللعبة",
+     "why": "The source says it is the longest Street Race in the game. «سباق شوارع ... هو الأطول في اللعبة» can be read as the longest race of any kind, which the source does not say. The limit to street races must be explicit, as it already is in post_reel_x."
+    },
+    {
+     "kind": "unsupported",
+     "field": "spoken",
+     "text": "سباق شوارع باسم The Marathon، هو الأطول في اللعبة",
+     "why": "The source says it is the longest Street Race in the game. «سباق شوارع ... هو الأطول في اللعبة» can be read as the longest race of any kind, which the source does not say. The limit to street races must be explicit, as it already is in post_reel_x."
+    },
+    {
+     "kind": "unsupported",
+     "field": "post_instagram",
+     "text": "سباق شوارع باسم The Marathon، هو الأطول في اللعبة",
+     "why": "The source says it is the longest Street Race in the game. «سباق شوارع ... هو الأطول في اللعبة» can be read as the longest race of any kind, which the source does not say. The limit to street races must be explicit, as it already is in post_reel_x."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-22T20:27:20Z",
+   "by": "ce-helper-aa74c79b",
+   "hash_read": "d16af7e7d69e96b6f5d01c104522a77ed972f0c577f6f8e00e2047797f6191b9",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-22T20:45:16Z",
+   "by": "ce-helper-ad07766f",
+   "hash_read": "e4256fc5443e670e85c4ff942714945209c1830a2f7fa6e30dffda06fc459c7a",
+   "claims": 10,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "line2",
+     "text": "أطول سباقات الشوارع فيها",
+     "why": "The nearest feminine antecedent of «فيها» is «السلسلة» from line1, and the game is never named as «اللعبة» in these lines. A viewer reads it as the longest street race in the series; the source says it is the longest Street Race in the game."
+    },
+    {
+     "kind": "meaning",
+     "field": "spoken",
+     "text": "أطول سباقات الشوارع فيها",
+     "why": "Same as line2: «فيها» reads as the series, while the source says the longest Street Race in the game."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-22T20:45:37Z",
+   "by": "ce-helper-af819969",
+   "hash_read": "8a9ddcfde8ad566553d830e4d09c4631fae09ba858cbd4e1bfce4580a36753fb",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-8a9ddcfde8ad",
+  "hash": "8a9ddcfde8ad566553d830e4d09c4631fae09ba858cbd4e1bfce4580a36753fb",
+  "at": "2026-12-22T20:45:37Z",
+  "by": "ce-helper-af819969",
+  "round": 5
+ }
+}

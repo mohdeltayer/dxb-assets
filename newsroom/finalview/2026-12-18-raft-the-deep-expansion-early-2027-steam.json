@@ -1,0 +1,282 @@
+{
+ "story": "2026-12-18-raft-the-deep-expansion-early-2027-steam",
+ "state": "held",
+ "rounds": [
+  {
+   "at": "2026-12-19T04:19:21Z",
+   "by": "helper-fv-raft",
+   "file": "raft-the-deep-expansion-early-2027-reel-v1.mp4",
+   "sha": "bf2767918966fb0001fa925e1edd64415e99068b10b9f648fbb6b832a7d897a9",
+   "cap_hash": "dda93f352f1de397338abed86e21e396dfac2fd9d2fab8502ff8c2f812a082f6",
+   "believes": [
+    "Raft's developers officially announced a new expansion called The Deep, coming early 2027",
+    "The expansion takes players via a diving bell into waters with dangerous puzzles and sunken ruins",
+    "The announcement came from Raft's Steam post, with a reveal trailer"
+   ],
+   "faults": [
+    {
+     "kind": "footage",
+     "severity": "blocking",
+     "where": "frame 3.0s and 5.5s",
+     "text": "Footage band is empty: blurred dark background with three grey/white bars and no game picture, identical in both frames (about 5 seconds)",
+     "why": "Looks like a placeholder or broken video segment. The rest of the Reel shows Raft footage in that band.",
+     "owner": "assets"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 15.5s",
+     "text": "Dark teal facility interior with a red laser and silhouetted figures",
+     "why": "Not clearly recognisable as Raft. The on-screen note says the footage is from the base game, so this is probably an interior of the base game, but I can't confirm it."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-19T05:18:24Z",
+   "by": "sonnet-helper-1",
+   "file": "cards/2026-12/raft-the-deep-expansion-early-2027-reel-v1.mp4",
+   "sha": "a26fcc847872be08c52e7ba7bd273a4517410f1cbf4229bfd2a5624bdca44bc3",
+   "cap_hash": "dda93f352f1de397338abed86e21e396dfac2fd9d2fab8502ff8c2f812a082f6",
+   "believes": [
+    "Raft's developers officially announced a new expansion called The Deep, arriving in early 2027, per a Steam announcement",
+    "The expansion takes players in a diving bell to waters with puzzles and sunken ruins",
+    "The footage is from the base game, not the new reveal trailer"
+   ],
+   "faults": [
+    {
+     "kind": "broken",
+     "severity": "blocking",
+     "where": "frame 3.0s",
+     "text": "Title, chip and caption are shown, but the picture area holds only blurred grey bands and three white rounded bars, like a loading placeholder. There is no game footage.",
+     "why": "A first-time viewer sees an empty or broken video slot for the first part of the Reel instead of Raft footage.",
+     "owner": "final"
+    },
+    {
+     "kind": "broken",
+     "severity": "blocking",
+     "where": "frame 5.5s",
+     "text": "The same grey-band placeholder with three white bars, identical to the 3.0s frame, with no footage.",
+     "why": "The empty slot lasts at least about 2.5 s, and it covers the whole caption line about the diving bell. The viewer sees a stuck or failed render.",
+     "owner": "final"
+    },
+    {
+     "kind": "renders",
+     "where": "job",
+     "text": "3 renders of raft-the-deep-expansion-early-2027-reel-v1.mp4",
+     "why": "more than two renders of the same version: an inbox card saying what keeps failing (finalview.py renders-carded <job> <card id>) before any station passes it (not cleared by the viewer)",
+     "owner": "route"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "cover",
+     "severity": "minor",
+     "where": "cover",
+     "text": "The cover reads «توسعة جديدة للعبة Raft» over Raft gameplay, and the chip says «رسمي».",
+     "why": "It is the right game and the chip fits, since the company's own Steam post confirms it. The name The Deep is not on the cover, but it appears in the following frames."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-19T06:18:29Z",
+   "by": "helper-sonnet-fv1",
+   "file": "cards/2026-12/raft-the-deep-expansion-early-2027-reel-v1.mp4",
+   "sha": "a26fcc847872be08c52e7ba7bd273a4517410f1cbf4229bfd2a5624bdca44bc3",
+   "cap_hash": "dda93f352f1de397338abed86e21e396dfac2fd9d2fab8502ff8c2f812a082f6",
+   "believes": [
+    "Raft's developers announced an expansion called The Deep, due early 2027."
+   ],
+   "faults": [
+    {
+     "kind": "broken",
+     "severity": "blocking",
+     "where": "frame 3.0s",
+     "text": "grey placeholder with three white bars instead of footage",
+     "why": "empty video slot",
+     "owner": "final"
+    },
+    {
+     "kind": "broken",
+     "severity": "blocking",
+     "where": "frame 5.5s",
+     "text": "same placeholder",
+     "why": "empty video slot lasts several seconds",
+     "owner": "final"
+    },
+    {
+     "kind": "renders",
+     "where": "job",
+     "text": "3 renders of raft-the-deep-expansion-early-2027-reel-v1.mp4",
+     "why": "more than two renders of the same version: an inbox card saying what keeps failing (finalview.py renders-carded <job> <card id>) before any station passes it (not cleared by the viewer)",
+     "owner": "route"
+    }
+   ],
+   "notes": [],
+   "result": "held"
+  },
+  {
+   "at": "2026-12-19T08:18:39Z",
+   "by": "helper-sonnet-0818",
+   "file": "/tmp/tmp.NheZ9MSm7a/scratch/raft-the-deep-expansion-early-2027-reel-v1.mp4",
+   "sha": "a26fcc847872be08c52e7ba7bd273a4517410f1cbf4229bfd2a5624bdca44bc3",
+   "cap_hash": "dda93f352f1de397338abed86e21e396dfac2fd9d2fab8502ff8c2f812a082f6",
+   "believes": [
+    "Raft's developers officially announced a new expansion called The Deep, coming in early 2027",
+    "The expansion takes players by diving bell to waters with dangerous puzzles and sunken ruins",
+    "The announcement is from Raft's Steam page"
+   ],
+   "faults": [
+    {
+     "kind": "broken",
+     "severity": "blocking",
+     "where": "frame 3.0s",
+     "text": "Blurred grey/dark striped background with three grey rounded bars (menu/placeholder icon) where game footage should be",
+     "why": "No game art; a placeholder-looking frame in the footage slot, for roughly the first 5 seconds of the body, so a viewer sees an empty/broken video",
+     "owner": "final"
+    },
+    {
+     "kind": "broken",
+     "severity": "blocking",
+     "where": "frame 5.5s",
+     "text": "Same grey striped background with three placeholder bars, identical to the 3.0s frame",
+     "why": "Second consecutive placeholder frame; the footage never loads and an icon is shown instead of game art",
+     "owner": "final"
+    },
+    {
+     "kind": "renders",
+     "where": "job",
+     "text": "3 renders of raft-the-deep-expansion-early-2027-reel-v1.mp4",
+     "why": "more than two renders of the same version: an inbox card saying what keeps failing (finalview.py renders-carded <job> <card id>) before any station passes it (not cleared by the viewer)",
+     "owner": "route"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 8.0s-15.5s",
+     "text": "Footage labelled as from the base game, not the new trailer",
+     "why": "Disclosed on screen (اللقطات: من اللعبة الأساسية لا من العرض الجديد); correct Raft visuals, so only minor"
+    }
+   ],
+   "result": "held"
+  },
+  {
+   "at": "2026-12-19T10:19:22Z",
+   "by": "final-viewer-raft-the-deep-expansion-early-2027",
+   "file": "raft-the-deep-expansion-early-2027-reel-v1.mp4",
+   "sha": "cd38a1412477b087f1999f8646affe1ecc29d984a9bc1af66348a7e4b80a45f7",
+   "cap_hash": "dda93f352f1de397338abed86e21e396dfac2fd9d2fab8502ff8c2f812a082f6",
+   "believes": [
+    "Raft's developers officially announced a new expansion called The Deep, coming early 2027, taking players by diving bell to puzzle-filled waters with sunken ruins"
+   ],
+   "faults": [
+    {
+     "kind": "footage",
+     "severity": "blocking",
+     "where": "frame 3.0s",
+     "text": "Grey striped background with three grey/white bars and no game footage, under the headline and caption",
+     "why": "Empty placeholder frame where footage should be; a first-time viewer sees a broken or empty video segment.",
+     "owner": "assets"
+    },
+    {
+     "kind": "footage",
+     "severity": "blocking",
+     "where": "frame 5.5s",
+     "text": "Same grey striped placeholder with three bars, identical to the 3.0s frame, no game footage",
+     "why": "Second empty placeholder frame, so about 5 seconds of the Reel has no footage.",
+     "owner": "assets"
+    }
+   ],
+   "notes": [],
+   "result": "held"
+  },
+  {
+   "at": "2026-12-19T12:19:01Z",
+   "by": "fv-raft-0512",
+   "file": "raft-the-deep-expansion-early-2027-reel-v1.mp4",
+   "sha": "561c62ebcfd4e901bdd09732720fbb9a578312cbc8a08bb081b857adb4e1e15e",
+   "cap_hash": "dda93f352f1de397338abed86e21e396dfac2fd9d2fab8502ff8c2f812a082f6",
+   "believes": [
+    "Raft's developers officially announced a new expansion called The Deep, coming early 2027",
+    "The expansion takes players by diving bell to waters with dangerous puzzles and sunken ruins",
+    "A reveal trailer was released"
+   ],
+   "faults": [
+    {
+     "kind": "broken",
+     "severity": "blocking",
+     "where": "frame 3.0s",
+     "text": "Grey/dark blurred background with three white-grey bars (menu/hamburger-style icon) and no game footage",
+     "why": "Placeholder/menu-icon frame instead of footage; the picture area is empty",
+     "owner": "final"
+    },
+    {
+     "kind": "broken",
+     "severity": "blocking",
+     "where": "frame 5.5s",
+     "text": "Same grey placeholder with three bars, identical to 3.0s",
+     "why": "About 5 seconds of the Reel (roughly 2-7s) show no footage, only a grey placeholder/menu icon",
+     "owner": "final"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 15.5s",
+     "text": "Snowmobile near a lit dome underwater, labelled as from the base game",
+     "why": "The on-screen note says the clips come from the base game, not the new trailer. This scene (snowmobile, domes) does not clearly look like base Raft, so the label may be wrong. It does look like Raft's art style."
+    },
+    {
+     "kind": "caption",
+     "severity": "minor",
+     "where": "instagram",
+     "text": "Captions say 'مع عرض كشف عنها' while the Reel states the clips are not from the new trailer",
+     "why": "Consistent and disclosed, so only a minor mismatch in impression"
+    }
+   ],
+   "result": "held"
+  },
+  {
+   "at": "2026-12-19T13:19:26Z",
+   "by": "helper-raft",
+   "file": "cards/2026-12/raft-the-deep-expansion-early-2027-reel-v1.mp4",
+   "sha": "561c62ebcfd4e901bdd09732720fbb9a578312cbc8a08bb081b857adb4e1e15e",
+   "cap_hash": "dda93f352f1de397338abed86e21e396dfac2fd9d2fab8502ff8c2f812a082f6",
+   "believes": [
+    "The Raft developers officially announced a new expansion called The Deep",
+    "The expansion takes players by diving bell to waters with puzzles and sunken ruins",
+    "It arrives in early 2027, according to the Steam announcement of Raft"
+   ],
+   "faults": [
+    {
+     "kind": "broken",
+     "severity": "blocking",
+     "where": "frame 3.0s",
+     "text": "No game footage is shown. The middle of the frame is a blurred grey placeholder with three white rounded bars, like an empty loading or UI frame.",
+     "why": "A viewer sees an empty or broken video area for the whole segment, and the disclosed footage never appears.",
+     "owner": "final"
+    },
+    {
+     "kind": "broken",
+     "severity": "blocking",
+     "where": "frame 5.5s",
+     "text": "The same placeholder of three bars on a blurred grey background still fills the footage area.",
+     "why": "About 5 seconds (3s to 5.5s and beyond) of the Reel has no footage and looks like a rendering failure, not a deliberate design.",
+     "owner": "final"
+    }
+   ],
+   "notes": [],
+   "result": "held"
+  }
+ ],
+ "held": {
+  "at": "2026-12-19T13:19:26Z",
+  "reason": "broken (final): No game footage is shown. The middle of the frame is a blurred grey placeholder with three white rounded bars, like an empty loading or UI frame.; broken (final): The same placeholder of three bars on a blurred grey background still fills the footage area."
+ }
+}

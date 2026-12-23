@@ -1,0 +1,89 @@
+{
+ "story": "2026-12-15-warframe-switch-2-40hz-vrr-update-45",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-16T09:46:09Z",
+   "by": "sonnet-final-viewer-wf",
+   "file": "cards/2026-12/warframe-switch-2-40hz-vrr-update-45-reel-v1.mp4",
+   "sha": "7a15ba779ca5d34e40e33d2ead7ffa95f1d6d1bfa98b3b4a120edb70c5f7ebc1",
+   "cap_hash": "a73004dac95302d489418da00d1017eda0ff0eb180f91c17e64e10513fa3253c",
+   "believes": [
+    "Warframe على Switch 2 حصلت على وضع 40 هرتز مع تحديث Tau الصادر في 9 ديسمبر، بحسب ديجيتال إكستريمز",
+    "الوضع يعمل في الوضع المحمول ووضع التلفاز ويقدم دقة أعلى في المتوسط من وضع 60 هرتز",
+    "في وضع التلفاز يدعم وضعا 40 و60 هرتز معدل التحديث المتغير VRR، ويحتاج وضع 40 هرتز فيه إلى شاشة 120 هرتز"
+   ],
+   "faults": [
+    {
+     "kind": "cover_not_full",
+     "where": "body",
+     "text": "plain ground above and below the trailer at 10.1 s (39%), 16.8 s (34%)",
+     "why": "the body must show the blurred clip behind the trailer, never the plain ground (body_backdrop blur, Mohammad 15 Dec 2026); the viewer cannot clear this (not cleared by the viewer)",
+     "owner": "cover"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 10.5s",
+     "text": "plain dark ground above and below the trailer at 10.1 s and 16.8 s",
+     "why": "The code flag says the body should show the blurred clip behind the trailer. On these frames the bands are near-plain dark. This misleads no viewer: the picture, text and facts are right."
+    },
+    {
+     "kind": "name",
+     "severity": "minor",
+     "where": "frame 10.5s",
+     "text": "من ديجيتال إكستريمز (Digital Extremes).",
+     "why": "The line is a fragment of a sentence and shows the Latin bracket on screen. It reads acceptably and the source line is correct."
+    },
+    {
+     "kind": "cover",
+     "severity": "minor",
+     "where": "cover",
+     "text": "the chip رسمي sits close to the head of the burning figure",
+     "why": "The cover is a Warframe frame and the hook names the game. The chip is near the subject but readable."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-16T10:14:27Z",
+   "by": "sonnet-final-viewer-wf3",
+   "file": "cards/2026-12/warframe-switch-2-40hz-vrr-update-45-reel-v3.mp4",
+   "sha": "18ef5a15c8d08682f425f1041683c6984cb731dfa7cbef2205f73bc34dc6dcc3",
+   "cap_hash": "a73004dac95302d489418da00d1017eda0ff0eb180f91c17e64e10513fa3253c",
+   "believes": [
+    "Warframe on Nintendo Switch 2 got a new 40 Hz mode with the Tau update of 9 December, confirmed by the developer's patch notes",
+    "The 40 Hz mode works handheld and docked, gives higher average resolution than 60 Hz, and in docked mode needs a 120 Hz screen",
+    "Docked 40 and 60 Hz modes support VRR"
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 13.0s",
+     "text": "Tau launch trailer and key-art style stills over the lines",
+     "why": "The footage is illustration only and does not demonstrate 40 Hz, but it is the right game, credited as the Tau launch trailer."
+    },
+    {
+     "kind": "cover",
+     "severity": "minor",
+     "where": "cover",
+     "text": "Hook: وضع 40 هرتز في Warframe",
+     "why": "The cover does not mention Switch 2, but the header in the body does; the right game is shown and nothing misleads."
+    }
+   ],
+   "result": "approved"
+  }
+ ],
+ "approval": {
+  "id": "fv-18ef5a15c8-a73004",
+  "sha": "18ef5a15c8d08682f425f1041683c6984cb731dfa7cbef2205f73bc34dc6dcc3",
+  "cap_hash": "a73004dac95302d489418da00d1017eda0ff0eb180f91c17e64e10513fa3253c",
+  "file": "cards/2026-12/warframe-switch-2-40hz-vrr-update-45-reel-v3.mp4",
+  "at": "2026-12-16T10:14:27Z",
+  "by": "sonnet-final-viewer-wf3"
+ }
+}

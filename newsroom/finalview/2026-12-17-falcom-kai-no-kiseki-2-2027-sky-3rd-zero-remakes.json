@@ -1,0 +1,96 @@
+{
+ "story": "2026-12-17-falcom-kai-no-kiseki-2-2027-sky-3rd-zero-remakes",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-17T08:27:51Z",
+   "by": "sonnet-fv-ad6c9357",
+   "file": "cards/2026-12/falcom-kai2-reel-v1.mp4",
+   "sha": "ad0c0be7ec515e08025967ff8574bd80244d930e11e269053604bbeac061c981",
+   "cap_hash": "abc3d09127375c83051930d60b40bcbba90bc966177411e553c5f879c2f2498b",
+   "believes": [
+    "Falcom officially announced that Kai no Kiseki II -Welcome to NO WORLD- (a Trails series game) will release in 2027 on Switch 2, PS5 and Steam, with no price announced yet",
+    "It is the finale of the Calvard Republic story arc in the Trails series, per Falcom",
+    "Falcom also announced full remakes of Trails in the Sky the 3rd and Trails from Zero"
+   ],
+   "faults": [
+    {
+     "kind": "cover_not_full",
+     "where": "body",
+     "text": "plain ground above and below the trailer at 13.8 s (25%), 19.2 s (26%)",
+     "why": "the body must show the blurred clip behind the trailer, never the plain ground (body_backdrop blur, Mohammad 15 Dec 2026); the viewer cannot clear this (not cleared by the viewer)",
+     "owner": "cover"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "cover",
+     "severity": "minor",
+     "where": "cover",
+     "text": "Cover is an enlarged, soft frame of a fishing rod and street with no face or character; hook and chips readable",
+     "why": "Shows the right game's official art and nothing misleading, but it is blurry and has no clear subject"
+    },
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "frame 18.0s",
+     "text": "Caption row empty between lines while only the credit line shows",
+     "why": "A short gap with no story line; not misleading"
+    },
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 20.5s-25.5s",
+     "text": "Remake caption (Trails in the Sky the 3rd / Trails from Zero) runs over Kai no Kiseki II footage",
+     "why": "Footage is illustration from Falcom's official material and the credit is on screen; no remake footage is shown, which is not claimed"
+    },
+    {
+     "kind": "certainty",
+     "severity": "minor",
+     "where": "instagram",
+     "text": "بعدما تجاوزت مبيعات السلسلة 10 ملايين نسخة",
+     "why": "The source mentions the 10 million sales and the remakes' success as background but does not state it as the cause; the wording is a mild causal implication in the Instagram and Threads text only"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-17T11:21:44Z",
+   "by": "sonnet-helper-a692990",
+   "file": "cards/2026-12/falcom-kai2-reel-v2.mp4",
+   "sha": "f309302a22588ab34efa8a931e44f07b4309e96728838a1cf668f6dc6dca81f9",
+   "cap_hash": "abc3d09127375c83051930d60b40bcbba90bc966177411e553c5f879c2f2498b",
+   "believes": [
+    "Falcom officially announced Kai no Kiseki II -Welcome to NO WORLD- for 2027 on Switch 2, PS5 and Steam, with no price yet",
+    "It concludes the Calvard Republic story of the Trails series",
+    "Falcom also announced full remakes of Trails in the Sky the 3rd and Trails from Zero"
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 18.0s",
+     "text": "Remake line shown over Kai no Kiseki II trailer footage",
+     "why": "Footage is Falcom official imagery but it is the new game's art, not the remakes; credited as official Falcom images, so not misleading."
+    },
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "frame 18.0s",
+     "text": "Trailing full stop sits at the visual start of the line 'Trails from Zero.'",
+     "why": "Bidi punctuation quirk in a mixed Latin/Arabic line; still readable."
+    }
+   ],
+   "result": "approved"
+  }
+ ],
+ "approval": {
+  "id": "fv-f309302a22-abc3d0",
+  "sha": "f309302a22588ab34efa8a931e44f07b4309e96728838a1cf668f6dc6dca81f9",
+  "cap_hash": "abc3d09127375c83051930d60b40bcbba90bc966177411e553c5f879c2f2498b",
+  "file": "cards/2026-12/falcom-kai2-reel-v2.mp4",
+  "at": "2026-12-17T11:21:44Z",
+  "by": "sonnet-helper-a692990"
+ }
+}

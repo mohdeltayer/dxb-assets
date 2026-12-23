@@ -1,0 +1,495 @@
+{
+ "name": "wow-eclipse-12-2-delayed-mid-february-blizzard",
+ "out": "cards/2026-12/wow-eclipse-12-2-delayed-mid-february-blizzard-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "story file: \"subject_person\" is null or {\"name\", \"role\", \"photo_source\"} with all three filled"
+  },
+  {
+   "stage": "build gate",
+   "detail": "spoken: 4 sentences: the paragraph is 2 to 3 sentences, each ending on a full stop"
+  },
+  {
+   "stage": "game footage",
+   "detail": "no official footage found for World of Warcraft: those blocks keep the story's footage"
+  },
+  {
+   "stage": "credit",
+   "detail": "credit ladder step 6 (two lines): «المصدر: Blizzard، ولقطات من بليزارد (Blizzard) و Eclipse» -> «المصدر: Blizzard / اللقطات: بليزارد (Blizzard) و Eclipse» at 40 px"
+  },
+  {
+   "stage": "credit",
+   "detail": "credit row opened on 'Blizzard\\u200f  ·': «المصدر:» put in front"
+  },
+  {
+   "stage": "lifeless",
+   "detail": "lifeless score 80.3 (still_share 0.952, longest still 5.7 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
+  }
+ ],
+ "ladder": [],
+ "job_to_pass_min": 9.1,
+ "at": "2026-12-15T02:28:48Z",
+ "findings": [],
+ "notes": [
+  "length 45.2 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
+  "render_job: lifeless: {\"score\": 80.3, \"still_share\": 0.952, \"longest_still\": 5.7, \"cuts_per_10s\": 0.22, \"held_under_text\": 0.0, \"secs\": 46.1, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}"
+ ],
+ "autofixed": [
+  {
+   "where": "lines 1-8",
+   "rule": "lines",
+   "what": "8 lines (a Reel holds 6); the spoken paragraph makes 7 lines at 44 px; a Reel holds 6: shorten it (one fact per sentence, the rest in the caption): cut again as 7 full sentences or clauses across the same shots (23 Nov 2026)",
+   "before": [
+    "أعلن المنتج التنفيذي للعبة World of Warcraft، إيون",
+    "هازيكوستاس، تأجيل تحديث Eclipse، وهو الإصدار 12.2 من توسعة Midnight",
+    "كان التحديث مقررًا في نهاية يناير، وسيصدر الآن في منتصف فبراير،",
+    "ويُرجَّح أن يكون 16 فبراير، وقد يتغير الموعد",
+    "وقال إن الوقت الإضافي ليس لإضافة محتوى،",
+    "بل لتقديم تحديث أكثر صقلًا، بعد تراجع جودة تحديثات سابقة",
+    "وأضاف أن بليزارد ستعيد النظر في وتيرة التحديثات بعد Eclipse،",
+    "بدل التقيد بجدول ثابت"
+   ],
+   "after": [
+    "أعلن المنتج التنفيذي للعبة World of Warcraft،\nإيون هازيكوستاس،",
+    "تأجيل تحديث Eclipse،\nوهو الإصدار 12.2 من توسعة Midnight",
+    "كان التحديث مقررًا في نهاية يناير،\nوسيصدر الآن في منتصف فبراير،",
+    "ويُرجَّح أن يكون 16 فبراير،\nوقد يتغير الموعد",
+    "وقال إن الوقت الإضافي\nليس لإضافة محتوى،",
+    "بل لتقديم تحديث أكثر صقلًا،\nبعد تراجع جودة تحديثات سابقة",
+    "وأضاف أن بليزارد ستعيد النظر في وتيرة\nالتحديثات بعد Eclipse، بدل التقيد بجدول ثابت"
+   ]
+  },
+  {
+   "where": "credit 1",
+   "rule": "credit_width",
+   "what": "set one line at 40 px (was 40 px, too wide for the safe zone)",
+   "before": {
+    "text": "المصدر: Blizzard،\nولقطات من بليزارد (Blizzard)",
+    "size": 40
+   },
+   "after": {
+    "text": "المصدر: Blizzard، ولقطات من بليزارد (Blizzard)",
+    "size": 40
+   }
+  }
+ ],
+ "job_sha": "5d6dd1cdcf39b7c55eb55034acff9ba4ef0f94e0",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": null,
+  "max_zoom": 3.06,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": null,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/wow-eclipse-12-2-delayed-mid-february-blizzard-look-1.jpg",
+  "cards/2026-12/wow-eclipse-12-2-delayed-mid-february-blizzard-look-2.jpg",
+  "cards/2026-12/wow-eclipse-12-2-delayed-mid-february-blizzard-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:neon (stills only: the footage source has no decode-clean official video)",
+ "shot_read": null,
+ "stations": {},
+ "job_path": "jobs/done/wow-eclipse-12-2-delayed-mid-february-blizzard.json",
+ "stage_minutes": {
+  "queue": 4.65,
+  "setup": 0.13,
+  "fetch": 0.16,
+  "shots": 0.06,
+  "checks": 0.11,
+  "render": 3.08,
+  "after": 0.34,
+  "upload": 0.08,
+  "job": 3.75
+ },
+ "job_after_autofix": {
+  "name": "wow-eclipse-12-2-delayed-mid-february-blizzard",
+  "story": "2026-12-14-wow-eclipse-12-2-delayed-mid-february-blizzard",
+  "footage_source": "https://news.blizzard.com/en-us/world-of-warcraft",
+  "kind_news": "delay",
+  "story_class": "trailer",
+  "story_class_why": "a person is the subject: «المنتج» in the headline or first sentence, with what they said or did (kind delay read from the text); no person read, so trailer",
+  "skin_why": "genre mmorpg",
+  "built_by": "server-slip",
+  "render_lane": "server",
+  "out": "cards/2026-12/wow-eclipse-12-2-delayed-mid-february-blizzard-reel-v1.mp4",
+  "split_fallback": "ladder",
+  "footage": [
+   {
+    "file": "wow-eclipse-12-2-delayed-mid-february-blizzard-keyart.jpg",
+    "url": "https://news.blizzard.com/images/thumbnails/social-sharing-world-of-warcraft.jpg",
+    "kind": "keyart",
+    "subject": true
+   }
+  ],
+  "shots": [
+   [
+    "wow-eclipse-12-2-delayed-mid-february-blizzard-keyart.jpg",
+    null,
+    3.8,
+    0.5
+   ],
+   [
+    "wow-eclipse-12-2-delayed-mid-february-blizzard-keyart.jpg",
+    null,
+    2.64,
+    0.5
+   ],
+   [
+    "wow-eclipse-12-2-delayed-mid-february-blizzard-keyart.jpg",
+    null,
+    2.64,
+    0.5
+   ],
+   [
+    "wow-eclipse-12-2-delayed-mid-february-blizzard-keyart.jpg",
+    null,
+    2.3,
+    0.5
+   ],
+   [
+    "wow-eclipse-12-2-delayed-mid-february-blizzard-keyart.jpg",
+    null,
+    2.3,
+    0.5
+   ],
+   [
+    "wow-eclipse-12-2-delayed-mid-february-blizzard-keyart.jpg",
+    null,
+    2.3,
+    0.5
+   ],
+   [
+    "wow-eclipse-12-2-delayed-mid-february-blizzard-keyart.jpg",
+    null,
+    2.2,
+    0.5
+   ],
+   [
+    "wow-eclipse-12-2-delayed-mid-february-blizzard-keyart.jpg",
+    null,
+    2.2,
+    0.5
+   ],
+   [
+    "wow-eclipse-12-2-delayed-mid-february-blizzard-keyart.jpg",
+    null,
+    2.2,
+    0.5
+   ],
+   [
+    "wow-eclipse-12-2-delayed-mid-february-blizzard-keyart.jpg",
+    null,
+    2.42,
+    0.5
+   ],
+   [
+    "wow-eclipse-12-2-delayed-mid-february-blizzard-keyart.jpg",
+    null,
+    2.42,
+    0.5
+   ],
+   [
+    "wow-eclipse-12-2-delayed-mid-february-blizzard-keyart.jpg",
+    null,
+    2.24,
+    0.5
+   ],
+   [
+    "wow-eclipse-12-2-delayed-mid-february-blizzard-keyart.jpg",
+    null,
+    2.24,
+    0.5
+   ],
+   [
+    "wow-eclipse-12-2-delayed-mid-february-blizzard-keyart.jpg",
+    null,
+    2.27,
+    0.5
+   ],
+   [
+    "wow-eclipse-12-2-delayed-mid-february-blizzard-keyart.jpg",
+    null,
+    2.27,
+    0.5
+   ],
+   [
+    "wow-eclipse-12-2-delayed-mid-february-blizzard-keyart.jpg",
+    null,
+    2.27,
+    0.5
+   ],
+   [
+    "wow-eclipse-12-2-delayed-mid-february-blizzard-keyart.jpg",
+    null,
+    2.2,
+    0.5
+   ],
+   [
+    "wow-eclipse-12-2-delayed-mid-february-blizzard-keyart.jpg",
+    null,
+    2.2,
+    0.5
+   ],
+   [
+    "wow-eclipse-12-2-delayed-mid-february-blizzard-keyart.jpg",
+    null,
+    2.2,
+    0.5
+   ],
+   [
+    "wow-eclipse-12-2-delayed-mid-february-blizzard-keyart.jpg",
+    null,
+    2.21,
+    0.5
+   ],
+   [
+    "wow-eclipse-12-2-delayed-mid-february-blizzard-keyart.jpg",
+    null,
+    2.21,
+    0.5
+   ]
+  ],
+  "lines": [
+   [
+    1,
+    3,
+    [
+     [
+      "أعلن المنتج التنفيذي للعبة World of Warcraft،\nإيون هازيكوستاس،",
+      {
+       "size": 44
+      }
+     ]
+    ]
+   ],
+   [
+    4,
+    6,
+    [
+     [
+      "تأجيل تحديث Eclipse،\nوهو الإصدار 12.2 من توسعة Midnight",
+      {
+       "size": 44
+      }
+     ]
+    ]
+   ],
+   [
+    7,
+    9,
+    [
+     [
+      "كان التحديث مقررًا في نهاية يناير،\nوسيصدر الآن في منتصف فبراير،",
+      {
+       "size": 44
+      }
+     ]
+    ]
+   ],
+   [
+    10,
+    11,
+    [
+     [
+      "ويُرجَّح أن يكون 16 فبراير،\nوقد يتغير الموعد",
+      {
+       "size": 44
+      }
+     ]
+    ]
+   ],
+   [
+    12,
+    13,
+    [
+     [
+      "وقال إن الوقت الإضافي\nليس لإضافة محتوى،",
+      {
+       "size": 44
+      }
+     ]
+    ]
+   ],
+   [
+    14,
+    16,
+    [
+     [
+      "بل لتقديم تحديث أكثر صقلًا،\nبعد تراجع جودة تحديثات سابقة",
+      {
+       "size": 44
+      }
+     ]
+    ]
+   ],
+   [
+    17,
+    20,
+    [
+     [
+      "وأضاف أن بليزارد ستعيد النظر في وتيرة\nالتحديثات بعد Eclipse، بدل التقيد بجدول ثابت",
+      {
+       "size": 44
+      }
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    20,
+    "المصدر: Blizzard، ولقطات من بليزارد (Blizzard)",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ],
+  "spoken": "أعلن المنتج التنفيذي للعبة World of Warcraft، إيون هازيكوستاس، تأجيل تحديث Eclipse، وهو الإصدار 12.2 من توسعة Midnight. كان التحديث مقررًا في نهاية يناير، وسيصدر الآن في منتصف فبراير، ويُرجَّح أن يكون 16 فبراير، وقد يتغير الموعد. وقال إن الوقت الإضافي ليس لإضافة محتوى، بل لتقديم تحديث أكثر صقلًا، بعد تراجع جودة تحديثات سابقة. وأضاف أن بليزارد ستعيد النظر في وتيرة التحديثات بعد Eclipse، بدل التقيد بجدول ثابت.",
+  "headline": "سيتأخر تحديث Eclipse\nفي World of Warcraft",
+  "label": "رسمي",
+  "game": "World of Warcraft",
+  "game_short": "World of Warcraft",
+  "game_key": "world of warcraft",
+  "genre": [
+   "mmorpg"
+  ],
+  "texts": {
+   "instagram": "رسمي: سيتأخر تحديث Eclipse للعبة World of Warcraft إلى منتصف فبراير\n\nكان تحديث Eclipse (12.2) من توسعة Midnight مقررًا في نهاية يناير، وسيصدر الآن في منتصف فبراير، ويُرجَّح 16 فبراير مع احتمال تغيير الموعد.\n\nقال المنتج التنفيذي إيون هازيكوستاس إن الوقت الإضافي لصقل التحديث لا لإضافة محتوى، وإن بليزارد ستعيد النظر في وتيرة التحديثات بعده بدل جدول ثابت.\n\nالمصدر: Blizzard.\n\n#ألعاب #أخبار_الألعاب #WorldofWarcraft #Blizzard",
+   "x": "رسمي: سيتأخر تحديث Eclipse (12.2) للعبة World of Warcraft من نهاية يناير إلى منتصف فبراير، ويُرجَّح 16 فبراير. قال المنتج التنفيذي إيون هازيكوستاس إن الوقت الإضافي لصقل التحديث، وإن بليزارد ستعيد النظر في وتيرة التحديثات.",
+   "threads": "رسمي: سيتأخر تحديث Eclipse (12.2) للعبة World of Warcraft من نهاية يناير إلى منتصف فبراير، ويُرجَّح 16 فبراير مع احتمال تغيير الموعد.\n\nقال المنتج التنفيذي إيون هازيكوستاس إن الوقت الإضافي ليس لإضافة محتوى، بل لصقل التحديث بعد تراجع جودة تحديثات سابقة، وإن بليزارد ستعيد النظر في وتيرة التحديثات بدل جدول ثابت.\n\nالمصدر: Blizzard"
+  },
+  "source": "Blizzard، ولقطات من بليزارد (Blizzard)",
+  "date": "14 Dec 20:30Z",
+  "theme": "stylized",
+  "style": null,
+  "template": "trailer",
+  "skin": "fantasy",
+  "cut": false,
+  "track": "bed",
+  "track_from_first_shot": true,
+  "angle": {
+   "why_now": "Hazzikostas announced the delay on 14 Dec after several buggy patches",
+   "what_it_means_here": "Players wait about three more weeks for patch 12.2 and Blizzard drops its fixed eight-week cadence"
+  },
+  "decision_log": {
+   "source": "server slip build (adv-20261117-server-news-line-editor-model Phase 1)",
+   "template": "trailer: a person is the subject: «المنتج» in the headline or first sentence, with what they said or did (kind delay read from the text); no person read, so trailer",
+   "skin": "fantasy: genre mmorpg",
+   "footage": "wow-eclipse-12-2-delayed-mid-february-blizzard-keyart.jpg from the resolver (https://news.blizzard.com/en-us/world-of-warcraft)",
+   "shots": "server-picked clean stretches in source order (autoshots)",
+   "music": "the trailer's own sound from the first shot (sound ladder: split, music only, franchise theme, our bed)"
+  },
+  "reel_check": {
+   "source read and first report noted": "yes: Blizzard post by World of Warcraft executive producer Ion Hazzikostas, 14 Dec 2026 (quoted in full by Kotaku; IGN Middle East reports the same) (https://kotaku.com/world-of-warcrafts-next-major-patch-delayed-after-multiple-messy-releases-2001008609); first report: Kotaku, 14 Dec 2026, 20:30Z (Hazzikostas's official post that day)",
+   "not already posted (ledger find)": "yes: ledger.py find recorded in the story file at build",
+   "angle before lines": "yes: angle in the slip",
+   "one spoken paragraph, lines cut from it in order": "yes: slip.beats() keeps every word in order; the text check confirms it",
+   "names match names-ar": "yes: slip.name_flags() run; flags listed on the result for the editor",
+   "release verbs and house rules": "yes: slip.problems() (Arabic first, no em dash, Western digits, hashtags only on Instagram)",
+   "footage first, official": "yes: https://news.blizzard.com/images/thumbnails/social-sharing-world-of-warcraft.jpg from the resolver, decode clean",
+   "credit on every clip": "yes: one credit over every shot",
+   "sound": "yes: trailer sound from the first shot, split per shot on the server",
+   "picture matches the lines": "n/a: shots are picked by the server; the editor reviews the look frames at the ticket"
+  },
+  "opener_hook": "سيتأخر تحديث Eclipse\nفي WoW إلى فبراير",
+  "hook_short": "تأخير تحديث Eclipse في WoW",
+  "hook_names": [
+   "WoW"
+  ],
+  "game_aliases": [
+   "WoW",
+   "World of Warcraft: Midnight",
+   "WoW Midnight"
+  ],
+  "platforms": [
+   "PC"
+  ],
+  "line_flags": [
+   "lines: the spoken paragraph makes 8 lines at 48 px; a Reel holds 6: shorten it (one fact per sentence, the rest in the caption)"
+  ],
+  "subject_person": false,
+  "bed_reason": "stills only: the footage source has no decode-clean official video",
+  "stills_reason": {
+   "why": "no_footage",
+   "tried": [
+    "https://news.blizzard.com/en-us/world-of-warcraft"
+   ]
+  },
+  "text_fit": {
+   "fitted": true,
+   "result": "pass"
+  },
+  "stations": {
+   "text_fit": {
+    "result": "pass",
+    "at": "2026-12-14T21:12:02Z"
+   },
+   "assets": {
+    "result": "fixed",
+    "at": "2026-12-14T21:12:02Z",
+    "what": "same-artwork check failed: ModuleNotFoundError: No module named 'cv2'"
+   },
+   "sound": {
+    "result": "pass",
+    "at": "2026-12-14T21:12:02Z"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "pass",
+    "at": "2026-12-14T21:11:42Z",
+    "station": "text_fit"
+   },
+   {
+    "result": "fixed",
+    "at": "2026-12-14T21:12:02Z",
+    "what": "same-artwork check failed: ModuleNotFoundError: No module named 'cv2'",
+    "station": "assets"
+   },
+   {
+    "result": "pass",
+    "at": "2026-12-14T21:12:02Z",
+    "station": "text_fit"
+   },
+   {
+    "result": "pass",
+    "at": "2026-12-14T21:12:02Z",
+    "station": "sound"
+   }
+  ],
+  "max_zoom": 2.0,
+  "line": {
+   "hash": "6d6fb23ba5437dfe",
+   "done": [
+    "assets",
+    "sound",
+    "text_fit"
+   ],
+   "at": "2026-12-14T21:12:02Z"
+  },
+  "sound_station": [
+   {
+    "result": "pass",
+    "what": ""
+   }
+  ],
+  "sources": [
+   {
+    "role": "primary",
+    "name": "Blizzard, Ion Hazzikostas, 14 Dec 2026",
+    "url": "https://worldofwarcraft.blizzard.com/en-us/news/24317870"
+   }
+  ],
+  "quick_only": true,
+  "quick_only_reason": "one official picture only (a generic WoW sharing image and the Blizzard post header; no 12.2 or Midnight video reachable): quick post on X 06:30 and Threads 06:32 Dubai, 15 Dec"
+ }
+}

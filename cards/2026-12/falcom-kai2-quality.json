@@ -1,0 +1,37 @@
+{
+ "label": "qc:check",
+ "flags": [
+  "cover picture enlarged 2.79x (accepted up to 1.5x)",
+  "cover looks soft (detail 0.89, minimum 1.2)"
+ ],
+ "numbers": {
+  "cover_scale": 2.79,
+  "body_scales": [
+   [
+    "kai2-04.jpg",
+    0.84
+   ],
+   [
+    "kai2-01.jpg",
+    0.84
+   ],
+   [
+    "kai2-08.jpg",
+    0.84
+   ],
+   [
+    "kai2-07.jpg",
+    0.84
+   ]
+  ],
+  "cover_detail": 0.89,
+  "text_px": {
+   "hook": 84,
+   "header": 76,
+   "lines": 56
+  },
+  "lines_per_card": 2
+ },
+ "look": "not configured (no ANTHROPIC_API_KEY on this runner)",
+ "secs": 1.5
+}

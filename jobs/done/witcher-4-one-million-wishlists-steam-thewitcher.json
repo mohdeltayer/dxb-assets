@@ -8,7 +8,7 @@
  "skin_why": "genre rpg",
  "built_by": "server-slip",
  "render_lane": "server",
- "out": "cards/2026-12/witcher-4-one-million-wishlists-steam-thewitcher-reel-v1.mp4",
+ "out": "cards/2026-12/witcher-4-one-million-wishlists-steam-thewitcher-reel-v2.mp4",
  "split_fallback": "ladder",
  "footage": [
   {
@@ -190,68 +190,6 @@
    ]
   ]
  ],
- "lines": [
-  [
-   1,
-   2,
-   [
-    [
-     "أعلن الحساب الرسمي\nلسلسلة The Witcher",
-     {
-      "size": 54
-     }
-    ]
-   ]
-  ],
-  [
-   3,
-   4,
-   [
-    [
-     "أن لعبة The Witcher 4\nتجاوزت مليون إضافة إلى قوائم",
-     {
-      "size": 54
-     }
-    ]
-   ]
-  ],
-  [
-   5,
-   6,
-   [
-    [
-     "الأمنيات في أقل\nمن 24 ساعة بعد فتح صفحتها",
-     {
-      "size": 54
-     }
-    ]
-   ]
-  ],
-  [
-   7,
-   8,
-   [
-    [
-     "ويأتي الرقم قبل موعد\nالإصدار المقرر في عام 2028،",
-     {
-      "size": 54
-     }
-    ]
-   ]
-  ],
-  [
-   9,
-   10,
-   [
-    [
-     "من تطوير CD Projekt Red",
-     {
-      "size": 54
-     }
-    ]
-   ]
-  ]
- ],
  "credits": [
   [
    0,
@@ -263,8 +201,8 @@
    }
   ]
  ],
- "spoken": "أعلن الحساب الرسمي لسلسلة The Witcher أن لعبة The Witcher 4 تجاوزت مليون إضافة إلى قوائم الأمنيات في أقل من 24 ساعة بعد فتح صفحتها. ويأتي الرقم قبل موعد الإصدار المقرر في عام 2028، من تطوير CD Projekt Red.",
- "headline": "مليون لاعب أضافوا The Witcher 4\nإلى قائمة أمنياتهم",
+ "spoken": "تجاوزت The Witcher 4 مليون إضافة إلى قوائم الأمنيات في أقل من 24 ساعة، بحسب الحساب الرسمي للسلسلة. وستصدر اللعبة في عام 2028 من تطوير CD Projekt Red.",
+ "headline": "تجاوزت The Witcher 4\nمليون إضافة للأمنيات",
  "label": "رسمي",
  "game": "The Witcher 4",
  "game_short": "The Witcher 4",
@@ -309,30 +247,14 @@
   "sound": "yes: trailer sound from the first shot, split per shot on the server",
   "picture matches the lines": "n/a: shots are picked by the server; the editor reviews the look frames at the ticket"
  },
- "opener_hook": "مليون أمنية في أقل\nمن يوم لـ The Witcher 4",
- "hook_short": "مليون أمنية لـ The Witcher 4",
+ "opener_hook": "مليون أمنية في أقل من\nيوم للعبة The Witcher 4",
+ "hook_short": "مليون أمنية للعبة The Witcher 4",
  "platforms": [
   "PC"
  ],
  "text_fit": {
   "fitted": true,
   "result": "pass"
- },
- "stations": {
-  "text_fit": {
-   "result": "pass",
-   "at": "2026-12-12T10:11:41Z"
-  },
-  "assets": {
-   "result": "fixed",
-   "at": "2026-12-12T10:11:41Z",
-   "what": "1 kept key art of another game skipped"
-  },
-  "sound": {
-   "result": "fixed",
-   "at": "2026-12-12T10:11:41Z",
-   "what": "F1 numbers Reel: our bed, the trailer track tgaa-witcher4.mp4 ignored"
-  }
  },
  "stations_log": [
   {
@@ -362,15 +284,6 @@
   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/dd1c19c4e41b120ddfa35734cc31f79254c25082/library_capsule_2x.jpg?t=1793900434"
  ],
  "max_zoom": 2.0,
- "line": {
-  "hash": "4a8c4f8e5f81c5c0",
-  "done": [
-   "assets",
-   "sound",
-   "text_fit"
-  ],
-  "at": "2026-12-12T10:11:41Z"
- },
  "track_ignored": [
   "tgaa-witcher4.mp4",
   0.0
@@ -413,5 +326,10 @@
   "latest_release": null,
   "actions": [],
   "secs": 0.5
+ },
+ "version": 2,
+ "rerender": {
+  "reason": "render 2 of 2: v1 header cut «إلى قائمة أمنياتهم» and a line stopped on «تجاوزت»",
+  "note": "shorter header; spoken paragraph in two short verb-first sentences; grammar stage by p1"
  }
 }

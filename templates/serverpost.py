@@ -596,6 +596,12 @@ def record_schedule(story, slot, labels, state, note, by, nets=None):
         append(SUBMISSIONS, {'commitment': story, 'platform': p, 'story': story, 'state': state, 'at': at,
                              'labels': ','.join(labels), 'slot': iso(when), 'job_status': 'complete' if state == 'scheduled' else None,
                              'by': by, 'note': note})
+    if state == 'scheduled':                           # the story record (storyrecords, 15 Dec 2026)
+        try:
+            import storyrecords as SR
+            SR.scheduled(story, 'reel', iso(slot) if not isinstance(slot, str) else slot)
+        except Exception:                              # noqa: BLE001
+            pass
 
 
 def rerender(base, job, d, current_out):
@@ -659,6 +665,13 @@ def _line_owned():
 def sweep(now=None, dry=False, key=None, only=None):
     """only: a set of job bases, the line's schedule station for one story (no quick-post pass then)."""
     now = now or now_utc()
+    if not dry and not only:                           # no record stays scheduled or built 2 h past its slot (15 Dec 2026)
+        try:
+            import storyrecords as SR
+            for sid in SR.sweep(now):
+                print(f'serverpost: story record overdue (no proof of publish 2 h past its slot): {sid}')
+        except Exception as e:                         # noqa: BLE001
+            print(f'serverpost: story records not swept: {e}')
     owned = None if only else _line_owned()
     ledger = jsonl(LEDGER)
     subs = jsonl(SUBMISSIONS)
@@ -925,13 +938,31 @@ def main(argv):
         base = (prev[-1].get('base') if prev else None) or re.sub(r'^\d{4}-\d{2}-\d{2}-', '', sid)
         job = load(os.path.join(REPO, 'jobs', 'done', base + '.json'), {}) or {}
         labels = labels_for(job, story, qc_of(job.get('out', '')) if job.get('out') else None)
+        approval, gwhy = fv_approval(sid, job)
+        if approval is False:
+            note = f'{note}; NO FINAL VIEWING APPROVAL ({gwhy})'
         record_schedule(sid, slot, labels, 'scheduled', note, 'connector')
         append(LEDGER, {'at': iso(now_utc()), 'story': sid, 'base': base, 'out': job.get('out'), 'state': 'scheduled',
-                        'slot': iso(slot), 'labels': labels, 'note': note, 'director': (prev[-1].get('director') if prev else None)})
+                        'slot': iso(slot), 'labels': labels, 'note': note, 'director': (prev[-1].get('director') if prev else None),
+                        'approval': approval or None})
         print(f'serverpost: {sid} recorded as scheduled at {iso(slot)}')
         return 0
     print(__doc__)
     return 2
+
+
+def fv_approval(sid, job):
+    """The final viewing approval a submit used (14 Dec 2026): (id, why); (None, 'off') with the switch off; (False, why)
+    when the file was submitted without one (logged in newsroom/submits.jsonl either way)."""
+    try:
+        import finalview as FV
+        code, why, aid = FV.submit_gate(sid, os.path.join(REPO, job['out']) if job.get('out') else None)
+        FV.submitted_log(sid, 'instagram,x,threads', aid, why)
+        if why == 'final_viewing off':
+            return None, why
+        return (aid if code == 0 else False), why
+    except Exception as e:                        # noqa: BLE001
+        return None, f'gate not read: {type(e).__name__}'
 
 
 if __name__ == '__main__':

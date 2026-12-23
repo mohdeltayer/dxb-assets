@@ -1,0 +1,191 @@
+{
+ "name": "zelda-movie-direct-dec-22",
+ "story": "2026-12-18-zelda-movie-nintendo-direct-dec-22-nintendo",
+ "footage_source": "none",
+ "kind_news": "reveal",
+ "story_class": "trailer",
+ "story_class_why": "kind none: no figure or person leads the story, so a plain announcement",
+ "skin_why": "genre adventure: its kit is not built yet (skins.KITS scifi, fantasy)",
+ "built_by": "server-slip",
+ "render_lane": "server",
+ "out": "cards/2026-12/zelda-movie-direct-dec-22-reel-v2.mp4",
+ "split_fallback": "ladder",
+ "footage": [
+  {
+   "file": "zelda-movie-direct-dec-22-keyart.png",
+   "url": "https://www.nintendo.com/zelda-movie/ja/sns_20261222.png?unoptimized=true",
+   "kind": "keyart",
+   "subject": true
+  }
+ ],
+ "shots": [
+  [
+   "zelda-movie-direct-dec-22-keyart.png",
+   null,
+   10.0,
+   0.5
+  ]
+ ],
+ "lines": [
+  [
+   0,
+   0,
+   [
+    [
+     "سيُبث العرض\nيوم الثلاثاء 22 ديسمبر،",
+     {
+      "size": 54
+     }
+    ],
+    [
+     "في السادسة مساءً بتوقيت دبي،\nبحسب نينتيندو",
+     {
+      "size": 54
+     }
+    ]
+   ]
+  ]
+ ],
+ "credits": [
+  [
+   0,
+   10,
+   "المصدر: نينتيندو (Nintendo)",
+   {
+    "size": 40,
+    "band": true
+   }
+  ]
+ ],
+ "spoken": "سيُبث العرض يوم الثلاثاء 22 ديسمبر، في السادسة مساءً بتوقيت دبي، بحسب نينتيندو.",
+ "headline": "خاص Direct\nبفيلم Zelda",
+ "label": "رسمي",
+ "game": "The Legend of Zelda",
+ "game_short": "Zelda",
+ "game_key": "the legend of zelda",
+ "genre": [
+  "adventure",
+  "film"
+ ],
+ "texts": {
+  "instagram": "رسمي: نينتيندو تبث Direct خاصًا بفيلم Zelda يوم 22 ديسمبر\n\nأعلنت نينتيندو (Nintendo) أنها ستبث عرض Nintendo Direct مخصصًا لفيلم The Legend of Zelda يوم الثلاثاء 22 ديسمبر، في السادسة مساءً بتوقيت دبي. وتقول نينتيندو أوف أمريكا إن العرض سيتضمن لقطات من الفيلم، تقدم أول نظرة على عالم Zelda في فيلم حي. وبحسب صفحة نينتيندو اليابانية، العرض مسجل مسبقًا ولا يتضمن معلومات جديدة عن الألعاب.\n\nالمصدر: نينتيندو (Nintendo).\n\n#ألعاب #أخبار_الألعاب #Zelda #Nintendo",
+  "x": "رسمي: ستبث نينتيندو (Nintendo) عرض Direct مخصصًا لفيلم The Legend of Zelda يوم الثلاثاء 22 ديسمبر، في السادسة مساءً بتوقيت دبي، وتقول إن العرض سيتضمن لقطات من الفيلم، بحسب نينتيندو.",
+  "threads": "رسمي: نينتيندو (Nintendo) تعلن عن عرض Direct مخصص لفيلم The Legend of Zelda.\n\nيُبث يوم الثلاثاء 22 ديسمبر في السادسة مساءً بتوقيت دبي، وسيتضمن لقطات من الفيلم.\n\nالمصدر: حساب نينتيندو (Nintendo) على X"
+ },
+ "source": "نينتيندو (Nintendo)",
+ "date": "18 Dec 2026",
+ "theme": "spectacle",
+ "style": null,
+ "template": "trailer",
+ "skin": "house",
+ "cut": false,
+ "track": "bed",
+ "track_from_first_shot": true,
+ "angle": null,
+ "decision_log": {
+  "source": "server slip build (adv-20261117-server-news-line-editor-model Phase 1)",
+  "template": "trailer: kind none: no figure or person leads the story, so a plain announcement",
+  "skin": "house: genre adventure: its kit is not built yet (skins.KITS scifi, fantasy)",
+  "footage": "zelda-movie-direct-dec-22-keyart.png from the resolver (none)",
+  "shots": "server-picked clean stretches in source order (autoshots)",
+  "music": "the trailer's own sound from the first shot (sound ladder: split, music only, franchise theme, our bed)"
+ },
+ "reel_check": {
+  "source read and first report noted": "yes: Nintendo: صفحة Direct الفيلم (映画『ゼルダの伝説』Direct 2026.12.22) (https://www.nintendo.com/zelda-movie/ja/index.html); first report: Nintendo (@Nintendo) and Nintendo of America on X, 18 Dec 2026 about 14:00 UTC (Dubai 18:00); Nintendo Japan page nintendo.com/zelda-movie/ja read in full",
+  "not already posted (ledger find)": "yes: ledger.py find recorded in the story file at build",
+  "angle before lines": "yes: plain news; the spoken paragraph carries hook and payoff",
+  "one spoken paragraph, lines cut from it in order": "yes: slip.beats() keeps every word in order; the text check confirms it",
+  "names match names-ar": "yes: slip.name_flags() run; flags listed on the result for the editor",
+  "release verbs and house rules": "yes: slip.problems() (Arabic first, no em dash, Western digits, hashtags only on Instagram)",
+  "footage first, official": "yes: https://www.nintendo.com/zelda-movie/ja/sns_20261222.png?unoptimized=true from the resolver, decode clean",
+  "credit on every clip": "yes: one credit over every shot",
+  "sound": "yes: trailer sound from the first shot, split per shot on the server",
+  "picture matches the lines": "n/a: shots are picked by the server; the editor reviews the look frames at the ticket"
+ },
+ "opener_hook": "عرض Direct خاص\nبفيلم Zelda",
+ "hook_short": "عرض Direct بفيلم Zelda",
+ "game_aliases": [
+  "The Legend of Zelda",
+  "Legend of Zelda",
+  "Zelda",
+  "The Legend of Zelda movie",
+  "Zelda movie"
+ ],
+ "bed_reason": "stills only: the footage source has no decode-clean official video",
+ "stills_reason": {
+  "why": "no_footage",
+  "tried": [
+   "none"
+  ]
+ },
+ "stations": {
+  "text_fit": {
+   "result": "pass",
+   "at": "2026-12-18T14:19:32Z"
+  },
+  "assets": {
+   "result": "fixed",
+   "at": "2026-12-18T14:09:44Z",
+   "what": "same-artwork check failed: ModuleNotFoundError: No module named 'cv2'"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-18T14:09:44Z"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "pass",
+   "at": "2026-12-18T14:08:50Z",
+   "station": "text_fit"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-18T14:09:44Z",
+   "what": "same-artwork check failed: ModuleNotFoundError: No module named 'cv2'",
+   "station": "assets"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-18T14:09:44Z",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-18T14:09:44Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-18T14:19:32Z",
+   "station": "text_fit"
+  }
+ ],
+ "max_zoom": 2.0,
+ "line": {
+  "hash": "7ac60142b4fb0cfa",
+  "done": [
+   "assets",
+   "sound",
+   "text_fit"
+  ],
+  "at": "2026-12-18T14:09:44Z"
+ },
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "one_card_reel": "Mohammad 18 Dec 16:47Z card prod-20261218-zelda-one-card-reel: allow a one-card Reel (official card, date, Dubai time); one 10 s shot so the same-artwork rule does not cut it",
+ "rerender": {
+  "reason": "job fault",
+  "note": "line groups used seconds instead of shot indexes; reel.place raised IndexError at 17:15Z; words unchanged, now [0,0,[...]]"
+ },
+ "reel_x": "رسمي: عرض Direct الخاص بفيلم The Legend of Zelda يوم الثلاثاء 22 ديسمبر، في السادسة مساءً بتوقيت دبي، وفيه لقطات من الفيلم، بحسب نينتيندو (Nintendo).",
+ "reel_threads": "رسمي: ستبث نينتيندو (Nintendo) يوم الثلاثاء 22 ديسمبر، في السادسة مساءً بتوقيت دبي، عرض Direct خاصًا بفيلم The Legend of Zelda.\n\nوتقول إن العرض سيتضمن لقطات من الفيلم.\n\nالمصدر: نينتيندو (Nintendo)",
+ "cover_rebuilt": {
+  "from": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/main/cards/2026-12/zelda-movie-direct-dec-22-reel-v1.mp4",
+  "out": "cards/2026-12/zelda-movie-direct-dec-22-reel-v2.mp4"
+ }
+}

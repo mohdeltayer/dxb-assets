@@ -1,0 +1,98 @@
+{
+ "story": "2026-12-22-modern-warfare-4-ohara-solo-content-live-seasons",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-22T02:13:27Z",
+   "by": "viewer-a1f6",
+   "file": "/tmp/claude-0/-home-user-dxb-queue/2e698aac-451a-573f-8b12-cdecaeccff32/scratchpad/mw2.mp4",
+   "sha": "7e7b19e6fdaae5393f15da52b478d4dd3a7006484a5498cc8c15a74cfb0a0a9f",
+   "cap_hash": "acb6f6d37d9b78b7cc097d0a42b97f5d11c4b74d6995d71652979fed75acd837",
+   "believes": [
+    "From the cover alone: there is single-player content in 'Modern Warfare' (no number, so it can be read as the 2019 game or the series, and no sign that it is only a plan)",
+    "From the Reel and captions: Infinity Ward plans to try smaller solo-playable content during Modern Warfare 4's seasons, per co-studio head Jack O'Hara; no story mode expansion has been announced"
+   ],
+   "faults": [
+    {
+     "kind": "wrong_game",
+     "severity": "blocking",
+     "where": "cover",
+     "text": "محتوى فردي في Modern Warfare",
+     "why": "The '4' is missing. 'Modern Warfare' alone is the name of the 2019 game, which the source itself mentions as a separate title. The source, the later frames and the captions are about Modern Warfare 4, so a first-time viewer scrolling past the cover could believe the news is about the older game.",
+     "owner": "assets"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "certainty",
+     "severity": "minor",
+     "where": "cover",
+     "text": "محتوى فردي في Modern Warfare",
+     "why": "The cover drops 'خطة', so it reads as content that exists. The source only says the team plans to try it. Frames from 3.0s on do say 'خطة'."
+    },
+    {
+     "kind": "cover",
+     "severity": "minor",
+     "where": "cover",
+     "text": "Monochrome art of a helmeted soldier with a rifle in a dark alley; part of a second figure is cut off at the left edge",
+     "why": "The art has no logo or title, so the frame alone does not show that it is Modern Warfare 4 art rather than art from another Modern Warfare game; this needs checking against the art's origin. The cut-off second figure looks like a cropping leftover."
+    },
+    {
+     "kind": "graphic",
+     "severity": "minor",
+     "where": "frame 13.0s",
+     "text": "A dark heap at the top of a staircase beside a fire in the first-person shotgun shot",
+     "why": "It may be a fallen body, but it is too dark to tell. No blood, wound or gore is visible on it."
+    },
+    {
+     "kind": "graphic",
+     "severity": "minor",
+     "where": "frame 3.0s",
+     "text": "A rifle barrel close to the lowered head of a figure in a black balaclava, in the snow",
+     "why": "Mild armed violence. No blood or wound is visible."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-22T02:40:38Z",
+   "by": "a761036cb1f535e00",
+   "file": "cards/2026-12/mw4-solo-content-live-seasons-reel-v3.mp4",
+   "sha": "ac8a3b9dcc7cd6aeb4ac33aec630b8eb9f1299c71a50df8481038150968914d8",
+   "cap_hash": "acb6f6d37d9b78b7cc097d0a42b97f5d11c4b74d6995d71652979fed75acd837",
+   "believes": [
+    "Infinity Ward plans to try some solo-playable content during Modern Warfare 4's live seasons",
+    "According to studio co-head Jack O'Hara, these experiences will be smaller than a full single-player release",
+    "No campaign (story mode) expansion has been announced",
+    "This comes from an interview, reported via the Call of Duty website, with Activision footage of the game"
+   ],
+   "faults": [],
+   "notes": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-22T02:40:42Z",
+   "by": "a761036cb1f535e00",
+   "file": "cards/2026-12/mw4-solo-content-live-seasons-reel-v3.mp4",
+   "sha": "ac8a3b9dcc7cd6aeb4ac33aec630b8eb9f1299c71a50df8481038150968914d8",
+   "cap_hash": "acb6f6d37d9b78b7cc097d0a42b97f5d11c4b74d6995d71652979fed75acd837",
+   "believes": [
+    "Infinity Ward plans to try some solo-playable content during Modern Warfare 4's live seasons",
+    "According to studio co-head Jack O'Hara, these experiences will be smaller than a full single-player release",
+    "No campaign (story mode) expansion has been announced",
+    "This comes from an interview, reported via the Call of Duty website, with Activision footage of the game"
+   ],
+   "faults": [],
+   "notes": [],
+   "result": "approved"
+  }
+ ],
+ "approval": {
+  "id": "fv-ac8a3b9dcc-acb6f6",
+  "sha": "ac8a3b9dcc7cd6aeb4ac33aec630b8eb9f1299c71a50df8481038150968914d8",
+  "cap_hash": "acb6f6d37d9b78b7cc097d0a42b97f5d11c4b74d6995d71652979fed75acd837",
+  "file": "cards/2026-12/mw4-solo-content-live-seasons-reel-v3.mp4",
+  "at": "2026-12-22T02:40:42Z",
+  "by": "a761036cb1f535e00"
+ }
+}

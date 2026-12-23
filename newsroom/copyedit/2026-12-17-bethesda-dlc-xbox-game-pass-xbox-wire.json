@@ -1,0 +1,100 @@
+{
+ "story": "2026-12-17-bethesda-dlc-xbox-game-pass-xbox-wire",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-18T04:31:10Z",
+   "by": "p2-reader-sonnet-2",
+   "hash_read": "ae042730d9b8b439a5c0cd528e0b20a7fef7e9bbcdf757b3511237abee6708a6",
+   "claims": 4,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-18T12:26:01Z",
+   "by": "p1-reader-sonnet-a0b5",
+   "hash_read": "e6dccba57074071730f5a6e1a756a930cbcfe51fa3f845d801870624590cf94f",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "repeat",
+     "field": "spoken",
+     "text": "بدأت مايكروسوفت إضافة مجموعة من إضافات بيثيسدا (Bethesda) إلى Xbox Game Pass، وتضم Starfield: Shattered Space و DOOM Eternal: The Ancient Gods و Wolfenstein II: The Freedom Chronicles.",
+     "why": "the first line repeats the headline (Starfield إضافات بيثيسدا إلى Game): it gives the next fact (who said it, what changes, what is not confirmed)"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-18T12:27:02Z",
+   "by": "p1-reader-sonnet-af71",
+   "hash_read": "a369dfc4fd6624125fe1de70ed6a6c877534587204fea7cd1c11a72a6706a4fc",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-18T12:46:19Z",
+   "by": "p1-reader-sonnet-aeb2",
+   "hash_read": "a948b8f5d6353416d57663da8bda32fd206f0905edecc80ec803000458a91f87",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-18T14:43:26Z",
+   "by": "p2-reader-sonnet",
+   "hash_read": "c8b4616f161f78127cca11d84be1f655cb900d7e3d6b8774bd01dc4982d5ddc4",
+   "claims": 5,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "repeat",
+     "field": "line2",
+     "text": "تضم",
+     "why": "a row with a single word"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-18T14:44:12Z",
+   "by": "p2-reader-sonnet-a6976",
+   "hash_read": "a948b8f5d6353416d57663da8bda32fd206f0905edecc80ec803000458a91f87",
+   "claims": 4,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-18T15:32:04Z",
+   "by": "p2-reader-a097067",
+   "hash_read": "a948b8f5d6353416d57663da8bda32fd206f0905edecc80ec803000458a91f87",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-18T15:48:00Z",
+   "by": "p2-reader-abe1b8f",
+   "hash_read": "2873adfc3575a7e2c8234a087441ce874ec0bccebf757d663f6722830fdeedf7",
+   "claims": 5,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-2873adfc3575",
+  "hash": "2873adfc3575a7e2c8234a087441ce874ec0bccebf757d663f6722830fdeedf7",
+  "at": "2026-12-18T15:48:00Z",
+  "by": "p2-reader-abe1b8f",
+  "round": 8
+ }
+}

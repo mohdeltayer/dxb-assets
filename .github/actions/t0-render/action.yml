@@ -122,6 +122,7 @@ runs:
         stem="${out%.mp4}"; base="${stem%-reel-v*}"
         files="$out $base-strip.jpg $base-sheet.jpg"
         if [ -f "$base-dense.jpg" ]; then files="$files $base-dense.jpg"; fi
+        if [ -f "$stem-thumb.jpg" ]; then files="$files $stem-thumb.jpg"; fi   # the cover beside the Reel (job "cover_in_video": false)
         mkdir -p "$RUNNER_TEMP/out"
         for f in $files; do cp --parents "$f" "$RUNNER_TEMP/out/"; done
         git config user.name "dxb-render"

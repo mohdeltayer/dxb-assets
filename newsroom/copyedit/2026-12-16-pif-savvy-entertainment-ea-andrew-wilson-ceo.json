@@ -1,0 +1,72 @@
+{
+ "story": "2026-12-16-pif-savvy-entertainment-ea-andrew-wilson-ceo",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-16T16:13:49Z",
+   "by": "sonnet-a9ed81a8",
+   "hash_read": "114a65e853fcb9bbff1f1ade6648188bdf1de3213fe557817bb25dc2e7aa042a",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-16T17:37:48Z",
+   "by": "sonnet-ada71849",
+   "hash_read": "78b15885a7cce9eeaa2590b974487c3a9d4d5a789fa2a140cf9321ecd546ed25",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "headline",
+     "text": "لعبة Battlefield 6\nأعلن صندوق الاستثمارات العامة",
+     "why": "The first line names the game Battlefield 6 as the headline's subject, so the headline reads as news about a game or as PIF announcing something about it. The story is a corporate announcement; Battlefield 6 is only a stand-in for the pictures (and the source says 'Battlefield', not 'Battlefield 6'). The stand-in belongs in the footage credit, not the headline.",
+     "fix": ""
+    },
+    {
+     "kind": "meaning",
+     "field": "source",
+     "text": "ولقطات من Public Investment Fund",
+     "why": "The footage credit says the pictures are from the Public Investment Fund, but the pictures are Battlefield 6 stand-in footage, as the caption says. The on-screen credit contradicts the caption and attributes game footage to PIF.",
+     "fix": ""
+    },
+    {
+     "kind": "meaning",
+     "field": "post_reel_x",
+     "text": "إحدى ألعابها",
+     "why": "The pronoun «ها» can read as Savvy's games, but Battlefield is EA's and the deal has not happened. Same sentence in post_reel_threads.",
+     "fix": "إحدى ألعاب EA"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-16T17:40:39Z",
+   "by": "sonnet-a673b3f4",
+   "hash_read": "337e57950abc5f50fa285a3cde2c62e74f46f1685562d41813916098d97530d8",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-16T17:46:16Z",
+   "by": "sonnet-a20c297c",
+   "hash_read": "8ad56252fda6f9ad0baa32cde51a47b0debb4bd26032737db7fd53c8ed8015dd",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-8ad56252fda6",
+  "hash": "8ad56252fda6f9ad0baa32cde51a47b0debb4bd26032737db7fd53c8ed8015dd",
+  "at": "2026-12-16T17:46:16Z",
+  "by": "sonnet-a20c297c",
+  "round": 4
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "story": "2026-12-22-warframe-best-financial-year-2026-gamesradar",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-22T06:14:18Z",
+   "by": "aff05766",
+   "hash_read": "a25f9cc86b12446a1a80e57992aac0ece56c9d6d08f0d4de1cb5956d7b52de61",
+   "claims": 4,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-22T07:22:41Z",
+   "by": "ce-helper-a270a1",
+   "hash_read": "6e0dcb1602bb15779b4ac77f6c7cdf0a54c336eb29d89fbd03d12a3e2a6467bb",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-22T07:44:18Z",
+   "by": "ce-helper-a7a05a",
+   "hash_read": "2da6dbc43817a85a0959e809c7f0a0cc3bae63603a767d54841a5e8cbb8ca17d",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "line1",
+     "text": "إن رقمًا\nقياسيًا جديدًا تحقق في 2026.",
+     "why": "line1 and spoken never say what the record is (financial), and line2 'ولم تعلن أرقامًا' does not supply it. A viewer reading the line or hearing the narration alone gets an unspecified record; the headline gives the context on screen, but the spoken text does not. Source: 'best financial year of all time'. Writer should say the record is financial."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-22T07:44:37Z",
+   "by": "ce-helper-a87ba0",
+   "hash_read": "2de0c7c7f3c398f4db0f1ee042af89cfaf6c9d0b11467a5b89fe489ab2eb3822",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-2de0c7c7f3c3",
+  "hash": "2de0c7c7f3c398f4db0f1ee042af89cfaf6c9d0b11467a5b89fe489ab2eb3822",
+  "at": "2026-12-22T07:44:37Z",
+  "by": "ce-helper-a87ba0",
+  "round": 4
+ }
+}

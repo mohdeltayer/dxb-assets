@@ -1,0 +1,60 @@
+{
+ "story": "2026-12-14-kotor-remake-bastila-deuteragonist-hale-xbox-wire",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-14T18:25:14Z",
+   "by": "sonnet-reader-r1",
+   "hash_read": "e44cf0c631f9fcf448f01e0158861b4bef17c79e0f82794b8f609496a3b768ea",
+   "claims": 9,
+   "mechanical_fixed": [
+    {
+     "field": "line5",
+     "from": "ووصف زوركيتش أداءها بأنه كأنها لم تغب",
+     "to": "ووصف زوركيتش أداءها بأنه لم يتغير"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "headline",
+     "text": "باستيلا\nستكون محور الريميك",
+     "why": "The source calls her the deuteragonist (second main character) of the game, a role already hers that is reinforced. 'محور الريميك' makes her the central pivot of the whole remake and contradicts the line below that calls her the second main character. 'Will be' also reads as a new role."
+    },
+    {
+     "kind": "meaning",
+     "field": "line4",
+     "text": "ستُعاد صياغتها",
+     "why": "The source says certain elements are 'recontextualized' (placed in a wider context) and that the adaptations reinforce rather than change her story. 'إعادة صياغة' reads as rewriting those moments."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-14T18:26:31Z",
+   "by": "sonnet-reader-r2",
+   "hash_read": "b7f9cc04500f21406643e69962d5cc9a12a1d5520d27ba02ef10518ac8b4f972",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-14T18:27:53Z",
+   "by": "sonnet-reader-r3",
+   "hash_read": "193e166bdc575bd169d43870576382c3f4eafb208d5996b7ac37419b3bffeded",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "interview",
+ "approval": {
+  "id": "ce-193e166bdc57",
+  "hash": "193e166bdc575bd169d43870576382c3f4eafb208d5996b7ac37419b3bffeded",
+  "at": "2026-12-14T18:27:53Z",
+  "by": "sonnet-reader-r3",
+  "round": 3
+ }
+}

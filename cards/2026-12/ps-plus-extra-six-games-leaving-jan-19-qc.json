@@ -1,0 +1,83 @@
+{
+ "name": "ps-plus-extra-six-games-leaving-jan-19",
+ "out": "cards/2026-12/ps-plus-extra-six-games-leaving-jan-19-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "no ledger search recorded: python3 newsroom/ledger.py find <words> --record 2026-12-16-ps-plus-extra-six-games-leaving-january-19-push-square"
+  },
+  {
+   "stage": "build gate",
+   "detail": "backdrop: a card-led job (list) carries \"ground_footage\" or \"ground_still\" (moving footage or art, dimmed and credited); with neither, pick a footage-led template"
+  },
+  {
+   "stage": "build gate",
+   "detail": "reel_check missing: fill newsroom/reel-check.md into the job as \"reel_check\""
+  },
+  {
+   "stage": "assets station",
+   "detail": "3 list shot(s) moved onto the game their line names; still psp-re-b.jpg shown twice: the second shot on psp-lad-c.jpg; still psp-nmh.jpg shown twice: the second shot on psp-tin.jpg; still psp-tails.jpg shown twice: the second shot on psp-omega.jpg"
+  },
+  {
+   "stage": "pace",
+   "detail": "pace: nothing changes for 4.5 s at 0.0, 4.9 s at 4.7, 4.9 s at 17.0, 5.0 s at 34.7 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
+  },
+  {
+   "stage": "smear",
+   "detail": "ValueError: /home/runner/actions-runner/_work/dxb-assets/dxb-assets/cards/2026-12/ps-plus-extra-six-games-leaving-jan-19-reel-v1.mp4: blocky smear at 4.87 to 5.50 s (peak 15.9), 35.20 to 35.80 s (peak 15.7); look at the frames, then re-fetch the source or pass block_ok=[[t0, t1, reason]]"
+  },
+  {
+   "stage": "lifeless",
+   "detail": "lifeless score 60.9 (still_share 0.909, longest still 4.7 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
+  }
+ ],
+ "ladder": [],
+ "job_to_pass_min": 5.0,
+ "at": "2026-12-16T07:35:01Z",
+ "findings": [],
+ "notes": [
+  "length 39.7 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "pace: nothing changes for 4.5 s at 0.0, 4.9 s at 4.7, 4.9 s at 17.0, 5.0 s at 34.7 (change every 4 s)",
+  "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
+  "render_job: lifeless: {\"score\": 60.9, \"still_share\": 0.909, \"longest_still\": 4.7, \"cuts_per_10s\": 2.46, \"held_under_text\": 0.01, \"secs\": 40.6, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}"
+ ],
+ "autofixed": [],
+ "job_sha": "08b03c71b77f44c0eab7824dae6e9648368a11a5",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": null,
+  "max_zoom": 3.1,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": null,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/ps-plus-extra-six-games-leaving-jan-19-look-1.jpg",
+  "cards/2026-12/ps-plus-extra-six-games-leaving-jan-19-look-2.jpg",
+  "cards/2026-12/ps-plus-extra-six-games-leaving-jan-19-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:neon_c (six games on official stills, no trailer sound (list of games, our bed))",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "fixed",
+   "what": "3 list shot(s) moved onto the game their line names; still psp-re-b.jpg shown twice: the second shot on psp-lad-c.jpg; still psp-nmh.jpg shown twice: the second shot on psp-tin.jpg; still psp-tails.jpg shown twice: the second shot on psp-omega.jpg"
+  }
+ },
+ "job_path": "jobs/done/ps-plus-extra-six-games-leaving-jan-19.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.18,
+  "fetch": 0.03,
+  "shots": 0.01,
+  "checks": 0.22,
+  "render": 3.22,
+  "after": 0.3,
+  "upload": 0.25,
+  "job": 3.78
+ }
+}

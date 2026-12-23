@@ -1,0 +1,45 @@
+{
+ "story": "2026-12-22-reanimal-red-flags-switch-2-launch-trailer",
+ "state": "sent_back",
+ "rounds": [
+  {
+   "at": "2026-12-22T22:30:55Z",
+   "by": "sonnet-viewer-a776",
+   "file": "/tmp/claude-0/-home-user-dxb-queue/4c9f7bed-c436-52e0-9eb2-9b70ee917e39/scratchpad/re/reel.mp4",
+   "sha": "7329dd9963c394ce18d925ad3e27f5d088f8c0bd644bcda0a690343f71bb1c57",
+   "cap_hash": "3e09b07cbf9179a9745992bb940ff68a8782a765b745d1fc3cf884e698261fda",
+   "believes": [
+    "THQ Nordic officially released Red Flags, the second story DLC for REANIMAL",
+    "It has been available since 15 December on Switch 2, PC, PS5 and Xbox Series X|S",
+    "The footage is the Red Flags launch trailer"
+   ],
+   "faults": [
+    {
+     "kind": "broken",
+     "severity": "blocking",
+     "where": "frame 24.2s",
+     "text": "plain ground above and below the trailer (28% at 24.2 s, 36% at 33.8 s)",
+     "why": "Code flag cover_not_full, which the viewer cannot clear: the body must show the blurred clip behind the trailer. Neither timestamp is among the sampled frames, so this rests on the code measurement, not on visual confirmation.",
+     "owner": "final"
+    },
+    {
+     "kind": "cover_not_full",
+     "where": "body",
+     "text": "plain ground above and below the trailer at 24.2 s (28%), 33.8 s (36%)",
+     "why": "the body must show the blurred clip behind the trailer, never the plain ground (body_backdrop blur, Mohammad 15 Dec 2026); the viewer cannot clear this (not cleared by the viewer)",
+     "owner": "cover"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "attribution",
+     "severity": "minor",
+     "where": "instagram",
+     "text": "Red Flags on Switch 2, PC, PS5 and Xbox Series X|S (also in the X caption; Threads names Switch 2)",
+     "why": "The source lists these platforms for REANIMAL and says the DLC is available now; it does not list the DLC's platforms separately."
+    }
+   ],
+   "result": "sent_back"
+  }
+ ]
+}

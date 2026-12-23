@@ -1,0 +1,79 @@
+{
+ "name": "raft-the-deep-expansion-early-2027",
+ "out": "cards/2026-12/raft-the-deep-expansion-early-2027-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "assets station",
+   "detail": "first shot and cover on 3 official image(s) from the primary page https://store.steampowered.com/news/app/648800/view/618845604788830831"
+  },
+  {
+   "stage": "new trailer",
+   "detail": "older footage carries trailer news, credited as the base game: raft-the-deep-expansion-early-2027-raft-the-final-chapter-trailer.mp4 2025-06-22 (steam upload stamp), raft-the-deep-expansion-early-2027-raft-the-second-chapter-trailer.mp4 2025-06-22 (steam upload stamp), raft-the-deep-expansion-early-2027-raft-the-renovation-update-trailer.mp4 2025-06-22 (steam upload stamp)"
+  },
+  {
+   "stage": "credit",
+   "detail": "credit ladder step 6 (two lines): «المصدر: إعلان Raft على Steam · اللقطات: من اللعبة الأساسية لا من العرض الجديد» -> «المصدر: إعلان Raft على Steam / اللقطات: من اللعبة الأساسية لا من العرض الجديد» at 40 px"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": "reel",
+   "step": "c",
+   "why": "trailer news: no new trailer or official still reachable; older footage stays, credited as the base game: raft-the-deep-expansion-early-2027-raft-the-final-chapter-trailer.mp4 2025-06-22 (steam upload stamp), raft-the-deep-expansion-early-2027-raft-the-second-chapter-trailer.mp4 2025-06-22 (steam up"
+  },
+  {
+   "kind": "picture",
+   "slot": 4,
+   "step": "frames",
+   "why": "moved to raft-the-deep-expansion-early-2027-raft-the-final-chapter-trailer.mp4 at 61.31 s (soft or blurred (2.3); soft or blurred (2.9); soft or blurred (3.2))"
+  }
+ ],
+ "job_to_pass_min": 6.5,
+ "at": "2026-12-20T02:25:15Z",
+ "findings": [],
+ "notes": [
+  "length 14.7 s before the end card (target 12 to 20 s)",
+  "render_job: audio split: applied; music_pct 91.2; leak_pct 0.0; cache {'hit': 3, 'miss': 2}; separate_secs 4.3; secs 7.6",
+  "render_job: lifeless: {\"score\": 35.2, \"still_share\": 0.368, \"longest_still\": 3.4, \"cuts_per_10s\": 1.75, \"held_under_text\": 0.0, \"secs\": 17.1, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+ ],
+ "autofixed": [],
+ "job_sha": "844c89375e72bd9972e247841c5ca392843cdfb2",
+ "dispatches": 7,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 9.06,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": 1.78,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/raft-the-deep-expansion-early-2027-look-1.jpg",
+  "cards/2026-12/raft-the-deep-expansion-early-2027-look-2.jpg",
+  "cards/2026-12/raft-the-deep-expansion-early-2027-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "trailer",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "fixed",
+   "what": "first shot and cover on 3 official image(s) from the primary page https://store.steampowered.com/news/app/648800/view/618845604788830831"
+  }
+ },
+ "job_path": "jobs/done/raft-the-deep-expansion-early-2027.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.15,
+  "fetch": 0.52,
+  "shots": 0.44,
+  "checks": 0.98,
+  "render": 2.87,
+  "after": 0.46,
+  "upload": 0.07,
+  "job": 5.3
+ }
+}

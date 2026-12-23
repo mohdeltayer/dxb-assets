@@ -1,0 +1,18 @@
+{
+ "job": "slay-the-spire-2-mod-security-direct",
+ "at": "2026-12-23T04:21:19Z",
+ "run": "51245933886",
+ "verdict": "fail",
+ "findings": [
+  {
+   "check": "render",
+   "detail": "raise ValueError(f\"{item['file']}: no Steam trailer starting {item['trailer']!r} on app {item['steam']}\")"
+  },
+  {
+   "check": "render",
+   "detail": "ValueError: slay-the-spire-2-gameplay-trailer.mp4: no Steam trailer starting 'Gameplay Trailer' on app 2868840"
+  }
+ ],
+ "quick_only": false,
+ "reason": "raise ValueError(f\"{item['file']}: no Steam trailer starting {item['trailer']!r} on app {item['steam']}\"); ValueError: slay-the-spire-2-gameplay-trailer.mp4: no Steam trailer starting 'Gameplay Trailer' on app 2868840"
+}

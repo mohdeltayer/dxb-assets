@@ -405,6 +405,8 @@ class Line:
         rec = self.store.get(sid) if sid else None
         self.state[station].update(state=state, story=(rec or {}).get('title', sid)[:90] if sid else '',
                                    since=now_iso(self.clock()) if state == 'working' else None)
+        if state != 'waiting':
+            self.state[station].pop('why', None)
         self._write_state()
 
     def _write_state(self):
@@ -537,15 +539,35 @@ class Line:
     def work_external(self, station):
         """Start what the capacity allows, then poll what is in flight. Never blocks on one story."""
         cap = self.capacity.get(station, 1)
-        while len(self.inflight[station]) < cap:
-            sid = self._pop(station)
-            if not sid:
+        late = self._waited_too_long(station)             # the waiting clock (14 Dec 2026): past capacity once late
+        not_ready = []                                    # a station's ready() said wait (the copy edit, 14 Dec 2026)
+        while len(self.inflight[station]) < cap or late:
+            sid = late.pop(0) if late else self._pop(station)
+            if not sid or sid in not_ready:
                 break
+            with self.cv:
+                if sid in self.queues[station]:
+                    self.queues[station].remove(sid)
             rec = self.store.get(sid)
             if not rec or station not in next_stations(rec):
                 continue
+            arg = copy.deepcopy(rec)
+            ready = getattr(self.h[station], 'ready', None)
+            if ready:
+                ok, why = ready(arg)
+                if ok == 'held':
+                    self.finish_step(station, sid, {'result': 'fallback', 'stop': 'hold', 'note': why}, 0)
+                    continue
+                if not ok:
+                    not_ready.append(sid)
+                    self._set(station, 'waiting', sid)
+                    self._note_wait(station, sid, why)    # said on the record and the board, never silent (18 Dec)
+                    continue
+            if len(self.inflight[station]) >= cap:
+                arg['wait_pass'] = True                   # Build: lane auto, so it may overflow to the runner
+                self.log('line: %s %s waited past the clock: started past capacity' % (station, sid))
             try:
-                tok = self.h[station].start(copy.deepcopy(rec))
+                tok = self.h[station].start(arg)
             except Exception as e:                        # noqa: BLE001
                 self.finish_step(station, sid, {'result': 'fallback', 'stop': 'render' if station == 'build' else 'other',
                                                 'note': 'could not start: %s: %s' % (type(e).__name__, e)}, 0)
@@ -554,9 +576,15 @@ class Line:
                 self.inflight[station][sid] = tok
                 rec = self.store.get(sid)
                 rec.setdefault('inflight', {})[station] = {'token': tok, 'since': now_iso(self.clock())}
+                rec.pop('waiting', None)
                 self.store.put(rec)
             self.trace.append((station, sid, 'start', time.monotonic()))
             self._set(station, 'working', sid)
+        if not_ready:
+            with self.cv:
+                for sid in not_ready:
+                    if sid not in self.queues[station]:
+                        self.queues[station].append(sid)
         for sid, tok in list(self.inflight[station].items()):
             rec = self.store.get(sid)
             try:
@@ -577,6 +605,43 @@ class Line:
             self._set(station, 'working', first)
         elif self.state[station]['state'] == 'working':
             self._set(station, 'idle')
+
+    def _note_wait(self, station, sid, why):
+        """A story a station's ready() keeps back (the build's copy edit gate) carries the reason on its record and on
+        the station's state, from the first time it is kept back (18 Dec 2026: Bethesda DLC sat six hours behind a void
+        copy edit approval and the board only said "queued server side")."""
+        with self.cv:
+            rec = self.store.get(sid)
+            if not rec:
+                return
+            w = rec.get('waiting') or {}
+            if w.get('station') != station or w.get('why') != why:
+                rec['waiting'] = {'station': station, 'why': why, 'since': now_iso(self.clock())}
+                self.store.put(rec)
+                self.log('line: %s %s kept back: %s' % (station, sid, why))
+            self.state[station]['why'] = '%s: %s' % (sid, why)
+        self._write_state()
+
+    def _waited_too_long(self, station):
+        """Queued stories at this external station that have waited past the clock (ops/cadence.json
+        "line_wait_clock", "line_wait_min"); empty when the clock is off."""
+        try:
+            import waitclock as WC
+            c = WC.cadence()
+            if not WC.enabled(c):
+                return []
+            lim = WC.limit_min(c)
+            now = self.clock()
+            out = []
+            with self.cv:
+                for sid in list(self.queues[station]):
+                    rec = self.store.get(sid)
+                    s = WC.queue_since(rec, station) if rec else None
+                    if s and (now - s).total_seconds() / 60.0 > lim:
+                        out.append(sid)
+            return out
+        except Exception:                                # noqa: BLE001
+            return []
 
     # -- threads ----------------------------------------------------------------------------------------------
     def _loop(self, station):
@@ -654,6 +719,16 @@ def h_date(rec, job):
         if after.get(k) not in (None, ''):
             upd[k] = after[k]
     p = S.age_problem(after, now)
+    import agelane as AL
+    if AL.on() and after.get('first_report_at') and len(after.get('first_report_search') or []) >= 2:
+        # age picks the line, never the end (Mohammad, 13 Dec 2026); slip.build takes the lane at the next station
+        lane = AL.lane(after['first_report_at'], now, seen=S.first_seen(rec['id']) or rec.get('entered_at'))
+        if lane['lane'] == 'not_picked_up':
+            return {'result': e['result'], 'note': lane['reason'], 'stop': 'old', 'updates': upd}
+        if lane['lane'] != 'reel':
+            upd['age_lane'] = lane['lane']
+            return {'result': 'fallback', 'note': lane['reason'], 'updates': upd}
+        return {'result': e['result'], 'note': e.get('what', ''), 'updates': upd}
     if p:
         return {'result': e['result'], 'note': p, 'stop': 'old', 'updates': upd}
     return {'result': e['result'], 'note': e.get('what', ''), 'updates': upd}
@@ -711,7 +786,10 @@ class Template:
             return {'result': 'pass', 'note': 'story file and job built (slip.yml, %s s)' % r.get('build_secs', '?'),
                     'updates': {'job': r.get('job')}}
         if st == 'quick_only':
-            return {'result': 'fallback', 'note': 'quick only: the Reel waits (exact game rule)', 'finish': 'quick_only'}
+            why = r.get('quick_only_reason') or 'quick only: the Reel waits (exact game rule)'
+            return {'result': 'fallback', 'note': why, 'finish': 'quick_only'}
+        if st == 'tray':                              # moved to roundup by the age lane (13 Dec 2026)
+            return {'result': 'fallback', 'note': r.get('tray_reason') or 'moved to roundup', 'finish': 'tray'}
         return {'result': 'fallback', 'stop': 'other', 'note': 'slip.yml: ' + '; '.join(r.get('problems') or [st or '?'])}
 
 
@@ -753,11 +831,24 @@ class Build:
     def __init__(self, sync=None):
         self.sync = sync or (lambda: None)
 
+    def ready(self, rec):
+        """The copy edit (14 Dec 2026, switch "copy_edit"): the build starts only with an approval for these exact
+        words; a held story stops here with the reason; without one it stays queued."""
+        try:
+            import copyedit as CE
+            code, why = CE.gate(rec['job'])
+        except Exception as e:                            # noqa: BLE001  never blocks the line on its own error
+            return True, 'copy edit gate not read: %s' % type(e).__name__
+        if code == 4:
+            return 'held', why
+        return code == 0, why
+
     def start(self, rec):
         self.sync()                                       # the stamped job must be on main before the render reads it
         base = os.path.basename(rec['job'])[:-5]
+        lane = 'auto' if rec.get('wait_pass') else 'server'   # waited past the clock: may overflow (14 Dec 2026)
         _gh(['workflow', 'run', 'render-live.yml', '--repo', os.environ.get('GITHUB_REPOSITORY',
-             'mohdeltayer/dxb-assets'), '--ref', 'main', '-f', 'job=' + base, '-f', 'lane=server'])
+             'mohdeltayer/dxb-assets'), '--ref', 'main', '-f', 'job=' + base, '-f', 'lane=' + lane])
         return now_iso()
 
     def poll(self, rec, token):
@@ -772,6 +863,11 @@ class Build:
                             'updates': {'out': out}}
                 return {'result': 'pass', 'note': 'rendered %s, qc %s' % (os.path.basename(out), q.get('verdict')),
                         'updates': {'out': out}}
+        fail = _origin('newsroom/render-fail/%s.json' % base)  # a failed render's own result (18 Dec 2026)
+        if fail and _t(fail.get('at')) and _t(token) and _t(fail['at']) >= _t(token) - dt.timedelta(minutes=1):
+            if fail.get('quick_only'):
+                return {'result': 'fallback', 'note': fail.get('reason') or 'quick only', 'finish': 'quick_only'}
+            return {'result': 'fallback', 'stop': 'render', 'note': 'render failed: %s' % (fail.get('reason') or '?')}
         if _t(token) and dt.datetime.now(UTC) - _t(token) > dt.timedelta(minutes=75):
             return {'result': 'fallback', 'stop': 'render', 'note': 'no render result 75 minutes after the dispatch'}
         return None
@@ -808,7 +904,8 @@ def git_sync(log=print):
     """Commit the line's files and push, rebasing on main; on a conflict the line's own files win and the logs keep
     every row of both sides (as server-post does)."""
     paths = ['newsroom/line', 'jobs/live', 'newsroom/stories', 'newsroom/serverpost.jsonl', 'newsroom/submissions.jsonl',
-             'newsroom/slipwatch.json', 'newsroom/publer-gate.jsonl', 'newsroom/publer-48h.json']
+             'newsroom/slipwatch.json', 'newsroom/publer-gate.jsonl', 'newsroom/publer-48h.json',
+             'newsroom/tray.json', 'newsroom/quickpost.jsonl', 'newsroom/stations']   # age lane, station log (13 Dec 2026)
     g = ['git', '-C', ROOT]
     subprocess.run(g + ['add', '--sparse', '-A'] + paths, capture_output=True)
     if subprocess.run(g + ['diff', '--cached', '--quiet']).returncode:
@@ -892,6 +989,20 @@ def run_driver(minutes=9.0, capture_every_s=120, sync_every_s=45):
                     print('line: capture: %s: %s' % (type(e).__name__, e))
             if time.monotonic() - last_sync >= sync_every_s:
                 last_sync = time.monotonic()
+                try:                                      # the waiting clock (14 Dec 2026): records, then the queues
+                    import waitclock as WC
+                    with store.lock:
+                        moved = WC.pass_forward(log=lambda m: None)
+                    for st, sid, _ in moved:
+                        rec = store.get(sid)
+                        if rec:
+                            with ln.cv:
+                                if st in ln.queues and sid in ln.queues[st]:
+                                    ln.queues[st].remove(sid)
+                            for s2 in next_stations(rec):
+                                ln._push(s2, sid)
+                except Exception as e:                    # noqa: BLE001
+                    print('line: waitclock: %s: %s' % (type(e).__name__, e))
                 sync()
                 ln.rebuild_new()
             time.sleep(2)

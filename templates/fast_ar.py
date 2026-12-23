@@ -80,7 +80,15 @@ _EN = ('jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct',
 
 def arabic_date(date):
     """'26 Sep 2026' -> '26 سبتمبر 2026'. Western digits, as Gulf outlets use."""
-    day, month, year = date.split()
+    import re as _re
+    m = _re.fullmatch(r'\s*(\d{4})-(\d{2})-(\d{2})(?:[T ].*)?', str(date))
+    if m:                                    # «2026-12-16» from a slip (16 Dec 2026: Guardians and Squadron 42 crashed on it)
+        return f'{int(m.group(3))} {MONTHS[int(m.group(2)) - 1]} {m.group(1)}'
+    parts = date.split()
+    if len(parts) == 2:                      # «14 Dec» from a slip (14 Dec 2026: the Xbox render crashed on it)
+        import datetime as _dt
+        parts.append(str(_dt.datetime.now(_dt.timezone(_dt.timedelta(hours=4))).year))
+    day, month, year = parts[:3]
     return f'{int(day)} {MONTHS[_EN.index(month[:3].lower())]} {year}'
 
 

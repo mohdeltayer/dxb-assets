@@ -166,7 +166,8 @@ def run(job, video, base=None, upath=None):
         big = [f'{f} {s}x' for f, s in bs if s > MAX_ENLARGE]
         if big:
             rep['flags'].append('body footage enlarged past 1.5x: ' + ', '.join(big[:3]))
-        ims = [frame(video, 0.3), frame(video, max(1.0, dur * 0.4)), frame(video, max(1.5, dur * 0.7))]
+        thumb = os.path.splitext(video)[0] + '-thumb.jpg'   # the cover beside the Reel ("cover_in_video": false)
+        ims = [frame(thumb, 0) if os.path.exists(thumb) else frame(video, 0.3), frame(video, max(1.0, dur * 0.4)), frame(video, max(1.5, dur * 0.7))]
         n['cover_detail'] = detail(ims[0])
         if n['cover_detail'] < SHARP_MIN:
             rep['flags'].append(f'cover looks soft (detail {n["cover_detail"]}, minimum {SHARP_MIN})')

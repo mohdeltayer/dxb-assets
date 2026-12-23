@@ -1,0 +1,48 @@
+{
+ "story": "2026-12-21-zelda-direct-reminder-reel-r3",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-21T19:29:15Z",
+   "by": "helper-sonnet-zr3b",
+   "hash_read": "64f862c60991effce07950e703e6e2d4c14a16cc968331bf68d6a0207b1114e3",
+   "claims": 5,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-21T19:31:56Z",
+   "by": "helper-sonnet-zr3c",
+   "hash_read": "0a5a3e518b4e8ea18934bcd6a4a43cbce3c617f5d640813d9c96a22ba7930293",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "repeat",
+     "field": "line2",
+     "text": "نينتيندو",
+     "why": "a row with a single word"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-21T19:32:22Z",
+   "by": "helper-sonnet-zr3e",
+   "hash_read": "111c7f0d49742a023a098999b31996da41ccbeeab027fd91325ccfeb23741cdf",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-111c7f0d4974",
+  "hash": "111c7f0d49742a023a098999b31996da41ccbeeab027fd91325ccfeb23741cdf",
+  "at": "2026-12-21T19:32:22Z",
+  "by": "helper-sonnet-zr3e",
+  "round": 3
+ }
+}

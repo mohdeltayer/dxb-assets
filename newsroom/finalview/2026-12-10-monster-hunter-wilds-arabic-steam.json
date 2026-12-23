@@ -1,0 +1,126 @@
+{
+ "story": "2026-12-10-monster-hunter-wilds-arabic-steam",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-18T21:19:03Z",
+   "by": "sonnet-helper",
+   "file": "cards/2026-12/monster-hunter-wilds-arabic-steam-reel-v2.mp4",
+   "sha": "ea5a69307481065f70b198f871dfb596e652ff185273d8e16ddca85f4ba3c90c",
+   "cap_hash": "10598130703eb6c0c17e8c88d46fe21286277694e6cbdf3682e5b55b2b5e53bf",
+   "believes": [
+    "Monster Hunter Wilds on Steam supports Arabic interface and subtitles on PC",
+    "There is no Arabic voice dubbing",
+    "The game is by Capcom and released on PC on 27 Feb 2025",
+    "The player hunts monsters in lands with changing weather"
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "cover",
+     "severity": "minor",
+     "where": "cover",
+     "text": "Cover headline reads «Monster Hunter تدعم الترجمة العربية» without 'Wilds'",
+     "why": "Name is cut to the franchise name on the cover only; art is Wilds key art and later frames say Monster Hunter Wilds, so it does not mislead."
+    },
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 13.0s",
+     "text": "Banner 'MONSTER HUNTER WILDS × MONSTER HUNTER STORIES 3 Twisted Reflection'",
+     "why": "Shows another Monster Hunter title's logo (crossover promo from the Steam page) that the source text never mentions; Wilds logo is equally prominent so a viewer is unlikely to take it for another game, but the Stories 3 name is not supported by the source."
+    },
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 8.0s",
+     "text": "Fan-made SOS board with small text 'Creator: ikei'",
+     "why": "Tiny, unreadable in-game share card text; harmless."
+    },
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "frame 3.0s",
+     "text": "Very dark icy footage",
+     "why": "Dark, murky intro scene; still recognizable as game footage, no gore."
+    },
+    {
+     "kind": "cover",
+     "severity": "minor",
+     "where": "frame 3.0s-15.5s",
+     "text": "Roughly the lower third under the source line is plain dark/blurred space; small stray play icon top-left",
+     "why": "Not an empty band around the trailer, but the lower area is unused."
+    }
+   ],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-18T23:14:54Z",
+   "by": "helper-sonnet-fv",
+   "file": "cards/2026-12/monster-hunter-wilds-arabic-steam-reel-v2.mp4",
+   "sha": "ea5a69307481065f70b198f871dfb596e652ff185273d8e16ddca85f4ba3c90c",
+   "cap_hash": "10598130703eb6c0c17e8c88d46fe21286277694e6cbdf3682e5b55b2b5e53bf",
+   "believes": [
+    "Monster Hunter Wilds on Steam has an Arabic interface and Arabic subtitles on PC, with no Arabic dubbing",
+    "Capcom developed it and it was released on PC on 27 February 2025",
+    "The footage comes from the game's Steam page"
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "name",
+     "severity": "minor",
+     "where": "cover",
+     "text": "تدعم Monster Hunter / الترجمة العربية",
+     "why": "The cover title drops 'Wilds', so it reads as if the whole Monster Hunter series supports Arabic. The key art and every later frame show Wilds, and the source supports Arabic for Wilds only."
+    },
+    {
+     "kind": "wrong_game",
+     "severity": "minor",
+     "where": "frame 10.5s",
+     "text": "Monster Hunter Wilds × Monster Hunter Stories 3 logo",
+     "why": "This is a Steam-page promotional image showing another title's logo (Stories 3). The Wilds logo is shown beside it and the caption names Wilds, so a viewer is unlikely to be misled."
+    }
+   ],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-18T23:27:32Z",
+   "by": "helper-sonnet-fv3",
+   "file": "cards/2026-12/monster-hunter-wilds-arabic-steam-reel-v3.mp4",
+   "sha": "11c450c0a08cf332e773e06971b4c58dd07e33910d8f23c6badd691c1bf7d223",
+   "cap_hash": "10598130703eb6c0c17e8c88d46fe21286277694e6cbdf3682e5b55b2b5e53bf",
+   "believes": [
+    "Monster Hunter Wilds on Steam (PC) has Arabic interface and subtitles but no Arabic voice dubbing",
+    "It is a Capcom game where a hunter hunts monsters in lands with shifting weather",
+    "It was released on PC on 27 Feb 2025"
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 13.0s",
+     "text": "Trailer cross-fade briefly shows a faint 'Monster Hunter Stories 3' logo next to the Wilds logo",
+     "why": "Brief transition inside the Steam trailer footage; the weapon and hunter are Wilds, and nothing in the text or captions claims anything about Stories 3."
+    },
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "frame 13.0s",
+     "text": "Caption text dimmed during the transition to the next scene",
+     "why": "Caption is still legible and is fully readable in the neighbouring frames."
+    }
+   ],
+   "result": "approved"
+  }
+ ],
+ "approval": {
+  "id": "fv-11c450c0a0-105981",
+  "sha": "11c450c0a08cf332e773e06971b4c58dd07e33910d8f23c6badd691c1bf7d223",
+  "cap_hash": "10598130703eb6c0c17e8c88d46fe21286277694e6cbdf3682e5b55b2b5e53bf",
+  "file": "cards/2026-12/monster-hunter-wilds-arabic-steam-reel-v3.mp4",
+  "at": "2026-12-18T23:27:32Z",
+  "by": "helper-sonnet-fv3"
+ }
+}

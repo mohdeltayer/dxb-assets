@@ -77,8 +77,9 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           touch newsroom/serverpost.jsonl
           touch newsroom/quickpost.jsonl
-          git add --sparse -A newsroom/serverpost.jsonl newsroom/submissions.jsonl newsroom/quickpost.jsonl jobs/live \
-            newsroom/slipwatch.json newsroom/publer-gate.jsonl newsroom/publer-48h.json 2>/dev/null || true
+          git add --sparse -A newsroom/serverpost.jsonl newsroom/submissions.jsonl newsroom/quickpost.jsonl newsroom/records.json jobs/live \
+            newsroom/slipwatch.json newsroom/publer-gate.jsonl newsroom/publer-48h.json newsroom/stories newsroom/tray.json newsroom/stations \
+            2>/dev/null || true   # stories and tray: the age lane's moves (13 Dec 2026)
           git diff --cached --quiet && { echo "nothing new"; exit 0; }
           git commit -q -m "server-post: $(grep -c . "$RUNNER_TEMP/sweep.txt" 2>/dev/null || echo 0) action(s) (director file, 23 Nov 2026)"
           for i in 1 2 3 4 5; do

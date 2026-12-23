@@ -1,0 +1,238 @@
+{
+ "name": "steam-winter-sale-2026",
+ "story": "2026-12-18-steam-winter-sale-2026-starts-jan-4",
+ "footage_source": "none",
+ "kind_news": "reveal",
+ "story_class": "trailer",
+ "story_class_why": "kind none: no figure or person leads the story, so a plain announcement",
+ "skin_why": "genre pc: its kit is not built yet (skins.KITS scifi, fantasy)",
+ "built_by": "server-slip",
+ "render_lane": "server",
+ "out": "cards/2026-12/steam-winter-sale-2026-reel-v1.mp4",
+ "split_fallback": "ladder",
+ "footage": [
+  {
+   "file": "steam-winter-sale-2026-keyart.jpg",
+   "url": "https://clan.fastly.steamstatic.com/images/27766192/84fc04d1f2bbb15ace64ccf15e426e174026ae24.jpg",
+   "kind": "keyart",
+   "subject": true
+  }
+ ],
+ "shots": [
+  [
+   "steam-winter-sale-2026-keyart.jpg",
+   null,
+   3.8,
+   0.5
+  ],
+  [
+   "steam-winter-sale-2026-keyart.jpg",
+   null,
+   2.56,
+   0.5
+  ],
+  [
+   "steam-winter-sale-2026-keyart.jpg",
+   null,
+   2.56,
+   0.5
+  ],
+  [
+   "steam-winter-sale-2026-keyart.jpg",
+   null,
+   2.21,
+   0.5
+  ],
+  [
+   "steam-winter-sale-2026-keyart.jpg",
+   null,
+   2.21,
+   0.5
+  ],
+  [
+   "steam-winter-sale-2026-keyart.jpg",
+   null,
+   2.2,
+   0.5
+  ],
+  [
+   "steam-winter-sale-2026-keyart.jpg",
+   null,
+   2.2,
+   0.5
+  ]
+ ],
+ "lines": [
+  [
+   1,
+   2,
+   [
+    [
+     "بدأت تخفيضات الشتاء\nعلى Steam وتستمر حتى 4 يناير",
+     {
+      "size": 54
+     }
+    ]
+   ]
+  ],
+  [
+   3,
+   4,
+   [
+    [
+     "الساعة 10 صباحًا\nبتوقيت المحيط الهادئ،",
+     {
+      "size": 54
+     }
+    ]
+   ]
+  ],
+  [
+   5,
+   6,
+   [
+    [
+     "مع قسم لخصومات\nتبلغ 90 بالمئة أو أكثر",
+     {
+      "size": 54
+     }
+    ]
+   ]
+  ]
+ ],
+ "credits": [
+  [
+   0,
+   6,
+   "المصدر: إعلان Steam، ولقطات من فالف (Valve)",
+   {
+    "size": 40,
+    "band": true
+   }
+  ]
+ ],
+ "spoken": "تستمر التخفيضات حتى 4 يناير الساعة 10 صباحًا بتوقيت المحيط الهادئ، مع قسم لخصومات تبلغ 90 بالمئة أو أكثر، بحسب إعلان Steam.",
+ "headline": "بدأت تخفيضات الشتاء\nعلى Steam",
+ "label": "رسمي",
+ "game": "Steam Winter Sale 2026",
+ "game_short": "Steam",
+ "game_key": "steam winter sale 2026",
+ "genre": [
+  "pc",
+  "sale"
+ ],
+ "texts": {
+  "instagram": "رسمي: بدأت تخفيضات الشتاء على Steam\n\nتستمر التخفيضات حتى 4 يناير الساعة 10 صباحًا بتوقيت المحيط الهادئ، وفيها قسم لخصومات تبلغ 90% أو أكثر، بحسب إعلان Steam.\n\nوينتهي التصويت على جوائز Steam لعام 2026 في 2 يناير الساعة 10 صباحًا بتوقيت المحيط الهادئ.\n\nالمصدر: إعلان Steam.\n\n#ألعاب #أخبار_الألعاب #Steam",
+  "x": "رسمي: بدأت تخفيضات الشتاء على Steam وتستمر حتى 4 يناير، مع قسم لخصومات تبلغ 90% أو أكثر، بحسب إعلان Steam.",
+  "threads": "رسمي: بدأت تخفيضات الشتاء على Steam وتستمر حتى 4 يناير الساعة 10 صباحًا بتوقيت المحيط الهادئ.\n\nوفيها قسم لخصومات تبلغ 90% أو أكثر، وينتهي التصويت على جوائز Steam لعام 2026 في 2 يناير.\n\nالمصدر: إعلان Steam"
+ },
+ "source": "إعلان Steam، ولقطات من فالف (Valve)",
+ "date": "2026-12-18",
+ "theme": "spectacle",
+ "style": null,
+ "template": "trailer",
+ "skin": "house",
+ "cut": false,
+ "track": "bed",
+ "track_from_first_shot": true,
+ "angle": null,
+ "decision_log": {
+  "source": "server slip build (adv-20261117-server-news-line-editor-model Phase 1)",
+  "template": "trailer: kind none: no figure or person leads the story, so a plain announcement",
+  "skin": "house: genre pc: its kit is not built yet (skins.KITS scifi, fantasy)",
+  "footage": "steam-winter-sale-2026-keyart.jpg from the resolver (none)",
+  "shots": "server-picked clean stretches in source order (autoshots)",
+  "music": "the trailer's own sound from the first shot (sound ladder: split, music only, franchise theme, our bed)"
+ },
+ "reel_check": {
+  "source read and first report noted": "yes: Steam announcement, The Steam Winter Sale is here! (https://store.steampowered.com/news/app/593110/view/678517573151623428); first report: Steam announcement 17 Dec 2026 about 18:38Z (Steam Winter Sale starts 10 a.m. PT)",
+  "not already posted (ledger find)": "yes: ledger.py find recorded in the story file at build",
+  "angle before lines": "yes: plain news; the spoken paragraph carries hook and payoff",
+  "one spoken paragraph, lines cut from it in order": "yes: slip.beats() keeps every word in order; the text check confirms it",
+  "names match names-ar": "yes: slip.name_flags() run; flags listed on the result for the editor",
+  "release verbs and house rules": "yes: slip.problems() (Arabic first, no em dash, Western digits, hashtags only on Instagram)",
+  "footage first, official": "yes: https://clan.fastly.steamstatic.com/images/27766192/84fc04d1f2bbb15ace64ccf15e426e174026ae24.jpg from the resolver, decode clean",
+  "credit on every clip": "yes: one credit over every shot",
+  "sound": "yes: trailer sound from the first shot, split per shot on the server",
+  "picture matches the lines": "n/a: shots are picked by the server; the editor reviews the look frames at the ticket"
+ },
+ "opener_hook": "بدأت تخفيضات الشتاء\nعلى Steam",
+ "hook_short": "تخفيضات الشتاء على Steam",
+ "game_aliases": [
+  "Steam Winter Sale",
+  "Steam Winter Sale 2026"
+ ],
+ "platforms": [
+  "PC"
+ ],
+ "bed_reason": "stills only: the footage source has no decode-clean official video",
+ "stills_reason": {
+  "why": "no_footage",
+  "tried": [
+   "none"
+  ]
+ },
+ "text_fit": {
+  "fitted": true,
+  "result": "pass"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "pass",
+   "at": "2026-12-18T06:20:40Z"
+  },
+  "assets": {
+   "result": "fixed",
+   "at": "2026-12-18T06:13:30Z",
+   "what": "same-artwork check failed: ModuleNotFoundError: No module named 'cv2'"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-18T06:13:30Z"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "pass",
+   "at": "2026-12-18T06:12:54Z",
+   "station": "text_fit"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-18T06:13:30Z",
+   "what": "same-artwork check failed: ModuleNotFoundError: No module named 'cv2'",
+   "station": "assets"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-18T06:13:30Z",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-18T06:13:30Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-18T06:20:40Z",
+   "station": "text_fit"
+  }
+ ],
+ "max_zoom": 2.0,
+ "line": {
+  "hash": "87e70691df49054a",
+  "done": [
+   "assets",
+   "sound",
+   "text_fit"
+  ],
+  "at": "2026-12-18T06:13:30Z"
+ },
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ]
+}

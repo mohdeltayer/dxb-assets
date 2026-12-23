@@ -531,7 +531,7 @@ def ground_pick(f, start, span, secs, t0=0.0):
 
 def problems(job, shots):
     """Every B and C problem for the job's footage shots (as reel takes them: [file, start, secs, focus])."""
-    if job.get('kind') in ('famitsu', 'breaking') or job.get('profile') == 'breaking':
+    if job.get('kind') in ('famitsu', 'breaking'):   # the breaking profile is checked (15 Dec 2026)
         return []
     tp, _ = timing_problems(job, shots)
     return tp + drift_problems(job, shots) + frame_problems(job, shots)

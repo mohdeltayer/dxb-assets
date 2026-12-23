@@ -1,0 +1,22 @@
+{
+ "job": "roller-coaster-park-simulator-gameplay-trailer",
+ "at": "2026-12-22T15:51:48Z",
+ "run": "51101005121",
+ "verdict": "fail",
+ "findings": [
+  {
+   "check": "render",
+   "detail": "text check: 1 problem"
+  },
+  {
+   "where": "cover hook",
+   "rule": "font_check",
+   "text": "",
+   "fix": "",
+   "detail": "cover hook: unreadable text, the hook does not fit two lines at 84 px and is never cut; write a shorter \"hook_short\" (opener_hook «أدر متنزهك Roller Coaster Park»: opener: the hook «أدر متنزهك Roller Coaster Park» does not fit 2 lines at 84 px | hook_short «أدر متنزهك Roller Coaster Park»: opener: the hook «أدر متنزهك Roller Coaster Park» does not fit 2 lines at 84 px)",
+   "check": "text"
+  }
+ ],
+ "quick_only": false,
+ "reason": "text check: 1 problem; cover hook: unreadable text, the hook does not fit two lines at 84 px and is never cut; write a shorter \"hook_short\" (opener_hook «أدر متنزهك Roller Coaster Park»: opener: the hook «أدر متنزهك Roller Coaster Park» does not fit 2 lines at 84 px | hook_short «أدر متنزهك Roller Coaster Park»: opener: the hook «أدر متنزهك Roller Coaster Park» does not fit 2 lines at 84 px)"
+}

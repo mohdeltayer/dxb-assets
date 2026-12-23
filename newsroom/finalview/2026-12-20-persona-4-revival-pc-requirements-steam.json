@@ -1,0 +1,78 @@
+{
+ "story": "2026-12-20-persona-4-revival-pc-requirements-steam",
+ "state": "sent_back",
+ "rounds": [
+  {
+   "at": "2026-12-20T06:18:21Z",
+   "by": "final-viewer-a5a5",
+   "file": "cards/2026-12/persona-4-revival-pc-requirements-steam-reel-v1.mp4",
+   "sha": "da2ef05af361227ecc2313ee01422e7955e6ee5c7ce91d404635efe723a599c1",
+   "cap_hash": "e0a139a8474cc28d4118e6e8557c8a29217d1c8956a15740f7ef2f50be49a4b4",
+   "believes": [
+    "Persona 4 Revival has officially published its PC requirements on Steam: Windows 11, 65 GB of storage.",
+    "The minimum is a GTX 1070 with 16 GB RAM, for 1080p at low settings and 30 fps.",
+    "The recommended card is an RTX 3070 Ti, for 1080p at high settings and 60 fps.",
+    "The footage is all from Persona 4 Revival, which is false for several shots: a black-screen bullet-hell game ('Destroy bugs', 'SHOT & SURVIVAL', 'Merge Table', 'Triplet') and a Steam Winter Sale banner are shown as if they were the game."
+   ],
+   "faults": [
+    {
+     "kind": "wrong_game",
+     "severity": "blocking",
+     "where": "frame 20.5s",
+     "text": "Black-screen game with white pixel sprites and the HUD text 'Destroy bugs: 345'",
+     "why": "This is footage from another game, not Persona 4 Revival, shown under the Persona 4 Revival title. Nothing in the source supports it.",
+     "owner": "assets"
+    },
+    {
+     "kind": "wrong_game",
+     "severity": "blocking",
+     "where": "frame 23.0s",
+     "text": "'SHOT & SURVIVAL' banner over a black-screen shooter",
+     "why": "Another game's footage, shown while the caption gives the RTX 3070 Ti recommended spec.",
+     "owner": "assets"
+    },
+    {
+     "kind": "wrong_game",
+     "severity": "blocking",
+     "where": "frame 25.5s",
+     "text": "Black-screen shooter with triangles and 'Destroy bugs: 81'",
+     "why": "Another game's footage, not Persona 4 Revival.",
+     "owner": "assets"
+    },
+    {
+     "kind": "wrong_game",
+     "severity": "blocking",
+     "where": "frame 30.5s",
+     "text": "Black-screen shooter with 'Triplet', 'Merge Table', 'Destroy boss-BUG!'",
+     "why": "Another game's footage, not Persona 4 Revival. It is also the closing frame the viewer is left with.",
+     "owner": "assets"
+    },
+    {
+     "kind": "footage",
+     "severity": "blocking",
+     "where": "frame 18.0s",
+     "text": "'STEAM WINTER SALE DEC 17 - JAN 4 AT 10 AM PT' banner",
+     "why": "This is a store sale promo, not Persona 4 Revival footage. A viewer may think it is related to the game or to a sale, and the source says nothing about that.",
+     "owner": "assets"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "caption",
+     "severity": "minor",
+     "where": "frame 3.0s-30.5s",
+     "text": "'اللقطات: أتلس (Atlus) و 1080p'",
+     "why": "The credit line is garbled: '1080p' is not a footage source. It also credits Atlus for footage that is not from the game."
+    },
+    {
+     "kind": "caption",
+     "severity": "minor",
+     "where": "instagram",
+     "text": "Caption omits Windows 11 and 65 GB",
+     "why": "The Reel shows Windows 11 and 65 GB, but the captions leave them out. This is a gap, not a contradiction, because every figure that is in the captions matches the source."
+    }
+   ],
+   "result": "sent_back"
+  }
+ ]
+}

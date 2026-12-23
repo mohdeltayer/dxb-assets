@@ -1,0 +1,46 @@
+{
+ "story": "2026-12-14-danganronpa-2x2-free-time-events-island-mode-nintendo-everything",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-15T11:14:37Z",
+   "by": "sonnet-reader-a0f2",
+   "hash_read": "9ccae6d31fb9114791218c65136b022b5e1d9576800c63da935173259c0d03b5",
+   "claims": 5,
+   "mechanical_fixed": [
+    {
+     "field": "post_x",
+     "from": "وتصدر اللعبة",
+     "to": "وستصدر اللعبة"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "glossary",
+     "field": "post_threads",
+     "text": "وتصدر اللعبة",
+     "why": "A release date still to come takes ستصدر (house release verbs); the present tense is wrong for a future release. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "وستصدر اللعبة"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-15T11:14:56Z",
+   "by": "sonnet-reader-aca6",
+   "hash_read": "9ccae6d31fb9114791218c65136b022b5e1d9576800c63da935173259c0d03b5",
+   "claims": 4,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-9ccae6d31fb9",
+  "hash": "9ccae6d31fb9114791218c65136b022b5e1d9576800c63da935173259c0d03b5",
+  "at": "2026-12-15T11:14:56Z",
+  "by": "sonnet-reader-aca6",
+  "round": 2
+ }
+}

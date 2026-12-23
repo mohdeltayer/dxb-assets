@@ -1,0 +1,47 @@
+{
+ "story": "2026-12-21-mass-effect-universe-animations-leak-kotaku",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-21T17:13:37Z",
+   "by": "helper-sonnet-reader",
+   "hash_read": "7184ef633d314908cc5ab79ae4888072947c7d3bb517092cfb1afc4b814c3b6d",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "certainty",
+     "field": "story_support",
+     "text": "ولم تعلّق بايووير",
+     "why": "States as fact that BioWare did not comment. The source only says the Kotaku article reports no statement from BioWare or EA. Other fields correctly say 'ولم يذكر التقرير أي تعليق'. Writer must attribute to the report.",
+     "fix": ""
+    },
+    {
+     "kind": "meaning",
+     "field": "post_x",
+     "text": "المصمم Charles Icay",
+     "why": "Source says 'animator'. 'مصمم' means designer, a different role. Same in post_quick_x, post_threads, post_quick_threads (المصمم Charles Icay) and story_support (مصمم عمل على اللعبة الملغاة). Writer to use an animator term.",
+     "fix": ""
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-21T17:15:12Z",
+   "by": "helper-sonnet-reader2",
+   "hash_read": "ff77e3cc41f49d01411b5c81955a96c7a695d91324a16b05a8f8e64de8523943",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-ff77e3cc41f4",
+  "hash": "ff77e3cc41f49d01411b5c81955a96c7a695d91324a16b05a8f8e64de8523943",
+  "at": "2026-12-21T17:15:12Z",
+  "by": "helper-sonnet-reader2",
+  "round": 2
+ }
+}

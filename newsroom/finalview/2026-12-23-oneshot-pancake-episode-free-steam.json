@@ -1,0 +1,90 @@
+{
+ "story": "2026-12-23-oneshot-pancake-episode-free-steam",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-22T23:58:08Z",
+   "by": "sonnet-fv-os1",
+   "file": "cards/2026-12/2026-12-23-oneshot-pancake-episode-free-steam-reel-v1.mp4",
+   "sha": "77143b10d8132872bf5cf924e94d6e34cdad85da3c0849c78db979c94b0a0497",
+   "cap_hash": "f26c64bde34c7fb3d1ec79e0df89347db10780d6b375beb16db69a0f1556b1d0",
+   "believes": [
+    "A free OneShot episode called The Pancake Episode is now on Steam, officially, for the game's 10th anniversary",
+    "It is an interactive cooking lesson in a cafe where nobody dies, with Niko sharing the recipe for their mama's pancakes",
+    "The gameplay shown (dark forest, factory room, code screens saying 'You're already too late') is what this free episode looks like"
+   ],
+   "faults": [
+    {
+     "kind": "footage",
+     "severity": "blocking",
+     "where": "frame 3.0s, 5.5s, 8.0s, 10.5s, 13.0s, 15.5s",
+     "text": "Main-game OneShot footage (dark forest, 'You found me', wheat-field art, factory room, code screen 'You're already too late') under a headline and lines about The Pancake Episode",
+     "why": "The source describes a cooking lesson in OneShot Cafe, a coffee-shop AU where nobody dies. No frame shows a cafe, cooking or pancakes. A first-time viewer would believe these dark adventure scenes are the free episode, when they appear to be from the full game.",
+     "owner": "assets"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "caption",
+     "severity": "minor",
+     "where": "threads",
+     "text": "لعبة https://store.steampowered.com/app/5628110/...",
+     "why": "A stray word 'لعبة' sits before the link."
+    },
+    {
+     "kind": "cover",
+     "severity": "minor",
+     "where": "cover",
+     "text": "The «رسمي» chip sits over Niko's hat and the cover does not mention Steam or The Pancake Episode",
+     "why": "Cosmetic. The art shows the right character and the text is readable."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-23T00:52:46Z",
+   "by": "sonnet-fv-os2",
+   "file": "cards/2026-12/oneshot-pancake-episode-r2-reel-v1.mp4",
+   "sha": "40e4c1c7ff439e4bbd5dab9325a96ee5e81f2926148eb1a79f8d7e11492f29f4",
+   "cap_hash": "f26c64bde34c7fb3d1ec79e0df89347db10780d6b375beb16db69a0f1556b1d0",
+   "believes": [
+    "Future Cat Games officially released a free episode of OneShot called The Pancake Episode",
+    "It is now free on Steam, marking the 10th anniversary of OneShot",
+    "It is a side episode: a cooking lesson for Niko's mother's pancake recipe"
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "cover",
+     "severity": "minor",
+     "where": "cover",
+     "text": "Art of a red-haired character from the main OneShot game",
+     "why": "It matches a screenshot on the Steam page of the base OneShot (app 420530), so it is the right series, but it is not art of the Pancake Episode and does not show Niko. It does not suggest anything false."
+    },
+    {
+     "kind": "cover",
+     "severity": "minor",
+     "where": "cover",
+     "text": "«رسمي» chip",
+     "why": "The chip sits over the character's face, next to the eyes. The text is still readable."
+    },
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 13.0s",
+     "text": "Black footage area with only the chip, headline and source line",
+     "why": "It appears to be a fade between scenes of the gameplay footage, between the cafe and the next scene."
+    }
+   ],
+   "result": "approved"
+  }
+ ],
+ "approval": {
+  "id": "fv-40e4c1c7ff-f26c64",
+  "sha": "40e4c1c7ff439e4bbd5dab9325a96ee5e81f2926148eb1a79f8d7e11492f29f4",
+  "cap_hash": "f26c64bde34c7fb3d1ec79e0df89347db10780d6b375beb16db69a0f1556b1d0",
+  "file": "cards/2026-12/oneshot-pancake-episode-r2-reel-v1.mp4",
+  "at": "2026-12-23T00:52:46Z",
+  "by": "sonnet-fv-os2"
+ }
+}

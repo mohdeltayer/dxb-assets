@@ -1,0 +1,22 @@
+{
+ "job": "naruto-ninja-duel-mobile-2027-bandai-namco",
+ "at": "2026-12-19T06:35:00Z",
+ "run": "50453769294",
+ "verdict": "fail",
+ "findings": [
+  {
+   "check": "render",
+   "detail": "text check: 1 problem"
+  },
+  {
+   "where": "cover hook",
+   "rule": "font_check",
+   "text": "",
+   "fix": "",
+   "detail": "cover hook: unreadable text, the hook does not fit two lines at 84 px and is never cut; write a shorter \"hook_short\" (opener_hook «لعبة NARUTO Ninja Duel ناروتو: لعبة هواتف جديدة بإصدار عالمي في 2027»: opener: the hook «لعبة NARUTO Ninja Duel ناروتو: لعبة هواتف جديدة بإصدار عالمي في 2027» does not fit 2 lines at 84 px | hook_short «لعبة هواتف جديدة NARUTO Ninja Duel»: opener: the hook «لعبة هواتف جديدة NARUTO Ninja Duel» does not fit 2 lines at 84 px)",
+   "check": "text"
+  }
+ ],
+ "quick_only": false,
+ "reason": "text check: 1 problem; cover hook: unreadable text, the hook does not fit two lines at 84 px and is never cut; write a shorter \"hook_short\" (opener_hook «لعبة NARUTO Ninja Duel ناروتو: لعبة هواتف جديدة بإصدار عالمي في 2027»: opener: the hook «لعبة NARUTO Ninja Duel ناروتو: لعبة هواتف جديدة بإصدار عالمي في 2027» does not fit 2 lines at 84 px | hook_short «لعبة هواتف جديدة NARUTO Ninja Duel»: opener"
+}

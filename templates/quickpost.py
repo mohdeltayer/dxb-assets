@@ -323,6 +323,11 @@ def record(sid, slot, note):
         f.write(json.dumps({'at': dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'), 'story': sid,
                             'base': base_of(sid), 'state': 'scheduled', 'slot': slot, 'networks': ['x', 'threads'],
                             'note': note}, ensure_ascii=False) + '\n')
+    try:                                               # the story record (storyrecords, 15 Dec 2026)
+        import storyrecords as SR
+        SR.scheduled(sid, 'quick', slot)
+    except Exception:                                  # noqa: BLE001
+        pass
 
 
 def plan(sid):
@@ -343,8 +348,17 @@ def main(argv):
         print(' '.join(pending()))
         return 0
     if len(argv) >= 2 and argv[0] == 'scheduled' and '--slot' in argv:
-        record(argv[1], argv[argv.index('--slot') + 1], argv[argv.index('--note') + 1] if '--note' in argv else
-               'scheduled through the Publer connector')
+        note = argv[argv.index('--note') + 1] if '--note' in argv else 'scheduled through the Publer connector'
+        try:                                      # the final viewing approval this submit used (14 Dec 2026)
+            import finalview as FV
+            img = os.path.join(REPO, 'cards', 'quick', argv[1][:7], argv[1] + '.jpg')
+            code, why, aid = FV.submit_gate(argv[1], img if os.path.exists(img) else None)
+            FV.submitted_log(argv[1], 'x,threads', aid, why)
+            if code and why != 'final_viewing off':
+                note = f'{note}; NO FINAL VIEWING APPROVAL ({why})'
+        except Exception:                         # noqa: BLE001
+            pass
+        record(argv[1], argv[argv.index('--slot') + 1], note)
         print(f'quickpost: {argv[1]} recorded as scheduled')
         return 0
     if len(argv) >= 2 and argv[0] == 'plan':

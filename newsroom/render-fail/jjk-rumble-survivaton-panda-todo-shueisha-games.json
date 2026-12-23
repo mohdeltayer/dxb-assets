@@ -1,0 +1,22 @@
+{
+ "job": "jjk-rumble-survivaton-panda-todo-shueisha-games",
+ "at": "2026-12-19T09:19:57Z",
+ "run": "50469982789",
+ "verdict": "fail",
+ "findings": [
+  {
+   "check": "render",
+   "detail": "text check: 1 problem"
+  },
+  {
+   "where": "cover hook",
+   "rule": "font_check",
+   "text": "",
+   "fix": "",
+   "detail": "cover hook: unreadable text, the hook does not fit two lines at 84 px and is never cut; write a shorter \"hook_short\" (opener_hook «باندا وآوي تودو في JJK RUMBLE: SURVIVATON»: opener: the hook «باندا وآوي تودو في JJK RUMBLE: SURVIVATON» does not fit 2 lines at 84 px | hook_short «لعبة JJK RUMBLE: SURVIVATON»: opener: the hook «لعبة JJK RUMBLE: SURVIVATON» does not fit 2 lines at 84 px)",
+   "check": "text"
+  }
+ ],
+ "quick_only": false,
+ "reason": "text check: 1 problem; cover hook: unreadable text, the hook does not fit two lines at 84 px and is never cut; write a shorter \"hook_short\" (opener_hook «باندا وآوي تودو في JJK RUMBLE: SURVIVATON»: opener: the hook «باندا وآوي تودو في JJK RUMBLE: SURVIVATON» does not fit 2 lines at 84 px | hook_short «لعبة JJK RUMBLE: SURVIVATON»: opener: the hook «لعبة JJK RUMBLE: SURVIVATON» does not fit 2 lines"
+}

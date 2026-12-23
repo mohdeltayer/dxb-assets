@@ -35,22 +35,22 @@ DUBAI = dt.timezone(dt.timedelta(hours=4))
 # the whole line, in order (Mohammad, 12 Dec 2026). built: the switch in ops/cadence.json that turns it on, or a
 # constant for a stage that always runs (the render, the schedule step); None for a station not built yet.
 LINE = [
-    ('capture', 'Capture', None),
+    ('capture', 'Capture', ('stations', 'capture')),
     ('date', 'Date and identity', ('stations', 'date')),
-    ('score', 'Score', None),
+    ('score', 'Score', ('stations', 'score')),
     ('duplicate', 'Duplicate', ('stations', 'duplicate')),
-    ('route', 'Route', None),
-    ('facts', 'Facts', None),
-    ('template', 'Type and template', None),
-    ('brief', 'Brief and words', None),
+    ('route', 'Route', ('stations', 'route')),
+    ('facts', 'Facts', ('stations', 'facts')),
+    ('template', 'Type and template', ('stations', 'template')),
+    ('brief', 'Brief and words', ('stations', 'brief')),
     ('assets', 'Assets', ('stations', 'assets')),
     ('text_fit', 'Text fit', ('stations', 'text_fit')),
-    ('picture', 'Picture', ('fill_default',)),
+    ('picture', 'Picture', ('stations', 'picture')),
     ('sound', 'Sound', ('stations', 'sound')),
     ('build', 'Build', True),
-    ('final', 'Final file', None),
+    ('final', 'Final file', ('stations', 'final')),
     ('schedule', 'Schedule', True),
-    ('publish_check', 'Publish check', None),
+    ('publish_check', 'Publish check', ('stations', 'publish_check')),
 ]
 RESULT = {'pass': 'passed', 'fixed': 'fixed', 'fallback': 'fallback'}
 
@@ -120,6 +120,16 @@ def events(root=ROOT):
                 out.append((k, at, name, name.replace('-', ' ')[:90], v.get('result'), v.get('what', '')))
         out.append(('build', at, name, name.replace('-', ' ')[:90],
                     'pass' if q.get('verdict') == 'pass' else 'fallback', 'qc ' + str(q.get('verdict'))))
+    try:                                         # the station log (13 Dec 2026: capture, final, publish check, the
+        sys.path.insert(0, HERE)                 # judgment stations, schedule): newsroom/stations/<station>.jsonl
+        import keysless as KL
+        for st, at, sid, res, what in KL.events(root):
+            t = _ts(at)
+            if t:
+                d = _load(os.path.join(root, 'newsroom', 'stories', f'{sid}.json'), {}) or {}
+                out.append((st, t, sid, _title(sid, d), res, what))
+    except Exception:                            # noqa: BLE001
+        pass
     return out
 
 
@@ -161,7 +171,9 @@ def build(now=None, root=ROOT):
                 today['done'] += 1
                 if e[4] in today:
                     today[e[4]] += 1
-        d = {'name': name, 'order': order, 'on': switch_on(spec, cadence), 'state': 'idle',
+        on = switch_on(spec, cadence)
+        d = {'name': name, 'order': order, 'on': on, 'built': spec is not None,
+             'status': 'not built' if spec is None else ('on' if on else 'off'), 'state': 'idle',
              'today': today, 'waiting': 0, 'budget_min': budgets.get(key), 'updated_at': _iso(now)}
         if mine:
             last = mine[-1]
@@ -169,6 +181,14 @@ def build(now=None, root=ROOT):
                       'last_note': _short(last[5]), 'last_at': _iso(last[1])})
         if key == 'date':
             d['waiting'] = waiting_door
+            # the age lane's moves today (13 Dec 2026): never "dropped" for age
+            mv = {'moved to stills': 0, 'moved to roundup': 0, 'moved to quick': 0}
+            for e in mine:
+                if e[1] >= day0:
+                    for k in mv:
+                        if str(e[5]).startswith(k):
+                            mv[k] += 1
+            d['moves_today'] = mv
         if key == 'build':
             d['waiting'] = waiting_build
         if key == 'schedule':
@@ -178,12 +198,27 @@ def build(now=None, root=ROOT):
             d['waiting'] = len(ls.get('queue') or [])
             if ls.get('state') == 'working' and ls.get('story'):
                 d.update({'state': 'working', 'story': str(ls['story'])[:90], 'since': ls.get('since')})
+            if ls.get('state') == 'waiting' and ls.get('why'):   # kept back, with the reason (18 Dec 2026)
+                d.update({'state': 'waiting', 'story': str(ls.get('story', ''))[:90], 'kept_back': _short(ls['why'])})
             la = ls.get('last') or {}
             if la.get('at'):
                 d.update({'last_story': str(la.get('story', ''))[:90],
                           'last_result': RESULT.get(la.get('result'), str(la.get('result') or '')),
                           'last_note': _short(la.get('note')), 'last_at': la['at']})
+        d['longest_wait_min'] = 0
+        d['longest_wait_story'] = ''
         docs[key] = d
+    try:                                         # the waiting clock (14 Dec 2026): the longest wait, red past 20 min
+        sys.path.insert(0, HERE)
+        import waitclock as WC
+        lim = WC.limit_min(cadence)
+        for k, v in WC.longest(now, root).items():
+            if k in docs:
+                docs[k]['longest_wait_min'] = v['min']
+                docs[k]['longest_wait_story'] = v['story']
+                docs[k]['wait_red'] = v['min'] > lim
+    except Exception as e:                       # noqa: BLE001
+        print('stationstatus: waitclock: %s: %s' % (type(e).__name__, e))
     return {'generated_at': _iso(now), 'docs': docs}
 
 

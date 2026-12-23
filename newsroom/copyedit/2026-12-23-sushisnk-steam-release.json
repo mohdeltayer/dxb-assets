@@ -1,0 +1,66 @@
+{
+ "story": "2026-12-23-sushisnk-steam-release",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-23T00:13:06Z",
+   "by": "acc0e39d02e0b379d",
+   "hash_read": "af192a9758e4be4ae6987681e6bd73e29e6afa7d98cb4fd9af6e6c738e1a398d",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "unsupported",
+     "field": "post_x",
+     "text": "ولها نسخة تجريبية",
+     "why": "نص المصدر لا يذكر أي نسخة تجريبية (demo)."
+    },
+    {
+     "kind": "unsupported",
+     "field": "post_threads",
+     "text": "ولها نسخة تجريبية",
+     "why": "نص المصدر لا يذكر أي نسخة تجريبية (demo)."
+    },
+    {
+     "kind": "unsupported",
+     "field": "post_quick_x",
+     "text": "ولها نسخة تجريبية",
+     "why": "نص المصدر لا يذكر أي نسخة تجريبية (demo)."
+    },
+    {
+     "kind": "unsupported",
+     "field": "post_quick_threads",
+     "text": "ولها نسخة تجريبية",
+     "why": "نص المصدر لا يذكر أي نسخة تجريبية (demo)."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-23T00:13:22Z",
+   "by": "a9e0f9560e9cec8ba",
+   "hash_read": "af192a9758e4be4ae6987681e6bd73e29e6afa7d98cb4fd9af6e6c738e1a398d",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-23T00:55:45Z",
+   "by": "sonnet-ce-su2",
+   "hash_read": "7988efc536866211a957284856c5cb99db556f6b8ec189def2528a7e1ee98caf",
+   "claims": 12,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-7988efc53686",
+  "hash": "7988efc536866211a957284856c5cb99db556f6b8ec189def2528a7e1ee98caf",
+  "at": "2026-12-23T00:55:45Z",
+  "by": "sonnet-ce-su2",
+  "round": 3
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "job": "persona-4-revival-pc-requirements-steam-r2",
+ "at": "2026-12-20T15:31:27Z",
+ "run": "50644101347",
+ "verdict": "fail",
+ "findings": [
+  {
+   "check": "render",
+   "detail": "softgate: warning: {\"stage\": \"reading fix\", \"detail\": \"IndexError: list index out of range\"}"
+  },
+  {
+   "check": "render",
+   "detail": "IndexError: list index out of range"
+  }
+ ],
+ "quick_only": false,
+ "reason": "softgate: warning: {\"stage\": \"reading fix\", \"detail\": \"IndexError: list index out of range\"}; IndexError: list index out of range"
+}

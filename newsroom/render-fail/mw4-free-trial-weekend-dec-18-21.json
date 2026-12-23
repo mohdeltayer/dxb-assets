@@ -1,0 +1,22 @@
+{
+ "job": "mw4-free-trial-weekend-dec-18-21",
+ "at": "2026-12-19T06:21:51Z",
+ "run": "50453767546",
+ "verdict": "fail",
+ "findings": [
+  {
+   "check": "render",
+   "detail": "text check: 1 problem"
+  },
+  {
+   "where": "cover hook",
+   "rule": "font_check",
+   "text": "",
+   "fix": "",
+   "detail": "cover hook: unreadable text, the hook does not fit two lines at 84 px and is never cut; write a shorter \"hook_short\" (opener_hook «لعبة Modern Warfare 4 تجربة مجانية حتى 21 ديسمبر»: opener: the hook «لعبة Modern Warfare 4 تجربة مجانية حتى 21 ديسمبر» does not fit 2 lines at 84 px)",
+   "check": "text"
+  }
+ ],
+ "quick_only": false,
+ "reason": "text check: 1 problem; cover hook: unreadable text, the hook does not fit two lines at 84 px and is never cut; write a shorter \"hook_short\" (opener_hook «لعبة Modern Warfare 4 تجربة مجانية حتى 21 ديسمبر»: opener: the hook «لعبة Modern Warfare 4 تجربة مجانية حتى 21 ديسمبر» does not fit 2 lines at 84 px)"
+}

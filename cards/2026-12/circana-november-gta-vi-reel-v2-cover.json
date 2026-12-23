@@ -1,0 +1,22 @@
+{
+ "name": "circana-november-gta-vi-cover",
+ "old_rung": "picture",
+ "new_rung": "picture",
+ "kept": false,
+ "record": {
+  "cover_source": "key art",
+  "cover_rung": "today's cover (fallback)",
+  "cover_rule4": "not met: art: key art (kept): the hook would sit on a face everywhere; key art (kept): the hook would sit on a face everywhere | frames: figure cut by the edge; no character (an object, a hand or scenery); soft or blurred (3.9)",
+  "cover_fallback": "today"
+ },
+ "stations": {
+  "picture": {
+   "result": "fallback",
+   "what": "cover only: old picture, new picture; today's cover (fallback) ; frames: figure cut by the edge; no character (an object, a hand or scenery); soft or blurred (3.9)"
+  },
+  "final": {
+   "result": "pass",
+   "what": "decode clean; 27.93 s (was 26.40 s, old cover 1.00 s)"
+  }
+ }
+}

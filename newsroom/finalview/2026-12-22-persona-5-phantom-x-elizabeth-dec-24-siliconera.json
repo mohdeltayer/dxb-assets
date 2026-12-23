@@ -1,0 +1,85 @@
+{
+ "story": "2026-12-22-persona-5-phantom-x-elizabeth-dec-24-siliconera",
+ "state": "sent_back",
+ "rounds": [
+  {
+   "at": "2026-12-22T21:49:07Z",
+   "by": "a139ec977a92aad34",
+   "file": "/tmp/claude-0/-home-user-dxb-queue/ee29071a-af16-5c84-ba9a-924ca58b12b3/scratchpad/persona-5-phantom-x-elizabeth-dec-24-reel-v2.mp4",
+   "sha": "137287737a4073d4421f4b17885b317b36b575506d7a03ec4cbafd8130848225",
+   "cap_hash": "7083df1050a260a9dfd87529f5cd811d09117c328c6fdb3bc1e86263a8f03547",
+   "believes": [
+    "Elizabeth from Persona 3 Reload will become a playable character in Persona 5: The Phantom X with update 5.1 on December 24, according to Siliconera",
+    "Miyuki Sawashiro voices her again and her attacks deal Almighty damage",
+    "The brown-haired woman shown in close-up is probably Elizabeth"
+   ],
+   "faults": [
+    {
+     "kind": "footage",
+     "severity": "blocking",
+     "where": "frame 3.0s-13.0s (worst at 13.0s)",
+     "text": "A brown-haired woman in a pink jacket, in close-up, under the headline «تنضم Elizabeth» and the line «ويعود صوتها بأداء Miyuki Sawashiro»",
+     "why": "She is not Elizabeth, who never appears in the Reel. A first-time viewer would take this woman to be Elizabeth, so these are the wrong subject's pictures. Use Elizabeth's official image or debut teaser, or footage with no lone female character in close-up.",
+     "owner": "assets"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "cover",
+     "severity": "minor",
+     "where": "cover",
+     "text": "«تحديث 5.1 في Phantom X» over a red-haired male character",
+     "why": "The cover does not name Elizabeth, the actual news, and shows another character. Nothing on it is false."
+    },
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "frame 20.5s",
+     "text": "«وستصدر الشخصية يوم 24 ديسمبر»",
+     "why": "Awkward wording for a character becoming available; «وستتوفر» reads better. The date matches the source."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-22T22:42:34Z",
+   "by": "sonnet-viewer-ac0f",
+   "file": "/tmp/claude-0/-home-user-dxb-queue/4c9f7bed-c436-52e0-9eb2-9b70ee917e39/scratchpad/p5/reel.mp4",
+   "sha": "985c00d60f50386d4eceff1138a2a6ace7b49d48e20d0f17d8c3ac22e04bd446",
+   "cap_hash": "7083df1050a260a9dfd87529f5cd811d09117c328c6fdb3bc1e86263a8f03547",
+   "believes": [
+    "Elizabeth from Persona 3 Reload joins Persona 5: The Phantom X as a playable character in update 5.1 on 24 December, reported by Siliconera",
+    "Miyuki Sawashiro voices her again and her attacks deal Almighty damage",
+    "The women or the blue-and-gold figure shown under her name may be Elizabeth, who never actually appears"
+   ],
+   "faults": [
+    {
+     "kind": "footage",
+     "severity": "blocking",
+     "where": "frame 5.5s",
+     "text": "Solo close-up of a brown-haired woman in pink under «ستصبح Elizabeth من Persona 3 Reload» and the «تنضم Elizabeth» headline",
+     "why": "A viewer who does not know the character would take this woman for Elizabeth, who has white/silver hair and a blue outfit. The same line at 3.0s also plays over another woman seen from behind.",
+     "owner": "assets"
+    },
+    {
+     "kind": "footage",
+     "severity": "blocking",
+     "where": "frame 13.0s",
+     "text": "A blonde figure in a blue-and-gold hat (apparently a Persona or another combatant) under «ويعود صوتها بأداء Miyuki Sawashiro»",
+     "why": "The line speaks of 'her voice' over a female-looking figure with a blue hat and blue background, which reads as Elizabeth. It is not her.",
+     "owner": "assets"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 0.4s and 15.5s-20.5s",
+     "text": "The red-haired male protagonist, an owl mascot and dungeon gameplay under lines about her attacks and release; Elizabeth is never shown",
+     "why": "Right game and visibly not Elizabeth (male), but the footage does not illustrate the subject. The cover does not name her."
+    }
+   ],
+   "result": "sent_back"
+  }
+ ]
+}

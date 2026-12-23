@@ -1,0 +1,163 @@
+{
+ "story": "2026-12-22-fashion-mall-story-switch-switch-2-dec-24-gonintendo",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-22T04:03:05Z",
+   "by": "sonnet-helper-a2d3848e",
+   "file": "cards/2026-12/fashion-mall-story-switch-switch-2-dec-24-gonintendo-reel-v1.mp4",
+   "sha": "66129b42cf05981265b1e9b4f8494dc27d087cba30f59d972a82a6964dd1eebf",
+   "cap_hash": "51cb0df278c567e663b5278dc1ce6df230417a2df142622d985cc4882fad0d6a",
+   "believes": [
+    "Fashion Mall Story by Kairosoft comes to Switch (and Switch 2, per the captions) on 24 December, as reported by GoNintendo",
+    "In the game you design new clothes, display them in your stores, and build other shops to make your mall a fashion hub",
+    "On Switch 2 it supports 4K when docked"
+   ],
+   "faults": [
+    {
+     "kind": "cover_not_full",
+     "where": "body",
+     "text": "plain ground above and below the trailer at 5.9 s (26%), 9.8 s (27%), 13.7 s (31%)",
+     "why": "the body must show the blurred clip behind the trailer, never the plain ground (body_backdrop blur, Mohammad 15 Dec 2026); the viewer cannot clear this (not cleared by the viewer)",
+     "owner": "cover"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "cover",
+     "severity": "minor",
+     "where": "cover",
+     "text": "لعبة Fashion Mall تصل Switch قريبًا",
+     "why": "The title drops 'Story'; the body headline gives the full name."
+    },
+    {
+     "kind": "cover",
+     "severity": "minor",
+     "where": "cover",
+     "text": "Large pixel character cut off at the left edge",
+     "why": "Only about half of the character shows; no effect on meaning."
+    },
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 18.0s",
+     "text": "Game image washed out to near white",
+     "why": "Looks like an in-clip fade; the headline and on-screen line stay readable."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-22T04:59:16Z",
+   "by": "a08e4f14e395fdec1",
+   "file": "cards/2026-12/fashion-mall-story-switch-switch-2-dec-24-gonintendo-reel-v2.mp4",
+   "sha": "66129b42cf05981265b1e9b4f8494dc27d087cba30f59d972a82a6964dd1eebf",
+   "cap_hash": "51cb0df278c567e663b5278dc1ce6df230417a2df142622d985cc4882fad0d6a",
+   "believes": [
+    "Kairosoft's Fashion Mall Story comes to Nintendo Switch on 24 December (reported by GoNintendo)",
+    "In the game you design new clothes, display them in your stores and build other shops to make your mall a fashion hub",
+    "On Switch 2 it supports 4K when docked",
+    "The captions add that it also releases on Switch 2 the same day"
+   ],
+   "faults": [
+    {
+     "kind": "cover_not_full",
+     "where": "body",
+     "text": "plain ground above and below the trailer at 5.9 s (26%), 9.8 s (27%), 13.7 s (31%)",
+     "why": "the body must show the blurred clip behind the trailer, never the plain ground (body_backdrop blur, Mohammad 15 Dec 2026); the viewer cannot clear this (not cleared by the viewer)",
+     "owner": "cover"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 5.5s-15.5s",
+     "text": "Dim, nearly plain dark ground above and below the trailer",
+     "why": "Only a very faint blur is visible, so the area looks almost empty. The trailer and all text remain clear. See the code flag."
+    },
+    {
+     "kind": "cover",
+     "severity": "minor",
+     "where": "cover",
+     "text": "Large character sprite cut off at the left edge; لعبة Fashion Mall without Story",
+     "why": "Looks cropped and shortens the game's name, though the art is clearly the same game and the body headline gives the full name."
+    },
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "frame 3.0s-18.0s",
+     "text": "على Switch يوم 24 ديسمبر",
+     "why": "The headline omits Switch 2 for the release date. The later Switch 2 line and the captions cover it."
+    },
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 18.0s",
+     "text": "Washed-out, near-white trailer picture (Great success!)",
+     "why": "Looks like a trailer fade; the headline and body text stay readable."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-23T04:44:38Z",
+   "by": "sonnet-viewer-fm",
+   "file": "cards/2026-12/fashion-mall-story-switch-switch-2-dec-24-gonintendo-reel-v3.mp4",
+   "sha": "ee3339a72d5ba8ce145032d418f121a30a7fb5eda91e3b199ea97d58e2532fc7",
+   "cap_hash": "51cb0df278c567e663b5278dc1ce6df230417a2df142622d985cc4882fad0d6a",
+   "believes": [
+    "Kairosoft's Fashion Mall Story comes to Nintendo Switch and Switch 2 on 24 December, as reported by GoNintendo",
+    "In the game you design new clothes, show them in your shops and build other stores to make your mall a fashion hub",
+    "On Switch 2 it supports 4K when docked"
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "name",
+     "severity": "minor",
+     "where": "cover",
+     "text": "لعبة Fashion Mall تصل Switch قريبًا",
+     "why": "The title drops 'Story'; the full name appears on every later frame and in the captions."
+    },
+    {
+     "kind": "cover",
+     "severity": "minor",
+     "where": "cover",
+     "text": "Large character cut-out on the left edge",
+     "why": "About half of the character is cut off by the frame edge. The game art and title remain clear."
+    },
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "frame 3.0s-18.0s",
+     "text": "على Switch يوم 24 ديسمبر",
+     "why": "The headline names only Switch. The later line about Switch 2 and both captions cover Switch 2."
+    },
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 3.0s and 13.0s",
+     "text": "Overlapping in-game text and images during crossfades",
+     "why": "Trailer and game-window text is briefly muddled mid-transition. The Arabic text stays readable."
+    },
+    {
+     "kind": "certainty",
+     "severity": "minor",
+     "where": "instagram",
+     "text": "Source headline says Dec. 24th, 2027 while its body says Dec. 24th, 2026",
+     "why": "The source is inconsistent about the year. The Reel and captions state no year, so nothing wrong is shown; the Threads link URL carries '2027'."
+    }
+   ],
+   "result": "approved"
+  }
+ ],
+ "approval": {
+  "id": "fv-ee3339a72d-51cb0d",
+  "sha": "ee3339a72d5ba8ce145032d418f121a30a7fb5eda91e3b199ea97d58e2532fc7",
+  "cap_hash": "51cb0df278c567e663b5278dc1ce6df230417a2df142622d985cc4882fad0d6a",
+  "file": "cards/2026-12/fashion-mall-story-switch-switch-2-dec-24-gonintendo-reel-v3.mp4",
+  "at": "2026-12-23T04:44:38Z",
+  "by": "sonnet-viewer-fm"
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "story": "2026-12-22-granblue-fantasy-relink-sale-50-off-zeta-fediel-skins-ascii",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-22T05:11:48Z",
+   "by": "helper-granblue-1",
+   "hash_read": "70fd5eed40ca0342f2315d29113e93e05ddbc00951d4a574a4924d2e7c34807a",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "post_x",
+     "text": "وستصل أزياء مدفوعة لشخصيتي Zeta وFediel مع التحديث القادم.",
+     "why": "The sentence follows the base-game sale with no condition, so a reader would think the skins work with the discounted Relink. The source says they require Endless Ragnarok (or Relink plus its upgrade kit), and neither is part of the sale. The same sentence is in post_threads, post_quick_x and post_quick_threads; fix all four."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-22T05:12:48Z",
+   "by": "helper-granblue2",
+   "hash_read": "b8ca8794653f99372a3a9afa66ed6a2935376c6777a0c40012a55cc3de56095d",
+   "claims": 4,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-22T05:15:29Z",
+   "by": "helper-g4",
+   "hash_read": "68fd04af8d57cd39e9355262d2886eff6570e19c9e1c6b64c042a85e56193a4e",
+   "claims": 5,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-22T05:17:58Z",
+   "by": "helper-g5",
+   "hash_read": "0605e66dcdfa9819f23d33d81eb9c25a77f46a17e09f845807388cc5debc4167",
+   "claims": 5,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-0605e66dcdfa",
+  "hash": "0605e66dcdfa9819f23d33d81eb9c25a77f46a17e09f845807388cc5debc4167",
+  "at": "2026-12-22T05:17:58Z",
+  "by": "helper-g5",
+  "round": 4
+ }
+}

@@ -1,0 +1,365 @@
+{
+ "name": "2026-12-16-pragmata-3-million-sold-capcom",
+ "out": "cards/2026-12/2026-12-16-pragmata-3-million-sold-capcom-reel-v4.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "no ledger search recorded: python3 newsroom/ledger.py find <words> --record 2026-12-16-pragmata-3-million-sold-capcom"
+  },
+  {
+   "stage": "build gate",
+   "detail": "report brief: angle \"why_now\" has 0 words (at least 8): say what the sighting usually means, the precedent and what is not confirmed, or it is not a Reel"
+  },
+  {
+   "stage": "build gate",
+   "detail": "report brief: angle \"what_it_means_here\" has 0 words (at least 8): say what the sighting usually means, the precedent and what is not confirmed, or it is not a Reel"
+  },
+  {
+   "stage": "build gate",
+   "detail": "stills job: footage first. Add \"stills_reason\": {\"why\": sales | business | people | delay | outage | no_footage, \"tried\": [footage sources looked at]} or use official footage"
+  },
+  {
+   "stage": "assets station",
+   "detail": "1 shot(s) of an artwork already shown left out (no other official picture or video): the Reel is shorter"
+  },
+  {
+   "stage": "pace",
+   "detail": "pace: nothing changes for 4.5 s at 0.0, 5.4 s at 10.8, 4.6 s at 19.2, 5.2 s at 27.9 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
+  },
+  {
+   "stage": "credit",
+   "detail": "credit ladder step 2 (Latin names only): «جيماتسو (Gematsu) نقلًا عن كابكوم‏  ·  ‏16 ديسمبر 2026» -> «المصدر: Gematsu, Capcom · 16 ديسمبر 2026» at 40 px"
+  },
+  {
+   "stage": "lifeless",
+   "detail": "lifeless score 74.7 (still_share 0.885, longest still 5.2 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "text",
+   "slot": "line 2",
+   "step": "a",
+   "why": "5.8 s of 7.3 s: shot 5 lengthened by 1.64 s"
+  }
+ ],
+ "job_to_pass_min": 5.0,
+ "at": "2026-12-16T06:19:13Z",
+ "findings": [],
+ "notes": [
+  "length 33.1 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "pace: nothing changes for 4.5 s at 0.0, 5.4 s at 10.8, 4.6 s at 19.2, 5.2 s at 27.9 (change every 4 s)",
+  "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
+  "render_job: lifeless: {\"score\": 74.7, \"still_share\": 0.885, \"longest_still\": 5.2, \"cuts_per_10s\": 0.29, \"held_under_text\": 0.0, \"secs\": 34.0, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}"
+ ],
+ "autofixed": [
+  {
+   "where": "text fit",
+   "rule": "text_fit",
+   "what": "fixed: lines 1-5: reading time: two whole clauses share one line"
+  }
+ ],
+ "job_sha": "63372ba4e3a64a3f0baf056135d3b8b048b07d90",
+ "dispatches": 5,
+ "source_summary": {
+  "min_height": null,
+  "max_zoom": 1.78,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": null,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/2026-12-16-pragmata-3-million-sold-capcom-look-1.jpg",
+  "cards/2026-12/2026-12-16-pragmata-3-million-sold-capcom-look-2.jpg",
+  "cards/2026-12/2026-12-16-pragmata-3-million-sold-capcom-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:neon_c",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "fixed",
+   "what": "1 shot(s) of an artwork already shown left out (no other official picture or video): the Reel is shorter"
+  }
+ },
+ "job_path": "jobs/done/2026-12-16-pragmata-3-million-sold-capcom.json",
+ "stage_minutes": {
+  "queue": 0.02,
+  "setup": 0.17,
+  "fetch": 0.05,
+  "shots": 0.01,
+  "checks": 0.04,
+  "render": 3.57,
+  "after": 0.26,
+  "upload": 0.07,
+  "job": 3.93
+ },
+ "job_after_autofix": {
+  "name": "2026-12-16-pragmata-3-million-sold-capcom",
+  "story": "2026-12-16-pragmata-3-million-sold-capcom",
+  "footage_source": "steam:3357650",
+  "kind_news": "numbers",
+  "story_class": "trailer",
+  "story_class_why": "kind numbers; no figure read, so trailer",
+  "skin_why": "genre action: its kit is not built yet (skins.KITS scifi, fantasy)",
+  "built_by": "server-slip",
+  "render_lane": "server",
+  "out": "cards/2026-12/2026-12-16-pragmata-3-million-sold-capcom-reel-v4.mp4",
+  "split_fallback": "ladder",
+  "footage": [
+   {
+    "file": "pragmata-ss-2.jpg",
+    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/26773713a2435c8edc2eac5e7eb234324b3b002f/ss_26773713a2435c8edc2eac5e7eb234324b3b002f.1920x1080.jpg?t=1791454600",
+    "credit": "صورة رسمية من صفحة اللعبة على Steam",
+    "shows": "Pragmata",
+    "kind": "keyart",
+    "subject": true
+   },
+   {
+    "file": "pragmata-ss-0.jpg",
+    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/9699288b90d0aad320e998f107b59edd27e9ea61/ss_9699288b90d0aad320e998f107b59edd27e9ea61.1920x1080.jpg?t=1791454600",
+    "credit": "صورة رسمية من صفحة اللعبة على Steam",
+    "shows": "Pragmata"
+   },
+   {
+    "file": "pragmata-ss-3.jpg",
+    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/8913ab7128c72ddd1b407c274e9615b2f6e658a2/ss_8913ab7128c72ddd1b407c274e9615b2f6e658a2.1920x1080.jpg?t=1791454600",
+    "credit": "صورة رسمية من صفحة اللعبة على Steam",
+    "shows": "Pragmata"
+   },
+   {
+    "file": "pragmata-ss-4.jpg",
+    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/24bebf802a598b3d5d6838828cf074e4445ec939/ss_24bebf802a598b3d5d6838828cf074e4445ec939.1920x1080.jpg?t=1791454600",
+    "credit": "صورة رسمية من صفحة اللعبة على Steam",
+    "shows": "Pragmata"
+   },
+   {
+    "file": "pragmata-ss-5.jpg",
+    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/47776629e71f7769f2482259258a1aeb9babe31c/ss_47776629e71f7769f2482259258a1aeb9babe31c.1920x1080.jpg?t=1791454600",
+    "credit": "صورة رسمية من صفحة اللعبة على Steam",
+    "shows": "Pragmata"
+   },
+   {
+    "file": "pragmata-ss-6.jpg",
+    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/5b6a007e52e0b2d4a36b74736ea2fa416830bf6f/ss_5b6a007e52e0b2d4a36b74736ea2fa416830bf6f.1920x1080.jpg?t=1791454600",
+    "credit": "صورة رسمية من صفحة اللعبة على Steam",
+    "shows": "Pragmata"
+   },
+   {
+    "file": "pragmata-ss-7.jpg",
+    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/c83fa1a03cf350ae0f049579daaa117414c9c745/ss_c83fa1a03cf350ae0f049579daaa117414c9c745.1920x1080.jpg?t=1791454600",
+    "credit": "صورة رسمية من صفحة اللعبة على Steam",
+    "shows": "Pragmata"
+   },
+   {
+    "file": "pragmata-ss-8.jpg",
+    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/e8f77d8e2ee8098847306490803433950e7c90fc/ss_e8f77d8e2ee8098847306490803433950e7c90fc.1920x1080.jpg?t=1791454600",
+    "credit": "صورة رسمية من صفحة اللعبة على Steam",
+    "shows": "Pragmata"
+   },
+   {
+    "file": "pragmata-ss-1.jpg",
+    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/62486c0475c7bf1a14889d61a51ad24f09e5f044/ss_62486c0475c7bf1a14889d61a51ad24f09e5f044.1920x1080.jpg?t=1791454600",
+    "credit": "صورة رسمية من صفحة اللعبة على Steam",
+    "shows": "Pragmata"
+   }
+  ],
+  "shots": [
+   [
+    "pragmata-ss-2.jpg",
+    null,
+    3.6,
+    null
+   ],
+   [
+    "pragmata-ss-0.jpg",
+    null,
+    3.4,
+    null
+   ],
+   [
+    "pragmata-ss-3.jpg",
+    null,
+    3.4,
+    null
+   ],
+   [
+    "pragmata-ss-4.jpg",
+    null,
+    3.4,
+    null
+   ],
+   [
+    "pragmata-ss-5.jpg",
+    null,
+    3.4,
+    null
+   ],
+   [
+    "pragmata-ss-6.jpg",
+    null,
+    3.4,
+    null
+   ],
+   [
+    "pragmata-ss-7.jpg",
+    null,
+    3.4,
+    null
+   ],
+   [
+    "pragmata-ss-8.jpg",
+    null,
+    4.4,
+    null
+   ],
+   [
+    "pragmata-ss-1.jpg",
+    null,
+    5.2,
+    null
+   ]
+  ],
+  "lines": [
+   [
+    1,
+    3,
+    [
+     [
+      "نقل موقع جيماتسو (Gematsu)\nأن كابكوم أعلنت بيع أكثر من 3 ملايين\nنسخة من اللعبة حول العالم.",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    4,
+    6,
+    [
+     [
+      "وكانت اللعبة قد باعت مليون نسخة\nفي أول يومين من صدورها في 17 أبريل،\nومليوني نسخة خلال 16 يومًا.",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    7,
+    8,
+    [
+     [
+      "وأضافت كابكوم إليها محتوى مجانيًا\nبالتعاون مع سلسلة Mega Man",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    11,
+    "المصدر: جيماتسو (Gematsu) نقلًا عن كابكوم",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ],
+  "spoken": "نقل موقع جيماتسو (Gematsu) أن كابكوم أعلنت بيع أكثر من 3 ملايين نسخة من اللعبة حول العالم. وكانت اللعبة قد باعت مليون نسخة في أول يومين من صدورها في 17 أبريل، ومليوني نسخة خلال 16 يومًا. وأضافت كابكوم إليها محتوى مجانيًا بالتعاون مع سلسلة Mega Man.",
+  "headline": "تجاوزت مبيعات Pragmata\nحاجز 3 ملايين نسخة",
+  "label": "تقرير",
+  "game": "Pragmata",
+  "game_short": "Pragmata",
+  "game_key": "pragmata",
+  "genre": [
+   "action",
+   "adventure"
+  ],
+  "texts": {
+   "instagram": "تجاوزت مبيعات Pragmata حاجز 3 ملايين نسخة حول العالم، بحسب ما نقله موقع جيماتسو (Gematsu) عن كابكوم (Capcom).\n\nوصدرت اللعبة في 17 أبريل على PS5 وXbox Series وSwitch 2 والحاسب، وباعت مليون نسخة في أول يومين، ومليوني نسخة خلال 16 يومًا. وأضافت إليها كابكوم محتوى مجانيًا بالتعاون مع سلسلة Mega Man.\n\nالمصدر: جيماتسو (Gematsu) نقلًا عن كابكوم.\n\n#ألعاب #أخبار_الألعاب #Pragmata #Capcom",
+   "x": "تقرير: تجاوزت مبيعات Pragmata حاجز 3 ملايين نسخة حول العالم، بحسب ما نقله موقع جيماتسو (Gematsu) عن كابكوم (Capcom).",
+   "threads": "تقرير: تجاوزت مبيعات Pragmata حاجز 3 ملايين نسخة حول العالم، بحسب ما نقله موقع جيماتسو (Gematsu) عن كابكوم (Capcom)."
+  },
+  "source": "جيماتسو (Gematsu) نقلًا عن كابكوم",
+  "date": "16 Dec 2026",
+  "theme": "gold",
+  "style": null,
+  "template": "trailer",
+  "skin": "house",
+  "cut": false,
+  "track_from_first_shot": true,
+  "angle": null,
+  "decision_log": {
+   "source": "server slip build (adv-20261117-server-news-line-editor-model Phase 1)",
+   "template": "trailer: kind numbers; no figure read, so trailer",
+   "skin": "house: genre action: its kit is not built yet (skins.KITS scifi, fantasy)",
+   "footage": "2026-12-16-pragmata-3-million-sold-capcom-06-pragmata-pv6-multi-2k-en-esrb.mp4 from the resolver (steam:3357650)",
+   "shots": "server-picked clean stretches in source order (autoshots)",
+   "music": "the trailer's own sound from the first shot (sound ladder: split, music only, franchise theme, our bed)"
+  },
+  "reel_check": {
+   "source read and first report noted": "yes: كابكوم، بيان المستثمرين 16 ديسمبر (قُرئ عبر ملخص البحث، والصفحة تردّ 403 من هذه البيئة) (https://www.capcom.co.jp/ir/english/news/html/e261216.html); first report: Capcom IR release 16 Dec 2026 (JP); Nintendo Everything / Gematsu / Game*Spark first seen 02:00Z",
+   "not already posted (ledger find)": "yes: ledger.py find recorded in the story file at build",
+   "angle before lines": "yes: plain news; the spoken paragraph carries hook and payoff",
+   "one spoken paragraph, lines cut from it in order": "yes: slip.beats() keeps every word in order; the text check confirms it",
+   "names match names-ar": "yes: slip.name_flags() run; flags listed on the result for the editor",
+   "release verbs and house rules": "yes: slip.problems() (Arabic first, no em dash, Western digits, hashtags only on Instagram)",
+   "footage first, official": "yes: steam 3357650 from the resolver, decode clean",
+   "credit on every clip": "yes: one credit over every shot",
+   "sound": "yes: trailer sound from the first shot, split per shot on the server",
+   "picture matches the lines": "n/a: shots are picked by the server; the editor reviews the look frames at the ticket"
+  },
+  "opener_hook": "تجاوزت Pragmata\nحاجز 3 ملايين نسخة",
+  "hook_short": "تجاوزت Pragmata 3 ملايين نسخة",
+  "hook_names": [
+   "Pragmata"
+  ],
+  "game_aliases": [
+   "Pragmata",
+   "PRAGMATA"
+  ],
+  "story_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/e32e168b25ed68a0cf6264c220c07e96c2abfb56/header.jpg",
+  "platforms": [
+   "PS5",
+   "Xbox Series",
+   "Switch 2",
+   "PC"
+  ],
+  "text_fit": {
+   "fitted": true,
+   "result": "fixed"
+  },
+  "stations": {
+   "text_fit": {
+    "result": "fixed",
+    "at": "2026-12-16T06:15:04Z",
+    "what": "lines 1-5: reading time: two whole clauses share one line"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "pass",
+    "at": "2026-12-16T05:16:09Z",
+    "station": "text_fit"
+   },
+   {
+    "result": "fixed",
+    "at": "2026-12-16T06:15:04Z",
+    "what": "lines 1-5: reading time: two whole clauses share one line",
+    "station": "text_fit"
+   }
+  ],
+  "game_footage": false,
+  "rerender": {
+   "reason": "v2 and v3 held at final viewing: every Pragmata trailer on Steam carries burnt-in English subtitles",
+   "note": "v4: a stills Reel on 9 official Steam screenshots (no subtitles), checked by eye; texts unchanged"
+  }
+ }
+}

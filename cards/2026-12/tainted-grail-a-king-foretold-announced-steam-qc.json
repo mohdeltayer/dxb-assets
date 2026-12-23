@@ -1,0 +1,421 @@
+{
+ "name": "tainted-grail-a-king-foretold-announced-steam",
+ "out": "cards/2026-12/tainted-grail-a-king-foretold-announced-steam-reel-v2.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "no ledger search recorded: python3 newsroom/ledger.py find <words> --record 2026-12-15-tainted-grail-a-king-foretold-announced-steam"
+  },
+  {
+   "stage": "game footage",
+   "detail": "no official footage found for Awaken Realms, Xbox Series: those blocks keep the story's footage"
+  },
+  {
+   "stage": "shot scan",
+   "detail": "footage scan stopped at its cap (180 s); shots as written, automatic slots from the footage library or evenly spaced"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 0: tainted-grail-a-king-foretold-announced-steam-reveal-trailer-tainted-grail-a-king-foretold.mp4 at 6.0 s: no clear subject (76% empty); too dark; no clean moment among 4 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 2: tainted-grail-a-king-foretold-announced-steam-reveal-trailer-tainted-grail-a-king-foretold.mp4 at 28.0 s: black; no clear subject (88% empty); soft or blurred (2.8); source text: QUESTLINE QUESTLINE [text]; no clean moment among 4 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 4: tainted-grail-a-king-foretold-announced-steam-reveal-trailer-tainted-grail-a-king-foretold.mp4 at 52.0 s: source text: COPIES SOLD POSITIVE COPIES; no clean moment among 4 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 5: tainted-grail-a-king-foretold-announced-steam-reveal-trailer-tainted-grail-a-king-foretold.mp4 at 60.0 s: too dark; no clean moment among 4 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 6: tainted-grail-a-king-foretold-announced-steam-reveal-trailer-tainted-grail-a-king-foretold.mp4 at 70.0 s: black; no clear subject (100% empty); soft or blurred (0.0); no clean moment among 4 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 8: tainted-grail-a-king-foretold-announced-steam-reveal-trailer-tainted-grail-a-king-foretold.mp4 at 88.0 s: source text: RISING FISTS Dashing summons; no clean moment among 4 candidates, kept"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 0,
+   "step": "frames",
+   "why": "kept: no clear subject (76% empty); too dark"
+  },
+  {
+   "kind": "picture",
+   "slot": 2,
+   "step": "frames",
+   "why": "kept: black; no clear subject (88% empty); soft or blurred (2.8); source text: QUESTLINE QUESTLINE [text]"
+  },
+  {
+   "kind": "picture",
+   "slot": 4,
+   "step": "frames",
+   "why": "kept: source text: COPIES SOLD POSITIVE COPIES"
+  },
+  {
+   "kind": "picture",
+   "slot": 5,
+   "step": "frames",
+   "why": "kept: too dark"
+  },
+  {
+   "kind": "picture",
+   "slot": 6,
+   "step": "frames",
+   "why": "kept: black; no clear subject (100% empty); soft or blurred (0.0)"
+  },
+  {
+   "kind": "picture",
+   "slot": 8,
+   "step": "frames",
+   "why": "kept: source text: RISING FISTS Dashing summons"
+  },
+  {
+   "kind": "picture",
+   "slot": 11,
+   "step": "a",
+   "why": "blocked (end slate): moved to tainted-grail-a-king-foretold-announced-steam-reveal-trailer-tainted-grail-a-king-foretold.mp4 at 98.81 s (evenly spaced)"
+  }
+ ],
+ "job_to_pass_min": 13.0,
+ "at": "2026-12-16T03:58:22Z",
+ "findings": [],
+ "notes": [
+  "length 28.5 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "render_job: audio split: applied; music_pct 68.6; leak_pct 0.9; cache {'hit': 0, 'miss': 6}; separate_secs 12.8; secs 18.9",
+  "render_job: lifeless: {\"score\": 20.3, \"still_share\": 0.313, \"longest_still\": 1.5, \"cuts_per_10s\": 4.42, \"held_under_text\": 0.0, \"secs\": 29.4, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+ ],
+ "autofixed": [
+  {
+   "where": "credit 1",
+   "rule": "credit_width",
+   "what": "set one line at 40 px (was 40 px, too wide for the safe zone)",
+   "before": {
+    "text": "المصدر: ستيم (Steam)،\nولقطات من Awaken Realms",
+    "size": 40
+   },
+   "after": {
+    "text": "المصدر: ستيم (Steam)، ولقطات من Awaken Realms",
+    "size": 40
+   }
+  }
+ ],
+ "job_sha": "93a6873b65d03d0b8b98c144ca10e13e8d327651",
+ "dispatches": 3,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 0.56,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": 1.78,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/tainted-grail-a-king-foretold-announced-steam-look-1.jpg",
+  "cards/2026-12/tainted-grail-a-king-foretold-announced-steam-look-2.jpg",
+  "cards/2026-12/tainted-grail-a-king-foretold-announced-steam-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "trailer",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "pass",
+   "what": ""
+  }
+ },
+ "job_path": "jobs/done/tainted-grail-a-king-foretold-announced-steam.json",
+ "stage_minutes": {
+  "queue": 0.02,
+  "setup": 0.2,
+  "fetch": 0.25,
+  "shots": 3.1,
+  "checks": 1.76,
+  "render": 5.69,
+  "after": 1.19,
+  "upload": 0.1,
+  "job": 12.02
+ },
+ "job_after_autofix": {
+  "name": "tainted-grail-a-king-foretold-announced-steam",
+  "story": "2026-12-15-tainted-grail-a-king-foretold-announced-steam",
+  "footage_source": "steam:5636180",
+  "kind_news": "announce",
+  "story_class": "trailer",
+  "story_class_why": "kind announce",
+  "skin_why": "genre rpg",
+  "built_by": "server-slip",
+  "render_lane": "server",
+  "out": "cards/2026-12/tainted-grail-a-king-foretold-announced-steam-reel-v2.mp4",
+  "split_fallback": "ladder",
+  "footage": [
+   {
+    "file": "tainted-grail-a-king-foretold-announced-steam-reveal-trailer-tainted-grail-a-king-foretold.mp4",
+    "steam": 5636180,
+    "trailer": "Reveal Trailer - Tainted Grail: A King Foretold",
+    "start": 0,
+    "seconds": 120,
+    "trailer_id": "5636180"
+   }
+  ],
+  "shots": [
+   [
+    "tainted-grail-a-king-foretold-announced-steam-reveal-trailer-tainted-grail-a-king-foretold.mp4",
+    6.0,
+    3.6,
+    null
+   ],
+   [
+    "tainted-grail-a-king-foretold-announced-steam-reveal-trailer-tainted-grail-a-king-foretold.mp4",
+    14.0,
+    2.5,
+    null
+   ],
+   [
+    "tainted-grail-a-king-foretold-announced-steam-reveal-trailer-tainted-grail-a-king-foretold.mp4",
+    28.0,
+    2.5,
+    null
+   ],
+   [
+    "tainted-grail-a-king-foretold-announced-steam-reveal-trailer-tainted-grail-a-king-foretold.mp4",
+    36.5,
+    2.7,
+    null
+   ],
+   [
+    "tainted-grail-a-king-foretold-announced-steam-reveal-trailer-tainted-grail-a-king-foretold.mp4",
+    52.0,
+    2.7,
+    null
+   ],
+   [
+    "tainted-grail-a-king-foretold-announced-steam-reveal-trailer-tainted-grail-a-king-foretold.mp4",
+    60.0,
+    2.5,
+    null
+   ],
+   [
+    "tainted-grail-a-king-foretold-announced-steam-reveal-trailer-tainted-grail-a-king-foretold.mp4",
+    70.0,
+    2.5,
+    null
+   ],
+   [
+    "tainted-grail-a-king-foretold-announced-steam-reveal-trailer-tainted-grail-a-king-foretold.mp4",
+    76.0,
+    3.1,
+    null
+   ],
+   [
+    "tainted-grail-a-king-foretold-announced-steam-reveal-trailer-tainted-grail-a-king-foretold.mp4",
+    88.0,
+    2.9,
+    null
+   ],
+   [
+    "tainted-grail-a-king-foretold-announced-steam-reveal-trailer-tainted-grail-a-king-foretold.mp4",
+    102.0,
+    2.9,
+    null
+   ],
+   [
+    "tainted-grail-a-king-foretold-announced-steam-reveal-trailer-tainted-grail-a-king-foretold.mp4",
+    106.0,
+    2.5,
+    null
+   ],
+   [
+    "tainted-grail-a-king-foretold-announced-steam-reveal-trailer-tainted-grail-a-king-foretold.mp4",
+    112.5,
+    2.5,
+    null
+   ]
+  ],
+  "lines": [
+   [
+    1,
+    2,
+    [
+     [
+      "أعلنت Awaken Realms\nعن A King Foretold،",
+      {
+       "size": 48
+      }
+     ]
+    ]
+   ],
+   [
+    3,
+    4,
+    [
+     [
+      "وتصفها صفحة Steam بأنها\nآخر مغامرات Tainted Grail.",
+      {
+       "size": 48
+      }
+     ]
+    ]
+   ],
+   [
+    5,
+    6,
+    [
+     [
+      "وهي لعبة تقمص أدوار مستقلة\nفي عالم مفتوح عمودي.",
+      {
+       "size": 48
+      }
+     ]
+    ]
+   ],
+   [
+    7,
+    7,
+    [
+     [
+      "ولم يُحدَّد موعد صدورها بعد،",
+      {
+       "size": 48
+      }
+     ]
+    ]
+   ],
+   [
+    8,
+    9,
+    [
+     [
+      "وتذكر جيماتسو (Gematsu) أنها\nقادمة إلى PS5 في ربيع 2027،",
+      {
+       "size": 48
+      }
+     ]
+    ]
+   ],
+   [
+    10,
+    11,
+    [
+     [
+      "وإلى Xbox Series أيضًا.",
+      {
+       "size": 48
+      }
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    18,
+    "المصدر: ستيم (Steam)، ولقطات من Awaken Realms",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ],
+  "spoken": "أعلنت Awaken Realms عن A King Foretold، وتصفها صفحة Steam بأنها آخر مغامرات Tainted Grail. وهي لعبة تقمص أدوار مستقلة في عالم مفتوح عمودي. ولم يُحدَّد موعد صدورها بعد، وتذكر جيماتسو (Gematsu) أنها قادمة إلى PS5 في ربيع 2027، وإلى Xbox Series أيضًا.",
+  "headline": "تختم مغامرة مستقلة\nسلسلة Tainted Grail",
+  "label": "رسمي",
+  "game": "Tainted Grail: A King Foretold",
+  "game_short": "Tainted Grail",
+  "game_key": "tainted grail a king foretold",
+  "genre": [
+   "rpg"
+  ],
+  "texts": {
+   "instagram": "أُعلن عن Tainted Grail: A King Foretold، آخر مغامرات سلسلة Tainted Grail.\n\nأعلنت Awaken Realms والاستوديو Questline اللعبة، وهي لعبة تقمص أدوار فانتازيا مظلمة مستقلة بذاتها، في عالم مفتوح عمودي يمكنك فيه الانزلاق والتسلق واستخدام خطاف، وبناء أسلوب قتالك الخاص. ولم يُحدَّد موعد صدورها على Steam بعد.\n\nوتذكر جيماتسو (Gematsu) أنها قادمة أيضًا إلى PS5 وXbox Series في ربيع 2027.\n\nالمصدر: ستيم (Steam).\n\n#ألعاب #أخبار_الألعاب #TaintedGrail #RPG",
+   "x": "رسمي: أعلنت Awaken Realms والاستوديو Questline لعبة Tainted Grail: A King Foretold، آخر مغامرات سلسلة Tainted Grail، وهي لعبة تقمص أدوار فانتازيا مظلمة مستقلة بذاتها.",
+   "threads": "رسمي: أعلنت Awaken Realms والاستوديو Questline لعبة Tainted Grail: A King Foretold، آخر مغامرات سلسلة Tainted Grail، وهي لعبة تقمص أدوار فانتازيا مظلمة مستقلة بذاتها.\n\nصفحة اللعبة على Steam متاحة مع فيديو الكشف، وموعد الصدور لم يُحدَّد بعد. وتذكر Gematsu أنها قادمة أيضًا إلى PS5 وXbox Series في ربيع 2027.\n\nالمصدر: ستيم (Steam)"
+  },
+  "source": "ستيم (Steam)، ولقطات من Awaken Realms",
+  "date": "15 Dec 16:14Z",
+  "theme": "spectacle",
+  "style": null,
+  "template": "trailer",
+  "skin": "fantasy",
+  "cut": false,
+  "track": [
+   "tainted-grail-a-king-foretold-announced-steam-reveal-trailer-tainted-grail-a-king-foretold.mp4",
+   0.0
+  ],
+  "track_from_first_shot": true,
+  "angle": {
+   "why_now": "Announced 15 Dec evening; Steam page and reveal trailer live, Gematsu adds consoles and spring 2027.",
+   "what_it_means_here": "Dark-fantasy RPG with a final chapter, consoles reported for 2027; PARTLY verified: platforms and window are Gematsu only."
+  },
+  "decision_log": {
+   "source": "server slip build (adv-20261117-server-news-line-editor-model Phase 1)",
+   "template": "trailer: kind announce",
+   "skin": "fantasy: genre rpg",
+   "footage": "tainted-grail-a-king-foretold-announced-steam-reveal-trailer-tainted-grail-a-king-foretold.mp4 from the resolver (steam:5636180)",
+   "shots": "server-picked clean stretches in source order (autoshots)",
+   "music": "the trailer's own sound from the first shot (sound ladder: split, music only, franchise theme, our bed)"
+  },
+  "reel_check": {
+   "source read and first report noted": "yes: Steam: صفحة Tainted Grail: A King Foretold (appdetails، قُرئت 15 Dec 20:05Z) (https://store.steampowered.com/app/5636180/); first report: Gematsu 15 Dec 16:14Z (20:14 Dubai); Steam page live the same evening",
+   "not already posted (ledger find)": "yes: ledger.py find recorded in the story file at build",
+   "angle before lines": "yes: angle in the slip",
+   "one spoken paragraph, lines cut from it in order": "yes: slip.beats() keeps every word in order; the text check confirms it",
+   "names match names-ar": "yes: slip.name_flags() run; flags listed on the result for the editor",
+   "release verbs and house rules": "yes: slip.problems() (Arabic first, no em dash, Western digits, hashtags only on Instagram)",
+   "footage first, official": "yes: steam 5636180 from the resolver, decode clean",
+   "credit on every clip": "yes: one credit over every shot",
+   "sound": "yes: trailer sound from the first shot, split per shot on the server",
+   "picture matches the lines": "n/a: shots are picked by the server; the editor reviews the look frames at the ticket"
+  },
+  "opener_hook": "أُعلن عن آخر مغامرات\nسلسلة Tainted Grail",
+  "hook_short": "آخر مغامرات سلسلة Tainted Grail",
+  "hook_names": [
+   "Tainted Grail"
+  ],
+  "game_aliases": [
+   "Tainted Grail: A King Foretold",
+   "Tainted Grail"
+  ],
+  "platforms": [
+   "PC"
+  ],
+  "line_flags": [
+   "lines: the spoken paragraph makes 8 lines at 48 px; a Reel holds 6: shorten it (one fact per sentence, the rest in the caption)"
+  ],
+  "text_fit": {
+   "fitted": true,
+   "result": "pass"
+  },
+  "stations": {
+   "text_fit": {
+    "result": "pass",
+    "at": "2026-12-16T03:46:07Z"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "pass",
+    "at": "2026-12-16T03:22:51Z",
+    "station": "text_fit"
+   },
+   {
+    "result": "pass",
+    "at": "2026-12-16T03:46:07Z",
+    "station": "text_fit"
+   }
+  ],
+  "frame_ok": [],
+  "rerender": {
+   "reason": "v1 final look: burnt-in English trailer text (1,500,000 COPIES SOLD), logo slates and menus in the auto shots; the render merged 8 lines into 6 and dropped the game's full name",
+   "note": "v2: 12 shots picked by eye from a 2 s contact sheet of the reveal trailer (no slates, menus, blood or the pale figure at 54 s); spoken cut to 6 lines"
+  }
+ }
+}

@@ -1,0 +1,178 @@
+{
+ "name": "valve-third-party-demo-events-steam-next-fest",
+ "story": "2026-12-18-valve-third-party-demo-events-steam-next-fest",
+ "footage_source": "none",
+ "kind_news": "reveal",
+ "story_class": "trailer",
+ "story_class_why": "kind none: no figure or person leads the story, so a plain announcement",
+ "skin_why": "genre pc: its kit is not built yet (skins.KITS scifi, fantasy)",
+ "built_by": "server-slip",
+ "render_lane": "server",
+ "out": "cards/2026-12/valve-third-party-demo-events-steam-next-fest-reel-v1.mp4",
+ "split_fallback": "ladder",
+ "footage": [
+  {
+   "file": "valve-third-party-demo-events-steam-next-fest-keyart.jpg",
+   "url": "https://clan.fastly.steamstatic.com/images/4145017/47b5632b4479186332c554684baa3b4d08018489.jpg",
+   "kind": "keyart",
+   "subject": true
+  }
+ ],
+ "shots": [
+  [
+   "valve-third-party-demo-events-steam-next-fest-keyart.jpg",
+   null,
+   3.8,
+   0.5
+  ],
+  [
+   "valve-third-party-demo-events-steam-next-fest-keyart.jpg",
+   null,
+   2.6,
+   0.5
+  ],
+  [
+   "valve-third-party-demo-events-steam-next-fest-keyart.jpg",
+   null,
+   2.6,
+   0.5
+  ],
+  [
+   "valve-third-party-demo-events-steam-next-fest-keyart.jpg",
+   null,
+   2.2,
+   0.5
+  ],
+  [
+   "valve-third-party-demo-events-steam-next-fest-keyart.jpg",
+   null,
+   2.2,
+   0.5
+  ],
+  [
+   "valve-third-party-demo-events-steam-next-fest-keyart.jpg",
+   null,
+   2.2,
+   0.5
+  ]
+ ],
+ "lines": [
+  [
+   1,
+   2,
+   [
+    [
+     "أعلنت Valve أنها لن تقبل\nعلى Steam فعاليات الديمو",
+     {
+      "size": 54
+     }
+    ]
+   ]
+  ],
+  [
+   3,
+   5,
+   [
+    [
+     "التي تنظمها جهات خارجية، بعد\nإلغاء Next Fest في فبراير 2027",
+     {
+      "size": 54
+     }
+    ]
+   ]
+  ]
+ ],
+ "credits": [
+  [
+   0,
+   5,
+   "المصدر: إعلان Valve على Steam · اللقطات: Valve",
+   {
+    "size": 40,
+    "band": true
+   }
+  ]
+ ],
+ "spoken": "وتقول الشركة إن مراجعة النسخ على Steam متأخرة أصلاً، وإن هذا النوع من الأحداث لا يناسب القواعد الجديدة.",
+ "headline": "لعبة Steam\nترفض Valve فعاليات\nالديمو البديلة لـ Next Fest",
+ "label": "رسمي",
+ "game": "Steam",
+ "game_short": "Steam",
+ "game_key": "steam",
+ "genre": [
+  "pc"
+ ],
+ "texts": {
+  "instagram": "رسمي: Valve ترفض فعاليات الديمو البديلة لـ Next Fest\n\nلن تقبل Valve على Steam فعاليات الديمو التي تنظمها جهات خارجية، بعد إلغاء Next Fest في فبراير 2027.\n\nالمصدر: إعلان Valve على Steam.\n\n#ألعاب #أخبار_الألعاب #Steam",
+  "x": "رسمي: أعلنت Valve أنها لن تقبل على Steam فعاليات الديمو التي تنظمها جهات خارجية، بعد إلغاء Next Fest في فبراير 2027، بحسب إعلانها على Steam.",
+  "threads": "رسمي: أعلنت Valve أنها لن تقبل على Steam فعاليات الديمو التي تنظمها جهات خارجية، بعد إلغاء Next Fest في فبراير 2027.\n\nوتقول Valve إن هذه الفعاليات تواجه نفس تأخر مراجعة النسخ الذي دفعها إلى إلغاء Next Fest، وإنها لا تناسب القواعد الجديدة للفعاليات الخارجية.\n\nالمصدر: إعلان Valve على Steam\nلعبة https://steamcommunity.com/groups/steamworks/announcements/detail/689776572217952830"
+ },
+ "source": "إعلان Valve على Steam، ولقطات من فالف (Valve)",
+ "date": "2026-12-18",
+ "theme": "gold",
+ "style": null,
+ "template": "trailer",
+ "skin": "house",
+ "cut": false,
+ "track": "bed",
+ "track_from_first_shot": true,
+ "angle": null,
+ "decision_log": {
+  "source": "server slip build (adv-20261117-server-news-line-editor-model Phase 1)",
+  "template": "trailer: kind none: no figure or person leads the story, so a plain announcement",
+  "skin": "house: genre pc: its kit is not built yet (skins.KITS scifi, fantasy)",
+  "footage": "valve-third-party-demo-events-steam-next-fest-keyart.jpg from the resolver (none)",
+  "shots": "server-picked clean stretches in source order (autoshots)",
+  "music": "the trailer's own sound from the first shot (sound ladder: split, music only, franchise theme, our bed)"
+ },
+ "reel_check": {
+  "source read and first report noted": "yes: Steamworks Development, Steam announcement: Third-Party Events on Steam (18 Dec 2026), read in full (https://steamcommunity.com/groups/steamworks/announcements/detail/689776572217952830); first report: Valve, Steamworks announcement 18 Dec 2026 18:34Z (22:34 Dubai), read in full; Kotaku reported it 19:29Z",
+  "not already posted (ledger find)": "yes: ledger.py find recorded in the story file at build",
+  "angle before lines": "yes: plain news; the spoken paragraph carries hook and payoff",
+  "one spoken paragraph, lines cut from it in order": "yes: slip.beats() keeps every word in order; the text check confirms it",
+  "names match names-ar": "yes: slip.name_flags() run; flags listed on the result for the editor",
+  "release verbs and house rules": "yes: slip.problems() (Arabic first, no em dash, Western digits, hashtags only on Instagram)",
+  "footage first, official": "yes: https://clan.fastly.steamstatic.com/images/4145017/47b5632b4479186332c554684baa3b4d08018489.jpg from the resolver, decode clean",
+  "credit on every clip": "yes: one credit over every shot",
+  "sound": "yes: trailer sound from the first shot, split per shot on the server",
+  "picture matches the lines": "n/a: shots are picked by the server; the editor reviews the look frames at the ticket"
+ },
+ "opener_hook": "Valve ترفض فعاليات\nالديمو البديلة لـ Next Fest",
+ "hook_short": "Valve ترفض بدائل Next Fest",
+ "game_aliases": [
+  "Steam",
+  "Valve"
+ ],
+ "platforms": [
+  "PC"
+ ],
+ "bed_reason": "stills only: the footage source has no decode-clean official video",
+ "stills_reason": {
+  "why": "no_footage",
+  "tried": [
+   "none"
+  ]
+ },
+ "text_fit": {
+  "fitted": true,
+  "result": "pass"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "pass",
+   "at": "2026-12-18T23:26:21Z"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "pass",
+   "at": "2026-12-18T23:11:59Z",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-18T23:26:21Z",
+   "station": "text_fit"
+  }
+ ]
+}

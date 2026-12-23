@@ -1,0 +1,112 @@
+{
+ "story": "2026-12-22-god-of-war-laufey-ps5-preorders-alinea-estimate",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-22T06:14:19Z",
+   "by": "aff05766",
+   "hash_read": "0814c4362c97274da63ae5e25361353f03d337d3b175a7fb005ab53d11a8b24e",
+   "claims": 3,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-22T08:24:39Z",
+   "by": "a31abee971727b78a",
+   "hash_read": "49e53ddd02bedd2f9f20c2f14e9a068800aa7436fb72c63b9f4ca92c3d9118d9",
+   "claims": 10,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "headline",
+     "text": "الأولى في طلبات PS5",
+     "why": "يفهم القارئ أنها الأولى في كل طلبات PS5. المصدر يحصر الصدارة بالألعاب المقبلة في 2027 ووفق عائدات الطلبات المسبقة المقدّرة. كلمتا «المسبقة» و«2027» غائبتان، ولا يذكر أي سطر على الشاشة هذا النطاق."
+    },
+    {
+     "kind": "meaning",
+     "field": "opener_hook",
+     "text": "الطلبات المسبقة",
+     "why": "صدارة مطلقة دون نطاق. المصدر: الألعاب المقبلة في 2027 على PlayStation."
+    },
+    {
+     "kind": "meaning",
+     "field": "hook_short",
+     "text": "الطلبات المسبقة",
+     "why": "صدارة مطلقة دون نطاق. المصدر: الألعاب المقبلة في 2027 على PlayStation."
+    },
+    {
+     "kind": "meaning",
+     "field": "line2",
+     "text": "ويشمل التقدير مبيعات PS5 حول العالم",
+     "why": "تُقرأ على أن التقدير يشمل مبيعات PS5 عمومًا أو مبيعات الجهاز، والمقصود في المصدر عائدات الطلبات المسبقة للعبة على PS5 حول العالم."
+    },
+    {
+     "kind": "meaning",
+     "field": "spoken",
+     "text": "ويشمل التقدير مبيعات PS5 حول العالم",
+     "why": "الخلل نفسه في line2."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-22T08:25:14Z",
+   "by": "a68bc93f3ad394e1e",
+   "hash_read": "49e53ddd02bedd2f9f20c2f14e9a068800aa7436fb72c63b9f4ca92c3d9118d9",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "unsupported",
+     "field": "opener_hook",
+     "text": "طلبات ألعاب 2027",
+     "why": "Drops the PlayStation/PS5 limit (and «المسبقة»), so a viewer would take it that Laufey leads orders for all 2027 games on every platform. The source ranks upcoming PlayStation releases only."
+    },
+    {
+     "kind": "unsupported",
+     "field": "hook_short",
+     "text": "طلبات ألعاب 2027",
+     "why": "Same overclaim as opener_hook: the PS5/PlayStation limit is missing."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-22T08:25:41Z",
+   "by": "af05d38b5532d520f",
+   "hash_read": "730d2317fffc6491c3cf15f4b5669aa10f7a9390387cdbd62fc054e0f8c6bd89",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-22T08:40:12Z",
+   "by": "ad97493deedb3da2e",
+   "hash_read": "07d0adf567e289c407b8db2fe8c8f536f2c6bee6fe947944fdfab1528fa15c09",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-22T08:54:31Z",
+   "by": "aa399e483593b32df",
+   "hash_read": "7c65231231c378913fbee631ec2529c7ab47c0e8215ec838070f01c6251df182",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-7c65231231c3",
+  "hash": "7c65231231c378913fbee631ec2529c7ab47c0e8215ec838070f01c6251df182",
+  "at": "2026-12-22T08:54:31Z",
+  "by": "aa399e483593b32df",
+  "round": 6
+ }
+}

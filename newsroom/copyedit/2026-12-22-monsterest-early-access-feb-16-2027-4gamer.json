@@ -1,0 +1,115 @@
+{
+ "story": "2026-12-22-monsterest-early-access-feb-16-2027-4gamer",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-22T05:11:48Z",
+   "by": "helper-monsterest-1",
+   "hash_read": "5927d8d09b43a05d6babbed7120cc225c88fddca365dfba039d4b93f70e527d8",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "unsupported",
+     "field": "post_x",
+     "text": "بتوقيت اليابان",
+     "why": "The source gives only the date (2027年2月16日) and states no time zone; the reader would believe the date was announced as Japan time."
+    },
+    {
+     "kind": "unsupported",
+     "field": "post_threads",
+     "text": "بتوقيت اليابان",
+     "why": "The source gives only the date (2027年2月16日) and states no time zone; the reader would believe the date was announced as Japan time."
+    },
+    {
+     "kind": "unsupported",
+     "field": "post_quick_x",
+     "text": "بتوقيت اليابان",
+     "why": "The source gives only the date (2027年2月16日) and states no time zone; the reader would believe the date was announced as Japan time."
+    },
+    {
+     "kind": "unsupported",
+     "field": "post_quick_threads",
+     "text": "بتوقيت اليابان",
+     "why": "The source gives only the date (2027年2月16日) and states no time zone; the reader would believe the date was announced as Japan time."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-22T05:12:48Z",
+   "by": "helper-monsterest2",
+   "hash_read": "c90ddd4b6f69ff2f72b57c28633949543b056ed758a624f3d469223419aa34e5",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "label",
+     "field": "label",
+     "text": "تقرير",
+     "why": "The source says the developer team Sile itself announced the early-access date today (Sileは本日…発表した). «تقرير» tells the reader this is an unconfirmed press report; a date the developer announced itself takes «رسمي», and the announcer should be clear."
+    },
+    {
+     "kind": "label",
+     "field": "post_x",
+     "text": "تقرير",
+     "why": "The source says the developer team Sile itself announced the early-access date today (Sileは本日…発表した). «تقرير» tells the reader this is an unconfirmed press report; a date the developer announced itself takes «رسمي», and the announcer should be clear."
+    },
+    {
+     "kind": "label",
+     "field": "post_threads",
+     "text": "تقرير",
+     "why": "The source says the developer team Sile itself announced the early-access date today (Sileは本日…発表した). «تقرير» tells the reader this is an unconfirmed press report; a date the developer announced itself takes «رسمي», and the announcer should be clear."
+    },
+    {
+     "kind": "label",
+     "field": "post_quick_x",
+     "text": "تقرير",
+     "why": "The source says the developer team Sile itself announced the early-access date today (Sileは本日…発表した). «تقرير» tells the reader this is an unconfirmed press report; a date the developer announced itself takes «رسمي», and the announcer should be clear."
+    },
+    {
+     "kind": "label",
+     "field": "post_quick_threads",
+     "text": "تقرير",
+     "why": "The source says the developer team Sile itself announced the early-access date today (Sileは本日…発表した). «تقرير» tells the reader this is an unconfirmed press report; a date the developer announced itself takes «رسمي», and the announcer should be clear."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-22T05:13:27Z",
+   "by": "helper-monsterest-3",
+   "hash_read": "9477f7738d492483329a7b906310110db6eee5dfcc31689c41bb02b244d64366",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-22T05:15:29Z",
+   "by": "helper-m4",
+   "hash_read": "8d47e06e27c3a0e77362486a89d1fdbdc6d4c7c47d5f504ad64ff3d3a962b918",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-22T06:20:20Z",
+   "by": "a63a6107dd035ad88",
+   "hash_read": "9aafe56e60ac907035a73c3283e0f1676dac219a24e6ddc9283a0807730ec2a1",
+   "claims": 10,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-9aafe56e60ac",
+  "hash": "9aafe56e60ac907035a73c3283e0f1676dac219a24e6ddc9283a0807730ec2a1",
+  "at": "2026-12-22T06:20:20Z",
+  "by": "a63a6107dd035ad88",
+  "round": 5
+ }
+}

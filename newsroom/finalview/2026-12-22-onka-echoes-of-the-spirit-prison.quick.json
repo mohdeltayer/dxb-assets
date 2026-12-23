@@ -1,0 +1,67 @@
+{
+ "story": "2026-12-22-onka-echoes-of-the-spirit-prison.quick",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-22T13:15:23Z",
+   "by": "sonnet-viewer-p2q",
+   "file": "cards/quick/2026-12/2026-12-22-onka-echoes-of-the-spirit-prison.jpg",
+   "sha": "93eba1fe38dfc56928a7d267cd2c3c5b36e641f1e1e0f7cdf83aa23cae3e5023",
+   "cap_hash": "fafe4141f4ee51d55646b5bd7548a91b76b182616bf5e82b1eb6da7da398b479",
+   "believes": [
+    "A Steam demo of the Japanese horror game Onka: Echoes of the Spirit Prison is out, covering the first 20 to 30 minutes."
+   ],
+   "faults": [
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "frame 0s",
+     "text": "-Echoes of the Spirit Prison-",
+     "why": "The watermark overlaps the word 'Prison'; the subtitle is harder to read, but the main title is clear and the captions give the full name.",
+     "owner": "text_fit"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "attribution",
+     "severity": "minor",
+     "where": "frame 0s",
+     "text": "المصدر: Steam",
+     "why": "Footer names Steam while the captions name Games Press; it reads as the image credit, and the captions carry the story's attribution."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-22T13:17:29Z",
+   "by": "sonnet-viewer-2",
+   "file": "cards/quick/2026-12/2026-12-22-onka-echoes-of-the-spirit-prison.jpg",
+   "sha": "d4c4bcc6c70acd241294f95b06e0d600d511172be6b681556279326d164caa35",
+   "cap_hash": "fafe4141f4ee51d55646b5bd7548a91b76b182616bf5e82b1eb6da7da398b479",
+   "believes": [
+    "A demo of the Japanese horror game Onka: Echoes of the Spirit Prison is now on Steam",
+    "The demo covers the first 20 to 30 minutes",
+    "The image, a dark Japanese-style corridor with a lantern, is from the game"
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "attribution",
+     "severity": "minor",
+     "where": "frame 0s",
+     "text": "المصدر: Steam",
+     "why": "The image footer names Steam while the Threads caption names Games Press; the footer may refer to where the image came from, and it does not change what a viewer believes."
+    }
+   ],
+   "result": "approved"
+  }
+ ],
+ "approval": {
+  "id": "fv-d4c4bcc6c7-fafe41",
+  "sha": "d4c4bcc6c70acd241294f95b06e0d600d511172be6b681556279326d164caa35",
+  "cap_hash": "fafe4141f4ee51d55646b5bd7548a91b76b182616bf5e82b1eb6da7da398b479",
+  "file": "cards/quick/2026-12/2026-12-22-onka-echoes-of-the-spirit-prison.jpg",
+  "at": "2026-12-22T13:17:29Z",
+  "by": "sonnet-viewer-2"
+ }
+}

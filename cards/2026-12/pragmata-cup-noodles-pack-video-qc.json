@@ -1,0 +1,273 @@
+{
+ "name": "pragmata-cup-noodles-pack-video",
+ "out": "cards/2026-12/pragmata-cup-noodles-pack-video-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "no ledger search recorded: python3 newsroom/ledger.py find <words> --record 2026-12-22-pragmata-cup-noodles-pack-video"
+  },
+  {
+   "stage": "build gate",
+   "detail": "story file: \"footage\" missing"
+  },
+  {
+   "stage": "build gate",
+   "detail": "story file: \"subject_person\" missing: null, or {\"name\", \"role\", \"photo_source\"} when a person is the subject (adv-20261111-person-stories-gate)"
+  },
+  {
+   "stage": "build gate",
+   "detail": "spoken: write \"spoken\": the story as one paragraph of 2 to 3 Arabic sentences told to a friend, then cut the lines from it in order (Mohammad, 15 Nov 2026)"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 0: pragmata-cupnoodles-pack.mp4 at 4.5 s: source text: SYSTEM INSPECTOR NML BTL; no clean moment among 0 candidates, kept"
+  },
+  {
+   "stage": "pace",
+   "detail": "pace: nothing changes for 39.8 s at 0.0 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 0,
+   "step": "frames",
+   "why": "kept: source text: SYSTEM INSPECTOR NML BTL"
+  },
+  {
+   "kind": "text",
+   "slot": "reel",
+   "step": "a",
+   "why": "soft shade under line group(s) [0]: bright footage behind them"
+  }
+ ],
+ "job_to_pass_min": 5.2,
+ "at": "2026-12-22T09:29:59Z",
+ "findings": [],
+ "notes": [
+  "length 39.8 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "pace: nothing changes for 39.8 s at 0.0 (change every 4 s)",
+  "render_job: audio split: not applied, audio as rendered; reason job sets audio_split false",
+  "render_job: lifeless: {\"score\": 14.1, \"still_share\": 0.184, \"longest_still\": 1.4, \"cuts_per_10s\": 5.41, \"held_under_text\": 0.0, \"secs\": 40.7, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+ ],
+ "autofixed": [
+  {
+   "where": "text fit",
+   "rule": "text_fit",
+   "what": "fallback: fallback: the fit left a line empty; the lines kept as written"
+  }
+ ],
+ "job_sha": "326c0afb7be52da2e142ab9f41247f1e389f78f6",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 0.56,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": 1.78,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/pragmata-cup-noodles-pack-video-look-1.jpg",
+  "cards/2026-12/pragmata-cup-noodles-pack-video-look-2.jpg",
+  "cards/2026-12/pragmata-cup-noodles-pack-video-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "trailer",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "pass",
+   "what": ""
+  }
+ },
+ "job_path": "jobs/done/pragmata-cup-noodles-pack-video.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.12,
+  "fetch": 0.04,
+  "shots": 0.08,
+  "checks": 0.34,
+  "render": 3.08,
+  "after": 0.39,
+  "upload": 0.07,
+  "job": 3.93
+ },
+ "job_after_autofix": {
+  "label": "رسمي",
+  "chip": "رسمي",
+  "kind_news": "trailer",
+  "render_lane": "server",
+  "skin": "house",
+  "template": "trailer",
+  "theme": "spectacle",
+  "style": "lines",
+  "cut": false,
+  "audio_split": false,
+  "speech_keep": false,
+  "sfx_ok": "one uncut stretch, picture and sound from the same seconds",
+  "layout": "showcase",
+  "showcase_bg": "blur",
+  "showcase_fit": "full",
+  "showcase_rows": 3,
+  "head_size": 76,
+  "max_zoom": 2.0,
+  "person_photo": "none",
+  "subject_person": null,
+  "track_from_first_shot": true,
+  "story_class": "trailer",
+  "built_by": "production-2",
+  "name": "pragmata-cup-noodles-pack-video",
+  "story": "2026-12-22-pragmata-cup-noodles-pack-video",
+  "game": "PRAGMATA",
+  "game_key": "pragmata",
+  "game_short": "PRAGMATA",
+  "game_aliases": [
+   "PRAGMATA"
+  ],
+  "genre": [
+   "action"
+  ],
+  "headline": "حزمة Cup Noodles\nتصل إلى PRAGMATA",
+  "source": "المصدر: كابكوم (Capcom)",
+  "date": "2026-12-22",
+  "texts": {
+   "instagram": "رسمي: حزمة أزياء Cup Noodles تصل إلى PRAGMATA\n\nنشرت كابكوم (Capcom) عرض حزمة Cup Noodles للعبة PRAGMATA، وهي محتوى إضافي مجاني يضم أزياء جديدة للشخصيتين Hugh وDiana، ومتاح للتنزيل الآن.\n\nالمصدر: كابكوم (Capcom)\n\n#ألعاب #أخبار_الألعاب #PRAGMATA #CupNoodles",
+   "x": "رسمي: وصلت حزمة أزياء Cup Noodles إلى PRAGMATA، وهي تضم أزياء جديدة للشخصيتين Hugh وDiana، ومتاحة للتنزيل مجانًا الآن.",
+   "threads": "رسمي: وصلت حزمة أزياء Cup Noodles إلى PRAGMATA، وهي تضم أزياء جديدة للشخصيتين Hugh وDiana، ومتاحة للتنزيل مجانًا الآن.\n\nالمصدر: كابكوم (Capcom)\nhttps://x.com/PRAGMATA_JP/status/2135221019573186951",
+   "reel_x": "في هذا الفيديو: عرض حزمة Cup Noodles للعبة PRAGMATA. الأزياء الجديدة للشخصيتين Hugh وDiana متاحة الآن مجانًا.",
+   "reel_threads": "في هذا الفيديو: عرض حزمة Cup Noodles للعبة PRAGMATA. الأزياء الجديدة للشخصيتين Hugh وDiana متاحة الآن مجانًا.\n\nالمصدر: كابكوم (Capcom)\nhttps://x.com/PRAGMATA_JP/status/2135221019573186951",
+   "hook": "أزياء Cup Noodles\nفي PRAGMATA",
+   "hook_short": "أزياء Cup Noodles\nفي PRAGMATA"
+  },
+  "jingle": "launch",
+  "footage": [
+   {
+    "file": "pragmata-cupnoodles-pack.mp4",
+    "repo": "live/2026-12-22/pragmata-cupnoodles-pack.mp4",
+    "own_trailer": true,
+    "published": "2026-12-22"
+   },
+   {
+    "file": "pragmata-cupnoodles-cover.jpg",
+    "repo": "live/2026-12-22/pragmata-cupnoodles-cover.jpg",
+    "kind": "keyart",
+    "subject": true,
+    "shows": "PRAGMATA Cup Noodles, Diana in the cup costume, official video frame",
+    "published": "2026-12-22"
+   }
+  ],
+  "shots": [
+   [
+    "pragmata-cupnoodles-pack.mp4",
+    4.5,
+    39.8,
+    [
+     [
+      0,
+      0.5
+     ]
+    ]
+   ]
+  ],
+  "lines": [
+   [
+    0,
+    0,
+    [
+     [
+      " ",
+      {}
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    0,
+    "المصدر: كابكوم (Capcom)",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ],
+  "track": [
+   "pragmata-cupnoodles-pack.mp4",
+   4.5
+  ],
+  "story_class_why": "trailer hand-over: the pack trailer itself, one uncut stretch, its own sound",
+  "footage_source": "PRAGMATA official X account (Capcom), pack trailer of 22 Dec; the Capcom USA YouTube copy could not be fetched",
+  "showcase_reason": "the trailer itself at its own width, uncut (step 5B)",
+  "opener": {
+   "auto": true
+  },
+  "opener_hook": "أزياء Cup Noodles\nفي PRAGMATA",
+  "hook_short": "أزياء Cup Noodles\nفي PRAGMATA",
+  "cut_ok": [
+   [
+    "pragmata-cupnoodles-pack.mp4",
+    4.5,
+    "the trailer runs as one uncut stretch; its own scene cuts are part of the trailer"
+   ]
+  ],
+  "drift_ok": [
+   [
+    "pragmata-cupnoodles-pack.mp4",
+    4.5,
+    "the trailer runs as one uncut stretch; its own scene cuts are part of the trailer"
+   ]
+  ],
+  "letterbox_ok": [
+   [
+    "pragmata-cupnoodles-pack.mp4",
+    4.5,
+    "the trailer runs as one uncut stretch; its own scene cuts are part of the trailer"
+   ]
+  ],
+  "reel_check": {
+   "source read and first report noted": "yes: official post and Steam page",
+   "not already posted (ledger find)": "yes: Buffer shows no Reel for this video",
+   "angle before lines": "yes: the pack trailer itself",
+   "footage first, official": "yes: the publisher's own trailer",
+   "credit on every clip": "yes: source line on screen",
+   "sound": "yes: the trailer's own sound",
+   "release verbs and house rules": "yes: no em dash, Western digits",
+   "names match names-ar": "yes: Latin names as printed",
+   "picture matches the lines": "yes: no story lines"
+  },
+  "out": "cards/2026-12/pragmata-cup-noodles-pack-video-reel-v1.mp4",
+  "text_fit": {
+   "fitted": true,
+   "result": "fallback"
+  },
+  "stations": {
+   "text_fit": {
+    "result": "fallback",
+    "at": "2026-12-22T09:25:51Z",
+    "what": "fallback: the fit left a line empty; the lines kept as written"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "fallback",
+    "at": "2026-12-22T09:21:03Z",
+    "what": "fallback: the fit left a line empty; the lines kept as written",
+    "station": "text_fit"
+   },
+   {
+    "result": "fallback",
+    "at": "2026-12-22T09:25:51Z",
+    "what": "fallback: the fit left a line empty; the lines kept as written",
+    "station": "text_fit"
+   }
+  ],
+  "rerender": {
+   "reason": "layout",
+   "note": "v1 did not render: the stretch ran into the end slate (last 9 s), which the server blocks; the uncut stretch now ends at 44.3 s"
+  }
+ }
+}

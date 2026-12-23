@@ -1,0 +1,134 @@
+{
+ "name": "metro-2039-story-trailer-premiere-jan-7",
+ "out": "cards/2026-12/metro-2039-story-trailer-premiere-jan-7-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "frames",
+   "detail": "shot 2: metro-2039-gold-feb-4-2027-vga4a-metro-2039-renegade-gameplay-trailer.mp4 at 49.28 s: too dark; no clean moment among 6 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 3: metro-2039-gold-feb-4-2027-vga4a-metro-2039-renegade-gameplay-trailer.mp4 at 53.43 s: black; no clear subject (90% empty); soft or blurred (1.4); no clean moment among 6 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 4: metro-2039-gold-feb-4-2027-vga4a-metro-2039-renegade-gameplay-trailer.mp4 at 91.25 s: too dark; no clean moment among 6 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 5: metro-2039-gold-feb-4-2027-vga4a-metro-2039-renegade-gameplay-trailer.mp4 at 112.9 s: source text: BRUARY BRUARY [text] [text]; source text: pRUARY [text] [text]; no clean moment among 6 candidates, kept"
+  },
+  {
+   "stage": "pace",
+   "detail": "pace: nothing changes for 6.1 s at 0.0 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
+  },
+  {
+   "stage": "credit",
+   "detail": "credit row opened on 'Game*Spark\\u200f ': «المصدر:» put in front"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 2,
+   "step": "frames",
+   "why": "kept: too dark"
+  },
+  {
+   "kind": "picture",
+   "slot": 3,
+   "step": "frames",
+   "why": "kept: black; no clear subject (90% empty); soft or blurred (1.4)"
+  },
+  {
+   "kind": "picture",
+   "slot": 4,
+   "step": "frames",
+   "why": "kept: too dark"
+  },
+  {
+   "kind": "picture",
+   "slot": 5,
+   "step": "frames",
+   "why": "kept: source text: BRUARY BRUARY [text] [text]; source text: pRUARY [text] [text]"
+  },
+  {
+   "kind": "hook",
+   "slot": 0,
+   "step": "a",
+   "why": "another stretch of the same file: library stretch at 0.0 s (opener 20.7 s was used by metro-2039-98-percent-console-60fps-4a-games-kotaku at 20.7 s within 14 days)"
+  },
+  {
+   "kind": "picture",
+   "slot": 5,
+   "step": "a",
+   "why": "blocked (end slate): moved to metro-2039-gold-feb-4-2027-vga4a-metro-2039-renegade-gameplay-trailer.mp4 at 103.22 s (evenly spaced)"
+  },
+  {
+   "kind": "text",
+   "slot": "line 2",
+   "step": "a",
+   "why": "4.5 s of 4.6 s: shot 3 lengthened by 0.19 s"
+  },
+  {
+   "kind": "text",
+   "slot": "line 3",
+   "step": "a",
+   "why": "4.9 s of 5.1 s: shot 5 lengthened by 0.22 s"
+  },
+  {
+   "kind": "sound",
+   "slot": "reel",
+   "step": "f2",
+   "why": "music 19.6% of the track (< 40%) under 5 shot(s) from other moments; the stretch at 49.0 s refused (music stem not clean (leftover 12.6% > 5.0%)); our bed"
+  }
+ ],
+ "job_to_pass_min": 7.7,
+ "at": "2026-12-23T01:37:55Z",
+ "findings": [],
+ "notes": [
+  "length 19.9 s before the end card (target 12 to 20 s)",
+  "pace: nothing changes for 6.1 s at 0.0 (change every 4 s)",
+  "render_job: audio split: not applied, audio as rendered; reason music stem not clean (leftover 8.3% > 5.0%); music_pct 19.6; leak_pct 8.3; cache {'hit': 0, 'miss': 6}; separate_secs 7.4; secs 9.9",
+  "render_job: lifeless: {\"score\": 33.7, \"still_share\": 0.304, \"longest_still\": 1.9, \"cuts_per_10s\": 0.48, \"held_under_text\": 0.0, \"secs\": 20.7, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+ ],
+ "autofixed": [],
+ "job_sha": "db9b2ccb8280649e0a7ba52e07a38bb12dfb6653",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 0.56,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": 2.3,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/metro-2039-story-trailer-premiere-jan-7-look-1.jpg",
+  "cards/2026-12/metro-2039-story-trailer-premiere-jan-7-look-2.jpg",
+  "cards/2026-12/metro-2039-story-trailer-premiere-jan-7-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed-auto:neon_c (station F2: music 19.6% of the track (< 40%) under 5 shot(s) from other moments; the stretch at 49.0 s refused (music stem not clean (leftover 12.6% > 5.0%)); our bed)",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "pass",
+   "what": ""
+  }
+ },
+ "job_path": "jobs/done/metro-2039-story-trailer-premiere-jan-7.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.18,
+  "fetch": 0.32,
+  "shots": 0.28,
+  "checks": 1.89,
+  "render": 3.18,
+  "after": 0.6,
+  "upload": 0.07,
+  "job": 6.28
+ }
+}

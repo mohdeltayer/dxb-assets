@@ -1,0 +1,65 @@
+{
+ "story": "2026-12-20-resident-evil-requiem-top-rated-ps-store-vga4a.quick",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-20T14:37:36Z",
+   "by": "helper-sonnet",
+   "file": "cards/quick/2026-12/2026-12-20-resident-evil-requiem-top-rated-ps-store-vga4a.jpg",
+   "sha": "5d269eea902bd8ddd1ec4cf553711b4c96d9fcd1bb8ebbeb41039be42a5c80b8",
+   "cap_hash": "40e71c9f9b5603eafc9030de0ec238d1ae9d642240022cd6d64c209171da5b77",
+   "believes": [
+    "A game's footage (a blond woman holding a pistol, looks like Resident Evil) is shown with a bar crediting Steam store as the source; the captions say Resident Evil Requiem is the top-rated 2026 game on the PlayStation Store with 4.88/5 from about 113k ratings, per VGA4A."
+   ],
+   "faults": [
+    {
+     "kind": "attribution",
+     "severity": "blocking",
+     "where": "frame 0s",
+     "text": "المصدر: متجر Steam",
+     "why": "Source is VGA4A, reporting PlayStation Store ratings. Steam is never mentioned, and it contradicts the captions (PlayStation Store / VGA4A).",
+     "owner": "copy_edit"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "unsupported",
+     "severity": "minor",
+     "where": "frame 0s",
+     "text": "No game name, chip or headline on the frame",
+     "why": "The Reel frame shows only footage and a footer, so the video never says which game or what the news is. The captions carry it all."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-20T14:39:26Z",
+   "by": "helper-sonnet-2",
+   "file": "cards/quick/2026-12/2026-12-20-resident-evil-requiem-top-rated-ps-store-vga4a.jpg",
+   "sha": "845e60397aca2bfafc6522ca8e33dd9631cbcf964054cadb7e4e43a21d7dfdc5",
+   "cap_hash": "40e71c9f9b5603eafc9030de0ec238d1ae9d642240022cd6d64c209171da5b77",
+   "believes": [
+    "Resident Evil Requiem is the top-rated 2026 game on the PlayStation Store (4.88/5, about 113k ratings), per VGA4A"
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "unsupported",
+     "severity": "minor",
+     "where": "frame 0s",
+     "text": "Footage-only frame (RE Requiem character with gun, slight blood stain on shirt) with only the watermark, source and date; no headline, chip or number on screen",
+     "why": "The claim, rating and label appear only in the captions; the frame does not contradict the source and shows the right game. Blood is faint, not graphic."
+    }
+   ],
+   "result": "approved"
+  }
+ ],
+ "approval": {
+  "id": "fv-845e60397a-40e71c",
+  "sha": "845e60397aca2bfafc6522ca8e33dd9631cbcf964054cadb7e4e43a21d7dfdc5",
+  "cap_hash": "40e71c9f9b5603eafc9030de0ec238d1ae9d642240022cd6d64c209171da5b77",
+  "file": "cards/quick/2026-12/2026-12-20-resident-evil-requiem-top-rated-ps-store-vga4a.jpg",
+  "at": "2026-12-20T14:39:26Z",
+  "by": "helper-sonnet-2"
+ }
+}

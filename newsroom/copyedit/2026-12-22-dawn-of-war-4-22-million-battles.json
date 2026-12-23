@@ -1,0 +1,101 @@
+{
+ "story": "2026-12-22-dawn-of-war-4-22-million-battles",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-22T16:12:47Z",
+   "by": "helper-ae890500a395e9cf4",
+   "hash_read": "a87e61c70b1328a107579c4225784d715b02c9cf5a8e9e9801324a2421868b32",
+   "claims": 4,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-22T16:18:36Z",
+   "by": "helper-a4a83",
+   "hash_read": "a87e61c70b1328a107579c4225784d715b02c9cf5a8e9e9801324a2421868b32",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "unsupported",
+     "field": "line1",
+     "text": "كشف فريق KING Art أرقام\nاللاعبين منذ إطلاق اللعبة",
+     "why": "«أرقام اللاعبين» تُفهم على أنها أعداد اللاعبين. المصدر لا يكشف أي عدد للاعبين، بل يقول فقط إنه فاق التوقعات بكثير. الأرقام المعلنة هي للمعارك ولمرات استخدام أداة التلوين."
+    },
+    {
+     "kind": "unsupported",
+     "field": "spoken",
+     "text": "كشف فريق KING Art أرقام اللاعبين منذ إطلاق اللعبة",
+     "why": "الخطأ نفسه: لم يُعلن أي عدد للاعبين."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-22T16:18:55Z",
+   "by": "helper-a57097eb",
+   "hash_read": "af64d713881b9c255382a290cc254264df62e9c0ac84c593be6bafb7a41ffd90",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-22T16:19:55Z",
+   "by": "a3e4282848e0da438",
+   "hash_read": "044f7c8a903b21a1f6de73e14900a17a7d4da73fb1cd8c1458cde9b22ef0108e",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-22T16:35:58Z",
+   "by": "a9c6669d2e353a9a0",
+   "hash_read": "ac7904f320e9fdd00b08b7f4c8f8841e0c1de871d365b1656cec2f1286eeb5f8",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-22T16:38:18Z",
+   "by": "a710dac0e7ccfd321",
+   "hash_read": "4114e536c8ebcdf499a29d363062509cafea2cd9e2421288e71a29d3763bb644",
+   "claims": 6,
+   "mechanical_fixed": [
+    {
+     "field": "post_reel_x",
+     "from": "2.7 مليون مرة وأكثر",
+     "to": "أكثر من 2.7 مليون مرة"
+    },
+    {
+     "field": "post_reel_x",
+     "from": "إلى جانب أكثر من 22 مليون معركة",
+     "to": "إلى جانب خوضهم أكثر من 22 مليون معركة"
+    }
+   ],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-22T16:38:37Z",
+   "by": "aebd7e8f8b7031c6b",
+   "hash_read": "740c2e84fa476739cbf5f0584ceb0ba3c81200a02816c133ff6366a9a686a079",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-740c2e84fa47",
+  "hash": "740c2e84fa476739cbf5f0584ceb0ba3c81200a02816c133ff6366a9a686a079",
+  "at": "2026-12-22T16:38:37Z",
+  "by": "aebd7e8f8b7031c6b",
+  "round": 7
+ }
+}

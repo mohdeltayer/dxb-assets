@@ -1,0 +1,55 @@
+{
+ "story": "2026-12-15-nintendo-europe-eshop-top-14-november-ocarina-first-nintendo-everything",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-15T03:14:06Z",
+   "by": "sonnet-reader-a5e5",
+   "hash_read": "fa4c041f756ed0e63537b20c5199ea2e728fc3a2ce8e6649c78608a98f0b518c",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-15T03:44:26Z",
+   "by": "sonnet-reader-a8b9",
+   "hash_read": "c3664f9bb627506c9f2248626dba770d82989f73909af79d99c48ad30d199fbd",
+   "claims": 8,
+   "mechanical_fixed": [
+    {
+     "field": "headline",
+     "from": "تتصدر Ocarina of Time",
+     "to": "تصدّرت Ocarina of Time"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "grammar",
+     "field": "post_instagram",
+     "text": "تقرير: تتصدر Ocarina of Time مبيعات eShop في أوروبا",
+     "why": "Same tense fault as the headline: the present for a past event. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "تقرير: تصدّرت Ocarina of Time مبيعات eShop في أوروبا"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-15T03:44:57Z",
+   "by": "sonnet-reader-a777",
+   "hash_read": "c3664f9bb627506c9f2248626dba770d82989f73909af79d99c48ad30d199fbd",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-c3664f9bb627",
+  "hash": "c3664f9bb627506c9f2248626dba770d82989f73909af79d99c48ad30d199fbd",
+  "at": "2026-12-15T03:44:57Z",
+  "by": "sonnet-reader-a777",
+  "round": 3
+ }
+}

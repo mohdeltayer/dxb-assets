@@ -1,0 +1,110 @@
+{
+ "story": "2026-12-15-onimusha-way-of-the-sword-free-dlc-ps-plus-trial-capcom",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-15T15:33:30Z",
+   "by": "sonnet-reader-aebd",
+   "hash_read": "167285d47681e37dd908c6040979dda0b463261378bc16de46426d6dd1eb18e4",
+   "claims": 11,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "quantity",
+     "field": "line5",
+     "text": "لمدة خمس ساعات",
+     "why": "The source says the trial lets you play up to 5 hours (最大5時間まで), a cap. The Arabic reads as a fixed five-hour trial.",
+     "fix": ""
+    },
+    {
+     "kind": "quantity",
+     "field": "post_instagram",
+     "text": "تجربة مدتها خمس ساعات",
+     "why": "Same: the source says up to 5 hours (最大5時間まで).",
+     "fix": ""
+    },
+    {
+     "kind": "quantity",
+     "field": "post_threads",
+     "text": "تجربة لمدة خمس ساعات",
+     "why": "Same: the source says up to 5 hours (最大5時間まで).",
+     "fix": ""
+    },
+    {
+     "kind": "meaning",
+     "field": "post_instagram",
+     "text": "وتتوفر تجربة مدتها خمس ساعات لمشتركي PS Plus Premium، وعليها خصم 20% لفترة محدودة",
+     "why": "The pronoun in «وعليها» attaches to the trial, so a reader takes the trial as discounted. The 20 percent sale is on the full game, editions and DLC; the writer should name the game as the subject of the discount.",
+     "fix": ""
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-15T15:34:15Z",
+   "by": "sonnet-reader-a4f9",
+   "hash_read": "f7fff2d89270a11eaa28299a6763c53eace26e98db6a3b397394887b4ce3e83c",
+   "claims": 10,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-15T16:13:20Z",
+   "by": "sonnet-reader-adc1",
+   "hash_read": "f68d6c00f25270a8e36da45c8a37fa0a4e730132e42c504f29341b35cda109f9",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-15T21:45:41Z",
+   "by": "sonnet-reader-oni2-2148",
+   "hash_read": "5235207b9fcba41abe5bb85eb38cb9362eadc3c09bb05eafe7dae0efc8387a0c",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "line1",
+     "text": "درعًا جديدًا",
+     "why": "The source item is a costume (衣装) shaped like armor, and says it changes only Musashi's appearance with no combat effect. In Arabic a game \"درع\" reads as an armor piece with defense stats. Say it is a new outfit / look, not an armor item.",
+     "fix": ""
+    },
+    {
+     "kind": "meaning",
+     "field": "post_instagram",
+     "text": "درعًا جديدًا لموساشي",
+     "why": "Same as line1: the source says the costume is cosmetic only (no combat effect); \"درع\" suggests a gear piece.",
+     "fix": ""
+    },
+    {
+     "kind": "meaning",
+     "field": "post_reel_threads",
+     "text": "درع جديد لموساشي",
+     "why": "Same as line1: cosmetic costume, not an armor piece with stats.",
+     "fix": ""
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-15T21:46:41Z",
+   "by": "sonnet-reader-oni3-2150",
+   "hash_read": "bd5726efd024600edb78f91e66fba0d66ed9cd3bbdcaef18c981aac352feb369",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-bd5726efd024",
+  "hash": "bd5726efd024600edb78f91e66fba0d66ed9cd3bbdcaef18c981aac352feb369",
+  "at": "2026-12-15T21:46:41Z",
+  "by": "sonnet-reader-oni3-2150",
+  "round": 5
+ }
+}

@@ -1,0 +1,128 @@
+{
+ "story": "2026-12-16-guardians-of-the-galaxy-1-3-update-switch-2-eidos-montreal",
+ "state": "held",
+ "rounds": [
+  {
+   "at": "2026-12-16T18:33:14Z",
+   "by": "sonnet-fresh",
+   "file": "cards/2026-12/guardians-of-the-galaxy-1-3-switch-2-reel-v1.mp4",
+   "sha": "0218850a1e6cb62c5edc46851072afc0d0547ab7ac94626038f44978943adf1a",
+   "cap_hash": "e66d6ca03edd96eed32537f91ea396a38a01a58e1b00a086cf17bdc95df8ecd5",
+   "believes": [
+    "Patch 1.3 is out for Marvel's Guardians of the Galaxy on Switch 2",
+    "It improves frame rate in all modes, loading times, LOD at distance and mirrors, and fixes bugs and crashes",
+    "RPG Site reported this from an official announcement"
+   ],
+   "faults": [
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 10.5s",
+     "text": "Burnt-in 'NVIDIA DLSS AI PERFORMANCE BOOST' and 'HDR & wide color gamut' labels in base-game footage",
+     "why": "Old trailer text could be read as part of the patch; the footage is credited as base game, so not blocking.",
+     "owner": "assets"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "label",
+     "severity": "minor",
+     "where": "cover",
+     "text": "Chip تقرير with text citing an official announcement",
+     "why": "Conservative label; the source says Marvel announced it, so it is fine."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-16T18:47:41Z",
+   "by": "sonnet-a463f75a",
+   "file": "cards/2026-12/guardians-of-the-galaxy-1-3-switch-2-reel-v1.mp4",
+   "sha": "f3edde4ac421f31f676e775b2be33f7f82d0e105871e6d417666aba451921324",
+   "cap_hash": "e66d6ca03edd96eed32537f91ea396a38a01a58e1b00a086cf17bdc95df8ecd5",
+   "believes": [
+    "Patch 1.3 for Marvel's Guardians of the Galaxy is now out on Switch 2",
+    "It improves frame rate in all modes, loading times, distant detail and mirrors, and fixes bugs and crashes",
+    "This is reported by RPG Site from an official announcement, not first-hand from Digital Lounge",
+    "The footage is from the base game, not a new trailer"
+   ],
+   "faults": [
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 23.0s",
+     "text": "Burnt-in English subtitle in the footage (Peter Quill I'm putting you and your crew under arrest...)",
+     "why": "Subtitle from the game footage, unrelated to the update; harmless and credited as base game footage.",
+     "owner": "assets"
+    },
+    {
+     "kind": "cover_not_full",
+     "where": "body",
+     "text": "plain ground above and below the trailer at 8.5 s (40%), 19.8 s (27%)",
+     "why": "the body must show the blurred clip behind the trailer, never the plain ground (body_backdrop blur, Mohammad 15 Dec 2026); the viewer cannot clear this (not cleared by the viewer)",
+     "owner": "cover"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 8.5s",
+     "text": "Plain dark ground above and below the trailer window; the blurred clip backdrop is faint",
+     "why": "Code flag body_backdrop: the backdrop reads as near-plain dark at several frames. It does not mislead a viewer about the story."
+    },
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "frame 5.5s",
+     "text": "Credit line: footage from the base game, not the new trailer",
+     "why": "Wording is slightly odd for a patch story but accurate and honest."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-17T11:22:09Z",
+   "by": "sonnet-helper-ad67dd1",
+   "file": "cards/2026-12/guardians-of-the-galaxy-1-3-switch-2-reel-v1.mp4",
+   "sha": "f3edde4ac421f31f676e775b2be33f7f82d0e105871e6d417666aba451921324",
+   "cap_hash": "e66d6ca03edd96eed32537f91ea396a38a01a58e1b00a086cf17bdc95df8ecd5",
+   "believes": [
+    "Patch 1.3 for Marvel's Guardians of the Galaxy has arrived on Switch 2, improving frame rate in all modes, loading times, distant detail and mirrors, and fixing bugs and crashes",
+    "This is reported by RPG Site from an official announcement, not first-hand from the company",
+    "The footage is from the base game, not a new trailer"
+   ],
+   "faults": [
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 20.5s",
+     "text": "English in-game subtitles burnt into the base-game footage",
+     "why": "Source footage subtitles; footage is the right game and honestly credited as base game, so it does not mislead",
+     "owner": "assets"
+    },
+    {
+     "kind": "cover_not_full",
+     "where": "body",
+     "text": "plain ground above and below the trailer at 8.5 s (40%), 19.8 s (27%)",
+     "why": "the body must show the blurred clip behind the trailer, never the plain ground (body_backdrop blur, Mohammad 15 Dec 2026); the viewer cannot clear this (not cleared by the viewer)",
+     "owner": "cover"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "name",
+     "severity": "minor",
+     "where": "cover",
+     "text": "Header and cover say only Guardians",
+     "why": "The game's full name is Marvel's Guardians of the Galaxy (Encore Edition); the Reel's pictures show it clearly, so a viewer is not misled"
+    }
+   ],
+   "result": "held"
+  }
+ ],
+ "held": {
+  "at": "2026-12-17T11:22:09Z",
+  "reason": "footage (assets): English in-game subtitles burnt into the base-game footage; cover_not_full (cover): plain ground above and below the trailer at 8.5 s (40%), 19.8 s (27%)"
+ }
+}

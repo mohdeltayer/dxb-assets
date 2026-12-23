@@ -1,0 +1,130 @@
+# Instagram Story card (Mohammad, 15 Dec 2026): the strongest quick posts also go to Instagram as a Story.
+# One locked 1080x1920 template (templates/storycard.py): the story's official image whole in the upper part, the quick
+# post's own lines large below it, the chip on the certainty ladder, our mark and the source line, all inside the
+# Stories safe area, Dubai type on our indigo ground. Writes cards/story/<YYYY-MM>/<name>.jpg and <name>.json and
+# commits them. A card that fails a layout check is not written. Switch: ops/cadence.json "story_lane" (off until
+# Mohammad says yes); sample=true renders a sample with the switch off (never posted).
+name: story-card
+
+on:
+  workflow_dispatch:
+    inputs:
+      story:
+        description: 'Story id (newsroom/stories/<id>.json)'
+        required: true
+      image:
+        description: 'Official image URL (https); empty = the quick-post image record'
+        required: false
+        default: ''
+      source:
+        description: 'Source name, Arabic first; empty = the quick-post image record'
+        required: false
+        default: ''
+      name:
+        description: 'Output file name (default: the story id); a corrected sample takes its own name'
+        required: false
+        default: ''
+      sample:
+        description: 'true = a sample for Mohammad (allowed with story_lane off)'
+        required: false
+        default: 'false'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: story-card-${{ inputs.story }}
+  cancel-in-progress: false
+
+jobs:
+  card:
+    if: github.repository == 'mohdeltayer/dxb-assets' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    env:
+      STORY: ${{ inputs.story }}
+      IMG_URL: ${{ inputs.image }}
+      IMG_SOURCE: ${{ inputs.source }}
+      SAMPLE: ${{ inputs.sample }}
+      OUT_NAME: ${{ inputs.name }}
+    steps:
+      - name: Guard
+        run: |
+          echo "T0=$(date +%s)" >> "$GITHUB_ENV"
+          printf '%s' "$STORY" | grep -Eq '^[a-z0-9][a-z0-9-]{2,140}$' || { echo "story: lower case letters, digits and dashes"; exit 1; }
+          [ -z "$IMG_URL" ] || printf '%s' "$IMG_URL" | grep -Eq '^https://[^[:space:]]+$' || { echo "image: one https link"; exit 1; }
+          [ "${#IMG_SOURCE}" -le 120 ] || { echo "source too long"; exit 1; }
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout: |
+            templates/storycard.py
+            templates/quickmark.py
+            templates/digi-mark.jpg
+            ops/cadence.json
+            newsroom/quickpost.jsonl
+            newsroom/stories/${{ inputs.story }}.json
+            cards/quick/*/${{ inputs.story }}.json
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Switch
+        run: |
+          on=$(python3 -c "import json;print(json.load(open('ops/cadence.json')).get('story_lane', False))")
+          if [ "$on" != True ] && [ "$SAMPLE" != true ]; then
+            echo "story_lane is off: no Story card (samples only)"; echo "### story_lane off" >> "$GITHUB_STEP_SUMMARY"; exit 1
+          fi
+      - name: Fonts and tools
+        env:
+          FONTS_TOKEN: ${{ secrets.FONTS_TOKEN }}
+        run: |
+          repo="$RUNNER_TEMP/dxb-fonts"; f="$RUNNER_TEMP/dubai-fonts"
+          ( git clone -q --depth 1 "https://x-access-token:${FONTS_TOKEN}@github.com/mohdeltayer/dxb-fonts.git" "$repo" \
+            && mkdir -p "$f" && unzip -q -C -j -o "$repo/dubai.zip" '*.ttf' -d "$f" && rm -rf "$repo" ) & fonts=$!
+          timeout 90 python -m pip install -q --timeout 30 --only-binary :all: pillow==11.0.0 & tools=$!
+          wait $fonts && wait $tools
+          python -c "from PIL import features; assert features.check('raqm'), 'no raqm: Arabic would not shape'"
+          ls "$f"/Dubai-Bold.ttf >/dev/null
+          echo "DUBAI_FONTS=$f" >> "$GITHUB_ENV"
+      - name: Card
+        run: |
+          month=$(date -u +%Y-%m)
+          nm="${OUT_NAME:-$STORY}"
+          printf '%s' "$nm" | grep -Eq '^[a-z0-9][a-z0-9-]{2,160}$' || { echo "name: lower case letters, digits and dashes"; exit 1; }
+          out="cards/story/$month/$nm.jpg"
+          mkdir -p "$RUNNER_TEMP/out/cards/story/$month"
+          args=(--story "$STORY" --out "$RUNNER_TEMP/out/$out" --json "$RUNNER_TEMP/out/${out%.jpg}.json")
+          [ -z "$IMG_URL" ] || args+=(--image "$IMG_URL")
+          [ -z "$IMG_SOURCE" ] || args+=(--source "$IMG_SOURCE")
+          timeout 120 python templates/storycard.py "${args[@]}" || { cat "$RUNNER_TEMP/out/${out%.jpg}.json" 2>/dev/null; exit 1; }
+          echo "OUT=$out" >> "$GITHUB_ENV"
+      - name: Commit
+        run: |
+          git config user.name "dxb-story-card"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python - "$RUNNER_TEMP/out/${OUT%.jpg}.json" <<'PY'
+          import json, os, sys, time, datetime as dt
+          p = sys.argv[1]
+          r = json.load(open(p))
+          r.update({'story': os.environ['STORY'], 'sample': os.environ.get('SAMPLE') == 'true',
+                    'image': 'https://raw.githubusercontent.com/mohdeltayer/dxb-assets/main/' + os.environ['OUT'],
+                    'from': os.environ.get('IMG_URL') or None, 'labels': ['lane:story'],
+                    'run_secs': int(time.time()) - int(os.environ['T0']),
+                    'at': dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')})
+          r['out'] = os.environ['OUT']
+          json.dump(r, open(p, 'w'), ensure_ascii=False, indent=1)
+          PY
+          pushed=no
+          for i in 1 2 3 4 5; do
+            git fetch -q --depth 1 --filter=blob:none origin main && git reset -q --hard origin/main
+            mkdir -p "$(dirname "$OUT")"
+            cp "$RUNNER_TEMP/out/$OUT" "$RUNNER_TEMP/out/${OUT%.jpg}.json" "$(dirname "$OUT")/"
+            git add --sparse -f "$OUT" "${OUT%.jpg}.json"
+            git commit -q -m "Story card: $STORY ($(( $(date +%s) - T0 ))s)" || exit 0
+            git push -q origin HEAD:main && { pushed=yes; break; }
+            sleep $((i * 2))
+          done
+          [ "$pushed" = yes ] || { echo "push failed: the card is not on main"; exit 1; }
+          echo "### $STORY: https://raw.githubusercontent.com/mohdeltayer/dxb-assets/main/$OUT" >> "$GITHUB_STEP_SUMMARY"

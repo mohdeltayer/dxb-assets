@@ -13,7 +13,7 @@ class Default(unittest.TestCase):
     def test_trailer_job_takes_fixed_layout(self):   # Mohammad, 7 Dec 2026: full width 16:9, never cropped, flat bands
         j = {'template': 'trailer', 'shots': S, 'spoken': 'جملة.'}
         self.assertTrue(R.default_layout(j))
-        self.assertEqual((j['layout'], j['showcase_fit'], j['showcase_bg']), ('showcase', 'full', 'flat'))
+        self.assertEqual((j['layout'], j['showcase_fit'], j['showcase_bg']), ('showcase', 'full', R.body_backdrop()))
         self.assertTrue(j['opener'])
 
     def test_blur_never_kept(self):
@@ -21,7 +21,7 @@ class Default(unittest.TestCase):
              'showcase_bg': 'blur'}
         self.assertTrue(R.default_layout(j))
         self.assertEqual(j['showcase_reason'], 'the trailer itself is the news')
-        self.assertEqual(j['showcase_bg'], 'flat')
+        self.assertEqual(j['showcase_bg'], R.body_backdrop())
 
     def test_full_crop_needs_reason(self):
         j = {'template': 'trailer', 'shots': S, 'full_crop': True}
@@ -78,6 +78,22 @@ class Chip(unittest.TestCase):
         self.assertEqual(R.piece_label(j), 'حوار')
         import opener as O
         self.assertEqual(O.kind_text(j), 'مقابلة')
+
+    def test_statement_in_a_post_is_not_an_interview(self):     # nWay closure, 14 Dec 2026
+        j = {'label': 'تقرير', 'template': 'trailer', 'kind_news': 'person', 'story_class': 'trailer',
+             'spoken': 'سيغلق استوديو nWay أبوابه، بحسب موقع IGN. وأكد رئيس الاستوديو ستيف كوروكي الخبر في منشور '
+                       'على LinkedIn، بعد أن أُعلن سحب اللعبة من المتاجر.'}
+        self.assertIsNone(R.piece_label(j))
+        self.assertEqual(j['label'], 'تقرير')
+
+    def test_person_story_told_to_an_outlet_is_hiwar(self):
+        j = {'label': 'تقرير', 'template': 'trailer', 'kind_news': 'person',
+             'spoken': 'قال المخرج لموقع IGN إن اللعبة ستصدر العام المقبل.'}
+        self.assertEqual(R.piece_label(j), 'حوار')
+
+    def test_interview_kind_is_hiwar(self):
+        self.assertEqual(R.piece_label({'label': 'رسمي', 'template': 'trailer', 'kind_news': 'interview',
+                                        'spoken': 'تحدث المنتج عن اللعبة.'}), 'حوار')
 
     def test_hire_without_speech_untouched(self):
         self.assertIsNone(R.piece_label({'label': 'رسمي', 'template': 'people', 'spoken': 'عُيّن رئيسًا للاستوديو.'}))

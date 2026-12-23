@@ -27,6 +27,169 @@ sys.path.insert(0, HERE)
 SECS = 2.5             # the opening, the length of its jingle (Mohammad, 5 Dec 2026: 2 to 3 s)
 FREE = ('مجاني', 'مجانًا', 'مجانا')
 
+# ---------------------------------------------------------------------------------------------------------------------
+# One cover pattern (Mohammad, 12 Dec 2026), behind ops/cadence.json "cover_one_pattern" (false: today's covers exactly).
+# 1 every Reel opens on a cover; 2 one official picture, full screen, edge to edge (no window, card, rounded box, band or
+# blurred copy); 3 one clear subject (the thing the news is about, then a face or character, then the game's best-known
+# scene); 4 cropped to the subject at 2x at most, the face and the art's own logo whole in the frame and in the 3:4 grid
+# window, else the next picture; 5 the hook in the calmest area, a soft shade behind the text only when nothing reads;
+# 6 platform chips one row under the hook; 7 the ladder: story art, the game's wide key or hero art, a trailer frame
+# with a subject facing the camera, the logo on our ground (box art only cropped into its artwork); 8 no second logo;
+# 9 the motion of 5 Dec unchanged.
+# ---------------------------------------------------------------------------------------------------------------------
+COVER_MAX_ZOOM = 2.15   # rule 4 (2.15x for covers only, Mohammad 13 Dec 2026, so portrait box art fills): enlarged at most to fill 9:16; past it, the next picture
+CADENCE = os.path.join(os.path.dirname(HERE), 'ops', 'cadence.json')
+OVER = set()            # picks (by number) that would need more than COVER_MAX_ZOOM to fill: never the cover
+
+
+def one_pattern():
+    """True when ops/cadence.json "cover_one_pattern" is on (env COVER_ONE_PATTERN=1/0 overrides, for tests)."""
+    if TODAY[0]:                                # today's cover after the one pattern gave up (round 2, 13 Dec 2026)
+        return False
+    env = os.environ.get('COVER_ONE_PATTERN')
+    if env in ('0', '1'):
+        return env == '1'
+    try:
+        return bool(json.load(open(CADENCE, encoding='utf-8')).get('cover_one_pattern', False))
+    except Exception:                           # noqa: BLE001  unreadable: the switch is off
+        return False
+
+
+def switch_on():
+    """The cover_one_pattern switch itself, read even after the one pattern gave up for a story (TODAY): no profile and
+    no fallback may draw a cover smaller than the frame while it is on (advisor order, 15 Dec 2026, b; the TGA viewers
+    cover went out as a 16:9 band on our ground after the pattern gave up on the server render)."""
+    env = os.environ.get('COVER_ONE_PATTERN')
+    if env in ('0', '1'):
+        return env == '1'
+    try:
+        return bool(json.load(open(CADENCE, encoding='utf-8')).get('cover_one_pattern', False))
+    except Exception:                           # noqa: BLE001
+        return False
+
+
+def ladder_tier(kind):
+    """The rung of the cover ladder a cover source sits on (rule 7): 0 the story's own official art (the person's
+    photo, the DLC's or event's own art, the story's official picture); 1 the game's wide key art or hero art; 2 a
+    portrait capsule or store box art (cropped into its artwork only)."""
+    k = str(kind).lower()
+    if k.startswith(('person photo', 'story image', 'event art')) or ('(official)' in k and not k.startswith('key art')):
+        return 0
+    if 'portrait' in k or 'store hero' in k:
+        return 2
+    return 1
+
+
+RUNG_NAMES = {0: 'story art', 1: 'wide key art', 2: 'box art cropped', 3: 'trailer frame', 4: 'logo on our ground'}
+
+
+def unbox(path):
+    """Box art cropped into its artwork (rule 7): a platform banner or a plain strip along an edge (a near-uniform colour
+    across most of the row or column, with a clear edge where the artwork starts) is cut away, at most 20% a side.
+    A copy beside the file, else the path itself; never raises."""
+    try:
+        import numpy as np
+        from PIL import Image
+        im = Image.open(path).convert('RGB')
+        w0, h0 = im.size
+        sm = np.asarray(im.resize((200, max(2, round(h0 * 200 / w0)))), dtype=np.int16)
+        h, w = sm.shape[:2]
+
+        def strip(lines):                        # lines: rows (or columns) from the edge inwards, each [n, 3]
+            n = 0
+            ref = None
+            for ln in lines[:int(len(lines) * 0.2)]:
+                med = np.median(ln, axis=0)
+                share = float((np.abs(ln - med).max(axis=1) <= 18).mean())
+                if share < 0.75 or (ref is not None and np.abs(med - ref).max() > 24):
+                    break
+                ref = med if ref is None else ref
+                n += 1
+            if n < max(2, round(0.02 * len(lines))) or n >= len(lines) * 0.2:
+                return 0
+            nxt = np.median(lines[n], axis=0)    # a band, not sky: the artwork starts with a clear edge
+            return n if np.abs(nxt - ref).mean() > 30 else 0
+        t = strip([sm[y] for y in range(h)])
+        b = strip([sm[y] for y in range(h - 1, -1, -1)])
+        l = strip([sm[:, x] for x in range(w)])
+        r = strip([sm[:, x] for x in range(w - 1, -1, -1)])
+        if not (t or b or l or r):
+            return path
+        k = w0 / w
+        box = (round(l * k), round(t * k), w0 - round(r * k), h0 - round(b * k))
+        out = os.path.splitext(path)[0] + '-unbox.png'
+        im.crop(box).save(out)
+        print(f'opener: box art cropped into its artwork: {os.path.basename(path)} {box}', flush=True)
+        return out
+    except Exception:                            # noqa: BLE001
+        return path
+
+
+def fill_crop(im, focus, W, H, ytop=0.3):
+    """The picture filling W x H at its own scale (no window, no band): (crop, scale)."""
+    from PIL import Image
+    k = max(W / im.width, H / im.height)
+    im = im.resize((max(W, round(im.width * k)), max(H, round(im.height * k))), Image.LANCZOS)
+    x, y = round((im.width - W) * focus), round((im.height - H) * ytop)
+    return im.crop((x, y, x + W, y + H)), k
+
+
+def place_one(im, focus, out, n):
+    """Rule 2 (12 Dec 2026): the cover picture filling 9:16 edge to edge, cropped at `focus`: never whole in a window,
+    a rounded box, a band or on a blurred copy of itself. Past COVER_MAX_ZOOM the pick goes into OVER (rule 4: the next
+    picture). Writes `out`, returns it."""
+    import reel
+    crop, k = fill_crop(im, focus, reel.W, reel.H)
+    SCALES[n] = round(k, 2)
+    if k > COVER_MAX_ZOOM + 1e-6:
+        OVER.add(n)
+    crop.save(out)
+    return out
+
+
+def grid_problems(frame):
+    """Rule 4: every face the detectors find in the placed 9:16 cover whole inside the 3:4 grid window (the grid tile);
+    [] when all are, or when the detectors cannot run."""
+    import framepick as FP
+    import reel
+    try:
+        det = FP.detect([frame])[0]
+    except Exception:                            # noqa: BLE001
+        return []
+    faces = list(det.get('faces') or []) + ([tuple(det['face'][:4])] if det.get('face') and len(det['face']) == 4 else [])
+    g0, g1 = reel.GRID_TOP / reel.H, (reel.GRID_TOP + reel.W * 4 // 3) / reel.H
+    out = []
+    for f in faces:
+        if (f[3] - f[1]) < 0.03:                 # a face in a crowd, not the subject
+            continue
+        if f[0] < 0.004 or f[2] > 0.996 or f[1] < 0.004 or f[3] > 0.996:
+            out.append('a face cut by the frame')
+            break
+        if f[1] < g0 - 0.002 or f[3] > g1 + 0.002:
+            out.append('a face outside the 3:4 grid window')
+            break
+    return out
+
+
+def logo_problems(boxes):
+    """Rule 4: the art's own logo (text read on the art, in the crop's coordinates, unclipped) whole inside the frame
+    and inside the 3:4 grid window, or wholly outside the frame. [] when it is."""
+    import reel
+    g0, g1 = reel.GRID_TOP / reel.H, (reel.GRID_TOP + reel.W * 4 // 3) / reel.H
+    out = []
+    for x0, y0, x1, y1 in boxes:
+        if y1 - y0 < 0.012:                      # small print (a rating line, a legal line): not the logo
+            continue
+        inside = x0 >= -0.002 and x1 <= 1.002 and y0 >= -0.002 and y1 <= 1.002
+        outside = x1 <= 0 or x0 >= 1 or y1 <= 0 or y0 >= 1
+        if not inside and not outside:
+            out.append('the art\'s logo cut by the frame')
+            break
+        if inside and (y0 < g0 or y1 > g1):
+            out.append('the art\'s logo outside the 3:4 grid window')
+            break
+    return out
+
 
 def kind_text(job):
     """The news kind in a few words, from the label and the story kind."""
@@ -223,6 +386,7 @@ def _tidy(v):
     t = '\n'.join(' '.join(ln.split()) for ln in str(v).split('\n') if ln.strip())
     t = re.sub(r'^[\u0621-\u064A]+\s*:\s*', '', t)
     t = re.sub(r'(^|\s)لـ\s*(?=[A-Za-z])', r'\1للعبة ', t)   # «لـ Marvel's» flips at a line end (5 Dec 2026)
+    t = re.sub(r'(^|\s)([وفبك])ـ?(?=[A-Za-z])', r'\1\2 ', t)   # «وXbox» flips on screen: «و Xbox» (13 Dec 2026: a glued prefix crashed the Rayman cover)
     if re.match(r'[A-Za-z&]', t):
         t = 'لعبة ' + t
     return t
@@ -249,6 +413,11 @@ def hook_forms(job, opt):
                 print(f'opener: {f[0]} «{t[:60]}» opens on a number; passed over (write it to open on a word)', flush=True)
                 continue
             out.append((f[0], t))
+    if not out and job.get('headline') and full and full[0] != 'headline':
+        t = _tidy(job['headline'])              # every form opened on a digit (14 Dec 2026: Silksong 253k, Path of Exile
+        if not re.match(r'[0-9]', t):           # 2 958k went out with the bare kind word «أرقام»): the headline next
+            print('opener: every hook form opens on a number; the headline takes the cover', flush=True)
+            out.append(('headline', t))
     return out
 
 
@@ -532,7 +701,7 @@ def cover_hook(job, opt=None, probe=None, room=None):
                          f'{HOOK_SIZE} px and is never cut; write a shorter "hook_short" (' + ' | '.join(tried) + ')')
 
 
-def card_png(job, opt, path, strength=1.0, shift=0):
+def card_png(job, opt, path, strength=1.0, shift=0, shade=False):
     """The text layer straight on the picture: the kind line large in the theme accent, the game and the key fact in
     ink, the source in body grey, the azure chip and the play mark at the top; a soft shadow under each row and a light
     gradient behind the block only. Everything inside the 3:4 grid window and clear of the Reels icon corner.
@@ -554,6 +723,8 @@ def card_png(job, opt, path, strength=1.0, shift=0):
     rows = {f'hook{i}': (t, hsz, 'Bold') for i, t in enumerate(hl[:3])}
     import platchips as PC                          # platform chips under the hook (Mohammad, 4 Dec 2026): from the job's
     plats = PC.cover(PC.names(job))                 # "platforms" only, never guessed; four at most, one row (20:30 Dubai, 2)
+    if one_pattern():                               # chips on every cover or on none (Mohammad, 13 Dec 2026): most jobs
+        plats = []                                  # carry no platform list, so none on the cover; the body keeps them
     if plats and PC.fits(plats, room):
         rows['plat'] = ('', PC.row_height(plats), 'chips')
     for k, t in texts.items():
@@ -588,6 +759,11 @@ def card_png(job, opt, path, strength=1.0, shift=0):
         if k != 'plat':
             md.text((W - R, y), t, font=A.F(rows[k][2], rows[k][1]), anchor='rs', fill=255,
                     **(dict(stroke_width=EDGE, stroke_fill=255) if k.startswith('hook') else {}), **G.AR)
+    if shade:                                      # rule 5 (12 Dec 2026, one cover pattern): no calm area reads, so a soft
+        sm_ = mask.resize((W // 4, H // 4)).filter(ImageFilter.MaxFilter(9)).filter(ImageFilter.GaussianBlur(12))
+        sh_ = Image.new('RGBA', (W, H), (0, 0, 0, 255))   # shade behind the text only, never across the whole picture
+        sh_.putalpha(sm_.resize((W, H), Image.BILINEAR).point(lambda v: int(min(150, v * 0.9))))
+        im.alpha_composite(sh_)
     strength = 1.0                                 # one soft shadow on the letters, as agreed on 1 Dec 2026
     soft = mask.filter(ImageFilter.MaxFilter(9)).filter(ImageFilter.GaussianBlur(int(10 + 6 * strength)))
     sh = Image.new('RGBA', (W, H), (0, 0, 0, 255)); sh.putalpha(soft.point(lambda v: int(min(255, v * (0.8 + 0.4 * strength)))))
@@ -608,7 +784,15 @@ def card_png(job, opt, path, strength=1.0, shift=0):
     if placed[-1][2] > reel.GRID_TOP + W * 4 // 3 or top < reel.GRID_TOP:
         raise ValueError('opener: text outside the 3:4 grid window')
     im.save(path)
-    return path, (L, top, W - R, placed[-1][2] + 20)
+    x0_ = L
+    if one_pattern():                              # rule 5 (12 Dec 2026): the text's own width, right-aligned, so a face on
+        wid = [probe.textlength(t, font=A.F(rows[k][2], rows[k][1]), **G.AR) for k, t, _ in placed if k != 'plat']
+        if plats and 'plat' in rows:               # the left of a short hook is not counted as under it
+            fc_ = A.F('Bold', PC.CHIP)
+            wid += [sum(probe.textlength(nm, font=fc_) + 36 for nm in row) + PC.GAP * (len(row) - 1)
+                    for row in PC._rows(plats)]
+        x0_ = max(L, int(W - R - max(wid + [0]) - 24))
+    return path, (x0_, top, W - R, placed[-1][2] + 20)
 
 
 MOTION_FPS = 8
@@ -866,8 +1050,10 @@ def band_frame(im, out):
     picture place, never a blur of itself (Mohammad, 10 Dec 2026, rule 10)."""
     from PIL import Image
     import fast_ar as A
-    g = A._waves(W, H, 'stylized', seed=7).convert('RGB')
-    k = min(W / im.width, 1.5)
+    import reel
+    W, H = reel.W, reel.H                       # the module had no W/H: NameError, the Reel went out with no cover
+    g = A._waves(W, H, 'stylized', seed=7).convert('RGB')   # (007, Humankind II, Lords of the Fallen II, Game Pass,
+    k = min(W / im.width, 1.5)                              # The Witcher 4 wishlists; fixed 13 Dec 2026)
     fw, fh = round(im.width * k), round(im.height * k)
     fr = im.resize((fw, fh), Image.LANCZOS)
     g.paste(fr, ((W - fw) // 2, 580 if fh <= 620 else max(520, (H - fh) // 2)))
@@ -1033,6 +1219,11 @@ def cover_sources(job, upath, tmp):
         if out:
             return out
     art_dir = os.path.join(upath, 'art')
+    if one_pattern() and is_people(job):         # round 2, 3e (13 Dec 2026): a people story looks for the person's
+        for u, f in person_page_photos(job, art_dir):   # official photo on its primary page before the game art
+            add('person photo (primary page)', f, u)
+        if out:
+            return with_screens(job, fresh_only(job, out))
     kind_ = art_subject(job)                    # the image comes from the thing the story is about (Mohammad, 7 Dec
     if kind_:                                   # 2026): a DLC, update, edition or event uses its own official art first
         for it in job.get('footage') or []:
@@ -1091,8 +1282,76 @@ def cover_sources(job, upath, tmp):
     for app in apps[:1]:
         u = arts[app]['hero']
         add('key art (Steam hero)', FP.fetch(u, art_dir), u)
+    if one_pattern():                           # rule 7 (12 Dec 2026): story art, then the wide key or hero art, then box
+        out = sorted(out, key=lambda c: ladder_tier(c[0]))   # art (cropped into its artwork); the order inside a rung kept
+        return with_screens(job, fresh_only(job, out))
     return fresh_only(job, out)
 
+
+def with_screens(job, out):
+    """Round 2 (13 Dec 2026, 3b and 3c): after the art, the game's official Steam screenshots, so a cover whose art fails
+    (a cut logo, no subject the detectors find, a face under the hook) tries another official picture of the same game
+    before it falls back. Never ahead of the art; a screenshot already in the list is not added twice."""
+    have = {u for _, _, u in out if u}
+    try:
+        extra = [c for c in steam_screens(job) if c[2] not in have]
+    except Exception as e:                       # noqa: BLE001
+        print(f'opener: steam screenshots: {type(e).__name__}', flush=True)
+        extra = []
+    if extra:
+        print(f'opener: {len(extra)} official Steam screenshot(s) after the art', flush=True)
+    return list(out) + extra
+
+
+def is_people(job):
+    """A story about a person (people kind, a person on the job, or a person window)."""
+    return bool(job.get('subject_person') or job.get('person') or (job.get('person_window') or {}).get('name')
+                or str(job.get('story_class') or job.get('template') or '').lower() in ('people', 'person'))
+
+
+def person_page_photos(job, art_dir, limit=10):
+    """[(url, path)] pictures on the story's official primary pages that show one clear face, 600 px wide or more
+    (round 2, 13 Dec 2026, 3e). Only official pages (publisher, platform, store, the studio's own site in the job's
+    "person_pages"); never another outlet's photography."""
+    import urllib.parse
+    import urllib.request
+    import framepick as FP
+    pages = list(job.get('person_pages') or [])
+    sid = job.get('story')
+    p = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'newsroom', 'stories', f'{sid}.json')
+    try:
+        story = json.load(open(p, encoding='utf-8')) if sid and os.path.exists(p) else {}
+    except ValueError:
+        story = {}
+    official = tuple(FP.OFFICIAL_PAGES) + STORY_PAGES
+    for src in story.get('sources') or []:
+        u = src.get('url') if isinstance(src, dict) else None
+        if u and src.get('role') in (None, 'primary') and any(h in u for h in official):
+            pages.append(u)
+    out = []
+    for pg in dict.fromkeys(pages):
+        try:
+            req = urllib.request.Request(pg, headers={'User-Agent': 'Mozilla/5.0 (DigitalLounge render)'})
+            html = urllib.request.urlopen(req, timeout=8).read(800000).decode('utf-8', 'ignore')
+        except Exception:                        # noqa: BLE001
+            continue
+        srcs = re.findall(r'<img[^>]+src=["\']([^"\']+\.(?:jpe?g|png|webp)[^"\']*)', html, re.I)
+        for u in list(dict.fromkeys(urllib.parse.urljoin(pg, x.replace('&amp;', '&')) for x in srcs))[:limit]:
+            f = FP.fetch(u, art_dir)
+            try:
+                from PIL import Image
+                if not f or Image.open(f).size[0] < 600:
+                    continue
+                det = FP.detect([f])[0]
+            except Exception:                    # noqa: BLE001
+                continue
+            if det.get('face'):
+                out.append((u, f))
+        if out:
+            break
+    if out:
+        print(f'opener: {len(out)} official photo(s) of the person on the story\'s primary page', flush=True)
+    return out[:3]
 
 STORY_IMAGE_MIN_W = 1000     # a story picture narrower than this reads soft on the 1080-wide cover
 STORY_PAGES = ('blog.playstation.com', 'news.xbox.com', 'nintendo.com', 'store.steampowered.com',
@@ -1143,6 +1402,8 @@ def fresh_only(job, out, days=14, bits=10):
     one, is left out; with every candidate used, [] (the cover then comes from a clean trailer frame)."""
     import framepick as FP
     used = FP.recent_covers(job.get('game'), days) if job.get('game') else []
+    if used:                                    # a rebuild of the same story keeps its own art; only other stories' covers
+        used = [u for u in used if not job.get('name') or u.get('name') != job.get('name')]   # count (13 Dec 2026)
     other = [] if job.get('cover_repeat_ok') else FP.recent_covers_all(1, skip_game=job.get('game'))
     if other:                                   # guard 3 (order 9 Dec 2026): never the same art on two covers within 24 hours,
         def _taken(path, url):                  # whatever the game; with no other official art, reuse is allowed
@@ -1173,7 +1434,174 @@ def fresh_only(job, out, days=14, bits=10):
               + '; '.join(k for k, _, _ in gone) + (' left out' if keep else ' left out; the cover comes from a trailer frame'),
               flush=True)
         job['cover_repeat_skipped'] = [k for k, _, _ in gone]
+    if gone and not keep and one_pattern():     # round 2, 3c (Mohammad, 13 Dec 2026): the repeat rule never bars a game's
+        shots = steam_screens(job)               # only official art: a different official picture of the same game first
+        if shots:                                # (Steam screenshots, the store's own), else the art itself again
+            print(f'opener: key art used lately; {len(shots)} official screenshot(s) of the game instead', flush=True)
+            return shots
+        print('opener: key art used lately and no other official picture; the art is used again (never the logo)',
+              flush=True)
+        job['cover_repeat_reuse'] = True
+        return gone
     return keep
+
+
+def logo_box(art, logo, focus, min_inliers=12):
+    """Where the game's own logo sits in `art`, by its shape (round 2, 13 Dec 2026, 3d: a stylised METRO logo was cut at
+    the edge and the text reader did not see it): ORB features of the official logo picture (transparent PNG, put on
+    grey) matched into the art, a RANSAC homography, the logo's corners mapped. Returns (x0, y0, x1, y1) in the cover
+    crop's coordinates (0..1, unclipped: below 0 or above 1 is outside the frame), or None when it is not found."""
+    if not logo or not os.path.exists(logo):
+        return None
+    try:
+        import cv2
+        import numpy as np
+        import reel
+        from PIL import Image
+        lg = Image.open(logo).convert('RGBA')
+        g = Image.new('RGBA', lg.size, (128, 128, 128, 255))
+        g.alpha_composite(lg)
+        im = Image.open(art).convert('RGB')
+        iw, ih = im.size
+        q = 1200 / max(iw, ih) if max(iw, ih) > 1200 else 1.0
+        a_ = cv2.cvtColor(np.asarray(im.resize((round(iw * q), round(ih * q)))), cv2.COLOR_RGB2GRAY)
+        l0 = np.asarray(g.convert('L'))
+        best = None
+        for frac in (0.25, 0.45, 0.7):           # the logo at a few sizes against the art (ORB covers about 4x each)
+            lw = max(60, round(a_.shape[1] * frac))
+            lgs = cv2.resize(l0, (lw, max(12, round(l0.shape[0] * lw / l0.shape[1]))))
+            orb = cv2.ORB_create(nfeatures=1500)
+            k1, d1 = orb.detectAndCompute(lgs, None)
+            k2, d2 = orb.detectAndCompute(a_, None)
+            if d1 is None or d2 is None or len(k1) < 8 or len(k2) < 8:
+                continue
+            m = sorted(cv2.BFMatcher(cv2.NORM_HAMMING, crossCheck=True).match(d1, d2), key=lambda x: x.distance)[:300]
+            if len(m) < min_inliers:
+                continue
+            src = np.float32([k1[x.queryIdx].pt for x in m]).reshape(-1, 1, 2)
+            dst = np.float32([k2[x.trainIdx].pt for x in m]).reshape(-1, 1, 2)
+            Hm, msk = cv2.findHomography(src, dst, cv2.RANSAC, 6.0)
+            n_in = int(msk.sum()) if msk is not None else 0
+            if Hm is None or n_in < min_inliers or (best and n_in <= best[0]):
+                continue
+            h_, w_ = lgs.shape
+            c = cv2.perspectiveTransform(np.float32([[0, 0], [w_, 0], [w_, h_], [0, h_]]).reshape(-1, 1, 2), Hm)
+            xs, ys = c[:, 0, 0] / q / iw, c[:, 0, 1] / q / ih
+            bw, bh = xs.max() - xs.min(), ys.max() - ys.min()
+            if not (0.03 < bw < 1.2 and 0.01 < bh < 1.0):   # a degenerate fit is not a logo
+                continue
+            best = (n_in, (float(xs.min()), float(ys.min()), float(xs.max()), float(ys.max())))
+        if not best:
+            return None
+        W, H = reel.W, reel.H
+        k = max(W / iw, H / ih)
+        sw, sh = max(W, round(iw * k)), max(H, round(ih * k))
+        x_, y_ = round((sw - W) * focus), round((sh - H) * 0.3)
+        a0, b0, a1, b1 = best[1]
+        return ((a0 * sw - x_) / W, (b0 * sh - y_) / H, (a1 * sw - x_) / W, (b1 * sh - y_) / H)
+    except Exception as e:                       # noqa: BLE001  no reading: the other checks stand
+        print(f'opener: logo shape match: {type(e).__name__}: {e}', flush=True)
+        return None
+
+
+def logo_blobs(path, side=600):
+    """Bright, near-white lettering blobs (a logo's lettering is most often white or pale on the art): connected areas of
+    bright, unsaturated pixels joined horizontally, between 3% and 25% of the picture's height, at least 8% of its width,
+    with edges inside (letters, not a cloud). (x0, y0, x1, y1) in 0..1. Round 2, 13 Dec 2026, 3d."""
+    import cv2
+    import numpy as np
+    from PIL import Image
+    im = Image.open(path).convert('RGB')
+    q = side / max(im.size)
+    a = np.asarray(im.resize((max(1, round(im.width * q)), max(1, round(im.height * q)))))
+    H, W = a.shape[:2]
+    hsv = cv2.cvtColor(a, cv2.COLOR_RGB2HSV)
+    m = ((hsv[..., 2] > 205) & (hsv[..., 1] < 60)).astype('uint8') * 255
+    edges = cv2.Canny(cv2.cvtColor(a, cv2.COLOR_RGB2GRAY), 80, 200)
+    k = cv2.getStructuringElement(cv2.MORPH_RECT, (max(3, W // 60), 3))
+    mj = cv2.morphologyEx(m, cv2.MORPH_CLOSE, k)
+    n, lab, st, _ = cv2.connectedComponentsWithStats(mj)
+    out = []
+    for i in range(1, n):
+        x, y, w, h, area = st[i]
+        if not (0.03 * H <= h <= 0.25 * H and w >= 0.15 * W and w >= 1.5 * h):
+            continue
+        fill = m[y:y + h, x:x + w].mean() / 255
+        edens = edges[y:y + h, x:x + w].mean() / 255
+        if 0.2 <= fill <= 0.8 and edens >= 0.08:
+            out.append((x / W, y / H, (x + w) / W, (y + h) / H))
+    return out
+
+
+def lettering_safe_focus(art, ww, focus):
+    """The nearest crop position (0..1 across the art) whose 9:16 window `ww` wide cuts none of the art's lettering
+    blobs (logo_blobs): each one whole inside the window or wholly outside it. The focus unchanged when it already is,
+    or when no position is clean (the check after the crop then turns the picture down)."""
+    try:
+        rows = logo_blobs(art)
+    except Exception:                            # noqa: BLE001
+        return focus
+    if not rows:
+        return focus
+
+    def clean(f):
+        x0 = f * (1 - ww)
+        x1 = x0 + ww
+        return all(b[2] <= x0 or b[0] >= x1 or (b[0] >= x0 and b[2] <= x1) for b in rows)
+    if clean(focus):
+        return focus
+    steps = [i / 40 for i in range(41)]
+    ok = [f for f in steps if clean(f)]
+    if not ok:
+        return focus
+    f2 = min(ok, key=lambda f: abs(f - focus))
+    print(f'opener: crop moved from {focus:.2f} to {f2:.2f} so the art\'s lettering is whole or out of the frame',
+          flush=True)
+    return f2
+
+def blobs_in_crop(art, focus):
+    """logo_blobs of `art` mapped into the cover crop's coordinates (unclipped), as the crop place_one makes."""
+    try:
+        import reel
+        from PIL import Image
+        iw, ih = Image.open(art).size
+        W, H = reel.W, reel.H
+        k = max(W / iw, H / ih)
+        sw, sh = max(W, round(iw * k)), max(H, round(ih * k))
+        x_, y_ = round((sw - W) * focus), round((sh - H) * 0.3)
+        return [((a0 * sw - x_) / W, (b0 * sh - y_) / H, (a1 * sw - x_) / W, (b1 * sh - y_) / H)
+                for a0, b0, a1, b1 in logo_blobs(art)]
+    except Exception as e:                       # noqa: BLE001
+        print(f'opener: lettering check: {type(e).__name__}: {e}', flush=True)
+        return []
+
+
+def steam_screens(job, n=4):
+    """[(kind, path, url)] the game's official Steam screenshots (1920 wide), for the cover when its key art was used
+    lately (round 2, 13 Dec 2026, 3c). [] when the store cannot be read."""
+    import urllib.request
+    import framepick as FP
+    apps = [int(it['steam']) for it in job.get('footage') or [] if isinstance(it, dict) and it.get('steam')]
+    if not apps:
+        a = steam_app(job.get('game_short') or job.get('game')) or steam_app(job.get('game'))
+        apps = [int(a)] if a else []
+    out = []
+    for app in apps[:1]:
+        try:
+            req = urllib.request.Request(f'https://store.steampowered.com/api/appdetails?appids={app}&filters=screenshots',
+                                         headers={'User-Agent': 'Mozilla/5.0'})
+            d = json.load(urllib.request.urlopen(req, timeout=15)).get(str(app), {})
+            shots = (d.get('data') or {}).get('screenshots') or []
+        except Exception as e:                   # noqa: BLE001
+            print(f'opener: steam screenshots for {app}: {type(e).__name__}', flush=True)
+            shots = []
+        art_dir = os.path.join(tempfile.gettempdir(), 'cover-screens')
+        for sh in shots[:n]:
+            u = sh.get('path_full')
+            f = FP.fetch(u, art_dir) if u else None
+            if f and os.path.exists(f):
+                out.append(('screenshot (Steam, official)', f, u))
+    return out
 
 
 def art_rank(v, shift):
@@ -1184,7 +1612,7 @@ def art_rank(v, shift):
             v.get('subject') in ('face', 'figure'), bool(v.get('ok')))
 
 
-def hook_shift(frame, box, verify=None, logos=()):
+def hook_shift(frame, box, verify=None, logos=(), low=False):
     """Pixels to move the hook block down (7 Dec 2026, 2): the calmest band in the upper half, never across a face or
     read text. Detail is measured as edge strength under the block (a logo, a face, a busy figure all score high);
     0 keeps the hook under the chip. None when every place in the upper half crosses a face."""
@@ -1216,6 +1644,8 @@ def hook_shift(frame, box, verify=None, logos=()):
     edges = Image.open(frame).convert('L').resize((W // 4, H // 4)).filter(ImageFilter.FIND_EDGES)
     x0, y0, x1, y1 = box
     limit = min(int(H * HOOK_HALF), reel.GRID_TOP + W * 4 // 3) - 10
+    if low:                                     # rule 5 (12 Dec 2026, one cover pattern): the calmest area anywhere in the
+        limit = reel.GRID_TOP + W * 4 // 3 - 10 # 3:4 grid window, the lower part too when the face fills the upper part
     cands = []
     for s in range(0, max(1, limit - int(y1)) + 1, 20):
         hit = lambda os_: [o for o in os_ if o[0] * W < x1 and o[2] * W > x0 and o[1] * H < y1 + s and o[3] * H > y0 + s]
@@ -1316,6 +1746,10 @@ def logo_file(job, upath, tmp):
     m = re.match(r'steam:(\d+)', str(job.get('footage_source') or ''))
     if m and int(m.group(1)) not in apps:
         apps.append(int(m.group(1)))
+    if not apps and one_pattern():              # rung 4 (12 Dec 2026): the game's own logo, from the app the store names
+        a_ = steam_app(job.get('game_short') or job.get('game')) or steam_app(job.get('game'))
+        if a_:
+            apps.append(int(a_))
     for app in apps[:2]:
         for k_, url in enumerate(FP.steam_assets(app)['logo']):   # the store's own asset list first (hashed paths)
             try:
@@ -1391,8 +1825,34 @@ def designed_cover(job, upath, box, tmp, ground=None, logo=None):
     return out
 
 
+class TodayCover(Exception):
+    """Round 2, 2 (Mohammad, 13 Dec 2026): no official picture met the full-screen rule; the cover is today's."""
+
+
+TODAY = [False]          # True while today's cover is built after the one pattern gave up (one_pattern() reads False)
+
+
 def build(job, upath, video, resolved=None):
-    """Join the opening card ahead of the finished Reel `video` (in place). Returns a note for the log."""
+    """Join the opening card ahead of the finished Reel `video` (in place). Returns a note for the log. With the one
+    pattern on and no picture meeting it, today's cover for that story (never the name on our ground while an official
+    picture exists; round 2, 13 Dec 2026)."""
+    try:
+        return _build(job, upath, video, resolved)
+    except TodayCover as e:
+        print(f'opener: no picture met the full-screen rule ({str(e)[:300]}); today\'s cover for this story', flush=True)
+        TODAY[0] = True
+        try:
+            note = _build(job, upath, video, resolved)
+        finally:
+            TODAY[0] = False
+        job['cover_rung'] = "today's cover (fallback)"
+        job['cover_rule4'] = 'not met: ' + str(e)[:300]
+        job['cover_fallback'] = 'today'
+        return note
+
+
+def _build(job, upath, video, resolved=None):
+    """One cover build (see build)."""
     import reel
     global FORCE_WHOLE
     SCALES.clear()
@@ -1402,6 +1862,8 @@ def build(job, upath, video, resolved=None):
         job['game_short'] = next((str(x) for x in job['game_short'] if x), '') or None
     opt = job['opener'] if isinstance(job.get('opener'), dict) else {}
     secs = float(opt.get('secs') or SECS)
+    import hookfirst as HF                          # samples only (22 Dec 2026): nothing without job["hook_first"]
+    hf = HF.spec(job)
     shots = [list(s) for s in (resolved or job.get('shots') or []) if isinstance(s, (list, tuple)) and len(s) > 2
              and not str(s[0]).startswith(('showcards/', 'numbers/'))   # never one of our cards (2 Dec 2026)
              and (str(s[0]).lower().endswith(('.mp4', '.mov', '.mkv', '.webm', '.m4v')) and isinstance(s[1], (int, float))
@@ -1417,16 +1879,146 @@ def build(job, upath, video, resolved=None):
     W, H = reel.W, reel.H
     tmp = tempfile.mkdtemp(prefix='opener-')
     try:
-        png, box = card_png(job, opt, f'{tmp}/card.png')
+        png, box = HF.card(job, f'{tmp}/card.png') if hf else card_png(job, opt, f'{tmp}/card.png')
         picks = []                                  # the cover frame: framed by the frame rules, then readable
         import framepick as FP                      # (image and scene selection, Mohammad, 3 Dec 2026)
         from PIL import Image
-        mask = FP.mask_from(png)
+        mask = FP.mask_from(HF.mask_card(job, f'{tmp}/hf-mask.png') if hf else png)
         cands = []                                  # frames from the footage, only when no key art exists (7 Dec 2026)
         ka_src = [] if opt.get('cover_footage') else cover_sources(job, upath, tmp)
         ka_first = bool(ka_src)
         if ka_first:
             print('opener: cover sources: ' + '; '.join(f'{k} ({os.path.basename(p)})' for k, p, _ in ka_src), flush=True)
+        one = one_pattern()                         # the one cover pattern (Mohammad, 12 Dec 2026)
+        OVER.clear()
+        logo_png = [None]                           # the game's logo picture, read once when a crop needs it (3d)
+        rejected = []                               # (source, why) of every picture rule 4 turned down
+        def place(src, focus, n_):                  # the 9:16 frame of `src` at `focus`, written as f{n_}.png
+            fr_ = f'{tmp}/f{n_}.png'
+            im_ = Image.open(src).convert('RGB')
+            iw_, ih_ = im_.size
+            k_ = max(W / iw_, H / ih_)
+            SCALES[n_] = round(k_, 2)               # the enlargement, read by the quality step (Mohammad, 8 Dec 2026)
+            if one:                                 # rule 2 (12 Dec 2026): the picture fills the cover edge to edge
+                return place_one(im_, focus, fr_, n_)
+            if switch_on():                         # (15 Dec 2026, b) the switch on: full screen on every path, the
+                return place_one(im_, focus, fr_, n_)   # today fallback included; past 2.15x the pick goes to OVER (the
+                                                    # next picture), never a band, a box or a window
+            if n_ >= 200 and (k_ > MAX_ENLARGE or FORCE_WHOLE):   # key art past 1.5x (or the job asks) is shown whole and
+                whole_art(im_, fr_, focus)          # smaller in its own frame on its blurred copy (8 Dec 2026)
+                cw_ = round(ih_ * 0.8) if iw_ / ih_ > 1.3 else iw_
+                SCALES[n_] = round(min(MAX_ENLARGE, 1000 / cw_, 1050 / ih_), 2)
+                WHOLE.add(n_)
+                return fr_
+            if n_ < 200 and k_ > MAX_FOOTAGE_FILL:   # rule 10 (10 Dec 2026): never a footage crop past 2x
+                SCALES[n_] = band_frame(im_, fr_)
+                WHOLE.add(n_)
+                print(f'opener: frame {n_} would need {k_:.2f}x to fill 9:16: shown whole in the band layout', flush=True)
+                return fr_
+            im_ = im_.resize((max(W, round(iw_ * k_)), max(H, round(ih_ * k_))), Image.LANCZOS)
+            x_, y_ = round((im_.width - W) * focus), round((im_.height - H) * 0.3)
+            im_.crop((x_, y_, x_ + W, y_ + H)).save(fr_)
+            return fr_
+
+        def clear_of(src, focus, mask_):            # the judge on the same crop with our text moved down by s px
+            iw_, ih_ = Image.open(src).size
+            k_ = max(W / iw_, H / ih_)
+            if not one and (k_ > MAX_ENLARGE or FORCE_WHOLE):   # shown whole below the hook (whole_art): only blur under our text
+                return lambda s: True               # (a footage frame past 2x is shown whole too: band_frame)
+            sw, shh = max(W, round(iw_ * k_)), max(H, round(ih_ * k_))
+            x_, y_ = round((sw - W) * focus), round((shh - H) * 0.3)
+            win_ = (x_ / sw, y_ / shh, (x_ + W) / sw, (y_ + H) / shh)
+            def ok(s):
+                m = Image.new('L', mask_.size, 0)
+                m.paste(mask_.crop((0, 0, mask_.width, mask_.height - s)), (0, s))
+                why = FP.judge(src, win_, m, text=False, cover=True)['why']
+                return not any(w in ('face under our text', 'figure under our text') for w in why)
+            return ok
+
+        def art_logos(src, focus, raw=False):       # the words read on the art itself, in the crop's coordinates
+            iw_, ih_ = Image.open(src).size
+            k_ = max(W / iw_, H / ih_)
+            if k_ > MAX_ENLARGE and not one:        # shown whole below the hook (whole_art): only blur under our text
+                return lambda s: True
+            sw, shh = max(W, round(iw_ * k_)), max(H, round(ih_ * k_))
+            x_, y_ = round((sw - W) * focus), round((shh - H) * 0.3)
+            out_ = []
+            try:
+                read_ = FP.words(src)
+            except Exception:                       # noqa: BLE001
+                read_ = []
+            for _, a0, b0, a1, b1 in read_:
+                c = ((a0 * sw - x_) / W, (b0 * shh - y_) / H, (a1 * sw - x_) / W, (b1 * shh - y_) / H)
+                if raw:
+                    out_.append(c)
+                    continue
+                if c[2] > 0 and c[0] < 1 and c[3] > 0 and c[1] < 1:
+                    out_.append(tuple(min(1.0, max(0.0, v)) for v in c))
+            return out_
+
+        ka_pick = None
+        for k_, (kind_, art, url_) in enumerate(ka_src[:6 if one else 5]):   # key art first (Mohammad, 7 Dec 2026, 1): judged by the
+            art = FP.unbar(art) if kind_ != 'person photo' else art   # cover rules for its crop, never replaced by a frame
+            if one and kind_ != 'person photo':     # rule 7: box art only cropped into its artwork (banner and strips off)
+                art = unbox(art)
+            iw, ih = Image.open(art).size
+            ww = min(1.0, ih * W / H / iw)          # a landscape one is cropped around its main character
+            focus, v = (FP.best_window(art, ww, mask, 0.5, steps=11, text=False, cover=True) if ww < 1.0
+                        else (0.5, FP.judge(art, (0, 0, 1, 1), mask, text=False, cover=True)))
+            if ww < 1.0 and v.get('subject') not in ('face', 'figure'):   # a subject the detectors do not read
+                focus = salient_focus(art, ww)
+            focus = logo_safe_focus(art, ww, focus)   # its logo whole or outside (Mohammad, 7 Dec 2026, 2)
+            if one and ww < 1.0:                    # round 2, 3d (13 Dec 2026): lettering found by shape (a stylised
+                focus = lettering_safe_focus(art, ww, focus)   # logo the reader misses) whole or out: move the crop
+            n = 400 + k_
+            fr = place(art, focus, n)
+            mean, spread = frame_score(fr, box)
+            v = dict(v, rules_ok=v['ok'], note=kind_, motion=(False, 0.0, kind_), url=url_, src=art)
+            sft_ = (0 if clear_of(art, focus, mask)(0) else None) if hf else hook_shift(   # the hook-first block never moves
+                fr, box, verify=clear_of(art, focus, mask), logos=art_logos(art, focus), low=one)   # a clean place for the hook in the upper
+                                                    # half (7 Dec 2026, 2), confirmed by the cover judge itself
+            v['shift'] = sft_
+            if sft_ is not None:                    # the judge read the crop with the hook moved: under-text is cleared
+                why_ = [w for w in v['why'] if w not in ('face under our text', 'figure under our text')]
+                v = dict(v, why=why_, ok=not why_, rules_ok=not why_, shift=sft_)
+            pk = (n, [art, None, secs, focus], focus, mean, spread, v, art, ww)
+            picks.append(pk)
+            bad = cover_defects(fr)
+            if bad:
+                print(f'opener: key art {kind_} refused: ' + '; '.join(bad), flush=True)
+                continue
+            if sft_ is None:                        # every place for the hook crosses a face: not this art (7 Dec, 2)
+                print(f'opener: key art {kind_}: the hook would sit on a face everywhere; not used', flush=True)
+                rejected.append((kind_, 'the hook would sit on a face everywhere'))
+                continue
+            if one:                                 # rules 3 and 4 (12 Dec 2026): one clear subject, 2x at most, the face
+                why4 = ([f'needs {SCALES.get(n, 0):.2f}x to fill (over {COVER_MAX_ZOOM:.2f}x)'] if n in OVER else [])
+                why4 += [w for w in v['why'] if w.startswith(('no clear subject', 'mostly empty', 'soft or blurred',
+                                                             'black'))]   # the face is judged on the crop itself below:
+                                                    # the face whole, the hair or body may run off (RE Veronica, 11 Dec)
+                if not why4 and ww < 0.8 and ladder_tier(kind_) > 0 and v.get('subject') not in ('face', 'figure'):
+                    why4 = ['no subject seen in the crop (a slice of wide art)']   # rule 3: one clear subject, never a
+                                                    # fragment of a wide picture the detectors cannot read (Silksong hero)
+                if not why4:                        # and the art's logo whole, in the frame and in the 3:4 grid window
+                    why4 = logo_problems(art_logos(art, focus, raw=True)) + grid_problems(fr)
+                if not why4:                        # round 2, 3d (13 Dec 2026): the game's own logo found in the art by
+                    if logo_png[0] is None:         # its shape, not by reading it (a stylised METRO was cut at the edge)
+                        logo_png[0] = logo_file(job, upath, tmp) or ''
+                    why4 = logo_problems([b for b in [logo_box(art, logo_png[0], focus)] if b] +
+                                         [b for b in blobs_in_crop(art, focus) if b[0] < 0 < b[2] or b[0] < 1 < b[2]])
+                if why4:
+                    print(f'opener: {kind_}: rule 4 not met ({"; ".join(why4)}); the next picture', flush=True)
+                    rejected.append((kind_, '; '.join(why4)))
+                    continue
+                v['tier'] = ladder_tier(kind_)
+                if ka_pick is None or (-v['tier'], art_rank(v, sft_)) > (-ka_pick[5]['tier'],
+                                                                         art_rank(ka_pick[5], ka_pick[5].get('shift'))):
+                    ka_pick = pk
+                continue
+            if ka_pick is None or art_rank(v, sft_) > art_rank(ka_pick[5], ka_pick[5].get('shift')):
+                ka_pick = pk                        # in order, unless a later one ranks higher (art_rank)
+        if one:                                     # rule 7: trailer frames are the third rung, read when no art passed
+            ka_first = bool(ka_pick)
         hero = job.get('hero_at')                   # the hero moment render_job opened the body on (5 Dec 2026)
         if not ka_first and isinstance(hero, list) and len(hero) >= 2 and os.path.exists(os.path.join(upath, hero[0])):
             full = f'{tmp}/hero.png'
@@ -1484,7 +2076,8 @@ def build(job, upath, video, resolved=None):
         if lock and not pw.get('photo_file') and not ka_first:
             marks = [c for c in (opt.get('cover_at') or job.get('cover_at') or []) if isinstance(c, (list, tuple))
                      and len(c) >= 2 and os.path.exists(os.path.join(upath, c[0]))]
-            cands = []
+            if marks or not one:                # round 2, 3b (13 Dec 2026): with no frame named, the trailer frames with a
+                cands = []                      # clear subject are still tried before the cover gives up
             for k_, (cf, ct) in enumerate((c[0], float(c[1])) for c in marks):
                 full = f'{tmp}/at{k_}.png'
                 subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-y', '-ss', f'{ct:.2f}', '-i',
@@ -1493,102 +2086,16 @@ def build(job, upath, video, resolved=None):
                     cands.append((-20 - k_, [cf, ct, secs, 0.5], full))
             print(f'opener: the cover must show {lock}: ' + (f'{len(cands)} frame(s) named in cover_at' if cands else
                   'no cover_at frame named; the official key art, then the logo cover'), flush=True)
-        if not cands and not lock and not ka_first:
+        if not cands and not lock and not ka_first and not one:   # with the switch on: the logo on our ground (rung 4)
             raise ValueError('opener: no frame could be read')
         try:
             if cands:
                 FP.detect([c[2] for c in cands])
         except Exception:                           # noqa: BLE001  the rules fall back to text and empty area
             pass
-        def place(src, focus, n_):                  # the 9:16 frame of `src` at `focus`, written as f{n_}.png
-            fr_ = f'{tmp}/f{n_}.png'
-            im_ = Image.open(src).convert('RGB')
-            iw_, ih_ = im_.size
-            k_ = max(W / iw_, H / ih_)
-            SCALES[n_] = round(k_, 2)               # the enlargement, read by the quality step (Mohammad, 8 Dec 2026)
-            if n_ >= 200 and (k_ > MAX_ENLARGE or FORCE_WHOLE):   # key art past 1.5x (or the job asks) is shown whole and
-                whole_art(im_, fr_, focus)          # smaller in its own frame on its blurred copy (8 Dec 2026)
-                cw_ = round(ih_ * 0.8) if iw_ / ih_ > 1.3 else iw_
-                SCALES[n_] = round(min(MAX_ENLARGE, 1000 / cw_, 1050 / ih_), 2)
-                WHOLE.add(n_)
-                return fr_
-            if n_ < 200 and k_ > MAX_FOOTAGE_FILL:   # rule 10 (10 Dec 2026): never a footage crop past 2x
-                SCALES[n_] = band_frame(im_, fr_)
-                WHOLE.add(n_)
-                print(f'opener: frame {n_} would need {k_:.2f}x to fill 9:16: shown whole in the band layout', flush=True)
-                return fr_
-            im_ = im_.resize((max(W, round(iw_ * k_)), max(H, round(ih_ * k_))), Image.LANCZOS)
-            x_, y_ = round((im_.width - W) * focus), round((im_.height - H) * 0.3)
-            im_.crop((x_, y_, x_ + W, y_ + H)).save(fr_)
-            return fr_
-
-        def clear_of(src, focus, mask_):            # the judge on the same crop with our text moved down by s px
-            iw_, ih_ = Image.open(src).size
-            k_ = max(W / iw_, H / ih_)
-            if k_ > MAX_ENLARGE or FORCE_WHOLE:     # shown whole below the hook (whole_art): only blur under our text
-                return lambda s: True               # (a footage frame past 2x is shown whole too: band_frame)
-            sw, shh = max(W, round(iw_ * k_)), max(H, round(ih_ * k_))
-            x_, y_ = round((sw - W) * focus), round((shh - H) * 0.3)
-            win_ = (x_ / sw, y_ / shh, (x_ + W) / sw, (y_ + H) / shh)
-            def ok(s):
-                m = Image.new('L', mask_.size, 0)
-                m.paste(mask_.crop((0, 0, mask_.width, mask_.height - s)), (0, s))
-                why = FP.judge(src, win_, m, text=False, cover=True)['why']
-                return not any(w in ('face under our text', 'figure under our text') for w in why)
-            return ok
-
-        def art_logos(src, focus):                  # the words read on the art itself, in the crop's coordinates
-            iw_, ih_ = Image.open(src).size
-            k_ = max(W / iw_, H / ih_)
-            if k_ > MAX_ENLARGE:                    # shown whole below the hook (whole_art): only blur under our text
-                return lambda s: True
-            sw, shh = max(W, round(iw_ * k_)), max(H, round(ih_ * k_))
-            x_, y_ = round((sw - W) * focus), round((shh - H) * 0.3)
-            out_ = []
-            try:
-                read_ = FP.words(src)
-            except Exception:                       # noqa: BLE001
-                read_ = []
-            for _, a0, b0, a1, b1 in read_:
-                c = ((a0 * sw - x_) / W, (b0 * shh - y_) / H, (a1 * sw - x_) / W, (b1 * shh - y_) / H)
-                if c[2] > 0 and c[0] < 1 and c[3] > 0 and c[1] < 1:
-                    out_.append(tuple(min(1.0, max(0.0, v)) for v in c))
-            return out_
-
-        ka_pick = None
-        for k_, (kind_, art, url_) in enumerate(ka_src[:5]):   # key art first (Mohammad, 7 Dec 2026, 1): judged by the
-            art = FP.unbar(art) if kind_ != 'person photo' else art   # cover rules for its crop, never replaced by a frame
-            iw, ih = Image.open(art).size
-            ww = min(1.0, ih * W / H / iw)          # a landscape one is cropped around its main character
-            focus, v = (FP.best_window(art, ww, mask, 0.5, steps=11, text=False, cover=True) if ww < 1.0
-                        else (0.5, FP.judge(art, (0, 0, 1, 1), mask, text=False, cover=True)))
-            if ww < 1.0 and v.get('subject') not in ('face', 'figure'):   # a subject the detectors do not read
-                focus = salient_focus(art, ww)
-            focus = logo_safe_focus(art, ww, focus)   # its logo whole or outside (Mohammad, 7 Dec 2026, 2)
-            n = 400 + k_
-            fr = place(art, focus, n)
-            mean, spread = frame_score(fr, box)
-            v = dict(v, rules_ok=v['ok'], note=kind_, motion=(False, 0.0, kind_), url=url_)
-            sft_ = hook_shift(fr, box, verify=clear_of(art, focus, mask), logos=art_logos(art, focus))   # a clean place for the hook in the upper
-                                                    # half (7 Dec 2026, 2), confirmed by the cover judge itself
-            v['shift'] = sft_
-            if sft_ is not None:                    # the judge read the crop with the hook moved: under-text is cleared
-                why_ = [w for w in v['why'] if w not in ('face under our text', 'figure under our text')]
-                v = dict(v, why=why_, ok=not why_, rules_ok=not why_, shift=sft_)
-            pk = (n, [art, None, secs, focus], focus, mean, spread, v, art, ww)
-            picks.append(pk)
-            bad = cover_defects(fr)
-            if bad:
-                print(f'opener: key art {kind_} refused: ' + '; '.join(bad), flush=True)
-                continue
-            if sft_ is None:                        # every place for the hook crosses a face: not this art (7 Dec, 2)
-                print(f'opener: key art {kind_}: the hook would sit on a face everywhere; not used', flush=True)
-                continue
-            if ka_pick is None or art_rank(v, sft_) > art_rank(ka_pick[5], ka_pick[5].get('shift')):
-                ka_pick = pk                        # in order, unless a later one ranks higher (art_rank)
         games = cover_games(job, upath)             # rule 5 (5 Dec 2026): a story about two games shows both; tried
         split = (split_cover(job, games[:2], picks, cands, mask, box, upath, tmp, place, None, secs)   # first, so a
-                 if len(games) >= 2 and not lock else None)      # split never pays for the single-cover search too
+                 if len(games) >= 2 and not lock and not one else None)      # split never pays for the single-cover search too
         for n, (i, sh, full) in enumerate([] if split else cands):
             ours = sh[0] == '__reel__'             # a still of our own Reel: our text in it is not source text
             if not ours:
@@ -1602,6 +2109,12 @@ def build(job, upath, video, resolved=None):
                 focus, v = 0.5, FP.judge(full, (0.0, 0.0, 1.0, 1.0), mask, text=not ours, strict=not ours, cover=not ours)
             fr = place(full, focus, n)
             mean, spread = frame_score(fr, box)
+            if one and not ours:                    # rule 4 (12 Dec 2026): 2x at most, every face inside the grid window
+                why4 = ([f'needs {SCALES.get(n, 0):.2f}x to fill (over {COVER_MAX_ZOOM:.2f}x)'] if n in OVER else [])
+                if v['ok'] and not why4:
+                    why4 = grid_problems(fr)
+                if why4:
+                    v = dict(v, ok=False, why=list(v['why']) + why4)
             mv = (False, 0.0, 'a still')
             if sh[1] is not None and sh[0] != '__reel__' and v['ok']:   # the 2 to 3 s after it (5 Dec 2026)
                 try:
@@ -1623,7 +2136,25 @@ def build(job, upath, video, resolved=None):
                           readable(p[3], p[4]), min(p[5].get('sharp', 0), 12), p[5]['score'], -abs(p[3] - 90))
         if split:
             picks.append(split)
-        if not split and not ka_pick and not any(p[5]['ok'] for p in picks):   # rule 6: no frame passes, the official key art
+        if one and not ka_pick and not any(p[5]['ok'] and p[0] < 200 for p in picks) and (
+                ka_src or any(p[0] < 200 for p in picks) or FP.keyart(job, upath)):   # round 2, 2 (13 Dec 2026): never
+            why = sorted({w for p in picks if p[0] < 200 for w in p[5]['why']})[:4]   # worse than today: with an official
+            raise TodayCover('art: ' + ('; '.join(f'{k}: {w}' for k, w in rejected[:4]) or 'none passed') +   # picture
+                             ' | frames: ' + ('; '.join(why) or 'none passed'))   # that misses the rule, today's cover
+        if one and not ka_pick and not any(p[5]['ok'] and p[0] < 200 for p in picks):   # rung 4 (12 Dec 2026): no art and
+            lg = logo_file(job, upath, tmp)         # no frame meets rules 3 and 4: the logo on our ground, never a weak picture
+            why = sorted({w for p in picks if p[0] < 200 for w in p[5]['why']})[:6]
+            art = designed_cover(job, upath, box, tmp, ground=None, logo=lg)
+            place(art, 0.5, 299)
+            mean, spread = frame_score(art, box)
+            v = {'ok': True, 'why': [], 'subject': 'design', 'score': 0.0, 'sharp': 12, 'rules_ok': True,
+                 'note': 'logo on our ground' if lg else 'game name on our ground', 'motion': (False, 0.0, 'designed cover')}
+            picks.append((299, [art, None, secs, 0.5], 0.5, mean, spread, v, art, 1.0))
+            job['cover_fallback'] = 'designed'
+            job['cover_reason'] = ('art: ' + ('; '.join(f'{k}: {w}' for k, w in rejected[:4]) or 'none found') +
+                                   ' | frames: ' + ('; '.join(why[:4]) or 'none read'))
+            print('opener: cover fallback: designed (the logo on our ground, rung 4)', flush=True)
+        elif not split and not ka_pick and not any(p[5]['ok'] for p in picks):   # rule 6: no frame passes, the official key art
             for k_, art in enumerate(FP.keyart(job, upath)[:3]):
                 art = FP.unbar(art)
                 iw, ih = Image.open(art).size
@@ -1687,6 +2218,9 @@ def build(job, upath, video, resolved=None):
                 FP.remember(job.get('game'), {'kind': 'cover', 'url': v['url'], 'hash': FP.dhash(full),
                                               'name': job.get('name'), 'kind_used': v.get('note', '')})
             secs = float(opt.get('hold') or KEYART_HOLD)   # holds about a second, then cuts into the trailer (3)
+        elif one:                                   # rung 3, a passing trailer frame; else rung 4, the logo on our ground
+            okf = [p for p in picks if p[0] < 200 and p[5]['ok']]
+            n, sh, focus, mean, spread, v, full, ww = max(okf, key=rank) if okf else next(p for p in picks if p[0] == 299)
         else:
             n, sh, focus, mean, spread, v, full, ww = max(
                 [p for p in picks if p[0] < 200] if any(p[5]['ok'] and p[0] < 200 for p in picks) else
@@ -1697,6 +2231,8 @@ def build(job, upath, video, resolved=None):
             job['cover_defect'] = '; '.join(bad)
             alt = [p for p in picks if p[0] != n and os.path.exists(f'{tmp}/f{p[0]}.png') and
                    not cover_defects(f'{tmp}/f{p[0]}.png', split=p[0] == 300)]
+            if one:                                 # only pictures that met rules 3 and 4, or our logo ground
+                alt = [p for p in alt if p[0] == 299 or (p[0] < 200 and p[5]['ok'])]
             if alt:
                 n, sh, focus, mean, spread, v, full, ww = max(alt, key=rank)
                 split, ka_pick = (split if n == 300 else None), (ka_pick if ka_pick and n == ka_pick[0] else None)
@@ -1704,8 +2240,20 @@ def build(job, upath, video, resolved=None):
         if n in WHOLE:
             job['cover_whole'] = True
             print(f'opener: key art shown whole in its own frame (enlargement capped at {SCALES.get(n)}x)', flush=True)
-        job['cover_source'] = ('split' if split else 'designed (logo on a dimmed picture)' if n == 299 else
+        job['cover_source'] = ('split' if split else 'designed (logo on our ground)' if n == 299 and one else
+                               'designed (logo on a dimmed picture)' if n == 299 else
                                'key art' if n >= 200 else 'passing frame' if v['ok'] else 'best frame (fails the rules)')
+        if one:                                     # the one cover pattern's record (12 Dec 2026)
+            rung = (ladder_tier(v.get('note', '')) if n >= 400 else 4 if n == 299 else 3)
+            job['cover_rung'] = (f'{rung + 1}: {RUNG_NAMES[rung]}' if not str(v.get('note', '')).startswith('screenshot')
+                                 else '3: official screenshot')
+            job['cover_art'] = (str(v.get('note') or '') + (f" {v['url']}" if v.get('url') else '') if n >= 400 else
+                                f'{os.path.basename(str(sh[0]))} at {float(sh[1] or 0):.2f} s' if n < 200 else
+                                str(v.get('note') or 'designed'))
+            job['cover_rule4'] = ('met' if n != 299 else 'not met: ' + str(job.get('cover_reason') or '')[:300])
+            job['cover_rejected'] = [f'{k}: {w}' for k, w in rejected][:8]
+            print(f"opener: cover rung {job['cover_rung']} ({job['cover_art']}); rule 4 {job['cover_rule4'][:200]}",
+                  flush=True)
         if job['cover_source'] == 'best frame (fails the rules)':
             job['cover_fallback'] = 'best frame'
             job.setdefault('cover_reason', 'frames: ' + '; '.join(v['why'][:4]))
@@ -1725,20 +2273,32 @@ def build(job, upath, video, resolved=None):
             print(f'opener: no candidate frame reads cleanly behind the text (luma {mean:.0f}, spread {spread:.0f}); '
                   'the most readable one is used', flush=True)
         frame = f'{tmp}/f{i}.png'                   # the opening card is a still frame of the news (2 Dec 2026)
-        sft = (v['shift'] if ka_pick and 'shift' in v else   # the place the key art was chosen with (7 Dec 2026)
-               hook_shift(frame, box))              # the hook clear of faces and the art's own logo (7 Dec 2026, 2)
-        if sft:
-            png, box = card_png(job, opt, f'{tmp}/card.png', shift=sft)
-            print(f'opener: hook moved down {sft} px, clear of a face or the art\'s logo', flush=True)
+        sft = (0 if hf else v['shift'] if ka_pick and 'shift' in v else   # the place the key art was chosen with (7 Dec 2026)
+               hook_shift(frame, box, low=one))     # the hook clear of faces and the art's own logo (7 Dec 2026, 2)
+        shade = False
+        if one and n != 299 and not hf:             # rule 5: read the place the hook takes; a soft shade behind the text
+            png_, box_ = card_png(job, opt, f'{tmp}/card-probe.png', shift=sft or 0)   # only when it does not read
+            m_, s_ = frame_score(frame, box_)
+            shade = not readable(m_, s_)
+            if shade:
+                job['cover_shade'] = True
+                print(f'opener: the hook place does not read (luma {m_:.0f}, spread {s_:.0f}): a soft shade behind the '
+                      'text only', flush=True)
+        if sft or shade:
+            png, box = card_png(job, opt, f'{tmp}/card.png', shift=sft or 0, shade=shade)
+            if sft:
+                print(f'opener: hook moved down {sft} px, clear of a face or the art\'s logo', flush=True)
         elif sft is None:
             print('opener: no hook position clears every face and logo in the upper part; hook at its place', flush=True)
+        if hf:
+            secs = HF.HOLD                          # settled at 0.8 s, then held to be read
         ar = int(a['sample_rate']) if a else 48000
         ch = int(a.get('channels') or 2) if a else 2
         style = job.get('jingle') or flavour(job)   # the opening jingle by news kind (Mohammad, 2 Dec 2026)
         a_src, a_at = (None if job.get('voice_open') else jingle_wav(style, secs, tmp)), 0.0   # his voice in place of the jingle (5 Dec)
         n_f = max(1, int(round(secs * fps)))
         mv = v.get('motion') or (False, 0.0, 'a still')
-        alive = bool(mv[0]) and sh[1] is not None and sh[0] != '__reel__'
+        alive = not hf and bool(mv[0]) and sh[1] is not None and sh[0] != '__reel__'
         if alive:                                   # the opening comes alive (Mohammad, 5 Dec 2026): the clip continues
             src_v = os.path.join(upath, sh[0])      # from the cover frame, one continuous silent shot under the jingle,
             vf = (f"[0:v]scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,"   # the text still over it
@@ -1748,7 +2308,7 @@ def build(job, upath, video, resolved=None):
             vin = ['-ss', f'{float(sh[1]):.3f}', '-t', f'{secs + 0.5:.3f}', '-an', '-i', src_v]
             print(f'opener: the opening comes alive: {sh[0]} from {float(sh[1]):.2f} s, {secs:.1f} s, {mv[2]} '
                   f'(average change {mv[1]:.1f})', flush=True)
-        elif ka_pick and not split:                 # the key art holds still, then a cut (7 Dec 2026, 3)
+        elif ka_pick and not split and not hf:                 # the key art holds still, then a cut (7 Dec 2026, 3)
             vf = f"[0:v]scale={W}:{H}:flags=lanczos,fps={fps:.3f},setsar=1,format=yuv420p[bg];[bg][1:v]overlay=0:0[v]"
             vin = ['-loop', '1', '-framerate', f'{fps:.3f}', '-t', f'{secs:.3f}', '-i', frame]
             print(f'opener: the opening holds the {v.get("note")} {secs:.1f} s, then cuts into the trailer', flush=True)
@@ -1761,8 +2321,9 @@ def build(job, upath, video, resolved=None):
         af = f"[2:a]aresample={ar},aformat=channel_layouts={'stereo' if ch == 2 else 'mono'}[a]"
         ain = (['-ss', f'{a_at:.3f}', '-t', f'{secs:.3f}', '-i', a_src] if a_src else
                ['-f', 'lavfi', '-t', f'{secs:.3f}', '-i', f'anullsrc=r={ar}:cl=stereo'])
-        cmd = ['ffmpeg', '-nostdin', '-y', '-v', 'error', *vin,
-               '-loop', '1', '-t', f'{secs:.3f}', '-i', png, *ain,
+        ov = (['-framerate', f'{fps:.3f}', '-i', HF.frames(job, tmp, fps)] if hf else
+              ['-loop', '1', '-t', f'{secs:.3f}', '-i', png])
+        cmd = ['ffmpeg', '-nostdin', '-y', '-v', 'error', *vin, *ov, *ain,
                '-filter_complex', vf + ';' + af, '-map', '[v]', '-map', '[a]', '-t', f'{secs:.3f}',
                '-c:v', 'libx264', *reel.FINAL_ENC, '-pix_fmt', v.get('pix_fmt') or 'yuv420p', '-r', f'{fps:.3f}',
                '-video_track_timescale', str(int(v.get('time_base', '1/15360').split('/')[1])),
@@ -1781,6 +2342,292 @@ def build(job, upath, video, resolved=None):
     return (f'opening card «{kind_text(job) if not opt.get("text") else opt["text"]}», jingle {style}, on {sh[0]} at {float(sh[1] or 0):.2f} s, '
             f'focus {focus:.2f}; behind the text luma {mean:.0f}, spread {spread:.0f}, shadow x{min(strength, 1.9):.2f} '
             f'(tried {tried})')
+
+
+def fallback_cover(job, upath, video):
+    """Rule 1 (Mohammad, 12 Dec 2026, one cover pattern): when the cover could not be built, the Reel still opens on a
+    cover, never on its body: the game's logo (or its name) on our ground with the hook, held as the key art is, with the
+    jingle, joined ahead of the finished Reel `video` (in place). Only with the switch on. Returns a note."""
+    import reel
+    if not one_pattern():
+        return None
+    opt = job['opener'] if isinstance(job.get('opener'), dict) else {}
+    secs = float(opt.get('hold') or KEYART_HOLD)
+    v, a = _probe(video)
+    num, den = (v.get('r_frame_rate') or '30/1').split('/')
+    fps = float(num) / float(den or 1)
+    W, H = reel.W, reel.H
+    tmp = tempfile.mkdtemp(prefix='cover-fallback-')
+    try:
+        try:
+            png, box = card_png(job, opt, f'{tmp}/card.png')
+        except Exception as e:                  # noqa: BLE001  the picture alone is still a cover
+            print(f'opener: fallback cover without its text layer ({type(e).__name__}: {e})', flush=True)
+            png, box = None, None
+        lg = logo_file(job, upath, tmp)
+        art = designed_cover(job, upath, box, tmp, ground=None, logo=lg)
+        ar = int(a['sample_rate']) if a else 48000
+        ch = int(a.get('channels') or 2) if a else 2
+        style = job.get('jingle') or flavour(job)
+        a_src = None if job.get('voice_open') else jingle_wav(style, secs, tmp)
+        vin = ['-loop', '1', '-framerate', f'{fps:.3f}', '-t', f'{secs:.3f}', '-i', art]
+        if png:
+            vin += ['-loop', '1', '-t', f'{secs:.3f}', '-i', png]
+            vf = f"[0:v]scale={W}:{H},fps={fps:.3f},setsar=1,format=yuv420p[bg];[bg][1:v]overlay=0:0[v]"
+            ai = 2
+        else:
+            vf = f"[0:v]scale={W}:{H},fps={fps:.3f},setsar=1,format=yuv420p[v]"
+            ai = 1
+        ain = (['-t', f'{secs:.3f}', '-i', a_src] if a_src else
+               ['-f', 'lavfi', '-t', f'{secs:.3f}', '-i', f'anullsrc=r={ar}:cl=stereo'])
+        af = f"[{ai}:a]aresample={ar},aformat=channel_layouts={'stereo' if ch == 2 else 'mono'}[a]"
+        subprocess.run(['ffmpeg', '-nostdin', '-y', '-v', 'error', *vin, *ain, '-filter_complex', vf + ';' + af,
+                        '-map', '[v]', '-map', '[a]', '-t', f'{secs:.3f}', '-c:v', 'libx264', *reel.FINAL_ENC,
+                        '-pix_fmt', 'yuv420p', '-r', f'{fps:.3f}', '-c:a', 'aac', '-b:a', '192k', '-ar', str(ar),
+                        '-ac', str(ch), f'{tmp}/opener.mp4'], check=True)
+        subprocess.run(['ffmpeg', '-nostdin', '-y', '-v', 'error', '-i', f'{tmp}/opener.mp4', '-i', os.path.abspath(video),
+                        '-filter_complex', f'[0:v]fps={fps:.3f},setsar=1[v0];[1:v]fps={fps:.3f},setsar=1[v1];'
+                        f'[0:a]aresample={ar}[a0];[1:a]aresample={ar}[a1];[v0][a0][v1][a1]concat=n=2:v=1:a=1[v][a]',
+                        '-map', '[v]', '-map', '[a]', '-c:v', 'libx264', *reel.FINAL_ENC, '-pix_fmt', 'yuv420p',
+                        '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', f'{tmp}/joined.mp4'], check=True)
+        shutil.move(f'{tmp}/joined.mp4', video)
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
+    job['cover_source'] = 'designed (fallback after a failed cover)'
+    job['cover_fallback'] = 'designed'
+    job['cover_rung'] = f'5: {RUNG_NAMES[4]}'
+    job['cover_rule4'] = 'not met: the cover build failed; the logo on our ground'
+    print('opener: cover fallback: designed (the cover build failed; the Reel still opens on a cover)', flush=True)
+    return f'fallback cover: {"logo" if lg else "game name"} on our ground, {secs:.1f} s, jingle {style}'
+
+
+def safe_cover(job, upath, video):
+    """The last-resort cover (Mohammad, 13 Dec 2026, round 2 item 1: a Reel never goes out without a cover). Runs only
+    when build() failed. The story's own official picture (a still in its footage, else a frame of its first footage
+    clip) whole on the template ground (band_frame), the cover text layer over it when it draws, the jingle, joined
+    ahead of the Reel. Every step has a plainer fallback; the picture is never a frame of our own Reel."""
+    import reel
+    from PIL import Image
+    W, H = reel.W, reel.H
+    tmp = tempfile.mkdtemp(prefix='safecover-')
+    try:
+        v, a = _probe(video)
+        num, den = (v.get('r_frame_rate') or '30/1').split('/')
+        fps = float(num) / float(den or 1)
+        secs = SECS
+        src, how = None, ''
+        foot = [f for f in job.get('footage') or [] if isinstance(f, dict) and f.get('file')
+                and os.path.exists(os.path.join(upath, f['file']))]
+        stills = [f for f in foot if str(f['file']).lower().endswith(('.jpg', '.jpeg', '.png', '.webp'))
+                  and '-gfx-' not in f['file'] and f.get('kind') != 'voice']
+        stills.sort(key=lambda f: 0 if f.get('kind') == 'keyart' else 1)
+        for f in stills:
+            try:
+                src = Image.open(os.path.join(upath, f['file'])).convert('RGB')
+                how = f"still {f['file']}"
+                break
+            except Exception:                   # noqa: BLE001
+                src = None
+        if src is None:
+            clips = [f for f in foot if str(f['file']).lower().endswith(('.mp4', '.mov', '.mkv', '.webm', '.m4v'))]
+            shots = [s for s in job.get('shots') or [] if isinstance(s, (list, tuple)) and len(s) > 1
+                     and isinstance(s[1], (int, float)) and any(c['file'] == s[0] for c in clips)]
+            tries = ([(s[0], float(s[1]) + 1.0) for s in shots[:3]] + [(c['file'], 8.0) for c in clips[:2]])
+            for fn, t in tries:
+                fr = f'{tmp}/grab.png'
+                r = subprocess.run(['ffmpeg', '-nostdin', '-y', '-v', 'error', '-ss', f'{t:.3f}', '-i',
+                                    os.path.join(upath, fn), '-frames:v', '1', fr])
+                if r.returncode == 0 and os.path.exists(fr):
+                    src, how = Image.open(fr).convert('RGB'), f'frame of {fn} at {t:.1f} s'
+                    break
+        if src is None:
+            raise RuntimeError('no official picture on disk for the last-resort cover')
+        frame = f'{tmp}/frame.png'
+        k_sc = max(W / src.width, H / src.height)
+        if switch_on() and k_sc <= COVER_MAX_ZOOM + 1e-6:   # (15 Dec 2026, b) full screen, never the band, while the
+            fill_crop(src, 0.5, W, H)[0].save(frame)       # one cover pattern is on
+            how += ', full screen'
+        else:
+            band_frame(src, frame)
+        layers = []
+        try:
+            opt = job['opener'] if isinstance(job.get('opener'), dict) else {}
+            png, _ = card_png(job, opt, f'{tmp}/card.png')
+            layers = ['-loop', '1', '-t', f'{secs:.3f}', '-i', png]
+        except HookUnreadable:
+            raise
+        except Exception as e:                  # noqa: BLE001
+            print(f'opener: last-resort cover without its text layer ({type(e).__name__}: {e})', flush=True)
+        ar = int(a['sample_rate']) if a else 48000
+        ch = int(a.get('channels') or 2) if a else 2
+        try:
+            a_src = None if job.get('voice_open') else jingle_wav(job.get('jingle') or flavour(job), secs, tmp)
+        except Exception:                       # noqa: BLE001
+            a_src = None
+        vin = ['-loop', '1', '-framerate', f'{fps:.3f}', '-t', f'{secs:.3f}', '-i', frame]
+        ain = (['-t', f'{secs:.3f}', '-i', a_src] if a_src else
+               ['-f', 'lavfi', '-t', f'{secs:.3f}', '-i', f'anullsrc=r={ar}:cl=stereo'])
+        ai = 2 if layers else 1
+        vf = (f"[0:v]scale={W}:{H}:flags=lanczos,fps={fps:.3f},setsar=1,format=yuv420p[bg];"
+              + ("[bg][1:v]overlay=0:0[v]" if layers else "[bg]null[v]"))
+        af = f"[{ai}:a]aresample={ar},aformat=channel_layouts={'stereo' if ch == 2 else 'mono'}[a]"
+        subprocess.run(['ffmpeg', '-nostdin', '-y', '-v', 'error', *vin, *layers, *ain,
+                        '-filter_complex', vf + ';' + af, '-map', '[v]', '-map', '[a]', '-t', f'{secs:.3f}',
+                        '-c:v', 'libx264', *reel.FINAL_ENC, '-pix_fmt', 'yuv420p', '-r', f'{fps:.3f}',
+                        '-c:a', 'aac', '-b:a', '192k', '-ar', str(ar), '-ac', str(ch), f'{tmp}/opener.mp4'], check=True)
+        subprocess.run(['ffmpeg', '-nostdin', '-y', '-v', 'error', '-i', f'{tmp}/opener.mp4', '-i', os.path.abspath(video),
+                        '-filter_complex', f'[0:v]fps={fps:.3f},setsar=1[v0];[1:v]fps={fps:.3f},setsar=1[v1];'
+                        f'[0:a]aresample={ar}[a0];[1:a]aresample={ar}[a1];[v0][a0][v1][a1]concat=n=2:v=1:a=1[v][a]',
+                        '-map', '[v]', '-map', '[a]', '-c:v', 'libx264', *reel.FINAL_ENC, '-pix_fmt', 'yuv420p',
+                        '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', f'{tmp}/joined.mp4'], check=True)
+        shutil.move(f'{tmp}/joined.mp4', video)
+        job['cover_fallback'] = 'last-resort'
+        job['cover_reason'] = f'the cover step failed; last-resort cover on {how}'
+        return f'last-resort cover on {how}' + ('' if layers else ' (no text layer)')
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
+
+
+RUNG_RANK = {'none': 0, 'name': 1, 'picture': 2}   # a cover-only rebuild never goes down this order (Mohammad, 13 Dec 2026)
+
+
+def name_on_ground(job):
+    """True when the cover just built is the game's name or logo on our ground (rung 5, or the designed fallback with
+    no picture under it). Such a cover is never a silent pass (Mohammad, 13 Dec 2026, DokeV)."""
+    src = str(job.get('cover_source') or '')
+    return (str(job.get('cover_rung') or '').startswith('5') or src.startswith('designed (logo on our ground)')
+            or src.startswith('designed (fallback'))
+
+
+def _reel_picture_rows(video, t0=0.0, n=8):
+    """The rows of a finished Reel that carry the trailer (they change from frame to frame; our bands and text hold
+    still): (y0, y1) of the tallest run, else None."""
+    import numpy as np
+    from PIL import Image
+    tmp = tempfile.mkdtemp(prefix='reelrows-')
+    try:
+        dur = float(_probe(video)[0].get('duration') or 0) or 15.0
+        fr = []
+        for k in range(n):
+            t = t0 + (dur - t0 - 3.0) * (0.08 + 0.84 * k / max(1, n - 1))
+            out = f'{tmp}/r{k}.png'
+            subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-y', '-ss', f'{max(0.0, t):.2f}', '-i', video,
+                            '-frames:v', '1', '-vf', 'scale=270:480', out])
+            if os.path.exists(out):
+                fr.append(np.asarray(Image.open(out).convert('L'), dtype='float32'))
+        if len(fr) < 3:
+            return None
+        sd = np.stack(fr).std(axis=0).mean(axis=1)
+        live = sd > max(8.0, float(np.percentile(sd, 30)) * 2)
+        best, cur = None, None
+        for y, on in enumerate(list(live) + [False]):
+            if on and cur is None:
+                cur = y
+            elif not on and cur is not None:
+                if best is None or y - cur > best[1] - best[0]:
+                    best = (cur, y)
+                cur = None
+        if not best or best[1] - best[0] < 100:    # under about 400 px of 1920: no trailer box found
+            return None
+        return best[0] * 4, best[1] * 4
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
+
+
+def own_frame_cover(job, upath, video, reel_src=None, reel_t0=0.0):
+    """Rule 1 of the 13 Dec 2026 cover fix (DokeV): before the name or logo on our ground, a frame of the Reel's own
+    trailer (its footage on disk), else of its finished file (`reel_src`, the trailer rows only), that passes the cover
+    judge (a face or a whole figure, no readable text, the hook off the subject), full screen at most COVER_MAX_ZOOM,
+    with the hook layer and the jingle, joined ahead of `video` (in place). Returns a note, or None when no frame passes
+    (the caller then keeps the old cover)."""
+    import reel
+    import framepick as FP
+    from PIL import Image
+    W, H = reel.W, reel.H
+    tmp = tempfile.mkdtemp(prefix='ownframe-')
+    try:
+        opt = job['opener'] if isinstance(job.get('opener'), dict) else {}
+        png, _ = card_png(job, opt, f'{tmp}/card.png')
+        mask = FP.mask_from(png)
+        cands = []
+        for it in job.get('footage') or []:
+            f = os.path.join(upath, str(it.get('file', '')))
+            if it.get('kind') in ('voice',) or not f.lower().endswith(('.mp4', '.mov', '.mkv', '.webm', '.m4v')) \
+                    or not os.path.exists(f):
+                continue
+            try:
+                d = float(_probe(f)[0].get('duration') or 0) or 60.0
+            except Exception:                   # noqa: BLE001
+                continue
+            cands += [(f, d * (0.06 + 0.84 * k / 13), None, os.path.basename(f)) for k in range(14)]
+        rows = _reel_picture_rows(reel_src, reel_t0) if reel_src and os.path.exists(reel_src) else None
+        if rows:
+            d = float(_probe(reel_src)[0].get('duration') or 0) or 15.0
+            cands += [(reel_src, reel_t0 + (d - reel_t0 - 3.0) * (0.05 + 0.85 * k / 11), rows, 'the finished Reel')
+                      for k in range(12)]
+        best = None
+        for i, (f, t, rws, name) in enumerate(cands):
+            if not FP.budget_left():
+                break
+            fr = f'{tmp}/c{i}.png'
+            vf = [] if not rws else ['-vf', f'crop=iw:{rws[1] - rws[0]}:0:{rws[0]}']
+            subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-y', '-ss', f'{max(0.0, t):.2f}', '-i', f,
+                            '-frames:v', '1', *vf, fr])
+            if not os.path.exists(fr):
+                continue
+            fr = FP.unbar(fr)
+            iw, ih = Image.open(fr).size
+            k = max(W / iw, H / ih)
+            if k > COVER_MAX_ZOOM:              # the 2.15x cover cap holds; the finished file's trailer rows are 1080 wide
+                continue
+            ww = min(1.0, ih * W / H / iw)
+            focus, v = FP.best_window(fr, ww, mask, 0.5, steps=11, text=True, strict=True, cover=True)
+            if v['ok'] and v.get('subject') in ('face', 'figure'):
+                key = (v.get('subject') == 'face', v['score'])
+                if best is None or key > best[0]:
+                    best = (key, fr, focus, ww, f'{name} at {t:.1f} s', v)
+                if v.get('subject') == 'face':
+                    break
+        if not best:
+            return None
+        _, fr, focus, ww, how, v = best
+        im = Image.open(fr).convert('RGB')
+        iw, ih = im.size
+        cw = round(iw * ww)
+        x0 = round((iw - cw) * focus)
+        im.crop((x0, 0, x0 + cw, ih)).resize((W, H), Image.LANCZOS).save(f'{tmp}/frame.png')
+        vv, a = _probe(video)
+        num, den = (vv.get('r_frame_rate') or '30/1').split('/')
+        fps = float(num) / float(den or 1)
+        secs = float(opt.get('hold') or KEYART_HOLD)
+        ar = int(a['sample_rate']) if a else 48000
+        ch = int(a.get('channels') or 2) if a else 2
+        a_src = None if job.get('voice_open') else jingle_wav(job.get('jingle') or flavour(job), secs, tmp)
+        ain = (['-t', f'{secs:.3f}', '-i', a_src] if a_src else
+               ['-f', 'lavfi', '-t', f'{secs:.3f}', '-i', f'anullsrc=r={ar}:cl=stereo'])
+        subprocess.run(['ffmpeg', '-nostdin', '-y', '-v', 'error', '-loop', '1', '-framerate', f'{fps:.3f}', '-t',
+                        f'{secs:.3f}', '-i', f'{tmp}/frame.png', '-loop', '1', '-t', f'{secs:.3f}', '-i', png, *ain,
+                        '-filter_complex', f"[0:v]scale={W}:{H},fps={fps:.3f},setsar=1,format=yuv420p[bg];"
+                        f"[bg][1:v]overlay=0:0[v];[2:a]aresample={ar},aformat=channel_layouts="
+                        f"{'stereo' if ch == 2 else 'mono'}[a]", '-map', '[v]', '-map', '[a]', '-t', f'{secs:.3f}',
+                        '-c:v', 'libx264', *reel.FINAL_ENC, '-pix_fmt', 'yuv420p', '-r', f'{fps:.3f}', '-c:a', 'aac',
+                        '-b:a', '192k', '-ar', str(ar), '-ac', str(ch), f'{tmp}/opener.mp4'], check=True)
+        subprocess.run(['ffmpeg', '-nostdin', '-y', '-v', 'error', '-i', f'{tmp}/opener.mp4', '-i', os.path.abspath(video),
+                        '-filter_complex', f'[0:v]fps={fps:.3f},setsar=1[v0];[1:v]fps={fps:.3f},setsar=1[v1];'
+                        f'[0:a]aresample={ar}[a0];[1:a]aresample={ar}[a1];[v0][a0][v1][a1]concat=n=2:v=1:a=1[v][a]',
+                        '-map', '[v]', '-map', '[a]', '-c:v', 'libx264', *reel.FINAL_ENC, '-pix_fmt', 'yuv420p',
+                        '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', f'{tmp}/joined.mp4'], check=True)
+        shutil.move(f'{tmp}/joined.mp4', video)
+        job['cover_source'] = 'own frame'
+        job['cover_rung'] = f'4: {RUNG_NAMES[3]} (own frame)'
+        job['cover_art'] = how
+        job['cover_rule4'] = 'met'
+        job['cover_fallback'] = 'own frame'
+        job['cover_reason'] = f"the ladder reached the name on our ground; a {v.get('subject')} frame of {how} passed"
+        print(f"opener: own frame cover: {how} ({v.get('subject')}, focus {focus:.2f})", flush=True)
+        return f'own frame cover: {how}'
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
 
 
 if __name__ == '__main__' and sys.argv[1:2] == ['limit']:   # opener.py limit (needs the Dubai font)

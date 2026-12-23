@@ -1,0 +1,18 @@
+{
+ "job": "zelda-movie-direct-dec-22",
+ "at": "2026-12-18T17:15:46Z",
+ "run": "50346983364",
+ "verdict": "fail",
+ "findings": [
+  {
+   "check": "render",
+   "detail": "softgate: warning: {\"stage\": \"reading fix\", \"detail\": \"IndexError: list index out of range\"}"
+  },
+  {
+   "check": "render",
+   "detail": "IndexError: list index out of range"
+  }
+ ],
+ "quick_only": false,
+ "reason": "softgate: warning: {\"stage\": \"reading fix\", \"detail\": \"IndexError: list index out of range\"}; IndexError: list index out of range"
+}

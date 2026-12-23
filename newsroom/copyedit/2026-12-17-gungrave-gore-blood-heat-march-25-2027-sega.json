@@ -1,0 +1,63 @@
+{
+ "story": "2026-12-17-gungrave-gore-blood-heat-march-25-2027-sega",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-17T08:48:58Z",
+   "by": "sonnet-ce-aef05c6f",
+   "hash_read": "ce2ee5543fd4a238ccf7821ed49a5862c7505bd3ba0e63bf3f304d652a0d5c40",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-17T11:44:15Z",
+   "by": "sonnet-helper-a4b811a",
+   "hash_read": "a74c49d5510070942d370eb98c930999c5228f69755c92288544275f52863f1b",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "headline",
+     "text": "ستصدر GUNGRAVE G.O.R.E\nفي 25 مارس 2027",
+     "why": "The 25 March 2027 game is GUNGRAVE G.O.R.E: BLOOD HEAT. GUNGRAVE G.O.R.E alone is the 2022 original, which the source says is being rebuilt. The headline therefore names the wrong (already released) game and a reader would think the 2022 game is releasing in 2027. The same short title appears in opener_hook and hook_short.",
+     "fix": ""
+    },
+    {
+     "kind": "meaning",
+     "field": "opener_hook",
+     "text": "ستصدر GUNGRAVE G.O.R.E\nفي 25 مارس 2027",
+     "why": "Same as headline: omits BLOOD HEAT, so it names the 2022 original.",
+     "fix": ""
+    },
+    {
+     "kind": "meaning",
+     "field": "hook_short",
+     "text": "ستصدر GUNGRAVE G.O.R.E في مارس",
+     "why": "Same as headline: omits BLOOD HEAT, so it names the 2022 original.",
+     "fix": ""
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-17T11:44:46Z",
+   "by": "sonnet-helper-a165f66",
+   "hash_read": "54837e02932a79bcbb03817dbdf9b102878f6ef3a02e6cdd7178c739d1474b1e",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-54837e02932a",
+  "hash": "54837e02932a79bcbb03817dbdf9b102878f6ef3a02e6cdd7178c739d1474b1e",
+  "at": "2026-12-17T11:44:46Z",
+  "by": "sonnet-helper-a165f66",
+  "round": 3
+ }
+}

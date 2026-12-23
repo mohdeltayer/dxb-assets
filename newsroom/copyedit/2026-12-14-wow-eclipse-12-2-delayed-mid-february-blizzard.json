@@ -1,0 +1,131 @@
+{
+ "story": "2026-12-14-wow-eclipse-12-2-delayed-mid-february-blizzard",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-15T02:14:27Z",
+   "by": "sonnet-reader-a541",
+   "hash_read": "aa9eb7d86bdb53937666f03d86bf576f1f23fbb6c33e979c743b9cb8b1e0c86a",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "certainty",
+     "field": "label",
+     "text": "رسمي",
+     "why": "«رسمي» needs a primary source (the company, platform or store) that was read; only outlets were read: «تقرير» with the outlet named"
+    },
+    {
+     "kind": "unsupported",
+     "field": "line6",
+     "text": "بعد\nأن وصلت تحديثات سابقة بأخطاء مزعجة",
+     "why": "The source says only that quality suffered in past updates ('too often we feel that it has'). It does not mention bugs or errors, so 'أخطاء مزعجة' adds a claim.",
+     "fix": ""
+    },
+    {
+     "kind": "unsupported",
+     "field": "post_threads",
+     "text": "بعد أخطاء تحديثات سابقة",
+     "why": "Same claim as line6: the source never says earlier updates had errors or bugs, only that quality suffered.",
+     "fix": ""
+    },
+    {
+     "kind": "attribution",
+     "field": "post_instagram",
+     "text": "المصدر: Blizzard عبر Kotaku.",
+     "why": "The source read is Blizzard's own post (worldofwarcraft.blizzard.com, by Ion Hazzikostas). Kotaku appears nowhere in the source, so naming it as the relay is invented attribution.",
+     "fix": "المصدر: Blizzard."
+    },
+    {
+     "kind": "attribution",
+     "field": "post_threads",
+     "text": "المصدر: Blizzard عبر Kotaku",
+     "why": "Same invented relay as in the Instagram text; the source is Blizzard's own post.",
+     "fix": "المصدر: Blizzard"
+    },
+    {
+     "kind": "number",
+     "field": "line4",
+     "text": "16",
+     "why": "not found in the source text (not cleared by the reader)"
+    },
+    {
+     "kind": "number",
+     "field": "post_instagram",
+     "text": "16",
+     "why": "not found in the source text (not cleared by the reader)"
+    },
+    {
+     "kind": "number",
+     "field": "post_x",
+     "text": "16",
+     "why": "not found in the source text (not cleared by the reader)"
+    },
+    {
+     "kind": "number",
+     "field": "post_threads",
+     "text": "16",
+     "why": "not found in the source text (not cleared by the reader)"
+    },
+    {
+     "kind": "date",
+     "field": "line4",
+     "text": "16 فبراير",
+     "why": "this day and month are not in the source text (not cleared by the reader)"
+    },
+    {
+     "kind": "date",
+     "field": "post_instagram",
+     "text": "16 فبراير",
+     "why": "this day and month are not in the source text (not cleared by the reader)"
+    },
+    {
+     "kind": "date",
+     "field": "post_x",
+     "text": "16 فبراير",
+     "why": "this day and month are not in the source text (not cleared by the reader)"
+    },
+    {
+     "kind": "date",
+     "field": "post_threads",
+     "text": "16 فبراير",
+     "why": "this day and month are not in the source text (not cleared by the reader)"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-15T02:15:27Z",
+   "by": "sonnet-reader-a0cc",
+   "hash_read": "47834183b73a2a7f67717fb5aa1789022a30054dbd957621f461ae761c9b46a2",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "certainty",
+     "field": "label",
+     "text": "رسمي",
+     "why": "«رسمي» needs a primary source (the company, platform or store) that was read; only outlets were read: «تقرير» with the outlet named"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-15T02:16:15Z",
+   "by": "sonnet-reader-a0d3",
+   "hash_read": "47834183b73a2a7f67717fb5aa1789022a30054dbd957621f461ae761c9b46a2",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-47834183b73a",
+  "hash": "47834183b73a2a7f67717fb5aa1789022a30054dbd957621f461ae761c9b46a2",
+  "at": "2026-12-15T02:16:15Z",
+  "by": "sonnet-reader-a0d3",
+  "round": 3
+ }
+}

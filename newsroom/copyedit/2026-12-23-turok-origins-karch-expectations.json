@@ -1,0 +1,91 @@
+{
+ "story": "2026-12-23-turok-origins-karch-expectations",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-22T23:13:13Z",
+   "by": "ce-turok-origins-",
+   "hash_read": "7f5de666a4e8590779967f79a6d72dd2e625220e8d5dfed5f5f7967da2bbaa44",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-22T23:30:52Z",
+   "by": "sonnet-ce-tk1",
+   "hash_read": "6571608af3fb03e2d8ccac51b5fcdca30647b3d59c60fa87567e15cd98a8750e",
+   "claims": 8,
+   "mechanical_fixed": [
+    {
+     "field": "post_instagram",
+     "from": "واللعبة تصويب تعاونية",
+     "to": "وهي لعبة تصويب تعاونية"
+    }
+   ],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-22T23:32:12Z",
+   "by": "sonnet-ce-tk2",
+   "hash_read": "6571608af3fb03e2d8ccac51b5fcdca30647b3d59c60fa87567e15cd98a8750e",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-22T23:46:52Z",
+   "by": "sonnet-ce-tk3",
+   "hash_read": "a9790efbc782c0653abb362e62bab605f6d5c9b77de67a656e4397ac24ce6562",
+   "claims": 8,
+   "mechanical_fixed": [
+    {
+     "field": "line1",
+     "from": "ولا يتوقع",
+     "to": "لا يتوقع"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "attribution",
+     "field": "line1",
+     "text": "Matt Karch",
+     "why": "The video lines never say who Matt Karch is. The source identifies him as Saber Interactive's CEO, and a viewer cannot link the name to Saber in the headline."
+    },
+    {
+     "kind": "attribution",
+     "field": "spoken",
+     "text": "Matt Karch",
+     "why": "The narration never gives his role (Saber Interactive CEO), so the listener does not know whose opinion this is."
+    },
+    {
+     "kind": "grammar",
+     "field": "spoken",
+     "text": "ولا يتوقع",
+     "why": "Same as line1: the narration opens with 'nor', with nothing before it. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "لا يتوقع"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-22T23:47:17Z",
+   "by": "sonnet-ce-tk5",
+   "hash_read": "8171de1dfb355ff4ec9f4a9c766e381d8d2806758692790508a391850791ad0c",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-8171de1dfb35",
+  "hash": "8171de1dfb355ff4ec9f4a9c766e381d8d2806758692790508a391850791ad0c",
+  "at": "2026-12-22T23:47:17Z",
+  "by": "sonnet-ce-tk5",
+  "round": 5
+ }
+}

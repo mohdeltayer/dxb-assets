@@ -1,0 +1,106 @@
+{
+ "story": "2026-12-22-god-save-birmingham-devolver-publisher-march-2027",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-21T21:11:51Z",
+   "by": "helper-sonnet-copy-p2q",
+   "hash_read": "f8b1ff02d899fa6391ec3d9b38fe9d1b01ff0f5e07c50a5dc6ff355aa4b5ba27",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-21T21:14:30Z",
+   "by": "helper-sonnet-copy-p2q-2",
+   "hash_read": "ca2109c4ccefcd7cd591342161b845f7c08c726b8408b7e964b969d0506dd9cf",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-21T22:31:31Z",
+   "by": "helper-sonnet-copy-reel-gs1",
+   "hash_read": "bae4cbeb1af9cfad6adfef84602adcb3265345dc59a4424a58417df508d8c6d8",
+   "claims": 10,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "unsupported",
+     "field": "headline",
+     "text": "تنضم إلى Devolver",
+     "why": "The source only lists Devolver Digital as publisher. It reports no joining, signing or new deal, so a reader would take this as a new development (possibly an acquisition)."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-21T22:31:50Z",
+   "by": "helper-sonnet-copy-reel-gs2",
+   "hash_read": "b36298d7eb230816958f782ccab6bdba308f759e91fd6866da1abe432e38f144",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-21T22:34:13Z",
+   "by": "helper-sonnet-copy-reel-gs3",
+   "hash_read": "02f8f0ca23f1e245bdb762f3def64ae7777f147142beb80fcfa290082dfd78bb",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-21T22:36:08Z",
+   "by": "helper-sonnet-copy-reel-gs4",
+   "hash_read": "aa2b8d3c9e737115f82dcdb1f43f9a8f0179239eed26cfaf4e2ece852a9858c4",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-21T23:19:27Z",
+   "by": "helper-sonnet-copy-reel-gs5",
+   "hash_read": "217217e8c8d0a3329660dd846a19fa23baee99c1637d3efeed3ab4d0a1887702",
+   "claims": 10,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "opener_hook",
+     "text": "لعبة God Save\nفي Birmingham",
+     "why": "Inserting «في» splits the title: a viewer would take the game to be called «God Save». The source title is «God Save Birmingham». The writer should keep the title whole."
+    },
+    {
+     "kind": "meaning",
+     "field": "hook_short",
+     "text": "لعبة God Save\nفي Birmingham",
+     "why": "Same split of the title: the game reads as «God Save», located in Birmingham. The title is «God Save Birmingham»."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-22T00:18:36Z",
+   "by": "helper-sonnet-ce-gs6",
+   "hash_read": "c7804127dd5f805d26dea680b7039ea428797799fce805e546bdbce79eca3e92",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-c7804127dd5f",
+  "hash": "c7804127dd5f805d26dea680b7039ea428797799fce805e546bdbce79eca3e92",
+  "at": "2026-12-22T00:18:36Z",
+  "by": "helper-sonnet-ce-gs6",
+  "round": 8
+ }
+}

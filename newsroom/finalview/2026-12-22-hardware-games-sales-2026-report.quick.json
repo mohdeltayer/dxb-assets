@@ -1,0 +1,88 @@
+{
+ "story": "2026-12-22-hardware-games-sales-2026-report.quick",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-22T20:13:39Z",
+   "by": "p2q-view-2015-hardware-games-sales-2026-report",
+   "file": "cards/quick/2026-12/2026-12-22-hardware-games-sales-2026-report.jpg",
+   "sha": "ebe5f36c91c9bdf0386e8cfe91ee7e0fedefd8c98ce666dd37b5114b0132a71c",
+   "cap_hash": "521398f0b72b081dbf03d5113409b277cda82adf70075d250ab99bada2c1fedb",
+   "believes": [
+    "Nintendo led game hardware unit sales in 2026 in the US, UK and Japan, according to GoNintendo (from the captions)",
+    "From the card footer 'المصدر: نينتيندو (Nintendo)', that Nintendo itself is the source of this news"
+   ],
+   "faults": [
+    {
+     "kind": "attribution",
+     "severity": "blocking",
+     "where": "frame 0s",
+     "text": "المصدر: نينتيندو (Nintendo)",
+     "why": "The source is a GoNintendo article based on a Games Industry compilation, not Nintendo. A viewer would think Nintendo announced or confirmed these results, and the footer contradicts the captions, which say بحسب GoNintendo. If it is meant as an image credit, it is worded as the news source.",
+     "owner": "copy_edit"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "cover",
+     "severity": "minor",
+     "where": "cover",
+     "text": "Nintendo logo only, with no headline or «تقرير» label",
+     "why": "The image alone does not say what happened. The claim and the label appear only in the captions."
+    },
+    {
+     "kind": "attribution",
+     "severity": "minor",
+     "where": "x",
+     "text": "بحسب GoNintendo",
+     "why": "The original number-crunching is by Games Industry, which the captions do not name."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-22T20:14:40Z",
+   "by": "p2q-view-2016-sales",
+   "file": "cards/quick/2026-12/2026-12-22-hardware-games-sales-2026-report.jpg",
+   "sha": "7ab78cd79f192a67db9f5a18cc4ea4b4ececa8bf7ae5cc5764e99c18158e6bd6",
+   "cap_hash": "521398f0b72b081dbf03d5113409b277cda82adf70075d250ab99bada2c1fedb",
+   "believes": [
+    "A report says Nintendo sold the most game hardware by units in 2026 in the US, UK and Japan",
+    "The information comes from GoNintendo"
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "attribution",
+     "severity": "minor",
+     "where": "x",
+     "text": "بحسب GoNintendo",
+     "why": "GoNintendo relays a breakdown compiled by 'Games Industry'; the captions (x and threads) and the card footer credit only GoNintendo. The finding itself is supported."
+    },
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "cover",
+     "text": "Nintendo logo only, with source, date and outlet branding",
+     "why": "The card has no headline or label, so on its own it does not say what happened; the captions carry the story. Nothing misleading."
+    },
+    {
+     "kind": "quantity",
+     "severity": "minor",
+     "where": "cover",
+     "text": "23 ديسمبر 2026",
+     "why": "The card is dated 23 December while today and the story slug are 22 December. It may be the scheduled publish date; the source text shows no date."
+    }
+   ],
+   "result": "approved"
+  }
+ ],
+ "approval": {
+  "id": "fv-7ab78cd79f-521398",
+  "sha": "7ab78cd79f192a67db9f5a18cc4ea4b4ececa8bf7ae5cc5764e99c18158e6bd6",
+  "cap_hash": "521398f0b72b081dbf03d5113409b277cda82adf70075d250ab99bada2c1fedb",
+  "file": "cards/quick/2026-12/2026-12-22-hardware-games-sales-2026-report.jpg",
+  "at": "2026-12-22T20:14:40Z",
+  "by": "p2q-view-2016-sales"
+ }
+}

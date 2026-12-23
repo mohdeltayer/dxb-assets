@@ -64,8 +64,13 @@ jobs:
           sparse-checkout: |
             templates/render_route.py
             templates/jobpath.py
+            templates/copyedit.py
+            templates/sourcetext.py
             templates/assets/server-lanes.json
             jobs/live
+            newsroom/stories
+            newsroom/copyedit
+            ops/cadence.json
           sparse-checkout-cone-mode: false
       - name: Job
         id: job
@@ -73,6 +78,8 @@ jobs:
           printf '%s' "$JOB_INPUT" | grep -Eq '^(jobs/live/)?[A-Za-z0-9][A-Za-z0-9._-]*$' || { echo "job must be a name or jobs/live/<name>.json"; exit 1; }
           j=$(python3 templates/jobpath.py live "$JOB_INPUT") || exit 1
           echo "job=$j" >> "$GITHUB_OUTPUT"; echo "job: $j"
+      - name: Copy edit approval (the build refuses to start without one, 14 Dec 2026, switch copy_edit)
+        run: python3 templates/copyedit.py gate "${{ steps.job.outputs.job }}"
       - name: Stagger
         run: sleep $(( $(printf '%s' "$JOB_INPUT" | cksum | cut -d' ' -f1) % 25 ))
       - name: Server slot or overflow
@@ -123,7 +130,7 @@ jobs:
     needs: route
     if: needs.route.outputs.lane == 'server' && inputs.dry != 'true'
     runs-on: [self-hosted, dxb-render]
-    timeout-minutes: 25
+    timeout-minutes: 32
     # One run per job file at a time, as in render.yml.
     concurrency:
       group: render-live-${{ inputs.job }}
@@ -147,6 +154,7 @@ jobs:
             jobs
             newsroom/stories
             arabic
+            ops
           clean: true
 
       - name: Job (a name or a path, adv-20261110-one-render-per-reel B)
@@ -255,7 +263,7 @@ jobs:
       # Render fails the job, before anything is committed, when a fetched source reports decode errors twice,
       # a shot's source stretch or the finished Reel shows a blocky smear (templates/decodecheck.py).
       - name: Render
-        timeout-minutes: 15
+        timeout-minutes: 22
         run: |
           start=$(date +%s)
           echo "SETUP_SECS=$(( start - T_START ))" >> "$GITHUB_ENV"
@@ -285,6 +293,13 @@ jobs:
         run: |
           out=$(python -c "import json; print(json.load(open('$JOB'))['out'])")
           echo "OUT=$out" >> "$GITHUB_ENV"
+          # station Final file (13 Dec 2026): full decode, smear, body loudness, length, first frame; fixes in place
+          # (re-encode, re-level the body, trim a black lead-in); only broken video that cannot be fixed stops the Reel
+          if python -c "import json,sys; sys.exit(0 if (json.load(open('ops/cadence.json')).get('stations') or {}).get('final') else 1)" 2>/dev/null && [ -f "$out" ]; then
+            python templates/finalfile.py run "$out" --story "$(python -c "import json; print(json.load(open('$JOB')).get('story') or '')")" | tee -a "$GITHUB_STEP_SUMMARY" \
+              || { echo "final file: broken video, not fixable (hard stop)"; exit 1; }
+            tail -n 1 newsroom/stations/final.jsonl > "$RUNNER_TEMP/final-row.jsonl" 2>/dev/null || true
+          fi
           stem="${out%.mp4}"; base="${stem%-reel-v*}"
           files="$out $base-strip.jpg $base-sheet.jpg"
           if [ -f "$base-frames.jpg" ]; then files="$files $base-frames.jpg"; fi   # every chosen frame as cropped (3 Dec 2026)
@@ -311,6 +326,7 @@ jobs:
 
           # 4 frames a second through the Reel (decodecheck.dense_strip), so the first second of every shot is seen
           if [ -f "$base-dense.jpg" ]; then files="$files $base-dense.jpg"; fi
+          if [ -f "$stem-thumb.jpg" ]; then files="$files $stem-thumb.jpg"; fi   # the cover beside the Reel (job "cover_in_video": false)
           if [ -f "$base-quality.json" ]; then files="$files $base-quality.json"; fi   # step 2, quality label (8 Dec 2026)
           mkdir -p "$RUNNER_TEMP/out"
           for f in $files; do cp --parents "$f" "$RUNNER_TEMP/out/"; done
@@ -334,6 +350,7 @@ jobs:
             python templates/footlib.py record "$RUNNER_TEMP/job-rendered.json" "$base-qc.json" && looks="$looks templates/assets/footage-library.json" || true
             if [ -f "$RUNNER_TEMP/art-picks.json" ]; then python templates/framepick.py merge "$RUNNER_TEMP/art-picks.json" && looks="$looks templates/assets/game-art.json"; fi   # the per-game art file (3 Dec 2026)
             if [ -f "$base-quality.json" ]; then python templates/quality.py flag "$base-quality.json" "$JOB" && looks="$looks newsroom/quality-flags.jsonl" || true; fi   # flagged Reels for the board and the digest (8 Dec 2026)
+            if [ -s "$RUNNER_TEMP/final-row.jsonl" ]; then mkdir -p newsroom/stations; cat "$RUNNER_TEMP/final-row.jsonl" >> newsroom/stations/final.jsonl; looks="$looks newsroom/stations/final.jsonl"; fi   # station Final file (13 Dec 2026)
             git add --sparse -f $files templates/assets/render-times.json $looks
             mkdir -p jobs/done; cp "$RUNNER_TEMP/job-rendered.json" "$JOB_DONE"; git add --sparse -f "$JOB_DONE"
             if [ -f "$JOB" ]; then git rm -q "$JOB"; fi
@@ -424,6 +441,21 @@ jobs:
               git add --sparse -f "$JOB"
               git commit -q -m "Server fixes for $(basename "$JOB" .json) (autofix, render refused for what is left)" || break
               git push -q origin "HEAD:$GITHUB_REF_NAME" && { echo "fixed job written back to $JOB"; break; }
+              sleep $(( i * 5 ))
+            done
+          fi
+          # the failed render's result goes to main, so the line's build station reads it at once with its reason
+          # (quick only, text, render) instead of waiting 75 minutes for a jobs/done that never comes (18 Dec 2026)
+          if [ -f "$RUNNER_TEMP/qc.json" ]; then
+            git config user.name "dxb-render"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            for i in 1 2 3; do
+              git fetch -q --depth=1 --filter=blob:none origin "$GITHUB_REF_NAME" && git reset -q --hard "origin/$GITHUB_REF_NAME"
+              python templates/renderfail.py write "$JOB" "$RUNNER_TEMP/qc.json" --log "$RUNNER_TEMP/all.log" \
+                --run "$GITHUB_RUN_ID" || break
+              git add --sparse -f newsroom/render-fail/
+              git commit -q -m "Render result for $(basename "$JOB" .json): failed (read by the line)" || break
+              git push -q origin "HEAD:$GITHUB_REF_NAME" && break
               sleep $(( i * 5 ))
             done
           fi

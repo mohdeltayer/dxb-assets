@@ -1,0 +1,59 @@
+{
+ "story": "2026-12-17-famitsu-dec7-13-sales",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-17T13:57:35Z",
+   "by": "sonnet-helper-ac3d7448",
+   "file": "cards/2026-12/famitsu-dec7-13-sales-reel-v2.mp4",
+   "sha": "717760f2d33e4c1a7bc78815e0efe66b44b4862141b4ef2168a5c57b08f85a6d",
+   "cap_hash": "138d7cd09cd75b8a94f2caf4358888916de44b9f9894cc668ed149d5a45e2d9c",
+   "believes": [
+    "Professor Layton and the New World of Steam topped Japan's weekly sales (Famitsu, 7 to 13 Dec 2026), with Switch 2 and Switch versions at first and second place, about 129 thousand copies combined",
+    "Attack on Titan 3 entered the chart as a new release at 8th (Switch 2, 22,834) and 10th (PS5, 17,084)",
+    "The rest of the top 10 is a countdown with each game's weekly and cumulative sales and last week's rank",
+    "Every on-screen rank, title, platform and number matches the Famitsu article"
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "frame 30.5s",
+     "text": "The sampled frames show rank 2 (51,264) at 30.5s and again at 33.0s and never the #1 row (Switch 2, 77,522).",
+     "why": "The headline and captions say Layton took first place, but no sampled frame shows the #1 row. It may appear after 33s or in a part not sampled. The producer should confirm the #1 row is on screen. Nothing shown contradicts the source."
+    },
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 3.0s",
+     "text": "The 4-panel opening collage reuses the pictures of the rank 2, 3 and 4 rows (Layton key art, Rhythm Heaven, Switch Sports Resort).",
+     "why": "The same pictures come back later in the chart rows. The cover itself (the Layton market scene) is not reused in the body. Rows 7 and 9 (Dragon Quest Monsters) and rows 8 and 10 (Attack on Titan 3) use different frames, so no picture repeats between rows."
+    },
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 10.5s",
+     "text": "The rank 8 Attack on Titan 3 shot shows an unclothed Titan figure lying down.",
+     "why": "It is stylised game footage with no explicit detail and no gore, so it is not graphic. It is borderline for a Gulf audience and the shot could be swapped."
+    },
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 8.0s",
+     "text": "Cross-fade between rows 9 and 8 overlaps the text of the two rows.",
+     "why": "This is a brief transition and the text is readable before and after it."
+    }
+   ],
+   "result": "approved"
+  }
+ ],
+ "approval": {
+  "id": "fv-717760f2d3-138d7c",
+  "sha": "717760f2d33e4c1a7bc78815e0efe66b44b4862141b4ef2168a5c57b08f85a6d",
+  "cap_hash": "138d7cd09cd75b8a94f2caf4358888916de44b9f9894cc668ed149d5a45e2d9c",
+  "file": "cards/2026-12/famitsu-dec7-13-sales-reel-v2.mp4",
+  "at": "2026-12-17T13:57:35Z",
+  "by": "sonnet-helper-ac3d7448"
+ }
+}

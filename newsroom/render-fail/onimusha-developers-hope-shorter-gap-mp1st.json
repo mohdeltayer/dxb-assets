@@ -1,0 +1,18 @@
+{
+ "job": "onimusha-developers-hope-shorter-gap-mp1st",
+ "at": "2026-12-22T11:43:18Z",
+ "run": "51048575393",
+ "verdict": "fail",
+ "findings": [
+  {
+   "check": "render",
+   "detail": "raise ValueError(f\"{item['file']}: no Steam trailer starting {item['trailer']!r} on app {item['steam']}\")"
+  },
+  {
+   "check": "render",
+   "detail": "ValueError: onimusha-way-of-the-sword-pv7.mp4: no Steam trailer starting '05_PV7_Multi_EN-Asia_None_FullHD' on app 2638890"
+  }
+ ],
+ "quick_only": false,
+ "reason": "raise ValueError(f\"{item['file']}: no Steam trailer starting {item['trailer']!r} on app {item['steam']}\"); ValueError: onimusha-way-of-the-sword-pv7.mp4: no Steam trailer starting '05_PV7_Multi_EN-Asia_None_FullHD' on app 2638890"
+}

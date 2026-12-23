@@ -1,0 +1,54 @@
+{
+ "story": "2026-12-22-cast-n-chill-out-now-xbox-series",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-22T01:12:33Z",
+   "by": "ae9b4e4331908147b",
+   "hash_read": "29c6f3b918241ce47daa063cb5f1ca3100411a0deed345c68da739f9e4736ca0",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "unsupported",
+     "field": "post_threads",
+     "text": "برفقة كلبك",
+     "why": "The source says 'loyal companion' and never says it is a dog."
+    },
+    {
+     "kind": "unsupported",
+     "field": "post_quick_threads",
+     "text": "برفقة كلبك",
+     "why": "The source says 'loyal companion' and never says it is a dog."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-22T01:13:01Z",
+   "by": "a8b3775714e9e30f0",
+   "hash_read": "1103919ff5d272f3decfed47903167553f908d7b4b678c8dbcf00886ceaadd5c",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-22T03:21:08Z",
+   "by": "sonnet-helper-a520f632",
+   "hash_read": "5b10c9ca84ac35de5d63203bf888d83dd3a82bb7a1b91a19ac6265b66b303ebe",
+   "claims": 10,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-5b10c9ca84ac",
+  "hash": "5b10c9ca84ac35de5d63203bf888d83dd3a82bb7a1b91a19ac6265b66b303ebe",
+  "at": "2026-12-22T03:21:08Z",
+  "by": "sonnet-helper-a520f632",
+  "round": 3
+ }
+}

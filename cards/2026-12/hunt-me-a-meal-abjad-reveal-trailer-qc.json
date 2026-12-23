@@ -1,0 +1,275 @@
+{
+ "name": "hunt-me-a-meal-abjad-reveal-trailer",
+ "out": "cards/2026-12/hunt-me-a-meal-abjad-reveal-trailer-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "no ledger search recorded: python3 newsroom/ledger.py find <words> --record 2026-12-22-hunt-me-a-meal-abjad-reveal-trailer"
+  },
+  {
+   "stage": "build gate",
+   "detail": "story file: \"footage\" missing"
+  },
+  {
+   "stage": "build gate",
+   "detail": "report brief: angle \"why_now\" has 0 words (at least 8): say what the sighting usually means, the precedent and what is not confirmed, or it is not a Reel"
+  },
+  {
+   "stage": "build gate",
+   "detail": "report brief: angle \"what_it_means_here\" has 0 words (at least 8): say what the sighting usually means, the precedent and what is not confirmed, or it is not a Reel"
+  },
+  {
+   "stage": "build gate",
+   "detail": "story file: \"subject_person\" missing: null, or {\"name\", \"role\", \"photo_source\"} when a person is the subject (adv-20261111-person-stories-gate)"
+  },
+  {
+   "stage": "build gate",
+   "detail": "spoken: write \"spoken\": the story as one paragraph of 2 to 3 Arabic sentences told to a friend, then cut the lines from it in order (Mohammad, 15 Nov 2026)"
+  },
+  {
+   "stage": "pace",
+   "detail": "pace: nothing changes for 30.9 s at 0.0 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
+  },
+  {
+   "stage": "credit",
+   "detail": "credit ladder step 6 (two lines): «المصدر: سعودي جيمر (Saudi Gamer)‏  ·  ‏22 ديسمبر 2026» -> «المصدر: سعودي / جيمر (Saudi Gamer)‏ · ‏22 ديسمبر 2026» at 40 px"
+  }
+ ],
+ "ladder": [],
+ "job_to_pass_min": 6.0,
+ "at": "2026-12-22T11:28:20Z",
+ "findings": [],
+ "notes": [
+  "length 30.9 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "pace: nothing changes for 30.9 s at 0.0 (change every 4 s)",
+  "render_job: audio split: not applied, audio as rendered; reason job sets audio_split false",
+  "render_job: lifeless: {\"score\": 14.3, \"still_share\": 0.096, \"longest_still\": 2.4, \"cuts_per_10s\": 3.29, \"held_under_text\": 0.0, \"secs\": 33.4, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+ ],
+ "autofixed": [
+  {
+   "where": "text fit",
+   "rule": "text_fit",
+   "what": "fallback: fallback: the fit left a line empty; the lines kept as written"
+  }
+ ],
+ "job_sha": "445d0782b219d5b5d4909195e299e5e8421ec574",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 0.56,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": 1.78,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/hunt-me-a-meal-abjad-reveal-trailer-look-1.jpg",
+  "cards/2026-12/hunt-me-a-meal-abjad-reveal-trailer-look-2.jpg",
+  "cards/2026-12/hunt-me-a-meal-abjad-reveal-trailer-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "trailer",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "pass",
+   "what": ""
+  }
+ },
+ "job_path": "jobs/done/hunt-me-a-meal-abjad-reveal-trailer.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.12,
+  "fetch": 0.09,
+  "shots": 0.09,
+  "checks": 0.95,
+  "render": 3.24,
+  "after": 0.37,
+  "upload": 0.3,
+  "job": 4.75
+ },
+ "job_after_autofix": {
+  "render_lane": "server",
+  "skin": "house",
+  "jingle": "launch",
+  "template": "trailer",
+  "theme": "spectacle",
+  "style": "lines",
+  "cut": false,
+  "audio_split": false,
+  "speech_keep": false,
+  "sfx_ok": "one uncut stretch, picture and sound from the same seconds",
+  "layout": "showcase",
+  "showcase_bg": "blur",
+  "showcase_fit": "full",
+  "showcase_rows": 3,
+  "head_size": 76,
+  "max_zoom": 2.0,
+  "person_photo": "none",
+  "subject_person": null,
+  "built_by": "production-2",
+  "track_from_first_shot": true,
+  "story_class": "trailer",
+  "name": "hunt-me-a-meal-abjad-reveal-trailer",
+  "story": "2026-12-22-hunt-me-a-meal-abjad-reveal-trailer",
+  "game": "Hunt Me a Meal",
+  "game_key": "hunt me a meal",
+  "game_short": "Hunt Me a Meal",
+  "game_aliases": [
+   "Hunt Me a Meal"
+  ],
+  "genre": [
+   "simulation"
+  ],
+  "label": "تقرير",
+  "chip": "تقرير",
+  "kind_news": "trailer",
+  "story_class_why": "trailer hand-over: the official trailer itself, one uncut stretch, its own sound",
+  "headline": "استوديو سعودي يكشف\nلعبة Hunt Me a Meal",
+  "source": "المصدر: سعودي جيمر (Saudi Gamer)",
+  "date": "2026-12-22",
+  "texts": {
+   "instagram": "تقرير: الكشف عن Hunt Me a Meal من استوديو Abjad Games السعودي\n\nأعلن استوديو Abjad Games (أبجد قيمز) في الرياض عن Hunt Me a Meal، وهي لعبة كوميدية على PC تدير فيها مطعمًا، لكن عليك أولًا أن تصطاد المكونات قبل طهيها. يمكنك اللعب وحدك أو تعاونيًا حتى أربعة لاعبين، ولم يُعلن موعد إصدارها بعد.\n\nالمصدر: سعودي جيمر (Saudi Gamer)\n\n#ألعاب #أخبار_الألعاب #HuntMeAMeal #ألعاب_سعودية",
+   "x": "تقرير: استوديو Abjad Games السعودي يكشف لعبة Hunt Me a Meal، وهي لعبة طبخ كوميدية على PC تدعم اللعب التعاوني حتى أربعة لاعبين، ولم يُعلن موعد إصدارها بعد.",
+   "threads": "تقرير: استوديو Abjad Games السعودي يكشف لعبة Hunt Me a Meal، وهي لعبة طبخ كوميدية على PC تدعم اللعب التعاوني حتى أربعة لاعبين، ولم يُعلن موعد إصدارها بعد.\n\nالمصدر: سعودي جيمر (Saudi Gamer)\nhttps://www.saudigamer.com/hunt-me-a-meal-revealed-by-saudi-studio-abjad-games/",
+   "reel_x": "في هذا الفيديو: العرض الرسمي للعبة Hunt Me a Meal من استوديو Abjad Games السعودي، وهي قادمة إلى PC ولم يُعلن موعدها بعد.",
+   "reel_threads": "في هذا الفيديو: العرض الرسمي للعبة Hunt Me a Meal من استوديو Abjad Games السعودي، وهي قادمة إلى PC ولم يُعلن موعدها بعد.\n\nالمصدر: سعودي جيمر (Saudi Gamer)\nhttps://www.saudigamer.com/hunt-me-a-meal-revealed-by-saudi-studio-abjad-games/",
+   "hook": "استوديو سعودي\nلعبة Hunt Me a Meal",
+   "hook_short": "استوديو سعودي\nلعبة Hunt Me a Meal"
+  },
+  "footage_source": "Abjad Games official trailer on the Steam page (app 4673530)",
+  "footage": [
+   {
+    "file": "hunt-me-a-meal-trailer.mp4",
+    "repo": "live/2026-12-22/hunt-me-a-meal-trailer.mp4",
+    "own_trailer": true,
+    "published": "2026-12-22"
+   }
+  ],
+  "shots": [
+   [
+    "hunt-me-a-meal-trailer.mp4",
+    0.0,
+    30.9,
+    [
+     [
+      0,
+      0.5
+     ]
+    ]
+   ]
+  ],
+  "lines": [
+   [
+    0,
+    0,
+    [
+     [
+      " ",
+      {}
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    0,
+    "المصدر: سعودي جيمر (Saudi Gamer)",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ],
+  "track": [
+   "hunt-me-a-meal-trailer.mp4",
+   0.0
+  ],
+  "opener": {
+   "cover_footage": true,
+   "cover_at": [
+    [
+     "hunt-me-a-meal-trailer.mp4",
+     22.0
+    ]
+   ]
+  },
+  "cover_at": [
+   [
+    "hunt-me-a-meal-trailer.mp4",
+    22.0
+   ]
+  ],
+  "opener_hook": "استوديو سعودي\nلعبة Hunt Me a Meal",
+  "hook_short": "استوديو سعودي\nلعبة Hunt Me a Meal",
+  "showcase_reason": "the trailer itself at its own width, uncut (step 5B)",
+  "cut_ok": [
+   [
+    "hunt-me-a-meal-trailer.mp4",
+    0.0,
+    "the trailer runs as one uncut stretch; its own scene cuts are part of the trailer"
+   ]
+  ],
+  "drift_ok": [
+   [
+    "hunt-me-a-meal-trailer.mp4",
+    0.0,
+    "the trailer runs as one uncut stretch; its own scene cuts are part of the trailer"
+   ]
+  ],
+  "letterbox_ok": [
+   [
+    "hunt-me-a-meal-trailer.mp4",
+    0.0,
+    "the trailer runs as one uncut stretch; its own scene cuts are part of the trailer"
+   ]
+  ],
+  "frame_ok": [
+   [
+    "hunt-me-a-meal-trailer.mp4",
+    0.0,
+    "the trailer runs as one uncut stretch; its own scene cuts are part of the trailer"
+   ]
+  ],
+  "reel_check": {
+   "source read and first report noted": "yes: Steam page and Saudi Gamer",
+   "not already posted (ledger find)": "yes: trailer hand-over, nothing posted",
+   "angle before lines": "yes: the reveal trailer itself",
+   "footage first, official": "yes: the studio's Steam trailer",
+   "credit on every clip": "yes: source line on screen",
+   "sound": "yes: the trailer's own sound",
+   "release verbs and house rules": "yes: no em dash",
+   "names match names-ar": "yes: Latin names as printed",
+   "picture matches the lines": "yes: no story lines"
+  },
+  "out": "cards/2026-12/hunt-me-a-meal-abjad-reveal-trailer-reel-v1.mp4",
+  "text_fit": {
+   "fitted": true,
+   "result": "fallback"
+  },
+  "stations": {
+   "text_fit": {
+    "result": "fallback",
+    "at": "2026-12-22T11:23:25Z",
+    "what": "fallback: the fit left a line empty; the lines kept as written"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "fallback",
+    "at": "2026-12-22T11:20:59Z",
+    "what": "fallback: the fit left a line empty; the lines kept as written",
+    "station": "text_fit"
+   },
+   {
+    "result": "fallback",
+    "at": "2026-12-22T11:23:25Z",
+    "what": "fallback: the fit left a line empty; the lines kept as written",
+    "station": "text_fit"
+   }
+  ]
+ }
+}

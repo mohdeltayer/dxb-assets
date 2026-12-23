@@ -1,0 +1,98 @@
+{
+ "name": "gta-vi-mandy-actor-lexie-shoaibi-secrecy-ign",
+ "out": "cards/2026-12/gta-vi-mandy-actor-lexie-shoaibi-secrecy-ign-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "job: \"subject_person\" is the story file's, copied (the server reads it for qc person_shown)"
+  },
+  {
+   "stage": "build gate",
+   "detail": "person: a person is the subject (Lexie Shoaibi (actor, voice and motion capture of Mandy)): the job carries \"person\": [[photo, name, role, 0, t1, {...}]], the photo box and name plate opening on frame 0 (people rule, 23 Oct; face on the cover, 24 Oct)"
+  },
+  {
+   "stage": "build gate",
+   "detail": "built_by missing: set \"built_by\": \"<the building session, e.g. production-2>\"; the director PASS must come from someone else (presubmit.py director ... --by <director>)"
+  },
+  {
+   "stage": "shot scan",
+   "detail": "footage scan stopped at its cap (180 s); shots as written, automatic slots from the footage library or evenly spaced"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 0: gta6-launch-master.mp4 at 40.2 s: soft or blurred (2.1); soft or blurred (3.4); too dark; no clean moment among 4 candidates, kept"
+  },
+  {
+   "stage": "credit",
+   "detail": "credit row opened on 'IGN\\u200f  ·  \\u200f22': «المصدر:» put in front"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 0,
+   "step": "frames",
+   "why": "kept: soft or blurred (2.1); soft or blurred (3.4); too dark"
+  },
+  {
+   "kind": "picture",
+   "slot": 0,
+   "step": "a",
+   "why": "blocked (kissing in a shower; suggestive dancing in a pink-lit club): moved to gta6-launch-master.mp4 at 68.8 s (matching shot)"
+  },
+  {
+   "kind": "text",
+   "slot": "line 1",
+   "step": "a",
+   "why": "3.1 s of 3.3 s: shot 2 lengthened by 0.24 s"
+  }
+ ],
+ "job_to_pass_min": 11.6,
+ "at": "2026-12-22T06:03:34Z",
+ "findings": [],
+ "notes": [
+  "length 13.9 s before the end card (target 12 to 20 s)",
+  "render_job: audio split: applied; music_pct 89.6; leak_pct 0.1; cache {'hit': 0, 'miss': 5}; separate_secs 7.2; secs 10.8",
+  "render_job: lifeless: {\"score\": 4.0, \"still_share\": 0.0, \"longest_still\": 0.0, \"cuts_per_10s\": 1.83, \"held_under_text\": 0.0, \"secs\": 16.4, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}",
+  "estimate: headline: 23 characters on one line with a Latin name: about 22 fit; cut or rebreak (estimate; the server font check is final)"
+ ],
+ "autofixed": [],
+ "job_sha": "5edc85fa5014d0011b9b49684edae71932b6ad4e",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 0.56,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": 2.0,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/gta-vi-mandy-actor-lexie-shoaibi-secrecy-ign-look-1.jpg",
+  "cards/2026-12/gta-vi-mandy-actor-lexie-shoaibi-secrecy-ign-look-2.jpg",
+  "cards/2026-12/gta-vi-mandy-actor-lexie-shoaibi-secrecy-ign-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "trailer",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "pass",
+   "what": ""
+  }
+ },
+ "job_path": "jobs/done/gta-vi-mandy-actor-lexie-shoaibi-secrecy-ign.json",
+ "stage_minutes": {
+  "queue": 0.02,
+  "setup": 0.17,
+  "fetch": 0.08,
+  "shots": 3.04,
+  "checks": 0.97,
+  "render": 5.37,
+  "after": 0.6,
+  "upload": 0.07,
+  "job": 10.07
+ }
+}

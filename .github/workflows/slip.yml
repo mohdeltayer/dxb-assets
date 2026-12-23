@@ -90,6 +90,8 @@ jobs:
 
       - name: Build (no model)
         id: build
+        env:
+          GH_TOKEN: ${{ github.token }}   # the age lane's quick post dispatches quick-image.yml (13 Dec 2026)
         run: |
           set +e
           python3 templates/slip.py build "$RUNNER_TEMP/slip.json" --lane "$LANE" --result "$RUNNER_TEMP/result.json"
@@ -146,6 +148,10 @@ jobs:
           if [ "${{ steps.build.outputs.state }}" = "built" ]; then files="$files newsroom/stories/$SLIP.json ${{ steps.build.outputs.job }}"; fi
           # quick only (exact game rule, 11 Dec 2026): no footage of the game itself, the story file for the quick post
           if [ "${{ steps.build.outputs.state }}" = "quick_only" ]; then files="$files newsroom/stories/$SLIP.json"; fi
+          # the age lane (Mohammad, 13 Dec 2026: nothing dropped for age): a quick post is written ready in
+          # newsroom/quickpost.jsonl; a story moved to roundup goes into newsroom/tray.json with its story file
+          if [ "${{ steps.build.outputs.state }}" = "quick_only" ] && [ -f newsroom/quickpost.jsonl ]; then files="$files newsroom/quickpost.jsonl"; fi
+          if [ "${{ steps.build.outputs.state }}" = "tray" ]; then files="$files newsroom/stories/$SLIP.json newsroom/tray.json"; fi
           # a person found at build time (people library, 23 Nov 2026): the photo, and the register entry merged into
           # whatever the register holds on main when this commits
           people=$(python3 -c "import json,sys; j=json.load(open(sys.argv[1])); print(' '.join(j.get('people_added') or []))" "${{ steps.build.outputs.job }}" 2>/dev/null || true)
@@ -154,11 +160,14 @@ jobs:
             [ -f "live/people/$k.jpg" ] && files="$files live/people/$k.jpg"
             python3 -c "import json,sys; r=json.load(open('templates/assets/people.json')); json.dump({'key': sys.argv[1], 'entry': r['people'][sys.argv[1]]}, open(sys.argv[2], 'w'), ensure_ascii=False)" "$k" "$RUNNER_TEMP/person-$k.json"
           done
-          for f in $files; do [ "$f" = templates/assets/people.json ] || cp --parents "$f" "$RUNNER_TEMP/keep/"; done
+          for f in $files; do case "$f" in templates/assets/people.json|newsroom/quickpost.jsonl|newsroom/tray.json) ;; *) cp --parents "$f" "$RUNNER_TEMP/keep/";; esac; done
+          # shared ledgers are merged, never copied over (other runs write them too)
+          for f in newsroom/quickpost.jsonl newsroom/tray.json; do [ -f "$f" ] && cp "$f" "$RUNNER_TEMP/ours-$(basename "$f")"; done
           for i in 1 2 3 4 5; do
             git fetch -q --depth=1 origin main
             git reset -q --hard origin/main
             cp -r "$RUNNER_TEMP/keep/." .
+            python3 templates/agelane.py merge "$RUNNER_TEMP" "$SLIP" || true
             for k in $people; do python3 templates/people.py merge "$RUNNER_TEMP/person-$k.json"; done
             git add --sparse -f $files
             git commit -q -m "Slip $SLIP: ${{ steps.build.outputs.state }} (lane $LANE, no model step)" || { echo "nothing to commit"; break; }
@@ -176,6 +185,11 @@ jobs:
           # assets, text fit and sound stations have worked on the job, one job per free render slot
           if [ "$LANE" = "live" ] && python3 -c "import json,sys; sys.exit(0 if json.load(open('ops/cadence.json')).get('line') is True else 1)" 2>/dev/null; then
             echo "line on: the render is started by the line's build station" | tee -a "$GITHUB_STEP_SUMMARY"; exit 0
+          fi
+          # the copy edit (14 Dec 2026, switch copy_edit): no render without an approval for these exact words; the
+          # session's runs read it (copyedit.py pending) and start the render once approved
+          if [ "$LANE" = "live" ] && ! python3 templates/copyedit.py gate "$job"; then
+            echo "waiting for the copy edit: the render starts once it approves these words" | tee -a "$GITHUB_STEP_SUMMARY"; exit 0
           fi
           if [ "$LANE" = "test" ]; then
             gh workflow run render.yml --repo "$GITHUB_REPOSITORY" --ref main -f job="$job"
@@ -198,5 +212,5 @@ jobs:
           gh workflow run quick-post.yml --repo "$GITHUB_REPOSITORY" --ref main -f story="$sid" -f mode=live && echo "quick post dispatched for $sid"
 
       - name: Failed slip
-        if: steps.build.outputs.state != 'built' && steps.build.outputs.state != 'quick_only'
+        if: steps.build.outputs.state != 'built' && steps.build.outputs.state != 'quick_only' && steps.build.outputs.state != 'tray'
         run: echo "slip $SLIP not built; the reasons are in newsroom/slips/$SLIP.json and the summary"; exit 1

@@ -289,6 +289,15 @@ def order_key(obj):
     """Nearest deadline first, Big before Small: deadlines are compared by the hour, and inside the same hour a Big
     story goes first; no deadline (evergreen) goes last."""
     d = _t(obj.get('deadline'))
+    try:                                            # no drop on age (Mohammad, 13 Dec 2026): inside each rank (Big, then
+        import agelane as AL                        # Small) the shortest time left goes first, to the minute
+        if AL.on():
+            big = 0 if obj.get('big') or is_big(obj) else 1
+            if not d:
+                return (big, dt.datetime.max.replace(tzinfo=UTC), '')
+            return (big, d, iso(d))
+    except ImportError:
+        pass
     if not d:
         return (dt.datetime.max.replace(tzinfo=UTC), 1, '')
     return (d.replace(minute=0, second=0, microsecond=0), 0 if obj.get('big') or is_big(obj) else 1, iso(d))
@@ -458,7 +467,7 @@ def unscheduled_alarms(now=None):
     return [{'key': 'unsched|' + r['base'], 'kind': 'built-unscheduled',
              'line': ('%s built %d min ago and not scheduled (%s%s): ' % (
                  r['base'], r['minutes'], r['state'], (' for ' + r['slot']) if r.get('slot') else '')) + (
-                 'past its deadline %s: the exceptions desk posts it with a note or drops it (reason old) (E4)'
+                 'past its deadline %s: the exceptions desk posts it with a note, or a quick post when no slot is left (E4; nothing dropped for age, 13 Dec 2026)'
                  % r['deadline'] if r.get('past_deadline') else
                  'schedule it at the next free slot now; without a Publer read, from the records, and say so (E4)'),
              'clears': 'serverpost.py scheduled <story> --slot <ISO> after the submit reads complete'} for r in rows]

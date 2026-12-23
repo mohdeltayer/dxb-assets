@@ -1,0 +1,188 @@
+{
+ "story": "2026-12-22-ace-combat-8-original-soundtrack-cd-2027",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-22T15:51:08Z",
+   "by": "ad3bc5a854901e7a7",
+   "file": "cards/2026-12/ace-combat-8-soundtrack-cd-2027-reel-v1.mp4",
+   "sha": "d02b374088776acb87da447d1f63164b0e5e6225e62e76e90c875dc21fa5c0e5",
+   "cap_hash": "b7396a136c8f39434732926331ef7061f92edde8eaa277b8a9bb419b12e2ff7b",
+   "believes": [
+    "Bandai Namco has officially announced a CD release of the ACE COMBAT 8 soundtrack in 2027",
+    "The set has 6 CDs with more than 100 tracks",
+    "The music ranges across orchestral, folk and rock",
+    "From the cover alone: ACE COMBAT (possibly the whole series) music is coming on 6 discs"
+   ],
+   "faults": [
+    {
+     "kind": "cover",
+     "severity": "blocking",
+     "where": "cover",
+     "text": "موسيقى ACE COMBAT: على 6 أقراص",
+     "why": "The game number 8 is missing and the colon is left dangling, so the headline looks cut. The cover alone reads as a series-wide Ace Combat music collection, but the source is only the ACE COMBAT 8: WINGS OF THEVE soundtrack. Fix: ACE COMBAT 8.",
+     "owner": "picture"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 3s",
+     "text": "ACE COMBAT 30th ANNIVERSARY badge",
+     "why": "Series art, not ACE COMBAT 8 art, and the source mentions no anniversary. A viewer could think this is a 30th anniversary set, especially after the cover without the 8."
+    },
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 10.5s and 13s",
+     "text": "9/10 SHACKNEWS, 9/10 GAMINGBOLT, \"A HIGH-ADRENALINE DELIGHT\"",
+     "why": "Review scores and a quote from trailer footage, unrelated to the soundtrack. The outlet names are partly hidden or faded (SHACKNEWS behind the jet, GAMINGBOLT cut off)."
+    },
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "frame 8s",
+     "text": "تضم المجموعة 6 أقراص CD وأكثر من 100 مقطوعة.",
+     "why": "The text is very faint in this frame, apparently mid-fade. It is fully readable at 10.5s."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-22T16:33:16Z",
+   "by": "ad2e2691fea630fa2",
+   "file": "cards/2026-12/ace-combat-8-soundtrack-cd-2027-reel-v2.mp4",
+   "sha": "376c8cd3d1310ad905930854888c2c6fcf0c723ccc43a256854bd849545c593d",
+   "cap_hash": "b7396a136c8f39434732926331ef7061f92edde8eaa277b8a9bb419b12e2ff7b",
+   "believes": [
+    "Bandai Namco officially announced that the ACE COMBAT 8: WINGS OF THEVE soundtrack will be released on CD in 2027.",
+    "It is a 6-CD set with more than 100 tracks.",
+    "The music ranges across orchestral, folk and rock."
+   ],
+   "faults": [
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 10.5s-13.0s",
+     "text": "Trailer overlays: 9/10 SHACKNEWS, 9/10 GAMINGBOL (partly cut off), 'A HIGH-ADRENALINE DELIGHT' SHACKNEWS",
+     "why": "These are review praise burned into the game's trailer footage and are not part of the soundtrack news or its source. They could be read as scores for the game, but they do not change the story.",
+     "owner": "assets"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "cover",
+     "severity": "minor",
+     "where": "cover",
+     "text": "أقراص موسيقى لعبة ACE COMBAT",
+     "why": "The cover omits the '8'. The next frames and all captions name ACE COMBAT 8, so nobody is misled."
+    },
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 3.0s",
+     "text": "ACE COMBAT 30th ANNIVERSARY badge",
+     "why": "This is a series emblem, not the game or the soundtrack, and the source does not mention the anniversary. It is the right series and the on-screen text makes no anniversary claim."
+    },
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "frame 8.0s",
+     "text": "تضم المجموعة 6 أقراص CD وأكثر من 100 مقطوعة (faded)",
+     "why": "The line is caught mid fade-in. It is fully readable at 10.5s and 13.0s."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-22T18:56:30Z",
+   "by": "sonnet-fv-ace1",
+   "file": "cards/2026-12/ace-combat-8-soundtrack-cd-2027-reel-v3.mp4",
+   "sha": "17b11295c6bd1873e000459504776825e79a440e2b418f291b8b6bb142d2138f",
+   "cap_hash": "b7396a136c8f39434732926331ef7061f92edde8eaa277b8a9bb419b12e2ff7b",
+   "believes": [
+    "Bandai Namco officially announced that the ACE COMBAT 8: WINGS OF THEVE soundtrack will be released on CD in 2027",
+    "It is a 6-CD set with more than 100 tracks",
+    "The music ranges across orchestral, folk and rock"
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "cover",
+     "severity": "minor",
+     "where": "cover",
+     "text": "أقراص موسيقى لعبة ACE COMBAT",
+     "why": "The cover omits the number 8. The headline in later frames and all captions name ACE COMBAT 8."
+    },
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 3.0s",
+     "text": "ACE COMBAT 30th ANNIVERSARY emblem",
+     "why": "A series anniversary badge that the source does not mention. A viewer might link the CD set to the anniversary, but no on-screen text claims it."
+    },
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "frame 8.0s",
+     "text": "تضم المجموعة 6 أقراص CD وأكثر من 100 مقطوعة",
+     "why": "The body text is very faint in what looks like a fade transition. The same sentence is clear at 10.5s and 13.0s."
+    }
+   ],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-22T19:22:04Z",
+   "by": "fv-helper-a2cad2d8",
+   "file": "cards/2026-12/ace-combat-8-soundtrack-cd-2027-reel-v3.mp4",
+   "sha": "17b11295c6bd1873e000459504776825e79a440e2b418f291b8b6bb142d2138f",
+   "cap_hash": "b7396a136c8f39434732926331ef7061f92edde8eaa277b8a9bb419b12e2ff7b",
+   "believes": [
+    "بانداي نامكو أعلنت رسميًا أن الموسيقى التصويرية للعبة ACE COMBAT 8 ستصدر على أقراص CD في 2027",
+    "المجموعة من 6 أقراص وتضم أكثر من 100 مقطوعة",
+    "موسيقاها تتنوع بين الأوركسترا والفلكلور والروك"
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 3s",
+     "text": "شعار ACE COMBAT 30th ANNIVERSARY",
+     "why": "The source does not mention the 30th anniversary. A viewer might link the CD set to it. It is the same series and no on-screen text or caption claims the link."
+    },
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "frame 8s",
+     "text": "تضم المجموعة 6 أقراص CD وأكثر من 100 مقطوعة (dimmed over a near-black PROJECT ACES logo)",
+     "why": "Looks like a momentary fade. The same line is fully readable at 10.5s and 13s."
+    },
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "frame 10.5s",
+     "text": "تضم المجموعة 6 أقراص CD وأكثر من 100 مقطوعة",
+     "why": "'6 CDs and more than 100 tracks' reads slightly oddly; the source says over 100 tracks in a 6-CD set. The numbers are correct."
+    },
+    {
+     "kind": "certainty",
+     "severity": "minor",
+     "where": "instagram",
+     "text": "تصدر في 2027 (also x and threads)",
+     "why": "The source says 'scheduled' and subject to change. The captions state it flatly, while the Reel says 'مقرر'."
+    }
+   ],
+   "result": "approved"
+  }
+ ],
+ "approval": {
+  "id": "fv-17b11295c6-b7396a",
+  "sha": "17b11295c6bd1873e000459504776825e79a440e2b418f291b8b6bb142d2138f",
+  "cap_hash": "b7396a136c8f39434732926331ef7061f92edde8eaa277b8a9bb419b12e2ff7b",
+  "file": "cards/2026-12/ace-combat-8-soundtrack-cd-2027-reel-v3.mp4",
+  "at": "2026-12-22T19:22:04Z",
+  "by": "fv-helper-a2cad2d8"
+ }
+}

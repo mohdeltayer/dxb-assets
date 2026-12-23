@@ -364,3 +364,16 @@ bottom or top edge; never on a face, logo or printed text) and a strip BELOW it 
 - Add our effects over footage, or put trailer sound from another moment under a shot.
 - Use stills for a trailer, reveal, update or gameplay story when official footage exists.
 - Use a blurred fill, put a headline over a face, or print tokens or IDs in any file, card or log.
+
+## 4m. Lane split, one-week test (Mohammad via the advisor, 15 Dec 2026, to 22 Dec)
+Production 2 posts the X and Threads quick posts through Buffer (same texts, image, labels and gates as 4l), and
+logs each one: `python3 templates/lanes.py log buffer quick <story id> <x|threads> sent|failed "<reason>" --by p2`.
+On a Buffer failure Production 2 writes one desk-board line "- HH:MMZ p2 handoff quick <story id> <network>: Buffer
+failed (<reason>)"; Production 1 checks the board and Publer, sends it through Publer once and logs it. Production 1
+posts Reels and Instagram Stories through Publer only, and no quick posts otherwise. Switch: ops/cadence.json "quick_lane".
+
+## 4n. Buffer is the only scheduler (Mohammad via the advisor, 15 Dec 2026, 22:29 Dubai)
+Publer is cancelled; every Publer step in this file means Buffer (CLAUDE.md "Buffer is the only scheduler"). Production 2:
+X and Threads quick posts through Buffer (one create_post per channel, customScheduled, dueAt +04:00), logged with
+lanes.py as before. Production 1: Reels and Instagram Stories through Buffer. Duplicate checks read Buffer (list_posts)
+instead of Publer. Never post to the youtube channel; never write channel ids in a file.

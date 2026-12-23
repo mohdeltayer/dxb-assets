@@ -1,0 +1,56 @@
+{
+ "at": "2026-12-13T08:35:00Z",
+ "note": "the last 10 Reels scheduled (serverpost.jsonl), each run on a copy; no decode errors, no black first frame, no hard stop",
+ "rows": [
+  {
+   "reel": "this-week-dec-14-20 (v2)",
+   "result": "fixed",
+   "what": "re-levelled -19.5 -> -14.4 LUFS (gain +5.1 dB, peak -1.0)"
+  },
+  {
+   "reel": "fortnite-winterfest-2026",
+   "result": "fixed",
+   "what": "re-levelled -18.0 -> -14.0 LUFS (+4.0 dB, peak -1.7)"
+  },
+  {
+   "reel": "game-pass-january-2027",
+   "result": "fixed",
+   "what": "re-levelled -16.3 -> -14.0 LUFS (+2.3 dB, peak -1.6)"
+  },
+  {
+   "reel": "digimon-eternal-legacy-dlc",
+   "result": "fallback",
+   "what": "body -18.3 LUFS held by the -1 dBTP peak; smear 0.3-1.0 s flagged"
+  },
+  {
+   "reel": "witcher-4-one-million-wishlists (v2)",
+   "result": "fixed",
+   "what": "re-levelled -20.1 -> -14.0 LUFS (+6.1 dB, peak -4.1)"
+  },
+  {
+   "reel": "until-dawn-2-music (v2)",
+   "result": "fixed",
+   "what": "re-levelled -19.1 -> -14.4 LUFS (+4.7 dB, peak -1.0)"
+  },
+  {
+   "reel": "minecraft-switch-2-mouse-mode (v2)",
+   "result": "fallback",
+   "what": "body -19.3 LUFS held by the -1 dBTP peak (a first version cut it to -20.7: fixed, a quiet Reel is never made quieter)"
+  },
+  {
+   "reel": "until-dawn-2-music (v1)",
+   "result": "fixed",
+   "what": "re-levelled -19.5 -> -14.8 LUFS (+4.7 dB, peak -1.0)"
+  },
+  {
+   "reel": "vivid-world-switch-2",
+   "result": "pass",
+   "what": "decode clean, -14.3 LUFS, 32.3 s"
+  },
+  {
+   "reel": "avatar-frontiers-arabic",
+   "result": "pass",
+   "what": "decode clean, -14.0 LUFS, 22.5 s"
+  }
+ ]
+}

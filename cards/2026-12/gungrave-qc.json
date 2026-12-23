@@ -1,0 +1,75 @@
+{
+ "name": "gungrave-reel",
+ "out": "cards/2026-12/gungrave-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "no ledger search recorded: python3 newsroom/ledger.py find <words> --record 2026-12-17-gungrave-gore-blood-heat-march-25-2027-sega"
+  },
+  {
+   "stage": "build gate",
+   "detail": "reel_check has 2 answers; at least 8 lines of reel-check.md"
+  },
+  {
+   "stage": "pace",
+   "detail": "pace: nothing changes for 5.5 s at 0.0, 4.1 s at 5.7, 4.4 s at 9.9, 4.2 s at 14.5, 5.4 s at 18.7 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
+  },
+  {
+   "stage": "credit",
+   "detail": "credit ladder step 6 (two lines): «المصدر: سيغا · الصور: صور رسمية من صفحة اللعبة على Steam» -> «المصدر: سيغا / الصور: صور رسمية من صفحة اللعبة على Steam» at 40 px"
+  },
+  {
+   "stage": "lifeless",
+   "detail": "lifeless score 75.4 (still_share 0.896, longest still 5.4 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
+  }
+ ],
+ "ladder": [],
+ "job_to_pass_min": 4.1,
+ "at": "2026-12-17T11:50:44Z",
+ "findings": [],
+ "notes": [
+  "length 24.1 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "pace: nothing changes for 5.5 s at 0.0, 4.1 s at 5.7, 4.4 s at 9.9, 4.2 s at 14.5, 5.4 s at 18.7 (change every 4 s)",
+  "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
+  "render_job: lifeless: {\"score\": 75.4, \"still_share\": 0.896, \"longest_still\": 5.4, \"cuts_per_10s\": 0.4, \"held_under_text\": 0.0, \"secs\": 25.0, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}"
+ ],
+ "autofixed": [],
+ "job_sha": "8de0e03f6c23699f582310f4a11213ac76226f15",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": null,
+  "max_zoom": 1.78,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": null,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/gungrave-look-1.jpg",
+  "cards/2026-12/gungrave-look-2.jpg",
+  "cards/2026-12/gungrave-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:neon (no official video we may fetch: the trailer is on YouTube only and the Steam page has screenshots only)",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "pass",
+   "what": ""
+  }
+ },
+ "job_path": "jobs/done/gungrave-reel.json",
+ "stage_minutes": {
+  "queue": 0.02,
+  "setup": 0.13,
+  "fetch": 0.01,
+  "shots": 0.01,
+  "checks": 0.03,
+  "render": 2.85,
+  "after": 0.2,
+  "upload": 0.08,
+  "job": 3.08
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "story": "2026-12-23-re-requiem-echoes-of-spencer-preorders",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-23T00:13:05Z",
+   "by": "a8b95a956d9432eaa",
+   "hash_read": "744a0aafe937212e6f2044b2ee7cbb30854aaa4126a3993a31f5843cc0b9a05f",
+   "claims": 5,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-23T00:15:33Z",
+   "by": "a03a41e661b09abff",
+   "hash_read": "b8c407b96067379f9764dd21165f9dbac3477c076e603a895eda05a66a118bbd",
+   "claims": 5,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-23T02:20:43Z",
+   "by": "a0af9a1f138c2a008",
+   "hash_read": "9414858183e95f60363dedace6ca0805144d662dc2396e9549efe9c8f5716eaf",
+   "claims": 11,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-23T02:23:54Z",
+   "by": "ab540806c53db3087",
+   "hash_read": "4f6853f3aef2263fa394fc060a3cc89a0941eda40a92b3eff1b2b9ca5068f95b",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "line2",
+     "text": "تأمين Spencer",
+     "why": "«تأمين» شخص تُقرأ حمايته وضمان سلامته، والمصدر يقول إن المهمة القبض عليه: «capture Oswell E. Spencer». «secure» هنا بالمعنى العسكري (الإمساك به)."
+    },
+    {
+     "kind": "meaning",
+     "field": "spoken",
+     "text": "تأمين Spencer",
+     "why": "الخطأ نفسه في line2: المصدر يقول «capture» أي القبض عليه لا حمايته."
+    },
+    {
+     "kind": "unsupported",
+     "field": "post_reel_x",
+     "text": "يعود Canine إلى أنقاض Raccoon City",
+     "why": "المصدر ينسب العودة إلى اللاعبين («when they return»)، ويقول عن الفريق إنه يتوجه إلى المدينة («heads to Raccoon City»)، ولا يقول إن Canine يعود إليها. والقصة تسبق أحداث Requiem."
+    },
+    {
+     "kind": "unsupported",
+     "field": "post_reel_threads",
+     "text": "يعود Canine إلى أنقاض Raccoon City",
+     "why": "الخطأ نفسه في post_reel_x."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-23T02:24:20Z",
+   "by": "ab74048425f40e608",
+   "hash_read": "4f6853f3aef2263fa394fc060a3cc89a0941eda40a92b3eff1b2b9ca5068f95b",
+   "claims": 10,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-23T02:38:40Z",
+   "by": "a2d9df94c5eaddb44",
+   "hash_read": "745f0f423f990a35316bb99b081d1d2fd0a47475485edd03b2af1a87ea8e2469",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-23T03:18:12Z",
+   "by": "a9eb4511d0ca97a1b",
+   "hash_read": "745f0f423f990a35316bb99b081d1d2fd0a47475485edd03b2af1a87ea8e2469",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-745f0f423f99",
+  "hash": "745f0f423f990a35316bb99b081d1d2fd0a47475485edd03b2af1a87ea8e2469",
+  "at": "2026-12-23T03:18:12Z",
+  "by": "a9eb4511d0ca97a1b",
+  "round": 7
+ }
+}

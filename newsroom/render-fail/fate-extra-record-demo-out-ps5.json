@@ -1,0 +1,22 @@
+{
+ "job": "fate-extra-record-demo-out-ps5",
+ "at": "2026-12-19T12:21:50Z",
+ "run": "50486652091",
+ "verdict": "fail",
+ "findings": [
+  {
+   "check": "render",
+   "detail": "text check: 1 problem"
+  },
+  {
+   "where": "cover hook",
+   "rule": "font_check",
+   "text": "",
+   "fix": "",
+   "detail": "cover hook: unreadable text, the hook does not fit two lines at 84 px and is never cut; write a shorter \"hook_short\" (headline «لعبة Fate/Extra Record تجربتها متاحة الآن»: opener: the hook «لعبة Fate/Extra Record تجربتها متاحة الآن» does not fit 2 lines at 84 px | hook_short «تجربة متاحة Fate/Extra Record»: opener: the hook «تجربة متاحة Fate/Extra Record» does not fit 2 lines at 84 px)",
+   "check": "text"
+  }
+ ],
+ "quick_only": false,
+ "reason": "text check: 1 problem; cover hook: unreadable text, the hook does not fit two lines at 84 px and is never cut; write a shorter \"hook_short\" (headline «لعبة Fate/Extra Record تجربتها متاحة الآن»: opener: the hook «لعبة Fate/Extra Record تجربتها متاحة الآن» does not fit 2 lines at 84 px | hook_short «تجربة متاحة Fate/Extra Record»: opener: the hook «تجربة متاحة Fate/Extra Record» does not fit 2 line"
+}
