@@ -1,0 +1,52 @@
+{
+ "story": "2026-12-23-jurassic-park-survival-karch-blow-people-away",
+ "state": "sent_back",
+ "rounds": [
+  {
+   "at": "2026-12-23T20:58:07Z",
+   "by": "a718eafaa9bd539c4",
+   "file": "/tmp/claude-0/-home-user-dxb-queue/4792c5bc-af01-57a4-99ef-0972f8b0bc63/scratchpad/jpreel2.mp4",
+   "sha": "536360790e302c4db86469b7c1573fe5867e9a467e704d48512020d4e7084458",
+   "cap_hash": "711be2013dad36538b5ea2d6168efea3f1c4a03439455e49c9e4e2fea174d704",
+   "believes": [
+    "Matt Karch, head of Saber, spoke about the game Jurassic Park: Survival and said it has to wow people",
+    "He said the work has taken a long time, and that it is no longer five years away, without giving a release date",
+    "The game is an adventure with no combat, set a day after the events of the 1993 film",
+    "This is a report citing IGN from Game File, and the footage is from the announcement trailer"
+   ],
+   "faults": [
+    {
+     "kind": "cover_not_full",
+     "where": "body",
+     "text": "plain ground above and below the trailer at 6.3 s (34%), 10.4 s (35%)",
+     "why": "the body must show the blurred clip behind the trailer, never the plain ground (body_backdrop blur, Mohammad 15 Dec 2026); the viewer cannot clear this (not cleared by the viewer)",
+     "owner": "cover"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "certainty",
+     "severity": "minor",
+     "where": "cover",
+     "text": "لعبة Jurassic Park يجب أن تبهر",
+     "why": "The cover states Karch's view without naming him. The next frames and the captions attribute it to the head of Saber, so a viewer is not misled."
+    },
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "frame 3.0s",
+     "text": "إن العمل استغرق وقتًا طويلًا",
+     "why": "The source says it took a long time to reach a direction the team feels good about. The frame shortens this to the work taking a long time; the captions give the full sense."
+    },
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 20.5s",
+     "text": "Very dark, motion-blurred shot of the character",
+     "why": "The picture is hard to make out, though it belongs to the same trailer and the text stays readable."
+    }
+   ],
+   "result": "sent_back"
+  }
+ ]
+}

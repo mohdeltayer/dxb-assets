@@ -10415,7 +10415,7 @@
   "state": "overdue"
  },
  "2026-12-23-haruka-beyond-the-stars-delayed-2027": {
-  "commission": "quick",
+  "commission": "reel",
   "forms": {
    "quick": {
     "slot": "2026-12-23T23:24:00+04:00",
@@ -10669,7 +10669,8 @@
    },
    "reel": {
     "slot": "2026-12-23T20:30:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
   "note": "quick live 2026-12-23T16:25:15Z (was: scheduled)",
@@ -10677,11 +10678,16 @@
    {
     "kind": "quick",
     "published_at": "2026-12-23T16:25:15Z"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-23T20:45:47Z"
    }
   ],
   "published_at": "2026-12-23T16:25:15Z",
   "quick_at": "2026-12-23T16:25:15Z",
   "reason": "not posted: budget (X 98 in 24 h); carried once already",
+  "reel_at": "2026-12-23T20:45:47Z",
   "since": "2026-12-23T16:25:15Z",
   "slot": "2026-12-23T20:25:00+04:00",
   "state": "published"
