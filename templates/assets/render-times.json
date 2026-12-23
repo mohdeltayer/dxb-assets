@@ -390063,5 +390063,104 @@
   "sound": "bed:neon (short cuts from a trailer, its own sound would jump at every cut)",
   "footage": true,
   "upload_secs": 4.0
+ },
+ {
+  "name": "metro-2039-fuhrer-hunter-clip-direct-reel-v2.mp4",
+  "profile": "standard",
+  "at": "2026-12-23T16:42Z",
+  "stages": {
+   "checks": 2.1,
+   "montage": 7.6,
+   "text": 10.2,
+   "audio": 0.4,
+   "outro": 7.1
+  },
+  "total": 27.4,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-23T16:42Z",
+  "finished_at": "2026-12-23T16:42Z",
+  "render_min": 0.46,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "metro-2039-fuhrer-clip.mp4",
+    "start": 2.92,
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "mbps": 2.99,
+    "rows": 720,
+    "zoom": 0.84,
+    "zoom_fill": 2.67,
+    "lowbit": true
+   }
+  ],
+  "source_summary": {
+   "min_height": 720,
+   "max_zoom": 0.84,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 2.67,
+   "lowbit_shots": 1
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "job sets audio_split false"
+  },
+  "cover_source": "key art",
+  "cover_rung": "today's cover (fallback)",
+  "cover_rule4": "not met: art: none passed | frames: face under our text; needs 2.67x to fill (over 2.15x)",
+  "cover_fallback": "today",
+  "cover_reason": "frames: face under our text",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -15.72,
+   "input_tp": -2.83,
+   "gain_db": 1.72,
+   "target": -14.0,
+   "card_untouched_from": 13.667,
+   "result": "fixed",
+   "what": "body -15.7 LUFS, -2.8 dBTP: one gain of +1.72 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 34.9,
+   "still_share": 0.39,
+   "longest_still": 3.7,
+   "cuts_per_10s": 2.21,
+   "held_under_text": 0.015,
+   "secs": 13.6,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 1.1,
+   "shots": 4.5,
+   "checks": 16.0,
+   "render": 93.4,
+   "after": 13.7
+  },
+  "softgate": {
+   "warnings": 10,
+   "ladder": []
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 129,
+  "queue_wait_secs": 2,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1182,
+  "peak_mem_mb": 2264,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 109206,
+  "peak_disk_mb": 109938,
+  "min_disk_free_mb": 136168,
+  "setup_min": 0.12,
+  "story": "metro-2039-fuhrer-hunter-clip-direct",
+  "job_sha": "11df94335fa1407b6bcdef6445e6dbc89c5810ba",
+  "dispatches": 2,
+  "sound": "trailer",
+  "footage": true
  }
 ]
