@@ -6,7 +6,7 @@
  "story_class": "news",
  "built_by": "production-2",
  "render_lane": "server",
- "out": "cards/2026-12/fellreign-free-demo-direct-reel-v3.mp4",
+ "out": "cards/2026-12/fellreign-free-demo-direct-reel-v5.mp4",
  "footage": [
   {
    "file": "fellreign-gameplay-trailer.mp4",
@@ -21,8 +21,8 @@
  "shots": [
   [
    "fellreign-gameplay-trailer.mp4",
-   0.0,
-   3.8,
+   9.25,
+   2.9,
    [
     [
      0.0,
@@ -92,7 +92,7 @@
    2,
    [
     [
-     "صار بإمكانك تجربة اللعبة مجانًا\nعلى Steam. تختار فيها واحدًا\nمن 12 بطلًا وتقاتل حشودًا لا تنتهي.",
+     "صار بإمكانك تجربة اللعبة مجانًا\nعلى Steam.",
      {
       "size": 54
      }
@@ -104,7 +104,7 @@
    6,
    [
     [
-     "واللعبة الكاملة مخطط لإصدارها\nيوم 28 يناير 2027.",
+     "وفي اللعبة الكاملة 12 بطلًا\nوحشود لا تنتهي، ويُخطط لإصدارها\nيوم 28 يناير 2027.",
      {
       "size": 54
      }
@@ -234,12 +234,12 @@
   "picture matches the lines": "yes: the game's own gameplay"
  },
  "max_zoom": 2.0,
- "spoken": "صار بإمكانك تجربة اللعبة مجانًا على Steam. تختار فيها واحدًا من 12 بطلًا وتقاتل حشودًا لا تنتهي. واللعبة الكاملة مخطط لإصدارها يوم 28 يناير 2027.",
+ "spoken": "صار بإمكانك تجربة اللعبة مجانًا على Steam. وفي اللعبة الكاملة 12 بطلًا وحشود لا تنتهي، ويُخطط لإصدارها يوم 28 يناير 2027.",
  "cover_footage": true,
  "cover_at": [
   [
    "fellreign-gameplay-trailer.mp4",
-   36.3
+   9.0
   ]
  ],
  "opener": {
@@ -247,31 +247,59 @@
   "cover_at": [
    [
     "fellreign-gameplay-trailer.mp4",
-    36.3
+    9.0
    ]
   ]
  },
  "rerender": {
-  "reason": "picture",
-  "note": "dark shots left the backdrop reading as plain ground (cover_not_full); bright stretches used, and a footage cover because the art logo was clipped"
+  "reason": "graphic",
+  "note": "the logo stretch at about 3 to 6 s is blocked; first shot ends at 2.9 s. After the render run cover-only if the cover is the logo art"
  },
  "text_fit": {
   "fitted": true,
   "result": "fixed"
  },
+ "jingle": "neon",
+ "sound": "neon",
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
  "stations": {
-  "text_fit": {
-   "result": "fixed",
-   "at": "2026-12-23T15:00:35Z",
-   "what": "lines 1-3: reading time: two whole clauses share one line"
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-23T15:38:16Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-23T15:38:16Z"
   }
  },
  "stations_log": [
   {
-   "result": "fixed",
-   "at": "2026-12-23T15:00:35Z",
-   "what": "lines 1-3: reading time: two whole clauses share one line",
-   "station": "text_fit"
+   "result": "pass",
+   "at": "2026-12-23T15:38:16Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-23T15:38:16Z",
+   "station": "assets"
   }
- ]
+ ],
+ "freshness": {
+  "assets": [
+   {
+    "file": "fellreign-gameplay-trailer.mp4",
+    "kind": "video",
+    "date": "2026-12-23",
+    "how": "published"
+   }
+  ],
+  "latest_release": "2027-01-28",
+  "actions": [],
+  "secs": 0.6
+ }
 }

@@ -1,6 +1,6 @@
 {
  "name": "fellreign-free-demo-direct",
- "out": "cards/2026-12/fellreign-free-demo-direct-reel-v3.mp4",
+ "out": "cards/2026-12/fellreign-free-demo-direct-reel-v5.mp4",
  "verdict": "pass",
  "warnings": [
   {
@@ -24,21 +24,12 @@
    "detail": "reel_check has 7 answers; at least 8 lines of reel-check.md"
   },
   {
-   "stage": "shot gate",
-   "detail": "shot 0 (fellreign-gameplay-trailer.mp4 0.00 s): starts at 0.00 s, before the picture on the server's copy (1.51 s); no clean start of 3.80 s within 12 s: pick another stretch or shorten the shot shot_timing",
-   "shot": 0
-  },
-  {
    "stage": "frames",
-   "detail": "shot 0: fellreign-gameplay-trailer.mp4 at 1.56 s: source text: [text] [text]; no clean moment among 4 candidates, kept"
+   "detail": "shot 1: fellreign-gameplay-trailer.mp4 at 18.09 s: source text: DIVINE VERD DIVINE VERD; source text: SLAR COLLAPSE SLAR COLLAPSE; too dark; no clean moment among 4 candidates, kept"
   },
   {
    "stage": "frames",
    "detail": "shot 2: fellreign-gameplay-trailer.mp4 at 28.0 s: source text: [text]; no clean moment among 4 candidates, kept"
-  },
-  {
-   "stage": "frames",
-   "detail": "shot 5: fellreign-gameplay-trailer.mp4 at 6.0 s: source text: SURVIVE THE easy SURVIVE; no clean moment among 4 candidates, kept"
   },
   {
    "stage": "credit",
@@ -48,21 +39,15 @@
  "ladder": [
   {
    "kind": "picture",
-   "slot": 0,
+   "slot": 1,
    "step": "a",
-   "why": "drift: kept as a crop, check waived"
+   "why": "fellreign-gameplay-trailer.mp4 at 18.09 s: moved off a repeated moment (respread)"
   },
   {
    "kind": "picture",
-   "slot": "reel",
-   "step": "a",
-   "why": "fill, not band: the subject leaves or is cut by the 9:16 window, but the source fills 9:16 at up to 2x; crop kept"
-  },
-  {
-   "kind": "picture",
-   "slot": 0,
+   "slot": 1,
    "step": "frames",
-   "why": "kept: source text: [text] [text]"
+   "why": "kept: source text: DIVINE VERD DIVINE VERD; source text: SLAR COLLAPSE SLAR COLLAPSE; too dark"
   },
   {
    "kind": "picture",
@@ -80,33 +65,67 @@
    "kind": "picture",
    "slot": 5,
    "step": "frames",
-   "why": "kept: source text: SURVIVE THE easy SURVIVE"
+   "why": "moved to fellreign-gameplay-trailer.mp4 at 0.3 s (source text: SURVIVE THE easy SURVIVE)"
   },
   {
    "kind": "picture",
    "slot": 4,
    "step": "a",
    "why": "blocked (end slate): moved to fellreign-gameplay-trailer.mp4 at 40.65 s (evenly spaced)"
+  },
+  {
+   "kind": "text",
+   "slot": "reel",
+   "step": "a",
+   "why": "soft shade under line group(s) [0]: bright footage behind them"
+  },
+  {
+   "kind": "text",
+   "slot": "line 2",
+   "step": "a",
+   "why": "5.3 s of 6.1 s: shot 5 lengthened by 0.82 s"
   }
  ],
- "job_to_pass_min": 9.7,
- "at": "2026-12-23T15:09:09Z",
+ "job_to_pass_min": 9.5,
+ "at": "2026-12-23T15:46:31Z",
  "findings": [],
  "notes": [
   "first frame: shot 0 fellreign-gameplay-trailer.mp4 starts at 0.0 s, the video at 1.85 s; its first 1.85 s are lost",
-  "length 15.4 s before the end card (target 12 to 20 s)",
+  "length 14.1 s before the end card (target 12 to 20 s)",
   "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
-  "render_job: lifeless: {\"score\": 19.6, \"still_share\": 0.212, \"longest_still\": 2.4, \"cuts_per_10s\": 5.59, \"held_under_text\": 0.0, \"secs\": 17.9, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+  "render_job: lifeless: {\"score\": 17.6, \"still_share\": 0.169, \"longest_still\": 2.4, \"cuts_per_10s\": 4.22, \"held_under_text\": 0.0, \"secs\": 16.6, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
  ],
  "autofixed": [
   {
-   "where": "text fit",
-   "rule": "text_fit",
-   "what": "fixed: lines 1-3: reading time: two whole clauses share one line"
+   "where": "shot 0",
+   "rule": "shot_timing",
+   "what": "moved from 0.00 to 9.25 s, the nearest clean start of the same 2.90 s",
+   "before": [
+    "fellreign-gameplay-trailer.mp4",
+    0.0,
+    2.9,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   "after": [
+    "fellreign-gameplay-trailer.mp4",
+    9.25,
+    2.9,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ]
   }
  ],
- "job_sha": "11599240c6771bcb665e781e107f0dfc737b8ad3",
- "dispatches": 3,
+ "job_sha": "708f68390e019824381217bb1cb093d34b49f5e5",
+ "dispatches": 4,
  "source_summary": {
   "min_height": 1080,
   "max_zoom": 0.56,
@@ -134,13 +153,12 @@
  "stage_minutes": {
   "queue": 0.03,
   "setup": 0.13,
-  "fetch": 0.18,
-  "shots": 0.69,
-  "checks": 2.13,
-  "render": 4.72,
-  "after": 0.66,
-  "upload": 0.1,
-  "job": 8.4
+  "fetch": 0.14,
+  "shots": 0.51,
+  "checks": 2.01,
+  "render": 4.75,
+  "after": 0.7,
+  "job": 8.12
  },
  "job_after_autofix": {
   "name": "fellreign-free-demo-direct",
@@ -150,7 +168,7 @@
   "story_class": "news",
   "built_by": "production-2",
   "render_lane": "server",
-  "out": "cards/2026-12/fellreign-free-demo-direct-reel-v3.mp4",
+  "out": "cards/2026-12/fellreign-free-demo-direct-reel-v5.mp4",
   "footage": [
    {
     "file": "fellreign-gameplay-trailer.mp4",
@@ -165,8 +183,8 @@
   "shots": [
    [
     "fellreign-gameplay-trailer.mp4",
-    0.0,
-    3.8,
+    9.25,
+    2.9,
     [
      [
       0.0,
@@ -236,7 +254,7 @@
     2,
     [
      [
-      "صار بإمكانك تجربة اللعبة مجانًا\nعلى Steam. تختار فيها واحدًا\nمن 12 بطلًا وتقاتل حشودًا لا تنتهي.",
+      "صار بإمكانك تجربة اللعبة مجانًا\nعلى Steam.",
       {
        "size": 54
       }
@@ -248,7 +266,7 @@
     6,
     [
      [
-      "واللعبة الكاملة مخطط لإصدارها\nيوم 28 يناير 2027.",
+      "وفي اللعبة الكاملة 12 بطلًا\nوحشود لا تنتهي، ويُخطط لإصدارها\nيوم 28 يناير 2027.",
       {
        "size": 54
       }
@@ -378,12 +396,12 @@
    "picture matches the lines": "yes: the game's own gameplay"
   },
   "max_zoom": 2.0,
-  "spoken": "صار بإمكانك تجربة اللعبة مجانًا على Steam. تختار فيها واحدًا من 12 بطلًا وتقاتل حشودًا لا تنتهي. واللعبة الكاملة مخطط لإصدارها يوم 28 يناير 2027.",
+  "spoken": "صار بإمكانك تجربة اللعبة مجانًا على Steam. وفي اللعبة الكاملة 12 بطلًا وحشود لا تنتهي، ويُخطط لإصدارها يوم 28 يناير 2027.",
   "cover_footage": true,
   "cover_at": [
    [
     "fellreign-gameplay-trailer.mp4",
-    36.3
+    9.0
    ]
   ],
   "opener": {
@@ -391,32 +409,60 @@
    "cover_at": [
     [
      "fellreign-gameplay-trailer.mp4",
-     36.3
+     9.0
     ]
    ]
   },
   "rerender": {
-   "reason": "picture",
-   "note": "dark shots left the backdrop reading as plain ground (cover_not_full); bright stretches used, and a footage cover because the art logo was clipped"
+   "reason": "graphic",
+   "note": "the logo stretch at about 3 to 6 s is blocked; first shot ends at 2.9 s. After the render run cover-only if the cover is the logo art"
   },
   "text_fit": {
    "fitted": true,
    "result": "fixed"
   },
+  "jingle": "neon",
+  "sound": "neon",
+  "sound_station": [
+   {
+    "result": "pass",
+    "what": ""
+   }
+  ],
   "stations": {
-   "text_fit": {
-    "result": "fixed",
-    "at": "2026-12-23T15:00:35Z",
-    "what": "lines 1-3: reading time: two whole clauses share one line"
+   "sound": {
+    "result": "pass",
+    "at": "2026-12-23T15:38:16Z"
+   },
+   "assets": {
+    "result": "pass",
+    "at": "2026-12-23T15:38:16Z"
    }
   },
   "stations_log": [
    {
-    "result": "fixed",
-    "at": "2026-12-23T15:00:35Z",
-    "what": "lines 1-3: reading time: two whole clauses share one line",
-    "station": "text_fit"
+    "result": "pass",
+    "at": "2026-12-23T15:38:16Z",
+    "station": "sound"
+   },
+   {
+    "result": "pass",
+    "at": "2026-12-23T15:38:16Z",
+    "station": "assets"
    }
-  ]
+  ],
+  "freshness": {
+   "assets": [
+    {
+     "file": "fellreign-gameplay-trailer.mp4",
+     "kind": "video",
+     "date": "2026-12-23",
+     "how": "published"
+    }
+   ],
+   "latest_release": "2027-01-28",
+   "actions": [],
+   "secs": 0.6
+  }
  }
 }
