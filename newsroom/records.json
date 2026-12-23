@@ -10691,13 +10691,21 @@
   "forms": {
    "quick": {
     "slot": "2026-12-23T12:37:00+04:00",
-    "state": "scheduled"
+    "state": "published"
    }
   },
-  "note": "quick scheduled for 2026-12-23T12:37:00+04:00 (was: building)",
-  "since": "2026-12-23T08:18:26Z",
+  "note": "quick live 2026-12-23T08:37:10Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T08:37:10Z"
+   }
+  ],
+  "published_at": "2026-12-23T08:37:10Z",
+  "quick_at": "2026-12-23T08:37:10Z",
+  "since": "2026-12-23T08:37:10Z",
   "slot": "2026-12-23T12:37:00+04:00",
-  "state": "scheduled"
+  "state": "quick_out"
  },
  "2026-12-23-unrailed-free-prime-members": {
   "commission": "quick",
