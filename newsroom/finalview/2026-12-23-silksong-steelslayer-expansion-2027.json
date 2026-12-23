@@ -1,6 +1,6 @@
 {
  "story": "2026-12-23-silksong-steelslayer-expansion-2027",
- "state": "sent_back",
+ "state": "approved",
  "rounds": [
   {
    "at": "2026-12-23T08:48:37Z",
@@ -49,6 +49,45 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-23T09:35:53Z",
+   "by": "aac6fb438a96f5bce",
+   "file": "cards/2026-12/silksong-steelslayer-expansion-direct-reel-v4.mp4",
+   "sha": "858930d971e1c164d47698d0601a6d9e67f91eeec7c8f9fb1f0f70d1d9d5a4ee",
+   "cap_hash": "de48eac4f65f8e78aeb9471c23cf01991e0b6fc7e2e302ea0b3df78e134d1df2",
+   "believes": [
+    "Team Cherry officially announced a free expansion called Steelslayer for Silksong",
+    "It adds new boss fights and new tools, with new music by Christopher Larkin",
+    "It is free for all players of the game",
+    "The gameplay shown is from the base game, not the expansion"
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "frame 0.4s to 20.5s",
+     "text": "No release year on the cover, headline or body lines in any sampled frame",
+     "why": "The source and both caption texts say 2027. A viewer of the Reel alone could assume the expansion is already out, though nothing on screen says it is available now."
+    },
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "cover, frame 3s to 20.5s",
+     "text": "Faint circular play-button mark in the upper left background",
+     "why": "Looks like a leftover player icon. It is barely visible and changes nothing about the story."
+    }
+   ],
+   "result": "approved"
   }
- ]
+ ],
+ "approval": {
+  "id": "fv-858930d971-de48ea",
+  "sha": "858930d971e1c164d47698d0601a6d9e67f91eeec7c8f9fb1f0f70d1d9d5a4ee",
+  "cap_hash": "de48eac4f65f8e78aeb9471c23cf01991e0b6fc7e2e302ea0b3df78e134d1df2",
+  "file": "cards/2026-12/silksong-steelslayer-expansion-direct-reel-v4.mp4",
+  "at": "2026-12-23T09:35:53Z",
+  "by": "aac6fb438a96f5bce"
+ }
 }
