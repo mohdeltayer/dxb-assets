@@ -392525,5 +392525,212 @@
   "sound": "bed:neon_c (the news is a statement; the trailer's music split is not clean (server, v1))",
   "footage": true,
   "upload_secs": 3.0
+ },
+ {
+  "name": "eternal-return-djmax-collab-direct-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-23T21:40Z",
+  "stages": {
+   "checks": 3.8,
+   "montage": 29.0,
+   "text": 33.9,
+   "audio": 0.5,
+   "outro": 32.1
+  },
+  "total": 99.2,
+  "lane": "runner",
+  "queued_at": "2026-12-23T21:38Z",
+  "finished_at": "2026-12-23T21:40Z",
+  "render_min": 1.65,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "er-djmax-collab.mp4",
+    "start": 25.6,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.89,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 1,
+    "file": "djmax-respect-v-glory-max.mp4",
+    "start": 24.67,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.83,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "djmax-respect-v-glory-max.mp4",
+    "start": 56.06,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.83,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "er-djmax-collab.mp4",
+    "start": 37.44,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.89,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 4,
+    "file": "er-djmax-collab.mp4",
+    "start": 50.16,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.89,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 5,
+    "file": "er-djmax-collab.mp4",
+    "start": 11.2,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.89,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 0.56,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 1.78,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "key art",
+  "cover_rung": "2: wide key art",
+  "cover_art": "key art (Steam hero) https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/960170/library_hero_2x.jpg?t=1796274492",
+  "cover_rule4": "met",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -20.09,
+   "input_tp": -10.59,
+   "gain_db": 6.09,
+   "target": -14.0,
+   "card_untouched_from": 22.488,
+   "result": "fixed",
+   "what": "body -20.1 LUFS, -10.6 dBTP: one gain of +6.09 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 5.6,
+   "still_share": 0.04,
+   "longest_still": 0.9,
+   "cuts_per_10s": 6.25,
+   "held_under_text": 0.0,
+   "secs": 22.4,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 43.1,
+   "shots": 73.6,
+   "checks": 144.5,
+   "render": 185.9,
+   "after": 34.1
+  },
+  "softgate": {
+   "warnings": 14,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "a",
+     "why": "er-djmax-collab.mp4 at 50.16 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "picture",
+     "slot": 0,
+     "step": "frames",
+     "why": "kept: source text: [text]"
+    },
+    {
+     "kind": "picture",
+     "slot": 1,
+     "step": "frames",
+     "why": "kept: source text: RESPECTYV [text]"
+    },
+    {
+     "kind": "picture",
+     "slot": 2,
+     "step": "frames",
+     "why": "kept: soft or blurred (3.3); source text: [text]"
+    },
+    {
+     "kind": "picture",
+     "slot": 3,
+     "step": "frames",
+     "why": "kept: source text: ETERNA under development ETERNA; source text: Still under development Still"
+    },
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "frames",
+     "why": "kept: source text: ETERNAL LOADING ETERNAL LOADING"
+    },
+    {
+     "kind": "picture",
+     "slot": 5,
+     "step": "frames",
+     "why": "kept: source text: ETERNAL ETERNAL [text]"
+    },
+    {
+     "kind": "text",
+     "slot": "reel",
+     "step": "a",
+     "why": "soft shade under line group(s) [1, 2]: bright footage behind them"
+    }
+   ]
+  },
+  "runner": "actions",
+  "cores": 4,
+  "job_secs": 482,
+  "mem_total_mb": 15700,
+  "mem_start_mb": 1581,
+  "peak_mem_mb": 3016,
+  "disk_total_mb": 147813,
+  "disk_start_mb": 58517,
+  "peak_disk_mb": 60096,
+  "min_disk_free_mb": 87700,
+  "setup_min": 0.55,
+  "story": "eternal-return-djmax-collab-direct"
  }
 ]
