@@ -1,6 +1,6 @@
 {
  "story": "2026-12-23-afterzero-old-grizzly-gameplay-trailer",
- "state": "sent_back",
+ "state": "approved",
  "rounds": [
   {
    "at": "2026-12-23T14:21:21Z",
@@ -105,7 +105,23 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-23T14:22:23Z",
+   "by": "aa25",
+   "hash_read": "1106caa7b107d833913f160bb8a245544a102f1a027e0c0e095b9d614c1d83ec",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
- "event": "other"
+ "event": "other",
+ "approval": {
+  "id": "ce-1106caa7b107",
+  "hash": "1106caa7b107d833913f160bb8a245544a102f1a027e0c0e095b9d614c1d83ec",
+  "at": "2026-12-23T14:22:23Z",
+  "by": "aa25",
+  "round": 3
+ }
 }
