@@ -390575,5 +390575,180 @@
   "sound": "bed:neon (stills of the new costumes with short base game stretches; no one trailer carries the news)",
   "footage": true,
   "upload_secs": 4.0
+ },
+ {
+  "name": "japan-2026-physical-sales-tomodachi-direct-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-23T18:44Z",
+  "stages": {
+   "checks": 3.9,
+   "montage": 14.4,
+   "text": 31.7,
+   "audio": 0.5,
+   "outro": 10.5
+  },
+  "total": 61.1,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-23T18:43Z",
+  "finished_at": "2026-12-23T18:44Z",
+  "render_min": 1.02,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "tl-store-video.mp4",
+    "start": 16.25,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 1.67,
+    "rows": 720,
+    "zoom": 0.84,
+    "zoom_fill": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 1,
+    "file": "tl-store-video.mp4",
+    "start": 448.12,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 1.67,
+    "rows": 720,
+    "zoom": 0.84,
+    "zoom_fill": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 2,
+    "file": "rhg-beach.jpg",
+    "still": true,
+    "zoom": 2.67
+   },
+   {
+    "shot": 3,
+    "file": "gta6-art.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 4,
+    "file": "tl-store-video.mp4",
+    "start": 22.0,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 1.67,
+    "rows": 720,
+    "zoom": 0.84,
+    "zoom_fill": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 5,
+    "file": "tl-store-video.mp4",
+    "start": 7.0,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 1.67,
+    "rows": 720,
+    "zoom": 0.84,
+    "zoom_fill": 2.67,
+    "lowbit": true
+   }
+  ],
+  "source_summary": {
+   "min_height": 720,
+   "max_zoom": 2.67,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 2.67,
+   "lowbit_shots": 4
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "key art",
+  "cover_rung": "today's cover (fallback)",
+  "cover_rule4": "not met: art: story image (official): needs 2.67x to fill (over 2.15x); key art (press kit): needs 2.67x to fill (over 2.15x) | frames: face under our text; figure cut by the edge; needs 2.67x to fill (over 2.15x); needs 3.16x to fill (over 2.15x)",
+  "cover_fallback": "today",
+  "cover_reason": "",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -19.48,
+   "input_tp": -6.78,
+   "gain_db": 5.48,
+   "target": -14.0,
+   "card_untouched_from": 17.3,
+   "result": "fixed",
+   "what": "body -19.5 LUFS, -6.8 dBTP: one gain of +5.48 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 40.3,
+   "still_share": 0.529,
+   "longest_still": 3.7,
+   "cuts_per_10s": 2.33,
+   "held_under_text": 0.0,
+   "secs": 17.2,
+   "storybook": false,
+   "mode": "report-only",
+   "over": true
+  },
+  "pipeline": {
+   "fetch": 13.3,
+   "shots": 44.5,
+   "checks": 78.8,
+   "render": 193.3,
+   "after": 24.8
+  },
+  "softgate": {
+   "warnings": 5,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 1,
+     "step": "a",
+     "why": "tl-store-video.mp4 at 448.12 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "picture",
+     "slot": 1,
+     "step": "frames",
+     "why": "kept: source text: [text]"
+    },
+    {
+     "kind": "text",
+     "slot": "reel",
+     "step": "a",
+     "why": "soft shade under line group(s) [0]: bright footage behind them"
+    },
+    {
+     "kind": "text",
+     "slot": "line 2",
+     "step": "a",
+     "why": "3.5 s of 3.9 s: shot 2 lengthened by 0.49 s"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 355,
+  "queue_wait_secs": 2,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1233,
+  "peak_mem_mb": 2475,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 109173,
+  "peak_disk_mb": 110113,
+  "min_disk_free_mb": 135993,
+  "setup_min": 0.15,
+  "story": "japan-2026-physical-sales-tomodachi-direct",
+  "job_sha": "bfbcf7bcca7b522a6e31922d8d1242775e046883",
+  "dispatches": 1,
+  "sound": "bed:neon_c (a sales list over several games; no one trailer carries the news)",
+  "footage": true
  }
 ]
