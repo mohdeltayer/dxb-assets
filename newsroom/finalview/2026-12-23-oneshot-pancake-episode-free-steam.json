@@ -1,6 +1,6 @@
 {
  "story": "2026-12-23-oneshot-pancake-episode-free-steam",
- "state": "sent_back",
+ "state": "approved",
  "rounds": [
   {
    "at": "2026-12-22T23:58:08Z",
@@ -40,6 +40,51 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-23T00:52:46Z",
+   "by": "sonnet-fv-os2",
+   "file": "cards/2026-12/oneshot-pancake-episode-r2-reel-v1.mp4",
+   "sha": "40e4c1c7ff439e4bbd5dab9325a96ee5e81f2926148eb1a79f8d7e11492f29f4",
+   "cap_hash": "f26c64bde34c7fb3d1ec79e0df89347db10780d6b375beb16db69a0f1556b1d0",
+   "believes": [
+    "Future Cat Games officially released a free episode of OneShot called The Pancake Episode",
+    "It is now free on Steam, marking the 10th anniversary of OneShot",
+    "It is a side episode: a cooking lesson for Niko's mother's pancake recipe"
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "cover",
+     "severity": "minor",
+     "where": "cover",
+     "text": "Art of a red-haired character from the main OneShot game",
+     "why": "It matches a screenshot on the Steam page of the base OneShot (app 420530), so it is the right series, but it is not art of the Pancake Episode and does not show Niko. It does not suggest anything false."
+    },
+    {
+     "kind": "cover",
+     "severity": "minor",
+     "where": "cover",
+     "text": "«رسمي» chip",
+     "why": "The chip sits over the character's face, next to the eyes. The text is still readable."
+    },
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 13.0s",
+     "text": "Black footage area with only the chip, headline and source line",
+     "why": "It appears to be a fade between scenes of the gameplay footage, between the cafe and the next scene."
+    }
+   ],
+   "result": "approved"
   }
- ]
+ ],
+ "approval": {
+  "id": "fv-40e4c1c7ff-f26c64",
+  "sha": "40e4c1c7ff439e4bbd5dab9325a96ee5e81f2926148eb1a79f8d7e11492f29f4",
+  "cap_hash": "f26c64bde34c7fb3d1ec79e0df89347db10780d6b375beb16db69a0f1556b1d0",
+  "file": "cards/2026-12/oneshot-pancake-episode-r2-reel-v1.mp4",
+  "at": "2026-12-23T00:52:46Z",
+  "by": "sonnet-fv-os2"
+ }
 }
