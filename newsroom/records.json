@@ -10764,8 +10764,16 @@
  },
  "2026-12-23-metro-2039-fuhrer-story-trailer": {
   "commission": "reel",
-  "since": "2026-12-23T16:10:37Z",
-  "state": "building"
+  "forms": {
+   "reel": {
+    "slot": "2026-12-23T18:30:00Z",
+    "state": "scheduled"
+   }
+  },
+  "note": "reel scheduled for 2026-12-23T18:30:00Z (was: building)",
+  "since": "2026-12-23T16:51:08Z",
+  "slot": "2026-12-23T18:30:00Z",
+  "state": "scheduled"
  },
  "2026-12-23-metro-2039-story-trailer-premiere-jan-7": {
   "commission": "quick",
@@ -12572,22 +12580,28 @@
    },
    "reel": {
     "slot": "2026-12-23T16:30:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-23T16:30:00Z (was: quick_out)",
+  "note": "reel live 2026-12-23T16:31:00Z (was: scheduled)",
   "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-23T16:49:55Z"
+   },
    {
     "kind": "quick",
     "published_at": "2026-12-23T17:30:00+04:00",
     "via": "buffer"
    }
   ],
-  "published_at": "2026-12-23T17:30:00+04:00",
+  "published_at": "2026-12-23T16:49:55Z",
   "quick_at": "2026-12-23T17:30:00+04:00",
-  "since": "2026-12-23T15:18:38Z",
+  "reel_at": "2026-12-23T16:49:55Z",
+  "since": "2026-12-23T16:31:00Z",
   "slot": "2026-12-23T16:30:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-23-warship-arsenal-early-access-dec-28": {
   "commission": "quick",
