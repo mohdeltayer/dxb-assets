@@ -9709,8 +9709,16 @@
  },
  "2026-12-23-brotato-workshop-suspended-malicious-mods": {
   "commission": "quick",
-  "since": "2026-12-23T18:09:57Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T22:18:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-23T22:18:00+04:00 (was: building)",
+  "since": "2026-12-23T18:11:52Z",
+  "slot": "2026-12-23T22:18:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-23-chaos-zero-nightmare-season-6": {
   "commission": "quick",
@@ -10088,17 +10096,27 @@
   "forms": {
    "quick": {
     "slot": "2026-12-23T06:50:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "reel": {
     "slot": "2026-12-23T08:00:00Z",
     "state": "scheduled"
    }
   },
-  "note": "over 2 h past its slot 2026-12-23T08:00:00Z with no proof of publish (was: scheduled)",
-  "since": "2026-12-23T10:02:33Z",
+  "note": "quick live 2026-12-23T17:25:13Z; Reel owed (was: overdue)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T17:25:13Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T17:25:13Z",
+  "quick_at": "2026-12-23T17:25:13Z",
+  "since": "2026-12-23T17:25:13Z",
   "slot": "2026-12-23T08:00:00Z",
-  "state": "overdue"
+  "state": "quick_out"
  },
  "2026-12-23-fight-for-beardlandia-early-access": {
   "commission": "quick",
@@ -10184,13 +10202,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-23T21:05:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-23T21:05:00+04:00 (was: building)",
-  "since": "2026-12-23T16:15:32Z",
+  "note": "quick live 2026-12-23T17:13:49Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T17:13:49Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T17:13:49Z",
+  "quick_at": "2026-12-23T17:13:49Z",
+  "since": "2026-12-23T17:13:49Z",
   "slot": "2026-12-23T21:05:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-23-friendly-stunstick-steam-jan-4": {
   "commission": "quick",
@@ -10712,13 +10740,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-23T16:42:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "over 2 h past its slot 2026-12-23T16:42:00+04:00 with no proof of publish (was: scheduled)",
-  "since": "2026-12-23T14:42:39Z",
+  "note": "quick live 2026-12-23T17:13:37Z (was: overdue)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T17:13:37Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T17:13:37Z",
+  "quick_at": "2026-12-23T17:13:37Z",
+  "since": "2026-12-23T17:13:37Z",
   "slot": "2026-12-23T16:42:00+04:00",
-  "state": "overdue"
+  "state": "published"
  },
  "2026-12-23-library-of-lyria-demo": {
   "commission": "quick",
@@ -11886,7 +11924,8 @@
   "forms": {
    "quick": {
     "slot": "2026-12-23T16:00:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "reel": {
     "slot": "2026-12-23T09:00:00Z",
@@ -11899,9 +11938,15 @@
    {
     "kind": "reel",
     "published_at": "2026-12-23T10:35:55Z"
+   },
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T17:14:35Z",
+    "via": "buffer"
    }
   ],
   "published_at": "2026-12-23T10:35:55Z",
+  "quick_at": "2026-12-23T17:14:35Z",
   "reel_at": "2026-12-23T10:35:55Z",
   "since": "2026-12-23T09:00:00Z",
   "slot": "2026-12-23T09:00:00Z",
@@ -12373,8 +12418,16 @@
  },
  "2026-12-23-truck-simulator-ps5-ports-2027-hope": {
   "commission": "quick",
-  "since": "2026-12-23T18:10:15Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T22:47:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-23T22:47:00+04:00 (was: building)",
+  "since": "2026-12-23T18:11:52Z",
+  "slot": "2026-12-23T22:47:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-23-tsubanari-iphone-release": {
   "commission": "quick",
