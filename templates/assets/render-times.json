@@ -383272,5 +383272,237 @@
   "sound": "trailer",
   "footage": true,
   "upload_secs": 3.0
+ },
+ {
+  "name": "cinder-city-global-beta-march-2027-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-23T05:36Z",
+  "stages": {
+   "checks": 9.0,
+   "montage": 22.6,
+   "text": 28.0,
+   "audio": 0.6,
+   "outro": 14.6
+  },
+  "total": 74.8,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-23T05:35Z",
+  "finished_at": "2026-12-23T05:36Z",
+  "render_min": 1.25,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "cinder-tga.mp4",
+    "start": 20.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.77,
+    "rows": 800,
+    "zoom": 0.56,
+    "zoom_fill": 2.4,
+    "lowbit": false
+   },
+   {
+    "shot": 1,
+    "file": "cinder-tga.mp4",
+    "start": 52.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.77,
+    "rows": 800,
+    "zoom": 0.56,
+    "zoom_fill": 2.4,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "cinder-tga.mp4",
+    "start": 56.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.77,
+    "rows": 800,
+    "zoom": 0.56,
+    "zoom_fill": 2.4,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "cinder-tga.mp4",
+    "start": 62.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.77,
+    "rows": 800,
+    "zoom": 0.56,
+    "zoom_fill": 2.4,
+    "lowbit": false
+   },
+   {
+    "shot": 4,
+    "file": "cinder-tga.mp4",
+    "start": 68.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.77,
+    "rows": 800,
+    "zoom": 0.56,
+    "zoom_fill": 2.4,
+    "lowbit": false
+   },
+   {
+    "shot": 5,
+    "file": "cinder-tga.mp4",
+    "start": 80.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.77,
+    "rows": 800,
+    "zoom": 0.56,
+    "zoom_fill": 2.4,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 0.56,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 2.4,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "tool": "cocktail-fork",
+   "clean": false,
+   "separate_secs": 7.5,
+   "audio_secs": 46.7,
+   "music_pct": 39.2,
+   "leak_pct": 10.3,
+   "thresholds": {
+    "leak_max_pct": 5.0,
+    "music_min_pct": 40.0
+   },
+   "cache": {
+    "hit": 0,
+    "miss": 4
+   },
+   "reason": "music stem not clean (leftover 10.3% > 5.0%)",
+   "secs": 10.8,
+   "station": "F2",
+   "ladder": "bed-auto",
+   "fallback": "bed-auto:neon_c",
+   "stretch": {
+    "start": 34.0,
+    "end": 52.97,
+    "score": 0.7278,
+    "ref_score": 0.8739
+   },
+   "retry": {
+    "applied": false,
+    "tool": "cocktail-fork",
+    "clean": false,
+    "separate_secs": 8.2,
+    "audio_secs": 51.6,
+    "music_pct": 35.7,
+    "leak_pct": 11.5,
+    "thresholds": {
+     "leak_max_pct": 5.0,
+     "music_min_pct": 40.0
+    },
+    "cache": {
+     "hit": 1,
+     "miss": 3
+    },
+    "reason": "music stem not clean (leftover 11.5% > 5.0%)",
+    "secs": 11.3
+   }
+  },
+  "cover_source": "best frame (fails the rules)",
+  "cover_rung": "today's cover (fallback)",
+  "cover_rule4": "not met: art: none passed | frames: face cut by the edge; figure cut by the edge; needs 2.41x to fill (over 2.15x); needs 2.42x to fill (over 2.15x)",
+  "cover_fallback": "today",
+  "cover_reason": "frames: face cut by the edge; face under our text; figure cut by the edge | key art: 3 found, none sharp with the hook off faces | logo: none found",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -16.67,
+   "input_tp": -6.21,
+   "gain_db": 2.67,
+   "target": -14.0,
+   "card_untouched_from": 21.5,
+   "result": "fixed",
+   "what": "body -16.7 LUFS, -6.2 dBTP: one gain of +2.67 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 15.0,
+   "still_share": 0.112,
+   "longest_still": 2.4,
+   "cuts_per_10s": 6.07,
+   "held_under_text": 0.0,
+   "secs": 21.4,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 12.1,
+   "shots": 186.3,
+   "checks": 38.1,
+   "render": 370.8,
+   "after": 36.7
+  },
+  "softgate": {
+   "warnings": 8,
+   "ladder": [
+    {
+     "kind": "text",
+     "slot": "line 1",
+     "step": "a",
+     "why": "4.5 s of 5.1 s: shot 1 lengthened by 0.67 s"
+    },
+    {
+     "kind": "text",
+     "slot": "line 2",
+     "step": "a",
+     "why": "3.9 s of 4.0 s: shot 3 lengthened by 0.15 s"
+    },
+    {
+     "kind": "text",
+     "slot": "line 3",
+     "step": "a",
+     "why": "4.6 s of 5.0 s: shot 5 lengthened by 0.45 s"
+    },
+    {
+     "kind": "sound",
+     "slot": "reel",
+     "step": "f2",
+     "why": "music 39.2% of the track (< 40%) under 5 shot(s) from other moments; the stretch at 34.0 s refused (music stem not clean (leftover 11.5% > 5.0%)); our bed"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 644,
+  "queue_wait_secs": 2,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1364,
+  "peak_mem_mb": 3048,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 108289,
+  "peak_disk_mb": 109595,
+  "min_disk_free_mb": 136511,
+  "setup_min": 0.18,
+  "story": "cinder-city-global-beta-march-2027",
+  "job_sha": "f375ac042c0879ad9e953c964cc402b9c9aefdcc",
+  "dispatches": 1,
+  "sound": "bed-auto:neon_c (station F2: music 39.2% of the track (< 40%) under 5 shot(s) from other moments; the stretch at 34.0 s refused (music stem not clean (leftover 11.5% > 5.0%)); our bed)",
+  "footage": true
  }
 ]

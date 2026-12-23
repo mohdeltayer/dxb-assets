@@ -1,0 +1,347 @@
+{
+ "name": "cinder-city-global-beta-march-2027",
+ "out": "cards/2026-12/cinder-city-global-beta-march-2027-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "no ledger search recorded: python3 newsroom/ledger.py find <words> --record 2026-12-23-cinder-city-global-beta-march-2027"
+  },
+  {
+   "stage": "build gate",
+   "detail": "story file: \"footage\" missing"
+  },
+  {
+   "stage": "build gate",
+   "detail": "report brief: angle \"why_now\" has 0 words (at least 8): say what the sighting usually means, the precedent and what is not confirmed, or it is not a Reel"
+  },
+  {
+   "stage": "build gate",
+   "detail": "report brief: angle \"what_it_means_here\" has 0 words (at least 8): say what the sighting usually means, the precedent and what is not confirmed, or it is not a Reel"
+  },
+  {
+   "stage": "build gate",
+   "detail": "story file: \"subject_person\" missing: null, or {\"name\", \"role\", \"photo_source\"} when a person is the subject (adv-20261111-person-stories-gate)"
+  },
+  {
+   "stage": "shot scan",
+   "detail": "footage scan stopped at its cap (180 s); shots as written, automatic slots from the footage library or evenly spaced"
+  },
+  {
+   "stage": "pace",
+   "detail": "pace: nothing changes for 5.5 s at 0.0 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
+  },
+  {
+   "stage": "credit",
+   "detail": "credit row opened on '4Gamer\\u200f  ·  ': «المصدر:» put in front"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "text",
+   "slot": "line 1",
+   "step": "a",
+   "why": "4.5 s of 5.1 s: shot 1 lengthened by 0.67 s"
+  },
+  {
+   "kind": "text",
+   "slot": "line 2",
+   "step": "a",
+   "why": "3.9 s of 4.0 s: shot 3 lengthened by 0.15 s"
+  },
+  {
+   "kind": "text",
+   "slot": "line 3",
+   "step": "a",
+   "why": "4.6 s of 5.0 s: shot 5 lengthened by 0.45 s"
+  },
+  {
+   "kind": "sound",
+   "slot": "reel",
+   "step": "f2",
+   "why": "music 39.2% of the track (< 40%) under 5 shot(s) from other moments; the stretch at 34.0 s refused (music stem not clean (leftover 11.5% > 5.0%)); our bed"
+  }
+ ],
+ "job_to_pass_min": 12.3,
+ "at": "2026-12-23T05:42:10Z",
+ "findings": [],
+ "notes": [
+  "length 19.0 s before the end card (target 12 to 20 s)",
+  "pace: nothing changes for 5.5 s at 0.0 (change every 4 s)",
+  "render_job: audio split: not applied, audio as rendered; reason music stem not clean (leftover 10.3% > 5.0%); music_pct 39.2; leak_pct 10.3; cache {'hit': 0, 'miss': 4}; separate_secs 7.5; secs 10.8",
+  "render_job: lifeless: {\"score\": 15.0, \"still_share\": 0.112, \"longest_still\": 2.4, \"cuts_per_10s\": 6.07, \"held_under_text\": 0.0, \"secs\": 21.4, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+ ],
+ "autofixed": [
+  {
+   "where": "text fit",
+   "rule": "text_fit",
+   "what": "fixed: lines 1-3: re-broken at whole clauses; lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it"
+  }
+ ],
+ "job_sha": "f375ac042c0879ad9e953c964cc402b9c9aefdcc",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 0.56,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": 2.4,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/cinder-city-global-beta-march-2027-look-1.jpg",
+  "cards/2026-12/cinder-city-global-beta-march-2027-look-2.jpg",
+  "cards/2026-12/cinder-city-global-beta-march-2027-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed-auto:neon_c (station F2: music 39.2% of the track (< 40%) under 5 shot(s) from other moments; the stretch at 34.0 s refused (music stem not clean (leftover 11.5% > 5.0%)); our bed)",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "pass",
+   "what": ""
+  }
+ },
+ "job_path": "jobs/done/cinder-city-global-beta-march-2027.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.18,
+  "fetch": 0.2,
+  "shots": 3.1,
+  "checks": 0.79,
+  "render": 6.03,
+  "after": 0.61,
+  "job": 10.73
+ },
+ "job_after_autofix": {
+  "render_lane": "server",
+  "story_class": "trailer",
+  "label": "تقرير",
+  "date": "2026-12-23",
+  "template": "trailer",
+  "skin": "house",
+  "cut": false,
+  "track_from_first_shot": true,
+  "opener": {
+   "auto": false,
+   "cover_footage": true,
+   "cover_at": [
+    [
+     "cinder-tga.mp4",
+     76.0
+    ]
+   ]
+  },
+  "layout": "showcase",
+  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+  "showcase_bg": "blur",
+  "showcase_rows": 3,
+  "showcase_fit": "full",
+  "story_blocks": true,
+  "head_size": 76,
+  "style": "lines",
+  "jingle": "neon_c",
+  "max_zoom": 2.0,
+  "name": "cinder-city-global-beta-march-2027",
+  "story": "2026-12-23-cinder-city-global-beta-march-2027",
+  "game": "CINDER CITY",
+  "genre": [
+   "shooter",
+   "action"
+  ],
+  "chip": "تقرير",
+  "out": "cards/2026-12/cinder-city-global-beta-march-2027-reel-v1.mp4",
+  "built_by": "production-2",
+  "footage": [
+   {
+    "file": "cinder-tga.mp4",
+    "steam": 4651830,
+    "trailer": "[CINDER CITY] Official Trailer | The Game Awards 2026",
+    "start": 0,
+    "seconds": 92,
+    "stream": true
+   }
+  ],
+  "shots": [
+   [
+    "cinder-tga.mp4",
+    20.0,
+    2.8,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "cinder-tga.mp4",
+    52.0,
+    2.5,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "cinder-tga.mp4",
+    56.0,
+    2.5,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "cinder-tga.mp4",
+    62.0,
+    2.5,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "cinder-tga.mp4",
+    68.0,
+    2.5,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "cinder-tga.mp4",
+    80.0,
+    2.8,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ]
+  ],
+  "lines": [
+   [
+    0,
+    1,
+    [
+     [
+      "يجري مطورو Big Fire Games\nتجربتها على مستوى العالم\nفي مارس 2027.",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    2,
+    3,
+    [
+     [
+      "ويأتي ذلك بعد\nاختبار ألفا أقيم\nمن 4 إلى 6 ديسمبر.",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    4,
+    5,
+    [
+     [
+      "وهي لعبة تصويب\nمن نشر إن سي (NC)،\nوتجري أحداثها في سيول مدمّرة.",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    5,
+    "المصدر: 4Gamer · اللقطات: NC",
+    {
+     "size": 36,
+     "band": true
+    }
+   ]
+  ],
+  "spoken": "يجري مطورو Big Fire Games تجربتها على مستوى العالم في مارس 2027. ويأتي ذلك بعد اختبار ألفا أقيم من 4 إلى 6 ديسمبر. وهي لعبة تصويب من نشر إن سي (NC)، وتجري أحداثها في سيول مدمّرة.",
+  "headline": "بيتا عالمية للعبة CINDER CITY",
+  "opener_hook": "اختبار عالمي\nللعبة CINDER CITY",
+  "hook_short": "اختبار عالمي\nللعبة CINDER CITY",
+  "texts": {
+   "instagram": "تقرير: ستخضع لعبة التصويب CINDER CITY لاختبار بيتا عالمي في مارس 2027، بحسب 4Gamer.\n\nويأتي ذلك بعد اختبار ألفا أقيم من 4 إلى 6 ديسمبر. اللعبة من تطوير Big Fire Games ونشر إن سي (NC)، وتجري أحداثها في سيول مدمّرة خلال المستقبل القريب.\n\nالمصدر: 4Gamer\n\n#ألعاب #أخبار_الألعاب #CinderCity #NC",
+   "x": "تقرير: ستخضع لعبة التصويب CINDER CITY من إن سي (NC) لاختبار بيتا عالمي في مارس 2027، بحسب 4Gamer.",
+   "threads": "تقرير: ستخضع لعبة التصويب CINDER CITY من إن سي (NC) لاختبار بيتا عالمي في مارس 2027، بحسب 4Gamer.\n\nالمصدر: 4Gamer\nhttps://www.4gamer.net/games/668/G066861/20261222027/",
+   "reel_x": "في هذا الفيديو لقطات من CINDER CITY، لعبة التصويب التي تجري أحداثها في سيول مدمّرة وتخضع لاختبار بيتا عالمي في مارس 2027، بحسب 4Gamer.",
+   "reel_threads": "في هذا الفيديو لقطات من CINDER CITY، لعبة التصويب التي تجري أحداثها في سيول مدمّرة وتخضع لاختبار بيتا عالمي في مارس 2027، بحسب 4Gamer.\n\nالمصدر: 4Gamer\nhttps://www.4gamer.net/games/668/G066861/20261222027/"
+  },
+  "source": "4Gamer، ولقطات من NC",
+  "track": [
+   "cinder-tga.mp4",
+   20.0
+  ],
+  "reel_check": {
+   "source read and first report noted": "yes: 4Gamer 22 Dec and the Steam page",
+   "not already posted (ledger find)": "yes: quick post only",
+   "angle before lines": "yes: the beta window",
+   "one spoken paragraph, lines cut from it in order": "yes",
+   "names match names-ar": "yes",
+   "release verbs and house rules": "yes",
+   "footage first, official": "yes: the game's Steam trailer",
+   "credit on every clip": "yes",
+   "picture matches the lines": "yes"
+  },
+  "game_short": "CINDER CITY",
+  "theme": "spectacle",
+  "game_aliases": [
+   "CINDER CITY"
+  ],
+  "cover_at": [
+   [
+    "cinder-tga.mp4",
+    76.0
+   ]
+  ],
+  "decision_log": {
+   "footage": "official Steam trailer (The Game Awards 2026)",
+   "shots": "picked by eye; the flesh creatures at 30-34 and 48 s avoided",
+   "music": "the trailer's own sound",
+   "source": "p2-reel direct job"
+  },
+  "text_fit": {
+   "fitted": true,
+   "result": "fixed"
+  },
+  "stations": {
+   "text_fit": {
+    "result": "fixed",
+    "at": "2026-12-23T05:31:11Z",
+    "what": "lines 1-3: re-broken at whole clauses; lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "fixed",
+    "at": "2026-12-23T05:31:11Z",
+    "what": "lines 1-3: re-broken at whole clauses; lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it",
+    "station": "text_fit"
+   }
+  ]
+ }
+}
