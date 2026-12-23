@@ -19,14 +19,45 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-23T15:23:25Z",
+   "by": "sonnet-f1",
+   "hash_read": "1daf8b42571c434ecc8da7864ae0740fd56423cb1cc85f3051b3cbb5927f4b88",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "unsupported",
+     "field": "line1",
+     "text": "تختار فيها واحدًا\nمن 12 بطلًا وتقاتل حشودًا لا تنتهي",
+     "why": "It follows «تجربة اللعبة مجانًا» and is followed by the contrast «واللعبة الكاملة», so a viewer will take it that the free demo offers all 12 champions and endless hordes. The source describes these for the full game only and does not say what the demo contains. The sentence must attribute them clearly to the full game, not the demo."
+    },
+    {
+     "kind": "unsupported",
+     "field": "spoken",
+     "text": "تختار فيها واحدًا من 12 بطلًا وتقاتل حشودًا لا تنتهي",
+     "why": "Same as line1: it presents full-game content as what the free demo offers."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-23T15:23:55Z",
+   "by": "sonnet-f2",
+   "hash_read": "1daf8b42571c434ecc8da7864ae0740fd56423cb1cc85f3051b3cbb5927f4b88",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
+ "event": "other",
  "approval": {
-  "id": "ce-429b496f4a1b",
-  "hash": "429b496f4a1bff2790000c0a76bdc137c838c7261bfa6b64926163b23c724287",
-  "at": "2026-12-23T14:25:29Z",
-  "by": "a1f1",
-  "round": 2
- },
- "event": "other"
+  "id": "ce-1daf8b42571c",
+  "hash": "1daf8b42571c434ecc8da7864ae0740fd56423cb1cc85f3051b3cbb5927f4b88",
+  "at": "2026-12-23T15:23:55Z",
+  "by": "sonnet-f2",
+  "round": 4
+ }
 }
