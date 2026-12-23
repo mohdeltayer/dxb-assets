@@ -17,44 +17,123 @@
    "start": 0,
    "seconds": 120,
    "trailer_id": "3764200"
+  },
+  {
+   "file": "canine-launch-trailer.mp4",
+   "steam": 2334780,
+   "trailer": "Launch trailer",
+   "start": 0,
+   "seconds": 90,
+   "trailer_id": "2334780",
+   "game": "Canine"
   }
  ],
  "shots": [
   [
    "2026-12-23-re-requiem-echoes-of-spencer-preorders-07-re9-eos-pv1-multi-us-1080p-esrb.mp4",
    3.1,
-   5.9,
-   null
+   6.2,
+   [
+    [
+     0.0,
+     0.369
+    ]
+   ]
   ],
   [
    "2026-12-23-re-requiem-echoes-of-spencer-preorders-07-re9-eos-pv1-multi-us-1080p-esrb.mp4",
    9.0,
-   6.0,
-   null
+   5.7,
+   [
+    [
+     0.0,
+     0.298
+    ],
+    [
+     5.745,
+     0.59
+    ]
+   ]
   ],
   [
    "2026-12-23-re-requiem-echoes-of-spencer-preorders-07-re9-eos-pv1-multi-us-1080p-esrb.mp4",
    36.2,
-   5.6,
-   null
+   2.91,
+   [
+    [
+     0.0,
+     0.792
+    ],
+    [
+     0.817,
+     0.598
+    ],
+    [
+     2.202,
+     0.721
+    ],
+    [
+     2.952,
+     0.313
+    ],
+    [
+     3.453,
+     0.606
+    ],
+    [
+     4.037,
+     0.613
+    ],
+    [
+     5.488,
+     0.304
+    ]
+   ]
   ],
   [
    "2026-12-23-re-requiem-echoes-of-spencer-preorders-07-re9-eos-pv1-multi-us-1080p-esrb.mp4",
    44.15,
-   3.7,
-   null
+   3.37,
+   [
+    [
+     0.0,
+     0.825
+    ],
+    [
+     3.411,
+     0.0
+    ]
+   ]
   ],
   [
    "2026-12-23-re-requiem-echoes-of-spencer-preorders-07-re9-eos-pv1-multi-us-1080p-esrb.mp4",
    49.75,
-   4.1,
-   null
+   2.08,
+   [
+    [
+     0.0,
+     0.512
+    ],
+    [
+     2.115,
+     0.918
+    ],
+    [
+     3.8,
+     0.981
+    ]
+   ]
   ],
   [
    "2026-12-23-re-requiem-echoes-of-spencer-preorders-07-re9-eos-pv1-multi-us-1080p-esrb.mp4",
    62.6,
-   6.3,
-   null
+   8.32,
+   [
+    [
+     0.0,
+     0.552
+    ]
+   ]
   ]
  ],
  "lines": [
@@ -99,7 +178,7 @@
   [
    0,
    5,
-   "المصدر: كابكوم",
+   "المصدر: كابكوم · ولقطات من Canine",
    {
     "size": 40,
     "band": true
@@ -126,7 +205,7 @@
  "source": "كابكوم (Capcom)",
  "date": "2026-12-23",
  "theme": "gold",
- "style": null,
+ "style": "lines",
  "template": "trailer",
  "skin": "house",
  "cut": false,
@@ -176,6 +255,14 @@
    "result": "pass",
    "at": "2026-12-23T02:21:43Z",
    "what": "cover hook: no form fits two lines by the estimate; the cover's own font check decides"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-23T02:25:24Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-23T02:25:25Z"
   }
  },
  "stations_log": [
@@ -184,6 +271,53 @@
    "at": "2026-12-23T02:21:43Z",
    "what": "cover hook: no form fits two lines by the estimate; the cover's own font check decides",
    "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-23T02:25:24Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-23T02:25:25Z",
+   "station": "assets"
   }
- ]
+ ],
+ "opener": {
+  "auto": true
+ },
+ "layout": "showcase",
+ "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+ "showcase_bg": "blur",
+ "showcase_rows": 3,
+ "showcase_fit": "full",
+ "story_blocks": true,
+ "head_size": 76,
+ "jingle": "launch",
+ "sound": "launch",
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "freshness": {
+  "assets": [
+   {
+    "file": "2026-12-23-re-requiem-echoes-of-spencer-preorders-07-re9-eos-pv1-multi-us-1080p-esrb.mp4",
+    "kind": "video",
+    "date": "2024-10-12",
+    "how": "steam upload stamp"
+   },
+   {
+    "file": "canine-launch-trailer.mp4",
+    "kind": "video",
+    "date": "2025-06-26",
+    "how": "steam upload stamp"
+   }
+  ],
+  "latest_release": "2026-02-26",
+  "actions": [],
+  "secs": 0.8
+ }
 }
