@@ -22,7 +22,7 @@
  "shots": [
   [
    "tl-store-video.mp4",
-   14.0,
+   11.75,
    2.8,
    [
     [
@@ -34,7 +34,7 @@
   [
    "tl-store-video.mp4",
    17.0,
-   2.8,
+   2.61,
    [
     [
      0.0,
@@ -45,7 +45,7 @@
   [
    "tl-store-video.mp4",
    20.0,
-   2.2,
+   1.98,
    [
     [
      0.0,
@@ -56,7 +56,7 @@
   [
    "tl-store-video.mp4",
    9.0,
-   2.4,
+   2.62,
    [
     [
      0.0,
@@ -102,22 +102,10 @@
   ],
   [
    2,
-   3,
-   [
-    [
-     "وتلتها Rhythm Heaven Groove\nبنحو 1.1 مليون نسخة.",
-     {
-      "size": 54
-     }
-    ]
-   ]
-  ],
-  [
-   4,
    5,
    [
     [
-     "أما GTA VI فحلّت ثامنة،\nبحسب أرقام Famitsu.",
+     "وتلتها Rhythm Heaven Groove\nبنحو 1.1 مليون نسخة. أما GTA VI\nفحلّت ثامنة، بحسب أرقام Famitsu.",
      {
       "size": 54
      }
@@ -172,7 +160,7 @@
  "showcase_fit": "full",
  "showcase_rows": 3,
  "head_size": 76,
- "story_blocks": false,
+ "story_blocks": true,
  "showcase_reason": "default layout: opening card, then the pictures at 16:9 with the text in the bands",
  "jingle": "neon_c",
  "max_zoom": 2.0,
@@ -200,5 +188,71 @@
   "picture matches the lines": "yes: each game on its line",
   "no graphic content in any shot": "yes: stretches viewed on a frame sheet"
  },
- "sound": "neon_c"
+ "sound": "neon_c",
+ "text_fit": {
+  "fitted": true,
+  "result": "fixed"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fixed",
+   "at": "2026-12-23T19:06:13Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-23T19:06:15Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-23T19:06:15Z"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fixed",
+   "at": "2026-12-23T19:06:13Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-23T19:06:15Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-23T19:06:15Z",
+   "station": "assets"
+  }
+ ],
+ "opener": {
+  "auto": true
+ },
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "distinct_pictures": 0,
+ "freshness": {
+  "assets": [
+   {
+    "file": "tl-store-video.mp4",
+    "kind": "video",
+    "date": "2026-03-25",
+    "how": "last-modified"
+   },
+   {
+    "file": "tl-plaza.jpg",
+    "kind": "keyart",
+    "date": "2026-09-30",
+    "how": "last-modified"
+   }
+  ],
+  "latest_release": null,
+  "actions": [],
+  "secs": 0.2
+ }
 }
