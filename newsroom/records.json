@@ -10647,6 +10647,10 @@
    "quick": {
     "slot": "2026-12-23T20:25:00+04:00",
     "state": "published"
+   },
+   "reel": {
+    "slot": "2026-12-23T20:30:00Z",
+    "state": "scheduled"
    }
   },
   "note": "quick live 2026-12-23T16:25:15Z (was: scheduled)",
@@ -10870,13 +10874,21 @@
   "forms": {
    "reel": {
     "slot": "2026-12-23T18:30:00Z",
-    "state": "scheduled"
+    "state": "published"
    }
   },
-  "note": "reel scheduled for 2026-12-23T18:30:00Z (was: building)",
-  "since": "2026-12-23T16:51:08Z",
+  "note": "reel live 2026-12-23T19:15:32Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-23T19:15:32Z"
+   }
+  ],
+  "published_at": "2026-12-23T19:15:32Z",
+  "reel_at": "2026-12-23T19:15:32Z",
+  "since": "2026-12-23T19:15:32Z",
   "slot": "2026-12-23T18:30:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-23-metro-2039-story-trailer-premiere-jan-7": {
   "commission": "quick",
@@ -12229,7 +12241,8 @@
    },
    "reel": {
     "slot": "2026-12-23T19:00:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
   "note": "quick live 2026-12-23T18:35:00+04:00 (was: scheduled)",
@@ -12238,10 +12251,16 @@
     "kind": "quick",
     "published_at": "2026-12-23T18:35:00+04:00",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-23T19:00:00Z",
+    "via": "buffer"
    }
   ],
   "published_at": "2026-12-23T18:35:00+04:00",
   "quick_at": "2026-12-23T18:35:00+04:00",
+  "reel_at": "2026-12-23T19:00:00Z",
   "since": "2026-12-23T18:35:00+04:00",
   "slot": "2026-12-23T18:35:00+04:00",
   "state": "published"
