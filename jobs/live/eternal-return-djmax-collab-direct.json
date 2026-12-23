@@ -7,7 +7,7 @@
  "story_class": "news",
  "built_by": "production-2",
  "render_lane": "server",
- "out": "cards/2026-12/eternal-return-djmax-collab-direct-reel-v1.mp4",
+ "out": "cards/2026-12/eternal-return-djmax-collab-direct-reel-v2.mp4",
  "footage": [
   {
    "file": "er-djmax-collab.mp4",
@@ -16,32 +16,12 @@
    "seconds": 65,
    "start": 0,
    "own_trailer": true
-  },
-  {
-   "file": "djmax-respect-v-glory-max.mp4",
-   "steam": 960170,
-   "trailer": "glory MAX",
-   "start": 0,
-   "seconds": 90,
-   "trailer_id": "960170",
-   "game": "DJMAX RESPECT V"
   }
  ],
  "shots": [
   [
    "er-djmax-collab.mp4",
    25.2,
-   4.6,
-   [
-    [
-     0.0,
-     0.5
-    ]
-   ]
-  ],
-  [
-   "er-djmax-collab.mp4",
-   30.2,
    2.2,
    [
     [
@@ -52,8 +32,8 @@
   ],
   [
    "er-djmax-collab.mp4",
-   32.6,
-   4.44,
+   26.4,
+   2.4,
    [
     [
      0.0,
@@ -63,8 +43,19 @@
   ],
   [
    "er-djmax-collab.mp4",
-   37.44,
-   1.76,
+   30.2,
+   3.0,
+   [
+    [
+     0.0,
+     0.5
+    ]
+   ]
+  ],
+  [
+   "er-djmax-collab.mp4",
+   36.2,
+   3.0,
    [
     [
      0.0,
@@ -85,7 +76,7 @@
   ],
   [
    "er-djmax-collab.mp4",
-   11.2,
+   7.2,
    4.6,
    [
     [
@@ -101,7 +92,7 @@
    1,
    [
     [
-     "انطلق تعاون Eternal Return\nمع DJMAX RESPECT V يوم 23 ديسمبر.",
+     "بدأ تعاون Eternal Return\nمع DJMAX يوم 23 ديسمبر.",
      {
       "size": 44
      }
@@ -137,14 +128,14 @@
   [
    0,
    5,
-   "المصدر: Eternal Return على Steam · اللقطات: عرض التعاون · ولقطات من DJMAX RESPECT V",
+   "المصدر: Eternal Return على Steam · اللقطات: عرض التعاون",
    {
     "size": 40,
     "band": true
    }
   ]
  ],
- "spoken": "انطلق تعاون Eternal Return مع DJMAX RESPECT V يوم 23 ديسمبر. ويضم زي DIEIN للشخصية Sissela ضمن حزمة تُباع في اللعبة. وتُباع عناصر التعاون حتى 18 فبراير 2027.",
+ "spoken": "بدأ تعاون Eternal Return مع DJMAX يوم 23 ديسمبر. ويضم زي DIEIN للشخصية Sissela ضمن حزمة تُباع في اللعبة. وتُباع عناصر التعاون حتى 18 فبراير 2027.",
  "headline": "زي جديد للشخصية Sissela\nفي Eternal Return",
  "hook_short": "تعاون Eternal Return\nمع DJMAX",
  "label": "رسمي",
@@ -213,51 +204,9 @@
   ]
  ],
  "cover_subject": "Sissela DIEIN",
- "sound_station": [
-  {
-   "result": "pass",
-   "what": ""
-  }
- ],
- "stations": {
-  "sound": {
-   "result": "pass",
-   "at": "2026-12-23T21:33:51Z"
-  },
-  "assets": {
-   "result": "pass",
-   "at": "2026-12-23T21:33:51Z"
-  }
- },
- "stations_log": [
-  {
-   "result": "pass",
-   "at": "2026-12-23T21:33:51Z",
-   "station": "sound"
-  },
-  {
-   "result": "pass",
-   "at": "2026-12-23T21:33:51Z",
-   "station": "assets"
-  }
- ],
- "freshness": {
-  "assets": [
-   {
-    "file": "er-djmax-collab.mp4",
-    "kind": "video",
-    "date": "2026-12-23",
-    "how": "dated url"
-   },
-   {
-    "file": "djmax-respect-v-glory-max.mp4",
-    "kind": "video",
-    "date": "2025-06-22",
-    "how": "steam upload stamp"
-   }
-  ],
-  "latest_release": "2020-03-11",
-  "actions": [],
-  "secs": 0.3
+ "game_footage": false,
+ "rerender": {
+  "reason": "footage",
+  "note": "v1: the server added DJMAX game footage and line 1 ran on to the next screen"
  }
 }
