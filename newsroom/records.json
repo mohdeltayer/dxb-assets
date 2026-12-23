@@ -3149,23 +3149,29 @@
    },
    "reel": {
     "slot": "2026-12-23T04:00:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-23T04:00:00Z (was: quick_out)",
+  "note": "reel live 2026-12-23T04:01:06Z (was: scheduled)",
   "published": [
    {
     "kind": "quick",
     "published_at": "2026-12-22T22:10:00Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-23T04:32:44Z"
    }
   ],
   "published_at": "2026-12-22T22:10:00Z",
   "quick_at": "2026-12-22T22:10:00Z",
   "reason": "v1 final viewing: blood at 5.5 s; v2 job in jobs/live, needs copy edit then one render",
-  "since": "2026-12-22T23:39:59Z",
+  "reel_at": "2026-12-23T04:32:44Z",
+  "since": "2026-12-23T04:01:06Z",
   "slot": "2026-12-23T04:00:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-22-breakdown-silent-riot": {
   "commission": "quick",
@@ -4347,7 +4353,7 @@
     "via": "buffer"
    }
   },
-  "note": "quick live 2026-12-23T01:22:00+04:00; Reel owed (was: scheduled)",
+  "note": "dropped: quick post done, Reel not made: the official teaser has burned-in English subtitles for its whole length; three renders without passing, over 24 h past the first report",
   "published": [
    {
     "kind": "quick",
@@ -4357,9 +4363,10 @@
   ],
   "published_at": "2026-12-23T01:22:00+04:00",
   "quick_at": "2026-12-23T01:22:00+04:00",
-  "since": "2026-12-23T01:22:00+04:00",
+  "reason": "quick post done, Reel not made: the official teaser has burned-in English subtitles for its whole length; three renders without passing, over 24 h past the first report",
+  "since": "2026-12-23T04:20:29Z",
   "slot": "2026-12-23T01:22:00+04:00",
-  "state": "quick_out"
+  "state": "dropped"
  },
  "2026-12-22-forza-horizon-6-legend-island-series": {
   "commission": "reel",
@@ -9648,11 +9655,15 @@
    "quick": {
     "slot": "2026-12-23T16:00:00+04:00",
     "state": "scheduled"
+   },
+   "reel": {
+    "slot": "2026-12-23T09:00:00Z",
+    "state": "scheduled"
    }
   },
-  "note": "quick scheduled for 2026-12-23T16:00:00+04:00 (was: building)",
-  "since": "2026-12-23T03:19:07Z",
-  "slot": "2026-12-23T16:00:00+04:00",
+  "note": "reel scheduled for 2026-12-23T09:00:00Z",
+  "since": "2026-12-23T04:32:37Z",
+  "slot": "2026-12-23T09:00:00Z",
   "state": "scheduled"
  },
  "2026-12-23-sonic-racing-crossworlds-evangelion-pack-jan-13": {
