@@ -1,10 +1,32 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-23T12:52:16Z",
- "seq": 2135,
+ "generated_at": "2026-12-23T13:30:22Z",
+ "seq": 2136,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 54794,
+   "source": "PlayStation (YouTube)",
+   "source_kind": "youtube",
+   "title": "Afterzero - The Last Drive Gameplay Trailer | PS5 Games",
+   "url": "https://www.youtube.com/watch?v=YnWsbMe7byw",
+   "published": "2026-12-23T13:15Z",
+   "first_seen": "2026-12-23T13:30:15Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i2.ytimg.com/vi/YnWsbMe7byw/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=YnWsbMe7byw"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 2136
+  }
+ ],
  "recent": [
   {
    "id": 54094,
@@ -287,34 +309,13 @@
    ],
    "breaking_source": true,
    "breaking_seq": 2102
-  },
-  {
-   "id": 53530,
-   "source": "PlayStation (YouTube)",
-   "source_kind": "youtube",
-   "title": "Helldivers 2 x Dune - Building Otherworldly Weapons | PS5 & PC Games",
-   "url": "https://www.youtube.com/watch?v=4S7FO2VLn30",
-   "published": "2026-12-22T13:00Z",
-   "first_seen": "2026-12-22T13:10:14Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i1.ytimg.com/vi/4S7FO2VLn30/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=4S7FO2VLn30"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 2100
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-23T12:50:04Z",
+  "last_poll_at": "2026-12-23T13:30:15Z",
   "sources_enabled": 112,
-  "sources_ok": 110,
+  "sources_ok": 111,
   "sources_failing": 0,
   "failed": []
  }
