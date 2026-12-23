@@ -9717,13 +9717,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-23T22:18:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-23T22:18:00+04:00 (was: building)",
-  "since": "2026-12-23T18:11:52Z",
+  "note": "quick live 2026-12-23T18:18:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T18:18:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T18:18:00Z",
+  "quick_at": "2026-12-23T18:18:00Z",
+  "since": "2026-12-23T18:18:00Z",
   "slot": "2026-12-23T22:18:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-23-chaos-zero-nightmare-season-6": {
   "commission": "quick",
@@ -10119,12 +10129,12 @@
    },
    {
     "kind": "quick",
-    "published_at": "2026-12-23T17:25:13Z",
+    "published_at": "2026-12-23T17:25:00Z",
     "via": "buffer"
    }
   ],
   "published_at": "2026-12-23T08:00:00Z",
-  "quick_at": "2026-12-23T17:25:13Z",
+  "quick_at": "2026-12-23T17:25:00Z",
   "reel_at": "2026-12-23T08:00:00Z",
   "since": "2026-12-23T08:00:00Z",
   "slot": "2026-12-23T08:00:00Z",
@@ -10222,12 +10232,12 @@
   "published": [
    {
     "kind": "quick",
-    "published_at": "2026-12-23T17:13:49Z",
+    "published_at": "2026-12-23T17:05:00Z",
     "via": "buffer"
    }
   ],
-  "published_at": "2026-12-23T17:13:49Z",
-  "quick_at": "2026-12-23T17:13:49Z",
+  "published_at": "2026-12-23T17:05:00Z",
+  "quick_at": "2026-12-23T17:05:00Z",
   "since": "2026-12-23T17:13:49Z",
   "slot": "2026-12-23T21:05:00+04:00",
   "state": "published"
@@ -10394,6 +10404,11 @@
   "since": "2026-12-23T13:12:34Z",
   "slot": "2026-12-23T15:05:00+04:00",
   "state": "overdue"
+ },
+ "2026-12-23-haruka-beyond-the-stars-delayed-2027": {
+  "commission": "quick",
+  "since": "2026-12-23T19:11:56Z",
+  "state": "building"
  },
  "2026-12-23-hearts-gone-black-demo-earlier-date": {
   "commission": "quick",
@@ -10764,12 +10779,12 @@
   "published": [
    {
     "kind": "quick",
-    "published_at": "2026-12-23T17:13:37Z",
+    "published_at": "2026-12-23T17:02:00Z",
     "via": "buffer"
    }
   ],
-  "published_at": "2026-12-23T17:13:37Z",
-  "quick_at": "2026-12-23T17:13:37Z",
+  "published_at": "2026-12-23T17:02:00Z",
+  "quick_at": "2026-12-23T17:02:00Z",
   "since": "2026-12-23T17:13:37Z",
   "slot": "2026-12-23T16:42:00+04:00",
   "state": "published"
@@ -11966,12 +11981,12 @@
    },
    {
     "kind": "quick",
-    "published_at": "2026-12-23T17:14:35Z",
+    "published_at": "2026-12-23T17:10:00Z",
     "via": "buffer"
    }
   ],
   "published_at": "2026-12-23T10:35:55Z",
-  "quick_at": "2026-12-23T17:14:35Z",
+  "quick_at": "2026-12-23T17:10:00Z",
   "reel_at": "2026-12-23T10:35:55Z",
   "since": "2026-12-23T09:00:00Z",
   "slot": "2026-12-23T09:00:00Z",
@@ -12448,18 +12463,33 @@
   "slot": "2026-12-23T12:47:00+04:00",
   "state": "published"
  },
+ "2026-12-23-trails-horizon-ii-falcom-ceo-famitsu": {
+  "commission": "quick",
+  "since": "2026-12-23T19:11:56Z",
+  "state": "building"
+ },
  "2026-12-23-truck-simulator-ps5-ports-2027-hope": {
   "commission": "quick",
   "forms": {
    "quick": {
     "slot": "2026-12-23T22:47:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-23T22:47:00+04:00 (was: building)",
-  "since": "2026-12-23T18:11:52Z",
+  "note": "quick live 2026-12-23T18:47:09Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T18:47:09Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T18:47:09Z",
+  "quick_at": "2026-12-23T18:47:09Z",
+  "since": "2026-12-23T18:47:09Z",
   "slot": "2026-12-23T22:47:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-23-tsubanari-iphone-release": {
   "commission": "quick",
@@ -12761,6 +12791,11 @@
   "since": "2026-12-23T10:37:09.519Z",
   "slot": "2026-12-23T14:37:00+04:00",
   "state": "published"
+ },
+ "2026-12-23-where-winds-meet-jiangnan-dec-25-yeoh": {
+  "commission": "quick",
+  "since": "2026-12-23T19:11:57Z",
+  "state": "building"
  },
  "2026-12-23-wuthering-waves-motion-capture-studio": {
   "commission": "quick",
