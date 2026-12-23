@@ -5468,7 +5468,7 @@
    },
    "reel": {
     "slot": "2026-12-23T18:00:00Z",
-    "state": "scheduled"
+    "state": "published"
    }
   },
   "note": "quick live 2026-12-23T02:15:00+04:00 (was: scheduled)",
@@ -5477,10 +5477,15 @@
     "kind": "quick",
     "published_at": "2026-12-22T22:15:00Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-23T18:24:16Z"
    }
   ],
   "published_at": "2026-12-22T22:15:00Z",
   "quick_at": "2026-12-22T22:15:00Z",
+  "reel_at": "2026-12-23T18:24:16Z",
   "since": "2026-12-23T02:15:00+04:00",
   "slot": "2026-12-23T02:15:00+04:00",
   "state": "published"
@@ -10052,18 +10057,18 @@
   "note": "quick live 2026-12-23T18:20:00+04:00 (was: scheduled)",
   "published": [
    {
-    "kind": "reel",
-    "published_at": "2026-12-23T17:36:47Z"
-   },
-   {
     "kind": "quick",
     "published_at": "2026-12-23T18:20:00+04:00",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-23T18:24:16Z"
    }
   ],
-  "published_at": "2026-12-23T17:36:47Z",
+  "published_at": "2026-12-23T18:20:00+04:00",
   "quick_at": "2026-12-23T18:20:00+04:00",
-  "reel_at": "2026-12-23T17:36:47Z",
+  "reel_at": "2026-12-23T18:24:16Z",
   "since": "2026-12-23T18:20:00+04:00",
   "slot": "2026-12-23T18:20:00+04:00",
   "state": "published"
@@ -10101,22 +10106,29 @@
    },
    "reel": {
     "slot": "2026-12-23T08:00:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick live 2026-12-23T17:25:13Z; Reel owed (was: overdue)",
+  "note": "reel live 2026-12-23T08:00:00Z (was: scheduled)",
   "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-23T08:00:00Z",
+    "via": "buffer"
+   },
    {
     "kind": "quick",
     "published_at": "2026-12-23T17:25:13Z",
     "via": "buffer"
    }
   ],
-  "published_at": "2026-12-23T17:25:13Z",
+  "published_at": "2026-12-23T08:00:00Z",
   "quick_at": "2026-12-23T17:25:13Z",
-  "since": "2026-12-23T17:25:13Z",
+  "reel_at": "2026-12-23T08:00:00Z",
+  "since": "2026-12-23T08:00:00Z",
   "slot": "2026-12-23T08:00:00Z",
-  "state": "quick_out"
+  "state": "published"
  },
  "2026-12-23-fight-for-beardlandia-early-access": {
   "commission": "quick",
