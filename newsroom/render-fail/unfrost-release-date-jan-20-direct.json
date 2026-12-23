@@ -1,0 +1,22 @@
+{
+ "job": "unfrost-release-date-jan-20-direct",
+ "at": "2026-12-23T09:41:43Z",
+ "run": "51300365377",
+ "verdict": "fail",
+ "findings": [
+  {
+   "check": "render",
+   "detail": "text check: 1 problem"
+  },
+  {
+   "where": "cover hook",
+   "rule": "font_check",
+   "text": "",
+   "fix": "",
+   "detail": "cover hook: unreadable text, the hook does not fit two lines at 84 px and is never cut; write a shorter \"hook_short\" (opener_hook «موعد UNFROST 20 يناير»: opener line opens on 'UNFROST 20 ي', not an Arabic word | hook_short «موعد UNFROST 20 يناير»: opener line opens on 'UNFROST 20 ي', not an Arabic word)",
+   "check": "text"
+  }
+ ],
+ "quick_only": false,
+ "reason": "text check: 1 problem; cover hook: unreadable text, the hook does not fit two lines at 84 px and is never cut; write a shorter \"hook_short\" (opener_hook «موعد UNFROST 20 يناير»: opener line opens on 'UNFROST 20 ي', not an Arabic word | hook_short «موعد UNFROST 20 يناير»: opener line opens on 'UNFROST 20 ي', not an Arabic word)"
+}
