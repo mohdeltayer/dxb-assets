@@ -47,8 +47,13 @@
   },
   "date": {
    "result": "pass",
-   "at": "2026-12-23T02:14:51Z",
-   "what": "deadline 24 Dec 01:11Z (24 h from the first report, 22 h 56 min left)"
+   "at": "2026-12-23T02:16:14Z",
+   "what": "deadline 24 Dec 01:11Z (24 h from the first report, 22 h 54 min left)"
+  },
+  "duplicate": {
+   "result": "pass",
+   "at": "2026-12-23T02:16:14Z",
+   "what": "a session gate row of the last 2 hours stands"
   }
  },
  "stations_log": [
@@ -62,6 +67,18 @@
    "at": "2026-12-23T02:14:51Z",
    "what": "deadline 24 Dec 01:11Z (24 h from the first report, 22 h 56 min left)",
    "station": "date"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-23T02:16:14Z",
+   "what": "deadline 24 Dec 01:11Z (24 h from the first report, 22 h 54 min left)",
+   "station": "date"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-23T02:16:14Z",
+   "what": "a session gate row of the last 2 hours stands",
+   "station": "duplicate"
   }
  ],
  "first_report_at": "2026-12-23T01:11:00Z",
