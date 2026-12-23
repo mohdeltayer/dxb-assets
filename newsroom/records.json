@@ -6852,13 +6852,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-23T04:22:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-23T04:22:00+04:00 (was: building)",
-  "since": "2026-12-22T23:09:36Z",
+  "note": "quick live 2026-12-23T00:22:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T00:22:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T00:22:00Z",
+  "quick_at": "2026-12-23T00:22:00Z",
+  "since": "2026-12-23T00:22:00Z",
   "slot": "2026-12-23T04:22:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-22-persona-5-phantom-x-elizabeth-dec-24-siliconera": {
   "commission": "reel",
@@ -7253,14 +7263,24 @@
   "forms": {
    "quick": {
     "slot": "2026-12-23T04:42:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-23T04:42:00+04:00 (was: held)",
+  "note": "quick live 2026-12-23T00:42:00Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T00:42:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T00:42:00Z",
+  "quick_at": "2026-12-23T00:42:00Z",
   "reason": "final viewing: body plain-ground flag on a very dark trailer; quick post instead",
-  "since": "2026-12-22T23:15:36Z",
+  "since": "2026-12-23T00:42:00Z",
   "slot": "2026-12-23T04:42:00+04:00",
-  "state": "scheduled"
+  "state": "quick_out"
  },
  "2026-12-22-red-dead-redemption-3-ex-dev-comment": {
   "commission": "quick",
@@ -9003,6 +9023,11 @@
   "slot": "2026-12-23T06:02:00+04:00",
   "state": "scheduled"
  },
+ "2026-12-23-apex-legends-end-of-year-sale": {
+  "commission": "quick",
+  "since": "2026-12-23T01:10:55Z",
+  "state": "building"
+ },
  "2026-12-23-avengers-doomsday-game-collabs": {
   "commission": "quick",
   "forms": {
@@ -9033,6 +9058,11 @@
   "since": "2026-12-23T00:15:05Z",
   "slot": "2026-12-23T05:27:00+04:00",
   "state": "scheduled"
+ },
+ "2026-12-23-ff7-revelation-hamaguchi-two-parts": {
+  "commission": "quick",
+  "since": "2026-12-23T01:10:54Z",
+  "state": "building"
  },
  "2026-12-23-firestone-world-domination-event": {
   "commission": "quick",
@@ -9075,20 +9105,36 @@
   "forms": {
    "quick": {
     "slot": "2026-12-23T04:27:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-23T04:27:00+04:00 (was: building)",
-  "since": "2026-12-23T00:15:05Z",
+  "note": "quick live 2026-12-23T00:27:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T00:27:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T00:27:00Z",
+  "quick_at": "2026-12-23T00:27:00Z",
+  "since": "2026-12-23T00:27:00Z",
   "slot": "2026-12-23T04:27:00+04:00",
-  "state": "scheduled"
+  "state": "published"
+ },
+ "2026-12-23-metro-2039-story-trailer-premiere-jan-7": {
+  "commission": "quick",
+  "since": "2026-12-23T01:10:53Z",
+  "state": "building"
  },
  "2026-12-23-oneshot-pancake-episode-free-steam": {
   "commission": "reel",
   "forms": {
    "quick": {
     "slot": "2026-12-23T05:02:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "reel": {
     "slot": "2026-12-23T06:00:00Z",
@@ -9099,10 +9145,24 @@
     "state": "scheduled"
    }
   },
-  "note": "story scheduled for None",
-  "since": "2026-12-23T00:54:02Z",
+  "note": "quick live 2026-12-23T01:02:00Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T01:02:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T01:02:00Z",
+  "quick_at": "2026-12-23T01:02:00Z",
+  "since": "2026-12-23T01:02:00Z",
   "slot": "2026-12-23T06:00:00Z",
-  "state": "scheduled"
+  "state": "quick_out"
+ },
+ "2026-12-23-onimusha-devs-want-regular-releases": {
+  "commission": "quick",
+  "since": "2026-12-23T01:10:54Z",
+  "state": "building"
  },
  "2026-12-23-onimusha-directors-commentary-dairdara": {
   "commission": "quick",
@@ -9127,13 +9187,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-23T04:47:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-23T04:47:00+04:00 (was: building)",
-  "since": "2026-12-23T00:15:05Z",
+  "note": "quick live 2026-12-23T00:47:00Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T00:47:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T00:47:00Z",
+  "quick_at": "2026-12-23T00:47:00Z",
+  "since": "2026-12-23T00:47:00Z",
   "slot": "2026-12-23T04:47:00+04:00",
-  "state": "scheduled"
+  "state": "quick_out"
  },
  "2026-12-23-schnudergoof-rps": {
   "commission": "quick",
@@ -9153,9 +9223,19 @@
   "since": "2026-12-23T00:11:56Z",
   "state": "building"
  },
+ "2026-12-23-sonic-racing-crossworlds-evangelion-pack-jan-13": {
+  "commission": "reel",
+  "since": "2026-12-23T01:10:38Z",
+  "state": "building"
+ },
  "2026-12-23-sorry-slimes-demo-trailer": {
   "commission": "reel",
   "since": "2026-12-23T00:11:14Z",
+  "state": "building"
+ },
+ "2026-12-23-street-fighter-6-precure-collab-story": {
+  "commission": "quick",
+  "since": "2026-12-23T01:10:54Z",
   "state": "building"
  },
  "2026-12-23-sushisnk-steam-release": {
