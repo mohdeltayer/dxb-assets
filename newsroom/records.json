@@ -10190,11 +10190,11 @@
   "published": [
    {
     "kind": "reel",
-    "published_at": "2026-12-23T12:42:00Z"
+    "published_at": "2026-12-23T13:28:19Z"
    }
   ],
-  "published_at": "2026-12-23T12:42:00Z",
-  "reel_at": "2026-12-23T12:42:00Z",
+  "published_at": "2026-12-23T13:28:19Z",
+  "reel_at": "2026-12-23T13:28:19Z",
   "since": "2026-12-23T12:30:00Z",
   "state": "published"
  },
@@ -10397,11 +10397,12 @@
   "published": [
    {
     "kind": "reel",
-    "published_at": "2026-12-23T12:42:00Z"
+    "published_at": "2026-12-23T12:00:00Z",
+    "via": "buffer"
    }
   ],
-  "published_at": "2026-12-23T12:42:00Z",
-  "reel_at": "2026-12-23T12:42:00Z",
+  "published_at": "2026-12-23T12:00:00Z",
+  "reel_at": "2026-12-23T12:00:00Z",
   "since": "2026-12-23T12:00:00Z",
   "slot": "2026-12-23T12:00:00Z",
   "state": "published"
@@ -11980,8 +11981,20 @@
  },
  "2026-12-23-vibedev-simulator-announcement-trailer": {
   "commission": "reel",
-  "since": "2026-12-23T13:10:09Z",
-  "state": "building"
+  "forms": {
+   "reel": {
+    "slot": "2026-12-23T14:30:00Z",
+    "state": "scheduled"
+   },
+   "story": {
+    "slot": null,
+    "state": "scheduled"
+   }
+  },
+  "note": "reel scheduled for 2026-12-23T14:30:00Z",
+  "since": "2026-12-23T13:31:10Z",
+  "slot": "2026-12-23T14:30:00Z",
+  "state": "scheduled"
  },
  "2026-12-23-vindictus-defying-fate-noctia-character-trailer": {
   "commission": "reel",
