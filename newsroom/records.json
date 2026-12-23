@@ -9823,13 +9823,22 @@
    },
    "reel": {
     "slot": "2026-12-23T19:30:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-23T19:30:00Z (was: overdue)",
-  "since": "2026-12-23T17:36:35Z",
+  "note": "reel live 2026-12-23T19:32:36Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-23T19:40:52Z"
+   }
+  ],
+  "published_at": "2026-12-23T19:40:52Z",
+  "reel_at": "2026-12-23T19:40:52Z",
+  "since": "2026-12-23T19:32:36Z",
   "slot": "2026-12-23T19:30:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-23-concrete-carnage-scrapheap-christmas-gameplay-trailer": {
   "commission": "reel",
@@ -10881,11 +10890,11 @@
   "published": [
    {
     "kind": "reel",
-    "published_at": "2026-12-23T19:15:32Z"
+    "published_at": "2026-12-23T19:40:52Z"
    }
   ],
-  "published_at": "2026-12-23T19:15:32Z",
-  "reel_at": "2026-12-23T19:15:32Z",
+  "published_at": "2026-12-23T19:40:52Z",
+  "reel_at": "2026-12-23T19:40:52Z",
   "since": "2026-12-23T19:15:32Z",
   "slot": "2026-12-23T18:30:00Z",
   "state": "published"
@@ -12483,6 +12492,10 @@
     "slot": "2026-12-23T22:47:00+04:00",
     "state": "published",
     "via": "buffer"
+   },
+   "reel": {
+    "slot": "2026-12-24T01:30:00+04:00",
+    "state": "scheduled"
    }
   },
   "note": "quick live 2026-12-23T18:47:09Z (was: scheduled)",
