@@ -7519,23 +7519,28 @@
    },
    "reel": {
     "slot": "2026-12-23T15:30:00Z",
-    "state": "scheduled"
+    "state": "published"
    }
   },
-  "note": "reel scheduled for 2026-12-23T15:30:00Z (was: held)",
+  "note": "reel live 2026-12-23T15:31:20Z (was: scheduled)",
   "published": [
    {
     "kind": "quick",
     "published_at": "2026-12-23T00:42:00Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-23T15:48:02Z"
    }
   ],
   "published_at": "2026-12-23T00:42:00Z",
   "quick_at": "2026-12-23T00:42:00Z",
   "reason": "finished file not posted: a hanging figure at about 24 s (graphic mark in final viewing); source 22.5-26.5 s blocked; rebuild as one uncut stretch 0-22 s",
-  "since": "2026-12-23T12:38:46Z",
+  "reel_at": "2026-12-23T15:48:02Z",
+  "since": "2026-12-23T15:31:20Z",
   "slot": "2026-12-23T15:30:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-22-red-dead-redemption-3-ex-dev-comment": {
   "commission": "quick",
@@ -9996,12 +10001,16 @@
   "state": "published"
  },
  "2026-12-23-fellreign-free-demo": {
-  "commission": "quick",
+  "commission": "reel",
   "forms": {
    "quick": {
     "slot": "2026-12-23T18:20:00+04:00",
     "state": "published",
     "via": "buffer"
+   },
+   "reel": {
+    "slot": "2026-12-23T17:30:00Z",
+    "state": "scheduled"
    }
   },
   "note": "quick live 2026-12-23T18:20:00+04:00 (was: scheduled)",

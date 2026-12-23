@@ -1,6 +1,6 @@
 {
  "story": "2026-12-23-fellreign-free-demo",
- "state": "sent_back",
+ "state": "approved",
  "rounds": [
   {
    "at": "2026-12-23T14:59:07Z",
@@ -32,6 +32,59 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-23T15:48:43Z",
+   "by": "sonnet-fv1",
+   "file": "/tmp/claude-0/-home-user-dxb-queue/d0fa6887-1855-5a25-a252-b6111097bea5/scratchpad/fell/reel.mp4",
+   "sha": "367fca5518028b8225898b3655e487ab0de836d2840dc57200816057fbbfd8bd",
+   "cap_hash": "83024933208aa955bdf029fa58ef72e8f4bb8c97a86934dac5f6d3f0e747675f",
+   "believes": [
+    "Hollow Bastion Studios has officially released a free demo of Fellreign on Steam",
+    "The full game has 12 champions and endless hordes",
+    "The full game is planned for release on 28 January 2027",
+    "Fellreign is a dark fantasy roguelite with online co-op (from the captions)"
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "cover",
+     "severity": "minor",
+     "where": "cover",
+     "text": "Fellreign logo shown as «LLREI»",
+     "why": "The logo is cropped on both sides. The headline spells Fellreign in full, so nobody is misled about the game."
+    },
+    {
+     "kind": "caption",
+     "severity": "minor",
+     "where": "threads",
+     "text": "https://store.steampowered.com/app/5807050/",
+     "why": "The link is the full-game Steam page, not the demo page (app/5809280) that the press release gives, in a post announcing the demo."
+    },
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 15.5s",
+     "text": "Black strip at the right edge of the gameplay window",
+     "why": "Small visual edge flaw. The footage is still clear."
+    },
+    {
+     "kind": "unsupported",
+     "severity": "minor",
+     "where": "instagram",
+     "text": "Demo announced without platform (same in Reel, X and Threads)",
+     "why": "The release says it is a Windows demo. A viewer could assume other platforms, though nothing states that."
+    }
+   ],
+   "result": "approved"
   }
- ]
+ ],
+ "approval": {
+  "id": "fv-367fca5518-830249",
+  "sha": "367fca5518028b8225898b3655e487ab0de836d2840dc57200816057fbbfd8bd",
+  "cap_hash": "83024933208aa955bdf029fa58ef72e8f4bb8c97a86934dac5f6d3f0e747675f",
+  "file": "/tmp/claude-0/-home-user-dxb-queue/d0fa6887-1855-5a25-a252-b6111097bea5/scratchpad/fell/reel.mp4",
+  "at": "2026-12-23T15:48:43Z",
+  "by": "sonnet-fv1"
+ }
 }
