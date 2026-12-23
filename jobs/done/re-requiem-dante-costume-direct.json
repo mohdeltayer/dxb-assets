@@ -7,24 +7,17 @@
  "story_class": "news",
  "built_by": "production-2",
  "render_lane": "server",
- "out": "cards/2026-12/re-requiem-dante-costume-direct-reel-v2.mp4",
+ "out": "cards/2026-12/re-requiem-dante-costume-direct-reel-v3.mp4",
  "footage": [
   {
-   "file": "re9-dante-costume.jpg",
-   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5857780/bee43dda8aba00ff3d9a456d8d729b970f484fda/ss_bee43dda8aba00ff3d9a456d8d729b970f484fda.1920x1080.jpg?t=1797984029",
+   "file": "re9-collab-costumes.jpg",
+   "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/21b62a917a6bab9d7299c56f90efe4fe0b09b576/live/2026-12-23/reel/re9-collab-costumes.jpg",
    "kind": "keyart",
    "subject": true
   },
   {
    "file": "re9-grace-babymetal-costume.jpg",
    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5857780/a2288a398e4130d50de60346d4211e5b0a59ba03/ss_a2288a398e4130d50de60346d4211e5b0a59ba03.1920x1080.jpg?t=1797984029"
-  },
-  {
-   "file": "re9-eos-trailer-us.mp4",
-   "url": "https://video.akamai.steamstatic.com/store_trailers/3764200/1728696775/3f41c4897aa3ddfefc3c00f44d47c107f25da009/1797813502/hls_264_master.m3u8?t=1797984627",
-   "stream": true,
-   "seconds": 88,
-   "start": 0
   },
   {
    "file": "re9-launch-trailer-us.mp4",
@@ -36,38 +29,16 @@
  ],
  "shots": [
   [
-   "re9-dante-costume.jpg",
+   "re9-grace-babymetal-costume.jpg",
    null,
    4.2,
    0.5
   ],
   [
-   "re9-grace-babymetal-costume.jpg",
+   "re9-collab-costumes.jpg",
    null,
-   3.5,
+   4.32,
    0.5
-  ],
-  [
-   "re9-eos-trailer-us.mp4",
-   77.99,
-   1.9,
-   [
-    [
-     0.0,
-     0.5
-    ]
-   ]
-  ],
-  [
-   "re9-launch-trailer-us.mp4",
-   7.6,
-   1.3,
-   [
-    [
-     0.0,
-     0.5
-    ]
-   ]
   ],
   [
    "re9-launch-trailer-us.mp4",
@@ -79,15 +50,38 @@
      0.5
     ]
    ]
+  ],
+  [
+   "re9-launch-trailer-us.mp4",
+   7.6,
+   2.2,
+   [
+    [
+     0.0,
+     0.5
+    ]
+   ]
   ]
  ],
  "lines": [
   [
    0,
+   0,
+   [
+    [
+     "وفق Famitsu، يتيح الزي استخدام\nسيف Dante في بعض الهجمات.",
+     {
+      "size": 54
+     }
+    ]
+   ]
+  ],
+  [
+   1,
    1,
    [
     [
-     "وفق Famitsu، يتيح الزي استخدام\nسيف Dante. وتحصل Grace\nعلى زي من فرقة BABYMETAL.",
+     "وتحصل Grace على زي\nمن فرقة BABYMETAL.",
      {
       "size": 54
      }
@@ -96,7 +90,7 @@
   ],
   [
    2,
-   4,
+   3,
    [
     [
      "يأتي الزيان ضمن Anniversary Edition.\nوتصدر النسخة يوم 19 مارس 2027.",
@@ -119,7 +113,7 @@
   ],
   [
    1,
-   2,
+   1,
    "المصدر: كابكوم (Capcom)",
    {
     "size": 40,
@@ -127,8 +121,8 @@
    }
   ],
   [
+   2,
    3,
-   4,
    "المصدر: Capcom · اللقطات: اللعبة الأساسية",
    {
     "size": 40,
@@ -136,7 +130,7 @@
    }
   ]
  ],
- "spoken": "وفق Famitsu، يتيح الزي استخدام سيف Dante. وتحصل Grace على زي من فرقة BABYMETAL. يأتي الزيان ضمن Anniversary Edition. وتصدر النسخة يوم 19 مارس 2027.",
+ "spoken": "وفق Famitsu، يتيح الزي استخدام سيف Dante في بعض الهجمات. وتحصل Grace على زي من فرقة BABYMETAL. يأتي الزيان ضمن Anniversary Edition. وتصدر النسخة يوم 19 مارس 2027.",
  "headline": "تعاون مع Devil May Cry\nفي Resident Evil Requiem",
  "hook_short": "زي Dante\nفي لعبة Requiem",
  "label": "رسمي",
@@ -178,7 +172,7 @@
  "jingle": "neon",
  "max_zoom": 2.0,
  "cover_subject": "Leon",
- "story_image": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/ce217ca64dee563069b1279626518281e3002e90/live/2026-12-23/reel/re9-leon-dante-cover.jpg",
+ "story_image": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/21b62a917a6bab9d7299c56f90efe4fe0b09b576/live/2026-12-23/reel/re9-leon-dante-cover-v3.jpg",
  "game_footage": false,
  "stills_reason": {
   "why": "no_footage",
@@ -189,7 +183,7 @@
  },
  "decision_log": {
   "new": "Dante costume for Leon (and BABYMETAL for Grace) in the Anniversary Edition",
-  "cover": "(c) Capcom's Steam Anniversary Kit page, the Dante costume screenshot, used with the figure whole",
+  "cover": "(b) frame of Capcom's official Echoes of Spencer trailer, the Devil May Cry 5 collaboration art, Dante's face; the Steam screenshot was blocked for blood",
   "beats": "1 the Dante still; 2 the Grace still; 3 base game launch trailer, labelled"
  },
  "reel_check": {
@@ -203,12 +197,12 @@
   "no graphic content in any shot": "yes: stretches viewed on a frame sheet"
  },
  "sound": "neon",
+ "rerender": {
+  "reason": "graphic",
+  "note": "the Dante costume screenshot carried blood on the ground; replaced with the trailer collaboration art"
+ },
  "opener": {
   "auto": true
- },
- "rerender": {
-  "reason": "factual_error",
-  "note": "v1 cover crop showed only the sword, no Leon; two sentences split across screens; the base game end slate ran under the date line"
  },
  "text_fit": {
   "fitted": true,
@@ -217,33 +211,35 @@
  "stations": {
   "text_fit": {
    "result": "fixed",
-   "at": "2026-12-23T18:32:51Z",
+   "at": "2026-12-23T18:49:20Z",
    "what": "lines 1-4: reading time: two whole clauses share one line; lines 1-4: reading time: a line is still short of its shots; the render lengthens the shot under it"
   },
   "sound": {
    "result": "pass",
-   "at": "2026-12-23T18:32:54Z"
+   "at": "2026-12-23T18:49:24Z"
   },
   "assets": {
-   "result": "pass",
-   "at": "2026-12-23T18:32:54Z"
+   "result": "fixed",
+   "at": "2026-12-23T18:49:25Z",
+   "what": "first shot on the official re9-grace-babymetal-costume.jpg, not an outlet's picture (raw.githubusercontent.com); still re9-grace-babymetal-costume.jpg shown twice: the second shot on re9-collab-costumes.jpg"
   }
  },
  "stations_log": [
   {
    "result": "fixed",
-   "at": "2026-12-23T18:32:51Z",
+   "at": "2026-12-23T18:49:20Z",
    "what": "lines 1-4: reading time: two whole clauses share one line; lines 1-4: reading time: a line is still short of its shots; the render lengthens the shot under it",
    "station": "text_fit"
   },
   {
    "result": "pass",
-   "at": "2026-12-23T18:32:54Z",
+   "at": "2026-12-23T18:49:24Z",
    "station": "sound"
   },
   {
-   "result": "pass",
-   "at": "2026-12-23T18:32:54Z",
+   "result": "fixed",
+   "at": "2026-12-23T18:49:25Z",
+   "what": "first shot on the official re9-grace-babymetal-costume.jpg, not an outlet's picture (raw.githubusercontent.com); still re9-grace-babymetal-costume.jpg shown twice: the second shot on re9-collab-costumes.jpg",
    "station": "assets"
   }
  ],
@@ -257,22 +253,16 @@
  "freshness": {
   "assets": [
    {
-    "file": "re9-dante-costume.jpg",
+    "file": "re9-collab-costumes.jpg",
     "kind": "keyart",
-    "date": "2026-12-14",
-    "how": "last-modified"
+    "date": null,
+    "how": "unknown"
    },
    {
     "file": "re9-grace-babymetal-costume.jpg",
     "kind": "image",
     "date": "2026-12-14",
     "how": "last-modified"
-   },
-   {
-    "file": "re9-eos-trailer-us.mp4",
-    "kind": "video",
-    "date": "2024-10-12",
-    "how": "dated url"
    },
    {
     "file": "re9-launch-trailer-us.mp4",
@@ -283,6 +273,6 @@
   ],
   "latest_release": "2026-02-26",
   "actions": [],
-  "secs": 0.5
+  "secs": 0.6
  }
 }
