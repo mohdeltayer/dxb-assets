@@ -1,6 +1,6 @@
 {
  "name": "re-requiem-echoes-of-spencer-r2",
- "out": "cards/2026-12/re-requiem-echoes-of-spencer-r2-reel-v2.mp4",
+ "out": "cards/2026-12/re-requiem-echoes-of-spencer-r2-reel-v3.mp4",
  "verdict": "pass",
  "warnings": [
   {
@@ -48,25 +48,11 @@
    "detail": "headline too long for 2 lines at 72 px; set at 68 px on 2 lines (cut it to a few words next time): إضافة قصصية للعبة Resident Evil Requiem"
   },
   {
-   "stage": "credit",
-   "detail": "credit ladder step 6 (two lines): «المصدر: كابكوم · اللقطات: صورة رسمية للمحتوى الجديد» -> «المصدر: Capcom / اللقطات: صورة رسمية للمحتوى الجديد» at 40 px"
-  },
-  {
-   "stage": "credit",
-   "detail": "credit ladder step 6 (two lines): «المصدر: كابكوم · اللقطات: من اللعبة الأساسية لا من العرض الجديد» -> «المصدر: Capcom / اللقطات: من اللعبة الأساسية لا من العرض الجديد» at 40 px"
-  },
-  {
    "stage": "lifeless",
    "detail": "lifeless score 43.4 (still_share 0.433, longest still 2.7 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
   }
  ],
  "ladder": [
-  {
-   "kind": "picture",
-   "slot": "reel",
-   "step": "b",
-   "why": "trailer news: 1 official still(s) of the new content (3 s each, push-in only) from https://blog.playstation.com/2026/12/22/inside-echoes-of-spencer-with-resident-evil-requiems-producer-pre-orders-live-today/, then 6 shot(s) of the game's own trailers credited as the base game; older footage: 2026-12"
-  },
   {
    "kind": "picture",
    "slot": 1,
@@ -110,83 +96,19 @@
    "why": "music 39.3% of the track (< 40%) under 6 shot(s) from other moments; no music-led stretch: no stretch reads more music-led than the refused one (0.826 against 0.808); our bed"
   }
  ],
- "job_to_pass_min": 9.7,
- "at": "2026-12-23T02:49:58Z",
+ "job_to_pass_min": 6.8,
+ "at": "2026-12-23T03:25:02Z",
  "findings": [],
  "notes": [
+  "first frame: shot 6 2026-12-23-re-requiem-echoes-of-spencer-preorders-07-re9-eos-pv1-multi-us-1080p-esrb.mp4 starts at 2.33 s, the video at 2.52 s; its first 0.19 s are lost",
   "length 25.1 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
   "pace: nothing changes for 5.8 s at 2.6, 5.1 s at 8.7 (change every 4 s)",
-  "render_job: audio split: not applied, audio as rendered; reason music only 39.3% of the track (< 40.0%); music_pct 39.3; leak_pct 0.4; cache {'hit': 0, 'miss': 3}; separate_secs 7.9; secs 11.1",
+  "render_job: audio split: not applied, audio as rendered; reason music only 39.3% of the track (< 40.0%); music_pct 39.3; leak_pct 0.4; cache {'hit': 3, 'miss': 0}; separate_secs 2.4; secs 3.3",
   "render_job: lifeless: {\"score\": 43.4, \"still_share\": 0.433, \"longest_still\": 2.7, \"cuts_per_10s\": 0.38, \"held_under_text\": 0.0, \"secs\": 26.1, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}"
  ],
- "autofixed": [
-  {
-   "where": "shot 1",
-   "rule": "auto_shots",
-   "what": "2026-12-23-re-requiem-echoes-of-spencer-preorders-07-re9-eos-pv1-multi-us-1080p-esrb.mp4 at 8.54 s for 6.2 s, focus 0.329"
-  },
-  {
-   "where": "shot 2",
-   "rule": "auto_shots",
-   "what": "2026-12-23-re-requiem-echoes-of-spencer-preorders-07-re9-eos-pv1-multi-us-1080p-esrb.mp4 at 62.19 s for 5.7 s, focus 0.55"
-  },
-  {
-   "where": "shot 3",
-   "rule": "auto_shots",
-   "what": "2026-12-23-re-requiem-echoes-of-spencer-preorders-07-re9-eos-pv1-multi-us-1080p-esrb.mp4 at 32.86 s for 2.9 s, focus 0.594"
-  },
-  {
-   "where": "shot 4",
-   "rule": "auto_shots",
-   "what": "2026-12-23-re-requiem-echoes-of-spencer-preorders-07-re9-eos-pv1-multi-us-1080p-esrb.mp4 at 17.13 s for 3.4 s, focus 0.622"
-  },
-  {
-   "where": "shot 5",
-   "rule": "auto_shots",
-   "what": "2026-12-23-re-requiem-echoes-of-spencer-preorders-07-re9-eos-pv1-multi-us-1080p-esrb.mp4 at 56.53 s for 2.1 s, focus 0.378"
-  },
-  {
-   "where": "shot 6",
-   "rule": "auto_shots",
-   "what": "2026-12-23-re-requiem-echoes-of-spencer-preorders-07-re9-eos-pv1-multi-us-1080p-esrb.mp4 at 2.33 s for 4.3 s, focus 0.329 (shortened from 8.3 s: no free clean stretch that long)"
-  },
-  {
-   "where": "shot 6",
-   "rule": "shot_long",
-   "what": "trimmed from 4.27 to 4.00 s: no shot over 4 s unless it moves with its subject in the window (crop fix, 26 Nov 2026)",
-   "before": [
-    "2026-12-23-re-requiem-echoes-of-spencer-preorders-07-re9-eos-pv1-multi-us-1080p-esrb.mp4",
-    2.33,
-    4.27,
-    [
-     [
-      0.0,
-      0.329
-     ]
-    ]
-   ],
-   "after": [
-    "2026-12-23-re-requiem-echoes-of-spencer-preorders-07-re9-eos-pv1-multi-us-1080p-esrb.mp4",
-    2.33,
-    4.0,
-    [
-     [
-      0.0,
-      0.329
-     ]
-    ]
-   ]
-  },
-  {
-   "where": "shot 5",
-   "rule": "fill",
-   "what": "lengthened 2.08 to 2.35 s to keep the time shot 6 gave up",
-   "before": 2.08,
-   "after": 2.35
-  }
- ],
- "job_sha": "a7cf39bfc8f02f9d5b8588f79f41557928cfd4b3",
- "dispatches": 3,
+ "autofixed": [],
+ "job_sha": "712cbebad38bb0d11f6683f178219e8834982bdd",
+ "dispatches": 4,
  "source_summary": {
   "min_height": 1080,
   "max_zoom": 1.67,
@@ -203,23 +125,7 @@
  ],
  "person_shown": "n/a",
  "sound": "bed-auto:launch (station F2: music 39.3% of the track (< 40%) under 6 shot(s) from other moments; no music-led stretch: no stretch reads more music-led than the refused one (0.826 against 0.808); our bed)",
- "shot_read": {
-  "secs": 40.2,
-  "files": {
-   "2026-12-23-re-requiem-echoes-of-spencer-preorders-07-re9-eos-pv1-multi-us-1080p-esrb.mp4": {
-    "secs": 40.2,
-    "cached": false,
-    "stages": {
-     "decode": 19.0,
-     "autofocus": 31.0,
-     "ocr": 31.0,
-     "smear": 39.2,
-     "scenes": 40.1
-    },
-    "incomplete": null
-   }
-  }
- },
+ "shot_read": null,
  "stations": {
   "assets": {
    "result": "pass",
@@ -229,313 +135,12 @@
  "job_path": "jobs/done/re-requiem-echoes-of-spencer-r2.json",
  "stage_minutes": {
   "queue": 0.03,
-  "setup": 0.15,
+  "setup": 0.17,
   "fetch": 0.17,
-  "shots": 1.06,
-  "checks": 2.09,
-  "render": 3.33,
-  "after": 0.63,
-  "upload": 0.07,
-  "job": 7.3
- },
- "job_after_autofix": {
-  "name": "re-requiem-echoes-of-spencer-r2",
-  "story": "2026-12-23-re-requiem-echoes-of-spencer-preorders",
-  "footage_source": "steam:3764200",
-  "kind_news": "reveal",
-  "story_class": "trailer",
-  "story_class_why": "kind none: no figure or person leads the story, so a plain announcement",
-  "skin_why": "genre horror: its kit is not built yet (skins.KITS scifi, fantasy)",
-  "built_by": "production-2",
-  "render_lane": "server",
-  "out": "cards/2026-12/re-requiem-echoes-of-spencer-r2-reel-v2.mp4",
-  "footage": [
-   {
-    "file": "2026-12-23-re-requiem-echoes-of-spencer-preorders-07-re9-eos-pv1-multi-us-1080p-esrb.mp4",
-    "steam": 3764200,
-    "trailer": "07_RE9-EOS_PV1_Multi_US_1080p_ESRB",
-    "start": 0,
-    "seconds": 120,
-    "trailer_id": "3764200"
-   },
-   {
-    "file": "re-requiem-echoes-of-spencer-r2-newart-0.jpg",
-    "note": "official still of the new content, from https://blog.playstation.com/2026/12/22/inside-echoes-of-spencer-with-resident-evil-requiems-producer-pre-orders-live-today/",
-    "url": "https://blog.playstation.com/tachyon/2026/12/fd718e7091015c057881ec46f667e4a5716a9f5d.jpg"
-   }
-  ],
-  "shots": [
-   [
-    "re-requiem-echoes-of-spencer-r2-newart-0.jpg",
-    null,
-    3.0,
-    0.5
-   ],
-   [
-    "2026-12-23-re-requiem-echoes-of-spencer-preorders-07-re9-eos-pv1-multi-us-1080p-esrb.mp4",
-    8.54,
-    6.2,
-    [
-     [
-      0.0,
-      0.329
-     ]
-    ]
-   ],
-   [
-    "2026-12-23-re-requiem-echoes-of-spencer-preorders-07-re9-eos-pv1-multi-us-1080p-esrb.mp4",
-    62.19,
-    5.7,
-    [
-     [
-      0.0,
-      0.55
-     ]
-    ]
-   ],
-   [
-    "2026-12-23-re-requiem-echoes-of-spencer-preorders-07-re9-eos-pv1-multi-us-1080p-esrb.mp4",
-    32.86,
-    2.91,
-    [
-     [
-      0.0,
-      0.594
-     ]
-    ]
-   ],
-   [
-    "2026-12-23-re-requiem-echoes-of-spencer-preorders-07-re9-eos-pv1-multi-us-1080p-esrb.mp4",
-    17.13,
-    3.37,
-    [
-     [
-      0.0,
-      0.622
-     ]
-    ]
-   ],
-   [
-    "2026-12-23-re-requiem-echoes-of-spencer-preorders-07-re9-eos-pv1-multi-us-1080p-esrb.mp4",
-    56.53,
-    2.35,
-    [
-     [
-      0.0,
-      0.378
-     ]
-    ]
-   ],
-   [
-    "2026-12-23-re-requiem-echoes-of-spencer-preorders-07-re9-eos-pv1-multi-us-1080p-esrb.mp4",
-    2.33,
-    4.0,
-    [
-     [
-      0.0,
-      0.329
-     ]
-    ]
-   ]
-  ],
-  "lines": [
-   [
-    0,
-    1,
-    [
-     [
-      "يقود Canine من فريق Hound Wolf\nقصة Echoes of Spencer.",
-      {
-       "size": 54
-      }
-     ]
-    ]
-   ],
-   [
-    2,
-    3,
-    [
-     [
-      "ويمكن لمالكي اللعبة الأساسية\nطلب الإضافة وحدها مسبقًا.",
-      {
-       "size": 54
-      }
-     ]
-    ]
-   ],
-   [
-    4,
-    5,
-    [
-     [
-      "الطلب المسبق متاح الآن،\nوالإصدار يوم 19 مارس 2027.",
-      {
-       "size": 54
-      }
-     ]
-    ]
-   ]
-  ],
-  "credits": [
-   [
-    0,
-    0,
-    "المصدر: كابكوم · اللقطات: صورة رسمية للمحتوى الجديد",
-    {
-     "size": 40,
-     "band": true
-    }
-   ],
-   [
-    1,
-    6,
-    "المصدر: كابكوم · اللقطات: من اللعبة الأساسية لا من العرض الجديد",
-    {
-     "size": 40,
-     "band": true
-    }
-   ]
-  ],
-  "headline": "إضافة قصصية للعبة Resident Evil Requiem",
-  "label": "رسمي",
-  "game": "Resident Evil Requiem",
-  "game_short": "Resident Evil",
-  "game_key": "resident evil requiem",
-  "genre": [
-   "horror"
-  ],
-  "texts": {
-   "instagram": "رسمي: بدأ استقبال الطلبات المسبقة على الإضافة القصصية Echoes of Spencer للعبة Resident Evil Requiem.\n\nيقود Canine من فريق Hound Wolf القصة، ويمكن لمالكي اللعبة الأساسية طلب الإضافة وحدها مسبقًا. تصدر الإضافة يوم 19 مارس 2027.\n\nالمصدر: PlayStation Blog\n\n#ألعاب #أخبار_الألعاب #ResidentEvil #Capcom",
-   "x": "رسمي: بدأ استقبال الطلبات المسبقة على الإضافة القصصية Echoes of Spencer للعبة Resident Evil Requiem، وتصدر يوم 19 مارس 2027.",
-   "threads": "رسمي: بدأ استقبال الطلبات المسبقة على الإضافة القصصية Echoes of Spencer للعبة Resident Evil Requiem، وتصدر يوم 19 مارس 2027.\n\nالمصدر: PlayStation Blog\nhttps://blog.playstation.com/2026/12/22/inside-echoes-of-spencer-with-resident-evil-requiems-producer-pre-orders-live-today/",
-   "reel_x": "في الفيديو: مشاهد من Echoes of Spencer، الإضافة القصصية للعبة Resident Evil Requiem، وبطلها Canine. الطلب المسبق متاح الآن، والإصدار يوم 19 مارس 2027.",
-   "reel_threads": "في الفيديو: مشاهد من Echoes of Spencer، الإضافة القصصية للعبة Resident Evil Requiem، وبطلها Canine. الطلب المسبق متاح الآن، والإصدار يوم 19 مارس 2027.\n\nالمصدر: PlayStation Blog\nhttps://blog.playstation.com/2026/12/22/inside-echoes-of-spencer-with-resident-evil-requiems-producer-pre-orders-live-today/",
-   "hook": "إضافة قصصية في\nResident Evil",
-   "hook_short": "إضافة قصصية في\nResident Evil"
-  },
-  "source": "كابكوم (Capcom)",
-  "date": "2026-12-23",
-  "theme": "gold",
-  "style": "lines",
-  "template": "trailer",
-  "skin": "house",
-  "cut": false,
-  "track": [
-   "2026-12-23-re-requiem-echoes-of-spencer-preorders-07-re9-eos-pv1-multi-us-1080p-esrb.mp4",
-   8.54
-  ],
-  "track_from_first_shot": true,
-  "decision_log": {
-   "shots": "the Echoes of Spencer trailer only, 3.1 to 68.9 s in source order; rating card, black and end cards skipped; frames viewed, no gore seen",
-   "music": "the trailer's own sound",
-   "why": "direct job: the server slip job of 00:17Z never rendered"
-  },
-  "reel_check": {
-   "source read and first report noted": "yes: PlayStation Blog, 23 Dec 2026 00:00Z",
-   "not already posted (ledger find)": "yes: quick post only, no Reel in Buffer",
-   "angle before lines": "yes: the story DLC, its lead and its date",
-   "footage first, official": "yes: the DLC trailer on the Steam page",
-   "credit on every clip": "yes",
-   "sound": "yes: the trailer's own sound",
-   "release verbs and house rules": "yes",
-   "names match names-ar": "yes: Latin names as the source prints",
-   "picture matches the lines": "yes: frames viewed"
-  },
-  "opener_hook": "إضافة قصصية في\nResident Evil",
-  "hook_short": "إضافة قصصية في\nResident Evil",
-  "max_zoom": 2.0,
-  "game_aliases": [
-   "Resident Evil Requiem",
-   "Resident Evil"
-  ],
-  "cover_at": [
-   [
-    "2026-12-23-re-requiem-echoes-of-spencer-preorders-07-re9-eos-pv1-multi-us-1080p-esrb.mp4",
-    12.0
-   ]
-  ],
-  "subject_person": null,
-  "person_photo": "none",
-  "spoken": "يقود Canine من فريق Hound Wolf قصة Echoes of Spencer. ويمكن لمالكي اللعبة الأساسية طلب الإضافة وحدها مسبقًا. الطلب المسبق متاح الآن، والإصدار يوم 19 مارس 2027.",
-  "text_fit": {
-   "fitted": true,
-   "result": "pass"
-  },
-  "stations": {
-   "text_fit": {
-    "result": "pass",
-    "at": "2026-12-23T02:21:43Z",
-    "what": "cover hook: no form fits two lines by the estimate; the cover's own font check decides"
-   },
-   "sound": {
-    "result": "pass",
-    "at": "2026-12-23T02:25:24Z"
-   },
-   "assets": {
-    "result": "pass",
-    "at": "2026-12-23T02:42:33Z"
-   }
-  },
-  "stations_log": [
-   {
-    "result": "pass",
-    "at": "2026-12-23T02:21:43Z",
-    "what": "cover hook: no form fits two lines by the estimate; the cover's own font check decides",
-    "station": "text_fit"
-   },
-   {
-    "result": "pass",
-    "at": "2026-12-23T02:25:24Z",
-    "station": "sound"
-   },
-   {
-    "result": "pass",
-    "at": "2026-12-23T02:25:25Z",
-    "station": "assets"
-   },
-   {
-    "result": "pass",
-    "at": "2026-12-23T02:42:33Z",
-    "station": "assets"
-   }
-  ],
-  "opener": {
-   "auto": true
-  },
-  "layout": "showcase",
-  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
-  "showcase_bg": "blur",
-  "showcase_rows": 3,
-  "showcase_fit": "full",
-  "story_blocks": true,
-  "head_size": 76,
-  "jingle": "launch",
-  "sound": "launch",
-  "sound_station": [
-   {
-    "result": "pass",
-    "what": ""
-   }
-  ],
-  "freshness": {
-   "assets": [
-    {
-     "file": "2026-12-23-re-requiem-echoes-of-spencer-preorders-07-re9-eos-pv1-multi-us-1080p-esrb.mp4",
-     "kind": "video",
-     "date": "2024-10-12",
-     "how": "steam upload stamp"
-    }
-   ],
-   "latest_release": "2026-02-26",
-   "actions": [],
-   "secs": 0.7
-  },
-  "rerender": {
-   "reason": "factual_error",
-   "note": "v1 ran another game (CANINE) under line 1: named-game footage switched off; line 2 replaced with the pre-order fact"
-  },
-  "game_footage": false,
-  "stylised": false,
-  "showcase_fallback": false
+  "shots": 0.26,
+  "checks": 1.51,
+  "render": 3.15,
+  "after": 0.69,
+  "job": 5.78
  }
 }
