@@ -1,0 +1,22 @@
+{
+ "name": "fellreign-free-demo-direct",
+ "old_rung": "picture",
+ "new_rung": "picture",
+ "kept": false,
+ "record": {
+  "cover_source": "passing frame",
+  "cover_rung": "today's cover (fallback)",
+  "cover_rule4": "not met: art: none passed | frames: a face outside the 3:4 grid window; face cut by the edge; figure too small or partial (a hand, a back, a crowd); needs 2.15x to fill (over 2.15x)",
+  "cover_fallback": "today"
+ },
+ "stations": {
+  "picture": {
+   "result": "fallback",
+   "what": "cover only: old picture, new picture; today's cover (fallback) ; "
+  },
+  "final": {
+   "result": "pass",
+   "what": "decode clean; 24.07 s (was 22.53 s, old cover 1.00 s)"
+  }
+ }
+}
