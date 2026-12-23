@@ -1,22 +1,18 @@
 {
  "job": "spider-man-miles-morales-18-million-direct",
- "at": "2026-12-23T12:29:20Z",
- "run": "51331937567",
+ "at": "2026-12-23T12:40:03Z",
+ "run": "51334034064",
  "verdict": "fail",
  "findings": [
   {
    "check": "render",
-   "detail": "text check: 1 problem"
+   "detail": "raise ValueError(f\"{item['file']}: no Steam trailer starting {item['trailer']!r} on app {item['steam']}\")"
   },
   {
-   "where": "cover hook",
-   "rule": "hook_complete",
-   "text": "",
-   "fix": "",
-   "detail": "cover hook: incomplete; a hook keeps its subject, number and unit: hook_short «مبيعات Miles Morales\nتقدر بـ18 مليونًا» drops the number 18 of the full hook; rewrite it",
-   "check": "text"
+   "check": "render",
+   "detail": "ValueError: spider-man-miles-morales-launch.mp4: no Steam trailer starting 'Launch Trailer (US-EN)' on app 1817190"
   }
  ],
  "quick_only": false,
- "reason": "text check: 1 problem; cover hook: incomplete; a hook keeps its subject, number and unit: hook_short «مبيعات Miles Morales\nتقدر بـ18 مليونًا» drops the number 18 of the full hook; rewrite it"
+ "reason": "raise ValueError(f\"{item['file']}: no Steam trailer starting {item['trailer']!r} on app {item['steam']}\"); ValueError: spider-man-miles-morales-launch.mp4: no Steam trailer starting 'Launch Trailer (US-EN)' on app 1817190"
 }
