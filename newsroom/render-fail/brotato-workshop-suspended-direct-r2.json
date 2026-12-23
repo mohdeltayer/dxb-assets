@@ -1,0 +1,14 @@
+{
+ "job": "brotato-workshop-suspended-direct-r2",
+ "at": "2026-12-23T22:24:44Z",
+ "run": "51452155541",
+ "verdict": "fail",
+ "findings": [
+  {
+   "check": "render",
+   "detail": "KeyError: 'warm'"
+  }
+ ],
+ "quick_only": false,
+ "reason": "KeyError: 'warm'"
+}
