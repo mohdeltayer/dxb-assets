@@ -910,6 +910,16 @@ def designed_opener(job, video):
     jingle flavour (opener.flavour), the picture from the job's shots or, with none, a still of the Reel itself. A
     failure leaves the Reel as rendered (templates never refuse)."""
     import opener as OP
+    if cover_apart(job):                        # the per-job switch: the cover beside the video, never in it
+        work = video + '.apart.mp4'
+        shutil.copyfile(video, work)
+        designed_opener(dict(job, cover_in_video=True, voice_open=None), work)
+        cover_aside(video, work)
+        job['jingle'] = OP.flavour(job)
+        if job.get('voice_open'):
+            import voiceopen as VO
+            VO.apply(job, video, C.U, ROOT)
+        return
     try:
         job['jingle'] = OP.flavour(job)
         note = OP.build(job, C.U, video, [s for s in job.get('shots') or [] if isinstance(s, (list, tuple))])
@@ -988,6 +998,28 @@ def cover_first(job):
     job['opener'] = {'auto': True}
     print('render_job: cover: every Reel opens on a cover (one cover pattern, 12 Dec 2026)', flush=True)
     return True
+
+
+def cover_apart(job):
+    """The per-job switch (Mohammad, 23 Dec 2026): "cover_in_video": false. The cover is still built, by the same ladder
+    and rules, but as a picture beside the Reel (<reel>-thumb.jpg, the grid thumbnail), and the video opens on the body.
+    Without the key, or with true, the cover opens the video as before."""
+    return isinstance(job, dict) and job.get('cover_in_video') is False
+
+
+def cover_aside(video, work):
+    """The cover built on `work`, a copy of the Reel, as <reel>-thumb.jpg; `video` itself is not touched."""
+    thumb = os.path.splitext(video)[0] + '-thumb.jpg'
+    try:
+        if _probe_dur(work) - _probe_dur(video) >= 0.5:
+            subprocess.run(['ffmpeg', '-nostdin', '-y', '-v', 'error', '-i', work, '-frames:v', '1', '-q:v', '2', thumb],
+                           check=True)
+    finally:
+        os.remove(work)
+    made = os.path.exists(thumb)
+    print('render_job: cover kept out of the video (cover_in_video false): '
+          + (os.path.basename(thumb) if made else 'NO COVER PICTURE WAS BUILT'), flush=True)
+    return thumb if made else None
 
 
 def body_backdrop():
@@ -4010,6 +4042,10 @@ def run(job, draft=False):
         import opener as OP
         import softgate as SG_
         OP.cover_hook(job)                      # never guarded: a cover hook cut or unfitting stops the Reel (5 Dec 2026)
+        reel_ = video
+        if cover_apart(job):                    # the per-job switch (23 Dec 2026): the whole ladder runs on a copy
+            video = reel_ + '.apart.mp4'
+            shutil.copyfile(reel_, video)
         before_ = _probe_dur(video)
         clean_ = video + '.clean.mp4'           # rule 1 (Mohammad, 13 Dec 2026, DokeV): the name on our ground is never
         shutil.copyfile(video, clean_)          # a silent pass; a frame of the Reel's own trailer comes first
@@ -4031,6 +4067,9 @@ def run(job, draft=False):
             note = SG_.guarded('opener', OP.safe_cover, job, C.U, video)   # 2026): the story's own picture on our ground
         if note is None and OP.one_pattern():   # rule 1 (Mohammad, 12 Dec 2026): never the body as the first frame; the
             note = SG_.guarded('opener fallback', OP.fallback_cover, job, C.U, video)   # name only with no picture at all
+        if video != reel_:
+            cover_aside(reel_, video)
+            video = reel_
         added_ = round(max(0.0, _probe_dur(video) - before_), 3)
         if job.get('voice_open') and isinstance(job['voice_open'], dict) and added_ > 0.05:
             job['voice_open']['offset'] = round(float(job['voice_open'].get('offset', 0.0)) + added_, 3)   # the cover sits

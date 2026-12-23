@@ -157,6 +157,7 @@ jobs:
             cards/**/*.mp4
             cards/**/*-strip.jpg
             cards/**/*-frames.jpg
+            cards/**/*-thumb.jpg
             cards/**/*-qc.json
             ${{ runner.temp }}/render.log
           retention-days: 3

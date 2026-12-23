@@ -103,8 +103,19 @@ def frames(video, until, cover_secs=None):
     return out
 
 
+def thumb_of(video):
+    """<reel>-thumb.jpg when the job kept its cover out of the video ("cover_in_video": false, 23 Dec 2026), or None."""
+    p = os.path.splitext(video)[0] + '-thumb.jpg'
+    return p if os.path.exists(p) else None
+
+
 def check(video, until=3.0, cover_secs=None):
     faults = []
+    thumb = thumb_of(video)
+    if thumb:                                     # the cover is a picture beside the Reel: that picture is measured
+        s = empty_share(thumb)
+        return ([f'empty ground {round(s * 100)}% in the cover picture (more than {round(LIMIT * 100)}%)'] if s > LIMIT
+                else []) + (['headline crosses the picture edge in the cover picture'] if crossing(thumb) else [])
     for t, p in frames(video, until, cover_secs):
         s = empty_share(p)
         if s > LIMIT:

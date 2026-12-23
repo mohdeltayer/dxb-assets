@@ -1862,6 +1862,8 @@ def _build(job, upath, video, resolved=None):
         job['game_short'] = next((str(x) for x in job['game_short'] if x), '') or None
     opt = job['opener'] if isinstance(job.get('opener'), dict) else {}
     secs = float(opt.get('secs') or SECS)
+    import hookfirst as HF                          # samples only (22 Dec 2026): nothing without job["hook_first"]
+    hf = HF.spec(job)
     shots = [list(s) for s in (resolved or job.get('shots') or []) if isinstance(s, (list, tuple)) and len(s) > 2
              and not str(s[0]).startswith(('showcards/', 'numbers/'))   # never one of our cards (2 Dec 2026)
              and (str(s[0]).lower().endswith(('.mp4', '.mov', '.mkv', '.webm', '.m4v')) and isinstance(s[1], (int, float))
@@ -1877,11 +1879,11 @@ def _build(job, upath, video, resolved=None):
     W, H = reel.W, reel.H
     tmp = tempfile.mkdtemp(prefix='opener-')
     try:
-        png, box = card_png(job, opt, f'{tmp}/card.png')
+        png, box = HF.card(job, f'{tmp}/card.png') if hf else card_png(job, opt, f'{tmp}/card.png')
         picks = []                                  # the cover frame: framed by the frame rules, then readable
         import framepick as FP                      # (image and scene selection, Mohammad, 3 Dec 2026)
         from PIL import Image
-        mask = FP.mask_from(png)
+        mask = FP.mask_from(HF.mask_card(job, f'{tmp}/hf-mask.png') if hf else png)
         cands = []                                  # frames from the footage, only when no key art exists (7 Dec 2026)
         ka_src = [] if opt.get('cover_footage') else cover_sources(job, upath, tmp)
         ka_first = bool(ka_src)
@@ -1972,7 +1974,8 @@ def _build(job, upath, video, resolved=None):
             fr = place(art, focus, n)
             mean, spread = frame_score(fr, box)
             v = dict(v, rules_ok=v['ok'], note=kind_, motion=(False, 0.0, kind_), url=url_, src=art)
-            sft_ = hook_shift(fr, box, verify=clear_of(art, focus, mask), logos=art_logos(art, focus), low=one)   # a clean place for the hook in the upper
+            sft_ = (0 if clear_of(art, focus, mask)(0) else None) if hf else hook_shift(   # the hook-first block never moves
+                fr, box, verify=clear_of(art, focus, mask), logos=art_logos(art, focus), low=one)   # a clean place for the hook in the upper
                                                     # half (7 Dec 2026, 2), confirmed by the cover judge itself
             v['shift'] = sft_
             if sft_ is not None:                    # the judge read the crop with the hook moved: under-text is cleared
@@ -2152,7 +2155,9 @@ def _build(job, upath, video, resolved=None):
                                    ' | frames: ' + ('; '.join(why[:4]) or 'none read'))
             print('opener: cover fallback: designed (the logo on our ground, rung 4)', flush=True)
         elif not split and not ka_pick and not any(p[5]['ok'] for p in picks):   # rule 6: no frame passes, the official key art
-            for k_, art in enumerate(FP.keyart(job, upath)[:3]):
+            named = [os.path.join(upath, c[0]) for c in (opt.get('cover_at') or []) if hf and os.path.exists(os.path.join(upath, c[0]))
+                     and c[0].lower().endswith(('.png', '.jpg'))]      # hook first: the picture the job names, never another
+            for k_, art in enumerate((named or FP.keyart(job, upath))[:3]):
                 art = FP.unbar(art)
                 iw, ih = Image.open(art).size
                 ww = min(1.0, ih * W / H / iw)      # a logo is part of key art: no text rule, the subject whole
@@ -2270,10 +2275,10 @@ def _build(job, upath, video, resolved=None):
             print(f'opener: no candidate frame reads cleanly behind the text (luma {mean:.0f}, spread {spread:.0f}); '
                   'the most readable one is used', flush=True)
         frame = f'{tmp}/f{i}.png'                   # the opening card is a still frame of the news (2 Dec 2026)
-        sft = (v['shift'] if ka_pick and 'shift' in v else   # the place the key art was chosen with (7 Dec 2026)
+        sft = (0 if hf else v['shift'] if ka_pick and 'shift' in v else   # the place the key art was chosen with (7 Dec 2026)
                hook_shift(frame, box, low=one))     # the hook clear of faces and the art's own logo (7 Dec 2026, 2)
         shade = False
-        if one and n != 299:                        # rule 5: read the place the hook takes; a soft shade behind the text
+        if one and n != 299 and not hf:             # rule 5: read the place the hook takes; a soft shade behind the text
             png_, box_ = card_png(job, opt, f'{tmp}/card-probe.png', shift=sft or 0)   # only when it does not read
             m_, s_ = frame_score(frame, box_)
             shade = not readable(m_, s_)
@@ -2287,13 +2292,15 @@ def _build(job, upath, video, resolved=None):
                 print(f'opener: hook moved down {sft} px, clear of a face or the art\'s logo', flush=True)
         elif sft is None:
             print('opener: no hook position clears every face and logo in the upper part; hook at its place', flush=True)
+        if hf:
+            secs = HF.HOLD                          # settled at 0.8 s, then held to be read
         ar = int(a['sample_rate']) if a else 48000
         ch = int(a.get('channels') or 2) if a else 2
         style = job.get('jingle') or flavour(job)   # the opening jingle by news kind (Mohammad, 2 Dec 2026)
         a_src, a_at = (None if job.get('voice_open') else jingle_wav(style, secs, tmp)), 0.0   # his voice in place of the jingle (5 Dec)
         n_f = max(1, int(round(secs * fps)))
         mv = v.get('motion') or (False, 0.0, 'a still')
-        alive = bool(mv[0]) and sh[1] is not None and sh[0] != '__reel__'
+        alive = not hf and bool(mv[0]) and sh[1] is not None and sh[0] != '__reel__'
         if alive:                                   # the opening comes alive (Mohammad, 5 Dec 2026): the clip continues
             src_v = os.path.join(upath, sh[0])      # from the cover frame, one continuous silent shot under the jingle,
             vf = (f"[0:v]scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,"   # the text still over it
@@ -2303,7 +2310,7 @@ def _build(job, upath, video, resolved=None):
             vin = ['-ss', f'{float(sh[1]):.3f}', '-t', f'{secs + 0.5:.3f}', '-an', '-i', src_v]
             print(f'opener: the opening comes alive: {sh[0]} from {float(sh[1]):.2f} s, {secs:.1f} s, {mv[2]} '
                   f'(average change {mv[1]:.1f})', flush=True)
-        elif ka_pick and not split:                 # the key art holds still, then a cut (7 Dec 2026, 3)
+        elif ka_pick and not split and not hf:                 # the key art holds still, then a cut (7 Dec 2026, 3)
             vf = f"[0:v]scale={W}:{H}:flags=lanczos,fps={fps:.3f},setsar=1,format=yuv420p[bg];[bg][1:v]overlay=0:0[v]"
             vin = ['-loop', '1', '-framerate', f'{fps:.3f}', '-t', f'{secs:.3f}', '-i', frame]
             print(f'opener: the opening holds the {v.get("note")} {secs:.1f} s, then cuts into the trailer', flush=True)
@@ -2316,8 +2323,9 @@ def _build(job, upath, video, resolved=None):
         af = f"[2:a]aresample={ar},aformat=channel_layouts={'stereo' if ch == 2 else 'mono'}[a]"
         ain = (['-ss', f'{a_at:.3f}', '-t', f'{secs:.3f}', '-i', a_src] if a_src else
                ['-f', 'lavfi', '-t', f'{secs:.3f}', '-i', f'anullsrc=r={ar}:cl=stereo'])
-        cmd = ['ffmpeg', '-nostdin', '-y', '-v', 'error', *vin,
-               '-loop', '1', '-t', f'{secs:.3f}', '-i', png, *ain,
+        ov = (['-framerate', f'{fps:.3f}', '-i', HF.frames(job, tmp, fps)] if hf else
+              ['-loop', '1', '-t', f'{secs:.3f}', '-i', png])
+        cmd = ['ffmpeg', '-nostdin', '-y', '-v', 'error', *vin, *ov, *ain,
                '-filter_complex', vf + ';' + af, '-map', '[v]', '-map', '[a]', '-t', f'{secs:.3f}',
                '-c:v', 'libx264', *reel.FINAL_ENC, '-pix_fmt', v.get('pix_fmt') or 'yuv420p', '-r', f'{fps:.3f}',
                '-video_track_timescale', str(int(v.get('time_base', '1/15360').split('/')[1])),
