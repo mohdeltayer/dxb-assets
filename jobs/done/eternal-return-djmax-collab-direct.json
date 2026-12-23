@@ -33,7 +33,7 @@
   [
    "er-djmax-collab.mp4",
    27.6,
-   2.0,
+   1.8,
    [
     [
      0.0,
@@ -44,7 +44,7 @@
   [
    "er-djmax-collab.mp4",
    30.2,
-   3.0,
+   2.2,
    [
     [
      0.0,
@@ -54,8 +54,8 @@
   ],
   [
    "er-djmax-collab.mp4",
-   36.2,
-   3.0,
+   37.44,
+   1.76,
    [
     [
      0.0,
@@ -66,7 +66,7 @@
   [
    "er-djmax-collab.mp4",
    33.2,
-   3.0,
+   4.24,
    [
     [
      0.0,
@@ -76,7 +76,7 @@
   ],
   [
    "er-djmax-collab.mp4",
-   7.2,
+   11.2,
    4.6,
    [
     [
@@ -211,5 +211,48 @@
  },
  "art_skip": [
   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/960170/library_hero_2x.jpg?t=1796274492"
- ]
+ ],
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "stations": {
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-23T21:55:06Z"
+  },
+  "assets": {
+   "result": "fixed",
+   "at": "2026-12-23T21:55:06Z",
+   "what": "1 kept key art of another game skipped"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "pass",
+   "at": "2026-12-23T21:55:06Z",
+   "station": "sound"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-23T21:55:06Z",
+   "what": "1 kept key art of another game skipped",
+   "station": "assets"
+  }
+ ],
+ "freshness": {
+  "assets": [
+   {
+    "file": "er-djmax-collab.mp4",
+    "kind": "video",
+    "date": "2026-12-23",
+    "how": "dated url"
+   }
+  ],
+  "latest_release": "2023-07-19",
+  "actions": [],
+  "secs": 0.3
+ }
 }
