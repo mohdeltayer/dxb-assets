@@ -11,7 +11,12 @@
   "story": "",
   "since": null,
   "queue": [],
-  "last": {}
+  "last": {
+   "story": "لعبة Grand Bazaar\nتتجاوز المليون",
+   "result": "pass",
+   "note": "deadline 24 Dec 01:11Z (24 h from the first report, 22 h 56 min left)",
+   "at": "2026-12-23T02:14:17Z"
+  }
  },
  "score": {
   "state": "idle",
@@ -25,7 +30,12 @@
   "story": "",
   "since": null,
   "queue": [],
-  "last": {}
+  "last": {
+   "story": "لعبة Grand Bazaar\nتتجاوز المليون",
+   "result": "pass",
+   "note": "publer gate (build, server: repository logs and snapshot, 55 posts): 2026-12-23-story-of-seasons-grand-bazaar-one-million: no scheduled or recent post of this story, game and topic",
+   "at": "2026-12-23T02:14:18Z"
+  }
  },
  "route": {
   "state": "idle",
@@ -42,10 +52,12 @@
   "last": {}
  },
  "template": {
-  "state": "idle",
-  "story": "",
-  "since": null,
-  "queue": [],
+  "state": "working",
+  "story": "لعبة Grand Bazaar\nتتجاوز المليون",
+  "since": "2026-12-23T02:14:27Z",
+  "queue": [
+   "2026-12-23-story-of-seasons-grand-bazaar-one-million"
+  ],
   "last": {}
  },
  "brief": {
@@ -85,11 +97,16 @@
  },
  "build": {
   "state": "waiting",
-  "story": "إضافة جديدة للعبة\nلعبة Resident Evil Requiem",
+  "story": "سويني يدافع عن\nقرار Fortnite",
   "since": null,
-  "queue": [],
+  "queue": [
+   "2026-12-21-epic-bans-ai-training-fortnite-terms-ign-r5",
+   "2026-12-21-epic-bans-ai-training-fortnite-terms-ign-r6",
+   "2026-12-22-dawn-of-war-4-22-million-battles",
+   "2026-12-23-re-requiem-echoes-of-spencer-preorders"
+  ],
   "last": {},
-  "why": "2026-12-23-re-requiem-echoes-of-spencer-preorders: the approval is void: a word changed after it was given (read again)"
+  "why": "2026-12-21-epic-bans-ai-training-fortnite-terms-ign-r3: no copy edit approval yet (state pending)"
  },
  "final": {
   "state": "idle",
@@ -101,7 +118,7 @@
  "schedule": {
   "state": "working",
   "story": "استوديو nWay يغلق أبوابه\nبعد Power Rangers",
-  "since": "2026-12-23T02:13:41Z",
+  "since": "2026-12-23T02:14:22Z",
   "queue": [
    "2026-12-14-nway-studio-shutting-down-power-rangers-ign",
    "2026-12-15-until-dawn-2-30fps-all-ps5-no-graphics-modes-playstation",
