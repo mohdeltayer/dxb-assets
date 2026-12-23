@@ -7,7 +7,7 @@
  "story_class": "news",
  "built_by": "production-2",
  "render_lane": "server",
- "out": "cards/2026-12/eternal-return-djmax-collab-direct-reel-v2.mp4",
+ "out": "cards/2026-12/eternal-return-djmax-collab-direct-reel-v3.mp4",
  "footage": [
   {
    "file": "er-djmax-collab.mp4",
@@ -22,7 +22,7 @@
   [
    "er-djmax-collab.mp4",
    25.2,
-   2.2,
+   2.4,
    [
     [
      0.0,
@@ -32,8 +32,8 @@
   ],
   [
    "er-djmax-collab.mp4",
-   26.4,
-   3.2,
+   27.6,
+   2.0,
    [
     [
      0.0,
@@ -44,7 +44,7 @@
   [
    "er-djmax-collab.mp4",
    30.2,
-   2.2,
+   3.0,
    [
     [
      0.0,
@@ -54,8 +54,8 @@
   ],
   [
    "er-djmax-collab.mp4",
-   37.44,
-   1.76,
+   36.2,
+   3.0,
    [
     [
      0.0,
@@ -65,8 +65,8 @@
   ],
   [
    "er-djmax-collab.mp4",
-   38.6,
-   3.4,
+   33.2,
+   3.0,
    [
     [
      0.0,
@@ -76,7 +76,7 @@
   ],
   [
    "er-djmax-collab.mp4",
-   11.2,
+   7.2,
    4.6,
    [
     [
@@ -206,53 +206,10 @@
  "cover_subject": "Sissela DIEIN",
  "game_footage": false,
  "rerender": {
-  "reason": "footage",
-  "note": "v1: the server added DJMAX game footage and line 1 ran on to the next screen"
+  "reason": "picture",
+  "note": "v2: the server moved two shots onto a blood-bag item and a revealing dance close-up; both stretches blocked"
  },
- "sound_station": [
-  {
-   "result": "pass",
-   "what": ""
-  }
- ],
- "stations": {
-  "sound": {
-   "result": "pass",
-   "at": "2026-12-23T21:44:39Z"
-  },
-  "assets": {
-   "result": "fixed",
-   "at": "2026-12-23T21:44:40Z",
-   "what": "1 kept key art of another game skipped"
-  }
- },
- "stations_log": [
-  {
-   "result": "pass",
-   "at": "2026-12-23T21:44:39Z",
-   "station": "sound"
-  },
-  {
-   "result": "fixed",
-   "at": "2026-12-23T21:44:40Z",
-   "what": "1 kept key art of another game skipped",
-   "station": "assets"
-  }
- ],
  "art_skip": [
   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/960170/library_hero_2x.jpg?t=1796274492"
- ],
- "freshness": {
-  "assets": [
-   {
-    "file": "er-djmax-collab.mp4",
-    "kind": "video",
-    "date": "2026-12-23",
-    "how": "dated url"
-   }
-  ],
-  "latest_release": "2023-07-19",
-  "actions": [],
-  "secs": 0.2
- }
+ ]
 }
