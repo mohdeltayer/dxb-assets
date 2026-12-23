@@ -387887,5 +387887,194 @@
   "sound": "bed:neon_c (the official trailer carries dialogue and narration)",
   "footage": true,
   "upload_secs": 4.0
+ },
+ {
+  "name": "spider-man-miles-morales-18-million-direct-reel-v2.mp4",
+  "profile": "standard",
+  "at": "2026-12-23T13:49Z",
+  "stages": {
+   "checks": 4.3,
+   "montage": 23.3,
+   "text": 25.7,
+   "audio": 0.6,
+   "outro": 15.6
+  },
+  "total": 69.4,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-23T13:48Z",
+  "finished_at": "2026-12-23T13:49Z",
+  "render_min": 1.16,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "spider-man-miles-morales-launch.mp4",
+    "start": 14.8,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97,
+    "mbps": 5.67,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 1,
+    "file": "spider-man-miles-morales-launch.mp4",
+    "start": 18.6,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97,
+    "mbps": 5.67,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "spider-man-miles-morales-launch.mp4",
+    "start": 27.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97,
+    "mbps": 5.67,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "spider-man-miles-morales-launch.mp4",
+    "start": 36.8,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97,
+    "mbps": 5.67,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 4,
+    "file": "spider-man-miles-morales-launch.mp4",
+    "start": 41.3,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97,
+    "mbps": 5.67,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 5,
+    "file": "spider-man-miles-morales-launch.mp4",
+    "start": 57.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97,
+    "mbps": 5.67,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 6,
+    "file": "spider-man-miles-morales-launch.mp4",
+    "start": 73.47,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97,
+    "mbps": 5.67,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 0.56,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 1.78,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "passing frame",
+  "cover_rung": "4: trailer frame",
+  "cover_art": "spider-man-miles-morales-launch.mp4 at 14.80 s",
+  "cover_rule4": "met",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -18.71,
+   "input_tp": -6.21,
+   "gain_db": 4.71,
+   "target": -14.0,
+   "card_untouched_from": 21.133,
+   "result": "fixed",
+   "what": "body -18.7 LUFS, -6.2 dBTP: one gain of +4.71 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 0.6,
+   "still_share": 0.0,
+   "longest_still": 0.0,
+   "cuts_per_10s": 7.62,
+   "held_under_text": 0.038,
+   "secs": 21.0,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 9.9,
+   "shots": 186.4,
+   "checks": 67.0,
+   "render": 210.6,
+   "after": 44.3
+  },
+  "softgate": {
+   "warnings": 8,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "frames",
+     "why": "kept: soft or blurred (2.7)"
+    },
+    {
+     "kind": "picture",
+     "slot": 6,
+     "step": "frames",
+     "why": "moved to spider-man-miles-morales-launch.mp4 at 73.47 s (black; no clear subject (75% empty); soft or blurred (2.1))"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 519,
+  "queue_wait_secs": 2,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1282,
+  "peak_mem_mb": 2546,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 109338,
+  "peak_disk_mb": 110709,
+  "min_disk_free_mb": 135397,
+  "setup_min": 0.13,
+  "story": "spider-man-miles-morales-18-million-direct",
+  "job_sha": "6c4ae2dde252a03fabeb4c156027a570b7bed272",
+  "dispatches": 2,
+  "sound": "bed:neon_c (the official trailer carries dialogue and narration)",
+  "footage": true
  }
 ]
