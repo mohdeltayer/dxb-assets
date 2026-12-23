@@ -39,6 +39,13 @@ class Apart(unittest.TestCase):
         self.assertEqual(before, open(self.v, 'rb').read())
         self.assertEqual(EG.thumb_of(self.v), t)
 
+    def test_the_quality_check_reads_the_cover_file(self):
+        import quality as Q
+        w = self.v + '.apart.mp4'
+        clip(w, 3, 'blue')
+        im = Q.frame(R.cover_aside(self.v, w), 0)
+        self.assertGreater(im.getpixel((50, 50))[2], 200)          # the blue cover, not the red video
+
     def test_no_cover_built_leaves_no_file(self):
         w = self.v + '.apart.mp4'
         shutil.copy(self.v, w)

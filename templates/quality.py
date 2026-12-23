@@ -60,6 +60,8 @@ def _probe(path, entries):
 
 def frame(video, t, timeout=6):
     from PIL import Image
+    if video.endswith('.jpg'):                 # the cover beside the Reel: ffmpeg gives no frame for -ss on a still
+        return Image.open(video).convert('RGB')
     b = subprocess.run(['ffmpeg', '-v', 'error', '-ss', f'{t:.2f}', '-i', video, '-frames:v', '1', '-f', 'image2pipe',
                         '-vcodec', 'png', '-'], capture_output=True, timeout=timeout).stdout
     return Image.open(io.BytesIO(b)).convert('RGB')
