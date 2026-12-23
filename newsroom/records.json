@@ -13059,13 +13059,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-24T01:45:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-24T01:45:00+04:00 (was: building)",
-  "since": "2026-12-23T21:18:20Z",
+  "note": "quick live 2026-12-23T21:45:30Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T21:45:30Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T21:45:30Z",
+  "quick_at": "2026-12-23T21:45:30Z",
+  "since": "2026-12-23T21:45:30Z",
   "slot": "2026-12-24T01:45:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-24-kotor-2-remake-karch-more-likely": {
   "commission": "quick",
@@ -13082,8 +13092,16 @@
  },
  "2026-12-24-lego-the-incredibles-delisted": {
   "commission": "quick",
-  "since": "2026-12-23T22:11:14Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-24T02:40:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-24T02:40:00+04:00 (was: building)",
+  "since": "2026-12-23T22:13:06Z",
+  "slot": "2026-12-24T02:40:00+04:00",
+  "state": "scheduled"
  },
  "vampire-party": {
   "forms": {
