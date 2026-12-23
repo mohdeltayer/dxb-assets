@@ -12217,13 +12217,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-24T01:10:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-24T01:10:00+04:00 (was: building)",
-  "since": "2026-12-23T20:12:52Z",
+  "note": "quick live 2026-12-23T21:10:13Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T21:10:13Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T21:10:13Z",
+  "quick_at": "2026-12-23T21:10:13Z",
+  "since": "2026-12-23T21:10:13Z",
   "slot": "2026-12-24T01:10:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-23-stalker-shoc-path-tracing-mod": {
   "commission": "quick",
@@ -13017,8 +13027,16 @@
  },
  "2026-12-24-gta-vi-travis-scott-video-lucia": {
   "commission": "quick",
-  "since": "2026-12-23T21:15:10Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-24T01:45:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-24T01:45:00+04:00 (was: building)",
+  "since": "2026-12-23T21:18:20Z",
+  "slot": "2026-12-24T01:45:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-24-kotor-2-remake-karch-more-likely": {
   "commission": "quick",
