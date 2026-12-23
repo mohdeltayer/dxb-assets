@@ -19,14 +19,40 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-23T11:45:41Z",
+   "by": "a579060b4223379be",
+   "hash_read": "c7289266287d49effe2c109110edea0b37ff3822db91a0048c8b24dbae2cb956",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "grammar",
+     "field": "headline",
+     "text": "تعديلًا 15 مجانيًا",
+     "why": "ترتيب العدد والمعدود خاطئ: يأتي العدد 15 قبل تمييزه المنصوب. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "15 تعديلًا مجانيًا"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-23T11:45:59Z",
+   "by": "a577fd679b87cbef2",
+   "hash_read": "c7289266287d49effe2c109110edea0b37ff3822db91a0048c8b24dbae2cb956",
+   "claims": 10,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
+ "event": "interview",
  "approval": {
-  "id": "ce-e53eefd61493",
-  "hash": "e53eefd6149395b470d2cade3e06241fe8de974401e1e990795fff4848a058ff",
-  "at": "2026-12-23T11:25:26Z",
-  "by": "a219e516b8c808833",
-  "round": 2
- },
- "event": "interview"
+  "id": "ce-c7289266287d",
+  "hash": "c7289266287d49effe2c109110edea0b37ff3822db91a0048c8b24dbae2cb956",
+  "at": "2026-12-23T11:45:59Z",
+  "by": "a577fd679b87cbef2",
+  "round": 4
+ }
 }
