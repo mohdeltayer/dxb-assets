@@ -1,6 +1,6 @@
 {
  "story": "2026-12-23-marathon-steam-half-price-sale",
- "state": "sent_back",
+ "state": "approved",
  "rounds": [
   {
    "at": "2026-12-23T11:15:46Z",
@@ -71,7 +71,23 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-23T11:16:59Z",
+   "by": "ce-helper-p2q-1117",
+   "hash_read": "3727f935bd11cc07db6ff92c654ebcbe3dbc801e0e7472cb33829e57aa619404",
+   "claims": 5,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
- "event": "other"
+ "event": "other",
+ "approval": {
+  "id": "ce-3727f935bd11",
+  "hash": "3727f935bd11cc07db6ff92c654ebcbe3dbc801e0e7472cb33829e57aa619404",
+  "at": "2026-12-23T11:16:59Z",
+  "by": "ce-helper-p2q-1117",
+  "round": 2
+ }
 }
