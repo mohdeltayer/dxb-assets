@@ -4208,27 +4208,34 @@
    },
    "reel": {
     "slot": "2026-12-23T09:30:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": "2026-12-22T12:45:00+04:00",
     "state": "scheduled"
    }
   },
-  "note": "reel scheduled for 2026-12-23T09:30:00Z (was: quick_out)",
+  "note": "reel live 2026-12-23T09:30:00Z (was: scheduled)",
   "published": [
    {
     "kind": "quick",
     "published_at": "2026-12-22T08:45:20Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-23T09:30:00Z",
     "via": "buffer"
    }
   ],
   "published_at": "2026-12-22T08:45:20Z",
   "quick_at": "2026-12-22T08:45:20Z",
   "reason": "risk card p2quick-20261222-fashion-mall-risk open; post after 01:46Z if no answer",
-  "since": "2026-12-23T04:45:11Z",
+  "reel_at": "2026-12-23T09:30:00Z",
+  "since": "2026-12-23T09:30:00Z",
   "slot": "2026-12-23T09:30:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-22-faze-up-next-cs2-academy-roster": {
   "commission": "quick",
@@ -9626,6 +9633,24 @@
   "slot": "2026-12-23T12:57:00+04:00",
   "state": "published"
  },
+ "2026-12-23-fashion-mall-story-switch-switch-2-dec-24-gonintendo": {
+  "forms": {
+   "reel": {
+    "state": "published"
+   }
+  },
+  "note": "reel live 2026-12-23T09:43:13Z",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-23T09:43:13Z"
+   }
+  ],
+  "published_at": "2026-12-23T09:43:13Z",
+  "reel_at": "2026-12-23T09:43:13Z",
+  "since": "2026-12-23T09:43:13Z",
+  "state": "published"
+ },
  "2026-12-23-ff14-recommended-pc-chocobo-plush": {
   "commission": "quick",
   "forms": {
@@ -10606,13 +10631,22 @@
    },
    "reel": {
     "slot": "2026-12-23T09:00:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-23T09:00:00Z",
-  "since": "2026-12-23T04:32:37Z",
+  "note": "reel live 2026-12-23T09:00:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-23T09:43:13Z"
+   }
+  ],
+  "published_at": "2026-12-23T09:43:13Z",
+  "reel_at": "2026-12-23T09:43:13Z",
+  "since": "2026-12-23T09:00:00Z",
   "slot": "2026-12-23T09:00:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-23-sonic-racing-crossworlds-evangelion-pack-jan-13": {
   "commission": "reel",
@@ -10945,9 +10979,13 @@
    "quick": {
     "slot": "2026-12-23T12:37:00+04:00",
     "state": "published"
+   },
+   "reel": {
+    "slot": "2026-12-23T13:00:00Z",
+    "state": "scheduled"
    }
   },
-  "note": "quick live 2026-12-23T08:37:10Z; Reel owed (was: scheduled)",
+  "note": "reel scheduled for 2026-12-23T13:00:00Z (was: quick_out)",
   "published": [
    {
     "kind": "quick",
@@ -10956,9 +10994,9 @@
   ],
   "published_at": "2026-12-23T08:37:10Z",
   "quick_at": "2026-12-23T08:37:10Z",
-  "since": "2026-12-23T08:37:10Z",
-  "slot": "2026-12-23T12:37:00+04:00",
-  "state": "quick_out"
+  "since": "2026-12-23T09:52:53Z",
+  "slot": "2026-12-23T13:00:00Z",
+  "state": "scheduled"
  },
  "2026-12-23-unrailed-free-prime-members": {
   "commission": "quick",
