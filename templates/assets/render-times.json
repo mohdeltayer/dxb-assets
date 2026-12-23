@@ -387561,5 +387561,122 @@
   "sound": "trailer",
   "footage": true,
   "upload_secs": 4.0
+ },
+ {
+  "name": "vibedev-simulator-announcement-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-23T13:24Z",
+  "stages": {
+   "checks": 0.9,
+   "montage": 42.9,
+   "text": 44.1,
+   "audio": 1.2,
+   "outro": 23.8
+  },
+  "total": 112.8,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-23T13:22Z",
+  "finished_at": "2026-12-23T13:24Z",
+  "render_min": 1.88,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "vibedev-simulator-announcement.mp4",
+    "start": 0.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.12,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 0.56,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 1.78,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "job sets audio_split false"
+  },
+  "cover_source": "key art",
+  "cover_rung": "3: box art cropped",
+  "cover_art": "key art (Steam portrait) https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5601600/d6dc6bb1c87e80a1548b64f04133988a1adb29ff/library_capsule_2x.jpg?t=1797951229",
+  "cover_rule4": "met",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -15.84,
+   "input_tp": 0.35,
+   "gain_db": -1.35,
+   "target": -14.0,
+   "card_untouched_from": 57.818,
+   "result": "fixed",
+   "what": "body -15.8 LUFS, 0.3 dBTP: one gain of -1.35 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 48.7,
+   "still_share": 0.601,
+   "longest_still": 5.2,
+   "cuts_per_10s": 5.03,
+   "held_under_text": 0.0,
+   "secs": 57.7,
+   "storybook": false,
+   "mode": "report-only",
+   "over": true
+  },
+  "pipeline": {
+   "fetch": 19.2,
+   "shots": 7.0,
+   "checks": 25.9,
+   "render": 247.9,
+   "after": 36.2
+  },
+  "softgate": {
+   "warnings": 7,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 0,
+     "step": "frames",
+     "why": "kept: no clear subject (67% empty); source text: Clog Good Morning Good; source text: Terminal Good Morning reak; washed out"
+    },
+    {
+     "kind": "picture",
+     "slot": 0,
+     "step": "d",
+     "why": "blocked (end slate): moved to vibedev-simulator-announcement.mp4 at 0.0 s (past the blocked range)"
+    },
+    {
+     "kind": "text",
+     "slot": "reel",
+     "step": "a",
+     "why": "soft shade under line group(s) [0]: bright footage behind them"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 337,
+  "queue_wait_secs": 2,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1322,
+  "peak_mem_mb": 2742,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 109269,
+  "peak_disk_mb": 112036,
+  "min_disk_free_mb": 134070,
+  "setup_min": 0.12,
+  "story": "vibedev-simulator-announcement",
+  "job_sha": "6110f384cb5a59ffb075bb4c1f78a1529fc35814",
+  "dispatches": 1,
+  "sound": "trailer",
+  "footage": true
  }
 ]
