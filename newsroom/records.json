@@ -10710,13 +10710,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-24T00:50:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-24T00:50:00+04:00 (was: building)",
-  "since": "2026-12-23T20:12:52Z",
+  "note": "quick live 2026-12-23T20:50:00Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T20:50:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T20:50:00Z",
+  "quick_at": "2026-12-23T20:50:00Z",
+  "since": "2026-12-23T20:50:00Z",
   "slot": "2026-12-24T00:50:00+04:00",
-  "state": "scheduled"
+  "state": "quick_out"
  },
  "2026-12-23-kai-no-kiseki-ii-famitsu-teaser": {
   "note": "dropped: already posted: teaser of a print interview, no new fact beyond the 17 December announcement",
@@ -12527,13 +12537,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-24T00:18:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-24T00:18:00+04:00 (was: building)",
-  "since": "2026-12-23T20:09:34Z",
+  "note": "quick live 2026-12-23T20:18:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T20:18:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T20:18:00Z",
+  "quick_at": "2026-12-23T20:18:00Z",
+  "since": "2026-12-23T20:18:00Z",
   "slot": "2026-12-24T00:18:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-23-truck-simulator-ps5-ports-2027-hope": {
   "commission": "reel",
@@ -12972,6 +12992,16 @@
   "replaced_by": "2026-12-23-yurutto-craft-san-x-preregistration",
   "since": "2026-12-23T06:14:46Z",
   "state": "done"
+ },
+ "2026-12-24-gta-vi-travis-scott-video-lucia": {
+  "commission": "quick",
+  "since": "2026-12-23T21:15:10Z",
+  "state": "building"
+ },
+ "2026-12-24-kotor-2-remake-karch-more-likely": {
+  "commission": "quick",
+  "since": "2026-12-23T21:15:09Z",
+  "state": "building"
  },
  "vampire-party": {
   "forms": {
