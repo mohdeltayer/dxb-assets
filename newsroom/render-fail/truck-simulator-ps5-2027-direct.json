@@ -1,0 +1,22 @@
+{
+ "job": "truck-simulator-ps5-2027-direct",
+ "at": "2026-12-23T19:33:45Z",
+ "run": "51419713190",
+ "verdict": "fail",
+ "findings": [
+  {
+   "check": "render",
+   "detail": "text check: 1 problem"
+  },
+  {
+   "where": "cover hook",
+   "rule": "hook_names_subject",
+   "text": "",
+   "fix": "",
+   "detail": "cover hook: names no subject; every cover hook carries the game's or the person's name (Euro Truck Simulator 2, Euro Truck, Euro Truck Simulator 2); rewrite headline «محاكيا الشاحنات Euro و American\nعلى PS5: الهدف 2027»",
+   "check": "text"
+  }
+ ],
+ "quick_only": false,
+ "reason": "text check: 1 problem; cover hook: names no subject; every cover hook carries the game's or the person's name (Euro Truck Simulator 2, Euro Truck, Euro Truck Simulator 2); rewrite headline «محاكيا الشاحنات Euro و American\nعلى PS5: الهدف 2027»"
+}
