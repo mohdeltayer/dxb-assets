@@ -8,14 +8,7 @@
  "cut": false,
  "track_from_first_shot": true,
  "opener": {
-  "auto": false,
-  "cover_footage": true,
-  "cover_at": [
-   [
-    "cinder-tga.mp4",
-    76.0
-   ]
-  ]
+  "auto": true
  },
  "layout": "showcase",
  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
@@ -35,7 +28,7 @@
   "action"
  ],
  "chip": "تقرير",
- "out": "cards/2026-12/cinder-city-global-beta-march-2027-reel-v1.mp4",
+ "out": "cards/2026-12/cinder-city-global-beta-march-2027-reel-v2.mp4",
  "built_by": "production-2",
  "footage": [
   {
@@ -45,6 +38,12 @@
    "start": 0,
    "seconds": 92,
    "stream": true
+  },
+  {
+   "file": "cinder-keyart.jpg",
+   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4651830/83784acfd914a886415231d71d577092964d976c/library_capsule_2x.jpg",
+   "kind": "keyart",
+   "note": "official Steam library capsule"
   }
  ],
  "shots": [
@@ -196,35 +195,14 @@
  "game_aliases": [
   "CINDER CITY"
  ],
- "cover_at": [
-  [
-   "cinder-tga.mp4",
-   76.0
-  ]
- ],
  "decision_log": {
   "footage": "official Steam trailer (The Game Awards 2026)",
   "shots": "picked by eye; the flesh creatures at 30-34 and 48 s avoided",
   "music": "the trailer's own sound",
   "source": "p2-reel direct job"
  },
- "text_fit": {
-  "fitted": true,
-  "result": "fixed"
- },
- "stations": {
-  "text_fit": {
-   "result": "fixed",
-   "at": "2026-12-23T05:31:11Z",
-   "what": "lines 1-3: re-broken at whole clauses; lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it"
-  }
- },
- "stations_log": [
-  {
-   "result": "fixed",
-   "at": "2026-12-23T05:31:11Z",
-   "what": "lines 1-3: re-broken at whole clauses; lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it",
-   "station": "text_fit"
-  }
- ]
+ "rerender": {
+  "reason": "wrong_subject",
+  "note": "v1 cover was a wall and a car with no character; v2 takes the official key art"
+ }
 }
