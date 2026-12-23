@@ -1,6 +1,6 @@
 {
  "name": "re-requiem-dante-costume-direct",
- "out": "cards/2026-12/re-requiem-dante-costume-direct-reel-v1.mp4",
+ "out": "cards/2026-12/re-requiem-dante-costume-direct-reel-v2.mp4",
  "verdict": "pass",
  "warnings": [
   {
@@ -16,91 +16,81 @@
    "detail": "layout: showcase needs its reason (showcase_reason, five words or more) naming one of the two cases: the trailer itself is the news (\"the news is the trailer: Rockstar's Trailer 3\"), or the source fails the quality gate enlarged and no better copy exists (\"720p only: IGN, publisher site, Steam checked\"); never a bare true"
   },
   {
-   "stage": "shot gate",
-   "detail": "shot 2 (re9-launch-trailer-us.mp4 5.40 s): crosses the trailer's scene cut at 6.80 s (shot 5.40 to 7.10 s; up to the cut it holds 1.36 s); nearest clean start 5.15 s for the same 1.70 s shot_timing",
-   "shot": 2
+   "stage": "build gate",
+   "detail": "spoken: 4 sentences: the paragraph is 2 to 3 sentences, each ending on a full stop"
   },
   {
-   "stage": "shot gate",
-   "detail": "shot 2 (re9-launch-trailer-us.mp4 5.40 s): the subject is cut by the 9:16 edge from the first frame (49% of it inside the window); reframe it (focus) or pick a shot with the subject centred, or waive with drift_ok after looking subject_cut",
-   "shot": 2
-  },
-  {
-   "stage": "frames",
-   "detail": "shot 2: re9-launch-trailer-us.mp4 at 5.4 s: source text: for FACS for FACS; no clean moment among 4 candidates, kept"
+   "stage": "inside the file",
+   "detail": "shot 4: 22.9 -> 21.97 s (file 25.31 s)"
   },
   {
    "stage": "showcase",
    "detail": "showcase needs its reason (showcase_reason, five words or more) naming one of the two cases: the trailer itself is the news (\"the news is the trailer: Rockstar's Trailer 3\"), or the source fails the quality gate enlarged and no better copy exists (\"720p only: IGN, publisher site, Steam checked\"); never a bare true; the server named the reason itself: the source fails the quality gate in a full-frame crop (picture ladder step b, set by the server)"
   },
   {
-   "stage": "pace",
-   "detail": "pace: nothing changes for 4.3 s at 0.0 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
-  },
-  {
-   "stage": "credit",
-   "detail": "credit ladder step 2 (Latin names only): «المصدر: كابكوم (Capcom) · اللقطات من اللعبة الأساسية» -> «المصدر: Capcom · اللقطات: اللعبة الأساسية» at 40 px"
-  },
-  {
-   "stage": "smear",
-   "detail": "ValueError: /home/runner/actions-runner/_work/dxb-assets/dxb-assets/cards/2026-12/re-requiem-dante-costume-direct-reel-v1.mp4: blocky smear at 15.50 to 15.93 s (peak 15.7); look at the frames, then re-fetch the source or pass block_ok=[[t0, t1, reason]]"
-  },
-  {
    "stage": "lifeless",
-   "detail": "lifeless score 39.5 (still_share 0.489, longest still 4.2 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
+   "detail": "lifeless score 45.3 (still_share 0.654, longest still 3.8 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
   }
  ],
  "ladder": [
   {
    "kind": "picture",
    "slot": 2,
-   "step": "a",
-   "why": "cut: kept as a crop, check waived"
-  },
-  {
-   "kind": "picture",
-   "slot": 2,
-   "step": "a",
-   "why": "drift: kept as a crop, check waived"
-  },
-  {
-   "kind": "picture",
-   "slot": "reel",
-   "step": "a",
-   "why": "fill, not band: the subject leaves or is cut by the 9:16 window, but the source fills 9:16 at up to 2x; crop kept"
-  },
-  {
-   "kind": "picture",
-   "slot": 2,
    "step": "frames",
-   "why": "kept: source text: for FACS for FACS"
+   "why": "moved to re9-eos-trailer-us.mp4 at 66.79 s (black; no clear subject (93% empty); soft or blurred (1.5); source text: [text]; too dark)"
   },
   {
    "kind": "text",
-   "slot": "line 3",
+   "slot": "line 2",
    "step": "a",
-   "why": "3.0 s of 5.0 s: shot 4 lengthened by 2.11 s"
+   "why": "3.5 s of 5.3 s: shot 4 lengthened by 1.86 s"
   }
  ],
  "job_to_pass_min": 6.6,
- "at": "2026-12-23T18:28:33Z",
+ "at": "2026-12-23T18:38:12Z",
  "findings": [],
  "notes": [
-  "length 18.0 s before the end card (target 12 to 20 s)",
-  "pace: nothing changes for 4.3 s at 0.0 (change every 4 s)",
+  "length 15.0 s before the end card (target 12 to 20 s)",
   "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
-  "render_job: lifeless: {\"score\": 39.5, \"still_share\": 0.489, \"longest_still\": 4.2, \"cuts_per_10s\": 3.16, \"held_under_text\": 0.0, \"secs\": 19.0, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}",
+  "render_job: lifeless: {\"score\": 45.3, \"still_share\": 0.654, \"longest_still\": 3.8, \"cuts_per_10s\": 2.52, \"held_under_text\": 0.0, \"secs\": 15.9, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}",
   "estimate: headline: 24 characters on one line with a Latin name: about 22 fit; cut or rebreak (estimate; the server font check is final)"
  ],
  "autofixed": [
   {
+   "where": "shot 2",
+   "rule": "shot_timing",
+   "what": "moved from 80.20 to 77.99 s, the nearest clean start of the same 1.90 s",
+   "before": [
+    "re9-eos-trailer-us.mp4",
+    80.2,
+    1.9,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   "after": [
+    "re9-eos-trailer-us.mp4",
+    77.99,
+    1.9,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ]
+  },
+  {
    "where": "shot 4",
    "rule": "shot_timing",
-   "what": "starts after the scene cut at 24.32 s and keeps 1.04 s",
+   "what": "trimmed to 1.38 s, the clean part before the scene cut at 24.32 s",
    "before": [
     "re9-launch-trailer-us.mp4",
-    23.4,
-    2.0,
+    22.9,
+    2.4,
     [
      [
       0.0,
@@ -110,8 +100,8 @@
    ],
    "after": [
     "re9-launch-trailer-us.mp4",
-    24.36,
-    1.04,
+    22.9,
+    1.38,
     [
      [
       0.0,
@@ -123,9 +113,9 @@
   {
    "where": "shot 3",
    "rule": "fill",
-   "what": "lengthened 1.50 to 2.46 s to keep the time shot 4 gave up",
+   "what": "lengthened 1.50 to 2.52 s to keep the time shot 4 gave up",
    "before": 1.5,
-   "after": 2.46
+   "after": 2.52
   },
   {
    "where": "shot 3",
@@ -134,7 +124,7 @@
    "before": [
     "re9-launch-trailer-us.mp4",
     7.6,
-    2.46,
+    2.52,
     [
      [
       0.0,
@@ -157,11 +147,11 @@
   {
    "where": "shot 3",
    "rule": "fill",
-   "what": "1.16 s shorter in all: no neighbouring shot stays clean with the time"
+   "what": "1.22 s shorter in all: no neighbouring shot stays clean with the time"
   }
  ],
- "job_sha": "f4cc69b96b35a1e8c0ff6716620b7fdf02243ce5",
- "dispatches": 2,
+ "job_sha": "96cd5d3290311fb9e1da5c6fffe6da0434c5eb05",
+ "dispatches": 3,
  "source_summary": {
   "min_height": 1080,
   "max_zoom": 1.78,
@@ -187,15 +177,14 @@
  },
  "job_path": "jobs/done/re-requiem-dante-costume-direct.json",
  "stage_minutes": {
-  "queue": 0.03,
-  "setup": 0.17,
-  "fetch": 0.11,
-  "shots": 0.78,
-  "checks": 1.36,
-  "render": 2.69,
-  "after": 0.38,
-  "upload": 0.07,
-  "job": 5.32
+  "queue": 0.02,
+  "setup": 0.15,
+  "fetch": 0.31,
+  "shots": 0.67,
+  "checks": 1.18,
+  "render": 2.65,
+  "after": 0.36,
+  "job": 5.18
  },
  "job_after_autofix": {
   "name": "re-requiem-dante-costume-direct",
@@ -206,7 +195,7 @@
   "story_class": "news",
   "built_by": "production-2",
   "render_lane": "server",
-  "out": "cards/2026-12/re-requiem-dante-costume-direct-reel-v1.mp4",
+  "out": "cards/2026-12/re-requiem-dante-costume-direct-reel-v2.mp4",
   "footage": [
    {
     "file": "re9-dante-costume.jpg",
@@ -219,10 +208,17 @@
     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5857780/a2288a398e4130d50de60346d4211e5b0a59ba03/ss_a2288a398e4130d50de60346d4211e5b0a59ba03.1920x1080.jpg?t=1797984029"
    },
    {
+    "file": "re9-eos-trailer-us.mp4",
+    "url": "https://video.akamai.steamstatic.com/store_trailers/3764200/1728696775/3f41c4897aa3ddfefc3c00f44d47c107f25da009/1797813502/hls_264_master.m3u8?t=1797984627",
+    "stream": true,
+    "seconds": 88,
+    "start": 0
+   },
+   {
     "file": "re9-launch-trailer-us.mp4",
     "url": "https://video.akamai.steamstatic.com/store_trailers/3764200/348509258/64a7996bdd071550d0ca81f57b6474e3e6c954e1/1771907913/hls_264_master.m3u8?t=1772168374",
     "stream": true,
-    "seconds": 30,
+    "seconds": 25.6,
     "start": 0
    }
   ],
@@ -230,19 +226,19 @@
    [
     "re9-dante-costume.jpg",
     null,
-    4.5,
+    4.2,
     0.5
    ],
    [
     "re9-grace-babymetal-costume.jpg",
     null,
-    4.0,
+    3.5,
     0.5
    ],
    [
-    "re9-launch-trailer-us.mp4",
-    5.4,
-    1.7,
+    "re9-eos-trailer-us.mp4",
+    77.99,
+    1.9,
     [
      [
       0.0,
@@ -263,8 +259,8 @@
    ],
    [
     "re9-launch-trailer-us.mp4",
-    24.36,
-    1.04,
+    22.9,
+    1.38,
     [
      [
       0.0,
@@ -276,22 +272,10 @@
   "lines": [
    [
     0,
-    0,
-    [
-     [
-      "ويتيح زي Leon استخدام\nسيف Dante في بعض الهجمات.",
-      {
-       "size": 54
-      }
-     ]
-    ]
-   ],
-   [
-    1,
     1,
     [
      [
-      "وتحصل Grace على زي\nمن فرقة BABYMETAL.",
+      "وفق Famitsu، يتيح الزي استخدام\nسيف Dante. وتحصل Grace\nعلى زي من فرقة BABYMETAL.",
       {
        "size": 54
       }
@@ -303,7 +287,7 @@
     4,
     [
      [
-      "يأتي الزيان ضمن Anniversary Edition\nالتي تصدر يوم 19 مارس 2027.",
+      "يأتي الزيان ضمن Anniversary Edition.\nوتصدر النسخة يوم 19 مارس 2027.",
       {
        "size": 54
       }
@@ -314,24 +298,33 @@
   "credits": [
    [
     0,
-    1,
-    "المصدر: كابكوم (Capcom)، Famitsu",
+    0,
+    "المصدر: Capcom و Famitsu",
     {
      "size": 40,
      "band": true
     }
    ],
    [
+    1,
     2,
+    "المصدر: كابكوم (Capcom)",
+    {
+     "size": 40,
+     "band": true
+    }
+   ],
+   [
+    3,
     4,
-    "المصدر: كابكوم (Capcom) · اللقطات من اللعبة الأساسية",
+    "المصدر: Capcom · اللقطات: اللعبة الأساسية",
     {
      "size": 40,
      "band": true
     }
    ]
   ],
-  "spoken": "ويتيح زي Leon استخدام سيف Dante في بعض الهجمات، بحسب Famitsu. وتحصل Grace على زي من فرقة BABYMETAL. يأتي الزيان ضمن Anniversary Edition التي تصدر يوم 19 مارس 2027.",
+  "spoken": "وفق Famitsu، يتيح الزي استخدام سيف Dante. وتحصل Grace على زي من فرقة BABYMETAL. يأتي الزيان ضمن Anniversary Edition. وتصدر النسخة يوم 19 مارس 2027.",
   "headline": "تعاون مع Devil May Cry\nفي Resident Evil Requiem",
   "hook_short": "زي Dante\nفي لعبة Requiem",
   "label": "رسمي",
@@ -373,11 +366,8 @@
   "jingle": "neon",
   "max_zoom": 2.0,
   "cover_subject": "Leon",
-  "story_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5857780/bee43dda8aba00ff3d9a456d8d729b970f484fda/ss_bee43dda8aba00ff3d9a456d8d729b970f484fda.1920x1080.jpg?t=1797984029",
+  "story_image": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/ce217ca64dee563069b1279626518281e3002e90/live/2026-12-23/reel/re9-leon-dante-cover.jpg",
   "game_footage": false,
-  "opener": {
-   "auto": true
-  },
   "stills_reason": {
    "why": "no_footage",
    "tried": [
@@ -400,6 +390,14 @@
    "picture matches the lines": "yes: each costume on its line",
    "no graphic content in any shot": "yes: stretches viewed on a frame sheet"
   },
+  "sound": "neon",
+  "opener": {
+   "auto": true
+  },
+  "rerender": {
+   "reason": "factual_error",
+   "note": "v1 cover crop showed only the sword, no Leon; two sentences split across screens; the base game end slate ran under the date line"
+  },
   "text_fit": {
    "fitted": true,
    "result": "fixed"
@@ -407,37 +405,36 @@
   "stations": {
    "text_fit": {
     "result": "fixed",
-    "at": "2026-12-23T18:23:03Z",
-    "what": "lines 1-3: reading time: source «Famitsu» moved to the credit line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it; lines 1-3: source «Famitsu»: added to the credit"
+    "at": "2026-12-23T18:32:51Z",
+    "what": "lines 1-4: reading time: two whole clauses share one line; lines 1-4: reading time: a line is still short of its shots; the render lengthens the shot under it"
    },
    "sound": {
     "result": "pass",
-    "at": "2026-12-23T18:23:06Z"
+    "at": "2026-12-23T18:32:54Z"
    },
    "assets": {
     "result": "pass",
-    "at": "2026-12-23T18:23:06Z"
+    "at": "2026-12-23T18:32:54Z"
    }
   },
   "stations_log": [
    {
     "result": "fixed",
-    "at": "2026-12-23T18:23:03Z",
-    "what": "lines 1-3: reading time: source «Famitsu» moved to the credit line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it; lines 1-3: source «Famitsu»: added to the credit",
+    "at": "2026-12-23T18:32:51Z",
+    "what": "lines 1-4: reading time: two whole clauses share one line; lines 1-4: reading time: a line is still short of its shots; the render lengthens the shot under it",
     "station": "text_fit"
    },
    {
     "result": "pass",
-    "at": "2026-12-23T18:23:06Z",
+    "at": "2026-12-23T18:32:54Z",
     "station": "sound"
    },
    {
     "result": "pass",
-    "at": "2026-12-23T18:23:06Z",
+    "at": "2026-12-23T18:32:54Z",
     "station": "assets"
    }
   ],
-  "sound": "neon",
   "sound_station": [
    {
     "result": "pass",
@@ -458,6 +455,12 @@
      "kind": "image",
      "date": "2026-12-14",
      "how": "last-modified"
+    },
+    {
+     "file": "re9-eos-trailer-us.mp4",
+     "kind": "video",
+     "date": "2024-10-12",
+     "how": "dated url"
     },
     {
      "file": "re9-launch-trailer-us.mp4",

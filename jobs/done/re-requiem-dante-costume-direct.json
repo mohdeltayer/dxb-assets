@@ -7,7 +7,7 @@
  "story_class": "news",
  "built_by": "production-2",
  "render_lane": "server",
- "out": "cards/2026-12/re-requiem-dante-costume-direct-reel-v1.mp4",
+ "out": "cards/2026-12/re-requiem-dante-costume-direct-reel-v2.mp4",
  "footage": [
   {
    "file": "re9-dante-costume.jpg",
@@ -20,10 +20,17 @@
    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5857780/a2288a398e4130d50de60346d4211e5b0a59ba03/ss_a2288a398e4130d50de60346d4211e5b0a59ba03.1920x1080.jpg?t=1797984029"
   },
   {
+   "file": "re9-eos-trailer-us.mp4",
+   "url": "https://video.akamai.steamstatic.com/store_trailers/3764200/1728696775/3f41c4897aa3ddfefc3c00f44d47c107f25da009/1797813502/hls_264_master.m3u8?t=1797984627",
+   "stream": true,
+   "seconds": 88,
+   "start": 0
+  },
+  {
    "file": "re9-launch-trailer-us.mp4",
    "url": "https://video.akamai.steamstatic.com/store_trailers/3764200/348509258/64a7996bdd071550d0ca81f57b6474e3e6c954e1/1771907913/hls_264_master.m3u8?t=1772168374",
    "stream": true,
-   "seconds": 30,
+   "seconds": 25.6,
    "start": 0
   }
  ],
@@ -31,19 +38,19 @@
   [
    "re9-dante-costume.jpg",
    null,
-   4.5,
+   4.2,
    0.5
   ],
   [
    "re9-grace-babymetal-costume.jpg",
    null,
-   4.0,
+   3.5,
    0.5
   ],
   [
-   "re9-launch-trailer-us.mp4",
-   5.4,
-   1.7,
+   "re9-eos-trailer-us.mp4",
+   77.99,
+   1.9,
    [
     [
      0.0,
@@ -64,8 +71,8 @@
   ],
   [
    "re9-launch-trailer-us.mp4",
-   24.36,
-   1.04,
+   22.9,
+   1.38,
    [
     [
      0.0,
@@ -77,22 +84,10 @@
  "lines": [
   [
    0,
-   0,
-   [
-    [
-     "ويتيح زي Leon استخدام\nسيف Dante في بعض الهجمات.",
-     {
-      "size": 54
-     }
-    ]
-   ]
-  ],
-  [
-   1,
    1,
    [
     [
-     "وتحصل Grace على زي\nمن فرقة BABYMETAL.",
+     "وفق Famitsu، يتيح الزي استخدام\nسيف Dante. وتحصل Grace\nعلى زي من فرقة BABYMETAL.",
      {
       "size": 54
      }
@@ -104,7 +99,7 @@
    4,
    [
     [
-     "يأتي الزيان ضمن Anniversary Edition\nالتي تصدر يوم 19 مارس 2027.",
+     "يأتي الزيان ضمن Anniversary Edition.\nوتصدر النسخة يوم 19 مارس 2027.",
      {
       "size": 54
      }
@@ -115,24 +110,33 @@
  "credits": [
   [
    0,
-   1,
-   "المصدر: كابكوم (Capcom)، Famitsu",
+   0,
+   "المصدر: Capcom و Famitsu",
    {
     "size": 40,
     "band": true
    }
   ],
   [
+   1,
    2,
+   "المصدر: كابكوم (Capcom)",
+   {
+    "size": 40,
+    "band": true
+   }
+  ],
+  [
+   3,
    4,
-   "المصدر: كابكوم (Capcom) · اللقطات من اللعبة الأساسية",
+   "المصدر: Capcom · اللقطات: اللعبة الأساسية",
    {
     "size": 40,
     "band": true
    }
   ]
  ],
- "spoken": "ويتيح زي Leon استخدام سيف Dante في بعض الهجمات، بحسب Famitsu. وتحصل Grace على زي من فرقة BABYMETAL. يأتي الزيان ضمن Anniversary Edition التي تصدر يوم 19 مارس 2027.",
+ "spoken": "وفق Famitsu، يتيح الزي استخدام سيف Dante. وتحصل Grace على زي من فرقة BABYMETAL. يأتي الزيان ضمن Anniversary Edition. وتصدر النسخة يوم 19 مارس 2027.",
  "headline": "تعاون مع Devil May Cry\nفي Resident Evil Requiem",
  "hook_short": "زي Dante\nفي لعبة Requiem",
  "label": "رسمي",
@@ -174,11 +178,8 @@
  "jingle": "neon",
  "max_zoom": 2.0,
  "cover_subject": "Leon",
- "story_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5857780/bee43dda8aba00ff3d9a456d8d729b970f484fda/ss_bee43dda8aba00ff3d9a456d8d729b970f484fda.1920x1080.jpg?t=1797984029",
+ "story_image": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/ce217ca64dee563069b1279626518281e3002e90/live/2026-12-23/reel/re9-leon-dante-cover.jpg",
  "game_footage": false,
- "opener": {
-  "auto": true
- },
  "stills_reason": {
   "why": "no_footage",
   "tried": [
@@ -201,6 +202,14 @@
   "picture matches the lines": "yes: each costume on its line",
   "no graphic content in any shot": "yes: stretches viewed on a frame sheet"
  },
+ "sound": "neon",
+ "opener": {
+  "auto": true
+ },
+ "rerender": {
+  "reason": "factual_error",
+  "note": "v1 cover crop showed only the sword, no Leon; two sentences split across screens; the base game end slate ran under the date line"
+ },
  "text_fit": {
   "fitted": true,
   "result": "fixed"
@@ -208,37 +217,36 @@
  "stations": {
   "text_fit": {
    "result": "fixed",
-   "at": "2026-12-23T18:23:03Z",
-   "what": "lines 1-3: reading time: source «Famitsu» moved to the credit line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it; lines 1-3: source «Famitsu»: added to the credit"
+   "at": "2026-12-23T18:32:51Z",
+   "what": "lines 1-4: reading time: two whole clauses share one line; lines 1-4: reading time: a line is still short of its shots; the render lengthens the shot under it"
   },
   "sound": {
    "result": "pass",
-   "at": "2026-12-23T18:23:06Z"
+   "at": "2026-12-23T18:32:54Z"
   },
   "assets": {
    "result": "pass",
-   "at": "2026-12-23T18:23:06Z"
+   "at": "2026-12-23T18:32:54Z"
   }
  },
  "stations_log": [
   {
    "result": "fixed",
-   "at": "2026-12-23T18:23:03Z",
-   "what": "lines 1-3: reading time: source «Famitsu» moved to the credit line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it; lines 1-3: source «Famitsu»: added to the credit",
+   "at": "2026-12-23T18:32:51Z",
+   "what": "lines 1-4: reading time: two whole clauses share one line; lines 1-4: reading time: a line is still short of its shots; the render lengthens the shot under it",
    "station": "text_fit"
   },
   {
    "result": "pass",
-   "at": "2026-12-23T18:23:06Z",
+   "at": "2026-12-23T18:32:54Z",
    "station": "sound"
   },
   {
    "result": "pass",
-   "at": "2026-12-23T18:23:06Z",
+   "at": "2026-12-23T18:32:54Z",
    "station": "assets"
   }
  ],
- "sound": "neon",
  "sound_station": [
   {
    "result": "pass",
@@ -259,6 +267,12 @@
     "kind": "image",
     "date": "2026-12-14",
     "how": "last-modified"
+   },
+   {
+    "file": "re9-eos-trailer-us.mp4",
+    "kind": "video",
+    "date": "2024-10-12",
+    "how": "dated url"
    },
    {
     "file": "re9-launch-trailer-us.mp4",
