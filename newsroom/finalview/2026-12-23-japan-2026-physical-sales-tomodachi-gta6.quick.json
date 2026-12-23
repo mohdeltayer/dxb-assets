@@ -1,0 +1,38 @@
+{
+ "story": "2026-12-23-japan-2026-physical-sales-tomodachi-gta6.quick",
+ "state": "sent_back",
+ "rounds": [
+  {
+   "at": "2026-12-23T14:15:45Z",
+   "by": "helper-2026-12-23-japan-2026-physical-sales-tomodachi-gta6",
+   "file": "cards/quick/2026-12/2026-12-23-japan-2026-physical-sales-tomodachi-gta6.jpg",
+   "sha": "395df69e6086227311995c83ecb84e622fd16f38dcc76dd4dd5872b5d6cb627b",
+   "cap_hash": "55d6779db8ab917b55f175209043e66ae97a5ee976513a742459bbb5e3d8da36",
+   "believes": [
+    "A demo of Tomodachi Life: Living the Dream is available now (from the large 'Demo Available' banner on a picture dated 23 December 2026)",
+    "Tomodachi Life: Living the Dream topped Japan's 2026 physical game sales with about 1.6 million copies, followed by Rhythm Heaven Groove with about 1.1 million, and GTA VI was eighth (from the captions)",
+    "Nintendo is the source of this news (from the on-image line 'المصدر: نينتيندو (Nintendo)')"
+   ],
+   "faults": [
+    {
+     "kind": "unsupported",
+     "severity": "blocking",
+     "where": "cover",
+     "text": "'Demo Available' banner, large, top left of the only frame",
+     "why": "The source says nothing about a demo; it is about 2026 sales. A first-time viewer would believe a demo has just become available. It appears to be leftover promotional art; use key art without the banner or crop it out.",
+     "owner": "copy_edit"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "attribution",
+     "severity": "minor",
+     "where": "cover",
+     "text": "المصدر: نينتيندو (Nintendo)",
+     "why": "This is presumably the picture credit, but it reads as the story's source. The figures come from Famitsu via TheGamer, as the captions correctly say."
+    }
+   ],
+   "result": "sent_back"
+  }
+ ]
+}

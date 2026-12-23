@@ -6,7 +6,7 @@
  "story_class": "news",
  "built_by": "production-2",
  "render_lane": "server",
- "out": "cards/2026-12/warhounds-xbox-series-launch-direct-reel-v1.mp4",
+ "out": "cards/2026-12/warhounds-xbox-series-launch-direct-reel-v2.mp4",
  "footage": [
   {
    "file": "warhounds-release-gameplay.mp4",
@@ -19,7 +19,7 @@
  "shots": [
   [
    "warhounds-release-gameplay.mp4",
-   3.0,
+   27.0,
    3.0,
    [
     [
@@ -264,23 +264,32 @@
   "picture matches the lines": "yes: combat, squad and base shots"
  },
  "steam_app": 3929470,
- "text_fit": {
-  "fitted": true,
-  "result": "fixed"
+ "blocked_add": [
+  [
+   "warhounds-release-gameplay.mp4",
+   2.0,
+   7.0,
+   "blood pool on the road"
+  ]
+ ],
+ "cover_subject": "Warhounds soldier",
+ "cover_at": [
+  [
+   "warhounds-release-gameplay.mp4",
+   45.0
+  ]
+ ],
+ "opener": {
+  "cover_footage": true,
+  "cover_at": [
+   [
+    "warhounds-release-gameplay.mp4",
+    45.0
+   ]
+  ]
  },
- "stations": {
-  "text_fit": {
-   "result": "fixed",
-   "at": "2026-12-23T13:42:08Z",
-   "what": "lines 1-3: rewrapped"
-  }
- },
- "stations_log": [
-  {
-   "result": "fixed",
-   "at": "2026-12-23T13:42:08Z",
-   "what": "lines 1-3: rewrapped",
-   "station": "text_fit"
-  }
- ]
+ "rerender": {
+  "reason": "graphic",
+  "note": "v1 showed blood in the first body shot and its cover showed no face or head; that stretch is blocked"
+ }
 }
