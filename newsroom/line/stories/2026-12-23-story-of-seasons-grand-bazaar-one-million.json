@@ -97,7 +97,7 @@
    }
   ]
  },
- "job": null,
+ "job": "jobs/live/2026-12-23-story-of-seasons-grand-bazaar-one-million.json",
  "done": {
   "date": {
    "result": "pass",
@@ -110,18 +110,42 @@
    "note": "a session gate row of the last 2 hours stands",
    "at": "2026-12-23T02:16:14Z",
    "secs": 0.01
-  }
- },
- "inflight": {
+  },
   "template": {
-   "token": "2026-12-23T02:16:30Z",
-   "since": "2026-12-23T02:16:30Z"
+   "result": "pass",
+   "note": "story file and job built (slip.yml, 49 s)",
+   "at": "2026-12-23T02:17:50Z",
+   "secs": 80.31
+  },
+  "text_fit": {
+   "result": "pass",
+   "note": "",
+   "at": "2026-12-23T02:17:50Z",
+   "secs": 0.04
+  },
+  "assets": {
+   "result": "pass",
+   "note": "",
+   "at": "2026-12-23T02:17:50Z",
+   "secs": 0.16
+  },
+  "sound": {
+   "result": "pass",
+   "note": "",
+   "at": "2026-12-23T02:17:50Z",
+   "secs": 0.01
   }
  },
+ "inflight": {},
  "work": {},
  "stopped": null,
  "finished_at": null,
  "big": false,
  "first_report_at": "2026-12-23T01:11:00Z",
- "deadline": "2026-12-24T01:11:00Z"
+ "deadline": "2026-12-24T01:11:00Z",
+ "waiting": {
+  "station": "build",
+  "why": "the approval is void: a word changed after it was given (read again)",
+  "since": "2026-12-23T02:17:50Z"
+ }
 }
