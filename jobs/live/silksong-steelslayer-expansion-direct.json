@@ -6,7 +6,7 @@
  "story_class": "news",
  "built_by": "production-2",
  "render_lane": "server",
- "out": "cards/2026-12/silksong-steelslayer-expansion-direct-reel-v1.mp4",
+ "out": "cards/2026-12/silksong-steelslayer-expansion-direct-reel-v2.mp4",
  "footage": [
   {
    "file": "silksong-steelslayer-expansion-direct-ownart.jpg",
@@ -28,7 +28,7 @@
  "shots": [
   [
    "silksong-steelslayer-expansion-release-trailer.mp4",
-   3.25,
+   4.0,
    3.0,
    [
     [
@@ -51,7 +51,7 @@
   [
    "silksong-steelslayer-expansion-release-trailer.mp4",
    32.0,
-   1.4,
+   3.0,
    [
     [
      0.0,
@@ -62,7 +62,7 @@
   [
    "silksong-steelslayer-expansion-release-trailer.mp4",
    34.0,
-   4.6,
+   3.0,
    [
     [
      0.0,
@@ -72,7 +72,7 @@
   ],
   [
    "silksong-steelslayer-expansion-release-trailer.mp4",
-   38.0,
+   20.0,
    3.0,
    [
     [
@@ -154,7 +154,7 @@
   ]
  ],
  "spoken": "تضم التوسعة مواجهات زعماء جديدة وأدوات إضافية. ويؤلف كريستوفر لاركن موسيقاها الجديدة. وهي مجانية لجميع لاعبي اللعبة.",
- "headline": "توسعة Steelslayer المجانية\nستصدر Silksong في 2027",
+ "headline": "توسعة Steelslayer\nمجانية في 2027",
  "label": "رسمي",
  "chip": "رسمي",
  "game": "Hollow Knight: Silksong",
@@ -227,7 +227,7 @@
   ],
   [
    "silksong-steelslayer-expansion-release-trailer.mp4",
-   38.0,
+   20.0,
    "one stretch of the official trailer; its own cuts are part of it"
   ],
   [
@@ -264,7 +264,7 @@
   ],
   [
    "silksong-steelslayer-expansion-release-trailer.mp4",
-   38.0,
+   20.0,
    "showcase layout shows the whole frame"
   ],
   [
@@ -279,43 +279,6 @@
   ]
  ],
  "subject_person": false,
- "text_fit": {
-  "fitted": true,
-  "result": "fixed"
- },
- "stations": {
-  "text_fit": {
-   "result": "fixed",
-   "at": "2026-12-23T08:30:18Z",
-   "what": "«تصل» -> «ستصدر» (glossary: Release verbs); «وتصل» -> «وستصدر» (glossary: Release verbs)"
-  },
-  "sound": {
-   "result": "pass",
-   "at": "2026-12-23T08:30:23Z"
-  },
-  "assets": {
-   "result": "pass",
-   "at": "2026-12-23T08:30:23Z"
-  }
- },
- "stations_log": [
-  {
-   "result": "fixed",
-   "at": "2026-12-23T08:30:18Z",
-   "what": "«تصل» -> «ستصدر» (glossary: Release verbs); «وتصل» -> «وستصدر» (glossary: Release verbs)",
-   "station": "text_fit"
-  },
-  {
-   "result": "pass",
-   "at": "2026-12-23T08:30:23Z",
-   "station": "sound"
-  },
-  {
-   "result": "pass",
-   "at": "2026-12-23T08:30:23Z",
-   "station": "assets"
-  }
- ],
  "opener": {
   "auto": true
  },
@@ -342,5 +305,12 @@
    "dlc story: the item's own art from https://www.teamcherry.com.au/blog/holiday2026 (silksong-steelslayer-expansion-direct-ownart.jpg)"
   ],
   "secs": 1.1
+ },
+ "story_image": [
+  "https://cdn.akamai.steamstatic.com/steam/apps/1030300/library_hero_2x.jpg"
+ ],
+ "rerender": {
+  "reason": "unclear_text",
+  "note": "v1: the server cut the headline into a broken sentence and the cover used holiday art with another game's characters."
  }
 }
