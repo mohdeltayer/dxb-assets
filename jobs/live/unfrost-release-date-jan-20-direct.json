@@ -159,9 +159,9 @@
   "shooter",
   "horror"
  ],
- "hook": "موعد UNFROST\n20 يناير",
- "hook_short": "موعد UNFROST\n20 يناير",
- "opener_hook": "موعد UNFROST\n20 يناير",
+ "hook": "لعبة UNFROST\nتصدر 20 يناير",
+ "hook_short": "لعبة UNFROST\nتصدر 20 يناير",
+ "opener_hook": "لعبة UNFROST\nتصدر 20 يناير",
  "source": "المصدر: Nord Unit",
  "date": "2026-12-23",
  "theme": "stylized",
@@ -278,5 +278,9 @@
    "what": "lines 1-3: rewrapped",
    "station": "text_fit"
   }
- ]
+ ],
+ "rerender": {
+  "reason": "text",
+  "note": "cover hook did not open on an Arabic word; shortened"
+ }
 }
