@@ -1,0 +1,511 @@
+{
+ "name": "unfrost-release-date-jan-20-direct",
+ "out": "cards/2026-12/unfrost-release-date-jan-20-direct-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "no ledger search recorded: python3 newsroom/ledger.py find <words> --record 2026-12-23-unfrost-release-date-jan-20"
+  },
+  {
+   "stage": "build gate",
+   "detail": "story file: \"footage\" missing"
+  },
+  {
+   "stage": "build gate",
+   "detail": "story file: \"subject_person\" missing: null, or {\"name\", \"role\", \"photo_source\"} when a person is the subject (adv-20261111-person-stories-gate)"
+  },
+  {
+   "stage": "build gate",
+   "detail": "reel_check missing: fill newsroom/reel-check.md into the job as \"reel_check\""
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 0: unfrost-announcement-trailer.mp4 at 20.0 s: source text: match ited; source text: tart ofthe; no clean moment among 4 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 1: unfrost-announcement-trailer.mp4 at 8.0 s: black; no clear subject (92% empty); soft or blurred (1.8); source text: COOP ANTARCTIC HORROR FPS; source text: [text]; no clean moment among 4 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 2: unfrost-announcement-trailer.mp4 at 12.0 s: soft or blurred (1.9); soft or blurred (3.3); too dark; no clean moment among 4 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 3: unfrost-announcement-trailer.mp4 at 26.0 s: no clear subject (69% empty); source text: LOCKED LOCKED [text]; source text: match MESSAGE estat match; too dark; no clean moment among 4 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 4: unfrost-announcement-trailer.mp4 at 30.0 s: soft or blurred (3.7); source text: NEW MESSAGE BUDGET TEAM; too dark; no clean moment among 4 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 5: unfrost-announcement-trailer.mp4 at 45.0 s: source text: [text]; no clean moment among 4 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 6: unfrost-announcement-trailer.mp4 at 54.0 s: no clear subject (100% empty); soft or blurred (2.2); source text: JIN terest; washed out; no clean moment among 0 candidates, kept"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 0,
+   "step": "frames",
+   "why": "kept: source text: match ited; source text: tart ofthe"
+  },
+  {
+   "kind": "picture",
+   "slot": 1,
+   "step": "frames",
+   "why": "kept: black; no clear subject (92% empty); soft or blurred (1.8); source text: COOP ANTARCTIC HORROR FPS; source text: [text]"
+  },
+  {
+   "kind": "picture",
+   "slot": 2,
+   "step": "frames",
+   "why": "kept: soft or blurred (1.9); soft or blurred (3.3); too dark"
+  },
+  {
+   "kind": "picture",
+   "slot": 3,
+   "step": "frames",
+   "why": "kept: no clear subject (69% empty); source text: LOCKED LOCKED [text]; source text: match MESSAGE estat match; too dark"
+  },
+  {
+   "kind": "picture",
+   "slot": 4,
+   "step": "frames",
+   "why": "kept: soft or blurred (3.7); source text: NEW MESSAGE BUDGET TEAM; too dark"
+  },
+  {
+   "kind": "picture",
+   "slot": 5,
+   "step": "frames",
+   "why": "kept: source text: [text]"
+  },
+  {
+   "kind": "picture",
+   "slot": 6,
+   "step": "frames",
+   "why": "kept: no clear subject (100% empty); soft or blurred (2.2); source text: JIN terest; washed out"
+  },
+  {
+   "kind": "sound",
+   "slot": "reel",
+   "step": "d",
+   "why": "audio split not applied (music stem not clean (leftover 6.0% > 5.0%)) on a trailer track under 5 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or o"
+  }
+ ],
+ "job_to_pass_min": 7.6,
+ "at": "2026-12-23T09:50:15Z",
+ "findings": [],
+ "notes": [
+  "length 19.1 s before the end card (target 12 to 20 s)",
+  "render_job: audio split: not applied, audio as rendered; reason music stem not clean (leftover 6.0% > 5.0%); music_pct 68.6; leak_pct 6.0; cache {'hit': 0, 'miss': 2}; separate_secs 9.1; secs 11.9",
+  "render_job: audio split fallback: our bed (audio split not applied (music stem not clean (leftover 6.0% > 5.0%)) on a trailer track under 5 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or our bed.); bed:neon",
+  "render_job: lifeless: {\"score\": 9.8, \"still_share\": 0.115, \"longest_still\": 1.1, \"cuts_per_10s\": 4.0, \"held_under_text\": 0.0, \"secs\": 20.0, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+ ],
+ "autofixed": [
+  {
+   "where": "shot 3",
+   "rule": "subject_cut",
+   "what": "focus [[0.0, 0.5]] to 0.65: the subject stays inside the window",
+   "before": [
+    "unfrost-announcement-trailer.mp4",
+    26.0,
+    3.0,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   "after": [
+    "unfrost-announcement-trailer.mp4",
+    26.0,
+    3.0,
+    0.65
+   ]
+  },
+  {
+   "where": "shot 5",
+   "rule": "subject_cut",
+   "what": "focus [[0.0, 0.5]] to 0.24: the subject stays inside the window",
+   "before": [
+    "unfrost-announcement-trailer.mp4",
+    45.0,
+    3.0,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   "after": [
+    "unfrost-announcement-trailer.mp4",
+    45.0,
+    3.0,
+    0.24
+   ]
+  }
+ ],
+ "job_sha": "50a9b37ba3688deac8fc171846d5ffc17b7ce56a",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 0.56,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": 1.78,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/unfrost-release-date-jan-20-direct-look-1.jpg",
+  "cards/2026-12/unfrost-release-date-jan-20-direct-look-2.jpg",
+  "cards/2026-12/unfrost-release-date-jan-20-direct-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:neon (trailer sound refused: music stem not clean (leftover 6.0% > 5.0%))",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "pass",
+   "what": ""
+  }
+ },
+ "job_path": "jobs/done/unfrost-release-date-jan-20-direct.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.18,
+  "fetch": 0.44,
+  "shots": 0.41,
+  "checks": 1.79,
+  "render": 3.08,
+  "after": 0.61,
+  "job": 6.33
+ },
+ "job_after_autofix": {
+  "name": "unfrost-release-date-jan-20-direct",
+  "story": "2026-12-23-unfrost-release-date-jan-20",
+  "footage_source": "steam:3377450",
+  "kind_news": "news",
+  "story_class": "announcement",
+  "built_by": "production-2",
+  "render_lane": "server",
+  "out": "cards/2026-12/unfrost-release-date-jan-20-direct-reel-v1.mp4",
+  "footage": [
+   {
+    "file": "unfrost-announcement-trailer.mp4",
+    "steam": 3377450,
+    "trailer": "Unfrost - Announcement Trailer",
+    "start": 0,
+    "seconds": 69,
+    "trailer_id": "3377450"
+   }
+  ],
+  "shots": [
+   [
+    "unfrost-announcement-trailer.mp4",
+    20.0,
+    2.0,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "unfrost-announcement-trailer.mp4",
+    8.0,
+    3.0,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "unfrost-announcement-trailer.mp4",
+    12.0,
+    3.0,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "unfrost-announcement-trailer.mp4",
+    26.0,
+    3.0,
+    0.65
+   ],
+   [
+    "unfrost-announcement-trailer.mp4",
+    30.0,
+    3.0,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "unfrost-announcement-trailer.mp4",
+    45.0,
+    3.0,
+    0.24
+   ],
+   [
+    "unfrost-announcement-trailer.mp4",
+    54.0,
+    4.0,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ]
+  ],
+  "lines": [
+   [
+    1,
+    3,
+    [
+     [
+      "يتعاون فيها ما يصل إلى 4 لاعبين\nفي القارة القطبية الجنوبية.",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    3,
+    5,
+    [
+     [
+      "يجمع الفريق الأدلة\nويتحمل الظروف القاسية.",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    5,
+    7,
+    [
+     [
+      "ثم يجهز ضربة نووية\nوينسحب قبل وقوعها.",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    7,
+    "المصدر: Nord Unit",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ],
+  "spoken": "يتعاون فيها ما يصل إلى 4 لاعبين في القارة القطبية الجنوبية. يجمع الفريق الأدلة ويتحمل الظروف القاسية. ثم يجهز ضربة نووية وينسحب قبل وقوعها.",
+  "headline": "لعبة UNFROST\nتصدر يوم 20 يناير 2027",
+  "label": "رسمي",
+  "chip": "رسمي",
+  "game": "UNFROST",
+  "game_short": "UNFROST",
+  "game_key": "unfrost",
+  "game_aliases": [
+   "UNFROST"
+  ],
+  "genre": [
+   "shooter",
+   "horror"
+  ],
+  "hook": "لعبة UNFROST\nتصدر 20 يناير",
+  "hook_short": "لعبة UNFROST\nتصدر 20 يناير",
+  "opener_hook": "لعبة UNFROST\nتصدر 20 يناير",
+  "source": "المصدر: Nord Unit",
+  "date": "2026-12-23",
+  "theme": "stylized",
+  "style": "lines",
+  "template": "trailer",
+  "skin": "house",
+  "cut": false,
+  "track": [
+   "unfrost-announcement-trailer.mp4",
+   20.0
+  ],
+  "track_from_first_shot": true,
+  "event_art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3377450/library_hero_2x.jpg",
+  "layout": "showcase",
+  "showcase_bg": "blur",
+  "showcase_fit": "full",
+  "showcase_rows": 3,
+  "head_size": 76,
+  "story_blocks": true,
+  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+  "decision_log": {
+   "shots": "clean stretches of the Steam announcement trailer; title cards, studio logo and end card left out",
+   "source": "direct job by p2-reel"
+  },
+  "cut_ok": [
+   [
+    "unfrost-announcement-trailer.mp4",
+    20.0,
+    "one stretch of the official trailer; its own cuts are part of it"
+   ],
+   [
+    "unfrost-announcement-trailer.mp4",
+    8.0,
+    "one stretch of the official trailer; its own cuts are part of it"
+   ],
+   [
+    "unfrost-announcement-trailer.mp4",
+    12.0,
+    "one stretch of the official trailer; its own cuts are part of it"
+   ],
+   [
+    "unfrost-announcement-trailer.mp4",
+    26.0,
+    "one stretch of the official trailer; its own cuts are part of it"
+   ],
+   [
+    "unfrost-announcement-trailer.mp4",
+    30.0,
+    "one stretch of the official trailer; its own cuts are part of it"
+   ],
+   [
+    "unfrost-announcement-trailer.mp4",
+    45.0,
+    "one stretch of the official trailer; its own cuts are part of it"
+   ],
+   [
+    "unfrost-announcement-trailer.mp4",
+    54.0,
+    "one stretch of the official trailer; its own cuts are part of it"
+   ]
+  ],
+  "frame_ok": [
+   [
+    "unfrost-announcement-trailer.mp4",
+    20.0,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "unfrost-announcement-trailer.mp4",
+    8.0,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "unfrost-announcement-trailer.mp4",
+    12.0,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "unfrost-announcement-trailer.mp4",
+    26.0,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "unfrost-announcement-trailer.mp4",
+    30.0,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "unfrost-announcement-trailer.mp4",
+    45.0,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "unfrost-announcement-trailer.mp4",
+    54.0,
+    "showcase layout shows the whole frame"
+   ]
+  ],
+  "text_fit": {
+   "fitted": true,
+   "result": "fixed"
+  },
+  "stations": {
+   "text_fit": {
+    "result": "fixed",
+    "at": "2026-12-23T09:41:33Z",
+    "what": "lines 1-3: rewrapped"
+   },
+   "sound": {
+    "result": "pass",
+    "at": "2026-12-23T09:43:46Z"
+   },
+   "assets": {
+    "result": "pass",
+    "at": "2026-12-23T09:43:46Z"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "fixed",
+    "at": "2026-12-23T09:41:33Z",
+    "what": "lines 1-3: rewrapped",
+    "station": "text_fit"
+   },
+   {
+    "result": "pass",
+    "at": "2026-12-23T09:43:46Z",
+    "station": "sound"
+   },
+   {
+    "result": "pass",
+    "at": "2026-12-23T09:43:46Z",
+    "station": "assets"
+   }
+  ],
+  "rerender": {
+   "reason": "text",
+   "note": "cover hook did not open on an Arabic word; shortened"
+  },
+  "opener": {
+   "auto": true
+  },
+  "jingle": "neon",
+  "sound": "neon",
+  "sound_station": [
+   {
+    "result": "pass",
+    "what": ""
+   }
+  ],
+  "max_zoom": 2.0,
+  "freshness": {
+   "assets": [
+    {
+     "file": "unfrost-announcement-trailer.mp4",
+     "kind": "video",
+     "date": "2026-07-08",
+     "how": "steam upload stamp"
+    }
+   ],
+   "latest_release": "2027-01-20",
+   "actions": [],
+   "secs": 0.9
+  }
+ }
+}
