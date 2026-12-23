@@ -1,6 +1,6 @@
 {
  "story": "2026-12-23-truck-simulator-ps5-ports-2027-hope",
- "state": "approved",
+ "state": "sent_back",
  "rounds": [
   {
    "at": "2026-12-23T18:10:42Z",
@@ -19,14 +19,45 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-23T19:34:58Z",
+   "by": "a6eb7f9f1008b0481",
+   "hash_read": "3f6ab9a66b7a96af829edfa6c1c01fa4e292c9dbc37959accf800211c26692d2",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "line1",
+     "text": "لإصدار اللعبتين على PS5",
+     "why": "العنوان على الشاشة وhook_short يذكران لعبة واحدة فقط (محاكي Euro Truck)، ثم تقول الأسطر «اللعبتين» و«صدورهما» و«نقلهما» دون أن تُسمّى لعبة ثانية. لا يعرف المشاهد أن American Truck Simulator مشمولة (المصدر: American Truck Simulator and Euro Truck Simulator 2). يجب تسمية اللعبتين قبل الإشارة إليهما بالمثنى أو معه."
+    },
+    {
+     "kind": "meaning",
+     "field": "spoken",
+     "text": "لإصدار اللعبتين على PS5",
+     "why": "النص المنطوق لا يسمّي أي لعبة إطلاقًا ويبدأ بـ«اللعبتين»، فلا يعرف المستمع ما هما، ولا ترد American Truck Simulator في أي نص على الشاشة."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-23T19:35:17Z",
+   "by": "a400a45cff2980ae3",
+   "hash_read": "25e84e8e74ef3b2a7b711e110ec3f81aa228a5fdb5a6f709e3a43b0dff44653c",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "repeat",
+     "field": "spoken",
+     "text": "لم تحدد SCS Software موعدًا لمحاكيَي Euro Truck وAmerican Truck على PS5.",
+     "why": "the first line repeats the headline (Euro Truck على PS5): it gives the next fact (who said it, what changes, what is not confirmed)"
+    }
+   ],
+   "result": "sent_back"
   }
  ],
- "approval": {
-  "id": "ce-3d007dcee2b0",
-  "hash": "3d007dcee2b064978b5e5593660634f2f70bc45a0282c44f036ae6b50b879054",
-  "at": "2026-12-23T19:22:24Z",
-  "by": "a1ee91965bd655811",
-  "round": 2
- },
  "event": "other"
 }
