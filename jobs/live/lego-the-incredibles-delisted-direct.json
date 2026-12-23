@@ -170,7 +170,7 @@
  ],
  "spoken": "لم يعد شراؤها رقميًا ممكنًا، بعد سحبها دون إعلان مسبق. من اشتراها سابقًا يمكنه تنزيلها من مكتبته. والنسخ المادية لا تتأثر، ولم تعلن وارنر براذرز السبب.",
  "headline": "حذف مفاجئ للعبة LEGO The Incredibles",
- "hook_short": "حُذفت من المتاجر\nLEGO The Incredibles",
+ "hook_short": "حُذفت من المتاجر\nلعبة Incredibles",
  "label": "تقرير",
  "chip": "تقرير",
  "game": "LEGO The Incredibles",
@@ -224,8 +224,8 @@
   "picture matches the lines": "yes",
   "no graphic content in any shot": "yes: frame sheet viewed"
  },
- "hook": "حُذفت من المتاجر\nLEGO The Incredibles",
- "opener_hook": "حُذفت من المتاجر\nLEGO The Incredibles",
+ "hook": "حُذفت من المتاجر\nلعبة Incredibles",
+ "opener_hook": "حُذفت من المتاجر\nلعبة Incredibles",
  "cover_in_video": false,
  "bed_reason": "news read over footage of an older trailer; the story is not the trailer itself",
  "text_fit": {
@@ -246,5 +246,13 @@
    "what": "cover hook: no form fits two lines by the estimate; the cover's own font check decides",
    "station": "text_fit"
   }
- ]
+ ],
+ "game_aliases": [
+  "LEGO Incredibles",
+  "Incredibles"
+ ],
+ "rerender": {
+  "reason": "cover hook did not fit",
+  "note": "shorter hook_short"
+ }
 }
