@@ -2155,7 +2155,9 @@ def _build(job, upath, video, resolved=None):
                                    ' | frames: ' + ('; '.join(why[:4]) or 'none read'))
             print('opener: cover fallback: designed (the logo on our ground, rung 4)', flush=True)
         elif not split and not ka_pick and not any(p[5]['ok'] for p in picks):   # rule 6: no frame passes, the official key art
-            for k_, art in enumerate(FP.keyart(job, upath)[:3]):
+            named = [os.path.join(upath, c[0]) for c in (opt.get('cover_at') or []) if hf and os.path.exists(os.path.join(upath, c[0]))
+                     and c[0].lower().endswith(('.png', '.jpg'))]      # hook first: the picture the job names, never another
+            for k_, art in enumerate((named or FP.keyart(job, upath))[:3]):
                 art = FP.unbar(art)
                 iw, ih = Image.open(art).size
                 ww = min(1.0, ih * W / H / iw)      # a logo is part of key art: no text rule, the subject whole
