@@ -62,3 +62,15 @@ and horns, inside the frame. These covers also had two rounds of review, so a li
 - Games with no Steam page need their own source of official pictures (the publisher's page or the Reel's own footage).
 - Where `choice.json` travels: the desk's existing slip is the natural place, so no new permission is needed.
 - Breaking stories may be too fast for it. They would keep today's cover.
+
+## What replay 17 measured (23 Dec 2026)
+
+100 stories the kit never saw, one per game, chosen once by fresh viewers who never saw a finished cover. The choice now
+names the four edges of the whole head and the kit refuses a picture that cannot show it whole.
+
+- 54 covers were made. On target: 36 (67%) and 35 (65%) in two viewings; with the logo fallback 48 (89%) and 46 (85%).
+- 46 stories got no cover: 33 headlines did not fit (replay 16 had headlines written short by hand), 11 had no official
+  picture source, 1 picture was refused with no logo, 1 had no logo.
+- 14 of the 42 picture covers show cut game titles or other text from the art, which breaks the house rule on readable
+  text. The viewing brief does not ask about it. Without those covers, 25 and 24 of 54 are on target (46%, 44%).
+- 7 choices were refused because the chooser's fit check did not test the `bottom` limit and the kit did.
