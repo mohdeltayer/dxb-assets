@@ -9994,7 +9994,8 @@
    },
    "reel": {
     "slot": "2026-12-23T11:30:00Z",
-    "state": "published"
+    "state": "published",
+    "via": "buffer"
    }
   },
   "note": "reel live 2026-12-23T11:30:58Z (was: scheduled)",
@@ -10006,12 +10007,12 @@
    },
    {
     "kind": "reel",
-    "published_at": "2026-12-23T12:28:18Z"
+    "published_at": "2026-12-23T12:42:00Z"
    }
   ],
   "published_at": "2026-12-23T11:20:15Z",
   "quick_at": "2026-12-23T11:20:15Z",
-  "reel_at": "2026-12-23T12:28:18Z",
+  "reel_at": "2026-12-23T12:42:00Z",
   "since": "2026-12-23T11:30:58Z",
   "slot": "2026-12-23T11:30:00Z",
   "state": "published"
@@ -10164,8 +10165,23 @@
  },
  "2026-12-23-hollow-knight-silksong-steelslayer-expansion-teaser": {
   "commission": "reel",
-  "since": "2026-12-23T06:09:22Z",
-  "state": "building"
+  "forms": {
+   "reel": {
+    "state": "published",
+    "via": "buffer"
+   }
+  },
+  "note": "reel live 2026-12-23T12:30:00Z (was: building)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-23T12:42:00Z"
+   }
+  ],
+  "published_at": "2026-12-23T12:42:00Z",
+  "reel_at": "2026-12-23T12:42:00Z",
+  "since": "2026-12-23T12:30:00Z",
+  "state": "published"
  },
  "2026-12-23-honkai-star-rail-4-8-launch-day": {
   "commission": "quick",
@@ -10358,13 +10374,22 @@
   "forms": {
    "reel": {
     "slot": "2026-12-23T12:00:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-23T12:00:00Z (was: building)",
-  "since": "2026-12-23T09:42:12Z",
+  "note": "reel live 2026-12-23T12:00:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-23T12:42:00Z"
+   }
+  ],
+  "published_at": "2026-12-23T12:42:00Z",
+  "reel_at": "2026-12-23T12:42:00Z",
+  "since": "2026-12-23T12:00:00Z",
   "slot": "2026-12-23T12:00:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-23-kenkaku-dochu-in-development": {
   "commission": "quick",
@@ -11483,7 +11508,7 @@
   "state": "published"
  },
  "2026-12-23-spider-man-miles-morales-18-million-alinea": {
-  "commission": "quick",
+  "commission": "reel",
   "forms": {
    "quick": {
     "slot": "2026-12-23T16:40:00+04:00",
