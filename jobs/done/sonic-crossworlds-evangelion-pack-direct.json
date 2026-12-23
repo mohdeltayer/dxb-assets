@@ -28,7 +28,7 @@
  "opener_hook": "حزمة EVANGELION\nفي Sonic Racing",
  "source": "المصدر: Gematsu",
  "date": "2026-12-23",
- "out": "cards/2026-12/sonic-crossworlds-evangelion-pack-direct-reel-v2.mp4",
+ "out": "cards/2026-12/sonic-crossworlds-evangelion-pack-direct-reel-v3.mp4",
  "texts": {
   "x": "تقرير: تصدر حزمة EVANGELION للعبة Sonic Racing: CrossWorlds يوم 13 يناير 2027، وتضيف Rei Ayanami وAsuka Shikinami Langley ومضمار Tokyo-III، وتدخل أيضًا ضمن Season Pass Two، بحسب Gematsu.",
   "threads": "تقرير: تصدر حزمة EVANGELION للعبة Sonic Racing: CrossWorlds يوم 13 يناير 2027، وتضيف Rei Ayanami وAsuka Shikinami Langley ومضمار Tokyo-III، وتدخل أيضًا ضمن Season Pass Two، بحسب Gematsu.\n\nالمصدر: Gematsu\nhttps://www.gematsu.com/2026/12/sonic-racing-crossworlds-dlc-evangelion-pack-launches-january-13-2027",
@@ -162,20 +162,12 @@
  ],
  "track_from_first_shot": true,
  "opener": {
-  "cover_footage": true,
-  "cover_at": [
-   [
-    "2026-12-23-sonic-racing-crossworlds-evangelion-pack-jan-13-launch.mp4",
-    36.0
-   ]
-  ]
+  "auto": true
  },
- "cover_at": [
-  [
-   "2026-12-23-sonic-racing-crossworlds-evangelion-pack-jan-13-launch.mp4",
-   36.0
-  ]
- ],
+ "rerender": {
+  "reason": "factual_error",
+  "note": "v2 cover fell back to key art showing a guest character who is not part of this story; v3 returns to the automatic cover of v1"
+ },
  "layout": "showcase",
  "showcase_reason": "default layout: opening card, then the trailer at 16:9 with the text in the bands",
  "showcase_bg": "blur",
@@ -219,22 +211,22 @@
  "stations": {
   "sound": {
    "result": "pass",
-   "at": "2026-12-23T06:35:30Z"
+   "at": "2026-12-23T06:49:44Z"
   },
   "assets": {
    "result": "pass",
-   "at": "2026-12-23T06:35:31Z"
+   "at": "2026-12-23T06:49:45Z"
   }
  },
  "stations_log": [
   {
    "result": "pass",
-   "at": "2026-12-23T06:35:30Z",
+   "at": "2026-12-23T06:49:44Z",
    "station": "sound"
   },
   {
    "result": "pass",
-   "at": "2026-12-23T06:35:31Z",
+   "at": "2026-12-23T06:49:45Z",
    "station": "assets"
   }
  ],

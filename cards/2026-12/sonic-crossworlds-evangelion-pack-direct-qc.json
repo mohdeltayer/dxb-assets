@@ -1,6 +1,6 @@
 {
  "name": "sonic-crossworlds-evangelion-pack-direct",
- "out": "cards/2026-12/sonic-crossworlds-evangelion-pack-direct-reel-v2.mp4",
+ "out": "cards/2026-12/sonic-crossworlds-evangelion-pack-direct-reel-v3.mp4",
  "verdict": "pass",
  "warnings": [
   {
@@ -143,7 +143,7 @@
   }
  ],
  "job_to_pass_min": 7.5,
- "at": "2026-12-23T06:41:50Z",
+ "at": "2026-12-23T06:56:01Z",
  "findings": [],
  "notes": [
   "first frame: shot 0 2026-12-23-sonic-racing-crossworlds-evangelion-pack-jan-13-launch.mp4 starts at 0.0 s, the video at 2.49 s; its first 2.49 s are lost",
@@ -154,8 +154,8 @@
   "first frame: shot 5 2026-12-23-sonic-racing-crossworlds-evangelion-pack-jan-13-launch.mp4 starts at 0.0 s, the video at 2.49 s; its first 2.49 s are lost",
   "length 22.1 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
   "pace: nothing changes for 8.9 s at 7.2 (change every 4 s)",
-  "render_job: audio split: applied; music_pct 90.5; leak_pct 0.3; cache {'hit': 1, 'miss': 4}; separate_secs 7.8; secs 12.2",
-  "render_job: lifeless: {\"score\": 14.4, \"still_share\": 0.098, \"longest_still\": 2.4, \"cuts_per_10s\": 11.43, \"held_under_text\": 0.0, \"secs\": 24.5, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+  "render_job: audio split: applied; music_pct 90.5; leak_pct 0.3; cache {'hit': 5, 'miss': 0}; separate_secs 2.6; secs 4.4",
+  "render_job: lifeless: {\"score\": 5.5, \"still_share\": 0.039, \"longest_still\": 0.9, \"cuts_per_10s\": 12.17, \"held_under_text\": 0.0, \"secs\": 23.0, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
  ],
  "autofixed": [
   {
@@ -174,8 +174,8 @@
    "what": "2026-12-23-sonic-racing-crossworlds-evangelion-pack-jan-13-launch.mp4 at 56.85 s for 2.3 s, focus 0.5 (shortened from 3.2 s: no free clean stretch that long)"
   }
  ],
- "job_sha": "24c22ce58b92e6b5aaad674e01128b303ae7d085",
- "dispatches": 3,
+ "job_sha": "154c2f32a1c4d8499aaf951131a6c9a2dd30e001",
+ "dispatches": 4,
  "source_summary": {
   "min_height": 1080,
   "max_zoom": 0.56,
@@ -218,14 +218,13 @@
  "job_path": "jobs/done/sonic-crossworlds-evangelion-pack-direct.json",
  "stage_minutes": {
   "queue": 0.03,
-  "setup": 0.17,
+  "setup": 0.15,
   "fetch": 0.22,
-  "shots": 0.42,
+  "shots": 0.41,
   "checks": 1.82,
-  "render": 3.1,
-  "after": 0.63,
-  "upload": 0.05,
-  "job": 6.18
+  "render": 3.07,
+  "after": 0.62,
+  "job": 6.17
  },
  "job_after_autofix": {
   "name": "sonic-crossworlds-evangelion-pack-direct",
@@ -257,7 +256,7 @@
   "opener_hook": "حزمة EVANGELION\nفي Sonic Racing",
   "source": "المصدر: Gematsu",
   "date": "2026-12-23",
-  "out": "cards/2026-12/sonic-crossworlds-evangelion-pack-direct-reel-v2.mp4",
+  "out": "cards/2026-12/sonic-crossworlds-evangelion-pack-direct-reel-v3.mp4",
   "texts": {
    "x": "تقرير: تصدر حزمة EVANGELION للعبة Sonic Racing: CrossWorlds يوم 13 يناير 2027، وتضيف Rei Ayanami وAsuka Shikinami Langley ومضمار Tokyo-III، وتدخل أيضًا ضمن Season Pass Two، بحسب Gematsu.",
    "threads": "تقرير: تصدر حزمة EVANGELION للعبة Sonic Racing: CrossWorlds يوم 13 يناير 2027، وتضيف Rei Ayanami وAsuka Shikinami Langley ومضمار Tokyo-III، وتدخل أيضًا ضمن Season Pass Two، بحسب Gematsu.\n\nالمصدر: Gematsu\nhttps://www.gematsu.com/2026/12/sonic-racing-crossworlds-dlc-evangelion-pack-launches-january-13-2027",
@@ -391,20 +390,12 @@
   ],
   "track_from_first_shot": true,
   "opener": {
-   "cover_footage": true,
-   "cover_at": [
-    [
-     "2026-12-23-sonic-racing-crossworlds-evangelion-pack-jan-13-launch.mp4",
-     36.0
-    ]
-   ]
+   "auto": true
   },
-  "cover_at": [
-   [
-    "2026-12-23-sonic-racing-crossworlds-evangelion-pack-jan-13-launch.mp4",
-    36.0
-   ]
-  ],
+  "rerender": {
+   "reason": "factual_error",
+   "note": "v2 cover fell back to key art showing a guest character who is not part of this story; v3 returns to the automatic cover of v1"
+  },
   "layout": "showcase",
   "showcase_reason": "default layout: opening card, then the trailer at 16:9 with the text in the bands",
   "showcase_bg": "blur",
@@ -448,22 +439,22 @@
   "stations": {
    "sound": {
     "result": "pass",
-    "at": "2026-12-23T06:35:30Z"
+    "at": "2026-12-23T06:49:44Z"
    },
    "assets": {
     "result": "pass",
-    "at": "2026-12-23T06:35:31Z"
+    "at": "2026-12-23T06:49:45Z"
    }
   },
   "stations_log": [
    {
     "result": "pass",
-    "at": "2026-12-23T06:35:30Z",
+    "at": "2026-12-23T06:49:44Z",
     "station": "sound"
    },
    {
     "result": "pass",
-    "at": "2026-12-23T06:35:31Z",
+    "at": "2026-12-23T06:49:45Z",
     "station": "assets"
    }
   ],
