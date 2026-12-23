@@ -96,7 +96,8 @@ def frame(job, t, lay=None):
     y0, y1 = lay['top'] - 30, BOTTOM + 25                   # full strength between; soft above and below
     col = Image.new('L', (1, H), 0)
     foot = (spec(job) or {}).get('shade') == 'foot'         # a bright picture: the shade runs to the picture's foot with a
-    fade = 240 if foot else 180                             # longer fade, or it reads as a grey bar (Zelda, 23 Dec 2026)
+    fade = 420 if foot else 180                             # long fade and lighter, or it reads as a grey bar (Zelda, 23 Dec)
+    peak *= (0.55 + 0.33 * ease(t / 0.45)) if foot else 1   # 0.22 on the grid tile, 0.70 under the white line
     for y in range(H):
         u = (1.0 if y0 <= y and (foot or y <= y1) else 1 - (y0 - y) / fade if y < y0 else 1 - (y - y1) / 180)
         u = max(0.0, u)
