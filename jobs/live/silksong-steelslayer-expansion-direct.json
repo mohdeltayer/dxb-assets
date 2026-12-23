@@ -6,16 +6,8 @@
  "story_class": "news",
  "built_by": "production-2",
  "render_lane": "server",
- "out": "cards/2026-12/silksong-steelslayer-expansion-direct-reel-v2.mp4",
+ "out": "cards/2026-12/silksong-steelslayer-expansion-direct-reel-v3.mp4",
  "footage": [
-  {
-   "file": "silksong-steelslayer-expansion-direct-ownart.jpg",
-   "url": "http://static1.squarespace.com/static/606d4deb4db8c15ea53b3624/606d51e7b9917d54cb7b9581/6b2b4c52ab03ca10c99399ea/1798003181931/blog_thumb.jpg?format=1500w",
-   "kind": "keyart",
-   "subject": true,
-   "from": "https://www.teamcherry.com.au/blog/holiday2026",
-   "credit": "صورة رسمية من صفحة الخبر"
-  },
   {
    "file": "silksong-steelslayer-expansion-release-trailer.mp4",
    "steam": 1030300,
@@ -23,6 +15,12 @@
    "start": 0,
    "seconds": 95,
    "trailer_id": "1030300"
+  },
+  {
+   "file": "silksong-hornet-library-hero.jpg",
+   "url": "https://cdn.akamai.steamstatic.com/steam/apps/1030300/library_hero_2x.jpg",
+   "kind": "keyart",
+   "subject": true
   }
  ],
  "shots": [
@@ -154,7 +152,7 @@
   ]
  ],
  "spoken": "تضم التوسعة مواجهات زعماء جديدة وأدوات إضافية. ويؤلف كريستوفر لاركن موسيقاها الجديدة. وهي مجانية لجميع لاعبي اللعبة.",
- "headline": "لعبة Silksong\nتوسعة Steelslayer\nمجانية في 2027",
+ "headline": "توسعة Steelslayer\nمجانية في 2027",
  "label": "رسمي",
  "chip": "رسمي",
  "game": "Hollow Knight: Silksong",
@@ -314,34 +312,8 @@
   "https://cdn.akamai.steamstatic.com/steam/apps/1030300/library_hero_2x.jpg"
  ],
  "rerender": {
-  "reason": "unclear_text",
-  "note": "v1: the server cut the headline into a broken sentence and the cover used holiday art with another game's characters."
+  "reason": "wrong_subject",
+  "note": "v2 cover used Team Cherry holiday art led by another game's character, with Hornet cropped. Cover now the official Silksong library art."
  },
- "text_fit": {
-  "fitted": true,
-  "result": "pass"
- },
- "stations": {
-  "text_fit": {
-   "result": "pass",
-   "at": "2026-12-23T08:40:41Z"
-  },
-  "assets": {
-   "result": "pass",
-   "at": "2026-12-23T08:40:47Z"
-  }
- },
- "stations_log": [
-  {
-   "result": "pass",
-   "at": "2026-12-23T08:40:41Z",
-   "station": "text_fit"
-  },
-  {
-   "result": "pass",
-   "at": "2026-12-23T08:40:47Z",
-   "station": "assets"
-  }
- ],
  "distinct_pictures": 0
 }
