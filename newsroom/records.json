@@ -3845,12 +3845,12 @@
   "published": [
    {
     "kind": "quick",
-    "published_at": "2026-12-22T15:30:00Z",
+    "published_at": "2026-12-23T11:05:51Z",
     "via": "buffer"
    }
   ],
-  "published_at": "2026-12-22T15:30:00Z",
-  "quick_at": "2026-12-22T15:30:00Z",
+  "published_at": "2026-12-23T11:05:51Z",
+  "quick_at": "2026-12-23T11:05:51Z",
   "since": "2026-12-22T15:30:00Z",
   "slot": "2026-12-22T19:30:00+04:00",
   "state": "published"
@@ -8259,12 +8259,12 @@
   "published": [
    {
     "kind": "quick",
-    "published_at": "2026-12-22T15:40:00Z",
+    "published_at": "2026-12-23T11:15:07Z",
     "via": "buffer"
    }
   ],
-  "published_at": "2026-12-22T15:40:00Z",
-  "quick_at": "2026-12-22T15:40:00Z",
+  "published_at": "2026-12-23T11:15:07Z",
+  "quick_at": "2026-12-23T11:15:07Z",
   "since": "2026-12-22T15:40:00Z",
   "slot": "2026-12-22T19:40:00+04:00",
   "state": "published"
@@ -9489,18 +9489,36 @@
   "forms": {
    "quick": {
     "slot": "2026-12-23T15:18:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-23T15:18:00+04:00 (was: building)",
-  "since": "2026-12-23T11:10:58Z",
+  "note": "quick live 2026-12-23T11:18:12Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T11:18:12Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T11:18:12Z",
+  "quick_at": "2026-12-23T11:18:12Z",
+  "since": "2026-12-23T11:18:12Z",
   "slot": "2026-12-23T15:18:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-23-baldurs-gate-3-15-console-mods": {
   "commission": "quick",
-  "since": "2026-12-23T11:12:53Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T15:37:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-23T15:37:00+04:00 (was: building)",
+  "since": "2026-12-23T11:20:01Z",
+  "slot": "2026-12-23T15:37:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-23-bookoff-top-selling-games-2026": {
   "commission": "quick",
@@ -9603,8 +9621,16 @@
  },
  "2026-12-23-cleanup-crew-stadium-release-date": {
   "commission": "quick",
-  "since": "2026-12-23T11:12:53Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T15:55:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-23T15:55:00+04:00 (was: building)",
+  "since": "2026-12-23T11:20:01Z",
+  "slot": "2026-12-23T15:55:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-23-concrete-carnage-scrapheap-christmas-gameplay-trailer": {
   "commission": "reel",
@@ -9623,6 +9649,12 @@
   "since": "2026-12-23T10:17:40Z",
   "slot": "2026-12-23T16:32:00+04:00",
   "state": "scheduled"
+ },
+ "2026-12-23-cozy-farm-defense-switch": {
+  "note": "dropped: not news: the Switch version has been out since 27 August 2026",
+  "reason": "not news: the Switch version has been out since 27 August 2026",
+  "since": "2026-12-23T11:20:03Z",
+  "state": "dropped"
  },
  "2026-12-23-danganronpa-2x2-character-trailer": {
   "commission": "quick",
@@ -9968,6 +10000,12 @@
   "slot": "2026-12-23T14:35:00+04:00",
   "state": "published"
  },
+ "2026-12-23-gta-vi-rockstar-character-return-ign": {
+  "note": "dropped: already posted: same VGC interview part 2",
+  "reason": "already posted: same VGC interview part 2",
+  "since": "2026-12-23T11:20:03Z",
+  "state": "dropped"
+ },
  "2026-12-23-gundam-blitz-order-preregistration": {
   "commission": "quick",
   "forms": {
@@ -10158,8 +10196,22 @@
  },
  "2026-12-23-jinmenken-steam-page": {
   "commission": "quick",
-  "since": "2026-12-23T11:12:53Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T16:15:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-23T16:15:00+04:00 (was: building)",
+  "since": "2026-12-23T11:20:02Z",
+  "slot": "2026-12-23T16:15:00+04:00",
+  "state": "scheduled"
+ },
+ "2026-12-23-kai-no-kiseki-ii-famitsu-teaser": {
+  "note": "dropped: already posted: teaser of a print interview, no new fact beyond the 17 December announcement",
+  "reason": "already posted: teaser of a print interview, no new fact beyond the 17 December announcement",
+  "since": "2026-12-23T11:20:03Z",
+  "state": "dropped"
  },
  "2026-12-23-kamiyogatari-trailer-02": {
   "commission": "reel",
@@ -10221,13 +10273,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-23T15:10:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-23T15:10:00+04:00 (was: building)",
-  "since": "2026-12-23T03:19:06Z",
+  "note": "quick live 2026-12-23T11:10:16Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T11:10:16Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T11:10:16Z",
+  "quick_at": "2026-12-23T11:10:16Z",
+  "since": "2026-12-23T11:10:16Z",
   "slot": "2026-12-23T15:10:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-23-kuuki-yomi-world-korea-jan-28": {
   "commission": "quick",
@@ -10244,8 +10306,16 @@
  },
  "2026-12-23-library-of-lyria-demo": {
   "commission": "quick",
-  "since": "2026-12-23T11:12:53Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T16:05:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-23T16:05:00+04:00 (was: building)",
+  "since": "2026-12-23T11:20:01Z",
+  "slot": "2026-12-23T16:05:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-23-marathon-steam-half-price-sale": {
   "commission": "quick",
@@ -10254,8 +10324,16 @@
  },
  "2026-12-23-marionetteai-steam-page": {
   "commission": "quick",
-  "since": "2026-12-23T11:12:53Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T16:45:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-23T16:45:00+04:00 (was: building)",
+  "since": "2026-12-23T11:20:02Z",
+  "slot": "2026-12-23T16:45:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-23-melty-blood-twi-lumina-animate-art": {
   "commission": "quick",
@@ -10381,13 +10459,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-23T15:12:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-23T15:12:00+04:00 (was: building)",
-  "since": "2026-12-23T10:17:39Z",
+  "note": "quick live 2026-12-23T11:12:11Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T11:12:11Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T11:12:11Z",
+  "quick_at": "2026-12-23T11:12:11Z",
+  "since": "2026-12-23T11:12:11Z",
   "slot": "2026-12-23T15:12:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-23-nintendo-playstation-source-files-found": {
   "commission": "quick",
@@ -10450,8 +10538,16 @@
  },
  "2026-12-23-okami-hirugami-onsen-ar": {
   "commission": "quick",
-  "since": "2026-12-23T11:12:54Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T15:45:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-23T15:45:00+04:00 (was: building)",
+  "since": "2026-12-23T11:20:01Z",
+  "slot": "2026-12-23T15:45:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-23-oneshot-pancake-episode-free-steam": {
   "commission": "reel",
@@ -10704,8 +10800,16 @@
  },
  "2026-12-23-proton-experimental-steam-frame-fixes": {
   "commission": "quick",
-  "since": "2026-12-23T11:12:54Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T17:05:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-23T17:05:00+04:00 (was: building)",
+  "since": "2026-12-23T11:20:03Z",
+  "slot": "2026-12-23T17:05:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-23-re-requiem-babymetal-grace-costume": {
   "commission": "quick",
@@ -11301,18 +11405,36 @@
   "forms": {
    "quick": {
     "slot": "2026-12-23T15:15:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-23T15:15:00+04:00 (was: building)",
-  "since": "2026-12-23T09:17:56Z",
+  "note": "quick live 2026-12-23T11:15:15Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T11:15:15Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T11:15:15Z",
+  "quick_at": "2026-12-23T11:15:15Z",
+  "since": "2026-12-23T11:15:15Z",
   "slot": "2026-12-23T15:15:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-23-the-last-pour-coop-demo": {
   "commission": "quick",
-  "since": "2026-12-23T11:12:54Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T16:35:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-23T16:35:00+04:00 (was: building)",
+  "since": "2026-12-23T11:20:02Z",
+  "slot": "2026-12-23T16:35:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-23-tiny-tea-tin-steam-page": {
   "commission": "quick",
@@ -11336,6 +11458,12 @@
   "since": "2026-12-23T06:32:00Z",
   "slot": "2026-12-23T10:32:00+04:00",
   "state": "published"
+ },
+ "2026-12-23-tomb-raider-narrative-layer": {
+  "note": "dropped: already posted: the Croft Manor details (same documentary episode)",
+  "reason": "already posted: the Croft Manor details (same documentary episode)",
+  "since": "2026-12-23T11:20:03Z",
+  "state": "dropped"
  },
  "2026-12-23-too-kyo-games-new-ip-cthulhu": {
   "commission": "quick",
@@ -11557,8 +11685,16 @@
  },
  "2026-12-23-yuru-pedal-browser-playtest": {
   "commission": "quick",
-  "since": "2026-12-23T11:12:54Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T16:25:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-23T16:25:00+04:00 (was: building)",
+  "since": "2026-12-23T11:20:02Z",
+  "slot": "2026-12-23T16:25:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-23-yurutto-craft-san-x-preregistration": {
   "commission": "quick",
