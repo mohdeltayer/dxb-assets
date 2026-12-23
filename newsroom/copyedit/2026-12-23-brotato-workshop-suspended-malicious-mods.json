@@ -1,6 +1,6 @@
 {
  "story": "2026-12-23-brotato-workshop-suspended-malicious-mods",
- "state": "approved",
+ "state": "sent_back",
  "rounds": [
   {
    "at": "2026-12-23T18:10:42Z",
@@ -10,14 +10,23 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-23T22:20:31Z",
+   "by": "a96fd4240a2b782e5",
+   "hash_read": "7aa399c5479dfe6f4fb06d1b1561223401ba7390ae524c09affd81f24fa84f72",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "repeat",
+     "field": "spoken",
+     "text": "أوقفت ورشة Brotato على Steam استقبال التعديلات الجديدة مؤقتًا.",
+     "why": "the first line repeats the headline (تعديلات Brotato): it gives the next fact (who said it, what changes, what is not confirmed)"
+    }
+   ],
+   "result": "sent_back"
   }
  ],
- "approval": {
-  "id": "ce-ee84659a48a5",
-  "hash": "ee84659a48a55e7c6f308d9340c1c798880778807eccae6b4752ff82b3043ce2",
-  "at": "2026-12-23T18:10:42Z",
-  "by": "a18138ab6f6879c3b",
-  "round": 1
- },
  "event": "other"
 }
