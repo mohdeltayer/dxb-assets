@@ -265,8 +265,14 @@ def build(outdir, limit=300):
                 else:
                     if (key := f"{c['src']}@{c.get('t')}") in used:
                         raise ValueError('the chosen picture already covers another story')
-                    dec = chosen_plate(c, outdir / f'{base}.png')
-                    used.add(key)
+                    try:
+                        dec = chosen_plate(c, outdir / f'{base}.png')
+                        used.add(key)
+                    except choose.HeadCut as e:  # replay 17: a head is never cut; the logo cover instead, and it is said
+                        dec = make_logo(c.get('app'), game, j, outdir / f'{base}.png', why)
+                        if dec is None:
+                            raise ValueError(f'{e}; no logo ({",".join(why) or "no app"})') from e
+                        dec['sources_tried'] = [f'the chosen picture was refused: {e}']
                 layout = dec['layout']
                 meta = {'plate_source': dec['source'], 'plate_scale': dec['scale'], 'plate_conf': dec['confidence'],
                         'character': dec.get('fallback') != 'logo cover',

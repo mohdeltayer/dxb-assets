@@ -69,6 +69,45 @@ class Choose(unittest.TestCase):
         p, _ = choose.plate(im, dict(x=.5, y=.7, head=.2, s=1.92, yc=740, extend=True, mirror=True))
         self.assertEqual(p.size, (1080, 1920))
 
+    def test_whole_head_box_is_never_cut(self):
+        """Every box over many shapes: the whole box lands in the zone and the canvas is covered, or it is refused."""
+        ok = cut = 0
+        for w, h in ((3840, 1240), (1920, 1080), (1200, 1800), (1000, 1000), (616, 900)):
+            im = Image.new('RGB', (w, h))
+            for x in np.arange(.02, .95, .08):
+                for y in np.arange(.02, .9, .08):
+                    for k in (.08, .2, .35, .6):
+                        kw = k * h / w
+                        if x + kw > .98 or y + k > .98:
+                            continue
+                        try:
+                            c = dict(box=[x, y, x + kw, y + k])
+                            s, x0, y0 = choose.placement(im, c)
+                        except choose.HeadCut:
+                            cut += 1
+                            continue
+                        ok += 1
+                        bx, by, bw, bh = choose.head_box(im, c)
+                        z = choose.ZONE
+                        self.assertTrue(bx >= z[0] and by >= z[1] and bx + bw <= z[2] and by + bh <= z[3], (w, h, x, y, k))
+                        self.assertTrue(x0 <= 0 and y0 <= choose.SKY and x0 + w * s >= 1079 and y0 + h * s >= 1919)
+        self.assertGreater(ok, 200)
+        self.assertGreater(cut, 20)
+
+    def test_a_head_near_the_top_gets_background_above_it(self):
+        im = picture(600, 900, .45, .16, .22)
+        c = dict(box=[.45 - .165, .05, .45 + .165, .27])
+        p, _ = choose.plate(im, c)
+        self.assertEqual(p.size, (1080, 1920))
+        _, ry, rh = red(p)
+        self.assertGreaterEqual(ry - rh / 2, choose.ZONE[1])
+        self.assertLess(ry + rh / 2, 1080)
+        self.assertLess(abs(p.getpixel((540, 5))[0] - 90), 6)       # background, not the head, is carried up
+
+    def test_a_head_the_picture_cuts_is_refused(self):
+        with self.assertRaises(choose.HeadCut):
+            choose.placement(Image.new('RGB', (1920, 1080)), dict(box=[.4, 0, .6, .4]))
+
 
 if __name__ == '__main__':
     unittest.main()
