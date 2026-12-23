@@ -1,6 +1,6 @@
 {
  "story": "2026-12-23-spongebob-switch-2-ports-rumor",
- "state": "sent_back",
+ "state": "approved",
  "rounds": [
   {
    "at": "2026-12-23T10:13:27Z",
@@ -35,7 +35,23 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-23T10:14:34Z",
+   "by": "ce-helper-p2q-1014",
+   "hash_read": "63b9e7fc32a94a157d334e394fa0c386567837029cb6e0d96ea60d1946ef10aa",
+   "claims": 5,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
- "event": "other"
+ "event": "other",
+ "approval": {
+  "id": "ce-63b9e7fc32a9",
+  "hash": "63b9e7fc32a94a157d334e394fa0c386567837029cb6e0d96ea60d1946ef10aa",
+  "at": "2026-12-23T10:14:34Z",
+  "by": "ce-helper-p2q-1014",
+  "round": 2
+ }
 }

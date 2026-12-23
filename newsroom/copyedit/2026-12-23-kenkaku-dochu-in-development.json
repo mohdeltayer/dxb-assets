@@ -1,6 +1,6 @@
 {
  "story": "2026-12-23-kenkaku-dochu-in-development",
- "state": "sent_back",
+ "state": "approved",
  "rounds": [
   {
    "at": "2026-12-23T10:13:27Z",
@@ -83,7 +83,23 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-23T10:14:35Z",
+   "by": "ce-helper-p2q-1014",
+   "hash_read": "0cab43d9353b557073512e7a2bdefdce5ffd9313feba2d95ba784b53de90fb45",
+   "claims": 4,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
- "event": "other"
+ "event": "other",
+ "approval": {
+  "id": "ce-0cab43d9353b",
+  "hash": "0cab43d9353b557073512e7a2bdefdce5ffd9313feba2d95ba784b53de90fb45",
+  "at": "2026-12-23T10:14:35Z",
+  "by": "ce-helper-p2q-1014",
+  "round": 2
+ }
 }
