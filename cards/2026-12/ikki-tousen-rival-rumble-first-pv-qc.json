@@ -1,0 +1,287 @@
+{
+ "name": "ikki-tousen-rival-rumble-first-pv",
+ "out": "cards/2026-12/ikki-tousen-rival-rumble-first-pv-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "story file missing: newsroom/stories/2026-12-23-ikki-tousen-rival-rumble-first-pv.json"
+  },
+  {
+   "stage": "build gate",
+   "detail": "spoken: write \"spoken\": the story as one paragraph of 2 to 3 Arabic sentences told to a friend, then cut the lines from it in order (Mohammad, 15 Nov 2026)"
+  },
+  {
+   "stage": "build gate",
+   "detail": "reel_check has 6 answers; at least 8 lines of reel-check.md"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 0: ikki-tousen-rival-rumble-pv.mp4 at 0.0 s: black; no clear subject (100% empty); no clear subject (69% empty); no clear subject (88% empty); soft or blurred (0.0); soft or blurred (0.9); soft or blurred (3.0); too dark; no clean moment among 0 candidates, kept"
+  },
+  {
+   "stage": "inside the file",
+   "detail": "shot 0: 0.0 -> 0.0 s (file 17.13 s)"
+  },
+  {
+   "stage": "headline",
+   "detail": "headline over three lines at the fixed 76 px; it steps down (write it shorter): أول عرض للعبة Ikki Tousen: Rival Rumble"
+  },
+  {
+   "stage": "headline",
+   "detail": "headline too long for 2 lines at 72 px; set at 60 px on 2 lines (cut it to a few words next time): أول عرض للعبة Ikki Tousen: Rival Rumble"
+  },
+  {
+   "stage": "pace",
+   "detail": "pace: nothing changes for 17.1 s at 0.0 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
+  },
+  {
+   "stage": "headline",
+   "detail": "headline over three lines at the fixed 76 px; it steps down (write it shorter): أول عرض للعبة Ikki Tousen: Rival Rumble"
+  },
+  {
+   "stage": "headline",
+   "detail": "headline too long for 2 lines at 72 px; set at 60 px on 2 lines (cut it to a few words next time): أول عرض للعبة Ikki Tousen: Rival Rumble"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 0,
+   "step": "frames",
+   "why": "kept: black; no clear subject (100% empty); no clear subject (69% empty); no clear subject (88% empty); soft or blurred (0.0); soft or blurred (0.9); soft or blurred (3.0); too dark"
+  },
+  {
+   "kind": "picture",
+   "slot": 0,
+   "step": "d",
+   "why": "blocked (end slate): moved to ikki-tousen-rival-rumble-pv.mp4 at 0.0 s (past the blocked range)"
+  }
+ ],
+ "job_to_pass_min": 5.2,
+ "at": "2026-12-23T05:28:22Z",
+ "findings": [],
+ "notes": [
+  "length 17.1 s before the end card (target 12 to 20 s)",
+  "pace: nothing changes for 17.1 s at 0.0 (change every 4 s)",
+  "source quality: ikki-tousen-rival-rumble-pv.mp4: low bitrate 0.7 Mbps (floor 3.0 Mbps for 1280x720 at 30 fps) (lowbit)",
+  "render_job: audio split: not applied, audio as rendered; reason job sets audio_split false",
+  "render_job: lifeless: {\"score\": 30.1, \"still_share\": 0.393, \"longest_still\": 2.9, \"cuts_per_10s\": 3.57, \"held_under_text\": 0.026, \"secs\": 19.6, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+ ],
+ "autofixed": [
+  {
+   "where": "text fit",
+   "rule": "text_fit",
+   "what": "fallback: fallback: the fit left a line empty; the lines kept as written"
+  }
+ ],
+ "job_sha": "d3a3a702e50b48da5ce519eb69bd9a3fcdd1066c",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 720,
+  "max_zoom": 0.84,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": 3.34,
+  "lowbit_shots": 1
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/ikki-tousen-rival-rumble-first-pv-look-1.jpg",
+  "cards/2026-12/ikki-tousen-rival-rumble-first-pv-look-2.jpg",
+  "cards/2026-12/ikki-tousen-rival-rumble-first-pv-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "trailer",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "pass",
+   "what": ""
+  }
+ },
+ "job_path": "jobs/done/ikki-tousen-rival-rumble-first-pv.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.12,
+  "fetch": 0.04,
+  "shots": 0.04,
+  "checks": 0.23,
+  "render": 3.34,
+  "after": 0.18,
+  "job": 3.83
+ },
+ "job_after_autofix": {
+  "render_lane": "server",
+  "skin": "house",
+  "jingle": "launch",
+  "template": "trailer",
+  "theme": "spectacle",
+  "style": "lines",
+  "cut": false,
+  "audio_split": false,
+  "speech_keep": false,
+  "sfx_ok": "one uncut stretch, picture and sound from the same seconds",
+  "layout": "showcase",
+  "showcase_bg": "blur",
+  "showcase_fit": "full",
+  "showcase_rows": 3,
+  "head_size": 76,
+  "person_photo": "none",
+  "built_by": "production-2",
+  "track_from_first_shot": true,
+  "story_class": "trailer",
+  "name": "ikki-tousen-rival-rumble-first-pv",
+  "story": "2026-12-23-ikki-tousen-rival-rumble-first-pv",
+  "game": "Ikki Tousen: Rival Rumble",
+  "game_key": "ikki-tousen-rival-rumble",
+  "game_short": "Ikki Tousen",
+  "genre": [
+   "action",
+   "mobile"
+  ],
+  "label": "رسمي",
+  "chip": "رسمي",
+  "kind_news": "trailer",
+  "story_class_why": "trailer hand-over: the official trailer itself, one uncut stretch, its own sound",
+  "headline": "أول عرض للعبة Ikki Tousen: Rival Rumble",
+  "source": "المصدر: CTW (G123)",
+  "date": "2026-12-23",
+  "texts": {
+   "instagram": "رسمي: الكشف عن لعبة المتصفح Ikki Tousen: Rival Rumble\n\nكشفت CTW عن لعبة Ikki Tousen: Rival Rumble المستوحاة من سلسلة Ikki Tousen، ونشرت أول عرض لها. ستكون اللعبة مجانية مع مشتريات داخلها على منصة G123 عبر متصفح الهاتف أو PC دون تنزيل، وقد فُتح التسجيل المسبق، ولم يُعلن موعد إصدارها بعد.\n\nالمصدر: CTW\n\n#ألعاب #أخبار_الألعاب #IkkiTousen #RivalRumble #G123",
+   "x": "رسمي: كشفت CTW عن لعبة المتصفح Ikki Tousen: Rival Rumble ونشرت أول عرض لها. ستكون مجانية مع مشتريات داخلها على منصة G123 عبر متصفح الهاتف أو PC، وقد فُتح التسجيل المسبق، ولم يُعلن موعد إصدارها بعد.",
+   "threads": "رسمي: كشفت CTW عن لعبة المتصفح Ikki Tousen: Rival Rumble ونشرت أول عرض لها. ستكون مجانية مع مشتريات داخلها على منصة G123 عبر متصفح الهاتف أو PC، وقد فُتح التسجيل المسبق، ولم يُعلن موعد إصدارها بعد.\n\nالمصدر: CTW\nhttps://news.denfaminicogamer.jp/news/261223z",
+   "reel_x": "في هذا الفيديو: أول عرض للعبة Ikki Tousen: Rival Rumble من CTW. ستكون اللعبة مجانية مع مشتريات داخلها على منصة G123 عبر متصفح الهاتف أو PC، وقد فُتح التسجيل المسبق، ولم يُعلن موعد إصدارها بعد.",
+   "reel_threads": "في هذا الفيديو: أول عرض للعبة Ikki Tousen: Rival Rumble من CTW. ستكون اللعبة مجانية مع مشتريات داخلها على منصة G123 عبر متصفح الهاتف أو PC، وقد فُتح التسجيل المسبق، ولم يُعلن موعد إصدارها بعد.\n\nالمصدر: CTW\nhttps://news.denfaminicogamer.jp/news/261223z"
+  },
+  "footage": [
+   {
+    "file": "ikki-tousen-rival-rumble-pv.mp4",
+    "repo": "live/2026-12-23/ikki-tousen-rival-rumble-pv.mp4",
+    "own_trailer": true,
+    "published": "2026-12-23"
+   }
+  ],
+  "shots": [
+   [
+    "ikki-tousen-rival-rumble-pv.mp4",
+    0.0,
+    17.1,
+    [
+     [
+      0,
+      0.5
+     ]
+    ]
+   ]
+  ],
+  "lines": [
+   [
+    0,
+    0,
+    [
+     [
+      " ",
+      {}
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    0,
+    "المصدر: CTW (G123)",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ],
+  "track": [
+   "ikki-tousen-rival-rumble-pv.mp4",
+   0.0
+  ],
+  "opener": {
+   "cover_footage": true,
+   "cover_at": [
+    [
+     "ikki-tousen-rival-rumble-pv.mp4",
+     13.6
+    ]
+   ]
+  },
+  "cover_at": [
+   [
+    "ikki-tousen-rival-rumble-pv.mp4",
+    13.6
+   ]
+  ],
+  "opener_hook": "لعبة جديدة\nمن Ikki Tousen",
+  "hook_short": "لعبة جديدة\nمن Ikki Tousen",
+  "showcase_reason": "the trailer itself at its own width, uncut (step 5B)",
+  "reel_check": {
+   "source read and first report noted": "yes: Denfaminicogamer (CTW's release) and G123's official X",
+   "not already posted (ledger find)": "yes: trailer hand-over, nothing live",
+   "footage first, official": "yes: the first PV in G123's official X post of 23 Dec (1280x720, 17 s)",
+   "sound": "yes: the trailer's own sound",
+   "credit on every clip": "yes",
+   "picture matches the lines": "yes: no story lines"
+  },
+  "out": "cards/2026-12/ikki-tousen-rival-rumble-first-pv-reel-v1.mp4",
+  "footage_source": "the first PV in G123's official X post of 23 Dec (1280x720, 17 s)",
+  "hook": "لعبة جديدة\nمن Ikki Tousen",
+  "game_aliases": [
+   "Ikki Tousen: Rival Rumble",
+   "Ikki Tousen"
+  ],
+  "cut_ok": [
+   [
+    "ikki-tousen-rival-rumble-pv.mp4",
+    0.0,
+    "one uncut stretch of the trailer, its own scene cuts and transitions are part of it"
+   ]
+  ],
+  "drift_ok": [
+   [
+    "ikki-tousen-rival-rumble-pv.mp4",
+    0.0,
+    "one uncut stretch of the trailer, its own scene cuts and transitions are part of it"
+   ]
+  ],
+  "letterbox_ok": [
+   [
+    "ikki-tousen-rival-rumble-pv.mp4",
+    0.0,
+    "one uncut stretch of the trailer, its own scene cuts and transitions are part of it"
+   ]
+  ],
+  "frame_ok": [
+   [
+    "ikki-tousen-rival-rumble-pv.mp4",
+    0.0,
+    "one uncut stretch of the trailer, its own scene cuts and transitions are part of it"
+   ]
+  ],
+  "lowres_ok": "the official 1280x720 PV, looked at",
+  "text_fit": {
+   "fitted": true,
+   "result": "fallback"
+  },
+  "stations": {
+   "text_fit": {
+    "result": "fallback",
+    "at": "2026-12-23T05:24:23Z",
+    "what": "fallback: the fit left a line empty; the lines kept as written"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "fallback",
+    "at": "2026-12-23T05:24:23Z",
+    "what": "fallback: the fit left a line empty; the lines kept as written",
+    "station": "text_fit"
+   }
+  ]
+ }
+}
