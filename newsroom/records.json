@@ -10419,13 +10419,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-23T23:24:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-23T23:24:00+04:00 (was: building)",
-  "since": "2026-12-23T19:17:29Z",
+  "note": "quick live 2026-12-23T19:24:12Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T19:24:12Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T19:24:12Z",
+  "quick_at": "2026-12-23T19:24:12Z",
+  "since": "2026-12-23T19:24:12Z",
   "slot": "2026-12-23T23:24:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-23-hearts-gone-black-demo-earlier-date": {
   "commission": "quick",
@@ -12482,8 +12492,16 @@
  },
  "2026-12-23-trails-horizon-ii-falcom-ceo-famitsu": {
   "commission": "quick",
-  "since": "2026-12-23T19:11:56Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-24T00:18:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-24T00:18:00+04:00 (was: building)",
+  "since": "2026-12-23T20:09:34Z",
+  "slot": "2026-12-24T00:18:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-23-truck-simulator-ps5-ports-2027-hope": {
   "commission": "reel",
@@ -12818,13 +12836,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-23T23:45:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-23T23:45:00+04:00 (was: building)",
-  "since": "2026-12-23T19:18:10Z",
+  "note": "quick live 2026-12-23T19:45:23Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T19:45:23Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T19:45:23Z",
+  "quick_at": "2026-12-23T19:45:23Z",
+  "since": "2026-12-23T19:45:23Z",
   "slot": "2026-12-23T23:45:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-23-wuthering-waves-motion-capture-studio": {
   "commission": "quick",
