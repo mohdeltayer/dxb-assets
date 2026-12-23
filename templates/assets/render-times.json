@@ -387259,5 +387259,188 @@
   "sound": "trailer",
   "footage": true,
   "upload_secs": 6.0
+ },
+ {
+  "name": "baldurs-gate-3-15-console-mods-direct-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-23T12:22Z",
+  "stages": {
+   "checks": 4.1,
+   "montage": 26.3,
+   "text": 25.7,
+   "audio": 0.7,
+   "outro": 12.3
+  },
+  "total": 69.1,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-23T12:21Z",
+  "finished_at": "2026-12-23T12:22Z",
+  "render_min": 1.15,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "baldurs-gate-3-first-look-city.mp4",
+    "start": 18.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.68,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 1,
+    "file": "baldurs-gate-3-first-look-city.mp4",
+    "start": 45.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.68,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "baldurs-gate-3-first-look-city.mp4",
+    "start": 37.13,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.68,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "baldurs-gate-3-first-look-city.mp4",
+    "start": 66.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.68,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 4,
+    "file": "baldurs-gate-3-first-look-city.mp4",
+    "start": 84.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.68,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 5,
+    "file": "baldurs-gate-3-first-look-city.mp4",
+    "start": 99.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.68,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 6,
+    "file": "baldurs-gate-3-first-look-city.mp4",
+    "start": 135.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.68,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 0.56,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 1.78,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "key art",
+  "cover_rung": "3: official screenshot",
+  "cover_art": "screenshot (Steam, official) https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/ss_c73bc54415178c07fef85f54ee26621728c77504.1920x1080.jpg?t=1797422384",
+  "cover_rule4": "met",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -19.48,
+   "input_tp": -6.78,
+   "gain_db": 5.48,
+   "target": -14.0,
+   "card_untouched_from": 19.6,
+   "result": "fixed",
+   "what": "body -19.5 LUFS, -6.8 dBTP: one gain of +5.48 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 17.3,
+   "still_share": 0.246,
+   "longest_still": 1.5,
+   "cuts_per_10s": 5.64,
+   "held_under_text": 0.0,
+   "secs": 19.5,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 23.6,
+   "shots": 30.1,
+   "checks": 89.4,
+   "render": 176.2,
+   "after": 42.4
+  },
+  "softgate": {
+   "warnings": 6,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 2,
+     "step": "frames",
+     "why": "moved to baldurs-gate-3-first-look-city.mp4 at 37.13 s (source text: ADAM SMITH ADAM SMITH)"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 362,
+  "queue_wait_secs": 2,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1236,
+  "peak_mem_mb": 2500,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 109203,
+  "peak_disk_mb": 110656,
+  "min_disk_free_mb": 135451,
+  "setup_min": 0.13,
+  "story": "baldurs-gate-3-15-console-mods-direct",
+  "job_sha": "3d3eb76889a9346aeced06691017e4afd634ea27",
+  "dispatches": 1,
+  "sound": "bed:neon_c (the official video carries interview and narration speech)",
+  "footage": true
  }
 ]
