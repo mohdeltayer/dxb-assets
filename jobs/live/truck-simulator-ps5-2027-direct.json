@@ -99,22 +99,22 @@
  "lines": [
   [
    0,
-   1,
+   0,
    [
     [
-     "يشمل المشروع American Truck Simulator\nأيضًا، ولم تحدد SCS Software موعدًا بعد.",
+     "يشمل المشروع American Truck Simulator\nأيضًا،",
      {
-      "size": 54
+      "size": 44
      }
     ]
    ]
   ],
   [
-   2,
+   1,
    3,
    [
     [
-     "لكنها تقول إنها ستبذل جهدها\nليكون صدور اللعبتين في 2027.",
+     "ولم تحدد SCS Software موعدًا بعد.\nلكنها تقول إنها ستبذل جهدها\nليكون صدور اللعبتين في 2027.",
      {
       "size": 54
      }
@@ -206,18 +206,25 @@
  },
  "text_fit": {
   "fitted": true,
-  "result": "pass"
+  "result": "fixed"
  },
  "stations": {
   "text_fit": {
-   "result": "pass",
-   "at": "2026-12-23T19:32:42Z"
+   "result": "fixed",
+   "at": "2026-12-23T19:37:37Z",
+   "what": "lines 1-3: re-broken at whole clauses; lines 1-3: smaller text block: 44 px; lines 1-3: reading time: two whole clauses share one line"
   }
  },
  "stations_log": [
   {
    "result": "pass",
    "at": "2026-12-23T19:32:42Z",
+   "station": "text_fit"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-23T19:37:37Z",
+   "what": "lines 1-3: re-broken at whole clauses; lines 1-3: smaller text block: 44 px; lines 1-3: reading time: two whole clauses share one line",
    "station": "text_fit"
   }
  ]
