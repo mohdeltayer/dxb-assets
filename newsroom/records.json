@@ -9739,7 +9739,8 @@
    },
    "reel": {
     "slot": "2026-12-23T11:00:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
   "note": "quick live 2026-12-23T02:30:19.937Z (was: scheduled)",
@@ -9748,10 +9749,15 @@
     "kind": "quick",
     "published_at": "2026-12-23T02:30:19.937Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-23T07:43:14Z"
    }
   ],
   "published_at": "2026-12-23T02:30:19.937Z",
   "quick_at": "2026-12-23T02:30:19.937Z",
+  "reel_at": "2026-12-23T07:43:14Z",
   "since": "2026-12-23T02:30:19.937Z",
   "slot": "2026-12-23T11:00:00+04:00",
   "state": "published"
@@ -10004,22 +10010,29 @@
    },
    "reel": {
     "slot": "2026-12-23T07:30:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-23T07:30:00Z (was: quick_out)",
+  "note": "reel live 2026-12-23T07:31:00Z (was: scheduled)",
   "published": [
    {
     "kind": "quick",
     "published_at": "2026-12-23T00:47:00Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-23T07:31:00Z",
+    "via": "buffer"
    }
   ],
   "published_at": "2026-12-23T00:47:00Z",
   "quick_at": "2026-12-23T00:47:00Z",
-  "since": "2026-12-23T03:28:48Z",
+  "reel_at": "2026-12-23T07:31:00Z",
+  "since": "2026-12-23T07:31:00Z",
   "slot": "2026-12-23T07:30:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-23-re-requiem-echoes-of-spencer-story-timing": {
   "commission": "quick",
