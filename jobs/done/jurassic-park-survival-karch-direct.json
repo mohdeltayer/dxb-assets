@@ -7,7 +7,7 @@
  "story_class": "news",
  "built_by": "production-2",
  "render_lane": "server",
- "out": "cards/2026-12/jurassic-park-survival-karch-direct-reel-v1.mp4",
+ "out": "cards/2026-12/jurassic-park-survival-karch-direct-reel-v2.mp4",
  "footage": [
   {
    "file": "jp-survival-reveal.mp4",
@@ -114,7 +114,7 @@
    3,
    [
     [
-     "أوضح مات كارش (Matt Karch) أن الوصول\nإلى الاتجاه الصحيح استغرق وقتًا طويلًا.",
+     "قال مات كارش (Matt Karch)\nإن العمل استغرق وقتًا طويلًا.",
      {
       "size": 44
      }
@@ -126,7 +126,7 @@
    5,
    [
     [
-     "وقال: لم نعد على بعد خمس سنوات،\nلكنه لم يحدد موعدًا للإصدار.",
+     "وأضاف: لم نعد على بعد خمس سنوات،\nدون أن يحدد موعدًا للإصدار.",
      {
       "size": 44
      }
@@ -138,7 +138,7 @@
    7,
    [
     [
-     "وتجري الأحداث بعد يوم من فيلم 1993،\nفي مغامرة من منظور الشخص الأول بلا قتال.",
+     "وهي مغامرة بلا قتال،\nتجري بعد يوم من أحداث فيلم 1993.",
      {
       "size": 44
      }
@@ -157,7 +157,7 @@
    }
   ]
  ],
- "spoken": "أوضح مات كارش (Matt Karch) أن الوصول إلى الاتجاه الصحيح استغرق وقتًا طويلًا. وقال: لم نعد على بعد خمس سنوات، لكنه لم يحدد موعدًا للإصدار. وتجري الأحداث بعد يوم من فيلم 1993، في مغامرة من منظور الشخص الأول بلا قتال.",
+ "spoken": "قال مات كارش (Matt Karch) إن العمل استغرق وقتًا طويلًا. وأضاف: لم نعد على بعد خمس سنوات، دون أن يحدد موعدًا للإصدار. وهي مغامرة بلا قتال، تجري بعد يوم من أحداث فيلم 1993.",
  "headline": "يتحدث رئيس Saber\nعن Jurassic Park",
  "hook_short": "لعبة Jurassic Park\nيجب أن تبهر",
  "label": "تقرير",
@@ -187,12 +187,9 @@
  "template": "trailer",
  "skin": "house",
  "cut": false,
- "track": [
-  "jp-survival-reveal.mp4",
-  104.0
- ],
+ "track": "bed",
  "jingle": "neon_c",
- "sound": "trailer",
+ "sound": "neon_c",
  "layout": "showcase",
  "showcase_bg": "blur",
  "showcase_fit": "full",
@@ -218,5 +215,12 @@
   "sound": "trailer",
   "picture matches the lines": "yes",
   "no graphic content in any shot": "yes: chase and roar shots viewed on a frame sheet, no blood"
- }
+ },
+ "hook": "لعبة Jurassic Park\nيجب أن تبهر",
+ "opener_hook": "لعبة Jurassic Park\nيجب أن تبهر",
+ "rerender": {
+  "reason": "text",
+  "note": "v1: a sentence ran on to the next screen, and the cover took the headline over the T. rex's face"
+ },
+ "bed_reason": "the news is a statement; the trailer's music split is not clean (server, v1)"
 }
