@@ -1,0 +1,57 @@
+{
+ "story": "2026-12-23-pigeon-agents-free-steam",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-23T08:11:36Z",
+   "by": "ce-helper-pigeon-agents-free-",
+   "hash_read": "9351522f1fe4e71cc508bb1746ecda068e92f7639e5a0d56820376241f54bdde",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "number",
+     "field": "post_threads",
+     "text": "4",
+     "why": "not found in the source text (not cleared by the reader)"
+    },
+    {
+     "kind": "number",
+     "field": "post_threads",
+     "text": "4",
+     "why": "not found in the source text (not cleared by the reader)"
+    },
+    {
+     "kind": "number",
+     "field": "post_quick_threads",
+     "text": "4",
+     "why": "not found in the source text (not cleared by the reader)"
+    },
+    {
+     "kind": "number",
+     "field": "post_quick_threads",
+     "text": "4",
+     "why": "not found in the source text (not cleared by the reader)"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-23T08:12:19Z",
+   "by": "ce2-pigeon-agents-free-steam",
+   "hash_read": "9351522f1fe4e71cc508bb1746ecda068e92f7639e5a0d56820376241f54bdde",
+   "claims": 5,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-9351522f1fe4",
+  "hash": "9351522f1fe4e71cc508bb1746ecda068e92f7639e5a0d56820376241f54bdde",
+  "at": "2026-12-23T08:12:19Z",
+  "by": "ce2-pigeon-agents-free-steam",
+  "round": 2
+ }
+}

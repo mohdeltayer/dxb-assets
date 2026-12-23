@@ -1,0 +1,60 @@
+{
+ "story": "2026-12-23-unfrost-release-date-jan-20",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-23T08:11:37Z",
+   "by": "ce-helper-unfrost-release-dat",
+   "hash_read": "a3de20af7d8ec6bfdc9125f5830c18e136073b289efccb85bf813722b2dd11bd",
+   "claims": 8,
+   "mechanical_fixed": [
+    {
+     "field": "post_x",
+     "from": "فريق من حتى 4 لاعبين",
+     "to": "فريق يضم ما يصل إلى 4 لاعبين"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "grammar",
+     "field": "post_threads",
+     "text": "فريق من حتى 4 لاعبين",
+     "why": "«من حتى» تركيب غير سليم (ترجمة حرفية لـ up to): لا يدخل حرف الجر «من» على «حتى» بهذا المعنى. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "فريق يضم ما يصل إلى 4 لاعبين"
+    },
+    {
+     "kind": "grammar",
+     "field": "post_quick_x",
+     "text": "فريق من حتى 4 لاعبين",
+     "why": "«من حتى» تركيب غير سليم (ترجمة حرفية لـ up to): لا يدخل حرف الجر «من» على «حتى» بهذا المعنى. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "فريق يضم ما يصل إلى 4 لاعبين"
+    },
+    {
+     "kind": "grammar",
+     "field": "post_quick_threads",
+     "text": "فريق من حتى 4 لاعبين",
+     "why": "«من حتى» تركيب غير سليم (ترجمة حرفية لـ up to): لا يدخل حرف الجر «من» على «حتى» بهذا المعنى. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "فريق يضم ما يصل إلى 4 لاعبين"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-23T08:12:19Z",
+   "by": "ce2-unfrost-release-date-jan-20",
+   "hash_read": "a3de20af7d8ec6bfdc9125f5830c18e136073b289efccb85bf813722b2dd11bd",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-a3de20af7d8e",
+  "hash": "a3de20af7d8ec6bfdc9125f5830c18e136073b289efccb85bf813722b2dd11bd",
+  "at": "2026-12-23T08:12:19Z",
+  "by": "ce2-unfrost-release-date-jan-20",
+  "round": 2
+ }
+}
