@@ -1,10 +1,32 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-23T16:52:16Z",
- "seq": 2141,
+ "generated_at": "2026-12-23T17:25:24Z",
+ "seq": 2142,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 54997,
+   "source": "Xbox (YouTube)",
+   "source_kind": "youtube",
+   "title": "Warhounds | Official Release Trailer | XBOX",
+   "url": "https://www.youtube.com/watch?v=ybcq06dNWsc",
+   "published": "2026-12-23T17:00Z",
+   "first_seen": "2026-12-23T17:25:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i2.ytimg.com/vi/ybcq06dNWsc/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=ybcq06dNWsc"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 2142
+  }
+ ],
  "recent": [
   {
    "id": 54860,
@@ -243,48 +265,11 @@
    ],
    "breaking_source": true,
    "breaking_seq": 2110
-  },
-  {
-   "id": 53773,
-   "source": "Xbox Wire",
-   "source_kind": "official",
-   "title": "Simple Tools, Impossible Creations",
-   "url": "https://news.xbox.com/en-us/2026/12/22/simple-tools-impossible-creations/",
-   "published": "2026-12-22T17:00Z",
-   "first_seen": "2026-12-22T17:00:14Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Minecraft-Option-A-8fb5f8a273d1b3782627.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Forza-Horizon-54c672abbfe288d43a11.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Flight-Sim-f205b55ff7b1ea525183.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Halo-Infection-780208b1161cdf5c513f.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Xelzaz-4569d073e5db9299fd5b.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Machine-1efe7832f17d8d26fd44.jpg"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 2108
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-23T16:50:14Z",
+  "last_poll_at": "2026-12-23T17:25:14Z",
   "sources_enabled": 112,
   "sources_ok": 111,
   "sources_failing": 0,
