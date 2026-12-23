@@ -13060,8 +13060,10 @@
  },
  "2026-12-24-fortnite-lord-of-the-rings-leak-hypex": {
   "commission": "quick",
-  "since": "2026-12-23T22:11:14Z",
-  "state": "building"
+  "note": "dropped: budget: X full (93-97 in 24 h), carried once; not posted (was: building)",
+  "reason": "budget: X full (93-97 in 24 h), carried once; not posted",
+  "since": "2026-12-23T23:10:13Z",
+  "state": "dropped"
  },
  "2026-12-24-gate-guard-simulator-jan-26": {
   "commission": "quick",
@@ -13119,13 +13121,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-24T02:40:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-24T02:40:00+04:00 (was: building)",
-  "since": "2026-12-23T22:13:06Z",
+  "note": "quick live 2026-12-23T22:40:10Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T22:40:10Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T22:40:10Z",
+  "quick_at": "2026-12-23T22:40:10Z",
+  "since": "2026-12-23T22:40:10Z",
   "slot": "2026-12-24T02:40:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "vampire-party": {
   "forms": {
