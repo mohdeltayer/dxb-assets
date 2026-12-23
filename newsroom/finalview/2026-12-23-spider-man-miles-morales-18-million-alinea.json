@@ -38,14 +38,51 @@
     }
    ],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-23T14:11:27Z",
+   "by": "a0c6a67cdcd7d32e5",
+   "file": "cards/2026-12/spider-man-miles-morales-18-million-direct-reel-v3.mp4",
+   "sha": "60079a934cd3a25babb00ef3e0f622f149a433e6d06ade6d0ce35c780063aa4d",
+   "cap_hash": "1f38ffa6705a38c1574ea675984c30969bd0fd4078b3d3d58a3cf16722f9f87c",
+   "believes": [
+    "Marvel's Spider-Man: Miles Morales has sold about 18 million copies (18.2 million in the captions).",
+    "Of these, 10 million are on PS5, 6 million on PS4 and 2.2 million on Steam.",
+    "These are Alinea Analytics estimates, not official figures."
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "cover",
+     "severity": "minor",
+     "where": "cover",
+     "text": "«تقرير» chip and headline «مبيعات Miles Morales نحو 18 مليون نسخة» sit on top of the SPIDER-MAN logo",
+     "why": "The white headline crosses the large white logo letters, which looks crowded and hides part of the game title. The headline, chip and «MILES MORALES» are still readable."
+    },
+    {
+     "kind": "certainty",
+     "severity": "minor",
+     "where": "cover",
+     "text": "مبيعات Miles Morales نحو 18 مليون نسخة",
+     "why": "The cover and the 3.0s frame do not say this is an estimate. «نحو» and «تقرير» soften it, and the video states from 5.5s that the figures are Alinea Analytics estimates, not official."
+    },
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 18.0s",
+     "text": "Very dark, blurry close-up with an orange light",
+     "why": "Nothing in this frame identifies the game or shows what is happening. It is not empty or broken, the headline and line are readable, and the surrounding shots are clearly Miles Morales."
+    }
+   ],
+   "result": "approved"
   }
  ],
  "approval": {
-  "id": "fv-abb043c3e1-1f38ff",
-  "sha": "abb043c3e1748453cc330f7194dc4e54452903d5736d9f8fb61da71458dd01b8",
+  "id": "fv-60079a934c-1f38ff",
+  "sha": "60079a934cd3a25babb00ef3e0f622f149a433e6d06ade6d0ce35c780063aa4d",
   "cap_hash": "1f38ffa6705a38c1574ea675984c30969bd0fd4078b3d3d58a3cf16722f9f87c",
-  "file": "cards/2026-12/spider-man-miles-morales-18-million-direct-reel-v2.mp4",
-  "at": "2026-12-23T13:55:11Z",
-  "by": "a229850a2c81026f1"
+  "file": "cards/2026-12/spider-man-miles-morales-18-million-direct-reel-v3.mp4",
+  "at": "2026-12-23T14:11:27Z",
+  "by": "a0c6a67cdcd7d32e5"
  }
 }
