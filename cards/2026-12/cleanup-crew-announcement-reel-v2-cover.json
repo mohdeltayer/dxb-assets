@@ -1,0 +1,22 @@
+{
+ "name": "cleanup-crew-announcement-cover",
+ "old_rung": "picture",
+ "new_rung": "picture",
+ "kept": false,
+ "record": {
+  "cover_source": "key art",
+  "cover_rung": "today's cover (fallback)",
+  "cover_rule4": "not met: art: none passed | frames: face cut by the edge; figure cut by the edge",
+  "cover_fallback": "today"
+ },
+ "stations": {
+  "picture": {
+   "result": "fallback",
+   "what": "cover only: old picture, new picture; today's cover (fallback) ; frames: face cut by the edge; figure cut by the edge"
+  },
+  "final": {
+   "result": "pass",
+   "what": "decode clean; 66.54 s (was 65.01 s, old cover 1.00 s)"
+  }
+ }
+}

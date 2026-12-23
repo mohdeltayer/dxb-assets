@@ -1,0 +1,89 @@
+{
+ "story": "2026-12-23-proton-experimental-steam-frame-fixes.quick",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-23T11:15:47Z",
+   "by": "fv-helper-p2q-1115",
+   "file": "cards/quick/2026-12/2026-12-23-proton-experimental-steam-frame-fixes.jpg",
+   "sha": "a83f1ebe96de482eaa4ce2646af6a781b6a16a50d8a25912b9008ae2d8288f5e",
+   "cap_hash": "e9f1530649a6d4fdd2e2477b7fc732d585a34511b5d0e40caa86f2b74a536c2a",
+   "believes": [
+    "The 22 December Proton Experimental update fixed an Age of Empires II freeze on Steam Frame and Metro Redux stutter with DLSS.",
+    "Age of Empires II just got a new co-op mode (from the large banner in the image)."
+   ],
+   "faults": [
+    {
+     "kind": "unsupported",
+     "severity": "blocking",
+     "where": "frame 0s",
+     "text": "NEW CO-OP MODE!",
+     "why": "The large promotional banner announces a new co-op mode for Age of Empires II. The source and captions say nothing of this; a viewer would take it as the news. Use an image without the banner.",
+     "owner": "copy_edit"
+    }
+   ],
+   "notes": [],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-23T11:18:18Z",
+   "by": "fv-helper-p2q-1118",
+   "file": "cards/quick/2026-12/2026-12-23-proton-experimental-steam-frame-fixes.jpg",
+   "sha": "50d4c78d0e54befa4beb5bfa813d73aa021dde6acb5741295c3a5dcbb4c73fbc",
+   "cap_hash": "e9f1530649a6d4fdd2e2477b7fc732d585a34511b5d0e40caa86f2b74a536c2a",
+   "believes": [
+    "Something about Age of Empires II has a new co-op mode (from the image banner)",
+    "From the captions: the 22 December Proton Experimental update fixed an AoE II DE freeze on Steam Frame and Metro Redux stutter with DLSS"
+   ],
+   "faults": [
+    {
+     "kind": "unsupported",
+     "severity": "blocking",
+     "where": "cover",
+     "text": "NEW CO-OP MODE!",
+     "why": "Large promotional banner burned into the only image announces a new co-op mode; neither the source nor the captions say this. A viewer would take it as the news. Use an AoE II image without the banner.",
+     "owner": "copy_edit"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "attribution",
+     "severity": "minor",
+     "where": "cover",
+     "text": "المصدر: Steam",
+     "why": "The source and threads caption name Valve's Proton changelog on GitHub; the footer says Steam."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-23T11:19:40Z",
+   "by": "fv-helper-p2q-1120",
+   "file": "cards/quick/2026-12/2026-12-23-proton-experimental-steam-frame-fixes.jpg",
+   "sha": "b3c3734c5ae03c18b3602b13bf273f9de6bcfb1589aaebc42d60737be0d24e06",
+   "cap_hash": "e9f1530649a6d4fdd2e2477b7fc732d585a34511b5d0e40caa86f2b74a536c2a",
+   "believes": [
+    "Valve's 22 December Proton Experimental update fixed Age of Empires II: Definitive Edition freezing on Steam Frame and Metro Redux stuttering when using DLSS."
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "frame 0s",
+     "text": "Image shows only Metro gameplay, source, date and brand; no headline or chip",
+     "why": "The picture alone does not say what happened or mention Age of Empires II; the captions carry the story. Nothing false is implied."
+    }
+   ],
+   "result": "approved"
+  }
+ ],
+ "approval": {
+  "id": "fv-b3c3734c5a-e9f153",
+  "sha": "b3c3734c5ae03c18b3602b13bf273f9de6bcfb1589aaebc42d60737be0d24e06",
+  "cap_hash": "e9f1530649a6d4fdd2e2477b7fc732d585a34511b5d0e40caa86f2b74a536c2a",
+  "file": "cards/quick/2026-12/2026-12-23-proton-experimental-steam-frame-fixes.jpg",
+  "at": "2026-12-23T11:19:40Z",
+  "by": "fv-helper-p2q-1120"
+ }
+}

@@ -10,14 +10,56 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-23T15:22:30Z",
+   "by": "sonnet-ce1",
+   "hash_read": "7d1f85cf9b9139faa244137a0484797ee9cd2801f0c49eb2fdcf388bcc1800ac",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "grammar",
+     "field": "post_reel_x",
+     "text": "إنها «الخطة»",
+     "why": "الضمير يعود على «إصدارها» وهو مذكر؛ و«إنها» توهم أن اللعبة نفسها هي الخطة. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "إنه «الخطة»"
+    },
+    {
+     "kind": "grammar",
+     "field": "post_reel_threads",
+     "text": "إنها «الخطة»",
+     "why": "الضمير يعود على «إصدارها» وهو مذكر؛ و«إنها» توهم أن اللعبة نفسها هي الخطة. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "إنه «الخطة»"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-23T15:22:53Z",
+   "by": "sonnet-ce2",
+   "hash_read": "7d1f85cf9b9139faa244137a0484797ee9cd2801f0c49eb2fdcf388bcc1800ac",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-23T15:26:13Z",
+   "by": "sonnet-ce3",
+   "hash_read": "3644eed099fd7d3f215f4b9600935de578c2cbd03ddc09cda368884477c52268",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
+ "event": "interview",
  "approval": {
-  "id": "ce-1b360ea402ea",
-  "hash": "1b360ea402ea176b3f37539bdb612b137b58a23f72a14e77b405c5691bdc0230",
-  "at": "2026-12-22T17:16:17Z",
-  "by": "helper-a3bca4a9",
-  "round": 1
- },
- "event": "interview"
+  "id": "ce-3644eed099fd",
+  "hash": "3644eed099fd7d3f215f4b9600935de578c2cbd03ddc09cda368884477c52268",
+  "at": "2026-12-23T15:26:13Z",
+  "by": "sonnet-ce3",
+  "round": 4
+ }
 }

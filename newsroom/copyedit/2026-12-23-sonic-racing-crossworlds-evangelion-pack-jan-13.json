@@ -10,14 +10,63 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-23T06:20:27Z",
+   "by": "helper-sonnet-1",
+   "hash_read": "6ced0ecc868d689379dd8f0aa9e278e2880779f77dc127aad47dfbbd8a39d71b",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "line1",
+     "text": "تصدر الحزمة يوم 13 يناير 2027\nضمن Season Pass Two",
+     "why": "The source says the pack launches on January 13 and is ALSO included in Season Pass Two. The Arabic drops «also», so a reader would believe the pack is released only as part of the pass and that the $29.99 pass is needed to get it."
+    },
+    {
+     "kind": "meaning",
+     "field": "spoken",
+     "text": "تصدر الحزمة يوم 13 يناير 2027 ضمن Season Pass Two",
+     "why": "Same as line1: the source says the pack is also included in the pass, not that it is released only within it."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-23T06:20:38Z",
+   "by": "helper-sonnet-2",
+   "hash_read": "6ced0ecc868d689379dd8f0aa9e278e2880779f77dc127aad47dfbbd8a39d71b",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-23T06:21:01Z",
+   "by": "helper-sonnet-3",
+   "hash_read": "66d9531d45b4eece3954467435da21df9e6314d6aa9bd880304cd25389019c97",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-23T06:32:14Z",
+   "by": "helper-sonnet-6",
+   "hash_read": "54c33363f6096e2f8555df13d006a353ecc7ef45a5942c02c8e2410e173777d5",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
+ "event": "other",
  "approval": {
-  "id": "ce-4e55cc9c95d8",
-  "hash": "4e55cc9c95d8c6416e3ea9f194630d8c52547dee3a01727cb4ba0ac35799b0c6",
-  "at": "2026-12-23T02:13:31Z",
-  "by": "af829a19d21f3412a",
-  "round": 1
- },
- "event": "other"
+  "id": "ce-54c33363f609",
+  "hash": "54c33363f6096e2f8555df13d006a353ecc7ef45a5942c02c8e2410e173777d5",
+  "at": "2026-12-23T06:32:14Z",
+  "by": "helper-sonnet-6",
+  "round": 5
+ }
 }

@@ -1,6 +1,6 @@
 {
  "story": "2026-12-22-persona-5-phantom-x-elizabeth-dec-24-siliconera",
- "state": "sent_back",
+ "state": "held",
  "rounds": [
   {
    "at": "2026-12-22T21:49:07Z",
@@ -80,6 +80,56 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-23T13:26:11Z",
+   "by": "a10d8b76b21fbbe11",
+   "file": "cards/2026-12/persona-5-phantom-x-elizabeth-dec-24-reel-v3.mp4",
+   "sha": "985c00d60f50386d4eceff1138a2a6ace7b49d48e20d0f17d8c3ac22e04bd446",
+   "cap_hash": "dc11ead0223c334143498fbd90e2ea6f635a45ae54d9707e7e72d2036084cf5c",
+   "believes": [
+    "Elizabeth from Persona 3 Reload is joining Persona 5: The Phantom X as a playable character in update 5.1, on 24 December, according to Siliconera.",
+    "Her voice is again by Miyuki Sawashiro and her attacks deal Almighty damage.",
+    "Some of the people shown under her name, above all the blonde figure at 10.5s (and possibly the brown-haired woman at 5.5s), are Elizabeth. The source does not support this."
+   ],
+   "faults": [
+    {
+     "kind": "footage",
+     "severity": "blocking",
+     "where": "frame 10.5s",
+     "text": "A single blonde figure in a blue lightning scene (it looks like a Persona, not Elizabeth) under 'ويعود صوتها بأداء Miyuki Sawashiro' and the headline 'تنضم Elizabeth'",
+     "why": "A first-time viewer would take this light-haired figure in blue for Elizabeth, especially as the line says 'her voice'. Nothing on screen says otherwise.",
+     "owner": "assets"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 3.0s-8.0s",
+     "text": "Anime station shots: a man in a suit, a close-up of a brown-haired woman in pink, and a crowd, under 'ستصبح Elizabeth من Persona 3 Reload'",
+     "why": "Elizabeth is not in these shots. The woman in close-up could be mistaken for her."
+    },
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 0.4s-20.5s",
+     "text": "Elizabeth never appears in the Reel, although the source mentions an official image and a teaser animation",
+     "why": "The viewer is never shown the character the news is about."
+    },
+    {
+     "kind": "graphic",
+     "severity": "minor",
+     "where": "frame 20.5s",
+     "text": "Large dark red/purple splash shapes on the dungeon corridor walls",
+     "why": "Stylised palace wall art, not blood on a body and no gore. Marked only because it can read as splatter."
+    }
+   ],
+   "result": "held"
   }
- ]
+ ],
+ "held": {
+  "at": "2026-12-23T13:26:11Z",
+  "reason": "footage (assets): A single blonde figure in a blue lightning scene (it looks like a Persona, not Elizabeth) under 'ويعود صوتها بأداء Miyuki Sawashiro' and the headline 'تنضم Elizabeth'"
+ }
 }

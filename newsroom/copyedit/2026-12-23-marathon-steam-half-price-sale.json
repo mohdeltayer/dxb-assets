@@ -1,0 +1,93 @@
+{
+ "story": "2026-12-23-marathon-steam-half-price-sale",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-23T11:15:46Z",
+   "by": "ce-helper-p2q-1115",
+   "hash_read": "3727f935bd11cc07db6ff92c654ebcbe3dbc801e0e7472cb33829e57aa619404",
+   "claims": 4,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "unsupported",
+     "field": "post_x",
+     "text": "19.99 دولارًا بدلًا من 39.99",
+     "why": "المصدر لا يذكر أي سعر بالدولار؛ Game*Spark يذكر 2,240 ينًا بدلًا من 4,480 ينًا فقط، ونص صفحة Steam بلا أسعار."
+    },
+    {
+     "kind": "label",
+     "field": "post_x",
+     "text": "رسمي",
+     "why": "نص صفحة Steam المرفق لا يذكر الخصم ولا موعده ولا السعر؛ الخصم وارد من Game*Spark فقط. يلزم دليل من المتجر أو الشركة، وإلا تغيَّر الوسم ونُسب الخبر إلى Game*Spark."
+    },
+    {
+     "kind": "unsupported",
+     "field": "post_threads",
+     "text": "19.99 دولارًا بدلًا من 39.99",
+     "why": "المصدر لا يذكر أي سعر بالدولار؛ Game*Spark يذكر 2,240 ينًا بدلًا من 4,480 ينًا فقط، ونص صفحة Steam بلا أسعار."
+    },
+    {
+     "kind": "label",
+     "field": "post_threads",
+     "text": "رسمي",
+     "why": "نص صفحة Steam المرفق لا يذكر الخصم ولا موعده ولا السعر؛ الخصم وارد من Game*Spark فقط. يلزم دليل من المتجر أو الشركة، وإلا تغيَّر الوسم ونُسب الخبر إلى Game*Spark."
+    },
+    {
+     "kind": "unsupported",
+     "field": "post_quick_x",
+     "text": "19.99 دولارًا بدلًا من 39.99",
+     "why": "المصدر لا يذكر أي سعر بالدولار؛ Game*Spark يذكر 2,240 ينًا بدلًا من 4,480 ينًا فقط، ونص صفحة Steam بلا أسعار."
+    },
+    {
+     "kind": "label",
+     "field": "post_quick_x",
+     "text": "رسمي",
+     "why": "نص صفحة Steam المرفق لا يذكر الخصم ولا موعده ولا السعر؛ الخصم وارد من Game*Spark فقط. يلزم دليل من المتجر أو الشركة، وإلا تغيَّر الوسم ونُسب الخبر إلى Game*Spark."
+    },
+    {
+     "kind": "unsupported",
+     "field": "post_quick_threads",
+     "text": "19.99 دولارًا بدلًا من 39.99",
+     "why": "المصدر لا يذكر أي سعر بالدولار؛ Game*Spark يذكر 2,240 ينًا بدلًا من 4,480 ينًا فقط، ونص صفحة Steam بلا أسعار."
+    },
+    {
+     "kind": "label",
+     "field": "post_quick_threads",
+     "text": "رسمي",
+     "why": "نص صفحة Steam المرفق لا يذكر الخصم ولا موعده ولا السعر؛ الخصم وارد من Game*Spark فقط. يلزم دليل من المتجر أو الشركة، وإلا تغيَّر الوسم ونُسب الخبر إلى Game*Spark."
+    },
+    {
+     "kind": "attribution",
+     "field": "post_threads",
+     "text": "المصدر: Steam",
+     "why": "تفاصيل الخصم في النص المرفق من Game*Spark لا من صفحة Steam."
+    },
+    {
+     "kind": "attribution",
+     "field": "post_quick_threads",
+     "text": "المصدر: Steam",
+     "why": "تفاصيل الخصم في النص المرفق من Game*Spark لا من صفحة Steam."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-23T11:16:59Z",
+   "by": "ce-helper-p2q-1117",
+   "hash_read": "3727f935bd11cc07db6ff92c654ebcbe3dbc801e0e7472cb33829e57aa619404",
+   "claims": 5,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-3727f935bd11",
+  "hash": "3727f935bd11cc07db6ff92c654ebcbe3dbc801e0e7472cb33829e57aa619404",
+  "at": "2026-12-23T11:16:59Z",
+  "by": "ce-helper-p2q-1117",
+  "round": 2
+ }
+}

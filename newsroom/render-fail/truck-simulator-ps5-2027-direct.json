@@ -1,0 +1,29 @@
+{
+ "job": "truck-simulator-ps5-2027-direct",
+ "at": "2026-12-23T19:37:46Z",
+ "run": "51420718161",
+ "verdict": "fail",
+ "findings": [
+  {
+   "check": "render",
+   "detail": "text check: 2 problems"
+  },
+  {
+   "where": "line 2",
+   "rule": "latin_first",
+   "text": "Simulator أيضًا،",
+   "fix": "open the line on an Arabic word («تصدر Warhammer...», not «Warhammer تصدر...»), or rebreak",
+   "check": "text"
+  },
+  {
+   "where": "line 2",
+   "rule": "font_check",
+   "text": "",
+   "fix": "",
+   "detail": "story line opens on 'Simulator أي', not an Arabic word; rebreak or reword: Simulator أيضًا،",
+   "check": "text"
+  }
+ ],
+ "quick_only": false,
+ "reason": "text check: 2 problems; latin_first; story line opens on 'Simulator أي', not an Arabic word; rebreak or reword: Simulator أيضًا،"
+}

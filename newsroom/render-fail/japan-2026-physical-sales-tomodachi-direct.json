@@ -1,0 +1,22 @@
+{
+ "job": "japan-2026-physical-sales-tomodachi-direct",
+ "at": "2026-12-23T18:31:05Z",
+ "run": "51407133568",
+ "verdict": "fail",
+ "findings": [
+  {
+   "check": "render",
+   "detail": "text check: 1 problem"
+  },
+  {
+   "where": "cover hook",
+   "rule": "font_check",
+   "text": "",
+   "fix": "",
+   "detail": "cover hook: unreadable text, the hook does not fit two lines at 84 px and is never cut; write a shorter \"hook_short\" (headline «لعبة Tomodachi Life الأكثر مبيعًا في اليابان خلال 2026»: opener: the hook «لعبة Tomodachi Life الأكثر مبيعًا في اليابان خلال 2026» does not fit 2 lines at 84 px | hook_short «لعبة Tomodachi Life 1.6 مليون نسخة»: opener: the hook «لعبة Tomodachi Life 1.6 مليون نسخة» does not fit 2 lines at 84 px)",
+   "check": "text"
+  }
+ ],
+ "quick_only": false,
+ "reason": "text check: 1 problem; cover hook: unreadable text, the hook does not fit two lines at 84 px and is never cut; write a shorter \"hook_short\" (headline «لعبة Tomodachi Life الأكثر مبيعًا في اليابان خلال 2026»: opener: the hook «لعبة Tomodachi Life الأكثر مبيعًا في اليابان خلال 2026» does not fit 2 lines at 84 px | hook_short «لعبة Tomodachi Life 1.6 مليون نسخة»: opener: the hook «لعبة Tomodachi Life"
+}

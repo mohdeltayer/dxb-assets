@@ -1,6 +1,6 @@
 {
  "story": "2026-12-22-reanimal-red-flags-switch-2-launch-trailer",
- "state": "sent_back",
+ "state": "approved",
  "rounds": [
   {
    "at": "2026-12-22T22:30:55Z",
@@ -40,6 +40,58 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-23T12:38:26Z",
+   "by": "a3487cd36ac79a41e",
+   "file": "cards/2026-12/reanimal-red-flags-launch-trailer-r2-reel-v1.mp4",
+   "sha": "60c0d194c5594f19397571224863258facdb903a262db1801ed3447c5369609c",
+   "cap_hash": "0508ae8695d448a8625229a4eaf8232af11f0dadcd8f448aff778ebf5db66792",
+   "believes": [
+    "It is officially confirmed that Red Flags, new content for the horror game REANIMAL, is out now",
+    "The footage shows REANIMAL's dark world, made by Tarsier Studios",
+    "From the captions: Nintendo of America published the Nintendo Switch 2 launch trailer, and Red Flags is the second of three expansion chapters from Tarsier Studios and THQ Nordic"
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "name",
+     "severity": "minor",
+     "where": "frame 3.0s",
+     "text": "المصدر: ثي إتش كيو نورديك (THQ Nordic), on every frame after the cover",
+     "why": "THQ is normally transliterated «تي إتش كيو»; «ثي» reads as a misspelling. The Latin name beside it is correct."
+    },
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "cover",
+     "text": "وصلت Red Flags إلى REANIMAL",
+     "why": "The on-screen text never says Red Flags is a paid DLC or expansion; only the captions explain it. Nothing false is implied."
+    },
+    {
+     "kind": "cover",
+     "severity": "minor",
+     "where": "cover",
+     "text": "Key art of the masked girl and the sack-hooded child with a lantern and a rope around the neck",
+     "why": "It is REANIMAL art, but appears to show the base game's pair rather than The Prisoner and The Soldier, the leads of Red Flags. The rope is part of the character's costume: no hanging figure, blood or gore."
+    },
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "frame 10.5s",
+     "text": "Very dark blue footage of a building (also at 3.0s and 13.0s)",
+     "why": "The footage is hard to make out on a phone, though the text stays fully readable and the frames are not empty."
+    }
+   ],
+   "result": "approved"
   }
- ]
+ ],
+ "approval": {
+  "id": "fv-60c0d194c5-0508ae",
+  "sha": "60c0d194c5594f19397571224863258facdb903a262db1801ed3447c5369609c",
+  "cap_hash": "0508ae8695d448a8625229a4eaf8232af11f0dadcd8f448aff778ebf5db66792",
+  "file": "cards/2026-12/reanimal-red-flags-launch-trailer-r2-reel-v1.mp4",
+  "at": "2026-12-23T12:38:26Z",
+  "by": "a3487cd36ac79a41e"
+ }
 }

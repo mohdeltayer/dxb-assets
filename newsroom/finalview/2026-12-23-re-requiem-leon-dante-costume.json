@@ -1,0 +1,111 @@
+{
+ "story": "2026-12-23-re-requiem-leon-dante-costume",
+ "state": "sent_back",
+ "rounds": [
+  {
+   "at": "2026-12-23T18:58:21Z",
+   "by": "add3a1860a6dffafd",
+   "file": "cards/2026-12/re-requiem-dante-costume-direct-reel-v3.mp4",
+   "sha": "43a23893b4b9ee7f29e296e78f0ef60cd5063f90ed99a926e80d36223be4eec3",
+   "cap_hash": "ade0694f3a620ff920faaa92b598a1f392049214077869ff0ead1154ebc424bd",
+   "believes": [
+    "Capcom officially announced a Devil May Cry collaboration in Resident Evil Requiem",
+    "The blonde character with glasses on the cover is wearing, or is, the Dante costume",
+    "The costume that lets you use Dante's sword belongs to the woman shown at 3s-5.5s",
+    "Grace gets a BABYMETAL costume",
+    "The two costumes are part of an Anniversary Edition that releases on 19 March 2027"
+   ],
+   "faults": [
+    {
+     "kind": "cover",
+     "severity": "blocking",
+     "where": "cover",
+     "text": "«زي Dante في لعبة Requiem» over a portrait of a pale-blonde character with glasses (the same shot returns at 15.5s, labelled base-game footage)",
+     "why": "This is neither Leon nor the Dante costume. With Dante's name and the light hair, a first-time viewer would take it to be the Dante outfit. Use a picture of Leon in that costume, such as the Dante side of the 8s shot.",
+     "owner": "picture"
+    },
+    {
+     "kind": "footage",
+     "severity": "blocking",
+     "where": "frame 3.0s-5.5s",
+     "text": "«يتيح الزي استخدام سيف Dante في بعض الهجمات» under footage of a woman in the BABYMETAL costume (Grace)",
+     "why": "A viewer would believe the outfit on screen is the Dante costume and that its wearer gets Dante's sword. The source gives that costume to Leon; Grace's BABYMETAL costume reduces damage after healing.",
+     "owner": "assets"
+    },
+    {
+     "kind": "meaning",
+     "severity": "blocking",
+     "where": "frame 3.0s-18.0s",
+     "text": "The Reel never names Leon: it says «الزي», then «وتحصل Grace على زي من فرقة BABYMETAL», then «يأتي الزيان»",
+     "why": "The viewer is never told who wears the Dante costume, the main fact of the story. Beside the Grace footage at 3s it reads as hers. The captions do name Leon.",
+     "owner": "copy_edit"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "caption",
+     "severity": "minor",
+     "where": "threads",
+     "text": "Text says Anniversary Edition; the link is the Steam page for the Anniversary Kit",
+     "why": "Both contain the costumes, but the Kit is the DLC set for people who already own the base game."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-23T19:37:57Z",
+   "by": "afa6137e59c61975a",
+   "file": "cards/2026-12/re-requiem-dante-costume-direct-r2-reel-v2.mp4",
+   "sha": "850bf97196af7819db8e09a666d054fd38bbe8bca23aca3d756e9bf2212b04ce",
+   "cap_hash": "ade0694f3a620ff920faaa92b598a1f392049214077869ff0ead1154ebc424bd",
+   "believes": [
+    "Capcom officially announced a Devil May Cry collaboration in Resident Evil Requiem: a Dante costume for Leon",
+    "Grace gets a BABYMETAL costume",
+    "According to Famitsu, the Dante costume lets you use Dante's sword in some attacks",
+    "Both costumes come in the Anniversary Edition, out 19 March 2027",
+    "The bearded man with a headset shown while Leon is named is Leon (not supported)"
+   ],
+   "faults": [
+    {
+     "kind": "footage",
+     "severity": "blocking",
+     "where": "frame 5.5s",
+     "text": "Bearded soldier with a headset over «يشمل التعاون زي Dante لشخصية Leon»",
+     "why": "This man is not Leon and wears no Dante costume. No footage label is on screen at this point, so a first-time viewer would likely take him for Leon. Show Leon or the Dante costume while this line is up.",
+     "owner": "assets"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 13.0s",
+     "text": "Blond soldier with a unit badge under the line about the Dante costume and its sword",
+     "why": "He is not shown in the Dante costume and could be taken for Leon. The footage is labelled Echoes of Spencer."
+    },
+    {
+     "kind": "broken",
+     "severity": "minor",
+     "where": "frame 8.0s",
+     "text": "Video window fully black; chip, headline, body and source still shown",
+     "why": "Looks like a trailer fade, but it falls during the Leon/Dante line, so no costume is seen then."
+    },
+    {
+     "kind": "broken",
+     "severity": "minor",
+     "where": "frame 18.0s",
+     "text": "Video window fully black; overlay text still shown",
+     "why": "Looks like a trailer fade."
+    },
+    {
+     "kind": "caption",
+     "severity": "minor",
+     "where": "threads",
+     "text": "Anniversary Edition, with a Steam link to the Anniversary Kit page",
+     "why": "The linked product is the Kit (add-on for owners of the base game). The Edition is supported by Famitsu and the trailer, but the link does not show it, and no caption mentions the Kit."
+    }
+   ],
+   "result": "sent_back"
+  }
+ ]
+}

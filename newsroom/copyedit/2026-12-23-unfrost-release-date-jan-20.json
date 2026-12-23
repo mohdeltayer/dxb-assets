@@ -1,0 +1,78 @@
+{
+ "story": "2026-12-23-unfrost-release-date-jan-20",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-23T08:11:37Z",
+   "by": "ce-helper-unfrost-release-dat",
+   "hash_read": "a3de20af7d8ec6bfdc9125f5830c18e136073b289efccb85bf813722b2dd11bd",
+   "claims": 8,
+   "mechanical_fixed": [
+    {
+     "field": "post_x",
+     "from": "فريق من حتى 4 لاعبين",
+     "to": "فريق يضم ما يصل إلى 4 لاعبين"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "grammar",
+     "field": "post_threads",
+     "text": "فريق من حتى 4 لاعبين",
+     "why": "«من حتى» تركيب غير سليم (ترجمة حرفية لـ up to): لا يدخل حرف الجر «من» على «حتى» بهذا المعنى. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "فريق يضم ما يصل إلى 4 لاعبين"
+    },
+    {
+     "kind": "grammar",
+     "field": "post_quick_x",
+     "text": "فريق من حتى 4 لاعبين",
+     "why": "«من حتى» تركيب غير سليم (ترجمة حرفية لـ up to): لا يدخل حرف الجر «من» على «حتى» بهذا المعنى. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "فريق يضم ما يصل إلى 4 لاعبين"
+    },
+    {
+     "kind": "grammar",
+     "field": "post_quick_threads",
+     "text": "فريق من حتى 4 لاعبين",
+     "why": "«من حتى» تركيب غير سليم (ترجمة حرفية لـ up to): لا يدخل حرف الجر «من» على «حتى» بهذا المعنى. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "فريق يضم ما يصل إلى 4 لاعبين"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-23T08:12:19Z",
+   "by": "ce2-unfrost-release-date-jan-20",
+   "hash_read": "a3de20af7d8ec6bfdc9125f5830c18e136073b289efccb85bf813722b2dd11bd",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-23T09:22:26Z",
+   "by": "a02cc242a60bd42fe",
+   "hash_read": "12bfcfde693460559a39a28f66f7c9ae950156850b499c5daac9698a7b12af18",
+   "claims": 10,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-23T09:42:42Z",
+   "by": "afaaf6ccbdfa438fd",
+   "hash_read": "0b770cbe5944edc0b0398fded9cd2b9f68a1afdcb060b0750e17ec0f66fb2988",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-0b770cbe5944",
+  "hash": "0b770cbe5944edc0b0398fded9cd2b9f68a1afdcb060b0750e17ec0f66fb2988",
+  "at": "2026-12-23T09:42:42Z",
+  "by": "afaaf6ccbdfa438fd",
+  "round": 4
+ }
+}

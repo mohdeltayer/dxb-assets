@@ -1,0 +1,66 @@
+{
+ "story": "2026-12-23-spider-man-miles-morales-18-million-alinea",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-23T11:15:46Z",
+   "by": "ce-helper-p2q-1115",
+   "hash_read": "5d2bda4bb7b903987866d5b5d015d50d5de0b0c8adbef7b57ae2916bcba6fc35",
+   "claims": 4,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-23T12:19:36Z",
+   "by": "aad44d094513dd55c",
+   "hash_read": "2a07442a9e110f833ffe5da4d84868a3cc1ff99d5eb92e15e66202d39dad20b1",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-23T12:30:26Z",
+   "by": "a61389eeabf015161",
+   "hash_read": "624cb7cd8e488094f3a736ec070bd1088b840b1e3e214cf4962a1858546d57f1",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "repeat",
+     "field": "spoken",
+     "text": "تقدر Alinea Analytics مبيعات اللعبة بنحو 18.2 مليون نسخة.",
+     "why": "the first line repeats the headline (مبيعات مليون نسخة): it gives the next fact (who said it, what changes, what is not confirmed)"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-23T12:30:55Z",
+   "by": "a5fbb1acbf665e7f8",
+   "hash_read": "268b6732c4867f81d1798b08bbf37175b83dde73c4048261046811e4edf47bef",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-23T12:41:33Z",
+   "by": "aafaf1f00ba03f194",
+   "hash_read": "760c17c287da0f1e90c4c03e3c7c93cfeace4b65df27fc8fc5b4c6995806aecd",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-760c17c287da",
+  "hash": "760c17c287da0f1e90c4c03e3c7c93cfeace4b65df27fc8fc5b4c6995806aecd",
+  "at": "2026-12-23T12:41:33Z",
+  "by": "aafaf1f00ba03f194",
+  "round": 5
+ }
+}

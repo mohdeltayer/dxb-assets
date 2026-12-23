@@ -1,0 +1,22 @@
+{
+ "name": "re-requiem-dante-costume-direct-r2",
+ "old_rung": "none",
+ "new_rung": "picture",
+ "kept": false,
+ "record": {
+  "cover_source": "key art",
+  "cover_rung": "today's cover (fallback)",
+  "cover_rule4": "not met: art: none passed | frames: none passed",
+  "cover_fallback": "today"
+ },
+ "stations": {
+  "picture": {
+   "result": "fallback",
+   "what": "cover only: old none, new picture; today's cover (fallback) ; frames: "
+  },
+  "final": {
+   "result": "pass",
+   "what": "decode clean; 25.47 s (was 22.93 s, old cover 0.00 s)"
+  }
+ }
+}

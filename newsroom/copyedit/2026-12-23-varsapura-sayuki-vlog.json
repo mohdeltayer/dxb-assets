@@ -1,0 +1,115 @@
+{
+ "story": "2026-12-23-varsapura-sayuki-vlog",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-23T13:12:10Z",
+   "by": "helper-varsapura",
+   "hash_read": "408581b626a7ce2c6f25c737982333321d7aaae3b2f54c5393176101456f80d1",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "unsupported",
+     "field": "post_x",
+     "text": "يومها في المدينة",
+     "why": "المصدر يقول إن المقطع يرصد يومًا من حياة الشرطية Sayuki فقط (サユキの一日)، ولا يذكر أن أحداثه تجري في مدينة."
+    },
+    {
+     "kind": "meaning",
+     "field": "post_x",
+     "text": "بأسلوب المدونة",
+     "why": "المصدر يقول Vlog، أي مدونة مرئية، أما «المدونة» وحدها فتعني المدونة المكتوبة (blog)."
+    },
+    {
+     "kind": "unsupported",
+     "field": "post_threads",
+     "text": "يومها في المدينة",
+     "why": "المصدر يقول إن المقطع يرصد يومًا من حياة الشرطية Sayuki فقط (サユキの一日)، ولا يذكر أن أحداثه تجري في مدينة."
+    },
+    {
+     "kind": "meaning",
+     "field": "post_threads",
+     "text": "بأسلوب المدونة",
+     "why": "المصدر يقول Vlog، أي مدونة مرئية، أما «المدونة» وحدها فتعني المدونة المكتوبة (blog)."
+    },
+    {
+     "kind": "unsupported",
+     "field": "post_quick_x",
+     "text": "يومها في المدينة",
+     "why": "المصدر يقول إن المقطع يرصد يومًا من حياة الشرطية Sayuki فقط (サユキの一日)، ولا يذكر أن أحداثه تجري في مدينة."
+    },
+    {
+     "kind": "meaning",
+     "field": "post_quick_x",
+     "text": "بأسلوب المدونة",
+     "why": "المصدر يقول Vlog، أي مدونة مرئية، أما «المدونة» وحدها فتعني المدونة المكتوبة (blog)."
+    },
+    {
+     "kind": "unsupported",
+     "field": "post_quick_threads",
+     "text": "يومها في المدينة",
+     "why": "المصدر يقول إن المقطع يرصد يومًا من حياة الشرطية Sayuki فقط (サユキの一日)، ولا يذكر أن أحداثه تجري في مدينة."
+    },
+    {
+     "kind": "meaning",
+     "field": "post_quick_threads",
+     "text": "بأسلوب المدونة",
+     "why": "المصدر يقول Vlog، أي مدونة مرئية، أما «المدونة» وحدها فتعني المدونة المكتوبة (blog)."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-23T13:12:27Z",
+   "by": "helper2-varsapura",
+   "hash_read": "aa611845d9603dff154050a2cbb9bec9eb1cf12a5d771f7dc965eebb49fd68b2",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "number",
+     "field": "post_threads",
+     "text": "4",
+     "why": "not found in the source text (not cleared by the reader)"
+    },
+    {
+     "kind": "number",
+     "field": "post_threads",
+     "text": "4",
+     "why": "not found in the source text (not cleared by the reader)"
+    },
+    {
+     "kind": "number",
+     "field": "post_quick_threads",
+     "text": "4",
+     "why": "not found in the source text (not cleared by the reader)"
+    },
+    {
+     "kind": "number",
+     "field": "post_quick_threads",
+     "text": "4",
+     "why": "not found in the source text (not cleared by the reader)"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-23T13:13:01Z",
+   "by": "helper3-varsapura",
+   "hash_read": "aa611845d9603dff154050a2cbb9bec9eb1cf12a5d771f7dc965eebb49fd68b2",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-aa611845d960",
+  "hash": "aa611845d9603dff154050a2cbb9bec9eb1cf12a5d771f7dc965eebb49fd68b2",
+  "at": "2026-12-23T13:13:01Z",
+  "by": "helper3-varsapura",
+  "round": 3
+ }
+}

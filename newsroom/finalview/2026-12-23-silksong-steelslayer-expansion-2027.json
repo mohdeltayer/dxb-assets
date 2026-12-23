@@ -1,0 +1,93 @@
+{
+ "story": "2026-12-23-silksong-steelslayer-expansion-2027",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-23T08:48:37Z",
+   "by": "final-viewer-silk-0850",
+   "file": "/tmp/claude-0/-home-user-dxb-queue/166ea09a-f620-5abf-99e9-1217ae6e4624/scratchpad/silk2.mp4",
+   "sha": "cecaec652e8c50752695da23de017d50dedbee510aeda0a52faf680ce8498af7",
+   "cap_hash": "de48eac4f65f8e78aeb9471c23cf01991e0b6fc7e2e302ea0b3df78e134d1df2",
+   "believes": [
+    "Team Cherry officially announced a free expansion for Silksong called Steelslayer.",
+    "It adds new boss fights and tools, with new music by Christopher Larkin, free to all players of the game.",
+    "From the cover: the pink-haired character with the pig-like creature is part of Silksong or its new expansion.",
+    "The gameplay shown is from the base game, not the expansion (stated on screen). The release year (2027) appears only in the captions."
+   ],
+   "faults": [
+    {
+     "kind": "wrong_game",
+     "severity": "blocking",
+     "where": "cover",
+     "text": "Large top-right panel shows a pink-haired, big-eyed character with a yellow pig-like creature, beside the headline «توسعة مجانية للعبة Silksong»",
+     "why": "This is not a Silksong character. It appears to come from the source post's art of Hornet with the TC Presents friends' games. It is the most prominent face on the cover, so a first-time viewer would take it to be from Silksong or the expansion.",
+     "owner": "assets"
+    },
+    {
+     "kind": "cover",
+     "severity": "blocking",
+     "where": "cover",
+     "text": "Hornet is confined to the bottom panel: the horns are cut by the diagonal panel edge, the face is cropped close and the headline sits over the head area",
+     "why": "The one recognisable Silksong character does not have its head fully in frame, while the unrelated character is shown whole-faced.",
+     "owner": "picture"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "cover",
+     "severity": "minor",
+     "where": "cover",
+     "text": "«رسمي» chip sits over the pink character's forehead",
+     "why": "Untidy overlap; the chip stays readable."
+    },
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "frame 3.0s-20.5s",
+     "text": "No release year on screen",
+     "why": "The source and captions say 2027; the Reel alone does not say when it arrives."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-23T09:35:53Z",
+   "by": "aac6fb438a96f5bce",
+   "file": "cards/2026-12/silksong-steelslayer-expansion-direct-reel-v4.mp4",
+   "sha": "858930d971e1c164d47698d0601a6d9e67f91eeec7c8f9fb1f0f70d1d9d5a4ee",
+   "cap_hash": "de48eac4f65f8e78aeb9471c23cf01991e0b6fc7e2e302ea0b3df78e134d1df2",
+   "believes": [
+    "Team Cherry officially announced a free expansion called Steelslayer for Silksong",
+    "It adds new boss fights and new tools, with new music by Christopher Larkin",
+    "It is free for all players of the game",
+    "The gameplay shown is from the base game, not the expansion"
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "frame 0.4s to 20.5s",
+     "text": "No release year on the cover, headline or body lines in any sampled frame",
+     "why": "The source and both caption texts say 2027. A viewer of the Reel alone could assume the expansion is already out, though nothing on screen says it is available now."
+    },
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "cover, frame 3s to 20.5s",
+     "text": "Faint circular play-button mark in the upper left background",
+     "why": "Looks like a leftover player icon. It is barely visible and changes nothing about the story."
+    }
+   ],
+   "result": "approved"
+  }
+ ],
+ "approval": {
+  "id": "fv-858930d971-de48ea",
+  "sha": "858930d971e1c164d47698d0601a6d9e67f91eeec7c8f9fb1f0f70d1d9d5a4ee",
+  "cap_hash": "de48eac4f65f8e78aeb9471c23cf01991e0b6fc7e2e302ea0b3df78e134d1df2",
+  "file": "cards/2026-12/silksong-steelslayer-expansion-direct-reel-v4.mp4",
+  "at": "2026-12-23T09:35:53Z",
+  "by": "aac6fb438a96f5bce"
+ }
+}

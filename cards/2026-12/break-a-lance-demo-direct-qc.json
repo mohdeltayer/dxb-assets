@@ -1,0 +1,474 @@
+{
+ "name": "break-a-lance-demo-direct",
+ "out": "cards/2026-12/break-a-lance-demo-direct-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "no ledger search recorded: python3 newsroom/ledger.py find <words> --record 2026-12-23-break-a-lance-demo-jan-14"
+  },
+  {
+   "stage": "build gate",
+   "detail": "story file: \"footage\" missing"
+  },
+  {
+   "stage": "build gate",
+   "detail": "story file: \"subject_person\" missing: null, or {\"name\", \"role\", \"photo_source\"} when a person is the subject (adv-20261111-person-stories-gate)"
+  },
+  {
+   "stage": "build gate",
+   "detail": "reel_check missing: fill newsroom/reel-check.md into the job as \"reel_check\""
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 6: break-a-lance-trailer.mp4 at 62.0 s: a publisher slate or title card; source text: Lance STEAM BREAKALANCECOM Studios; too dark; no clean moment among 4 candidates, kept"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 0,
+   "step": "a",
+   "why": "break-a-lance-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+  },
+  {
+   "kind": "picture",
+   "slot": 6,
+   "step": "frames",
+   "why": "kept: a publisher slate or title card; source text: Lance STEAM BREAKALANCECOM Studios; too dark"
+  },
+  {
+   "kind": "sound",
+   "slot": "reel",
+   "step": "f2",
+   "why": "music 11.5% of the track (< 40%) under 6 shot(s) from other moments; the stretch at 40.0 s refused (music stem not clean (leftover 17.6% > 5.0%)); our bed"
+  }
+ ],
+ "job_to_pass_min": 9.3,
+ "at": "2026-12-23T10:29:30Z",
+ "findings": [],
+ "notes": [
+  "length 19.6 s before the end card (target 12 to 20 s)",
+  "render_job: audio split: not applied, audio as rendered; reason music only 11.5% of the track (< 40.0%); music_pct 11.5; leak_pct 4.1; cache {'hit': 0, 'miss': 4}; separate_secs 7.4; secs 10.4",
+  "render_job: lifeless: {\"score\": 5.7, \"still_share\": 0.044, \"longest_still\": 0.9, \"cuts_per_10s\": 3.41, \"held_under_text\": 0.0, \"secs\": 20.5, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+ ],
+ "autofixed": [
+  {
+   "where": "shot 2",
+   "rule": "subject_drift",
+   "what": "moved from 11.50 to 13.00 s, the nearest stretch of the same source with the subject inside",
+   "before": [
+    "break-a-lance-trailer.mp4",
+    11.5,
+    3.0,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   "after": [
+    "break-a-lance-trailer.mp4",
+    13.0,
+    3.0,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ]
+  },
+  {
+   "where": "shot 3",
+   "rule": "subject_drift",
+   "what": "trimmed to 1.80 s, its longest safe length before the subject leaves the 9:16 window",
+   "before": [
+    "break-a-lance-trailer.mp4",
+    16.0,
+    3.0,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   "after": [
+    "break-a-lance-trailer.mp4",
+    16.0,
+    1.8,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ]
+  },
+  {
+   "where": "shot 4",
+   "rule": "fill",
+   "what": "lengthened 3.00 to 4.20 s to keep the time shot 3 gave up",
+   "before": 3.0,
+   "after": 4.2
+  }
+ ],
+ "job_sha": "317816fce6575617a934dae9815887fe6921dcdb",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 0.56,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": 1.78,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/break-a-lance-demo-direct-look-1.jpg",
+  "cards/2026-12/break-a-lance-demo-direct-look-2.jpg",
+  "cards/2026-12/break-a-lance-demo-direct-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed-auto:neon (station F2: music 11.5% of the track (< 40%) under 6 shot(s) from other moments; the stretch at 40.0 s refused (music stem not clean (leftover 17.6% > 5.0%)); our bed)",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "pass",
+   "what": ""
+  }
+ },
+ "job_path": "jobs/done/break-a-lance-demo-direct.json",
+ "stage_minutes": {
+  "queue": 0.02,
+  "setup": 0.17,
+  "fetch": 0.64,
+  "shots": 1.04,
+  "checks": 2.02,
+  "render": 3.38,
+  "after": 0.74,
+  "upload": 0.08,
+  "job": 7.83
+ },
+ "job_after_autofix": {
+  "name": "break-a-lance-demo-direct",
+  "story": "2026-12-23-break-a-lance-demo-jan-14",
+  "footage_source": "steam:5797180",
+  "kind_news": "news",
+  "story_class": "announcement",
+  "built_by": "production-2",
+  "render_lane": "server",
+  "out": "cards/2026-12/break-a-lance-demo-direct-reel-v1.mp4",
+  "footage": [
+   {
+    "file": "break-a-lance-trailer.mp4",
+    "steam": 5797180,
+    "trailer": "Break a Lance - Trailer",
+    "start": 0,
+    "seconds": 76,
+    "trailer_id": "5797180"
+   }
+  ],
+  "shots": [
+   [
+    "break-a-lance-trailer.mp4",
+    3.07,
+    3.0,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "break-a-lance-trailer.mp4",
+    8.0,
+    3.0,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "break-a-lance-trailer.mp4",
+    13.0,
+    3.0,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "break-a-lance-trailer.mp4",
+    16.0,
+    1.8,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "break-a-lance-trailer.mp4",
+    28.0,
+    4.2,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "break-a-lance-trailer.mp4",
+    50.5,
+    3.0,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "break-a-lance-trailer.mp4",
+    62.0,
+    4.0,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ]
+  ],
+  "lines": [
+   [
+    1,
+    3,
+    [
+     [
+      "مبارزة بالرماح على ظهور الخيل\nتحسمها فيزياء الضربة.",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    3,
+    5,
+    [
+     [
+      "الديمو المجاني متاح الآن\nعلى Steam.",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ],
+   [
+    5,
+    7,
+    [
+     [
+      "وتصدر اللعبة الكاملة\nيوم 13 يناير 2027.",
+      {
+       "size": 54
+      }
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    7,
+    "المصدر: Steam",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ],
+  "spoken": "مبارزة بالرماح على ظهور الخيل تحسمها فيزياء الضربة. الديمو المجاني متاح الآن على Steam. وتصدر اللعبة الكاملة يوم 13 يناير 2027.",
+  "headline": "لعبة Break a Lance\nلها ديمو مجاني",
+  "label": "رسمي",
+  "chip": "رسمي",
+  "game": "Break a Lance",
+  "game_short": "Break a Lance",
+  "game_key": "break a lance",
+  "game_aliases": [
+   "Break a Lance"
+  ],
+  "genre": [
+   "sports",
+   "indie"
+  ],
+  "texts": {
+   "instagram": "رسمي: ديمو مجاني للعبة مبارزة الفرسان Break a Lance\n\nصار بإمكانك تجربة Break a Lance مجانًا على Steam، وهي لعبة مبارزة بالرماح على ظهور الخيل، تحدد فيها فيزياء الضربة من يسقط عن حصانه.\n\nوتصدر اللعبة الكاملة يوم 13 يناير 2027.\n\nالمصدر: Steam\n\n#ألعاب #أخبار_الألعاب #BreakALance",
+   "x": "رسمي: ديمو Break a Lance المجاني متاح على Steam، وفي هذه اللعبة تحسم فيزياء الضربة من يسقط عن حصانه.",
+   "reel_x": "رسمي: ديمو Break a Lance المجاني متاح على Steam، وفي هذه اللعبة تحسم فيزياء الضربة من يسقط عن حصانه.",
+   "threads": "رسمي: ديمو Break a Lance المجاني متاح على Steam، وفي هذه اللعبة تحسم فيزياء الضربة من يسقط عن حصانه.\n\nالمصدر: Steam\nhttps://store.steampowered.com/app/5797180/",
+   "reel_threads": "رسمي: ديمو Break a Lance المجاني متاح على Steam، وفي هذه اللعبة تحسم فيزياء الضربة من يسقط عن حصانه.\n\nالمصدر: Steam\nhttps://store.steampowered.com/app/5797180/",
+   "hook": "جرّب مجانًا\nBreak a Lance",
+   "hook_short": "جرّب مجانًا\nBreak a Lance"
+  },
+  "hook": "جرّب مجانًا\nBreak a Lance",
+  "hook_short": "جرّب مجانًا\nBreak a Lance",
+  "opener_hook": "جرّب مجانًا\nBreak a Lance",
+  "source": "المصدر: Steam",
+  "date": "2026-12-23",
+  "theme": "stylized",
+  "style": "lines",
+  "template": "trailer",
+  "skin": "house",
+  "cut": false,
+  "track": [
+   "break-a-lance-trailer.mp4",
+   3.07
+  ],
+  "track_from_first_shot": true,
+  "event_art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5797180/fa481ef01d0d7cd7647f551796e07e5a9b8deb3c/ss_fa481ef01d0d7cd7647f551796e07e5a9b8deb3c.1920x1080.jpg",
+  "layout": "showcase",
+  "showcase_bg": "blur",
+  "showcase_fit": "full",
+  "showcase_rows": 3,
+  "head_size": 76,
+  "story_blocks": true,
+  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+  "decision_log": {
+   "shots": "clean stretches of the official Steam trailer; caption screens and end cards left out",
+   "source": "direct job by p2-reel"
+  },
+  "cut_ok": [
+   [
+    "break-a-lance-trailer.mp4",
+    0.0,
+    "one stretch of the official trailer; its own cuts are part of it"
+   ],
+   [
+    "break-a-lance-trailer.mp4",
+    8.0,
+    "one stretch of the official trailer; its own cuts are part of it"
+   ],
+   [
+    "break-a-lance-trailer.mp4",
+    11.5,
+    "one stretch of the official trailer; its own cuts are part of it"
+   ],
+   [
+    "break-a-lance-trailer.mp4",
+    16.0,
+    "one stretch of the official trailer; its own cuts are part of it"
+   ],
+   [
+    "break-a-lance-trailer.mp4",
+    28.0,
+    "one stretch of the official trailer; its own cuts are part of it"
+   ],
+   [
+    "break-a-lance-trailer.mp4",
+    50.5,
+    "one stretch of the official trailer; its own cuts are part of it"
+   ],
+   [
+    "break-a-lance-trailer.mp4",
+    62.0,
+    "one stretch of the official trailer; its own cuts are part of it"
+   ]
+  ],
+  "frame_ok": [
+   [
+    "break-a-lance-trailer.mp4",
+    0.0,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "break-a-lance-trailer.mp4",
+    8.0,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "break-a-lance-trailer.mp4",
+    11.5,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "break-a-lance-trailer.mp4",
+    16.0,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "break-a-lance-trailer.mp4",
+    28.0,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "break-a-lance-trailer.mp4",
+    50.5,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "break-a-lance-trailer.mp4",
+    62.0,
+    "showcase layout shows the whole frame"
+   ]
+  ],
+  "opener": {
+   "auto": true
+  },
+  "jingle": "neon",
+  "sound": "neon",
+  "sound_station": [
+   {
+    "result": "pass",
+    "what": ""
+   }
+  ],
+  "stations": {
+   "sound": {
+    "result": "pass",
+    "at": "2026-12-23T10:21:30Z"
+   },
+   "assets": {
+    "result": "pass",
+    "at": "2026-12-23T10:21:31Z"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "pass",
+    "at": "2026-12-23T10:21:30Z",
+    "station": "sound"
+   },
+   {
+    "result": "pass",
+    "at": "2026-12-23T10:21:31Z",
+    "station": "assets"
+   }
+  ],
+  "max_zoom": 2.0,
+  "freshness": {
+   "assets": [
+    {
+     "file": "break-a-lance-trailer.mp4",
+     "kind": "video",
+     "date": "2026-12-08",
+     "how": "steam upload stamp"
+    }
+   ],
+   "latest_release": "2027-01-13",
+   "actions": [],
+   "secs": 0.8
+  }
+ }
+}

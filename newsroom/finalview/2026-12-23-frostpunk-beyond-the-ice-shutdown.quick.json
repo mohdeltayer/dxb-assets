@@ -1,0 +1,89 @@
+{
+ "story": "2026-12-23-frostpunk-beyond-the-ice-shutdown.quick",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-23T14:15:45Z",
+   "by": "helper-2026-12-23-frostpunk-beyond-the-ice-shutdown",
+   "file": "cards/quick/2026-12/2026-12-23-frostpunk-beyond-the-ice-shutdown.jpg",
+   "sha": "c15ecf3d724bef640c2f3d18231fa69add55d42f422694ffd35f512e184c3e48",
+   "cap_hash": "d9d885db84bd8c8c43e5994d6e3abfb54420055072ad435cb427073ea4dbdb36",
+   "believes": [
+    "From the picture: Frostpunk: Beyond the Ice has just arrived on mobile (\"Now on Mobile\", dated 23 December 2026), with Com2uS as the source.",
+    "From the captions: Com2uS will end the mobile game's service on 27 January 2027 at 6am Dubai time and refund unused paid currency, according to Game*Spark."
+   ],
+   "faults": [
+    {
+     "kind": "meaning",
+     "severity": "blocking",
+     "where": "cover",
+     "text": "Classic Survival Simulation Game / Now on Mobile, with the date 23 December 2026 and no Arabic headline or chip about the shutdown",
+     "why": "The only picture is launch promo art announcing that the game is now available. A first-time viewer would believe it has just released, while the source reports a service shutdown (the game came out in October 2024, and paid sales ended on 23 December 2026). It contradicts the captions.",
+     "owner": "copy_edit"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "label",
+     "severity": "minor",
+     "where": "cover",
+     "text": "No «تقرير» or «رسمي» chip on the image",
+     "why": "A shutdown story takes one of these labels. Only the captions carry «تقرير»."
+    },
+    {
+     "kind": "attribution",
+     "severity": "minor",
+     "where": "cover",
+     "text": "المصدر: Com2uS",
+     "why": "The captions credit Game*Spark. The footer may be read as the source of the news rather than of the art."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-23T14:18:09Z",
+   "by": "helper-frost2",
+   "file": "cards/quick/2026-12/2026-12-23-frostpunk-beyond-the-ice-shutdown.jpg",
+   "sha": "f5412543bba3680582cabe83621599bd4316775b8f9386e77ca62ab649c7906d",
+   "cap_hash": "d9d885db84bd8c8c43e5994d6e3abfb54420055072ad435cb427073ea4dbdb36",
+   "believes": [
+    "Com2uS will end service for the mobile game Frostpunk: Beyond the Ice on 27 January 2027 at 6:00 a.m. Dubai time",
+    "Unused paid currency will be refunded",
+    "This is reported according to Game*Spark; the picture is Com2uS material for the game"
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "cover",
+     "text": "Win Support to Progress Faster / \"We successfully survived through the disaster...\"",
+     "why": "The picture is an English promotional screenshot with no on-image mention of the shutdown, so seen without the caption it reads as an advert. The captions state the news clearly and the picture claims nothing false about it."
+    },
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "cover",
+     "text": "Digital Lounge watermark over the end of 'Faster'",
+     "why": "The watermark overlaps the game's own slogan; both are still legible."
+    },
+    {
+     "kind": "attribution",
+     "severity": "minor",
+     "where": "cover",
+     "text": "المصدر: Com2uS on the image; captions say بحسب Game*Spark",
+     "why": "The image footer reads as the picture credit while the news is attributed to Game*Spark. Com2uS is the developer and announcer named in the source, so nothing false is implied."
+    }
+   ],
+   "result": "approved"
+  }
+ ],
+ "approval": {
+  "id": "fv-f5412543bb-d9d885",
+  "sha": "f5412543bba3680582cabe83621599bd4316775b8f9386e77ca62ab649c7906d",
+  "cap_hash": "d9d885db84bd8c8c43e5994d6e3abfb54420055072ad435cb427073ea4dbdb36",
+  "file": "cards/quick/2026-12/2026-12-23-frostpunk-beyond-the-ice-shutdown.jpg",
+  "at": "2026-12-23T14:18:09Z",
+  "by": "helper-frost2"
+ }
+}

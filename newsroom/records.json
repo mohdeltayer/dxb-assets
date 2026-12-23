@@ -2429,18 +2429,18 @@
   "note": "quick live 2026-12-21T05:45:00Z (was: scheduled)",
   "published": [
    {
-    "kind": "quick",
+    "kind": "story",
     "published_at": "2026-12-21T05:45:00Z",
     "via": "buffer"
    },
    {
-    "kind": "story",
-    "published_at": "2026-12-21T05:45:00Z",
+    "kind": "quick",
+    "published_at": "2026-12-23T11:30:54Z",
     "via": "buffer"
    }
   ],
   "published_at": "2026-12-21T05:45:00Z",
-  "quick_at": "2026-12-21T05:45:00Z",
+  "quick_at": "2026-12-23T11:30:54Z",
   "since": "2026-12-21T05:45:00Z",
   "slot": "2026-12-21T09:45:00+04:00",
   "state": "published",
@@ -2649,12 +2649,12 @@
   "published": [
    {
     "kind": "quick",
-    "published_at": "2026-12-22T14:30:42Z",
+    "published_at": "2026-12-23T10:05:09Z",
     "via": "buffer"
    }
   ],
-  "published_at": "2026-12-22T14:30:42Z",
-  "quick_at": "2026-12-22T14:30:42Z",
+  "published_at": "2026-12-23T10:05:09Z",
+  "quick_at": "2026-12-23T10:05:09Z",
   "since": "2026-12-22T14:30:42Z",
   "slot": "2026-12-22T18:30:00+04:00",
   "state": "published"
@@ -3061,13 +3061,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-23T09:45:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-23T09:45:00+04:00",
-  "since": "2026-12-22T18:17:34Z",
+  "note": "quick live 2026-12-23T09:45:00+04:00; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T09:45:00+04:00",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T09:45:00+04:00",
+  "quick_at": "2026-12-23T09:45:00+04:00",
+  "since": "2026-12-23T09:45:00+04:00",
   "slot": "2026-12-23T09:45:00+04:00",
-  "state": "scheduled"
+  "state": "quick_out"
  },
  "2026-12-22-bleach-brave-souls-bankai-live-year-end-dec-29": {
   "commission": "quick",
@@ -3121,10 +3131,10 @@
     "state": "scheduled"
    }
   },
-  "note": "quick scheduled for 2026-12-23T13:35:00+04:00 (was: building)",
-  "since": "2026-12-22T19:18:32Z",
+  "note": "over 2 h past its slot 2026-12-23T13:35:00+04:00 with no proof of publish (was: scheduled)",
+  "since": "2026-12-23T11:42:37Z",
   "slot": "2026-12-23T13:35:00+04:00",
-  "state": "scheduled"
+  "state": "overdue"
  },
  "2026-12-22-bloodbound-vampire-hunters-free-to-play": {
   "commission": "quick",
@@ -3233,13 +3243,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-23T08:55:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-23T08:55:00+04:00 (was: building)",
-  "since": "2026-12-22T17:22:33Z",
+  "note": "quick live 2026-12-23T04:55:10Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T04:55:10Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T04:55:10Z",
+  "quick_at": "2026-12-23T04:55:10Z",
+  "since": "2026-12-23T04:55:10Z",
   "slot": "2026-12-23T08:55:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-22-capcom-net-catcher-shutting-down": {
   "commission": "quick",
@@ -3329,13 +3349,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-23T08:45:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-23T08:45:00+04:00 (was: building)",
-  "since": "2026-12-22T17:22:33Z",
+  "note": "quick live 2026-12-23T04:45:11Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T04:45:11Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T04:45:11Z",
+  "quick_at": "2026-12-23T04:45:11Z",
+  "since": "2026-12-23T04:45:11Z",
   "slot": "2026-12-23T08:45:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-22-cast-n-chill-out-now-xbox-series": {
   "commission": "reel",
@@ -3396,13 +3426,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-23T13:25:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-23T13:25:00+04:00 (was: building)",
-  "since": "2026-12-22T19:18:32Z",
+  "note": "quick live 2026-12-23T11:07:33.567Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T11:07:33Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T11:07:33Z",
+  "quick_at": "2026-12-23T11:07:33Z",
+  "since": "2026-12-23T11:07:33.567Z",
   "slot": "2026-12-23T13:25:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-22-chunithm-mate-plus-goods-campaign": {
   "commission": "quick",
@@ -3690,12 +3730,12 @@
   "published": [
    {
     "kind": "quick",
-    "published_at": "2026-12-22T14:05:00Z",
+    "published_at": "2026-12-23T12:07:31Z",
     "via": "buffer"
    }
   ],
-  "published_at": "2026-12-22T14:05:00Z",
-  "quick_at": "2026-12-22T14:05:00Z",
+  "published_at": "2026-12-23T12:07:31Z",
+  "quick_at": "2026-12-23T12:07:31Z",
   "since": "2026-12-22T14:05:00Z",
   "slot": "2026-12-22T18:05:00+04:00",
   "state": "published"
@@ -3705,13 +3745,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-23T11:25:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-23T11:25:00+04:00 (was: building)",
-  "since": "2026-12-22T18:17:37Z",
+  "note": "quick live 2026-12-23T07:25:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T07:25:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T07:25:00Z",
+  "quick_at": "2026-12-23T07:25:00Z",
+  "since": "2026-12-23T07:25:00Z",
   "slot": "2026-12-23T11:25:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-22-discopup-nintendo-switch": {
   "commission": "quick",
@@ -3795,12 +3845,12 @@
   "published": [
    {
     "kind": "quick",
-    "published_at": "2026-12-22T15:30:00Z",
+    "published_at": "2026-12-23T11:05:51Z",
     "via": "buffer"
    }
   ],
-  "published_at": "2026-12-22T15:30:00Z",
-  "quick_at": "2026-12-22T15:30:00Z",
+  "published_at": "2026-12-23T11:05:51Z",
+  "quick_at": "2026-12-23T11:05:51Z",
   "since": "2026-12-22T15:30:00Z",
   "slot": "2026-12-22T19:30:00+04:00",
   "state": "published"
@@ -3818,12 +3868,12 @@
   "published": [
    {
     "kind": "quick",
-    "published_at": "2026-12-22T10:40:00Z",
+    "published_at": "2026-12-23T05:00:50Z",
     "via": "buffer"
    }
   ],
-  "published_at": "2026-12-22T10:40:00Z",
-  "quick_at": "2026-12-22T10:40:00Z",
+  "published_at": "2026-12-23T05:00:50Z",
+  "quick_at": "2026-12-23T05:00:50Z",
   "since": "2026-12-22T10:40:00Z",
   "slot": "2026-12-22T14:40:00+04:00",
   "state": "published"
@@ -3932,13 +3982,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-23T10:15:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-23T10:15:00+04:00 (was: building)",
-  "since": "2026-12-22T18:17:35Z",
+  "note": "quick live 2026-12-23T06:15:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T06:15:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T06:15:00Z",
+  "quick_at": "2026-12-23T06:15:00Z",
+  "since": "2026-12-23T06:15:00Z",
   "slot": "2026-12-23T10:15:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-22-elden-ring-steam-awards-hall-of-fame": {
   "commission": "quick",
@@ -3965,23 +4025,46 @@
  },
  "2026-12-22-elder-scrolls-6-2028-rumour": {
   "commission": "quick",
-  "note": "dropped: duplicate: posted earlier today as tes-vi-schreier-2028-comment (was: building)",
+  "forms": {
+   "quick": {
+    "state": "published",
+    "via": "buffer"
+   }
+  },
+  "note": "quick live 2026-12-23T11:55:04Z (was: dropped)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T11:55:04Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T11:55:04Z",
+  "quick_at": "2026-12-23T11:55:04Z",
   "reason": "duplicate: posted earlier today as tes-vi-schreier-2028-comment",
-  "since": "2026-12-22T19:19:29Z",
-  "state": "dropped"
+  "since": "2026-12-23T11:55:04Z",
+  "state": "published"
  },
  "2026-12-22-electric-callboy-bloodborne-elden-ring": {
   "commission": "quick",
   "forms": {
    "quick": {
     "slot": "2026-12-23T11:05:00+04:00",
-    "state": "scheduled"
+    "state": "published"
    }
   },
-  "note": "quick scheduled for 2026-12-23T11:05:00+04:00 (was: building)",
-  "since": "2026-12-22T18:17:36Z",
+  "note": "quick live 2026-12-23T08:32:15Z (was: overdue)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T08:32:15Z"
+   }
+  ],
+  "published_at": "2026-12-23T08:32:15Z",
+  "quick_at": "2026-12-23T08:32:15Z",
+  "since": "2026-12-23T08:32:15Z",
   "slot": "2026-12-23T11:05:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-22-epic-free-mahjong-roguelike-until-dec-23-denfaminico": {
   "commission": "quick",
@@ -4044,12 +4127,12 @@
   "published": [
    {
     "kind": "quick",
-    "published_at": "2026-12-22T13:50:00Z",
+    "published_at": "2026-12-23T09:25:05Z",
     "via": "buffer"
    }
   ],
-  "published_at": "2026-12-22T13:50:00Z",
-  "quick_at": "2026-12-22T13:50:00Z",
+  "published_at": "2026-12-23T09:25:05Z",
+  "quick_at": "2026-12-23T09:25:05Z",
   "since": "2026-12-22T13:50:00Z",
   "slot": "2026-12-22T17:50:00+04:00",
   "state": "published"
@@ -4150,27 +4233,33 @@
    },
    "reel": {
     "slot": "2026-12-23T09:30:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": "2026-12-22T12:45:00+04:00",
     "state": "scheduled"
    }
   },
-  "note": "reel scheduled for 2026-12-23T09:30:00Z (was: quick_out)",
+  "note": "reel live 2026-12-23T09:30:00Z (was: scheduled)",
   "published": [
    {
     "kind": "quick",
     "published_at": "2026-12-22T08:45:20Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-23T10:35:55Z"
    }
   ],
   "published_at": "2026-12-22T08:45:20Z",
   "quick_at": "2026-12-22T08:45:20Z",
   "reason": "risk card p2quick-20261222-fashion-mall-risk open; post after 01:46Z if no answer",
-  "since": "2026-12-23T04:45:11Z",
+  "reel_at": "2026-12-23T10:35:55Z",
+  "since": "2026-12-23T09:30:00Z",
   "slot": "2026-12-23T09:30:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-22-faze-up-next-cs2-academy-roster": {
   "commission": "quick",
@@ -4316,14 +4405,22 @@
   "forms": {
    "quick": {
     "slot": "2026-12-23T11:45:00+04:00",
-    "state": "scheduled"
+    "state": "published"
    }
   },
-  "note": "quick scheduled for 2026-12-23T11:45:00+04:00 (was: held)",
+  "note": "quick live 2026-12-23T07:45:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T07:45:00Z"
+   }
+  ],
+  "published_at": "2026-12-23T07:45:00Z",
+  "quick_at": "2026-12-23T07:45:00Z",
   "reason": "risk card open, posts from the next run after 18:45Z with no answer",
-  "since": "2026-12-22T19:10:07Z",
+  "since": "2026-12-23T07:45:00Z",
   "slot": "2026-12-23T11:45:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-22-fortnite-ai-play-ban-warning": {
   "commission": "quick",
@@ -4377,17 +4474,26 @@
   "forms": {
    "quick": {
     "slot": "2026-12-23T12:45:00+04:00",
-    "state": "scheduled"
+    "state": "published"
    },
    "reel": {
     "slot": "2026-12-23T01:00:00Z",
     "state": "scheduled"
    }
   },
-  "note": "over 2 h past its slot 2026-12-23T01:00:00Z with no proof of publish (was: scheduled)",
-  "since": "2026-12-23T03:02:54Z",
+  "note": "replaced by 2026-12-23-forza-horizon-6-legendary-explorers (was: quick_out)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T08:45:31Z"
+   }
+  ],
+  "published_at": "2026-12-23T08:45:31Z",
+  "quick_at": "2026-12-23T08:45:31Z",
+  "replaced_by": "2026-12-23-forza-horizon-6-legendary-explorers",
+  "since": "2026-12-23T10:18:09Z",
   "slot": "2026-12-23T01:00:00Z",
-  "state": "overdue"
+  "state": "done"
  },
  "2026-12-22-forza-horizon-6-legendary-explorers": {
   "forms": {
@@ -4413,7 +4519,8 @@
   "forms": {
    "quick": {
     "slot": "2026-12-23T08:35:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "reel": {
     "slot": "2026-12-23T02:00:00Z",
@@ -4425,9 +4532,15 @@
    {
     "kind": "reel",
     "published_at": "2026-12-23T03:01:21Z"
+   },
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T04:35:13Z",
+    "via": "buffer"
    }
   ],
   "published_at": "2026-12-23T03:01:21Z",
+  "quick_at": "2026-12-23T04:35:13Z",
   "reel_at": "2026-12-23T03:01:21Z",
   "since": "2026-12-23T03:01:21Z",
   "slot": "2026-12-23T02:00:00Z",
@@ -4441,10 +4554,10 @@
     "state": "scheduled"
    }
   },
-  "note": "quick scheduled for 2026-12-23T08:25:00+04:00 (was: building)",
-  "since": "2026-12-22T17:22:32Z",
+  "note": "over 2 h past its slot 2026-12-23T08:25:00+04:00 with no proof of publish (was: scheduled)",
+  "since": "2026-12-23T06:27:55Z",
   "slot": "2026-12-23T08:25:00+04:00",
-  "state": "scheduled"
+  "state": "overdue"
  },
  "2026-12-22-genshin-impact-pinma-playable-character-4gamer": {
   "commission": "quick",
@@ -4670,12 +4783,12 @@
   "published": [
    {
     "kind": "quick",
-    "published_at": "2026-12-22T10:30:00Z",
+    "published_at": "2026-12-23T04:40:03Z",
     "via": "buffer"
    }
   ],
-  "published_at": "2026-12-22T10:30:00Z",
-  "quick_at": "2026-12-22T10:30:00Z",
+  "published_at": "2026-12-23T04:40:03Z",
+  "quick_at": "2026-12-23T04:40:03Z",
   "since": "2026-12-22T10:30:00Z",
   "slot": "2026-12-22T14:30:00+04:00",
   "state": "published"
@@ -4938,10 +5051,10 @@
     "state": "scheduled"
    }
   },
-  "note": "quick scheduled for 2026-12-23T10:55:00+04:00 (was: building)",
-  "since": "2026-12-22T18:17:36Z",
+  "note": "over 2 h past its slot 2026-12-23T10:55:00+04:00 with no proof of publish (was: scheduled)",
+  "since": "2026-12-23T09:00:33Z",
   "slot": "2026-12-23T10:55:00+04:00",
-  "state": "scheduled"
+  "state": "overdue"
  },
  "2026-12-22-halo-methodical-lead-hiring": {
   "commission": "quick",
@@ -5002,12 +5115,12 @@
   "published": [
    {
     "kind": "quick",
-    "published_at": "2026-12-22T13:25:00Z",
+    "published_at": "2026-12-23T11:25:02Z",
     "via": "buffer"
    }
   ],
-  "published_at": "2026-12-22T13:25:00Z",
-  "quick_at": "2026-12-22T13:25:00Z",
+  "published_at": "2026-12-23T11:25:02Z",
+  "quick_at": "2026-12-23T11:25:02Z",
   "reason": "risk card open, sends after 12:47Z if no answer",
   "since": "2026-12-22T13:25:00Z",
   "slot": "2026-12-22T17:25:00+04:00",
@@ -5091,10 +5204,10 @@
     "state": "scheduled"
    }
   },
-  "note": "quick scheduled for 2026-12-23T12:25:00+04:00 (was: building)",
-  "since": "2026-12-22T19:18:31Z",
+  "note": "over 2 h past its slot 2026-12-23T12:25:00+04:00 with no proof of publish (was: scheduled)",
+  "since": "2026-12-23T10:27:41Z",
   "slot": "2026-12-23T12:25:00+04:00",
-  "state": "scheduled"
+  "state": "overdue"
  },
  "2026-12-22-higgsfield-ai-video-concept-art-accusation-kotaku": {
   "commission": "quick",
@@ -5147,13 +5260,21 @@
   "forms": {
    "quick": {
     "slot": "2026-12-23T13:05:00+04:00",
-    "state": "scheduled"
+    "state": "published"
    }
   },
-  "note": "quick scheduled for 2026-12-23T13:05:00+04:00 (was: building)",
-  "since": "2026-12-22T19:18:31Z",
+  "note": "quick live 2026-12-23T09:05:15Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T09:05:15Z"
+   }
+  ],
+  "published_at": "2026-12-23T09:05:15Z",
+  "quick_at": "2026-12-23T09:05:15Z",
+  "since": "2026-12-23T09:05:15Z",
   "slot": "2026-12-23T13:05:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-22-hunt-me-a-meal-abjad-reveal-trailer": {
   "commission": "reel",
@@ -5247,20 +5368,22 @@
   "published": [
    {
     "kind": "quick",
-    "published_at": "2026-12-22T14:00:00Z",
+    "published_at": "2026-12-23T09:35:02Z",
     "via": "buffer"
    }
   ],
-  "published_at": "2026-12-22T14:00:00Z",
-  "quick_at": "2026-12-22T14:00:00Z",
+  "published_at": "2026-12-23T09:35:02Z",
+  "quick_at": "2026-12-23T09:35:02Z",
   "since": "2026-12-22T14:00:00Z",
   "slot": "2026-12-22T18:00:00+04:00",
   "state": "published"
  },
  "2026-12-22-indie-racer-ai-clone": {
   "commission": "quick",
-  "since": "2026-12-22T13:11:48Z",
-  "state": "building"
+  "note": "dropped: Mohammad answered Drop on the risk card, 23 Dec 16:05Z (was: building)",
+  "reason": "Mohammad answered Drop on the risk card, 23 Dec 16:05Z",
+  "since": "2026-12-23T16:13:42Z",
+  "state": "dropped"
  },
  "2026-12-22-injustice-3-hal-jordan-skin-leak": {
   "commission": "quick",
@@ -5275,12 +5398,12 @@
   "published": [
    {
     "kind": "quick",
-    "published_at": "2026-12-22T13:35:00Z",
+    "published_at": "2026-12-23T11:35:03Z",
     "via": "buffer"
    }
   ],
-  "published_at": "2026-12-22T13:35:00Z",
-  "quick_at": "2026-12-22T13:35:00Z",
+  "published_at": "2026-12-23T11:35:03Z",
+  "quick_at": "2026-12-23T11:35:03Z",
   "reason": "risk card open, sends after 12:47Z if no answer",
   "since": "2026-12-22T13:35:00Z",
   "slot": "2026-12-22T17:35:00+04:00",
@@ -5294,10 +5417,10 @@
     "state": "scheduled"
    }
   },
-  "note": "quick scheduled for 2026-12-23T07:35:00+04:00 (was: building)",
-  "since": "2026-12-22T17:22:31Z",
+  "note": "over 2 h past its slot 2026-12-23T07:35:00+04:00 with no proof of publish (was: scheduled)",
+  "since": "2026-12-23T05:42:34Z",
   "slot": "2026-12-23T07:35:00+04:00",
-  "state": "scheduled"
+  "state": "overdue"
  },
  "2026-12-22-iron-hunters-feb-1-2027": {
   "commission": "quick",
@@ -5330,18 +5453,22 @@
     "state": "scheduled"
    }
   },
-  "note": "quick scheduled for 2026-12-23T06:55:00+04:00 (was: building)",
-  "since": "2026-12-22T17:22:30Z",
+  "note": "over 2 h past its slot 2026-12-23T06:55:00+04:00 with no proof of publish (was: scheduled)",
+  "since": "2026-12-23T05:02:35Z",
   "slot": "2026-12-23T06:55:00+04:00",
-  "state": "scheduled"
+  "state": "overdue"
  },
  "2026-12-22-judas-ken-levine-2027-plan": {
-  "commission": "quick",
+  "commission": "reel",
   "forms": {
    "quick": {
     "slot": "2026-12-23T02:15:00+04:00",
     "state": "published",
     "via": "buffer"
+   },
+   "reel": {
+    "slot": "2026-12-23T18:00:00Z",
+    "state": "published"
    }
   },
   "note": "quick live 2026-12-23T02:15:00+04:00 (was: scheduled)",
@@ -5350,10 +5477,15 @@
     "kind": "quick",
     "published_at": "2026-12-22T22:15:00Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-23T18:24:16Z"
    }
   ],
   "published_at": "2026-12-22T22:15:00Z",
   "quick_at": "2026-12-22T22:15:00Z",
+  "reel_at": "2026-12-23T18:24:16Z",
   "since": "2026-12-23T02:15:00+04:00",
   "slot": "2026-12-23T02:15:00+04:00",
   "state": "published"
@@ -5509,29 +5641,50 @@
   "state": "published"
  },
  "2026-12-22-konami-japan-store-breach": {
+  "commission": "quick",
   "forms": {
    "quick": {
     "slot": "2026-12-23T09:35:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-23T09:35:00+04:00",
-  "since": "2026-12-22T18:17:34Z",
+  "note": "quick live 2026-12-23T09:35:00+04:00; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T09:35:00+04:00",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T09:35:00+04:00",
+  "quick_at": "2026-12-23T09:35:00+04:00",
+  "since": "2026-12-23T09:35:00+04:00",
   "slot": "2026-12-23T09:35:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-22-kopple-domino-puzzle-ios-android": {
   "commission": "quick",
   "forms": {
    "quick": {
     "slot": "2026-12-23T09:05:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-23T09:05:00+04:00 (was: building)",
-  "since": "2026-12-22T17:22:33Z",
+  "note": "quick live 2026-12-23T05:05:11Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T05:05:11Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T05:05:11Z",
+  "quick_at": "2026-12-23T05:05:11Z",
+  "since": "2026-12-23T05:05:11Z",
   "slot": "2026-12-23T09:05:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-22-kotor-remake-lore-legend": {
   "commission": "quick",
@@ -5721,12 +5874,12 @@
   "published": [
    {
     "kind": "quick",
-    "published_at": "2026-12-22T14:20:12Z",
+    "published_at": "2026-12-23T09:55:03Z",
     "via": "buffer"
    }
   ],
-  "published_at": "2026-12-22T14:20:12Z",
-  "quick_at": "2026-12-22T14:20:12Z",
+  "published_at": "2026-12-23T09:55:03Z",
+  "quick_at": "2026-12-23T09:55:03Z",
   "since": "2026-12-22T14:20:12Z",
   "slot": "2026-12-22T18:20:00+04:00",
   "state": "published"
@@ -5931,13 +6084,21 @@
   "forms": {
    "quick": {
     "slot": "2026-12-23T12:55:00+04:00",
-    "state": "scheduled"
+    "state": "published"
    }
   },
-  "note": "quick scheduled for 2026-12-23T12:55:00+04:00 (was: building)",
-  "since": "2026-12-22T19:18:31Z",
+  "note": "quick live 2026-12-23T08:55:10Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T08:55:10Z"
+   }
+  ],
+  "published_at": "2026-12-23T08:55:10Z",
+  "quick_at": "2026-12-23T08:55:10Z",
+  "since": "2026-12-23T08:55:10Z",
   "slot": "2026-12-23T12:55:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-22-meat-proxy-announce-q1-2027": {
   "commission": "quick",
@@ -5947,10 +6108,10 @@
     "state": "scheduled"
    }
   },
-  "note": "quick scheduled for 2026-12-23T07:55:00+04:00 (was: building)",
-  "since": "2026-12-22T17:22:31Z",
+  "note": "over 2 h past its slot 2026-12-23T07:55:00+04:00 with no proof of publish (was: scheduled)",
+  "since": "2026-12-23T06:02:34Z",
   "slot": "2026-12-23T07:55:00+04:00",
-  "state": "scheduled"
+  "state": "overdue"
  },
  "2026-12-22-media-city-qatar-esports-forum-doha-jan-10-12": {
   "commission": "quick",
@@ -5982,12 +6143,12 @@
   "published": [
    {
     "kind": "quick",
-    "published_at": "2026-12-22T15:45:00+04:00",
+    "published_at": "2026-12-23T11:45:07Z",
     "via": "buffer"
    }
   ],
-  "published_at": "2026-12-22T15:45:00+04:00",
-  "quick_at": "2026-12-22T15:45:00+04:00",
+  "published_at": "2026-12-23T11:45:07Z",
+  "quick_at": "2026-12-23T11:45:07Z",
   "since": "2026-12-22T15:45:00+04:00",
   "slot": "2026-12-22T15:45:00+04:00",
   "state": "published"
@@ -6130,16 +6291,27 @@
   "state": "published"
  },
  "2026-12-22-miyamoto-tribute-sam-neill": {
+  "commission": "quick",
   "forms": {
    "quick": {
     "slot": "2026-12-23T10:05:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-23T10:05:00+04:00",
-  "since": "2026-12-22T18:17:35Z",
+  "note": "quick live 2026-12-23T10:05:00+04:00; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T10:05:00+04:00",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T10:05:00+04:00",
+  "quick_at": "2026-12-23T10:05:00+04:00",
+  "since": "2026-12-23T10:05:00+04:00",
   "slot": "2026-12-23T10:05:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-22-modern-warfare-4-ohara-solo-content-live-seasons": {
   "commission": "reel",
@@ -6493,12 +6665,12 @@
   "published": [
    {
     "kind": "quick",
-    "published_at": "2026-12-22T14:10:00Z",
+    "published_at": "2026-12-23T09:45:11Z",
     "via": "buffer"
    }
   ],
-  "published_at": "2026-12-22T14:10:00Z",
-  "quick_at": "2026-12-22T14:10:00Z",
+  "published_at": "2026-12-23T09:45:11Z",
+  "quick_at": "2026-12-23T09:45:11Z",
   "reason": "risky (spending figure); card p2quick-20261222-falcom-risk open, send after 11:46Z if no answer",
   "since": "2026-12-22T14:10:00Z",
   "slot": "2026-12-22T18:10:00+04:00",
@@ -6509,13 +6681,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-23T13:15:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-23T13:15:00+04:00 (was: building)",
-  "since": "2026-12-22T19:18:31Z",
+  "note": "quick live 2026-12-23T11:35:09Z (was: overdue)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T11:35:09Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T11:35:09Z",
+  "quick_at": "2026-12-23T11:35:09Z",
+  "since": "2026-12-23T11:35:09Z",
   "slot": "2026-12-23T13:15:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-22-nintendo-museum-zelda-stained-glass-goods": {
   "commission": "quick",
@@ -6651,7 +6833,7 @@
     "via": "buffer"
    }
   },
-  "note": "quick live 2026-12-22T07:17:00Z (was: scheduled)",
+  "note": "dropped: quick post done, Reel not made: four renders without passing (blood or gore shots, cover without a face), over 24 h past the first report (was: published)",
   "published": [
    {
     "kind": "quick",
@@ -6661,9 +6843,10 @@
   ],
   "published_at": "2026-12-22T07:17:00Z",
   "quick_at": "2026-12-22T07:17:00Z",
-  "since": "2026-12-22T07:17:00Z",
+  "reason": "quick post done, Reel not made: four renders without passing (blood or gore shots, cover without a face), over 24 h past the first report",
+  "since": "2026-12-23T06:36:45Z",
   "slot": "2026-12-22T11:17:00+04:00",
-  "state": "published"
+  "state": "dropped"
  },
  "2026-12-22-onimusha-sound-temples-gamespot": {
   "commission": "quick",
@@ -6678,12 +6861,12 @@
   "published": [
    {
     "kind": "quick",
-    "published_at": "2026-12-22T20:40:08Z",
+    "published_at": "2026-12-23T09:55:00+04:00",
     "via": "buffer"
    }
   ],
-  "published_at": "2026-12-22T20:40:08Z",
-  "quick_at": "2026-12-22T20:40:08Z",
+  "published_at": "2026-12-23T09:55:00+04:00",
+  "quick_at": "2026-12-23T09:55:00+04:00",
   "since": "2026-12-22T20:40:08Z",
   "slot": "2026-12-23T09:55:00+04:00",
   "state": "published"
@@ -6948,7 +7131,7 @@
     "via": "buffer"
    }
   },
-  "note": "dropped: quick post done, Reel not made: three renders without passing (Elizabeth is not in the official trailer), over 24 h past the first report (was: held)",
+  "note": "dropped: quick post done, Reel not made: three renders, no official footage of Elizabeth reached, v3 splits sentences across screens",
   "published": [
    {
     "kind": "quick",
@@ -6958,8 +7141,8 @@
   ],
   "published_at": "2026-12-21T23:10:07Z",
   "quick_at": "2026-12-21T23:10:07Z",
-  "reason": "quick post done, Reel not made: three renders without passing (Elizabeth is not in the official trailer), over 24 h past the first report",
-  "since": "2026-12-23T01:26:36Z",
+  "reason": "quick post done, Reel not made: three renders, no official footage of Elizabeth reached, v3 splits sentences across screens",
+  "since": "2026-12-23T07:32:03Z",
   "slot": "2026-12-22T03:10:00+04:00",
   "state": "dropped"
  },
@@ -6976,12 +7159,12 @@
   "published": [
    {
     "kind": "quick",
-    "published_at": "2026-12-22T13:40:00Z",
+    "published_at": "2026-12-23T09:15:18Z",
     "via": "buffer"
    }
   ],
-  "published_at": "2026-12-22T13:40:00Z",
-  "quick_at": "2026-12-22T13:40:00Z",
+  "published_at": "2026-12-23T09:15:18Z",
+  "quick_at": "2026-12-23T09:15:18Z",
   "since": "2026-12-22T13:40:00Z",
   "slot": "2026-12-22T17:40:00+04:00",
   "state": "published"
@@ -7304,12 +7487,12 @@
   "published": [
    {
     "kind": "quick",
-    "published_at": "2026-12-22T14:15:00Z",
+    "published_at": "2026-12-23T12:15:28Z",
     "via": "buffer"
    }
   ],
-  "published_at": "2026-12-22T14:15:00Z",
-  "quick_at": "2026-12-22T14:15:00Z",
+  "published_at": "2026-12-23T12:15:28Z",
+  "quick_at": "2026-12-23T12:15:28Z",
   "since": "2026-12-22T14:15:00Z",
   "slot": "2026-12-22T18:15:00+04:00",
   "state": "published"
@@ -7344,22 +7527,31 @@
     "slot": "2026-12-23T04:42:00+04:00",
     "state": "published",
     "via": "buffer"
+   },
+   "reel": {
+    "slot": "2026-12-23T15:30:00Z",
+    "state": "published"
    }
   },
-  "note": "quick live 2026-12-23T00:42:00Z; Reel owed (was: scheduled)",
+  "note": "reel live 2026-12-23T15:31:20Z (was: scheduled)",
   "published": [
    {
     "kind": "quick",
     "published_at": "2026-12-23T00:42:00Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-23T15:48:02Z"
    }
   ],
   "published_at": "2026-12-23T00:42:00Z",
   "quick_at": "2026-12-23T00:42:00Z",
-  "reason": "final viewing: body plain-ground flag on a very dark trailer; quick post instead",
-  "since": "2026-12-23T00:42:00Z",
-  "slot": "2026-12-23T04:42:00+04:00",
-  "state": "quick_out"
+  "reason": "finished file not posted: a hanging figure at about 24 s (graphic mark in final viewing); source 22.5-26.5 s blocked; rebuild as one uncut stretch 0-22 s",
+  "reel_at": "2026-12-23T15:48:02Z",
+  "since": "2026-12-23T15:31:20Z",
+  "slot": "2026-12-23T15:30:00Z",
+  "state": "published"
  },
  "2026-12-22-red-dead-redemption-3-ex-dev-comment": {
   "commission": "quick",
@@ -7642,8 +7834,10 @@
  },
  "2026-12-22-saskatoon-police-blades-of-chaos-replicas": {
   "commission": "quick",
-  "since": "2026-12-22T22:11:54Z",
-  "state": "building"
+  "note": "dropped: Mohammad answered Drop on the risk card, 23 Dec 16:05Z (was: building)",
+  "reason": "Mohammad answered Drop on the risk card, 23 Dec 16:05Z",
+  "since": "2026-12-23T16:13:42Z",
+  "state": "dropped"
  },
  "2026-12-22-saturday-am-battle-manga-ps5-2027-gematsu": {
   "commission": "quick",
@@ -7722,10 +7916,10 @@
     "state": "scheduled"
    }
   },
-  "note": "quick scheduled for 2026-12-23T11:15:00+04:00 (was: building)",
-  "since": "2026-12-22T18:17:37Z",
+  "note": "over 2 h past its slot 2026-12-23T11:15:00+04:00 with no proof of publish (was: scheduled)",
+  "since": "2026-12-23T09:27:41Z",
   "slot": "2026-12-23T11:15:00+04:00",
-  "state": "scheduled"
+  "state": "overdue"
  },
  "2026-12-22-so-much-tea-announcement-steam": {
   "commission": "reel",
@@ -7789,12 +7983,12 @@
   "published": [
    {
     "kind": "quick",
-    "published_at": "2026-12-22T10:20:00Z",
+    "published_at": "2026-12-23T04:20:02Z",
     "via": "buffer"
    }
   ],
-  "published_at": "2026-12-22T10:20:00Z",
-  "quick_at": "2026-12-22T10:20:00Z",
+  "published_at": "2026-12-23T04:20:02Z",
+  "quick_at": "2026-12-23T04:20:02Z",
   "since": "2026-12-22T10:20:00Z",
   "slot": "2026-12-22T14:20:00+04:00",
   "state": "published"
@@ -7874,14 +8068,22 @@
   "forms": {
    "quick": {
     "slot": "2026-12-23T11:35:00+04:00",
-    "state": "scheduled"
+    "state": "published"
    }
   },
-  "note": "quick scheduled for 2026-12-23T11:35:00+04:00 (was: held)",
+  "note": "quick live 2026-12-23T07:35:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T07:35:00Z"
+   }
+  ],
+  "published_at": "2026-12-23T07:35:00Z",
+  "quick_at": "2026-12-23T07:35:00Z",
   "reason": "risk card open, posts from the next run after 18:45Z with no answer",
-  "since": "2026-12-22T19:10:07Z",
+  "since": "2026-12-23T07:35:00Z",
   "slot": "2026-12-23T11:35:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-22-star-citizen-alpha-5-nyx": {
   "commission": "quick",
@@ -7911,13 +8113,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-23T10:45:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-23T10:45:00+04:00 (was: building)",
-  "since": "2026-12-22T18:17:36Z",
+  "note": "quick live 2026-12-23T06:45:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T06:45:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T06:45:00Z",
+  "quick_at": "2026-12-23T06:45:00Z",
+  "since": "2026-12-23T06:45:00Z",
   "slot": "2026-12-23T10:45:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-22-stardust-wish-of-witch-switch-2-update-crash-fix": {
   "commission": "quick",
@@ -8065,13 +8277,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-23T13:55:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-23T13:55:00+04:00 (was: building)",
-  "since": "2026-12-22T19:18:32Z",
+  "note": "quick live 2026-12-23T09:55:11Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T09:55:11Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T09:55:11Z",
+  "quick_at": "2026-12-23T09:55:11Z",
+  "since": "2026-12-23T09:55:11Z",
   "slot": "2026-12-23T13:55:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-22-suikoden-star-leap-chapter-4-update": {
   "commission": "quick",
@@ -8086,12 +8308,12 @@
   "published": [
    {
     "kind": "quick",
-    "published_at": "2026-12-22T15:40:00Z",
+    "published_at": "2026-12-23T11:15:07Z",
     "via": "buffer"
    }
   ],
-  "published_at": "2026-12-22T15:40:00Z",
-  "quick_at": "2026-12-22T15:40:00Z",
+  "published_at": "2026-12-23T11:15:07Z",
+  "quick_at": "2026-12-23T11:15:07Z",
   "since": "2026-12-22T15:40:00Z",
   "slot": "2026-12-22T19:40:00+04:00",
   "state": "published"
@@ -8221,13 +8443,21 @@
   "forms": {
    "quick": {
     "slot": "2026-12-23T12:05:00+04:00",
-    "state": "scheduled"
+    "state": "published"
    }
   },
-  "note": "quick scheduled for 2026-12-23T12:05:00+04:00 (was: building)",
-  "since": "2026-12-22T19:18:30Z",
+  "note": "quick live 2026-12-23T08:05:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T08:05:00Z"
+   }
+  ],
+  "published_at": "2026-12-23T08:05:00Z",
+  "quick_at": "2026-12-23T08:05:00Z",
+  "since": "2026-12-23T08:05:00Z",
   "slot": "2026-12-23T12:05:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-22-the-crew-motorfest-elite-bundle-10-video": {
   "commission": "reel",
@@ -8415,10 +8645,10 @@
  },
  "2026-12-22-uma-musume-resume-time-compensation": {
   "commission": "quick",
-  "note": "held: exceptional risk flag; approval card p2quick-20261222-uma-risk open (was: building)",
-  "reason": "exceptional risk flag; approval card p2quick-20261222-uma-risk open",
-  "since": "2026-12-22T11:17:03Z",
-  "state": "held"
+  "note": "dropped: Mohammad answered Drop on the risk card, 23 Dec 16:05Z (was: held)",
+  "reason": "Mohammad answered Drop on the risk card, 23 Dec 16:05Z",
+  "since": "2026-12-23T16:13:42Z",
+  "state": "dropped"
  },
  "2026-12-22-unlit-tavern-announcement-trailer": {
   "commission": "reel",
@@ -8540,13 +8770,21 @@
   "forms": {
    "quick": {
     "slot": "2026-12-23T12:35:00+04:00",
-    "state": "scheduled"
+    "state": "published"
    }
   },
-  "note": "quick scheduled for 2026-12-23T12:35:00+04:00 (was: building)",
-  "since": "2026-12-22T19:18:31Z",
+  "note": "quick live 2026-12-23T08:35:10Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T08:35:10Z"
+   }
+  ],
+  "published_at": "2026-12-23T08:35:10Z",
+  "quick_at": "2026-12-23T08:35:10Z",
+  "since": "2026-12-23T08:35:10Z",
   "slot": "2026-12-23T12:35:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-22-whispers-of-brokenwood": {
   "commission": "quick",
@@ -8602,10 +8840,10 @@
     "state": "scheduled"
    }
   },
-  "note": "quick scheduled for 2026-12-23T08:05:00+04:00 (was: building)",
-  "since": "2026-12-22T17:22:31Z",
+  "note": "over 2 h past its slot 2026-12-23T08:05:00+04:00 with no proof of publish (was: scheduled)",
+  "since": "2026-12-23T06:12:31Z",
   "slot": "2026-12-23T08:05:00+04:00",
-  "state": "scheduled"
+  "state": "overdue"
  },
  "2026-12-22-witcher-4-endings-solution-kalemba": {
   "commission": "quick",
@@ -8662,13 +8900,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-23T10:35:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-23T10:35:00+04:00 (was: building)",
-  "since": "2026-12-22T18:17:36Z",
+  "note": "quick live 2026-12-23T06:35:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T06:35:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T06:35:00Z",
+  "quick_at": "2026-12-23T06:35:00Z",
+  "since": "2026-12-23T06:35:00Z",
   "slot": "2026-12-23T10:35:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-22-wow-holiday-build-a-bundle": {
   "commission": "quick",
@@ -8724,17 +8972,17 @@
     "state": "scheduled"
    }
   },
-  "note": "quick scheduled for 2026-12-23T08:15:00+04:00 (was: building)",
-  "since": "2026-12-22T17:22:32Z",
+  "note": "over 2 h past its slot 2026-12-23T08:15:00+04:00 with no proof of publish (was: scheduled)",
+  "since": "2026-12-23T06:22:34Z",
   "slot": "2026-12-23T08:15:00+04:00",
-  "state": "scheduled"
+  "state": "overdue"
  },
  "2026-12-22-wuthering-waves-biggest-update-ps5": {
   "commission": "reel",
   "forms": {
    "quick": {
     "slot": "2026-12-23T12:15:00+04:00",
-    "state": "scheduled"
+    "state": "published"
    },
    "reel": {
     "slot": "2026-12-23T00:00:00Z",
@@ -8747,9 +8995,14 @@
    {
     "kind": "reel",
     "published_at": "2026-12-23T00:54:09Z"
+   },
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T08:32:11Z"
    }
   ],
   "published_at": "2026-12-23T00:54:09Z",
+  "quick_at": "2026-12-23T08:32:11Z",
   "reel_at": "2026-12-23T00:54:09Z",
   "since": "2026-12-23T00:02:32Z",
   "slot": "2026-12-23T00:00:00Z",
@@ -8806,13 +9059,21 @@
   "forms": {
    "quick": {
     "slot": "2026-12-23T11:55:00+04:00",
-    "state": "scheduled"
+    "state": "published"
    }
   },
-  "note": "quick scheduled for 2026-12-23T11:55:00+04:00 (was: building)",
-  "since": "2026-12-22T19:18:30Z",
+  "note": "quick live 2026-12-23T07:55:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T07:55:00Z"
+   }
+  ],
+  "published_at": "2026-12-23T07:55:00Z",
+  "quick_at": "2026-12-23T07:55:00Z",
+  "since": "2026-12-23T07:55:00Z",
   "slot": "2026-12-23T11:55:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-22-xbox-live-sign-in-outage": {
   "commission": "quick",
@@ -8840,13 +9101,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-23T10:25:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-23T10:25:00+04:00 (was: building)",
-  "since": "2026-12-22T18:17:35Z",
+  "note": "quick live 2026-12-23T06:25:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T06:25:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T06:25:00Z",
+  "quick_at": "2026-12-23T06:25:00Z",
+  "since": "2026-12-23T06:25:00Z",
   "slot": "2026-12-23T10:25:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-22-xqc-accused-copying-indie-game": {
   "commission": "quick",
@@ -8883,13 +9154,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-23T09:15:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-23T09:15:00+04:00 (was: building)",
-  "since": "2026-12-22T17:22:33Z",
+  "note": "quick live 2026-12-23T09:15:00+04:00 (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T09:15:00+04:00",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T09:15:00+04:00",
+  "quick_at": "2026-12-23T09:15:00+04:00",
+  "since": "2026-12-23T09:15:00+04:00",
   "slot": "2026-12-23T09:15:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-22-yuzo-koshiro-7th-dragon-track-ai-restoration": {
   "commission": "quick",
@@ -9017,13 +9298,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-23T09:25:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-23T09:25:00+04:00 (was: building)",
-  "since": "2026-12-22T18:17:34Z",
+  "note": "quick live 2026-12-23T09:25:00+04:00 (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T09:25:00+04:00",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T09:25:00+04:00",
+  "quick_at": "2026-12-23T09:25:00+04:00",
+  "since": "2026-12-23T09:25:00+04:00",
   "slot": "2026-12-23T09:25:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-22-zelda-movie-wes-ball-goal": {
   "commission": "quick",
@@ -9104,13 +9395,70 @@
   "forms": {
    "quick": {
     "slot": "2026-12-23T17:50:00+04:00",
+    "state": "published",
+    "via": "buffer"
+   }
+  },
+  "note": "quick live 2026-12-23T17:50:00+04:00 (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T17:50:00+04:00",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T17:50:00+04:00",
+  "quick_at": "2026-12-23T17:50:00+04:00",
+  "since": "2026-12-23T17:50:00+04:00",
+  "slot": "2026-12-23T17:50:00+04:00",
+  "state": "published"
+ },
+ "2026-12-23-afterzero-old-grizzly-gameplay-trailer": {
+  "commission": "reel",
+  "forms": {
+   "reel": {
+    "slot": "2026-12-23T17:00:00Z",
     "state": "scheduled"
    }
   },
-  "note": "quick scheduled for 2026-12-23T17:50:00+04:00 (was: building)",
-  "since": "2026-12-23T04:17:32Z",
-  "slot": "2026-12-23T17:50:00+04:00",
-  "state": "scheduled"
+  "note": "over 2 h past its slot 2026-12-23T17:00:00Z with no proof of publish (was: scheduled)",
+  "since": "2026-12-23T19:02:34Z",
+  "slot": "2026-12-23T17:00:00Z",
+  "state": "overdue"
+ },
+ "2026-12-23-alice-gear-milky-subway-collab": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T13:47:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "over 2 h past its slot 2026-12-23T13:47:00+04:00 with no proof of publish (was: scheduled)",
+  "since": "2026-12-23T11:52:34Z",
+  "slot": "2026-12-23T13:47:00+04:00",
+  "state": "overdue"
+ },
+ "2026-12-23-alundra-steam-release-postponed": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T11:57:00+04:00",
+    "state": "published"
+   }
+  },
+  "note": "quick live 2026-12-23T07:57:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T07:57:00Z"
+   }
+  ],
+  "published_at": "2026-12-23T07:57:00Z",
+  "quick_at": "2026-12-23T07:57:00Z",
+  "since": "2026-12-23T07:57:00Z",
+  "slot": "2026-12-23T11:57:00+04:00",
+  "state": "published"
  },
  "2026-12-23-ananta-mechanika-alan-hendrick": {
   "commission": "quick",
@@ -9124,6 +9472,33 @@
   "since": "2026-12-23T04:02:34Z",
   "slot": "2026-12-23T06:02:00+04:00",
   "state": "overdue"
+ },
+ "2026-12-23-aonuma-majoras-mask-constraints-interview": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T16:12:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "over 2 h past its slot 2026-12-23T16:12:00+04:00 with no proof of publish (was: scheduled)",
+  "since": "2026-12-23T14:12:35Z",
+  "slot": "2026-12-23T16:12:00+04:00",
+  "state": "overdue"
+ },
+ "2026-12-23-aonuma-majoras-mask-one-year": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T19:05:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "dropped: duplicate of 2026-12-23-aonuma-majoras-mask-constraints-interview; my scheduled posts removed before sending (was: scheduled)",
+  "reason": "duplicate of 2026-12-23-aonuma-majoras-mask-constraints-interview; my scheduled posts removed before sending",
+  "since": "2026-12-23T14:19:13Z",
+  "slot": "2026-12-23T19:05:00+04:00",
+  "state": "dropped"
  },
  "2026-12-23-apex-legends-end-of-year-sale": {
   "commission": "quick",
@@ -9148,6 +9523,63 @@
   "slot": "2026-12-23T07:50:00+04:00",
   "state": "published"
  },
+ "2026-12-23-arcade-archives-gaiapolis-guzzler": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T14:50:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "over 2 h past its slot 2026-12-23T14:50:00+04:00 with no proof of publish (was: scheduled)",
+  "since": "2026-12-23T12:52:35Z",
+  "slot": "2026-12-23T14:50:00+04:00",
+  "state": "overdue"
+ },
+ "2026-12-23-assassins-creed-heredis-paris": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T17:40:00+04:00",
+    "state": "published",
+    "via": "buffer"
+   }
+  },
+  "note": "quick live 2026-12-23T17:40:00+04:00 (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T17:40:00+04:00",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T17:40:00+04:00",
+  "quick_at": "2026-12-23T17:40:00+04:00",
+  "since": "2026-12-23T17:40:00+04:00",
+  "slot": "2026-12-23T17:40:00+04:00",
+  "state": "published"
+ },
+ "2026-12-23-asus-rog-five-oled-monitors-ces-2027": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T12:47:00+04:00",
+    "state": "published"
+   }
+  },
+  "note": "quick live 2026-12-23T08:47:09Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T08:47:09Z"
+   }
+  ],
+  "published_at": "2026-12-23T08:47:09Z",
+  "quick_at": "2026-12-23T08:47:09Z",
+  "since": "2026-12-23T08:47:09Z",
+  "slot": "2026-12-23T12:47:00+04:00",
+  "state": "published"
+ },
  "2026-12-23-avengers-doomsday-game-collabs": {
   "commission": "quick",
   "forms": {
@@ -9161,23 +9593,276 @@
   "slot": "2026-12-23T05:42:00+04:00",
   "state": "overdue"
  },
- "2026-12-23-cinder-city-global-beta-march-2027": {
+ "2026-12-23-balatro-diy-arcade-cabinet": {
   "commission": "quick",
   "forms": {
    "quick": {
-    "slot": "2026-12-23T18:40:00+04:00",
+    "slot": "2026-12-23T18:10:00+04:00",
     "state": "scheduled"
    }
   },
-  "note": "quick scheduled for 2026-12-23T18:40:00+04:00 (was: building)",
-  "since": "2026-12-23T04:17:33Z",
-  "slot": "2026-12-23T18:40:00+04:00",
-  "state": "scheduled"
+  "note": "over 2 h past its slot 2026-12-23T18:10:00+04:00 with no proof of publish (was: scheduled)",
+  "since": "2026-12-23T16:12:35Z",
+  "slot": "2026-12-23T18:10:00+04:00",
+  "state": "overdue"
+ },
+ "2026-12-23-balatro-mobile-holiday-sale": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T15:18:00+04:00",
+    "state": "published",
+    "via": "buffer"
+   }
+  },
+  "note": "quick live 2026-12-23T11:18:12Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T11:18:12Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T11:18:12Z",
+  "quick_at": "2026-12-23T11:18:12Z",
+  "since": "2026-12-23T11:18:12Z",
+  "slot": "2026-12-23T15:18:00+04:00",
+  "state": "published"
+ },
+ "2026-12-23-baldurs-gate-3-15-console-mods": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T15:37:00+04:00",
+    "state": "published",
+    "via": "buffer"
+   },
+   "reel": {
+    "slot": "2026-12-23T15:00:00Z",
+    "state": "published",
+    "via": "buffer"
+   }
+  },
+  "note": "quick live 2026-12-23T11:37:12Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T11:37:12Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-23T15:18:22Z"
+   }
+  ],
+  "published_at": "2026-12-23T11:37:12Z",
+  "quick_at": "2026-12-23T11:37:12Z",
+  "reel_at": "2026-12-23T15:18:22Z",
+  "since": "2026-12-23T11:37:12Z",
+  "slot": "2026-12-23T15:37:00+04:00",
+  "state": "published"
+ },
+ "2026-12-23-bookoff-top-selling-games-2026": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T09:52:00+04:00",
+    "state": "published",
+    "via": "buffer"
+   }
+  },
+  "note": "quick live 2026-12-23T09:52:00+04:00 (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T09:52:00+04:00",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T09:52:00+04:00",
+  "quick_at": "2026-12-23T09:52:00+04:00",
+  "since": "2026-12-23T09:52:00+04:00",
+  "slot": "2026-12-23T09:52:00+04:00",
+  "state": "published"
+ },
+ "2026-12-23-break-a-lance-demo-jan-14": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T10:12:00+04:00",
+    "state": "published",
+    "via": "buffer"
+   },
+   "reel": {
+    "slot": "2026-12-23T13:30:00Z",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick live 2026-12-23T10:12:00+04:00 (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T10:12:00+04:00",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T10:12:00+04:00",
+  "quick_at": "2026-12-23T10:12:00+04:00",
+  "since": "2026-12-23T10:12:00+04:00",
+  "slot": "2026-12-23T10:12:00+04:00",
+  "state": "published"
+ },
+ "2026-12-23-brotato-workshop-suspended-malicious-mods": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T22:18:00+04:00",
+    "state": "published",
+    "via": "buffer"
+   }
+  },
+  "note": "quick live 2026-12-23T18:18:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T18:18:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T18:18:00Z",
+  "quick_at": "2026-12-23T18:18:00Z",
+  "since": "2026-12-23T18:18:00Z",
+  "slot": "2026-12-23T22:18:00+04:00",
+  "state": "published"
+ },
+ "2026-12-23-chaos-zero-nightmare-season-6": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T13:51:00+04:00",
+    "state": "published",
+    "via": "buffer"
+   }
+  },
+  "note": "quick live 2026-12-23T09:51:10Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T09:51:10Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T09:51:10Z",
+  "quick_at": "2026-12-23T09:51:10Z",
+  "since": "2026-12-23T09:51:10Z",
+  "slot": "2026-12-23T13:51:00+04:00",
+  "state": "published"
+ },
+ "2026-12-23-chronos-private-academy-announced": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T17:50:00+04:00",
+    "state": "published",
+    "via": "buffer"
+   }
+  },
+  "note": "quick live 2026-12-23T17:50:00+04:00 (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T17:50:00+04:00",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T17:50:00+04:00",
+  "quick_at": "2026-12-23T17:50:00+04:00",
+  "since": "2026-12-23T17:50:00+04:00",
+  "slot": "2026-12-23T17:50:00+04:00",
+  "state": "published"
+ },
+ "2026-12-23-cinder-city-global-beta-march-2027": {
+  "commission": "reel",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T18:40:00+04:00",
+    "state": "published",
+    "via": "buffer"
+   },
+   "reel": {
+    "slot": "2026-12-23T10:00:00Z",
+    "state": "published",
+    "via": "buffer"
+   }
+  },
+  "note": "reel live 2026-12-23T10:00:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-23T10:35:55Z"
+   },
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T18:40:00+04:00",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T10:35:55Z",
+  "quick_at": "2026-12-23T18:40:00+04:00",
+  "reel_at": "2026-12-23T10:35:55Z",
+  "since": "2026-12-23T10:00:00Z",
+  "slot": "2026-12-23T10:00:00Z",
+  "state": "published"
+ },
+ "2026-12-23-cleanup-crew-stadium-release-date": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T15:55:00+04:00",
+    "state": "scheduled"
+   },
+   "reel": {
+    "slot": "2026-12-23T19:30:00Z",
+    "state": "published",
+    "via": "buffer"
+   }
+  },
+  "note": "reel live 2026-12-23T19:32:36Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-23T19:40:52Z"
+   }
+  ],
+  "published_at": "2026-12-23T19:40:52Z",
+  "reel_at": "2026-12-23T19:40:52Z",
+  "since": "2026-12-23T19:32:36Z",
+  "slot": "2026-12-23T19:30:00Z",
+  "state": "published"
  },
  "2026-12-23-concrete-carnage-scrapheap-christmas-gameplay-trailer": {
   "commission": "reel",
   "since": "2026-12-22T23:12:19Z",
   "state": "building"
+ },
+ "2026-12-23-console-archives-raiden-dx-dec-24": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T16:32:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "over 2 h past its slot 2026-12-23T16:32:00+04:00 with no proof of publish (was: scheduled)",
+  "since": "2026-12-23T14:33:01Z",
+  "slot": "2026-12-23T16:32:00+04:00",
+  "state": "overdue"
+ },
+ "2026-12-23-cozy-farm-defense-switch": {
+  "note": "dropped: not news: the Switch version has been out since 27 August 2026",
+  "reason": "not news: the Switch version has been out since 27 August 2026",
+  "since": "2026-12-23T11:20:03Z",
+  "state": "dropped"
  },
  "2026-12-23-danganronpa-2x2-character-trailer": {
   "commission": "quick",
@@ -9187,10 +9872,10 @@
     "state": "scheduled"
    }
   },
-  "note": "quick scheduled for 2026-12-23T08:31:00+04:00 (was: building)",
-  "since": "2026-12-23T02:46:28Z",
+  "note": "over 2 h past its slot 2026-12-23T08:31:00+04:00 with no proof of publish (was: scheduled)",
+  "since": "2026-12-23T06:32:40Z",
   "slot": "2026-12-23T08:31:00+04:00",
-  "state": "scheduled"
+  "state": "overdue"
  },
  "2026-12-23-deadlock-broker-holiday-items": {
   "commission": "quick",
@@ -9215,61 +9900,423 @@
   "slot": "2026-12-23T05:27:00+04:00",
   "state": "published"
  },
+ "2026-12-23-demonic-mahjong-update-4-online": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T13:17:00+04:00",
+    "state": "published",
+    "via": "buffer"
+   }
+  },
+  "note": "quick live 2026-12-23T11:25:10Z (was: overdue)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T11:25:10Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T11:25:10Z",
+  "quick_at": "2026-12-23T11:25:10Z",
+  "since": "2026-12-23T11:25:10Z",
+  "slot": "2026-12-23T13:17:00+04:00",
+  "state": "published"
+ },
+ "2026-12-23-doom-3-3d-printer-screen": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T19:45:00+04:00",
+    "state": "published",
+    "via": "buffer"
+   }
+  },
+  "note": "quick live 2026-12-23T15:45:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T15:45:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T15:45:00Z",
+  "quick_at": "2026-12-23T15:45:00Z",
+  "since": "2026-12-23T15:45:00Z",
+  "slot": "2026-12-23T19:45:00+04:00",
+  "state": "published"
+ },
  "2026-12-23-droiyan-m-korea-preregistration": {
   "commission": "quick",
   "forms": {
    "quick": {
     "slot": "2026-12-23T19:00:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-23T19:00:00+04:00 (was: building)",
-  "since": "2026-12-23T04:17:33Z",
+  "note": "quick live 2026-12-23T19:00:00+04:00 (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T19:00:00+04:00",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T19:00:00+04:00",
+  "quick_at": "2026-12-23T19:00:00+04:00",
+  "since": "2026-12-23T19:00:00+04:00",
   "slot": "2026-12-23T19:00:00+04:00",
-  "state": "scheduled"
+  "state": "published"
+ },
+ "2026-12-23-eiketsu-taisen-nige-jouzu-collab-2": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T13:37:00+04:00",
+    "state": "published",
+    "via": "buffer"
+   }
+  },
+  "note": "quick live 2026-12-23T10:32:14.011Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T10:32:14.011Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T10:32:14.011Z",
+  "quick_at": "2026-12-23T10:32:14.011Z",
+  "since": "2026-12-23T10:32:14.011Z",
+  "slot": "2026-12-23T13:37:00+04:00",
+  "state": "published"
+ },
+ "2026-12-23-epic-fortune-seller-free": {
+  "commission": "quick",
+  "since": "2026-12-23T15:11:23Z",
+  "state": "building"
+ },
+ "2026-12-23-eternal-return-djmax-collab": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T14:17:00+04:00",
+    "state": "published",
+    "via": "buffer"
+   }
+  },
+  "note": "quick live 2026-12-23T10:17:12Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T10:17:12Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T10:17:12Z",
+  "quick_at": "2026-12-23T10:17:12Z",
+  "since": "2026-12-23T10:17:12Z",
+  "slot": "2026-12-23T14:17:00+04:00",
+  "state": "published"
+ },
+ "2026-12-23-evercade-magazine-4evercade": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T12:57:00+04:00",
+    "state": "published"
+   }
+  },
+  "note": "quick live 2026-12-23T08:57:09Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T08:57:09Z"
+   }
+  ],
+  "published_at": "2026-12-23T08:57:09Z",
+  "quick_at": "2026-12-23T08:57:09Z",
+  "since": "2026-12-23T08:57:09Z",
+  "slot": "2026-12-23T12:57:00+04:00",
+  "state": "published"
+ },
+ "2026-12-23-fashion-mall-story-switch-switch-2-dec-24-gonintendo": {
+  "forms": {
+   "reel": {
+    "state": "published"
+   }
+  },
+  "note": "reel live 2026-12-23T09:43:13Z",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-23T09:43:13Z"
+   }
+  ],
+  "published_at": "2026-12-23T09:43:13Z",
+  "reel_at": "2026-12-23T09:43:13Z",
+  "since": "2026-12-23T09:43:13Z",
+  "state": "published"
+ },
+ "2026-12-23-fellreign-free-demo": {
+  "commission": "reel",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T18:20:00+04:00",
+    "state": "published",
+    "via": "buffer"
+   },
+   "reel": {
+    "slot": "2026-12-23T17:30:00Z",
+    "state": "published",
+    "via": "buffer"
+   }
+  },
+  "note": "quick live 2026-12-23T18:20:00+04:00 (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T18:20:00+04:00",
+    "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-23T18:24:16Z"
+   }
+  ],
+  "published_at": "2026-12-23T18:20:00+04:00",
+  "quick_at": "2026-12-23T18:20:00+04:00",
+  "reel_at": "2026-12-23T18:24:16Z",
+  "since": "2026-12-23T18:20:00+04:00",
+  "slot": "2026-12-23T18:20:00+04:00",
+  "state": "published"
+ },
+ "2026-12-23-ff14-recommended-pc-chocobo-plush": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T10:22:00+04:00",
+    "state": "published",
+    "via": "buffer"
+   }
+  },
+  "note": "quick live 2026-12-23T06:22:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T06:22:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T06:22:00Z",
+  "quick_at": "2026-12-23T06:22:00Z",
+  "since": "2026-12-23T06:22:00Z",
+  "slot": "2026-12-23T10:22:00+04:00",
+  "state": "published"
  },
  "2026-12-23-ff7-revelation-hamaguchi-two-parts": {
   "commission": "reel",
   "forms": {
    "quick": {
     "slot": "2026-12-23T06:50:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "reel": {
     "slot": "2026-12-23T08:00:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-23T08:00:00Z",
-  "since": "2026-12-23T03:41:46Z",
+  "note": "reel live 2026-12-23T08:00:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-23T08:00:00Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T17:25:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T08:00:00Z",
+  "quick_at": "2026-12-23T17:25:00Z",
+  "reel_at": "2026-12-23T08:00:00Z",
+  "since": "2026-12-23T08:00:00Z",
   "slot": "2026-12-23T08:00:00Z",
-  "state": "scheduled"
+  "state": "published"
+ },
+ "2026-12-23-fight-for-beardlandia-early-access": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T15:32:00+04:00",
+    "state": "published",
+    "via": "buffer"
+   }
+  },
+  "note": "quick live 2026-12-23T11:32:20Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T11:32:20Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T11:32:20Z",
+  "quick_at": "2026-12-23T11:32:20Z",
+  "since": "2026-12-23T11:32:20Z",
+  "slot": "2026-12-23T15:32:00+04:00",
+  "state": "published"
  },
  "2026-12-23-firestone-world-domination-event": {
   "commission": "quick",
   "forms": {
    "quick": {
     "slot": "2026-12-23T07:02:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-23T07:02:00+04:00 (was: building)",
-  "since": "2026-12-22T23:15:38Z",
+  "note": "quick live 2026-12-23T12:50:00Z (was: overdue)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T12:50:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T12:50:00Z",
+  "quick_at": "2026-12-23T12:50:00Z",
+  "since": "2026-12-23T12:50:00Z",
   "slot": "2026-12-23T07:02:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-23-football-manager-27-si-interview-ratings": {
   "commission": "quick",
   "forms": {
    "quick": {
     "slot": "2026-12-23T15:20:00+04:00",
+    "state": "published",
+    "via": "buffer"
+   },
+   "reel": {
+    "slot": "2026-12-23T11:30:00Z",
+    "state": "published",
+    "via": "buffer"
+   }
+  },
+  "note": "reel live 2026-12-23T11:30:58Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T11:20:15Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-23T12:42:00Z"
+   }
+  ],
+  "published_at": "2026-12-23T11:20:15Z",
+  "quick_at": "2026-12-23T11:20:15Z",
+  "reel_at": "2026-12-23T12:42:00Z",
+  "since": "2026-12-23T11:30:58Z",
+  "slot": "2026-12-23T11:30:00Z",
+  "state": "published"
+ },
+ "2026-12-23-fortnite-murder-drones-teaser": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T21:05:00+04:00",
+    "state": "published",
+    "via": "buffer"
+   }
+  },
+  "note": "quick live 2026-12-23T17:13:49Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T17:05:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T17:05:00Z",
+  "quick_at": "2026-12-23T17:05:00Z",
+  "since": "2026-12-23T17:13:49Z",
+  "slot": "2026-12-23T21:05:00+04:00",
+  "state": "published"
+ },
+ "2026-12-23-friendly-stunstick-steam-jan-4": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T16:22:00+04:00",
     "state": "scheduled"
    }
   },
-  "note": "quick scheduled for 2026-12-23T15:20:00+04:00 (was: building)",
-  "since": "2026-12-23T03:19:07Z",
-  "slot": "2026-12-23T15:20:00+04:00",
-  "state": "scheduled"
+  "note": "over 2 h past its slot 2026-12-23T16:22:00+04:00 with no proof of publish (was: scheduled)",
+  "since": "2026-12-23T14:27:47Z",
+  "slot": "2026-12-23T16:22:00+04:00",
+  "state": "overdue"
+ },
+ "2026-12-23-frostpunk-beyond-the-ice-shutdown": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T19:55:00+04:00",
+    "state": "published",
+    "via": "buffer"
+   }
+  },
+  "note": "quick live 2026-12-23T15:55:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T15:55:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T15:55:00Z",
+  "quick_at": "2026-12-23T15:55:00Z",
+  "since": "2026-12-23T15:55:00Z",
+  "slot": "2026-12-23T19:55:00+04:00",
+  "state": "published"
+ },
+ "2026-12-23-gamediscoverco-top-new-games-2026": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T13:31:00+04:00",
+    "state": "published",
+    "via": "buffer"
+   }
+  },
+  "note": "quick live 2026-12-23T10:22:09.879Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T10:22:09.879Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T10:22:09.879Z",
+  "quick_at": "2026-12-23T10:22:09.879Z",
+  "reason": "risk card open since 08:14Z; next run posts after 30 min with no Hold",
+  "since": "2026-12-23T10:22:09.879Z",
+  "slot": "2026-12-23T13:31:00+04:00",
+  "state": "published"
+ },
+ "2026-12-23-gta-online-holiday-snow-free-monstrociti": {
+  "commission": "quick",
+  "note": "dropped: not posted: event announced 4 Dec and live since 17 Dec; over the singles budget (was: building)",
+  "reason": "not posted: event announced 4 Dec and live since 17 Dec; over the singles budget",
+  "since": "2026-12-23T18:10:09Z",
+  "state": "dropped"
  },
  "2026-12-23-gta-vi-500-cut-songs-leak": {
   "commission": "quick",
@@ -9286,8 +10333,10 @@
  },
  "2026-12-23-gta-vi-boobie-ike-actor-threats": {
   "commission": "quick",
-  "since": "2026-12-22T23:12:20Z",
-  "state": "building"
+  "note": "dropped: Mohammad: Disregard (was: building)",
+  "reason": "Mohammad: Disregard",
+  "since": "2026-12-23T06:13:39Z",
+  "state": "dropped"
  },
  "2026-12-23-gta-vi-endgame-rockstar-explains": {
   "commission": "quick",
@@ -9302,6 +10351,82 @@
   "slot": "2026-12-23T05:50:00+04:00",
   "state": "overdue"
  },
+ "2026-12-23-gta-vi-most-common-crime-poll": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T12:37:00+04:00",
+    "state": "published"
+   }
+  },
+  "note": "quick live 2026-12-23T08:37:11Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T08:37:11Z"
+   }
+  ],
+  "published_at": "2026-12-23T08:37:11Z",
+  "quick_at": "2026-12-23T08:37:11Z",
+  "since": "2026-12-23T08:37:11Z",
+  "slot": "2026-12-23T12:37:00+04:00",
+  "state": "published"
+ },
+ "2026-12-23-gta-vi-pc-port-github-takedowns": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T14:35:00+04:00",
+    "state": "published",
+    "via": "buffer"
+   }
+  },
+  "note": "quick live 2026-12-23T10:35:12.360Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T10:35:12.360Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T10:35:12.360Z",
+  "quick_at": "2026-12-23T10:35:12.360Z",
+  "since": "2026-12-23T10:35:12.360Z",
+  "slot": "2026-12-23T14:35:00+04:00",
+  "state": "published"
+ },
+ "2026-12-23-gta-vi-rockstar-character-return-ign": {
+  "note": "dropped: already posted: same VGC interview part 2",
+  "reason": "already posted: same VGC interview part 2",
+  "since": "2026-12-23T11:20:03Z",
+  "state": "dropped"
+ },
+ "2026-12-23-gundam-blitz-order-preregistration": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T15:05:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "over 2 h past its slot 2026-12-23T15:05:00+04:00 with no proof of publish (was: scheduled)",
+  "since": "2026-12-23T13:12:34Z",
+  "slot": "2026-12-23T15:05:00+04:00",
+  "state": "overdue"
+ },
+ "2026-12-23-haruka-beyond-the-stars-delayed-2027": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T23:24:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-23T23:24:00+04:00 (was: building)",
+  "since": "2026-12-23T19:17:29Z",
+  "slot": "2026-12-23T23:24:00+04:00",
+  "state": "scheduled"
+ },
  "2026-12-23-hearts-gone-black-demo-earlier-date": {
   "commission": "quick",
   "forms": {
@@ -9310,10 +10435,53 @@
     "state": "scheduled"
    }
   },
-  "note": "quick scheduled for 2026-12-23T16:10:00+04:00 (was: building)",
-  "since": "2026-12-23T03:19:08Z",
+  "note": "over 2 h past its slot 2026-12-23T16:10:00+04:00 with no proof of publish (was: scheduled)",
+  "since": "2026-12-23T14:12:35Z",
   "slot": "2026-12-23T16:10:00+04:00",
-  "state": "scheduled"
+  "state": "overdue"
+ },
+ "2026-12-23-hollow-knight-silksong-steelslayer-expansion-teaser": {
+  "commission": "reel",
+  "forms": {
+   "reel": {
+    "state": "published",
+    "via": "buffer"
+   }
+  },
+  "note": "reel live 2026-12-23T12:30:00Z (was: building)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-23T13:28:19Z"
+   }
+  ],
+  "published_at": "2026-12-23T13:28:19Z",
+  "reel_at": "2026-12-23T13:28:19Z",
+  "since": "2026-12-23T12:30:00Z",
+  "state": "published"
+ },
+ "2026-12-23-holy-horror-mansion-presentation-2027": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T19:15:00+04:00",
+    "state": "published",
+    "via": "buffer"
+   }
+  },
+  "note": "quick live 2026-12-23T15:15:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T15:15:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T15:15:00Z",
+  "quick_at": "2026-12-23T15:15:00Z",
+  "since": "2026-12-23T15:15:00Z",
+  "slot": "2026-12-23T19:15:00+04:00",
+  "state": "published"
  },
  "2026-12-23-honkai-star-rail-4-8-launch-day": {
   "commission": "quick",
@@ -9338,6 +10506,19 @@
   "slot": "2026-12-23T04:27:00+04:00",
   "state": "published"
  },
+ "2026-12-23-honkai-star-rail-zenless-zone-zero-collab": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T12:27:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "over 2 h past its slot 2026-12-23T12:27:00+04:00 with no proof of publish (was: scheduled)",
+  "since": "2026-12-23T10:27:41Z",
+  "slot": "2026-12-23T12:27:00+04:00",
+  "state": "overdue"
+ },
  "2026-12-23-igda-japan-debanking-survey": {
   "commission": "quick",
   "forms": {
@@ -9346,10 +10527,209 @@
     "state": "scheduled"
    }
   },
-  "note": "quick scheduled for 2026-12-23T08:21:00+04:00 (was: building)",
-  "since": "2026-12-23T02:46:27Z",
+  "note": "over 2 h past its slot 2026-12-23T08:21:00+04:00 with no proof of publish (was: scheduled)",
+  "since": "2026-12-23T06:22:34Z",
   "slot": "2026-12-23T08:21:00+04:00",
-  "state": "scheduled"
+  "state": "overdue"
+ },
+ "2026-12-23-ikaruga-treasure-tease-2027": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T09:42:00+04:00",
+    "state": "published",
+    "via": "buffer"
+   }
+  },
+  "note": "quick live 2026-12-23T09:42:00+04:00 (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T09:42:00+04:00",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T09:42:00+04:00",
+  "quick_at": "2026-12-23T09:42:00+04:00",
+  "since": "2026-12-23T09:42:00+04:00",
+  "slot": "2026-12-23T09:42:00+04:00",
+  "state": "published"
+ },
+ "2026-12-23-ikki-tousen-rival-rumble-announcement": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T11:20:00+04:00",
+    "state": "published",
+    "via": "buffer"
+   }
+  },
+  "note": "quick live 2026-12-23T07:20:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T07:20:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T07:20:00Z",
+  "quick_at": "2026-12-23T07:20:00Z",
+  "since": "2026-12-23T07:20:00Z",
+  "slot": "2026-12-23T11:20:00+04:00",
+  "state": "published"
+ },
+ "2026-12-23-ikki-tousen-rival-rumble-first-pv": {
+  "commission": "reel",
+  "note": "replaced by 2026-12-23-ikki-tousen-rival-rumble-announcement (was: building)",
+  "replaced_by": "2026-12-23-ikki-tousen-rival-rumble-announcement",
+  "since": "2026-12-23T06:14:46Z",
+  "state": "done"
+ },
+ "2026-12-23-inazuma-eleven-movie-2025-free-youtube": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T11:00:00+04:00",
+    "state": "published"
+   }
+  },
+  "note": "quick live 2026-12-23T07:52:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T07:52:00Z"
+   }
+  ],
+  "published_at": "2026-12-23T07:52:00Z",
+  "quick_at": "2026-12-23T07:52:00Z",
+  "since": "2026-12-23T07:52:00Z",
+  "slot": "2026-12-23T11:00:00+04:00",
+  "state": "published"
+ },
+ "2026-12-23-inazuma-eleven-re-delayed": {
+  "commission": "reel",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T15:27:00+04:00",
+    "state": "published",
+    "via": "buffer"
+   }
+  },
+  "note": "quick live 2026-12-23T11:27:09Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T11:27:09Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T11:27:09Z",
+  "quick_at": "2026-12-23T11:27:09Z",
+  "since": "2026-12-23T11:27:09Z",
+  "slot": "2026-12-23T15:27:00+04:00",
+  "state": "quick_out"
+ },
+ "2026-12-23-iron-husk-demo-jan-21": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T12:57:00+04:00",
+    "state": "published"
+   }
+  },
+  "note": "quick live 2026-12-23T08:57:09Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T08:57:09Z"
+   }
+  ],
+  "published_at": "2026-12-23T08:57:09Z",
+  "quick_at": "2026-12-23T08:57:09Z",
+  "since": "2026-12-23T08:57:09Z",
+  "slot": "2026-12-23T12:57:00+04:00",
+  "state": "published"
+ },
+ "2026-12-23-japan-2026-physical-sales-tomodachi-gta6": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T20:25:00+04:00",
+    "state": "published"
+   },
+   "reel": {
+    "slot": "2026-12-23T20:30:00Z",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick live 2026-12-23T16:25:15Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T16:25:15Z"
+   }
+  ],
+  "published_at": "2026-12-23T16:25:15Z",
+  "quick_at": "2026-12-23T16:25:15Z",
+  "reason": "not posted: budget (X 98 in 24 h); carried once already",
+  "since": "2026-12-23T16:25:15Z",
+  "slot": "2026-12-23T20:25:00+04:00",
+  "state": "published"
+ },
+ "2026-12-23-jinmenken-steam-page": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T16:15:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "over 2 h past its slot 2026-12-23T16:15:00+04:00 with no proof of publish (was: scheduled)",
+  "since": "2026-12-23T14:27:47Z",
+  "slot": "2026-12-23T16:15:00+04:00",
+  "state": "overdue"
+ },
+ "2026-12-23-kai-no-kiseki-ii-famitsu-teaser": {
+  "note": "dropped: already posted: teaser of a print interview, no new fact beyond the 17 December announcement",
+  "reason": "already posted: teaser of a print interview, no new fact beyond the 17 December announcement",
+  "since": "2026-12-23T11:20:03Z",
+  "state": "dropped"
+ },
+ "2026-12-23-kamiyogatari-trailer-02": {
+  "commission": "reel",
+  "forms": {
+   "reel": {
+    "slot": "2026-12-23T12:00:00Z",
+    "state": "published",
+    "via": "buffer"
+   }
+  },
+  "note": "reel live 2026-12-23T12:00:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-23T12:00:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T12:00:00Z",
+  "reel_at": "2026-12-23T12:00:00Z",
+  "since": "2026-12-23T12:00:00Z",
+  "slot": "2026-12-23T12:00:00Z",
+  "state": "published"
+ },
+ "2026-12-23-kenkaku-dochu-in-development": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T15:52:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "over 2 h past its slot 2026-12-23T15:52:00+04:00 with no proof of publish (was: scheduled)",
+  "since": "2026-12-23T13:52:26Z",
+  "slot": "2026-12-23T15:52:00+04:00",
+  "state": "overdue"
  },
  "2026-12-23-kotor-aspyr-romance-leak": {
   "note": "held: leaker claim on romance and sexuality in a cancelled version; sensitive for the outlet's Gulf audience; held by p2-quick, Mohammad may release it",
@@ -9385,13 +10765,139 @@
   "forms": {
    "quick": {
     "slot": "2026-12-23T15:10:00+04:00",
+    "state": "published",
+    "via": "buffer"
+   }
+  },
+  "note": "quick live 2026-12-23T11:10:16Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T11:10:16Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T11:10:16Z",
+  "quick_at": "2026-12-23T11:10:16Z",
+  "since": "2026-12-23T11:10:16Z",
+  "slot": "2026-12-23T15:10:00+04:00",
+  "state": "published"
+ },
+ "2026-12-23-kuuki-yomi-world-korea-jan-28": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T16:42:00+04:00",
+    "state": "published",
+    "via": "buffer"
+   }
+  },
+  "note": "quick live 2026-12-23T17:13:37Z (was: overdue)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T17:02:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T17:02:00Z",
+  "quick_at": "2026-12-23T17:02:00Z",
+  "since": "2026-12-23T17:13:37Z",
+  "slot": "2026-12-23T16:42:00+04:00",
+  "state": "published"
+ },
+ "2026-12-23-library-of-lyria-demo": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T16:05:00+04:00",
     "state": "scheduled"
    }
   },
-  "note": "quick scheduled for 2026-12-23T15:10:00+04:00 (was: building)",
-  "since": "2026-12-23T03:19:06Z",
-  "slot": "2026-12-23T15:10:00+04:00",
-  "state": "scheduled"
+  "note": "over 2 h past its slot 2026-12-23T16:05:00+04:00 with no proof of publish (was: scheduled)",
+  "since": "2026-12-23T14:12:35Z",
+  "slot": "2026-12-23T16:05:00+04:00",
+  "state": "overdue"
+ },
+ "2026-12-23-marathon-steam-half-price-sale": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T16:30:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "over 2 h past its slot 2026-12-23T16:30:00+04:00 with no proof of publish (was: scheduled)",
+  "since": "2026-12-23T14:33:01Z",
+  "slot": "2026-12-23T16:30:00+04:00",
+  "state": "overdue"
+ },
+ "2026-12-23-marionetteai-steam-page": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T16:45:00+04:00",
+    "state": "published",
+    "via": "buffer"
+   }
+  },
+  "note": "quick live 2026-12-23T12:45:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T12:45:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T12:45:00Z",
+  "quick_at": "2026-12-23T12:45:00Z",
+  "since": "2026-12-23T12:45:00Z",
+  "slot": "2026-12-23T16:45:00+04:00",
+  "state": "published"
+ },
+ "2026-12-23-melty-blood-twi-lumina-animate-art": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T14:21:00+04:00",
+    "state": "published",
+    "via": "buffer"
+   }
+  },
+  "note": "quick live 2026-12-23T10:21:09.598Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T10:21:09.598Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T10:21:09.598Z",
+  "quick_at": "2026-12-23T10:21:09.598Z",
+  "since": "2026-12-23T10:21:09.598Z",
+  "slot": "2026-12-23T14:21:00+04:00",
+  "state": "published"
+ },
+ "2026-12-23-metro-2039-fuhrer-story-trailer": {
+  "commission": "reel",
+  "forms": {
+   "reel": {
+    "slot": "2026-12-23T18:30:00Z",
+    "state": "published"
+   }
+  },
+  "note": "reel live 2026-12-23T19:15:32Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-23T19:40:52Z"
+   }
+  ],
+  "published_at": "2026-12-23T19:40:52Z",
+  "reel_at": "2026-12-23T19:40:52Z",
+  "since": "2026-12-23T19:15:32Z",
+  "slot": "2026-12-23T18:30:00Z",
+  "state": "published"
  },
  "2026-12-23-metro-2039-story-trailer-premiere-jan-7": {
   "commission": "quick",
@@ -9403,7 +10909,8 @@
    },
    "reel": {
     "slot": "2026-12-23T11:00:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
   "note": "quick live 2026-12-23T02:30:19.937Z (was: scheduled)",
@@ -9412,10 +10919,15 @@
     "kind": "quick",
     "published_at": "2026-12-23T02:30:19.937Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-23T07:43:14Z"
    }
   ],
   "published_at": "2026-12-23T02:30:19.937Z",
   "quick_at": "2026-12-23T02:30:19.937Z",
+  "reel_at": "2026-12-23T07:43:14Z",
   "since": "2026-12-23T02:30:19.937Z",
   "slot": "2026-12-23T11:00:00+04:00",
   "state": "published"
@@ -9428,10 +10940,89 @@
     "state": "scheduled"
    }
   },
-  "note": "quick scheduled for 2026-12-23T08:11:00+04:00 (was: building)",
-  "since": "2026-12-23T02:46:27Z",
+  "note": "over 2 h past its slot 2026-12-23T08:11:00+04:00 with no proof of publish (was: scheduled)",
+  "since": "2026-12-23T06:12:31Z",
   "slot": "2026-12-23T08:11:00+04:00",
-  "state": "scheduled"
+  "state": "overdue"
+ },
+ "2026-12-23-monster-hunter-outlanders-season-1-dec-25": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T09:22:00+04:00",
+    "state": "published",
+    "via": "buffer"
+   },
+   "reel": {
+    "slot": "2026-12-23T14:00:00Z",
+    "state": "published",
+    "via": "buffer"
+   }
+  },
+  "note": "quick live 2026-12-23T09:22:00+04:00 (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T09:22:00+04:00",
+    "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-23T14:22:38Z"
+   }
+  ],
+  "published_at": "2026-12-23T09:22:00+04:00",
+  "quick_at": "2026-12-23T09:22:00+04:00",
+  "reel_at": "2026-12-23T14:22:38Z",
+  "since": "2026-12-23T09:22:00+04:00",
+  "slot": "2026-12-23T09:22:00+04:00",
+  "state": "published"
+ },
+ "2026-12-23-new-world-project-azoth-shut-down": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T11:17:00+04:00",
+    "state": "published",
+    "via": "buffer"
+   }
+  },
+  "note": "quick live 2026-12-23T07:24:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T07:24:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T07:24:00Z",
+  "quick_at": "2026-12-23T07:24:00Z",
+  "since": "2026-12-23T07:24:00Z",
+  "slot": "2026-12-23T11:17:00+04:00",
+  "state": "published"
+ },
+ "2026-12-23-nhk-kouhaku-mario-pokemon-stage": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T15:12:00+04:00",
+    "state": "published",
+    "via": "buffer"
+   }
+  },
+  "note": "quick live 2026-12-23T11:12:11Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T11:12:11Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T11:12:11Z",
+  "quick_at": "2026-12-23T11:12:11Z",
+  "since": "2026-12-23T11:12:11Z",
+  "slot": "2026-12-23T15:12:00+04:00",
+  "state": "published"
  },
  "2026-12-23-nintendo-playstation-source-files-found": {
   "commission": "quick",
@@ -9441,10 +11032,79 @@
     "state": "scheduled"
    }
   },
-  "note": "quick scheduled for 2026-12-23T15:50:00+04:00 (was: building)",
-  "since": "2026-12-23T03:19:07Z",
+  "note": "over 2 h past its slot 2026-12-23T15:50:00+04:00 with no proof of publish (was: scheduled)",
+  "since": "2026-12-23T13:52:26Z",
   "slot": "2026-12-23T15:50:00+04:00",
-  "state": "scheduled"
+  "state": "overdue"
+ },
+ "2026-12-23-notch-santasfactory-free-browser": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T10:20:00+04:00",
+    "state": "published",
+    "via": "buffer"
+   }
+  },
+  "note": "quick live 2026-12-23T06:20:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T06:20:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T06:20:00Z",
+  "quick_at": "2026-12-23T06:20:00Z",
+  "since": "2026-12-23T06:20:00Z",
+  "slot": "2026-12-23T10:20:00+04:00",
+  "state": "published"
+ },
+ "2026-12-23-nte-version-1-6-camper-van": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T14:27:00+04:00",
+    "state": "published",
+    "via": "buffer"
+   }
+  },
+  "note": "quick live 2026-12-23T10:27:09.992Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T10:27:09.992Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T10:27:09.992Z",
+  "quick_at": "2026-12-23T10:27:09.992Z",
+  "since": "2026-12-23T10:27:09.992Z",
+  "slot": "2026-12-23T14:27:00+04:00",
+  "state": "published"
+ },
+ "2026-12-23-okami-hirugami-onsen-ar": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T15:45:00+04:00",
+    "state": "published",
+    "via": "buffer"
+   }
+  },
+  "note": "quick live 2026-12-23T11:45:15Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T11:45:15Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T11:45:15Z",
+  "quick_at": "2026-12-23T11:45:15Z",
+  "since": "2026-12-23T11:45:15Z",
+  "slot": "2026-12-23T15:45:00+04:00",
+  "state": "published"
  },
  "2026-12-23-oneshot-pancake-episode-free-steam": {
   "commission": "reel",
@@ -9456,26 +11116,32 @@
    },
    "reel": {
     "slot": "2026-12-23T06:00:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": null,
     "state": "scheduled"
    }
   },
-  "note": "quick live 2026-12-23T01:02:00Z; Reel owed (was: scheduled)",
+  "note": "reel live 2026-12-23T06:01:39Z (was: quick_out)",
   "published": [
    {
     "kind": "quick",
     "published_at": "2026-12-23T01:05:06.013Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-23T06:36:35Z"
    }
   ],
   "published_at": "2026-12-23T01:05:06.013Z",
   "quick_at": "2026-12-23T01:05:06.013Z",
-  "since": "2026-12-23T01:02:00Z",
+  "reel_at": "2026-12-23T06:36:35Z",
+  "since": "2026-12-23T06:01:39Z",
   "slot": "2026-12-23T06:00:00Z",
-  "state": "quick_out"
+  "state": "published"
  },
  "2026-12-23-onimusha-devs-want-regular-releases": {
   "commission": "quick",
@@ -9513,36 +11179,389 @@
   "slot": "2026-12-23T05:47:00+04:00",
   "state": "overdue"
  },
+ "2026-12-23-palworld-palfarm-developer-interview": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T17:25:00+04:00",
+    "state": "published",
+    "via": "buffer"
+   }
+  },
+  "note": "quick live 2026-12-23T17:25:00+04:00 (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T17:25:00+04:00",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T17:25:00+04:00",
+  "quick_at": "2026-12-23T17:25:00+04:00",
+  "since": "2026-12-23T17:25:00+04:00",
+  "slot": "2026-12-23T17:25:00+04:00",
+  "state": "published"
+ },
+ "2026-12-23-paranormasight-alt-file25-video": {
+  "commission": "reel",
+  "since": "2026-12-23T09:11:14Z",
+  "state": "building"
+ },
+ "2026-12-23-paranormasight-alt-file25-walking-event": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T15:22:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "held: copy edit sent it back twice; posts moved to Buffer draft, not sent (was: scheduled)",
+  "reason": "copy edit sent it back twice; posts moved to Buffer draft, not sent",
+  "since": "2026-12-23T10:18:40Z",
+  "slot": "2026-12-23T15:22:00+04:00",
+  "state": "held"
+ },
+ "2026-12-23-pearl-abyss-new-mmo": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T20:40:00+04:00",
+    "state": "published"
+   }
+  },
+  "note": "quick live 2026-12-23T16:40:20Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T16:40:20Z"
+   }
+  ],
+  "published_at": "2026-12-23T16:40:20Z",
+  "quick_at": "2026-12-23T16:40:20Z",
+  "since": "2026-12-23T16:40:20Z",
+  "slot": "2026-12-23T20:40:00+04:00",
+  "state": "published"
+ },
+ "2026-12-23-persona-30th-felissimo-cat-mascots": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T16:52:00+04:00",
+    "state": "published",
+    "via": "buffer"
+   }
+  },
+  "note": "quick live 2026-12-23T12:52:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T12:52:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T12:52:00Z",
+  "quick_at": "2026-12-23T12:52:00Z",
+  "since": "2026-12-23T12:52:00Z",
+  "slot": "2026-12-23T16:52:00+04:00",
+  "state": "published"
+ },
+ "2026-12-23-pigeon-agents-free-steam": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T13:27:00+04:00",
+    "state": "published",
+    "via": "buffer"
+   }
+  },
+  "note": "quick live 2026-12-23T10:42:11.088Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T10:42:11.088Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T10:42:11.088Z",
+  "quick_at": "2026-12-23T10:42:11.088Z",
+  "since": "2026-12-23T10:42:11.088Z",
+  "slot": "2026-12-23T13:27:00+04:00",
+  "state": "published"
+ },
  "2026-12-23-pinz-announcement-trailer": {
   "commission": "reel",
-  "since": "2026-12-23T00:11:14Z",
-  "state": "building"
+  "forms": {
+   "reel": {
+    "state": "published",
+    "via": "buffer"
+   }
+  },
+  "note": "reel live 2026-12-23T05:02:47Z (was: building)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-23T05:02:47Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T05:02:47Z",
+  "reel_at": "2026-12-23T05:02:47Z",
+  "since": "2026-12-23T05:02:47Z",
+  "state": "published"
+ },
+ "2026-12-23-platinumgames-inaba-no-regrets": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T19:25:00+04:00",
+    "state": "published",
+    "via": "buffer"
+   }
+  },
+  "note": "quick live 2026-12-23T15:25:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T15:25:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T15:25:00Z",
+  "quick_at": "2026-12-23T15:25:00Z",
+  "since": "2026-12-23T15:25:00Z",
+  "slot": "2026-12-23T19:25:00+04:00",
+  "state": "published"
+ },
+ "2026-12-23-platinumgames-project-gg-development-paused": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T10:40:00+04:00",
+    "state": "published",
+    "via": "buffer"
+   }
+  },
+  "note": "quick live 2026-12-23T06:40:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T06:40:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T06:40:00Z",
+  "quick_at": "2026-12-23T06:40:00Z",
+  "since": "2026-12-23T06:40:00Z",
+  "slot": "2026-12-23T10:40:00+04:00",
+  "state": "published"
+ },
+ "2026-12-23-playstation-three-free-games-rage-swarm": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T20:55:00+04:00",
+    "state": "published"
+   }
+  },
+  "note": "quick live 2026-12-23T16:55:09Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T16:55:09Z"
+   }
+  ],
+  "published_at": "2026-12-23T16:55:09Z",
+  "quick_at": "2026-12-23T16:55:09Z",
+  "since": "2026-12-23T16:55:09Z",
+  "slot": "2026-12-23T20:55:00+04:00",
+  "state": "published"
+ },
+ "2026-12-23-pokemon-pokefuta-pin-capsules": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T18:30:00+04:00",
+    "state": "published",
+    "via": "buffer"
+   }
+  },
+  "note": "quick live 2026-12-23T18:30:00+04:00 (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T18:30:00+04:00",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T18:30:00+04:00",
+  "quick_at": "2026-12-23T18:30:00+04:00",
+  "since": "2026-12-23T18:30:00+04:00",
+  "slot": "2026-12-23T18:30:00+04:00",
+  "state": "published"
+ },
+ "2026-12-23-portopia-phone-numbers-kojima": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T14:11:00+04:00",
+    "state": "published",
+    "via": "buffer"
+   }
+  },
+  "note": "quick live 2026-12-23T10:11:12Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T10:11:12Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T10:11:12Z",
+  "quick_at": "2026-12-23T10:11:12Z",
+  "since": "2026-12-23T10:11:12Z",
+  "slot": "2026-12-23T14:11:00+04:00",
+  "state": "published"
  },
  "2026-12-23-power-pros-2026-player-data-update": {
   "commission": "quick",
   "forms": {
    "quick": {
     "slot": "2026-12-23T18:50:00+04:00",
+    "state": "published",
+    "via": "buffer"
+   }
+  },
+  "note": "quick live 2026-12-23T18:50:00+04:00 (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T18:50:00+04:00",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T18:50:00+04:00",
+  "quick_at": "2026-12-23T18:50:00+04:00",
+  "since": "2026-12-23T18:50:00+04:00",
+  "slot": "2026-12-23T18:50:00+04:00",
+  "state": "published"
+ },
+ "2026-12-23-poyapoya-release-window": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T13:41:00+04:00",
+    "state": "published",
+    "via": "buffer"
+   }
+  },
+  "note": "quick live 2026-12-23T09:41:10Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T09:41:10Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T09:41:10Z",
+  "quick_at": "2026-12-23T09:41:10Z",
+  "since": "2026-12-23T09:41:10Z",
+  "slot": "2026-12-23T13:41:00+04:00",
+  "state": "published"
+ },
+ "2026-12-23-pride-and-prejudice-visual-novel-opening-movie": {
+  "commission": "reel",
+  "forms": {
+   "reel": {
+    "slot": "2026-12-23T14:30:00Z",
     "state": "scheduled"
    }
   },
-  "note": "quick scheduled for 2026-12-23T18:50:00+04:00 (was: building)",
-  "since": "2026-12-23T04:17:33Z",
-  "slot": "2026-12-23T18:50:00+04:00",
-  "state": "scheduled"
+  "note": "over 2 h past its slot 2026-12-23T14:30:00Z with no proof of publish (was: scheduled)",
+  "since": "2026-12-23T16:32:42Z",
+  "slot": "2026-12-23T14:30:00Z",
+  "state": "overdue"
+ },
+ "2026-12-23-princess-connect-resume-dec-24": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T16:02:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "over 2 h past its slot 2026-12-23T16:02:00+04:00 with no proof of publish (was: scheduled)",
+  "since": "2026-12-23T14:02:57Z",
+  "slot": "2026-12-23T16:02:00+04:00",
+  "state": "overdue"
+ },
+ "2026-12-23-proton-experimental-steam-frame-fixes": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T17:05:00+04:00",
+    "state": "published",
+    "via": "buffer"
+   }
+  },
+  "note": "quick live 2026-12-23T17:05:00+04:00 (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T17:05:00+04:00",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T17:05:00+04:00",
+  "quick_at": "2026-12-23T17:05:00+04:00",
+  "since": "2026-12-23T17:05:00+04:00",
+  "slot": "2026-12-23T17:05:00+04:00",
+  "state": "published"
  },
  "2026-12-23-re-requiem-babymetal-grace-costume": {
   "commission": "quick",
   "forms": {
    "quick": {
     "slot": "2026-12-23T15:40:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-23T15:40:00+04:00 (was: building)",
-  "since": "2026-12-23T03:19:07Z",
+  "note": "quick live 2026-12-23T11:40:10Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T11:40:10Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T11:40:10Z",
+  "quick_at": "2026-12-23T11:40:10Z",
+  "since": "2026-12-23T11:40:10Z",
   "slot": "2026-12-23T15:40:00+04:00",
-  "state": "scheduled"
+  "state": "published"
+ },
+ "2026-12-23-re-requiem-denuvo-removed": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T18:45:00+04:00",
+    "state": "published",
+    "via": "buffer"
+   }
+  },
+  "note": "quick live 2026-12-23T18:45:00+04:00 (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T18:45:00+04:00",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T18:45:00+04:00",
+  "quick_at": "2026-12-23T18:45:00+04:00",
+  "since": "2026-12-23T18:45:00+04:00",
+  "slot": "2026-12-23T18:45:00+04:00",
+  "state": "published"
  },
  "2026-12-23-re-requiem-echoes-of-spencer-preorders": {
   "commission": "reel",
@@ -9554,35 +11573,189 @@
    },
    "reel": {
     "slot": "2026-12-23T07:30:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-23T07:30:00Z (was: quick_out)",
+  "note": "reel live 2026-12-23T07:31:00Z (was: scheduled)",
   "published": [
    {
     "kind": "quick",
     "published_at": "2026-12-23T00:47:00Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-23T07:31:00Z",
+    "via": "buffer"
    }
   ],
   "published_at": "2026-12-23T00:47:00Z",
   "quick_at": "2026-12-23T00:47:00Z",
-  "since": "2026-12-23T03:28:48Z",
+  "reel_at": "2026-12-23T07:31:00Z",
+  "since": "2026-12-23T07:31:00Z",
   "slot": "2026-12-23T07:30:00Z",
-  "state": "scheduled"
+  "state": "published"
+ },
+ "2026-12-23-re-requiem-echoes-of-spencer-steam-price": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T18:25:00+04:00",
+    "state": "published",
+    "via": "buffer"
+   }
+  },
+  "note": "quick live 2026-12-23T18:25:00+04:00 (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T18:25:00+04:00",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T18:25:00+04:00",
+  "quick_at": "2026-12-23T18:25:00+04:00",
+  "since": "2026-12-23T18:25:00+04:00",
+  "slot": "2026-12-23T18:25:00+04:00",
+  "state": "published"
+ },
+ "2026-12-23-re-requiem-echoes-of-spencer-story-timing": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T11:47:00+04:00",
+    "state": "published"
+   }
+  },
+  "note": "quick live 2026-12-23T07:47:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T07:47:00Z"
+   }
+  ],
+  "published_at": "2026-12-23T07:47:00Z",
+  "quick_at": "2026-12-23T07:47:00Z",
+  "since": "2026-12-23T07:47:00Z",
+  "slot": "2026-12-23T11:47:00+04:00",
+  "state": "published"
  },
  "2026-12-23-re-requiem-leon-dante-costume": {
   "commission": "quick",
   "forms": {
    "quick": {
     "slot": "2026-12-23T18:20:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-23T18:20:00+04:00 (was: building)",
-  "since": "2026-12-23T04:17:33Z",
+  "note": "quick live 2026-12-23T14:20:00Z (was: held)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T14:20:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T14:20:00Z",
+  "quick_at": "2026-12-23T14:20:00Z",
+  "reason": "v3 not to be scheduled: cover shows another character, Grace under the Dante sword line. Three dispatches used (crop, blood, reordered shots). Next: fresh job -r2 with shot order kept and a face cover.",
+  "since": "2026-12-23T14:20:00Z",
   "slot": "2026-12-23T18:20:00+04:00",
-  "state": "scheduled"
+  "state": "published"
+ },
+ "2026-12-23-realpolitiks-4-public-playtest": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T18:00:00+04:00",
+    "state": "published",
+    "via": "buffer"
+   }
+  },
+  "note": "quick live 2026-12-23T18:00:00+04:00 (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T18:00:00+04:00",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T18:00:00+04:00",
+  "quick_at": "2026-12-23T18:00:00+04:00",
+  "since": "2026-12-23T18:00:00+04:00",
+  "slot": "2026-12-23T18:00:00+04:00",
+  "state": "published"
+ },
+ "2026-12-23-root-letter-vivion-games": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T14:01:00+04:00",
+    "state": "published",
+    "via": "buffer"
+   }
+  },
+  "note": "quick live 2026-12-23T10:04:15Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T10:04:15Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T10:04:15Z",
+  "quick_at": "2026-12-23T10:04:15Z",
+  "since": "2026-12-23T10:04:15Z",
+  "slot": "2026-12-23T14:01:00+04:00",
+  "state": "published"
+ },
+ "2026-12-23-rotten-roll-sushi-demo-2027": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T10:30:00+04:00",
+    "state": "published",
+    "via": "buffer"
+   }
+  },
+  "note": "quick live 2026-12-23T06:30:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T06:30:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T06:30:00Z",
+  "quick_at": "2026-12-23T06:30:00Z",
+  "since": "2026-12-23T06:30:00Z",
+  "slot": "2026-12-23T10:30:00+04:00",
+  "state": "published"
+ },
+ "2026-12-23-saber-karch-mass-effect-discussed": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T17:20:00+04:00",
+    "state": "published",
+    "via": "buffer"
+   }
+  },
+  "note": "quick live 2026-12-23T17:20:00+04:00 (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T17:20:00+04:00",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T17:20:00+04:00",
+  "quick_at": "2026-12-23T17:20:00+04:00",
+  "since": "2026-12-23T17:20:00+04:00",
+  "slot": "2026-12-23T17:20:00+04:00",
+  "state": "published"
  },
  "2026-12-23-schnudergoof-rps": {
   "commission": "quick",
@@ -9605,6 +11778,29 @@
   "quick_at": "2026-12-23T02:22:11.409Z",
   "since": "2026-12-23T02:22:11Z",
   "slot": "2026-12-23T06:22:00+04:00",
+  "state": "published"
+ },
+ "2026-12-23-secret-level-season-2-slay-the-spire": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T09:32:00+04:00",
+    "state": "published",
+    "via": "buffer"
+   }
+  },
+  "note": "quick live 2026-12-23T09:32:00+04:00 (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T09:32:00+04:00",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T09:32:00+04:00",
+  "quick_at": "2026-12-23T09:32:00+04:00",
+  "since": "2026-12-23T09:32:00+04:00",
+  "slot": "2026-12-23T09:32:00+04:00",
   "state": "published"
  },
  "2026-12-23-sekiro-fromsoftware-apology": {
@@ -9630,6 +11826,73 @@
   "slot": "2026-12-23T06:22:00+04:00",
   "state": "published"
  },
+ "2026-12-23-sekiro-no-defeat-main-pv": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T17:10:00+04:00",
+    "state": "published",
+    "via": "buffer"
+   }
+  },
+  "note": "quick live 2026-12-23T17:10:00+04:00 (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T17:10:00+04:00",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T17:10:00+04:00",
+  "quick_at": "2026-12-23T17:10:00+04:00",
+  "since": "2026-12-23T17:10:00+04:00",
+  "slot": "2026-12-23T17:10:00+04:00",
+  "state": "published"
+ },
+ "2026-12-23-sf6-zangief-actor-olivier-richters": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T15:42:00+04:00",
+    "state": "published",
+    "via": "buffer"
+   }
+  },
+  "note": "quick live 2026-12-23T11:42:09Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T11:42:09Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T11:42:09Z",
+  "quick_at": "2026-12-23T11:42:09Z",
+  "since": "2026-12-23T11:42:09Z",
+  "slot": "2026-12-23T15:42:00+04:00",
+  "state": "published"
+ },
+ "2026-12-23-shadowverse-online-championship-ends-ai": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T12:17:00+04:00",
+    "state": "published"
+   }
+  },
+  "note": "quick live 2026-12-23T09:04:24Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T09:04:24Z"
+   }
+  ],
+  "published_at": "2026-12-23T09:04:24Z",
+  "quick_at": "2026-12-23T09:04:24Z",
+  "since": "2026-12-23T09:04:24Z",
+  "slot": "2026-12-23T12:17:00+04:00",
+  "state": "published"
+ },
  "2026-12-23-shanks-anyones-legend-lpl-2027": {
   "commission": "quick",
   "forms": {
@@ -9653,22 +11916,98 @@
   "slot": "2026-12-23T06:10:00+04:00",
   "state": "published"
  },
+ "2026-12-23-silksong-patch-33502-sea-of-sorrow-soundtrack": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T12:07:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "over 2 h past its slot 2026-12-23T12:07:00+04:00 with no proof of publish (was: scheduled)",
+  "since": "2026-12-23T10:12:34Z",
+  "slot": "2026-12-23T12:07:00+04:00",
+  "state": "overdue"
+ },
+ "2026-12-23-silksong-steelslayer-expansion-2027": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T11:27:00+04:00",
+    "state": "published",
+    "via": "buffer"
+   },
+   "reel": {
+    "slot": "2026-12-23T12:30:00Z",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick live 2026-12-23T07:27:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T07:27:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T07:27:00Z",
+  "quick_at": "2026-12-23T07:27:00Z",
+  "since": "2026-12-23T07:27:00Z",
+  "slot": "2026-12-23T11:27:00+04:00",
+  "state": "published"
+ },
+ "2026-12-23-slay-the-spire-2-mod-security": {
+  "forms": {
+   "reel": {
+    "state": "published",
+    "via": "buffer"
+   }
+  },
+  "note": "reel live 2026-12-23T09:00:00Z",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-23T09:00:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T09:00:00Z",
+  "reel_at": "2026-12-23T09:00:00Z",
+  "since": "2026-12-23T09:00:00Z",
+  "state": "published"
+ },
  "2026-12-23-slay-the-spire-2-mod-security-system": {
   "commission": "reel",
   "forms": {
    "quick": {
     "slot": "2026-12-23T16:00:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "reel": {
     "slot": "2026-12-23T09:00:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-23T09:00:00Z",
-  "since": "2026-12-23T04:32:37Z",
+  "note": "reel live 2026-12-23T09:00:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-23T10:35:55Z"
+   },
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T17:10:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T10:35:55Z",
+  "quick_at": "2026-12-23T17:10:00Z",
+  "reel_at": "2026-12-23T10:35:55Z",
+  "since": "2026-12-23T09:00:00Z",
   "slot": "2026-12-23T09:00:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-23-sonic-racing-crossworlds-evangelion-pack-jan-13": {
   "commission": "reel",
@@ -9677,9 +12016,13 @@
     "slot": "2026-12-23T07:11:00+04:00",
     "state": "published",
     "via": "buffer"
+   },
+   "reel": {
+    "slot": "2026-12-23T10:30:00Z",
+    "state": "scheduled"
    }
   },
-  "note": "quick live 2026-12-23T03:11:00Z; Reel owed (was: scheduled)",
+  "note": "over 2 h past its slot 2026-12-23T10:30:00Z with no proof of publish (was: scheduled)",
   "published": [
    {
     "kind": "quick",
@@ -9689,9 +12032,42 @@
   ],
   "published_at": "2026-12-23T03:11:00Z",
   "quick_at": "2026-12-23T03:11:00Z",
-  "since": "2026-12-23T03:11:00Z",
-  "slot": "2026-12-23T07:11:00+04:00",
-  "state": "quick_out"
+  "since": "2026-12-23T12:32:43Z",
+  "slot": "2026-12-23T10:30:00Z",
+  "state": "overdue"
+ },
+ "2026-12-23-sonic-racing-evangelion-collab-pv": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T10:50:00+04:00",
+    "state": "published",
+    "via": "buffer"
+   },
+   "reel": {
+    "state": "published",
+    "via": "buffer"
+   }
+  },
+  "note": "quick live 2026-12-23T07:32:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T07:32:00Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-23T10:30:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T07:32:00Z",
+  "quick_at": "2026-12-23T07:32:00Z",
+  "reel_at": "2026-12-23T10:30:00Z",
+  "since": "2026-12-23T07:32:00Z",
+  "slot": "2026-12-23T10:50:00+04:00",
+  "state": "published"
  },
  "2026-12-23-sony-ps5-passkey-security-email": {
   "commission": "quick",
@@ -9701,15 +12077,115 @@
     "state": "scheduled"
    }
   },
-  "note": "quick scheduled for 2026-12-23T07:51:00+04:00 (was: building)",
-  "since": "2026-12-23T02:46:27Z",
+  "note": "over 2 h past its slot 2026-12-23T07:51:00+04:00 with no proof of publish (was: scheduled)",
+  "since": "2026-12-23T05:52:29Z",
   "slot": "2026-12-23T07:51:00+04:00",
-  "state": "scheduled"
+  "state": "overdue"
  },
  "2026-12-23-sorry-slimes-demo-trailer": {
   "commission": "reel",
-  "since": "2026-12-23T00:11:14Z",
-  "state": "building"
+  "forms": {
+   "reel": {
+    "state": "published",
+    "via": "buffer"
+   }
+  },
+  "note": "reel live 2026-12-23T05:31:18Z (was: building)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-23T05:31:18Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T05:31:18Z",
+  "reel_at": "2026-12-23T05:31:18Z",
+  "since": "2026-12-23T05:31:18Z",
+  "state": "published"
+ },
+ "2026-12-23-spider-man-miles-morales-18-million-alinea": {
+  "commission": "reel",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T16:40:00+04:00",
+    "state": "scheduled"
+   },
+   "reel": {
+    "slot": "2026-12-23T16:00:00Z",
+    "state": "published"
+   }
+  },
+  "note": "reel live 2026-12-23T16:02:35Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-23T16:04:50Z"
+   }
+  ],
+  "published_at": "2026-12-23T16:04:50Z",
+  "reel_at": "2026-12-23T16:04:50Z",
+  "since": "2026-12-23T16:02:35Z",
+  "slot": "2026-12-23T16:00:00Z",
+  "state": "published"
+ },
+ "2026-12-23-spongebob-switch-2-ports-rumor": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T15:28:00+04:00",
+    "state": "published",
+    "via": "buffer"
+   }
+  },
+  "note": "quick live 2026-12-23T11:28:11Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T11:28:11Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T11:28:11Z",
+  "quick_at": "2026-12-23T11:28:11Z",
+  "since": "2026-12-23T11:28:11Z",
+  "slot": "2026-12-23T15:28:00+04:00",
+  "state": "published"
+ },
+ "2026-12-23-stalker-shoc-path-tracing-mod": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T12:27:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "over 2 h past its slot 2026-12-23T12:27:00+04:00 with no proof of publish (was: scheduled)",
+  "since": "2026-12-23T10:27:41Z",
+  "slot": "2026-12-23T12:27:00+04:00",
+  "state": "overdue"
+ },
+ "2026-12-23-stellar-warfare-full-release-may-7": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T18:55:00+04:00",
+    "state": "published",
+    "via": "buffer"
+   }
+  },
+  "note": "quick live 2026-12-23T18:55:00+04:00 (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T18:55:00+04:00",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T18:55:00+04:00",
+  "quick_at": "2026-12-23T18:55:00+04:00",
+  "since": "2026-12-23T18:55:00+04:00",
+  "slot": "2026-12-23T18:55:00+04:00",
+  "state": "published"
  },
  "2026-12-23-story-of-seasons-grand-bazaar-one-million": {
   "commission": "reel",
@@ -9723,10 +12199,10 @@
     "state": "scheduled"
    }
   },
-  "note": "reel scheduled for 2026-12-23T08:30:00Z",
-  "since": "2026-12-23T03:57:48Z",
+  "note": "over 2 h past its slot 2026-12-23T08:30:00Z with no proof of publish (was: scheduled)",
+  "since": "2026-12-23T10:32:42Z",
   "slot": "2026-12-23T08:30:00Z",
-  "state": "scheduled"
+  "state": "overdue"
  },
  "2026-12-23-street-fighter-6-precure-collab-story": {
   "commission": "quick",
@@ -9736,23 +12212,67 @@
     "state": "scheduled"
    }
   },
-  "note": "quick scheduled for 2026-12-23T07:10:00+04:00 (was: building)",
-  "since": "2026-12-23T01:15:04Z",
+  "note": "over 2 h past its slot 2026-12-23T07:10:00+04:00 with no proof of publish (was: scheduled)",
+  "since": "2026-12-23T05:12:32Z",
   "slot": "2026-12-23T07:10:00+04:00",
-  "state": "scheduled"
+  "state": "overdue"
  },
  "2026-12-23-suikoden-anime-second-cour-jan-5": {
   "commission": "quick",
   "forms": {
    "quick": {
     "slot": "2026-12-23T18:30:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-23T18:30:00+04:00 (was: building)",
-  "since": "2026-12-23T04:17:33Z",
+  "note": "quick live 2026-12-23T18:30:00+04:00 (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T18:30:00+04:00",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T18:30:00+04:00",
+  "quick_at": "2026-12-23T18:30:00+04:00",
+  "since": "2026-12-23T18:30:00+04:00",
   "slot": "2026-12-23T18:30:00+04:00",
-  "state": "scheduled"
+  "state": "published"
+ },
+ "2026-12-23-sunny-grove-delayed-june-2027": {
+  "commission": "reel",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T18:35:00+04:00",
+    "state": "published",
+    "via": "buffer"
+   },
+   "reel": {
+    "slot": "2026-12-23T19:00:00Z",
+    "state": "published",
+    "via": "buffer"
+   }
+  },
+  "note": "quick live 2026-12-23T18:35:00+04:00 (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T18:35:00+04:00",
+    "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-23T19:00:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T18:35:00+04:00",
+  "quick_at": "2026-12-23T18:35:00+04:00",
+  "reel_at": "2026-12-23T19:00:00Z",
+  "since": "2026-12-23T18:35:00+04:00",
+  "slot": "2026-12-23T18:35:00+04:00",
+  "state": "published"
  },
  "2026-12-23-sushisnk-steam-release": {
   "commission": "quick",
@@ -9764,7 +12284,8 @@
    },
    "reel": {
     "slot": "2026-12-23T06:30:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": null,
@@ -9777,10 +12298,15 @@
     "kind": "quick",
     "published_at": "2026-12-23T03:14:00Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-23T06:36:35Z"
    }
   ],
   "published_at": "2026-12-23T03:14:00Z",
   "quick_at": "2026-12-23T03:14:00Z",
+  "reel_at": "2026-12-23T06:36:35Z",
   "since": "2026-12-23T03:14:00Z",
   "slot": "2026-12-23T06:30:00Z",
   "state": "published"
@@ -9790,13 +12316,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-23T18:00:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-23T18:00:00+04:00 (was: building)",
-  "since": "2026-12-23T04:17:32Z",
+  "note": "quick live 2026-12-23T18:00:00+04:00 (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T18:00:00+04:00",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T18:00:00+04:00",
+  "quick_at": "2026-12-23T18:00:00+04:00",
+  "since": "2026-12-23T18:00:00+04:00",
   "slot": "2026-12-23T18:00:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-23-tales-of-the-trade-steam-demo": {
   "commission": "quick",
@@ -9806,23 +12342,198 @@
     "state": "scheduled"
    }
   },
-  "note": "quick scheduled for 2026-12-23T16:20:00+04:00 (was: building)",
-  "since": "2026-12-23T03:19:08Z",
+  "note": "over 2 h past its slot 2026-12-23T16:20:00+04:00 with no proof of publish (was: scheduled)",
+  "since": "2026-12-23T14:27:47Z",
   "slot": "2026-12-23T16:20:00+04:00",
-  "state": "scheduled"
+  "state": "overdue"
  },
  "2026-12-23-taskbar-and-dragons-early-access": {
   "commission": "quick",
   "forms": {
    "quick": {
     "slot": "2026-12-23T18:10:00+04:00",
+    "state": "published",
+    "via": "buffer"
+   }
+  },
+  "note": "quick live 2026-12-23T18:10:00+04:00 (was: held)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T18:10:00+04:00",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T18:10:00+04:00",
+  "quick_at": "2026-12-23T18:10:00+04:00",
+  "reason": "Reel held by p2-reel 23 Dec: cover headline must carry the full name TASK BAR & DRAGONS and it does not fit beside an Arabic word at the minimum size; copy editor refused the short form TASK BAR",
+  "since": "2026-12-23T18:10:00+04:00",
+  "slot": "2026-12-23T18:10:00+04:00",
+  "state": "published"
+ },
+ "2026-12-23-the-forest-watches-free-steam": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T19:35:00+04:00",
+    "state": "published",
+    "via": "buffer"
+   }
+  },
+  "note": "quick live 2026-12-23T15:35:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T15:35:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T15:35:00Z",
+  "quick_at": "2026-12-23T15:35:00Z",
+  "since": "2026-12-23T15:35:00Z",
+  "slot": "2026-12-23T19:35:00+04:00",
+  "state": "published"
+ },
+ "2026-12-23-the-goat-steam-demo": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T15:15:00+04:00",
+    "state": "published",
+    "via": "buffer"
+   }
+  },
+  "note": "quick live 2026-12-23T11:15:15Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T11:15:15Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T11:15:15Z",
+  "quick_at": "2026-12-23T11:15:15Z",
+  "since": "2026-12-23T11:15:15Z",
+  "slot": "2026-12-23T15:15:00+04:00",
+  "state": "published"
+ },
+ "2026-12-23-the-last-pour-coop-demo": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T16:35:00+04:00",
     "state": "scheduled"
    }
   },
-  "note": "quick scheduled for 2026-12-23T18:10:00+04:00 (was: building)",
-  "since": "2026-12-23T04:17:32Z",
-  "slot": "2026-12-23T18:10:00+04:00",
-  "state": "scheduled"
+  "note": "over 2 h past its slot 2026-12-23T16:35:00+04:00 with no proof of publish (was: scheduled)",
+  "since": "2026-12-23T14:42:39Z",
+  "slot": "2026-12-23T16:35:00+04:00",
+  "state": "overdue"
+ },
+ "2026-12-23-tiny-tea-tin-steam-page": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T10:32:00+04:00",
+    "state": "published",
+    "via": "buffer"
+   }
+  },
+  "note": "quick live 2026-12-23T06:32:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T06:32:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T06:32:00Z",
+  "quick_at": "2026-12-23T06:32:00Z",
+  "since": "2026-12-23T06:32:00Z",
+  "slot": "2026-12-23T10:32:00+04:00",
+  "state": "published"
+ },
+ "2026-12-23-tomb-raider-narrative-layer": {
+  "note": "dropped: already posted: the Croft Manor details (same documentary episode)",
+  "reason": "already posted: the Croft Manor details (same documentary episode)",
+  "since": "2026-12-23T11:20:03Z",
+  "state": "dropped"
+ },
+ "2026-12-23-too-kyo-games-new-ip-cthulhu": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T12:47:00+04:00",
+    "state": "published"
+   }
+  },
+  "note": "quick live 2026-12-23T08:47:11Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T08:47:11Z"
+   }
+  ],
+  "published_at": "2026-12-23T08:47:11Z",
+  "quick_at": "2026-12-23T08:47:11Z",
+  "since": "2026-12-23T08:47:11Z",
+  "slot": "2026-12-23T12:47:00+04:00",
+  "state": "published"
+ },
+ "2026-12-23-trails-horizon-ii-falcom-ceo-famitsu": {
+  "commission": "quick",
+  "since": "2026-12-23T19:11:56Z",
+  "state": "building"
+ },
+ "2026-12-23-truck-simulator-ps5-ports-2027-hope": {
+  "commission": "reel",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T22:47:00+04:00",
+    "state": "published",
+    "via": "buffer"
+   },
+   "reel": {
+    "slot": "2026-12-24T01:30:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick live 2026-12-23T18:47:09Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T18:47:09Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T18:47:09Z",
+  "quick_at": "2026-12-23T18:47:09Z",
+  "since": "2026-12-23T18:47:09Z",
+  "slot": "2026-12-23T22:47:00+04:00",
+  "state": "published"
+ },
+ "2026-12-23-tsubanari-iphone-release": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T18:40:00+04:00",
+    "state": "published",
+    "via": "buffer"
+   }
+  },
+  "note": "quick live 2026-12-23T18:40:00+04:00 (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T18:40:00+04:00",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T18:40:00+04:00",
+  "quick_at": "2026-12-23T18:40:00+04:00",
+  "since": "2026-12-23T18:40:00+04:00",
+  "slot": "2026-12-23T18:40:00+04:00",
+  "state": "published"
  },
  "2026-12-23-turok-origins-karch-expectations": {
   "commission": "reel",
@@ -9847,12 +12558,13 @@
    },
    {
     "kind": "reel",
-    "published_at": "2026-12-23T04:45:22Z"
+    "published_at": "2026-12-23T04:31:21Z",
+    "via": "buffer"
    }
   ],
   "published_at": "2026-12-23T02:32:11.515Z",
   "quick_at": "2026-12-23T02:32:11.515Z",
-  "reel_at": "2026-12-23T04:45:22Z",
+  "reel_at": "2026-12-23T04:31:21Z",
   "since": "2026-12-23T04:31:21Z",
   "slot": "2026-12-23T04:30:00Z",
   "state": "published"
@@ -9862,13 +12574,57 @@
   "forms": {
    "quick": {
     "slot": "2026-12-23T15:30:00+04:00",
+    "state": "published",
+    "via": "buffer"
+   },
+   "reel": {
+    "slot": "2026-12-23T11:00:00Z",
+    "state": "published"
+   }
+  },
+  "note": "reel live 2026-12-23T11:01:44Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T11:30:54Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-23T11:57:03Z"
+   }
+  ],
+  "published_at": "2026-12-23T11:30:54Z",
+  "quick_at": "2026-12-23T11:30:54Z",
+  "reel_at": "2026-12-23T11:57:03Z",
+  "since": "2026-12-23T11:01:44Z",
+  "slot": "2026-12-23T11:00:00Z",
+  "state": "published"
+ },
+ "2026-12-23-unfrost-release-date-jan-20": {
+  "commission": "reel",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T12:37:00+04:00",
+    "state": "published"
+   },
+   "reel": {
+    "slot": "2026-12-23T13:00:00Z",
     "state": "scheduled"
    }
   },
-  "note": "quick scheduled for 2026-12-23T15:30:00+04:00 (was: building)",
-  "since": "2026-12-23T03:19:07Z",
-  "slot": "2026-12-23T15:30:00+04:00",
-  "state": "scheduled"
+  "note": "over 2 h past its slot 2026-12-23T13:00:00Z with no proof of publish (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T08:37:10Z"
+   }
+  ],
+  "published_at": "2026-12-23T08:37:10Z",
+  "quick_at": "2026-12-23T08:37:10Z",
+  "since": "2026-12-23T15:02:36Z",
+  "slot": "2026-12-23T13:00:00Z",
+  "state": "overdue"
  },
  "2026-12-23-unrailed-free-prime-members": {
   "commission": "quick",
@@ -9878,10 +12634,115 @@
     "state": "scheduled"
    }
   },
-  "note": "quick scheduled for 2026-12-23T15:00:00+04:00 (was: building)",
-  "since": "2026-12-23T03:19:06Z",
+  "note": "over 2 h past its slot 2026-12-23T15:00:00+04:00 with no proof of publish (was: scheduled)",
+  "since": "2026-12-23T13:02:33Z",
   "slot": "2026-12-23T15:00:00+04:00",
-  "state": "scheduled"
+  "state": "overdue"
+ },
+ "2026-12-23-varsapura-sayuki-vlog": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T17:45:00+04:00",
+    "state": "published",
+    "via": "buffer"
+   }
+  },
+  "note": "quick live 2026-12-23T17:45:00+04:00 (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T17:45:00+04:00",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T17:45:00+04:00",
+  "quick_at": "2026-12-23T17:45:00+04:00",
+  "since": "2026-12-23T17:45:00+04:00",
+  "slot": "2026-12-23T17:45:00+04:00",
+  "state": "published"
+ },
+ "2026-12-23-varsapura-sayuki-vlog-video": {
+  "commission": "reel",
+  "note": "replaced by 2026-12-23-varsapura-sayuki-vlog (was: building)",
+  "replaced_by": "2026-12-23-varsapura-sayuki-vlog",
+  "since": "2026-12-23T13:14:09Z",
+  "state": "done"
+ },
+ "2026-12-23-verdict-by-midnight-episode-1-free": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T13:07:00+04:00",
+    "state": "published"
+   }
+  },
+  "note": "quick live 2026-12-23T09:07:11Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T09:07:11Z"
+   }
+  ],
+  "published_at": "2026-12-23T09:07:11Z",
+  "quick_at": "2026-12-23T09:07:11Z",
+  "since": "2026-12-23T09:07:11Z",
+  "slot": "2026-12-23T13:07:00+04:00",
+  "state": "published"
+ },
+ "2026-12-23-vibedev-simulator-announcement-trailer": {
+  "commission": "reel",
+  "forms": {
+   "reel": {
+    "slot": "2026-12-23T14:30:00Z",
+    "state": "published",
+    "via": "buffer"
+   },
+   "story": {
+    "slot": null,
+    "state": "scheduled"
+   }
+  },
+  "note": "reel live 2026-12-23T14:32:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-23T15:18:22Z"
+   }
+  ],
+  "published_at": "2026-12-23T15:18:22Z",
+  "reel_at": "2026-12-23T15:18:22Z",
+  "since": "2026-12-23T14:32:00Z",
+  "slot": "2026-12-23T14:30:00Z",
+  "state": "published"
+ },
+ "2026-12-23-vindictus-defying-fate-noctia-character-trailer": {
+  "commission": "reel",
+  "since": "2026-12-23T06:09:22Z",
+  "state": "building"
+ },
+ "2026-12-23-vindictus-defying-fate-noctia-trailer": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T11:37:00+04:00",
+    "state": "published",
+    "via": "buffer"
+   }
+  },
+  "note": "quick live 2026-12-23T07:37:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T07:37:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T07:37:00Z",
+  "quick_at": "2026-12-23T07:37:00Z",
+  "since": "2026-12-23T07:37:00Z",
+  "slot": "2026-12-23T11:37:00+04:00",
+  "state": "published"
  },
  "2026-12-23-vspo-street-fighter-6-online-lottery": {
   "commission": "quick",
@@ -9895,6 +12756,162 @@
   "since": "2026-12-23T04:42:44Z",
   "slot": "2026-12-23T06:42:00+04:00",
   "state": "overdue"
+ },
+ "2026-12-23-warhounds-xbox-series-launch": {
+  "commission": "reel",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T17:30:00+04:00",
+    "state": "published",
+    "via": "buffer"
+   },
+   "reel": {
+    "slot": "2026-12-23T16:30:00Z",
+    "state": "published",
+    "via": "buffer"
+   }
+  },
+  "note": "reel live 2026-12-23T16:31:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-23T16:49:55Z"
+   },
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T17:30:00+04:00",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T16:49:55Z",
+  "quick_at": "2026-12-23T17:30:00+04:00",
+  "reel_at": "2026-12-23T16:49:55Z",
+  "since": "2026-12-23T16:31:00Z",
+  "slot": "2026-12-23T16:30:00Z",
+  "state": "published"
+ },
+ "2026-12-23-warship-arsenal-early-access-dec-28": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T14:37:00+04:00",
+    "state": "published",
+    "via": "buffer"
+   }
+  },
+  "note": "quick live 2026-12-23T10:37:09.519Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T10:37:09.519Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T10:37:09.519Z",
+  "quick_at": "2026-12-23T10:37:09.519Z",
+  "since": "2026-12-23T10:37:09.519Z",
+  "slot": "2026-12-23T14:37:00+04:00",
+  "state": "published"
+ },
+ "2026-12-23-where-winds-meet-jiangnan-dec-25-yeoh": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T23:45:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-23T23:45:00+04:00 (was: building)",
+  "since": "2026-12-23T19:18:10Z",
+  "slot": "2026-12-23T23:45:00+04:00",
+  "state": "scheduled"
+ },
+ "2026-12-23-wuthering-waves-motion-capture-studio": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T10:02:00+04:00",
+    "state": "published",
+    "via": "buffer"
+   }
+  },
+  "note": "quick live 2026-12-23T10:02:00+04:00 (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T10:02:00+04:00",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T10:02:00+04:00",
+  "quick_at": "2026-12-23T10:02:00+04:00",
+  "since": "2026-12-23T10:02:00+04:00",
+  "slot": "2026-12-23T10:02:00+04:00",
+  "state": "published"
+ },
+ "2026-12-23-xbox-series-s-handheld-mod": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T18:05:00+04:00",
+    "state": "published",
+    "via": "buffer"
+   }
+  },
+  "note": "quick live 2026-12-23T18:05:00+04:00 (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T18:05:00+04:00",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-23T18:05:00+04:00",
+  "quick_at": "2026-12-23T18:05:00+04:00",
+  "since": "2026-12-23T18:05:00+04:00",
+  "slot": "2026-12-23T18:05:00+04:00",
+  "state": "published"
+ },
+ "2026-12-23-yuru-pedal-browser-playtest": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T16:25:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "over 2 h past its slot 2026-12-23T16:25:00+04:00 with no proof of publish (was: scheduled)",
+  "since": "2026-12-23T14:27:47Z",
+  "slot": "2026-12-23T16:25:00+04:00",
+  "state": "overdue"
+ },
+ "2026-12-23-yurutto-craft-san-x-preregistration": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-23T11:10:00+04:00",
+    "state": "published"
+   }
+  },
+  "note": "quick live 2026-12-23T09:07:10Z (was: overdue)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-23T09:07:10Z"
+   }
+  ],
+  "published_at": "2026-12-23T09:07:10Z",
+  "quick_at": "2026-12-23T09:07:10Z",
+  "since": "2026-12-23T09:07:10Z",
+  "slot": "2026-12-23T11:10:00+04:00",
+  "state": "published"
+ },
+ "2026-12-23-yurutto-craft-san-x-teaser-preregistration": {
+  "commission": "reel",
+  "note": "replaced by 2026-12-23-yurutto-craft-san-x-preregistration (was: building)",
+  "replaced_by": "2026-12-23-yurutto-craft-san-x-preregistration",
+  "since": "2026-12-23T06:14:46Z",
+  "state": "done"
  },
  "vampire-party": {
   "forms": {

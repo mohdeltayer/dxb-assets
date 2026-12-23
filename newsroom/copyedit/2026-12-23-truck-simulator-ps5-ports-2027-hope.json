@@ -1,0 +1,94 @@
+{
+ "story": "2026-12-23-truck-simulator-ps5-ports-2027-hope",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-23T18:10:42Z",
+   "by": "a64e1eab4c667c74f",
+   "hash_read": "2f84190af3659fa9e7e03bbe51079369e991aa1216bcfa955289167580c7cff7",
+   "claims": 4,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-23T19:22:24Z",
+   "by": "a1ee91965bd655811",
+   "hash_read": "3d007dcee2b064978b5e5593660634f2f70bc45a0282c44f036ae6b50b879054",
+   "claims": 5,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-23T19:34:58Z",
+   "by": "a6eb7f9f1008b0481",
+   "hash_read": "3f6ab9a66b7a96af829edfa6c1c01fa4e292c9dbc37959accf800211c26692d2",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "line1",
+     "text": "لإصدار اللعبتين على PS5",
+     "why": "العنوان على الشاشة وhook_short يذكران لعبة واحدة فقط (محاكي Euro Truck)، ثم تقول الأسطر «اللعبتين» و«صدورهما» و«نقلهما» دون أن تُسمّى لعبة ثانية. لا يعرف المشاهد أن American Truck Simulator مشمولة (المصدر: American Truck Simulator and Euro Truck Simulator 2). يجب تسمية اللعبتين قبل الإشارة إليهما بالمثنى أو معه."
+    },
+    {
+     "kind": "meaning",
+     "field": "spoken",
+     "text": "لإصدار اللعبتين على PS5",
+     "why": "النص المنطوق لا يسمّي أي لعبة إطلاقًا ويبدأ بـ«اللعبتين»، فلا يعرف المستمع ما هما، ولا ترد American Truck Simulator في أي نص على الشاشة."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-23T19:35:17Z",
+   "by": "a400a45cff2980ae3",
+   "hash_read": "25e84e8e74ef3b2a7b711e110ec3f81aa228a5fdb5a6f709e3a43b0dff44653c",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "repeat",
+     "field": "spoken",
+     "text": "لم تحدد SCS Software موعدًا لمحاكيَي Euro Truck وAmerican Truck على PS5.",
+     "why": "the first line repeats the headline (Euro Truck على PS5): it gives the next fact (who said it, what changes, what is not confirmed)"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-23T19:35:52Z",
+   "by": "afd8e7a9db0e19149",
+   "hash_read": "20b19f721aceb9354264356cbdf57a9d96366c3ba355859f56a3f3a008ffbb80",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-23T19:38:56Z",
+   "by": "a5488fe01e67e7cce",
+   "hash_read": "d18d952e546ed266b310f31e4560fdc1a5946068245214035631d181bc599c2f",
+   "claims": 6,
+   "mechanical_fixed": [
+    {
+     "field": "line1",
+     "from": "American Truck،\nولم تحدد SCS Software موعدًا بعد.",
+     "to": "American Truck."
+    }
+   ],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-d18d952e546e",
+  "hash": "d18d952e546ed266b310f31e4560fdc1a5946068245214035631d181bc599c2f",
+  "at": "2026-12-23T19:38:56Z",
+  "by": "a5488fe01e67e7cce",
+  "round": 6
+ }
+}

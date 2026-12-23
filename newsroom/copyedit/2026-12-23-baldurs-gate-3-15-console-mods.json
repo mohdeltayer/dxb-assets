@@ -1,0 +1,67 @@
+{
+ "story": "2026-12-23-baldurs-gate-3-15-console-mods",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-23T11:14:10Z",
+   "by": "ce-helper-p2q-1113",
+   "hash_read": "5ad8e29040a7cd27eb7f7931d62d39d2d845471348ae4071984b59405ff62b44",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-23T11:25:26Z",
+   "by": "a219e516b8c808833",
+   "hash_read": "e53eefd6149395b470d2cade3e06241fe8de974401e1e990795fff4848a058ff",
+   "claims": 10,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-23T11:45:41Z",
+   "by": "a579060b4223379be",
+   "hash_read": "c7289266287d49effe2c109110edea0b37ff3822db91a0048c8b24dbae2cb956",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "grammar",
+     "field": "headline",
+     "text": "تعديلًا 15 مجانيًا",
+     "why": "ترتيب العدد والمعدود خاطئ: يأتي العدد 15 قبل تمييزه المنصوب. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "15 تعديلًا مجانيًا"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-23T11:45:59Z",
+   "by": "a577fd679b87cbef2",
+   "hash_read": "c7289266287d49effe2c109110edea0b37ff3822db91a0048c8b24dbae2cb956",
+   "claims": 10,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-23T11:56:57Z",
+   "by": "a3464b0db54b5bfd8",
+   "hash_read": "99c6e7303ff02b8f5d5ded4210f6eca2b41a9d138b58a2939232530b0717da1f",
+   "claims": 11,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "interview",
+ "approval": {
+  "id": "ce-99c6e7303ff0",
+  "hash": "99c6e7303ff02b8f5d5ded4210f6eca2b41a9d138b58a2939232530b0717da1f",
+  "at": "2026-12-23T11:56:57Z",
+  "by": "a3464b0db54b5bfd8",
+  "round": 5
+ }
+}

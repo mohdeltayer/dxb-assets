@@ -1,0 +1,18 @@
+{
+ "job": "baldurs-gate-3-15-console-mods-direct",
+ "at": "2026-12-23T11:47:25Z",
+ "run": "51324281940",
+ "verdict": "fail",
+ "findings": [
+  {
+   "check": "render",
+   "detail": "raise ValueError(f\"{item['file']}: no Steam trailer starting {item['trailer']!r} on app {item['steam']}\")"
+  },
+  {
+   "check": "render",
+   "detail": "ValueError: baldurs-gate-3-first-look-city.mp4: no Steam trailer starting \"Baldur's Gate 3 - First Look at the City\" on app 1086940"
+  }
+ ],
+ "quick_only": false,
+ "reason": "raise ValueError(f\"{item['file']}: no Steam trailer starting {item['trailer']!r} on app {item['steam']}\"); ValueError: baldurs-gate-3-first-look-city.mp4: no Steam trailer starting \"Baldur's Gate 3 - First Look at the City\" on app 1086940"
+}
