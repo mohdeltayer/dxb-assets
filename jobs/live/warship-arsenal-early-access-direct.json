@@ -159,7 +159,6 @@
  ],
  "spoken": "صمّم سفينتك الحربية بأكثر من ألف قطعة على أكثر من 100 هيكل. ثم خض بها معارك بحرية، وقُد طائرات الحاملة أو غُص بالغواصات. ويطوّر اللعبةَ استوديو SGGame الياباني المستقل.",
  "headline": "لعبة WARSHIP ARSENAL\nيوم 28 ديسمبر",
- "hook_short": "وصول مبكر\n28 ديسمبر",
  "label": "رسمي",
  "chip": "رسمي",
  "game": "WARSHIP ARSENAL",
@@ -215,22 +214,29 @@
   "picture matches the lines": "yes",
   "no graphic content in any shot": "yes: frame sheet viewed"
  },
- "hook": "وصول مبكر\n28 ديسمبر",
- "opener_hook": "وصول مبكر\n28 ديسمبر",
+ "hook": "لعبة WARSHIP ARSENAL\nيوم 28 ديسمبر",
+ "opener_hook": "لعبة WARSHIP ARSENAL\nيوم 28 ديسمبر",
  "text_fit": {
   "fitted": true,
-  "result": "pass"
+  "result": "fixed"
  },
  "stations": {
   "text_fit": {
-   "result": "pass",
-   "at": "2026-12-24T08:21:37Z"
+   "result": "fixed",
+   "at": "2026-12-24T08:25:32Z",
+   "what": "cover hook: no complete short form; the plain headline is the hook"
   }
  },
  "stations_log": [
   {
    "result": "pass",
    "at": "2026-12-24T08:21:37Z",
+   "station": "text_fit"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-24T08:25:32Z",
+   "what": "cover hook: no complete short form; the plain headline is the hook",
    "station": "text_fit"
   }
  ]
