@@ -1,6 +1,6 @@
 {
  "story": "2026-12-25-ananta-release-january-15",
- "state": "sent_back",
+ "state": "approved",
  "rounds": [
   {
    "at": "2026-12-24T21:24:21Z",
@@ -147,7 +147,32 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-24T21:26:44Z",
+   "by": "third-reader",
+   "hash_read": "e633a3e8eadbd188b4342840ce40c8fa2b05d85bee6dc5676eecb8be1ce5b27e",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-24T21:26:48Z",
+   "by": "a8ff491afd5a8cb8d",
+   "hash_read": "e633a3e8eadbd188b4342840ce40c8fa2b05d85bee6dc5676eecb8be1ce5b27e",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
- "event": "other"
+ "event": "other",
+ "approval": {
+  "id": "ce-e633a3e8eadb",
+  "hash": "e633a3e8eadbd188b4342840ce40c8fa2b05d85bee6dc5676eecb8be1ce5b27e",
+  "at": "2026-12-24T21:26:48Z",
+  "by": "a8ff491afd5a8cb8d",
+  "round": 4
+ }
 }
