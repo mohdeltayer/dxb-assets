@@ -37,7 +37,7 @@
   [
    "ananta.mp4",
    23.0,
-   2.4,
+   2.1,
    [
     [
      0.0,
@@ -48,7 +48,7 @@
   [
    "ananta.mp4",
    35.9,
-   2.2,
+   2.5,
    [
     [
      0.0,
@@ -314,5 +314,46 @@
    65.0,
    "the trailer shown whole"
   ]
- ]
+ ],
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "stations": {
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-24T22:20:54Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-24T22:20:54Z"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "pass",
+   "at": "2026-12-24T22:20:54Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-24T22:20:54Z",
+   "station": "assets"
+  }
+ ],
+ "freshness": {
+  "assets": [
+   {
+    "file": "ananta.mp4",
+    "kind": "video",
+    "date": "2028-06-07",
+    "how": "dated url"
+   }
+  ],
+  "latest_release": "2027-01-14",
+  "actions": [],
+  "secs": 0.2
+ }
 }

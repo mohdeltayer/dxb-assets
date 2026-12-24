@@ -1,6 +1,6 @@
 {
  "name": "ananta-january-15-hookfirst-direct",
- "out": "cards/2026-12/ananta-january-15-hookfirst-direct-reel-v2.mp4",
+ "out": "cards/2026-12/ananta-january-15-hookfirst-direct-reel-v3.mp4",
  "verdict": "pass",
  "warnings": [
   {
@@ -17,46 +17,27 @@
   },
   {
    "stage": "length",
-   "detail": "length 11.2 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them; under 12 s fails: add a beat of footage"
+   "detail": "length 10.4 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them; under 12 s fails: add a beat of footage"
   }
  ],
- "ladder": [
-  {
-   "kind": "picture",
-   "slot": 1,
-   "step": "frames",
-   "why": "moved to ananta.mp4 at 35.88 s (source text: SHANNON SHANNON)"
-  },
-  {
-   "kind": "picture",
-   "slot": 3,
-   "step": "frames",
-   "why": "moved to ananta.mp4 at 61.47 s (soft or blurred (4.0))"
-  },
-  {
-   "kind": "picture",
-   "slot": 4,
-   "step": "frames",
-   "why": "moved to ananta.mp4 at 38.17 s (source text: scurry [text])"
-  }
- ],
- "job_to_pass_min": 8.0,
- "at": "2026-12-24T21:56:37Z",
+ "ladder": [],
+ "job_to_pass_min": 6.9,
+ "at": "2026-12-24T22:26:38Z",
  "findings": [],
  "notes": [
-  "length 11.2 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "length 10.4 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
   "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
-  "render_job: lifeless: {\"score\": 7.6, \"still_share\": 0.103, \"longest_still\": 0.4, \"cuts_per_10s\": 5.15, \"held_under_text\": 0.088, \"secs\": 13.6, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+  "render_job: lifeless: {\"score\": 8.0, \"still_share\": 0.109, \"longest_still\": 0.4, \"cuts_per_10s\": 4.69, \"held_under_text\": 0.094, \"secs\": 12.8, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
  ],
  "autofixed": [
   {
-   "where": "shot 2",
+   "where": "shot 0",
    "rule": "subject_drift",
-   "what": "trimmed to 1.00 s, its longest safe length before the subject leaves the 9:16 window",
+   "what": "trimmed to 2.10 s, its longest safe length before the subject leaves the 9:16 window",
    "before": [
     "ananta.mp4",
-    47.0,
-    2.2,
+    23.0,
+    2.4,
     [
      [
       0.0,
@@ -66,8 +47,8 @@
    ],
    "after": [
     "ananta.mp4",
-    47.0,
-    1.0,
+    23.0,
+    2.1,
     [
      [
       0.0,
@@ -77,49 +58,15 @@
    ]
   },
   {
-   "where": "shot 3",
+   "where": "shot 1",
    "rule": "fill",
-   "what": "lengthened 2.20 to 3.40 s to keep the time shot 2 gave up",
+   "what": "lengthened 2.20 to 2.50 s to keep the time shot 0 gave up",
    "before": 2.2,
-   "after": 3.4
-  },
-  {
-   "where": "shot 5",
-   "rule": "subject_drift",
-   "what": "trimmed to 1.00 s, its longest safe length before the subject leaves the 9:16 window",
-   "before": [
-    "ananta.mp4",
-    72.0,
-    2.2,
-    [
-     [
-      0.0,
-      0.5
-     ]
-    ]
-   ],
-   "after": [
-    "ananta.mp4",
-    72.0,
-    1.0,
-    [
-     [
-      0.0,
-      0.5
-     ]
-    ]
-   ]
-  },
-  {
-   "where": "shot 4",
-   "rule": "fill",
-   "what": "lengthened 2.20 to 3.40 s to keep the time shot 5 gave up",
-   "before": 2.2,
-   "after": 3.4
+   "after": 2.5
   }
  ],
- "job_sha": "3dfaa239ad4fbe09c3286c16324f5b1c168f012e",
- "dispatches": 3,
+ "job_sha": "bcbb23297d58da8cee7a03df07004684a723c897",
+ "dispatches": 4,
  "source_summary": {
   "min_height": 1080,
   "max_zoom": 0.56,
@@ -146,14 +93,13 @@
  "job_path": "jobs/done/ananta-january-15-hookfirst-direct.json",
  "stage_minutes": {
   "queue": 0.03,
-  "setup": 0.1,
-  "fetch": 0.19,
-  "shots": 0.55,
-  "checks": 1.68,
-  "render": 3.68,
-  "after": 0.55,
-  "upload": 0.07,
-  "job": 6.67
+  "setup": 0.12,
+  "fetch": 0.16,
+  "shots": 0.35,
+  "checks": 1.02,
+  "render": 3.55,
+  "after": 0.53,
+  "job": 5.63
  },
  "job_after_autofix": {
   "story_class": "news",
@@ -179,7 +125,7 @@
   "name": "ananta-january-15-hookfirst-direct",
   "story": "2026-12-25-ananta-release-january-15",
   "footage_source": "steam:4814120",
-  "out": "cards/2026-12/ananta-january-15-hookfirst-direct-reel-v2.mp4",
+  "out": "cards/2026-12/ananta-january-15-hookfirst-direct-reel-v3.mp4",
   "footage": [
    {
     "file": "ananta.mp4",
@@ -193,8 +139,8 @@
   "shots": [
    [
     "ananta.mp4",
-    22.3,
-    2.2,
+    23.0,
+    2.1,
     [
      [
       0.0,
@@ -204,8 +150,8 @@
    ],
    [
     "ananta.mp4",
-    26.3,
-    2.2,
+    35.9,
+    2.5,
     [
      [
       0.0,
@@ -216,7 +162,7 @@
    [
     "ananta.mp4",
     47.0,
-    1.0,
+    1.4,
     [
      [
       0.0,
@@ -226,8 +172,8 @@
    ],
    [
     "ananta.mp4",
-    58.0,
-    3.4,
+    63.0,
+    2.4,
     [
      [
       0.0,
@@ -237,8 +183,8 @@
    ],
    [
     "ananta.mp4",
-    51.0,
-    3.4,
+    60.8,
+    2.2,
     [
      [
       0.0,
@@ -248,8 +194,8 @@
    ],
    [
     "ananta.mp4",
-    72.0,
-    1.0,
+    65.0,
+    1.8,
     [
      [
       0.0,
@@ -347,102 +293,6 @@
    "cover": "(b) a frame of the official launch date trailer: the protagonist and companion, faces whole and lit",
    "beats": "genre and maker, then Arabic"
   },
-  "cut_ok": [
-   [
-    "ananta.mp4",
-    22.3,
-    "one stretch of the official trailer"
-   ],
-   [
-    "ananta.mp4",
-    26.3,
-    "one stretch of the official trailer"
-   ],
-   [
-    "ananta.mp4",
-    47.0,
-    "one stretch of the official trailer"
-   ],
-   [
-    "ananta.mp4",
-    58.0,
-    "one stretch of the official trailer"
-   ],
-   [
-    "ananta.mp4",
-    51.0,
-    "one stretch of the official trailer"
-   ],
-   [
-    "ananta.mp4",
-    72.0,
-    "one stretch of the official trailer"
-   ]
-  ],
-  "frame_ok": [
-   [
-    "ananta.mp4",
-    22.3,
-    "showcase layout shows the whole frame"
-   ],
-   [
-    "ananta.mp4",
-    26.3,
-    "showcase layout shows the whole frame"
-   ],
-   [
-    "ananta.mp4",
-    47.0,
-    "showcase layout shows the whole frame"
-   ],
-   [
-    "ananta.mp4",
-    58.0,
-    "showcase layout shows the whole frame"
-   ],
-   [
-    "ananta.mp4",
-    51.0,
-    "showcase layout shows the whole frame"
-   ],
-   [
-    "ananta.mp4",
-    72.0,
-    "showcase layout shows the whole frame"
-   ]
-  ],
-  "letterbox_ok": [
-   [
-    "ananta.mp4",
-    22.3,
-    "the trailer shown whole"
-   ],
-   [
-    "ananta.mp4",
-    26.3,
-    "the trailer shown whole"
-   ],
-   [
-    "ananta.mp4",
-    47.0,
-    "the trailer shown whole"
-   ],
-   [
-    "ananta.mp4",
-    58.0,
-    "the trailer shown whole"
-   ],
-   [
-    "ananta.mp4",
-    51.0,
-    "the trailer shown whole"
-   ],
-   [
-    "ananta.mp4",
-    72.0,
-    "the trailer shown whole"
-   ]
-  ],
   "hook_first": {
    "block": "لعبة ANANTA",
    "line": "تصدر مجانًا 15 يناير",
@@ -451,15 +301,123 @@
   "blocked_add": [
    [
     "ananta.mp4",
-    42.3,
-    44.0,
+    39.5,
+    46.0,
+    "rooftop into armed fight and graphic dissolve"
+   ],
+   [
+    "ananta.mp4",
+    49.3,
+    50.9,
+    "bodies on the ground"
+   ],
+   [
+    "ananta.mp4",
+    70.0,
+    73.0,
     "bodies on the ground with red stains, handguns"
    ]
   ],
   "rerender": {
    "reason": "graphic",
-   "note": "bodies on the ground with red stains at 10.5 s; shots moved away from that trailer scene"
+   "note": "shot at 72 s showed bodies on the ground; removed, stretches blocked, rooftop dropped"
   },
+  "cut_ok": [
+   [
+    "ananta.mp4",
+    23.0,
+    "one stretch of the official trailer"
+   ],
+   [
+    "ananta.mp4",
+    35.9,
+    "one stretch of the official trailer"
+   ],
+   [
+    "ananta.mp4",
+    47.0,
+    "one stretch of the official trailer"
+   ],
+   [
+    "ananta.mp4",
+    63.0,
+    "one stretch of the official trailer"
+   ],
+   [
+    "ananta.mp4",
+    60.8,
+    "one stretch of the official trailer"
+   ],
+   [
+    "ananta.mp4",
+    65.0,
+    "one stretch of the official trailer"
+   ]
+  ],
+  "frame_ok": [
+   [
+    "ananta.mp4",
+    23.0,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "ananta.mp4",
+    35.9,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "ananta.mp4",
+    47.0,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "ananta.mp4",
+    63.0,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "ananta.mp4",
+    60.8,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "ananta.mp4",
+    65.0,
+    "showcase layout shows the whole frame"
+   ]
+  ],
+  "letterbox_ok": [
+   [
+    "ananta.mp4",
+    23.0,
+    "the trailer shown whole"
+   ],
+   [
+    "ananta.mp4",
+    35.9,
+    "the trailer shown whole"
+   ],
+   [
+    "ananta.mp4",
+    47.0,
+    "the trailer shown whole"
+   ],
+   [
+    "ananta.mp4",
+    63.0,
+    "the trailer shown whole"
+   ],
+   [
+    "ananta.mp4",
+    60.8,
+    "the trailer shown whole"
+   ],
+   [
+    "ananta.mp4",
+    65.0,
+    "the trailer shown whole"
+   ]
+  ],
   "sound_station": [
    {
     "result": "pass",
@@ -469,22 +427,22 @@
   "stations": {
    "sound": {
     "result": "pass",
-    "at": "2026-12-24T21:49:51Z"
+    "at": "2026-12-24T22:20:54Z"
    },
    "assets": {
     "result": "pass",
-    "at": "2026-12-24T21:49:51Z"
+    "at": "2026-12-24T22:20:54Z"
    }
   },
   "stations_log": [
    {
     "result": "pass",
-    "at": "2026-12-24T21:49:51Z",
+    "at": "2026-12-24T22:20:54Z",
     "station": "sound"
    },
    {
     "result": "pass",
-    "at": "2026-12-24T21:49:51Z",
+    "at": "2026-12-24T22:20:54Z",
     "station": "assets"
    }
   ],
