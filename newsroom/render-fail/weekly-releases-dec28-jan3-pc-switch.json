@@ -1,24 +1,17 @@
 {
  "job": "weekly-releases-dec28-jan3-pc-switch",
- "at": "2026-12-24T23:25:49Z",
- "run": "51685889200",
+ "at": "2026-12-24T23:28:38Z",
+ "run": "51686247523",
  "verdict": "fail",
  "findings": [
   {
    "check": "render",
-   "detail": "text check: 3 problems"
-  },
-  {
-   "where": "line 1",
-   "rule": "glued",
-   "text": "ديسمبر و3 يناير.",
-   "fix": "'و3' flips on screen: put a space after the prefix or a word between («و PS5», «ولجهاز PS5», «لجهاز Switch 2»)",
-   "check": "text"
+   "detail": "text check: 2 problems"
   },
   {
    "where": "line 7",
    "rule": "latin_first",
-   "text": "APOCALYPSE.",
+   "text": "Apocalypse.",
    "fix": "open the line on an Arabic word («تصدر Warhammer...», not «Warhammer تصدر...»), or rebreak",
    "check": "text"
   },
@@ -27,10 +20,10 @@
    "rule": "font_check",
    "text": "",
    "fix": "",
-   "detail": "story line opens on 'APOCALYPSE.', not an Arabic word; rebreak or reword: APOCALYPSE.",
+   "detail": "story line opens on 'Apocalypse.', not an Arabic word; rebreak or reword: Apocalypse.",
    "check": "text"
   }
  ],
  "quick_only": false,
- "reason": "text check: 3 problems; glued; latin_first; story line opens on 'APOCALYPSE.', not an Arabic word; rebreak or reword: APOCALYPSE."
+ "reason": "text check: 2 problems; latin_first; story line opens on 'Apocalypse.', not an Arabic word; rebreak or reword: Apocalypse."
 }
