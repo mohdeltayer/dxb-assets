@@ -1,6 +1,6 @@
 {
  "story": "2026-12-24-edf6-switch-2-preorders-jan-28",
- "state": "sent_back",
+ "state": "approved",
  "rounds": [
   {
    "at": "2026-12-24T13:14:45Z",
@@ -74,7 +74,23 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-24T16:34:15Z",
+   "by": "a37c43865ce36203e",
+   "hash_read": "4cd035ea731c956297d23150f9c315dc4b31b74adfadfa61ea52379e294a7d8c",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
- "event": "other"
+ "event": "other",
+ "approval": {
+  "id": "ce-4cd035ea731c",
+  "hash": "4cd035ea731c956297d23150f9c315dc4b31b74adfadfa61ea52379e294a7d8c",
+  "at": "2026-12-24T16:34:15Z",
+  "by": "a37c43865ce36203e",
+  "round": 7
+ }
 }
