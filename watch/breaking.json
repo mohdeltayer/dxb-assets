@@ -1,10 +1,28 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-24T16:52:06Z",
- "seq": 2177,
+ "generated_at": "2026-12-24T17:10:21Z",
+ "seq": 2178,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 56085,
+   "source": "Marvel Entertainment (YouTube)",
+   "source_kind": "youtube",
+   "title": "Celebrate the holidays with Marvel ☃️🎁🦌",
+   "url": "https://www.youtube.com/shorts/BTY6_-Rr_z0",
+   "published": "2026-12-24T17:00Z",
+   "first_seen": "2026-12-24T17:10:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i3.ytimg.com/vi/BTY6_-Rr_z0/hqdefault.jpg"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 2178
+  }
+ ],
  "recent": [
   {
    "id": 55968,
@@ -205,7 +223,7 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-24T16:50:14Z",
+  "last_poll_at": "2026-12-24T17:10:14Z",
   "sources_enabled": 112,
   "sources_ok": 111,
   "sources_failing": 0,
