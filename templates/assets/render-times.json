@@ -402772,5 +402772,195 @@
   "sound": "bed:neon (checked the Steam launch trailer (30 s): an English voice and text cut for the PC release; news is the Switch 2 date, so our bed)",
   "footage": true,
   "upload_secs": 4.0
+ },
+ {
+  "name": "edf6-switch-2-jan-28-direct-reel-v2.mp4",
+  "profile": "standard",
+  "at": "2026-12-24T15:52Z",
+  "stages": {
+   "checks": 3.8,
+   "montage": 23.3,
+   "text": 18.7,
+   "audio": 0.6,
+   "outro": 12.6
+  },
+  "total": 58.9,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-24T15:51Z",
+  "finished_at": "2026-12-24T15:52Z",
+  "render_min": 0.98,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "edf6-launch-trailer.mp4",
+    "start": 5.8,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.76,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 1,
+    "file": "edf6-launch-trailer.mp4",
+    "start": 7.8,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.76,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "edf6-launch-trailer.mp4",
+    "start": 11.83,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.76,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "edf6-launch-trailer.mp4",
+    "start": 18.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.76,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 4,
+    "file": "edf6-launch-trailer.mp4",
+    "start": 20.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.76,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 5,
+    "file": "edf6-launch-trailer.mp4",
+    "start": 22.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.76,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 6,
+    "file": "edf6-launch-trailer.mp4",
+    "start": 24.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.76,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 0.56,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 1.78,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "key art",
+  "cover_rung": "today's cover (fallback)",
+  "cover_rule4": "not met: art: key art (kept): a face outside the 3:4 grid window; key art (press kit): a face outside the 3:4 grid window; key art (store hero): no subject seen in the crop (a slice of wide art); screenshot (Steam, official): needs 2.67x to fill (over 2.15x) | frames: figure cut by the edge; figure ",
+  "cover_fallback": "today",
+  "cover_reason": "",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -18.99,
+   "input_tp": -6.06,
+   "gain_db": 4.99,
+   "target": -14.0,
+   "card_untouched_from": 14.2,
+   "result": "fixed",
+   "what": "body -19.0 LUFS, -6.1 dBTP: one gain of +4.99 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 6.6,
+   "still_share": 0.064,
+   "longest_still": 0.9,
+   "cuts_per_10s": 12.06,
+   "held_under_text": 0.0,
+   "secs": 14.1,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 5.6,
+   "shots": 8.1,
+   "checks": 59.0,
+   "render": 265.2,
+   "after": 37.6
+  },
+  "softgate": {
+   "warnings": 6,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 6,
+     "step": "frames",
+     "why": "kept: source text: For Mot [text]"
+    },
+    {
+     "kind": "picture",
+     "slot": 2,
+     "step": "a",
+     "why": "blocked (dark red blood spray from bursting creatures (final viewing 24 Dec)): moved to edf6-launch-trailer.mp4 at 11.83 s (evenly spaced)"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 376,
+  "queue_wait_secs": 2,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1443,
+  "peak_mem_mb": 2760,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 110901,
+  "peak_disk_mb": 111936,
+  "min_disk_free_mb": 134170,
+  "setup_min": 0.12,
+  "story": "edf6-switch-2-jan-28-direct",
+  "job_sha": "fe39c20a7aa449c473c922126ed7448690998a11",
+  "dispatches": 2,
+  "sound": "bed:neon (checked the Steam launch trailer (30 s): an English voice and text cut for the PC release; news is the Switch 2 date, so our bed)",
+  "footage": true
  }
 ]
