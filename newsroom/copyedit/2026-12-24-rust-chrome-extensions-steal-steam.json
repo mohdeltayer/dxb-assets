@@ -28,14 +28,53 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-24T18:20:25Z",
+   "by": "helper-sonnet-a",
+   "hash_read": "9e0a8f381a00588f8800fd00596ea38b76ebaf03d5849e7c30647763caee76a8",
+   "claims": 7,
+   "mechanical_fixed": [
+    {
+     "field": "post_instagram",
+     "from": "تنتحل أدوات",
+     "to": "تنتحل صفة أدوات"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "grammar",
+     "field": "post_reel_x",
+     "text": "تنتحل أدوات",
+     "why": "«انتحل» بمعنى التقمّص يتعدّى إلى الصفة أو الشخصية؛ «تنتحل أدوات» تعني أنها تنسب الأدوات إلى نفسها. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "تنتحل صفة أدوات"
+    },
+    {
+     "kind": "grammar",
+     "field": "post_reel_threads",
+     "text": "تنتحل أدوات",
+     "why": "«انتحل» بمعنى التقمّص يتعدّى إلى الصفة أو الشخصية؛ «تنتحل أدوات» تعني أنها تنسب الأدوات إلى نفسها. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "تنتحل صفة أدوات"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-24T18:20:46Z",
+   "by": "helper-sonnet-b",
+   "hash_read": "9e0a8f381a00588f8800fd00596ea38b76ebaf03d5849e7c30647763caee76a8",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
+ "event": "other",
  "approval": {
-  "id": "ce-be908150c302",
-  "hash": "be908150c302f3ac412aa6e3148d3c4abc606b4d33f9e476d6953738c57534db",
-  "at": "2026-12-24T17:34:58Z",
-  "by": "copyedit-helper-a338",
-  "round": 3
- },
- "event": "other"
+  "id": "ce-9e0a8f381a00",
+  "hash": "9e0a8f381a00588f8800fd00596ea38b76ebaf03d5849e7c30647763caee76a8",
+  "at": "2026-12-24T18:20:46Z",
+  "by": "helper-sonnet-b",
+  "round": 5
+ }
 }
