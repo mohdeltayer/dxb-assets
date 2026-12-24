@@ -1,0 +1,28 @@
+{
+ "job": "rust-chrome-extensions-direct",
+ "at": "2026-12-24T17:32:38Z",
+ "run": "51634722558",
+ "verdict": "fail",
+ "findings": [
+  {
+   "check": "render",
+   "detail": "text check: 2 problems"
+  },
+  {
+   "where": "line 3",
+   "rule": "sign",
+   "text": "إن ثبّتَّ «Rust+ Helper»",
+   "fix": "the '+' flips to the far side in right-to-left text: spell it out («10 بالمئة», «New Game Plus») or drop it",
+   "check": "text"
+  },
+  {
+   "where": "line 3",
+   "rule": "sign",
+   "text": "أو «Rust+WebHelp» فاحذفها",
+   "fix": "the '+' flips to the far side in right-to-left text: spell it out («10 بالمئة», «New Game Plus») or drop it",
+   "check": "text"
+  }
+ ],
+ "quick_only": false,
+ "reason": "text check: 2 problems; sign"
+}
