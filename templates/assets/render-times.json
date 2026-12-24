@@ -406932,5 +406932,188 @@
   "sound": "bed:neon_c (a sales numbers story over short trailer shots; our bed)",
   "footage": true,
   "upload_secs": 3.0
+ },
+ {
+  "name": "january-2027-five-games-r2-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-24T23:39Z",
+  "stages": {
+   "checks": 2.5,
+   "montage": 22.2,
+   "text": 112.8,
+   "audio": 0.8,
+   "outro": 26.4
+  },
+  "total": 164.7,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-24T23:36Z",
+  "finished_at": "2026-12-24T23:39Z",
+  "render_min": 2.74,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "jn-cover.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 1,
+    "file": "jn-pz-a.jpg",
+    "still": true,
+    "zoom": 8.93
+   },
+   {
+    "shot": 2,
+    "file": "jn-pz-b.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 3,
+    "file": "jn-bs-a.jpg",
+    "still": true,
+    "zoom": 8.93
+   },
+   {
+    "shot": 4,
+    "file": "jn-bs-b.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 5,
+    "file": "jn-rc-a.jpg",
+    "still": true,
+    "zoom": 8.93
+   },
+   {
+    "shot": 6,
+    "file": "jn-rc-b.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 7,
+    "file": "jn-hc-a.jpg",
+    "still": true,
+    "zoom": 8.93
+   },
+   {
+    "shot": 8,
+    "file": "jn-hc-b.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 9,
+    "file": "jn-fm-a.jpg",
+    "still": true,
+    "zoom": 8.93
+   },
+   {
+    "shot": 10,
+    "file": "jn-fm-b.jpg",
+    "still": true,
+    "zoom": 1.78
+   }
+  ],
+  "source_summary": {
+   "min_height": null,
+   "max_zoom": 8.93,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": null,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "passing frame",
+  "cover_rung": "today's cover (fallback)",
+  "cover_rule4": "not met: art: none passed | frames: a face outside the 3:4 grid window; face cut by the edge; figure cut by the edge; figure too small or partial (a hand, a back, a crowd)",
+  "cover_fallback": "today",
+  "cover_reason": "",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -19.48,
+   "input_tp": -5.84,
+   "gain_db": 4.84,
+   "target": -14.0,
+   "card_untouched_from": 49.933,
+   "result": "fixed",
+   "what": "body -19.5 LUFS, -5.8 dBTP: one gain of +4.84 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 62.6,
+   "still_share": 0.857,
+   "longest_still": 5.1,
+   "cuts_per_10s": 2.21,
+   "held_under_text": 0.07,
+   "secs": 49.8,
+   "storybook": false,
+   "mode": "report-only",
+   "over": true
+  },
+  "pipeline": {
+   "fetch": 2.6,
+   "shots": 0.3,
+   "checks": 0.3,
+   "render": 249.2,
+   "after": 18.4
+  },
+  "softgate": {
+   "warnings": 7,
+   "ladder": [
+    {
+     "kind": "text",
+     "slot": "line 1",
+     "step": "a",
+     "why": "3.1 s of 3.3 s: shot 0 lengthened by 0.29 s"
+    },
+    {
+     "kind": "text",
+     "slot": "line 3",
+     "step": "a",
+     "why": "2.5 s of 3.4 s: shot 3 lengthened by 0.95 s"
+    },
+    {
+     "kind": "text",
+     "slot": "line 4",
+     "step": "a",
+     "why": "2.5 s of 4.0 s: shot 4 lengthened by 1.59 s"
+    },
+    {
+     "kind": "text",
+     "slot": "line 5",
+     "step": "a",
+     "why": "2.5 s of 4.9 s: shot 5 lengthened by 2.45 s"
+    },
+    {
+     "kind": "text",
+     "slot": "line 6",
+     "step": "a",
+     "why": "2.5 s of 2.9 s: shot 6 lengthened by 0.52 s"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 271,
+  "queue_wait_secs": 2,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1350,
+  "peak_mem_mb": 3044,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 111465,
+  "peak_disk_mb": 113010,
+  "min_disk_free_mb": 133096,
+  "setup_min": 0.13,
+  "story": "january-2027-five-games-r2",
+  "job_sha": "d5d67df47295f1e5705f3a7246813de3423b0b78",
+  "dispatches": 1,
+  "sound": "bed:digest (five games on official stills, no trailer sound (list of games, our bed))",
+  "footage": false
  }
 ]
