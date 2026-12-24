@@ -1,6 +1,6 @@
 {
  "story": "2026-12-24-edf6-switch-2-preorders-jan-28",
- "state": "approved",
+ "state": "sent_back",
  "rounds": [
   {
    "at": "2026-12-24T13:14:45Z",
@@ -46,14 +46,35 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-24T16:33:43Z",
+   "by": "af52c8c192be1a5cd",
+   "hash_read": "0afc0f3b95dae4fd8edd4c1910dc359a7f4676e0ed51eb65ee780678a534f2f1",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "opener_hook",
+     "text": "ستصدر EDF 6\nيوم 28 يناير",
+     "why": "The platform is missing. It reads as the game's first or general release on 28 January, but the source gives that date for the Nintendo Switch 2 version only, and the game already has players. The writer should name Switch 2."
+    },
+    {
+     "kind": "meaning",
+     "field": "hook",
+     "text": "ستصدر EDF 6\nيوم 28 يناير",
+     "why": "Same as opener_hook: the date applies to the Switch 2 version only."
+    },
+    {
+     "kind": "meaning",
+     "field": "hook_short",
+     "text": "ستصدر EDF 6\nيوم 28 يناير",
+     "why": "Same as opener_hook: the date applies to the Switch 2 version only."
+    }
+   ],
+   "result": "sent_back"
   }
  ],
- "approval": {
-  "id": "ce-db1e99d41c7a",
-  "hash": "db1e99d41c7af36204559d2303d632b14d9970135ffc475c221cb11f354d22db",
-  "at": "2026-12-24T14:39:12Z",
-  "by": "a182f7ff27cb29927",
-  "round": 5
- },
  "event": "other"
 }
