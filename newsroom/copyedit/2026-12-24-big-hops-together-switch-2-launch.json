@@ -1,6 +1,6 @@
 {
  "story": "2026-12-24-big-hops-together-switch-2-launch",
- "state": "sent_back",
+ "state": "approved",
  "rounds": [
   {
    "at": "2026-12-24T11:11:12Z",
@@ -65,7 +65,23 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-24T11:11:57Z",
+   "by": "cedit-1107b",
+   "hash_read": "3d82874da24f228af0c4cb2f874300a8cff65b042b4a8b9fbc57b00048045344",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
- "event": "other"
+ "event": "other",
+ "approval": {
+  "id": "ce-3d82874da24f",
+  "hash": "3d82874da24f228af0c4cb2f874300a8cff65b042b4a8b9fbc57b00048045344",
+  "at": "2026-12-24T11:11:57Z",
+  "by": "cedit-1107b",
+  "round": 2
+ }
 }
