@@ -19,14 +19,46 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-24T08:24:09Z",
+   "by": "helper-ce-warship2-0824",
+   "hash_read": "55142de6728835b32622702b20d2e6420f5bcc31957d8e691af9d5192df7099e",
+   "claims": 12,
+   "mechanical_fixed": [
+    {
+     "field": "line3",
+     "from": "ويطوّرها استوديو",
+     "to": "ويطوّر اللعبةَ استوديو"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "grammar",
+     "field": "spoken",
+     "text": "ويطوّرها استوديو",
+     "why": "Same dangling pronoun; in the voiceover it follows «أو غُص بالغواصات» and the game is never mentioned. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "ويطوّر اللعبةَ استوديو"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-24T08:24:32Z",
+   "by": "helper-ce-warship3-0824",
+   "hash_read": "55142de6728835b32622702b20d2e6420f5bcc31957d8e691af9d5192df7099e",
+   "claims": 11,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
+ "event": "other",
  "approval": {
-  "id": "ce-73e4de3dabf4",
-  "hash": "73e4de3dabf41e18774207b06b1733ec7409f54399f37b1c83f6792338dd1d65",
-  "at": "2026-12-24T08:20:17Z",
-  "by": "helper-ce-warship-0824",
-  "round": 2
- },
- "event": "other"
+  "id": "ce-55142de67288",
+  "hash": "55142de6728835b32622702b20d2e6420f5bcc31957d8e691af9d5192df7099e",
+  "at": "2026-12-24T08:24:32Z",
+  "by": "helper-ce-warship3-0824",
+  "round": 4
+ }
 }
