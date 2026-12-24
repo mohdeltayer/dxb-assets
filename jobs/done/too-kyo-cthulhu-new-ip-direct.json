@@ -29,44 +29,44 @@
   [
    "too-kyo-cthulhu-trailer01.mp4",
    38.6,
-   2.8,
+   1.21,
    0.5
   ],
   [
    "too-kyo-cthulhu-trailer01.mp4",
    15.2,
-   2.5,
+   4.09,
    0.5
   ],
   [
    "too-kyo-cthulhu-launch.mp4",
    62.6,
-   2.6,
+   1.37,
    0.5
   ],
   [
    "too-kyo-cthulhu-launch.mp4",
-   37.0,
-   2.2,
+   37.82,
+   1.38,
    0.5
   ],
   [
    "too-kyo-cthulhu-trailer01.mp4",
    45.0,
-   2.2,
+   1.87,
    0.5
   ],
   [
    "too-kyo-cthulhu-launch.mp4",
    9.2,
-   2.4,
+   2.73,
    0.5
   ]
  ],
  "lines": [
   [
    0,
-   1,
+   0,
    [
     [
      "ظهر المشروع في قائمة رسمية\nلبرنامج دعم حكومي ياباني.",
@@ -77,8 +77,8 @@
    ]
   ],
   [
+   1,
    2,
-   3,
    [
     [
      "ويصفه الاستوديو بأنه تجربة قصصية غنية\nيمكن الاستمتاع بها في وقت قصير.",
@@ -89,11 +89,11 @@
    ]
   ],
   [
-   4,
+   3,
    5,
    [
     [
-     "ويبدو أن قصة اللعبة ستتفرع باختيارات اللاعب.\nولا يُعرف بعد متى ستُنشر تفاصيل أخرى.",
+     "ويبدو أن قصة اللعبة\nستتفرع باختيارات اللاعب.\nولا يُعرف بعد متى ستُنشر تفاصيل أخرى.",
      {
       "size": 50
      }
@@ -113,7 +113,7 @@
   ]
  ],
  "spoken": "ظهر المشروع في قائمة رسمية لبرنامج دعم حكومي ياباني. ويصفه الاستوديو بأنه تجربة قصصية غنية يمكن الاستمتاع بها في وقت قصير. ويبدو أن قصة اللعبة ستتفرع باختيارات اللاعب. ولا يُعرف بعد متى ستُنشر تفاصيل أخرى.",
- "headline": "يطوّر Too Kyo Games لعبة\nبعنوان مؤقت هو Cthulhu",
+ "headline": "لعبة The Hundred Line\nيطوّر Too Kyo Games لعبة\nبعنوان مؤقت هو Cthulhu",
  "hook_short": "عنوان مؤقت: Cthulhu\nمن Too Kyo",
  "label": "تقرير",
  "chip": "تقرير",
@@ -143,8 +143,8 @@
  "skin": "house",
  "cut": false,
  "track": "bed",
- "jingle": "neon",
- "sound": "neon",
+ "jingle": "neon_c",
+ "sound": "neon_c",
  "bed_reason": "news lines read over the game's footage",
  "layout": "showcase",
  "showcase_bg": "blur",
@@ -180,5 +180,67 @@
  "hook_names": [
   "Cthulhu",
   "Too Kyo"
- ]
+ ],
+ "text_fit": {
+  "fitted": true,
+  "result": "fixed"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fixed",
+   "at": "2026-12-24T02:30:07Z",
+   "what": "lines 1-3: re-broken at whole clauses; lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-24T02:30:10Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-24T02:30:10Z"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fixed",
+   "at": "2026-12-24T02:30:07Z",
+   "what": "lines 1-3: re-broken at whole clauses; lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-24T02:30:10Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-24T02:30:10Z",
+   "station": "assets"
+  }
+ ],
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "freshness": {
+  "assets": [
+   {
+    "file": "too-kyo-cthulhu-trailer01.mp4",
+    "kind": "video",
+    "date": "2025-06-25",
+    "how": "steam upload stamp"
+   },
+   {
+    "file": "too-kyo-cthulhu-launch.mp4",
+    "kind": "video",
+    "date": "2025-06-25",
+    "how": "steam upload stamp"
+   }
+  ],
+  "latest_release": "2025-04-23",
+  "actions": [],
+  "secs": 0.6
+ }
 }
