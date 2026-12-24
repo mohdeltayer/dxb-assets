@@ -7353,12 +7353,12 @@
   "published": [
    {
     "kind": "quick",
-    "published_at": "2026-12-23T02:18:09.212Z",
+    "published_at": "2026-12-24T09:02:27Z",
     "via": "buffer"
    }
   ],
-  "published_at": "2026-12-23T02:18:09.212Z",
-  "quick_at": "2026-12-23T02:18:09.212Z",
+  "published_at": "2026-12-24T09:02:27Z",
+  "quick_at": "2026-12-24T09:02:27Z",
   "since": "2026-12-23T02:18:09Z",
   "slot": "2026-12-23T05:15:00+04:00",
   "state": "published"
@@ -8733,13 +8733,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-23T04:35:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "over 2 h past its slot 2026-12-23T04:35:00+04:00 with no proof of publish (was: scheduled)",
-  "since": "2026-12-23T02:42:32Z",
+  "note": "quick live 2026-12-24T08:20:04Z (was: overdue)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-24T08:20:04Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-24T08:20:04Z",
+  "quick_at": "2026-12-24T08:20:04Z",
+  "since": "2026-12-24T08:20:04Z",
   "slot": "2026-12-23T04:35:00+04:00",
-  "state": "overdue"
+  "state": "published"
  },
  "2026-12-22-warframe-best-financial-year-2026-gamesradar": {
   "commission": "reel",
@@ -13309,6 +13319,11 @@
   "since": "2026-12-24T00:09:49Z",
   "state": "building"
  },
+ "2026-12-24-nintendo-pux-consolidated-subsidiary": {
+  "commission": "quick",
+  "since": "2026-12-24T09:11:09Z",
+  "state": "building"
+ },
  "2026-12-24-palworld-lead-survival-third-generation": {
   "commission": "quick",
   "since": "2026-12-24T00:09:49Z",
@@ -13327,6 +13342,11 @@
  "2026-12-24-syria-sharaf-mediterranean-esports-federation": {
   "commission": "quick",
   "since": "2026-12-24T08:11:59Z",
+  "state": "building"
+ },
+ "2026-12-24-untangle-the-internet-jan-13": {
+  "commission": "quick",
+  "since": "2026-12-24T09:11:09Z",
   "state": "building"
  },
  "2026-12-24-white-album2-visual-enhanced-first-trailer": {
