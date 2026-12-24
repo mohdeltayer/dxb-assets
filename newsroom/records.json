@@ -13233,6 +13233,11 @@
   "since": "2026-12-23T06:14:46Z",
   "state": "done"
  },
+ "2026-12-24-ace-combat-live-music-fest-full-concert": {
+  "commission": "reel",
+  "since": "2026-12-24T19:11:02Z",
+  "state": "building"
+ },
  "2026-12-24-archeage-chronicles-weak-sales-ceo": {
   "commission": "quick",
   "since": "2026-12-24T08:11:59Z",
@@ -13804,13 +13809,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-24T22:50:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-24T22:50:00+04:00 (was: building)",
-  "since": "2026-12-24T18:42:52Z",
+  "note": "quick live 2026-12-24T18:50:15Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-24T18:50:15Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-24T18:50:15Z",
+  "quick_at": "2026-12-24T18:50:15Z",
+  "since": "2026-12-24T18:50:15Z",
   "slot": "2026-12-24T22:50:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-24-rust-chrome-extensions-steal-steam": {
   "commission": "reel",
