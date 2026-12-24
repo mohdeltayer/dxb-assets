@@ -1,10 +1,44 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-24T20:52:15Z",
- "seq": 2185,
+ "generated_at": "2026-12-24T21:00:06Z",
+ "seq": 2186,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 56204,
+   "source": "Xbox Wire",
+   "source_kind": "official",
+   "title": "Mysterious Mages Join Starward and Nanoha EXGV Collaboration Begins Today",
+   "url": "https://news.xbox.com/en-us/2026/12/24/mysterious-mages-join-starward/",
+   "published": "2026-12-24T21:00Z",
+   "first_seen": "2026-12-24T21:00:04Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/02-4ffaf222dbaf81a95cdf.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/03-8e83676e4cf0652e2afe.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/04-aa974e01852d15044fbc.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://store-images.s-microsoft.com/image/apps.40514.13719704357797730.2881b246-ecad-4a5e-b91a-280b517acd2e.8a4dc1ee-26a7-402c-8468-60e390b79228?w=400&h=600"
+    },
+    {
+     "type": "image",
+     "url": "https://assets.onestore.ms/cdnfiles/sfw-service-web-onestore-onerf-2017-11-8-12/store/common/images/xpalogo_black.png"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 2186
+  }
+ ],
  "recent": [
   {
    "id": 56199,
@@ -183,7 +217,7 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-24T20:50:14Z",
+  "last_poll_at": "2026-12-24T21:00:04Z",
   "sources_enabled": 112,
   "sources_ok": 111,
   "sources_failing": 0,
