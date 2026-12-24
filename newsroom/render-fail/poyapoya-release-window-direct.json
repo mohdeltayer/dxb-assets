@@ -1,0 +1,14 @@
+{
+ "job": "poyapoya-release-window-direct",
+ "at": "2026-12-24T00:24:49Z",
+ "run": "51472505884",
+ "verdict": "fail",
+ "findings": [
+  {
+   "check": "render",
+   "detail": "ValueError: could not convert string to float: '1,'"
+  }
+ ],
+ "quick_only": false,
+ "reason": "ValueError: could not convert string to float: '1,'"
+}
