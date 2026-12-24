@@ -21,7 +21,7 @@
  "shots": [
   [
    "kotor-2-remake-karch-direct-gameplay.mp4",
-   0.0,
+   3.25,
    2.4,
    [
     [
@@ -32,8 +32,8 @@
   ],
   [
    "kotor-2-remake-karch-direct-gameplay.mp4",
-   3.0,
-   2.2,
+   3.67,
+   1.53,
    [
     [
      0.0,
@@ -43,7 +43,7 @@
   ],
   [
    "kotor-2-remake-karch-direct-gameplay.mp4",
-   6.0,
+   5.81,
    2.4,
    [
     [
@@ -66,7 +66,7 @@
   [
    "kotor-2-remake-karch-direct-gameplay.mp4",
    18.0,
-   2.4,
+   3.36,
    [
     [
      0.0,
@@ -76,8 +76,8 @@
   ],
   [
    "kotor-2-remake-karch-direct-gameplay.mp4",
-   27.0,
-   2.4,
+   27.95,
+   1.44,
    [
     [
      0.0,
@@ -88,7 +88,7 @@
   [
    "kotor-2-remake-karch-direct-gameplay.mp4",
    30.0,
-   2.6,
+   1.56,
    [
     [
      0.0,
@@ -147,7 +147,7 @@
   ]
  ],
  "spoken": "يرجّح رئيس Saber صدور ريميك للجزء الثاني. ويقول إن حدوثه أرجح بكثير من عدمه. ولم يُعلن المشروع رسميًا حتى الآن.",
- "headline": "هل يعود\nKOTOR II بريميك؟",
+ "headline": "هل يعود KOTOR II\nبريميك؟",
  "hook_short": "ريميك KOTOR II\nأرجح من عدمه",
  "label": "تقرير",
  "chip": "تقرير",
@@ -173,8 +173,8 @@
  "skin": "house",
  "cut": false,
  "track": "bed",
- "jingle": "neon",
- "sound": "neon",
+ "jingle": "neon_c",
+ "sound": "neon_c",
  "layout": "showcase",
  "showcase_bg": "blur",
  "showcase_fit": "full",
@@ -208,5 +208,59 @@
   "KOTOR 2",
   "Knights of the Old Republic II"
  ],
- "bed_reason": "The original game's two Steam videos checked: the opening crawl is scrolling text and the 2016 gameplay cut carries game effects that break when shots are cut apart"
+ "bed_reason": "The original game's two Steam videos checked: the opening crawl is scrolling text and the 2016 gameplay cut carries game effects that break when shots are cut apart",
+ "text_fit": {
+  "fitted": true,
+  "result": "pass"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "pass",
+   "at": "2026-12-24T05:43:54Z"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-24T05:43:56Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-24T05:43:56Z"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "pass",
+   "at": "2026-12-24T05:43:54Z",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-24T05:43:56Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-24T05:43:56Z",
+   "station": "assets"
+  }
+ ],
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "freshness": {
+  "assets": [
+   {
+    "file": "kotor-2-remake-karch-direct-gameplay.mp4",
+    "kind": "video",
+    "date": "2025-06-21",
+    "how": "dated url"
+   }
+  ],
+  "latest_release": "2012-08-23",
+  "actions": [],
+  "secs": 0.2
+ }
 }
