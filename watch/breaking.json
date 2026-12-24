@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-24T08:52:07Z",
- "seq": 2168,
+ "generated_at": "2026-12-24T09:52:16Z",
+ "seq": 2169,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [],
  "recent": [
@@ -247,26 +247,14 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-24T08:50:05Z",
+  "last_poll_at": "2026-12-24T09:50:04Z",
   "sources_enabled": 112,
-  "sources_ok": 95,
-  "sources_failing": 17,
+  "sources_ok": 105,
+  "sources_failing": 5,
   "failed": [
-   "Activision (YouTube) (HTTP 503, 3x)",
-   "Bethesda (YouTube) (HTTP 503, 5x)",
-   "Blizzard (YouTube) (HTTP 503, 5x)",
    "CD PROJEKT RED (YouTube) (HTTP 503, 5x)",
-   "Call of Duty (YouTube) (HTTP 503, 5x)",
-   "Capcom USA (YouTube) (HTTP 503, 3x)",
-   "EA SPORTS FC (YouTube) (HTTP 503, 5x)",
-   "Fortnite (YouTube) (HTTP 503, 5x)",
    "Konami (YouTube) (HTTP 503, 5x)",
-   "PlayStation MENA (YouTube) (HTTP 503, 5x)",
-   "PlayStation Middle East (YouTube) (HTTP 503, 5x)",
-   "Pokemon (YouTube) (HTTP 503, 3x)",
    "Riot Games (YouTube) (HTTP 503, 5x)",
-   "SEGA (YouTube) (HTTP 503, 5x)",
-   "Square Enix (YouTube) (HTTP 503, 5x)",
    "Steam (YouTube) (HTTP 503, 5x)",
    "Ubisoft (YouTube) (HTTP 503, 5x)"
   ]
