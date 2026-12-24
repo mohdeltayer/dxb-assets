@@ -22,7 +22,7 @@
  "shots": [
   [
    "binding-of-isaac-sales-2026-direct-trailer.mp4",
-   5.6,
+   7.85,
    2.4,
    [
     [
@@ -45,7 +45,7 @@
   [
    "binding-of-isaac-sales-2026-direct-trailer.mp4",
    15.6,
-   2.4,
+   2.96,
    [
     [
      0.0,
@@ -56,7 +56,7 @@
   [
    "binding-of-isaac-sales-2026-direct-trailer.mp4",
    18.4,
-   2.4,
+   1.84,
    [
     [
      0.0,
@@ -66,7 +66,7 @@
   ],
   [
    "binding-of-isaac-sales-2026-direct-trailer.mp4",
-   21.4,
+   20.15,
    2.4,
    [
     [
@@ -88,7 +88,7 @@
   ],
   [
    "binding-of-isaac-sales-2026-direct-trailer.mp4",
-   28.2,
+   25.95,
    2.4,
    [
     [
@@ -99,7 +99,7 @@
   ],
   [
    "binding-of-isaac-sales-2026-direct-trailer.mp4",
-   31.4,
+   34.4,
    2.4,
    [
     [
@@ -124,22 +124,10 @@
   ],
   [
    3,
-   5,
-   [
-    [
-     "وفي الصيف بلغ لاعبوها يوميًا ثلاثة\nأو أربعة أضعاف أعلى رقم سابق.",
-     {
-      "size": 44
-     }
-    ]
-   ]
-  ],
-  [
-   6,
    7,
    [
     [
-     "وجاء ذلك في حديث إلى IGN\nبمناسبة ذكراها الخامسة عشرة.",
+     "وفي الصيف بلغ لاعبوها يوميًا ثلاثة أو أربعة\nأضعاف أعلى رقم سابق. وجاء ذلك في حديث\nإلى IGN بمناسبة ذكراها الخامسة عشرة.",
      {
       "size": 44
      }
@@ -151,7 +139,7 @@
   [
    0,
    7,
-   "المصدر: IGN · اللقطات من عرض Repentance+",
+   "المصدر: IGN · اللقطات من عرض Repentance",
    {
     "size": 40,
     "band": true
@@ -159,7 +147,7 @@
   ]
  ],
  "spoken": "مبتكرها إدموند مكميلن: هذا العام من أكبر أعوام مبيعاتها. وفي الصيف بلغ لاعبوها يوميًا ثلاثة أو أربعة أضعاف أعلى رقم سابق. وجاء ذلك في حديث إلى IGN بمناسبة ذكراها الخامسة عشرة.",
- "headline": "Isaac تعيش\nعامًا كبيرًا",
+ "headline": "لعبة Isaac تعيش\nعامًا كبيرًا",
  "hook": "لعبة Isaac تزدهر\nبعد 15 عامًا",
  "hook_short": "لعبة Isaac تزدهر\nبعد 15 عامًا",
  "opener_hook": "لعبة Isaac تزدهر\nبعد 15 عامًا",
@@ -186,8 +174,8 @@
  "skin": "house",
  "cut": false,
  "track": "bed",
- "jingle": "neon",
- "sound": "neon",
+ "jingle": "neon_c",
+ "sound": "neon_c",
  "layout": "showcase",
  "showcase_bg": "blur",
  "showcase_fit": "full",
@@ -224,5 +212,61 @@
  ],
  "game_aliases": [
   "Isaac"
- ]
+ ],
+ "text_fit": {
+  "fitted": true,
+  "result": "fixed"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fixed",
+   "at": "2026-12-24T07:51:43Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-24T07:51:44Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-24T07:51:44Z"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fixed",
+   "at": "2026-12-24T07:51:43Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-24T07:51:44Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-24T07:51:44Z",
+   "station": "assets"
+  }
+ ],
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "freshness": {
+  "assets": [
+   {
+    "file": "binding-of-isaac-sales-2026-direct-trailer.mp4",
+    "kind": "video",
+    "date": "2025-06-25",
+    "how": "dated url"
+   }
+  ],
+  "latest_release": "2024-11-18",
+  "actions": [],
+  "secs": 0.3
+ }
 }

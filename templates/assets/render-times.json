@@ -398086,5 +398086,256 @@
   "sound": "bed:neon_c (the shots are cut from several stretches of an older trailer to keep clear of gore, so its own sound cannot run)",
   "footage": true,
   "upload_secs": 4.0
+ },
+ {
+  "name": "binding-of-isaac-sales-2026-direct-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-24T07:56Z",
+  "stages": {
+   "checks": 4.2,
+   "montage": 21.7,
+   "text": 21.7,
+   "audio": 0.4,
+   "outro": 9.2
+  },
+  "total": 57.3,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-24T07:55Z",
+  "finished_at": "2026-12-24T07:56Z",
+  "render_min": 0.95,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "binding-of-isaac-sales-2026-direct-trailer.mp4",
+    "start": 7.85,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 5.6,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 1,
+    "file": "binding-of-isaac-sales-2026-direct-trailer.mp4",
+    "start": 29.34,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 5.6,
+    "rows": 1008,
+    "zoom": 0.56,
+    "zoom_fill": 1.9,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "binding-of-isaac-sales-2026-direct-trailer.mp4",
+    "start": 15.6,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 5.6,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "binding-of-isaac-sales-2026-direct-trailer.mp4",
+    "start": 18.4,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 5.6,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 4,
+    "file": "binding-of-isaac-sales-2026-direct-trailer.mp4",
+    "start": 20.15,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 5.6,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 5,
+    "file": "binding-of-isaac-sales-2026-direct-trailer.mp4",
+    "start": 24.4,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 5.6,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 6,
+    "file": "binding-of-isaac-sales-2026-direct-trailer.mp4",
+    "start": 45.65,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 5.6,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 7,
+    "file": "binding-of-isaac-sales-2026-direct-trailer.mp4",
+    "start": 34.4,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 5.6,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 0.56,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 1.9,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "key art",
+  "cover_rung": "today's cover (fallback)",
+  "cover_rule4": "not met: art: key art (Steam hero): needs 4.00x to fill (over 2.15x); key art (Steam portrait): needs 2.91x to fill (over 2.15x); screenshot (Steam, official): needs 2.44x to fill (over 2.15x); screenshot (Steam, official): needs 4.07x to fill (over 2.15x) | frames: no character (an object, a hand o",
+  "cover_fallback": "today",
+  "cover_reason": "",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -19.54,
+   "input_tp": -6.78,
+   "gain_db": 5.54,
+   "target": -14.0,
+   "card_untouched_from": 17.933,
+   "result": "fixed",
+   "what": "body -19.5 LUFS, -6.8 dBTP: one gain of +5.54 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 21.1,
+   "still_share": 0.258,
+   "longest_still": 1.1,
+   "cuts_per_10s": 1.69,
+   "held_under_text": 0.0,
+   "secs": 17.8,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 19.2,
+   "shots": 69.5,
+   "checks": 132.8,
+   "render": 194.0,
+   "after": 36.0
+  },
+  "softgate": {
+   "warnings": 9,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 1,
+     "step": "a",
+     "why": "binding-of-isaac-sales-2026-direct-trailer.mp4 at 29.34 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "picture",
+     "slot": 6,
+     "step": "a",
+     "why": "binding-of-isaac-sales-2026-direct-trailer.mp4 at 45.65 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "picture",
+     "slot": 0,
+     "step": "frames",
+     "why": "kept: soft or blurred (1.4); soft or blurred (1.5); soft or blurred (1.7)"
+    },
+    {
+     "kind": "picture",
+     "slot": 1,
+     "step": "frames",
+     "why": "kept: soft or blurred (3.7); soft or blurred (3.8); too dark"
+    },
+    {
+     "kind": "picture",
+     "slot": 2,
+     "step": "frames",
+     "why": "kept: soft or blurred (2.6); soft or blurred (2.7); soft or blurred (2.8)"
+    },
+    {
+     "kind": "picture",
+     "slot": 3,
+     "step": "frames",
+     "why": "kept: soft or blurred (2.9); soft or blurred (3.0)"
+    },
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "frames",
+     "why": "kept: soft or blurred (2.5); soft or blurred (3.0)"
+    },
+    {
+     "kind": "picture",
+     "slot": 5,
+     "step": "frames",
+     "why": "kept: soft or blurred (3.7); soft or blurred (3.9); soft or blurred (4.0); too dark"
+    },
+    {
+     "kind": "picture",
+     "slot": 6,
+     "step": "frames",
+     "why": "kept: source text: BIG BEEF INKERTON the; source text: Kawase Full Health BIG; source text: Kawase Kawase Kawase Kawase; too dark"
+    },
+    {
+     "kind": "picture",
+     "slot": 7,
+     "step": "frames",
+     "why": "kept: soft or blurred (3.8); source text: Kawase Kawase Kawase Kawase; source text: Kawase Kawase [text] [text]; too dark"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 452,
+  "queue_wait_secs": 2,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1308,
+  "peak_mem_mb": 2524,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 110500,
+  "peak_disk_mb": 111543,
+  "min_disk_free_mb": 134563,
+  "setup_min": 0.12,
+  "story": "binding-of-isaac-sales-2026-direct",
+  "job_sha": "5bf3a9eae4358c170d21ff41f222ac2c291196b8",
+  "dispatches": 1,
+  "sound": "bed:neon_c (the shots are cut from several stretches of the launch trailer to keep clear of its bloody gameplay, so its own sound cannot run)",
+  "footage": true
  }
 ]
