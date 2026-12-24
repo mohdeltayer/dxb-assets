@@ -10909,7 +10909,7 @@
   "state": "published"
  },
  "2026-12-23-library-of-lyria-demo": {
-  "commission": "quick",
+  "commission": "reel",
   "forms": {
    "quick": {
     "slot": "2026-12-23T16:05:00+04:00",
@@ -12291,7 +12291,8 @@
    },
    "reel": {
     "slot": "2026-12-24T07:00:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
   "note": "quick live 2026-12-23T21:10:13Z (was: scheduled)",
@@ -12300,10 +12301,16 @@
     "kind": "quick",
     "published_at": "2026-12-23T21:10:13Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-24T07:00:00Z",
+    "via": "buffer"
    }
   ],
   "published_at": "2026-12-23T21:10:13Z",
   "quick_at": "2026-12-23T21:10:13Z",
+  "reel_at": "2026-12-24T07:00:00Z",
   "since": "2026-12-23T21:10:13Z",
   "slot": "2026-12-24T01:10:00+04:00",
   "state": "published"
@@ -12662,7 +12669,8 @@
    },
    "reel": {
     "slot": "2026-12-24T06:30:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
   "note": "quick live 2026-12-23T20:18:00Z (was: scheduled)",
@@ -12671,10 +12679,16 @@
     "kind": "quick",
     "published_at": "2026-12-23T20:18:00Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-24T06:30:00Z",
+    "via": "buffer"
    }
   ],
   "published_at": "2026-12-23T20:18:00Z",
   "quick_at": "2026-12-23T20:18:00Z",
+  "reel_at": "2026-12-24T06:30:00Z",
   "since": "2026-12-23T20:18:00Z",
   "slot": "2026-12-24T00:18:00+04:00",
   "state": "published"
