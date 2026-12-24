@@ -22,7 +22,7 @@
  "name": "assassins-creed-heredis-paris-direct",
  "story": "2026-12-23-assassins-creed-heredis-paris",
  "footage_source": "steam:289650",
- "out": "cards/2026-12/assassins-creed-heredis-paris-direct-reel-v1.mp4",
+ "out": "cards/2026-12/assassins-creed-heredis-paris-direct-reel-v2.mp4",
  "footage": [
   {
    "file": "ac-unity-gameplay.mp4",
@@ -50,9 +50,9 @@
  ],
  "shots": [
   [
-   "ac-unity-gameplay.mp4",
-   22.5,
-   3.8,
+   "ac-mirage-gameplay.mp4",
+   32.2,
+   1.0,
    [
     [
      0.0,
@@ -63,7 +63,7 @@
   [
    "ac-unity-gameplay.mp4",
    76.0,
-   3.0,
+   5.6,
    [
     [
      0.0,
@@ -95,8 +95,8 @@
   ],
   [
    "ac-mirage-gameplay.mp4",
-   17.6,
-   2.2,
+   18.8,
+   2.4,
    [
     [
      0.0,
@@ -117,8 +117,8 @@
   ],
   [
    "ac-mirage-gameplay.mp4",
-   39.2,
-   2.4,
+   38.4,
+   2.3,
    [
     [
      0.0,
@@ -188,7 +188,7 @@
   ]
  ],
  "spoken": "سيُقام على مسرح Casino de Paris من يوم 21 يناير حتى يوم 7 فبراير 2027. ويقدّم قصة جديدة بشخصيات جديدة تمزج الرقص والباركور والقتال. وتأخذ أبطالها إلى عوالم ثلاثة أجزاء: Unity و Odyssey و Mirage.",
- "headline": "يصل عرض Assassin's Creed\nالحي إلى باريس",
+ "headline": "لعبة Assassin's Creed\nيصل عرض Heredis\nإلى باريس",
  "label": "رسمي",
  "chip": "رسمي",
  "game": "Assassin's Creed",
@@ -236,8 +236,8 @@
  "opener_hook": "عرض Heredis الحي\nفي باريس",
  "cut_ok": [
   [
-   "ac-unity-gameplay.mp4",
-   22.5,
+   "ac-mirage-gameplay.mp4",
+   32.2,
    "one stretch of the official trailer; its own cuts are part of it"
   ],
   [
@@ -257,7 +257,7 @@
   ],
   [
    "ac-mirage-gameplay.mp4",
-   17.6,
+   18.8,
    "one stretch of the official trailer; its own cuts are part of it"
   ],
   [
@@ -267,7 +267,7 @@
   ],
   [
    "ac-mirage-gameplay.mp4",
-   39.2,
+   38.4,
    "one stretch of the official trailer; its own cuts are part of it"
   ],
   [
@@ -278,8 +278,8 @@
  ],
  "frame_ok": [
   [
-   "ac-unity-gameplay.mp4",
-   22.5,
+   "ac-mirage-gameplay.mp4",
+   32.2,
    "showcase layout shows the whole frame"
   ],
   [
@@ -299,7 +299,7 @@
   ],
   [
    "ac-mirage-gameplay.mp4",
-   17.6,
+   18.8,
    "showcase layout shows the whole frame"
   ],
   [
@@ -309,7 +309,7 @@
   ],
   [
    "ac-mirage-gameplay.mp4",
-   39.2,
+   38.4,
    "showcase layout shows the whole frame"
   ],
   [
@@ -320,8 +320,8 @@
  ],
  "letterbox_ok": [
   [
-   "ac-unity-gameplay.mp4",
-   22.5,
+   "ac-mirage-gameplay.mp4",
+   32.2,
    "the trailer's own cinema bars, shown whole"
   ],
   [
@@ -341,7 +341,7 @@
   ],
   [
    "ac-mirage-gameplay.mp4",
-   17.6,
+   18.8,
    "the trailer's own cinema bars, shown whole"
   ],
   [
@@ -351,7 +351,7 @@
   ],
   [
    "ac-mirage-gameplay.mp4",
-   39.2,
+   38.4,
    "the trailer's own cinema bars, shown whole"
   ],
   [
@@ -362,5 +362,72 @@
  ],
  "hook_names": [
   "Heredis"
- ]
+ ],
+ "text_fit": {
+  "fitted": true,
+  "result": "pass"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "pass",
+   "at": "2026-12-24T11:47:34Z"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-24T11:47:37Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-24T11:47:37Z"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "pass",
+   "at": "2026-12-24T11:47:34Z",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-24T11:47:37Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-24T11:47:37Z",
+   "station": "assets"
+  }
+ ],
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "distinct_pictures": 0,
+ "freshness": {
+  "assets": [
+   {
+    "file": "ac-unity-gameplay.mp4",
+    "kind": "video",
+    "date": "2025-06-21",
+    "how": "dated url"
+   },
+   {
+    "file": "ac-mirage-gameplay.mp4",
+    "kind": "video",
+    "date": "2025-06-25",
+    "how": "dated url"
+   },
+   {
+    "file": "heredis-poster-portrait.jpg",
+    "kind": "keyart",
+    "date": null,
+    "how": "unknown"
+   }
+  ],
+  "latest_release": "2014-11-11",
+  "actions": [],
+  "secs": 0.2
+ }
 }
