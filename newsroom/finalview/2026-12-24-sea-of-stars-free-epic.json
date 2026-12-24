@@ -1,6 +1,6 @@
 {
  "story": "2026-12-24-sea-of-stars-free-epic",
- "state": "sent_back",
+ "state": "approved",
  "rounds": [
   {
    "at": "2026-12-24T17:36:23Z",
@@ -33,6 +33,51 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-24T17:50:21Z",
+   "by": "final-viewer-a8a2",
+   "file": "cards/2026-12/sea-of-stars-free-epic-direct-reel-v4.mp4",
+   "sha": "1a7a61f21c0daaab282ccc0bec8f7a0a7705eba84e7d0dcf74660dbcb7148781",
+   "cap_hash": "d3b4c8e685762adccfe1cd8c65ad79e48ce6707e065d421853878cfff8f069d2",
+   "believes": [
+    "Sea of Stars (Sunset Edition) is free on the Epic Games Store right now, as an official offer",
+    "The offer runs until 25 December at 8pm Dubai time (24 hours, per the X and Threads captions)",
+    "It is a role-playing game with turn-based combat developed by Sabotage Studio"
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "cover",
+     "severity": "minor",
+     "where": "cover",
+     "text": "SEA OF STARS logo and left-side characters",
+     "why": "The key art is cropped at the left edge and the first S of the logo touches or is slightly cut by the frame. The title is still clearly readable."
+    },
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 5.5s",
+     "text": "small faint circular play-button icon at the upper left",
+     "why": "A stray player-like mark shows in the background (fainter in the other frames). It does not change the meaning."
+    },
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 13.0s",
+     "text": "battle HUD cut off at the left edge (also visible at 15.5s)",
+     "why": "Cropping leaves partial game interface numbers. It does not affect understanding."
+    }
+   ],
+   "result": "approved"
   }
- ]
+ ],
+ "approval": {
+  "id": "fv-1a7a61f21c-d3b4c8",
+  "sha": "1a7a61f21c0daaab282ccc0bec8f7a0a7705eba84e7d0dcf74660dbcb7148781",
+  "cap_hash": "d3b4c8e685762adccfe1cd8c65ad79e48ce6707e065d421853878cfff8f069d2",
+  "file": "cards/2026-12/sea-of-stars-free-epic-direct-reel-v4.mp4",
+  "at": "2026-12-24T17:50:21Z",
+  "by": "final-viewer-a8a2"
+ }
 }
