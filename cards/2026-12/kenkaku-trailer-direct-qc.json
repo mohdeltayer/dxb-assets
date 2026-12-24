@@ -1,15 +1,19 @@
 {
  "name": "kenkaku-trailer-direct",
- "out": "cards/2026-12/kenkaku-trailer-direct-reel-v1.mp4",
+ "out": "cards/2026-12/kenkaku-trailer-direct-reel-v2.mp4",
  "verdict": "pass",
  "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "spoken: write \"spoken\": the story as one paragraph of 2 to 3 Arabic sentences told to a friend, then cut the lines from it in order (Mohammad, 15 Nov 2026)"
+  },
   {
    "stage": "frames",
    "detail": "shot 0: kenkaku-gameplay-trailer.mp4 at 0.0 s: source text: KENKAKU TRAIL THE RONIN; too dark; no clean moment among 0 candidates, kept"
   },
   {
    "stage": "pace",
-   "detail": "pace: nothing changes for 32.5 s at 0.0, 32.7 s at 32.8 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
+   "detail": "pace: nothing changes for 32.9 s at 0.0 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
   }
  ],
  "ladder": [
@@ -26,14 +30,14 @@
    "why": "blocked (end slate): moved to kenkaku-gameplay-trailer.mp4 at 0.03 s (past the blocked range)"
   }
  ],
- "job_to_pass_min": 7.3,
- "at": "2026-12-24T05:41:24Z",
+ "job_to_pass_min": 5.0,
+ "at": "2026-12-24T06:24:17Z",
  "findings": [],
  "notes": [
-  "length 65.4 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
-  "pace: nothing changes for 32.5 s at 0.0, 32.7 s at 32.8 (change every 4 s)",
+  "length 32.9 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "pace: nothing changes for 32.9 s at 0.0 (change every 4 s)",
   "render_job: audio split: not applied, audio as rendered; reason job sets audio_split false",
-  "render_job: lifeless: {\"score\": 16.5, \"still_share\": 0.106, \"longest_still\": 2.4, \"cuts_per_10s\": 2.21, \"held_under_text\": 0.0, \"secs\": 67.8, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+  "render_job: lifeless: {\"score\": 17.5, \"still_share\": 0.136, \"longest_still\": 2.4, \"cuts_per_10s\": 2.26, \"held_under_text\": 0.0, \"secs\": 35.4, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
  ],
  "autofixed": [
   {
@@ -42,8 +46,8 @@
    "what": "fallback: fallback: the fit left a line empty; the lines kept as written"
   }
  ],
- "job_sha": "dae4d59b5a6035a9de1e9947c3cdaceac6728bb1",
- "dispatches": 2,
+ "job_sha": "895e30cdd0fd96dc07bf66473ab5987e780cb61c",
+ "dispatches": 3,
  "source_summary": {
   "min_height": 1080,
   "max_zoom": 0.56,
@@ -69,15 +73,14 @@
  },
  "job_path": "jobs/done/kenkaku-trailer-direct.json",
  "stage_minutes": {
-  "queue": 0.02,
+  "queue": 0.03,
   "setup": 0.12,
   "fetch": 0.04,
   "shots": 0.1,
   "checks": 0.34,
-  "render": 4.94,
-  "after": 0.64,
-  "upload": 0.08,
-  "job": 6.05
+  "render": 2.94,
+  "after": 0.37,
+  "job": 3.8
  },
  "job_after_autofix": {
   "name": "kenkaku-trailer-direct",
@@ -235,7 +238,6 @@
    "cover": "(b) a frame of the official Steam trailer: the hero whole, facing the camera",
    "beats": "the trailer uncut"
   },
-  "spoken": "يعمل استوديو DokoroGames على مغامرة KENKAKU بمبارزات السيوف. وحين يقترب الخصم يتوقف الزمن لتختار ردّك.",
   "text_fit": {
    "fitted": true,
    "result": "fallback"
@@ -243,7 +245,7 @@
   "stations": {
    "text_fit": {
     "result": "fallback",
-    "at": "2026-12-24T05:35:06Z",
+    "at": "2026-12-24T06:20:17Z",
     "what": "fallback: the fit left a line empty; the lines kept as written"
    }
   },
@@ -265,12 +267,18 @@
     "at": "2026-12-24T05:35:06Z",
     "what": "fallback: the fit left a line empty; the lines kept as written",
     "station": "text_fit"
+   },
+   {
+    "result": "fallback",
+    "at": "2026-12-24T06:20:17Z",
+    "what": "fallback: the fit left a line empty; the lines kept as written",
+    "station": "text_fit"
    }
   ],
-  "out": "cards/2026-12/kenkaku-trailer-direct-reel-v1.mp4",
+  "out": "cards/2026-12/kenkaku-trailer-direct-reel-v2.mp4",
   "rerender": {
-   "reason": "render_fault",
-   "note": "run 1: ICC side data broke the frame-rate read; run 2: job had no out path"
+   "reason": "factual_error",
+   "note": "v1 not used: the server cut story lines from the spoken field and ran the trailer twice; v2 removes it so only the source line is under one uncut trailer"
   }
  }
 }
