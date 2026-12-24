@@ -10389,6 +10389,10 @@
     "slot": "2026-12-23T13:31:00+04:00",
     "state": "published",
     "via": "buffer"
+   },
+   "reel": {
+    "slot": "2026-12-25T00:55:00Z",
+    "state": "scheduled"
    }
   },
   "note": "quick live 2026-12-23T10:22:09.879Z (was: scheduled)",
@@ -13301,13 +13305,21 @@
   "forms": {
    "reel": {
     "slot": "2026-12-24T22:55:00Z",
-    "state": "scheduled"
+    "state": "published"
    }
   },
-  "note": "reel scheduled for 2026-12-24T22:55:00Z (was: building)",
-  "since": "2026-12-24T21:42:35Z",
+  "note": "reel live 2026-12-24T22:59:32Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-24T22:59:32Z"
+   }
+  ],
+  "published_at": "2026-12-24T22:59:32Z",
+  "reel_at": "2026-12-24T22:59:32Z",
+  "since": "2026-12-24T22:59:32Z",
   "slot": "2026-12-24T22:55:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-24-destiny-2-content-return-bungie": {
   "commission": "quick",
