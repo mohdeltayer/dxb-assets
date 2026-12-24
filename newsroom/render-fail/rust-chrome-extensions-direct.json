@@ -1,28 +1,22 @@
 {
  "job": "rust-chrome-extensions-direct",
- "at": "2026-12-24T17:32:38Z",
- "run": "51634722558",
+ "at": "2026-12-24T17:37:02Z",
+ "run": "51635680184",
  "verdict": "fail",
  "findings": [
   {
    "check": "render",
-   "detail": "text check: 2 problems"
+   "detail": "decode errors in rust.mp4 (3, first: [out#0/null @ 0x6545f1d4b9c0] Output file does not contain any stream); downloading again"
   },
   {
-   "where": "line 3",
-   "rule": "sign",
-   "text": "إن ثبّتَّ «Rust+ Helper»",
-   "fix": "the '+' flips to the far side in right-to-left text: spell it out («10 بالمئة», «New Game Plus») or drop it",
-   "check": "text"
+   "check": "render",
+   "detail": "raise ValueError(f\"{item['file']}: still damaged after a fresh download ({len(errs)} errors, first: {errs[0]}); \""
   },
   {
-   "where": "line 3",
-   "rule": "sign",
-   "text": "أو «Rust+WebHelp» فاحذفها",
-   "fix": "the '+' flips to the far side in right-to-left text: spell it out («10 بالمئة», «New Game Plus») or drop it",
-   "check": "text"
+   "check": "render",
+   "detail": "ValueError: rust.mp4: still damaged after a fresh download (3 errors, first: [out#0/null @ 0x64c0fa9bc9c0] Output file does not contain any stream); use another copy or drop the shots from the damaged stretch"
   }
  ],
  "quick_only": false,
- "reason": "text check: 2 problems; sign"
+ "reason": "decode errors in rust.mp4 (3, first: [out#0/null @ 0x6545f1d4b9c0] Output file does not contain any stream); downloading again; raise ValueError(f\"{item['file']}: still damaged after a fresh download ({len(errs)} errors, first: {errs[0]}); \"; ValueError: rust.mp4: still damaged after a fresh download (3 errors, first: [out#0/null @ 0x64c0fa9bc9c0] Output file does not contain any stream); use anot"
 }
