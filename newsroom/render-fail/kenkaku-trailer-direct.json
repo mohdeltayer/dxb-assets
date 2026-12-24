@@ -1,14 +1,14 @@
 {
  "job": "kenkaku-trailer-direct",
- "at": "2026-12-24T05:27:08Z",
- "run": "51517436809",
+ "at": "2026-12-24T05:33:11Z",
+ "run": "51518301255",
  "verdict": "fail",
  "findings": [
   {
    "check": "render",
-   "detail": "ValueError: could not convert string to float: '1,'"
+   "detail": "KeyError: 'out'"
   }
  ],
  "quick_only": false,
- "reason": "ValueError: could not convert string to float: '1,'"
+ "reason": "KeyError: 'out'"
 }
