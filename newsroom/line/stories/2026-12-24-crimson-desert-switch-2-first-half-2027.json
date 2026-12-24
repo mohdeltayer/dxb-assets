@@ -156,19 +156,26 @@
    "note": "rendered 2026-12-24-crimson-desert-switch-2-first-half-2027-reel-v1.mp4, qc pass",
    "at": "2026-12-24T20:40:07Z",
    "secs": 701.49
-  }
- },
- "inflight": {
+  },
   "schedule": {
-   "token": "2026-12-24T20:40:26Z",
-   "since": "2026-12-24T20:40:26Z"
+   "result": "fallback",
+   "note": "no director verdict and the same game went out in the last 48 hours (2026-12-23-pearl-abyss-new-mmo): a duplicate or a follow-up? a director pass schedules it",
+   "at": "2026-12-24T20:56:25Z",
+   "secs": 959.02
   }
  },
+ "inflight": {},
  "work": {},
- "stopped": null,
+ "stopped": {
+  "station": "schedule",
+  "reason": "hold",
+  "note": "no director verdict and the same game went out in the last 48 hours (2026-12-23-pearl-abyss-new-mmo): a duplicate or a follow-up? a director pass schedules it",
+  "at": "2026-12-24T20:56:25Z"
+ },
  "finished_at": null,
  "big": true,
  "first_report_at": "2026-12-24T10:00:00Z",
  "deadline": "2026-12-25T20:15:14Z",
- "out": "cards/2026-12/2026-12-24-crimson-desert-switch-2-first-half-2027-reel-v1.mp4"
+ "out": "cards/2026-12/2026-12-24-crimson-desert-switch-2-first-half-2027-reel-v1.mp4",
+ "outcome": "stopped: hold"
 }
