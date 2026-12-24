@@ -1,0 +1,405 @@
+{
+ "name": "fable-explainer-february-2027-direct",
+ "out": "cards/2026-12/fable-explainer-february-2027-direct-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "no ledger search recorded: python3 newsroom/ledger.py find <words> --record 2026-12-24-fable-explainer-february-2027"
+  },
+  {
+   "stage": "build gate",
+   "detail": "story file: \"footage\" missing"
+  },
+  {
+   "stage": "build gate",
+   "detail": "story file: \"subject_person\" missing: null, or {\"name\", \"role\", \"photo_source\"} when a person is the subject (adv-20261111-person-stories-gate)"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 3: fable.mp4 at 4.0 s: source text: INGAME FOOTAGE INGAME FOOTAGE; source text: [text]; no clean moment among 4 candidates, kept"
+  },
+  {
+   "stage": "lifeless",
+   "detail": "lifeless score 55.0 (still_share 0.719, longest still 2.5 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 3,
+   "step": "frames",
+   "why": "kept: source text: INGAME FOOTAGE INGAME FOOTAGE; source text: [text]"
+  }
+ ],
+ "job_to_pass_min": 4.2,
+ "at": "2026-12-24T17:49:00Z",
+ "findings": [],
+ "notes": [
+  "length 12.2 s before the end card (target 12 to 20 s)",
+  "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
+  "render_job: lifeless: {\"score\": 55.0, \"still_share\": 0.719, \"longest_still\": 2.5, \"cuts_per_10s\": 0.68, \"held_under_text\": 0.089, \"secs\": 14.6, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}"
+ ],
+ "autofixed": [
+  {
+   "where": "shot 3",
+   "rule": "subject_drift",
+   "what": "trimmed to 1.20 s, its longest safe length before the subject leaves the 9:16 window",
+   "before": [
+    "fable.mp4",
+    4.0,
+    2.2,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   "after": [
+    "fable.mp4",
+    4.0,
+    1.2,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ]
+  },
+  {
+   "where": "shot 4",
+   "rule": "fill",
+   "what": "lengthened 2.40 to 3.40 s to keep the time shot 3 gave up",
+   "before": 2.4,
+   "after": 3.4
+  }
+ ],
+ "job_sha": "9ebbe9550f500329ce61eb50cc150f3e321a2c58",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 1.78,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": 1.78,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/fable-explainer-february-2027-direct-look-1.jpg",
+  "cards/2026-12/fable-explainer-february-2027-direct-look-2.jpg",
+  "cards/2026-12/fable-explainer-february-2027-direct-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:neon (an explainer built mostly on stills; our bed)",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "pass",
+   "what": ""
+  }
+ },
+ "job_path": "jobs/done/fable-explainer-february-2027-direct.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.12,
+  "fetch": 0.1,
+  "shots": 0.25,
+  "checks": 0.51,
+  "render": 1.8,
+  "after": 0.23,
+  "job": 2.88
+ },
+ "job_after_autofix": {
+  "story_class": "news",
+  "built_by": "production-2",
+  "render_lane": "server",
+  "theme": "spectacle",
+  "style": "lines",
+  "template": "trailer",
+  "skin": "house",
+  "cut": false,
+  "track": "bed",
+  "jingle": "neon",
+  "sound": "neon",
+  "layout": "showcase",
+  "showcase_bg": "blur",
+  "showcase_fit": "full",
+  "showcase_rows": 3,
+  "head_size": 76,
+  "story_blocks": true,
+  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+  "max_zoom": 2.0,
+  "kind_news": "news",
+  "name": "fable-explainer-february-2027-direct",
+  "story": "2026-12-24-fable-explainer-february-2027",
+  "footage_source": "steam:2769570",
+  "out": "cards/2026-12/fable-explainer-february-2027-direct-reel-v1.mp4",
+  "footage": [
+   {
+    "file": "fable.mp4",
+    "url": "https://video.akamai.steamstatic.com/store_trailers/2769570/868442548/8934c2838b8c9ffbb7cdc53c8ed78e50974874eb/1780853077/hls_264_master.m3u8?t=1780853244",
+    "stream": true,
+    "seconds": 15,
+    "start": 0,
+    "own_trailer": true
+   },
+   {
+    "file": "fable-ss12.jpg",
+    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2769570/89129eb9fa2d31ba69286769798b136a89a02464/ss_89129eb9fa2d31ba69286769798b136a89a02464.1920x1080.jpg?t=1796847027",
+    "kind": "keyart",
+    "subject": true
+   },
+   {
+    "file": "fable-ss7.jpg",
+    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2769570/cf41fdacb3efa7b26611a13d048100fa5e00ce87/ss_cf41fdacb3efa7b26611a13d048100fa5e00ce87.1920x1080.jpg?t=1796847027"
+   },
+   {
+    "file": "fable-ss1.jpg",
+    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2769570/6f4dc2bfc34f503b0cdd5f768c28970e7443956e/ss_6f4dc2bfc34f503b0cdd5f768c28970e7443956e.1920x1080.jpg?t=1796847027"
+   },
+   {
+    "file": "fable-ss8.jpg",
+    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2769570/10b600c2b5850721d6aae34f269635edeb27e3b8/ss_10b600c2b5850721d6aae34f269635edeb27e3b8.1920x1080.jpg?t=1796847027"
+   },
+   {
+    "file": "fable-ss9.jpg",
+    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2769570/3aec56cd7726b5b695b884897b8057351973c3e9/ss_3aec56cd7726b5b695b884897b8057351973c3e9.1920x1080.jpg?t=1796847027"
+   }
+  ],
+  "shots": [
+   [
+    "fable-ss7.jpg",
+    null,
+    2.4,
+    0.5
+   ],
+   [
+    "fable-ss1.jpg",
+    null,
+    2.4,
+    0.4
+   ],
+   [
+    "fable-ss8.jpg",
+    null,
+    2.4,
+    0.5
+   ],
+   [
+    "fable.mp4",
+    4.0,
+    1.2,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "fable-ss9.jpg",
+    null,
+    3.4,
+    0.5
+   ],
+   [
+    "fable-ss12.jpg",
+    null,
+    2.4,
+    0.6
+   ]
+  ],
+  "lines": [
+   [
+    0,
+    3,
+    [
+     [
+      "في عالم Albion المفتوح\nتؤثر قراراتك على علاقتك بكل قروي.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ],
+   [
+    3,
+    6,
+    [
+     [
+      "تطوّرها Playground Games،\nوالطلب المسبق متاح الآن.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    6,
+    "المصدر: Steam · اللقطات: Xbox Game Studios",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ],
+  "spoken": "في عالم Albion المفتوح تؤثر قراراتك على علاقتك بكل قروي. تطوّرها Playground Games، والطلب المسبق متاح الآن.",
+  "headline": "لعبة Fable تصدر\nيوم 23 فبراير 2027",
+  "label": "دليل",
+  "chip": "دليل",
+  "game": "Fable",
+  "game_short": "Fable",
+  "game_key": "fable",
+  "game_aliases": [
+   "Fable"
+  ],
+  "genre": [
+   "rpg"
+  ],
+  "hook": "لعبة Fable قادمة\nيوم 23 فبراير",
+  "hook_short": "لعبة Fable قادمة\nيوم 23 فبراير",
+  "opener_hook": "لعبة Fable قادمة\nيوم 23 فبراير",
+  "texts": {
+   "instagram": "دليل: لعبة Fable تصدر يوم 23 فبراير 2027\n\nتعيد Playground Games سلسلة Fable من جديد بعالم Albion المفتوح، حيث تؤثر أفعالك وقراراتك على علاقتك بكل قروي. الطلب المسبق متاح على Steam، ونسخة Premium تتيح اللعب قبل الإصدار بما يصل إلى 5 أيام.\n\nالمصدر: Steam\n\n#ألعاب #أخبار_الألعاب #Fable",
+   "x": "دليل: لعبة Fable تصدر يوم 23 فبراير 2027، والطلب المسبق متاح على Steam. في عالم Albion المفتوح تؤثر قراراتك على علاقتك بكل قروي.",
+   "reel_x": "دليل: لعبة Fable تصدر يوم 23 فبراير 2027، والطلب المسبق متاح على Steam. في عالم Albion المفتوح تؤثر قراراتك على علاقتك بكل قروي.",
+   "threads": "دليل: لعبة Fable تصدر يوم 23 فبراير 2027، والطلب المسبق متاح على Steam. في عالم Albion المفتوح تؤثر قراراتك على علاقتك بكل قروي.\n\nالمصدر: Steam\nhttps://store.steampowered.com/app/2769570/Fable/",
+   "reel_threads": "دليل: لعبة Fable تصدر يوم 23 فبراير 2027، والطلب المسبق متاح على Steam. في عالم Albion المفتوح تؤثر قراراتك على علاقتك بكل قروي.\n\nالمصدر: Steam\nhttps://store.steampowered.com/app/2769570/Fable/"
+  },
+  "source": "المصدر: Steam",
+  "date": "2026-12-24",
+  "opener": {
+   "auto": true,
+   "cover_footage": true,
+   "cover_at": [
+    [
+     "fable-ss12.jpg",
+     0.0
+    ]
+   ]
+  },
+  "cover_subject": "the hero",
+  "game_footage": false,
+  "bed_reason": "an explainer built mostly on stills; our bed",
+  "stills_reason": {
+   "why": "no_footage",
+   "tried": [
+    "Steam app 2769570: one 15 s showcase trailer with a rating card and a store card; official Steam screenshots used with one shot of the trailer"
+   ]
+  },
+  "reel_check": {
+   "source read and first report noted": "yes",
+   "not already posted (ledger find)": "yes",
+   "angle before lines": "yes",
+   "footage first, official": "yes, Steam",
+   "credit on every clip": "yes",
+   "sound": "our bed",
+   "picture matches the lines": "yes",
+   "no graphic content in any shot": "yes: frame sheet viewed"
+  },
+  "decision_log": {
+   "new": "the 23 February 2027 date",
+   "cover": "(d) the game's official Steam screenshot: a character facing the camera, whole and lit",
+   "beats": "the world and reputation, then the price"
+  },
+  "cut_ok": [
+   [
+    "fable.mp4",
+    4.0,
+    "one stretch of the official trailer"
+   ]
+  ],
+  "frame_ok": [
+   [
+    "fable.mp4",
+    4.0,
+    "showcase layout shows the whole frame"
+   ]
+  ],
+  "letterbox_ok": [
+   [
+    "fable.mp4",
+    4.0,
+    "the trailer shown whole"
+   ]
+  ],
+  "sound_station": [
+   {
+    "result": "pass",
+    "what": ""
+   }
+  ],
+  "stations": {
+   "sound": {
+    "result": "pass",
+    "at": "2026-12-24T17:46:00Z"
+   },
+   "assets": {
+    "result": "pass",
+    "at": "2026-12-24T17:46:01Z"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "pass",
+    "at": "2026-12-24T17:46:00Z",
+    "station": "sound"
+   },
+   {
+    "result": "pass",
+    "at": "2026-12-24T17:46:01Z",
+    "station": "assets"
+   }
+  ],
+  "distinct_pictures": 5,
+  "freshness": {
+   "assets": [
+    {
+     "file": "fable.mp4",
+     "kind": "video",
+     "date": "2026-06-07",
+     "how": "dated url"
+    },
+    {
+     "file": "fable-ss12.jpg",
+     "kind": "keyart",
+     "date": "2026-01-20",
+     "how": "last-modified"
+    },
+    {
+     "file": "fable-ss7.jpg",
+     "kind": "image",
+     "date": "2026-08-26",
+     "how": "last-modified"
+    },
+    {
+     "file": "fable-ss1.jpg",
+     "kind": "image",
+     "date": "2026-08-26",
+     "how": "last-modified"
+    },
+    {
+     "file": "fable-ss8.jpg",
+     "kind": "image",
+     "date": "2026-01-20",
+     "how": "last-modified"
+    },
+    {
+     "file": "fable-ss9.jpg",
+     "kind": "image",
+     "date": "2026-06-07",
+     "how": "last-modified"
+    }
+   ],
+   "latest_release": "2027-02-23",
+   "actions": [],
+   "secs": 0.5
+  }
+ }
+}

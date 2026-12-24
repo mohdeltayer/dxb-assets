@@ -77,7 +77,7 @@
   [
    "fable.mp4",
    4.0,
-   2.2,
+   1.2,
    [
     [
      0.0,
@@ -88,7 +88,7 @@
   [
    "fable-ss9.jpg",
    null,
-   2.4,
+   3.4,
    0.5
   ],
   [
@@ -214,5 +214,77 @@
    4.0,
    "the trailer shown whole"
   ]
- ]
+ ],
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "stations": {
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-24T17:46:00Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-24T17:46:01Z"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "pass",
+   "at": "2026-12-24T17:46:00Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-24T17:46:01Z",
+   "station": "assets"
+  }
+ ],
+ "distinct_pictures": 5,
+ "freshness": {
+  "assets": [
+   {
+    "file": "fable.mp4",
+    "kind": "video",
+    "date": "2026-06-07",
+    "how": "dated url"
+   },
+   {
+    "file": "fable-ss12.jpg",
+    "kind": "keyart",
+    "date": "2026-01-20",
+    "how": "last-modified"
+   },
+   {
+    "file": "fable-ss7.jpg",
+    "kind": "image",
+    "date": "2026-08-26",
+    "how": "last-modified"
+   },
+   {
+    "file": "fable-ss1.jpg",
+    "kind": "image",
+    "date": "2026-08-26",
+    "how": "last-modified"
+   },
+   {
+    "file": "fable-ss8.jpg",
+    "kind": "image",
+    "date": "2026-01-20",
+    "how": "last-modified"
+   },
+   {
+    "file": "fable-ss9.jpg",
+    "kind": "image",
+    "date": "2026-06-07",
+    "how": "last-modified"
+   }
+  ],
+  "latest_release": "2027-02-23",
+  "actions": [],
+  "secs": 0.5
+ }
 }
