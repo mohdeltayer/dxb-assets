@@ -397051,5 +397051,202 @@
   "sound": "trailer",
   "footage": true,
   "upload_secs": 4.0
+ },
+ {
+  "name": "nte-version-1-6-direct-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-24T06:32Z",
+  "stages": {
+   "checks": 8.0,
+   "montage": 26.3,
+   "text": 23.5,
+   "audio": 0.5,
+   "outro": 12.4
+  },
+  "total": 70.8,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-24T06:31Z",
+  "finished_at": "2026-12-24T06:32Z",
+  "render_min": 1.18,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "nte-version-1-6.mp4",
+    "start": 36.6,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.53,
+    "rows": 804,
+    "zoom": 0.56,
+    "zoom_fill": 2.39,
+    "lowbit": false
+   },
+   {
+    "shot": 1,
+    "file": "nte-version-1-6.mp4",
+    "start": 52.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.53,
+    "rows": 804,
+    "zoom": 0.56,
+    "zoom_fill": 2.39,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "nte-version-1-6.mp4",
+    "start": 6.3,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.53,
+    "rows": 804,
+    "zoom": 0.56,
+    "zoom_fill": 2.39,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "nte-version-1-6.mp4",
+    "start": 42.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.53,
+    "rows": 804,
+    "zoom": 0.56,
+    "zoom_fill": 2.39,
+    "lowbit": false
+   },
+   {
+    "shot": 4,
+    "file": "nte-version-1-6.mp4",
+    "start": 46.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.53,
+    "rows": 804,
+    "zoom": 0.56,
+    "zoom_fill": 2.39,
+    "lowbit": false
+   },
+   {
+    "shot": 5,
+    "file": "offline-offline-teaser.mp4",
+    "start": 9.68,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.73,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 6,
+    "file": "offline-offline-teaser.mp4",
+    "start": 20.11,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.73,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 7,
+    "file": "offline-offline-teaser.mp4",
+    "start": 30.53,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.73,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 0.56,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 2.39,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "key art",
+  "cover_rung": "today's cover (fallback)",
+  "cover_rule4": "not met: art: none passed | frames: figure cut by the edge; needs 2.41x to fill (over 2.15x)",
+  "cover_fallback": "today",
+  "cover_reason": "frames: figure cut by the edge",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -18.84,
+   "input_tp": -5.84,
+   "gain_db": 4.84,
+   "target": -14.0,
+   "card_untouched_from": 20.133,
+   "result": "fixed",
+   "what": "body -18.8 LUFS, -5.8 dBTP: one gain of +4.84 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 20.0,
+   "still_share": 0.17,
+   "longest_still": 0.8,
+   "cuts_per_10s": 1.0,
+   "held_under_text": 0.0,
+   "secs": 20.0,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 41.2,
+   "shots": 31.2,
+   "checks": 70.1,
+   "render": 176.6,
+   "after": 42.7
+  },
+  "softgate": {
+   "warnings": 4,
+   "ladder": [
+    {
+     "kind": "text",
+     "slot": "line 2",
+     "step": "a",
+     "why": "3.3 s of 3.9 s: shot 4 lengthened by 0.68 s"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 363,
+  "queue_wait_secs": 2,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1267,
+  "peak_mem_mb": 2551,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 110333,
+  "peak_disk_mb": 111547,
+  "min_disk_free_mb": 134559,
+  "setup_min": 0.12,
+  "story": "nte-version-1-6-direct",
+  "job_sha": "f56bbb80715b7f8824d5e5f41ed6ef982dbef8b4",
+  "dispatches": 1,
+  "sound": "bed:neon (the official trailer carries spoken dialogue)",
+  "footage": true
  }
 ]

@@ -17,6 +17,15 @@
    "start": 0,
    "own_trailer": true,
    "published": "2026-12-22"
+  },
+  {
+   "file": "offline-offline-teaser.mp4",
+   "steam": 1592580,
+   "trailer": "OFFLINE — Teaser",
+   "start": 0,
+   "seconds": 90,
+   "trailer_id": "1592580",
+   "game": "OFFLINE"
   }
  ],
  "shots": [
@@ -67,7 +76,7 @@
   [
    "nte-version-1-6.mp4",
    46.0,
-   3.0,
+   1.4,
    [
     [
      0.0,
@@ -78,7 +87,7 @@
   [
    "nte-version-1-6.mp4",
    26.0,
-   2.6,
+   4.2,
    [
     [
      0.0,
@@ -129,7 +138,7 @@
     [
      "وتتوفر Nitsa بمرتبة S\nفي سحب محدود حتى 13 يناير.",
      {
-      "size": 54
+      "size": 40
      }
     ]
    ]
@@ -141,7 +150,7 @@
     [
      "وتأتي عربة التخييم OFFLINE\nمن صناديق عشوائية حتى 3 فبراير.",
      {
-      "size": 54
+      "size": 40
      }
     ]
    ]
@@ -151,7 +160,7 @@
   [
    0,
    8,
-   "المصدر: الصفحة الرسمية للعبة NTE",
+   "المصدر: الصفحة الرسمية للعبة NTE · ولقطات من OFFLINE",
    {
     "size": 40,
     "band": true
@@ -362,9 +371,17 @@
  },
  "stations": {
   "text_fit": {
-   "result": "fallback",
-   "at": "2026-12-24T06:26:16Z",
-   "what": "lines 1-3: re-broken at whole clauses; lines 1-3: fallback: the clause kept whole, the render steps its type down"
+   "result": "fixed",
+   "at": "2026-12-24T06:29:06Z",
+   "what": "lines 1-3: rewrapped"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-24T06:29:08Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-24T06:29:09Z"
   }
  },
  "stations_log": [
@@ -373,6 +390,55 @@
    "at": "2026-12-24T06:26:16Z",
    "what": "lines 1-3: re-broken at whole clauses; lines 1-3: fallback: the clause kept whole, the render steps its type down",
    "station": "text_fit"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-24T06:29:06Z",
+   "what": "lines 1-3: rewrapped",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-24T06:29:08Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-24T06:29:09Z",
+   "station": "assets"
   }
- ]
+ ],
+ "text_fit": {
+  "fitted": true,
+  "result": "fixed"
+ },
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "art_general": true,
+ "freshness": {
+  "assets": [
+   {
+    "file": "nte-version-1-6.mp4",
+    "kind": "video",
+    "date": "2026-12-22",
+    "how": "published"
+   },
+   {
+    "file": "offline-offline-teaser.mp4",
+    "kind": "video",
+    "date": "2025-06-27",
+    "how": "steam upload stamp"
+   }
+  ],
+  "latest_release": null,
+  "actions": [
+   "update story: no art of the item found in time; the game's newest general key art, the caption says so"
+  ],
+  "secs": 0.6,
+  "caption_note": "الصورة: صورة رسمية عامة للعبة، لا من المحتوى الجديد."
+ }
 }
