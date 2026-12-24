@@ -403552,5 +403552,183 @@
   "sound": "bed:neon (the news is a director's remark in an interview; the Steam trailer is the PC release promo mix, so our bed)",
   "footage": true,
   "upload_secs": 4.0
+ },
+ {
+  "name": "edf6-switch-2-jan-28-direct-reel-v5.mp4",
+  "profile": "standard",
+  "at": "2026-12-24T16:45Z",
+  "stages": {
+   "checks": 1.2,
+   "montage": 8.0,
+   "text": 11.4,
+   "audio": 0.2,
+   "outro": 5.3
+  },
+  "total": 26.1,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-24T16:45Z",
+  "finished_at": "2026-12-24T16:45Z",
+  "render_min": 0.44,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "edf6-keyart.jpg",
+    "still": true,
+    "zoom": 2.13
+   },
+   {
+    "shot": 1,
+    "file": "edf6-keyart.jpg",
+    "still": true,
+    "zoom": 2.13
+   },
+   {
+    "shot": 2,
+    "file": "edf6-launch-trailer.mp4",
+    "start": 5.73,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 6.1,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "edf6-keyart.jpg",
+    "still": true,
+    "zoom": 2.13
+   },
+   {
+    "shot": 4,
+    "file": "edf6-keyart.jpg",
+    "still": true,
+    "zoom": 2.13
+   },
+   {
+    "shot": 5,
+    "file": "edf6-keyart.jpg",
+    "still": true,
+    "zoom": 2.13
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 2.13,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 1.78,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "key art",
+  "cover_rung": "today's cover (fallback)",
+  "cover_rule4": "not met: art: key art (kept): a face outside the 3:4 grid window; key art (press kit): a face outside the 3:4 grid window; key art (store hero): no subject seen in the crop (a slice of wide art); screenshot (Steam, official): needs 2.67x to fill (over 2.15x) | frames: figure cut by the edge; figure ",
+  "cover_fallback": "today",
+  "cover_reason": "",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -19.18,
+   "input_tp": -6.06,
+   "gain_db": 5.06,
+   "target": -14.0,
+   "card_untouched_from": 10.467,
+   "result": "fixed",
+   "what": "body -19.2 LUFS, -6.1 dBTP: one gain of +5.06 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 47.8,
+   "still_share": 0.663,
+   "longest_still": 4.3,
+   "cuts_per_10s": 2.88,
+   "held_under_text": 0.0,
+   "secs": 10.4,
+   "storybook": false,
+   "mode": "report-only",
+   "over": true
+  },
+  "pipeline": {
+   "fetch": 5.3,
+   "shots": 6.2,
+   "checks": 45.8,
+   "render": 201.2,
+   "after": 12.0
+  },
+  "softgate": {
+   "warnings": 6,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 1,
+     "step": "frames",
+     "why": "kept: source text: Never Give Never Give; too dark"
+    },
+    {
+     "kind": "picture",
+     "slot": 0,
+     "step": "c",
+     "why": "blocked (alien blood spray): the official still edf6-keyart.jpg with slow motion"
+    },
+    {
+     "kind": "picture",
+     "slot": 1,
+     "step": "c",
+     "why": "blocked (alien blood spray): the official still edf6-keyart.jpg with slow motion"
+    },
+    {
+     "kind": "picture",
+     "slot": 2,
+     "step": "a",
+     "why": "blocked (dark red blood spray at the wall (seen in the source, 24 Dec)): moved to edf6-launch-trailer.mp4 at 5.73 s (evenly spaced)"
+    },
+    {
+     "kind": "picture",
+     "slot": 3,
+     "step": "c",
+     "why": "blocked (dark red blood spray from bursting creatures (final viewing 24 Dec)): the official still edf6-keyart.jpg with slow motion"
+    },
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "c",
+     "why": "blocked (title card): the official still edf6-keyart.jpg with slow motion"
+    },
+    {
+     "kind": "picture",
+     "slot": 5,
+     "step": "c",
+     "why": "blocked (alien blood spray): the official still edf6-keyart.jpg with slow motion"
+    },
+    {
+     "kind": "text",
+     "slot": "line 1",
+     "step": "a",
+     "why": "6.0 s of 7.1 s: shot 5 lengthened by 1.17 s"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 271,
+  "queue_wait_secs": 1,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1442,
+  "peak_mem_mb": 2267,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 110929,
+  "peak_disk_mb": 111277,
+  "min_disk_free_mb": 134829,
+  "setup_min": 0.13,
+  "story": "edf6-switch-2-jan-28-direct",
+  "job_sha": "7d95a3fe2beca454099afcfddd92db8611935598",
+  "dispatches": 5,
+  "sound": "bed:neon (checked the Steam launch trailer (30 s): an English voice and text cut for the PC release; news is the Switch 2 date, so our bed)",
+  "footage": true
  }
 ]
