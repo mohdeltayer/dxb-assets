@@ -1,10 +1,32 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-24T13:52:16Z",
- "seq": 2173,
+ "generated_at": "2026-12-24T14:05:19Z",
+ "seq": 2174,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 55968,
+   "source": "Xbox (YouTube)",
+   "source_kind": "youtube",
+   "title": "Die in the Dungeon - XBOX Launch Trailer",
+   "url": "https://www.youtube.com/watch?v=2HFFC5IuGYE",
+   "published": "2026-12-24T14:00Z",
+   "first_seen": "2026-12-24T14:05:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i3.ytimg.com/vi/2HFFC5IuGYE/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=2HFFC5IuGYE"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 2174
+  }
+ ],
  "recent": [
   {
    "id": 55276,
@@ -226,9 +248,9 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-24T13:50:14Z",
+  "last_poll_at": "2026-12-24T14:05:14Z",
   "sources_enabled": 112,
-  "sources_ok": 110,
+  "sources_ok": 111,
   "sources_failing": 0,
   "failed": []
  }
