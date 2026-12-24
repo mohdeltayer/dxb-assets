@@ -81,7 +81,7 @@
   [
    "ananta.mp4",
    72.0,
-   2.3,
+   1.0,
    [
     [
      0.0,
@@ -92,13 +92,8 @@
   [
    "ananta.mp4",
    74.0,
-   2.3,
-   [
-    [
-     0.0,
-     0.5
-    ]
-   ]
+   3.6,
+   0.8
   ]
  ],
  "lines": [
@@ -290,5 +285,46 @@
   "block": "لعبة ANANTA",
   "line": "تصدر مجانًا 15 يناير",
   "line_at": "below"
+ },
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "stations": {
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-24T21:35:31Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-24T21:35:31Z"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "pass",
+   "at": "2026-12-24T21:35:31Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-24T21:35:31Z",
+   "station": "assets"
+  }
+ ],
+ "freshness": {
+  "assets": [
+   {
+    "file": "ananta.mp4",
+    "kind": "video",
+    "date": "2028-06-07",
+    "how": "dated url"
+   }
+  ],
+  "latest_release": "2027-01-14",
+  "actions": [],
+  "secs": 0.2
  }
 }
