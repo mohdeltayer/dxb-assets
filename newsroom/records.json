@@ -13281,26 +13281,66 @@
   "forms": {
    "quick": {
     "slot": "2026-12-24T18:50:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
+   },
+   "story": {
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-24T18:50:00+04:00 (was: building)",
-  "since": "2026-12-24T13:18:51Z",
+  "note": "quick live 2026-12-24T14:50:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-24T14:50:00Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2026-12-24T14:50:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-24T14:50:00Z",
+  "quick_at": "2026-12-24T14:50:00Z",
+  "since": "2026-12-24T14:50:00Z",
   "slot": "2026-12-24T18:50:00+04:00",
-  "state": "scheduled"
+  "state": "published",
+  "story_at": "2026-12-24T14:50:00Z"
  },
  "2026-12-24-famitsu-dec14-20-japan-sales": {
   "commission": "reel",
   "forms": {
    "quick": {
     "slot": "2026-12-24T18:40:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
+   },
+   "story": {
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-24T18:40:00+04:00 (was: building)",
-  "since": "2026-12-24T13:46:16Z",
+  "note": "quick live 2026-12-24T14:40:00Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-24T14:40:00Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2026-12-24T14:40:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-24T14:40:00Z",
+  "quick_at": "2026-12-24T14:40:00Z",
+  "since": "2026-12-24T14:40:00Z",
   "slot": "2026-12-24T18:40:00+04:00",
-  "state": "scheduled"
+  "state": "quick_out",
+  "story_at": "2026-12-24T14:40:00Z"
  },
  "2026-12-24-famitsu-dec14-20-sales": {
   "forms": {
@@ -13371,17 +13411,34 @@
   "forms": {
    "quick": {
     "slot": "2026-12-24T19:50:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": "2026-12-24T19:50:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "story scheduled for 2026-12-24T19:50:00+04:00",
-  "since": "2026-12-24T14:20:37Z",
+  "note": "quick live 2026-12-24T15:50:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-24T15:50:00Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2026-12-24T15:50:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-24T15:50:00Z",
+  "quick_at": "2026-12-24T15:50:00Z",
+  "since": "2026-12-24T15:50:00Z",
   "slot": "2026-12-24T19:50:00+04:00",
-  "state": "scheduled"
+  "state": "published",
+  "story_at": "2026-12-24T15:50:00Z"
  },
  "2026-12-24-gta-vi-final-trophy-psnprofiles-90-percent": {
   "commission": "quick",
@@ -13730,7 +13787,8 @@
   "forms": {
    "quick": {
     "slot": "2026-12-24T19:30:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "reel": {
     "slot": "2026-12-24T16:00:00Z",
@@ -13738,13 +13796,29 @@
    },
    "story": {
     "slot": "2026-12-24T19:30:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-24T16:00:00Z",
-  "since": "2026-12-24T15:37:28Z",
+  "note": "quick live 2026-12-24T15:30:00Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-24T15:30:00Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2026-12-24T15:30:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-24T15:30:00Z",
+  "quick_at": "2026-12-24T15:30:00Z",
+  "since": "2026-12-24T15:30:00Z",
   "slot": "2026-12-24T16:00:00Z",
-  "state": "scheduled"
+  "state": "quick_out",
+  "story_at": "2026-12-24T15:30:00Z"
  },
  "2026-12-24-untangle-the-internet-jan-13": {
   "commission": "quick",
