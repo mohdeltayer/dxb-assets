@@ -13298,8 +13298,16 @@
  },
  "2026-12-24-crimson-desert-switch-2-first-half-2027": {
   "commission": "reel",
-  "since": "2026-12-24T20:11:24Z",
-  "state": "building"
+  "forms": {
+   "reel": {
+    "slot": "2026-12-24T22:55:00Z",
+    "state": "scheduled"
+   }
+  },
+  "note": "reel scheduled for 2026-12-24T22:55:00Z (was: building)",
+  "since": "2026-12-24T21:42:35Z",
+  "slot": "2026-12-24T22:55:00Z",
+  "state": "scheduled"
  },
  "2026-12-24-destiny-2-content-return-bungie": {
   "commission": "quick",
@@ -13491,7 +13499,7 @@
    },
    "reel": {
     "slot": "2026-12-24T20:55:00Z",
-    "state": "scheduled"
+    "state": "published"
    }
   },
   "note": "quick live 2026-12-24T16:30:30Z (was: scheduled)",
@@ -13500,10 +13508,15 @@
     "kind": "quick",
     "published_at": "2026-12-24T16:30:30Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-24T21:43:53Z"
    }
   ],
   "published_at": "2026-12-24T16:30:30Z",
   "quick_at": "2026-12-24T16:30:30Z",
+  "reel_at": "2026-12-24T21:43:53Z",
   "since": "2026-12-24T16:30:30Z",
   "slot": "2026-12-24T20:30:00+04:00",
   "state": "published"
