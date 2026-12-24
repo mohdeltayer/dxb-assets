@@ -1,10 +1,24 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-24T19:55:09Z",
- "seq": 2183,
+ "generated_at": "2026-12-24T20:30:08Z",
+ "seq": 2184,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 56199,
+   "source": "Nintendo US",
+   "source_kind": "page",
+   "title": "12/24/26 Nintendo Today! app update brings new ways to categorize and follow your interests The smart device app Nintendo Today!, which delivers the latest Nint",
+   "url": "https://www.nintendo.com/us/whatsnew/nintendo-today-app-update-brings-new-ways-to-categorize-and-follow-your-interests/",
+   "published": null,
+   "first_seen": "2026-12-24T20:30:04Z",
+   "media": [],
+   "breaking_source": true,
+   "breaking_seq": 2184
+  }
+ ],
+ "recent": [
   {
    "id": 56179,
    "source": "PlayStation (YouTube)",
@@ -25,9 +39,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 2183
-  }
- ],
- "recent": [
+  },
   {
    "id": 56111,
    "source": "Nintendo US",
@@ -185,28 +197,11 @@
    ],
    "breaking_source": true,
    "breaking_seq": 2149
-  },
-  {
-   "id": 55117,
-   "source": "Nintendo of America (YouTube)",
-   "source_kind": "youtube",
-   "title": "Tap to stop! Who'd you get? 🤔",
-   "url": "https://www.youtube.com/shorts/IXpWWBLs2TI",
-   "published": "2026-12-23T20:00Z",
-   "first_seen": "2026-12-23T20:15:14Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i2.ytimg.com/vi/IXpWWBLs2TI/hqdefault.jpg"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 2148
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-24T19:55:04Z",
+  "last_poll_at": "2026-12-24T20:30:04Z",
   "sources_enabled": 112,
   "sources_ok": 112,
   "sources_failing": 0,
