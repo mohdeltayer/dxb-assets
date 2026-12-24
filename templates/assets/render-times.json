@@ -396587,5 +396587,129 @@
   "sound": "bed:neon (news lines read over the game's footage)",
   "footage": true,
   "upload_secs": 4.0
+ },
+ {
+  "name": "kenkaku-trailer-direct-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-24T05:38Z",
+  "stages": {
+   "checks": 1.6,
+   "montage": 29.2,
+   "text": 76.9,
+   "audio": 1.7,
+   "outro": 40.4
+  },
+  "total": 149.8,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-24T05:36Z",
+  "finished_at": "2026-12-24T05:38Z",
+  "render_min": 2.5,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "kenkaku-gameplay-trailer.mp4",
+    "start": 0.03,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 9.32,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 1,
+    "file": "kenkaku-gameplay-trailer.mp4",
+    "start": 0.03,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 9.32,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 0.56,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 1.78,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "job sets audio_split false"
+  },
+  "cover_source": "passing frame",
+  "cover_rung": "4: trailer frame",
+  "cover_art": "kenkaku-gameplay-trailer.mp4 at 24.63 s",
+  "cover_rule4": "met",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -17.69,
+   "input_tp": -2.59,
+   "gain_db": 1.59,
+   "target": -14.0,
+   "card_untouched_from": 67.933,
+   "result": "fixed",
+   "what": "body -17.7 LUFS, -2.6 dBTP: one gain of +1.59 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 16.5,
+   "still_share": 0.106,
+   "longest_still": 2.4,
+   "cuts_per_10s": 2.21,
+   "held_under_text": 0.0,
+   "secs": 67.8,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 2.3,
+   "shots": 5.9,
+   "checks": 18.5,
+   "render": 298.1,
+   "after": 38.3
+  },
+  "softgate": {
+   "warnings": 2,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 0,
+     "step": "frames",
+     "why": "kept: source text: KENKAKU TRAIL THE RONIN; too dark"
+    },
+    {
+     "kind": "picture",
+     "slot": 0,
+     "step": "d",
+     "why": "blocked (end slate): moved to kenkaku-gameplay-trailer.mp4 at 0.03 s (past the blocked range)"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 363,
+  "queue_wait_secs": 1,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1297,
+  "peak_mem_mb": 2288,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 110244,
+  "peak_disk_mb": 114038,
+  "min_disk_free_mb": 132068,
+  "setup_min": 0.12,
+  "story": "kenkaku-trailer-direct",
+  "job_sha": "dae4d59b5a6035a9de1e9947c3cdaceac6728bb1",
+  "dispatches": 1,
+  "sound": "trailer",
+  "footage": true
  }
 ]
