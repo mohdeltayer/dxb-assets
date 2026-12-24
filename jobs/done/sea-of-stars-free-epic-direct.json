@@ -22,7 +22,7 @@
  "name": "sea-of-stars-free-epic-direct",
  "story": "2026-12-24-sea-of-stars-free-epic",
  "footage_source": "steam:1244090",
- "out": "cards/2026-12/sea-of-stars-free-epic-direct-reel-v2.mp4",
+ "out": "cards/2026-12/sea-of-stars-free-epic-direct-reel-v3.mp4",
  "footage": [
   {
    "file": "sos.mp4",
@@ -113,7 +113,7 @@
    3,
    [
     [
-     "يمكنك ضمّها إلى مكتبتك مجانًا\nحتى يوم 25 ديسمبر الساعة 8 مساءً بتوقيت دبي.",
+     "العرض مستمر حتى 25 ديسمبر،\nالساعة 8 مساءً بتوقيت دبي.",
      {
       "size": 40
      }
@@ -125,7 +125,7 @@
    6,
    [
     [
-     "وهي لعبة أدوار بقتال دوري مستوحاة\nمن الكلاسيكيات، من تطوير Sabotage Studio.",
+     "وهي لعبة أدوار بقتال دوري،\nمن تطوير Sabotage Studio.",
      {
       "size": 40
      }
@@ -144,7 +144,7 @@
    }
   ]
  ],
- "spoken": "يمكنك ضمّها إلى مكتبتك مجانًا حتى يوم 25 ديسمبر الساعة 8 مساءً بتوقيت دبي. وهي لعبة أدوار بقتال دوري مستوحاة من الكلاسيكيات، من تطوير Sabotage Studio.",
+ "spoken": "العرض مستمر حتى 25 ديسمبر، الساعة 8 مساءً بتوقيت دبي. وهي لعبة أدوار بقتال دوري، من تطوير Sabotage Studio.",
  "headline": "لعبة Sea of Stars\nمجانية على Epic",
  "label": "رسمي",
  "chip": "رسمي",
@@ -175,8 +175,8 @@
   "cover_footage": true,
   "cover_at": [
    [
-    "sos-heroes.jpg",
-    0.0
+    "sos.mp4",
+    62.0
    ]
   ]
  },
@@ -293,23 +293,8 @@
    "the trailer shown whole"
   ]
  ],
- "text_fit": {
-  "fitted": true,
-  "result": "fixed"
- },
- "stations": {
-  "text_fit": {
-   "result": "fixed",
-   "at": "2026-12-24T17:22:32Z",
-   "what": "lines 1-2: rewrapped"
-  }
- },
- "stations_log": [
-  {
-   "result": "fixed",
-   "at": "2026-12-24T17:22:32Z",
-   "what": "lines 1-2: rewrapped",
-   "station": "text_fit"
-  }
- ]
+ "rerender": {
+  "reason": "unreadable text",
+  "note": "v2: the date split across two screens (day on one, month on the next); shorter lines"
+ }
 }
