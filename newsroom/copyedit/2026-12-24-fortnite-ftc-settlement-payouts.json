@@ -10,14 +10,39 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-24T19:21:05Z",
+   "by": "abc5a49e5d92babb6",
+   "hash_read": "1e8324dd431199ea963be7bdcfd421c44fd12bd27bedfce962dae6b28a028e97",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "quantity",
+     "field": "story_support",
+     "text": "وانتهى التقديم عليها في يونيو 2025",
+     "why": "The official FTC source gives a claim deadline of July 9, 2025, and the other texts say 9 يوليو 2025. 'June 2025' comes from Eurogamer's secondhand wording, conflicts with the FTC page and contradicts the rest of the Reel."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-24T19:21:26Z",
+   "by": "af180348a0e7e9b07",
+   "hash_read": "0b2e9c4779c3314c09605cba4bf75ba406c4e2ca1fdc94d8168dec809cd044c7",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
+ "event": "other",
  "approval": {
-  "id": "ce-92ccb56cc45a",
-  "hash": "92ccb56cc45a00f3675839e6a5d85e16113f7fd6db2864f974212bbb14b8db3f",
-  "at": "2026-12-24T15:14:40Z",
-  "by": "sonnet-helper-singles",
-  "round": 1
- },
- "event": "other"
+  "id": "ce-0b2e9c4779c3",
+  "hash": "0b2e9c4779c3314c09605cba4bf75ba406c4e2ca1fdc94d8168dec809cd044c7",
+  "at": "2026-12-24T19:21:26Z",
+  "by": "af180348a0e7e9b07",
+  "round": 3
+ }
 }
