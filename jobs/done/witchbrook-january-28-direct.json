@@ -36,7 +36,7 @@
  "shots": [
   [
    "witchbrook.mp4",
-   0.2,
+   2.97,
    2.4,
    [
     [
@@ -58,7 +58,7 @@
   ],
   [
    "witchbrook.mp4",
-   20.2,
+   19.7,
    2.4,
    [
     [
@@ -82,12 +82,7 @@
    "witchbrook.mp4",
    80.2,
    2.4,
-   [
-    [
-     0.0,
-     0.5
-    ]
-   ]
+   0.63
   ],
   [
    "witchbrook.mp4",
@@ -278,5 +273,46 @@
    86.2,
    "the trailer shown whole"
   ]
- ]
+ ],
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "stations": {
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-24T21:23:15Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-24T21:23:15Z"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "pass",
+   "at": "2026-12-24T21:23:15Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-24T21:23:15Z",
+   "station": "assets"
+  }
+ ],
+ "freshness": {
+  "assets": [
+   {
+    "file": "witchbrook.mp4",
+    "kind": "video",
+    "date": "2026-11-19",
+    "how": "dated url"
+   }
+  ],
+  "latest_release": "2027-01-28",
+  "actions": [],
+  "secs": 0.6
+ }
 }
