@@ -10,15 +10,15 @@
  "out": "cards/2026-12/poyapoya-release-window-direct-reel-v1.mp4",
  "footage": [
   {
-   "file": "poyapoya-release-window-direct-trailer.mp4",
+   "file": "poyapoya-release-window-direct-trailer-clean.mp4",
    "repo": "live/2026-12-24/poyapoya-trailer.mp4",
    "own_trailer": true,
-   "note": "official Steam trailer of the game, re-encoded once: the stream's ICC side data broke the server's frame-rate read"
+   "note": "official Steam trailer of the game, picture tag (SEI/ICC) stripped: it broke the server's frame-rate read"
   }
  ],
  "shots": [
   [
-   "poyapoya-release-window-direct-trailer.mp4",
+   "poyapoya-release-window-direct-trailer-clean.mp4",
    0.0,
    2.4,
    [
@@ -29,7 +29,7 @@
    ]
   ],
   [
-   "poyapoya-release-window-direct-trailer.mp4",
+   "poyapoya-release-window-direct-trailer-clean.mp4",
    5.6,
    2.2,
    [
@@ -40,7 +40,7 @@
    ]
   ],
   [
-   "poyapoya-release-window-direct-trailer.mp4",
+   "poyapoya-release-window-direct-trailer-clean.mp4",
    8.6,
    2.2,
    [
@@ -51,7 +51,7 @@
    ]
   ],
   [
-   "poyapoya-release-window-direct-trailer.mp4",
+   "poyapoya-release-window-direct-trailer-clean.mp4",
    14.2,
    2.2,
    [
@@ -62,7 +62,7 @@
    ]
   ],
   [
-   "poyapoya-release-window-direct-trailer.mp4",
+   "poyapoya-release-window-direct-trailer-clean.mp4",
    18.4,
    2.4,
    [
@@ -73,7 +73,7 @@
    ]
   ],
   [
-   "poyapoya-release-window-direct-trailer.mp4",
+   "poyapoya-release-window-direct-trailer-clean.mp4",
    22.0,
    1.8,
    [
@@ -84,7 +84,7 @@
    ]
   ],
   [
-   "poyapoya-release-window-direct-trailer.mp4",
+   "poyapoya-release-window-direct-trailer-clean.mp4",
    26.0,
    2.4,
    [
@@ -95,7 +95,7 @@
    ]
   ],
   [
-   "poyapoya-release-window-direct-trailer.mp4",
+   "poyapoya-release-window-direct-trailer-clean.mp4",
    28.4,
    2.2,
    [
@@ -106,7 +106,7 @@
    ]
   ],
   [
-   "poyapoya-release-window-direct-trailer.mp4",
+   "poyapoya-release-window-direct-trailer-clean.mp4",
    30.4,
    1.5,
    [
@@ -225,5 +225,9 @@
  "hook": "موعد POYA POYA\nيناير أو فبراير",
  "opener_hook": "موعد POYA POYA\nيناير أو فبراير",
  "cover_in_video": false,
- "bed_reason": "news read over the game's trailer; the story is the release window, not the trailer"
+ "bed_reason": "news read over the game's trailer; the story is the release window, not the trailer",
+ "rerender": {
+  "reason": "server fault",
+  "note": "ICC profile side data gave the frame rate a trailing comma; stripped from the footage copy"
+ }
 }
