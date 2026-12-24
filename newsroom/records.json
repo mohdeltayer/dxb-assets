@@ -13373,13 +13373,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-24T20:10:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-24T20:10:00+04:00 (was: building)",
-  "since": "2026-12-24T15:45:36Z",
+  "note": "quick live 2026-12-24T16:10:05Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-24T16:10:05Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-24T16:10:05Z",
+  "quick_at": "2026-12-24T16:10:05Z",
+  "since": "2026-12-24T16:10:05Z",
   "slot": "2026-12-24T20:10:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-24-fortnite-ftc-settlement-payouts": {
   "commission": "quick",
@@ -13708,8 +13718,16 @@
  },
  "2026-12-24-sea-of-stars-free-epic": {
   "commission": "quick",
-  "since": "2026-12-24T16:10:14Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-24T20:25:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-24T20:25:00+04:00 (was: building)",
+  "since": "2026-12-24T16:13:39Z",
+  "slot": "2026-12-24T20:25:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-24-shake-steam-early-access": {
   "commission": "quick",
