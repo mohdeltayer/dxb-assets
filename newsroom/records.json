@@ -13392,7 +13392,8 @@
    },
    "reel": {
     "slot": "2026-12-24T17:30:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
   "note": "quick live 2026-12-24T16:10:05Z (was: scheduled)",
@@ -13401,10 +13402,15 @@
     "kind": "quick",
     "published_at": "2026-12-24T16:10:30Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-24T17:50:52Z"
    }
   ],
   "published_at": "2026-12-24T16:10:30Z",
   "quick_at": "2026-12-24T16:10:30Z",
+  "reel_at": "2026-12-24T17:50:52Z",
   "since": "2026-12-24T16:10:05Z",
   "slot": "2026-12-24T20:10:00+04:00",
   "state": "published"
@@ -13789,6 +13795,10 @@
     "slot": "2026-12-24T20:25:00+04:00",
     "state": "published",
     "via": "buffer"
+   },
+   "reel": {
+    "slot": "2026-12-24T18:10:00Z",
+    "state": "scheduled"
    }
   },
   "note": "quick live 2026-12-24T16:25:15Z (was: scheduled)",
@@ -13934,12 +13944,12 @@
    },
    {
     "kind": "reel",
-    "published_at": "2026-12-24T16:44:21Z"
+    "published_at": "2026-12-24T17:50:52Z"
    }
   ],
   "published_at": "2026-12-24T15:30:30Z",
   "quick_at": "2026-12-24T15:30:30Z",
-  "reel_at": "2026-12-24T16:44:21Z",
+  "reel_at": "2026-12-24T17:50:52Z",
   "since": "2026-12-24T16:02:07Z",
   "slot": "2026-12-24T16:00:00Z",
   "state": "published",
