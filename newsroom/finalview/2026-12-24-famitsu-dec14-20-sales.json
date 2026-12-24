@@ -1,0 +1,72 @@
+{
+ "story": "2026-12-24-famitsu-dec14-20-sales",
+ "state": "sent_back",
+ "rounds": [
+  {
+   "at": "2026-12-24T14:09:48Z",
+   "by": "a929701bee8465705",
+   "file": "cards/2026-12/famitsu-dec14-20-sales-reel-v2.mp4",
+   "sha": "79a779f8d3b691f473fafffb02a495ab86b96a55ac7772df9a34f0e14bfbe7ad",
+   "cap_hash": "76258bf92cffa24d35ca327dfc79fc2fd55132e566e5eb76710c2ee76d198a88",
+   "believes": [
+    "Rhythm Heaven Groove topped Japan's Famitsu chart for 14-20 December with 39,858 copies, ahead of Nintendo Switch Sports Resort with 34,537",
+    "The rest of the top 10 ranks as shown, with last week's positions and lifetime totals",
+    "Switch 2 sold 87,138 units that week, up 7%; PS5 fell 8%, Switch rose 6%, Xbox Series rose 81%"
+   ],
+   "faults": [
+    {
+     "kind": "cover_not_full",
+     "where": "cover",
+     "text": "empty ground 95% at 0.1 s (more than 40%)",
+     "why": "the cover must be one picture full screen (cover_one_pattern): the cover station rebuilds it; the viewer cannot clear this (not cleared by the viewer)",
+     "owner": "cover"
+    },
+    {
+     "kind": "cover_not_full",
+     "where": "cover",
+     "text": "headline crosses the picture edge at 0.1 s",
+     "why": "the cover must be one picture full screen (cover_one_pattern): the cover station rebuilds it; the viewer cannot clear this (not cleared by the viewer)",
+     "owner": "cover"
+    },
+    {
+     "kind": "cover_not_full",
+     "where": "cover",
+     "text": "empty ground 95% at 0.9 s (more than 40%)",
+     "why": "the cover must be one picture full screen (cover_one_pattern): the cover station rebuilds it; the viewer cannot clear this (not cleared by the viewer)",
+     "owner": "cover"
+    },
+    {
+     "kind": "cover_not_full",
+     "where": "cover",
+     "text": "headline crosses the picture edge at 0.9 s",
+     "why": "the cover must be one picture full screen (cover_one_pattern): the cover station rebuilds it; the viewer cannot clear this (not cleared by the viewer)",
+     "owner": "cover"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "cover",
+     "severity": "minor",
+     "where": "cover",
+     "text": "First second is a plain 'Digital Lounge' brand card",
+     "why": "Not a game picture; the thumbnail is set at 2.5s, which shows the full cover"
+    },
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "instagram",
+     "text": "«نسخة مطبوعة» (also x, threads)",
+     "why": "Famitsu's figures combine packaged copies, download cards and console-preinstalled versions, so 'printed copies' is slightly narrow"
+    },
+    {
+     "kind": "label",
+     "severity": "minor",
+     "where": "instagram",
+     "text": "Captions open «تقرير» while the cover chip reads «أرقام»",
+     "why": "Small inconsistency; neither misleads"
+    }
+   ],
+   "result": "sent_back"
+  }
+ ]
+}
