@@ -1,14 +1,14 @@
 {
  "job": "edf6-switch-2-jan-28-direct",
- "at": "2026-12-24T14:36:28Z",
- "run": "51605586360",
+ "at": "2026-12-24T16:55:36Z",
+ "run": "51629118433",
  "verdict": "fail",
  "findings": [
   {
    "check": "render",
-   "detail": "KeyError: 'warm'"
+   "detail": "ValueError: not enough values to unpack (expected 2, got 1)"
   }
  ],
  "quick_only": false,
- "reason": "KeyError: 'warm'"
+ "reason": "ValueError: not enough values to unpack (expected 2, got 1)"
 }
