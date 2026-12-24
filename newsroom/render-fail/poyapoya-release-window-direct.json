@@ -1,22 +1,14 @@
 {
  "job": "poyapoya-release-window-direct",
- "at": "2026-12-24T00:40:34Z",
- "run": "51475004387",
+ "at": "2026-12-24T01:21:51Z",
+ "run": "51481130455",
  "verdict": "fail",
  "findings": [
   {
    "check": "render",
-   "detail": "decode errors in poyapoya-release-window-direct-trailer-clean.mp4 (2, first: [null @ 0x61a189faae80] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 1017 >= 1017); downloading again"
-  },
-  {
-   "check": "render",
-   "detail": "raise ValueError(f\"{item['file']}: still damaged after a fresh download ({len(errs)} errors, first: {errs[0]}); \""
-  },
-  {
-   "check": "render",
-   "detail": "ValueError: poyapoya-release-window-direct-trailer-clean.mp4: still damaged after a fresh download (2 errors, first: [null @ 0x59f19c3b0e80] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 1017 >= 1017); use another copy or drop the shots from the damaged stretch"
+   "detail": "KeyError: 'warm'"
   }
  ],
  "quick_only": false,
- "reason": "decode errors in poyapoya-release-window-direct-trailer-clean.mp4 (2, first: [null @ 0x61a189faae80] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 1017 >= 1017); downloading again; raise ValueError(f\"{item['file']}: still damaged after a fresh download ({len(errs)} errors, first: {errs[0]}); \"; ValueError: poyapoya-release-window-direct-trailer-clean.mp4: sti"
+ "reason": "KeyError: 'warm'"
 }
