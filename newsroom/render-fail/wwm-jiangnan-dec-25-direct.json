@@ -1,18 +1,14 @@
 {
  "job": "wwm-jiangnan-dec-25-direct",
- "at": "2026-12-24T01:34:25Z",
- "run": "51483170392",
+ "at": "2026-12-24T01:38:18Z",
+ "run": "51483876655",
  "verdict": "fail",
  "findings": [
   {
    "check": "render",
-   "detail": "raise ValueError(f\"{item['file']}: no Steam trailer starting {item['trailer']!r} on app {item['steam']}\")"
-  },
-  {
-   "check": "render",
-   "detail": "ValueError: wwm-jiangnan-dec-25-direct-gameplay.mp4: no Steam trailer starting 'Where Winds Meet Gameplay Trailer' on app 3564740"
+   "detail": "ValueError: not enough values to unpack (expected 2, got 1)"
   }
  ],
  "quick_only": false,
- "reason": "raise ValueError(f\"{item['file']}: no Steam trailer starting {item['trailer']!r} on app {item['steam']}\"); ValueError: wwm-jiangnan-dec-25-direct-gameplay.mp4: no Steam trailer starting 'Where Winds Meet Gameplay Trailer' on app 3564740"
+ "reason": "ValueError: not enough values to unpack (expected 2, got 1)"
 }
