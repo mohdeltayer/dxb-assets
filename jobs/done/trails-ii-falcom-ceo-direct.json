@@ -7,11 +7,11 @@
  "story_class": "news",
  "built_by": "production-2",
  "render_lane": "server",
- "out": "cards/2026-12/trails-ii-falcom-ceo-direct-reel-v1.mp4",
+ "out": "cards/2026-12/trails-ii-falcom-ceo-direct-reel-v2.mp4",
  "footage": [
   {
    "file": "trails-ii-clip.mp4",
-   "repo": "live/2026-12-24/trails-ii-falcom-clip.mp4",
+   "repo": "live/2026-12-24/trails-ii-falcom-clip2.mp4",
    "own_trailer": true,
    "note": "clean stretches of the official Steam launch trailer of Trails beyond the Horizon (the first game), app 3316940"
   },
@@ -38,12 +38,17 @@
   [
    "trails-ii-clip.mp4",
    1.0,
-   2.267,
-   0.68
+   1.033,
+   [
+    [
+     0.0,
+     0.5
+    ]
+   ]
   ],
   [
    "trails-ii-clip.mp4",
-   3.267,
+   2.033,
    2.633,
    [
     [
@@ -54,7 +59,7 @@
   ],
   [
    "trails-ii-clip.mp4",
-   5.9,
+   4.667,
    2.1,
    [
     [
@@ -65,7 +70,7 @@
   ],
   [
    "trails-ii-clip.mp4",
-   8.0,
+   6.767,
    2.5,
    [
     [
@@ -76,7 +81,7 @@
   ],
   [
    "trails-ii-clip.mp4",
-   10.5,
+   9.267,
    2.5,
    [
     [
@@ -87,8 +92,8 @@
   ],
   [
    "trails-ii-clip.mp4",
-   13.0,
-   1.5,
+   11.767,
+   1.3,
    [
     [
      0.0,
@@ -98,7 +103,7 @@
   ],
   [
    "trails-ii-clip.mp4",
-   14.5,
+   13.267,
    1.29,
    [
     [
@@ -109,8 +114,8 @@
   ],
   [
    "trails-ii-clip.mp4",
-   16.067,
-   2.78,
+   14.833,
+   2.8,
    [
     [
      0.0,
@@ -122,10 +127,10 @@
  "lines": [
   [
    0,
-   2,
+   4,
    [
     [
-     "وكشف لمجلة Famitsu\nأن قصته تسير في مسار واحد.",
+     "وكشف لمجلة Famitsu أن قصته تسير في مسار\nواحد. وبعده تكتمل 90 بالمئة من سلسلة Trails.",
      {
       "size": 44
      }
@@ -133,19 +138,7 @@
    ]
   ],
   [
-   3,
    5,
-   [
-    [
-     "وبعده تكتمل 90 بالمئة\nمن سلسلة Trails.",
-     {
-      "size": 44
-     }
-    ]
-   ]
-  ],
-  [
-   6,
    8,
    [
     [
@@ -232,38 +225,45 @@
   "picture matches the lines": "first game, labelled",
   "no graphic content in any shot": "yes: frame sheets viewed"
  },
+ "distinct_pictures": 0,
+ "rerender": {
+  "reason": "server fault",
+  "note": "the end-slate block put the new game's still under the first-game credit; clip padded so no shot sits in the tail"
+ },
  "text_fit": {
   "fitted": true,
-  "result": "pass"
+  "result": "fixed"
  },
  "stations": {
   "text_fit": {
-   "result": "pass",
-   "at": "2026-12-24T03:28:16Z"
+   "result": "fixed",
+   "at": "2026-12-24T03:41:06Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line"
   },
   "sound": {
    "result": "pass",
-   "at": "2026-12-24T03:31:21Z"
+   "at": "2026-12-24T03:41:08Z"
   },
   "assets": {
    "result": "pass",
-   "at": "2026-12-24T03:31:21Z"
+   "at": "2026-12-24T03:41:08Z"
   }
  },
  "stations_log": [
   {
-   "result": "pass",
-   "at": "2026-12-24T03:28:16Z",
+   "result": "fixed",
+   "at": "2026-12-24T03:41:06Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line",
    "station": "text_fit"
   },
   {
    "result": "pass",
-   "at": "2026-12-24T03:31:21Z",
+   "at": "2026-12-24T03:41:08Z",
    "station": "sound"
   },
   {
    "result": "pass",
-   "at": "2026-12-24T03:31:21Z",
+   "at": "2026-12-24T03:41:08Z",
    "station": "assets"
   }
  ],
@@ -273,7 +273,6 @@
    "what": ""
   }
  ],
- "distinct_pictures": 0,
  "freshness": {
   "assets": [
    {

@@ -1,6 +1,6 @@
 {
  "name": "trails-ii-falcom-ceo-direct",
- "out": "cards/2026-12/trails-ii-falcom-ceo-direct-reel-v1.mp4",
+ "out": "cards/2026-12/trails-ii-falcom-ceo-direct-reel-v2.mp4",
  "verdict": "pass",
  "warnings": [
   {
@@ -25,33 +25,19 @@
   },
   {
    "stage": "frames",
-   "detail": "shot 1: trails-ii-clip.mp4 at 1.0 s: soft or blurred (2.1); no clean moment among 0 candidates, kept"
+   "detail": "shot 8: trails-ii-clip.mp4 at 14.833 s: soft or blurred (3.6); no clean moment among 4 candidates, kept"
   },
   {
-   "stage": "frames",
-   "detail": "shot 4: trails-ii-clip.mp4 at 8.0 s: soft or blurred (2.8); no clean moment among 0 candidates, kept"
-  },
-  {
-   "stage": "frames",
-   "detail": "shot 8: trails-ii-clip.mp4 at 16.067 s: soft or blurred (3.6); no clean moment among 0 candidates, kept"
-  },
-  {
-   "stage": "lifeless",
-   "detail": "lifeless score 44.6 (still_share 0.565, longest still 4.6 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
+   "stage": "reading",
+   "detail": "lines too fast to read; add related footage or move the line:\n  \"وموعد صدوره في اليابان خلال 2027،…\" 4.9s of 5.1s"
   }
  ],
  "ladder": [
   {
    "kind": "picture",
-   "slot": 1,
-   "step": "frames",
-   "why": "kept: soft or blurred (2.1)"
-  },
-  {
-   "kind": "picture",
    "slot": 4,
    "step": "frames",
-   "why": "kept: soft or blurred (2.8)"
+   "why": "moved to trails-ii-clip.mp4 at 20.67 s (soft or blurred (2.8))"
   },
   {
    "kind": "picture",
@@ -62,57 +48,27 @@
   {
    "kind": "picture",
    "slot": 4,
-   "step": "c",
-   "why": "blocked (end slate): the official still trails-ii-art.jpg with slow motion"
-  },
-  {
-   "kind": "picture",
-   "slot": 5,
-   "step": "c",
-   "why": "blocked (end slate): the official still trails-ii-art.jpg with slow motion"
-  },
-  {
-   "kind": "picture",
-   "slot": 6,
-   "step": "c",
-   "why": "blocked (end slate): the official still trails-ii-art.jpg with slow motion"
-  },
-  {
-   "kind": "picture",
-   "slot": 7,
-   "step": "c",
-   "why": "blocked (end slate): the official still trails-ii-art.jpg with slow motion"
-  },
-  {
-   "kind": "picture",
-   "slot": 8,
-   "step": "c",
-   "why": "blocked (end slate): the official still trails-ii-art.jpg with slow motion"
-  },
-  {
-   "kind": "text",
-   "slot": "line 3",
    "step": "a",
-   "why": "4.5 s of 5.1 s: shot 8 lengthened by 0.72 s"
+   "why": "blocked (end slate): moved to trails-ii-clip.mp4 at 18.3 s (evenly spaced)"
   }
  ],
- "job_to_pass_min": 5.9,
- "at": "2026-12-24T03:36:07Z",
+ "job_to_pass_min": 7.3,
+ "at": "2026-12-24T03:47:18Z",
  "findings": [],
  "notes": [
-  "length 16.1 s before the end card (target 12 to 20 s)",
+  "length 14.5 s before the end card (target 12 to 20 s)",
   "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
-  "render_job: lifeless: {\"score\": 44.6, \"still_share\": 0.565, \"longest_still\": 4.6, \"cuts_per_10s\": 2.94, \"held_under_text\": 0.0, \"secs\": 17.0, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}",
+  "render_job: lifeless: {\"score\": 8.1, \"still_share\": 0.097, \"longest_still\": 0.9, \"cuts_per_10s\": 5.19, \"held_under_text\": 0.0, \"secs\": 15.4, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}",
   "estimate: headline: 3 lines: the live path sets three lines at 60 px (estimate)"
  ],
  "autofixed": [
   {
    "where": "shot 7",
    "rule": "shot_timing",
-   "what": "trimmed to 1.29 s, the clean part before the scene cut at 15.83 s",
+   "what": "trimmed to 1.29 s, the clean part before the scene cut at 14.60 s",
    "before": [
     "trails-ii-clip.mp4",
-    14.5,
+    13.267,
     1.567,
     [
      [
@@ -123,7 +79,7 @@
    ],
    "after": [
     "trails-ii-clip.mp4",
-    14.5,
+    13.267,
     1.29,
     [
      [
@@ -134,20 +90,18 @@
    ]
   },
   {
-   "where": "shot 8",
+   "where": "shot 7",
    "rule": "fill",
-   "what": "lengthened 2.50 to 2.78 s to keep the time shot 7 gave up",
-   "before": 2.5,
-   "after": 2.78
+   "what": "0.28 s shorter in all: no neighbouring shot stays clean with the time"
   },
   {
-   "where": "shot 1",
-   "rule": "subject_cut",
-   "what": "focus [[0.0, 0.5]] to 0.68: the subject stays inside the window",
+   "where": "shot 6",
+   "rule": "subject_drift",
+   "what": "trimmed to 1.30 s, its longest safe length before the subject leaves the 9:16 window",
    "before": [
     "trails-ii-clip.mp4",
-    1.0,
-    2.267,
+    11.767,
+    1.5,
     [
      [
       0.0,
@@ -157,17 +111,27 @@
    ],
    "after": [
     "trails-ii-clip.mp4",
-    1.0,
-    2.267,
-    0.68
+    11.767,
+    1.3,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
    ]
+  },
+  {
+   "where": "shot 6",
+   "rule": "fill",
+   "what": "0.20 s shorter in all: no neighbouring shot stays clean with the time"
   }
  ],
- "job_sha": "98fd5017fce123c9fecc655c3bf2755f027eaba1",
- "dispatches": 2,
+ "job_sha": "eeaf76ec478eee9609ea1747fc2336d997d270ed",
+ "dispatches": 3,
  "source_summary": {
   "min_height": 1080,
-  "max_zoom": 1.78,
+  "max_zoom": 0.56,
   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
   "max_fill_zoom": 1.78,
   "lowbit_shots": 0
@@ -191,14 +155,13 @@
  "job_path": "jobs/done/trails-ii-falcom-ceo-direct.json",
  "stage_minutes": {
   "queue": 0.03,
-  "setup": 0.12,
-  "fetch": 0.09,
-  "shots": 0.5,
-  "checks": 1.18,
-  "render": 2.52,
-  "after": 0.37,
-  "upload": 0.07,
-  "job": 4.67
+  "setup": 0.13,
+  "fetch": 0.08,
+  "shots": 0.73,
+  "checks": 1.81,
+  "render": 2.75,
+  "after": 0.68,
+  "job": 6.05
  },
  "job_after_autofix": {
   "name": "trails-ii-falcom-ceo-direct",
@@ -209,11 +172,11 @@
   "story_class": "news",
   "built_by": "production-2",
   "render_lane": "server",
-  "out": "cards/2026-12/trails-ii-falcom-ceo-direct-reel-v1.mp4",
+  "out": "cards/2026-12/trails-ii-falcom-ceo-direct-reel-v2.mp4",
   "footage": [
    {
     "file": "trails-ii-clip.mp4",
-    "repo": "live/2026-12-24/trails-ii-falcom-clip.mp4",
+    "repo": "live/2026-12-24/trails-ii-falcom-clip2.mp4",
     "own_trailer": true,
     "note": "clean stretches of the official Steam launch trailer of Trails beyond the Horizon (the first game), app 3316940"
    },
@@ -240,12 +203,17 @@
    [
     "trails-ii-clip.mp4",
     1.0,
-    2.267,
-    0.68
+    1.033,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
    ],
    [
     "trails-ii-clip.mp4",
-    3.267,
+    2.033,
     2.633,
     [
      [
@@ -256,7 +224,7 @@
    ],
    [
     "trails-ii-clip.mp4",
-    5.9,
+    4.667,
     2.1,
     [
      [
@@ -267,7 +235,7 @@
    ],
    [
     "trails-ii-clip.mp4",
-    8.0,
+    6.767,
     2.5,
     [
      [
@@ -278,7 +246,7 @@
    ],
    [
     "trails-ii-clip.mp4",
-    10.5,
+    9.267,
     2.5,
     [
      [
@@ -289,8 +257,8 @@
    ],
    [
     "trails-ii-clip.mp4",
-    13.0,
-    1.5,
+    11.767,
+    1.3,
     [
      [
       0.0,
@@ -300,7 +268,7 @@
    ],
    [
     "trails-ii-clip.mp4",
-    14.5,
+    13.267,
     1.29,
     [
      [
@@ -311,8 +279,8 @@
    ],
    [
     "trails-ii-clip.mp4",
-    16.067,
-    2.78,
+    14.833,
+    2.8,
     [
      [
       0.0,
@@ -324,10 +292,10 @@
   "lines": [
    [
     0,
-    2,
+    4,
     [
      [
-      "وكشف لمجلة Famitsu\nأن قصته تسير في مسار واحد.",
+      "وكشف لمجلة Famitsu أن قصته تسير في مسار\nواحد. وبعده تكتمل 90 بالمئة من سلسلة Trails.",
       {
        "size": 44
       }
@@ -335,19 +303,7 @@
     ]
    ],
    [
-    3,
     5,
-    [
-     [
-      "وبعده تكتمل 90 بالمئة\nمن سلسلة Trails.",
-      {
-       "size": 44
-      }
-     ]
-    ]
-   ],
-   [
-    6,
     8,
     [
      [
@@ -434,38 +390,45 @@
    "picture matches the lines": "first game, labelled",
    "no graphic content in any shot": "yes: frame sheets viewed"
   },
+  "distinct_pictures": 0,
+  "rerender": {
+   "reason": "server fault",
+   "note": "the end-slate block put the new game's still under the first-game credit; clip padded so no shot sits in the tail"
+  },
   "text_fit": {
    "fitted": true,
-   "result": "pass"
+   "result": "fixed"
   },
   "stations": {
    "text_fit": {
-    "result": "pass",
-    "at": "2026-12-24T03:28:16Z"
+    "result": "fixed",
+    "at": "2026-12-24T03:41:06Z",
+    "what": "lines 1-3: reading time: two whole clauses share one line"
    },
    "sound": {
     "result": "pass",
-    "at": "2026-12-24T03:31:21Z"
+    "at": "2026-12-24T03:41:08Z"
    },
    "assets": {
     "result": "pass",
-    "at": "2026-12-24T03:31:21Z"
+    "at": "2026-12-24T03:41:08Z"
    }
   },
   "stations_log": [
    {
-    "result": "pass",
-    "at": "2026-12-24T03:28:16Z",
+    "result": "fixed",
+    "at": "2026-12-24T03:41:06Z",
+    "what": "lines 1-3: reading time: two whole clauses share one line",
     "station": "text_fit"
    },
    {
     "result": "pass",
-    "at": "2026-12-24T03:31:21Z",
+    "at": "2026-12-24T03:41:08Z",
     "station": "sound"
    },
    {
     "result": "pass",
-    "at": "2026-12-24T03:31:21Z",
+    "at": "2026-12-24T03:41:08Z",
     "station": "assets"
    }
   ],
@@ -475,7 +438,6 @@
     "what": ""
    }
   ],
-  "distinct_pictures": 0,
   "freshness": {
    "assets": [
     {
