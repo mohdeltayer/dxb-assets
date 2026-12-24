@@ -4182,6 +4182,11 @@ if __name__ == '__main__':
         ph = buildgate.person_hard(path, job)   # people stories show the person: a hard stop (Mohammad, 6 Dec 2026)
         if ph:
             raise SystemExit('render_job: ' + ' | '.join(ph))
+        if job.get('hook_first') is not None:   # a hook-first text that does not fit stops here, before any footage
+            import hookfirst as HF_
+            hp = HF_.problems(job)
+            if hp:
+                raise SystemExit('render_job: ' + ' | '.join(f'{f}: «{x}»: {w}' for f, x, w in hp))
     if job.get('full_trailer') and step in ('check', 'text'):   # full-trailer mode: the text check is its own
         import fulltrailer as FT_
         bad = FT_.latin_first(job)
@@ -4235,6 +4240,9 @@ if __name__ == '__main__':
             for e in [e for e in errs if not SG_.text_hard(e)]:
                 SG_.warn('text', f"{e.get('where')}: {e.get('rule')}: {e.get('text') or ''} {e.get('detail') or e.get('fix') or ''}".strip())
             errs = [e for e in errs if SG_.text_hard(e)]
+        if job.get('hook_first') is not None:
+            import hookfirst as HF_
+            errs += [{'where': f, 'rule': 'hook_first', 'text': x, 'fix': w, 'detail': w} for f, x, w in HF_.problems(job)]
         if '--json' in sys.argv[3:]:
             out = sys.argv[sys.argv.index('--json') + 1]
             json.dump({'job': job.get('name'), 'ok': not errs, 'problems': errs}, open(out, 'w', encoding='utf-8'),

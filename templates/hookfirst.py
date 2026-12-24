@@ -1,5 +1,7 @@
-"""Hook-first opening (Mohammad, 22 Dec 2026, inbox card adv-20261222-to-p1-cover-hook-first). SAMPLES ONLY: nothing
-uses it unless a job carries "hook_first"; without that key every cover is today's cover, unchanged.
+"""Hook-first opening (Mohammad, 22 Dec 2026, inbox card adv-20261222-to-p1-cover-hook-first). Nothing
+uses it unless a job carries "hook_first"; without that key every cover is today's cover, unchanged. A 10-Reel test was
+approved on 24 Dec 2026 (card prod-20261224-hookfirst-plan). The copy edit reads both texts (copyedit.texts), and
+problems() stops a text that does not fit at the copy edit (estimate) and before the render (the real font).
 
 job["hook_first"] = {"block": "فيلم Zelda", "line": "أول عرض رسمي", "line_at": "above" | "below" (default),
                      "shade": "foot" for a bright picture (default: the soft band)}
@@ -23,6 +25,52 @@ RISE = 60
 def spec(job):
     v = job.get('hook_first') if isinstance(job, dict) else None
     return v if isinstance(v, dict) and v.get('block') else None
+
+
+# Without the Dubai font (a desk session): each character counts 1 and each Latin letter 0.3 more, as textfit._hook_row_ok
+# weighs them. «إضافة Echoes of Spencer» is 27.5 and just fits at 72 px on the server (23 Dec 2026), so the estimate stops
+# only what is clearly too long; the server measures with the font before it fetches any footage.
+EST_BLOCK, EST_LINE = 28.0, 36.0
+
+
+def _weight(t):
+    return len(t) + 0.3 * sum(c.isascii() and c.isalpha() for c in t)
+
+
+def problems(job):
+    """[(field, text, why)] for the two hook-first texts; [] without the key. Exact with the Dubai font, else the estimate."""
+    v = job.get('hook_first') if isinstance(job, dict) else None
+    if v is None:
+        return []
+    if not isinstance(v, dict):
+        return [('hook_first_block', str(v), 'hook_first must be {"block", "line"}')]
+    block, line = (v.get(k) if isinstance(v.get(k), str) else '' for k in ('block', 'line'))
+    block, line = block.strip(), line.strip()
+    out = []
+    if not block:
+        out.append(('hook_first_block', '', 'the block is empty: name the new thing in the story'))
+    if not line:
+        out.append(('hook_first_line', '', 'the line is empty: give its one fact'))
+    for f, t in (('hook_first_block', block), ('hook_first_line', line)):
+        if '\n' in t:
+            out.append((f, t, 'one line only: remove the line break'))
+        elif t and not '\u0600' <= t.lstrip('«"“\u200f')[:1] <= '\u06ff':
+            out.append((f, t, 'it must open on an Arabic word'))
+    if out:
+        return out
+    try:
+        layout(job)
+        return []
+    except ValueError as e:
+        return [('hook_first_line' if f'«{line}»' in str(e) or line in str(e) else 'hook_first_block',
+                 line if line in str(e) else block, str(e))]
+    except (ImportError, OSError):                          # no font or no drawing library here: the estimate
+        pass
+    for f, t, top in (('hook_first_block', block, EST_BLOCK), ('hook_first_line', line, EST_LINE)):
+        if _weight(t) > top:
+            out.append((f, t, f'too long for one line (about {_weight(t):.0f}, limit {top:.0f}): use a shorter name or '
+                              'fact, or leave hook_first out'))
+    return out
 
 
 def ease(u):

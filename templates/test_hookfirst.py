@@ -78,5 +78,38 @@ class HookFirst(unittest.TestCase):
             HF.layout(dict(self.J, hook_first={'block': 'Zelda فيلم'}))
 
 
+class TwoChecks(unittest.TestCase):
+    """24 Dec 2026: the copy edit reads both texts, and a text that does not fit is caught before the render."""
+    OK = {'block': 'توسعة Steelslayer', 'line': 'مجانًا في 2027'}
+
+    def bad(self, **k):
+        return [f for f, _, _ in HF.problems({'label': 'رسمي', 'hook_first': dict(self.OK, **k)})]
+
+    def test_problems(self):
+        self.assertEqual(HF.problems({'headline': 'x'}), [])
+        self.assertEqual(self.bad(), [])
+        self.assertEqual(self.bad(block='توسعة Dragon Quest Monsters The Withered World'), ['hook_first_block'])
+        self.assertEqual(self.bad(line='متوفرة مجانًا لكل اللاعبين على جميع المنصات يوم 14 فبراير 2027'), ['hook_first_line'])
+        self.assertEqual(self.bad(block='Steelslayer'), ['hook_first_block'])
+        self.assertEqual(self.bad(line=''), ['hook_first_line'])
+        self.assertTrue(HF.problems({'hook_first': 'توسعة'}))
+
+    def test_the_estimate_without_the_font(self):
+        import unittest.mock as M
+        with M.patch.object(HF, 'layout', side_effect=FileNotFoundError('no font')):
+            self.assertEqual(self.bad(), [])
+            self.assertEqual(self.bad(block='إضافة Echoes of Spencer', line='في Resident Evil يوم 19 مارس'), [])
+            self.assertEqual(self.bad(block='توسعة Dragon Quest Monsters The Withered World'), ['hook_first_block'])
+
+    def test_the_copy_edit_reads_both(self):
+        import copyedit as CE
+        j = {'headline': 'خبر', 'label': 'رسمي'}
+        a, b = CE.texts(j, {}), CE.texts(dict(j, hook_first=self.OK), {})
+        self.assertNotIn('hook_first_block', a)
+        self.assertEqual((b['hook_first_block'], b['hook_first_line']), (self.OK['block'], self.OK['line']))
+        c = CE.texts(dict(j, hook_first=dict(self.OK, line='مجانًا في 2028')), {})
+        self.assertNotEqual(CE.text_hash(b), CE.text_hash(c))      # a changed word needs a new approval
+
+
 if __name__ == '__main__':
     unittest.main()
