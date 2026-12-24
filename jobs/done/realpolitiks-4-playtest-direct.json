@@ -7,7 +7,7 @@
  "story_class": "news",
  "built_by": "production-2",
  "render_lane": "server",
- "out": "cards/2026-12/realpolitiks-4-playtest-direct-reel-v1.mp4",
+ "out": "cards/2026-12/realpolitiks-4-playtest-direct-reel-v3.mp4",
  "footage": [
   {
    "file": "realpolitiks-4-playtest-direct-trailer.mp4",
@@ -16,6 +16,13 @@
    "seconds": 69,
    "start": 0,
    "own_trailer": true
+  },
+  {
+   "file": "rp-cover.jpg",
+   "repo": "live/2026-12-24/realpolitiks-4-cover-art.jpg",
+   "kind": "keyart",
+   "subject": true,
+   "note": "cut from the official Steam library hero"
   }
  ],
  "shots": [
@@ -184,7 +191,8 @@
  "showcase_reason": "default layout: opening card, then the trailer at 16:9 with the text in the bands",
  "max_zoom": 2.0,
  "opener": {
-  "auto": true
+  "auto": true,
+  "focus": 0.5
  },
  "game_footage": false,
  "decision_log": {
@@ -246,5 +254,10 @@
   "latest_release": null,
   "actions": [],
   "secs": 0.3
+ },
+ "event_art": "rp-cover.jpg",
+ "rerender": {
+  "reason": "cover failed the cover check",
+  "note": "official art with faces as the cover; cover-only left the old cover playing after the new one"
  }
 }
