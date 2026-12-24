@@ -293,7 +293,7 @@ def hw_clip(hw, title, week_label, accent, bg, out, secs=8.0, hold=1.2, count=2.
                 cc = c.copy(); cc.putalpha(c.getchannel('A').point(lambda v: int(v * a))); fr.alpha_composite(cc)
         chg = _ease2((t - hold - count) / 0.4)
         for h in sorted(hw, key=lambda h: ys[h['name']], reverse=True):   # the row moving up draws on top
-            life = h['life'] - h['week'] + cur[h['name']]
+            life = h['life'] - h['week'] * (1 - k)   # opens on last week's total (life less this week), counts to life
             row = _hw_row(h, cur[h['name']], round(life), cur[h['name']] / top, chg, plates[h['name']])
             fr.alpha_composite(row, (L, int(round(ys[h['name']]))))
         proc.stdin.write(fr.convert('RGB').tobytes())
