@@ -47,12 +47,7 @@
    "winterfest.mp4",
    37.8,
    2.3,
-   [
-    [
-     0.0,
-     0.5
-    ]
-   ]
+   0.21
   ],
   [
    "winterfest.mp4",
@@ -89,7 +84,7 @@
   ],
   [
    "winterfest.mp4",
-   96.2,
+   97.2,
    2.3,
    [
     [
@@ -283,5 +278,46 @@
    96.2,
    "the trailer shown whole"
   ]
- ]
+ ],
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "stations": {
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-24T19:22:56Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-24T19:22:56Z"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "pass",
+   "at": "2026-12-24T19:22:56Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-24T19:22:56Z",
+   "station": "assets"
+  }
+ ],
+ "freshness": {
+  "assets": [
+   {
+    "file": "winterfest.mp4",
+    "kind": "video",
+    "date": "2026-12-12",
+    "how": "dated url"
+   }
+  ],
+  "latest_release": null,
+  "actions": [],
+  "secs": 0.0
+ }
 }
