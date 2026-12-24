@@ -13741,13 +13741,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-24T21:05:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-24T21:05:00+04:00 (was: building)",
-  "since": "2026-12-24T15:45:37Z",
+  "note": "quick live 2026-12-24T17:11:55Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-24T17:11:55Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-24T17:11:55Z",
+  "quick_at": "2026-12-24T17:11:55Z",
+  "since": "2026-12-24T17:11:55Z",
   "slot": "2026-12-24T21:05:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-24-rust-chrome-extensions-steal-steam": {
   "commission": "quick",
