@@ -89,7 +89,7 @@
   [
    "muramasa-announcement.mp4",
    35.2,
-   1.2,
+   1.8,
    [
     [
      0.0,
@@ -100,7 +100,7 @@
   [
    "muramasa-announcement.mp4",
    24.8,
-   3.0,
+   2.4,
    [
     [
      0.0,
@@ -159,7 +159,7 @@
   ]
  ],
  "spoken": "تجمع النسخة Muramasa Rebirth مع إضافة Genroku Legends. ومن أبطالها الستة Kisuke، وقد عرضت Marvelous أسلوب لعبه. وقصة كل بطل من الستة مستقلة عن قصص الآخرين.",
- "headline": "لعبة Muramasa\nتصل يوم 4 فبراير",
+ "headline": "لعبة Muramasa\nستصدر يوم 4 فبراير",
  "label": "رسمي",
  "chip": "رسمي",
  "game": "Muramasa: Revenant Blades",
@@ -177,7 +177,7 @@
  "hook_short": "لعبة Muramasa\nيوم 4 فبراير",
  "opener_hook": "لعبة Muramasa\nيوم 4 فبراير",
  "texts": {
-  "instagram": "رسمي: لعبة Muramasa: Revenant Blades تصل يوم 4 فبراير 2027\n\nتجمع النسخة الجديدة من Vanillaware لعبة Muramasa Rebirth وإضافة Genroku Legends لأول مرة، وفيها ستة أبطال لكل منهم قصته. وقد عرضت Marvelous USA أسلوب لعب Kisuke في النمط الكلاسيكي.\n\nالمصدر: Steam و Marvelous USA\n\n#ألعاب #أخبار_الألعاب #Muramasa",
+  "instagram": "رسمي: لعبة Muramasa: Revenant Blades ستصدر يوم 4 فبراير 2027\n\nتجمع النسخة الجديدة من Vanillaware لعبة Muramasa Rebirth وإضافة Genroku Legends لأول مرة، وفيها ستة أبطال لكل منهم قصته. وقد عرضت Marvelous USA أسلوب لعب Kisuke في النمط الكلاسيكي.\n\nالمصدر: Steam و Marvelous USA\n\n#ألعاب #أخبار_الألعاب #Muramasa",
   "x": "رسمي: تصدر Muramasa: Revenant Blades يوم 4 فبراير 2027، وتجمع Muramasa Rebirth وإضافة Genroku Legends. وقد عرضت Marvelous USA أسلوب لعب Kisuke، أحد أبطالها الستة.",
   "threads": "رسمي: تصدر Muramasa: Revenant Blades يوم 4 فبراير 2027، وتجمع Muramasa Rebirth وإضافة Genroku Legends. وقد عرضت Marvelous USA أسلوب لعب Kisuke، أحد أبطالها الستة.\n\nالمصدر: Steam و Marvelous USA\nhttps://store.steampowered.com/app/4253770/",
   "reel_x": "رسمي: يقف Kisuke بين أبطال Muramasa: Revenant Blades الستة، وتصدر اللعبة يوم 4 فبراير 2027.",
@@ -192,8 +192,8 @@
  "cut": false,
  "track": "bed",
  "bed_reason": "the trailer is cut across several shots under story lines",
- "jingle": "launch",
- "sound": "launch",
+ "jingle": "neon",
+ "sound": "neon",
  "layout": "showcase",
  "showcase_bg": "blur",
  "showcase_fit": "full",
@@ -316,5 +316,61 @@
   "new": "Kisuke's gameplay and the 4 February date",
   "cover": "(b) a frame of the official Steam announcement trailer: Kisuke's art",
   "beats": "Kisuke, combat, heroes"
+ },
+ "text_fit": {
+  "fitted": true,
+  "result": "fixed"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fixed",
+   "at": "2026-12-24T06:45:36Z",
+   "what": "«تصل» -> «ستصدر» (glossary: Release verbs)"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-24T06:45:38Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-24T06:45:38Z"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fixed",
+   "at": "2026-12-24T06:45:36Z",
+   "what": "«تصل» -> «ستصدر» (glossary: Release verbs)",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-24T06:45:38Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-24T06:45:38Z",
+   "station": "assets"
+  }
+ ],
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "freshness": {
+  "assets": [
+   {
+    "file": "muramasa-announcement.mp4",
+    "kind": "video",
+    "date": "2024-08-11",
+    "how": "dated url"
+   }
+  ],
+  "latest_release": "2027-02-04",
+  "actions": [],
+  "secs": 0.5
  }
 }
