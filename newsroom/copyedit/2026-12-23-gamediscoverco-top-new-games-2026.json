@@ -19,14 +19,57 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-24T22:43:53Z",
+   "by": "a5ef849c236ebfa05",
+   "hash_read": "b64bda7f6a7246b9063731ddb9e8d857d6d3bdf925d653b4c0da2fd85759f8dd",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "unsupported",
+     "field": "headline",
+     "text": "تتصدر Forza Horizon 6\nإيرادات Steam لعام 2026",
+     "why": "النص يُفهم منه أن اللعبة الأولى في إيرادات Steam كلها لعام 2026، والمصدر يحصر الترتيب في الألعاب الجديدة المدفوعة ويذكر أن أموالًا كثيرة تذهب إلى ألعاب أقدم."
+    },
+    {
+     "kind": "unsupported",
+     "field": "opener_hook",
+     "text": "تتصدر Forza Horizon\nإيرادات Steam 2026",
+     "why": "النص يُفهم منه أن اللعبة الأولى في إيرادات Steam كلها لعام 2026، والمصدر يحصر الترتيب في الألعاب الجديدة المدفوعة ويذكر أن أموالًا كثيرة تذهب إلى ألعاب أقدم."
+    },
+    {
+     "kind": "unsupported",
+     "field": "hook",
+     "text": "تتصدر Forza Horizon\nإيرادات Steam 2026",
+     "why": "النص يُفهم منه أن اللعبة الأولى في إيرادات Steam كلها لعام 2026، والمصدر يحصر الترتيب في الألعاب الجديدة المدفوعة ويذكر أن أموالًا كثيرة تذهب إلى ألعاب أقدم."
+    },
+    {
+     "kind": "unsupported",
+     "field": "hook_short",
+     "text": "تتصدر Forza Horizon\nإيرادات Steam 2026",
+     "why": "النص يُفهم منه أن اللعبة الأولى في إيرادات Steam كلها لعام 2026، والمصدر يحصر الترتيب في الألعاب الجديدة المدفوعة ويذكر أن أموالًا كثيرة تذهب إلى ألعاب أقدم."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-24T22:44:21Z",
+   "by": "aecd81b06345aa8ab",
+   "hash_read": "ad99638ee67e0ba1635bdf5f69d768145cd6715b23e975244639c70481257f7d",
+   "claims": 5,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
+ "event": "other",
  "approval": {
-  "id": "ce-2246a72b9cc6",
-  "hash": "2246a72b9cc6ca84db06bfd6333d295bedbe1c994381559d6c6f28e511242d43",
-  "at": "2026-12-24T22:22:13Z",
-  "by": "ab4c242c4b640f1a8",
-  "round": 2
- },
- "event": "other"
+  "id": "ce-ad99638ee67e",
+  "hash": "ad99638ee67e0ba1635bdf5f69d768145cd6715b23e975244639c70481257f7d",
+  "at": "2026-12-24T22:44:21Z",
+  "by": "aecd81b06345aa8ab",
+  "round": 4
+ }
 }
