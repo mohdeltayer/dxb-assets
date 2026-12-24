@@ -22,8 +22,8 @@
  "shots": [
   [
    "re-requiem-denuvo-removed-direct-pv1.mp4",
-   49.6,
-   2.6,
+   50.45,
+   1.75,
    [
     [
      0.0,
@@ -34,7 +34,7 @@
   [
    "re-requiem-denuvo-removed-direct-pv1.mp4",
    30.2,
-   2.4,
+   3.25,
    [
     [
      0.0,
@@ -159,7 +159,7 @@
   ]
  ],
  "spoken": "رُصد التغيير في سجلات SteamDB، وفق ما أورده موقع ShowGamer. ويأتي بعد نحو عشرة أشهر من صدور اللعبة. وسبق لكابكوم أن أزالت الحماية من عدة ألعاب بعد صدورها.",
- "headline": "Resident Evil Requiem\nبلا حماية Denuvo",
+ "headline": "لعبة Resident Evil Requiem\nبلا حماية Denuvo",
  "hook": "إزالة Denuvo من\nلعبة Requiem",
  "hook_short": "إزالة Denuvo من\nلعبة Requiem",
  "opener_hook": "إزالة Denuvo من\nلعبة Requiem",
@@ -225,8 +225,15 @@
  "stations": {
   "text_fit": {
    "result": "pass",
-   "at": "2026-12-24T07:31:09Z",
-   "what": "cover hook: no form fits two lines by the estimate; the cover's own font check decides"
+   "at": "2026-12-24T07:34:06Z"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-24T07:34:08Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-24T07:34:08Z"
   }
  },
  "stations_log": [
@@ -235,10 +242,44 @@
    "at": "2026-12-24T07:31:09Z",
    "what": "cover hook: no form fits two lines by the estimate; the cover's own font check decides",
    "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-24T07:34:06Z",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-24T07:34:08Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-24T07:34:08Z",
+   "station": "assets"
   }
  ],
  "rerender": {
   "reason": "text_fit",
   "note": "run 1 stopped at the text check: the cover hook did not fit two lines; shortened and read again by a new reader"
+ },
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "freshness": {
+  "assets": [
+   {
+    "file": "re-requiem-denuvo-removed-direct-pv1.mp4",
+    "kind": "video",
+    "date": "2025-06-20",
+    "how": "dated url"
+   }
+  ],
+  "latest_release": "2026-02-26",
+  "actions": [],
+  "secs": 0.5
  }
 }
