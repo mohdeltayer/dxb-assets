@@ -13762,6 +13762,9 @@
     "slot": "2026-12-24T21:05:00+04:00",
     "state": "published",
     "via": "buffer"
+   },
+   "story": {
+    "state": "published"
    }
   },
   "note": "quick live 2026-12-24T17:11:55Z (was: scheduled)",
@@ -13770,26 +13773,39 @@
     "kind": "quick",
     "published_at": "2026-12-24T17:11:55Z",
     "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2026-12-24T17:19:00Z"
    }
   ],
   "published_at": "2026-12-24T17:11:55Z",
   "quick_at": "2026-12-24T17:11:55Z",
   "since": "2026-12-24T17:11:55Z",
   "slot": "2026-12-24T21:05:00+04:00",
-  "state": "published"
+  "state": "published",
+  "story_at": "2026-12-24T17:19:00Z"
  },
  "2026-12-24-rust-chrome-extensions-steal-steam": {
   "commission": "reel",
   "forms": {
    "quick": {
     "slot": "2026-12-24T21:25:00+04:00",
-    "state": "scheduled"
+    "state": "published"
    }
   },
-  "note": "quick scheduled for 2026-12-24T21:25:00+04:00",
-  "since": "2026-12-24T17:09:57Z",
+  "note": "quick live 2026-12-24T17:25:12Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-24T17:25:12Z"
+   }
+  ],
+  "published_at": "2026-12-24T17:25:12Z",
+  "quick_at": "2026-12-24T17:25:12Z",
+  "since": "2026-12-24T17:25:12Z",
   "slot": "2026-12-24T21:25:00+04:00",
-  "state": "scheduled"
+  "state": "quick_out"
  },
  "2026-12-24-rust-plus-helper-extensions-steam-sessions": {
   "commission": "quick",
