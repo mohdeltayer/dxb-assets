@@ -10,14 +10,57 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-24T16:21:22Z",
+   "by": "a88294883de4e044e",
+   "hash_read": "45f298349f989774da8395e5334769dfbe068e2d5bb4b08f74e081d73317924d",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "opener_hook",
+     "text": "كُتبت نهاية FFVII\nدون Sephiroth",
+     "why": "«Remake» is missing, so the viewer takes this to be about the original Final Fantasy VII. The source says it only of FFVII Remake and separates it from the original game."
+    },
+    {
+     "kind": "meaning",
+     "field": "hook",
+     "text": "كُتبت نهاية FFVII\nدون Sephiroth",
+     "why": "Same: «Remake» is missing, so the claim moves to the original Final Fantasy VII."
+    },
+    {
+     "kind": "meaning",
+     "field": "hook_short",
+     "text": "كُتبت نهاية FFVII\nدون Sephiroth",
+     "why": "Same: «Remake» is missing, so the claim moves to the original Final Fantasy VII."
+    },
+    {
+     "kind": "name",
+     "field": "headline",
+     "text": "FF7 Remake",
+     "why": "this name is not in the source text (not cleared by the reader)"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-24T16:21:44Z",
+   "by": "a8732f752da68e0e8",
+   "hash_read": "45f298349f989774da8395e5334769dfbe068e2d5bb4b08f74e081d73317924d",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
+ "event": "interview",
  "approval": {
-  "id": "ce-ccc063717782",
-  "hash": "ccc063717782628dff886851fc6082e71e0ba4c114bcc19286951675618835e7",
-  "at": "2026-12-24T15:14:40Z",
-  "by": "sonnet-helper-singles",
-  "round": 1
- },
- "event": "interview"
+  "id": "ce-45f298349f98",
+  "hash": "45f298349f989774da8395e5334769dfbe068e2d5bb4b08f74e081d73317924d",
+  "at": "2026-12-24T16:21:44Z",
+  "by": "a8732f752da68e0e8",
+  "round": 3
+ }
 }
