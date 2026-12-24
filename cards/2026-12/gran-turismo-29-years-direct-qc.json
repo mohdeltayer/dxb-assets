@@ -1,0 +1,510 @@
+{
+ "name": "gran-turismo-29-years-direct",
+ "out": "cards/2026-12/gran-turismo-29-years-direct-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "no ledger search recorded: python3 newsroom/ledger.py find <words> --record 2026-12-24-gran-turismo-29th-anniversary"
+  },
+  {
+   "stage": "build gate",
+   "detail": "story file: \"footage\" missing"
+  },
+  {
+   "stage": "build gate",
+   "detail": "story file: \"subject_person\" is null or {\"name\", \"role\", \"photo_source\"} with all three filled"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 0: gt7-launch.mp4 at 4.0 s: a publisher slate or title card; source text: ESRB Mix gameplay and; source text: Mix gameplay and cinematics; no clean moment among 4 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 1: gt7-launch.mp4 at 9.6 s: source text: Mix game Internet connection; source text: Mix gameplay and cinematics; no clean moment among 4 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 2: gt7-launch.mp4 at 11.6 s: source text: POSITION LAP Gasparini net; source text: POSITION LAP Nishi Gasparini; source text: POSITION Lap Gasparini Kovanen; no clean moment among 4 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 4: gt7-launch.mp4 at 19.2 s: source text: POSITION FINAL Barroso Cabernet; source text: POSITION FINAL Eisenberg Barroso; no clean moment among 4 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 5: gt7-launch.mp4 at 13.4 s: source text: Menu Book Demio Touring; source text: POSITION FINAL LAP Poulain; source text: POSITION FINAL Poulain Osaka; no clean moment among 4 candidates, kept"
+  },
+  {
+   "stage": "length",
+   "detail": "length 10.0 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them; under 12 s fails: add a beat of footage"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 5,
+   "step": "a",
+   "why": "gt7-launch.mp4 at 13.4 s: moved off a repeated moment (respread)"
+  },
+  {
+   "kind": "picture",
+   "slot": 0,
+   "step": "frames",
+   "why": "kept: a publisher slate or title card; source text: ESRB Mix gameplay and; source text: Mix gameplay and cinematics"
+  },
+  {
+   "kind": "picture",
+   "slot": 1,
+   "step": "frames",
+   "why": "kept: source text: Mix game Internet connection; source text: Mix gameplay and cinematics"
+  },
+  {
+   "kind": "picture",
+   "slot": 2,
+   "step": "frames",
+   "why": "kept: source text: POSITION LAP Gasparini net; source text: POSITION LAP Nishi Gasparini; source text: POSITION Lap Gasparini Kovanen"
+  },
+  {
+   "kind": "picture",
+   "slot": 4,
+   "step": "frames",
+   "why": "kept: source text: POSITION FINAL Barroso Cabernet; source text: POSITION FINAL Eisenberg Barroso"
+  },
+  {
+   "kind": "picture",
+   "slot": 5,
+   "step": "frames",
+   "why": "kept: source text: Menu Book Demio Touring; source text: POSITION FINAL LAP Poulain; source text: POSITION FINAL Poulain Osaka"
+  },
+  {
+   "kind": "picture",
+   "slot": 4,
+   "step": "a",
+   "why": "blocked (end slate): moved to gt7-launch.mp4 at 6.42 s (evenly spaced)"
+  }
+ ],
+ "job_to_pass_min": 7.4,
+ "at": "2026-12-24T19:41:55Z",
+ "findings": [],
+ "notes": [
+  "length 10.0 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
+  "render_job: lifeless: {\"score\": 19.8, \"still_share\": 0.218, \"longest_still\": 2.4, \"cuts_per_10s\": 7.26, \"held_under_text\": 0.0, \"secs\": 12.4, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+ ],
+ "autofixed": [
+  {
+   "where": "shot 0",
+   "rule": "subject_cut",
+   "what": "focus [[0.0, 0.5]] to 0.95: the subject stays inside the window",
+   "before": [
+    "gt7-launch.mp4",
+    4.0,
+    1.8,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   "after": [
+    "gt7-launch.mp4",
+    4.0,
+    1.8,
+    0.95
+   ]
+  },
+  {
+   "where": "shot 5",
+   "rule": "subject_drift",
+   "what": "moved from 22.00 to 20.00 s, the nearest stretch of the same source with the subject inside",
+   "before": [
+    "gt7-launch.mp4",
+    22.0,
+    1.9,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   "after": [
+    "gt7-launch.mp4",
+    20.0,
+    1.9,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ]
+  }
+ ],
+ "job_sha": "979f51292bb1bc60792b6bc1a0f20ecfff41a253",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 720,
+  "max_zoom": 0.84,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": 2.67,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/gran-turismo-29-years-direct-look-1.jpg",
+  "cards/2026-12/gran-turismo-29-years-direct-look-2.jpg",
+  "cards/2026-12/gran-turismo-29-years-direct-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:neon (an anniversary piece, not a trailer; our bed)",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "pass",
+   "what": ""
+  }
+ },
+ "job_path": "jobs/done/gran-turismo-29-years-direct.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.12,
+  "fetch": 0.03,
+  "shots": 0.91,
+  "checks": 1.97,
+  "render": 2.95,
+  "after": 0.54,
+  "job": 6.4
+ },
+ "job_after_autofix": {
+  "story_class": "news",
+  "built_by": "production-2",
+  "render_lane": "server",
+  "theme": "spectacle",
+  "style": "lines",
+  "template": "trailer",
+  "skin": "house",
+  "cut": false,
+  "track": "bed",
+  "jingle": "neon",
+  "sound": "neon",
+  "layout": "showcase",
+  "showcase_bg": "blur",
+  "showcase_fit": "full",
+  "showcase_rows": 3,
+  "head_size": 76,
+  "story_blocks": true,
+  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+  "max_zoom": 2.0,
+  "kind_news": "news",
+  "name": "gran-turismo-29-years-direct",
+  "story": "2026-12-24-gran-turismo-29th-anniversary",
+  "footage_source": "https://www.playstation.com/en-us/games/gran-turismo-7/",
+  "out": "cards/2026-12/gran-turismo-29-years-direct-reel-v1.mp4",
+  "footage": [
+   {
+    "file": "gt7-launch.mp4",
+    "url": "https://vulcan.dl.playstation.net/img/rnd/202203/1405/bKIlh2vFlKiXkj8jGT1YRgZM.mp4",
+    "own_trailer": true
+   }
+  ],
+  "shots": [
+   [
+    "gt7-launch.mp4",
+    4.0,
+    1.8,
+    0.95
+   ],
+   [
+    "gt7-launch.mp4",
+    9.6,
+    1.8,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "gt7-launch.mp4",
+    11.6,
+    1.7,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "gt7-launch.mp4",
+    16.3,
+    2.2,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "gt7-launch.mp4",
+    19.2,
+    2.6,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "gt7-launch.mp4",
+    20.0,
+    1.9,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ]
+  ],
+  "lines": [
+   [
+    0,
+    3,
+    [
+     [
+      "صدرت أول لعبة Gran Turismo\nعام 1997.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ],
+   [
+    3,
+    6,
+    [
+     [
+      "وتجاوزت مبيعات السلسلة 100 مليون نسخة\nحتى 25 يونيو 2025.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    6,
+    "المصدر: Polyphony Digital · اللقطات: PlayStation",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ],
+  "spoken": "صدرت أول لعبة Gran Turismo عام 1997. وتجاوزت مبيعات السلسلة 100 مليون نسخة حتى 25 يونيو 2025.",
+  "headline": "سلسلة Gran Turismo\nتتم 29 عامًا",
+  "label": "رسمي",
+  "chip": "رسمي",
+  "game": "Gran Turismo",
+  "game_short": "Gran Turismo",
+  "game_key": "gran turismo",
+  "game_aliases": [
+   "Gran Turismo",
+   "Gran Turismo 7"
+  ],
+  "genre": [
+   "racing"
+  ],
+  "hook": "عمر Gran Turismo\nصار 29 عامًا",
+  "hook_short": "عمر Gran Turismo\nصار 29 عامًا",
+  "opener_hook": "عمر Gran Turismo\nصار 29 عامًا",
+  "texts": {
+   "instagram": "رسمي: سلسلة Gran Turismo تتم 29 عامًا\n\nصدرت أول لعبة في السلسلة عام 1997، وحتى 25 يونيو 2025 تجاوزت مبيعات السلسلة 100 مليون نسخة حول العالم، بحسب استوديو Polyphony Digital. وأحدث أجزائها الرئيسية Gran Turismo 7.\n\nالمصدر: Gran Turismo\n\n#ألعاب #أخبار_الألعاب #GranTurismo",
+   "x": "رسمي: تتم سلسلة Gran Turismo عامها الـ29 هذا الأسبوع، وقد تجاوزت مبيعاتها 100 مليون نسخة حول العالم حتى 25 يونيو 2025.",
+   "reel_x": "رسمي: تتم سلسلة Gran Turismo عامها الـ29 هذا الأسبوع، وقد تجاوزت مبيعاتها 100 مليون نسخة حول العالم حتى 25 يونيو 2025.",
+   "threads": "رسمي: تتم سلسلة Gran Turismo عامها الـ29 هذا الأسبوع، وقد تجاوزت مبيعاتها 100 مليون نسخة حول العالم حتى 25 يونيو 2025.\n\nالمصدر: Gran Turismo",
+   "reel_threads": "رسمي: تتم سلسلة Gran Turismo عامها الـ29 هذا الأسبوع، وقد تجاوزت مبيعاتها 100 مليون نسخة حول العالم حتى 25 يونيو 2025.\n\nالمصدر: Gran Turismo"
+  },
+  "source": "المصدر: Gran Turismo",
+  "date": "2026-12-24",
+  "opener": {
+   "auto": true,
+   "cover_footage": true,
+   "cover_at": [
+    [
+     "gt7-launch.mp4",
+     5.3
+    ]
+   ]
+  },
+  "game_footage": false,
+  "bed_reason": "an anniversary piece, not a trailer; our bed",
+  "reel_check": {
+   "source read and first report noted": "yes: official series news page",
+   "not already posted (ledger find)": "yes: new evergreen",
+   "angle before lines": "yes",
+   "footage first, official": "yes, PlayStation's GT7 launch trailer",
+   "credit on every clip": "yes",
+   "sound": "our bed",
+   "picture matches the lines": "the series' own official footage",
+   "no graphic content in any shot": "yes: frame sheet viewed, cars only"
+  },
+  "decision_log": {
+   "new": "the series turns 29 this week; 100 million sold",
+   "cover": "(c) a frame of PlayStation's official GT7 trailer: one race car whole, head on, clearly lit",
+   "beats": "the first release, then the sales total"
+  },
+  "cut_ok": [
+   [
+    "gt7-launch.mp4",
+    4.0,
+    "one stretch of the official trailer"
+   ],
+   [
+    "gt7-launch.mp4",
+    9.6,
+    "one stretch of the official trailer"
+   ],
+   [
+    "gt7-launch.mp4",
+    11.6,
+    "one stretch of the official trailer"
+   ],
+   [
+    "gt7-launch.mp4",
+    16.3,
+    "one stretch of the official trailer"
+   ],
+   [
+    "gt7-launch.mp4",
+    19.2,
+    "one stretch of the official trailer"
+   ],
+   [
+    "gt7-launch.mp4",
+    22.0,
+    "one stretch of the official trailer"
+   ]
+  ],
+  "frame_ok": [
+   [
+    "gt7-launch.mp4",
+    4.0,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "gt7-launch.mp4",
+    9.6,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "gt7-launch.mp4",
+    11.6,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "gt7-launch.mp4",
+    16.3,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "gt7-launch.mp4",
+    19.2,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "gt7-launch.mp4",
+    22.0,
+    "showcase layout shows the whole frame"
+   ]
+  ],
+  "letterbox_ok": [
+   [
+    "gt7-launch.mp4",
+    4.0,
+    "the trailer shown whole"
+   ],
+   [
+    "gt7-launch.mp4",
+    9.6,
+    "the trailer shown whole"
+   ],
+   [
+    "gt7-launch.mp4",
+    11.6,
+    "the trailer shown whole"
+   ],
+   [
+    "gt7-launch.mp4",
+    16.3,
+    "the trailer shown whole"
+   ],
+   [
+    "gt7-launch.mp4",
+    19.2,
+    "the trailer shown whole"
+   ],
+   [
+    "gt7-launch.mp4",
+    22.0,
+    "the trailer shown whole"
+   ]
+  ],
+  "subject_person": false,
+  "rerender": {
+   "reason": "broken video",
+   "note": "no video was made: the person-story gate read the anniversary wording as an age; subject_person false"
+  },
+  "sound_station": [
+   {
+    "result": "pass",
+    "what": ""
+   }
+  ],
+  "stations": {
+   "sound": {
+    "result": "pass",
+    "at": "2026-12-24T19:35:26Z"
+   },
+   "assets": {
+    "result": "pass",
+    "at": "2026-12-24T19:35:26Z"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "pass",
+    "at": "2026-12-24T19:35:26Z",
+    "station": "sound"
+   },
+   {
+    "result": "pass",
+    "at": "2026-12-24T19:35:26Z",
+    "station": "assets"
+   }
+  ],
+  "freshness": {
+   "assets": [
+    {
+     "file": "gt7-launch.mp4",
+     "kind": "video",
+     "date": "2022-03-14",
+     "how": "last-modified"
+    }
+   ],
+   "latest_release": null,
+   "actions": [],
+   "secs": 0.1
+  }
+ }
+}

@@ -35,12 +35,7 @@
    "gt7-launch.mp4",
    4.0,
    1.8,
-   [
-    [
-     0.0,
-     0.5
-    ]
-   ]
+   0.95
   ],
   [
    "gt7-launch.mp4",
@@ -88,7 +83,7 @@
   ],
   [
    "gt7-launch.mp4",
-   22.0,
+   20.0,
    1.9,
    [
     [
@@ -288,5 +283,46 @@
  "rerender": {
   "reason": "broken video",
   "note": "no video was made: the person-story gate read the anniversary wording as an age; subject_person false"
+ },
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "stations": {
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-24T19:35:26Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-24T19:35:26Z"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "pass",
+   "at": "2026-12-24T19:35:26Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-24T19:35:26Z",
+   "station": "assets"
+  }
+ ],
+ "freshness": {
+  "assets": [
+   {
+    "file": "gt7-launch.mp4",
+    "kind": "video",
+    "date": "2022-03-14",
+    "how": "last-modified"
+   }
+  ],
+  "latest_release": null,
+  "actions": [],
+  "secs": 0.1
  }
 }
