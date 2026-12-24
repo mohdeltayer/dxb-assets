@@ -22,14 +22,14 @@
  "name": "tomb-raider-greece-gameplay-direct",
  "story": "2026-12-24-tomb-raider-greece-gameplay-game-informer",
  "footage_source": "steam:3558670",
- "out": "cards/2026-12/tomb-raider-greece-gameplay-direct-reel-v3.mp4",
+ "out": "cards/2026-12/tomb-raider-greece-gameplay-direct-reel-v4.mp4",
  "footage": [
   {
    "file": "tomb-raider-greece-gameplay-direct-fresh-tomb-raider-legacy-of-atlantis-story-tra.mp4",
    "steam": 3558670,
    "trailer": "Tomb Raider: Legacy of Atlantis Story Trailer",
    "start": 0,
-   "seconds": 78,
+   "seconds": 58,
    "published": "2027-07-08"
   },
   {
@@ -45,7 +45,7 @@
   [
    "tomb-raider-legacy-release-date-trailer.mp4",
    40.4,
-   2.4,
+   1.0,
    [
     [
      0.0,
@@ -57,12 +57,7 @@
    "tomb-raider-legacy-release-date-trailer.mp4",
    43.7,
    2.5,
-   [
-    [
-     0.0,
-     0.5
-    ]
-   ]
+   0.22
   ],
   [
    "tomb-raider-legacy-release-date-trailer.mp4",
@@ -110,8 +105,8 @@
   ],
   [
    "tomb-raider-legacy-release-date-trailer.mp4",
-   67.5,
-   2.0,
+   28.35,
+   2.4,
    [
     [
      0.0,
@@ -121,8 +116,8 @@
   ],
   [
    "tomb-raider-legacy-release-date-trailer.mp4",
-   73.0,
-   2.0,
+   11.85,
+   2.8,
    [
     [
      0.0,
@@ -247,12 +242,12 @@
   ],
   [
    "tomb-raider-legacy-release-date-trailer.mp4",
-   67.5,
+   28.35,
    "one stretch of the official trailer"
   ],
   [
    "tomb-raider-legacy-release-date-trailer.mp4",
-   73.0,
+   11.85,
    "one stretch of the official trailer"
   ]
  ],
@@ -289,12 +284,12 @@
   ],
   [
    "tomb-raider-legacy-release-date-trailer.mp4",
-   67.5,
+   28.35,
    "showcase layout shows the whole frame"
   ],
   [
    "tomb-raider-legacy-release-date-trailer.mp4",
-   73.0,
+   11.85,
    "showcase layout shows the whole frame"
   ]
  ],
@@ -331,12 +326,12 @@
   ],
   [
    "tomb-raider-legacy-release-date-trailer.mp4",
-   67.5,
+   28.35,
    "the trailer shown whole"
   ],
   [
    "tomb-raider-legacy-release-date-trailer.mp4",
-   73.0,
+   11.85,
    "the trailer shown whole"
   ]
  ],
@@ -349,6 +344,12 @@
  "freshness": {
   "assets": [
    {
+    "file": "tomb-raider-greece-gameplay-direct-fresh-tomb-raider-legacy-of-atlantis-story-tra.mp4",
+    "kind": "video",
+    "date": "2027-07-08",
+    "how": "published"
+   },
+   {
     "file": "tomb-raider-legacy-release-date-trailer.mp4",
     "kind": "video",
     "date": "2026-06-02",
@@ -356,35 +357,27 @@
    }
   ],
   "latest_release": "2027-02-12",
-  "actions": [
-   "newer official trailer first: «Tomb Raider: Legacy of Atlantis Story Trailer» (2027-07-08); older than the release (2027-02-12): tomb-raider-legacy-release-date-trailer.mp4"
-  ],
+  "actions": [],
   "secs": 0.5
  },
  "story_image": [
   "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/f8102228503c8ff00302ebb6e42caa462190ae50/live/2026-12-24/tomb-raider-lara-cover.jpg"
  ],
  "rerender": {
-  "reason": "final viewing",
-  "note": "footage is not the Greece level: said on screen; dark snow shots replaced"
- },
- "text_fit": {
-  "fitted": true,
-  "result": "fixed"
+  "reason": "black footage",
+  "note": "shots past 58 s drawn black in v3; all shots now inside 58 s. Not dispatched: three dispatches used"
  },
  "stations": {
-  "text_fit": {
-   "result": "fixed",
-   "at": "2026-12-24T14:55:54Z",
-   "what": "lines 1-2: rewrapped"
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-24T15:20:10Z"
   }
  },
  "stations_log": [
   {
-   "result": "fixed",
-   "at": "2026-12-24T14:55:54Z",
-   "what": "lines 1-2: rewrapped",
-   "station": "text_fit"
+   "result": "pass",
+   "at": "2026-12-24T15:20:10Z",
+   "station": "assets"
   }
  ]
 }

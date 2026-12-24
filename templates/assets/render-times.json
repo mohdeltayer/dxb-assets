@@ -402359,5 +402359,219 @@
   "sound": "bed:neon_c (the news is footage published by Game Informer, not this trailer, so our bed)",
   "footage": true,
   "upload_secs": 3.0
+ },
+ {
+  "name": "tomb-raider-greece-gameplay-direct-reel-v4.mp4",
+  "profile": "standard",
+  "at": "2026-12-24T15:24Z",
+  "stages": {
+   "checks": 4.3,
+   "montage": 28.9,
+   "text": 21.7,
+   "audio": 0.5,
+   "outro": 13.6
+  },
+  "total": 69.1,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-24T15:22Z",
+  "finished_at": "2026-12-24T15:24Z",
+  "render_min": 1.15,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "tomb-raider-legacy-release-date-trailer.mp4",
+    "start": 40.4,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.63,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 1,
+    "file": "tomb-raider-legacy-release-date-trailer.mp4",
+    "start": 43.7,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.63,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "tomb-raider-legacy-release-date-trailer.mp4",
+    "start": 48.25,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.63,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "tomb-raider-legacy-release-date-trailer.mp4",
+    "start": 49.5,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.63,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 4,
+    "file": "tomb-raider-legacy-release-date-trailer.mp4",
+    "start": 52.35,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.63,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 5,
+    "file": "tomb-raider-legacy-release-date-trailer.mp4",
+    "start": 53.9,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.63,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 6,
+    "file": "tomb-raider-legacy-release-date-trailer.mp4",
+    "start": 28.35,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.63,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 7,
+    "file": "tomb-raider-legacy-release-date-trailer.mp4",
+    "start": 11.85,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.63,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 0.56,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 1.78,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "key art",
+  "cover_rung": "1: story art",
+  "cover_art": "story image (official) https://raw.githubusercontent.com/mohdeltayer/dxb-assets/f8102228503c8ff00302ebb6e42caa462190ae50/live/2026-12-24/tomb-raider-lara-cover.jpg",
+  "cover_rule4": "met",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -19.47,
+   "input_tp": -6.78,
+   "gain_db": 5.47,
+   "target": -14.0,
+   "card_untouched_from": 16.967,
+   "result": "fixed",
+   "what": "body -19.5 LUFS, -6.8 dBTP: one gain of +5.47 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 7.7,
+   "still_share": 0.089,
+   "longest_still": 0.9,
+   "cuts_per_10s": 3.55,
+   "held_under_text": 0.0,
+   "secs": 16.9,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 16.9,
+   "shots": 37.3,
+   "checks": 105.1,
+   "render": 181.1,
+   "after": 45.6
+  },
+  "softgate": {
+   "warnings": 8,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 1,
+     "step": "frames",
+     "why": "kept: source text: rot ade"
+    },
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "frames",
+     "why": "kept: soft or blurred (1.7)"
+    },
+    {
+     "kind": "picture",
+     "slot": 5,
+     "step": "frames",
+     "why": "kept: soft or blurred (3.2)"
+    },
+    {
+     "kind": "text",
+     "slot": "line 1",
+     "step": "a",
+     "why": "3.5 s of 4.5 s: shot 2 lengthened by 1.15 s"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 386,
+  "queue_wait_secs": 2,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1400,
+  "peak_mem_mb": 2837,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 110824,
+  "peak_disk_mb": 112059,
+  "min_disk_free_mb": 134047,
+  "setup_min": 0.13,
+  "story": "tomb-raider-greece-gameplay-direct",
+  "job_sha": "735bb4c292676de87042f9937434af5bed481841",
+  "dispatches": 3,
+  "sound": "bed:neon_c (the news is footage published by Game Informer, not this trailer, so our bed)",
+  "footage": true
  }
 ]
