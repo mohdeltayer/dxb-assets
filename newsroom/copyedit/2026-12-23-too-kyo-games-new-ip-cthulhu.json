@@ -10,14 +10,133 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-24T02:28:15Z",
+   "by": "sonnet-tk-1",
+   "hash_read": "3159223dfcc12b39b866a8021850712d2b3edf1475e8402665c7ad88cf09ae1f",
+   "claims": 10,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "certainty",
+     "field": "headline",
+     "text": "لعبة جديدة باسم Cthulhu",
+     "why": "The source says Cthulhu is a codename / tentative title; the headline presents it as the game's name."
+    },
+    {
+     "kind": "certainty",
+     "field": "opener_hook",
+     "text": "لعبة Cthulhu جديدة",
+     "why": "Presents the tentative title as final, and neither the card lines nor the spoken text ever says it is provisional."
+    },
+    {
+     "kind": "certainty",
+     "field": "hook",
+     "text": "لعبة Cthulhu جديدة",
+     "why": "Same as opener_hook: the tentative title is presented as final."
+    },
+    {
+     "kind": "certainty",
+     "field": "hook_short",
+     "text": "لعبة Cthulhu جديدة",
+     "why": "Same as opener_hook: the tentative title is presented as final."
+    },
+    {
+     "kind": "meaning",
+     "field": "line3",
+     "text": "ولم يُحدد بعد موعد الكشف عن اللعبة",
+     "why": "The source says it is unclear when further details will be announced, not when the game will be revealed; its existence is already disclosed."
+    },
+    {
+     "kind": "meaning",
+     "field": "spoken",
+     "text": "ولم يُحدد بعد موعد الكشف عن اللعبة",
+     "why": "Same as line3: the source is about further details."
+    },
+    {
+     "kind": "meaning",
+     "field": "post_instagram",
+     "text": "ولم يُحدد بعد موعد الكشف عنها",
+     "why": "Same as line3: the source is about further details."
+    },
+    {
+     "kind": "certainty",
+     "field": "line3",
+     "text": "وستتفرع القصة حسب اختيارات اللاعب",
+     "why": "The source hedges this feature with 'Apparently'; the Arabic states it as certain."
+    },
+    {
+     "kind": "certainty",
+     "field": "spoken",
+     "text": "وستتفرع القصة حسب اختيارات اللاعب",
+     "why": "Same as line3: the source's hedge is dropped."
+    },
+    {
+     "kind": "certainty",
+     "field": "post_instagram",
+     "text": "وستتفرع قصتها حسب اختيارات اللاعب",
+     "why": "Same as line3: the source's hedge is dropped."
+    },
+    {
+     "kind": "certainty",
+     "field": "post_reel_x",
+     "text": "وستتفرع قصتها حسب اختيارات اللاعب",
+     "why": "Same as line3: attribution to Automaton is there, but its hedge is dropped."
+    },
+    {
+     "kind": "certainty",
+     "field": "post_reel_threads",
+     "text": "وستتفرع قصتها حسب اختيارات اللاعب",
+     "why": "Same as line3: attribution to Automaton is there, but its hedge is dropped."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-24T02:28:41Z",
+   "by": "sonnet-tk-2",
+   "hash_read": "b3ae934cd92fabe5e9d9bd4032bca3e3929933979655c36cbb46aac251b591ff",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "opener_hook",
+     "text": "مشروع Cthulhu المؤقت",
+     "why": "«المؤقت» هنا نعت للمشروع نفسه، فيفهم القارئ أنه «مشروع مؤقت». المصدر يقول إن العنوان وحده مؤقت (tentatively titled)، لا المشروع."
+    },
+    {
+     "kind": "meaning",
+     "field": "hook",
+     "text": "مشروع Cthulhu المؤقت",
+     "why": "«المؤقت» هنا نعت للمشروع نفسه، فيفهم القارئ أنه «مشروع مؤقت». المصدر يقول إن العنوان وحده مؤقت (tentatively titled)، لا المشروع."
+    },
+    {
+     "kind": "meaning",
+     "field": "hook_short",
+     "text": "مشروع Cthulhu المؤقت",
+     "why": "«المؤقت» هنا نعت للمشروع نفسه، فيفهم القارئ أنه «مشروع مؤقت». المصدر يقول إن العنوان وحده مؤقت (tentatively titled)، لا المشروع."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-24T02:28:58Z",
+   "by": "sonnet-tk-3",
+   "hash_read": "1512b751d0c00605519db0507365232e0c87b3b3952c8c0a8c582654a72dfc26",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
+ "event": "other",
  "approval": {
-  "id": "ce-b4d8717d0e1f",
-  "hash": "b4d8717d0e1f47fdd47502185092ec4987cda3b8e3362877ec328afcc8d23ff6",
-  "at": "2026-12-23T08:11:36Z",
-  "by": "ce-helper-too-kyo-games-new-i",
-  "round": 1
- },
- "event": "other"
+  "id": "ce-1512b751d0c0",
+  "hash": "1512b751d0c00605519db0507365232e0c87b3b3952c8c0a8c582654a72dfc26",
+  "at": "2026-12-24T02:28:58Z",
+  "by": "sonnet-tk-3",
+  "round": 4
+ }
 }
