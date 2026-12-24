@@ -10,14 +10,45 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-24T06:37:53Z",
+   "by": "a2ba483e4e7f46df8",
+   "hash_read": "2768080aa555648cd1a6ca95403a8635b331c8c11c5b3693d584772245f31f02",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "unsupported",
+     "field": "post_reel_x",
+     "text": "في هذا الفيديو ستة أبطال من Muramasa: Revenant Blades، ومنهم Kisuke",
+     "why": "يفهم القارئ أن الفيديو يعرض الأبطال الستة، بينما المصدر يصف مقطع أسلوب لعب لـ Kisuke وحده. الستة أبطال في اللعبة، ولا شيء يثبت ظهورهم في الفيديو."
+    },
+    {
+     "kind": "unsupported",
+     "field": "post_reel_threads",
+     "text": "في هذا الفيديو ستة أبطال من Muramasa: Revenant Blades، ومنهم Kisuke",
+     "why": "الخطأ نفسه: المصدر لا يقول إن الفيديو يعرض ستة أبطال، فالمقطع مخصص لأسلوب لعب Kisuke."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-24T06:38:19Z",
+   "by": "aa4b12f0e7dd5c856",
+   "hash_read": "963a76ef17405ad9b7625be6b2a61569cbf97ca1d54ee1b76b341d27805e3a2e",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
+ "event": "other",
  "approval": {
-  "id": "ce-75ec56e9b3f1",
-  "hash": "75ec56e9b3f1555092555952b9378d30c93ac9ea77f7389b81c5bbd8ee36bf16",
-  "at": "2026-12-22T22:12:49Z",
-  "by": "helper-muramasa-revenant-b",
-  "round": 1
- },
- "event": "other"
+  "id": "ce-963a76ef1740",
+  "hash": "963a76ef17405ad9b7625be6b2a61569cbf97ca1d54ee1b76b341d27805e3a2e",
+  "at": "2026-12-24T06:38:19Z",
+  "by": "aa4b12f0e7dd5c856",
+  "round": 3
+ }
 }
