@@ -407116,5 +407116,176 @@
   "sound": "bed:digest (five games on official stills, no trailer sound (list of games, our bed))",
   "footage": false,
   "upload_secs": 4.0
+ },
+ {
+  "name": "january-2027-five-games-r2-reel-v2.mp4",
+  "profile": "standard",
+  "at": "2026-12-24T23:47Z",
+  "stages": {
+   "checks": 3.3,
+   "montage": 17.4,
+   "text": 110.0,
+   "audio": 0.7,
+   "outro": 17.0
+  },
+  "total": 148.4,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-24T23:45Z",
+  "finished_at": "2026-12-24T23:47Z",
+  "render_min": 2.47,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "jn-pz-b.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 1,
+    "file": "jn-pz-a.jpg",
+    "still": true,
+    "zoom": 8.93
+   },
+   {
+    "shot": 2,
+    "file": "jn-bs-a.jpg",
+    "still": true,
+    "zoom": 8.93
+   },
+   {
+    "shot": 3,
+    "file": "jn-bs-b.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 4,
+    "file": "jn-rc-a.jpg",
+    "still": true,
+    "zoom": 8.93
+   },
+   {
+    "shot": 5,
+    "file": "jn-rc-b.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 6,
+    "file": "jn-hc-a.jpg",
+    "still": true,
+    "zoom": 8.93
+   },
+   {
+    "shot": 7,
+    "file": "jn-fm-a.jpg",
+    "still": true,
+    "zoom": 8.93
+   },
+   {
+    "shot": 8,
+    "file": "jn-fm-a.jpg",
+    "still": true,
+    "zoom": 8.93
+   }
+  ],
+  "source_summary": {
+   "min_height": null,
+   "max_zoom": 8.93,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": null,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "passing frame",
+  "cover_rung": "today's cover (fallback)",
+  "cover_rule4": "not met: art: none passed | frames: a face outside the 3:4 grid window; face cut by the edge; figure cut by the edge; needs 8.93x to fill (over 2.15x)",
+  "cover_fallback": "today",
+  "cover_reason": "",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -19.51,
+   "input_tp": -5.84,
+   "gain_db": 4.84,
+   "target": -14.0,
+   "card_untouched_from": 44.9,
+   "result": "fixed",
+   "what": "body -19.5 LUFS, -5.8 dBTP: one gain of +4.84 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 65.0,
+   "still_share": 0.85,
+   "longest_still": 5.1,
+   "cuts_per_10s": 1.79,
+   "held_under_text": 0.078,
+   "secs": 44.8,
+   "storybook": false,
+   "mode": "report-only",
+   "over": true
+  },
+  "pipeline": {
+   "fetch": 1.3,
+   "shots": 0.3,
+   "checks": 0.3,
+   "render": 233.9,
+   "after": 15.4
+  },
+  "softgate": {
+   "warnings": 7,
+   "ladder": [
+    {
+     "kind": "text",
+     "slot": "line 2",
+     "step": "a",
+     "why": "3.7 s of 4.9 s: shot 1 lengthened by 1.32 s"
+    },
+    {
+     "kind": "text",
+     "slot": "line 3",
+     "step": "a",
+     "why": "3.1 s of 3.4 s: shot 2 lengthened by 0.35 s"
+    },
+    {
+     "kind": "text",
+     "slot": "line 4",
+     "step": "a",
+     "why": "3.3 s of 4.0 s: shot 3 lengthened by 0.79 s"
+    },
+    {
+     "kind": "text",
+     "slot": "line 5",
+     "step": "a",
+     "why": "3.7 s of 4.9 s: shot 4 lengthened by 1.25 s"
+    },
+    {
+     "kind": "text",
+     "slot": "line 7",
+     "step": "a",
+     "why": "3.5 s of 4.2 s: shot 6 lengthened by 0.8 s"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 252,
+  "queue_wait_secs": 2,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1162,
+  "peak_mem_mb": 3049,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 111507,
+  "peak_disk_mb": 112746,
+  "min_disk_free_mb": 133361,
+  "setup_min": 0.13,
+  "story": "january-2027-five-games-r2",
+  "job_sha": "3e1592c0f48e392a64708fe098edc7baad7d1feb",
+  "dispatches": 2,
+  "sound": "bed:digest (five games on official stills, no trailer sound (list of games, our bed))",
+  "footage": false
  }
 ]

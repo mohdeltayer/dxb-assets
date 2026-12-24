@@ -1,6 +1,6 @@
 {
  "name": "january-2027-five-games-r2",
- "out": "cards/2026-12/january-2027-five-games-r2-reel-v1.mp4",
+ "out": "cards/2026-12/january-2027-five-games-r2-reel-v2.mp4",
  "verdict": "pass",
  "warnings": [
   {
@@ -29,65 +29,57 @@
   },
   {
    "stage": "pace",
-   "detail": "pace: nothing changes for 5.4 s at 4.3, 4.5 s at 14.1, 4.1 s at 18.9, 5.2 s at 23.0, 4.1 s at 28.4, 4.7 s at 36.5 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
+   "detail": "pace: nothing changes for 5.4 s at 4.3, 4.5 s at 14.1, 5.0 s at 18.9, 4.2 s at 24.1, 4.3 s at 28.5, 4.7 s at 33.0, 4.4 s at 38.0 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
   },
   {
    "stage": "lifeless",
-   "detail": "lifeless score 62.6 (still_share 0.857, longest still 5.1 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
+   "detail": "lifeless score 65.0 (still_share 0.85, longest still 5.1 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
   }
  ],
  "ladder": [
   {
    "kind": "text",
-   "slot": "line 1",
+   "slot": "line 2",
    "step": "a",
-   "why": "3.1 s of 3.3 s: shot 0 lengthened by 0.29 s"
+   "why": "3.7 s of 4.9 s: shot 1 lengthened by 1.32 s"
   },
   {
    "kind": "text",
    "slot": "line 3",
    "step": "a",
-   "why": "2.5 s of 3.4 s: shot 3 lengthened by 0.95 s"
+   "why": "3.1 s of 3.4 s: shot 2 lengthened by 0.35 s"
   },
   {
    "kind": "text",
    "slot": "line 4",
    "step": "a",
-   "why": "2.5 s of 4.0 s: shot 4 lengthened by 1.59 s"
+   "why": "3.3 s of 4.0 s: shot 3 lengthened by 0.79 s"
   },
   {
    "kind": "text",
    "slot": "line 5",
    "step": "a",
-   "why": "2.5 s of 4.9 s: shot 5 lengthened by 2.45 s"
+   "why": "3.7 s of 4.9 s: shot 4 lengthened by 1.25 s"
   },
   {
    "kind": "text",
-   "slot": "line 6",
+   "slot": "line 7",
    "step": "a",
-   "why": "2.5 s of 2.9 s: shot 6 lengthened by 0.52 s"
+   "why": "3.5 s of 4.2 s: shot 6 lengthened by 0.8 s"
   }
  ],
- "job_to_pass_min": 5.7,
- "at": "2026-12-24T23:41:22Z",
+ "job_to_pass_min": 5.3,
+ "at": "2026-12-24T23:49:40Z",
  "findings": [],
  "notes": [
-  "length 47.4 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
-  "pace: nothing changes for 5.4 s at 4.3, 4.5 s at 14.1, 4.1 s at 18.9, 5.2 s at 23.0, 4.1 s at 28.4, 4.7 s at 36.5 (change every 4 s)",
+  "length 42.4 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "pace: nothing changes for 5.4 s at 4.3, 4.5 s at 14.1, 5.0 s at 18.9, 4.2 s at 24.1, 4.3 s at 28.5, 4.7 s at 33.0, 4.4 s at 38.0 (change every 4 s)",
   "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
-  "render_job: lifeless: {\"score\": 62.6, \"still_share\": 0.857, \"longest_still\": 5.1, \"cuts_per_10s\": 2.21, \"held_under_text\": 0.07, \"secs\": 49.8, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}"
+  "render_job: lifeless: {\"score\": 65.0, \"still_share\": 0.85, \"longest_still\": 5.1, \"cuts_per_10s\": 1.79, \"held_under_text\": 0.078, \"secs\": 44.8, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}"
  ],
- "autofixed": [
-  {
-   "where": "shot 0",
-   "rule": "head_overlap",
-   "what": "lengthened 3.00 to 3.14 s so the line on shot 1 enters at 3.35 s, after the headline clears",
-   "before": 3.0,
-   "after": 3.14
-  }
- ],
- "job_sha": "d5d67df47295f1e5705f3a7246813de3423b0b78",
- "dispatches": 2,
+ "autofixed": [],
+ "job_sha": "3e1592c0f48e392a64708fe098edc7baad7d1feb",
+ "dispatches": 3,
  "source_summary": {
   "min_height": null,
   "max_zoom": 8.93,
@@ -115,365 +107,11 @@
  "stage_minutes": {
   "queue": 0.03,
   "setup": 0.13,
-  "fetch": 0.04,
+  "fetch": 0.02,
   "shots": 0.01,
-  "checks": 0.05,
-  "render": 4.11,
-  "after": 0.31,
-  "upload": 0.07,
-  "job": 4.52
- },
- "job_after_autofix": {
-  "name": "january-2027-five-games-r2",
-  "story": "2026-12-25-january-2027-five-games-r2",
-  "out": "cards/2026-12/january-2027-five-games-r2-reel-v1.mp4",
-  "kind_news": "list",
-  "template": "list",
-  "skin": "house",
-  "built_by": "production-2",
-  "render_lane": "server",
-  "label": "رسمي",
-  "source": "متجر Steam",
-  "date": "25 Dec 2026",
-  "theme": "gold",
-  "style": null,
-  "cut": true,
-  "track": "bed",
-  "bed_reason": "five games on official stills, no trailer sound (list of games, our bed)",
-  "genre": [
-   "multi",
-   "indie"
-  ],
-  "platform": "PC",
-  "beat": "release",
-  "subject_person": false,
-  "sensitive": "none: official store pictures, nothing graphic",
-  "game_footage": false,
-  "footage": [
-   {
-    "file": "jn-cover.jpg",
-    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3417530/dbb1116008865e681bf1ea36ff20fdb1617a4099/ss_dbb1116008865e681bf1ea36ff20fdb1617a4099.1920x1080.jpg?t=1797507009",
-    "credit": "صورة رسمية من صفحة اللعبة على Steam",
-    "shows": "Panzer Dragoon Zwei: Remake",
-    "game": "Panzer Dragoon Zwei: Remake",
-    "exact_game_ok": true,
-    "kind": "keyart",
-    "subject": true
-   },
-   {
-    "file": "jn-pz-a.jpg",
-    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3417530/3895a78657b1dc8bbc3162e7565065fdd31f178f/header.jpg?t=1797507009",
-    "credit": "صورة رسمية من صفحة اللعبة على Steam",
-    "shows": "Panzer Dragoon Zwei: Remake",
-    "game": "Panzer Dragoon Zwei: Remake",
-    "exact_game_ok": true
-   },
-   {
-    "file": "jn-pz-b.jpg",
-    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3417530/40e2c7a38d8565b7e76b97701b45f7ebbba347af/ss_40e2c7a38d8565b7e76b97701b45f7ebbba347af.1920x1080.jpg?t=1797507009",
-    "credit": "صورة رسمية من صفحة اللعبة على Steam",
-    "shows": "Panzer Dragoon Zwei: Remake",
-    "game": "Panzer Dragoon Zwei: Remake",
-    "exact_game_ok": true
-   },
-   {
-    "file": "jn-bs-a.jpg",
-    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3335460/0cd54ae76e3999205b9bc04cd0528381bb8dab9e/header.jpg?t=1796903396",
-    "credit": "صورة رسمية من صفحة اللعبة على Steam",
-    "shows": "Broken Sword",
-    "game": "Broken Sword",
-    "exact_game_ok": true
-   },
-   {
-    "file": "jn-bs-b.jpg",
-    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3335460/b077013e984fe5a603896aaa6d5380b3ab7f59f0/ss_b077013e984fe5a603896aaa6d5380b3ab7f59f0.1920x1080.jpg?t=1796903396",
-    "credit": "صورة رسمية من صفحة اللعبة على Steam",
-    "shows": "Broken Sword",
-    "game": "Broken Sword",
-    "exact_game_ok": true
-   },
-   {
-    "file": "jn-rc-a.jpg",
-    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4734550/c88498e7a4f1d407f5e5b5d453d5e5bf197229ec/header.jpg?t=1797456558",
-    "credit": "صورة رسمية من صفحة اللعبة على Steam",
-    "shows": "RollerCoaster Tycoon Wonderworks",
-    "game": "RollerCoaster Tycoon Wonderworks",
-    "exact_game_ok": true
-   },
-   {
-    "file": "jn-rc-b.jpg",
-    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4734550/f9192be160a370c440d981688ff97474d1bf2f18/ss_f9192be160a370c440d981688ff97474d1bf2f18.1920x1080.jpg?t=1797456558",
-    "credit": "صورة رسمية من صفحة اللعبة على Steam",
-    "shows": "RollerCoaster Tycoon Wonderworks",
-    "game": "RollerCoaster Tycoon Wonderworks",
-    "exact_game_ok": true
-   },
-   {
-    "file": "jn-hc-a.jpg",
-    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3106270/c2945c9427189e09f8da3904125e7f70a0889649/header.jpg?t=1797058391",
-    "credit": "صورة رسمية من صفحة اللعبة على Steam",
-    "shows": "HELLCARD II",
-    "game": "HELLCARD II",
-    "exact_game_ok": true
-   },
-   {
-    "file": "jn-hc-b.jpg",
-    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3106270/b9ee4adcd69338d73b1aa3d4edae99c6f875704d/ss_b9ee4adcd69338d73b1aa3d4edae99c6f875704d.1920x1080.jpg?t=1797058391",
-    "credit": "صورة رسمية من صفحة اللعبة على Steam",
-    "shows": "HELLCARD II",
-    "game": "HELLCARD II",
-    "exact_game_ok": true
-   },
-   {
-    "file": "jn-fm-a.jpg",
-    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3367950/2f33739fdd5d77cd12b63e7984448190f31f9fff/header.jpg?t=1798081183",
-    "credit": "صورة رسمية من صفحة اللعبة على Steam",
-    "shows": "Five More Minutes",
-    "game": "Five More Minutes",
-    "exact_game_ok": true
-   },
-   {
-    "file": "jn-fm-b.jpg",
-    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3367950/dd83a7133648d81b11eb66d1faa60b78b01ce135/ss_dd83a7133648d81b11eb66d1faa60b78b01ce135.1920x1080.jpg?t=1798081183",
-    "credit": "صورة رسمية من صفحة اللعبة على Steam",
-    "shows": "Five More Minutes",
-    "game": "Five More Minutes",
-    "exact_game_ok": true
-   }
-  ],
-  "opener": {
-   "cover_footage": true,
-   "cover_at": [
-    [
-     "jn-cover.jpg",
-     0.0
-    ]
-   ]
-  },
-  "shots": [
-   [
-    "jn-cover.jpg",
-    null,
-    3.14,
-    null
-   ],
-   [
-    "jn-pz-a.jpg",
-    null,
-    2.8,
-    null
-   ],
-   [
-    "jn-pz-b.jpg",
-    null,
-    2.8,
-    null
-   ],
-   [
-    "jn-bs-a.jpg",
-    null,
-    2.8,
-    null
-   ],
-   [
-    "jn-bs-b.jpg",
-    null,
-    2.8,
-    null
-   ],
-   [
-    "jn-rc-a.jpg",
-    null,
-    2.8,
-    null
-   ],
-   [
-    "jn-rc-b.jpg",
-    null,
-    2.8,
-    null
-   ],
-   [
-    "jn-hc-a.jpg",
-    null,
-    2.6,
-    null
-   ],
-   [
-    "jn-hc-b.jpg",
-    null,
-    2.6,
-    null
-   ],
-   [
-    "jn-fm-a.jpg",
-    null,
-    2.8,
-    null
-   ],
-   [
-    "jn-fm-b.jpg",
-    null,
-    3.4,
-    null
-   ]
-  ],
-  "lines": [
-   [
-    0,
-    0,
-    [
-     [
-      "أربع منها تصدر يوم 21،\nوالخامسة يوم 29.",
-      {
-       "size": 48
-      }
-     ]
-    ]
-   ],
-   [
-    1,
-    2,
-    [
-     [
-      "يوم 21 يناير ستصدر النسخة المعاد صنعها\nمن Panzer Dragoon Zwei.",
-      {
-       "size": 40
-      }
-     ]
-    ]
-   ],
-   [
-    3,
-    3,
-    [
-     [
-      "وفي اليوم نفسه ستعود\nسلسلة Broken Sword.",
-      {
-       "size": 42
-      }
-     ]
-    ]
-   ],
-   [
-    4,
-    4,
-    [
-     [
-      "وذلك بنسخة Reforged من\nمغامرة The Smoking Mirror.",
-      {
-       "size": 40
-      }
-     ]
-    ]
-   ],
-   [
-    5,
-    5,
-    [
-     [
-      "وهناك لعبة جديدة من RollerCoaster Tycoon\nعنوانها Wonderworks.",
-      {
-       "size": 40
-      }
-     ]
-    ]
-   ],
-   [
-    6,
-    6,
-    [
-     [
-      "ويبدأ وصولها المبكر\nفي اليوم نفسه.",
-      {
-       "size": 42
-      }
-     ]
-    ]
-   ],
-   [
-    7,
-    8,
-    [
-     [
-      "وستصدر يوم 21 يناير أيضًا\nلعبة البطاقات HELLCARD II.",
-      {
-       "size": 42
-      }
-     ]
-    ]
-   ],
-   [
-    9,
-    10,
-    [
-     [
-      "ثم ستصدر يوم 29 يناير\nلعبة Five More Minutes.",
-      {
-       "size": 42
-      }
-     ]
-    ]
-   ]
-  ],
-  "credits": [
-   [
-    0,
-    10,
-    "المصدر: متجر Steam · الصور: Steam",
-    {
-     "size": 40,
-     "band": true
-    }
-   ]
-  ],
-  "headline": "خمس ألعاب قادمة\nفي يناير 2027",
-  "spoken": "أربع منها تصدر يوم 21، والخامسة يوم 29. يوم 21 يناير ستصدر النسخة المعاد صنعها من Panzer Dragoon Zwei. وفي اليوم نفسه ستعود سلسلة Broken Sword. وذلك بنسخة Reforged من مغامرة The Smoking Mirror. وهناك لعبة جديدة من RollerCoaster Tycoon عنوانها Wonderworks. ويبدأ وصولها المبكر في اليوم نفسه. وستصدر يوم 21 يناير أيضًا لعبة البطاقات HELLCARD II. ثم ستصدر يوم 29 يناير لعبة Five More Minutes.",
-  "opener_hook": "ألعاب قادمة\nفي يناير 2027",
-  "hook_short": "ألعاب قادمة\nفي يناير 2027",
-  "game": "ألعاب يناير",
-  "game_aliases": [
-   "ألعاب يناير",
-   "يناير",
-   "ألعاب قادمة"
-  ],
-  "hook_names": [
-   "يناير"
-  ],
-  "story_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3417530/dbb1116008865e681bf1ea36ff20fdb1617a4099/ss_dbb1116008865e681bf1ea36ff20fdb1617a4099.1920x1080.jpg?t=1797507009",
-  "platforms": [
-   "PC"
-  ],
-  "lowres_ok": "stills Reel: official Steam store pictures, two per game",
-  "texts": {
-   "instagram": "خمس ألعاب قادمة إلى PC عبر Steam في يناير 2027.\n\n21 يناير: النسخة المعاد صنعها من Panzer Dragoon Zwei.\n21 يناير: Broken Sword - The Smoking Mirror: Reforged.\n21 يناير: يبدأ الوصول المبكر للعبة RollerCoaster Tycoon Wonderworks.\n21 يناير: لعبة البطاقات HELLCARD II.\n29 يناير: لعبة Five More Minutes.\n\nالمصدر: صفحات الألعاب على متجر Steam.\n\n#ألعاب #أخبار_الألعاب #PCGaming #Steam",
-   "x": "رسمي: خمس ألعاب قادمة إلى PC عبر Steam في يناير 2027، منها النسخة المعاد صنعها من Panzer Dragoon Zwei يوم 21 يناير.",
-   "threads": "رسمي: خمس ألعاب قادمة إلى PC عبر Steam في يناير 2027، منها النسخة المعاد صنعها من Panzer Dragoon Zwei يوم 21 يناير.",
-   "reel_x": "في الفيديو: مواعيد خمس ألعاب ستصدر على PC في يناير 2027، من النسخة المعاد صنعها من Panzer Dragoon Zwei إلى Five More Minutes.",
-   "reel_threads": "في الفيديو: مواعيد خمس ألعاب ستصدر على PC في يناير 2027، من النسخة المعاد صنعها من Panzer Dragoon Zwei إلى Five More Minutes."
-  },
-  "decision_log": {
-   "new": "the January 2027 dates of five PC games",
-   "cover": "source d: Panzer Dragoon Zwei Remake official Steam screenshot, dragon and rider whole",
-   "music": "our bed",
-   "items": "date order"
-  },
-  "text_fit": {
-   "fitted": true,
-   "result": "pass"
-  },
-  "stations": {
-   "text_fit": {
-    "result": "pass",
-    "at": "2026-12-24T23:36:37Z"
-   }
-  },
-  "stations_log": [
-   {
-    "result": "pass",
-    "at": "2026-12-24T23:36:37Z",
-    "station": "text_fit"
-   }
-  ]
+  "checks": 0.06,
+  "render": 3.84,
+  "after": 0.26,
+  "job": 4.2
  }
 }

@@ -1,7 +1,7 @@
 {
  "name": "january-2027-five-games-r2",
  "story": "2026-12-25-january-2027-five-games-r2",
- "out": "cards/2026-12/january-2027-five-games-r2-reel-v1.mp4",
+ "out": "cards/2026-12/january-2027-five-games-r2-reel-v2.mp4",
  "kind_news": "list",
  "template": "list",
  "skin": "house",
@@ -92,24 +92,8 @@
    "exact_game_ok": true
   },
   {
-   "file": "jn-hc-b.jpg",
-   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3106270/b9ee4adcd69338d73b1aa3d4edae99c6f875704d/ss_b9ee4adcd69338d73b1aa3d4edae99c6f875704d.1920x1080.jpg?t=1797058391",
-   "credit": "صورة رسمية من صفحة اللعبة على Steam",
-   "shows": "HELLCARD II",
-   "game": "HELLCARD II",
-   "exact_game_ok": true
-  },
-  {
    "file": "jn-fm-a.jpg",
    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3367950/2f33739fdd5d77cd12b63e7984448190f31f9fff/header.jpg?t=1798081183",
-   "credit": "صورة رسمية من صفحة اللعبة على Steam",
-   "shows": "Five More Minutes",
-   "game": "Five More Minutes",
-   "exact_game_ok": true
-  },
-  {
-   "file": "jn-fm-b.jpg",
-   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3367950/dd83a7133648d81b11eb66d1faa60b78b01ce135/ss_dd83a7133648d81b11eb66d1faa60b78b01ce135.1920x1080.jpg?t=1798081183",
    "credit": "صورة رسمية من صفحة اللعبة على Steam",
    "shows": "Five More Minutes",
    "game": "Five More Minutes",
@@ -127,69 +111,51 @@
  },
  "shots": [
   [
-   "jn-cover.jpg",
+   "jn-pz-b.jpg",
    null,
-   3.14,
+   3.4,
    null
   ],
   [
    "jn-pz-a.jpg",
    null,
-   2.8,
-   null
-  ],
-  [
-   "jn-pz-b.jpg",
-   null,
-   2.8,
+   4.0,
    null
   ],
   [
    "jn-bs-a.jpg",
    null,
-   2.8,
+   3.4,
    null
   ],
   [
    "jn-bs-b.jpg",
    null,
-   2.8,
+   3.6,
    null
   ],
   [
    "jn-rc-a.jpg",
    null,
-   2.8,
+   4.0,
    null
   ],
   [
    "jn-rc-b.jpg",
    null,
-   2.8,
+   3.2,
    null
   ],
   [
    "jn-hc-a.jpg",
    null,
-   2.6,
-   null
-  ],
-  [
-   "jn-hc-b.jpg",
-   null,
-   2.6,
+   3.8,
    null
   ],
   [
    "jn-fm-a.jpg",
    null,
-   2.8,
-   null
-  ],
-  [
-   "jn-fm-b.jpg",
-   null,
-   3.4,
+   4.6,
    null
   ]
  ],
@@ -208,7 +174,7 @@
   ],
   [
    1,
-   2,
+   1,
    [
     [
      "يوم 21 يناير ستصدر النسخة المعاد صنعها\nمن Panzer Dragoon Zwei.",
@@ -219,8 +185,8 @@
    ]
   ],
   [
-   3,
-   3,
+   2,
+   2,
    [
     [
      "وفي اليوم نفسه ستعود\nسلسلة Broken Sword.",
@@ -231,8 +197,8 @@
    ]
   ],
   [
-   4,
-   4,
+   3,
+   3,
    [
     [
      "وذلك بنسخة Reforged من\nمغامرة The Smoking Mirror.",
@@ -243,8 +209,8 @@
    ]
   ],
   [
-   5,
-   5,
+   4,
+   4,
    [
     [
      "وهناك لعبة جديدة من RollerCoaster Tycoon\nعنوانها Wonderworks.",
@@ -255,8 +221,8 @@
    ]
   ],
   [
-   6,
-   6,
+   5,
+   5,
    [
     [
      "ويبدأ وصولها المبكر\nفي اليوم نفسه.",
@@ -267,8 +233,8 @@
    ]
   ],
   [
-   7,
-   8,
+   6,
+   6,
    [
     [
      "وستصدر يوم 21 يناير أيضًا\nلعبة البطاقات HELLCARD II.",
@@ -279,8 +245,8 @@
    ]
   ],
   [
-   9,
-   10,
+   7,
+   7,
    [
     [
      "ثم ستصدر يوم 29 يناير\nلعبة Five More Minutes.",
@@ -294,7 +260,7 @@
  "credits": [
   [
    0,
-   10,
+   7,
    "المصدر: متجر Steam · الصور: Steam",
    {
     "size": 40,
@@ -333,21 +299,8 @@
   "music": "our bed",
   "items": "date order"
  },
- "text_fit": {
-  "fitted": true,
-  "result": "pass"
- },
- "stations": {
-  "text_fit": {
-   "result": "pass",
-   "at": "2026-12-24T23:36:37Z"
-  }
- },
- "stations_log": [
-  {
-   "result": "pass",
-   "at": "2026-12-24T23:36:37Z",
-   "station": "text_fit"
-  }
- ]
+ "rerender": {
+  "reason": "final viewing sent v1 back: pictures ran one sentence out of step",
+  "note": "one picture per line, same approved words; cover picture no longer used in the body"
+ }
 }
