@@ -10831,13 +10831,22 @@
    },
    "reel": {
     "slot": "2026-12-24T08:30:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-24T08:30:00Z (was: overdue)",
-  "since": "2026-12-24T06:27:07Z",
+  "note": "reel live 2026-12-24T08:30:48Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-24T08:47:02Z"
+   }
+  ],
+  "published_at": "2026-12-24T08:47:02Z",
+  "reel_at": "2026-12-24T08:47:02Z",
+  "since": "2026-12-24T08:30:48Z",
   "slot": "2026-12-24T08:30:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-23-kotor-aspyr-romance-leak": {
   "note": "held: leaker claim on romance and sexuality in a cancelled version; sensitive for the outlet's Gulf audience; held by p2-quick, Mohammad may release it",
@@ -11683,6 +11692,10 @@
     "slot": "2026-12-23T18:45:00+04:00",
     "state": "published",
     "via": "buffer"
+   },
+   "reel": {
+    "slot": "2026-12-24T11:30:00Z",
+    "state": "scheduled"
    }
   },
   "note": "quick live 2026-12-23T18:45:00+04:00 (was: scheduled)",
@@ -13230,7 +13243,8 @@
    },
    "reel": {
     "slot": "2026-12-24T08:00:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
   "note": "quick live 2026-12-23T22:16:12Z (was: scheduled)",
@@ -13239,10 +13253,15 @@
     "kind": "quick",
     "published_at": "2026-12-23T22:16:12Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-24T08:47:02Z"
    }
   ],
   "published_at": "2026-12-23T22:16:12Z",
   "quick_at": "2026-12-23T22:16:12Z",
+  "reel_at": "2026-12-24T08:47:02Z",
   "since": "2026-12-23T22:16:12Z",
   "slot": "2026-12-24T02:16:00+04:00",
   "state": "published"
