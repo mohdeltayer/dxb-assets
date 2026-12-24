@@ -93,14 +93,50 @@
    },
    "texts_sha": "0db53c78ea9d881f",
    "note": "model review not run: no ANTHROPIC_API_KEY on the server; the mechanical house pass only (Latin-first lines, digits, dashes, hashtags)"
-  }
+  },
+  "deadline": "2026-12-24T15:30:00Z",
+  "stations": {
+   "date": {
+    "result": "pass",
+    "at": "2026-12-24T14:21:37Z",
+    "what": "deadline 24 Dec 15:30Z (24 h from the first report, 1 h 08 min left)"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "pass",
+    "at": "2026-12-24T14:21:37Z",
+    "what": "deadline 24 Dec 15:30Z (24 h from the first report, 1 h 08 min left)",
+    "station": "date"
+   }
+  ]
  },
  "job": null,
- "done": {},
- "inflight": {},
+ "done": {
+  "date": {
+   "result": "fallback",
+   "note": "moved to roundup: 1.1 h left of the 24 from the first report 2026-12-23T15:30:00Z",
+   "at": "2026-12-24T14:21:37Z",
+   "secs": 0.0
+  },
+  "duplicate": {
+   "result": "pass",
+   "note": "publer gate (build, server: repository logs and snapshot, 75 posts): 2026-12-24-tomb-raider-greece-gameplay-game-informer: no scheduled or recent post of this story, game and topic",
+   "at": "2026-12-24T14:21:38Z",
+   "secs": 0.33
+  }
+ },
+ "inflight": {
+  "template": {
+   "token": "2026-12-24T14:21:42Z",
+   "since": "2026-12-24T14:21:42Z"
+  }
+ },
  "work": {},
  "stopped": null,
  "finished_at": null,
  "big": false,
- "first_report_at": "2026-12-23T15:30:00Z"
+ "first_report_at": "2026-12-23T15:30:00Z",
+ "deadline": "2026-12-24T15:30:00Z",
+ "age_lane": "tray"
 }

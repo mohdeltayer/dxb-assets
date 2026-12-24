@@ -32,5 +32,31 @@
   "headline": "لقطات لعب جديدة\nمن Tomb Raider",
   "support": "تقرير: من ريميك Legacy of Atlantis، بلقطات Game Informer.\nتصدر اللعبة يوم 12 فبراير 2027.",
   "source": "Push Square"
- }
+ },
+ "stations": {
+  "date": {
+   "result": "fallback",
+   "at": "2026-12-24T14:21:37Z",
+   "what": "moved to roundup: 1.1 h left of the 24 from the first report 2026-12-23T15:30:00Z"
+  },
+  "duplicate": {
+   "result": "pass",
+   "at": "2026-12-24T14:21:38Z",
+   "what": "publer gate (build, server: repository logs and snapshot, 75 posts): 2026-12-24-tomb-raider-greece-gameplay-game-informer: no scheduled or recent post of this story, game and topic"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fallback",
+   "at": "2026-12-24T14:21:37Z",
+   "what": "moved to roundup: 1.1 h left of the 24 from the first report 2026-12-23T15:30:00Z",
+   "station": "date"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-24T14:21:38Z",
+   "what": "publer gate (build, server: repository logs and snapshot, 75 posts): 2026-12-24-tomb-raider-greece-gameplay-game-informer: no scheduled or recent post of this story, game and topic",
+   "station": "duplicate"
+  }
+ ]
 }
