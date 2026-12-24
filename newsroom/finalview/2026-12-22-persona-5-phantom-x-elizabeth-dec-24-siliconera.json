@@ -126,10 +126,56 @@
     }
    ],
    "result": "held"
+  },
+  {
+   "at": "2026-12-24T02:21:02Z",
+   "by": "sonnet-fv-p5x",
+   "file": "../f/p5x.mp4",
+   "sha": "985c00d60f50386d4eceff1138a2a6ace7b49d48e20d0f17d8c3ac22e04bd446",
+   "cap_hash": "dc11ead0223c334143498fbd90e2ea6f635a45ae54d9707e7e72d2036084cf5c",
+   "believes": [
+    "Elizabeth from Persona 3 Reload is joining Persona 5: The Phantom X as a playable character on 24 December with update 5.1, according to Siliconera.",
+    "Her attacks deal Almighty damage and Miyuki Sawashiro returns as her voice.",
+    "The long brown-haired woman in pink, shown alone in close-up as Elizabeth is named, is probably Elizabeth (she is not)."
+   ],
+   "faults": [
+    {
+     "kind": "footage",
+     "severity": "blocking",
+     "where": "frame 5.5s",
+     "text": "ستصبح Elizabeth من Persona 3 Reload, over a close-up of a woman with long brown hair in a pink jacket",
+     "why": "Elizabeth has short silver-white hair and a blue uniform and cap. The only person in focus, shown as she is named, reads as Elizabeth to a first-time viewer. Nothing in the frame says it is general game footage.",
+     "owner": "assets"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 10.5s",
+     "text": "ويعود صوتها بأداء Miyuki Sawashiro, over a blonde figure in yellow and black attacking",
+     "why": "This is not Elizabeth, but under a line about 'her voice' it could be taken for her or one of her attacks."
+    },
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 0.4s-20.5s",
+     "text": "Cover and all sampled frames",
+     "why": "Elizabeth, the subject of the story, never appears in any sampled frame. The X and Threads captions describe the video only as footage from the game; the Reel and the Instagram caption do not say so."
+    },
+    {
+     "kind": "cover",
+     "severity": "minor",
+     "where": "cover",
+     "text": "تحديث 5.1 في Phantom X",
+     "why": "The cover leaves out Elizabeth, which is the news. It claims nothing false."
+    }
+   ],
+   "result": "held"
   }
  ],
  "held": {
-  "at": "2026-12-23T13:26:11Z",
-  "reason": "footage (assets): A single blonde figure in a blue lightning scene (it looks like a Persona, not Elizabeth) under 'ويعود صوتها بأداء Miyuki Sawashiro' and the headline 'تنضم Elizabeth'"
+  "at": "2026-12-24T02:21:02Z",
+  "reason": "footage (assets): ستصبح Elizabeth من Persona 3 Reload, over a close-up of a woman with long brown hair in a pink jacket"
  }
 }
