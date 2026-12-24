@@ -104,22 +104,10 @@
  "lines": [
   [
    0,
-   2,
+   3,
    [
     [
-     "تأتي Crimson Desert ثانية\nبين الألعاب الجديدة المدفوعة.",
-     {
-      "size": 40
-     }
-    ]
-   ]
-  ],
-  [
-   2,
-   4,
-   [
-    [
-     "تخطت إيرادات كل لعبة من أول ثمانٍ\nحاجز 100 مليون دولار.",
+     "تأتي Crimson Desert ثانية بين الألعاب\nالجديدة المدفوعة. تخطت إيرادات\nكل لعبة من أول ثمانٍ حاجز 100 مليون دولار.",
      {
       "size": 40
      }
@@ -131,7 +119,7 @@
    6,
    [
     [
-     "هذه تقديرات شركة التحليل\nGameDiscoverCo وليست أرقامًا رسمية.",
+     "هذه تقديرات شركة التحليل GameDiscoverCo\nوليست أرقامًا رسمية.",
      {
       "size": 40
      }
@@ -298,5 +286,24 @@
    84.3,
    "the trailer shown whole"
   ]
+ ],
+ "text_fit": {
+  "fitted": true,
+  "result": "fixed"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fixed",
+   "at": "2026-12-24T22:30:36Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fixed",
+   "at": "2026-12-24T22:30:36Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it",
+   "station": "text_fit"
+  }
  ]
 }
