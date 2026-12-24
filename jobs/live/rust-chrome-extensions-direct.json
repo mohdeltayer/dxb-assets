@@ -125,7 +125,7 @@
    6,
    [
     [
-     "إن ثبّتَّ إحدى هذه الإضافات فاحذفها،\nوأخرج الأجهزة الأخرى من حسابك وغيّر كلمة مرور Steam.",
+     "إن ثبّتَّ إحدى هذه الإضافات فاحذفها، وأخرج\nالأجهزة الأخرى من حسابك وغيّر كلمة مرور Steam.",
      {
       "size": 40
      }
@@ -299,8 +299,8 @@
  "stations": {
   "text_fit": {
    "result": "fixed",
-   "at": "2026-12-24T17:31:29Z",
-   "what": "lines 1-2: re-broken at whole clauses; lines 1-2: reading time: two whole clauses share one line; lines 1-2: reading time: a line is still short of its shots; the render lengthens the shot under it"
+   "at": "2026-12-24T17:36:37Z",
+   "what": "lines 1-2: reading time: a line is still short of its shots; the render lengthens the shot under it"
   }
  },
  "stations_log": [
@@ -308,6 +308,12 @@
    "result": "fixed",
    "at": "2026-12-24T17:31:29Z",
    "what": "lines 1-2: re-broken at whole clauses; lines 1-2: reading time: two whole clauses share one line; lines 1-2: reading time: a line is still short of its shots; the render lengthens the shot under it",
+   "station": "text_fit"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-24T17:36:37Z",
+   "what": "lines 1-2: reading time: a line is still short of its shots; the render lengthens the shot under it",
    "station": "text_fit"
   }
  ],
