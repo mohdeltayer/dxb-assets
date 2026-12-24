@@ -3067,22 +3067,27 @@
    },
    "reel": {
     "slot": "2026-12-24T10:30:00Z",
-    "state": "scheduled"
+    "state": "published"
    }
   },
-  "note": "reel scheduled for 2026-12-24T10:30:00Z",
+  "note": "reel live 2026-12-24T10:31:03Z (was: scheduled)",
   "published": [
    {
     "kind": "quick",
     "published_at": "2026-12-23T09:45:00+04:00",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-24T10:43:11Z"
    }
   ],
   "published_at": "2026-12-23T09:45:00+04:00",
   "quick_at": "2026-12-23T09:45:00+04:00",
-  "since": "2026-12-24T09:17:40Z",
+  "reel_at": "2026-12-24T10:43:11Z",
+  "since": "2026-12-24T10:31:03Z",
   "slot": "2026-12-24T10:30:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-22-bleach-brave-souls-bankai-live-year-end-dec-29": {
   "commission": "quick",
@@ -10948,13 +10953,21 @@
    },
    "reel": {
     "slot": "2026-12-24T10:00:00Z",
-    "state": "scheduled"
+    "state": "published"
    }
   },
-  "note": "reel scheduled for 2026-12-24T10:00:00Z",
-  "since": "2026-12-24T09:17:40Z",
+  "note": "reel live 2026-12-24T10:00:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-24T10:43:11Z"
+   }
+  ],
+  "published_at": "2026-12-24T10:43:11Z",
+  "reel_at": "2026-12-24T10:43:11Z",
+  "since": "2026-12-24T10:00:00Z",
   "slot": "2026-12-24T10:00:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-23-marathon-steam-half-price-sale": {
   "commission": "quick",
