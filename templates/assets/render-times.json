@@ -395545,5 +395545,211 @@
   "sound": "bed:neon_c (news lines read over the game's footage)",
   "footage": true,
   "upload_secs": 3.0
+ },
+ {
+  "name": "too-kyo-cthulhu-new-ip-direct-r2-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-24T03:23Z",
+  "stages": {
+   "checks": 4.4,
+   "montage": 15.7,
+   "text": 28.0,
+   "audio": 0.0,
+   "outro": 12.3
+  },
+  "total": 60.4,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-24T03:22Z",
+  "finished_at": "2026-12-24T03:23Z",
+  "render_min": 1.01,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "too-kyo-clean.mp4",
+    "start": 0.0,
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "mbps": 2.94,
+    "rows": 720,
+    "zoom": 0.84,
+    "zoom_fill": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 1,
+    "file": "too-kyo-clean.mp4",
+    "start": 2.7,
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "mbps": 2.94,
+    "rows": 720,
+    "zoom": 0.84,
+    "zoom_fill": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 2,
+    "file": "too-kyo-clean.mp4",
+    "start": 5.1,
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "mbps": 2.94,
+    "rows": 720,
+    "zoom": 0.84,
+    "zoom_fill": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 3,
+    "file": "too-kyo-clean.mp4",
+    "start": 7.6,
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "mbps": 2.94,
+    "rows": 720,
+    "zoom": 0.84,
+    "zoom_fill": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 4,
+    "file": "too-kyo-clean.mp4",
+    "start": 9.6,
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "mbps": 2.94,
+    "rows": 720,
+    "zoom": 0.84,
+    "zoom_fill": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 5,
+    "file": "too-kyo-clean.mp4",
+    "start": 10.19,
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "mbps": 2.94,
+    "rows": 720,
+    "zoom": 0.84,
+    "zoom_fill": 2.67,
+    "lowbit": true
+   }
+  ],
+  "source_summary": {
+   "min_height": 720,
+   "max_zoom": 0.84,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 2.67,
+   "lowbit_shots": 6
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "key art",
+  "cover_rung": "3: official screenshot",
+  "cover_art": "screenshot (Steam, official) https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3014080/94b56f5ada04a333570de13e47bcdfaf6d3caca0/ss_94b56f5ada04a333570de13e47bcdfaf6d3caca0.1920x1080.jpg?t=1775101949",
+  "cover_rule4": "met",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -20.23,
+   "input_tp": -11.32,
+   "gain_db": 6.23,
+   "target": -14.0,
+   "card_untouched_from": 19.555,
+   "result": "fixed",
+   "what": "body -20.2 LUFS, -11.3 dBTP: one gain of +6.23 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 5.1,
+   "still_share": 0.077,
+   "longest_still": 0.4,
+   "cuts_per_10s": 4.1,
+   "held_under_text": 0.0,
+   "secs": 19.5,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 0.6,
+   "shots": 23.5,
+   "checks": 47.6,
+   "render": 153.3,
+   "after": 27.8
+  },
+  "softgate": {
+   "warnings": 11,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 1,
+     "step": "frames",
+     "why": "kept: source text: DEFENSE DEFENSE [text] [text]; source text: NIL DEFENSE ACADEMY DEFENSE"
+    },
+    {
+     "kind": "hook",
+     "slot": 0,
+     "step": "c",
+     "why": "no official still or key art with motion listed for this game; next step"
+    },
+    {
+     "kind": "hook",
+     "slot": 0,
+     "step": "none",
+     "why": "no step passed (opener 0.0 s was used by too-kyo-cthulhu-new-ip-direct at 0.0 s within 14 days); the hook stays"
+    },
+    {
+     "kind": "text",
+     "slot": "reel",
+     "step": "a",
+     "why": "soft shade under line group(s) [1]: bright footage behind them"
+    },
+    {
+     "kind": "text",
+     "slot": "line 1",
+     "step": "a",
+     "why": "2.3 s of 4.2 s: shot 0 lengthened by 2.01 s"
+    },
+    {
+     "kind": "text",
+     "slot": "line 2",
+     "step": "a",
+     "why": "3.3 s of 5.4 s: shot 2 lengthened by 2.19 s"
+    },
+    {
+     "kind": "text",
+     "slot": "line 3",
+     "step": "a",
+     "why": "4.6 s of 6.4 s: shot 5 lengthened by 1.88 s"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 253,
+  "queue_wait_secs": 2,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1295,
+  "peak_mem_mb": 2326,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 109992,
+  "peak_disk_mb": 110967,
+  "min_disk_free_mb": 135139,
+  "setup_min": 0.12,
+  "story": "too-kyo-cthulhu-new-ip-direct-r2",
+  "job_sha": "3b97ac45ef2fdc4d23a947e63f79862080a4baea",
+  "dispatches": 1,
+  "sound": "bed:neon_c (news lines read over the game's footage)",
+  "footage": true
  }
 ]
