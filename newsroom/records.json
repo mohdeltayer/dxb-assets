@@ -13314,13 +13314,22 @@
   "forms": {
    "reel": {
     "slot": "2026-12-24T18:40:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-24T18:40:00Z",
-  "since": "2026-12-24T18:17:55Z",
+  "note": "reel live 2026-12-24T18:40:58Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-24T18:48:01Z"
+   }
+  ],
+  "published_at": "2026-12-24T18:48:01Z",
+  "reel_at": "2026-12-24T18:48:01Z",
+  "since": "2026-12-24T18:40:58Z",
   "slot": "2026-12-24T18:40:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-24-famitsu-dec14-20-japan-sales": {
   "commission": "reel",
@@ -13839,7 +13848,8 @@
    },
    "reel": {
     "slot": "2026-12-24T18:10:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
   "note": "quick live 2026-12-24T16:25:15Z (was: scheduled)",
@@ -13848,10 +13858,15 @@
     "kind": "quick",
     "published_at": "2026-12-24T16:25:15Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-24T18:48:01Z"
    }
   ],
   "published_at": "2026-12-24T16:25:15Z",
   "quick_at": "2026-12-24T16:25:15Z",
+  "reel_at": "2026-12-24T18:48:01Z",
   "since": "2026-12-24T16:25:15Z",
   "slot": "2026-12-24T20:25:00+04:00",
   "state": "published"
