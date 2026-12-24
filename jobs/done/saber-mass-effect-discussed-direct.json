@@ -8,8 +8,8 @@
  "skin": "house",
  "cut": false,
  "track": "bed",
- "jingle": "neon",
- "sound": "neon",
+ "jingle": "neon_c",
+ "sound": "neon_c",
  "layout": "showcase",
  "showcase_bg": "blur",
  "showcase_fit": "full",
@@ -44,7 +44,7 @@
  "shots": [
   [
    "mass-effect-le-reveal.mp4",
-   1.0,
+   4.5,
    4.2,
    [
     [
@@ -56,7 +56,7 @@
   [
    "mass-effect-le-reveal.mp4",
    20.0,
-   3.8,
+   1.4,
    [
     [
      0.0,
@@ -67,7 +67,7 @@
   [
    "mass-effect-le-reveal.mp4",
    36.9,
-   3.0,
+   5.4,
    [
     [
      0.0,
@@ -78,7 +78,7 @@
   [
    "mass-effect-le-reveal.mp4",
    53.0,
-   2.6,
+   1.6,
    [
     [
      0.0,
@@ -89,7 +89,7 @@
   [
    "mass-effect-le-reveal.mp4",
    24.4,
-   3.2,
+   4.2,
    [
     [
      0.0,
@@ -112,12 +112,7 @@
    "mass-effect-le-reveal.mp4",
    54.9,
    2.2,
-   [
-    [
-     0.0,
-     0.5
-    ]
-   ]
+   0.21
   ],
   [
    "mass-effect-le-reveal.mp4",
@@ -134,22 +129,10 @@
  "lines": [
   [
    1,
-   2,
-   [
-    [
-     "يقول ماثيو كارش (Matthew Karch)، رئيس الشركة الناشرة لريميك KOTOR،\nإن الأمر طُرح للنقاش داخليًا.",
-     {
-      "size": 40
-     }
-    ]
-   ]
-  ],
-  [
    3,
-   5,
    [
     [
-     "وقال إن الشركة تود التفكير في السلسلة\nلتأثيرها الثقافي الكبير.",
+     "يقول Matthew Karch، رئيس الشركة\nالناشرة لريميك KOTOR، إن الأمر طُرح للنقاش داخليًا.",
      {
       "size": 40
      }
@@ -157,11 +140,11 @@
    ]
   ],
   [
-   6,
+   4,
    8,
    [
     [
-     "ولم يؤكد حصول أي تواصل\nمع إلكترونيك آرتس، مالكة السلسلة.",
+     "وقال إن الشركة تود التفكير في السلسلة\nلتأثيرها الثقافي الكبير. ولم يؤكد حصول\nأي تواصل مع إلكترونيك آرتس، مالكة السلسلة.",
      {
       "size": 40
      }
@@ -352,5 +335,71 @@
   "new": "Saber's interest in Mass Effect, discussed inside the company",
   "cover": "(d) the game own art: Steam library picture of Mass Effect, Commander Shepard whole",
   "beats": "what Karch said, why, what he did not confirm"
+ },
+ "text_fit": {
+  "fitted": true,
+  "result": "fixed"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fixed",
+   "at": "2026-12-24T10:23:29Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-24T10:23:32Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-24T10:23:32Z"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fixed",
+   "at": "2026-12-24T10:23:29Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-24T10:23:32Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-24T10:23:32Z",
+   "station": "assets"
+  }
+ ],
+ "names_to_review": [
+  "Matthew Karch"
+ ],
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "distinct_pictures": 0,
+ "freshness": {
+  "assets": [
+   {
+    "file": "mass-effect-le-reveal.mp4",
+    "kind": "video",
+    "date": "2025-06-23",
+    "how": "dated url"
+   },
+   {
+    "file": "mass-effect-shepard-hero.jpg",
+    "kind": "keyart",
+    "date": "2019-09-02",
+    "how": "last-modified"
+   }
+  ],
+  "latest_release": "2021-05-14",
+  "actions": [],
+  "secs": 0.3
  }
 }
