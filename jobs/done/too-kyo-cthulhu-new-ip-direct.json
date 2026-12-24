@@ -6,7 +6,7 @@
  "story_class": "news",
  "built_by": "production-2",
  "render_lane": "server",
- "out": "cards/2026-12/too-kyo-cthulhu-new-ip-direct-reel-v2.mp4",
+ "out": "cards/2026-12/too-kyo-cthulhu-new-ip-direct-reel-v3.mp4",
  "footage": [
   {
    "file": "too-kyo-clean.mp4",
@@ -103,7 +103,7 @@
   ]
  ],
  "spoken": "ظهر المشروع في قائمة رسمية لبرنامج دعم حكومي ياباني. ويصفه الاستوديو بأنه تجربة قصصية غنية يمكن الاستمتاع بها في وقت قصير. ويبدو أن قصة اللعبة ستتفرع باختيارات اللاعب. ولا يُعرف بعد متى ستُنشر تفاصيل أخرى.",
- "headline": "يطوّر صنّاع The Hundred Line\nلعبة عنوانها المؤقت Cthulhu",
+ "headline": "مطورو The Hundred Line\nيعدّون لعبة جديدة",
  "hook_short": "عنوان مؤقت: Cthulhu\nمن Too Kyo",
  "label": "تقرير",
  "chip": "تقرير",
@@ -189,7 +189,7 @@
  "pace_ok": true,
  "rerender": {
   "reason": "server fault",
-  "note": "frame selection moved shots onto English dialogue boxes and a glitch frame, and the headline autofix left a cut sentence; one pre-cut clean clip and a shorter headline"
+  "note": "the headline autofix cut the sentence after the game name; a headline that fits two lines"
  },
  "text_fit": {
   "fitted": true,
@@ -198,24 +198,24 @@
  "stations": {
   "text_fit": {
    "result": "fixed",
-   "at": "2026-12-24T02:44:06Z",
+   "at": "2026-12-24T02:53:34Z",
    "what": "lines 1-3: re-broken at whole clauses; lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it"
   },
   "assets": {
    "result": "pass",
-   "at": "2026-12-24T02:44:08Z"
+   "at": "2026-12-24T02:53:36Z"
   }
  },
  "stations_log": [
   {
    "result": "fixed",
-   "at": "2026-12-24T02:44:06Z",
+   "at": "2026-12-24T02:53:34Z",
    "what": "lines 1-3: re-broken at whole clauses; lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it",
    "station": "text_fit"
   },
   {
    "result": "pass",
-   "at": "2026-12-24T02:44:08Z",
+   "at": "2026-12-24T02:53:36Z",
    "station": "assets"
   }
  ],
