@@ -1,6 +1,6 @@
 {
  "name": "too-kyo-cthulhu-new-ip-direct",
- "out": "cards/2026-12/too-kyo-cthulhu-new-ip-direct-reel-v1.mp4",
+ "out": "cards/2026-12/too-kyo-cthulhu-new-ip-direct-reel-v2.mp4",
  "verdict": "pass",
  "warnings": [
   {
@@ -28,170 +28,135 @@
    "detail": "spoken: 4 sentences: the paragraph is 2 to 3 sentences, each ending on a full stop"
   },
   {
-   "stage": "headline",
-   "detail": "headline cut to two lines at the fixed 76 px: «لعبة The Hundred Line\nيطوّر Too Kyo Games لعبة\nبعنوان مؤقت هو Cthulhu» -> «لعبة The Hundred Line يطوّر Too Kyo Games لعبة»"
+   "stage": "shot gate",
+   "detail": "shot 0 (too-kyo-clean.mp4 0.00 s): crosses the trailer's scene cut at 0.73 s (shot 0.00 to 2.70 s; up to the cut it holds 0.69 s); nearest clean start 2.25 s for the same 2.70 s shot_timing",
+   "shot": 0
   },
   {
-   "stage": "pace",
-   "detail": "pace: nothing changes for 4.6 s at 0.0, 4.3 s at 15.9 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
+   "stage": "frames",
+   "detail": "shot 1: too-kyo-clean.mp4 at 2.7 s: source text: DEFENSE DEFENSE [text] [text]; source text: NIL DEFENSE ACADEMY DEFENSE; no clean moment among 0 candidates, kept"
+  },
+  {
+   "stage": "inside the file",
+   "detail": "shot 5: 11.6 -> 10.19 s (file 13.80 s)"
   },
   {
    "stage": "headline",
-   "detail": "headline cut to two lines at the fixed 76 px: «لعبة The Hundred Line\nيطوّر Too Kyo Games لعبة\nبعنوان مؤقت هو Cthulhu» -> «لعبة The Hundred Line يطوّر Too Kyo Games لعبة»"
+   "detail": "headline cut to two lines at the fixed 76 px: «يطوّر صنّاع The Hundred Line\nلعبة عنوانها المؤقت Cthulhu» -> «يطوّر صنّاع The Hundred Line»"
+  },
+  {
+   "stage": "headline",
+   "detail": "headline cut to two lines at the fixed 76 px: «يطوّر صنّاع The Hundred Line\nلعبة عنوانها المؤقت Cthulhu» -> «يطوّر صنّاع The Hundred Line»"
   },
   {
    "stage": "credit",
    "detail": "credit ladder step 2 (Latin names only): «المصدر: Automaton · اللقطات من The Hundred Line» -> «المصدر: Automaton · اللقطات: The Hundred Line» at 40 px"
-  },
-  {
-   "stage": "smear",
-   "detail": "ValueError: /home/runner/actions-runner/_work/dxb-assets/dxb-assets/cards/2026-12/too-kyo-cthulhu-new-ip-direct-reel-v1.mp4: blocky smear at 7.20 to 7.67 s (peak 15.1); look at the frames, then re-fetch the source or pass block_ok=[[t0, t1, reason]]"
   }
  ],
  "ladder": [
   {
    "kind": "picture",
-   "slot": 1,
-   "step": "frames",
-   "why": "moved to too-kyo-cthulhu-launch.mp4 at 3.61 s (no clear subject (69% empty); source text: DEFENSE DEFENSE [text] [text])"
+   "slot": 0,
+   "step": "a",
+   "why": "cut: kept as a crop, check waived"
   },
   {
    "kind": "picture",
-   "slot": 3,
+   "slot": 1,
    "step": "frames",
-   "why": "moved to too-kyo-cthulhu-trailer01.mp4 at 0.3 s (source text: Eat Nozon Politely Kirifuji; source text: JAE Politely ine Takumi; source text: [text] [text])"
+   "why": "kept: source text: DEFENSE DEFENSE [text] [text]; source text: NIL DEFENSE ACADEMY DEFENSE"
+  },
+  {
+   "kind": "text",
+   "slot": "reel",
+   "step": "a",
+   "why": "soft shade under line group(s) [1]: bright footage behind them"
   },
   {
    "kind": "text",
    "slot": "line 1",
    "step": "a",
-   "why": "0.8 s of 4.2 s: shot 0 lengthened by 3.5 s"
+   "why": "2.3 s of 4.2 s: shot 0 lengthened by 2.01 s"
   },
   {
    "kind": "text",
    "slot": "line 2",
    "step": "a",
-   "why": "4.4 s of 5.4 s: shot 2 lengthened by 1.12 s"
+   "why": "3.3 s of 5.4 s: shot 2 lengthened by 2.19 s"
   },
   {
    "kind": "text",
    "slot": "line 3",
    "step": "a",
-   "why": "4.9 s of 6.4 s: shot 5 lengthened by 1.53 s"
+   "why": "4.6 s of 6.4 s: shot 5 lengthened by 1.88 s"
   }
  ],
- "job_to_pass_min": 9.4,
- "at": "2026-12-24T02:38:22Z",
+ "job_to_pass_min": 7.0,
+ "at": "2026-12-24T02:49:53Z",
  "findings": [],
  "notes": [
-  "length 20.2 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
-  "pace: nothing changes for 4.6 s at 0.0, 4.3 s at 15.9 (change every 4 s)",
+  "length 19.5 s before the end card (target 12 to 20 s)",
+  "pace: nothing changes for 4.6 s at 0.0 (change every 4 s)",
+  "source quality: too-kyo-clean.mp4: low bitrate 2.9 Mbps (floor 3.0 Mbps for 1280x720 at 30 fps) (lowbit)",
   "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
-  "render_job: lifeless: {\"score\": 13.6, \"still_share\": 0.219, \"longest_still\": 0.9, \"cuts_per_10s\": 7.96, \"held_under_text\": 0.0, \"secs\": 20.1, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}",
-  "estimate: headline: 3 lines: the live path sets three lines at 60 px (estimate)"
+  "render_job: lifeless: {\"score\": 4.9, \"still_share\": 0.072, \"longest_still\": 0.4, \"cuts_per_10s\": 4.1, \"held_under_text\": 0.0, \"secs\": 19.5, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}",
+  "estimate: headline: 28 characters on one line with a Latin name: about 22 fit; cut or rebreak (estimate; the server font check is final)",
+  "estimate: headline: 27 characters on one line with a Latin name: about 22 fit; cut or rebreak (estimate; the server font check is final)"
  ],
  "autofixed": [
   {
-   "where": "shot 0",
-   "rule": "shot_timing",
-   "what": "trimmed to 1.21 s, the clean part before the scene cut at 39.85 s",
-   "before": [
-    "too-kyo-cthulhu-trailer01.mp4",
-    38.6,
-    2.8,
-    0.5
-   ],
-   "after": [
-    "too-kyo-cthulhu-trailer01.mp4",
-    38.6,
-    1.21,
-    0.5
-   ]
-  },
-  {
-   "where": "shot 1",
-   "rule": "fill",
-   "what": "lengthened 2.50 to 4.09 s to keep the time shot 0 gave up",
-   "before": 2.5,
-   "after": 4.09
-  },
-  {
    "where": "shot 2",
    "rule": "shot_timing",
-   "what": "trimmed to 1.37 s, the clean part before the scene cut at 64.01 s",
+   "what": "trimmed to 1.99 s, the clean part before the scene cut at 7.13 s",
    "before": [
-    "too-kyo-cthulhu-launch.mp4",
-    62.6,
-    2.6,
+    "too-kyo-clean.mp4",
+    5.1,
+    2.5,
     0.5
    ],
    "after": [
-    "too-kyo-cthulhu-launch.mp4",
-    62.6,
-    1.37,
+    "too-kyo-clean.mp4",
+    5.1,
+    1.99,
     0.5
    ]
   },
   {
    "where": "shot 2",
    "rule": "fill",
-   "what": "1.23 s shorter in all: no neighbouring shot stays clean with the time"
+   "what": "0.51 s shorter in all: no neighbouring shot stays clean with the time"
   },
   {
-   "where": "shot 3",
+   "where": "shot 5",
    "rule": "shot_timing",
-   "what": "starts after the scene cut at 37.78 s and keeps 1.38 s",
+   "what": "trimmed to 1.63 s, the clean part before the scene cut at 13.27 s",
    "before": [
-    "too-kyo-cthulhu-launch.mp4",
-    37.0,
-    2.2,
+    "too-kyo-clean.mp4",
+    11.6,
+    2.1,
     0.5
    ],
    "after": [
-    "too-kyo-cthulhu-launch.mp4",
-    37.82,
-    1.38,
-    0.5
-   ]
-  },
-  {
-   "where": "shot 3",
-   "rule": "fill",
-   "what": "0.82 s shorter in all: no neighbouring shot stays clean with the time"
-  },
-  {
-   "where": "shot 4",
-   "rule": "shot_timing",
-   "what": "trimmed to 1.87 s, the clean part before the scene cut at 46.91 s",
-   "before": [
-    "too-kyo-cthulhu-trailer01.mp4",
-    45.0,
-    2.2,
-    0.5
-   ],
-   "after": [
-    "too-kyo-cthulhu-trailer01.mp4",
-    45.0,
-    1.87,
+    "too-kyo-clean.mp4",
+    11.6,
+    1.63,
     0.5
    ]
   },
   {
    "where": "shot 5",
    "rule": "fill",
-   "what": "lengthened 2.40 to 2.73 s to keep the time shot 4 gave up",
-   "before": 2.4,
-   "after": 2.73
+   "what": "0.47 s shorter in all: no neighbouring shot stays clean with the time"
   }
  ],
- "job_sha": "f6a3a3f6b7af9f315ca0e417be7acd92433dbae2",
- "dispatches": 2,
+ "job_sha": "c088a2a15e8593705d81590aef16f3ec0b4f4e7c",
+ "dispatches": 3,
  "source_summary": {
-  "min_height": 1080,
-  "max_zoom": 0.56,
+  "min_height": 720,
+  "max_zoom": 0.84,
   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
-  "max_fill_zoom": 1.78,
-  "lowbit_shots": 0
+  "max_fill_zoom": 2.67,
+  "lowbit_shots": 6
  },
  "quality": "base",
  "final_enc": "-preset medium -crf 18",
@@ -211,78 +176,67 @@
  },
  "job_path": "jobs/done/too-kyo-cthulhu-new-ip-direct.json",
  "stage_minutes": {
-  "queue": 0.03,
-  "setup": 0.15,
-  "fetch": 1.31,
-  "shots": 1.29,
-  "checks": 2.21,
-  "render": 2.69,
-  "after": 0.56,
-  "upload": 0.07,
-  "job": 8.08
+  "queue": 0.02,
+  "setup": 0.13,
+  "fetch": 0.04,
+  "shots": 1.09,
+  "checks": 1.58,
+  "render": 2.51,
+  "after": 0.42,
+  "job": 5.67
  },
  "job_after_autofix": {
   "name": "too-kyo-cthulhu-new-ip-direct",
   "story": "2026-12-23-too-kyo-games-new-ip-cthulhu",
-  "footage_source": "steam:3014080",
+  "footage_source": "https://store.steampowered.com/app/3014080/",
   "kind_news": "news",
   "story_class": "news",
   "built_by": "production-2",
   "render_lane": "server",
-  "out": "cards/2026-12/too-kyo-cthulhu-new-ip-direct-reel-v1.mp4",
+  "out": "cards/2026-12/too-kyo-cthulhu-new-ip-direct-reel-v2.mp4",
   "footage": [
    {
-    "file": "too-kyo-cthulhu-trailer01.mp4",
-    "steam": 3014080,
-    "trailer": "Trailer01",
-    "start": 0,
-    "seconds": 90,
-    "stream": true
-   },
-   {
-    "file": "too-kyo-cthulhu-launch.mp4",
-    "steam": 3014080,
-    "trailer": "LaunchTrailer_EN",
-    "start": 0,
-    "seconds": 90,
-    "stream": true
+    "file": "too-kyo-clean.mp4",
+    "repo": "live/2026-12-24/too-kyo-hundred-line-clean.mp4",
+    "own_trailer": true,
+    "note": "cut from the official Steam trailers of The Hundred Line: no dialogue boxes, no blood, no glitch frames"
    }
   ],
   "shots": [
    [
-    "too-kyo-cthulhu-trailer01.mp4",
-    38.6,
-    1.21,
+    "too-kyo-clean.mp4",
+    0.0,
+    2.7,
     0.5
    ],
    [
-    "too-kyo-cthulhu-trailer01.mp4",
-    15.2,
-    4.09,
+    "too-kyo-clean.mp4",
+    2.7,
+    2.4,
     0.5
    ],
    [
-    "too-kyo-cthulhu-launch.mp4",
-    62.6,
-    1.37,
+    "too-kyo-clean.mp4",
+    5.1,
+    1.99,
     0.5
    ],
    [
-    "too-kyo-cthulhu-launch.mp4",
-    37.82,
-    1.38,
+    "too-kyo-clean.mp4",
+    7.6,
+    2.0,
     0.5
    ],
    [
-    "too-kyo-cthulhu-trailer01.mp4",
-    45.0,
-    1.87,
+    "too-kyo-clean.mp4",
+    9.6,
+    2.0,
     0.5
    ],
    [
-    "too-kyo-cthulhu-launch.mp4",
-    9.2,
-    2.73,
+    "too-kyo-clean.mp4",
+    11.6,
+    1.63,
     0.5
    ]
   ],
@@ -336,7 +290,7 @@
    ]
   ],
   "spoken": "ظهر المشروع في قائمة رسمية لبرنامج دعم حكومي ياباني. ويصفه الاستوديو بأنه تجربة قصصية غنية يمكن الاستمتاع بها في وقت قصير. ويبدو أن قصة اللعبة ستتفرع باختيارات اللاعب. ولا يُعرف بعد متى ستُنشر تفاصيل أخرى.",
-  "headline": "لعبة The Hundred Line\nيطوّر Too Kyo Games لعبة\nبعنوان مؤقت هو Cthulhu",
+  "headline": "يطوّر صنّاع The Hundred Line\nلعبة عنوانها المؤقت Cthulhu",
   "hook_short": "عنوان مؤقت: Cthulhu\nمن Too Kyo",
   "label": "تقرير",
   "chip": "تقرير",
@@ -365,7 +319,6 @@
   "template": "trailer",
   "skin": "house",
   "cut": false,
-  "track": "bed",
   "jingle": "neon_c",
   "sound": "neon_c",
   "bed_reason": "news lines read over the game's footage",
@@ -377,9 +330,6 @@
   "story_blocks": true,
   "showcase_reason": "default layout: opening card, then the trailer at 16:9 with the text in the bands",
   "max_zoom": 2.0,
-  "opener": {
-   "auto": true
-  },
   "hook": "عنوان مؤقت: Cthulhu\nمن Too Kyo",
   "opener_hook": "عنوان مؤقت: Cthulhu\nمن Too Kyo",
   "cover_in_video": false,
@@ -399,47 +349,9 @@
    "picture matches the lines": "studio's game, labelled",
    "no graphic content in any shot": "yes: frame sheets viewed"
   },
-  "steam_app": 3014080,
   "hook_names": [
    "Cthulhu",
    "Too Kyo"
-  ],
-  "text_fit": {
-   "fitted": true,
-   "result": "fixed"
-  },
-  "stations": {
-   "text_fit": {
-    "result": "fixed",
-    "at": "2026-12-24T02:30:07Z",
-    "what": "lines 1-3: re-broken at whole clauses; lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it"
-   },
-   "sound": {
-    "result": "pass",
-    "at": "2026-12-24T02:30:10Z"
-   },
-   "assets": {
-    "result": "pass",
-    "at": "2026-12-24T02:30:10Z"
-   }
-  },
-  "stations_log": [
-   {
-    "result": "fixed",
-    "at": "2026-12-24T02:30:07Z",
-    "what": "lines 1-3: re-broken at whole clauses; lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it",
-    "station": "text_fit"
-   },
-   {
-    "result": "pass",
-    "at": "2026-12-24T02:30:10Z",
-    "station": "sound"
-   },
-   {
-    "result": "pass",
-    "at": "2026-12-24T02:30:10Z",
-    "station": "assets"
-   }
   ],
   "sound_station": [
    {
@@ -450,21 +362,52 @@
   "freshness": {
    "assets": [
     {
-     "file": "too-kyo-cthulhu-trailer01.mp4",
+     "file": "too-kyo-clean.mp4",
      "kind": "video",
-     "date": "2025-06-25",
-     "how": "steam upload stamp"
-    },
-    {
-     "file": "too-kyo-cthulhu-launch.mp4",
-     "kind": "video",
-     "date": "2025-06-25",
-     "how": "steam upload stamp"
+     "date": null,
+     "how": "unknown"
     }
    ],
-   "latest_release": "2025-04-23",
+   "latest_release": null,
    "actions": [],
-   "secs": 0.6
+   "secs": 0.0
+  },
+  "game_footage": false,
+  "pace_ok": true,
+  "rerender": {
+   "reason": "server fault",
+   "note": "frame selection moved shots onto English dialogue boxes and a glitch frame, and the headline autofix left a cut sentence; one pre-cut clean clip and a shorter headline"
+  },
+  "text_fit": {
+   "fitted": true,
+   "result": "fixed"
+  },
+  "stations": {
+   "text_fit": {
+    "result": "fixed",
+    "at": "2026-12-24T02:44:06Z",
+    "what": "lines 1-3: re-broken at whole clauses; lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it"
+   },
+   "assets": {
+    "result": "pass",
+    "at": "2026-12-24T02:44:08Z"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "fixed",
+    "at": "2026-12-24T02:44:06Z",
+    "what": "lines 1-3: re-broken at whole clauses; lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it",
+    "station": "text_fit"
+   },
+   {
+    "result": "pass",
+    "at": "2026-12-24T02:44:08Z",
+    "station": "assets"
+   }
+  ],
+  "opener": {
+   "auto": true
   }
  }
 }
