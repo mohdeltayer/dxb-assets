@@ -1,29 +1,14 @@
 {
  "job": "weekly-releases-dec28-jan3-pc-switch",
- "at": "2026-12-24T23:28:38Z",
- "run": "51686247523",
+ "at": "2026-12-24T23:30:58Z",
+ "run": "51686540642",
  "verdict": "fail",
  "findings": [
   {
    "check": "render",
-   "detail": "text check: 2 problems"
-  },
-  {
-   "where": "line 7",
-   "rule": "latin_first",
-   "text": "Apocalypse.",
-   "fix": "open the line on an Arabic word («تصدر Warhammer...», not «Warhammer تصدر...»), or rebreak",
-   "check": "text"
-  },
-  {
-   "where": "line 7",
-   "rule": "font_check",
-   "text": "",
-   "fix": "",
-   "detail": "story line opens on 'Apocalypse.', not an Arabic word; rebreak or reword: Apocalypse.",
-   "check": "text"
+   "detail": "KeyError: 'out'"
   }
  ],
  "quick_only": false,
- "reason": "text check: 2 problems; latin_first; story line opens on 'Apocalypse.', not an Arabic word; rebreak or reword: Apocalypse."
+ "reason": "KeyError: 'out'"
 }
