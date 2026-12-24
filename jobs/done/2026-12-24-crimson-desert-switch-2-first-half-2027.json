@@ -8,56 +8,63 @@
  "skin_why": "genre action: its kit is not built yet (skins.KITS scifi, fantasy)",
  "built_by": "server-slip",
  "render_lane": "server",
- "out": "cards/2026-12/2026-12-24-crimson-desert-switch-2-first-half-2027-reel-v1.mp4",
- "split_fallback": "ladder",
+ "out": "cards/2026-12/2026-12-24-crimson-desert-switch-2-first-half-2027-reel-v2.mp4",
  "footage": [
+  {
+   "file": "crimson-desert-keyart.jpg",
+   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/library_600x900_2x.jpg",
+   "kind": "keyart",
+   "subject": true
+  },
   {
    "file": "cd-enhanced.mp4",
    "own_trailer": true,
    "stream": true,
-   "url": "https://video.akamai.steamstatic.com/store_trailers/3321460/1724826854/cbd1e430f212635a9749c326a39461e196c2d3a6/1787797072/hls_264_master.m3u8?t=1787809904"
+   "url": "https://video.akamai.steamstatic.com/store_trailers/3321460/1724826854/cbd1e430f212635a9749c326a39461e196c2d3a6/1787797072/hls_264_master.m3u8?t=1787809904",
+   "start": 0,
+   "seconds": 64
   }
  ],
  "shots": [
   [
    "cd-enhanced.mp4",
-   0.0,
+   22.7,
    3.8,
    null
   ],
   [
    "cd-enhanced.mp4",
-   0.0,
+   16.75,
    2.67,
    null
   ],
   [
    "cd-enhanced.mp4",
-   0.0,
+   41.85,
    2.67,
    null
   ],
   [
    "cd-enhanced.mp4",
-   0.0,
+   44.2,
    2.78,
    null
   ],
   [
    "cd-enhanced.mp4",
-   0.0,
+   1.6,
    2.78,
    null
   ],
   [
    "cd-enhanced.mp4",
-   0.0,
+   47.02,
    2.64,
    null
   ],
   [
    "cd-enhanced.mp4",
-   0.0,
+   8.9,
    2.64,
    null
   ]
@@ -133,11 +140,7 @@
  "template": "trailer",
  "skin": "house",
  "cut": false,
- "track": [
-  "cd-enhanced.mp4",
-  0.0
- ],
- "track_from_first_shot": true,
+ "track": "bed",
  "angle": {
   "why_now": "بيرل أبيس أعلنت خططها في مقابلة نشرها موقع كوري يوم 24 ديسمبر، ولم يصدر بيان رسمي منفصل بعد",
   "what_it_means_here": "أصحاب Switch 2 سينتظرون حتى العام المقبل، ولم يحدد الاستوديو بعد يوم الإصدار ولا سعر هذه النسخة"
@@ -147,8 +150,10 @@
   "template": "trailer: kind none: no figure or person leads the story, so a plain announcement",
   "skin": "house: genre action: its kit is not built yet (skins.KITS scifi, fantasy)",
   "footage": "cd-enhanced.mp4 from the resolver (steam:3321460)",
-  "shots": "server-picked clean stretches in source order (autoshots)",
-  "music": "the trailer's own sound from the first shot (sound ladder: split, music only, franchise theme, our bed)"
+  "shots": "hand-picked text-free stretches of the Enhanced announcement trailer",
+  "music": "our bed",
+  "new": "the Switch 2 version, first half of 2027",
+  "cover": "Steam library portrait art (Pearl Abyss): Kliff, whole and lit (step 5D d)"
  },
  "reel_check": {
   "source read and first report noted": "yes: Eurogamer (https://www.eurogamer.net/crimson-desert-switch-2-pearl-abyss-new-mmo); first report: ThisIsGame interview with Pearl Abyss CEO Heo Jin-young, via Eurogamer, 2026-12-24",
@@ -166,46 +171,6 @@
  "hook_short": "لعبة Crimson Desert\nقادمة إلى Switch 2",
  "platforms": [
   "switch2"
- ],
- "text_fit": {
-  "fitted": true,
-  "result": "pass"
- },
- "stations": {
-  "text_fit": {
-   "result": "pass",
-   "at": "2026-12-24T20:28:22Z"
-  },
-  "assets": {
-   "result": "pass",
-   "at": "2026-12-24T20:28:22Z"
-  },
-  "sound": {
-   "result": "pass",
-   "at": "2026-12-24T20:28:22Z"
-  }
- },
- "stations_log": [
-  {
-   "result": "pass",
-   "at": "2026-12-24T20:16:14Z",
-   "station": "text_fit"
-  },
-  {
-   "result": "pass",
-   "at": "2026-12-24T20:28:22Z",
-   "station": "assets"
-  },
-  {
-   "result": "pass",
-   "at": "2026-12-24T20:28:22Z",
-   "station": "text_fit"
-  },
-  {
-   "result": "pass",
-   "at": "2026-12-24T20:28:22Z",
-   "station": "sound"
-  }
  ],
  "max_zoom": 2.0,
  "line": {
@@ -231,5 +196,25 @@
   4,
   5,
   6
- ]
+ ],
+ "bed_reason": "shots from separate moments of the announcement trailer, our bed",
+ "opener": {
+  "cover_footage": true,
+  "cover_at": [
+   [
+    "crimson-desert-keyart.jpg",
+    0.0
+   ]
+  ]
+ },
+ "cover_at": [
+  [
+   "crimson-desert-keyart.jpg",
+   0.0
+  ]
+ ],
+ "rerender": {
+  "reason": "unreadable text",
+  "note": "v1 ran a review-quotes trailer swapped in by the freshness step: cut quotes on screen, black opening, cover from behind"
+ }
 }
