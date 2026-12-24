@@ -22,7 +22,7 @@
   [
    "stellar-warfare-full-release-may-7-direct-trailer.mp4",
    14.2,
-   2.4,
+   3.07,
    [
     [
      0.0,
@@ -32,8 +32,8 @@
   ],
   [
    "stellar-warfare-full-release-may-7-direct-trailer.mp4",
-   20.0,
-   2.4,
+   20.67,
+   1.73,
    [
     [
      0.0,
@@ -44,7 +44,7 @@
   [
    "stellar-warfare-full-release-may-7-direct-trailer.mp4",
    22.2,
-   2.2,
+   1.42,
    [
     [
      0.0,
@@ -55,7 +55,7 @@
   [
    "stellar-warfare-full-release-may-7-direct-trailer.mp4",
    4.2,
-   2.4,
+   3.18,
    [
     [
      0.0,
@@ -169,8 +169,8 @@
   ]
  ],
  "spoken": "أعلن Tense Games الموعد بعد أكثر من خمس سنوات من التطوير. استراتيجية فورية في الفضاء، تبني فيها سفنك وتقود أسطولك. ويقول الاستوديو إن التطوير مستمر بعد الإصدار.",
- "headline": "Stellar Warfare\nإصدارها الكامل\nفي 7 مايو",
- "hook_short": "موعد Stellar Warfare\n7 مايو 2027",
+ "headline": "لعبة Stellar Warfare\nإصدارها الكامل\nفي 7 مايو",
+ "hook_short": "Stellar Warfare إصدارها الكامل في 7 مايو",
  "label": "رسمي",
  "chip": "رسمي",
  "game": "Stellar Warfare",
@@ -195,8 +195,8 @@
  "skin": "house",
  "cut": false,
  "track": "bed",
- "jingle": "neon_c",
- "sound": "neon_c",
+ "jingle": "neon",
+ "sound": "neon",
  "layout": "showcase",
  "showcase_bg": "blur",
  "showcase_fit": "full",
@@ -227,5 +227,61 @@
  "hook": "موعد Stellar Warfare\n7 مايو 2027",
  "opener_hook": "موعد Stellar Warfare\n7 مايو 2027",
  "cover_in_video": false,
- "bed_reason": "news read over footage of an older trailer; the story is not the trailer itself"
+ "bed_reason": "news read over footage of an older trailer; the story is not the trailer itself",
+ "text_fit": {
+  "fitted": true,
+  "result": "fixed"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fixed",
+   "at": "2026-12-24T00:28:25Z",
+   "what": "cover hook: hook_short «Stellar Warfare إصدارها الكامل في 7 مايو» (shortened by rule; the hook is drawn first when it fits)"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-24T00:28:27Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-24T00:28:27Z"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fixed",
+   "at": "2026-12-24T00:28:25Z",
+   "what": "cover hook: hook_short «Stellar Warfare إصدارها الكامل في 7 مايو» (shortened by rule; the hook is drawn first when it fits)",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-24T00:28:27Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-24T00:28:27Z",
+   "station": "assets"
+  }
+ ],
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "freshness": {
+  "assets": [
+   {
+    "file": "stellar-warfare-full-release-may-7-direct-trailer.mp4",
+    "kind": "video",
+    "date": "2025-06-22",
+    "how": "dated url"
+   }
+  ],
+  "latest_release": "2021-08-04",
+  "actions": [],
+  "secs": 0.3
+ }
 }

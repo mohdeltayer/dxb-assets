@@ -394296,5 +394296,268 @@
   "sound": "bed:neon_c (news read over footage of an older trailer; the story is not the trailer itself)",
   "footage": true,
   "upload_secs": 4.0
+ },
+ {
+  "name": "stellar-warfare-full-release-may-7-direct-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-24T00:32Z",
+  "stages": {
+   "checks": 4.7,
+   "montage": 26.1,
+   "text": 22.6,
+   "audio": 0.4,
+   "outro": 10.1
+  },
+  "total": 64.1,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-24T00:31Z",
+  "finished_at": "2026-12-24T00:32Z",
+  "render_min": 1.07,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "stellar-warfare-full-release-may-7-direct-trailer.mp4",
+    "start": 14.2,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 4.98,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": true
+   },
+   {
+    "shot": 1,
+    "file": "stellar-warfare-full-release-may-7-direct-trailer.mp4",
+    "start": 20.67,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 4.98,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": true
+   },
+   {
+    "shot": 2,
+    "file": "stellar-warfare-full-release-may-7-direct-trailer.mp4",
+    "start": 22.2,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 4.98,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": true
+   },
+   {
+    "shot": 3,
+    "file": "stellar-warfare-full-release-may-7-direct-trailer.mp4",
+    "start": 4.2,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 4.98,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": true
+   },
+   {
+    "shot": 4,
+    "file": "stellar-warfare-full-release-may-7-direct-trailer.mp4",
+    "start": 33.9,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 4.98,
+    "rows": 678,
+    "zoom": 0.56,
+    "zoom_fill": 2.83,
+    "lowbit": true
+   },
+   {
+    "shot": 5,
+    "file": "stellar-warfare-full-release-may-7-direct-trailer.mp4",
+    "start": 10.2,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 4.98,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": true
+   },
+   {
+    "shot": 6,
+    "file": "stellar-warfare-full-release-may-7-direct-trailer.mp4",
+    "start": 18.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 4.98,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": true
+   },
+   {
+    "shot": 7,
+    "file": "stellar-warfare-full-release-may-7-direct-trailer.mp4",
+    "start": 24.2,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 4.98,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": true
+   },
+   {
+    "shot": 8,
+    "file": "stellar-warfare-full-release-may-7-direct-trailer.mp4",
+    "start": 28.4,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 4.98,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": true
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 0.56,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 2.83,
+   "lowbit_shots": 9
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "key art",
+  "cover_rung": "3: official screenshot",
+  "cover_art": "screenshot (Steam, official) https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1113030/ss_df3ca35e1334b8be1f04ac638b88daf54595ba06.1920x1080.jpg?t=1795544481",
+  "cover_rule4": "met",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -20.31,
+   "input_tp": -10.89,
+   "gain_db": 6.31,
+   "target": -14.0,
+   "card_untouched_from": 17.988,
+   "result": "fixed",
+   "what": "body -20.3 LUFS, -10.9 dBTP: one gain of +6.31 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 30.7,
+   "still_share": 0.201,
+   "longest_still": 1.6,
+   "cuts_per_10s": 0.0,
+   "held_under_text": 0.0,
+   "secs": 17.9,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 14.7,
+   "shots": 48.5,
+   "checks": 119.9,
+   "render": 163.9,
+   "after": 43.5
+  },
+  "softgate": {
+   "warnings": 10,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "a",
+     "why": "stellar-warfare-full-release-may-7-direct-trailer.mp4 at 33.9 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "picture",
+     "slot": 0,
+     "step": "frames",
+     "why": "kept: source text: TAKE DIREC YOUR SHIP; source text: TAKE YOUR SHIPS TAKE; source text: TAKE YOUR TAKE YOUR"
+    },
+    {
+     "kind": "picture",
+     "slot": 1,
+     "step": "frames",
+     "why": "kept: no clear subject (67% empty); soft or blurred (3.4); soft or blurred (3.5); soft or blurred (3.9); source text: CAME SCINEMATIC CAME [text]; source text: CINE TIE CAMERA CINE; too dark"
+    },
+    {
+     "kind": "picture",
+     "slot": 2,
+     "step": "frames",
+     "why": "kept: no clear subject (67% empty); soft or blurred (3.4); soft or blurred (3.5); source text: CAMERA CAMERA [text]; source text: [text]; too dark"
+    },
+    {
+     "kind": "picture",
+     "slot": 3,
+     "step": "frames",
+     "why": "kept: source text: ECONOMY ECONOMY [text]; source text: Thomas Armor class Heavy; too dark"
+    },
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "frames",
+     "why": "kept: black; no clear subject (83% empty); source text: CTC WARFARE Steam Now; source text: WARFARE Steam Now PATREONCOMTENSEGAMES"
+    },
+    {
+     "kind": "picture",
+     "slot": 5,
+     "step": "frames",
+     "why": "kept: soft or blurred (3.8); source text: LOCK AND LOCK [text]; source text: SHII WEAPONS SHII WEAPONS; source text: the Damaged blueprint AND"
+    },
+    {
+     "kind": "picture",
+     "slot": 6,
+     "step": "frames",
+     "why": "kept: no clear subject (67% empty); source text: FORTIFY FORTIFY [text]; source text: ORTEF your ORTEF your; too dark"
+    },
+    {
+     "kind": "picture",
+     "slot": 7,
+     "step": "frames",
+     "why": "kept: source text: AND MULTIP MULTIP [text]; source text: SIN OOP AND MULTIPL; source text: SINGLEPL COOP AND MULTIPLA"
+    },
+    {
+     "kind": "picture",
+     "slot": 8,
+     "step": "frames",
+     "why": "kept: no clear subject (67% empty); source text: DESTROY FOES DESTROY FOES; source text: TROY TROY vobR [text]; source text: [text]"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 391,
+  "queue_wait_secs": 2,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1336,
+  "peak_mem_mb": 2884,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 109518,
+  "peak_disk_mb": 110564,
+  "min_disk_free_mb": 135542,
+  "setup_min": 0.12,
+  "story": "stellar-warfare-full-release-may-7-direct",
+  "job_sha": "60693b0aed3b5c1038307985dc14b2ab3cc96485",
+  "dispatches": 1,
+  "sound": "bed:neon (news read over footage of an older trailer; the story is not the trailer itself)",
+  "footage": true
  }
 ]
