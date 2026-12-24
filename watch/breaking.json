@@ -1,10 +1,11 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-24T20:30:08Z",
- "seq": 2184,
+ "generated_at": "2026-12-24T20:52:15Z",
+ "seq": 2185,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [
+ "items": [],
+ "recent": [
   {
    "id": 56199,
    "source": "Nintendo US",
@@ -16,9 +17,7 @@
    "media": [],
    "breaking_source": true,
    "breaking_seq": 2184
-  }
- ],
- "recent": [
+  },
   {
    "id": 56179,
    "source": "PlayStation (YouTube)",
@@ -180,30 +179,13 @@
    ],
    "breaking_source": true,
    "breaking_seq": 2152
-  },
-  {
-   "id": 55129,
-   "source": "PlayStation (YouTube)",
-   "source_kind": "youtube",
-   "title": "It’s a great day to dive into a supersized platforming adventure with Astro Bot",
-   "url": "https://www.youtube.com/shorts/3JWoU1UP-qI",
-   "published": "2026-12-23T20:25Z",
-   "first_seen": "2026-12-23T20:45:04Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i4.ytimg.com/vi/3JWoU1UP-qI/hqdefault.jpg"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 2149
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-24T20:30:04Z",
+  "last_poll_at": "2026-12-24T20:50:14Z",
   "sources_enabled": 112,
-  "sources_ok": 112,
+  "sources_ok": 111,
   "sources_failing": 0,
   "failed": []
  }
