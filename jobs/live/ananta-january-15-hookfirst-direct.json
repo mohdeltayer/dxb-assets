@@ -22,7 +22,7 @@
  "name": "ananta-january-15-hookfirst-direct",
  "story": "2026-12-25-ananta-release-january-15",
  "footage_source": "steam:4814120",
- "out": "cards/2026-12/ananta-january-15-hookfirst-direct-reel-v1.mp4",
+ "out": "cards/2026-12/ananta-january-15-hookfirst-direct-reel-v2.mp4",
  "footage": [
   {
    "file": "ananta.mp4",
@@ -36,8 +36,8 @@
  "shots": [
   [
    "ananta.mp4",
-   21.8,
-   2.3,
+   22.3,
+   2.2,
    [
     [
      0.0,
@@ -47,8 +47,8 @@
   ],
   [
    "ananta.mp4",
-   26.0,
-   2.3,
+   26.3,
+   2.2,
    [
     [
      0.0,
@@ -58,8 +58,8 @@
   ],
   [
    "ananta.mp4",
-   36.0,
-   2.3,
+   47.0,
+   2.2,
    [
     [
      0.0,
@@ -69,8 +69,19 @@
   ],
   [
    "ananta.mp4",
-   40.2,
-   2.3,
+   58.0,
+   2.2,
+   [
+    [
+     0.0,
+     0.5
+    ]
+   ]
+  ],
+  [
+   "ananta.mp4",
+   51.0,
+   2.2,
    [
     [
      0.0,
@@ -81,19 +92,13 @@
   [
    "ananta.mp4",
    72.0,
-   1.0,
+   2.2,
    [
     [
      0.0,
      0.5
     ]
    ]
-  ],
-  [
-   "ananta.mp4",
-   74.0,
-   3.6,
-   0.8
   ]
  ],
  "lines": [
@@ -188,96 +193,96 @@
  "cut_ok": [
   [
    "ananta.mp4",
-   21.8,
+   22.3,
    "one stretch of the official trailer"
   ],
   [
    "ananta.mp4",
-   26.0,
+   26.3,
    "one stretch of the official trailer"
   ],
   [
    "ananta.mp4",
-   36.0,
+   47.0,
    "one stretch of the official trailer"
   ],
   [
    "ananta.mp4",
-   40.2,
+   58.0,
+   "one stretch of the official trailer"
+  ],
+  [
+   "ananta.mp4",
+   51.0,
    "one stretch of the official trailer"
   ],
   [
    "ananta.mp4",
    72.0,
-   "one stretch of the official trailer"
-  ],
-  [
-   "ananta.mp4",
-   74.0,
    "one stretch of the official trailer"
   ]
  ],
  "frame_ok": [
   [
    "ananta.mp4",
-   21.8,
+   22.3,
    "showcase layout shows the whole frame"
   ],
   [
    "ananta.mp4",
-   26.0,
+   26.3,
    "showcase layout shows the whole frame"
   ],
   [
    "ananta.mp4",
-   36.0,
+   47.0,
    "showcase layout shows the whole frame"
   ],
   [
    "ananta.mp4",
-   40.2,
+   58.0,
+   "showcase layout shows the whole frame"
+  ],
+  [
+   "ananta.mp4",
+   51.0,
    "showcase layout shows the whole frame"
   ],
   [
    "ananta.mp4",
    72.0,
-   "showcase layout shows the whole frame"
-  ],
-  [
-   "ananta.mp4",
-   74.0,
    "showcase layout shows the whole frame"
   ]
  ],
  "letterbox_ok": [
   [
    "ananta.mp4",
-   21.8,
+   22.3,
    "the trailer shown whole"
   ],
   [
    "ananta.mp4",
-   26.0,
+   26.3,
    "the trailer shown whole"
   ],
   [
    "ananta.mp4",
-   36.0,
+   47.0,
    "the trailer shown whole"
   ],
   [
    "ananta.mp4",
-   40.2,
+   58.0,
+   "the trailer shown whole"
+  ],
+  [
+   "ananta.mp4",
+   51.0,
    "the trailer shown whole"
   ],
   [
    "ananta.mp4",
    72.0,
-   "the trailer shown whole"
-  ],
-  [
-   "ananta.mp4",
-   74.0,
    "the trailer shown whole"
   ]
  ],
@@ -286,45 +291,16 @@
   "line": "تصدر مجانًا 15 يناير",
   "line_at": "below"
  },
- "sound_station": [
-  {
-   "result": "pass",
-   "what": ""
-  }
+ "blocked_add": [
+  [
+   "ananta.mp4",
+   42.3,
+   44.0,
+   "bodies on the ground with red stains, handguns"
+  ]
  ],
- "stations": {
-  "sound": {
-   "result": "pass",
-   "at": "2026-12-24T21:35:31Z"
-  },
-  "assets": {
-   "result": "pass",
-   "at": "2026-12-24T21:35:31Z"
-  }
- },
- "stations_log": [
-  {
-   "result": "pass",
-   "at": "2026-12-24T21:35:31Z",
-   "station": "sound"
-  },
-  {
-   "result": "pass",
-   "at": "2026-12-24T21:35:31Z",
-   "station": "assets"
-  }
- ],
- "freshness": {
-  "assets": [
-   {
-    "file": "ananta.mp4",
-    "kind": "video",
-    "date": "2028-06-07",
-    "how": "dated url"
-   }
-  ],
-  "latest_release": "2027-01-14",
-  "actions": [],
-  "secs": 0.2
+ "rerender": {
+  "reason": "graphic",
+  "note": "bodies on the ground with red stains at 10.5 s; shots moved away from that trailer scene"
  }
 }
