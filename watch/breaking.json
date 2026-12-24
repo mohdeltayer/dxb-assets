@@ -1,10 +1,11 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-24T17:10:21Z",
- "seq": 2178,
+ "generated_at": "2026-12-24T17:52:19Z",
+ "seq": 2179,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [
+ "items": [],
+ "recent": [
   {
    "id": 56085,
    "source": "Marvel Entertainment (YouTube)",
@@ -21,9 +22,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 2178
-  }
- ],
- "recent": [
+  },
   {
    "id": 55968,
    "source": "Xbox (YouTube)",
@@ -198,32 +197,11 @@
    "media": [],
    "breaking_source": true,
    "breaking_seq": 2144
-  },
-  {
-   "id": 54997,
-   "source": "Xbox (YouTube)",
-   "source_kind": "youtube",
-   "title": "Warhounds | Official Release Trailer | XBOX",
-   "url": "https://www.youtube.com/watch?v=ybcq06dNWsc",
-   "published": "2026-12-23T17:00Z",
-   "first_seen": "2026-12-23T17:25:14Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i2.ytimg.com/vi/ybcq06dNWsc/hqdefault.jpg"
-    },
-    {
-     "type": "video",
-     "url": "https://www.youtube.com/watch?v=ybcq06dNWsc"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 2142
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-24T17:10:14Z",
+  "last_poll_at": "2026-12-24T17:52:16Z",
   "sources_enabled": 112,
   "sources_ok": 111,
   "sources_failing": 0,
