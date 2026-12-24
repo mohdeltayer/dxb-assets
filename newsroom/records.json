@@ -13291,7 +13291,8 @@
    },
    "reel": {
     "slot": "2026-12-24T19:55:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "state": "published",
@@ -13309,10 +13310,15 @@
     "kind": "story",
     "published_at": "2026-12-24T14:50:00Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-24T19:56:49Z"
    }
   ],
   "published_at": "2026-12-24T14:50:00Z",
   "quick_at": "2026-12-24T14:50:00Z",
+  "reel_at": "2026-12-24T19:56:49Z",
   "since": "2026-12-24T14:50:00Z",
   "slot": "2026-12-24T18:50:00+04:00",
   "state": "published",
@@ -13331,11 +13337,11 @@
   "published": [
    {
     "kind": "reel",
-    "published_at": "2026-12-24T18:48:01Z"
+    "published_at": "2026-12-24T19:56:43Z"
    }
   ],
-  "published_at": "2026-12-24T18:48:01Z",
-  "reel_at": "2026-12-24T18:48:01Z",
+  "published_at": "2026-12-24T19:56:43Z",
+  "reel_at": "2026-12-24T19:56:43Z",
   "since": "2026-12-24T18:40:58Z",
   "slot": "2026-12-24T18:40:00Z",
   "state": "published"
@@ -13431,12 +13437,12 @@
    },
    {
     "kind": "reel",
-    "published_at": "2026-12-24T19:00:51Z"
+    "published_at": "2026-12-24T19:56:43Z"
    }
   ],
   "published_at": "2026-12-24T16:10:30Z",
   "quick_at": "2026-12-24T16:10:30Z",
-  "reel_at": "2026-12-24T19:00:51Z",
+  "reel_at": "2026-12-24T19:56:43Z",
   "since": "2026-12-24T16:10:05Z",
   "slot": "2026-12-24T20:10:00+04:00",
   "state": "published"
@@ -13448,6 +13454,10 @@
     "slot": "2026-12-24T20:30:00+04:00",
     "state": "published",
     "via": "buffer"
+   },
+   "reel": {
+    "slot": "2026-12-24T20:55:00Z",
+    "state": "scheduled"
    }
   },
   "note": "quick live 2026-12-24T16:30:30Z (was: scheduled)",
@@ -13475,6 +13485,18 @@
   "commission": "quick",
   "since": "2026-12-23T22:10:08Z",
   "state": "building"
+ },
+ "2026-12-24-gran-turismo-29th-anniversary": {
+  "forms": {
+   "reel": {
+    "slot": "2026-12-24T21:55:00Z",
+    "state": "scheduled"
+   }
+  },
+  "note": "reel scheduled for 2026-12-24T21:55:00Z",
+  "since": "2026-12-24T19:56:43Z",
+  "slot": "2026-12-24T21:55:00Z",
+  "state": "scheduled"
  },
  "2026-12-24-gran-turismo-yamauchi-ai-christmas-card": {
   "commission": "quick",
@@ -13836,21 +13858,27 @@
    },
    "reel": {
     "slot": "2026-12-24T19:10:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-24T19:10:00Z (was: quick_out)",
+  "note": "reel live 2026-12-24T19:55:00Z (was: scheduled)",
   "published": [
    {
     "kind": "quick",
     "published_at": "2026-12-24T17:25:12Z"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-24T19:56:49Z"
    }
   ],
   "published_at": "2026-12-24T17:25:12Z",
   "quick_at": "2026-12-24T17:25:12Z",
-  "since": "2026-12-24T18:42:37Z",
+  "reel_at": "2026-12-24T19:56:49Z",
+  "since": "2026-12-24T19:55:00Z",
   "slot": "2026-12-24T19:10:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-24-rust-plus-helper-extensions-steam-sessions": {
   "commission": "quick",
@@ -13880,12 +13908,12 @@
    },
    {
     "kind": "reel",
-    "published_at": "2026-12-24T18:48:01Z"
+    "published_at": "2026-12-24T19:56:43Z"
    }
   ],
   "published_at": "2026-12-24T16:25:15Z",
   "quick_at": "2026-12-24T16:25:15Z",
-  "reel_at": "2026-12-24T18:48:01Z",
+  "reel_at": "2026-12-24T19:56:43Z",
   "since": "2026-12-24T16:25:15Z",
   "slot": "2026-12-24T20:25:00+04:00",
   "state": "published"
