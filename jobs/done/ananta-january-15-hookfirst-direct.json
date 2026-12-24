@@ -59,7 +59,7 @@
   [
    "ananta.mp4",
    47.0,
-   2.2,
+   1.0,
    [
     [
      0.0,
@@ -70,7 +70,7 @@
   [
    "ananta.mp4",
    58.0,
-   2.2,
+   3.4,
    [
     [
      0.0,
@@ -81,7 +81,7 @@
   [
    "ananta.mp4",
    51.0,
-   2.2,
+   3.4,
    [
     [
      0.0,
@@ -92,7 +92,7 @@
   [
    "ananta.mp4",
    72.0,
-   2.2,
+   1.0,
    [
     [
      0.0,
@@ -302,5 +302,46 @@
  "rerender": {
   "reason": "graphic",
   "note": "bodies on the ground with red stains at 10.5 s; shots moved away from that trailer scene"
+ },
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "stations": {
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-24T21:49:51Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-24T21:49:51Z"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "pass",
+   "at": "2026-12-24T21:49:51Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-24T21:49:51Z",
+   "station": "assets"
+  }
+ ],
+ "freshness": {
+  "assets": [
+   {
+    "file": "ananta.mp4",
+    "kind": "video",
+    "date": "2028-06-07",
+    "how": "dated url"
+   }
+  ],
+  "latest_release": "2027-01-14",
+  "actions": [],
+  "secs": 0.2
  }
 }
