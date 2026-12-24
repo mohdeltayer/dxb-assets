@@ -112,22 +112,10 @@
  "lines": [
   [
    1,
-   2,
-   [
-    [
-     "صدرت النسخة 1.6 من اللعبة\nيوم 23 ديسمبر.",
-     {
-      "size": 40
-     }
-    ]
-   ]
-  ],
-  [
-   3,
    4,
    [
     [
-     "وتتوفر Nitsa بمرتبة S\nفي سحب محدود حتى 13 يناير.",
+     "صدرت النسخة 1.6 من اللعبة يوم 23 ديسمبر.\nوتتوفر Nitsa بمرتبة S في سحب محدود حتى 13 يناير.",
      {
       "size": 40
      }
@@ -397,5 +385,24 @@
    600,
    "another game pulled in by name match"
   ]
+ ],
+ "text_fit": {
+  "fitted": true,
+  "result": "fixed"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fixed",
+   "at": "2026-12-24T06:37:43Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fixed",
+   "at": "2026-12-24T06:37:43Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line",
+   "station": "text_fit"
+  }
  ]
 }
