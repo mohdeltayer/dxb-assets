@@ -1,7 +1,7 @@
 {
  "name": "january-2027-five-games-r2",
  "story": "2026-12-25-january-2027-five-games-r2",
- "out": "cards/2026-12/january-2027-five-games-r2-reel-v2.mp4",
+ "out": "cards/2026-12/january-2027-five-games-r2-reel-v3.mp4",
  "kind_news": "list",
  "template": "list",
  "skin": "house",
@@ -38,14 +38,6 @@
   {
    "file": "jn-pz-a.jpg",
    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3417530/3895a78657b1dc8bbc3162e7565065fdd31f178f/header.jpg?t=1797507009",
-   "credit": "صورة رسمية من صفحة اللعبة على Steam",
-   "shows": "Panzer Dragoon Zwei: Remake",
-   "game": "Panzer Dragoon Zwei: Remake",
-   "exact_game_ok": true
-  },
-  {
-   "file": "jn-pz-b.jpg",
-   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3417530/40e2c7a38d8565b7e76b97701b45f7ebbba347af/ss_40e2c7a38d8565b7e76b97701b45f7ebbba347af.1920x1080.jpg?t=1797507009",
    "credit": "صورة رسمية من صفحة اللعبة على Steam",
    "shows": "Panzer Dragoon Zwei: Remake",
    "game": "Panzer Dragoon Zwei: Remake",
@@ -98,6 +90,14 @@
    "shows": "Five More Minutes",
    "game": "Five More Minutes",
    "exact_game_ok": true
+  },
+  {
+   "file": "jn-rc-c.jpg",
+   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4734550/365bf0d8d9b6492796b24c4e82c82121ec56c6e6/ss_365bf0d8d9b6492796b24c4e82c82121ec56c6e6.1920x1080.jpg?t=1797456558",
+   "credit": "صورة رسمية من صفحة اللعبة على Steam",
+   "shows": "RollerCoaster Tycoon Wonderworks",
+   "game": "RollerCoaster Tycoon Wonderworks",
+   "exact_game_ok": true
   }
  ],
  "opener": {
@@ -111,15 +111,15 @@
  },
  "shots": [
   [
-   "jn-pz-b.jpg",
+   "jn-cover.jpg",
    null,
-   3.4,
+   3.2,
    null
   ],
   [
    "jn-pz-a.jpg",
    null,
-   4.0,
+   4.2,
    null
   ],
   [
@@ -137,11 +137,17 @@
   [
    "jn-rc-a.jpg",
    null,
-   4.0,
+   2.6,
    null
   ],
   [
    "jn-rc-b.jpg",
+   null,
+   2.8,
+   null
+  ],
+  [
+   "jn-rc-c.jpg",
    null,
    3.2,
    null
@@ -155,7 +161,7 @@
   [
    "jn-fm-a.jpg",
    null,
-   4.6,
+   4.4,
    null
   ]
  ],
@@ -210,7 +216,7 @@
   ],
   [
    4,
-   4,
+   5,
    [
     [
      "وهناك لعبة جديدة من RollerCoaster Tycoon\nعنوانها Wonderworks.",
@@ -221,8 +227,8 @@
    ]
   ],
   [
-   5,
-   5,
+   6,
+   6,
    [
     [
      "ويبدأ وصولها المبكر\nفي اليوم نفسه.",
@@ -233,8 +239,8 @@
    ]
   ],
   [
-   6,
-   6,
+   7,
+   7,
    [
     [
      "وستصدر يوم 21 يناير أيضًا\nلعبة البطاقات HELLCARD II.",
@@ -245,8 +251,8 @@
    ]
   ],
   [
-   7,
-   7,
+   8,
+   8,
    [
     [
      "ثم ستصدر يوم 29 يناير\nلعبة Five More Minutes.",
@@ -260,7 +266,7 @@
  "credits": [
   [
    0,
-   7,
+   8,
    "المصدر: متجر Steam · الصور: Steam",
    {
     "size": 40,
@@ -300,7 +306,7 @@
   "items": "date order"
  },
  "rerender": {
-  "reason": "final viewing sent v1 back: pictures ran one sentence out of step",
-  "note": "one picture per line, same approved words; cover picture no longer used in the body"
+  "reason": "v2: the render split the RollerCoaster line into two screens and pushed the later pictures out of step",
+  "note": "two pictures for the split line, same approved words"
  }
 }
