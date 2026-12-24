@@ -1,0 +1,50 @@
+{
+ "job": "realpolitiks-4-playtest-direct",
+ "at": "2026-12-24T10:03:23Z",
+ "run": "51560482438",
+ "verdict": "fail",
+ "findings": [
+  {
+   "check": "render",
+   "detail": "[Parsed_crop_14 @ 0x624461e0cc80] Failed to configure input pad on Parsed_crop_14"
+  },
+  {
+   "check": "render",
+   "detail": "[fc#0 @ 0x624460bae540] Error reinitializing filters!"
+  },
+  {
+   "check": "render",
+   "detail": "Failed to inject frame into filter network: Invalid argument"
+  },
+  {
+   "check": "render",
+   "detail": "Error while filtering: Invalid argument"
+  },
+  {
+   "check": "render",
+   "detail": "[Parsed_crop_14 @ 0x624461a62c80] Failed to configure input pad on Parsed_crop_14"
+  },
+  {
+   "check": "render",
+   "detail": "[fc#0 @ 0x624460bae540] Error reinitializing filters!"
+  },
+  {
+   "check": "render",
+   "detail": "Failed to inject frame into filter network: Invalid argument"
+  },
+  {
+   "check": "render",
+   "detail": "[Parsed_crop_14 @ 0x624461d8d340] Failed to configure input pad on Parsed_crop_14"
+  },
+  {
+   "check": "render",
+   "detail": "[fc#0 @ 0x624460bae540] Error reinitializing filters!"
+  },
+  {
+   "check": "render",
+   "detail": "Failed to inject frame into filter network: Invalid argument"
+  }
+ ],
+ "quick_only": false,
+ "reason": "[Parsed_crop_14 @ 0x624461e0cc80] Failed to configure input pad on Parsed_crop_14; [fc#0 @ 0x624460bae540] Error reinitializing filters!; Failed to inject frame into filter network: Invalid argument; Error while filtering: Invalid argument; [Parsed_crop_14 @ 0x624461a62c80] Failed to configure input pad on Parsed_crop_14; [Parsed_crop_14 @ 0x624461d8d340] Failed to configure input pad on Parsed_cr"
+}
