@@ -13306,13 +13306,22 @@
   "forms": {
    "reel": {
     "slot": "2026-12-24T15:30:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-24T15:30:00Z",
-  "since": "2026-12-24T15:23:48Z",
+  "note": "reel live 2026-12-24T15:30:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-24T15:37:45Z"
+   }
+  ],
+  "published_at": "2026-12-24T15:37:45Z",
+  "reel_at": "2026-12-24T15:37:45Z",
+  "since": "2026-12-24T15:30:00Z",
   "slot": "2026-12-24T15:30:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-24-fatal-fury-cotw-snk-teaser": {
   "commission": "reel",
@@ -13667,14 +13676,18 @@
     "slot": "2026-12-24T19:30:00+04:00",
     "state": "scheduled"
    },
+   "reel": {
+    "slot": "2026-12-24T16:00:00Z",
+    "state": "scheduled"
+   },
    "story": {
     "slot": "2026-12-24T19:30:00+04:00",
     "state": "scheduled"
    }
   },
-  "note": "story scheduled for 2026-12-24T19:30:00+04:00",
-  "since": "2026-12-24T14:20:37Z",
-  "slot": "2026-12-24T19:30:00+04:00",
+  "note": "reel scheduled for 2026-12-24T16:00:00Z",
+  "since": "2026-12-24T15:37:28Z",
+  "slot": "2026-12-24T16:00:00Z",
   "state": "scheduled"
  },
  "2026-12-24-untangle-the-internet-jan-13": {
