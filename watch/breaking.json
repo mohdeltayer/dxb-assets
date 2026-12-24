@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-24T09:52:16Z",
- "seq": 2169,
+ "generated_at": "2026-12-24T10:52:16Z",
+ "seq": 2170,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [],
  "recent": [
@@ -247,16 +247,10 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-24T09:50:04Z",
+  "last_poll_at": "2026-12-24T10:50:14Z",
   "sources_enabled": 112,
-  "sources_ok": 105,
-  "sources_failing": 5,
-  "failed": [
-   "CD PROJEKT RED (YouTube) (HTTP 503, 5x)",
-   "Konami (YouTube) (HTTP 503, 5x)",
-   "Riot Games (YouTube) (HTTP 503, 5x)",
-   "Steam (YouTube) (HTTP 503, 5x)",
-   "Ubisoft (YouTube) (HTTP 503, 5x)"
-  ]
+  "sources_ok": 110,
+  "sources_failing": 0,
+  "failed": []
  }
 }
