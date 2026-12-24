@@ -323,5 +323,10 @@
    "at": "2026-12-24T23:25:40Z",
    "station": "text_fit"
   }
- ]
+ ],
+ "out": "cards/2026-12/weekly-releases-dec28-jan3-pc-switch-reel-v1.mp4",
+ "rerender": {
+  "reason": "job was missing the out field (KeyError: 'out'); three dispatches used in the 23:15Z run",
+  "note": "text check passed on the last dispatch"
+ }
 }

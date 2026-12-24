@@ -1,0 +1,123 @@
+{
+ "story": "2026-12-25-january-2027-five-games",
+ "state": "held",
+ "rounds": [
+  {
+   "at": "2026-12-24T23:33:53Z",
+   "by": "a7545f2f628a45b1f",
+   "hash_read": "010b0c4adda15e1d7a5ed1a161313a4dfe1eb4ec46cc174a75d815d9b001d9b3",
+   "claims": 10,
+   "mechanical_fixed": [
+    {
+     "field": "line2",
+     "from": "النسخة المعادة",
+     "to": "النسخة المعاد صنعها"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "repeat",
+     "field": "spoken",
+     "text": "هذه خمس ألعاب ستصدر في يناير 2027.",
+     "why": "the first line repeats the headline (خمس ألعاب يناير 2027): it gives the next fact (who said it, what changes, what is not confirmed)"
+    },
+    {
+     "kind": "meaning",
+     "field": "line3",
+     "text": "Broken Sword Reforged",
+     "why": "The source title is «Broken Sword - The Smoking Mirror: Reforged». Without «The Smoking Mirror» the viewer can take it for a different game, the Reforged edition of the first Broken Sword (Shadow of the Templars, background knowledge). The writer should name The Smoking Mirror."
+    },
+    {
+     "kind": "meaning",
+     "field": "spoken",
+     "text": "Broken Sword Reforged",
+     "why": "The source title is «Broken Sword - The Smoking Mirror: Reforged». Without «The Smoking Mirror» the viewer can take it for a different game, the Reforged edition of the first Broken Sword (Shadow of the Templars, background knowledge). The writer should name The Smoking Mirror."
+    },
+    {
+     "kind": "grammar",
+     "field": "spoken",
+     "text": "النسخة المعادة",
+     "why": "«النسخة المعادة» وحدها تركيب ناقص: لا تقول إن اللعبة أعيد صنعها (Remake)، وتُفهم «النسخة المكررة». (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "النسخة المعاد صنعها"
+    },
+    {
+     "kind": "grammar",
+     "field": "post_instagram",
+     "text": "النسخة المعادة",
+     "why": "«النسخة المعادة» وحدها تركيب ناقص: لا تقول إن اللعبة أعيد صنعها (Remake)، وتُفهم «النسخة المكررة». (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "النسخة المعاد صنعها"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-24T23:34:30Z",
+   "by": "acf26a8e4f5a3c3e5",
+   "hash_read": "df12b061f6b323cbfad6c915dfad9f682b8c46cb1228bff8192c671640abb5ac",
+   "claims": 10,
+   "mechanical_fixed": [
+    {
+     "field": "post_instagram",
+     "from": "Panzer Dragoon II Zwei",
+     "to": "Panzer Dragoon Zwei"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "line5",
+     "text": "للعبة RollerCoaster Tycoon",
+     "why": "The source game is RollerCoaster Tycoon Wonderworks, 'a new RollerCoaster Tycoon'. Without the subtitle or the word 'new', a viewer would take it that the original RollerCoaster Tycoon is entering early access."
+    },
+    {
+     "kind": "meaning",
+     "field": "spoken",
+     "text": "للعبة RollerCoaster Tycoon",
+     "why": "The source game is RollerCoaster Tycoon Wonderworks, 'a new RollerCoaster Tycoon'. Without the subtitle or the word 'new', a viewer would take it that the original RollerCoaster Tycoon is entering early access."
+    },
+    {
+     "kind": "spelling",
+     "field": "post_reel_x",
+     "text": "Panzer Dragoon II Zwei",
+     "why": "The store page names the game 'Panzer Dragoon Zwei: Remake', with no 'II'. The video lines also use the name without it. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "Panzer Dragoon Zwei"
+    },
+    {
+     "kind": "spelling",
+     "field": "post_reel_threads",
+     "text": "Panzer Dragoon II Zwei",
+     "why": "The store page names the game 'Panzer Dragoon Zwei: Remake', with no 'II'. The video lines also use the name without it. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "Panzer Dragoon Zwei"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-24T23:35:02Z",
+   "by": "aaaf6cdf1786b2fa8",
+   "hash_read": "469ded5c9e7e2e511439cf8a4ee872a3b0526a783748e35e7fa00ef0eda6c927",
+   "claims": 11,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "line5",
+     "text": "والثالثة من RollerCoaster Tycoon",
+     "why": "Reads naturally as 'the third installment of RollerCoaster Tycoon'. The writer means the third game in this list, but the first two were never numbered, and the source calls it only 'a new RollerCoaster Tycoon'. Make clear it is a new RollerCoaster Tycoon game."
+    },
+    {
+     "kind": "meaning",
+     "field": "spoken",
+     "text": "والثالثة من RollerCoaster Tycoon",
+     "why": "Same ambiguity as line5: a listener would likely hear a third installment of the series, which the source does not say."
+    }
+   ],
+   "result": "held"
+  }
+ ],
+ "event": "other",
+ "held": {
+  "at": "2026-12-24T23:35:02Z",
+  "reason": "meaning: والثالثة من RollerCoaster Tycoon (Reads naturally as 'the third installment of RollerCoaster Tycoon'. The writer means the third game in this list, but the first two were never numbered, and the source calls it only 'a new RollerCoaster Tycoon'. Make clear it is a new RollerCoaster Tycoon game.); meaning: والثالثة من RollerCoaster Tycoon (Same ambiguity as line5: a listener would likely hear a third installment of the series, which the source does not say.)"
+ }
+}
