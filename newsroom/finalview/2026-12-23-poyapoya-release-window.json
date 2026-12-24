@@ -1,0 +1,115 @@
+{
+ "story": "2026-12-23-poyapoya-release-window",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-24T01:32:19Z",
+   "by": "sonnet-viewer-poya",
+   "file": "cards/2026-12/poyapoya-release-window-direct-reel-v1.mp4",
+   "sha": "be3d55d9a9fd7a0c59dcc6ceb01af49db6006f3fb35afa42df0a21e54488efb4",
+   "cap_hash": "083f034fc573d8a38e2edbc9a5199bb4348b958a4d219defb26bcda412abe65c",
+   "believes": [
+    "POYA POYA, a search game about finding one particular animal in a crowd of fluffy animals, is due in early 2027.",
+    "The Steam page gives no date yet; the January or February timing comes from Famitsu.",
+    "If you pick the wrong animal, it clings to you and will not let go."
+   ],
+   "faults": [
+    {
+     "kind": "cover_not_full",
+     "where": "cover",
+     "text": "cover check could not run: the job keeps its cover out of the video but no cover picture is beside the Reel",
+     "why": "a cover that was not measured is not passed (not cleared by the viewer)",
+     "owner": "cover"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "certainty",
+     "severity": "minor",
+     "where": "frame 0.4s-15.5s",
+     "text": "تصدر مطلع عام 2027 / تذكر يناير أو فبراير",
+     "why": "Famitsu says around January-February (ごろ). The captions keep 'تقريبًا' but the on-screen text drops it. The 'تقرير' chip and the Famitsu attribution limit the effect."
+    },
+    {
+     "kind": "attribution",
+     "severity": "minor",
+     "where": "frame 13.0s-15.5s",
+     "text": "وإن أخطأت الاختيار يتعلق بك الحيوان ولا يتركك، المصدر: Famitsu",
+     "why": "The provided text supports this detail through the Steam page; the Famitsu excerpt does not show it. The claim itself is correct."
+    },
+    {
+     "kind": "cover",
+     "severity": "minor",
+     "where": "cover",
+     "text": "No separate cover picture was provided to the viewer",
+     "why": "The cover could not be viewed, so its game, text and integrity are unverified. It must be checked before publishing."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-24T01:32:51Z",
+   "by": "sonnet-viewer-poya-2",
+   "file": "cards/2026-12/poyapoya-release-window-direct-reel-v1.mp4",
+   "sha": "be3d55d9a9fd7a0c59dcc6ceb01af49db6006f3fb35afa42df0a21e54488efb4",
+   "cap_hash": "083f034fc573d8a38e2edbc9a5199bb4348b958a4d219defb26bcda412abe65c",
+   "believes": [
+    "A hide-and-seek game called POYA POYA is due in early 2027 (January or February, according to Famitsu).",
+    "Its Steam page has not set a release date yet.",
+    "The player searches for one particular animal in a crowd of fluffy animals.",
+    "If you pick the wrong one, it clings to you and will not let go."
+   ],
+   "faults": [
+    {
+     "kind": "cover_not_full",
+     "where": "cover",
+     "text": "cover check could not run: the job keeps its cover out of the video but no cover picture is beside the Reel",
+     "why": "a cover that was not measured is not passed (not cleared by the viewer)",
+     "owner": "cover"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "certainty",
+     "severity": "minor",
+     "where": "frame 0.4s-5.5s",
+     "text": "لكن Famitsu تذكر يناير أو فبراير.",
+     "why": "Famitsu says around January to February (ごろ). The on-screen line drops 'around', though it is attributed and both captions keep «تقريبًا»."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-24T01:33:01Z",
+   "by": "sonnet-viewer-poya-2",
+   "file": "cards/2026-12/poyapoya-release-window-direct-reel-v1.mp4",
+   "sha": "be3d55d9a9fd7a0c59dcc6ceb01af49db6006f3fb35afa42df0a21e54488efb4",
+   "cap_hash": "083f034fc573d8a38e2edbc9a5199bb4348b958a4d219defb26bcda412abe65c",
+   "believes": [
+    "A hide-and-seek game called POYA POYA is due in early 2027 (January or February, according to Famitsu).",
+    "Its Steam page has not set a release date yet.",
+    "The player searches for one particular animal in a crowd of fluffy animals.",
+    "If you pick the wrong one, it clings to you and will not let go."
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "certainty",
+     "severity": "minor",
+     "where": "frame 0.4s-5.5s",
+     "text": "لكن Famitsu تذكر يناير أو فبراير.",
+     "why": "Famitsu says around January to February (ごろ). The on-screen line drops 'around', though it is attributed and both captions keep «تقريبًا»."
+    }
+   ],
+   "result": "approved"
+  }
+ ],
+ "approval": {
+  "id": "fv-be3d55d9a9-083f03",
+  "sha": "be3d55d9a9fd7a0c59dcc6ceb01af49db6006f3fb35afa42df0a21e54488efb4",
+  "cap_hash": "083f034fc573d8a38e2edbc9a5199bb4348b958a4d219defb26bcda412abe65c",
+  "file": "cards/2026-12/poyapoya-release-window-direct-reel-v1.mp4",
+  "at": "2026-12-24T01:33:01Z",
+  "by": "sonnet-viewer-poya-2"
+ }
+}
