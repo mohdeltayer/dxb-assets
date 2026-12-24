@@ -1,6 +1,6 @@
 {
  "name": "tomb-raider-greece-gameplay-direct",
- "out": "cards/2026-12/tomb-raider-greece-gameplay-direct-reel-v1.mp4",
+ "out": "cards/2026-12/tomb-raider-greece-gameplay-direct-reel-v3.mp4",
  "verdict": "pass",
  "warnings": [
   {
@@ -20,6 +20,10 @@
    "detail": "story file: \"subject_person\" missing: null, or {\"name\", \"role\", \"photo_source\"} when a person is the subject (adv-20261111-person-stories-gate)"
   },
   {
+   "stage": "inside the file",
+   "detail": "shot 6: 67.5 -> 55.6 s (file 57.70 s); shot 7: 73.0 -> 55.6 s (file 57.70 s)"
+  },
+  {
    "stage": "credit",
    "detail": "credit ladder step 2 (Latin names only): «المصدر: Push Square · اللقطات من عرض موعد الإصدار» -> «المصدر: Push Square · اللقطات: عرض موعد الإصدار» at 40 px"
   }
@@ -27,91 +31,40 @@
  "ladder": [
   {
    "kind": "picture",
-   "slot": 3,
+   "slot": 1,
    "step": "frames",
-   "why": "moved to tomb-raider-legacy-release-date-trailer.mp4 at 35.76 s (source text: rot ade)"
+   "why": "moved to tomb-raider-legacy-release-date-trailer.mp4 at 31.59 s (source text: rot ade)"
+  },
+  {
+   "kind": "picture",
+   "slot": 4,
+   "step": "frames",
+   "why": "moved to tomb-raider-legacy-release-date-trailer.mp4 at 36.68 s (soft or blurred (1.7))"
   },
   {
    "kind": "picture",
    "slot": 5,
    "step": "frames",
-   "why": "moved to tomb-raider-legacy-release-date-trailer.mp4 at 46.57 s (soft or blurred (3.2))"
-  },
-  {
-   "kind": "text",
-   "slot": "line 2",
-   "step": "a",
-   "why": "4.0 s of 5.6 s: shot 5 lengthened by 1.69 s"
+   "why": "moved to tomb-raider-legacy-release-date-trailer.mp4 at 38.16 s (soft or blurred (3.2))"
   }
  ],
- "job_to_pass_min": 8.2,
- "at": "2026-12-24T14:48:09Z",
+ "job_to_pass_min": 6.6,
+ "at": "2026-12-24T15:01:38Z",
  "findings": [],
  "notes": [
-  "length 17.9 s before the end card (target 12 to 20 s)",
+  "length 13.6 s before the end card (target 12 to 20 s)",
   "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
-  "render_job: lifeless: {\"score\": 15.8, \"still_share\": 0.128, \"longest_still\": 2.4, \"cuts_per_10s\": 4.43, \"held_under_text\": 0.0, \"secs\": 20.3, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+  "render_job: lifeless: {\"score\": 16.6, \"still_share\": 0.276, \"longest_still\": 1.0, \"cuts_per_10s\": 4.83, \"held_under_text\": 0.0, \"secs\": 14.5, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
  ],
  "autofixed": [
   {
-   "where": "shot 2",
-   "rule": "subject_drift",
-   "what": "trimmed to 1.00 s, its longest safe length before the subject leaves the 9:16 window",
-   "before": [
-    "tomb-raider-legacy-release-date-trailer.mp4",
-    40.35,
-    2.4,
-    [
-     [
-      0.0,
-      0.5
-     ]
-    ]
-   ],
-   "after": [
-    "tomb-raider-legacy-release-date-trailer.mp4",
-    40.35,
-    1.0,
-    [
-     [
-      0.0,
-      0.5
-     ]
-    ]
-   ]
-  },
-  {
-   "where": "shot 1",
-   "rule": "fill",
-   "what": "lengthened 2.40 to 3.80 s to keep the time shot 2 gave up",
-   "before": 2.4,
-   "after": 3.8
-  },
-  {
-   "where": "shot 3",
-   "rule": "subject_cut",
-   "what": "focus [[0.0, 0.5]] to 0.22: the subject stays inside the window",
-   "before": [
-    "tomb-raider-legacy-release-date-trailer.mp4",
-    43.7,
-    2.5,
-    [
-     [
-      0.0,
-      0.5
-     ]
-    ]
-   ],
-   "after": [
-    "tomb-raider-legacy-release-date-trailer.mp4",
-    43.7,
-    2.5,
-    0.22
-   ]
+   "where": "text fit",
+   "rule": "text_fit",
+   "what": "fixed: lines 1-2: rewrapped"
   }
  ],
- "job_sha": "734490161cf75e23f5b6e553ea37d5ca8c04dc28",
- "dispatches": 2,
+ "job_sha": "3dc8e560af7e9e42a89d30bdea5ceebc91f645be",
+ "dispatches": 3,
  "source_summary": {
   "min_height": 1080,
   "max_zoom": 0.56,
@@ -138,14 +91,13 @@
  "job_path": "jobs/done/tomb-raider-greece-gameplay-direct.json",
  "stage_minutes": {
   "queue": 0.03,
-  "setup": 0.12,
-  "fetch": 0.7,
-  "shots": 0.65,
-  "checks": 1.78,
-  "render": 3.28,
-  "after": 0.63,
-  "upload": 0.07,
-  "job": 7.07
+  "setup": 0.13,
+  "fetch": 0.31,
+  "shots": 0.24,
+  "checks": 1.53,
+  "render": 2.73,
+  "after": 0.76,
+  "job": 5.58
  },
  "job_after_autofix": {
   "story_class": "news",
@@ -171,14 +123,14 @@
   "name": "tomb-raider-greece-gameplay-direct",
   "story": "2026-12-24-tomb-raider-greece-gameplay-game-informer",
   "footage_source": "steam:3558670",
-  "out": "cards/2026-12/tomb-raider-greece-gameplay-direct-reel-v1.mp4",
+  "out": "cards/2026-12/tomb-raider-greece-gameplay-direct-reel-v3.mp4",
   "footage": [
    {
     "file": "tomb-raider-greece-gameplay-direct-fresh-tomb-raider-legacy-of-atlantis-story-tra.mp4",
     "steam": 3558670,
     "trailer": "Tomb Raider: Legacy of Atlantis Story Trailer",
     "start": 0,
-    "seconds": 120,
+    "seconds": 78,
     "published": "2027-07-08"
    },
    {
@@ -193,30 +145,8 @@
   "shots": [
    [
     "tomb-raider-legacy-release-date-trailer.mp4",
-    11.85,
-    2.8,
-    [
-     [
-      0.0,
-      0.5
-     ]
-    ]
-   ],
-   [
-    "tomb-raider-legacy-release-date-trailer.mp4",
-    28.35,
-    3.8,
-    [
-     [
-      0.0,
-      0.5
-     ]
-    ]
-   ],
-   [
-    "tomb-raider-legacy-release-date-trailer.mp4",
-    40.35,
-    1.0,
+    40.4,
+    2.4,
     [
      [
       0.0,
@@ -228,12 +158,39 @@
     "tomb-raider-legacy-release-date-trailer.mp4",
     43.7,
     2.5,
-    0.22
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "tomb-raider-legacy-release-date-trailer.mp4",
+    48.25,
+    1.15,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
    ],
    [
     "tomb-raider-legacy-release-date-trailer.mp4",
     49.5,
     2.6,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "tomb-raider-legacy-release-date-trailer.mp4",
+    52.35,
+    1.25,
     [
      [
       0.0,
@@ -251,29 +208,51 @@
       0.5
      ]
     ]
+   ],
+   [
+    "tomb-raider-legacy-release-date-trailer.mp4",
+    67.5,
+    2.0,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "tomb-raider-legacy-release-date-trailer.mp4",
+    73.0,
+    2.0,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
    ]
   ],
   "lines": [
    [
     0,
-    3,
+    2,
     [
      [
-      "لقطات Game Informer الحصرية\nتُظهر تسلقًا وإطلاق نار\nمن نسخة تطوير سابقة.",
+      "المشاهد هنا من عرض موعد الإصدار،\nلا من المرحلة المذكورة.",
       {
-       "size": 40
+       "size": 44
       }
      ]
     ]
    ],
    [
-    4,
+    3,
     7,
     [
      [
-      "واللعبة إعادة تصور لمغامرة Lara Croft\nالأولى، وستصدر يوم 12 فبراير 2027.",
+      "أما لقطات Game Informer الحصرية\nفتُظهر تسلقًا وإطلاق نار\nمن نسخة تطوير سابقة.",
       {
-       "size": 40
+       "size": 44
       }
      ]
     ]
@@ -290,7 +269,7 @@
     }
    ]
   ],
-  "spoken": "لقطات Game Informer الحصرية تُظهر تسلقًا وإطلاق نار من نسخة تطوير سابقة. واللعبة إعادة تصور لمغامرة Lara Croft الأولى، وستصدر يوم 12 فبراير 2027.",
+  "spoken": "المشاهد هنا من عرض موعد الإصدار، لا من المرحلة المذكورة. أما لقطات Game Informer الحصرية فتُظهر تسلقًا وإطلاق نار من نسخة تطوير سابقة.",
   "headline": "لقطات من مستوى اليونان\nفي Tomb Raider",
   "label": "تقرير",
   "chip": "تقرير",
@@ -316,14 +295,7 @@
   "source": "المصدر: Push Square",
   "date": "2026-12-24",
   "opener": {
-   "auto": true,
-   "cover_footage": true,
-   "cover_at": [
-    [
-     "tomb-raider-legacy-release-date-trailer.mp4",
-     55.0
-    ]
-   ]
+   "auto": true
   },
   "game_footage": false,
   "bed_reason": "the news is footage published by Game Informer, not this trailer, so our bed",
@@ -346,17 +318,7 @@
   "cut_ok": [
    [
     "tomb-raider-legacy-release-date-trailer.mp4",
-    11.85,
-    "one stretch of the official trailer"
-   ],
-   [
-    "tomb-raider-legacy-release-date-trailer.mp4",
-    28.35,
-    "one stretch of the official trailer"
-   ],
-   [
-    "tomb-raider-legacy-release-date-trailer.mp4",
-    40.35,
+    40.4,
     "one stretch of the official trailer"
    ],
    [
@@ -366,29 +328,39 @@
    ],
    [
     "tomb-raider-legacy-release-date-trailer.mp4",
+    48.25,
+    "one stretch of the official trailer"
+   ],
+   [
+    "tomb-raider-legacy-release-date-trailer.mp4",
     49.5,
     "one stretch of the official trailer"
    ],
    [
     "tomb-raider-legacy-release-date-trailer.mp4",
+    52.35,
+    "one stretch of the official trailer"
+   ],
+   [
+    "tomb-raider-legacy-release-date-trailer.mp4",
     53.9,
+    "one stretch of the official trailer"
+   ],
+   [
+    "tomb-raider-legacy-release-date-trailer.mp4",
+    67.5,
+    "one stretch of the official trailer"
+   ],
+   [
+    "tomb-raider-legacy-release-date-trailer.mp4",
+    73.0,
     "one stretch of the official trailer"
    ]
   ],
   "frame_ok": [
    [
     "tomb-raider-legacy-release-date-trailer.mp4",
-    11.85,
-    "showcase layout shows the whole frame"
-   ],
-   [
-    "tomb-raider-legacy-release-date-trailer.mp4",
-    28.35,
-    "showcase layout shows the whole frame"
-   ],
-   [
-    "tomb-raider-legacy-release-date-trailer.mp4",
-    40.35,
+    40.4,
     "showcase layout shows the whole frame"
    ],
    [
@@ -398,29 +370,39 @@
    ],
    [
     "tomb-raider-legacy-release-date-trailer.mp4",
+    48.25,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "tomb-raider-legacy-release-date-trailer.mp4",
     49.5,
     "showcase layout shows the whole frame"
    ],
    [
     "tomb-raider-legacy-release-date-trailer.mp4",
+    52.35,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "tomb-raider-legacy-release-date-trailer.mp4",
     53.9,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "tomb-raider-legacy-release-date-trailer.mp4",
+    67.5,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "tomb-raider-legacy-release-date-trailer.mp4",
+    73.0,
     "showcase layout shows the whole frame"
    ]
   ],
   "letterbox_ok": [
    [
     "tomb-raider-legacy-release-date-trailer.mp4",
-    11.85,
-    "the trailer shown whole"
-   ],
-   [
-    "tomb-raider-legacy-release-date-trailer.mp4",
-    28.35,
-    "the trailer shown whole"
-   ],
-   [
-    "tomb-raider-legacy-release-date-trailer.mp4",
-    40.35,
+    40.4,
     "the trailer shown whole"
    ],
    [
@@ -430,51 +412,34 @@
    ],
    [
     "tomb-raider-legacy-release-date-trailer.mp4",
+    48.25,
+    "the trailer shown whole"
+   ],
+   [
+    "tomb-raider-legacy-release-date-trailer.mp4",
     49.5,
+    "the trailer shown whole"
+   ],
+   [
+    "tomb-raider-legacy-release-date-trailer.mp4",
+    52.35,
     "the trailer shown whole"
    ],
    [
     "tomb-raider-legacy-release-date-trailer.mp4",
     53.9,
     "the trailer shown whole"
+   ],
+   [
+    "tomb-raider-legacy-release-date-trailer.mp4",
+    67.5,
+    "the trailer shown whole"
+   ],
+   [
+    "tomb-raider-legacy-release-date-trailer.mp4",
+    73.0,
+    "the trailer shown whole"
    ]
-  ],
-  "text_fit": {
-   "fitted": true,
-   "result": "fixed"
-  },
-  "stations": {
-   "text_fit": {
-    "result": "fixed",
-    "at": "2026-12-24T14:40:56Z",
-    "what": "«وتصل» -> «وستصدر» (glossary: Release verbs); lines 1-2: rewrapped"
-   },
-   "sound": {
-    "result": "pass",
-    "at": "2026-12-24T14:40:58Z"
-   },
-   "assets": {
-    "result": "pass",
-    "at": "2026-12-24T14:40:58Z"
-   }
-  },
-  "stations_log": [
-   {
-    "result": "fixed",
-    "at": "2026-12-24T14:40:56Z",
-    "what": "«وتصل» -> «وستصدر» (glossary: Release verbs); lines 1-2: rewrapped",
-    "station": "text_fit"
-   },
-   {
-    "result": "pass",
-    "at": "2026-12-24T14:40:58Z",
-    "station": "sound"
-   },
-   {
-    "result": "pass",
-    "at": "2026-12-24T14:40:58Z",
-    "station": "assets"
-   }
   ],
   "sound_station": [
    {
@@ -496,6 +461,32 @@
     "newer official trailer first: «Tomb Raider: Legacy of Atlantis Story Trailer» (2027-07-08); older than the release (2027-02-12): tomb-raider-legacy-release-date-trailer.mp4"
    ],
    "secs": 0.5
-  }
+  },
+  "story_image": [
+   "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/f8102228503c8ff00302ebb6e42caa462190ae50/live/2026-12-24/tomb-raider-lara-cover.jpg"
+  ],
+  "rerender": {
+   "reason": "final viewing",
+   "note": "footage is not the Greece level: said on screen; dark snow shots replaced"
+  },
+  "text_fit": {
+   "fitted": true,
+   "result": "fixed"
+  },
+  "stations": {
+   "text_fit": {
+    "result": "fixed",
+    "at": "2026-12-24T14:55:54Z",
+    "what": "lines 1-2: rewrapped"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "fixed",
+    "at": "2026-12-24T14:55:54Z",
+    "what": "lines 1-2: rewrapped",
+    "station": "text_fit"
+   }
+  ]
  }
 }
