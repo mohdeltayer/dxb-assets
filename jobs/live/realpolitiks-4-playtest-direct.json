@@ -28,7 +28,7 @@
  "shots": [
   [
    "realpolitiks-4-playtest-direct-trailer.mp4",
-   10.5,
+   10.0,
    2.4,
    [
     [
@@ -50,8 +50,8 @@
   ],
   [
    "realpolitiks-4-playtest-direct-trailer.mp4",
-   18.0,
-   2.3,
+   18.6,
+   1.7,
    [
     [
      0.0,
@@ -62,7 +62,7 @@
   [
    "realpolitiks-4-playtest-direct-trailer.mp4",
    26.15,
-   2.1,
+   2.7,
    [
     [
      0.0,
@@ -72,7 +72,7 @@
   ],
   [
    "realpolitiks-4-playtest-direct-trailer.mp4",
-   30.1,
+   30.35,
    1.6,
    [
     [
@@ -94,7 +94,7 @@
   ],
   [
    "realpolitiks-4-playtest-direct-trailer.mp4",
-   56.2,
+   55.45,
    3.0,
    [
     [
@@ -212,7 +212,7 @@
   },
   "assets": {
    "result": "pass",
-   "at": "2026-12-24T09:30:35Z"
+   "at": "2026-12-24T09:58:00Z"
   }
  },
  "stations_log": [
@@ -225,6 +225,11 @@
    "result": "pass",
    "at": "2026-12-24T09:30:35Z",
    "station": "assets"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-24T09:58:00Z",
+   "station": "assets"
   }
  ],
  "freshness": {
@@ -234,6 +239,12 @@
     "kind": "video",
     "date": "2026-10-21",
     "how": "dated url"
+   },
+   {
+    "file": "rp-cover.jpg",
+    "kind": "keyart",
+    "date": null,
+    "how": "unknown"
    }
   ],
   "latest_release": null,
@@ -286,5 +297,6 @@
  "track": [
   "realpolitiks-4-playtest-direct-trailer.mp4",
   10.5
- ]
+ ],
+ "distinct_pictures": 0
 }
