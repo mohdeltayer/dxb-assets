@@ -1,10 +1,32 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-24T19:52:15Z",
- "seq": 2182,
+ "generated_at": "2026-12-24T19:55:09Z",
+ "seq": 2183,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 56179,
+   "source": "PlayStation (YouTube)",
+   "source_kind": "youtube",
+   "title": "ILL - Happy Holidays | PS5 Games",
+   "url": "https://www.youtube.com/watch?v=Yixqo-wkDd4",
+   "published": "2026-12-24T19:45Z",
+   "first_seen": "2026-12-24T19:55:04Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i2.ytimg.com/vi/Yixqo-wkDd4/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=Yixqo-wkDd4"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 2183
+  }
+ ],
  "recent": [
   {
    "id": 56111,
@@ -184,7 +206,7 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-24T19:50:14Z",
+  "last_poll_at": "2026-12-24T19:55:04Z",
   "sources_enabled": 112,
   "sources_ok": 112,
   "sources_failing": 0,
