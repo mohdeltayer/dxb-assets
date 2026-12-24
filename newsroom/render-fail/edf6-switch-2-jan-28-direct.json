@@ -1,0 +1,21 @@
+{
+ "job": "edf6-switch-2-jan-28-direct",
+ "at": "2026-12-24T14:30:45Z",
+ "run": "51604917262",
+ "verdict": "fail",
+ "findings": [
+  {
+   "check": "render",
+   "detail": "text check: 1 problem"
+  },
+  {
+   "where": "line 2",
+   "rule": "sign",
+   "text": "بخصم 10% حتى يوم الإطلاق.",
+   "fix": "the '%' flips to the far side in right-to-left text: spell it out («10 بالمئة», «New Game Plus») or drop it",
+   "check": "text"
+  }
+ ],
+ "quick_only": false,
+ "reason": "text check: 1 problem; sign"
+}
