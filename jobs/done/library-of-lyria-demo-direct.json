@@ -44,7 +44,7 @@
   ],
   [
    "library-of-lyria-demo-direct-teaser.mp4",
-   2.0,
+   2.68,
    1.9,
    [
     [
@@ -99,7 +99,7 @@
   ],
   [
    "library-of-lyria-demo-direct-teaser.mp4",
-   5.4,
+   4.9,
    1.4,
    [
     [
@@ -124,22 +124,10 @@
   ],
   [
    3,
-   5,
-   [
-    [
-     "ترمّم فيها المكتبة وتؤثّثها،\nوتتعرّف على سكان الجزيرة.",
-     {
-      "size": 44
-     }
-    ]
-   ]
-  ],
-  [
-   6,
    7,
    [
     [
-     "ويُتوقع بدء الوصول المبكر\nفي نحو أبريل 2027.",
+     "ترمّم فيها المكتبة وتؤثّثها،\nوتتعرّف على سكان الجزيرة.\nويُتوقع بدء الوصول المبكر في نحو أبريل 2027.",
      {
       "size": 44
      }
@@ -214,5 +202,61 @@
   "sound": "bed",
   "picture matches the lines": "yes",
   "no graphic content in any shot": "yes: frames viewed"
+ },
+ "text_fit": {
+  "fitted": true,
+  "result": "fixed"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fixed",
+   "at": "2026-12-24T07:21:48Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it; cover hook: no form fits two lines by the estimate; the cover's own font check d"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-24T07:21:49Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-24T07:21:50Z"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fixed",
+   "at": "2026-12-24T07:21:48Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it; cover hook: no form fits two lines by the estimate; the cover's own font check d",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-24T07:21:49Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-24T07:21:50Z",
+   "station": "assets"
+  }
+ ],
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "freshness": {
+  "assets": [
+   {
+    "file": "library-of-lyria-demo-direct-teaser.mp4",
+    "kind": "video",
+    "date": "2026-09-16",
+    "how": "dated url"
+   }
+  ],
+  "latest_release": null,
+  "actions": [],
+  "secs": 0.2
  }
 }
