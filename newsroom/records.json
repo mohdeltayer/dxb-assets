@@ -13394,12 +13394,12 @@
   "published": [
    {
     "kind": "quick",
-    "published_at": "2026-12-24T16:10:05Z",
+    "published_at": "2026-12-24T16:10:30Z",
     "via": "buffer"
    }
   ],
-  "published_at": "2026-12-24T16:10:05Z",
-  "quick_at": "2026-12-24T16:10:05Z",
+  "published_at": "2026-12-24T16:10:30Z",
+  "quick_at": "2026-12-24T16:10:30Z",
   "since": "2026-12-24T16:10:05Z",
   "slot": "2026-12-24T20:10:00+04:00",
   "state": "published"
@@ -13409,13 +13409,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-24T20:30:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-24T20:30:00+04:00 (was: building)",
-  "since": "2026-12-24T15:45:36Z",
+  "note": "quick live 2026-12-24T16:30:30Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-24T16:30:30Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-24T16:30:30Z",
+  "quick_at": "2026-12-24T16:30:30Z",
+  "since": "2026-12-24T16:30:30Z",
   "slot": "2026-12-24T20:30:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-24-fortnite-lord-of-the-rings-leak-hypex": {
   "commission": "quick",
@@ -13447,21 +13457,21 @@
   "published": [
    {
     "kind": "quick",
-    "published_at": "2026-12-24T15:50:00Z",
+    "published_at": "2026-12-24T15:50:30Z",
     "via": "buffer"
    },
    {
     "kind": "story",
-    "published_at": "2026-12-24T15:50:00Z",
+    "published_at": "2026-12-24T15:50:30Z",
     "via": "buffer"
    }
   ],
-  "published_at": "2026-12-24T15:50:00Z",
-  "quick_at": "2026-12-24T15:50:00Z",
+  "published_at": "2026-12-24T15:50:30Z",
+  "quick_at": "2026-12-24T15:50:30Z",
   "since": "2026-12-24T15:50:00Z",
   "slot": "2026-12-24T19:50:00+04:00",
   "state": "published",
-  "story_at": "2026-12-24T15:50:00Z"
+  "story_at": "2026-12-24T15:50:30Z"
  },
  "2026-12-24-gta-vi-final-trophy-psnprofiles-90-percent": {
   "commission": "quick",
@@ -13511,13 +13521,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-24T20:55:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-24T20:55:00+04:00 (was: building)",
-  "since": "2026-12-24T15:45:37Z",
+  "note": "quick live 2026-12-24T16:55:30Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-24T16:55:30Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-24T16:55:30Z",
+  "quick_at": "2026-12-24T16:55:30Z",
+  "since": "2026-12-24T16:55:30Z",
   "slot": "2026-12-24T20:55:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-24-idolmaster-million-live-account-breach": {
   "commission": "quick",
@@ -13529,13 +13549,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-24T20:55:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-24T20:55:00+04:00 (was: building)",
-  "since": "2026-12-24T15:45:37Z",
+  "note": "quick live 2026-12-24T16:55:30Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-24T16:55:30Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-24T16:55:30Z",
+  "quick_at": "2026-12-24T16:55:30Z",
+  "since": "2026-12-24T16:55:30Z",
   "slot": "2026-12-24T20:55:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-24-kotor-2-remake-karch-more-likely": {
   "commission": "quick",
@@ -13721,8 +13751,16 @@
  },
  "2026-12-24-rust-chrome-extensions-steal-steam": {
   "commission": "quick",
-  "since": "2026-12-24T13:13:16Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-24T21:25:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-24T21:25:00+04:00",
+  "since": "2026-12-24T17:09:57Z",
+  "slot": "2026-12-24T21:25:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-24-rust-plus-helper-extensions-steam-sessions": {
   "commission": "quick",
@@ -13734,39 +13772,69 @@
   "forms": {
    "quick": {
     "slot": "2026-12-24T20:25:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-24T20:25:00+04:00 (was: building)",
-  "since": "2026-12-24T16:13:39Z",
+  "note": "quick live 2026-12-24T16:25:15Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-24T16:25:15Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-24T16:25:15Z",
+  "quick_at": "2026-12-24T16:25:15Z",
+  "since": "2026-12-24T16:25:15Z",
   "slot": "2026-12-24T20:25:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-24-shake-steam-early-access": {
   "commission": "quick",
   "forms": {
    "quick": {
     "slot": "2026-12-24T20:55:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-24T20:55:00+04:00 (was: building)",
-  "since": "2026-12-24T15:45:37Z",
+  "note": "quick live 2026-12-24T16:55:30Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-24T16:55:30Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-24T16:55:30Z",
+  "quick_at": "2026-12-24T16:55:30Z",
+  "since": "2026-12-24T16:55:30Z",
   "slot": "2026-12-24T20:55:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-24-sort-them-otters-feb-16": {
   "commission": "quick",
   "forms": {
    "quick": {
     "slot": "2026-12-24T20:55:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-24T20:55:00+04:00 (was: building)",
-  "since": "2026-12-24T15:45:37Z",
+  "note": "quick live 2026-12-24T16:55:30Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-24T16:55:30Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-24T16:55:30Z",
+  "quick_at": "2026-12-24T16:55:30Z",
+  "since": "2026-12-24T16:55:30Z",
   "slot": "2026-12-24T20:55:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-24-sword-flinger-switch-launch": {
   "commission": "quick",
@@ -13841,12 +13909,12 @@
   "published": [
    {
     "kind": "quick",
-    "published_at": "2026-12-24T15:30:00Z",
+    "published_at": "2026-12-24T15:30:30Z",
     "via": "buffer"
    },
    {
     "kind": "story",
-    "published_at": "2026-12-24T15:30:00Z",
+    "published_at": "2026-12-24T15:30:30Z",
     "via": "buffer"
    },
    {
@@ -13854,13 +13922,13 @@
     "published_at": "2026-12-24T16:44:21Z"
    }
   ],
-  "published_at": "2026-12-24T15:30:00Z",
-  "quick_at": "2026-12-24T15:30:00Z",
+  "published_at": "2026-12-24T15:30:30Z",
+  "quick_at": "2026-12-24T15:30:30Z",
   "reel_at": "2026-12-24T16:44:21Z",
   "since": "2026-12-24T16:02:07Z",
   "slot": "2026-12-24T16:00:00Z",
   "state": "published",
-  "story_at": "2026-12-24T15:30:00Z"
+  "story_at": "2026-12-24T15:30:30Z"
  },
  "2026-12-24-untangle-the-internet-jan-13": {
   "commission": "quick",
@@ -13918,13 +13986,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-24T20:55:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-24T20:55:00+04:00 (was: building)",
-  "since": "2026-12-24T15:45:36Z",
+  "note": "quick live 2026-12-24T16:55:30Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-24T16:55:30Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-24T16:55:30Z",
+  "quick_at": "2026-12-24T16:55:30Z",
+  "since": "2026-12-24T16:55:30Z",
   "slot": "2026-12-24T20:55:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "vampire-party": {
   "forms": {
