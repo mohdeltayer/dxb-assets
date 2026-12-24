@@ -13317,12 +13317,16 @@
     "state": "published",
     "via": "buffer"
    },
+   "reel": {
+    "state": "published",
+    "via": "buffer"
+   },
    "story": {
     "state": "published",
     "via": "buffer"
    }
   },
-  "note": "quick live 2026-12-24T14:40:00Z; Reel owed (was: scheduled)",
+  "note": "reel live 2026-12-24T15:30:29Z (was: quick_out)",
   "published": [
    {
     "kind": "quick",
@@ -13333,13 +13337,18 @@
     "kind": "story",
     "published_at": "2026-12-24T14:40:00Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-24T16:44:21Z"
    }
   ],
   "published_at": "2026-12-24T14:40:00Z",
   "quick_at": "2026-12-24T14:40:00Z",
-  "since": "2026-12-24T14:40:00Z",
+  "reel_at": "2026-12-24T16:44:21Z",
+  "since": "2026-12-24T15:30:29Z",
   "slot": "2026-12-24T18:40:00+04:00",
-  "state": "quick_out",
+  "state": "published",
   "story_at": "2026-12-24T14:40:00Z"
  },
  "2026-12-24-famitsu-dec14-20-sales": {
@@ -13815,7 +13824,8 @@
    },
    "reel": {
     "slot": "2026-12-24T16:00:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": "2026-12-24T19:30:00+04:00",
@@ -13823,7 +13833,7 @@
     "via": "buffer"
    }
   },
-  "note": "quick live 2026-12-24T15:30:00Z; Reel owed (was: scheduled)",
+  "note": "reel live 2026-12-24T16:02:07Z (was: quick_out)",
   "published": [
    {
     "kind": "quick",
@@ -13834,13 +13844,18 @@
     "kind": "story",
     "published_at": "2026-12-24T15:30:00Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-24T16:44:21Z"
    }
   ],
   "published_at": "2026-12-24T15:30:00Z",
   "quick_at": "2026-12-24T15:30:00Z",
-  "since": "2026-12-24T15:30:00Z",
+  "reel_at": "2026-12-24T16:44:21Z",
+  "since": "2026-12-24T16:02:07Z",
   "slot": "2026-12-24T16:00:00Z",
-  "state": "quick_out",
+  "state": "published",
   "story_at": "2026-12-24T15:30:00Z"
  },
  "2026-12-24-untangle-the-internet-jan-13": {
