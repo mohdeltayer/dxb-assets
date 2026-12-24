@@ -1,6 +1,6 @@
 {
  "name": "pearl-abyss-desert-series-mmo-direct",
- "out": "cards/2026-12/pearl-abyss-desert-series-mmo-direct-reel-v2.mp4",
+ "out": "cards/2026-12/pearl-abyss-desert-series-mmo-direct-reel-v3.mp4",
  "verdict": "pass",
  "warnings": [
   {
@@ -33,22 +33,20 @@
   },
   {
    "stage": "frames",
-   "detail": "shot 4: cd-enhanced.mp4 at 18.4 s: soft or blurred (3.8); no clean moment among 6 candidates, kept"
-  },
-  {
-   "stage": "headline",
-   "detail": "headline cut to two lines at the fixed 76 px: «لعبة Crimson Desert\nتخطط بيرل أبيس\nللعبة MMO جديدة» -> «لعبة Crimson Desert تخطط بيرل أبيس»"
+   "detail": "shot 1: cd-enhanced.mp4 at 16.9 s: soft or blurred (3.8); no clean moment among 6 candidates, kept"
   },
   {
    "stage": "pace",
-   "detail": "pace: nothing changes for 5.4 s at 8.8, 4.3 s at 18.4 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
-  },
-  {
-   "stage": "headline",
-   "detail": "headline cut to two lines at the fixed 76 px: «لعبة Crimson Desert\nتخطط بيرل أبيس\nللعبة MMO جديدة» -> «لعبة Crimson Desert تخطط بيرل أبيس»"
+   "detail": "pace: nothing changes for 4.4 s at 4.2 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
   }
  ],
  "ladder": [
+  {
+   "kind": "picture",
+   "slot": 1,
+   "step": "frames",
+   "why": "kept: soft or blurred (3.8)"
+  },
   {
    "kind": "picture",
    "slot": 2,
@@ -56,33 +54,20 @@
    "why": "moved to cd-enhanced.mp4 at 21.06 s (mostly empty (83%); source text: EXPANDED VOICEOVER LANGUAGE SUPPORT)"
   },
   {
-   "kind": "picture",
-   "slot": 4,
-   "step": "frames",
-   "why": "kept: soft or blurred (3.8)"
-  },
-  {
    "kind": "text",
    "slot": "line 1",
    "step": "a",
-   "why": "5.4 s of 9.3 s: shot 3 lengthened by 3.99 s"
-  },
-  {
-   "kind": "text",
-   "slot": "line 2",
-   "step": "a",
-   "why": "3.9 s of 5.6 s: shot 6 lengthened by 1.72 s"
+   "why": "3.5 s of 5.2 s: shot 1 lengthened by 1.81 s"
   }
  ],
- "job_to_pass_min": 8.1,
- "at": "2026-12-24T12:39:37Z",
+ "job_to_pass_min": 6.9,
+ "at": "2026-12-24T12:49:49Z",
  "findings": [],
  "notes": [
-  "length 22.7 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
-  "pace: nothing changes for 5.4 s at 8.8, 4.3 s at 18.4 (change every 4 s)",
+  "length 16.2 s before the end card (target 12 to 20 s)",
+  "pace: nothing changes for 4.4 s at 4.2 (change every 4 s)",
   "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
-  "render_job: lifeless: {\"score\": 8.9, \"still_share\": 0.114, \"longest_still\": 0.9, \"cuts_per_10s\": 3.81, \"held_under_text\": 0.0, \"secs\": 23.6, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}",
-  "estimate: headline: 3 lines: the live path sets three lines at 60 px (estimate)"
+  "render_job: lifeless: {\"score\": 12.5, \"still_share\": 0.158, \"longest_still\": 1.3, \"cuts_per_10s\": 3.51, \"held_under_text\": 0.0, \"secs\": 17.1, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
  ],
  "autofixed": [
   {
@@ -106,32 +91,10 @@
     2.7,
     0.38
    ]
-  },
-  {
-   "where": "shot 5",
-   "rule": "subject_cut",
-   "what": "focus [[0.0, 0.5]] to 0.34: the subject stays inside the window",
-   "before": [
-    "cd-enhanced.mp4",
-    38.4,
-    0.7,
-    [
-     [
-      0.0,
-      0.5
-     ]
-    ]
-   ],
-   "after": [
-    "cd-enhanced.mp4",
-    38.4,
-    0.7,
-    0.34
-   ]
   }
  ],
- "job_sha": "27cd60e23abb16d53016be8b0a6ca8bae41d3d9d",
- "dispatches": 3,
+ "job_sha": "c03702325fa9aaa4bed2d62062311fd2dce5df8f",
+ "dispatches": 4,
  "source_summary": {
   "min_height": 1080,
   "max_zoom": 0.56,
@@ -159,13 +122,12 @@
  "stage_minutes": {
   "queue": 0.03,
   "setup": 0.13,
-  "fetch": 0.25,
-  "shots": 0.46,
-  "checks": 1.76,
-  "render": 3.59,
-  "after": 0.72,
-  "upload": 0.07,
-  "job": 6.8
+  "fetch": 0.27,
+  "shots": 0.38,
+  "checks": 1.59,
+  "render": 2.88,
+  "after": 0.53,
+  "job": 5.65
  },
  "job_after_autofix": {
   "story_class": "news",
@@ -191,7 +153,7 @@
   "name": "pearl-abyss-desert-series-mmo-direct",
   "story": "2026-12-23-pearl-abyss-new-mmo",
   "footage_source": "steam:3321460",
-  "out": "cards/2026-12/pearl-abyss-desert-series-mmo-direct-reel-v2.mp4",
+  "out": "cards/2026-12/pearl-abyss-desert-series-mmo-direct-reel-v3.mp4",
   "footage": [
    {
     "file": "pearl-abyss-desert-series-mmo-direct-fresh-.mp4",
@@ -210,8 +172,8 @@
     "own_trailer": true
    },
    {
-    "file": "crimson-desert-kliff-art.jpg",
-    "repo": "live/2026-12-24/crimson-desert-kliff-art.jpg",
+    "file": "crimson-desert-kliff-cover.jpg",
+    "repo": "live/2026-12-24/crimson-desert-kliff-cover.jpg",
     "kind": "keyart",
     "subject": true,
     "note": "official Crimson Desert Steam library art of Kliff, whole"
@@ -232,7 +194,7 @@
    [
     "cd-enhanced.mp4",
     16.9,
-    1.4,
+    3.2,
     [
      [
       0.0,
@@ -259,25 +221,8 @@
    ],
    [
     "cd-enhanced.mp4",
-    18.4,
-    1.7,
-    [
-     [
-      0.0,
-      0.5
-     ]
-    ]
-   ],
-   [
-    "cd-enhanced.mp4",
-    38.4,
-    0.7,
-    0.34
-   ],
-   [
-    "cd-enhanced.mp4",
     42.0,
-    2.6,
+    4.0,
     [
      [
       0.0,
@@ -289,10 +234,10 @@
   "lines": [
    [
     0,
-    3,
+    1,
     [
      [
-      "تحمل اللعبة داخليًا اسم Desert Series MMO،\nوقد بدأ تخطيطها الكامل. ولم تكشف الشركة\nبعد عن عالمها أو منصاتها أو موعد صدورها.",
+      "تحمل اللعبة داخليًا اسم Desert Series MMO،\nوقد بدأ تخطيطها الكامل.",
       {
        "size": 40
       }
@@ -300,11 +245,11 @@
     ]
    ],
    [
+    2,
     4,
-    6,
     [
      [
-      "وتعمل على نسخة Switch 2 من Crimson Desert،\nوتستهدف النصف الأول من 2027.",
+      "ولم تكشف الشركة بعد عن عالمها\nأو منصاتها أو موعد صدورها.",
       {
        "size": 40
       }
@@ -315,7 +260,7 @@
   "credits": [
    [
     0,
-    6,
+    4,
     "المصدر: Beebom · اللقطات من Crimson Desert",
     {
      "size": 40,
@@ -323,8 +268,8 @@
     }
    ]
   ],
-  "spoken": "تحمل اللعبة داخليًا اسم Desert Series MMO، وقد بدأ تخطيطها الكامل. ولم تكشف الشركة بعد عن عالمها أو منصاتها أو موعد صدورها. وتعمل على نسخة Switch 2 من Crimson Desert، وتستهدف النصف الأول من 2027.",
-  "headline": "لعبة Crimson Desert\nتخطط بيرل أبيس\nللعبة MMO جديدة",
+  "spoken": "تحمل اللعبة داخليًا اسم Desert Series MMO، وقد بدأ تخطيطها الكامل. ولم تكشف الشركة بعد عن عالمها أو منصاتها أو موعد صدورها.",
+  "headline": "تُحضَّر لعبة MMO جديدة\nبعد Crimson Desert",
   "label": "تقرير",
   "chip": "تقرير",
   "game": "Crimson Desert",
@@ -356,10 +301,10 @@
    "auto": true
   },
   "cover_subject": "Kliff",
-  "event_art": "crimson-desert-kliff-art.jpg",
+  "event_art": "crimson-desert-kliff-cover.jpg",
   "rerender": {
    "reason": "headline and cover",
-   "note": "v1 headline lost its second line and the cover was a figure from behind"
+   "note": "v2 headline read wrong, trailer text cards in lengthened shots, cover without a face"
   },
   "game_footage": false,
   "bed_reason": "news story, our bed",
@@ -401,16 +346,6 @@
    ],
    [
     "cd-enhanced.mp4",
-    18.4,
-    "one stretch of the official trailer; its own cuts are part of it"
-   ],
-   [
-    "cd-enhanced.mp4",
-    38.4,
-    "one stretch of the official trailer; its own cuts are part of it"
-   ],
-   [
-    "cd-enhanced.mp4",
     42.0,
     "one stretch of the official trailer; its own cuts are part of it"
    ]
@@ -434,16 +369,6 @@
    [
     "cd-enhanced.mp4",
     33.4,
-    "showcase layout shows the whole frame"
-   ],
-   [
-    "cd-enhanced.mp4",
-    18.4,
-    "showcase layout shows the whole frame"
-   ],
-   [
-    "cd-enhanced.mp4",
-    38.4,
     "showcase layout shows the whole frame"
    ],
    [
@@ -475,61 +400,36 @@
    ],
    [
     "cd-enhanced.mp4",
-    18.4,
-    "the trailer's own cinema bars, shown whole"
-   ],
-   [
-    "cd-enhanced.mp4",
-    38.4,
-    "the trailer's own cinema bars, shown whole"
-   ],
-   [
-    "cd-enhanced.mp4",
     42.0,
     "the trailer's own cinema bars, shown whole"
    ]
-  ],
-  "text_fit": {
-   "fitted": true,
-   "result": "fixed"
-  },
-  "stations": {
-   "text_fit": {
-    "result": "fixed",
-    "at": "2026-12-24T12:32:37Z",
-    "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it"
-   },
-   "sound": {
-    "result": "pass",
-    "at": "2026-12-24T12:32:40Z"
-   },
-   "assets": {
-    "result": "pass",
-    "at": "2026-12-24T12:32:40Z"
-   }
-  },
-  "stations_log": [
-   {
-    "result": "fixed",
-    "at": "2026-12-24T12:32:37Z",
-    "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it",
-    "station": "text_fit"
-   },
-   {
-    "result": "pass",
-    "at": "2026-12-24T12:32:40Z",
-    "station": "sound"
-   },
-   {
-    "result": "pass",
-    "at": "2026-12-24T12:32:40Z",
-    "station": "assets"
-   }
   ],
   "sound_station": [
    {
     "result": "pass",
     "what": ""
+   }
+  ],
+  "stations": {
+   "sound": {
+    "result": "pass",
+    "at": "2026-12-24T12:44:02Z"
+   },
+   "assets": {
+    "result": "pass",
+    "at": "2026-12-24T12:44:03Z"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "pass",
+    "at": "2026-12-24T12:44:02Z",
+    "station": "sound"
+   },
+   {
+    "result": "pass",
+    "at": "2026-12-24T12:44:03Z",
+    "station": "assets"
    }
   ],
   "distinct_pictures": 0,
@@ -542,7 +442,7 @@
      "how": "dated url"
     },
     {
-     "file": "crimson-desert-kliff-art.jpg",
+     "file": "crimson-desert-kliff-cover.jpg",
      "kind": "keyart",
      "date": null,
      "how": "unknown"
