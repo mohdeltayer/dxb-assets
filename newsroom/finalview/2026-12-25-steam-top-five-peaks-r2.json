@@ -1,6 +1,6 @@
 {
  "story": "2026-12-25-steam-top-five-peaks-r2",
- "state": "sent_back",
+ "state": "approved",
  "rounds": [
   {
    "at": "2026-12-25T01:44:59Z",
@@ -101,6 +101,50 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-25T03:25:26Z",
+   "by": "fv-helper-st6",
+   "file": "../fb/st-reel-v6.mp4",
+   "sha": "9912d799e00a6619d3252866e836fc609cfbcbdc53f47bf795ed8125c7b778e4",
+   "cap_hash": "4a6d43368e8a63e28f964c8a3132b3559d2512fa569d61c748f1639e53093bd4",
+   "believes": [
+    "Steam's own figures for 23 December rank the top five games by peak concurrent players: Counter-Strike 2 (about 1.31 million), PUBG (about 842k), Dota 2 (about 770k), Path of Exile 2 (about 478k), ROB RUN (about 380k).",
+    "The list is official data from Steam."
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "wrong_game",
+     "severity": "minor",
+     "where": "frame 25.5s",
+     "text": "The fading «Path of Exile 2» line is still visible over the next entry's item-tree screen.",
+     "why": "This is a transition of under a second: the picture changes while the old caption fades out. Frames at 22-25s show Path of Exile 2 picture and caption together, and frames at 26-27s show the item-tree screen with the ROB RUN caption."
+    },
+    {
+     "kind": "cover",
+     "severity": "minor",
+     "where": "cover",
+     "text": "«أعلى خمس ألعاب على Steam»",
+     "why": "The cover does not say the ranking is by peak concurrent players. The in-video headline and the captions do."
+    },
+    {
+     "kind": "cover",
+     "severity": "minor",
+     "where": "cover",
+     "text": "PUBG artwork as the cover image",
+     "why": "PUBG is second on the list, not first. It is still one of the five games."
+    }
+   ],
+   "result": "approved"
   }
- ]
+ ],
+ "approval": {
+  "id": "fv-9912d799e0-4a6d43",
+  "sha": "9912d799e00a6619d3252866e836fc609cfbcbdc53f47bf795ed8125c7b778e4",
+  "cap_hash": "4a6d43368e8a63e28f964c8a3132b3559d2512fa569d61c748f1639e53093bd4",
+  "file": "../fb/st-reel-v6.mp4",
+  "at": "2026-12-25T03:25:26Z",
+  "by": "fv-helper-st6"
+ }
 }
