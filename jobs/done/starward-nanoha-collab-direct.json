@@ -22,7 +22,7 @@
  "name": "starward-nanoha-collab-direct",
  "story": "2026-12-25-starward-nanoha-collaboration-xbox",
  "footage_source": "steam:2764370",
- "out": "cards/2026-12/starward-nanoha-collab-direct-reel-v1.mp4",
+ "out": "cards/2026-12/starward-nanoha-collab-direct-reel-v2.mp4",
  "footage": [
   {
    "file": "starward-nanoha.mp4",
@@ -31,6 +31,13 @@
    "seconds": 59,
    "start": 0,
    "own_trailer": true
+  },
+  {
+   "file": "starward-nanoha-face.jpg",
+   "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/08b8bd2f7c2270380c1cd89b14716d8b1eb319c4/live/2026-12-25/starward-nanoha-face.jpg",
+   "kind": "keyart",
+   "subject": true,
+   "credit": "صورة من العرض الرسمي على Steam"
   }
  ],
  "shots": [
@@ -132,14 +139,7 @@
  "source": "المصدر: Xbox Wire",
  "date": "2026-12-25",
  "opener": {
-  "auto": true,
-  "cover_footage": true,
-  "cover_at": [
-   [
-    "starward-nanoha.mp4",
-    54.6
-   ]
-  ]
+  "auto": true
  },
  "cover_subject": "Nanoha Takamachi",
  "game_footage": false,
@@ -270,5 +270,10 @@
   "latest_release": "2024-04-24",
   "actions": [],
   "secs": 0.3
+ },
+ "art_subject": "event",
+ "rerender": {
+  "reason": "wrong_fact",
+  "note": "cover showed another character under Nanoha's name; Nanoha frame of the official trailer as cover art"
  }
 }
