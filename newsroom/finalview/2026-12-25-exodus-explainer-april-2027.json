@@ -1,6 +1,6 @@
 {
  "story": "2026-12-25-exodus-explainer-april-2027",
- "state": "sent_back",
+ "state": "approved",
  "rounds": [
   {
    "at": "2026-12-25T20:06:07Z",
@@ -33,6 +33,44 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-25T20:26:50Z",
+   "by": "a81b28817ad42d464",
+   "file": "cards/2026-12/exodus-explainer-april-2027-direct-v2-reel-v3.mp4",
+   "sha": "78eb79e7c47c787307b30783efbec0bced59cc6ba6ef8218740df0818a1c9254",
+   "cap_hash": "79e342128951b04a6957e7222ec8b37146cc344ccec240e3303d9161a3a771c5",
+   "believes": [
+    "EXODUS is a single-player action RPG by Archetype Entertainment, releasing 7 April 2027",
+    "The player starts as a salvager and visits worlds changed by the passage of time",
+    "Its Steam page does not mention Arabic support"
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 8.0s",
+     "text": "Near-black footage band (dim character, 'Better to die free'), no body line at this instant",
+     "why": "Looks like a dark trailer shot and a caption change, about 1.5s dim; headline, chip and credits stay readable, so not an empty or broken frame"
+    },
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "frame 5.5s and others",
+     "text": "Small, faint source and footage credit lines",
+     "why": "Low contrast on lighter backgrounds; main text is clear"
+    }
+   ],
+   "result": "approved"
   }
- ]
+ ],
+ "approval": {
+  "id": "fv-78eb79e7c4-79e342",
+  "sha": "78eb79e7c47c787307b30783efbec0bced59cc6ba6ef8218740df0818a1c9254",
+  "cap_hash": "79e342128951b04a6957e7222ec8b37146cc344ccec240e3303d9161a3a771c5",
+  "file": "cards/2026-12/exodus-explainer-april-2027-direct-v2-reel-v3.mp4",
+  "at": "2026-12-25T20:26:50Z",
+  "by": "a81b28817ad42d464"
+ }
 }
