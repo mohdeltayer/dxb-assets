@@ -14354,6 +14354,10 @@
     "state": "published",
     "via": "buffer"
    },
+   "reel": {
+    "slot": "2026-12-25T13:40:00+04:00",
+    "state": "scheduled"
+   },
    "story": {
     "slot": "2026-12-25T10:50:00+04:00",
     "state": "scheduled"
@@ -14534,7 +14538,8 @@
    },
    "reel": {
     "slot": "2026-12-25T08:10:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": null,
@@ -14542,7 +14547,7 @@
     "via": "buffer"
    }
   },
-  "note": "quick live 2026-12-25T07:22:00Z; Reel owed (was: scheduled)",
+  "note": "reel live 2026-12-25T08:30:00Z (was: quick_out)",
   "published": [
    {
     "kind": "quick",
@@ -14553,13 +14558,18 @@
     "kind": "story",
     "published_at": "2026-12-25T08:05:00Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-25T09:28:30Z"
    }
   ],
   "published_at": "2026-12-25T07:22:00Z",
   "quick_at": "2026-12-25T07:22:00Z",
-  "since": "2026-12-25T07:22:00Z",
+  "reel_at": "2026-12-25T09:28:30Z",
+  "since": "2026-12-25T08:30:00Z",
   "slot": "2026-12-25T08:10:00Z",
-  "state": "quick_out",
+  "state": "published",
   "story_at": "2026-12-25T08:05:00Z"
  },
  "2026-12-25-path-of-exile-2-free-mystery-box": {
@@ -14616,7 +14626,8 @@
    },
    "reel": {
     "slot": "2026-12-25T07:30:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": "2026-12-25T10:25:00+04:00",
@@ -14635,10 +14646,15 @@
     "kind": "story",
     "published_at": "2026-12-25T06:25:00Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-25T09:28:30Z"
    }
   ],
   "published_at": "2026-12-25T06:25:00Z",
   "quick_at": "2026-12-25T06:25:00Z",
+  "reel_at": "2026-12-25T09:28:30Z",
   "since": "2026-12-25T06:25:00Z",
   "slot": "2026-12-25T07:30:00Z",
   "state": "published",
@@ -14762,6 +14778,18 @@
   "since": "2026-12-25T06:35:00Z",
   "slot": "2026-12-25T10:35:00+04:00",
   "state": "published"
+ },
+ "2026-12-25-tomb-raider-legacy-of-atlantis-explainer": {
+  "forms": {
+   "reel": {
+    "slot": "2026-12-25T14:30:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "reel scheduled for 2026-12-25T14:30:00+04:00",
+  "since": "2026-12-25T09:28:30Z",
+  "slot": "2026-12-25T14:30:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-25-weekly-releases-dec28-jan3": {
   "forms": {
