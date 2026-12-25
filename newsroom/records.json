@@ -9047,23 +9047,25 @@
    },
    "reel": {
     "slot": "2026-12-25T07:15:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
   "note": "reel live 2026-12-23T00:02:32Z (was: scheduled)",
   "published": [
    {
     "kind": "reel",
-    "published_at": "2026-12-23T00:54:09Z"
+    "published_at": "2026-12-23T00:00:00Z",
+    "via": "buffer"
    },
    {
     "kind": "quick",
     "published_at": "2026-12-23T08:32:11Z"
    }
   ],
-  "published_at": "2026-12-23T00:54:09Z",
+  "published_at": "2026-12-23T00:00:00Z",
   "quick_at": "2026-12-23T08:32:11Z",
-  "reel_at": "2026-12-23T00:54:09Z",
+  "reel_at": "2026-12-23T00:00:00Z",
   "since": "2026-12-23T00:02:32Z",
   "slot": "2026-12-23T00:00:00Z",
   "state": "published"
@@ -14448,14 +14450,18 @@
     "slot": "2026-12-25T10:25:00+04:00",
     "state": "scheduled"
    },
+   "reel": {
+    "slot": "2026-12-25T07:30:00Z",
+    "state": "scheduled"
+   },
    "story": {
     "slot": "2026-12-25T10:25:00+04:00",
     "state": "scheduled"
    }
   },
-  "note": "story scheduled for 2026-12-25T10:25:00+04:00",
-  "since": "2026-12-25T06:19:25Z",
-  "slot": "2026-12-25T10:25:00+04:00",
+  "note": "reel scheduled for 2026-12-25T07:30:00Z",
+  "since": "2026-12-25T07:10:06Z",
+  "slot": "2026-12-25T07:30:00Z",
   "state": "scheduled"
  },
  "2026-12-25-schedule-i-steam-40-off": {
