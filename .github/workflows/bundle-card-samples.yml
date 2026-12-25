@@ -1,0 +1,44 @@
+# Samples only (Mohammad, 25 Dec 2026, card adv-20261225-to-p1-bundle-card-samples). Branch only, never on main: draws
+# samples/bundlecard/cards.json with the real Dubai font and keeps the pictures as a run artifact. Posts nothing,
+# commits nothing.
+name: bundle-card-samples
+on:
+  push:
+    branches: [claude/dxb-assets-flex-update-9la968]
+    paths: ['samples/bundlecard/**']
+permissions:
+  contents: read
+jobs:
+  cards:
+    if: github.repository == 'mohdeltayer/dxb-assets'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout: |
+            samples/bundlecard
+            templates/storycard.py
+            templates/certainty.py
+            templates/quickmark.py
+            templates/digi-mark.jpg
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Fonts and tools
+        env:
+          FONTS_TOKEN: ${{ secrets.FONTS_TOKEN }}
+        run: |
+          repo="$RUNNER_TEMP/dxb-fonts"; f="$RUNNER_TEMP/dubai-fonts"
+          git clone -q --depth 1 "https://x-access-token:${FONTS_TOKEN}@github.com/mohdeltayer/dxb-fonts.git" "$repo"
+          mkdir -p "$f" && unzip -q -C -j -o "$repo/dubai.zip" '*.ttf' -d "$f" && rm -rf "$repo"
+          python -m pip install -q --only-binary :all: pillow==11.0.0
+          echo "DUBAI_FONTS=$f" >> "$GITHUB_ENV"
+      - run: DXB_TEMPLATES=templates python samples/bundlecard/bundlecard.py samples/bundlecard/cards.json out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: bundle-cards
+          path: out/*.jpg
