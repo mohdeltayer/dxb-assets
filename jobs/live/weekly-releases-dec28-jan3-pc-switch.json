@@ -7,7 +7,7 @@
  "built_by": "production-2",
  "render_lane": "server",
  "label": "رسمي",
- "source": "متجرا Steam وNintendo",
+ "source": "متجرا Steam و Nintendo",
  "date": "25 Dec 2026",
  "theme": "gold",
  "style": null,
@@ -277,8 +277,8 @@
  ],
  "headline": "إصدارات الأسبوع\nعلى PC و Switch",
  "spoken": "هذه خمس ألعاب تصدر من 28 ديسمبر إلى 3 يناير. ويبدأ يوم 28 ديسمبر الوصول المبكر للعبة الصيد Ultimate Hunting. وفي اليوم نفسه ستصدر لعبة القفز وعنوانها Jump Frog، وتدعم العربية. ويوم 29 ديسمبر ستصل لعبة الغموض وعنوانها DiscoPup إلى Switch. ويوم 30 ديسمبر يبدأ الوصول المبكر للعبة Our University: Student Years. ويوم 1 يناير ستصدر على PC لعبة البقاء 99 Nights. وهي تدعم اللغة العربية أيضًا.",
- "opener_hook": "إصدارات الأسبوع\nعلى PC وSwitch",
- "hook_short": "إصدارات الأسبوع\nعلى PC وSwitch",
+ "opener_hook": "إصدارات الأسبوع\nعلى PC و Switch",
+ "hook_short": "إصدارات الأسبوع\nعلى PC و Switch",
  "game": "إصدارات الأسبوع",
  "game_aliases": [
   "إصدارات الأسبوع",
@@ -326,7 +326,7 @@
  ],
  "out": "cards/2026-12/weekly-releases-dec28-jan3-pc-switch-reel-v1.mp4",
  "rerender": {
-  "reason": "job was missing the out field (KeyError: 'out'); three dispatches used in the 23:15Z run",
-  "note": "text check passed on the last dispatch"
+  "reason": "credit line glued an Arabic prefix to a Latin word (وNintendo); spaced it in the source and hook fields",
+  "note": "spacing only"
  }
 }

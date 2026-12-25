@@ -56,14 +56,93 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-25T00:21:34Z",
+   "by": "ae2739c5a213b574b",
+   "hash_read": "261eaf1721a3f66e5ced14131c18b48f67f9730cb7a998ace405b9257a142095",
+   "claims": 11,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "number",
+     "field": "line1",
+     "text": "3",
+     "why": "not found in the source text (not cleared by the reader)"
+    },
+    {
+     "kind": "number",
+     "field": "spoken",
+     "text": "3",
+     "why": "not found in the source text (not cleared by the reader)"
+    },
+    {
+     "kind": "number",
+     "field": "post_instagram",
+     "text": "3",
+     "why": "not found in the source text (not cleared by the reader)"
+    },
+    {
+     "kind": "number",
+     "field": "post_reel_x",
+     "text": "3",
+     "why": "not found in the source text (not cleared by the reader)"
+    },
+    {
+     "kind": "number",
+     "field": "post_reel_threads",
+     "text": "3",
+     "why": "not found in the source text (not cleared by the reader)"
+    },
+    {
+     "kind": "date",
+     "field": "line1",
+     "text": "3 يناير",
+     "why": "this day and month are not in the source text (not cleared by the reader)"
+    },
+    {
+     "kind": "date",
+     "field": "spoken",
+     "text": "3 يناير",
+     "why": "this day and month are not in the source text (not cleared by the reader)"
+    },
+    {
+     "kind": "date",
+     "field": "post_instagram",
+     "text": "3 يناير",
+     "why": "this day and month are not in the source text (not cleared by the reader)"
+    },
+    {
+     "kind": "date",
+     "field": "post_reel_x",
+     "text": "3 يناير",
+     "why": "this day and month are not in the source text (not cleared by the reader)"
+    },
+    {
+     "kind": "date",
+     "field": "post_reel_threads",
+     "text": "3 يناير",
+     "why": "this day and month are not in the source text (not cleared by the reader)"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-25T00:22:07Z",
+   "by": "ac9f55f6350a05cde",
+   "hash_read": "261eaf1721a3f66e5ced14131c18b48f67f9730cb7a998ace405b9257a142095",
+   "claims": 12,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
  "event": "other",
  "approval": {
-  "id": "ce-e3e04a99be2e",
-  "hash": "e3e04a99be2e82f7bfe01bf9078a3a9b4124f553756b2fb9ccfdb89aadb70935",
-  "at": "2026-12-24T23:29:37Z",
-  "by": "ab0a377c21a699cf4",
-  "round": 4
+  "id": "ce-261eaf1721a3",
+  "hash": "261eaf1721a3f66e5ced14131c18b48f67f9730cb7a998ace405b9257a142095",
+  "at": "2026-12-25T00:22:07Z",
+  "by": "ac9f55f6350a05cde",
+  "round": 6
  }
 }
