@@ -74,14 +74,39 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-25T02:21:43Z",
+   "by": "ce-helper-bh1",
+   "hash_read": "6c626ece14012f8adf9be600a0e2ca54f703aa8778de3898bbca119a9eeb73b1",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "label",
+     "field": "story_support",
+     "text": "تقرير:",
+     "why": "The developer confirms the release itself (Luckshot Games' own Steam post), and the chip and the other posts say «رسمي». Opening the story text with «تقرير» presents a confirmed release as only a report and contradicts the chip."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-25T02:22:11Z",
+   "by": "ce-helper-bh2",
+   "hash_read": "3825bf3f3cf575d0bce515eb4154127e26c7e71913e53c2dc56f5109730ec97c",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
  "event": "other",
  "approval": {
-  "id": "ce-3d82874da24f",
-  "hash": "3d82874da24f228af0c4cb2f874300a8cff65b042b4a8b9fbc57b00048045344",
-  "at": "2026-12-24T11:11:57Z",
-  "by": "cedit-1107b",
-  "round": 2
+  "id": "ce-3825bf3f3cf5",
+  "hash": "3825bf3f3cf575d0bce515eb4154127e26c7e71913e53c2dc56f5109730ec97c",
+  "at": "2026-12-25T02:22:11Z",
+  "by": "ce-helper-bh2",
+  "round": 4
  }
 }
