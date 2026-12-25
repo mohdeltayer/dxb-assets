@@ -1,10 +1,29 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-25T17:20:11Z",
- "seq": 2210,
+ "generated_at": "2026-12-25T17:50:17Z",
+ "seq": 2211,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 57024,
+   "source": "PlayStation (YouTube)",
+   "source_kind": "youtube",
+   "title": "Happy holidays! 🎄",
+   "url": "https://www.youtube.com/shorts/Nl7w9-G4UFo",
+   "published": "2026-12-25T17:34Z",
+   "first_seen": "2026-12-25T17:50:14Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i3.ytimg.com/vi/Nl7w9-G4UFo/hqdefault.jpg"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 2211
+  }
+ ],
+ "recent": [
   {
    "id": 57018,
    "source": "Nintendo of America (YouTube)",
@@ -21,9 +40,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 2210
-  }
- ],
- "recent": [
+  },
   {
    "id": 57017,
    "source": "Nintendo US",
@@ -174,9 +191,9 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-25T17:20:04Z",
+  "last_poll_at": "2026-12-25T17:50:14Z",
   "sources_enabled": 112,
-  "sources_ok": 111,
+  "sources_ok": 112,
   "sources_failing": 0,
   "failed": []
  }
