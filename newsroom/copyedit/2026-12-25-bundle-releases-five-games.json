@@ -1,0 +1,35 @@
+{
+ "story": "2026-12-25-bundle-releases-five-games",
+ "state": "sent_back",
+ "rounds": [
+  {
+   "at": "2026-12-25T15:16:18Z",
+   "by": "ce-bundle-releases-five-games",
+   "hash_read": "7c62dbc4439f063d12e847a51b0de27b8e020a7a852bf7d5aec5905fad4819fb",
+   "claims": 13,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "unsupported",
+     "field": "card2",
+     "text": "وعليها خصم 40% بمناسبة الإطلاق",
+     "why": "The source mentions no discount, no 40% and no launch offer."
+    },
+    {
+     "kind": "unsupported",
+     "field": "card5",
+     "text": "ولها نسخة تجريبية الآن",
+     "why": "The Homemade Oxygen source text mentions no demo."
+    },
+    {
+     "kind": "quantity",
+     "field": "card4",
+     "text": "وحدك أو مع ثلاثة أصدقاء",
+     "why": "The source says 'up to three friends'. The Arabic drops 'up to', so it reads as either alone or with exactly three."
+    }
+   ],
+   "result": "sent_back"
+  }
+ ],
+ "event": "other"
+}
