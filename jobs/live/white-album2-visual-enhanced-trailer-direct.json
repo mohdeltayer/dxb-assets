@@ -12,7 +12,7 @@
  "kind_news": "trailer",
  "render_lane": "server",
  "skin": "house",
- "headline": "أول عرض لنسخة WHITE ALBUM2\nالمحسنة",
+ "headline": "أول عرض لنسخة\nWHITE ALBUM2",
  "source": "المصدر: AQUAPLUS",
  "date": "2026-12-25",
  "texts": {
@@ -55,18 +55,7 @@
    0.5
   ]
  ],
- "lines": [
-  [
-   0,
-   0,
-   [
-    [
-     " ",
-     {}
-    ]
-   ]
-  ]
- ],
+ "lines": [],
  "credits": [
   [
    0,
@@ -109,7 +98,7 @@
   "WHITE ALBUM2",
   "WHITE ALBUM2 Visual Enhanced"
  ],
- "out": "cards/2026-12/white-album2-visual-enhanced-trailer-direct-reel-v1.mp4",
+ "out": "cards/2026-12/white-album2-visual-enhanced-trailer-direct-reel-v2.mp4",
  "sound": "launch",
  "cut_ok": [
   [
@@ -153,24 +142,10 @@
   "cover": "(a) AQUAPLUS announcement key art",
   "beats": "one uncut stretch 89.0-120.5 s: title, edition name, date and key art; earlier part left out (suggestive art of school-age characters)"
  },
- "spoken": "تصدر النسخة المحسنة يوم 25 مارس 2027 على PC. وتضم رسومات جديدة وقصتين إضافيتين سبق إصدارهما.",
- "text_fit": {
-  "fitted": true,
-  "result": "fallback"
- },
- "stations": {
-  "text_fit": {
-   "result": "fallback",
-   "at": "2026-12-25T17:36:36Z",
-   "what": "fallback: the fit left a line empty; the lines kept as written"
-  }
- },
- "stations_log": [
-  {
-   "result": "fallback",
-   "at": "2026-12-25T17:36:36Z",
-   "what": "fallback: the fit left a line empty; the lines kept as written",
-   "station": "text_fit"
-  }
- ]
+ "pace_ok": true,
+ "pace_reason": "one uncut stretch of the official trailer (step 5B): only the source line under it",
+ "rerender": {
+  "reason": "factual_error",
+  "note": "v1 drew story lines under a trailer and played the stretch twice; v2 carries only the source line"
+ }
 }
