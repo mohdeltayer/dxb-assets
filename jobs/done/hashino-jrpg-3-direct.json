@@ -24,7 +24,7 @@
  "name": "hashino-jrpg-3-direct",
  "story": "2026-12-25-hashino-new-rpg-jrpg-3",
  "footage_source": "steam:2679460",
- "out": "cards/2026-12/hashino-jrpg-3-direct-reel-v1.mp4",
+ "out": "cards/2026-12/hashino-jrpg-3-direct-reel-v2.mp4",
  "footage": [
   {
    "file": "hashino-jrpg-3-direct-trailer.mp4",
@@ -37,7 +37,7 @@
   },
   {
    "file": "hashino-jrpg-3-direct-cover.jpg",
-   "repo": "live/2026-12-25/hashino-metaphor-cover.jpg",
+   "repo": "live/2026-12-25/hashino-metaphor-cover-v2.jpg",
    "kind": "keyart",
    "subject": true,
    "note": "official Steam screenshot (protagonist close-up, no printed title), cropped to him"
@@ -52,8 +52,8 @@
   ],
   [
    "hashino-jrpg-3-direct-trailer.mp4",
-   0.0,
-   3.2,
+   2.6,
+   2.3,
    [
     [
      0.0,
@@ -64,7 +64,7 @@
   [
    "hashino-jrpg-3-direct-trailer.mp4",
    15.0,
-   1.8,
+   2.7,
    [
     [
      0.0,
@@ -115,22 +115,10 @@
  "lines": [
   [
    0,
-   1,
-   [
-    [
-     "يطمح كاتسورا هاشينو إلى الوصول بألعاب\nتقمص الأدوار اليابانية إلى «JRPG 3.0».",
-     {
-      "size": 40
-     }
-    ]
-   ]
-  ],
-  [
-   2,
    6,
    [
     [
-     "ويعدّ ألعاب تقمص الأدوار الأولى على الحاسب 1.0،\nوما طوّره الإخراج والسرد 2.0.\nولم يحن موعد الإعلان عن لعبته الجديدة بعد.",
+     "يطمح كاتسورا هاشينو إلى «JRPG 3.0».\nويركز حاليًا على إخراج لعبته الجديدة.\nولم يحن موعد الإعلان عنها بعد.",
      {
       "size": 40
      }
@@ -142,15 +130,15 @@
   [
    0,
    6,
-   "المصدر: فاميتسو (Famitsu) · اللقطات من Metaphor: ReFantazio",
+   "المصدر: فاميتسو (Famitsu) · اللقطات من Metaphor",
    {
     "size": 40,
     "band": true
    }
   ]
  ],
- "spoken": "يطمح كاتسورا هاشينو إلى الوصول بألعاب تقمص الأدوار اليابانية إلى «JRPG 3.0». ويعدّ ألعاب تقمص الأدوار الأولى على الحاسب 1.0، وما طوّره الإخراج والسرد 2.0. ولم يحن موعد الإعلان عن لعبته الجديدة بعد.",
- "headline": "لعبة Metaphor\nمخرج Persona يعمل\nعلى لعبة RPG جديدة",
+ "spoken": "يطمح كاتسورا هاشينو إلى «JRPG 3.0». ويركز حاليًا على إخراج لعبته الجديدة. ولم يحن موعد الإعلان عنها بعد.",
+ "headline": "مخرج Metaphor يعمل\nعلى لعبة RPG جديدة",
  "label": "تقرير",
  "chip": "تقرير",
  "game": "Metaphor: ReFantazio",
@@ -162,8 +150,8 @@
  "genre": [
   "rpg"
  ],
- "hook": "مخرج Persona يعمل\nعلى لعبة RPG جديدة",
- "opener_hook": "مخرج Persona يعمل\nعلى لعبة RPG جديدة",
+ "hook": "مخرج Metaphor يعمل\nعلى لعبة RPG جديدة",
+ "opener_hook": "مخرج Metaphor يعمل\nعلى لعبة RPG جديدة",
  "source": "المصدر: فاميتسو (Famitsu)",
  "date": "2026-12-25",
  "opener": {
@@ -196,7 +184,7 @@
   ],
   [
    "hashino-jrpg-3-direct-trailer.mp4",
-   0.0,
+   2.6,
    "one stretch of an official trailer or the official art"
   ],
   [
@@ -233,7 +221,7 @@
   ],
   [
    "hashino-jrpg-3-direct-trailer.mp4",
-   0.0,
+   2.6,
    "showcase layout shows the whole frame"
   ],
   [
@@ -270,7 +258,7 @@
   ],
   [
    "hashino-jrpg-3-direct-trailer.mp4",
-   0.0,
+   2.6,
    "the source shown whole"
   ],
   [
@@ -326,6 +314,10 @@
   "Metaphor official site metaphor.atlus.com: no portrait found",
   "Wikimedia Commons: request refused by rate limit; web search found no official press photo"
  ],
+ "rerender": {
+  "reason": "headline_cut",
+  "note": "v1 cut the headline mid-sentence, replaced the named cover and split a sentence over two screens"
+ },
  "text_fit": {
   "fitted": true,
   "result": "fixed"
@@ -333,35 +325,33 @@
  "stations": {
   "text_fit": {
    "result": "fixed",
-   "at": "2026-12-25T13:22:29Z",
-   "what": "lines 1-1: re-broken at whole clauses; lines 1-1: reading time: two whole clauses share one line; lines 1-1: reading time: a line is still short of its shots; the render lengthens the shot under it; cover hook: no complete short form; the p"
+   "at": "2026-12-25T13:42:18Z",
+   "what": "cover hook: no complete short form; the plain headline is the hook"
   },
   "sound": {
    "result": "pass",
-   "at": "2026-12-25T13:22:32Z"
+   "at": "2026-12-25T13:42:19Z"
   },
   "assets": {
-   "result": "fixed",
-   "at": "2026-12-25T13:22:32Z",
-   "what": "first shot on hashino-jrpg-3-direct-cover.jpg (shows Metaphor: ReFantazio)"
+   "result": "pass",
+   "at": "2026-12-25T13:42:20Z"
   }
  },
  "stations_log": [
   {
    "result": "fixed",
-   "at": "2026-12-25T13:22:29Z",
-   "what": "lines 1-1: re-broken at whole clauses; lines 1-1: reading time: two whole clauses share one line; lines 1-1: reading time: a line is still short of its shots; the render lengthens the shot under it; cover hook: no complete short form; the p",
+   "at": "2026-12-25T13:42:18Z",
+   "what": "cover hook: no complete short form; the plain headline is the hook",
    "station": "text_fit"
   },
   {
    "result": "pass",
-   "at": "2026-12-25T13:22:32Z",
+   "at": "2026-12-25T13:42:19Z",
    "station": "sound"
   },
   {
-   "result": "fixed",
-   "at": "2026-12-25T13:22:32Z",
-   "what": "first shot on hashino-jrpg-3-direct-cover.jpg (shows Metaphor: ReFantazio)",
+   "result": "pass",
+   "at": "2026-12-25T13:42:20Z",
    "station": "assets"
   }
  ],
@@ -388,6 +378,6 @@
   ],
   "latest_release": "2024-10-10",
   "actions": [],
-  "secs": 0.2
+  "secs": 0.3
  }
 }
