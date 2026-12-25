@@ -46,6 +46,61 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-25T02:50:08Z",
+   "by": "fv-helper-steam",
+   "file": "cards/2026-12/steam-top-five-peaks-dec25-r2-reel-v5.mp4",
+   "sha": "e84d12361df9037aece9d341282fe470e9959d1750f04788f1aa0adbbdc76485",
+   "cap_hash": "4a6d43368e8a63e28f964c8a3132b3559d2512fa569d61c748f1639e53093bd4",
+   "believes": [
+    "Steam's own figures for 23 December show the five most-played games by peak concurrent players: Counter-Strike 2 (about 1.31 million), PUBG (about 842k), Dota 2 (about 770k), Path of Exile 2 (about 478k), ROB RUN (about 380k).",
+    "The pictures under each game's line show that game. This is false: from 13s to at least 28s they show the previous game in the list, so a viewer who does not know the games would take Counter-Strike 2 footage for PUBG, PUBG for Dota 2, Dota 2 for Path of Exile 2, and what appears to be Path of Exile 2 for ROB RUN."
+   ],
+   "faults": [
+    {
+     "kind": "wrong_game",
+     "severity": "blocking",
+     "where": "frame 13.0s, 15.5s",
+     "text": "The line about PUBG (about 842k) sits under Counter-Strike 2 gameplay (Italian street, MACCHERONI wall, first-person gun).",
+     "why": "Another game's pictures are shown as PUBG.",
+     "owner": "assets"
+    },
+    {
+     "kind": "wrong_game",
+     "severity": "blocking",
+     "where": "frame 18.0s, 20.5s",
+     "text": "The line about Dota 2 (about 770k) sits under PUBG art (vehicles in a wheat field, explosion).",
+     "why": "Another game's pictures are shown as Dota 2.",
+     "owner": "assets"
+    },
+    {
+     "kind": "wrong_game",
+     "severity": "blocking",
+     "where": "frame 23.0s, 25.5s",
+     "text": "The line about Path of Exile 2 (about 478k) sits under Dota 2 gameplay with its HUD.",
+     "why": "Another game's pictures are shown as Path of Exile 2.",
+     "owner": "assets"
+    },
+    {
+     "kind": "wrong_game",
+     "severity": "blocking",
+     "where": "frame 28.0s",
+     "text": "The line about ROB RUN in fifth place sits under what appears to be the Path of Exile 2 atlas map (walls and connected map nodes).",
+     "why": "It appears to be the previous game's footage shown as ROB RUN.",
+     "owner": "assets"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 30.5s, 33.0s",
+     "text": "An item/tech tree screen with a portrait in the centre under the ROB RUN line.",
+     "why": "No game name is visible, so it could not be confirmed as ROB RUN. Check it when the footage order is corrected."
+    }
+   ],
+   "result": "sent_back"
   }
  ]
 }
