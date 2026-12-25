@@ -14481,21 +14481,27 @@
    },
    "reel": {
     "slot": "2026-12-25T17:40:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick live 2026-12-25T16:37:00Z; Reel owed (was: scheduled)",
+  "note": "reel live 2026-12-25T17:40:00Z (was: quick_out)",
   "published": [
    {
     "kind": "quick",
     "published_at": "2026-12-25T16:37:00Z"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-25T18:27:40Z"
    }
   ],
   "published_at": "2026-12-25T16:37:00Z",
   "quick_at": "2026-12-25T16:37:00Z",
-  "since": "2026-12-25T16:37:00Z",
+  "reel_at": "2026-12-25T18:27:40Z",
+  "since": "2026-12-25T17:40:00Z",
   "slot": "2026-12-25T17:40:00Z",
-  "state": "quick_out"
+  "state": "published"
  },
  "2026-12-25-dolphin-forum-breach-password-reset": {
   "commission": "quick",
@@ -14563,22 +14569,28 @@
    },
    "reel": {
     "slot": "2026-12-25T16:40:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick live 2026-12-25T15:41:00Z; Reel owed (was: scheduled)",
+  "note": "reel live 2026-12-25T16:40:00Z (was: quick_out)",
   "published": [
    {
     "kind": "quick",
     "published_at": "2026-12-25T15:41:00Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-25T18:27:40Z"
    }
   ],
   "published_at": "2026-12-25T15:41:00Z",
   "quick_at": "2026-12-25T15:41:00Z",
-  "since": "2026-12-25T15:41:00Z",
+  "reel_at": "2026-12-25T18:27:40Z",
+  "since": "2026-12-25T16:40:00Z",
   "slot": "2026-12-25T16:40:00Z",
-  "state": "quick_out"
+  "state": "published"
  },
  "2026-12-25-february-2027-five-games": {
   "commission": "reel",
@@ -15047,21 +15059,27 @@
    },
    "reel": {
     "slot": "2026-12-25T18:10:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick live 2026-12-25T16:25:00Z; Reel owed (was: scheduled)",
+  "note": "reel live 2026-12-25T18:10:00Z (was: quick_out)",
   "published": [
    {
     "kind": "quick",
     "published_at": "2026-12-25T16:25:00Z"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-25T18:27:40Z"
    }
   ],
   "published_at": "2026-12-25T16:25:00Z",
   "quick_at": "2026-12-25T16:25:00Z",
-  "since": "2026-12-25T16:25:00Z",
+  "reel_at": "2026-12-25T18:27:40Z",
+  "since": "2026-12-25T18:10:00Z",
   "slot": "2026-12-25T18:10:00Z",
-  "state": "quick_out"
+  "state": "published"
  },
  "2026-12-25-nintendo-land-soundtrack-nintendo-music": {
   "commission": "quick",
@@ -15372,7 +15390,7 @@
   "state": "building"
  },
  "2026-12-25-stage-tour-apology-delays-bugs": {
-  "commission": "quick",
+  "commission": "reel",
   "forms": {
    "quick": {
     "slot": "2026-12-25T21:22:00+04:00",
