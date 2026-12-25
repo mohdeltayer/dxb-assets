@@ -1,0 +1,79 @@
+{
+ "story": "2026-12-25-monster-hunter-wilds-ascendance-explainer",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-25T09:23:32Z",
+   "by": "sonnet-reader-1",
+   "hash_read": "c787a7278ebe76b08ed85999c43b941aa2a10546359b90a0cf65b21223b1ba80",
+   "claims": 12,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "hook_first_block",
+     "text": "توسعة Ascendance",
+     "why": "The hook-first pair (توسعة Ascendance / تصدر في 2027) never names Monster Hunter Wilds, so a viewer cannot tell which game the expansion is for."
+    },
+    {
+     "kind": "label",
+     "field": "label",
+     "text": "دليل",
+     "why": "The story is news of an announced expansion with its release year and contents, not a guide. The source is the Steam store page itself, so a news label such as «رسمي» would fit."
+    },
+    {
+     "kind": "label",
+     "field": "post_instagram",
+     "text": "دليل:",
+     "why": "The post opens with the guide label, but it is an announcement story, not a guide."
+    },
+    {
+     "kind": "label",
+     "field": "post_reel_x",
+     "text": "دليل:",
+     "why": "Same wrong guide label."
+    },
+    {
+     "kind": "label",
+     "field": "post_reel_threads",
+     "text": "دليل:",
+     "why": "Same wrong guide label."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-25T09:23:56Z",
+   "by": "sonnet-reader-2",
+   "hash_read": "ee046e704c0016d3686d4ce83f3b541b502a6488411dc2f82de1dcd96b533835",
+   "claims": 12,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "hook_first_line",
+     "text": "في Monster Hunter خلال 2027",
+     "why": "The block and line together name only the Monster Hunter series, not Monster Hunter Wilds, so a viewer cannot tell which game the expansion belongs to. The source says it is for Monster Hunter Wilds."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-25T09:24:10Z",
+   "by": "sonnet-reader-3",
+   "hash_read": "e2f3246561c8982f83e88cc4ba4b4afcfffeaaa30745174a0f1da5fab915c877",
+   "claims": 10,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-e2f3246561c8",
+  "hash": "e2f3246561c8982f83e88cc4ba4b4afcfffeaaa30745174a0f1da5fab915c877",
+  "at": "2026-12-25T09:24:10Z",
+  "by": "sonnet-reader-3",
+  "round": 3
+ }
+}
