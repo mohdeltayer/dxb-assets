@@ -298,6 +298,29 @@ def places_for(job):
     return out
 
 
+def small_print(rows, tmp, W, H):
+    """Per row, the lettering the tile itself shows at full size and the read of the whole picture missed: a game's own
+    player names and labels (Steam top five, 25 Dec 2026: «Orange», «Purple» along the top). Boxes in 0..1 of the picture."""
+    from PIL import Image
+    d = tempfile.mkdtemp(dir=tmp)
+    y0, y1 = int(GRID[0] * H), int(GRID[1] * H)
+    paths, sizes = [], []
+    for i, r in enumerate(rows):
+        im = Image.open(r[0]['path']).convert('RGB')
+        sizes.append(im.size)
+        p = os.path.join(d, f'{i}.png')
+        crop(im, r[2], r[5]['zoom'], r[5]['ytop'], W, H).crop((0, y0, W, y1)).save(p)
+        paths.append(p)
+    out = []
+    for r, (iw, ih), found in zip(rows, sizes, printed(paths)):
+        k = max(W / iw, H / ih) * r[5]['zoom']
+        x, y = (iw * k - W) * r[2], (ih * k - H) * r[5]['ytop']
+        bs = [((b[0] * W + x) / (iw * k), (b[1] * (y1 - y0) + y0 + y) / (ih * k), (b[2] * W + x) / (iw * k),
+               (b[3] * (y1 - y0) + y0 + y) / (ih * k)) for b in found]
+        out.append([b for b in bs if not any(_over(b, q) > 0.5 for q in r[0].get('printed') or [])])
+    return out
+
+
 def pick(job, upath, tmp, resolved=None):
     """(candidate, focus, foot, note) and the job's cover record; candidate None when the story has no picture at all."""
     import framepick as FP
@@ -320,6 +343,16 @@ def pick(job, upath, tmp, resolved=None):
     if not rows:
         return None, 0.5, places[0][0], 'no readable picture'
     rows.sort(key=lambda r: -r[1])
+    for _ in range(2):                                      # the second time for tiles the first one moved
+        look = rows[:6] + [r for r in rows[6:] if r[0]['tier'] == 0][:2]
+        moved = False
+        for r, more in zip(look, small_print(look, tmp, reel.W, reel.H)):
+            if more:                                        # judged again, now with the labels in the tile known
+                r[0]['printed'], moved = (r[0].get('printed') or []) + more, True
+                rows[next(i for i, x in enumerate(rows) if x is r)] = (r[0],) + tuple(judge(r[0], places, reel.W, reel.H, used))
+        rows.sort(key=lambda r: -r[1])
+        if not moved:
+            break
     for r in rows[:6] + [r for r in rows[6:] if r[0]['tier'] == 0]:
         print(f"hook first: {r[1]:6.1f} {r[0]['kind']} {r[0].get('file') or os.path.basename(r[0]['path'])} "
               f"{'' if r[0]['t'] is None else '%.1f s ' % r[0]['t']}focus {r[2]:.2f} foot {r[3]}: {', '.join(r[4]) or 'no subject read'}",
