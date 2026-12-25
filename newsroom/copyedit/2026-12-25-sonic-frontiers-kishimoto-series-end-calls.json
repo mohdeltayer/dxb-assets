@@ -1,6 +1,6 @@
 {
  "story": "2026-12-25-sonic-frontiers-kishimoto-series-end-calls",
- "state": "sent_back",
+ "state": "approved",
  "rounds": [
   {
    "at": "2026-12-25T11:12:46Z",
@@ -54,7 +54,23 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-25T11:21:05Z",
+   "by": "sonnet-reader-3",
+   "hash_read": "080ff401b46ba6a127039ea0ec629de5b9661d745c4b3fcc326324a094f1fb9d",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
- "event": "other"
+ "event": "other",
+ "approval": {
+  "id": "ce-080ff401b46b",
+  "hash": "080ff401b46ba6a127039ea0ec629de5b9661d745c4b3fcc326324a094f1fb9d",
+  "at": "2026-12-25T11:21:05Z",
+  "by": "sonnet-reader-3",
+  "round": 4
+ }
 }
