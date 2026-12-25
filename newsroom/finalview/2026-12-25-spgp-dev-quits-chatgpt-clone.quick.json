@@ -1,0 +1,51 @@
+{
+ "story": "2026-12-25-spgp-dev-quits-chatgpt-clone.quick",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-25T16:13:03Z",
+   "by": "fv-spgp-dev-quits-chatgpt-clone",
+   "file": "cards/quick/2026-12/2026-12-25-spgp-dev-quits-chatgpt-clone.jpg",
+   "sha": "86b72344f5f7d1c650015edbad7e6b81c23332649676980b93ef1b105b07f9b9",
+   "cap_hash": "04ced09e34bd5797be9a15860ce790bb047a7b2ed10687894d37fc31d730c009",
+   "believes": [
+    "مطور لعبة السباقات SPGP Super Polygon Grand Prix قال إنه سيترك صناعة الألعاب في فبراير",
+    "شخص ما استنسخ لعبته التي عمل عليها أكثر من 5 سنوات باستخدام ChatGPT ونشر النسخة مجانًا",
+    "الصورة من اللعبة نفسها، والخبر منقول عن Dexerto"
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "instagram|x|threads",
+     "text": "يقول إنه سيترك صناعة الألعاب في فبراير",
+     "why": "The captions leave out that the developer still plans to release v1.0 in late January 2027 and keep supporting the game. A reader might think the game is being abandoned, though nothing stated says so."
+    },
+    {
+     "kind": "certainty",
+     "severity": "minor",
+     "where": "x|threads",
+     "text": "بعدما استنسخ شخص اللعبة ... باستخدام ChatGPT",
+     "why": "The clone is told as fact, while the details come from the developer's own account. The source headline says the same and the caption opens with «تقرير»."
+    },
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "frame 0s",
+     "text": "Digital Lounge watermark over the speedometer",
+     "why": "The watermark overlaps the game's gear and speed digits. Our own text and the source line stay readable."
+    }
+   ],
+   "result": "approved"
+  }
+ ],
+ "approval": {
+  "id": "fv-86b72344f5-04ced0",
+  "sha": "86b72344f5f7d1c650015edbad7e6b81c23332649676980b93ef1b105b07f9b9",
+  "cap_hash": "04ced09e34bd5797be9a15860ce790bb047a7b2ed10687894d37fc31d730c009",
+  "file": "cards/quick/2026-12/2026-12-25-spgp-dev-quits-chatgpt-clone.jpg",
+  "at": "2026-12-25T16:13:03Z",
+  "by": "fv-spgp-dev-quits-chatgpt-clone"
+ }
+}
