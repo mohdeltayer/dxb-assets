@@ -10,14 +10,39 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-25T19:18:59Z",
+   "by": "acac6492e0e8d660b",
+   "hash_read": "1b179f3aed3a494ccb83a4e6bae94c6e4dbae7e00e4f048a250ddcd25cab39a3",
+   "claims": 10,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "headline",
+     "text": "طلب تسجيل اسم SixM\nلمشاريع GTA VI الجماعية",
+     "why": "Reads as an application to register the name FOR the GTA VI multiplayer projects (their purpose or their behalf). The source says the filing names no mod and gives no reason, only that fan projects use the name; this also clashes with line3. The headline should say the projects use the name, and ideally that Take-Two filed."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-25T19:19:21Z",
+   "by": "a3ae7d522585fd5cd",
+   "hash_read": "1b179f3aed3a494ccb83a4e6bae94c6e4dbae7e00e4f048a250ddcd25cab39a3",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
+ "event": "interview",
  "approval": {
-  "id": "ce-1009ad28eebb",
-  "hash": "1009ad28eebbd50be9c28e7fbcf4719cc3bfd31d144a9dc68bdf78f35ae5daa3",
-  "at": "2026-12-25T18:10:54Z",
-  "by": "p2q-copy-sixm",
-  "round": 1
- },
- "event": "interview"
+  "id": "ce-1b179f3aed3a",
+  "hash": "1b179f3aed3a494ccb83a4e6bae94c6e4dbae7e00e4f048a250ddcd25cab39a3",
+  "at": "2026-12-25T19:19:21Z",
+  "by": "a3ae7d522585fd5cd",
+  "round": 3
+ }
 }
