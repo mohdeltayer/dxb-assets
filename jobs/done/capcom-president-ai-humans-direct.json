@@ -23,7 +23,7 @@
  "name": "capcom-president-ai-humans-direct",
  "story": "2026-12-25-capcom-president-ai-creative-work-humans",
  "footage_source": "steam:2246340",
- "out": "cards/2026-12/capcom-president-ai-humans-direct-reel-v1.mp4",
+ "out": "cards/2026-12/capcom-president-ai-humans-direct-reel-v2.mp4",
  "footage": [
   {
    "file": "capcom-president-ai-humans-direct-trailer.mp4",
@@ -36,7 +36,7 @@
   },
   {
    "file": "capcom-president-ai-humans-direct-keyart.jpg",
-   "repo": "live/2026-12-25/mhw-hunter-keyart.jpg",
+   "repo": "live/2026-12-25/mhw-arkveld-keyart.jpg",
    "kind": "keyart",
    "subject": true,
    "note": "cut from the official Monster Hunter Wilds Steam library hero (library_hero_2x)"
@@ -67,7 +67,7 @@
   ],
   [
    "capcom-president-ai-humans-direct-trailer.mp4",
-   117.0,
+   122.0,
    3.0,
    [
     [
@@ -78,7 +78,7 @@
   ],
   [
    "capcom-president-ai-humans-direct-trailer.mp4",
-   122.8,
+   20.6,
    3.0,
    [
     [
@@ -187,7 +187,7 @@
  },
  "decision_log": {
   "new": "Capcom's president says creative work stays with humans",
-  "cover": "(c) official Monster Hunter Wilds Steam key art, Capcom's own series, a hunter whole and clearly lit"
+  "cover": "(c) official Monster Hunter Wilds Steam key art, Capcom's own series, the flagship monster whole-headed and clearly lit"
  },
  "reel_check": {
   "source read and first report noted": "yes",
@@ -212,12 +212,12 @@
   ],
   [
    "capcom-president-ai-humans-direct-trailer.mp4",
-   117.0,
+   122.0,
    "one stretch of an official trailer"
   ],
   [
    "capcom-president-ai-humans-direct-trailer.mp4",
-   122.8,
+   20.6,
    "one stretch of an official trailer"
   ],
   [
@@ -244,12 +244,12 @@
   ],
   [
    "capcom-president-ai-humans-direct-trailer.mp4",
-   117.0,
+   122.0,
    "showcase layout shows the whole frame"
   ],
   [
    "capcom-president-ai-humans-direct-trailer.mp4",
-   122.8,
+   20.6,
    "showcase layout shows the whole frame"
   ],
   [
@@ -276,12 +276,12 @@
   ],
   [
    "capcom-president-ai-humans-direct-trailer.mp4",
-   117.0,
+   122.0,
    "the trailer shown whole"
   ],
   [
    "capcom-president-ai-humans-direct-trailer.mp4",
-   122.8,
+   20.6,
    "the trailer shown whole"
   ],
   [
@@ -295,6 +295,10 @@
    "the trailer shown whole"
   ]
  ],
+ "rerender": {
+  "reason": "hook-first opening failed",
+  "note": "block reached the grid tile corner over the hunter picture; new key art with the face high"
+ },
  "sound_station": [
   {
    "result": "pass",
@@ -304,23 +308,23 @@
  "stations": {
   "sound": {
    "result": "pass",
-   "at": "2026-12-25T08:23:06Z"
+   "at": "2026-12-25T08:45:31Z"
   },
   "assets": {
    "result": "fixed",
-   "at": "2026-12-25T08:23:06Z",
+   "at": "2026-12-25T08:45:32Z",
    "what": "1 kept key art of another game skipped"
   }
  },
  "stations_log": [
   {
    "result": "pass",
-   "at": "2026-12-25T08:23:06Z",
+   "at": "2026-12-25T08:45:31Z",
    "station": "sound"
   },
   {
    "result": "fixed",
-   "at": "2026-12-25T08:23:06Z",
+   "at": "2026-12-25T08:45:32Z",
    "what": "1 kept key art of another game skipped",
    "station": "assets"
   }
@@ -346,6 +350,6 @@
   ],
   "latest_release": "2025-02-27",
   "actions": [],
-  "secs": 0.3
+  "secs": 0.2
  }
 }

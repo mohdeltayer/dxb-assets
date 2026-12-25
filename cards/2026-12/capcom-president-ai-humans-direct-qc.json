@@ -1,6 +1,6 @@
 {
  "name": "capcom-president-ai-humans-direct",
- "out": "cards/2026-12/capcom-president-ai-humans-direct-reel-v1.mp4",
+ "out": "cards/2026-12/capcom-president-ai-humans-direct-reel-v2.mp4",
  "verdict": "pass",
  "warnings": [
   {
@@ -26,36 +26,36 @@
   {
    "stage": "credit",
    "detail": "credit ladder step 6 (two lines): «المصدر: Inside Games · اللقطات: Monster Hunter Wilds» -> «المصدر: Inside Games / اللقطات: Monster Hunter Wilds» at 40 px"
-  },
-  {
-   "stage": "opener",
-   "detail": "ValueError: hook first reaches the grid tile corner (Reels icon, x 940 to 1080, y 240 to 380)"
-  },
-  {
-   "stage": "opener",
-   "detail": "ValueError: hook first reaches the grid tile corner (Reels icon, x 940 to 1080, y 240 to 380)"
-  },
-  {
-   "stage": "opener fallback",
-   "detail": "ValueError: hook first reaches the grid tile corner (Reels icon, x 940 to 1080, y 240 to 380)"
   }
  ],
  "ladder": [
   {
    "kind": "picture",
+   "slot": 5,
+   "step": "a",
+   "why": "capcom-president-ai-humans-direct-trailer.mp4 at 75.13 s: moved off a repeated moment (respread)"
+  },
+  {
+   "kind": "picture",
    "slot": 2,
    "step": "frames",
-   "why": "moved to capcom-president-ai-humans-direct-trailer.mp4 at 137.43 s (no clear subject (67% empty))"
+   "why": "moved to capcom-president-ai-humans-direct-trailer.mp4 at 137.43 s (no clear subject (92% empty); soft or blurred (1.8))"
+  },
+  {
+   "kind": "picture",
+   "slot": 5,
+   "step": "frames",
+   "why": "moved to capcom-president-ai-humans-direct-trailer.mp4 at 89.47 s (source text: big theworld theworld [text]; source text: idea just how big)"
   }
  ],
  "job_to_pass_min": 8.3,
- "at": "2026-12-25T08:30:15Z",
+ "at": "2026-12-25T08:51:23Z",
  "findings": [],
  "notes": [
   "length 21.5 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
   "pace: nothing changes for 4.9 s at 10.2 (change every 4 s)",
   "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
-  "render_job: lifeless: {\"score\": 0.0, \"still_share\": 0.0, \"longest_still\": 0.0, \"cuts_per_10s\": 5.14, \"held_under_text\": 0.0, \"secs\": 21.4, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+  "render_job: lifeless: {\"score\": 10.9, \"still_share\": 0.075, \"longest_still\": 1.8, \"cuts_per_10s\": 3.33, \"held_under_text\": 0.0, \"secs\": 24.0, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
  ],
  "autofixed": [
   {
@@ -81,8 +81,8 @@
    ]
   }
  ],
- "job_sha": "edf88af3b72513ade08858ca8cb69fc9ef55321c",
- "dispatches": 2,
+ "job_sha": "bdbcf9a94d81e57a46440a068fde7f4ed12eb8ab",
+ "dispatches": 3,
  "source_summary": {
   "min_height": 1080,
   "max_zoom": 0.56,
@@ -108,15 +108,14 @@
  },
  "job_path": "jobs/done/capcom-president-ai-humans-direct.json",
  "stage_minutes": {
-  "queue": 0.02,
-  "setup": 0.13,
-  "fetch": 0.81,
-  "shots": 0.36,
-  "checks": 1.48,
-  "render": 3.65,
-  "after": 0.66,
-  "upload": 0.07,
-  "job": 7.0
+  "queue": 0.03,
+  "setup": 0.15,
+  "fetch": 0.24,
+  "shots": 0.35,
+  "checks": 1.57,
+  "render": 2.87,
+  "after": 0.68,
+  "job": 5.7
  },
  "job_after_autofix": {
   "built_by": "production-2",
@@ -143,7 +142,7 @@
   "name": "capcom-president-ai-humans-direct",
   "story": "2026-12-25-capcom-president-ai-creative-work-humans",
   "footage_source": "steam:2246340",
-  "out": "cards/2026-12/capcom-president-ai-humans-direct-reel-v1.mp4",
+  "out": "cards/2026-12/capcom-president-ai-humans-direct-reel-v2.mp4",
   "footage": [
    {
     "file": "capcom-president-ai-humans-direct-trailer.mp4",
@@ -156,7 +155,7 @@
    },
    {
     "file": "capcom-president-ai-humans-direct-keyart.jpg",
-    "repo": "live/2026-12-25/mhw-hunter-keyart.jpg",
+    "repo": "live/2026-12-25/mhw-arkveld-keyart.jpg",
     "kind": "keyart",
     "subject": true,
     "note": "cut from the official Monster Hunter Wilds Steam library hero (library_hero_2x)"
@@ -187,7 +186,7 @@
    ],
    [
     "capcom-president-ai-humans-direct-trailer.mp4",
-    117.0,
+    122.0,
     3.0,
     [
      [
@@ -198,7 +197,7 @@
    ],
    [
     "capcom-president-ai-humans-direct-trailer.mp4",
-    122.8,
+    20.6,
     3.0,
     [
      [
@@ -307,7 +306,7 @@
   },
   "decision_log": {
    "new": "Capcom's president says creative work stays with humans",
-   "cover": "(c) official Monster Hunter Wilds Steam key art, Capcom's own series, a hunter whole and clearly lit"
+   "cover": "(c) official Monster Hunter Wilds Steam key art, Capcom's own series, the flagship monster whole-headed and clearly lit"
   },
   "reel_check": {
    "source read and first report noted": "yes",
@@ -332,12 +331,12 @@
    ],
    [
     "capcom-president-ai-humans-direct-trailer.mp4",
-    117.0,
+    122.0,
     "one stretch of an official trailer"
    ],
    [
     "capcom-president-ai-humans-direct-trailer.mp4",
-    122.8,
+    20.6,
     "one stretch of an official trailer"
    ],
    [
@@ -364,12 +363,12 @@
    ],
    [
     "capcom-president-ai-humans-direct-trailer.mp4",
-    117.0,
+    122.0,
     "showcase layout shows the whole frame"
    ],
    [
     "capcom-president-ai-humans-direct-trailer.mp4",
-    122.8,
+    20.6,
     "showcase layout shows the whole frame"
    ],
    [
@@ -396,12 +395,12 @@
    ],
    [
     "capcom-president-ai-humans-direct-trailer.mp4",
-    117.0,
+    122.0,
     "the trailer shown whole"
    ],
    [
     "capcom-president-ai-humans-direct-trailer.mp4",
-    122.8,
+    20.6,
     "the trailer shown whole"
    ],
    [
@@ -415,6 +414,10 @@
     "the trailer shown whole"
    ]
   ],
+  "rerender": {
+   "reason": "hook-first opening failed",
+   "note": "block reached the grid tile corner over the hunter picture; new key art with the face high"
+  },
   "sound_station": [
    {
     "result": "pass",
@@ -424,23 +427,23 @@
   "stations": {
    "sound": {
     "result": "pass",
-    "at": "2026-12-25T08:23:06Z"
+    "at": "2026-12-25T08:45:31Z"
    },
    "assets": {
     "result": "fixed",
-    "at": "2026-12-25T08:23:06Z",
+    "at": "2026-12-25T08:45:32Z",
     "what": "1 kept key art of another game skipped"
    }
   },
   "stations_log": [
    {
     "result": "pass",
-    "at": "2026-12-25T08:23:06Z",
+    "at": "2026-12-25T08:45:31Z",
     "station": "sound"
    },
    {
     "result": "fixed",
-    "at": "2026-12-25T08:23:06Z",
+    "at": "2026-12-25T08:45:32Z",
     "what": "1 kept key art of another game skipped",
     "station": "assets"
    }
@@ -466,7 +469,7 @@
    ],
    "latest_release": "2025-02-27",
    "actions": [],
-   "secs": 0.3
+   "secs": 0.2
   }
  }
 }
