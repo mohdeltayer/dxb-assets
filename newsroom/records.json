@@ -14422,13 +14422,22 @@
   "forms": {
    "reel": {
     "slot": "2026-12-25T05:00:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-25T05:00:00Z (was: building)",
-  "since": "2026-12-25T03:26:11Z",
+  "note": "reel live 2026-12-25T05:00:59Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-25T05:22:52Z"
+   }
+  ],
+  "published_at": "2026-12-25T05:22:52Z",
+  "reel_at": "2026-12-25T05:22:52Z",
+  "since": "2026-12-25T05:00:59Z",
   "slot": "2026-12-25T05:00:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-25-sweet-home-switch-jan-21": {
   "commission": "quick",
