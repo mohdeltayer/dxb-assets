@@ -10,14 +10,39 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-25T08:21:10Z",
+   "by": "a9f91199e04fec37f",
+   "hash_read": "9ffce3f18b29c89da6fdbc99c33e5f8d78ebb1824a8b03e68518b97554417ead",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "repeat",
+     "field": "spoken",
+     "text": "يقول رئيس كابكوم إن العمل الإبداعي يجب أن يتولاه البشر.",
+     "why": "the first line repeats the headline (رئيس كابكوم عمل إبداعي بشر): it gives the next fact (who said it, what changes, what is not confirmed)"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-25T08:21:57Z",
+   "by": "a2ac6c0e66f6c7eac",
+   "hash_read": "1605166cbf5faaddd9a621de62bf201a97774e2808f59c4043e4f91b9a1f6958",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
+ "event": "other",
  "approval": {
-  "id": "ce-8b7a4dc925de",
-  "hash": "8b7a4dc925de3ed6115ee1194af6d6578f61199ac596ae856770175f498cebb9",
-  "at": "2026-12-25T06:12:43Z",
-  "by": "af6c0d18d6e6b7ae8",
-  "round": 1
- },
- "event": "other"
+  "id": "ce-1605166cbf5f",
+  "hash": "1605166cbf5faaddd9a621de62bf201a97774e2808f59c4043e4f91b9a1f6958",
+  "at": "2026-12-25T08:21:57Z",
+  "by": "a2ac6c0e66f6c7eac",
+  "round": 3
+ }
 }
