@@ -420492,5 +420492,243 @@
   "sound": "bed:neon (explainer, our bed)",
   "footage": true,
   "upload_secs": 4.0
+ },
+ {
+  "name": "gdd-creator-free-dec-31-direct-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-25T20:35Z",
+  "stages": {
+   "checks": 4.1,
+   "montage": 25.4,
+   "text": 18.8,
+   "audio": 0.5,
+   "outro": 9.9
+  },
+  "total": 58.6,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-25T20:34Z",
+  "finished_at": "2026-12-25T20:35Z",
+  "render_min": 0.98,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "gdd-trailer.mp4",
+    "start": 4.2,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 4.9,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": true
+   },
+   {
+    "shot": 1,
+    "file": "gdd-trailer.mp4",
+    "start": 6.2,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 4.9,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": true
+   },
+   {
+    "shot": 2,
+    "file": "gdd-trailer.mp4",
+    "start": 10.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 4.9,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": true
+   },
+   {
+    "shot": 3,
+    "file": "gdd-trailer.mp4",
+    "start": 18.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 4.9,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": true
+   },
+   {
+    "shot": 4,
+    "file": "gdd-trailer.mp4",
+    "start": 22.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 4.9,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": true
+   },
+   {
+    "shot": 5,
+    "file": "gdd-trailer.mp4",
+    "start": 28.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 4.9,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": true
+   },
+   {
+    "shot": 6,
+    "file": "gdd-trailer.mp4",
+    "start": 46.2,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 4.9,
+    "rows": 1048,
+    "zoom": 0.56,
+    "zoom_fill": 1.83,
+    "lowbit": true
+   },
+   {
+    "shot": 7,
+    "file": "gdd-trailer.mp4",
+    "start": 52.6,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 4.9,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": true
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 0.56,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 1.83,
+   "lowbit_shots": 8
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "hook-first (screenshot (Steam, official): art-8812fa76f912.jpg)",
+  "cover_rung": "hook-first: official art",
+  "cover_art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4151850/4ddd700242db2fa49264792840cf85216f6e483a/ss_4ddd700242db2fa49264792840cf85216f6e483a.1920x1080.jpg?t=1797512285",
+  "cover_rule4": "hook-first checks: no subject read",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -18.72,
+   "input_tp": -5.66,
+   "gain_db": 4.66,
+   "target": -14.0,
+   "card_untouched_from": 19.733,
+   "result": "fixed",
+   "what": "body -18.7 LUFS, -5.7 dBTP: one gain of +4.66 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 29.5,
+   "still_share": 0.423,
+   "longest_still": 1.8,
+   "cuts_per_10s": 2.04,
+   "held_under_text": 0.01,
+   "secs": 19.6,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 33.6,
+   "shots": 11.6,
+   "checks": 87.4,
+   "render": 139.2,
+   "after": 49.4
+  },
+  "softgate": {
+   "warnings": 12,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 0,
+     "step": "frames",
+     "why": "kept: source text: CHARACTER CONCEPT PLAYABLE ARI; source text: Overview Characters Art Audio; source text: The Hollow first come; too dark"
+    },
+    {
+     "kind": "picture",
+     "slot": 1,
+     "step": "frames",
+     "why": "kept: black; no clear subject (88% empty); no clear subject (92% empty); soft or blurred (1.5); soft or blurred (3.0); source text: ARI The young lanternbearer; source text: Now put Prerelease footage; source text: Now put one place"
+    },
+    {
+     "kind": "picture",
+     "slot": 2,
+     "step": "frames",
+     "why": "kept: source text: World Level Art Audio; source text: ands one long night; source text: ight CORAL SPIRES ASHEN"
+    },
+    {
+     "kind": "picture",
+     "slot": 3,
+     "step": "frames",
+     "why": "kept: source text: Ane platformer where your; source text: CLOCKTOWER Coral Spires grey; source text: platformer where your lantern"
+    },
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "frames",
+     "why": "kept: source text: able glance screen the; source text: gameplay prototypemp Video Prerelease; source text: glance the lantern mint"
+    },
+    {
+     "kind": "picture",
+     "slot": 5,
+     "step": "frames",
+     "why": "kept: no clear subject (72% empty); soft or blurred (3.6); source text: Characters Word Audio Roadmap; source text: Characters World Levels Mechanics; source text: World Mechanics Economy Audio; too dark"
+    },
+    {
+     "kind": "picture",
+     "slot": 6,
+     "step": "frames",
+     "why": "kept: source text: Beacon the singing Coral; source text: Beacon the singing shell; source text: Overview Core Loop Characters"
+    },
+    {
+     "kind": "picture",
+     "slot": 7,
+     "step": "frames",
+     "why": "kept: a publisher slate or title card; no clear subject (85% empty); no clear subject (92% empty); soft or blurred (2.0); soft or blurred (2.9); soft or blurred (3.2); source text: Creator Wishlist Steam Visual; source text: GDD Creator Wishlist Steam"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 322,
+  "queue_wait_secs": 2,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1269,
+  "peak_mem_mb": 2363,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 110968,
+  "peak_disk_mb": 111956,
+  "min_disk_free_mb": 134150,
+  "setup_min": 0.1,
+  "story": "gdd-creator-free-dec-31-direct",
+  "job_sha": "7c0f9a769baa509a7e81f73eee0878948f7b53a7",
+  "dispatches": 1,
+  "sound": "bed:launch (the news is a release date, not a trailer; our bed)",
+  "footage": true
  }
 ]
