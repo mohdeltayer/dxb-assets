@@ -1,0 +1,119 @@
+{
+ "story": "2026-12-25-steam-top-five-peaks",
+ "state": "held",
+ "rounds": [
+  {
+   "at": "2026-12-25T01:25:59Z",
+   "by": "a040cde833e80b11f",
+   "hash_read": "ac9b3bc349985eabf0bb585258a1c425caace345baa96b9c41339b17157cb5b4",
+   "claims": 10,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "repeat",
+     "field": "spoken",
+     "text": "هذه أعلى خمس ألعاب على Steam في عدد اللاعبين في وقت واحد.",
+     "why": "the first line repeats the headline (أعلى خمس ألعاب على Steam): it gives the next fact (who said it, what changes, what is not confirmed)"
+    },
+    {
+     "kind": "unsupported",
+     "field": "headline",
+     "text": "هذا الأسبوع",
+     "why": "The source is daily data for 23 December, not a weekly chart. A reader would take this as the week's top five."
+    },
+    {
+     "kind": "meaning",
+     "field": "line1",
+     "text": "في عدد اللاعبين في وقت واحد",
+     "why": "The source figures are the peak of concurrent players for one day. No Arabic field says 'peak' (ذروة), so 1.31 million etc. read as a typical or standing player count. The same applies to spoken and the posts."
+    },
+    {
+     "kind": "quantity",
+     "field": "line3",
+     "text": "841",
+     "why": "The source says 841,541, which rounds to about 842 thousand. 841 is truncated, while 769,977 was rounded to 770."
+    },
+    {
+     "kind": "quantity",
+     "field": "spoken",
+     "text": "841",
+     "why": "The source says 841,541, which rounds to about 842 thousand. 841 is truncated, while 769,977 was rounded to 770."
+    },
+    {
+     "kind": "quantity",
+     "field": "post_instagram",
+     "text": "841",
+     "why": "The source says 841,541, which rounds to about 842 thousand. 841 is truncated, while 769,977 was rounded to 770."
+    },
+    {
+     "kind": "quantity",
+     "field": "line5",
+     "text": "477",
+     "why": "The source says 477,631, which rounds to about 478 thousand. 477 is truncated."
+    },
+    {
+     "kind": "quantity",
+     "field": "spoken",
+     "text": "477",
+     "why": "The source says 477,631, which rounds to about 478 thousand. 477 is truncated."
+    },
+    {
+     "kind": "quantity",
+     "field": "post_instagram",
+     "text": "477",
+     "why": "The source says 477,631, which rounds to about 478 thousand. 477 is truncated."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-25T01:26:42Z",
+   "by": "aea68dae5b838911f",
+   "hash_read": "89981836302e4157ea054d364e59b05740d0bf5ed673140c39314b31fc2da629",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "repeat",
+     "field": "spoken",
+     "text": "هذه أعلى خمس ألعاب على Steam في ذروة اللاعبين يوم 23 ديسمبر.",
+     "why": "the first line repeats the headline (أعلى خمس ألعاب على Steam يوم ديسمبر): it gives the next fact (who said it, what changes, what is not confirmed)"
+    },
+    {
+     "kind": "unsupported",
+     "field": "line6",
+     "text": "وفي المركز الخامس ROB RUN",
+     "why": "The source gives ROB RUN rank 6 and Path of Exile 2 rank 5, and has no rank 4 entry at all. The order by peak holds only among the entries shown; the missing entry's peak is unknown, so it cannot be said that these are the top five or that ROB RUN is fifth. The same claim is in line5, spoken and post_instagram. The rank 4 entry needs to be checked on the Steam chart (it may be a non-game that was filtered out, but the source does not say so)."
+    },
+    {
+     "kind": "unsupported",
+     "field": "headline",
+     "text": "أعلى خمس ألعاب",
+     "why": "Same gap: the source does not establish the full top five while its rank 4 entry is missing. Also affects line1, spoken and the three posts."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-25T01:27:02Z",
+   "by": "a4acfbfcbf454d106",
+   "hash_read": "89981836302e4157ea054d364e59b05740d0bf5ed673140c39314b31fc2da629",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "repeat",
+     "field": "spoken",
+     "text": "هذه أعلى خمس ألعاب على Steam في ذروة اللاعبين يوم 23 ديسمبر.",
+     "why": "the first line repeats the headline (أعلى خمس ألعاب على Steam يوم ديسمبر): it gives the next fact (who said it, what changes, what is not confirmed)"
+    }
+   ],
+   "result": "held"
+  }
+ ],
+ "event": "other",
+ "held": {
+  "at": "2026-12-25T01:27:02Z",
+  "reason": "repeat: هذه أعلى خمس ألعاب على Steam في ذروة اللاعبين يوم 23 ديسمبر. (the first line repeats the headline (أعلى خمس ألعاب على Steam يوم ديسمبر): it gives the next fact (who said it, what changes, what is not confirmed))"
+ }
+}
