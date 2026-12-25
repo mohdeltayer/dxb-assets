@@ -8,8 +8,8 @@
  "skin": "house",
  "cut": false,
  "track": "bed",
- "jingle": "neon",
- "sound": "neon",
+ "jingle": "launch",
+ "sound": "launch",
  "layout": "showcase",
  "showcase_bg": "blur",
  "showcase_fit": "full",
@@ -142,12 +142,7 @@
    "deathloop-launch.mp4",
    146.6,
    1.8,
-   [
-    [
-     0.0,
-     0.5
-    ]
-   ]
+   0.72
   ]
  ],
  "lines": [
@@ -311,5 +306,53 @@
    146.6,
    "the trailer shown whole"
   ]
- ]
+ ],
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "stations": {
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-25T16:23:14Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-25T16:23:14Z"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "pass",
+   "at": "2026-12-25T16:23:14Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-25T16:23:14Z",
+   "station": "assets"
+  }
+ ],
+ "distinct_pictures": 0,
+ "freshness": {
+  "assets": [
+   {
+    "file": "deathloop-launch.mp4",
+    "kind": "video",
+    "date": "2025-06-29",
+    "how": "dated url"
+   },
+   {
+    "file": "deathloop-epic-keyart.jpg",
+    "kind": "keyart",
+    "date": "2021-10-20",
+    "how": "last-modified"
+   }
+  ],
+  "latest_release": "2021-09-13",
+  "actions": [],
+  "secs": 0.3
+ }
 }

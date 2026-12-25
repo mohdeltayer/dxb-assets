@@ -1,0 +1,502 @@
+{
+ "name": "deathloop-free-epic-direct",
+ "out": "cards/2026-12/deathloop-free-epic-direct-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "no ledger search recorded: python3 newsroom/ledger.py find <words> --record 2026-12-25-deathloop-free-epic"
+  },
+  {
+   "stage": "source smear",
+   "detail": "blocky smear in the source: deathloop-launch.mp4 110.40 to 111.42 s (peak 33.0)"
+  },
+  {
+   "stage": "reading",
+   "detail": "lines too fast to read; add related footage or move the line:\n  \"العرض ينتهي يوم 26 ديسمبر،…\" 3.9s of 4.3s"
+  },
+  {
+   "stage": "look",
+   "detail": "theme spectacle would be the third in a row (falcom-new-ys-2027-direct, fable-fulton-break-systems-direct); pick the next nearest to the game's palette from cold, stylized, playful, emerald, gold (no three in a row, 9 Nov 2026); rendering with theme emerald, the one rested longest"
+  },
+  {
+   "stage": "reading",
+   "detail": "lines too fast to read; add related footage or move the line:\n  \"وتدعم اللعبة النصوص العربية.…\" 4.1s of 4.4s"
+  },
+  {
+   "stage": "pace",
+   "detail": "pace: nothing changes for 5.2 s at 3.6 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 5,
+   "step": "frames",
+   "why": "moved to deathloop-launch.mp4 at 128.01 s (too dark)"
+  },
+  {
+   "kind": "text",
+   "slot": "line 1",
+   "step": "a",
+   "why": "3.9 s of 4.3 s: shot 2 lengthened by 0.54 s"
+  },
+  {
+   "kind": "text",
+   "slot": "line 1",
+   "step": "a",
+   "why": "3.9 s of 4.3 s: shot 2 lengthened by 0.54 s"
+  },
+  {
+   "kind": "text",
+   "slot": "line 1",
+   "step": "a",
+   "why": "3.9 s of 4.3 s: shot 2 lengthened by 0.54 s"
+  },
+  {
+   "kind": "text",
+   "slot": "line 1",
+   "step": "a",
+   "why": "3.9 s of 4.3 s: shot 2 lengthened by 0.54 s"
+  },
+  {
+   "kind": "text",
+   "slot": "line 1",
+   "step": "a",
+   "why": "3.9 s of 4.3 s: shot 2 lengthened by 0.54 s"
+  },
+  {
+   "kind": "text",
+   "slot": "line 1",
+   "step": "a",
+   "why": "3.9 s of 4.3 s: shot 2 lengthened by 0.54 s"
+  }
+ ],
+ "job_to_pass_min": 6.6,
+ "at": "2026-12-25T16:28:42Z",
+ "findings": [],
+ "notes": [
+  "length 13.2 s before the end card (target 12 to 20 s)",
+  "pace: nothing changes for 5.2 s at 3.6 (change every 4 s)",
+  "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
+  "render_job: lifeless: {\"score\": 2.9, \"still_share\": 0.013, \"longest_still\": 0.1, \"cuts_per_10s\": 4.49, \"held_under_text\": 0.128, \"secs\": 15.6, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+ ],
+ "autofixed": [
+  {
+   "where": "shot 5",
+   "rule": "subject_cut",
+   "what": "focus [[0.0, 0.5]] to 0.72: the subject stays inside the window",
+   "before": [
+    "deathloop-launch.mp4",
+    146.6,
+    1.8,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   "after": [
+    "deathloop-launch.mp4",
+    146.6,
+    1.8,
+    0.72
+   ]
+  }
+ ],
+ "job_sha": "8bbe9d8593d4ed657c60e8d5230e178f8d3fa5a4",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 0.56,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": 2.37,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/deathloop-free-epic-direct-look-1.jpg",
+  "cards/2026-12/deathloop-free-epic-direct-look-2.jpg",
+  "cards/2026-12/deathloop-free-epic-direct-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:launch (the news is a free giveaway, not a trailer; our bed)",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "pass",
+   "what": ""
+  }
+ },
+ "job_path": "jobs/done/deathloop-free-epic-direct.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.12,
+  "fetch": 0.46,
+  "shots": 0.36,
+  "checks": 1.46,
+  "render": 2.5,
+  "after": 0.56,
+  "job": 5.35
+ },
+ "job_after_autofix": {
+  "story_class": "news",
+  "built_by": "production-2",
+  "render_lane": "server",
+  "theme": "spectacle",
+  "style": "lines",
+  "template": "trailer",
+  "skin": "house",
+  "cut": false,
+  "track": "bed",
+  "jingle": "launch",
+  "sound": "launch",
+  "layout": "showcase",
+  "showcase_bg": "blur",
+  "showcase_fit": "full",
+  "showcase_rows": 3,
+  "head_size": 76,
+  "story_blocks": true,
+  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+  "max_zoom": 2.0,
+  "kind_news": "offer",
+  "name": "deathloop-free-epic-direct",
+  "story": "2026-12-25-deathloop-free-epic",
+  "footage_source": "steam:1252330",
+  "out": "cards/2026-12/deathloop-free-epic-direct-reel-v1.mp4",
+  "spoken": "العرض ينتهي يوم 26 ديسمبر، الساعة 8 مساءً بتوقيت دبي. وتدعم اللعبة النصوص العربية. وهي من تطوير Arkane Lyon.",
+  "headline": "لعبة DEATHLOOP\nمجانية على Epic",
+  "label": "متوفر الآن",
+  "chip": "متوفر الآن",
+  "game": "DEATHLOOP",
+  "game_short": "DEATHLOOP",
+  "game_key": "deathloop",
+  "game_aliases": [
+   "DEATHLOOP",
+   "Deathloop"
+  ],
+  "genre": [
+   "shooter"
+  ],
+  "texts": {
+   "instagram": "لعبة DEATHLOOP مجانية على Epic Games Store\n\nالعرض ينتهي يوم 26 ديسمبر الساعة 8 مساءً بتوقيت دبي، واللعبة تدعم النصوص العربية. وهي لعبة تصويب من تطوير Arkane Lyon.\n\nالمصدر: Epic Games Store\n\n#ألعاب #أخبار_الألعاب #DEATHLOOP",
+   "x": "متوفر الآن مجانًا: لعبة DEATHLOOP على Epic Games Store حتى الساعة 8 مساءً بتوقيت دبي يوم 26 ديسمبر، وتدعم النصوص العربية.",
+   "reel_x": "عرض محدود: لعبة DEATHLOOP من Arkane Lyon مجانية على Epic Games Store، ويمكنك أخذها قبل الساعة 8 مساءً يوم 26 ديسمبر بتوقيت دبي.",
+   "threads": "متوفر الآن مجانًا: لعبة DEATHLOOP على Epic Games Store حتى الساعة 8 مساءً بتوقيت دبي يوم 26 ديسمبر، وتدعم النصوص العربية.\n\nالمصدر: Epic Games Store",
+   "reel_threads": "عرض محدود: لعبة DEATHLOOP من Arkane Lyon مجانية على Epic Games Store، ويمكنك أخذها قبل الساعة 8 مساءً يوم 26 ديسمبر بتوقيت دبي.\n\nالمصدر: Epic Games Store"
+  },
+  "source": "المصدر: Epic Games Store",
+  "date": "2026-12-25",
+  "game_footage": false,
+  "bed_reason": "the news is a free giveaway, not a trailer; our bed",
+  "reel_check": {
+   "source read and first report noted": "yes",
+   "not already posted (ledger find)": "yes: quick post only",
+   "angle before lines": "yes",
+   "footage first, official": "yes, Steam",
+   "credit on every clip": "yes",
+   "sound": "our bed",
+   "picture matches the lines": "yes",
+   "no graphic content in any shot": "yes: segment frames viewed; gore stretches 141-146 s avoided"
+  },
+  "decision_log": {
+   "new": "DEATHLOOP free on Epic until 26 Dec 8pm Dubai, with Arabic text",
+   "cover": "(a) the Epic Games Store's own art for this giveaway: both leads whole",
+   "beats": "the deadline, Arabic text, the developer"
+  },
+  "certainty": "confirmed",
+  "footage": [
+   {
+    "file": "deathloop-launch.mp4",
+    "url": "https://video.akamai.steamstatic.com/store_trailers/1252330/400979/2440efeefd5f0b5ba267dcffa50533e29932b87d/1751209912/hls_264_master.m3u8?t=1631592164",
+    "stream": true,
+    "seconds": 166,
+    "start": 0,
+    "own_trailer": false,
+    "note": "official Steam store launch trailer"
+   },
+   {
+    "file": "deathloop-epic-keyart.jpg",
+    "url": "https://cdn1.epicgames.com/salesEvent/salesEvent/EGS_DEATHLOOP_ArkaneStudios_S2_1200x1600-d062aa01760072626d27af24af05db77",
+    "kind": "keyart",
+    "subject": true,
+    "note": "Epic Games Store's art for this giveaway"
+   }
+  ],
+  "shots": [
+   [
+    "deathloop-launch.mp4",
+    12.9,
+    2.0,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "deathloop-launch.mp4",
+    20.5,
+    2.4,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "deathloop-launch.mp4",
+    26.2,
+    2.4,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "deathloop-launch.mp4",
+    54.0,
+    2.2,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "deathloop-launch.mp4",
+    110.4,
+    1.1,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "deathloop-launch.mp4",
+    146.6,
+    1.8,
+    0.72
+   ]
+  ],
+  "lines": [
+   [
+    0,
+    2,
+    [
+     [
+      "العرض ينتهي يوم 26 ديسمبر،\nالساعة 8 مساءً بتوقيت دبي.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ],
+   [
+    2,
+    4,
+    [
+     [
+      "وتدعم اللعبة\nالنصوص العربية.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ],
+   [
+    4,
+    6,
+    [
+     [
+      "وهي من تطوير Arkane Lyon.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    6,
+    "المصدر: Epic Games Store · اللقطات: Arkane Lyon",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ],
+  "hook": "مجانًا على Epic\nلعبة DEATHLOOP",
+  "hook_short": "مجانًا على Epic\nلعبة DEATHLOOP",
+  "opener_hook": "مجانًا على Epic\nلعبة DEATHLOOP",
+  "hook_first": {
+   "block": "لعبة DEATHLOOP\nمجانًا",
+   "line": "على Epic حتى 26 ديسمبر"
+  },
+  "opener": {
+   "auto": true,
+   "cover_fixed": true,
+   "cover_at": [
+    [
+     "deathloop-epic-keyart.jpg",
+     0
+    ]
+   ]
+  },
+  "cut_ok": [
+   [
+    "deathloop-launch.mp4",
+    12.9,
+    "one stretch of the official trailer"
+   ],
+   [
+    "deathloop-launch.mp4",
+    20.5,
+    "one stretch of the official trailer"
+   ],
+   [
+    "deathloop-launch.mp4",
+    26.2,
+    "one stretch of the official trailer"
+   ],
+   [
+    "deathloop-launch.mp4",
+    54.0,
+    "one stretch of the official trailer"
+   ],
+   [
+    "deathloop-launch.mp4",
+    110.4,
+    "one stretch of the official trailer"
+   ],
+   [
+    "deathloop-launch.mp4",
+    146.6,
+    "one stretch of the official trailer"
+   ]
+  ],
+  "frame_ok": [
+   [
+    "deathloop-launch.mp4",
+    12.9,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "deathloop-launch.mp4",
+    20.5,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "deathloop-launch.mp4",
+    26.2,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "deathloop-launch.mp4",
+    54.0,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "deathloop-launch.mp4",
+    110.4,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "deathloop-launch.mp4",
+    146.6,
+    "showcase layout shows the whole frame"
+   ]
+  ],
+  "letterbox_ok": [
+   [
+    "deathloop-launch.mp4",
+    12.9,
+    "the trailer shown whole"
+   ],
+   [
+    "deathloop-launch.mp4",
+    20.5,
+    "the trailer shown whole"
+   ],
+   [
+    "deathloop-launch.mp4",
+    26.2,
+    "the trailer shown whole"
+   ],
+   [
+    "deathloop-launch.mp4",
+    54.0,
+    "the trailer shown whole"
+   ],
+   [
+    "deathloop-launch.mp4",
+    110.4,
+    "the trailer shown whole"
+   ],
+   [
+    "deathloop-launch.mp4",
+    146.6,
+    "the trailer shown whole"
+   ]
+  ],
+  "sound_station": [
+   {
+    "result": "pass",
+    "what": ""
+   }
+  ],
+  "stations": {
+   "sound": {
+    "result": "pass",
+    "at": "2026-12-25T16:23:14Z"
+   },
+   "assets": {
+    "result": "pass",
+    "at": "2026-12-25T16:23:14Z"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "pass",
+    "at": "2026-12-25T16:23:14Z",
+    "station": "sound"
+   },
+   {
+    "result": "pass",
+    "at": "2026-12-25T16:23:14Z",
+    "station": "assets"
+   }
+  ],
+  "distinct_pictures": 0,
+  "freshness": {
+   "assets": [
+    {
+     "file": "deathloop-launch.mp4",
+     "kind": "video",
+     "date": "2025-06-29",
+     "how": "dated url"
+    },
+    {
+     "file": "deathloop-epic-keyart.jpg",
+     "kind": "keyart",
+     "date": "2021-10-20",
+     "how": "last-modified"
+    }
+   ],
+   "latest_release": "2021-09-13",
+   "actions": [],
+   "secs": 0.3
+  }
+ }
+}
