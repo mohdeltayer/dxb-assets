@@ -10,14 +10,46 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-25T22:26:53Z",
+   "by": "sth-reader-2",
+   "hash_read": "f541ece7d21e19137c48837020f4f73c741a7e7b9c6a8fcb2504f674916d2c76",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "hook_first",
+     "field": "hook_first_line",
+     "text": "Stranger Than Heaven",
+     "why": "every row must open on an Arabic word"
+    },
+    {
+     "kind": "meaning",
+     "field": "hook_first_line",
+     "text": "تصدر لعبة سيغا الجديدة",
+     "why": "The first block «يوم 15 يناير» and this line never name the game. Read together (and on the profile grid, where the block stands alone) they say only that Sega's new game releases on January 15, so a viewer cannot tell which game the Reel is about. The opening pair must name Stranger Than Heaven, with the block naming the new thing and the line giving its one fact.",
+     "fix": ""
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-25T22:27:26Z",
+   "by": "sth-reader-3",
+   "hash_read": "779a06f1fe331eded1011d9326bee9dc2c0504fafaa1937ea4942268a7ac1e4a",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
+ "event": "other",
  "approval": {
-  "id": "ce-efc4ae8555f1",
-  "hash": "efc4ae8555f1849d1f0815a38b12dc19d8f09a30c46b5715fbf8a76e3ab2de87",
-  "at": "2026-12-25T22:23:28Z",
-  "by": "sth-reader-1",
-  "round": 1
- },
- "event": "other"
+  "id": "ce-779a06f1fe33",
+  "hash": "779a06f1fe331eded1011d9326bee9dc2c0504fafaa1937ea4942268a7ac1e4a",
+  "at": "2026-12-25T22:27:26Z",
+  "by": "sth-reader-3",
+  "round": 3
+ }
 }
