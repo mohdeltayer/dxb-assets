@@ -1,6 +1,6 @@
 {
  "story": "2026-12-26-stranger-than-heaven-explainer",
- "state": "sent_back",
+ "state": "approved",
  "rounds": [
   {
    "at": "2026-12-25T22:51:50Z",
@@ -132,6 +132,45 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-25T23:18:44Z",
+   "by": "sth-viewer-5",
+   "file": "cards/2026-12/stranger-than-heaven-explainer-january-15-direct-reel-v4.mp4",
+   "sha": "0389766a600c69132571067d00c032660f0d886538b96ddc99123023278d3d56",
+   "cap_hash": "953f028c1eeb7e16f4164873e87ffdc3359a6599a869bcc5c74673396a990150",
+   "believes": [
+    "Stranger Than Heaven is a game from RGG Studio, published by SEGA, releasing on 15 January (2027 per the captions)",
+    "Its story spans fifty years, starting in 1915 with Makoto Daito",
+    "Its Steam page does not list Arabic language support",
+    "This is the outlet's own explainer about the game, not breaking news"
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "cover",
+     "severity": "minor",
+     "where": "cover",
+     "text": "دليل / يوم 15 / يناير Stranger Than Heaven",
+     "why": "The date is split: «يوم 15» is in the large box while «يناير» drops to a smaller, fainter line joined to the game title. It is still readable but awkward, and the cover does not say the date is the release date."
+    },
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "instagram",
+     "text": "لعبة أكشن ومغامرة (also x and threads: أكشن ومغامرة)",
+     "why": "Steam also lists RPG as a genre; it is left out, which is an omission and not a false claim."
+    }
+   ],
+   "result": "approved"
   }
- ]
+ ],
+ "approval": {
+  "id": "fv-0389766a60-953f02",
+  "sha": "0389766a600c69132571067d00c032660f0d886538b96ddc99123023278d3d56",
+  "cap_hash": "953f028c1eeb7e16f4164873e87ffdc3359a6599a869bcc5c74673396a990150",
+  "file": "cards/2026-12/stranger-than-heaven-explainer-january-15-direct-reel-v4.mp4",
+  "at": "2026-12-25T23:18:44Z",
+  "by": "sth-viewer-5"
+ }
 }
