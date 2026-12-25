@@ -14481,47 +14481,77 @@
   "forms": {
    "quick": {
     "slot": "2026-12-25T20:07:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-25T20:07:00+04:00 (was: building)",
-  "since": "2026-12-25T15:19:49Z",
+  "note": "quick live 2026-12-25T16:07:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-25T16:07:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-25T16:07:00Z",
+  "quick_at": "2026-12-25T16:07:00Z",
+  "since": "2026-12-25T16:07:00Z",
   "slot": "2026-12-25T20:07:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-25-fable-fulton-players-break-systems": {
   "commission": "reel",
   "forms": {
    "quick": {
     "slot": "2026-12-25T19:54:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "reel": {
     "slot": "2026-12-25T17:10:00Z",
     "state": "scheduled"
    }
   },
-  "note": "reel scheduled for 2026-12-25T17:10:00Z",
-  "since": "2026-12-25T15:49:32Z",
+  "note": "quick live 2026-12-25T15:54:00Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-25T15:54:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-25T15:54:00Z",
+  "quick_at": "2026-12-25T15:54:00Z",
+  "since": "2026-12-25T15:54:00Z",
   "slot": "2026-12-25T17:10:00Z",
-  "state": "scheduled"
+  "state": "quick_out"
  },
  "2026-12-25-falcom-new-ys-hope-2027": {
   "commission": "reel",
   "forms": {
    "quick": {
     "slot": "2026-12-25T19:41:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "reel": {
     "slot": "2026-12-25T16:40:00Z",
     "state": "scheduled"
    }
   },
-  "note": "reel scheduled for 2026-12-25T16:40:00Z",
-  "since": "2026-12-25T15:29:29Z",
+  "note": "quick live 2026-12-25T15:41:00Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-25T15:41:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-25T15:41:00Z",
+  "quick_at": "2026-12-25T15:41:00Z",
+  "since": "2026-12-25T15:41:00Z",
   "slot": "2026-12-25T16:40:00Z",
-  "state": "scheduled"
+  "state": "quick_out"
  },
  "2026-12-25-february-2027-five-games": {
   "commission": "reel",
@@ -14639,13 +14669,33 @@
   "forms": {
    "quick": {
     "slot": "2026-12-25T19:35:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
+   },
+   "story": {
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-25T19:35:00+04:00 (was: building)",
-  "since": "2026-12-25T14:14:21Z",
+  "note": "quick live 2026-12-25T15:35:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-25T15:35:00Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2026-12-25T15:35:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-25T15:35:00Z",
+  "quick_at": "2026-12-25T15:35:00Z",
+  "since": "2026-12-25T15:35:00Z",
   "slot": "2026-12-25T19:35:00+04:00",
-  "state": "scheduled"
+  "state": "published",
+  "story_at": "2026-12-25T15:35:00Z"
  },
  "2026-12-25-hashino-new-rpg-jrpg-3": {
   "commission": "quick",
@@ -15009,13 +15059,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-25T19:28:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-25T19:28:00+04:00 (was: building)",
-  "since": "2026-12-25T15:19:48Z",
+  "note": "quick live 2026-12-25T15:28:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-25T15:28:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-25T15:28:00Z",
+  "quick_at": "2026-12-25T15:28:00Z",
+  "since": "2026-12-25T15:28:00Z",
   "slot": "2026-12-25T19:28:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-25-persona-4-revival-velvet-costume-video": {
   "commission": "quick",
