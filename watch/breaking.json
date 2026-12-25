@@ -1,10 +1,24 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-25T17:05:28Z",
- "seq": 2208,
+ "generated_at": "2026-12-25T17:15:09Z",
+ "seq": 2209,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 57017,
+   "source": "Nintendo US",
+   "source_kind": "page",
+   "title": "12/25/26 Try before you buy with these free game demos! Have you been looking to add a few games to your library, but you’re just not sure which is right for yo",
+   "url": "https://www.nintendo.com/us/whatsnew/try-before-you-buy-with-these-free-game-demos-dec-2026/",
+   "published": null,
+   "first_seen": "2026-12-25T17:15:05Z",
+   "media": [],
+   "breaking_source": true,
+   "breaking_seq": 2209
+  }
+ ],
+ "recent": [
   {
    "id": 57009,
    "source": "Marvel Entertainment (YouTube)",
@@ -25,9 +39,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 2208
-  }
- ],
- "recent": [
+  },
   {
    "id": 56296,
    "source": "Nintendo Japan",
@@ -141,30 +153,13 @@
    "media": [],
    "breaking_source": true,
    "breaking_seq": 2180
-  },
-  {
-   "id": 56085,
-   "source": "Marvel Entertainment (YouTube)",
-   "source_kind": "youtube",
-   "title": "Celebrate the holidays with Marvel ☃️🎁🦌",
-   "url": "https://www.youtube.com/shorts/BTY6_-Rr_z0",
-   "published": "2026-12-24T17:00Z",
-   "first_seen": "2026-12-24T17:10:14Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i3.ytimg.com/vi/BTY6_-Rr_z0/hqdefault.jpg"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 2178
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-25T17:05:14Z",
+  "last_poll_at": "2026-12-25T17:15:05Z",
   "sources_enabled": 112,
-  "sources_ok": 112,
+  "sources_ok": 111,
   "sources_failing": 0,
   "failed": []
  }
