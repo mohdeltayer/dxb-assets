@@ -38,23 +38,13 @@
    "starward-nanoha.mp4",
    52.6,
    3.8,
-   [
-    [
-     0.0,
-     0.5
-    ]
-   ]
+   0.22
   ],
   [
    "starward-nanoha.mp4",
    49.7,
    2.4,
-   [
-    [
-     0.0,
-     0.5
-    ]
-   ]
+   0.77
   ],
   [
    "starward-nanoha.mp4",
@@ -239,5 +229,46 @@
    29.6,
    "the trailer shown whole"
   ]
- ]
+ ],
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "stations": {
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-25T05:23:51Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-25T05:23:51Z"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "pass",
+   "at": "2026-12-25T05:23:51Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-25T05:23:51Z",
+   "station": "assets"
+  }
+ ],
+ "freshness": {
+  "assets": [
+   {
+    "file": "starward-nanoha.mp4",
+    "kind": "video",
+    "date": "2026-12-24",
+    "how": "dated url"
+   }
+  ],
+  "latest_release": "2024-04-24",
+  "actions": [],
+  "secs": 0.3
+ }
 }
