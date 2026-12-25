@@ -32,7 +32,7 @@
  "label": "تحديث",
  "chip": "تحديث",
  "certainty": "confirmed",
- "kind_news": "update",
+ "kind_news": "apology",
  "headline": "اعتذار من Stage Tour\nوتحديث مطلع يناير",
  "hook": "تعتذر Stage Tour\nوتحديث في يناير",
  "hook_short": "تعتذر Stage Tour\nوتحديث في يناير",
@@ -61,58 +61,64 @@
    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4452700/23b4b0f52c7b511f84a930012a93b5060dbd18f4/ss_23b4b0f52c7b511f84a930012a93b5060dbd18f4.1920x1080.jpg?t=1796885758",
    "kind": "keyart",
    "subject": true
-  },
-  {
-   "file": "stage-tour-apology-january-update-direct-newart-0.jpg",
-   "note": "official still of the new content, from https://stagetour.com/blogs/newsroom/a-personal-message-to-the-stage-tour-community",
-   "url": "http://stagetour.com/cdn/shop/articles/1x1_1920x1920_457376fb-e1ad-46b7-b272-5df18255a05e.jpg?v=1798127150&width=2048"
-  },
-  {
-   "file": "stage-tour-apology-january-update-direct-newart-1.jpg",
-   "note": "official still of the new content, from https://stagetour.com/blogs/newsroom/a-personal-message-to-the-stage-tour-community",
-   "url": "https://stagetour.com/cdn/shop/articles/1x1_1920x1920_457376fb-e1ad-46b7-b272-5df18255a05e.jpg?crop=center&height=1200&v=1798127150&width=1200"
   }
  ],
  "shots": [
   [
-   "stage-tour-apology-january-update-direct-newart-0.jpg",
-   null,
-   3.0,
-   0.5
-  ],
-  [
-   "stage-tour-apology-january-update-direct-newart-1.jpg",
-   null,
-   3.0,
-   0.5
+   "stage-tour-launch.mp4",
+   20.6,
+   2.4,
+   0.19
   ],
   [
    "stage-tour-launch.mp4",
-   13.6,
-   2.4,
+   23.6,
+   2.0,
+   0.13
+  ],
+  [
+   "stage-tour-launch.mp4",
+   28.0,
+   1.6,
    [
     [
      0.0,
-     0.536
+     0.5
     ]
    ]
   ],
   [
    "stage-tour-launch.mp4",
-   42.33,
+   32.0,
+   1.6,
+   [
+    [
+     0.0,
+     0.5
+    ]
+   ]
+  ],
+  [
+   "stage-tour-launch.mp4",
+   43.8,
    2.0,
    [
     [
      0.0,
-     0.385
+     0.5
     ]
    ]
   ],
   [
    "stage-tour-launch.mp4",
-   94.73,
-   1.6,
-   0.66
+   46.4,
+   2.4,
+   [
+    [
+     0.0,
+     0.5
+    ]
+   ]
   ]
  ],
  "lines": [
@@ -142,7 +148,7 @@
   ],
   [
    4,
-   4,
+   6,
    [
     [
      "ويستهدف الاستوديو تحديثًا\nكبيرًا مطلع يناير.",
@@ -156,17 +162,8 @@
  "credits": [
   [
    0,
-   1,
-   "المصدر: Stage Tour · اللقطات: صورة رسمية للمحتوى الجديد",
-   {
-    "size": 40,
-    "band": true
-   }
-  ],
-  [
-   2,
-   4,
-   "المصدر: Stage Tour · اللقطات: من اللعبة الأساسية لا من العرض الجديد",
+   6,
+   "المصدر: Stage Tour · اللقطات: RedOctane Games",
    {
     "size": 40,
     "band": true
@@ -189,7 +186,7 @@
    0
   ]
  ],
- "out": "cards/2026-12/stage-tour-apology-january-update-direct-reel-v1.mp4",
+ "out": "cards/2026-12/stage-tour-apology-january-update-direct-reel-v2.mp4",
  "decision_log": {
   "new": "the studio president's apology and a large update targeted for early January",
   "cover": "(d) the game's own official Steam screenshot: a band guitarist whole and clearly lit",
@@ -311,6 +308,10 @@
    "one stretch of the official trailer, the whole frame shown"
   ]
  ],
+ "rerender": {
+  "reason": "wrong_subject",
+  "note": "v1: the server put a holiday greeting image over three shots and credited it as new content; the story is an apology, footage is the game's own trailer"
+ },
  "sound_station": [
   {
    "result": "pass",
@@ -320,22 +321,22 @@
  "stations": {
   "sound": {
    "result": "pass",
-   "at": "2026-12-25T18:28:50Z"
+   "at": "2026-12-25T18:45:57Z"
   },
   "assets": {
    "result": "pass",
-   "at": "2026-12-25T18:28:51Z"
+   "at": "2026-12-25T18:45:57Z"
   }
  },
  "stations_log": [
   {
    "result": "pass",
-   "at": "2026-12-25T18:28:50Z",
+   "at": "2026-12-25T18:45:57Z",
    "station": "sound"
   },
   {
    "result": "pass",
-   "at": "2026-12-25T18:28:51Z",
+   "at": "2026-12-25T18:45:57Z",
    "station": "assets"
   }
  ],
@@ -358,7 +359,5 @@
   "latest_release": "2026-12-09",
   "actions": [],
   "secs": 0.6
- },
- "stylised": false,
- "showcase_fallback": false
+ }
 }

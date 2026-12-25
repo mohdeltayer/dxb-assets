@@ -1,125 +1,120 @@
 {
  "name": "stage-tour-apology-january-update-direct",
- "out": "cards/2026-12/stage-tour-apology-january-update-direct-reel-v1.mp4",
+ "out": "cards/2026-12/stage-tour-apology-january-update-direct-reel-v2.mp4",
  "verdict": "pass",
  "warnings": [
   {
-   "stage": "pace",
-   "detail": "pace: nothing changes for 4.6 s at 0.0 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
+   "stage": "frames",
+   "detail": "shot 3: stage-tour-launch.mp4 at 32.0 s: source text: [text] [text]; no clean moment among 4 candidates, kept"
   },
   {
-   "stage": "credit",
-   "detail": "credit ladder step 6 (two lines): «المصدر: Stage Tour · اللقطات: صورة رسمية للمحتوى الجديد» -> «المصدر: Stage Tour / اللقطات: صورة رسمية للمحتوى الجديد» at 40 px"
-  },
-  {
-   "stage": "credit",
-   "detail": "credit ladder step 6 (two lines): «المصدر: Stage Tour · اللقطات: من اللعبة الأساسية لا من العرض الجديد» -> «المصدر: Stage Tour / اللقطات: من اللعبة الأساسية لا من العرض الجديد» at 40 px"
-  },
-  {
-   "stage": "lifeless",
-   "detail": "lifeless score 45.8 (still_share 0.552, longest still 4.7 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
+   "stage": "reading",
+   "detail": "lines too fast to read; add related footage or move the line:\n  \"يعتذر رئيس RedOctane Games…\" 3.9s of 4.2s"
   }
  ],
  "ladder": [
   {
    "kind": "picture",
-   "slot": "reel",
-   "step": "b",
-   "why": "trailer news: 2 official still(s) of the new content (3 s each, push-in only) from https://stagetour.com/blogs/newsroom/a-personal-message-to-the-stage-tour-community, then 3 shot(s) of the game's own trailers credited as the base game; older footage: stage-tour-launch.mp4 2017-01-18 (dated url)"
-  },
-  {
-   "kind": "picture",
-   "slot": 2,
+   "slot": 3,
    "step": "frames",
-   "why": "moved to stage-tour-launch.mp4 at 20.52 s (black; no clear subject (82% empty); soft or blurred (1.4); soft or blurred (1.6); too dark)"
+   "why": "kept: source text: [text] [text]"
   },
   {
    "kind": "text",
-   "slot": "line 3",
+   "slot": "line 1",
    "step": "a",
-   "why": "1.3 s of 3.6 s: shot 4 lengthened by 2.39 s"
+   "why": "3.9 s of 4.2 s: shot 2 lengthened by 0.46 s"
+  },
+  {
+   "kind": "text",
+   "slot": "line 1",
+   "step": "a",
+   "why": "3.9 s of 4.2 s: shot 2 lengthened by 0.46 s"
+  },
+  {
+   "kind": "text",
+   "slot": "line 1",
+   "step": "a",
+   "why": "3.9 s of 4.2 s: shot 2 lengthened by 0.46 s"
+  },
+  {
+   "kind": "text",
+   "slot": "line 1",
+   "step": "a",
+   "why": "3.9 s of 4.2 s: shot 2 lengthened by 0.46 s"
+  },
+  {
+   "kind": "text",
+   "slot": "line 1",
+   "step": "a",
+   "why": "3.9 s of 4.2 s: shot 2 lengthened by 0.46 s"
+  },
+  {
+   "kind": "text",
+   "slot": "line 1",
+   "step": "a",
+   "why": "3.9 s of 4.2 s: shot 2 lengthened by 0.46 s"
   }
  ],
- "job_to_pass_min": 6.3,
- "at": "2026-12-25T18:34:00Z",
+ "job_to_pass_min": 6.4,
+ "at": "2026-12-25T18:50:48Z",
  "findings": [],
  "notes": [
-  "length 14.8 s before the end card (target 12 to 20 s)",
-  "pace: nothing changes for 4.6 s at 0.0 (change every 4 s)",
+  "length 13.4 s before the end card (target 12 to 20 s)",
   "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
-  "render_job: lifeless: {\"score\": 45.8, \"still_share\": 0.552, \"longest_still\": 4.7, \"cuts_per_10s\": 2.33, \"held_under_text\": 0.023, \"secs\": 17.2, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}"
+  "render_job: lifeless: {\"score\": 13.2, \"still_share\": 0.127, \"longest_still\": 1.7, \"cuts_per_10s\": 5.7, \"held_under_text\": 0.025, \"secs\": 15.8, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
  ],
  "autofixed": [
   {
-   "where": "shot 2",
-   "rule": "auto_shots",
-   "what": "stage-tour-launch.mp4 at 14.60 s for 2.4 s, focus 0.536"
-  },
-  {
-   "where": "shot 3",
-   "rule": "auto_shots",
-   "what": "stage-tour-launch.mp4 at 42.33 s for 2.0 s, focus 0.385"
-  },
-  {
-   "where": "shot 4",
-   "rule": "auto_shots",
-   "what": "stage-tour-launch.mp4 at 94.73 s for 1.6 s, focus 0.497"
-  },
-  {
-   "where": "shot 2",
-   "rule": "shot_timing",
-   "what": "moved from 14.60 to 13.60 s, the nearest clean start of the same 2.40 s",
+   "where": "shot 0",
+   "rule": "subject_cut",
+   "what": "focus [[0.0, 0.5]] to 0.19: the subject stays inside the window",
    "before": [
     "stage-tour-launch.mp4",
-    14.6,
+    20.6,
     2.4,
     [
      [
       0.0,
-      0.536
+      0.5
      ]
     ]
    ],
    "after": [
     "stage-tour-launch.mp4",
-    13.6,
+    20.6,
     2.4,
-    [
-     [
-      0.0,
-      0.536
-     ]
-    ]
+    0.19
    ]
   },
   {
-   "where": "shot 4",
-   "rule": "subject_drift",
-   "what": "focus [[0.0, 0.497]] to 0.66: the subject stays inside the window",
+   "where": "shot 1",
+   "rule": "subject_cut",
+   "what": "focus [[0.0, 0.5]] to 0.13: the subject stays inside the window",
    "before": [
     "stage-tour-launch.mp4",
-    94.73,
-    1.6,
+    23.6,
+    2.0,
     [
      [
       0.0,
-      0.497
+      0.5
      ]
     ]
    ],
    "after": [
     "stage-tour-launch.mp4",
-    94.73,
-    1.6,
-    0.66
+    23.6,
+    2.0,
+    0.13
    ]
   }
  ],
- "job_sha": "e03a09fd9f10f008d0ba740989aa604d9708a6ae",
- "dispatches": 2,
+ "job_sha": "5462f8c93d520c91c751f5480547501e8215d5d9",
+ "dispatches": 3,
  "source_summary": {
   "min_height": 1080,
-  "max_zoom": 1.6,
+  "max_zoom": 0.56,
   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
   "max_fill_zoom": 1.78,
   "lowbit_shots": 0
@@ -133,23 +128,7 @@
  ],
  "person_shown": "n/a",
  "sound": "bed:neon (the news is the studio president's apology, not the trailer; our bed)",
- "shot_read": {
-  "secs": 42.5,
-  "files": {
-   "stage-tour-launch.mp4": {
-    "secs": 42.5,
-    "cached": false,
-    "stages": {
-     "decode": 20.1,
-     "autofocus": 34.3,
-     "ocr": 34.3,
-     "smear": 42.2,
-     "scenes": 42.5
-    },
-    "incomplete": null
-   }
-  }
- },
+ "shot_read": null,
  "stations": {
   "assets": {
    "result": "pass",
@@ -159,14 +138,13 @@
  "job_path": "jobs/done/stage-tour-apology-january-update-direct.json",
  "stage_minutes": {
   "queue": 0.03,
-  "setup": 0.12,
-  "fetch": 0.28,
-  "shots": 0.86,
-  "checks": 1.53,
-  "render": 2.03,
-  "after": 0.35,
-  "upload": 0.05,
-  "job": 5.07
+  "setup": 0.13,
+  "fetch": 0.21,
+  "shots": 0.39,
+  "checks": 1.36,
+  "render": 2.19,
+  "after": 0.58,
+  "job": 4.73
  },
  "job_after_autofix": {
   "story_class": "news",
@@ -202,7 +180,7 @@
   "label": "تحديث",
   "chip": "تحديث",
   "certainty": "confirmed",
-  "kind_news": "update",
+  "kind_news": "apology",
   "headline": "اعتذار من Stage Tour\nوتحديث مطلع يناير",
   "hook": "تعتذر Stage Tour\nوتحديث في يناير",
   "hook_short": "تعتذر Stage Tour\nوتحديث في يناير",
@@ -231,58 +209,64 @@
     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4452700/23b4b0f52c7b511f84a930012a93b5060dbd18f4/ss_23b4b0f52c7b511f84a930012a93b5060dbd18f4.1920x1080.jpg?t=1796885758",
     "kind": "keyart",
     "subject": true
-   },
-   {
-    "file": "stage-tour-apology-january-update-direct-newart-0.jpg",
-    "note": "official still of the new content, from https://stagetour.com/blogs/newsroom/a-personal-message-to-the-stage-tour-community",
-    "url": "http://stagetour.com/cdn/shop/articles/1x1_1920x1920_457376fb-e1ad-46b7-b272-5df18255a05e.jpg?v=1798127150&width=2048"
-   },
-   {
-    "file": "stage-tour-apology-january-update-direct-newart-1.jpg",
-    "note": "official still of the new content, from https://stagetour.com/blogs/newsroom/a-personal-message-to-the-stage-tour-community",
-    "url": "https://stagetour.com/cdn/shop/articles/1x1_1920x1920_457376fb-e1ad-46b7-b272-5df18255a05e.jpg?crop=center&height=1200&v=1798127150&width=1200"
    }
   ],
   "shots": [
    [
-    "stage-tour-apology-january-update-direct-newart-0.jpg",
-    null,
-    3.0,
-    0.5
-   ],
-   [
-    "stage-tour-apology-january-update-direct-newart-1.jpg",
-    null,
-    3.0,
-    0.5
+    "stage-tour-launch.mp4",
+    20.6,
+    2.4,
+    0.19
    ],
    [
     "stage-tour-launch.mp4",
-    13.6,
-    2.4,
+    23.6,
+    2.0,
+    0.13
+   ],
+   [
+    "stage-tour-launch.mp4",
+    28.0,
+    1.6,
     [
      [
       0.0,
-      0.536
+      0.5
      ]
     ]
    ],
    [
     "stage-tour-launch.mp4",
-    42.33,
+    32.0,
+    1.6,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "stage-tour-launch.mp4",
+    43.8,
     2.0,
     [
      [
       0.0,
-      0.385
+      0.5
      ]
     ]
    ],
    [
     "stage-tour-launch.mp4",
-    94.73,
-    1.6,
-    0.66
+    46.4,
+    2.4,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
    ]
   ],
   "lines": [
@@ -312,7 +296,7 @@
    ],
    [
     4,
-    4,
+    6,
     [
      [
       "ويستهدف الاستوديو تحديثًا\nكبيرًا مطلع يناير.",
@@ -326,17 +310,8 @@
   "credits": [
    [
     0,
-    1,
-    "المصدر: Stage Tour · اللقطات: صورة رسمية للمحتوى الجديد",
-    {
-     "size": 40,
-     "band": true
-    }
-   ],
-   [
-    2,
-    4,
-    "المصدر: Stage Tour · اللقطات: من اللعبة الأساسية لا من العرض الجديد",
+    6,
+    "المصدر: Stage Tour · اللقطات: RedOctane Games",
     {
      "size": 40,
      "band": true
@@ -359,7 +334,7 @@
     0
    ]
   ],
-  "out": "cards/2026-12/stage-tour-apology-january-update-direct-reel-v1.mp4",
+  "out": "cards/2026-12/stage-tour-apology-january-update-direct-reel-v2.mp4",
   "decision_log": {
    "new": "the studio president's apology and a large update targeted for early January",
    "cover": "(d) the game's own official Steam screenshot: a band guitarist whole and clearly lit",
@@ -481,6 +456,10 @@
     "one stretch of the official trailer, the whole frame shown"
    ]
   ],
+  "rerender": {
+   "reason": "wrong_subject",
+   "note": "v1: the server put a holiday greeting image over three shots and credited it as new content; the story is an apology, footage is the game's own trailer"
+  },
   "sound_station": [
    {
     "result": "pass",
@@ -490,22 +469,22 @@
   "stations": {
    "sound": {
     "result": "pass",
-    "at": "2026-12-25T18:28:50Z"
+    "at": "2026-12-25T18:45:57Z"
    },
    "assets": {
     "result": "pass",
-    "at": "2026-12-25T18:28:51Z"
+    "at": "2026-12-25T18:45:57Z"
    }
   },
   "stations_log": [
    {
     "result": "pass",
-    "at": "2026-12-25T18:28:50Z",
+    "at": "2026-12-25T18:45:57Z",
     "station": "sound"
    },
    {
     "result": "pass",
-    "at": "2026-12-25T18:28:51Z",
+    "at": "2026-12-25T18:45:57Z",
     "station": "assets"
    }
   ],
@@ -528,8 +507,6 @@
    "latest_release": "2026-12-09",
    "actions": [],
    "secs": 0.6
-  },
-  "stylised": false,
-  "showcase_fallback": false
+  }
  }
 }
