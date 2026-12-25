@@ -1,0 +1,57 @@
+{
+ "story": "2026-12-25-snk-hiring-200-fighting-metal-slug",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-25T11:12:46Z",
+   "by": "helper-snk",
+   "hash_read": "cb92780c23912252bcba9d25d5e6ca929104a8bb08fdc9afe0a669dee0ece945",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "unsupported",
+     "field": "post_x",
+     "text": "بشكل يناسب اليوم",
+     "why": "The source only says dormant IPs will also be revived (休眠IPの復活も). It says nothing about reviving them in a form suited to today. The line about changing with the times (時代とともに変化する) is about how creators work."
+    },
+    {
+     "kind": "unsupported",
+     "field": "post_threads",
+     "text": "بشكل يناسب اليوم",
+     "why": "Same as in post_x: the source does not say how the dormant series would be revived."
+    },
+    {
+     "kind": "unsupported",
+     "field": "post_x",
+     "text": "بالتعاون مع SNK",
+     "why": "The source does not say the interview or article was made in collaboration with SNK. The only commercial notice is about affiliate revenue. A reader would take this as a partnered or sponsored piece."
+    },
+    {
+     "kind": "attribution",
+     "field": "post_x",
+     "text": "بحسب مقابلة مع مجلة Famitsu",
+     "why": "This reads as if Famitsu was the party interviewed. Famitsu conducted and published the interview; the people interviewed are from SNK (小田泰之, オザン・コチョール)."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-25T11:13:41Z",
+   "by": "helper-snk3",
+   "hash_read": "628b39493315ad109228ef6f90677f6f101c186f0e743960906d19d9fe418ffb",
+   "claims": 5,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "interview",
+ "approval": {
+  "id": "ce-628b39493315",
+  "hash": "628b39493315ad109228ef6f90677f6f101c186f0e743960906d19d9fe418ffb",
+  "at": "2026-12-25T11:13:41Z",
+  "by": "helper-snk3",
+  "round": 2
+ }
+}
