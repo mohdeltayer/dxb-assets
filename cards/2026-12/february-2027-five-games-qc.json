@@ -1,6 +1,6 @@
 {
  "name": "february-2027-five-games",
- "out": "cards/2026-12/february-2027-five-games-reel-v2.mp4",
+ "out": "cards/2026-12/february-2027-five-games-reel-v3.mp4",
  "verdict": "pass",
  "warnings": [
   {
@@ -50,8 +50,8 @@
    "why": "4.3 s of 5.1 s: shot 4 lengthened by 0.93 s"
   }
  ],
- "job_to_pass_min": 5.1,
- "at": "2026-12-25T03:37:59Z",
+ "job_to_pass_min": 5.0,
+ "at": "2026-12-25T03:50:07Z",
  "findings": [],
  "notes": [
   "length 31.2 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
@@ -59,17 +59,9 @@
   "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
   "render_job: lifeless: {\"score\": 65.2, \"still_share\": 0.896, \"longest_still\": 5.3, \"cuts_per_10s\": 2.08, \"held_under_text\": 0.015, \"secs\": 33.7, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}"
  ],
- "autofixed": [
-  {
-   "where": "line 4",
-   "rule": "text",
-   "what": "a Latin-only line joined to the line before",
-   "before": "والثانية لعبة\nMuramasa Revenant Blades.",
-   "after": "والثانية لعبة Muramasa Revenant Blades."
-  }
- ],
- "job_sha": "24a391adb42a3c52758f9550cea4fd993d01bd6e",
- "dispatches": 3,
+ "autofixed": [],
+ "job_sha": "e56c9a6e148df6f255d6e364d8d5cf6cd56fa0ef",
+ "dispatches": 4,
  "source_summary": {
   "min_height": null,
   "max_zoom": 1.78,
@@ -100,303 +92,8 @@
   "fetch": 0.02,
   "shots": 0.01,
   "checks": 0.04,
-  "render": 3.53,
-  "after": 0.23,
-  "upload": 0.05,
-  "job": 3.85
- },
- "job_after_autofix": {
-  "name": "february-2027-five-games",
-  "story": "2026-12-25-february-2027-five-games",
-  "out": "cards/2026-12/february-2027-five-games-reel-v2.mp4",
-  "kind_news": "list",
-  "template": "list",
-  "skin": "house",
-  "built_by": "production-2",
-  "render_lane": "server",
-  "label": "رسمي",
-  "source": "متجر Steam",
-  "date": "25 Dec 2026",
-  "theme": "gold",
-  "style": null,
-  "cut": true,
-  "track": "bed",
-  "bed_reason": "five games on official stills, no trailer sound (list of games, our bed)",
-  "genre": [
-   "multi",
-   "action"
-  ],
-  "platform": "PC",
-  "beat": "release",
-  "subject_person": false,
-  "sensitive": "none: official store pictures, nothing graphic",
-  "game_footage": false,
-  "footage": [
-   {
-    "file": "fe-cover.jpg",
-    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3558670/b9154d52d41a8676bab28f8e74a459532990734b/ss_b9154d52d41a8676bab28f8e74a459532990734b.1920x1080.jpg?t=1797006732",
-    "credit": "صورة رسمية من صفحة اللعبة على Steam",
-    "shows": "Tomb Raider: Legacy of Atlantis",
-    "game": "Tomb Raider: Legacy of Atlantis",
-    "exact_game_ok": true,
-    "kind": "keyart",
-    "subject": true
-   },
-   {
-    "file": "fe-metro-a.jpg",
-    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2590240/876b7a38dd916f1a62585d87fd9900c47980f8b6/ss_876b7a38dd916f1a62585d87fd9900c47980f8b6.1920x1080.jpg?t=1796980775",
-    "credit": "صورة رسمية من صفحة اللعبة على Steam",
-    "shows": "METRO 2039",
-    "game": "METRO 2039",
-    "exact_game_ok": true
-   },
-   {
-    "file": "fe-metro-b.jpg",
-    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2590240/da29947e3dfd89871abb0524022eafc7850cce4f/ss_da29947e3dfd89871abb0524022eafc7850cce4f.1920x1080.jpg?t=1796980775",
-    "credit": "صورة رسمية من صفحة اللعبة على Steam",
-    "shows": "METRO 2039",
-    "game": "METRO 2039",
-    "exact_game_ok": true
-   },
-   {
-    "file": "fe-mura.jpg",
-    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4253770/511644fbe3d15ec56c31332f33e17b8c2ebd2eb4/ss_511644fbe3d15ec56c31332f33e17b8c2ebd2eb4.1920x1080.jpg?t=1797456181",
-    "credit": "صورة رسمية من صفحة اللعبة على Steam",
-    "shows": "Muramasa: Revenant Blades",
-    "game": "Muramasa: Revenant Blades",
-    "exact_game_ok": true
-   },
-   {
-    "file": "fe-tr.jpg",
-    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3558670/ed2cab36765386632d74491a6e53d4b461e185e3/ss_ed2cab36765386632d74491a6e53d4b461e185e3.1920x1080.jpg?t=1797006732",
-    "credit": "صورة رسمية من صفحة اللعبة على Steam",
-    "shows": "Tomb Raider: Legacy of Atlantis",
-    "game": "Tomb Raider: Legacy of Atlantis",
-    "exact_game_ok": true
-   },
-   {
-    "file": "fe-fable.jpg",
-    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2769570/cf41fdacb3efa7b26611a13d048100fa5e00ce87/ss_cf41fdacb3efa7b26611a13d048100fa5e00ce87.1920x1080.jpg?t=1796847027",
-    "credit": "صورة رسمية من صفحة اللعبة على Steam",
-    "shows": "Fable",
-    "game": "Fable",
-    "exact_game_ok": true
-   },
-   {
-    "file": "fe-ff.jpg",
-    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4634220/56305a37fdfc52783d774934de32fb23b6e177ea/ss_56305a37fdfc52783d774934de32fb23b6e177ea.1920x1080.jpg?t=1793814462",
-    "credit": "صورة رسمية من صفحة اللعبة على Steam",
-    "shows": "FINAL FANTASY XIV: Evercold",
-    "game": "FINAL FANTASY XIV: Evercold",
-    "exact_game_ok": true
-   }
-  ],
-  "opener": {
-   "cover_footage": true,
-   "cover_at": [
-    [
-     "fe-cover.jpg",
-     0.0
-    ]
-   ]
-  },
-  "shots": [
-   [
-    "fe-cover.jpg",
-    null,
-    3.2,
-    null
-   ],
-   [
-    "fe-metro-a.jpg",
-    null,
-    3.8,
-    null
-   ],
-   [
-    "fe-metro-b.jpg",
-    null,
-    3.6,
-    null
-   ],
-   [
-    "fe-mura.jpg",
-    null,
-    3.8,
-    null
-   ],
-   [
-    "fe-tr.jpg",
-    null,
-    4.6,
-    null
-   ],
-   [
-    "fe-fable.jpg",
-    null,
-    3.8,
-    null
-   ],
-   [
-    "fe-ff.jpg",
-    null,
-    4.6,
-    null
-   ]
-  ],
-  "lines": [
-   [
-    0,
-    0,
-    [
-     [
-      "ونبدأ بلعبتين تصدران\nيوم 4 فبراير.",
-      {
-       "size": 36
-      }
-     ]
-    ]
-   ],
-   [
-    1,
-    1,
-    [
-     [
-      "الأولى هي METRO 2039\nمن استوديو 4A Games.",
-      {
-       "size": 36
-      }
-     ]
-    ]
-   ],
-   [
-    2,
-    2,
-    [
-     [
-      "وتأخذك فيها المغامرة إلى موسكو\nبعد نهاية العالم.",
-      {
-       "size": 40
-      }
-     ]
-    ]
-   ],
-   [
-    3,
-    3,
-    [
-     [
-      "والثانية لعبة Muramasa Revenant Blades.",
-      {
-       "size": 36
-      }
-     ]
-    ]
-   ],
-   [
-    4,
-    4,
-    [
-     [
-      "ويوم 12 فبراير تعود Lara Croft\nفي Tomb Raider Legacy of Atlantis.",
-      {
-       "size": 36
-      }
-     ]
-    ]
-   ],
-   [
-    5,
-    5,
-    [
-     [
-      "ويوم 23 فبراير ستصدر\nلعبة الأدوار Fable.",
-      {
-       "size": 40
-      }
-     ]
-    ]
-   ],
-   [
-    6,
-    6,
-    [
-     [
-      "وكذلك توسعة Evercold\nللعبة Final Fantasy XIV.",
-      {
-       "size": 36
-      }
-     ]
-    ]
-   ]
-  ],
-  "credits": [
-   [
-    0,
-    8,
-    "المصدر: متجر Steam · الصور: Steam",
-    {
-     "size": 40,
-     "band": true
-    }
-   ]
-  ],
-  "headline": "أربع ألعاب وتوسعة\nفي فبراير 2027",
-  "spoken": "ونبدأ بلعبتين تصدران يوم 4 فبراير. الأولى هي METRO 2039 من استوديو 4A Games. وتأخذك فيها المغامرة إلى موسكو بعد نهاية العالم. والثانية لعبة Muramasa Revenant Blades. ويوم 12 فبراير تعود Lara Croft في Tomb Raider Legacy of Atlantis. ويوم 23 فبراير ستصدر لعبة الأدوار Fable. وكذلك توسعة Evercold للعبة Final Fantasy XIV.",
-  "opener_hook": "ألعاب قادمة\nفي فبراير 2027",
-  "hook_short": "ألعاب قادمة\nفي فبراير 2027",
-  "game": "ألعاب فبراير",
-  "game_aliases": [
-   "ألعاب فبراير",
-   "فبراير",
-   "ألعاب قادمة"
-  ],
-  "hook_names": [
-   "فبراير"
-  ],
-  "story_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3558670/b9154d52d41a8676bab28f8e74a459532990734b/ss_b9154d52d41a8676bab28f8e74a459532990734b.1920x1080.jpg?t=1797006732",
-  "platforms": [
-   "PC"
-  ],
-  "lowres_ok": "stills Reel: official Steam store pictures, two per game",
-  "texts": {
-   "instagram": "أربع ألعاب وتوسعة قادمة إلى PC عبر Steam في فبراير 2027.\n\n4 فبراير: METRO 2039.\n4 فبراير: Muramasa: Revenant Blades.\n12 فبراير: Tomb Raider: Legacy of Atlantis.\n23 فبراير: Fable.\n23 فبراير: توسعة FINAL FANTASY XIV: Evercold.\n\nالمصدر: صفحات الألعاب على متجر Steam.\n\n#ألعاب #أخبار_الألعاب #PCGaming #Steam",
-   "x": "رسمي: أربع ألعاب وتوسعة قادمة إلى PC عبر Steam في فبراير 2027، منها METRO 2039 يوم 4 فبراير وFable يوم 23 فبراير.",
-   "threads": "رسمي: أربع ألعاب وتوسعة قادمة إلى PC عبر Steam في فبراير 2027، منها METRO 2039 يوم 4 فبراير وFable يوم 23 فبراير.",
-   "reel_x": "في الفيديو: مواعيد أربع ألعاب وتوسعة على PC في فبراير 2027، من METRO 2039 إلى توسعة FINAL FANTASY XIV: Evercold.",
-   "reel_threads": "في الفيديو: مواعيد أربع ألعاب وتوسعة على PC في فبراير 2027، من METRO 2039 إلى توسعة FINAL FANTASY XIV: Evercold."
-  },
-  "decision_log": {
-   "new": "the February 2027 dates of four PC games and one expansion",
-   "cover": "source d: Tomb Raider Legacy of Atlantis official Steam screenshot, Lara whole and facing the camera",
-   "music": "our bed",
-   "items": "date order"
-  },
-  "text_fit": {
-   "fitted": true,
-   "result": "pass"
-  },
-  "stations": {
-   "text_fit": {
-    "result": "pass",
-    "at": "2026-12-25T03:33:57Z"
-   }
-  },
-  "stations_log": [
-   {
-    "result": "pass",
-    "at": "2026-12-25T03:24:14Z",
-    "station": "text_fit"
-   },
-   {
-    "result": "pass",
-    "at": "2026-12-25T03:33:57Z",
-    "station": "text_fit"
-   }
-  ],
-  "rerender": {
-   "reason": "v1 cut the words before the colon from two lines and the cover was a gloved hand",
-   "note": "game names written without the colon; another official Metro picture"
-  }
+  "render": 3.46,
+  "after": 0.22,
+  "job": 3.75
  }
 }
