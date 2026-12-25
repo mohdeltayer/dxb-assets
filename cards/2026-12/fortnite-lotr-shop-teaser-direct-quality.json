@@ -1,26 +1,19 @@
 {
- "label": "qc:check",
+ "label": "qc:skipped",
  "flags": [
-  "cover picture enlarged 1.78x (accepted up to 1.5x)",
-  "body footage enlarged past 1.5x: fortnite-lotr-teaser.mp4 1.78x",
-  "cover looks soft (detail 0.5, minimum 1.2)"
+  "cover looks soft (detail 0.51, minimum 1.2)"
  ],
  "numbers": {
-  "cover_scale": 1.78,
+  "cover_scale": 1.0,
   "body_scales": [
    [
     "fortnite-lotr-teaser.mp4",
-    1.78
+    1.0
    ]
   ],
-  "cover_detail": 0.5,
-  "text_px": {
-   "hook": 84,
-   "header": 76,
-   "lines": 56
-  },
-  "lines_per_card": 1
+  "cover_detail": 0.51
  },
- "look": "not configured (no ANTHROPIC_API_KEY on this runner)",
- "secs": 1.1
+ "look": null,
+ "secs": 1.6,
+ "error": "TypeError: int() argument must be a string, a bytes-like object or a real number, not 'NoneType'"
 }

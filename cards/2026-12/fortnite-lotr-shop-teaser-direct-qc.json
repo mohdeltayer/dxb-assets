@@ -1,6 +1,6 @@
 {
  "name": "fortnite-lotr-shop-teaser-direct",
- "out": "cards/2026-12/fortnite-lotr-shop-teaser-direct-reel-v1.mp4",
+ "out": "cards/2026-12/fortnite-lotr-shop-teaser-direct-reel-v2.mp4",
  "verdict": "pass",
  "warnings": [
   {
@@ -8,8 +8,20 @@
    "detail": "spoken: write \"spoken\": the story as one paragraph of 2 to 3 Arabic sentences told to a friend, then cut the lines from it in order (Mohammad, 15 Nov 2026)"
   },
   {
+   "stage": "shot scan",
+   "detail": "footage scan stopped at its cap (180 s); shots as written, automatic slots from the footage library or evenly spaced"
+  },
+  {
    "stage": "frames",
-   "detail": "shot 0: fortnite-lotr-teaser.mp4 at 0.0 s: a publisher slate or title card; black; no clear subject (100% empty); no clear subject (81% empty); soft or blurred (0.0); soft or blurred (3.0); source text: Diverse Content Discretion Advised; too dark; washed out; no clean moment among 0 candidates, kept"
+   "detail": "shot 0: fortnite-lotr-teaser.mp4 at 0.0 s: a publisher slate or title card; black; no clear subject (100% empty); no clear subject (82% empty); soft or blurred (0.0); soft or blurred (3.0); source text: Diverse Content Discretion Advised; too dark; washed out; no clean moment among 0 candidates, kept"
+  },
+  {
+   "stage": "content",
+   "detail": "shot 0 at 14.90 s: float() argument must be a string or a real number, not 'NoneType'"
+  },
+  {
+   "stage": "content",
+   "detail": "shot 0 at 29.80 s: float() argument must be a string or a real number, not 'NoneType'"
   },
   {
    "stage": "inside the file",
@@ -17,7 +29,7 @@
   },
   {
    "stage": "pace",
-   "detail": "pace: nothing changes for 44.7 s at 0.0 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
+   "detail": "pace: nothing changes for 41.1 s at 3.6 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
   }
  ],
  "ladder": [
@@ -25,7 +37,7 @@
    "kind": "picture",
    "slot": 0,
    "step": "frames",
-   "why": "kept: a publisher slate or title card; black; no clear subject (100% empty); no clear subject (81% empty); soft or blurred (0.0); soft or blurred (3.0); source text: Diverse Content Discretion Advised; too dark; washed out"
+   "why": "kept: a publisher slate or title card; black; no clear subject (100% empty); no clear subject (82% empty); soft or blurred (0.0); soft or blurred (3.0); source text: Diverse Content Discretion Advised; too dark; washed out"
   },
   {
    "kind": "picture",
@@ -34,14 +46,14 @@
    "why": "blocked (end slate): moved to fortnite-lotr-teaser.mp4 at 0.0 s (past the blocked range)"
   }
  ],
- "job_to_pass_min": 5.5,
- "at": "2026-12-25T18:25:29Z",
+ "job_to_pass_min": 6.8,
+ "at": "2026-12-25T18:42:53Z",
  "findings": [],
  "notes": [
   "length 44.7 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
-  "pace: nothing changes for 44.7 s at 0.0 (change every 4 s)",
+  "pace: nothing changes for 41.1 s at 3.6 (change every 4 s)",
   "render_job: audio split: not applied, audio as rendered; reason job sets audio_split false",
-  "render_job: lifeless: {\"score\": 23.4, \"still_share\": 0.278, \"longest_still\": 2.6, \"cuts_per_10s\": 2.54, \"held_under_text\": 0.006, \"secs\": 47.2, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+  "render_job: lifeless: {\"score\": 13.0, \"still_share\": 0.121, \"longest_still\": 1.8, \"cuts_per_10s\": 6.57, \"held_under_text\": 0.006, \"secs\": 47.2, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
  ],
  "autofixed": [
   {
@@ -50,13 +62,13 @@
    "what": "fallback: fallback: the fit left a line empty; the lines kept as written"
   }
  ],
- "job_sha": "9ffa7eca56e9a4a474193a6e763b82239a1ecba5",
- "dispatches": 2,
+ "job_sha": "a860d45da65c27348b9f3b4484605a945e1ddd8f",
+ "dispatches": 3,
  "source_summary": {
-  "min_height": 1080,
-  "max_zoom": 0.56,
+  "min_height": 1920,
+  "max_zoom": 1.0,
   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
-  "max_fill_zoom": 1.78,
+  "max_fill_zoom": 1.0,
   "lowbit_shots": 0
  },
  "quality": "base",
@@ -79,13 +91,12 @@
  "stage_minutes": {
   "queue": 0.03,
   "setup": 0.12,
-  "fetch": 0.18,
-  "shots": 0.11,
-  "checks": 0.3,
-  "render": 2.58,
-  "after": 0.62,
-  "upload": 0.05,
-  "job": 3.8
+  "fetch": 0.03,
+  "shots": 0.29,
+  "checks": 0.35,
+  "render": 3.92,
+  "after": 0.73,
+  "job": 5.32
  },
  "job_after_autofix": {
   "render_lane": "server",
@@ -98,17 +109,11 @@
   "audio_split": false,
   "speech_keep": false,
   "sfx_ok": "one uncut stretch, picture and sound from the same seconds",
-  "layout": "showcase",
-  "showcase_bg": "blur",
-  "showcase_fit": "full",
-  "showcase_rows": 3,
-  "head_size": 76,
   "person_photo": "none",
   "subject_person": null,
   "built_by": "production-2",
   "track_from_first_shot": true,
   "story_class": "trailer",
-  "showcase_reason": "the trailer itself at its own width, uncut (step 5B)",
   "name": "fortnite-lotr-shop-teaser-direct",
   "story": "2026-12-25-fortnite-lord-of-the-rings-shop-teaser",
   "game": "Fortnite",
@@ -244,7 +249,7 @@
    "sound": "the trailer's own",
    "shot": "one uncut stretch"
   },
-  "out": "cards/2026-12/fortnite-lotr-shop-teaser-direct-reel-v1.mp4",
+  "out": "cards/2026-12/fortnite-lotr-shop-teaser-direct-reel-v2.mp4",
   "text_fit": {
    "fitted": true,
    "result": "fallback"
@@ -252,7 +257,7 @@
   "stations": {
    "text_fit": {
     "result": "fallback",
-    "at": "2026-12-25T18:21:31Z",
+    "at": "2026-12-25T18:37:20Z",
     "what": "fallback: the fit left a line empty; the lines kept as written"
    }
   },
@@ -262,7 +267,18 @@
     "at": "2026-12-25T18:21:31Z",
     "what": "fallback: the fit left a line empty; the lines kept as written",
     "station": "text_fit"
+   },
+   {
+    "result": "fallback",
+    "at": "2026-12-25T18:37:20Z",
+    "what": "fallback: the fit left a line empty; the lines kept as written",
+    "station": "text_fit"
    }
-  ]
+  ],
+  "new_layout": false,
+  "rerender": {
+   "reason": "unclear_text",
+   "note": "v1 drew the 9:16 trailer as a small box; the publisher's vertical cut runs full screen as it is"
+  }
  }
 }
