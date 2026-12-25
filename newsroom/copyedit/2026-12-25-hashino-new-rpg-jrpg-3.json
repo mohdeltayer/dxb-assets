@@ -68,14 +68,51 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-25T13:20:39Z",
+   "by": "af611552c214cc695",
+   "hash_read": "1ce15851e7657fcb296ef19827bf7e7bd6cae6bd47ee7aaa35e33b00ceffa6a3",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "line1",
+     "text": "ويعدّ ألعاب الحاسب الأولى 1.0",
+     "why": "The source says early computer RPGs (初期のコンピュータRPG) are JRPG 1.0. The Arabic says the first computer games in general, dropping the genre."
+    },
+    {
+     "kind": "meaning",
+     "field": "spoken",
+     "text": "ويعدّ ألعاب الحاسب الأولى 1.0",
+     "why": "Same as line1: the source says early computer RPGs, not early computer games."
+    },
+    {
+     "kind": "meaning",
+     "field": "post_instagram",
+     "text": "يعدّ ألعاب الحاسب الأولى 1.0",
+     "why": "Same as line1: the source says early computer RPGs, not early computer games."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-25T13:20:58Z",
+   "by": "ab5db336ca1f43ad1",
+   "hash_read": "0e2e688775456c11418db976ee7235a8420d638a60c5db648b64dce57c857eee",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
  "event": "other",
  "approval": {
-  "id": "ce-9f9e9e025e45",
-  "hash": "9f9e9e025e453a316685cf3a1ce95472280dbe648bda0748f64b35db30c58ec0",
-  "at": "2026-12-25T13:11:33Z",
-  "by": "aa037971ad404e011",
-  "round": 2
+  "id": "ce-0e2e68877545",
+  "hash": "0e2e688775456c11418db976ee7235a8420d638a60c5db648b64dce57c857eee",
+  "at": "2026-12-25T13:20:58Z",
+  "by": "ab5db336ca1f43ad1",
+  "round": 4
  }
 }
