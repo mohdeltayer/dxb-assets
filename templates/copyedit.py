@@ -476,7 +476,7 @@ HOOK_FIRST_BRIEF = """
 
 HOOK-FIRST OPENING: this Reel opens on two texts, read before anything else. "hook_first_block" is alone on screen first
 and is the picture in the profile grid; "hook_first_line" appears under it. Read them together as one sentence: the block
-names the new thing in the story, the line gives its one fact. Judge them as strictly as the headline. It is a "meaning"
+names the new thing in the story, the line gives its one fact (it may be missing: then the block stands alone). Judge them as strictly as the headline. It is a "meaning"
 fault when the two together say something the source does not, or when a viewer could not tell which game it is about."""
 
 

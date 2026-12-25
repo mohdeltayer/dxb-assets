@@ -91,6 +91,7 @@ jobs:
             templates
             jobs
             newsroom/stories
+            ops
           clean: true
       - name: Claim (stand down when GitHub already took this render)
         id: claim
@@ -121,6 +122,7 @@ jobs:
             templates
             jobs
             newsroom/stories
+            ops
       - name: Standby (on lane server, wait 25 s for the server to start)
         id: standby
         env:
