@@ -14502,11 +14502,15 @@
    "quick": {
     "slot": "2026-12-25T16:45:00+04:00",
     "state": "scheduled"
+   },
+   "reel": {
+    "slot": "2026-12-25T18:10:00+04:00",
+    "state": "scheduled"
    }
   },
-  "note": "quick scheduled for 2026-12-25T16:45:00+04:00 (was: building)",
-  "since": "2026-12-25T12:12:10Z",
-  "slot": "2026-12-25T16:45:00+04:00",
+  "note": "reel scheduled for 2026-12-25T18:10:00+04:00",
+  "since": "2026-12-25T12:51:08Z",
+  "slot": "2026-12-25T18:10:00+04:00",
   "state": "scheduled"
  },
  "2026-12-25-helles-undersea-city-switch-jan-7": {
@@ -14614,12 +14618,12 @@
    },
    {
     "kind": "reel",
-    "published_at": "2026-12-25T11:48:43Z"
+    "published_at": "2026-12-25T12:50:06Z"
    }
   ],
   "published_at": "2026-12-25T10:25:01Z",
   "quick_at": "2026-12-25T10:25:01Z",
-  "reel_at": "2026-12-25T11:48:43Z",
+  "reel_at": "2026-12-25T12:50:06Z",
   "since": "2026-12-25T11:15:37Z",
   "slot": "2026-12-25T11:15:00Z",
   "state": "published",
@@ -14840,7 +14844,8 @@
    },
    "reel": {
     "slot": "2026-12-25T12:45:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": "2026-12-25T15:27:00+04:00",
@@ -14848,7 +14853,7 @@
     "via": "buffer"
    }
   },
-  "note": "quick live 2026-12-25T11:27:00Z; Reel owed (was: scheduled)",
+  "note": "reel live 2026-12-25T12:45:00Z (was: quick_out)",
   "published": [
    {
     "kind": "quick",
@@ -14859,13 +14864,18 @@
     "kind": "story",
     "published_at": "2026-12-25T11:27:00Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-25T12:51:14Z"
    }
   ],
   "published_at": "2026-12-25T11:27:00Z",
   "quick_at": "2026-12-25T11:27:00Z",
-  "since": "2026-12-25T11:27:00Z",
+  "reel_at": "2026-12-25T12:51:14Z",
+  "since": "2026-12-25T12:45:00Z",
   "slot": "2026-12-25T12:45:00Z",
-  "state": "quick_out",
+  "state": "published",
   "story_at": "2026-12-25T11:27:00Z"
  },
  "2026-12-25-sonic-frontiers-kishimoto-series-end-calls": {
@@ -14878,22 +14888,28 @@
    },
    "reel": {
     "slot": "2026-12-25T12:15:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick live 2026-12-25T11:47:00Z; Reel owed (was: scheduled)",
+  "note": "reel live 2026-12-25T12:15:00Z (was: quick_out)",
   "published": [
    {
     "kind": "quick",
     "published_at": "2026-12-25T11:47:00Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-25T12:50:06Z"
    }
   ],
   "published_at": "2026-12-25T11:47:00Z",
   "quick_at": "2026-12-25T11:47:00Z",
-  "since": "2026-12-25T11:47:00Z",
+  "reel_at": "2026-12-25T12:50:06Z",
+  "since": "2026-12-25T12:15:00Z",
   "slot": "2026-12-25T12:15:00Z",
-  "state": "quick_out"
+  "state": "published"
  },
  "2026-12-25-starward-nanoha-collaboration-xbox": {
   "commission": "reel",
