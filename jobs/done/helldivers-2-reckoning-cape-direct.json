@@ -22,7 +22,7 @@
  "name": "helldivers-2-reckoning-cape-direct",
  "story": "2026-12-22-helldivers-2-season-greetings-roadmap",
  "footage_source": "steam:553850",
- "out": "cards/2026-12/helldivers-2-reckoning-cape-direct-reel-v1.mp4",
+ "out": "cards/2026-12/helldivers-2-reckoning-cape-direct-reel-v2.mp4",
  "footage": [
   {
    "file": "hd-devoid.mp4",
@@ -33,8 +33,8 @@
    "own_trailer": false
   },
   {
-   "file": "hd-cape.png",
-   "url": "https://clan.akamai.steamstatic.com/images/44156989/3bfdfed2890b0ab66a201bc4ef55f477b91f374d.png",
+   "file": "hd-cape-portrait.jpg",
+   "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/03fa6a04d9575c095f98bb7acdcc5adbf56e14a8/live/2026-12-25/hd-cape-portrait.jpg",
    "kind": "keyart",
    "subject": true,
    "credit": "صورة رسمية من Steam"
@@ -47,7 +47,7 @@
  ],
  "shots": [
   [
-   "hd-cape.png",
+   "hd-cape-portrait.jpg",
    0.0,
    4.6,
    0.5
@@ -140,7 +140,13 @@
  "date": "2026-12-25",
  "art_subject": "event",
  "opener": {
-  "auto": true
+  "auto": true,
+  "cover_at": [
+   [
+    "hd-cape-portrait.jpg",
+    0.0
+   ]
+  ]
  },
  "game_footage": false,
  "bed_reason": "an in-game event explainer over official stills and short gameplay; our bed",
@@ -178,7 +184,7 @@
  ],
  "frame_ok": [
   [
-   "hd-cape.png",
+   "hd-cape-portrait.jpg",
    0.0,
    "showcase layout shows the whole frame"
   ],
@@ -200,7 +206,7 @@
  ],
  "letterbox_ok": [
   [
-   "hd-cape.png",
+   "hd-cape-portrait.jpg",
    0.0,
    "the picture shown whole"
   ],
@@ -258,7 +264,7 @@
     "how": "dated url"
    },
    {
-    "file": "hd-cape.png",
+    "file": "hd-cape-portrait.jpg",
     "kind": "keyart",
     "date": "2026-12-22",
     "how": "last-modified"
@@ -273,5 +279,9 @@
   "latest_release": "2024-02-08",
   "actions": [],
   "secs": 0.3
+ },
+ "rerender": {
+  "reason": "cover",
+  "note": "cover crop showed only the floor; portrait crop of the cape picture"
  }
 }
