@@ -25,7 +25,6 @@ FEET = (1470, 1330, 1190, 1050, 910, 770)    # the block's lowest edge, low firs
 SPREAD, TOP = 10, 26                          # frames across each trailer; pictures read at most
 GRID = (240 / 1920, 1680 / 1920)              # the 3:4 tile inside the 9:16 frame
 DARK, BRIGHT = 46, 205
-NAMED_OK = 12.0                               # the named picture stands from this score up
 ZOOMS = ((1.0, 0.3), (1.25, 0.0), (1.25, 1.0), (1.5, 0.0), (1.5, 1.0))   # crop: enlarged by, top (0) or foot (1) kept
 ART = ('key art', 'story image', 'event art', 'person photo')
 SURE = 0.45                                   # a figure read weaker than this is smoke or scenery
@@ -216,13 +215,20 @@ def judge(c, places, W, H, used=()):
         if cut:
             s -= 22
             why.append('a face cut by the edge')
+            if not big:                                     # a head over the top edge still sits in the middle, not at the side
+                b = max(cut, key=lambda b: (b[2] - b[0]) * (b[3] - b[1]))
+                s -= 12 * (1 - _over(b, (0, b[1], W, b[3]))) + 10 * abs((b[0] + b[2]) / 2 / W - 0.5)
         ps = [b for b in map(px, people) if inside(b)]
         tall = [b for b in ps if b[3] - b[1] >= 0.2 * H]
         if tall and not big:
             keep = max(_over(b, (0, gy0, W, gy1)) for b in tall)
             s += 16 * keep
-            figure = keep >= 0.7
+            figure = keep >= 0.7 or max(_over((0, gy0, W, gy1), b) for b in tall) >= 0.35      # or it fills the tile
             why.append(f'a character ({keep:.0%} in the tile)')
+        main = max(map(px, people), key=lambda b: (b[2] - b[0]) * (b[3] - b[1]), default=None)
+        if main and not big and main[3] - main[1] >= 0.4 * H and _over(main, (0, main[1], W, main[3])) < 0.5:
+            s -= 30                                         # never slide off the character to spare the top of a head
+            why.append('the character is left out')
         ts = [b for b in map(px, texts) if b[2] > 0 and b[0] < W and b[3] > 0 and b[1] < H and b[2] - b[0] >= 0.05 * W]
         share = sum((min(W, b[2]) - max(0, b[0])) * (min(H, b[3]) - max(0, b[1])) for b in ts) / (W * (gy1 - gy0))
         title = share >= BIG_TITLE
@@ -358,10 +364,10 @@ def pick(job, upath, tmp, resolved=None):
         print(f"hook first: {r[1]:6.1f} {r[0]['kind']} {r[0].get('file') or os.path.basename(r[0]['path'])} "
               f"{'' if r[0]['t'] is None else '%.1f s ' % r[0]['t']}focus {r[2]:.2f} foot {r[3]}: {', '.join(r[4]) or 'no subject read'}",
               flush=True)
-    own = next((r for r in sorted(rows, key=lambda r: -r[1]) if r[0]['tier'] == 0 and not r[5]['title'] and not r[5]['covers']
-                and not r[5].get('used') and (r[1] >= NAMED_OK or r[1] >= rows[0][1] - 14)), None)
-    if own and not own[5]['figure'] and not (job.get('opener') or {}).get('cover_fixed'):    # an official picture with a
-        better = next((r for r in rows if r[5]['figure'] and not r[5]['title'] and not r[5]['covers'] and not r[5].get('used')
+    fixed = bool((job.get('opener') or {}).get('cover_fixed'))
+    own = next((r for r in rows if r[0]['tier'] == 0 and (fixed or not (r[5]['title'] or r[5]['covers'] or r[5].get('used')))), None)
+    if own and not own[5]['figure'] and not fixed:                                           # an official picture with a
+        better = next((r for r in rows if r[0]['tier'] == 1 and r[0].get('file') != own[0].get('file') and r[5]['figure'] and not r[5]['title'] and not r[5]['covers'] and not r[5].get('used')
                        and r[1] >= own[1] + 12), None)      # clear character goes before a named one without ("cover_fixed" keeps it)
         if better:
             print('hook first: the named picture shows no character we can read; one that does takes its place', flush=True)
