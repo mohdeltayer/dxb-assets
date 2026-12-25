@@ -19,14 +19,38 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-25T04:29:35Z",
+   "by": "sonnet-reader-metro-3",
+   "hash_read": "cf867f539e9d4373cfa2f874a4e6573ecdbbc4f1b0debe2abc7520d5f8c362b1",
+   "claims": 10,
+   "mechanical_fixed": [
+    {
+     "field": "post_instagram",
+     "from": "صفحتها هناك",
+     "to": "صفحتها على Steam"
+    }
+   ],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-25T04:29:52Z",
+   "by": "sonnet-reader-metro-4",
+   "hash_read": "cf867f539e9d4373cfa2f874a4e6573ecdbbc4f1b0debe2abc7520d5f8c362b1",
+   "claims": 10,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
  "approval": {
-  "id": "ce-5ed0ff371a4c",
-  "hash": "5ed0ff371a4cd74524e19309ab4026c517487faacc8c71805410b360ea469565",
-  "at": "2026-12-25T04:20:53Z",
-  "by": "sonnet-reader-metro-2",
-  "round": 2
+  "id": "ce-cf867f539e9d",
+  "hash": "cf867f539e9d4373cfa2f874a4e6573ecdbbc4f1b0debe2abc7520d5f8c362b1",
+  "at": "2026-12-25T04:29:52Z",
+  "by": "sonnet-reader-metro-4",
+  "round": 4
  },
  "event": "other"
 }
