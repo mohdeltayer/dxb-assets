@@ -21,7 +21,7 @@
  "name": "fable-fulton-break-systems-direct",
  "story": "2026-12-25-fable-fulton-players-break-systems",
  "footage_source": "steam:2769570",
- "out": "cards/2026-12/fable-fulton-break-systems-direct-reel-v1.mp4",
+ "out": "cards/2026-12/fable-fulton-break-systems-direct-reel-v2.mp4",
  "footage": [
   {
    "file": "fable-fulton-break-systems-direct-trailer.mp4",
@@ -35,9 +35,7 @@
   {
    "file": "fable-fulton-break-systems-direct-ss7.jpg",
    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2769570/10b600c2b5850721d6aae34f269635edeb27e3b8/ss_10b600c2b5850721d6aae34f269635edeb27e3b8.1920x1080.jpg?t=1796847027",
-   "note": "official Steam screenshot",
-   "kind": "keyart",
-   "subject": true
+   "note": "official Steam screenshot"
   },
   {
    "file": "fable-fulton-break-systems-direct-ss4.jpg",
@@ -47,12 +45,9 @@
   {
    "file": "fable-fulton-break-systems-direct-ss11.jpg",
    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2769570/89129eb9fa2d31ba69286769798b136a89a02464/ss_89129eb9fa2d31ba69286769798b136a89a02464.1920x1080.jpg?t=1796847027",
-   "note": "official Steam screenshot"
-  },
-  {
-   "file": "fable-fulton-break-systems-direct-ss6.jpg",
-   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2769570/cf41fdacb3efa7b26611a13d048100fa5e00ce87/ss_cf41fdacb3efa7b26611a13d048100fa5e00ce87.1920x1080.jpg?t=1796847027",
-   "note": "official Steam screenshot"
+   "note": "official Steam screenshot",
+   "kind": "keyart",
+   "subject": true
   },
   {
    "file": "fable-fulton-break-systems-direct-ss9.jpg",
@@ -106,18 +101,12 @@
    null,
    2.2,
    0.7
-  ],
-  [
-   "fable-fulton-break-systems-direct-ss6.jpg",
-   null,
-   2.4,
-   0.6
   ]
  ],
  "lines": [
   [
    0,
-   6,
+   5,
    [
     [
      "يرى رالف فولتون أن المواقف\nغير المنطقية مضحكة، وأن منع كل\nتلاعب قد يحرم اللاعبين من المفاجآت.",
@@ -131,7 +120,7 @@
  "credits": [
   [
    0,
-   6,
+   5,
    "المصدر: حوار مع موقع GamesRadar، بحسب Saudi Gamer",
    {
     "size": 36,
@@ -159,7 +148,7 @@
   "cover_fixed": true,
   "cover_at": [
    [
-    "fable-fulton-break-systems-direct-ss7.jpg",
+    "fable-fulton-break-systems-direct-ss11.jpg",
     0
    ]
   ]
@@ -172,7 +161,7 @@
  },
  "decision_log": {
   "new": "Playground's Ralph Fulton says they will not close every way to play with Fable's systems",
-  "cover": "(d) official Steam screenshot: the giant Fable chicken facing the hero",
+  "cover": "(d) official Steam screenshot: a Fable character facing the camera, whole and lit",
   "shots": "two stretches of the official showcase trailer and official Steam screenshots",
   "sound": "our bed"
  },
@@ -300,5 +289,9 @@
   "latest_release": "2027-02-23",
   "actions": [],
   "secs": 0.5
+ },
+ "rerender": {
+  "reason": "cover",
+  "note": "v1 opened on a background child instead of the named picture"
  }
 }
