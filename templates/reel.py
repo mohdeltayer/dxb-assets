@@ -344,6 +344,9 @@ def head_layer(headline, label, path, source, date, country=None, hs=HEAD_SIZE, 
                 hl = L                     # the balanced width would open a line on Latin: keep the full width
     rtl_starts(G._wrap(probe, headline, f, W - hl - R), 'headline')
     chip = SK.chip(skin) if skin else G._ACC if vivid else None
+    if label:                              # the chip says how sure the news is, over theme and kit (certainty.py, 25 Dec 2026)
+        import certainty as CT
+        chip = CT.chip_colour(label, chip)
     acc = SK.load(skin)['accent'] if skin else G._ACC
     end = G._head(probe, headline, HEAD_TOP, label, country, hs, hst, right=R, left=hl, chip_size=CHIP_SIZE)
     meta_y = end + 30

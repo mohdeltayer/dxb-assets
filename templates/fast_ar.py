@@ -60,6 +60,8 @@ PICKS = ('عاجل', 'جديد', 'رسمي', 'تقرير', 'تسريب', 'شائ
 #: Chip for kind:evergreen pieces (Mohammad, 9 Nov 2026, after the Elden Ring Arabic-support comment 'من زمان تدعم'): an evergreen piece never wears
 #: جديد, رسمي or متوفر الآن. دليل (a guide) and, for Arabic-support stories, the country-style plate بالعربية.
 EVERGREEN = ('دليل',)
+#: The kind-of-news words added on 25 Dec 2026 (certainty.py): the chip's word is the kind, its colour how sure it is.
+KIND_PICKS = ('موعد الإصدار', 'تحديث', 'أرقام', 'حوار', 'التقييمات', 'فعالية', 'في مثل هذا اليوم', 'رأي')
 ALTERNATIVES = ('الآن', 'وصل للتو', 'حسب تقارير', 'إشاعة', 'أول نظرة',
                 'متاح الآن', 'صدر', 'مؤجل', 'سعر', 'تجربة')
 
@@ -111,10 +113,10 @@ def _chip(d, text, x_right, fill, ink):
     return x0
 
 
-def _chips(d, label, country):
+def _chips(d, label, country, fill=None):
     x = fast.W - fast.M
     if label:
-        x = _chip(d, label, x, AZURE, GROUND) - 16
+        x = _chip(d, label, x, fill or AZURE, GROUND) - 16
     if country:
         _chip(d, country, x, INDIGO, INK)
 
@@ -202,8 +204,8 @@ def _subtitle_png(text, path, bottom=None):
 
 def fast_ar(media, date, source, out, label=None, country=None, theme='cold',
             crop=False, video=None, clip_start=0, clip_seconds=8, audio=True,
-            animate=0, subtitles=(), sub_bottom=None):
-    """`date` in the English form ('26 Sep 2026'); `source` in both forms,
+            animate=0, subtitles=(), sub_bottom=None, chip_fill=None):
+    """`chip_fill`: the label chip's colour (certainty.py), azure without it. `date` in the English form ('26 Sep 2026'); `source` in both forms,
     'فاميتسو (Famitsu)', which falls back to the Arabic when too wide; `theme` one of THEMES, chosen per story
     like DXB-KNIGHT's accent. `animate=6` writes a still card whose footer
     lines drift, as a seamless 6 second MP4 loop. `subtitles` is a list of
@@ -216,8 +218,8 @@ def fast_ar(media, date, source, out, label=None, country=None, theme='cold',
         if video:
             raise ValueError('animate is for still cards; a clip already moves')
         return _animated(media, date, source, out, label, country, theme, crop,
-                         seed, animate)
-    if label and label not in PICKS + ALTERNATIVES + EVERGREEN:
+                         seed, animate, chip_fill)
+    if label and label not in PICKS + ALTERNATIVES + EVERGREEN + KIND_PICKS:
         raise ValueError(f'"{label}" is not an Arabic fast chip: {"، ".join(PICKS)}')
     if country and country not in COUNTRIES:
         raise ValueError(f'"{country}" is not a country chip: {"، ".join(COUNTRIES)}')
@@ -228,18 +230,18 @@ def fast_ar(media, date, source, out, label=None, country=None, theme='cold',
              for i, (st, en, t) in enumerate(subtitles)]
     return fast.compose(media, out, GROUND,
                         lambda im: _footer(im, source, date, theme, seed),
-                        lambda d: _chips(d, label, country),
+                        lambda d: _chips(d, label, country, chip_fill),
                         crop, video, clip_start, clip_seconds, audio, timed)
 
 
 def _animated(media, date, source, out, label, country, theme, crop, seed, seconds,
-              fps=30):
+              chip_fill=None, fps=30):
     if not out.lower().endswith('.mp4'):
         raise ValueError('an animated card must be written to a .mp4 path')
     W, H = fast.W, fast.H
     base = Image.new('RGB', (W, H), GROUND)
     base.paste(fast._still(media, (0, 0, 0), crop), (0, 0))
-    _chips(ImageDraw.Draw(base), label, country)
+    _chips(ImageDraw.Draw(base), label, country, chip_fill)
     n = int(seconds * fps)
     cmd = ['ffmpeg', '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24',
            '-s', f'{W}x{H}', '-r', str(fps), '-i', '-', '-c:v', 'libx264',

@@ -29,7 +29,8 @@ CARD_SECS = 3.0
 CARD_LED = ('numbers', 'explainer', 'quote', 'edition', 'list', 'reviewscores')
 WITH_CARD = ('clipcard',) + CARD_LED
 LABEL = {'launch': 'متوفر الآن', 'delay': 'تأجيل', 'price': 'السعر', 'report': 'تقرير', 'leak': 'تسريب',
-         'rumour': 'شائعة', 'reviews': 'التقييمات', 'results': 'أرقام', 'update': 'تحديث'}
+         'rumour': 'شائعة', 'reviews': 'التقييمات', 'results': 'أرقام', 'update': 'تحديث',
+         'date': 'موعد الإصدار', 'interview': 'حوار', 'event': 'فعالية', 'numbers': 'أرقام', 'sales': 'أرقام'}
 TODO = 'TODO'
 HOOK_SECS = 3.5          # the first shot holds the headline: line 1 enters after textrules.HEAD_CLEAR (15 Nov 2026)
 

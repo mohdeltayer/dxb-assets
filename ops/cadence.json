@@ -72,6 +72,8 @@
  "no_drop_on_age": true,
  "no_drop_on_age_note": "Mohammad, 13 Dec 2026: age picks the line (stills at 6 h left, the roundup tray at 3 h, a quick post at 1 h or past), never discards a story captured inside its 24 hours; templates/agelane.py. Off: the 24-hour drop as before.",
  "stations_keysless_note": "Mohammad, 13 Dec 2026 ('the keys are the last part'): capture and final file run on the server; score, route, template, brief, facts, picture and publish_check are run by the session (templates/keysless.py judge/log) until the model and posting keys arrive, then move to the server unchanged.",
+ "colour_by_certainty": true,
+ "colour_by_certainty_note": "25 Dec 2026 (Mohammad, card adv-20261225-to-p1-hook-colour-by-label): true makes the colour of the hook block and chip say how sure the news is (confirmed blue, reported amber, unverified periwinkle, ours green, breaking crimson) and the label word say the kind of news (templates/certainty.py), on Reels, quick images, Story cards and roundup cards; the label checks follow it. false: the colours and label checks of before.",
  "cover_hook_first": true,
  "cover_hook_first_note": "25 Dec 2026 (Mohammad, card adv-20261225-to-p1-hookfirst-default): true makes every Reel open hook-first (templates/hookfirst.py, templates/hookpick.py): the picture with one block, then the line; the old still cover is never used. false: the undo, every Reel gets the old cover again and \"hook_first\" in a job is ignored. The look is frozen: no change to the opening without a card Mohammad approves.",
  "cover_one_pattern": true,

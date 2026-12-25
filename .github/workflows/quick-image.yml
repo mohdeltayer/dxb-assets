@@ -28,6 +28,10 @@ on:
       name:
         description: 'Output name: the story id, lower case, letters digits and dashes'
         required: true
+      certainty:
+        description: 'How sure the news is: confirmed, reported, unverified, ours or breaking (the colour of the rule)'
+        required: false
+        default: ''
 
 concurrency:
   group: quick-image-${{ inputs.name }}
@@ -43,6 +47,7 @@ jobs:
       IMG_SOURCE: ${{ inputs.source }}
       IMG_DATE: ${{ inputs.date }}
       IMG_NAME: ${{ inputs.name }}
+      IMG_SURE: ${{ inputs.certainty }}
     steps:
       - name: Guard
         run: |
@@ -50,12 +55,14 @@ jobs:
           printf '%s' "$IMG_NAME" | grep -Eq '^[a-z0-9][a-z0-9-]{2,120}$' || { echo "name: lower case letters, digits and dashes"; exit 1; }
           printf '%s' "$IMG_URL" | grep -Eq '^https://[^[:space:]]+$' || { echo "url: one https link"; exit 1; }
           [ "${#IMG_SOURCE}" -le 120 ] && [ "${#IMG_DATE}" -le 40 ] || { echo "source or date too long"; exit 1; }
+          case "$IMG_SURE" in ''|confirmed|reported|unverified|ours|breaking) ;; *) echo "certainty: confirmed, reported, unverified, ours or breaking"; exit 1;; esac
       - uses: actions/checkout@v5
         with:
           fetch-depth: 1
           filter: blob:none
           sparse-checkout: |
             templates/quickmark.py
+            templates/certainty.py
             templates/digi-mark.jpg
             ops/cadence.json
           sparse-checkout-cone-mode: false
@@ -83,7 +90,7 @@ jobs:
           month=$(date -u +%Y-%m)
           mkdir -p "$RUNNER_TEMP/out/cards/quick/$month"
           out="cards/quick/$month/$IMG_NAME.jpg"
-          timeout 100 python templates/quickmark.py "$IMG_URL" --source "$IMG_SOURCE" --date "$IMG_DATE" \
+          timeout 100 python templates/quickmark.py "$IMG_URL" --source "$IMG_SOURCE" --date "$IMG_DATE" --certainty "$IMG_SURE" \
             --out "$RUNNER_TEMP/out/$out" --json "$RUNNER_TEMP/mark.json"
           echo "OUT=$out" >> "$GITHUB_ENV"
       - name: Commit

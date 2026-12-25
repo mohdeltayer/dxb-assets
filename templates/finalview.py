@@ -188,7 +188,9 @@ def spoken_words(job):
 
 
 def chips_in(text):
-    return [c for c in CE.CHIPS if c in (text or '')]
+    import certainty as CT
+    more = tuple(c for c in CT.KIND_WORDS if c not in CE.CHIPS) if CT.on() else ()
+    return [c for c in CE.CHIPS + more if c in (text or '')]
 
 
 BURNT = re.compile(r'\b[a-z]{2,}(?:[ ,.\'!?]+[a-z]{2,}){4,}')   # five or more English words in a row
@@ -208,6 +210,7 @@ def readback(ref, file=None, outdir=None, root=ROOT):
     src = ST.text_of(ST.get(sid, root=root))
     flags = []
     cover = reads[0]['ocr'] if reads else ''
+    import certainty as CT
     on_cover = chips_in(cover)
     ev = CE.event_type(src, {'cover': cover, **caps}, story)
     for ch in on_cover or chips_in(' '.join(r['ocr'] for r in reads[:3])):
@@ -216,8 +219,9 @@ def readback(ref, file=None, outdir=None, root=ROOT):
             flags.append({'kind': 'label', 'where': 'cover', 'text': ch,
                           'why': f'the chip read on the Reel is «{ch}» on a {ev} story'})
     for k, v in caps.items():
-        m = re.match(r'\s*([^\s:]+)\s*:', v)
-        if m and m.group(1) in CE.CHIPS and on_cover and m.group(1) not in on_cover:
+        m = CT.OPENING.match(v) if CT.on() else re.match(r'\s*([^\s:]+)\s*:', v)
+        if m and (CT.on() or m.group(1) in CE.CHIPS) and on_cover and m.group(1) not in on_cover and \
+                not (CT.on() and CT.opens_right(m.group(1), None, CT.derive(job or {}, story or {}))):
             flags.append({'kind': 'caption', 'where': k, 'text': m.group(1),
                           'why': f'the {k} caption opens on «{m.group(1)}» but the Reel shows «{on_cover[0]}»'})
     # numbers on screen are read by the viewer on the frames: OCR misreads digits too often to flag them (14 Dec 2026)
@@ -272,7 +276,9 @@ Ask: "As an ordinary Arabic viewer seeing this for the first time, what would I 
 support it?" Check: the label (chip) fits («حوار» only for an interview; a closure, layoffs or shutdown take «تقرير» or
 «رسمي»; «رسمي» only when the company itself confirms), every number and name on screen matches the source, the cover and
 the footage show the right game (not another game, not an unrelated person), nothing graphic, the text is readable, and
-each caption says the same thing as the Reel. "blocking" is what would make a first-time viewer believe something the
+each caption says the same thing as the Reel. The chip's word is the kind of news (متوفر الآن، تأجيل، أرقام ...) and its
+colour how sure it is: blue confirmed, amber reported by an outlet, periwinkle rumour or leak, green our own compiled
+piece, crimson breaking; a colour surer than the source is a fault. "blocking" is what would make a first-time viewer believe something the
 source does not support, another game's or the wrong subject's pictures, a broken or empty frame, unreadable text;
 anything else is "minor" (it never stops the Reel). Common background the source does not contradict (a club's country)
 is minor. You fix nothing. Confirm or clear each CODE FLAG (OCR can misread).

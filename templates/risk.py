@@ -109,6 +109,9 @@ def classify(sid, root=ROOT):
     lab = (t.get('label_on_screen') or t.get('label') or '')
     if lab in ('تسريب', 'شائعة'):
         return 'risky', f'label «{lab}»'
+    import certainty as CT
+    if CT.on() and CT.derive(job or {}, story or {}) == 'unverified':   # a leak under a kind label (25 Dec 2026)
+        return 'risky', f'a rumour or leak (label «{lab}»)'
     for why, pat in RISKY:
         m = pat.search(words) or pat.search(src)
         if m:

@@ -53,6 +53,18 @@ Never louder than the source. عاجل is rare (once or twice a week at most); m
 breaking lane. When in doubt, publish with the honest label; what the text states stays verified. [Speculation for
 reach; When in doubt]
 
+**Colour and label are two signals** (Mohammad, 25 Dec 2026; `templates/certainty.py`; switch `colour_by_certainty` in
+`ops/cadence.json`, false returns the colours and checks of before). The COLOUR of the hook block and the chip says how
+sure the news is, the job, story or slip field `"certainty"`: `confirmed` azure (the company or a primary says it),
+`reported` amber (a credible outlet, not confirmed), `unverified` periwinkle (rumour or leak), `ours` green (what we
+compile: guides, lists, weekly episodes, on this day, recaps), `breaking` crimson. The LABEL says the kind of news, the
+most specific that fits: متوفر الآن، موعد الإصدار، تأجيل، السعر، تحديث، نظرة أولى، أرقام، حوار، التقييمات، فعالية، دليل، في مثل هذا
+اليوم، رأي، جديد. رسمي، تقرير، شائعة and تسريب are the label only when no kind fits. An outlet reports a delay: «تأجيل» in
+amber, and the text still names the outlet and says «لم تؤكد [الشركة] الخبر بعد». Without the field it is read off the
+label and the sources (outlets only = reported). One story, one label and one colour on every surface. The slip check and
+the copy edit refuse رسمي or تقرير on a story of kind delay, price, numbers, interview, reviews, update or out now.
+Published posts are never rebuilt for this.
+
 **What counts as a source** (9 Nov, r4). A primary is the company's site or store page, its official YouTube or X post
 (an official video is a primary for what it shows and says), a press wire or a filing. One credible outlet is a source
 (تقرير). The scout searches for each story itself; a newsroom front page that does not show it proves nothing. A lead is

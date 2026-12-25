@@ -126,6 +126,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 import cards as C, reel, numgfx as NG, trailer, decodecheck as DC, cardgfx as CG, breaking as BK   # noqa: E402
+import certainty       # noqa: E402  how sure the news is: the block and chip colour (25 Dec 2026)
 import showbox as SB   # noqa: E402  our cards and the person plate in the 16:9 window (2 Dec 2026)
 
 UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36'
@@ -893,6 +894,8 @@ def piece_label(job):
     «التقييمات», never «تقرير» (the Rayman Legends Retold reviews Reel went out as a numbers Reel chipped «تقرير»).
     Breaking (عاجل) is never changed. Returns the label applied, or None."""
     if job.get('label') in ('عاجل', 'التقييمات', 'حوار'):
+        return None
+    if certainty.on() and job.get('label') in certainty.KIND_WORDS:   # the desk's own kind word stands (25 Dec 2026)
         return None
     chip = 'التقييمات' if is_review(job) else 'حوار' if is_interview(job) else None   # حوار: the INTERVIEW chip
     if not chip:
@@ -3806,6 +3809,7 @@ def cover_only_run(job):
         job['opener'] = {'auto': True}
     cover_first(job)
     SG_.guarded('chip', piece_label, job)
+    SG_.guarded('certainty', certainty.settle, job)
     job['jingle'] = OP.flavour(job)
     for item in job.get('footage', []):
         SG_.guarded('fetch', fetch, item)
@@ -3907,6 +3911,7 @@ def run(job, draft=False):
         SG_.guarded('new layout', default_layout, job)   # the new default layout on every lane (2 Dec 2026)
     cover_first(job)                            # rule 1 of the one cover pattern (switch; off: nothing)
     SG_.guarded('chip', piece_label, job)        # the chip matches the kind of piece (2 Dec 2026)
+    SG_.guarded('certainty', certainty.settle, job)   # and its colour says how sure the news is (25 Dec 2026)
     if job.get('opener') and not draft:          # one flavour per Reel: opening jingle, bed and end card (2 Dec 2026)
         import opener as OP_
         job['jingle'] = job['sound'] = OP_.flavour(job)

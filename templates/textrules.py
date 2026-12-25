@@ -664,7 +664,8 @@ def latin_unknown_names(text, table):
     return ''.join(out), done, left
 
 
-CHIP_WORDS = ('تقرير', 'رسمي', 'حصري', 'عاجل', 'شائعة', 'تسريب', 'جديد', 'تحديث', 'تأجيل')
+CHIP_WORDS = ('تقرير', 'رسمي', 'حصري', 'عاجل', 'شائعة', 'تسريب', 'جديد', 'تحديث', 'تأجيل',
+              'السعر', 'أرقام', 'التقييمات')
 
 
 def headline_without_chip(job):

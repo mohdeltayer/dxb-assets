@@ -97,8 +97,19 @@ as any change to a rule (Mohammad, 13 Oct 2026, review priority 1).
   how-to, no tool links, never the leaked or extracted material (not even
   blurred); our channel bed by default; official footage only; the director
   checks all four. ("Legal, piracy, hacking and leak-enforcement stories")
-- **Chip ladder:** رسمي / تقرير / تسريب / شائعة, with جديد for most news and
-  عاجل rarely.
+- **Colour and label** (Mohammad, 25 Dec 2026): the colour of the hook block and
+  chip says how sure the news is, the word says what kind it is.
+  - Colour: confirmed azure, reported amber, unverified (rumour, leak)
+    periwinkle, ours (guides, lists, weekly episodes) green, breaking crimson.
+    Never pink. If it does not read on a picture, darken the shade behind it;
+    never change the colour.
+  - Word: the most specific kind (متوفر الآن، موعد الإصدار، تأجيل، السعر، تحديث،
+    نظرة أولى، أرقام، حوار، التقييمات، فعالية، دليل، في مثل هذا اليوم، رأي، جديد);
+    رسمي / تقرير / تسريب / شائعة only when no kind fits; عاجل rarely.
+  - The same word and colour on every surface; the rest of the look keeps its
+    theme. The wave lines and credit rule do not change.
+- **Chip ladder** (now the colour, and the word when no kind fits):
+  رسمي / تقرير / تسريب / شائعة.
   - The chip matches the weakest claim, and the headline is never louder
     than the source.
   - Rumours and leaks are welcome when labelled; harmful or explicit

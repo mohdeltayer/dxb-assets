@@ -67,6 +67,8 @@ import os
 import pathlib
 import sys
 
+import certainty as CT
+
 REPO = pathlib.Path(__file__).resolve().parent.parent
 STORIES = REPO / 'newsroom' / 'stories'
 MIN_LINES = 8
@@ -185,7 +187,8 @@ def _words(t):
 
 def report_angle_problems(job, story):
     """adv-20261107-context-in-reports: a تقرير or تسريب needs a real 'why now' and 'what it means for players'."""
-    if str(job.get('label') or '').strip() not in REPORT_CHIPS:
+    lab = str(job.get('label') or '').strip()
+    if lab not in REPORT_CHIPS and not (CT.on() and lab in CT.FACT_LABELS and CT.unsure(job, story)):
         return []
     angle = story.get('angle') if isinstance(story.get('angle'), dict) else None
     angle = angle or (job.get('angle') if isinstance(job.get('angle'), dict) else {})
@@ -447,6 +450,9 @@ def problems(path, job):
             if s.get('source_type') and s.get('source_type') not in ('primary', 'secondary'):
                 out.append('story file: "source_type" must be primary or secondary')
             out += report_angle_problems(job, s)
+            bad = CT.label_problem(job.get('label'), job, s)
+            if bad:
+                out.append(bad)
             out += person_problems(job, s)
             fo = str(s.get('footage') or '').strip().lower()
             if fo.startswith('stills') and len(fo) < 20:

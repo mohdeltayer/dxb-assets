@@ -42,6 +42,7 @@ import time
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
+import certainty as CT                           # noqa: E402  colour = how sure, label = kind of news (25 Dec 2026)
 import sourcetext as ST                          # noqa: E402
 
 UTC = dt.timezone.utc
@@ -172,6 +173,9 @@ def texts(job, story):
             t[f'story_{k}'] = sc[k].replace('\n', ' ')
     if 'label' not in t and (story or {}).get('label'):
         t['label'] = story['label']
+    sure = CT.stated(job, story) if CT.on() else None   # only when written: older approvals keep their hash
+    if sure:
+        t['certainty'] = sure
     shown = shown_label(job) if job else None      # the chip the render will draw (render_job.piece_label)
     if shown and shown != t.get('label'):
         t['label_on_screen'] = shown
@@ -340,18 +344,21 @@ def caption_labels(t):
         if reel and k in ('post_x', 'post_threads', 'post_quick_x', 'post_quick_threads'):
             continue                               # the quick posts are already live with their own label
         if k.startswith('post_'):
-            m = re.match(r'\s*([^\s:]+(?:\s+الآن)?)\s*:', v)
-            if m and m.group(1) in CHIPS:
+            m = CT.OPENING.match(v) if CT.on() else re.match(r'\s*([^\s:]+(?:\s+الآن)?)\s*:', v)
+            if m and (CT.on() or m.group(1) in CHIPS):
                 out[k] = m.group(1)
     return out
 
 
-def label_faults(t, src, story, rec_pages):
+def label_faults(t, src, story, rec_pages, job=None):
     faults = []
+    sure = CT.derive(dict(job or {}, label=label_of(t), label_was=t.get('label')), story or {}) if CT.on() else None
     ev = event_type(src, t, story)
     lab = label_of(t)
     if lab:
         allowed = LABELS.get(ev)
+        if sure and ev == 'interview' and lab in CT.KIND_WORDS:   # a delay told to an outlet is still «تأجيل»
+            allowed = None
         if lab == 'حوار' and ev != 'interview':
             faults.append({'kind': 'label', 'field': 'label_on_screen' if t.get('label_on_screen') else 'label',
                            'text': lab, 'why': f'«حوار» is for an interview only; this story is a {ev} story'
@@ -359,6 +366,14 @@ def label_faults(t, src, story, rec_pages):
         elif allowed and lab not in allowed:
             faults.append({'kind': 'label', 'field': 'label', 'text': lab,
                            'why': f'a {ev} story takes {" or ".join(sorted(allowed))}'})
+        bad = CT.label_problem(lab, job, story) if ev not in ('closure', 'layoffs', 'death') else None
+        if bad:
+            faults.append({'kind': 'label', 'field': 'label', 'text': lab, 'why': bad})
+        if sure and lab != 'رسمي' and t.get('certainty') in ('confirmed', 'breaking') and \
+                not any(p.get('role') == 'primary' and p.get('text') for p in rec_pages):
+            faults.append({'kind': 'certainty', 'field': 'certainty', 'text': t['certainty'],
+                           'why': f'"certainty": "{t["certainty"]}" needs a primary source that was read; only outlets '
+                                  'were read: "reported"'})
         if lab == 'رسمي' and not any(p.get('role') == 'primary' and p.get('text') for p in rec_pages):
             faults.append({'kind': 'certainty', 'field': 'label', 'text': lab,
                            'why': '«رسمي» needs a primary source (the company, platform or store) that was read; only '
@@ -378,7 +393,8 @@ def label_faults(t, src, story, rec_pages):
                                   'when the studio or publisher published it itself; otherwise «تقرير», or «حوار» with '
                                   'the speaker named by role'})
     for field, cl in caption_labels(t).items():
-        if lab and cl != lab and not (cl in ('جديد', 'رسمي') and lab in ('جديد', 'رسمي')):
+        if lab and cl != lab and not (cl in ('جديد', 'رسمي') and lab in ('جديد', 'رسمي')) and \
+                not (sure and CT.opens_right(cl, lab, sure)):
             faults.append({'kind': 'label', 'field': field, 'text': cl,
                            'why': f'the post opens on «{cl}» while the Reel\'s label is «{lab}»'})
     return faults, ev
@@ -422,7 +438,7 @@ def check(ref, root=ROOT):
     src = ST.text_of(rec)
     names = [x for x in [(job or {}).get('game'), (story or {}).get('game'), (job or {}).get('game_short')]
              + list((job or {}).get('game_aliases') or []) if isinstance(x, str)]
-    hard, ev = label_faults(t, src, story, rec.get('pages') or [])
+    hard, ev = label_faults(t, src, story, rec.get('pages') or [], job)
     hard += repeat_faults(t)
     if (job or {}).get('hook_first') is not None:   # a name too long for the block is caught here, before any render
         import hookfirst as HF
@@ -450,7 +466,9 @@ story. You receive ONLY the original source text and the finished Arabic texts. 
    - attribution: who said or reported it is wrong or missing
    - certainty: louder or surer than the source (a report presented as official, a rumour as fact)
    - label: the chip/label does not fit the story («حوار» only for an interview; a closure, layoffs or shutdown take
-     «تقرير» or «رسمي»; «رسمي» only when the company, platform or store itself confirms it)
+     «تقرير» or «رسمي»; «رسمي» only when the company, platform or store itself confirms it). The label says the kind of
+     news; how sure it is shows in its colour and in "certainty" (confirmed, reported, unverified, ours, breaking)
+     when given: a certainty surer than the source is a certainty fault
    - meaning: the Arabic says something other than the source
    - grammar, spelling or glossary (one word as the kind): a language error (tense, agreement, a house word); give the
      exact corrected words in "fix"

@@ -38,6 +38,7 @@ import ig_ar as G
 import outro
 import reel as RL
 import sales_reel as S
+import certainty as CT
 
 W, H = 1080, 1920
 L, R = G.SAFE_LEFT, W - G.SAFE_RIGHT            # 96 .. 910
@@ -179,7 +180,7 @@ def hook_layer(hook, sub, source, date, theme, path):
     probe = ImageDraw.Draw(Image.new('RGBA', (W, H)))
     lines = G._wrap(probe, hook, A.F('Bold', 88), R - L)
     y = 1000 - (len(lines) * 112) // 2 - 40
-    end = G._head(d, hook, y, 'أرقام', None, 88, 112, right=G.SAFE_RIGHT, left=G.SAFE_LEFT, chip=G._ACC)
+    end = G._head(d, hook, y, 'أرقام', None, 88, 112, right=G.SAFE_RIGHT, left=G.SAFE_LEFT, chip=CT.colour({'template': 'sales_full'}, G._ACC))
     d.rectangle([R - 44, end + 34, R, end + 38], fill=G._ACC)
     d.text((R - 62, end + 36), f'{source}‏  ·  ‏{sub}', font=A.F('Medium', 34), fill=A.BODY,
            anchor='rm', **G.AR)

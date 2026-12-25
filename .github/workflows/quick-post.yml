@@ -43,6 +43,7 @@ jobs:
             templates
             jobs
             newsroom
+            ops
       - name: Guard
         run: |
           printf '%s' "$STORIES" | grep -Eq '^[A-Za-z0-9._,-]+$' || { echo "story ids only"; exit 1; }
