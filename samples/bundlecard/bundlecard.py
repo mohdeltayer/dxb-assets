@@ -57,9 +57,9 @@ def fact_rows(d, text):
     return None, []
 
 
-def cover(im, w, h, fx=0.5, fy=0.5):
+def cover(im, w, h, fx=0.5, fy=0.5, zoom=1):
     """Fill w x h, cropped around the focus point; nothing is stretched."""
-    s = max(w / im.width, h / im.height)
+    s = max(w / im.width, h / im.height) * zoom
     im = im.resize((max(w, round(im.width * s)), max(h, round(im.height * s))), Image.LANCZOS)
     x = min(max(0, round(im.width * fx - w / 2)), im.width - w)
     y = min(max(0, round(im.height * fy - h / 2)), im.height - h)
@@ -84,7 +84,7 @@ def build(c, out):
     ph = H - FOOT - text_h
     if ph < PIC_MIN:
         bad.append(f'picture {ph} px tall, under half the card')
-    pic, scale = cover(QM.fetch(c['image']).convert('RGB'), W, ph, *c.get('focus', (0.5, 0.5)))
+    pic, scale = cover(QM.fetch(c['image']).convert('RGB'), W, ph, *c.get('focus', (0.5, 0.5)), c.get('zoom', 1))
     card.paste(pic, (0, 0))
     # chip: on the picture, with a ring of our ground so it holds on a pale or busy picture
     f = QM.font('Bold', 46)
