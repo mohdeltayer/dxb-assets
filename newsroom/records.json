@@ -14378,13 +14378,33 @@
   "forms": {
    "quick": {
     "slot": "2026-12-25T13:00:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
+   },
+   "story": {
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-25T13:00:00+04:00 (was: building)",
-  "since": "2026-12-25T08:45:58Z",
+  "note": "quick live 2026-12-25T09:00:41Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-25T09:00:41Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2026-12-25T09:00:50Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-25T09:00:41Z",
+  "quick_at": "2026-12-25T09:00:41Z",
+  "since": "2026-12-25T09:00:41Z",
   "slot": "2026-12-25T13:00:00+04:00",
-  "state": "scheduled"
+  "state": "published",
+  "story_at": "2026-12-25T09:00:50Z"
  },
  "2026-12-25-cyberconnect2-no-chainsaw-man-game": {
   "commission": "quick",
