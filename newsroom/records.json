@@ -14383,13 +14383,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-25T20:58:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "over 2 h past its slot 2026-12-25T20:58:00+04:00 with no proof of publish (was: scheduled)",
-  "since": "2026-12-25T19:02:32Z",
+  "note": "quick live 2026-12-25T16:58:00Z (was: overdue)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-25T16:58:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-25T16:58:00Z",
+  "quick_at": "2026-12-25T16:58:00Z",
+  "since": "2026-12-25T16:58:00Z",
   "slot": "2026-12-25T20:58:00+04:00",
-  "state": "overdue"
+  "state": "published"
  },
  "2026-12-25-capcom-president-ai-creative-work-humans": {
   "commission": "reel",
@@ -15588,17 +15598,27 @@
   "forms": {
    "quick": {
     "slot": "2026-12-25T23:28:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "reel": {
     "slot": "2026-12-25T20:30:00Z",
     "state": "scheduled"
    }
   },
-  "note": "reel scheduled for 2026-12-25T20:30:00Z",
-  "since": "2026-12-25T20:12:02Z",
+  "note": "quick live 2026-12-25T19:28:00Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-25T19:28:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-25T19:28:00Z",
+  "quick_at": "2026-12-25T19:28:00Z",
+  "since": "2026-12-25T19:28:00Z",
   "slot": "2026-12-25T20:30:00Z",
-  "state": "scheduled"
+  "state": "quick_out"
  },
  "2026-12-25-tokyo-stories-2027-window": {
   "commission": "reel",
@@ -15759,26 +15779,46 @@
   "forms": {
    "quick": {
     "slot": "2026-12-26T00:45:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-26T00:45:00+04:00 (was: building)",
-  "since": "2026-12-25T20:14:22Z",
+  "note": "quick live 2026-12-25T20:45:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-25T20:45:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-25T20:45:00Z",
+  "quick_at": "2026-12-25T20:45:00Z",
+  "since": "2026-12-25T20:45:00Z",
   "slot": "2026-12-26T00:45:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-26-super-mario-bros-ace-under-one-minute": {
   "commission": "quick",
   "forms": {
    "quick": {
     "slot": "2026-12-26T00:25:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-26T00:25:00+04:00 (was: building)",
-  "since": "2026-12-25T20:14:22Z",
+  "note": "quick live 2026-12-25T20:25:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-25T20:25:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-25T20:25:00Z",
+  "quick_at": "2026-12-25T20:25:00Z",
+  "since": "2026-12-25T20:25:00Z",
   "slot": "2026-12-26T00:25:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "vampire-party": {
   "forms": {
