@@ -1,0 +1,435 @@
+{
+ "name": "falcom-new-ys-2027-direct",
+ "out": "cards/2026-12/falcom-new-ys-2027-direct-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "no ledger search recorded: python3 newsroom/ledger.py find <words> --record 2026-12-25-falcom-new-ys-hope-2027"
+  },
+  {
+   "stage": "build gate",
+   "detail": "reel_check has 7 answers; at least 8 lines of reel-check.md"
+  },
+  {
+   "stage": "credit",
+   "detail": "source line ladder: «المصدر: مجلة Famitsu، بحسب Noisy Pixel‏  ·  ‏25 ديسمبر 2026» -> «المصدر: المصدر: مجلة Famitsu‏  ·  ‏25 ديسمبر 2026» at 32 px (drawn pixels inside x 96 to 910)"
+  },
+  {
+   "stage": "credit",
+   "detail": "source line ladder: «المصدر: مجلة Famitsu، بحسب Noisy Pixel‏  ·  ‏25 ديسمبر 2026» -> «المصدر: المصدر: مجلة Famitsu‏  ·  ‏25 ديسمبر 2026» at 32 px (drawn pixels inside x 96 to 910)"
+  },
+  {
+   "stage": "credit",
+   "detail": "credit ladder step 6 (two lines): «المصدر: مجلة Famitsu، بحسب Noisy Pixel · اللقطات من Ys X: Proud Nordics» -> «المصدر: مجلة Famitsu / اللقطات: Ys X: Proud Nordics» at 40 px"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 1,
+   "step": "a",
+   "why": "falcom-new-ys-2027-direct-trailer.mp4: shot ended before the first video frame (3.02 s); moved to 3.07 s"
+  },
+  {
+   "kind": "picture",
+   "slot": 4,
+   "step": "frames",
+   "why": "moved to falcom-new-ys-2027-direct-trailer.mp4 at 30.05 s (source text: [text] [text])"
+  }
+ ],
+ "job_to_pass_min": 5.7,
+ "at": "2026-12-25T15:26:45Z",
+ "findings": [],
+ "notes": [
+  "length 13.2 s before the end card (target 12 to 20 s)",
+  "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
+  "render_job: lifeless: {\"score\": 19.6, \"still_share\": 0.244, \"longest_still\": 2.0, \"cuts_per_10s\": 2.56, \"held_under_text\": 0.019, \"secs\": 15.6, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+ ],
+ "autofixed": [
+  {
+   "where": "shot 2",
+   "rule": "subject_drift",
+   "what": "trimmed to 1.50 s, its longest safe length before the subject leaves the 9:16 window",
+   "before": [
+    "falcom-new-ys-2027-direct-trailer.mp4",
+    6.8,
+    2.4,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   "after": [
+    "falcom-new-ys-2027-direct-trailer.mp4",
+    6.8,
+    1.5,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ]
+  },
+  {
+   "where": "shot 3",
+   "rule": "fill",
+   "what": "lengthened 2.40 to 3.30 s to keep the time shot 2 gave up",
+   "before": 2.4,
+   "after": 3.3
+  }
+ ],
+ "job_sha": "b9cc5981cd88bd3c3f2c53d5d3664dd713470e89",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 2.13,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": 1.78,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/falcom-new-ys-2027-direct-look-1.jpg",
+  "cards/2026-12/falcom-new-ys-2027-direct-look-2.jpg",
+  "cards/2026-12/falcom-new-ys-2027-direct-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:neon_c (trailer cut in short pieces with its own music; our bed)",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "pass",
+   "what": ""
+  }
+ },
+ "job_path": "jobs/done/falcom-new-ys-2027-direct.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.13,
+  "fetch": 0.29,
+  "shots": 0.41,
+  "checks": 1.13,
+  "render": 2.0,
+  "after": 0.47,
+  "job": 4.3
+ },
+ "job_after_autofix": {
+  "built_by": "production-2",
+  "render_lane": "server",
+  "style": "lines",
+  "template": "trailer",
+  "skin": "house",
+  "cut": false,
+  "track": "bed",
+  "layout": "showcase",
+  "showcase_bg": "blur",
+  "showcase_fit": "full",
+  "showcase_rows": 3,
+  "head_size": 76,
+  "story_blocks": true,
+  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+  "max_zoom": 2.0,
+  "theme": "spectacle",
+  "jingle": "neon_c",
+  "sound": "neon_c",
+  "game_footage": false,
+  "name": "falcom-new-ys-2027-direct",
+  "story": "2026-12-25-falcom-new-ys-hope-2027",
+  "footage_source": "steam:3949290",
+  "out": "cards/2026-12/falcom-new-ys-2027-direct-reel-v1.mp4",
+  "footage": [
+   {
+    "file": "falcom-new-ys-2027-direct-trailer.mp4",
+    "url": "https://video.akamai.steamstatic.com/store_trailers/3949290/2083960336/cb098d57a793fb2256c3d08902cc427a6ac15b8a/1771368151/hls_264_master.m3u8?t=1771606509",
+    "stream": true,
+    "seconds": 69,
+    "start": 0,
+    "own_trailer": true,
+    "note": "official Steam store trailer"
+   },
+   {
+    "file": "falcom-new-ys-2027-direct-cover.jpg",
+    "repo": "live/2026-12-25/ys-x-nordics-library.jpg",
+    "kind": "keyart",
+    "subject": true,
+    "note": "official Steam library art of Ys X: Nordics (Adol and Karja with the Ys logo), used whole"
+   }
+  ],
+  "shots": [
+   [
+    "falcom-new-ys-2027-direct-cover.jpg",
+    null,
+    2.4,
+    0.5
+   ],
+   [
+    "falcom-new-ys-2027-direct-trailer.mp4",
+    3.07,
+    2.6,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "falcom-new-ys-2027-direct-trailer.mp4",
+    6.8,
+    1.5,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "falcom-new-ys-2027-direct-trailer.mp4",
+    16.0,
+    3.3,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "falcom-new-ys-2027-direct-trailer.mp4",
+    34.8,
+    2.8,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "falcom-new-ys-2027-direct-trailer.mp4",
+    54.2,
+    2.6,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ]
+  ],
+  "lines": [
+   [
+    0,
+    5,
+    [
+     [
+      "صرّح بذلك رئيس فالكوم.\nويأمل الإعلان عن اللعبة خلال 2027،\nعام الذكرى الأربعين للسلسلة.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    5,
+    "المصدر: مجلة Famitsu، بحسب Noisy Pixel · اللقطات من Ys X: Proud Nordics",
+    {
+     "size": 36,
+     "band": true
+    }
+   ]
+  ],
+  "spoken": "صرّح بذلك رئيس فالكوم في حوار مع مجلة Famitsu. ويأمل الإعلان عن اللعبة خلال 2027، عام الذكرى الأربعين للسلسلة.",
+  "headline": "فالكوم تعمل على\nجزء جديد من Ys",
+  "label": "حوار",
+  "chip": "حوار",
+  "game": "Ys",
+  "game_short": "Ys",
+  "game_aliases": [
+   "Ys"
+  ],
+  "genre": [
+   "rpg",
+   "action"
+  ],
+  "hook": "جزء جديد\nمن Ys",
+  "source": "المصدر: مجلة Famitsu، بحسب Noisy Pixel",
+  "date": "2026-12-25",
+  "opener": {
+   "auto": true,
+   "cover_fixed": true,
+   "cover_at": [
+    [
+     "falcom-new-ys-2027-direct-cover.jpg",
+     0
+    ]
+   ]
+  },
+  "bed_reason": "trailer cut in short pieces with its own music; our bed",
+  "hook_first": {
+   "block": "جزء جديد\nمن Ys",
+   "line": "إعلان مأمول في 2027",
+   "line_at": "below"
+  },
+  "decision_log": {
+   "new": "a new Ys game is in development, hoped to be announced in 2027",
+   "cover": "(d) official Steam library art of Ys X: Nordics, Adol whole with the Ys logo; no art of the new game exists",
+   "shots": "five clean stretches of the official Proud Nordics launch trailer",
+   "sound": "our bed: trailer cut in short pieces"
+  },
+  "reel_check": {
+   "source read and first report noted": "yes",
+   "angle before lines": "yes",
+   "footage first, official": "yes: official Steam trailer",
+   "credit on every clip": "yes",
+   "sound": "our bed",
+   "picture matches the lines": "yes: older footage is labelled",
+   "no graphic content in any shot": "yes: frames viewed"
+  },
+  "texts": {
+   "instagram": "فالكوم تعمل على جزء جديد من Ys\n\nقال توشيهيرو كوندو (Toshihiro Kondo)، رئيس فالكوم (Falcom)، إن العمل جارٍ على جزء جديد من سلسلة Ys، وإن الاستوديو يأمل الإعلان عنه خلال 2027، عام الذكرى الأربعين للسلسلة.\n\nاللقطات في الفيديو من Ys X: Proud Nordics.\n\nالمصدر: حوار مع مجلة Famitsu، بحسب Noisy Pixel\n\n#ألعاب #أخبار_الألعاب #Ys",
+   "reel_x": "40 عامًا من Ys، وجزء جديد في الطريق: رئيس فالكوم (Falcom) يقول إن العمل عليه جارٍ، ويأمل الكشف عنه خلال 2027.",
+   "reel_threads": "40 عامًا من Ys، وجزء جديد في الطريق: رئيس فالكوم (Falcom) يقول إن العمل عليه جارٍ، ويأمل الكشف عنه خلال 2027.\n\nالمصدر: حوار مع مجلة Famitsu، بحسب Noisy Pixel"
+  },
+  "certainty": "reported",
+  "hook_short": "جزء جديد\nمن Ys",
+  "subject_person": false,
+  "cut_ok": [
+   [
+    "falcom-new-ys-2027-direct-trailer.mp4",
+    0.0,
+    "one stretch of an official trailer"
+   ],
+   [
+    "falcom-new-ys-2027-direct-trailer.mp4",
+    6.8,
+    "one stretch of an official trailer"
+   ],
+   [
+    "falcom-new-ys-2027-direct-trailer.mp4",
+    16.0,
+    "one stretch of an official trailer"
+   ],
+   [
+    "falcom-new-ys-2027-direct-trailer.mp4",
+    34.8,
+    "one stretch of an official trailer"
+   ],
+   [
+    "falcom-new-ys-2027-direct-trailer.mp4",
+    54.2,
+    "one stretch of an official trailer"
+   ]
+  ],
+  "frame_ok": [
+   [
+    "falcom-new-ys-2027-direct-trailer.mp4",
+    0.0,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "falcom-new-ys-2027-direct-trailer.mp4",
+    6.8,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "falcom-new-ys-2027-direct-trailer.mp4",
+    16.0,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "falcom-new-ys-2027-direct-trailer.mp4",
+    34.8,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "falcom-new-ys-2027-direct-trailer.mp4",
+    54.2,
+    "showcase layout shows the whole frame"
+   ]
+  ],
+  "letterbox_ok": [
+   [
+    "falcom-new-ys-2027-direct-trailer.mp4",
+    0.0,
+    "the source shown whole"
+   ],
+   [
+    "falcom-new-ys-2027-direct-trailer.mp4",
+    6.8,
+    "the source shown whole"
+   ],
+   [
+    "falcom-new-ys-2027-direct-trailer.mp4",
+    16.0,
+    "the source shown whole"
+   ],
+   [
+    "falcom-new-ys-2027-direct-trailer.mp4",
+    34.8,
+    "the source shown whole"
+   ],
+   [
+    "falcom-new-ys-2027-direct-trailer.mp4",
+    54.2,
+    "the source shown whole"
+   ]
+  ],
+  "sound_station": [
+   {
+    "result": "pass",
+    "what": ""
+   }
+  ],
+  "stations": {
+   "sound": {
+    "result": "pass",
+    "at": "2026-12-25T15:22:19Z"
+   },
+   "assets": {
+    "result": "pass",
+    "at": "2026-12-25T15:22:19Z"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "pass",
+    "at": "2026-12-25T15:22:19Z",
+    "station": "sound"
+   },
+   {
+    "result": "pass",
+    "at": "2026-12-25T15:22:19Z",
+    "station": "assets"
+   }
+  ],
+  "freshness": {
+   "assets": [
+    {
+     "file": "falcom-new-ys-2027-direct-trailer.mp4",
+     "kind": "video",
+     "date": "2036-01-14",
+     "how": "dated url"
+    },
+    {
+     "file": "falcom-new-ys-2027-direct-cover.jpg",
+     "kind": "keyart",
+     "date": null,
+     "how": "unknown"
+    }
+   ],
+   "latest_release": "2026-02-20",
+   "actions": [],
+   "secs": 0.2
+  }
+ }
+}

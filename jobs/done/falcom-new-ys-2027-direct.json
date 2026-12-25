@@ -15,8 +15,8 @@
  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
  "max_zoom": 2.0,
  "theme": "spectacle",
- "jingle": "launch",
- "sound": "launch",
+ "jingle": "neon_c",
+ "sound": "neon_c",
  "game_footage": false,
  "name": "falcom-new-ys-2027-direct",
  "story": "2026-12-25-falcom-new-ys-hope-2027",
@@ -49,7 +49,7 @@
   ],
   [
    "falcom-new-ys-2027-direct-trailer.mp4",
-   0.0,
+   3.07,
    2.6,
    [
     [
@@ -61,7 +61,7 @@
   [
    "falcom-new-ys-2027-direct-trailer.mp4",
    6.8,
-   2.4,
+   1.5,
    [
     [
      0.0,
@@ -72,7 +72,7 @@
   [
    "falcom-new-ys-2027-direct-trailer.mp4",
    16.0,
-   2.4,
+   3.3,
    [
     [
      0.0,
@@ -263,5 +263,52 @@
    54.2,
    "the source shown whole"
   ]
- ]
+ ],
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "stations": {
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-25T15:22:19Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-25T15:22:19Z"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "pass",
+   "at": "2026-12-25T15:22:19Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-25T15:22:19Z",
+   "station": "assets"
+  }
+ ],
+ "freshness": {
+  "assets": [
+   {
+    "file": "falcom-new-ys-2027-direct-trailer.mp4",
+    "kind": "video",
+    "date": "2036-01-14",
+    "how": "dated url"
+   },
+   {
+    "file": "falcom-new-ys-2027-direct-cover.jpg",
+    "kind": "keyart",
+    "date": null,
+    "how": "unknown"
+   }
+  ],
+  "latest_release": "2026-02-20",
+  "actions": [],
+  "secs": 0.2
+ }
 }
