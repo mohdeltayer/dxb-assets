@@ -10,14 +10,51 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-25T20:20:15Z",
+   "by": "ac9a64d1e22da0b0e",
+   "hash_read": "c3ea93095f4d1eb1290fc20cb35a69f84330c6c8b7b4ae2c393247eb63f9e543",
+   "claims": 11,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "hook_first_line",
+     "text": "أداة GDD Creator يوم 31 ديسمبر",
+     "why": "No release verb. «مجانًا/مجانية» next to «31 ديسمبر» can be read as a tool already out that is free on that day (a one-day giveaway). The source says it launches on December 31 and is free. State that the date is the release."
+    },
+    {
+     "kind": "meaning",
+     "field": "hook",
+     "text": "مجانًا 31 ديسمبر",
+     "why": "No release verb. «مجانًا/مجانية» next to «31 ديسمبر» can be read as a tool already out that is free on that day (a one-day giveaway). The source says it launches on December 31 and is free. State that the date is the release."
+    },
+    {
+     "kind": "meaning",
+     "field": "hook_short",
+     "text": "مجانًا 31 ديسمبر",
+     "why": "No release verb. «مجانًا/مجانية» next to «31 ديسمبر» can be read as a tool already out that is free on that day (a one-day giveaway). The source says it launches on December 31 and is free. State that the date is the release."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-25T20:20:40Z",
+   "by": "ac3599e2b781a3f10",
+   "hash_read": "e9077696a510db031e5ef39c0c47cfe8274335aa5a4e38ab2576225d398e5881",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
+ "event": "other",
  "approval": {
-  "id": "ce-a3cd5e151a36",
-  "hash": "a3cd5e151a369a1e163fab8c36bb216abc0b3bfca8b76d4a8251a654e5e00db2",
-  "at": "2026-12-25T14:12:30Z",
-  "by": "a72939a64eadd7981",
-  "round": 1
- },
- "event": "other"
+  "id": "ce-e9077696a510",
+  "hash": "e9077696a510db031e5ef39c0c47cfe8274335aa5a4e38ab2576225d398e5881",
+  "at": "2026-12-25T20:20:40Z",
+  "by": "ac3599e2b781a3f10",
+  "round": 3
+ }
 }
