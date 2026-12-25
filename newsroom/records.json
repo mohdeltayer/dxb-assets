@@ -14263,14 +14263,23 @@
   "forms": {
    "reel": {
     "slot": "2026-12-25T03:55:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-25T03:55:00Z (was: held)",
+  "note": "reel live 2026-12-25T03:55:45Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-25T03:56:15Z"
+   }
+  ],
+  "published_at": "2026-12-25T03:56:15Z",
   "reason": "hook-first test Reel held: v1 and v2 show a gunpoint scene with bodies; three dispatches used this run",
-  "since": "2026-12-25T02:19:44Z",
+  "reel_at": "2026-12-25T03:56:15Z",
+  "since": "2026-12-25T03:55:45Z",
   "slot": "2026-12-25T03:55:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-25-arcade-archives-gaiapolis": {
   "commission": "quick",
