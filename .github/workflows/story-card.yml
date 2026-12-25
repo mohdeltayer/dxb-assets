@@ -60,6 +60,7 @@ jobs:
           filter: blob:none
           sparse-checkout: |
             templates/storycard.py
+            templates/certainty.py
             templates/quickmark.py
             templates/digi-mark.jpg
             ops/cadence.json

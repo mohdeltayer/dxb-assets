@@ -83,7 +83,8 @@ def chip(story, job):
     if tier0(story, job) and story.get('label') in ('رسمي', 'جديد', 'عاجل'):
         return 'عاجل'
     lab = story.get('label') or story.get('chip') or 'جديد'
-    return lab if lab in FA.PICKS + FA.EVERGREEN else 'جديد'
+    import certainty as CT
+    return lab if lab in FA.PICKS + FA.EVERGREEN + (FA.KIND_PICKS if CT.on() else ()) else 'جديد'
 
 
 def theme(story, label):
@@ -239,6 +240,7 @@ def render(sid, out, now=None):
     tmp = tempfile.mkdtemp(prefix='quick-')
     img, note = fetch_image(story, job, tmp)
     lab = chip(story, job)
+    import certainty as CT
     th = theme(story, lab)
     src = source_name(story, job)
     os.makedirs(os.path.dirname(os.path.abspath(out)), exist_ok=True)
@@ -247,7 +249,8 @@ def render(sid, out, now=None):
     from PIL import Image
     with Image.open(img) as im:
         wide = im.width / im.height > 2.0
-    FA.fast_ar(os.path.basename(img), date_en(now), src, out, label=lab, theme=th, crop=wide)
+    FA.fast_ar(os.path.basename(img), date_en(now), src, out, label=lab, theme=th, crop=wide,
+               chip_fill=CT.colour(dict(story, label=lab), None, {}))
     return {'story': sid, 'base': base_of(sid), 'card': out, 'image': note, 'chip': lab, 'theme': th, 'source': src,
             'texts': texts(story), 't0': tier0(story, job)}
 

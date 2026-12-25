@@ -7,7 +7,8 @@ job["hook_first"] = {"block": "فيلم Zelda", "line": "أول عرض رسمي"
 The block names the new thing in the story (one row, or two: "\n", or split here when one does not fit); the line gives its
 one fact and may be left out. A job without the key opens on its approved cover hook: first row the block, second the line.
 
-Frame 0 (the grid tile): the picture, a light soft band and ONE block in the theme's accent with the hook. On play the band
+Frame 0 (the grid tile): the picture, a light soft band and ONE block with the hook, in the colour of how sure the news is
+(certainty.py; the theme's accent with that switch off). On play the band
 deepens (0 to 0.45 s), the chip presses in above (from 0.2 s, designpass.py's press) and the line rises 60 px and fades in
 (0.3 to 0.75 s) above or below the block. The block never moves.
 
@@ -18,6 +19,8 @@ import contextlib
 import io
 import json
 import os
+
+import certainty as CT
 
 BLOCK_SIZES = tuple(range(118, 71, -2))     # one line; 72 is the headline floor (reel.HEAD_MIN)
 BLOCK_SIZES_2 = tuple(range(104, 71, -2))   # two rows
@@ -249,6 +252,7 @@ def frame(job, t, lay=None):
     W, H = reel.W, reel.H
     lay = lay or layout(job)
     acc = G.ACCENTS.get('crimson' if job.get('label') == 'عاجل' else job.get('theme') or 'cold', A.AZURE)   # as the body does
+    acc = CT.colour(job, acc)                               # how sure the news is (certainty.py, 25 Dec 2026)
     im = Image.new('RGBA', (W, H), (0, 0, 0, 0))
     peak = BAND_LIGHT + (BAND_DEEP - BAND_LIGHT) * ease(t / 0.45)
     y0, y1 = lay['top'] - 30, lay['foot'] + 25                 # full strength between; soft above and below

@@ -30,6 +30,7 @@ import fast_ar as A
 import ig_ar as G
 import outro
 import sales_reel as S
+import certainty as CT
 
 W, H = 1080, 1920
 FPS = 30
@@ -152,7 +153,8 @@ def _hook(question, sub, date, path, source='فاميتسو (Famitsu)', arts=())
     glow = glow.filter(ImageFilter.GaussianBlur(180))
     im = Image.composite(Image.new('RGB', (W, H), A.hx('#2A2870')), im, glow).convert('RGBA')
     d = ImageDraw.Draw(im)
-    y = G._head(d, question, 640, 'أرقام', None, 92, 118, right=G.SAFE_RIGHT, left=G.SAFE_LEFT)
+    y = G._head(d, question, 640, 'أرقام', None, 92, 118, right=G.SAFE_RIGHT, left=G.SAFE_LEFT,
+                chip=CT.colour({'template': 'sales_full'}))
     d.text((W - G.SAFE_RIGHT, y + 40), sub, font=A.F('Medium', 40), fill=A.BODY, anchor='rm', **G.AR)
     # the week's box art in a row, right to left in rank order: the answer is in
     # the picture but not named, so the countdown still pays off

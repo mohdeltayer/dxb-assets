@@ -348,6 +348,8 @@ bottom or top edge; never on a face, logo or printed text) and a strip BELOW it 
    gh api -X POST repos/mohdeltayer/dxb-assets/actions/workflows/quick-image.yml/dispatches -f ref=main \
      -f "inputs[url]=<official image url>" -f "inputs[source]=<source, Arabic first, e.g. نينتيندو (Nintendo)>" \
      -f "inputs[date]=<10 Dec 2026>" -f "inputs[name]=<story id>"
+   Add -f "inputs[certainty]=<confirmed|reported|unverified|ours|breaking>": the thin line above the strip takes the colour
+   of how sure the news is (25 Dec 2026, templates/certainty.py); without it the line stays azure.
 3. Poll the json through the contents API every 4 s, for at most 120 s from the dispatch (never poll the raw image URL:
    a cached 404 can stick):
    gh api "repos/mohdeltayer/dxb-assets/contents/cards/quick/<YYYY-MM>/<story id>.json?ref=main" -H "Accept: application/vnd.github.raw"

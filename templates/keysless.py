@@ -289,7 +289,8 @@ def judge(ref, t=None, net=False, root=ROOT):
     fb = []
     if label == 'رسمي' and srcs and not prim:
         fb.append('رسمي with no primary among the sources: تقرير with the outlet named')
-    if label == 'تقرير' and not re.search(r'لم تؤكد|لم يؤكد', json.dumps(tx, ensure_ascii=False)):
+    import certainty as CT
+    if (label == 'تقرير' or (CT.on() and label in CT.FACT_LABELS and CT.derive(s) == 'reported')) and not re.search(r'لم تؤكد|لم يؤكد', json.dumps(tx, ensure_ascii=False)):
         fb.append('تقرير without «لم تؤكد [الشركة] الخبر بعد» in the texts')
     if s.get('first_report_at') is None and s.get('kind') != 'evergreen' and s.get('post_kind') != 'evergreen':
         fb.append('no first_report_at')

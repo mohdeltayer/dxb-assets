@@ -41,15 +41,18 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
+import certainty as CT   # noqa: E402  how sure the news is, apart from its label (25 Dec 2026)
 
 LABELS = ('جديد', 'رسمي', 'تقرير', 'تسريب', 'شائعة', 'متوفر الآن', 'تأجيل', 'السعر', 'تحديث', 'نظرة أولى', 'دليل',
           'التقييمات')   # التقييمات: a review roundup on the reviewscores template (2 Dec 2026)
+MORE_LABELS = ('موعد الإصدار', 'أرقام', 'حوار', 'فعالية', 'في مثل هذا اليوم', 'رأي')   # with certainty.py on (25 Dec 2026)
 # دليل (25 Nov 2026, the evergreen bank): an evergreen piece. Its job carries post_kind evergreen, so the server step never
 # schedules it on its own; it goes to Publer as a draft labelled kind:evergreen for a stalled news lane.
 NEEDS_PRIMARY = ('جديد', 'رسمي', 'متوفر الآن', 'تأجيل', 'السعر', 'تحديث', 'دليل', 'التقييمات')
 REPORT_LABELS = ('تقرير', 'تسريب')
 KIND_OF_LABEL = {'متوفر الآن': 'launch', 'تأجيل': 'delay', 'السعر': 'price', 'تحديث': 'update', 'نظرة أولى': 'reveal',
-                 'دليل': 'reveal', 'التقييمات': 'reviews'}
+                 'دليل': 'reveal', 'التقييمات': 'reviews', 'موعد الإصدار': 'date', 'أرقام': 'numbers', 'حوار': 'interview',
+                 'فعالية': 'event', 'في مثل هذا اليوم': 'retro', 'رأي': 'opinion'}
 REVIEW_CARD_SECS = {'scores': 4.6, 'verdict': 4.4, 'totals': 4.2}   # reviewscores cards on the slip lane (2 Dec 2026)
 REQUIRED = ('id', 'label', 'sources', 'first_report', 'credit', 'footage', 'headline', 'spoken', 'instagram', 'x',
             'threads', 'tier', 'expires')
@@ -322,14 +325,24 @@ def problems(slip, now=None, reviewed=None):
     if slip.get('name') and not NAME.match(slip['name']):
         out.append('name: lower case letters, digits and dashes')
     label = slip.get('label')
-    if label and label not in LABELS:
-        out.append(f'label {label!r}: one of {"، ".join(LABELS)} (عاجل is the breaking lane, not a slip)')
+    labels = LABELS + (MORE_LABELS if CT.on() else ())
+    if label and label not in labels:
+        out.append(f'label {label!r}: one of {"، ".join(labels)} (عاجل is the breaking lane, not a slip)')
     srcs = slip.get('sources') or []
     if not isinstance(srcs, list) or any(not isinstance(s, dict) or not str(s.get('url', '')).startswith('http') for s in srcs):
         out.append('sources: a list of {"role", "name", "url"} with http links')
-    elif label in NEEDS_PRIMARY and not any(s.get('role') == 'primary' for s in srcs):
+    elif CT.on() and CT.stated(slip) in ('confirmed', 'breaking') and not any(s.get('role') == 'primary' for s in srcs):
+        out.append(f'certainty {CT.stated(slip)}: needs a source with "role": "primary" (or "reported" and name the outlet)')
+    elif label in NEEDS_PRIMARY and not any(s.get('role') == 'primary' for s in srcs) and \
+            not (CT.on() and label in CT.FACT_LABELS and label != 'جديد' and CT.unsure(slip, {})):
         out.append(f'label {label}: needs a source with "role": "primary" (or label it تقرير and name the outlet)')
-    if label in REPORT_LABELS:
+    if CT.on():
+        if slip.get('certainty') and not CT.stated(slip):
+            out.append(f'certainty {slip["certainty"]!r}: one of {", ".join(CT.VALUES)}')
+        bad = CT.label_problem(label, slip)
+        if bad:
+            out.append(bad)
+    if label in REPORT_LABELS or (CT.on() and label in CT.FACT_LABELS and isinstance(srcs, list) and CT.unsure(slip, {})):
         a = slip.get('angle') if isinstance(slip.get('angle'), dict) else {}
         for k in ('why_now', 'what_it_means_here'):
             if len(str(a.get(k) or '').split()) < 8:
@@ -593,6 +606,7 @@ def story_file(slip, footage_note):
         'companies': slip.get('companies') or [],
         'subject_person': ({k: v for k, v in (shape(slip).get('person') or {}).items() if k in ('name', 'role')} or None)
                           if shape(slip)['class'] == 'person' else (False if slip.get('subject_person') is False else None), 'genre': slip.get('genre') or [], 'kind_news': slip.get('kind') or KIND_OF_LABEL.get(slip['label'], 'reveal'),
+        **({'certainty': CT.stated(slip)} if CT.on() and CT.stated(slip) else {}),
         'label': slip['label'], 'chip': slip['label'], 'template': shape(slip)['template'], 'sources': slip['sources'],
         'first_report': slip['first_report'],
         'source_type': 'primary' if any(s.get('role') == 'primary' for s in slip['sources']) else 'secondary',
@@ -868,6 +882,7 @@ def job_from(slip, foot, lane='live', theme=None, spare=()):
         'footage': [foot] + [x for x in spare if x.get('file') and x['file'] != f], 'shots': shots, 'lines': lines,
         'credits': [[0, len(shots) - 1, credit, {'size': 40, 'band': True}]],
         'spoken': slip['spoken'], 'headline': slip['headline'], 'label': slip['label'],
+        **({'certainty': CT.stated(slip)} if CT.on() and CT.stated(slip) else {}),
         'game': slip.get('game'), 'game_short': _first(slip.get('game_short')) or _short(slip.get('game')),
         'game_key': __import__('gamekey').key(slip.get('game')), 'genre': slip.get('genre') or [],
         'texts': {k: slip.get(k) for k in ('instagram', 'x', 'threads') if slip.get(k)},

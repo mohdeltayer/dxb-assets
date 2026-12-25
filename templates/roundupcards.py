@@ -34,6 +34,13 @@ STORIES = JOB.get('stories') or []
 NAME = JOB.get('name') or 'roundup'
 N = len(STORIES)
 BODY = OPEN + N * SLOT + CLOSE
+def chip_colour():
+    """The chip says how sure the news is (certainty.py, 25 Dec 2026): the job's "certainty", else a piece we compile."""
+    import certainty as CT
+    c = CT.colour({'certainty': JOB.get('certainty'), 'kind': 'roundup'})
+    return '#%02X%02X%02X' % c if c else ACCENT
+
+
 ACCENT = '#28B6F6'  # house azure (fast_ar.AZURE, kit.css --accent)
 LUFS = -14.0
 
@@ -85,7 +92,7 @@ CSS = """
       #mark { top: 304px; right: 170px; width: 84px; height: 84px; border-radius: 50%; }
       #series { top: 290px; right: 272px; font-weight: 700; font-size: 66px; line-height: 1.15; white-space: nowrap; }
       #date { top: 370px; right: 272px; font-weight: 500; font-size: 36px; line-height: 1.3; color: #C9C8E6; white-space: nowrap; }
-      #chip { top: 318px; left: 96px; height: 60px; padding: 0 26px; border-radius: 10px; background: ACCENT;
+      #chip { top: 318px; left: 96px; height: 60px; padding: 0 26px; border-radius: 10px; background: CHIPCOL;
               color: #141332; font-weight: 700; font-size: 36px; line-height: 60px; }
       #rule { top: 446px; left: 96px; width: 814px; height: 2px; background: linear-gradient(270deg, ACCENT, rgba(40,182,246,0)); opacity: .55; }
       /* one story: the card (picture whole, never cropped), its credit and the line bar move as one */
@@ -116,7 +123,7 @@ CSS = """
       .tile img { display: block; width: 377px; height: 212px; border-radius: 12px; object-fit: contain; background: #0E0D26; }
       .gtitle { position: absolute; right: 0; top: 760px; width: 814px; text-align: center; font-weight: 700; font-size: 46px;
                 line-height: 1.3; white-space: nowrap; }
-""".replace('ACCENT', ACCENT)
+""".replace('ACCENT', ACCENT).replace('CHIPCOL', chip_colour())
 
 FIT = """
       // every story line stays on one row: a line wider than its bar is set smaller (58 px down to 46 px)

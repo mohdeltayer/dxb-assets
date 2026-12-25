@@ -230,12 +230,21 @@ def lay_watermark(im, layer, pos):
     return base.convert('RGB')
 
 
-def strip(W, H, source, date):
+def rule_colour(certainty):
+    """The thin rule above the strip says how sure the news is (certainty.py, 25 Dec 2026); azure without a value."""
+    try:
+        import certainty as CT
+        return CT.COLOUR.get(certainty, AZURE) if certainty and CT.on() else AZURE
+    except ImportError:
+        return AZURE
+
+
+def strip(W, H, source, date, rule_col=AZURE):
     sh = max(56, min(160, round(H * STRIP)))
     s = Image.new('RGB', (W, sh), GROUND)
     d = ImageDraw.Draw(s)
     rule = max(2, round(sh * 0.05))
-    d.rectangle((0, 0, W, rule - 1), fill=AZURE)
+    d.rectangle((0, 0, W, rule - 1), fill=rule_col)
     cy = rule + (sh - rule) / 2
     ms = round((sh - rule) * 0.62)
     fs = min((sh - rule) * 0.40, W * 0.030)
@@ -266,14 +275,14 @@ def strip(W, H, source, date):
     return s
 
 
-def make(src, source, date, out, info=None):
+def make(src, source, date, out, info=None, certainty=None):
     t0 = time.time()
     im = fit(fetch(src))
     W, H = im.size
     layer = watermark_layer(W)
     corner, pos, notes = choose_corner(im, *layer.size)
     pic = lay_watermark(im, layer, pos)
-    st = strip(W, H, source, date)
+    st = strip(W, H, source, date, rule_colour(certainty))
     full = Image.new('RGB', (W, H + st.height), GROUND)
     full.paste(pic, (0, 0))
     full.paste(st, (0, H))
@@ -301,6 +310,7 @@ def main():
     ap.add_argument('--date', required=True)
     ap.add_argument('--out', required=True)
     ap.add_argument('--json')
+    ap.add_argument('--certainty', default='', help='confirmed, reported, unverified, ours or breaking: the rule\'s colour')
     a = ap.parse_args()
     if not switch_on():
         print('quickmark: off (ops/cadence.json quick_watermark false): post text only')
@@ -308,7 +318,7 @@ def main():
     signal.signal(signal.SIGALRM, lambda *_: (_ for _ in ()).throw(TimeoutError('quickmark: over the time limit')))
     signal.alarm(QUICK_LIMIT)
     try:
-        r = make(a.image, a.source, a.date, a.out)
+        r = make(a.image, a.source, a.date, a.out, certainty=a.certainty)
     except Exception as e:                              # noqa: BLE001  any failure: no image, the caller posts text only
         if os.path.exists(a.out):
             os.remove(a.out)

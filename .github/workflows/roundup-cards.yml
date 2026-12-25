@@ -28,6 +28,7 @@ jobs:
           sparse-checkout: |
             templates
             jobs/roundup
+            ops
 
       - name: Runner
         run: |

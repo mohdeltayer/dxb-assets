@@ -239,12 +239,13 @@ def flavour(job):
     retro and on-this-day retro; regional and Arabic-support guides hijaz; numbers, sales, Famitsu and records stats;
     recaps and lists digest; out now, release date, new trailer and reveal launch; رسمي, updates and anything unmapped
     the everyday neon."""
+    import certainty as CT
     label = str(job.get('label') or '')
     kinds = {str(job.get(k) or '').lower() for k in ('kind', 'kind_news')}
     tpl = str(job.get('template') or '')
     if label == 'عاجل' or 'breaking' in kinds or job.get('profile') == 'breaking':
         return 'breaking'
-    if label in REPORT_LABELS or job.get('tribute'):   # a tribute opens as calmly as it ends
+    if label in REPORT_LABELS or job.get('tribute') or (CT.on() and CT.unsure(job)):   # a tribute opens as calmly as it ends
         return 'neon_c'
     if label == 'في مثل هذا اليوم' or tpl == 'retro' or job.get('sound') == 'retro' or kinds & {'retro', 'anniversary'}:
         return 'retro'
@@ -776,8 +777,9 @@ def card_png(job, opt, path, strength=1.0, shift=0, shade=False):
         d.text((W - R, y), t, font=A.F(rows[k][2], rows[k][1]), anchor='rs', fill=col[k] + (255,),
                **(dict(stroke_width=EDGE, stroke_fill=EDGE_COL) if k.startswith('hook') else {}), **G.AR)
     label = str(job.get('label') or '')
+    import certainty as CT
     if label:                                              # the news kind lives in the chip only (3 Dec 2026)
-        G._chip(d, label, W - R, reel.HEAD_TOP + 75, acc, A.GROUND, size=reel.CHIP_SIZE)   # the body's chip colour (4 Dec)
+        G._chip(d, label, W - R, reel.HEAD_TOP + 75, CT.colour(job, acc), A.GROUND, size=reel.CHIP_SIZE)   # the body's chip colour (4 Dec)
     m = Image.open(reel.mark_layer(path + '.mark.png')).convert('RGBA')
     im.alpha_composite(m)
     reel.grid_corner_clear(im, 'opener')

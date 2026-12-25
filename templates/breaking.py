@@ -172,6 +172,8 @@ def layers(job, p, tmp):
     line, the one line. Timings and fades as in reel.reel."""
     theme = theme_of(job)
     G._ACC = G.ACCENTS[theme]
+    import certainty
+    certainty.settle(job)                   # the chip's colour: how sure the news is (25 Dec 2026)
     hs = job.get('head_size', reel.HEAD_SIZE)
     style = job.get('style') or 'bold'
     if style == 'frame':

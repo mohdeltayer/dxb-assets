@@ -32,6 +32,7 @@ import sys
 from PIL import Image, ImageDraw
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import certainty as CT                                     # noqa: E402  the chip's colour
 import quickmark as QM                                     # noqa: E402  font, fetch, round mark, colours, name
 
 W, H = 1080, 1920
@@ -49,7 +50,7 @@ PIC_MIN_H = 360
 LEAD = 1.42
 AR = QM.AR
 LATIN_START = re.compile(r'^[\sA-Za-z0-9(\[«"\'.:-]')
-LABELS = tuple(RUNG) + ('دليل',)
+LABELS = tuple(RUNG) + ('دليل',) + tuple(x for x in CT.LABELS if x not in RUNG and x != 'دليل')
 
 
 def text_lines(x):
@@ -265,7 +266,7 @@ def fit_support(d, sentences, width):
     return fallback or (None, None, None, None)
 
 
-def build(image, headline, support, label, source, out):
+def build(image, headline, support, label, source, out, certainty=None):
     """Two levels of text (advisor, 15 Dec 2026): headline (1 or 2 rows, large) and one supporting line (smaller, lighter).
     Picture nearly full width; the whole block (chip, picture, headline, support, source, mark) centred vertically in
     the Stories safe area."""
@@ -274,7 +275,7 @@ def build(image, headline, support, label, source, out):
     card = Image.new('RGB', (W, H), GROUND)
     d = ImageDraw.Draw(card)
     problems = []
-    label = label if label in RUNG else 'جديد'
+    label = label if label in RUNG or (CT.on() and label in CT.LABELS) else 'جديد'
     src = source.strip()
     if not src.startswith('المصدر'):
         src = 'المصدر: ' + src
@@ -326,10 +327,10 @@ def build(image, headline, support, label, source, out):
 
     tw = d.textlength(label, font=QM.font('Bold', 40), **AR)
     cbox = (x1 - round(tw) - 52, y, x1, y + chip_h)
-    colr = RUNG[label]
+    colr = CT.colour({'label': label, 'certainty': certainty}) or RUNG[label]   # how sure the news is (25 Dec 2026)
     d.rounded_rectangle(cbox, 14, fill=colr)
     d.text(((cbox[0] + cbox[2]) / 2, y + chip_h / 2), label, font=QM.font('Bold', 40), anchor='mm',
-           fill=GROUND if colr in DARK_TEXT else INK, **AR)
+           fill=GROUND if colr in DARK_TEXT or colr in CT.COLOUR.values() else INK, **AR)
     boxes['chip'] = cbox
     y += chip_h + GAP['chip']
 
@@ -416,7 +417,7 @@ def from_story(sid, repo=QM.REPO):
     meta = json.load(open(hits[-1], encoding='utf-8')) if hits else {}
     return {'image': sc.get('image') or meta.get('from') or st.get('story_image'), 'headline': head, 'support': sup,
             'label': label, 'source': sc.get('source') or meta.get('source') or st.get('credit') or '',
-            'support_desk': desk}
+            'support_desk': desk, 'certainty': CT.derive(dict(st, label=label), {})}
 
 
 def main():
@@ -426,6 +427,7 @@ def main():
     ap.add_argument('--headline')
     ap.add_argument('--support', help='supporting sentences, one per line (at most three)')
     ap.add_argument('--label')
+    ap.add_argument('--certainty', choices=CT.VALUES)
     ap.add_argument('--source')
     ap.add_argument('--out', required=True)
     ap.add_argument('--json')
@@ -436,15 +438,16 @@ def main():
     sup = a.support if a.support is not None else src.get('support', '')
     label = a.label or src.get('label') or 'جديد'
     source = a.source or src.get('source') or ''
+    sure = a.certainty or (src.get('certainty') if label == src.get('label') else None)
     if not (image and head and source):
         print('storycard: needs an official image, a headline and a source')
         return 2
-    out, info, problems = build(image, head, sup, label, source, a.out)
+    out, info, problems = build(image, head, sup, label, source, a.out, sure)
     if (any('support' in p for p in problems) and a.support is None and src.get('support_desk') is not None
             and sup != src['support_desk']):
         # the Threads lines do not fit this card: the desk's own line stands, as before 21 Dec
         print('storycard: Threads lines do not fit (' + '; '.join(problems) + '); using the desk line')
-        out, info, problems = build(image, head, src['support_desk'], label, source, a.out)
+        out, info, problems = build(image, head, src['support_desk'], label, source, a.out, sure)
     if a.json:
         with open(a.json, 'w', encoding='utf-8') as f:
             json.dump(info, f, ensure_ascii=False, indent=1)

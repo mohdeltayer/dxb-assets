@@ -23,6 +23,7 @@ import tempfile
 
 from PIL import Image, ImageChops, ImageDraw
 
+import certainty as CT
 import fast_ar as A
 import ig_ar as G
 import outro
@@ -74,7 +75,7 @@ def _base(title, week_label, source, date, page=''):
     # chip, title, week line
     f = A.F('Bold', 38)
     tw = d.textlength('أرقام', font=f, **G.AR)
-    d.rounded_rectangle([R - tw - 36, 300, R, 356], radius=12, fill=A.AZURE)
+    d.rounded_rectangle([R - tw - 36, 300, R, 356], radius=12, fill=CT.colour({'template': 'sales_full'}, A.AZURE))
     d.text((R - 18, 328), 'أرقام', font=f, fill=A.GROUND, anchor='rm', **G.AR)
     d.text((R, 400), title, font=A.F('Bold', 58), fill=A.INK, anchor='rm', **G.AR)
     line = f'{page} · {week_label}' if page else week_label
