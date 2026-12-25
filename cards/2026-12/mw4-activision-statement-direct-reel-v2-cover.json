@@ -1,0 +1,22 @@
+{
+ "name": "mw4-activision-statement-direct",
+ "old_rung": "picture",
+ "new_rung": "picture",
+ "kept": false,
+ "record": {
+  "cover_source": "hook-first (trailer frame: mw4-s1.mp4 at 6.9 s)",
+  "cover_rung": "hook-first: trailer frame",
+  "cover_art": "trailer frame: mw4-s1.mp4 at 6.9 s",
+  "cover_rule4": "hook-first checks: whole face"
+ },
+ "stations": {
+  "picture": {
+   "result": "pass",
+   "what": "cover only: old picture, new picture; hook-first: trailer frame trailer frame: mw4-s1.mp4 at 6.9 s; "
+  },
+  "final": {
+   "result": "pass",
+   "what": "decode clean; 22.27 s (was 22.27 s, old cover 2.53 s)"
+  }
+ }
+}
