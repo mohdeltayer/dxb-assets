@@ -1,6 +1,6 @@
 {
  "story": "2026-12-25-dualsense-cfi-zct3-fcc",
- "state": "sent_back",
+ "state": "approved",
  "rounds": [
   {
    "at": "2026-12-25T15:16:18Z",
@@ -29,7 +29,23 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-25T15:16:58Z",
+   "by": "ce2-ds",
+   "hash_read": "ef78a914e8e0ae734a89f3609dc4c8e0e14d94c6e1f003c777fc6a1dd2608722",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
- "event": "other"
+ "event": "other",
+ "approval": {
+  "id": "ce-ef78a914e8e0",
+  "hash": "ef78a914e8e0ae734a89f3609dc4c8e0e14d94c6e1f003c777fc6a1dd2608722",
+  "at": "2026-12-25T15:16:58Z",
+  "by": "ce2-ds",
+  "round": 2
+ }
 }

@@ -1,6 +1,6 @@
 {
  "story": "2026-12-25-fable-fulton-players-break-systems",
- "state": "sent_back",
+ "state": "approved",
  "rounds": [
   {
    "at": "2026-12-25T15:16:18Z",
@@ -89,7 +89,39 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-25T15:16:58Z",
+   "by": "ce2-fable",
+   "hash_read": "626c297349ae6aff0284aee5c82283deab71c41965c1566ad27a56cd7b729c26",
+   "claims": 5,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "attribution",
+     "field": "post_x",
+     "text": "حوار: يقول رالف فولتون (Ralph Fulton)",
+     "why": "The post is labelled «حوار» and never says the interview was with GamesRadar, so a reader would take it as Digital Lounge's own interview. The source says the remarks were made in an interview with GamesRadar."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-25T15:17:52Z",
+   "by": "ce3-fable",
+   "hash_read": "9fe8de53bdab624610e1f71628e58e8906759d3154718fa9cc95ee811c76d4f9",
+   "claims": 5,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
- "event": "interview"
+ "event": "interview",
+ "approval": {
+  "id": "ce-9fe8de53bdab",
+  "hash": "9fe8de53bdab624610e1f71628e58e8906759d3154718fa9cc95ee811c76d4f9",
+  "at": "2026-12-25T15:17:52Z",
+  "by": "ce3-fable",
+  "round": 3
+ }
 }

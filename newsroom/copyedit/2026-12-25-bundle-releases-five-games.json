@@ -1,6 +1,6 @@
 {
  "story": "2026-12-25-bundle-releases-five-games",
- "state": "sent_back",
+ "state": "approved",
  "rounds": [
   {
    "at": "2026-12-25T15:16:18Z",
@@ -29,7 +29,23 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-25T15:16:58Z",
+   "by": "ce2-bundle",
+   "hash_read": "7c62dbc4439f063d12e847a51b0de27b8e020a7a852bf7d5aec5905fad4819fb",
+   "claims": 11,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
- "event": "other"
+ "event": "other",
+ "approval": {
+  "id": "ce-7c62dbc4439f",
+  "hash": "7c62dbc4439f063d12e847a51b0de27b8e020a7a852bf7d5aec5905fad4819fb",
+  "at": "2026-12-25T15:16:58Z",
+  "by": "ce2-bundle",
+  "round": 2
+ }
 }
