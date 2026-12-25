@@ -1,0 +1,92 @@
+{
+ "story": "2026-12-25-sonic-frontiers-kishimoto-series-end-calls",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-25T11:30:09Z",
+   "by": "sonnet-viewer-1",
+   "file": "cards/2026-12/sonic-frontiers-series-end-calls-direct-reel-v1.mp4",
+   "sha": "ea712f2c0247bd8e7fec58a7ff4381bfb71a34d06425140c4313467d7f7460d0",
+   "cap_hash": "058017edffa98ff8ef42c256f7f8ac2dc8a01b000fd5acb7cc7dbecf7d69d547",
+   "believes": [
+    "مخرج سلسلة Sonic، كيشيموتو، يقول إن البعض طالب بإنهاء السلسلة أثناء تطوير Sonic Frontiers",
+    "فريق Sonic Team كان وقتها في وضع حرج",
+    "بعد صدور Sonic Frontiers نالت اللعبة جوائز",
+    "الكلام منشور رسميًا من سيغا"
+   ],
+   "faults": [
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "cover",
+     "text": "أيام تطوير Frontiers",
+     "why": "The grey subtitle has low contrast where it crosses the bright glove and background. It is still readable.",
+     "owner": "text_fit"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "attribution",
+     "severity": "minor",
+     "where": "cover",
+     "text": "طالبوا بإنهاء Sonic / أيام تطوير Frontiers",
+     "why": "The cover does not say who called for it or who is telling this. The headline from the next frame and both captions attribute it to the director, and the claim itself matches the source."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-25T11:31:19Z",
+   "by": "sonnet-viewer-2",
+   "file": "cards/2026-12/sonic-frontiers-series-end-calls-direct-reel-v1.mp4",
+   "sha": "ea712f2c0247bd8e7fec58a7ff4381bfb71a34d06425140c4313467d7f7460d0",
+   "cap_hash": "058017edffa98ff8ef42c256f7f8ac2dc8a01b000fd5acb7cc7dbecf7d69d547",
+   "believes": [
+    "Sonic series director Kishimoto says that while Sonic Frontiers was in development, some were calling for the Sonic series to be ended.",
+    "He describes Sonic Team's situation at that time as critical.",
+    "After its release, Sonic Frontiers won awards.",
+    "This comes from SEGA itself (the «رسمي» chip and the SEGA source line)."
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "label",
+     "severity": "minor",
+     "where": "cover",
+     "text": "رسمي (chip on the cover and on every card)",
+     "why": "The source is a director's own reader Q&A column on SEGA's official site, not a company announcement. The chip could suggest SEGA formally announced something. It is defensible because SEGA publishes the column and the captions attribute it to Kishimoto's column or SEGA's site."
+    },
+    {
+     "kind": "cover",
+     "severity": "minor",
+     "where": "cover",
+     "text": "طالبوا بإنهاء Sonic / أيام تطوير Frontiers",
+     "why": "The verb has no subject and there is no attribution on the cover, so a viewer does not know who called for it or who is saying so until the next card. 'Sonic' could also be read as the character rather than the series."
+    },
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "cover",
+     "text": "أيام تطوير Frontiers",
+     "why": "The second cover line is thin grey, semi-transparent text over a busy image and the white glove. It is legible but weak, at least at 0.4s."
+    },
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "frame 3.0s",
+     "text": "المصدر: سيغا · اللقطات: عرض اللعبة على Steam",
+     "why": "The source and footage credit, on all card frames, is very small and dim and is hard to read on a phone."
+    }
+   ],
+   "result": "approved"
+  }
+ ],
+ "approval": {
+  "id": "fv-ea712f2c02-058017",
+  "sha": "ea712f2c0247bd8e7fec58a7ff4381bfb71a34d06425140c4313467d7f7460d0",
+  "cap_hash": "058017edffa98ff8ef42c256f7f8ac2dc8a01b000fd5acb7cc7dbecf7d69d547",
+  "file": "cards/2026-12/sonic-frontiers-series-end-calls-direct-reel-v1.mp4",
+  "at": "2026-12-25T11:31:19Z",
+  "by": "sonnet-viewer-2"
+ }
+}
