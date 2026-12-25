@@ -416293,5 +416293,218 @@
   "sound": "bed:neon_c (trailer cut in short pieces with its own music; our bed)",
   "footage": true,
   "upload_secs": 4.0
+ },
+ {
+  "name": "ff-resonance-turn-based-direct-reel-v2.mp4",
+  "profile": "standard",
+  "at": "2026-12-25T13:54Z",
+  "stages": {
+   "checks": 4.0,
+   "montage": 23.0,
+   "text": 18.8,
+   "audio": 0.5,
+   "outro": 11.9
+  },
+  "total": 58.2,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-25T13:53Z",
+  "finished_at": "2026-12-25T13:54Z",
+  "render_min": 0.97,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "ff-resonance-turn-based-direct-trailer.mp4",
+    "start": 37.3,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.74,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 1,
+    "file": "ff-resonance-turn-based-direct-trailer.mp4",
+    "start": 62.4,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.74,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "ff-resonance-turn-based-direct-trailer.mp4",
+    "start": 49.8,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.74,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "ff-resonance-turn-based-direct-trailer.mp4",
+    "start": 23.4,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.74,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 4,
+    "file": "ff-resonance-turn-based-direct-trailer.mp4",
+    "start": 14.04,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.74,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 5,
+    "file": "ff-resonance-turn-based-direct-trailer.mp4",
+    "start": 42.5,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.74,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 6,
+    "file": "ff-resonance-turn-based-direct-trailer.mp4",
+    "start": 71.5,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.74,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 0.56,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 1.78,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "hook-first (named by the job: ff-resonance-turn-based-direct-cover.jpg)",
+  "cover_rung": "hook-first: named picture",
+  "cover_art": "named by the job: ff-resonance-turn-based-direct-cover.jpg",
+  "cover_rule4": "hook-first checks: perhaps a face",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -18.39,
+   "input_tp": -5.84,
+   "gain_db": 4.39,
+   "target": -14.0,
+   "card_untouched_from": 15.8,
+   "result": "fixed",
+   "what": "body -18.4 LUFS, -5.8 dBTP: one gain of +4.39 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 0.8,
+   "still_share": 0.0,
+   "longest_still": 0.0,
+   "cuts_per_10s": 11.46,
+   "held_under_text": 0.051,
+   "secs": 15.7,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 10.6,
+   "shots": 10.1,
+   "checks": 103.5,
+   "render": 132.8,
+   "after": 43.2
+  },
+  "softgate": {
+   "warnings": 4,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 0,
+     "step": "frames",
+     "why": "kept: source text: Fina Customize your team; source text: Rising Flames Rain Lasswell; source text: SRain Fina Lid SRain; too dark"
+    },
+    {
+     "kind": "picture",
+     "slot": 2,
+     "step": "frames",
+     "why": "kept: source text: Flare Star Rain Lasswell; source text: Rain Lid acag Rain"
+    },
+    {
+     "kind": "picture",
+     "slot": 3,
+     "step": "frames",
+     "why": "kept: source text: Blizzard Rain Lass Blizzard; source text: Lasswell Lasswell; source text: new allies allies [text]"
+    },
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "frames",
+     "why": "moved to ff-resonance-turn-based-direct-trailer.mp4 at 14.04 s (too dark)"
+    },
+    {
+     "kind": "picture",
+     "slot": 6,
+     "step": "frames",
+     "why": "moved to ff-resonance-turn-based-direct-trailer.mp4 at 71.5 s (soft or blurred (3.2); soft or blurred (4.0))"
+    },
+    {
+     "kind": "text",
+     "slot": "reel",
+     "step": "a",
+     "why": "soft shade under line group(s) [0]: bright footage behind them"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 301,
+  "queue_wait_secs": 1,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1187,
+  "peak_mem_mb": 2579,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 113381,
+  "peak_disk_mb": 114404,
+  "min_disk_free_mb": 131702,
+  "setup_min": 0.12,
+  "story": "ff-resonance-turn-based-direct",
+  "job_sha": "f3e576155b4c582aa3da3a61fb3496f2b92a705a",
+  "dispatches": 2,
+  "sound": "bed:neon (the launch trailer has English narration under burned subtitles; our bed)",
+  "footage": true
  }
 ]
