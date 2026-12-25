@@ -14542,22 +14542,28 @@
    },
    "reel": {
     "slot": "2026-12-25T17:10:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-25T17:10:00Z (was: quick_out)",
+  "note": "reel live 2026-12-25T17:10:00Z (was: scheduled)",
   "published": [
    {
     "kind": "quick",
     "published_at": "2026-12-25T15:54:00Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-25T18:53:47Z"
    }
   ],
   "published_at": "2026-12-25T15:54:00Z",
   "quick_at": "2026-12-25T15:54:00Z",
-  "since": "2026-12-25T17:21:34Z",
+  "reel_at": "2026-12-25T18:53:47Z",
+  "since": "2026-12-25T17:10:00Z",
   "slot": "2026-12-25T17:10:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-25-falcom-new-ys-hope-2027": {
   "commission": "reel",
@@ -14868,7 +14874,8 @@
    },
    "reel": {
     "slot": "2026-12-25T18:40:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
   "note": "quick live 2026-12-25T16:49:00Z (was: scheduled)",
@@ -14876,10 +14883,15 @@
    {
     "kind": "quick",
     "published_at": "2026-12-25T16:49:00Z"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-25T18:53:47Z"
    }
   ],
   "published_at": "2026-12-25T16:49:00Z",
   "quick_at": "2026-12-25T16:49:00Z",
+  "reel_at": "2026-12-25T18:53:47Z",
   "since": "2026-12-25T16:49:00Z",
   "slot": "2026-12-25T20:49:00+04:00",
   "state": "published"
@@ -15404,6 +15416,10 @@
     "slot": "2026-12-25T21:22:00+04:00",
     "state": "published",
     "via": "buffer"
+   },
+   "reel": {
+    "slot": "2026-12-25T19:50:00Z",
+    "state": "scheduled"
    }
   },
   "note": "quick live 2026-12-25T17:22:08Z (was: scheduled)",
