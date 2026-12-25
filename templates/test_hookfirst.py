@@ -112,6 +112,20 @@ class HookFirst(unittest.TestCase):
             HF.layout(dict(self.J, hook_first={'block': 'Zelda فيلم'}))
 
 
+class CoverOnly(unittest.TestCase):
+    def test_a_hook_first_opening_is_found(self):
+        d = tempfile.mkdtemp()
+        try:
+            a = os.path.join(d, 'a.mp4')
+            subprocess.run(['ffmpeg', '-nostdin', '-y', '-v', 'error', '-f', 'lavfi', '-i', 'smptebars=s=270x480:r=30:d=2.5', '-f', 'lavfi',
+                            '-i', 'color=c=white:s=270x480:r=30:d=2', '-filter_complex',
+                            "[0:v]drawbox=x=20:y=290:w=230:h=160:color=orange:t=fill:enable='gt(t,0.4)',setsar=1,format=yuv420p[x];"
+                            '[1:v]setsar=1,format=yuv420p[y];[x][y]concat=n=2:v=1[v]', '-map', '[v]', a], check=True)
+            self.assertAlmostEqual(R.old_cover_end(a), 2.5, delta=0.1)
+        finally:
+            shutil.rmtree(d)
+
+
 class TwoChecks(unittest.TestCase):
     """24 Dec 2026: the copy edit reads both texts, and a text that does not fit is caught before the render."""
     OK = {'block': 'توسعة Steelslayer', 'line': 'مجانًا في 2027'}

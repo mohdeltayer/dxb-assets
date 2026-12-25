@@ -3762,6 +3762,15 @@ def old_cover_end(path):
         cuts = [float(x) for x in re.findall(r'pts_time:([0-9.]+)', r.stderr) if 0.3 <= float(x) <= 3.3]
         if not cuts:
             return 0.0
+        import hookfirst as HF                  # a hook-first opening: its words and push-in move, its picture does not
+        hf = next((c for c in cuts if HF.HOLD - 0.05 <= c <= HF.HOLD + 0.15), None)
+        if hf:
+            two = [np.frombuffer(subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-ss', f'{t:.3f}', '-i', path, '-frames:v', '1',
+                                                 '-vf', 'scale=27:48:flags=area', '-f', 'rawvideo', '-pix_fmt', 'gray', '-'],
+                                                capture_output=True, check=True).stdout, dtype='uint8').reshape(48, 27)[6:26]
+                   for t in (0.05, hf - 0.15)]  # the upper half, above the words
+            if min(x.std() for x in two) > 3 and np.corrcoef(two[0].ravel(), two[1].ravel())[0, 1] > 0.85:
+                return hf
         cut = cuts[0]
         frames = []
         for t in (0.05, max(0.1, cut - 0.12)):

@@ -2558,6 +2558,9 @@ def own_frame_cover(job, upath, video, reel_src=None, reel_t0=0.0):
     judge (a face or a whole figure, no readable text, the hook off the subject), full screen at most COVER_MAX_ZOOM,
     with the hook layer and the jingle, joined ahead of `video` (in place). Returns a note, or None when no frame passes
     (the caller then keeps the old cover)."""
+    import hookfirst as HF
+    if HF.on():                                 # one look (25 Dec 2026): never the old cover
+        return None
     import reel
     import framepick as FP
     from PIL import Image
