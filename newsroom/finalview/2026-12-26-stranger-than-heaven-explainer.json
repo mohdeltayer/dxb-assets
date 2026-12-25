@@ -78,6 +78,60 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-25T22:59:12Z",
+   "by": "sth-viewer-4",
+   "file": "cards/2026-12/stranger-than-heaven-explainer-january-15-direct-reel-v4.mp4",
+   "sha": "0389766a600c69132571067d00c032660f0d886538b96ddc99123023278d3d56",
+   "cap_hash": "953f028c1eeb7e16f4164873e87ffdc3359a6599a869bcc5c74673396a990150",
+   "believes": [
+    "Stranger Than Heaven is an upcoming game from RGG Studio, published by SEGA, releasing on 15 January (2027 per the captions).",
+    "It is an action-adventure whose story spans fifty years, five Japanese cities and five eras, beginning in 1915 with a character named Makoto Daito.",
+    "Its Steam page lists no Arabic support.",
+    "This is an explainer compiled by the outlet (green «دليل» chip), sourced from Steam, with SEGA footage."
+   ],
+   "faults": [
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "frame 3.0s-10.5s",
+     "text": "Lower subtitle starts right at the bottom edge of the footage; a tiny faint round play-like icon sits at the upper left",
+     "why": "Cosmetic crowding and a stray-looking mark. All text remains readable.",
+     "owner": "text_fit"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "cover",
+     "severity": "minor",
+     "where": "cover",
+     "text": "«يوم 15» in the large green box, then «يناير Stranger Than Heaven» on a separate grey line",
+     "why": "The date «15 يناير» is split across two blocks and the month runs into the game name. There is no verb (تصدر), so a first glance does not say clearly that this is a release date. The grey line is also fairly faint."
+    },
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "instagram",
+     "text": "«في خمس مدن يابانية وخمس حقب، وتبدأ عام 1915 مع Makoto Daito» (the frames at 8.0s and 10.5s also say it begins in 1915)",
+     "why": "Steam says the story begins in San Francisco in 1915, after which Daito travels to Japan. A reader may assume it opens in a Japanese city. Nothing stated is false."
+    },
+    {
+     "kind": "unsupported",
+     "severity": "minor",
+     "where": "instagram, x, threads",
+     "text": "«أكشن ومغامرة»",
+     "why": "The Steam genre line reads Action, Adventure, RPG, so RPG is left out. The store description itself says action-adventure."
+    },
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 5.5s",
+     "text": "A faint translucent blocky shape over the middle of the street shot, beside the character's arm",
+     "why": "It looks like a leftover of a trailer transition or overlay. It does not hide any text or change the meaning."
+    }
+   ],
+   "result": "sent_back"
   }
  ]
 }
