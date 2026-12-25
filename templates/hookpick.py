@@ -226,7 +226,7 @@ def judge(c, places, W, H, used=()):
         if ts:
             s -= min(34.0, 10 + 500 * share) if title else 5
             why.append(f'printed text ({share:.1%} of the tile)')
-            if any(b[0] < 0 or b[2] > W for b in ts):
+            if any(b[0] < 0 or b[2] > W or b[1] < gy0 - 4 < b[3] - 8 for b in ts):
                 s -= 10
                 why.append('printed text cut by the edge')
         win = (int(x0 / 8), int((y0 + gy0) / 8), int((x0 + W) / 8), int((y0 + gy1) / 8))
@@ -299,25 +299,27 @@ def places_for(job):
 
 
 def small_print(rows, tmp, W, H):
-    """Per row, the lettering the tile itself shows at full size and the read of the whole picture missed: a game's own
-    player names and labels (Steam top five, 25 Dec 2026: «Orange», «Purple» along the top). Boxes in 0..1 of the picture."""
+    """Per row, the lettering a tile shows at full size and the read of the whole picture missed: a game's own player names
+    and labels (Steam top five, 25 Dec 2026: «Orange», «Purple» along the top). The picture is read in five overlapping
+    tiles side by side, so moving the crop never uncovers an unread one. Boxes in 0..1 of the picture."""
     from PIL import Image
     d = tempfile.mkdtemp(dir=tmp)
     y0, y1 = int(GRID[0] * H), int(GRID[1] * H)
-    paths, sizes = [], []
+    at, paths = [], []
     for i, r in enumerate(rows):
         im = Image.open(r[0]['path']).convert('RGB')
-        sizes.append(im.size)
-        p = os.path.join(d, f'{i}.png')
-        crop(im, r[2], r[5]['zoom'], r[5]['ytop'], W, H).crop((0, y0, W, y1)).save(p)
-        paths.append(p)
-    out = []
-    for r, (iw, ih), found in zip(rows, sizes, printed(paths)):
-        k = max(W / iw, H / ih) * r[5]['zoom']
-        x, y = (iw * k - W) * r[2], (ih * k - H) * r[5]['ytop']
-        bs = [((b[0] * W + x) / (iw * k), (b[1] * (y1 - y0) + y0 + y) / (ih * k), (b[2] * W + x) / (iw * k),
-               (b[3] * (y1 - y0) + y0 + y) / (ih * k)) for b in found]
-        out.append([b for b in bs if not any(_over(b, q) > 0.5 for q in r[0].get('printed') or [])])
+        k = max(W / im.width, H / im.height)
+        for fo in ((0, 0.25, 0.5, 0.75, 1) if im.width * k > W * 1.2 else (0.5,)):
+            p = os.path.join(d, f'{i}-{fo}.png')
+            crop(im, fo, 1.0, 0.3, W, H).crop((0, y0, W, y1)).save(p)
+            paths.append(p)
+            at.append((i, im.width * k, im.height * k, (im.width * k - W) * fo, (im.height * k - H) * 0.3))
+    out = [[] for _ in rows]
+    for (i, sw, sh, x, y), found in zip(at, printed(paths)):
+        for b in found:
+            b = ((b[0] * W + x) / sw, (b[1] * (y1 - y0) + y0 + y) / sh, (b[2] * W + x) / sw, (b[3] * (y1 - y0) + y0 + y) / sh)
+            if not any(_over(b, q) > 0.5 for q in (rows[i][0].get('printed') or []) + out[i]):
+                out[i].append(b)
     return out
 
 
@@ -343,16 +345,12 @@ def pick(job, upath, tmp, resolved=None):
     if not rows:
         return None, 0.5, places[0][0], 'no readable picture'
     rows.sort(key=lambda r: -r[1])
-    for _ in range(2):                                      # the second time for tiles the first one moved
-        look = rows[:6] + [r for r in rows[6:] if r[0]['tier'] == 0][:2]
-        moved = False
-        for r, more in zip(look, small_print(look, tmp, reel.W, reel.H)):
-            if more:                                        # judged again, now with the labels in the tile known
-                r[0]['printed'], moved = (r[0].get('printed') or []) + more, True
-                rows[next(i for i, x in enumerate(rows) if x is r)] = (r[0],) + tuple(judge(r[0], places, reel.W, reel.H, used))
-        rows.sort(key=lambda r: -r[1])
-        if not moved:
-            break
+    look = rows[:4] + [r for r in rows[4:] if r[0]['tier'] == 0][:1]
+    for r, more in zip(look, small_print(look, tmp, reel.W, reel.H)):
+        if more:                                            # judged again, now with every label known
+            r[0]['printed'] = (r[0].get('printed') or []) + more
+            rows[next(i for i, x in enumerate(rows) if x is r)] = (r[0],) + tuple(judge(r[0], places, reel.W, reel.H, used))
+    rows.sort(key=lambda r: -r[1])
     for r in rows[:6] + [r for r in rows[6:] if r[0]['tier'] == 0]:
         print(f"hook first: {r[1]:6.1f} {r[0]['kind']} {r[0].get('file') or os.path.basename(r[0]['path'])} "
               f"{'' if r[0]['t'] is None else '%.1f s ' % r[0]['t']}focus {r[2]:.2f} foot {r[3]}: {', '.join(r[4]) or 'no subject read'}",
