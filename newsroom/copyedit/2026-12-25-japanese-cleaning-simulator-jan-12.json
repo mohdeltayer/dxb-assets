@@ -1,6 +1,6 @@
 {
  "story": "2026-12-25-japanese-cleaning-simulator-jan-12",
- "state": "approved",
+ "state": "sent_back",
  "rounds": [
   {
    "at": "2026-12-25T23:20:54Z",
@@ -10,14 +10,39 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-25T23:26:40Z",
+   "by": "cs-copy-3",
+   "hash_read": "7bfdb907236097a54ae923b88da11124642cf81d8c427d850384e13819a00269",
+   "claims": 11,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "hook_first",
+     "field": "hook_first_line",
+     "text": "لعبة Japanese Cleaning Simulator",
+     "why": "too long for one line (about 40, limit 36): use a shorter fact, or leave the line out"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-25T23:27:27Z",
+   "by": "cs-copy-4",
+   "hash_read": "f847251385a302522f4662b3a20f46a15331c019e0edab56f22bd1e4bfc34526",
+   "claims": 10,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "hook_first_block",
+     "text": "لعبة التنظيف اليابانية",
+     "why": "This block is alone on screen and is the profile-grid picture, but it does not name the game: it is a loose Arabic rendering of the title, so a viewer cannot tell which game it is. It also reads as 'the Japanese(-made) cleaning game', while the source says only that the game is set in Japan. The writer should name Japanese Cleaning Simulator."
+    }
+   ],
+   "result": "sent_back"
   }
  ],
- "approval": {
-  "id": "ce-49e8906169b1",
-  "hash": "49e8906169b14367f2083977fcc93b718ce123cd07c90c664430e7ed51b880ee",
-  "at": "2026-12-25T23:20:54Z",
-  "by": "cs-copy-1",
-  "round": 1
- },
  "event": "other"
 }
