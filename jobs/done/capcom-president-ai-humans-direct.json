@@ -6,8 +6,8 @@
  "skin": "house",
  "cut": false,
  "track": "bed",
- "jingle": "neon",
- "sound": "neon",
+ "jingle": "neon_c",
+ "sound": "neon_c",
  "layout": "showcase",
  "showcase_bg": "blur",
  "showcase_fit": "full",
@@ -102,12 +102,7 @@
    "capcom-president-ai-humans-direct-trailer.mp4",
    17.8,
    3.4,
-   [
-    [
-     0.0,
-     0.5
-    ]
-   ]
+   0.76
   ]
  ],
  "lines": [
@@ -299,5 +294,58 @@
    17.8,
    "the trailer shown whole"
   ]
- ]
+ ],
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "stations": {
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-25T08:23:06Z"
+  },
+  "assets": {
+   "result": "fixed",
+   "at": "2026-12-25T08:23:06Z",
+   "what": "1 kept key art of another game skipped"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "pass",
+   "at": "2026-12-25T08:23:06Z",
+   "station": "sound"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-25T08:23:06Z",
+   "what": "1 kept key art of another game skipped",
+   "station": "assets"
+  }
+ ],
+ "art_skip": [
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2590240/da29947e3dfd89871abb0524022eafc7850cce4f/ss_da29947e3dfd89871abb0524022eafc7850cce4f.1920x1080.jpg?t=1796980775"
+ ],
+ "distinct_pictures": 0,
+ "freshness": {
+  "assets": [
+   {
+    "file": "capcom-president-ai-humans-direct-trailer.mp4",
+    "kind": "video",
+    "date": "2025-05-23",
+    "how": "dated url"
+   },
+   {
+    "file": "capcom-president-ai-humans-direct-keyart.jpg",
+    "kind": "keyart",
+    "date": null,
+    "how": "unknown"
+   }
+  ],
+  "latest_release": "2025-02-27",
+  "actions": [],
+  "secs": 0.3
+ }
 }
