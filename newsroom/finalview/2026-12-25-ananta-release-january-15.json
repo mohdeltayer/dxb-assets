@@ -38,6 +38,50 @@
     }
    ],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-25T02:18:40Z",
+   "by": "fv-helper-ananta",
+   "file": "cards/2026-12/ananta-january-15-hookfirst-direct-reel-v3.mp4",
+   "sha": "9ec1bce910c8e89fbd31baf84c9e2563168096b5f45f89c193cd57240e9d5eca",
+   "cap_hash": "3eb0996a2e7a6d7038ecc431c4fa6b7cd965ea85b360642adbd0cc6e447d40cf",
+   "believes": [
+    "رسميًا: لعبة ANANTA المجانية تصدر يوم 15 يناير (2027 بحسب الكابشن)",
+    "هي لعبة أدوار بعالم مفتوح حضري من NetEase Games",
+    "صفحة اللعبة على Steam تدرج العربية ضمن اللغات المدعومة"
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "quantity",
+     "severity": "minor",
+     "where": "cover",
+     "text": "15 يناير (also in all frames and captions)",
+     "why": "The source's Steam release date field reads 14 Jan, 2027, while the description on the same page says 'Global release January 15th, 2027'. The Reel follows the developer's stated global date, so it is supported; the gap is most likely a time zone one."
+    },
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "cover",
+     "text": "تصدر مجانًا 15 يناير",
+     "why": "Thin grey text over a busy blue background and the character's jacket has low contrast. It is still readable."
+    },
+    {
+     "kind": "graphic",
+     "severity": "minor",
+     "where": "frame 5.5s",
+     "text": "Character in green holds a blue pan- or paddle-like object; a small skull warning sign is on the wall at left; barbed wire on the fence",
+     "why": "Noted for completeness. No blood, gore, clear weapon or violence in the frame; the held object cannot be identified with certainty and nothing is being struck."
+    },
+    {
+     "kind": "graphic",
+     "severity": "minor",
+     "where": "frame 8.0s",
+     "text": "Character holds what looks like a wine glass toward the camera",
+     "why": "Possible alcohol imagery, not graphic. No blood, gore or weapons."
+    }
+   ],
+   "result": "approved"
   }
  ],
  "approval": {
@@ -45,7 +89,7 @@
   "sha": "9ec1bce910c8e89fbd31baf84c9e2563168096b5f45f89c193cd57240e9d5eca",
   "cap_hash": "3eb0996a2e7a6d7038ecc431c4fa6b7cd965ea85b360642adbd0cc6e447d40cf",
   "file": "cards/2026-12/ananta-january-15-hookfirst-direct-reel-v3.mp4",
-  "at": "2026-12-24T22:29:36Z",
-  "by": "a0a8693cb089fcb5d"
+  "at": "2026-12-25T02:18:40Z",
+  "by": "fv-helper-ananta"
  }
 }
