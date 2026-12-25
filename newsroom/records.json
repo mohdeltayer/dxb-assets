@@ -14358,7 +14358,7 @@
   "state": "published"
  },
  "2026-12-25-backrooms-savior-mar-8": {
-  "commission": "quick",
+  "commission": "reel",
   "forms": {
    "quick": {
     "slot": "2026-12-25T20:58:00+04:00",
@@ -14554,7 +14554,7 @@
    }
   },
   "note": "reel scheduled for 2026-12-25T21:30:00Z",
-  "since": "2026-12-25T20:27:08Z",
+  "since": "2026-12-25T21:17:37Z",
   "slot": "2026-12-25T21:30:00Z",
   "state": "scheduled"
  },
@@ -15475,12 +15475,13 @@
    },
    {
     "kind": "reel",
-    "published_at": "2026-12-25T20:27:31Z"
+    "published_at": "2026-12-25T19:50:00Z",
+    "via": "buffer"
    }
   ],
   "published_at": "2026-12-25T17:22:08Z",
   "quick_at": "2026-12-25T17:22:08Z",
-  "reel_at": "2026-12-25T20:27:31Z",
+  "reel_at": "2026-12-25T19:50:00Z",
   "since": "2026-12-25T17:22:08Z",
   "slot": "2026-12-25T21:22:00+04:00",
   "state": "published"
@@ -15603,22 +15604,29 @@
    },
    "reel": {
     "slot": "2026-12-25T20:30:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick live 2026-12-25T19:28:00Z; Reel owed (was: scheduled)",
+  "note": "reel live 2026-12-25T20:30:00Z (was: quick_out)",
   "published": [
    {
     "kind": "quick",
     "published_at": "2026-12-25T19:28:00Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-25T20:30:00Z",
+    "via": "buffer"
    }
   ],
   "published_at": "2026-12-25T19:28:00Z",
   "quick_at": "2026-12-25T19:28:00Z",
-  "since": "2026-12-25T19:28:00Z",
+  "reel_at": "2026-12-25T20:30:00Z",
+  "since": "2026-12-25T20:30:00Z",
   "slot": "2026-12-25T20:30:00Z",
-  "state": "quick_out"
+  "state": "published"
  },
  "2026-12-25-tokyo-stories-2027-window": {
   "commission": "reel",
