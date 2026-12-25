@@ -176,6 +176,11 @@ class Pick(unittest.TestCase):
             self.assertLess(foot, HF.BOTTOM, k)
             self.assertFalse(m['covers'], k)
 
+    def test_a_low_face_ends_clear_of_the_text_and_its_shade(self):
+        for y in (0.5, 0.55, 0.6, 0.66):
+            why = self.judge(faces=[(0.4, y, 0.6, y + 0.12)], people=[(0.2, y - 0.02, 0.8, 1.0)])[3]
+            self.assertFalse([w for w in why if 'shade' in w or 'covers a face' in w], (y, why))
+
     def test_a_face_beats_none_and_a_title_loses(self):
         plain = self.judge()[0]
         self.assertGreater(self.judge(faces=[(0.4, 0.2, 0.6, 0.32)], people=[(0.2, 0.18, 0.8, 0.9)])[0], plain)

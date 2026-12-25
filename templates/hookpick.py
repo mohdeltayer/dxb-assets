@@ -258,7 +258,7 @@ def judge(c, places, W, H, used=()):
             if hid > 0.04:
                 p -= 45 + 30 * hid
                 w2.append('the text covers a face')
-            dim = (0, min(b[1] for b in bx) - SHADE, W, H)              # the shade behind the texts: a face in it reads dark
+            dim = (0, min(b[1] for b in bx) - SHADE, W, foot + SHADE)   # the shade behind the texts: a face in it reads dark
             veil = max((_over(b, dim) for b in big), default=0)
             if veil > 0.15 and hid <= 0.04:
                 p -= 10 + 20 * veil
