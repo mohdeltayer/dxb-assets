@@ -1,0 +1,18 @@
+{
+ "job": "japanese-cleaning-simulator-jan-11-direct",
+ "at": "2026-12-25T23:25:23Z",
+ "run": "51863463111",
+ "verdict": "fail",
+ "findings": [
+  {
+   "check": "render",
+   "detail": "raise ValueError(f'headline fits neither {HEAD_LINES} nor {HEAD_LINES + 1} lines at {HEAD_FLOOR} px; '"
+  },
+  {
+   "check": "render",
+   "detail": "ValueError: headline fits neither 2 nor 3 lines at 60 px; cut it to a few words: لعبة Japanese Cleaning Simulator"
+  }
+ ],
+ "quick_only": false,
+ "reason": "raise ValueError(f'headline fits neither {HEAD_LINES} nor {HEAD_LINES + 1} lines at {HEAD_FLOOR} px; '; ValueError: headline fits neither 2 nor 3 lines at 60 px; cut it to a few words: لعبة Japanese Cleaning Simulator"
+}
