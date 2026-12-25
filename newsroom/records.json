@@ -5230,12 +5230,16 @@
    "quick": {
     "slot": "2026-12-23T12:25:00+04:00",
     "state": "scheduled"
+   },
+   "reel": {
+    "slot": "2026-12-25T06:35:00Z",
+    "state": "scheduled"
    }
   },
-  "note": "over 2 h past its slot 2026-12-23T12:25:00+04:00 with no proof of publish (was: scheduled)",
-  "since": "2026-12-23T10:27:41Z",
-  "slot": "2026-12-23T12:25:00+04:00",
-  "state": "overdue"
+  "note": "reel scheduled for 2026-12-25T06:35:00Z (was: overdue)",
+  "since": "2026-12-25T06:13:27Z",
+  "slot": "2026-12-25T06:35:00Z",
+  "state": "scheduled"
  },
  "2026-12-22-higgsfield-ai-video-concept-art-accusation-kotaku": {
   "commission": "quick",
@@ -14363,13 +14367,22 @@
   "forms": {
    "reel": {
     "slot": "2026-12-25T06:00:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-25T06:00:00Z",
-  "since": "2026-12-25T04:44:20Z",
+  "note": "reel live 2026-12-25T06:00:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-25T06:14:15Z"
+   }
+  ],
+  "published_at": "2026-12-25T06:14:15Z",
+  "reel_at": "2026-12-25T06:14:15Z",
+  "since": "2026-12-25T06:00:00Z",
   "slot": "2026-12-25T06:00:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-25-path-of-exile-2-free-mystery-box": {
   "commission": "quick",
@@ -14431,10 +14444,11 @@
     "state": "scheduled"
    }
   },
-  "note": "story scheduled for 2026-12-25T11:05:00+04:00",
-  "since": "2026-12-25T05:14:08Z",
+  "note": "held: quick post done, Reel not made: every cover showed another character or effects under Nanoha's name, the fresh job too (was: scheduled)",
+  "reason": "quick post done, Reel not made: every cover showed another character or effects under Nanoha's name, the fresh job too",
+  "since": "2026-12-25T06:14:15Z",
   "slot": "2026-12-25T11:05:00+04:00",
-  "state": "scheduled"
+  "state": "held"
  },
  "2026-12-25-steam-top-five-peaks": {
   "commission": "reel",
