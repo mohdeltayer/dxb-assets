@@ -14493,12 +14493,12 @@
    },
    {
     "kind": "reel",
-    "published_at": "2026-12-25T18:27:40Z"
+    "published_at": "2026-12-25T20:27:31Z"
    }
   ],
   "published_at": "2026-12-25T16:37:00Z",
   "quick_at": "2026-12-25T16:37:00Z",
-  "reel_at": "2026-12-25T18:27:40Z",
+  "reel_at": "2026-12-25T20:27:31Z",
   "since": "2026-12-25T17:40:00Z",
   "slot": "2026-12-25T17:40:00Z",
   "state": "published"
@@ -14740,13 +14740,22 @@
   "forms": {
    "reel": {
     "slot": "2026-12-25T19:20:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-25T19:20:00Z",
-  "since": "2026-12-25T19:17:42Z",
+  "note": "reel live 2026-12-25T19:20:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-25T20:27:31Z"
+   }
+  ],
+  "published_at": "2026-12-25T20:27:31Z",
+  "reel_at": "2026-12-25T20:27:31Z",
+  "since": "2026-12-25T19:20:00Z",
   "slot": "2026-12-25T19:20:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-25-gdd-creator-oony-team-free-dec-31": {
   "commission": "reel",
@@ -15103,12 +15112,12 @@
    },
    {
     "kind": "reel",
-    "published_at": "2026-12-25T18:27:40Z"
+    "published_at": "2026-12-25T20:27:31Z"
    }
   ],
   "published_at": "2026-12-25T16:25:00Z",
   "quick_at": "2026-12-25T16:25:00Z",
-  "reel_at": "2026-12-25T18:27:40Z",
+  "reel_at": "2026-12-25T20:27:31Z",
   "since": "2026-12-25T18:10:00Z",
   "slot": "2026-12-25T18:10:00Z",
   "state": "published"
@@ -15435,7 +15444,8 @@
    },
    "reel": {
     "slot": "2026-12-25T19:50:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
   "note": "quick live 2026-12-25T17:22:08Z (was: scheduled)",
@@ -15444,10 +15454,15 @@
     "kind": "quick",
     "published_at": "2026-12-25T17:22:08Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-25T20:27:31Z"
    }
   ],
   "published_at": "2026-12-25T17:22:08Z",
   "quick_at": "2026-12-25T17:22:08Z",
+  "reel_at": "2026-12-25T20:27:31Z",
   "since": "2026-12-25T17:22:08Z",
   "slot": "2026-12-25T21:22:00+04:00",
   "state": "published"
