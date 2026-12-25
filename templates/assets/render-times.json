@@ -415641,5 +415641,223 @@
   "sound": "bed:neon (trailer cut in short pieces with its own song and on-screen text; our bed)",
   "footage": true,
   "upload_secs": 4.0
+ },
+ {
+  "name": "hashino-jrpg-3-direct-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-25T13:27Z",
+  "stages": {
+   "checks": 4.2,
+   "montage": 25.2,
+   "text": 31.0,
+   "audio": 0.4,
+   "outro": 12.2
+  },
+  "total": 73.1,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-25T13:25Z",
+  "finished_at": "2026-12-25T13:27Z",
+  "render_min": 1.22,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "hashino-jrpg-3-direct-cover.jpg",
+    "still": true,
+    "zoom": 1.0
+   },
+   {
+    "shot": 1,
+    "file": "hashino-jrpg-3-direct-trailer.mp4",
+    "start": 2.13,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.71,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "hashino-jrpg-3-direct-trailer.mp4",
+    "start": 15.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.71,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "hashino-jrpg-3-direct-trailer.mp4",
+    "start": 33.69,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.71,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 4,
+    "file": "hashino-jrpg-3-direct-trailer.mp4",
+    "start": 42.5,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.71,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 5,
+    "file": "hashino-jrpg-3-direct-trailer.mp4",
+    "start": 10.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.71,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 6,
+    "file": "hashino-jrpg-3-direct-trailer.mp4",
+    "start": 66.8,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.71,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 1.0,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 1.78,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "hook-first (key art (Steam hero): art-0b9ecb909a01.jpg)",
+  "cover_rung": "hook-first: official art",
+  "cover_art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2679460/library_hero_2x.jpg?t=1798070285",
+  "cover_rule4": "hook-first checks: whole face",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -18.72,
+   "input_tp": -6.21,
+   "gain_db": 4.72,
+   "target": -14.0,
+   "card_untouched_from": 20.9,
+   "result": "fixed",
+   "what": "body -18.7 LUFS, -6.2 dBTP: one gain of +4.72 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 17.5,
+   "still_share": 0.144,
+   "longest_still": 2.6,
+   "cuts_per_10s": 8.65,
+   "held_under_text": 0.014,
+   "secs": 20.8,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 19.6,
+   "shots": 51.6,
+   "checks": 122.3,
+   "render": 171.3,
+   "after": 33.1
+  },
+  "softgate": {
+   "warnings": 10,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 1,
+     "step": "frames",
+     "why": "kept: no clear subject (85% empty); soft or blurred (2.3); source text: [text]; too dark"
+    },
+    {
+     "kind": "picture",
+     "slot": 3,
+     "step": "frames",
+     "why": "moved to hashino-jrpg-3-direct-trailer.mp4 at 33.69 s (black; no clear subject (100% empty); soft or blurred (0.0); soft or blurred (3.5))"
+    },
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "frames",
+     "why": "kept: source text: Heismay Heismay"
+    },
+    {
+     "kind": "picture",
+     "slot": 5,
+     "step": "frames",
+     "why": "kept: soft or blurred (2.6)"
+    },
+    {
+     "kind": "picture",
+     "slot": 6,
+     "step": "frames",
+     "why": "kept: too dark"
+    },
+    {
+     "kind": "text",
+     "slot": "reel",
+     "step": "a",
+     "why": "soft shade under line group(s) [1]: bright footage behind them"
+    },
+    {
+     "kind": "text",
+     "slot": "line 1",
+     "step": "a",
+     "why": "4.8 s of 5.9 s: shot 1 lengthened by 1.23 s"
+    },
+    {
+     "kind": "text",
+     "slot": "line 2",
+     "step": "a",
+     "why": "8.7 s of 9.1 s: shot 6 lengthened by 0.42 s"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 399,
+  "queue_wait_secs": 1,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1252,
+  "peak_mem_mb": 2684,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 113273,
+  "peak_disk_mb": 114414,
+  "min_disk_free_mb": 131692,
+  "setup_min": 0.13,
+  "story": "hashino-jrpg-3-direct",
+  "job_sha": "133b03c33a6516d87bb8a538b028ad92b8d25bcb",
+  "dispatches": 1,
+  "sound": "bed:neon_c (trailer cut in short pieces with its own music; our bed)",
+  "footage": true
  }
 ]

@@ -17,8 +17,8 @@
  "kind_news": "news",
  "story_class": "news",
  "theme": "spectacle",
- "jingle": "neon",
- "sound": "neon",
+ "jingle": "neon_c",
+ "sound": "neon_c",
  "game_footage": false,
  "subject_person": false,
  "name": "hashino-jrpg-3-direct",
@@ -45,15 +45,10 @@
  ],
  "shots": [
   [
-   "hashino-jrpg-3-direct-trailer.mp4",
-   40.0,
+   "hashino-jrpg-3-direct-cover.jpg",
+   null,
    2.4,
-   [
-    [
-     0.0,
-     0.5
-    ]
-   ]
+   0.5
   ],
   [
    "hashino-jrpg-3-direct-trailer.mp4",
@@ -92,12 +87,7 @@
    "hashino-jrpg-3-direct-trailer.mp4",
    42.5,
    2.2,
-   [
-    [
-     0.0,
-     0.5
-    ]
-   ]
+   0.33
   ],
   [
    "hashino-jrpg-3-direct-trailer.mp4",
@@ -125,10 +115,22 @@
  "lines": [
   [
    0,
+   1,
+   [
+    [
+     "يطمح كاتسورا هاشينو إلى الوصول بألعاب\nتقمص الأدوار اليابانية إلى «JRPG 3.0».",
+     {
+      "size": 40
+     }
+    ]
+   ]
+  ],
+  [
+   2,
    6,
    [
     [
-     "يطمح كاتسورا هاشينو إلى الوصول بألعاب تقمص الأدوار اليابانية إلى «JRPG 3.0».\nويعدّ ألعاب تقمص الأدوار الأولى على الحاسب 1.0، وما طوّره الإخراج والسرد 2.0.\nولم يحن موعد الإعلان عن لعبته الجديدة بعد.",
+     "ويعدّ ألعاب تقمص الأدوار الأولى على الحاسب 1.0،\nوما طوّره الإخراج والسرد 2.0.\nولم يحن موعد الإعلان عن لعبته الجديدة بعد.",
      {
       "size": 40
      }
@@ -148,7 +150,7 @@
   ]
  ],
  "spoken": "يطمح كاتسورا هاشينو إلى الوصول بألعاب تقمص الأدوار اليابانية إلى «JRPG 3.0». ويعدّ ألعاب تقمص الأدوار الأولى على الحاسب 1.0، وما طوّره الإخراج والسرد 2.0. ولم يحن موعد الإعلان عن لعبته الجديدة بعد.",
- "headline": "مخرج Persona يعمل\nعلى لعبة RPG جديدة",
+ "headline": "لعبة Metaphor\nمخرج Persona يعمل\nعلى لعبة RPG جديدة",
  "label": "تقرير",
  "chip": "تقرير",
  "game": "Metaphor: ReFantazio",
@@ -160,9 +162,8 @@
  "genre": [
   "rpg"
  ],
- "hook": "هاشينو يطمح\nإلى JRPG 3.0",
- "opener_hook": "هاشينو يطمح\nإلى JRPG 3.0",
- "hook_short": "هاشينو يطمح\nإلى JRPG 3.0",
+ "hook": "مخرج Persona يعمل\nعلى لعبة RPG جديدة",
+ "opener_hook": "مخرج Persona يعمل\nعلى لعبة RPG جديدة",
  "source": "المصدر: فاميتسو (Famitsu)",
  "date": "2026-12-25",
  "opener": {
@@ -324,5 +325,69 @@
   "Atlus official site atlus.co.jp (front and news pages): no portrait of Hashino found",
   "Metaphor official site metaphor.atlus.com: no portrait found",
   "Wikimedia Commons: request refused by rate limit; web search found no official press photo"
- ]
+ ],
+ "text_fit": {
+  "fitted": true,
+  "result": "fixed"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fixed",
+   "at": "2026-12-25T13:22:29Z",
+   "what": "lines 1-1: re-broken at whole clauses; lines 1-1: reading time: two whole clauses share one line; lines 1-1: reading time: a line is still short of its shots; the render lengthens the shot under it; cover hook: no complete short form; the p"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-25T13:22:32Z"
+  },
+  "assets": {
+   "result": "fixed",
+   "at": "2026-12-25T13:22:32Z",
+   "what": "first shot on hashino-jrpg-3-direct-cover.jpg (shows Metaphor: ReFantazio)"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fixed",
+   "at": "2026-12-25T13:22:29Z",
+   "what": "lines 1-1: re-broken at whole clauses; lines 1-1: reading time: two whole clauses share one line; lines 1-1: reading time: a line is still short of its shots; the render lengthens the shot under it; cover hook: no complete short form; the p",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-25T13:22:32Z",
+   "station": "sound"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-25T13:22:32Z",
+   "what": "first shot on hashino-jrpg-3-direct-cover.jpg (shows Metaphor: ReFantazio)",
+   "station": "assets"
+  }
+ ],
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "freshness": {
+  "assets": [
+   {
+    "file": "hashino-jrpg-3-direct-trailer.mp4",
+    "kind": "video",
+    "date": "2025-06-25",
+    "how": "dated url"
+   },
+   {
+    "file": "hashino-jrpg-3-direct-cover.jpg",
+    "kind": "keyart",
+    "date": null,
+    "how": "unknown"
+   }
+  ],
+  "latest_release": "2024-10-10",
+  "actions": [],
+  "secs": 0.2
+ }
 }
