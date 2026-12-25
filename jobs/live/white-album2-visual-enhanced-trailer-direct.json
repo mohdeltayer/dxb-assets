@@ -12,7 +12,7 @@
  "kind_news": "trailer",
  "render_lane": "server",
  "skin": "house",
- "headline": "أول عرض لنسخة\nWHITE ALBUM2",
+ "headline": "أول عرض لنسخة WHITE ALBUM2",
  "source": "المصدر: AQUAPLUS",
  "date": "2026-12-25",
  "texts": {
@@ -147,5 +147,22 @@
  "rerender": {
   "reason": "factual_error",
   "note": "v1 drew story lines under a trailer and played the stretch twice; v2 carries only the source line"
- }
+ },
+ "text_fit": {
+  "fitted": true,
+  "result": "pass"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "pass",
+   "at": "2026-12-25T17:45:33Z"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "pass",
+   "at": "2026-12-25T17:45:33Z",
+   "station": "text_fit"
+  }
+ ]
 }
