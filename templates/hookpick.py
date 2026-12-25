@@ -178,6 +178,7 @@ def judge(c, places, W, H, used=()):
     people = [tuple(b[:4]) for b in det.get('boxes') or [] if (b[4] == 0 or b[4] >= 14) and (len(b) < 6 or b[5] >= SURE)]
     texts = [tuple(t) for t in det.get('text') or []] + [tuple(w[1:]) for w in FP.words(c['path'])]
     texts += [tuple(t) for t in c.get('printed') or [] if not any(_over(t, q) > 0.6 for q in texts)]
+    texts = [t for t in texts if not any(_over(t, f) > 0.5 for f in faces)]     # drawn eyes read as letters (Famitsu, 25 Dec)
     gy0, gy1 = GRID[0] * H, GRID[1] * H
     best, view = None, []
     low = any(f[3] >= 0.4 for f in faces)
@@ -206,7 +207,9 @@ def judge(c, places, W, H, used=()):
             sure = any(_over(b, p) > 0.5 for p in map(px, people))   # the figure model agrees: not a pattern read as a face
             s += (30 if lit and sure else 18 if lit else 12) + 14 * min(1.0, (b[3] - b[1]) / (0.22 * H)) - 10 * abs((b[0] + b[2]) / 2 / W - 0.5)
             why.append(('whole face' if sure else 'perhaps a face') + ('' if lit else f', dim ({lum:.0f})'))
-            if b[1] - 0.4 * (b[3] - b[1]) < gy0:                     # the box is the face: the hair and the brow sit above it
+            body = [p for p in map(px, people) if _over(b, p) > 0.5]
+            if (min(p[1] for p in body) + 8 if body else b[1] - 0.4 * (b[3] - b[1])) < gy0:   # the figure's own top, else the
+                # brow and hair a face box leaves out
                 s -= 16
                 why.append('the head is cut at the top')
         cut = [b for b in fs if b not in whole and (b[3] - b[1]) >= 0.05 * H]
