@@ -1,6 +1,6 @@
 {
  "story": "2026-12-25-ff7-revelation-hamaguchi-final-polish",
- "state": "approved",
+ "state": "sent_back",
  "rounds": [
   {
    "at": "2026-12-25T10:12:42Z",
@@ -10,14 +10,24 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-25T10:21:43Z",
+   "by": "a6f40282a078d074d",
+   "hash_read": "eadfdd899031c77b8e7cc79cc1c60fa5b0369c575e497ded633e9f41cf54c748",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "hook_first_block",
+     "text": "الصقل الأخير",
+     "why": "The hook-first opening never names the game. Read with hook_first_line it is «الصقل الأخير، موعدها 8 أبريل», and a viewer cannot tell which game it is about. The block is also the profile-grid picture. «موعدها» has no antecedent, since «الصقل» is masculine and no game has been named. The writer needs to put the game's name in this opening.",
+     "fix": ""
+    }
+   ],
+   "result": "sent_back"
   }
  ],
- "approval": {
-  "id": "ce-d7d5b762b4d9",
-  "hash": "d7d5b762b4d9dbfe8d88530efeead06a3fa2d5e1bc8daea19a48e8c57a23d9a2",
-  "at": "2026-12-25T10:12:42Z",
-  "by": "a7a2ad5838ff4d315",
-  "round": 1
- },
  "event": "other"
 }
