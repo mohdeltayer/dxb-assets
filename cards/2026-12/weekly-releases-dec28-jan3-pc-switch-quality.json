@@ -1,0 +1,57 @@
+{
+ "label": "qc:check",
+ "flags": [
+  "cover picture enlarged 1.78x (accepted up to 1.5x)",
+  "body footage enlarged past 1.5x: wr-disco.jpg 2.0x, wr-univ-a.jpg 2.0x, wr-99-a.jpg 2.0x"
+ ],
+ "numbers": {
+  "cover_scale": 1.78,
+  "body_scales": [
+   [
+    "wr-hunt-a.jpg",
+    0.56
+   ],
+   [
+    "wr-hunt-b.jpg",
+    0.56
+   ],
+   [
+    "wr-frog-a.jpg",
+    0.56
+   ],
+   [
+    "wr-frog-b.jpg",
+    0.56
+   ],
+   [
+    "wr-disco.jpg",
+    2.0
+   ],
+   [
+    "wr-univ-a.jpg",
+    2.0
+   ],
+   [
+    "wr-univ-b.jpg",
+    0.56
+   ],
+   [
+    "wr-99-a.jpg",
+    2.0
+   ],
+   [
+    "wr-99-b.jpg",
+    0.56
+   ]
+  ],
+  "cover_detail": 1.4,
+  "text_px": {
+   "hook": 84,
+   "header": 76,
+   "lines": 56
+  },
+  "lines_per_card": 2
+ },
+ "look": "not configured (no ANTHROPIC_API_KEY on this runner)",
+ "secs": 1.8
+}
