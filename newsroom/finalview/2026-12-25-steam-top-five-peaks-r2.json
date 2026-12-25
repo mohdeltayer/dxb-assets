@@ -1,0 +1,51 @@
+{
+ "story": "2026-12-25-steam-top-five-peaks-r2",
+ "state": "sent_back",
+ "rounds": [
+  {
+   "at": "2026-12-25T01:44:59Z",
+   "by": "abc2097db14faa271",
+   "file": "cards/2026-12/steam-top-five-peaks-dec25-r2-reel-v2.mp4",
+   "sha": "8af197265c20c6668c9fa9b5fd8fb41ee70d02cf6bd3dd0c330e41bffb391243",
+   "cap_hash": "4a6d43368e8a63e28f964c8a3132b3559d2512fa569d61c748f1639e53093bd4",
+   "believes": [
+    "From the cover alone: the PUBG game shown is number one on Steam, with a peak of 1.3 million players",
+    "Official Steam figures for 23 December give the top five games by peak concurrent players: Counter-Strike 2 about 1.31M, PUBG about 842K, Dota 2 about 770K, Path of Exile 2 about 478K, ROB RUN about 380K"
+   ],
+   "faults": [
+    {
+     "kind": "cover",
+     "severity": "blocking",
+     "where": "cover",
+     "text": "PUBG art with «الصدارة على Steam بذروة 1.3 مليون», no game named",
+     "why": "A viewer would take the pictured PUBG to be the leader with 1.3 million. The source gives 1.31M to Counter-Strike 2; PUBG is second with about 842K. Use Counter-Strike 2 art or name the game in the hook.",
+     "owner": "picture"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "unsupported",
+     "severity": "minor",
+     "where": "frame 28.0s",
+     "text": "Top five, ROB RUN fifth (also in the Instagram caption)",
+     "why": "To verify before publishing: the source extract lists ranks 1, 2, 3, 5, 6, 7, 8 and 52 but no rank 4, so it does not show that the omitted entry (perhaps a non-game) has a lower peak than ROB RUN."
+    },
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 25.5s",
+     "text": "Tech-tree screen (modern guns, vehicles) under the fading «Path of Exile 2» line",
+     "why": "The picture changes to the next segment's footage before the caption finishes, so this screen briefly sits under Path of Exile 2, which it does not match. The caption is mid-fade, so the overlap looks short."
+    },
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 28.0s",
+     "text": "Static tech-tree menu under the ROB RUN line",
+     "why": "The frames alone do not let a viewer (or me) confirm that this menu is from ROB RUN; it shows no title and no gameplay."
+    }
+   ],
+   "result": "sent_back"
+  }
+ ]
+}

@@ -38,14 +38,51 @@
     }
    ],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-25T01:45:46Z",
+   "by": "aafc20608c433cdab",
+   "file": "cards/2026-12/roblox-texas-settlement-direct-reel-v3.mp4",
+   "sha": "cc11bca8e9dc5a34dace0514c282275a86c3d62dab1cffa765963e34b8aef255",
+   "cap_hash": "d20cf016e1075a87b1dcf80aae16cb70120f4f532cdcde6e36cb8dfd2eab78d2",
+   "believes": [
+    "Roblox agreed to a $75 million settlement with the state of Texas, announced by the Texas Attorney General",
+    "Roblox will tighten age verification and restrict adults' communication with children",
+    "Roblox will set default screen time limits for children under 13"
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "cover",
+     "severity": "minor",
+     "where": "cover",
+     "text": "تسوية Roblox بمبلغ 75 مليونًا",
+     "why": "The cover gives no currency and names neither Texas nor the child-safety subject. The dollar amount and Texas appear a few seconds later."
+    },
+    {
+     "kind": "cover",
+     "severity": "minor",
+     "where": "cover",
+     "text": "Headline laid over the Report menu, covering 'What was the issue?'",
+     "why": "Overlapping text looks cluttered, though the Arabic headline is still readable."
+    },
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 18.0s",
+     "text": "Roblox Kids (under 9) / Roblox Select (9-15) / Roblox (16+) screens shown with the under-13 screen-time line",
+     "why": "These are Roblox's own images of age tiers, not screen-time limits. The source does not tie the tiers to the settlement, so a viewer could associate them with it."
+    }
+   ],
+   "result": "approved"
   }
  ],
  "approval": {
-  "id": "fv-cc11bca8e9-d9a40a",
+  "id": "fv-cc11bca8e9-d20cf0",
   "sha": "cc11bca8e9dc5a34dace0514c282275a86c3d62dab1cffa765963e34b8aef255",
-  "cap_hash": "d9a40a4aaa85e2e6580e274fae450182292b6e82c0fd9072cd70417837100ef7",
+  "cap_hash": "d20cf016e1075a87b1dcf80aae16cb70120f4f532cdcde6e36cb8dfd2eab78d2",
   "file": "cards/2026-12/roblox-texas-settlement-direct-reel-v3.mp4",
-  "at": "2026-12-25T01:23:39Z",
-  "by": "a504a9841bdcf54e7"
+  "at": "2026-12-25T01:45:46Z",
+  "by": "aafc20608c433cdab"
  }
 }
