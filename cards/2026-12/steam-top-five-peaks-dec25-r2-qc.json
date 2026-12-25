@@ -1,6 +1,6 @@
 {
  "name": "steam-top-five-peaks-dec25-r2",
- "out": "cards/2026-12/steam-top-five-peaks-dec25-r2-reel-v4.mp4",
+ "out": "cards/2026-12/steam-top-five-peaks-dec25-r2-reel-v5.mp4",
  "verdict": "pass",
  "warnings": [
   {
@@ -54,8 +54,8 @@
    "why": "3.9 s of 4.0 s: shot 6 lengthened by 0.15 s"
   }
  ],
- "job_to_pass_min": 4.3,
- "at": "2026-12-25T02:39:30Z",
+ "job_to_pass_min": 4.5,
+ "at": "2026-12-25T02:47:48Z",
  "findings": [],
  "notes": [
   "length 31.8 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
@@ -65,8 +65,8 @@
   "estimate: headline: 26 characters on one line with a Latin name: about 22 fit; cut or rebreak (estimate; the server font check is final)"
  ],
  "autofixed": [],
- "job_sha": "8c6ad9fff66c770b728f374cd75438c2be06f87c",
- "dispatches": 5,
+ "job_sha": "14ca915bb75328ccc548af2a5d9824c07aeaf892",
+ "dispatches": 6,
  "source_summary": {
   "min_height": null,
   "max_zoom": 2.13,
@@ -96,10 +96,9 @@
   "setup": 0.12,
   "fetch": 0.02,
   "shots": 0.01,
-  "checks": 0.04,
-  "render": 2.54,
-  "after": 0.24,
-  "upload": 0.08,
-  "job": 2.85
+  "checks": 0.03,
+  "render": 2.6,
+  "after": 0.25,
+  "job": 2.92
  }
 }
