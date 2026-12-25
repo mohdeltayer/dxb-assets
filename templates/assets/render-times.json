@@ -407742,5 +407742,157 @@
   "sound": "bed:neon_c (a legal settlement explained over official stills; our bed)",
   "footage": false,
   "upload_secs": 3.0
+ },
+ {
+  "name": "weekly-releases-dec28-jan3-pc-switch-reel-v2.mp4",
+  "profile": "standard",
+  "at": "2026-12-25T00:49Z",
+  "stages": {
+   "checks": 3.1,
+   "montage": 18.8,
+   "text": 76.0,
+   "audio": 0.7,
+   "outro": 15.3
+  },
+  "total": 113.9,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-25T00:47Z",
+  "finished_at": "2026-12-25T00:49Z",
+  "render_min": 1.9,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "wr-cover.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 1,
+    "file": "wr-hunt-a.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 2,
+    "file": "wr-frog-a.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 3,
+    "file": "wr-disco.jpg",
+    "still": true,
+    "zoom": 8.93
+   },
+   {
+    "shot": 4,
+    "file": "wr-univ-b.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 5,
+    "file": "wr-99-a.jpg",
+    "still": true,
+    "zoom": 8.93
+   },
+   {
+    "shot": 6,
+    "file": "wr-99-b.jpg",
+    "still": true,
+    "zoom": 1.78
+   }
+  ],
+  "source_summary": {
+   "min_height": null,
+   "max_zoom": 8.93,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": null,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "passing frame",
+  "cover_rung": "4: trailer frame",
+  "cover_art": "wr-hunt-a.jpg at 0.00 s",
+  "cover_rule4": "met",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -19.39,
+   "input_tp": -5.84,
+   "gain_db": 4.84,
+   "target": -14.0,
+   "card_untouched_from": 40.067,
+   "result": "fixed",
+   "what": "body -19.4 LUFS, -5.8 dBTP: one gain of +4.84 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 69.0,
+   "still_share": 0.922,
+   "longest_still": 5.5,
+   "cuts_per_10s": 1.75,
+   "held_under_text": 0.005,
+   "secs": 40.0,
+   "storybook": false,
+   "mode": "report-only",
+   "over": true
+  },
+  "pipeline": {
+   "fetch": 1.1,
+   "shots": 0.3,
+   "checks": 0.3,
+   "render": 171.5,
+   "after": 14.4
+  },
+  "softgate": {
+   "warnings": 7,
+   "ladder": [
+    {
+     "kind": "text",
+     "slot": "line 2",
+     "step": "a",
+     "why": "4.5 s of 5.0 s: shot 1 lengthened by 0.59 s"
+    },
+    {
+     "kind": "text",
+     "slot": "line 3",
+     "step": "a",
+     "why": "4.5 s of 5.2 s: shot 2 lengthened by 0.8 s"
+    },
+    {
+     "kind": "text",
+     "slot": "line 4",
+     "step": "a",
+     "why": "4.5 s of 4.9 s: shot 3 lengthened by 0.45 s"
+    },
+    {
+     "kind": "text",
+     "slot": "line 5",
+     "step": "a",
+     "why": "4.5 s of 5.5 s: shot 4 lengthened by 1.09 s"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 188,
+  "queue_wait_secs": 2,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1288,
+  "peak_mem_mb": 2702,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 112058,
+  "peak_disk_mb": 113377,
+  "min_disk_free_mb": 132729,
+  "setup_min": 0.13,
+  "story": "weekly-releases-dec28-jan3-pc-switch",
+  "job_sha": "202a2673e4d2ef8b8558d9631d65eda19fbfc395",
+  "dispatches": 2,
+  "sound": "bed:digest (five games on official stills, no trailer sound (list of games, our bed))",
+  "footage": false
  }
 ]
