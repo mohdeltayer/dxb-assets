@@ -14250,13 +14250,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-25T11:50:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-25T11:50:00+04:00 (was: building)",
-  "since": "2026-12-25T07:14:13Z",
+  "note": "quick live 2026-12-25T07:50:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-25T07:50:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-25T07:50:00Z",
+  "quick_at": "2026-12-25T07:50:00Z",
+  "since": "2026-12-25T07:50:00Z",
   "slot": "2026-12-25T11:50:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-24-zeverland-early-access-feb-17": {
   "commission": "quick",
@@ -14365,8 +14375,16 @@
  },
  "2026-12-25-cyberconnect2-denies-chainsaw-man-jjk-games": {
   "commission": "quick",
-  "since": "2026-12-25T08:11:28Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-25T13:00:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-25T13:00:00+04:00 (was: building)",
+  "since": "2026-12-25T08:45:58Z",
+  "slot": "2026-12-25T13:00:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-25-cyberconnect2-no-chainsaw-man-game": {
   "commission": "quick",
@@ -14491,7 +14509,8 @@
   "forms": {
    "quick": {
     "slot": "2026-12-25T11:22:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "reel": {
     "slot": "2026-12-25T08:10:00Z",
@@ -14499,13 +14518,29 @@
    },
    "story": {
     "slot": null,
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-25T08:10:00Z",
-  "since": "2026-12-25T07:49:29Z",
+  "note": "quick live 2026-12-25T07:22:00Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-25T07:22:00Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2026-12-25T08:05:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-25T07:22:00Z",
+  "quick_at": "2026-12-25T07:22:00Z",
+  "since": "2026-12-25T07:22:00Z",
   "slot": "2026-12-25T08:10:00Z",
-  "state": "scheduled"
+  "state": "quick_out",
+  "story_at": "2026-12-25T08:05:00Z"
  },
  "2026-12-25-path-of-exile-2-free-mystery-box": {
   "commission": "quick",
