@@ -1,6 +1,6 @@
 {
  "name": "cyberconnect2-no-chainsaw-man-direct",
- "out": "cards/2026-12/cyberconnect2-no-chainsaw-man-direct-reel-v1.mp4",
+ "out": "cards/2026-12/cyberconnect2-no-chainsaw-man-direct-reel-v2.mp4",
  "verdict": "pass",
  "warnings": [
   {
@@ -22,14 +22,6 @@
   {
    "stage": "frames",
    "detail": "shot 7: nar-trailer.mp4 at 44.0 s: source text: GON SHIPPUDEN KISHIMOTO ment; source text: GON WEG BOR SHIPPUDEN; no clean moment among 4 candidates, kept"
-  },
-  {
-   "stage": "headline",
-   "detail": "headline cut to two lines at the fixed 76 px: «استوديو CyberConnect2 ينفي\nتطوير لعبة Chainsaw Man» -> «استوديو CyberConnect2 ينفي تطوير»"
-  },
-  {
-   "stage": "headline",
-   "detail": "headline cut to two lines at the fixed 76 px: «استوديو CyberConnect2 ينفي\nتطوير لعبة Chainsaw Man» -> «استوديو CyberConnect2 ينفي تطوير»"
   }
  ],
  "ladder": [
@@ -52,19 +44,23 @@
    "why": "soft shade under line group(s) [0]: bright footage behind them"
   }
  ],
- "job_to_pass_min": 5.4,
- "at": "2026-12-25T20:44:14Z",
+ "job_to_pass_min": 5.2,
+ "at": "2026-12-25T20:57:41Z",
  "findings": [],
  "notes": [
   "length 14.4 s before the end card (target 12 to 20 s)",
   "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
-  "render_job: lifeless: {\"score\": 16.9, \"still_share\": 0.202, \"longest_still\": 1.8, \"cuts_per_10s\": 12.5, \"held_under_text\": 0.018, \"secs\": 16.8, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}",
-  "estimate: headline: 26 characters on one line with a Latin name: about 22 fit; cut or rebreak (estimate; the server font check is final)",
-  "estimate: headline: 23 characters on one line with a Latin name: about 22 fit; cut or rebreak (estimate; the server font check is final)"
+  "render_job: lifeless: {\"score\": 16.9, \"still_share\": 0.202, \"longest_still\": 1.8, \"cuts_per_10s\": 12.5, \"held_under_text\": 0.018, \"secs\": 16.8, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
  ],
- "autofixed": [],
- "job_sha": "031c7f4c026d5415921c80f5e3f77d4c2fb8fdca",
- "dispatches": 2,
+ "autofixed": [
+  {
+   "where": "text fit",
+   "rule": "text_fit",
+   "what": "fixed: cover hook: hook_short «لا لعبة Chainsaw Man لدى CyberConnect2» (shortened by rule; the hook is drawn first when it fits)"
+  }
+ ],
+ "job_sha": "cdbdf425a30a9a953bf7db949da35807bffd9386",
+ "dispatches": 3,
  "source_summary": {
   "min_height": 1080,
   "max_zoom": 0.56,
@@ -90,14 +86,389 @@
  },
  "job_path": "jobs/done/cyberconnect2-no-chainsaw-man-direct.json",
  "stage_minutes": {
-  "queue": 0.02,
-  "setup": 0.12,
-  "fetch": 0.18,
-  "shots": 0.17,
-  "checks": 1.2,
-  "render": 1.91,
-  "after": 0.57,
-  "upload": 0.07,
-  "job": 4.03
+  "queue": 0.05,
+  "setup": 0.1,
+  "fetch": 0.11,
+  "shots": 0.16,
+  "checks": 1.22,
+  "render": 1.94,
+  "after": 0.6,
+  "job": 4.05
+ },
+ "job_after_autofix": {
+  "story_class": "news",
+  "built_by": "production-2",
+  "render_lane": "server",
+  "theme": "spectacle",
+  "style": "lines",
+  "template": "trailer",
+  "skin": "house",
+  "cut": false,
+  "track": "bed",
+  "jingle": "launch",
+  "sound": "launch",
+  "layout": "showcase",
+  "showcase_bg": "blur",
+  "showcase_fit": "full",
+  "showcase_rows": 3,
+  "head_size": 76,
+  "story_blocks": true,
+  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+  "kind_news": "report",
+  "name": "cyberconnect2-no-chainsaw-man-direct",
+  "story": "2026-12-25-cyberconnect2-denies-chainsaw-man-jjk-games",
+  "footage_source": "steam:1020790",
+  "out": "cards/2026-12/cyberconnect2-no-chainsaw-man-direct-reel-v2.mp4",
+  "spoken": "ونفى أيضًا تطوير لعبة Jujutsu Kaisen. وجاء رده على منشورات من حسابات ساخرة.",
+  "headline": "لا لعبة Chainsaw Man\nلدى CyberConnect2",
+  "label": "تقرير",
+  "chip": "تقرير",
+  "game": "CyberConnect2",
+  "game_short": "CyberConnect2",
+  "game_key": "cyberconnect2",
+  "game_aliases": [
+   "CyberConnect2",
+   "NARUTO X BORUTO Ultimate Ninja STORM CONNECTIONS",
+   "Naruto"
+  ],
+  "genre": [
+   "fighting"
+  ],
+  "texts": {
+   "instagram": "استوديو CyberConnect2 ينفي تطوير لعبتي Chainsaw Man وJujutsu Kaisen\n\nقال رئيس الاستوديو هيروشي ماتسوياما (Hiroshi Matsuyama) إن الاستوديو لا يطوّر أيًا منهما ولا يملك حقوق الألعاب لهما، ردًا على منشورات من حسابات ساخرة.\n\nالمصدر: Automaton\n\n#ألعاب #أخبار_الألعاب #CyberConnect2",
+   "reel_x": "في الفيديو: لقطات من Naruto Storm Connections، إحدى ألعاب CyberConnect2. ورئيس الاستوديو ينفي تطوير لعبة Chainsaw Man أو لعبة Jujutsu Kaisen.",
+   "reel_threads": "في الفيديو: لقطات من Naruto Storm Connections، إحدى ألعاب CyberConnect2. ورئيس الاستوديو ينفي تطوير لعبة Chainsaw Man أو لعبة Jujutsu Kaisen.\n\nالمصدر: Automaton"
+  },
+  "source": "المصدر: Automaton",
+  "date": "2026-12-26",
+  "game_footage": false,
+  "bed_reason": "the news is a statement, not a trailer; our bed",
+  "reel_check": {
+   "source read and first report noted": "yes",
+   "not already posted (ledger find)": "yes: quick post only",
+   "angle before lines": "yes",
+   "footage first, official": "yes, Steam store trailer",
+   "credit on every clip": "yes",
+   "sound": "our bed",
+   "picture matches the lines": "yes: labelled as Naruto footage",
+   "no graphic content in any shot": "yes: shots viewed"
+  },
+  "decision_log": {
+   "new": "the studio denies making a Chainsaw Man or Jujutsu Kaisen game",
+   "cover": "(d) the official Steam library art of the studio's Naruto game",
+   "beats": "the second denial, the parody accounts"
+  },
+  "certainty": "reported",
+  "footage": [
+   {
+    "file": "nar-trailer.mp4",
+    "url": "https://video.akamai.steamstatic.com/store_trailers/1020790/634548/d094bb96df15353a6d614436e90cecca43345606/1750607407/hls_264_master.m3u8?t=1701222220",
+    "stream": true,
+    "seconds": 48,
+    "start": 0,
+    "own_trailer": false,
+    "note": "official Steam store trailer of the studio's Naruto game"
+   },
+   {
+    "file": "nar-hero.jpg",
+    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1020790/library_hero.jpg",
+    "kind": "keyart",
+    "subject": true,
+    "note": "official Steam library art: Naruto, whole"
+   }
+  ],
+  "shots": [
+   [
+    "nar-trailer.mp4",
+    8.0,
+    2.4,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "nar-trailer.mp4",
+    10.0,
+    2.0,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "nar-trailer.mp4",
+    6.0,
+    2.0,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "nar-trailer.mp4",
+    26.0,
+    2.4,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "nar-trailer.mp4",
+    16.2,
+    1.8,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "nar-trailer.mp4",
+    36.0,
+    2.0,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "nar-trailer.mp4",
+    32.0,
+    2.0,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "nar-trailer.mp4",
+    44.0,
+    2.6,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ]
+  ],
+  "lines": [
+   [
+    0,
+    4,
+    [
+     [
+      "ونفى أيضًا تطوير\nلعبة Jujutsu Kaisen.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ],
+   [
+    4,
+    8,
+    [
+     [
+      "وجاء رده على منشورات\nمن حسابات ساخرة.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    8,
+    "اللقطات من لعبة Naruto · المصدر: Automaton",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ],
+  "hook": "استوديو CyberConnect2 ينفي\nلعبة Chainsaw Man",
+  "hook_short": "لا لعبة Chainsaw Man لدى CyberConnect2",
+  "hook_first": {
+   "block": "نفي من\nالاستوديو",
+   "line": "لا لعبة Chainsaw Man لديه"
+  },
+  "opener": {
+   "auto": true,
+   "cover_fixed": true,
+   "cover_at": [
+    [
+     "nar-hero.jpg",
+     0
+    ]
+   ]
+  },
+  "cut_ok": [
+   [
+    "nar-trailer.mp4",
+    8.0,
+    "one stretch of the official trailer"
+   ],
+   [
+    "nar-trailer.mp4",
+    10.0,
+    "one stretch of the official trailer"
+   ],
+   [
+    "nar-trailer.mp4",
+    6.0,
+    "one stretch of the official trailer"
+   ],
+   [
+    "nar-trailer.mp4",
+    26.0,
+    "one stretch of the official trailer"
+   ],
+   [
+    "nar-trailer.mp4",
+    16.2,
+    "one stretch of the official trailer"
+   ],
+   [
+    "nar-trailer.mp4",
+    36.0,
+    "one stretch of the official trailer"
+   ],
+   [
+    "nar-trailer.mp4",
+    32.0,
+    "one stretch of the official trailer"
+   ],
+   [
+    "nar-trailer.mp4",
+    44.0,
+    "one stretch of the official trailer"
+   ]
+  ],
+  "frame_ok": [
+   [
+    "nar-trailer.mp4",
+    8.0,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "nar-trailer.mp4",
+    10.0,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "nar-trailer.mp4",
+    6.0,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "nar-trailer.mp4",
+    26.0,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "nar-trailer.mp4",
+    16.2,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "nar-trailer.mp4",
+    36.0,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "nar-trailer.mp4",
+    32.0,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "nar-trailer.mp4",
+    44.0,
+    "showcase layout shows the whole frame"
+   ]
+  ],
+  "letterbox_ok": [
+   [
+    "nar-trailer.mp4",
+    8.0,
+    "the trailer shown whole"
+   ],
+   [
+    "nar-trailer.mp4",
+    10.0,
+    "the trailer shown whole"
+   ],
+   [
+    "nar-trailer.mp4",
+    6.0,
+    "the trailer shown whole"
+   ],
+   [
+    "nar-trailer.mp4",
+    26.0,
+    "the trailer shown whole"
+   ],
+   [
+    "nar-trailer.mp4",
+    16.2,
+    "the trailer shown whole"
+   ],
+   [
+    "nar-trailer.mp4",
+    36.0,
+    "the trailer shown whole"
+   ],
+   [
+    "nar-trailer.mp4",
+    32.0,
+    "the trailer shown whole"
+   ],
+   [
+    "nar-trailer.mp4",
+    44.0,
+    "the trailer shown whole"
+   ]
+  ],
+  "max_zoom": 2.0,
+  "rerender": {
+   "reason": "the headline's second line was dropped on screen",
+   "note": "two short lines"
+  },
+  "text_fit": {
+   "fitted": true,
+   "result": "fixed"
+  },
+  "stations": {
+   "text_fit": {
+    "result": "fixed",
+    "at": "2026-12-25T20:53:30Z",
+    "what": "cover hook: hook_short «لا لعبة Chainsaw Man لدى CyberConnect2» (shortened by rule; the hook is drawn first when it fits)"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "fixed",
+    "at": "2026-12-25T20:53:30Z",
+    "what": "cover hook: hook_short «لا لعبة Chainsaw Man لدى CyberConnect2» (shortened by rule; the hook is drawn first when it fits)",
+    "station": "text_fit"
+   }
+  ]
  }
 }
