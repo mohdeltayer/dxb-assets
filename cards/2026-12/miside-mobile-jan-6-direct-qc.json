@@ -1,6 +1,6 @@
 {
  "name": "miside-mobile-jan-6-direct",
- "out": "cards/2026-12/miside-mobile-jan-6-direct-reel-v1.mp4",
+ "out": "cards/2026-12/miside-mobile-jan-6-direct-reel-v2.mp4",
  "verdict": "pass",
  "warnings": [
   {
@@ -42,19 +42,19 @@
    "why": "3.3 s of 4.9 s: shot 2 lengthened by 1.61 s"
   }
  ],
- "job_to_pass_min": 10.9,
- "at": "2026-12-25T07:32:59Z",
+ "job_to_pass_min": 10.4,
+ "at": "2026-12-25T07:46:01Z",
  "findings": [],
  "notes": [
   "length 21.5 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
   "pace: nothing changes for 5.3 s at 0.0, 5.5 s at 5.5, 4.6 s at 11.3, 5.4 s at 16.1 (change every 4 s)",
   "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
-  "render_job: lifeless: {\"score\": 10.3, \"still_share\": 0.15, \"longest_still\": 0.7, \"cuts_per_10s\": 4.58, \"held_under_text\": 0.042, \"secs\": 24.0, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}",
+  "render_job: lifeless: {\"score\": 11.0, \"still_share\": 0.154, \"longest_still\": 0.8, \"cuts_per_10s\": 4.58, \"held_under_text\": 0.046, \"secs\": 24.0, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}",
   "estimate: headline: 3 lines: the live path sets three lines at 60 px (estimate)"
  ],
  "autofixed": [],
- "job_sha": "e04bda0d12dd34e072833b6e27285060eee6b0b6",
- "dispatches": 2,
+ "job_sha": "a622d91b9831edf22e97836555aade22370ff81d",
+ "dispatches": 3,
  "source_summary": {
   "min_height": 1080,
   "max_zoom": 0.56,
@@ -70,7 +70,7 @@
   "cards/2026-12/miside-mobile-jan-6-direct-look-3.jpg"
  ],
  "person_shown": "n/a",
- "sound": "bed:stats (news lines read over the clip; the story is a mobile release date, not a trailer)",
+ "sound": "bed:neon_c (news lines read over the clip; the story is a mobile release date, not a trailer)",
  "shot_read": null,
  "stations": {
   "assets": {
@@ -80,14 +80,13 @@
  },
  "job_path": "jobs/done/miside-mobile-jan-6-direct.json",
  "stage_minutes": {
-  "queue": 0.03,
+  "queue": 0.02,
   "setup": 0.13,
-  "fetch": 0.26,
-  "shots": 3.09,
-  "checks": 0.54,
-  "render": 4.87,
-  "after": 0.55,
-  "upload": 0.07,
-  "job": 9.32
+  "fetch": 0.19,
+  "shots": 3.1,
+  "checks": 0.56,
+  "render": 4.68,
+  "after": 0.56,
+  "job": 9.08
  }
 }
