@@ -409184,5 +409184,170 @@
   "sound": "bed:digest (a player numbers list on official stills; our bed)",
   "footage": false,
   "upload_secs": 5.0
+ },
+ {
+  "name": "february-2027-five-games-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-25T03:26Z",
+  "stages": {
+   "checks": 2.2,
+   "montage": 26.9,
+   "text": 84.8,
+   "audio": 0.8,
+   "outro": 13.8
+  },
+  "total": 128.5,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-25T03:24Z",
+  "finished_at": "2026-12-25T03:26Z",
+  "render_min": 2.14,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "fe-cover.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 1,
+    "file": "fe-metro-a.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 2,
+    "file": "fe-metro-b.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 3,
+    "file": "fe-mura.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 4,
+    "file": "fe-tr.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 5,
+    "file": "fe-fable.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 6,
+    "file": "fe-ff.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 7,
+    "file": "fe-ff.jpg",
+    "still": true,
+    "zoom": 1.78
+   }
+  ],
+  "source_summary": {
+   "min_height": null,
+   "max_zoom": 1.78,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": null,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "key art",
+  "cover_rung": "today's cover (fallback)",
+  "cover_rule4": "not met: art: none passed | frames: face under our text; figure cut by the edge; figure too small or partial (a hand, a back, a crowd); no character (an object, a hand or scenery)",
+  "cover_fallback": "today",
+  "cover_reason": "frames: face under our text; figure cut by the edge; figure too small or partial (a hand, a back, a crowd); no character (an object, a hand or scenery)",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -19.39,
+   "input_tp": -5.84,
+   "gain_db": 4.84,
+   "target": -14.0,
+   "card_untouched_from": 40.033,
+   "result": "fixed",
+   "what": "body -19.4 LUFS, -5.8 dBTP: one gain of +4.84 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 68.5,
+   "still_share": 0.912,
+   "longest_still": 5.1,
+   "cuts_per_10s": 1.5,
+   "held_under_text": 0.015,
+   "secs": 39.9,
+   "storybook": false,
+   "mode": "report-only",
+   "over": true
+  },
+  "pipeline": {
+   "fetch": 1.8,
+   "shots": 0.3,
+   "checks": 0.3,
+   "render": 238.2,
+   "after": 15.1
+  },
+  "softgate": {
+   "warnings": 7,
+   "ladder": [
+    {
+     "kind": "text",
+     "slot": "line 2",
+     "step": "a",
+     "why": "3.5 s of 4.1 s: shot 1 lengthened by 0.66 s"
+    },
+    {
+     "kind": "text",
+     "slot": "line 3",
+     "step": "a",
+     "why": "3.3 s of 3.9 s: shot 2 lengthened by 0.72 s"
+    },
+    {
+     "kind": "text",
+     "slot": "line 4",
+     "step": "a",
+     "why": "3.5 s of 3.9 s: shot 3 lengthened by 0.45 s"
+    },
+    {
+     "kind": "text",
+     "slot": "line 5",
+     "step": "a",
+     "why": "4.3 s of 5.2 s: shot 4 lengthened by 1.0 s"
+    },
+    {
+     "kind": "text",
+     "slot": "line 7",
+     "step": "a",
+     "why": "4.3 s of 4.9 s: shot 6 lengthened by 0.68 s"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 256,
+  "queue_wait_secs": 2,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1218,
+  "peak_mem_mb": 2734,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 112344,
+  "peak_disk_mb": 113820,
+  "min_disk_free_mb": 132286,
+  "setup_min": 0.13,
+  "story": "february-2027-five-games",
+  "job_sha": "857cd073f28607ad5ae97f54eafcfb395c022f36",
+  "dispatches": 1,
+  "sound": "bed:digest (five games on official stills, no trailer sound (list of games, our bed))",
+  "footage": false
  }
 ]
