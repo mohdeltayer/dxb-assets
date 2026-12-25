@@ -25,6 +25,7 @@ FEET = (1470, 1330, 1190, 1050, 910, 770)    # the block's lowest edge, low firs
 SPREAD, TOP = 10, 26                          # frames across each trailer; pictures read at most
 GRID = (240 / 1920, 1680 / 1920)              # the 3:4 tile inside the 9:16 frame
 DARK, BRIGHT = 46, 205
+NAMED_OK = 12.0                               # the named picture stands from this score up; "cover_fixed" holds it at any
 ZOOMS = ((1.0, 0.3), (1.25, 0.0), (1.25, 1.0), (1.5, 0.0), (1.5, 1.0))   # crop: enlarged by, top (0) or foot (1) kept
 ART = ('key art', 'story image', 'event art', 'person photo')
 SURE = 0.45                                   # a figure read weaker than this is smoke or scenery
@@ -365,9 +366,10 @@ def pick(job, upath, tmp, resolved=None):
               f"{'' if r[0]['t'] is None else '%.1f s ' % r[0]['t']}focus {r[2]:.2f} foot {r[3]}: {', '.join(r[4]) or 'no subject read'}",
               flush=True)
     fixed = bool((job.get('opener') or {}).get('cover_fixed'))
-    own = next((r for r in rows if r[0]['tier'] == 0 and (fixed or not (r[5]['title'] or r[5]['covers'] or r[5].get('used')))), None)
+    own = next((r for r in rows if r[0]['tier'] == 0 and (fixed or not r[5]['title'] and not r[5]['covers']
+                and not r[5].get('used') and (r[1] >= NAMED_OK or r[1] >= rows[0][1] - 14))), None)
     if own and not own[5]['figure'] and not fixed:                                           # an official picture with a
-        better = next((r for r in rows if r[0]['tier'] == 1 and r[0].get('file') != own[0].get('file') and r[5]['figure'] and not r[5]['title'] and not r[5]['covers'] and not r[5].get('used')
+        better = next((r for r in rows if r[5]['figure'] and not r[5]['title'] and not r[5]['covers'] and not r[5].get('used')
                        and r[1] >= own[1] + 12), None)      # clear character goes before a named one without ("cover_fixed" keeps it)
         if better:
             print('hook first: the named picture shows no character we can read; one that does takes its place', flush=True)

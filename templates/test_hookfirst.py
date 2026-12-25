@@ -200,6 +200,32 @@ class Pick(unittest.TestCase):
         self.assertGreater(self.judge(faces=[(0.4, 0.2, 0.6, 0.32)], people=[(0.2, 0.18, 0.8, 0.9)])[0], plain)
         self.assertLess(self.judge(text=[(0.1, 0.2, 0.9, 0.35)])[0], plain)
 
+    def test_the_crop_never_slides_off_the_character(self):
+        from PIL import Image                                       # Helldivers cape, 25 Dec: the helmet is over the tile's top edge
+        Image.open(self.p).resize((1920, 1080)).save(self.p)
+        fo, why = [self.judge(faces=[(0.67, 0.08, 0.78, 0.2)], people=[(0.63, 0.08, 0.81, 0.97)])[i] for i in (1, 3)]
+        self.assertGreater(fo, 0.6)
+        self.assertNotIn('the character is left out', why)
+
+    def named(self, opener=None, **own):
+        """pick() on a named picture and a better-scored trailer frame; the file it takes."""
+        m = {'title': False, 'covers': False, 'face': False, 'figure': False, 'scale': 1, 'zoom': 1.0, 'ytop': 0.3}
+        marks = {'mine.png': (-5.0, dict(m, **own)), 'trailer.mp4': (41.0, dict(m, face=True, figure=True)),
+                 'art.png': (30.0, dict(m, figure=True))}
+        cs = [{'path': self.p, 'tier': t, 'kind': 'x', 'file': f, 't': None, 'url': None} for f, t in
+              (('mine.png', 0), ('trailer.mp4', 2)) + ((('art.png', 1),) if own.pop('art', None) else ())]
+        with M.patch.object(HP, 'candidates', return_value=cs), M.patch.object(HP, 'printed', side_effect=lambda ps: [[] for _ in ps]), \
+                M.patch.object(HP, 'judge', side_effect=lambda c, *a: (marks[c['file']][0], 0.5, 1470, [], marks[c['file']][1])):
+            import framepick as FP
+            with M.patch.object(FP, 'detect', return_value=[]), M.patch.object(FP, 'unbar', side_effect=lambda p: p), \
+                    M.patch.object(FP, 'recent_covers_all', return_value=[]):
+                return HP.pick(dict(self.J, opener=opener or {}), self.d, self.d)[0]['file']
+
+    def test_cover_fixed_holds_the_named_picture(self):             # Starward, 25 Dec: a clean portrait of Nanoha was dropped
+        self.assertEqual(self.named(), 'trailer.mp4')
+        for own in ({}, {'art': True}, {'title': True}):
+            self.assertEqual(self.named({'cover_fixed': True}, **own), 'mine.png', own)
+
     def test_no_picture_at_all_still_opens_hook_first(self):
         j = dict(self.J, game='Zelda')
         with M.patch.object(HP, 'candidates', return_value=[]), M.patch.object(OP, 'logo_file', return_value=None):
