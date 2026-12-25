@@ -10392,7 +10392,8 @@
    },
    "reel": {
     "slot": "2026-12-25T00:55:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
   "note": "quick live 2026-12-23T10:22:09.879Z (was: scheduled)",
@@ -10401,11 +10402,16 @@
     "kind": "quick",
     "published_at": "2026-12-23T10:22:09.879Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-25T00:56:18Z"
    }
   ],
   "published_at": "2026-12-23T10:22:09.879Z",
   "quick_at": "2026-12-23T10:22:09.879Z",
   "reason": "risk card open since 08:14Z; next run posts after 30 min with no Hold",
+  "reel_at": "2026-12-25T00:56:18Z",
   "since": "2026-12-23T10:22:09.879Z",
   "slot": "2026-12-23T13:31:00+04:00",
   "state": "published"
@@ -14276,13 +14282,22 @@
   "forms": {
    "reel": {
     "slot": "2026-12-24T23:55:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-24T23:55:00Z",
-  "since": "2026-12-24T21:35:38Z",
+  "note": "reel live 2026-12-24T23:55:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-25T00:35:48Z"
+   }
+  ],
+  "published_at": "2026-12-25T00:35:48Z",
+  "reel_at": "2026-12-25T00:35:48Z",
+  "since": "2026-12-24T23:55:00Z",
   "slot": "2026-12-24T23:55:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "vampire-party": {
   "forms": {
