@@ -10,14 +10,87 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-25T02:42:43Z",
+   "by": "ce-helper-st1",
+   "hash_read": "6c2408878bbc3e65965d992190e91c1170258b9615341da3d0df19800f7b7094",
+   "claims": 10,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "unsupported",
+     "field": "headline",
+     "text": "أعلى خمس ألعاب\nفي ذروة اللاعبين على Steam",
+     "why": "The source omits the game at Steam's rank 4 and gives no peak for it. Its ranks also do not follow peak order (rank 52 has 197,298), so the listed games cannot be shown to be the top five by peak. The writer needs the rank 4 data and a check of peaks, or must not present this as a top five."
+    },
+    {
+     "kind": "unsupported",
+     "field": "opener_hook",
+     "text": "أعلى خمس ألعاب\nعلى Steam",
+     "why": "Same unproven top-five claim. It also states no measure."
+    },
+    {
+     "kind": "unsupported",
+     "field": "hook",
+     "text": "أعلى خمس ألعاب\nعلى Steam",
+     "why": "Same unproven top-five claim. It also states no measure."
+    },
+    {
+     "kind": "unsupported",
+     "field": "hook_short",
+     "text": "أعلى خمس ألعاب\nعلى Steam",
+     "why": "Same unproven top-five claim. It also states no measure."
+    },
+    {
+     "kind": "meaning",
+     "field": "line6",
+     "text": "وفي المركز الخامس ROB RUN",
+     "why": "The source gives ROB RUN rank 6, not 5. Fifth place by peak cannot be confirmed while the rank 4 game is missing."
+    },
+    {
+     "kind": "meaning",
+     "field": "spoken",
+     "text": "وفي المركز الخامس ROB RUN",
+     "why": "Same as line6: the source says rank 6, and the rank 4 game is missing."
+    },
+    {
+     "kind": "unsupported",
+     "field": "post_instagram",
+     "text": "أعلى خمس ألعاب على Steam في ذروة عدد اللاعبين في وقت واحد",
+     "why": "The numbered 1 to 5 list presents a complete ranking, but the source is missing the rank 4 game and places ROB RUN at 6."
+    },
+    {
+     "kind": "unsupported",
+     "field": "post_reel_x",
+     "text": "أعلى خمس ألعاب على Steam في ذروة عدد اللاعبين في وقت واحد",
+     "why": "Same unproven top-five claim."
+    },
+    {
+     "kind": "unsupported",
+     "field": "post_reel_threads",
+     "text": "أعلى خمس ألعاب على Steam في ذروة عدد اللاعبين في وقت واحد",
+     "why": "Same unproven top-five claim."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-25T02:43:15Z",
+   "by": "ce-helper-st2",
+   "hash_read": "6c2408878bbc3e65965d992190e91c1170258b9615341da3d0df19800f7b7094",
+   "claims": 10,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
+ "event": "other",
  "approval": {
-  "id": "ce-ce67e3c1b5f0",
-  "hash": "ce67e3c1b5f01112f9906fc5ff276bb2bb9c0e2c58415dac54fe87be90ae714b",
-  "at": "2026-12-25T01:27:38Z",
-  "by": "a5e7c264984b88ea4",
-  "round": 1
- },
- "event": "other"
+  "id": "ce-6c2408878bbc",
+  "hash": "6c2408878bbc3e65965d992190e91c1170258b9615341da3d0df19800f7b7094",
+  "at": "2026-12-25T02:43:15Z",
+  "by": "ce-helper-st2",
+  "round": 3
+ }
 }
