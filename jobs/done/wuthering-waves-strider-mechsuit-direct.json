@@ -23,7 +23,7 @@
  "name": "wuthering-waves-strider-mechsuit-direct",
  "story": "2026-12-22-wuthering-waves-biggest-update-ps5",
  "footage_source": "steam:3513350",
- "out": "cards/2026-12/wuthering-waves-strider-mechsuit-direct-reel-v1.mp4",
+ "out": "cards/2026-12/wuthering-waves-strider-mechsuit-direct-reel-v2.mp4",
  "footage": [
   {
    "file": "ww4-song.mp4",
@@ -40,6 +40,13 @@
    "seconds": 70,
    "start": 0,
    "own_trailer": false
+  },
+  {
+   "file": "ww4-strider-cover.jpg",
+   "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/76c53ee63358f5424e6237bb2650ecd1779d5e7c/live/2026-12-25/ww-strider-cover.jpg",
+   "kind": "keyart",
+   "subject": true,
+   "credit": "Kuro Games"
   }
  ],
  "shots": [
@@ -78,8 +85,8 @@
   ],
   [
    "ww4-main.mp4",
-   18.1,
-   2.2,
+   41.1,
+   2.4,
    [
     [
      0.0,
@@ -89,8 +96,8 @@
   ],
   [
    "ww4-main.mp4",
-   41.1,
-   2.4,
+   44.0,
+   2.0,
    [
     [
      0.0,
@@ -177,10 +184,11 @@
   "auto": true,
   "cover_at": [
    [
-    "ww4-song.mp4",
-    4.9
+    "ww4-strider-cover.jpg",
+    0.0
    ]
-  ]
+  ],
+  "cover_fixed": true
  },
  "bed_reason": "game news over short clips cut from two trailers; our bed",
  "hook_first": {
@@ -221,12 +229,12 @@
   ],
   [
    "ww4-main.mp4",
-   18.1,
+   41.1,
    "one stretch of an official trailer"
   ],
   [
    "ww4-main.mp4",
-   41.1,
+   44.0,
    "one stretch of an official trailer"
   ],
   [
@@ -253,12 +261,12 @@
   ],
   [
    "ww4-main.mp4",
-   18.1,
+   41.1,
    "showcase layout shows the whole frame"
   ],
   [
    "ww4-main.mp4",
-   41.1,
+   44.0,
    "showcase layout shows the whole frame"
   ],
   [
@@ -285,12 +293,12 @@
   ],
   [
    "ww4-main.mp4",
-   18.1,
+   41.1,
    "the trailer shown whole"
   ],
   [
    "ww4-main.mp4",
-   41.1,
+   44.0,
    "the trailer shown whole"
   ],
   [
@@ -317,5 +325,9 @@
    "what": "«وتصل» -> «وستصدر» (glossary: Release verbs); lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: filler word dropped; lines 1-3: reading time: a line is still short of its shots; the render lengthens the sho",
    "station": "text_fit"
   }
- ]
+ ],
+ "rerender": {
+  "reason": "cover",
+  "note": "v1 cover showed an unrelated character with a rose, not the mechsuit; one shot showed another machine"
+ }
 }
