@@ -1,6 +1,6 @@
 {
  "name": "roblox-texas-settlement-direct",
- "out": "cards/2026-12/roblox-texas-settlement-direct-reel-v1.mp4",
+ "out": "cards/2026-12/roblox-texas-settlement-direct-reel-v3.mp4",
  "verdict": "pass",
  "warnings": [
   {
@@ -29,7 +29,7 @@
   },
   {
    "stage": "lifeless",
-   "detail": "lifeless score 75.5 (still_share 0.816, longest still 7.9 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
+   "detail": "lifeless score 79.0 (still_share 0.932, longest still 7.9 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
   }
  ],
  "ladder": [
@@ -46,22 +46,22 @@
    "why": "3.5 s of 8.1 s: shot 1 lengthened by 4.62 s"
   }
  ],
- "job_to_pass_min": 3.5,
- "at": "2026-12-25T00:41:29Z",
+ "job_to_pass_min": 4.6,
+ "at": "2026-12-25T01:21:55Z",
  "findings": [],
  "notes": [
   "length 18.2 s before the end card (target 12 to 20 s)",
   "pace: nothing changes for 5.0 s at 0.0, 8.2 s at 5.3, 4.5 s at 13.7 (change every 4 s)",
   "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
-  "render_job: lifeless: {\"score\": 75.5, \"still_share\": 0.816, \"longest_still\": 7.9, \"cuts_per_10s\": 0.49, \"held_under_text\": 0.117, \"secs\": 20.6, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}",
+  "render_job: lifeless: {\"score\": 79.0, \"still_share\": 0.932, \"longest_still\": 7.9, \"cuts_per_10s\": 0.49, \"held_under_text\": 0.0, \"secs\": 20.6, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}",
   "estimate: headline: 26 characters on one line with a Latin name: about 22 fit; cut or rebreak (estimate; the server font check is final)"
  ],
  "autofixed": [],
- "job_sha": "c90588f48ce00d1f0b21548393d7360457acd3cc",
- "dispatches": 2,
+ "job_sha": "74c237a9be26c7e474429387a1423b2acd1812f9",
+ "dispatches": 3,
  "source_summary": {
   "min_height": null,
-  "max_zoom": 1.71,
+  "max_zoom": 1.78,
   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
   "max_fill_zoom": null,
   "lowbit_shots": 0
@@ -84,14 +84,13 @@
  },
  "job_path": "jobs/done/roblox-texas-settlement-direct.json",
  "stage_minutes": {
-  "queue": 0.05,
-  "setup": 0.1,
-  "fetch": 0.07,
+  "queue": 0.02,
+  "setup": 0.13,
+  "fetch": 0.06,
   "shots": 0.01,
   "checks": 0.02,
-  "render": 2.0,
-  "after": 0.17,
-  "upload": 0.05,
-  "job": 2.28
+  "render": 2.3,
+  "after": 0.16,
+  "job": 2.55
  }
 }
