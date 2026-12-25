@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-25T01:52:14Z",
- "seq": 2192,
+ "generated_at": "2026-12-25T02:52:15Z",
+ "seq": 2193,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [],
  "recent": [
@@ -161,10 +161,23 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-25T01:50:14Z",
+  "last_poll_at": "2026-12-25T02:50:14Z",
   "sources_enabled": 112,
-  "sources_ok": 111,
-  "sources_failing": 0,
-  "failed": []
+  "sources_ok": 93,
+  "sources_failing": 12,
+  "failed": [
+   "Blizzard (YouTube) (HTTP 503, 2x)",
+   "Call of Duty (YouTube) (HTTP 503, 2x)",
+   "Capcom USA (YouTube) (HTTP 503, 2x)",
+   "Electronic Arts (YouTube) (HTTP 503, 2x)",
+   "Fortnite (YouTube) (HTTP 503, 2x)",
+   "Nintendo of America (YouTube) (HTTP 503, 2x)",
+   "PlayStation MENA (YouTube) (HTTP 503, 2x)",
+   "Riot Games (YouTube) (HTTP 503, 2x)",
+   "Rockstar Games (YouTube) (HTTP 503, 2x)",
+   "SEGA (YouTube) (HTTP 503, 2x)",
+   "Square Enix (YouTube) (HTTP 503, 2x)",
+   "Steam (YouTube) (HTTP 503, 2x)"
+  ]
  }
 }
