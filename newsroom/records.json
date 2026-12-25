@@ -14496,6 +14496,19 @@
   "since": "2026-12-25T05:14:08Z",
   "state": "building"
  },
+ "2026-12-25-heaven-burns-red-final-chapter-march": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-25T16:45:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-25T16:45:00+04:00 (was: building)",
+  "since": "2026-12-25T12:12:10Z",
+  "slot": "2026-12-25T16:45:00+04:00",
+  "state": "scheduled"
+ },
  "2026-12-25-helles-undersea-city-switch-jan-7": {
   "commission": "quick",
   "forms": {
@@ -14728,6 +14741,11 @@
   "since": "2026-12-25T07:14:13Z",
   "state": "building"
  },
+ "2026-12-25-persona-4-revival-velvet-costume-video": {
+  "commission": "reel",
+  "since": "2026-12-25T12:10:18Z",
+  "state": "building"
+ },
  "2026-12-25-pokemon-tcg-pocket-new-year-missions": {
   "commission": "quick",
   "since": "2026-12-25T07:14:13Z",
@@ -14817,7 +14835,8 @@
   "forms": {
    "quick": {
     "slot": "2026-12-25T15:27:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "reel": {
     "slot": "2026-12-25T12:45:00Z",
@@ -14825,30 +14844,56 @@
    },
    "story": {
     "slot": "2026-12-25T15:27:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-25T12:45:00Z",
-  "since": "2026-12-25T11:48:43Z",
+  "note": "quick live 2026-12-25T11:27:00Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-25T11:27:00Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2026-12-25T11:27:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-25T11:27:00Z",
+  "quick_at": "2026-12-25T11:27:00Z",
+  "since": "2026-12-25T11:27:00Z",
   "slot": "2026-12-25T12:45:00Z",
-  "state": "scheduled"
+  "state": "quick_out",
+  "story_at": "2026-12-25T11:27:00Z"
  },
  "2026-12-25-sonic-frontiers-kishimoto-series-end-calls": {
   "commission": "reel",
   "forms": {
    "quick": {
     "slot": "2026-12-25T15:47:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "reel": {
     "slot": "2026-12-25T12:15:00Z",
     "state": "scheduled"
    }
   },
-  "note": "reel scheduled for 2026-12-25T12:15:00Z",
-  "since": "2026-12-25T11:31:58Z",
+  "note": "quick live 2026-12-25T11:47:00Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-25T11:47:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-25T11:47:00Z",
+  "quick_at": "2026-12-25T11:47:00Z",
+  "since": "2026-12-25T11:47:00Z",
   "slot": "2026-12-25T12:15:00Z",
-  "state": "scheduled"
+  "state": "quick_out"
  },
  "2026-12-25-starward-nanoha-collaboration-xbox": {
   "commission": "reel",
@@ -14890,13 +14935,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-25T16:07:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-25T16:07:00+04:00 (was: building)",
-  "since": "2026-12-25T11:15:19Z",
+  "note": "quick live 2026-12-25T12:07:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-25T12:07:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-25T12:07:00Z",
+  "quick_at": "2026-12-25T12:07:00Z",
+  "since": "2026-12-25T12:07:00Z",
   "slot": "2026-12-25T16:07:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-25-steam-top-five-peaks": {
   "commission": "reel",
