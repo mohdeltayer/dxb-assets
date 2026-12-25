@@ -1,14 +1,18 @@
 {
  "job": "weekly-releases-dec28-jan3-pc-switch",
- "at": "2026-12-24T23:30:58Z",
- "run": "51686540642",
+ "at": "2026-12-25T00:19:55Z",
+ "run": "51692800937",
  "verdict": "fail",
  "findings": [
   {
    "check": "render",
-   "detail": "KeyError: 'out'"
+   "detail": "raise ValueError(f'{what} line glues an Arabic prefix to a Latin word ({m.group(0)!r}), which flips on '"
+  },
+  {
+   "check": "render",
+   "detail": "ValueError: credit line glues an Arabic prefix to a Latin word ('وN'), which flips on screen; reword with a space («لجهاز Switch 2», «و Zelda» or «وسلسلة Zelda»): متجرا Steam وNintendo‏  ·  ‏25 ديسمبر 2026"
   }
  ],
  "quick_only": false,
- "reason": "KeyError: 'out'"
+ "reason": "raise ValueError(f'{what} line glues an Arabic prefix to a Latin word ({m.group(0)!r}), which flips on '; ValueError: credit line glues an Arabic prefix to a Latin word ('وN'), which flips on screen; reword with a space («لجهاز Switch 2», «و Zelda» or «وسلسلة Zelda»): متجرا Steam وNintendo‏  ·  ‏25 ديسمبر 2026"
 }
