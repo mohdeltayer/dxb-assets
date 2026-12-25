@@ -15,8 +15,8 @@
  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
  "max_zoom": 2.0,
  "theme": "spectacle",
- "jingle": "neon_c",
- "sound": "neon_c",
+ "jingle": "launch",
+ "sound": "launch",
  "game_footage": false,
  "name": "poe2-free-mystery-box-direct",
  "story": "2026-12-25-path-of-exile-2-free-mystery-box",
@@ -61,7 +61,7 @@
   [
    "poe2-free-mystery-box-direct-trailer.mp4",
    81.15,
-   2.0,
+   1.0,
    [
     [
      0.0,
@@ -72,7 +72,7 @@
   [
    "poe2-free-mystery-box-direct-trailer.mp4",
    104.55,
-   1.7,
+   2.7,
    [
     [
      0.0,
@@ -317,5 +317,52 @@
  },
  "certainty": "confirmed",
  "hook_short": "صندوق مجاني\nفي Path of Exile 2",
- "subject_person": false
+ "subject_person": false,
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "stations": {
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-25T14:38:17Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-25T14:38:18Z"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "pass",
+   "at": "2026-12-25T14:38:17Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-25T14:38:18Z",
+   "station": "assets"
+  }
+ ],
+ "freshness": {
+  "assets": [
+   {
+    "file": "poe2-free-mystery-box-direct-trailer.mp4",
+    "kind": "video",
+    "date": "2026-12-11",
+    "how": "dated url"
+   },
+   {
+    "file": "poe2-free-mystery-box-direct-cover.jpg",
+    "kind": "keyart",
+    "date": null,
+    "how": "unknown"
+   }
+  ],
+  "latest_release": "2026-12-11",
+  "actions": [],
+  "secs": 0.2
+ }
 }
