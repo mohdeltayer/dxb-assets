@@ -10,14 +10,57 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-25T03:32:12Z",
+   "by": "ce-helper-feb3",
+   "hash_read": "10902e9925ae402827a10c259f5d2d640851556276529016feb4c50a59ad9041",
+   "claims": 12,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "quantity",
+     "field": "headline",
+     "text": "خمس ألعاب",
+     "why": "The source supports four games plus one expansion, not five games: Evercold is 'a FINAL FANTASY XIV Online expansion pack'. The Arabic itself calls it توسعة, so the count of games contradicts it."
+    },
+    {
+     "kind": "quantity",
+     "field": "post_instagram",
+     "text": "خمس ألعاب",
+     "why": "The source supports four games plus one expansion, not five games: Evercold is 'a FINAL FANTASY XIV Online expansion pack'. The Arabic itself calls it توسعة, so the count of games contradicts it."
+    },
+    {
+     "kind": "quantity",
+     "field": "post_reel_x",
+     "text": "خمس ألعاب",
+     "why": "The source supports four games plus one expansion, not five games: Evercold is 'a FINAL FANTASY XIV Online expansion pack'. The Arabic itself calls it توسعة, so the count of games contradicts it."
+    },
+    {
+     "kind": "quantity",
+     "field": "post_reel_threads",
+     "text": "خمس ألعاب",
+     "why": "The source supports four games plus one expansion, not five games: Evercold is 'a FINAL FANTASY XIV Online expansion pack'. The Arabic itself calls it توسعة, so the count of games contradicts it."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-25T03:32:38Z",
+   "by": "ce-helper-feb4",
+   "hash_read": "2592a8f1db9117238ccacd4309a3aaf27432e6f6b7f28b84f39ad29f47be2931",
+   "claims": 12,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
+ "event": "other",
  "approval": {
-  "id": "ce-a133a35dcc95",
-  "hash": "a133a35dcc955a8d0e1351d36104c393f7824e022518fbfba93b927dc6377247",
-  "at": "2026-12-25T03:20:14Z",
-  "by": "ce-helper-feb",
-  "round": 1
- },
- "event": "other"
+  "id": "ce-2592a8f1db91",
+  "hash": "2592a8f1db9117238ccacd4309a3aaf27432e6f6b7f28b84f39ad29f47be2931",
+  "at": "2026-12-25T03:32:38Z",
+  "by": "ce-helper-feb4",
+  "round": 3
+ }
 }
