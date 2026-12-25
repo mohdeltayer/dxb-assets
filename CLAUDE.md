@@ -362,6 +362,8 @@ six Devolver games). All autofixes: they repair and continue, never refuse a Ree
   two texts (block one or two rows, line optional); without it the cover hook gives them. The server picks the picture
   (`hookpick.py`: a clear character first, no printed title) and places the block clear of faces and titles. Undo:
   ops/cadence.json "cover_hook_first": false. Frozen: no change to the opening without a card Mohammad approves.
+  The grid tile is the first frame, the block only (Mohammad, 25 Dec 2026): in Buffer the thumbnail offset stays empty or
+  0, never a later moment, or the tile shows the chip and the line. The render stops when the first frame carries either.
 - Cover (same day, points 5 to 7; case: Monster Hunter Wilds on Switch 2, 4 Dec: the cover was the "Capcom Presents"
   slate cut at the edge, on dark rocks, with the whole news in three lines over a dark band). The cover text is a hook,
   never the news sentence: two lines at most, about six words (`opener.short_hook` cuts a longer hook or headline at a

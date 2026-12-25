@@ -30,7 +30,9 @@ your rules block that, write the exact reason. [16, 19 and 20 Dec]
 - Picture: official, a character whole and well lit, face and head inside the frame, no printed title. Look for another
   official picture first, three minutes at most. A logo alone only when no official character picture exists. [20 and 25 Dec]
 - One picture never opens two different stories. [Mohammad, Dec]
-- Look at the first frame before scheduling: it is the grid tile. Buffer takes no separate thumbnail for a Reel.
+- The grid tile is the first frame: the picture and the block only, no label chip and no line. Look at it before
+  scheduling. In Buffer leave the thumbnail offset empty or 0, never a later moment. If the first frame is poor, rebuild
+  the opening. [Mohammad, 25 Dec]
 - If the server still refuses the hook, build it the way the server allows and report "hook refused: <Reel>, <reason>".
 
 ## 3. The body

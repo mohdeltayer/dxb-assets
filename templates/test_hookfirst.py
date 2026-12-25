@@ -208,5 +208,71 @@ class Pick(unittest.TestCase):
         self.assertFalse(OP.name_on_ground(j))                       # nothing sends it back to the old ladder
 
 
+class FirstFrame(unittest.TestCase):
+    """The cover shows the block only: a chip or a line on the first frame stops the render (25 Dec 2026)."""
+    def job(self, **k):
+        return dict({'label': 'حوار', 'certainty': 'confirmed', 'hook_first': {'block': 'لعبة Zelda', 'line': 'تصدر 5 مارس'},
+                     '_hf': {'foot': HF.BOTTOM}}, **k)
+
+    def grounds(self):
+        import random
+        from PIL import Image
+        random.seed(3)
+        yield 'dark', Image.new('RGB', (1080, 1920), (20, 20, 30))
+        yield 'white', Image.new('RGB', (1080, 1920), (250, 250, 250))
+        yield 'blue', Image.new('RGB', (1080, 1920), (41, 182, 246))
+        yield 'busy', Image.effect_noise((108, 192), 90).convert('RGB').resize((1080, 1920))
+
+    def shot(self, ground, job, t):
+        im = ground.convert('RGBA')
+        im.alpha_composite(HF.frame(job, t))
+        return im.convert('RGB')
+
+    def test_the_block_alone_passes_on_any_picture(self):
+        for line in ('تصدر 5 مارس', ''):
+            for n, g in self.grounds():
+                j = self.job(hook_first={'block': 'لعبة Zelda', 'line': line})
+                self.assertEqual(HF.extras(j, self.shot(g, j, 0), self.shot(g, j, 1.2)), [], (n, line))
+
+    def test_the_settled_opening_as_the_first_frame_is_caught(self):
+        for n, g in self.grounds():
+            j = self.job()
+            self.assertEqual(HF.extras(j, self.shot(g, j, 1.2), self.shot(g, j, 1.2)), ['line', 'chip'], n)
+
+    def test_each_part_alone_is_caught(self):
+        g = next(self.grounds())[1]
+        j = self.job()
+        for part, other in (('chip', self.job(hook_first=dict(j['hook_first'], line=''), _hf={'foot': HF.BOTTOM})), ('line', self.job(label=None))):
+            lay = HF.layout(j)
+            with M.patch.object(HF, 'layout', return_value=lay):
+                f = g.convert('RGBA')
+                f.alpha_composite(HF.frame(other if part == 'line' else j, 1.2, lay if part == 'line' else dict(lay, line='')))
+            self.assertEqual(HF.extras(j, f.convert('RGB'), self.shot(g, j, 1.2)), [part])
+
+    def test_a_faulty_reel_stops_the_render_and_is_never_a_warning(self):
+        import softgate as SG
+        d = tempfile.mkdtemp()
+        try:
+            j, g = self.job(), next(self.grounds())[1]
+            for bad in (False, True):
+                a, b, v = f'{d}/a.png', f'{d}/b.png', f'{d}/{bad}.mp4'
+                self.shot(g, j, 1.2 if bad else 0).save(a)
+                self.shot(g, j, 1.2).save(b)
+                subprocess.run(['ffmpeg', '-nostdin', '-y', '-v', 'error', '-loop', '1', '-t', '0.2', '-r', '30', '-i', a, '-loop', '1',
+                                '-t', '1.5', '-r', '30', '-i', b, '-filter_complex', 'concat=n=2:v=1', '-pix_fmt', 'yuv420p', v], check=True)
+                if bad:
+                    with self.assertRaises(HF.CoverShowsMore):
+                        R.first_frame_block(j, v)
+                    with self.assertRaises(SystemExit):
+                        SG.guarded('opener', R.first_frame_block, j, v)
+                else:
+                    self.assertTrue(HF.check_first(j, v))
+            self.assertIsNone(HF.check_first(self.job(_hf=None), v))    # no opening was built: nothing to read
+            with M.patch.dict(os.environ, COVER_HOOK_FIRST='0'):
+                self.assertIsNone(HF.check_first(j, v))                 # the old cover has its chip and lines by design
+        finally:
+            shutil.rmtree(d)
+
+
 if __name__ == '__main__':
     unittest.main()
