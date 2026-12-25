@@ -248,7 +248,7 @@ def frame(job, t, lay=None):
     A, G = reel.A, reel.G
     W, H = reel.W, reel.H
     lay = lay or layout(job)
-    acc = G.ACCENTS.get(job.get('theme') or 'cold', A.AZURE)
+    acc = G.ACCENTS.get('crimson' if job.get('label') == 'عاجل' else job.get('theme') or 'cold', A.AZURE)   # as the body does
     im = Image.new('RGBA', (W, H), (0, 0, 0, 0))
     peak = BAND_LIGHT + (BAND_DEEP - BAND_LIGHT) * ease(t / 0.45)
     y0, y1 = lay['top'] - 30, lay['foot'] + 25                 # full strength between; soft above and below

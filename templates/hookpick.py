@@ -162,6 +162,9 @@ def _over(a, b):
     return max(0.0, w) * max(0.0, h) / max(1e-9, (a[2] - a[0]) * (a[3] - a[1]))
 
 
+SHADE = 60        # the shade is already strong this far above the first text
+
+
 def judge(c, places, W, H, used=()):
     """The best (score, focus, foot, why) of one picture. `places`: [(foot, [boxes in output pixels])]."""
     import framepick as FP
@@ -177,9 +180,10 @@ def judge(c, places, W, H, used=()):
     texts += [tuple(t) for t in c.get('printed') or [] if not any(_over(t, q) > 0.6 for q in texts)]
     gy0, gy1 = GRID[0] * H, GRID[1] * H
     best, view = None, []
-    for zoom, ytop in ZOOMS if texts else ZOOMS[:1]:        # a printed title can often be left outside a tighter crop
+    low = any(f[3] >= 0.4 for f in faces)
+    for zoom, ytop in ZOOMS if texts or low else ZOOMS[:1]:   # a tighter crop leaves a printed title out, or lifts a low face
         k = max(W / iw, H / ih) * zoom
-        if zoom > 1 and k > 2.2:
+        if zoom > 1 and k > 2.25:
             continue
         sw, sh = iw * k, ih * k
         small = im.resize((max(8, round(sw / 8)), max(8, round(sh / 8)))).convert('L')
@@ -202,6 +206,9 @@ def judge(c, places, W, H, used=()):
             sure = any(_over(b, p) > 0.5 for p in map(px, people))   # the figure model agrees: not a pattern read as a face
             s += (30 if lit and sure else 18 if lit else 12) + 14 * min(1.0, (b[3] - b[1]) / (0.22 * H)) - 10 * abs((b[0] + b[2]) / 2 / W - 0.5)
             why.append(('whole face' if sure else 'perhaps a face') + ('' if lit else f', dim ({lum:.0f})'))
+            if b[1] - 0.4 * (b[3] - b[1]) < gy0:                     # the box is the face: the hair and the brow sit above it
+                s -= 16
+                why.append('the head is cut at the top')
         cut = [b for b in fs if b not in whole and (b[3] - b[1]) >= 0.05 * H]
         if cut:
             s -= 22
@@ -251,6 +258,11 @@ def judge(c, places, W, H, used=()):
             if hid > 0.04:
                 p -= 45 + 30 * hid
                 w2.append('the text covers a face')
+            dim = (0, min(b[1] for b in bx) - SHADE, W, H)              # the shade behind the texts: a face in it reads dark
+            veil = max((_over(b, dim) for b in big), default=0)
+            if veil > 0.15 and hid <= 0.04:
+                p -= 10 + 20 * veil
+                w2.append('a face in the shade of the text')
             on = max((_over(t, b) for t in ts for b in bx), default=0)
             if on > 0.05:
                 p -= 40 if title else 14
