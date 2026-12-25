@@ -1,0 +1,39 @@
+{
+ "story": "2026-12-25-tomb-raider-legacy-of-atlantis-explainer",
+ "state": "sent_back",
+ "rounds": [
+  {
+   "at": "2026-12-25T09:08:07Z",
+   "by": "aed5d57b286b21ed6",
+   "file": "cards/2026-12/tomb-raider-atlantis-feb-12-direct-reel-v2.mp4",
+   "sha": "b80619c0b600ba683f954036f7be9834452f4b9c3197ab0a18e2655bce9fac22",
+   "cap_hash": "f080208c21b39e9e83ce348b6682fe92b15cb2d7ba2dda061ad8d652e4c78bb6",
+   "believes": [
+    "A new Tomb Raider game featuring Lara Croft comes out on 12 February 2027.",
+    "It is a complete reimagining of the first game in the series (1996).",
+    "It takes Lara Croft to Peru, Greece, Egypt and a Mediterranean island.",
+    "Crystal Dynamics is developing it, and its Steam page lists no Arabic support."
+   ],
+   "faults": [
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "frame 3.0s",
+     "text": "لعبة Tomb Raider تعود يوم 12 فبراير 2027",
+     "why": "The subtitle Legacy of Atlantis is not on the cover or in any sampled frame, only in the captions. The on-screen line about a reimagining of the 1996 game still makes clear it is a remake.",
+     "owner": "copy_edit"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "frame 13.0s",
+     "text": "يطوّرها استوديو Crystal Dynamics،",
+     "why": "In the sampled frames the line ends on a comma and the co-developer Flying Wild Hog (named in the Instagram caption and the source) never appears; it may show between 15.5s and 18.0s, which no frame covers. It does not make anything false."
+    }
+   ],
+   "result": "sent_back"
+  }
+ ]
+}
