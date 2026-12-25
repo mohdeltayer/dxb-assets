@@ -1,0 +1,51 @@
+{
+ "story": "2026-12-24-white-album2-visual-enhanced-first-trailer",
+ "state": "sent_back",
+ "rounds": [
+  {
+   "at": "2026-12-25T17:57:21Z",
+   "by": "fv-helper-wa",
+   "file": "cards/2026-12/white-album2-visual-enhanced-trailer-direct-reel-v2.mp4",
+   "sha": "b0c333c33311fcf93856a6f9d1a9bb1d9f59c0d2f10ea7e7854ea981c4e034d9",
+   "cap_hash": "caebe0d9bcc530daafda243a5685ac6a689f89313ea56ced97e0d597104bc902",
+   "believes": [
+    "AQUAPLUS has released the first trailer for an enhanced version of WHITE ALBUM2 (Visual Enhanced)",
+    "The enhanced version comes out on 25 March 2027",
+    "From the captions: it is on PC, and on Switch in Japan, with new art, two previously released extra stories, and English and Chinese text on Steam for the first time"
+   ],
+   "faults": [
+    {
+     "kind": "cover_not_full",
+     "where": "body",
+     "text": "plain ground above and below the trailer at 10.2 s (45%), 16.9 s (46%), 23.7 s (29%)",
+     "why": "the body must show the blurred clip behind the trailer, never the plain ground (body_backdrop blur, Mohammad 15 Dec 2026); the viewer cannot clear this (not cleared by the viewer)",
+     "owner": "cover"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "caption",
+     "severity": "minor",
+     "where": "x",
+     "text": "مع رسومات جديدة وقصتين إضافيتين",
+     "why": "The two extra stories were already released. Without «سبق إصدارهما», which the Instagram caption has, a reader may take them for new stories."
+    },
+    {
+     "kind": "caption",
+     "severity": "minor",
+     "where": "threads",
+     "text": "مع رسومات جديدة وقصتين إضافيتين",
+     "why": "Same omission as on X."
+    },
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "frame 0.4s",
+     "text": "لعبة WHITE ALBUM2",
+     "why": "The game name is dim grey in this early frame. It is still readable, and the strip image shows it in full white."
+    }
+   ],
+   "result": "sent_back"
+  }
+ ]
+}
