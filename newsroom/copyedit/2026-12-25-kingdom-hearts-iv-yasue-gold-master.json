@@ -1,6 +1,6 @@
 {
  "story": "2026-12-25-kingdom-hearts-iv-yasue-gold-master",
- "state": "sent_back",
+ "state": "approved",
  "rounds": [
   {
    "at": "2026-12-25T10:12:42Z",
@@ -29,7 +29,23 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-25T10:13:06Z",
+   "by": "ac65dff0ee1678f6f",
+   "hash_read": "2e29b12afa3b181bad441906be801cd8e91fd2dd25f35210f5e13e50b68ab59a",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
- "event": "other"
+ "event": "other",
+ "approval": {
+  "id": "ce-2e29b12afa3b",
+  "hash": "2e29b12afa3b181bad441906be801cd8e91fd2dd25f35210f5e13e50b68ab59a",
+  "at": "2026-12-25T10:13:06Z",
+  "by": "ac65dff0ee1678f6f",
+  "round": 2
+ }
 }
