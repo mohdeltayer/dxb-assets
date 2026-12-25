@@ -46,7 +46,7 @@
   [
    "ff7-revelation-final-polish-direct-trailer.mp4",
    45.0,
-   3.0,
+   2.8,
    [
     [
      0.0,
@@ -57,7 +57,7 @@
   [
    "ff7-revelation-final-polish-direct-trailer.mp4",
    31.0,
-   1.8,
+   2.0,
    [
     [
      0.0,
@@ -125,22 +125,10 @@
   ],
   [
    2,
-   3,
-   [
-    [
-     "ويشعر بأنها خرجت عملًا مُرضيًا\nيليق بتوقعات المحبين.",
-     {
-      "size": 40
-     }
-    ]
-   ]
-  ],
-  [
-   4,
    5,
    [
     [
-     "وهدفه إكمال مشروع الريميك المستمر\nمنذ أكثر من عشر سنوات.",
+     "ويشعر بأنها خرجت عملًا مُرضيًا يليق\nبتوقعات المحبين. وهدفه إكمال مشروع\nالريميك المستمر منذ أكثر من عشر سنوات.",
      {
       "size": 40
      }
@@ -160,7 +148,7 @@
   ]
  ],
  "spoken": "يقول المخرج ناوكي هاماغوتشي إنه أمضى أواخر 2026 يلعبها ويصقلها. ويشعر بأنها خرجت عملًا مُرضيًا يليق بتوقعات المحبين. وهدفه إكمال مشروع الريميك المستمر منذ أكثر من عشر سنوات.",
- "headline": "Final Fantasy VII Revelation:\nالصقل الأخير",
+ "headline": "لعبة Final Fantasy VII Revelation:\nالصقل الأخير",
  "label": "تقرير",
  "chip": "تقرير",
  "game": "Final Fantasy VII Revelation",
@@ -305,5 +293,68 @@
    "the trailer shown whole"
   ]
  ],
- "subject_person": false
+ "subject_person": false,
+ "text_fit": {
+  "fitted": true,
+  "result": "fixed"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fixed",
+   "at": "2026-12-25T10:34:52Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it; cover hook: no form fits two lines by the estimate; the cover's own font check d"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-25T10:34:54Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-25T10:34:54Z"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fixed",
+   "at": "2026-12-25T10:34:52Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it; cover hook: no form fits two lines by the estimate; the cover's own font check d",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-25T10:34:54Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-25T10:34:54Z",
+   "station": "assets"
+  }
+ ],
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "distinct_pictures": 0,
+ "freshness": {
+  "assets": [
+   {
+    "file": "ff7-revelation-final-polish-direct-trailer.mp4",
+    "kind": "video",
+    "date": "2026-12-23",
+    "how": "dated url"
+   },
+   {
+    "file": "ff7-revelation-final-polish-direct-keyart.jpg",
+    "kind": "keyart",
+    "date": null,
+    "how": "unknown"
+   }
+  ],
+  "latest_release": "2027-04-08",
+  "actions": [],
+  "secs": 0.6
+ }
 }
