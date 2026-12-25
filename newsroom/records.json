@@ -14449,8 +14449,16 @@
  },
  "2026-12-25-ff-resonance-producer-turn-based-accessibility": {
   "commission": "quick",
-  "since": "2026-12-25T13:10:26Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-25T17:48:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-25T17:48:00+04:00 (was: building)",
+  "since": "2026-12-25T13:14:00Z",
+  "slot": "2026-12-25T17:48:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-25-ff7-revelation-hamaguchi-final-polish": {
   "commission": "reel",
@@ -14517,25 +14525,43 @@
  },
  "2026-12-25-hashino-new-rpg-jrpg-3": {
   "commission": "quick",
-  "since": "2026-12-25T13:10:25Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-25T18:05:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-25T18:05:00+04:00 (was: building)",
+  "since": "2026-12-25T13:14:00Z",
+  "slot": "2026-12-25T18:05:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-25-heaven-burns-red-final-chapter-march": {
   "commission": "reel",
   "forms": {
    "quick": {
     "slot": "2026-12-25T16:45:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "reel": {
     "slot": "2026-12-25T18:10:00+04:00",
     "state": "scheduled"
    }
   },
-  "note": "reel scheduled for 2026-12-25T18:10:00+04:00",
-  "since": "2026-12-25T12:51:08Z",
+  "note": "quick live 2026-12-25T12:45:15Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-25T12:45:15Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-25T12:45:15Z",
+  "quick_at": "2026-12-25T12:45:15Z",
+  "since": "2026-12-25T12:45:15Z",
   "slot": "2026-12-25T18:10:00+04:00",
-  "state": "scheduled"
+  "state": "quick_out"
  },
  "2026-12-25-helles-undersea-city-switch-jan-7": {
   "commission": "quick",
@@ -14771,12 +14797,25 @@
  },
  "2026-12-25-persona-4-revival-velvet-costume-video": {
   "commission": "quick",
-  "since": "2026-12-25T12:10:18Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-25T17:30:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-25T17:30:00+04:00 (was: building)",
+  "since": "2026-12-25T13:13:59Z",
+  "slot": "2026-12-25T17:30:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-25-pokemon-tcg-pocket-new-year-missions": {
   "commission": "quick",
   "since": "2026-12-25T07:14:13Z",
+  "state": "building"
+ },
+ "2026-12-25-pokemon-winds-waves-beta-footage-leak": {
+  "commission": "quick",
+  "since": "2026-12-25T13:14:00Z",
   "state": "building"
  },
  "2026-12-25-re-requiem-kumazawa-leon-scared": {
