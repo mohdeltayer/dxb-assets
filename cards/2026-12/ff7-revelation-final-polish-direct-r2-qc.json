@@ -1,0 +1,99 @@
+{
+ "name": "ff7-revelation-final-polish-direct-r2",
+ "out": "cards/2026-12/ff7-revelation-final-polish-direct-r2-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "frames",
+   "detail": "shot 3: ff7-revelation-final-polish-direct-trailer.mp4 at 7.1 s: source text: One way another another; no clean moment among 4 candidates, kept"
+  },
+  {
+   "stage": "credit",
+   "detail": "credit ladder step 2 (Latin names only): «المصدر: Famitsu · اللقطات: سكوير إنكس (Square Enix)» -> «المصدر: Famitsu · اللقطات: Square Enix» at 40 px"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 0,
+   "step": "frames",
+   "why": "moved to ff7-revelation-final-polish-direct-trailer.mp4 at 38.37 s (too dark)"
+  },
+  {
+   "kind": "picture",
+   "slot": 3,
+   "step": "frames",
+   "why": "kept: source text: One way another another"
+  },
+  {
+   "kind": "picture",
+   "slot": 5,
+   "step": "frames",
+   "why": "moved to ff7-revelation-final-polish-direct-trailer.mp4 at 28.48 s (source text: ROCKE err ROCKE; source text: ROCKET TOWN ROCKET TOWN)"
+  },
+  {
+   "kind": "text",
+   "slot": "reel",
+   "step": "a",
+   "why": "soft shade under line group(s) [1]: bright footage behind them"
+  },
+  {
+   "kind": "text",
+   "slot": "line 1",
+   "step": "a",
+   "why": "4.0 s of 5.0 s: shot 1 lengthened by 1.1 s"
+  },
+  {
+   "kind": "text",
+   "slot": "line 2",
+   "step": "a",
+   "why": "6.9 s of 8.3 s: shot 5 lengthened by 1.44 s"
+  }
+ ],
+ "job_to_pass_min": 6.4,
+ "at": "2026-12-25T10:54:40Z",
+ "findings": [],
+ "notes": [
+  "length 14.7 s before the end card (target 12 to 20 s)",
+  "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
+  "render_job: lifeless: {\"score\": 0.1, \"still_share\": 0.0, \"longest_still\": 0.0, \"cuts_per_10s\": 8.14, \"held_under_text\": 0.006, \"secs\": 17.2, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}",
+  "estimate: headline: 23 characters on one line with a Latin name: about 22 fit; cut or rebreak (estimate; the server font check is final)"
+ ],
+ "autofixed": [],
+ "job_sha": "ec76eb9a808c785ca533063e399ed996f2ceb8c6",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 0.56,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": 1.78,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/ff7-revelation-final-polish-direct-r2-look-1.jpg",
+  "cards/2026-12/ff7-revelation-final-polish-direct-r2-look-2.jpg",
+  "cards/2026-12/ff7-revelation-final-polish-direct-r2-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:neon_c (a statement over short clips; our bed)",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "pass",
+   "what": ""
+  }
+ },
+ "job_path": "jobs/done/ff7-revelation-final-polish-direct-r2.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.12,
+  "fetch": 0.34,
+  "shots": 0.18,
+  "checks": 1.37,
+  "render": 2.67,
+  "after": 0.66,
+  "job": 5.23
+ }
+}
