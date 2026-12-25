@@ -56,14 +56,57 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-25T10:35:06Z",
+   "by": "a2e83c404c692c3ef",
+   "hash_read": "851f97a58127eac72ad7e66d930bb0e657506d4a0953c8a463697e8fbe19c074",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "hook_first_block",
+     "text": "لعبة Kingdom Hearts\nإصدار 2027",
+     "why": "The block drops «IV», and the line under it («بحسب المخرج المشارك») does not add it, so a viewer cannot tell which game is meant; the source also mentions another Kingdom Hearts product on sale (Collection [I-III]). «لعبة Kingdom Hearts / إصدار 2027» can also be read as a '2027 edition' of Kingdom Hearts, not the release of Kingdom Hearts IV in 2027. The writer should name Kingdom Hearts IV and make clear that 2027 is its release year."
+    },
+    {
+     "kind": "meaning",
+     "field": "opener_hook",
+     "text": "إصدار 2027\nKingdom Hearts",
+     "why": "Same problem: no «IV», and it reads as a '2027 edition' of Kingdom Hearts."
+    },
+    {
+     "kind": "meaning",
+     "field": "hook",
+     "text": "إصدار 2027\nKingdom Hearts",
+     "why": "Same problem as opener_hook."
+    },
+    {
+     "kind": "meaning",
+     "field": "hook_short",
+     "text": "إصدار 2027\nKingdom Hearts",
+     "why": "Same problem as opener_hook."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-25T10:35:27Z",
+   "by": "af765088d16b486b9",
+   "hash_read": "985ec00eaea846774f859f258024410d364cb17672205fc97988a313f0ae4dae",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
  "event": "other",
  "approval": {
-  "id": "ce-89fa64a42b53",
-  "hash": "89fa64a42b5379659749345036d13c2d6eed4f97a0950790b6889f2c556da6e1",
-  "at": "2026-12-25T10:24:26Z",
-  "by": "ac5e6b4bd6a0b0e2a",
-  "round": 4
+  "id": "ce-985ec00eaea8",
+  "hash": "985ec00eaea846774f859f258024410d364cb17672205fc97988a313f0ae4dae",
+  "at": "2026-12-25T10:35:27Z",
+  "by": "af765088d16b486b9",
+  "round": 6
  }
 }
