@@ -14462,15 +14462,28 @@
  "2026-12-25-ff7-revelation-hamaguchi-final-polish-r2": {
   "commission": "reel",
   "forms": {
+   "quick": {
+    "state": "published",
+    "via": "buffer"
+   },
    "reel": {
     "slot": "2026-12-25T11:45:00Z",
     "state": "scheduled"
    }
   },
-  "note": "reel scheduled for 2026-12-25T11:45:00Z (was: building)",
-  "since": "2026-12-25T11:07:33Z",
+  "note": "quick live 2026-12-25T10:50:02Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-25T10:50:02Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-25T10:50:02Z",
+  "quick_at": "2026-12-25T10:50:02Z",
+  "since": "2026-12-25T10:50:02Z",
   "slot": "2026-12-25T11:45:00Z",
-  "state": "scheduled"
+  "state": "quick_out"
  },
  "2026-12-25-filter-faker-steam": {
   "commission": "quick",
@@ -14554,7 +14567,8 @@
   "forms": {
    "quick": {
     "slot": "2026-12-25T14:25:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "reel": {
     "slot": "2026-12-25T11:15:00Z",
@@ -14562,13 +14576,29 @@
    },
    "story": {
     "slot": "2026-12-25T14:25:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-25T11:15:00Z",
-  "since": "2026-12-25T10:49:48Z",
+  "note": "quick live 2026-12-25T10:25:01Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-25T10:25:01Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2026-12-25T10:25:07Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-25T10:25:01Z",
+  "quick_at": "2026-12-25T10:25:01Z",
+  "since": "2026-12-25T10:25:01Z",
   "slot": "2026-12-25T11:15:00Z",
-  "state": "scheduled"
+  "state": "quick_out",
+  "story_at": "2026-12-25T10:25:07Z"
  },
  "2026-12-25-metro-2039-explainer-february-4": {
   "forms": {
@@ -14772,8 +14802,20 @@
  },
  "2026-12-25-snk-hiring-200-fighting-metal-slug": {
   "commission": "quick",
-  "since": "2026-12-25T11:10:50Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-25T15:27:00+04:00",
+    "state": "scheduled"
+   },
+   "story": {
+    "slot": "2026-12-25T15:27:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "story scheduled for 2026-12-25T15:27:00+04:00",
+  "since": "2026-12-25T11:16:49Z",
+  "slot": "2026-12-25T15:27:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-25-sonic-frontiers-kishimoto-series-end-calls": {
   "commission": "quick",
