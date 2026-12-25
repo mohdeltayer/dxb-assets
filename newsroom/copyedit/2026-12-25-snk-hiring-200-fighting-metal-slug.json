@@ -44,14 +44,39 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-25T11:27:21Z",
+   "by": "sonnet-reader-4",
+   "hash_read": "1c186a4c84cd9368f0fe236fdde75e2164d4712d334a90f3ee9d36e15629b76f",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "unsupported",
+     "field": "post_instagram",
+     "text": "بصورة تناسب الوقت الحالي",
+     "why": "The source text given says only that dormant IPs will be revived (休眠IPの復活も); nothing about reviving them in a form suited to the present day. It is put in the officials' mouths."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-25T11:27:33Z",
+   "by": "sonnet-reader-5",
+   "hash_read": "84bb1ce2a1d202dd7377abb7d84dbb60a42604fa2de6cee7121fb1d68bafb0cc",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
  "event": "interview",
  "approval": {
-  "id": "ce-628b39493315",
-  "hash": "628b39493315ad109228ef6f90677f6f101c186f0e743960906d19d9fe418ffb",
-  "at": "2026-12-25T11:13:41Z",
-  "by": "helper-snk3",
-  "round": 2
+  "id": "ce-84bb1ce2a1d2",
+  "hash": "84bb1ce2a1d202dd7377abb7d84dbb60a42604fa2de6cee7121fb1d68bafb0cc",
+  "at": "2026-12-25T11:27:33Z",
+  "by": "sonnet-reader-5",
+  "round": 4
  }
 }
