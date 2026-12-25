@@ -14860,10 +14860,10 @@
  },
  "2026-12-25-homemade-oxygen-feb-5": {
   "commission": "quick",
-  "note": "held: in the releases tray: X takes four images, not carried by the 20:58 bundle (was: building)",
-  "reason": "in the releases tray: X takes four images, not carried by the 20:58 bundle",
-  "since": "2026-12-25T15:20:31Z",
-  "state": "held"
+  "note": "dropped: expired in the bundle tray, not posted (was: held)",
+  "reason": "expired in the bundle tray, not posted",
+  "since": "2026-12-25T20:14:22Z",
+  "state": "dropped"
  },
  "2026-12-25-i-missed-the-apocalypse-free-arabic": {
   "commission": "quick",
@@ -15171,8 +15171,10 @@
  },
  "2026-12-25-peel-the-earth-demo": {
   "commission": "quick",
-  "since": "2026-12-25T07:14:13Z",
-  "state": "building"
+  "note": "dropped: expired in the bundle tray, not posted (was: building)",
+  "reason": "expired in the bundle tray, not posted",
+  "since": "2026-12-25T20:14:22Z",
+  "state": "dropped"
  },
  "2026-12-25-persona-4-revival-snowflakes-lyric-video": {
   "commission": "quick",
@@ -15222,8 +15224,10 @@
  },
  "2026-12-25-pokemon-tcg-pocket-new-year-missions": {
   "commission": "quick",
-  "since": "2026-12-25T07:14:13Z",
-  "state": "building"
+  "note": "dropped: expired in the bundle tray, not posted (was: building)",
+  "reason": "expired in the bundle tray, not posted",
+  "since": "2026-12-25T20:14:22Z",
+  "state": "dropped"
  },
  "2026-12-25-pokemon-winds-waves-beta-footage-leak": {
   "commission": "quick",
@@ -15549,13 +15553,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-25T23:28:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-25T23:28:00+04:00 (was: building)",
-  "since": "2026-12-25T19:10:46Z",
+  "note": "quick live 2026-12-25T19:28:00Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-25T19:28:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-25T19:28:00Z",
+  "quick_at": "2026-12-25T19:28:00Z",
+  "since": "2026-12-25T19:28:00Z",
   "slot": "2026-12-25T23:28:00+04:00",
-  "state": "scheduled"
+  "state": "quick_out"
  },
  "2026-12-25-tokyo-stories-2027-window": {
   "commission": "reel",
@@ -15713,13 +15727,29 @@
  },
  "2026-12-26-edf-6-2-broadcast-new-enemy": {
   "commission": "quick",
-  "since": "2026-12-25T20:11:34Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-26T00:45:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-26T00:45:00+04:00 (was: building)",
+  "since": "2026-12-25T20:14:22Z",
+  "slot": "2026-12-26T00:45:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-26-super-mario-bros-ace-under-one-minute": {
   "commission": "quick",
-  "since": "2026-12-25T20:11:34Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-26T00:25:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-26T00:25:00+04:00 (was: building)",
+  "since": "2026-12-25T20:14:22Z",
+  "slot": "2026-12-26T00:25:00+04:00",
+  "state": "scheduled"
  },
  "vampire-party": {
   "forms": {
