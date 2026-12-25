@@ -1,6 +1,6 @@
 {
  "story": "2026-12-25-falcom-new-ys-hope-2027.quick",
- "state": "sent_back",
+ "state": "approved",
  "rounds": [
   {
    "at": "2026-12-25T15:17:52Z",
@@ -33,6 +33,44 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-25T15:19:02Z",
+   "by": "fv2-falcom",
+   "file": "cards/quick/2026-12/2026-12-25-falcom-new-ys-hope-2027.jpg",
+   "sha": "dd8b7c7280178818c81cbcd7e925842afdc02c94758a4fc1099f8fe79d18833b",
+   "cap_hash": "6d0259c6d5c35503816101efcb5abb8b30c4d69f876921b581e67f97f81f200a",
+   "believes": [
+    "Falcom president Toshihiro Kondo said in an interview that a new Ys game is in the works.",
+    "The studio hopes to announce it during 2027, the series' 40th anniversary year.",
+    "The picture shows the Ys series."
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "attribution",
+     "severity": "minor",
+     "where": "x",
+     "text": "حوار: يقول توشيهيرو كوندو ...",
+     "why": "The X caption does not name Famitsu or Noisy Pixel, so read alone, «حوار» could be taken as the outlet's own interview. The image does carry the line «المصدر: Noisy Pixel عن Famitsu»."
+    },
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 0s",
+     "text": "Ys in-game scene with no game title on it",
+     "why": "The picture is from an existing Ys game and is not labelled, so a quick viewer might take it for the new one. The caption says the new game is still unannounced."
+    }
+   ],
+   "result": "approved"
   }
- ]
+ ],
+ "approval": {
+  "id": "fv-dd8b7c7280-6d0259",
+  "sha": "dd8b7c7280178818c81cbcd7e925842afdc02c94758a4fc1099f8fe79d18833b",
+  "cap_hash": "6d0259c6d5c35503816101efcb5abb8b30c4d69f876921b581e67f97f81f200a",
+  "file": "cards/quick/2026-12/2026-12-25-falcom-new-ys-hope-2027.jpg",
+  "at": "2026-12-25T15:19:02Z",
+  "by": "fv2-falcom"
+ }
 }
