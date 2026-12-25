@@ -14840,6 +14840,10 @@
    "quick": {
     "slot": "2026-12-25T20:49:00+04:00",
     "state": "published"
+   },
+   "reel": {
+    "slot": "2026-12-25T18:40:00Z",
+    "state": "scheduled"
    }
   },
   "note": "quick live 2026-12-25T16:49:00Z (was: scheduled)",
@@ -15087,7 +15091,8 @@
    },
    "reel": {
     "slot": "2026-12-25T16:10:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
   "note": "quick live 2026-12-25T06:05:02Z (was: scheduled)",
@@ -15096,10 +15101,16 @@
     "kind": "quick",
     "published_at": "2026-12-25T06:05:00Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-25T17:35:00Z",
+    "via": "buffer"
    }
   ],
   "published_at": "2026-12-25T06:05:00Z",
   "quick_at": "2026-12-25T06:05:00Z",
+  "reel_at": "2026-12-25T17:35:00Z",
   "since": "2026-12-25T06:05:02Z",
   "slot": "2026-12-25T10:05:00+04:00",
   "state": "published"
@@ -15483,21 +15494,31 @@
     "slot": "2026-12-25T19:02:00+04:00",
     "state": "published",
     "via": "buffer"
+   },
+   "reel": {
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick live 2026-12-25T15:08:26Z; Reel owed (was: scheduled)",
+  "note": "reel live 2026-12-25T17:10:00Z (was: quick_out)",
   "published": [
    {
     "kind": "quick",
     "published_at": "2026-12-25T15:08:26Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-25T17:10:00Z",
+    "via": "buffer"
    }
   ],
   "published_at": "2026-12-25T15:08:26Z",
   "quick_at": "2026-12-25T15:08:26Z",
-  "since": "2026-12-25T15:08:26Z",
+  "reel_at": "2026-12-25T17:10:00Z",
+  "since": "2026-12-25T17:10:00Z",
   "slot": "2026-12-25T19:02:00+04:00",
-  "state": "quick_out"
+  "state": "published"
  },
  "2026-12-25-tokyo-stories-2027-window-r2": {
   "commission": "reel",
