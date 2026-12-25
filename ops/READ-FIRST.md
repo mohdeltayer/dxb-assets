@@ -1,3 +1,5 @@
+> From the switch to the rulebook (quick desk planned Monday 28 Dec 2026, Reel desk Tuesday 29 Dec), the rules in `rules/` win over this file, which stays as history. Until your task text names `rules/README.md`, nothing changes: keep following your task text and this file.
+
 # READ FIRST (Production 2 and every fresh session)
 
 Raw file, no clone: `https://raw.githubusercontent.com/mohdeltayer/dxb-assets/main/<path>`
