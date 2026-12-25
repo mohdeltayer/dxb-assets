@@ -1,0 +1,465 @@
+{
+ "name": "capcom-president-ai-humans-direct",
+ "out": "cards/2026-12/capcom-president-ai-humans-direct-reel-v3.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "no ledger search recorded: python3 newsroom/ledger.py find <words> --record 2026-12-25-capcom-president-ai-creative-work-humans"
+  },
+  {
+   "stage": "build gate",
+   "detail": "report brief: angle \"why_now\" has 0 words (at least 8): say what the sighting usually means, the precedent and what is not confirmed, or it is not a Reel"
+  },
+  {
+   "stage": "build gate",
+   "detail": "report brief: angle \"what_it_means_here\" has 0 words (at least 8): say what the sighting usually means, the precedent and what is not confirmed, or it is not a Reel"
+  },
+  {
+   "stage": "assets station",
+   "detail": "1 kept key art of another game skipped"
+  },
+  {
+   "stage": "credit",
+   "detail": "credit ladder step 6 (two lines): «المصدر: Inside Games · اللقطات: Monster Hunter Wilds» -> «المصدر: Inside Games / اللقطات: Monster Hunter Wilds» at 40 px"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 1,
+   "step": "frames",
+   "why": "moved to capcom-president-ai-humans-direct-trailer.mp4 at 137.63 s (no clear subject (70% empty))"
+  },
+  {
+   "kind": "text",
+   "slot": "reel",
+   "step": "a",
+   "why": "soft shade under line group(s) [0]: bright footage behind them"
+  }
+ ],
+ "job_to_pass_min": 6.7,
+ "at": "2026-12-25T09:13:35Z",
+ "findings": [],
+ "notes": [
+  "length 15.2 s before the end card (target 12 to 20 s)",
+  "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
+  "render_job: lifeless: {\"score\": 10.2, \"still_share\": 0.09, \"longest_still\": 1.4, \"cuts_per_10s\": 4.52, \"held_under_text\": 0.023, \"secs\": 17.7, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+ ],
+ "autofixed": [
+  {
+   "where": "shot 5",
+   "rule": "subject_cut",
+   "what": "focus [[0.0, 0.5]] to 0.74: the subject stays inside the window",
+   "before": [
+    "capcom-president-ai-humans-direct-trailer.mp4",
+    18.0,
+    2.7,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   "after": [
+    "capcom-president-ai-humans-direct-trailer.mp4",
+    18.0,
+    2.7,
+    0.74
+   ]
+  }
+ ],
+ "job_sha": "998d73ca7d3fc3561f86b4516662bb479ca840e6",
+ "dispatches": 4,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 0.56,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": 1.78,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/capcom-president-ai-humans-direct-look-1.jpg",
+  "cards/2026-12/capcom-president-ai-humans-direct-look-2.jpg",
+  "cards/2026-12/capcom-president-ai-humans-direct-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:neon_c (a statement or report over short clips; our bed)",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "fixed",
+   "what": "1 kept key art of another game skipped"
+  }
+ },
+ "job_path": "jobs/done/capcom-president-ai-humans-direct.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.12,
+  "fetch": 0.23,
+  "shots": 0.35,
+  "checks": 1.57,
+  "render": 2.44,
+  "after": 0.68,
+  "upload": 0.07,
+  "job": 5.28
+ },
+ "job_after_autofix": {
+  "built_by": "production-2",
+  "render_lane": "server",
+  "style": "lines",
+  "template": "trailer",
+  "skin": "house",
+  "cut": false,
+  "track": "bed",
+  "jingle": "neon_c",
+  "sound": "neon_c",
+  "layout": "showcase",
+  "showcase_bg": "blur",
+  "showcase_fit": "full",
+  "showcase_rows": 3,
+  "head_size": 76,
+  "story_blocks": true,
+  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+  "max_zoom": 2.0,
+  "kind_news": "news",
+  "story_class": "news",
+  "theme": "spectacle",
+  "game_footage": false,
+  "name": "capcom-president-ai-humans-direct",
+  "story": "2026-12-25-capcom-president-ai-creative-work-humans",
+  "footage_source": "steam:2246340",
+  "out": "cards/2026-12/capcom-president-ai-humans-direct-reel-v3.mp4",
+  "footage": [
+   {
+    "file": "capcom-president-ai-humans-direct-trailer.mp4",
+    "url": "https://video.akamai.steamstatic.com/store_trailers/2246340/828219/8eb677142bfa1b9e1f21a431e87bc991c5300d04/1748033264/hls_264_master.m3u8?t=1739425873",
+    "stream": true,
+    "seconds": 150,
+    "start": 0,
+    "own_trailer": false,
+    "note": "official Steam store trailer"
+   },
+   {
+    "file": "capcom-president-ai-humans-direct-keyart.jpg",
+    "repo": "live/2026-12-25/mhw-arkveld-keyart.jpg",
+    "kind": "keyart",
+    "subject": true,
+    "note": "cut from the official Monster Hunter Wilds Steam library hero (library_hero_2x)"
+   }
+  ],
+  "shots": [
+   [
+    "capcom-president-ai-humans-direct-trailer.mp4",
+    108.5,
+    2.45,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "capcom-president-ai-humans-direct-trailer.mp4",
+    117.0,
+    2.8,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "capcom-president-ai-humans-direct-trailer.mp4",
+    29.2,
+    4.0,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "capcom-president-ai-humans-direct-trailer.mp4",
+    45.6,
+    1.9,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "capcom-president-ai-humans-direct-trailer.mp4",
+    123.0,
+    3.4,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "capcom-president-ai-humans-direct-trailer.mp4",
+    18.0,
+    2.7,
+    0.74
+   ]
+  ],
+  "lines": [
+   [
+    0,
+    1,
+    [
+     [
+      "وضرب رئيس الشركة مثالًا\nبتصميم الشخصيات وإحساس التحكم.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ],
+   [
+    2,
+    3,
+    [
+     [
+      "ولا تستخدم الشركة في منتجاتها\nمواد يولّدها الذكاء الاصطناعي.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ],
+   [
+    4,
+    5,
+    [
+     [
+      "لكنها تستعين به لرفع كفاءة العمل،\nمثل التحقق من الأخطاء.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    5,
+    "المصدر: Inside Games · اللقطات: Monster Hunter Wilds",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ],
+  "spoken": "وضرب رئيس الشركة مثالًا بتصميم الشخصيات وإحساس التحكم. ولا تستخدم الشركة في منتجاتها مواد يولّدها الذكاء الاصطناعي. لكنها تستعين به لرفع كفاءة العمل، مثل التحقق من الأخطاء.",
+  "headline": "رئيس كابكوم: العمل\nالإبداعي للبشر",
+  "label": "تقرير",
+  "chip": "تقرير",
+  "game": "",
+  "game_short": "",
+  "game_aliases": [],
+  "genre": [
+   "business"
+  ],
+  "hook": "رئيس كابكوم\nالإبداع للبشر",
+  "opener_hook": "رئيس كابكوم\nالإبداع للبشر",
+  "hook_short": "رئيس كابكوم\nالإبداع للبشر",
+  "texts": {
+   "instagram": "تقرير: رئيس كابكوم يقول إن الإبداع للبشر\n\nقال هاروهيرو تسوجيموتو (Haruhiro Tsujimoto)، رئيس كابكوم (Capcom)، إن العمل الإبداعي في تطوير الألعاب، مثل تصميم الشخصيات وإحساس التحكم، يجب أن يتولاه البشر.\n\nوتستخدم الشركة الذكاء الاصطناعي لرفع كفاءة العمل، مثل التحقق من الأخطاء، ولا تستخدم المواد المولّدة به في منتجاتها.\n\nالمصدر: Inside Games، نقلًا عن مقابلة مع وكالة Kyodo\n\n#ألعاب #أخبار_الألعاب #Capcom #MonsterHunter",
+   "x": "تقرير: رئيس كابكوم (Capcom) يرسم الحدود: الإبداع للبشر، والذكاء الاصطناعي لرفع كفاءة العمل، بحسب Inside Games.",
+   "reel_x": "تقرير: رئيس كابكوم (Capcom) يرسم الحدود: الإبداع للبشر، والذكاء الاصطناعي لرفع كفاءة العمل، بحسب Inside Games.",
+   "threads": "تقرير: رئيس كابكوم (Capcom) يرسم الحدود: الإبداع للبشر، والذكاء الاصطناعي لرفع كفاءة العمل، بحسب Inside Games.\n\nالمصدر: Inside Games\nhttps://www.inside-games.jp/article/2026/12/25/193336.html",
+   "reel_threads": "تقرير: رئيس كابكوم (Capcom) يرسم الحدود: الإبداع للبشر، والذكاء الاصطناعي لرفع كفاءة العمل، بحسب Inside Games.\n\nالمصدر: Inside Games\nhttps://www.inside-games.jp/article/2026/12/25/193336.html"
+  },
+  "source": "المصدر: Inside Games",
+  "date": "2026-12-25",
+  "opener": {
+   "auto": true,
+   "cover_fixed": true
+  },
+  "bed_reason": "a statement or report over short clips; our bed",
+  "hook_first": {
+   "block": "رئيس كابكوم",
+   "line": "الإبداع يبقى للبشر"
+  },
+  "decision_log": {
+   "new": "Capcom's president says creative work stays with humans",
+   "cover": "(c) official Monster Hunter Wilds Steam key art, Capcom's own series, the flagship monster whole-headed and clearly lit"
+  },
+  "reel_check": {
+   "source read and first report noted": "yes",
+   "not already posted (ledger find)": "yes: no Reel for this story in Buffer",
+   "angle before lines": "yes",
+   "footage first, official": "yes, the game's Steam page trailer",
+   "credit on every clip": "yes",
+   "sound": "our bed",
+   "picture matches the lines": "yes",
+   "no graphic content in any shot": "yes: frame strips viewed for every stretch used"
+  },
+  "cut_ok": [
+   [
+    "capcom-president-ai-humans-direct-trailer.mp4",
+    108.5,
+    "one stretch of an official trailer"
+   ],
+   [
+    "capcom-president-ai-humans-direct-trailer.mp4",
+    117.0,
+    "one stretch of an official trailer"
+   ],
+   [
+    "capcom-president-ai-humans-direct-trailer.mp4",
+    29.2,
+    "one stretch of an official trailer"
+   ],
+   [
+    "capcom-president-ai-humans-direct-trailer.mp4",
+    45.6,
+    "one stretch of an official trailer"
+   ],
+   [
+    "capcom-president-ai-humans-direct-trailer.mp4",
+    123.0,
+    "one stretch of an official trailer"
+   ],
+   [
+    "capcom-president-ai-humans-direct-trailer.mp4",
+    18.0,
+    "one stretch of an official trailer"
+   ]
+  ],
+  "frame_ok": [
+   [
+    "capcom-president-ai-humans-direct-trailer.mp4",
+    108.5,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "capcom-president-ai-humans-direct-trailer.mp4",
+    117.0,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "capcom-president-ai-humans-direct-trailer.mp4",
+    29.2,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "capcom-president-ai-humans-direct-trailer.mp4",
+    45.6,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "capcom-president-ai-humans-direct-trailer.mp4",
+    123.0,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "capcom-president-ai-humans-direct-trailer.mp4",
+    18.0,
+    "showcase layout shows the whole frame"
+   ]
+  ],
+  "letterbox_ok": [
+   [
+    "capcom-president-ai-humans-direct-trailer.mp4",
+    108.5,
+    "the trailer shown whole"
+   ],
+   [
+    "capcom-president-ai-humans-direct-trailer.mp4",
+    117.0,
+    "the trailer shown whole"
+   ],
+   [
+    "capcom-president-ai-humans-direct-trailer.mp4",
+    29.2,
+    "the trailer shown whole"
+   ],
+   [
+    "capcom-president-ai-humans-direct-trailer.mp4",
+    45.6,
+    "the trailer shown whole"
+   ],
+   [
+    "capcom-president-ai-humans-direct-trailer.mp4",
+    123.0,
+    "the trailer shown whole"
+   ],
+   [
+    "capcom-president-ai-humans-direct-trailer.mp4",
+    18.0,
+    "the trailer shown whole"
+   ]
+  ],
+  "rerender": {
+   "reason": "final viewing: plain ground on dark shots",
+   "note": "bright daytime stretches only; first line shortened so it no longer splits across screens"
+  },
+  "sound_station": [
+   {
+    "result": "pass",
+    "what": ""
+   }
+  ],
+  "stations": {
+   "sound": {
+    "result": "pass",
+    "at": "2026-12-25T09:08:10Z"
+   },
+   "assets": {
+    "result": "fixed",
+    "at": "2026-12-25T09:08:10Z",
+    "what": "1 kept key art of another game skipped"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "pass",
+    "at": "2026-12-25T09:08:10Z",
+    "station": "sound"
+   },
+   {
+    "result": "fixed",
+    "at": "2026-12-25T09:08:10Z",
+    "what": "1 kept key art of another game skipped",
+    "station": "assets"
+   }
+  ],
+  "art_skip": [
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2590240/da29947e3dfd89871abb0524022eafc7850cce4f/ss_da29947e3dfd89871abb0524022eafc7850cce4f.1920x1080.jpg?t=1796980775"
+  ],
+  "distinct_pictures": 0,
+  "freshness": {
+   "assets": [
+    {
+     "file": "capcom-president-ai-humans-direct-trailer.mp4",
+     "kind": "video",
+     "date": "2025-05-23",
+     "how": "dated url"
+    },
+    {
+     "file": "capcom-president-ai-humans-direct-keyart.jpg",
+     "kind": "keyart",
+     "date": null,
+     "how": "unknown"
+    }
+   ],
+   "latest_release": "2025-02-27",
+   "actions": [],
+   "secs": 0.3
+  }
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "name": "fable-fulton-break-systems-direct",
+ "out": "cards/2026-12/fable-fulton-break-systems-direct-reel-v3.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "no ledger search recorded: python3 newsroom/ledger.py find <words> --record 2026-12-25-fable-fulton-players-break-systems"
+  },
+  {
+   "stage": "build gate",
+   "detail": "stills job: footage first. Add \"stills_reason\": {\"why\": sales | business | people | delay | outage | no_footage, \"tried\": [footage sources looked at]} or use official footage"
+  },
+  {
+   "stage": "build gate",
+   "detail": "reel_check has 7 answers; at least 8 lines of reel-check.md"
+  },
+  {
+   "stage": "credit",
+   "detail": "source line ladder: «المصدر: حوار مع موقع GamesRadar، بحسب Saudi Gamer‏  ·  ‏25 ديسمبر 2026» -> «المصدر: المصدر: حوار مع موقع GamesRadar» at 32 px (drawn pixels inside x 96 to 910)"
+  },
+  {
+   "stage": "credit",
+   "detail": "source line ladder: «المصدر: حوار مع موقع GamesRadar، بحسب Saudi Gamer‏  ·  ‏25 ديسمبر 2026» -> «المصدر: المصدر: حوار مع موقع GamesRadar» at 32 px (drawn pixels inside x 96 to 910)"
+  },
+  {
+   "stage": "credit",
+   "detail": "credit ladder step 6 (two lines): «المصدر: حوار مع موقع GamesRadar، بحسب Saudi Gamer» -> «المصدر: حوار مع موقع GamesRadar, / بحسب Saudi Gamer» at 40 px"
+  },
+  {
+   "stage": "credit",
+   "detail": "credit ladder step 6 (two lines): «المصدر: حوار مع موقع GamesRadar‏  ·  ‏25 ديسمبر 2026» -> «المصدر: حوار مع / موقع GamesRadar‏ · ‏25 ديسمبر 2026» at 40 px"
+  },
+  {
+   "stage": "lifeless",
+   "detail": "lifeless score 55.5 (still_share 0.797, longest still 2.0 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
+  }
+ ],
+ "ladder": [],
+ "job_to_pass_min": 3.1,
+ "at": "2026-12-25T15:43:32Z",
+ "findings": [],
+ "notes": [
+  "length 12.4 s before the end card (target 12 to 20 s)",
+  "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
+  "render_job: lifeless: {\"score\": 55.5, \"still_share\": 0.797, \"longest_still\": 2.0, \"cuts_per_10s\": 0.68, \"held_under_text\": 0.02, \"secs\": 14.8, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}"
+ ],
+ "autofixed": [],
+ "job_sha": "6ccc630cedc6a5e027f20342bfd891e030dd7e32",
+ "dispatches": 4,
+ "source_summary": {
+  "min_height": null,
+  "max_zoom": 1.78,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": null,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/fable-fulton-break-systems-direct-look-1.jpg",
+  "cards/2026-12/fable-fulton-break-systems-direct-look-2.jpg",
+  "cards/2026-12/fable-fulton-break-systems-direct-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:neon_c (trailer cut in short pieces with its own music; our bed)",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "pass",
+   "what": ""
+  }
+ },
+ "job_path": "jobs/done/fable-fulton-break-systems-direct.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.12,
+  "fetch": 0.03,
+  "shots": 0.01,
+  "checks": 0.02,
+  "render": 1.66,
+  "after": 0.14,
+  "upload": 0.05,
+  "job": 1.87
+ }
+}

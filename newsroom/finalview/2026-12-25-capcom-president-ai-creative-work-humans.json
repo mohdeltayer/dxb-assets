@@ -1,0 +1,106 @@
+{
+ "story": "2026-12-25-capcom-president-ai-creative-work-humans",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-25T08:55:36Z",
+   "by": "ad05291290c045734",
+   "file": "cards/2026-12/capcom-president-ai-humans-direct-reel-v2.mp4",
+   "sha": "a5624c5d2138c3a65c80f90680e1e81dc56533e338942898344e1d7966cd8965",
+   "cap_hash": "6c9270253001ead39466f16066298c15faa4cbe6868344c584218ec4aaadf42b",
+   "believes": [
+    "Capcom's president, Haruhiro Tsujimoto, says creative work such as character design and the feel of the controls belongs to humans.",
+    "Capcom does not put AI-generated material in its products, but uses AI to work more efficiently, for example to check for errors.",
+    "This is a report citing Inside Games, not Digital Lounge's own interview; the footage is Monster Hunter Wilds, as credited on screen."
+   ],
+   "faults": [
+    {
+     "kind": "cover_not_full",
+     "where": "body",
+     "text": "plain ground above and below the trailer at 11.9 s (28%), 16.7 s (35%)",
+     "why": "the body must show the blurred clip behind the trailer, never the plain ground (body_backdrop blur, Mohammad 15 Dec 2026); the viewer cannot clear this (not cleared by the viewer)",
+     "owner": "cover"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "certainty",
+     "severity": "minor",
+     "where": "frame 13.0s",
+     "text": "ولا تستخدم الشركة في منتجاتها مواد يولّدها الذكاء الاصطناعي",
+     "why": "The source reports this as the company's policy (方針), relayed from the Kyodo article; the screen states it as plain practice. The meaning is essentially the same."
+    },
+    {
+     "kind": "broken",
+     "severity": "minor",
+     "where": "body 11.9s and 16.7s (code flag)",
+     "text": "Code measured plain ground above and below the trailer (28%, 35%) instead of the blurred clip",
+     "why": "Body layout rule. Neither moment is among the supplied frames, and the flag says the viewer cannot clear it. It does not change what a viewer believes."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-25T09:17:01Z",
+   "by": "a110e1c2351dafea8",
+   "file": "cards/2026-12/capcom-president-ai-humans-direct-reel-v3.mp4",
+   "sha": "8c53539244717c9d46247b314ec4247a8630d15251643ce28848a3585093ef6d",
+   "cap_hash": "6c9270253001ead39466f16066298c15faa4cbe6868344c584218ec4aaadf42b",
+   "believes": [
+    "A report says Capcom's president holds that creative work, such as character design and the feel of the controls, stays with humans.",
+    "Capcom does not use AI-generated material in its products, but uses AI to work more efficiently, for example to check for errors.",
+    "The footage is from Monster Hunter Wilds, a Capcom game shown as illustration."
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "frame 3.0s",
+     "text": "وضرب رئيس الشركة مثالًا بتصميم الشخصيات وإحساس التحكم.",
+     "why": "In the sampled frames this is the first body line, and it opens with 'and ... gave an example' without saying of what. The headline above supplies the context (creative work), so nothing false is conveyed."
+    }
+   ],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-25T09:17:57Z",
+   "by": "a744758cdc589bd23",
+   "file": "cards/2026-12/capcom-president-ai-humans-direct-reel-v3.mp4",
+   "sha": "8c53539244717c9d46247b314ec4247a8630d15251643ce28848a3585093ef6d",
+   "cap_hash": "e085fd898e2d6603194f81802c6de1b21bf630d5a387407e7b01d33634d96589",
+   "believes": [
+    "Capcom's president said creative work in game development, such as character design and the feel of the controls, should be done by humans.",
+    "Capcom uses AI to make work more efficient, for example to check for errors.",
+    "Capcom does not use AI-generated material in its products.",
+    "This is a report sourced to Inside Games (the Instagram caption adds that it comes from a Kyodo interview)."
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "cover|frame 3.0s-15.5s|instagram",
+     "text": "Monster Hunter Wilds cover and footage; #MonsterHunter",
+     "why": "The source names no Monster Hunter game. It is a Capcom game and is credited on screen, so it works as illustration for a company-wide statement and does not suggest a different claim."
+    },
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "frame 3.0s",
+     "text": "وضرب رئيس الشركة مثالًا بتصميم الشخصيات وإحساس التحكم.",
+     "why": "The first body line opens with 'and he gave an example', leaning on the headline for what it is an example of. The meaning is still clear and matches the source."
+    }
+   ],
+   "result": "approved"
+  }
+ ],
+ "approval": {
+  "id": "fv-8c53539244-e085fd",
+  "sha": "8c53539244717c9d46247b314ec4247a8630d15251643ce28848a3585093ef6d",
+  "cap_hash": "e085fd898e2d6603194f81802c6de1b21bf630d5a387407e7b01d33634d96589",
+  "file": "cards/2026-12/capcom-president-ai-humans-direct-reel-v3.mp4",
+  "at": "2026-12-25T09:17:57Z",
+  "by": "a744758cdc589bd23"
+ }
+}

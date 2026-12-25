@@ -1,0 +1,18 @@
+{
+ "job": "ff7-revelation-final-polish-direct-r2",
+ "at": "2026-12-25T10:38:27Z",
+ "run": "51771245819",
+ "verdict": "fail",
+ "findings": [
+  {
+   "check": "render",
+   "detail": "raise ValueError(f'headline fits neither {HEAD_LINES} nor {HEAD_LINES + 1} lines at {HEAD_FLOOR} px; '"
+  },
+  {
+   "check": "render",
+   "detail": "ValueError: headline fits neither 2 nor 3 lines at 60 px; cut it to a few words: لعبة Final Fantasy VII Revelation:"
+  }
+ ],
+ "quick_only": false,
+ "reason": "raise ValueError(f'headline fits neither {HEAD_LINES} nor {HEAD_LINES + 1} lines at {HEAD_FLOOR} px; '; ValueError: headline fits neither 2 nor 3 lines at 60 px; cut it to a few words: لعبة Final Fantasy VII Revelation:"
+}

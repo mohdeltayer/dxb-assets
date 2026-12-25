@@ -311,6 +311,82 @@ def frame(job, t, lay=None):
     return im
 
 
+class CoverShowsMore(ValueError):
+    """The first frame carries the chip or the line: a hard stop, never softened into a warning."""
+    hard = True
+
+
+def _first_parts(job, lay):
+    """[(name, alpha mask, colours)] of what must NOT be on the first frame: the settled chip and the settled line, alone."""
+    from PIL import Image, ImageDraw
+    import reel
+    A, G = reel.A, reel.G
+    out = []
+    if lay['line']:
+        m = Image.new('L', (reel.W, reel.H), 0)
+        ImageDraw.Draw(m).text((lay['x1'], lay['ly']), lay['line'], font=A.F('Bold', lay['ls']), anchor='rs', fill=255, **G.AR)
+        out.append(('line', m))
+    if job.get('label'):
+        m = Image.new('L', (reel.W, reel.H), 0)
+        c = Image.new('RGBA', (reel.W, reel.H), (0, 0, 0, 0))
+        G._chip(ImageDraw.Draw(c), str(job['label']), lay['x1'], lay['chip_y1'], (255, 255, 255), (0, 0, 0), size=reel.CHIP_SIZE)
+        r, a = c.getchannel('R'), c.getchannel('A')        # the letters are dark on the chip: read as the hole in it
+        m.paste(r, (0, 0), a)
+        out.append(('chip', m))
+    return out
+
+
+def extras(job, first, later):
+    """Names of the parts ('chip', 'line') already drawn on `first` (the cover frame), read against `later` (settled).
+    Both are 1080x1920 pictures. The lettering's own shape is matched, so a pale or coloured picture is not mistaken for it."""
+    import numpy as np
+    lay = layout(job)
+    out = []
+    for name, m in _first_parts(job, lay):
+        box = m.getbbox()
+        if not box:
+            continue
+        if name == 'line':
+            box = (max(0, box[0] - 12), box[1] - 12, min(m.width, box[2] + 12), box[3] + 12)
+        k = np.asarray(m.crop(box), float).ravel()
+        k = k - k.mean()
+
+        def shape(im):                                      # how strongly the letters' own shape stands in the picture, a
+            g, best = im.convert('L'), 0.0                  # few pixels up or down included
+            for dy in range(-16, 17):
+                v = np.asarray(g.crop((box[0], box[1] + dy, box[2], box[3] + dy)), float).ravel()
+                best = max(best, float((k * (v - v.mean())).sum() / max(1e-9, (k * k).sum())))
+            return best
+        a, b = shape(first), shape(later)
+        if b <= 0.2:
+            print(f'hook first: the settled {name} could not be read, so the first frame is judged alone', flush=True)
+        if a > max(0.2, 0.35 * b):
+            out.append(name)
+    return out
+
+
+def check_first(job, video):
+    """Stops a render whose cover shows more than the block (Mohammad, 25 Dec 2026): the first frame of the finished Reel
+    is read, and the chip or the line on it is a hard stop. Nothing for the old cover or a Reel with no opening."""
+    if not spec(job) or not job.get('_hf'):
+        return None
+    import subprocess
+    import tempfile
+    from PIL import Image
+    import reel
+    ims = []
+    with tempfile.TemporaryDirectory(prefix='first-') as d:
+        for i, t in enumerate((0.0, SETTLED + 0.4)):
+            p = os.path.join(d, f'{i}.png')
+            subprocess.run(['ffmpeg', '-nostdin', '-y', '-v', 'error', '-ss', f'{t:.2f}', '-i', video, '-frames:v', '1', p], check=True)
+            ims.append(Image.open(p).convert('RGB').resize((reel.W, reel.H)))
+    bad = extras(job, *ims)
+    if bad:
+        raise CoverShowsMore(f"hook first: the first frame (the grid tile) shows the {' and the '.join(bad)}; it must show the block only")
+    print('hook first: first frame checked: the block only', flush=True)
+    return True
+
+
 def card(job, path):
     """The settled overlay as a PNG and its text box, for the cover judge (as opener.card_png returns them)."""
     import reel

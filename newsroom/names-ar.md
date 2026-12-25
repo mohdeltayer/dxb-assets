@@ -445,3 +445,4 @@ the full Arabic then Latin form. Add a row when a long name first needs one.
 | CFK (Shikhondo: Blue Pieta publisher) | سي إف كي (CFK) | Proposed 3 Dec 2026 (role word الناشرة at first mention; Latin in brackets at first mention) |
 | DeerFarm (Shikhondo: Blue Pieta developer, Korean studio) | ديرفارم (DeerFarm) | Proposed 3 Dec 2026 (استوديو ديرفارم (DeerFarm) at first mention) |
 | Paradox (Paradox Interactive, Crusader Kings III publisher and developer) | باراداكس (Paradox) | Proposed 9 Dec 2026 (Crusader Kings III Reel credit) |
+| Haruhiro Tsujimoto (Capcom president and COO) | هاروهيرو تسوجيموتو (Haruhiro Tsujimoto) | Proposed 25 Dec 2026 (Capcom president on AI Reel; role word رئيس كابكوم at first mention) |

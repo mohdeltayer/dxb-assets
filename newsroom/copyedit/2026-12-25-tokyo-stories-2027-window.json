@@ -1,0 +1,93 @@
+{
+ "story": "2026-12-25-tokyo-stories-2027-window",
+ "state": "held",
+ "rounds": [
+  {
+   "at": "2026-12-25T14:12:30Z",
+   "by": "a1c3b4c56e8f7ae0d",
+   "hash_read": "98f7590a73c70b1dcd4248ac802bdb32942a40caf041820f95598b894b37010d",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "unsupported",
+     "field": "post_x",
+     "text": "تبحث فتاة عن صديقتها المفقودة",
+     "why": "المصدر لا يذكر أن البطل فتاة ولا أن المفقود أنثى؛ يقول فقط البحث عن صديق مقرّب اختفى (親友) دون تحديد جنس أيٍّ منهما. والنص الإنجليزي لا يذكر ذلك أيضًا."
+    },
+    {
+     "kind": "unsupported",
+     "field": "post_threads",
+     "text": "تبحث فتاة عن صديقتها المفقودة",
+     "why": "المصدر لا يحدد جنس البطل ولا جنس الصديق المفقود (親友)."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-25T14:12:46Z",
+   "by": "a07d70484755091a5",
+   "hash_read": "98f7590a73c70b1dcd4248ac802bdb32942a40caf041820f95598b894b37010d",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-25T14:21:17Z",
+   "by": "copyedit-sonnet-1",
+   "hash_read": "1d8c104434c8b905bf7dc55fd75236786c982b4bf6b91636956c3d9f8dd675a5",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "hook_first",
+     "field": "hook_first_block",
+     "text": "2027",
+     "why": "every row must open on an Arabic word"
+    },
+    {
+     "kind": "unsupported",
+     "field": "post_reel_x",
+     "text": "في العرض",
+     "why": "Readers take «العرض» as a trailer or showing in which the girl appears. The source reports a developer note and a game premise (store description), with no trailer. Attribute the premise to the game's story instead."
+    },
+    {
+     "kind": "unsupported",
+     "field": "post_reel_threads",
+     "text": "في العرض",
+     "why": "Same as post_reel_x: the source mentions no trailer or showing."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-25T14:21:47Z",
+   "by": "copyedit-sonnet-2",
+   "hash_read": "adccc32d5cd0f425db61828c2e00adba51e0767650d7540ba8076100937a22b8",
+   "claims": 8,
+   "mechanical_fixed": [
+    {
+     "field": "post_reel_x",
+     "from": "طوكيو خالية",
+     "to": "طوكيو الخالية"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "grammar",
+     "field": "post_reel_threads",
+     "text": "طوكيو خالية",
+     "why": "طوكيو علم معرفة فلا يُنعت بنكرة (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "طوكيو الخالية"
+    }
+   ],
+   "result": "held"
+  }
+ ],
+ "event": "other",
+ "held": {
+  "at": "2026-12-25T14:21:47Z",
+  "reason": "grammar: طوكيو خالية (طوكيو علم معرفة فلا يُنعت بنكرة (the fix could not be placed on the exact words: the writer fixes it))"
+ }
+}

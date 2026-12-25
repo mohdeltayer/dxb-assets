@@ -1,3 +1,5 @@
+> From the switch to the rulebook (quick desk planned Monday 28 Dec 2026, Reel desk Tuesday 29 Dec), the rules in `rules/` win over this file, which stays as history. Until your task text names `rules/README.md`, nothing changes: keep following your task text and this file.
+
 # Working on Digital Lounge (and DXB-KNIGHT)
 
 The rules in force on 24 Nov 2026, grouped by topic. The full dated history (every case, test, number and the reason

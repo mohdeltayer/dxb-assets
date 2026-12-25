@@ -937,6 +937,13 @@ def designed_opener(job, video):
     if job.get('voice_open'):                   # Mohammad's voice as the opening sound (5 Dec 2026, D)
         import voiceopen as VO
         VO.apply(job, video, C.U, ROOT)
+    first_frame_block(job, video)
+
+
+def first_frame_block(job, video):
+    """The cover shows the block only (Mohammad, 25 Dec 2026): the chip or the line on the first frame stops the render."""
+    import hookfirst as HF
+    HF.check_first(job, video)
 
 
 def designed(job):
@@ -3728,6 +3735,7 @@ def full_trailer_run(job, draft=False):
         print(f"render_job: opener: {SG_.guarded('opener', OP.build, job, C.U, out) or 'not joined (see warnings)'}", flush=True)
     sound_station(job, 'plan')                  # station F4: exempt, its own sound (record only; off: nothing)
     sound_station(job, 'loudness', out)         # station F3: its own loudness pass already ran (record only)
+    first_frame_block(job, out)
     errs_ = DC.decode_errors(out)               # hard stop 4 of 4: the finished Reel must decode
     if errs_:
         raise ValueError(f'{out}: decode errors ({len(errs_)}), first: {errs_[0]}')
@@ -3874,6 +3882,8 @@ def cover_only_run(job):
         json.dump({'name': job.get('name'), 'old_rung': old_rung, 'new_rung': new_rung, 'kept': kept,
                    'record': rec, 'stations': stations}, fh, ensure_ascii=False, indent=1)
     print('render_job: cover only stations: ' + json.dumps(stations, ensure_ascii=False), flush=True)
+    if not kept:
+        first_frame_block(job, out)
     if not final_ok:
         raise SystemExit('render_job: cover only: the final file failed its check; the old Reel stands')
     print(f'COVER_ONLY_DONE {out} {fr}', flush=True)
@@ -4130,6 +4140,7 @@ def run(job, draft=False):
             voice_checks(job, video, VO.spec(job, C.U, ROOT))   # a failure fails qc, so the Reel never posts
     if not draft:
         sound_station(job, 'loudness', video)   # station F3: one loudness, the end card untouched (off: nothing)
+        first_frame_block(job, video)
     stem = os.path.splitext(out)[0]
     base = re.sub(r'-reel-v\d+$', '', stem)   # matches the workflow's ${stem%-reel-v*}, so v2 and later commit too
     t_render = time.time()

@@ -1,0 +1,51 @@
+{
+ "story": "2026-12-25-dualsense-cfi-zct3-fcc",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-25T15:16:18Z",
+   "by": "ce-dualsense-cfi-zct3-fcc",
+   "hash_read": "ef78a914e8e0ae734a89f3609dc4c8e0e14d94c6e1f003c777fc6a1dd2608722",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "unsupported",
+     "field": "post_x",
+     "text": "ولم تعلن سوني (Sony) عنه ولا عن موعد طرحه بعد",
+     "why": "Neither source says that Sony has not announced the model or a release date. The FCC record is silent on announcements, and the Saudi Gamer title only says Sony is preparing to launch a new DualSense."
+    },
+    {
+     "kind": "unsupported",
+     "field": "post_threads",
+     "text": "ولم تعلن سوني (Sony) عنه ولا عن موعد طرحه بعد",
+     "why": "Same claim as in post_x: neither source states that there has been no announcement or release date."
+    },
+    {
+     "kind": "unsupported",
+     "field": "story_support",
+     "text": "ولم تعلن سوني (Sony) عنه بعد",
+     "why": "Neither source states that Sony has not announced the model."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-25T15:16:58Z",
+   "by": "ce2-ds",
+   "hash_read": "ef78a914e8e0ae734a89f3609dc4c8e0e14d94c6e1f003c777fc6a1dd2608722",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-ef78a914e8e0",
+  "hash": "ef78a914e8e0ae734a89f3609dc4c8e0e14d94c6e1f003c777fc6a1dd2608722",
+  "at": "2026-12-25T15:16:58Z",
+  "by": "ce2-ds",
+  "round": 2
+ }
+}

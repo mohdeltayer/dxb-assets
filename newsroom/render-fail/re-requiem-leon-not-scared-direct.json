@@ -1,0 +1,22 @@
+{
+ "job": "re-requiem-leon-not-scared-direct",
+ "at": "2026-12-25T06:41:00Z",
+ "run": "51741006790",
+ "verdict": "fail",
+ "findings": [
+  {
+   "check": "render",
+   "detail": "text check: 1 problem"
+  },
+  {
+   "where": "cover hook",
+   "rule": "hook_names_subject",
+   "text": "",
+   "fix": "",
+   "detail": "cover hook: names no subject; every cover hook carries the game's or the person's name (Resident Evil Requiem, Requiem, Resident Evil Requiem); rewrite opener_hook «لماذا لا يظهر\nLeon خائفًا؟»",
+   "check": "text"
+  }
+ ],
+ "quick_only": false,
+ "reason": "text check: 1 problem; cover hook: names no subject; every cover hook carries the game's or the person's name (Resident Evil Requiem, Requiem, Resident Evil Requiem); rewrite opener_hook «لماذا لا يظهر\nLeon خائفًا؟»"
+}
