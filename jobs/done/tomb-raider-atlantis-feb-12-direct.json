@@ -26,6 +26,14 @@
  "out": "cards/2026-12/tomb-raider-atlantis-feb-12-direct-reel-v1.mp4",
  "footage": [
   {
+   "file": "tomb-raider-atlantis-feb-12-direct-fresh-tomb-raider-legacy-of-atlantis-story-tra.mp4",
+   "steam": 3558670,
+   "trailer": "Tomb Raider: Legacy of Atlantis Story Trailer",
+   "start": 0,
+   "seconds": 120,
+   "published": "2027-07-08"
+  },
+  {
    "file": "tomb-raider-atlantis-feb-12-direct-trailer.mp4",
    "url": "https://video.akamai.steamstatic.com/store_trailers/3558670/1683301122/2bfb256a40fd9cd81dbb01d400c8b9a28aeed34b/1780371528/hls_264_master.m3u8?t=1796957646",
    "stream": true,
@@ -88,7 +96,7 @@
   [
    "tomb-raider-atlantis-feb-12-direct-story-trailer.mp4",
    30.0,
-   2.5,
+   1.55,
    [
     [
      0.0,
@@ -99,13 +107,8 @@
   [
    "tomb-raider-atlantis-feb-12-direct-trailer.mp4",
    6.5,
-   2.3,
-   [
-    [
-     0.0,
-     0.5
-    ]
-   ]
+   3.25,
+   0.25
   ],
   [
    "tomb-raider-atlantis-feb-12-direct-story-trailer.mp4",
@@ -122,23 +125,13 @@
    "tomb-raider-atlantis-feb-12-direct-story-trailer.mp4",
    81.0,
    2.0,
-   [
-    [
-     0.0,
-     0.5
-    ]
-   ]
+   0.68
   ],
   [
    "tomb-raider-atlantis-feb-12-direct-trailer.mp4",
    72.7,
    2.2,
-   [
-    [
-     0.0,
-     0.5
-    ]
-   ]
+   0.55
   ],
   [
    "tomb-raider-atlantis-feb-12-direct-story-trailer.mp4",
@@ -422,5 +415,61 @@
   "Switch 2",
   "PC"
  ],
- "game_key": "tomb-raider-legacy-of-atlantis"
+ "game_key": "tomb-raider-legacy-of-atlantis",
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "stations": {
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-25T08:34:10Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-25T08:34:10Z"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "pass",
+   "at": "2026-12-25T08:34:10Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-25T08:34:10Z",
+   "station": "assets"
+  }
+ ],
+ "distinct_pictures": 0,
+ "freshness": {
+  "assets": [
+   {
+    "file": "tomb-raider-atlantis-feb-12-direct-trailer.mp4",
+    "kind": "video",
+    "date": "2023-05-05",
+    "how": "dated url"
+   },
+   {
+    "file": "tomb-raider-atlantis-feb-12-direct-story-trailer.mp4",
+    "kind": "video",
+    "date": "2026-12-10",
+    "how": "dated url"
+   },
+   {
+    "file": "tomb-raider-atlantis-feb-12-direct-keyart.jpg",
+    "kind": "keyart",
+    "date": null,
+    "how": "unknown"
+   }
+  ],
+  "latest_release": "2027-02-12",
+  "actions": [
+   "newer official trailer first: «Tomb Raider: Legacy of Atlantis Story Trailer» (2027-07-08); older than the release (2027-02-12): tomb-raider-atlantis-feb-12-direct-trailer.mp4, tomb-raider-atlantis-feb-12-direct-story-trailer.mp4"
+  ],
+  "secs": 0.5
+ }
 }
