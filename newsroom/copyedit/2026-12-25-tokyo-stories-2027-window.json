@@ -1,0 +1,45 @@
+{
+ "story": "2026-12-25-tokyo-stories-2027-window",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-25T14:12:30Z",
+   "by": "a1c3b4c56e8f7ae0d",
+   "hash_read": "98f7590a73c70b1dcd4248ac802bdb32942a40caf041820f95598b894b37010d",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "unsupported",
+     "field": "post_x",
+     "text": "تبحث فتاة عن صديقتها المفقودة",
+     "why": "المصدر لا يذكر أن البطل فتاة ولا أن المفقود أنثى؛ يقول فقط البحث عن صديق مقرّب اختفى (親友) دون تحديد جنس أيٍّ منهما. والنص الإنجليزي لا يذكر ذلك أيضًا."
+    },
+    {
+     "kind": "unsupported",
+     "field": "post_threads",
+     "text": "تبحث فتاة عن صديقتها المفقودة",
+     "why": "المصدر لا يحدد جنس البطل ولا جنس الصديق المفقود (親友)."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-25T14:12:46Z",
+   "by": "a07d70484755091a5",
+   "hash_read": "98f7590a73c70b1dcd4248ac802bdb32942a40caf041820f95598b894b37010d",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-98f7590a73c7",
+  "hash": "98f7590a73c70b1dcd4248ac802bdb32942a40caf041820f95598b894b37010d",
+  "at": "2026-12-25T14:12:46Z",
+  "by": "a07d70484755091a5",
+  "round": 2
+ }
+}
