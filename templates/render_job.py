@@ -991,8 +991,11 @@ def cover_first(job):
     strict job, "opener": false) gets one; a voiced Reel keeps its own opening (the voice is master). Off: nothing.
     Returns True when it set the opener."""
     import opener as OP
-    if not isinstance(job, dict) or not OP.one_pattern() or job.get('voice_master') or job.get('full_trailer'):
+    import hookfirst as HF
+    if not isinstance(job, dict) or job.get('full_trailer') or not (HF.on() or OP.one_pattern()):
         return False
+    if job.get('voice_master') and not (HF.on() and isinstance(job.get('voice_open'), dict)):   # 25 Dec 2026: a voiced
+        return False                            # Reel opens hook-first too; run() moves its voice by the opening's length
     if job.get('opener'):
         return False
     job['opener'] = {'auto': True}
@@ -1000,11 +1003,23 @@ def cover_first(job):
     return True
 
 
+def opening_words(job):
+    """The opening's words fit, or the Reel stops (5 Dec 2026: never a cut hook). Hook-first: the job's own words, else its
+    cover hook in one or two rows; the old cover: its hook."""
+    import hookfirst as HF
+    if HF.on():
+        import hookpick
+        return hookpick.settle(job)
+    import opener as OP
+    return OP.cover_hook(job)
+
+
 def cover_apart(job):
     """The per-job switch (Mohammad, 23 Dec 2026): "cover_in_video": false. The cover is still built, by the same ladder
     and rules, but as a picture beside the Reel (<reel>-thumb.jpg, the grid thumbnail), and the video opens on the body.
     Without the key, or with true, the cover opens the video as before."""
-    return isinstance(job, dict) and job.get('cover_in_video') is False
+    import hookfirst as HF
+    return isinstance(job, dict) and job.get('cover_in_video') is False and not HF.on()   # one look (25 Dec 2026)
 
 
 def cover_aside(video, work):
@@ -3031,7 +3046,7 @@ def textcheck(job, collect=None):
             job.get('country'), hs=job.get('head_size', reel.HEAD_SIZE), skin=skin)
         if job.get('opener'):                  # the cover hook whole at its fixed size, or hook_short (5 Dec 2026)
             import opener as _OP
-            _do('cover hook', _OP.cover_hook, job)
+            _do('cover hook', opening_words, job)
             print('HOOK_LIMIT_JSON: ' + json.dumps(_OP.chars_per_line(), ensure_ascii=False), flush=True)
         show = showcase_of(job)                # the showcase draws its lines, facts and credits in the bottom band
         if show:
@@ -3703,6 +3718,11 @@ def full_trailer_run(job, draft=False):
     out = os.path.join(ROOT, job['out'])
     done = FT.build(job, src, out)
     job['_full_scale'] = done['scale']
+    import hookfirst as HF
+    if HF.on():                                 # 25 Dec 2026: the hook is the first frame, the trailer then plays uncut
+        import opener as OP
+        job['jingle'] = OP.flavour(job)
+        print(f"render_job: opener: {SG_.guarded('opener', OP.build, job, C.U, out) or 'not joined (see warnings)'}", flush=True)
     sound_station(job, 'plan')                  # station F4: exempt, its own sound (record only; off: nothing)
     sound_station(job, 'loudness', out)         # station F3: its own loudness pass already ran (record only)
     errs_ = DC.decode_errors(out)               # hard stop 4 of 4: the finished Reel must decode
@@ -3742,6 +3762,15 @@ def old_cover_end(path):
         cuts = [float(x) for x in re.findall(r'pts_time:([0-9.]+)', r.stderr) if 0.3 <= float(x) <= 3.3]
         if not cuts:
             return 0.0
+        import hookfirst as HF                  # a hook-first opening: its words and push-in move, its picture does not
+        hf = next((c for c in cuts if HF.HOLD - 0.05 <= c <= HF.HOLD + 0.15), None)
+        if hf:
+            two = [np.frombuffer(subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-ss', f'{t:.3f}', '-i', path, '-frames:v', '1',
+                                                 '-vf', 'scale=27:48:flags=area', '-f', 'rawvideo', '-pix_fmt', 'gray', '-'],
+                                                capture_output=True, check=True).stdout, dtype='uint8').reshape(48, 27)[6:26]
+                   for t in (0.05, hf - 0.15)]  # the upper half, above the words
+            if min(x.std() for x in two) > 3 and np.corrcoef(two[0].ravel(), two[1].ravel())[0, 1] > 0.85:
+                return hf
         cut = cuts[0]
         frames = []
         for t in (0.05, max(0.1, cut - 0.12)):
@@ -3791,7 +3820,7 @@ def cover_only_run(job):
     else:
         shutil.copyfile(src, body)
     print(f'render_job: cover only: old cover {cut:.2f} s cut off ({"none" if not cut else "held picture"})', flush=True)
-    OP.cover_hook(job)
+    opening_words(job)
     clean = out + '.clean.mp4'                  # the body before any cover, kept so a name cover can be undone
     shutil.copyfile(body, clean)
     before = _probe_dur(body)
@@ -4041,7 +4070,7 @@ def run(job, draft=False):
     if job.get('opener') and not draft:         # the opening card of the new default layout (Mohammad, 1 Dec 2026)
         import opener as OP
         import softgate as SG_
-        OP.cover_hook(job)                      # never guarded: a cover hook cut or unfitting stops the Reel (5 Dec 2026)
+        opening_words(job)                      # never guarded: a cover hook cut or unfitting stops the Reel (5 Dec 2026)
         reel_ = video
         if cover_apart(job):                    # the per-job switch (23 Dec 2026): the whole ladder runs on a copy
             video = reel_ + '.apart.mp4'

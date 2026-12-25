@@ -17,6 +17,14 @@ import opener as O
 import render_job as R
 
 
+def setUpModule():      # the old cover, kept for the undo of the hook-first opening (25 Dec 2026)
+    os.environ['COVER_HOOK_FIRST'] = '0'
+
+
+def tearDownModule():
+    os.environ.pop('COVER_HOOK_FIRST', None)
+
+
 class Switch:
     def __init__(self, on):
         self.on = on

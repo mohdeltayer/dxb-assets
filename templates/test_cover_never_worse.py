@@ -6,6 +6,14 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import opener as OP  # noqa: E402
 
 
+def setUpModule():      # the old cover, kept for the undo of the hook-first opening (25 Dec 2026)
+    os.environ['COVER_HOOK_FIRST'] = '0'
+
+
+def tearDownModule():
+    os.environ.pop('COVER_HOOK_FIRST', None)
+
+
 def test_name_on_ground_detected():
     assert OP.name_on_ground({'cover_rung': '5: logo on our ground'})
     assert OP.name_on_ground({'cover_source': 'designed (logo on our ground)'})

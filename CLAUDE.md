@@ -342,6 +342,12 @@ six Devolver games). All autofixes: they repair and continue, never refuse a Ree
   colour (no pink) under the hook on the cover and under the header for the first 4 s of the body, inside the safe zone and
   clear of the top right corner. No list, no chips. More than four: two rows, then the four main ones, then none in the body
   when the picture would be too small.
+- **Opening, every Reel (Mohammad, 25 Dec 2026): hook-first.** The first 2.5 s are one official picture full screen with one
+  block (the new thing in the story), then the chip and one line (its one fact). It replaces the still cover of the rules
+  below on every kind of Reel (charts, breaking, voiced, full trailers). "hook_first": {"block", "line"} in the job gives the
+  two texts (block one or two rows, line optional); without it the cover hook gives them. The server picks the picture
+  (`hookpick.py`: a clear character first, no printed title) and places the block clear of faces and titles. Undo:
+  ops/cadence.json "cover_hook_first": false. Frozen: no change to the opening without a card Mohammad approves.
 - Cover (same day, points 5 to 7; case: Monster Hunter Wilds on Switch 2, 4 Dec: the cover was the "Capcom Presents"
   slate cut at the edge, on dark rocks, with the whole news in three lines over a dark band). The cover text is a hook,
   never the news sentence: two lines at most, about six words (`opener.short_hook` cuts a longer hook or headline at a
