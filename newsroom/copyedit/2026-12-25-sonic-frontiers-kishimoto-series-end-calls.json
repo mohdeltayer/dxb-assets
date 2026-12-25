@@ -1,6 +1,6 @@
 {
  "story": "2026-12-25-sonic-frontiers-kishimoto-series-end-calls",
- "state": "approved",
+ "state": "sent_back",
  "rounds": [
   {
    "at": "2026-12-25T11:12:46Z",
@@ -10,14 +10,51 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-25T11:19:42Z",
+   "by": "sonnet-reader-1",
+   "hash_read": "b382e7b0a5e9be43ec22c53ea8905c0295827fb74237af19424a26d40d5615d0",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "line1",
+     "text": "طالبت بإنهائها أثناء تطويرها",
+     "why": "Sonic Frontiers is never named in line1, line2 or spoken. The only antecedent of «تطويرها» is السلسلة, so the viewer hears that the calls came while the series was being developed. The source says it was during the production of Sonic Frontiers."
+    },
+    {
+     "kind": "meaning",
+     "field": "line2",
+     "text": "وبعد صدورها نالت اللعبة جوائز",
+     "why": "«اللعبة» and «صدورها» have no antecedent on screen or in the audio, so the viewer cannot tell which game won awards (Sonic Frontiers). The same applies to spoken."
+    },
+    {
+     "kind": "meaning",
+     "field": "hook_first_block",
+     "text": "مطالبات بالإنهاء",
+     "why": "Read with hook_first_line, it says there are calls to end the Sonic series, with no time and no game. It reads as current news, but the source puts this in the past, during the production of Sonic Frontiers (制作当時). The same wording is in opener_hook, hook and hook_short."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-25T11:20:21Z",
+   "by": "sonnet-reader-2",
+   "hash_read": "6a5637acec62c9244b88a3fcbd976373f90b0c232b964aa5e21c8efebc3454bb",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "repeat",
+     "field": "spoken",
+     "text": "يقول المخرج كيشيموتو إن أصواتًا طالبت بإنهاء السلسلة أثناء تطوير Sonic Frontiers.",
+     "why": "the first line repeats the headline (مخرج Sonic بإنهاء سلسلة): it gives the next fact (who said it, what changes, what is not confirmed)"
+    }
+   ],
+   "result": "sent_back"
   }
  ],
- "approval": {
-  "id": "ce-5f79b2ed12f0",
-  "hash": "5f79b2ed12f0109fa3c32a50538349bd09fcd32463c15db37c23d1fe57283fdc",
-  "at": "2026-12-25T11:12:46Z",
-  "by": "helper-sonic",
-  "round": 1
- },
  "event": "other"
 }
