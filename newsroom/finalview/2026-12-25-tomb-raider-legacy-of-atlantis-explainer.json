@@ -1,6 +1,6 @@
 {
  "story": "2026-12-25-tomb-raider-legacy-of-atlantis-explainer",
- "state": "sent_back",
+ "state": "approved",
  "rounds": [
   {
    "at": "2026-12-25T09:08:07Z",
@@ -34,6 +34,46 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-25T09:27:58Z",
+   "by": "a7609b1faaef744f9",
+   "file": "cards/2026-12/tomb-raider-atlantis-feb-12-direct-reel-v3.mp4",
+   "sha": "20f0c3b367f473a6e6a960b5590ddc0df2960ad7ca961f3a1fb6a713b52019a8",
+   "cap_hash": "f080208c21b39e9e83ce348b6682fe92b15cb2d7ba2dda061ad8d652e4c78bb6",
+   "believes": [
+    "A new Tomb Raider game starring Lara Croft comes out on 12 February 2027",
+    "It is a complete reimagining of the first game in the series from 1996",
+    "Lara goes to Peru, Greece, Egypt and a Mediterranean island",
+    "Crystal Dynamics is developing it",
+    "Its Steam page lists no Arabic support"
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "frame 13.0s",
+     "text": "يطوّرها استوديو Crystal Dynamics،",
+     "why": "The line ends on a comma and no sampled frame shows a continuation, so it reads as cut off and leaves out co-developer Flying Wild Hog, which the Instagram caption names. What is shown is still true."
+    },
+    {
+     "kind": "name",
+     "severity": "minor",
+     "where": "frame 3.0s",
+     "text": "لعبة Tomb Raider تعود يوم 12 فبراير 2027",
+     "why": "The full title, Tomb Raider: Legacy of Atlantis, appears on no sampled frame or on the cover; only the captions give it. The 1996 reimagining line keeps the viewer from mistaking what is coming."
+    }
+   ],
+   "result": "approved"
   }
- ]
+ ],
+ "approval": {
+  "id": "fv-20f0c3b367-f08020",
+  "sha": "20f0c3b367f473a6e6a960b5590ddc0df2960ad7ca961f3a1fb6a713b52019a8",
+  "cap_hash": "f080208c21b39e9e83ce348b6682fe92b15cb2d7ba2dda061ad8d652e4c78bb6",
+  "file": "cards/2026-12/tomb-raider-atlantis-feb-12-direct-reel-v3.mp4",
+  "at": "2026-12-25T09:27:58Z",
+  "by": "a7609b1faaef744f9"
+ }
 }
