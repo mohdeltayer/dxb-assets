@@ -230,7 +230,8 @@ def readback(ref, file=None, outdir=None, root=ROOT):
     if not is_quick(video):                        # the cover (advisor order, 15 Dec 2026, d): more than 40% of the
         try:                                       # frame empty ground, or a headline across the picture's edge, in the
             import emptyground as EG               # cover's frames fails; the body's designed bands are the layout
-            if job.get('cover_in_video') is False and not EG.thumb_of(video):   # 23 Dec 2026: the cover beside the Reel
+            import hookfirst as HF                # hook-first on: the opening is in the video, always
+            if not HF.on() and job.get('cover_in_video') is False and not EG.thumb_of(video):   # 23 Dec 2026: the cover beside the Reel
                 raise ValueError('the job keeps its cover out of the video but no cover picture is beside the Reel')
             for w in EG.check(video, until=1.0):
                 flags.append({'kind': 'cover_not_full', 'where': 'cover', 'text': w,

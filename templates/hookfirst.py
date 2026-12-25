@@ -60,7 +60,7 @@ def derived(job):
     import opener
     import reel
     opt = job['opener'] if isinstance(job.get('opener'), dict) else {}
-    key = json.dumps([job.get(k) for k in ('opener_hook', 'hook', 'hook_short', 'headline', 'label', 'kind')] + [opt.get('hook'),
+    key = json.dumps([job.get(k) for k in ('opener_hook', 'hook', 'hook_short', 'headline', 'label', 'kind', 'game', 'game_short')] + [opt.get('hook'),
                      opt.get('hook_short')], ensure_ascii=False, default=str)
     if key not in _DERIVED:
         try:
@@ -70,6 +70,10 @@ def derived(job):
             two = _fitted([t for _, t in opener.hook_forms(job, opt)])   # and a line, whole; only then does it stop
             if not two and job.get('kind') == 'famitsu':     # the chart's own name and week, both on the chart itself
                 two = _fitted(['مبيعات اليابان']) and ['مبيعات اليابان', str(job.get('week_label') or '').rsplit(' ', 1)[0]]
+            name = job.get('game_short') or job.get('game')      # last: the game's short official name alone, no line
+            if not two and isinstance(name, str) and name.strip():
+                two = _fitted([name if '\u0600' <= name.strip()[0] <= '\u06ff' else 'لعبة ' + name.strip()])
+                print(f'hook first: the hook does not fit two rows and a line; the name alone: {two}', flush=True)
             if not two:
                 raise
             rows = two

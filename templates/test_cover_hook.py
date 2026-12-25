@@ -1,11 +1,18 @@
 """The cover hook is never cut (Mohammad, 5 Dec 2026, Crusader Kings 3: «اعترف مدير Crusader Kings 3 باستخدام»)."""
 import os
-
-os.environ.setdefault('COVER_HOOK_FIRST', '0')   # the old cover, kept for the undo of the hook-first opening (25 Dec 2026)
 import unittest
 
 import opener as O
 import framepick as FP
+
+
+def setUpModule():      # the old cover, kept for the undo of the hook-first opening (25 Dec 2026)
+    os.environ['COVER_HOOK_FIRST'] = '0'
+
+
+def tearDownModule():
+    os.environ.pop('COVER_HOOK_FIRST', None)
+
 
 CK = 'اعترف مدير Crusader Kings 3 باستخدام الذكاء الاصطناعي'
 

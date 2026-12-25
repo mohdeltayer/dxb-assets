@@ -84,6 +84,11 @@ class HookFirst(unittest.TestCase):
         HP.settle(j)
         self.assertEqual(HF.spec(j)['block'], 'لعبة Big Hops')
 
+    def test_a_hook_too_long_for_any_form_gives_the_short_name(self):
+        long_ = 'لعبة Grand Theft Auto VI متوسط 99 للعبة GTA VI من 153 مراجعة للنقاد حول العالم'
+        sp = HF.spec({'headline': long_, 'hook': long_, 'game': 'Grand Theft Auto VI', 'game_short': 'GTA VI'})
+        self.assertEqual((sp['block'], sp['line']), ('لعبة GTA VI', ''))
+
     def test_every_kind_of_reel_gets_the_opening(self):
         for j in ({}, {'opener': False}, {'kind': 'breaking'}, {'voice_master': {}, 'voice_open': {'file': 'a.mp3'}}):
             self.assertTrue(R.cover_first(dict(j)), j)
