@@ -84,7 +84,7 @@
  "shots": [
   [
    "cs-trailer.mp4",
-   0.2,
+   3.07,
    2.0,
    [
     [
@@ -95,7 +95,7 @@
   ],
   [
    "cs-trailer.mp4",
-   4.2,
+   4.7,
    1.7,
    [
     [
@@ -151,7 +151,7 @@
   [
    "cs-trailer.mp4",
    32.0,
-   1.8,
+   1.99,
    [
     [
      0.0,
@@ -162,7 +162,7 @@
   [
    "cs-trailer.mp4",
    36.0,
-   2.4,
+   2.21,
    [
     [
      0.0,
@@ -223,5 +223,53 @@
     0
    ]
   ]
+ },
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "stations": {
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-25T23:21:59Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-25T23:21:59Z"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "pass",
+   "at": "2026-12-25T23:21:59Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-25T23:21:59Z",
+   "station": "assets"
+  }
+ ],
+ "distinct_pictures": 0,
+ "freshness": {
+  "assets": [
+   {
+    "file": "cs-trailer.mp4",
+    "kind": "video",
+    "date": "2026-12-03",
+    "how": "dated url"
+   },
+   {
+    "file": "cs-ramen-counter.jpg",
+    "kind": "keyart",
+    "date": null,
+    "how": "unknown"
+   }
+  ],
+  "latest_release": "2027-01-11",
+  "actions": [],
+  "secs": 0.8
  }
 }
