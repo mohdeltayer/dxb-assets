@@ -1,6 +1,6 @@
 {
  "story": "2026-12-25-ff7-revelation-hamaguchi-final-polish",
- "state": "sent_back",
+ "state": "held",
  "rounds": [
   {
    "at": "2026-12-25T10:12:42Z",
@@ -27,7 +27,61 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-25T10:22:18Z",
+   "by": "a4964e33f2cd5b025",
+   "hash_read": "dd2a37e5439e385bae0dab21d3cd9d2430811e1d002a64ba684333f04612c985",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "hook_first_line",
+     "text": "لعبة Revelation في 8 أبريل",
+     "why": "The two opening texts («الصقل الأخير» + this line) are read alone and form the profile-grid picture, yet neither says Final Fantasy VII. «Revelation» on its own is a subtitle that does not tell an ordinary viewer which game this is. The opening needs to identify the series."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-25T10:23:06Z",
+   "by": "a525aeadf2fdd6ac9",
+   "hash_read": "472bfcc07273ff4bde31887c04497c908caaf773f85d6aa218964104748b0a34",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "hook_first_line",
+     "text": "للعبة Final Fantasy VII",
+     "why": "Read with the block, it says the final polish is on the game Final Fantasy VII. The source says it is on Final Fantasy VII Revelation. Final Fantasy VII is the name of the original, already released game, so a viewer cannot tell which game in the series this is. The word Revelation is missing."
+    },
+    {
+     "kind": "meaning",
+     "field": "opener_hook",
+     "text": "Final Fantasy VII",
+     "why": "Same fault: the game is Final Fantasy VII Revelation. Without Revelation the viewer can take it for the original or an earlier remake part, and the on-screen lines and spoken text never name Revelation."
+    },
+    {
+     "kind": "meaning",
+     "field": "hook",
+     "text": "Final Fantasy VII",
+     "why": "Same fault as opener_hook: Revelation is missing from the game's name."
+    },
+    {
+     "kind": "meaning",
+     "field": "hook_short",
+     "text": "Final Fantasy VII",
+     "why": "Same fault as opener_hook: Revelation is missing from the game's name."
+    }
+   ],
+   "result": "held"
   }
  ],
- "event": "other"
+ "event": "other",
+ "held": {
+  "at": "2026-12-25T10:23:06Z",
+  "reason": "meaning: للعبة Final Fantasy VII (Read with the block, it says the final polish is on the game Final Fantasy VII. The source says it is on Final Fantasy VII Revelation. Final Fantasy VII is the name of the original, already released game, so a viewer cannot tell which game in the series this is. The word Revelation is missing.); meaning: Final Fantasy VII (Same fault: the game is Final Fantasy VII Revelation. Without Revelation the viewer can take it for the original or an earlier remake part, and the on-screen lines and spoken text never name Revelation.); meaning: Final Fantasy VII (Same fault as opener_hook: Revelation is missing from the game's name.); meaning: Final Fantasy VII (Same fault as opener_hook: Revelation is missing from the game's name.)"
+ }
 }
