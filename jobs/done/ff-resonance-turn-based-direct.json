@@ -125,10 +125,22 @@
  "lines": [
   [
    0,
+   2,
+   [
+    [
+     "يقول كيسوكي ناكاشيما إن ألعاب الأكشن\nثلاثية الأبعاد تتطلب غالبًا ردود فعل سريعة.",
+     {
+      "size": 40
+     }
+    ]
+   ]
+  ],
+  [
+   3,
    6,
    [
     [
-     "يقول كيسوكي ناكاشيما إن ألعاب الأكشن ثلاثية الأبعاد تتطلب غالبًا ردود فعل سريعة.\nوقد يصعّب ذلك لعبها على بعض الأشخاص، وهو منهم.\nلذا اختار الفريق القتال بالأدوار ليلعب كل شخص بإيقاعه.",
+     "وقد يصعّب ذلك لعبها على بعض الأشخاص،\nوهو منهم. لذا اختار الفريق القتال\nبالأدوار ليلعب كل شخص بإيقاعه.",
      {
       "size": 40
      }
@@ -323,5 +335,24 @@
   "Steam store page of the game: no portrait of the producer",
   "Steam library art and screenshots: game art only",
   "Polygon interview: only game images credited to Square Enix; no portrait used"
+ ],
+ "text_fit": {
+  "fitted": true,
+  "result": "fixed"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fixed",
+   "at": "2026-12-25T13:33:02Z",
+   "what": "lines 1-1: re-broken at whole clauses; lines 1-1: reading time: two whole clauses share one line; lines 1-1: reading time: a line is still short of its shots; the render lengthens the shot under it"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fixed",
+   "at": "2026-12-25T13:33:02Z",
+   "what": "lines 1-1: re-broken at whole clauses; lines 1-1: reading time: two whole clauses share one line; lines 1-1: reading time: a line is still short of its shots; the render lengthens the shot under it",
+   "station": "text_fit"
+  }
  ]
 }
