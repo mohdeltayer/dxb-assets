@@ -9,17 +9,11 @@
  "audio_split": false,
  "speech_keep": false,
  "sfx_ok": "one uncut stretch, picture and sound from the same seconds",
- "layout": "showcase",
- "showcase_bg": "blur",
- "showcase_fit": "full",
- "showcase_rows": 3,
- "head_size": 76,
  "person_photo": "none",
  "subject_person": null,
  "built_by": "production-2",
  "track_from_first_shot": true,
  "story_class": "trailer",
- "showcase_reason": "the trailer itself at its own width, uncut (step 5B)",
  "name": "fortnite-lotr-shop-teaser-direct",
  "story": "2026-12-25-fortnite-lord-of-the-rings-shop-teaser",
  "game": "Fortnite",
@@ -155,7 +149,7 @@
   "sound": "the trailer's own",
   "shot": "one uncut stretch"
  },
- "out": "cards/2026-12/fortnite-lotr-shop-teaser-direct-reel-v1.mp4",
+ "out": "cards/2026-12/fortnite-lotr-shop-teaser-direct-reel-v2.mp4",
  "text_fit": {
   "fitted": true,
   "result": "fallback"
@@ -163,7 +157,7 @@
  "stations": {
   "text_fit": {
    "result": "fallback",
-   "at": "2026-12-25T18:21:31Z",
+   "at": "2026-12-25T18:37:20Z",
    "what": "fallback: the fit left a line empty; the lines kept as written"
   }
  },
@@ -173,6 +167,17 @@
    "at": "2026-12-25T18:21:31Z",
    "what": "fallback: the fit left a line empty; the lines kept as written",
    "station": "text_fit"
+  },
+  {
+   "result": "fallback",
+   "at": "2026-12-25T18:37:20Z",
+   "what": "fallback: the fit left a line empty; the lines kept as written",
+   "station": "text_fit"
   }
- ]
+ ],
+ "new_layout": false,
+ "rerender": {
+  "reason": "unclear_text",
+  "note": "v1 drew the 9:16 trailer as a small box; the publisher's vertical cut runs full screen as it is"
+ }
 }
