@@ -1,0 +1,38 @@
+{
+ "story": "2026-12-25-exodus-explainer-april-2027",
+ "state": "sent_back",
+ "rounds": [
+  {
+   "at": "2026-12-25T20:06:07Z",
+   "by": "a981b5d46b063bc25",
+   "file": "cards/2026-12/exodus-explainer-april-2027-direct-v2-reel-v2.mp4",
+   "sha": "8a635d8290bf41c18d2b6a8e2bfcf496d9d6327df8934972a56eca0f67369f42",
+   "cap_hash": "79e342128951b04a6957e7222ec8b37146cc344ccec240e3303d9161a3a771c5",
+   "believes": [
+    "EXODUS, a single-player action RPG by Archetype Entertainment, releases on 7 April 2027",
+    "You start as a salvager, then visit worlds changed by the passage of time",
+    "Its Steam page does not list Arabic support"
+   ],
+   "faults": [
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 15.5s",
+     "text": "English trailer subtitle 'Discovers worlds.' spills below the picture window, just above the Arabic line, with a faint duplicate inside the picture",
+     "why": "Looks like a layout glitch, but the Arabic text stays readable and it changes no meaning",
+     "owner": "assets"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 8.0s",
+     "text": "Trailer window is almost black and the Arabic body line is absent while the cards change",
+     "why": "Brief fade (about one half-second sample); chip and headline stay readable and the picture returns"
+    }
+   ],
+   "result": "sent_back"
+  }
+ ]
+}
