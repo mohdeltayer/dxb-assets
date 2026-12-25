@@ -21,17 +21,8 @@
  "name": "fable-fulton-break-systems-direct",
  "story": "2026-12-25-fable-fulton-players-break-systems",
  "footage_source": "steam:2769570",
- "out": "cards/2026-12/fable-fulton-break-systems-direct-reel-v2.mp4",
+ "out": "cards/2026-12/fable-fulton-break-systems-direct-reel-v3.mp4",
  "footage": [
-  {
-   "file": "fable-fulton-break-systems-direct-trailer.mp4",
-   "url": "https://video.akamai.steamstatic.com/store_trailers/2769570/868442548/8934c2838b8c9ffbb7cdc53c8ed78e50974874eb/1780853077/hls_264_master.m3u8?t=1780853244",
-   "stream": true,
-   "seconds": 15,
-   "start": 0,
-   "own_trailer": true,
-   "note": "official Steam store trailer"
-  },
   {
    "file": "fable-fulton-break-systems-direct-ss7.jpg",
    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2769570/10b600c2b5850721d6aae34f269635edeb27e3b8/ss_10b600c2b5850721d6aae34f269635edeb27e3b8.1920x1080.jpg?t=1796847027",
@@ -53,9 +44,25 @@
    "file": "fable-fulton-break-systems-direct-ss9.jpg",
    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2769570/8d483674199a602caa1a71e15ebcbc24ce45e11b/ss_8d483674199a602caa1a71e15ebcbc24ce45e11b.1920x1080.jpg?t=1796847027",
    "note": "official Steam screenshot"
+  },
+  {
+   "file": "fable-fulton-break-systems-direct-ss0.jpg",
+   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2769570/6f4dc2bfc34f503b0cdd5f768c28970e7443956e/ss_6f4dc2bfc34f503b0cdd5f768c28970e7443956e.1920x1080.jpg?t=1796847027",
+   "note": "official Steam screenshot"
+  },
+  {
+   "file": "fable-fulton-break-systems-direct-ss3.jpg",
+   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2769570/65abd1454b56df19a52dcdbb61f7c1b80affc3ab/ss_65abd1454b56df19a52dcdbb61f7c1b80affc3ab.1920x1080.jpg?t=1796847027",
+   "note": "official Steam screenshot"
   }
  ],
  "shots": [
+  [
+   "fable-fulton-break-systems-direct-ss11.jpg",
+   null,
+   2.4,
+   0.7
+  ],
   [
    "fable-fulton-break-systems-direct-ss7.jpg",
    null,
@@ -63,44 +70,28 @@
    0.5
   ],
   [
-   "fable-fulton-break-systems-direct-trailer.mp4",
-   4.0,
-   1.1,
-   [
-    [
-     0.0,
-     0.5
-    ]
-   ]
-  ],
-  [
    "fable-fulton-break-systems-direct-ss9.jpg",
    null,
-   2.9,
+   2.4,
    0.4
-  ],
-  [
-   "fable-fulton-break-systems-direct-trailer.mp4",
-   7.0,
-   1.7,
-   [
-    [
-     0.0,
-     0.5
-    ]
-   ]
   ],
   [
    "fable-fulton-break-systems-direct-ss4.jpg",
    null,
-   3.1,
+   2.4,
    0.5
   ],
   [
-   "fable-fulton-break-systems-direct-ss11.jpg",
+   "fable-fulton-break-systems-direct-ss3.jpg",
    null,
-   2.2,
-   0.7
+   2.4,
+   0.55
+  ],
+  [
+   "fable-fulton-break-systems-direct-ss0.jpg",
+   null,
+   2.4,
+   0.6
   ]
  ],
  "lines": [
@@ -162,7 +153,7 @@
  "decision_log": {
   "new": "Playground's Ralph Fulton says they will not close every way to play with Fable's systems",
   "cover": "(d) official Steam screenshot: a Fable character facing the camera, whole and lit",
-  "shots": "two stretches of the official showcase trailer and official Steam screenshots",
+  "shots": "official Steam screenshots only",
   "sound": "our bed"
  },
  "reel_check": {
@@ -182,42 +173,6 @@
  "certainty": "reported",
  "hook_short": "حرية التجربة\nفي Fable",
  "subject_person": false,
- "cut_ok": [
-  [
-   "fable-fulton-break-systems-direct-trailer.mp4",
-   4.0,
-   "one stretch of an official trailer"
-  ],
-  [
-   "fable-fulton-break-systems-direct-trailer.mp4",
-   7.0,
-   "one stretch of an official trailer"
-  ]
- ],
- "frame_ok": [
-  [
-   "fable-fulton-break-systems-direct-trailer.mp4",
-   4.0,
-   "showcase layout shows the whole frame"
-  ],
-  [
-   "fable-fulton-break-systems-direct-trailer.mp4",
-   7.0,
-   "showcase layout shows the whole frame"
-  ]
- ],
- "letterbox_ok": [
-  [
-   "fable-fulton-break-systems-direct-trailer.mp4",
-   4.0,
-   "the source shown whole"
-  ],
-  [
-   "fable-fulton-break-systems-direct-trailer.mp4",
-   7.0,
-   "the source shown whole"
-  ]
- ],
  "sound_station": [
   {
    "result": "pass",
@@ -292,6 +247,6 @@
  },
  "rerender": {
   "reason": "cover",
-  "note": "v1 opened on a background child instead of the named picture"
+  "note": "v2 opened on a dark trailer frame with no face; v3 uses official screenshots only"
  }
 }
