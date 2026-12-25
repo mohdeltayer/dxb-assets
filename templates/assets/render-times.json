@@ -421149,5 +421149,274 @@
   "sound": "bed:neon_c (the news is a statement, not a trailer; our bed)",
   "footage": true,
   "upload_secs": 3.0
+ },
+ {
+  "name": "backrooms-savior-march-8-direct-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-25T21:27Z",
+  "stages": {
+   "checks": 3.8,
+   "montage": 18.1,
+   "text": 19.6,
+   "audio": 0.4,
+   "outro": 9.1
+  },
+  "total": 50.9,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-25T21:26Z",
+  "finished_at": "2026-12-25T21:27Z",
+  "render_min": 0.85,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "backrooms-trailer.mp4",
+    "start": 18.8,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24.0,
+    "mbps": 5.63,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 1,
+    "file": "backrooms-trailer.mp4",
+    "start": 16.98,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24.0,
+    "mbps": 5.63,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "backrooms-trailer.mp4",
+    "start": 3.45,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24.0,
+    "mbps": 5.63,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "backrooms-trailer.mp4",
+    "start": 4.8,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24.0,
+    "mbps": 5.63,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 4,
+    "file": "backrooms-trailer.mp4",
+    "start": 6.75,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24.0,
+    "mbps": 5.63,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 5,
+    "file": "backrooms-trailer.mp4",
+    "start": 9.15,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24.0,
+    "mbps": 5.63,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 6,
+    "file": "backrooms-trailer.mp4",
+    "start": 11.6,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24.0,
+    "mbps": 5.63,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 7,
+    "file": "backrooms-trailer.mp4",
+    "start": 22.05,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24.0,
+    "mbps": 5.63,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 8,
+    "file": "backrooms-trailer.mp4",
+    "start": 24.45,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24.0,
+    "mbps": 5.63,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 0.56,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 1.78,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "hook-first (named by the job: backrooms-trailer.mp4 at 22.9 s)",
+  "cover_rung": "hook-first: named picture",
+  "cover_art": "named by the job: backrooms-trailer.mp4 at 22.9 s",
+  "cover_rule4": "hook-first checks: whole face, dim (43)",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -18.69,
+   "input_tp": -5.66,
+   "gain_db": 4.66,
+   "target": -14.0,
+   "card_untouched_from": 16.2,
+   "result": "fixed",
+   "what": "body -18.7 LUFS, -5.7 dBTP: one gain of +4.66 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 16.6,
+   "still_share": 0.199,
+   "longest_still": 1.8,
+   "cuts_per_10s": 7.45,
+   "held_under_text": 0.012,
+   "secs": 16.1,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 4.2,
+   "shots": 11.3,
+   "checks": 84.3,
+   "render": 151.4,
+   "after": 38.8
+  },
+  "softgate": {
+   "warnings": 10,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 1,
+     "step": "a",
+     "why": "backrooms-trailer.mp4: shot ended before the first video frame (1.90 s); moved to 1.95 s"
+    },
+    {
+     "kind": "picture",
+     "slot": 1,
+     "step": "a",
+     "why": "backrooms-trailer.mp4 at 16.98 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "picture",
+     "slot": 0,
+     "step": "frames",
+     "why": "moved to backrooms-trailer.mp4 at 18.8 s (soft or blurred (3.7))"
+    },
+    {
+     "kind": "picture",
+     "slot": 1,
+     "step": "frames",
+     "why": "kept: too dark"
+    },
+    {
+     "kind": "picture",
+     "slot": 2,
+     "step": "frames",
+     "why": "kept: no clear subject (78% empty); soft or blurred (3.3); too dark"
+    },
+    {
+     "kind": "picture",
+     "slot": 3,
+     "step": "frames",
+     "why": "kept: soft or blurred (2.8); soft or blurred (3.1)"
+    },
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "frames",
+     "why": "kept: too dark"
+    },
+    {
+     "kind": "picture",
+     "slot": 5,
+     "step": "frames",
+     "why": "kept: too dark"
+    },
+    {
+     "kind": "picture",
+     "slot": 6,
+     "step": "frames",
+     "why": "kept: black; no clear subject (74% empty); soft or blurred (3.8); too dark"
+    },
+    {
+     "kind": "picture",
+     "slot": 8,
+     "step": "frames",
+     "why": "kept: mostly empty (99%); soft or blurred (1.2)"
+    },
+    {
+     "kind": "text",
+     "slot": "line 1",
+     "step": "a",
+     "why": "4.2 s of 4.4 s: shot 3 lengthened by 0.31 s"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 291,
+  "queue_wait_secs": 2,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1247,
+  "peak_mem_mb": 2714,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 111039,
+  "peak_disk_mb": 111787,
+  "min_disk_free_mb": 134319,
+  "setup_min": 0.12,
+  "story": "backrooms-savior-march-8-direct",
+  "job_sha": "a7734c4799dd4d201b8c53c9f688c7ddc5c849b7",
+  "dispatches": 1,
+  "sound": "bed:launch (the news is a release date, not a trailer; our bed)",
+  "footage": true
  }
 ]
