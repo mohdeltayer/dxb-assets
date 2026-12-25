@@ -1,0 +1,59 @@
+{
+ "story": "2026-12-24-big-hops-together-switch-2-launch",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-25T02:51:49Z",
+   "by": "fv-helper-bh2",
+   "file": "cards/2026-12/big-hops-switch-2-direct-reel-v2.mp4",
+   "sha": "21f07f9ea23ef0bc25bee5cf5d72b5cc57a4b58d9c2c5b8084ff9aa3fb43bd89",
+   "cap_hash": "16f17dfa8234c33c30764f779db734f7ecf7a004c66b740911fdc9c46eb363b8",
+   "believes": [
+    "Big Hops Together has been released on Switch 2 (on 24 December), as officially confirmed by its developer Luckshot Games",
+    "It is a 3D platformer whose frog hero swings with its tongue",
+    "The Switch 2 version supports crossplay with Steam",
+    "For now, Steam players need to opt into a crossplay branch"
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "caption",
+     "severity": "minor",
+     "where": "x",
+     "text": "تصل إلى Switch 2 يوم 24 ديسمبر",
+     "why": "The Reel says «وصلت» (already arrived), while the caption uses «تصل», which reads as upcoming even though 24 December has passed. The date and platform match the source."
+    },
+    {
+     "kind": "caption",
+     "severity": "minor",
+     "where": "threads",
+     "text": "تصل إلى Switch 2 يوم 24 ديسمبر / المصدر: GoNintendo",
+     "why": "Same tense mismatch as the X caption. The caption also credits GoNintendo while the Reel credits Luckshot Games. Both are sources in the packet."
+    },
+    {
+     "kind": "cover",
+     "severity": "minor",
+     "where": "cover",
+     "text": "لعبة Big Hops على Switch 2, with a logo reading BIG HOPS",
+     "why": "The Switch 2 release is named Big Hops Together. The cover uses the base game's name and art. It is the same game."
+    },
+    {
+     "kind": "cover",
+     "severity": "minor",
+     "where": "frame 3.0s",
+     "text": "The BIG HOPS TOGETHER logo is cropped at the sides ('TOGETHE', 'HOPS' cut) and the headline sits over it",
+     "why": "Cosmetic. The headline has a shadow and stays readable, and the full name appears from 5.5s."
+    }
+   ],
+   "result": "approved"
+  }
+ ],
+ "approval": {
+  "id": "fv-21f07f9ea2-16f17d",
+  "sha": "21f07f9ea23ef0bc25bee5cf5d72b5cc57a4b58d9c2c5b8084ff9aa3fb43bd89",
+  "cap_hash": "16f17dfa8234c33c30764f779db734f7ecf7a004c66b740911fdc9c46eb363b8",
+  "file": "cards/2026-12/big-hops-switch-2-direct-reel-v2.mp4",
+  "at": "2026-12-25T02:51:49Z",
+  "by": "fv-helper-bh2"
+ }
+}

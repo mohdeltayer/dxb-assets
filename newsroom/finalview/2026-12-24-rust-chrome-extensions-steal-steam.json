@@ -1,0 +1,46 @@
+{
+ "story": "2026-12-24-rust-chrome-extensions-steal-steam",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-24T18:42:06Z",
+   "by": "helper-fv-a",
+   "file": "cards/2026-12/rust-chrome-extensions-direct-reel-v2.mp4",
+   "sha": "483f3f7e7f2f36763ac0d26a6d3ea2db46984d76129444cd4c55f3126b72aeae",
+   "cap_hash": "a54f3c7e069a045c22f4f26267fedb56567c99dd8382262c69094d2e47140209",
+   "believes": [
+    "Fake Chrome extensions are targeting Rust players (a report, not an official company announcement).",
+    "According to the security company Socket, these extensions steal Steam sessions.",
+    "Five of the six extensions have been removed from the Chrome store.",
+    "Anyone who installed one should delete it, sign other devices out of their account and change their Steam password.",
+    "From the captions: there are six extensions, and the names to delete are «Rust+ Helper» and «Rust+WebHelp»."
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "frame 18.0s",
+     "text": "إن ثبّتَّ إحدى هذه الإضافات فاحذفها",
+     "why": "None of the sampled frames names the extensions, so someone who watches without reading the caption cannot tell which ones to delete. The captions give both names, matching the source."
+    },
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "frame 15.5s",
+     "text": "إن ثبّتَّ إحدى هذه الإضافات فاحذفها،",
+     "why": "The line is faint in this frame, apparently mid fade-in. It is fully legible at 18.0s."
+    }
+   ],
+   "result": "approved"
+  }
+ ],
+ "approval": {
+  "id": "fv-483f3f7e7f-a54f3c",
+  "sha": "483f3f7e7f2f36763ac0d26a6d3ea2db46984d76129444cd4c55f3126b72aeae",
+  "cap_hash": "a54f3c7e069a045c22f4f26267fedb56567c99dd8382262c69094d2e47140209",
+  "file": "cards/2026-12/rust-chrome-extensions-direct-reel-v2.mp4",
+  "at": "2026-12-24T18:42:06Z",
+  "by": "helper-fv-a"
+ }
+}

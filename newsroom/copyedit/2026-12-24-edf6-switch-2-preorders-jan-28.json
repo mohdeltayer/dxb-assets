@@ -1,0 +1,114 @@
+{
+ "story": "2026-12-24-edf6-switch-2-preorders-jan-28",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-24T13:14:45Z",
+   "by": "sonnet-helper-edf6-switch-2-preorders-jan-28",
+   "hash_read": "f7b334d8b3beda311bc11791ad62d2990dc336b44ec3c36bc8ae5bedd5a3e442",
+   "claims": 5,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-24T13:16:29Z",
+   "by": "sonnet-helper-r2b",
+   "hash_read": "0bbe43068f4811fb233500246cc31fe0bc737909e799663b44fe06297305b388",
+   "claims": 4,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-24T13:27:57Z",
+   "by": "a1f35670b9a8346d2",
+   "hash_read": "f37ec9dcbc66b62f793bb470f728614f1c51f0d08b600931f5ef2d1d3de99965",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-24T14:32:39Z",
+   "by": "af80823e4574f0a73",
+   "hash_read": "f2dbf7165755f3d133e857364ecf086a74122570ca771eb17219818774a260af",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-24T14:39:12Z",
+   "by": "a182f7ff27cb29927",
+   "hash_read": "db1e99d41c7af36204559d2303d632b14d9970135ffc475c221cb11f354d22db",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-24T16:33:43Z",
+   "by": "af52c8c192be1a5cd",
+   "hash_read": "0afc0f3b95dae4fd8edd4c1910dc359a7f4676e0ed51eb65ee780678a534f2f1",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "opener_hook",
+     "text": "ستصدر EDF 6\nيوم 28 يناير",
+     "why": "The platform is missing. It reads as the game's first or general release on 28 January, but the source gives that date for the Nintendo Switch 2 version only, and the game already has players. The writer should name Switch 2."
+    },
+    {
+     "kind": "meaning",
+     "field": "hook",
+     "text": "ستصدر EDF 6\nيوم 28 يناير",
+     "why": "Same as opener_hook: the date applies to the Switch 2 version only."
+    },
+    {
+     "kind": "meaning",
+     "field": "hook_short",
+     "text": "ستصدر EDF 6\nيوم 28 يناير",
+     "why": "Same as opener_hook: the date applies to the Switch 2 version only."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-24T16:34:15Z",
+   "by": "a37c43865ce36203e",
+   "hash_read": "4cd035ea731c956297d23150f9c315dc4b31b74adfadfa61ea52379e294a7d8c",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-24T16:53:21Z",
+   "by": "a443482d4d73050a5",
+   "hash_read": "c9daa01bbdf11c3ac011baf63148d81077f85589caad723175a1aae56a339a14",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-24T18:53:21Z",
+   "by": "helper-sonnet-edf",
+   "hash_read": "24ab6877088113d07ac7aeaebb9594535fa2c9ccf50437562c96344bfeddf835",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-24ab68770881",
+  "hash": "24ab6877088113d07ac7aeaebb9594535fa2c9ccf50437562c96344bfeddf835",
+  "at": "2026-12-24T18:53:21Z",
+  "by": "helper-sonnet-edf",
+  "round": 9
+ }
+}

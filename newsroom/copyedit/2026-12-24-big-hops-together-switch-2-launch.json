@@ -1,0 +1,121 @@
+{
+ "story": "2026-12-24-big-hops-together-switch-2-launch",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-24T11:11:12Z",
+   "by": "cedit-1107",
+   "hash_read": "3d82874da24f228af0c4cb2f874300a8cff65b042b4a8b9fbc57b00048045344",
+   "claims": 5,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "unsupported",
+     "field": "post_x",
+     "text": "24 ديسمبر",
+     "why": "The source says only 'today' and shows no publication date, so 24 December cannot be confirmed from it. The desk needs the article's publication date."
+    },
+    {
+     "kind": "unsupported",
+     "field": "post_threads",
+     "text": "24 ديسمبر",
+     "why": "The source says only 'today' and shows no publication date, so 24 December cannot be confirmed from it. The desk needs the article's publication date."
+    },
+    {
+     "kind": "unsupported",
+     "field": "story_support",
+     "text": "24 ديسمبر",
+     "why": "The source says only 'today' and shows no publication date, so 24 December cannot be confirmed from it. The desk needs the article's publication date."
+    },
+    {
+     "kind": "number",
+     "field": "post_x",
+     "text": "24",
+     "why": "not found in the source text (not cleared by the reader)"
+    },
+    {
+     "kind": "number",
+     "field": "post_threads",
+     "text": "24",
+     "why": "not found in the source text (not cleared by the reader)"
+    },
+    {
+     "kind": "number",
+     "field": "story_support",
+     "text": "24",
+     "why": "not found in the source text (not cleared by the reader)"
+    },
+    {
+     "kind": "date",
+     "field": "post_x",
+     "text": "24 ديسمبر",
+     "why": "this day and month are not in the source text (not cleared by the reader)"
+    },
+    {
+     "kind": "date",
+     "field": "post_threads",
+     "text": "24 ديسمبر",
+     "why": "this day and month are not in the source text (not cleared by the reader)"
+    },
+    {
+     "kind": "date",
+     "field": "story_support",
+     "text": "24 ديسمبر",
+     "why": "this day and month are not in the source text (not cleared by the reader)"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-24T11:11:57Z",
+   "by": "cedit-1107b",
+   "hash_read": "3d82874da24f228af0c4cb2f874300a8cff65b042b4a8b9fbc57b00048045344",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-25T02:21:43Z",
+   "by": "ce-helper-bh1",
+   "hash_read": "6c626ece14012f8adf9be600a0e2ca54f703aa8778de3898bbca119a9eeb73b1",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "label",
+     "field": "story_support",
+     "text": "تقرير:",
+     "why": "The developer confirms the release itself (Luckshot Games' own Steam post), and the chip and the other posts say «رسمي». Opening the story text with «تقرير» presents a confirmed release as only a report and contradicts the chip."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-25T02:22:11Z",
+   "by": "ce-helper-bh2",
+   "hash_read": "3825bf3f3cf575d0bce515eb4154127e26c7e71913e53c2dc56f5109730ec97c",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-25T02:51:11Z",
+   "by": "ce-helper-bh3",
+   "hash_read": "d9b953cb0e32aa0516dbac907c6e0f77ad6739fa4126371b7f06bbb215853ad1",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-d9b953cb0e32",
+  "hash": "d9b953cb0e32aa0516dbac907c6e0f77ad6739fa4126371b7f06bbb215853ad1",
+  "at": "2026-12-25T02:51:11Z",
+  "by": "ce-helper-bh3",
+  "round": 5
+ }
+}

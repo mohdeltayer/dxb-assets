@@ -10,14 +10,55 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-23T22:29:36Z",
+   "by": "a567469256fb62a6d",
+   "hash_read": "8c3d936db1022e3b8c345b4b8fc3a0ec3bfe842f10a0ae7a9a7b55999c317cdb",
+   "claims": 10,
+   "mechanical_fixed": [
+    {
+     "field": "post_reel_x",
+     "from": "الرومانسية والزواج مع سكان الجزيرة",
+     "to": "الرومانسية مع سكان الجزيرة والزواج منهم"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "grammar",
+     "field": "post_reel_threads",
+     "text": "الرومانسية والزواج مع سكان الجزيرة",
+     "why": "«الزواج مع» تركيب خاطئ؛ الزواج يتعدى بـ«من» أو الباء. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "الرومانسية مع سكان الجزيرة والزواج منهم"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-23T22:29:55Z",
+   "by": "a6cb8b1c26cfd0306",
+   "hash_read": "19b4b1a8863183c03825ac4d2dd130974d49c39e47e3db985f21018ee990d5e4",
+   "claims": 10,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-23T22:48:29Z",
+   "by": "a541ccb97400d525a",
+   "hash_read": "58109b59dd269e9f91ad1defa1fa1fe8f72936499ce67981a67dec6ec00089ff",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
+ "event": "interview",
  "approval": {
-  "id": "ce-d1f0257ed2d1",
-  "hash": "d1f0257ed2d1e1bfda3c488ce719466f0617ee959c30d8bde1f9f4bf5432787d",
-  "at": "2026-12-23T13:12:09Z",
-  "by": "helper-palfarm",
-  "round": 1
- },
- "event": "interview"
+  "id": "ce-58109b59dd26",
+  "hash": "58109b59dd269e9f91ad1defa1fa1fe8f72936499ce67981a67dec6ec00089ff",
+  "at": "2026-12-23T22:48:29Z",
+  "by": "a541ccb97400d525a",
+  "round": 4
+ }
 }

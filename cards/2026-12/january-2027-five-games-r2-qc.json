@@ -1,0 +1,118 @@
+{
+ "name": "january-2027-five-games-r2",
+ "out": "cards/2026-12/january-2027-five-games-r2-reel-v3.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "no ledger search recorded: python3 newsroom/ledger.py find <words> --record 2026-12-25-january-2027-five-games-r2"
+  },
+  {
+   "stage": "build gate",
+   "detail": "story file: \"first_report\" missing"
+  },
+  {
+   "stage": "build gate",
+   "detail": "story file: \"footage\" missing"
+  },
+  {
+   "stage": "build gate",
+   "detail": "backdrop: a card-led job (list) carries \"ground_footage\" or \"ground_still\" (moving footage or art, dimmed and credited); with neither, pick a footage-led template"
+  },
+  {
+   "stage": "build gate",
+   "detail": "spoken: 8 sentences: the paragraph is 2 to 3 sentences, each ending on a full stop"
+  },
+  {
+   "stage": "build gate",
+   "detail": "reel_check missing: fill newsroom/reel-check.md into the job as \"reel_check\""
+  },
+  {
+   "stage": "pace",
+   "detail": "pace: nothing changes for 5.4 s at 4.3, 4.5 s at 14.1, 4.2 s at 21.8, 4.7 s at 29.9, 4.3 s at 34.9 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
+  },
+  {
+   "stage": "lifeless",
+   "detail": "lifeless score 62.1 (still_share 0.837, longest still 5.1 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "text",
+   "slot": "line 1",
+   "step": "a",
+   "why": "3.2 s of 3.3 s: shot 0 lengthened by 0.23 s"
+  },
+  {
+   "kind": "text",
+   "slot": "line 2",
+   "step": "a",
+   "why": "3.9 s of 4.9 s: shot 1 lengthened by 1.12 s"
+  },
+  {
+   "kind": "text",
+   "slot": "line 3",
+   "step": "a",
+   "why": "3.1 s of 3.4 s: shot 2 lengthened by 0.35 s"
+  },
+  {
+   "kind": "text",
+   "slot": "line 4",
+   "step": "a",
+   "why": "3.3 s of 4.0 s: shot 3 lengthened by 0.79 s"
+  },
+  {
+   "kind": "text",
+   "slot": "line 7",
+   "step": "a",
+   "why": "3.5 s of 4.2 s: shot 7 lengthened by 0.8 s"
+  }
+ ],
+ "job_to_pass_min": 5.1,
+ "at": "2026-12-24T23:57:12Z",
+ "findings": [],
+ "notes": [
+  "length 39.2 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "pace: nothing changes for 5.4 s at 4.3, 4.5 s at 14.1, 4.2 s at 21.8, 4.7 s at 29.9, 4.3 s at 34.9 (change every 4 s)",
+  "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
+  "render_job: lifeless: {\"score\": 62.1, \"still_share\": 0.837, \"longest_still\": 5.1, \"cuts_per_10s\": 2.16, \"held_under_text\": 0.082, \"secs\": 41.6, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}"
+ ],
+ "autofixed": [],
+ "job_sha": "b77b82829a055bb115ffbd231d1a8c6e4b25c677",
+ "dispatches": 4,
+ "source_summary": {
+  "min_height": null,
+  "max_zoom": 8.93,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": null,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/january-2027-five-games-r2-look-1.jpg",
+  "cards/2026-12/january-2027-five-games-r2-look-2.jpg",
+  "cards/2026-12/january-2027-five-games-r2-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:digest (five games on official stills, no trailer sound (list of games, our bed))",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "pass",
+   "what": ""
+  }
+ },
+ "job_path": "jobs/done/january-2027-five-games-r2.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.12,
+  "fetch": 0.02,
+  "shots": 0.01,
+  "checks": 0.04,
+  "render": 3.45,
+  "after": 0.28,
+  "upload": 0.07,
+  "job": 3.82
+ }
+}

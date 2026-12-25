@@ -1,0 +1,18 @@
+{
+ "job": "2026-12-24-crimson-desert-switch-2-first-half-2027",
+ "at": "2026-12-24T20:45:01Z",
+ "run": "51663888163",
+ "verdict": "fail",
+ "findings": [
+  {
+   "check": "render",
+   "detail": "raise ValueError(f\"{item['file']}: \\\"stream\\\" needs \\\"seconds\\\" (and \\\"start\\\", default 0)\")"
+  },
+  {
+   "check": "render",
+   "detail": "ValueError: cd-enhanced.mp4: \"stream\" needs \"seconds\" (and \"start\", default 0)"
+  }
+ ],
+ "quick_only": false,
+ "reason": "raise ValueError(f\"{item['file']}: \\\"stream\\\" needs \\\"seconds\\\" (and \\\"start\\\", default 0)\"); ValueError: cd-enhanced.mp4: \"stream\" needs \"seconds\" (and \"start\", default 0)"
+}

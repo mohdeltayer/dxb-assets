@@ -991,8 +991,11 @@ def cover_first(job):
     strict job, "opener": false) gets one; a voiced Reel keeps its own opening (the voice is master). Off: nothing.
     Returns True when it set the opener."""
     import opener as OP
-    if not isinstance(job, dict) or not OP.one_pattern() or job.get('voice_master') or job.get('full_trailer'):
+    import hookfirst as HF
+    if not isinstance(job, dict) or job.get('full_trailer') or not (HF.on() or OP.one_pattern()):
         return False
+    if job.get('voice_master') and not (HF.on() and isinstance(job.get('voice_open'), dict)):   # 25 Dec 2026: a voiced
+        return False                            # Reel opens hook-first too; run() moves its voice by the opening's length
     if job.get('opener'):
         return False
     job['opener'] = {'auto': True}
@@ -1000,11 +1003,18 @@ def cover_first(job):
     return True
 
 
+def own_hook(job):
+    """True when the job carries hook-first words that fit: its cover hook is then not drawn and cannot stop it."""
+    import hookfirst as HF
+    return bool(HF.on() and isinstance(job.get('hook_first'), dict) and job['hook_first'].get('block') and not HF.problems(job))
+
+
 def cover_apart(job):
     """The per-job switch (Mohammad, 23 Dec 2026): "cover_in_video": false. The cover is still built, by the same ladder
     and rules, but as a picture beside the Reel (<reel>-thumb.jpg, the grid thumbnail), and the video opens on the body.
     Without the key, or with true, the cover opens the video as before."""
-    return isinstance(job, dict) and job.get('cover_in_video') is False
+    import hookfirst as HF
+    return isinstance(job, dict) and job.get('cover_in_video') is False and not HF.on()   # one look (25 Dec 2026)
 
 
 def cover_aside(video, work):
@@ -3703,6 +3713,11 @@ def full_trailer_run(job, draft=False):
     out = os.path.join(ROOT, job['out'])
     done = FT.build(job, src, out)
     job['_full_scale'] = done['scale']
+    import hookfirst as HF
+    if HF.on():                                 # 25 Dec 2026: the hook is the first frame, the trailer then plays uncut
+        import opener as OP
+        job['jingle'] = OP.flavour(job)
+        print(f"render_job: opener: {SG_.guarded('opener', OP.build, job, C.U, out) or 'not joined (see warnings)'}", flush=True)
     sound_station(job, 'plan')                  # station F4: exempt, its own sound (record only; off: nothing)
     sound_station(job, 'loudness', out)         # station F3: its own loudness pass already ran (record only)
     errs_ = DC.decode_errors(out)               # hard stop 4 of 4: the finished Reel must decode
@@ -3791,7 +3806,8 @@ def cover_only_run(job):
     else:
         shutil.copyfile(src, body)
     print(f'render_job: cover only: old cover {cut:.2f} s cut off ({"none" if not cut else "held picture"})', flush=True)
-    OP.cover_hook(job)
+    if not own_hook(job):
+        OP.cover_hook(job)
     clean = out + '.clean.mp4'                  # the body before any cover, kept so a name cover can be undone
     shutil.copyfile(body, clean)
     before = _probe_dur(body)
@@ -4041,7 +4057,8 @@ def run(job, draft=False):
     if job.get('opener') and not draft:         # the opening card of the new default layout (Mohammad, 1 Dec 2026)
         import opener as OP
         import softgate as SG_
-        OP.cover_hook(job)                      # never guarded: a cover hook cut or unfitting stops the Reel (5 Dec 2026)
+        if not own_hook(job):
+            OP.cover_hook(job)                  # never guarded: a cover hook cut or unfitting stops the Reel (5 Dec 2026)
         reel_ = video
         if cover_apart(job):                    # the per-job switch (23 Dec 2026): the whole ladder runs on a copy
             video = reel_ + '.apart.mp4'
@@ -4182,6 +4199,11 @@ if __name__ == '__main__':
         ph = buildgate.person_hard(path, job)   # people stories show the person: a hard stop (Mohammad, 6 Dec 2026)
         if ph:
             raise SystemExit('render_job: ' + ' | '.join(ph))
+        if job.get('hook_first') is not None:   # a hook-first text that does not fit stops here, before any footage
+            import hookfirst as HF_
+            hp = HF_.problems(job)
+            if hp:
+                raise SystemExit('render_job: ' + ' | '.join(f'{f}: «{x}»: {w}' for f, x, w in hp))
     if job.get('full_trailer') and step in ('check', 'text'):   # full-trailer mode: the text check is its own
         import fulltrailer as FT_
         bad = FT_.latin_first(job)
@@ -4235,6 +4257,9 @@ if __name__ == '__main__':
             for e in [e for e in errs if not SG_.text_hard(e)]:
                 SG_.warn('text', f"{e.get('where')}: {e.get('rule')}: {e.get('text') or ''} {e.get('detail') or e.get('fix') or ''}".strip())
             errs = [e for e in errs if SG_.text_hard(e)]
+        if job.get('hook_first') is not None:
+            import hookfirst as HF_
+            errs += [{'where': f, 'rule': 'hook_first', 'text': x, 'fix': w, 'detail': w} for f, x, w in HF_.problems(job)]
         if '--json' in sys.argv[3:]:
             out = sys.argv[sys.argv.index('--json') + 1]
             json.dump({'job': job.get('name'), 'ok': not errs, 'problems': errs}, open(out, 'w', encoding='utf-8'),

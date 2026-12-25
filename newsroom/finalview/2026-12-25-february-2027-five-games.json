@@ -1,0 +1,56 @@
+{
+ "story": "2026-12-25-february-2027-five-games",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-25T03:44:28Z",
+   "by": "fv-helper-feb",
+   "file": "cards/2026-12/february-2027-five-games-reel-v2.mp4",
+   "sha": "fc81c7ac1b4a2e2f60900e7704ad0c793beedeac177213a483ea9d98cc01b2b1",
+   "cap_hash": "f0e11cb7047a8e7247fd2e33b21e2061578007bc9264c6d0f93149cfaa850d2b",
+   "believes": [
+    "Four games and one expansion are officially dated for PC in February 2027.",
+    "Two games release on 4 February, and the first picture shown with that line (Lara Croft) suggests Tomb Raider is one of them.",
+    "METRO 2039, by 4A Games, takes the player to post-apocalyptic Moscow; it and Muramasa Revenant Blades are the 4 February games.",
+    "Tomb Raider: Legacy of Atlantis releases on 12 February.",
+    "Fable and the Final Fantasy XIV expansion Evercold release on 23 February."
+   ],
+   "faults": [
+    {
+     "kind": "wrong_game",
+     "severity": "blocking",
+     "where": "frame 3.0s",
+     "text": "Lara Croft (Tomb Raider: Legacy of Atlantis) footage over the line «ونبدأ بلعبتين تصدران يوم 4 فبراير.» (also at 5.5s)",
+     "why": "The line announces the two 4 February games (METRO 2039 and Muramasa), but the only picture, held across both sampled frames, is Tomb Raider, which the source dates 12 February. A first-time viewer would take Tomb Raider to be releasing on 4 February. The later 12 February line comes too late to prevent that first impression.",
+     "owner": "assets"
+    }
+   ],
+   "notes": [],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-25T03:52:43Z",
+   "by": "fv-helper-feb3",
+   "file": "cards/2026-12/february-2027-five-games-reel-v3.mp4",
+   "sha": "15a77f3485ee805b3de9cb5aac6d1d5ea8ce8d42ab90907912a9aa8bf81e3efc",
+   "cap_hash": "f0e11cb7047a8e7247fd2e33b21e2061578007bc9264c6d0f93149cfaa850d2b",
+   "believes": [
+    "أربع ألعاب وتوسعة واحدة تصدر على PC في فبراير 2027، بمواعيد رسمية من صفحات Steam",
+    "METRO 2039 من استوديو 4A Games و Muramasa: Revenant Blades تصدران يوم 4 فبراير",
+    "Tomb Raider: Legacy of Atlantis تصدر يوم 12 فبراير",
+    "Fable وتوسعة Evercold للعبة Final Fantasy XIV تصدران يوم 23 فبراير"
+   ],
+   "faults": [],
+   "notes": [],
+   "result": "approved"
+  }
+ ],
+ "approval": {
+  "id": "fv-15a77f3485-f0e11c",
+  "sha": "15a77f3485ee805b3de9cb5aac6d1d5ea8ce8d42ab90907912a9aa8bf81e3efc",
+  "cap_hash": "f0e11cb7047a8e7247fd2e33b21e2061578007bc9264c6d0f93149cfaa850d2b",
+  "file": "cards/2026-12/february-2027-five-games-reel-v3.mp4",
+  "at": "2026-12-25T03:52:43Z",
+  "by": "fv-helper-feb3"
+ }
+}

@@ -3,6 +3,9 @@
 Rule 1: every Reel opens on a cover (the opener is always set, and a failed cover falls back to the logo on our ground,
 never the body first). Rule 2: one picture full screen, never band_frame or the windowed whole_art. Rule 7: box art
 cropped into its artwork. The off switch: everything as before."""
+import os
+
+os.environ.setdefault('COVER_HOOK_FIRST', '0')   # the old cover, kept for the undo of the hook-first opening (25 Dec 2026)
 import json
 import os
 import shutil

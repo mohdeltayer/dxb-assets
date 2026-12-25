@@ -1,0 +1,39 @@
+{
+ "story": "2026-12-24-zeverland-early-access-feb-17",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-24T15:14:40Z",
+   "by": "sonnet-helper-bundle",
+   "hash_read": "780b4bb29f83f6a5040a72a10db20f022a50ebbda2a5545bc9d60b5a2e420354",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "unsupported",
+     "field": "story_support",
+     "text": "لعبة بقاء بين الزومبي",
+     "why": "The source is only a title and publish date; it says nothing about survival or zombies."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-24T15:15:06Z",
+   "by": "sonnet-helper-second",
+   "hash_read": "780b4bb29f83f6a5040a72a10db20f022a50ebbda2a5545bc9d60b5a2e420354",
+   "claims": 5,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-780b4bb29f83",
+  "hash": "780b4bb29f83f6a5040a72a10db20f022a50ebbda2a5545bc9d60b5a2e420354",
+  "at": "2026-12-24T15:15:06Z",
+  "by": "sonnet-helper-second",
+  "round": 2
+ }
+}

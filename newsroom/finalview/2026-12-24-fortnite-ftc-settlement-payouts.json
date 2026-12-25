@@ -1,0 +1,99 @@
+{
+ "story": "2026-12-24-fortnite-ftc-settlement-payouts",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-24T19:33:14Z",
+   "by": "af2381272308bf4fb",
+   "file": "/tmp/claude-0/-home-user-dxb-queue/50569b11-b07d-58df-b0d5-2e39ef5cf3ba/scratchpad/fvf/f.mp4",
+   "sha": "72053faac9d207520d30797ebe6b0314eea5a639150023515fa9a3aa4a1edc6c",
+   "cap_hash": "9c80d811173644ae915bebfa357374a38b08cd832d73a049a4f77ac27f67642c",
+   "believes": [
+    "The US FTC is officially sending a new round of refund payments to Fortnite players",
+    "This round is 669,977 payments worth more than 48 million dollars",
+    "It goes only to eligible players in America who filed accepted claims before 9 July 2025",
+    "From the X and Threads captions: it is a report citing Eurogamer, and claims closed in June 2025"
+   ],
+   "faults": [
+    {
+     "kind": "caption",
+     "severity": "blocking",
+     "where": "x",
+     "text": "وانتهى التقديم عليها في يونيو 2025، بحسب Eurogamer",
+     "why": "The Reel says claims had to be in before 9 July 2025, which matches the FTC page. The caption says they closed in June 2025. Eurogamer does say June, but the official FTC source contradicts it, so the post gives two different deadlines.",
+     "owner": "copy_edit"
+    },
+    {
+     "kind": "caption",
+     "severity": "blocking",
+     "where": "threads",
+     "text": "وانتهى التقديم عليها في يونيو 2025، بحسب Eurogamer",
+     "why": "Same conflict: June 2025 in the caption against 9 July 2025 on screen and on the FTC page.",
+     "owner": "copy_edit"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "label",
+     "severity": "minor",
+     "where": "x",
+     "text": "تقرير ... بحسب Eurogamer / المصدر: Eurogamer (threads)",
+     "why": "The Reel is labelled «رسمي» and credits the FTC, but the X and Threads captions call it «تقرير» and credit only Eurogamer. «رسمي» itself is supported, because the FTC, which sends the payments, states them on its own page."
+    },
+    {
+     "kind": "caption",
+     "severity": "minor",
+     "where": "x",
+     "text": "بدأ بعض لاعبي Fortnite يتلقون مبالغ مستردة",
+     "why": "Both the X and Threads captions leave out that the payments are for US players, and also the amount and count that the Reel gives."
+    },
+    {
+     "kind": "quantity",
+     "severity": "minor",
+     "where": "cover",
+     "text": "استرداد 48 مليونًا للاعبي Fortnite",
+     "why": "No currency (dollars) and no 'more than', so it could briefly be read as V-Bucks. The 8.0s card gives «تتجاوز 48 مليون دولار»."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-24T19:33:59Z",
+   "by": "a1a544e33b4189b75",
+   "file": "/tmp/claude-0/-home-user-dxb-queue/50569b11-b07d-58df-b0d5-2e39ef5cf3ba/scratchpad/fvf/f.mp4",
+   "sha": "72053faac9d207520d30797ebe6b0314eea5a639150023515fa9a3aa4a1edc6c",
+   "cap_hash": "7bc5e9e4482ec2670535401d06e1ab3b5fb10950a5d0e36a501e45ced0095b60",
+   "believes": [
+    "The US FTC is officially sending a new round of refund payments to Fortnite players in the US",
+    "There are 669,977 payments worth more than $48 million",
+    "They go to players whose valid claims were filed by the July 9, 2025 deadline"
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "quantity",
+     "severity": "minor",
+     "where": "cover",
+     "text": "استرداد 48 مليونًا للاعبي Fortnite",
+     "why": "The cover gives no currency (dollar) and drops 'more than'. The body and captions give the full figure in dollars."
+    },
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "frame 18.0s, instagram, x, threads",
+     "text": "قبل 9 يوليو 2025",
+     "why": "The source says 'by July 9, 2025', which includes that day. 'قبل' can read as excluding it, and claims are closed so nobody is misled into acting."
+    }
+   ],
+   "result": "approved"
+  }
+ ],
+ "approval": {
+  "id": "fv-72053faac9-7bc5e9",
+  "sha": "72053faac9d207520d30797ebe6b0314eea5a639150023515fa9a3aa4a1edc6c",
+  "cap_hash": "7bc5e9e4482ec2670535401d06e1ab3b5fb10950a5d0e36a501e45ced0095b60",
+  "file": "/tmp/claude-0/-home-user-dxb-queue/50569b11-b07d-58df-b0d5-2e39ef5cf3ba/scratchpad/fvf/f.mp4",
+  "at": "2026-12-24T19:33:59Z",
+  "by": "a1a544e33b4189b75"
+ }
+}

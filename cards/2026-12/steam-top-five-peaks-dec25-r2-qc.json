@@ -1,0 +1,105 @@
+{
+ "name": "steam-top-five-peaks-dec25-r2",
+ "out": "cards/2026-12/steam-top-five-peaks-dec25-r2-reel-v6.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "no ledger search recorded: python3 newsroom/ledger.py find <words> --record 2026-12-25-steam-top-five-peaks-r2"
+  },
+  {
+   "stage": "build gate",
+   "detail": "story file: \"first_report\" missing"
+  },
+  {
+   "stage": "build gate",
+   "detail": "story file: \"footage\" missing"
+  },
+  {
+   "stage": "build gate",
+   "detail": "backdrop: a card-led job (list) carries \"ground_footage\" or \"ground_still\" (moving footage or art, dimmed and credited); with neither, pick a footage-led template"
+  },
+  {
+   "stage": "build gate",
+   "detail": "spoken: 6 sentences: the paragraph is 2 to 3 sentences, each ending on a full stop"
+  },
+  {
+   "stage": "build gate",
+   "detail": "reel_check missing: fill newsroom/reel-check.md into the job as \"reel_check\""
+  },
+  {
+   "stage": "pace",
+   "detail": "pace: nothing changes for 4.3 s at 0.0, 5.1 s at 4.6, 4.2 s at 9.9, 4.3 s at 18.5, 4.6 s at 23.1 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
+  },
+  {
+   "stage": "credit",
+   "detail": "credit row opened on 'Steam\\u200f  ·  \\u200f': «المصدر:» put in front"
+  },
+  {
+   "stage": "lifeless",
+   "detail": "lifeless score 60.2 (still_share 0.824, longest still 4.8 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "text",
+   "slot": "line 2",
+   "step": "a",
+   "why": "3.9 s of 4.6 s: shot 1 lengthened by 0.76 s"
+  },
+  {
+   "kind": "text",
+   "slot": "line 6",
+   "step": "a",
+   "why": "3.9 s of 4.0 s: shot 5 lengthened by 0.15 s"
+  }
+ ],
+ "job_to_pass_min": 4.3,
+ "at": "2026-12-25T03:21:55Z",
+ "findings": [],
+ "notes": [
+  "length 27.6 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "pace: nothing changes for 4.3 s at 0.0, 5.1 s at 4.6, 4.2 s at 9.9, 4.3 s at 18.5, 4.6 s at 23.1 (change every 4 s)",
+  "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
+  "render_job: lifeless: {\"score\": 60.2, \"still_share\": 0.824, \"longest_still\": 4.8, \"cuts_per_10s\": 1.99, \"held_under_text\": 0.003, \"secs\": 30.1, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}",
+  "estimate: headline: 26 characters on one line with a Latin name: about 22 fit; cut or rebreak (estimate; the server font check is final)"
+ ],
+ "autofixed": [],
+ "job_sha": "2eb6613680356ba5b842792154815ec05785b3ff",
+ "dispatches": 7,
+ "source_summary": {
+  "min_height": null,
+  "max_zoom": 2.13,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": null,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/steam-top-five-peaks-dec25-r2-look-1.jpg",
+  "cards/2026-12/steam-top-five-peaks-dec25-r2-look-2.jpg",
+  "cards/2026-12/steam-top-five-peaks-dec25-r2-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:digest (a player numbers list on official stills; our bed)",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "pass",
+   "what": ""
+  }
+ },
+ "job_path": "jobs/done/steam-top-five-peaks-dec25-r2.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.13,
+  "fetch": 0.02,
+  "shots": 0.01,
+  "checks": 0.04,
+  "render": 2.29,
+  "after": 0.23,
+  "upload": 0.08,
+  "job": 2.58
+ }
+}

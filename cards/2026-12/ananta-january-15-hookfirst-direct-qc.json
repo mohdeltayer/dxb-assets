@@ -1,0 +1,464 @@
+{
+ "name": "ananta-january-15-hookfirst-direct",
+ "out": "cards/2026-12/ananta-january-15-hookfirst-direct-reel-v3.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "no ledger search recorded: python3 newsroom/ledger.py find <words> --record 2026-12-25-ananta-release-january-15"
+  },
+  {
+   "stage": "build gate",
+   "detail": "story file: \"footage\" missing"
+  },
+  {
+   "stage": "build gate",
+   "detail": "story file: \"subject_person\" is null or {\"name\", \"role\", \"photo_source\"} with all three filled"
+  },
+  {
+   "stage": "length",
+   "detail": "length 10.4 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them; under 12 s fails: add a beat of footage"
+  }
+ ],
+ "ladder": [],
+ "job_to_pass_min": 6.9,
+ "at": "2026-12-24T22:26:38Z",
+ "findings": [],
+ "notes": [
+  "length 10.4 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
+  "render_job: lifeless: {\"score\": 8.0, \"still_share\": 0.109, \"longest_still\": 0.4, \"cuts_per_10s\": 4.69, \"held_under_text\": 0.094, \"secs\": 12.8, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+ ],
+ "autofixed": [
+  {
+   "where": "shot 0",
+   "rule": "subject_drift",
+   "what": "trimmed to 2.10 s, its longest safe length before the subject leaves the 9:16 window",
+   "before": [
+    "ananta.mp4",
+    23.0,
+    2.4,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   "after": [
+    "ananta.mp4",
+    23.0,
+    2.1,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ]
+  },
+  {
+   "where": "shot 1",
+   "rule": "fill",
+   "what": "lengthened 2.20 to 2.50 s to keep the time shot 0 gave up",
+   "before": 2.2,
+   "after": 2.5
+  }
+ ],
+ "job_sha": "bcbb23297d58da8cee7a03df07004684a723c897",
+ "dispatches": 4,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 0.56,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": 1.78,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/ananta-january-15-hookfirst-direct-look-1.jpg",
+  "cards/2026-12/ananta-january-15-hookfirst-direct-look-2.jpg",
+  "cards/2026-12/ananta-january-15-hookfirst-direct-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:neon (a release date explainer over short trailer shots; our bed)",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "pass",
+   "what": ""
+  }
+ },
+ "job_path": "jobs/done/ananta-january-15-hookfirst-direct.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.12,
+  "fetch": 0.16,
+  "shots": 0.35,
+  "checks": 1.02,
+  "render": 3.55,
+  "after": 0.53,
+  "upload": 0.07,
+  "job": 5.63
+ },
+ "job_after_autofix": {
+  "story_class": "news",
+  "built_by": "production-2",
+  "render_lane": "server",
+  "theme": "spectacle",
+  "style": "lines",
+  "template": "trailer",
+  "skin": "house",
+  "cut": false,
+  "track": "bed",
+  "jingle": "neon",
+  "sound": "neon",
+  "layout": "showcase",
+  "showcase_bg": "blur",
+  "showcase_fit": "full",
+  "showcase_rows": 3,
+  "head_size": 76,
+  "story_blocks": true,
+  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+  "max_zoom": 2.0,
+  "kind_news": "news",
+  "name": "ananta-january-15-hookfirst-direct",
+  "story": "2026-12-25-ananta-release-january-15",
+  "footage_source": "steam:4814120",
+  "out": "cards/2026-12/ananta-january-15-hookfirst-direct-reel-v3.mp4",
+  "footage": [
+   {
+    "file": "ananta.mp4",
+    "url": "https://video.akamai.steamstatic.com/store_trailers/4814120/1843987309/e39710bccbe8725c28e86b2081877f8ac66368a5/1787688709/hls_264_master.m3u8?t=1787691848",
+    "stream": true,
+    "seconds": 80,
+    "start": 0,
+    "own_trailer": true
+   }
+  ],
+  "shots": [
+   [
+    "ananta.mp4",
+    23.0,
+    2.1,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "ananta.mp4",
+    35.9,
+    2.5,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "ananta.mp4",
+    47.0,
+    1.4,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "ananta.mp4",
+    63.0,
+    2.4,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "ananta.mp4",
+    60.8,
+    2.2,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "ananta.mp4",
+    65.0,
+    1.8,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ]
+  ],
+  "lines": [
+   [
+    0,
+    3,
+    [
+     [
+      "لعبة أدوار بعالم مفتوح\nمن NetEase Games.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ],
+   [
+    3,
+    6,
+    [
+     [
+      "وصفحتها على Steam\nتدرج العربية ضمن لغاتها.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    6,
+    "المصدر: Steam · اللقطات: NetEase Games",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ],
+  "spoken": "لعبة أدوار بعالم مفتوح من NetEase Games. وصفحتها على Steam تدرج العربية ضمن لغاتها.",
+  "headline": "لعبة ANANTA المجانية\nتصدر يوم 15 يناير",
+  "label": "رسمي",
+  "chip": "رسمي",
+  "game": "ANANTA",
+  "game_short": "ANANTA",
+  "game_key": "ananta",
+  "game_aliases": [
+   "ANANTA"
+  ],
+  "genre": [
+   "rpg"
+  ],
+  "hook": "لعبة ANANTA المجانية\nتصدر 15 يناير",
+  "hook_short": "لعبة ANANTA المجانية\nتصدر 15 يناير",
+  "opener_hook": "لعبة ANANTA المجانية\nتصدر 15 يناير",
+  "texts": {
+   "instagram": "رسمي: لعبة ANANTA المجانية تصدر يوم 15 يناير 2027\n\nلعبة أدوار بعالم مفتوح حضري، مجانية للعب، من NetEase Games. تدرج صفحتها على Steam اللغة العربية ضمن لغاتها المدعومة.\n\nالمصدر: Steam\n\n#ألعاب #أخبار_الألعاب #ANANTA",
+   "x": "رسمي: لعبة ANANTA المجانية تصدر يوم 15 يناير 2027. لعبة أدوار بعالم مفتوح من NetEase Games، وصفحتها على Steam تدرج العربية ضمن لغاتها.",
+   "reel_x": "رسمي: لعبة ANANTA المجانية تصدر يوم 15 يناير 2027. لعبة أدوار بعالم مفتوح من NetEase Games، وصفحتها على Steam تدرج العربية ضمن لغاتها.",
+   "threads": "رسمي: لعبة ANANTA المجانية تصدر يوم 15 يناير 2027. لعبة أدوار بعالم مفتوح من NetEase Games، وصفحتها على Steam تدرج العربية ضمن لغاتها.\n\nالمصدر: Steam\nhttps://store.steampowered.com/app/4814120/ANANTA/",
+   "reel_threads": "رسمي: لعبة ANANTA المجانية تصدر يوم 15 يناير 2027. لعبة أدوار بعالم مفتوح من NetEase Games، وصفحتها على Steam تدرج العربية ضمن لغاتها.\n\nالمصدر: Steam\nhttps://store.steampowered.com/app/4814120/ANANTA/"
+  },
+  "source": "المصدر: Steam",
+  "date": "2026-12-25",
+  "opener": {
+   "auto": true,
+   "cover_footage": true,
+   "cover_at": [
+    [
+     "ananta.mp4",
+     23.0
+    ]
+   ]
+  },
+  "game_footage": false,
+  "bed_reason": "a release date explainer over short trailer shots; our bed",
+  "reel_check": {
+   "source read and first report noted": "yes",
+   "not already posted (ledger find)": "yes",
+   "angle before lines": "yes",
+   "footage first, official": "yes, Steam",
+   "credit on every clip": "yes",
+   "sound": "our bed",
+   "picture matches the lines": "yes",
+   "no graphic content in any shot": "yes: frame sheet viewed"
+  },
+  "decision_log": {
+   "new": "the game ANANTA, free on 15 January",
+   "cover": "(b) a frame of the official launch date trailer: the protagonist and companion, faces whole and lit",
+   "beats": "genre and maker, then Arabic"
+  },
+  "hook_first": {
+   "block": "لعبة ANANTA",
+   "line": "تصدر مجانًا 15 يناير",
+   "line_at": "below"
+  },
+  "blocked_add": [
+   [
+    "ananta.mp4",
+    39.5,
+    46.0,
+    "rooftop into armed fight and graphic dissolve"
+   ],
+   [
+    "ananta.mp4",
+    49.3,
+    50.9,
+    "bodies on the ground"
+   ],
+   [
+    "ananta.mp4",
+    70.0,
+    73.0,
+    "bodies on the ground with red stains, handguns"
+   ]
+  ],
+  "rerender": {
+   "reason": "graphic",
+   "note": "shot at 72 s showed bodies on the ground; removed, stretches blocked, rooftop dropped"
+  },
+  "cut_ok": [
+   [
+    "ananta.mp4",
+    23.0,
+    "one stretch of the official trailer"
+   ],
+   [
+    "ananta.mp4",
+    35.9,
+    "one stretch of the official trailer"
+   ],
+   [
+    "ananta.mp4",
+    47.0,
+    "one stretch of the official trailer"
+   ],
+   [
+    "ananta.mp4",
+    63.0,
+    "one stretch of the official trailer"
+   ],
+   [
+    "ananta.mp4",
+    60.8,
+    "one stretch of the official trailer"
+   ],
+   [
+    "ananta.mp4",
+    65.0,
+    "one stretch of the official trailer"
+   ]
+  ],
+  "frame_ok": [
+   [
+    "ananta.mp4",
+    23.0,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "ananta.mp4",
+    35.9,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "ananta.mp4",
+    47.0,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "ananta.mp4",
+    63.0,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "ananta.mp4",
+    60.8,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "ananta.mp4",
+    65.0,
+    "showcase layout shows the whole frame"
+   ]
+  ],
+  "letterbox_ok": [
+   [
+    "ananta.mp4",
+    23.0,
+    "the trailer shown whole"
+   ],
+   [
+    "ananta.mp4",
+    35.9,
+    "the trailer shown whole"
+   ],
+   [
+    "ananta.mp4",
+    47.0,
+    "the trailer shown whole"
+   ],
+   [
+    "ananta.mp4",
+    63.0,
+    "the trailer shown whole"
+   ],
+   [
+    "ananta.mp4",
+    60.8,
+    "the trailer shown whole"
+   ],
+   [
+    "ananta.mp4",
+    65.0,
+    "the trailer shown whole"
+   ]
+  ],
+  "sound_station": [
+   {
+    "result": "pass",
+    "what": ""
+   }
+  ],
+  "stations": {
+   "sound": {
+    "result": "pass",
+    "at": "2026-12-24T22:20:54Z"
+   },
+   "assets": {
+    "result": "pass",
+    "at": "2026-12-24T22:20:54Z"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "pass",
+    "at": "2026-12-24T22:20:54Z",
+    "station": "sound"
+   },
+   {
+    "result": "pass",
+    "at": "2026-12-24T22:20:54Z",
+    "station": "assets"
+   }
+  ],
+  "freshness": {
+   "assets": [
+    {
+     "file": "ananta.mp4",
+     "kind": "video",
+     "date": "2028-06-07",
+     "how": "dated url"
+    }
+   ],
+   "latest_release": "2027-01-14",
+   "actions": [],
+   "secs": 0.2
+  }
+ }
+}

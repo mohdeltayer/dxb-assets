@@ -1,0 +1,549 @@
+{
+ "name": "tomb-raider-greece-gameplay-direct",
+ "out": "cards/2026-12/tomb-raider-greece-gameplay-direct-reel-v4.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "no ledger search recorded: python3 newsroom/ledger.py find <words> --record 2026-12-24-tomb-raider-greece-gameplay-game-informer"
+  },
+  {
+   "stage": "build gate",
+   "detail": "report brief: angle \"why_now\" has 0 words (at least 8): say what the sighting usually means, the precedent and what is not confirmed, or it is not a Reel"
+  },
+  {
+   "stage": "build gate",
+   "detail": "report brief: angle \"what_it_means_here\" has 0 words (at least 8): say what the sighting usually means, the precedent and what is not confirmed, or it is not a Reel"
+  },
+  {
+   "stage": "build gate",
+   "detail": "story file: \"subject_person\" missing: null, or {\"name\", \"role\", \"photo_source\"} when a person is the subject (adv-20261111-person-stories-gate)"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 1: tomb-raider-legacy-release-date-trailer.mp4 at 43.7 s: source text: rot ade; no clean moment among 6 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 4: tomb-raider-legacy-release-date-trailer.mp4 at 52.35 s: soft or blurred (1.7); no clean moment among 6 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 5: tomb-raider-legacy-release-date-trailer.mp4 at 53.9 s: soft or blurred (3.2); no clean moment among 6 candidates, kept"
+  },
+  {
+   "stage": "credit",
+   "detail": "credit ladder step 2 (Latin names only): «المصدر: Push Square · اللقطات من عرض موعد الإصدار» -> «المصدر: Push Square · اللقطات: عرض موعد الإصدار» at 40 px"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 1,
+   "step": "frames",
+   "why": "kept: source text: rot ade"
+  },
+  {
+   "kind": "picture",
+   "slot": 4,
+   "step": "frames",
+   "why": "kept: soft or blurred (1.7)"
+  },
+  {
+   "kind": "picture",
+   "slot": 5,
+   "step": "frames",
+   "why": "kept: soft or blurred (3.2)"
+  },
+  {
+   "kind": "text",
+   "slot": "line 1",
+   "step": "a",
+   "why": "3.5 s of 4.5 s: shot 2 lengthened by 1.15 s"
+  }
+ ],
+ "job_to_pass_min": 8.4,
+ "at": "2026-12-24T15:26:44Z",
+ "findings": [],
+ "notes": [
+  "length 15.9 s before the end card (target 12 to 20 s)",
+  "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
+  "render_job: lifeless: {\"score\": 7.7, \"still_share\": 0.089, \"longest_still\": 0.9, \"cuts_per_10s\": 3.55, \"held_under_text\": 0.0, \"secs\": 16.9, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+ ],
+ "autofixed": [
+  {
+   "where": "shot 0",
+   "rule": "subject_drift",
+   "what": "trimmed to 1.00 s, its longest safe length before the subject leaves the 9:16 window",
+   "before": [
+    "tomb-raider-legacy-release-date-trailer.mp4",
+    40.4,
+    2.4,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   "after": [
+    "tomb-raider-legacy-release-date-trailer.mp4",
+    40.4,
+    1.0,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ]
+  },
+  {
+   "where": "shot 0",
+   "rule": "fill",
+   "what": "1.40 s shorter in all: no neighbouring shot stays clean with the time"
+  },
+  {
+   "where": "shot 1",
+   "rule": "subject_cut",
+   "what": "focus [[0.0, 0.5]] to 0.22: the subject stays inside the window",
+   "before": [
+    "tomb-raider-legacy-release-date-trailer.mp4",
+    43.7,
+    2.5,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   "after": [
+    "tomb-raider-legacy-release-date-trailer.mp4",
+    43.7,
+    2.5,
+    0.22
+   ]
+  }
+ ],
+ "job_sha": "735bb4c292676de87042f9937434af5bed481841",
+ "dispatches": 4,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 0.56,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": 1.78,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/tomb-raider-greece-gameplay-direct-look-1.jpg",
+  "cards/2026-12/tomb-raider-greece-gameplay-direct-look-2.jpg",
+  "cards/2026-12/tomb-raider-greece-gameplay-direct-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:neon_c (the news is footage published by Game Informer, not this trailer, so our bed)",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "pass",
+   "what": ""
+  }
+ },
+ "job_path": "jobs/done/tomb-raider-greece-gameplay-direct.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.13,
+  "fetch": 0.28,
+  "shots": 0.62,
+  "checks": 1.82,
+  "render": 2.95,
+  "after": 0.76,
+  "upload": 0.07,
+  "job": 6.43
+ },
+ "job_after_autofix": {
+  "story_class": "news",
+  "built_by": "production-2",
+  "render_lane": "server",
+  "theme": "gold",
+  "style": "lines",
+  "template": "trailer",
+  "skin": "house",
+  "cut": false,
+  "track": "bed",
+  "jingle": "neon_c",
+  "sound": "neon_c",
+  "layout": "showcase",
+  "showcase_bg": "blur",
+  "showcase_fit": "full",
+  "showcase_rows": 3,
+  "head_size": 76,
+  "story_blocks": true,
+  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+  "max_zoom": 2.0,
+  "kind_news": "news",
+  "name": "tomb-raider-greece-gameplay-direct",
+  "story": "2026-12-24-tomb-raider-greece-gameplay-game-informer",
+  "footage_source": "steam:3558670",
+  "out": "cards/2026-12/tomb-raider-greece-gameplay-direct-reel-v4.mp4",
+  "footage": [
+   {
+    "file": "tomb-raider-greece-gameplay-direct-fresh-tomb-raider-legacy-of-atlantis-story-tra.mp4",
+    "steam": 3558670,
+    "trailer": "Tomb Raider: Legacy of Atlantis Story Trailer",
+    "start": 0,
+    "seconds": 58,
+    "published": "2027-07-08"
+   },
+   {
+    "file": "tomb-raider-legacy-release-date-trailer.mp4",
+    "url": "https://video.akamai.steamstatic.com/store_trailers/3558670/631618056/1407c0e40719cf139492c941b9228909ba81b638/1780371048/hls_264_master.m3u8?t=1796957651",
+    "stream": true,
+    "seconds": 58,
+    "start": 0,
+    "own_trailer": true
+   }
+  ],
+  "shots": [
+   [
+    "tomb-raider-legacy-release-date-trailer.mp4",
+    40.4,
+    1.0,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "tomb-raider-legacy-release-date-trailer.mp4",
+    43.7,
+    2.5,
+    0.22
+   ],
+   [
+    "tomb-raider-legacy-release-date-trailer.mp4",
+    48.25,
+    1.15,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "tomb-raider-legacy-release-date-trailer.mp4",
+    49.5,
+    2.6,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "tomb-raider-legacy-release-date-trailer.mp4",
+    52.35,
+    1.25,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "tomb-raider-legacy-release-date-trailer.mp4",
+    53.9,
+    2.1,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "tomb-raider-legacy-release-date-trailer.mp4",
+    28.35,
+    2.4,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "tomb-raider-legacy-release-date-trailer.mp4",
+    11.85,
+    2.8,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ]
+  ],
+  "lines": [
+   [
+    0,
+    2,
+    [
+     [
+      "المشاهد هنا من عرض موعد الإصدار،\nلا من المرحلة المذكورة.",
+      {
+       "size": 44
+      }
+     ]
+    ]
+   ],
+   [
+    3,
+    7,
+    [
+     [
+      "أما لقطات Game Informer الحصرية\nفتُظهر تسلقًا وإطلاق نار\nمن نسخة تطوير سابقة.",
+      {
+       "size": 44
+      }
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    7,
+    "المصدر: Push Square · اللقطات من عرض موعد الإصدار",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ],
+  "spoken": "المشاهد هنا من عرض موعد الإصدار، لا من المرحلة المذكورة. أما لقطات Game Informer الحصرية فتُظهر تسلقًا وإطلاق نار من نسخة تطوير سابقة.",
+  "headline": "لقطات من مستوى اليونان\nفي Tomb Raider",
+  "label": "تقرير",
+  "chip": "تقرير",
+  "game": "Tomb Raider: Legacy of Atlantis",
+  "game_short": "Tomb Raider",
+  "game_key": "tomb raider legacy of atlantis",
+  "game_aliases": [
+   "Tomb Raider",
+   "Tomb Raider: Legacy of Atlantis"
+  ],
+  "genre": [
+   "action"
+  ],
+  "hook": "مستوى اليونان\nفي Tomb Raider",
+  "hook_short": "مستوى اليونان\nفي Tomb Raider",
+  "texts": {
+   "instagram": "تقرير: لقطات من مستوى اليونان في Tomb Raider: Legacy of Atlantis\n\nنشر Game Informer لقطات حصرية من المستوى، من نسخة تطوير سابقة، بحسب Push Square. وستصدر اللعبة يوم 12 فبراير 2027.\n\nالمصدر: Push Square\n\n#ألعاب #أخبار_الألعاب #TombRaider",
+   "x": "تقرير: بالفيديو، نشر Game Informer لقطات من مستوى اليونان في Tomb Raider: Legacy of Atlantis، من نسخة تطوير سابقة.",
+   "threads": "تقرير: بالفيديو، نشر Game Informer لقطات من مستوى اليونان في Tomb Raider: Legacy of Atlantis، من نسخة تطوير سابقة.\n\nالمصدر: Push Square\nhttps://www.pushsquare.com/news/2026/12/jurys-still-out-in-this-new-tomb-raider-ps5-greece-gameplay",
+   "reel_x": "تقرير: بالفيديو، نشر Game Informer لقطات من مستوى اليونان في Tomb Raider: Legacy of Atlantis، من نسخة تطوير سابقة.",
+   "reel_threads": "تقرير: بالفيديو، نشر Game Informer لقطات من مستوى اليونان في Tomb Raider: Legacy of Atlantis، من نسخة تطوير سابقة.\n\nالمصدر: Push Square\nhttps://www.pushsquare.com/news/2026/12/jurys-still-out-in-this-new-tomb-raider-ps5-greece-gameplay"
+  },
+  "source": "المصدر: Push Square",
+  "date": "2026-12-24",
+  "opener": {
+   "auto": true
+  },
+  "game_footage": false,
+  "bed_reason": "the news is footage published by Game Informer, not this trailer, so our bed",
+  "reel_check": {
+   "source read and first report noted": "yes: Push Square, 23 Dec",
+   "not already posted (ledger find)": "yes: quick post only",
+   "angle before lines": "yes",
+   "footage first, official": "yes, Steam",
+   "credit on every clip": "yes",
+   "sound": "our bed",
+   "picture matches the lines": "official release date trailer, labelled; not the Greece footage",
+   "no graphic content in any shot": "yes: frame sheet viewed"
+  },
+  "decision_log": {
+   "new": "new gameplay from the Greece level",
+   "cover": "(5D 5) nothing new can be shown from an official source: Lara whole and lit, frame of the official release date trailer",
+   "beats": "the footage, then the date"
+  },
+  "opener_hook": "مستوى اليونان\nفي Tomb Raider",
+  "cut_ok": [
+   [
+    "tomb-raider-legacy-release-date-trailer.mp4",
+    40.4,
+    "one stretch of the official trailer"
+   ],
+   [
+    "tomb-raider-legacy-release-date-trailer.mp4",
+    43.7,
+    "one stretch of the official trailer"
+   ],
+   [
+    "tomb-raider-legacy-release-date-trailer.mp4",
+    48.25,
+    "one stretch of the official trailer"
+   ],
+   [
+    "tomb-raider-legacy-release-date-trailer.mp4",
+    49.5,
+    "one stretch of the official trailer"
+   ],
+   [
+    "tomb-raider-legacy-release-date-trailer.mp4",
+    52.35,
+    "one stretch of the official trailer"
+   ],
+   [
+    "tomb-raider-legacy-release-date-trailer.mp4",
+    53.9,
+    "one stretch of the official trailer"
+   ],
+   [
+    "tomb-raider-legacy-release-date-trailer.mp4",
+    28.35,
+    "one stretch of the official trailer"
+   ],
+   [
+    "tomb-raider-legacy-release-date-trailer.mp4",
+    11.85,
+    "one stretch of the official trailer"
+   ]
+  ],
+  "frame_ok": [
+   [
+    "tomb-raider-legacy-release-date-trailer.mp4",
+    40.4,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "tomb-raider-legacy-release-date-trailer.mp4",
+    43.7,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "tomb-raider-legacy-release-date-trailer.mp4",
+    48.25,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "tomb-raider-legacy-release-date-trailer.mp4",
+    49.5,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "tomb-raider-legacy-release-date-trailer.mp4",
+    52.35,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "tomb-raider-legacy-release-date-trailer.mp4",
+    53.9,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "tomb-raider-legacy-release-date-trailer.mp4",
+    28.35,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "tomb-raider-legacy-release-date-trailer.mp4",
+    11.85,
+    "showcase layout shows the whole frame"
+   ]
+  ],
+  "letterbox_ok": [
+   [
+    "tomb-raider-legacy-release-date-trailer.mp4",
+    40.4,
+    "the trailer shown whole"
+   ],
+   [
+    "tomb-raider-legacy-release-date-trailer.mp4",
+    43.7,
+    "the trailer shown whole"
+   ],
+   [
+    "tomb-raider-legacy-release-date-trailer.mp4",
+    48.25,
+    "the trailer shown whole"
+   ],
+   [
+    "tomb-raider-legacy-release-date-trailer.mp4",
+    49.5,
+    "the trailer shown whole"
+   ],
+   [
+    "tomb-raider-legacy-release-date-trailer.mp4",
+    52.35,
+    "the trailer shown whole"
+   ],
+   [
+    "tomb-raider-legacy-release-date-trailer.mp4",
+    53.9,
+    "the trailer shown whole"
+   ],
+   [
+    "tomb-raider-legacy-release-date-trailer.mp4",
+    28.35,
+    "the trailer shown whole"
+   ],
+   [
+    "tomb-raider-legacy-release-date-trailer.mp4",
+    11.85,
+    "the trailer shown whole"
+   ]
+  ],
+  "sound_station": [
+   {
+    "result": "pass",
+    "what": ""
+   }
+  ],
+  "freshness": {
+   "assets": [
+    {
+     "file": "tomb-raider-greece-gameplay-direct-fresh-tomb-raider-legacy-of-atlantis-story-tra.mp4",
+     "kind": "video",
+     "date": "2027-07-08",
+     "how": "published"
+    },
+    {
+     "file": "tomb-raider-legacy-release-date-trailer.mp4",
+     "kind": "video",
+     "date": "2026-06-02",
+     "how": "dated url"
+    }
+   ],
+   "latest_release": "2027-02-12",
+   "actions": [],
+   "secs": 0.5
+  },
+  "story_image": [
+   "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/f8102228503c8ff00302ebb6e42caa462190ae50/live/2026-12-24/tomb-raider-lara-cover.jpg"
+  ],
+  "rerender": {
+   "reason": "black footage",
+   "note": "shots past 58 s drawn black in v3; all shots now inside 58 s. Not dispatched: three dispatches used"
+  },
+  "stations": {
+   "assets": {
+    "result": "pass",
+    "at": "2026-12-24T15:20:10Z"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "pass",
+    "at": "2026-12-24T15:20:10Z",
+    "station": "assets"
+   }
+  ]
+ }
+}

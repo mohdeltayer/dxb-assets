@@ -1,0 +1,122 @@
+{
+ "story": "2026-12-23-jurassic-park-survival-karch-blow-people-away",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-23T20:58:07Z",
+   "by": "a718eafaa9bd539c4",
+   "file": "/tmp/claude-0/-home-user-dxb-queue/4792c5bc-af01-57a4-99ef-0972f8b0bc63/scratchpad/jpreel2.mp4",
+   "sha": "536360790e302c4db86469b7c1573fe5867e9a467e704d48512020d4e7084458",
+   "cap_hash": "711be2013dad36538b5ea2d6168efea3f1c4a03439455e49c9e4e2fea174d704",
+   "believes": [
+    "Matt Karch, head of Saber, spoke about the game Jurassic Park: Survival and said it has to wow people",
+    "He said the work has taken a long time, and that it is no longer five years away, without giving a release date",
+    "The game is an adventure with no combat, set a day after the events of the 1993 film",
+    "This is a report citing IGN from Game File, and the footage is from the announcement trailer"
+   ],
+   "faults": [
+    {
+     "kind": "cover_not_full",
+     "where": "body",
+     "text": "plain ground above and below the trailer at 6.3 s (34%), 10.4 s (35%)",
+     "why": "the body must show the blurred clip behind the trailer, never the plain ground (body_backdrop blur, Mohammad 15 Dec 2026); the viewer cannot clear this (not cleared by the viewer)",
+     "owner": "cover"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "certainty",
+     "severity": "minor",
+     "where": "cover",
+     "text": "لعبة Jurassic Park يجب أن تبهر",
+     "why": "The cover states Karch's view without naming him. The next frames and the captions attribute it to the head of Saber, so a viewer is not misled."
+    },
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "frame 3.0s",
+     "text": "إن العمل استغرق وقتًا طويلًا",
+     "why": "The source says it took a long time to reach a direction the team feels good about. The frame shortens this to the work taking a long time; the captions give the full sense."
+    },
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 20.5s",
+     "text": "Very dark, motion-blurred shot of the character",
+     "why": "The picture is hard to make out, though it belongs to the same trailer and the text stays readable."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-23T21:32:34Z",
+   "by": "viewer-jp-r2",
+   "file": "cards/2026-12/jurassic-park-survival-karch-direct-r2-reel-v1.mp4",
+   "sha": "e734d7d0829b991e98692ce83ce19fda07522e611e2d70a3708720db2ca29736",
+   "cap_hash": "711be2013dad36538b5ea2d6168efea3f1c4a03439455e49c9e4e2fea174d704",
+   "believes": [
+    "Matt Karch, head of Saber Interactive, spoke about the Jurassic Park game and said the work has taken a long time",
+    "He said it is no longer five years away, and gave no release date",
+    "It is an adventure with no combat, set a day after the events of the 1993 film",
+    "IGN reported this from Game File, and the pictures are from the announcement trailer"
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "cover",
+     "text": "يتحدث رئيس Saber عن Jurassic Park",
+     "why": "The on-screen text never says «لعبة» or «Survival», so a viewer could briefly be unsure whether this is a game or another Jurassic Park work. The games outlet context, the game footage and both captions make it clear."
+    }
+   ],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-23T21:34:03Z",
+   "by": "viewer-jp-r2b",
+   "file": "cards/2026-12/jurassic-park-survival-karch-direct-r2-reel-v1.mp4",
+   "sha": "e734d7d0829b991e98692ce83ce19fda07522e611e2d70a3708720db2ca29736",
+   "cap_hash": "6137a85573cc249ccd48fd806bf8f79380af1d0062f43f661193ee548f833ae2",
+   "believes": [
+    "Saber's head, Matt Karch, told Game File that work on the Jurassic Park game has taken a long time.",
+    "He said they are no longer five years away, and gave no release date.",
+    "It is a no-combat adventure set a day after the events of the 1993 film.",
+    "The footage comes from the announcement trailer, not from new gameplay."
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "cover",
+     "text": "يتحدث رئيس Saber عن Jurassic Park",
+     "why": "The headline drops ': Survival', and no on-screen line says 'game'. For a moment a viewer could think it is about the film or franchise. The adventure/no-combat line and the game footage clear this up, and the captions name the game in full."
+    },
+    {
+     "kind": "caption",
+     "severity": "minor",
+     "where": "x",
+     "text": "إن فريق Jurassic Park: Survival لم يعد على بعد خمس سنوات",
+     "why": "It does not say five years away from what (release), and it omits the 'no release date' qualifier that the Reel carries. The wording is awkward but not false."
+    },
+    {
+     "kind": "caption",
+     "severity": "minor",
+     "where": "threads",
+     "text": "إن فريق Jurassic Park: Survival لم يعد على بعد خمس سنوات",
+     "why": "Same as X."
+    }
+   ],
+   "result": "approved"
+  }
+ ],
+ "approval": {
+  "id": "fv-e734d7d082-6137a8",
+  "sha": "e734d7d0829b991e98692ce83ce19fda07522e611e2d70a3708720db2ca29736",
+  "cap_hash": "6137a85573cc249ccd48fd806bf8f79380af1d0062f43f661193ee548f833ae2",
+  "file": "cards/2026-12/jurassic-park-survival-karch-direct-r2-reel-v1.mp4",
+  "at": "2026-12-23T21:34:03Z",
+  "by": "viewer-jp-r2b"
+ }
+}

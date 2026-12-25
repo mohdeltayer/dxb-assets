@@ -1,15 +1,26 @@
-"""Hook-first opening (Mohammad, 22 Dec 2026, inbox card adv-20261222-to-p1-cover-hook-first). SAMPLES ONLY: nothing
-uses it unless a job carries "hook_first"; without that key every cover is today's cover, unchanged.
+"""Hook-first opening: the opening of every Reel (Mohammad, 25 Dec 2026, card adv-20261225-to-p1-hookfirst-default).
+One switch, ops/cadence.json "cover_hook_first" (env COVER_HOOK_FIRST=1/0 for tests): true, every Reel opens this way and the
+old still cover is never used; false, every Reel gets the old cover again and "hook_first" in a job is ignored.
 
 job["hook_first"] = {"block": "فيلم Zelda", "line": "أول عرض رسمي", "line_at": "above" | "below" (default),
                      "shade": "foot" for a bright picture (default: the soft band)}
+The block names the new thing in the story (one row, or two: "\n", or split here when one does not fit); the line gives its
+one fact and may be left out. A job without the key opens on its approved cover hook: first row the block, second the line.
 
-Frame 0 (the grid tile): the cover picture, a light soft band low in the frame and ONE block in the theme's accent with
-the hook. On play the band deepens (0 to 0.45 s), the chip presses in above (from 0.2 s, designpass.py's press) and the
-rest of the headline rises 60 px and fades in (0.3 to 0.75 s) above or below the block. The block never moves."""
+Frame 0 (the grid tile): the picture, a light soft band and ONE block in the theme's accent with the hook. On play the band
+deepens (0 to 0.45 s), the chip presses in above (from 0.2 s, designpass.py's press) and the line rises 60 px and fades in
+(0.3 to 0.75 s) above or below the block. The block never moves.
+
+The picture (pick()): the frame the job names (opener.cover_at) first, whenever the block has a clear place on it; else the
+story's official art, the Reel's own shots, then frames across the trailer. The block's place is chosen on each picture so it
+covers no face and no printed title: low as always, else higher. No picture at all: the logo on our ground, never the old cover."""
+import contextlib
+import io
+import json
 import os
 
 BLOCK_SIZES = tuple(range(118, 71, -2))     # one line; 72 is the headline floor (reel.HEAD_MIN)
+BLOCK_SIZES_2 = tuple(range(104, 71, -2))   # two rows
 LINE_SIZES = (84, 80, 76, 72, 68, 64, 60)     # the second line; 60 is the soft floor (reel.HEAD_FLOOR)
 PAD, GAP, RADIUS = 30, 20, 14
 BOTTOM = 1470                               # the lowest letter or block edge, above reel's safe floor (1480)
@@ -20,9 +31,139 @@ BAND_COL = (13, 11, 32)                     # the indigo ground a step darker, s
 RISE = 60
 
 
+def on():
+    """The one switch. A checkout without ops/ (or an unreadable file) opens hook-first too: only an explicit false undoes it."""
+    env = os.environ.get('COVER_HOOK_FIRST')
+    if env in ('0', '1'):
+        return env == '1'
+    try:
+        p = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'ops', 'cadence.json')
+        return json.load(open(p, encoding='utf-8')).get('cover_hook_first') is not False
+    except Exception:                           # noqa: BLE001
+        return True
+
+
 def spec(job):
+    """The two texts for this job, or None with the switch off: the job's own, else its approved cover hook."""
+    if not isinstance(job, dict) or not on():
+        return None
+    v = job.get('hook_first')
+    if isinstance(v, dict) and v.get('block'):
+        return v
+    return derived(job)
+
+
+def derived(job):
+    """{'block', 'line'} from the job's cover hook, whole and in order (the words the copy edit approved): its first row is
+    the block, its second the line. The fit is the old cover's own (opener.cover_hook), narrower for the block's padding."""
+    from PIL import Image, ImageDraw
+    import opener
+    import reel
+    opt = job['opener'] if isinstance(job.get('opener'), dict) else {}
+    key = json.dumps([job.get(k) for k in ('opener_hook', 'hook', 'hook_short', 'headline', 'label', 'kind')] + [opt.get('hook'),
+                     opt.get('hook_short')], ensure_ascii=False, default=str)
+    if key not in _DERIVED:
+        try:
+            with contextlib.redirect_stdout(io.StringIO()):
+                rows, _ = opener.cover_hook(job, opt, ImageDraw.Draw(Image.new('L', (reel.W, reel.H))))
+        except opener.HookUnreadable:           # too long for the old cover's two lines: the same words in a two-row block
+            two = _fitted([t for _, t in opener.hook_forms(job, opt)])   # and a line, whole; only then does it stop
+            if not two and job.get('kind') == 'famitsu':     # the chart's own name and week, both on the chart itself
+                two = _fitted(['مبيعات اليابان']) and ['مبيعات اليابان', str(job.get('week_label') or '').rsplit(' ', 1)[0]]
+            if not two:
+                raise
+            rows = two
+        _DERIVED[key] = {'block': rows[0], 'line': ' '.join(rows[1:]), 'derived': True}
+    return _DERIVED[key]
+
+
+_DERIVED = {}
+
+
+def rows_of(block):
+    """The block's rows as written: one, or two with a line break."""
+    return [r.strip() for r in str(block or '').split('\n') if r.strip()]
+
+
+def _fitted(texts):
+    """[block, line] for the first of `texts` that fits as a block of one or two rows with the rest as its line, no word
+    dropped; the largest block wins."""
+    from PIL import Image, ImageDraw
+    import reel
+    d = ImageDraw.Draw(Image.new('L', (8, 8)))
+    room = reel.W - reel.L - reel.R
+    wide = lambda t, s: d.textlength(t, font=reel.A.F('Bold', s), **reel.G.AR)
+    for t in texts:
+        t, best = ' '.join(t.split()), None
+        for block, line in [(t, '')] + _splits(t):
+            if line and wide(line, LINE_SIZES[-1]) > room:
+                continue
+            for rows in [(block,)] + _splits(block):
+                bs = next((s for s in (BLOCK_SIZES if len(rows) == 1 else BLOCK_SIZES_2)
+                           if max(wide(r, s) for r in rows) <= room - 2 * PAD), None)
+                if bs and (best is None or bs > best[0]):
+                    best = (bs, '\n'.join(rows), line)
+        if best:
+            return [best[1], best[2]]
+    return None
+
+
+def _splits(text):
+    """Every way to cut `text` in two rows that both open on an Arabic word, the most even first."""
+    w = text.split()
+    out = [(' '.join(w[:k]), ' '.join(w[k:])) for k in range(1, len(w)) if '\u0600' <= w[k].lstrip('«"“')[:1] <= '\u06ff']
+    return sorted(out, key=lambda x: max(_weight(x[0]), _weight(x[1])))
+
+
+# Without the Dubai font (a desk session): each character counts 1 and each Latin letter 0.3 more, as textfit._hook_row_ok
+# weighs them. «إضافة Echoes of Spencer» is 27.5 and just fits at 72 px on the server (23 Dec 2026), so the estimate stops
+# only what is clearly too long; the server measures with the font before it fetches any footage.
+EST_BLOCK, EST_LINE = 28.0, 36.0
+
+
+def _weight(t):
+    return len(t) + 0.3 * sum(c.isascii() and c.isalpha() for c in t)
+
+
+def problems(job):
+    """[(field, text, why)] for the two hook-first texts; [] without the key. Exact with the Dubai font, else the estimate."""
     v = job.get('hook_first') if isinstance(job, dict) else None
-    return v if isinstance(v, dict) and v.get('block') else None
+    if v is None or not on():
+        return []
+    if not isinstance(v, dict):
+        return [('hook_first_block', str(v), 'hook_first must be {"block", "line"}')]
+    block, line = (v.get(k) if isinstance(v.get(k), str) else '' for k in ('block', 'line'))
+    block, line = block.strip(), line.strip()
+    out = []
+    if not block:
+        out.append(('hook_first_block', '', 'the block is empty: name the new thing in the story'))
+    if '\n' in line:
+        out.append(('hook_first_line', line, 'one line only: remove the line break'))
+    if len(rows_of(block)) > 2:
+        out.append(('hook_first_block', block, 'two rows at most'))
+    for f, t in [('hook_first_block', r) for r in rows_of(block)] + [('hook_first_line', line)]:
+        if t and not '\u0600' <= t.lstrip('«"“\u200f')[:1] <= '\u06ff':
+            out.append((f, t, 'every row must open on an Arabic word'))
+    if out:
+        return out
+    try:
+        layout(job)
+        return []
+    except ValueError as e:
+        return [('hook_first_line' if f'«{line}»' in str(e) or line in str(e) else 'hook_first_block',
+                 line if line in str(e) else block, str(e))]
+    except (ImportError, OSError):                          # no font or no drawing library here: the estimate
+        pass
+    rows = rows_of(block)
+    if len(rows) == 1 and _weight(rows[0]) > EST_BLOCK:
+        rows = list(next(iter(_splits(rows[0])), rows))
+    if any(_weight(r) > EST_BLOCK for r in rows):
+        out.append(('hook_first_block', block, f'too long for the block (about {max(map(_weight, rows)):.0f} a row, limit '
+                    f'{EST_BLOCK:.0f}, two rows at most, each opening on an Arabic word): use the short official name'))
+    if _weight(line) > EST_LINE:
+        out.append(('hook_first_line', line, f'too long for one line (about {_weight(line):.0f}, limit {EST_LINE:.0f}): '
+                    'use a shorter fact, or leave the line out'))
+    return out
 
 
 def ease(u):
@@ -56,30 +197,43 @@ def layout(job):
     W, H = reel.W, reel.H
     room = W - reel.L - reel.R
     d = ImageDraw.Draw(Image.new('L', (W, H)))
-    block, line = sp['block'].strip(), str(sp.get('line') or '').strip()
-    reel.rtl_starts([block] + ([line] if line else []), 'hook first')
-    bs = next((s for s in BLOCK_SIZES if d.textlength(block, font=A.F('Bold', s), **G.AR) <= room - 2 * PAD), None)
+    line = str(sp.get('line') or '').strip()
+    rows = rows_of(sp['block'])
+    reel.rtl_starts(rows + ([line] if line else []), 'hook first')
+    fit = lambda rs, sizes: next((s for s in sizes if all(d.textlength(r, font=A.F('Bold', s), **G.AR) <= room - 2 * PAD
+                                                          for r in rs)), None)
+    bs = fit(rows, BLOCK_SIZES if len(rows) == 1 else BLOCK_SIZES_2)
+    if not bs and len(rows) == 1:                           # the name does not fit one row: two, never a cut name
+        for two in _splits(rows[0]):
+            bs = fit(two, BLOCK_SIZES_2)
+            if bs:
+                rows = list(two)
+                break
+    block = ' '.join(rows)
     if not bs:
-        raise ValueError(f'hook first: «{block}» does not fit one line at {BLOCK_SIZES[-1]} px; pick a shorter hook')
+        raise ValueError(f'hook first: «{block}» does not fit two rows at {BLOCK_SIZES[-1]} px; use the short official name')
     ls = next((s for s in LINE_SIZES if d.textlength(line, font=A.F('Bold', s), **G.AR) <= room), None) if line else 0
     if line and not ls:
         raise ValueError(f'hook first: «{line}» does not fit one line at {LINE_SIZES[-1]} px; shorten the line')
     ls = min(ls, bs) if line else 0                         # the line is never larger than the hook
+    foot = int((job.get('_hf') or {}).get('foot') or BOTTOM)    # the group's lowest edge, chosen by pick()
     x1 = W - reel.R
-    bh = int(bs * 1.42)
-    bw = int(d.textlength(block, font=A.F('Bold', bs), **G.AR)) + 2 * PAD
+    step = int(bs * 1.24)                                   # row to row inside the block
+    bh = int(bs * 1.42) + step * (len(rows) - 1)
+    bw = int(max(d.textlength(r, font=A.F('Bold', bs), **G.AR) for r in rows)) + 2 * PAD
     lh = int(ls * 1.36)                                     # the line's full height with its tails
     if line and sp.get('line_at') != 'above':
-        by1 = BOTTOM - lh - GAP // 2
+        by1 = foot - lh - GAP // 2
         ly = by1 + GAP // 2 + int(ls * 1.0)                 # baseline
         top = by1 - bh
     else:
-        by1 = BOTTOM - (GAP if not line else 0)
+        by1 = foot - (GAP if not line else 0)
         ly = by1 - bh - GAP - int(ls * 0.30)
         top = by1 - bh - (GAP + lh if line else 0)
     ch = int(reel.CHIP_SIZE * 1.5)
     chip_y1 = top - GAP                                     # the chip's bottom edge
-    return {'block': block, 'line': line, 'bs': bs, 'ls': ls, 'box': (x1 - bw, by1 - bh, x1, by1), 'ly': ly, 'x1': x1,
+    return {'block': block, 'rows': rows, 'step': step, 'foot': foot, 'line': line, 'bs': bs, 'ls': ls,
+            'box': (x1 - bw, by1 - bh, x1, by1), 'ly': ly, 'x1': x1,
             'chip_y1': chip_y1, 'ch': ch, 'top': chip_y1 - (ch if job.get('label') else 0)}
 
 
@@ -93,9 +247,9 @@ def frame(job, t, lay=None):
     acc = G.ACCENTS.get(job.get('theme') or 'cold', A.AZURE)
     im = Image.new('RGBA', (W, H), (0, 0, 0, 0))
     peak = BAND_LIGHT + (BAND_DEEP - BAND_LIGHT) * ease(t / 0.45)
-    y0, y1 = lay['top'] - 30, BOTTOM + 25                   # full strength between; soft above and below
+    y0, y1 = lay['top'] - 30, lay['foot'] + 25                 # full strength between; soft above and below
     col = Image.new('L', (1, H), 0)
-    foot = (spec(job) or {}).get('shade') == 'foot'         # a bright picture: the shade runs to the picture's foot with a
+    foot = (spec(job) or {}).get('shade') == 'foot' and lay['foot'] == BOTTOM         # a bright picture: the shade runs to the picture's foot with a
     fade = 420 if foot else 180                             # long fade and lighter, or it reads as a grey bar (Zelda, 23 Dec)
     peak *= (0.55 + 0.33 * ease(t / 0.45)) if foot else 1   # 0.22 on the grid tile, 0.70 under the white line
     for y in range(H):
@@ -109,9 +263,11 @@ def frame(job, t, lay=None):
     d = ImageDraw.Draw(im)
     d.rounded_rectangle([x0, by0, x1, by1], radius=RADIUS, fill=tuple(acc[:3]) + (255,))
     f = A.F('Bold', lay['bs'])
-    bb = _tight(d, lay['block'], f, G.AR)                   # the ink's own height centred in the block
-    d.text((x1 - PAD, (by0 + by1) / 2 - (bb[1] + bb[3]) / 2), lay['block'], font=f, anchor='rs',
-           fill=tuple(A.GROUND[:3]) + (255,), **G.AR)
+    n = len(lay['rows'])
+    tb = [_tight(d, r, f, G.AR) for r in lay['rows']]       # the ink's own height centred in the block
+    y = (by0 + by1) / 2 - (tb[0][1] + tb[-1][3] + lay['step'] * (n - 1)) / 2
+    for i, r in enumerate(lay['rows']):
+        d.text((x1 - PAD, y + i * lay['step']), r, font=f, anchor='rs', fill=tuple(A.GROUND[:3]) + (255,), **G.AR)
     if lay['line']:
         u = ease((t - 0.3) / 0.45)
         if u > 0:
@@ -155,26 +311,36 @@ def card(job, path):
     first = frame(job, 0.0, lay)
     for x in (im, first):
         reel.grid_corner_clear(x, 'hook first')
-    if lay['top'] < reel.GRID_TOP or BOTTOM > reel.G.SAFE_BOTTOM:
+    if lay['top'] < reel.GRID_TOP or lay['foot'] > reel.G.SAFE_BOTTOM:
         raise ValueError('hook first: outside the safe zone')
     im.save(path)
     print(f"hook first: block «{lay['block']}» {lay['bs']} px, line «{lay['line']}» {lay['ls']} px", flush=True)
-    return path, (reel.L, lay['top'], lay['x1'], BOTTOM)
+    return path, (reel.L, lay['top'], lay['x1'], lay['foot'])
+
+
+def boxes(job, lay=None):
+    """What truly covers the picture, in output pixels: the block, the line, the chip."""
+    from PIL import Image, ImageDraw
+    import reel
+    lay = lay or layout(job)
+    d = ImageDraw.Draw(Image.new('L', (8, 8)))
+    out = [tuple(lay['box'])]
+    if lay['line']:
+        w = d.textlength(lay['line'], font=reel.A.F('Bold', lay['ls']), **reel.G.AR)
+        out.append((lay['x1'] - w, lay['ly'] - lay['ls'], lay['x1'], lay['ly'] + lay['ls'] * 0.3))
+    if job.get('label'):
+        out.append((lay['x1'] - 190, lay['chip_y1'] - lay['ch'], lay['x1'], lay['chip_y1']))
+    return out
 
 
 def mask_card(job, path):
     """Text and block only (no band), so the judge reads what truly covers the picture."""
     from PIL import Image, ImageDraw
     import reel
-    lay = layout(job)
     im = Image.new('RGBA', (reel.W, reel.H), (0, 0, 0, 0))
     d = ImageDraw.Draw(im)
-    d.rectangle(lay['box'], fill=(255, 255, 255, 255))
-    if lay['line']:
-        w = d.textlength(lay['line'], font=reel.A.F('Bold', lay['ls']), **reel.G.AR)
-        d.rectangle([lay['x1'] - w, lay['ly'] - lay['ls'], lay['x1'], lay['ly'] + lay['ls'] * 0.3], fill=(255, 255, 255, 255))
-    if job.get('label'):
-        d.rectangle([lay['x1'] - 170, lay['chip_y1'] - lay['ch'], lay['x1'], lay['chip_y1']], fill=(255, 255, 255, 255))
+    for b in boxes(job):
+        d.rectangle(b, fill=(255, 255, 255, 255))
     im.save(path)
     return path
 

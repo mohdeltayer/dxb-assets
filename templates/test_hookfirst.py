@@ -1,12 +1,15 @@
-"""The per-job cover switch ("cover_in_video": false) and the hook-first samples (23 Dec 2026)."""
+"""The hook-first opening, the default for every Reel (25 Dec 2026), and the undo that returns the old cover."""
 import os
 import shutil
 import subprocess
 import tempfile
 import unittest
+import unittest.mock as M
 
 import emptyground as EG
 import hookfirst as HF
+import hookpick as HP
+import opener as OP
 import render_job as R
 
 
@@ -27,7 +30,9 @@ class Apart(unittest.TestCase):
     def test_only_an_explicit_false_turns_it_on(self):
         for j in ({}, {'cover_in_video': True}, {'cover_in_video': None}, {'cover_in_video': 0}, None):
             self.assertFalse(R.cover_apart(j))
-        self.assertTrue(R.cover_apart({'cover_in_video': False}))
+        self.assertFalse(R.cover_apart({'cover_in_video': False}))     # hook-first on: one look, no per-job way out
+        with M.patch.dict(os.environ, COVER_HOOK_FIRST='0'):
+            self.assertTrue(R.cover_apart({'cover_in_video': False}))
 
     def test_the_cover_is_a_file_and_the_video_is_untouched(self):
         before = open(self.v, 'rb').read()
@@ -56,8 +61,32 @@ class Apart(unittest.TestCase):
 class HookFirst(unittest.TestCase):
     J = {'theme': 'cold', 'label': 'رسمي', 'hook_first': {'block': 'فيلم Zelda', 'line': 'أول عرض رسمي', 'line_at': 'above'}}
 
-    def test_nothing_without_the_key(self):
-        self.assertIsNone(HF.spec({'headline': 'x'}))
+    def test_without_the_key_the_approved_hook_gives_the_words(self):
+        sp = HF.spec({'headline': 'خبر طويل', 'hook': 'لعبة Big Hops\nعلى Switch 2'})
+        self.assertEqual((sp['block'], sp['line']), ('لعبة Big Hops', 'على Switch 2'))
+
+    def test_the_undo(self):
+        with M.patch.dict(os.environ, COVER_HOOK_FIRST='0'):
+            self.assertIsNone(HF.spec(self.J))
+            self.assertEqual(HF.problems({'hook_first': 'x'}), [])
+        with M.patch.dict(os.environ, COVER_HOOK_FIRST='1'), M.patch.object(HP, 'build', return_value='hf') as b:
+            for f in (OP.build, OP.safe_cover, OP.fallback_cover):
+                self.assertEqual(f(self.J, 'u', 'v'), 'hf')            # no path leads to the old cover
+            self.assertEqual(b.call_count, 3)
+
+    def test_two_rows_and_no_line(self):
+        lay = HF.layout({'hook_first': {'block': 'توسعة Echo of Dawn قادمة قريبًا'}})
+        self.assertEqual((len(lay['rows']), lay['line']), (2, ''))
+        self.assertEqual(' '.join(lay['rows']), 'توسعة Echo of Dawn قادمة قريبًا')   # no word dropped
+
+    def test_words_that_do_not_fit_never_stop_the_reel(self):
+        j = {'hook': 'لعبة Big Hops\nعلى Switch 2', 'hook_first': {'block': 'لعبة ' + 'Metroid Ravenous ' * 3}}
+        HP.settle(j)
+        self.assertEqual(HF.spec(j)['block'], 'لعبة Big Hops')
+
+    def test_every_kind_of_reel_gets_the_opening(self):
+        for j in ({}, {'opener': False}, {'kind': 'breaking'}, {'voice_master': {}, 'voice_open': {'file': 'a.mp3'}}):
+            self.assertTrue(R.cover_first(dict(j)), j)
 
     def test_frame_zero_is_the_block_alone_and_the_block_never_moves(self):
         lay = HF.layout(self.J)
@@ -76,6 +105,83 @@ class HookFirst(unittest.TestCase):
             HF.layout(dict(self.J, hook_first={'block': 'لعبة ' + 'Metroid Ravenous ' * 3}))
         with self.assertRaises(Exception):
             HF.layout(dict(self.J, hook_first={'block': 'Zelda فيلم'}))
+
+
+class TwoChecks(unittest.TestCase):
+    """24 Dec 2026: the copy edit reads both texts, and a text that does not fit is caught before the render."""
+    OK = {'block': 'توسعة Steelslayer', 'line': 'مجانًا في 2027'}
+
+    def bad(self, **k):
+        return [f for f, _, _ in HF.problems({'label': 'رسمي', 'hook_first': dict(self.OK, **k)})]
+
+    def test_problems(self):
+        self.assertEqual(HF.problems({'headline': 'x'}), [])
+        self.assertEqual(self.bad(), [])
+        self.assertEqual(self.bad(block='توسعة Dragon Quest Monsters The Withered World'), ['hook_first_block'])
+        self.assertEqual(self.bad(line='متوفرة مجانًا لكل اللاعبين على جميع المنصات يوم 14 فبراير 2027'), ['hook_first_line'])
+        self.assertEqual(self.bad(block='Steelslayer'), ['hook_first_block'])
+        self.assertEqual(self.bad(line=''), [])                    # the block alone is allowed (25 Dec 2026)
+        self.assertEqual(self.bad(block='أ\nب\nج'), ['hook_first_block'])
+        self.assertTrue(HF.problems({'hook_first': 'توسعة'}))
+
+    def test_the_estimate_without_the_font(self):
+        with M.patch.object(HF, 'layout', side_effect=FileNotFoundError('no font')):
+            self.assertEqual(self.bad(), [])
+            self.assertEqual(self.bad(block='إضافة Echoes of Spencer', line='في Resident Evil يوم 19 مارس'), [])
+            self.assertEqual(self.bad(block='توسعة Dragon Quest Monsters The Withered World'), ['hook_first_block'])
+
+    def test_the_copy_edit_reads_both(self):
+        import copyedit as CE
+        j = {'headline': 'خبر', 'label': 'رسمي'}
+        a, b = CE.texts(j, {}), CE.texts(dict(j, hook_first=self.OK), {})
+        self.assertNotIn('hook_first_block', a)
+        self.assertEqual((b['hook_first_block'], b['hook_first_line']), (self.OK['block'], self.OK['line']))
+        c = CE.texts(dict(j, hook_first=dict(self.OK, line='مجانًا في 2028')), {})
+        self.assertNotEqual(CE.text_hash(b), CE.text_hash(c))      # a changed word needs a new approval
+
+
+class Pick(unittest.TestCase):
+    """Where the block goes and which picture wins, with the detectors' answers given."""
+    J = {'label': 'رسمي', 'hook_first': {'block': 'لعبة Zelda', 'line': 'تصدر 5 مارس'}}
+
+    def setUp(self):
+        import random
+        from PIL import Image
+        self.d = tempfile.mkdtemp()
+        random.seed(1)
+        self.p = os.path.join(self.d, 'a.png')
+        Image.effect_noise((108, 192), 90).convert('RGB').resize((1080, 1920)).save(self.p)
+
+    def tearDown(self):
+        shutil.rmtree(self.d)
+
+    def judge(self, faces=(), people=(), text=(), tier=1):
+        import framepick as FP
+        det = {'faces': list(faces), 'face': None, 'boxes': [list(b) + [0, 0.9] for b in people], 'text': list(text)}
+        c = {'path': self.p, 'tier': tier, 'kind': 'official still', 'file': 'a.png', 't': None, 'url': None}
+        with M.patch.object(FP, 'detect', return_value=[det]), M.patch.object(FP, 'words', return_value=[]):
+            return HP.judge(c, HP.places_for(self.J), 1080, 1920)
+
+    def test_low_when_clear(self):
+        self.assertEqual(self.judge(faces=[(0.4, 0.2, 0.6, 0.32)], people=[(0.2, 0.18, 0.8, 0.9)])[2], HF.BOTTOM)
+
+    def test_moves_off_a_face_and_a_title(self):
+        for k in ({'faces': [(0.3, 0.6, 0.7, 0.75)]}, {'text': [(0.1, 0.62, 0.9, 0.76)]}):
+            s, fo, foot, why, m = self.judge(**k)
+            self.assertLess(foot, HF.BOTTOM, k)
+            self.assertFalse(m['covers'], k)
+
+    def test_a_face_beats_none_and_a_title_loses(self):
+        plain = self.judge()[0]
+        self.assertGreater(self.judge(faces=[(0.4, 0.2, 0.6, 0.32)], people=[(0.2, 0.18, 0.8, 0.9)])[0], plain)
+        self.assertLess(self.judge(text=[(0.1, 0.2, 0.9, 0.35)])[0], plain)
+
+    def test_no_picture_at_all_still_opens_hook_first(self):
+        j = dict(self.J, game='Zelda')
+        with M.patch.object(HP, 'candidates', return_value=[]), M.patch.object(OP, 'logo_file', return_value=None):
+            p, note, c = HP.picture(j, self.d, self.d)
+        self.assertTrue(os.path.exists(p) and c is None)
+        self.assertFalse(OP.name_on_ground(j))                       # nothing sends it back to the old ladder
 
 
 if __name__ == '__main__':

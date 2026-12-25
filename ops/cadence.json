@@ -72,6 +72,8 @@
  "no_drop_on_age": true,
  "no_drop_on_age_note": "Mohammad, 13 Dec 2026: age picks the line (stills at 6 h left, the roundup tray at 3 h, a quick post at 1 h or past), never discards a story captured inside its 24 hours; templates/agelane.py. Off: the 24-hour drop as before.",
  "stations_keysless_note": "Mohammad, 13 Dec 2026 ('the keys are the last part'): capture and final file run on the server; score, route, template, brief, facts, picture and publish_check are run by the session (templates/keysless.py judge/log) until the model and posting keys arrive, then move to the server unchanged.",
+ "cover_hook_first": true,
+ "cover_hook_first_note": "25 Dec 2026 (Mohammad, card adv-20261225-to-p1-hookfirst-default): true makes every Reel open hook-first (templates/hookfirst.py, templates/hookpick.py): the picture with one block, then the line; the old still cover is never used. false: the undo, every Reel gets the old cover again and \"hook_first\" in a job is ignored. The look is frozen: no change to the opening without a card Mohammad approves.",
  "cover_one_pattern": true,
  "cover_one_pattern_note": "12 Dec 2026 (Mohammad, one cover pattern): true makes every Reel open on one official picture full screen (templates/opener.py one_pattern): no window, band or blurred copy; the ladder story art, wide key or hero art, box art cropped into its artwork, a trailer frame facing the camera, the logo on our ground; 2x at most, the face and the art's logo whole and inside the 3:4 grid window, else the next picture; a soft shade behind the hook only when nothing reads; a failed cover falls back to the logo on our ground, never the body first. false: the covers exactly as before.",
  "line_wait_clock": true,

@@ -1681,6 +1681,10 @@ def cover_still(job, upath, out):
     """The cover alone, as an image (the proof of Mohammad's 7 Dec 2026 order, 6): the first source in the cover order,
     cropped by the cover rules, the hook placed clear of faces and logos, the text layer on top. Returns a note, or
     None when no key art, photo or event art exists (the Reel would then take a trailer frame)."""
+    import hookfirst as HF
+    if HF.on():                                 # 25 Dec 2026: every Reel opens hook-first; the old cover only after an undo
+        import hookpick as HP
+        return HP.still(job, upath, out)
     import framepick as FP
     import reel
     from PIL import Image
@@ -1836,6 +1840,10 @@ def build(job, upath, video, resolved=None):
     """Join the opening card ahead of the finished Reel `video` (in place). Returns a note for the log. With the one
     pattern on and no picture meeting it, today's cover for that story (never the name on our ground while an official
     picture exists; round 2, 13 Dec 2026)."""
+    import hookfirst as HF
+    if HF.on():                                 # 25 Dec 2026: every Reel opens hook-first; the old cover only after an undo
+        import hookpick as HP
+        return HP.build(job, upath, video, resolved)
     try:
         return _build(job, upath, video, resolved)
     except TodayCover as e:
@@ -2350,6 +2358,10 @@ def fallback_cover(job, upath, video):
     """Rule 1 (Mohammad, 12 Dec 2026, one cover pattern): when the cover could not be built, the Reel still opens on a
     cover, never on its body: the game's logo (or its name) on our ground with the hook, held as the key art is, with the
     jingle, joined ahead of the finished Reel `video` (in place). Only with the switch on. Returns a note."""
+    import hookfirst as HF
+    if HF.on():                                 # 25 Dec 2026: every Reel opens hook-first; the old cover only after an undo
+        import hookpick as HP
+        return HP.build(job, upath, video)
     import reel
     if not one_pattern():
         return None
@@ -2408,6 +2420,10 @@ def safe_cover(job, upath, video):
     when build() failed. The story's own official picture (a still in its footage, else a frame of its first footage
     clip) whole on the template ground (band_frame), the cover text layer over it when it draws, the jingle, joined
     ahead of the Reel. Every step has a plainer fallback; the picture is never a frame of our own Reel."""
+    import hookfirst as HF
+    if HF.on():                                 # 25 Dec 2026: every Reel opens hook-first; the old cover only after an undo
+        import hookpick as HP
+        return HP.build(job, upath, video)
     import reel
     from PIL import Image
     W, H = reel.W, reel.H

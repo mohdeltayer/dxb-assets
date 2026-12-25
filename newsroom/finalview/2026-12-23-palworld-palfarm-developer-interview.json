@@ -1,0 +1,80 @@
+{
+ "story": "2026-12-23-palworld-palfarm-developer-interview",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-23T22:48:11Z",
+   "by": "a81ffba8eea3c4184",
+   "file": "cards/2026-12/palworld-palfarm-romance-marriage-direct-reel-v1.mp4",
+   "sha": "d31400d3c5a7e244391a2f44e0a3a38a920211456d76a1bb88514670e1796937",
+   "cap_hash": "5c3683e07baafc44cfeb9bc126b622e09bc4f27a1ef037d624e70e1dc921c712",
+   "believes": [
+    "Pocketpair officially shared new details about Palfarm",
+    "You can build relationships with island residents and maybe marry one of them",
+    "The game is built around talking with Pals and living a calmer life with them",
+    "Zoe appears in the game, and may be taken to be the pink rabbit-like Pal shown while her name is on screen",
+    "Familiar Palworld faces appear alongside new characters"
+   ],
+   "faults": [
+    {
+     "kind": "footage",
+     "severity": "blocking",
+     "where": "frame 10.5s",
+     "text": "«وتظهر Zoe» under a close-up of a single pink rabbit-like Pal with a chainsaw (13.0s: the same line over bird, cow and chicken Pals)",
+     "why": "A first-time viewer would take the pink Pal to be Zoe. Zoe is a familiar Palworld character, and no shot under her name shows her. The source does not support that identification.",
+     "owner": "assets"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "frame 10.5s",
+     "text": "«وتظهر Zoe» shown alone, with the rest of the sentence «ووجوه مألوفة من Palworld...» only on the next card",
+     "why": "On its own the card does not say who Zoe is, which adds to the misreading."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-23T22:59:20Z",
+   "by": "aa59918daa9576c67",
+   "file": "cards/2026-12/palworld-palfarm-romance-marriage-direct-reel-v2.mp4",
+   "sha": "8b93dcac9f37266d19202c0d3d06c617443feb561881397ad22cfb9d521a807f",
+   "cap_hash": "5c3683e07baafc44cfeb9bc126b622e09bc4f27a1ef037d624e70e1dc921c712",
+   "believes": [
+    "Pocketpair officially shared new details about Palfarm, a farming sim set in the Palworld universe",
+    "In the game you can talk to Pals and live a calmer life with them",
+    "You can build relationships with the island's residents and perhaps marry one of them",
+    "Familiar Palworld faces appear alongside new characters",
+    "The details came from an interview with the game's developers (from the captions)"
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "caption",
+     "severity": "minor",
+     "where": "x",
+     "text": "الحديث مع Pals والرومانسية والزواج",
+     "why": "A quick reader could take romance and marriage to be with Pals. The source ties marriage to getting to know the island's residents. The list reads naturally as separate features, and the on-screen text says residents."
+    },
+    {
+     "kind": "caption",
+     "severity": "minor",
+     "where": "threads",
+     "text": "الحديث مع Pals والرومانسية والزواج",
+     "why": "Same possible ambiguity as the X caption."
+    }
+   ],
+   "result": "approved"
+  }
+ ],
+ "approval": {
+  "id": "fv-8b93dcac9f-5c3683",
+  "sha": "8b93dcac9f37266d19202c0d3d06c617443feb561881397ad22cfb9d521a807f",
+  "cap_hash": "5c3683e07baafc44cfeb9bc126b622e09bc4f27a1ef037d624e70e1dc921c712",
+  "file": "cards/2026-12/palworld-palfarm-romance-marriage-direct-reel-v2.mp4",
+  "at": "2026-12-23T22:59:20Z",
+  "by": "aa59918daa9576c67"
+ }
+}

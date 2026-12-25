@@ -10,14 +10,54 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-24T06:22:43Z",
+   "by": "ad2e6a608a9e06859",
+   "hash_read": "dee91580d6b1ec2d0af5f670dd87de91dbd2005ee1a82a167e55ba4f7f9e08f7",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "unsupported",
+     "field": "post_reel_x",
+     "text": "عرض النسخة 1.6",
+     "why": "يفهم القارئ العربي أنه تريلر رسمي للنسخة 1.6، ولا يذكر نص المصدر (إشعار تحديث) ولا المصدر الثاني أي عرض. يُعاد صوغ الجملة دون ادعاء وجود عرض، إلا إذا كان لدى الكاتب مصدر يثبت أن الفيديو عرض رسمي."
+    },
+    {
+     "kind": "unsupported",
+     "field": "post_reel_threads",
+     "text": "عرض النسخة 1.6",
+     "why": "السبب نفسه في post_reel_x: لا يذكر المصدر أي عرض رسمي، والرابط المرفق صفحة إشعار التحديث."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-24T06:22:59Z",
+   "by": "a5d8bc8f4b2e0e499",
+   "hash_read": "d61e3f2a01fbacb17c75bb3fcd4fd4d89f9e5a36fb161f7049a72ebc88b19280",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-24T06:28:08Z",
+   "by": "ab661225215de1a47",
+   "hash_read": "e092a738fd4907d51d4c769f67f1f909dbd687b48e8218b99c5ea7a267305b38",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
+ "event": "other",
  "approval": {
-  "id": "ce-aaedba0ee6e3",
-  "hash": "aaedba0ee6e3cefdf95424151091a719ae194a653ec7450c800c3a158c5b60e2",
-  "at": "2026-12-23T09:13:39Z",
-  "by": "ce-helper-nte-version-1-6-camper-van",
-  "round": 1
- },
- "event": "other"
+  "id": "ce-e092a738fd49",
+  "hash": "e092a738fd4907d51d4c769f67f1f909dbd687b48e8218b99c5ea7a267305b38",
+  "at": "2026-12-24T06:28:08Z",
+  "by": "ab661225215de1a47",
+  "round": 4
+ }
 }

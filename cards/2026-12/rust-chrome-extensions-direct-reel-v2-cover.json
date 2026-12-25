@@ -1,0 +1,22 @@
+{
+ "name": "rust-chrome-extensions-direct-cover",
+ "old_rung": "none",
+ "new_rung": "picture",
+ "kept": false,
+ "record": {
+  "cover_source": "key art",
+  "cover_rung": "today's cover (fallback)",
+  "cover_rule4": "not met: art: none passed | frames: figure too small or partial (a hand, a back, a crowd); no character (an object, a hand or scenery)",
+  "cover_fallback": "today"
+ },
+ "stations": {
+  "picture": {
+   "result": "fallback",
+   "what": "cover only: old none, new picture; today's cover (fallback) ; frames: figure too small or partial (a hand, a back, a crowd); no character (an object, a hand or scenery)"
+  },
+  "final": {
+   "result": "pass",
+   "what": "decode clean; 25.93 s (was 23.43 s, old cover 0.00 s)"
+  }
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "story": "2026-12-24-shake-steam-early-access",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-24T15:14:40Z",
+   "by": "sonnet-helper-bundle",
+   "hash_read": "a989c6e68cff831a40101dc2fea782e90f971913866f26bf12e8965524e0b5ff",
+   "claims": 5,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "unsupported",
+     "field": "post_x",
+     "text": "بالوصول المبكر",
+     "why": "The source never says the game is in Early Access."
+    },
+    {
+     "kind": "unsupported",
+     "field": "post_threads",
+     "text": "بالوصول المبكر",
+     "why": "The source never says the game is in Early Access."
+    },
+    {
+     "kind": "unsupported",
+     "field": "story_support",
+     "text": "بسعر 4.49 دولار بدل 4.99 دولار في المتجر الأمريكي حتى 2 يناير 2027",
+     "why": "The source gives no price, discount, US store or end date."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-24T15:15:06Z",
+   "by": "sonnet-helper-second",
+   "hash_read": "a989c6e68cff831a40101dc2fea782e90f971913866f26bf12e8965524e0b5ff",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "story_headline",
+     "text": "لعبة Shake متاحة على Steam",
+     "why": "Neither the headline nor the support line says Early Access, so a viewer of the story would take this as the full release. The source says the game is available in Steam Early Access only."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-24T15:15:26Z",
+   "by": "sonnet-helper-third",
+   "hash_read": "e6a62cf70435efc5b4f7e2438da90a9868ac2615b3bbf1fb6dbd02b1976b7267",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-e6a62cf70435",
+  "hash": "e6a62cf70435efc5b4f7e2438da90a9868ac2615b3bbf1fb6dbd02b1976b7267",
+  "at": "2026-12-24T15:15:26Z",
+  "by": "sonnet-helper-third",
+  "round": 3
+ }
+}

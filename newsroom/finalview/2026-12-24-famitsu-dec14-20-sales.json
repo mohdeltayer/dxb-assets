@@ -1,0 +1,131 @@
+{
+ "story": "2026-12-24-famitsu-dec14-20-sales",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-24T14:09:48Z",
+   "by": "a929701bee8465705",
+   "file": "cards/2026-12/famitsu-dec14-20-sales-reel-v2.mp4",
+   "sha": "79a779f8d3b691f473fafffb02a495ab86b96a55ac7772df9a34f0e14bfbe7ad",
+   "cap_hash": "76258bf92cffa24d35ca327dfc79fc2fd55132e566e5eb76710c2ee76d198a88",
+   "believes": [
+    "Rhythm Heaven Groove topped Japan's Famitsu chart for 14-20 December with 39,858 copies, ahead of Nintendo Switch Sports Resort with 34,537",
+    "The rest of the top 10 ranks as shown, with last week's positions and lifetime totals",
+    "Switch 2 sold 87,138 units that week, up 7%; PS5 fell 8%, Switch rose 6%, Xbox Series rose 81%"
+   ],
+   "faults": [
+    {
+     "kind": "cover_not_full",
+     "where": "cover",
+     "text": "empty ground 95% at 0.1 s (more than 40%)",
+     "why": "the cover must be one picture full screen (cover_one_pattern): the cover station rebuilds it; the viewer cannot clear this (not cleared by the viewer)",
+     "owner": "cover"
+    },
+    {
+     "kind": "cover_not_full",
+     "where": "cover",
+     "text": "headline crosses the picture edge at 0.1 s",
+     "why": "the cover must be one picture full screen (cover_one_pattern): the cover station rebuilds it; the viewer cannot clear this (not cleared by the viewer)",
+     "owner": "cover"
+    },
+    {
+     "kind": "cover_not_full",
+     "where": "cover",
+     "text": "empty ground 95% at 0.9 s (more than 40%)",
+     "why": "the cover must be one picture full screen (cover_one_pattern): the cover station rebuilds it; the viewer cannot clear this (not cleared by the viewer)",
+     "owner": "cover"
+    },
+    {
+     "kind": "cover_not_full",
+     "where": "cover",
+     "text": "headline crosses the picture edge at 0.9 s",
+     "why": "the cover must be one picture full screen (cover_one_pattern): the cover station rebuilds it; the viewer cannot clear this (not cleared by the viewer)",
+     "owner": "cover"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "cover",
+     "severity": "minor",
+     "where": "cover",
+     "text": "First second is a plain 'Digital Lounge' brand card",
+     "why": "Not a game picture; the thumbnail is set at 2.5s, which shows the full cover"
+    },
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "instagram",
+     "text": "«نسخة مطبوعة» (also x, threads)",
+     "why": "Famitsu's figures combine packaged copies, download cards and console-preinstalled versions, so 'printed copies' is slightly narrow"
+    },
+    {
+     "kind": "label",
+     "severity": "minor",
+     "where": "instagram",
+     "text": "Captions open «تقرير» while the cover chip reads «أرقام»",
+     "why": "Small inconsistency; neither misleads"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-24T15:20:54Z",
+   "by": "a39bfce29f2b27b60",
+   "file": "../f/fam.mp4",
+   "sha": "5fa56b0d3b42b4c7f5b7421b87a7163172a73d04241d1028b1969f0b448936f6",
+   "cap_hash": "76258bf92cffa24d35ca327dfc79fc2fd55132e566e5eb76710c2ee76d198a88",
+   "believes": [
+    "Rhythm Heaven Groove topped Japan's game sales chart for 14-20 December 2026 according to Famitsu, with 39,858 copies that week (1,230,387 since release)",
+    "The rest of the top 10 is Nintendo Switch Sports Resort, Tomodachi Life, Zelda: Ocarina of Time, Monster Hunter Wilds Deluxe Edition, Professor Layton (Switch 2), Splatoon Raiders, Dragon Quest Monsters (Switch 2), Professor Layton (Switch) and Dragon Quest Monsters (Switch), with the weekly and lifetime figures and previous ranks shown",
+    "Hardware in Japan that week: Switch 2 87,138 (up 7%), PS5 35,230 (down 8%), Switch family 9,955 (up 6%), Xbox Series 675 (up 81%)"
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "cover",
+     "severity": "minor",
+     "where": "cover",
+     "text": "تتصدر Rhythm Heaven / وباعت 39,858 نسخة",
+     "why": "The cover does not say Japan or that 39,858 is one week's sales (the lifetime figure is 1,230,387), and it shortens the name to Rhythm Heaven. The next card (about 1s) adds Japan and the week, and the #1 card separates weekly from lifetime."
+    },
+    {
+     "kind": "certainty",
+     "severity": "minor",
+     "where": "frame 35s",
+     "text": "39,858 نسخة هذا الأسبوع",
+     "why": "The Reel never says these are estimates of physical (package) sales. The Instagram, X and Threads captions do."
+    },
+    {
+     "kind": "label",
+     "severity": "minor",
+     "where": "cover",
+     "text": "أرقام (Reel chip) / تقرير (captions)",
+     "why": "The chip and the captions use different labels. Neither claims an interview or an official confirmation."
+    },
+    {
+     "kind": "quantity",
+     "severity": "minor",
+     "where": "frame 39s",
+     "text": "هذا الأسبوع above figures still counting up (e.g. Switch 2 82,085 then 84,685)",
+     "why": "For a moment the count-up shows in-between values under 'this week'. It settles on the correct 87,138, 35,230, 9,955 and 675."
+    },
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "frame 30.5s",
+     "text": "Small source/week line and previous-rank line over bright footage (#2, also #3)",
+     "why": "Contrast is low on the small grey and green text. Titles and figures are clear."
+    }
+   ],
+   "result": "approved"
+  }
+ ],
+ "approval": {
+  "id": "fv-5fa56b0d3b-76258b",
+  "sha": "5fa56b0d3b42b4c7f5b7421b87a7163172a73d04241d1028b1969f0b448936f6",
+  "cap_hash": "76258bf92cffa24d35ca327dfc79fc2fd55132e566e5eb76710c2ee76d198a88",
+  "file": "../f/fam.mp4",
+  "at": "2026-12-24T15:20:54Z",
+  "by": "a39bfce29f2b27b60"
+ }
+}

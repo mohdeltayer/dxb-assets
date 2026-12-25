@@ -1,0 +1,421 @@
+{
+ "name": "re-requiem-denuvo-removed-direct",
+ "out": "cards/2026-12/re-requiem-denuvo-removed-direct-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "shot gate",
+   "detail": "shot 7 (re-requiem-denuvo-removed-direct-pv1.mp4 120.20 s): crosses the trailer's scene cut at 120.72 s (shot 120.20 to 122.00 s; up to the cut it holds 0.48 s); nearest clean start 118.95 s for the same 1.80 s shot_timing",
+   "shot": 7
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 7: re-requiem-denuvo-removed-direct-pv1.mp4 at 120.2 s: black; no clear subject (100% empty); soft or blurred (0.0); no clean moment among 4 candidates, kept"
+  },
+  {
+   "stage": "headline",
+   "detail": "headline over three lines at the fixed 76 px; it steps down (write it shorter): لعبة Resident Evil Requiem\nبلا حماية Denuvo"
+  },
+  {
+   "stage": "headline",
+   "detail": "headline over three lines at the fixed 76 px; it steps down (write it shorter): لعبة Resident Evil Requiem\nبلا حماية Denuvo"
+  },
+  {
+   "stage": "smear",
+   "detail": "ValueError: /home/runner/actions-runner/_work/dxb-assets/dxb-assets/cards/2026-12/re-requiem-denuvo-removed-direct-reel-v1.mp4: blocky smear at 2.07 to 2.53 s (peak 19.2), 11.77 to 12.10 s (peak 21.6); look at the frames, then re-fetch the source or pass block_ok=[[t0, t1, reason]]"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 7,
+   "step": "a",
+   "why": "cut: kept as a crop, check waived"
+  },
+  {
+   "kind": "picture",
+   "slot": 3,
+   "step": "frames",
+   "why": "moved to re-requiem-denuvo-removed-direct-pv1.mp4 at 116.62 s (soft or blurred (3.7))"
+  },
+  {
+   "kind": "picture",
+   "slot": 4,
+   "step": "frames",
+   "why": "moved to re-requiem-denuvo-removed-direct-pv1.mp4 at 53.99 s (soft or blurred (3.9))"
+  },
+  {
+   "kind": "picture",
+   "slot": 7,
+   "step": "frames",
+   "why": "kept: black; no clear subject (100% empty); soft or blurred (0.0)"
+  }
+ ],
+ "job_to_pass_min": 9.8,
+ "at": "2026-12-24T07:42:48Z",
+ "findings": [],
+ "notes": [
+  "length 15.9 s before the end card (target 12 to 20 s)",
+  "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
+  "render_job: lifeless: {\"score\": 14.2, \"still_share\": 0.152, \"longest_still\": 1.3, \"cuts_per_10s\": 3.26, \"held_under_text\": 0.13, \"secs\": 18.4, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}",
+  "estimate: headline: 26 characters on one line with a Latin name: about 22 fit; cut or rebreak (estimate; the server font check is final)"
+ ],
+ "autofixed": [
+  {
+   "where": "shot 0",
+   "rule": "shot_timing",
+   "what": "starts after the scene cut at 50.41 s and keeps 1.75 s",
+   "before": [
+    "re-requiem-denuvo-removed-direct-pv1.mp4",
+    49.6,
+    2.6,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   "after": [
+    "re-requiem-denuvo-removed-direct-pv1.mp4",
+    50.45,
+    1.75,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ]
+  },
+  {
+   "where": "shot 1",
+   "rule": "fill",
+   "what": "lengthened 2.40 to 3.25 s to keep the time shot 0 gave up",
+   "before": 2.4,
+   "after": 3.25
+  }
+ ],
+ "job_sha": "60d3037c5263f1690e6bfd51b858182d9db2f078",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 0.56,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": 1.78,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/re-requiem-denuvo-removed-direct-look-1.jpg",
+  "cards/2026-12/re-requiem-denuvo-removed-direct-look-2.jpg",
+  "cards/2026-12/re-requiem-denuvo-removed-direct-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:neon_c (the shots are cut from several stretches of an older trailer to keep clear of gore, so its own sound cannot run)",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "pass",
+   "what": ""
+  }
+ },
+ "job_path": "jobs/done/re-requiem-denuvo-removed-direct.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.12,
+  "fetch": 0.39,
+  "shots": 1.18,
+  "checks": 2.42,
+  "render": 3.9,
+  "after": 0.66,
+  "upload": 0.07,
+  "job": 8.55
+ },
+ "job_after_autofix": {
+  "name": "re-requiem-denuvo-removed-direct",
+  "story": "2026-12-23-re-requiem-denuvo-removed",
+  "footage_source": "steam:3764200",
+  "steam_app": 3764200,
+  "kind_news": "news",
+  "story_class": "news",
+  "built_by": "production-2",
+  "render_lane": "server",
+  "out": "cards/2026-12/re-requiem-denuvo-removed-direct-reel-v1.mp4",
+  "game_footage": false,
+  "footage": [
+   {
+    "file": "re-requiem-denuvo-removed-direct-pv1.mp4",
+    "url": "https://video.akamai.steamstatic.com/store_trailers/3764200/815862212/4efe995ecf4dcfe126a49f4f404548dd89978d77/1750378480/hls_264_master.m3u8?t=1749263824",
+    "stream": true,
+    "seconds": 218,
+    "start": 0,
+    "own_trailer": true
+   }
+  ],
+  "shots": [
+   [
+    "re-requiem-denuvo-removed-direct-pv1.mp4",
+    50.45,
+    1.75,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "re-requiem-denuvo-removed-direct-pv1.mp4",
+    30.2,
+    3.25,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "re-requiem-denuvo-removed-direct-pv1.mp4",
+    33.0,
+    2.4,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "re-requiem-denuvo-removed-direct-pv1.mp4",
+    98.0,
+    2.6,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "re-requiem-denuvo-removed-direct-pv1.mp4",
+    73.6,
+    2.6,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "re-requiem-denuvo-removed-direct-pv1.mp4",
+    4.0,
+    1.6,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "re-requiem-denuvo-removed-direct-pv1.mp4",
+    84.0,
+    2.2,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "re-requiem-denuvo-removed-direct-pv1.mp4",
+    120.2,
+    1.8,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ]
+  ],
+  "lines": [
+   [
+    0,
+    2,
+    [
+     [
+      "رُصد التغيير في سجلات SteamDB،\nوفق ما أورده موقع ShowGamer.",
+      {
+       "size": 44
+      }
+     ]
+    ]
+   ],
+   [
+    3,
+    4,
+    [
+     [
+      "ويأتي بعد نحو عشرة أشهر\nمن صدور اللعبة.",
+      {
+       "size": 44
+      }
+     ]
+    ]
+   ],
+   [
+    5,
+    7,
+    [
+     [
+      "وسبق لكابكوم أن أزالت الحماية\nمن عدة ألعاب بعد صدورها.",
+      {
+       "size": 44
+      }
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    7,
+    "المصدر: ShowGamer · اللقطات من عرض سابق للعبة",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ],
+  "spoken": "رُصد التغيير في سجلات SteamDB، وفق ما أورده موقع ShowGamer. ويأتي بعد نحو عشرة أشهر من صدور اللعبة. وسبق لكابكوم أن أزالت الحماية من عدة ألعاب بعد صدورها.",
+  "headline": "لعبة Resident Evil Requiem\nبلا حماية Denuvo",
+  "hook": "إزالة Denuvo من\nلعبة Requiem",
+  "hook_short": "إزالة Denuvo من\nلعبة Requiem",
+  "opener_hook": "إزالة Denuvo من\nلعبة Requiem",
+  "label": "تقرير",
+  "chip": "تقرير",
+  "game": "Resident Evil Requiem",
+  "game_short": "Requiem",
+  "game_key": "resident evil requiem",
+  "genre": [
+   "horror"
+  ],
+  "texts": {
+   "instagram": "تقرير: إزالة حماية Denuvo من Resident Evil Requiem\n\nأزال تحديث جديد نظام الحماية Denuvo من نسخة PC من اللعبة، بحسب ShowGamer استنادًا إلى سجلات SteamDB. وجاء ذلك بعد نحو عشرة أشهر من صدورها في فبراير 2026.\n\nوسبق لكابكوم (Capcom) أن أزالت Denuvo من عدة ألعاب بعد فترة بيعها الأولى.\n\nالمصدر: ShowGamer\n\n#ألعاب #أخبار_الألعاب #ResidentEvil #ResidentEvilRequiem",
+   "x": "تقرير: أزال تحديث جديد حماية Denuvo من نسخة PC من Resident Evil Requiem، بعد نحو عشرة أشهر من صدورها، بحسب ShowGamer استنادًا إلى سجلات SteamDB.",
+   "threads": "تقرير: أزال تحديث جديد حماية Denuvo من نسخة PC من Resident Evil Requiem، بعد نحو عشرة أشهر من صدورها، بحسب ShowGamer استنادًا إلى سجلات SteamDB.\n\nالمصدر: ShowGamer\nhttps://showgamer.com/en/news/9614-iz-resident-evil-requiem-udalili-denuvo-igra-srazu-poyavilas-na-torrentah",
+   "reel_x": "تقرير: أزال تحديث جديد حماية Denuvo من نسخة PC من Resident Evil Requiem، بعد نحو عشرة أشهر من صدورها، بحسب ShowGamer استنادًا إلى سجلات SteamDB.",
+   "reel_threads": "تقرير: أزال تحديث جديد حماية Denuvo من نسخة PC من Resident Evil Requiem، بعد نحو عشرة أشهر من صدورها، بحسب ShowGamer استنادًا إلى سجلات SteamDB.\n\nالمصدر: ShowGamer\nhttps://showgamer.com/en/news/9614-iz-resident-evil-requiem-udalili-denuvo-igra-srazu-poyavilas-na-torrentah"
+  },
+  "source": "المصدر: ShowGamer",
+  "date": "2026-12-24",
+  "theme": "spectacle",
+  "style": "lines",
+  "template": "trailer",
+  "skin": "house",
+  "cut": false,
+  "track": "bed",
+  "jingle": "neon_c",
+  "sound": "neon_c",
+  "layout": "showcase",
+  "showcase_bg": "blur",
+  "showcase_fit": "full",
+  "showcase_rows": 3,
+  "head_size": 76,
+  "story_blocks": true,
+  "showcase_reason": "default layout: opening card, then the trailer at 16:9 with the text in the bands",
+  "max_zoom": 2.0,
+  "opener": {
+   "auto": true
+  },
+  "bed_reason": "the shots are cut from several stretches of an older trailer to keep clear of gore, so its own sound cannot run",
+  "decision_log": {
+   "new": "Denuvo removed from the PC version",
+   "cover": "(d) the game's own official key art: nothing new can be shown",
+   "beats": "Grace at her desk and in the office; no gore, no victim photos"
+  },
+  "reel_check": {
+   "source read and first report noted": "yes: ShowGamer 23 Dec",
+   "not already posted (ledger find)": "yes: quick post only",
+   "angle before lines": "yes",
+   "footage first, official": "yes: Steam first trailer",
+   "credit on every clip": "yes",
+   "sound": "bed",
+   "picture matches the lines": "yes: the game, labelled as an older trailer",
+   "no graphic content in any shot": "yes: frames viewed"
+  },
+  "game_aliases": [
+   "Requiem"
+  ],
+  "text_fit": {
+   "fitted": true,
+   "result": "pass"
+  },
+  "stations": {
+   "text_fit": {
+    "result": "pass",
+    "at": "2026-12-24T07:34:06Z"
+   },
+   "sound": {
+    "result": "pass",
+    "at": "2026-12-24T07:34:08Z"
+   },
+   "assets": {
+    "result": "pass",
+    "at": "2026-12-24T07:34:08Z"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "pass",
+    "at": "2026-12-24T07:31:09Z",
+    "what": "cover hook: no form fits two lines by the estimate; the cover's own font check decides",
+    "station": "text_fit"
+   },
+   {
+    "result": "pass",
+    "at": "2026-12-24T07:34:06Z",
+    "station": "text_fit"
+   },
+   {
+    "result": "pass",
+    "at": "2026-12-24T07:34:08Z",
+    "station": "sound"
+   },
+   {
+    "result": "pass",
+    "at": "2026-12-24T07:34:08Z",
+    "station": "assets"
+   }
+  ],
+  "rerender": {
+   "reason": "text_fit",
+   "note": "run 1 stopped at the text check: the cover hook did not fit two lines; shortened and read again by a new reader"
+  },
+  "sound_station": [
+   {
+    "result": "pass",
+    "what": ""
+   }
+  ],
+  "freshness": {
+   "assets": [
+    {
+     "file": "re-requiem-denuvo-removed-direct-pv1.mp4",
+     "kind": "video",
+     "date": "2025-06-20",
+     "how": "dated url"
+    }
+   ],
+   "latest_release": "2026-02-26",
+   "actions": [],
+   "secs": 0.5
+  }
+ }
+}

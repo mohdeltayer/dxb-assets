@@ -1,0 +1,52 @@
+{
+ "story": "2026-12-24-gran-turismo-29th-anniversary",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-24T19:24:27Z",
+   "by": "a32c2901776049f4b",
+   "hash_read": "c3f197376aba5614a46e71030b3dc4d40779777890add0e22e123549e002f7be",
+   "claims": 6,
+   "mechanical_fixed": [
+    {
+     "field": "post_reel_x",
+     "from": "عامها 29",
+     "to": "عامها الـ29"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "label",
+     "field": "label",
+     "text": "دليل",
+     "why": "The story is an anniversary and sales-milestone item, not a guide: it explains no how-to and guides the viewer through nothing. The same word opens post_instagram, post_reel_x and post_reel_threads («دليل:»), so change it there too."
+    },
+    {
+     "kind": "grammar",
+     "field": "post_reel_threads",
+     "text": "عامها 29",
+     "why": "An ordinal in digits after a definite noun needs the article. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "عامها الـ29"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-24T19:24:58Z",
+   "by": "a7bb781f1a0994cc2",
+   "hash_read": "ea97133de61552a2501feffcf0c3e45b5d10d1bf9e5e1296462a2edcb9dd4245",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-ea97133de615",
+  "hash": "ea97133de61552a2501feffcf0c3e45b5d10d1bf9e5e1296462a2edcb9dd4245",
+  "at": "2026-12-24T19:24:58Z",
+  "by": "a7bb781f1a0994cc2",
+  "round": 2
+ }
+}

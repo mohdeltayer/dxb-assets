@@ -10,14 +10,95 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-24T08:20:17Z",
+   "by": "helper-ce-warship-0824",
+   "hash_read": "73e4de3dabf41e18774207b06b1733ec7409f54399f37b1c83f6792338dd1d65",
+   "claims": 10,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-24T08:24:09Z",
+   "by": "helper-ce-warship2-0824",
+   "hash_read": "55142de6728835b32622702b20d2e6420f5bcc31957d8e691af9d5192df7099e",
+   "claims": 12,
+   "mechanical_fixed": [
+    {
+     "field": "line3",
+     "from": "ويطوّرها استوديو",
+     "to": "ويطوّر اللعبةَ استوديو"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "grammar",
+     "field": "spoken",
+     "text": "ويطوّرها استوديو",
+     "why": "Same dangling pronoun; in the voiceover it follows «أو غُص بالغواصات» and the game is never mentioned. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "ويطوّر اللعبةَ استوديو"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-24T08:24:32Z",
+   "by": "helper-ce-warship3-0824",
+   "hash_read": "55142de6728835b32622702b20d2e6420f5bcc31957d8e691af9d5192df7099e",
+   "claims": 11,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-24T08:27:25Z",
+   "by": "helper-ce-warship4-0824",
+   "hash_read": "3e6295f9445beb0e27553e30c5b10b34f8571fd8f4539be3244b40b37dbbe0d2",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "headline",
+     "text": "لعبة WARSHIP ARSENAL\nيوم 28 ديسمبر",
+     "why": "The source announces a Steam Early Access launch of an in-development alpha on 28 December. The headline gives only the game and the date, so a viewer would take it as the full release."
+    },
+    {
+     "kind": "meaning",
+     "field": "spoken",
+     "text": "صمّم سفينتك الحربية بأكثر من ألف قطعة على أكثر من 100 هيكل. ثم خض بها معارك بحرية، وقُد طائرات الحاملة أو غُص بالغواصات. ويطوّر اللعبةَ استوديو SGGame الياباني المستقل.",
+     "why": "Neither the spoken script, the on-screen lines (line1 to line3) nor the hooks (opener_hook, hook, hook_short) say «الوصول المبكر». The reel therefore presents 28 December as the full release, while the source says 'Early Access (Alpha)'. Only the post texts say it."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-24T08:27:58Z",
+   "by": "helper-ce-warship5-0824",
+   "hash_read": "731f36cbacfb21ef897eb82f9f622a23e190f868be40a4abb1550a2e45660f93",
+   "claims": 11,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-24T09:19:34Z",
+   "by": "a33597103fb42fb73",
+   "hash_read": "a36155452f177b687f0cc19f84d47bd97aafad53a39fcf029c88644f11541df1",
+   "claims": 11,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
+ "event": "other",
  "approval": {
-  "id": "ce-a95bcca6b75e",
-  "hash": "a95bcca6b75e34787ebb06284e7763dc3fa8ec62062e590889363b47737cefbf",
-  "at": "2026-12-23T09:13:40Z",
-  "by": "ce-helper-warship-arsenal-early-access-dec-28",
-  "round": 1
- },
- "event": "other"
+  "id": "ce-a36155452f17",
+  "hash": "a36155452f177b687f0cc19f84d47bd97aafad53a39fcf029c88644f11541df1",
+  "at": "2026-12-24T09:19:34Z",
+  "by": "a33597103fb42fb73",
+  "round": 7
+ }
 }

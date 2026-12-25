@@ -1,0 +1,51 @@
+{
+ "story": "2026-12-24-rust-chrome-extensions-steal-steam.quick",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-24T17:09:37Z",
+   "by": "sonnet-viewer-rust-card",
+   "file": "cards/quick/2026-12/2026-12-24-rust-chrome-extensions-steal-steam.jpg",
+   "sha": "106cc94c98155bcf6ff11a87aa4c0b37e0f074e2a80c1288498f993052a8d8c4",
+   "cap_hash": "d937303fa353b0f41ce5900c9c94dba6d8fed4806f51c15b9fa9b4a12e6be9f6",
+   "believes": [
+    "A report from security firm Socket says six Chrome extensions posing as tools for the game Rust steal Steam sessions.",
+    "Anyone who installed «Rust+ Helper» or «Rust+WebHelp» should delete it, sign all devices out of their account and change their Steam password.",
+    "The picture is Rust game art, credited to Facepunch (Steam)."
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "x",
+     "text": "ست إضافات Chrome تنتحل أدوات للعبة Rust وتسرق جلسات Steam",
+     "why": "Present tense with no mention that the Chrome Web Store removed five of the six and that the sixth sends to a suspended domain; a reader may think all six are still available. The deletion advice still matches the source. Same wording in threads."
+    },
+    {
+     "kind": "attribution",
+     "severity": "minor",
+     "where": "cover",
+     "text": "المصدر: Facepunch (Steam)",
+     "why": "This is evidently the image credit, but a viewer could read it as the source of the news, which is Socket. The card states no claim of its own and the captions name Socket."
+    },
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "cover",
+     "text": "Rust key art with branding, image source and date only",
+     "why": "The card has no headline or label, so the picture alone does not say what happened; the story depends entirely on the caption."
+    }
+   ],
+   "result": "approved"
+  }
+ ],
+ "approval": {
+  "id": "fv-106cc94c98-d93730",
+  "sha": "106cc94c98155bcf6ff11a87aa4c0b37e0f074e2a80c1288498f993052a8d8c4",
+  "cap_hash": "d937303fa353b0f41ce5900c9c94dba6d8fed4806f51c15b9fa9b4a12e6be9f6",
+  "file": "cards/quick/2026-12/2026-12-24-rust-chrome-extensions-steal-steam.jpg",
+  "at": "2026-12-24T17:09:37Z",
+  "by": "sonnet-viewer-rust-card"
+ }
+}

@@ -62,6 +62,8 @@ has said so; everything else is a working suggestion.
 | Update or game released today | تطرح <company> اليوم تحديثًا…، or once it is live: أصبح … متوفرًا الآن (chip متوفر الآن) | not يصل اليوم, which reads as a physical delivery | Approved 29 Sep 2026 |
 | Puck (the Hollywood outlet) | بك (Puck), as posted on the Netflix and Xbox rights report of 24 Oct | Mohammad, 24 Oct 2026 |
 | Sample of players, users or fans (surveys, tests, polls) | شريحة: «شريحة من اللاعبين» | not عينة, which is correct but reads clinical to a general reader; keep عينة only for real research (a study's sample size, a lab or data sample). From the ARC Raiders PvE test post of 20 Oct («a representative sample of ARC Raiders players»; that live post stays as it is) | Advisor, 20 Oct 2026 |
+| A level or stage of a game [games] (a place or chapter the player plays through: the Greece level, level 3, the final level) | مرحلة، والجمع مراحل («مرحلة اليونان في Tomb Raider»، not «مستوى اليونان») | never «مستوى» for this. «مستوى» is kept for a degree or rank only: «مستوى الصعوبة»، «المستوى 50»، quality | Mohammad, 24 Dec 2026 |
+| One story, one wording [style] | Every text of one story names the same thing with the same word: headline, cover hook, on-screen lines, caption, X and Threads texts | a word corrected in one (by the writer, the copy edit or a re-render) is corrected in all of them in the same step and they are re-read side by side before the build or the schedule; a story whose texts name one thing two ways is not built or scheduled until they match. Published posts are not changed | Mohammad, 24 Dec 2026 |
 
 ## Names as read aloud (voice clone trial, advisor 14 Oct 2026)
 

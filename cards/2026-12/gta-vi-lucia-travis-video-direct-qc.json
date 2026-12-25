@@ -1,0 +1,136 @@
+{
+ "name": "gta-vi-lucia-travis-video-direct",
+ "out": "cards/2026-12/gta-vi-lucia-travis-video-direct-reel-v2.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "no ledger search recorded: python3 newsroom/ledger.py find <words> --record 2026-12-24-gta-vi-travis-scott-video-lucia"
+  },
+  {
+   "stage": "build gate",
+   "detail": "story file: \"first_report\" missing"
+  },
+  {
+   "stage": "build gate",
+   "detail": "story file: \"footage\" missing"
+  },
+  {
+   "stage": "build gate",
+   "detail": "story file: \"source_type\" must be primary or secondary"
+  },
+  {
+   "stage": "build gate",
+   "detail": "report brief: angle \"why_now\" has 0 words (at least 8): say what the sighting usually means, the precedent and what is not confirmed, or it is not a Reel"
+  },
+  {
+   "stage": "build gate",
+   "detail": "report brief: angle \"what_it_means_here\" has 0 words (at least 8): say what the sighting usually means, the precedent and what is not confirmed, or it is not a Reel"
+  },
+  {
+   "stage": "build gate",
+   "detail": "story file: \"subject_person\" missing: null, or {\"name\", \"role\", \"photo_source\"} when a person is the subject (adv-20261111-person-stories-gate)"
+  },
+  {
+   "stage": "build gate",
+   "detail": "sound: a footage Reel plays its trailer's own sound: set \"track\": [trailer file, the first shot's source second] (t0make does), or \"bed_reason\" naming each trailer checked and why it was unusable (23 Oct rule; adv-20261112-sound-by-code)"
+  },
+  {
+   "stage": "shot scan",
+   "detail": "footage scan stopped at its cap (180 s); shots as written, automatic slots from the footage library or evenly spaced"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 8: gta6-launch.mp4 at 13.6 s: a publisher slate or title card; no clear subject (76% empty); soft or blurred (3.0); source text: ROCKSTAR GAMES PRESENTS ROCKSTAR; no clean moment among 4 candidates, kept"
+  },
+  {
+   "stage": "pace",
+   "detail": "pace: nothing changes for 4.2 s at 7.5 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 2,
+   "step": "frames",
+   "why": "moved to gta6-launch.mp4 at 61.71 s (soft or blurred (2.3); soft or blurred (2.6))"
+  },
+  {
+   "kind": "picture",
+   "slot": 3,
+   "step": "frames",
+   "why": "moved to gta6-launch.mp4 at 67.84 s (source text: [text])"
+  },
+  {
+   "kind": "picture",
+   "slot": 8,
+   "step": "frames",
+   "why": "kept: a publisher slate or title card; no clear subject (76% empty); soft or blurred (3.0); source text: ROCKSTAR GAMES PRESENTS ROCKSTAR"
+  },
+  {
+   "kind": "hook",
+   "slot": 0,
+   "step": "story",
+   "why": "Lucia and Jason face to face (by eye) (gtavi-trailer-2 at 60.9 s), matches the story (score 3)"
+  },
+  {
+   "kind": "picture",
+   "slot": 8,
+   "step": "a",
+   "why": "blocked (title card: Rockstar Games presents): moved to gta6-launch.mp4 at 3.69 s (evenly spaced)"
+  },
+  {
+   "kind": "text",
+   "slot": "line 1",
+   "step": "a",
+   "why": "7.5 s of 9.4 s: shot 4 lengthened by 2.03 s"
+  }
+ ],
+ "job_to_pass_min": 12.3,
+ "at": "2026-12-24T12:07:39Z",
+ "findings": [],
+ "notes": [
+  "length 19.7 s before the end card (target 12 to 20 s)",
+  "pace: nothing changes for 4.2 s at 7.5 (change every 4 s)",
+  "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
+  "render_job: lifeless: {\"score\": 1.9, \"still_share\": 0.014, \"longest_still\": 0.3, \"cuts_per_10s\": 3.62, \"held_under_text\": 0.0, \"secs\": 22.1, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+ ],
+ "autofixed": [],
+ "job_sha": "abfb57b5bb54fac3a3f49d0531946fd2dd81f44b",
+ "dispatches": 3,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 0.56,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": 2.22,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/gta-vi-lucia-travis-video-direct-look-1.jpg",
+  "cards/2026-12/gta-vi-lucia-travis-video-direct-look-2.jpg",
+  "cards/2026-12/gta-vi-lucia-travis-video-direct-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:neon_c (news story, our bed)",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "pass",
+   "what": ""
+  }
+ },
+ "job_path": "jobs/done/gta-vi-lucia-travis-video-direct.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.15,
+  "fetch": 0.09,
+  "shots": 3.05,
+  "checks": 1.93,
+  "render": 4.87,
+  "after": 0.82,
+  "upload": 0.07,
+  "job": 10.77
+ }
+}

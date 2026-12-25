@@ -1,0 +1,53 @@
+{
+ "label": "qc:check",
+ "flags": [
+  "cover picture enlarged 1.78x (accepted up to 1.5x)",
+  "body footage enlarged past 1.5x: jn-pz-a.jpg 2.0x, jn-bs-a.jpg 2.0x, jn-rc-a.jpg 2.0x"
+ ],
+ "numbers": {
+  "cover_scale": 1.78,
+  "body_scales": [
+   [
+    "jn-pz-a.jpg",
+    2.0
+   ],
+   [
+    "jn-bs-a.jpg",
+    2.0
+   ],
+   [
+    "jn-bs-b.jpg",
+    0.56
+   ],
+   [
+    "jn-rc-a.jpg",
+    2.0
+   ],
+   [
+    "jn-rc-b.jpg",
+    0.56
+   ],
+   [
+    "jn-hc-a.jpg",
+    2.0
+   ],
+   [
+    "jn-fm-a.jpg",
+    2.0
+   ],
+   [
+    "jn-rc-c.jpg",
+    0.56
+   ]
+  ],
+  "cover_detail": 2.15,
+  "text_px": {
+   "hook": 84,
+   "header": 76,
+   "lines": 56
+  },
+  "lines_per_card": 2
+ },
+ "look": "not configured (no ANTHROPIC_API_KEY on this runner)",
+ "secs": 2.0
+}

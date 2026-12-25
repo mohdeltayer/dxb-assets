@@ -1,0 +1,462 @@
+{
+ "name": "trails-ii-falcom-ceo-direct",
+ "out": "cards/2026-12/trails-ii-falcom-ceo-direct-reel-v2.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "no ledger search recorded: python3 newsroom/ledger.py find <words> --record 2026-12-23-trails-horizon-ii-falcom-ceo-famitsu"
+  },
+  {
+   "stage": "build gate",
+   "detail": "story file: \"footage\" missing"
+  },
+  {
+   "stage": "build gate",
+   "detail": "report brief: angle \"why_now\" has 0 words (at least 8): say what the sighting usually means, the precedent and what is not confirmed, or it is not a Reel"
+  },
+  {
+   "stage": "build gate",
+   "detail": "report brief: angle \"what_it_means_here\" has 0 words (at least 8): say what the sighting usually means, the precedent and what is not confirmed, or it is not a Reel"
+  },
+  {
+   "stage": "build gate",
+   "detail": "story file: \"subject_person\" missing: null, or {\"name\", \"role\", \"photo_source\"} when a person is the subject (adv-20261111-person-stories-gate)"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 8: trails-ii-clip.mp4 at 14.833 s: soft or blurred (3.6); no clean moment among 4 candidates, kept"
+  },
+  {
+   "stage": "reading",
+   "detail": "lines too fast to read; add related footage or move the line:\n  \"وموعد صدوره في اليابان خلال 2027،…\" 4.9s of 5.1s"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 4,
+   "step": "frames",
+   "why": "moved to trails-ii-clip.mp4 at 20.67 s (soft or blurred (2.8))"
+  },
+  {
+   "kind": "picture",
+   "slot": 8,
+   "step": "frames",
+   "why": "kept: soft or blurred (3.6)"
+  },
+  {
+   "kind": "picture",
+   "slot": 4,
+   "step": "a",
+   "why": "blocked (end slate): moved to trails-ii-clip.mp4 at 18.3 s (evenly spaced)"
+  }
+ ],
+ "job_to_pass_min": 7.3,
+ "at": "2026-12-24T03:47:18Z",
+ "findings": [],
+ "notes": [
+  "length 14.5 s before the end card (target 12 to 20 s)",
+  "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
+  "render_job: lifeless: {\"score\": 8.1, \"still_share\": 0.097, \"longest_still\": 0.9, \"cuts_per_10s\": 5.19, \"held_under_text\": 0.0, \"secs\": 15.4, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}",
+  "estimate: headline: 3 lines: the live path sets three lines at 60 px (estimate)"
+ ],
+ "autofixed": [
+  {
+   "where": "shot 7",
+   "rule": "shot_timing",
+   "what": "trimmed to 1.29 s, the clean part before the scene cut at 14.60 s",
+   "before": [
+    "trails-ii-clip.mp4",
+    13.267,
+    1.567,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   "after": [
+    "trails-ii-clip.mp4",
+    13.267,
+    1.29,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ]
+  },
+  {
+   "where": "shot 7",
+   "rule": "fill",
+   "what": "0.28 s shorter in all: no neighbouring shot stays clean with the time"
+  },
+  {
+   "where": "shot 6",
+   "rule": "subject_drift",
+   "what": "trimmed to 1.30 s, its longest safe length before the subject leaves the 9:16 window",
+   "before": [
+    "trails-ii-clip.mp4",
+    11.767,
+    1.5,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   "after": [
+    "trails-ii-clip.mp4",
+    11.767,
+    1.3,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ]
+  },
+  {
+   "where": "shot 6",
+   "rule": "fill",
+   "what": "0.20 s shorter in all: no neighbouring shot stays clean with the time"
+  }
+ ],
+ "job_sha": "eeaf76ec478eee9609ea1747fc2336d997d270ed",
+ "dispatches": 3,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 0.56,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": 1.78,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/trails-ii-falcom-ceo-direct-look-1.jpg",
+  "cards/2026-12/trails-ii-falcom-ceo-direct-look-2.jpg",
+  "cards/2026-12/trails-ii-falcom-ceo-direct-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:neon_c (news lines read over the game's footage)",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "pass",
+   "what": ""
+  }
+ },
+ "job_path": "jobs/done/trails-ii-falcom-ceo-direct.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.13,
+  "fetch": 0.08,
+  "shots": 0.73,
+  "checks": 1.81,
+  "render": 2.75,
+  "after": 0.68,
+  "upload": 0.05,
+  "job": 6.05
+ },
+ "job_after_autofix": {
+  "name": "trails-ii-falcom-ceo-direct",
+  "story": "2026-12-23-trails-horizon-ii-falcom-ceo-famitsu",
+  "footage_source": "steam:5705640",
+  "steam_app": 5705640,
+  "kind_news": "news",
+  "story_class": "news",
+  "built_by": "production-2",
+  "render_lane": "server",
+  "out": "cards/2026-12/trails-ii-falcom-ceo-direct-reel-v2.mp4",
+  "footage": [
+   {
+    "file": "trails-ii-clip.mp4",
+    "repo": "live/2026-12-24/trails-ii-falcom-clip2.mp4",
+    "own_trailer": true,
+    "note": "clean stretches of the official Steam launch trailer of Trails beyond the Horizon (the first game), app 3316940"
+   },
+   {
+    "file": "trails-ii-art.jpg",
+    "repo": "live/2026-12-24/trails-ii-steam-screenshot.jpg",
+    "kind": "keyart",
+    "subject": true,
+    "note": "official screenshot from the Steam page of Trails beyond the Horizon II"
+   }
+  ],
+  "shots": [
+   [
+    "trails-ii-clip.mp4",
+    0.0,
+    1.0,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "trails-ii-clip.mp4",
+    1.0,
+    1.033,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "trails-ii-clip.mp4",
+    2.033,
+    2.633,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "trails-ii-clip.mp4",
+    4.667,
+    2.1,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "trails-ii-clip.mp4",
+    6.767,
+    2.5,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "trails-ii-clip.mp4",
+    9.267,
+    2.5,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "trails-ii-clip.mp4",
+    11.767,
+    1.3,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "trails-ii-clip.mp4",
+    13.267,
+    1.29,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "trails-ii-clip.mp4",
+    14.833,
+    2.8,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ]
+  ],
+  "lines": [
+   [
+    0,
+    4,
+    [
+     [
+      "وكشف لمجلة Famitsu أن قصته تسير في مسار\nواحد. وبعده تكتمل 90 بالمئة من سلسلة Trails.",
+      {
+       "size": 44
+      }
+     ]
+    ]
+   ],
+   [
+    5,
+    8,
+    [
+     [
+      "وموعد صدوره في اليابان خلال 2027،\nعلى PS5 وجهاز Switch 2 وعلى PC.",
+      {
+       "size": 44
+      }
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    8,
+    "المصدر: Famitsu · اللقطات من الجزء الأول",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ],
+  "spoken": "وكشف لمجلة Famitsu أن قصته تسير في مسار واحد. وبعده تكتمل 90 بالمئة من سلسلة Trails. وموعد صدوره في اليابان خلال 2027، على PS5 وجهاز Switch 2 وعلى PC.",
+  "headline": "رئيس Falcom: جزء Trails\nالجديد\nقد يكون الأكبر",
+  "hook_short": "قد يكون\nأكبر أجزاء Trails",
+  "label": "تقرير",
+  "chip": "تقرير",
+  "game": "The Legend of Heroes: Trails beyond the Horizon II",
+  "game_short": "Trails",
+  "game_key": "trails",
+  "game_aliases": [
+   "Trails",
+   "Falcom",
+   "Trails beyond the Horizon II"
+  ],
+  "hook_names": [
+   "Trails"
+  ],
+  "genre": [
+   "rpg"
+  ],
+  "texts": {
+   "instagram": "تقرير: جزء Trails الجديد قد يكون الأكبر في السلسلة\n\nقال رئيس استوديو Falcom لمجلة Famitsu إن لعبة The Legend of Heroes: Trails beyond the Horizon II قد تكون أكبر أجزاء سلسلة Trails، وإن قصتها تسير في مسار واحد.\n\nوأضاف أن 90% من السلسلة ستكتمل بعد هذا الجزء. ومن المقرر أن يصدر على PS5 وSwitch 2 وPC في اليابان خلال 2027.\n\nاللقطات من الجزء الأول.\n\nالمصدر: Famitsu، عبر GoNintendo\n\n#ألعاب #أخبار_الألعاب #Trails #Falcom",
+   "x": "تقرير: بعد Trails beyond the Horizon II يكتمل 90% من سلسلة Trails، بحسب رئيس استوديو Falcom في حديثه إلى Famitsu.",
+   "reel_x": "تقرير: بعد Trails beyond the Horizon II يكتمل 90% من سلسلة Trails، بحسب رئيس استوديو Falcom في حديثه إلى Famitsu.",
+   "threads": "تقرير: بعد Trails beyond the Horizon II يكتمل 90% من سلسلة Trails، بحسب رئيس استوديو Falcom في حديثه إلى Famitsu.\n\nالمصدر: Famitsu، عبر GoNintendo\nhttps://gonintendo.com/contents/68474-the-legend-of-heroes-trails-beyond-the-horizon-ii-may-be-the-biggest-game-in-the",
+   "reel_threads": "تقرير: بعد Trails beyond the Horizon II يكتمل 90% من سلسلة Trails، بحسب رئيس استوديو Falcom في حديثه إلى Famitsu.\n\nالمصدر: Famitsu، عبر GoNintendo\nhttps://gonintendo.com/contents/68474-the-legend-of-heroes-trails-beyond-the-horizon-ii-may-be-the-biggest-game-in-the"
+  },
+  "source": "المصدر: Famitsu",
+  "date": "2026-12-24",
+  "theme": "cold",
+  "style": "lines",
+  "template": "trailer",
+  "skin": "house",
+  "cut": false,
+  "track": "bed",
+  "jingle": "neon_c",
+  "sound": "neon_c",
+  "bed_reason": "news lines read over the game's footage",
+  "layout": "showcase",
+  "showcase_bg": "blur",
+  "showcase_fit": "full",
+  "showcase_rows": 3,
+  "head_size": 76,
+  "story_blocks": true,
+  "showcase_reason": "default layout: opening card, then the trailer at 16:9 with the text in the bands",
+  "max_zoom": 2.0,
+  "opener": {
+   "auto": true
+  },
+  "decision_log": {
+   "new": "Falcom CEO: Trails beyond the Horizon II may be the biggest Trails game",
+   "cover": "(c) official screenshot of the new game from its Steam page: its header art is a collage",
+   "beats": "first game's launch trailer, labelled; no video of II exists",
+   "sound": "bed neon_c"
+  },
+  "reel_check": {
+   "source read and first report noted": "yes: GoNintendo and RPG Site, 23 Dec",
+   "not already posted (ledger find)": "yes: quick post only",
+   "angle before lines": "yes",
+   "footage first, official": "yes: official Steam trailer of the first game",
+   "credit on every clip": "yes",
+   "sound": "bed",
+   "picture matches the lines": "first game, labelled",
+   "no graphic content in any shot": "yes: frame sheets viewed"
+  },
+  "distinct_pictures": 0,
+  "rerender": {
+   "reason": "server fault",
+   "note": "the end-slate block put the new game's still under the first-game credit; clip padded so no shot sits in the tail"
+  },
+  "text_fit": {
+   "fitted": true,
+   "result": "fixed"
+  },
+  "stations": {
+   "text_fit": {
+    "result": "fixed",
+    "at": "2026-12-24T03:41:06Z",
+    "what": "lines 1-3: reading time: two whole clauses share one line"
+   },
+   "sound": {
+    "result": "pass",
+    "at": "2026-12-24T03:41:08Z"
+   },
+   "assets": {
+    "result": "pass",
+    "at": "2026-12-24T03:41:08Z"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "fixed",
+    "at": "2026-12-24T03:41:06Z",
+    "what": "lines 1-3: reading time: two whole clauses share one line",
+    "station": "text_fit"
+   },
+   {
+    "result": "pass",
+    "at": "2026-12-24T03:41:08Z",
+    "station": "sound"
+   },
+   {
+    "result": "pass",
+    "at": "2026-12-24T03:41:08Z",
+    "station": "assets"
+   }
+  ],
+  "sound_station": [
+   {
+    "result": "pass",
+    "what": ""
+   }
+  ],
+  "freshness": {
+   "assets": [
+    {
+     "file": "trails-ii-clip.mp4",
+     "kind": "video",
+     "date": null,
+     "how": "unknown"
+    },
+    {
+     "file": "trails-ii-art.jpg",
+     "kind": "keyart",
+     "date": null,
+     "how": "unknown"
+    }
+   ],
+   "latest_release": null,
+   "actions": [],
+   "secs": 0.3
+  }
+ }
+}

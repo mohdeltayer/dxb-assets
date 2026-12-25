@@ -147,6 +147,10 @@ def texts(job, story):
     op = (job or {}).get('opener') if isinstance((job or {}).get('opener'), dict) else {}
     if isinstance(op.get('hook'), str) and 'opener_hook' not in t:
         t['opener_hook'] = op['hook']
+    hf = (job or {}).get('hook_first')              # the hook-first opening's two texts (24 Dec 2026)
+    for k in ('block', 'line'):
+        if isinstance(hf, dict) and isinstance(hf.get(k), str) and hf[k].strip():
+            t[f'hook_first_{k}'] = hf[k]
     for i, line in enumerate(_lines(job or {})):
         t[f'line{i + 1}'] = line
     for k in ('spoken', 'source'):                 # the Reel's lines are cut from spoken at render, and the source line
@@ -420,6 +424,9 @@ def check(ref, root=ROOT):
              + list((job or {}).get('game_aliases') or []) if isinstance(x, str)]
     hard, ev = label_faults(t, src, story, rec.get('pages') or [])
     hard += repeat_faults(t)
+    if (job or {}).get('hook_first') is not None:   # a name too long for the block is caught here, before any render
+        import hookfirst as HF
+        hard += [{'kind': 'hook_first', 'field': f, 'text': x, 'why': w} for f, x, w in HF.problems(job)]
     flags = []
     if src:
         flags = number_flags(t, src, names) + date_flags(t, src) + name_flags(t, src, story) + currency_flags(t, src)
@@ -465,11 +472,20 @@ Return ONE JSON object only:
  "verdict": "approve" or "send_back"}"""
 
 
+HOOK_FIRST_BRIEF = """
+
+HOOK-FIRST OPENING: this Reel opens on two texts, read before anything else. "hook_first_block" is alone on screen first
+and is the picture in the profile grid; "hook_first_line" appears under it. Read them together as one sentence: the block
+names the new thing in the story, the line gives its one fact (it may be missing: then the block stands alone). Judge them as strictly as the headline. It is a "meaning"
+fault when the two together say something the source does not, or when a viewer could not tell which game it is about."""
+
+
 def packet(ref, root=ROOT):
     """What the reader receives: the brief, the source text, the Arabic texts and the code's flags. Nothing else."""
     c = check(ref, root)
     src = ST.text_of(ST.get(c['story'], root=root))
-    return (READER_BRIEF + '\n\nCODE FLAGS:\n' + json.dumps(c['flags'] + c['hard'], ensure_ascii=False, indent=1) +
+    brief = READER_BRIEF + (HOOK_FIRST_BRIEF if any(k.startswith('hook_first_') for k in c['texts']) else '')
+    return (brief + '\n\nCODE FLAGS:\n' + json.dumps(c['flags'] + c['hard'], ensure_ascii=False, indent=1) +
             '\n\nSOURCE TEXT:\n' + (src or '(none could be read)') +
             '\n\nARABIC TEXTS (field: text):\n' + json.dumps(c['texts'], ensure_ascii=False, indent=1)), c
 

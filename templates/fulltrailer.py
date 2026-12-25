@@ -178,7 +178,9 @@ def build(job, src, out):
     start = float(ft.get('start', 0.0))
     end = float(ft.get('end') or info['dur'])
     cover_at = float(ft.get('cover_at', start))
-    cover_s = float(ft.get('cover_secs', 0.7))
+    import hookfirst
+    opens = hookfirst.on()                    # the hook-first opening is joined ahead by render_job (25 Dec 2026): no cover here
+    cover_s = 0.0 if opens else float(ft.get('cover_secs', 0.7))
     print(f"fulltrailer: source {info['w']}x{info['h']}, {info['fps']} fps, {info['kbps']} kbps video, "
           f"{info['dur']:.2f} s; kept {start:.2f} to {end:.2f} s in order", flush=True)
     crop = bars(src, start, end) if ft.get('crop', 'auto') == 'auto' else None
@@ -206,12 +208,13 @@ def build(job, src, out):
     vf_pic = f"crop={cw}:{ch}:{cx}:{cy},scale={bw}:{bh}:flags=lanczos,setsar=1"
     # cover: one frame in the same layout, silent
     cover = os.path.join(tmp, 'cover.mov')
-    _run(['ffmpeg', '-y', '-v', 'error', '-ss', f'{cover_at}', '-i', src, '-loop', '1', '-i', ov,
-          '-f', 'lavfi', '-i', 'anullsrc=r=48000:cl=stereo', '-filter_complex',
-          f"[0:v]trim=end_frame=1,{vf_pic},loop=loop=-1:size=1,fps=30[p];color=c=0x141332:s={W}x{H}:r=30[g];"
-          f"[g][p]overlay={xpos}:{box_y}[b];[b][1:v]overlay=0:0,format=yuv420p[v]",
-          '-map', '[v]', '-map', '2:a', '-t', f'{cover_s}', '-c:v', 'libx264', '-crf', '12', '-preset', 'veryfast',
-          '-c:a', 'pcm_s16le', cover])
+    if not opens:
+        _run(['ffmpeg', '-y', '-v', 'error', '-ss', f'{cover_at}', '-i', src, '-loop', '1', '-i', ov,
+              '-f', 'lavfi', '-i', 'anullsrc=r=48000:cl=stereo', '-filter_complex',
+              f"[0:v]trim=end_frame=1,{vf_pic},loop=loop=-1:size=1,fps=30[p];color=c=0x141332:s={W}x{H}:r=30[g];"
+              f"[g][p]overlay={xpos}:{box_y}[b];[b][1:v]overlay=0:0,format=yuv420p[v]",
+              '-map', '[v]', '-map', '2:a', '-t', f'{cover_s}', '-c:v', 'libx264', '-crf', '12', '-preset', 'veryfast',
+              '-c:a', 'pcm_s16le', cover])
     body = os.path.join(tmp, 'body.mov')
     _run(['ffmpeg', '-y', '-v', 'error', '-ss', f'{start}', '-to', f'{end}', '-i', src, '-loop', '1', '-i', ov,
           '-filter_complex',
@@ -219,9 +222,12 @@ def build(job, src, out):
           f"[b][1:v]overlay=0:0:shortest=1,format=yuv420p[v];[0:a]aformat=sample_rates=48000:channel_layouts=stereo,{af}[a]",
           '-map', '[v]', '-map', '[a]', '-c:v', 'libx264', '-crf', '12', '-preset', 'veryfast', '-c:a', 'pcm_s16le', '-shortest', body])
     joined = os.path.join(tmp, 'joined.mov')
-    _run(['ffmpeg', '-y', '-v', 'error', '-i', cover, '-i', body, '-filter_complex',
-          '[0:v][0:a][1:v][1:a]concat=n=2:v=1:a=1[v][a]', '-map', '[v]', '-map', '[a]', '-c:v', 'libx264', '-crf', '12',
-          '-preset', 'veryfast', '-c:a', 'pcm_s16le', joined])
+    if opens:
+        joined = body
+    else:
+        _run(['ffmpeg', '-y', '-v', 'error', '-i', cover, '-i', body, '-filter_complex',
+              '[0:v][0:a][1:v][1:a]concat=n=2:v=1:a=1[v][a]', '-map', '[v]', '-map', '[a]', '-c:v', 'libx264', '-crf', '12',
+              '-preset', 'veryfast', '-c:a', 'pcm_s16le', joined])
     os.makedirs(os.path.dirname(out) or '.', exist_ok=True)
     import fast_ar as A
     flavour = job.get('jingle') or 'neon_c'

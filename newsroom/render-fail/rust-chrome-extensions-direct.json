@@ -1,0 +1,22 @@
+{
+ "job": "rust-chrome-extensions-direct",
+ "at": "2026-12-24T17:37:02Z",
+ "run": "51635680184",
+ "verdict": "fail",
+ "findings": [
+  {
+   "check": "render",
+   "detail": "decode errors in rust.mp4 (3, first: [out#0/null @ 0x6545f1d4b9c0] Output file does not contain any stream); downloading again"
+  },
+  {
+   "check": "render",
+   "detail": "raise ValueError(f\"{item['file']}: still damaged after a fresh download ({len(errs)} errors, first: {errs[0]}); \""
+  },
+  {
+   "check": "render",
+   "detail": "ValueError: rust.mp4: still damaged after a fresh download (3 errors, first: [out#0/null @ 0x64c0fa9bc9c0] Output file does not contain any stream); use another copy or drop the shots from the damaged stretch"
+  }
+ ],
+ "quick_only": false,
+ "reason": "decode errors in rust.mp4 (3, first: [out#0/null @ 0x6545f1d4b9c0] Output file does not contain any stream); downloading again; raise ValueError(f\"{item['file']}: still damaged after a fresh download ({len(errs)} errors, first: {errs[0]}); \"; ValueError: rust.mp4: still damaged after a fresh download (3 errors, first: [out#0/null @ 0x64c0fa9bc9c0] Output file does not contain any stream); use anot"
+}

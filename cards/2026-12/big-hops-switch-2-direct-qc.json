@@ -1,0 +1,479 @@
+{
+ "name": "big-hops-switch-2-direct",
+ "out": "cards/2026-12/big-hops-switch-2-direct-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "no ledger search recorded: python3 newsroom/ledger.py find <words> --record 2026-12-24-big-hops-together-switch-2-launch"
+  },
+  {
+   "stage": "build gate",
+   "detail": "story file: \"footage\" missing"
+  },
+  {
+   "stage": "build gate",
+   "detail": "story file: \"subject_person\" missing: null, or {\"name\", \"role\", \"photo_source\"} when a person is the subject (adv-20261111-person-stories-gate)"
+  },
+  {
+   "stage": "smear",
+   "detail": "ValueError: /home/runner/actions-runner/_work/dxb-assets/dxb-assets/cards/2026-12/big-hops-switch-2-direct-reel-v1.mp4: blocky smear at 2.00 to 2.53 s (peak 26.2); look at the frames, then re-fetch the source or pass block_ok=[[t0, t1, reason]]"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 2,
+   "step": "frames",
+   "why": "moved to bighops.mp4 at 14.46 s (source text: Tom Cookie)"
+  },
+  {
+   "kind": "picture",
+   "slot": 3,
+   "step": "frames",
+   "why": "moved to bighops.mp4 at 34.54 s (source text: [text])"
+  },
+  {
+   "kind": "picture",
+   "slot": 5,
+   "step": "frames",
+   "why": "moved to bighops.mp4 at 38.56 s (source text: SoundStrider SoundStrider)"
+  },
+  {
+   "kind": "text",
+   "slot": "reel",
+   "step": "a",
+   "why": "soft shade under line group(s) [1]: bright footage behind them"
+  }
+ ],
+ "job_to_pass_min": 8.8,
+ "at": "2026-12-25T02:33:32Z",
+ "findings": [],
+ "notes": [
+  "first frame: shot 0 bighops.mp4 starts at 0.0 s, the video at 1.14 s; its first 1.14 s are lost",
+  "length 12.6 s before the end card (target 12 to 20 s)",
+  "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
+  "render_job: lifeless: {\"score\": 7.8, \"still_share\": 0.007, \"longest_still\": 0.1, \"cuts_per_10s\": 1.32, \"held_under_text\": 0.0, \"secs\": 15.1, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+ ],
+ "autofixed": [
+  {
+   "where": "shot 0",
+   "rule": "shot_timing",
+   "what": "moved from 0.00 to 0.80 s, the nearest clean start of the same 2.40 s",
+   "before": [
+    "bighops.mp4",
+    0.0,
+    2.4,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   "after": [
+    "bighops.mp4",
+    0.8,
+    2.4,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ]
+  }
+ ],
+ "job_sha": "a926567ec99791bc54812001c6a6c8e4bc5c0197",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 0.56,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": 1.78,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/big-hops-switch-2-direct-look-1.jpg",
+  "cards/2026-12/big-hops-switch-2-direct-look-2.jpg",
+  "cards/2026-12/big-hops-switch-2-direct-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:neon (a launch explainer over short trailer shots; our bed)",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "pass",
+   "what": ""
+  }
+ },
+ "job_path": "jobs/done/big-hops-switch-2-direct.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.13,
+  "fetch": 0.16,
+  "shots": 0.38,
+  "checks": 1.61,
+  "render": 3.74,
+  "after": 0.59,
+  "upload": 0.05,
+  "job": 6.48
+ },
+ "job_after_autofix": {
+  "story_class": "news",
+  "built_by": "production-2",
+  "render_lane": "server",
+  "theme": "spectacle",
+  "style": "lines",
+  "template": "trailer",
+  "skin": "house",
+  "cut": false,
+  "track": "bed",
+  "jingle": "neon",
+  "sound": "neon",
+  "layout": "showcase",
+  "showcase_bg": "blur",
+  "showcase_fit": "full",
+  "showcase_rows": 3,
+  "head_size": 76,
+  "story_blocks": true,
+  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+  "max_zoom": 2.0,
+  "kind_news": "news",
+  "name": "big-hops-switch-2-direct",
+  "story": "2026-12-24-big-hops-together-switch-2-launch",
+  "footage_source": "steam:1221480",
+  "out": "cards/2026-12/big-hops-switch-2-direct-reel-v1.mp4",
+  "footage": [
+   {
+    "file": "bighops.mp4",
+    "url": "https://video.akamai.steamstatic.com/store_trailers/1221480/1997405006/d1faf556d9a25a9668da4ba4e182a252ac3695f0/1786254529/hls_264_master.m3u8?t=1786255412",
+    "stream": true,
+    "seconds": 56,
+    "start": 0,
+    "own_trailer": true
+   }
+  ],
+  "shots": [
+   [
+    "bighops.mp4",
+    0.8,
+    2.4,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "bighops.mp4",
+    5.6,
+    2.4,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "bighops.mp4",
+    11.6,
+    2.2,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "bighops.mp4",
+    44.0,
+    2.4,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "bighops.mp4",
+    48.6,
+    2.4,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "bighops.mp4",
+    53.2,
+    2.4,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ]
+  ],
+  "lines": [
+   [
+    0,
+    3,
+    [
+     [
+      "بطلها ضفدع يتأرجح بلسانه\nفي لعبة منصات ثلاثية الأبعاد.\nونسخة Switch 2 تدعم اللعب المشترك مع Steam.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ],
+   [
+    4,
+    5,
+    [
+     [
+      "ويحتاج لاعبو Steam حاليًا\nإلى تفعيل فرع crossplay.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    5,
+    "المصدر: Luckshot Games · اللقطات: Steam",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ],
+  "spoken": "بطلها ضفدع يتأرجح بلسانه في لعبة منصات ثلاثية الأبعاد. ونسخة Switch 2 تدعم اللعب المشترك مع Steam. ويحتاج لاعبو Steam حاليًا إلى تفعيل فرع crossplay.",
+  "headline": "لعبة Big Hops Together\nوصلت إلى Switch 2",
+  "label": "رسمي",
+  "chip": "رسمي",
+  "game": "Big Hops Together",
+  "game_short": "Big Hops",
+  "game_key": "big-hops",
+  "game_aliases": [
+   "Big Hops Together",
+   "Big Hops",
+   "BIG HOPS"
+  ],
+  "genre": [
+   "adventure"
+  ],
+  "hook": "لعبة Big Hops\nعلى Switch 2",
+  "hook_short": "لعبة Big Hops\nعلى Switch 2",
+  "opener_hook": "لعبة Big Hops\nعلى Switch 2",
+  "texts": {
+   "instagram": "رسمي: لعبة Big Hops Together وصلت إلى Switch 2 يوم 24 ديسمبر 2026\n\nلعبة منصات ثلاثية الأبعاد من Luckshot Games، مع لعب مشترك كامل مع نسخة Steam. ويحتاج لاعبو Steam حاليًا إلى تفعيل فرع crossplay من خصائص اللعبة.\n\nالمصدر: Luckshot Games\n\n#ألعاب #أخبار_الألعاب #BigHops #Switch2",
+   "x": "رسمي: لعبة Big Hops Together وصلت إلى Switch 2 يوم 24 ديسمبر، مع لعب مشترك مع نسخة Steam. ويحتاج لاعبو Steam حاليًا إلى تفعيل فرع crossplay من خصائص اللعبة.",
+   "reel_x": "رسمي: لعبة Big Hops Together وصلت إلى Switch 2 يوم 24 ديسمبر، مع لعب مشترك مع نسخة Steam. ويحتاج لاعبو Steam حاليًا إلى تفعيل فرع crossplay من خصائص اللعبة.",
+   "threads": "رسمي: لعبة Big Hops Together وصلت إلى Switch 2 يوم 24 ديسمبر، مع لعب مشترك مع نسخة Steam. ويحتاج لاعبو Steam حاليًا إلى تفعيل فرع crossplay من خصائص اللعبة.\n\nالمصدر: Luckshot Games\nhttps://store.steampowered.com/app/1221480/",
+   "reel_threads": "رسمي: لعبة Big Hops Together وصلت إلى Switch 2 يوم 24 ديسمبر، مع لعب مشترك مع نسخة Steam. ويحتاج لاعبو Steam حاليًا إلى تفعيل فرع crossplay من خصائص اللعبة.\n\nالمصدر: Luckshot Games\nhttps://store.steampowered.com/app/1221480/"
+  },
+  "source": "المصدر: Luckshot Games",
+  "date": "2026-12-25",
+  "opener": {
+   "auto": true,
+   "cover_footage": true,
+   "cover_at": [
+    [
+     "bighops.mp4",
+     0.2
+    ]
+   ]
+  },
+  "game_footage": false,
+  "bed_reason": "a launch explainer over short trailer shots; our bed",
+  "reel_check": {
+   "source read and first report noted": "yes",
+   "not already posted (ledger find)": "yes",
+   "angle before lines": "yes",
+   "footage first, official": "yes, Steam",
+   "credit on every clip": "yes",
+   "sound": "our bed",
+   "picture matches the lines": "yes",
+   "no graphic content in any shot": "yes: frame sheet viewed"
+  },
+  "decision_log": {
+   "new": "Big Hops Together out on Switch 2 with crossplay",
+   "cover": "(d) the game's own frog hero, a frame of its official Steam trailer, whole and lit",
+   "beats": "what it is, crossplay, how Steam players join"
+  },
+  "cut_ok": [
+   [
+    "bighops.mp4",
+    0.0,
+    "one stretch of the official trailer"
+   ],
+   [
+    "bighops.mp4",
+    5.6,
+    "one stretch of the official trailer"
+   ],
+   [
+    "bighops.mp4",
+    11.6,
+    "one stretch of the official trailer"
+   ],
+   [
+    "bighops.mp4",
+    44.0,
+    "one stretch of the official trailer"
+   ],
+   [
+    "bighops.mp4",
+    48.6,
+    "one stretch of the official trailer"
+   ],
+   [
+    "bighops.mp4",
+    53.2,
+    "one stretch of the official trailer"
+   ]
+  ],
+  "frame_ok": [
+   [
+    "bighops.mp4",
+    0.0,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "bighops.mp4",
+    5.6,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "bighops.mp4",
+    11.6,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "bighops.mp4",
+    44.0,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "bighops.mp4",
+    48.6,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "bighops.mp4",
+    53.2,
+    "showcase layout shows the whole frame"
+   ]
+  ],
+  "letterbox_ok": [
+   [
+    "bighops.mp4",
+    0.0,
+    "the trailer shown whole"
+   ],
+   [
+    "bighops.mp4",
+    5.6,
+    "the trailer shown whole"
+   ],
+   [
+    "bighops.mp4",
+    11.6,
+    "the trailer shown whole"
+   ],
+   [
+    "bighops.mp4",
+    44.0,
+    "the trailer shown whole"
+   ],
+   [
+    "bighops.mp4",
+    48.6,
+    "the trailer shown whole"
+   ],
+   [
+    "bighops.mp4",
+    53.2,
+    "the trailer shown whole"
+   ]
+  ],
+  "blocked_add": [
+   [
+    "bighops.mp4",
+    56.5,
+    61.5,
+    "end card with an old release date and beta text"
+   ]
+  ],
+  "text_fit": {
+   "fitted": true,
+   "result": "fixed"
+  },
+  "stations": {
+   "text_fit": {
+    "result": "fixed",
+    "at": "2026-12-25T02:26:54Z",
+    "what": "lines 1-3: reading time: two whole clauses share one line"
+   },
+   "sound": {
+    "result": "pass",
+    "at": "2026-12-25T02:26:56Z"
+   },
+   "assets": {
+    "result": "pass",
+    "at": "2026-12-25T02:26:56Z"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "fixed",
+    "at": "2026-12-25T02:26:54Z",
+    "what": "lines 1-3: reading time: two whole clauses share one line",
+    "station": "text_fit"
+   },
+   {
+    "result": "pass",
+    "at": "2026-12-25T02:26:56Z",
+    "station": "sound"
+   },
+   {
+    "result": "pass",
+    "at": "2026-12-25T02:26:56Z",
+    "station": "assets"
+   }
+  ],
+  "sound_station": [
+   {
+    "result": "pass",
+    "what": ""
+   }
+  ],
+  "freshness": {
+   "assets": [
+    {
+     "file": "bighops.mp4",
+     "kind": "video",
+     "date": "2033-04-18",
+     "how": "dated url"
+    }
+   ],
+   "latest_release": "2026-01-12",
+   "actions": [],
+   "secs": 0.2
+  }
+ }
+}
