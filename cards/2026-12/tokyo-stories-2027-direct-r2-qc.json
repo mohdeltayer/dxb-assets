@@ -1,0 +1,72 @@
+{
+ "name": "tokyo-stories-2027-direct-r2",
+ "out": "cards/2026-12/tokyo-stories-2027-direct-r2-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "story file: \"subject_person\" is null or {\"name\", \"role\", \"photo_source\"} with all three filled"
+  },
+  {
+   "stage": "reading",
+   "detail": "lines too fast to read; add related footage or move the line:\n  \"وأضافها أكثر من 100 ألف لقوائم…\" 3.8s of 4.0s"
+  },
+  {
+   "stage": "credit",
+   "detail": "credit ladder step 6 (two lines): «المصدر: مدونة المطورين على Steam‏  ·  ‏25 ديسمبر 2026» -> «المصدر: مدونة المطورين / على Steam‏ · ‏25 ديسمبر 2026» at 40 px"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 1,
+   "step": "frames",
+   "why": "moved to tokyo-stories-2027-direct-r2-trailer.mp4 at 13.79 s (source text: ith entertaint COM entertaint)"
+  }
+ ],
+ "job_to_pass_min": 5.6,
+ "at": "2026-12-25T14:30:28Z",
+ "findings": [],
+ "notes": [
+  "length 12.2 s before the end card (target 12 to 20 s)",
+  "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
+  "render_job: lifeless: {\"score\": 29.5, \"still_share\": 0.466, \"longest_still\": 2.0, \"cuts_per_10s\": 4.79, \"held_under_text\": 0.014, \"secs\": 14.6, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+ ],
+ "autofixed": [],
+ "job_sha": "cd2b0de07dd2b11802a8b9f59ef47b52b1597a43",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 2.13,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": 1.78,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/tokyo-stories-2027-direct-r2-look-1.jpg",
+  "cards/2026-12/tokyo-stories-2027-direct-r2-look-2.jpg",
+  "cards/2026-12/tokyo-stories-2027-direct-r2-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:launch (trailer cut in short pieces with its own music; our bed)",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "pass",
+   "what": ""
+  }
+ },
+ "job_path": "jobs/done/tokyo-stories-2027-direct-r2.json",
+ "stage_minutes": {
+  "queue": 0.02,
+  "setup": 0.13,
+  "fetch": 0.25,
+  "shots": 0.2,
+  "checks": 1.14,
+  "render": 2.04,
+  "after": 0.66,
+  "job": 4.3
+ }
+}
