@@ -1,6 +1,6 @@
 {
  "name": "february-2027-five-games",
- "out": "cards/2026-12/february-2027-five-games-reel-v1.mp4",
+ "out": "cards/2026-12/february-2027-five-games-reel-v2.mp4",
  "verdict": "pass",
  "warnings": [
   {
@@ -29,20 +29,14 @@
   },
   {
    "stage": "pace",
-   "detail": "pace: nothing changes for 4.6 s at 3.8, 4.4 s at 8.6, 5.3 s at 17.5, 5.0 s at 27.2, 5.0 s at 32.5 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
+   "detail": "pace: nothing changes for 4.4 s at 8.1, 5.7 s at 16.9, 4.3 s at 26.9 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
   },
   {
    "stage": "lifeless",
-   "detail": "lifeless score 68.5 (still_share 0.912, longest still 5.1 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
+   "detail": "lifeless score 65.2 (still_share 0.896, longest still 5.3 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
   }
  ],
  "ladder": [
-  {
-   "kind": "text",
-   "slot": "line 2",
-   "step": "a",
-   "why": "3.5 s of 4.1 s: shot 1 lengthened by 0.66 s"
-  },
   {
    "kind": "text",
    "slot": "line 3",
@@ -51,50 +45,31 @@
   },
   {
    "kind": "text",
-   "slot": "line 4",
-   "step": "a",
-   "why": "3.5 s of 3.9 s: shot 3 lengthened by 0.45 s"
-  },
-  {
-   "kind": "text",
    "slot": "line 5",
    "step": "a",
-   "why": "4.3 s of 5.2 s: shot 4 lengthened by 1.0 s"
-  },
-  {
-   "kind": "text",
-   "slot": "line 7",
-   "step": "a",
-   "why": "4.3 s of 4.9 s: shot 6 lengthened by 0.68 s"
+   "why": "4.3 s of 5.1 s: shot 4 lengthened by 0.93 s"
   }
  ],
- "job_to_pass_min": 5.4,
- "at": "2026-12-25T03:28:40Z",
+ "job_to_pass_min": 5.1,
+ "at": "2026-12-25T03:37:59Z",
  "findings": [],
  "notes": [
-  "length 37.5 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
-  "pace: nothing changes for 4.6 s at 3.8, 4.4 s at 8.6, 5.3 s at 17.5, 5.0 s at 27.2, 5.0 s at 32.5 (change every 4 s)",
+  "length 31.2 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "pace: nothing changes for 4.4 s at 8.1, 5.7 s at 16.9, 4.3 s at 26.9 (change every 4 s)",
   "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
-  "render_job: lifeless: {\"score\": 68.5, \"still_share\": 0.912, \"longest_still\": 5.1, \"cuts_per_10s\": 1.5, \"held_under_text\": 0.015, \"secs\": 39.9, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}"
+  "render_job: lifeless: {\"score\": 65.2, \"still_share\": 0.896, \"longest_still\": 5.3, \"cuts_per_10s\": 2.08, \"held_under_text\": 0.015, \"secs\": 33.7, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}"
  ],
  "autofixed": [
   {
    "where": "line 4",
    "rule": "text",
    "what": "a Latin-only line joined to the line before",
-   "before": "وفي اليوم نفسه ستصدر\nMuramasa: Revenant Blades.",
-   "after": "وفي اليوم نفسه ستصدر Muramasa: Revenant Blades."
-  },
-  {
-   "where": "line 4",
-   "rule": "text",
-   "what": "wider than the safe zone at 40 px: rewrapped",
-   "before": "وفي اليوم نفسه ستصدر Muramasa: Revenant Blades.",
-   "after": "وفي اليوم نفسه\nستصدر Muramasa: Revenant Blades."
+   "before": "والثانية لعبة\nMuramasa Revenant Blades.",
+   "after": "والثانية لعبة Muramasa Revenant Blades."
   }
  ],
- "job_sha": "857cd073f28607ad5ae97f54eafcfb395c022f36",
- "dispatches": 2,
+ "job_sha": "24a391adb42a3c52758f9550cea4fd993d01bd6e",
+ "dispatches": 3,
  "source_summary": {
   "min_height": null,
   "max_zoom": 1.78,
@@ -122,18 +97,17 @@
  "stage_minutes": {
   "queue": 0.03,
   "setup": 0.13,
-  "fetch": 0.03,
+  "fetch": 0.02,
   "shots": 0.01,
   "checks": 0.04,
-  "render": 3.93,
-  "after": 0.25,
-  "upload": 0.07,
-  "job": 4.27
+  "render": 3.53,
+  "after": 0.23,
+  "job": 3.85
  },
  "job_after_autofix": {
   "name": "february-2027-five-games",
   "story": "2026-12-25-february-2027-five-games",
-  "out": "cards/2026-12/february-2027-five-games-reel-v1.mp4",
+  "out": "cards/2026-12/february-2027-five-games-reel-v2.mp4",
   "kind_news": "list",
   "template": "list",
   "skin": "house",
@@ -169,7 +143,7 @@
    },
    {
     "file": "fe-metro-a.jpg",
-    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2590240/6256d792823fdce4bc1bc842465e9787474669cc/ss_6256d792823fdce4bc1bc842465e9787474669cc.1920x1080.jpg?t=1796980775",
+    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2590240/876b7a38dd916f1a62585d87fd9900c47980f8b6/ss_876b7a38dd916f1a62585d87fd9900c47980f8b6.1920x1080.jpg?t=1796980775",
     "credit": "صورة رسمية من صفحة اللعبة على Steam",
     "shows": "METRO 2039",
     "game": "METRO 2039",
@@ -177,7 +151,7 @@
    },
    {
     "file": "fe-metro-b.jpg",
-    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2590240/876b7a38dd916f1a62585d87fd9900c47980f8b6/ss_876b7a38dd916f1a62585d87fd9900c47980f8b6.1920x1080.jpg?t=1796980775",
+    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2590240/da29947e3dfd89871abb0524022eafc7850cce4f/ss_da29947e3dfd89871abb0524022eafc7850cce4f.1920x1080.jpg?t=1796980775",
     "credit": "صورة رسمية من صفحة اللعبة على Steam",
     "shows": "METRO 2039",
     "game": "METRO 2039",
@@ -275,9 +249,9 @@
     0,
     [
      [
-      "اثنتان منها تصدران\nيوم 4 فبراير.",
+      "ونبدأ بلعبتين تصدران\nيوم 4 فبراير.",
       {
-       "size": 40
+       "size": 36
       }
      ]
     ]
@@ -287,9 +261,9 @@
     1,
     [
      [
-      "يوم 4 فبراير ستصدر METRO 2039\nمن استوديو 4A Games.",
+      "الأولى هي METRO 2039\nمن استوديو 4A Games.",
       {
-       "size": 40
+       "size": 36
       }
      ]
     ]
@@ -311,9 +285,9 @@
     3,
     [
      [
-      "وفي اليوم نفسه\nستصدر Muramasa: Revenant Blades.",
+      "والثانية لعبة Muramasa Revenant Blades.",
       {
-       "size": 40
+       "size": 36
       }
      ]
     ]
@@ -323,9 +297,9 @@
     4,
     [
      [
-      "ويوم 12 فبراير تعود Lara Croft\nفي Tomb Raider: Legacy of Atlantis.",
+      "ويوم 12 فبراير تعود Lara Croft\nفي Tomb Raider Legacy of Atlantis.",
       {
-       "size": 40
+       "size": 36
       }
      ]
     ]
@@ -347,9 +321,9 @@
     6,
     [
      [
-      "وفي اليوم نفسه تصدر Evercold،\nتوسعة FINAL FANTASY XIV الجديدة.",
+      "وكذلك توسعة Evercold\nللعبة Final Fantasy XIV.",
       {
-       "size": 40
+       "size": 36
       }
      ]
     ]
@@ -366,8 +340,8 @@
     }
    ]
   ],
-  "headline": "خمس ألعاب قادمة\nفي فبراير 2027",
-  "spoken": "اثنتان منها تصدران يوم 4 فبراير. يوم 4 فبراير ستصدر METRO 2039 من استوديو 4A Games. وتأخذك فيها المغامرة إلى موسكو بعد نهاية العالم. وفي اليوم نفسه ستصدر Muramasa: Revenant Blades. ويوم 12 فبراير تعود Lara Croft في Tomb Raider: Legacy of Atlantis. ويوم 23 فبراير ستصدر لعبة الأدوار Fable. وفي اليوم نفسه تصدر Evercold، توسعة FINAL FANTASY XIV الجديدة.",
+  "headline": "أربع ألعاب وتوسعة\nفي فبراير 2027",
+  "spoken": "ونبدأ بلعبتين تصدران يوم 4 فبراير. الأولى هي METRO 2039 من استوديو 4A Games. وتأخذك فيها المغامرة إلى موسكو بعد نهاية العالم. والثانية لعبة Muramasa Revenant Blades. ويوم 12 فبراير تعود Lara Croft في Tomb Raider Legacy of Atlantis. ويوم 23 فبراير ستصدر لعبة الأدوار Fable. وكذلك توسعة Evercold للعبة Final Fantasy XIV.",
   "opener_hook": "ألعاب قادمة\nفي فبراير 2027",
   "hook_short": "ألعاب قادمة\nفي فبراير 2027",
   "game": "ألعاب فبراير",
@@ -385,14 +359,14 @@
   ],
   "lowres_ok": "stills Reel: official Steam store pictures, two per game",
   "texts": {
-   "instagram": "خمس ألعاب قادمة إلى PC عبر Steam في فبراير 2027.\n\n4 فبراير: METRO 2039.\n4 فبراير: Muramasa: Revenant Blades.\n12 فبراير: Tomb Raider: Legacy of Atlantis.\n23 فبراير: Fable.\n23 فبراير: توسعة FINAL FANTASY XIV: Evercold.\n\nالمصدر: صفحات الألعاب على متجر Steam.\n\n#ألعاب #أخبار_الألعاب #PCGaming #Steam",
-   "x": "رسمي: خمس ألعاب قادمة إلى PC عبر Steam في فبراير 2027، منها METRO 2039 يوم 4 فبراير وFable يوم 23 فبراير.",
-   "threads": "رسمي: خمس ألعاب قادمة إلى PC عبر Steam في فبراير 2027، منها METRO 2039 يوم 4 فبراير وFable يوم 23 فبراير.",
-   "reel_x": "في الفيديو: مواعيد خمس ألعاب ستصدر على PC في فبراير 2027، من METRO 2039 إلى توسعة FINAL FANTASY XIV: Evercold.",
-   "reel_threads": "في الفيديو: مواعيد خمس ألعاب ستصدر على PC في فبراير 2027، من METRO 2039 إلى توسعة FINAL FANTASY XIV: Evercold."
+   "instagram": "أربع ألعاب وتوسعة قادمة إلى PC عبر Steam في فبراير 2027.\n\n4 فبراير: METRO 2039.\n4 فبراير: Muramasa: Revenant Blades.\n12 فبراير: Tomb Raider: Legacy of Atlantis.\n23 فبراير: Fable.\n23 فبراير: توسعة FINAL FANTASY XIV: Evercold.\n\nالمصدر: صفحات الألعاب على متجر Steam.\n\n#ألعاب #أخبار_الألعاب #PCGaming #Steam",
+   "x": "رسمي: أربع ألعاب وتوسعة قادمة إلى PC عبر Steam في فبراير 2027، منها METRO 2039 يوم 4 فبراير وFable يوم 23 فبراير.",
+   "threads": "رسمي: أربع ألعاب وتوسعة قادمة إلى PC عبر Steam في فبراير 2027، منها METRO 2039 يوم 4 فبراير وFable يوم 23 فبراير.",
+   "reel_x": "في الفيديو: مواعيد أربع ألعاب وتوسعة على PC في فبراير 2027، من METRO 2039 إلى توسعة FINAL FANTASY XIV: Evercold.",
+   "reel_threads": "في الفيديو: مواعيد أربع ألعاب وتوسعة على PC في فبراير 2027، من METRO 2039 إلى توسعة FINAL FANTASY XIV: Evercold."
   },
   "decision_log": {
-   "new": "the February 2027 dates of five PC games",
+   "new": "the February 2027 dates of four PC games and one expansion",
    "cover": "source d: Tomb Raider Legacy of Atlantis official Steam screenshot, Lara whole and facing the camera",
    "music": "our bed",
    "items": "date order"
@@ -404,7 +378,7 @@
   "stations": {
    "text_fit": {
     "result": "pass",
-    "at": "2026-12-25T03:24:14Z"
+    "at": "2026-12-25T03:33:57Z"
    }
   },
   "stations_log": [
@@ -412,7 +386,16 @@
     "result": "pass",
     "at": "2026-12-25T03:24:14Z",
     "station": "text_fit"
+   },
+   {
+    "result": "pass",
+    "at": "2026-12-25T03:33:57Z",
+    "station": "text_fit"
    }
-  ]
+  ],
+  "rerender": {
+   "reason": "v1 cut the words before the colon from two lines and the cover was a gloved hand",
+   "note": "game names written without the colon; another official Metro picture"
+  }
  }
 }
