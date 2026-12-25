@@ -1,0 +1,83 @@
+{
+ "story": "2026-12-26-stranger-than-heaven-explainer",
+ "state": "sent_back",
+ "rounds": [
+  {
+   "at": "2026-12-25T22:51:50Z",
+   "by": "sth-viewer-3",
+   "file": "cards/2026-12/stranger-than-heaven-explainer-january-15-direct-reel-v3.mp4",
+   "sha": "f01589d4058fe198b121ce660d602612cf540c296f9d1219d3e5a53c232eb722",
+   "cap_hash": "953f028c1eeb7e16f4164873e87ffdc3359a6599a869bcc5c74673396a990150",
+   "believes": [
+    "Stranger Than Heaven releases on 15 January (the captions say 2027).",
+    "It is an action-adventure game from RGG Studio, published by SEGA.",
+    "Its story spans fifty years across five Japanese cities and five eras, starting in 1915 with Makoto Daito.",
+    "Its Steam page does not list Arabic support.",
+    "This is the outlet's own explainer based on Steam, with SEGA footage."
+   ],
+   "faults": [
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "frame 3.0s, 5.5s, 18.0s",
+     "text": "The top of the first subtitle line sits on the bottom edge of the footage",
+     "why": "The layout is tight and the letters touch the video edge. The text stays readable.",
+     "owner": "text_fit"
+    },
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 15.5s",
+     "text": "Two shots cross-fading into a double exposure, with no subtitle",
+     "why": "It looks like a normal transition caught mid-way. It is muddy but not a broken or empty frame.",
+     "owner": "assets"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "cover",
+     "severity": "minor",
+     "where": "cover",
+     "text": "«يوم 15» in a large box, then «يناير Stranger Than Heaven» on a separate line",
+     "why": "The date is split from its month, the month runs into the game name, and no word says this is the release date. The chip and frames clear it up, so it misleads nobody."
+    },
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "cover",
+     "text": "«يناير Stranger Than Heaven» in thin grey",
+     "why": "It is readable but low in emphasis, so the game name is much weaker than «يوم 15» in a small thumbnail."
+    },
+    {
+     "kind": "quantity",
+     "severity": "minor",
+     "where": "frame 3.0s-18.0s",
+     "text": "«تصدر يوم 15 يناير»",
+     "why": "The year 2027 appears nowhere on screen; only the captions give it. It is still the next 15 January, so nothing false is implied."
+    },
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "frame 3.0s-5.5s",
+     "text": "«لعبة أكشن ومغامرة» (also in all captions)",
+     "why": "Steam lists Action, Adventure, RPG. The RPG genre is left out."
+    },
+    {
+     "kind": "broken",
+     "severity": "minor",
+     "where": "frame 3.0s-18.0s",
+     "text": "A faint round '>' mark at the upper left of the dark header",
+     "why": "It looks like a leftover player icon showing through the blurred background. It is barely visible."
+    },
+    {
+     "kind": "caption",
+     "severity": "minor",
+     "where": "x",
+     "text": "The X caption has no source line",
+     "why": "Instagram, Threads and the Reel all credit Steam. X also leaves out the Arabic-support and 1915 points, but it contradicts nothing."
+    }
+   ],
+   "result": "sent_back"
+  }
+ ]
+}
