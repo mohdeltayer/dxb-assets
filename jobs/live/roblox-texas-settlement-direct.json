@@ -84,22 +84,10 @@
   ],
   [
    1,
-   2,
-   [
-    [
-     "وستشدد التحقق من العمر، وتقيّد\nتواصل البالغين مع الأطفال.",
-     {
-      "size": 40
-     }
-    ]
-   ]
-  ],
-  [
-   3,
    3,
    [
     [
-     "وستحدد وقت الشاشة افتراضيًا\nلمن هم دون 13 عامًا.",
+     "وستشدد التحقق من العمر،\nوتقيّد تواصل البالغين مع الأطفال.\nوستحدد وقت الشاشة افتراضيًا لمن هم دون 13 عامًا.",
      {
       "size": 40
      }
@@ -176,5 +164,24 @@
   "sound": "our bed",
   "picture matches the lines": "yes",
   "no graphic content": "yes"
- }
+ },
+ "text_fit": {
+  "fitted": true,
+  "result": "fixed"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fixed",
+   "at": "2026-12-25T00:33:39Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fixed",
+   "at": "2026-12-25T00:33:39Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it",
+   "station": "text_fit"
+  }
+ ]
 }
