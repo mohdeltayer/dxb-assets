@@ -1,0 +1,528 @@
+{
+ "name": "mw4-activision-statement-direct",
+ "out": "cards/2026-12/mw4-activision-statement-direct-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "no ledger search recorded: python3 newsroom/ledger.py find <words> --record 2026-12-25-mw4-activision-statement-growth"
+  },
+  {
+   "stage": "build gate",
+   "detail": "report brief: angle \"why_now\" has 0 words (at least 8): say what the sighting usually means, the precedent and what is not confirmed, or it is not a Reel"
+  },
+  {
+   "stage": "build gate",
+   "detail": "report brief: angle \"what_it_means_here\" has 0 words (at least 8): say what the sighting usually means, the precedent and what is not confirmed, or it is not a Reel"
+  },
+  {
+   "stage": "headline",
+   "detail": "headline cut to two lines at the fixed 76 px: «لعبة Modern Warfare 4\nأكتيفيجن ترد على\nتكهنات المبيعات» -> «لعبة Modern Warfare 4 أكتيفيجن ترد على تكهنات»"
+  },
+  {
+   "stage": "pace",
+   "detail": "pace: nothing changes for 4.5 s at 8.1 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
+  },
+  {
+   "stage": "headline",
+   "detail": "headline cut to two lines at the fixed 76 px: «لعبة Modern Warfare 4\nأكتيفيجن ترد على\nتكهنات المبيعات» -> «لعبة Modern Warfare 4 أكتيفيجن ترد على تكهنات»"
+  },
+  {
+   "stage": "credit",
+   "detail": "credit ladder step 2 (Latin names only): «المصدر: GoNintendo · اللقطات من عرض الموسم الأول» -> «المصدر: GoNintendo · اللقطات: عرض الموسم الأول» at 40 px"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 2,
+   "step": "frames",
+   "why": "moved to mw4-s1.mp4 at 39.01 s (source text: [text])"
+  },
+  {
+   "kind": "picture",
+   "slot": 6,
+   "step": "frames",
+   "why": "moved to mw4-s1.mp4 at 77.0 s (too dark)"
+  },
+  {
+   "kind": "text",
+   "slot": "line 1",
+   "step": "a",
+   "why": "3.8 s of 7.6 s: shot 4 lengthened by 3.87 s"
+  },
+  {
+   "kind": "text",
+   "slot": "line 2",
+   "step": "a",
+   "why": "3.6 s of 4.7 s: shot 6 lengthened by 1.26 s"
+  }
+ ],
+ "job_to_pass_min": 7.7,
+ "at": "2026-12-25T16:38:23Z",
+ "findings": [],
+ "notes": [
+  "length 17.7 s before the end card (target 12 to 20 s)",
+  "pace: nothing changes for 4.5 s at 8.1 (change every 4 s)",
+  "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
+  "render_job: lifeless: {\"score\": 8.5, \"still_share\": 0.079, \"longest_still\": 1.1, \"cuts_per_10s\": 9.41, \"held_under_text\": 0.025, \"secs\": 20.2, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}",
+  "estimate: headline: 3 lines: the live path sets three lines at 60 px (estimate)"
+ ],
+ "autofixed": [
+  {
+   "where": "shot 3",
+   "rule": "subject_cut",
+   "what": "focus [[0.0, 0.5]] to 0.66: the subject stays inside the window",
+   "before": [
+    "mw4-s1.mp4",
+    47.1,
+    1.2,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   "after": [
+    "mw4-s1.mp4",
+    47.1,
+    1.2,
+    0.66
+   ]
+  }
+ ],
+ "job_sha": "a5043d2e6bfbcc324e8ccf029c9d4c0df51bca42",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 0.56,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": 1.78,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/mw4-activision-statement-direct-look-1.jpg",
+  "cards/2026-12/mw4-activision-statement-direct-look-2.jpg",
+  "cards/2026-12/mw4-activision-statement-direct-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:neon_c (the news is a company statement, not a trailer; our bed)",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "pass",
+   "what": ""
+  }
+ },
+ "job_path": "jobs/done/mw4-activision-statement-direct.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.15,
+  "fetch": 0.54,
+  "shots": 0.46,
+  "checks": 1.71,
+  "render": 3.04,
+  "after": 0.75,
+  "job": 6.5
+ },
+ "job_after_autofix": {
+  "story_class": "news",
+  "built_by": "production-2",
+  "render_lane": "server",
+  "theme": "spectacle",
+  "style": "lines",
+  "template": "trailer",
+  "skin": "house",
+  "cut": false,
+  "track": "bed",
+  "jingle": "neon_c",
+  "sound": "neon_c",
+  "layout": "showcase",
+  "showcase_bg": "blur",
+  "showcase_fit": "full",
+  "showcase_rows": 3,
+  "head_size": 76,
+  "story_blocks": true,
+  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+  "max_zoom": 2.0,
+  "kind_news": "industry",
+  "name": "mw4-activision-statement-direct",
+  "story": "2026-12-25-mw4-activision-statement-growth",
+  "footage_source": "steam:4435490",
+  "out": "cards/2026-12/mw4-activision-statement-direct-reel-v1.mp4",
+  "spoken": "انتشرت تكهنات بشأن مبيعات اللعبة. تقول أكتيفيجن إن اللعبة حققت للسلسلة نموًا ملموسًا على أساس سنوي. وتقول إن الموسم الثاني سيأتي بواحدة من أكبر توسعات الخرائط.",
+  "headline": "لعبة Modern Warfare 4\nأكتيفيجن ترد على\nتكهنات المبيعات",
+  "label": "تقرير",
+  "chip": "تقرير",
+  "game": "Call of Duty: Modern Warfare 4",
+  "game_short": "Modern Warfare 4",
+  "game_key": "modern warfare 4",
+  "game_aliases": [
+   "Call of Duty: Modern Warfare 4",
+   "Modern Warfare 4",
+   "MW4"
+  ],
+  "genre": [
+   "shooter"
+  ],
+  "texts": {
+   "instagram": "تقرير: أكتيفيجن ترد على التكهنات بشأن مبيعات Call of Duty: Modern Warfare 4\n\nتقول أكتيفيجن (Activision) في تصريح لموقع IGN إن اللعبة حققت للسلسلة «نموًا ملموسًا على أساس سنوي»، وإن الموسم الثاني سيأتي بواحدة من أكبر توسعات الخرائط حتى الآن.\n\nالمصدر: GoNintendo\n\n#ألعاب #أخبار_الألعاب #CallOfDuty #ModernWarfare4",
+   "x": "تقرير: بعد تكهنات بشأن مبيعات Call of Duty: Modern Warfare 4، تقول أكتيفيجن (Activision) إن اللعبة حققت للسلسلة «نموًا ملموسًا على أساس سنوي».",
+   "reel_x": "تقرير: ماذا قالت أكتيفيجن (Activision) بعد تكهنات المبيعات؟ تتحدث عن «نمو ملموس» للسلسلة، وعن توسعة كبيرة للخرائط في الموسم الثاني من Modern Warfare 4.",
+   "threads": "تقرير: بعد تكهنات بشأن مبيعات Call of Duty: Modern Warfare 4، تقول أكتيفيجن (Activision) إن اللعبة حققت للسلسلة «نموًا ملموسًا على أساس سنوي».\n\nالمصدر: GoNintendo",
+   "reel_threads": "تقرير: ماذا قالت أكتيفيجن (Activision) بعد تكهنات المبيعات؟ تتحدث عن «نمو ملموس» للسلسلة، وعن توسعة كبيرة للخرائط في الموسم الثاني من Modern Warfare 4.\n\nالمصدر: GoNintendo"
+  },
+  "source": "المصدر: GoNintendo",
+  "date": "2026-12-25",
+  "game_footage": false,
+  "bed_reason": "the news is a company statement, not a trailer; our bed",
+  "reel_check": {
+   "source read and first report noted": "yes",
+   "not already posted (ledger find)": "yes: quick post only",
+   "angle before lines": "yes",
+   "footage first, official": "yes, Steam",
+   "credit on every clip": "yes",
+   "sound": "our bed",
+   "picture matches the lines": "yes",
+   "no graphic content in any shot": "yes: segment frames viewed; blood stretches avoided"
+  },
+  "decision_log": {
+   "new": "Activision's statement: year-on-year growth for the series",
+   "cover": "(d) the game's own Steam library art: three soldiers whole",
+   "beats": "the speculation, the statement, Season 2 maps"
+  },
+  "certainty": "reported",
+  "footage": [
+   {
+    "file": "mw4-activision-statement-direct-fresh-dmz-ea.mp4",
+    "steam": 4435490,
+    "trailer": "DMZ EA",
+    "start": 0,
+    "seconds": 120,
+    "published": "2026-10-26"
+   },
+   {
+    "file": "mw4-s1.mp4",
+    "url": "https://video.akamai.steamstatic.com/store_trailers/4435490/1321966348/379a67ee41e67758e2acf9d5f42d2198c362338a/1793908531/hls_264_master.m3u8?t=1793941318",
+    "stream": true,
+    "seconds": 138,
+    "start": 0,
+    "own_trailer": false,
+    "note": "official Steam store Season 1 trailer"
+   },
+   {
+    "file": "mw4-library.jpg",
+    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/c71bc2cb60e440d1a0d2435d0c06c4d4a4050edf/library_capsule_2x.jpg",
+    "kind": "keyart",
+    "subject": true
+   }
+  ],
+  "shots": [
+   [
+    "mw4-s1.mp4",
+    12.8,
+    1.2,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "mw4-s1.mp4",
+    30.8,
+    1.2,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "mw4-s1.mp4",
+    44.0,
+    1.2,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "mw4-s1.mp4",
+    47.1,
+    1.2,
+    0.66
+   ],
+   [
+    "mw4-s1.mp4",
+    24.8,
+    1.0,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "mw4-s1.mp4",
+    71.6,
+    1.8,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "mw4-s1.mp4",
+    82.8,
+    2.4,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ]
+  ],
+  "lines": [
+   [
+    0,
+    4,
+    [
+     [
+      "انتشرت تكهنات بشأن مبيعات اللعبة.\nتقول أكتيفيجن إن اللعبة حققت\nللسلسلة نموًا ملموسًا على أساس سنوي.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ],
+   [
+    5,
+    7,
+    [
+     [
+      "وتقول إن الموسم الثاني سيأتي\nبواحدة من أكبر توسعات الخرائط.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    7,
+    "المصدر: GoNintendo · اللقطات من عرض الموسم الأول",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ],
+  "hook": "لعبة Modern Warfare 4\nأكتيفيجن ترد",
+  "hook_short": "لعبة Modern Warfare 4\nأكتيفيجن ترد",
+  "opener_hook": "لعبة Modern Warfare 4\nأكتيفيجن ترد",
+  "hook_first": {
+   "block": "أكتيفيجن ترد",
+   "line": "على مبيعات Modern Warfare 4"
+  },
+  "opener": {
+   "auto": true,
+   "cover_fixed": true,
+   "cover_at": [
+    [
+     "mw4-library.jpg",
+     0
+    ]
+   ]
+  },
+  "cut_ok": [
+   [
+    "mw4-s1.mp4",
+    12.8,
+    "one stretch of the official trailer"
+   ],
+   [
+    "mw4-s1.mp4",
+    30.8,
+    "one stretch of the official trailer"
+   ],
+   [
+    "mw4-s1.mp4",
+    44.0,
+    "one stretch of the official trailer"
+   ],
+   [
+    "mw4-s1.mp4",
+    47.1,
+    "one stretch of the official trailer"
+   ],
+   [
+    "mw4-s1.mp4",
+    24.8,
+    "one stretch of the official trailer"
+   ],
+   [
+    "mw4-s1.mp4",
+    71.6,
+    "one stretch of the official trailer"
+   ],
+   [
+    "mw4-s1.mp4",
+    82.8,
+    "one stretch of the official trailer"
+   ]
+  ],
+  "frame_ok": [
+   [
+    "mw4-s1.mp4",
+    12.8,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "mw4-s1.mp4",
+    30.8,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "mw4-s1.mp4",
+    44.0,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "mw4-s1.mp4",
+    47.1,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "mw4-s1.mp4",
+    24.8,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "mw4-s1.mp4",
+    71.6,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "mw4-s1.mp4",
+    82.8,
+    "showcase layout shows the whole frame"
+   ]
+  ],
+  "letterbox_ok": [
+   [
+    "mw4-s1.mp4",
+    12.8,
+    "the trailer shown whole"
+   ],
+   [
+    "mw4-s1.mp4",
+    30.8,
+    "the trailer shown whole"
+   ],
+   [
+    "mw4-s1.mp4",
+    44.0,
+    "the trailer shown whole"
+   ],
+   [
+    "mw4-s1.mp4",
+    47.1,
+    "the trailer shown whole"
+   ],
+   [
+    "mw4-s1.mp4",
+    24.8,
+    "the trailer shown whole"
+   ],
+   [
+    "mw4-s1.mp4",
+    71.6,
+    "the trailer shown whole"
+   ],
+   [
+    "mw4-s1.mp4",
+    82.8,
+    "the trailer shown whole"
+   ]
+  ],
+  "text_fit": {
+   "fitted": true,
+   "result": "fixed"
+  },
+  "stations": {
+   "text_fit": {
+    "result": "fixed",
+    "at": "2026-12-25T16:31:43Z",
+    "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it; cover hook: no form fits two lines by the estimate; the cover's own font check d"
+   },
+   "sound": {
+    "result": "pass",
+    "at": "2026-12-25T16:31:45Z"
+   },
+   "assets": {
+    "result": "pass",
+    "at": "2026-12-25T16:31:46Z"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "fixed",
+    "at": "2026-12-25T16:31:43Z",
+    "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it; cover hook: no form fits two lines by the estimate; the cover's own font check d",
+    "station": "text_fit"
+   },
+   {
+    "result": "pass",
+    "at": "2026-12-25T16:31:45Z",
+    "station": "sound"
+   },
+   {
+    "result": "pass",
+    "at": "2026-12-25T16:31:46Z",
+    "station": "assets"
+   }
+  ],
+  "sound_station": [
+   {
+    "result": "pass",
+    "what": ""
+   }
+  ],
+  "distinct_pictures": 0,
+  "freshness": {
+   "assets": [
+    {
+     "file": "mw4-s1.mp4",
+     "kind": "video",
+     "date": "2011-11-22",
+     "how": "dated url"
+    },
+    {
+     "file": "mw4-library.jpg",
+     "kind": "keyart",
+     "date": "2026-05-28",
+     "how": "last-modified"
+    }
+   ],
+   "latest_release": "2026-10-22",
+   "actions": [
+    "newer official trailer first: «DMZ EA» (2026-10-26); older than the release (2026-10-22): mw4-s1.mp4"
+   ],
+   "secs": 0.6
+  }
+ }
+}

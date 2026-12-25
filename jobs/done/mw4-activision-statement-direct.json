@@ -8,8 +8,8 @@
  "skin": "house",
  "cut": false,
  "track": "bed",
- "jingle": "launch",
- "sound": "launch",
+ "jingle": "neon_c",
+ "sound": "neon_c",
  "layout": "showcase",
  "showcase_bg": "blur",
  "showcase_fit": "full",
@@ -24,7 +24,7 @@
  "footage_source": "steam:4435490",
  "out": "cards/2026-12/mw4-activision-statement-direct-reel-v1.mp4",
  "spoken": "انتشرت تكهنات بشأن مبيعات اللعبة. تقول أكتيفيجن إن اللعبة حققت للسلسلة نموًا ملموسًا على أساس سنوي. وتقول إن الموسم الثاني سيأتي بواحدة من أكبر توسعات الخرائط.",
- "headline": "أكتيفيجن ترد على\nتكهنات المبيعات",
+ "headline": "لعبة Modern Warfare 4\nأكتيفيجن ترد على\nتكهنات المبيعات",
  "label": "تقرير",
  "chip": "تقرير",
  "game": "Call of Duty: Modern Warfare 4",
@@ -66,6 +66,14 @@
  },
  "certainty": "reported",
  "footage": [
+  {
+   "file": "mw4-activision-statement-direct-fresh-dmz-ea.mp4",
+   "steam": 4435490,
+   "trailer": "DMZ EA",
+   "start": 0,
+   "seconds": 120,
+   "published": "2026-10-26"
+  },
   {
    "file": "mw4-s1.mp4",
    "url": "https://video.akamai.steamstatic.com/store_trailers/4435490/1321966348/379a67ee41e67758e2acf9d5f42d2198c362338a/1793908531/hls_264_master.m3u8?t=1793941318",
@@ -120,12 +128,7 @@
    "mw4-s1.mp4",
    47.1,
    1.2,
-   [
-    [
-     0.0,
-     0.5
-    ]
-   ]
+   0.66
   ],
   [
    "mw4-s1.mp4",
@@ -164,22 +167,10 @@
  "lines": [
   [
    0,
-   2,
+   4,
    [
     [
-     "انتشرت تكهنات بشأن\nمبيعات اللعبة.",
-     {
-      "size": 40
-     }
-    ]
-   ]
-  ],
-  [
-   2,
-   5,
-   [
-    [
-     "تقول أكتيفيجن إن اللعبة حققت\nللسلسلة نموًا ملموسًا على أساس سنوي.",
+     "انتشرت تكهنات بشأن مبيعات اللعبة.\nتقول أكتيفيجن إن اللعبة حققت\nللسلسلة نموًا ملموسًا على أساس سنوي.",
      {
       "size": 40
      }
@@ -337,5 +328,70 @@
    82.8,
    "the trailer shown whole"
   ]
- ]
+ ],
+ "text_fit": {
+  "fitted": true,
+  "result": "fixed"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fixed",
+   "at": "2026-12-25T16:31:43Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it; cover hook: no form fits two lines by the estimate; the cover's own font check d"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-25T16:31:45Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-25T16:31:46Z"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fixed",
+   "at": "2026-12-25T16:31:43Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it; cover hook: no form fits two lines by the estimate; the cover's own font check d",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-25T16:31:45Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-25T16:31:46Z",
+   "station": "assets"
+  }
+ ],
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "distinct_pictures": 0,
+ "freshness": {
+  "assets": [
+   {
+    "file": "mw4-s1.mp4",
+    "kind": "video",
+    "date": "2011-11-22",
+    "how": "dated url"
+   },
+   {
+    "file": "mw4-library.jpg",
+    "kind": "keyart",
+    "date": "2026-05-28",
+    "how": "last-modified"
+   }
+  ],
+  "latest_release": "2026-10-22",
+  "actions": [
+   "newer official trailer first: «DMZ EA» (2026-10-26); older than the release (2026-10-22): mw4-s1.mp4"
+  ],
+  "secs": 0.6
+ }
 }
