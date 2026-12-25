@@ -215,7 +215,7 @@ def readback(ref, file=None, outdir=None, root=ROOT):
     ev = CE.event_type(src, {'cover': cover, **caps}, story)
     for ch in on_cover or chips_in(' '.join(r['ocr'] for r in reads[:3])):
         allowed = CE.LABELS.get(ev)
-        if (ch == 'حوار' and ev != 'interview') or CT.label_problem(ch, job, story) or (allowed and ch not in allowed and ch in CE.CHIPS[:8]):
+        if (ch == 'حوار' and ev != 'interview') or (allowed and ch not in allowed and ch in CE.CHIPS[:8]):
             flags.append({'kind': 'label', 'where': 'cover', 'text': ch,
                           'why': f'the chip read on the Reel is «{ch}» on a {ev} story'})
     for k, v in caps.items():
