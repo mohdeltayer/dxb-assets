@@ -76,9 +76,8 @@ notice). They wait in the tray and go out grouped by theme, on one card with a p
 ## 7. Weekly pieces
 
 - Famitsu's weekly chart: sent as soon as it passes its checks. No risk card and no 30 minutes when its sales figures
-  are the only flag. Famitsu named, the week's
-  dates stated, the figures exactly as Famitsu prints them. It takes an X place from the reserve and also goes on Threads
-  and, inside the Instagram budget, as a Story. Any other sales story follows the risk check. [24 Dec]
+  are the only flag. Famitsu named, the week's dates stated, the figures exactly as Famitsu prints them. It takes an X
+  place from the reserve and also goes on Threads and, inside the Instagram budget, as a Story. Any other sales story follows the risk check. [24 Dec]
 - **OPEN:** its label. The card of 24 Dec says «تقرير». The colour card of 25 Dec says «أرقام» in green, and the checks
   refuse «تقرير» on numbers.
 - The weekly recap goes out every Saturday evening from 2 January. [rulebook card] **OPEN:** its form, networks and hour

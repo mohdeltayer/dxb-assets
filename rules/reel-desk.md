@@ -86,8 +86,8 @@ your rules block that, write the exact reason. [16, 19 and 20 Dec]
   Built ahead on Saturday, from official footage or art only. The opening names the week and the platform.
   Only the first set (27 Dec) needs a card to Mohammad. [24 Dec]
 - **Famitsu's weekly chart**, Thursdays: scheduled as soon as the copy edit and the viewing pass. No risk card and no
-  30 minutes when its sales figures are the only flag. Famitsu named, the week's dates stated, the figures as printed. Any other sales story follows the risk check.
-  [24 Dec] It is exempt from the spacing rule. [26 Nov and 3 Dec]
+  30 minutes when its sales figures are the only flag. Famitsu named, the week's dates stated, the figures as
+  printed. Any other sales story follows the risk check. [24 Dec] It is exempt from the spacing rule. [26 Nov and 3 Dec]
 - **OPEN:** its label: «تقرير» on the card of 24 Dec, «أرقام» in green under the colour card of 25 Dec.
 - The Arabic player's guide is a weekly spotlight, at most once in any seven days, Saturday 19:30, never a gap filler. [12 Dec]
 
