@@ -14452,17 +14452,27 @@
   "forms": {
    "quick": {
     "slot": "2026-12-25T17:48:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "reel": {
     "slot": "2026-12-25T15:10:00Z",
     "state": "scheduled"
    }
   },
-  "note": "reel scheduled for 2026-12-25T15:10:00Z",
-  "since": "2026-12-25T13:58:36Z",
+  "note": "quick live 2026-12-25T13:48:03Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-25T13:48:03Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-25T13:48:03Z",
+  "quick_at": "2026-12-25T13:48:03Z",
+  "since": "2026-12-25T13:48:03Z",
   "slot": "2026-12-25T15:10:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-25-ff7-revelation-hamaguchi-final-polish": {
   "commission": "reel",
@@ -14529,25 +14539,43 @@
  },
  "2026-12-25-gdd-creator-oony-team-free-dec-31": {
   "commission": "quick",
-  "since": "2026-12-25T14:11:41Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-25T19:35:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-25T19:35:00+04:00 (was: building)",
+  "since": "2026-12-25T14:14:21Z",
+  "slot": "2026-12-25T19:35:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-25-hashino-new-rpg-jrpg-3": {
   "commission": "quick",
   "forms": {
    "quick": {
     "slot": "2026-12-25T18:05:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "reel": {
     "slot": "2026-12-25T14:40:00Z",
     "state": "scheduled"
    }
   },
-  "note": "reel scheduled for 2026-12-25T14:40:00Z",
-  "since": "2026-12-25T13:51:49Z",
+  "note": "quick live 2026-12-25T14:08:50Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-25T14:08:50Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-25T14:08:50Z",
+  "quick_at": "2026-12-25T14:08:50Z",
+  "since": "2026-12-25T14:08:50Z",
   "slot": "2026-12-25T14:40:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-25-heaven-burns-red-final-chapter-march": {
   "commission": "reel",
@@ -14783,13 +14811,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-25T17:38:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-25T17:38:00+04:00 (was: building)",
-  "since": "2026-12-25T13:32:36Z",
+  "note": "quick live 2026-12-25T13:38:04Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-25T13:38:04Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-25T13:38:04Z",
+  "quick_at": "2026-12-25T13:38:04Z",
+  "since": "2026-12-25T13:38:04Z",
   "slot": "2026-12-25T17:38:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-25-path-of-exile-2-free-mystery-box": {
   "commission": "quick",
@@ -14840,13 +14878,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-25T17:30:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-25T17:30:00+04:00 (was: building)",
-  "since": "2026-12-25T13:13:59Z",
+  "note": "quick live 2026-12-25T13:30:22Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-25T13:30:22Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-25T13:30:22Z",
+  "quick_at": "2026-12-25T13:30:22Z",
+  "since": "2026-12-25T13:30:22Z",
   "slot": "2026-12-25T17:30:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-25-pokemon-tcg-pocket-new-year-missions": {
   "commission": "quick",
@@ -14855,8 +14903,16 @@
  },
  "2026-12-25-pokemon-winds-waves-beta-footage-leak": {
   "commission": "quick",
-  "since": "2026-12-25T13:14:00Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-25T18:50:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-25T18:50:00+04:00 (was: building)",
+  "since": "2026-12-25T14:14:21Z",
+  "slot": "2026-12-25T18:50:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-25-re-requiem-kumazawa-leon-scared": {
   "commission": "quick",
@@ -15124,8 +15180,16 @@
  },
  "2026-12-25-tokyo-stories-2027-window": {
   "commission": "quick",
-  "since": "2026-12-25T14:11:41Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-25T19:02:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-25T19:02:00+04:00 (was: building)",
+  "since": "2026-12-25T14:14:21Z",
+  "slot": "2026-12-25T19:02:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-25-tomb-raider-legacy-of-atlantis-explainer": {
   "forms": {
