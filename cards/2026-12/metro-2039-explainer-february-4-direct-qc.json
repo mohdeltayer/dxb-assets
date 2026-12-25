@@ -1,42 +1,30 @@
 {
  "name": "metro-2039-explainer-february-4-direct",
- "out": "cards/2026-12/metro-2039-explainer-february-4-direct-reel-v1.mp4",
+ "out": "cards/2026-12/metro-2039-explainer-february-4-direct-reel-v3.mp4",
  "verdict": "pass",
  "warnings": [
   {
-   "stage": "pace",
-   "detail": "pace: nothing changes for 4.1 s at 9.3 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
-  },
-  {
    "stage": "lifeless",
-   "detail": "lifeless score 59.6 (still_share 0.758, longest still 3.9 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
+   "detail": "lifeless score 59.5 (still_share 0.839, longest still 2.4 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
   }
  ],
- "ladder": [
-  {
-   "kind": "picture",
-   "slot": 0,
-   "step": "frames",
-   "why": "moved to metro-2039-explainer-february-4-direct-fresh-metro-2039-pre-order-trailer.mp4 at 2.03 s (soft or blurred (2.3); too dark)"
-  }
- ],
- "job_to_pass_min": 5.8,
- "at": "2026-12-25T04:26:40Z",
+ "ladder": [],
+ "job_to_pass_min": 3.6,
+ "at": "2026-12-25T04:37:57Z",
  "findings": [],
  "notes": [
-  "length 18.3 s before the end card (target 12 to 20 s)",
-  "pace: nothing changes for 4.1 s at 9.3 (change every 4 s)",
+  "length 16.2 s before the end card (target 12 to 20 s)",
   "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
-  "render_job: lifeless: {\"score\": 59.6, \"still_share\": 0.758, \"longest_still\": 3.9, \"cuts_per_10s\": 0.97, \"held_under_text\": 0.0, \"secs\": 20.7, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}"
+  "render_job: lifeless: {\"score\": 59.5, \"still_share\": 0.839, \"longest_still\": 2.4, \"cuts_per_10s\": 0.54, \"held_under_text\": 0.0, \"secs\": 18.6, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}"
  ],
  "autofixed": [],
- "job_sha": "63ef508c757d7c9474e5096194a572b461f41aa3",
- "dispatches": 2,
+ "job_sha": "97cc0a4dc69389a458ab85a52ff4748512712409",
+ "dispatches": 3,
  "source_summary": {
-  "min_height": 1080,
+  "min_height": null,
   "max_zoom": 1.78,
   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
-  "max_fill_zoom": 1.78,
+  "max_fill_zoom": null,
   "lowbit_shots": 0
  },
  "quality": "base",
@@ -58,13 +46,12 @@
  "job_path": "jobs/done/metro-2039-explainer-february-4-direct.json",
  "stage_minutes": {
   "queue": 0.03,
-  "setup": 0.12,
-  "fetch": 0.33,
-  "shots": 0.15,
-  "checks": 0.59,
-  "render": 2.87,
-  "after": 0.25,
-  "upload": 0.07,
-  "job": 4.2
+  "setup": 0.1,
+  "fetch": 0.03,
+  "shots": 0.01,
+  "checks": 0.02,
+  "render": 1.97,
+  "after": 0.15,
+  "job": 2.2
  }
 }
