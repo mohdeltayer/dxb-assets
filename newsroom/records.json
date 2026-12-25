@@ -14453,11 +14453,15 @@
    "quick": {
     "slot": "2026-12-25T17:48:00+04:00",
     "state": "scheduled"
+   },
+   "reel": {
+    "slot": "2026-12-25T15:10:00Z",
+    "state": "scheduled"
    }
   },
-  "note": "quick scheduled for 2026-12-25T17:48:00+04:00 (was: building)",
-  "since": "2026-12-25T13:14:00Z",
-  "slot": "2026-12-25T17:48:00+04:00",
+  "note": "reel scheduled for 2026-12-25T15:10:00Z",
+  "since": "2026-12-25T13:58:36Z",
+  "slot": "2026-12-25T15:10:00Z",
   "state": "scheduled"
  },
  "2026-12-25-ff7-revelation-hamaguchi-final-polish": {
@@ -14476,11 +14480,11 @@
   "published": [
    {
     "kind": "reel",
-    "published_at": "2026-12-25T13:01:54Z"
+    "published_at": "2026-12-25T13:58:50Z"
    }
   ],
-  "published_at": "2026-12-25T13:01:54Z",
-  "reel_at": "2026-12-25T13:01:54Z",
+  "published_at": "2026-12-25T13:58:50Z",
+  "reel_at": "2026-12-25T13:58:50Z",
   "replaced_by": "2026-12-25-ff7-revelation-hamaguchi-final-polish-r2",
   "since": "2026-12-25T11:45:00Z",
   "slot": "2026-12-25T14:50:00+04:00",
@@ -14672,12 +14676,12 @@
    },
    {
     "kind": "reel",
-    "published_at": "2026-12-25T12:50:06Z"
+    "published_at": "2026-12-25T13:58:50Z"
    }
   ],
   "published_at": "2026-12-25T10:25:01Z",
   "quick_at": "2026-12-25T10:25:01Z",
-  "reel_at": "2026-12-25T12:50:06Z",
+  "reel_at": "2026-12-25T13:58:50Z",
   "since": "2026-12-25T11:15:37Z",
   "slot": "2026-12-25T11:15:00Z",
   "state": "published",
@@ -14752,13 +14756,22 @@
   "forms": {
    "reel": {
     "slot": "2026-12-25T13:40:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-25T13:40:00Z",
-  "since": "2026-12-25T10:17:58Z",
+  "note": "reel live 2026-12-25T13:40:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-25T13:58:50Z"
+   }
+  ],
+  "published_at": "2026-12-25T13:58:50Z",
+  "reel_at": "2026-12-25T13:58:50Z",
+  "since": "2026-12-25T13:40:00Z",
   "slot": "2026-12-25T13:40:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-25-nintendo-land-soundtrack-nintendo-music": {
   "commission": "quick",
