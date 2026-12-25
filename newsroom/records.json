@@ -14363,6 +14363,10 @@
    "quick": {
     "slot": "2026-12-25T20:58:00+04:00",
     "state": "published"
+   },
+   "reel": {
+    "slot": "2026-12-26T00:30:00Z",
+    "state": "scheduled"
    }
   },
   "note": "quick live 2026-12-25T16:58:00Z (was: scheduled)",
@@ -14550,13 +14554,22 @@
   "forms": {
    "reel": {
     "slot": "2026-12-25T21:30:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-25T21:30:00Z",
-  "since": "2026-12-25T21:17:37Z",
+  "note": "reel live 2026-12-25T21:30:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-25T21:37:01Z"
+   }
+  ],
+  "published_at": "2026-12-25T21:37:01Z",
+  "reel_at": "2026-12-25T21:37:01Z",
+  "since": "2026-12-25T21:30:00Z",
   "slot": "2026-12-25T21:30:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-25-fable-fulton-players-break-systems": {
   "commission": "reel",
