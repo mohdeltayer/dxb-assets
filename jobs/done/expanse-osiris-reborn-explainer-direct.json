@@ -6,8 +6,8 @@
  "skin": "house",
  "cut": false,
  "track": "bed",
- "jingle": "launch",
- "sound": "launch",
+ "jingle": "neon",
+ "sound": "neon",
  "layout": "showcase",
  "showcase_bg": "blur",
  "showcase_fit": "full",
@@ -103,25 +103,25 @@
    "expanse-osiris-reborn-explainer-direct-trailer.mp4",
    63.0,
    4.3,
-   0.0
+   0.16
   ],
   [
    "expanse-osiris-reborn-explainer-direct-trailer.mp4",
    12.0,
    3.8,
-   0.0
+   0.5
   ],
   [
    "expanse-osiris-reborn-explainer-direct-trailer.mp4",
    18.0,
-   3.8,
+   2.0,
    0.0
   ],
   [
    "expanse-osiris-reborn-explainer-direct-trailer.mp4",
    81.0,
    4.9,
-   0.0
+   0.11
   ],
   [
    "expanse-osiris-reborn-explainer-direct-trailer.mp4",
@@ -326,5 +326,53 @@
    36.0,
    "the trailer shown whole"
   ]
- ]
+ ],
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "stations": {
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-26T12:28:15Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-26T12:28:15Z"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "pass",
+   "at": "2026-12-26T12:28:15Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-26T12:28:15Z",
+   "station": "assets"
+  }
+ ],
+ "distinct_pictures": 0,
+ "freshness": {
+  "assets": [
+   {
+    "file": "expanse-osiris-reborn-explainer-direct-trailer.mp4",
+    "kind": "video",
+    "date": "2033-11-24",
+    "how": "dated url"
+   },
+   {
+    "file": "expanse-osiris-reborn-explainer-direct-cover.jpg",
+    "kind": "keyart",
+    "date": null,
+    "how": "unknown"
+   }
+  ],
+  "latest_release": null,
+  "actions": [],
+  "secs": 0.0
+ }
 }
