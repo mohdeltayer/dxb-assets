@@ -44,7 +44,7 @@
  "lines": [
   [
    0,
-   2,
+   3,
    [
     [
      "يقول إيجي أونوما، منتج سلسلة Zelda،\nإنه يفكر منذ الآن في استغلال قدرات الجهاز\nأكثر في الألعاب القادمة.",
@@ -55,11 +55,11 @@
    ]
   ],
   [
-   3,
+   4,
    5,
    [
     [
-     "ولم يذكر مشروعًا محددًا.\nوجاء كلامه في حوار مع صحيفة\nLe Figaro الفرنسية.",
+     "ولم يذكر مشروعًا محددًا. وجاء كلامه\nفي حوار مع صحيفة Le Figaro الفرنسية.",
      {
       "size": 40
      }
@@ -72,7 +72,7 @@
    "aonuma-switch-2-potential-direct-trailer.mp4",
    47.0,
    2.8,
-   0.0
+   0.27
   ],
   [
    "aonuma-switch-2-potential-direct-trailer.mp4",
@@ -95,13 +95,13 @@
   [
    "aonuma-switch-2-potential-direct-trailer.mp4",
    81.0,
-   2.8,
+   1.5,
    0.0
   ],
   [
    "aonuma-switch-2-potential-direct-trailer.mp4",
    84.2,
-   2.8,
+   2.1,
    0.0
   ]
  ],
@@ -117,7 +117,7 @@
   ]
  ],
  "spoken": "يقول إيجي أونوما، منتج سلسلة Zelda، إنه يفكر منذ الآن في استغلال قدرات الجهاز أكثر في الألعاب القادمة. ولم يذكر مشروعًا محددًا. وجاء كلامه في حوار مع صحيفة Le Figaro الفرنسية.",
- "headline": "أونوما: إمكانات Switch 2\nلم تُستغل بعد",
+ "headline": "لعبة Zelda\nأونوما: إمكانات Switch 2\nلم تُستغل بعد",
  "label": "حوار",
  "chip": "حوار",
  "game": "The Legend of Zelda",
@@ -272,5 +272,68 @@
    84.2,
    "the trailer shown whole"
   ]
- ]
+ ],
+ "text_fit": {
+  "fitted": true,
+  "result": "fixed"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fixed",
+   "at": "2026-12-26T04:21:49Z",
+   "what": "lines 1-2: reading time: a line is still short of its shots; the render lengthens the shot under it"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-26T04:21:51Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-26T04:21:52Z"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fixed",
+   "at": "2026-12-26T04:21:49Z",
+   "what": "lines 1-2: reading time: a line is still short of its shots; the render lengthens the shot under it",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-26T04:21:51Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-26T04:21:52Z",
+   "station": "assets"
+  }
+ ],
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "distinct_pictures": 0,
+ "freshness": {
+  "assets": [
+   {
+    "file": "aonuma-switch-2-potential-direct-trailer.mp4",
+    "kind": "video",
+    "date": "2026-10-14",
+    "how": "last-modified"
+   },
+   {
+    "file": "aonuma-switch-2-potential-direct-cover.jpg",
+    "kind": "keyart",
+    "date": null,
+    "how": "unknown"
+   }
+  ],
+  "latest_release": null,
+  "actions": [],
+  "secs": 0.3
+ }
 }
