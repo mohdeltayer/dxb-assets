@@ -16016,6 +16016,11 @@
   "slot": "2026-12-26T11:22:00+04:00",
   "state": "published"
  },
+ "2026-12-26-hotline-miami-collection-switch-sale": {
+  "commission": "quick",
+  "since": "2026-12-26T10:10:27Z",
+  "state": "building"
+ },
  "2026-12-26-mega-man-dual-override-explainer": {
   "forms": {
    "reel": {
@@ -16064,6 +16069,11 @@
   "since": "2026-12-25T23:10:57Z",
   "state": "building"
  },
+ "2026-12-26-moon-sweepers-2-million-copies": {
+  "commission": "quick",
+  "since": "2026-12-26T10:10:27Z",
+  "state": "building"
+ },
  "2026-12-26-paranormasight-file444-free-arg": {
   "commission": "quick",
   "forms": {
@@ -16102,17 +16112,27 @@
   "forms": {
    "quick": {
     "slot": "2026-12-26T13:25:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "reel": {
     "slot": "2026-12-26T10:20:00Z",
     "state": "scheduled"
    }
   },
-  "note": "reel scheduled for 2026-12-26T10:20:00Z",
-  "since": "2026-12-26T09:35:40Z",
+  "note": "quick live 2026-12-26T09:25:15Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-26T09:25:15Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-26T09:25:15Z",
+  "quick_at": "2026-12-26T09:25:15Z",
+  "since": "2026-12-26T09:25:15Z",
   "slot": "2026-12-26T10:20:00Z",
-  "state": "scheduled"
+  "state": "quick_out"
  },
  "2026-12-26-sega-holiday-sale-switch": {
   "commission": "quick",
