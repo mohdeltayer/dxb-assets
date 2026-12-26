@@ -430569,5 +430569,214 @@
   "sound": "bed:neon (news story, our bed)",
   "footage": true,
   "upload_secs": 3.0
+ },
+ {
+  "name": "mhs3-explainer-direct-reel-v2.mp4",
+  "profile": "standard",
+  "at": "2026-12-26T18:47Z",
+  "stages": {
+   "checks": 4.7,
+   "montage": 30.5,
+   "text": 35.0,
+   "audio": 0.6,
+   "outro": 16.4
+  },
+  "total": 87.2,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-26T18:45Z",
+  "finished_at": "2026-12-26T18:47Z",
+  "render_min": 1.45,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "mhs3-pv4.mp4",
+    "start": 25.7,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.42,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 1,
+    "file": "mhs3-pv5.mp4",
+    "start": 50.2,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.62,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "mhs3-pv2.mp4",
+    "start": 117.1,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.6,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "mhs3-pv5.mp4",
+    "start": 53.6,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.62,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 4,
+    "file": "mhs3-pv5.mp4",
+    "start": 57.6,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.62,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 5,
+    "file": "mhs3-pv5.mp4",
+    "start": 77.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.62,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 6,
+    "file": "mhs3-pv2.mp4",
+    "start": 23.9,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.6,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 7,
+    "file": "mhs3-pv5.mp4",
+    "start": 93.9,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.62,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 0.56,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 1.78,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "hook-first (named by the job: mhs3-cover.jpg)",
+  "cover_rung": "hook-first: named picture",
+  "cover_art": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/31b2c34bb9c93597d57e992d236abbb1427be4f4/live/2026-12-26/mhs3-cover.jpg",
+  "cover_rule4": "hook-first checks: perhaps a face",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -18.87,
+   "input_tp": -5.84,
+   "gain_db": 4.84,
+   "target": -14.0,
+   "card_untouched_from": 22.5,
+   "result": "fixed",
+   "what": "body -18.9 LUFS, -5.8 dBTP: one gain of +4.84 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 13.5,
+   "still_share": 0.129,
+   "longest_still": 1.8,
+   "cuts_per_10s": 7.14,
+   "held_under_text": 0.013,
+   "secs": 22.4,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 42.3,
+   "shots": 39.1,
+   "checks": 80.1,
+   "render": 169.8,
+   "after": 43.9
+  },
+  "softgate": {
+   "warnings": 8,
+   "ladder": [
+    {
+     "kind": "text",
+     "slot": "reel",
+     "step": "a",
+     "why": "soft shade under line group(s) [0]: bright footage behind them"
+    },
+    {
+     "kind": "text",
+     "slot": "line 1",
+     "step": "a",
+     "why": "5.1 s of 5.4 s: shot 2 lengthened by 0.36 s"
+    },
+    {
+     "kind": "text",
+     "slot": "line 2",
+     "step": "a",
+     "why": "6.9 s of 8.8 s: shot 7 lengthened by 1.94 s"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 376,
+  "queue_wait_secs": 2,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1371,
+  "peak_mem_mb": 2769,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 111233,
+  "peak_disk_mb": 112918,
+  "min_disk_free_mb": 133189,
+  "setup_min": 0.12,
+  "story": "mhs3-explainer-direct",
+  "job_sha": "219bd0c0084a751b5b5eff2ebb91ba17daf0274d",
+  "dispatches": 2,
+  "sound": "bed:neon (news story, our bed)",
+  "footage": true,
+  "upload_secs": 3.0
  }
 ]
