@@ -6,7 +6,10 @@
  "template": "trailer",
  "skin": "house",
  "cut": false,
- "track": "bed",
+ "track": [
+  "mem-t1.mp4",
+  23.9
+ ],
  "layout": "showcase",
  "showcase_bg": "blur",
  "showcase_fit": "full",
@@ -227,7 +230,6 @@
   ]
  },
  "game_footage": false,
- "bed_reason": "offer news, our bed",
  "reel_check": {
   "source read and first report noted": "yes: Game*Spark, Steam page",
   "not already posted (ledger find)": "yes: quick post on X and Threads only; no Reel",
@@ -375,5 +377,9 @@
    "memoria-cover.jpg",
    0
   ]
- ]
+ ],
+ "angle": {
+  "why_now": "متجر GOG يقدم اللعبة مجانًا ضمن تخفيضات الشتاء، والعرض ينتهي يوم 28 ديسمبر.",
+  "what_it_means_here": "من يضيفها قبل الموعد يحتفظ بنسخة دائمة دون دفع، ولا ترجمة عربية فيها بحسب صفحة المتجر."
+ }
 }
