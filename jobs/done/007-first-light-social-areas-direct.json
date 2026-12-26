@@ -22,7 +22,7 @@
  "name": "007-first-light-social-areas-direct",
  "story": "2026-12-26-007-first-light-social-areas-revamp",
  "footage_source": "https://store.steampowered.com/app/3768760/",
- "out": "cards/2026-12/007-first-light-social-areas-direct-reel-v2.mp4",
+ "out": "cards/2026-12/007-first-light-social-areas-direct-reel-v3.mp4",
  "footage": [
   {
    "file": "007-first-light-gameplay.mp4",
@@ -143,11 +143,11 @@
   ]
  ],
  "spoken": "يقول مدير أسلوب اللعب إن المقاطع الاجتماعية ظهرت باهتة في الاختبارات. فأعاد الفريق صياغتها، وأراد تحديين على الأقل في كل موقف. ولا يرى المدير أنهم بلغوا الغاية تمامًا.",
- "headline": "لعبة 007\nإعادة عمل كبيرة قبل\nإصدار لعبة First Light",
+ "headline": "إعادة صياغة مقاطع First Light\nقبل صدورها",
  "label": "حوار",
  "chip": "حوار",
  "game": "007 First Light",
- "game_short": "007",
+ "game_short": "First Light",
  "game_aliases": [
   "007 First Light",
   "007",
@@ -345,8 +345,8 @@
   "secs": 0.0
  },
  "rerender": {
-  "reason": "headline order",
-  "note": "007 First Light drew as First Light 007 in the right-to-left headline; headline reworded"
+  "reason": "broken headline",
+  "note": "the server prefixed the short name 007 to the headline and split the title; headline carries First Light itself"
  },
  "text_fit": {
   "fitted": true,
@@ -355,13 +355,13 @@
  "stations": {
   "text_fit": {
    "result": "pass",
-   "at": "2026-12-26T17:34:10Z"
+   "at": "2026-12-26T17:50:39Z"
   }
  },
  "stations_log": [
   {
    "result": "pass",
-   "at": "2026-12-26T17:34:10Z",
+   "at": "2026-12-26T17:50:39Z",
    "station": "text_fit"
   }
  ]

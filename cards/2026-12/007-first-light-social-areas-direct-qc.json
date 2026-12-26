@@ -1,6 +1,6 @@
 {
  "name": "007-first-light-social-areas-direct",
- "out": "cards/2026-12/007-first-light-social-areas-direct-reel-v2.mp4",
+ "out": "cards/2026-12/007-first-light-social-areas-direct-reel-v3.mp4",
  "verdict": "pass",
  "warnings": [
   {
@@ -20,8 +20,16 @@
    "detail": "blocky smear in the source: 007-first-light-gameplay.mp4 24.42 to 24.72 s (peak 21.3); 007-first-light-gameplay.mp4 20.95 to 21.85 s (peak 30.1)"
   },
   {
+   "stage": "headline",
+   "detail": "headline cut to two lines at the fixed 76 px: «إعادة صياغة مقاطع First Light\nقبل صدورها» -> «إعادة صياغة مقاطع First Light»"
+  },
+  {
+   "stage": "headline",
+   "detail": "headline cut to two lines at the fixed 76 px: «إعادة صياغة مقاطع First Light\nقبل صدورها» -> «إعادة صياغة مقاطع First Light»"
+  },
+  {
    "stage": "smear",
-   "detail": "ValueError: /home/runner/actions-runner/_work/dxb-assets/dxb-assets/cards/2026-12/007-first-light-social-areas-direct-reel-v2.mp4: blocky smear at 5.43 to 5.77 s (peak 16.9), 16.60 to 17.30 s (peak 26.8); look at the frames, then re-fetch the source or pass block_ok=[[t0, t1, reason]]"
+   "detail": "ValueError: /home/runner/actions-runner/_work/dxb-assets/dxb-assets/cards/2026-12/007-first-light-social-areas-direct-reel-v3.mp4: blocky smear at 5.43 to 5.73 s (peak 17.3), 16.60 to 17.30 s (peak 26.7); look at the frames, then re-fetch the source or pass block_ok=[[t0, t1, reason]]"
   }
  ],
  "ladder": [
@@ -38,26 +46,26 @@
    "why": "6.1 s of 7.4 s: shot 6 lengthened by 1.4 s"
   }
  ],
- "job_to_pass_min": 5.8,
- "at": "2026-12-26T17:38:54Z",
+ "job_to_pass_min": 5.7,
+ "at": "2026-12-26T17:55:17Z",
  "findings": [],
  "notes": [
   "length 15.7 s before the end card (target 12 to 20 s)",
   "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
-  "render_job: lifeless: {\"score\": 12.6, \"still_share\": 0.116, \"longest_still\": 1.7, \"cuts_per_10s\": 4.42, \"held_under_text\": 0.022, \"secs\": 18.1, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}",
-  "estimate: headline: 3 lines: the live path sets three lines at 60 px (estimate)"
+  "render_job: lifeless: {\"score\": 12.1, \"still_share\": 0.105, \"longest_still\": 1.7, \"cuts_per_10s\": 4.97, \"held_under_text\": 0.022, \"secs\": 18.1, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}",
+  "estimate: headline: 29 characters on one line with a Latin name: about 22 fit; cut or rebreak (estimate; the server font check is final)"
  ],
  "autofixed": [
   {
    "where": "headline",
    "rule": "text",
-   "what": "game name put in the headline",
-   "before": "إعادة عمل كبيرة قبل\nإصدار لعبة First Light",
-   "after": "لعبة 007\nإعادة عمل كبيرة قبل\nإصدار لعبة First Light"
+   "what": "rewrapped: the line break moved so the line opens on an Arabic word",
+   "before": "إعادة صياغة مقاطع\nFirst Light قبل صدورها",
+   "after": "إعادة صياغة مقاطع First Light\nقبل صدورها"
   }
  ],
- "job_sha": "a2633f33ac2f8822b7fb908f82d32516448437e1",
- "dispatches": 3,
+ "job_sha": "155d5b60c17b83aad763806bdad5154d1cd86b0f",
+ "dispatches": 4,
  "source_summary": {
   "min_height": 1080,
   "max_zoom": 0.56,
@@ -83,15 +91,14 @@
  },
  "job_path": "jobs/done/007-first-light-social-areas-direct.json",
  "stage_minutes": {
-  "queue": 0.03,
+  "queue": 0.02,
   "setup": 0.12,
   "fetch": 0.15,
   "shots": 0.19,
-  "checks": 1.03,
-  "render": 2.57,
+  "checks": 1.0,
+  "render": 2.49,
   "after": 0.64,
-  "upload": 0.07,
-  "job": 4.6
+  "job": 4.48
  },
  "job_after_autofix": {
   "story_class": "news",
@@ -117,7 +124,7 @@
   "name": "007-first-light-social-areas-direct",
   "story": "2026-12-26-007-first-light-social-areas-revamp",
   "footage_source": "https://store.steampowered.com/app/3768760/",
-  "out": "cards/2026-12/007-first-light-social-areas-direct-reel-v2.mp4",
+  "out": "cards/2026-12/007-first-light-social-areas-direct-reel-v3.mp4",
   "footage": [
    {
     "file": "007-first-light-gameplay.mp4",
@@ -238,11 +245,11 @@
    ]
   ],
   "spoken": "يقول مدير أسلوب اللعب إن المقاطع الاجتماعية ظهرت باهتة في الاختبارات. فأعاد الفريق صياغتها، وأراد تحديين على الأقل في كل موقف. ولا يرى المدير أنهم بلغوا الغاية تمامًا.",
-  "headline": "لعبة 007\nإعادة عمل كبيرة قبل\nإصدار لعبة First Light",
+  "headline": "إعادة صياغة مقاطع First Light\nقبل صدورها",
   "label": "حوار",
   "chip": "حوار",
   "game": "007 First Light",
-  "game_short": "007",
+  "game_short": "First Light",
   "game_aliases": [
    "007 First Light",
    "007",
@@ -440,8 +447,8 @@
    "secs": 0.0
   },
   "rerender": {
-   "reason": "headline order",
-   "note": "007 First Light drew as First Light 007 in the right-to-left headline; headline reworded"
+   "reason": "broken headline",
+   "note": "the server prefixed the short name 007 to the headline and split the title; headline carries First Light itself"
   },
   "text_fit": {
    "fitted": true,
@@ -450,13 +457,13 @@
   "stations": {
    "text_fit": {
     "result": "pass",
-    "at": "2026-12-26T17:34:10Z"
+    "at": "2026-12-26T17:50:39Z"
    }
   },
   "stations_log": [
    {
     "result": "pass",
-    "at": "2026-12-26T17:34:10Z",
+    "at": "2026-12-26T17:50:39Z",
     "station": "text_fit"
    }
   ]
