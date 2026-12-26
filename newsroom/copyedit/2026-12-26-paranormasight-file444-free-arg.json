@@ -28,14 +28,46 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-26T01:41:23Z",
+   "by": "a828439e6247c6d53",
+   "hash_read": "e43a689872406eae4f70b8dbc4904bf924ab08eefc1a21eebe57c91b7f24c23f",
+   "claims": 8,
+   "mechanical_fixed": [
+    {
+     "field": "line2",
+     "from": "وتقدم المحققة",
+     "to": "وتظهر فيها المحققة"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "grammar",
+     "field": "spoken",
+     "text": "وتقدم المحققة",
+     "why": "Same ambiguous subject as line2. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "وتظهر فيها المحققة"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-26T01:41:49Z",
+   "by": "a45f6633c0e2b27b7",
+   "hash_read": "e43a689872406eae4f70b8dbc4904bf924ab08eefc1a21eebe57c91b7f24c23f",
+   "claims": 10,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
+ "event": "other",
  "approval": {
-  "id": "ce-75b3be1df5a0",
-  "hash": "75b3be1df5a0ffae3a4f65d2d523d9132a5614e70443d5451de5543ed78f04cc",
-  "at": "2026-12-26T01:38:26Z",
-  "by": "acb2f2fc75cbc515e",
-  "round": 3
- },
- "event": "other"
+  "id": "ce-e43a68987240",
+  "hash": "e43a689872406eae4f70b8dbc4904bf924ab08eefc1a21eebe57c91b7f24c23f",
+  "at": "2026-12-26T01:41:49Z",
+  "by": "a45f6633c0e2b27b7",
+  "round": 5
+ }
 }

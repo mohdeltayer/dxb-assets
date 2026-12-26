@@ -29,53 +29,55 @@
    "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/aef736982d368b67f704e274ca4c6d8ec5092465/live/2026-12-26/pm444-art.jpg"
   },
   {
-   "file": "pm444-banner.jpg",
-   "repo": "live/2026-12-26/pm444-banner.jpg",
-   "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/aef736982d368b67f704e274ca4c6d8ec5092465/live/2026-12-26/pm444-banner.jpg"
-  },
-  {
-   "file": "pm444-detail.jpg",
-   "repo": "live/2026-12-26/pm444-detail.jpg",
-   "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/aef736982d368b67f704e274ca4c6d8ec5092465/live/2026-12-26/pm444-detail.jpg"
-  },
-  {
    "file": "pm444-cover.jpg",
    "repo": "live/2026-12-26/pm444-cover.jpg",
    "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/aef736982d368b67f704e274ca4c6d8ec5092465/live/2026-12-26/pm444-cover.jpg",
    "kind": "keyart",
    "subject": true,
    "note": "the official FILE444 key visual, cropped above its logo"
+  },
+  {
+   "file": "pm444-site.jpg",
+   "repo": "live/2026-12-26/pm444-site.jpg",
+   "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/99849d4e33d12134980e9d47a280dde4e4587d3b/live/2026-12-26/pm444-site.jpg",
+   "note": "official FILE444 image from the Square Enix press release"
+  },
+  {
+   "file": "pm444-erio.jpg",
+   "repo": "live/2026-12-26/pm444-erio.jpg",
+   "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/99849d4e33d12134980e9d47a280dde4e4587d3b/live/2026-12-26/pm444-erio.jpg",
+   "note": "official FILE444 image from the Square Enix press release"
+  },
+  {
+   "file": "pm444-guide.jpg",
+   "repo": "live/2026-12-26/pm444-guide.jpg",
+   "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/99849d4e33d12134980e9d47a280dde4e4587d3b/live/2026-12-26/pm444-guide.jpg",
+   "note": "official FILE444 image from the Square Enix press release"
   }
  ],
  "shots": [
   [
    "pm444-art.jpg",
    0,
-   3.2,
+   3.0,
    0.5
   ],
   [
-   "pm444-banner.jpg",
+   "pm444-site.jpg",
    0,
    3.0,
-   0.45
-  ],
-  [
-   "pm444-detail.jpg",
-   0,
-   3.2,
    0.5
   ],
   [
-   "pm444-banner.jpg",
+   "pm444-erio.jpg",
    0,
-   3.0,
-   0.55
+   3.6,
+   0.5
   ],
   [
-   "pm444-art.jpg",
+   "pm444-guide.jpg",
    0,
-   3.2,
+   3.6,
    0.5
   ]
  ],
@@ -94,10 +96,10 @@
   ],
   [
    2,
-   3,
+   2,
    [
     [
-     "وتقدم المحققة سوبارو إيريو\nلأول مرة في السلسلة.",
+     "وتظهر فيها المحققة سوبارو إيريو\nلأول مرة في السلسلة.",
      {
       "size": 44
      }
@@ -105,11 +107,11 @@
    ]
   ],
   [
-   4,
-   4,
+   3,
+   3,
    [
     [
-     "وأحداثها تدور\nفي عصر ريوا الحالي.",
+     "وتتابع سير التحقيق\nعبر تطبيق مراسلة.",
      {
       "size": 44
      }
@@ -120,7 +122,7 @@
  "credits": [
   [
    0,
-   4,
+   3,
    "المصدر: سكوير إنكس (Square Enix)",
    {
     "size": 40,
@@ -128,7 +130,7 @@
    }
   ]
  ],
- "spoken": "تلعبها من متصفح الهاتف، وتتصفح فيها مواقع حقيقية. وتقدم المحققة سوبارو إيريو لأول مرة في السلسلة. وأحداثها تدور في عصر ريوا الحالي.",
+ "spoken": "تلعبها من متصفح الهاتف، وتتصفح فيها مواقع حقيقية. وتظهر فيها المحققة سوبارو إيريو لأول مرة في السلسلة. وتتابع سير التحقيق عبر تطبيق مراسلة.",
  "headline": "تحقيق مجاني جديد\nفي FILE444",
  "label": "رسمي",
  "chip": "رسمي",
@@ -177,13 +179,14 @@
   "tried": [
    "Square Enix topics page: one key art, no video",
    "Daiyon Kyokai guide page: banner of the same art, no video",
-   "Steam: FILE444 is a browser ARG with no store page"
+   "Steam: FILE444 is a browser ARG with no store page",
+   "Square Enix press release: FILE444 key art, game screens and character images"
   ]
  },
  "decision_log": {
   "new": "the free browser ARG PARANORMASIGHT FILE444",
   "cover": "(a) Square Enix's key visual for FILE444 (high resolution copy from the press release), cropped above its logo",
-  "beats": "how you play, the new detective, the setting"
+  "beats": "how you play, the new detective, the chat app"
  },
  "reel_check": {
   "source read and first report noted": "yes: Square Enix page 25 Dec",
@@ -194,5 +197,9 @@
   "sound": "our bed",
   "picture matches the lines": "yes",
   "no graphic content in any shot": "yes: art viewed, a ghost figure, no blood"
+ },
+ "rerender": {
+  "reason": "one artwork was too few",
+  "note": "third dispatch: three more official FILE444 pictures from the press release, hook-first line shortened"
  }
 }
