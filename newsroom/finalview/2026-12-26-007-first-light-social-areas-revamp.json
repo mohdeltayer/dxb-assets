@@ -1,0 +1,52 @@
+{
+ "story": "2026-12-26-007-first-light-social-areas-revamp",
+ "state": "sent_back",
+ "rounds": [
+  {
+   "at": "2026-12-26T17:41:59Z",
+   "by": "a884f134f89dc0504",
+   "file": "/tmp/claude-0/-home-user-dxb-queue/1f358b33-7f8e-51e6-abe5-1d31ba197ca5/scratchpad/v007/reel-v2.mp4",
+   "sha": "f3833806c7a25b709738566059f7cfbe285319238395e18cbff098d2c70bae08",
+   "cap_hash": "449de772e6d6668439b559c0e9927f9a4fb5b49de7fcd6c09acf20cb52e6823f",
+   "believes": [
+    "In an interview with Polygon, the gameplay director of the James Bond game 007 First Light says its social sections tested as lackluster and were heavily reworked before release.",
+    "The team wanted at least two challenges in each social situation, and the director does not think they fully got there.",
+    "From the persistent headline alone: a '007 game' got a major rework before the release of a game called 'First Light', as if these were two different games."
+   ],
+   "faults": [
+    {
+     "kind": "meaning",
+     "severity": "blocking",
+     "where": "frame 3s-18s (persistent headline)",
+     "text": "لعبة 007 إعادة عمل كبيرة قبل إصدار لعبة First Light",
+     "why": "The title '007 First Light' is split into two 'games' (لعبة 007 ... لعبة First Light) and the sentence has no verb or preposition linking the rework to 007. It reads as broken Arabic, or as '007 was reworked before a different game, First Light, was released', which the source does not support. It should name '007 First Light' once, e.g. 'إعادة عمل كبيرة في 007 First Light قبل إصدارها'.",
+     "owner": "copy_edit"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "frame 3s-18s (persistent headline)",
+     "text": "إعادة عمل كبيرة",
+     "why": "The headline does not say the rework concerned the social sections. The cover, body text and captions do."
+    },
+    {
+     "kind": "attribution",
+     "severity": "minor",
+     "where": "frame 13s",
+     "text": "فأعاد الفريق صياغتها، وأراد تحديين على الأقل في كل موقف",
+     "why": "In the source, Krogh states the target of 'at least two to three' challenges for each pass through waypoints or hints in a social setting. The screen gives the aim to the team and simplifies it to at least two per situation."
+    },
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 8s, 13s",
+     "text": "Dark climbing/stealth shot and an arm or leg at a round opening while the text discusses social sections",
+     "why": "The footage is from the same game but does not illustrate social gameplay."
+    }
+   ],
+   "result": "sent_back"
+  }
+ ]
+}
