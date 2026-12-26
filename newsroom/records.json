@@ -15877,22 +15877,29 @@
    },
    "reel": {
     "slot": "2026-12-26T05:00:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick live 2026-12-26T02:25:09Z; Reel owed (was: scheduled)",
+  "note": "reel live 2026-12-26T05:00:30Z (was: quick_out)",
   "published": [
    {
     "kind": "quick",
     "published_at": "2026-12-26T02:25:09Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-26T05:00:30Z",
+    "via": "buffer"
    }
   ],
   "published_at": "2026-12-26T02:25:09Z",
   "quick_at": "2026-12-26T02:25:09Z",
-  "since": "2026-12-26T02:25:09Z",
+  "reel_at": "2026-12-26T05:00:30Z",
+  "since": "2026-12-26T05:00:30Z",
   "slot": "2026-12-26T05:00:00Z",
-  "state": "quick_out"
+  "state": "published"
  },
  "2026-12-26-edf-6-2-broadcast-new-enemy": {
   "commission": "reel",
@@ -15929,8 +15936,16 @@
  },
  "2026-12-26-melty-blood-type-lumina-800k": {
   "commission": "reel",
-  "since": "2026-12-26T05:08:57Z",
-  "state": "building"
+  "forms": {
+   "reel": {
+    "slot": "2026-12-26T07:00:00Z",
+    "state": "scheduled"
+   }
+  },
+  "note": "reel scheduled for 2026-12-26T07:00:00Z (was: building)",
+  "since": "2026-12-26T05:52:47Z",
+  "slot": "2026-12-26T07:00:00Z",
+  "state": "scheduled"
  },
  "2026-12-26-memoria-free-gog": {
   "commission": "quick",
@@ -15999,13 +16014,25 @@
    "quick": {
     "slot": "2026-12-26T06:50:00+04:00",
     "state": "scheduled"
+   },
+   "reel": {
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "replaced by 2026-12-26-shin-megami-tensei-35th-year-r2 (was: scheduled)",
+  "note": "reel live 2026-12-26T05:30:30Z (was: done)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-26T05:52:47Z"
+   }
+  ],
+  "published_at": "2026-12-26T05:52:47Z",
+  "reel_at": "2026-12-26T05:52:47Z",
   "replaced_by": "2026-12-26-shin-megami-tensei-35th-year-r2",
-  "since": "2026-12-26T02:49:53Z",
+  "since": "2026-12-26T05:30:30Z",
   "slot": "2026-12-26T06:50:00+04:00",
-  "state": "done"
+  "state": "published"
  },
  "2026-12-26-shin-megami-tensei-35th-year-r2": {
   "commission": "reel",
@@ -16016,22 +16043,29 @@
    },
    "reel": {
     "slot": "2026-12-26T05:30:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick live 2026-12-26T02:50:02Z; Reel owed (was: scheduled)",
+  "note": "reel live 2026-12-26T05:30:30Z (was: quick_out)",
   "published": [
    {
     "kind": "quick",
     "published_at": "2026-12-26T02:50:02Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-26T05:30:30Z",
+    "via": "buffer"
    }
   ],
   "published_at": "2026-12-26T02:50:02Z",
   "quick_at": "2026-12-26T02:50:02Z",
-  "since": "2026-12-26T02:50:02Z",
+  "reel_at": "2026-12-26T05:30:30Z",
+  "since": "2026-12-26T05:30:30Z",
   "slot": "2026-12-26T05:30:00Z",
-  "state": "quick_out"
+  "state": "published"
  },
  "2026-12-26-stranger-than-heaven-explainer": {
   "commission": "reel",
