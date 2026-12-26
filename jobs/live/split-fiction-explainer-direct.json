@@ -123,7 +123,7 @@
  "lines": [
   [
    0,
-   1,
+   2,
    [
     [
      "مغامرة تعاونية من استوديو Hazelight،\nمطوّر It Takes Two.",
@@ -134,23 +134,11 @@
    ]
   ],
   [
-   2,
-   4,
-   [
-    [
-     "تتبع الكاتبتين Mio وZoe،\nالعالقتين داخل قصصهما.",
-     {
-      "size": 40
-     }
-    ]
-   ]
-  ],
-  [
-   5,
+   3,
    6,
    [
     [
-     "وتتنقلان بين عوالم\nالخيال العلمي والفانتازيا.",
+     "تتبع الكاتبتين Mio و Zoe، العالقتين داخل قصصهما.\nوتتنقلان بين عوالم الخيال العلمي والفانتازيا.",
      {
       "size": 40
      }
@@ -170,7 +158,7 @@
   ]
  ],
  "spoken": "مغامرة تعاونية من استوديو Hazelight، مطوّر It Takes Two. تتبع الكاتبتين Mio وZoe، العالقتين داخل قصصهما. وتتنقلان بين عوالم الخيال العلمي والفانتازيا.",
- "headline": "دليلك إلى\nSplit Fiction",
+ "headline": "دليلك إلى Split Fiction",
  "label": "دليل",
  "chip": "دليل",
  "game": "Split Fiction",
@@ -344,5 +332,24 @@
  "hook_first": {
   "block": "لعبة Split Fiction",
   "line": "مغامرة تعاونية لشخصين"
- }
+ },
+ "text_fit": {
+  "fitted": true,
+  "result": "fixed"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fixed",
+   "at": "2026-12-26T17:31:08Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fixed",
+   "at": "2026-12-26T17:31:08Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line",
+   "station": "text_fit"
+  }
+ ]
 }
