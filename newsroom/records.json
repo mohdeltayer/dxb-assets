@@ -15860,22 +15860,28 @@
    },
    "reel": {
     "slot": "2026-12-26T18:30:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-26T18:30:00Z (was: quick_out)",
+  "note": "reel live 2026-12-26T18:31:56Z (was: scheduled)",
   "published": [
    {
     "kind": "quick",
     "published_at": "2026-12-26T17:25:13Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-26T18:42:22Z"
    }
   ],
   "published_at": "2026-12-26T17:25:13Z",
   "quick_at": "2026-12-26T17:25:13Z",
-  "since": "2026-12-26T18:18:22Z",
+  "reel_at": "2026-12-26T18:42:22Z",
+  "since": "2026-12-26T18:31:56Z",
   "slot": "2026-12-26T18:30:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-26-ace-combat-8-explainer": {
   "forms": {
