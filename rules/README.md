@@ -1,6 +1,6 @@
 # Digital Lounge rulebook
 
-Version: 0.1 (draft, 25 Dec 2026). Not in force yet.
+Version: 0.2 (draft, 26 Dec 2026). Not in force yet.
 In force from: the quick desk when Mohammad pastes its new task text (planned Monday 28 Dec, about 09:30 Dubai), the Reel
 desk when he pastes its own (planned Tuesday 29 Dec, about 09:30 Dubai). Until then each desk follows its current task text.
 
@@ -28,11 +28,17 @@ Address: `https://raw.githubusercontent.com/mohdeltayer/dxb-assets/main/rules/<f
 4. Only Production 1 writes here, and only from a card Mohammad approved (`rules/production-1.md`).
 5. This folder is public: no channel ids, tokens, keys or private data in it, ever.
 
+"[task text]" marks a rule a desk read out of its own task text of 23 Dec on 25 and 26 Dec. The word for word text is not
+in Production 1's hands.
+
 Marked **OPEN**: two sources disagree, or the source is not in hand yet. Do not choose and do not guess: keep doing what
 your task text or your last approved card says, and wait for the next version.
 
 ## Change log (newest first, one line per change, with the approving card)
 
+- 0.2 · 26 Dec 2026 · the two desks' read checks: points their task text settles are closed, missing rules added, new
+  disagreements marked OPEN; also logged here, the grid tile rule corrected on 25 Dec (cards adv-20261225-to-p1-rulebook-setup and
+  adv-20261225-to-p1-hook-colour-by-label)
 - 0.1 · 25 Dec 2026 · first draft, built from the rules already in force · card adv-20261225-to-p1-rulebook-setup
 
 END OF FILE

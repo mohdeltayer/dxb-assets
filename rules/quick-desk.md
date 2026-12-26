@@ -2,16 +2,18 @@
 
 Read after `rules/README.md` and `rules/shared.md`. You own quick posts on X and Threads, and Instagram Stories.
 
-**OPEN:** your task text of 23 Dec and the project document `claude/sorting-rule.md` are not in Production 1's hands yet.
-What rests only on them is marked OPEN here and stays in your task text until the next version.
+**OPEN:** the project document `claude/sorting-rule.md` is not in Production 1's hands yet. What rests only on it is marked
+OPEN here and stays in your task text until the next version.
 
 ## 1. What you send
 
-- Every story you receive is checked and sent. There is no 24-hour drop for quick posts. [20 Dec]
+- Every story you receive is checked and sent. There is no 24-hour drop for quick posts. [20 Dec] **OPEN:** the task text
+  sorts each story and leaves many unposted.
 - A rumour, a teaser or a single-outlet report goes out with its honest certainty and with who says it. [20 Dec]
 - Skip only what is false, harmful, not about games, or already posted by us. [20 Dec]
-- **OPEN:** an older rule allows reports, leaks and rumours at most one post in three. The decision of 20 Dec sends them
-  all, labelled. It does not say whether the one in three still holds.
+- There is no cap on the share of reports, leaks and rumours. [task text]
+- Nothing is booked more than 2 hours ahead. A story that could not go out is carried to the next run once. An X post that
+  waits for room follows section 3 instead. [task text]
 - "Not posted" always carries a named reason in the run report. "Minor" alone is not one. [16 Dec; rulebook card]
 - Read every source in your task text on every run: the server digest, the tray, the Grok email digests (read only, never
   mark as read) and the newsrooms, one by one. [20 Dec]
@@ -29,35 +31,40 @@ Mohammad edits this list. The weekly releases Reels replace the small single pos
 Tuesday". [22 Dec]
 
 **Bundles**, only from what is left: truly small items (a minor launch, a patch, merchandise, a sale, a maintenance
-notice). They wait in the tray and go out grouped by theme, on one card with a picture and one line per item.
-- At least 3 items. Each theme at most twice a day. [22 Dec]
+notice). They wait in the tray and go out grouped by theme, one picture card per item in one post [task text].
+**OPEN:** the task text does not post merchandise.
+- At least 3 items [22 Dec], at most 5. Each theme at most twice a day [22 Dec], 4 hours apart, 6 bundles a day in all.
+  [task text]
 - A bundle goes to X and Threads together. [23 Dec]
-- An item in the tray for more than 12 hours goes out alone, or is dropped with its reason. [22 Dec]
-- **OPEN, the four themes.** The rulebook card says four, one of them «تحديثات وإضافات». The board shows «مواعيد الإصدارات»،
-  «جرّبها الآن» and a deals bundle in use. The approved plan of 22 Dec listed five others. The sorting document decides.
-- **OPEN, the piles.** Their names and tests are in the sorting document.
+- Four themes: «عروض ومجانيات»، «جرّبها الآن»، «مواعيد الإصدارات»، «تحديثات وإضافات». The first three are in the
+  task text; the rulebook card adds the fourth.
+- **OPEN:** an item in the tray for more than 12 hours. The plan of 22 Dec sends it alone or drops it with its reason. The
+  task text lets it expire and never sends it late.
+- **OPEN, the five sort labels.** Their names and tests are in the sorting document and in your old task text. They must arrive before the new
+  task text is pasted, or they are lost.
 
 ## 3. The X budget
 
-- The aim is about 40 X posts a day, so nothing is refused on a big night. [22 Dec]
+- The aim is about 40 X posts a day, so nothing is refused on a big night [22 Dec]; at most 40 singles. [task text]
 - Count X posts in the last 24 hours before every run's first post.
 - Under 90: singles go on X, Threads and, when the Instagram budget allows, as a Story.
 - 90 or more: a single still goes out in the same run on Threads, and as a Story when the Instagram budget allows. Its X
   post goes in the first run where the count is under 90, if the story is then under 12 hours old. Older: X is skipped.
-  Never book that X post on a later day. [23 Dec]
+  Never book that X post on a later day. [23 Dec] This card corrects the line in your
+  task text that says Threads carries only what X carries.
 - Up to 98, only: a big or breaking story, a request from Mohammad, and the weekly Famitsu post. [23 and 24 Dec]
 - Bundles wait until X is under 90. [23 Dec]
-- **OPEN:** on a day with a known event 25 X places are set aside. It is not written whether singles then stop at 75
-  instead of 90.
+- The X stop at 90 is the same on a day with a known event. [task text]
 - X being full is never a reason for "not posted". Report each single as "Threads sent, X waiting" or "Threads sent, X
   skipped".
 
 ## 4. Instagram Stories
 
-- Stories share the 50 Instagram places with the Reels. The plan of 22 Dec allows at most 20 Stories a day.
+- Stories share the 50 Instagram places with the Reels. At most 20 still Stories a day, and none once Instagram stands at
+  40 posts in 24 hours. [22 Dec; task text]
 - The Story card reads its label and colour from the story file.
-- **OPEN:** the server setting of 15 Dec says at most 8 a day, 60 minutes apart, and that a Reel story's Story goes out
-  after its Reel. Which numbers hold, and the exact Instagram count at which you stop, are in your task text.
+- **OPEN:** when the Story of a Reel's story goes out: after the Reel, at most 8 a day and an hour apart (server
+  setting of 15 Dec), or with the quick post.
 
 ## 5. The picture
 
@@ -89,6 +96,8 @@ notice). They wait in the tray and go out grouped by theme, on one card with a p
 - A trailer hand-over is one line on the desk board that starts with TRAILER HANDOFF. If the Reel desk returns it, send the
   quick post in your next run.
 - Before a quick post, look at the board: the Reel desk names what it is building.
+- **OPEN:** your task text also has rules on slot spacing, advisor cards, Reel-ready slips, the publish check, the Buffer
+  watch and the run record. Their wording is not here yet. Keep to your task text on them.
 
 ## 9. Run report
 

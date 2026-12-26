@@ -89,7 +89,8 @@ LABEL says the kind of news, the most specific that fits: متوفر الآن، 
 - Read Buffer's scheduled and sent posts before building and again before every post, so nothing goes out twice.
 - Buffer allows 100 X posts and 50 Instagram posts in any 24 hours. Reels and Stories share the 50. [22 Dec]
 - Set aside every day, before anything else: 15 X places and 10 Instagram places for Mohammad's requests, Famitsu, a
-  showcase or awards night and breaking news. On a day with a known event: 25 and 15. [22 Dec]
+  showcase or awards night and breaking news. On a day with a known event: 25 and 15. [22 Dec] **OPEN:** the task
+  texts keep fewer free: the last 10 X places; still Stories stop at 40 Instagram posts, trailer Stories at 45, Reels at 48.
 - Threads has a daily limit too: a refusal is reported with Buffer's exact message.
 - After each slot, confirm in Buffer that every network shows sent. An error: one retry, then Buffer's exact message on
   the desk board and on a card.
