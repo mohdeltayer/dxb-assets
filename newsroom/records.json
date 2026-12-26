@@ -14300,7 +14300,7 @@
    },
    "reel": {
     "slot": "2026-12-26T02:30:00Z",
-    "state": "scheduled"
+    "state": "published"
    }
   },
   "note": "quick live 2026-12-25T16:58:00Z (was: scheduled)",
@@ -14308,10 +14308,15 @@
    {
     "kind": "quick",
     "published_at": "2026-12-25T16:58:00Z"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-26T02:49:53Z"
    }
   ],
   "published_at": "2026-12-25T16:58:00Z",
   "quick_at": "2026-12-25T16:58:00Z",
+  "reel_at": "2026-12-26T02:49:53Z",
   "since": "2026-12-25T16:58:00Z",
   "slot": "2026-12-25T20:58:00+04:00",
   "state": "published"
@@ -15942,15 +15947,24 @@
     "state": "scheduled"
    }
   },
-  "note": "quick scheduled for 2026-12-26T06:50:00+04:00 (was: building)",
-  "since": "2026-12-26T02:14:20Z",
+  "note": "replaced by 2026-12-26-shin-megami-tensei-35th-year-r2 (was: scheduled)",
+  "replaced_by": "2026-12-26-shin-megami-tensei-35th-year-r2",
+  "since": "2026-12-26T02:49:53Z",
   "slot": "2026-12-26T06:50:00+04:00",
-  "state": "scheduled"
+  "state": "done"
  },
  "2026-12-26-shin-megami-tensei-35th-year-r2": {
   "commission": "reel",
-  "since": "2026-12-26T02:37:30Z",
-  "state": "building"
+  "forms": {
+   "reel": {
+    "slot": "2026-12-26T05:30:00Z",
+    "state": "scheduled"
+   }
+  },
+  "note": "reel scheduled for 2026-12-26T05:30:00Z (was: building)",
+  "since": "2026-12-26T02:49:42Z",
+  "slot": "2026-12-26T05:30:00Z",
+  "state": "scheduled"
  },
  "2026-12-26-stranger-than-heaven-explainer": {
   "commission": "reel",
