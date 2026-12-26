@@ -115,6 +115,12 @@ FLAVOURS = {
                       pattern=[0, 1, 2, 3, 2, 3, 1, 2]),
 }
 
+# The recorded-instrument moods (themebeds.py, 26 Dec 2026): only the jingle's timing lives here, for beats(); the notes
+# and the sound are themebeds'. Reached only while ops/cadence.json "theme_recorded" is true.
+for _m in ('launch', 'numbers', 'calm', 'light', 'low', 'breaking', 'under_voice', 'rumba', 'latin', 'piano_pop',
+           'adventure', 'synth_pop', 'tropical'):
+    FLAVOURS['rec_' + _m] = dict(NEON, step=0.15)
+
 # The everyday bed rotates through these, one per post, so a run of still
 # Reels never repeats the same music; the jingle and the occasion and
 # post-type flavours stay fixed.
@@ -554,6 +560,9 @@ def beats(style):
 
 def jingle(style, path):
     """About 3.5 s: optional pick-up, the motif, a chord that fades."""
+    if style.startswith('rec_'):
+        import themebeds
+        return themebeds.jingle(style, path)
     F = FLAVOURS[style]
     if F.get('chip'):
         return _chip_jingle(F, path)
@@ -729,6 +738,9 @@ def bed(style, path, bars=16, secs=None):
     """Seamless loop: held chords, a quiet arpeggio, the flavour's rhythm,
     and the motif every 8 bars (bars 5, 13, ...). With `secs` the bed is
     arranged for a clip of that length instead (see arrange)."""
+    if style.startswith('rec_'):
+        import themebeds
+        return themebeds.bed(style, path, secs or 40.0)
     if secs:
         return arrange(style, path, secs)
     F = FLAVOURS[style]

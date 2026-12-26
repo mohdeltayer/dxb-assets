@@ -234,6 +234,13 @@ REGIONAL_KINDS = ('arabic', 'regional', 'guide')
 
 
 def flavour(job):
+    """The Reel's flavour: a recorded-instrument mood while ops/cadence.json "theme_recorded" is on (themebeds.py), else
+    today's (flavour_today)."""
+    import themebeds as TB
+    return TB.style_for(job, flavour_today(job))
+
+
+def flavour_today(job):
     """The sonic.py flavour for the opening jingle and the end card (Mohammad, 2 Dec 2026), the same four-note motif in
     every one: عاجل breaking; تقرير / شائعة / تسريب the calm neon_c, so a report never sounds like a confirmed launch;
     retro and on-this-day retro; regional and Arabic-support guides hijaz; numbers, sales, Famitsu and records stats;
