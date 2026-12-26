@@ -45,6 +45,15 @@ fresh stories, held ones, then two ahead.
   [1, 3, 7 and 15 Dec]
 - A story about a trailer shows that trailer, not an older one. [28 Nov]
 - Only the right game on screen. Nothing graphic.
+- **A story about a studio or publisher that has no footage of its own** (a denial, a statement, hiring, a closure, a rumour
+  about an unannounced game) [26 Dec, card adv-20261226-to-p1-rule-studio-story-footage]:
+  1. First choice: footage from two to four of that studio's games, each named on screen while it shows.
+  2. Only one game's footage: a clear line in the story text, not only in the small credit, says what it is and why it is
+     there, for example «اللقطات من Naruto، من ألعاب الاستوديو». Readable on a phone, on screen from the first seconds.
+  3. The wording is true: "the studio's latest game" only when verified, otherwise "one of the studio's games".
+  4. The headline or the first line names the studio by what it is known for («استوديو ألعاب Naruto»).
+  5. Never footage of the game the story says does not exist. Never another studio's game.
+  6. Check before scheduling: footage that is not of the headline's subject fails unless 1 or 2 is met.
 - When the news is a person, show them or a name plate.
 
 ## 4. When the trailer is the focus [22 Dec]
@@ -64,6 +73,15 @@ fresh stories, held ones, then two ahead.
 
 - The footage's own sound first, preferably a stretch led by music. Our bed for charts, our own graphics, stills and
   silent footage, or with a written reason. What Mohammad asks for is never replaced silently. [21 Dec]
+- **The sound belongs to the same game and era as the picture** [26 Dec, card adv-20261226-to-p1-rule-retro-sound-matches-footage]:
+  1. Old footage (8-bit, 16-bit, any retro release): first that footage's own game audio, when the footage is official and
+     its sound is clean; otherwise our retro chiptune bed with its jingle.
+  2. Never a newer game's or trailer's music under old footage, even from the same series. Never retro music under modern
+     footage.
+  3. A track from another file only when it is the same game.
+  4. The footage decides on the retro bed, not only the chip «في مثل هذا اليوم».
+  5. Check before scheduling: a track from a different game or release than the footage fails, unless the reason is written
+     in the job.
 
 ## 6. Checks
 

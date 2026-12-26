@@ -1,6 +1,6 @@
 # Digital Lounge rulebook
 
-Version: 0.2 (draft, 26 Dec 2026). Not in force yet.
+Version: 0.3 (draft, 26 Dec 2026). Not in force yet.
 In force from: the quick desk when Mohammad pastes its new task text (planned Monday 28 Dec, about 09:30 Dubai), the Reel
 desk when he pastes its own (planned Tuesday 29 Dec, about 09:30 Dubai). Until then each desk follows its current task text.
 
@@ -36,6 +36,10 @@ your task text or your last approved card says, and wait for the next version.
 
 ## Change log (newest first, one line per change, with the approving card)
 
+- 0.3 · 26 Dec 2026 · reel-desk.md section 3: a studio story with no footage of its own · card
+  adv-20261226-to-p1-rule-studio-story-footage
+- 0.3 · 26 Dec 2026 · reel-desk.md section 5: the sound belongs to the same game and era as the picture · card
+  adv-20261226-to-p1-rule-retro-sound-matches-footage
 - 0.2 · 26 Dec 2026 · the two desks' read checks: points their task text settles are closed, missing rules added, new
   disagreements marked OPEN; also logged here, the grid tile rule corrected on 25 Dec (cards adv-20261225-to-p1-rulebook-setup and
   adv-20261225-to-p1-hook-colour-by-label)
