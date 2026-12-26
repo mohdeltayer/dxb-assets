@@ -5,22 +5,10 @@
  "lines": [
   [
    0,
-   2,
-   [
-    [
-     "تطلب Spike Chunsoft من اللاعبين\nعدم مشاهدة أو نشر المقاطع المشبوهة.",
-     {
-      "size": 40
-     }
-    ]
-   ]
-  ],
-  [
-   3,
    5,
    [
     [
-     "وتقول إنها قد تتخذ إجراءات قانونية.\nوتصدر اللعبة يوم 14 يناير 2027.",
+     "تطلب Spike Chunsoft من اللاعبين عدم مشاهدة\nأو نشر المقاطع المشبوهة. وتقول إنها قد تتخذ\nإجراءات قانونية. وتصدر اللعبة يوم 14 يناير 2027.",
      {
       "size": 40
      }
@@ -122,12 +110,7 @@
    "danganronpa-2x2-leak-warning-direct-trailer.mp4",
    43.0,
    1.4,
-   [
-    [
-     0.0,
-     0.5
-    ]
-   ]
+   0.0
   ]
  ],
  "credits": [
@@ -142,7 +125,7 @@
   ]
  ],
  "spoken": "تطلب Spike Chunsoft من اللاعبين عدم مشاهدة أو نشر المقاطع المشبوهة. وتقول إنها قد تتخذ إجراءات قانونية. وتصدر اللعبة يوم 14 يناير 2027.",
- "headline": "تحذير من تسريبات\nDanganronpa 2x2",
+ "headline": "تحذير من تسريبات Danganronpa 2x2",
  "label": "تقرير",
  "chip": "تقرير",
  "game": "Danganronpa 2x2",
@@ -298,5 +281,61 @@
    43.0,
    "the trailer shown whole"
   ]
- ]
+ ],
+ "text_fit": {
+  "fitted": true,
+  "result": "fixed"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fixed",
+   "at": "2026-12-26T02:21:06Z",
+   "what": "lines 1-2: reading time: two whole clauses share one line; lines 1-2: reading time: a line is still short of its shots; the render lengthens the shot under it"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-26T02:21:08Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-26T02:21:08Z"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fixed",
+   "at": "2026-12-26T02:21:06Z",
+   "what": "lines 1-2: reading time: two whole clauses share one line; lines 1-2: reading time: a line is still short of its shots; the render lengthens the shot under it",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-26T02:21:08Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-26T02:21:08Z",
+   "station": "assets"
+  }
+ ],
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "freshness": {
+  "assets": [
+   {
+    "file": "danganronpa-2x2-leak-warning-direct-trailer.mp4",
+    "kind": "video",
+    "date": "2022-01-23",
+    "how": "dated url"
+   }
+  ],
+  "latest_release": "2027-01-13",
+  "actions": [],
+  "secs": 0.5
+ }
 }
