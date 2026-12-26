@@ -425494,5 +425494,181 @@
   "sound": "bed:neon (an event notice over older footage; our bed)",
   "footage": true,
   "upload_secs": 3.0
+ },
+ {
+  "name": "duskbloods-explainer-march-18-direct-reel-v2.mp4",
+  "profile": "standard",
+  "at": "2026-12-26T08:53Z",
+  "stages": {
+   "checks": 5.9,
+   "montage": 15.3,
+   "text": 23.9,
+   "audio": 0.5,
+   "outro": 10.6
+  },
+  "total": 56.2,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-26T08:52Z",
+  "finished_at": "2026-12-26T08:53Z",
+  "render_min": 0.94,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "duskbloods-explainer-march-18-direct-trailer.mp4",
+    "start": 33.7,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 2.05,
+    "rows": 720,
+    "zoom": 0.84,
+    "zoom_fill": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 1,
+    "file": "duskbloods-explainer-march-18-direct-trailer.mp4",
+    "start": 36.1,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 2.05,
+    "rows": 720,
+    "zoom": 0.84,
+    "zoom_fill": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 2,
+    "file": "duskbloods-explainer-march-18-direct-trailer.mp4",
+    "start": 61.0,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 2.05,
+    "rows": 720,
+    "zoom": 0.84,
+    "zoom_fill": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 3,
+    "file": "duskbloods-explainer-march-18-direct-trailer.mp4",
+    "start": 70.0,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 2.05,
+    "rows": 720,
+    "zoom": 0.84,
+    "zoom_fill": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 4,
+    "file": "duskbloods-explainer-march-18-direct-trailer.mp4",
+    "start": 65.51,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 2.05,
+    "rows": 720,
+    "zoom": 0.84,
+    "zoom_fill": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 5,
+    "file": "duskbloods-explainer-march-18-direct-trailer.mp4",
+    "start": 91.0,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 2.05,
+    "rows": 720,
+    "zoom": 0.84,
+    "zoom_fill": 2.67,
+    "lowbit": true
+   }
+  ],
+  "source_summary": {
+   "min_height": 720,
+   "max_zoom": 0.84,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 2.67,
+   "lowbit_shots": 6
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "hook-first (story image (official): art-0b1470997176-ub.png)",
+  "cover_rung": "hook-first: official art",
+  "cover_art": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch2/70010000098071/b4a509ca6251b0991669964b342635ec231e7f8a9cd0119f29c4ecbaeca5a916",
+  "cover_rule4": "hook-first checks: whole face",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -18.67,
+   "input_tp": -5.84,
+   "gain_db": 4.67,
+   "target": -14.0,
+   "card_untouched_from": 17.3,
+   "result": "fixed",
+   "what": "body -18.7 LUFS, -5.8 dBTP: one gain of +4.67 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 26.9,
+   "still_share": 0.384,
+   "longest_still": 2.0,
+   "cuts_per_10s": 2.33,
+   "held_under_text": 0.017,
+   "secs": 17.2,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 2.8,
+   "shots": 8.3,
+   "checks": 58.8,
+   "render": 127.0,
+   "after": 31.2
+  },
+  "softgate": {
+   "warnings": 5,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "frames",
+     "why": "moved to duskbloods-explainer-march-18-direct-trailer.mp4 at 65.51 s (too dark)"
+    },
+    {
+     "kind": "text",
+     "slot": "line 1",
+     "step": "a",
+     "why": "5.6 s of 5.8 s: shot 2 lengthened by 0.29 s"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 228,
+  "queue_wait_secs": 2,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1269,
+  "peak_mem_mb": 2328,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 111604,
+  "peak_disk_mb": 112629,
+  "min_disk_free_mb": 133477,
+  "setup_min": 0.13,
+  "story": "duskbloods-explainer-march-18-direct",
+  "job_sha": "5ba1ea44a829e84bc3f35335a02a9d62b7df40ac",
+  "dispatches": 2,
+  "sound": "bed:neon (an explainer with lines over cut gameplay; our bed)",
+  "footage": true
  }
 ]
