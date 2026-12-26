@@ -1,0 +1,29 @@
+{
+ "job": "vindictus-open-beta-january-direct",
+ "at": "2026-12-26T06:22:25Z",
+ "run": "51908543695",
+ "verdict": "fail",
+ "findings": [
+  {
+   "check": "render",
+   "detail": "text check: 2 problems"
+  },
+  {
+   "where": "line 1",
+   "rule": "glued",
+   "text": "الاختبار على PC وPS5، ويدعم اللعب",
+   "fix": "'وP' flips on screen: put a space after the prefix or a word between («و PS5», «ولجهاز PS5», «لجهاز Switch 2»)",
+   "check": "text"
+  },
+  {
+   "where": "line 1",
+   "rule": "font_check",
+   "text": "",
+   "fix": "",
+   "detail": "story line glues an Arabic prefix to a Latin word ('وP'), which flips on screen; reword with a space («لجهاز Switch 2», «و Zelda» or «وسلسلة Zelda»): الاختبار على PC وPS5، ويدعم اللعب",
+   "check": "text"
+  }
+ ],
+ "quick_only": false,
+ "reason": "text check: 2 problems; glued; story line glues an Arabic prefix to a Latin word ('وP'), which flips on screen; reword with a space («لجهاز Switch 2», «و Zelda» or «وسلسلة Zelda»): الاختبار على PC وPS5، ويدعم اللعب"
+}
