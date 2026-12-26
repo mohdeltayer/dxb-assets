@@ -15908,8 +15908,16 @@
  },
  "2026-12-26-diablo-iii-darkening-of-tristram-2027": {
   "commission": "quick",
-  "since": "2026-12-26T08:09:56Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-26T12:45:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-26T12:45:00+04:00 (was: building)",
+  "since": "2026-12-26T08:11:24Z",
+  "slot": "2026-12-26T12:45:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-26-dragon-quest-monsters-withered-world-explainer": {
   "commission": "reel",
@@ -16157,13 +16165,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-26T12:00:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-26T12:00:00+04:00 (was: building)",
-  "since": "2026-12-26T07:43:38Z",
+  "note": "quick live 2026-12-26T08:00:07Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-26T08:00:07Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-26T08:00:07Z",
+  "quick_at": "2026-12-26T08:00:07Z",
+  "since": "2026-12-26T08:00:07Z",
   "slot": "2026-12-26T12:00:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-26-stranger-than-heaven-explainer": {
   "commission": "reel",
