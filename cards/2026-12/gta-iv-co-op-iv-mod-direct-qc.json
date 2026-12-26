@@ -1,0 +1,66 @@
+{
+ "name": "gta-iv-co-op-iv-mod-direct",
+ "out": "cards/2026-12/gta-iv-co-op-iv-mod-direct-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "pace",
+   "detail": "pace: nothing changes for 4.5 s at 7.9 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
+  },
+  {
+   "stage": "credit",
+   "detail": "credit ladder step 6 (two lines): «المصدر: Game*Spark · الصور: من GTA IV الأصلية لا من التعديل» -> «المصدر: Game*Spark / الصور: من GTA IV الأصلية لا من التعديل» at 40 px"
+  },
+  {
+   "stage": "lifeless",
+   "detail": "lifeless score 68.9 (still_share 0.862, longest still 4.2 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
+  }
+ ],
+ "ladder": [],
+ "job_to_pass_min": 3.8,
+ "at": "2026-12-26T12:24:17Z",
+ "findings": [],
+ "notes": [
+  "length 20.0 s before the end card (target 12 to 20 s)",
+  "pace: nothing changes for 4.5 s at 7.9 (change every 4 s)",
+  "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
+  "render_job: lifeless: {\"score\": 68.9, \"still_share\": 0.862, \"longest_still\": 4.2, \"cuts_per_10s\": 0.45, \"held_under_text\": 0.018, \"secs\": 22.4, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}"
+ ],
+ "autofixed": [],
+ "job_sha": "7a2645a7d120ab043a7dffc6199f0278f9faaab3",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": null,
+  "max_zoom": 3.0,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": null,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/gta-iv-co-op-iv-mod-direct-look-1.jpg",
+  "cards/2026-12/gta-iv-co-op-iv-mod-direct-look-2.jpg",
+  "cards/2026-12/gta-iv-co-op-iv-mod-direct-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:neon_c (a mod report over official stills; our bed)",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "pass",
+   "what": ""
+  }
+ },
+ "job_path": "jobs/done/gta-iv-co-op-iv-mod-direct.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.15,
+  "fetch": 0.03,
+  "shots": 0.01,
+  "checks": 0.49,
+  "render": 1.6,
+  "after": 0.18,
+  "job": 2.32
+ }
+}
