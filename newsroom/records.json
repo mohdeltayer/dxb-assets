@@ -15916,22 +15916,28 @@
    },
    "reel": {
     "slot": "2026-12-26T09:10:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick live 2026-12-26T08:45:03Z; Reel owed (was: scheduled)",
+  "note": "reel live 2026-12-26T09:10:00Z (was: quick_out)",
   "published": [
    {
     "kind": "quick",
     "published_at": "2026-12-26T08:45:03Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-26T09:31:06Z"
    }
   ],
   "published_at": "2026-12-26T08:45:03Z",
   "quick_at": "2026-12-26T08:45:03Z",
-  "since": "2026-12-26T08:45:03Z",
+  "reel_at": "2026-12-26T09:31:06Z",
+  "since": "2026-12-26T09:10:00Z",
   "slot": "2026-12-26T09:10:00Z",
-  "state": "quick_out"
+  "state": "published"
  },
  "2026-12-26-dragon-quest-monsters-withered-world-explainer": {
   "commission": "reel",
@@ -16316,12 +16322,13 @@
   "published": [
    {
     "kind": "reel",
-    "published_at": "2026-12-26T08:58:32Z"
+    "published_at": "2026-12-26T09:00:00Z",
+    "via": "buffer"
    }
   ],
-  "published_at": "2026-12-26T08:58:32Z",
+  "published_at": "2026-12-26T09:00:00Z",
   "reason": "blood on snow at 13 s; block source 52-58 s and re-render next run",
-  "reel_at": "2026-12-26T08:58:32Z",
+  "reel_at": "2026-12-26T09:00:00Z",
   "since": "2026-12-26T08:30:00Z",
   "slot": "2026-12-26T08:30:00Z",
   "state": "published"
