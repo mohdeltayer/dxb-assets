@@ -1,6 +1,6 @@
 {
  "story": "2026-12-26-moon-sweepers-2-million-copies",
- "state": "sent_back",
+ "state": "approved",
  "rounds": [
   {
    "at": "2026-12-26T10:11:23Z",
@@ -42,7 +42,23 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-26T11:21:20Z",
+   "by": "sonnet-reader-c",
+   "hash_read": "aace3fa170d5017f31c53a8c61847bc4fe182c34da97d682299f8f92be8bf0ec",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
- "event": "other"
+ "event": "other",
+ "approval": {
+  "id": "ce-aace3fa170d5",
+  "hash": "aace3fa170d5017f31c53a8c61847bc4fe182c34da97d682299f8f92be8bf0ec",
+  "at": "2026-12-26T11:21:20Z",
+  "by": "sonnet-reader-c",
+  "round": 4
+ }
 }
