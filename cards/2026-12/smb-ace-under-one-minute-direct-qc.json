@@ -1,0 +1,143 @@
+{
+ "name": "smb-ace-under-one-minute-direct",
+ "out": "cards/2026-12/smb-ace-under-one-minute-direct-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "no ledger search recorded: python3 newsroom/ledger.py find <words> --record 2026-12-26-super-mario-bros-ace-under-one-minute"
+  },
+  {
+   "stage": "build gate",
+   "detail": "report brief: angle \"why_now\" has 0 words (at least 8): say what the sighting usually means, the precedent and what is not confirmed, or it is not a Reel"
+  },
+  {
+   "stage": "build gate",
+   "detail": "report brief: angle \"what_it_means_here\" has 0 words (at least 8): say what the sighting usually means, the precedent and what is not confirmed, or it is not a Reel"
+  },
+  {
+   "stage": "shot scan",
+   "detail": "footage scan stopped at its cap (180 s); shots as written, automatic slots from the footage library or evenly spaced"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 0: smb-trailer.mp4 at 41.0 s: source text: MARIO TIME BEE MARIO; source text: MART WOR TIME MART; source text: MARTO WOR TIME MARTO; too dark; no clean moment among 4 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 1: smb-trailer.mp4 at 10.0 s: source text: [text] [text]; no clean moment among 4 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 2: smb-trailer.mp4 at 28.0 s: source text: [text]; source text: [text] [text]; no clean moment among 4 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 3: smb-trailer.mp4 at 14.0 s: source text: [text] [text]; no clean moment among 4 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 4: smb-trailer.mp4 at 31.0 s: source text: [text]; source text: [text] [text] [text]; no clean moment among 4 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 5: smb-trailer.mp4 at 50.0 s: black; no clear subject (67% empty); source text: MART WOR THANK YOU; source text: MART WOR TIME THANK; too dark; no clean moment among 4 candidates, kept"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 0,
+   "step": "frames",
+   "why": "kept: source text: MARIO TIME BEE MARIO; source text: MART WOR TIME MART; source text: MARTO WOR TIME MARTO; too dark"
+  },
+  {
+   "kind": "picture",
+   "slot": 1,
+   "step": "frames",
+   "why": "kept: source text: [text] [text]"
+  },
+  {
+   "kind": "picture",
+   "slot": 2,
+   "step": "frames",
+   "why": "kept: source text: [text]; source text: [text] [text]"
+  },
+  {
+   "kind": "picture",
+   "slot": 3,
+   "step": "frames",
+   "why": "kept: source text: [text] [text]"
+  },
+  {
+   "kind": "picture",
+   "slot": 4,
+   "step": "frames",
+   "why": "kept: source text: [text]; source text: [text] [text] [text]"
+  },
+  {
+   "kind": "picture",
+   "slot": 5,
+   "step": "frames",
+   "why": "kept: black; no clear subject (67% empty); source text: MART WOR THANK YOU; source text: MART WOR TIME THANK; too dark"
+  },
+  {
+   "kind": "picture",
+   "slot": 5,
+   "step": "a",
+   "why": "blocked (end slate): moved to smb-trailer.mp4 at 34.68 s (evenly spaced)"
+  },
+  {
+   "kind": "sound",
+   "slot": "reel",
+   "step": "c",
+   "why": "audio split not applied (music stem not clean (leftover 24.8% > 5.0%)) on a trailer track under 6 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or "
+  }
+ ],
+ "job_to_pass_min": 8.5,
+ "at": "2026-12-26T01:33:17Z",
+ "findings": [],
+ "notes": [
+  "length 15.2 s before the end card (target 12 to 20 s)",
+  "source quality: smb-trailer.mp4: low bitrate 0.1 Mbps (floor 3.0 Mbps for 1280x720 at 30 fps) (lowbit)",
+  "render_job: audio split: not applied, audio as rendered; reason music stem not clean (leftover 24.8% > 5.0%); music_pct 47.1; leak_pct 24.8; cache {'hit': 0, 'miss': 2}; separate_secs 6.8; secs 9.6",
+  "render_job: lifeless: {\"score\": 24.0, \"still_share\": 0.188, \"longest_still\": 1.7, \"cuts_per_10s\": 1.14, \"held_under_text\": 0.017, \"secs\": 17.6, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+ ],
+ "autofixed": [],
+ "job_sha": "77976b3cf4a5d0cd506bf43498cdc8daf2697297",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 720,
+  "max_zoom": 0.84,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": 3.08,
+  "lowbit_shots": 6
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/smb-ace-under-one-minute-direct-look-1.jpg",
+  "cards/2026-12/smb-ace-under-one-minute-direct-look-2.jpg",
+  "cards/2026-12/smb-ace-under-one-minute-direct-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "franchise:mario (audio split not applied (music stem not clean (leftover 24.8% > 5.0%)) on a trailer track under 6 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or our bed.)",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "pass",
+   "what": ""
+  }
+ },
+ "job_path": "jobs/done/smb-ace-under-one-minute-direct.json",
+ "stage_minutes": {
+  "queue": 0.02,
+  "setup": 0.2,
+  "fetch": 0.03,
+  "shots": 3.07,
+  "checks": 1.46,
+  "render": 2.1,
+  "after": 0.41,
+  "job": 7.08
+ }
+}

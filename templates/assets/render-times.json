@@ -422118,5 +422118,241 @@
   "sound": "bed:neon_c (no trailer used: official screenshots only; the 6.2 trailer is on YouTube only, so our bed)",
   "footage": false,
   "upload_secs": 8.0
+ },
+ {
+  "name": "smb-ace-under-one-minute-direct-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-26T01:31Z",
+  "stages": {
+   "checks": 4.7,
+   "montage": 15.6,
+   "text": 20.7,
+   "audio": 0.4,
+   "outro": 8.4
+  },
+  "total": 49.8,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-26T01:30Z",
+  "finished_at": "2026-12-26T01:31Z",
+  "render_min": 0.83,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "smb-trailer.mp4",
+    "start": 41.0,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 0.15,
+    "rows": 624,
+    "zoom": 0.84,
+    "zoom_fill": 3.08,
+    "lowbit": true
+   },
+   {
+    "shot": 1,
+    "file": "smb-trailer.mp4",
+    "start": 10.0,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 0.15,
+    "rows": 644,
+    "zoom": 0.84,
+    "zoom_fill": 2.98,
+    "lowbit": true
+   },
+   {
+    "shot": 2,
+    "file": "smb-trailer.mp4",
+    "start": 28.0,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 0.15,
+    "rows": 644,
+    "zoom": 0.84,
+    "zoom_fill": 2.98,
+    "lowbit": true
+   },
+   {
+    "shot": 3,
+    "file": "smb-trailer.mp4",
+    "start": 14.0,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 0.15,
+    "rows": 644,
+    "zoom": 0.84,
+    "zoom_fill": 2.98,
+    "lowbit": true
+   },
+   {
+    "shot": 4,
+    "file": "smb-trailer.mp4",
+    "start": 31.0,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 0.15,
+    "rows": 644,
+    "zoom": 0.84,
+    "zoom_fill": 2.98,
+    "lowbit": true
+   },
+   {
+    "shot": 5,
+    "file": "smb-trailer.mp4",
+    "start": 34.68,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 0.15,
+    "rows": 644,
+    "zoom": 0.84,
+    "zoom_fill": 2.98,
+    "lowbit": true
+   }
+  ],
+  "source_summary": {
+   "min_height": 720,
+   "max_zoom": 0.84,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 3.08,
+   "lowbit_shots": 6
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "tool": "cocktail-fork",
+   "clean": false,
+   "separate_secs": 6.8,
+   "audio_secs": 35.8,
+   "music_pct": 47.1,
+   "leak_pct": 24.8,
+   "thresholds": {
+    "leak_max_pct": 5.0,
+    "music_min_pct": 40.0
+   },
+   "cache": {
+    "hit": 0,
+    "miss": 2
+   },
+   "reason": "music stem not clean (leftover 24.8% > 5.0%)",
+   "secs": 9.6,
+   "fallback": "franchise:mario",
+   "franchise": {
+    "franchise": "mario",
+    "files": [
+     "live/sound/franchise/mario-2.m4a"
+    ],
+    "why": "audio split not applied (music stem not clean (leftover 24.8% > 5.0%)) on a trailer track under 6 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or our bed."
+   },
+   "ladder": "c"
+  },
+  "cover_source": "hook-first (key art (press kit): smb-mario-cover.jpg)",
+  "cover_rung": "hook-first: official art",
+  "cover_art": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/75c3bf4631c5a691ed79dc8dfbdc6f0812b860d1/live/2026-12-26/smb-mario-cover.jpg",
+  "cover_rule4": "hook-first checks: printed text (0.4% of the tile)",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -13.47,
+   "input_tp": -0.45,
+   "gain_db": -0.55,
+   "target": -14.0,
+   "card_untouched_from": 17.733,
+   "result": "fixed",
+   "what": "body -13.5 LUFS, -0.5 dBTP: one gain of -0.55 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 24.0,
+   "still_share": 0.188,
+   "longest_still": 1.7,
+   "cuts_per_10s": 1.14,
+   "held_under_text": 0.017,
+   "secs": 17.6,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 1.8,
+   "shots": 184.4,
+   "checks": 82.9,
+   "render": 130.5,
+   "after": 24.3
+  },
+  "softgate": {
+   "warnings": 10,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 0,
+     "step": "frames",
+     "why": "kept: source text: MARIO TIME BEE MARIO; source text: MART WOR TIME MART; source text: MARTO WOR TIME MARTO; too dark"
+    },
+    {
+     "kind": "picture",
+     "slot": 1,
+     "step": "frames",
+     "why": "kept: source text: [text] [text]"
+    },
+    {
+     "kind": "picture",
+     "slot": 2,
+     "step": "frames",
+     "why": "kept: source text: [text]; source text: [text] [text]"
+    },
+    {
+     "kind": "picture",
+     "slot": 3,
+     "step": "frames",
+     "why": "kept: source text: [text] [text]"
+    },
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "frames",
+     "why": "kept: source text: [text]; source text: [text] [text] [text]"
+    },
+    {
+     "kind": "picture",
+     "slot": 5,
+     "step": "frames",
+     "why": "kept: black; no clear subject (67% empty); source text: MART WOR THANK YOU; source text: MART WOR TIME THANK; too dark"
+    },
+    {
+     "kind": "picture",
+     "slot": 5,
+     "step": "a",
+     "why": "blocked (end slate): moved to smb-trailer.mp4 at 34.68 s (evenly spaced)"
+    },
+    {
+     "kind": "sound",
+     "slot": "reel",
+     "step": "c",
+     "why": "audio split not applied (music stem not clean (leftover 24.8% > 5.0%)) on a trailer track under 6 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or "
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 425,
+  "queue_wait_secs": 1,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1349,
+  "peak_mem_mb": 2815,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 111068,
+  "peak_disk_mb": 111780,
+  "min_disk_free_mb": 134326,
+  "setup_min": 0.2,
+  "story": "smb-ace-under-one-minute-direct",
+  "job_sha": "77976b3cf4a5d0cd506bf43498cdc8daf2697297",
+  "dispatches": 1,
+  "sound": "franchise:mario (audio split not applied (music stem not clean (leftover 24.8% > 5.0%)) on a trailer track under 6 shot(s) from other moments: the trailer's effects would not match the picture (adv-20261030-sfx-mismatch). Take the shots from the track's own seconds, a music-led stretch (sfx_ok with the measure), or our bed.)",
+  "footage": true
  }
 ]
