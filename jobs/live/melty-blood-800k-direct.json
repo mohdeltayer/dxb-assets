@@ -6,8 +6,8 @@
  "skin": "house",
  "cut": false,
  "track": "bed",
- "jingle": "neon_c",
- "sound": "neon_c",
+ "jingle": "stats",
+ "sound": "stats",
  "layout": "showcase",
  "showcase_bg": "blur",
  "showcase_fit": "full",
@@ -57,7 +57,7 @@
    5,
    [
     [
-     "وستصدر اللعبة التالية في السلسلة، Twi-Lumina،\nيوم 22 أبريل 2027.",
+     "وستصدر اللعبة التالية في السلسلة،\nTwi-Lumina، يوم 22 أبريل 2027.",
      {
       "size": 40
      }
@@ -70,7 +70,7 @@
    "melty-blood-800k-direct-trailer.mp4",
    30.0,
    3.0,
-   0.3
+   0.0
   ],
   [
    "melty-blood-800k-direct-trailer.mp4",
@@ -81,20 +81,20 @@
   [
    "melty-blood-800k-direct-trailer.mp4",
    62.0,
-   3.2,
+   3.0,
    0.0
   ],
   [
    "melty-blood-800k-direct-trailer.mp4",
    74.6,
-   2.2,
+   2.4,
    0.0
   ],
   [
    "melty-blood-800k-direct-trailer.mp4",
    44.2,
    2.6,
-   0.43
+   0.0
   ],
   [
    "melty-blood-800k-direct-trailer.mp4",
@@ -115,7 +115,7 @@
   ]
  ],
  "spoken": "يشمل الرقم النسخ المشحونة والمبيعة رقميًا حول العالم، بحسب إعلان Project Lumina الذي نقله موقع Gematsu. وستصدر اللعبة التالية في السلسلة، Twi-Lumina، يوم 22 أبريل 2027.",
- "headline": "لعبة MELTY BLOOD\nتخطت TYPE LUMINA\nحاجز 800 ألف نسخة",
+ "headline": "تخطت TYPE LUMINA\nحاجز 800 ألف نسخة",
  "label": "أرقام",
  "game": "MELTY BLOOD: TYPE LUMINA",
  "game_short": "TYPE LUMINA",
@@ -280,37 +280,6 @@
   ]
  ],
  "chip": "أرقام",
- "text_fit": {
-  "fitted": true,
-  "result": "fixed"
- },
- "sound_station": [
-  {
-   "rule": "F1",
-   "result": "pass",
-   "what": "numbers Reel on our bed"
-  }
- ],
- "distinct_pictures": 0,
- "freshness": {
-  "assets": [
-   {
-    "file": "melty-blood-800k-direct-trailer.mp4",
-    "kind": "video",
-    "date": "2025-06-23",
-    "how": "steam upload stamp"
-   },
-   {
-    "file": "melty-blood-800k-direct-cover.jpg",
-    "kind": "keyart",
-    "date": "2024-10-22",
-    "how": "last-modified"
-   }
-  ],
-  "latest_release": "2021-09-29",
-  "actions": [],
-  "secs": 0.5
- },
  "rerender": {
   "reason": "headline cut mid-figure in v1 and the cover was a back view",
   "note": "game_short matches the headline; title-free official hero art named for the cover"
