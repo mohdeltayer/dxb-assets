@@ -1,0 +1,29 @@
+{
+ "job": "sonic-source-code-release-direct",
+ "at": "2026-12-26T10:23:01Z",
+ "run": "51934005333",
+ "verdict": "fail",
+ "findings": [
+  {
+   "check": "render",
+   "detail": "text check: 2 problems"
+  },
+  {
+   "where": "line 2",
+   "rule": "glued",
+   "text": "وSonic 2 المصدرية، وتقول إن متبرعًا",
+   "fix": "'وS' flips on screen: put a space after the prefix or a word between («و PS5», «ولجهاز PS5», «لجهاز Switch 2»)",
+   "check": "text"
+  },
+  {
+   "where": "line 2",
+   "rule": "font_check",
+   "text": "",
+   "fix": "",
+   "detail": "story line glues an Arabic prefix to a Latin word ('وS'), which flips on screen; reword with a space («لجهاز Switch 2», «و Zelda» or «وسلسلة Zelda»): وSonic 2 المصدرية، وتقول إن متبرعًا",
+   "check": "text"
+  }
+ ],
+ "quick_only": false,
+ "reason": "text check: 2 problems; glued; story line glues an Arabic prefix to a Latin word ('وS'), which flips on screen; reword with a space («لجهاز Switch 2», «و Zelda» or «وسلسلة Zelda»): وSonic 2 المصدرية، وتقول إن متبرعًا"
+}
