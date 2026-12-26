@@ -15481,13 +15481,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-26T03:45:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-26T03:45:00+04:00 (was: building)",
-  "since": "2026-12-25T23:09:32Z",
+  "note": "quick live 2026-12-25T23:45:16Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-25T23:45:16Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-25T23:45:16Z",
+  "quick_at": "2026-12-25T23:45:16Z",
+  "since": "2026-12-25T23:45:16Z",
   "slot": "2026-12-26T03:45:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-25-stage-tour-apology-delays-bugs": {
   "commission": "reel",
@@ -15849,21 +15859,39 @@
  },
  "2026-12-26-paranormasight-file444-free-arg": {
   "commission": "quick",
-  "since": "2026-12-26T00:12:55Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-26T05:05:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-26T05:05:00+04:00 (was: building)",
+  "since": "2026-12-26T00:17:09Z",
+  "slot": "2026-12-26T05:05:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-26-sega-holiday-sale-switch": {
   "commission": "quick",
   "forms": {
    "quick": {
     "slot": "2026-12-26T03:20:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-26T03:20:00+04:00 (was: building)",
-  "since": "2026-12-25T23:09:32Z",
+  "note": "quick live 2026-12-25T23:20:13Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-25T23:20:13Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-25T23:20:13Z",
+  "quick_at": "2026-12-25T23:20:13Z",
+  "since": "2026-12-25T23:20:13Z",
   "slot": "2026-12-26T03:20:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-26-stranger-than-heaven-explainer": {
   "commission": "reel",
@@ -15903,8 +15931,16 @@
  },
  "2026-12-26-tarkov-update-1-4-server-install": {
   "commission": "quick",
-  "since": "2026-12-26T00:12:53Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-26T04:40:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-26T04:40:00+04:00 (was: building)",
+  "since": "2026-12-26T00:17:09Z",
+  "slot": "2026-12-26T04:40:00+04:00",
+  "state": "scheduled"
  },
  "vampire-party": {
   "forms": {
