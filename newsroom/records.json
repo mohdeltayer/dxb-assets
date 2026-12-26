@@ -15852,8 +15852,16 @@
  },
  "2026-12-26-007-first-light-social-areas-revamp": {
   "commission": "quick",
-  "since": "2026-12-26T17:09:18Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-26T21:25:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-26T21:25:00+04:00 (was: building)",
+  "since": "2026-12-26T17:13:23Z",
+  "slot": "2026-12-26T21:25:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-26-ace-combat-8-explainer": {
   "forms": {
@@ -16098,13 +16106,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-26T21:12:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-26T21:12:00+04:00 (was: building)",
-  "since": "2026-12-26T16:45:43Z",
+  "note": "quick live 2026-12-26T17:12:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-26T17:12:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-26T17:12:00Z",
+  "quick_at": "2026-12-26T17:12:00Z",
+  "since": "2026-12-26T17:12:00Z",
   "slot": "2026-12-26T21:12:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-26-ghost-keeper-xbox": {
   "commission": "quick",
@@ -16180,25 +16198,25 @@
     "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-26T17:30:00Z (was: quick_out)",
+  "note": "quick live 2026-12-26T16:37:00Z; Reel owed (was: scheduled)",
   "published": [
    {
     "kind": "quick",
-    "published_at": "2026-12-26T16:37:03Z",
+    "published_at": "2026-12-26T16:37:00Z",
     "via": "buffer"
    },
    {
     "kind": "story",
-    "published_at": "2026-12-26T16:37:07Z",
+    "published_at": "2026-12-26T16:37:00Z",
     "via": "buffer"
    }
   ],
-  "published_at": "2026-12-26T16:37:03Z",
-  "quick_at": "2026-12-26T16:37:03Z",
-  "since": "2026-12-26T16:56:18Z",
+  "published_at": "2026-12-26T16:37:00Z",
+  "quick_at": "2026-12-26T16:37:00Z",
+  "since": "2026-12-26T16:37:00Z",
   "slot": "2026-12-26T17:30:00Z",
-  "state": "scheduled",
-  "story_at": "2026-12-26T16:37:07Z"
+  "state": "quick_out",
+  "story_at": "2026-12-26T16:37:00Z"
  },
  "2026-12-26-hotline-miami-collection-switch-sale": {
   "commission": "quick",
@@ -16377,12 +16395,12 @@
   "published": [
    {
     "kind": "quick",
-    "published_at": "2026-12-26T16:49:03Z",
+    "published_at": "2026-12-26T16:49:00Z",
     "via": "buffer"
    }
   ],
-  "published_at": "2026-12-26T16:49:03Z",
-  "quick_at": "2026-12-26T16:49:03Z",
+  "published_at": "2026-12-26T16:49:00Z",
+  "quick_at": "2026-12-26T16:49:00Z",
   "since": "2026-12-26T16:49:03Z",
   "slot": "2026-12-26T20:49:00+04:00",
   "state": "published"
@@ -16615,13 +16633,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-26T21:00:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-26T21:00:00+04:00 (was: building)",
-  "since": "2026-12-26T16:45:43Z",
+  "note": "quick live 2026-12-26T17:00:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-26T17:00:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-26T17:00:00Z",
+  "quick_at": "2026-12-26T17:00:00Z",
+  "since": "2026-12-26T17:00:00Z",
   "slot": "2026-12-26T21:00:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-26-stranger-than-heaven-explainer": {
   "commission": "reel",
@@ -16770,21 +16798,21 @@
   "published": [
    {
     "kind": "quick",
-    "published_at": "2026-12-26T16:25:06Z",
+    "published_at": "2026-12-26T16:25:00Z",
     "via": "buffer"
    },
    {
     "kind": "story",
-    "published_at": "2026-12-26T16:25:12Z",
+    "published_at": "2026-12-26T16:25:00Z",
     "via": "buffer"
    }
   ],
-  "published_at": "2026-12-26T16:25:06Z",
-  "quick_at": "2026-12-26T16:25:06Z",
+  "published_at": "2026-12-26T16:25:00Z",
+  "quick_at": "2026-12-26T16:25:00Z",
   "since": "2026-12-26T16:25:06Z",
   "slot": "2026-12-26T17:00:00Z",
   "state": "quick_out",
-  "story_at": "2026-12-26T16:25:12Z"
+  "story_at": "2026-12-26T16:25:00Z"
  },
  "2026-12-26-vindictus-defying-fate-open-beta-january": {
   "commission": "reel",
