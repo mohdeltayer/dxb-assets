@@ -8,8 +8,8 @@
  "skin": "house",
  "cut": false,
  "track": "bed",
- "jingle": "neon",
- "sound": "neon",
+ "jingle": "neon_c",
+ "sound": "neon_c",
  "layout": "showcase",
  "showcase_bg": "blur",
  "showcase_fit": "full",
@@ -68,17 +68,12 @@
    "007-first-light-gameplay.mp4",
    18.45,
    1.25,
-   [
-    [
-     0.0,
-     0.5
-    ]
-   ]
+   0.27
   ],
   [
    "007-first-light-gameplay.mp4",
    60.15,
-   2.65,
+   2.43,
    [
     [
      0.0,
@@ -90,23 +85,13 @@
    "007-first-light-gameplay.mp4",
    23.35,
    1.35,
-   [
-    [
-     0.0,
-     0.5
-    ]
-   ]
+   0.21
   ],
   [
    "007-first-light-gameplay.mp4",
    13.6,
    2.6,
-   [
-    [
-     0.0,
-     0.5
-    ]
-   ]
+   0.33
   ],
   [
    "007-first-light-gameplay.mp4",
@@ -135,22 +120,10 @@
   ],
   [
    3,
-   4,
-   [
-    [
-     "فأعاد الفريق صياغتها،\nوأراد تحديين على الأقل في كل موقف.",
-     {
-      "size": 40
-     }
-    ]
-   ]
-  ],
-  [
-   5,
    6,
    [
     [
-     "ولا يرى المدير أنهم بلغوا\nالغاية تمامًا.",
+     "فأعاد الفريق صياغتها، وأراد تحديين على الأقل\nفي كل موقف. ولا يرى المدير أنهم بلغوا الغاية تمامًا.",
      {
       "size": 40
      }
@@ -344,5 +317,68 @@
    "007-first-light-social-cover.jpg",
    0
   ]
- ]
+ ],
+ "text_fit": {
+  "fitted": true,
+  "result": "fixed"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fixed",
+   "at": "2026-12-26T17:23:18Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-26T17:23:20Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-26T17:23:21Z"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fixed",
+   "at": "2026-12-26T17:23:18Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-26T17:23:20Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-26T17:23:21Z",
+   "station": "assets"
+  }
+ ],
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "distinct_pictures": 0,
+ "freshness": {
+  "assets": [
+   {
+    "file": "007-first-light-gameplay.mp4",
+    "kind": "video",
+    "date": "2026-05-29",
+    "how": "dated url"
+   },
+   {
+    "file": "007-first-light-social-cover.jpg",
+    "kind": "keyart",
+    "date": null,
+    "how": "unknown"
+   }
+  ],
+  "latest_release": null,
+  "actions": [],
+  "secs": 0.0
+ }
 }
