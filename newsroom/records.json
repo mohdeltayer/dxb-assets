@@ -16360,13 +16360,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-26T20:49:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-26T20:49:00+04:00 (was: building)",
-  "since": "2026-12-26T16:16:00Z",
+  "note": "quick live 2026-12-26T16:49:03Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-26T16:49:03Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-26T16:49:03Z",
+  "quick_at": "2026-12-26T16:49:03Z",
+  "since": "2026-12-26T16:49:03Z",
   "slot": "2026-12-26T20:49:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-26-paranormasight-file444-free-arg": {
   "commission": "quick",
