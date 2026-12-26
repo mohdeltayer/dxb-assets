@@ -1,6 +1,6 @@
 {
  "story": "2026-12-25-pokemon-winds-waves-beta-footage-leak",
- "state": "approved",
+ "state": "sent_back",
  "rounds": [
   {
    "at": "2026-12-25T13:14:18Z",
@@ -32,14 +32,32 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-26T10:22:55Z",
+   "by": "sonnet-reader-3",
+   "hash_read": "e71ce55f70a6dbc380c6131971788bc754401f2b8cb590ffeda5a772dbc2b13e",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-26T10:24:50Z",
+   "by": "sonnet-reader-4",
+   "hash_read": "aaca123fb1df9ce68fa584ddf76739bd4ecd164e94c57e0d8c0deccddcd92f5d",
+   "claims": 5,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "hook_first_block",
+     "text": "تسريب Pokémon",
+     "why": "Read with hook_first_line (مقطع قتال من نسخة بيتا), the opening names only the Pokémon franchise, so a viewer cannot tell which game the leak is about (Winds and Waves). This block is also the profile-grid picture."
+    }
+   ],
+   "result": "sent_back"
   }
  ],
- "event": "other",
- "approval": {
-  "id": "ce-326e9ccdd2a8",
-  "hash": "326e9ccdd2a850f2bff54d25937a60312019130753074543c41369705c964de5",
-  "at": "2026-12-25T13:14:30Z",
-  "by": "af177f96caa15ef10",
-  "round": 2
- }
+ "event": "other"
 }
