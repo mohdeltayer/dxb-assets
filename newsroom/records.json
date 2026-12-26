@@ -15926,26 +15926,46 @@
   "forms": {
    "quick": {
     "slot": "2026-12-26T19:35:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-26T19:35:00+04:00 (was: building)",
-  "since": "2026-12-26T15:17:41Z",
+  "note": "quick live 2026-12-26T15:35:04Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-26T15:35:04Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-26T15:35:04Z",
+  "quick_at": "2026-12-26T15:35:04Z",
+  "since": "2026-12-26T15:35:04Z",
   "slot": "2026-12-26T19:35:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-26-captain-nemo-hidden-objects-xbox": {
   "commission": "quick",
   "forms": {
    "quick": {
     "slot": "2026-12-26T19:35:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-26T19:35:00+04:00 (was: building)",
-  "since": "2026-12-26T15:17:41Z",
+  "note": "quick live 2026-12-26T15:35:04Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-26T15:35:04Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-26T15:35:04Z",
+  "quick_at": "2026-12-26T15:35:04Z",
+  "since": "2026-12-26T15:35:04Z",
   "slot": "2026-12-26T19:35:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-26-danganronpa-2x2-leak-warning": {
   "commission": "reel",
@@ -16070,21 +16090,39 @@
  },
  "2026-12-26-games-industry-layoffs-2026-asgc": {
   "commission": "quick",
-  "since": "2026-12-26T16:12:28Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-26T21:12:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-26T21:12:00+04:00 (was: building)",
+  "since": "2026-12-26T16:45:43Z",
+  "slot": "2026-12-26T21:12:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-26-ghost-keeper-xbox": {
   "commission": "quick",
   "forms": {
    "quick": {
     "slot": "2026-12-26T19:35:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-26T19:35:00+04:00 (was: building)",
-  "since": "2026-12-26T15:17:41Z",
+  "note": "quick live 2026-12-26T15:35:04Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-26T15:35:04Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-26T15:35:04Z",
+  "quick_at": "2026-12-26T15:35:04Z",
+  "since": "2026-12-26T15:35:04Z",
   "slot": "2026-12-26T19:35:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-26-gta-iv-co-op-iv-mod": {
   "commission": "quick",
@@ -16124,17 +16162,34 @@
   "forms": {
    "quick": {
     "slot": "2026-12-26T20:37:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": "2026-12-26T20:37:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "story scheduled for 2026-12-26T20:37:00+04:00",
-  "since": "2026-12-26T16:16:00Z",
+  "note": "quick live 2026-12-26T16:37:03Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-26T16:37:03Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2026-12-26T16:37:07Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-26T16:37:03Z",
+  "quick_at": "2026-12-26T16:37:03Z",
+  "since": "2026-12-26T16:37:03Z",
   "slot": "2026-12-26T20:37:00+04:00",
-  "state": "scheduled"
+  "state": "quick_out",
+  "story_at": "2026-12-26T16:37:07Z"
  },
  "2026-12-26-hotline-miami-collection-switch-sale": {
   "commission": "quick",
@@ -16538,8 +16593,16 @@
  },
  "2026-12-26-steam-deck-sales-estimate-2026": {
   "commission": "quick",
-  "since": "2026-12-26T16:12:28Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-26T21:00:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-26T21:00:00+04:00 (was: building)",
+  "since": "2026-12-26T16:45:43Z",
+  "slot": "2026-12-26T21:00:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-26-stranger-than-heaven-explainer": {
   "commission": "reel",
@@ -16671,7 +16734,8 @@
   "forms": {
    "quick": {
     "slot": "2026-12-26T20:25:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "reel": {
     "slot": "2026-12-26T17:00:00Z",
@@ -16679,13 +16743,29 @@
    },
    "story": {
     "slot": "2026-12-26T20:25:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-26T17:00:00Z",
-  "since": "2026-12-26T16:35:27Z",
+  "note": "quick live 2026-12-26T16:25:06Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-26T16:25:06Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2026-12-26T16:25:12Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-26T16:25:06Z",
+  "quick_at": "2026-12-26T16:25:06Z",
+  "since": "2026-12-26T16:25:06Z",
   "slot": "2026-12-26T17:00:00Z",
-  "state": "scheduled"
+  "state": "quick_out",
+  "story_at": "2026-12-26T16:25:12Z"
  },
  "2026-12-26-vindictus-defying-fate-open-beta-january": {
   "commission": "reel",
