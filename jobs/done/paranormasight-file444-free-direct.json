@@ -96,22 +96,10 @@
   ],
   [
    2,
-   2,
-   [
-    [
-     "وتظهر فيها المحققة سوبارو إيريو\nلأول مرة في السلسلة.",
-     {
-      "size": 44
-     }
-    ]
-   ]
-  ],
-  [
-   3,
    3,
    [
     [
-     "وتتابع سير التحقيق\nعبر تطبيق مراسلة.",
+     "وتظهر فيها المحققة سوبارو إيريو لأول مرة في\nالسلسلة. وتتابع سير التحقيق عبر تطبيق مراسلة.",
      {
       "size": 44
      }
@@ -201,5 +189,24 @@
  "rerender": {
   "reason": "one artwork was too few",
   "note": "third dispatch: three more official FILE444 pictures from the press release, hook-first line shortened"
- }
+ },
+ "text_fit": {
+  "fitted": true,
+  "result": "fixed"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fixed",
+   "at": "2026-12-26T01:42:42Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fixed",
+   "at": "2026-12-26T01:42:42Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it",
+   "station": "text_fit"
+  }
+ ]
 }
