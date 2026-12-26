@@ -1,0 +1,51 @@
+{
+ "story": "2026-12-27-january-2027-look-ahead",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-26T20:21:27Z",
+   "by": "ad0a0bda18391b11f",
+   "hash_read": "e6749ac7d5beba3aca762973dba79314181c1f289fd591c963366d2149637c97",
+   "claims": 12,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "repeat",
+     "field": "spoken",
+     "text": "هذه مواعيد سبع ألعاب قادمة في يناير 2027.",
+     "why": "the first line repeats the headline (سبع ألعاب قادمة يناير 2027): it gives the next fact (who said it, what changes, what is not confirmed)"
+    },
+    {
+     "kind": "attribution",
+     "field": "post_instagram",
+     "text": "المصدر: صفحات الألعاب على Steam وApp Store وموقع نينتيندو، وبيان D3Publisher.",
+     "why": "SEGA is missing. The Stranger Than Heaven date (15 January) comes from SEGA's own release page, not from any source listed."
+    },
+    {
+     "kind": "attribution",
+     "field": "source",
+     "text": "صفحات المتاجر الرسمية",
+     "why": "Not all dates come from store pages: Stranger Than Heaven is from SEGA's release page and EARTH DEFENSE FORCE 6 from D3Publisher's press release. The credit should cover publisher announcements too."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-26T20:22:01Z",
+   "by": "a0d179d788ca63cb6",
+   "hash_read": "618eab63eafe39c176e8299961f640088ccee4697123229109f313d9e2ea1884",
+   "claims": 11,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-618eab63eafe",
+  "hash": "618eab63eafe39c176e8299961f640088ccee4697123229109f313d9e2ea1884",
+  "at": "2026-12-26T20:22:01Z",
+  "by": "a0d179d788ca63cb6",
+  "round": 2
+ }
+}
