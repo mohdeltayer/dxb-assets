@@ -15845,17 +15845,27 @@
   "forms": {
    "quick": {
     "slot": "2026-12-26T06:25:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "reel": {
     "slot": "2026-12-26T05:00:00Z",
     "state": "scheduled"
    }
   },
-  "note": "reel scheduled for 2026-12-26T05:00:00Z",
-  "since": "2026-12-26T02:34:53Z",
+  "note": "quick live 2026-12-26T02:25:09Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-26T02:25:09Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-26T02:25:09Z",
+  "quick_at": "2026-12-26T02:25:09Z",
+  "since": "2026-12-26T02:25:09Z",
   "slot": "2026-12-26T05:00:00Z",
-  "state": "scheduled"
+  "state": "quick_out"
  },
  "2026-12-26-edf-6-2-broadcast-new-enemy": {
   "commission": "reel",
@@ -15956,15 +15966,28 @@
  "2026-12-26-shin-megami-tensei-35th-year-r2": {
   "commission": "reel",
   "forms": {
+   "quick": {
+    "state": "published",
+    "via": "buffer"
+   },
    "reel": {
     "slot": "2026-12-26T05:30:00Z",
     "state": "scheduled"
    }
   },
-  "note": "reel scheduled for 2026-12-26T05:30:00Z (was: building)",
-  "since": "2026-12-26T02:49:42Z",
+  "note": "quick live 2026-12-26T02:50:02Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-26T02:50:02Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-26T02:50:02Z",
+  "quick_at": "2026-12-26T02:50:02Z",
+  "since": "2026-12-26T02:50:02Z",
   "slot": "2026-12-26T05:30:00Z",
-  "state": "scheduled"
+  "state": "quick_out"
  },
  "2026-12-26-stranger-than-heaven-explainer": {
   "commission": "reel",
