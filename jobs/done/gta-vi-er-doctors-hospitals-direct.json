@@ -119,23 +119,11 @@
    ]
   ],
   [
-   2,
-   4,
-   [
-    [
-     "وقد أرسلت الكلية رسالتها إلى روكستار\nيوم 15 ديسمبر، وتضم نحو 38 ألف عضو.",
-     {
-      "size": 40
-     }
-    ]
-   ]
-  ],
-  [
-   4,
+   3,
    6,
    [
     [
-     "وبحسب Dexerto،\nلم ترد روكستار حتى 23 ديسمبر.",
+     "وقد أرسلت الكلية رسالتها إلى روكستار\nيوم 15 ديسمبر، وتضم نحو 38 ألف عضو.\nوبحسب Dexerto، لم ترد روكستار حتى 23 ديسمبر.",
      {
       "size": 40
      }
@@ -309,5 +297,24 @@
  "hook_first": {
   "block": "مستشفيات GTA VI",
   "line": "أطباء يطالبون بمنع العنف فيها"
- }
+ },
+ "text_fit": {
+  "fitted": true,
+  "result": "fixed"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fixed",
+   "at": "2026-12-26T16:35:25Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fixed",
+   "at": "2026-12-26T16:35:25Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it",
+   "station": "text_fit"
+  }
+ ]
 }
