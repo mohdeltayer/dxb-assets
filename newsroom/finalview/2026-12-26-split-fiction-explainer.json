@@ -1,0 +1,76 @@
+{
+ "story": "2026-12-26-split-fiction-explainer",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-26T17:50:27Z",
+   "by": "afcb60bea95db6516",
+   "file": "/tmp/claude-0/-home-user-dxb-queue/1f358b33-7f8e-51e6-abe5-1d31ba197ca5/scratchpad/vsf/reel.mp4",
+   "sha": "b9b454a8a9e7f8b30aa05df8b6b2b0286b45c5848611f9047f3154e98cda9d47",
+   "cap_hash": "403a190c4752168b83b123826b4710d595970ffe0513e1232d9226d4ae8827d1",
+   "believes": [
+    "Split Fiction is a two-player co-op adventure from Hazelight, the developer of It Takes Two.",
+    "It follows two writers, Mio and Zoe, who are trapped inside their own stories and move between sci-fi and fantasy worlds.",
+    "This is a guide the outlet compiled from the Steam page, not breaking news. Caption readers also learn it released on 6 March 2025 from Electronic Arts and that the Steam page lists no Arabic."
+   ],
+   "faults": [
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "cover",
+     "text": "مغامرة تعاونية لشخصين",
+     "why": "The grey subtitle has low contrast against the background. It can be read, but it is much weaker than the title (it may be mid fade-in at 0.4s).",
+     "owner": "text_fit"
+    }
+   ],
+   "notes": [],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-26T17:51:11Z",
+   "by": "a59743800e2f8e7e5",
+   "file": "/tmp/claude-0/-home-user-dxb-queue/1f358b33-7f8e-51e6-abe5-1d31ba197ca5/scratchpad/vsf/reel.mp4",
+   "sha": "b9b454a8a9e7f8b30aa05df8b6b2b0286b45c5848611f9047f3154e98cda9d47",
+   "cap_hash": "403a190c4752168b83b123826b4710d595970ffe0513e1232d9226d4ae8827d1",
+   "believes": [
+    "هذا دليل تعريفي من إعداد الحساب عن لعبة Split Fiction، وليس خبراً جديداً",
+    "Split Fiction مغامرة تعاونية لشخصين من استوديو Hazelight مطوّر It Takes Two",
+    "بطلتا اللعبة كاتبتان، Mio وZoe، عالقتان داخل قصصهما وتتنقلان بين عوالم الخيال العلمي والفانتازيا",
+    "المعلومات من Steam واللقطات من عرض اللعب"
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "cover",
+     "severity": "minor",
+     "where": "cover",
+     "text": "Only one of the two heroines is shown in full; the second is cut off at the right edge (boot and part of the body).",
+     "why": "The cover says it is a two-person co-op adventure, but the picture reads as a single-hero game."
+    },
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "frame 3.0s-15.5s",
+     "text": "المصدر: Steam · اللقطات من عرض اللعب",
+     "why": "Small, thin, pale lavender text that is hard to read on a phone, especially over the lighter blurred background (13.0s)."
+    },
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 3.0s-15.5s",
+     "text": "A faint circular play-button mark at the upper left, above the picture (clearest at 3.0s, 5.5s, 13.0s and 15.5s).",
+     "why": "It looks like a leftover player icon or watermark in the blurred background and may be mistaken for a tappable button."
+    }
+   ],
+   "result": "approved"
+  }
+ ],
+ "approval": {
+  "id": "fv-b9b454a8a9-403a19",
+  "sha": "b9b454a8a9e7f8b30aa05df8b6b2b0286b45c5848611f9047f3154e98cda9d47",
+  "cap_hash": "403a190c4752168b83b123826b4710d595970ffe0513e1232d9226d4ae8827d1",
+  "file": "/tmp/claude-0/-home-user-dxb-queue/1f358b33-7f8e-51e6-abe5-1d31ba197ca5/scratchpad/vsf/reel.mp4",
+  "at": "2026-12-26T17:51:11Z",
+  "by": "a59743800e2f8e7e5"
+ }
+}

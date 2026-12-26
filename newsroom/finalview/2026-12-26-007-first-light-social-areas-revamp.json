@@ -1,6 +1,6 @@
 {
  "story": "2026-12-26-007-first-light-social-areas-revamp",
- "state": "sent_back",
+ "state": "approved",
  "rounds": [
   {
    "at": "2026-12-26T17:41:59Z",
@@ -47,6 +47,51 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-26T17:57:57Z",
+   "by": "a156281931a58fb95",
+   "file": "cards/2026-12/007-first-light-social-areas-direct-reel-v3.mp4",
+   "sha": "3dc6e05d4c41b9fc103fa7d59ddc3ac9674f82b8489547fcd6ddabb331442b11",
+   "cap_hash": "449de772e6d6668439b559c0e9927f9a4fb5b49de7fcd6c09acf20cb52e6823f",
+   "believes": [
+    "في مقابلة، قال مدير أسلوب اللعب في 007 First Light إن المقاطع الاجتماعية ظهرت باهتة في الاختبارات.",
+    "الفريق أعاد صياغة هذه المقاطع وأراد تحديين على الأقل في كل موقف.",
+    "المدير لا يعتقد أنهم بلغوا الغاية تماماً."
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "certainty",
+     "severity": "minor",
+     "where": "frame 15.5s-18.0s",
+     "text": "ولا يرى المدير أنهم بلغوا الغاية تماماً.",
+     "why": "المصدر يقول \"I'm not sure we went all the way there\"، أي أنه غير متأكد من بلوغ الغاية، والصياغة على الشاشة أكثر جزماً قليلاً."
+    },
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "cover",
+     "text": "إعادة عمل مقاطعها الاجتماعية",
+     "why": "لا يذكر الغلاف ولا الشاشة أن ذلك جرى أثناء التطوير قبل الإصدار، فقد يظنه مشاهد تحديثاً جديداً. الفعل الماضي و«الاختبارات» يخففان ذلك، والتعليقات توضحه."
+    },
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 8.0s",
+     "text": "لقطة مظلمة جداً لشخص قرب نافذة",
+     "why": "المشهد يكاد لا يُرى، ويبدو تسللاً لا مقطعاً اجتماعياً. هو من اللعبة نفسها على ما يظهر."
+    }
+   ],
+   "result": "approved"
   }
- ]
+ ],
+ "approval": {
+  "id": "fv-3dc6e05d4c-449de7",
+  "sha": "3dc6e05d4c41b9fc103fa7d59ddc3ac9674f82b8489547fcd6ddabb331442b11",
+  "cap_hash": "449de772e6d6668439b559c0e9927f9a4fb5b49de7fcd6c09acf20cb52e6823f",
+  "file": "cards/2026-12/007-first-light-social-areas-direct-reel-v3.mp4",
+  "at": "2026-12-26T17:57:57Z",
+  "by": "a156281931a58fb95"
+ }
 }

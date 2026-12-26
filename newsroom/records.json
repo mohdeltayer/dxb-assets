@@ -15856,11 +15856,15 @@
    "quick": {
     "slot": "2026-12-26T21:25:00+04:00",
     "state": "scheduled"
+   },
+   "reel": {
+    "slot": "2026-12-26T18:30:00Z",
+    "state": "scheduled"
    }
   },
-  "note": "quick scheduled for 2026-12-26T21:25:00+04:00 (was: building)",
-  "since": "2026-12-26T17:13:23Z",
-  "slot": "2026-12-26T21:25:00+04:00",
+  "note": "reel scheduled for 2026-12-26T18:30:00Z",
+  "since": "2026-12-26T17:58:18Z",
+  "slot": "2026-12-26T18:30:00Z",
   "state": "scheduled"
  },
  "2026-12-26-ace-combat-8-explainer": {
@@ -16190,7 +16194,8 @@
    },
    "reel": {
     "slot": "2026-12-26T17:30:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": "2026-12-26T20:37:00+04:00",
@@ -16198,7 +16203,7 @@
     "via": "buffer"
    }
   },
-  "note": "quick live 2026-12-26T16:37:00Z; Reel owed (was: scheduled)",
+  "note": "reel live 2026-12-26T21:30:00+04:00 (was: quick_out)",
   "published": [
    {
     "kind": "quick",
@@ -16209,13 +16214,18 @@
     "kind": "story",
     "published_at": "2026-12-26T16:37:00Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-26T17:58:19Z"
    }
   ],
   "published_at": "2026-12-26T16:37:00Z",
   "quick_at": "2026-12-26T16:37:00Z",
-  "since": "2026-12-26T16:37:00Z",
+  "reel_at": "2026-12-26T17:58:19Z",
+  "since": "2026-12-26T21:30:00+04:00",
   "slot": "2026-12-26T17:30:00Z",
-  "state": "quick_out",
+  "state": "published",
   "story_at": "2026-12-26T16:37:00Z"
  },
  "2026-12-26-hotline-miami-collection-switch-sale": {
@@ -16628,6 +16638,18 @@
   "slot": "2026-12-26T12:00:00+04:00",
   "state": "published"
  },
+ "2026-12-26-split-fiction-explainer": {
+  "forms": {
+   "reel": {
+    "slot": "2026-12-27T07:00:00Z",
+    "state": "scheduled"
+   }
+  },
+  "note": "reel scheduled for 2026-12-27T07:00:00Z",
+  "since": "2026-12-26T17:55:42Z",
+  "slot": "2026-12-27T07:00:00Z",
+  "state": "scheduled"
+ },
  "2026-12-26-steam-deck-sales-estimate-2026": {
   "commission": "quick",
   "forms": {
@@ -16786,7 +16808,8 @@
    },
    "reel": {
     "slot": "2026-12-26T17:00:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": "2026-12-26T20:25:00+04:00",
@@ -16794,7 +16817,7 @@
     "via": "buffer"
    }
   },
-  "note": "quick live 2026-12-26T16:25:06Z; Reel owed (was: scheduled)",
+  "note": "reel live 2026-12-26T21:00:00+04:00 (was: quick_out)",
   "published": [
    {
     "kind": "quick",
@@ -16805,13 +16828,18 @@
     "kind": "story",
     "published_at": "2026-12-26T16:25:00Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-26T17:58:19Z"
    }
   ],
   "published_at": "2026-12-26T16:25:00Z",
   "quick_at": "2026-12-26T16:25:00Z",
-  "since": "2026-12-26T16:25:06Z",
+  "reel_at": "2026-12-26T17:58:19Z",
+  "since": "2026-12-26T21:00:00+04:00",
   "slot": "2026-12-26T17:00:00Z",
-  "state": "quick_out",
+  "state": "published",
   "story_at": "2026-12-26T16:25:00Z"
  },
  "2026-12-26-vindictus-defying-fate-open-beta-january": {
