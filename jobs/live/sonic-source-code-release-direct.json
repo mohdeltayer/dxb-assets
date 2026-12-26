@@ -46,10 +46,10 @@
  "lines": [
   [
    0,
-   2,
+   3,
    [
     [
-     "نشرت مجموعة Hidden Palace مع DevStash\nشيفرة Sonic 1 و Sonic 2 المصدرية،\nوتقول إن متبرعًا قدمها لها.",
+     "نشرت مجموعة Hidden Palace مع DevStash\nشيفرة Sonic 1 و Sonic 2 المصدرية، وتقول إن متبرعًا\nقدمها لها. وتضم الحزمة أكثر من 5000 ملف.",
      {
       "size": 40
      }
@@ -57,11 +57,11 @@
    ]
   ],
   [
-   3,
+   4,
    5,
    [
     [
-     "وتضم الحزمة أكثر من 5000 ملف.\nوبحسب VGTimes، فيها نسخة من مرحلة\nHidden Palace Zone المحذوفة من Sonic 2.",
+     "وبحسب VGTimes، فيها نسخة من\nمرحلة Hidden Palace Zone المحذوفة من Sonic 2.",
      {
       "size": 40
      }
@@ -281,5 +281,24 @@
  "angle": {
   "why_now": "Hidden Palace released the files at Christmas, thirty five years after the first game, after an earlier AI written summary this month drew criticism.",
   "what_it_means_here": "This is a preservation group publishing files from an unnamed donor; SEGA has not been quoted in either source, so it stays labelled as a leak."
- }
+ },
+ "text_fit": {
+  "fitted": true,
+  "result": "fixed"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fixed",
+   "at": "2026-12-26T10:26:01Z",
+   "what": "lines 1-2: re-broken at whole clauses; lines 1-2: reading time: two whole clauses share one line; lines 1-2: reading time: a line is still short of its shots; the render lengthens the shot under it"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fixed",
+   "at": "2026-12-26T10:26:01Z",
+   "what": "lines 1-2: re-broken at whole clauses; lines 1-2: reading time: two whole clauses share one line; lines 1-2: reading time: a line is still short of its shots; the render lengthens the shot under it",
+   "station": "text_fit"
+  }
+ ]
 }
