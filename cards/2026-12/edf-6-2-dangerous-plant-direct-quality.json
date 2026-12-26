@@ -1,0 +1,45 @@
+{
+ "label": "qc:check",
+ "flags": [
+  "cover picture enlarged 2.37x (accepted up to 1.5x)",
+  "cover looks soft (detail 0.83, minimum 1.2)"
+ ],
+ "numbers": {
+  "cover_scale": 2.37,
+  "body_scales": [
+   [
+    "edf62-plant.jpg",
+    0.75
+   ],
+   [
+    "edf62-swarm.jpg",
+    0.75
+   ],
+   [
+    "edf62-drones.jpg",
+    0.75
+   ],
+   [
+    "edf62-city.jpg",
+    0.75
+   ],
+   [
+    "edf62-mech.jpg",
+    0.75
+   ],
+   [
+    "edf62-soldier.jpg",
+    0.75
+   ]
+  ],
+  "cover_detail": 0.83,
+  "text_px": {
+   "hook": 84,
+   "header": 76,
+   "lines": 56
+  },
+  "lines_per_card": 2
+ },
+ "look": "not configured (no ANTHROPIC_API_KEY on this runner)",
+ "secs": 1.9
+}
