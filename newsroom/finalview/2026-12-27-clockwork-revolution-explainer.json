@@ -1,6 +1,6 @@
 {
  "story": "2026-12-27-clockwork-revolution-explainer",
- "state": "sent_back",
+ "state": "approved",
  "rounds": [
   {
    "at": "2026-12-26T21:45:03Z",
@@ -33,6 +33,45 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-26T22:35:53Z",
+   "by": "fv-viewer-2",
+   "file": "/tmp/claude-0/-home-user-dxb-queue/360f604e-7eae-51c8-acd1-0e9a285a3854/scratchpad/cw/v3.mp4",
+   "sha": "95afdc1e9327398f8efe1d505635e2293a90b47c72c6e0df6fc9a6dd661a4d4d",
+   "cap_hash": "0c72ab20449fb9cc38ab70c8daa612be05560a2c9a19bb567fd290cb8bbe26ec",
+   "believes": [
+    "This is an outlet-made guide (دليل) to Clockwork Revolution, not breaking news",
+    "It is a steampunk role-playing game from inXile set in Avalon, where you play Morgan Vanette",
+    "You travel between past and present and your choices in the past change the city",
+    "It releases in 2027 on Xbox Series X|S and PC (captions add first-person view and day-one Game Pass)"
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 10.5s",
+     "text": "Character card labelled 'ULYSSES' above the line 'وتلعب فيها بشخصية Morgan Vanette'",
+     "why": "A quick viewer could take Ulysses for the playable character; Ulysses is a fellow Rotten Row Hooligan. The on-screen name limits the confusion."
+    },
+    {
+     "kind": "name",
+     "severity": "minor",
+     "where": "cover",
+     "text": "تغيير الماضي في Clockwork",
+     "why": "The headline shortens the game's name; the full 'Clockwork Revolution' appears just below."
+    }
+   ],
+   "result": "approved"
   }
- ]
+ ],
+ "approval": {
+  "id": "fv-95afdc1e93-0c72ab",
+  "sha": "95afdc1e9327398f8efe1d505635e2293a90b47c72c6e0df6fc9a6dd661a4d4d",
+  "cap_hash": "0c72ab20449fb9cc38ab70c8daa612be05560a2c9a19bb567fd290cb8bbe26ec",
+  "file": "/tmp/claude-0/-home-user-dxb-queue/360f604e-7eae-51c8-acd1-0e9a285a3854/scratchpad/cw/v3.mp4",
+  "at": "2026-12-26T22:35:53Z",
+  "by": "fv-viewer-2"
+ }
 }
