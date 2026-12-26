@@ -22,7 +22,7 @@
  "name": "007-first-light-social-areas-direct",
  "story": "2026-12-26-007-first-light-social-areas-revamp",
  "footage_source": "https://store.steampowered.com/app/3768760/",
- "out": "cards/2026-12/007-first-light-social-areas-direct-reel-v1.mp4",
+ "out": "cards/2026-12/007-first-light-social-areas-direct-reel-v2.mp4",
  "footage": [
   {
    "file": "007-first-light-gameplay.mp4",
@@ -143,7 +143,7 @@
   ]
  ],
  "spoken": "يقول مدير أسلوب اللعب إن المقاطع الاجتماعية ظهرت باهتة في الاختبارات. فأعاد الفريق صياغتها، وأراد تحديين على الأقل في كل موقف. ولا يرى المدير أنهم بلغوا الغاية تمامًا.",
- "headline": "إعادة عمل كبيرة قبل\nإصدار 007 First Light",
+ "headline": "لعبة 007\nإعادة عمل كبيرة قبل\nإصدار لعبة First Light",
  "label": "حوار",
  "chip": "حوار",
  "game": "007 First Light",
@@ -318,43 +318,6 @@
    0
   ]
  ],
- "text_fit": {
-  "fitted": true,
-  "result": "fixed"
- },
- "stations": {
-  "text_fit": {
-   "result": "fixed",
-   "at": "2026-12-26T17:23:18Z",
-   "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it"
-  },
-  "sound": {
-   "result": "pass",
-   "at": "2026-12-26T17:23:20Z"
-  },
-  "assets": {
-   "result": "pass",
-   "at": "2026-12-26T17:23:21Z"
-  }
- },
- "stations_log": [
-  {
-   "result": "fixed",
-   "at": "2026-12-26T17:23:18Z",
-   "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it",
-   "station": "text_fit"
-  },
-  {
-   "result": "pass",
-   "at": "2026-12-26T17:23:20Z",
-   "station": "sound"
-  },
-  {
-   "result": "pass",
-   "at": "2026-12-26T17:23:21Z",
-   "station": "assets"
-  }
- ],
  "sound_station": [
   {
    "result": "pass",
@@ -380,5 +343,26 @@
   "latest_release": null,
   "actions": [],
   "secs": 0.0
- }
+ },
+ "rerender": {
+  "reason": "headline order",
+  "note": "007 First Light drew as First Light 007 in the right-to-left headline; headline reworded"
+ },
+ "text_fit": {
+  "fitted": true,
+  "result": "pass"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "pass",
+   "at": "2026-12-26T17:34:10Z"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "pass",
+   "at": "2026-12-26T17:34:10Z",
+   "station": "text_fit"
+  }
+ ]
 }

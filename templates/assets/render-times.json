@@ -429772,5 +429772,194 @@
   "sound": "bed:neon_c (news story, our bed)",
   "footage": true,
   "upload_secs": 3.0
+ },
+ {
+  "name": "007-first-light-social-areas-direct-reel-v2.mp4",
+  "profile": "standard",
+  "at": "2026-12-26T17:36Z",
+  "stages": {
+   "checks": 10.2,
+   "montage": 23.7,
+   "text": 22.3,
+   "audio": 0.5,
+   "outro": 12.5
+  },
+  "total": 69.1,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-26T17:35Z",
+  "finished_at": "2026-12-26T17:36Z",
+  "render_min": 1.15,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "007-first-light-gameplay.mp4",
+    "start": 42.9,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.73,
+    "rows": 816,
+    "zoom": 0.56,
+    "zoom_fill": 2.35,
+    "lowbit": false
+   },
+   {
+    "shot": 1,
+    "file": "007-first-light-gameplay.mp4",
+    "start": 24.8,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.73,
+    "rows": 816,
+    "zoom": 0.56,
+    "zoom_fill": 2.35,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "007-first-light-gameplay.mp4",
+    "start": 18.45,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.73,
+    "rows": 816,
+    "zoom": 0.56,
+    "zoom_fill": 2.35,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "007-first-light-gameplay.mp4",
+    "start": 60.15,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.73,
+    "rows": 816,
+    "zoom": 0.56,
+    "zoom_fill": 2.35,
+    "lowbit": false
+   },
+   {
+    "shot": 4,
+    "file": "007-first-light-gameplay.mp4",
+    "start": 23.35,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.73,
+    "rows": 816,
+    "zoom": 0.56,
+    "zoom_fill": 2.35,
+    "lowbit": false
+   },
+   {
+    "shot": 5,
+    "file": "007-first-light-gameplay.mp4",
+    "start": 13.6,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.73,
+    "rows": 816,
+    "zoom": 0.56,
+    "zoom_fill": 2.35,
+    "lowbit": false
+   },
+   {
+    "shot": 6,
+    "file": "007-first-light-gameplay.mp4",
+    "start": 20.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.73,
+    "rows": 816,
+    "zoom": 0.56,
+    "zoom_fill": 2.35,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 0.56,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 2.35,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "hook-first (named by the job: 007-first-light-social-cover.jpg)",
+  "cover_rung": "hook-first: named picture",
+  "cover_art": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/57f095599bf805b32292785ef1e9d5a9dc618e42/live/2026-12-26/007-first-light-social-cover.jpg",
+  "cover_rule4": "hook-first checks: whole face, the head is cut at the top",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -18.58,
+   "input_tp": -6.21,
+   "gain_db": 4.58,
+   "target": -14.0,
+   "card_untouched_from": 18.233,
+   "result": "fixed",
+   "what": "body -18.6 LUFS, -6.2 dBTP: one gain of +4.58 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 12.6,
+   "still_share": 0.116,
+   "longest_still": 1.7,
+   "cuts_per_10s": 4.42,
+   "held_under_text": 0.022,
+   "secs": 18.1,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 8.9,
+   "shots": 11.7,
+   "checks": 51.9,
+   "render": 164.3,
+   "after": 38.6
+  },
+  "softgate": {
+   "warnings": 5,
+   "ladder": [
+    {
+     "kind": "text",
+     "slot": "line 1",
+     "step": "a",
+     "why": "3.9 s of 5.4 s: shot 2 lengthened by 1.58 s"
+    },
+    {
+     "kind": "text",
+     "slot": "line 2",
+     "step": "a",
+     "why": "6.1 s of 7.4 s: shot 6 lengthened by 1.4 s"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 276,
+  "queue_wait_secs": 2,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1286,
+  "peak_mem_mb": 2309,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 111092,
+  "peak_disk_mb": 112054,
+  "min_disk_free_mb": 134052,
+  "setup_min": 0.12,
+  "story": "007-first-light-social-areas-direct",
+  "job_sha": "a2633f33ac2f8822b7fb908f82d32516448437e1",
+  "dispatches": 2,
+  "sound": "bed:neon_c (news story, our bed)",
+  "footage": true
  }
 ]
