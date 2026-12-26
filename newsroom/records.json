@@ -15952,13 +15952,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-26T11:22:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-26T11:22:00+04:00 (was: building)",
-  "since": "2026-12-26T07:13:20Z",
+  "note": "quick live 2026-12-26T07:22:02Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-26T07:22:02Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-26T07:22:02Z",
+  "quick_at": "2026-12-26T07:22:02Z",
+  "since": "2026-12-26T07:22:02Z",
   "slot": "2026-12-26T11:22:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-26-mega-man-dual-override-explainer": {
   "forms": {
@@ -16107,8 +16117,16 @@
  },
  "2026-12-26-sonic-source-code-hidden-palace": {
   "commission": "quick",
-  "since": "2026-12-26T07:11:52Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-26T12:00:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-26T12:00:00+04:00 (was: building)",
+  "since": "2026-12-26T07:43:38Z",
+  "slot": "2026-12-26T12:00:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-26-stranger-than-heaven-explainer": {
   "commission": "reel",
