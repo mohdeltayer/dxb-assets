@@ -15876,13 +15876,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-26T15:10:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-26T15:10:00+04:00 (was: building)",
-  "since": "2026-12-26T10:44:03Z",
+  "note": "quick live 2026-12-26T11:10:05Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-26T11:10:05Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-26T11:10:05Z",
+  "quick_at": "2026-12-26T11:10:05Z",
+  "since": "2026-12-26T11:10:05Z",
   "slot": "2026-12-26T15:10:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-26-danganronpa-2x2-leak-warning": {
   "commission": "reel",
@@ -16033,13 +16043,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-26T15:10:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-26T15:10:00+04:00 (was: building)",
-  "since": "2026-12-26T10:44:03Z",
+  "note": "quick live 2026-12-26T11:10:05Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-26T11:10:05Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-26T11:10:05Z",
+  "quick_at": "2026-12-26T11:10:05Z",
+  "since": "2026-12-26T11:10:05Z",
   "slot": "2026-12-26T15:10:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-26-mega-man-dual-override-explainer": {
   "forms": {
@@ -16089,26 +16109,56 @@
   "forms": {
    "quick": {
     "slot": "2026-12-26T15:10:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-26T15:10:00+04:00 (was: building)",
-  "since": "2026-12-26T10:44:03Z",
+  "note": "quick live 2026-12-26T11:10:05Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-26T11:10:05Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-26T11:10:05Z",
+  "quick_at": "2026-12-26T11:10:05Z",
+  "since": "2026-12-26T11:10:05Z",
   "slot": "2026-12-26T15:10:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-26-moon-sweepers-2-million-copies": {
   "commission": "quick",
   "forms": {
    "quick": {
     "slot": "2026-12-26T15:00:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
+   },
+   "story": {
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-26T15:00:00+04:00 (was: building)",
-  "since": "2026-12-26T10:44:03Z",
+  "note": "quick live 2026-12-26T11:00:05Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-26T11:00:05Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2026-12-26T11:00:23Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-26T11:00:05Z",
+  "quick_at": "2026-12-26T11:00:05Z",
+  "since": "2026-12-26T11:00:05Z",
   "slot": "2026-12-26T15:00:00+04:00",
-  "state": "scheduled"
+  "state": "published",
+  "story_at": "2026-12-26T11:00:23Z"
  },
  "2026-12-26-paranormasight-file444-free-arg": {
   "commission": "quick",
