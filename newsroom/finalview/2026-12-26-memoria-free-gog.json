@@ -1,0 +1,112 @@
+{
+ "story": "2026-12-26-memoria-free-gog",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-26T23:41:07Z",
+   "by": "a86208784d7728b9d",
+   "file": "/tmp/claude-0/-home-user-dxb-queue/9c9d2c77-a4a8-51bd-9df7-96aec07d32bd/scratchpad/mem/m-reel-v1.mp4",
+   "sha": "15bce18a778d9b1bce7c6af26f1c292d10adecbc21ce3459ec9c9379192a578b",
+   "cap_hash": "6dfdb02470c05ef054875c356708815e6635d632d40cb7dbefc6d01c5dfc9af2",
+   "believes": [
+    "The adventure game Memoria is free on GOG and stays in your library if added before 28 December, 6 PM Dubai time",
+    "It is a 2013 adventure by Daedalic set in The Dark Eye world, with a story across two eras and two heroes, Sadja and Geron",
+    "This is an outlet report (Game*Spark), shown with footage from the game's trailers"
+   ],
+   "faults": [
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "cover",
+     "text": "مجانية على GOG حتى 28 ديسمبر",
+     "why": "The thin grey subtitle is faint compared with the headline, though still readable.",
+     "owner": "text_fit"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 15.5s",
+     "text": "Very dark shot of a tent",
+     "why": "Little is visible on a phone; all text stays clear."
+    },
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 18s",
+     "text": "Washed-out bright flash from the trailer",
+     "why": "The picture is barely recognisable at this moment; it looks like a transition and the text stays readable."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-26T23:42:04Z",
+   "by": "a20c5ab4dfc1cf184",
+   "file": "/tmp/claude-0/-home-user-dxb-queue/9c9d2c77-a4a8-51bd-9df7-96aec07d32bd/scratchpad/mem/m-reel-v1.mp4",
+   "sha": "15bce18a778d9b1bce7c6af26f1c292d10adecbc21ce3459ec9c9379192a578b",
+   "cap_hash": "6dfdb02470c05ef054875c356708815e6635d632d40cb7dbefc6d01c5dfc9af2",
+   "believes": [
+    "Memoria (The Dark Eye: Memoria), a 2013 adventure by Daedalic, is free on GOG for a limited time.",
+    "It must be added to the GOG library before 28 December, 6 PM Dubai time, and then stays in the library.",
+    "It is set in The Dark Eye world and follows two protagonists, Sadja and Geron, across two times.",
+    "This is reported by an outlet (Game*Spark)."
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "cover",
+     "severity": "minor",
+     "where": "cover",
+     "text": "مجانية على GOG حتى 28 ديسمبر (small grey line under the name block)",
+     "why": "It carries the core news (free, and the deadline) but is thin muted grey, the weakest text on the cover. Readable at full size, easy to miss on a phone or in a grid thumbnail."
+    },
+    {
+     "kind": "certainty",
+     "severity": "minor",
+     "where": "cover",
+     "text": "حتى 28 ديسمبر",
+     "why": "No hour: a viewer could think all of 28 December counts, but the offer ends 6 PM Dubai time. The hour appears later in the Reel and in the captions."
+    },
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "frame 3.0s-20.5s",
+     "text": "المصدر: Game*Spark · من عرضي اللعبة",
+     "why": "Very small, faint credit line, weakest over the bright flash at 18.0s. The main lines stay readable."
+    },
+    {
+     "kind": "attribution",
+     "severity": "minor",
+     "where": "frame 3.0s-13.0s",
+     "text": "المصدر: Game*Spark under the 2013 date and the Sadja/Geron lines",
+     "why": "The on-screen credit names only Game*Spark, while the year and hero names come from the Steam page. The facts are correct."
+    },
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 15.5s",
+     "text": "very dark tent scene",
+     "why": "The picture is barely visible on a phone; not empty or broken."
+    },
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 18.0s",
+     "text": "near-white washed-out flash",
+     "why": "Looks like a trailer transition; for that instant the picture is unrecognisable."
+    }
+   ],
+   "result": "approved"
+  }
+ ],
+ "approval": {
+  "id": "fv-15bce18a77-6dfdb0",
+  "sha": "15bce18a778d9b1bce7c6af26f1c292d10adecbc21ce3459ec9c9379192a578b",
+  "cap_hash": "6dfdb02470c05ef054875c356708815e6635d632d40cb7dbefc6d01c5dfc9af2",
+  "file": "/tmp/claude-0/-home-user-dxb-queue/9c9d2c77-a4a8-51bd-9df7-96aec07d32bd/scratchpad/mem/m-reel-v1.mp4",
+  "at": "2026-12-26T23:42:04Z",
+  "by": "a20c5ab4dfc1cf184"
+ }
+}
