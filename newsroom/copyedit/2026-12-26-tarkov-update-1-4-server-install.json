@@ -1,6 +1,6 @@
 {
  "story": "2026-12-26-tarkov-update-1-4-server-install",
- "state": "approved",
+ "state": "sent_back",
  "rounds": [
   {
    "at": "2026-12-26T00:13:54Z",
@@ -10,14 +10,51 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-26T03:19:47Z",
+   "by": "afc44b8fa7d4262d5",
+   "hash_read": "7c4543d6cdd8de7e6e33e46d018eb27d5250f00ee93851bb314a17778736ddba",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "repeat",
+     "field": "spoken",
+     "text": "تبدأ Escape from Tarkov تثبيت التحديث 1.4.0.0 اليوم الساعة 11 صباحًا بتوقيت دبي، قبل انطلاق موسم UNTAR Control.",
+     "why": "the first line repeats the headline (موسم UNTAR Control Tarkov): it gives the next fact (who said it, what changes, what is not confirmed)"
+    },
+    {
+     "kind": "meaning",
+     "field": "hook_first_block",
+     "text": "موسم UNTAR Control",
+     "why": "The block and first line together (موسم UNTAR Control من دون سوق اللاعبين) never name the game. UNTAR Control is only the season name, so a viewer cannot tell that this is about Escape from Tarkov."
+    },
+    {
+     "kind": "meaning",
+     "field": "hook_first_line",
+     "text": "من دون سوق اللاعبين",
+     "why": "Read with the block, this says the season has no player market at all. The source says the market is locked only at the start of the season and is unlocked by a shared player task."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-26T03:20:09Z",
+   "by": "a6673b18050bf04e2",
+   "hash_read": "ff1141b3b1461854e1c8b3d202f56f86c3f1001c93521ff3a92d4c4a4bd1da8f",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "repeat",
+     "field": "spoken",
+     "text": "تبدأ Escape from Tarkov تثبيت التحديث 1.4.0.0 اليوم الساعة 11 صباحًا بتوقيت دبي، قبل انطلاق موسم UNTAR Control.",
+     "why": "the first line repeats the headline (موسم UNTAR Control Tarkov): it gives the next fact (who said it, what changes, what is not confirmed)"
+    }
+   ],
+   "result": "sent_back"
   }
  ],
- "approval": {
-  "id": "ce-bfe7ff9251d2",
-  "hash": "bfe7ff9251d2798d1b2f98f5552aa09f31dbf11b6990b0931446acd1b7d261e3",
-  "at": "2026-12-26T00:13:54Z",
-  "by": "fresh-helper-tarkov",
-  "round": 1
- },
  "event": "other"
 }
