@@ -1,0 +1,496 @@
+{
+ "name": "re-veronica-explainer-direct",
+ "out": "cards/2026-12/re-veronica-explainer-direct-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "no ledger search recorded: python3 newsroom/ledger.py find <words> --record 2026-12-26-resident-evil-veronica-explainer"
+  },
+  {
+   "stage": "build gate",
+   "detail": "story file: \"footage\" missing"
+  },
+  {
+   "stage": "build gate",
+   "detail": "story file: \"subject_person\" missing: null, or {\"name\", \"role\", \"photo_source\"} when a person is the subject (adv-20261111-person-stories-gate)"
+  },
+  {
+   "stage": "build gate",
+   "detail": "spoken: 4 sentences: the paragraph is 2 to 3 sentences, each ending on a full stop"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 1: rev-pv1.mp4 at 5.6 s: too dark; no clean moment among 6 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 3: rev-pv2.mp4 at 46.3 s: black; soft or blurred (3.9); too dark; no clean moment among 6 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 4: rev-pv2.mp4 at 52.7 s: too dark; no clean moment among 6 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 5: rev-pv2.mp4 at 160.0 s: too dark; no clean moment among 6 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 6: rev-pv2.mp4 at 162.6 s: soft or blurred (3.1); soft or blurred (3.5); soft or blurred (3.8); too dark; no clean moment among 6 candidates, kept"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 1,
+   "step": "frames",
+   "why": "kept: too dark"
+  },
+  {
+   "kind": "picture",
+   "slot": 3,
+   "step": "frames",
+   "why": "kept: black; soft or blurred (3.9); too dark"
+  },
+  {
+   "kind": "picture",
+   "slot": 4,
+   "step": "frames",
+   "why": "kept: too dark"
+  },
+  {
+   "kind": "picture",
+   "slot": 5,
+   "step": "frames",
+   "why": "kept: too dark"
+  },
+  {
+   "kind": "picture",
+   "slot": 6,
+   "step": "frames",
+   "why": "kept: soft or blurred (3.1); soft or blurred (3.5); soft or blurred (3.8); too dark"
+  },
+  {
+   "kind": "text",
+   "slot": "line 1",
+   "step": "a",
+   "why": "8.5 s of 8.6 s: shot 3 lengthened by 0.24 s"
+  }
+ ],
+ "job_to_pass_min": 8.0,
+ "at": "2026-12-26T19:32:24Z",
+ "findings": [],
+ "notes": [
+  "length 18.5 s before the end card (target 12 to 20 s)",
+  "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
+  "render_job: lifeless: {\"score\": 26.9, \"still_share\": 0.157, \"longest_still\": 1.8, \"cuts_per_10s\": 0.48, \"held_under_text\": 0.014, \"secs\": 21.0, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+ ],
+ "autofixed": [
+  {
+   "where": "text fit",
+   "rule": "text_fit",
+   "what": "fixed: lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it; cover hook: no form fits two lines by the estimate; the cover's own font check d"
+  }
+ ],
+ "job_sha": "e723b3614bb7341183b19c5dfde0da25788d3e69",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 0.56,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": 1.78,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/re-veronica-explainer-direct-look-1.jpg",
+  "cards/2026-12/re-veronica-explainer-direct-look-2.jpg",
+  "cards/2026-12/re-veronica-explainer-direct-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:neon (evergreen guide, our bed)",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "pass",
+   "what": ""
+  }
+ },
+ "job_path": "jobs/done/re-veronica-explainer-direct.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.13,
+  "fetch": 1.43,
+  "shots": 0.27,
+  "checks": 1.57,
+  "render": 2.81,
+  "after": 0.69,
+  "job": 6.78
+ },
+ "job_after_autofix": {
+  "story_class": "news",
+  "built_by": "production-2",
+  "render_lane": "server",
+  "style": "lines",
+  "template": "trailer",
+  "skin": "house",
+  "cut": false,
+  "track": "bed",
+  "layout": "showcase",
+  "showcase_bg": "blur",
+  "showcase_fit": "full",
+  "showcase_rows": 3,
+  "head_size": 76,
+  "story_blocks": true,
+  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+  "max_zoom": 2.0,
+  "kind_news": "news",
+  "label": "دليل",
+  "chip": "دليل",
+  "certainty": "ours",
+  "date": "2026-12-26",
+  "theme": "crimson",
+  "jingle": "neon",
+  "sound": "neon",
+  "name": "re-veronica-explainer-direct",
+  "story": "2026-12-26-resident-evil-veronica-explainer",
+  "footage_source": "https://store.steampowered.com/app/4824610/",
+  "out": "cards/2026-12/re-veronica-explainer-direct-reel-v1.mp4",
+  "footage": [
+   {
+    "file": "rev-pv2.mp4",
+    "url": "https://video.akamai.steamstatic.com/store_trailers/4824610/2006839009/216f2a8aa573664ba81f54ad4cfd3e5941b99f4c/1796965753/hls_264_master.m3u8?t=1796970325",
+    "stream": true,
+    "seconds": 182,
+    "start": 0,
+    "note": "Capcom's second official trailer on Steam (Arabic subtitles version); its end card reads autumn 2027"
+   },
+   {
+    "file": "rev-pv1.mp4",
+    "url": "https://video.akamai.steamstatic.com/store_trailers/4824610/1058279807/f7b97acdb72b9dfc3b1b6909676e44384e6ec263/1780718455/hls_264_master.m3u8?t=1780721664",
+    "stream": true,
+    "seconds": 30,
+    "start": 0,
+    "note": "Capcom's official announcement trailer on Steam"
+   },
+   {
+    "file": "re-veronica-cover.jpg",
+    "repo": "live/2026-12-26/re-veronica-cover.jpg",
+    "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/82da87395f32b19cd7ff3dd9a00dd5a26204b8d5/live/2026-12-26/re-veronica-cover.jpg",
+    "kind": "keyart",
+    "subject": true,
+    "note": "the official Steam library capsule, Claire and the game logo, used whole"
+   }
+  ],
+  "shots": [
+   [
+    "rev-pv2.mp4",
+    43.2,
+    2.5,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "rev-pv1.mp4",
+    5.6,
+    2.6,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "rev-pv1.mp4",
+    13.4,
+    2.4,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "rev-pv2.mp4",
+    46.3,
+    2.6,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "rev-pv2.mp4",
+    52.7,
+    2.6,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "rev-pv2.mp4",
+    160.0,
+    2.5,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "rev-pv2.mp4",
+    162.6,
+    2.4,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ]
+  ],
+  "lines": [
+   [
+    0,
+    3,
+    [
+     [
+      "ريميك من كابكوم للعبة Code: Veronica\nالصادرة عام 2000. تبحث Claire Redfield\nعن أخيها Chris، فتأسرها قوات Umbrella.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ],
+   [
+    4,
+    6,
+    [
+     [
+      "تنقلها القوات إلى جزيرة Rockfort.\nوتصدر اللعبة في خريف 2027 بترجمة عربية.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    6,
+    "المصدر: Steam · من عرضي اللعبة",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ],
+  "spoken": "ريميك من كابكوم للعبة Code: Veronica الصادرة عام 2000. تبحث Claire Redfield عن أخيها Chris، فتأسرها قوات Umbrella. تنقلها القوات إلى جزيرة Rockfort. وتصدر اللعبة في خريف 2027 بترجمة عربية.",
+  "headline": "دليلك إلى Resident Evil Veronica",
+  "game": "Resident Evil Veronica",
+  "game_short": "Veronica",
+  "game_aliases": [
+   "Resident Evil Veronica",
+   "Resident Evil",
+   "Veronica",
+   "Claire"
+  ],
+  "genre": [
+   "horror",
+   "action"
+  ],
+  "hook": "دليلك إلى\nResident Evil Veronica",
+  "hook_short": "دليلك إلى\nResident Evil Veronica",
+  "opener_hook": "دليلك إلى\nResident Evil Veronica",
+  "hook_first": {
+   "block": "ريميك Veronica",
+   "line": "من Resident Evil في خريف 2027"
+  },
+  "texts": {
+   "instagram": "دليلك إلى Resident Evil Veronica\n\nدليل: ريميك من كابكوم (Capcom) للعبة Code: Veronica الصادرة عام 2000. تسافر Claire Redfield إلى فرنسا بحثًا عن أخيها Chris، فتأسرها قوات Umbrella وتنقلها إلى جزيرة Rockfort. تصدر في خريف 2027، وتدعم العربية في القوائم والترجمة دون دبلجة.\n\nالمصدر: Steam\n\n#ألعاب #أخبار_الألعاب #ResidentEvil #ResidentEvilVeronica",
+   "x": "دليل: Resident Evil Veronica ريميك للعبة Code: Veronica الصادرة عام 2000، تبحث فيه Claire Redfield عن أخيها Chris. يصدر في خريف 2027 بترجمة عربية.",
+   "reel_x": "دليل: تنتظرون Resident Evil Veronica؟ لقطات من أسر Claire على جزيرة Rockfort، والموعد خريف 2027 بترجمة عربية.",
+   "threads": "دليل: Resident Evil Veronica ريميك للعبة Code: Veronica الصادرة عام 2000، تبحث فيه Claire Redfield عن أخيها Chris. يصدر في خريف 2027 بترجمة عربية.\n\nالمصدر: Steam\nhttps://store.steampowered.com/app/4824610/",
+   "reel_threads": "دليل: تنتظرون Resident Evil Veronica؟ لقطات من أسر Claire على جزيرة Rockfort، والموعد خريف 2027 بترجمة عربية.\n\nالمصدر: Steam\nhttps://store.steampowered.com/app/4824610/"
+  },
+  "source": "المصدر: Steam",
+  "opener": {
+   "auto": true,
+   "cover_fixed": true,
+   "cover_at": [
+    [
+     "re-veronica-cover.jpg",
+     0
+    ]
+   ]
+  },
+  "cover_at": [
+   [
+    "re-veronica-cover.jpg",
+    0
+   ]
+  ],
+  "game_footage": false,
+  "bed_reason": "evergreen guide, our bed",
+  "reel_check": {
+   "source read and first report noted": "yes: Steam page",
+   "not already posted (ledger find)": "yes: an earlier news Reel on the autumn date; no guide",
+   "angle before lines": "yes",
+   "footage first, official": "yes: Capcom trailers on Steam",
+   "credit on every clip": "yes",
+   "sound": "our bed",
+   "picture matches the lines": "yes",
+   "no graphic content in any shot": "yes: no blood or creatures in the chosen stretches; final viewing to confirm"
+  },
+  "decision_log": {
+   "new": "the Code: Veronica remake, autumn 2027, with Arabic subtitles",
+   "cover": "(d) the game's own art: Steam library capsule, Claire and logo",
+   "beats": "what it is, who and why, where and when"
+  },
+  "cut_ok": [
+   [
+    "rev-pv2.mp4",
+    43.2,
+    "one stretch of the official trailer"
+   ],
+   [
+    "rev-pv1.mp4",
+    5.6,
+    "one stretch of the official trailer"
+   ],
+   [
+    "rev-pv1.mp4",
+    13.4,
+    "one stretch of the official trailer"
+   ],
+   [
+    "rev-pv2.mp4",
+    46.3,
+    "one stretch of the official trailer"
+   ],
+   [
+    "rev-pv2.mp4",
+    52.7,
+    "one stretch of the official trailer"
+   ],
+   [
+    "rev-pv2.mp4",
+    160.0,
+    "one stretch of the official trailer"
+   ],
+   [
+    "rev-pv2.mp4",
+    162.6,
+    "one stretch of the official trailer"
+   ]
+  ],
+  "frame_ok": [
+   [
+    "rev-pv2.mp4",
+    43.2,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "rev-pv1.mp4",
+    5.6,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "rev-pv1.mp4",
+    13.4,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "rev-pv2.mp4",
+    46.3,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "rev-pv2.mp4",
+    52.7,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "rev-pv2.mp4",
+    160.0,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "rev-pv2.mp4",
+    162.6,
+    "showcase layout shows the whole frame"
+   ]
+  ],
+  "letterbox_ok": [
+   [
+    "rev-pv2.mp4",
+    43.2,
+    "the trailer shown whole"
+   ],
+   [
+    "rev-pv1.mp4",
+    5.6,
+    "the trailer shown whole"
+   ],
+   [
+    "rev-pv1.mp4",
+    13.4,
+    "the trailer shown whole"
+   ],
+   [
+    "rev-pv2.mp4",
+    46.3,
+    "the trailer shown whole"
+   ],
+   [
+    "rev-pv2.mp4",
+    52.7,
+    "the trailer shown whole"
+   ],
+   [
+    "rev-pv2.mp4",
+    160.0,
+    "the trailer shown whole"
+   ],
+   [
+    "rev-pv2.mp4",
+    162.6,
+    "the trailer shown whole"
+   ]
+  ],
+  "text_fit": {
+   "fitted": true,
+   "result": "fixed"
+  },
+  "stations": {
+   "text_fit": {
+    "result": "fixed",
+    "at": "2026-12-26T19:25:28Z",
+    "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it; cover hook: no form fits two lines by the estimate; the cover's own font check d"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "fixed",
+    "at": "2026-12-26T19:25:28Z",
+    "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it; cover hook: no form fits two lines by the estimate; the cover's own font check d",
+    "station": "text_fit"
+   }
+  ]
+ }
+}
