@@ -17036,13 +17036,22 @@
   "forms": {
    "reel": {
     "slot": "2026-12-26T23:15:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-26T23:15:00Z",
-  "since": "2026-12-26T22:53:57Z",
+  "note": "reel live 2026-12-26T23:15:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-26T23:21:30Z"
+   }
+  ],
+  "published_at": "2026-12-26T23:21:30Z",
+  "reel_at": "2026-12-26T23:21:30Z",
+  "since": "2026-12-26T23:15:00Z",
   "slot": "2026-12-26T23:15:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-27-january-2027-look-ahead": {
   "forms": {
