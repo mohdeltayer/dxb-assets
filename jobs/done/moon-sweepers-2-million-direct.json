@@ -7,8 +7,8 @@
  "skin": "house",
  "cut": false,
  "track": "bed",
- "jingle": "neon_c",
- "sound": "neon_c",
+ "jingle": "stats",
+ "sound": "stats",
  "layout": "showcase",
  "showcase_bg": "blur",
  "showcase_fit": "full",
@@ -26,6 +26,14 @@
  "footage_source": "steam:5335510",
  "out": "cards/2026-12/moon-sweepers-2-million-direct-reel-v1.mp4",
  "footage": [
+  {
+   "file": "moon-sweepers-2-million-direct-fresh-major-update-teaser.mp4",
+   "steam": 5335510,
+   "trailer": "Major Update Teaser",
+   "start": 0,
+   "seconds": 120,
+   "published": "2026-12-12"
+  },
   {
    "file": "moon-sweepers-2-million-direct-trailer.mp4",
    "url": "https://video.akamai.steamstatic.com/store_trailers/5335510/342788504/9486723f18c0b96095e59ab99919138b85a4cf77/1791452192/hls_264_master.m3u8?t=1792140970",
@@ -78,7 +86,7 @@
   ],
   [
    "moon-sweepers-2-million-direct-trailer.mp4",
-   7.6,
+   11.1,
    2.6,
    0.0
   ],
@@ -283,6 +291,15 @@
   "text_fit": {
    "result": "pass",
    "at": "2026-12-26T11:28:34Z"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-26T11:37:35Z",
+   "what": "F1 numbers Reel on our bed"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-26T11:37:35Z"
   }
  },
  "stations_log": [
@@ -290,6 +307,46 @@
    "result": "pass",
    "at": "2026-12-26T11:28:34Z",
    "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-26T11:37:35Z",
+   "what": "F1 numbers Reel on our bed",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-26T11:37:35Z",
+   "station": "assets"
   }
- ]
+ ],
+ "sound_station": [
+  {
+   "rule": "F1",
+   "result": "pass",
+   "what": "numbers Reel on our bed"
+  }
+ ],
+ "distinct_pictures": 0,
+ "freshness": {
+  "assets": [
+   {
+    "file": "moon-sweepers-2-million-direct-trailer.mp4",
+    "kind": "video",
+    "date": "2026-10-08",
+    "how": "dated url"
+   },
+   {
+    "file": "moon-sweepers-2-million-direct-cover.jpg",
+    "kind": "keyart",
+    "date": null,
+    "how": "unknown"
+   }
+  ],
+  "latest_release": "2026-10-23",
+  "actions": [
+   "newer official trailer first: «Major Update Teaser» (2026-12-12); older than the release (2026-10-23): moon-sweepers-2-million-direct-trailer.mp4"
+  ],
+  "secs": 0.5
+ }
 }

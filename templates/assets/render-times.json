@@ -426201,5 +426201,187 @@
   "sound": "bed:neon_c (a preservation release story over gameplay clips; our bed)",
   "footage": true,
   "upload_secs": 4.0
+ },
+ {
+  "name": "moon-sweepers-2-million-direct-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-26T11:44Z",
+  "stages": {
+   "checks": 3.8,
+   "montage": 22.4,
+   "text": 24.8,
+   "audio": 0.5,
+   "outro": 17.3
+  },
+  "total": 68.7,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-26T11:43Z",
+  "finished_at": "2026-12-26T11:44Z",
+  "render_min": 1.15,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "moon-sweepers-2-million-direct-trailer.mp4",
+    "start": 4.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.58,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 1,
+    "file": "moon-sweepers-2-million-direct-trailer.mp4",
+    "start": 11.1,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.58,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "moon-sweepers-2-million-direct-trailer.mp4",
+    "start": 7.03,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.58,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "moon-sweepers-2-million-direct-trailer.mp4",
+    "start": 14.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.58,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 4,
+    "file": "moon-sweepers-2-million-direct-trailer.mp4",
+    "start": 20.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.58,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 5,
+    "file": "moon-sweepers-2-million-direct-trailer.mp4",
+    "start": 26.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.58,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 0.56,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 1.78,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "hook-first (named by the job: moon-sweepers-2-million-direct-cover.jpg)",
+  "cover_rung": "hook-first: named picture",
+  "cover_art": "named by the job: moon-sweepers-2-million-direct-cover.jpg",
+  "cover_rule4": "hook-first checks: whole face",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -18.71,
+   "input_tp": -3.82,
+   "gain_db": 2.82,
+   "target": -14.0,
+   "card_untouched_from": 18.667,
+   "result": "fixed",
+   "what": "body -18.7 LUFS, -3.8 dBTP: one gain of +2.82 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 15.8,
+   "still_share": 0.183,
+   "longest_still": 1.8,
+   "cuts_per_10s": 10.22,
+   "held_under_text": 0.005,
+   "secs": 18.6,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 12.9,
+   "shots": 151.1,
+   "checks": 197.6,
+   "render": 153.8,
+   "after": 33.9
+  },
+  "softgate": {
+   "warnings": 2,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 2,
+     "step": "a",
+     "why": "moon-sweepers-2-million-direct-trailer.mp4 at 7.03 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "picture",
+     "slot": 0,
+     "step": "frames",
+     "why": "kept: source text: [text]"
+    },
+    {
+     "kind": "picture",
+     "slot": 2,
+     "step": "frames",
+     "why": "kept: no clear subject (67% empty)"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 550,
+  "queue_wait_secs": 2,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1223,
+  "peak_mem_mb": 2301,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 111739,
+  "peak_disk_mb": 112789,
+  "min_disk_free_mb": 133317,
+  "setup_min": 0.12,
+  "story": "moon-sweepers-2-million-direct",
+  "job_sha": "f94362cdd58ce85d78c00efc4179f7222a8eb0ad",
+  "dispatches": 1,
+  "sound": "bed:stats (a sales milestone over gameplay clips; our bed)",
+  "footage": true
  }
 ]
