@@ -1,0 +1,85 @@
+{
+ "story": "2026-12-26-control-resonant-explainer",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-26T13:23:00Z",
+   "by": "copy-helper-control-1",
+   "hash_read": "36b760885717c349da150c5640ad363777c9227509c318b2984027e526c3e5ba",
+   "claims": 12,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "unsupported",
+     "field": "line4",
+     "text": "ولا تذكر صفحتها هناك دعم اللغة العربية",
+     "why": "The supplied source text has no supported-languages section (title, date, developer, editions and description only), so it cannot show that the Steam page omits Arabic. A viewer would take it that the game has no Arabic. Check the page's language table and add it to the source, or drop the sentence."
+    },
+    {
+     "kind": "unsupported",
+     "field": "spoken",
+     "text": "ولا تذكر صفحتها هناك دعم اللغة العربية",
+     "why": "The supplied source text has no supported-languages section (title, date, developer, editions and description only), so it cannot show that the Steam page omits Arabic. A viewer would take it that the game has no Arabic. Check the page's language table and add it to the source, or drop the sentence."
+    },
+    {
+     "kind": "unsupported",
+     "field": "post_instagram",
+     "text": "ولا تذكر صفحتها هناك دعم اللغة العربية",
+     "why": "The supplied source text has no supported-languages section (title, date, developer, editions and description only), so it cannot show that the Steam page omits Arabic. A viewer would take it that the game has no Arabic. Check the page's language table and add it to the source, or drop the sentence."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-26T13:23:32Z",
+   "by": "copy-helper-control-2",
+   "hash_read": "36b760885717c349da150c5640ad363777c9227509c318b2984027e526c3e5ba",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "hook_first_block",
+     "text": "لعبة CONTROL",
+     "why": "The block is alone on screen and in the profile grid, and CONTROL is the name of the earlier game, not of the subject, CONTROL Resonant. With the line under it, the title is split and reads as if something called Resonant came out for the game CONTROL (like an add-on). The block and line need to name the new game unambiguously."
+    },
+    {
+     "kind": "meaning",
+     "field": "opener_hook",
+     "text": "دليلك إلى\nCONTROL",
+     "why": "Presents the story as a guide to CONTROL, the predecessor. The guide is to CONTROL Resonant."
+    },
+    {
+     "kind": "meaning",
+     "field": "hook",
+     "text": "دليلك إلى\nCONTROL",
+     "why": "Same: names the predecessor instead of CONTROL Resonant."
+    },
+    {
+     "kind": "meaning",
+     "field": "hook_short",
+     "text": "دليلك إلى\nCONTROL",
+     "why": "Same: names the predecessor instead of CONTROL Resonant."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-26T13:23:54Z",
+   "by": "copy-helper-control-3",
+   "hash_read": "df418c8df834cea700fabfae09424629a8ba051e8c3e8de3439a18fb0ac1cea7",
+   "claims": 10,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-df418c8df834",
+  "hash": "df418c8df834cea700fabfae09424629a8ba051e8c3e8de3439a18fb0ac1cea7",
+  "at": "2026-12-26T13:23:54Z",
+  "by": "copy-helper-control-3",
+  "round": 3
+ }
+}
