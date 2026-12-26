@@ -68,12 +68,7 @@
    "split-fiction-gameplay.mp4",
    33.2,
    2.3,
-   [
-    [
-     0.0,
-     0.5
-    ]
-   ]
+   0.3
   ],
   [
    "split-fiction-gameplay.mp4",
@@ -90,12 +85,7 @@
    "split-fiction-gameplay.mp4",
    108.8,
    2.1,
-   [
-    [
-     0.0,
-     0.5
-    ]
-   ]
+   0.68
   ],
   [
    "split-fiction-gameplay.mp4",
@@ -342,6 +332,14 @@
    "result": "fixed",
    "at": "2026-12-26T17:31:08Z",
    "what": "lines 1-3: reading time: two whole clauses share one line"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-26T17:41:55Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-26T17:41:55Z"
   }
  },
  "stations_log": [
@@ -350,10 +348,46 @@
    "at": "2026-12-26T17:31:08Z",
    "what": "lines 1-3: reading time: two whole clauses share one line",
    "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-26T17:41:55Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-26T17:41:55Z",
+   "station": "assets"
   }
  ],
  "rerender": {
   "reason": "glued prefix",
   "note": "space between the Arabic conjunction and the Latin name in line 2"
+ },
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "distinct_pictures": 0,
+ "freshness": {
+  "assets": [
+   {
+    "file": "split-fiction-gameplay.mp4",
+    "kind": "video",
+    "date": "2025-06-01",
+    "how": "dated url"
+   },
+   {
+    "file": "split-fiction-cover.jpg",
+    "kind": "keyart",
+    "date": null,
+    "how": "unknown"
+   }
+  ],
+  "latest_release": null,
+  "actions": [],
+  "secs": 0.0
  }
 }
