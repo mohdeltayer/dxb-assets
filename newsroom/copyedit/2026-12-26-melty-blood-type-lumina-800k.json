@@ -1,6 +1,6 @@
 {
  "story": "2026-12-26-melty-blood-type-lumina-800k",
- "state": "approved",
+ "state": "sent_back",
  "rounds": [
   {
    "at": "2026-12-26T05:09:43Z",
@@ -10,14 +10,63 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-26T05:20:36Z",
+   "by": "sonnet-reader-mb1",
+   "hash_read": "ca354bc69c5b60ded559f5e39f3aa0ced5883864f7bc57c8c3271cfa6cbd2fed",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "headline",
+     "text": "تخطت MELTY BLOOD",
+     "why": "The 800,000 figure belongs to Melty Blood: Type Lumina only. MELTY BLOOD alone is the series name (line2 itself speaks of 'السلسلة'), so the viewer would take it as the series total. TYPE LUMINA never appears in the on-screen or spoken texts."
+    },
+    {
+     "kind": "meaning",
+     "field": "opener_hook",
+     "text": "تخطت MELTY BLOOD",
+     "why": "Same: TYPE LUMINA is missing, so the figure reads as the series'."
+    },
+    {
+     "kind": "meaning",
+     "field": "hook",
+     "text": "تخطت MELTY BLOOD",
+     "why": "Same: TYPE LUMINA is missing."
+    },
+    {
+     "kind": "meaning",
+     "field": "hook_short",
+     "text": "تخطت MELTY BLOOD",
+     "why": "Same: TYPE LUMINA is missing."
+    },
+    {
+     "kind": "meaning",
+     "field": "hook_first_line",
+     "text": "لعبة MELTY BLOOD",
+     "why": "Block and line together do not say which Melty Blood game passed 800,000; the source gives the figure for Type Lumina only."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-26T05:20:52Z",
+   "by": "sonnet-reader-mb2",
+   "hash_read": "4445e6a79f4ca16e986809374e100db71d561a1d24870ef8f31695b6837ef704",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "repeat",
+     "field": "spoken",
+     "text": "تجاوز مجموع النسخ المشحونة والمبيعة رقميًا من لعبة TYPE LUMINA حول العالم 800 ألف نسخة، بحسب إعلان Project Lumina.",
+     "why": "the first line repeats the headline (TYPE LUMINA 800 ألف): it gives the next fact (who said it, what changes, what is not confirmed)"
+    }
+   ],
+   "result": "sent_back"
   }
  ],
- "approval": {
-  "id": "ce-b01aaee91007",
-  "hash": "b01aaee910075d5b992f9dd6f8c5bc54af4ab792d69a264c202c29e97a8d5246",
-  "at": "2026-12-26T05:09:43Z",
-  "by": "sonnet-reader-melty",
-  "round": 1
- },
  "event": "other"
 }
