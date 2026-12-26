@@ -422882,5 +422882,193 @@
   "sound": "bed:neon_c (a developer's anniversary remark over older gameplay; our bed)",
   "footage": true,
   "upload_secs": 3.0
+ },
+ {
+  "name": "tarkov-1-4-untar-control-direct-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-26T03:37Z",
+  "stages": {
+   "checks": 10.4,
+   "montage": 20.6,
+   "text": 39.0,
+   "audio": 0.5,
+   "outro": 13.7
+  },
+  "total": 84.1,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-26T03:36Z",
+  "finished_at": "2026-12-26T03:37Z",
+  "render_min": 1.4,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "tarkov-1-4-untar-control-direct-trailer.mp4",
+    "start": 28.44,
+    "width": 1920,
+    "height": 1080,
+    "fps": 25.0,
+    "mbps": 5.7,
+    "rows": 820,
+    "zoom": 0.56,
+    "zoom_fill": 2.34,
+    "lowbit": false
+   },
+   {
+    "shot": 1,
+    "file": "tarkov-1-4-untar-control-direct-trailer.mp4",
+    "start": 19.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 25.0,
+    "mbps": 5.7,
+    "rows": 820,
+    "zoom": 0.56,
+    "zoom_fill": 2.34,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "tarkov-1-4-untar-control-direct-trailer.mp4",
+    "start": 22.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 25.0,
+    "mbps": 5.7,
+    "rows": 820,
+    "zoom": 0.56,
+    "zoom_fill": 2.34,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "tarkov-1-4-untar-control-direct-trailer.mp4",
+    "start": 76.18,
+    "width": 1920,
+    "height": 1080,
+    "fps": 25.0,
+    "mbps": 5.7,
+    "rows": 820,
+    "zoom": 0.56,
+    "zoom_fill": 2.34,
+    "lowbit": false
+   },
+   {
+    "shot": 4,
+    "file": "tarkov-1-4-untar-control-direct-trailer.mp4",
+    "start": 9.9,
+    "width": 1920,
+    "height": 1080,
+    "fps": 25.0,
+    "mbps": 5.7,
+    "rows": 820,
+    "zoom": 0.56,
+    "zoom_fill": 2.34,
+    "lowbit": false
+   },
+   {
+    "shot": 5,
+    "file": "tarkov-1-4-untar-control-direct-trailer.mp4",
+    "start": 94.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 25.0,
+    "mbps": 5.7,
+    "rows": 820,
+    "zoom": 0.56,
+    "zoom_fill": 2.34,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 0.56,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 2.34,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "hook-first (named by the job: tarkov-1-4-untar-control-direct-cover.jpg)",
+  "cover_rung": "hook-first: named picture",
+  "cover_art": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/856d559b22778c8d83b72efbdb0dfa1e372e6522/live/2026-12-26/tarkov-untar-cover.jpg",
+  "cover_rule4": "hook-first checks: whole face, the head is cut at the top",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -18.82,
+   "input_tp": -6.21,
+   "gain_db": 4.82,
+   "target": -14.0,
+   "card_untouched_from": 22.5,
+   "result": "fixed",
+   "what": "body -18.8 LUFS, -6.2 dBTP: one gain of +4.82 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 23.5,
+   "still_share": 0.272,
+   "longest_still": 2.4,
+   "cuts_per_10s": 3.12,
+   "held_under_text": 0.085,
+   "secs": 22.4,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 9.6,
+   "shots": 185.5,
+   "checks": 73.3,
+   "render": 190.6,
+   "after": 39.8
+  },
+  "softgate": {
+   "warnings": 8,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 0,
+     "step": "frames",
+     "why": "moved to tarkov-1-4-untar-control-direct-trailer.mp4 at 28.44 s (black; no clear subject (100% empty); soft or blurred (0.0))"
+    },
+    {
+     "kind": "picture",
+     "slot": 3,
+     "step": "frames",
+     "why": "moved to tarkov-1-4-untar-control-direct-trailer.mp4 at 76.18 s (source text: [text])"
+    },
+    {
+     "kind": "text",
+     "slot": "line 1",
+     "step": "a",
+     "why": "7.2 s of 8.0 s: shot 2 lengthened by 0.9 s"
+    },
+    {
+     "kind": "text",
+     "slot": "line 2",
+     "step": "a",
+     "why": "6.0 s of 8.0 s: shot 5 lengthened by 2.15 s"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 500,
+  "queue_wait_secs": 1,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1270,
+  "peak_mem_mb": 2417,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 111131,
+  "peak_disk_mb": 112133,
+  "min_disk_free_mb": 133973,
+  "setup_min": 0.13,
+  "story": "tarkov-1-4-untar-control-direct",
+  "job_sha": "bc6474a77c6212da7f609fc9070b7d184f4d4a05",
+  "dispatches": 1,
+  "sound": "bed:neon_c (a maintenance and season notice over gameplay clips; our bed)",
+  "footage": true
  }
 ]
