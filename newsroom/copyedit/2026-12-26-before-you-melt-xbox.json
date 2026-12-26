@@ -1,6 +1,6 @@
 {
  "story": "2026-12-26-before-you-melt-xbox",
- "state": "sent_back",
+ "state": "approved",
  "rounds": [
   {
    "at": "2026-12-26T15:14:46Z",
@@ -77,7 +77,23 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-26T15:15:21Z",
+   "by": "sonnet-helper-copy2",
+   "hash_read": "e4de879d1f6698a935169c66aae5482ed6674f5c29f6f3d3232569237213be0c",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
- "event": "other"
+ "event": "other",
+ "approval": {
+  "id": "ce-e4de879d1f66",
+  "hash": "e4de879d1f6698a935169c66aae5482ed6674f5c29f6f3d3232569237213be0c",
+  "at": "2026-12-26T15:15:21Z",
+  "by": "sonnet-helper-copy2",
+  "round": 2
+ }
 }

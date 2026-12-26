@@ -1,6 +1,6 @@
 {
  "story": "2026-12-26-ghost-keeper-xbox",
- "state": "sent_back",
+ "state": "approved",
  "rounds": [
   {
    "at": "2026-12-26T15:14:46Z",
@@ -77,7 +77,23 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-26T15:15:21Z",
+   "by": "sonnet-helper-copy2",
+   "hash_read": "2e7c900aaf4c9625bd3cf62c7c20e7bbe478b123bb8902d4e803e85efb521871",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
- "event": "other"
+ "event": "other",
+ "approval": {
+  "id": "ce-2e7c900aaf4c",
+  "hash": "2e7c900aaf4c9625bd3cf62c7c20e7bbe478b123bb8902d4e803e85efb521871",
+  "at": "2026-12-26T15:15:21Z",
+  "by": "sonnet-helper-copy2",
+  "round": 2
+ }
 }
