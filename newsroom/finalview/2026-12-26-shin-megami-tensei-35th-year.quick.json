@@ -39,6 +39,29 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-26T02:12:55Z",
+   "by": "sonnet-viewer-smt2",
+   "file": "cards/quick/2026-12/2026-12-26-shin-megami-tensei-35th-year.jpg",
+   "sha": "dd20f2b1f38d854aa8a1df347ec1cbaddd94ca19a106e6439c8f935871211a3d",
+   "cap_hash": "e141dfb53455806af6452a1fe54e2d3ea4650b58be6c598304a74f8fe1887718",
+   "believes": [
+    "From the frame alone: this is something about Shin Megami Tensei (only for a viewer who recognises the art), from Famitsu via Gematsu, dated 26 December 2026. The frame does not say what happened.",
+    "From the captions: Atlus wants 2027 to be a year celebrating the Shin Megami Tensei series' 35th anniversary (October 2027), according to Shinjiro Takata speaking to Famitsu, as reported by Gematsu."
+   ],
+   "faults": [
+    {
+     "kind": "broken",
+     "severity": "blocking",
+     "where": "frame 0s",
+     "text": "Only key art, the outlet logo and handle, the source line and the date. No headline, no chip, no game name; most of the left half is blank dark space.",
+     "why": "A first-time viewer cannot tell what the news is or which game it concerns. The frame looks as if its headline and label failed to render.",
+     "owner": "final"
+    }
+   ],
+   "notes": [],
+   "result": "sent_back"
   }
  ]
 }
