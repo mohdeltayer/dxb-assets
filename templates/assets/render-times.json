@@ -425346,5 +425346,152 @@
   "sound": "bed:neon (an explainer with lines over cut gameplay; our bed)",
   "footage": true,
   "upload_secs": 4.0
+ },
+ {
+  "name": "diablo-iii-tristram-returns-direct-reel-v2.mp4",
+  "profile": "standard",
+  "at": "2026-12-26T08:45Z",
+  "stages": {
+   "checks": 2.1,
+   "montage": 12.4,
+   "text": 33.2,
+   "audio": 0.3,
+   "outro": 9.7
+  },
+  "total": 57.7,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-26T08:44Z",
+  "finished_at": "2026-12-26T08:45Z",
+  "render_min": 0.96,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "diablo-iii-tristram-returns-direct-cover.jpg",
+    "still": true,
+    "zoom": 1.0
+   },
+   {
+    "shot": 1,
+    "file": "diablo-iii-tristram-returns-direct-cover.jpg",
+    "still": true,
+    "zoom": 1.0
+   },
+   {
+    "shot": 2,
+    "file": "diablo-iii-tristram-returns-direct-trailer.mp4",
+    "start": 41.83,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 2.33,
+    "rows": 720,
+    "zoom": 0.84,
+    "zoom_fill": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 3,
+    "file": "diablo-iii-tristram-returns-direct-cover.jpg",
+    "still": true,
+    "zoom": 1.0
+   }
+  ],
+  "source_summary": {
+   "min_height": 720,
+   "max_zoom": 1.0,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 2.67,
+   "lowbit_shots": 1
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "hook-first (the Reel's own shot: diablo-iii-tristram-returns-direct-trailer.mp4 at 44.8 s)",
+  "cover_rung": "hook-first: trailer frame",
+  "cover_art": "the Reel's own shot: diablo-iii-tristram-returns-direct-trailer.mp4 at 44.8 s",
+  "cover_rule4": "hook-first checks: no subject read",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -18.9,
+   "input_tp": -5.84,
+   "gain_db": 4.84,
+   "target": -14.0,
+   "card_untouched_from": 25.0,
+   "result": "fixed",
+   "what": "body -18.9 LUFS, -5.8 dBTP: one gain of +4.84 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 64.7,
+   "still_share": 0.703,
+   "longest_still": 6.0,
+   "cuts_per_10s": 1.2,
+   "held_under_text": 0.02,
+   "secs": 24.9,
+   "storybook": false,
+   "mode": "report-only",
+   "over": true
+  },
+  "pipeline": {
+   "fetch": 3.3,
+   "shots": 4.5,
+   "checks": 26.9,
+   "render": 108.6,
+   "after": 13.6
+  },
+  "softgate": {
+   "warnings": 5,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 0,
+     "step": "c",
+     "why": "blocked (rating card, text cards, mixed cinematic): the official still diablo-iii-tristram-returns-direct-cover.jpg with slow motion"
+    },
+    {
+     "kind": "picture",
+     "slot": 1,
+     "step": "c",
+     "why": "blocked (text card): the official still diablo-iii-tristram-returns-direct-cover.jpg with slow motion"
+    },
+    {
+     "kind": "picture",
+     "slot": 2,
+     "step": "a",
+     "why": "blocked (live actors): moved to diablo-iii-tristram-returns-direct-trailer.mp4 at 41.83 s (evenly spaced)"
+    },
+    {
+     "kind": "picture",
+     "slot": 3,
+     "step": "c",
+     "why": "blocked (end slate): the official still diablo-iii-tristram-returns-direct-cover.jpg with slow motion"
+    },
+    {
+     "kind": "text",
+     "slot": "line 2",
+     "step": "a",
+     "why": "9.2 s of 9.2 s: shot 3 lengthened by 0.16 s"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 157,
+  "queue_wait_secs": 2,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1310,
+  "peak_mem_mb": 2303,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 111587,
+  "peak_disk_mb": 112157,
+  "min_disk_free_mb": 133949,
+  "setup_min": 0.13,
+  "story": "diablo-iii-tristram-returns-direct",
+  "job_sha": "28d9bf5fe22aed1ec786f67c3498f8a6e964e3fd",
+  "dispatches": 2,
+  "sound": "bed:neon (an event notice over older footage; our bed)",
+  "footage": true
  }
 ]
