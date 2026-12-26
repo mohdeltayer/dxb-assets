@@ -15911,17 +15911,27 @@
   "forms": {
    "quick": {
     "slot": "2026-12-26T12:45:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "reel": {
     "slot": "2026-12-26T09:10:00Z",
     "state": "scheduled"
    }
   },
-  "note": "reel scheduled for 2026-12-26T09:10:00Z",
-  "since": "2026-12-26T08:50:43Z",
+  "note": "quick live 2026-12-26T08:45:03Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-26T08:45:03Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-26T08:45:03Z",
+  "quick_at": "2026-12-26T08:45:03Z",
+  "since": "2026-12-26T08:45:03Z",
   "slot": "2026-12-26T09:10:00Z",
-  "state": "scheduled"
+  "state": "quick_out"
  },
  "2026-12-26-dragon-quest-monsters-withered-world-explainer": {
   "commission": "reel",
@@ -16083,8 +16093,16 @@
  },
  "2026-12-26-rune-factory-6-still-in-development": {
   "commission": "quick",
-  "since": "2026-12-26T09:11:40Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-26T13:25:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-26T13:25:00+04:00 (was: building)",
+  "since": "2026-12-26T09:15:16Z",
+  "slot": "2026-12-26T13:25:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-26-sega-holiday-sale-switch": {
   "commission": "quick",
