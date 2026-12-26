@@ -1,6 +1,6 @@
 {
  "story": "2026-12-26-melty-blood-type-lumina-800k",
- "state": "sent_back",
+ "state": "approved",
  "rounds": [
   {
    "at": "2026-12-26T05:09:43Z",
@@ -66,7 +66,23 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-26T05:21:31Z",
+   "by": "sonnet-reader-mb3",
+   "hash_read": "3bdf1e263cab0da5f6fd96e892dcba45c5d73f5b4433809a6bd5bb9c23f069d9",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
- "event": "other"
+ "event": "other",
+ "approval": {
+  "id": "ce-3bdf1e263cab",
+  "hash": "3bdf1e263cab0da5f6fd96e892dcba45c5d73f5b4433809a6bd5bb9c23f069d9",
+  "at": "2026-12-26T05:21:31Z",
+  "by": "sonnet-reader-mb3",
+  "round": 4
+ }
 }
