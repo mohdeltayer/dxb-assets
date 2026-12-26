@@ -1,6 +1,6 @@
 {
  "story": "2026-12-25-pokemon-winds-waves-beta-footage-leak",
- "state": "sent_back",
+ "state": "approved",
  "rounds": [
   {
    "at": "2026-12-25T13:14:18Z",
@@ -57,7 +57,23 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-26T10:25:20Z",
+   "by": "sonnet-reader-5",
+   "hash_read": "25f7c1a50d55207b7066d2f52a1187ba3f1942b78c10cda9b0948a6504091101",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
- "event": "other"
+ "event": "other",
+ "approval": {
+  "id": "ce-25f7c1a50d55",
+  "hash": "25f7c1a50d55207b7066d2f52a1187ba3f1942b78c10cda9b0948a6504091101",
+  "at": "2026-12-26T10:25:20Z",
+  "by": "sonnet-reader-5",
+  "round": 5
+ }
 }
