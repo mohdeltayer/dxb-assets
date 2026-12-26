@@ -44,14 +44,39 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-26T13:11:49Z",
+   "by": "copy-reader-3",
+   "hash_read": "918e018c1d334ab84810f615b2d308c12c26e293c9547043c267814239b6082e",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "story_support",
+     "text": "لكنه لا يكفي وحده أمام الاختراقات الجارية",
+     "why": "The source says a passkey gives no extra protection against these hacks, and that even perfect personal security practices will not keep you safe. «لا يكفي وحده» tells the reader the passkey does help and that adding other measures would be enough. It also conflicts with the posts' «لا يضيف حماية»."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-26T13:12:10Z",
+   "by": "copy-reader-4",
+   "hash_read": "774f0e70b81173b8a6662c626efd1b6e2257d860a865fc34cc6fe991b6943b2c",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
  "event": "other",
  "approval": {
-  "id": "ce-ec83a198efc3",
-  "hash": "ec83a198efc311f52bd75161d90906ced61d2b50d12d3c836861cedf6ec7c22e",
-  "at": "2026-12-26T13:11:02Z",
-  "by": "copy-reader-2",
-  "round": 2
+  "id": "ce-774f0e70b811",
+  "hash": "774f0e70b81173b8a6662c626efd1b6e2257d860a865fc34cc6fe991b6943b2c",
+  "at": "2026-12-26T13:12:10Z",
+  "by": "copy-reader-4",
+  "round": 4
  }
 }
