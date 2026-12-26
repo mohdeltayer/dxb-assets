@@ -15982,13 +15982,22 @@
   "forms": {
    "reel": {
     "slot": "2026-12-26T08:00:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-26T08:00:00Z",
-  "since": "2026-12-26T07:39:35Z",
+  "note": "reel live 2026-12-26T08:00:39Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-26T08:01:55Z"
+   }
+  ],
+  "published_at": "2026-12-26T08:01:55Z",
+  "reel_at": "2026-12-26T08:01:55Z",
+  "since": "2026-12-26T08:00:39Z",
   "slot": "2026-12-26T08:00:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-26-melty-blood-type-lumina-800k": {
   "commission": "reel",
