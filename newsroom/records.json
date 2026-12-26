@@ -15845,13 +15845,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-26T07:40:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-26T07:40:00+04:00 (was: building)",
-  "since": "2026-12-26T03:20:01Z",
+  "note": "quick live 2026-12-26T03:40:14Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-26T03:40:14Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-26T03:40:14Z",
+  "quick_at": "2026-12-26T03:40:14Z",
+  "since": "2026-12-26T03:40:14Z",
   "slot": "2026-12-26T07:40:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-26-danganronpa-2x2-leak-warning": {
   "commission": "reel",
