@@ -22,7 +22,7 @@
  "name": "gta-vi-er-doctors-hospitals-direct",
  "story": "2026-12-26-gta-vi-emergency-physicians-hospital-violence",
  "footage_source": "https://www.playstation.com/en-ae/games/grand-theft-auto-vi/",
- "out": "cards/2026-12/gta-vi-er-doctors-hospitals-direct-reel-v1.mp4",
+ "out": "cards/2026-12/gta-vi-er-doctors-hospitals-direct-reel-v2.mp4",
  "footage": [
   {
    "file": "gta6-launch.mp4",
@@ -111,7 +111,7 @@
    2,
    [
     [
-     "تطلب الكلية الأمريكية لأطباء الطوارئ\nجعل مستشفيات GTA VI أماكن\nلا يستطيع اللاعب فيها مهاجمة أحد.",
+     "أرسلت الكلية الأمريكية لأطباء الطوارئ\nرسالة إلى روكستار يوم 15 ديسمبر.",
      {
       "size": 40
      }
@@ -123,7 +123,7 @@
    6,
    [
     [
-     "وقد أرسلت الكلية رسالتها إلى روكستار\nيوم 15 ديسمبر، وتضم نحو 38 ألف عضو.\nوبحسب Dexerto، لم ترد روكستار حتى 23 ديسمبر.",
+     "وتطلب الكلية منع أي هجوم\nداخل مستشفيات GTA VI. وبحسب Dexerto،\nلم ترد روكستار حتى 23 ديسمبر.",
      {
       "size": 40
      }
@@ -142,7 +142,7 @@
    }
   ]
  ],
- "spoken": "تطلب الكلية الأمريكية لأطباء الطوارئ جعل مستشفيات GTA VI أماكن لا يستطيع اللاعب فيها مهاجمة أحد. وقد أرسلت الكلية رسالتها إلى روكستار يوم 15 ديسمبر، وتضم نحو 38 ألف عضو. وبحسب Dexerto، لم ترد روكستار حتى 23 ديسمبر.",
+ "spoken": "أرسلت الكلية الأمريكية لأطباء الطوارئ رسالة إلى روكستار يوم 15 ديسمبر. وتطلب الكلية منع أي هجوم داخل مستشفيات GTA VI. وبحسب Dexerto، لم ترد روكستار حتى 23 ديسمبر.",
  "headline": "أطباء يطالبون روكستار\nبحماية مستشفيات GTA VI",
  "label": "تقرير",
  "chip": "تقرير",
@@ -305,7 +305,7 @@
  "stations": {
   "text_fit": {
    "result": "fixed",
-   "at": "2026-12-26T16:35:25Z",
+   "at": "2026-12-26T16:48:02Z",
    "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it"
   }
  },
@@ -315,6 +315,16 @@
    "at": "2026-12-26T16:35:25Z",
    "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it",
    "station": "text_fit"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-26T16:48:02Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it",
+   "station": "text_fit"
   }
- ]
+ ],
+ "rerender": {
+  "reason": "line split",
+  "note": "the server split the first sentence across two screens; lines shortened"
+ }
 }
