@@ -1,0 +1,54 @@
+{
+ "story": "2026-12-26-monster-hunter-stories-3-explainer",
+ "state": "sent_back",
+ "rounds": [
+  {
+   "at": "2026-12-26T18:41:18Z",
+   "by": "fv-mhs3-1",
+   "file": "cards/2026-12/mhs3-explainer-direct-reel-v1.mp4",
+   "sha": "454e65ee4873e45b67b43dc0a1294c2137d618a4316ad3e8dfc0081de62e9d6f",
+   "cap_hash": "2f26d9b118a513e44f498d660984c3b3783048b4fd6461af94b3cdcbf875a449",
+   "believes": [
+    "This is a short guide to Monster Hunter Stories 3, a role-playing game set in the Monster Hunter world.",
+    "In it you raise monsters and ride them.",
+    "The story starts with an egg that hatches twin Rathalos, a species thought to be extinct.",
+    "The game supports Arabic in menus and subtitles (the Instagram caption adds: no voice dub).",
+    "The game came out in March 2026 (Instagram caption), per Steam, and the footage is from the game's trailers."
+   ],
+   "faults": [
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 18.0s",
+     "text": "A crossfade over a city shot with small burned-in trailer subtitles (لم لا تأتي إلى غالباد؟), while the line 'وهو نوع كان يُعتقد أنه انقرض.' is dimmed mid-fade.",
+     "why": "The trailer dialogue is unrelated to the narration and small, and the dimmed line is momentarily less prominent. Neither changes what the viewer believes.",
+     "owner": "assets"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "cover",
+     "text": "جزء Stories 3 من Monster Hunter",
+     "why": "Awkward word order. It reads as 'part Stories 3 of Monster Hunter' rather than 'the third part of the Stories series'. The meaning is still understandable and supported."
+    },
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "cover",
+     "text": "يدعم اللغة العربية",
+     "why": "The thin light-grey subline over the character's detailed costume is noticeably fainter than the headline, though still legible."
+    },
+    {
+     "kind": "broken",
+     "severity": "minor",
+     "where": "frame 15.5s",
+     "text": "No body line; only the header, footage and source credit are shown.",
+     "why": "It appears to be the gap between two sentence captions. The frame itself is not empty."
+    }
+   ],
+   "result": "sent_back"
+  }
+ ]
+}
