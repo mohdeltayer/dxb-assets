@@ -16393,13 +16393,23 @@
   "forms": {
    "reel": {
     "slot": "2026-12-26T20:30:00Z",
-    "state": "scheduled"
+    "state": "published"
    }
   },
-  "note": "reel scheduled for 2026-12-26T20:30:00Z",
-  "since": "2026-12-26T18:52:59Z",
+  "note": "reel live 2026-12-26T20:30:34Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-26T20:30:34Z",
+    "url": "buffer"
+   }
+  ],
+  "published_at": "2026-12-26T20:30:34Z",
+  "reel_at": "2026-12-26T20:30:34Z",
+  "reel_url": "buffer",
+  "since": "2026-12-26T20:30:34Z",
   "slot": "2026-12-26T20:30:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-26-moon-sweepers-2-million-copies": {
   "commission": "reel",
@@ -17003,6 +17013,18 @@
   "since": "2026-12-26T08:30:00Z",
   "slot": "2026-12-26T08:30:00Z",
   "state": "published"
+ },
+ "2026-12-27-january-2027-look-ahead": {
+  "forms": {
+   "reel": {
+    "slot": "2026-12-29T15:00:00Z",
+    "state": "scheduled"
+   }
+  },
+  "note": "reel scheduled for 2026-12-29T15:00:00Z",
+  "since": "2026-12-26T20:44:16Z",
+  "slot": "2026-12-29T15:00:00Z",
+  "state": "scheduled"
  },
  "vampire-party": {
   "forms": {
