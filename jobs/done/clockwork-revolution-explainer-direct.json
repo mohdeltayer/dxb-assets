@@ -50,12 +50,7 @@
    "cw-show.mp4",
    5.0,
    2.6,
-   [
-    [
-     0.0,
-     0.5
-    ]
-   ]
+   0.27
   ],
   [
    "cw-show.mp4",
@@ -149,7 +144,7 @@
  "lines": [
   [
    0,
-   2,
+   3,
    [
     [
      "لعبة تقمص أدوار من استوديو inXile.\nتدور في Avalon، مدينة بخارية الطراز،\nوتلعب فيها بشخصية Morgan Vanette.",
@@ -160,23 +155,11 @@
    ]
   ],
   [
-   3,
-   5,
-   [
-    [
-     "تسافر بين الماضي والحاضر،\nوقراراتك في الماضي تغيّر شكل المدينة.",
-     {
-      "size": 40
-     }
-    ]
-   ]
-  ],
-  [
-   6,
+   4,
    8,
    [
     [
-     "تصدر في 2027 على Xbox Series X|S وأجهزة PC،\nوتتوفر ضمن Game Pass يوم الإصدار.",
+     "تسافر بين الماضي والحاضر، وقراراتك في الماضي تغيّر\nشكل المدينة. تصدر في 2027 على Xbox Series X|S\nوأجهزة PC، وتتوفر ضمن Game Pass يوم الإصدار.",
      {
       "size": 40
      }
@@ -395,5 +378,68 @@
    200.4,
    "the trailer shown whole"
   ]
- ]
+ ],
+ "text_fit": {
+  "fitted": true,
+  "result": "fixed"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fixed",
+   "at": "2026-12-26T21:26:14Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line; cover hook: no form fits two lines by the estimate; the cover's own font check decides"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-26T21:26:16Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-26T21:26:16Z"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fixed",
+   "at": "2026-12-26T21:26:14Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line; cover hook: no form fits two lines by the estimate; the cover's own font check decides",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-26T21:26:16Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-26T21:26:16Z",
+   "station": "assets"
+  }
+ ],
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "distinct_pictures": 0,
+ "freshness": {
+  "assets": [
+   {
+    "file": "cw-show.mp4",
+    "kind": "video",
+    "date": "2026-06-08",
+    "how": "dated url"
+   },
+   {
+    "file": "clockwork-revolution-cover.jpg",
+    "kind": "keyart",
+    "date": null,
+    "how": "unknown"
+   }
+  ],
+  "latest_release": null,
+  "actions": [],
+  "secs": 0.0
+ }
 }
