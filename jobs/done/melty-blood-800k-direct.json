@@ -21,7 +21,7 @@
  "story": "2026-12-26-melty-blood-type-lumina-800k",
  "kind_news": "numbers",
  "story_class": "news",
- "out": "cards/2026-12/melty-blood-800k-direct-reel-v1.mp4",
+ "out": "cards/2026-12/melty-blood-800k-direct-reel-v2.mp4",
  "footage": [
   {
    "file": "melty-blood-800k-direct-trailer.mp4",
@@ -32,11 +32,11 @@
    "seconds": 97
   },
   {
-   "file": "melty-blood-800k-direct-cover.jpg",
-   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1372280/library_600x900_2x.jpg",
+   "file": "melty-blood-800k-direct-cover-hero.jpg",
+   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1372280/library_hero.jpg",
    "kind": "keyart",
    "subject": true,
-   "note": "official Steam portrait art: Arcueid and Shiki"
+   "note": "official Steam hero art without title: Shiki and Arcueid"
   }
  ],
  "lines": [
@@ -115,10 +115,10 @@
   ]
  ],
  "spoken": "يشمل الرقم النسخ المشحونة والمبيعة رقميًا حول العالم، بحسب إعلان Project Lumina الذي نقله موقع Gematsu. وستصدر اللعبة التالية في السلسلة، Twi-Lumina، يوم 22 أبريل 2027.",
- "headline": "لعبة MELTY BLOOD\nتخطت TYPE LUMINA\nحاجز 800 ألف نسخة",
+ "headline": "تخطت TYPE LUMINA\nحاجز 800 ألف نسخة",
  "label": "أرقام",
  "game": "MELTY BLOOD: TYPE LUMINA",
- "game_short": "MELTY BLOOD",
+ "game_short": "TYPE LUMINA",
  "game_aliases": [
   "MELTY BLOOD TYPE LUMINA",
   "Melty Blood",
@@ -138,14 +138,14 @@
   "cover_fixed": true,
   "cover_at": [
    [
-    "melty-blood-800k-direct-cover.jpg",
+    "melty-blood-800k-direct-cover-hero.jpg",
     0
    ]
   ]
  },
  "cover_at": [
   [
-   "melty-blood-800k-direct-cover.jpg",
+   "melty-blood-800k-direct-cover-hero.jpg",
    0
   ]
  ],
@@ -280,6 +280,10 @@
   ]
  ],
  "chip": "أرقام",
+ "rerender": {
+  "reason": "headline cut mid-figure in v1 and the cover was a back view",
+  "note": "game_short matches the headline; title-free official hero art named for the cover"
+ },
  "text_fit": {
   "fitted": true,
   "result": "fixed"
@@ -287,35 +291,35 @@
  "stations": {
   "text_fit": {
    "result": "fixed",
-   "at": "2026-12-26T05:22:36Z",
+   "at": "2026-12-26T05:34:33Z",
    "what": "lines 1-2: rewrapped"
   },
   "sound": {
    "result": "pass",
-   "at": "2026-12-26T05:22:38Z",
+   "at": "2026-12-26T05:34:35Z",
    "what": "F1 numbers Reel on our bed"
   },
   "assets": {
    "result": "pass",
-   "at": "2026-12-26T05:22:39Z"
+   "at": "2026-12-26T05:34:36Z"
   }
  },
  "stations_log": [
   {
    "result": "fixed",
-   "at": "2026-12-26T05:22:36Z",
+   "at": "2026-12-26T05:34:33Z",
    "what": "lines 1-2: rewrapped",
    "station": "text_fit"
   },
   {
    "result": "pass",
-   "at": "2026-12-26T05:22:38Z",
+   "at": "2026-12-26T05:34:35Z",
    "what": "F1 numbers Reel on our bed",
    "station": "sound"
   },
   {
    "result": "pass",
-   "at": "2026-12-26T05:22:39Z",
+   "at": "2026-12-26T05:34:36Z",
    "station": "assets"
   }
  ],
@@ -336,9 +340,9 @@
     "how": "steam upload stamp"
    },
    {
-    "file": "melty-blood-800k-direct-cover.jpg",
+    "file": "melty-blood-800k-direct-cover-hero.jpg",
     "kind": "keyart",
-    "date": "2024-10-22",
+    "date": "2021-09-10",
     "how": "last-modified"
    }
   ],
