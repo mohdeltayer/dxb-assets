@@ -1,6 +1,6 @@
 {
  "story": "2026-12-26-the-expanse-osiris-reborn-explainer",
- "state": "sent_back",
+ "state": "approved",
  "rounds": [
   {
    "at": "2026-12-26T13:03:32Z",
@@ -67,6 +67,38 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-26T13:51:53Z",
+   "by": "af82e309d1835b944",
+   "file": "cards/2026-12/expanse-osiris-reborn-explainer-direct-reel-v5.mp4",
+   "sha": "fb24595055b0812866fc5a8e55c669dfef70d0d9e8e92695df7b3d04fbedaccc",
+   "cap_hash": "1b48c51bb0ce86b1bfe4ef86e3522569225c8124c2343d7085600a281803ce8c",
+   "believes": [
+    "هذا دليل تعريفي من إعداد المنصة للعبة The Expanse: Osiris Reborn، وهي لعبة أدوار وأكشن من Owlcat Games",
+    "أحداثها في القرن الرابع والعشرين، وتلعب فيها مرتزقًا تصنعه وتقود طاقمًا وسفينة",
+    "القتال بمنظور الشخص الثالث مع رفيقين",
+    "موعدها الربع الثاني من 2027، وصفحتها على Steam لا تذكر دعم العربية"
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "frame 10.5s",
+     "text": "المصدر: Steam · اللقطات: عرض اللعب الرسمي",
+     "why": "The small grey credit line has low contrast while the background is washed out by the explosion (about 10-11s). It can still be made out, and the main text stays clear."
+    }
+   ],
+   "result": "approved"
   }
- ]
+ ],
+ "approval": {
+  "id": "fv-fb24595055-1b48c5",
+  "sha": "fb24595055b0812866fc5a8e55c669dfef70d0d9e8e92695df7b3d04fbedaccc",
+  "cap_hash": "1b48c51bb0ce86b1bfe4ef86e3522569225c8124c2343d7085600a281803ce8c",
+  "file": "cards/2026-12/expanse-osiris-reborn-explainer-direct-reel-v5.mp4",
+  "at": "2026-12-26T13:51:53Z",
+  "by": "af82e309d1835b944"
+ }
 }
