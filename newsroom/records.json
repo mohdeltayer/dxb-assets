@@ -14370,7 +14370,8 @@
    },
    "reel": {
     "slot": "2026-12-26T00:30:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
   "note": "quick live 2026-12-25T16:58:00Z (was: scheduled)",
@@ -14378,10 +14379,15 @@
    {
     "kind": "quick",
     "published_at": "2026-12-25T16:58:00Z"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-26T00:36:58Z"
    }
   ],
   "published_at": "2026-12-25T16:58:00Z",
   "quick_at": "2026-12-25T16:58:00Z",
+  "reel_at": "2026-12-26T00:36:58Z",
   "since": "2026-12-25T16:58:00Z",
   "slot": "2026-12-25T20:58:00+04:00",
   "state": "published"
@@ -15836,6 +15842,10 @@
     "slot": "2026-12-26T00:45:00+04:00",
     "state": "published",
     "via": "buffer"
+   },
+   "reel": {
+    "slot": "2026-12-26T03:30:00Z",
+    "state": "scheduled"
    }
   },
   "note": "quick live 2026-12-25T20:45:00Z (was: scheduled)",
