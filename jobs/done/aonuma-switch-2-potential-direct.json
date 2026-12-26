@@ -23,7 +23,7 @@
  "story": "2026-12-26-aonuma-switch-2-untapped-potential-figaro",
  "kind_news": "interview",
  "story_class": "news",
- "out": "cards/2026-12/aonuma-switch-2-potential-direct-reel-v1.mp4",
+ "out": "cards/2026-12/aonuma-switch-2-potential-direct-reel-v2.mp4",
  "footage": [
   {
    "file": "aonuma-switch-2-potential-direct-trailer.mp4",
@@ -100,8 +100,8 @@
   ],
   [
    "aonuma-switch-2-potential-direct-trailer.mp4",
-   84.2,
-   2.1,
+   26.0,
+   2.8,
    0.0
   ]
  ],
@@ -117,7 +117,7 @@
   ]
  ],
  "spoken": "يقول إيجي أونوما، منتج سلسلة Zelda، إنه يفكر منذ الآن في استغلال قدرات الجهاز أكثر في الألعاب القادمة. ولم يذكر مشروعًا محددًا. وجاء كلامه في حوار مع صحيفة Le Figaro الفرنسية.",
- "headline": "لعبة Zelda\nأونوما: إمكانات Switch 2\nلم تُستغل بعد",
+ "headline": "منتج Zelda: في Switch 2\nإمكانات لم تُستغل بعد",
  "label": "حوار",
  "chip": "حوار",
  "game": "The Legend of Zelda",
@@ -152,8 +152,8 @@
  ],
  "bed_reason": "an interview remark over gameplay; our bed",
  "hook_first": {
-  "block": "إمكانات لم تُستغل",
-  "line": "منتج Zelda عن Switch 2",
+  "block": "إمكانات لم تُستغل\nفي Switch 2",
+  "line": "يقول منتج Zelda",
   "line_at": "below"
  },
  "decision_log": {
@@ -205,7 +205,7 @@
   ],
   [
    "aonuma-switch-2-potential-direct-trailer.mp4",
-   84.2,
+   26.0,
    "one stretch of an official trailer"
   ]
  ],
@@ -237,7 +237,7 @@
   ],
   [
    "aonuma-switch-2-potential-direct-trailer.mp4",
-   84.2,
+   26.0,
    "showcase layout shows the whole frame"
   ]
  ],
@@ -269,71 +269,13 @@
   ],
   [
    "aonuma-switch-2-potential-direct-trailer.mp4",
-   84.2,
+   26.0,
    "the trailer shown whole"
   ]
  ],
- "text_fit": {
-  "fitted": true,
-  "result": "fixed"
- },
- "stations": {
-  "text_fit": {
-   "result": "fixed",
-   "at": "2026-12-26T04:21:49Z",
-   "what": "lines 1-2: reading time: a line is still short of its shots; the render lengthens the shot under it"
-  },
-  "sound": {
-   "result": "pass",
-   "at": "2026-12-26T04:21:51Z"
-  },
-  "assets": {
-   "result": "pass",
-   "at": "2026-12-26T04:21:52Z"
-  }
- },
- "stations_log": [
-  {
-   "result": "fixed",
-   "at": "2026-12-26T04:21:49Z",
-   "what": "lines 1-2: reading time: a line is still short of its shots; the render lengthens the shot under it",
-   "station": "text_fit"
-  },
-  {
-   "result": "pass",
-   "at": "2026-12-26T04:21:51Z",
-   "station": "sound"
-  },
-  {
-   "result": "pass",
-   "at": "2026-12-26T04:21:52Z",
-   "station": "assets"
-  }
- ],
- "sound_station": [
-  {
-   "result": "pass",
-   "what": ""
-  }
- ],
  "distinct_pictures": 0,
- "freshness": {
-  "assets": [
-   {
-    "file": "aonuma-switch-2-potential-direct-trailer.mp4",
-    "kind": "video",
-    "date": "2026-10-14",
-    "how": "last-modified"
-   },
-   {
-    "file": "aonuma-switch-2-potential-direct-cover.jpg",
-    "kind": "keyart",
-    "date": null,
-    "how": "unknown"
-   }
-  ],
-  "latest_release": null,
-  "actions": [],
-  "secs": 0.3
+ "rerender": {
+  "reason": "headline cut mid-phrase in v1",
+  "note": "headline now names Zelda and fits two lines; cover block names Switch 2; last shot replaced"
  }
 }
