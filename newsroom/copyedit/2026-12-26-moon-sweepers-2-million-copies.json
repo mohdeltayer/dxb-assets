@@ -1,6 +1,6 @@
 {
  "story": "2026-12-26-moon-sweepers-2-million-copies",
- "state": "approved",
+ "state": "sent_back",
  "rounds": [
   {
    "at": "2026-12-26T10:11:23Z",
@@ -10,14 +10,39 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-26T11:20:29Z",
+   "by": "sonnet-reader-a",
+   "hash_read": "efb6648fd48f5c8b34cbf5c234c1e1bb3b3ec83c26e1401d280b2a9774a7cc04",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "quantity",
+     "field": "hook_first_line",
+     "text": "خلال شهرين",
+     "why": "The source says «In just over 2 months», so the sales took more than two months. «خلال شهرين» says they were reached within two months, a faster result than the source states. It also disagrees with line1, the story support and the posts, which say «أكثر من شهرين بقليل»."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-26T11:20:47Z",
+   "by": "sonnet-reader-b",
+   "hash_read": "5015ce731fae790f929996088f4715f7060bb3af1307f8a677541184820abaaf",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "hook_first",
+     "field": "hook_first_line",
+     "text": "لعبة Moon Sweepers في أكثر من شهرين",
+     "why": "too long for one line (about 39, limit 36): use a shorter fact, or leave the line out"
+    }
+   ],
+   "result": "sent_back"
   }
  ],
- "approval": {
-  "id": "ce-a2e8c90353d6",
-  "hash": "a2e8c90353d61413708c0615d90b7db2d27b5011dd5e8774afb226f7cc6edad9",
-  "at": "2026-12-26T10:11:23Z",
-  "by": "ce-helper-a88ef",
-  "round": 1
- },
  "event": "other"
 }
