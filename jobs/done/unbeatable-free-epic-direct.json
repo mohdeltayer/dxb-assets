@@ -154,34 +154,10 @@
  "lines": [
   [
    0,
-   2,
-   [
-    [
-     "العرض ينتهي يوم 27 ديسمبر،\nالساعة 8 مساءً بتوقيت دبي.",
-     {
-      "size": 40
-     }
-    ]
-   ]
-  ],
-  [
-   2,
-   4,
-   [
-    [
-     "وهي مغامرة إيقاعية\nفي عالم يمنع الموسيقى.",
-     {
-      "size": 40
-     }
-    ]
-   ]
-  ],
-  [
-   4,
    6,
    [
     [
-     "وقد طورها استوديو D-CELL GAMES.",
+     "العرض ينتهي يوم 27 ديسمبر، الساعة 8 مساءً بتوقيت\nدبي. وهي مغامرة إيقاعية في عالم يمنع الموسيقى.\nوقد طورها استوديو D-CELL GAMES.",
      {
       "size": 40
      }
@@ -312,5 +288,24 @@
    43.05,
    "the trailer shown whole"
   ]
+ ],
+ "text_fit": {
+  "fitted": true,
+  "result": "fixed"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fixed",
+   "at": "2026-12-26T16:21:19Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fixed",
+   "at": "2026-12-26T16:21:19Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it",
+   "station": "text_fit"
+  }
  ]
 }
