@@ -1,0 +1,44 @@
+{
+ "story": "2026-12-26-shin-megami-tensei-35th-year.quick",
+ "state": "sent_back",
+ "rounds": [
+  {
+   "at": "2026-12-26T02:11:43Z",
+   "by": "sonnet-viewer-smt",
+   "file": "cards/quick/2026-12/2026-12-26-shin-megami-tensei-35th-year.jpg",
+   "sha": "f7036c50ae35628c2309c4e42987a8634bab0d88eb32d50ef99f43215099b981",
+   "cap_hash": "0e3b091d5f22aae7a229dc542686a735bd7d9d50618015f90e3aa303f289319c",
+   "believes": [
+    "From the picture alone: this is something about a Shin Megami Tensei style game, featuring a near-topless female demon. No headline or chip says what the news is.",
+    "From the captions: a report says Atlus is preparing a year of celebrations in 2027 for the 35th anniversary of Shin Megami Tensei, which falls in October 2027, per Shinjiro Takata speaking to Famitsu, as relayed by Gematsu."
+   ],
+   "faults": [
+    {
+     "kind": "graphic",
+     "severity": "blocking",
+     "where": "cover",
+     "text": "A close-up of a female demon with almost fully bare breasts (only the nipple area covered by black swirl ornaments), centred in the image, above the skill banner 'Capitulate to Pleasure+7'.",
+     "why": "This is the whole visual and the first thing an ordinary Arabic viewer sees. It is sexualised near-nudity, unsuitable for a news outlet's post and unrelated to an anniversary announcement. Another shot of the series should be used.",
+     "owner": "assets"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "cover",
+     "text": "The only Arabic text is the watermark, the small source line 'المصدر: Famitsu عبر Gematsu' and the date. There is no headline and no chip.",
+     "why": "A viewer who does not open the caption cannot tell what happened. The small footer text is also hard to read on a phone. Nothing shown is false."
+    },
+    {
+     "kind": "certainty",
+     "severity": "minor",
+     "where": "x",
+     "text": "تستعد أتلوس (Atlus) لعام من الاحتفال (same wording on threads)",
+     "why": "The source says Atlus 'wants to make 2027 a celebratory year'. 'تستعد' (is preparing) is slightly firmer than a stated wish; 'تريد' or 'تأمل' would match it."
+    }
+   ],
+   "result": "sent_back"
+  }
+ ]
+}
