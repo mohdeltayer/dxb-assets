@@ -10,14 +10,39 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-26T00:21:27Z",
+   "by": "ae43092e488d3ca1a",
+   "hash_read": "e8646ad06a676d0308a54e9c65a777eae2c78a3186dddf3dc433245f40f5fb29",
+   "claims": 10,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "repeat",
+     "field": "spoken",
+     "text": "يبصق العدو الجديد السم ويهاجم بكرومه كالسوط.",
+     "why": "the first line repeats the headline (عدو جديد): it gives the next fact (who said it, what changes, what is not confirmed)"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-26T00:22:08Z",
+   "by": "a6ee2cb374f8771bb",
+   "hash_read": "16e46aa5683d8fce9ad93c37e2148e66a04cd6557b760c64ac14f39ccfea42b3",
+   "claims": 10,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
+ "event": "other",
  "approval": {
-  "id": "ce-28970f3de8fd",
-  "hash": "28970f3de8fdb83b529f2933bc940c517beccedc75542daab5fb2a0804ade5c0",
-  "at": "2026-12-25T20:12:11Z",
-  "by": "p2quick-copy-edf-0026",
-  "round": 1
- },
- "event": "other"
+  "id": "ce-16e46aa5683d",
+  "hash": "16e46aa5683d8fce9ad93c37e2148e66a04cd6557b760c64ac14f39ccfea42b3",
+  "at": "2026-12-26T00:22:08Z",
+  "by": "a6ee2cb374f8771bb",
+  "round": 3
+ }
 }
