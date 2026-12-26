@@ -1,6 +1,6 @@
 {
  "story": "2026-12-26-shin-megami-tensei-35th-year",
- "state": "approved",
+ "state": "held",
  "rounds": [
   {
    "at": "2026-12-26T02:10:49Z",
@@ -101,14 +101,33 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-26T02:35:58Z",
+   "by": "cc-helper-smt5",
+   "hash_read": "029f7fd1a5e3f2c202bc9d3377384eccc11a2922e57656d7198b50321dae275d",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "number",
+     "field": "post_instagram",
+     "text": "35",
+     "why": "not found in the source text (not cleared by the reader)"
+    },
+    {
+     "kind": "number",
+     "field": "post_instagram",
+     "text": "35",
+     "why": "not found in the source text (not cleared by the reader)"
+    }
+   ],
+   "result": "held"
   }
  ],
  "event": "other",
- "approval": {
-  "id": "ce-c3c5650f6fa8",
-  "hash": "c3c5650f6fa8eba120b4854696cbda1b03b4c64b3a117edb358a1be58e17fd43",
-  "at": "2026-12-26T02:22:27Z",
-  "by": "cc-helper-smt3",
-  "round": 5
+ "held": {
+  "at": "2026-12-26T02:35:58Z",
+  "reason": "number: 35 (not found in the source text (not cleared by the reader)); number: 35 (not found in the source text (not cleared by the reader))"
  }
 }
