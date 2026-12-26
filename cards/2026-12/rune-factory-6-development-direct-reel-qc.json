@@ -1,0 +1,528 @@
+{
+ "name": "rune-factory-6-development-direct",
+ "out": "cards/2026-12/rune-factory-6-development-direct-reel.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "no ledger search recorded: python3 newsroom/ledger.py find <words> --record 2026-12-26-rune-factory-6-still-in-development"
+  },
+  {
+   "stage": "build gate",
+   "detail": "report brief: angle \"why_now\" has 0 words (at least 8): say what the sighting usually means, the precedent and what is not confirmed, or it is not a Reel"
+  },
+  {
+   "stage": "build gate",
+   "detail": "report brief: angle \"what_it_means_here\" has 0 words (at least 8): say what the sighting usually means, the precedent and what is not confirmed, or it is not a Reel"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 4: rune-factory-6-development-direct-trailer.mp4 at 34.93 s: source text: [text]; no clean moment among 4 candidates, kept"
+  },
+  {
+   "stage": "pace",
+   "detail": "pace: nothing changes for 4.5 s at 0.0, 4.8 s at 4.7, 4.2 s at 11.8 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 4,
+   "step": "a",
+   "why": "rune-factory-6-development-direct-trailer.mp4 at 34.93 s: moved off a repeated moment (respread)"
+  },
+  {
+   "kind": "picture",
+   "slot": 0,
+   "step": "frames",
+   "why": "moved to rune-factory-6-development-direct-trailer.mp4 at 55.14 s (source text: [text])"
+  },
+  {
+   "kind": "picture",
+   "slot": 4,
+   "step": "frames",
+   "why": "kept: source text: [text]"
+  },
+  {
+   "kind": "text",
+   "slot": "reel",
+   "step": "a",
+   "why": "soft shade under line group(s) [1]: bright footage behind them"
+  },
+  {
+   "kind": "text",
+   "slot": "line 1",
+   "step": "a",
+   "why": "3.0 s of 5.8 s: shot 1 lengthened by 2.89 s"
+  }
+ ],
+ "job_to_pass_min": 6.9,
+ "at": "2026-12-26T09:26:45Z",
+ "findings": [],
+ "notes": [
+  "length 21.0 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "pace: nothing changes for 4.5 s at 0.0, 4.8 s at 4.7, 4.2 s at 11.8 (change every 4 s)",
+  "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
+  "render_job: lifeless: {\"score\": 15.1, \"still_share\": 0.167, \"longest_still\": 1.8, \"cuts_per_10s\": 7.26, \"held_under_text\": 0.009, \"secs\": 23.4, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+ ],
+ "autofixed": [
+  {
+   "where": "shot 0",
+   "rule": "subject_drift",
+   "what": "trimmed to 1.20 s, its longest safe length before the subject leaves the 9:16 window",
+   "before": [
+    "rune-factory-6-development-direct-trailer.mp4",
+    53.0,
+    2.8,
+    0.0
+   ],
+   "after": [
+    "rune-factory-6-development-direct-trailer.mp4",
+    53.0,
+    1.2,
+    0.0
+   ]
+  },
+  {
+   "where": "shot 0",
+   "rule": "fill",
+   "what": "1.60 s shorter in all: no neighbouring shot stays clean with the time"
+  },
+  {
+   "where": "shot 1",
+   "rule": "subject_cut",
+   "what": "focus 0.0 to 0.5: the subject stays inside the window",
+   "before": [
+    "rune-factory-6-development-direct-trailer.mp4",
+    60.0,
+    2.6,
+    0.0
+   ],
+   "after": [
+    "rune-factory-6-development-direct-trailer.mp4",
+    60.0,
+    2.6,
+    0.5
+   ]
+  },
+  {
+   "where": "shot 2",
+   "rule": "subject_drift",
+   "what": "focus 0.0 to 0.28: the subject stays inside the window",
+   "before": [
+    "rune-factory-6-development-direct-trailer.mp4",
+    63.0,
+    2.4,
+    0.0
+   ],
+   "after": [
+    "rune-factory-6-development-direct-trailer.mp4",
+    63.0,
+    2.4,
+    0.28
+   ]
+  }
+ ],
+ "job_sha": "4790d9c2a8e151b28183ec69723e02b4406b45fc",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 0.56,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": 1.78,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/rune-factory-6-development-direct-reel-look-1.jpg",
+  "cards/2026-12/rune-factory-6-development-direct-reel-look-2.jpg",
+  "cards/2026-12/rune-factory-6-development-direct-reel-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:neon_c (a development update over older footage; our bed)",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "pass",
+   "what": ""
+  }
+ },
+ "job_path": "jobs/done/rune-factory-6-development-direct.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.12,
+  "fetch": 0.53,
+  "shots": 0.57,
+  "checks": 1.53,
+  "render": 2.52,
+  "after": 0.59,
+  "job": 5.75
+ },
+ "job_after_autofix": {
+  "built_by": "production-2",
+  "render_lane": "server",
+  "style": "lines",
+  "template": "trailer",
+  "skin": "house",
+  "cut": false,
+  "layout": "showcase",
+  "showcase_bg": "blur",
+  "showcase_fit": "full",
+  "showcase_rows": 3,
+  "head_size": 76,
+  "story_blocks": true,
+  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+  "max_zoom": 2.0,
+  "theme": "spectacle",
+  "game_footage": false,
+  "subject_person": false,
+  "track": "bed",
+  "jingle": "neon_c",
+  "sound": "neon_c",
+  "name": "rune-factory-6-development-direct",
+  "story": "2026-12-26-rune-factory-6-still-in-development",
+  "kind_news": "news",
+  "story_class": "news",
+  "out": "cards/2026-12/rune-factory-6-development-direct-reel.mp4",
+  "footage": [
+   {
+    "file": "rune-factory-6-development-direct-trailer.mp4",
+    "url": "https://video.akamai.steamstatic.com/store_trailers/2864560/1016585191/f021a655f61da53331d99451c725ea65f28d6117/1749173558/hls_264_master.m3u8?t=1749148029",
+    "stream": true,
+    "seconds": 85,
+    "start": 0,
+    "own_trailer": false,
+    "note": "official Steam store Launch Trailer of Rune Factory: Guardians of Azuma"
+   },
+   {
+    "file": "rune-factory-6-development-direct-cover.jpg",
+    "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/4435aa4358eac52a205a7bc9201a070c89f95ea1/live/2026-12-26/rune-factory-6-kaguya-cover.jpg",
+    "kind": "keyart",
+    "subject": true,
+    "note": "frame of the official launch trailer: Kaguya, face clearly lit"
+   }
+  ],
+  "shots": [
+   [
+    "rune-factory-6-development-direct-trailer.mp4",
+    53.0,
+    1.2,
+    0.0
+   ],
+   [
+    "rune-factory-6-development-direct-trailer.mp4",
+    60.0,
+    2.6,
+    0.5
+   ],
+   [
+    "rune-factory-6-development-direct-trailer.mp4",
+    63.0,
+    2.4,
+    0.28
+   ],
+   [
+    "rune-factory-6-development-direct-trailer.mp4",
+    65.6,
+    2.2,
+    0.0
+   ],
+   [
+    "rune-factory-6-development-direct-trailer.mp4",
+    67.0,
+    2.8,
+    0.0
+   ],
+   [
+    "rune-factory-6-development-direct-trailer.mp4",
+    18.2,
+    2.4,
+    0.0
+   ]
+  ],
+  "lines": [
+   [
+    0,
+    1,
+    [
+     [
+      "قال منتج Guardians of Azuma لموقع Famitsu\nإن العمل على الجزء السادس مستمر.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ],
+   [
+    2,
+    5,
+    [
+     [
+      "وطلب من اللاعبين الانتظار قليلًا حتى تكتمل اللعبة.\nويخطط الفريق أيضًا لفعاليات\nبمناسبة 20 عامًا على السلسلة.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    5,
+    "المصدر: Famitsu · اللقطات: من Guardians of Azuma",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ],
+  "spoken": "قال منتج Guardians of Azuma لموقع Famitsu إن العمل على الجزء السادس مستمر. وطلب من اللاعبين الانتظار قليلًا حتى تكتمل اللعبة. ويخطط الفريق أيضًا لفعاليات بمناسبة 20 عامًا على السلسلة.",
+  "headline": "لعبة Rune Factory 6\nما زالت قيد التطوير",
+  "label": "تقرير",
+  "chip": "تقرير",
+  "certainty": "reported",
+  "game": "Rune Factory 6",
+  "game_short": "Rune Factory",
+  "game_aliases": [
+   "Rune Factory 6",
+   "Rune Factory"
+  ],
+  "genre": [
+   "rpg"
+  ],
+  "hook": "لعبة Rune Factory 6\nما زالت قيد التطوير",
+  "source": "المصدر: Famitsu",
+  "date": "2026-12-26",
+  "opener": {
+   "auto": true,
+   "cover_fixed": true,
+   "cover_at": [
+    [
+     "rune-factory-6-development-direct-cover.jpg",
+     0
+    ]
+   ]
+  },
+  "cover_at": [
+   [
+    "rune-factory-6-development-direct-cover.jpg",
+    0
+   ]
+  ],
+  "hook_first": {
+   "block": "الجزء السادس",
+   "line": "من Rune Factory قيد التطوير",
+   "line_at": "below"
+  },
+  "bed_reason": "a development update over older footage; our bed",
+  "decision_log": {
+   "new": "Rune Factory 6 is still in development",
+   "cover": "(d) nothing of the sixth game exists to show: a lit frame of Kaguya from the official Guardians of Azuma launch trailer on Steam"
+  },
+  "reel_check": {
+   "source read and first report noted": "yes: Famitsu, 25 Dec",
+   "not already posted (ledger find)": "yes: quick post only, no Reel in Buffer",
+   "angle before lines": "yes",
+   "footage first, official": "yes: Steam store trailer",
+   "credit on every clip": "yes",
+   "sound": "our bed",
+   "picture matches the lines": "yes: labelled as Guardians of Azuma footage",
+   "no graphic content in any shot": "yes: frame sheet viewed"
+  },
+  "texts": {
+   "instagram": "تقرير: لعبة Rune Factory 6 ما زالت قيد التطوير\n\nقال منتج Rune Factory: Guardians of Azuma لموقع Famitsu إن العمل على الجزء السادس مستمر، وطلب من اللاعبين الانتظار قليلًا حتى تكتمل اللعبة. وقال مدير السلسلة إن التطوير يسير على ما يرام. ويخطط الفريق أيضًا لفعاليات بمناسبة 20 عامًا على السلسلة.\n\nالمصدر: Famitsu\n\n#ألعاب #أخبار_الألعاب #RuneFactory",
+   "x": "تقرير: العمل على Rune Factory 6 مستمر، وفريقها يطلب من اللاعبين الانتظار قليلًا حتى تكتمل، بحسب ما قاله لموقع Famitsu.",
+   "reel_x": "تقرير: ينتظر محبو Rune Factory الجزء السادس؟ يقول مديره لموقع Famitsu إن التطوير يسير على ما يرام.",
+   "threads": "تقرير: العمل على Rune Factory 6 مستمر، وفريقها يطلب من اللاعبين الانتظار قليلًا حتى تكتمل.\n\nالمصدر: Famitsu",
+   "reel_threads": "تقرير: ينتظر محبو Rune Factory الجزء السادس؟ يقول مديره لموقع Famitsu إن التطوير يسير على ما يرام.\n\nالمصدر: Famitsu\nhttps://www.famitsu.com/article/202612/97305"
+  },
+  "footage_source": "steam:2864560",
+  "cut_ok": [
+   [
+    "rune-factory-6-development-direct-trailer.mp4",
+    53.0,
+    "one stretch of an official trailer"
+   ],
+   [
+    "rune-factory-6-development-direct-trailer.mp4",
+    60.0,
+    "one stretch of an official trailer"
+   ],
+   [
+    "rune-factory-6-development-direct-trailer.mp4",
+    63.0,
+    "one stretch of an official trailer"
+   ],
+   [
+    "rune-factory-6-development-direct-trailer.mp4",
+    65.6,
+    "one stretch of an official trailer"
+   ],
+   [
+    "rune-factory-6-development-direct-trailer.mp4",
+    67.0,
+    "one stretch of an official trailer"
+   ],
+   [
+    "rune-factory-6-development-direct-trailer.mp4",
+    18.2,
+    "one stretch of an official trailer"
+   ]
+  ],
+  "frame_ok": [
+   [
+    "rune-factory-6-development-direct-trailer.mp4",
+    53.0,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "rune-factory-6-development-direct-trailer.mp4",
+    60.0,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "rune-factory-6-development-direct-trailer.mp4",
+    63.0,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "rune-factory-6-development-direct-trailer.mp4",
+    65.6,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "rune-factory-6-development-direct-trailer.mp4",
+    67.0,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "rune-factory-6-development-direct-trailer.mp4",
+    18.2,
+    "showcase layout shows the whole frame"
+   ]
+  ],
+  "letterbox_ok": [
+   [
+    "rune-factory-6-development-direct-trailer.mp4",
+    53.0,
+    "the trailer shown whole"
+   ],
+   [
+    "rune-factory-6-development-direct-trailer.mp4",
+    60.0,
+    "the trailer shown whole"
+   ],
+   [
+    "rune-factory-6-development-direct-trailer.mp4",
+    63.0,
+    "the trailer shown whole"
+   ],
+   [
+    "rune-factory-6-development-direct-trailer.mp4",
+    65.6,
+    "the trailer shown whole"
+   ],
+   [
+    "rune-factory-6-development-direct-trailer.mp4",
+    67.0,
+    "the trailer shown whole"
+   ],
+   [
+    "rune-factory-6-development-direct-trailer.mp4",
+    18.2,
+    "the trailer shown whole"
+   ]
+  ],
+  "blocked_add": [
+   [
+    "rune-factory-6-development-direct-trailer.mp4",
+    0.0,
+    9.0,
+    "rating card and title"
+   ],
+   [
+    "rune-factory-6-development-direct-trailer.mp4",
+    15.8,
+    18.0,
+    "text card"
+   ],
+   [
+    "rune-factory-6-development-direct-trailer.mp4",
+    21.0,
+    27.0,
+    "text cards"
+   ],
+   [
+    "rune-factory-6-development-direct-trailer.mp4",
+    75.5,
+    85.0,
+    "end card"
+   ]
+  ],
+  "text_fit": {
+   "fitted": true,
+   "result": "fixed"
+  },
+  "stations": {
+   "text_fit": {
+    "result": "fixed",
+    "at": "2026-12-26T09:20:50Z",
+    "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it; cover hook: hook_short «الجزء السادس\nقيد التطوير» dropped a number or the subjec"
+   },
+   "sound": {
+    "result": "pass",
+    "at": "2026-12-26T09:20:52Z"
+   },
+   "assets": {
+    "result": "pass",
+    "at": "2026-12-26T09:20:52Z"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "fixed",
+    "at": "2026-12-26T09:20:50Z",
+    "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it; cover hook: hook_short «الجزء السادس\nقيد التطوير» dropped a number or the subjec",
+    "station": "text_fit"
+   },
+   {
+    "result": "pass",
+    "at": "2026-12-26T09:20:52Z",
+    "station": "sound"
+   },
+   {
+    "result": "pass",
+    "at": "2026-12-26T09:20:52Z",
+    "station": "assets"
+   }
+  ],
+  "sound_station": [
+   {
+    "result": "pass",
+    "what": ""
+   }
+  ],
+  "distinct_pictures": 0,
+  "freshness": {
+   "assets": [
+    {
+     "file": "rune-factory-6-development-direct-trailer.mp4",
+     "kind": "video",
+     "date": "2025-06-06",
+     "how": "dated url"
+    },
+    {
+     "file": "rune-factory-6-development-direct-cover.jpg",
+     "kind": "keyart",
+     "date": null,
+     "how": "unknown"
+    }
+   ],
+   "latest_release": "2025-06-04",
+   "actions": [],
+   "secs": 0.3
+  }
+ }
+}

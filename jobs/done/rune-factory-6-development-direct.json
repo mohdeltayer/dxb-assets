@@ -17,8 +17,8 @@
  "game_footage": false,
  "subject_person": false,
  "track": "bed",
- "jingle": "neon",
- "sound": "neon",
+ "jingle": "neon_c",
+ "sound": "neon_c",
  "name": "rune-factory-6-development-direct",
  "story": "2026-12-26-rune-factory-6-still-in-development",
  "kind_news": "news",
@@ -46,20 +46,20 @@
   [
    "rune-factory-6-development-direct-trailer.mp4",
    53.0,
-   2.8,
+   1.2,
    0.0
   ],
   [
    "rune-factory-6-development-direct-trailer.mp4",
    60.0,
    2.6,
-   0.0
+   0.5
   ],
   [
    "rune-factory-6-development-direct-trailer.mp4",
    63.0,
    2.4,
-   0.0
+   0.28
   ],
   [
    "rune-factory-6-development-direct-trailer.mp4",
@@ -95,22 +95,10 @@
   ],
   [
    2,
-   3,
-   [
-    [
-     "وطلب من اللاعبين الانتظار قليلًا\nحتى تكتمل اللعبة.",
-     {
-      "size": 40
-     }
-    ]
-   ]
-  ],
-  [
-   4,
    5,
    [
     [
-     "ويخطط الفريق أيضًا لفعاليات\nبمناسبة 20 عامًا على السلسلة.",
+     "وطلب من اللاعبين الانتظار قليلًا حتى تكتمل اللعبة.\nويخطط الفريق أيضًا لفعاليات\nبمناسبة 20 عامًا على السلسلة.",
      {
       "size": 40
      }
@@ -143,7 +131,6 @@
  "genre": [
   "rpg"
  ],
- "hook_short": "الجزء السادس\nقيد التطوير",
  "hook": "لعبة Rune Factory 6\nما زالت قيد التطوير",
  "source": "المصدر: Famitsu",
  "date": "2026-12-26",
@@ -312,5 +299,68 @@
    85.0,
    "end card"
   ]
- ]
+ ],
+ "text_fit": {
+  "fitted": true,
+  "result": "fixed"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fixed",
+   "at": "2026-12-26T09:20:50Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it; cover hook: hook_short «الجزء السادس\nقيد التطوير» dropped a number or the subjec"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-26T09:20:52Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-26T09:20:52Z"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fixed",
+   "at": "2026-12-26T09:20:50Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it; cover hook: hook_short «الجزء السادس\nقيد التطوير» dropped a number or the subjec",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-26T09:20:52Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-26T09:20:52Z",
+   "station": "assets"
+  }
+ ],
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "distinct_pictures": 0,
+ "freshness": {
+  "assets": [
+   {
+    "file": "rune-factory-6-development-direct-trailer.mp4",
+    "kind": "video",
+    "date": "2025-06-06",
+    "how": "dated url"
+   },
+   {
+    "file": "rune-factory-6-development-direct-cover.jpg",
+    "kind": "keyart",
+    "date": null,
+    "how": "unknown"
+   }
+  ],
+  "latest_release": "2025-06-04",
+  "actions": [],
+  "secs": 0.3
+ }
 }
