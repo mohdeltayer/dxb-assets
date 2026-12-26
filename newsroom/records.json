@@ -16117,22 +16117,28 @@
    },
    "reel": {
     "slot": "2026-12-26T10:20:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick live 2026-12-26T09:25:15Z; Reel owed (was: scheduled)",
+  "note": "reel live 2026-12-26T10:21:03Z (was: quick_out)",
   "published": [
    {
     "kind": "quick",
     "published_at": "2026-12-26T09:25:15Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-26T10:28:46Z"
    }
   ],
   "published_at": "2026-12-26T09:25:15Z",
   "quick_at": "2026-12-26T09:25:15Z",
-  "since": "2026-12-26T09:25:15Z",
+  "reel_at": "2026-12-26T10:28:46Z",
+  "since": "2026-12-26T10:21:03Z",
   "slot": "2026-12-26T10:20:00Z",
-  "state": "quick_out"
+  "state": "published"
  },
  "2026-12-26-sega-holiday-sale-switch": {
   "commission": "quick",
@@ -16325,13 +16331,23 @@
   "forms": {
    "reel": {
     "slot": "2026-12-26T09:50:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-26T09:50:00Z",
-  "since": "2026-12-26T09:30:49Z",
+  "note": "reel live 2026-12-26T09:51:02Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-26T09:51:02Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-26T09:51:02Z",
+  "reel_at": "2026-12-26T09:51:02Z",
+  "since": "2026-12-26T09:51:02Z",
   "slot": "2026-12-26T09:50:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-26-vindictus-defying-fate-open-beta-january": {
   "commission": "reel",
