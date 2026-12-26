@@ -1,0 +1,39 @@
+{
+ "story": "2026-12-26-resident-evil-veronica-explainer",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-26T19:23:51Z",
+   "by": "sonnet-helper-1",
+   "hash_read": "afd3b6fb0ff45d79282d3dd5880088096a468cd5c0e944c66bd27c6f3e4a6e5d",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "hook_first_block",
+     "text": "ريميك Veronica",
+     "why": "The block and the line (ريميك Veronica / خريف 2027 بالعربية) never say Resident Evil. They are read alone first and form the profile-grid picture, so a viewer who does not already know Code: Veronica cannot tell which game this is. The writer should make the game identifiable in this pair."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-26T19:24:21Z",
+   "by": "sonnet-helper-2",
+   "hash_read": "d3ea127c60b56c883a280a9690ac2ac2470b811544c2c4272c3c7ef9dc6011f1",
+   "claims": 10,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-d3ea127c60b5",
+  "hash": "d3ea127c60b56c883a280a9690ac2ac2470b811544c2c4272c3c7ef9dc6011f1",
+  "at": "2026-12-26T19:24:21Z",
+  "by": "sonnet-helper-2",
+  "round": 2
+ }
+}
