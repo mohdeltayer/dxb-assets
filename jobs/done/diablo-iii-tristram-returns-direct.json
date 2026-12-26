@@ -44,7 +44,7 @@
  "lines": [
   [
    0,
-   1,
+   0,
    [
     [
      "يبدأ الحدث السنوي بظهور أتباع طائفة\nيوم 1 يناير الساعة 4 صباحًا\nبتوقيت دبي.",
@@ -55,23 +55,11 @@
    ]
   ],
   [
-   2,
-   3,
-   [
-    [
-     "وتُفتح البوابة إلى Tristram القديمة\nيوم 4 يناير في الساعة نفسها.",
-     {
-      "size": 40
-     }
-    ]
-   ]
-  ],
-  [
-   4,
+   1,
    5,
    [
     [
-     "وينتهي الحدث يوم 1 فبراير\nعند الساعة 4 صباحًا بتوقيت دبي.",
+     "وتُفتح البوابة إلى Tristram القديمة\nيوم 4 يناير في الساعة نفسها. وينتهي الحدث\nيوم 1 فبراير عند الساعة 4 صباحًا بتوقيت دبي.",
      {
       "size": 40
      }
@@ -142,9 +130,8 @@
   "action",
   "rpg"
  ],
- "hook": "حدث Tristram يعود\nفي 1 يناير",
- "opener_hook": "حدث Tristram يعود\nفي 1 يناير",
- "hook_short": "حدث Tristram يعود\nفي 1 يناير",
+ "hook": "حدث Darkening of Tristram\nيعود إلى Diablo III",
+ "opener_hook": "حدث Darkening of Tristram\nيعود إلى Diablo III",
  "source": "المصدر: Blizzard",
  "date": "2026-12-26",
  "opener": {
@@ -287,5 +274,24 @@
    72.4,
    "the trailer shown whole"
   ]
+ ],
+ "text_fit": {
+  "fitted": true,
+  "result": "fixed"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fixed",
+   "at": "2026-12-26T08:20:55Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it; cover hook: no complete short form; the plain headline is the hook"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fixed",
+   "at": "2026-12-26T08:20:55Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it; cover hook: no complete short form; the plain headline is the hook",
+   "station": "text_fit"
+  }
  ]
 }
