@@ -135,10 +135,10 @@
  "lines": [
   [
    0,
-   2,
+   4,
    [
     [
-     "بطلان بأسلوبَي قتال مختلفين:\nMega Man و Proto Man.",
+     "بطلان بأسلوبَي قتال مختلفين: Mega Man\nو Proto Man. ونظام Override يمنح\nقوة كبيرة لوقت قصير ثم يُضعف القدرات.",
      {
       "size": 40
      }
@@ -146,19 +146,7 @@
    ]
   ],
   [
-   3,
    5,
-   [
-    [
-     "ونظام Override يمنح قوة كبيرة\nلوقت قصير ثم يُضعف القدرات.",
-     {
-      "size": 40
-     }
-    ]
-   ]
-  ],
-  [
-   6,
    7,
    [
     [
@@ -181,7 +169,7 @@
    }
   ]
  ],
- "headline": "Mega Man الجديدة\nتدعم اللغة العربية",
+ "headline": "لعبة Mega Man الجديدة\nتدعم اللغة العربية",
  "label": "دليل",
  "chip": "دليل",
  "certainty": "ours",
@@ -370,5 +358,24 @@
   "sound": "our bed",
   "picture matches the lines": "yes",
   "no graphic content in any shot": "yes: cartoon robots"
- }
+ },
+ "text_fit": {
+  "fitted": true,
+  "result": "fixed"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fixed",
+   "at": "2026-12-26T07:30:00Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fixed",
+   "at": "2026-12-26T07:30:00Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line",
+   "station": "text_fit"
+  }
+ ]
 }
