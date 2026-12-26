@@ -430992,5 +430992,181 @@
   "sound": "bed:neon (evergreen guide, our bed)",
   "footage": true,
   "upload_secs": 4.0
+ },
+ {
+  "name": "january-2027-look-ahead-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-26T20:26Z",
+  "stages": {
+   "checks": 2.6,
+   "montage": 23.1,
+   "text": 106.4,
+   "audio": 0.8,
+   "outro": 17.9
+  },
+  "total": 150.9,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-26T20:23Z",
+  "finished_at": "2026-12-26T20:26Z",
+  "render_min": 2.51,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "jan-cover.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 1,
+    "file": "jan-miside.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 2,
+    "file": "jan-13z.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 3,
+    "file": "jan-sth.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 4,
+    "file": "jan-ananta.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 5,
+    "file": "jan-metroid.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 6,
+    "file": "jan-witch.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 7,
+    "file": "jan-edf.jpg",
+    "still": true,
+    "zoom": 2.67
+   },
+   {
+    "shot": 8,
+    "file": "jan-edf.jpg",
+    "still": true,
+    "zoom": 2.67
+   }
+  ],
+  "source_summary": {
+   "min_height": null,
+   "max_zoom": 2.67,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": null,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "hook-first (story image (official): art-a427e5be197f.jpg)",
+  "cover_rung": "hook-first: official art",
+  "cover_art": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch2/70010000135071/f067f6f0cb7770ec655a06f152a9c9513fecc5c3ccb745012bf3167990eb023d",
+  "cover_rule4": "hook-first checks: perhaps a face",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -19.33,
+   "input_tp": -5.84,
+   "gain_db": 4.84,
+   "target": -14.0,
+   "card_untouched_from": 43.233,
+   "result": "fixed",
+   "what": "body -19.3 LUFS, -5.8 dBTP: one gain of +4.84 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 62.8,
+   "still_share": 0.845,
+   "longest_still": 4.8,
+   "cuts_per_10s": 1.86,
+   "held_under_text": 0.06,
+   "secs": 43.1,
+   "storybook": false,
+   "mode": "report-only",
+   "over": true
+  },
+  "pipeline": {
+   "fetch": 3.2,
+   "shots": 0.3,
+   "checks": 4.2,
+   "render": 225.0,
+   "after": 18.9
+  },
+  "softgate": {
+   "warnings": 7,
+   "ladder": [
+    {
+     "kind": "text",
+     "slot": "line 2",
+     "step": "a",
+     "why": "3.5 s of 3.9 s: shot 1 lengthened by 0.45 s"
+    },
+    {
+     "kind": "text",
+     "slot": "line 3",
+     "step": "a",
+     "why": "3.5 s of 3.9 s: shot 2 lengthened by 0.52 s"
+    },
+    {
+     "kind": "text",
+     "slot": "line 4",
+     "step": "a",
+     "why": "3.3 s of 3.8 s: shot 3 lengthened by 0.58 s"
+    },
+    {
+     "kind": "text",
+     "slot": "line 5",
+     "step": "a",
+     "why": "3.7 s of 4.1 s: shot 4 lengthened by 0.53 s"
+    },
+    {
+     "kind": "text",
+     "slot": "line 6",
+     "step": "a",
+     "why": "3.9 s of 4.4 s: shot 5 lengthened by 0.62 s"
+    },
+    {
+     "kind": "text",
+     "slot": "line 7",
+     "step": "a",
+     "why": "3.1 s of 3.6 s: shot 6 lengthened by 0.56 s"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 253,
+  "queue_wait_secs": 2,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1335,
+  "peak_mem_mb": 3039,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 111301,
+  "peak_disk_mb": 112835,
+  "min_disk_free_mb": 133271,
+  "setup_min": 0.13,
+  "story": "january-2027-look-ahead",
+  "job_sha": "9a06a4517ecb9806d159921e4a64694b1c252cfb",
+  "dispatches": 1,
+  "sound": "bed:digest (seven games on official stills, no trailer sound (list of games, our bed))",
+  "footage": false
  }
 ]
