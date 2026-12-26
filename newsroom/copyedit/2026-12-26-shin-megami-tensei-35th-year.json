@@ -19,14 +19,96 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-26T02:21:31Z",
+   "by": "cc-helper-smt1",
+   "hash_read": "c0fa48b04c51cfbe21cb298cc9774820af89a951646db2e671685ad6cd7012ce",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "hook_first",
+     "field": "hook_first_block",
+     "text": "Shin Megami Tensei",
+     "why": "every row must open on an Arabic word"
+    },
+    {
+     "kind": "grammar",
+     "field": "opener_hook",
+     "text": "ذكرى الـ35",
+     "why": "العدد الترتيبي هنا صفة لمعرّف، فيجب تعريف «الذكرى»؛ وهي مكتوبة صحيحة في line2 والمنشورات. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "الذكرى الـ35"
+    },
+    {
+     "kind": "grammar",
+     "field": "hook",
+     "text": "ذكرى الـ35",
+     "why": "العدد الترتيبي هنا صفة لمعرّف، فيجب تعريف «الذكرى»؛ وهي مكتوبة صحيحة في line2 والمنشورات. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "الذكرى الـ35"
+    },
+    {
+     "kind": "grammar",
+     "field": "hook_short",
+     "text": "ذكرى الـ35",
+     "why": "العدد الترتيبي هنا صفة لمعرّف، فيجب تعريف «الذكرى»؛ وهي مكتوبة صحيحة في line2 والمنشورات. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "الذكرى الـ35"
+    },
+    {
+     "kind": "grammar",
+     "field": "hook_first_block",
+     "text": "ذكرى الـ35",
+     "why": "العدد الترتيبي هنا صفة لمعرّف، فيجب تعريف «الذكرى»؛ وهي مكتوبة صحيحة في line2 والمنشورات. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "الذكرى الـ35"
+    },
+    {
+     "kind": "grammar",
+     "field": "post_instagram",
+     "text": "تريد أن تجعله عام احتفال",
+     "why": "الضمير المذكر في «تجعله» يعود على أقرب مذكور وهو «أكتوبر 2027»، فيُفهم أن الشهر هو عام الاحتفال. المصدر يقول إن المقصود عام 2027. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "تريد أن تجعل 2027 عام احتفال"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-26T02:21:57Z",
+   "by": "cc-helper-smt2",
+   "hash_read": "3a78c20959baf48dcccd3921c2732d0dd0ed60d6b5e7d6269a1354ee56941b18",
+   "claims": 8,
+   "mechanical_fixed": [
+    {
+     "field": "hook_first_block",
+     "from": "الذكرى الـ35\nShin Megami Tensei",
+     "to": "الذكرى الـ35 لسلسلة\nShin Megami Tensei"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "hook_first",
+     "field": "hook_first_block",
+     "text": "Shin Megami Tensei",
+     "why": "every row must open on an Arabic word"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-26T02:22:27Z",
+   "by": "cc-helper-smt3",
+   "hash_read": "c3c5650f6fa8eba120b4854696cbda1b03b4c64b3a117edb358a1be58e17fd43",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
+ "event": "other",
  "approval": {
-  "id": "ce-4e117de01f30",
-  "hash": "4e117de01f3091cd0abd9cf407235928dcf1efa43a9c42a9337a32a960e28379",
-  "at": "2026-12-26T02:12:15Z",
-  "by": "sonnet-helper-smt2",
-  "round": 2
- },
- "event": "interview"
+  "id": "ce-c3c5650f6fa8",
+  "hash": "c3c5650f6fa8eba120b4854696cbda1b03b4c64b3a117edb358a1be58e17fd43",
+  "at": "2026-12-26T02:22:27Z",
+  "by": "cc-helper-smt3",
+  "round": 5
+ }
 }
