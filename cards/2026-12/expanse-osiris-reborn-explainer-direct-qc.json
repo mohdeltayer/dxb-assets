@@ -1,23 +1,11 @@
 {
  "name": "expanse-osiris-reborn-explainer-direct",
- "out": "cards/2026-12/expanse-osiris-reborn-explainer-direct-reel-v4.mp4",
+ "out": "cards/2026-12/expanse-osiris-reborn-explainer-direct-reel-v5.mp4",
  "verdict": "pass",
  "warnings": [
   {
-   "stage": "frames",
-   "detail": "shot 1: expanse-osiris-reborn-explainer-direct-trailer.mp4 at 36.0 s: source text: BEETLE HILL upper levels; source text: CALM WATERS Bypass CALM; no clean moment among 4 candidates, kept"
-  },
-  {
-   "stage": "frames",
-   "detail": "shot 4: expanse-osiris-reborn-explainer-direct-trailer.mp4 at 4.0 s: black; no clear subject (100% empty); soft or blurred (0.0); no clean moment among 4 candidates, kept"
-  },
-  {
-   "stage": "frames",
-   "detail": "shot 5: expanse-osiris-reborn-explainer-direct-trailer.mp4 at 76.0 s: source text: CALM WATERS instructions CALM; no clean moment among 4 candidates, kept"
-  },
-  {
-   "stage": "frames",
-   "detail": "shot 6: expanse-osiris-reborn-explainer-direct-trailer.mp4 at 99.0 s: black; soft or blurred (3.0); no clean moment among 4 candidates, kept"
+   "stage": "source smear",
+   "detail": "blocky smear in the source: expanse-osiris-reborn-explainer-direct-trailer.mp4 27.72 to 28.00 s (peak 26.1)"
   },
   {
    "stage": "headline",
@@ -40,50 +28,61 @@
    "detail": "headline too long for 2 lines at 72 px; set at 60 px on 2 lines (cut it to a few words next time): دليلك إلى The Expanse: Osiris Reborn"
   }
  ],
- "ladder": [
-  {
-   "kind": "picture",
-   "slot": 1,
-   "step": "frames",
-   "why": "kept: source text: BEETLE HILL upper levels; source text: CALM WATERS Bypass CALM"
-  },
-  {
-   "kind": "picture",
-   "slot": 4,
-   "step": "frames",
-   "why": "kept: black; no clear subject (100% empty); soft or blurred (0.0)"
-  },
-  {
-   "kind": "picture",
-   "slot": 5,
-   "step": "frames",
-   "why": "kept: source text: CALM WATERS instructions CALM"
-  },
-  {
-   "kind": "picture",
-   "slot": 6,
-   "step": "frames",
-   "why": "kept: black; soft or blurred (3.0)"
-  },
-  {
-   "kind": "picture",
-   "slot": 5,
-   "step": "a",
-   "why": "blocked (red blood spray on enemies hit in gameplay): moved to expanse-osiris-reborn-explainer-direct-trailer.mp4 at 90.1 s (evenly spaced)"
-  }
- ],
- "job_to_pass_min": 8.8,
- "at": "2026-12-26T13:28:13Z",
+ "ladder": [],
+ "job_to_pass_min": 8.3,
+ "at": "2026-12-26T13:48:36Z",
  "findings": [],
  "notes": [
-  "length 32.8 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "length 32.5 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
   "pace: nothing changes for 5.2 s at 4.2, 4.9 s at 9.6, 4.2 s at 14.8, 4.3 s at 19.2 (change every 4 s)",
   "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
-  "render_job: lifeless: {\"score\": 14.7, \"still_share\": 0.168, \"longest_still\": 1.7, \"cuts_per_10s\": 3.12, \"held_under_text\": 0.003, \"secs\": 35.2, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+  "render_job: lifeless: {\"score\": 18.3, \"still_share\": 0.212, \"longest_still\": 1.8, \"cuts_per_10s\": 2.29, \"held_under_text\": 0.003, \"secs\": 34.9, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
  ],
- "autofixed": [],
- "job_sha": "075fb83da3fcd7c395a903efca1709892a0ceca0",
- "dispatches": 5,
+ "autofixed": [
+  {
+   "where": "shot 1",
+   "rule": "subject_cut",
+   "what": "focus 0.0 to 0.5: the subject stays inside the window",
+   "before": [
+    "expanse-osiris-reborn-explainer-direct-trailer.mp4",
+    20.0,
+    4.3,
+    0.0
+   ],
+   "after": [
+    "expanse-osiris-reborn-explainer-direct-trailer.mp4",
+    20.0,
+    4.3,
+    0.5
+   ]
+  },
+  {
+   "where": "shot 4",
+   "rule": "subject_drift",
+   "what": "trimmed to 1.70 s, its longest safe length before the subject leaves the 9:16 window",
+   "before": [
+    "expanse-osiris-reborn-explainer-direct-trailer.mp4",
+    26.0,
+    2.0,
+    0.0
+   ],
+   "after": [
+    "expanse-osiris-reborn-explainer-direct-trailer.mp4",
+    26.0,
+    1.7,
+    0.0
+   ]
+  },
+  {
+   "where": "shot 5",
+   "rule": "fill",
+   "what": "lengthened 2.90 to 3.20 s to keep the time shot 4 gave up",
+   "before": 2.9,
+   "after": 3.2
+  }
+ ],
+ "job_sha": "684ba64f396c3a69476f0d814b182f0332841e80",
+ "dispatches": 6,
  "source_summary": {
   "min_height": 1080,
   "max_zoom": 0.56,
@@ -110,13 +109,428 @@
  "job_path": "jobs/done/expanse-osiris-reborn-explainer-direct.json",
  "stage_minutes": {
   "queue": 0.03,
-  "setup": 0.15,
+  "setup": 0.13,
   "fetch": 0.23,
-  "shots": 0.17,
-  "checks": 1.75,
-  "render": 4.17,
-  "after": 0.9,
-  "upload": 0.07,
-  "job": 7.23
+  "shots": 0.51,
+  "checks": 1.51,
+  "render": 3.76,
+  "after": 0.86,
+  "job": 6.88
+ },
+ "job_after_autofix": {
+  "built_by": "production-2",
+  "render_lane": "server",
+  "style": "lines",
+  "template": "trailer",
+  "skin": "house",
+  "cut": false,
+  "track": "bed",
+  "jingle": "neon",
+  "sound": "neon",
+  "layout": "showcase",
+  "showcase_bg": "blur",
+  "showcase_fit": "full",
+  "showcase_rows": 3,
+  "head_size": 76,
+  "story_blocks": true,
+  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+  "max_zoom": 2.0,
+  "game_footage": false,
+  "subject_person": false,
+  "name": "expanse-osiris-reborn-explainer-direct",
+  "story": "2026-12-26-the-expanse-osiris-reborn-explainer",
+  "kind_news": "news",
+  "story_class": "news",
+  "out": "cards/2026-12/expanse-osiris-reborn-explainer-direct-reel-v5.mp4",
+  "footage": [
+   {
+    "file": "expanse-osiris-reborn-explainer-direct-trailer.mp4",
+    "url": "https://video.akamai.steamstatic.com/store_trailers/3727390/2016455987/f5a67033c9128010c8e813ad0a72b2397e6575a2/1774295898/hls_264_master.m3u8?t=1774545780",
+    "stream": true,
+    "seconds": 121,
+    "start": 0,
+    "own_trailer": false,
+    "note": "Owlcat Games' official gameplay trailer on Steam"
+   },
+   {
+    "file": "expanse-osiris-reborn-explainer-direct-cover.jpg",
+    "repo": "live/2026-12-26/expanse-explainer-cover.jpg",
+    "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/c9c3d0a6a02a888700fa3032a2fa0f3a27a0f033/live/2026-12-26/expanse-explainer-cover.jpg",
+    "kind": "keyart",
+    "subject": true,
+    "note": "the game's official Steam library art, the crew's faces whole, ground extended above and below"
+   }
+  ],
+  "lines": [
+   [
+    0,
+    1,
+    [
+     [
+      "لعبة أدوار وأكشن من Owlcat Games،\nتدور أحداثها في القرن الرابع والعشرين،\nبعدما غزت البشرية الفضاء.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ],
+   [
+    2,
+    5,
+    [
+     [
+      "تلعب فيها مرتزقًا تصنعه بنفسك، وتقود طاقمك\nوسفينتك في نظام شمسي على حافة الصراع، وتقاتل\nبمنظور الشخص الثالث، ومعك رفيقان في الميدان.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ],
+   [
+    6,
+    7,
+    [
+     [
+      "وموعدها الربع الثاني من 2027،\nولا تذكر صفحتها على Steam\nدعم اللغة العربية.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ]
+  ],
+  "shots": [
+   [
+    "expanse-osiris-reborn-explainer-direct-trailer.mp4",
+    68.0,
+    4.3,
+    0.0
+   ],
+   [
+    "expanse-osiris-reborn-explainer-direct-trailer.mp4",
+    20.0,
+    4.3,
+    0.5
+   ],
+   [
+    "expanse-osiris-reborn-explainer-direct-trailer.mp4",
+    12.0,
+    5.6,
+    0.5
+   ],
+   [
+    "expanse-osiris-reborn-explainer-direct-trailer.mp4",
+    18.0,
+    2.0,
+    0.0
+   ],
+   [
+    "expanse-osiris-reborn-explainer-direct-trailer.mp4",
+    26.0,
+    1.7,
+    0.0
+   ],
+   [
+    "expanse-osiris-reborn-explainer-direct-trailer.mp4",
+    73.0,
+    3.2,
+    0.0
+   ],
+   [
+    "expanse-osiris-reborn-explainer-direct-trailer.mp4",
+    99.0,
+    3.0,
+    0.0
+   ],
+   [
+    "expanse-osiris-reborn-explainer-direct-trailer.mp4",
+    45.0,
+    3.4,
+    0.0
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    7,
+    "المصدر: Steam · اللقطات: عرض اللعب الرسمي",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ],
+  "spoken": "لعبة أدوار وأكشن من Owlcat Games، تدور أحداثها في القرن الرابع والعشرين، بعدما غزت البشرية الفضاء. تلعب فيها مرتزقًا تصنعه بنفسك، وتقود طاقمك وسفينتك في نظام شمسي على حافة الصراع، وتقاتل بمنظور الشخص الثالث، ومعك رفيقان في الميدان. وموعدها الربع الثاني من 2027، ولا تذكر صفحتها على Steam دعم اللغة العربية.",
+  "headline": "دليلك إلى The Expanse: Osiris Reborn",
+  "label": "دليل",
+  "chip": "دليل",
+  "game": "The Expanse: Osiris Reborn",
+  "game_short": "The Expanse",
+  "game_aliases": [
+   "The Expanse",
+   "Osiris Reborn",
+   "The Expanse: Osiris Reborn"
+  ],
+  "genre": [
+   "rpg",
+   "action"
+  ],
+  "hook": "دليلك إلى\nThe Expanse",
+  "opener_hook": "دليلك إلى\nThe Expanse",
+  "hook_short": "دليلك إلى\nThe Expanse",
+  "source": "المصدر: Steam",
+  "date": "2026-12-26",
+  "opener": {
+   "auto": true,
+   "cover_fixed": true,
+   "cover_at": [
+    [
+     "expanse-osiris-reborn-explainer-direct-cover.jpg",
+     0
+    ]
+   ]
+  },
+  "cover_at": [
+   [
+    "expanse-osiris-reborn-explainer-direct-cover.jpg",
+    0
+   ]
+  ],
+  "bed_reason": "an explainer over gameplay trailer clips; our bed",
+  "decision_log": {
+   "new": "a guide to an upcoming RPG due in Q2 2027",
+   "cover": "(d) the game's official Steam library art: a guide has nothing newer to show, so the crew, whole and lit"
+  },
+  "texts": {
+   "instagram": "دليلك إلى The Expanse: Osiris Reborn\n\nدليل: لعبة أدوار وأكشن من Owlcat Games تدور أحداثها في القرن الرابع والعشرين. تلعب فيها مرتزقًا تصنعه بنفسك، وتقود طاقمك وسفينتك، وتقاتل بمنظور الشخص الثالث ومعك رفيقان. موعدها على Steam هو الربع الثاني من 2027، ولا تذكر صفحتها دعم اللغة العربية.\n\nالمصدر: Steam\n\n#ألعاب #أخبار_الألعاب #TheExpanse",
+   "x": "دليل: The Expanse: Osiris Reborn لعبة أدوار وأكشن من Owlcat Games، تقود فيها طاقمك وسفينتك في القرن الرابع والعشرين. موعدها على Steam: الربع الثاني من 2027.",
+   "reel_x": "دليل: The Expanse: Osiris Reborn لعبة أدوار وأكشن من Owlcat Games، تقود فيها طاقمك وسفينتك في القرن الرابع والعشرين. موعدها على Steam: الربع الثاني من 2027.",
+   "threads": "دليل: The Expanse: Osiris Reborn لعبة أدوار وأكشن من Owlcat Games، تقود فيها طاقمك وسفينتك في القرن الرابع والعشرين. موعدها على Steam: الربع الثاني من 2027.\n\nالمصدر: Steam\nhttps://store.steampowered.com/app/3727390/",
+   "reel_threads": "دليل: The Expanse: Osiris Reborn لعبة أدوار وأكشن من Owlcat Games، تقود فيها طاقمك وسفينتك في القرن الرابع والعشرين. موعدها على Steam: الربع الثاني من 2027.\n\nالمصدر: Steam\nhttps://store.steampowered.com/app/3727390/"
+  },
+  "hook_first": {
+   "block": "لعبة The Expanse",
+   "line": "تصدر Osiris Reborn في 2027",
+   "line_at": "below"
+  },
+  "theme": "spectacle",
+  "certainty": "ours",
+  "angle": {
+   "why_now": "An Evergreen guide on a Q2 2027 RPG while news is quiet.",
+   "what_it_means_here": "Tells players what the game is and that the store page lists no Arabic."
+  },
+  "reel_check": {
+   "source read and first report noted": "yes: Steam page",
+   "not already posted (ledger find)": "yes",
+   "angle before lines": "yes",
+   "footage first, official": "yes, official Steam gameplay trailer",
+   "credit on every clip": "yes",
+   "sound": "our bed",
+   "picture matches the lines": "yes",
+   "no graphic content in any shot": "yes: frames viewed"
+  },
+  "cut_ok": [
+   [
+    "expanse-osiris-reborn-explainer-direct-trailer.mp4",
+    68.0,
+    "one stretch of an official trailer"
+   ],
+   [
+    "expanse-osiris-reborn-explainer-direct-trailer.mp4",
+    20.0,
+    "one stretch of an official trailer"
+   ],
+   [
+    "expanse-osiris-reborn-explainer-direct-trailer.mp4",
+    12.0,
+    "one stretch of an official trailer"
+   ],
+   [
+    "expanse-osiris-reborn-explainer-direct-trailer.mp4",
+    18.0,
+    "one stretch of an official trailer"
+   ],
+   [
+    "expanse-osiris-reborn-explainer-direct-trailer.mp4",
+    26.0,
+    "one stretch of an official trailer"
+   ],
+   [
+    "expanse-osiris-reborn-explainer-direct-trailer.mp4",
+    73.0,
+    "one stretch of an official trailer"
+   ],
+   [
+    "expanse-osiris-reborn-explainer-direct-trailer.mp4",
+    99.0,
+    "one stretch of an official trailer"
+   ],
+   [
+    "expanse-osiris-reborn-explainer-direct-trailer.mp4",
+    45.0,
+    "one stretch of an official trailer"
+   ]
+  ],
+  "frame_ok": [
+   [
+    "expanse-osiris-reborn-explainer-direct-trailer.mp4",
+    68.0,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "expanse-osiris-reborn-explainer-direct-trailer.mp4",
+    20.0,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "expanse-osiris-reborn-explainer-direct-trailer.mp4",
+    12.0,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "expanse-osiris-reborn-explainer-direct-trailer.mp4",
+    18.0,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "expanse-osiris-reborn-explainer-direct-trailer.mp4",
+    26.0,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "expanse-osiris-reborn-explainer-direct-trailer.mp4",
+    73.0,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "expanse-osiris-reborn-explainer-direct-trailer.mp4",
+    99.0,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "expanse-osiris-reborn-explainer-direct-trailer.mp4",
+    45.0,
+    "showcase layout shows the whole frame"
+   ]
+  ],
+  "letterbox_ok": [
+   [
+    "expanse-osiris-reborn-explainer-direct-trailer.mp4",
+    68.0,
+    "the trailer shown whole"
+   ],
+   [
+    "expanse-osiris-reborn-explainer-direct-trailer.mp4",
+    20.0,
+    "the trailer shown whole"
+   ],
+   [
+    "expanse-osiris-reborn-explainer-direct-trailer.mp4",
+    12.0,
+    "the trailer shown whole"
+   ],
+   [
+    "expanse-osiris-reborn-explainer-direct-trailer.mp4",
+    18.0,
+    "the trailer shown whole"
+   ],
+   [
+    "expanse-osiris-reborn-explainer-direct-trailer.mp4",
+    26.0,
+    "the trailer shown whole"
+   ],
+   [
+    "expanse-osiris-reborn-explainer-direct-trailer.mp4",
+    73.0,
+    "the trailer shown whole"
+   ],
+   [
+    "expanse-osiris-reborn-explainer-direct-trailer.mp4",
+    99.0,
+    "the trailer shown whole"
+   ],
+   [
+    "expanse-osiris-reborn-explainer-direct-trailer.mp4",
+    45.0,
+    "the trailer shown whole"
+   ]
+  ],
+  "blocked_add": [
+   [
+    "expanse-osiris-reborn-explainer-direct-trailer.mp4",
+    3.0,
+    9.0,
+    "blood: wounded face and body adrift"
+   ],
+   [
+    "expanse-osiris-reborn-explainer-direct-trailer.mp4",
+    38.5,
+    41.0,
+    "blood spray on a hit"
+   ]
+  ],
+  "text_fit": {
+   "fitted": true,
+   "result": "fixed"
+  },
+  "stations": {
+   "text_fit": {
+    "result": "fixed",
+    "at": "2026-12-26T13:41:31Z",
+    "what": "lines 1-4: reading time: two whole clauses share one line"
+   },
+   "sound": {
+    "result": "pass",
+    "at": "2026-12-26T13:41:34Z"
+   },
+   "assets": {
+    "result": "pass",
+    "at": "2026-12-26T13:41:34Z"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "fixed",
+    "at": "2026-12-26T13:41:31Z",
+    "what": "lines 1-4: reading time: two whole clauses share one line",
+    "station": "text_fit"
+   },
+   {
+    "result": "pass",
+    "at": "2026-12-26T13:41:34Z",
+    "station": "sound"
+   },
+   {
+    "result": "pass",
+    "at": "2026-12-26T13:41:34Z",
+    "station": "assets"
+   }
+  ],
+  "sound_station": [
+   {
+    "result": "pass",
+    "what": ""
+   }
+  ],
+  "distinct_pictures": 0,
+  "freshness": {
+   "assets": [
+    {
+     "file": "expanse-osiris-reborn-explainer-direct-trailer.mp4",
+     "kind": "video",
+     "date": "2033-11-24",
+     "how": "dated url"
+    },
+    {
+     "file": "expanse-osiris-reborn-explainer-direct-cover.jpg",
+     "kind": "keyart",
+     "date": null,
+     "how": "unknown"
+    }
+   ],
+   "latest_release": null,
+   "actions": [],
+   "secs": 0.2
+  }
  }
 }
