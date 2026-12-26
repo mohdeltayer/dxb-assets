@@ -10,14 +10,72 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-26T16:30:44Z",
+   "by": "a673c2ab60c72da87",
+   "hash_read": "d271f13397fed2328c9db9293f04a36cfb0fa3194ea1728631cb02201045e886",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "line1",
+     "text": "تطلب رسالتها جعل المستشفيات أماكن\nلا يستطيع اللاعب فيها مهاجمة أحد.",
+     "why": "The line does not stand alone. «رسالتها» has no antecedent on screen: the College is only named in line2, and the earlier texts speak of «أطباء» (plural). «المستشفيات» also omits that these are the hospitals inside GTA VI. The writer should name who sent the letter and say the hospitals are the game's."
+    },
+    {
+     "kind": "meaning",
+     "field": "spoken",
+     "text": "تطلب رسالتها جعل المستشفيات أماكن لا يستطيع اللاعب فيها مهاجمة أحد.",
+     "why": "Same fault as line1: the spoken track opens on a pronoun with no antecedent and does not say the hospitals are in the game."
+    },
+    {
+     "kind": "grammar",
+     "field": "opener_hook",
+     "text": "أطباء يطالبون\nروكستار بشأن GTA VI",
+     "why": "Incomplete sentence: «يطالبون روكستار» needs the thing demanded (بـ...), and «بشأن» does not supply it. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "أطباء يخاطبون\nروكستار بشأن GTA VI"
+    },
+    {
+     "kind": "grammar",
+     "field": "hook",
+     "text": "أطباء يطالبون\nروكستار بشأن GTA VI",
+     "why": "Incomplete sentence: «يطالبون روكستار» needs the thing demanded (بـ...), and «بشأن» does not supply it. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "أطباء يخاطبون\nروكستار بشأن GTA VI"
+    },
+    {
+     "kind": "grammar",
+     "field": "hook_short",
+     "text": "أطباء يطالبون\nروكستار بشأن GTA VI",
+     "why": "Incomplete sentence: «يطالبون روكستار» needs the thing demanded (بـ...), and «بشأن» does not supply it. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "أطباء يخاطبون\nروكستار بشأن GTA VI"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-26T16:31:07Z",
+   "by": "a8541d8a57dbb956c",
+   "hash_read": "e59357f7a063e2d8a020f0ae61aa8648a52862198c0ddd90840c23da6beb24cd",
+   "claims": 6,
+   "mechanical_fixed": [
+    {
+     "field": "line2",
+     "from": "وقد أرسلت رسالتها",
+     "to": "وقد أرسلت الكلية رسالتها"
+    }
+   ],
+   "faults": [],
+   "result": "approved"
   }
  ],
+ "event": "other",
  "approval": {
-  "id": "ce-85f81a89cfe2",
-  "hash": "85f81a89cfe2d54e93cac69872ffc6e9c2e0fe0bf34d75ff6ac66ea3d5d0847f",
-  "at": "2026-12-26T16:14:08Z",
-  "by": "sonnet-copyedit-1607",
-  "round": 1
- },
- "event": "other"
+  "id": "ce-e59357f7a063",
+  "hash": "e59357f7a063e2d8a020f0ae61aa8648a52862198c0ddd90840c23da6beb24cd",
+  "at": "2026-12-26T16:31:07Z",
+  "by": "a8541d8a57dbb956c",
+  "round": 3
+ }
 }
