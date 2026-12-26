@@ -145,22 +145,10 @@
  "lines": [
   [
    0,
-   2,
-   [
-    [
-     "هي مغامرة من Daedalic صدرت عام 2013\nوتدور في عالم The Dark Eye.",
-     {
-      "size": 40
-     }
-    ]
-   ]
-  ],
-  [
    3,
-   4,
    [
     [
-     "تتنقل قصتها بين زمنين مختلفين\nمع بطلين هما Sadja وGeron.",
+     "هي مغامرة من Daedalic صدرت عام 2013 وتدور\nفي عالم The Dark Eye. تتنقل قصتها بين زمنين\nمختلفين مع بطلين هما Sadja و Geron.",
      {
       "size": 40
      }
@@ -168,7 +156,7 @@
    ]
   ],
   [
-   5,
+   4,
    7,
    [
     [
@@ -381,5 +369,24 @@
  "angle": {
   "why_now": "متجر GOG يقدم اللعبة مجانًا ضمن تخفيضات الشتاء، والعرض ينتهي يوم 28 ديسمبر.",
   "what_it_means_here": "من يضيفها قبل الموعد يحتفظ بنسخة دائمة دون دفع، ولا ترجمة عربية فيها بحسب صفحة المتجر."
- }
+ },
+ "text_fit": {
+  "fitted": true,
+  "result": "fixed"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fixed",
+   "at": "2026-12-26T23:22:18Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fixed",
+   "at": "2026-12-26T23:22:18Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it",
+   "station": "text_fit"
+  }
+ ]
 }
