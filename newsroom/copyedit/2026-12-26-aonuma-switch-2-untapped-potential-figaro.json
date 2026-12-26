@@ -19,14 +19,45 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-26T04:29:16Z",
+   "by": "a6f8f2142cc50e785",
+   "hash_read": "efd73087c463c59f1a0bf94bf4d79d9adcd61037d36f8dc7ea4ae8f73525de2a",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "headline",
+     "text": "قدرات Switch 2\nلم تُستغل بعد",
+     "why": "The source says the system still has A LOT OF untapped potential, i.e. part of it is still unused. The Arabic says the capabilities of Switch 2 have not been exploited yet, which reads as none of them being used. This is a stronger claim than Aonuma's."
+    },
+    {
+     "kind": "meaning",
+     "field": "hook_first_block",
+     "text": "قدرات Switch 2\nلم تُستغل",
+     "why": "Same overstatement, and stronger here because «بعد» is dropped too: read with «يقول منتج Zelda», a viewer would understand that the producer says Switch 2's capabilities have not been used. The source says it still has a lot of untapped potential. The post texts («إمكانات لم تُستغل») keep that partial sense."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-26T04:29:34Z",
+   "by": "a430037a41c25b381",
+   "hash_read": "0bd5b0f681f84dec39f6d0c092476a21eca61014735a4a80a7405e051852f6e2",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
+ "event": "interview",
  "approval": {
-  "id": "ce-e6e0dff183cc",
-  "hash": "e6e0dff183ccd834a0dd526be9689d104893ff743953c96c18deec2ee1479d0b",
-  "at": "2026-12-26T04:20:42Z",
-  "by": "af7428a42bb59c85a",
-  "round": 2
- },
- "event": "interview"
+  "id": "ce-0bd5b0f681f8",
+  "hash": "0bd5b0f681f84dec39f6d0c092476a21eca61014735a4a80a7405e051852f6e2",
+  "at": "2026-12-26T04:29:34Z",
+  "by": "a430037a41c25b381",
+  "round": 4
+ }
 }
