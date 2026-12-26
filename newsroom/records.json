@@ -16563,13 +16563,22 @@
   "forms": {
    "reel": {
     "slot": "2026-12-26T21:30:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-26T21:30:00Z",
-  "since": "2026-12-26T20:17:45Z",
+  "note": "reel live 2026-12-26T21:30:53Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-26T21:36:58Z"
+   }
+  ],
+  "published_at": "2026-12-26T21:36:58Z",
+  "reel_at": "2026-12-26T21:36:58Z",
+  "since": "2026-12-26T21:30:53Z",
   "slot": "2026-12-26T21:30:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-26-rune-factory-6-still-in-development": {
   "commission": "reel",
