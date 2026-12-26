@@ -15906,13 +15906,22 @@
   "forms": {
    "reel": {
     "slot": "2026-12-26T07:30:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-26T07:30:00Z (was: building)",
-  "since": "2026-12-26T06:56:46Z",
+  "note": "reel live 2026-12-26T07:30:30Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-26T07:54:00Z"
+   }
+  ],
+  "published_at": "2026-12-26T07:54:00Z",
+  "reel_at": "2026-12-26T07:54:00Z",
+  "since": "2026-12-26T07:30:30Z",
   "slot": "2026-12-26T07:30:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-26-edf-6-2-broadcast-new-enemy": {
   "commission": "reel",
@@ -15987,13 +15996,23 @@
   "forms": {
    "reel": {
     "slot": "2026-12-26T07:00:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-26T07:00:00Z (was: building)",
-  "since": "2026-12-26T05:52:47Z",
+  "note": "reel live 2026-12-26T07:00:50Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-26T07:00:50Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-26T07:00:50Z",
+  "reel_at": "2026-12-26T07:00:50Z",
+  "since": "2026-12-26T07:00:50Z",
   "slot": "2026-12-26T07:00:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-26-memoria-free-gog": {
   "commission": "quick",
@@ -16212,10 +16231,17 @@
  },
  "2026-12-26-vindictus-defying-fate-open-beta-january": {
   "commission": "reel",
-  "note": "held: blood on snow at 13 s; block source 52-58 s and re-render next run (was: building)",
+  "forms": {
+   "reel": {
+    "slot": "2026-12-26T08:30:00Z",
+    "state": "scheduled"
+   }
+  },
+  "note": "reel scheduled for 2026-12-26T08:30:00Z (was: held)",
   "reason": "blood on snow at 13 s; block source 52-58 s and re-render next run",
-  "since": "2026-12-26T06:56:56Z",
-  "state": "held"
+  "since": "2026-12-26T07:54:00Z",
+  "slot": "2026-12-26T08:30:00Z",
+  "state": "scheduled"
  },
  "vampire-party": {
   "forms": {
