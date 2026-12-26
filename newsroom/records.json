@@ -15855,17 +15855,27 @@
   "forms": {
    "quick": {
     "slot": "2026-12-26T21:25:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "reel": {
     "slot": "2026-12-26T18:30:00Z",
     "state": "scheduled"
    }
   },
-  "note": "reel scheduled for 2026-12-26T18:30:00Z",
-  "since": "2026-12-26T17:58:18Z",
+  "note": "quick live 2026-12-26T17:25:13Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-26T17:25:13Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-26T17:25:13Z",
+  "quick_at": "2026-12-26T17:25:13Z",
+  "since": "2026-12-26T17:25:13Z",
   "slot": "2026-12-26T18:30:00Z",
-  "state": "scheduled"
+  "state": "quick_out"
  },
  "2026-12-26-ace-combat-8-explainer": {
   "forms": {
@@ -16104,6 +16114,11 @@
   "since": "2026-12-25T20:45:00Z",
   "slot": "2026-12-26T00:45:00+04:00",
   "state": "published"
+ },
+ "2026-12-26-flavouride-xbox": {
+  "commission": "quick",
+  "since": "2026-12-26T18:10:18Z",
+  "state": "building"
  },
  "2026-12-26-games-industry-layoffs-2026-asgc": {
   "commission": "quick",
@@ -16797,6 +16812,16 @@
   "since": "2026-12-26T15:45:00Z",
   "slot": "2026-12-26T15:45:00Z",
   "state": "published"
+ },
+ "2026-12-26-time-to-wake-up-switch-jan-7": {
+  "commission": "quick",
+  "since": "2026-12-26T18:10:23Z",
+  "state": "building"
+ },
+ "2026-12-26-trouble-thief-xbox": {
+  "commission": "quick",
+  "since": "2026-12-26T18:10:20Z",
+  "state": "building"
  },
  "2026-12-26-unbeatable-free-epic": {
   "commission": "reel",
