@@ -1,0 +1,45 @@
+{
+ "story": "2026-12-27-clockwork-revolution-explainer",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-26T21:21:26Z",
+   "by": "ce-reader-1",
+   "hash_read": "652b3cd382bdc86622326df100a8cf78175e2b516a5ba0ba7376520b6181daee",
+   "claims": 13,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "hook_first_line",
+     "text": "تغيّر فيها الماضي في 2027",
+     "why": "Read with the block, «في 2027» attaches to «تغيّر فيها الماضي»: it says you change the past in 2027, or that the game's past is 2027. In the source 2027 is only the release year. The line must either tie 2027 to the release or drop the year."
+    },
+    {
+     "kind": "meaning",
+     "field": "hook_first_block",
+     "text": "لعبة Clockwork",
+     "why": "The game is Clockwork Revolution. The block stands alone first and in the profile grid, and «Clockwork» by itself does not identify which game this is; the line under it does not complete the name. The block needs the full name."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-26T21:22:14Z",
+   "by": "ce-reader-2",
+   "hash_read": "7a765fc212d98a143669af390459d6d66fcd37b08c9c1514ed1ae6f53253aa83",
+   "claims": 12,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-7a765fc212d9",
+  "hash": "7a765fc212d98a143669af390459d6d66fcd37b08c9c1514ed1ae6f53253aa83",
+  "at": "2026-12-26T21:22:14Z",
+  "by": "ce-reader-2",
+  "round": 2
+ }
+}
