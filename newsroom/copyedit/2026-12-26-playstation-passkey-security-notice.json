@@ -1,0 +1,57 @@
+{
+ "story": "2026-12-26-playstation-passkey-security-notice",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-26T13:10:39Z",
+   "by": "copy-reader-1",
+   "hash_read": "2cb74c64da47004cfa85c2c5f22c9bec9d344514897238363902cc509ef87a17",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "post_x",
+     "text": "ويأتي وسط تقارير عن سرقة حسابات على المنصة.",
+     "why": "The advice to enable a passkey, followed by 'it comes amid reports of account theft', leads a reader to believe the passkey protects against these thefts. The source says the opposite: 'in the case of PlayStation's ongoing hacks, we know that a passkey doesn't provide any extra protection', because the social engineering bypasses all other security measures. The writer should state this, attributed to Push Square."
+    },
+    {
+     "kind": "meaning",
+     "field": "post_threads",
+     "text": "ويأتي وسط تقارير عن سرقة حسابات على المنصة.",
+     "why": "The advice to enable a passkey, followed by 'it comes amid reports of account theft', leads a reader to believe the passkey protects against these thefts. The source says the opposite: 'in the case of PlayStation's ongoing hacks, we know that a passkey doesn't provide any extra protection', because the social engineering bypasses all other security measures. The writer should state this, attributed to Push Square."
+    },
+    {
+     "kind": "meaning",
+     "field": "post_quick_x",
+     "text": "ويأتي وسط تقارير عن سرقة حسابات على المنصة.",
+     "why": "The advice to enable a passkey, followed by 'it comes amid reports of account theft', leads a reader to believe the passkey protects against these thefts. The source says the opposite: 'in the case of PlayStation's ongoing hacks, we know that a passkey doesn't provide any extra protection', because the social engineering bypasses all other security measures. The writer should state this, attributed to Push Square."
+    },
+    {
+     "kind": "meaning",
+     "field": "post_quick_threads",
+     "text": "ويأتي وسط تقارير عن سرقة حسابات على المنصة.",
+     "why": "The advice to enable a passkey, followed by 'it comes amid reports of account theft', leads a reader to believe the passkey protects against these thefts. The source says the opposite: 'in the case of PlayStation's ongoing hacks, we know that a passkey doesn't provide any extra protection', because the social engineering bypasses all other security measures. The writer should state this, attributed to Push Square."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-26T13:11:02Z",
+   "by": "copy-reader-2",
+   "hash_read": "ec83a198efc311f52bd75161d90906ced61d2b50d12d3c836861cedf6ec7c22e",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-ec83a198efc3",
+  "hash": "ec83a198efc311f52bd75161d90906ced61d2b50d12d3c836861cedf6ec7c22e",
+  "at": "2026-12-26T13:11:02Z",
+  "by": "copy-reader-2",
+  "round": 2
+ }
+}
