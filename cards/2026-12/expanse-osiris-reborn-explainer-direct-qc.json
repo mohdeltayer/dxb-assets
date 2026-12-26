@@ -1,11 +1,11 @@
 {
  "name": "expanse-osiris-reborn-explainer-direct",
- "out": "cards/2026-12/expanse-osiris-reborn-explainer-direct-reel-v2.mp4",
+ "out": "cards/2026-12/expanse-osiris-reborn-explainer-direct-reel-v3.mp4",
  "verdict": "pass",
  "warnings": [
   {
    "stage": "frames",
-   "detail": "shot 1: expanse-osiris-reborn-explainer-direct-trailer.mp4 at 63.0 s: source text: [text]; no clean moment among 4 candidates, kept"
+   "detail": "shot 1: expanse-osiris-reborn-explainer-direct-trailer.mp4 at 36.0 s: source text: BEETLE HILL upper levels; source text: CALM WATERS Bypass CALM; no clean moment among 4 candidates, kept"
   },
   {
    "stage": "frames",
@@ -49,13 +49,13 @@
    "kind": "picture",
    "slot": 1,
    "step": "frames",
-   "why": "kept: source text: [text]"
+   "why": "kept: source text: BEETLE HILL upper levels; source text: CALM WATERS Bypass CALM"
   },
   {
    "kind": "picture",
    "slot": 4,
    "step": "frames",
-   "why": "moved to expanse-osiris-reborn-explainer-direct-trailer.mp4 at 23.95 s (source text: CALM WATERS Bypass ISS; source text: CALM WATERS Bypass Yes)"
+   "why": "moved to expanse-osiris-reborn-explainer-direct-trailer.mp4 at 0.3 s (black; no clear subject (100% empty); soft or blurred (0.0))"
   },
   {
    "kind": "picture",
@@ -70,39 +70,22 @@
    "why": "kept: black; soft or blurred (3.0)"
   },
   {
-   "kind": "text",
-   "slot": "reel",
+   "kind": "picture",
+   "slot": 5,
    "step": "a",
-   "why": "soft shade under line group(s) [2]: bright footage behind them"
+   "why": "blocked (red blood spray on enemies hit in gameplay): moved to expanse-osiris-reborn-explainer-direct-trailer.mp4 at 90.1 s (evenly spaced)"
   }
  ],
- "job_to_pass_min": 8.5,
- "at": "2026-12-26T12:49:22Z",
+ "job_to_pass_min": 8.3,
+ "at": "2026-12-26T13:00:34Z",
  "findings": [],
  "notes": [
   "length 25.4 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
   "pace: nothing changes for 4.9 s at 8.0 (change every 4 s)",
   "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
-  "render_job: lifeless: {\"score\": 13.8, \"still_share\": 0.147, \"longest_still\": 1.7, \"cuts_per_10s\": 3.96, \"held_under_text\": 0.004, \"secs\": 27.8, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+  "render_job: lifeless: {\"score\": 13.6, \"still_share\": 0.144, \"longest_still\": 1.7, \"cuts_per_10s\": 3.6, \"held_under_text\": 0.004, \"secs\": 27.8, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
  ],
  "autofixed": [
-  {
-   "where": "shot 1",
-   "rule": "subject_drift",
-   "what": "focus 0.0 to 0.16: the subject stays inside the window",
-   "before": [
-    "expanse-osiris-reborn-explainer-direct-trailer.mp4",
-    63.0,
-    4.3,
-    0.0
-   ],
-   "after": [
-    "expanse-osiris-reborn-explainer-direct-trailer.mp4",
-    63.0,
-    4.3,
-    0.16
-   ]
-  },
   {
    "where": "shot 2",
    "rule": "subject_cut",
@@ -138,8 +121,8 @@
    ]
   }
  ],
- "job_sha": "1a9769a3cdfcf1db07b87a7fd6af2e3b83550367",
- "dispatches": 3,
+ "job_sha": "b12ea8065e9787081beddd1c2885f114b5519219",
+ "dispatches": 4,
  "source_summary": {
   "min_height": 1080,
   "max_zoom": 0.56,
@@ -166,14 +149,13 @@
  "job_path": "jobs/done/expanse-osiris-reborn-explainer-direct.json",
  "stage_minutes": {
   "queue": 0.03,
-  "setup": 0.12,
-  "fetch": 0.26,
-  "shots": 0.71,
-  "checks": 2.42,
-  "render": 3.04,
-  "after": 0.85,
-  "upload": 0.07,
-  "job": 7.3
+  "setup": 0.1,
+  "fetch": 0.24,
+  "shots": 0.44,
+  "checks": 2.24,
+  "render": 3.31,
+  "after": 0.92,
+  "job": 7.17
  },
  "job_after_autofix": {
   "built_by": "production-2",
@@ -199,7 +181,7 @@
   "story": "2026-12-26-the-expanse-osiris-reborn-explainer",
   "kind_news": "news",
   "story_class": "news",
-  "out": "cards/2026-12/expanse-osiris-reborn-explainer-direct-reel-v2.mp4",
+  "out": "cards/2026-12/expanse-osiris-reborn-explainer-direct-reel-v3.mp4",
   "footage": [
    {
     "file": "expanse-osiris-reborn-explainer-direct-trailer.mp4",
@@ -278,9 +260,9 @@
    ],
    [
     "expanse-osiris-reborn-explainer-direct-trailer.mp4",
-    63.0,
+    36.0,
     4.3,
-    0.16
+    0.0
    ],
    [
     "expanse-osiris-reborn-explainer-direct-trailer.mp4",
@@ -296,7 +278,7 @@
    ],
    [
     "expanse-osiris-reborn-explainer-direct-trailer.mp4",
-    37.0,
+    4.0,
     2.6,
     0.0
    ],
@@ -407,7 +389,7 @@
    ],
    [
     "expanse-osiris-reborn-explainer-direct-trailer.mp4",
-    63.0,
+    36.0,
     "one stretch of an official trailer"
    ],
    [
@@ -422,7 +404,7 @@
    ],
    [
     "expanse-osiris-reborn-explainer-direct-trailer.mp4",
-    37.0,
+    4.0,
     "one stretch of an official trailer"
    ],
    [
@@ -449,7 +431,7 @@
    ],
    [
     "expanse-osiris-reborn-explainer-direct-trailer.mp4",
-    63.0,
+    36.0,
     "showcase layout shows the whole frame"
    ],
    [
@@ -464,7 +446,7 @@
    ],
    [
     "expanse-osiris-reborn-explainer-direct-trailer.mp4",
-    37.0,
+    4.0,
     "showcase layout shows the whole frame"
    ],
    [
@@ -491,7 +473,7 @@
    ],
    [
     "expanse-osiris-reborn-explainer-direct-trailer.mp4",
-    63.0,
+    36.0,
     "the trailer shown whole"
    ],
    [
@@ -506,7 +488,7 @@
    ],
    [
     "expanse-osiris-reborn-explainer-direct-trailer.mp4",
-    37.0,
+    4.0,
     "the trailer shown whole"
    ],
    [
@@ -534,22 +516,22 @@
   "stations": {
    "sound": {
     "result": "pass",
-    "at": "2026-12-26T12:41:57Z"
+    "at": "2026-12-26T12:53:16Z"
    },
    "assets": {
     "result": "pass",
-    "at": "2026-12-26T12:41:57Z"
+    "at": "2026-12-26T12:53:16Z"
    }
   },
   "stations_log": [
    {
     "result": "pass",
-    "at": "2026-12-26T12:41:57Z",
+    "at": "2026-12-26T12:53:16Z",
     "station": "sound"
    },
    {
     "result": "pass",
-    "at": "2026-12-26T12:41:57Z",
+    "at": "2026-12-26T12:53:16Z",
     "station": "assets"
    }
   ],
@@ -571,7 +553,7 @@
    ],
    "latest_release": null,
    "actions": [],
-   "secs": 0.3
+   "secs": 0.2
   }
  }
 }
