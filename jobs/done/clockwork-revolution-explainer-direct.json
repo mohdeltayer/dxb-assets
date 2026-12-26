@@ -49,7 +49,7 @@
   [
    "cw-show.mp4",
    81.2,
-   2.8,
+   1.0,
    [
     [
      0.0,
@@ -72,12 +72,7 @@
    "cw-show.mp4",
    152.2,
    2.8,
-   [
-    [
-     0.0,
-     0.5
-    ]
-   ]
+   0.8
   ],
   [
    "cw-show.mp4",
@@ -387,5 +382,53 @@
  "rerender": {
   "reason": "the final viewing sent v2 back for plain ground behind two dark shots",
   "note": "dark shots replaced with bright stretches; line 3 shortened so no sentence crosses screens"
+ },
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "stations": {
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-26T22:21:50Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-26T22:21:50Z"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "pass",
+   "at": "2026-12-26T22:21:50Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-26T22:21:50Z",
+   "station": "assets"
+  }
+ ],
+ "distinct_pictures": 0,
+ "freshness": {
+  "assets": [
+   {
+    "file": "cw-show.mp4",
+    "kind": "video",
+    "date": "2026-06-08",
+    "how": "dated url"
+   },
+   {
+    "file": "clockwork-revolution-cover.jpg",
+    "kind": "keyart",
+    "date": null,
+    "how": "unknown"
+   }
+  ],
+  "latest_release": null,
+  "actions": [],
+  "secs": 0.2
  }
 }
