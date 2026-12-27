@@ -1,6 +1,6 @@
 {
  "story": "2026-12-26-goldeneye-007-design-documents-vghf",
- "state": "sent_back",
+ "state": "approved",
  "rounds": [
   {
    "at": "2026-12-26T23:12:25Z",
@@ -40,7 +40,23 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-27T00:28:21Z",
+   "by": "aa4c85035916d9e65",
+   "hash_read": "eb162d7511e5195129e719955fca2a0c4c1943c63caf2780351d99de1dd2168d",
+   "claims": 11,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
- "event": "interview"
+ "event": "interview",
+ "approval": {
+  "id": "ce-eb162d7511e5",
+  "hash": "eb162d7511e5195129e719955fca2a0c4c1943c63caf2780351d99de1dd2168d",
+  "at": "2026-12-27T00:28:21Z",
+  "by": "aa4c85035916d9e65",
+  "round": 3
+ }
 }
