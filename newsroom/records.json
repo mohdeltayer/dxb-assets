@@ -17432,17 +17432,34 @@
   "forms": {
    "quick": {
     "slot": "2026-12-27T13:23:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": "2026-12-27T13:23:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "story scheduled for 2026-12-27T13:23:00+04:00",
-  "since": "2026-12-27T09:15:27Z",
+  "note": "quick live 2026-12-27T09:23:00Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-27T09:23:00Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2026-12-27T09:23:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-27T09:23:00Z",
+  "quick_at": "2026-12-27T09:23:00Z",
+  "since": "2026-12-27T09:23:00Z",
   "slot": "2026-12-27T13:23:00+04:00",
-  "state": "scheduled"
+  "state": "quick_out",
+  "story_at": "2026-12-27T09:23:00Z"
  },
  "2026-12-27-pragmata-explainer": {
   "forms": {
