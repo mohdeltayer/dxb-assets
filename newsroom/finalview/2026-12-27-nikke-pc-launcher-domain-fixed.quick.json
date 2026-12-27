@@ -1,0 +1,44 @@
+{
+ "story": "2026-12-27-nikke-pc-launcher-domain-fixed.quick",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-27T10:13:56Z",
+   "by": "fv-nikke",
+   "file": "cards/quick/2026-12/2026-12-27-nikke-pc-launcher-domain-fixed.jpg",
+   "sha": "2169269fa72eb477b03d53a9ac00c8ba4a739fd8604d1ed2b4f3d15ec71898da",
+   "cap_hash": "15df2499e387158e1c21ccf50a504678714af40e1a6a42b7b7a65ecefb46f295",
+   "believes": [
+    "NIKKE's team released an update that moved the PC launcher off a domain it did not control to an official one, so PC players should restart the launcher",
+    "No tampering or security threat from that domain has been detected so far",
+    "This is reported by Game*Spark, dated 27 December 2026"
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "x",
+     "text": "ولم يُرصد حتى الآن تلاعب أو تهديد أمني بسبب هذا النطاق",
+     "why": "«هذا النطاق» follows «نطاق رسمي», so it can momentarily read as the new domain; «النطاق القديم» would be clearer. Context (no threat detected) keeps the meaning safe."
+    },
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "threads",
+     "text": "بسبب هذا النطاق",
+     "why": "Same ambiguous reference as in the X caption."
+    }
+   ],
+   "result": "approved"
+  }
+ ],
+ "approval": {
+  "id": "fv-2169269fa7-15df24",
+  "sha": "2169269fa72eb477b03d53a9ac00c8ba4a739fd8604d1ed2b4f3d15ec71898da",
+  "cap_hash": "15df2499e387158e1c21ccf50a504678714af40e1a6a42b7b7a65ecefb46f295",
+  "file": "cards/quick/2026-12/2026-12-27-nikke-pc-launcher-domain-fixed.jpg",
+  "at": "2026-12-27T10:13:56Z",
+  "by": "fv-nikke"
+ }
+}
