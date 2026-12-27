@@ -20,7 +20,7 @@
  "kind_news": "numbers",
  "name": "famitsu-most-wanted-dec27-direct",
  "story": "2026-12-27-famitsu-most-wanted-winds-waves-persona-6",
- "out": "cards/2026-12/famitsu-most-wanted-dec27-direct-reel-v1.mp4",
+ "out": "cards/2026-12/famitsu-most-wanted-dec27-direct-reel-v2.mp4",
  "footage": [
   {
    "file": "pokemon-winds-waves-beta-leak-direct-s07.jpg",
@@ -41,14 +41,22 @@
    "shows": "Pokémon Winds & Waves"
   },
   {
-   "file": "fm-p6-teaser.mp4",
-   "steam": 2649560,
-   "trailer": "Persona 6 - Teaser Trailer",
-   "start": 0,
-   "seconds": 120,
-   "trailer_id": "2649560",
+   "file": "fm-p6-a.jpg",
+   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2649560/7577dd9dd409c11aa3b79574540ead8a9a720da4/ss_7577dd9dd409c11aa3b79574540ead8a9a720da4.1920x1080.jpg?t=1796685783",
+   "kind": "still",
    "game": "Persona 6",
-   "exact_game_ok": true
+   "exact_game_ok": true,
+   "shows": "Persona 6",
+   "credit": "صورة رسمية من صفحة Persona 6 على Steam"
+  },
+  {
+   "file": "fm-p6-b.jpg",
+   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2649560/26e0482ff9fe3917b7fa93f48bc0281ae5f4d37b/ss_26e0482ff9fe3917b7fa93f48bc0281ae5f4d37b.1920x1080.jpg?t=1796685783",
+   "kind": "still",
+   "game": "Persona 6",
+   "exact_game_ok": true,
+   "shows": "Persona 6",
+   "credit": "صورة رسمية من صفحة Persona 6 على Steam"
   },
   {
    "file": "fm-ff7rv.mp4",
@@ -86,31 +94,21 @@
    0.5
   ],
   [
-   "fm-p6-teaser.mp4",
-   11.0,
+   "fm-p6-a.jpg",
+   null,
    2.8,
-   [
-    [
-     0.0,
-     0.533
-    ]
-   ]
+   0.5
   ],
   [
-   "fm-p6-teaser.mp4",
-   33.54,
+   "fm-p6-b.jpg",
+   null,
    2.8,
-   [
-    [
-     0.0,
-     0.533
-    ]
-   ]
+   0.5
   ],
   [
    "fm-ff7rv.mp4",
-   24.0,
-   2.8,
+   22.5,
+   1.76,
    [
     [
      0.0,
@@ -120,8 +118,8 @@
   ],
   [
    "fm-ff7rv.mp4",
-   37.0,
-   1.56,
+   25.1,
+   3.44,
    [
     [
      0.0,
@@ -229,8 +227,8 @@
  "opener_hook": "تتصدر Pokémon\nبعدد 784 صوتًا",
  "certainty": "reported",
  "hook_first": {
-  "block": "الأكثر انتظارًا",
-  "line": "عند قراء Famitsu: لعبة Pokémon"
+  "block": "أولًا: Pokémon",
+  "line": "الأكثر انتظارًا عند قراء Famitsu"
  },
  "cover_at": [
   [
@@ -243,6 +241,10 @@
   "Pokémon",
   "784"
  ],
+ "rerender": {
+  "reason": "broken picture",
+  "note": "v1: the Persona 6 teaser stretches render black; official Steam stills instead; cover block names Pokémon"
+ },
  "sound_station": [
   {
    "rule": "F1",
@@ -253,28 +255,28 @@
  "stations": {
   "sound": {
    "result": "pass",
-   "at": "2026-12-27T06:21:08Z",
+   "at": "2026-12-27T06:30:26Z",
    "what": "F1 numbers Reel on our bed"
   },
   "assets": {
    "result": "pass",
-   "at": "2026-12-27T06:21:08Z"
+   "at": "2026-12-27T06:30:26Z"
   }
  },
  "stations_log": [
   {
    "result": "pass",
-   "at": "2026-12-27T06:21:08Z",
+   "at": "2026-12-27T06:30:26Z",
    "what": "F1 numbers Reel on our bed",
    "station": "sound"
   },
   {
    "result": "pass",
-   "at": "2026-12-27T06:21:08Z",
+   "at": "2026-12-27T06:30:26Z",
    "station": "assets"
   }
  ],
- "distinct_pictures": 2,
+ "distinct_pictures": 4,
  "freshness": {
   "assets": [
    {
@@ -290,10 +292,16 @@
     "how": "last-modified"
    },
    {
-    "file": "fm-p6-teaser.mp4",
-    "kind": "video",
-    "date": "2020-03-14",
-    "how": "steam upload stamp"
+    "file": "fm-p6-a.jpg",
+    "kind": "image",
+    "date": "2026-06-02",
+    "how": "last-modified"
+   },
+   {
+    "file": "fm-p6-b.jpg",
+    "kind": "image",
+    "date": "2026-06-02",
+    "how": "last-modified"
    },
    {
     "file": "fm-ff7rv.mp4",
@@ -310,6 +318,6 @@
   ],
   "latest_release": null,
   "actions": [],
-  "secs": 0.6
+  "secs": 0.2
  }
 }
