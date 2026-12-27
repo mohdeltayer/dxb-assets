@@ -15,13 +15,12 @@
  "showcase_fit": "full",
  "showcase_rows": 3,
  "head_size": 76,
- "story_blocks": true,
  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
  "max_zoom": 2.0,
  "kind_news": "interview",
  "name": "ff7-revelation-nomura-ending-direct",
  "story": "2026-12-26-ff7-revelation-nomura-ending-mystery",
- "out": "cards/2026-12/ff7-revelation-nomura-ending-direct-reel-v1.mp4",
+ "out": "cards/2026-12/ff7-revelation-nomura-ending-direct-reel-v2.mp4",
  "footage": [
   {
    "file": "ff7rv.mp4",
@@ -34,7 +33,7 @@
   {
    "file": "ff7-seph-cover.jpg",
    "repo": "live/2026-12-27/ff7-seph-cover.jpg",
-   "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/c6f701574ebfb35c22c46ffc92277e5a78a84caf/live/2026-12-27/ff7-seph-cover.jpg",
+   "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/eff69358e5408ebbbfcd46370928043babfed1b7/live/2026-12-27/ff7-seph-cover.jpg",
    "kind": "keyart",
    "subject": true,
    "note": "Sephiroth, a frame of the official Steam trailer"
@@ -43,7 +42,7 @@
  "shots": [
   [
    "ff7rv.mp4",
-   37.0,
+   22.0,
    2.3,
    [
     [
@@ -71,7 +70,7 @@
   ],
   [
    "ff7rv.mp4",
-   49.0,
+   34.5,
    2.3,
    [
     [
@@ -82,7 +81,7 @@
   ],
   [
    "ff7rv.mp4",
-   44.0,
+   37.0,
    2.3,
    [
     [
@@ -93,7 +92,7 @@
   ],
   [
    "ff7rv.mp4",
-   22.0,
+   40.0,
    2.3,
    [
     [
@@ -106,10 +105,10 @@
  "lines": [
   [
    0,
-   2,
+   3,
    [
     [
-     "يقول المدير الإبداعي\nتيتسويا نومورا (Tetsuya Nomura)\nإن في النهاية الأصلية لغزًا بقي دون حل.",
+     "بقي في النهاية الأصلية لغز دون حل، بحسب نومورا.\nويشعر بأن فريقه حله في نهاية Revelation.",
      {
       "size": 40
      }
@@ -117,11 +116,11 @@
    ]
   ],
   [
-   3,
+   4,
    5,
    [
     [
-     "ويشعر بأنهم تمكنوا من حله في نهاية Revelation.\nويعترف ببعض القلق، لكنه ارتاح قليلًا لردود زملائه.",
+     "ولديه بعض القلق، لكنه\nارتاح قليلًا لردود زملائه.",
      {
       "size": 40
      }
@@ -140,7 +139,7 @@
    }
   ]
  ],
- "spoken": "يقول المدير الإبداعي Tetsuya Nomura إن في النهاية الأصلية لغزًا بقي دون حل. ويشعر بأنهم تمكنوا من حله في نهاية Revelation. ويعترف ببعض القلق، لكنه ارتاح قليلًا لردود زملائه.",
+ "spoken": "بقي في النهاية الأصلية لغز دون حل، بحسب نومورا. ويشعر بأن فريقه حله في نهاية Revelation. ولديه بعض القلق، لكنه ارتاح قليلًا لردود زملائه.",
  "headline": "يلمّح نومورا إلى إجابة\nفي خاتمة Revelation",
  "label": "حوار",
  "chip": "حوار",
@@ -190,7 +189,7 @@
  "cut_ok": [
   [
    "ff7rv.mp4",
-   37.0,
+   22.0,
    "one stretch of the official trailer"
   ],
   [
@@ -205,17 +204,17 @@
   ],
   [
    "ff7rv.mp4",
-   49.0,
+   34.5,
    "one stretch of the official trailer"
   ],
   [
    "ff7rv.mp4",
-   44.0,
+   37.0,
    "one stretch of the official trailer"
   ],
   [
    "ff7rv.mp4",
-   22.0,
+   40.0,
    "one stretch of the official trailer"
   ]
  ],
@@ -252,32 +251,7 @@
   ]
  ],
  "names_to_review": [
-  "Naoki Hamaguchi",
-  "Tetsuya Nomura"
- ],
- "subject_person": {
-  "name": "الإبداعي تيتسويا نومورا (Tetsuya Nomura)",
-  "role": "مخرج سلسلة ريميك FFVII",
-  "photo_source": "Wikipedia file, Gracie Lizzy (Sailor Cadia), CC BY-SA 4.0"
- },
- "person": [
-  [
-   "ff7r-hamaguchi.jpg",
-   "الإبداعي تيتسويا نومورا (Tetsuya Nomura)",
-   "مخرج سلسلة ريميك FFVII",
-   0.0,
-   3.5,
-   {
-    "focus": [
-     0.5,
-     0.2
-    ],
-    "credit": "الصورة: Gracie Lizzy (Sailor Cadia) · CC BY-SA 4.0"
-   }
-  ]
- ],
- "person_fix": [
-  "kept: the plate names a person the story names; plate = photo + name + role"
+  "Naoki Hamaguchi"
  ],
  "sound_station": [
   {
@@ -329,6 +303,17 @@
    0
   ]
  ],
+ "subject_person": null,
+ "person_photo": "none",
+ "searched": [
+  "Wikimedia Commons: web search showed no licensed portrait of Nomura",
+  "Square Enix press site: web search found no official photo of Nomura",
+  "Nintendo Everything article: no photo of Nomura on the page"
+ ],
+ "rerender": {
+  "reason": "factual_error",
+  "note": "v1 carried a plate with another director photo (left in the copied job) labelled Nomura, a split sentence and burned-in subtitles"
+ },
  "text_fit": {
   "fitted": true,
   "result": "fixed"
@@ -336,25 +321,26 @@
  "stations": {
   "text_fit": {
    "result": "fixed",
-   "at": "2026-12-27T03:40:06Z",
-   "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it"
+   "at": "2026-12-27T03:51:18Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line"
   },
   "assets": {
    "result": "pass",
-   "at": "2026-12-27T03:40:23Z"
+   "at": "2026-12-27T03:51:20Z"
   }
  },
  "stations_log": [
   {
    "result": "fixed",
-   "at": "2026-12-27T03:40:06Z",
-   "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it",
+   "at": "2026-12-27T03:51:18Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line",
    "station": "text_fit"
   },
   {
    "result": "pass",
-   "at": "2026-12-27T03:40:23Z",
+   "at": "2026-12-27T03:51:20Z",
    "station": "assets"
   }
- ]
+ ],
+ "story_blocks": true
 }
