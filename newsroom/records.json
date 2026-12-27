@@ -17243,13 +17243,22 @@
   "forms": {
    "reel": {
     "slot": "2026-12-27T12:30:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-27T12:30:00Z",
-  "since": "2026-12-27T12:17:49Z",
+  "note": "reel live 2026-12-27T12:30:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-27T13:28:34Z"
+   }
+  ],
+  "published_at": "2026-12-27T13:28:34Z",
+  "reel_at": "2026-12-27T13:28:34Z",
+  "since": "2026-12-27T12:30:00Z",
   "slot": "2026-12-27T12:30:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-27-bandai-namco-switch-holiday-sale": {
   "commission": "quick",
@@ -17534,6 +17543,10 @@
     "state": "published",
     "via": "buffer"
    },
+   "reel": {
+    "slot": "2026-12-27T14:00:00Z",
+    "state": "scheduled"
+   },
    "story": {
     "slot": "2026-12-27T14:25:00+04:00",
     "state": "published",
@@ -17682,13 +17695,22 @@
   "forms": {
    "reel": {
     "slot": "2026-12-27T12:00:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-27T12:00:00Z",
-  "since": "2026-12-27T11:26:19Z",
+  "note": "reel live 2026-12-27T12:00:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-27T13:28:33Z"
+   }
+  ],
+  "published_at": "2026-12-27T13:28:33Z",
+  "reel_at": "2026-12-27T13:28:33Z",
+  "since": "2026-12-27T12:00:00Z",
   "slot": "2026-12-27T12:00:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-27-yugioh-tag-force-gx-why-third-game": {
   "commission": "reel",
