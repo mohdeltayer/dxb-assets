@@ -1,0 +1,57 @@
+{
+ "story": "2026-12-27-ananta-explainer",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-27T00:25:00Z",
+   "by": "ab058f0075b8eeee9",
+   "hash_read": "b1c42258962fd43ecf4272ae9d903693f3f6485e154e5863648f9a3eb11e4e63",
+   "claims": 15,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "hook_first_line",
+     "text": "مجانية يوم 15 يناير",
+     "why": "مع «لعبة ANANTA» تُقرأ الجملة أن اللعبة مجانية في يوم 15 يناير تحديداً (عرض مجاني أو لعبة مدفوعة تصير مجانية). المصدر يقول إنها مجانية اللعب أصلاً (Free to play) وإن 15 يناير هو موعد الإصدار العالمي، والسطر لا يذكر الإصدار."
+    },
+    {
+     "kind": "unsupported",
+     "field": "post_reel_x",
+     "text": "والرقص",
+     "why": "المصدر لا يذكر الرقص في أي موضع، والقارئ سيفهم أن الرقص من أنشطة اللعبة."
+    },
+    {
+     "kind": "unsupported",
+     "field": "post_reel_threads",
+     "text": "والرقص",
+     "why": "المصدر لا يذكر الرقص في أي موضع، والقارئ سيفهم أن الرقص من أنشطة اللعبة."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-27T00:25:24Z",
+   "by": "a7e26f9e65077f566",
+   "hash_read": "5330bfbafba3841575e3b165b7a3961e9ff194487f043dce4331b5070aba88d5",
+   "claims": 13,
+   "mechanical_fixed": [
+    {
+     "field": "post_instagram",
+     "from": "، بين مدينة Nova City ومدينة Chongxiao",
+     "to": "، وبين مدينة Nova City ومدينة Chongxiao"
+    }
+   ],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-5330bfbafba3",
+  "hash": "5330bfbafba3841575e3b165b7a3961e9ff194487f043dce4331b5070aba88d5",
+  "at": "2026-12-27T00:25:24Z",
+  "by": "a7e26f9e65077f566",
+  "round": 2
+ }
+}
