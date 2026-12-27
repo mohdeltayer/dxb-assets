@@ -439277,5 +439277,154 @@
   "sound": "bed:neon (stills only, no trailer: our bed)",
   "footage": false,
   "upload_secs": 3.0
+ },
+ {
+  "name": "pokopia-delibird-fireworks-direct-r2-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-27T22:38Z",
+  "stages": {
+   "checks": 3.9,
+   "montage": 13.4,
+   "text": 29.4,
+   "audio": 0.5,
+   "outro": 9.1
+  },
+  "total": 56.2,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-27T22:37Z",
+  "finished_at": "2026-12-27T22:38Z",
+  "render_min": 0.94,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "pokopia-delibird-05.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 1,
+    "file": "pokopia-base.mp4",
+    "start": 23.83,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 2.33,
+    "rows": 720,
+    "zoom": 0.84,
+    "zoom_fill": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 2,
+    "file": "pokopia-base.mp4",
+    "start": 16.4,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 2.33,
+    "rows": 720,
+    "zoom": 0.84,
+    "zoom_fill": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 3,
+    "file": "pokopia-base.mp4",
+    "start": 65.32,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97,
+    "mbps": 2.33,
+    "rows": 720,
+    "zoom": 0.84,
+    "zoom_fill": 2.67,
+    "lowbit": true
+   }
+  ],
+  "source_summary": {
+   "min_height": 720,
+   "max_zoom": 1.78,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 2.67,
+   "lowbit_shots": 3
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "hook-first (trailer frame: pokopia-base.mp4 at 10.0 s)",
+  "cover_rung": "hook-first: trailer frame",
+  "cover_art": "trailer frame: pokopia-base.mp4 at 10.0 s",
+  "cover_rule4": "hook-first checks: no subject read",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -18.83,
+   "input_tp": -5.84,
+   "gain_db": 4.83,
+   "target": -14.0,
+   "card_untouched_from": 18.9,
+   "result": "fixed",
+   "what": "body -18.8 LUFS, -5.8 dBTP: one gain of +4.83 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 35.4,
+   "still_share": 0.372,
+   "longest_still": 4.3,
+   "cuts_per_10s": 3.19,
+   "held_under_text": 0.048,
+   "secs": 18.8,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 6.1,
+   "shots": 59.6,
+   "checks": 104.4,
+   "render": 126.2,
+   "after": 24.2
+  },
+  "softgate": {
+   "warnings": 3,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 2,
+     "step": "frames",
+     "why": "moved to pokopia-base.mp4 at 16.4 s (source text: Yippee Yippee)"
+    },
+    {
+     "kind": "picture",
+     "slot": 3,
+     "step": "frames",
+     "why": "moved to pokopia-base.mp4 at 65.32 s (source text: Details Lizard Pokémon Charmander)"
+    },
+    {
+     "kind": "text",
+     "slot": "line 1",
+     "step": "a",
+     "why": "5.6 s of 5.7 s: shot 1 lengthened by 0.24 s"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 322,
+  "queue_wait_secs": 2,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1266,
+  "peak_mem_mb": 2450,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 114133,
+  "peak_disk_mb": 115111,
+  "min_disk_free_mb": 130995,
+  "setup_min": 0.12,
+  "story": "pokopia-delibird-fireworks-direct-r2",
+  "job_sha": "1a4a567f15cf5ce253d1ef487d8a78f2d92c295a",
+  "dispatches": 1,
+  "sound": "bed:neon (base game footage under an event story: our bed)",
+  "footage": true
  }
 ]
