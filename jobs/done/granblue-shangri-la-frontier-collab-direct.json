@@ -61,22 +61,10 @@
  "lines": [
   [
    0,
-   0,
-   [
-    [
-     "أعلنت Cygames حدث تعاون بين لعبتها\nوأنمي Shangri-La Frontier.",
-     {
-      "size": 40
-     }
-    ]
-   ]
-  ],
-  [
-   1,
    1,
    [
     [
-     "وكشفت أولًا عن رسم البطل Sunraku،\nوالحدث مقرر في يوليو 2027.",
+     "أعلنت Cygames حدث تعاون بين لعبتها\nوأنمي Shangri-La Frontier. وكشفت أولًا عن رسم\nالبطل Sunraku، والحدث مقرر في يوليو 2027.",
      {
       "size": 40
      }
@@ -110,8 +98,7 @@
  "genre": [
   "rpg"
  ],
- "hook": "تعاون Shangri-La\nيوليو 2027",
- "hook_short": "تعاون Shangri-La\nيوليو 2027",
+ "hook": "تعاون أنمي جديد\nفي Granblue Fantasy",
  "hook_first": {
   "block": "تعاون Shangri-La\nفي يوليو 2027",
   "line": "في Granblue Fantasy"
@@ -160,5 +147,24 @@
   "new": "the Shangri-La Frontier collaboration in July 2027 and Sunraku's illustration",
   "cover": "(a) the announcement's own art: Sunraku from the Cygames slide",
   "beats": "collab announced, Sunraku and the month"
- }
+ },
+ "text_fit": {
+  "fitted": true,
+  "result": "fixed"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fixed",
+   "at": "2026-12-27T18:24:02Z",
+   "what": "lines 1-2: reading time: two whole clauses share one line; lines 1-2: reading time: a line is still short of its shots; the render lengthens the shot under it; cover hook: no complete short form; the plain headline is the hook"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fixed",
+   "at": "2026-12-27T18:24:02Z",
+   "what": "lines 1-2: reading time: two whole clauses share one line; lines 1-2: reading time: a line is still short of its shots; the render lengthens the shot under it; cover hook: no complete short form; the plain headline is the hook",
+   "station": "text_fit"
+  }
+ ]
 }
