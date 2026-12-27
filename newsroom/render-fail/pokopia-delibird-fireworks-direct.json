@@ -1,14 +1,14 @@
 {
  "job": "pokopia-delibird-fireworks-direct",
- "at": "2026-12-27T22:22:43Z",
- "run": "52180452634",
+ "at": "2026-12-27T22:25:40Z",
+ "run": "52180815964",
  "verdict": "fail",
  "findings": [
   {
    "check": "render",
-   "detail": "KeyError: 'out'"
+   "detail": "ValueError: not enough values to unpack (expected 2, got 1)"
   }
  ],
  "quick_only": false,
- "reason": "KeyError: 'out'"
+ "reason": "ValueError: not enough values to unpack (expected 2, got 1)"
 }
