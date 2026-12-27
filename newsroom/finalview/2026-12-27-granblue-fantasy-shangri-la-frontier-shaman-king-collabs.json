@@ -1,6 +1,6 @@
 {
  "story": "2026-12-27-granblue-fantasy-shangri-la-frontier-shaman-king-collabs",
- "state": "sent_back",
+ "state": "approved",
  "rounds": [
   {
    "at": "2026-12-27T18:28:07Z",
@@ -61,6 +61,52 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-27T18:37:07Z",
+   "by": "a907fa692e8119d97",
+   "file": "cards/2026-12/granblue-shangri-la-frontier-collab-direct-reel-v2.mp4",
+   "sha": "5e9e6e915c21b3f3b83a2efde56d90d23f159df9dd04adccbe1a34ab334ef437",
+   "cap_hash": "263302aed706da68b1b41b213f7f97132d8d7c20757b817276075fb9abc6fd38",
+   "believes": [
+    "Cygames announced a collaboration event between Granblue Fantasy and the Shangri-La Frontier anime.",
+    "The event is planned for July 2027.",
+    "The hero Sunraku's illustration was the first thing shown.",
+    "From the captions only: a SHAMAN KING collaboration comes first, from 15 to 28 January 2027."
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "name",
+     "severity": "minor",
+     "where": "cover",
+     "text": "تعاون Shangri-La / في يوليو 2027",
+     "why": "The anime's title is cut to 'Shangri-La' without 'Frontier'. The next screens give the full name and the art is Sunraku, so the viewer ends up with the right subject."
+    },
+    {
+     "kind": "label",
+     "severity": "minor",
+     "where": "x",
+     "text": "تقرير: (same opening on threads)",
+     "why": "The captions call it a report, while the Reel shows a blue «فعالية» chip and says Cygames announced it. The captions are less sure than the source, not more."
+    },
+    {
+     "kind": "attribution",
+     "severity": "minor",
+     "where": "threads",
+     "text": "بحسب مجلة فاميتسو (Famitsu) / المصدر: Famitsu (x has the same attribution line)",
+     "why": "The captions credit Famitsu and the Reel credits Cygames · gamebiz. The source text supports both, so no fact changes."
+    }
+   ],
+   "result": "approved"
   }
- ]
+ ],
+ "approval": {
+  "id": "fv-5e9e6e915c-263302",
+  "sha": "5e9e6e915c21b3f3b83a2efde56d90d23f159df9dd04adccbe1a34ab334ef437",
+  "cap_hash": "263302aed706da68b1b41b213f7f97132d8d7c20757b817276075fb9abc6fd38",
+  "file": "cards/2026-12/granblue-shangri-la-frontier-collab-direct-reel-v2.mp4",
+  "at": "2026-12-27T18:37:07Z",
+  "by": "a907fa692e8119d97"
+ }
 }
