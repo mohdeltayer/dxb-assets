@@ -1,0 +1,45 @@
+{
+ "story": "2026-12-28-pokopia-delibird-new-year-fireworks",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-27T22:20:31Z",
+   "by": "ce-pokopia-1",
+   "hash_read": "fa8db2b5227713088ccf9f02cc5e4bb31dd235370b14a9dff66f4bc4cbcab730",
+   "claims": 10,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "unsupported",
+     "field": "post_instagram",
+     "text": "حدث Delibird's Gift Swap",
+     "why": "The source never uses the name \"Delibird's Gift Swap\". It calls it the \"Delibird Gift Collection event\", so the post presents a name the source does not give as the official event name."
+    },
+    {
+     "kind": "name",
+     "field": "post_instagram",
+     "text": "Delibird's Gift Swap",
+     "why": "this name is not in the source text (not cleared by the reader)"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-27T22:21:00Z",
+   "by": "ce-pokopia-2",
+   "hash_read": "3c28f41b0c58ae2f183f7545fbea2c88e86aaa04526798445e1fac6282aa148e",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-3c28f41b0c58",
+  "hash": "3c28f41b0c58ae2f183f7545fbea2c88e86aaa04526798445e1fac6282aa148e",
+  "at": "2026-12-27T22:21:00Z",
+  "by": "ce-pokopia-2",
+  "round": 2
+ }
+}
