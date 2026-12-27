@@ -56,14 +56,45 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-27T15:26:54Z",
+   "by": "helper-itsuno-3",
+   "hash_read": "d148646837f94a43af197f57e8ec3fdd25aa993a009d142486e473846a48309c",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "headline",
+     "text": "لعبة Devil May Cry",
+     "why": "Standing as the first line above «إيتسونو يأمل أن يعلن لعبته الجديدة قريبًا», it reads as the subject of the story, so a viewer would take the new game to be a Devil May Cry game. The source says it is an all-new action game by the former Devil May Cry director at his new studio. The line should identify him as that director, not name a Devil May Cry game."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-27T15:27:21Z",
+   "by": "helper-itsuno-4",
+   "hash_read": "bfac95359880d82da8f03098c02be4ab052725c66555bf75754910f77696b1fe",
+   "claims": 6,
+   "mechanical_fixed": [
+    {
+     "field": "post_instagram",
+     "from": "المخرج السابق لسلسلة Devil May Cry وDragon's Dogma",
+     "to": "المخرج السابق لسلسلتي Devil May Cry وDragon's Dogma"
+    }
+   ],
+   "faults": [],
+   "result": "approved"
   }
  ],
  "event": "interview",
  "approval": {
-  "id": "ce-bf85d4767b98",
-  "hash": "bf85d4767b98952d9024fbb427023f12dd9609f3b8d3759d24acb0fe1dee894d",
-  "at": "2026-12-27T15:24:41Z",
-  "by": "helper-itsuno-2",
-  "round": 4
+  "id": "ce-bfac95359880",
+  "hash": "bfac95359880d82da8f03098c02be4ab052725c66555bf75754910f77696b1fe",
+  "at": "2026-12-27T15:27:21Z",
+  "by": "helper-itsuno-4",
+  "round": 6
  }
 }
