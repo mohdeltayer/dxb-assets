@@ -1,6 +1,6 @@
 {
  "name": "steam-awards-2026-goty",
- "out": "cards/2026-12/steam-awards-2026-goty-reel-v2.mp4",
+ "out": "cards/2026-12/steam-awards-2026-goty-reel-v4.mp4",
  "verdict": "pass",
  "warnings": [
   {
@@ -17,7 +17,7 @@
   },
   {
    "stage": "lifeless",
-   "detail": "lifeless score 50.4 (still_share 0.85, longest still 2.7 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
+   "detail": "lifeless score 57.4 (still_share 0.736, longest still 2.5 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
   }
  ],
  "ladder": [
@@ -25,20 +25,20 @@
    "kind": "text",
    "slot": "line 5",
    "step": "a",
-   "why": "4.9 s of 5.0 s: shot 9 lengthened by 0.19 s"
+   "why": "4.6 s of 5.0 s: shot 9 lengthened by 0.55 s"
   }
  ],
- "job_to_pass_min": 3.8,
- "at": "2026-12-27T10:35:12Z",
+ "job_to_pass_min": 4.1,
+ "at": "2026-12-27T11:22:36Z",
  "findings": [],
  "notes": [
-  "length 26.2 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "length 23.0 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
   "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
-  "render_job: lifeless: {\"score\": 50.4, \"still_share\": 0.85, \"longest_still\": 2.7, \"cuts_per_10s\": 3.14, \"held_under_text\": 0.059, \"secs\": 28.7, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}"
+  "render_job: lifeless: {\"score\": 57.4, \"still_share\": 0.736, \"longest_still\": 2.5, \"cuts_per_10s\": 0.39, \"held_under_text\": 0.079, \"secs\": 25.4, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}"
  ],
  "autofixed": [],
- "job_sha": "137562f4b6a8e4a355913fad58c3e7c86a63ef99",
- "dispatches": 3,
+ "job_sha": "c72a4cb95659d558012c0b3215b47c55a59bfc6a",
+ "dispatches": 4,
  "source_summary": {
   "min_height": null,
   "max_zoom": 1.78,
@@ -65,13 +65,12 @@
  "job_path": "jobs/done/steam-awards-2026-goty.json",
  "stage_minutes": {
   "queue": 0.03,
-  "setup": 0.12,
+  "setup": 0.13,
   "fetch": 0.03,
   "shots": 0.01,
   "checks": 0.03,
-  "render": 2.25,
-  "after": 0.2,
-  "upload": 0.05,
-  "job": 2.53
+  "render": 2.37,
+  "after": 0.22,
+  "job": 2.67
  }
 }
