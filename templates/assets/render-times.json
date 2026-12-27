@@ -433478,5 +433478,181 @@
   "sound": "trailer",
   "footage": true,
   "upload_secs": 4.0
+ },
+ {
+  "name": "ff7-revelation-nomura-ending-direct-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-27T03:45Z",
+  "stages": {
+   "checks": 4.8,
+   "montage": 34.6,
+   "text": 47.4,
+   "audio": 0.5,
+   "outro": 47.1
+  },
+  "total": 134.4,
+  "lane": "runner",
+  "queued_at": "2026-12-27T03:42Z",
+  "finished_at": "2026-12-27T03:45Z",
+  "render_min": 2.24,
+  "sources": [
+   {
+    "shot": 1,
+    "file": "ff7rv.mp4",
+    "start": 26.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.73,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "ff7rv.mp4",
+    "start": 32.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.73,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "ff7rv.mp4",
+    "start": 49.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.73,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 4,
+    "file": "ff7rv.mp4",
+    "start": 44.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.73,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 5,
+    "file": "ff7rv.mp4",
+    "start": 22.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.73,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 0.56,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 1.78,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "hook-first (screenshot (Steam, official): art-56d9f99721a2.jpg)",
+  "cover_rung": "hook-first: official art",
+  "cover_art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4354570/e8b071864ef73eedcb686f1a7b42989e6ff50d72/ss_e8b071864ef73eedcb686f1a7b42989e6ff50d72.1920x1080.jpg?t=1798090379",
+  "cover_rule4": "hook-first checks: whole face",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -18.76,
+   "input_tp": -6.21,
+   "gain_db": 4.76,
+   "target": -14.0,
+   "card_untouched_from": 21.5,
+   "result": "fixed",
+   "what": "body -18.8 LUFS, -6.2 dBTP: one gain of +4.76 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 0.1,
+   "still_share": 0.0,
+   "longest_still": 0.0,
+   "cuts_per_10s": 10.28,
+   "held_under_text": 0.005,
+   "secs": 21.4,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 18.4,
+   "shots": 27.5,
+   "checks": 85.9,
+   "render": 271.1,
+   "after": 53.8
+  },
+  "softgate": {
+   "warnings": 3,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 3,
+     "step": "frames",
+     "why": "kept: source text: [text]"
+    },
+    {
+     "kind": "picture",
+     "slot": 5,
+     "step": "frames",
+     "why": "kept: source text: ROCKET ROCKET"
+    },
+    {
+     "kind": "text",
+     "slot": "reel",
+     "step": "a",
+     "why": "soft shade under line group(s) [0]: bright footage behind them"
+    },
+    {
+     "kind": "text",
+     "slot": "line 1",
+     "step": "a",
+     "why": "5.7 s of 7.1 s: shot 2 lengthened by 1.47 s"
+    },
+    {
+     "kind": "text",
+     "slot": "line 2",
+     "step": "a",
+     "why": "5.8 s of 7.4 s: shot 5 lengthened by 1.68 s"
+    }
+   ]
+  },
+  "runner": "actions",
+  "cores": 4,
+  "job_secs": 457,
+  "mem_total_mb": 15983,
+  "mem_start_mb": 1685,
+  "peak_mem_mb": 3260,
+  "disk_total_mb": 147813,
+  "disk_start_mb": 62128,
+  "peak_disk_mb": 63478,
+  "min_disk_free_mb": 84319,
+  "setup_min": 0.45,
+  "story": "ff7-revelation-nomura-ending-direct"
  }
 ]
