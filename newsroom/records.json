@@ -17373,13 +17373,22 @@
   "forms": {
    "reel": {
     "slot": "2026-12-27T10:30:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-27T10:30:00Z",
-  "since": "2026-12-27T08:47:41Z",
+  "note": "reel live 2026-12-27T14:30:00+04:00 (was: scheduled)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-27T10:52:06Z"
+   }
+  ],
+  "published_at": "2026-12-27T10:52:06Z",
+  "reel_at": "2026-12-27T10:52:06Z",
+  "since": "2026-12-27T14:30:00+04:00",
   "slot": "2026-12-27T10:30:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-27-forza-horizon-6-explainer": {
   "forms": {
