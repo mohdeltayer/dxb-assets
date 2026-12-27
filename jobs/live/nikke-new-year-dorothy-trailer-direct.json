@@ -181,5 +181,24 @@
  "rerender": {
   "reason": "layout",
   "note": "v1 showed the cover still for 150 s with text blocks cut from spoken; the trailer never ran"
- }
+ },
+ "text_fit": {
+  "fitted": true,
+  "result": "fallback"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fallback",
+   "at": "2026-12-27T19:49:09Z",
+   "what": "fallback: the fit left a line empty; the lines kept as written"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fallback",
+   "at": "2026-12-27T19:49:09Z",
+   "what": "fallback: the fit left a line empty; the lines kept as written",
+   "station": "text_fit"
+  }
+ ]
 }
