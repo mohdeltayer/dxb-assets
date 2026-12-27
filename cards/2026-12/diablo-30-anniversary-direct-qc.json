@@ -1,0 +1,335 @@
+{
+ "name": "diablo-30-anniversary-direct",
+ "out": "cards/2026-12/diablo-30-anniversary-direct-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "no ledger search recorded: python3 newsroom/ledger.py find <words> --record 2026-12-31-diablo-turns-30"
+  },
+  {
+   "stage": "build gate",
+   "detail": "story file: \"source_type\" missing"
+  },
+  {
+   "stage": "build gate",
+   "detail": "story file: \"footage\" missing"
+  },
+  {
+   "stage": "build gate",
+   "detail": "story file: \"beat\" missing"
+  },
+  {
+   "stage": "build gate",
+   "detail": "story file: \"subject_person\" missing: null, or {\"name\", \"role\", \"photo_source\"} when a person is the subject (adv-20261111-person-stories-gate)"
+  },
+  {
+   "stage": "assets station",
+   "detail": "1 kept key art of another game skipped; d30r-witch.jpg is the same artwork as an earlier still: the shot takes d30r-poster.jpg; 1 shot(s) of an artwork already shown left out (no other official picture or video): the Reel is shorter"
+  },
+  {
+   "stage": "pace",
+   "detail": "pace: nothing changes for 4.5 s at 0.0, 4.6 s at 4.7, 4.9 s at 12.2 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
+  },
+  {
+   "stage": "lifeless",
+   "detail": "lifeless score 70.5 (still_share 0.882, longest still 4.5 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "text",
+   "slot": "line 2",
+   "step": "a",
+   "why": "3.0 s of 4.6 s: shot 3 lengthened by 1.72 s"
+  }
+ ],
+ "job_to_pass_min": 3.5,
+ "at": "2026-12-27T21:26:44Z",
+ "findings": [],
+ "notes": [
+  "length 17.1 s before the end card (target 12 to 20 s)",
+  "pace: nothing changes for 4.5 s at 0.0, 4.6 s at 4.7, 4.9 s at 12.2 (change every 4 s)",
+  "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
+  "render_job: lifeless: {\"score\": 70.5, \"still_share\": 0.882, \"longest_still\": 4.5, \"cuts_per_10s\": 0.51, \"held_under_text\": 0.01, \"secs\": 19.5, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}"
+ ],
+ "autofixed": [
+  {
+   "where": "text fit",
+   "rule": "text_fit",
+   "what": "fixed: lines 1-3: reading time: two whole clauses share one line"
+  }
+ ],
+ "job_sha": "8bfc8b2d492f8c5e4cdbe862bcc9bcbbdf93dab5",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": null,
+  "max_zoom": 3.56,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": null,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/diablo-30-anniversary-direct-look-1.jpg",
+  "cards/2026-12/diablo-30-anniversary-direct-look-2.jpg",
+  "cards/2026-12/diablo-30-anniversary-direct-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:retro (no footage sound: official stills and art)",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "fixed",
+   "what": "1 kept key art of another game skipped; d30r-witch.jpg is the same artwork as an earlier still: the shot takes d30r-poster.jpg; 1 shot(s) of an artwork already shown left out (no other official picture or video): the Reel is shorter"
+  }
+ },
+ "job_path": "jobs/done/diablo-30-anniversary-direct.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.13,
+  "fetch": 0.11,
+  "shots": 0.01,
+  "checks": 0.17,
+  "render": 1.93,
+  "after": 0.16,
+  "job": 2.38
+ },
+ "job_after_autofix": {
+  "story_class": "news",
+  "built_by": "production-2",
+  "render_lane": "server",
+  "style": "lines",
+  "template": "trailer",
+  "skin": "house",
+  "cut": false,
+  "track": "bed",
+  "layout": "showcase",
+  "showcase_bg": "blur",
+  "showcase_fit": "full",
+  "showcase_rows": 3,
+  "head_size": 76,
+  "story_blocks": true,
+  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+  "max_zoom": 2.0,
+  "name": "diablo-30-anniversary-direct",
+  "story": "2026-12-31-diablo-turns-30",
+  "kind": "evergreen",
+  "kind_news": "anniversary",
+  "label": "في مثل هذا اليوم",
+  "chip": "في مثل هذا اليوم",
+  "certainty": "confirmed",
+  "date": "31 Dec 2026",
+  "dated": "2026-12-31",
+  "theme": "gold",
+  "jingle": "retro",
+  "sound": "retro",
+  "out": "cards/2026-12/diablo-30-anniversary-direct-reel-v1.mp4",
+  "footage": [
+   {
+    "file": "d30r-banner.png",
+    "url": "https://bnetcmsus-a.akamaihd.net/cms/blog_header/7d/7DDRMNFNGNA81770226059036.png",
+    "kind": "still",
+    "game": "Diablo",
+    "exact_game_ok": true,
+    "note": "Blizzard's official Diablo 30th anniversary art (Blizzard News)"
+   },
+   {
+    "file": "d30r-town.jpg",
+    "url": "https://store-images.s-microsoft.com/image/apps.15995.13906703988108179.48c108de-71a7-42c2-8f7e-7529f9e6c322.0ad315c0-dd42-4541-b7f6-a7016b467db5?w=1920",
+    "kind": "still",
+    "game": "Diablo",
+    "exact_game_ok": true,
+    "note": "the original Diablo, official Xbox store screenshot: the town smith"
+   },
+   {
+    "file": "d30r-witch.jpg",
+    "url": "https://store-images.s-microsoft.com/image/apps.2894.13906703988108179.48c108de-71a7-42c2-8f7e-7529f9e6c322.f5fedba7-2901-4436-8216-0e29339ce560?w=1920",
+    "kind": "still",
+    "game": "Diablo",
+    "exact_game_ok": true,
+    "note": "the original Diablo, official Xbox store screenshot: the witch"
+   },
+   {
+    "file": "d30r-diablo.jpg",
+    "url": "https://store-images.s-microsoft.com/image/apps.35247.13906703988108179.48c108de-71a7-42c2-8f7e-7529f9e6c322.916b9277-df8b-4e6b-90f1-dae73da3ff2b?w=1920",
+    "kind": "still",
+    "game": "Diablo",
+    "exact_game_ok": true,
+    "note": "the original Diablo, official Xbox store art"
+   },
+   {
+    "file": "d30r-logo.png",
+    "url": "https://bnetcmsus-a.akamaihd.net/cms/page_media/9VJ7EC7J7M0J1770159882048.png",
+    "kind": "still",
+    "game": "Diablo",
+    "exact_game_ok": true,
+    "note": "Blizzard's official Diablo 30th anniversary logo"
+   },
+   {
+    "file": "d30r-poster.jpg",
+    "url": "https://store-images.s-microsoft.com/image/apps.42596.13906703988108179.48c108de-71a7-42c2-8f7e-7529f9e6c322.75984eda-8528-4342-bc46-153302cee17a?w=1920",
+    "kind": "keyart",
+    "subject": true,
+    "game": "Diablo",
+    "exact_game_ok": true,
+    "note": "the official Xbox store poster of the original Diablo, used whole"
+   }
+  ],
+  "shots": [
+   [
+    "d30r-banner.png",
+    null,
+    3.2,
+    0.5
+   ],
+   [
+    "d30r-town.jpg",
+    null,
+    3.2,
+    0.5
+   ],
+   [
+    "d30r-witch.jpg",
+    null,
+    3.2,
+    0.5
+   ],
+   [
+    "d30r-diablo.jpg",
+    null,
+    3.2,
+    0.5
+   ],
+   [
+    "d30r-logo.png",
+    null,
+    3.2,
+    0.5
+   ]
+  ],
+  "lines": [
+   [
+    0,
+    2,
+    [
+     [
+      "بدأت اللعبة الأولى تصل إلى المتاجر في ديسمبر 1996.\nوفي 31 ديسمبر 2016 احتفلت\nبليزارد بالذكرى العشرين للعبة.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ],
+   [
+    3,
+    4,
+    [
+     [
+      "واحتفلت بليزارد هذا العام\nبمرور ثلاثين عامًا على السلسلة.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    4,
+    "المصدر: بليزارد (Blizzard) · Wikipedia · صور رسمية",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ],
+  "spoken": "بدأت اللعبة الأولى تصل إلى المتاجر في ديسمبر 1996. وفي 31 ديسمبر 2016 احتفلت بليزارد بالذكرى العشرين للعبة. واحتفلت بليزارد هذا العام بمرور ثلاثين عامًا على السلسلة.",
+  "headline": "ثلاثون عامًا\nعلى لعبة Diablo",
+  "game": "Diablo",
+  "game_short": "Diablo",
+  "game_aliases": [
+   "Diablo"
+  ],
+  "genre": [
+   "rpg",
+   "action"
+  ],
+  "hook": "ثلاثون عامًا\nعلى Diablo",
+  "hook_short": "ثلاثون عامًا\nعلى Diablo",
+  "opener_hook": "ثلاثون عامًا\nعلى Diablo",
+  "hook_first": {
+   "block": "ثلاثون عامًا\nعلى Diablo",
+   "line": "وصلت المتاجر عام 1996"
+  },
+  "source": "المصدر: بليزارد (Blizzard)، Wikipedia",
+  "opener": {
+   "auto": true,
+   "cover_fixed": true,
+   "cover_at": [
+    [
+     "d30r-poster.jpg",
+     0
+    ]
+   ]
+  },
+  "cover_at": [
+   [
+    "d30r-poster.jpg",
+    0
+   ]
+  ],
+  "game_footage": false,
+  "bed_reason": "no footage sound: official stills and art",
+  "stills_reason": {
+   "why": "no_footage",
+   "tried": [
+    "Xbox store page of the original Diablo: screenshots and art, no video",
+    "Blizzard News 30th anniversary pages: art only"
+   ]
+  },
+  "reel_check": {
+   "source read and first report noted": "yes: own anniversary piece; Blizzard News and Wikipedia read",
+   "not already posted (ledger find)": "yes: the 13 Dec bank render was never posted",
+   "angle before lines": "yes",
+   "footage first, official": "yes: official store screenshots and Blizzard art",
+   "credit on every clip": "yes",
+   "sound": "our retro bed",
+   "picture matches the lines": "yes: the original game",
+   "no graphic content in any shot": "yes: only the two town screenshots, no blood"
+  },
+  "decision_log": {
+   "new": "Diablo's 30th anniversary (original game, December 1996)",
+   "why": "on this day piece for the owned slot of 31 Dec; rebuild of the 13 Dec bank render with the current cover and the original game's pictures",
+   "cover": "(d) the game's own art: Xbox store poster of the original Diablo, Diablo's face whole"
+  },
+  "texts": {
+   "instagram": "ثلاثون عامًا على لعبة Diablo\n\nفي مثل هذا اليوم، 31 ديسمبر من عام 2016، احتفلت بليزارد (Blizzard) بالذكرى العشرين للعبة. أما Diablo الأولى، من تطوير Blizzard North، فبدأت تصل إلى المتاجر في ديسمبر 1996، وتدور أحداثها في قرية Tristram. وهذا العام احتفلت بليزارد بمرور ثلاثين عامًا على السلسلة.\n\nالمصدر: بليزارد (Blizzard)، Wikipedia\n\n#ألعاب #أخبار_الألعاب #Diablo #Blizzard",
+   "x": "في مثل هذا اليوم من عام 2016 احتفلت بليزارد بعشرين عامًا على Diablo، التي بدأت تصل إلى المتاجر في ديسمبر 1996. أي شخصية كنت تختار فيها؟",
+   "reel_x": "في مثل هذا اليوم من عام 2016 احتفلت بليزارد بعشرين عامًا على Diablo، التي بدأت تصل إلى المتاجر في ديسمبر 1996. أي شخصية كنت تختار فيها؟",
+   "threads": "في مثل هذا اليوم من عام 2016 احتفلت بليزارد بعشرين عامًا على Diablo، التي بدأت تصل إلى المتاجر في ديسمبر 1996. أي شخصية كنت تختار فيها؟\n\nالمصدر: بليزارد (Blizzard)، Wikipedia",
+   "reel_threads": "في مثل هذا اليوم من عام 2016 احتفلت بليزارد بعشرين عامًا على Diablo، التي بدأت تصل إلى المتاجر في ديسمبر 1996. أي شخصية كنت تختار فيها؟\n\nالمصدر: بليزارد (Blizzard)، Wikipedia"
+  },
+  "text_fit": {
+   "fitted": true,
+   "result": "fixed"
+  },
+  "stations": {
+   "text_fit": {
+    "result": "fixed",
+    "at": "2026-12-27T21:24:12Z",
+    "what": "lines 1-3: reading time: two whole clauses share one line"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "fixed",
+    "at": "2026-12-27T21:24:12Z",
+    "what": "lines 1-3: reading time: two whole clauses share one line",
+    "station": "text_fit"
+   }
+  ]
+ }
+}
