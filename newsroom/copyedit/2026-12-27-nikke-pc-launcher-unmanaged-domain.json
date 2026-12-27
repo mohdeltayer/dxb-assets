@@ -1,0 +1,60 @@
+{
+ "story": "2026-12-27-nikke-pc-launcher-unmanaged-domain",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-27T09:11:42Z",
+   "by": "copy-ac508",
+   "hash_read": "1ac707efeadd491849c428281b9a4685f0198461c94a7243b109a512cbdc3da5",
+   "claims": 6,
+   "mechanical_fixed": [
+    {
+     "field": "post_x",
+     "from": "ويعمل على حجب",
+     "to": "ويعمل الفريق على حجب"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "grammar",
+     "field": "post_threads",
+     "text": "ويعمل على حجب",
+     "why": "The nearest preceding subject is «الفحص الأولي», so «ويعمل» (and the following «ويطلب») reads as if the check is blocking access and asking users. The subject must be restated as the team. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "ويعمل الفريق على حجب"
+    },
+    {
+     "kind": "grammar",
+     "field": "post_quick_x",
+     "text": "ويعمل على حجب",
+     "why": "The nearest preceding subject is «الفحص الأولي», so «ويعمل» (and the following «ويطلب») reads as if the check is blocking access and asking users. The subject must be restated as the team. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "ويعمل الفريق على حجب"
+    },
+    {
+     "kind": "grammar",
+     "field": "post_quick_threads",
+     "text": "ويعمل على حجب",
+     "why": "The nearest preceding subject is «الفحص الأولي», so «ويعمل» (and the following «ويطلب») reads as if the check is blocking access and asking users. The subject must be restated as the team. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "ويعمل الفريق على حجب"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-27T09:12:20Z",
+   "by": "copy-acb0",
+   "hash_read": "1ac707efeadd491849c428281b9a4685f0198461c94a7243b109a512cbdc3da5",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-1ac707efeadd",
+  "hash": "1ac707efeadd491849c428281b9a4685f0198461c94a7243b109a512cbdc3da5",
+  "at": "2026-12-27T09:12:20Z",
+  "by": "copy-acb0",
+  "round": 2
+ }
+}
