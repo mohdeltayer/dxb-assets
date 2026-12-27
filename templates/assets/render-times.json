@@ -438232,5 +438232,109 @@
   "sound": "bed:neon (no trailer used: official slides only, so our bed)",
   "footage": false,
   "upload_secs": 3.0
+ },
+ {
+  "name": "granblue-shangri-la-frontier-collab-direct-reel-v2.mp4",
+  "profile": "standard",
+  "at": "2026-12-27T18:32Z",
+  "stages": {
+   "checks": 0.8,
+   "montage": 5.5,
+   "text": 12.8,
+   "audio": 0.3,
+   "outro": 4.8
+  },
+  "total": 24.2,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-27T18:32Z",
+  "finished_at": "2026-12-27T18:32Z",
+  "render_min": 0.4,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "gbf-shanfro-sunraku.jpg",
+    "still": true,
+    "zoom": 4.27
+   },
+   {
+    "shot": 1,
+    "file": "gbf-shanfro-logos.jpg",
+    "still": true,
+    "zoom": 4.27
+   }
+  ],
+  "source_summary": {
+   "min_height": null,
+   "max_zoom": 4.27,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": null,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "hook-first (named by the job: gbf-shanfro-cover.jpg)",
+  "cover_rung": "hook-first: named picture",
+  "cover_art": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/b80e67762f3a2e4ea2e99b7ace20cfa56f6edab3/live/2026-12-27/gbf-shanfro-cover.jpg",
+  "cover_rule4": "hook-first checks: whole face, very bright (208)",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -18.53,
+   "input_tp": -5.84,
+   "gain_db": 4.53,
+   "target": -14.0,
+   "card_untouched_from": 13.4,
+   "result": "fixed",
+   "what": "body -18.5 LUFS, -5.8 dBTP: one gain of +4.53 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 68.0,
+   "still_share": 0.887,
+   "longest_still": 5.3,
+   "cuts_per_10s": 1.5,
+   "held_under_text": 0.0,
+   "secs": 13.3,
+   "storybook": false,
+   "mode": "report-only",
+   "over": true
+  },
+  "pipeline": {
+   "fetch": 0.5,
+   "shots": 0.3,
+   "checks": 4.7,
+   "render": 72.1,
+   "after": 6.4
+  },
+  "softgate": {
+   "warnings": 5,
+   "ladder": [
+    {
+     "kind": "text",
+     "slot": "line 1",
+     "step": "a",
+     "why": "8.9 s of 9.2 s: shot 1 lengthened by 0.41 s"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 85,
+  "queue_wait_secs": 1,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1288,
+  "peak_mem_mb": 2196,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 113617,
+  "peak_disk_mb": 114011,
+  "min_disk_free_mb": 132095,
+  "setup_min": 0.13,
+  "story": "granblue-shangri-la-frontier-collab-direct",
+  "job_sha": "9b5fe35531dee74848b6eaee8587f8d5e4dca60c",
+  "dispatches": 2,
+  "sound": "bed:neon (no trailer used: official slides only, so our bed)",
+  "footage": false
  }
 ]

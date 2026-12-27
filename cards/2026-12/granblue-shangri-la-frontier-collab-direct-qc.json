@@ -1,6 +1,6 @@
 {
  "name": "granblue-shangri-la-frontier-collab-direct",
- "out": "cards/2026-12/granblue-shangri-la-frontier-collab-direct-reel-v1.mp4",
+ "out": "cards/2026-12/granblue-shangri-la-frontier-collab-direct-reel-v2.mp4",
  "verdict": "pass",
  "warnings": [
   {
@@ -37,11 +37,11 @@
    "kind": "text",
    "slot": "line 1",
    "step": "a",
-   "why": "8.8 s of 9.2 s: shot 1 lengthened by 0.51 s"
+   "why": "8.9 s of 9.2 s: shot 1 lengthened by 0.41 s"
   }
  ],
  "job_to_pass_min": 2.4,
- "at": "2026-12-27T18:25:36Z",
+ "at": "2026-12-27T18:33:37Z",
  "findings": [],
  "notes": [
   "length 10.8 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
@@ -56,8 +56,8 @@
    "what": "fixed: lines 1-2: reading time: two whole clauses share one line; lines 1-2: reading time: a line is still short of its shots; the render lengthens the shot under it; cover hook: no complete short form; the plain headline is the hook"
   }
  ],
- "job_sha": "3ad2ef2f0be719aecf2f291763f8c786fea7cc2c",
- "dispatches": 2,
+ "job_sha": "9b5fe35531dee74848b6eaee8587f8d5e4dca60c",
+ "dispatches": 3,
  "source_summary": {
   "min_height": null,
   "max_zoom": 4.27,
@@ -83,15 +83,14 @@
  },
  "job_path": "jobs/done/granblue-shangri-la-frontier-collab-direct.json",
  "stage_minutes": {
-  "queue": 0.03,
-  "setup": 0.12,
-  "fetch": 0.02,
+  "queue": 0.02,
+  "setup": 0.13,
+  "fetch": 0.01,
   "shots": 0.01,
   "checks": 0.09,
-  "render": 1.22,
+  "render": 1.19,
   "after": 0.11,
-  "upload": 0.05,
-  "job": 1.45
+  "job": 1.42
  },
  "job_after_autofix": {
   "render_lane": "server",
@@ -116,7 +115,7 @@
   "story": "2026-12-27-granblue-fantasy-shangri-la-frontier-shaman-king-collabs",
   "jingle": "neon_c",
   "sound": "neon_c",
-  "out": "cards/2026-12/granblue-shangri-la-frontier-collab-direct-reel-v1.mp4",
+  "out": "cards/2026-12/granblue-shangri-la-frontier-collab-direct-reel-v2.mp4",
   "footage": [
    {
     "file": "gbf-shanfro-logos.jpg",
@@ -141,15 +140,15 @@
   ],
   "shots": [
    [
-    "gbf-shanfro-logos.jpg",
+    "gbf-shanfro-sunraku.jpg",
     0,
-    4.6,
+    5.3,
     0.5
    ],
    [
-    "gbf-shanfro-sunraku.jpg",
+    "gbf-shanfro-logos.jpg",
     0,
-    4.6,
+    4.0,
     0.5
    ]
   ],
@@ -243,6 +242,11 @@
    "cover": "(a) the announcement's own art: Sunraku from the Cygames slide",
    "beats": "collab announced, Sunraku and the month"
   },
+  "rerender": {
+   "reason": "layout",
+   "note": "final viewing: the white logo slide blurs into plain ground at 4.0 and 6.6 s; the Sunraku slide goes first"
+  },
+  "opener_hook": "تعاون أنمي جديد\nفي Granblue Fantasy",
   "text_fit": {
    "fitted": true,
    "result": "fixed"
@@ -250,14 +254,14 @@
   "stations": {
    "text_fit": {
     "result": "fixed",
-    "at": "2026-12-27T18:24:02Z",
+    "at": "2026-12-27T18:32:05Z",
     "what": "lines 1-2: reading time: two whole clauses share one line; lines 1-2: reading time: a line is still short of its shots; the render lengthens the shot under it; cover hook: no complete short form; the plain headline is the hook"
    }
   },
   "stations_log": [
    {
     "result": "fixed",
-    "at": "2026-12-27T18:24:02Z",
+    "at": "2026-12-27T18:32:05Z",
     "what": "lines 1-2: reading time: two whole clauses share one line; lines 1-2: reading time: a line is still short of its shots; the render lengthens the shot under it; cover hook: no complete short form; the plain headline is the hook",
     "station": "text_fit"
    }
