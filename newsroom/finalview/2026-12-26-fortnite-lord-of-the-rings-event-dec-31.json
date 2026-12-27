@@ -1,0 +1,52 @@
+{
+ "story": "2026-12-26-fortnite-lord-of-the-rings-event-dec-31",
+ "state": "sent_back",
+ "rounds": [
+  {
+   "at": "2026-12-27T03:53:04Z",
+   "by": "final-viewer-fnl2",
+   "file": "cards/2026-12/fortnite-lotr-event-dec31-direct-reel-v2.mp4",
+   "sha": "bdd4b4d1d6ad43d16e2c15253af57fb36dfd0b9e54d3a22ef038bd0218fd7d86",
+   "cap_hash": "3fe19d2cba71a5bbe0eb935ffe1c229dd3b4705ae84c3a08a635aead2035a2e5",
+   "believes": [
+    "Fortnite is getting a The Lord of the Rings crossover, and from 31 December players can face Sauron in it",
+    "The news is a report (amber chip), with footage from Fortnite",
+    "From the cover alone: the man in the portrait may be the boss Sauron"
+   ],
+   "faults": [
+    {
+     "kind": "cover",
+     "severity": "blocking",
+     "where": "cover",
+     "text": "«الزعيم Sauron» in a large box under a single-character close-up of Aragorn",
+     "why": "The banner reads as a name label for the man pictured. A first-time viewer who does not know the characters would believe this is Sauron, but it is Aragorn, one of the heroes. Use an image of Sauron, or a cover line that does not name him over a hero's portrait (e.g. the Lord of the Rings crossover).",
+     "owner": "picture"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 23s",
+     "text": "The video area is plain white",
+     "why": "Looks like a flash transition in the trailer after the sword glint; the headline and chip stay readable."
+    },
+    {
+     "kind": "attribution",
+     "severity": "minor",
+     "where": "frame 3s-33s",
+     "text": "«المصدر: Fortnite» on screen, while both captions cite Nintendo Life",
+     "why": "It reads as the footage credit, but the two source lines differ."
+    },
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "cover",
+     "text": "«في Fortnite من 31 ديسمبر» in thin grey",
+     "why": "Low contrast, though still legible."
+    }
+   ],
+   "result": "sent_back"
+  }
+ ]
+}
