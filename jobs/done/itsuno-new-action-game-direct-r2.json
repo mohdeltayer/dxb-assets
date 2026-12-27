@@ -103,22 +103,10 @@
  "lines": [
   [
    0,
-   2,
-   [
-    [
-     "مرّ أكثر من عامين على تأسيس فريقه،\nويريد أن يعلن شيئًا أوضح قريبًا.",
-     {
-      "size": 40
-     }
-    ]
-   ]
-  ],
-  [
-   3,
    4,
    [
     [
-     "ويقول إن تطوير لعبة الأكشن يسير جيدًا،\nوإن شخصياتها بدأت تنبض بالحياة.",
+     "مرّ أكثر من عامين على تأسيس فريقه، ويريد أن يعلن\nشيئًا أوضح قريبًا. ويقول إن تطوير لعبة الأكشن\nيسير جيدًا، وإن شخصياتها بدأت تنبض بالحياة.",
      {
       "size": 40
      }
@@ -238,5 +226,27 @@
     "credit": "الصورة: LightSpeed Studios"
    }
   ]
+ ],
+ "person_fix": [
+  "kept: the plate names a person the story names; plate = photo + name + role"
+ ],
+ "text_fit": {
+  "fitted": true,
+  "result": "fixed"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fixed",
+   "at": "2026-12-27T15:40:14Z",
+   "what": "lines 1-2: reading time: two whole clauses share one line"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fixed",
+   "at": "2026-12-27T15:40:14Z",
+   "what": "lines 1-2: reading time: two whole clauses share one line",
+   "station": "text_fit"
+  }
  ]
 }
