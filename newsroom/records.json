@@ -17508,13 +17508,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-27T16:40:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-27T16:40:00+04:00 (was: building)",
-  "since": "2026-12-27T12:12:43Z",
+  "note": "quick live 2026-12-27T12:40:00Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-27T12:40:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-27T12:40:00Z",
+  "quick_at": "2026-12-27T12:40:00Z",
+  "since": "2026-12-27T12:40:00Z",
   "slot": "2026-12-27T16:40:00+04:00",
-  "state": "scheduled"
+  "state": "quick_out"
  },
  "2026-12-27-nikke-pc-launcher-domain-fixed": {
   "commission": "quick",
