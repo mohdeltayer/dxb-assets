@@ -45,7 +45,7 @@
   [
    "forza-horizon-6-trailer.mp4",
    13.6,
-   1.8,
+   1.6,
    [
     [
      0.0,
@@ -56,7 +56,7 @@
   [
    "forza-horizon-6-trailer.mp4",
    19.5,
-   2.0,
+   2.2,
    [
     [
      0.0,
@@ -68,12 +68,7 @@
    "forza-horizon-6-trailer.mp4",
    36.6,
    2.2,
-   [
-    [
-     0.0,
-     0.5
-    ]
-   ]
+   0.78
   ],
   [
    "forza-horizon-6-trailer.mp4",
@@ -112,12 +107,7 @@
    "forza-horizon-6-trailer.mp4",
    82.6,
    2.2,
-   [
-    [
-     0.0,
-     0.5
-    ]
-   ]
+   0.31
   ]
  ],
  "lines": [
@@ -330,5 +320,53 @@
    "forza-horizon-6-cover.jpg",
    0
   ]
- ]
+ ],
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "stations": {
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-27T08:36:57Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-27T08:36:58Z"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "pass",
+   "at": "2026-12-27T08:36:57Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-27T08:36:58Z",
+   "station": "assets"
+  }
+ ],
+ "distinct_pictures": 0,
+ "freshness": {
+  "assets": [
+   {
+    "file": "forza-horizon-6-trailer.mp4",
+    "kind": "video",
+    "date": "2026-05-08",
+    "how": "dated url"
+   },
+   {
+    "file": "forza-horizon-6-cover.jpg",
+    "kind": "keyart",
+    "date": null,
+    "how": "unknown"
+   }
+  ],
+  "latest_release": null,
+  "actions": [],
+  "secs": 0.0
+ }
 }
