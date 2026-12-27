@@ -17230,6 +17230,11 @@
   "slot": "2026-12-27T05:00:00Z",
   "state": "published"
  },
+ "2026-12-27-bandai-namco-switch-holiday-sale": {
+  "commission": "quick",
+  "since": "2026-12-27T07:10:55Z",
+  "state": "building"
+ },
  "2026-12-27-broken-sword-smoking-mirror-explainer": {
   "forms": {
    "reel": {
@@ -17263,12 +17268,17 @@
   "slot": "2026-12-26T23:15:00Z",
   "state": "published"
  },
+ "2026-12-27-devolver-switch-holiday-sale": {
+  "commission": "quick",
+  "since": "2026-12-27T07:10:55Z",
+  "state": "building"
+ },
  "2026-12-27-famitsu-most-wanted-winds-waves-persona-6": {
   "commission": "reel",
   "forms": {
    "quick": {
     "slot": "2026-12-27T10:40:00+04:00",
-    "state": "scheduled"
+    "state": "published"
    },
    "reel": {
     "slot": "2026-12-27T07:30:00Z",
@@ -17276,13 +17286,26 @@
    },
    "story": {
     "slot": "2026-12-27T10:40:00+04:00",
-    "state": "scheduled"
+    "state": "published"
    }
   },
-  "note": "reel scheduled for 2026-12-27T07:30:00Z",
-  "since": "2026-12-27T06:36:40Z",
+  "note": "quick live 2026-12-27T06:40:09Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "story",
+    "published_at": "2026-12-27T06:40:07Z"
+   },
+   {
+    "kind": "quick",
+    "published_at": "2026-12-27T06:40:09Z"
+   }
+  ],
+  "published_at": "2026-12-27T06:40:07Z",
+  "quick_at": "2026-12-27T06:40:09Z",
+  "since": "2026-12-27T06:40:09Z",
   "slot": "2026-12-27T07:30:00Z",
-  "state": "scheduled"
+  "state": "quick_out",
+  "story_at": "2026-12-27T06:40:07Z"
  },
  "2026-12-27-january-2027-look-ahead": {
   "forms": {
