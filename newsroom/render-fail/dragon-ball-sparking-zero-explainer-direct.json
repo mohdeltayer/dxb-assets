@@ -1,0 +1,21 @@
+{
+ "job": "dragon-ball-sparking-zero-explainer-direct",
+ "at": "2026-12-27T17:22:48Z",
+ "run": "52144286580",
+ "verdict": "fail",
+ "findings": [
+  {
+   "check": "render",
+   "detail": "text check: 1 problem"
+  },
+  {
+   "where": "line 3",
+   "rule": "glued",
+   "text": "و2027.",
+   "fix": "'و2' flips on screen: put a space after the prefix or a word between («و PS5», «ولجهاز PS5», «لجهاز Switch 2»)",
+   "check": "text"
+  }
+ ],
+ "quick_only": false,
+ "reason": "text check: 1 problem; glued"
+}
