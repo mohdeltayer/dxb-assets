@@ -15791,13 +15791,22 @@
   "forms": {
    "reel": {
     "slot": "2026-12-27T15:00:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "over 2 h past its slot 2026-12-27T15:00:00Z with no proof of publish (was: scheduled)",
-  "since": "2026-12-27T17:02:34Z",
+  "note": "reel live 2026-12-27T17:00:00Z (was: overdue)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-27T17:37:45Z"
+   }
+  ],
+  "published_at": "2026-12-27T17:37:45Z",
+  "reel_at": "2026-12-27T17:37:45Z",
+  "since": "2026-12-27T17:00:00Z",
   "slot": "2026-12-27T15:00:00Z",
-  "state": "overdue"
+  "state": "published"
  },
  "2026-12-25-witchbrook-release-january-28": {
   "forms": {
@@ -17349,6 +17358,18 @@
   "slot": "2026-12-27T14:55:00+04:00",
   "state": "published"
  },
+ "2026-12-27-dragon-ball-sparking-zero-explainer": {
+  "forms": {
+   "reel": {
+    "slot": "2026-12-30T17:00:00Z",
+    "state": "scheduled"
+   }
+  },
+  "note": "reel scheduled for 2026-12-30T17:00:00Z",
+  "since": "2026-12-27T17:37:22Z",
+  "slot": "2026-12-30T17:00:00Z",
+  "state": "scheduled"
+ },
  "2026-12-27-expedition-33-explainer": {
   "forms": {
    "reel": {
@@ -17569,12 +17590,13 @@
    },
    {
     "kind": "reel",
-    "published_at": "2026-12-27T16:34:40Z"
+    "published_at": "2026-12-27T16:20:00Z",
+    "via": "buffer"
    }
   ],
   "published_at": "2026-12-27T15:25:10Z",
   "quick_at": "2026-12-27T15:25:10Z",
-  "reel_at": "2026-12-27T16:34:40Z",
+  "reel_at": "2026-12-27T16:20:00Z",
   "since": "2026-12-27T16:22:59Z",
   "slot": "2026-12-27T16:20:00Z",
   "state": "published",
@@ -17602,14 +17624,15 @@
    },
    "reel": {
     "slot": "2026-12-27T21:30:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "state": "published",
     "via": "buffer"
    }
   },
-  "note": "quick live 2026-12-27T16:21:11Z; Reel owed (was: scheduled)",
+  "note": "reel live 2026-12-27T17:30:00Z (was: quick_out)",
   "published": [
    {
     "kind": "story",
@@ -17620,13 +17643,19 @@
     "kind": "quick",
     "published_at": "2026-12-27T16:21:11Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-27T17:30:00Z",
+    "via": "buffer"
    }
   ],
   "published_at": "2026-12-27T16:21:10Z",
   "quick_at": "2026-12-27T16:21:11Z",
-  "since": "2026-12-27T16:21:11Z",
+  "reel_at": "2026-12-27T17:30:00Z",
+  "since": "2026-12-27T17:30:00Z",
   "slot": "2026-12-27T21:30:00+04:00",
-  "state": "quick_out",
+  "state": "published",
   "story_at": "2026-12-27T16:21:10Z"
  },
  "2026-12-27-nagoshi-first-appearance-gang-of-dragon-alpha": {
