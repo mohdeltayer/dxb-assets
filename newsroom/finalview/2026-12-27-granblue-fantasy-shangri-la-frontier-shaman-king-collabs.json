@@ -1,0 +1,66 @@
+{
+ "story": "2026-12-27-granblue-fantasy-shangri-la-frontier-shaman-king-collabs",
+ "state": "sent_back",
+ "rounds": [
+  {
+   "at": "2026-12-27T18:28:07Z",
+   "by": "ab7be88cff2db4a0d",
+   "file": "cards/2026-12/granblue-shangri-la-frontier-collab-direct-reel-v1.mp4",
+   "sha": "4539a51c3b83e1fb35a3ba4d0a688ef1da5f2b94bf1f6b75d61434994c3afe65",
+   "cap_hash": "263302aed706da68b1b41b213f7f97132d8d7c20757b817276075fb9abc6fd38",
+   "believes": [
+    "Cygames announced a collaboration event in Granblue Fantasy with the Shangri-La Frontier anime.",
+    "The event is planned for July 2027.",
+    "Cygames first showed the art of the protagonist, Sunraku.",
+    "(From the captions) a SHAMAN KING collaboration comes first, 15 to 28 January 2027, according to Famitsu."
+   ],
+   "faults": [
+    {
+     "kind": "cover_not_full",
+     "where": "body",
+     "text": "plain ground above and below the trailer at 4.0 s (35%), 6.6 s (35%)",
+     "why": "the body must show the blurred clip behind the trailer, never the plain ground (body_backdrop blur, Mohammad 15 Dec 2026); the viewer cannot clear this (not cleared by the viewer)",
+     "owner": "cover"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "name",
+     "severity": "minor",
+     "where": "cover",
+     "text": "تعاون Shangri-La في يوليو 2027",
+     "why": "The anime's name is shortened to 'Shangri-La' and drops 'Frontier'. The body and captions give the full name."
+    },
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "frame 3.0s",
+     "text": "أعلنت Cygames حدث تعاون",
+     "why": "Arabic wording: it should read 'أعلنت عن حدث تعاون'. The meaning is still clear."
+    },
+    {
+     "kind": "caption",
+     "severity": "minor",
+     "where": "x",
+     "text": "ويسبقه تعاون SHAMAN KING المقرر من 15 إلى 28 يناير 2027",
+     "why": "The Reel never mentions SHAMAN KING. The Famitsu source supports the dates."
+    },
+    {
+     "kind": "caption",
+     "severity": "minor",
+     "where": "threads",
+     "text": "ويسبقه تعاون SHAMAN KING ... المصدر: Famitsu",
+     "why": "The extra item is not in the Reel, and the caption credits Famitsu while the Reel credits Cygames and gamebiz. Neither contradicts the source."
+    },
+    {
+     "kind": "label",
+     "severity": "minor",
+     "where": "x",
+     "text": "Caption opens with 'تقرير:' while the chip reads 'فعالية' in blue (also in threads)",
+     "why": "The caption sounds less certain than the Reel, though Cygames confirmed the event. It does not overstate anything."
+    }
+   ],
+   "result": "sent_back"
+  }
+ ]
+}
