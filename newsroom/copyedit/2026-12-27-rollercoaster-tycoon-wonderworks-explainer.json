@@ -1,0 +1,51 @@
+{
+ "story": "2026-12-27-rollercoaster-tycoon-wonderworks-explainer",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-27T01:22:20Z",
+   "by": "a52b3e1a96ffd766a",
+   "hash_read": "2f5f4fda030dbaf3fe22f5628119934d315d75647e185df276972e2e382efb2b",
+   "claims": 11,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "hook_first_line",
+     "text": "مدينة ملاهي جديدة يوم 21 يناير",
+     "why": "Read with the block, this says one new amusement park arrives on 21 January. The source gives 21 January as the game's Early Access release date, and that edition has two parks."
+    },
+    {
+     "kind": "meaning",
+     "field": "hook_first_block",
+     "text": "لعبة Wonderworks",
+     "why": "The block and line never say RollerCoaster Tycoon, so a viewer could not tell which game this is from the subtitle alone."
+    },
+    {
+     "kind": "meaning",
+     "field": "headline",
+     "text": "دليلك إلى RollerCoaster Tycoon",
+     "why": "It names only the series, so it reads as a guide to RollerCoaster Tycoon in general or the original game. The story is about the new title Wonderworks. The same wording is in opener_hook, hook, hook_short and the first line of post_instagram (which there does include Wonderworks, so that line is fine)."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-27T01:22:57Z",
+   "by": "aea3f65af3da84a71",
+   "hash_read": "f4cfc2f6fea162dcf4099206f94c06cd1188286223a470095c6495a21b9ff0b6",
+   "claims": 11,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-f4cfc2f6fea1",
+  "hash": "f4cfc2f6fea162dcf4099206f94c06cd1188286223a470095c6495a21b9ff0b6",
+  "at": "2026-12-27T01:22:57Z",
+  "by": "aea3f65af3da84a71",
+  "round": 2
+ }
+}

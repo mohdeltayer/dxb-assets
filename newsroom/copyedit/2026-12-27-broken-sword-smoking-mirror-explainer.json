@@ -1,0 +1,46 @@
+{
+ "story": "2026-12-27-broken-sword-smoking-mirror-explainer",
+ "state": "sent_back",
+ "rounds": [
+  {
+   "at": "2026-12-27T01:22:20Z",
+   "by": "a7f905da0611d593f",
+   "hash_read": "84b43b4216b3fdd42efb7528f63f92205e527caf504162a0bfb854b97ed46604",
+   "claims": 11,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "unsupported",
+     "field": "post_instagram",
+     "text": "على PC وMac وLinux",
+     "why": "The source text lists no platforms or operating systems. It only mentions mouse, controller and touchscreen controls."
+    },
+    {
+     "kind": "meaning",
+     "field": "hook_first_block",
+     "text": "لعبة Broken Sword",
+     "why": "Broken Sword is a series. The block and line together do not say that this is The Smoking Mirror: Reforged, so a viewer cannot tell which game returns on 21 January. No on-screen or spoken text names it; only the captions do."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-27T01:22:57Z",
+   "by": "aca0fb4bfade68a2f",
+   "hash_read": "005153cfd802c89d9133bf717b3014decbd48d2900290fdb972d1f675a18411f",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "hook_first_block",
+     "text": "لعبة Smoking Mirror",
+     "why": "Read with hook_first_line, the opening says the game Smoking Mirror from Broken Sword arrives on 21 January, so a viewer would take it as a new game. The source dates the Reforged edition, an enhanced version of an old classic. Neither opening text says it is an enhanced version or names Reforged.",
+     "fix": ""
+    }
+   ],
+   "result": "sent_back"
+  }
+ ],
+ "event": "other"
+}
