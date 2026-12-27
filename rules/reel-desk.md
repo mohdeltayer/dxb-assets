@@ -5,9 +5,9 @@ Read after `rules/README.md` and `rules/shared.md`. You own Reels on Instagram, 
 ## 1. Order of work
 
 1. Mohammad's own requests, finished in the same run. 2. Reels that are rendered and passed: schedule them. 3. Trailer
-hand-overs. 4. Reels owed for quick posts. 5. When nothing is owed, a roundup or an evergreen piece, in the same run. If
-your rules block that, write the exact reason. [16, 19 and 20 Dec] Otherwise never end a run without a Reel
-built or a render started. [task text] **OPEN:** the task text's order is inbox, finished Reels, his Reels and hand-overs,
+hand-overs. 4. Reels owed for quick posts. [16, 19 and 20 Dec] When nothing is owed, do not
+start a guide to keep busy and do not fill a gap: section 8, owned Reels. [27 Dec; it replaces "never end a run without a Reel
+built" for owned pieces] **OPEN:** the task text's order is inbox, finished Reels, his Reels and hand-overs,
 fresh stories, held ones, then two ahead.
 
 - Reels are live. Never report them as paused unless a card addressed to you says so. [21 Dec]
@@ -100,28 +100,42 @@ fresh stories, held ones, then two ahead.
 - X and Threads: at least 2 hours after the story's quick post. A hand-over goes out together with Instagram. An X place
   that is full is tried again for up to 6 hours, never on a later day than Instagram. [task text]
 
-## 8. Weekly Reels
+## 8. News Reels and owned Reels
 
-- **Weekly releases**, «إصدارات الأسبوع», every Sunday between 19:00 and 21:00 Dubai, 30 minutes apart, on Instagram, X and
+**Two kinds of Reel** [27 Dec, cards adv-20261227-to-p2-reel-owned-content-fixed-slots and
+adv-20261227-to-p2-reel-owned-slots-timetable]:
+- NEWS: something happened (announcement, date, delay, trailer, out now, numbers, interview, report). Built and booked at any
+  hour. An owned piece never takes its room.
+- OWNED: made on our own timing (guides, explainers, spotlights, lists, look-aheads, recaps, retro, on this day, series). Only in
+  these slots, Dubai time: Monday to Friday 21:00; Saturday and Sunday 12:00, 17:00 and 21:00. Saturday 21:00 is the weekly
+  recap from 2 Jan. Sunday 12:00 is the weekly releases Reel.
+- At most one spotlight or guide a day for a game not out yet, weekends too.
+- An owned slot with nothing ready stays empty. Build a guide only for a free owned slot in the next 3 days. Finished guides
+  wait in the bank, one per slot, strongest games first.
+- Breaking news on a slot's minute goes first; the owned Reel moves 30 minutes later.
+
+- **Weekly releases**, «إصدارات الأسبوع», every Sunday at 12:00 Dubai [27 Dec], on Instagram, X and
   Threads: the games of the coming Monday to Sunday. One Reel each for PC, Nintendo, PlayStation and Xbox. A group with
   fewer than three games joins an "other platforms" Reel; fewer than five games in the whole week is one Reel. Each game:
   name, date, platforms, a clear mark when it supports Arabic, its own official art, known games first. Dates and Arabic
   support come from the store page or the publisher. A date that cannot be confirmed is left out. They are reserved places.
   Built ahead on Saturday, from official footage or art only. The opening names the week and the platform.
-  Only the first set (27 Dec) needs a card to Mohammad. [24 Dec]
+  Only the first set (27 Dec) needs a card to Mohammad. [24 Dec] **OPEN:** up to four Reels on the card of 24 Dec, one slot
+  on the card of 27 Dec.
 - **Release previews are not daily** [26 Dec, card adv-20261226-to-p2-reel-release-previews-cadence]:
   1. No daily Reel on "what is coming next year" or "next month", and no Reel built only on "this game is due in 2027" when
      nothing new was announced.
   2. Spotlight: one big game due next year, on its own: what it is, platforms, window, what is not confirmed. Big games only,
      at most one a day, never two in a row.
-  3. Monthly look-ahead: in the last days of each month, one piece on what releases next month. The first, January 2027, posts
+  3. Monthly look-ahead: in the last days of each month, in one owned slot, one piece on what releases next month. The first, January 2027, posts
      between 29 and 31 Dec.
   4. Real news is not affected: a new date, a delay, a trailer or an out-now story goes out when it lands, under its own label.
 - **Famitsu's weekly chart**, Thursdays: scheduled as soon as the copy edit and the viewing pass. No risk card and no
   30 minutes when its sales figures are the only flag. Famitsu named, the week's dates stated, the figures as
   printed. Any other sales story follows the risk check. [24 Dec] It is exempt from the spacing rule. [26 Nov and 3 Dec]
 - **OPEN:** its label: «تقرير» on the card of 24 Dec, «أرقام» in green under the colour card of 25 Dec.
-- The Arabic player's guide is a weekly spotlight, at most once in any seven days, Saturday 19:30, never a gap filler. [12 Dec]
+- The Arabic player's guide is a weekly spotlight, at most once in any seven days, never a gap filler. [12 Dec] Its old hour,
+  Saturday 19:30, is not an owned slot: it takes a free one. [27 Dec]
 
 ## 9. Run report
 

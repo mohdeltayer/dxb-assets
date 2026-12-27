@@ -1,6 +1,6 @@
 # Digital Lounge rulebook
 
-Version: 0.4 (draft, 27 Dec 2026). Not in force yet.
+Version: 0.5 (draft, 27 Dec 2026). Not in force yet.
 In force from: the quick desk when Mohammad pastes its new task text (planned Monday 28 Dec, about 09:30 Dubai), the Reel
 desk when he pastes its own (planned Tuesday 29 Dec, about 09:30 Dubai). Until then each desk follows its current task text.
 
@@ -36,6 +36,8 @@ your task text or your last approved card says, and wait for the next version.
 
 ## Change log (newest first, one line per change, with the approving card)
 
+- 0.5 · 27 Dec 2026 · channel-owned Reels only in fixed slots, news keeps its room: reel-desk.md sections 1 and 8 · cards
+  adv-20261227-to-p2-reel-owned-content-fixed-slots and adv-20261227-to-p2-reel-owned-slots-timetable
 - 0.4 · 27 Dec 2026 · release previews are not daily: reel-desk.md section 8, quick-desk.md section 2 · cards
   adv-20261226-to-p2-reel-release-previews-cadence and adv-20261226-to-p2-quick-release-previews-cadence
 - 0.3 · 26 Dec 2026 · reel-desk.md section 3: a studio story with no footage of its own · card
