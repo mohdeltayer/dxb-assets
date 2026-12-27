@@ -1,0 +1,71 @@
+{
+ "story": "2026-12-27-ananta-explainer",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-27T00:36:36Z",
+   "by": "a6c11df2ea9b8c5ea",
+   "file": "/tmp/claude-0/-home-user-dxb-queue/46525c5b-77a5-59ea-8217-bcf7c0a3117a/scratchpad/out/ananta-explainer-direct-reel-v1.mp4",
+   "sha": "5b9931cbbac4f360ded24ad68ba72e48a67bc83dcf13ea717e19991c8d4e6998",
+   "cap_hash": "b93a1051c7e90e0af55cb62ccc7ec75b38f0704c5c1ebeee2fba48c38a9e1048",
+   "believes": [
+    "This is a guide to ANANTA, an open-world RPG where you switch between different characters in Nova City and Chongxiao",
+    "The game is free to play and releases on 15 January 2027",
+    "The game's Steam page lists Arabic among its languages",
+    "The footage comes from the game's own showcase and shows city life, driving, dancing, a photo mode and rowing a boat"
+   ],
+   "faults": [
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "cover",
+     "text": "تصدر مجانية يوم 15 يناير",
+     "why": "The subtitle is thin, pale and semi-transparent over the artwork in the 0.4s frame, possibly mid fade-in. It can still be read.",
+     "owner": "text_fit"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "caption",
+     "severity": "minor",
+     "where": "x",
+     "text": "لقطات من قيادة السيارات وركوب الدراجة والقارب (same line on threads)",
+     "why": "The sampled frames show a car, a jeep and a boat but no bike. The source does mention bikes, and a bike shot may fall between the sampled frames. The captions also do not mention the free-to-play point or the Arabic listing."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-27T00:37:12Z",
+   "by": "a7579a8327ebe9309",
+   "file": "/tmp/claude-0/-home-user-dxb-queue/46525c5b-77a5-59ea-8217-bcf7c0a3117a/scratchpad/out/ananta-explainer-direct-reel-v1.mp4",
+   "sha": "5b9931cbbac4f360ded24ad68ba72e48a67bc83dcf13ea717e19991c8d4e6998",
+   "cap_hash": "b93a1051c7e90e0af55cb62ccc7ec75b38f0704c5c1ebeee2fba48c38a9e1048",
+   "believes": [
+    "ANANTA is a free-to-play open-world RPG in which you switch between different characters across Nova City and Chongxiao.",
+    "It releases on 15 January 2027.",
+    "Its Steam page lists Arabic among the supported languages.",
+    "This is the outlet's own compiled guide, based on Steam, with footage from the game's showcase."
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "caption",
+     "severity": "minor",
+     "where": "x",
+     "text": "لقطات من قيادة السيارات وركوب الدراجة والقارب (also on Threads)",
+     "why": "The sampled frames show cars and a boat but no bike. The source supports bikes in the game, and a bike shot may fall between the sampled frames, so this could not be confirmed from the frames."
+    }
+   ],
+   "result": "approved"
+  }
+ ],
+ "approval": {
+  "id": "fv-5b9931cbba-b93a10",
+  "sha": "5b9931cbbac4f360ded24ad68ba72e48a67bc83dcf13ea717e19991c8d4e6998",
+  "cap_hash": "b93a1051c7e90e0af55cb62ccc7ec75b38f0704c5c1ebeee2fba48c38a9e1048",
+  "file": "/tmp/claude-0/-home-user-dxb-queue/46525c5b-77a5-59ea-8217-bcf7c0a3117a/scratchpad/out/ananta-explainer-direct-reel-v1.mp4",
+  "at": "2026-12-27T00:37:12Z",
+  "by": "a7579a8327ebe9309"
+ }
+}
