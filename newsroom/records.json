@@ -17597,17 +17597,37 @@
   "forms": {
    "quick": {
     "slot": "2026-12-27T20:21:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "reel": {
     "slot": "2026-12-27T21:30:00+04:00",
     "state": "scheduled"
+   },
+   "story": {
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-27T21:30:00+04:00",
-  "since": "2026-12-27T16:34:27Z",
+  "note": "quick live 2026-12-27T16:21:11Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "story",
+    "published_at": "2026-12-27T16:21:10Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "quick",
+    "published_at": "2026-12-27T16:21:11Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-27T16:21:10Z",
+  "quick_at": "2026-12-27T16:21:11Z",
+  "since": "2026-12-27T16:21:11Z",
   "slot": "2026-12-27T21:30:00+04:00",
-  "state": "scheduled"
+  "state": "quick_out",
+  "story_at": "2026-12-27T16:21:10Z"
  },
  "2026-12-27-nagoshi-first-appearance-gang-of-dragon-alpha": {
   "commission": "reel",
