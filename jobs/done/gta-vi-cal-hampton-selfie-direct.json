@@ -129,24 +129,24 @@
  "lines": [
   [
    0,
-   1,
+   2,
    [
     [
-     "نشر بوبي موينيهان، مؤدي Cal Hampton،\nصورة له ببدلة التقاط الحركة ليلة صدور اللعبة.",
+     "بوبي موينيهان هو مؤدي شخصية Cal Hampton.\nنشر سيلفي ببدلة التقاط الحركة ليلة صدور اللعبة،\nويقول إنه طُلب منه حذفها بعد خمس دقائق.",
      {
-      "size": 40
+      "size": 44
      }
     ]
    ]
   ],
   [
-   2,
+   3,
    3,
    [
     [
-     "ويقول إنه طُلب منه حذفها بعد خمس دقائق،\nوإنها صورته الوحيدة خلال ست سنوات من العمل.",
+     "وقال إنها صورته الوحيدة\nخلال ست سنوات من العمل.",
      {
-      "size": 40
+      "size": 44
      }
     ]
    ]
@@ -163,7 +163,7 @@
    }
   ]
  ],
- "spoken": "نشر بوبي موينيهان، مؤدي Cal Hampton، صورة له ببدلة التقاط الحركة ليلة صدور اللعبة. ويقول إنه طُلب منه حذفها بعد خمس دقائق، وإنها صورته الوحيدة خلال ست سنوات من العمل.",
+ "spoken": "بوبي موينيهان هو مؤدي شخصية Cal Hampton. نشر سيلفي ببدلة التقاط الحركة ليلة صدور اللعبة، ويقول إنه طُلب منه حذفها بعد خمس دقائق. وقال إنها صورته الوحيدة خلال ست سنوات من العمل.",
  "opener": {
   "auto": true,
   "cover_fixed": true,
@@ -184,8 +184,8 @@
  "opener_hook": "سيلفي ممنوعة\nمن GTA VI",
  "hook_short": "سيلفي ممنوعة\nمن GTA VI",
  "hook_first": {
-  "block": "سيلفي ممنوعة",
-  "line": "مؤدي Cal Hampton في GTA VI"
+  "block": "سيلفي GTA VI",
+  "line": "طُلب حذفها بعد دقائق"
  },
  "person_photo": "none",
  "subject_person": false,
@@ -218,5 +218,28 @@
   "threads": "حوار: يقول بوبي موينيهان (Bobby Moynihan)، مؤدي شخصية Cal Hampton في GTA VI، إنه نشر ليلة صدور اللعبة صورته الوحيدة ببدلة التقاط الحركة خلال ست سنوات، فطُلب منه حذفها بعد خمس دقائق.\n\nالمصدر: كوتاكو",
   "reel_threads": "حوار: يقول بوبي موينيهان (Bobby Moynihan)، مؤدي شخصية Cal Hampton في GTA VI، إنه نشر ليلة صدور اللعبة صورته الوحيدة ببدلة التقاط الحركة خلال ست سنوات، فطُلب منه حذفها بعد خمس دقائق.\n\nالمصدر: كوتاكو"
  },
- "out": "cards/2026-12/gta-vi-cal-hampton-selfie-direct-reel-v1.mp4"
+ "out": "cards/2026-12/gta-vi-cal-hampton-selfie-direct-reel-v2.mp4",
+ "rerender": {
+  "reason": "job format",
+  "note": "the cover's second line did not fit one line; shortened"
+ },
+ "text_fit": {
+  "fitted": true,
+  "result": "fixed"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fixed",
+   "at": "2026-12-27T23:29:24Z",
+   "what": "lines 1-4: reading time: two whole clauses share one line; lines 1-4: reading time: a line is still short of its shots; the render lengthens the shot under it"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fixed",
+   "at": "2026-12-27T23:29:24Z",
+   "what": "lines 1-4: reading time: two whole clauses share one line; lines 1-4: reading time: a line is still short of its shots; the render lengthens the shot under it",
+   "station": "text_fit"
+  }
+ ]
 }
