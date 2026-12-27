@@ -1,0 +1,77 @@
+{
+ "name": "goldeneye-design-documents-direct",
+ "out": "cards/2026-12/goldeneye-design-documents-direct-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "no ledger search recorded: python3 newsroom/ledger.py find <words> --record 2026-12-26-goldeneye-007-design-documents-vghf"
+  },
+  {
+   "stage": "credit",
+   "detail": "source line ladder: «المصدر: Video Game History Foundation‏  ·  ‏27 ديسمبر 2026» -> «المصدر: المصدر: Video Game History Foundation» at 32 px (drawn pixels inside x 96 to 910)"
+  },
+  {
+   "stage": "credit",
+   "detail": "source line ladder: «المصدر: Video Game History Foundation‏  ·  ‏27 ديسمبر 2026» -> «المصدر: المصدر: Video Game History Foundation» at 32 px (drawn pixels inside x 96 to 910)"
+  },
+  {
+   "stage": "credit",
+   "detail": "credit ladder step 6 (two lines): «المصدر: Video Game History Foundation · صور من اللعبة» -> «المصدر: Video Game History Foundation / صور من اللعبة» at 40 px"
+  },
+  {
+   "stage": "credit",
+   "detail": "credit ladder step 6 (two lines): «المصدر: Video Game History Foundation‏  ·  ‏27 ديسمبر 2026» -> «المصدر: Video Game History Foundation‏ · ‏27 / ديسمبر 2026» at 40 px"
+  },
+  {
+   "stage": "lifeless",
+   "detail": "lifeless score 58.7 (still_share 0.808, longest still 2.5 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
+  }
+ ],
+ "ladder": [],
+ "job_to_pass_min": 3.8,
+ "at": "2026-12-27T00:39:12Z",
+ "findings": [],
+ "notes": [
+  "length 15.7 s before the end card (target 12 to 20 s)",
+  "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
+  "render_job: lifeless: {\"score\": 58.7, \"still_share\": 0.808, \"longest_still\": 2.5, \"cuts_per_10s\": 0.55, \"held_under_text\": 0.016, \"secs\": 18.2, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}"
+ ],
+ "autofixed": [],
+ "job_sha": "dd0890be235a659ac4e97d6bc13898c18c0d6147",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": null,
+  "max_zoom": 1.73,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": null,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/goldeneye-design-documents-direct-look-1.jpg",
+  "cards/2026-12/goldeneye-design-documents-direct-look-2.jpg",
+  "cards/2026-12/goldeneye-design-documents-direct-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:neon (no footage sound: official stills)",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "pass",
+   "what": ""
+  }
+ },
+ "job_path": "jobs/done/goldeneye-design-documents-direct.json",
+ "stage_minutes": {
+  "queue": 0.05,
+  "setup": 0.13,
+  "fetch": 0.1,
+  "shots": 0.01,
+  "checks": 0.09,
+  "render": 1.59,
+  "after": 0.15,
+  "job": 1.95
+ }
+}
