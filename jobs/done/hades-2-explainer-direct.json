@@ -56,7 +56,7 @@
   [
    "hades-2-trailer.mp4",
    29.0,
-   2.2,
+   1.2,
    [
     [
      0.0,
@@ -67,7 +67,7 @@
   [
    "hades-2-trailer.mp4",
    31.2,
-   2.2,
+   3.2,
    [
     [
      0.0,
@@ -123,7 +123,7 @@
  "lines": [
   [
    0,
-   1,
+   2,
    [
     [
      "تكملة Hades من استوديو Supergiant Games،\nصدرت نسختها الكاملة يوم 25 سبتمبر 2025.",
@@ -134,23 +134,11 @@
    ]
   ],
   [
-   2,
-   4,
-   [
-    [
-     "تقاتل فيها Melinoë، أميرة العالم السفلي،\nضد تيتان الزمن.",
-     {
-      "size": 40
-     }
-    ]
-   ]
-  ],
-  [
-   5,
+   3,
    6,
    [
     [
-     "لا تذكر صفحتها على Steam\nدعم اللغة العربية.",
+     "تقاتل فيها Melinoë، أميرة العالم السفلي، ضد تيتان\nالزمن. لا تذكر صفحتها على Steam دعم اللغة العربية.",
      {
       "size": 40
      }
@@ -342,5 +330,68 @@
    "hades-2-cover.jpg",
    0
   ]
- ]
+ ],
+ "text_fit": {
+  "fitted": true,
+  "result": "fixed"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fixed",
+   "at": "2026-12-27T07:34:13Z",
+   "what": "word list, no glossary row: «آلهة»: no glossary row for \"gods\" (12 Dec 2026): left as written, reported; lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render leng"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-27T07:34:15Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-27T07:34:15Z"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fixed",
+   "at": "2026-12-27T07:34:13Z",
+   "what": "word list, no glossary row: «آلهة»: no glossary row for \"gods\" (12 Dec 2026): left as written, reported; lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render leng",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-27T07:34:15Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-27T07:34:15Z",
+   "station": "assets"
+  }
+ ],
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "distinct_pictures": 0,
+ "freshness": {
+  "assets": [
+   {
+    "file": "hades-2-trailer.mp4",
+    "kind": "video",
+    "date": "2025-09-26",
+    "how": "dated url"
+   },
+   {
+    "file": "hades-2-cover.jpg",
+    "kind": "keyart",
+    "date": null,
+    "how": "unknown"
+   }
+  ],
+  "latest_release": null,
+  "actions": [],
+  "secs": 0.0
+ }
 }
