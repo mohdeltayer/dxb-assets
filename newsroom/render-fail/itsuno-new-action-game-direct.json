@@ -1,0 +1,22 @@
+{
+ "job": "itsuno-new-action-game-direct",
+ "at": "2026-12-27T15:25:47Z",
+ "run": "52129798708",
+ "verdict": "fail",
+ "findings": [
+  {
+   "check": "render",
+   "detail": "text check: 1 problem"
+  },
+  {
+   "where": "cover hook",
+   "rule": "hook_names_subject",
+   "text": "",
+   "fix": "",
+   "detail": "cover hook: names no subject; every cover hook carries the game's or the person's name (Devil May Cry, Devil May Cry, Devil May Cry); rewrite opener_hook «إيتسونو يأمل أن يعلن\nلعبته الجديدة قريبًا»",
+   "check": "text"
+  }
+ ],
+ "quick_only": false,
+ "reason": "text check: 1 problem; cover hook: names no subject; every cover hook carries the game's or the person's name (Devil May Cry, Devil May Cry, Devil May Cry); rewrite opener_hook «إيتسونو يأمل أن يعلن\nلعبته الجديدة قريبًا»"
+}
