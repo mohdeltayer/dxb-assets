@@ -1,0 +1,49 @@
+{
+ "job": "nikke-new-year-dorothy-trailer-direct",
+ "at": "2026-12-27T19:24:07Z",
+ "run": "52159135684",
+ "verdict": "fail",
+ "findings": [
+  {
+   "check": "render",
+   "detail": "text check: 5 problems"
+  },
+  {
+   "where": "texts instagram",
+   "rule": "arabic_game_name",
+   "text": "منها زي دوروثي (Dorothy: Goddess)",
+   "fix": "game names stay in Latin letters, as the publisher writes them: «GODDESS OF VICTORY: NIKKE», never in Arabic letters (names-ar rule; Burning Sword case, 19 Nov 2026)",
+   "check": "text"
+  },
+  {
+   "where": "texts x",
+   "rule": "arabic_game_name",
+   "text": "وتنضم الشخصية الجديدة دوروثي (Dorothy: Goddess)",
+   "fix": "game names stay in Latin letters, as the publisher writes them: «GODDESS OF VICTORY: NIKKE», never in Arabic letters (names-ar rule; Burning Sword case, 19 Nov 2026)",
+   "check": "text"
+  },
+  {
+   "where": "texts threads",
+   "rule": "arabic_game_name",
+   "text": "وتنضم الشخصية الجديدة دوروثي (Dorothy: Goddess)",
+   "fix": "game names stay in Latin letters, as the publisher writes them: «GODDESS OF VICTORY: NIKKE», never in Arabic letters (names-ar rule; Burning Sword case, 19 Nov 2026)",
+   "check": "text"
+  },
+  {
+   "where": "texts reel_x",
+   "rule": "arabic_game_name",
+   "text": "وتنضم دوروثي (Dorothy: Goddess)",
+   "fix": "game names stay in Latin letters, as the publisher writes them: «GODDESS OF VICTORY: NIKKE», never in Arabic letters (names-ar rule; Burning Sword case, 19 Nov 2026)",
+   "check": "text"
+  },
+  {
+   "where": "texts reel_threads",
+   "rule": "arabic_game_name",
+   "text": "وتنضم دوروثي (Dorothy: Goddess)",
+   "fix": "game names stay in Latin letters, as the publisher writes them: «GODDESS OF VICTORY: NIKKE», never in Arabic letters (names-ar rule; Burning Sword case, 19 Nov 2026)",
+   "check": "text"
+  }
+ ],
+ "quick_only": false,
+ "reason": "text check: 5 problems; arabic_game_name"
+}
