@@ -1,6 +1,6 @@
 {
  "story": "2026-12-27-nikke-pc-launcher-unmanaged-domain.story",
- "state": "sent_back",
+ "state": "approved",
  "rounds": [
   {
    "at": "2026-12-27T09:13:48Z",
@@ -40,6 +40,36 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-27T09:15:04Z",
+   "by": "view-a03b",
+   "file": "cards/story/2026-12/2026-12-27-nikke-pc-launcher-unmanaged-domain.jpg",
+   "sha": "459d6706c68f124340ec3988793f93a1677b40b17fdca169afd58fec1798b167",
+   "cap_hash": "0519cf8cfd0c54cdcef83e2ec79ed4786e416c604b4c5b42d6b32326c8ad4a41",
+   "believes": [
+    "هناك تنبيه أمني يخص لاعبي NIKKE على PC: نطاق خارج إدارة الفريق، ولم يُرصد عبث حتى الآن",
+    "الخبر منقول عن Denfaminico Gamer (تقرير)"
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "frame 0s",
+     "text": "نطاق خارج إدارة الفريق",
+     "why": "لا يذكر أنه نطاق يستخدمه برنامج تشغيل نسخة PC، لكن العنوان يحدد لاعبي PC ولا يضيف ادعاءً غير مدعوم."
+    }
+   ],
+   "result": "approved"
   }
- ]
+ ],
+ "approval": {
+  "id": "fv-459d6706c6-0519cf",
+  "sha": "459d6706c68f124340ec3988793f93a1677b40b17fdca169afd58fec1798b167",
+  "cap_hash": "0519cf8cfd0c54cdcef83e2ec79ed4786e416c604b4c5b42d6b32326c8ad4a41",
+  "file": "cards/story/2026-12/2026-12-27-nikke-pc-launcher-unmanaged-domain.jpg",
+  "at": "2026-12-27T09:15:04Z",
+  "by": "view-a03b"
+ }
 }
