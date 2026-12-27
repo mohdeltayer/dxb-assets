@@ -26,14 +26,72 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-27T19:25:07Z",
+   "by": "sonnet-reader-3",
+   "hash_read": "3255f9967473ee498761fc521f2808f01dfb3262f8b447a4de0e7bde450e3e81",
+   "claims": 8,
+   "mechanical_fixed": [
+    {
+     "field": "opener_hook",
+     "from": "دوروثي",
+     "to": "Dorothy"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "repeat",
+     "field": "spoken",
+     "text": "يصل تحديث العام الجديد في NIKKE يوم 31 ديسمبر، ومعه حدث القصة FAIRY TALE'S END.",
+     "why": "the first line repeats the headline (تحديث عام جديد NIKKE): it gives the next fact (who said it, what changes, what is not confirmed)"
+    },
+    {
+     "kind": "hook_first",
+     "field": "hook_first_block",
+     "text": "Dorothy الجديدة",
+     "why": "every row must open on an Arabic word"
+    },
+    {
+     "kind": "glossary",
+     "field": "hook",
+     "text": "دوروثي",
+     "why": "House rule: character-variant names stay in Latin letters. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "Dorothy"
+    },
+    {
+     "kind": "glossary",
+     "field": "hook_short",
+     "text": "دوروثي",
+     "why": "House rule: character-variant names stay in Latin letters. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "Dorothy"
+    },
+    {
+     "kind": "glossary",
+     "field": "hook_first_block",
+     "text": "دوروثي",
+     "why": "House rule: character-variant names stay in Latin letters. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "Dorothy"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-27T19:25:45Z",
+   "by": "sonnet-reader-4",
+   "hash_read": "6fac0b54651f9258aac08c4a1c574dfa9d4865f47b4a37dfc3045eed147534bd",
+   "claims": 10,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
  "event": "other",
  "approval": {
-  "id": "ce-4289c16ed1a6",
-  "hash": "4289c16ed1a6fea740444798612db03d9ed8685a2bb83c91a87b2578788fcfc9",
-  "at": "2026-12-27T19:22:49Z",
-  "by": "sonnet-reader-2",
-  "round": 2
+  "id": "ce-6fac0b54651f",
+  "hash": "6fac0b54651f9258aac08c4a1c574dfa9d4865f47b4a37dfc3045eed147534bd",
+  "at": "2026-12-27T19:25:45Z",
+  "by": "sonnet-reader-4",
+  "round": 4
  }
 }
