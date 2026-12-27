@@ -50,8 +50,8 @@
  "shots": [
   [
    "wa2ve-trailer.mp4",
-   89.0,
-   31.5,
+   42.0,
+   1.14,
    0.5
   ]
  ],
@@ -80,7 +80,7 @@
  ],
  "track": [
   "wa2ve-trailer.mp4",
-  89.0
+  42.0
  ],
  "track_from_first_shot": true,
  "audio_split": false,
@@ -109,7 +109,7 @@
   "WHITE ALBUM2",
   "WHITE ALBUM2 Visual Enhanced"
  ],
- "out": "cards/2026-12/white-album2-visual-enhanced-trailer-direct-reel-v2.mp4",
+ "out": "cards/2026-12/white-album2-visual-enhanced-trailer-direct-reel-v3.mp4",
  "sound": "launch",
  "cut_ok": [
   [
@@ -156,8 +156,8 @@
  "pace_ok": true,
  "pace_reason": "one uncut stretch of the official trailer (step 5B): only the source line under it",
  "rerender": {
-  "reason": "factual_error",
-  "note": "v1 drew story lines under a trailer and played the stretch twice; v2 carries only the source line"
+  "reason": "layout",
+  "note": "v2 body showed plain ground: white logo and date cards; new stretch 42 to 64 s holds no white card"
  },
  "text_fit": {
   "fitted": true,
@@ -166,21 +166,60 @@
  "stations": {
   "text_fit": {
    "result": "fallback",
-   "at": "2026-12-25T17:50:23Z",
+   "at": "2026-12-27T20:33:12Z",
    "what": "fallback: the fit left a line empty; the lines kept as written"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-27T20:33:14Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-27T20:33:14Z"
   }
  },
  "stations_log": [
   {
-   "result": "pass",
-   "at": "2026-12-25T17:45:33Z",
+   "result": "fallback",
+   "at": "2026-12-27T20:33:12Z",
+   "what": "fallback: the fit left a line empty; the lines kept as written",
    "station": "text_fit"
   },
   {
-   "result": "fallback",
-   "at": "2026-12-25T17:50:23Z",
-   "what": "fallback: the fit left a line empty; the lines kept as written",
-   "station": "text_fit"
+   "result": "pass",
+   "at": "2026-12-27T20:33:14Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-27T20:33:14Z",
+   "station": "assets"
   }
- ]
+ ],
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "distinct_pictures": 0,
+ "freshness": {
+  "assets": [
+   {
+    "file": "wa2ve-trailer.mp4",
+    "kind": "video",
+    "date": "2026-12-25",
+    "how": "dated url"
+   },
+   {
+    "file": "wa2ve-keyart.jpg",
+    "kind": "keyart",
+    "date": "2026-12-22",
+    "how": "last-modified"
+   }
+  ],
+  "latest_release": "2027-03-24",
+  "actions": [],
+  "secs": 1.8
+ }
 }
