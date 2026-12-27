@@ -1,0 +1,61 @@
+{
+ "name": "arabic-games-2027-r2",
+ "out": "cards/2026-12/arabic-games-2027-r2-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "smear",
+   "detail": "ValueError: /home/runner/actions-runner/_work/dxb-assets/dxb-assets/cards/2026-12/arabic-games-2027-r2-reel-v1.mp4: blocky smear at 2.53 to 3.17 s (peak 19.0); look at the frames, then re-fetch the source or pass block_ok=[[t0, t1, reason]]"
+  },
+  {
+   "stage": "lifeless",
+   "detail": "lifeless score 52.4 (still_share 0.864, longest still 3.1 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
+  }
+ ],
+ "ladder": [],
+ "job_to_pass_min": 4.2,
+ "at": "2026-12-27T02:31:31Z",
+ "findings": [],
+ "notes": [
+  "length 30.5 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
+  "render_job: lifeless: {\"score\": 52.4, \"still_share\": 0.864, \"longest_still\": 3.1, \"cuts_per_10s\": 2.73, \"held_under_text\": 0.039, \"secs\": 33.0, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}"
+ ],
+ "autofixed": [],
+ "job_sha": "ebf70e3e6f4eee0cc0a784f7bd868153f9019b1b",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": null,
+  "max_zoom": 8.93,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": null,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/arabic-games-2027-r2-look-1.jpg",
+  "cards/2026-12/arabic-games-2027-r2-look-2.jpg",
+  "cards/2026-12/arabic-games-2027-r2-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:digest (five games on official stills, no trailer sound (list of games, our bed))",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "pass",
+   "what": ""
+  }
+ },
+ "job_path": "jobs/done/arabic-games-2027-r2.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.12,
+  "fetch": 0.03,
+  "shots": 0.01,
+  "checks": 0.03,
+  "render": 2.65,
+  "after": 0.25,
+  "job": 2.98
+ }
+}
