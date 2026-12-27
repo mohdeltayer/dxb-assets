@@ -3,13 +3,14 @@
  "skin": "house",
  "footage": [
   {
-   "file": "nikke-ny2027-pv-end.mp4",
-   "repo": "live/2026-12-27/nikke-ny2027-pv-end.mp4",
-   "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/058539c4f9d1484233e3389cb1501ffbaa1805ba/live/2026-12-27/nikke-ny2027-pv-end.mp4",
+   "file": "nikke-ny2027-pv-pad.mp4",
+   "repo": "live/2026-12-27/nikke-ny2027-pv-pad.mp4",
+   "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/b1100aefe9c1b2f61570eac58a84c64ac9d4f60e/live/2026-12-27/nikke-ny2027-pv-pad.mp4",
    "own_trailer": true,
    "published": "2026-12-27",
    "game": "GODDESS OF VICTORY: NIKKE",
-   "exact_game_ok": true
+   "exact_game_ok": true,
+   "shows": "Dorothy: Goddess"
   },
   {
    "file": "nikke-dorothy-cover.jpg",
@@ -63,13 +64,19 @@
  "footage_source": "official New Year's Update trailer and key art from the publisher asset folder linked in Level Infinite's 27 Dec press release",
  "shots": [
   [
-   "nikke-ny2027-pv-end.mp4",
+   "nikke-ny2027-pv-pad.mp4",
    0.0,
-   36.6
+   36.6,
+   [
+    [
+     0.0,
+     0.5
+    ]
+   ]
   ]
  ],
  "track": [
-  "nikke-ny2027-pv-end.mp4",
+  "nikke-ny2027-pv-pad.mp4",
   0.0
  ],
  "lines": [
@@ -125,28 +132,28 @@
  "showcase_reason": "trailer hand-over: the official trailer at its own width, one uncut stretch (step 5B)",
  "cut_ok": [
   [
-   "nikke-ny2027-pv-end.mp4",
+   "nikke-ny2027-pv-pad.mp4",
    0.0,
    "the closing stretch of the trailer runs as one uncut stretch; its own scene cuts are part of the trailer"
   ]
  ],
  "drift_ok": [
   [
-   "nikke-ny2027-pv-end.mp4",
+   "nikke-ny2027-pv-pad.mp4",
    0.0,
    "the closing stretch of the trailer runs as one uncut stretch; its own scene cuts are part of the trailer"
   ]
  ],
  "letterbox_ok": [
   [
-   "nikke-ny2027-pv-end.mp4",
+   "nikke-ny2027-pv-pad.mp4",
    0.0,
    "the closing stretch of the trailer runs as one uncut stretch; its own scene cuts are part of the trailer"
   ]
  ],
  "frame_ok": [
   [
-   "nikke-ny2027-pv-end.mp4",
+   "nikke-ny2027-pv-pad.mp4",
    0.0,
    "the closing stretch of the trailer runs as one uncut stretch; its own scene cuts are part of the trailer"
   ]
@@ -164,33 +171,7 @@
   "reel_x": "في هذا الفيديو: عرض تحديث العام الجديد في NIKKE. يصل التحديث يوم 31 ديسمبر، وتنضم Dorothy: Goddess يوم 1 يناير.",
   "reel_threads": "في هذا الفيديو: عرض تحديث العام الجديد في NIKKE. يصل التحديث يوم 31 ديسمبر، ومعه حدث القصة FAIRY TALE'S END، وتنضم Dorothy: Goddess يوم 1 يناير.\n\nالمصدر: ليفل إنفينيت (Level Infinite)"
  },
- "out": "cards/2026-12/nikke-new-year-dorothy-trailer-direct-reel-v1.mp4",
- "text_fit": {
-  "fitted": true,
-  "result": "fallback"
- },
- "stations": {
-  "text_fit": {
-   "result": "fallback",
-   "at": "2026-12-27T19:26:55Z",
-   "what": "fallback: the fit left a line empty; the lines kept as written"
-  }
- },
- "stations_log": [
-  {
-   "result": "fallback",
-   "at": "2026-12-27T19:23:59Z",
-   "what": "fallback: the fit left a line empty; the lines kept as written",
-   "station": "text_fit"
-  },
-  {
-   "result": "fallback",
-   "at": "2026-12-27T19:26:55Z",
-   "what": "fallback: the fit left a line empty; the lines kept as written",
-   "station": "text_fit"
-  }
- ],
- "spoken": "تنضم الشخصية الجديدة Dorothy: Goddess يوم 1 يناير، ضمن تحديث يصل يوم 31 ديسمبر. ويأتي التحديث بحدث القصة FAIRY TALE'S END وثلاثة أزياء جديدة.",
+ "out": "cards/2026-12/nikke-new-year-dorothy-trailer-direct-reel-v2.mp4",
  "reel_check": {
   "source read and first report noted": "yes: Level Infinite press release of 27 Dec and the trailer's on-screen date",
   "not already posted (ledger find)": "yes: trailer hand-over, not posted anywhere",
@@ -201,5 +182,29 @@
   "release verbs and house rules": "yes: no em dash, Western digits",
   "names match names-ar": "yes: Latin names as printed",
   "picture matches the lines": "yes: no story lines"
- }
+ },
+ "story_blocks": false,
+ "rerender": {
+  "reason": "layout",
+  "note": "the server blocked the clip tail as an end slate and used the still; the clip now carries 10 s of padding after the stretch"
+ },
+ "text_fit": {
+  "fitted": true,
+  "result": "fallback"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fallback",
+   "at": "2026-12-27T20:21:43Z",
+   "what": "fallback: the fit left a line empty; the lines kept as written"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fallback",
+   "at": "2026-12-27T20:21:43Z",
+   "what": "fallback: the fit left a line empty; the lines kept as written",
+   "station": "text_fit"
+  }
+ ]
 }

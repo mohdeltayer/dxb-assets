@@ -1,6 +1,6 @@
 {
  "name": "nikke-new-year-dorothy-trailer-direct",
- "out": "cards/2026-12/nikke-new-year-dorothy-trailer-direct-reel-v1.mp4",
+ "out": "cards/2026-12/nikke-new-year-dorothy-trailer-direct-reel-v2.mp4",
  "verdict": "pass",
  "warnings": [
   {
@@ -8,31 +8,44 @@
    "detail": "story file missing: newsroom/stories/2026-12-27-nikke-new-year-update-fairy-tales-end-trailer.json"
   },
   {
-   "stage": "assets station",
-   "detail": "first shot on nikke-dorothy-cover.jpg (shows Dorothy)"
+   "stage": "build gate",
+   "detail": "spoken: write \"spoken\": the story as one paragraph of 2 to 3 Arabic sentences told to a friend, then cut the lines from it in order (Mohammad, 15 Nov 2026)"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 0: nikke-ny2027-pv-pad.mp4 at 0.0 s: source text: REC ANEW late Goes; source text: [text]; no clean moment among 0 candidates, kept"
   },
   {
    "stage": "pace",
-   "detail": "pace: nothing changes for 36.2 s at 0.0, 36.0 s at 36.5, 35.9 s at 72.7, 36.3 s at 108.8 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
+   "detail": "pace: nothing changes for 36.6 s at 0.0 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
   },
   {
    "stage": "credit",
    "detail": "credit ladder step 6 (two lines): «المصدر: ليفل إنفينيت (Level Infinite)‏  ·  ‏27 ديسمبر 2026» -> «المصدر: ليفل / إنفينيت (Level Infinite)‏ · ‏27 ديسمبر 2026» at 40 px"
-  },
-  {
-   "stage": "lifeless",
-   "detail": "lifeless score 83.8 (still_share 0.98, longest still 36.3 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
   }
  ],
- "ladder": [],
- "job_to_pass_min": 9.2,
- "at": "2026-12-27T19:34:58Z",
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 0,
+   "step": "frames",
+   "why": "kept: source text: REC ANEW late Goes; source text: [text]"
+  },
+  {
+   "kind": "text",
+   "slot": "reel",
+   "step": "a",
+   "why": "soft shade under line group(s) [0]: bright footage behind them"
+  }
+ ],
+ "job_to_pass_min": 4.6,
+ "at": "2026-12-27T20:25:13Z",
  "findings": [],
  "notes": [
-  "length 145.2 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
-  "pace: nothing changes for 36.2 s at 0.0, 36.0 s at 36.5, 35.9 s at 72.7, 36.3 s at 108.8 (change every 4 s)",
+  "length 36.6 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "pace: nothing changes for 36.6 s at 0.0 (change every 4 s)",
   "render_job: audio split: not applied, audio as rendered; reason job sets audio_split false",
-  "render_job: lifeless: {\"score\": 83.8, \"still_share\": 0.98, \"longest_still\": 36.3, \"cuts_per_10s\": 0.07, \"held_under_text\": 0.007, \"secs\": 147.6, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}"
+  "render_job: lifeless: {\"score\": 27.4, \"still_share\": 0.197, \"longest_still\": 3.7, \"cuts_per_10s\": 2.05, \"held_under_text\": 0.026, \"secs\": 39.1, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
  ],
  "autofixed": [
   {
@@ -41,13 +54,13 @@
    "what": "fallback: fallback: the fit left a line empty; the lines kept as written"
   }
  ],
- "job_sha": "f11d046a8589b3ac6aea24d158ca32587a4d263f",
- "dispatches": 2,
+ "job_sha": "cd3ac380b87f3174e59debdc5c9ae45f9b9008be",
+ "dispatches": 3,
  "source_summary": {
-  "min_height": null,
-  "max_zoom": 1.8,
+  "min_height": 1080,
+  "max_zoom": 0.56,
   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
-  "max_fill_zoom": null,
+  "max_fill_zoom": 1.78,
   "lowbit_shots": 0
  },
  "quality": "base",
@@ -62,34 +75,34 @@
  "shot_read": null,
  "stations": {
   "assets": {
-   "result": "fixed",
-   "what": "first shot on nikke-dorothy-cover.jpg (shows Dorothy)"
+   "result": "pass",
+   "what": ""
   }
  },
  "job_path": "jobs/done/nikke-new-year-dorothy-trailer-direct.json",
  "stage_minutes": {
   "queue": 0.03,
-  "setup": 0.13,
+  "setup": 0.1,
   "fetch": 0.07,
   "shots": 0.08,
-  "checks": 0.03,
-  "render": 6.75,
-  "after": 0.76,
-  "upload": 0.07,
-  "job": 7.68
+  "checks": 0.35,
+  "render": 2.39,
+  "after": 0.39,
+  "job": 3.3
  },
  "job_after_autofix": {
   "render_lane": "server",
   "skin": "house",
   "footage": [
    {
-    "file": "nikke-ny2027-pv-end.mp4",
-    "repo": "live/2026-12-27/nikke-ny2027-pv-end.mp4",
-    "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/058539c4f9d1484233e3389cb1501ffbaa1805ba/live/2026-12-27/nikke-ny2027-pv-end.mp4",
+    "file": "nikke-ny2027-pv-pad.mp4",
+    "repo": "live/2026-12-27/nikke-ny2027-pv-pad.mp4",
+    "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/b1100aefe9c1b2f61570eac58a84c64ac9d4f60e/live/2026-12-27/nikke-ny2027-pv-pad.mp4",
     "own_trailer": true,
     "published": "2026-12-27",
     "game": "GODDESS OF VICTORY: NIKKE",
-    "exact_game_ok": true
+    "exact_game_ok": true,
+    "shows": "Dorothy: Goddess"
    },
    {
     "file": "nikke-dorothy-cover.jpg",
@@ -143,13 +156,19 @@
   "footage_source": "official New Year's Update trailer and key art from the publisher asset folder linked in Level Infinite's 27 Dec press release",
   "shots": [
    [
-    "nikke-ny2027-pv-end.mp4",
+    "nikke-ny2027-pv-pad.mp4",
     0.0,
-    36.6
+    36.6,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
    ]
   ],
   "track": [
-   "nikke-ny2027-pv-end.mp4",
+   "nikke-ny2027-pv-pad.mp4",
    0.0
   ],
   "lines": [
@@ -205,28 +224,28 @@
   "showcase_reason": "trailer hand-over: the official trailer at its own width, one uncut stretch (step 5B)",
   "cut_ok": [
    [
-    "nikke-ny2027-pv-end.mp4",
+    "nikke-ny2027-pv-pad.mp4",
     0.0,
     "the closing stretch of the trailer runs as one uncut stretch; its own scene cuts are part of the trailer"
    ]
   ],
   "drift_ok": [
    [
-    "nikke-ny2027-pv-end.mp4",
+    "nikke-ny2027-pv-pad.mp4",
     0.0,
     "the closing stretch of the trailer runs as one uncut stretch; its own scene cuts are part of the trailer"
    ]
   ],
   "letterbox_ok": [
    [
-    "nikke-ny2027-pv-end.mp4",
+    "nikke-ny2027-pv-pad.mp4",
     0.0,
     "the closing stretch of the trailer runs as one uncut stretch; its own scene cuts are part of the trailer"
    ]
   ],
   "frame_ok": [
    [
-    "nikke-ny2027-pv-end.mp4",
+    "nikke-ny2027-pv-pad.mp4",
     0.0,
     "the closing stretch of the trailer runs as one uncut stretch; its own scene cuts are part of the trailer"
    ]
@@ -244,33 +263,7 @@
    "reel_x": "في هذا الفيديو: عرض تحديث العام الجديد في NIKKE. يصل التحديث يوم 31 ديسمبر، وتنضم Dorothy: Goddess يوم 1 يناير.",
    "reel_threads": "في هذا الفيديو: عرض تحديث العام الجديد في NIKKE. يصل التحديث يوم 31 ديسمبر، ومعه حدث القصة FAIRY TALE'S END، وتنضم Dorothy: Goddess يوم 1 يناير.\n\nالمصدر: ليفل إنفينيت (Level Infinite)"
   },
-  "out": "cards/2026-12/nikke-new-year-dorothy-trailer-direct-reel-v1.mp4",
-  "text_fit": {
-   "fitted": true,
-   "result": "fallback"
-  },
-  "stations": {
-   "text_fit": {
-    "result": "fallback",
-    "at": "2026-12-27T19:26:55Z",
-    "what": "fallback: the fit left a line empty; the lines kept as written"
-   }
-  },
-  "stations_log": [
-   {
-    "result": "fallback",
-    "at": "2026-12-27T19:23:59Z",
-    "what": "fallback: the fit left a line empty; the lines kept as written",
-    "station": "text_fit"
-   },
-   {
-    "result": "fallback",
-    "at": "2026-12-27T19:26:55Z",
-    "what": "fallback: the fit left a line empty; the lines kept as written",
-    "station": "text_fit"
-   }
-  ],
-  "spoken": "تنضم الشخصية الجديدة Dorothy: Goddess يوم 1 يناير، ضمن تحديث يصل يوم 31 ديسمبر. ويأتي التحديث بحدث القصة FAIRY TALE'S END وثلاثة أزياء جديدة.",
+  "out": "cards/2026-12/nikke-new-year-dorothy-trailer-direct-reel-v2.mp4",
   "reel_check": {
    "source read and first report noted": "yes: Level Infinite press release of 27 Dec and the trailer's on-screen date",
    "not already posted (ledger find)": "yes: trailer hand-over, not posted anywhere",
@@ -281,6 +274,30 @@
    "release verbs and house rules": "yes: no em dash, Western digits",
    "names match names-ar": "yes: Latin names as printed",
    "picture matches the lines": "yes: no story lines"
-  }
+  },
+  "story_blocks": false,
+  "rerender": {
+   "reason": "layout",
+   "note": "the server blocked the clip tail as an end slate and used the still; the clip now carries 10 s of padding after the stretch"
+  },
+  "text_fit": {
+   "fitted": true,
+   "result": "fallback"
+  },
+  "stations": {
+   "text_fit": {
+    "result": "fallback",
+    "at": "2026-12-27T20:21:43Z",
+    "what": "fallback: the fit left a line empty; the lines kept as written"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "fallback",
+    "at": "2026-12-27T20:21:43Z",
+    "what": "fallback: the fit left a line empty; the lines kept as written",
+    "station": "text_fit"
+   }
+  ]
  }
 }
