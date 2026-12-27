@@ -24,7 +24,7 @@
  "story": "2026-12-27-nikke-pc-launcher-unmanaged-domain",
  "kind_news": "security",
  "story_class": "news",
- "out": "cards/2026-12/nikke-launcher-domain-notice-direct-reel-v1.mp4",
+ "out": "cards/2026-12/nikke-launcher-domain-notice-direct-reel-v2.mp4",
  "footage": [
   {
    "file": "nikke-launcher-notice-site.mp4",
@@ -39,12 +39,18 @@
    "file": "nikke-launcher-notice-keyart.jpg",
    "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/a1c73def6ada97caddb00cad57d35506e132308e/live/2026-12-27/nikke-keyart-unit.jpg",
    "kind": "keyart",
-   "subject": true,
+   "subject": false,
    "note": "official NIKKE site key art",
    "game": "GODDESS OF VICTORY: NIKKE"
   }
  ],
  "shots": [
+  [
+   "nikke-launcher-notice-site.mp4",
+   5.0,
+   2.0,
+   0.0
+  ],
   [
    "nikke-launcher-notice-site.mp4",
    0.9,
@@ -53,32 +59,26 @@
   ],
   [
    "nikke-launcher-notice-site.mp4",
-   5.0,
-   1.75,
+   8.25,
+   1.5,
    0.0
   ],
   [
    "nikke-launcher-notice-site.mp4",
-   6.75,
-   3.0,
+   10.8,
+   2.6,
    0.0
   ],
   [
    "nikke-launcher-notice-site.mp4",
-   10.75,
-   2.75,
+   12.3,
+   1.2,
    0.0
   ],
   [
    "nikke-launcher-notice-site.mp4",
-   12.25,
-   1.25,
-   0.0
-  ],
-  [
-   "nikke-launcher-notice-site.mp4",
-   13.5,
-   1.0,
+   5.6,
+   1.9,
    0.0
   ]
  ],
@@ -120,7 +120,7 @@
   ]
  ],
  "spoken": "أحد النطاقات التي يستخدمها برنامج التشغيل ليس تحت إدارة الفريق، ولم يرصد الفحص الأولي تهديدًا أمنيًا بسببه. ويعمل الفريق على حجب الوصول إليه، ويطلب عدم تعديل ملفات الإعدادات حتى انتهاء التحقيق.",
- "headline": "تنبيه للاعبي NIKKE على PC:\nنطاق خارج إدارة الفريق",
+ "headline": "تنبيه للاعبي NIKKE:\nنطاق خارج إدارة الفريق",
  "label": "تقرير",
  "chip": "تقرير",
  "certainty": "reported",
@@ -143,15 +143,15 @@
   "cover_fixed": true,
   "cover_at": [
    [
-    "nikke-launcher-notice-keyart.jpg",
-    0
+    "nikke-launcher-notice-site.mp4",
+    5.1
    ]
   ]
  },
  "cover_at": [
   [
-   "nikke-launcher-notice-keyart.jpg",
-   0
+   "nikke-launcher-notice-site.mp4",
+   5.1
   ]
  ],
  "hook_first": {
@@ -161,7 +161,7 @@
  },
  "decision_log": {
   "new": "the official notice that one PC launcher domain is outside the team's control",
-  "cover": "c: the official NIKKE site's key art (no art of the notice itself exists)"
+  "cover": "b: a frame of the official NIKKE site video, the character's face whole"
  },
  "reel_check": {
   "source read and first report noted": "yes: Denfaminico Gamer 27 Dec, citing the official X notice",
@@ -191,97 +191,101 @@
  "cut_ok": [
   [
    "nikke-launcher-notice-site.mp4",
-   0.9,
-   "the official site clip shown whole"
-  ],
-  [
-   "nikke-launcher-notice-site.mp4",
    5.0,
    "the official site clip shown whole"
   ],
   [
    "nikke-launcher-notice-site.mp4",
-   6.75,
+   0.9,
    "the official site clip shown whole"
   ],
   [
    "nikke-launcher-notice-site.mp4",
-   10.75,
+   8.25,
    "the official site clip shown whole"
   ],
   [
    "nikke-launcher-notice-site.mp4",
-   12.25,
+   10.8,
    "the official site clip shown whole"
   ],
   [
    "nikke-launcher-notice-site.mp4",
-   13.5,
+   12.3,
+   "the official site clip shown whole"
+  ],
+  [
+   "nikke-launcher-notice-site.mp4",
+   5.6,
    "the official site clip shown whole"
   ]
  ],
  "frame_ok": [
   [
    "nikke-launcher-notice-site.mp4",
-   0.9,
-   "the official site clip shown whole"
-  ],
-  [
-   "nikke-launcher-notice-site.mp4",
    5.0,
    "the official site clip shown whole"
   ],
   [
    "nikke-launcher-notice-site.mp4",
-   6.75,
+   0.9,
    "the official site clip shown whole"
   ],
   [
    "nikke-launcher-notice-site.mp4",
-   10.75,
+   8.25,
    "the official site clip shown whole"
   ],
   [
    "nikke-launcher-notice-site.mp4",
-   12.25,
+   10.8,
    "the official site clip shown whole"
   ],
   [
    "nikke-launcher-notice-site.mp4",
-   13.5,
+   12.3,
+   "the official site clip shown whole"
+  ],
+  [
+   "nikke-launcher-notice-site.mp4",
+   5.6,
    "the official site clip shown whole"
   ]
  ],
  "letterbox_ok": [
   [
    "nikke-launcher-notice-site.mp4",
-   0.9,
-   "the official site clip shown whole"
-  ],
-  [
-   "nikke-launcher-notice-site.mp4",
    5.0,
    "the official site clip shown whole"
   ],
   [
    "nikke-launcher-notice-site.mp4",
-   6.75,
+   0.9,
    "the official site clip shown whole"
   ],
   [
    "nikke-launcher-notice-site.mp4",
-   10.75,
+   8.25,
    "the official site clip shown whole"
   ],
   [
    "nikke-launcher-notice-site.mp4",
-   12.25,
+   10.8,
    "the official site clip shown whole"
   ],
   [
    "nikke-launcher-notice-site.mp4",
-   13.5,
+   12.3,
+   "the official site clip shown whole"
+  ],
+  [
+   "nikke-launcher-notice-site.mp4",
+   5.6,
    "the official site clip shown whole"
   ]
- ]
+ ],
+ "rerender": {
+  "reason": "v1 headline cut mid-phrase and a weak cover",
+  "note": "shorter headline; opens on the character close-up"
+ }
 }
