@@ -1,22 +1,9 @@
 {
  "job": "itsuno-new-action-game-direct",
- "at": "2026-12-27T15:25:47Z",
- "run": "52129798708",
+ "at": "2026-12-27T15:28:37Z",
+ "run": "52130152534",
  "verdict": "fail",
- "findings": [
-  {
-   "check": "render",
-   "detail": "text check: 1 problem"
-  },
-  {
-   "where": "cover hook",
-   "rule": "hook_names_subject",
-   "text": "",
-   "fix": "",
-   "detail": "cover hook: names no subject; every cover hook carries the game's or the person's name (Devil May Cry, Devil May Cry, Devil May Cry); rewrite opener_hook «إيتسونو يأمل أن يعلن\nلعبته الجديدة قريبًا»",
-   "check": "text"
-  }
- ],
+ "findings": [],
  "quick_only": false,
- "reason": "text check: 1 problem; cover hook: names no subject; every cover hook carries the game's or the person's name (Devil May Cry, Devil May Cry, Devil May Cry); rewrite opener_hook «إيتسونو يأمل أن يعلن\nلعبته الجديدة قريبًا»"
+ "reason": "render failed: softgate: warning: {\"stage\": \"build gate\", \"detail\": \"job: \\\"subject_person\\\" is the story file's, copied (the server reads it for qc person_shown)\"} | softgate: warning: {\"stage\": \"build gate\", \"detail\": \"person: a person is the subject (هيدياكي إيتسونو (المخرج السابق لـDevil May Cry)): the job carries \\\"person\\\": [[photo, name, role, 0, t1, {...}]], the photo box and name plate op"
 }
