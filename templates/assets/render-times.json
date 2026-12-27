@@ -436524,5 +436524,120 @@
   "sound": "bed:neon (guide Reel: the trailer's own dialogue and music break across short shots, so our bed is used)",
   "footage": true,
   "upload_secs": 3.0
+ },
+ {
+  "name": "intergalactic-fall-2027-rumour-direct-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-27T12:35Z",
+  "stages": {
+   "checks": 0.7,
+   "montage": 8.3,
+   "text": 14.6,
+   "audio": 0.4,
+   "outro": 6.4
+  },
+  "total": 30.4,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-27T12:35Z",
+  "finished_at": "2026-12-27T12:35Z",
+  "render_min": 0.51,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "ig-screenshot-02.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 1,
+    "file": "ig-screenshot-03.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 2,
+    "file": "ig-screenshot-01.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 3,
+    "file": "ig-screenshot-04.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 4,
+    "file": "ig-keyart-01.jpg",
+    "still": true,
+    "zoom": 1.78
+   }
+  ],
+  "source_summary": {
+   "min_height": null,
+   "max_zoom": 1.78,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": null,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "hook-first (key art (press kit): ig-screenshot-02.jpg)",
+  "cover_rung": "hook-first: official art",
+  "cover_art": "https://gmedia.playstation.com/is/image/SIEPDC/Intergalactic-screenshot-02-en-13dec24?fmt=jpg&wid=2160&qlt=92",
+  "cover_rule4": "hook-first checks: a character (1% in the tile)",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -18.49,
+   "input_tp": -6.21,
+   "gain_db": 4.49,
+   "target": -14.0,
+   "card_untouched_from": 15.933,
+   "result": "fixed",
+   "what": "body -18.5 LUFS, -6.2 dBTP: one gain of +4.49 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 61.6,
+   "still_share": 0.835,
+   "longest_still": 3.0,
+   "cuts_per_10s": 0.63,
+   "held_under_text": 0.019,
+   "secs": 15.8,
+   "storybook": false,
+   "mode": "report-only",
+   "over": true
+  },
+  "pipeline": {
+   "fetch": 1.4,
+   "shots": 0.3,
+   "checks": 22.2,
+   "render": 77.7,
+   "after": 7.3
+  },
+  "softgate": {
+   "warnings": 1,
+   "ladder": []
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 109,
+  "queue_wait_secs": 2,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1351,
+  "peak_mem_mb": 2273,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 116649,
+  "peak_disk_mb": 117143,
+  "min_disk_free_mb": 128963,
+  "setup_min": 0.12,
+  "story": "intergalactic-fall-2027-rumour-direct",
+  "job_sha": "586bc3576fdb0c0f6805a5b624d153925cc36807",
+  "dispatches": 1,
+  "sound": "bed:neon_c (stills Reel: there is no footage sound)",
+  "footage": false
  }
 ]
