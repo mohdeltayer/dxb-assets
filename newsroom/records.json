@@ -16203,17 +16203,34 @@
   "forms": {
    "quick": {
     "slot": "2026-12-27T03:55:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": "2026-12-27T03:55:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "story scheduled for 2026-12-27T03:55:00+04:00",
-  "since": "2026-12-26T23:44:31Z",
+  "note": "quick live 2026-12-26T23:55:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-26T23:55:00Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2026-12-26T23:55:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-26T23:55:00Z",
+  "quick_at": "2026-12-26T23:55:00Z",
+  "since": "2026-12-26T23:55:00Z",
   "slot": "2026-12-27T03:55:00+04:00",
-  "state": "scheduled"
+  "state": "published",
+  "story_at": "2026-12-26T23:55:00Z"
  },
  "2026-12-26-gta-iv-co-op-iv-mod": {
   "commission": "quick",
