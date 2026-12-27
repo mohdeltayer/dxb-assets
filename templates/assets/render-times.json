@@ -436980,5 +436980,203 @@
   "sound": "bed:neon (interview news: the teaser's dialogue and music would break across short shots, so our bed is used)",
   "footage": true,
   "upload_secs": 4.0
+ },
+ {
+  "name": "nikke-launcher-domain-fixed-direct-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-27T13:24Z",
+  "stages": {
+   "checks": 3.1,
+   "montage": 15.3,
+   "text": 21.2,
+   "audio": 0.3,
+   "outro": 9.4
+  },
+  "total": 49.3,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-27T13:23Z",
+  "finished_at": "2026-12-27T13:24Z",
+  "render_min": 0.82,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "nikke-cover-portrait.jpg",
+    "still": true,
+    "zoom": 1.0
+   },
+   {
+    "shot": 1,
+    "file": "nikke-launcher-notice-site.mp4",
+    "start": 0.9,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24.0,
+    "mbps": 11.06,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "nikke-launcher-notice-site.mp4",
+    "start": 8.25,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24.0,
+    "mbps": 11.06,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "nikke-launcher-notice-site.mp4",
+    "start": 10.8,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24.0,
+    "mbps": 11.06,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 4,
+    "file": "nikke-cover-portrait.jpg",
+    "still": true,
+    "zoom": 1.0
+   },
+   {
+    "shot": 5,
+    "file": "nikke-launcher-notice-site.mp4",
+    "start": 5.6,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24.0,
+    "mbps": 11.06,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 1.0,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 1.78,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "hook-first (named by the job: nikke-cover-portrait.jpg)",
+  "cover_rung": "hook-first: named picture",
+  "cover_art": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/1e30d80eaf12595d1bd4cc70ea8686893b8ccb59/live/2026-12-27/nikke-cover-portrait.jpg",
+  "cover_rule4": "hook-first checks: no subject read",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -18.68,
+   "input_tp": -6.21,
+   "gain_db": 4.68,
+   "target": -14.0,
+   "card_untouched_from": 19.533,
+   "result": "fixed",
+   "what": "body -18.7 LUFS, -6.2 dBTP: one gain of +4.68 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 17.3,
+   "still_share": 0.175,
+   "longest_still": 2.0,
+   "cuts_per_10s": 5.15,
+   "held_under_text": 0.072,
+   "secs": 19.4,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 1.8,
+   "shots": 8.3,
+   "checks": 39.4,
+   "render": 103.6,
+   "after": 27.5
+  },
+  "softgate": {
+   "warnings": 5,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "a",
+     "why": "nikke-launcher-notice-site.mp4 at 3.75 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "picture",
+     "slot": 2,
+     "step": "frames",
+     "why": "kept: no clear subject (99% empty); soft or blurred (2.3); washed out"
+    },
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "frames",
+     "why": "kept: too dark"
+    },
+    {
+     "kind": "picture",
+     "slot": 5,
+     "step": "frames",
+     "why": "kept: face cut by the edge; too dark"
+    },
+    {
+     "kind": "picture",
+     "slot": 0,
+     "step": "c",
+     "why": "blocked (black frames): the official still nikke-cover-portrait.jpg with slow motion"
+    },
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "c",
+     "why": "blocked (black frames): the official still nikke-cover-portrait.jpg with slow motion"
+    },
+    {
+     "kind": "text",
+     "slot": "line 1",
+     "step": "a",
+     "why": "5.8 s of 8.0 s: shot 2 lengthened by 2.3 s"
+    },
+    {
+     "kind": "text",
+     "slot": "line 2",
+     "step": "a",
+     "why": "5.1 s of 5.3 s: shot 5 lengthened by 0.24 s"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 181,
+  "queue_wait_secs": 2,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1388,
+  "peak_mem_mb": 2319,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 116711,
+  "peak_disk_mb": 117476,
+  "min_disk_free_mb": 128630,
+  "setup_min": 0.12,
+  "story": "nikke-launcher-domain-fixed-direct",
+  "job_sha": "cd17398bfc198d1beaa7bb8dee7f9d5044eeebcc",
+  "dispatches": 1,
+  "sound": "bed:neon_c (a security notice over the official site clip; our bed)",
+  "footage": true
  }
 ]
