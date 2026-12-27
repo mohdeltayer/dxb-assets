@@ -1,0 +1,62 @@
+{
+ "label": "qc:check",
+ "flags": [
+  "cover picture enlarged 1.78x (accepted up to 1.5x)",
+  "body footage enlarged past 1.5x: ar27-an-h.jpg 2.0x, ar27-mm-h.jpg 2.0x, ar27-ij-h.jpg 2.0x",
+  "cover looks soft (detail 0.96, minimum 1.2)"
+ ],
+ "numbers": {
+  "cover_scale": 1.78,
+  "body_scales": [
+   [
+    "ar27-an-h.jpg",
+    2.0
+   ],
+   [
+    "ar27-an-4.jpg",
+    0.56
+   ],
+   [
+    "ar27-mm-h.jpg",
+    2.0
+   ],
+   [
+    "ar27-mm-0.jpg",
+    0.56
+   ],
+   [
+    "ar27-ij-h.jpg",
+    2.0
+   ],
+   [
+    "ar27-ij-2.jpg",
+    0.56
+   ],
+   [
+    "ar27-re-h.jpg",
+    2.0
+   ],
+   [
+    "ar27-re-1.jpg",
+    0.56
+   ],
+   [
+    "ar27-mh-0.jpg",
+    0.56
+   ],
+   [
+    "ar27-mh-3.jpg",
+    0.56
+   ]
+  ],
+  "cover_detail": 0.96,
+  "text_px": {
+   "hook": 84,
+   "header": 76,
+   "lines": 56
+  },
+  "lines_per_card": 2
+ },
+ "look": "not configured (no ANTHROPIC_API_KEY on this runner)",
+ "secs": 1.7
+}

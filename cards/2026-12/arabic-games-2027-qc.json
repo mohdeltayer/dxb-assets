@@ -1,0 +1,443 @@
+{
+ "name": "arabic-games-2027",
+ "out": "cards/2026-12/arabic-games-2027-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "assets station",
+   "detail": "1 list shot(s) moved onto the game their line names; still ar27-an-h.jpg shown twice: the second shot on ar27-cover.jpg"
+  },
+  {
+   "stage": "pace",
+   "detail": "pace: nothing changes for 4.3 s at 0.0, 5.1 s at 19.9 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
+  },
+  {
+   "stage": "lifeless",
+   "detail": "lifeless score 59.7 (still_share 0.849, longest still 4.7 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "text",
+   "slot": "line 1",
+   "step": "a",
+   "why": "3.1 s of 3.5 s: shot 0 lengthened by 0.5 s"
+  }
+ ],
+ "job_to_pass_min": 4.6,
+ "at": "2026-12-27T02:25:46Z",
+ "findings": [],
+ "notes": [
+  "length 36.6 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "pace: nothing changes for 4.3 s at 0.0, 5.1 s at 19.9 (change every 4 s)",
+  "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
+  "render_job: lifeless: {\"score\": 59.7, \"still_share\": 0.849, \"longest_still\": 4.7, \"cuts_per_10s\": 2.3, \"held_under_text\": 0.051, \"secs\": 39.1, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}"
+ ],
+ "autofixed": [
+  {
+   "where": "line 6",
+   "rule": "text",
+   "what": "rewrapped: the line break moved so the line opens on an Arabic word",
+   "before": "وتصل توسعة Ascendance للعبة\nMonster Hunter Wilds في 2027.",
+   "after": "وتصل توسعة Ascendance للعبة Monster Hunter Wilds\nفي 2027."
+  },
+  {
+   "where": "line 6",
+   "rule": "text",
+   "what": "wider than the safe zone at 40 px: rewrapped",
+   "before": "وتصل توسعة Ascendance للعبة Monster Hunter Wilds\nفي 2027.",
+   "after": "وتصل توسعة Ascendance\nللعبة Monster Hunter Wilds في 2027."
+  },
+  {
+   "where": "shot 0",
+   "rule": "head_overlap",
+   "what": "lengthened 3.00 to 3.14 s so the line on shot 1 enters at 3.35 s, after the headline clears",
+   "before": 3.0,
+   "after": 3.14
+  }
+ ],
+ "job_sha": "925ca330f445c2c381c186ec9e2641fc6e1936da",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": null,
+  "max_zoom": 8.93,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": null,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/arabic-games-2027-look-1.jpg",
+  "cards/2026-12/arabic-games-2027-look-2.jpg",
+  "cards/2026-12/arabic-games-2027-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:digest (five games on official stills, no trailer sound (list of games, our bed))",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "fixed",
+   "what": "1 list shot(s) moved onto the game their line names; still ar27-an-h.jpg shown twice: the second shot on ar27-cover.jpg"
+  }
+ },
+ "job_path": "jobs/done/arabic-games-2027.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.12,
+  "fetch": 0.04,
+  "shots": 0.01,
+  "checks": 0.04,
+  "render": 2.82,
+  "after": 0.24,
+  "job": 3.17
+ },
+ "job_after_autofix": {
+  "name": "arabic-games-2027",
+  "story": "2026-12-27-arabic-games-2027",
+  "out": "cards/2026-12/arabic-games-2027-reel-v1.mp4",
+  "kind_news": "list",
+  "template": "list",
+  "skin": "house",
+  "built_by": "production-2",
+  "render_lane": "server",
+  "label": "رسمي",
+  "certainty": "confirmed",
+  "source": "متجر Steam",
+  "date": "27 Dec 2026",
+  "theme": "gold",
+  "style": null,
+  "cut": true,
+  "track": "bed",
+  "bed_reason": "five games on official stills, no trailer sound (list of games, our bed)",
+  "genre": [
+   "multi",
+   "action"
+  ],
+  "platform": "PC",
+  "beat": "release",
+  "subject_person": false,
+  "sensitive": "none: official store pictures, nothing graphic",
+  "game_footage": false,
+  "footage": [
+   {
+    "file": "ar27-cover.jpg",
+    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4266320/2138eff81315e8c910d7fad10ece2d1b098ce7f4/ss_2138eff81315e8c910d7fad10ece2d1b098ce7f4.1920x1080.jpg?t=1797015369",
+    "credit": "صورة رسمية من صفحة اللعبة على Steam",
+    "shows": "Injustice™ 3",
+    "game": "Injustice™ 3",
+    "exact_game_ok": true,
+    "kind": "keyart",
+    "subject": true
+   },
+   {
+    "file": "ar27-an-h.jpg",
+    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4814120/72a93e44443ca5a6178cad227d4889de6d84c160/header.jpg?t=1798181290",
+    "credit": "صورة رسمية من صفحة اللعبة على Steam",
+    "shows": "ANANTA",
+    "game": "ANANTA",
+    "exact_game_ok": true
+   },
+   {
+    "file": "ar27-an-4.jpg",
+    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4814120/f177362bbe1783f4e272fe979c4cee5cca2c183e/ss_f177362bbe1783f4e272fe979c4cee5cca2c183e.1920x1080.jpg?t=1798181290",
+    "credit": "صورة رسمية من صفحة اللعبة على Steam",
+    "shows": "ANANTA",
+    "game": "ANANTA",
+    "exact_game_ok": true
+   },
+   {
+    "file": "ar27-mm-h.jpg",
+    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4223290/114281b3bfaf6f8d3bdd74b732a265b2bed423fc/header.jpg?t=1797913629",
+    "credit": "صورة رسمية من صفحة اللعبة على Steam",
+    "shows": "Mega Man: Dual Override",
+    "game": "Mega Man: Dual Override",
+    "exact_game_ok": true
+   },
+   {
+    "file": "ar27-mm-0.jpg",
+    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4223290/5cb15e6077a042bacc4998cca305e741c464a2a9/ss_5cb15e6077a042bacc4998cca305e741c464a2a9.1920x1080.jpg?t=1797913629",
+    "credit": "صورة رسمية من صفحة اللعبة على Steam",
+    "shows": "Mega Man: Dual Override",
+    "game": "Mega Man: Dual Override",
+    "exact_game_ok": true
+   },
+   {
+    "file": "ar27-ij-h.jpg",
+    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4266320/27ed8ef8e5dd1aca73fd737a9f7f3a73d7d6b5b1/header.jpg?t=1797015369",
+    "credit": "صورة رسمية من صفحة اللعبة على Steam",
+    "shows": "Injustice™ 3",
+    "game": "Injustice™ 3",
+    "exact_game_ok": true
+   },
+   {
+    "file": "ar27-ij-2.jpg",
+    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4266320/de45013405996428f965812c3a7026a68dba7798/ss_de45013405996428f965812c3a7026a68dba7798.1920x1080.jpg?t=1797015369",
+    "credit": "صورة رسمية من صفحة اللعبة على Steam",
+    "shows": "Injustice™ 3",
+    "game": "Injustice™ 3",
+    "exact_game_ok": true
+   },
+   {
+    "file": "ar27-re-h.jpg",
+    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4824610/28045d733a3ada082858b5b1a5149e33ee40f378/header.jpg?t=1796970339",
+    "credit": "صورة رسمية من صفحة اللعبة على Steam",
+    "shows": "Resident Evil Veronica",
+    "game": "Resident Evil Veronica",
+    "exact_game_ok": true
+   },
+   {
+    "file": "ar27-re-1.jpg",
+    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4824610/a9caac1b58c088ee5ca7fcc41068fbe35d16e199/ss_a9caac1b58c088ee5ca7fcc41068fbe35d16e199.1920x1080.jpg?t=1796970339",
+    "credit": "صورة رسمية من صفحة اللعبة على Steam",
+    "shows": "Resident Evil Veronica",
+    "game": "Resident Evil Veronica",
+    "exact_game_ok": true
+   },
+   {
+    "file": "ar27-mh-0.jpg",
+    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4829700/9a9976b901fe86f78a9a837d5a52904b273b7769/ss_9a9976b901fe86f78a9a837d5a52904b273b7769.1920x1080.jpg?t=1788503895",
+    "credit": "صورة رسمية من صفحة اللعبة على Steam",
+    "shows": "Monster Hunter Wilds: Ascendance",
+    "game": "Monster Hunter Wilds: Ascendance",
+    "exact_game_ok": true
+   },
+   {
+    "file": "ar27-mh-3.jpg",
+    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4829700/c4edcd71500774e4bed2e99dcebfe39b5830b7a4/ss_c4edcd71500774e4bed2e99dcebfe39b5830b7a4.1920x1080.jpg?t=1788503895",
+    "credit": "صورة رسمية من صفحة اللعبة على Steam",
+    "shows": "Monster Hunter Wilds: Ascendance",
+    "game": "Monster Hunter Wilds: Ascendance",
+    "exact_game_ok": true
+   }
+  ],
+  "opener": {
+   "auto": true,
+   "cover_fixed": true,
+   "cover_footage": true,
+   "cover_at": [
+    [
+     "ar27-cover.jpg",
+     0.0
+    ]
+   ]
+  },
+  "hook_first": {
+   "block": "تدعم\nالعربية",
+   "line": "ألعاب قادمة في 2027"
+  },
+  "shots": [
+   [
+    "ar27-cover.jpg",
+    null,
+    3.14,
+    null
+   ],
+   [
+    "ar27-an-h.jpg",
+    null,
+    2.8,
+    null
+   ],
+   [
+    "ar27-an-4.jpg",
+    null,
+    2.8,
+    null
+   ],
+   [
+    "ar27-mm-h.jpg",
+    null,
+    2.8,
+    null
+   ],
+   [
+    "ar27-mm-0.jpg",
+    null,
+    2.8,
+    null
+   ],
+   [
+    "ar27-ij-h.jpg",
+    null,
+    2.8,
+    null
+   ],
+   [
+    "ar27-ij-2.jpg",
+    null,
+    2.8,
+    null
+   ],
+   [
+    "ar27-re-h.jpg",
+    null,
+    2.8,
+    null
+   ],
+   [
+    "ar27-re-1.jpg",
+    null,
+    2.8,
+    null
+   ],
+   [
+    "ar27-mh-0.jpg",
+    null,
+    2.8,
+    null
+   ],
+   [
+    "ar27-mh-3.jpg",
+    null,
+    3.4,
+    null
+   ]
+  ],
+  "lines": [
+   [
+    0,
+    0,
+    [
+     [
+      "أقربها لعبة ANANTA، وموعدها\nفي يناير 2027.",
+      {
+       "size": 48
+      }
+     ]
+    ]
+   ],
+   [
+    1,
+    2,
+    [
+     [
+      "وصفحتها على Steam\nتذكر دعم العربية.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ],
+   [
+    3,
+    4,
+    [
+     [
+      "وتصدر Mega Man: Dual Override\nفي أبريل وتدعم العربية.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ],
+   [
+    5,
+    6,
+    [
+     [
+      "وتصدر Injustice 3 في أبريل\nبدعم صوتي للغة العربية.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ],
+   [
+    7,
+    8,
+    [
+     [
+      "وستدعم Resident Evil Veronica\nالعربية، وموعدها خلال 2027.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ],
+   [
+    9,
+    10,
+    [
+     [
+      "وتصل توسعة Ascendance\nللعبة Monster Hunter Wilds في 2027.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    10,
+    "المصدر: متجر Steam · الصور: Steam",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ],
+  "headline": "ألعاب قادمة في 2027\nتدعم العربية",
+  "spoken": "أقربها لعبة ANANTA، وموعدها في يناير 2027. وصفحتها على Steam تذكر دعم العربية، وتصدر Mega Man: Dual Override في أبريل وتدعم العربية، وتصدر Injustice 3 في أبريل بدعم صوتي للغة العربية. وستدعم Resident Evil Veronica العربية، وموعدها خلال 2027، وتصل توسعة Ascendance للعبة Monster Hunter Wilds في 2027.",
+  "opener_hook": "ألعاب 2027\nتدعم العربية",
+  "hook_short": "ألعاب 2027\nتدعم العربية",
+  "game": "ألعاب 2027",
+  "game_aliases": [
+   "ألعاب 2027",
+   "العربية",
+   "ألعاب قادمة"
+  ],
+  "hook_names": [
+   "2027",
+   "العربية"
+  ],
+  "story_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4266320/2138eff81315e8c910d7fad10ece2d1b098ce7f4/ss_2138eff81315e8c910d7fad10ece2d1b098ce7f4.1920x1080.jpg?t=1797015369",
+  "platforms": [
+   "PC"
+  ],
+  "lowres_ok": "stills Reel: official Steam store pictures, two per game",
+  "texts": {
+   "instagram": "خمس ألعاب قادمة تدعم اللغة العربية، بحسب صفحاتها على Steam:\n\nيناير 2027: لعبة ANANTA.\nأبريل 2027: لعبة Mega Man: Dual Override.\nأبريل 2027: لعبة Injustice 3، وصفحتها تذكر دعمًا صوتيًا بالعربية.\nخلال 2027: لعبة Resident Evil Veronica.\nخلال 2027: توسعة Monster Hunter Wilds: Ascendance.\n\nالمصدر: صفحات الألعاب على متجر Steam.\n\n#ألعاب #أخبار_الألعاب #بالعربي #Steam",
+   "x": "رسمي: خمس ألعاب قادمة تدعم العربية بحسب صفحاتها على Steam، منها Injustice 3 بدعم صوتي بالعربية في أبريل 2027.",
+   "threads": "رسمي: خمس ألعاب قادمة تدعم العربية بحسب صفحاتها على Steam، منها Injustice 3 بدعم صوتي بالعربية في أبريل 2027.",
+   "reel_x": "في الفيديو: خمس ألعاب قادمة تدعم اللغة العربية، من ANANTA في يناير إلى توسعة Monster Hunter Wilds في 2027.",
+   "reel_threads": "في الفيديو: خمس ألعاب قادمة تدعم اللغة العربية، من ANANTA في يناير إلى توسعة Monster Hunter Wilds في 2027."
+  },
+  "decision_log": {
+   "new": "five coming games whose Steam pages list Arabic",
+   "cover": "(d) official Steam screenshot of Injustice 3, Batman whole and lit",
+   "music": "our bed",
+   "items": "date order"
+  },
+  "ground_still": "ar27-cover.jpg",
+  "reel_check": {
+   "source read and first report noted": "yes: five official Steam store pages, 27 Dec 2026",
+   "not already posted (ledger find)": "yes: no earlier list of Arabic-supported games for 2027",
+   "angle before lines": "yes: five coming games Arabic players can read or hear",
+   "footage first, official": "yes: official Steam screenshots and header art (stills list)",
+   "credit on every clip": "yes",
+   "sound": "our bed",
+   "picture matches the lines": "yes",
+   "no graphic content in any shot": "yes: ten pictures viewed"
+  },
+  "text_fit": {
+   "fitted": true,
+   "result": "pass"
+  },
+  "stations": {
+   "text_fit": {
+    "result": "pass",
+    "at": "2026-12-27T02:22:26Z"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "pass",
+    "at": "2026-12-27T02:22:26Z",
+    "station": "text_fit"
+   }
+  ]
+ }
+}
