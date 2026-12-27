@@ -17457,17 +17457,34 @@
   "forms": {
    "quick": {
     "slot": "2026-12-27T18:30:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": "2026-12-27T18:30:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "story scheduled for 2026-12-27T18:30:00+04:00",
-  "since": "2026-12-27T14:18:17Z",
+  "note": "quick live 2026-12-27T14:30:20Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-27T14:30:20Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2026-12-27T14:30:30Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-27T14:30:20Z",
+  "quick_at": "2026-12-27T14:30:20Z",
+  "since": "2026-12-27T14:30:20Z",
   "slot": "2026-12-27T18:30:00+04:00",
-  "state": "scheduled"
+  "state": "published",
+  "story_at": "2026-12-27T14:30:30Z"
  },
  "2026-12-27-hades-2-explainer": {
   "forms": {
@@ -17525,8 +17542,20 @@
  },
  "2026-12-27-itsuno-new-action-game-2027-hopes": {
   "commission": "quick",
-  "since": "2026-12-27T15:10:10Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-27T19:25:00+04:00",
+    "state": "scheduled"
+   },
+   "story": {
+    "slot": "2026-12-27T19:25:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "story scheduled for 2026-12-27T19:25:00+04:00",
+  "since": "2026-12-27T15:18:40Z",
+  "slot": "2026-12-27T19:25:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-27-january-2027-look-ahead": {
   "forms": {
