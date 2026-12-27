@@ -10,14 +10,69 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-27T12:22:24Z",
+   "by": "aad3663f27c9ef339",
+   "hash_read": "493f68d770975b94665f3cfa800f43c8f51457eb82a3856465c96e63e9d94eb5",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "label",
+     "field": "label",
+     "text": "حوار",
+     "why": "«حوار» is only for an interview. This is a guest appearance on a year-end talk broadcast, where the subject of how he has been was put to him."
+    },
+    {
+     "kind": "label",
+     "field": "post_instagram",
+     "text": "حوار:",
+     "why": "Presents a talk-broadcast appearance as an interview."
+    },
+    {
+     "kind": "label",
+     "field": "post_reel_x",
+     "text": "حوار:",
+     "why": "Presents a talk-broadcast appearance as an interview."
+    },
+    {
+     "kind": "label",
+     "field": "post_reel_threads",
+     "text": "حوار:",
+     "why": "Presents a talk-broadcast appearance as an interview."
+    },
+    {
+     "kind": "certainty",
+     "field": "hook",
+     "text": "بلغت مرحلة ألفا",
+     "why": "The source says roughly alpha (α版くらいまで); the qualifier is dropped, so it reads as a reached milestone."
+    },
+    {
+     "kind": "certainty",
+     "field": "hook_short",
+     "text": "بلغت مرحلة ألفا",
+     "why": "The source says roughly alpha (α版くらいまで); the qualifier is dropped."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-27T12:23:10Z",
+   "by": "ab7b937b562da8655",
+   "hash_read": "f3288e0710d276cc756ac19310d20dec98bf3f9958084f82cf847dbc053d6f98",
+   "claims": 10,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
+ "event": "interview",
  "approval": {
-  "id": "ce-3be3a46e0e0d",
-  "hash": "3be3a46e0e0dcfa520254b990e2cf1a1adc1df84334d26519831b57abcff2152",
-  "at": "2026-12-27T12:11:31Z",
-  "by": "sonnet-reader-2",
-  "round": 1
- },
- "event": "interview"
+  "id": "ce-f3288e0710d2",
+  "hash": "f3288e0710d276cc756ac19310d20dec98bf3f9958084f82cf847dbc053d6f98",
+  "at": "2026-12-27T12:23:10Z",
+  "by": "ab7b937b562da8655",
+  "round": 3
+ }
 }
