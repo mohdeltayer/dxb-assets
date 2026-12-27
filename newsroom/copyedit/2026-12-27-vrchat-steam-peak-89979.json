@@ -19,14 +19,89 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-27T19:26:50Z",
+   "by": "sonnet-reader-vr1",
+   "hash_read": "7ccc1055927be27862b2f4f7c504cc660a8e16474f0dc5b8261347b86f3afbe8",
+   "claims": 7,
+   "mechanical_fixed": [
+    {
+     "field": "hook_first_line",
+     "from": "لاعبين",
+     "to": "لاعبًا"
+    }
+   ],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-27T19:27:22Z",
+   "by": "sonnet-reader-vr2",
+   "hash_read": "ae7a5a7ef1111d4af279406c72a7297c1c7c6752f4ee22896c88c30aacdae885",
+   "claims": 7,
+   "mechanical_fixed": [
+    {
+     "field": "line1",
+     "from": "اللاعبًا",
+     "to": "اللاعبين"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "hook_first_line",
+     "text": "لاعبًا معًا في VRChat",
+     "why": "The block and line together present 89,979 as the whole game's concurrent record. The source gives it for Steam only, and says the game does not need Steam to be played. The opening must tie the figure to Steam."
+    },
+    {
+     "kind": "grammar",
+     "field": "spoken",
+     "text": "اللاعبًا",
+     "why": "الخطأ نفسه في النص المنطوق (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "اللاعبين"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-27T19:27:52Z",
+   "by": "sonnet-reader-vr3",
+   "hash_read": "f7b7c541b9d57e53735843efb4924934b98101f42999c2a57165c7ee4ccf8e8c",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "line1",
+     "text": "بلغ عدد اللاعبين المتصلين معًا على Steam",
+     "why": "The sentence never names VRChat, so as written it says the number of players online on Steam as a whole was 89,979. The source figure is for VRChat only. «واللعبة» in line2 then has no game named before it in the body text. The sentence must say these are VRChat's players."
+    },
+    {
+     "kind": "meaning",
+     "field": "spoken",
+     "text": "بلغ عدد اللاعبين المتصلين معًا على Steam 89,979",
+     "why": "The voiceover never names VRChat anywhere. A listener hears a count for all of Steam, and «واللعبة» refers to a game that was never mentioned. The source figure is for VRChat only."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-27T19:28:43Z",
+   "by": "sonnet-reader-vr4",
+   "hash_read": "f426d0dc835556fd2123008c59e365cdc3b1af96fa7538f86cb91f4361f25490",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
+ "event": "other",
  "approval": {
-  "id": "ce-692eca9a0e36",
-  "hash": "692eca9a0e36364c254aa29d1fb1b5fbfa178b0908f0f0bd389cd1ddd5b2921b",
-  "at": "2026-12-27T19:14:56Z",
-  "by": "sonnet-reader-vr2",
-  "round": 2
- },
- "event": "other"
+  "id": "ce-f426d0dc8355",
+  "hash": "f426d0dc835556fd2123008c59e365cdc3b1af96fa7538f86cb91f4361f25490",
+  "at": "2026-12-27T19:28:43Z",
+  "by": "sonnet-reader-vr4",
+  "round": 6
+ }
 }
