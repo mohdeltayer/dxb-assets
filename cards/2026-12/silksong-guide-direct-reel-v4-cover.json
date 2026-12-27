@@ -1,0 +1,22 @@
+{
+ "name": "silksong-guide-direct",
+ "old_rung": "picture",
+ "new_rung": "picture",
+ "kept": false,
+ "record": {
+  "cover_source": "hook-first (named by the job: silksong-guide-cover.jpg)",
+  "cover_rung": "hook-first: named picture",
+  "cover_art": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/2238f06192b5a35def9266c7b1d6ef3ae853a745/live/2026-12-27/silksong-guide-cover2.jpg",
+  "cover_rule4": "hook-first checks: printed text (0.2% of the tile)"
+ },
+ "stations": {
+  "picture": {
+   "result": "pass",
+   "what": "cover only: old picture, new picture; hook-first: named picture https://raw.githubusercontent.com/mohdeltayer/dxb-assets/2238f06192b5a35def9266c7b1d6ef3ae853a745/live/2026-12-27/silksong-guide-cover2.jpg; "
+  },
+  "final": {
+   "result": "pass",
+   "what": "decode clean; 20.60 s (was 20.60 s, old cover 2.53 s)"
+  }
+ }
+}
