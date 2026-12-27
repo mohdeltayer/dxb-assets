@@ -1,6 +1,6 @@
 {
  "name": "steam-awards-2026-goty",
- "out": "cards/2026-12/steam-awards-2026-goty-reel-v1.mp4",
+ "out": "cards/2026-12/steam-awards-2026-goty-reel-v2.mp4",
  "verdict": "pass",
  "warnings": [
   {
@@ -13,41 +13,32 @@
   },
   {
    "stage": "build gate",
-   "detail": "spoken: 6 sentences: the paragraph is 2 to 3 sentences, each ending on a full stop"
-  },
-  {
-   "stage": "assets station",
-   "detail": "still sa-share.jpg shown twice: the second shot on sa-cover.jpg; 1 shot(s) of an artwork already shown left out (no other official picture or video): the Reel is shorter"
-  },
-  {
-   "stage": "pace",
-   "detail": "pace: nothing changes for 4.9 s at 0.0, 4.7 s at 27.0 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
+   "detail": "spoken: 5 sentences: the paragraph is 2 to 3 sentences, each ending on a full stop"
   },
   {
    "stage": "lifeless",
-   "detail": "lifeless score 59.9 (still_share 0.857, longest still 4.9 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
+   "detail": "lifeless score 50.4 (still_share 0.85, longest still 2.7 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
   }
  ],
  "ladder": [
   {
    "kind": "text",
-   "slot": "line 6",
+   "slot": "line 5",
    "step": "a",
-   "why": "2.2 s of 4.4 s: shot 10 lengthened by 2.21 s"
+   "why": "4.9 s of 5.0 s: shot 9 lengthened by 0.19 s"
   }
  ],
- "job_to_pass_min": 4.4,
- "at": "2026-12-27T10:25:36Z",
+ "job_to_pass_min": 3.8,
+ "at": "2026-12-27T10:35:12Z",
  "findings": [],
  "notes": [
-  "length 31.8 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
-  "pace: nothing changes for 4.9 s at 0.0, 4.7 s at 27.0 (change every 4 s)",
+  "length 26.2 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
   "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
-  "render_job: lifeless: {\"score\": 59.9, \"still_share\": 0.857, \"longest_still\": 4.9, \"cuts_per_10s\": 3.22, \"held_under_text\": 0.064, \"secs\": 34.2, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}"
+  "render_job: lifeless: {\"score\": 50.4, \"still_share\": 0.85, \"longest_still\": 2.7, \"cuts_per_10s\": 3.14, \"held_under_text\": 0.059, \"secs\": 28.7, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}"
  ],
  "autofixed": [],
- "job_sha": "1584cf408e5d086fe072b26c20a423bde2e1864e",
- "dispatches": 2,
+ "job_sha": "137562f4b6a8e4a355913fad58c3e7c86a63ef99",
+ "dispatches": 3,
  "source_summary": {
   "min_height": null,
   "max_zoom": 1.78,
@@ -67,20 +58,19 @@
  "shot_read": null,
  "stations": {
   "assets": {
-   "result": "fixed",
-   "what": "still sa-share.jpg shown twice: the second shot on sa-cover.jpg; 1 shot(s) of an artwork already shown left out (no other official picture or video): the Reel is shorter"
+   "result": "pass",
+   "what": ""
   }
  },
  "job_path": "jobs/done/steam-awards-2026-goty.json",
  "stage_minutes": {
   "queue": 0.03,
   "setup": 0.12,
-  "fetch": 0.09,
+  "fetch": 0.03,
   "shots": 0.01,
   "checks": 0.03,
-  "render": 2.58,
-  "after": 0.23,
-  "upload": 0.12,
-  "job": 2.95
+  "render": 2.25,
+  "after": 0.2,
+  "job": 2.53
  }
 }
