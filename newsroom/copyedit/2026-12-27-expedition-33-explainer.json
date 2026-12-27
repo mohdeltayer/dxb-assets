@@ -1,0 +1,69 @@
+{
+ "story": "2026-12-27-expedition-33-explainer",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-27T07:22:16Z",
+   "by": "ace3aaf5724c8eeeb",
+   "hash_read": "84ebdb9943ca3a5d28ef9853f2d1eefc1294e92b22a0ee8baa3835f4f231d885",
+   "claims": 10,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "unsupported",
+     "field": "hook_first_line",
+     "text": "تدعم اللغة العربية",
+     "why": "The source text contains no language list and no mention of Arabic. This is the fact on the opening screen."
+    },
+    {
+     "kind": "unsupported",
+     "field": "line3",
+     "text": "وتدعم اللغة العربية",
+     "why": "The source does not mention Arabic support."
+    },
+    {
+     "kind": "unsupported",
+     "field": "spoken",
+     "text": "وتدعم اللغة العربية",
+     "why": "The source does not mention Arabic support."
+    },
+    {
+     "kind": "attribution",
+     "field": "post_instagram",
+     "text": "وتذكر صفحتها على Steam دعم اللغة العربية",
+     "why": "It attributes Arabic support to the Steam page, but the provided page text says nothing about languages."
+    },
+    {
+     "kind": "unsupported",
+     "field": "post_reel_x",
+     "text": "تدعم العربية",
+     "why": "The source does not mention Arabic support."
+    },
+    {
+     "kind": "unsupported",
+     "field": "post_reel_threads",
+     "text": "تدعم العربية",
+     "why": "The source does not mention Arabic support, yet the post cites the Steam page as its source."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-27T07:22:39Z",
+   "by": "a72356a59959d4124",
+   "hash_read": "84ebdb9943ca3a5d28ef9853f2d1eefc1294e92b22a0ee8baa3835f4f231d885",
+   "claims": 10,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-84ebdb9943ca",
+  "hash": "84ebdb9943ca3a5d28ef9853f2d1eefc1294e92b22a0ee8baa3835f4f231d885",
+  "at": "2026-12-27T07:22:39Z",
+  "by": "a72356a59959d4124",
+  "round": 2
+ }
+}
