@@ -17258,13 +17258,22 @@
   "forms": {
    "reel": {
     "slot": "2026-12-27T04:00:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-27T04:00:00Z",
-  "since": "2026-12-27T01:53:00Z",
+  "note": "reel live 2026-12-27T04:00:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-27T04:34:21Z"
+   }
+  ],
+  "published_at": "2026-12-27T04:34:21Z",
+  "reel_at": "2026-12-27T04:34:21Z",
+  "since": "2026-12-27T04:00:00Z",
   "slot": "2026-12-27T04:00:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-27-yugioh-tag-force-gx-why-third-game": {
   "commission": "reel",
@@ -17273,14 +17282,18 @@
     "slot": "2026-12-27T08:30:00+04:00",
     "state": "scheduled"
    },
+   "reel": {
+    "slot": "2026-12-27T06:00:00Z",
+    "state": "scheduled"
+   },
    "story": {
     "slot": "2026-12-27T08:30:00+04:00",
     "state": "scheduled"
    }
   },
-  "note": "story scheduled for 2026-12-27T08:30:00+04:00",
-  "since": "2026-12-27T04:16:15Z",
-  "slot": "2026-12-27T08:30:00+04:00",
+  "note": "reel scheduled for 2026-12-27T06:00:00Z",
+  "since": "2026-12-27T04:36:32Z",
+  "slot": "2026-12-27T06:00:00Z",
   "state": "scheduled"
  },
  "vampire-party": {
