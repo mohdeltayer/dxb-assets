@@ -17426,13 +17426,22 @@
   "forms": {
    "reel": {
     "slot": "2026-12-27T11:30:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-27T11:30:00Z",
-  "since": "2026-12-27T08:50:54Z",
+  "note": "reel live 2026-12-27T11:33:04Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-27T11:37:04Z"
+   }
+  ],
+  "published_at": "2026-12-27T11:37:04Z",
+  "reel_at": "2026-12-27T11:37:04Z",
+  "since": "2026-12-27T11:33:04Z",
   "slot": "2026-12-27T11:30:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-27-hades-2-explainer": {
   "forms": {
