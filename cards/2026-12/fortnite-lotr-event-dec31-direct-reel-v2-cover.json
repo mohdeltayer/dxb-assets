@@ -1,0 +1,22 @@
+{
+ "name": "fortnite-lotr-event-dec31-direct",
+ "old_rung": "picture",
+ "new_rung": "picture",
+ "kept": false,
+ "record": {
+  "cover_source": "hook-first (trailer frame: fnl-event.mp4 at 6.4 s)",
+  "cover_rung": "hook-first: trailer frame",
+  "cover_art": "trailer frame: fnl-event.mp4 at 6.4 s",
+  "cover_rule4": "hook-first checks: whole face"
+ },
+ "stations": {
+  "picture": {
+   "result": "pass",
+   "what": "cover only: old picture, new picture; hook-first: trailer frame trailer frame: fnl-event.mp4 at 6.4 s; "
+  },
+  "final": {
+   "result": "pass",
+   "what": "decode clean; 50.47 s (was 50.47 s, old cover 2.53 s)"
+  }
+ }
+}
