@@ -1,0 +1,38 @@
+{
+ "story": "2026-12-27-intergalactic-fall-2027-rumour.quick",
+ "state": "sent_back",
+ "rounds": [
+  {
+   "at": "2026-12-27T11:13:17Z",
+   "by": "sonnet-viewer-p2",
+   "file": "cards/quick/2026-12/2026-12-27-intergalactic-fall-2027-rumour.jpg",
+   "sha": "ebead25479709c0190680bf6df383168f3e7e3e1f6631814f3a0381a33a8a27d",
+   "cap_hash": "1b48f965405bc773391516caf5e0c3a69be7098137a394727d40511a03542125",
+   "believes": [
+    "There is news about Naughty Dog's Intergalactic: The Heretic Prophet, shown with its own key art",
+    "From the on-screen footer, the source of this item is PlayStation itself, dated 27 December 2026",
+    "Only from the caption: it is a rumour that Sony plans a fall 2027 release, reported by Bonus-XP and unconfirmed"
+   ],
+   "faults": [
+    {
+     "kind": "attribution",
+     "severity": "blocking",
+     "where": "frame 0s",
+     "text": "المصدر: بلايستيشن (PlayStation)",
+     "why": "The only source on screen names PlayStation, but the report is Bonus-XP's, from unnamed sources, and neither Sony nor Naughty Dog has confirmed it. A viewer would take the news as coming from PlayStation, which also contradicts both captions. If it is meant as an image credit, it is not worded as one.",
+     "owner": "copy_edit"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "label",
+     "severity": "minor",
+     "where": "frame 0s",
+     "text": "No chip and no headline on the frame",
+     "why": "Nothing on screen says what the news is or that it is a rumour. Only the captions carry this."
+    }
+   ],
+   "result": "sent_back"
+  }
+ ]
+}
