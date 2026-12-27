@@ -1,0 +1,131 @@
+{
+ "name": "broken-sword-smoking-mirror-explainer-direct",
+ "out": "cards/2026-12/broken-sword-smoking-mirror-explainer-direct-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "no ledger search recorded: python3 newsroom/ledger.py find <words> --record 2026-12-27-broken-sword-smoking-mirror-explainer"
+  },
+  {
+   "stage": "build gate",
+   "detail": "story file: \"footage\" missing"
+  },
+  {
+   "stage": "build gate",
+   "detail": "story file: \"subject_person\" missing: null, or {\"name\", \"role\", \"photo_source\"} when a person is the subject (adv-20261111-person-stories-gate)"
+  },
+  {
+   "stage": "build gate",
+   "detail": "sound: a footage Reel plays its trailer's own sound: set \"track\": [trailer file, the first shot's source second] (t0make does), or \"bed_reason\" naming each trailer checked and why it was unusable (23 Oct rule; adv-20261112-sound-by-code)"
+  },
+  {
+   "stage": "pace",
+   "detail": "pace: nothing changes for 4.9 s at 10.9 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
+  },
+  {
+   "stage": "line count",
+   "detail": "3 lines; keep a sentence to 2 over the strip: يتعقب فيها George Stobbart\nو Nico Collard مؤامرة خطيرة مرتبطة\nبحضارة المايا."
+  },
+  {
+   "stage": "line count",
+   "detail": "3 lines; keep a sentence to 2 over the strip: وهي نسخة محسنة\nمن The Smoking Mirror، وتصدر\nيوم 21 يناير 2027."
+  },
+  {
+   "stage": "line count",
+   "detail": "3 lines; keep a sentence to 2 over the strip: يتعقب فيها George Stobbart\nو Nico Collard مؤامرة خطيرة مرتبطة\nبحضارة المايا."
+  },
+  {
+   "stage": "line count",
+   "detail": "3 lines; keep a sentence to 2 over the strip: وهي نسخة محسنة\nمن The Smoking Mirror، وتصدر\nيوم 21 يناير 2027."
+  },
+  {
+   "stage": "smear",
+   "detail": "ValueError: /home/runner/actions-runner/_work/dxb-assets/dxb-assets/cards/2026-12/broken-sword-smoking-mirror-explainer-direct-reel-v1.mp4: blocky smear at 6.73 to 7.03 s (peak 19.7), 22.43 to 23.13 s (peak 18.2); look at the frames, then re-fetch the source or pass block_ok=[[t0, t1, reason]]"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 0,
+   "step": "frames",
+   "why": "moved to broken-sword-trailer.mp4 at 20.36 s (no clear subject (80% empty); soft or blurred (3.2); too dark)"
+  },
+  {
+   "kind": "picture",
+   "slot": 1,
+   "step": "frames",
+   "why": "moved to broken-sword-trailer.mp4 at 18.62 s (too dark)"
+  },
+  {
+   "kind": "picture",
+   "slot": 3,
+   "step": "frames",
+   "why": "moved to broken-sword-trailer.mp4 at 11.33 s (source text: [text])"
+  },
+  {
+   "kind": "text",
+   "slot": "line 1",
+   "step": "a",
+   "why": "4.0 s of 4.7 s: shot 2 lengthened by 0.76 s"
+  },
+  {
+   "kind": "text",
+   "slot": "line 2",
+   "step": "a",
+   "why": "2.2 s of 5.9 s: shot 4 lengthened by 3.83 s"
+  },
+  {
+   "kind": "text",
+   "slot": "line 3",
+   "step": "a",
+   "why": "3.7 s of 4.9 s: shot 6 lengthened by 1.38 s"
+  }
+ ],
+ "job_to_pass_min": 6.9,
+ "at": "2026-12-27T01:33:28Z",
+ "findings": [],
+ "notes": [
+  "length 21.0 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "pace: nothing changes for 4.9 s at 10.9 (change every 4 s)",
+  "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
+  "render_job: lifeless: {\"score\": 23.3, \"still_share\": 0.264, \"longest_still\": 2.7, \"cuts_per_10s\": 6.38, \"held_under_text\": 0.013, \"secs\": 23.5, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+ ],
+ "autofixed": [],
+ "job_sha": "50e9b14dbd2eb8f1c7d09a6c5df7e3060b18f38c",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 0.56,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": 1.78,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/broken-sword-smoking-mirror-explainer-direct-look-1.jpg",
+  "cards/2026-12/broken-sword-smoking-mirror-explainer-direct-look-2.jpg",
+  "cards/2026-12/broken-sword-smoking-mirror-explainer-direct-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:neon (news story, our bed)",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "pass",
+   "what": ""
+  }
+ },
+ "job_path": "jobs/done/broken-sword-smoking-mirror-explainer-direct.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.12,
+  "fetch": 0.22,
+  "shots": 0.19,
+  "checks": 1.73,
+  "render": 2.73,
+  "after": 0.76,
+  "job": 5.63
+ }
+}
