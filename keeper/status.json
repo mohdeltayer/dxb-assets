@@ -1,0 +1,88 @@
+{
+ "generated_at": "2026-12-27T02:32:41Z",
+ "mode": "alarm-only",
+ "line": "overdue commitments: 0, at risk: 0",
+ "overdue": 0,
+ "at_risk": 0,
+ "six": [
+  "coverage: last post Sun 27 Dec 06:00 Dubai, 32 min ago (limit 120)",
+  "closest promise to failure: none (every open promise is scheduled or held)",
+  "oldest owner request not started: not read by the keeper (the inbox is read by the sessions)",
+  "submissions with uncertain outcome: none",
+  "destinations that failed independently: none",
+  "confirmed future coverage: none scheduled",
+  "published posts not yet in the shared log: none",
+  "bank: at risk, 0 undated ready Reels (minimum 6), 5 ready but tied to one day not counted",
+  "publer: not read (no key file; evidence from production only)",
+  "build desk: paused (ops/cadence.json build_desk); no started-line or release alarms",
+  "build started line: board not read (no token for dxb-queue)",
+  "hop alarm slip: 2026-12-24-tomb-raider-greece-gameplay-game-informer on the desk 3610 min, not built: tray",
+  "hop alarm cover-fallback: smt-35th-anniversary-2027-direct-r2 (2026-12-26T02:41Z): cover from hook-first, best available; why: whole face, printed text (1.5% of the tile)",
+  "hop alarm serverpost-held: clockwork-revolution-explainer-direct held by the server: p2-reel: do NOT post v1 or v2. Final viewing sent back (cover_not_full at 7.6 s and 17.6 s: the dark night shots cw-show 86.2 and 162.2 read as plain ground). Next run: swap them for bright shots (182.0, 166.0), shorten line 3 so the render does not split it, render once with rerender reason.",
+  "hop alarm serverpost-held: clockwork-revolution-explainer-direct held by the server: p2-reel: do NOT post v1 or v2. Final viewing sent back (cover_not_full at 7.6 s and 17.6 s: the dark night shots cw-show 86.2 and 162.2 read as plain ground). Next run: swap them for bright shots (182.0, 166.0), shorten line 3 so the render does not split it, render once with rerender reason.",
+  "hop alarm serverpost-held: memoria-free-gog-direct-cover held by the server: p2-reel: do not post v2 (cover-only used a faceless crop, not the named picture); v1 is scheduled"
+ ],
+ "rows": [
+  {
+   "id": "tga-2026-nominees-1700",
+   "title": "The Game Awards 2026 nominees reveal: list Reel (GOTY nominees) and most-nominated numbers Reel, T0, names from the official stream or thegameawards.com only",
+   "kind": "breaking",
+   "slot": "Tue 17 Nov 21:00 to 22:00 Dubai (17:00Z to 18:00Z), reserved",
+   "slot_dubai": null,
+   "fallback": "card-only",
+   "held": false,
+   "production": "queued",
+   "delivery": {
+    "instagram": "not_submitted",
+    "x": "not_submitted",
+    "threads": "not_submitted"
+   },
+   "stage": "no slot",
+   "commitment": "open",
+   "alarm": "bad-row",
+   "note": "row has no readable slot",
+   "minutes_to_slot": null,
+   "would_apply": null
+  }
+ ],
+ "bank_ready": 0,
+ "watch_digest": {
+  "line": "watch-digest branch: seq 2246 at Sun 27 Dec 05:52 Dubai, 40 min old",
+  "seq": 2246
+ },
+ "coverage": "coverage: last post Sun 27 Dec 06:00 Dubai, 32 min ago (limit 120)",
+ "coverage_gap_min": 32,
+ "desk": [
+  "build desk: paused (ops/cadence.json build_desk); no started-line or release alarms",
+  "build started line: board not read (no token for dxb-queue)"
+ ],
+ "commitments_sha": "a30d55e7f899",
+ "alarms_now": [],
+ "hop": [
+  {
+   "kind": "slip",
+   "line": "2026-12-24-tomb-raider-greece-gameplay-game-informer on the desk 3610 min, not built: tray",
+   "clears": "the writer fixes the slip and pushes it (the server picks it up), or adds \"dropped\": \"<reason>\""
+  },
+  {
+   "kind": "cover-fallback",
+   "line": "smt-35th-anniversary-2027-direct-r2 (2026-12-26T02:41Z): cover from hook-first, best available; why: whole face, printed text (1.5% of the tile)",
+   "clears": "look at the cover; the alarm drops after 24 hours"
+  },
+  {
+   "kind": "serverpost-held",
+   "line": "clockwork-revolution-explainer-direct held by the server: p2-reel: do NOT post v1 or v2. Final viewing sent back (cover_not_full at 7.6 s and 17.6 s: the dark night shots cw-show 86.2 and 162.2 read as plain ground). Next run: swap them for bright shots (182.0, 166.0), shorten line 3 so the render does not split it, render once with rerender reason.",
+   "clears": "a director file with job_patch or pass, or Mohammad decides"
+  },
+  {
+   "kind": "serverpost-held",
+   "line": "clockwork-revolution-explainer-direct held by the server: p2-reel: do NOT post v1 or v2. Final viewing sent back (cover_not_full at 7.6 s and 17.6 s: the dark night shots cw-show 86.2 and 162.2 read as plain ground). Next run: swap them for bright shots (182.0, 166.0), shorten line 3 so the render does not split it, render once with rerender reason.",
+   "clears": "a director file with job_patch or pass, or Mohammad decides"
+  },
+  {
+   "kind": "serverpost-held",
+   "line": "memoria-free-gog-direct-cover held by the server: p2-reel: do not post v2 (cover-only used a faceless crop, not the named picture); v1 is scheduled",
+   "clears": "a director file with job_patch or pass, or Mohammad decides"
+  }
+ ]
+}

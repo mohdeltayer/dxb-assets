@@ -1,0 +1,152 @@
+{
+ "generated_at": "2026-12-27T02:27:40Z",
+ "generated_dubai": "Sun 27 Dec 06:27 Dubai",
+ "source": "keeper.yml workorder (adv-20261109-coordination-in-code)",
+ "posts_from": "commitments, format ledger, submissions and published logs (no server Publer read)",
+ "alarms": [
+  {
+   "key": "slip|2026-12-24-tomb-raider-greece-gameplay-game-informer",
+   "kind": "slip",
+   "line": "2026-12-24-tomb-raider-greece-gameplay-game-informer on the desk 3605 min, not built: tray",
+   "clears": "the writer fixes the slip and pushes it (the server picks it up), or adds \"dropped\": \"<reason>\""
+  },
+  {
+   "key": "cover|smt-35th-anniversary-2027-direct-r2|2026-12-26T02:41Z",
+   "kind": "cover-fallback",
+   "line": "smt-35th-anniversary-2027-direct-r2 (2026-12-26T02:41Z): cover from hook-first, best available; why: whole face, printed text (1.5% of the tile)",
+   "clears": "look at the cover; the alarm drops after 24 hours"
+  },
+  {
+   "key": "serverpost|held|clockwork-revolution-explainer-direct",
+   "kind": "serverpost-held",
+   "line": "clockwork-revolution-explainer-direct held by the server: p2-reel: do NOT post v1 or v2. Final viewing sent back (cover_not_full at 7.6 s and 17.6 s: the dark night shots cw-show 86.2 and 162.2 read as plain ground). Next run: swap them for bright shots (182.0, 166.0), shorten line 3 so the render does not split it, render once with rerender reason.",
+   "clears": "a director file with job_patch or pass, or Mohammad decides"
+  },
+  {
+   "key": "serverpost|held|clockwork-revolution-explainer-direct",
+   "kind": "serverpost-held",
+   "line": "clockwork-revolution-explainer-direct held by the server: p2-reel: do NOT post v1 or v2. Final viewing sent back (cover_not_full at 7.6 s and 17.6 s: the dark night shots cw-show 86.2 and 162.2 read as plain ground). Next run: swap them for bright shots (182.0, 166.0), shorten line 3 so the render does not split it, render once with rerender reason.",
+   "clears": "a director file with job_patch or pass, or Mohammad decides"
+  },
+  {
+   "key": "serverpost|held|memoria-free-gog-direct-cover",
+   "kind": "serverpost-held",
+   "line": "memoria-free-gog-direct-cover held by the server: p2-reel: do not post v2 (cover-only used a faceless crop, not the named picture); v1 is scheduled",
+   "clears": "a director file with job_patch or pass, or Mohammad decides"
+  }
+ ],
+ "notes": [
+  {
+   "key": "hop|caps|2026-12-27T02:00:00Z|third trailer in a row",
+   "kind": "caps",
+   "line": "post Sun 27 Dec 06:00 Dubai (scheduled, trailer, news) is outside the caps: third trailer in a row",
+   "clears": "move or replace the post if it is still scheduled; if it went out, say why on the board"
+  },
+  {
+   "key": "hop|caps|2026-12-27T02:00:00Z|trailer 5 times on Dubai day 2026-12-27 (at most 4)",
+   "kind": "caps",
+   "line": "post Sun 27 Dec 06:00 Dubai (scheduled, trailer, news) is outside the caps: trailer 5 times on Dubai day 2026-12-27 (at most 4)",
+   "clears": "move or replace the post if it is still scheduled; if it went out, say why on the board"
+  },
+  {
+   "key": "hop|caps|2026-12-27T03:00:00Z|third trailer in a row",
+   "kind": "caps",
+   "line": "post Sun 27 Dec 07:00 Dubai (scheduled, trailer, news) is outside the caps: third trailer in a row",
+   "clears": "move or replace the post if it is still scheduled; if it went out, say why on the board"
+  },
+  {
+   "key": "hop|caps|2026-12-27T03:00:00Z|trailer 6 times on Dubai day 2026-12-27 (at most 4)",
+   "kind": "caps",
+   "line": "post Sun 27 Dec 07:00 Dubai (scheduled, trailer, news) is outside the caps: trailer 6 times on Dubai day 2026-12-27 (at most 4)",
+   "clears": "move or replace the post if it is still scheduled; if it went out, say why on the board"
+  },
+  {
+   "key": "hop|caps|2026-12-27T04:00:00Z|third trailer in a row",
+   "kind": "caps",
+   "line": "post Sun 27 Dec 08:00 Dubai (scheduled, trailer, news) is outside the caps: third trailer in a row",
+   "clears": "move or replace the post if it is still scheduled; if it went out, say why on the board"
+  },
+  {
+   "key": "hop|caps|2026-12-27T04:00:00Z|trailer 7 times on Dubai day 2026-12-27 (at most 4)",
+   "kind": "caps",
+   "line": "post Sun 27 Dec 08:00 Dubai (scheduled, trailer, news) is outside the caps: trailer 7 times on Dubai day 2026-12-27 (at most 4)",
+   "clears": "move or replace the post if it is still scheduled; if it went out, say why on the board"
+  },
+  {
+   "key": "hop|caps|2026-12-27T07:00:00Z|third trailer in a row",
+   "kind": "caps",
+   "line": "post Sun 27 Dec 11:00 Dubai (scheduled, trailer, news) is outside the caps: third trailer in a row",
+   "clears": "move or replace the post if it is still scheduled; if it went out, say why on the board"
+  },
+  {
+   "key": "hop|caps|2026-12-27T07:00:00Z|trailer 8 times on Dubai day 2026-12-27 (at most 4)",
+   "kind": "caps",
+   "line": "post Sun 27 Dec 11:00 Dubai (scheduled, trailer, news) is outside the caps: trailer 8 times on Dubai day 2026-12-27 (at most 4)",
+   "clears": "move or replace the post if it is still scheduled; if it went out, say why on the board"
+  },
+  {
+   "key": "hop|publer|2026122706",
+   "kind": "publer",
+   "line": "keeper coverage stale: no Publer read in 15 min (the server sent no Publer read; server pass Sun 27 Dec 06:27 Dubai)",
+   "clears": "Production 1: check dxb-keeper.timer and /etc/dxb-keeper/publer.key on dxb-render-1 (backoffice-install keeper)"
+  },
+  {
+   "key": "serverpost|nodir|clockwork-revolution-explainer-direct",
+   "kind": "no director verdict",
+   "line": "clockwork-revolution-explainer-direct scheduled at Sun 27 Dec 03:15 Dubai with no director verdict (scheduled through the Publer connector)",
+   "clears": "nothing; the server checks passed (Mohammad, 23 Nov 2026)"
+  }
+ ],
+ "unfinished": [],
+ "orders": [],
+ "handoffs": [],
+ "digest_head": {
+  "seq": 2246,
+  "generated_at": "2026-12-27T01:52:22Z",
+  "age_min": 35
+ },
+ "scout": {
+  "from_line": null,
+  "leads": null,
+  "rejections": []
+ },
+ "verdicts": {
+  "unavailable": "no server read"
+ },
+ "next_slot": {
+  "last_post": "2026-12-27T02:00:00Z",
+  "covered_until": "2026-12-27T04:00:00Z",
+  "due_by": "2026-12-27T05:00:00Z",
+  "earliest": "2026-12-27T04:30:00Z",
+  "overdue": false,
+  "line": "next slot: due by Sun 27 Dec 09:00 Dubai (covered until 08:00); earliest 08:30 under the spacing"
+ },
+ "caps": {
+  "at": "2026-12-27T04:30:00Z",
+  "evergreen_allowed": true,
+  "evergreen_reopens": "2026-12-27T04:30:00Z",
+  "evergreen_why": [
+   "by day evergreen only fills a gap no news can fill, after a logged news search beyond the digest"
+  ],
+  "numbers_allowed": true,
+  "numbers_why": [],
+  "card_led_window": "0 of the last 5 card-led (at most 2 in 6)",
+  "card_led_allowed": true,
+  "last_templates": [
+   "trailer",
+   "trailer",
+   "trailer"
+  ]
+ },
+ "renders": [],
+ "cover_fallbacks": [
+  {
+   "story": "smt-35th-anniversary-2027-direct-r2",
+   "at": "2026-12-26T02:41Z",
+   "kind": "hook-first, best available",
+   "reason": "whole face, printed text (1.5% of the tile)"
+  }
+ ],
+ "names_to_review": [],
+ "instructions": "Production 2: execute this work order top to bottom. Clear the alarms first, then pick up what the last run left unfinished, then the orders (T0 first), then the handoffs oldest first, then the scout (fresh digest with the forced refspec; carried leads first), then fill the next slot under the caps. Report each item on the board with evidence: \"wo <generated_at> item <n>: <outcome> (evidence)\"."
+}
