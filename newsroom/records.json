@@ -17248,13 +17248,23 @@
   "forms": {
    "reel": {
     "slot": "2026-12-27T03:00:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "over 2 h past its slot 2026-12-27T03:00:00Z with no proof of publish (was: scheduled)",
-  "since": "2026-12-27T05:02:33Z",
+  "note": "reel live 2026-12-27T03:00:00Z (was: overdue)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-27T03:00:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-27T03:00:00Z",
+  "reel_at": "2026-12-27T03:00:00Z",
+  "since": "2026-12-27T03:00:00Z",
   "slot": "2026-12-27T03:00:00Z",
-  "state": "overdue"
+  "state": "published"
  },
  "2026-12-27-clockwork-revolution-explainer": {
   "forms": {
@@ -17371,13 +17381,22 @@
   "forms": {
    "reel": {
     "slot": "2026-12-27T09:30:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-27T09:30:00Z",
-  "since": "2026-12-27T08:18:10Z",
+  "note": "reel live 2026-12-27T09:30:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-27T09:40:36Z"
+   }
+  ],
+  "published_at": "2026-12-27T09:40:36Z",
+  "reel_at": "2026-12-27T09:40:36Z",
+  "since": "2026-12-27T09:30:00Z",
   "slot": "2026-12-27T09:30:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-27-january-2027-look-ahead": {
   "forms": {
