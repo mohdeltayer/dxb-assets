@@ -52,14 +52,6 @@
    "referer": "https://www.ign.com/",
    "own_trailer": true,
    "published": "2026-12-26"
-  },
-  {
-   "file": "fnl-cover.jpg",
-   "repo": "live/2026-12-27/fnl-cover.jpg",
-   "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/af80caed6928f897ec12bc4528695755d12bddc5/live/2026-12-27/fnl-cover.jpg",
-   "kind": "keyart",
-   "subject": true,
-   "note": "the official art at the end of the trailer, Sauron and the Eye"
   }
  ],
  "shots": [
@@ -103,18 +95,19 @@
   0.0
  ],
  "opener": {
+  "cover_footage": true,
   "cover_at": [
    [
-    "fnl-cover.jpg",
-    0
+    "fnl-event.mp4",
+    43.05
    ]
   ],
   "cover_fixed": true
  },
  "cover_at": [
   [
-   "fnl-cover.jpg",
-   0
+   "fnl-event.mp4",
+   43.05
   ]
  ],
  "cut_ok": [
@@ -153,7 +146,7 @@
  },
  "decision_log": {
   "new": "the Sauron boss event and the One Ring, starting 31 December",
-  "cover": "b: the official art at the end of the new trailer (Sauron and the Eye), frame at 43 s",
+  "cover": "b: the official art at the end of the new trailer (Sauron and the Eye), frame at 43.05 s",
   "sound": "the trailer's own",
   "shot": "one uncut stretch"
  },
@@ -171,24 +164,8 @@
   "why_now": "Fortnite posted the collaboration trailer and its start date on 26 December, after the shop teaser without a date on 25 December",
   "what_it_means_here": "players can fight the Sauron boss from 31 December; prices of the shop items and the end date are not announced"
  },
- "spoken": "المهمة هزيمة الزعيم Sauron للحصول على الخاتم الأوحد. وينضم Gandalf وأبطال آخرون من Middle-earth إلى متجر اللعبة، ويظهر Gollum أيضًا. يبدأ التعاون يوم 31 ديسمبر، بحسب Nintendo Life.",
- "text_fit": {
-  "fitted": true,
-  "result": "fallback"
- },
- "stations": {
-  "text_fit": {
-   "result": "fallback",
-   "at": "2026-12-27T03:22:18Z",
-   "what": "fallback: the fit left a line empty; the lines kept as written"
-  }
- },
- "stations_log": [
-  {
-   "result": "fallback",
-   "at": "2026-12-27T03:22:18Z",
-   "what": "fallback: the fit left a line empty; the lines kept as written",
-   "station": "text_fit"
-  }
- ]
+ "rerender": {
+  "reason": "broken_video",
+  "note": "run 1 failed: the cover still replaced the trailer shot and was read as the sound track; the still is removed and the cover is a trailer frame"
+ }
 }
