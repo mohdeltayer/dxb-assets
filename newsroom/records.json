@@ -16226,14 +16226,14 @@
    },
    "reel": {
     "slot": "2026-12-27T05:30:00Z",
-    "state": "scheduled"
+    "state": "published"
    },
    "story": {
     "slot": null,
     "state": "published"
    }
   },
-  "note": "story live 2026-12-27T05:42:44Z; Reel owed (was: scheduled)",
+  "note": "reel live 2026-12-27T06:30:31Z (was: quick_out)",
   "published": [
    {
     "kind": "quick",
@@ -16241,16 +16241,21 @@
     "via": "buffer"
    },
    {
+    "kind": "reel",
+    "published_at": "2026-12-27T06:30:31Z"
+   },
+   {
     "kind": "story",
-    "published_at": "2026-12-27T05:42:44Z"
+    "published_at": "2026-12-27T06:34:38Z"
    }
   ],
   "published_at": "2026-12-27T02:30:26Z",
   "quick_at": "2026-12-27T02:30:26Z",
-  "since": "2026-12-27T05:42:44Z",
+  "reel_at": "2026-12-27T06:30:31Z",
+  "since": "2026-12-27T06:30:31Z",
   "slot": "2026-12-27T05:30:00Z",
-  "state": "quick_out",
-  "story_at": "2026-12-27T05:42:44Z"
+  "state": "published",
+  "story_at": "2026-12-27T06:34:38Z"
  },
  "2026-12-26-games-industry-layoffs-2026-asgc": {
   "commission": "quick",
@@ -17263,14 +17268,18 @@
     "slot": "2026-12-27T10:40:00+04:00",
     "state": "scheduled"
    },
+   "reel": {
+    "slot": "2026-12-27T07:30:00Z",
+    "state": "scheduled"
+   },
    "story": {
     "slot": "2026-12-27T10:40:00+04:00",
     "state": "scheduled"
    }
   },
-  "note": "story scheduled for 2026-12-27T10:40:00+04:00",
-  "since": "2026-12-27T06:15:19Z",
-  "slot": "2026-12-27T10:40:00+04:00",
+  "note": "reel scheduled for 2026-12-27T07:30:00Z",
+  "since": "2026-12-27T06:36:40Z",
+  "slot": "2026-12-27T07:30:00Z",
   "state": "scheduled"
  },
  "2026-12-27-january-2027-look-ahead": {
