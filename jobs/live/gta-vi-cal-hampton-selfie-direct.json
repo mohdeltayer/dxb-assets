@@ -129,34 +129,10 @@
  "lines": [
   [
    0,
-   0,
-   [
-    [
-     "بوبي موينيهان هو مؤدي\nشخصية Cal Hampton.",
-     {
-      "size": 44
-     }
-    ]
-   ]
-  ],
-  [
-   1,
-   1,
-   [
-    [
-     "نشر سيلفي ببدلة التقاط الحركة\nليلة صدور اللعبة،",
-     {
-      "size": 44
-     }
-    ]
-   ]
-  ],
-  [
-   2,
    2,
    [
     [
-     "ويقول إنه طُلب منه حذفها\nبعد خمس دقائق.",
+     "بوبي موينيهان هو مؤدي شخصية Cal Hampton.\nنشر سيلفي ببدلة التقاط الحركة ليلة صدور اللعبة،\nويقول إنه طُلب منه حذفها بعد خمس دقائق.",
      {
       "size": 44
      }
@@ -246,5 +222,24 @@
  "rerender": {
   "reason": "job format",
   "note": "the server split the first sentence across two screens; four self-contained lines, one per shot"
- }
+ },
+ "text_fit": {
+  "fitted": true,
+  "result": "fixed"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fixed",
+   "at": "2026-12-27T23:29:24Z",
+   "what": "lines 1-4: reading time: two whole clauses share one line; lines 1-4: reading time: a line is still short of its shots; the render lengthens the shot under it"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fixed",
+   "at": "2026-12-27T23:29:24Z",
+   "what": "lines 1-4: reading time: two whole clauses share one line; lines 1-4: reading time: a line is still short of its shots; the render lengthens the shot under it",
+   "station": "text_fit"
+  }
+ ]
 }
