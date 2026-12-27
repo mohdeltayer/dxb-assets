@@ -1,6 +1,6 @@
 {
  "story": "2026-12-27-nikke-pc-launcher-domain-fixed",
- "state": "sent_back",
+ "state": "approved",
  "rounds": [
   {
    "at": "2026-12-27T10:12:23Z",
@@ -41,7 +41,23 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-27T10:12:44Z",
+   "by": "helper-nikke2",
+   "hash_read": "9d4731025aa57e87f9436f8a91d97999535ab04c0756878b2310aa4a8c5cb241",
+   "claims": 5,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
- "event": "other"
+ "event": "other",
+ "approval": {
+  "id": "ce-9d4731025aa5",
+  "hash": "9d4731025aa57e87f9436f8a91d97999535ab04c0756878b2310aa4a8c5cb241",
+  "at": "2026-12-27T10:12:44Z",
+  "by": "helper-nikke2",
+  "round": 2
+ }
 }
