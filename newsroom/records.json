@@ -16895,13 +16895,22 @@
   "forms": {
    "reel": {
     "slot": "2026-12-27T07:00:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-27T07:00:00Z",
-  "since": "2026-12-26T18:18:17Z",
+  "note": "reel live 2026-12-27T07:00:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-27T07:42:38Z"
+   }
+  ],
+  "published_at": "2026-12-27T07:42:38Z",
+  "reel_at": "2026-12-27T07:42:38Z",
+  "since": "2026-12-27T07:00:00Z",
   "slot": "2026-12-27T07:00:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-26-steam-deck-sales-estimate-2026": {
   "commission": "quick",
@@ -17319,6 +17328,18 @@
   "state": "quick_out",
   "story_at": "2026-12-27T06:40:07Z"
  },
+ "2026-12-27-hades-2-explainer": {
+  "forms": {
+   "reel": {
+    "slot": "2026-12-27T09:30:00Z",
+    "state": "scheduled"
+   }
+  },
+  "note": "reel scheduled for 2026-12-27T09:30:00Z",
+  "since": "2026-12-27T07:42:31Z",
+  "slot": "2026-12-27T09:30:00Z",
+  "state": "scheduled"
+ },
  "2026-12-27-january-2027-look-ahead": {
   "forms": {
    "reel": {
@@ -17374,7 +17395,8 @@
    },
    "reel": {
     "slot": "2026-12-27T06:00:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": "2026-12-27T08:30:00+04:00",
@@ -17382,7 +17404,7 @@
     "via": "buffer"
    }
   },
-  "note": "quick live 2026-12-27T04:30:26Z; Reel owed (was: scheduled)",
+  "note": "reel live 2026-12-27T07:30:00Z (was: quick_out)",
   "published": [
    {
     "kind": "quick",
@@ -17393,13 +17415,18 @@
     "kind": "story",
     "published_at": "2026-12-27T04:30:26Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-27T07:42:38Z"
    }
   ],
   "published_at": "2026-12-27T04:30:26Z",
   "quick_at": "2026-12-27T04:30:26Z",
-  "since": "2026-12-27T04:30:26Z",
+  "reel_at": "2026-12-27T07:42:38Z",
+  "since": "2026-12-27T07:30:00Z",
   "slot": "2026-12-27T06:00:00Z",
-  "state": "quick_out",
+  "state": "published",
   "story_at": "2026-12-27T04:30:26Z"
  },
  "vampire-party": {
