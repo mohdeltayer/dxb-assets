@@ -18037,13 +18037,22 @@
   "forms": {
    "reel": {
     "slot": "2026-12-27T23:45:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-27T23:45:00Z (was: building)",
-  "since": "2026-12-27T22:48:32Z",
+  "note": "reel live 2026-12-27T23:45:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-27T23:46:51Z"
+   }
+  ],
+  "published_at": "2026-12-27T23:46:51Z",
+  "reel_at": "2026-12-27T23:46:51Z",
+  "since": "2026-12-27T23:45:00Z",
   "slot": "2026-12-27T23:45:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "vampire-party": {
   "forms": {
