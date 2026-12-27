@@ -17469,13 +17469,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-27T15:50:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-27T15:50:00+04:00 (was: building)",
-  "since": "2026-12-27T11:42:09Z",
+  "note": "quick live 2026-12-27T11:50:04Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-27T11:50:04Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-27T11:50:04Z",
+  "quick_at": "2026-12-27T11:50:04Z",
+  "since": "2026-12-27T11:50:04Z",
   "slot": "2026-12-27T15:50:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-27-january-2027-look-ahead": {
   "forms": {
@@ -17491,8 +17501,16 @@
  },
  "2026-12-27-nagoshi-first-appearance-gang-of-dragon-alpha": {
   "commission": "quick",
-  "since": "2026-12-27T12:09:58Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-27T16:40:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-27T16:40:00+04:00 (was: building)",
+  "since": "2026-12-27T12:12:43Z",
+  "slot": "2026-12-27T16:40:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-27-nikke-pc-launcher-domain-fixed": {
   "commission": "quick",
