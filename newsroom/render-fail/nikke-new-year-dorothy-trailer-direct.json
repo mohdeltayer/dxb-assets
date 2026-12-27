@@ -1,14 +1,26 @@
 {
  "job": "nikke-new-year-dorothy-trailer-direct",
- "at": "2026-12-27T19:50:36Z",
- "run": "52162028440",
+ "at": "2026-12-27T20:18:47Z",
+ "run": "52165533159",
  "verdict": "fail",
  "findings": [
   {
    "check": "render",
-   "detail": "ValueError: not enough values to unpack (expected 4, got 3)"
+   "detail": "Error initializing complex filters: Invalid argument"
+  },
+  {
+   "check": "render",
+   "detail": "subprocess.run(['ffmpeg', '-nostdin', '-y', '-v', 'error', '-i', body, '-ss', str(start), '-t', f'{end:.3f}', '-i', src,"
+  },
+  {
+   "check": "render",
+   "detail": "raise CalledProcessError(retcode, process.args,"
+  },
+  {
+   "check": "render",
+   "detail": "subprocess.CalledProcessError: Command '['ffmpeg', '-nostdin', '-y', '-v', 'error', '-i', '/tmp/reel-zpdy77bb/body.mkv', '-ss', '0.0', '-t', '36.600', '-i', '/home/runner/actions-runner/_work/_temp/uploads/nikke-dorothy-cover.jpg', '-filter_complex', '[1:a]aformat=sample_rates=48000:channel_layouts=stereo,afade=t=in:d=0.3[a]', '-map', '0:v', '-map', '[a]', '-c:v', 'copy', '-c:a', 'pcm_s16le', '-t'"
   }
  ],
  "quick_only": false,
- "reason": "ValueError: not enough values to unpack (expected 4, got 3)"
+ "reason": "Error initializing complex filters: Invalid argument; subprocess.run(['ffmpeg', '-nostdin', '-y', '-v', 'error', '-i', body, '-ss', str(start), '-t', f'{end:.3f}', '-i', src,; raise CalledProcessError(retcode, process.args,; subprocess.CalledProcessError: Command '['ffmpeg', '-nostdin', '-y', '-v', 'error', '-i', '/tmp/reel-zpdy77bb/body.mkv', '-ss', '0.0', '-t', '36.600', '-i', '/home/runner/acti"
 }
