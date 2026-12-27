@@ -110,22 +110,10 @@
  "lines": [
   [
    0,
-   2,
-   [
-    [
-     "مرّ أكثر من عامين على تأسيس فريقه،\nويريد أن يعلن شيئًا أوضح قريبًا.",
-     {
-      "size": 40
-     }
-    ]
-   ]
-  ],
-  [
-   3,
    5,
    [
     [
-     "ويقول إن تطوير لعبة الأكشن يسير جيدًا،\nوإن شخصياتها بدأت تنبض بالحياة.",
+     "مرّ أكثر من عامين على تأسيس فريقه، ويريد أن يعلن\nشيئًا أوضح قريبًا. ويقول إن تطوير لعبة الأكشن\nيسير جيدًا، وإن شخصياتها بدأت تنبض بالحياة.",
      {
       "size": 40
      }
@@ -145,7 +133,7 @@
   ]
  ],
  "spoken": "مرّ أكثر من عامين على تأسيس فريقه، ويريد أن يعلن شيئًا أوضح قريبًا. ويقول إن تطوير لعبة الأكشن يسير جيدًا، وإن شخصياتها بدأت تنبض بالحياة.",
- "headline": "إيتسونو يأمل أن يعلن\nلعبته الجديدة قريبًا",
+ "headline": "لعبة Devil May Cry\nإيتسونو يأمل أن يعلن\nلعبته الجديدة قريبًا",
  "label": "حوار",
  "chip": "حوار",
  "game": "Devil May Cry",
@@ -160,9 +148,8 @@
  "genre": [
   "action"
  ],
- "hook": "لعبة إيتسونو الجديدة\nتسير جيدًا",
- "hook_short": "لعبة إيتسونو الجديدة\nتسير جيدًا",
- "opener_hook": "لعبة إيتسونو الجديدة\nتسير جيدًا",
+ "hook": "إيتسونو يأمل أن يعلن\nلعبته الجديدة قريبًا",
+ "opener_hook": "إيتسونو يأمل أن يعلن\nلعبته الجديدة قريبًا",
  "hook_first": {
   "block": "لعبة إيتسونو الجديدة",
   "line": "مخرج Devil May Cry السابق"
@@ -191,27 +178,7 @@
    0
   ]
  ],
- "subject_person": {
-  "name": "هيدياكي إيتسونو",
-  "role": "المخرج السابق لـDevil May Cry",
-  "photo_source": "LightSpeed Studios press release, 12 Nov 2024 (PR Newswire Asia)"
- },
- "person": [
-  [
-   "itsuno-lightspeed.jpg",
-   "هيدياكي إيتسونو",
-   "المخرج السابق لـDevil May Cry",
-   0.0,
-   3.0,
-   {
-    "focus": [
-     0.48,
-     0.2
-    ],
-    "credit": "الصورة: LightSpeed Studios"
-   }
-  ]
- ],
+ "subject_person": null,
  "certainty": "reported",
  "game_footage": false,
  "bed_reason": "a developer interview over an older game's trailer; our bed",
@@ -295,5 +262,27 @@
   "names match names-ar": "yes",
   "release verbs and house rules": "yes: no em dash, Western digits",
   "nothing graphic": "yes: looked at the chosen frames"
- }
+ },
+ "person_fix": [
+  "no name in the story for «هيدياكي إيتسونو»: plate dropped, the line carries the role"
+ ],
+ "text_fit": {
+  "fitted": true,
+  "result": "fixed"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fixed",
+   "at": "2026-12-27T15:25:38Z",
+   "what": "lines 1-2: reading time: two whole clauses share one line; cover hook: no complete short form; the plain headline is the hook"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fixed",
+   "at": "2026-12-27T15:25:38Z",
+   "what": "lines 1-2: reading time: two whole clauses share one line; cover hook: no complete short form; the plain headline is the hook",
+   "station": "text_fit"
+  }
+ ]
 }
