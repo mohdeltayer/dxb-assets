@@ -439427,5 +439427,114 @@
   "sound": "bed:neon (base game footage under an event story: our bed)",
   "footage": true,
   "upload_secs": 4.0
+ },
+ {
+  "name": "gta-vi-cal-hampton-selfie-direct-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-27T23:23Z",
+  "stages": {
+   "checks": 1.2,
+   "montage": 8.6,
+   "text": 22.7,
+   "audio": 0.4,
+   "outro": 6.6
+  },
+  "total": 39.5,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-27T23:23Z",
+  "finished_at": "2026-12-27T23:23Z",
+  "render_min": 0.66,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "gta-vi-cal-hampton-1.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 1,
+    "file": "gta-vi-cal-hampton-2.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 2,
+    "file": "gta-vi-cal-hampton-3.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 3,
+    "file": "gta-vi-cal-hampton-4.jpg",
+    "still": true,
+    "zoom": 1.78
+   }
+  ],
+  "source_summary": {
+   "min_height": null,
+   "max_zoom": 1.78,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": null,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "hook-first (official still: gta-vi-cal-hampton-2.jpg)",
+  "cover_rung": "hook-first: official art",
+  "cover_art": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/2867832ad504019a62e4aac684939a293801b5d9/live/2026-12-28/gta-vi-cal-hampton-2.jpg",
+  "cover_rule4": "hook-first checks: whole face",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -18.6,
+   "input_tp": -6.21,
+   "gain_db": 4.6,
+   "target": -14.0,
+   "card_untouched_from": 18.2,
+   "result": "fixed",
+   "what": "body -18.6 LUFS, -6.2 dBTP: one gain of +4.60 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 62.7,
+   "still_share": 0.762,
+   "longest_still": 3.6,
+   "cuts_per_10s": 0.55,
+   "held_under_text": 0.11,
+   "secs": 18.1,
+   "storybook": false,
+   "mode": "report-only",
+   "over": true
+  },
+  "pipeline": {
+   "fetch": 1.6,
+   "shots": 0.3,
+   "checks": 4.2,
+   "render": 86.0,
+   "after": 8.4
+  },
+  "softgate": {
+   "warnings": 3,
+   "ladder": []
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 101,
+  "queue_wait_secs": 2,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1173,
+  "peak_mem_mb": 2259,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 114159,
+  "peak_disk_mb": 114774,
+  "min_disk_free_mb": 131333,
+  "setup_min": 0.13,
+  "story": "gta-vi-cal-hampton-selfie-direct",
+  "job_sha": "ac38925a323e162a84d98a0f85f77874276058ae",
+  "dispatches": 1,
+  "sound": "bed:neon_c (stills only: our bed)",
+  "footage": false
  }
 ]
