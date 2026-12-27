@@ -17312,14 +17312,15 @@
    },
    "reel": {
     "slot": "2026-12-27T07:30:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": "2026-12-27T10:40:00+04:00",
     "state": "published"
    }
   },
-  "note": "quick live 2026-12-27T06:40:09Z; Reel owed (was: scheduled)",
+  "note": "reel live 2026-12-27T08:40:12Z (was: quick_out)",
   "published": [
    {
     "kind": "story",
@@ -17328,13 +17329,18 @@
    {
     "kind": "quick",
     "published_at": "2026-12-27T06:40:09Z"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-27T08:51:24Z"
    }
   ],
   "published_at": "2026-12-27T06:40:07Z",
   "quick_at": "2026-12-27T06:40:09Z",
-  "since": "2026-12-27T06:40:09Z",
+  "reel_at": "2026-12-27T08:51:24Z",
+  "since": "2026-12-27T08:40:12Z",
   "slot": "2026-12-27T07:30:00Z",
-  "state": "quick_out",
+  "state": "published",
   "story_at": "2026-12-27T06:40:07Z"
  },
  "2026-12-27-fc-27-explainer": {
@@ -17347,6 +17353,18 @@
   "note": "reel scheduled for 2026-12-27T10:30:00Z",
   "since": "2026-12-27T08:47:41Z",
   "slot": "2026-12-27T10:30:00Z",
+  "state": "scheduled"
+ },
+ "2026-12-27-forza-horizon-6-explainer": {
+  "forms": {
+   "reel": {
+    "slot": "2026-12-27T11:30:00Z",
+    "state": "scheduled"
+   }
+  },
+  "note": "reel scheduled for 2026-12-27T11:30:00Z",
+  "since": "2026-12-27T08:50:54Z",
+  "slot": "2026-12-27T11:30:00Z",
   "state": "scheduled"
  },
  "2026-12-27-hades-2-explainer": {
