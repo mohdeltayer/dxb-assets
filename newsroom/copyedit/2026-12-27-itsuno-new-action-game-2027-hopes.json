@@ -19,14 +19,51 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-27T15:24:01Z",
+   "by": "helper-itsuno-1",
+   "hash_read": "19f76fccda697c0123bf5208bf43ff76007ff693ef459e641613fb0c3d6ebd84",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "opener_hook",
+     "text": "لعبة إيتسونو\nالجديدة قريبًا؟",
+     "why": "Reads as 'Itsuno's new game coming soon?', which suggests the game itself (its release) may be near. The source only says he hopes to announce it; no release timing is given. The hook should be about the announcement."
+    },
+    {
+     "kind": "meaning",
+     "field": "hook",
+     "text": "لعبة إيتسونو\nالجديدة قريبًا؟",
+     "why": "Same as opener_hook: 'soon' is attached to the game, not to its announcement."
+    },
+    {
+     "kind": "meaning",
+     "field": "hook_short",
+     "text": "لعبة إيتسونو\nالجديدة قريبًا؟",
+     "why": "Same as opener_hook: 'soon' is attached to the game, not to its announcement."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-27T15:24:41Z",
+   "by": "helper-itsuno-2",
+   "hash_read": "bf85d4767b98952d9024fbb427023f12dd9609f3b8d3759d24acb0fe1dee894d",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
+ "event": "interview",
  "approval": {
-  "id": "ce-697a2686341f",
-  "hash": "697a2686341ff72fd0469688ba939d57e830aecc39b87756e5c2320e075dccca",
-  "at": "2026-12-27T15:16:07Z",
-  "by": "copy-reader-3",
-  "round": 2
- },
- "event": "interview"
+  "id": "ce-bf85d4767b98",
+  "hash": "bf85d4767b98952d9024fbb427023f12dd9609f3b8d3759d24acb0fe1dee894d",
+  "at": "2026-12-27T15:24:41Z",
+  "by": "helper-itsuno-2",
+  "round": 4
+ }
 }
