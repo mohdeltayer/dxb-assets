@@ -21,8 +21,8 @@
  "certainty": "ours",
  "date": "2026-12-27",
  "theme": "cold",
- "jingle": "neon_c",
- "sound": "neon_c",
+ "jingle": "neon",
+ "sound": "neon",
  "name": "ananta-explainer-direct",
  "story": "2026-12-27-ananta-explainer",
  "footage_source": "https://store.steampowered.com/app/4814120/",
@@ -126,7 +126,7 @@
   [
    "ananta-overview.mp4",
    147.65,
-   2.5,
+   2.75,
    [
     [
      0.0,
@@ -137,7 +137,7 @@
   [
    "ananta-overview.mp4",
    150.35,
-   2.7,
+   2.45,
    [
     [
      0.0,
@@ -382,5 +382,53 @@
  "hook_first": {
   "block": "لعبة ANANTA",
   "line": "تصدر مجانية يوم 15 يناير"
+ },
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "stations": {
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-27T00:26:32Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-27T00:26:33Z"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "pass",
+   "at": "2026-12-27T00:26:32Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-27T00:26:33Z",
+   "station": "assets"
+  }
+ ],
+ "distinct_pictures": 0,
+ "freshness": {
+  "assets": [
+   {
+    "file": "ananta-overview.mp4",
+    "kind": "video",
+    "date": "2026-12-09",
+    "how": "dated url"
+   },
+   {
+    "file": "ananta-cover.jpg",
+    "kind": "keyart",
+    "date": null,
+    "how": "unknown"
+   }
+  ],
+  "latest_release": null,
+  "actions": [],
+  "secs": 0.0
  }
 }
