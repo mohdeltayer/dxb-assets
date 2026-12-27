@@ -30,6 +30,12 @@ OPEN here and stays in your task text until the next version.
 Mohammad edits this list. The weekly releases Reels replace the small single posts of the kind "this game launches on
 Tuesday". [22 Dec]
 
+**Release previews** [26 Dec, card adv-20261226-to-p2-quick-release-previews-cadence]: an item that only says a game is due next
+year or next month, with nothing newly announced, is not a single and not a Reel request. Keep it for the monthly look-ahead or
+the Sunday weekly list, and name the reason: "held for the monthly look-ahead" or "held for the weekly list". A big game due next
+year may go to the Reel desk as a spotlight, at most one a day. A newly announced date, a delay, a trailer and out now are
+news as before. Small date items still go in the «مواعيد الإصدارات» bundle.
+
 **Bundles**, only from what is left: truly small items (a minor launch, a patch, merchandise, a sale, a maintenance
 notice). They wait in the tray and go out grouped by theme, one picture card per item in one post [task text].
 **OPEN:** the task text does not post merchandise.

@@ -109,6 +109,14 @@ fresh stories, held ones, then two ahead.
   support come from the store page or the publisher. A date that cannot be confirmed is left out. They are reserved places.
   Built ahead on Saturday, from official footage or art only. The opening names the week and the platform.
   Only the first set (27 Dec) needs a card to Mohammad. [24 Dec]
+- **Release previews are not daily** [26 Dec, card adv-20261226-to-p2-reel-release-previews-cadence]:
+  1. No daily Reel on "what is coming next year" or "next month", and no Reel built only on "this game is due in 2027" when
+     nothing new was announced.
+  2. Spotlight: one big game due next year, on its own: what it is, platforms, window, what is not confirmed. Big games only,
+     at most one a day, never two in a row.
+  3. Monthly look-ahead: in the last days of each month, one piece on what releases next month. The first, January 2027, posts
+     between 29 and 31 Dec.
+  4. Real news is not affected: a new date, a delay, a trailer or an out-now story goes out when it lands, under its own label.
 - **Famitsu's weekly chart**, Thursdays: scheduled as soon as the copy edit and the viewing pass. No risk card and no
   30 minutes when its sales figures are the only flag. Famitsu named, the week's dates stated, the figures as
   printed. Any other sales story follows the risk check. [24 Dec] It is exempt from the spacing rule. [26 Nov and 3 Dec]
