@@ -51,7 +51,7 @@
   [
    "wa2ve-trailer.mp4",
    42.0,
-   1.14,
+   22.0,
    0.5
   ]
  ],
@@ -109,20 +109,20 @@
   "WHITE ALBUM2",
   "WHITE ALBUM2 Visual Enhanced"
  ],
- "out": "cards/2026-12/white-album2-visual-enhanced-trailer-direct-reel-v3.mp4",
+ "out": "cards/2026-12/white-album2-visual-enhanced-trailer-direct-reel-v4.mp4",
  "sound": "launch",
  "cut_ok": [
   [
    "wa2ve-trailer.mp4",
-   89.0,
-   "one uncut stretch of the official trailer; its own scene cuts are part of it"
+   42.0,
+   "one uncut stretch of the trailer; its own scene cuts are part of it"
   ]
  ],
  "letterbox_ok": [
   [
    "wa2ve-trailer.mp4",
-   89.0,
-   "one uncut stretch of the official trailer; its own scene cuts are part of it"
+   42.0,
+   "one uncut stretch of the trailer; its own scene cuts are part of it"
   ]
  ],
  "certainty": "confirmed",
@@ -134,8 +134,8 @@
  "frame_ok": [
   [
    "wa2ve-trailer.mp4",
-   89.0,
-   "showcase layout shows the whole frame"
+   42.0,
+   "one uncut stretch of the trailer; its own scene cuts are part of it"
   ]
  ],
  "reel_check": {
@@ -157,45 +157,8 @@
  "pace_reason": "one uncut stretch of the official trailer (step 5B): only the source line under it",
  "rerender": {
   "reason": "layout",
-  "note": "v2 body showed plain ground: white logo and date cards; new stretch 42 to 64 s holds no white card"
+  "note": "v3 was cut to under 3 s by the scene-cut guard; waivers for the one uncut stretch"
  },
- "text_fit": {
-  "fitted": true,
-  "result": "fallback"
- },
- "stations": {
-  "text_fit": {
-   "result": "fallback",
-   "at": "2026-12-27T20:33:12Z",
-   "what": "fallback: the fit left a line empty; the lines kept as written"
-  },
-  "sound": {
-   "result": "pass",
-   "at": "2026-12-27T20:33:14Z"
-  },
-  "assets": {
-   "result": "pass",
-   "at": "2026-12-27T20:33:14Z"
-  }
- },
- "stations_log": [
-  {
-   "result": "fallback",
-   "at": "2026-12-27T20:33:12Z",
-   "what": "fallback: the fit left a line empty; the lines kept as written",
-   "station": "text_fit"
-  },
-  {
-   "result": "pass",
-   "at": "2026-12-27T20:33:14Z",
-   "station": "sound"
-  },
-  {
-   "result": "pass",
-   "at": "2026-12-27T20:33:14Z",
-   "station": "assets"
-  }
- ],
  "sound_station": [
   {
    "result": "pass",
@@ -221,5 +184,31 @@
   "latest_release": "2027-03-24",
   "actions": [],
   "secs": 1.8
- }
+ },
+ "drift_ok": [
+  [
+   "wa2ve-trailer.mp4",
+   42.0,
+   "one uncut stretch of the trailer; its own scene cuts are part of it"
+  ]
+ ],
+ "text_fit": {
+  "fitted": true,
+  "result": "fallback"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fallback",
+   "at": "2026-12-27T20:41:45Z",
+   "what": "fallback: the fit left a line empty; the lines kept as written"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fallback",
+   "at": "2026-12-27T20:41:45Z",
+   "what": "fallback: the fit left a line empty; the lines kept as written",
+   "station": "text_fit"
+  }
+ ]
 }
