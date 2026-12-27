@@ -8,8 +8,8 @@
  "skin": "house",
  "cut": false,
  "track": "bed",
- "jingle": "neon",
- "sound": "neon",
+ "jingle": "neon_c",
+ "sound": "neon_c",
  "layout": "showcase",
  "showcase_bg": "blur",
  "showcase_fit": "full",
@@ -98,7 +98,7 @@
   ],
   [
    "fm-p6-teaser.mp4",
-   30.54,
+   33.54,
    2.8,
    [
     [
@@ -109,7 +109,7 @@
   ],
   [
    "fm-ff7rv.mp4",
-   22.0,
+   24.0,
    2.8,
    [
     [
@@ -121,7 +121,7 @@
   [
    "fm-ff7rv.mp4",
    37.0,
-   2.8,
+   1.56,
    [
     [
      0.0,
@@ -242,5 +242,74 @@
  "hook_names": [
   "Pokémon",
   "784"
- ]
+ ],
+ "sound_station": [
+  {
+   "rule": "F1",
+   "result": "pass",
+   "what": "numbers Reel on our bed"
+  }
+ ],
+ "stations": {
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-27T06:21:08Z",
+   "what": "F1 numbers Reel on our bed"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-27T06:21:08Z"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "pass",
+   "at": "2026-12-27T06:21:08Z",
+   "what": "F1 numbers Reel on our bed",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-27T06:21:08Z",
+   "station": "assets"
+  }
+ ],
+ "distinct_pictures": 2,
+ "freshness": {
+  "assets": [
+   {
+    "file": "pokemon-winds-waves-beta-leak-direct-s07.jpg",
+    "kind": "image",
+    "date": "2026-11-12",
+    "how": "last-modified"
+   },
+   {
+    "file": "pokemon-winds-waves-beta-leak-direct-s01.jpg",
+    "kind": "image",
+    "date": "2026-11-12",
+    "how": "last-modified"
+   },
+   {
+    "file": "fm-p6-teaser.mp4",
+    "kind": "video",
+    "date": "2020-03-14",
+    "how": "steam upload stamp"
+   },
+   {
+    "file": "fm-ff7rv.mp4",
+    "kind": "video",
+    "date": "2026-12-23",
+    "how": "dated url"
+   },
+   {
+    "file": "pokemon-winds-waves-beta-leak-direct-cover.jpg",
+    "kind": "keyart",
+    "date": null,
+    "how": "unknown"
+   }
+  ],
+  "latest_release": null,
+  "actions": [],
+  "secs": 0.6
+ }
 }
