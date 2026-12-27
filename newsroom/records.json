@@ -17911,7 +17911,7 @@
   "forms": {
    "quick": {
     "slot": "2026-12-27T23:25:00+04:00",
-    "state": "scheduled"
+    "state": "published"
    },
    "reel": {
     "slot": "2026-12-27T21:30:00Z",
@@ -17919,13 +17919,26 @@
    },
    "story": {
     "slot": null,
-    "state": "scheduled"
+    "state": "published"
    }
   },
-  "note": "reel scheduled for 2026-12-27T21:30:00Z",
-  "since": "2026-12-27T19:56:19Z",
+  "note": "quick live 2026-12-27T19:25:03Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-27T19:25:03Z"
+   },
+   {
+    "kind": "story",
+    "published_at": "2026-12-27T19:25:09Z"
+   }
+  ],
+  "published_at": "2026-12-27T19:25:03Z",
+  "quick_at": "2026-12-27T19:25:03Z",
+  "since": "2026-12-27T19:25:03Z",
   "slot": "2026-12-27T21:30:00Z",
-  "state": "scheduled"
+  "state": "published",
+  "story_at": "2026-12-27T19:25:09Z"
  },
  "2026-12-27-yugioh-tag-force-gx-why-third-game": {
   "commission": "reel",
