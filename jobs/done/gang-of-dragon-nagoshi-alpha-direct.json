@@ -16,11 +16,11 @@
  "story_blocks": true,
  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
  "max_zoom": 2.0,
- "kind_news": "interview",
+ "kind_news": "news",
  "name": "gang-of-dragon-nagoshi-alpha-direct",
  "story": "2026-12-27-nagoshi-first-appearance-gang-of-dragon-alpha",
  "footage_source": "https://store.steampowered.com/app/4146000/",
- "out": "cards/2026-12/gang-of-dragon-nagoshi-alpha-direct-reel-v1.mp4",
+ "out": "cards/2026-12/gang-of-dragon-nagoshi-alpha-direct-reel-v2.mp4",
  "footage": [
   {
    "file": "gang-of-dragon-teaser.mp4",
@@ -158,17 +158,18 @@
  "opener": {
   "auto": true,
   "cover_fixed": true,
+  "cover_footage": true,
   "cover_at": [
    [
     "gang-of-dragon-cover.jpg",
-    0
+    0.0
    ]
   ]
  },
  "cover_at": [
   [
    "gang-of-dragon-cover.jpg",
-   0
+   0.0
   ]
  ],
  "bed_reason": "interview news: the teaser's dialogue and music would break across short shots, so our bed is used",
@@ -188,10 +189,6 @@
   "cover": "(b) frame of the official teaser: the lead character, face whole",
   "beats": "what he said; first video appearance since the studio news"
  },
- "hook_first": {
-  "block": "لعبة GANG OF DRAGON",
-  "line": "بلغت مرحلة ألفا تقريبًا"
- },
  "subject_person": "Toshihiro Nagoshi",
  "person_photo": "none",
  "searched": [
@@ -199,23 +196,5 @@
   "Wikimedia Commons API: the read was refused with a rate limit (429) on 27 Dec",
   "Famitsu article: the only picture source there is the outlet's own stream, not ours to use"
  ],
- "text_fit": {
-  "fitted": true,
-  "result": "fixed"
- },
- "stations": {
-  "text_fit": {
-   "result": "fixed",
-   "at": "2026-12-27T12:44:55Z",
-   "what": "cover hook: hook_short «GANG OF DRAGON كانت قريبة من ألفا» (shortened by rule; the hook is drawn first when it fits)"
-  }
- },
- "stations_log": [
-  {
-   "result": "fixed",
-   "at": "2026-12-27T12:44:55Z",
-   "what": "cover hook: hook_short «GANG OF DRAGON كانت قريبة من ألفا» (shortened by rule; the hook is drawn first when it fits)",
-   "station": "text_fit"
-  }
- ]
+ "opener_hook": "GANG OF DRAGON كانت قريبة من ألفا"
 }
