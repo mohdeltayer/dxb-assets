@@ -1,0 +1,54 @@
+{
+ "story": "2026-12-27-nagoshi-first-appearance-gang-of-dragon-alpha",
+ "state": "sent_back",
+ "rounds": [
+  {
+   "at": "2026-12-27T13:08:01Z",
+   "by": "a97da51c1188b2374",
+   "file": "cards/2026-12/gang-of-dragon-nagoshi-alpha-direct-reel-v3.mp4",
+   "sha": "bb1ced082112c3bb43aee14294c1e8f23183285f6a4f6ae42413d20fe08fa286",
+   "cap_hash": "b7dfd822af90e1c676846cadf08678b3d1f2635cda5ed87137a8882b41b52f54",
+   "believes": [
+    "Nagoshi, creator of Yakuza, said GANG OF DRAGON had got close to alpha and he wished he could have finished it.",
+    "His studio was reported dissolved; he has now made his first on-camera appearance since and says he is doing well.",
+    "The pictures are from the game's teaser trailer.",
+    "From the X/Threads captions alone: new GANG OF DRAGON footage has just come out."
+   ],
+   "faults": [
+    {
+     "kind": "caption",
+     "severity": "blocking",
+     "where": "x",
+     "text": "جديد: شاهدوا لقطات GANG OF DRAGON",
+     "why": "Reads as 'New: watch footage', so a reader believes new footage was released. The news is Nagoshi's comments; the footage is the existing teaser trailer and the source reports no new footage. The caption also does not say the same thing as the Reel.",
+     "owner": "copy_edit"
+    },
+    {
+     "kind": "caption",
+     "severity": "blocking",
+     "where": "threads",
+     "text": "جديد: شاهدوا لقطات GANG OF DRAGON",
+     "why": "Same as X: presents old teaser footage as the new thing.",
+     "owner": "copy_edit"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "frame 13.0s",
+     "text": "هذا أول ظهور مرئي له منذ أنباء حل استوديوه",
+     "why": "'This' has no referent on screen: the Reel never mentions the Famitsu year-end stream, and the sentence sits over footage of the game's protagonist, who could be taken for Nagoshi despite the trailer credit."
+    },
+    {
+     "kind": "quantity",
+     "severity": "minor",
+     "where": "cover",
+     "text": "كانت قريبة من ألفا",
+     "why": "Source says it had been built to about alpha; 'close to alpha' slightly suggests it fell short of it."
+    }
+   ],
+   "result": "sent_back"
+  }
+ ]
+}
