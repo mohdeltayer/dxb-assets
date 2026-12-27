@@ -16159,7 +16159,8 @@
    },
    "reel": {
     "slot": "2026-12-27T04:30:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": "2026-12-27T07:20:00+04:00",
@@ -16178,10 +16179,15 @@
     "kind": "story",
     "published_at": "2026-12-27T03:20:08Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-27T05:42:44Z"
    }
   ],
   "published_at": "2026-12-27T03:20:02Z",
   "quick_at": "2026-12-27T03:20:02Z",
+  "reel_at": "2026-12-27T05:42:44Z",
   "since": "2026-12-27T03:20:02Z",
   "slot": "2026-12-27T04:30:00Z",
   "state": "published",
@@ -16224,28 +16230,27 @@
    },
    "story": {
     "slot": null,
-    "state": "scheduled"
+    "state": "published"
    }
   },
-  "note": "reel scheduled for 2026-12-27T05:30:00Z",
+  "note": "story live 2026-12-27T05:42:44Z; Reel owed (was: scheduled)",
   "published": [
-   {
-    "kind": "story",
-    "published_at": "2026-12-27T02:30:00Z",
-    "via": "buffer"
-   },
    {
     "kind": "quick",
     "published_at": "2026-12-27T02:30:26Z",
     "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2026-12-27T05:42:44Z"
    }
   ],
-  "published_at": "2026-12-27T02:30:00Z",
+  "published_at": "2026-12-27T02:30:26Z",
   "quick_at": "2026-12-27T02:30:26Z",
-  "since": "2026-12-27T04:26:00Z",
+  "since": "2026-12-27T05:42:44Z",
   "slot": "2026-12-27T05:30:00Z",
-  "state": "scheduled",
-  "story_at": "2026-12-27T02:30:00Z"
+  "state": "quick_out",
+  "story_at": "2026-12-27T05:42:44Z"
  },
  "2026-12-26-games-industry-layoffs-2026-asgc": {
   "commission": "quick",
@@ -17201,13 +17206,22 @@
   "forms": {
    "reel": {
     "slot": "2026-12-27T05:00:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-27T05:00:00Z",
-  "since": "2026-12-27T02:39:43Z",
+  "note": "reel live 2026-12-27T05:00:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-27T05:42:44Z"
+   }
+  ],
+  "published_at": "2026-12-27T05:42:44Z",
+  "reel_at": "2026-12-27T05:42:44Z",
+  "since": "2026-12-27T05:00:00Z",
   "slot": "2026-12-27T05:00:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-27-broken-sword-smoking-mirror-explainer": {
   "forms": {
@@ -17266,11 +17280,11 @@
   "published": [
    {
     "kind": "reel",
-    "published_at": "2026-12-27T04:34:21Z"
+    "published_at": "2026-12-27T05:42:44Z"
    }
   ],
-  "published_at": "2026-12-27T04:34:21Z",
-  "reel_at": "2026-12-27T04:34:21Z",
+  "published_at": "2026-12-27T05:42:44Z",
+  "reel_at": "2026-12-27T05:42:44Z",
   "since": "2026-12-27T04:00:00Z",
   "slot": "2026-12-27T04:00:00Z",
   "state": "published"
