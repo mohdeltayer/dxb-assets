@@ -21,6 +21,7 @@ import hashlib
 import importlib.util
 import json
 import os
+import random
 import sys
 import urllib.request
 import numpy as np
@@ -496,6 +497,107 @@ def tropical():
     return finish(render(N, BODY + 5.6, S) * 0.5), S, (3, 5, 0)
 
 
+# ---- energetic: three rock takes on distorted guitars (card adv-20261228-to-p1-energetic-mood-and-music-table) --------
+TOM_H, TOM_M, TOM_L = 50, 47, 43
+
+
+def amp(st, drive=14.0):
+    """A guitar amp and cabinet in software: more gain, then the fizz above 5 kHz and the mud below 90 Hz taken off."""
+    from pedalboard import Distortion, LowpassFilter, PeakFilter
+    return Pedalboard([HighpassFilter(90), Distortion(drive_db=drive), PeakFilter(160, gain_db=4, q=0.7),
+                       PeakFilter(3200, gain_db=-4, q=0.9), LowpassFilter(4200), LowpassFilter(4800),
+                       Compressor(threshold_db=-14, ratio=3, attack_ms=5, release_ms=120)])(st.astype(np.float32), SR)
+
+
+def power(N, t, d, root, ch, vel):
+    for n in (root, root + 7, root + 12): N.append((t, d, ch, n, vel))
+
+
+def human(N, seed, t=0.009, v=7):
+    """A player's hand: each note a few milliseconds early or late and a little harder or softer."""
+    r = random.Random(seed)
+    return [(max(0, a + r.uniform(-t, t)), d, ch, n, max(1, min(127, int(vel + r.uniform(-v, v))))) for a, d, ch, n, vel in N]
+
+
+def mix(G, R, S_g, S_r, drive, lead, S_l):
+    secs = BODY + 5.6
+    y = amp(render(G, secs, S_g), drive) * 0.34 + render(R, secs, S_r) * 0.85
+    return finish(y + amp(render(lead, secs, S_l), drive - 4) * 0.26, wet=0.10)
+
+
+ROCK_END = {0: (0, 30, 64), 9: (128, 0, 64)}, (0, 4, 1)      # the closing four notes on the distorted guitar
+
+
+def hard_rock():
+    """Hard rock, a step slower and wider: open power chords ringing, a muted riff between them, big drums, lead guitar on the four notes."""
+    S_g = {0: (0, 30, 20), 1: (0, 29, 108)}; S_l = {3: (0, 30, 64)}; S_r = {2: (0, 34, 64), 9: (128, 0, 64)}
+    beat, e, bar, bars = grid(134); s = e / 2; G = []; R = []; L = []
+    for b in range(bars):
+        at = 0.05 + b * bar; c = PROG[b % 4]; r = k(CH[c][0], 2)
+        for ch in (0, 1):
+            power(G, at, beat * 1.4, r, ch, 116)                        # the chord rings
+            for i in (3, 4, 5):                                         # muted eighths answer it
+                power(G, at + i * e, e * 0.45, r, ch, 86)
+            power(G, at + 3 * beat, e * 0.9, r + (5 if b % 2 == 0 else 7), ch, 104)
+            power(G, at + 3.5 * beat, e * 0.9, r, ch, 104)
+        for i in range(8): R.append((at + i * e, e * 0.85, 2, r - 12, 100 if i % 2 == 0 else 82))
+        for p in (0, 2, 2.5): R.append((at + p * beat, 0.1, 9, KICK, 108))
+        for p in (1, 3): R.append((at + p * beat, 0.12, 9, SNARE, 112))
+        for i in range(8): R.append((at + i * e, 0.05, 9, RIDE if b >= 4 else HAT, 64 if i % 2 == 0 else 46))
+        if b % 4 == 0: R.append((at, 0.9, 9, CRASH, 98))
+        if b % 4 == 3:
+            for q, d in enumerate((SNARE, TOM_H, TOM_M, TOM_L)): R.append((at + 3 * beat + q * e / 2, 0.08, 9, d, 96))
+    for b0 in range(2, bars, 4):
+        motif(L, 3, 0.05 + b0 * bar, beat, o=5, vel=118, hold=2.4)
+        motif(L, 3, 0.05 + b0 * bar, beat, o=4, vel=96, hold=2.4)      # doubled an octave below, as two guitars would
+    return mix(G, R, S_g, S_r, 12.0, L, S_l), *ROCK_END
+
+
+def rock_anthem():
+    """Stadium rock: one big chord a bar left to ring, a second guitar picking the chord's notes, a stomping beat, lead guitar on the four notes."""
+    S_g = {0: (0, 30, 20), 1: (0, 29, 108)}; S_l = {3: (0, 30, 64)}; S_r = {2: (0, 34, 64), 9: (128, 0, 64)}
+    beat, e, bar, bars = grid(122); G = []; R = []; L = []
+    for b in range(bars):
+        at = 0.05 + b * bar; c = PROG[b % 4]; r = k(CH[c][0], 2)
+        power(G, at, bar * 0.95, r, 0, 114)
+        power(G, at + 2.5 * beat, beat * 1.4, r, 0, 100)
+        arp = [r + 12, r + 19, r + 24, r + 19, r + 28, r + 24, r + 19, r + 24]
+        for i, n in enumerate(arp): G.append((at + i * e, e * 1.6, 1, n, 92 if i % 2 else 102))
+        for p, d in ((0, 1.4), (1.5, 0.45), (2, 1.4), (3.5, 0.45)): R.append((at + p * beat, d * beat, 2, r - 12, 102))
+        for p in (0, 1.5, 2): R.append((at + p * beat, 0.1, 9, KICK, 110))
+        for p in (1, 3): R.append((at + p * beat, 0.12, 9, SNARE, 114))
+        for i in range(4): R.append((at + i * beat, 0.05, 9, OHAT if b >= 4 and i == 3 else HAT, 66))
+        if b % 2 == 0: R.append((at, 0.9, 9, CRASH, 96))
+        if b % 4 == 3:
+            for q, d in enumerate((TOM_H, TOM_M, TOM_L, TOM_L)): R.append((at + 3 * beat + q * e / 2, 0.08, 9, d, 98))
+    for b0 in range(2, bars, 4):
+        motif(L, 3, 0.05 + b0 * bar, beat, o=5, vel=118, hold=2.6)
+    return mix(human(G, 1), human(R, 2, 0.006, 6), S_g, S_r, 12.0, human(L, 3, 0.006, 4), S_l), *ROCK_END
+
+
+def riff_rock():
+    """Riff rock: guitars and bass play one low riff together, chords punch in on the accents, a swinging shuffle on the drums, lead guitar on the four notes."""
+    S_g = {0: (0, 30, 20), 1: (0, 30, 108)}; S_l = {3: (0, 29, 64)}; S_r = {2: (0, 34, 64), 9: (128, 0, 64)}
+    beat, e, bar, bars = grid(138); G = []; R = []; L = []
+    steps = [(0, 0, 1.0), (1, 0, 0.5), (1.5, 3, 0.5), (2, 5, 1.0), (3, 3, 0.5), (3.5, 0, 0.5)]   # root, root, b3, 4, b3, root
+    for b in range(bars):
+        at = 0.05 + b * bar; c = PROG[b % 4]; r = k(CH[c][0], 2)
+        for p, iv, d in steps:
+            for ch in (0, 1): G.append((at + p * beat, d * beat * 0.9, ch, r + iv, 108)); G.append((at + p * beat, d * beat * 0.9, ch, r + iv + 12, 96))
+            R.append((at + p * beat, d * beat * 0.9, 2, r + iv - 12, 104))
+        if b % 2 == 1:
+            for ch in (0, 1): power(G, at + 3 * beat, beat * 0.9, r + 7, ch, 112)
+        for p in (0, 2, 2.5): R.append((at + p * beat, 0.1, 9, KICK, 108))
+        for p in (1, 3): R.append((at + p * beat, 0.12, 9, SNARE, 112))
+        for i in range(8): R.append((at + i * e, 0.05, 9, RIDE, 70 if i % 2 == 0 else 44))
+        if b % 4 == 0: R.append((at, 0.9, 9, CRASH, 98))
+        if b % 4 == 3:
+            for q, d in enumerate((SNARE, SNARE, TOM_M, TOM_L)): R.append((at + 3 * beat + q * e / 2, 0.08, 9, d, 96))
+    for b0 in range(2, bars, 4):
+        motif(L, 3, 0.05 + b0 * bar, beat, o=5, vel=118, hold=2.4)
+    return mix(human(G, 4), human(R, 5, 0.006, 6), S_g, S_r, 12.0, human(L, 6, 0.006, 4), S_l), *ROCK_END
+
+
 def _guitar_jingle(spanish):
     step = 0.15; dur = 3.6; ts = [0.1 + k * step for k in range(4)]; hit = ts[-1] + step; N = []
     for k, nt in enumerate(GTR_MOTIF):
@@ -523,7 +625,10 @@ MOODS = {'launch': (launch, TIGHT), 'numbers': (numbers, TIGHT), 'calm': (calm, 
          # the six candidates for the energetic mood, with the settings they were rendered with
          'rumba': (rumba, (1.0, 1.0, 1.0)), 'latin': (latin, (1.0, 1.0, 1.0)), 'piano_pop': (piano_pop, (1.0, 0.5, 1.0)),
          'adventure': (adventure, (1.0, 0.5, 1.0)), 'synth_pop': (synth_pop, (1.0, 0.5, 1.0)),
-         'tropical': (tropical, (1.0, 0.5, 1.0))}
+         'tropical': (tropical, (1.0, 0.5, 1.0)),
+         # the energetic mood he chose, 28 Dec 2026, as rendered in the takes he heard
+         **{n: (f, (1.0, 0.45, 1.0)) for n, f in (('hard_rock', hard_rock), ('rock_anthem', rock_anthem), ('riff_rock', riff_rock))}}
+ROCK = ('hard_rock', 'rock_anthem', 'riff_rock')
 ENERGETIC = None                                  # his pick goes here; None keeps today's sound for that mood
 
 
@@ -536,6 +641,8 @@ def _play(name, secs):
         got = fn()
         if isinstance(got, tuple):
             bed, setup, (lead, o, kind) = got
+            if name in ROCK:
+                return bed, lambda: amp(jingle_notes(setup, lead, o, kind), 12.0) * 0.6
             return bed, lambda: jingle_notes(setup, lead, o, kind)
         return got, lambda: _guitar_jingle(name == 'rumba')
     finally:
