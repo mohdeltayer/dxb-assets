@@ -34,8 +34,8 @@
  "chip": "موعد الإصدار",
  "certainty": "confirmed",
  "kind_news": "date",
- "jingle": "neon",
- "sound": "neon",
+ "jingle": "launch",
+ "sound": "launch",
  "headline": "تصدر Company of Heroes\nبنسختها المحسنة 11 فبراير",
  "source": "المصدر: متجر Steam",
  "date": "2026-12-28",
@@ -65,8 +65,8 @@
  "shots": [
   [
    "coh-clip.mp4",
-   0,
-   3.85,
+   2.01,
+   1.84,
    [
     [
      0.0,
@@ -215,6 +215,14 @@
    "result": "fixed",
    "at": "2026-12-28T18:26:09Z",
    "what": "«تصل» -> «ستصدر» (glossary: Release verbs); cover hook: no form fits two lines by the estimate; the cover's own font check decides"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-28T18:28:46Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-28T18:28:46Z"
   }
  },
  "stations_log": [
@@ -223,6 +231,42 @@
    "at": "2026-12-28T18:26:09Z",
    "what": "«تصل» -> «ستصدر» (glossary: Release verbs); cover hook: no form fits two lines by the estimate; the cover's own font check decides",
    "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-28T18:28:46Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-28T18:28:46Z",
+   "station": "assets"
   }
- ]
+ ],
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "distinct_pictures": 0,
+ "freshness": {
+  "assets": [
+   {
+    "file": "coh-clip.mp4",
+    "kind": "video",
+    "date": null,
+    "how": "unknown"
+   },
+   {
+    "file": "coh-cover.jpg",
+    "kind": "image",
+    "date": null,
+    "how": "unknown"
+   }
+  ],
+  "latest_release": null,
+  "actions": [],
+  "secs": 0.9
+ }
 }
