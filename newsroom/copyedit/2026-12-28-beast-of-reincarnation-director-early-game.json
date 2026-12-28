@@ -10,14 +10,38 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-28T00:30:33Z",
+   "by": "copy-helper-0029",
+   "hash_read": "c0818cae2505893fc8dde9c0848110b74c4fa31d203e5c7ea4f7f4be54c2a86c",
+   "claims": 7,
+   "mechanical_fixed": [
+    {
+     "field": "hook_first_block",
+     "from": "اعتراف عن البداية",
+     "to": "اعتراف بشأن البداية"
+    }
+   ],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-28T00:31:14Z",
+   "by": "copy-helper-0030",
+   "hash_read": "c0818cae2505893fc8dde9c0848110b74c4fa31d203e5c7ea4f7f4be54c2a86c",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
  "approval": {
-  "id": "ce-bc4d9831436e",
-  "hash": "bc4d9831436ee69a6164e491e9c828e9904edf7b7a7c80650b59fa89abf3f24f",
-  "at": "2026-12-28T00:26:02Z",
-  "by": "copy-helper-0028",
-  "round": 1
+  "id": "ce-c0818cae2505",
+  "hash": "c0818cae2505893fc8dde9c0848110b74c4fa31d203e5c7ea4f7f4be54c2a86c",
+  "at": "2026-12-28T00:31:14Z",
+  "by": "copy-helper-0030",
+  "round": 3
  },
  "event": "interview"
 }
