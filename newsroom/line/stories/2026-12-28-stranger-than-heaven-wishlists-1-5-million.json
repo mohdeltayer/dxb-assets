@@ -82,13 +82,50 @@
    },
    "texts_sha": "686777ff2ddc4a51",
    "note": "model review not run: no ANTHROPIC_API_KEY on the server; the mechanical house pass only (Latin-first lines, digits, dashes, hashtags)"
-  }
+  },
+  "big": false,
+  "deadline": "2026-12-29T08:00:00Z",
+  "stations": {
+   "date": {
+    "result": "pass",
+    "at": "2026-12-28T18:21:50Z",
+    "what": "deadline 29 Dec 08:00Z (24 h from the first report, 13 h 38 min left)"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "pass",
+    "at": "2026-12-28T18:21:50Z",
+    "what": "deadline 29 Dec 08:00Z (24 h from the first report, 13 h 38 min left)",
+    "station": "date"
+   }
+  ]
  },
  "job": null,
- "done": {},
- "inflight": {},
+ "done": {
+  "date": {
+   "result": "pass",
+   "note": "deadline 29 Dec 08:00Z (24 h from the first report, 13 h 38 min left)",
+   "at": "2026-12-28T18:21:50Z",
+   "secs": 0.0
+  },
+  "duplicate": {
+   "result": "pass",
+   "note": "publer gate (build, server: repository logs and snapshot, 54 posts): 2026-12-28-stranger-than-heaven-wishlists-1-5-million: follow-up: the same game is in Publer (logs, 2026-12-29T15:00:00Z) with another news fact; it passes, labelled follo",
+   "at": "2026-12-28T18:21:52Z",
+   "secs": 0.39
+  }
+ },
+ "inflight": {
+  "template": {
+   "token": "2026-12-28T18:22:06Z",
+   "since": "2026-12-28T18:22:06Z"
+  }
+ },
  "work": {},
  "stopped": null,
  "finished_at": null,
- "first_report_at": "2026-12-28T08:00:00Z"
+ "first_report_at": "2026-12-28T08:00:00Z",
+ "deadline": "2026-12-29T08:00:00Z",
+ "big": false
 }
