@@ -443257,5 +443257,186 @@
   "sound": "bed:launch (a date story over earlier-season footage: our bed)",
   "footage": true,
   "upload_secs": 4.0
+ },
+ {
+  "name": "torchlight-assassins-creed-collab-direct-reel-v4.mp4",
+  "profile": "standard",
+  "at": "2026-12-28T11:59Z",
+  "stages": {
+   "checks": 5.6,
+   "montage": 15.5,
+   "text": 27.7,
+   "audio": 0.4,
+   "outro": 10.5
+  },
+  "total": 59.7,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-28T11:58Z",
+  "finished_at": "2026-12-28T11:59Z",
+  "render_min": 1.0,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "torchlight-cg-bright.mp4",
+    "start": 1.5,
+    "width": 1920,
+    "height": 816,
+    "fps": 24.0,
+    "mbps": 6.53,
+    "rows": 816,
+    "zoom": 0.56,
+    "zoom_fill": 2.35,
+    "lowbit": false
+   },
+   {
+    "shot": 1,
+    "file": "torchlight-cg-bright.mp4",
+    "start": 2.9,
+    "width": 1920,
+    "height": 816,
+    "fps": 24.0,
+    "mbps": 6.53,
+    "rows": 816,
+    "zoom": 0.56,
+    "zoom_fill": 2.35,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "torchlight-cg-bright.mp4",
+    "start": 5.7,
+    "width": 1920,
+    "height": 816,
+    "fps": 24.0,
+    "mbps": 6.53,
+    "rows": 816,
+    "zoom": 0.56,
+    "zoom_fill": 2.35,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "torchlight-cg-bright.mp4",
+    "start": 8.7,
+    "width": 1920,
+    "height": 816,
+    "fps": 24.0,
+    "mbps": 6.53,
+    "rows": 816,
+    "zoom": 0.56,
+    "zoom_fill": 2.35,
+    "lowbit": false
+   },
+   {
+    "shot": 4,
+    "file": "torchlight-cg-bright.mp4",
+    "start": 11.68,
+    "width": 1920,
+    "height": 816,
+    "fps": 24.0,
+    "mbps": 6.53,
+    "rows": 816,
+    "zoom": 0.56,
+    "zoom_fill": 2.35,
+    "lowbit": false
+   },
+   {
+    "shot": 5,
+    "file": "torchlight-hero.jpg",
+    "still": true,
+    "zoom": 3.1
+   },
+   {
+    "shot": 6,
+    "file": "torchlight-hero.jpg",
+    "still": true,
+    "zoom": 3.1
+   }
+  ],
+  "source_summary": {
+   "min_height": 816,
+   "max_zoom": 3.1,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 2.35,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "hook-first (named by the job: torchlight-hero.jpg)",
+  "cover_rung": "hook-first: named picture",
+  "cover_art": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/b268387453fbc0c2c7c33f21e567f47fbd6384f2/live/2026-12-28/torchlight-hero.jpg",
+  "cover_rule4": "hook-first checks: perhaps a face",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -18.94,
+   "input_tp": -5.66,
+   "gain_db": 4.66,
+   "target": -14.0,
+   "card_untouched_from": 22.233,
+   "result": "fixed",
+   "what": "body -18.9 LUFS, -5.7 dBTP: one gain of +4.66 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 43.3,
+   "still_share": 0.457,
+   "longest_still": 4.8,
+   "cuts_per_10s": 2.26,
+   "held_under_text": 0.086,
+   "secs": 22.1,
+   "storybook": false,
+   "mode": "report-only",
+   "over": true
+  },
+  "pipeline": {
+   "fetch": 2.2,
+   "shots": 35.3,
+   "checks": 70.5,
+   "render": 144.5,
+   "after": 28.5
+  },
+  "softgate": {
+   "warnings": 4,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "a",
+     "why": "blocked (end slate): moved to torchlight-cg-bright.mp4 at 11.68 s (evenly spaced)"
+    },
+    {
+     "kind": "picture",
+     "slot": 5,
+     "step": "c",
+     "why": "blocked (end slate): the official still torchlight-hero.jpg with slow motion"
+    },
+    {
+     "kind": "picture",
+     "slot": 6,
+     "step": "c",
+     "why": "blocked (end slate): the official still torchlight-hero.jpg with slow motion"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 282,
+  "queue_wait_secs": 1,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1311,
+  "peak_mem_mb": 2399,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 115408,
+  "peak_disk_mb": 116294,
+  "min_disk_free_mb": 129812,
+  "setup_min": 0.12,
+  "story": "torchlight-assassins-creed-collab-direct",
+  "job_sha": "a74d978a416e37e69c09853550aefc223d21429a",
+  "dispatches": 3,
+  "sound": "bed:launch (a date story over earlier-season footage: our bed)",
+  "footage": true
  }
 ]

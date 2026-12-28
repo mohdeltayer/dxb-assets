@@ -40,12 +40,12 @@
  "date": "2026-12-28",
  "footage": [
   {
-   "file": "torchlight-ss14-heropv.mp4",
-   "url": "https://video.akamai.steamstatic.com/store_trailers/1974050/1370587558/bdc41b546242f0421dd1c25e1bb5290ca06e4379/1791798822/hls_264_master.m3u8?t=1792033047",
-   "stream": true,
-   "seconds": 59,
+   "file": "torchlight-cg-bright.mp4",
+   "repo": "live/2026-12-28/torchlight-cg-bright.mp4",
+   "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/dc31482a9ba3023691bc9070c5b5a64223be8c97/live/2026-12-28/torchlight-cg-bright.mp4",
+   "seconds": 22,
    "start": 0,
-   "note": "official current season hero trailer on Steam; base game, not the collaboration",
+   "note": "cut of the official launch cinematic on Steam, letterbox bars trimmed",
    "game": "Torchlight: Infinite",
    "own_trailer": true,
    "exact_game_ok": true
@@ -64,8 +64,19 @@
  "footage_source": "https://store.steampowered.com/app/1974050/",
  "shots": [
   [
-   "torchlight-ss14-heropv.mp4",
-   12.0,
+   "torchlight-cg-bright.mp4",
+   1.5,
+   2.5,
+   [
+    [
+     0.0,
+     0.5
+    ]
+   ]
+  ],
+  [
+   "torchlight-cg-bright.mp4",
+   2.9,
    2.6,
    [
     [
@@ -75,8 +86,8 @@
    ]
   ],
   [
-   "torchlight-ss14-heropv.mp4",
-   22.0,
+   "torchlight-cg-bright.mp4",
+   5.7,
    2.6,
    [
     [
@@ -86,19 +97,8 @@
    ]
   ],
   [
-   "torchlight-ss14-heropv.mp4",
-   25.6,
-   2.6,
-   [
-    [
-     0.0,
-     0.5
-    ]
-   ]
-  ],
-  [
-   "torchlight-ss14-heropv.mp4",
-   33.0,
+   "torchlight-cg-bright.mp4",
+   8.7,
    2.8,
    [
     [
@@ -108,8 +108,8 @@
    ]
   ],
   [
-   "torchlight-ss14-heropv.mp4",
-   37.6,
+   "torchlight-cg-bright.mp4",
+   11.7,
    1.4,
    [
     [
@@ -119,19 +119,14 @@
    ]
   ],
   [
-   "torchlight-ss14-heropv.mp4",
-   43.6,
+   "torchlight-cg-bright.mp4",
+   14.7,
    4.0,
-   [
-    [
-     0.0,
-     0.5
-    ]
-   ]
+   0.23
   ],
   [
-   "torchlight-ss14-heropv.mp4",
-   16.0,
+   "torchlight-cg-bright.mp4",
+   19.3,
    2.0,
    [
     [
@@ -171,7 +166,7 @@
   [
    0,
    7,
-   "المصدر: XD Games · اللقطات من موسم سابق للعبة",
+   "المصدر: XD Games · اللقطات من العرض السينمائي الأصلي للعبة",
    {
     "size": 40,
     "band": true
@@ -228,9 +223,57 @@
   "block": "تعاون Assassin's Creed\nيوم 15 يناير",
   "line": "في Torchlight: Infinite"
  },
+ "out": "cards/2026-12/torchlight-assassins-creed-collab-direct-reel-v4.mp4",
  "rerender": {
   "reason": "dark body",
-  "note": "final viewing gate: plain ground around dark footage; brighter official season trailer, texts unchanged"
+  "note": "v3 plain ground at 11.0 and 15.4 s on dark purple footage; bright official cinematic"
  },
- "out": "cards/2026-12/torchlight-assassins-creed-collab-direct-reel-v3.mp4"
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "stations": {
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-28T11:56:45Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-28T11:56:46Z"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "pass",
+   "at": "2026-12-28T11:56:45Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-28T11:56:46Z",
+   "station": "assets"
+  }
+ ],
+ "distinct_pictures": 0,
+ "freshness": {
+  "assets": [
+   {
+    "file": "torchlight-cg-bright.mp4",
+    "kind": "video",
+    "date": null,
+    "how": "unknown"
+   },
+   {
+    "file": "torchlight-hero.jpg",
+    "kind": "keyart",
+    "date": null,
+    "how": "unknown"
+   }
+  ],
+  "latest_release": null,
+  "actions": [],
+  "secs": 0.8
+ }
 }
