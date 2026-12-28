@@ -89,12 +89,7 @@
    "alien-clip.mp4",
    8.72,
    1.24,
-   [
-    [
-     0.0,
-     0.5
-    ]
-   ]
+   0.23
   ],
   [
    "alien-clip.mp4",
@@ -177,10 +172,22 @@
  "lines": [
   [
    0,
+   2,
+   [
+    [
+     "ينتهي العرض يوم 29 ديسمبر،\nالساعة 8 مساءً بتوقيت دبي.",
+     {
+      "size": 40
+     }
+    ]
+   ]
+  ],
+  [
+   3,
    7,
    [
     [
-     "ينتهي العرض يوم 29 ديسمبر، الساعة 8 مساءً بتوقيت\nدبي. تقودون في اللعبة Amanda Ripley ابنة Ellen Ripley.\nوعليكم أن تنجوا من مخلوق يطاردكم بلا توقف.",
+     "تقودون في اللعبة Amanda Ripley ابنة Ellen Ripley.\nوعليكم أن تنجوا من مخلوق يطاردكم بلا توقف.",
      {
       "size": 40
      }
@@ -257,5 +264,71 @@
    11.73,
    "one official trailer, cut to gameplay only"
   ]
- ]
+ ],
+ "text_fit": {
+  "fitted": true,
+  "result": "fixed"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fixed",
+   "at": "2026-12-28T16:24:18Z",
+   "what": "lines 1-1: re-broken at whole clauses; lines 1-1: reading time: a line is still short of its shots; the render lengthens the shot under it; cover hook: no form fits two lines by the estimate; the cover's own font check decides"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-28T16:24:20Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-28T16:24:20Z"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fixed",
+   "at": "2026-12-28T16:24:18Z",
+   "what": "lines 1-1: re-broken at whole clauses; lines 1-1: reading time: a line is still short of its shots; the render lengthens the shot under it; cover hook: no form fits two lines by the estimate; the cover's own font check decides",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-28T16:24:20Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-28T16:24:20Z",
+   "station": "assets"
+  }
+ ],
+ "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+ "jingle": "rec_light",
+ "sound": "rec_light",
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "distinct_pictures": 0,
+ "freshness": {
+  "assets": [
+   {
+    "file": "alien-clip.mp4",
+    "kind": "video",
+    "date": null,
+    "how": "unknown"
+   },
+   {
+    "file": "alien-cover.jpg",
+    "kind": "keyart",
+    "date": null,
+    "how": "unknown"
+   }
+  ],
+  "latest_release": null,
+  "actions": [],
+  "secs": 0.4
+ }
 }
