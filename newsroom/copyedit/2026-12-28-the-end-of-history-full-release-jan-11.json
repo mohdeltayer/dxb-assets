@@ -1,6 +1,6 @@
 {
  "story": "2026-12-28-the-end-of-history-full-release-jan-11",
- "state": "sent_back",
+ "state": "approved",
  "rounds": [
   {
    "at": "2026-12-28T17:13:59Z",
@@ -75,7 +75,23 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-28T17:16:26Z",
+   "by": "copy-rel3",
+   "hash_read": "8d40d2c2e954144eb27be3cb920e283491049951e598a40c26f19ec28e218002",
+   "claims": 5,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
- "event": "other"
+ "event": "other",
+ "approval": {
+  "id": "ce-8d40d2c2e954",
+  "hash": "8d40d2c2e954144eb27be3cb920e283491049951e598a40c26f19ec28e218002",
+  "at": "2026-12-28T17:16:26Z",
+  "by": "copy-rel3",
+  "round": 3
+ }
 }
