@@ -18177,13 +18177,33 @@
   "forms": {
    "quick": {
     "slot": "2026-12-28T15:50:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
+   },
+   "story": {
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-28T15:50:00+04:00 (was: building)",
-  "since": "2026-12-28T11:44:03Z",
+  "note": "quick live 2026-12-28T11:50:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-28T11:50:00Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2026-12-28T11:50:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-28T11:50:00Z",
+  "quick_at": "2026-12-28T11:50:00Z",
+  "since": "2026-12-28T11:50:00Z",
   "slot": "2026-12-28T15:50:00+04:00",
-  "state": "scheduled"
+  "state": "published",
+  "story_at": "2026-12-28T11:50:00Z"
  },
  "2026-12-28-fgo-nasu-service-end-plan": {
   "commission": "reel",
