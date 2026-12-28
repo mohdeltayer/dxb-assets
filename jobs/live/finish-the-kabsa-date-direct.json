@@ -154,10 +154,10 @@
  "lines": [
   [
    0,
-   3,
+   4,
    [
     [
-     "أمكم أعدت صينية كبسة بحجم الصالة،\nوتريد منكم إنهاءها كلها،\nأي 5 مليارات حبة رز.",
+     "أمكم أعدت صينية كبسة بحجم الصالة، وتريد منكم\nإنهاءها كلها، أي 5 مليارات حبة رز. تبدؤون الأكل باليد،\nثم تطورون أدواتكم إلى ملعقة ومغرفة ومكنسة عملاقة.",
      {
       "size": 40
      }
@@ -165,19 +165,7 @@
    ]
   ],
   [
-   3,
-   6,
-   [
-    [
-     "تبدؤون الأكل باليد،\nثم تطورون أدواتكم إلى ملعقة\nومغرفة ومكنسة عملاقة.",
-     {
-      "size": 40
-     }
-    ]
-   ]
-  ],
-  [
-   6,
+   5,
    8,
    [
     [
@@ -248,5 +236,24 @@
   "threads": "موعد الإصدار: صينية كبسة بحجم الصالة تنتظركم يوم 7 يناير 2027، حين تصدر Finish the Kabsa على PC عبر Steam بدعم اللغة العربية.\n\nالمصدر: صفحة اللعبة على متجر Steam",
   "reel_x": "موعد الإصدار: صينية كبسة بحجم الصالة تنتظركم يوم 7 يناير 2027، حين تصدر Finish the Kabsa على PC عبر Steam بدعم اللغة العربية.",
   "reel_threads": "موعد الإصدار: صينية كبسة بحجم الصالة تنتظركم يوم 7 يناير 2027، حين تصدر Finish the Kabsa على PC عبر Steam بدعم اللغة العربية.\n\nالمصدر: صفحة اللعبة على متجر Steam"
- }
+ },
+ "text_fit": {
+  "fitted": true,
+  "result": "fixed"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fixed",
+   "at": "2026-12-28T12:22:55Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line; cover hook: no form fits two lines by the estimate; the cover's own font check decides"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fixed",
+   "at": "2026-12-28T12:22:55Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line; cover hook: no form fits two lines by the estimate; the cover's own font check decides",
+   "station": "text_fit"
+  }
+ ]
 }
