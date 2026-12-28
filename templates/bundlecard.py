@@ -104,7 +104,10 @@ def no_bars(im):
 
 def build(c, out):
     """(info, problems) for {"headline", "fact", "label", "certainty", "image", "source"}; written only with no problem."""
-    card = Image.new('RGB', (W, H), QM.GROUND)
+    tint = c.get('panel') == 'certainty' and c.get('certainty') in CT.COLOUR      # SAMPLE: the text on the colour of the news
+    ground = CT.COLOUR[c['certainty']] if tint else QM.GROUND
+    ink, soft = (QM.GROUND, QM.GROUND) if tint else (QM.INK, QM.BODY)
+    card = Image.new('RGB', (W, H), ground)
     d = ImageDraw.Draw(card)
     info = {'out': out, 'kind': 'bundle', 'size': [W, H], 'label': c.get('label'), 'certainty': c.get('certainty')}
     hrows = head_rows(d, c.get('headline'))
@@ -142,20 +145,20 @@ def build(c, out):
     y = ph + 34
     for hs, r in hrows:
         hl = round(hs * 1.24)
-        d.text((W - M, y + hl / 2), r, font=QM.font('Bold', hs), fill=QM.INK, anchor='rm', **AR)
+        d.text((W - M, y + hl / 2), r, font=QM.font('Bold', hs), fill=ink, anchor='rm', **AR)
         y += hl
     y += 14
     for r in frows:
-        d.text((W - M, y + fl / 2), r, font=QM.font('Medium', fs), fill=QM.BODY, anchor='rm', **AR)
+        d.text((W - M, y + fl / 2), r, font=QM.font('Medium', fs), fill=soft, anchor='rm', **AR)
         y += fl
     top = H - FOOT
-    d.rectangle((M, top, W - M, top + 2), fill=(0x2B, 0x2A, 0x5C))
+    d.rectangle((M, top, W - M, top + 2), fill=QM.GROUND if tint else (0x2B, 0x2A, 0x5C))
     cy = top + FOOT / 2
     mark, mask = QM.round_mark(52)
     card.paste(mark, (W - M - 52, round(cy - 26)), mask)
-    d.text((W - M - 68, cy), QM.NAME, font=QM.font('Bold', 34), fill=QM.INK, anchor='rm', **AR)
+    d.text((W - M - 68, cy), QM.NAME, font=QM.font('Bold', 34), fill=ink, anchor='rm', **AR)
     src = 'المصدر: ' + c['source']
-    d.text((M, cy), src, font=QM.font('Medium', 34), fill=QM.BODY, anchor='lm', **AR)
+    d.text((M, cy), src, font=QM.font('Medium', 34), fill=soft, anchor='lm', **AR)
     if width(d, src, 'Medium', 34) + width(d, QM.NAME, 'Bold', 34) + 110 > COL:
         bad.append('source: too long for one footer line')
     info.update(headline=[r for _, r in hrows], headline_px=[s for s, _ in hrows], fact=frows, fact_px=fs, picture=[W, ph],
