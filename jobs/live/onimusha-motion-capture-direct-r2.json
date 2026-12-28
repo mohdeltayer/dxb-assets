@@ -100,22 +100,10 @@
  "lines": [
   [
    0,
-   0,
-   [
-    [
-     "صوّر ممثلون وأساتذة سيف\nحركات القتال على مدى 20 يوم عمل.",
-     {
-      "size": 40
-     }
-    ]
-   ]
-  ],
-  [
-   1,
    2,
    [
     [
-     "واستخدم الفريق أسلحة ثقيلة\nبلا حد قاطع لتبدو الحركة حقيقية.",
+     "صوّر ممثلون وأساتذة سيف حركات القتال\nعلى مدى 20 يوم عمل. واستخدم الفريق أسلحة\nثقيلة بلا حد قاطع لتبدو الحركة حقيقية.",
      {
       "size": 40
      }
@@ -187,9 +175,8 @@
    0
   ]
  ],
- "hook": "نحو 160 ساعة\nتسجيل حركة",
- "opener_hook": "نحو 160 ساعة\nتسجيل حركة",
- "hook_short": "نحو 160 ساعة\nتسجيل حركة",
+ "hook": "نحو 160 ساعة تسجيل حركة\nلقتال Onimusha",
+ "opener_hook": "نحو 160 ساعة تسجيل حركة\nلقتال Onimusha",
  "hook_first": {
   "block": "نحو 160 ساعة\nتسجيل حركة",
   "line": "لقتال Onimusha"
@@ -215,5 +202,24 @@
   "threads": "حوار: هل لعبتم Onimusha: Way of the Sword؟ صوّر ممثلون وأساتذة سيف نحو 160 ساعة من تسجيل الحركة لقتال اللعبة. ويقول المخرج ساتورو نيهي (Satoru Nihei) في حوار مع IGN إن الفريق أراد أن يشعر اللاعب بتصادم السيوف.\n\nالمصدر: موقع IGN",
   "reel_x": "حوار: لتبدو ضربات السيوف حقيقية في Onimusha: Way of the Sword، حمل الممثلون أثناء التصوير أسلحة ثقيلة بلا حد قاطع. وبحسب IGN استغرق تسجيل الحركة نحو 160 ساعة. هل شعرتم بثقل الضربات؟",
   "reel_threads": "حوار: لتبدو ضربات السيوف حقيقية في Onimusha: Way of the Sword، حمل الممثلون أثناء التصوير أسلحة ثقيلة بلا حد قاطع. وبحسب IGN استغرق تسجيل الحركة نحو 160 ساعة. هل شعرتم بثقل الضربات؟\n\nالمصدر: موقع IGN"
- }
+ },
+ "text_fit": {
+  "fitted": true,
+  "result": "fixed"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fixed",
+   "at": "2026-12-28T19:41:06Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it; cover hook: no complete short form; the plain headline is the hook"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fixed",
+   "at": "2026-12-28T19:41:06Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it; cover hook: no complete short form; the plain headline is the hook",
+   "station": "text_fit"
+  }
+ ]
 }
