@@ -18303,12 +18303,13 @@
    },
    {
     "kind": "reel",
-    "published_at": "2026-12-28T14:37:39Z"
+    "published_at": "2026-12-28T13:30:00Z",
+    "via": "buffer"
    }
   ],
   "published_at": "2026-12-28T11:20:02Z",
   "quick_at": "2026-12-28T11:20:02Z",
-  "reel_at": "2026-12-28T14:37:39Z",
+  "reel_at": "2026-12-28T13:30:00Z",
   "since": "2026-12-28T11:20:02Z",
   "slot": "2026-12-28T15:20:00+04:00",
   "state": "published",
@@ -18406,7 +18407,8 @@
    },
    "reel": {
     "slot": "2026-12-28T14:10:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": null,
@@ -18414,7 +18416,7 @@
     "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-28T14:10:00Z (was: quick_out)",
+  "note": "reel live 2026-12-28T14:10:00Z (was: scheduled)",
   "published": [
    {
     "kind": "quick",
@@ -18425,13 +18427,18 @@
     "kind": "story",
     "published_at": "2026-12-28T13:15:00Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-28T15:01:10Z"
    }
   ],
   "published_at": "2026-12-28T13:15:00Z",
   "quick_at": "2026-12-28T13:15:00Z",
-  "since": "2026-12-28T13:50:36Z",
+  "reel_at": "2026-12-28T15:01:10Z",
+  "since": "2026-12-28T14:10:00Z",
   "slot": "2026-12-28T14:10:00Z",
-  "state": "scheduled",
+  "state": "published",
   "story_at": "2026-12-28T13:15:00Z"
  },
  "2026-12-28-hades-2-silksong-switch-us-eshop-price-cut": {
@@ -18501,6 +18508,18 @@
   "slot": "2026-12-28T11:12:00Z",
   "state": "published",
   "story_at": "2026-12-28T11:14:15Z"
+ },
+ "2026-12-28-japan-eshop-2026-revenue-ranking-r2": {
+  "forms": {
+   "reel": {
+    "slot": "2026-12-28T15:30:00Z",
+    "state": "scheduled"
+   }
+  },
+  "note": "reel scheduled for 2026-12-28T15:30:00Z",
+  "since": "2026-12-28T15:00:29Z",
+  "slot": "2026-12-28T15:30:00Z",
+  "state": "scheduled"
  },
  "2026-12-28-persona-4-revival-kenny-omega-video": {
   "commission": "reel",
