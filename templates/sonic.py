@@ -118,7 +118,7 @@ FLAVOURS = {
 # The recorded-instrument moods (themebeds.py, 26 Dec 2026): only the jingle's timing lives here, for beats(); the notes
 # and the sound are themebeds'. Reached only while ops/cadence.json "theme_recorded" is true.
 for _m in ('launch', 'numbers', 'calm', 'light', 'low', 'breaking', 'under_voice', 'rumba', 'latin', 'piano_pop',
-           'adventure', 'synth_pop', 'tropical'):
+           'adventure', 'synth_pop', 'tropical', 'hard_rock', 'rock_anthem', 'riff_rock'):
     FLAVOURS['rec_' + _m] = dict(NEON, step=0.15)
 
 # The everyday bed rotates through these, one per post, so a run of still

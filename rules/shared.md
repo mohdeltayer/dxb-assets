@@ -97,21 +97,32 @@ LABEL says the kind of news, the most specific that fits: متوفر الآن، 
 - Never delete a published post and never change one, unless Mohammad asks. Never post to YouTube.
 - Never take footage from YouTube, never use a downloader, never sign in anywhere for footage.
 
-END OF FILE
+## Music: our bed and jingle by kind of news [28 Dec, card prod-20261228-energetic-samples]
 
-## Music: our bed and jingle by kind of news [28 Dec, card prod-20261226-theme-recorded-live]
+The footage's own sound comes first. This table is only for a Reel with no usable sound of its own. The server chooses;
+the desk writes the right label, `kind_news` and `genre`.
 
-The server chooses; the desk writes the right label and `kind_news`.
-
-| Mood | Labels and kinds |
+| News | Mood |
 |---|---|
-| BREAKING | «عاجل» |
-| LOW | «تأجيل»، «شائعة»، «تسريب», anything unverified, closures, layoffs, cancellations, apologies |
-| NUMBERS | «أرقام»، «التقييمات», sales, charts, Famitsu |
-| CALM | «حوار»، «دليل»، «رأي»، «تقرير», business |
-| LIGHT | «السعر»، «تحديث», offers and free games |
-| LAUNCH | «متوفر الآن» |
-| Sound of before | «نظرة أولى»، «موعد الإصدار»، «جديد»، «فعالية»، «رسمي» (no version chosen yet); retro; Hijaz |
+| Announcement, official, release date, first look, out now, event | LAUNCH or ENERGETIC |
+| Update, price, offer, free game, demo, mods | LIGHT or ENERGETIC |
+| Record, milestone | NUMBERS or ENERGETIC |
+| Guide, spotlight | CALM or ENERGETIC |
+| Numbers, sales, Famitsu | NUMBERS |
+| Reviews, comparison | NUMBERS or CALM |
+| Interview, people, business, report, denial | CALM |
+| Rumour, leak | LOW or CALM |
+| Delay, setback, shutdown, a report of bad news | LOW |
+| Breaking | BREAKING |
+| Weekly releases, look-ahead | LAUNCH or LIGHT |
+| Weekly recap | LIGHT or CALM |
+| Arabic support | Gulf or LIGHT |
+| Gulf and Arab stories | Gulf |
+| On this day, old games | Retro |
+| Narrated Reels | Under voice |
 
-- The kind of news wins over the label. A report that is not confirmed never takes LAUNCH: it takes CALM.
-- The bed plays only where the Reel does not use the footage's own sound.
+- ENERGETIC is for an exciting game: horror, thriller, action, shooter, fighting, racing. A calm game takes the other mood.
+- When both fit, the one rested longest plays. ENERGETIC has two takes, hard rock and rock anthem, in turn.
+- ENERGETIC never plays under bad news, a rumour or a leak. A report that is not confirmed never takes LAUNCH: it takes CALM.
+
+END OF FILE
