@@ -10,14 +10,61 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-28T23:22:14Z",
+   "by": "ae82f98d94dbb0d1e",
+   "hash_read": "89212df101e7b844d43f33398e82fcd6d8af2ac50921632fe7cbaa5dcd75ecd5",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "hook_first_line",
+     "text": "مجانًا في Rocket League",
+     "why": "Read with the block «حدث Lord of the Rings», it says the whole event is free. The source calls only the challenge rewards free, and the themed items (Eye of Sauron Goal Explosion, One Ring Decal) are in the Item Shop. The line should attach «free» to the challenge rewards, not to the event."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-28T23:22:48Z",
+   "by": "a51b5399bed54d918",
+   "hash_read": "8f3ca4c34e3cce8786872ae2c01ef44c9ef24036ad434e38921451247bd9ef3a",
+   "claims": 10,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "quantity",
+     "field": "post_reel_x",
+     "text": "تحديات الحدث تمنح The Balrog Boost مجانًا حتى 21 يناير",
+     "why": "The source says to complete the challenges \"before January 20\". 21 January is only the Dubai date of the event's end (4 AM), and with no time given a reader would think the whole of the 21st is available to earn the reward."
+    },
+    {
+     "kind": "quantity",
+     "field": "post_reel_threads",
+     "text": "تحديات الحدث تمنح The Balrog Boost مجانًا حتى 21 يناير",
+     "why": "Same as post_reel_x: the challenge deadline in the source is \"before January 20\", and the bare 21 January, without the 4 AM time, overstates the time left."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-28T23:23:14Z",
+   "by": "a8c9aed1eb61054b4",
+   "hash_read": "82f11fba77f6b398912dceee9c2e4a5b3828b62f8b3d9f68f77d28ca3063dfc8",
+   "claims": 11,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
+ "event": "other",
  "approval": {
-  "id": "ce-fb84cf55c21f",
-  "hash": "fb84cf55c21fbed309afa452a54540381d3d0b0083b19001fe2a81a54bae55c2",
-  "at": "2026-12-28T18:15:02Z",
-  "by": "p2q-copy-rl",
-  "round": 1
- },
- "event": "other"
+  "id": "ce-82f11fba77f6",
+  "hash": "82f11fba77f6b398912dceee9c2e4a5b3828b62f8b3d9f68f77d28ca3063dfc8",
+  "at": "2026-12-28T23:23:14Z",
+  "by": "a8c9aed1eb61054b4",
+  "round": 4
+ }
 }
