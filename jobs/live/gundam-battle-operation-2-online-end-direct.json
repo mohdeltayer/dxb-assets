@@ -146,10 +146,10 @@
  "lines": [
   [
    0,
-   2,
+   1,
    [
     [
-     "ويشمل ذلك خصائص مثل Clan وخوض المعارك\nبأنواعها، على PS4 وPS5 وعلى Steam.",
+     "ويشمل ذلك خصائص مثل Clan وخوض المعارك\nبأنواعها، على PS4 و PS5 وعلى Steam.",
      {
       "size": 40
      }
@@ -157,8 +157,8 @@
    ]
   ],
   [
+   2,
    3,
-   4,
    [
     [
      "ولن يختفي كل شيء، إذ تعمل بانداي نامكو\nعلى نسخة من اللعبة دون اتصال بالإنترنت.",
@@ -169,11 +169,11 @@
    ]
   ],
   [
-   5,
+   4,
    6,
    [
     [
-     "وفيها ستتمكنون من مشاهدة الآليات التي حصلتم عليها،\nوقيادتها في وضع التدريب الحر.",
+     "وفيها ستتمكنون من مشاهدة الآليات التي حصلتم\nعليها، وقيادتها في وضع التدريب الحر.",
      {
       "size": 40
      }
@@ -209,9 +209,8 @@
    0
   ]
  ],
- "hook": "ستتوقف أونلاين\nلعبة Battle Operation 2",
- "opener_hook": "ستتوقف أونلاين\nلعبة Battle Operation 2",
- "hook_short": "ستتوقف أونلاين\nلعبة Battle Operation 2",
+ "hook": "ستتوقف خدمة اللعب أونلاين\nفي Gundam Battle Operation 2",
+ "opener_hook": "ستتوقف خدمة اللعب أونلاين\nفي Gundam Battle Operation 2",
  "hook_first": {
   "block": "ستتوقف أونلاين\nلعبة Battle Operation 2",
   "line": "في ربيع 2027 تقريبًا"
@@ -241,5 +240,24 @@
   "reel_x": "رسمي: لاعبو Gundam Battle Operation 2، لديكم حتى ربيع 2027 تقريبًا قبل توقف اللعب أونلاين. وستأتي نسخة دون اتصال تحتفظ بآلياتكم للمشاهدة والتدريب الحر، بحسب بانداي نامكو (Bandai Namco).",
   "reel_threads": "رسمي: لاعبو Gundam Battle Operation 2، لديكم حتى ربيع 2027 تقريبًا قبل توقف اللعب أونلاين. وستأتي نسخة دون اتصال تحتفظ بآلياتكم للمشاهدة والتدريب الحر، بحسب بانداي نامكو (Bandai Namco).\n\nالمصدر: موقع اللعبة الرسمي لبانداي نامكو"
  },
- "out": "cards/2026-12/gundam-battle-operation-2-online-end-direct-reel.mp4"
+ "out": "cards/2026-12/gundam-battle-operation-2-online-end-direct-reel.mp4",
+ "text_fit": {
+  "fitted": true,
+  "result": "fixed"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fixed",
+   "at": "2026-12-28T13:24:54Z",
+   "what": "lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it; cover hook: no complete short form; the plain headline is the hook"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fixed",
+   "at": "2026-12-28T13:24:54Z",
+   "what": "lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it; cover hook: no complete short form; the plain headline is the hook",
+   "station": "text_fit"
+  }
+ ]
 }
