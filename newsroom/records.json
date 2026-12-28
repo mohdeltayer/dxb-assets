@@ -19144,7 +19144,8 @@
    },
    "reel": {
     "slot": "2026-12-28T23:15:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
   "note": "quick live 2026-12-28T20:30:21Z (was: scheduled)",
@@ -19153,10 +19154,15 @@
     "kind": "quick",
     "published_at": "2026-12-28T20:30:00Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-28T23:48:30Z"
    }
   ],
   "published_at": "2026-12-28T20:30:00Z",
   "quick_at": "2026-12-28T20:30:00Z",
+  "reel_at": "2026-12-28T23:48:30Z",
   "since": "2026-12-28T20:30:21Z",
   "slot": "2026-12-29T00:30:00+04:00",
   "state": "published"
@@ -19448,6 +19454,18 @@
   "since": "2026-12-28T06:15:00Z",
   "slot": "2026-12-28T06:15:00Z",
   "state": "published"
+ },
+ "2026-12-29-007-first-light-explainer": {
+  "forms": {
+   "reel": {
+    "slot": "2026-12-29T02:15:00Z",
+    "state": "scheduled"
+   }
+  },
+  "note": "reel scheduled for 2026-12-29T02:15:00Z",
+  "since": "2026-12-28T23:48:30Z",
+  "slot": "2026-12-29T02:15:00Z",
+  "state": "scheduled"
  },
  "vampire-party": {
   "forms": {
