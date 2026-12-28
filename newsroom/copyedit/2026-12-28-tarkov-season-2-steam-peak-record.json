@@ -1,6 +1,6 @@
 {
  "story": "2026-12-28-tarkov-season-2-steam-peak-record",
- "state": "approved",
+ "state": "sent_back",
  "rounds": [
   {
    "at": "2026-12-28T10:12:49Z",
@@ -10,14 +10,23 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-28T10:21:07Z",
+   "by": "acee2eb6b11e94ab8",
+   "hash_read": "7f0f1e4b2b2a3df308a714c2c6e2b319438e7b160f307ad1f96c78d0fcd7a78a",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "hook_first",
+     "field": "hook_first_block",
+     "text": "60 ألف لاعب",
+     "why": "every row must open on an Arabic word"
+    }
+   ],
+   "result": "sent_back"
   }
  ],
- "approval": {
-  "id": "ce-9f6fdac32579",
-  "hash": "9f6fdac325796d78996c06a333af84f824a587e8aeb5d78371e3dc78685adf98",
-  "at": "2026-12-28T10:12:49Z",
-  "by": "a7742adf0f92a7fa3",
-  "round": 1
- },
- "event": "other"
+ "event": "interview"
 }
