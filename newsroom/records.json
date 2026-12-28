@@ -18034,14 +18034,18 @@
     "slot": "2026-12-28T05:55:00+04:00",
     "state": "scheduled"
    },
+   "reel": {
+    "slot": "2026-12-28T02:45:00Z",
+    "state": "scheduled"
+   },
    "story": {
     "slot": "2026-12-28T05:55:00+04:00",
     "state": "scheduled"
    }
   },
-  "note": "story scheduled for 2026-12-28T05:55:00+04:00",
-  "since": "2026-12-28T01:17:14Z",
-  "slot": "2026-12-28T05:55:00+04:00",
+  "note": "reel scheduled for 2026-12-28T02:45:00Z",
+  "since": "2026-12-28T01:40:52Z",
+  "slot": "2026-12-28T02:45:00Z",
   "state": "scheduled"
  },
  "2026-12-28-gta-vi-cal-hampton-actor-selfie-takedown": {
@@ -18054,22 +18058,28 @@
    },
    "reel": {
     "slot": "2026-12-28T04:45:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick live 2026-12-27T23:33:00Z; Reel owed (was: scheduled)",
+  "note": "reel live 2026-12-28T00:46:03Z (was: quick_out)",
   "published": [
    {
     "kind": "quick",
     "published_at": "2026-12-27T23:33:00Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-28T01:40:53Z"
    }
   ],
   "published_at": "2026-12-27T23:33:00Z",
   "quick_at": "2026-12-27T23:33:00Z",
-  "since": "2026-12-27T23:33:00Z",
+  "reel_at": "2026-12-28T01:40:53Z",
+  "since": "2026-12-28T00:46:03Z",
   "slot": "2026-12-28T04:45:00+04:00",
-  "state": "quick_out"
+  "state": "published"
  },
  "2026-12-28-pokopia-delibird-new-year-fireworks": {
   "commission": "reel",
