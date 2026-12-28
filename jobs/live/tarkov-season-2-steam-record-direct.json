@@ -32,9 +32,9 @@
  "chip": "أرقام",
  "certainty": "reported",
  "kind_news": "numbers",
- "jingle": "neon",
- "sound": "neon",
- "headline": "رقم قياسي للعبة\nEscape from Tarkov",
+ "jingle": "neon_c",
+ "sound": "neon_c",
+ "headline": "رقم قياسي للعبة Escape from Tarkov",
  "source": "المصدر: Automaton · SteamCharts",
  "date": "2026-12-28",
  "footage": [
@@ -58,6 +58,15 @@
    "note": "frame 44.2 s of the official season 2 trailer: the UN officer",
    "game": "Escape from Tarkov",
    "exact_game_ok": true
+  },
+  {
+   "file": "end-of-the-line-end-of-the-line-teaser-trailer.mp4",
+   "steam": 1879810,
+   "trailer": "End of the Line - Teaser Trailer",
+   "start": 0,
+   "seconds": 90,
+   "trailer_id": "1879810",
+   "game": "End of the Line"
   }
  ],
  "footage_source": "https://store.steampowered.com/app/3932890/",
@@ -65,7 +74,7 @@
   [
    "tarkov-untar-control.mp4",
    13.4,
-   2.6,
+   2.36,
    [
     [
      0.0,
@@ -76,7 +85,7 @@
   [
    "tarkov-untar-control.mp4",
    37.6,
-   2.6,
+   2.84,
    [
     [
      0.0,
@@ -88,12 +97,7 @@
    "tarkov-untar-control.mp4",
    40.6,
    2.8,
-   [
-    [
-     0.0,
-     0.5
-    ]
-   ]
+   0.0
   ],
   [
    "tarkov-untar-control.mp4",
@@ -109,7 +113,7 @@
   [
    "tarkov-untar-control.mp4",
    62.0,
-   2.6,
+   3.99,
    [
     [
      0.0,
@@ -119,8 +123,8 @@
   ],
   [
    "tarkov-untar-control.mp4",
-   26.0,
-   2.6,
+   27.39,
+   1.21,
    [
     [
      0.0,
@@ -132,10 +136,10 @@
  "lines": [
   [
    0,
-   3,
+   2,
    [
     [
-     "وصل الرقم مع انطلاق الموسم الثاني UNTAR Control،\nإذ اجتمع أكثر من 60 ألف لاعب\nفي وقت واحد على Steam.",
+     "وصل الرقم مع انطلاق الموسم\nالثاني UNTAR Control، إذ اجتمع أكثر\nمن 60 ألف لاعب في وقت واحد على Steam.",
      {
       "size": 40
      }
@@ -159,7 +163,7 @@
   [
    0,
    6,
-   "المصدر: Automaton · SteamCharts",
+   "المصدر: Automaton · SteamCharts · ولقطات من End of the Line",
    {
     "size": 40,
     "band": true
@@ -216,5 +220,77 @@
  "hook_first": {
   "block": "رقم Tarkov\nبلغ 60 ألفًا",
   "line": "على Steam مع الموسم الثاني"
+ },
+ "text_fit": {
+  "fitted": true,
+  "result": "fixed"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fixed",
+   "at": "2026-12-28T10:22:57Z",
+   "what": "lines 1-2: re-broken at whole clauses; lines 1-2: reading time: two whole clauses share one line; lines 1-2: reading time: a line is still short of its shots; the render lengthens the shot under it"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-28T10:22:59Z",
+   "what": "F1 numbers Reel on our bed"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-28T10:23:01Z"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fixed",
+   "at": "2026-12-28T10:22:57Z",
+   "what": "lines 1-2: re-broken at whole clauses; lines 1-2: reading time: two whole clauses share one line; lines 1-2: reading time: a line is still short of its shots; the render lengthens the shot under it",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-28T10:22:59Z",
+   "what": "F1 numbers Reel on our bed",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-28T10:23:01Z",
+   "station": "assets"
+  }
+ ],
+ "sound_station": [
+  {
+   "rule": "F1",
+   "result": "pass",
+   "what": "numbers Reel on our bed"
+  }
+ ],
+ "distinct_pictures": 0,
+ "freshness": {
+  "assets": [
+   {
+    "file": "tarkov-untar-control.mp4",
+    "kind": "video",
+    "date": "2026-12-26",
+    "how": "dated url"
+   },
+   {
+    "file": "tarkov-s2-cover.jpg",
+    "kind": "keyart",
+    "date": null,
+    "how": "unknown"
+   },
+   {
+    "file": "end-of-the-line-end-of-the-line-teaser-trailer.mp4",
+    "kind": "video",
+    "date": "2025-06-27",
+    "how": "steam upload stamp"
+   }
+  ],
+  "latest_release": null,
+  "actions": [],
+  "secs": 0.5
  }
 }
