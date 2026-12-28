@@ -18061,11 +18061,15 @@
    "quick": {
     "slot": "2026-12-28T20:22:00+04:00",
     "state": "scheduled"
+   },
+   "reel": {
+    "slot": "2026-12-28T17:30:00Z",
+    "state": "scheduled"
    }
   },
-  "note": "quick scheduled for 2026-12-28T20:22:00+04:00 (was: building)",
-  "since": "2026-12-28T16:14:59Z",
-  "slot": "2026-12-28T20:22:00+04:00",
+  "note": "reel scheduled for 2026-12-28T17:30:00Z",
+  "since": "2026-12-28T16:32:05Z",
+  "slot": "2026-12-28T17:30:00Z",
   "state": "scheduled"
  },
  "2026-12-28-arabic-full-audio-pc-games": {
@@ -18634,12 +18638,12 @@
   "published": [
    {
     "kind": "reel",
-    "published_at": "2026-12-28T15:02:00Z",
+    "published_at": "2026-12-28T15:00:00Z",
     "via": "buffer"
    }
   ],
-  "published_at": "2026-12-28T15:02:00Z",
-  "reel_at": "2026-12-28T15:02:00Z",
+  "published_at": "2026-12-28T15:00:00Z",
+  "reel_at": "2026-12-28T15:00:00Z",
   "since": "2026-12-28T15:02:00Z",
   "slot": "2026-12-28T15:00:00Z",
   "state": "published"
@@ -18752,22 +18756,28 @@
    },
    "reel": {
     "slot": "2026-12-28T16:05:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick live 2026-12-28T15:40:19Z; Reel owed (was: scheduled)",
+  "note": "reel live 2026-12-28T16:05:00Z (was: quick_out)",
   "published": [
    {
     "kind": "quick",
     "published_at": "2026-12-28T15:40:19Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-28T16:32:05Z"
    }
   ],
   "published_at": "2026-12-28T15:40:19Z",
   "quick_at": "2026-12-28T15:40:19Z",
-  "since": "2026-12-28T15:40:19Z",
+  "reel_at": "2026-12-28T16:32:05Z",
+  "since": "2026-12-28T16:05:00Z",
   "slot": "2026-12-28T16:05:00Z",
-  "state": "quick_out"
+  "state": "published"
  },
  "2026-12-28-sonic-racing-crossworlds-explainer": {
   "forms": {
