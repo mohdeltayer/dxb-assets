@@ -58,6 +58,15 @@
    "note": "frame 16.8 s of the official season 2 trailer, brightened",
    "game": "Escape from Tarkov",
    "exact_game_ok": true
+  },
+  {
+   "file": "end-of-the-line-end-of-the-line-teaser-trailer.mp4",
+   "steam": 1879810,
+   "trailer": "End of the Line - Teaser Trailer",
+   "start": 0,
+   "seconds": 90,
+   "trailer_id": "1879810",
+   "game": "End of the Line"
   }
  ],
  "footage_source": "https://store.steampowered.com/app/3932890/",
@@ -65,7 +74,7 @@
   [
    "tarkov-s2-clean.mp4",
    0.2,
-   2.36,
+   1.6,
    [
     [
      0.0,
@@ -77,17 +86,12 @@
    "tarkov-s2-clean.mp4",
    4.4,
    2.84,
-   [
-    [
-     0.0,
-     0.5
-    ]
-   ]
+   0.27
   ],
   [
    "tarkov-s2-clean.mp4",
    7.3,
-   2.8,
+   1.3,
    [
     [
      0.0,
@@ -109,7 +113,7 @@
   [
    "tarkov-s2-clean.mp4",
    13.3,
-   3.99,
+   2.33,
    [
     [
      0.0,
@@ -159,7 +163,7 @@
   [
    0,
    6,
-   "المصدر: Automaton · SteamCharts",
+   "المصدر: Automaton · SteamCharts · ولقطات من End of the Line",
    {
     "size": 40,
     "band": true
@@ -220,5 +224,62 @@
  "rerender": {
   "reason": "graphic cover",
   "note": "rebuilt on the clean cut only; no frame with blood is in the footage"
+ },
+ "sound_station": [
+  {
+   "rule": "F1",
+   "result": "pass",
+   "what": "numbers Reel on our bed"
+  }
+ ],
+ "stations": {
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-28T11:22:37Z",
+   "what": "F1 numbers Reel on our bed"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-28T11:22:39Z"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "pass",
+   "at": "2026-12-28T11:22:37Z",
+   "what": "F1 numbers Reel on our bed",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-28T11:22:39Z",
+   "station": "assets"
+  }
+ ],
+ "distinct_pictures": 0,
+ "freshness": {
+  "assets": [
+   {
+    "file": "tarkov-s2-clean.mp4",
+    "kind": "video",
+    "date": null,
+    "how": "unknown"
+   },
+   {
+    "file": "tarkov-s2-cover2.jpg",
+    "kind": "keyart",
+    "date": null,
+    "how": "unknown"
+   },
+   {
+    "file": "end-of-the-line-end-of-the-line-teaser-trailer.mp4",
+    "kind": "video",
+    "date": "2025-06-27",
+    "how": "steam upload stamp"
+   }
+  ],
+  "latest_release": null,
+  "actions": [],
+  "secs": 1.2
  }
 }
