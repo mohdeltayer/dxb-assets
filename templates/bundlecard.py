@@ -22,7 +22,7 @@ import os
 import re
 import sys
 
-from PIL import Image, ImageDraw
+from PIL import Image, ImageDraw, ImageEnhance, ImageFilter
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import certainty as CT                                     # noqa: E402
@@ -31,12 +31,14 @@ import storycard as SC                                     # noqa: E402
 
 W, H, M = 1080, 1350, 56
 COL = W - 2 * M
-HEAD = (96, 92, 88, 84, 80, 76, 72, 68, 64, 60)            # both rows at one size
+HEAD = (84, 80, 76, 72, 68, 64, 60)                    # both rows at one size
 NAME, NEWS = tuple(range(56, 39, -2)), (80, 76, 72)        # a long name: its own row smaller, the news row large
-FACT = (54, 52, 50, 48)
-PIC_MIN = H // 2                                           # the picture is never less than the top half
+FACT, FACT2 = (54, 52, 50, 48), (44, 42)               # the fact on one row; a longer one on two smaller rows
+PIC = 899                                              # one picture height for every card: in the row X and Threads show, the
+                                                       # chip, title and fact of all cards sit on one line (Mohammad, 28 Dec 2026)
 FOOT = 96
 MAX_ENLARGE = 2.5                                          # past this the picture is mush at full width
+SPOT = 90                                               # the blurred panel's brightest spot under white text (0 to 255)
 AR = QM.AR
 
 
@@ -48,8 +50,23 @@ def on(root=QM.REPO):
         return False
 
 
+def panel(root=QM.REPO):
+    """ops/cadence.json "bundle_panel": "blur" (Mohammad, 28 Dec 2026) or the plain dark ground of before."""
+    try:
+        with open(os.path.join(root, 'ops', 'cadence.json'), encoding='utf-8') as f:
+            return json.load(f).get('bundle_panel') or 'plain'
+    except (OSError, ValueError):
+        return 'plain'
+
+
 def width(d, t, weight, size):
     return d.textlength(t, font=QM.font(weight, size), **AR)
+
+
+def flush(d, base, t, font, fill):
+    """One row on its baseline with its last visible pixel on the right margin (letters carry their own blank edge, which
+    grows with the size, so rows set by width alone do not line up)."""
+    d.text((W - M - d.textbbox((0, 0), t, font=font, anchor='rs', **AR)[2], base), t, font=font, fill=fill, anchor='rs', **AR)
 
 
 def head_rows(d, headline):
@@ -70,8 +87,8 @@ def head_rows(d, headline):
 
 
 def fact_rows(d, text):
-    for want in (1, 2):
-        for s in FACT:
+    for want, sizes in ((1, FACT), (2, FACT2)):
+        for s in sizes:
             rows, lone = SC.wrap_balanced(d, text, QM.font('Medium', s), COL)
             if len(rows) == want and not (want == 2 and lone) and all(width(d, r, 'Medium', s) <= COL for r in rows):
                 return s, rows
@@ -85,6 +102,19 @@ def cover(im, w, h, fx=0.5, fy=0.5, zoom=1):
     x = min(max(0, round(im.width * fx - w / 2)), im.width - w)
     y = min(max(0, round(im.height * fy - h / 2)), im.height - h)
     return im.crop((x, y, x + w, y + h)), s
+
+
+def backdrop(im, ph, fx, fy):
+    """(card-sized picture, dim): the Reels' backdrop on a still. The same picture fills the card, blurred and dimmed with
+    reel.py's own numbers (SHOW_BG_BLUR 40, SHOW_BG_DIM 0.50, a little less colour, a touch more blue). A bright picture is
+    dimmed further, until its brightest spot under the text holds white letters."""
+    w, h = W // 8, round(H / 8)
+    a, _ = cover(im, w, h, fx, fy)
+    a = ImageEnhance.Color(a.filter(ImageFilter.GaussianBlur(5))).enhance(0.85)
+    top = max(a.convert('L').crop((0, ph // 8, w, h)).getdata())
+    dim = max(0.25, min(0.50, SPOT / max(1, top)))
+    a = Image.merge('RGB', [b.point(lambda v, k=k: round(v * k)) for b, k in zip(a.split(), (dim, dim, dim + 0.06))])
+    return a.resize((W, H), Image.BICUBIC), round(dim, 2)
 
 
 def no_bars(im):
@@ -104,6 +134,8 @@ def no_bars(im):
 
 def build(c, out):
     """(info, problems) for {"headline", "fact", "label", "certainty", "image", "source"}; written only with no problem."""
+    blur = (c.get('panel') or panel()) == 'blur'           # the picture's own blurred copy behind the text
+    ink, soft = (QM.INK, (0xE6, 0xE6, 0xF2)) if blur else (QM.INK, QM.BODY)
     card = Image.new('RGB', (W, H), QM.GROUND)
     d = ImageDraw.Draw(card)
     info = {'out': out, 'kind': 'bundle', 'size': [W, H], 'label': c.get('label'), 'certainty': c.get('certainty')}
@@ -123,39 +155,37 @@ def build(c, out):
     for r in [r for _, r in hrows] + frows:
         if not SC.ARABIC_START.match(r):
             bad.append(f'row opens on Latin: {r}')
-    fl = round(fs * 1.36)
-    text_h = 34 + sum(round(s * 1.24) for s, _ in hrows) + 14 + fl * len(frows) + 26
-    ph = H - FOOT - text_h
-    if ph < PIC_MIN:
-        bad.append(f'picture {ph} px tall, under half the card')
+    ph = PIC
     fx, fy = c.get('focus') or (0.5, 0.5)
-    pic, scale = cover(no_bars(QM.fetch(c['image']).convert('RGB')), W, ph, fx, fy, c.get('zoom') or 1)
+    whole = no_bars(QM.fetch(c['image']).convert('RGB'))
+    pic, scale = cover(whole, W, ph, fx, fy, c.get('zoom') or 1)
     if scale > MAX_ENLARGE:
         bad.append(f'picture enlarged {scale:.1f}x: use a larger official picture (a Steam screenshot, not header.jpg)')
+    if blur:
+        back, info['dim'] = backdrop(whole, ph, fx, fy)
+        card.paste(back, (0, 0))
     card.paste(pic, (0, 0))
-    f = QM.font('Bold', 46)                                # the chip sits on the picture, ringed in our ground
+    f = QM.font('Bold', 46)                                # the chip sits on the picture, its edge on the text's edge
     cw, ch = round(d.textlength(c['label'], font=f, **AR)) + 60, 80
     x1, y1 = W - M, ph - 26
-    d.rounded_rectangle((x1 - cw - 8, y1 - ch - 8, x1 + 8, y1 + 8), 24, fill=QM.GROUND)
     d.rounded_rectangle((x1 - cw, y1 - ch, x1, y1), 16, fill=CT.COLOUR[c['certainty']])
     d.text((x1 - cw / 2, y1 - ch / 2), c['label'], font=f, anchor='mm', fill=QM.GROUND, **AR)
-    y = ph + 34
-    for hs, r in hrows:
-        hl = round(hs * 1.24)
-        d.text((W - M, y + hl / 2), r, font=QM.font('Bold', hs), fill=QM.INK, anchor='rm', **AR)
-        y += hl
-    y += 14
-    for r in frows:
-        d.text((W - M, y + fl / 2), r, font=QM.font('Medium', fs), fill=QM.BODY, anchor='rm', **AR)
-        y += fl
+    for (hs, r), base in zip(hrows, (ph + 114, ph + 218)):
+        flush(d, base, r, QM.font('Bold', hs), ink)
+    for r, base in zip(frows, (ph + 306,) if len(frows) == 1 else (ph + 284, ph + 338)):
+        flush(d, base, r, QM.font('Medium', fs), soft)
     top = H - FOOT
-    d.rectangle((M, top, W - M, top + 2), fill=(0x2B, 0x2A, 0x5C))
+    if blur:
+        line = Image.new('RGB', (W - 2 * M, 2), (255, 255, 255))
+        card.paste(line, (M, top), Image.new('L', line.size, 70))
+    else:
+        d.rectangle((M, top, W - M, top + 2), fill=(0x2B, 0x2A, 0x5C))
     cy = top + FOOT / 2
     mark, mask = QM.round_mark(52)
     card.paste(mark, (W - M - 52, round(cy - 26)), mask)
-    d.text((W - M - 68, cy), QM.NAME, font=QM.font('Bold', 34), fill=QM.INK, anchor='rm', **AR)
+    d.text((W - M - 68, cy), QM.NAME, font=QM.font('Bold', 34), fill=ink, anchor='rm', **AR)
     src = 'المصدر: ' + c['source']
-    d.text((M, cy), src, font=QM.font('Medium', 34), fill=QM.BODY, anchor='lm', **AR)
+    d.text((M, cy), src, font=QM.font('Medium', 34), fill=soft, anchor='lm', **AR)
     if width(d, src, 'Medium', 34) + width(d, QM.NAME, 'Bold', 34) + 110 > COL:
         bad.append('source: too long for one footer line')
     info.update(headline=[r for _, r in hrows], headline_px=[s for s, _ in hrows], fact=frows, fact_px=fs, picture=[W, ph],
