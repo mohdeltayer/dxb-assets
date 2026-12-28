@@ -1,0 +1,22 @@
+{
+ "name": "two-point-museum-explainer-direct-cover",
+ "old_rung": "picture",
+ "new_rung": "picture",
+ "kept": false,
+ "record": {
+  "cover_source": "hook-first (named by the job: tpm-cover.jpg)",
+  "cover_rung": "hook-first: named picture",
+  "cover_art": "named by the job: tpm-cover.jpg",
+  "cover_rule4": "hook-first checks: perhaps a face"
+ },
+ "stations": {
+  "picture": {
+   "result": "pass",
+   "what": "cover only: old picture, new picture; hook-first: named picture named by the job: tpm-cover.jpg; "
+  },
+  "final": {
+   "result": "pass",
+   "what": "decode clean; 27.73 s (was 27.73 s, old cover 2.53 s)"
+  }
+ }
+}
