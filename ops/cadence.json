@@ -76,6 +76,8 @@
  "colour_by_certainty_note": "25 Dec 2026 (Mohammad, card adv-20261225-to-p1-hook-colour-by-label): true makes the colour of the hook block and chip say how sure the news is (confirmed blue, reported amber, unverified periwinkle, ours green, breaking crimson) and the label word say the kind of news (templates/certainty.py), on Reels, quick images, Story cards and roundup cards; the label checks follow it. false: the colours and label checks of before.",
  "bundle_card": true,
  "bundle_card_note": "28 Dec 2026 (Mohammad, card prod-20261226-bundle-card-live): true makes story-card.yml with bundle=true draw the 4:5 bundle card (templates/bundlecard.py) for X and Threads bundles. false: the undo, the same call draws the Story card as before. Story cards, single pictures and Reels are not touched by it.",
+ "carousel": true,
+ "carousel_note": "28 Dec 2026 (Mohammad, in chat, card prod-20261228-instagram-carousel-plan): one Instagram carousel a day at most, made from one X and Threads bundle; story-card.yml with bundle=first draws its first card (templates/firstcard.py). false: the undo, samples only; X and Threads bundles are not touched by it.",
  "bundle_panel": "blur",
  "bundle_panel_note": "28 Dec 2026 (Mohammad, in chat): blur fills the bundle card behind its text with the game's own picture, blurred and dimmed as on the 16:9 Reels. plain: the undo, the dark panel of before.",
  "theme_recorded": true,
