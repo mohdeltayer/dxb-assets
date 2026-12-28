@@ -101,7 +101,7 @@
    }
   ]
  },
- "job": null,
+ "job": "jobs/live/stranger-than-heaven-wishlists-1-5-million.json",
  "done": {
   "date": {
    "result": "pass",
@@ -114,18 +114,42 @@
    "note": "publer gate (build, server: repository logs and snapshot, 54 posts): 2026-12-28-stranger-than-heaven-wishlists-1-5-million: follow-up: the same game is in Publer (logs, 2026-12-29T15:00:00Z) with another news fact; it passes, labelled follo",
    "at": "2026-12-28T18:21:52Z",
    "secs": 0.39
-  }
- },
- "inflight": {
+  },
   "template": {
-   "token": "2026-12-28T18:22:06Z",
-   "since": "2026-12-28T18:22:06Z"
+   "result": "pass",
+   "note": "story file and job built (slip.yml, 44 s)",
+   "at": "2026-12-28T18:23:26Z",
+   "secs": 80.71
+  },
+  "text_fit": {
+   "result": "pass",
+   "note": "cover hook: no form fits two lines by the estimate; the cover's own font check decides",
+   "at": "2026-12-28T18:23:26Z",
+   "secs": 0.07
+  },
+  "assets": {
+   "result": "pass",
+   "note": "",
+   "at": "2026-12-28T18:23:27Z",
+   "secs": 0.58
+  },
+  "sound": {
+   "result": "fixed",
+   "note": "numbers Reel: our bed, the trailer track stranger-than-heaven-special-show-dec-17-sega-stranger-than-heaven-teaser-trailer.mp4 ignored",
+   "at": "2026-12-28T18:23:27Z",
+   "secs": 0.04
   }
  },
+ "inflight": {},
  "work": {},
  "stopped": null,
  "finished_at": null,
  "first_report_at": "2026-12-28T08:00:00Z",
  "deadline": "2026-12-29T08:00:00Z",
- "big": false
+ "big": false,
+ "waiting": {
+  "station": "build",
+  "why": "the approval is void: a word changed after it was given (read again)",
+  "since": "2026-12-28T18:23:28Z"
+ }
 }

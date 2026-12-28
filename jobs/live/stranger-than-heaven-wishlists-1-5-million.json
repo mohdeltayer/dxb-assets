@@ -219,11 +219,7 @@
  "template": "numbers",
  "skin": "house",
  "cut": false,
- "track": [
-  "stranger-than-heaven-special-show-dec-17-sega-stranger-than-heaven-teaser-trailer.mp4",
-  0.0
- ],
- "track_from_first_shot": true,
+ "track": "bed",
  "angle": {
   "why_now": "أعلن حساب اللعبة الرقم قبل أقل من ثلاثة أسابيع على موعد الإصدار",
   "what_it_means_here": "يستطيع اللاعبون العرب على PS5 وXbox تجربة ديمو المقدمة قبل الإصدار"
@@ -269,9 +265,18 @@
  },
  "stations": {
   "text_fit": {
+   "result": "pass",
+   "at": "2026-12-28T18:23:26Z",
+   "what": "cover hook: no form fits two lines by the estimate; the cover's own font check decides"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-28T18:23:27Z"
+  },
+  "sound": {
    "result": "fixed",
-   "at": "2026-12-28T18:22:58Z",
-   "what": "lines 1-6: re-broken at whole clauses; lines 1-6: smaller text block: 48 px; lines 1-6: a long clause re-broken at a phrase boundary; lines 1-6: reading time: two whole clauses share one line; cover hook: no form fits two lines by the estim"
+   "at": "2026-12-28T18:23:27Z",
+   "what": "F1 numbers Reel: our bed, the trailer track stranger-than-heaven-special-show-dec-17-sega-stranger-than-heaven-teaser-trailer.mp4 ignored"
   }
  },
  "stations_log": [
@@ -280,6 +285,45 @@
    "at": "2026-12-28T18:22:58Z",
    "what": "lines 1-6: re-broken at whole clauses; lines 1-6: smaller text block: 48 px; lines 1-6: a long clause re-broken at a phrase boundary; lines 1-6: reading time: two whole clauses share one line; cover hook: no form fits two lines by the estim",
    "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-28T18:23:27Z",
+   "station": "assets"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-28T18:23:26Z",
+   "what": "cover hook: no form fits two lines by the estimate; the cover's own font check decides",
+   "station": "text_fit"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-28T18:23:27Z",
+   "what": "F1 numbers Reel: our bed, the trailer track stranger-than-heaven-special-show-dec-17-sega-stranger-than-heaven-teaser-trailer.mp4 ignored",
+   "station": "sound"
+  }
+ ],
+ "max_zoom": 2.0,
+ "line": {
+  "hash": "1991a3fd16b50f51",
+  "done": [
+   "assets",
+   "sound",
+   "text_fit"
+  ],
+  "at": "2026-12-28T18:23:27Z"
+ },
+ "track_ignored": [
+  "stranger-than-heaven-special-show-dec-17-sega-stranger-than-heaven-teaser-trailer.mp4",
+  0.0
+ ],
+ "bed_reason": "numbers Reel: our bed, the trailer track ignored (station F1)",
+ "sound_station": [
+  {
+   "rule": "F1",
+   "result": "fixed",
+   "what": "numbers Reel: our bed, the trailer track stranger-than-heaven-special-show-dec-17-sega-stranger-than-heaven-teaser-trailer.mp4 ignored"
   }
  ]
 }
