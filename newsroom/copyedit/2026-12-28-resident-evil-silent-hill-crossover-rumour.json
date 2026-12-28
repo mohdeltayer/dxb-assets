@@ -19,14 +19,39 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-28T21:46:20Z",
+   "by": "sonnet-helper-2",
+   "hash_read": "77dd1db32eccc2865d0db07989cae021db38b1ab1b6a23a6abb7efb8bf0c10ae",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "hook_first_block",
+     "text": "مع Silent Hill؟",
+     "why": "الكتلة تظهر وحدها أولًا وفي شبكة الحساب، وهي شبه جملة معلّقة لا تسمّي الجديد (تعاون مع Resident Evil)، فلا يفهم المشاهد ما المطروح مع Silent Hill. ومع السطر الذي تحتها «تعاون Resident Evil» تُقرأ الجملة مقلوبة: «مع Silent Hill؟ تعاون Resident Evil». المطلوب أن تسمّي الكتلة الخبر ويكمله السطر."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-28T21:47:03Z",
+   "by": "sonnet-helper-3",
+   "hash_read": "1af8ca028d4f2e5fdcadfa686b37df69cc565b438a0aa5e7225ffe027787dd0c",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
+ "event": "other",
  "approval": {
-  "id": "ce-dd2d1303b37e",
-  "hash": "dd2d1303b37e9db58dd5305d9b2933ca774f0180479280b6da1264ec44812265",
-  "at": "2026-12-28T21:25:09Z",
-  "by": "sonnet-helper",
-  "round": 2
- },
- "event": "other"
+  "id": "ce-1af8ca028d4f",
+  "hash": "1af8ca028d4f2e5fdcadfa686b37df69cc565b438a0aa5e7225ffe027787dd0c",
+  "at": "2026-12-28T21:47:03Z",
+  "by": "sonnet-helper-3",
+  "round": 4
+ }
 }
