@@ -18057,8 +18057,16 @@
  },
  "2026-12-28-alien-isolation-free-epic-dec-29": {
   "commission": "quick",
-  "since": "2026-12-28T16:11:35Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-28T20:22:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-28T20:22:00+04:00 (was: building)",
+  "since": "2026-12-28T16:14:59Z",
+  "slot": "2026-12-28T20:22:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-28-arabic-full-audio-pc-games": {
   "forms": {
@@ -18234,8 +18242,16 @@
  },
  "2026-12-28-fate-extra-record-arena-trailer": {
   "commission": "quick",
-  "since": "2026-12-28T15:10:05Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-28T20:45:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-28T20:45:00+04:00 (was: building)",
+  "since": "2026-12-28T16:14:59Z",
+  "slot": "2026-12-28T20:45:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-28-fgo-nasu-service-end-plan": {
   "commission": "reel",
@@ -18731,17 +18747,27 @@
   "forms": {
    "quick": {
     "slot": "2026-12-28T19:40:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "reel": {
     "slot": "2026-12-28T16:05:00Z",
     "state": "scheduled"
    }
   },
-  "note": "reel scheduled for 2026-12-28T16:05:00Z",
-  "since": "2026-12-28T15:46:28Z",
+  "note": "quick live 2026-12-28T15:40:19Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-28T15:40:19Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-28T15:40:19Z",
+  "quick_at": "2026-12-28T15:40:19Z",
+  "since": "2026-12-28T15:40:19Z",
   "slot": "2026-12-28T16:05:00Z",
-  "state": "scheduled"
+  "state": "quick_out"
  },
  "2026-12-28-sonic-racing-crossworlds-explainer": {
   "forms": {
