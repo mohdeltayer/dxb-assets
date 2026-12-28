@@ -1,0 +1,45 @@
+{
+ "story": "2026-12-28-sales-milestones-last-week",
+ "state": "sent_back",
+ "rounds": [
+  {
+   "at": "2026-12-28T02:20:58Z",
+   "by": "sonnet-reader-sales",
+   "hash_read": "cde2f9acdc5da0b7bb66d0c589e59ebe3be039664037b3ce366477b961cdb1b5",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "repeat",
+     "field": "spoken",
+     "text": "خمس ألعاب أعلنت أرقام مبيعات جديدة.",
+     "why": "the first line repeats the headline (أرقام مبيعات): it gives the next fact (who said it, what changes, what is not confirmed)"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-28T02:22:11Z",
+   "by": "sonnet-reader-sales-2",
+   "hash_read": "0b8f547615e0c62aa0352e4f055422e9e21ed2a5456df7c0dca3a650cbe83771",
+   "claims": 10,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "line6",
+     "text": "شحنات MELTY BLOOD",
+     "why": "الرقم يخص MELTY BLOOD: TYPE LUMINA وحدها في المصدر («Total shipments and digital sales for Melty Blood: Type Lumina»)، لكن السطر يكتب «MELTY BLOOD» فقط، وهو اسم السلسلة (وفي المصدر جزء آخر جديد هو Twi-Lumina)، فيفهم المشاهد أن 800 ألف هي مبيعات السلسلة كلها. يجب تسمية Type Lumina."
+    },
+    {
+     "kind": "meaning",
+     "field": "spoken",
+     "text": "شحنات MELTY BLOOD",
+     "why": "الرقم يخص MELTY BLOOD: TYPE LUMINA وحدها في المصدر («Total shipments and digital sales for Melty Blood: Type Lumina»)، لكن السطر يكتب «MELTY BLOOD» فقط، وهو اسم السلسلة (وفي المصدر جزء آخر جديد هو Twi-Lumina)، فيفهم المشاهد أن 800 ألف هي مبيعات السلسلة كلها. يجب تسمية Type Lumina."
+    }
+   ],
+   "result": "sent_back"
+  }
+ ],
+ "event": "other"
+}
