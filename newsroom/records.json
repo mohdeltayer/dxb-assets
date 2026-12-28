@@ -17780,7 +17780,7 @@
     "via": "buffer"
    }
   },
-  "note": "dropped: quick post done, Reel not made: overtaken, the launcher was moved to an official domain (quick post 14:25 Dubai); three dispatches used (was: quick_out)",
+  "note": "dropped: quick post done, Reel not made: superseded by the fixed notice, which has its own Reel; three renders did not pass",
   "published": [
    {
     "kind": "quick",
@@ -17795,8 +17795,8 @@
   ],
   "published_at": "2026-12-27T09:23:00Z",
   "quick_at": "2026-12-27T09:23:00Z",
-  "reason": "quick post done, Reel not made: overtaken, the launcher was moved to an official domain (quick post 14:25 Dubai); three dispatches used",
-  "since": "2026-12-27T10:25:45Z",
+  "reason": "quick post done, Reel not made: superseded by the fixed notice, which has its own Reel; three renders did not pass",
+  "since": "2026-12-28T04:45:38Z",
   "slot": "2026-12-27T13:23:00+04:00",
   "state": "dropped",
   "story_at": "2026-12-27T09:23:00Z"
@@ -18081,10 +18081,14 @@
   "story_at": "2026-12-28T01:55:00Z"
  },
  "2026-12-28-fgo-nasu-service-end-plan": {
-  "commission": "quick",
+  "commission": "reel",
   "forms": {
    "quick": {
     "slot": "2026-12-28T09:10:00+04:00",
+    "state": "scheduled"
+   },
+   "reel": {
+    "slot": "2026-12-28T09:35:00+04:00",
     "state": "scheduled"
    },
    "story": {
@@ -18092,16 +18096,20 @@
     "state": "scheduled"
    }
   },
-  "note": "story scheduled for 2026-12-28T09:10:00+04:00",
-  "since": "2026-12-28T04:15:48Z",
-  "slot": "2026-12-28T09:10:00+04:00",
+  "note": "reel scheduled for 2026-12-28T09:35:00+04:00",
+  "since": "2026-12-28T04:45:38Z",
+  "slot": "2026-12-28T09:35:00+04:00",
   "state": "scheduled"
  },
  "2026-12-28-free-fire-10th-anniversary-evo-gun": {
-  "commission": "quick",
+  "commission": "reel",
   "forms": {
    "quick": {
     "slot": "2026-12-28T08:35:00+04:00",
+    "state": "scheduled"
+   },
+   "reel": {
+    "slot": "2026-12-28T09:05:00+04:00",
     "state": "scheduled"
    },
    "story": {
@@ -18109,9 +18117,9 @@
     "state": "scheduled"
    }
   },
-  "note": "story scheduled for 2026-12-28T08:35:00+04:00",
-  "since": "2026-12-28T04:14:30Z",
-  "slot": "2026-12-28T08:35:00+04:00",
+  "note": "reel scheduled for 2026-12-28T09:05:00+04:00",
+  "since": "2026-12-28T04:45:38Z",
+  "slot": "2026-12-28T09:05:00+04:00",
   "state": "scheduled"
  },
  "2026-12-28-gta-vi-cal-hampton-actor-selfie-takedown": {
@@ -18186,17 +18194,31 @@
   "forms": {
    "reel": {
     "slot": "2026-12-28T04:20:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": null,
-    "state": "scheduled"
+    "state": "published"
    }
   },
-  "note": "reel scheduled for 2026-12-28T04:20:00Z",
-  "since": "2026-12-28T03:55:56Z",
+  "note": "reel live 2026-12-28T04:20:58Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-28T04:20:58Z"
+   },
+   {
+    "kind": "story",
+    "published_at": "2026-12-28T04:45:38Z"
+   }
+  ],
+  "published_at": "2026-12-28T04:20:58Z",
+  "reel_at": "2026-12-28T04:20:58Z",
+  "since": "2026-12-28T04:20:58Z",
   "slot": "2026-12-28T04:20:00Z",
-  "state": "scheduled"
+  "state": "published",
+  "story_at": "2026-12-28T04:45:38Z"
  },
  "2026-12-28-pokopia-delibird-new-year-fireworks": {
   "commission": "reel",
