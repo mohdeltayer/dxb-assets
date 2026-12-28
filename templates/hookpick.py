@@ -293,7 +293,7 @@ def places_for(job):
     import hookfirst as HF
     import reel
     out = []
-    for foot in FEET:
+    for foot in HF.open_places(job, FEET):      # 28 Dec 2026: only places the drawing step accepts (Finish the Kabsa)
         j = dict(job, _hf={'foot': foot})
         lay = HF.layout(j)
         if lay['top'] >= reel.G.SAFE_TOP + 5:

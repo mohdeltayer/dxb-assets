@@ -105,11 +105,15 @@ class CopyEdit(unittest.TestCase):
         self.assertEqual(CE.gate(SID, self.root)[0], 0)
 
 
+#: a stand-in Reel: its first 2.5 s carry the hook block (right edge on the text margin), the rest does not
+COVER = "color=c=navy:s=1080x1920:d=6,drawbox=x=310:y=1070:w=600:h=270:color=0x28B6F6:t=fill:enable='lt(t,2.5)'"
+
+
 class FinalViewing(unittest.TestCase):
     def setUp(self):
         self.root = make_root()
         self.mp4 = os.path.join(self.root, 'cards', '2026-12', 'studio-x-closing-ign-reel-v1.mp4')
-        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'lavfi', '-i', 'color=c=navy:s=270x480:d=6', '-pix_fmt',
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'lavfi', '-i', COVER, '-pix_fmt',
                         'yuv420p', self.mp4], check=True, timeout=60)
         CE.ingest(SID, {'faults': []}, 'reader-1', root=self.root)
         os.environ['FINALVIEW_DIR'] = ''
@@ -135,6 +139,14 @@ class FinalViewing(unittest.TestCase):
         s = json.load(open(p))
         s['texts']['x'] = 'تقرير: سيغلق Studio X غدًا'
         json.dump(s, open(p, 'w'), ensure_ascii=False)
+        self.assertEqual(FV.submit_gate(SID, self.mp4, self.root)[0], 3)
+
+    def test_a_reel_that_opens_on_its_body_is_sent_back(self):
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'lavfi', '-i', 'color=c=navy:s=1080x1920:d=6', '-pix_fmt',
+                        'yuv420p', self.mp4], check=True, timeout=60)
+        rec = self._view({'believes': ['Studio X is closing'], 'faults': []})       # the viewer saw nothing wrong
+        self.assertEqual(rec['state'], 'sent_back')
+        self.assertIn('no hook block', json.dumps(rec, ensure_ascii=False))
         self.assertEqual(FV.submit_gate(SID, self.mp4, self.root)[0], 3)
 
     def test_a_fault_names_its_owner_and_nothing_is_fixed(self):

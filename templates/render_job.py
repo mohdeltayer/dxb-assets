@@ -3985,6 +3985,10 @@ def cover_only_run(job):
     os.remove(clean)
     if not kept and _probe_dur(body) - before < 0.5:
         raise SystemExit('render_job: cover only: no cover could be built; the old Reel stands')
+    import hookfirst as HF                      # 28 Dec 2026 (Finish the Kabsa): "kept the old cover" on a Reel that never had one
+    fault = HF.cover_fault(body)
+    if fault:
+        raise SystemExit(f'render_job: cover only: {fault}; the old Reel stands')
     new_rung = ('picture' if kept or not OP.name_on_ground(job) else 'name')
     shutil.move(body, out)
     fr = re.sub(r'\.mp4$', '', out) + '-cover.jpg'
@@ -4071,6 +4075,8 @@ def run(job, draft=False):
     if not draft:
         import hookpick as HPK_
         HPK_.named_stop(job, C.U)               # a cover the desk fixed is there and usable, or nothing is rendered
+        import hookfirst as HF_
+        HF_.places_stop(job)                    # and the hook block has a place the drawing step accepts
     if job.get('layout') != 'showcase' and job.get('kind') not in ('breaking', 'famitsu') and not VM \
             and not vertical_source(job) and not designed(job):
         try:                                    # rule 10 (Mohammad, 10 Dec 2026): a footage shot that would be enlarged

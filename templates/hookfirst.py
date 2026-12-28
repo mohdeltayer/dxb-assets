@@ -365,10 +365,99 @@ def extras(job, first, later):
     return out
 
 
+class NoCover(ValueError):
+    """The Reel does not open on its cover: a hard stop, never softened into a warning (Finish the Kabsa, 28 Dec 2026)."""
+    hard = True
+
+
+BLOCK_MIN_H = 88                            # px: one row at 72 px is a 102 px block; the body's chip is 75
+
+
+def block_seen(im):
+    """(top, bottom) of the hook block on a frame, or None. Read from the picture alone, no fonts and no job: a tall flat
+    panel in one of our colours whose right edge stands on the text margin. The body's chip is too low to count."""
+    import numpy as np
+    from PIL import Image
+    x1 = 910                                                # reel.W - reel.R; a test holds the two together
+    a = np.asarray(im.convert('RGB').resize((1080, 1920), Image.BILINEAR), float)
+    inside, outside = a[:, x1 - 20:x1 - 5], a[:, x1 + 6:x1 + 20].mean(1)
+    mean, flat = inside.mean(1), inside.std(1).max(1) < 12
+    best = None
+    for c in palette():
+        c = np.asarray(c, float)
+        ok = flat & (np.abs(mean - c).max(1) < 26) & (np.abs(outside - c).max(1) > 26)
+        run = 0
+        for y in range(len(ok) + 1):
+            if y < len(ok) and ok[y]:
+                run += 1
+                continue
+            if run + 2 * 6 >= BLOCK_MIN_H and (best is None or run > best[1] - best[0]):
+                best = (y - run, y)
+            run = 0
+    return best
+
+
+def palette():
+    """Every colour the block can take: how sure the news is, and the theme colours of before."""
+    out = list(CT.COLOUR.values())
+    try:
+        import reel
+        out += [tuple(v[:3]) for v in reel.G.ACCENTS.values()]
+    except Exception:                           # noqa: BLE001  no drawing library here: the five colours
+        pass
+    return list(dict.fromkeys(out))
+
+
+def cover_fault(video):
+    """None, or the plain sentence saying the finished Reel's first frame is not the cover with its hook block."""
+    import subprocess
+    import tempfile
+    from PIL import Image
+    if not on():
+        return None
+    with tempfile.TemporaryDirectory(prefix='cover-') as d:
+        p = os.path.join(d, 'f.png')
+        subprocess.run(['ffmpeg', '-nostdin', '-y', '-v', 'error', '-i', video, '-frames:v', '1', p], check=True)
+        seen = block_seen(Image.open(p))
+    return None if seen else 'the first frame has no hook block: the Reel does not open on its cover'
+
+
+def open_places(job, feet):
+    """The block places `card` accepts, in the order given: a place it refuses is never offered to the picture step."""
+    import reel
+    out = []
+    for foot in feet:
+        j = dict(job, _hf={'foot': foot})
+        lay = layout(j)
+        try:
+            for t in (SETTLED, 0.0):
+                reel.grid_corner_clear(frame(j, t, lay), 'hook first')
+        except ValueError:
+            continue
+        if lay['top'] >= reel.GRID_TOP and lay['foot'] <= reel.G.SAFE_BOTTOM:
+            out.append(foot)
+    return out
+
+
+def places_stop(job):
+    """Before the render: the opening must have at least one place for its block, else the job stops with the reason."""
+    if not spec(job):
+        return
+    import hookpick as HP
+    if not HP.places_for(job):
+        raise SystemExit('render_job: the cover has no place for its hook block (every place reaches the grid tile corner or '
+                         'leaves the safe zone); shorten the hook')
+
+
 def check_first(job, video):
     """Stops a render whose cover shows more than the block (Mohammad, 25 Dec 2026): the first frame of the finished Reel
     is read, and the chip or the line on it is a hard stop. Nothing for the old cover or a Reel with no opening."""
-    if not spec(job) or not job.get('_hf'):
+    if not spec(job):
+        return None
+    fault = cover_fault(video) if job.get('opener') or job.get('_hf') else None
+    if fault:
+        raise NoCover(f'hook first: {fault}')
+    if not job.get('_hf'):
         return None
     import subprocess
     import tempfile

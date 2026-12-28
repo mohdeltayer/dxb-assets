@@ -18093,17 +18093,39 @@
   "forms": {
    "quick": {
     "slot": "2026-12-28T16:40:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": null,
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-28T16:40:00+04:00",
-  "since": "2026-12-28T12:14:39Z",
+  "note": "quick live 2026-12-28T12:40:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-28T12:40:00Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2026-12-28T12:40:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-28T12:40:00Z",
+  "quick_at": "2026-12-28T12:40:00Z",
+  "since": "2026-12-28T12:40:00Z",
   "slot": "2026-12-28T16:40:00+04:00",
-  "state": "scheduled"
+  "state": "published",
+  "story_at": "2026-12-28T12:40:00Z"
+ },
+ "2026-12-28-dorico-no-toshokan-switch-april-29": {
+  "commission": "quick",
+  "since": "2026-12-28T13:19:22Z",
+  "state": "building"
  },
  "2026-12-28-draw-a-lie-release-jan-14": {
   "commission": "quick",
@@ -18257,6 +18279,10 @@
     "state": "published",
     "via": "buffer"
    },
+   "reel": {
+    "slot": "2026-12-28T13:30:00Z",
+    "state": "scheduled"
+   },
    "story": {
     "state": "published",
     "via": "buffer"
@@ -18365,9 +18391,21 @@
   "state": "published"
  },
  "2026-12-28-gundam-battle-operation-2-online-end-2027": {
-  "commission": "quick",
-  "since": "2026-12-28T12:10:35Z",
-  "state": "building"
+  "commission": "reel",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-28T17:15:00+04:00",
+    "state": "scheduled"
+   },
+   "story": {
+    "slot": null,
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-28T17:15:00+04:00",
+  "since": "2026-12-28T12:45:33Z",
+  "slot": "2026-12-28T17:15:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-28-hades-2-silksong-switch-us-eshop-price-cut": {
   "commission": "quick",
@@ -18468,6 +18506,11 @@
   "state": "published",
   "story_at": "2026-12-28T04:45:38Z"
  },
+ "2026-12-28-pokemon-winds-waves-pokopia-development-ohmori": {
+  "commission": "reel",
+  "since": "2026-12-28T13:13:12Z",
+  "state": "building"
+ },
  "2026-12-28-pokopia-delibird-new-year-fireworks": {
   "commission": "reel",
   "forms": {
@@ -18532,6 +18575,23 @@
   "slot": "2026-12-28T03:45:00Z",
   "state": "overdue"
  },
+ "2026-12-28-schedule-i-update-0-4-9-visuals": {
+  "commission": "quick",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-28T17:27:00+04:00",
+    "state": "scheduled"
+   },
+   "story": {
+    "slot": "2026-12-28T17:27:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "story scheduled for 2026-12-28T17:27:00+04:00",
+  "since": "2026-12-28T13:18:26Z",
+  "slot": "2026-12-28T17:27:00+04:00",
+  "state": "scheduled"
+ },
  "2026-12-28-sonic-racing-crossworlds-explainer": {
   "forms": {
    "reel": {
@@ -18568,7 +18628,8 @@
    },
    "reel": {
     "slot": "2026-12-28T12:30:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": "2026-12-28T10:28:00Z",
@@ -18576,7 +18637,7 @@
     "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-28T12:30:00Z (was: quick_out)",
+  "note": "reel live 2026-12-28T12:30:56Z (was: scheduled)",
   "published": [
    {
     "kind": "quick",
@@ -18587,13 +18648,18 @@
     "kind": "story",
     "published_at": "2026-12-28T10:28:10Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-28T12:45:15Z"
    }
   ],
   "published_at": "2026-12-28T10:28:05Z",
   "quick_at": "2026-12-28T10:28:05Z",
-  "since": "2026-12-28T11:47:52Z",
+  "reel_at": "2026-12-28T12:45:15Z",
+  "since": "2026-12-28T12:30:56Z",
   "slot": "2026-12-28T12:30:00Z",
-  "state": "scheduled",
+  "state": "published",
   "story_at": "2026-12-28T10:28:10Z"
  },
  "2026-12-28-the-end-of-history-full-release-jan-11": {
