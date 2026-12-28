@@ -41,12 +41,12 @@
  "date": "2026-12-28",
  "footage": [
   {
-   "file": "coh-clip.mp4",
-   "repo": "live/2026-12-28/coh-clip.mp4",
-   "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/a373b48b1a966a31c22680b8abd5d9ba1f3b9628/live/2026-12-28/coh-clip.mp4",
+   "file": "coh-clip2.mp4",
+   "repo": "live/2026-12-28/coh-clip2.mp4",
+   "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/55bbaa9fd1f052f0132ed2d14c87805d05e7a306/live/2026-12-28/coh-clip2.mp4",
    "exact_game_ok": true,
    "game": "Company of Heroes",
-   "seconds": 13.9,
+   "seconds": 13.8,
    "start": 0,
    "own_trailer": true,
    "note": "gameplay only, cut from the official Date Reveal Trailer on Steam"
@@ -64,7 +64,7 @@
  "footage_source": "https://store.steampowered.com/app/4691270/",
  "shots": [
   [
-   "coh-clip.mp4",
+   "coh-clip2.mp4",
    2.01,
    1.84,
    [
@@ -75,7 +75,7 @@
    ]
   ],
   [
-   "coh-clip.mp4",
+   "coh-clip2.mp4",
    3.85,
    2.5,
    [
@@ -86,7 +86,7 @@
    ]
   ],
   [
-   "coh-clip.mp4",
+   "coh-clip2.mp4",
    6.35,
    2.5,
    [
@@ -97,7 +97,7 @@
    ]
   ],
   [
-   "coh-clip.mp4",
+   "coh-clip2.mp4",
    8.85,
    2.6,
    [
@@ -108,9 +108,9 @@
    ]
   ],
   [
-   "coh-clip.mp4",
+   "coh-clip2.mp4",
    11.45,
-   2.45,
+   1.92,
    [
     [
      0.0,
@@ -180,7 +180,7 @@
  },
  "bed_reason": "a date story over the game's own gameplay: our bed",
  "game_footage": false,
- "out": "cards/2026-12/company-of-heroes-de-feb-11-direct-reel.mp4",
+ "out": "cards/2026-12/company-of-heroes-de-feb-11-direct-reel-v2.mp4",
  "opener_hook": "نسخة Company of Heroes\nالمحسنة 11 فبراير",
  "hook_short": "نسخة Company of Heroes\nالمحسنة 11 فبراير",
  "decision_log": {
@@ -206,54 +206,11 @@
   "reel_x": "موعد الإصدار: من يعود إلى الجبهة؟ النسخة المحسنة من Company of Heroes ستصدر يوم 11 فبراير 2027، ومعها التوسعتان Opposing Fronts و Tales of Valor.",
   "reel_threads": "موعد الإصدار: من يعود إلى الجبهة؟ النسخة المحسنة من Company of Heroes ستصدر يوم 11 فبراير 2027، ومعها التوسعتان Opposing Fronts و Tales of Valor.\n\nالمصدر: متجر Steam"
  },
- "text_fit": {
-  "fitted": true,
-  "result": "fixed"
- },
- "stations": {
-  "text_fit": {
-   "result": "fixed",
-   "at": "2026-12-28T18:26:09Z",
-   "what": "«تصل» -> «ستصدر» (glossary: Release verbs); cover hook: no form fits two lines by the estimate; the cover's own font check decides"
-  },
-  "sound": {
-   "result": "pass",
-   "at": "2026-12-28T18:28:46Z"
-  },
-  "assets": {
-   "result": "pass",
-   "at": "2026-12-28T18:28:46Z"
-  }
- },
- "stations_log": [
-  {
-   "result": "fixed",
-   "at": "2026-12-28T18:26:09Z",
-   "what": "«تصل» -> «ستصدر» (glossary: Release verbs); cover hook: no form fits two lines by the estimate; the cover's own font check decides",
-   "station": "text_fit"
-  },
-  {
-   "result": "pass",
-   "at": "2026-12-28T18:28:46Z",
-   "station": "sound"
-  },
-  {
-   "result": "pass",
-   "at": "2026-12-28T18:28:46Z",
-   "station": "assets"
-  }
- ],
- "sound_station": [
-  {
-   "result": "pass",
-   "what": ""
-  }
- ],
  "distinct_pictures": 0,
  "freshness": {
   "assets": [
    {
-    "file": "coh-clip.mp4",
+    "file": "coh-clip2.mp4",
     "kind": "video",
     "date": null,
     "how": "unknown"
@@ -267,6 +224,34 @@
   ],
   "latest_release": null,
   "actions": [],
-  "secs": 0.9
- }
+  "secs": 0.5
+ },
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "stations": {
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-28T18:46:21Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-28T18:46:21Z"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "pass",
+   "at": "2026-12-28T18:46:21Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-28T18:46:21Z",
+   "station": "assets"
+  }
+ ]
 }
