@@ -43,7 +43,7 @@ notice). They wait in the tray and go out grouped by theme, one picture card per
   [task text]
 - A bundle goes to X and Threads together. [23 Dec]
 - A bundle uses the 4:5 bundle card, one per game: `story-card.yml` with `bundle=true`, the lines in `bundle_card`, and an
-  official picture at least 1000 px wide in `image`. A refused card: that whole bundle uses the Story card. [28 Dec, card
+  official picture at least 1000 px wide in `image`. The server blurs that picture behind the text. A refused card: that whole bundle uses the Story card. [28 Dec, card
   prod-20261226-bundle-card-live]
 - Four themes: «عروض ومجانيات»، «جرّبها الآن»، «مواعيد الإصدارات»، «تحديثات وإضافات». The first three are in the
   task text; the rulebook card adds the fourth.
