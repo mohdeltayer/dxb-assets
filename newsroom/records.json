@@ -18060,17 +18060,27 @@
   "forms": {
    "quick": {
     "slot": "2026-12-28T20:22:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "reel": {
     "slot": "2026-12-28T17:30:00Z",
     "state": "scheduled"
    }
   },
-  "note": "reel scheduled for 2026-12-28T17:30:00Z",
-  "since": "2026-12-28T16:32:05Z",
+  "note": "quick live 2026-12-28T16:22:00Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-28T16:22:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-28T16:22:00Z",
+  "quick_at": "2026-12-28T16:22:00Z",
+  "since": "2026-12-28T16:22:00Z",
   "slot": "2026-12-28T17:30:00Z",
-  "state": "scheduled"
+  "state": "quick_out"
  },
  "2026-12-28-arabic-full-audio-pc-games": {
   "forms": {
@@ -18107,8 +18117,16 @@
  },
  "2026-12-28-company-of-heroes-definitive-edition-feb-11": {
   "commission": "quick",
-  "since": "2026-12-28T17:12:38Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-28T22:05:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-28T22:05:00+04:00 (was: building)",
+  "since": "2026-12-28T17:19:55Z",
+  "slot": "2026-12-28T22:05:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-28-doja-cat-apologizes-square-enix-phishing": {
   "commission": "quick",
@@ -18146,8 +18164,16 @@
  },
  "2026-12-28-dorico-no-toshokan-switch-april-29": {
   "commission": "quick",
-  "since": "2026-12-28T13:19:22Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-28T22:05:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-28T22:05:00+04:00 (was: building)",
+  "since": "2026-12-28T17:19:55Z",
+  "slot": "2026-12-28T22:05:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-28-draw-a-lie-release-jan-14": {
   "commission": "quick",
@@ -18254,13 +18280,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-28T20:45:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-28T20:45:00+04:00 (was: building)",
-  "since": "2026-12-28T16:14:59Z",
+  "note": "quick live 2026-12-28T16:45:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-28T16:45:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-28T16:45:00Z",
+  "quick_at": "2026-12-28T16:45:00Z",
+  "since": "2026-12-28T16:45:00Z",
   "slot": "2026-12-28T20:45:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-28-fgo-nasu-service-end-plan": {
   "commission": "reel",
@@ -18774,7 +18810,7 @@
   "published": [
    {
     "kind": "quick",
-    "published_at": "2026-12-28T15:40:19Z",
+    "published_at": "2026-12-28T15:40:00Z",
     "via": "buffer"
    },
    {
@@ -18782,8 +18818,8 @@
     "published_at": "2026-12-28T16:32:05Z"
    }
   ],
-  "published_at": "2026-12-28T15:40:19Z",
-  "quick_at": "2026-12-28T15:40:19Z",
+  "published_at": "2026-12-28T15:40:00Z",
+  "quick_at": "2026-12-28T15:40:00Z",
   "reel_at": "2026-12-28T16:32:05Z",
   "since": "2026-12-28T16:05:00Z",
   "slot": "2026-12-28T16:05:00Z",
@@ -18861,7 +18897,20 @@
  },
  "2026-12-28-the-end-of-history-full-release-jan-11": {
   "commission": "quick",
-  "since": "2026-12-28T11:13:34Z",
+  "forms": {
+   "quick": {
+    "slot": "2026-12-28T22:05:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-28T22:05:00+04:00 (was: building)",
+  "since": "2026-12-28T17:19:55Z",
+  "slot": "2026-12-28T22:05:00+04:00",
+  "state": "scheduled"
+ },
+ "2026-12-28-thronehex-beta-free-until-jan-7": {
+  "commission": "quick",
+  "since": "2026-12-28T17:19:55Z",
   "state": "building"
  },
  "2026-12-28-torchlight-infinite-assassins-creed-collab-jan-15": {
@@ -18901,6 +18950,11 @@
   "slot": "2026-12-28T13:00:00Z",
   "state": "overdue",
   "story_at": "2026-12-28T10:43:10Z"
+ },
+ "2026-12-28-tutorial-hell-demo-steam": {
+  "commission": "quick",
+  "since": "2026-12-28T17:19:55Z",
+  "state": "building"
  },
  "2026-12-28-two-point-museum-explainer": {
   "forms": {
