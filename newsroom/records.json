@@ -18532,17 +18532,34 @@
   "forms": {
    "quick": {
     "slot": "2026-12-28T17:56:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": "2026-12-28T17:56:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "story scheduled for 2026-12-28T17:56:00+04:00",
-  "since": "2026-12-28T13:48:33Z",
+  "note": "quick live 2026-12-28T13:56:00Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-28T13:56:00Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2026-12-28T13:56:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-28T13:56:00Z",
+  "quick_at": "2026-12-28T13:56:00Z",
+  "since": "2026-12-28T13:56:00Z",
   "slot": "2026-12-28T17:56:00+04:00",
-  "state": "scheduled"
+  "state": "quick_out",
+  "story_at": "2026-12-28T13:56:00Z"
  },
  "2026-12-28-pokemon-winds-waves-pokopia-development-ohmori-r2": {
   "commission": "reel",
