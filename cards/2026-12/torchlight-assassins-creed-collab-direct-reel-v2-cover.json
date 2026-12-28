@@ -1,0 +1,22 @@
+{
+ "name": "torchlight-assassins-creed-collab-direct-cover",
+ "old_rung": "picture",
+ "new_rung": "picture",
+ "kept": false,
+ "record": {
+  "cover_source": "hook-first (named by the job: torchlight-hero.jpg)",
+  "cover_rung": "hook-first: named picture",
+  "cover_art": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/b268387453fbc0c2c7c33f21e567f47fbd6384f2/live/2026-12-28/torchlight-hero.jpg",
+  "cover_rule4": "hook-first checks: perhaps a face"
+ },
+ "stations": {
+  "picture": {
+   "result": "pass",
+   "what": "cover only: old picture, new picture; hook-first: named picture https://raw.githubusercontent.com/mohdeltayer/dxb-assets/b268387453fbc0c2c7c33f21e567f47fbd6384f2/live/2026-12-28/torchlight-hero.jpg; "
+  },
+  "final": {
+   "result": "pass",
+   "what": "decode clean; 24.23 s (was 24.23 s, old cover 2.53 s)"
+  }
+ }
+}
