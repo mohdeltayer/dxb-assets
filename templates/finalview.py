@@ -237,6 +237,11 @@ def readback(ref, file=None, outdir=None, root=ROOT):
             import hookfirst as HF                # hook-first on: the opening is in the video, always
             if not HF.on() and job.get('cover_in_video') is False and not EG.thumb_of(video):   # 23 Dec 2026: the cover beside the Reel
                 raise ValueError('the job keeps its cover out of the video but no cover picture is beside the Reel')
+            nc = HF.cover_fault(video)             # 28 Dec 2026: Finish the Kabsa was approved opening on its body
+            if nc:
+                flags.append({'kind': 'cover_not_full', 'where': 'cover', 'text': nc,
+                              'why': 'every Reel opens on the full-screen cover with its hook block; the viewer cannot '
+                                     'clear this and the Reel is not booked'})
             for w in EG.check(video, until=1.0):
                 flags.append({'kind': 'cover_not_full', 'where': 'cover', 'text': w,
                               'why': 'the cover must be one picture full screen (cover_one_pattern): the cover station '
