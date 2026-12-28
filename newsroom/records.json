@@ -18395,17 +18395,34 @@
   "forms": {
    "quick": {
     "slot": "2026-12-28T17:15:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": null,
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-28T17:15:00+04:00",
-  "since": "2026-12-28T12:45:33Z",
+  "note": "quick live 2026-12-28T13:15:00Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-28T13:15:00Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2026-12-28T13:15:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-28T13:15:00Z",
+  "quick_at": "2026-12-28T13:15:00Z",
+  "since": "2026-12-28T13:15:00Z",
   "slot": "2026-12-28T17:15:00+04:00",
-  "state": "scheduled"
+  "state": "quick_out",
+  "story_at": "2026-12-28T13:15:00Z"
  },
  "2026-12-28-hades-2-silksong-switch-us-eshop-price-cut": {
   "commission": "quick",
@@ -18508,8 +18525,20 @@
  },
  "2026-12-28-pokemon-winds-waves-pokopia-development-ohmori": {
   "commission": "reel",
-  "since": "2026-12-28T13:13:12Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-28T17:56:00+04:00",
+    "state": "scheduled"
+   },
+   "story": {
+    "slot": "2026-12-28T17:56:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "story scheduled for 2026-12-28T17:56:00+04:00",
+  "since": "2026-12-28T13:48:33Z",
+  "slot": "2026-12-28T17:56:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-28-pokopia-delibird-new-year-fireworks": {
   "commission": "reel",
@@ -18580,17 +18609,34 @@
   "forms": {
    "quick": {
     "slot": "2026-12-28T17:27:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": "2026-12-28T17:27:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "story scheduled for 2026-12-28T17:27:00+04:00",
-  "since": "2026-12-28T13:18:26Z",
+  "note": "quick live 2026-12-28T13:27:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-28T13:27:00Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2026-12-28T13:27:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-28T13:27:00Z",
+  "quick_at": "2026-12-28T13:27:00Z",
+  "since": "2026-12-28T13:27:00Z",
   "slot": "2026-12-28T17:27:00+04:00",
-  "state": "scheduled"
+  "state": "published",
+  "story_at": "2026-12-28T13:27:00Z"
  },
  "2026-12-28-sonic-racing-crossworlds-explainer": {
   "forms": {
