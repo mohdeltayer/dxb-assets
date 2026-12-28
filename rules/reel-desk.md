@@ -85,6 +85,7 @@ fresh stories, held ones, then two ahead.
   4. The footage decides on the retro bed, not only the chip «في مثل هذا اليوم».
   5. Check before scheduling: a track from a different game or release than the footage fails, unless the reason is written
      in the job.
+- **Our bed and jingle follow the kind of news** (map: `rules/shared.md`, Music). [28 Dec]
 
 ## 6. Checks
 
