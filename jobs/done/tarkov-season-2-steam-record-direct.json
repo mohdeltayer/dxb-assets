@@ -39,12 +39,12 @@
  "date": "2026-12-28",
  "footage": [
   {
-   "file": "tarkov-untar-control.mp4",
-   "url": "https://video.akamai.steamstatic.com/store_trailers/3932890/711557621/2311b06bd93706eda737d80d78ce2e4b6dd5ca01/1798296121/hls_264_master.m3u8?t=1798297090",
-   "stream": true,
-   "seconds": 124,
+   "file": "tarkov-s2-clean.mp4",
+   "repo": "live/2026-12-28/tarkov-s2-clean.mp4",
+   "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/main/live/2026-12-28/tarkov-s2-clean.mp4",
+   "seconds": 17,
    "start": 0,
-   "note": "official Untar Control (season 2) trailer on Steam",
+   "note": "clean cut of the official Untar Control (season 2) trailer on Steam",
    "game": "Escape from Tarkov",
    "own_trailer": true,
    "exact_game_ok": true
@@ -72,9 +72,9 @@
  "footage_source": "https://store.steampowered.com/app/3932890/",
  "shots": [
   [
-   "tarkov-untar-control.mp4",
-   13.4,
-   2.36,
+   "tarkov-s2-clean.mp4",
+   0.2,
+   1.6,
    [
     [
      0.0,
@@ -83,9 +83,15 @@
    ]
   ],
   [
-   "tarkov-untar-control.mp4",
-   37.6,
+   "tarkov-s2-clean.mp4",
+   4.4,
    2.84,
+   0.27
+  ],
+  [
+   "tarkov-s2-clean.mp4",
+   7.3,
+   1.3,
    [
     [
      0.0,
@@ -94,14 +100,8 @@
    ]
   ],
   [
-   "tarkov-untar-control.mp4",
-   40.6,
-   2.8,
-   0.0
-  ],
-  [
-   "tarkov-untar-control.mp4",
-   54.3,
+   "tarkov-s2-clean.mp4",
+   10.35,
    2.6,
    [
     [
@@ -111,9 +111,9 @@
    ]
   ],
   [
-   "tarkov-untar-control.mp4",
-   58.25,
-   3.99,
+   "tarkov-s2-clean.mp4",
+   13.2,
+   2.43,
    [
     [
      0.0,
@@ -122,8 +122,8 @@
    ]
   ],
   [
-   "tarkov-untar-control.mp4",
-   27.39,
+   "tarkov-s2-clean.mp4",
+   2.85,
    1.21,
    [
     [
@@ -221,50 +221,10 @@
   "block": "رقم Tarkov\nبلغ 60 ألفًا",
   "line": "على Steam مع الموسم الثاني"
  },
- "text_fit": {
-  "fitted": true,
-  "result": "fixed"
+ "rerender": {
+  "reason": "render fault",
+  "note": "graphic cover in v1 and v2, rebuilt on the clean cut; the first dispatch had no out field and a shot past the end"
  },
- "stations": {
-  "text_fit": {
-   "result": "fixed",
-   "at": "2026-12-28T10:22:57Z",
-   "what": "lines 1-2: re-broken at whole clauses; lines 1-2: reading time: two whole clauses share one line; lines 1-2: reading time: a line is still short of its shots; the render lengthens the shot under it"
-  },
-  "sound": {
-   "result": "pass",
-   "at": "2026-12-28T10:22:59Z",
-   "what": "F1 numbers Reel on our bed"
-  },
-  "assets": {
-   "result": "pass",
-   "at": "2026-12-28T10:41:30Z"
-  }
- },
- "stations_log": [
-  {
-   "result": "fixed",
-   "at": "2026-12-28T10:22:57Z",
-   "what": "lines 1-2: re-broken at whole clauses; lines 1-2: reading time: two whole clauses share one line; lines 1-2: reading time: a line is still short of its shots; the render lengthens the shot under it",
-   "station": "text_fit"
-  },
-  {
-   "result": "pass",
-   "at": "2026-12-28T10:22:59Z",
-   "what": "F1 numbers Reel on our bed",
-   "station": "sound"
-  },
-  {
-   "result": "pass",
-   "at": "2026-12-28T10:23:01Z",
-   "station": "assets"
-  },
-  {
-   "result": "pass",
-   "at": "2026-12-28T10:41:30Z",
-   "station": "assets"
-  }
- ],
  "sound_station": [
   {
    "rule": "F1",
@@ -272,14 +232,43 @@
    "what": "numbers Reel on our bed"
   }
  ],
+ "stations": {
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-28T11:22:37Z",
+   "what": "F1 numbers Reel on our bed"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-28T11:29:12Z"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "pass",
+   "at": "2026-12-28T11:22:37Z",
+   "what": "F1 numbers Reel on our bed",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-28T11:22:39Z",
+   "station": "assets"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-28T11:29:12Z",
+   "station": "assets"
+  }
+ ],
  "distinct_pictures": 0,
  "freshness": {
   "assets": [
    {
-    "file": "tarkov-untar-control.mp4",
+    "file": "tarkov-s2-clean.mp4",
     "kind": "video",
-    "date": "2026-12-26",
-    "how": "dated url"
+    "date": null,
+    "how": "unknown"
    },
    {
     "file": "tarkov-s2-cover2.jpg",
@@ -296,43 +285,7 @@
   ],
   "latest_release": null,
   "actions": [],
-  "secs": 0.8
+  "secs": 0.7
  },
- "out": "cards/2026-12/tarkov-season-2-steam-record-direct-reel-v2.mp4",
- "blocked_add": [
-  [
-   "tarkov-untar-control.mp4",
-   44.6,
-   53.6,
-   "blood or bodies"
-  ],
-  [
-   "tarkov-untar-control.mp4",
-   63.0,
-   66.0,
-   "blood or bodies"
-  ],
-  [
-   "tarkov-untar-control.mp4",
-   74.0,
-   78.0,
-   "blood or bodies"
-  ],
-  [
-   "tarkov-untar-control.mp4",
-   94.0,
-   98.0,
-   "blood or bodies"
-  ],
-  [
-   "tarkov-untar-control.mp4",
-   105.5,
-   110.0,
-   "blood or bodies"
-  ]
- ],
- "rerender": {
-  "reason": "graphic cover",
-  "note": "the server picked a frame with blood and a body for the cover; stretches blocked, new named still"
- }
+ "out": "cards/2026-12/tarkov-season-2-steam-record-direct-reel-v3.mp4"
 }
