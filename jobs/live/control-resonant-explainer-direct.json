@@ -60,7 +60,7 @@
    4,
    [
     [
-     "تلعب فيها بشخصية Dylan Faden\nالذي يخرج من احتجاز دام سنوات\nإلى مانهاتن المشوّهة.",
+     "تلعب فيها بشخصية Dylan Faden\nالذي يخرج من احتجاز دام سنوات\nإلى مانهاتن المشوّهة،",
      {
       "size": 40
      }
@@ -153,7 +153,7 @@
    }
   ]
  ],
- "spoken": "لعبة أكشن وأدوار من Remedy، وهي تتمة لعبة CONTROL، وصدرت يوم 24 سبتمبر. تلعب فيها بشخصية Dylan Faden الذي يخرج من احتجاز دام سنوات إلى مانهاتن المشوّهة. وتقاتل بسلاح يتغيّر شكله اسمه Aberrant، ومعه قدرات خارقة. وهي متوفرة على Steam، ولا تذكر صفحتها هناك دعم اللغة العربية.",
+ "spoken": "لعبة أكشن وأدوار من Remedy، وهي تتمة لعبة CONTROL، وصدرت يوم 24 سبتمبر. تلعب فيها بشخصية Dylan Faden الذي يخرج من احتجاز دام سنوات إلى مانهاتن المشوّهة، وتقاتل بسلاح يتغيّر شكله اسمه Aberrant، ومعه قدرات خارقة. وهي متوفرة على Steam، ولا تذكر صفحتها هناك دعم اللغة العربية.",
  "headline": "دليلك إلى CONTROL Resonant",
  "label": "دليل",
  "chip": "دليل",
@@ -201,8 +201,8 @@
   "reel_threads": "دليل: CONTROL Resonant لعبة أكشن وأدوار من Remedy وتتمة CONTROL. تلعب فيها بشخصية Dylan Faden في مانهاتن المشوّهة، وقد صدرت يوم 24 سبتمبر 2026.\n\nالمصدر: Steam\nhttps://store.steampowered.com/app/3669870/"
  },
  "hook_first": {
-  "block": "لعبة CONTROL Resonant",
-  "line": "صدرت يوم 24 سبتمبر",
+  "block": "تتمة CONTROL",
+  "line": "اسمها CONTROL Resonant",
   "line_at": "below"
  },
  "theme": "spectacle",
@@ -395,5 +395,9 @@
    "what": "lines 1-4: reading time: two whole clauses share one line; lines 1-4: reading time: a line is still short of its shots; the render lengthens the shot under it",
    "station": "text_fit"
   }
- ]
+ ],
+ "rerender": {
+  "reason": "cover block too long",
+  "note": "shorter hook_first block; spoken now three sentences"
+ }
 }
