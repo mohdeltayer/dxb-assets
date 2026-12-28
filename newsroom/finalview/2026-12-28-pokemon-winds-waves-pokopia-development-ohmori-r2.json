@@ -1,0 +1,39 @@
+{
+ "story": "2026-12-28-pokemon-winds-waves-pokopia-development-ohmori-r2",
+ "state": "sent_back",
+ "rounds": [
+  {
+   "at": "2026-12-28T14:21:35Z",
+   "by": "final-viewer-2",
+   "file": "cards/2026-12/pokemon-winds-waves-development-ohmori-direct-r2-reel.mp4",
+   "sha": "ce119d101b43c15db8edf0c499f048cb3f72f259e92b9e2279e4257de8a94ea6",
+   "cap_hash": "a009572a48ffb38e7aeeabb75f26ab5e4fa650674921adf100241daf0f76a618",
+   "believes": [
+    "Game Freak director Shigeru Ohmori said development of Pokémon Winds and Waves is going steadily.",
+    "He said the same about the expansion pass for Pokémon Pokopia.",
+    "The two games are set in a tropical region of islands and are due in 2027 on Switch 2.",
+    "This is an outlet's report, credited to Eurogamer, not a company announcement by the channel."
+   ],
+   "faults": [
+    {
+     "kind": "broken",
+     "severity": "blocking",
+     "where": "frame 20.5s",
+     "text": "Footage window is completely black under «وتدور أحداث اللعبتين في منطقة استوائية من الجزر،»",
+     "why": "A first-time viewer sees an empty frame where the game footage should be. It may be a fade inside the source footage (a single sampled still cannot show how long it lasts), but as sampled it is an empty frame.",
+     "owner": "final"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 13.0s-15.5s",
+     "text": "Sea and island-resort footage under «وينطبق ذلك أيضًا على حزمة توسعات لعبة Pokémon Pokopia.»",
+     "why": "The shots appear to be from Winds and Waves (the Reel's subject) while the line is about Pokopia, so a viewer could briefly take them for the Pokopia expansion. The persistent headline names Winds and Waves."
+    }
+   ],
+   "result": "sent_back"
+  }
+ ]
+}
