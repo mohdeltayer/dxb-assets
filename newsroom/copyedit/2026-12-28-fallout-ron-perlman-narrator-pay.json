@@ -1,6 +1,6 @@
 {
  "story": "2026-12-28-fallout-ron-perlman-narrator-pay",
- "state": "sent_back",
+ "state": "approved",
  "rounds": [
   {
    "at": "2026-12-28T11:12:37Z",
@@ -35,7 +35,23 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-28T17:25:49Z",
+   "by": "a8876dc4baa7522f9",
+   "hash_read": "3a115b71ec3e617f5ea02a1277af653151ebb0330bd21b04032d5c96ab7bea49",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
- "event": "interview"
+ "event": "interview",
+ "approval": {
+  "id": "ce-3a115b71ec3e",
+  "hash": "3a115b71ec3e617f5ea02a1277af653151ebb0330bd21b04032d5c96ab7bea49",
+  "at": "2026-12-28T17:25:49Z",
+  "by": "a8876dc4baa7522f9",
+  "round": 4
+ }
 }
