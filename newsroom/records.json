@@ -18118,17 +18118,34 @@
   "forms": {
    "quick": {
     "slot": "2026-12-28T07:05:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": "2026-12-28T07:05:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "X, Threads and Story scheduled 07:05 Dubai",
-  "since": "2026-12-28T02:43:19Z",
+  "note": "quick live 2026-12-28T03:05:15Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-28T03:05:15Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2026-12-28T03:05:15Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-28T03:05:15Z",
+  "quick_at": "2026-12-28T03:05:15Z",
+  "since": "2026-12-28T03:05:15Z",
   "slot": "2026-12-28T07:05:00+04:00",
-  "state": "scheduled"
+  "state": "published",
+  "story_at": "2026-12-28T03:05:15Z"
  },
  "2026-12-28-persona-4-revival-kenny-omega-video": {
   "commission": "reel",
