@@ -18157,8 +18157,16 @@
  },
  "2026-12-28-fallout-ron-perlman-narrator-pay": {
   "commission": "quick",
-  "since": "2026-12-28T11:11:49Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-28T15:50:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-28T15:50:00+04:00 (was: building)",
+  "since": "2026-12-28T11:44:03Z",
+  "slot": "2026-12-28T15:50:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-28-fgo-nasu-service-end-plan": {
   "commission": "reel",
@@ -18209,13 +18217,33 @@
   "forms": {
    "quick": {
     "slot": "2026-12-28T15:20:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
+   },
+   "story": {
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-28T15:20:00+04:00 (was: building)",
-  "since": "2026-12-28T11:13:34Z",
+  "note": "quick live 2026-12-28T11:20:02Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-28T11:20:02Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2026-12-28T11:20:08Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-28T11:20:02Z",
+  "quick_at": "2026-12-28T11:20:02Z",
+  "since": "2026-12-28T11:20:02Z",
   "slot": "2026-12-28T15:20:00+04:00",
-  "state": "scheduled"
+  "state": "published",
+  "story_at": "2026-12-28T11:20:08Z"
  },
  "2026-12-28-football-manager-27-steam-20-off-jan-4": {
   "commission": "quick",
@@ -18338,17 +18366,34 @@
   "forms": {
    "quick": {
     "slot": "2026-12-28T15:12:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": "2026-12-28T11:12:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "story scheduled for 2026-12-28T11:12:00Z",
-  "since": "2026-12-28T10:43:24Z",
+  "note": "quick live 2026-12-28T11:12:03Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-28T11:12:03Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2026-12-28T11:14:15Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-28T11:12:03Z",
+  "quick_at": "2026-12-28T11:12:03Z",
+  "since": "2026-12-28T11:12:03Z",
   "slot": "2026-12-28T11:12:00Z",
-  "state": "scheduled"
+  "state": "published",
+  "story_at": "2026-12-28T11:14:15Z"
  },
  "2026-12-28-persona-4-revival-kenny-omega-video": {
   "commission": "reel",
