@@ -110,22 +110,10 @@
  "lines": [
   [
    0,
-   0,
-   [
-    [
-     "يزعم حساب Bloop Buzz أن كابكوم (Capcom)\nوكونامي (Konami) تتفاوضان على تعاون،\nربما في لعبة مشتركة.",
-     {
-      "size": 40
-     }
-    ]
-   ]
-  ],
-  [
    1,
-   2,
    [
     [
-     "سلسلة Resident Evil رعب ونجاة من Capcom،\nوسلسلة Silent Hill رعب نفسي من Konami.",
+     "يزعم حساب Bloop Buzz أن كابكوم\nوكونامي تتفاوضان على تعاون،\nربما في لعبة مشتركة.",
      {
       "size": 40
      }
@@ -133,11 +121,11 @@
    ]
   ],
   [
-   3,
+   2,
    3,
    [
     [
-     "ولم تعلن الشركتان شيئًا حتى الآن.",
+     "سلسلة Resident Evil رعب ونجاة من Capcom،\nوسلسلة Silent Hill رعب نفسي من Konami.\nولم تعلن الشركتان شيئًا حتى الآن.",
      {
       "size": 40
      }
@@ -145,7 +133,7 @@
    ]
   ]
  ],
- "spoken": "يزعم حساب Bloop Buzz أن كابكوم (Capcom) وكونامي (Konami) تتفاوضان على تعاون، ربما في لعبة مشتركة. سلسلة Resident Evil رعب ونجاة من Capcom، وسلسلة Silent Hill رعب نفسي من Konami. ولم تعلن الشركتان شيئًا حتى الآن.",
+ "spoken": "يزعم حساب Bloop Buzz أن كابكوم وكونامي تتفاوضان على تعاون، ربما في لعبة مشتركة. سلسلة Resident Evil رعب ونجاة من Capcom، وسلسلة Silent Hill رعب نفسي من Konami. ولم تعلن الشركتان شيئًا حتى الآن.",
  "credits": [
   [
    0,
@@ -189,8 +177,8 @@
  "stations": {
   "text_fit": {
    "result": "fixed",
-   "at": "2026-12-28T20:40:17Z",
-   "what": "lines 1-2: reading time: two whole clauses share one line; lines 1-2: reading time: a line is still short of its shots; the render lengthens the shot under it"
+   "at": "2026-12-28T21:26:21Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it"
   },
   "sound": {
    "result": "pass",
@@ -217,6 +205,12 @@
    "result": "pass",
    "at": "2026-12-28T20:40:19Z",
    "station": "assets"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-28T21:26:21Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it",
+   "station": "text_fit"
   }
  ],
  "jingle": "rec_launch",

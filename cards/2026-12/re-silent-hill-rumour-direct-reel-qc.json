@@ -1,0 +1,396 @@
+{
+ "name": "re-silent-hill-rumour-direct",
+ "out": "cards/2026-12/re-silent-hill-rumour-direct-reel.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "no ledger search recorded: python3 newsroom/ledger.py find <words> --record 2026-12-28-resident-evil-silent-hill-crossover-rumour"
+  },
+  {
+   "stage": "build gate",
+   "detail": "story file: \"footage\" missing"
+  },
+  {
+   "stage": "build gate",
+   "detail": "story file: \"source_type\" must be primary or secondary"
+  },
+  {
+   "stage": "build gate",
+   "detail": "story file: \"subject_person\" missing: null, or {\"name\", \"role\", \"photo_source\"} when a person is the subject (adv-20261111-person-stories-gate)"
+  },
+  {
+   "stage": "game footage",
+   "detail": "no official footage found for Silent Hill: those blocks keep the story's footage"
+  },
+  {
+   "stage": "shot scan",
+   "detail": "footage scan stopped at its cap (180 s); shots as written, automatic slots from the footage library or evenly spaced"
+  },
+  {
+   "stage": "inside the file",
+   "detail": "shot 3: 10.5 -> 8.09 s (file 13.51 s); shot 4: 10.5 -> 8.09 s (file 13.51 s)"
+  },
+  {
+   "stage": "pace",
+   "detail": "pace: nothing changes for 5.0 s at 0.0, 4.7 s at 13.2, 5.1 s at 18.1 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
+  },
+  {
+   "stage": "credit",
+   "detail": "credit ladder step 6 (two lines): «المصدر: Saudi Gamer · اللقطات من عرض Resident Evil Requiem» -> «المصدر: Saudi Gamer / اللقطات: عرض Resident Evil Requiem» at 40 px"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "text",
+   "slot": "line 1",
+   "step": "a",
+   "why": "5.7 s of 6.1 s: shot 1 lengthened by 0.54 s"
+  },
+  {
+   "kind": "text",
+   "slot": "line 2",
+   "step": "a",
+   "why": "6.3 s of 8.6 s: shot 3 lengthened by 2.32 s"
+  }
+ ],
+ "job_to_pass_min": 7.8,
+ "at": "2026-12-28T21:33:02Z",
+ "findings": [],
+ "notes": [
+  "length 23.2 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "pace: nothing changes for 5.0 s at 0.0, 4.7 s at 13.2, 5.1 s at 18.1 (change every 4 s)",
+  "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
+  "render_job: lifeless: {\"score\": 20.1, \"still_share\": 0.215, \"longest_still\": 2.5, \"cuts_per_10s\": 4.3, \"held_under_text\": 0.004, \"secs\": 25.6, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+ ],
+ "autofixed": [
+  {
+   "where": "text fit",
+   "rule": "text_fit",
+   "what": "fixed: lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it"
+  },
+  {
+   "where": "spoken",
+   "rule": "text",
+   "what": "household company on screen in Arabic only: Capcom, Konami",
+   "before": "يزعم حساب Bloop Buzz أن كابكوم (Capcom) وكونامي (Konami) تتفاوضان على تعاون، ربما في لعبة مشتركة. سلسلة Resident Evil رعب ونجاة من Capcom، وسلسلة Silent Hill رعب نفسي من Konami. ولم تعلن الشركتان شيئًا حتى الآن.",
+   "after": "يزعم حساب Bloop Buzz أن كابكوم وكونامي تتفاوضان على تعاون، ربما في لعبة مشتركة. سلسلة Resident Evil رعب ونجاة من Capcom، وسلسلة Silent Hill رعب نفسي من Konami. ولم تعلن الشركتان شيئًا حتى الآن."
+  },
+  {
+   "where": "line",
+   "rule": "text",
+   "what": "household company on screen in Arabic only: Capcom, Konami",
+   "before": "يزعم حساب Bloop Buzz أن كابكوم (Capcom)\nوكونامي (Konami) تتفاوضان على تعاون،\nربما في لعبة مشتركة.",
+   "after": "يزعم حساب Bloop Buzz أن كابكوم\nوكونامي تتفاوضان على تعاون،\nربما في لعبة مشتركة."
+  }
+ ],
+ "job_sha": "0de406dc85377d500ad7a6fee44735d7dcbc7942",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 0.56,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": 1.78,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/re-silent-hill-rumour-direct-reel-look-1.jpg",
+  "cards/2026-12/re-silent-hill-rumour-direct-reel-look-2.jpg",
+  "cards/2026-12/re-silent-hill-rumour-direct-reel-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:rec_low (calm shots cut from a voiced reveal trailer, joined out of order with its sound; our bed)",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "pass",
+   "what": ""
+  }
+ },
+ "job_path": "jobs/done/re-silent-hill-rumour-direct.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.12,
+  "fetch": 0.06,
+  "shots": 2.37,
+  "checks": 0.54,
+  "render": 3.04,
+  "after": 0.5,
+  "job": 6.52
+ },
+ "job_after_autofix": {
+  "render_lane": "server",
+  "theme": "spectacle",
+  "style": "lines",
+  "template": "trailer",
+  "skin": "house",
+  "cut": false,
+  "track": "bed",
+  "layout": "showcase",
+  "showcase_bg": "blur",
+  "showcase_fit": "full",
+  "showcase_rows": 3,
+  "head_size": 76,
+  "story_blocks": true,
+  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+  "max_zoom": 2.0,
+  "built_by": "production-2",
+  "story_class": "news",
+  "subject_person": false,
+  "person_photo": "none",
+  "name": "re-silent-hill-rumour-direct",
+  "story": "2026-12-28-resident-evil-silent-hill-crossover-rumour",
+  "game": "Resident Evil",
+  "game_short": "Resident Evil",
+  "game_key": "resident evil",
+  "game_aliases": [
+   "Resident Evil",
+   "Resident Evil Requiem"
+  ],
+  "genre": [
+   "horror"
+  ],
+  "label": "شائعة",
+  "chip": "شائعة",
+  "certainty": "unverified",
+  "kind_news": "rumour",
+  "headline": "هل تجتمع Resident Evil\nمع Silent Hill؟",
+  "source": "المصدر: Saudi Gamer",
+  "date": "2026-12-28",
+  "footage": [
+   {
+    "file": "re-sh-clip.mp4",
+    "repo": "live/2026-12-28/re-sh-clip.mp4",
+    "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/d7db33b8d5965ad6c0453d3e95706254a4560e5d/live/2026-12-28/re-sh-clip.mp4",
+    "seconds": 13.5,
+    "start": 0,
+    "note": "calm shots cut from Capcom's official Resident Evil Requiem reveal trailer on the Steam page",
+    "game": "Resident Evil Requiem",
+    "own_trailer": true,
+    "exact_game_ok": true
+   },
+   {
+    "file": "re-sh-cover.jpg",
+    "repo": "live/2026-12-28/re-sh-cover.jpg",
+    "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/d7db33b8d5965ad6c0453d3e95706254a4560e5d/live/2026-12-28/re-sh-cover.jpg",
+    "kind": "keyart",
+    "subject": true,
+    "note": "official Steam library hero: Grace, head whole, no title",
+    "game": "Resident Evil Requiem",
+    "exact_game_ok": true
+   }
+  ],
+  "footage_source": "https://store.steampowered.com/app/3764200/",
+  "shots": [
+   [
+    "re-sh-clip.mp4",
+    0.0,
+    2.5,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "re-sh-clip.mp4",
+    2.5,
+    4.0,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "re-sh-clip.mp4",
+    6.5,
+    4.0,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "re-sh-clip.mp4",
+    10.5,
+    3.0,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ]
+  ],
+  "lines": [
+   [
+    0,
+    1,
+    [
+     [
+      "يزعم حساب Bloop Buzz أن كابكوم\nوكونامي تتفاوضان على تعاون،\nربما في لعبة مشتركة.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ],
+   [
+    2,
+    3,
+    [
+     [
+      "سلسلة Resident Evil رعب ونجاة من Capcom،\nوسلسلة Silent Hill رعب نفسي من Konami.\nولم تعلن الشركتان شيئًا حتى الآن.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ]
+  ],
+  "spoken": "يزعم حساب Bloop Buzz أن كابكوم وكونامي تتفاوضان على تعاون، ربما في لعبة مشتركة. سلسلة Resident Evil رعب ونجاة من Capcom، وسلسلة Silent Hill رعب نفسي من Konami. ولم تعلن الشركتان شيئًا حتى الآن.",
+  "credits": [
+   [
+    0,
+    3,
+    "المصدر: Saudi Gamer · اللقطات من عرض Resident Evil Requiem",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ],
+  "opener": {
+   "auto": true,
+   "cover_fixed": true,
+   "cover_at": [
+    [
+     "re-sh-cover.jpg",
+     0
+    ]
+   ]
+  },
+  "cover_at": [
+   [
+    "re-sh-cover.jpg",
+    0
+   ]
+  ],
+  "hook": "تعاون Resident Evil\nمع Silent Hill؟",
+  "hook_short": "تعاون Resident Evil\nمع Silent Hill؟",
+  "opener_hook": "تعاون Resident Evil\nمع Silent Hill؟",
+  "hook_first": {
+   "block": "مع Silent Hill؟",
+   "line": "تعاون Resident Evil"
+  },
+  "bed_reason": "calm shots cut from a voiced reveal trailer, joined out of order with its sound; our bed",
+  "out": "cards/2026-12/re-silent-hill-rumour-direct-reel.mp4",
+  "text_fit": {
+   "fitted": true,
+   "result": "fixed"
+  },
+  "stations": {
+   "text_fit": {
+    "result": "fixed",
+    "at": "2026-12-28T21:26:21Z",
+    "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it"
+   },
+   "sound": {
+    "result": "pass",
+    "at": "2026-12-28T20:40:19Z"
+   },
+   "assets": {
+    "result": "pass",
+    "at": "2026-12-28T20:40:19Z"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "fixed",
+    "at": "2026-12-28T20:40:17Z",
+    "what": "lines 1-2: reading time: two whole clauses share one line; lines 1-2: reading time: a line is still short of its shots; the render lengthens the shot under it",
+    "station": "text_fit"
+   },
+   {
+    "result": "pass",
+    "at": "2026-12-28T20:40:19Z",
+    "station": "sound"
+   },
+   {
+    "result": "pass",
+    "at": "2026-12-28T20:40:19Z",
+    "station": "assets"
+   },
+   {
+    "result": "fixed",
+    "at": "2026-12-28T21:26:21Z",
+    "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it",
+    "station": "text_fit"
+   }
+  ],
+  "jingle": "rec_launch",
+  "sound": "rec_launch",
+  "sound_station": [
+   {
+    "result": "pass",
+    "what": ""
+   }
+  ],
+  "distinct_pictures": 0,
+  "freshness": {
+   "assets": [
+    {
+     "file": "ss-clip.mp4",
+     "kind": "video",
+     "date": null,
+     "how": "unknown"
+    },
+    {
+     "file": "ss-cover.jpg",
+     "kind": "keyart",
+     "date": null,
+     "how": "unknown"
+    }
+   ],
+   "latest_release": null,
+   "actions": [],
+   "secs": 0.4
+  },
+  "games": [
+   "Resident Evil",
+   "Silent Hill"
+  ],
+  "source_type": "outlet",
+  "decision_log": {
+   "new": "a claim of Capcom-Konami talks on a Resident Evil and Silent Hill crossover",
+   "cover": "(c/d) official Steam key art of Resident Evil Requiem, one character whole and lit",
+   "job": "direct job"
+  },
+  "reel_check": {
+   "source read and first report noted": "yes: Saudi Gamer",
+   "not already posted (ledger find)": "yes: quick post only",
+   "angle before lines": "yes",
+   "footage first, official": "yes: Capcom trailer on Steam",
+   "credit on every clip": "yes",
+   "sound": "our bed",
+   "release verbs and house rules": "yes: no em dash",
+   "names match names-ar": "yes",
+   "picture matches the lines": "yes",
+   "no graphic content in any shot": "yes: frames viewed"
+  },
+  "texts": {
+   "instagram": "شائعة: هل تجتمع Resident Evil مع Silent Hill؟\n\nيزعم حساب Bloop Buzz أن كابكوم (Capcom) وكونامي (Konami) تتفاوضان على تعاون بين السلسلتين، ربما في لعبة مشتركة. سلسلة Resident Evil ألعاب رعب ونجاة من كابكوم، وتُعرف Silent Hill من كونامي بالرعب النفسي. ولم تعلن الشركتان شيئًا حتى الآن.\n\nالمصدر: موقع Saudi Gamer\n\n#ألعاب #أخبار_الألعاب #ResidentEvil #SilentHill",
+   "x": "شائعة: مفاوضات مزعومة بين كابكوم (Capcom) وكونامي (Konami) على تعاون يجمع Resident Evil مع Silent Hill. لم تعلن الشركتان شيئًا، بحسب Saudi Gamer.",
+   "threads": "شائعة: مفاوضات مزعومة بين كابكوم (Capcom) وكونامي (Konami) على تعاون يجمع Resident Evil مع Silent Hill. لم تعلن الشركتان شيئًا.\n\nالمصدر: موقع Saudi Gamer",
+   "reel_x": "شائعة: رعب راكون سيتي مع ضباب Silent Hill؟ مفاوضات مزعومة بين كابكوم (Capcom) وكونامي (Konami)، ولم تعلن الشركتان شيئًا، بحسب Saudi Gamer.",
+   "reel_threads": "شائعة: رعب راكون سيتي مع ضباب Silent Hill؟ مفاوضات مزعومة بين كابكوم (Capcom) وكونامي (Konami)، ولم تعلن الشركتان شيئًا.\n\nالمصدر: موقع Saudi Gamer"
+  }
+ }
+}
