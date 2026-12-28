@@ -440893,5 +440893,110 @@
   "sound": "bed:neon (a creator interview over footage; our bed)",
   "footage": true,
   "upload_secs": 3.0
+ },
+ {
+  "name": "zzz-kafka-character-demo-direct-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-28T05:27Z",
+  "stages": {
+   "checks": 3.5,
+   "montage": 34.1,
+   "text": 58.8,
+   "audio": 1.6,
+   "outro": 49.0
+  },
+  "total": 147.0,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-28T05:24Z",
+  "finished_at": "2026-12-28T05:27Z",
+  "render_min": 2.45,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "zzz-kafka-demo-window.mp4",
+    "start": 0.4,
+    "width": 1020,
+    "height": 412,
+    "fps": 30.0,
+    "mbps": 2.46,
+    "rows": 412,
+    "zoom": 1.06,
+    "zoom_fill": 4.66,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 412,
+   "max_zoom": 1.06,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 4.66,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "job sets audio_split false"
+  },
+  "cover_source": "hook-first (screenshot (Steam, official): art-11390c321d9a.jpg)",
+  "cover_rung": "hook-first: official art",
+  "cover_art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4162040/9528b2f82d6867c0136f08bfe5da8d0c3ecb39d4/ss_9528b2f82d6867c0136f08bfe5da8d0c3ecb39d4.1920x1080.jpg?t=1797493626",
+  "cover_rule4": "hook-first checks: whole face",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -13.56,
+   "input_tp": -0.15,
+   "gain_db": -0.85,
+   "target": -14.0,
+   "card_untouched_from": 81.567,
+   "result": "fixed",
+   "what": "body -13.6 LUFS, -0.1 dBTP: one gain of -0.85 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 13.0,
+   "still_share": 0.13,
+   "longest_still": 1.7,
+   "cuts_per_10s": 7.85,
+   "held_under_text": 0.005,
+   "secs": 81.5,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 3.4,
+   "shots": 3.4,
+   "checks": 28.6,
+   "render": 261.0,
+   "after": 35.6
+  },
+  "softgate": {
+   "warnings": 6,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 0,
+     "step": "frames",
+     "why": "kept: soft or blurred (1.7)"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 332,
+  "queue_wait_secs": 1,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1206,
+  "peak_mem_mb": 2389,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 115026,
+  "peak_disk_mb": 119197,
+  "min_disk_free_mb": 126909,
+  "setup_min": 0.1,
+  "story": "zzz-kafka-character-demo-direct",
+  "job_sha": "2a6dbb32c9404212c7e7ec7417be10498e2dabc0",
+  "dispatches": 1,
+  "sound": "trailer",
+  "footage": true
  }
 ]
