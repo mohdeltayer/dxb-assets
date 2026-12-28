@@ -1,0 +1,33 @@
+# Branch only (card adv-20261226-to-p1-theme-real-instruments): proves on a GitHub runner that the player installs, the
+# sound bank downloads and matches its SHA-256, and the tests pass. Posts nothing, commits nothing, renders no Reel.
+name: theme-beds-check
+on:
+  push:
+    branches: [claude/dxb-assets-flex-update-9la968]
+    paths: ['templates/themebeds.py', 'templates/test_themebeds.py']
+permissions:
+  contents: read
+jobs:
+  check:
+    if: github.repository == 'mohdeltayer/dxb-assets'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout: |
+            templates
+            ops/cadence.json
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          command -v ffmpeg || { sudo apt-get update -q && sudo apt-get install -qy ffmpeg; }
+          python -m pip install -q --only-binary :all: pillow==11.0.0 numpy scipy soundfile pedalboard
+          time python -c "import sys; sys.path.insert(0, 'templates'); import themebeds as T; assert T.ready()"
+          time python templates/themebeds.py bed low 20 "$RUNNER_TEMP/low.wav"
+          sha256sum "$RUNNER_TEMP/low.wav"
+          python -m unittest discover -s templates -p test_themebeds.py -v
