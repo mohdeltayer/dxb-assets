@@ -121,7 +121,7 @@
   [
    "launch.mp4",
    39.9,
-   1.5,
+   2.1,
    [
     [
      0.0,
@@ -132,7 +132,7 @@
   [
    "launch.mp4",
    46.9,
-   2.2,
+   1.6,
    [
     [
      0.0,
@@ -144,22 +144,10 @@
  "lines": [
   [
    0,
-   2,
-   [
-    [
-     "لعبة سباقات من استوديو Sonic Team ونشر\nسيغا، صدرت يوم 25 سبتمبر 2025.",
-     {
-      "size": 40
-     }
-    ]
-   ]
-  ],
-  [
-   3,
    5,
    [
     [
-     "تتسابقون فيها في البر والبحر والجو،\nوتدعم اللغة العربية بحسب Steam.",
+     "لعبة سباقات من استوديو Sonic Team ونشر سيغا،\nصدرت يوم 25 سبتمبر 2025. تتسابقون فيها في البر\nوالبحر والجو، وتدعم اللغة العربية بحسب Steam.",
      {
       "size": 40
      }
@@ -394,5 +382,68 @@
  "hook_first": {
   "block": "سباقات CrossWorlds",
   "line": "من Sonic وتدعم العربية"
+ },
+ "text_fit": {
+  "fitted": true,
+  "result": "fixed"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fixed",
+   "at": "2026-12-28T06:26:13Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it; cover hook: no form fits two lines by the estimate; the cover's own font check d"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-28T06:26:15Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-28T06:26:15Z"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fixed",
+   "at": "2026-12-28T06:26:13Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it; cover hook: no form fits two lines by the estimate; the cover's own font check d",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-28T06:26:15Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-28T06:26:15Z",
+   "station": "assets"
+  }
+ ],
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "distinct_pictures": 0,
+ "freshness": {
+  "assets": [
+   {
+    "file": "launch.mp4",
+    "kind": "video",
+    "date": "2024-05-02",
+    "how": "dated url"
+   },
+   {
+    "file": "sonic-cw-cover.jpg",
+    "kind": "keyart",
+    "date": null,
+    "how": "unknown"
+   }
+  ],
+  "latest_release": null,
+  "actions": [],
+  "secs": 0.0
  }
 }
