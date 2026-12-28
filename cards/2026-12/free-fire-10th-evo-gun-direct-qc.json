@@ -1,0 +1,78 @@
+{
+ "name": "free-fire-10th-evo-gun-direct",
+ "out": "cards/2026-12/free-fire-10th-evo-gun-direct-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "stills job: footage first. Add \"stills_reason\": {\"why\": sales | business | people | delay | outage | no_footage, \"tried\": [footage sources looked at]} or use official footage"
+  },
+  {
+   "stage": "assets station",
+   "detail": "1 shot(s) of an artwork already shown left out (no other official picture or video): the Reel is shorter"
+  },
+  {
+   "stage": "pace",
+   "detail": "pace: nothing changes for 4.9 s at 0.0 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
+  },
+  {
+   "stage": "lifeless",
+   "detail": "lifeless score 68.1 (still_share 0.761, longest still 4.9 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "text",
+   "slot": "line 2",
+   "step": "a",
+   "why": "2.3 s of 3.4 s: shot 2 lengthened by 1.18 s"
+  }
+ ],
+ "job_to_pass_min": 2.9,
+ "at": "2026-12-28T04:34:06Z",
+ "findings": [],
+ "notes": [
+  "length 15.5 s before the end card (target 12 to 20 s)",
+  "pace: nothing changes for 4.9 s at 0.0 (change every 4 s)",
+  "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
+  "render_job: lifeless: {\"score\": 68.1, \"still_share\": 0.761, \"longest_still\": 4.9, \"cuts_per_10s\": 0.56, \"held_under_text\": 0.117, \"secs\": 18.0, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}",
+  "estimate: headline: 23 characters on one line with a Latin name: about 22 fit; cut or rebreak (estimate; the server font check is final)"
+ ],
+ "autofixed": [],
+ "job_sha": "9a81e754b4722d102ddc89a523b6fba5cb700477",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": null,
+  "max_zoom": 1.78,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": null,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/free-fire-10th-evo-gun-direct-look-1.jpg",
+  "cards/2026-12/free-fire-10th-evo-gun-direct-look-2.jpg",
+  "cards/2026-12/free-fire-10th-evo-gun-direct-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:neon (announcement art; our bed)",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "fixed",
+   "what": "1 shot(s) of an artwork already shown left out (no other official picture or video): the Reel is shorter"
+  }
+ },
+ "job_path": "jobs/done/free-fire-10th-evo-gun-direct.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.12,
+  "fetch": 0.02,
+  "shots": 0.01,
+  "checks": 0.09,
+  "render": 1.5,
+  "after": 0.14,
+  "job": 1.77
+ }
+}
