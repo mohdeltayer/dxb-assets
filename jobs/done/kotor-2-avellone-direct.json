@@ -68,12 +68,7 @@
    "k2-clip.mp4",
    0.0,
    2.0,
-   [
-    [
-     0.0,
-     0.5
-    ]
-   ]
+   0.63
   ],
   [
    "k2-clip.mp4",
@@ -88,7 +83,7 @@
   ],
   [
    "k2-clip.mp4",
-   4.0,
+   6.0,
    2.0,
    [
     [
@@ -137,7 +132,7 @@
    2,
    [
     [
-     "قاد تصميم اللعبة المصمم كريس أفيلون (Chris Avellone)\nفي استوديو أوبسيديان (Obsidian).",
+     "قاد تصميم اللعبة المصمم\nكريس أفيلون (Chris Avellone)\nفي استوديو Obsidian.",
      {
       "size": 40
      }
@@ -149,7 +144,7 @@
    5,
    [
     [
-     "يروي أفيلون أن التسويق في لوكاس آرتس (LucasArts)\nاحتفل بأرباحها، لكنه لم يرها انتصارًا.",
+     "يروي أفيلون أن التسويق\nفي لوكاس LucasArts احتفل بأرباحها،\nلكنه لم يرها انتصارًا.",
      {
       "size": 40
      }
@@ -157,7 +152,7 @@
    ]
   ]
  ],
- "spoken": "قاد تصميم اللعبة المصمم كريس أفيلون (Chris Avellone) في استوديو أوبسيديان (Obsidian). يروي أفيلون أن التسويق في لوكاس آرتس (LucasArts) احتفل بأرباحها، لكنه لم يرها انتصارًا.",
+ "spoken": "قاد تصميم اللعبة المصمم Chris Avellone في استوديو Obsidian. يروي أفيلون أن التسويق في لوكاس LucasArts احتفل بأرباحها، لكنه لم يرها انتصارًا.",
  "credits": [
   [
    0,
@@ -218,5 +213,75 @@
   "threads": "حوار: هل أنهيتم Star Wars: Knights of the Old Republic 2؟ يقول مصممها الرئيسي كريس أفيلون (Chris Avellone) إنه لا يرى أرباحها انتصارًا، لأنها صدرت غير مكتملة. بحسب GamesRadar.\n\nالمصدر: موقع GamesRadar",
   "reel_x": "حوار: هل تحبون KOTOR 2؟ مصممها الرئيسي كريس أفيلون (Chris Avellone) لا يعدّ ما ربحته انتصارًا، لأنها صدرت منتجًا غير مكتمل، بحسب GamesRadar.",
   "reel_threads": "حوار: هل تحبون KOTOR 2؟ مصممها الرئيسي كريس أفيلون (Chris Avellone) لا يعدّ ما ربحته انتصارًا، لأنها صدرت منتجًا غير مكتمل، بحسب GamesRadar.\n\nالمصدر: موقع GamesRadar"
+ },
+ "text_fit": {
+  "fitted": true,
+  "result": "fixed"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fixed",
+   "at": "2026-12-28T20:22:30Z",
+   "what": "lines 1-2: re-broken at whole clauses; lines 1-2: a long clause re-broken at a phrase boundary; lines 1-2: reading time: two whole clauses share one line; lines 1-2: reading time: a line is still short of its shots; the render lengthens the"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-28T20:22:32Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-28T20:22:32Z"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fixed",
+   "at": "2026-12-28T20:22:30Z",
+   "what": "lines 1-2: re-broken at whole clauses; lines 1-2: a long clause re-broken at a phrase boundary; lines 1-2: reading time: two whole clauses share one line; lines 1-2: reading time: a line is still short of its shots; the render lengthens the",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-28T20:22:32Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-28T20:22:32Z",
+   "station": "assets"
+  }
+ ],
+ "names_to_review": [
+  "Chris Avellone",
+  "Obsidian",
+  "LucasArts"
+ ],
+ "jingle": "rec_calm",
+ "sound": "rec_calm",
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "distinct_pictures": 0,
+ "freshness": {
+  "assets": [
+   {
+    "file": "k2-clip.mp4",
+    "kind": "video",
+    "date": null,
+    "how": "unknown"
+   },
+   {
+    "file": "k2-cover.jpg",
+    "kind": "keyart",
+    "date": null,
+    "how": "unknown"
+   }
+  ],
+  "latest_release": null,
+  "actions": [],
+  "secs": 1.9
  }
 }
