@@ -18032,7 +18032,8 @@
   "forms": {
    "quick": {
     "slot": "2026-12-28T05:55:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "reel": {
     "slot": "2026-12-28T02:45:00Z",
@@ -18040,13 +18041,29 @@
    },
    "story": {
     "slot": "2026-12-28T05:55:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-28T02:45:00Z",
-  "since": "2026-12-28T01:40:52Z",
+  "note": "quick live 2026-12-28T01:55:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-28T01:55:00Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2026-12-28T01:55:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-28T01:55:00Z",
+  "quick_at": "2026-12-28T01:55:00Z",
+  "since": "2026-12-28T01:55:00Z",
   "slot": "2026-12-28T02:45:00Z",
-  "state": "scheduled"
+  "state": "published",
+  "story_at": "2026-12-28T01:55:00Z"
  },
  "2026-12-28-gta-vi-cal-hampton-actor-selfie-takedown": {
   "commission": "reel",
