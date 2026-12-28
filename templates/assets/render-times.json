@@ -442430,5 +442430,236 @@
   "sound": "bed:neon_c (a numbers story over game footage: our bed)",
   "footage": true,
   "upload_secs": 3.0
+ },
+ {
+  "name": "torchlight-assassins-creed-collab-direct-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-28T10:56Z",
+  "stages": {
+   "checks": 3.9,
+   "montage": 20.9,
+   "text": 29.9,
+   "audio": 0.6,
+   "outro": 12.8
+  },
+  "total": 68.1,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-28T10:55Z",
+  "finished_at": "2026-12-28T10:56Z",
+  "render_min": 1.13,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "torchlight-ss14-tartarus.mp4",
+    "start": 7.55,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 5.65,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 1,
+    "file": "torchlight-ss14-tartarus.mp4",
+    "start": 4.75,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 5.65,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "torchlight-ss14-tartarus.mp4",
+    "start": 16.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 5.65,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "torchlight-ss14-tartarus.mp4",
+    "start": 44.32,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 5.65,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 4,
+    "file": "torchlight-ss14-tartarus.mp4",
+    "start": 42.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 5.65,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 5,
+    "file": "torchlight-ss14-tartarus.mp4",
+    "start": 47.8,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 5.65,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 6,
+    "file": "torchlight-ss14-tartarus.mp4",
+    "start": 29.04,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 5.65,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 0.56,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 1.78,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "hook-first (key art (Steam hero): art-2a98fb7b0e67.jpg)",
+  "cover_rung": "hook-first: official art",
+  "cover_art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/41500/library_hero_2x.jpg?t=1791961309",
+  "cover_rule4": "hook-first checks: whole face, the head is cut at the top",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -18.94,
+   "input_tp": -5.66,
+   "gain_db": 4.66,
+   "target": -14.0,
+   "card_untouched_from": 22.233,
+   "result": "fixed",
+   "what": "body -18.9 LUFS, -5.7 dBTP: one gain of +4.66 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 21.7,
+   "still_share": 0.186,
+   "longest_still": 2.7,
+   "cuts_per_10s": 2.26,
+   "held_under_text": 0.045,
+   "secs": 22.1,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 26.7,
+   "shots": 71.4,
+   "checks": 153.5,
+   "render": 173.9,
+   "after": 36.7
+  },
+  "softgate": {
+   "warnings": 9,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 6,
+     "step": "a",
+     "why": "torchlight-ss14-tartarus.mp4 at 29.04 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "picture",
+     "slot": 0,
+     "step": "frames",
+     "why": "kept: too dark"
+    },
+    {
+     "kind": "picture",
+     "slot": 1,
+     "step": "frames",
+     "why": "kept: too dark"
+    },
+    {
+     "kind": "picture",
+     "slot": 2,
+     "step": "frames",
+     "why": "kept: soft or blurred (2.0); soft or blurred (3.6); too dark"
+    },
+    {
+     "kind": "picture",
+     "slot": 3,
+     "step": "frames",
+     "why": "moved to torchlight-ss14-tartarus.mp4 at 44.32 s (too dark)"
+    },
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "frames",
+     "why": "kept: too dark"
+    },
+    {
+     "kind": "picture",
+     "slot": 5,
+     "step": "frames",
+     "why": "kept: too dark"
+    },
+    {
+     "kind": "picture",
+     "slot": 6,
+     "step": "frames",
+     "why": "kept: face cut by the edge; soft or blurred (3.6); too dark"
+    },
+    {
+     "kind": "picture",
+     "slot": 0,
+     "step": "a",
+     "why": "blocked (rating card): moved to torchlight-ss14-tartarus.mp4 at 7.55 s (evenly spaced)"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 462,
+  "queue_wait_secs": 2,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1259,
+  "peak_mem_mb": 2438,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 115287,
+  "peak_disk_mb": 116521,
+  "min_disk_free_mb": 129585,
+  "setup_min": 0.12,
+  "story": "torchlight-assassins-creed-collab-direct",
+  "job_sha": "b1925a8c3eb7e912c4e6c316642617db8bb60730",
+  "dispatches": 1,
+  "sound": "bed:launch (a date story over earlier-season footage: our bed)",
+  "footage": true
  }
 ]
