@@ -445749,5 +445749,151 @@
   "sound": "bed:launch (a date story over the game's own gameplay: our bed)",
   "footage": true,
   "upload_secs": 4.0
+ },
+ {
+  "name": "wind-courier-jan-20-direct-reel.mp4",
+  "profile": "standard",
+  "at": "2026-12-28T18:41Z",
+  "stages": {
+   "checks": 2.0,
+   "montage": 10.7,
+   "text": 12.3,
+   "audio": 0.3,
+   "outro": 13.2
+  },
+  "total": 38.5,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-28T18:40Z",
+  "finished_at": "2026-12-28T18:41Z",
+  "render_min": 0.64,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "wc-clip.mp4",
+    "start": 0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 5.37,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 1,
+    "file": "wc-clip.mp4",
+    "start": 4.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 5.37,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "wc-clip.mp4",
+    "start": 7.4,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 5.37,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "wc-clip.mp4",
+    "start": 9.65,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 5.37,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 0.56,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 1.78,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "hook-first (named by the job: wc-cover.jpg)",
+  "cover_rung": "hook-first: named picture",
+  "cover_art": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/9601c452070bd66984597aeab375aabcdac4cc67/live/2026-12-28/wc-cover.jpg",
+  "cover_rule4": "hook-first checks: perhaps a face, printed text (43.8% of the tile), printed text cut by the edge",
+  "cover_fallback": "hook-first, best available",
+  "cover_reason": "perhaps a face, printed text (43.8% of the tile), printed text cut by the edge",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -18.47,
+   "input_tp": -5.66,
+   "gain_db": 4.47,
+   "target": -14.0,
+   "card_untouched_from": 14.467,
+   "result": "fixed",
+   "what": "body -18.5 LUFS, -5.7 dBTP: one gain of +4.47 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 15.5,
+   "still_share": 0.111,
+   "longest_still": 1.5,
+   "cuts_per_10s": 2.08,
+   "held_under_text": 0.118,
+   "secs": 14.4,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 2.3,
+   "shots": 18.4,
+   "checks": 38.6,
+   "render": 128.4,
+   "after": 21.3
+  },
+  "softgate": {
+   "warnings": 2,
+   "ladder": [
+    {
+     "kind": "text",
+     "slot": "reel",
+     "step": "a",
+     "why": "soft shade under line group(s) [0, 1]: bright footage behind them"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 210,
+  "queue_wait_secs": 2,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 846,
+  "peak_mem_mb": 1987,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 62141,
+  "peak_disk_mb": 62862,
+  "min_disk_free_mb": 183244,
+  "setup_min": 0.1,
+  "story": "wind-courier-jan-20-direct",
+  "job_sha": "3dd79c3490dbee66509de4e7773c46f19104767f",
+  "dispatches": 1,
+  "sound": "bed:launch (a date story over the game's own gameplay: our bed)",
+  "footage": true
  }
 ]
