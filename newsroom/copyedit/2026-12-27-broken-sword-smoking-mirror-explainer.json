@@ -1,0 +1,71 @@
+{
+ "story": "2026-12-27-broken-sword-smoking-mirror-explainer",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-27T01:22:20Z",
+   "by": "a7f905da0611d593f",
+   "hash_read": "84b43b4216b3fdd42efb7528f63f92205e527caf504162a0bfb854b97ed46604",
+   "claims": 11,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "unsupported",
+     "field": "post_instagram",
+     "text": "على PC وMac وLinux",
+     "why": "The source text lists no platforms or operating systems. It only mentions mouse, controller and touchscreen controls."
+    },
+    {
+     "kind": "meaning",
+     "field": "hook_first_block",
+     "text": "لعبة Broken Sword",
+     "why": "Broken Sword is a series. The block and line together do not say that this is The Smoking Mirror: Reforged, so a viewer cannot tell which game returns on 21 January. No on-screen or spoken text names it; only the captions do."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-27T01:22:57Z",
+   "by": "aca0fb4bfade68a2f",
+   "hash_read": "005153cfd802c89d9133bf717b3014decbd48d2900290fdb972d1f675a18411f",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "hook_first_block",
+     "text": "لعبة Smoking Mirror",
+     "why": "Read with hook_first_line, the opening says the game Smoking Mirror from Broken Sword arrives on 21 January, so a viewer would take it as a new game. The source dates the Reforged edition, an enhanced version of an old classic. Neither opening text says it is an enhanced version or names Reforged.",
+     "fix": ""
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-27T01:23:33Z",
+   "by": "a5d7cb7d328933069",
+   "hash_read": "890d3905c72b364a735cc31f0ea700d1fd3d6f6cfb931287ca0462341379e335",
+   "claims": 10,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-27T01:26:34Z",
+   "by": "a54a8d4aab1b2fa57",
+   "hash_read": "2dade3e8ddb09fae77dc2cad394c15e616a846a454e4069a42485b4bd1f67170",
+   "claims": 10,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-2dade3e8ddb0",
+  "hash": "2dade3e8ddb09fae77dc2cad394c15e616a846a454e4069a42485b4bd1f67170",
+  "at": "2026-12-27T01:26:34Z",
+  "by": "a54a8d4aab1b2fa57",
+  "round": 4
+ }
+}

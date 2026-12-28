@@ -1,0 +1,22 @@
+{
+ "name": "zzz-kafka-character-demo-direct-cover-r2",
+ "old_rung": "picture",
+ "new_rung": "picture",
+ "kept": false,
+ "record": {
+  "cover_source": "hook-first (key art (press kit): zzz-kafka-cover.jpg)",
+  "cover_rung": "hook-first: official art",
+  "cover_art": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/b8bf2a4b8273477047c6c85f90099b8424efced0/live/2026-12-28/zzz-kafka-cover.jpg",
+  "cover_rule4": "hook-first checks: no subject read"
+ },
+ "stations": {
+  "picture": {
+   "result": "pass",
+   "what": "cover only: old picture, new picture; hook-first: official art https://raw.githubusercontent.com/mohdeltayer/dxb-assets/b8bf2a4b8273477047c6c85f90099b8424efced0/live/2026-12-28/zzz-kafka-cover.jpg; "
+  },
+  "final": {
+   "result": "pass",
+   "what": "decode clean; 83.57 s (was 83.57 s, old cover 2.53 s)"
+  }
+ }
+}

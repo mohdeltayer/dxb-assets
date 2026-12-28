@@ -1013,6 +1013,8 @@ def _facts_row(items, path, y, size):
 SHOW_BG = 'flat'          # 'flat' (the ground) or 'blur' (Mohammad, 9 Nov 2026 evening: behind the wide showcase the
                           # footage itself, enlarged to fill 9:16, blurred and dimmed, moving with the picture)
 SHOW_BG_BLUR, SHOW_BG_DIM = 40, 0.50      # gblur sigma (nothing in it readable); about half brightness (Mohammad, 3 Dec 2026)
+SHOW_BG_DIMS = {}                          # {(file, start): dim}: a shot too dark to be seen behind our bands at the one dim
+                                           # gets more light (render_job.backdrop_dim, 28 Dec 2026); every other shot is as before
 SHOW_MAX_ZOOM = None                       # the band picture's enlargement cap (assets station B7: 2.0); None as before
 SHOW_FEATHER = 0                           # no soft edge on the picture (Mohammad, 5 Dec 2026: nothing that softens it;
                                            # was 28 px from 3 Dec): the blurred copy is only the backdrop behind it
@@ -1033,11 +1035,16 @@ def _show_mask(bw, bh):
     return p
 
 
-def _show_pad(bars, pre, post, fo=None, d=None):
+def _bg_dim(f, s):
+    return SHOW_BG_DIMS.get((f, round(float(s), 2)), SHOW_BG_DIM)
+
+
+def _show_pad(bars, pre, post, fo=None, d=None, dim=None):
     """The showcase picture pass for footage: bars cut, scaled into the box uncropped, on the flat ground or (SHOW_BG
     'blur') on an enlarged, blurred, dimmed copy of the same footage. In the hero box (taller than 16:9, full width) the
     picture is cropped to the box around the shot's focus, or shown at full-width 16:9 when its focus is HERO_FULL."""
     x, y, bw, bh = SHOWCASE
+    dim = SHOW_BG_DIM if dim is None else dim
     g = '0x%02X%02X%02X' % A.GROUND
     full = isinstance(fo, (int, float)) and not isinstance(fo, bool) and fo < 0
     if bw * 9 < bh * 16 - 32 and not full:     # a box narrower than 16:9 ('tall', 'hero'): crop to its aspect at the focus
@@ -1055,13 +1062,13 @@ def _show_pad(bars, pre, post, fo=None, d=None):
     if not SHOW_FEATHER:                       # a sharp edge: the picture straight over the blurred backdrop
         return (f"{bars}split=2[sf{n}][sb{n}];"
                 f"[sb{n}]scale=-2:{H // 8},crop={W // 8}:{H // 8},gblur=sigma={SHOW_BG_BLUR / 8:.1f},eq=saturation=0.85,"
-                f"colorchannelmixer=rr={SHOW_BG_DIM:.2f}:gg={SHOW_BG_DIM:.2f}:bb={SHOW_BG_DIM + 0.06:.2f},"
+                f"colorchannelmixer=rr={dim:.2f}:gg={dim:.2f}:bb={dim + 0.06:.2f},"
                 f"scale={W}:{H}:flags=bicubic[sbg{n}];"
                 f"[sf{n}]{fg}[sfg{n}];[sbg{n}][sfg{n}]overlay=(W-w)/2:{y}+({bh}-h)/2")
     ring = _show_mask(bw, bh)                  # the sharp picture's soft feathered edge (Mohammad, 3 Dec 2026): the
     return (f"{bars}split=2[sf{n}][sb{n}];"     # blurred backdrop laid back over the box edges, fading to clear inside
             f"[sb{n}]scale=-2:{H // 8},crop={W // 8}:{H // 8},gblur=sigma={SHOW_BG_BLUR / 8:.1f},eq=saturation=0.85,"
-            f"colorchannelmixer=rr={SHOW_BG_DIM:.2f}:gg={SHOW_BG_DIM:.2f}:bb={SHOW_BG_DIM + 0.06:.2f},"
+            f"colorchannelmixer=rr={dim:.2f}:gg={dim:.2f}:bb={dim + 0.06:.2f},"
             f"scale={W}:{H}:flags=bicubic,split=2[sbg{n}][sbx{n}];"   # blur and dim at 1/8 size, then up (render time)
             f"[sbx{n}]crop={bw}:{bh}:{x}:{y},format=yuva420p[sbc{n}];"
             f"movie='{ring}',loop=loop=-1:size=1,format=gray[sm{n}];"
@@ -1978,7 +1985,7 @@ def montage(shots, out, lowres_ok=False, fast=False):
             if SHOWCASE:                           # the showcase: the still uncropped in the box, on the flat ground
                 sf = STILL_FILL.get(f)             # order 9 Dec 2026, guard 2: a non-16:9 still fills the window
                 pre = (f"crop=iw*{sf[2] - sf[0]:.4f}:ih*{sf[3] - sf[1]:.4f}:iw*{sf[0]:.4f}:ih*{sf[1]:.4f}," if sf else '')
-                fc.append(f"[{i}:v]{_show_pad('', pre, _still_finish(f), fo if isinstance(fo, (int, float)) else None, d)},fps=30,settb=AVTB,setsar=1,format=yuv420p[v{i}]")
+                fc.append(f"[{i}:v]{_show_pad('', pre, _still_finish(f), fo if isinstance(fo, (int, float)) else None, d, _bg_dim(f, s))},fps=30,settb=AVTB,setsar=1,format=yuv420p[v{i}]")
                 continue
             # Stills motion fix (Mohammad, 1 Dec 2026, after the Helldivers 2 Warbond Reel made him dizzy): a still never
             # pans and never reverses; one fixed crop at the focus (the middle of a (from, to) pair) and one slow push-in
@@ -2009,7 +2016,7 @@ def montage(shots, out, lowres_ok=False, fast=False):
                 pre, post = f'{DENOISE},', f",cas={0.7 if rows < H else 0.4},{GRADE}"
             else:                           # our graphics, or FINISH off: the old lanczos + light unsharp
                 pre, post = '', (',unsharp=5:5:0.5:5:5:0.0' if rows < H else '')
-            pic = (_show_pad(bars, pre, post, fo, d) if SHOWCASE else
+            pic = (_show_pad(bars, pre, post, fo, d, _bg_dim(f, s)) if SHOWCASE else
                    f"{bars}{pre}scale=-2:{H}:flags=lanczos,crop={W}:{H}:x='(iw-{W})*({_fo_expr(fo, d)})':y=0{post}")
             fc.append(f"[{i}:v]{pic},fps=30,tpad=stop_mode=clone:stop_duration=0.5,trim=duration={d},setpts=PTS-STARTPTS,settb=AVTB,setsar=1,format=yuv420p[v{i}]")   # padded and trimmed to exactly d: a clip a few frames short ended the xfade chain early (12 Oct)
     if sound:
@@ -2098,7 +2105,8 @@ def _shot_key(f, s, d, fo):
     import hashlib
     src = C.U + f
     raw = json.dumps([f, s, d, repr(fo), FINISH, MAX_ZOOM, DENOISE, GRADE, os.path.getmtime(src), os.path.getsize(src)]
-                     + ([list(SHOWCASE), SHOW_BG] if SHOWCASE else [])       # a showcase box is its own picture pass
+                     + ([list(SHOWCASE), SHOW_BG] if SHOWCASE else [])
+                     + ([_bg_dim(f, s)] if SHOWCASE and SHOW_BG == 'blur' and _bg_dim(f, s) != 0.50 else [])       # a showcase box is its own picture pass
                      + ([weak_source(f, s, d)] if QUALITY == 'hq' else []))   # the weak-source path is its own pass
     return hashlib.sha1(raw.encode()).hexdigest()[:16]
 
@@ -2132,7 +2140,7 @@ def cached_shot(f, s, d, fo, lowres_ok=False):
             p0 = f'{DEBLOCK},' + pre
             if 'raisr' in weak:              # RAISR to 2x, then lanczos to the frame height
                 sc = f'raisr=ratio=2:bits=8:range=low:threadcount={max(1, (os.cpu_count() or 2) - 1)},scale=-2:{H}:flags=lanczos'
-        pic = (_show_pad(bars, p0, post, fo, d) if SHOWCASE else
+        pic = (_show_pad(bars, p0, post, fo, d, _bg_dim(f, s)) if SHOWCASE else
                f"{bars}{p0}{sc},crop={W}:{H}:x='(iw-{W})*({_fo_expr(fo, d)})':y=0{post}")
         return (f"{pic},"
                 f"fps=30,tpad=stop_mode=clone:stop_duration=0.5,trim=duration={d},setpts=PTS-STARTPTS,setsar=1,format=yuv420p")

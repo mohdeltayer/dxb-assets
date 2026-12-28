@@ -1,0 +1,50 @@
+{
+ "story": "2026-12-26-steam-deck-sales-estimate-2026.quick",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-26T16:14:50Z",
+   "by": "sonnet-viewer-1607",
+   "file": "cards/quick/2026-12/2026-12-26-steam-deck-sales-estimate-2026.jpg",
+   "sha": "d30ff97338b995a4351bf0c0d7c319f86cecc7205b1abb1dfa79af7f778d9e45",
+   "cap_hash": "e41c60e181f094e73a6f40fa412a1ba0b9152516828b20cd531a0782e6eeaab5",
+   "believes": [
+    "From the frame alone: this is an item about the Steam Deck, sourced to Boiling Steam and dated 26 December 2026. No event is stated on screen.",
+    "With the captions: an unofficial Boiling Steam estimate says Steam Deck sales fell by more than 75 percent in 2026, from about 1.13 million units in 2025 to about 270 thousand, which the site links to supply problems and then a price rise."
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "frame 0s",
+     "text": "Only a device picture with watermark, source line and date; no chip or headline.",
+     "why": "The single frame supplied does not say what the news is, so a viewer relies on the captions. It adds no unsupported belief."
+    },
+    {
+     "kind": "certainty",
+     "severity": "minor",
+     "where": "x",
+     "text": "من نحو 1.13 مليون جهاز في 2025 إلى نحو 270 ألفًا",
+     "why": "The source's 2026 figure is a median of a 200k-340k range, expected by year end with a few weeks left. The caption omits this, but says it is an unofficial estimate."
+    },
+    {
+     "kind": "certainty",
+     "severity": "minor",
+     "where": "threads",
+     "text": "من نحو 1.13 مليون جهاز في 2025 إلى نحو 270 ألفًا",
+     "why": "Same omission of the range and of the year being incomplete."
+    }
+   ],
+   "result": "approved"
+  }
+ ],
+ "approval": {
+  "id": "fv-d30ff97338-e41c60",
+  "sha": "d30ff97338b995a4351bf0c0d7c319f86cecc7205b1abb1dfa79af7f778d9e45",
+  "cap_hash": "e41c60e181f094e73a6f40fa412a1ba0b9152516828b20cd531a0782e6eeaab5",
+  "file": "cards/quick/2026-12/2026-12-26-steam-deck-sales-estimate-2026.jpg",
+  "at": "2026-12-26T16:14:50Z",
+  "by": "sonnet-viewer-1607"
+ }
+}

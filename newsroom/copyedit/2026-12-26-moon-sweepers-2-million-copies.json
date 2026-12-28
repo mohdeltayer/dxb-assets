@@ -1,0 +1,73 @@
+{
+ "story": "2026-12-26-moon-sweepers-2-million-copies",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-26T10:11:23Z",
+   "by": "ce-helper-a88ef",
+   "hash_read": "a2e8c90353d61413708c0615d90b7db2d27b5011dd5e8774afb226f7cc6edad9",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-26T11:20:29Z",
+   "by": "sonnet-reader-a",
+   "hash_read": "efb6648fd48f5c8b34cbf5c234c1e1bb3b3ec83c26e1401d280b2a9774a7cc04",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "quantity",
+     "field": "hook_first_line",
+     "text": "خلال شهرين",
+     "why": "The source says «In just over 2 months», so the sales took more than two months. «خلال شهرين» says they were reached within two months, a faster result than the source states. It also disagrees with line1, the story support and the posts, which say «أكثر من شهرين بقليل»."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-26T11:20:47Z",
+   "by": "sonnet-reader-b",
+   "hash_read": "5015ce731fae790f929996088f4715f7060bb3af1307f8a677541184820abaaf",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "hook_first",
+     "field": "hook_first_line",
+     "text": "لعبة Moon Sweepers في أكثر من شهرين",
+     "why": "too long for one line (about 39, limit 36): use a shorter fact, or leave the line out"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-26T11:21:20Z",
+   "by": "sonnet-reader-c",
+   "hash_read": "aace3fa170d5017f31c53a8c61847bc4fe182c34da97d682299f8f92be8bf0ec",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-26T11:36:30Z",
+   "by": "sonnet-reader-d",
+   "hash_read": "808e6ea4dd60404b8c7ff4d05cb918c2263e9e924b551200c0401a7a6c257aa6",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-808e6ea4dd60",
+  "hash": "808e6ea4dd60404b8c7ff4d05cb918c2263e9e924b551200c0401a7a6c257aa6",
+  "at": "2026-12-26T11:36:30Z",
+  "by": "sonnet-reader-d",
+  "round": 5
+ }
+}

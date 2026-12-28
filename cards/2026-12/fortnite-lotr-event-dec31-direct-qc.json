@@ -1,0 +1,282 @@
+{
+ "name": "fortnite-lotr-event-dec31-direct",
+ "out": "cards/2026-12/fortnite-lotr-event-dec31-direct-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "spoken: write \"spoken\": the story as one paragraph of 2 to 3 Arabic sentences told to a friend, then cut the lines from it in order (Mohammad, 15 Nov 2026)"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 0: fnl-event.mp4 at 0.0 s: a publisher slate or title card; black; no clear subject (100% empty); no clear subject (87% empty); soft or blurred (2.2); soft or blurred (3.9); source text: Diverse Content Discretion Advised; source text: THE JORD RINGS Some; washed out; no clean moment among 0 candidates, kept"
+  },
+  {
+   "stage": "inside the file",
+   "detail": "shot 0: 0.0 -> 0.0 s (file 45.97 s)"
+  },
+  {
+   "stage": "pace",
+   "detail": "pace: nothing changes for 45.9 s at 0.0 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 0,
+   "step": "frames",
+   "why": "kept: a publisher slate or title card; black; no clear subject (100% empty); no clear subject (87% empty); soft or blurred (2.2); soft or blurred (3.9); source text: Diverse Content Discretion Advised; source text: THE JORD RINGS Some; washed out"
+  },
+  {
+   "kind": "picture",
+   "slot": 0,
+   "step": "d",
+   "why": "blocked (end slate): moved to fnl-event.mp4 at 0.0 s (past the blocked range)"
+  }
+ ],
+ "job_to_pass_min": 5.8,
+ "at": "2026-12-27T03:37:48Z",
+ "findings": [],
+ "notes": [
+  "length 45.9 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "pace: nothing changes for 45.9 s at 0.0 (change every 4 s)",
+  "source quality: fnl-event.mp4: low bitrate 4.1 Mbps (floor 5.0 Mbps for 1920x1080 at 60 fps) (lowbit)",
+  "render_job: audio split: not applied, audio as rendered; reason job sets audio_split false",
+  "render_job: lifeless: {\"score\": 20.8, \"still_share\": 0.219, \"longest_still\": 2.6, \"cuts_per_10s\": 3.72, \"held_under_text\": 0.008, \"secs\": 48.4, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}",
+  "estimate: headline: 25 characters on one line with a Latin name: about 22 fit; cut or rebreak (estimate; the server font check is final)"
+ ],
+ "autofixed": [
+  {
+   "where": "text fit",
+   "rule": "text_fit",
+   "what": "fallback: fallback: the fit left a line empty; the lines kept as written"
+  }
+ ],
+ "job_sha": "eba468329afa6f3691732e5302808a57067f01fe",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 0.56,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": 1.78,
+  "lowbit_shots": 1
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/fortnite-lotr-event-dec31-direct-look-1.jpg",
+  "cards/2026-12/fortnite-lotr-event-dec31-direct-look-2.jpg",
+  "cards/2026-12/fortnite-lotr-event-dec31-direct-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "trailer",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "pass",
+   "what": ""
+  }
+ },
+ "job_path": "jobs/done/fortnite-lotr-event-dec31-direct.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.13,
+  "fetch": 0.09,
+  "shots": 0.1,
+  "checks": 0.38,
+  "render": 3.49,
+  "after": 0.46,
+  "upload": 0.07,
+  "job": 4.53
+ },
+ "job_after_autofix": {
+  "render_lane": "server",
+  "skin": "house",
+  "jingle": "launch",
+  "template": "trailer",
+  "style": "lines",
+  "cut": false,
+  "audio_split": false,
+  "speech_keep": false,
+  "sfx_ok": "one uncut stretch, picture and sound from the same seconds",
+  "person_photo": "none",
+  "subject_person": null,
+  "built_by": "production-2",
+  "track_from_first_shot": true,
+  "story_class": "trailer",
+  "name": "fortnite-lotr-event-dec31-direct",
+  "story": "2026-12-26-fortnite-lord-of-the-rings-event-dec-31",
+  "game": "Fortnite",
+  "game_key": "fortnite",
+  "game_short": "Fortnite",
+  "genre": [
+   "shooter"
+  ],
+  "label": "تقرير",
+  "chip": "تقرير",
+  "certainty": "reported",
+  "kind_news": "trailer",
+  "headline": "واجهوا Sauron في Fortnite\nابتداءً من 31 ديسمبر",
+  "hook_short": "واجهوا Sauron\nفي Fortnite",
+  "opener_hook": "واجهوا Sauron\nفي Fortnite",
+  "hook_first": {
+   "block": "الزعيم Sauron",
+   "line": "في Fortnite من 31 ديسمبر"
+  },
+  "game_aliases": [
+   "Fortnite"
+  ],
+  "source": "المصدر: Fortnite",
+  "date": "2026-12-27",
+  "texts": {
+   "instagram": "تقرير: واجهوا Sauron في Fortnite ابتداءً من 31 ديسمبر\n\nبحسب Nintendo Life، يبدأ تعاون Fortnite مع سيد الخواتم (The Lord of the Rings) يوم 31 ديسمبر، وفيه تواجهون الزعيم Sauron للحصول على الخاتم الأوحد. وينضم Gandalf وأبطال آخرون من Middle-earth إلى متجر اللعبة، ويظهر Gollum أيضًا.\n\nالمصدر: Nintendo Life\n\n#ألعاب #أخبار_الألعاب #Fortnite #LordOfTheRings",
+   "x": "تقرير: يبدأ تعاون Fortnite مع سيد الخواتم (The Lord of the Rings) يوم 31 ديسمبر، وفيه تواجهون الزعيم Sauron للحصول على الخاتم الأوحد، بحسب Nintendo Life.",
+   "reel_x": "تقرير: شاهدوا عرض التعاون. يبدأ تعاون Fortnite مع سيد الخواتم (The Lord of the Rings) يوم 31 ديسمبر، وفيه تواجهون الزعيم Sauron للحصول على الخاتم الأوحد، بحسب Nintendo Life.",
+   "threads": "تقرير: يبدأ تعاون Fortnite مع سيد الخواتم (The Lord of the Rings) يوم 31 ديسمبر، وفيه تواجهون الزعيم Sauron للحصول على الخاتم الأوحد، بحسب Nintendo Life.\n\nالمصدر: Nintendo Life\nhttps://www.nintendolife.com/news/2026/12/the-lord-of-the-rings-journeys-into-fortnites-next-update",
+   "reel_threads": "تقرير: شاهدوا عرض التعاون. يبدأ تعاون Fortnite مع سيد الخواتم (The Lord of the Rings) يوم 31 ديسمبر، وفيه تواجهون الزعيم Sauron للحصول على الخاتم الأوحد، بحسب Nintendo Life.\n\nالمصدر: Nintendo Life\nhttps://www.nintendolife.com/news/2026/12/the-lord-of-the-rings-journeys-into-fortnites-next-update"
+  },
+  "story_class_why": "the news is the collaboration trailer: the trailer itself, one uncut stretch, its own sound",
+  "footage": [
+   {
+    "file": "fnl-event.mp4",
+    "url": "https://assets.ign.com/videos/mediaconvert/2026/12/26/1920/2c90d5ac-d65d-4f62-82ac-71f11afc3bc0-1798295431.mp4",
+    "referer": "https://www.ign.com/",
+    "own_trailer": true,
+    "published": "2026-12-26"
+   }
+  ],
+  "shots": [
+   [
+    "fnl-event.mp4",
+    0.0,
+    45.9,
+    [
+     [
+      0,
+      0.5
+     ]
+    ]
+   ]
+  ],
+  "lines": [
+   [
+    0,
+    0,
+    [
+     [
+      " ",
+      {}
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    0,
+    "المصدر: Fortnite",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ],
+  "track": [
+   "fnl-event.mp4",
+   0.0
+  ],
+  "opener": {
+   "cover_footage": true,
+   "cover_at": [
+    [
+     "fnl-event.mp4",
+     43.05
+    ]
+   ],
+   "cover_fixed": true
+  },
+  "cover_at": [
+   [
+    "fnl-event.mp4",
+    43.05
+   ]
+  ],
+  "cut_ok": [
+   [
+    "fnl-event.mp4",
+    0.0,
+    "the whole 46 s official trailer as one uncut stretch, picture and sound from the same seconds"
+   ]
+  ],
+  "drift_ok": [
+   [
+    "fnl-event.mp4",
+    0.0,
+    "the whole 46 s official trailer as one uncut stretch, picture and sound from the same seconds"
+   ]
+  ],
+  "letterbox_ok": [
+   [
+    "fnl-event.mp4",
+    0.0,
+    "the whole 46 s official trailer as one uncut stretch, picture and sound from the same seconds"
+   ]
+  ],
+  "footage_source": "Fortnite x The Lord of the Rings official trailer, IGN's own copy of the file",
+  "reel_check": {
+   "source read and first report noted": "yes: Nintendo Life, 27 Dec 01:00 UTC, relaying Fortnite's post",
+   "not already posted (ledger find)": "yes: quick post only; the 25 Dec Reel was the shop teaser with no date",
+   "footage first, official": "yes: the official trailer file",
+   "sound": "yes: the trailer's own sound",
+   "credit on every clip": "yes",
+   "picture matches the lines": "yes: no story lines",
+   "angle before lines": "yes: the new trailer",
+   "names match names-ar": "yes: names in Latin, series by its Arabic title",
+   "release verbs and house rules": "yes: no em dash, Western digits",
+   "nothing graphic": "yes: looked at a frame sheet of the whole trailer"
+  },
+  "decision_log": {
+   "new": "the Sauron boss event and the One Ring, starting 31 December",
+   "cover": "b: the official art at the end of the new trailer (Sauron and the Eye), frame at 43.05 s",
+   "sound": "the trailer's own",
+   "shot": "one uncut stretch"
+  },
+  "out": "cards/2026-12/fortnite-lotr-event-dec31-direct-reel-v1.mp4",
+  "theme": "spectacle",
+  "layout": "showcase",
+  "showcase_bg": "blur",
+  "showcase_fit": "full",
+  "showcase_rows": 3,
+  "head_size": 76,
+  "max_zoom": 2.0,
+  "showcase_reason": "the trailer itself at its own width, uncut and uncropped, over its blurred copy (step 5B)",
+  "lowres_ok": "the official 1920x1080 trailer, looked at; the cover is a frame of its end art",
+  "angle": {
+   "why_now": "Fortnite posted the collaboration trailer and its start date on 26 December, after the shop teaser without a date on 25 December",
+   "what_it_means_here": "players can fight the Sauron boss from 31 December; prices of the shop items and the end date are not announced"
+  },
+  "rerender": {
+   "reason": "broken_video",
+   "note": "run 1 failed: the cover still replaced the trailer shot and was read as the sound track; the still is removed and the cover is a trailer frame"
+  },
+  "text_fit": {
+   "fitted": true,
+   "result": "fallback"
+  },
+  "stations": {
+   "text_fit": {
+    "result": "fallback",
+    "at": "2026-12-27T03:33:03Z",
+    "what": "fallback: the fit left a line empty; the lines kept as written"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "fallback",
+    "at": "2026-12-27T03:33:03Z",
+    "what": "fallback: the fit left a line empty; the lines kept as written",
+    "station": "text_fit"
+   }
+  ]
+ }
+}

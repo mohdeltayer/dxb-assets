@@ -1,0 +1,106 @@
+{
+ "story": "2026-12-27-nikke-new-year-update-fairy-tales-end-trailer",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-27T19:22:20Z",
+   "by": "sonnet-reader-1",
+   "hash_read": "1a5994b678e4ac3b1a15c2c6bf94b668eff885adc9d2254aaf8f70be14dcab83",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "post_instagram",
+     "text": "يصل تحديث العام الجديد يوم 31 ديسمبر، ومعه حدث القصة FAIRY TALE'S END وثلاثة أزياء جديدة.",
+     "why": "The reader would take it that all three costumes are available on 31 December, especially as only Dorothy the character is given 1 January. The source says one of the three, Dorothy: Goddess - Goddess of Victory, launches on 1 January."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-27T19:22:49Z",
+   "by": "sonnet-reader-2",
+   "hash_read": "4289c16ed1a6fea740444798612db03d9ed8685a2bb83c91a87b2578788fcfc9",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-27T19:25:07Z",
+   "by": "sonnet-reader-3",
+   "hash_read": "3255f9967473ee498761fc521f2808f01dfb3262f8b447a4de0e7bde450e3e81",
+   "claims": 8,
+   "mechanical_fixed": [
+    {
+     "field": "opener_hook",
+     "from": "دوروثي",
+     "to": "Dorothy"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "repeat",
+     "field": "spoken",
+     "text": "يصل تحديث العام الجديد في NIKKE يوم 31 ديسمبر، ومعه حدث القصة FAIRY TALE'S END.",
+     "why": "the first line repeats the headline (تحديث عام جديد NIKKE): it gives the next fact (who said it, what changes, what is not confirmed)"
+    },
+    {
+     "kind": "hook_first",
+     "field": "hook_first_block",
+     "text": "Dorothy الجديدة",
+     "why": "every row must open on an Arabic word"
+    },
+    {
+     "kind": "glossary",
+     "field": "hook",
+     "text": "دوروثي",
+     "why": "House rule: character-variant names stay in Latin letters. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "Dorothy"
+    },
+    {
+     "kind": "glossary",
+     "field": "hook_short",
+     "text": "دوروثي",
+     "why": "House rule: character-variant names stay in Latin letters. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "Dorothy"
+    },
+    {
+     "kind": "glossary",
+     "field": "hook_first_block",
+     "text": "دوروثي",
+     "why": "House rule: character-variant names stay in Latin letters. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "Dorothy"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-27T19:25:45Z",
+   "by": "sonnet-reader-4",
+   "hash_read": "6fac0b54651f9258aac08c4a1c574dfa9d4865f47b4a37dfc3045eed147534bd",
+   "claims": 10,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-27T19:39:11Z",
+   "by": "sonnet-reader-5",
+   "hash_read": "23060e357feb77ecaee0754a649b1c36931dda112629044d2dbd6985b2070df5",
+   "claims": 10,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-23060e357feb",
+  "hash": "23060e357feb77ecaee0754a649b1c36931dda112629044d2dbd6985b2070df5",
+  "at": "2026-12-27T19:39:11Z",
+  "by": "sonnet-reader-5",
+  "round": 5
+ }
+}

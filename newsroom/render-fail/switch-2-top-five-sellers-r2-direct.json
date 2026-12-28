@@ -1,0 +1,42 @@
+{
+ "job": "switch-2-top-five-sellers-r2-direct",
+ "at": "2026-12-28T08:44:38Z",
+ "run": "52259019507",
+ "verdict": "fail",
+ "findings": [
+  {
+   "check": "render",
+   "detail": "text check: 4 problems"
+  },
+  {
+   "where": "line 2",
+   "rule": "glued",
+   "text": "وتتصدر Mario Kart World بـ16.48",
+   "fix": "'ـ1' flips on screen: put a space after the prefix or a word between («و PS5», «ولجهاز PS5», «لجهاز Switch 2»)",
+   "check": "text"
+  },
+  {
+   "where": "line 3",
+   "rule": "glued",
+   "text": "بـ5.05 ملايين،",
+   "fix": "'ـ5' flips on screen: put a space after the prefix or a word between («و PS5», «ولجهاز PS5», «لجهاز Switch 2»)",
+   "check": "text"
+  },
+  {
+   "where": "line 4",
+   "rule": "glued",
+   "text": "ثم Pokémon Legends: Z-A بـ4.04",
+   "fix": "'ـ4' flips on screen: put a space after the prefix or a word between («و PS5», «ولجهاز PS5», «لجهاز Switch 2»)",
+   "check": "text"
+  },
+  {
+   "where": "line 6",
+   "rule": "glued",
+   "text": "وخامسًا Splatoon Raiders بـ2.42",
+   "fix": "'ـ2' flips on screen: put a space after the prefix or a word between («و PS5», «ولجهاز PS5», «لجهاز Switch 2»)",
+   "check": "text"
+  }
+ ],
+ "quick_only": false,
+ "reason": "text check: 4 problems; glued"
+}

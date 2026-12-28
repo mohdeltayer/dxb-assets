@@ -134,6 +134,83 @@ def backdrop_on(root=None):
         return True
 
 
+# The body as reel.py draws it on the fixed layout, at _arr's 270x480 (28 Dec 2026, card adv-20261228-to-p1-server-faults-
+# from-reel-desk). Our header band and the shade under the lines are laid over the blurred clip in the ground's own
+# colour, so a dark blue or purple clip read as «plain ground» although it was there.
+GROUND = (20, 19, 50)                           # cards_ar GROUND #141332
+BOX = (629 / 1920, 1235 / 1920)                 # the 16:9 picture, full width
+HEAD_ALPHA, HEAD_END, FOOT_ALPHA, FOOT_FROM = 225, 625 / 1920, 110, 1150 / 1920     # reel.HEAD_BAND and line_layer's shade
+SEEN = 5.0                                      # the backdrop differs from our ground by this many levels or more
+
+SHAPE = 2.0                                     # and it has at least this much light and dark in it
+
+
+def _over_alpha():
+    import numpy as np
+    y = (np.arange(480) + 0.5) / 480
+    a = np.where(y < HEAD_END, HEAD_ALPHA / 255 * np.clip(1 - y / HEAD_END, 0, 1) ** 0.8, 0.0)
+    b = np.where(y > FOOT_FROM, FOOT_ALPHA / 255 * np.clip((y - FOOT_FROM) / (1 - FOOT_FROM), 0, 1) ** 0.8, 0.0)
+    return a[:, None, None], b[:, None, None]
+
+
+def _blurred(picture):
+    """The clip as the backdrop: filled to 9:16, blurred, a little less colour, not yet dimmed (270x480x3 floats)."""
+    import numpy as np
+    from PIL import Image, ImageFilter
+    im = picture.convert('RGB')
+    im = im.resize((max(135, round(im.width * 240 / im.height)), 240), Image.BILINEAR)
+    x = (im.width - 135) // 2
+    a = np.asarray(im.crop((x, 0, x + 135, 240)).filter(ImageFilter.GaussianBlur(5)).resize((270, 480), Image.BICUBIC), dtype=float)
+    g = a.mean(axis=2, keepdims=True)
+    return g + (a - g) * 0.85
+
+
+def compose(picture, dim):
+    """One body frame as it will be drawn, without its text: `picture` over its own blurred copy at `dim`, under our band
+    and shade. The render reads it before anything is encoded."""
+    import numpy as np
+    from PIL import Image
+    a = np.clip(_blurred(picture) * np.array([dim, dim, dim + 0.06]), 0, 255)
+    y0, y1 = round(BOX[0] * 480), round(BOX[1] * 480)
+    a[y0:y1] = np.asarray(picture.convert('RGB').resize((270, y1 - y0)), dtype=float)
+    for al in _over_alpha():
+        a = a * (1 - al) + np.array(GROUND, dtype=float) * al
+    return a.astype(np.int16)
+
+
+def clip_shows(a):
+    """True when the bands around the 16:9 picture are a dimmed copy of that picture, seen apart from our plain ground.
+    The picture is read from the frame itself, its blurred copy is worked out, and the bands must be nearer to it than
+    to the ground, by eye as well as by number (SEEN). A frame on the plain ground, with or without wave lines, fails."""
+    import numpy as np
+    from PIL import Image
+    y0, y1 = round(BOX[0] * 480), round(BOX[1] * 480)
+    B = _blurred(Image.fromarray(np.clip(a[y0 + 2:y1 - 2], 0, 255).astype('uint8')))
+    al, be = _over_alpha()
+    keep = (1 - al) * (1 - be)
+    ground = np.array(GROUND, dtype=float)
+    E, R = B * keep, a - ground * (1 - keep)
+    lum = a.mean(axis=2)
+    use = np.zeros(a.shape[:2], dtype=bool)
+    use[70:y0 - 4], use[y1 + 4:476] = True, True            # above 70 the header band is nearly all there is
+    text = lum > max(70.0, float(np.percentile(lum[use], 50)) + 45)
+    pad = np.pad(text, 3)                                    # letters, with 3 px around them
+    grown = np.zeros_like(text)
+    for dy in range(7):
+        for dx in range(7):
+            grown |= pad[dy:dy + 480, dx:dx + 270]
+    use &= ~grown
+    if use.sum() < 4000 or not (E[use] ** 2).sum():
+        return False
+    k = float((R[use] * E[use]).sum() / (E[use] ** 2).sum())
+    if not 0.15 <= k <= 1.2:
+        return False
+    miss = float(np.sqrt(((R - k * E)[use] ** 2).mean()))
+    plain = float(np.sqrt(((a - ground)[use] ** 2).mean()))
+    shape = float((R[use].mean(axis=1) / keep[..., 0][np.nonzero(use)[0], 0]).std())   # light and dark in it, not one flat tone
+    return plain >= SEEN and shape >= SHAPE and miss < 0.6 * plain
+
+
 def body_ground(video, end_card=2.2):
     """(Mohammad, 15 Dec 2026, 7) With the blurred backdrop on, a footage Reel's body never shows the plain ground above
     and below the trailer: three body frames (30, 50 and 70% of the body) are read; two or more with more than 25% of
@@ -157,6 +234,12 @@ def body_ground(video, end_card=2.2):
                        check=False)
         if os.path.exists(p):
             frames_.append((t, _arr(p)))
+    return ground_fault(frames_)
+
+
+def ground_fault(frames_):
+    """body_ground's judgement on [(seconds, 270x480 array)]; also read before the render on composed frames."""
+    import numpy as np
     if len(frames_) < 2:
         return None
     arrs = [a for _, a in frames_]
@@ -169,7 +252,7 @@ def body_ground(video, end_card=2.2):
             if j != i:                                                 # ground-coloured in both, but its colour moved
                 moved |= grs[j] & (np.abs(means[i] - means[j]).max(axis=1) > STILL_LEVELS)
         s = float((grs[i] & ~moved).mean())
-        if s > 0.25:
+        if s > 0.25 and not clip_shows(a):                             # 28 Dec 2026: the dark clip itself is not ground
             hits.append(f'{t:.1f} s ({round(s * 100)}%)')
     return ('plain ground above and below the trailer at ' + ', '.join(hits)) if len(hits) >= 2 else None
 

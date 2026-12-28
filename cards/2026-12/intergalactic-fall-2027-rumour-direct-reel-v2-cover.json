@@ -1,0 +1,22 @@
+{
+ "name": "intergalactic-fall-2027-rumour-direct-cover",
+ "old_rung": "picture",
+ "new_rung": "picture",
+ "kept": false,
+ "record": {
+  "cover_source": "hook-first (named by the job: ig-cover.jpg)",
+  "cover_rung": "hook-first: named picture",
+  "cover_art": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/main/live/2026-12-27/intergalactic-cover.jpg",
+  "cover_rule4": "hook-first checks: whole face, dark (44), a face in the shade of the text"
+ },
+ "stations": {
+  "picture": {
+   "result": "pass",
+   "what": "cover only: old picture, new picture; hook-first: named picture https://raw.githubusercontent.com/mohdeltayer/dxb-assets/main/live/2026-12-27/intergalactic-cover.jpg; "
+  },
+  "final": {
+   "result": "pass",
+   "what": "decode clean; 17.93 s (was 17.93 s, old cover 2.53 s)"
+  }
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "job": "backrooms-savior-march-8-direct",
+ "at": "2026-12-25T21:23:21Z",
+ "run": "51849653848",
+ "verdict": "fail",
+ "findings": [
+  {
+   "check": "render",
+   "detail": "softgate: warning: {\"stage\": \"reading fix\", \"detail\": \"TypeError: list indices must be integers or slices, not float\"}"
+  },
+  {
+   "check": "render",
+   "detail": "TypeError: list indices must be integers or slices, not float"
+  }
+ ],
+ "quick_only": false,
+ "reason": "softgate: warning: {\"stage\": \"reading fix\", \"detail\": \"TypeError: list indices must be integers or slices, not float\"}; TypeError: list indices must be integers or slices, not float"
+}

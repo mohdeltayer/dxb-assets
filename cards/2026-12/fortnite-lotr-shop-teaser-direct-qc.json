@@ -1,0 +1,285 @@
+{
+ "name": "fortnite-lotr-shop-teaser-direct",
+ "out": "cards/2026-12/fortnite-lotr-shop-teaser-direct-reel-v2.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "spoken: write \"spoken\": the story as one paragraph of 2 to 3 Arabic sentences told to a friend, then cut the lines from it in order (Mohammad, 15 Nov 2026)"
+  },
+  {
+   "stage": "shot scan",
+   "detail": "footage scan stopped at its cap (180 s); shots as written, automatic slots from the footage library or evenly spaced"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 0: fortnite-lotr-teaser.mp4 at 0.0 s: a publisher slate or title card; black; no clear subject (100% empty); no clear subject (82% empty); soft or blurred (0.0); soft or blurred (3.0); source text: Diverse Content Discretion Advised; too dark; washed out; no clean moment among 0 candidates, kept"
+  },
+  {
+   "stage": "content",
+   "detail": "shot 0 at 14.90 s: float() argument must be a string or a real number, not 'NoneType'"
+  },
+  {
+   "stage": "content",
+   "detail": "shot 0 at 29.80 s: float() argument must be a string or a real number, not 'NoneType'"
+  },
+  {
+   "stage": "inside the file",
+   "detail": "shot 0: 0.0 -> 0.0 s (file 44.70 s)"
+  },
+  {
+   "stage": "pace",
+   "detail": "pace: nothing changes for 41.1 s at 3.6 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 0,
+   "step": "frames",
+   "why": "kept: a publisher slate or title card; black; no clear subject (100% empty); no clear subject (82% empty); soft or blurred (0.0); soft or blurred (3.0); source text: Diverse Content Discretion Advised; too dark; washed out"
+  },
+  {
+   "kind": "picture",
+   "slot": 0,
+   "step": "d",
+   "why": "blocked (end slate): moved to fortnite-lotr-teaser.mp4 at 0.0 s (past the blocked range)"
+  }
+ ],
+ "job_to_pass_min": 6.8,
+ "at": "2026-12-25T18:42:53Z",
+ "findings": [],
+ "notes": [
+  "length 44.7 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "pace: nothing changes for 41.1 s at 3.6 (change every 4 s)",
+  "render_job: audio split: not applied, audio as rendered; reason job sets audio_split false",
+  "render_job: lifeless: {\"score\": 13.0, \"still_share\": 0.121, \"longest_still\": 1.8, \"cuts_per_10s\": 6.57, \"held_under_text\": 0.006, \"secs\": 47.2, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+ ],
+ "autofixed": [
+  {
+   "where": "text fit",
+   "rule": "text_fit",
+   "what": "fallback: fallback: the fit left a line empty; the lines kept as written"
+  }
+ ],
+ "job_sha": "a860d45da65c27348b9f3b4484605a945e1ddd8f",
+ "dispatches": 3,
+ "source_summary": {
+  "min_height": 1920,
+  "max_zoom": 1.0,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": 1.0,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/fortnite-lotr-shop-teaser-direct-look-1.jpg",
+  "cards/2026-12/fortnite-lotr-shop-teaser-direct-look-2.jpg",
+  "cards/2026-12/fortnite-lotr-shop-teaser-direct-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "trailer",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "pass",
+   "what": ""
+  }
+ },
+ "job_path": "jobs/done/fortnite-lotr-shop-teaser-direct.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.12,
+  "fetch": 0.03,
+  "shots": 0.29,
+  "checks": 0.35,
+  "render": 3.92,
+  "after": 0.73,
+  "upload": 0.07,
+  "job": 5.32
+ },
+ "job_after_autofix": {
+  "render_lane": "server",
+  "skin": "house",
+  "jingle": "launch",
+  "template": "trailer",
+  "theme": "spectacle",
+  "style": "lines",
+  "cut": false,
+  "audio_split": false,
+  "speech_keep": false,
+  "sfx_ok": "one uncut stretch, picture and sound from the same seconds",
+  "person_photo": "none",
+  "subject_person": null,
+  "built_by": "production-2",
+  "track_from_first_shot": true,
+  "story_class": "trailer",
+  "name": "fortnite-lotr-shop-teaser-direct",
+  "story": "2026-12-25-fortnite-lord-of-the-rings-shop-teaser",
+  "game": "Fortnite",
+  "game_key": "fortnite",
+  "game_short": "Fortnite",
+  "genre": [
+   "shooter"
+  ],
+  "label": "رسمي",
+  "chip": "رسمي",
+  "certainty": "confirmed",
+  "kind_news": "trailer",
+  "headline": "سيد الخواتم\nقادم إلى متجر Fortnite",
+  "hook_short": "سيد الخواتم\nقادم إلى Fortnite",
+  "opener_hook": "سيد الخواتم\nقادم إلى Fortnite",
+  "hook_first": {
+   "block": "سيد الخواتم",
+   "line": "قادم إلى متجر Fortnite"
+  },
+  "game_aliases": [
+   "Fortnite"
+  ],
+  "source": "المصدر: Fortnite",
+  "date": "2026-12-25",
+  "texts": {
+   "instagram": "رسمي: سيد الخواتم قادم إلى متجر Fortnite\n\nنشرت Fortnite العرض الترويجي الرسمي، وقالت إن The Lord of the Rings سيصل إلى متجر اللعبة قريبًا. لم يُعلن موعد الوصول ولا السعر بعد.\n\nالمصدر: حساب Fortnite الرسمي على X\n\n#ألعاب #أخبار_الألعاب #Fortnite #LordOfTheRings",
+   "x": "رسمي: سيد الخواتم (The Lord of the Rings) قادم إلى متجر Fortnite قريبًا، ولم يُعلن الموعد ولا السعر بعد.",
+   "threads": "رسمي: سيد الخواتم (The Lord of the Rings) قادم إلى متجر Fortnite قريبًا، ولم يُعلن الموعد ولا السعر بعد.\n\nالمصدر: حساب Fortnite الرسمي على X\nhttps://x.com/Fortnite/status/2136507706580373536",
+   "reel_x": "في الفيديو: العرض الرسمي لوصول سيد الخواتم (The Lord of the Rings) إلى متجر Fortnite قريبًا. لم يُعلن الموعد ولا السعر بعد.",
+   "reel_threads": "في الفيديو: العرض الرسمي لوصول سيد الخواتم (The Lord of the Rings) إلى متجر Fortnite قريبًا. لم يُعلن الموعد ولا السعر بعد.\n\nالمصدر: حساب Fortnite الرسمي على X\nhttps://x.com/Fortnite/status/2136507706580373536"
+  },
+  "story_class_why": "trailer hand-over: the official trailer itself, one uncut stretch, its own sound",
+  "footage": [
+   {
+    "file": "fortnite-lotr-teaser.mp4",
+    "repo": "live/2026-12-25/fortnite-lotr-teaser.mp4",
+    "own_trailer": true,
+    "published": "2026-12-25"
+   }
+  ],
+  "shots": [
+   [
+    "fortnite-lotr-teaser.mp4",
+    0.0,
+    44.7,
+    [
+     [
+      0,
+      0.5
+     ]
+    ]
+   ]
+  ],
+  "lines": [
+   [
+    0,
+    0,
+    [
+     [
+      " ",
+      {}
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    0,
+    "المصدر: Fortnite",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ],
+  "track": [
+   "fortnite-lotr-teaser.mp4",
+   0.0
+  ],
+  "opener": {
+   "cover_footage": true,
+   "cover_at": [
+    [
+     "fortnite-lotr-teaser.mp4",
+     28.0
+    ]
+   ]
+  },
+  "cover_at": [
+   [
+    "fortnite-lotr-teaser.mp4",
+    28.0
+   ]
+  ],
+  "cut_ok": [
+   [
+    "fortnite-lotr-teaser.mp4",
+    0.0,
+    "the whole 45 s official vertical trailer as one uncut stretch, picture and sound from the same seconds"
+   ]
+  ],
+  "drift_ok": [
+   [
+    "fortnite-lotr-teaser.mp4",
+    0.0,
+    "the whole 45 s official vertical trailer as one uncut stretch, picture and sound from the same seconds"
+   ]
+  ],
+  "letterbox_ok": [
+   [
+    "fortnite-lotr-teaser.mp4",
+    0.0,
+    "the whole 45 s official vertical trailer as one uncut stretch, picture and sound from the same seconds"
+   ]
+  ],
+  "footage_source": "Fortnite's official vertical trailer on its X account, 25 Dec 17:01Z",
+  "reel_check": {
+   "source read and first report noted": "yes: Fortnite's X post and video, 25 Dec 21:01 Dubai",
+   "not already posted (ledger find)": "yes: trailer hand-over, the 24 Dec leak story was a different report",
+   "footage first, official": "yes: Fortnite's own trailer",
+   "sound": "yes: the trailer's own sound",
+   "credit on every clip": "yes",
+   "picture matches the lines": "yes: no story lines",
+   "angle before lines": "yes: the official trailer itself",
+   "names match names-ar": "yes: game names in Latin, the series by its common Arabic title",
+   "release verbs and house rules": "yes: no em dash, Western digits",
+   "nothing graphic": "yes: watched a frame sheet of the trailer"
+  },
+  "decision_log": {
+   "new": "The Lord of the Rings coming to the Fortnite Shop (official trailer)",
+   "cover": "b: frame of the new trailer at 28 s, Gandalf, Fortnite X post",
+   "sound": "the trailer's own",
+   "shot": "one uncut stretch"
+  },
+  "out": "cards/2026-12/fortnite-lotr-shop-teaser-direct-reel-v2.mp4",
+  "text_fit": {
+   "fitted": true,
+   "result": "fallback"
+  },
+  "stations": {
+   "text_fit": {
+    "result": "fallback",
+    "at": "2026-12-25T18:37:20Z",
+    "what": "fallback: the fit left a line empty; the lines kept as written"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "fallback",
+    "at": "2026-12-25T18:21:31Z",
+    "what": "fallback: the fit left a line empty; the lines kept as written",
+    "station": "text_fit"
+   },
+   {
+    "result": "fallback",
+    "at": "2026-12-25T18:37:20Z",
+    "what": "fallback: the fit left a line empty; the lines kept as written",
+    "station": "text_fit"
+   }
+  ],
+  "new_layout": false,
+  "rerender": {
+   "reason": "unclear_text",
+   "note": "v1 drew the 9:16 trailer as a small box; the publisher's vertical cut runs full screen as it is"
+  }
+ }
+}

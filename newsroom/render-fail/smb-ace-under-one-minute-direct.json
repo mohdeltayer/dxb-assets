@@ -1,0 +1,21 @@
+{
+ "job": "smb-ace-under-one-minute-direct",
+ "at": "2026-12-26T01:23:25Z",
+ "run": "51876889473",
+ "verdict": "fail",
+ "findings": [
+  {
+   "check": "render",
+   "detail": "text check: 1 problem"
+  },
+  {
+   "where": "line 3",
+   "rule": "glued",
+   "text": "دقائق و54 ثانية.",
+   "fix": "'و5' flips on screen: put a space after the prefix or a word between («و PS5», «ولجهاز PS5», «لجهاز Switch 2»)",
+   "check": "text"
+  }
+ ],
+ "quick_only": false,
+ "reason": "text check: 1 problem; glued"
+}

@@ -1,0 +1,377 @@
+{
+ "name": "two-point-museum-explainer-direct",
+ "out": "cards/2026-12/two-point-museum-explainer-direct-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "story file: \"footage\" missing"
+  },
+  {
+   "stage": "build gate",
+   "detail": "reel_check missing: fill newsroom/reel-check.md into the job as \"reel_check\""
+  },
+  {
+   "stage": "pace",
+   "detail": "pace: nothing changes for 5.3 s at 0.0 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 2,
+   "step": "frames",
+   "why": "moved to launch.mp4 at 18.19 s (source text: POINT MUSEUM POINT MUSEUM)"
+  }
+ ],
+ "job_to_pass_min": 9.7,
+ "at": "2026-12-28T07:41:55Z",
+ "findings": [],
+ "notes": [
+  "length 23.2 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "pace: nothing changes for 5.3 s at 0.0 (change every 4 s)",
+  "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
+  "render_job: lifeless: {\"score\": 16.8, \"still_share\": 0.078, \"longest_still\": 1.8, \"cuts_per_10s\": 1.56, \"held_under_text\": 0.012, \"secs\": 25.6, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+ ],
+ "autofixed": [
+  {
+   "where": "shot 1",
+   "rule": "shot_timing",
+   "what": "trimmed to 1.79 s, the clean part before the scene cut at 17.33 s",
+   "before": [
+    "launch.mp4",
+    15.5,
+    3.5,
+    0.0
+   ],
+   "after": [
+    "launch.mp4",
+    15.5,
+    1.79,
+    0.0
+   ]
+  },
+  {
+   "where": "shot 0",
+   "rule": "fill",
+   "what": "lengthened 4.00 to 5.71 s to keep the time shot 1 gave up",
+   "before": 4.0,
+   "after": 5.71
+  },
+  {
+   "where": "shot 2",
+   "rule": "shot_timing",
+   "what": "trimmed to 3.24 s, the clean part before the scene cut at 26.78 s",
+   "before": [
+    "launch.mp4",
+    23.5,
+    3.5,
+    0.0
+   ],
+   "after": [
+    "launch.mp4",
+    23.5,
+    3.24,
+    0.0
+   ]
+  },
+  {
+   "where": "shot 3",
+   "rule": "fill",
+   "what": "lengthened 3.00 to 3.26 s to keep the time shot 2 gave up",
+   "before": 3.0,
+   "after": 3.26
+  },
+  {
+   "where": "shot 5",
+   "rule": "shot_timing",
+   "what": "trimmed to 1.56 s, the clean part before the scene cut at 57.10 s",
+   "before": [
+    "launch.mp4",
+    55.5,
+    3.0,
+    0.0
+   ],
+   "after": [
+    "launch.mp4",
+    55.5,
+    1.56,
+    0.0
+   ]
+  },
+  {
+   "where": "shot 6",
+   "rule": "fill",
+   "what": "lengthened 3.00 to 4.44 s to keep the time shot 5 gave up",
+   "before": 3.0,
+   "after": 4.44
+  }
+ ],
+ "job_sha": "534e631c2bb87172245eada7c8028ba8dbe6be6e",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 0.56,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": 1.78,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/two-point-museum-explainer-direct-look-1.jpg",
+  "cards/2026-12/two-point-museum-explainer-direct-look-2.jpg",
+  "cards/2026-12/two-point-museum-explainer-direct-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:neon (an explainer over trailer clips; our bed)",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "pass",
+   "what": ""
+  }
+ },
+ "job_path": "jobs/done/two-point-museum-explainer-direct.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.12,
+  "fetch": 0.76,
+  "shots": 1.12,
+  "checks": 2.26,
+  "render": 3.07,
+  "after": 0.81,
+  "upload": 0.07,
+  "job": 8.03
+ },
+ "job_after_autofix": {
+  "built_by": "production-2",
+  "render_lane": "server",
+  "style": "lines",
+  "template": "trailer",
+  "skin": "house",
+  "cut": false,
+  "track": "bed",
+  "jingle": "neon",
+  "sound": "neon",
+  "layout": "showcase",
+  "showcase_bg": "blur",
+  "showcase_fit": "full",
+  "showcase_rows": 3,
+  "head_size": 76,
+  "story_blocks": true,
+  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+  "max_zoom": 2.0,
+  "game_footage": false,
+  "subject_person": false,
+  "name": "two-point-museum-explainer-direct",
+  "story": "2026-12-28-two-point-museum-explainer",
+  "kind_news": "news",
+  "story_class": "news",
+  "out": "cards/2026-12/two-point-museum-explainer-direct-reel-v1.mp4",
+  "footage": [
+   {
+    "file": "launch.mp4",
+    "url": "https://video.akamai.steamstatic.com/store_trailers/2185060/840993/5343e007db54939cbf3370a14a39b7954416dd99/1750795590/hls_264_master.m3u8?t=1741107501",
+    "stream": true,
+    "seconds": 150,
+    "start": 0,
+    "note": "official launch trailer on Steam (SEGA)"
+   }
+  ],
+  "lines": [
+   [
+    0,
+    1,
+    [
+     [
+      "لعبة لإدارة المتاحف\nمن استوديو Two Point Studios\nونشر سيغا، صدرت يوم 4 مارس 2025.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ],
+   [
+    2,
+    4,
+    [
+     [
+      "تبنون فيها متحفكم وتصمّمون قاعاته،\nوتستكشفون بحثًا\nعن معروضات مدهشة.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ],
+   [
+    5,
+    7,
+    [
+     [
+      "وعليكم إرضاء الموظفين والزوار،\nوإبعاد الأطفال عن المعروضات.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ]
+  ],
+  "shots": [
+   [
+    "launch.mp4",
+    8.0,
+    5.71,
+    0.0
+   ],
+   [
+    "launch.mp4",
+    15.5,
+    1.79,
+    0.0
+   ],
+   [
+    "launch.mp4",
+    23.5,
+    3.24,
+    0.0
+   ],
+   [
+    "launch.mp4",
+    36.0,
+    3.26,
+    0.0
+   ],
+   [
+    "launch.mp4",
+    40.0,
+    3.0,
+    0.0
+   ],
+   [
+    "launch.mp4",
+    55.5,
+    1.56,
+    0.0
+   ],
+   [
+    "launch.mp4",
+    61.5,
+    4.44,
+    0.0
+   ],
+   [
+    "launch.mp4",
+    30.0,
+    3.0,
+    0.0
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    7,
+    "المصدر: Steam · اللقطات من عرض الإطلاق الرسمي",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ],
+  "spoken": "لعبة لإدارة المتاحف من استوديو Two Point Studios ونشر سيغا، صدرت يوم 4 مارس 2025. تبنون فيها متحفكم وتصمّمون قاعاته، وتستكشفون بحثًا عن معروضات مدهشة. وعليكم إرضاء الموظفين والزوار، وإبعاد الأطفال عن المعروضات.",
+  "headline": "دليلك إلى Two Point Museum",
+  "label": "دليل",
+  "chip": "دليل",
+  "game": "Two Point Museum",
+  "game_short": "Two Point Museum",
+  "game_aliases": [
+   "Two Point Museum",
+   "Two Point"
+  ],
+  "genre": [
+   "simulation"
+  ],
+  "hook": "دليلك إلى\nTwo Point Museum",
+  "opener_hook": "دليلك إلى\nTwo Point Museum",
+  "hook_short": "دليلك إلى\nTwo Point Museum",
+  "source": "المصدر: Steam",
+  "date": "2026-12-28",
+  "opener": {
+   "auto": true,
+   "cover_fixed": true,
+   "cover_at": [
+    [
+     "launch.mp4",
+     40.5
+    ]
+   ]
+  },
+  "cover_at": [
+   [
+    "launch.mp4",
+    40.5
+   ]
+  ],
+  "bed_reason": "an explainer over trailer clips; our bed",
+  "decision_log": {
+   "new": "a guide to a museum management game not yet covered on our channels",
+   "cover": "(b) a frame of the official launch trailer: a child on the skeleton exhibit, lit"
+  },
+  "texts": {
+   "instagram": "دليلك إلى Two Point Museum\n\nدليل: لعبة لإدارة المتاحف من استوديو Two Point Studios ونشر سيغا (SEGA)، صدرت يوم 4 مارس 2025. تبنون فيها متحفكم وتصمّمون قاعاته، وتستكشفون بحثًا عن معروضات مدهشة. وعليكم إرضاء الموظفين والزوار، وإبعاد الأطفال عن المعروضات. ولا تذكر صفحتها على Steam دعم اللغة العربية.\n\nالمصدر: Steam\n\n#ألعاب #أخبار_الألعاب #TwoPointMuseum",
+   "x": "دليل: هل تديرون متحفًا أفضل من غيركم؟ في Two Point Museum تبنون القاعات وتبحثون عن المعروضات وتُبعدون الأطفال عنها.",
+   "reel_x": "دليل: هل تديرون متحفًا أفضل من غيركم؟ في Two Point Museum تبنون القاعات وتبحثون عن المعروضات وتُبعدون الأطفال عنها.",
+   "threads": "دليل: هل تديرون متحفًا أفضل من غيركم؟ في Two Point Museum تبنون القاعات وتبحثون عن المعروضات وتُبعدون الأطفال عنها.\n\nالمصدر: Steam\nhttps://store.steampowered.com/app/2185060/",
+   "reel_threads": "دليل: هل تديرون متحفًا أفضل من غيركم؟ في Two Point Museum تبنون القاعات وتبحثون عن المعروضات وتُبعدون الأطفال عنها.\n\nالمصدر: Steam\nhttps://store.steampowered.com/app/2185060/"
+  },
+  "hook_first": {
+   "block": "لعبة المتاحف",
+   "line": "اسمها Two Point Museum",
+   "line_at": "below"
+  },
+  "theme": "emerald",
+  "certainty": "ours",
+  "footage_source": "https://store.steampowered.com/app/2185060/",
+  "sound_station": [
+   {
+    "result": "pass",
+    "what": ""
+   }
+  ],
+  "stations": {
+   "sound": {
+    "result": "pass",
+    "at": "2026-12-28T07:33:46Z"
+   },
+   "assets": {
+    "result": "pass",
+    "at": "2026-12-28T07:33:46Z"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "pass",
+    "at": "2026-12-28T07:33:46Z",
+    "station": "sound"
+   },
+   {
+    "result": "pass",
+    "at": "2026-12-28T07:33:46Z",
+    "station": "assets"
+   }
+  ],
+  "freshness": {
+   "assets": [
+    {
+     "file": "launch.mp4",
+     "kind": "video",
+     "date": "2025-06-24",
+     "how": "dated url"
+    }
+   ],
+   "latest_release": null,
+   "actions": [],
+   "secs": 0.0
+  }
+ }
+}

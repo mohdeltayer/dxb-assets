@@ -1,0 +1,23 @@
+{
+ "name": "take-two-sixm-trademark-direct-v2-cover",
+ "old_rung": "picture",
+ "new_rung": "picture",
+ "kept": false,
+ "record": {
+  "cover_source": "hook-first (story image (official): art-6d276e4d60c3.jpg)",
+  "cover_rung": "hook-first: official art",
+  "cover_art": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/main/live/2026-12-24/gta6-lucia-portrait.png",
+  "cover_rule4": "hook-first checks: whole face, the text covers a face",
+  "cover_fallback": "hook-first, best available"
+ },
+ "stations": {
+  "picture": {
+   "result": "fallback",
+   "what": "cover only: old picture, new picture; hook-first: official art https://raw.githubusercontent.com/mohdeltayer/dxb-assets/main/live/2026-12-24/gta6-lucia-portrait.png; whole face, the text covers a face"
+  },
+  "final": {
+   "result": "pass",
+   "what": "decode clean; 20.43 s (was 20.43 s, old cover 2.53 s)"
+  }
+ }
+}

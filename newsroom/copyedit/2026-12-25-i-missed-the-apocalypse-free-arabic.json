@@ -10,14 +10,121 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-25T17:22:24Z",
+   "by": "ce-helper-ima",
+   "hash_read": "0ee01b6f442693c0ea96131daae881037f0a0eee345595479224008fab436dad",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "number",
+     "field": "line1",
+     "text": "2027",
+     "why": "not found in the source text (not cleared by the reader)"
+    },
+    {
+     "kind": "number",
+     "field": "spoken",
+     "text": "2027",
+     "why": "not found in the source text (not cleared by the reader)"
+    },
+    {
+     "kind": "number",
+     "field": "post_instagram",
+     "text": "2027",
+     "why": "not found in the source text (not cleared by the reader)"
+    },
+    {
+     "kind": "number",
+     "field": "post_reel_x",
+     "text": "2027",
+     "why": "not found in the source text (not cleared by the reader)"
+    },
+    {
+     "kind": "number",
+     "field": "post_reel_threads",
+     "text": "2027",
+     "why": "not found in the source text (not cleared by the reader)"
+    },
+    {
+     "kind": "date",
+     "field": "line1",
+     "text": "12 يناير",
+     "why": "this day and month are not in the source text (not cleared by the reader)"
+    },
+    {
+     "kind": "date",
+     "field": "spoken",
+     "text": "12 يناير",
+     "why": "this day and month are not in the source text (not cleared by the reader)"
+    },
+    {
+     "kind": "date",
+     "field": "post_instagram",
+     "text": "12 يناير",
+     "why": "this day and month are not in the source text (not cleared by the reader)"
+    },
+    {
+     "kind": "date",
+     "field": "post_reel_x",
+     "text": "12 يناير",
+     "why": "this day and month are not in the source text (not cleared by the reader)"
+    },
+    {
+     "kind": "date",
+     "field": "post_reel_threads",
+     "text": "12 يناير",
+     "why": "this day and month are not in the source text (not cleared by the reader)"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-25T17:22:59Z",
+   "by": "ce-helper-ima2",
+   "hash_read": "8b42b0ca7ba1822cf7d2672d829efe2a4a650b8c16ad0745f960bac055522cf0",
+   "claims": 10,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "opener_hook",
+     "text": "لعبة Apocalypse",
+     "why": "The game is 'I Missed the Apocalypse'. Cutting the name to 'Apocalypse' gives a different title, so a viewer cannot tell which game this is and may think it is another one. Use the full name."
+    },
+    {
+     "kind": "meaning",
+     "field": "hook",
+     "text": "لعبة Apocalypse",
+     "why": "The game is 'I Missed the Apocalypse'. Cutting the name to 'Apocalypse' gives a different title, so a viewer cannot tell which game this is and may think it is another one. Use the full name."
+    },
+    {
+     "kind": "meaning",
+     "field": "hook_short",
+     "text": "لعبة Apocalypse",
+     "why": "The game is 'I Missed the Apocalypse'. Cutting the name to 'Apocalypse' gives a different title, so a viewer cannot tell which game this is and may think it is another one. Use the full name."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-25T17:23:24Z",
+   "by": "ce-helper-ima3",
+   "hash_read": "8b42b0ca7ba1822cf7d2672d829efe2a4a650b8c16ad0745f960bac055522cf0",
+   "claims": 10,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
+ "event": "other",
  "approval": {
-  "id": "ce-c19f32dd294c",
-  "hash": "c19f32dd294cef9f749de9a5afadfffd8d889de8295eab6246a9ecf75df6474c",
-  "at": "2026-12-25T16:12:17Z",
-  "by": "ce-i-missed-the-apocalypse-free-arabic",
-  "round": 1
- },
- "event": "other"
+  "id": "ce-8b42b0ca7ba1",
+  "hash": "8b42b0ca7ba1822cf7d2672d829efe2a4a650b8c16ad0745f960bac055522cf0",
+  "at": "2026-12-25T17:23:24Z",
+  "by": "ce-helper-ima3",
+  "round": 4
+ }
 }

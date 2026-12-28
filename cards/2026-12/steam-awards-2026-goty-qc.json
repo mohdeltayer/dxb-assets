@@ -1,0 +1,77 @@
+{
+ "name": "steam-awards-2026-goty",
+ "out": "cards/2026-12/steam-awards-2026-goty-reel-v4.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "no ledger search recorded: python3 newsroom/ledger.py find <words> --record 2026-12-27-steam-awards-2026-goty-nominees"
+  },
+  {
+   "stage": "build gate",
+   "detail": "story file: \"footage\" missing"
+  },
+  {
+   "stage": "build gate",
+   "detail": "spoken: 5 sentences: the paragraph is 2 to 3 sentences, each ending on a full stop"
+  },
+  {
+   "stage": "lifeless",
+   "detail": "lifeless score 57.4 (still_share 0.736, longest still 2.5 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "text",
+   "slot": "line 5",
+   "step": "a",
+   "why": "4.6 s of 5.0 s: shot 9 lengthened by 0.55 s"
+  }
+ ],
+ "job_to_pass_min": 4.1,
+ "at": "2026-12-27T11:22:36Z",
+ "findings": [],
+ "notes": [
+  "length 23.0 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
+  "render_job: lifeless: {\"score\": 57.4, \"still_share\": 0.736, \"longest_still\": 2.5, \"cuts_per_10s\": 0.39, \"held_under_text\": 0.079, \"secs\": 25.4, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}"
+ ],
+ "autofixed": [],
+ "job_sha": "c72a4cb95659d558012c0b3215b47c55a59bfc6a",
+ "dispatches": 4,
+ "source_summary": {
+  "min_height": null,
+  "max_zoom": 1.78,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": null,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/steam-awards-2026-goty-look-1.jpg",
+  "cards/2026-12/steam-awards-2026-goty-look-2.jpg",
+  "cards/2026-12/steam-awards-2026-goty-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:digest (five games on official stills, no trailer sound (list of games, our bed))",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "pass",
+   "what": ""
+  }
+ },
+ "job_path": "jobs/done/steam-awards-2026-goty.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.13,
+  "fetch": 0.03,
+  "shots": 0.01,
+  "checks": 0.03,
+  "render": 2.37,
+  "after": 0.22,
+  "upload": 0.05,
+  "job": 2.67
+ }
+}

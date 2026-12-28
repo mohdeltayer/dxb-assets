@@ -1,0 +1,111 @@
+{
+ "story": "2026-12-27-pragmata-explainer",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-27T05:40:49Z",
+   "by": "a900e3e766911a764",
+   "file": "cards/2026-12/pragmata-explainer-direct-reel-v1.mp4",
+   "sha": "dbc25f8e601039d79be186ed729a8af8bb5f43cdfa92c4327efec4024a9fb4b3",
+   "cap_hash": "3cf1d6da6563fca9ddd48f5a577c75a85f3d9098b42113471dca3ad893eb83f6",
+   "believes": [
+    "This is a green «دليل» guide to PRAGMATA, a sci-fi action game from Capcom.",
+    "The game came out on 17 April 2026.",
+    "Hugh teams up with Diana, an android girl, to get back to Earth; Hugh shoots while Diana hacks.",
+    "The game has Arabic text but no Arabic voice dub."
+   ],
+   "faults": [
+    {
+     "kind": "cover",
+     "severity": "minor",
+     "where": "cover",
+     "text": "large plain white area above the character; grey subtitle «من كابكوم وبنصوص عربية»",
+     "why": "The top of the cover is blank white from the key art and the subtitle is fairly faint. Both remain readable and not broken.",
+     "owner": "picture"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "quantity",
+     "severity": "minor",
+     "where": "frame 3.0s, frame 5.5s, instagram",
+     "text": "صدرت يوم 17 أبريل 2026",
+     "why": "Capcom's official trailer end slate shows 17/04/2026, but the Steam page in the source shows 16 Apr 2026 (probably a time-zone difference). The date is supported by Capcom; the Instagram caption credits both Steam and Capcom."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-27T05:49:46Z",
+   "by": "a6d1bd42936424b7c",
+   "file": "cards/2026-12/pragmata-explainer-direct-reel-v2.mp4",
+   "sha": "0bc5100f8f64d64959231256ec75acb60198bc20c1f74f7d69ac7a8dbe9b1faa",
+   "cap_hash": "4d7a5af1373d89b98d4597771dd4de8a09adec57b7c1bc0d78f3d4f47f1ebfe8",
+   "believes": [
+    "PRAGMATA is a sci-fi action game from Capcom, already released on 17 April 2026",
+    "Hugh teams up with Diana, an android girl, to get back to Earth; Hugh shoots while Diana hacks",
+    "The game has Arabic text but no Arabic voice dub",
+    "This is the outlet's own guide to the game, not breaking news"
+   ],
+   "faults": [
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "cover",
+     "text": "من كابكوم وبنصوص عربية",
+     "why": "The grey subtitle has lower contrast than the other text, over a bright part of the art. It is still readable.",
+     "owner": "text_fit"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "quantity",
+     "severity": "minor",
+     "where": "frame 3.0s, frame 5.5s, instagram",
+     "text": "صدرت يوم 17 أبريل 2026",
+     "why": "The Steam page lists 16 Apr 2026, while Capcom's official trailer end slate prints 17/04/2026. The Reel follows Capcom's printed date, so it is supported; the gap is probably a time zone difference."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-27T05:50:48Z",
+   "by": "a98067e6eed52cfea",
+   "file": "cards/2026-12/pragmata-explainer-direct-reel-v2.mp4",
+   "sha": "0bc5100f8f64d64959231256ec75acb60198bc20c1f74f7d69ac7a8dbe9b1faa",
+   "cap_hash": "4d7a5af1373d89b98d4597771dd4de8a09adec57b7c1bc0d78f3d4f47f1ebfe8",
+   "believes": [
+    "This is a guide (not breaking news) to PRAGMATA, an action game from Capcom with Arabic text.",
+    "It was released on 17 April 2026.",
+    "Hugh and the android girl Diana work together to get back to Earth; Hugh shoots while Diana hacks.",
+    "It has Arabic text but no Arabic voice dubbing."
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "quantity",
+     "severity": "minor",
+     "where": "frame 3.0s-5.5s, instagram",
+     "text": "صدرت يوم 17 أبريل 2026",
+     "why": "The Steam listing says 16 Apr 2026 while Capcom's official trailer end slate says 17/04/2026. The Reel follows the trailer, so the date is supported; the gap looks like a time-zone difference."
+    },
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "cover",
+     "text": "cover second line: من كابكوم وبنصوص عربية",
+     "why": "Thin grey text over footage has lower contrast than the rest, but it is still readable."
+    }
+   ],
+   "result": "approved"
+  }
+ ],
+ "approval": {
+  "id": "fv-0bc5100f8f-4d7a5a",
+  "sha": "0bc5100f8f64d64959231256ec75acb60198bc20c1f74f7d69ac7a8dbe9b1faa",
+  "cap_hash": "4d7a5af1373d89b98d4597771dd4de8a09adec57b7c1bc0d78f3d4f47f1ebfe8",
+  "file": "cards/2026-12/pragmata-explainer-direct-reel-v2.mp4",
+  "at": "2026-12-27T05:50:48Z",
+  "by": "a98067e6eed52cfea"
+ }
+}

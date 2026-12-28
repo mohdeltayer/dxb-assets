@@ -1,0 +1,14 @@
+{
+ "job": "moon-sweepers-2-million-direct",
+ "at": "2026-12-26T11:35:03Z",
+ "run": "51941104570",
+ "verdict": "fail",
+ "findings": [
+  {
+   "check": "render",
+   "detail": "KeyError: 'theme'"
+  }
+ ],
+ "quick_only": false,
+ "reason": "KeyError: 'theme'"
+}

@@ -1,0 +1,115 @@
+{
+ "story": "2026-12-26-ff7-revelation-nomura-ending-mystery",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-27T02:13:10Z",
+   "by": "copy-helper-ff7",
+   "hash_read": "55192f0eae50a78d660f0cf863e3fda8fc7111e157a425a1babc9bfb6f88b8f6",
+   "claims": 5,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-27T03:23:59Z",
+   "by": "copy-reader-ff7a",
+   "hash_read": "8154b7aab6956abc163218b23ce71c6c364ac03a14461d89e9ac59f5a372eb2b",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "repeat",
+     "field": "spoken",
+     "text": "يقول المدير الإبداعي تيتسويا نومورا (Tetsuya Nomura) إن في النهاية الأصلية لغزًا بقي دون حل.",
+     "why": "the first line repeats the headline (نومورا لغزًا نهاية أصلية): it gives the next fact (who said it, what changes, what is not confirmed)"
+    },
+    {
+     "kind": "hook_first",
+     "field": "hook_first_line",
+     "text": "في FF VII Revelation بحسب Nomura",
+     "why": "too long for one line (about 38, limit 36): use a shorter fact, or leave the line out"
+    },
+    {
+     "kind": "certainty",
+     "field": "opener_hook",
+     "text": "لغز قديم يُحل\nفي FF VII Revelation",
+     "why": "States as fact that the mystery is solved, with no attribution. The source gives only Nomura's impression (\"I feel as though we've been able to do that\"). The writer should attribute or hedge it."
+    },
+    {
+     "kind": "certainty",
+     "field": "hook",
+     "text": "لغز قديم يُحل\nفي FF VII Revelation",
+     "why": "Same as opener_hook: Nomura's impression is presented as fact."
+    },
+    {
+     "kind": "certainty",
+     "field": "hook_short",
+     "text": "لغز قديم يُحل\nفي FF VII Revelation",
+     "why": "Same as opener_hook: Nomura's impression is presented as fact."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-27T03:24:38Z",
+   "by": "copy-reader-ff7b",
+   "hash_read": "a73949eb1bf8190decee80fd4fd2bcafc3e20fa02a92bf39340f3b3a230421ab",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "hook_first_block",
+     "text": "لغز النهاية القديم",
+     "why": "The block and its line (hook_first_line: «يشعر Nomura بحلّه في Revelation») never name Final Fantasy. «Revelation» alone does not tell an ordinary viewer which game this is, and the block is also the profile-grid picture. The writer should name the game (FF7) in one of the two."
+    },
+    {
+     "kind": "certainty",
+     "field": "line3",
+     "text": "لكن ردود زملائه طمأنته",
+     "why": "The source says he feels only 'a little bit at ease' thanks to the staff responses. The Arabic says they reassured him, with no hedge."
+    },
+    {
+     "kind": "certainty",
+     "field": "spoken",
+     "text": "لكن ردود زملائه طمأنته",
+     "why": "Same as line3: 'a little bit at ease' became fully reassured."
+    },
+    {
+     "kind": "certainty",
+     "field": "post_instagram",
+     "text": "لكن ردود زملائه طمأنته",
+     "why": "Same as line3: 'a little bit at ease' became fully reassured."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-27T03:25:02Z",
+   "by": "copy-reader-ff7c",
+   "hash_read": "b9d72cbf5e2e2e84415bfbcf0e61420660c9b97cfbe64ca1f9d2d50e8b8b28e7",
+   "claims": 5,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-27T03:50:18Z",
+   "by": "copy-reader-ff7d",
+   "hash_read": "0f8fed688be2d6b33de8f4eef87f3031621d69384b083dc646bd163c891492ed",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "interview",
+ "approval": {
+  "id": "ce-0f8fed688be2",
+  "hash": "0f8fed688be2d6b33de8f4eef87f3031621d69384b083dc646bd163c891492ed",
+  "at": "2026-12-27T03:50:18Z",
+  "by": "copy-reader-ff7d",
+  "round": 5
+ }
+}

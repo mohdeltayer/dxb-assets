@@ -1,0 +1,75 @@
+{
+ "story": "2026-12-28-persona-4-revival-kenny-omega-video",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-28T03:22:52Z",
+   "by": "aa2f4821804e1a245",
+   "hash_read": "bd33119407f3b00a284172cc664d04f0c2769e5775a60a0acb12dff1d3c0530c",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-28T03:27:36Z",
+   "by": "ab0ef425e1d0f9070",
+   "hash_read": "1e47e1b9b49537b80a290c26647b088c72339aa2f2a336283e126c7c700fb571",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-28T03:45:46Z",
+   "by": "acb2b89cb32aacaad",
+   "hash_read": "1e47e1b9b49537b80a290c26647b088c72339aa2f2a336283e126c7c700fb571",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "hook_first_block",
+     "text": "مع Persona 4",
+     "why": "The story is about Persona 4 Revival, a new expanded version. The block drops «Revival», and hook_first_line does not add it, so a viewer would take this to be about the original Persona 4."
+    },
+    {
+     "kind": "meaning",
+     "field": "opener_hook",
+     "text": "مع Persona 4",
+     "why": "Same: names the original game instead of Persona 4 Revival."
+    },
+    {
+     "kind": "meaning",
+     "field": "hook",
+     "text": "مع Persona 4",
+     "why": "Same: names the original game instead of Persona 4 Revival."
+    },
+    {
+     "kind": "meaning",
+     "field": "hook_short",
+     "text": "مع Persona 4",
+     "why": "Same: names the original game instead of Persona 4 Revival."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-28T03:46:11Z",
+   "by": "a6423558623a480ab",
+   "hash_read": "4d29abd969482ac0a73174f17e30334c29b0a36c3ce29b787fe96256038067d5",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-4d29abd96948",
+  "hash": "4d29abd969482ac0a73174f17e30334c29b0a36c3ce29b787fe96256038067d5",
+  "at": "2026-12-28T03:46:11Z",
+  "by": "a6423558623a480ab",
+  "round": 4
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "job": "sonic-source-code-release-direct",
+ "at": "2026-12-26T10:28:14Z",
+ "run": "51934351436",
+ "verdict": "fail",
+ "findings": [
+  {
+   "check": "render",
+   "detail": "KeyError: 'theme'"
+  }
+ ],
+ "quick_only": false,
+ "reason": "KeyError: 'theme'"
+}

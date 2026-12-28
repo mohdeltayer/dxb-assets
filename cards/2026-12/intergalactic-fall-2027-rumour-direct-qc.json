@@ -1,0 +1,62 @@
+{
+ "name": "intergalactic-fall-2027-rumour-direct",
+ "out": "cards/2026-12/intergalactic-fall-2027-rumour-direct-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "no ledger search recorded: python3 newsroom/ledger.py find <words> --record 2026-12-27-intergalactic-fall-2027-rumour"
+  },
+  {
+   "stage": "lifeless",
+   "detail": "lifeless score 61.6 (still_share 0.835, longest still 3.0 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
+  }
+ ],
+ "ladder": [],
+ "job_to_pass_min": 3.2,
+ "at": "2026-12-27T12:36:47Z",
+ "findings": [],
+ "notes": [
+  "length 13.4 s before the end card (target 12 to 20 s)",
+  "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
+  "render_job: lifeless: {\"score\": 61.6, \"still_share\": 0.835, \"longest_still\": 3.0, \"cuts_per_10s\": 0.63, \"held_under_text\": 0.019, \"secs\": 15.8, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}"
+ ],
+ "autofixed": [],
+ "job_sha": "586bc3576fdb0c0f6805a5b624d153925cc36807",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": null,
+  "max_zoom": 1.78,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": null,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/intergalactic-fall-2027-rumour-direct-look-1.jpg",
+  "cards/2026-12/intergalactic-fall-2027-rumour-direct-look-2.jpg",
+  "cards/2026-12/intergalactic-fall-2027-rumour-direct-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:neon_c (stills Reel: there is no footage sound)",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "pass",
+   "what": ""
+  }
+ },
+ "job_path": "jobs/done/intergalactic-fall-2027-rumour-direct.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.12,
+  "fetch": 0.02,
+  "shots": 0.01,
+  "checks": 0.38,
+  "render": 1.28,
+  "after": 0.12,
+  "upload": 0.05,
+  "job": 1.82
+ }
+}

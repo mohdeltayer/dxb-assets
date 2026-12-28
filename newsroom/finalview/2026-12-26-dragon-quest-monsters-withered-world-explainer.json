@@ -1,0 +1,77 @@
+{
+ "story": "2026-12-26-dragon-quest-monsters-withered-world-explainer",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-26T06:50:00Z",
+   "by": "fv-sonnet-dqm",
+   "file": "cards/2026-12/dqm-withered-world-explainer-direct-reel-v1.mp4",
+   "sha": "a2625dbd3fafe1cb96077d2bcf2c09da646c8c747ee4ec29b5c09ad551400431",
+   "cap_hash": "686c9700e5312870a199cb3af575bdcf63f281e962383a9fa09f765d20b35e3c",
+   "believes": [
+    "This is a guide to a Dragon Quest Monsters game from Square Enix.",
+    "You befriend Dragon Quest monsters, raise them, fight other monsters with them, and merge them into new creatures.",
+    "Its two heroines are Bianca and Nera.",
+    "The game came out on 3 December."
+   ],
+   "faults": [
+    {
+     "kind": "name",
+     "severity": "minor",
+     "where": "cover, frame 3.0s to 15.5s",
+     "text": "Dragon Quest Monsters",
+     "why": "The subtitle The Withered World never appears on screen. The name shown is the series name, so a viewer who does not read the captions cannot tell which entry this is or what the 3 December date belongs to. The captions give the full title.",
+     "owner": "copy_edit"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 8s",
+     "text": "ويمكنك دمج الوحوش لصنع مخلوقات جديدة",
+     "why": "The footage at 8s shows a character walking with monsters in a canyon, not synthesis. The next frame (10.5s) appears to show it."
+    },
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 13s",
+     "text": "وبطلتاها Bianca و Nera",
+     "why": "The line naming the heroines plays over a top-hatted creature with a staff amid flames. A viewer could briefly link it to the names. Both girls appear at 15.5s."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-26T06:56:28Z",
+   "by": "fv-sonnet-dqm2",
+   "file": "cards/2026-12/dqm-withered-world-explainer-direct-reel-v2.mp4",
+   "sha": "3c73e621ac4ff990a26a2052e5e03210ca9d4479e7468a7ec6b5fe21f4ebc2f5",
+   "cap_hash": "686c9700e5312870a199cb3af575bdcf63f281e962383a9fa09f765d20b35e3c",
+   "believes": [
+    "This is a guide to Dragon Quest Monsters: The Withered World, a game that is already out.",
+    "You befriend and raise Dragon Quest monsters, battle with them, and fuse them into new creatures.",
+    "Its two heroines are Bianca and Nera, and it came out on 3 December."
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "frame 3.0s",
+     "text": "دليلك / إلى Dragon Quest Monsters / لعبة The Withered World",
+     "why": "The word «لعبة» falls in the middle of the game's title, so it reads awkwardly. «دليلك إلى لعبة Dragon Quest Monsters: The Withered World» would be clearer. The meaning is still understood. The same header is on every frame after the cover."
+    }
+   ],
+   "result": "approved"
+  }
+ ],
+ "approval": {
+  "id": "fv-3c73e621ac-686c97",
+  "sha": "3c73e621ac4ff990a26a2052e5e03210ca9d4479e7468a7ec6b5fe21f4ebc2f5",
+  "cap_hash": "686c9700e5312870a199cb3af575bdcf63f281e962383a9fa09f765d20b35e3c",
+  "file": "cards/2026-12/dqm-withered-world-explainer-direct-reel-v2.mp4",
+  "at": "2026-12-26T06:56:28Z",
+  "by": "fv-sonnet-dqm2"
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "story": "2026-12-28-switch-2-best-selling-top-five",
+ "state": "held",
+ "rounds": [
+  {
+   "at": "2026-12-28T08:22:37Z",
+   "by": "ad0b0a94f528a05c2",
+   "hash_read": "04cd5a109bdad8d9a771e95836d993d0e086a2a732ba54d4065d4ae62b426d46",
+   "claims": 11,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "hook_first_line",
+     "text": "الأولى 16.48 مليون نسخة",
+     "why": "Read with the block «ألعاب نينتيندو», it names no game, so a viewer cannot tell that the 16.48 million belongs to Mario Kart World. It also drops Switch 2, the scope of the list. «ألعاب نينتيندو الأولى» can also be read as 'Nintendo's first games'."
+    },
+    {
+     "kind": "meaning",
+     "field": "headline",
+     "text": "ألعاب نينتيندو\nالأكثر مبيعًا",
+     "why": "The source list is only for Nintendo Switch 2. Without that limit the headline says these are Nintendo's best-selling games overall."
+    },
+    {
+     "kind": "meaning",
+     "field": "post_instagram",
+     "text": "والرقم يشمل المبيعات خارج اليابان حيث تنشرها نينتيندو",
+     "why": "The source says the figure ONLY includes units sold outside Japan where Nintendo is the publisher. «يشمل» drops the 'only' and can be read as saying outside-Japan sales are counted in addition to Japan's."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-28T08:23:09Z",
+   "by": "ae646f7e80562da27",
+   "hash_read": "ac272f3955f0ec2ea938e3aab752fc026c4b538338c505a2df4fa0bb44637e48",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "hook_first",
+     "field": "hook_first_line",
+     "text": "تتصدرها Mario Kart World بـ16.48 مليون",
+     "why": "too long for one line (about 42, limit 36): use a shorter fact, or leave the line out"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-28T08:23:40Z",
+   "by": "a3a4bbf24a7e61f6c",
+   "hash_read": "5d2ce243c92a6529655a9d3ac30c020867cde66ec3de0df3ea843308e364eb25",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "hook_first",
+     "field": "hook_first_block",
+     "text": "16.48 مليون",
+     "why": "every row must open on an Arabic word"
+    }
+   ],
+   "result": "held"
+  }
+ ],
+ "event": "other",
+ "held": {
+  "at": "2026-12-28T08:23:40Z",
+  "reason": "hook_first: 16.48 مليون (every row must open on an Arabic word)"
+ }
+}

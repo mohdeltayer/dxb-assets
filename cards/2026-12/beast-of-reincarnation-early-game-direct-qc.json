@@ -1,0 +1,98 @@
+{
+ "name": "beast-of-reincarnation-early-game-direct",
+ "out": "cards/2026-12/beast-of-reincarnation-early-game-direct-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "no ledger search recorded: python3 newsroom/ledger.py find <words> --record 2026-12-28-beast-of-reincarnation-director-early-game"
+  },
+  {
+   "stage": "build gate",
+   "detail": "person: a person is the subject (كوتا فوروشيما (Kota Furushima) (مخرج Beast of Reincarnation)): the job carries \"person\": [[photo, name, role, 0, t1, {...}]], the photo box and name plate opening on frame 0 (people rule, 23 Oct; face on the cover, 24 Oct)"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 3: beast-trailer.mp4 at 20.0 s: source text: know theBeast know theBeast; no clean moment among 4 candidates, kept"
+  },
+  {
+   "stage": "headline",
+   "detail": "headline over three lines at the fixed 76 px; it steps down (write it shorter): مخرج Beast of Reincarnation:\nالبداية أثقلت اللاعبين"
+  },
+  {
+   "stage": "headline",
+   "detail": "headline too long for 2 lines at 72 px; set at 64 px on 2 lines (cut it to a few words next time): مخرج Beast of Reincarnation:\nالبداية أثقلت اللاعبين"
+  },
+  {
+   "stage": "headline",
+   "detail": "headline over three lines at the fixed 76 px; it steps down (write it shorter): مخرج Beast of Reincarnation:\nالبداية أثقلت اللاعبين"
+  },
+  {
+   "stage": "headline",
+   "detail": "headline too long for 2 lines at 72 px; set at 64 px on 2 lines (cut it to a few words next time): مخرج Beast of Reincarnation:\nالبداية أثقلت اللاعبين"
+  },
+  {
+   "stage": "lifeless",
+   "detail": "lifeless score 44.5 (still_share 0.537, longest still 2.2 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
+  },
+  {
+   "stage": "person",
+   "detail": "a person is the subject and no photo box opens on frame 0"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 3,
+   "step": "frames",
+   "why": "kept: source text: know theBeast know theBeast"
+  }
+ ],
+ "job_to_pass_min": 4.8,
+ "at": "2026-12-28T00:36:00Z",
+ "findings": [],
+ "notes": [
+  "length 12.5 s before the end card (target 12 to 20 s)",
+  "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
+  "render_job: lifeless: {\"score\": 44.5, \"still_share\": 0.537, \"longest_still\": 2.2, \"cuts_per_10s\": 0.67, \"held_under_text\": 0.013, \"secs\": 14.9, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}",
+  "estimate: headline: 28 characters on one line with a Latin name: about 22 fit; cut or rebreak (estimate; the server font check is final)"
+ ],
+ "autofixed": [],
+ "job_sha": "290579cff8ab3ded317431014bc9ca9e7c754bec",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 1.78,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": 1.78,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/beast-of-reincarnation-early-game-direct-look-1.jpg",
+  "cards/2026-12/beast-of-reincarnation-early-game-direct-look-2.jpg",
+  "cards/2026-12/beast-of-reincarnation-early-game-direct-look-3.jpg"
+ ],
+ "person_shown": false,
+ "sound": "bed:neon_c (a director interview over gameplay; our bed)",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "pass",
+   "what": ""
+  }
+ },
+ "job_path": "jobs/done/beast-of-reincarnation-early-game-direct.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.12,
+  "fetch": 0.24,
+  "shots": 0.06,
+  "checks": 0.71,
+  "render": 2.21,
+  "after": 0.32,
+  "upload": 0.05,
+  "job": 3.55
+ }
+}

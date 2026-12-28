@@ -1,0 +1,90 @@
+{
+ "story": "2026-12-27-steam-awards-2026-goty-nominees",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-27T10:51:32Z",
+   "by": "sonnet-viewer-1",
+   "file": "cards/2026-12/steam-awards-2026-goty-reel-v3.mp4",
+   "sha": "2156367f947c63d85fe3f93c2ff3892edc4ff5f45e6dff8778c6a60e7f486620",
+   "cap_hash": "0007e1183f3174c6a65bf032bce1076765aed67da2c9ce149743a9803b7df77e",
+   "believes": [
+    "Steam Awards 2026 has five Game of the Year nominees: Resident Evil Requiem, Crimson Desert, 007 First Light, Phantom Blade Zero and Forza Horizon 6",
+    "Players vote on Steam and voting is open until January 2",
+    "Because of the frame at 18s, the fire-breathing creature fight with the straw-hat swordsman may be from 007 First Light (it is Phantom Blade Zero footage)"
+   ],
+   "faults": [
+    {
+     "kind": "wrong_game",
+     "severity": "blocking",
+     "where": "frame 18.0s",
+     "text": "Phantom Blade Zero footage (straw-hat swordsman facing a fire-breathing creature) under the fully visible line «وتنافس في القائمة لعبة 007 First Light.»",
+     "why": "A first-time viewer would take this as 007 First Light gameplay. The same picture appears at 20.5s under «لعبة Phantom Blade Zero», so the footage cuts in ahead of the text.",
+     "owner": "assets"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 13.0s",
+     "text": "007 First Light footage while the fading line still reads «وترشحت أيضًا لعبة Crimson Desert.»",
+     "why": "Same early cut, but the old line is dimmed mid-transition. Worth aligning together with the 18s cut."
+    },
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "frame 15.5s and 18.0s",
+     "text": "The title shows visually as «First Light 007»",
+     "why": "Right-to-left ordering puts 007 to the right of First Light. An Arabic reader can still read it correctly, but it can look reversed."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-27T11:25:52Z",
+   "by": "sonnet-viewer-sa",
+   "file": "cards/2026-12/steam-awards-2026-goty-reel-v4.mp4",
+   "sha": "19d52decbed263d9da68355c2ad2f17352e8784170343b8ddc4ff96b6a796580",
+   "cap_hash": "0007e1183f3174c6a65bf032bce1076765aed67da2c9ce149743a9803b7df77e",
+   "believes": [
+    "Steam Awards voting for Game of the Year is open until January 2.",
+    "The five nominees are Resident Evil Requiem, Crimson Desert, 007 First Light, Phantom Blade Zero and Forza Horizon 6.",
+    "No winner has been announced yet; players vote on Steam."
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "cover",
+     "severity": "minor",
+     "where": "cover",
+     "text": "جوائز Steam / لعبة العام over a Crimson Desert character, game not named",
+     "why": "One of five nominees fronts the cover, which could briefly suggest it is the favourite or winner. The voting line under the title counters this."
+    },
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "cover",
+     "text": "التصويت حتى 2 يناير",
+     "why": "Thin grey text with lower contrast than the rest, though still readable. The sampled frame at 0.4s may be mid fade-in."
+    },
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "frame 20.5s",
+     "text": "وتكمل القائمة لعبة Forza Horizon 6، والتصويت مفتوح حتى 2 يناير.",
+     "why": "Dimmed, apparently mid fade-in. It is fully bright at 23.0s."
+    }
+   ],
+   "result": "approved"
+  }
+ ],
+ "approval": {
+  "id": "fv-19d52decbe-0007e1",
+  "sha": "19d52decbed263d9da68355c2ad2f17352e8784170343b8ddc4ff96b6a796580",
+  "cap_hash": "0007e1183f3174c6a65bf032bce1076765aed67da2c9ce149743a9803b7df77e",
+  "file": "cards/2026-12/steam-awards-2026-goty-reel-v4.mp4",
+  "at": "2026-12-27T11:25:52Z",
+  "by": "sonnet-viewer-sa"
+ }
+}

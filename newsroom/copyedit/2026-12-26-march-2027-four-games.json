@@ -1,0 +1,60 @@
+{
+ "story": "2026-12-26-march-2027-four-games",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-26T15:23:13Z",
+   "by": "sonnet-ce1",
+   "hash_read": "bb6941190f30cd9ab672ca6475349ad93747d55cf74f2242e96219b5832b4a04",
+   "claims": 10,
+   "mechanical_fixed": [
+    {
+     "field": "post_instagram",
+     "from": "لموعد HUMANKIND II المبكر",
+     "to": "لموعد الوصول المبكر للعبة HUMANKIND II"
+    }
+   ],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-26T15:23:46Z",
+   "by": "sonnet-ce2",
+   "hash_read": "bb6941190f30cd9ab672ca6475349ad93747d55cf74f2242e96219b5832b4a04",
+   "claims": 12,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "post_reel_x",
+     "text": "وHUMANKIND II يوم 16 مارس",
+     "why": "The source says 16 March is the start of early access for HUMANKIND II. This post stands as a list of game dates and drops 'early access', so a reader would take 16 March as the full release."
+    },
+    {
+     "kind": "meaning",
+     "field": "post_reel_threads",
+     "text": "وHUMANKIND II يوم 16 مارس",
+     "why": "The source says 16 March is the start of early access for HUMANKIND II. This post stands as a list of game dates and drops 'early access', so a reader would take 16 March as the full release."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-26T15:24:06Z",
+   "by": "sonnet-ce3",
+   "hash_read": "beae28e15000df64d816344076009108f4eb076beab1cdfd5293e9f8914e9a6a",
+   "claims": 10,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-beae28e15000",
+  "hash": "beae28e15000df64d816344076009108f4eb076beab1cdfd5293e9f8914e9a6a",
+  "at": "2026-12-26T15:24:06Z",
+  "by": "sonnet-ce3",
+  "round": 3
+ }
+}

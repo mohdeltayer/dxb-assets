@@ -1,0 +1,129 @@
+{
+ "story": "2026-12-26-fortnite-lord-of-the-rings-event-dec-31",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-27T03:53:04Z",
+   "by": "final-viewer-fnl2",
+   "file": "cards/2026-12/fortnite-lotr-event-dec31-direct-reel-v2.mp4",
+   "sha": "bdd4b4d1d6ad43d16e2c15253af57fb36dfd0b9e54d3a22ef038bd0218fd7d86",
+   "cap_hash": "3fe19d2cba71a5bbe0eb935ffe1c229dd3b4705ae84c3a08a635aead2035a2e5",
+   "believes": [
+    "Fortnite is getting a The Lord of the Rings crossover, and from 31 December players can face Sauron in it",
+    "The news is a report (amber chip), with footage from Fortnite",
+    "From the cover alone: the man in the portrait may be the boss Sauron"
+   ],
+   "faults": [
+    {
+     "kind": "cover",
+     "severity": "blocking",
+     "where": "cover",
+     "text": "«الزعيم Sauron» in a large box under a single-character close-up of Aragorn",
+     "why": "The banner reads as a name label for the man pictured. A first-time viewer who does not know the characters would believe this is Sauron, but it is Aragorn, one of the heroes. Use an image of Sauron, or a cover line that does not name him over a hero's portrait (e.g. the Lord of the Rings crossover).",
+     "owner": "picture"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 23s",
+     "text": "The video area is plain white",
+     "why": "Looks like a flash transition in the trailer after the sword glint; the headline and chip stay readable."
+    },
+    {
+     "kind": "attribution",
+     "severity": "minor",
+     "where": "frame 3s-33s",
+     "text": "«المصدر: Fortnite» on screen, while both captions cite Nintendo Life",
+     "why": "It reads as the footage credit, but the two source lines differ."
+    },
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "cover",
+     "text": "«في Fortnite من 31 ديسمبر» in thin grey",
+     "why": "Low contrast, though still legible."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-27T04:23:09Z",
+   "by": "p2-fresh-viewer-fnl",
+   "file": "cards/2026-12/fortnite-lotr-event-dec31-direct-reel-v3.mp4",
+   "sha": "8923ee6ee70d2241fc61841d3d8c9fdde9f6a92357cf239512fd4bf43e38f7fe",
+   "cap_hash": "3fe19d2cba71a5bbe0eb935ffe1c229dd3b4705ae84c3a08a635aead2035a2e5",
+   "believes": [
+    "Fortnite is getting a The Lord of the Rings crossover starting 31 December.",
+    "From that date players can face Sauron in Fortnite (the captions add: defeat the boss to earn the One Ring).",
+    "This is a report: the captions attribute it to Nintendo Life, and the footage is credited to Fortnite."
+   ],
+   "faults": [
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "cover",
+     "text": "في Fortnite من 31 ديسمبر",
+     "why": "The grey subtitle is lower in contrast than the rest of the cover, though still readable.",
+     "owner": "text_fit"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "broken",
+     "severity": "minor",
+     "where": "frame 23.0s",
+     "text": "The video window is plain white; chip, headline and source line remain.",
+     "why": "It follows the glowing-sword shot and looks like a flash transition in the trailer. Only a still was checked, so its duration is unverified."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-27T04:24:47Z",
+   "by": "p2-fresh-viewer-fnl2",
+   "file": "cards/2026-12/fortnite-lotr-event-dec31-direct-reel-v3.mp4",
+   "sha": "8923ee6ee70d2241fc61841d3d8c9fdde9f6a92357cf239512fd4bf43e38f7fe",
+   "cap_hash": "3fe19d2cba71a5bbe0eb935ffe1c229dd3b4705ae84c3a08a635aead2035a2e5",
+   "believes": [
+    "A Lord of the Rings crossover comes to Fortnite starting 31 December.",
+    "From that date players can face Sauron in Fortnite (and, per the captions, win the One Ring).",
+    "This is a report (amber chip), attributed in the captions to Nintendo Life; the footage is Fortnite's own."
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 3.0s-5.5s",
+     "text": "ESRB 'TEEN / Diverse Content: Discretion Advised' box over the lower left of the footage",
+     "why": "Rating slate carried over from the trailer; it misleads nobody but takes up part of the picture."
+    },
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 3.0s",
+     "text": "Very dark shot: a faint silhouette in a doorway",
+     "why": "The first footage after the cover is hard to make out; headline stays readable."
+    },
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 25.5s",
+     "text": "Footage area is completely white",
+     "why": "Reads as a flash transition after the sword glint at 23.0s (next sampled frame is normal); headline, chip and source line stay intact."
+    }
+   ],
+   "result": "approved"
+  }
+ ],
+ "approval": {
+  "id": "fv-8923ee6ee7-3fe19d",
+  "sha": "8923ee6ee70d2241fc61841d3d8c9fdde9f6a92357cf239512fd4bf43e38f7fe",
+  "cap_hash": "3fe19d2cba71a5bbe0eb935ffe1c229dd3b4705ae84c3a08a635aead2035a2e5",
+  "file": "cards/2026-12/fortnite-lotr-event-dec31-direct-reel-v3.mp4",
+  "at": "2026-12-27T04:24:47Z",
+  "by": "p2-fresh-viewer-fnl2"
+ }
+}

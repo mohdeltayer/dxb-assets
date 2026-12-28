@@ -1,0 +1,87 @@
+{
+ "story": "2026-12-27-nikke-pc-launcher-domain-fixed",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-27T10:12:23Z",
+   "by": "helper-nikke1",
+   "hash_read": "9d4731025aa57e87f9436f8a91d97999535ab04c0756878b2310aa4a8c5cb241",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "unsupported",
+     "field": "post_x",
+     "text": "ولم يُرصد حتى الآن تلاعب ببرنامجه أو تهديد أمني فعلي",
+     "why": "The source limits this to tampering or threats caused by this domain (このドメインに起因する). The Arabic drops that limit and clears the launcher altogether, while the same source reports that in November launcher script files were tampered with through another domain and malware was distributed. The sentence must tie the finding to this domain."
+    },
+    {
+     "kind": "unsupported",
+     "field": "post_threads",
+     "text": "ولم يُرصد حتى الآن تلاعب ببرنامجه أو تهديد أمني فعلي",
+     "why": "Same: the limit to this domain (このドメインに起因する) is missing."
+    },
+    {
+     "kind": "unsupported",
+     "field": "post_quick_x",
+     "text": "ولم يُرصد حتى الآن تلاعب ببرنامجه أو تهديد أمني فعلي",
+     "why": "Same: the limit to this domain (このドメインに起因する) is missing."
+    },
+    {
+     "kind": "unsupported",
+     "field": "post_quick_threads",
+     "text": "ولم يُرصد حتى الآن تلاعب ببرنامجه أو تهديد أمني فعلي",
+     "why": "Same: the limit to this domain (このドメインに起因する) is missing."
+    },
+    {
+     "kind": "unsupported",
+     "field": "story_support",
+     "text": "ولا تهديد أمني مرصود حتى الآن",
+     "why": "The source says no actual threat caused by this domain has been confirmed. The Arabic states no security threat at all; it must be limited to this domain."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-27T10:12:44Z",
+   "by": "helper-nikke2",
+   "hash_read": "9d4731025aa57e87f9436f8a91d97999535ab04c0756878b2310aa4a8c5cb241",
+   "claims": 5,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-27T13:21:03Z",
+   "by": "copy-helper-b",
+   "hash_read": "229d6f38fb5b84eec0ced93f750066cc2aa13a98e38de4dbaaa875215a554bcf",
+   "claims": 6,
+   "mechanical_fixed": [
+    {
+     "field": "post_instagram",
+     "from": "برنامج تشغيلها",
+     "to": "مشغّلها"
+    }
+   ],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-27T13:21:29Z",
+   "by": "copy-helper-c",
+   "hash_read": "229d6f38fb5b84eec0ced93f750066cc2aa13a98e38de4dbaaa875215a554bcf",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-229d6f38fb5b",
+  "hash": "229d6f38fb5b84eec0ced93f750066cc2aa13a98e38de4dbaaa875215a554bcf",
+  "at": "2026-12-27T13:21:29Z",
+  "by": "copy-helper-c",
+  "round": 4
+ }
+}

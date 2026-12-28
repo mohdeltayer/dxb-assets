@@ -1,0 +1,22 @@
+{
+ "name": "backrooms-savior-march-8-cover",
+ "old_rung": "picture",
+ "new_rung": "picture",
+ "kept": false,
+ "record": {
+  "cover_source": "hook-first (trailer frame: backrooms-trailer.mp4 at 1.5 s)",
+  "cover_rung": "hook-first: trailer frame",
+  "cover_art": "trailer frame: backrooms-trailer.mp4 at 1.5 s",
+  "cover_rule4": "hook-first checks: perhaps a face"
+ },
+ "stations": {
+  "picture": {
+   "result": "pass",
+   "what": "cover only: old picture, new picture; hook-first: trailer frame trailer frame: backrooms-trailer.mp4 at 1.5 s; "
+  },
+  "final": {
+   "result": "pass",
+   "what": "decode clean; 18.20 s (was 18.20 s, old cover 2.53 s)"
+  }
+ }
+}

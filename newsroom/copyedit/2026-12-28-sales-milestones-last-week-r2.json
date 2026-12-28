@@ -1,0 +1,76 @@
+{
+ "story": "2026-12-28-sales-milestones-last-week-r2",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-28T02:23:07Z",
+   "by": "sonnet-reader-sales-3",
+   "hash_read": "f2e542bea03c7532304e543b4d7f09c99e893e9ed64299d7619d71dd7d485b3e",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-28T02:26:44Z",
+   "by": "sonnet-reader-sales-4",
+   "hash_read": "a92baf67b09c7b1dea46845b355d6a3eab99b2251a135cc8e21c64deecef1726",
+   "claims": 9,
+   "mechanical_fixed": [
+    {
+     "field": "post_instagram",
+     "from": "أكثر من 800 ألف نسخة بين الشحنات والمبيعات الرقمية",
+     "to": "أكثر من 800 ألف وحدة بين الشحنات والمبيعات الرقمية"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "headline",
+     "text": "أرقام مبيعات\nالأسبوع الماضي",
+     "why": "Reads as sales made during last week. The source figures are cumulative totals that were announced recently (累計, total sales). The headline needs to say the figures were announced last week, not sold then."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-28T02:27:20Z",
+   "by": "sonnet-reader-sales-5",
+   "hash_read": "b4f95d2f436b99c67b8b68a458a2026b237fd6a136b50e7db748d578031f6819",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "hook_first_block",
+     "text": "أرقام المبيعات",
+     "why": "Read with «أعلاها 4 ملايين نسخة», the opening names no game and does not even say this is a roundup of five games, so a viewer cannot tell what the figures are about. The block or line should make the subject clear (for example, that these are five games)."
+    },
+    {
+     "kind": "meaning",
+     "field": "line2",
+     "text": "Persona 3 Reload 4",
+     "why": "The number 4 sits directly after the title, so on screen it reads as a game called «Persona 3 Reload 4». The writer should put an Arabic word between the name and the number (for example «حاجز» or «أكثر من»). The same wording in post_instagram is fine because it has «أكثر من»."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-28T02:28:24Z",
+   "by": "sonnet-reader-sales-6",
+   "hash_read": "35427d932a2b950e9f62a670e3819c44f2deca9a02b51e0574ad881204ac2736",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-35427d932a2b",
+  "hash": "35427d932a2b950e9f62a670e3819c44f2deca9a02b51e0574ad881204ac2736",
+  "at": "2026-12-28T02:28:24Z",
+  "by": "sonnet-reader-sales-6",
+  "round": 4
+ }
+}

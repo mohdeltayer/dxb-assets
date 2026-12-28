@@ -1,0 +1,22 @@
+{
+ "name": "gang-of-dragon-nagoshi-alpha-direct-cover",
+ "old_rung": "picture",
+ "new_rung": "picture",
+ "kept": false,
+ "record": {
+  "cover_source": "hook-first (trailer frame: gang-of-dragon-teaser.mp4 at 101.7 s)",
+  "cover_rung": "hook-first: trailer frame",
+  "cover_art": "trailer frame: gang-of-dragon-teaser.mp4 at 101.7 s",
+  "cover_rule4": "hook-first checks: whole face"
+ },
+ "stations": {
+  "picture": {
+   "result": "pass",
+   "what": "cover only: old picture, new picture; hook-first: trailer frame trailer frame: gang-of-dragon-teaser.mp4 at 101.7 s; "
+  },
+  "final": {
+   "result": "pass",
+   "what": "decode clean; 17.93 s (was 17.93 s, old cover 2.53 s)"
+  }
+ }
+}

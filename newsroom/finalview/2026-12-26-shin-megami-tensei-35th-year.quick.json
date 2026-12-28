@@ -1,0 +1,105 @@
+{
+ "story": "2026-12-26-shin-megami-tensei-35th-year.quick",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-26T02:11:43Z",
+   "by": "sonnet-viewer-smt",
+   "file": "cards/quick/2026-12/2026-12-26-shin-megami-tensei-35th-year.jpg",
+   "sha": "f7036c50ae35628c2309c4e42987a8634bab0d88eb32d50ef99f43215099b981",
+   "cap_hash": "0e3b091d5f22aae7a229dc542686a735bd7d9d50618015f90e3aa303f289319c",
+   "believes": [
+    "From the picture alone: this is something about a Shin Megami Tensei style game, featuring a near-topless female demon. No headline or chip says what the news is.",
+    "From the captions: a report says Atlus is preparing a year of celebrations in 2027 for the 35th anniversary of Shin Megami Tensei, which falls in October 2027, per Shinjiro Takata speaking to Famitsu, as relayed by Gematsu."
+   ],
+   "faults": [
+    {
+     "kind": "graphic",
+     "severity": "blocking",
+     "where": "cover",
+     "text": "A close-up of a female demon with almost fully bare breasts (only the nipple area covered by black swirl ornaments), centred in the image, above the skill banner 'Capitulate to Pleasure+7'.",
+     "why": "This is the whole visual and the first thing an ordinary Arabic viewer sees. It is sexualised near-nudity, unsuitable for a news outlet's post and unrelated to an anniversary announcement. Another shot of the series should be used.",
+     "owner": "assets"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "cover",
+     "text": "The only Arabic text is the watermark, the small source line 'المصدر: Famitsu عبر Gematsu' and the date. There is no headline and no chip.",
+     "why": "A viewer who does not open the caption cannot tell what happened. The small footer text is also hard to read on a phone. Nothing shown is false."
+    },
+    {
+     "kind": "certainty",
+     "severity": "minor",
+     "where": "x",
+     "text": "تستعد أتلوس (Atlus) لعام من الاحتفال (same wording on threads)",
+     "why": "The source says Atlus 'wants to make 2027 a celebratory year'. 'تستعد' (is preparing) is slightly firmer than a stated wish; 'تريد' or 'تأمل' would match it."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-26T02:12:55Z",
+   "by": "sonnet-viewer-smt2",
+   "file": "cards/quick/2026-12/2026-12-26-shin-megami-tensei-35th-year.jpg",
+   "sha": "dd20f2b1f38d854aa8a1df347ec1cbaddd94ca19a106e6439c8f935871211a3d",
+   "cap_hash": "e141dfb53455806af6452a1fe54e2d3ea4650b58be6c598304a74f8fe1887718",
+   "believes": [
+    "From the frame alone: this is something about Shin Megami Tensei (only for a viewer who recognises the art), from Famitsu via Gematsu, dated 26 December 2026. The frame does not say what happened.",
+    "From the captions: Atlus wants 2027 to be a year celebrating the Shin Megami Tensei series' 35th anniversary (October 2027), according to Shinjiro Takata speaking to Famitsu, as reported by Gematsu."
+   ],
+   "faults": [
+    {
+     "kind": "broken",
+     "severity": "blocking",
+     "where": "frame 0s",
+     "text": "Only key art, the outlet logo and handle, the source line and the date. No headline, no chip, no game name; most of the left half is blank dark space.",
+     "why": "A first-time viewer cannot tell what the news is or which game it concerns. The frame looks as if its headline and label failed to render.",
+     "owner": "final"
+    }
+   ],
+   "notes": [],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-26T02:13:53Z",
+   "by": "sonnet-viewer-smt3",
+   "file": "cards/quick/2026-12/2026-12-26-shin-megami-tensei-35th-year.jpg",
+   "sha": "728c553e896725d75e8d456124af539eb543bdaffd5c16dfd86d5da03561fd9a",
+   "cap_hash": "e141dfb53455806af6452a1fe54e2d3ea4650b58be6c598304a74f8fe1887718",
+   "believes": [
+    "Atlus wants 2027 to be a year of celebration for the 35th anniversary of the Shin Megami Tensei series, which falls in October 2027.",
+    "This comes from Shinjiro Takata of Atlus speaking to Famitsu, as reported by Gematsu.",
+    "No specific new game or announcement has been confirmed."
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "cover",
+     "severity": "minor",
+     "where": "cover",
+     "text": "SHIN MEGAMI TENSEI V: VENGEANCE key art",
+     "why": "The news is about the whole series' anniversary, but the art is for one title. It is the right series and the caption makes the subject clear, but a quick glance without the caption could suggest the news is about Vengeance."
+    },
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "cover",
+     "text": "No headline or kind-of-news chip; only the game art, the source line «المصدر: Famitsu عبر Gematsu» and the date",
+     "why": "The image alone does not say what the news is. The captions carry it, opening with «تقرير», so nothing unsupported is implied."
+    }
+   ],
+   "result": "approved"
+  }
+ ],
+ "approval": {
+  "id": "fv-728c553e89-e141df",
+  "sha": "728c553e896725d75e8d456124af539eb543bdaffd5c16dfd86d5da03561fd9a",
+  "cap_hash": "e141dfb53455806af6452a1fe54e2d3ea4650b58be6c598304a74f8fe1887718",
+  "file": "cards/quick/2026-12/2026-12-26-shin-megami-tensei-35th-year.jpg",
+  "at": "2026-12-26T02:13:53Z",
+  "by": "sonnet-viewer-smt3"
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "story": "2026-12-27-nikke-pc-launcher-unmanaged-domain",
+ "state": "sent_back",
+ "rounds": [
+  {
+   "at": "2026-12-27T09:40:20Z",
+   "by": "finalview-helper-1",
+   "file": "cards/2026-12/nikke-launcher-domain-notice-direct-reel-v3.mp4",
+   "sha": "eebc3f549638051ef9921ec9688735e18ea1ae04683a9e318986a3e8d9c022ea",
+   "cap_hash": "9af07c38fceaa13b768895c130ef713035095c92b32174b239c52cf1c55ba8e6",
+   "believes": [
+    "Everyone who plays NIKKE, including mobile players, should be careful: a domain used by the game's program is outside the team's control",
+    "The first check found no security threat from it, and the team is working to block access to it",
+    "Players should not edit settings files until the investigation ends"
+   ],
+   "faults": [
+    {
+     "kind": "meaning",
+     "severity": "blocking",
+     "where": "cover and frames 3.0s-20.5s",
+     "text": "تنبيه NIKKE / لا تعدلوا ملفات الإعدادات ; تنبيه للاعبي NIKKE ; برنامج التشغيل",
+     "why": "The source limits this to the PC launcher. No text on the cover or any frame says PC, and NIKKE is also a mobile game, so a first-time viewer would think all players are affected. Only the captions say PC. 'برنامج التشغيل' is also commonly read as a driver, not a launcher. Fix: say PC on screen, e.g. 'لاعبي NIKKE على PC' and 'مشغّل اللعبة (Launcher)'.",
+     "owner": "copy_edit"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "caption",
+     "severity": "minor",
+     "where": "x",
+     "text": "برنامج تشغيلها",
+     "why": "Same driver-like wording for the launcher; the captions do say PC, so the scope is clear there."
+    }
+   ],
+   "result": "sent_back"
+  }
+ ]
+}

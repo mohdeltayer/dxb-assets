@@ -1,0 +1,81 @@
+{
+ "story": "2026-12-27-yugioh-tag-force-gx-why-third-game",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-27T04:11:12Z",
+   "by": "copy-reader-sonnet-yg",
+   "hash_read": "c7b6a5366faaee71dfe9d66d800ffa77fb359f90a038e86207298bdb10f0cd96",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-27T04:13:51Z",
+   "by": "copy-reader-sonnet-yg2",
+   "hash_read": "d25b5909496220570cac1526d22b9e75a1ac4051ef715bbac71b0d058255cb29",
+   "claims": 5,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-27T04:15:36Z",
+   "by": "copy-reader-sonnet-yg3",
+   "hash_read": "ee5d18e5ffd5c8955c9435bf220e7d5aa0e8f070f31c06c15f4e9ae4cb70a7b7",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-27T04:21:02Z",
+   "by": "p2-fresh-reader-ygo",
+   "hash_read": "0940b7b0c6890b762abf9b0618480280455876729d1b9f3a1191b23dcc983ed5",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-27T04:24:47Z",
+   "by": "p2-fresh-reader-ygo2",
+   "hash_read": "1c542050850fef6a1900bbbc50f8f432cfc35434e81f931c4bcf6c1ceb2dbd2d",
+   "claims": 10,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "hook_first_line",
+     "text": "من Tag Force GX",
+     "why": "Read with the block, it says «لماذا الجزء الثالث؟ من Tag Force GX», i.e. the third part OF Tag Force GX. Tag Force GX is the name of the remake itself; the third part is Yu-Gi-Oh! GX: Tag Force 3, the game being remade. The source has no third part of Tag Force GX. The line needs to make that relation right while still naming the game."
+    },
+    {
+     "kind": "meaning",
+     "field": "story_support",
+     "text": "خلاصة السلسلة",
+     "why": "The source says the culmination of the GX series. Next to the story headline «الجزء الثالث من Tag Force», the unqualified «السلسلة» reads as the whole Tag Force series. GX is missing."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-27T04:25:17Z",
+   "by": "p2-fresh-reader-ygo3",
+   "hash_read": "1c542050850fef6a1900bbbc50f8f432cfc35434e81f931c4bcf6c1ceb2dbd2d",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "interview",
+ "approval": {
+  "id": "ce-1c542050850f",
+  "hash": "1c542050850fef6a1900bbbc50f8f432cfc35434e81f931c4bcf6c1ceb2dbd2d",
+  "at": "2026-12-27T04:25:17Z",
+  "by": "p2-fresh-reader-ygo3",
+  "round": 6
+ }
+}

@@ -25,7 +25,7 @@ FEET = (1470, 1330, 1190, 1050, 910, 770)    # the block's lowest edge, low firs
 SPREAD, TOP = 10, 26                          # frames across each trailer; pictures read at most
 GRID = (240 / 1920, 1680 / 1920)              # the 3:4 tile inside the 9:16 frame
 DARK, BRIGHT = 46, 205
-NAMED_OK = 12.0                               # the named picture stands from this score up
+NAMED_OK = 12.0                               # the named picture stands from this score up; "cover_fixed" at any score
 ZOOMS = ((1.0, 0.3), (1.25, 0.0), (1.25, 1.0), (1.5, 0.0), (1.5, 1.0))   # crop: enlarged by, top (0) or foot (1) kept
 ART = ('key art', 'story image', 'event art', 'person photo')
 SURE = 0.45                                   # a figure read weaker than this is smoke or scenery
@@ -358,9 +358,10 @@ def pick(job, upath, tmp, resolved=None):
         print(f"hook first: {r[1]:6.1f} {r[0]['kind']} {r[0].get('file') or os.path.basename(r[0]['path'])} "
               f"{'' if r[0]['t'] is None else '%.1f s ' % r[0]['t']}focus {r[2]:.2f} foot {r[3]}: {', '.join(r[4]) or 'no subject read'}",
               flush=True)
-    own = next((r for r in sorted(rows, key=lambda r: -r[1]) if r[0]['tier'] == 0 and not r[5]['title'] and not r[5]['covers']
-                and not r[5].get('used') and (r[1] >= NAMED_OK or r[1] >= rows[0][1] - 14)), None)
-    if own and not own[5]['figure'] and not (job.get('opener') or {}).get('cover_fixed'):    # an official picture with a
+    fixed = cover_fixed(job)                                # the desk's word: used as named (28 Dec 2026)
+    own = next((r for r in rows if r[0]['tier'] == 0 and not r[5].get('used') and (fixed or not r[5]['title']
+                and not r[5]['covers'] and (r[1] >= NAMED_OK or r[1] >= rows[0][1] - 14))), None)
+    if own and not own[5]['figure'] and not fixed:          # an official picture with a
         better = next((r for r in rows if r[5]['figure'] and not r[5]['title'] and not r[5]['covers'] and not r[5].get('used')
                        and r[1] >= own[1] + 12), None)      # clear character goes before a named one without ("cover_fixed" keeps it)
         if better:
@@ -378,6 +379,63 @@ def pick(job, upath, tmp, resolved=None):
         job['cover_fallback'] = 'hook-first, best available'
         job['cover_reason'] = ', '.join(r[4])
     return dict(c, zoom=r[5]['zoom'], ytop=r[5]['ytop']), r[2], r[3], note
+
+
+def cover_fixed(job):
+    """The desk named the cover and fixed it (opener.cover_fixed)."""
+    return bool((job.get('opener') if isinstance(job.get('opener'), dict) else {}).get('cover_fixed'))
+
+
+def named_files(job):
+    """[(file, seconds)] the job names for its cover: opener.cover_at first, else the job's own cover_at."""
+    op = job.get('opener') if isinstance(job.get('opener'), dict) else {}
+    v = op.get('cover_at') or job.get('cover_at') or []
+    if v and not isinstance(v[0], (list, tuple)):
+        v = [v]
+    return [(str(x[0]), float((x[1] if len(x) > 1 else 0) or 0)) for x in v]
+
+
+def named_stop(job, upath):
+    """The check for a fixed cover, after the fetch and before any render (card adv-20261228-to-p1-server-faults-from-
+    reel-desk). The Reel stops when none of the named pictures can be read, or when each was another story's cover in the
+    last day (one picture never covers two stories). Nothing here picks another picture."""
+    import hookfirst as HF
+    if not cover_fixed(job) or not HF.on():
+        return None
+    import framepick as FP
+    from PIL import Image
+    names, why = named_files(job), []
+    used = [] if job.get('cover_repeat_ok') else [u for u in FP.recent_covers_all(1) if u.get('name') != job.get('name')]
+    tmp = tempfile.mkdtemp(prefix='named-')
+    try:
+        for f, t in names:
+            p = os.path.join(upath, f)
+            if not os.path.exists(p):
+                why.append(f'{f} was not fetched (put it in "footage")')
+                continue
+            if not f.lower().endswith(IMG):
+                q = os.path.join(tmp, 'n.png')
+                _grab(p, t, q)
+                p = q
+            try:
+                Image.open(p).convert('RGB')
+            except Exception:                   # noqa: BLE001
+                why.append(f'{f} cannot be read as a picture')
+                continue
+            h = FP.dhash(p)
+            url = next((it.get('url') for it in job.get('footage') or [] if isinstance(it, dict) and it.get('file') == f
+                        and f.lower().endswith(IMG)), None)
+            hit = next((u for u in used if url and u.get('url') == url or h is not None and u.get('hash') is not None
+                        and bin(int(u['hash']) ^ h).count('1') <= 10), None)
+            if hit:
+                why.append(f'{f} was the cover of {hit.get("name")} in the last day')
+                continue
+            print(f'hook first: the fixed cover {f} is there and will be used', flush=True)
+            return f
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
+    raise SystemExit('render_job: the fixed cover cannot be used: ' + ('; '.join(why) or 'cover_fixed without cover_at') +
+                     '. Name another picture, or leave cover_fixed out')
 
 
 def settle(job):

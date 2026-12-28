@@ -1,0 +1,69 @@
+{
+ "story": "2026-12-27-vrchat-steam-peak-89979",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-27T19:48:14Z",
+   "by": "sonnet-viewer-vr1",
+   "file": "cards/2026-12/vrchat-steam-peak-direct-reel-v1.mp4",
+   "sha": "63a0a506fa07c77ba3131e4cedf320e0d0e87a511822ca33f6df319034123cef",
+   "cap_hash": "17647a9bb43e731c4ce658fdbe548c5b85e907cc230e51fd14d80b6fcfa57510",
+   "believes": [
+    "VRChat set a new record for concurrent players on Steam: 89,979 on 26 December",
+    "The figure is reported by PC Gamer citing SteamDB, not announced by the company",
+    "The game has been on Steam since February 2017",
+    "It can be played without a VR headset"
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "attribution",
+     "severity": "minor",
+     "where": "frame 3.0s-18.0s",
+     "text": "المصدر: PC Gamer · SteamDB, PC Gamer, SteamDB",
+     "why": "The source line lists PC Gamer and SteamDB twice each. It looks like a mistake but names no wrong source."
+    }
+   ],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-27T19:55:41Z",
+   "by": "sonnet-viewer-vr2",
+   "file": "cards/2026-12/vrchat-steam-peak-direct-reel-v2.mp4",
+   "sha": "f473878986e0d28bb38b84769bb8e0bf6fd7fe7694d3baeb242f4e780f9cbaa9",
+   "cap_hash": "17647a9bb43e731c4ce658fdbe548c5b85e907cc230e51fd14d80b6fcfa57510",
+   "believes": [
+    "VRChat set a new record for simultaneous players on Steam: 89,979.",
+    "This happened on 26 December, according to PC Gamer citing SteamDB.",
+    "The game has been on Steam since February 2017.",
+    "It can be played without a VR headset."
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "attribution",
+     "severity": "minor",
+     "where": "frame 3.0s-18.0s",
+     "text": "المصدر: PC Gamer · SteamDB, PC Gamer, SteamDB",
+     "why": "Source names are repeated, which looks like a template error. The attribution itself is correct."
+    },
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "cover",
+     "text": "لاعبًا في VRChat على Steam",
+     "why": "Thin grey line is low contrast over the avatars' legs and dark blue background, but still readable. It may be mid fade-in at 0.4s."
+    }
+   ],
+   "result": "approved"
+  }
+ ],
+ "approval": {
+  "id": "fv-f473878986-17647a",
+  "sha": "f473878986e0d28bb38b84769bb8e0bf6fd7fe7694d3baeb242f4e780f9cbaa9",
+  "cap_hash": "17647a9bb43e731c4ce658fdbe548c5b85e907cc230e51fd14d80b6fcfa57510",
+  "file": "cards/2026-12/vrchat-steam-peak-direct-reel-v2.mp4",
+  "at": "2026-12-27T19:55:41Z",
+  "by": "sonnet-viewer-vr2"
+ }
+}

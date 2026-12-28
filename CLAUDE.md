@@ -362,6 +362,8 @@ six Devolver games). All autofixes: they repair and continue, never refuse a Ree
   two texts (block one or two rows, line optional); without it the cover hook gives them. The server picks the picture
   (`hookpick.py`: a clear character first, no printed title) and places the block clear of faces and titles. Undo:
   ops/cadence.json "cover_hook_first": false. Frozen: no change to the opening without a card Mohammad approves.
+  The grid tile is the first frame, the block only (Mohammad, 25 Dec 2026): in Buffer the thumbnail offset stays empty or
+  0, never a later moment, or the tile shows the chip and the line. The render stops when the first frame carries either.
 - Cover (same day, points 5 to 7; case: Monster Hunter Wilds on Switch 2, 4 Dec: the cover was the "Capcom Presents"
   slate cut at the edge, on dark rocks, with the whole news in three lines over a dark band). The cover text is a hook,
   never the news sentence: two lines at most, about six words (`opener.short_hook` cuts a longer hook or headline at a
@@ -377,7 +379,8 @@ six Devolver games). All autofixes: they repair and continue, never refuse a Ree
   (presents, productions, rated, ESRB, PEGI, CERO, copyright, pre-order, wishlist, available now, coming soon) on every
   frame, moving the shot to a clean stretch; 3. burnt-in subtitles and title cards inside a stretch count the same;
   4. footage matches the story: when the spoken paragraph names two or more games, `game_footage` adds each named game's
-  own Steam trailer that the job lacks (at most three, official store video only; none found is a warning) and
+  own Steam trailer that the job lacks (at most three, official store video only; none found is a warning;
+  since 28 Dec 2026 only a game the job declares: its own, an alias, `"games": [...]` or a desk footage item's `game`) and
   `game_shots` puts each story block's shots on the footage of the game it names. A hook that names something specific
   (a monster, a character, a mode) needs footage or an official image showing it as the line says it; if none exists,
   the hook does not promise it (the slip writer and the director check this); 5. one look on the new layout: the house

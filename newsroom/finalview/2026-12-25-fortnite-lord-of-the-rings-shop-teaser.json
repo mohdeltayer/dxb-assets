@@ -1,0 +1,51 @@
+{
+ "story": "2026-12-25-fortnite-lord-of-the-rings-shop-teaser",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-25T18:45:36Z",
+   "by": "sonnet-viewer-lotr",
+   "file": "cards/2026-12/fortnite-lotr-shop-teaser-direct-reel-v2.mp4",
+   "sha": "0c2d685275e00d2cc77225fadc24cc2bdb4bf5b8b2e0828b0e4ddbeeec7bf873",
+   "cap_hash": "dfdec01f03fd0ed20b356fb6c635f3eb080b88f5cdfe3ebe2a5efe68a05e0de7",
+   "believes": [
+    "Fortnite has officially announced that The Lord of the Rings is coming to the Fortnite Shop.",
+    "The video is Fortnite's official trailer, showing the Lord of the Rings characters as they appear in Fortnite.",
+    "It is coming soon; the captions say no date or price has been announced."
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "cover",
+     "text": "قادم إلى متجر Fortnite",
+     "why": "At 0.4s the second line is grey on a dark band and much fainter than the title. It is still readable, and it shows in full white at 3.0s."
+    },
+    {
+     "kind": "broken",
+     "severity": "minor",
+     "where": "frame 25.5s",
+     "text": "Almost fully white frame with only the source tag",
+     "why": "It looks like the trailer's own light-flash transition, between the sword glare at 23.0s and the glowing figure at 28.0s, not a render failure."
+    },
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 10.5s-30.5s",
+     "text": "Small faint round play icon near the left edge",
+     "why": "A stray-looking UI mark that reads like a play button. It does not change what the viewer believes."
+    }
+   ],
+   "result": "approved"
+  }
+ ],
+ "approval": {
+  "id": "fv-0c2d685275-dfdec0",
+  "sha": "0c2d685275e00d2cc77225fadc24cc2bdb4bf5b8b2e0828b0e4ddbeeec7bf873",
+  "cap_hash": "dfdec01f03fd0ed20b356fb6c635f3eb080b88f5cdfe3ebe2a5efe68a05e0de7",
+  "file": "cards/2026-12/fortnite-lotr-shop-teaser-direct-reel-v2.mp4",
+  "at": "2026-12-25T18:45:36Z",
+  "by": "sonnet-viewer-lotr"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "job": "smt-35th-anniversary-2027-direct",
+ "at": "2026-12-26T02:34:44Z",
+ "run": "51884613140",
+ "verdict": "fail",
+ "findings": [
+  {
+   "check": "render",
+   "detail": "text check: 2 problems"
+  },
+  {
+   "where": "line 2",
+   "rule": "glued",
+   "text": "وتحل الذكرى الـ35 في أكتوبر 2027،",
+   "fix": "'ـ3' flips on screen: put a space after the prefix or a word between («و PS5», «ولجهاز PS5», «لجهاز Switch 2»)",
+   "check": "text"
+  },
+  {
+   "where": "credit 1",
+   "rule": "font_check",
+   "text": "",
+   "fix": "",
+   "detail": "credit runs out of the safe zone at every step of the credit ladder: المصدر: Gematsu · اللقطات: Shin Megami Tensei V: Vengeance، Shinjiro Takata من الاستوديو",
+   "check": "text"
+  }
+ ],
+ "quick_only": false,
+ "reason": "text check: 2 problems; glued; credit runs out of the safe zone at every step of the credit ladder: المصدر: Gematsu · اللقطات: Shin Megami Tensei V: Vengeance، Shinjiro Takata من الاستوديو"
+}

@@ -1,0 +1,106 @@
+{
+ "story": "2026-12-27-nagoshi-first-appearance-gang-of-dragon-alpha",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-27T13:08:01Z",
+   "by": "a97da51c1188b2374",
+   "file": "cards/2026-12/gang-of-dragon-nagoshi-alpha-direct-reel-v3.mp4",
+   "sha": "bb1ced082112c3bb43aee14294c1e8f23183285f6a4f6ae42413d20fe08fa286",
+   "cap_hash": "b7dfd822af90e1c676846cadf08678b3d1f2635cda5ed87137a8882b41b52f54",
+   "believes": [
+    "Nagoshi, creator of Yakuza, said GANG OF DRAGON had got close to alpha and he wished he could have finished it.",
+    "His studio was reported dissolved; he has now made his first on-camera appearance since and says he is doing well.",
+    "The pictures are from the game's teaser trailer.",
+    "From the X/Threads captions alone: new GANG OF DRAGON footage has just come out."
+   ],
+   "faults": [
+    {
+     "kind": "caption",
+     "severity": "blocking",
+     "where": "x",
+     "text": "جديد: شاهدوا لقطات GANG OF DRAGON",
+     "why": "Reads as 'New: watch footage', so a reader believes new footage was released. The news is Nagoshi's comments; the footage is the existing teaser trailer and the source reports no new footage. The caption also does not say the same thing as the Reel.",
+     "owner": "copy_edit"
+    },
+    {
+     "kind": "caption",
+     "severity": "blocking",
+     "where": "threads",
+     "text": "جديد: شاهدوا لقطات GANG OF DRAGON",
+     "why": "Same as X: presents old teaser footage as the new thing.",
+     "owner": "copy_edit"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "frame 13.0s",
+     "text": "هذا أول ظهور مرئي له منذ أنباء حل استوديوه",
+     "why": "'This' has no referent on screen: the Reel never mentions the Famitsu year-end stream, and the sentence sits over footage of the game's protagonist, who could be taken for Nagoshi despite the trailer credit."
+    },
+    {
+     "kind": "quantity",
+     "severity": "minor",
+     "where": "cover",
+     "text": "كانت قريبة من ألفا",
+     "why": "Source says it had been built to about alpha; 'close to alpha' slightly suggests it fell short of it."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-28T06:20:23Z",
+   "by": "a915c12aba84c9262",
+   "file": "/tmp/claude-0/-home-user-dxb-queue/afee3cb1-fb79-5f2f-a17e-0d5ae2fcf044/scratchpad/gang.mp4",
+   "sha": "bb1ced082112c3bb43aee14294c1e8f23183285f6a4f6ae42413d20fe08fa286",
+   "cap_hash": "740cdb82f2bad66139f0160b10f6cc6f5f2928ecef06123c25b2bf7ca88d8772",
+   "believes": [
+    "Yakuza creator Toshihiro Nagoshi's game GANG OF DRAGON had got to about the alpha stage, and he wishes he could have finished it.",
+    "Nagoshi's studio was reported dissolved; this is his first video appearance since then, and he says he is doing well now.",
+    "The footage is from the game's teaser trailer, and the news comes from Famitsu."
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "frame 10.5s-15.5s",
+     "text": "هذا أول ظهور مرئي له منذ أنباء حل استوديوه",
+     "why": "The Reel never says what 'this' appearance is (Famitsu's year-end broadcast; only the Instagram caption says so). Over game footage, a viewer could briefly take it to mean the footage."
+    },
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "cover and headline",
+     "text": "كانت قريبة من ألفا",
+     "why": "The source says it had been built to about alpha (α版くらいまで出来ていた). 'Close to alpha' is slightly weaker, but does not mislead materially."
+    },
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "cover and frames 3.0s-13.0s",
+     "text": "The game's protagonist (Ma Dong-seok likeness) shown under lines about Nagoshi",
+     "why": "A viewer who does not know either man could take the character for Nagoshi. It is the right game, and the on-screen credit says the footage is the teaser."
+    },
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "frame 3.0s-15.5s",
+     "text": "المصدر: Famitsu · اللقطات: العرض التشويقي",
+     "why": "The source and footage credit is small and faint on a phone. The main text is clear."
+    }
+   ],
+   "result": "approved"
+  }
+ ],
+ "approval": {
+  "id": "fv-bb1ced0821-740cdb",
+  "sha": "bb1ced082112c3bb43aee14294c1e8f23183285f6a4f6ae42413d20fe08fa286",
+  "cap_hash": "740cdb82f2bad66139f0160b10f6cc6f5f2928ecef06123c25b2bf7ca88d8772",
+  "file": "/tmp/claude-0/-home-user-dxb-queue/afee3cb1-fb79-5f2f-a17e-0d5ae2fcf044/scratchpad/gang.mp4",
+  "at": "2026-12-28T06:20:23Z",
+  "by": "a915c12aba84c9262"
+ }
+}

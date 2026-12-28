@@ -1,0 +1,118 @@
+{
+ "story": "2026-12-27-itsuno-new-action-game-2027-hopes",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-27T15:11:45Z",
+   "by": "copy-reader-2",
+   "hash_read": "00048f2b788cedc41adea5940d733af0f73de6e6d5a3dd1cc5068050c5be473a",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-27T15:16:07Z",
+   "by": "copy-reader-3",
+   "hash_read": "697a2686341ff72fd0469688ba939d57e830aecc39b87756e5c2320e075dccca",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-27T15:24:01Z",
+   "by": "helper-itsuno-1",
+   "hash_read": "19f76fccda697c0123bf5208bf43ff76007ff693ef459e641613fb0c3d6ebd84",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "opener_hook",
+     "text": "لعبة إيتسونو\nالجديدة قريبًا؟",
+     "why": "Reads as 'Itsuno's new game coming soon?', which suggests the game itself (its release) may be near. The source only says he hopes to announce it; no release timing is given. The hook should be about the announcement."
+    },
+    {
+     "kind": "meaning",
+     "field": "hook",
+     "text": "لعبة إيتسونو\nالجديدة قريبًا؟",
+     "why": "Same as opener_hook: 'soon' is attached to the game, not to its announcement."
+    },
+    {
+     "kind": "meaning",
+     "field": "hook_short",
+     "text": "لعبة إيتسونو\nالجديدة قريبًا؟",
+     "why": "Same as opener_hook: 'soon' is attached to the game, not to its announcement."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-27T15:24:41Z",
+   "by": "helper-itsuno-2",
+   "hash_read": "bf85d4767b98952d9024fbb427023f12dd9609f3b8d3759d24acb0fe1dee894d",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-27T15:26:54Z",
+   "by": "helper-itsuno-3",
+   "hash_read": "d148646837f94a43af197f57e8ec3fdd25aa993a009d142486e473846a48309c",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "headline",
+     "text": "لعبة Devil May Cry",
+     "why": "Standing as the first line above «إيتسونو يأمل أن يعلن لعبته الجديدة قريبًا», it reads as the subject of the story, so a viewer would take the new game to be a Devil May Cry game. The source says it is an all-new action game by the former Devil May Cry director at his new studio. The line should identify him as that director, not name a Devil May Cry game."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-27T15:27:21Z",
+   "by": "helper-itsuno-4",
+   "hash_read": "bfac95359880d82da8f03098c02be4ab052725c66555bf75754910f77696b1fe",
+   "claims": 6,
+   "mechanical_fixed": [
+    {
+     "field": "post_instagram",
+     "from": "المخرج السابق لسلسلة Devil May Cry وDragon's Dogma",
+     "to": "المخرج السابق لسلسلتي Devil May Cry وDragon's Dogma"
+    }
+   ],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-27T15:39:19Z",
+   "by": "helper-itsuno-5",
+   "hash_read": "69c737804fa0e5cdfb024779abec732b16d6a64d52ab566332201df8f3549829",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-27T15:56:38Z",
+   "by": "helper-itsuno-6",
+   "hash_read": "826ae3968ca144750323ecc4e86f3834a51966c64f098b77d6dd3e3d4059d078",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "interview",
+ "approval": {
+  "id": "ce-826ae3968ca1",
+  "hash": "826ae3968ca144750323ecc4e86f3834a51966c64f098b77d6dd3e3d4059d078",
+  "at": "2026-12-27T15:56:38Z",
+  "by": "helper-itsuno-6",
+  "round": 8
+ }
+}

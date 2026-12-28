@@ -1,0 +1,22 @@
+{
+ "name": "edf-6-2-dangerous-plant-direct-cover",
+ "old_rung": "picture",
+ "new_rung": "picture",
+ "kept": false,
+ "record": {
+  "cover_source": "hook-first (key art (press kit): edf62-plant-cover-2.jpg)",
+  "cover_rung": "hook-first: official art",
+  "cover_art": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/3cb70f59335ef7fb1d68866e6d2dab4fd153d51d/live/2026-12-26/edf62-plant-cover-2.jpg",
+  "cover_rule4": "hook-first checks: printed text (1.1% of the tile)"
+ },
+ "stations": {
+  "picture": {
+   "result": "pass",
+   "what": "cover only: old picture, new picture; hook-first: official art https://raw.githubusercontent.com/mohdeltayer/dxb-assets/3cb70f59335ef7fb1d68866e6d2dab4fd153d51d/live/2026-12-26/edf62-plant-cover-2.jpg; "
+  },
+  "final": {
+   "result": "pass",
+   "what": "decode clean; 19.33 s (was 19.33 s, old cover 2.53 s)"
+  }
+ }
+}

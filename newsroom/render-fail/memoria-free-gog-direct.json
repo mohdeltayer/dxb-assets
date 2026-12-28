@@ -1,0 +1,14 @@
+{
+ "job": "memoria-free-gog-direct",
+ "at": "2026-12-26T23:27:27Z",
+ "run": "52024411469",
+ "verdict": "fail",
+ "findings": [
+  {
+   "check": "render",
+   "detail": "KeyError: 'theme'"
+  }
+ ],
+ "quick_only": false,
+ "reason": "KeyError: 'theme'"
+}

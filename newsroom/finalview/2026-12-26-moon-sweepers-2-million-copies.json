@@ -1,0 +1,68 @@
+{
+ "story": "2026-12-26-moon-sweepers-2-million-copies",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-26T11:49:10Z",
+   "by": "sonnet-viewer-moon-a",
+   "file": "cards/2026-12/moon-sweepers-2-million-direct-reel-v1.mp4",
+   "sha": "4e9e6bb30334d2f79dee226977be1a018c8404fe66e0da94a22aa1466137b513",
+   "cap_hash": "20f653917d421bf9241444ea12c1e4d732e2f87971da4b46646eefdba41c7fea",
+   "believes": [
+    "The game Moon Sweepers, a Moon-cleaning game made by two friends, has sold two million copies.",
+    "It reached that figure in a little over two months.",
+    "The studio DragDrop Games says it expanded its team with local developers to keep developing the game."
+   ],
+   "faults": [
+    {
+     "kind": "cover_not_full",
+     "where": "cover",
+     "text": "headline crosses the picture edge at 0.9 s",
+     "why": "the cover must be one picture full screen (cover_one_pattern): the cover station rebuilds it; the viewer cannot clear this (not cleared by the viewer)",
+     "owner": "cover"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "instagram",
+     "text": "تخطت مليوني نسخة / تتخطى مليوني نسخة (also x and threads)",
+     "why": "The source says it sold 2 million copies, not that it passed that figure. The Reel says 'sells two million', so the difference is very small."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-26T12:01:02Z",
+   "by": "sonnet-viewer-moon-b",
+   "file": "cards/2026-12/moon-sweepers-2-million-direct-reel-v2.mp4",
+   "sha": "94ff41f559bfa358aae48a480eebe8dead5a8b4d32343898fb845f1cc0d22b05",
+   "cap_hash": "20f653917d421bf9241444ea12c1e4d732e2f87971da4b46646eefdba41c7fea",
+   "believes": [
+    "The indie Moon-cleaning game Moon Sweepers has sold two million copies in just over two months.",
+    "It was made by two friends, and the studio DragDrop Games says it has expanded its team with local developers to keep developing it.",
+    "The figure comes from the studio's own announcement on Steam and the footage is from the game."
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "x",
+     "text": "والعرض من داخل اللعبة",
+     "why": "Reads like a production note and adds nothing to the news (also in the Threads caption). It does not mislead."
+    }
+   ],
+   "result": "approved"
+  }
+ ],
+ "approval": {
+  "id": "fv-94ff41f559-20f653",
+  "sha": "94ff41f559bfa358aae48a480eebe8dead5a8b4d32343898fb845f1cc0d22b05",
+  "cap_hash": "20f653917d421bf9241444ea12c1e4d732e2f87971da4b46646eefdba41c7fea",
+  "file": "cards/2026-12/moon-sweepers-2-million-direct-reel-v2.mp4",
+  "at": "2026-12-26T12:01:02Z",
+  "by": "sonnet-viewer-moon-b"
+ }
+}

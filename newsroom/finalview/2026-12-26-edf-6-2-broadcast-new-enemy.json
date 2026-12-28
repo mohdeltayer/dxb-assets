@@ -1,0 +1,100 @@
+{
+ "story": "2026-12-26-edf-6-2-broadcast-new-enemy",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-26T00:34:59Z",
+   "by": "a3c78bc2c68848a9b",
+   "file": "cards/2026-12/edf-6-2-dangerous-plant-direct-reel-v2.mp4",
+   "sha": "c85a4ecadfcad7de4821bf09c84e9fcb623ddfa4aeaadb48dc67ed0058f7224c",
+   "cap_hash": "f7b49dc0f13b0ccf2311de20fdcde3cea535bda7a79e6a4160aff29e52ad4c1c",
+   "believes": [
+    "An official broadcast revealed a new plant enemy in EDF 6.2 that spits poison, and the poison stays on the ground",
+    "Enemy numbers can reach about double those of EDF 6 or more",
+    "The game releases on PS5 on 18 March 2027",
+    "This is an outlet report, sourced to D3Publisher and Automaton"
+   ],
+   "faults": [
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "cover",
+     "text": "في لعبة EDF 6.2",
+     "why": "The grey subtitle has weaker contrast than the headline, though it is still readable.",
+     "owner": "text_fit"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "caption",
+     "severity": "minor",
+     "where": "x",
+     "text": "وأعداد أعداء تبلغ في ذروتها نحو ضعف ما في EDF 6 (same in threads)",
+     "why": "The Reel says «نحو ضعف ... أو أكثر», matching the source's 約2倍以上. The captions drop «أو أكثر», a slight understatement."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-26T00:36:05Z",
+   "by": "a767fa52619313a56",
+   "file": "cards/2026-12/edf-6-2-dangerous-plant-direct-reel-v2.mp4",
+   "sha": "c85a4ecadfcad7de4821bf09c84e9fcb623ddfa4aeaadb48dc67ed0058f7224c",
+   "cap_hash": "086233eb7de88e1d3c0c0805237f0f1b863e43b5bf56b1dcabc26ca9ffee31cb",
+   "believes": [
+    "EARTH DEFENSE FORCE 6.2 has a new enemy, a poisonous plant, shown in an official broadcast",
+    "It spits poison that stays on the ground",
+    "Enemy numbers may reach about double those of EDF 6, or more",
+    "The game releases on PS5 on 18 March 2027",
+    "The outlet is reporting this from Automaton and D3Publisher"
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 8.0s-15.5s",
+     "text": "Robots, drones, insect swarms and other enemies under the fixed headline «عدو نباتي جديد في EDF 6.2»",
+     "why": "From the second sentence on, the plant enemy is no longer on screen. The footage fits the enemy-numbers line, and the release-date line is general, but a newcomer could briefly wonder which of these is the plant enemy."
+    },
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 5.5s",
+     "text": "A quiet city street with giant mushroom-like growths, under the line about spitting poison",
+     "why": "The shot shows neither the enemy attacking nor any poison, so it does not illustrate the sentence it sits under."
+    },
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "frame 3.0s-5.5s",
+     "text": "«يبصق سمًا يبقى على الأرض»",
+     "why": "The source says the poison stays for a certain time. Without «لبعض الوقت», which the Instagram caption has, it can read as permanent."
+    },
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "cover",
+     "text": "«في لعبة EDF 6.2» in thin grey over the artwork",
+     "why": "It is readable, but much weaker than the cover block, and it carries the game's name, so it may be missed at thumbnail size."
+    },
+    {
+     "kind": "caption",
+     "severity": "minor",
+     "where": "x",
+     "text": "The X caption names no source",
+     "why": "The Instagram and Threads captions and the Reel credit Automaton and D3Publisher. The X caption only says «تقرير»."
+    }
+   ],
+   "result": "approved"
+  }
+ ],
+ "approval": {
+  "id": "fv-c85a4ecadf-086233",
+  "sha": "c85a4ecadfcad7de4821bf09c84e9fcb623ddfa4aeaadb48dc67ed0058f7224c",
+  "cap_hash": "086233eb7de88e1d3c0c0805237f0f1b863e43b5bf56b1dcabc26ca9ffee31cb",
+  "file": "cards/2026-12/edf-6-2-dangerous-plant-direct-reel-v2.mp4",
+  "at": "2026-12-26T00:36:05Z",
+  "by": "a767fa52619313a56"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "job": "rollercoaster-tycoon-wonderworks-explainer-direct",
+ "at": "2026-12-27T01:41:17Z",
+ "run": "52038811686",
+ "verdict": "fail",
+ "findings": [
+  {
+   "check": "render",
+   "detail": "raise ValueError(f'headline fits neither {HEAD_LINES} nor {HEAD_LINES + 1} lines at {HEAD_FLOOR} px; '"
+  },
+  {
+   "check": "render",
+   "detail": "ValueError: headline fits neither 2 nor 3 lines at 60 px; cut it to a few words: دليلك إلى RollerCoaster Tycoon Wonderworks"
+  }
+ ],
+ "quick_only": false,
+ "reason": "raise ValueError(f'headline fits neither {HEAD_LINES} nor {HEAD_LINES + 1} lines at {HEAD_FLOOR} px; '; ValueError: headline fits neither 2 nor 3 lines at 60 px; cut it to a few words: دليلك إلى RollerCoaster Tycoon Wonderworks"
+}

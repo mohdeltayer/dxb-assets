@@ -1,0 +1,78 @@
+{
+ "story": "2026-12-27-nikke-pc-launcher-unmanaged-domain",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-27T09:11:42Z",
+   "by": "copy-ac508",
+   "hash_read": "1ac707efeadd491849c428281b9a4685f0198461c94a7243b109a512cbdc3da5",
+   "claims": 6,
+   "mechanical_fixed": [
+    {
+     "field": "post_x",
+     "from": "ويعمل على حجب",
+     "to": "ويعمل الفريق على حجب"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "grammar",
+     "field": "post_threads",
+     "text": "ويعمل على حجب",
+     "why": "The nearest preceding subject is «الفحص الأولي», so «ويعمل» (and the following «ويطلب») reads as if the check is blocking access and asking users. The subject must be restated as the team. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "ويعمل الفريق على حجب"
+    },
+    {
+     "kind": "grammar",
+     "field": "post_quick_x",
+     "text": "ويعمل على حجب",
+     "why": "The nearest preceding subject is «الفحص الأولي», so «ويعمل» (and the following «ويطلب») reads as if the check is blocking access and asking users. The subject must be restated as the team. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "ويعمل الفريق على حجب"
+    },
+    {
+     "kind": "grammar",
+     "field": "post_quick_threads",
+     "text": "ويعمل على حجب",
+     "why": "The nearest preceding subject is «الفحص الأولي», so «ويعمل» (and the following «ويطلب») reads as if the check is blocking access and asking users. The subject must be restated as the team. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "ويعمل الفريق على حجب"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-27T09:12:20Z",
+   "by": "copy-acb0",
+   "hash_read": "1ac707efeadd491849c428281b9a4685f0198461c94a7243b109a512cbdc3da5",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-27T09:21:42Z",
+   "by": "copyedit-helper-1",
+   "hash_read": "d74dcc64873ef851cb9c5fb6d32f0e9094907aa6027ca3361b9a485d6c6b944e",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-27T09:28:51Z",
+   "by": "copyedit-helper-2",
+   "hash_read": "a8ff15b6c719da0b4792190009bcf818d6052a0bc53a4abbcea18c9f08ca24eb",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-a8ff15b6c719",
+  "hash": "a8ff15b6c719da0b4792190009bcf818d6052a0bc53a4abbcea18c9f08ca24eb",
+  "at": "2026-12-27T09:28:51Z",
+  "by": "copyedit-helper-2",
+  "round": 4
+ }
+}

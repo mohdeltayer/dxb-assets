@@ -1,0 +1,95 @@
+{
+ "name": "switch-2-top-five-sellers-r2-direct",
+ "out": "cards/2026-12/switch-2-top-five-sellers-r2-direct-reel-v2.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "pace",
+   "detail": "pace: nothing changes for 4.3 s at 0.0, 5.1 s at 4.5, 4.7 s at 9.8, 5.9 s at 14.8, 5.3 s at 21.0, 4.1 s at 26.5, 4.1 s at 30.8, 4.5 s at 35.1 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
+  },
+  {
+   "stage": "lifeless",
+   "detail": "lifeless score 69.2 (still_share 0.857, longest still 5.6 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "text",
+   "slot": "line 2",
+   "step": "a",
+   "why": "3.3 s of 4.6 s: shot 1 lengthened by 1.36 s"
+  },
+  {
+   "kind": "text",
+   "slot": "line 3",
+   "step": "a",
+   "why": "3.3 s of 4.2 s: shot 2 lengthened by 1.0 s"
+  },
+  {
+   "kind": "text",
+   "slot": "line 4",
+   "step": "a",
+   "why": "3.5 s of 5.8 s: shot 3 lengthened by 2.38 s"
+  },
+  {
+   "kind": "text",
+   "slot": "line 5",
+   "step": "a",
+   "why": "3.5 s of 5.2 s: shot 4 lengthened by 1.8 s"
+  },
+  {
+   "kind": "text",
+   "slot": "line 6",
+   "step": "a",
+   "why": "3.6 s of 4.0 s: shot 5 lengthened by 0.55 s"
+  }
+ ],
+ "job_to_pass_min": 4.9,
+ "at": "2026-12-28T08:38:27Z",
+ "findings": [],
+ "notes": [
+  "length 39.7 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "pace: nothing changes for 4.3 s at 0.0, 5.1 s at 4.5, 4.7 s at 9.8, 5.9 s at 14.8, 5.3 s at 21.0, 4.1 s at 26.5, 4.1 s at 30.8, 4.5 s at 35.1 (change every 4 s)",
+  "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
+  "render_job: lifeless: {\"score\": 69.2, \"still_share\": 0.857, \"longest_still\": 5.6, \"cuts_per_10s\": 1.43, \"held_under_text\": 0.057, \"secs\": 42.1, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}",
+  "estimate: headline: 27 characters on one line with a Latin name: about 22 fit; cut or rebreak (estimate; the server font check is final)"
+ ],
+ "autofixed": [],
+ "job_sha": "3d6602b55a1d8071848c2ee0df9e01996ac360ac",
+ "dispatches": 3,
+ "source_summary": {
+  "min_height": null,
+  "max_zoom": 1.78,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": null,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/switch-2-top-five-sellers-r2-direct-look-1.jpg",
+  "cards/2026-12/switch-2-top-five-sellers-r2-direct-look-2.jpg",
+  "cards/2026-12/switch-2-top-five-sellers-r2-direct-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:digest (five games on official stills, no trailer sound (list of games, our bed))",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "pass",
+   "what": ""
+  }
+ },
+ "job_path": "jobs/done/switch-2-top-five-sellers-r2-direct.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.13,
+  "fetch": 0.03,
+  "shots": 0.01,
+  "checks": 0.04,
+  "render": 3.31,
+  "after": 0.29,
+  "upload": 0.07,
+  "job": 3.68
+ }
+}

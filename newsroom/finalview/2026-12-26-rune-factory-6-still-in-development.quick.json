@@ -1,0 +1,67 @@
+{
+ "story": "2026-12-26-rune-factory-6-still-in-development.quick",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-26T09:12:56Z",
+   "by": "helper-fv-rf",
+   "file": "cards/quick/2026-12/2026-12-26-rune-factory-6-still-in-development.jpg",
+   "sha": "c4c960de8a1fce518e7468ec449f6f6ba03a24c29754297392ea9d9b069c0f62",
+   "cap_hash": "040a6bcb282acb2ba1b0a4bba7a94bc0e1953ff1b76b13564d8ae931a4e53a12",
+   "believes": [
+    "Rune Factory 6 is still in development, the team asks players to wait a bit longer, and development is going well",
+    "Events for the series' 20th anniversary are planned",
+    "The artwork shown is from Rune Factory 6"
+   ],
+   "faults": [
+    {
+     "kind": "wrong_game",
+     "severity": "blocking",
+     "where": "frame 0s",
+     "text": "Key art of two sword-wielding characters with a white dragon and a blue-black dragon in a Japanese style; it appears to be Rune Factory: Guardians of Azuma art. Nothing on the image names it.",
+     "why": "The news is about Rune Factory 6, so a first-time viewer would take this for RF6 art. The source shows no RF6 art and names Guardians of Azuma (龍の国) only as Fujii's producer credit. The identification is by visual recognition; the packet and source do not label the image.",
+     "owner": "assets"
+    }
+   ],
+   "notes": [],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-26T09:14:57Z",
+   "by": "helper-fv-rf3",
+   "file": "cards/quick/2026-12/2026-12-26-rune-factory-6-still-in-development.jpg",
+   "sha": "7cfd742f5906dc1fd45058de79dcb03c24b06d65b03bdff78f884c26d4aaaab0",
+   "cap_hash": "040a6bcb282acb2ba1b0a4bba7a94bc0e1953ff1b76b13564d8ae931a4e53a12",
+   "believes": [
+    "Rune Factory 6 is still in development and its team asks players to wait a little longer",
+    "Events for the series' 20th anniversary are planned"
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "attribution",
+     "severity": "minor",
+     "where": "frame 0s",
+     "text": "المصدر: مارفيلوس (Marvelous)",
+     "why": "The news comes from Famitsu (Marvelous staff answering its survey). The bar names Marvelous, which fits as the art's owner but can read as the news source."
+    },
+    {
+     "kind": "name",
+     "severity": "minor",
+     "where": "x",
+     "text": "شيرو مايكاوا، مدير السلسلة",
+     "why": "The source calls him the series' chief director (チーフディレクター). «المخرج الرئيسي للسلسلة» would be closer. The same wording is in the Threads caption."
+    }
+   ],
+   "result": "approved"
+  }
+ ],
+ "approval": {
+  "id": "fv-7cfd742f59-040a6b",
+  "sha": "7cfd742f5906dc1fd45058de79dcb03c24b06d65b03bdff78f884c26d4aaaab0",
+  "cap_hash": "040a6bcb282acb2ba1b0a4bba7a94bc0e1953ff1b76b13564d8ae931a4e53a12",
+  "file": "cards/quick/2026-12/2026-12-26-rune-factory-6-still-in-development.jpg",
+  "at": "2026-12-26T09:14:57Z",
+  "by": "helper-fv-rf3"
+ }
+}

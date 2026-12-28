@@ -1,0 +1,62 @@
+{
+ "story": "2026-12-26-goldeneye-007-design-documents-vghf",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-26T23:12:25Z",
+   "by": "copy-reader-sonnet",
+   "hash_read": "fe0be66b98c7ac9f4d006866e6246abf9e1cad025c7f71a5bde4f5e243e95531",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-27T00:27:38Z",
+   "by": "ad1474d0c3b387b98",
+   "hash_read": "eb162d7511e5195129e719955fca2a0c4c1943c63caf2780351d99de1dd2168d",
+   "claims": 10,
+   "mechanical_fixed": [
+    {
+     "field": "line2",
+     "from": "ويبدو أنه قلق",
+     "to": "ويبدو أنه كان قلقًا"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "grammar",
+     "field": "spoken",
+     "text": "ويبدو أنه قلق",
+     "why": "Tense: the worry belongs to the 1995 development period, but after «يبدو» the phrase «أنه قلق» reads as a present state (Rare seems worried now that Sega will sue). The source says «they were apparently worried». (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "ويبدو أنه كان قلقًا"
+    },
+    {
+     "kind": "grammar",
+     "field": "post_instagram",
+     "text": "ويبدو أنه قلق",
+     "why": "Tense: the worry belongs to the 1995 development period, but after «يبدو» the phrase «أنه قلق» reads as a present state (Rare seems worried now that Sega will sue). The source says «they were apparently worried». (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "ويبدو أنه كان قلقًا"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-27T00:28:21Z",
+   "by": "aa4c85035916d9e65",
+   "hash_read": "eb162d7511e5195129e719955fca2a0c4c1943c63caf2780351d99de1dd2168d",
+   "claims": 11,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "interview",
+ "approval": {
+  "id": "ce-eb162d7511e5",
+  "hash": "eb162d7511e5195129e719955fca2a0c4c1943c63caf2780351d99de1dd2168d",
+  "at": "2026-12-27T00:28:21Z",
+  "by": "aa4c85035916d9e65",
+  "round": 3
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "story": "2026-12-27-nikke-pc-launcher-unmanaged-domain.story",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-27T09:13:48Z",
+   "by": "view-a8ae",
+   "file": "cards/story/2026-12/2026-12-27-nikke-pc-launcher-unmanaged-domain.jpg",
+   "sha": "afbd26d0b681c54610bffb6a2460ef66650f40d3ce028a3f2256d77510242b8e",
+   "cap_hash": "0519cf8cfd0c54cdcef83e2ec79ed4786e416c604b4c5b42d6b32326c8ad4a41",
+   "believes": [
+    "There is a security warning for players of NIKKE on PC.",
+    "A domain is outside the team's management, and no tampering has been detected so far.",
+    "The source of this news is Google Play."
+   ],
+   "faults": [
+    {
+     "kind": "attribution",
+     "severity": "blocking",
+     "where": "cover",
+     "text": "المصدر: Google Play",
+     "why": "The source text is the NIKKE operations team's statement as reported by Denfaminicogamer and Dengeki Online; Google Play appears nowhere in it. A viewer would believe Google Play is the source of this security warning. If the line is meant as an image credit, it is worded as the news source.",
+     "owner": "copy_edit"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "cover",
+     "text": "نطاق خارج إدارة الفريق",
+     "why": "It does not say that the domain is one used by some features of the PC launcher, so the point is vague. It does not contradict the source."
+    },
+    {
+     "kind": "label",
+     "severity": "minor",
+     "where": "cover",
+     "text": "تقرير (amber)",
+     "why": "The company itself confirmed this, per the statement quoted by both outlets, so «رسمي» would also fit. The colour is less sure than the source, not surer."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-27T09:15:04Z",
+   "by": "view-a03b",
+   "file": "cards/story/2026-12/2026-12-27-nikke-pc-launcher-unmanaged-domain.jpg",
+   "sha": "459d6706c68f124340ec3988793f93a1677b40b17fdca169afd58fec1798b167",
+   "cap_hash": "0519cf8cfd0c54cdcef83e2ec79ed4786e416c604b4c5b42d6b32326c8ad4a41",
+   "believes": [
+    "هناك تنبيه أمني يخص لاعبي NIKKE على PC: نطاق خارج إدارة الفريق، ولم يُرصد عبث حتى الآن",
+    "الخبر منقول عن Denfaminico Gamer (تقرير)"
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "frame 0s",
+     "text": "نطاق خارج إدارة الفريق",
+     "why": "لا يذكر أنه نطاق يستخدمه برنامج تشغيل نسخة PC، لكن العنوان يحدد لاعبي PC ولا يضيف ادعاءً غير مدعوم."
+    }
+   ],
+   "result": "approved"
+  }
+ ],
+ "approval": {
+  "id": "fv-459d6706c6-0519cf",
+  "sha": "459d6706c68f124340ec3988793f93a1677b40b17fdca169afd58fec1798b167",
+  "cap_hash": "0519cf8cfd0c54cdcef83e2ec79ed4786e416c604b4c5b42d6b32326c8ad4a41",
+  "file": "cards/story/2026-12/2026-12-27-nikke-pc-launcher-unmanaged-domain.jpg",
+  "at": "2026-12-27T09:15:04Z",
+  "by": "view-a03b"
+ }
+}

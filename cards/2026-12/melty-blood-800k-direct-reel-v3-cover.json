@@ -1,0 +1,22 @@
+{
+ "name": "melty-blood-800k-direct-cover",
+ "old_rung": "picture",
+ "new_rung": "picture",
+ "kept": false,
+ "record": {
+  "cover_source": "hook-first (key art (kept): art-2ed4cbfaaccc.jpg)",
+  "cover_rung": "hook-first: official art",
+  "cover_art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1372280/library_hero_2x.jpg?t=1795762576",
+  "cover_rule4": "hook-first checks: no subject read"
+ },
+ "stations": {
+  "picture": {
+   "result": "pass",
+   "what": "cover only: old picture, new picture; hook-first: official art https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1372280/library_hero_2x.jpg?t=1795762576; "
+  },
+  "final": {
+   "result": "pass",
+   "what": "decode clean; 23.93 s (was 23.93 s, old cover 2.53 s)"
+  }
+ }
+}

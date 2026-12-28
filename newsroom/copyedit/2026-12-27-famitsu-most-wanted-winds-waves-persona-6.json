@@ -1,0 +1,57 @@
+{
+ "story": "2026-12-27-famitsu-most-wanted-winds-waves-persona-6",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-27T06:10:38Z",
+   "by": "copy-helper-a6b9",
+   "hash_read": "e222656f10392200da5cd7cf272fb710a548ce98eb56a01d49eba0cd16807109",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-27T06:19:35Z",
+   "by": "cr-reader-1",
+   "hash_read": "fcf5ccf12244eab62a2a48127f7666cb6502438e5d60e0e277cde4c8514c4d7a",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "attribution",
+     "field": "hook_first_line",
+     "text": "تتصدر Pokémon بعدد 784",
+     "why": "Read with hook_first_block «الأكثر انتظارًا», the opening (also the profile-grid picture) presents Pokémon as the most anticipated game in general. It never says this is Famitsu's reader poll, and 784 has no unit or owner. The source supports only the ranking among Famitsu readers."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-27T06:20:03Z",
+   "by": "cr-reader-2",
+   "hash_read": "fcf5ccf12244eab62a2a48127f7666cb6502438e5d60e0e277cde4c8514c4d7a",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-27T06:29:27Z",
+   "by": "cr-reader-3",
+   "hash_read": "6b401bd349a83c532781cb7acde4d7c99098de0fadfb0c47f09f43604210fef7",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-6b401bd349a8",
+  "hash": "6b401bd349a83c532781cb7acde4d7c99098de0fadfb0c47f09f43604210fef7",
+  "at": "2026-12-27T06:29:27Z",
+  "by": "cr-reader-3",
+  "round": 4
+ }
+}

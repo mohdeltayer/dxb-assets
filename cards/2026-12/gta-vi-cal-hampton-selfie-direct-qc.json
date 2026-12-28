@@ -1,0 +1,78 @@
+{
+ "name": "gta-vi-cal-hampton-selfie-direct",
+ "out": "cards/2026-12/gta-vi-cal-hampton-selfie-direct-reel-v2.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "layout: showcase needs its reason (showcase_reason, five words or more) naming one of the two cases: the trailer itself is the news (\"the news is the trailer: Rockstar's Trailer 3\"), or the source fails the quality gate enlarged and no better copy exists (\"720p only: IGN, publisher site, Steam checked\"); never a bare true"
+  },
+  {
+   "stage": "showcase",
+   "detail": "showcase needs its reason (showcase_reason, five words or more) naming one of the two cases: the trailer itself is the news (\"the news is the trailer: Rockstar's Trailer 3\"), or the source fails the quality gate enlarged and no better copy exists (\"720p only: IGN, publisher site, Steam checked\"); never a bare true; the server named the reason itself: the source fails the quality gate in a full-frame crop (picture ladder step b, set by the server)"
+  },
+  {
+   "stage": "pace",
+   "detail": "pace: nothing changes for 4.4 s at 12.0 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
+  },
+  {
+   "stage": "lifeless",
+   "detail": "lifeless score 63.7 (still_share 0.766, longest still 3.8 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "text",
+   "slot": "line 2",
+   "step": "a",
+   "why": "3.5 s of 3.9 s: shot 3 lengthened by 0.41 s"
+  }
+ ],
+ "job_to_pass_min": 3.0,
+ "at": "2026-12-27T23:42:07Z",
+ "findings": [],
+ "notes": [
+  "length 16.4 s before the end card (target 12 to 20 s)",
+  "pace: nothing changes for 4.4 s at 12.0 (change every 4 s)",
+  "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
+  "render_job: lifeless: {\"score\": 63.7, \"still_share\": 0.766, \"longest_still\": 3.8, \"cuts_per_10s\": 0.53, \"held_under_text\": 0.106, \"secs\": 18.8, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}"
+ ],
+ "autofixed": [],
+ "job_sha": "4f6d9f12c2c4e8ef17122b743ce39bb902a40e54",
+ "dispatches": 3,
+ "source_summary": {
+  "min_height": null,
+  "max_zoom": 1.78,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": null,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/gta-vi-cal-hampton-selfie-direct-look-1.jpg",
+  "cards/2026-12/gta-vi-cal-hampton-selfie-direct-look-2.jpg",
+  "cards/2026-12/gta-vi-cal-hampton-selfie-direct-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:neon_c (stills only: our bed)",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "pass",
+   "what": ""
+  }
+ },
+ "job_path": "jobs/done/gta-vi-cal-hampton-selfie-direct.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.13,
+  "fetch": 0.01,
+  "shots": 0.01,
+  "checks": 0.1,
+  "render": 1.53,
+  "after": 0.15,
+  "upload": 0.05,
+  "job": 1.8
+ }
+}

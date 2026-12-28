@@ -1,0 +1,63 @@
+{
+ "story": "2026-12-28-switch-2-best-selling-top-five-r2",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-28T08:24:38Z",
+   "by": "ae95cab10baaaed72",
+   "hash_read": "0d9b00a4e206af19cdceaa37b82210e19f3cb338dc1be165221156d3fe53d0ed",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-28T08:33:35Z",
+   "by": "aa097847adf0064ef",
+   "hash_read": "c9ecff08fabe32970e09df554d7aa807d760b46eb24b0927cd189859d675600d",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-28T08:42:00Z",
+   "by": "a534ce7918089713f",
+   "hash_read": "5ce43afb39e1bc5ddf6eeef2380bca03fbc549c40eeb2e60d05da324d1293e7f",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "line5",
+     "text": "ومثلها Pokémon Pokopia\nخارج اليابان فقط.",
+     "why": "Nothing says that 'outside Japan only' limits the counted figure. A viewer can take it that Pokopia is sold or released only outside Japan. The source says the figure includes only units sold outside Japan, where Nintendo is the publisher."
+    },
+    {
+     "kind": "meaning",
+     "field": "spoken",
+     "text": "ومثلها Pokémon Pokopia خارج اليابان فقط.",
+     "why": "Same as line5: the limit must be tied to the figure, not to the game."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-28T08:42:30Z",
+   "by": "af0f4575e178d33fd",
+   "hash_read": "11bbbfe5bd051ae66f6d411545d01efa87260901ca0a33232fa1fbe2969fcefe",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-11bbbfe5bd05",
+  "hash": "11bbbfe5bd051ae66f6d411545d01efa87260901ca0a33232fa1fbe2969fcefe",
+  "at": "2026-12-28T08:42:30Z",
+  "by": "af0f4575e178d33fd",
+  "round": 4
+ }
+}

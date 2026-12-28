@@ -1,0 +1,26 @@
+{
+ "job": "tarkov-1-4-untar-control-direct",
+ "at": "2026-12-26T03:26:43Z",
+ "run": "51889649778",
+ "verdict": "fail",
+ "findings": [
+  {
+   "check": "render",
+   "detail": "render_job: text fit station: fallback: station error TypeError: 'float' object cannot be interpreted as an integer; the text kept as written"
+  },
+  {
+   "check": "render",
+   "detail": "autofix: text fit: text_fit: fallback: station error TypeError: 'float' object cannot be interpreted as an integer; the text kept as written"
+  },
+  {
+   "check": "render",
+   "detail": "softgate: warning: {\"stage\": \"reading fix\", \"detail\": \"TypeError: list indices must be integers or slices, not float\"}"
+  },
+  {
+   "check": "render",
+   "detail": "TypeError: list indices must be integers or slices, not float"
+  }
+ ],
+ "quick_only": false,
+ "reason": "render_job: text fit station: fallback: station error TypeError: 'float' object cannot be interpreted as an integer; the text kept as written; autofix: text fit: text_fit: fallback: station error TypeError: 'float' object cannot be interpreted as an integer; the text kept as written; softgate: warning: {\"stage\": \"reading fix\", \"detail\": \"TypeError: list indices must be integers or slices, not floa"
+}
