@@ -18435,12 +18435,12 @@
    },
    {
     "kind": "reel",
-    "published_at": "2026-12-28T15:01:10Z"
+    "published_at": "2026-12-28T15:46:28Z"
    }
   ],
   "published_at": "2026-12-28T13:15:00Z",
   "quick_at": "2026-12-28T13:15:00Z",
-  "reel_at": "2026-12-28T15:01:10Z",
+  "reel_at": "2026-12-28T15:46:28Z",
   "since": "2026-12-28T14:10:00Z",
   "slot": "2026-12-28T14:10:00Z",
   "state": "published",
@@ -18518,13 +18518,22 @@
   "forms": {
    "reel": {
     "slot": "2026-12-28T15:30:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-28T15:30:00Z",
-  "since": "2026-12-28T15:00:29Z",
+  "note": "reel live 2026-12-28T15:31:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-28T15:46:28Z"
+   }
+  ],
+  "published_at": "2026-12-28T15:46:28Z",
+  "reel_at": "2026-12-28T15:46:28Z",
+  "since": "2026-12-28T15:31:00Z",
   "slot": "2026-12-28T15:30:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-28-persona-4-revival-kenny-omega-video": {
   "commission": "reel",
@@ -18596,13 +18605,23 @@
   "forms": {
    "reel": {
     "slot": "2026-12-28T15:00:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-28T15:00:00Z (was: building)",
-  "since": "2026-12-28T14:37:21Z",
+  "note": "reel live 2026-12-28T15:02:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-28T15:02:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-28T15:02:00Z",
+  "reel_at": "2026-12-28T15:02:00Z",
+  "since": "2026-12-28T15:02:00Z",
   "slot": "2026-12-28T15:00:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-28-pokopia-delibird-new-year-fireworks": {
   "commission": "reel",
@@ -18708,11 +18727,15 @@
    "quick": {
     "slot": "2026-12-28T19:40:00+04:00",
     "state": "scheduled"
+   },
+   "reel": {
+    "slot": "2026-12-28T16:05:00Z",
+    "state": "scheduled"
    }
   },
-  "note": "quick scheduled for 2026-12-28T19:40:00+04:00 (was: building)",
-  "since": "2026-12-28T15:14:56Z",
-  "slot": "2026-12-28T19:40:00+04:00",
+  "note": "reel scheduled for 2026-12-28T16:05:00Z",
+  "since": "2026-12-28T15:46:28Z",
+  "slot": "2026-12-28T16:05:00Z",
   "state": "scheduled"
  },
  "2026-12-28-sonic-racing-crossworlds-explainer": {
