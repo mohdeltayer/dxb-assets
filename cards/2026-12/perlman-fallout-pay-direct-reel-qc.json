@@ -1,0 +1,336 @@
+{
+ "name": "perlman-fallout-pay-direct",
+ "out": "cards/2026-12/perlman-fallout-pay-direct-reel.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "no ledger search recorded: python3 newsroom/ledger.py find <words> --record 2026-12-28-fallout-ron-perlman-narrator-pay"
+  },
+  {
+   "stage": "build gate",
+   "detail": "job: \"subject_person\" is the story file's, copied (the server reads it for qc person_shown)"
+  },
+  {
+   "stage": "inside the file",
+   "detail": "shot 3: 11.6 -> 11.5 s (file 14.80 s)"
+  },
+  {
+   "stage": "credit",
+   "detail": "credit ladder step 6 (two lines): «المصدر: GamesRadar · اللقطات من عرض Fallout: New Vegas» -> «المصدر: GamesRadar / اللقطات: عرض Fallout: New Vegas» at 40 px"
+  },
+  {
+   "stage": "length",
+   "detail": "length 11.6 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them; under 12 s fails: add a beat of footage"
+  }
+ ],
+ "ladder": [],
+ "job_to_pass_min": 4.4,
+ "at": "2026-12-28T17:34:42Z",
+ "findings": [],
+ "notes": [
+  "length 11.6 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
+  "render_job: lifeless: {\"score\": 13.9, \"still_share\": 0.021, \"longest_still\": 0.1, \"cuts_per_10s\": 0.71, \"held_under_text\": 0.121, \"secs\": 14.0, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}",
+  "estimate: headline: 31 characters on one line with a Latin name: about 22 fit; cut or rebreak (estimate; the server font check is final)"
+ ],
+ "autofixed": [
+  {
+   "where": "person",
+   "rule": "person",
+   "what": "kept: the plate names a person the story names; plate = photo + name + role",
+   "before": "[[\"perlman-cover.jpg\", \"رون بيرلمان (Ron Perlman)\", \"صوت الراوي في Fallout\", 0.0, 3.5, {\"focus\": [0.5, 0.35], \"credit\": \"الصورة: John Manard، ويكيميديا كومنز، CC BY-SA 4.0\"}]]",
+   "after": "[[\"perlman-cover.jpg\", \"رون بيرلمان (Ron Perlman)\", \"صوت الراوي في Fallout\", 0.0, 3.5, {\"focus\": [0.5, 0.35], \"credit\": \"الصورة: John Manard، ويكيميديا كومنز، CC BY-SA 4.0\"}]]"
+  }
+ ],
+ "job_sha": "18afb97c37a80c0e8d083ff84d1cc64874599e99",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 720,
+  "max_zoom": 0.84,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": 2.67,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/perlman-fallout-pay-direct-reel-look-1.jpg",
+  "cards/2026-12/perlman-fallout-pay-direct-reel-look-2.jpg",
+  "cards/2026-12/perlman-fallout-pay-direct-reel-look-3.jpg"
+ ],
+ "person_shown": true,
+ "sound": "bed:rec_calm (an interview remark, not a trailer; our bed)",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "pass",
+   "what": ""
+  }
+ },
+ "job_path": "jobs/done/perlman-fallout-pay-direct.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.1,
+  "fetch": 0.03,
+  "shots": 0.17,
+  "checks": 0.76,
+  "render": 1.87,
+  "after": 0.39,
+  "job": 3.23
+ },
+ "job_after_autofix": {
+  "story_class": "news",
+  "built_by": "production-2",
+  "render_lane": "server",
+  "theme": "spectacle",
+  "style": "lines",
+  "template": "trailer",
+  "skin": "house",
+  "cut": false,
+  "track": "bed",
+  "layout": "showcase",
+  "showcase_bg": "blur",
+  "showcase_fit": "full",
+  "showcase_rows": 3,
+  "head_size": 76,
+  "story_blocks": true,
+  "max_zoom": 2.0,
+  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+  "kind_news": "interview",
+  "name": "perlman-fallout-pay-direct",
+  "story": "2026-12-28-fallout-ron-perlman-narrator-pay",
+  "out": "cards/2026-12/perlman-fallout-pay-direct-reel.mp4",
+  "spoken": "صوت الممثل Ron Perlman يروي عالم Fallout منذ اللعبة الأولى. ويقول إن المطوّرين حرصوا على ألا يزيدوا أجره أبدًا.",
+  "headline": "راوي Fallout: أعطوني أول مرة 40\nدولارًا وشطيرة",
+  "label": "حوار",
+  "chip": "حوار",
+  "certainty": "reported",
+  "game": "Fallout",
+  "game_short": "Fallout",
+  "game_key": "fallout",
+  "game_aliases": [
+   "Fallout",
+   "Fallout: New Vegas"
+  ],
+  "genre": [
+   "rpg"
+  ],
+  "texts": {
+   "instagram": "حوار: أجر رون بيرلمان (Ron Perlman) في Fallout الأولى\n\nيقول الممثل، وهو صوت الراوي في السلسلة، إنهم أعطوه 40 دولارًا وشطيرة حين استعانوا به للعبة الأولى، وإنهم كانوا حريصين على ألا يزيدوا المبلغ أبدًا. جاء ذلك في بودكاست Dropping Names.\n\nالمصدر: موقع GamesRadar\nالصورة: John Manard / WikiPortraits (CC BY-SA 4.0)\n\n#ألعاب #أخبار_الألعاب #Fallout",
+   "x": "حوار: بكم سجّل رون بيرلمان (Ron Perlman) صوته للعبة Fallout الأولى؟ يقول الممثل إنهم أعطوه 40 دولارًا وشطيرة، بحسب GamesRadar.",
+   "threads": "حوار: بكم سجّل رون بيرلمان (Ron Perlman) صوته للعبة Fallout الأولى؟ يقول الممثل إنهم أعطوه 40 دولارًا وشطيرة، بحسب GamesRadar.\n\nالمصدر: موقع GamesRadar",
+   "reel_x": "حوار: هل تعرفون صوت الراوي في Fallout؟ يقول رون بيرلمان (Ron Perlman) إن أجره عن اللعبة الأولى كان 40 دولارًا وشطيرة.",
+   "reel_threads": "حوار: هل تعرفون صوت الراوي في Fallout؟ يقول رون بيرلمان (Ron Perlman) إن أجره عن اللعبة الأولى كان 40 دولارًا وشطيرة.\n\nالمصدر: موقع GamesRadar\nالصورة: John Manard / WikiPortraits (CC BY-SA 4.0)"
+  },
+  "source": "المصدر: موقع GamesRadar",
+  "date": "2026-12-28",
+  "game_footage": false,
+  "bed_reason": "an interview remark, not a trailer; our bed",
+  "reel_check": {
+   "source read and first report noted": "yes: GamesRadar, 28 Dec",
+   "not already posted (ledger find)": "yes: quick post only, no Reel in Buffer",
+   "angle before lines": "yes",
+   "footage first, official": "yes: official Steam trailer of Fallout: New Vegas, labelled on screen",
+   "credit on every clip": "yes",
+   "sound": "our bed",
+   "names match names-ar": "yes",
+   "picture matches the lines": "yes",
+   "release verbs and house rules": "yes",
+   "no graphic content in any shot": "yes: every second of the cut clip viewed"
+  },
+  "decision_log": {
+   "new": "Perlman says he got 40 dollars and a sandwich for the first Fallout",
+   "cover": "(d) a licensed photo of the person: John Manard / WikiPortraits, CC BY-SA 4.0, Wikimedia Commons",
+   "beats": "his voice in the series, the fee never rising"
+  },
+  "footage": [
+   {
+    "file": "perlman-nv-clip.mp4",
+    "repo": "live/2026-12-28/perlman-nv-clip.mp4",
+    "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/fb9ab1c200ad3fcc4dc6b4d867353d282052a5db/live/2026-12-28/perlman-nv-clip.mp4",
+    "seconds": 14.8,
+    "start": 0,
+    "own_trailer": true,
+    "exact_game_ok": true,
+    "game": "Fallout: New Vegas",
+    "note": "cut from the official Steam trailer of Fallout: New Vegas, no combat"
+   },
+   {
+    "file": "perlman-cover.jpg",
+    "repo": "live/2026-12-28/perlman-cover.jpg",
+    "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/fb9ab1c200ad3fcc4dc6b4d867353d282052a5db/live/2026-12-28/perlman-cover.jpg",
+    "kind": "photo",
+    "subject": true,
+    "exact_game_ok": true,
+    "game": "Fallout",
+    "credit": "John Manard / WikiPortraits (CC BY-SA 4.0)",
+    "note": "photo of Ron Perlman, Wikimedia Commons, CC BY-SA 4.0"
+   }
+  ],
+  "shots": [
+   [
+    "perlman-nv-clip.mp4",
+    2.0,
+    3.2,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "perlman-nv-clip.mp4",
+    5.2,
+    3.2,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "perlman-nv-clip.mp4",
+    8.4,
+    3.2,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "perlman-nv-clip.mp4",
+    11.6,
+    3.2,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ]
+  ],
+  "lines": [
+   [
+    0,
+    3,
+    [
+     [
+      "صوت الممثل Ron Perlman\nيروي عالم Fallout منذ اللعبة الأولى.\nويقول إن المطوّرين حرصوا على ألا يزيدوا أجره أبدًا.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    3,
+    "المصدر: GamesRadar · اللقطات من عرض Fallout: New Vegas",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ],
+  "hook": "أجر Fallout الأولى\nكان 40 دولارًا",
+  "hook_short": "أجر Fallout الأولى\nكان 40 دولارًا",
+  "opener_hook": "أجر Fallout الأولى\nكان 40 دولارًا",
+  "hook_first": {
+   "block": "أجره 40 دولارًا",
+   "line": "وشطيرة في Fallout الأولى"
+  },
+  "opener": {
+   "auto": true,
+   "cover_fixed": true,
+   "cover_at": [
+    [
+     "perlman-cover.jpg",
+     0
+    ]
+   ]
+  },
+  "cut_ok": [
+   [
+    "perlman-nv-clip.mp4",
+    2.0,
+    "one official trailer, one stretch"
+   ],
+   [
+    "perlman-nv-clip.mp4",
+    5.2,
+    "one official trailer, one stretch"
+   ],
+   [
+    "perlman-nv-clip.mp4",
+    8.4,
+    "one official trailer, one stretch"
+   ],
+   [
+    "perlman-nv-clip.mp4",
+    11.6,
+    "one official trailer, one stretch"
+   ]
+  ],
+  "text_fit": {
+   "fitted": true,
+   "result": "fixed"
+  },
+  "stations": {
+   "text_fit": {
+    "result": "pass",
+    "at": "2026-12-28T17:31:21Z"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "fixed",
+    "at": "2026-12-28T17:27:01Z",
+    "what": "lines 1-2: reading time: two whole clauses share one line",
+    "station": "text_fit"
+   },
+   {
+    "result": "pass",
+    "at": "2026-12-28T17:29:26Z",
+    "station": "text_fit"
+   },
+   {
+    "result": "pass",
+    "at": "2026-12-28T17:31:21Z",
+    "station": "text_fit"
+   }
+  ],
+  "names_to_review": [
+   "Ron Perlman"
+  ],
+  "person": [
+   [
+    "perlman-cover.jpg",
+    "رون بيرلمان (Ron Perlman)",
+    "صوت الراوي في Fallout",
+    0.0,
+    3.5,
+    {
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "credit": "الصورة: John Manard، ويكيميديا كومنز، CC BY-SA 4.0"
+    }
+   ]
+  ],
+  "person_fix": [
+   "kept: the plate names a person the story names; plate = photo + name + role"
+  ],
+  "rerender": {
+   "reason": "job format: shots need four values",
+   "note": "third dispatch; the first was cancelled by the desk before rendering"
+  }
+ }
+}
