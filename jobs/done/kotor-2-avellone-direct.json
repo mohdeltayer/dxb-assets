@@ -52,12 +52,12 @@
    "exact_game_ok": true
   },
   {
-   "file": "k2-cover.jpg",
-   "repo": "live/2026-12-28/k2-cover.jpg",
-   "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/8d171adca60f8738d698287fe89f9998164b6d8c/live/2026-12-28/k2-cover.jpg",
+   "file": "k2-cover-tall.jpg",
+   "repo": "live/2026-12-28/k2-cover-tall.jpg",
+   "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/493c687cf9b1b7a8975cbc83d45df6241179c798/live/2026-12-28/k2-cover-tall.jpg",
    "kind": "keyart",
    "subject": true,
-   "note": "the game's official Steam library art: Darth Nihilus mask whole and lit",
+   "note": "the official Steam library art on a tall canvas, plain dark ground above",
    "game": "Star Wars: Knights of the Old Republic II",
    "exact_game_ok": true
   }
@@ -134,7 +134,7 @@
     [
      "قاد تصميم اللعبة المصمم\nكريس أفيلون (Chris Avellone)\nفي استوديو Obsidian.",
      {
-      "size": 40
+      "size": 44
      }
     ]
    ]
@@ -144,7 +144,7 @@
    5,
    [
     [
-     "يروي أفيلون أن التسويق\nفي لوكاس LucasArts احتفل بأرباحها،\nلكنه لم يرها انتصارًا.",
+     "يروي أفيلون أن مسؤولي التسويق في LucasArts\nاحتفلوا بأرباحها، لكنه لم يرها انتصارًا.",
      {
       "size": 40
      }
@@ -152,7 +152,7 @@
    ]
   ]
  ],
- "spoken": "قاد تصميم اللعبة المصمم Chris Avellone في استوديو Obsidian. يروي أفيلون أن التسويق في لوكاس LucasArts احتفل بأرباحها، لكنه لم يرها انتصارًا.",
+ "spoken": "قاد تصميم اللعبة المصمم Chris Avellone في استوديو Obsidian. يروي أفيلون أن مسؤولي التسويق في LucasArts احتفلوا بأرباحها، لكنه لم يرها انتصارًا.",
  "credits": [
   [
    0,
@@ -169,14 +169,14 @@
   "cover_fixed": true,
   "cover_at": [
    [
-    "k2-cover.jpg",
+    "k2-cover-tall.jpg",
     0
    ]
   ]
  },
  "cover_at": [
   [
-   "k2-cover.jpg",
+   "k2-cover-tall.jpg",
    0
   ]
  ],
@@ -189,7 +189,7 @@
  },
  "bed_reason": "an interview remark, not a trailer; our bed",
  "game_footage": false,
- "out": "cards/2026-12/kotor-2-avellone-direct-reel.mp4",
+ "out": "cards/2026-12/kotor-2-avellone-direct-reel-v2.mp4",
  "decision_log": {
   "new": "the lead designer says KOTOR 2's money was not a victory",
   "cover": "(d) the game's official Steam library art: Darth Nihilus, whole and lit",
@@ -214,74 +214,32 @@
   "reel_x": "حوار: هل تحبون KOTOR 2؟ مصممها الرئيسي كريس أفيلون (Chris Avellone) لا يعدّ ما ربحته انتصارًا، لأنها صدرت منتجًا غير مكتمل، بحسب GamesRadar.",
   "reel_threads": "حوار: هل تحبون KOTOR 2؟ مصممها الرئيسي كريس أفيلون (Chris Avellone) لا يعدّ ما ربحته انتصارًا، لأنها صدرت منتجًا غير مكتمل، بحسب GamesRadar.\n\nالمصدر: موقع GamesRadar"
  },
+ "jingle": "rec_calm",
+ "sound": "rec_calm",
+ "rerender": {
+  "reason": "a screen line broke the publisher's name and the cover cut the game's title",
+  "note": "second dispatch"
+ },
  "text_fit": {
   "fitted": true,
-  "result": "fixed"
+  "result": "fallback"
  },
  "stations": {
   "text_fit": {
-   "result": "fixed",
-   "at": "2026-12-28T20:22:30Z",
-   "what": "lines 1-2: re-broken at whole clauses; lines 1-2: a long clause re-broken at a phrase boundary; lines 1-2: reading time: two whole clauses share one line; lines 1-2: reading time: a line is still short of its shots; the render lengthens the"
-  },
-  "sound": {
-   "result": "pass",
-   "at": "2026-12-28T20:22:32Z"
-  },
-  "assets": {
-   "result": "pass",
-   "at": "2026-12-28T20:22:32Z"
+   "result": "fallback",
+   "at": "2026-12-28T20:32:16Z",
+   "what": "lines 1-2: re-broken at whole clauses; lines 1-2: fallback: the clause whole on 3 rows at 44 px; lines 1-2: reading time: a line is still short of its shots; the render lengthens the shot under it"
   }
  },
  "stations_log": [
   {
-   "result": "fixed",
-   "at": "2026-12-28T20:22:30Z",
-   "what": "lines 1-2: re-broken at whole clauses; lines 1-2: a long clause re-broken at a phrase boundary; lines 1-2: reading time: two whole clauses share one line; lines 1-2: reading time: a line is still short of its shots; the render lengthens the",
+   "result": "fallback",
+   "at": "2026-12-28T20:32:16Z",
+   "what": "lines 1-2: re-broken at whole clauses; lines 1-2: fallback: the clause whole on 3 rows at 44 px; lines 1-2: reading time: a line is still short of its shots; the render lengthens the shot under it",
    "station": "text_fit"
-  },
-  {
-   "result": "pass",
-   "at": "2026-12-28T20:22:32Z",
-   "station": "sound"
-  },
-  {
-   "result": "pass",
-   "at": "2026-12-28T20:22:32Z",
-   "station": "assets"
   }
  ],
  "names_to_review": [
-  "Chris Avellone",
-  "Obsidian",
-  "LucasArts"
- ],
- "jingle": "rec_calm",
- "sound": "rec_calm",
- "sound_station": [
-  {
-   "result": "pass",
-   "what": ""
-  }
- ],
- "distinct_pictures": 0,
- "freshness": {
-  "assets": [
-   {
-    "file": "k2-clip.mp4",
-    "kind": "video",
-    "date": null,
-    "how": "unknown"
-   },
-   {
-    "file": "k2-cover.jpg",
-    "kind": "keyart",
-    "date": null,
-    "how": "unknown"
-   }
-  ],
-  "latest_release": null,
-  "actions": [],
-  "secs": 1.9
- }
+  "Chris Avellone"
+ ]
 }
