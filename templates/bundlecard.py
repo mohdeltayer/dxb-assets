@@ -96,10 +96,11 @@ def fact_rows(d, text):
 
 
 # The line for who made the game (samples, card adv-20261229-to-p1-bundle-card-developer-line-samples): the picture's height,
-# the name, news and description rows below it, the maker's row, and its sizes. No maker, or one that fits no size: today's card.
-MAKER = {'A': (PIC, (114, 210), (276,), None, 330, (44, 42, 40)),              # last row, the picture untouched, rows closer
+# the name, news and description rows below it, the maker's row, and its sizes. No maker, or one that fits no size:
+# today's card; in B its three rows share the taller text part, so the pictures of one post keep one height.
+MAKER = {'A': (PIC, (98, 194), (273,), None, 329, (44, 42, 40)),              # last row, the picture untouched, rows closer
          'B': (PIC - 56, (114, 218), (306,), (284, 338), (372, 394), (48, 46, 44)),   # last row, larger, the picture 56 px shorter
-         'C': (PIC, (114, 258), (322,), None, 172, (44, 42, 40))}              # right under the game's name
+         'C': (PIC, (98, 242), (323,), None, 154, (44, 42, 40))}              # right under the game's name
 
 
 def maker_row(d, c, facts):
@@ -173,8 +174,9 @@ def build(c, out):
         if not SC.ARABIC_START.match(r):
             bad.append(f'row opens on Latin: {r}')
     mk = maker_row(d, c, len(frows))
-    ph = mk[0][0] if mk else PIC
-    heads, one, two = (mk[0][1], mk[0][2], mk[0][3]) if mk else ((114, 218), (306,), (284, 338))
+    ph = mk[0][0] if mk else MAKER.get(c.get('maker_style') or '', (PIC,))[0]
+    heads, one, two = (mk[0][1], mk[0][2], mk[0][3]) if mk else ((114, 218), (306,), (284, 338)) if ph == PIC else \
+        ((126, 236), (334,), (312, 368))
     fx, fy = c.get('focus') or (0.5, 0.5)
     whole = no_bars(QM.fetch(c['image']).convert('RGB'))
     pic, scale = cover(whole, W, ph, fx, fy, c.get('zoom') or 1)
