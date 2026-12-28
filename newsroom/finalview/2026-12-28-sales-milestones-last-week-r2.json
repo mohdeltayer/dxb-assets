@@ -1,0 +1,115 @@
+{
+ "story": "2026-12-28-sales-milestones-last-week-r2",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-28T02:41:33Z",
+   "by": "sonnet-viewer-sales",
+   "file": "cards/2026-12/sales-milestones-last-week-r2-direct-reel-v1.mp4",
+   "sha": "58c765ae5de5da9c48f70e5dad745848fb3186baef7fcc4131e6828cd1886143",
+   "cap_hash": "1fde76b6950d045e241b8153e9be3aee2baf9480c0d2c0f36c6a38d3b07de6b0",
+   "believes": [
+    "Sales or shipment figures for five games were announced last week.",
+    "Persona 3 Reload passed 4 million copies, the highest of the five.",
+    "Moon Sweepers reached 2 million copies.",
+    "Mortal Shell II passed 1 million copies.",
+    "Story of Seasons: Grand Bazaar (shown as Grand Bazaar) passed 1 million units, shipments plus digital sales.",
+    "Melty Blood: Type Lumina (shown as TYPE LUMINA) passed 800 thousand units, shipments plus digital sales."
+   ],
+   "faults": [
+    {
+     "kind": "cover_not_full",
+     "where": "cover",
+     "text": "headline crosses the picture edge at 0.1 s",
+     "why": "the cover must be one picture full screen (cover_one_pattern): the cover station rebuilds it; the viewer cannot clear this (not cleared by the viewer)",
+     "owner": "cover"
+    },
+    {
+     "kind": "cover_not_full",
+     "where": "cover",
+     "text": "headline crosses the picture edge at 0.9 s",
+     "why": "the cover must be one picture full screen (cover_one_pattern): the cover station rebuilds it; the viewer cannot clear this (not cleared by the viewer)",
+     "owner": "cover"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "name",
+     "severity": "minor",
+     "where": "frame 23.0s-30.5s",
+     "text": "وتخطت TYPE LUMINA 800 ألف وحدة",
+     "why": "The series name MELTY BLOOD is missing in every sampled frame (the captions have it), so a viewer may not recognise the game."
+    },
+    {
+     "kind": "name",
+     "severity": "minor",
+     "where": "frame 18.0s-20.5s",
+     "text": "Grand Bazaar",
+     "why": "STORY OF SEASONS is left off on screen; the captions give the full title."
+    },
+    {
+     "kind": "cover",
+     "severity": "minor",
+     "where": "cover",
+     "text": "Moon Sweepers astronaut under 'مبيعات 5 ألعاب / أعلاها 4 ملايين نسخة'",
+     "why": "A quick viewer could link the 4 million to the pictured game, which sold 2 million. The words 'the highest of them' limit this."
+    },
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "cover",
+     "text": "أعلاها 4 ملايين نسخة",
+     "why": "Thin grey subline over the light part of the suit has low contrast, though it can still be read."
+    },
+    {
+     "kind": "unsupported",
+     "severity": "minor",
+     "where": "frame 3.0s-10.5s, instagram",
+     "text": "أرقام أُعلنت خلال الأسبوع الماضي (Persona 3 Reload)",
+     "why": "The Famitsu text is a holiday-sale article that states the 4 million figure but gives no date for its announcement. The other four figures are dated within last week. Nothing in the source contradicts the Persona timing."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-28T02:45:42Z",
+   "by": "sonnet-viewer-sales-2",
+   "file": "cards/2026-12/sales-milestones-last-week-r2-direct-reel-v3.mp4",
+   "sha": "4f2b471aac1721849f6fe0adad83aaaea94d72774b7f2684a3b600e02ac35d57",
+   "cap_hash": "1fde76b6950d045e241b8153e9be3aee2baf9480c0d2c0f36c6a38d3b07de6b0",
+   "believes": [
+    "Sales figures for five games were announced last week, the highest being 4 million copies (Persona 3 Reload).",
+    "Persona 3 Reload passed 4 million copies and Moon Sweepers reached 2 million.",
+    "Mortal Shell II passed 1 million copies.",
+    "Story of Seasons: Grand Bazaar passed 1 million units and MELTY BLOOD: TYPE LUMINA passed 800 thousand units, both counting shipments plus digital sales.",
+    "This is an outlet report citing Famitsu, Steam and Gematsu."
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "name",
+     "severity": "minor",
+     "where": "frame 28.0s-30.5s",
+     "text": "وتخطت TYPE LUMINA 800 ألف وحدة",
+     "why": "The series name MELTY BLOOD is dropped on screen, so a viewer may not recognise the game. The captions give the full name."
+    },
+    {
+     "kind": "name",
+     "severity": "minor",
+     "where": "frame 20.5s-23.0s",
+     "text": "وتجاوزت Grand Bazaar مليون وحدة",
+     "why": "The series name STORY OF SEASONS is dropped on screen. The Instagram caption gives the full name."
+    }
+   ],
+   "result": "approved"
+  }
+ ],
+ "approval": {
+  "id": "fv-4f2b471aac-1fde76",
+  "sha": "4f2b471aac1721849f6fe0adad83aaaea94d72774b7f2684a3b600e02ac35d57",
+  "cap_hash": "1fde76b6950d045e241b8153e9be3aee2baf9480c0d2c0f36c6a38d3b07de6b0",
+  "file": "cards/2026-12/sales-milestones-last-week-r2-direct-reel-v3.mp4",
+  "at": "2026-12-28T02:45:42Z",
+  "by": "sonnet-viewer-sales-2"
+ }
+}
