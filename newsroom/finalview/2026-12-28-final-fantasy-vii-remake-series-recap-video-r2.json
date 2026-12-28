@@ -33,6 +33,45 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-28T22:56:34Z",
+   "by": "adec0ce665d51e20c",
+   "file": "cards/2026-12/ff7-recap-direct-r2-reel-v2.mp4",
+   "sha": "b8747532f62b8448b2210d4f08ad77164d15fc6535aca642df5e0b8efded8708",
+   "cap_hash": "135d0b666f0c161fdcb877a8ca41bb54791cbaf74dd78ee310fbed05beed7b72",
+   "believes": [
+    "Square Enix published a video of more than 13 minutes recapping the FINAL FANTASY VII Remake trilogy.",
+    "The final part, Revelation, releases on 8 April 2027.",
+    "The footage shown comes from the Revelation trailer on Steam, as the on-screen credit says."
+   ],
+   "faults": [
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "cover",
+     "text": "قبل Revelation يوم 8 أبريل",
+     "why": "Light grey subtitle over a pale cloud background has low contrast. It is still readable.",
+     "owner": "text_fit"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "cover",
+     "severity": "minor",
+     "where": "cover",
+     "text": "Upper third of the cover: mirrored, repeating cloud texture",
+     "why": "It looks like background padding. It does not mislead or hide any text."
+    },
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "frame 3.0s-15.5s",
+     "text": "المصدر: True Gaming / اللقطات: عرض Revelation على Steam",
+     "why": "The credit lines are small and faint, so they are easy to miss on a phone. They are legible in the frames."
+    }
+   ],
+   "result": "sent_back"
   }
  ]
 }
