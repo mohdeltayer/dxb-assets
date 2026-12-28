@@ -40,23 +40,23 @@
  "date": "2026-12-28",
  "footage": [
   {
-   "file": "torchlight-ss14-tartarus.mp4",
-   "url": "https://video.akamai.steamstatic.com/store_trailers/1974050/1005445249/509ae961e932b8db31bfcdb18edd548b2a0ad7e1/1791798853/hls_264_master.m3u8?t=1792033048",
+   "file": "torchlight-ss14-heropv.mp4",
+   "url": "https://video.akamai.steamstatic.com/store_trailers/1974050/1370587558/bdc41b546242f0421dd1c25e1bb5290ca06e4379/1791798822/hls_264_master.m3u8?t=1792033047",
    "stream": true,
-   "seconds": 68,
+   "seconds": 59,
    "start": 0,
-   "note": "official current season (Tartarus) trailer on Steam; base game, not the collaboration",
+   "note": "official current season hero trailer on Steam; base game, not the collaboration",
    "game": "Torchlight: Infinite",
    "own_trailer": true,
    "exact_game_ok": true
   },
   {
-   "file": "torchlight-ac-cover.jpg",
-   "repo": "live/2026-12-28/torchlight-ac-cover.jpg",
-   "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/46747d1efd05c567a5f698ed8d9dcbc882a21ac5/live/2026-12-28/torchlight-ac-cover.jpg",
+   "file": "torchlight-hero.jpg",
+   "repo": "live/2026-12-28/torchlight-hero.jpg",
+   "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/b268387453fbc0c2c7c33f21e567f47fbd6384f2/live/2026-12-28/torchlight-hero.jpg",
    "kind": "keyart",
    "subject": true,
-   "note": "the official collaboration art from the thumbnail of the official channel's teaser, whole logos, background extended",
+   "note": "Torchlight: Infinite's official Steam library hero art",
    "game": "Torchlight: Infinite",
    "exact_game_ok": true
   }
@@ -64,8 +64,8 @@
  "footage_source": "https://store.steampowered.com/app/1974050/",
  "shots": [
   [
-   "torchlight-ss14-tartarus.mp4",
-   1.05,
+   "torchlight-ss14-heropv.mp4",
+   12.0,
    2.6,
    [
     [
@@ -75,8 +75,8 @@
    ]
   ],
   [
-   "torchlight-ss14-tartarus.mp4",
-   4.75,
+   "torchlight-ss14-heropv.mp4",
+   22.0,
    2.6,
    [
     [
@@ -86,8 +86,8 @@
    ]
   ],
   [
-   "torchlight-ss14-tartarus.mp4",
-   16.0,
+   "torchlight-ss14-heropv.mp4",
+   25.6,
    2.6,
    [
     [
@@ -97,8 +97,8 @@
    ]
   ],
   [
-   "torchlight-ss14-tartarus.mp4",
-   36.0,
+   "torchlight-ss14-heropv.mp4",
+   33.0,
    2.8,
    [
     [
@@ -108,8 +108,8 @@
    ]
   ],
   [
-   "torchlight-ss14-tartarus.mp4",
-   42.0,
+   "torchlight-ss14-heropv.mp4",
+   37.6,
    1.4,
    [
     [
@@ -119,8 +119,8 @@
    ]
   ],
   [
-   "torchlight-ss14-tartarus.mp4",
-   47.8,
+   "torchlight-ss14-heropv.mp4",
+   43.6,
    4.0,
    [
     [
@@ -130,8 +130,8 @@
    ]
   ],
   [
-   "torchlight-ss14-tartarus.mp4",
-   2.0,
+   "torchlight-ss14-heropv.mp4",
+   16.0,
    2.0,
    [
     [
@@ -184,21 +184,21 @@
   "cover_fixed": true,
   "cover_at": [
    [
-    "torchlight-ac-cover.jpg",
+    "torchlight-hero.jpg",
     0
    ]
   ]
  },
  "cover_at": [
   [
-   "torchlight-ac-cover.jpg",
+   "torchlight-hero.jpg",
    0
   ]
  ],
  "hook": "سينضم Assassin's Creed\nإلى Torchlight: Infinite",
  "opener_hook": "سينضم Assassin's Creed\nإلى Torchlight: Infinite",
  "subject_person": false,
- "game_footage": true,
+ "game_footage": false,
  "decision_log": {
   "new": "the Assassin's Creed collaboration date, 15 January",
   "cover": "(a) the official collaboration art from the official channel's teaser, both sides whole"
@@ -228,68 +228,9 @@
   "block": "تعاون Assassin's Creed\nيوم 15 يناير",
   "line": "في Torchlight: Infinite"
  },
- "out": "cards/2026-12/torchlight-assassins-creed-collab-direct-reel-v2.mp4",
- "text_fit": {
-  "fitted": true,
-  "result": "fixed"
+ "rerender": {
+  "reason": "dark body",
+  "note": "final viewing gate: plain ground around dark footage; brighter official season trailer, texts unchanged"
  },
- "stations": {
-  "text_fit": {
-   "result": "fixed",
-   "at": "2026-12-28T10:50:43Z",
-   "what": "cover hook: no complete short form; the plain headline is the hook"
-  },
-  "sound": {
-   "result": "pass",
-   "at": "2026-12-28T10:50:45Z"
-  },
-  "assets": {
-   "result": "pass",
-   "at": "2026-12-28T10:50:45Z"
-  }
- },
- "stations_log": [
-  {
-   "result": "fixed",
-   "at": "2026-12-28T10:50:43Z",
-   "what": "cover hook: no complete short form; the plain headline is the hook",
-   "station": "text_fit"
-  },
-  {
-   "result": "pass",
-   "at": "2026-12-28T10:50:45Z",
-   "station": "sound"
-  },
-  {
-   "result": "pass",
-   "at": "2026-12-28T10:50:45Z",
-   "station": "assets"
-  }
- ],
- "sound_station": [
-  {
-   "result": "pass",
-   "what": ""
-  }
- ],
- "distinct_pictures": 0,
- "freshness": {
-  "assets": [
-   {
-    "file": "torchlight-ss14-tartarus.mp4",
-    "kind": "video",
-    "date": "2026-10-12",
-    "how": "dated url"
-   },
-   {
-    "file": "torchlight-ac-cover.jpg",
-    "kind": "keyart",
-    "date": null,
-    "how": "unknown"
-   }
-  ],
-  "latest_release": null,
-  "actions": [],
-  "secs": 0.0
- }
+ "out": "cards/2026-12/torchlight-assassins-creed-collab-direct-reel-v3.mp4"
 }
