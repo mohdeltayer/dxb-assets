@@ -1,0 +1,65 @@
+{
+ "name": "arabic-full-audio-pc-direct",
+ "out": "cards/2026-12/arabic-full-audio-pc-direct-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "spoken: 5 sentences: the paragraph is 2 to 3 sentences, each ending on a full stop"
+  },
+  {
+   "stage": "assets station",
+   "detail": "1 kept key art of another game skipped"
+  },
+  {
+   "stage": "lifeless",
+   "detail": "lifeless score 49.6 (still_share 0.834, longest still 2.7 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
+  }
+ ],
+ "ladder": [],
+ "job_to_pass_min": 3.7,
+ "at": "2026-12-28T09:27:00Z",
+ "findings": [],
+ "notes": [
+  "length 27.6 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
+  "render_job: lifeless: {\"score\": 49.6, \"still_share\": 0.834, \"longest_still\": 2.7, \"cuts_per_10s\": 3.32, \"held_under_text\": 0.056, \"secs\": 30.1, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}"
+ ],
+ "autofixed": [],
+ "job_sha": "414f108f6fbdf785fbc85473cce4a365f0cb4101",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": null,
+  "max_zoom": 8.93,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": null,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/arabic-full-audio-pc-direct-look-1.jpg",
+  "cards/2026-12/arabic-full-audio-pc-direct-look-2.jpg",
+  "cards/2026-12/arabic-full-audio-pc-direct-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:digest (five games on official stills, no trailer sound (list of games, our bed))",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "fixed",
+   "what": "1 kept key art of another game skipped"
+  }
+ },
+ "job_path": "jobs/done/arabic-full-audio-pc-direct.json",
+ "stage_minutes": {
+  "queue": 0.02,
+  "setup": 0.13,
+  "fetch": 0.05,
+  "shots": 0.01,
+  "checks": 0.03,
+  "render": 2.33,
+  "after": 0.22,
+  "job": 2.63
+ }
+}
