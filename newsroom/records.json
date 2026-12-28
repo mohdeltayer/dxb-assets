@@ -18654,13 +18654,21 @@
   "forms": {
    "quick": {
     "slot": "2026-12-28T23:50:00+04:00",
-    "state": "scheduled"
+    "state": "published"
    }
   },
-  "note": "quick scheduled for 2026-12-28T23:50:00+04:00 (was: building)",
-  "since": "2026-12-28T19:42:57Z",
+  "note": "quick live 2026-12-28T19:50:11Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-28T19:50:11Z"
+   }
+  ],
+  "published_at": "2026-12-28T19:50:11Z",
+  "quick_at": "2026-12-28T19:50:11Z",
+  "since": "2026-12-28T19:50:11Z",
   "slot": "2026-12-28T23:50:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-28-make-it-steak-switch-jan-7": {
   "commission": "quick",
@@ -18885,6 +18893,11 @@
   "slot": "2026-12-28T18:40:00Z",
   "state": "published"
  },
+ "2026-12-28-rogue-flight-switch-2": {
+  "commission": "quick",
+  "since": "2026-12-28T20:14:56Z",
+  "state": "building"
+ },
  "2026-12-28-sales-milestones-last-week": {
   "commission": "reel",
   "note": "replaced by 2026-12-28-sales-milestones-last-week-r2 (was: building)",
@@ -19009,8 +19022,16 @@
  },
  "2026-12-28-starry-sky-spring-memories-english-pc": {
   "commission": "quick",
-  "since": "2026-12-28T20:11:13Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-29T00:30:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-29T00:30:00+04:00 (was: building)",
+  "since": "2026-12-28T20:14:55Z",
+  "slot": "2026-12-29T00:30:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-28-stranger-than-heaven-wishlists-1-5-million": {
   "commission": "reel",
