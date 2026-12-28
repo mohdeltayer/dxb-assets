@@ -179,9 +179,8 @@
  },
  "stations": {
   "text_fit": {
-   "result": "fixed",
-   "at": "2026-12-28T17:27:01Z",
-   "what": "lines 1-2: reading time: two whole clauses share one line"
+   "result": "pass",
+   "at": "2026-12-28T17:29:26Z"
   }
  },
  "stations_log": [
@@ -189,6 +188,11 @@
    "result": "fixed",
    "at": "2026-12-28T17:27:01Z",
    "what": "lines 1-2: reading time: two whole clauses share one line",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-28T17:29:26Z",
    "station": "text_fit"
   }
  ],
@@ -210,5 +214,8 @@
     "credit": "الصورة: John Manard، ويكيميديا كومنز، CC BY-SA 4.0"
    }
   ]
+ ],
+ "person_fix": [
+  "kept: the plate names a person the story names; plate = photo + name + role"
  ]
 }
