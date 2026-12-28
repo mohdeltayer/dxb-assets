@@ -1,10 +1,29 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-28T16:05:20Z",
- "seq": 2286,
+ "generated_at": "2026-12-28T16:15:17Z",
+ "seq": 2287,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 58618,
+   "source": "PlayStation (YouTube)",
+   "source_kind": "youtube",
+   "title": "What makes low-poly models and crunchy textures timelessly charming? #PS5",
+   "url": "https://www.youtube.com/shorts/oc6g1SO5PnE",
+   "published": "2026-12-28T16:00Z",
+   "first_seen": "2026-12-28T16:15:11Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i4.ytimg.com/vi/oc6g1SO5PnE/hqdefault.jpg"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 2287
+  }
+ ],
+ "recent": [
   {
    "id": 58605,
    "source": "PlayStation Blog",
@@ -41,9 +60,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 2286
-  }
- ],
- "recent": [
+  },
   {
    "id": 58027,
    "source": "Nintendo Japan",
@@ -59,7 +76,7 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-28T16:05:11Z",
+  "last_poll_at": "2026-12-28T16:15:11Z",
   "sources_enabled": 112,
   "sources_ok": 112,
   "sources_failing": 0,
