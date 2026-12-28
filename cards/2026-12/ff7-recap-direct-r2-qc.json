@@ -1,6 +1,6 @@
 {
  "name": "ff7-recap-direct-r2",
- "out": "cards/2026-12/ff7-recap-direct-r2-reel-v2.mp4",
+ "out": "cards/2026-12/ff7-recap-direct-r2-reel-v3.mp4",
  "verdict": "pass",
  "warnings": [
   {
@@ -17,17 +17,17 @@
   }
  ],
  "ladder": [],
- "job_to_pass_min": 6.6,
- "at": "2026-12-28T22:45:03Z",
+ "job_to_pass_min": 7.9,
+ "at": "2026-12-28T23:04:59Z",
  "findings": [],
  "notes": [
   "length 13.2 s before the end card (target 12 to 20 s)",
-  "render_job: audio split: applied; music_pct 51.6; leak_pct 3.5; cache {'hit': 2, 'miss': 0}; separate_secs 1.9; secs 3.3",
-  "render_job: lifeless: {\"score\": 1.6, \"still_share\": 0.0, \"longest_still\": 0.0, \"cuts_per_10s\": 13.38, \"held_under_text\": 0.108, \"secs\": 15.7, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+  "render_job: audio split: applied; music_pct 51.6; leak_pct 3.5; cache {'hit': 2, 'miss': 0}; separate_secs 2.1; secs 3.6",
+  "render_job: lifeless: {\"score\": 4.2, \"still_share\": 0.057, \"longest_still\": 0.2, \"cuts_per_10s\": 13.38, \"held_under_text\": 0.051, \"secs\": 15.7, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
  ],
  "autofixed": [],
- "job_sha": "917b0749198901baed4dd4dc84057dc32a23f29c",
- "dispatches": 3,
+ "job_sha": "d65004d366d50b7e59158c3cc4a2f8e2a2306714",
+ "dispatches": 4,
  "source_summary": {
   "min_height": 1080,
   "max_zoom": 0.56,
@@ -54,13 +54,12 @@
  "job_path": "jobs/done/ff7-recap-direct-r2.json",
  "stage_minutes": {
   "queue": 0.03,
-  "setup": 0.15,
-  "fetch": 0.05,
-  "shots": 2.43,
-  "checks": 0.57,
-  "render": 2.04,
-  "after": 0.44,
-  "upload": 0.07,
-  "job": 5.53
+  "setup": 0.13,
+  "fetch": 0.06,
+  "shots": 2.46,
+  "checks": 0.58,
+  "render": 2.25,
+  "after": 0.45,
+  "job": 5.8
  }
 }
