@@ -1,6 +1,6 @@
 {
  "story": "2026-12-28-pokemon-winds-waves-pokopia-development-ohmori",
- "state": "approved",
+ "state": "held",
  "rounds": [
   {
    "at": "2026-12-28T13:14:22Z",
@@ -26,14 +26,61 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-28T13:52:03Z",
+   "by": "copy-reader-6",
+   "hash_read": "bf8cf9f5687c673d3beecba71a8471e3f8bae2cf607f288336be15cddcdc9969",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "line3",
+     "text": "ومن المقرر صدور اللعبتين في 2027 على Switch 2،\nفي منطقة استوائية من الجزر والبحر المفتوح.",
+     "why": "The sentence attaches the tropical region to the release, so it reads as the games being released in a region of islands and open sea. The source says the games are SET there. The wording that says their events take place there is missing."
+    },
+    {
+     "kind": "meaning",
+     "field": "spoken",
+     "text": "ومن المقرر صدور اللعبتين في 2027 على Switch 2، في منطقة استوائية من الجزر والبحر المفتوح.",
+     "why": "Same fault as line3: the games' setting reads as the place of release."
+    },
+    {
+     "kind": "meaning",
+     "field": "hook_first_block",
+     "text": "يسير تطوير Winds\nو Waves بثبات",
+     "why": "Neither the block nor hook_first_line says Pokémon. The block stands alone in the profile grid, and «Winds و Waves» by itself does not tell an ordinary viewer which game this is. The series name is needed."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-28T13:52:36Z",
+   "by": "copy-reader-7",
+   "hash_read": "88a0774c1d6619050880ea9d02f8203c7964b1b892b53e465a4d3e30d8f35813",
+   "claims": 13,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "attribution",
+     "field": "post_reel_x",
+     "text": "بحسب مدير تطويرهما",
+     "why": "The source calls Ohmori Game Freak's director and head of development, a company role. «مدير تطويرهما» makes him the development head of these two games, which the source does not say. post_instagram has the role correctly («مدير التطوير في Game Freak»)."
+    },
+    {
+     "kind": "attribution",
+     "field": "post_reel_threads",
+     "text": "بحسب مدير تطويرهما",
+     "why": "Same as post_reel_x: the role is Game Freak's head of development, not the development head of the two games."
+    }
+   ],
+   "result": "held"
   }
  ],
  "event": "other",
- "approval": {
-  "id": "ce-c79cf174db07",
-  "hash": "c79cf174db07b2cf65d87ae333ae89c2969420d8d8806877c35bc6b3058b49ae",
-  "at": "2026-12-28T13:15:04Z",
-  "by": "a83792d8d8eb14ec7",
-  "round": 2
+ "held": {
+  "at": "2026-12-28T13:52:36Z",
+  "reason": "attribution: بحسب مدير تطويرهما (The source calls Ohmori Game Freak's director and head of development, a company role. «مدير تطويرهما» makes him the development head of these two games, which the source does not say. post_instagram has the role correctly («مدير التطوير في Game Freak»).); attribution: بحسب مدير تطويرهما (Same as post_reel_x: the role is Game Freak's head of development, not the development head of the two games.)"
  }
 }

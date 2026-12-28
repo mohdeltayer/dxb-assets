@@ -22,6 +22,10 @@ on:
         description: 'Solo seconds from an earlier run as JSON {"job": secs}; with both given, only the pair runs'
         required: false
         default: ''
+      theme_recorded:
+        description: '1 or 0: render with the recorded-instrument music on or off for this test only; empty = the setting on file'
+        required: false
+        default: ''
 
 jobs:
   capacity:
@@ -67,6 +71,7 @@ jobs:
       - name: Solo, solo, then both at once
         env:
           SOLO_SECS: ${{ inputs.solo }}
+          THEME_RECORDED: ${{ inputs.theme_recorded }}
         run: python templates/capacity_test.py "$A" "$B" "$RUNNER_TEMP/cap"
 
       - name: Clean up

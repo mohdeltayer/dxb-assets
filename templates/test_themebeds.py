@@ -39,8 +39,10 @@ class Map(unittest.TestCase):
                 with M.patch.dict(os.environ, env), M.patch.object(T, 'ready', return_value=ready):
                     self.assertEqual(OP.flavour(job), today)
         with M.patch.dict(os.environ):
-            os.environ.pop('THEME_RECORDED', None)
-            self.assertFalse(T.on())                                  # the setting on file is off
+            os.environ['THEME_RECORDED'] = ''                         # empty (a test run's default): the setting on file
+            import json
+            with open(os.path.join(T.ROOT, 'ops', 'cadence.json'), encoding='utf-8') as f:
+                self.assertEqual(T.on(), json.load(f)['theme_recorded'])
 
     def test_on_takes_the_mood_and_leaves_retro_and_hijaz(self):
         with M.patch.dict(os.environ, THEME_RECORDED='1'), M.patch.object(T, 'ready', return_value=True):

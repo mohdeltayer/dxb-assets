@@ -89,6 +89,8 @@ def phase(base, label, names):
            'mem_total_mb': st.get('mem_total_mb'), 'server_peak_disk_mb': st.get('peak_disk_mb'),
            'disk_start_mb': st.get('disk_start_mb'), 'min_disk_free_mb': st.get('min_disk_free_mb')}
     for r in runs:
+        with open(r['log'], errors='replace') as f:      # which sound each render took (themebeds.py, 28 Dec 2026)
+            print(''.join(x for x in f if 'jingle' in x or x.startswith('themebeds')), flush=True)
         if r['rc'] != 0:
             print(f'--- {r["tag"]} ({r["job"]}) failed, last lines:')
             print(''.join(open(r['log']).readlines()[-25:]))
