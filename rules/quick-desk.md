@@ -43,7 +43,7 @@ notice). They wait in the tray and go out grouped by theme, one picture card per
   [task text]
 - A bundle goes to X and Threads together. [23 Dec]
 - A bundle uses the 4:5 bundle card, one per game: `story-card.yml` with `bundle=true`, the lines in `bundle_card`, and an
-  official picture at least 1000 px wide in `image`. A refused card: that whole bundle uses the Story card. [28 Dec, card
+  official picture at least 1000 px wide in `image`. The server blurs that picture behind the text. A refused card: that whole bundle uses the Story card. [28 Dec, card
   prod-20261226-bundle-card-live]
 - Four themes: «عروض ومجانيات»، «جرّبها الآن»، «مواعيد الإصدارات»، «تحديثات وإضافات». The first three are in the
   task text; the rulebook card adds the fourth.
@@ -67,13 +67,20 @@ notice). They wait in the tray and go out grouped by theme, one picture card per
 - X being full is never a reason for "not posted". Report each single as "Threads sent, X waiting" or "Threads sent, X
   skipped".
 
-## 4. Instagram Stories
+## 4. Instagram Stories and carousels
 
 - Stories share the 50 Instagram places with the Reels. At most 20 still Stories a day, and none once Instagram stands at
   40 posts in 24 hours. [22 Dec; task text]
 - The Story card reads its label and colour from the story file.
 - **OPEN:** when the Story of a Reel's story goes out: after the Reel, at most 8 a day and an hour apart (server
   setting of 15 Dec), or with the quick post.
+- **Carousel**, at most one a day, from the bundle of the day with the best pictures. [28 Dec, card
+  prod-20261228-instagram-carousel-plan]
+  - Cards: a first card (`story-card.yml`, `bundle=first`), then that bundle's own cards in the same order.
+  - The first card has its own official picture, not one of the cards behind it. Its `certainty` is that of the least sure item.
+  - One feed post in Buffer, at the same minute as the bundle on X and Threads. None when Instagram stands at 40 posts in
+    24 hours. If the first card fails, the bundle goes out without Instagram.
+  - A fresh viewer looks at all the cards before it is booked. The caption is the bundle's text with the source named.
 
 ## 5. The picture
 

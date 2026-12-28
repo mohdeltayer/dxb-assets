@@ -1,0 +1,45 @@
+{
+ "story": "2026-12-28-stranger-than-heaven-wishlists-1-5-million",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-28T18:15:02Z",
+   "by": "p2q-copy-sth1",
+   "hash_read": "c5730ea04b3b4fd560a1d0927ac7228332cb438cb42eec09a2fd2b07fbe0b744",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "hook",
+     "text": "1.5 مليون إضافة",
+     "why": "The hook never says the additions are to wishlists, and «إضافة» alone in games news reads as add-on/DLC. The spoken text never mentions wishlists either, so a video viewer does not learn what the 1.5 million or «رقم قياسي» refers to. The writer should name the wishlists."
+    },
+    {
+     "kind": "meaning",
+     "field": "hook_short",
+     "text": "1.5 مليون إضافة",
+     "why": "Same as hook: wishlists are not named, so the number is unclear and can be read as 1.5 million add-ons."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-28T18:15:45Z",
+   "by": "p2q-copy-sth2",
+   "hash_read": "c5730ea04b3b4fd560a1d0927ac7228332cb438cb42eec09a2fd2b07fbe0b744",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-c5730ea04b3b",
+  "hash": "c5730ea04b3b4fd560a1d0927ac7228332cb438cb42eec09a2fd2b07fbe0b744",
+  "at": "2026-12-28T18:15:45Z",
+  "by": "p2q-copy-sth2",
+  "round": 2
+ }
+}

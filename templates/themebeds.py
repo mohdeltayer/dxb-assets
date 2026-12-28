@@ -5,7 +5,7 @@ advisor's, note for note, as Mohammad approved them by ear (asset 5058645e on th
 
   LAUNCH out now · NUMBERS sales, charts, reviews · CALM interviews, business, guides · LIGHT prices, offers, updates
   LOW delays, setbacks, rumours, leaks · BREAKING · UNDER VOICE (2027, not mapped yet)
-  ENERGETIC first looks, release dates, announcements: not chosen yet, so today's sound stays until ENERGETIC is set.
+  ENERGETIC exciting games: hard rock and rock anthem in turn (28 Dec 2026). Which mood a story takes: TABLE below.
   Hijaz and retro stay the synthesised flavours of sonic.py.
 
 One switch, ops/cadence.json "theme_recorded" (env THEME_RECORDED=1/0 for tests): anything but true is today's sound.
@@ -22,6 +22,7 @@ import importlib.util
 import json
 import os
 import random
+import re
 import sys
 import urllib.request
 import numpy as np
@@ -735,8 +736,8 @@ for _m, _ks in {'numbers': 'sales results numbers famitsu record records milesto
     KIND_MOOD.update({k: _m for k in _ks.split()})
 
 
-def mood(job):
-    """The mood's name, or None where today's sound stays (retro, Hijaz, energetic until it is chosen)."""
+def mood_by_kind(job):
+    """The map before the table (26 Dec 2026), kept as its undo: ops/cadence.json "theme_table" false."""
     import certainty as CT
     import opener as OP
     old = OP.flavour_today(job)
@@ -755,11 +756,170 @@ def mood(job):
     return ENERGETIC if m == 'energetic' else m
 
 
+# ---- the table: which of our moods each kind of news may use, and the game's tone (Mohammad, 28 Dec 2026) -------------
+# card adv-20261228-to-p1-energetic-mood-and-music-table. The first option is the calmer game's; "energetic" is for an
+# exciting game; two options with no tone between them take turns. None: today's sound (gulf is Hijaz, retro 8-bit).
+TABLE = {'breaking': ('breaking',), 'announcement': ('launch', 'energetic'), 'date': ('launch', 'energetic'),
+         'first_look': ('launch', 'energetic'), 'out_now': ('launch', 'energetic'), 'update': ('light', 'energetic'),
+         'offer': ('light', 'energetic'), 'demo': ('light', 'energetic'), 'numbers': ('numbers',),
+         'record': ('numbers', 'energetic'), 'reviews': ('numbers', 'calm'), 'comparison': ('numbers', 'calm'),
+         'interview': ('calm',), 'people': ('calm',), 'business': ('calm',), 'report': ('calm',), 'denial': ('calm',),
+         'rumour': ('low', 'calm'), 'bad': ('low',), 'event': ('launch', 'energetic'), 'mods': ('light', 'energetic'),
+         'arabic': ('gulf', 'light'), 'gulf': ('gulf',), 'old': ('retro',), 'guide': ('calm', 'energetic'),
+         'look_ahead': ('launch', 'light'), 'recap': ('light', 'calm'), 'narrated': ('under_voice',)}
+ENERGETIC_TAKES = ('hard_rock', 'rock_anthem')            # riff_rock is left out: he did not like it on the Tarkov Reel
+EXCITING = {'horror', 'thriller', 'action', 'shooter', 'fighting', 'racing', 'action-adventure', 'fps', 'battle royale',
+            'survival horror', 'hack and slash', 'soulslike'}
+CALM_GAMES = {'simulation', 'puzzle', 'visual novel', 'family', 'cozy', 'farming', 'narrative', 'board', 'casual', 'educational',
+              'point and click', 'life sim', 'multi'}      # with an exciting genre beside it, both fit and they take turns
+ROW_KIND = {}
+for _r, _ks in {'bad': 'delay cancelled cancellation closure layoffs shutdown apology outage breach security lawsuit death',
+                'rumour': 'rumour rumor leak', 'record': 'record records milestone',
+                'numbers': 'sales results numbers famitsu players charts', 'reviews': 'review reviews',
+                'comparison': 'comparison versus', 'offer': 'offer deal price free', 'demo': 'demo beta playtest test',
+                'interview': 'interview statement', 'people': 'people person hire', 'business': 'business acquisition',
+                'denial': 'denial', 'mods': 'mod mods', 'recap': 'recap weekly', 'look_ahead': 'look_ahead lookahead releases',
+                'guide': 'guide explainer spotlight', 'update': 'update patch', 'event': 'event show collab',
+                'date': 'date release_date', 'out_now': 'release launch out_now', 'first_look': 'trailer teaser reveal'}.items():
+    ROW_KIND.update({k: _r for k in _ks.split()})
+ROW_LABEL = {'متوفر الآن': 'out_now', 'متاح الآن': 'out_now', 'صدر': 'out_now', 'أرقام': 'numbers', 'إحصائيات': 'numbers',
+             'إنجاز': 'record', 'التقييمات': 'reviews', 'مقارنة': 'comparison', 'حوار': 'interview', 'تصريح': 'interview',
+             'دليل': 'guide', 'رأي': 'guide', 'تقرير': 'report', 'نفي': 'denial', 'السعر': 'offer', 'تحديث': 'update',
+             'تجربة': 'demo', 'ديمو': 'demo', 'تأجيل': 'bad', 'شائعة': 'rumour', 'تسريب': 'rumour', 'نظرة أولى': 'first_look',
+             'موعد الإصدار': 'date', 'فعالية': 'event', 'جديد': 'announcement', 'رسمي': 'announcement'}
+# A desk files some bad news as plain "news" (the Gundam online shutdown, 28 Dec 2026): the headline is read as well.
+BAD_WORDS = re.compile('ستتوقف|سيتوقف|تتوقف|يتوقف|توقف (?:خدم|خواد|اللعبة|لعبة|دعم)|إيقاف|إغلاق|تغلق|يغلق|ستغلق|تسريح|تأجيل|تأجّل|تؤجل|يؤجل|'
+                       'إلغاء|تلغي|يلغي|أُلغي|ألغت|وفاة|رحيل|اختراق|نهاية (?:خدم|الخدم|دعم)|انتهاء (?:خدم|الخدم|دعم)|اعتذار|'
+                       'يعتذر|تعتذر|دعوى|تحذير|تنبيه|عطل|فضيحة|استقال|إفلاس|خسائر')
+
+
+def _words(job):
+    op = job.get('opener') if isinstance(job.get('opener'), dict) else {}
+    return ' '.join(' '.join(str(v or '').split()) for v in (job.get('headline'), job.get('hook'), job.get('hook_short'),
+                                                             job.get('opener_hook'), op.get('hook'), job.get('title')))
+
+
+def row(job):
+    """The table's row for a story: bad news first, then the kind of news where it says more than the label."""
+    import certainty as CT
+    import opener as OP
+    old, text = OP.flavour_today(job), _words(job)
+    label = str(job.get('label') or '').strip()
+    kinds = [str(job.get(k) or '').lower() for k in ('kind_news', 'kind')]
+    if job.get('voice_master'):
+        return 'narrated'
+    if old == 'breaking' or CT.stated(job) == 'breaking':
+        return 'breaking'
+    if old == 'retro':
+        return 'old'
+    if job.get('tribute'):
+        return 'people'
+    r = next((ROW_KIND[k] for k in kinds if k in ROW_KIND), None)
+    if 'bad' in (r, ROW_LABEL.get(label)) or (label != 'دليل' and BAD_WORDS.search(text)):
+        return 'bad'
+    if 'rumour' in (r, ROW_LABEL.get(label)) or CT.derive(job) == 'unverified':
+        return 'rumour'
+    if label == 'بالعربية' or 'arabic' in kinds or job.get('arabic'):
+        return 'arabic'
+    if old == 'hijaz' and not (label == 'دليل' and 'guide' in kinds):
+        return 'gulf'
+    if 'list' in kinds or job.get('template') == 'list':
+        for w, x in (('مبيع|إيراد|الأعلى|أرقام', 'numbers'), ('بصوت عربي|العربية|بالعربي', 'arabic'), (r'قادمة|إصدارات|\bتصدر', 'look_ahead'),
+                     ('حصاد|ملخص|أبرز|الأسبوع الماضي', 'recap')):
+            if re.search(w, text):
+                return x
+        return 'event' if label == 'فعالية' else 'guide'
+    if r in (None, 'numbers') and label in ('أرقام', 'إحصائيات', 'إنجاز', '') and 'famitsu' not in kinds and re.search('قياسي', text):
+        return 'record'
+    r = r or ROW_LABEL.get(label) or 'announcement'
+    if 'energetic' in TABLE[r] and TABLE[r][0] == 'launch' and CT.unsure(job):
+        return 'report'                           # a report never sounds like a confirmed launch (2 Dec 2026)
+    return r
+
+
+def tone(job):
+    """'exciting', 'both' or 'calm', from the job's genre field."""
+    g = job.get('genre') or []
+    g = {str(x).strip().lower().replace('_', ' ') for x in (g if isinstance(g, (list, tuple)) else re.split('[,/]', str(g)))}
+    return 'calm' if not g & EXCITING else 'both' if g & CALM_GAMES else 'exciting'
+
+
+def _story(name):
+    return re.sub(r'(-reel)?(-v\d+)?(\.mp4)?$', '', os.path.basename(str(name or '')))
+
+
+def rested(names, job, times=None):
+    """Of `names`, the one that played longest ago (never: first), from the renders on record; the story's own earlier
+    renders do not count, so a re-render keeps its music."""
+    try:
+        with open(times or os.path.join(ROOT, 'templates', 'assets', 'render-times.json'), encoding='utf-8') as f:
+            past = json.load(f)
+    except (OSError, ValueError):
+        past = []
+    me, last = _story(job.get('out') or job.get('name')), {}
+    for i, e in enumerate(past):
+        m = re.match(r'bed:(\w+)', str(e.get('sound') or ''))
+        if m and _story(e.get('name')) != me:
+            last[m[1]] = i
+    seen = lambda n: max((last.get(x, -1) for x in (('hijaz',) if n == 'gulf' else [PREFIX + t for t in ENERGETIC_TAKES]
+                                                    if n == 'energetic' else (PREFIX + n,))), default=-1)
+    return min(names, key=lambda n: (seen(n), names.index(n)))
+
+
+def choose(job):
+    """(mood, take, why) by the table; mood gulf or retro: today's sound plays."""
+    r, t = row(job), tone(job)
+    names = TABLE[r]
+    if len(names) == 1:
+        m, why = names[0], f'row {r}'
+    elif 'energetic' in names and t != 'both':
+        m = 'energetic' if t == 'exciting' else names[0]
+        why = f'row {r}, {t} game ({", ".join(map(str, job.get("genre") or [])) if isinstance(job.get("genre"), list) else job.get("genre") or "no genre"})'
+    else:
+        m = rested(names, job)
+        why = f'row {r}, {" and ".join(names)} both fit: the one rested longest'
+    return m, rested(ENERGETIC_TAKES, job) if m == 'energetic' else m, why
+
+
+def own_music(job):
+    """False when the footage's own sound plays: the actual audio comes first and the table does not apply to it."""
+    t = job.get('track')
+    return not t or t == 'bed'
+
+
+def table_on():
+    env = os.environ.get('THEME_TABLE')
+    if env in ('0', '1'):
+        return env == '1'
+    try:
+        with open(os.path.join(ROOT, 'ops', 'cadence.json'), encoding='utf-8') as f:
+            return json.load(f).get('theme_table') is True
+    except (OSError, ValueError):
+        return False
+
+
+def mood(job):
+    """The flavour's name without its prefix, or None where today's sound stays (retro, Hijaz)."""
+    if not table_on() or not own_music(job):
+        return mood_by_kind(job)
+    m, take, why = choose(job)
+    line = f'themebeds: mood {m}, take {take}: {why}'
+    if line not in _SAID:
+        _SAID.add(line)
+        print(line, flush=True)
+    return None if m in ('gulf', 'retro') else take
+
+
+_SAID = set()
+
+
 def style_for(job, today):
     """The flavour a Reel takes: rec_<mood> when the switch is on and everything is here, else `today`."""
     if not on():
         return today
     m = mood(job)
+    if m is None and table_on() and own_music(job):
+        return 'hijaz' if choose(job)[0] == 'gulf' else 'retro'
     return PREFIX + m if m and ready() else today
 
 

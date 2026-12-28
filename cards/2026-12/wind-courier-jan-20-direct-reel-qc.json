@@ -1,0 +1,354 @@
+{
+ "name": "wind-courier-jan-20-direct",
+ "out": "cards/2026-12/wind-courier-jan-20-direct-reel.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "inside the file",
+   "detail": "shot 3: 10.3 -> 9.65 s (file 13.10 s)"
+  },
+  {
+   "stage": "credit",
+   "detail": "credit ladder step 2 (Latin names only): «المصدر: متجر Steam · اللقطات من عرض اللعبة الرسمي» -> «المصدر: متجر Steam · اللقطات: عرض اللعبة الرسمي» at 40 px"
+  },
+  {
+   "stage": "length",
+   "detail": "length 11.9 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them; under 12 s fails: add a beat of footage"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "text",
+   "slot": "reel",
+   "step": "a",
+   "why": "soft shade under line group(s) [0, 1]: bright footage behind them"
+  }
+ ],
+ "job_to_pass_min": 6.5,
+ "at": "2026-12-28T18:42:54Z",
+ "findings": [],
+ "notes": [
+  "length 11.9 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
+  "render_job: lifeless: {\"score\": 15.5, \"still_share\": 0.111, \"longest_still\": 1.5, \"cuts_per_10s\": 2.08, \"held_under_text\": 0.118, \"secs\": 14.4, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+ ],
+ "autofixed": [
+  {
+   "where": "shot 2",
+   "rule": "subject_drift",
+   "what": "trimmed to 2.35 s, its longest safe length before the subject leaves the 9:16 window",
+   "before": [
+    "wc-clip.mp4",
+    7.4,
+    2.9,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   "after": [
+    "wc-clip.mp4",
+    7.4,
+    2.35,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ]
+  },
+  {
+   "where": "shot 3",
+   "rule": "fill",
+   "what": "lengthened 2.80 to 3.35 s to keep the time shot 2 gave up",
+   "before": 2.8,
+   "after": 3.35
+  }
+ ],
+ "job_sha": "3dd79c3490dbee66509de4e7773c46f19104767f",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 0.56,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": 1.78,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/wind-courier-jan-20-direct-reel-look-1.jpg",
+  "cards/2026-12/wind-courier-jan-20-direct-reel-look-2.jpg",
+  "cards/2026-12/wind-courier-jan-20-direct-reel-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:launch (a date story over the game's own gameplay: our bed)",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "pass",
+   "what": ""
+  }
+ },
+ "job_path": "jobs/done/wind-courier-jan-20-direct.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.1,
+  "fetch": 0.04,
+  "shots": 0.31,
+  "checks": 0.68,
+  "render": 2.11,
+  "after": 0.36,
+  "upload": 0.05,
+  "job": 3.5
+ },
+ "job_after_autofix": {
+  "render_lane": "server",
+  "theme": "spectacle",
+  "style": "lines",
+  "template": "trailer",
+  "skin": "house",
+  "cut": false,
+  "track": "bed",
+  "layout": "showcase",
+  "showcase_bg": "blur",
+  "showcase_fit": "full",
+  "showcase_rows": 3,
+  "head_size": 76,
+  "story_blocks": true,
+  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+  "max_zoom": 2.0,
+  "built_by": "production-2",
+  "story_class": "news",
+  "subject_person": false,
+  "person_photo": "none",
+  "name": "wind-courier-jan-20-direct",
+  "story": "2026-12-28-wind-courier-release-jan-20",
+  "game": "Wind Courier",
+  "game_short": "Wind Courier",
+  "game_key": "wind courier",
+  "game_aliases": [
+   "Wind Courier"
+  ],
+  "genre": [
+   "adventure"
+  ],
+  "label": "موعد الإصدار",
+  "chip": "موعد الإصدار",
+  "certainty": "confirmed",
+  "kind_news": "date",
+  "jingle": "launch",
+  "sound": "launch",
+  "headline": "تصدر Wind Courier\nعلى Steam يوم 20 يناير",
+  "source": "المصدر: متجر Steam",
+  "date": "2026-12-28",
+  "footage": [
+   {
+    "file": "wc-clip.mp4",
+    "repo": "live/2026-12-28/wc-clip.mp4",
+    "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/9601c452070bd66984597aeab375aabcdac4cc67/live/2026-12-28/wc-clip.mp4",
+    "exact_game_ok": true,
+    "game": "Wind Courier",
+    "seconds": 13.1,
+    "start": 0,
+    "own_trailer": true,
+    "note": "gameplay only, cut from the official Steam trailer"
+   },
+   {
+    "file": "wc-cover.jpg",
+    "repo": "live/2026-12-28/wc-cover.jpg",
+    "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/9601c452070bd66984597aeab375aabcdac4cc67/live/2026-12-28/wc-cover.jpg",
+    "exact_game_ok": true,
+    "game": "Wind Courier",
+    "kind": "keyart",
+    "subject": true,
+    "note": "the game's Steam library art: Liv in her biplane, whole and lit, with the logo"
+   }
+  ],
+  "footage_source": "https://store.steampowered.com/app/5716890/",
+  "shots": [
+   [
+    "wc-clip.mp4",
+    0,
+    4.0,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "wc-clip.mp4",
+    4.0,
+    3.4,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "wc-clip.mp4",
+    7.4,
+    2.35,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "wc-clip.mp4",
+    10.3,
+    3.35,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ]
+  ],
+  "lines": [
+   [
+    0,
+    1,
+    [
+     [
+      "تحمل Liv البالغة 16 عامًا\nالبريد الذي لم يكمل والدها توصيله.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ],
+   [
+    2,
+    3,
+    [
+     [
+      "وتحلق بطائرتها الصغيرة\nوتقرأ الرياح لتوصيل الرسائل.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ]
+  ],
+  "spoken": "تحمل Liv البالغة 16 عامًا البريد الذي لم يكمل والدها توصيله. وتحلق بطائرتها الصغيرة وتقرأ الرياح لتوصيل الرسائل.",
+  "credits": [
+   [
+    0,
+    3,
+    "المصدر: متجر Steam · اللقطات من عرض اللعبة الرسمي",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ],
+  "opener": {
+   "auto": true,
+   "cover_fixed": true,
+   "cover_at": [
+    [
+     "wc-cover.jpg",
+     0
+    ]
+   ]
+  },
+  "cover_at": [
+   [
+    "wc-cover.jpg",
+    0
+   ]
+  ],
+  "hook": "لعبة Wind Courier\nيوم 20 يناير",
+  "hook_first": {
+   "block": "يوم 20 يناير\nعلى Steam",
+   "line": "لعبة Wind Courier"
+  },
+  "bed_reason": "a date story over the game's own gameplay: our bed",
+  "game_footage": false,
+  "out": "cards/2026-12/wind-courier-jan-20-direct-reel.mp4",
+  "opener_hook": "لعبة Wind Courier\nيوم 20 يناير",
+  "hook_short": "لعبة Wind Courier\nيوم 20 يناير",
+  "decision_log": {
+   "new": "the release date: 20 January 2027",
+   "cover": "(d) the game's Steam library art: Liv in her biplane; the date has no art of its own"
+  },
+  "reel_check": {
+   "source read and first report noted": "yes: Steam store page",
+   "not already posted (ledger find)": "yes: quick post only, no Reel in Buffer",
+   "angle before lines": "yes: the date",
+   "footage first, official": "yes: official Steam trailer, gameplay only",
+   "credit on every clip": "yes",
+   "sound": "yes: our bed",
+   "release verbs and house rules": "yes: no em dash, Western digits",
+   "names match names-ar": "yes",
+   "picture matches the lines": "yes: the plane and pilot",
+   "no graphic content in any shot": "yes: gentle flying only, frames viewed"
+  },
+  "texts": {
+   "instagram": "موعد الإصدار: تصدر Wind Courier على PC عبر Steam يوم 20 يناير 2027. تحمل Liv، ابنة الستة عشر عامًا، البريد الذي لم يكمل والدها توصيله، وتحلق بطائرة صغيرة فوق ريف مستوحى من أوروبا في عشرينيات القرن الماضي.\n\nالمصدر: متجر Steam\n\n#ألعاب #أخبار_الألعاب #WindCourier #Steam",
+   "x": "موعد الإصدار: تصدر Wind Courier على PC عبر Steam يوم 20 يناير 2027. تحمل Liv، ابنة الستة عشر عامًا، البريد الذي لم يكمل والدها توصيله، وتحلق بطائرة صغيرة فوق ريف مستوحى من أوروبا في عشرينيات القرن الماضي.",
+   "threads": "موعد الإصدار: تصدر Wind Courier على PC عبر Steam يوم 20 يناير 2027. تحمل Liv، ابنة الستة عشر عامًا، البريد الذي لم يكمل والدها توصيله، وتحلق بطائرة صغيرة فوق ريف مستوحى من أوروبا في عشرينيات القرن الماضي.\n\nالمصدر: متجر Steam",
+   "reel_x": "موعد الإصدار: هل تحبون الألعاب الهادئة؟ في Wind Courier تقرؤون اتجاه الرياح وتوصلون الرسائل بطائرة صغيرة، ابتداءً من 20 يناير 2027.",
+   "reel_threads": "موعد الإصدار: هل تحبون الألعاب الهادئة؟ في Wind Courier تقرؤون اتجاه الرياح وتوصلون الرسائل بطائرة صغيرة، ابتداءً من 20 يناير 2027.\n\nالمصدر: متجر Steam"
+  },
+  "sound_station": [
+   {
+    "result": "pass",
+    "what": ""
+   }
+  ],
+  "stations": {
+   "sound": {
+    "result": "pass",
+    "at": "2026-12-28T18:39:19Z"
+   },
+   "assets": {
+    "result": "pass",
+    "at": "2026-12-28T18:39:19Z"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "pass",
+    "at": "2026-12-28T18:39:19Z",
+    "station": "sound"
+   },
+   {
+    "result": "pass",
+    "at": "2026-12-28T18:39:19Z",
+    "station": "assets"
+   }
+  ],
+  "distinct_pictures": 0,
+  "freshness": {
+   "assets": [
+    {
+     "file": "wc-clip.mp4",
+     "kind": "video",
+     "date": null,
+     "how": "unknown"
+    },
+    {
+     "file": "wc-cover.jpg",
+     "kind": "keyart",
+     "date": null,
+     "how": "unknown"
+    }
+   ],
+   "latest_release": null,
+   "actions": [],
+   "secs": 0.6
+  }
+ }
+}

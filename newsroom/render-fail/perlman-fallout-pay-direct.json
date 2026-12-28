@@ -1,0 +1,14 @@
+{
+ "job": "perlman-fallout-pay-direct",
+ "at": "2026-12-28T17:29:39Z",
+ "run": "52347709835",
+ "verdict": "fail",
+ "findings": [
+  {
+   "check": "render",
+   "detail": "ValueError: not enough values to unpack (expected 4, got 3)"
+  }
+ ],
+ "quick_only": false,
+ "reason": "ValueError: not enough values to unpack (expected 4, got 3)"
+}

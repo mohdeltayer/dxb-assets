@@ -1,0 +1,76 @@
+{
+ "story": "2026-12-28-tutorial-hell-demo-steam.story",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-28T18:21:24Z",
+   "by": "p2q-view-btut",
+   "file": "cards/story/2026-12/2026-12-28-tutorial-hell-demo-steam-bundle.jpg",
+   "sha": "f0ca9afc23dd5d338d514716d6e2f7b2c47501aa36752a2fc6a8000ae78ec9ba",
+   "cap_hash": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+   "believes": [
+    "A demo of the game Tutorial Hell is available now (on Steam).",
+    "Tutorial Hell is a first-person comedy game.",
+    "The bird with the headset in the picture is a character from the game (Nigel, per the in-game subtitle)."
+   ],
+   "faults": [
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "cover",
+     "text": "The chip «متوفر الآن» sits close over the end of the in-game English subtitle 'Nigel: Press W to move forward. If you press W, you die. Good luck'",
+     "why": "The last word is crowded or partly covered by the chip. It is in-game dialogue, not part of the news, and it stays largely legible.",
+     "owner": "text_fit"
+    }
+   ],
+   "notes": [],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-28T18:22:52Z",
+   "by": "p2q-view-btut2",
+   "file": "cards/story/2026-12/2026-12-28-tutorial-hell-demo-steam-bundle.jpg",
+   "sha": "210d34587feb62754ddb14036875f52dd886d37c1519799a03cb2531afba3e1d",
+   "cap_hash": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+   "believes": [
+    "لعبة Tutorial Hell لها ديمو متاح الآن",
+    "اللعبة كوميدية من منظور الشخص الأول",
+    "المعلومة مصدرها متجر Steam"
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "label",
+     "severity": "minor",
+     "where": "cover",
+     "text": "متوفر الآن",
+     "why": "The chip alone could read as the full game being out (it is due Q2 2027). The headline right below says it is the demo that is available, so a viewer is not misled."
+    }
+   ],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-28T18:29:16Z",
+   "by": "p2q-view-ctut",
+   "file": "cards/story/2026-12/2026-12-28-tutorial-hell-demo-steam-bundle.jpg",
+   "sha": "8d21fda9cea083db539ebbc5933f61d67470b023d87f42cfeee5c7c8449a5ecd",
+   "cap_hash": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+   "believes": [
+    "A demo of Tutorial Hell is available now",
+    "It is a first-person comedy game",
+    "The source is the Steam store"
+   ],
+   "faults": [],
+   "notes": [],
+   "result": "approved"
+  }
+ ],
+ "approval": {
+  "id": "fv-8d21fda9ce-44136f",
+  "sha": "8d21fda9cea083db539ebbc5933f61d67470b023d87f42cfeee5c7c8449a5ecd",
+  "cap_hash": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+  "file": "cards/story/2026-12/2026-12-28-tutorial-hell-demo-steam-bundle.jpg",
+  "at": "2026-12-28T18:29:16Z",
+  "by": "p2q-view-ctut"
+ }
+}

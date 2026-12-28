@@ -19,14 +19,48 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-28T17:24:43Z",
+   "by": "aac1d8ad15794a863",
+   "hash_read": "ca78ffe07d8caf2fe3d651e3384efb96dd3eddface32e6dde452b9d287c8e871",
+   "claims": 5,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "hook_first",
+     "field": "hook_first_block",
+     "text": "40 دولارًا",
+     "why": "every row must open on an Arabic word"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-28T17:25:49Z",
+   "by": "a8876dc4baa7522f9",
+   "hash_read": "3a115b71ec3e617f5ea02a1277af653151ebb0330bd21b04032d5c96ab7bea49",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-28T17:28:24Z",
+   "by": "aaa5f04ce4873166d",
+   "hash_read": "8b19b210f2f85a2006e16949affaed8ddd9d9cbba4876825d62019488eae941e",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
+ "event": "interview",
  "approval": {
-  "id": "ce-450250cbdebe",
-  "hash": "450250cbdebe6d16036a1dd1defcf9433d34b1745aec3cbac9e357514a438ff8",
-  "at": "2026-12-28T11:14:47Z",
-  "by": "helper-sonnet-3",
-  "round": 2
- },
- "event": "interview"
+  "id": "ce-8b19b210f2f8",
+  "hash": "8b19b210f2f85a2006e16949affaed8ddd9d9cbba4876825d62019488eae941e",
+  "at": "2026-12-28T17:28:24Z",
+  "by": "aaa5f04ce4873166d",
+  "round": 5
+ }
 }
