@@ -33,7 +33,7 @@
  "chip": "دليل",
  "certainty": "ours",
  "kind_news": "news",
- "headline": "دليلك إلى\n007 First Light",
+ "headline": "دليلك إلى 007 First Light",
  "source": "المصدر: Steam",
  "date": "2026-12-29",
  "footage": [
@@ -130,8 +130,8 @@
  "stations": {
   "text_fit": {
    "result": "fixed",
-   "at": "2026-12-28T20:40:17Z",
-   "what": "lines 1-2: reading time: two whole clauses share one line; lines 1-2: reading time: a line is still short of its shots; the render lengthens the shot under it"
+   "at": "2026-12-28T23:38:26Z",
+   "what": "lines 1-1: re-broken at whole clauses; lines 1-1: reading time: two whole clauses share one line; lines 1-1: reading time: a line is still short of its shots; the render lengthens the shot under it"
   },
   "sound": {
    "result": "pass",
@@ -158,6 +158,12 @@
    "result": "pass",
    "at": "2026-12-28T20:40:19Z",
    "station": "assets"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-28T23:38:26Z",
+   "what": "lines 1-1: re-broken at whole clauses; lines 1-1: reading time: two whole clauses share one line; lines 1-1: reading time: a line is still short of its shots; the render lengthens the shot under it",
+   "station": "text_fit"
   }
  ],
  "jingle": "rec_launch",
@@ -259,10 +265,22 @@
  "lines": [
   [
    0,
+   3,
+   [
+    [
+     "تتابعون جيمس بوند مجندًا شابًا في برنامج تدريب\nجهاز MI6، في قصة عن بدايات الجاسوس الشهير.\nصدرت اللعبة يوم 26 مايو 2026،",
+     {
+      "size": 40
+     }
+    ]
+   ]
+  ],
+  [
+   4,
    5,
    [
     [
-     "تتابعون جيمس بوند مجندًا شابًا في برنامج تدريب جهاز MI6، في قصة عن بدايات الجاسوس الشهير. صدرت اللعبة يوم 26 مايو 2026، وتطورها وتنشرها IO Interactive. ولا تذكر صفحتها على Steam دعم اللغة العربية.",
+     "وتطورها وتنشرها IO Interactive.\nولا تذكر صفحتها على Steam دعم اللغة العربية.",
      {
       "size": 40
      }

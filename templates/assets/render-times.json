@@ -447770,5 +447770,183 @@
   "sound": "trailer",
   "footage": true,
   "upload_secs": 4.0
+ },
+ {
+  "name": "007-first-light-explainer-direct-reel.mp4",
+  "profile": "standard",
+  "at": "2026-12-28T23:43Z",
+  "stages": {
+   "checks": 7.6,
+   "montage": 20.3,
+   "text": 27.0,
+   "audio": 0.5,
+   "outro": 12.9
+  },
+  "total": 68.4,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-28T23:42Z",
+  "finished_at": "2026-12-28T23:43Z",
+  "render_min": 1.14,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "fl-clip.mp4",
+    "start": 0.0,
+    "width": 1920,
+    "height": 800,
+    "fps": 60.0,
+    "mbps": 9.59,
+    "rows": 800,
+    "zoom": 0.56,
+    "zoom_fill": 2.4,
+    "lowbit": false
+   },
+   {
+    "shot": 1,
+    "file": "fl-clip.mp4",
+    "start": 2.4,
+    "width": 1920,
+    "height": 800,
+    "fps": 60.0,
+    "mbps": 9.59,
+    "rows": 800,
+    "zoom": 0.56,
+    "zoom_fill": 2.4,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "fl-clip.mp4",
+    "start": 4.8,
+    "width": 1920,
+    "height": 800,
+    "fps": 60.0,
+    "mbps": 9.59,
+    "rows": 800,
+    "zoom": 0.56,
+    "zoom_fill": 2.4,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "fl-clip.mp4",
+    "start": 7.0,
+    "width": 1920,
+    "height": 800,
+    "fps": 60.0,
+    "mbps": 9.59,
+    "rows": 800,
+    "zoom": 0.56,
+    "zoom_fill": 2.4,
+    "lowbit": false
+   },
+   {
+    "shot": 4,
+    "file": "fl-clip.mp4",
+    "start": 9.0,
+    "width": 1920,
+    "height": 800,
+    "fps": 60.0,
+    "mbps": 9.59,
+    "rows": 800,
+    "zoom": 0.56,
+    "zoom_fill": 2.4,
+    "lowbit": false
+   },
+   {
+    "shot": 5,
+    "file": "fl-clip.mp4",
+    "start": 10.55,
+    "width": 1920,
+    "height": 800,
+    "fps": 60.0,
+    "mbps": 9.59,
+    "rows": 800,
+    "zoom": 0.56,
+    "zoom_fill": 2.4,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 800,
+   "max_zoom": 0.56,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 2.4,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "hook-first (named by the job: fl-cover.jpg)",
+  "cover_rung": "hook-first: named picture",
+  "cover_art": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/239bbe8d5c5a29c5b187490307575b75eccf9edc/live/2026-12-29/fl-cover.jpg",
+  "cover_rule4": "hook-first checks: whole face, the head is cut at the top, printed text (13.0% of the tile), printed text cut by the edge",
+  "cover_fallback": "hook-first, best available",
+  "cover_reason": "whole face, the head is cut at the top, printed text (13.0% of the tile), printed text cut by the edge",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -18.98,
+   "input_tp": -5.84,
+   "gain_db": 4.84,
+   "target": -14.0,
+   "card_untouched_from": 22.8,
+   "result": "fixed",
+   "what": "body -19.0 LUFS, -5.8 dBTP: one gain of +4.84 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 11.1,
+   "still_share": 0.079,
+   "longest_still": 1.8,
+   "cuts_per_10s": 8.81,
+   "held_under_text": 0.004,
+   "secs": 22.7,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 3.3,
+   "shots": 185.2,
+   "checks": 28.1,
+   "render": 154.0,
+   "after": 32.0
+  },
+  "softgate": {
+   "warnings": 5,
+   "ladder": [
+    {
+     "kind": "text",
+     "slot": "line 1",
+     "step": "a",
+     "why": "7.4 s of 9.0 s: shot 3 lengthened by 1.7 s"
+    },
+    {
+     "kind": "text",
+     "slot": "line 2",
+     "step": "a",
+     "why": "4.9 s of 5.9 s: shot 5 lengthened by 1.08 s"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 403,
+  "queue_wait_secs": 2,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 908,
+  "peak_mem_mb": 2023,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 62559,
+  "peak_disk_mb": 63761,
+  "min_disk_free_mb": 182346,
+  "setup_min": 0.12,
+  "story": "007-first-light-explainer-direct",
+  "job_sha": "23c16dfa45ef8c7481a287d96d1253c93385c4ec",
+  "dispatches": 1,
+  "sound": "bed:rec_calm (an explainer over gameplay cut into pieces; our music)",
+  "footage": true
  }
 ]

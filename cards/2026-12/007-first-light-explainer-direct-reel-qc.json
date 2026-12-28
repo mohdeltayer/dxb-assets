@@ -1,0 +1,391 @@
+{
+ "name": "007-first-light-explainer-direct",
+ "out": "cards/2026-12/007-first-light-explainer-direct-reel.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "source smear",
+   "detail": "blocky smear in the source: fl-clip.mp4 8.28 to 9.00 s (peak 19.6)"
+  },
+  {
+   "stage": "shot scan",
+   "detail": "footage scan stopped at its cap (180 s); shots as written, automatic slots from the footage library or evenly spaced"
+  },
+  {
+   "stage": "inside the file",
+   "detail": "shot 5: 11.8 -> 10.55 s (file 14.53 s)"
+  },
+  {
+   "stage": "pace",
+   "detail": "pace: nothing changes for 4.9 s at 0.0, 5.0 s at 8.9 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
+  },
+  {
+   "stage": "smear",
+   "detail": "ValueError: /home/runner/actions-runner/_work/dxb-assets/dxb-assets/cards/2026-12/007-first-light-explainer-direct-reel.mp4: blocky smear at 12.57 to 13.27 s (peak 31.4); look at the frames, then re-fetch the source or pass block_ok=[[t0, t1, reason]]"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "text",
+   "slot": "line 1",
+   "step": "a",
+   "why": "7.4 s of 9.0 s: shot 3 lengthened by 1.7 s"
+  },
+  {
+   "kind": "text",
+   "slot": "line 2",
+   "step": "a",
+   "why": "4.9 s of 5.9 s: shot 5 lengthened by 1.08 s"
+  }
+ ],
+ "job_to_pass_min": 7.9,
+ "at": "2026-12-28T23:45:19Z",
+ "findings": [],
+ "notes": [
+  "length 20.2 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "pace: nothing changes for 4.9 s at 0.0, 5.0 s at 8.9 (change every 4 s)",
+  "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
+  "render_job: lifeless: {\"score\": 11.1, \"still_share\": 0.079, \"longest_still\": 1.8, \"cuts_per_10s\": 8.81, \"held_under_text\": 0.004, \"secs\": 22.7, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+ ],
+ "autofixed": [
+  {
+   "where": "text fit",
+   "rule": "text_fit",
+   "what": "fixed: lines 1-1: re-broken at whole clauses; lines 1-1: reading time: two whole clauses share one line; lines 1-1: reading time: a line is still short of its shots; the render lengthens the shot under it"
+  },
+  {
+   "where": "headline",
+   "rule": "text",
+   "what": "a Latin-only line joined to the line before",
+   "before": "دليلك إلى\n007 First Light",
+   "after": "دليلك إلى 007 First Light"
+  }
+ ],
+ "job_sha": "23c16dfa45ef8c7481a287d96d1253c93385c4ec",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 800,
+  "max_zoom": 0.56,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": 2.4,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/007-first-light-explainer-direct-reel-look-1.jpg",
+  "cards/2026-12/007-first-light-explainer-direct-reel-look-2.jpg",
+  "cards/2026-12/007-first-light-explainer-direct-reel-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:rec_calm (an explainer over gameplay cut into pieces; our music)",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "pass",
+   "what": ""
+  }
+ },
+ "job_path": "jobs/done/007-first-light-explainer-direct.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.12,
+  "fetch": 0.06,
+  "shots": 3.09,
+  "checks": 0.6,
+  "render": 2.44,
+  "after": 0.53,
+  "job": 6.72
+ },
+ "job_after_autofix": {
+  "render_lane": "server",
+  "theme": "spectacle",
+  "style": "lines",
+  "template": "trailer",
+  "skin": "house",
+  "cut": false,
+  "track": "bed",
+  "layout": "showcase",
+  "showcase_bg": "blur",
+  "showcase_fit": "full",
+  "showcase_rows": 3,
+  "head_size": 76,
+  "story_blocks": true,
+  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+  "max_zoom": 2.0,
+  "built_by": "production-2",
+  "story_class": "news",
+  "subject_person": false,
+  "person_photo": "none",
+  "name": "007-first-light-explainer-direct",
+  "story": "2026-12-29-007-first-light-explainer",
+  "game": "007 First Light",
+  "game_short": "007 First Light",
+  "game_aliases": [
+   "007 First Light",
+   "First Light"
+  ],
+  "genre": [
+   "action adventure"
+  ],
+  "label": "دليل",
+  "chip": "دليل",
+  "certainty": "ours",
+  "kind_news": "news",
+  "headline": "دليلك إلى 007 First Light",
+  "source": "المصدر: Steam",
+  "date": "2026-12-29",
+  "footage": [
+   {
+    "file": "fl-clip.mp4",
+    "repo": "live/2026-12-29/fl-clip.mp4",
+    "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/239bbe8d5c5a29c5b187490307575b75eccf9edc/live/2026-12-29/fl-clip.mp4",
+    "seconds": 14.5,
+    "start": 0,
+    "note": "calm stretches of the official gameplay trailer on the Steam page, black bars cut",
+    "game": "007 First Light",
+    "own_trailer": true,
+    "exact_game_ok": true
+   },
+   {
+    "file": "fl-cover.jpg",
+    "repo": "live/2026-12-29/fl-cover.jpg",
+    "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/239bbe8d5c5a29c5b187490307575b75eccf9edc/live/2026-12-29/fl-cover.jpg",
+    "kind": "keyart",
+    "subject": true,
+    "note": "official Steam library portrait art: young Bond",
+    "game": "007 First Light",
+    "exact_game_ok": true
+   }
+  ],
+  "footage_source": "https://store.steampowered.com/app/3768760/",
+  "spoken": "تتابعون جيمس بوند مجندًا شابًا في برنامج تدريب جهاز MI6، في قصة عن بدايات الجاسوس الشهير. صدرت اللعبة يوم 26 مايو 2026، وتطورها وتنشرها IO Interactive. ولا تذكر صفحتها على Steam دعم اللغة العربية.",
+  "credits": [
+   [
+    0,
+    5,
+    "المصدر: Steam · اللقطات من عرض اللعب",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ],
+  "opener": {
+   "auto": true,
+   "cover_fixed": true,
+   "cover_at": [
+    [
+     "fl-cover.jpg",
+     0
+    ]
+   ]
+  },
+  "cover_at": [
+   [
+    "fl-cover.jpg",
+    0
+   ]
+  ],
+  "hook": "دليلك إلى\n007 First Light",
+  "hook_short": "دليلك إلى\n007 First Light",
+  "opener_hook": "دليلك إلى\n007 First Light",
+  "hook_first": {
+   "block": "قصة بوند الأولى",
+   "line": "لعبة 007 First Light",
+   "line_at": "below"
+  },
+  "bed_reason": "an explainer over gameplay cut into pieces; our music",
+  "game_footage": false,
+  "out": "cards/2026-12/007-first-light-explainer-direct-reel.mp4",
+  "decision_log": {
+   "new": "a guide to James Bond's origin story game",
+   "cover": "(d) the game's official Steam library art: young Bond whole and lit",
+   "job": "direct job, evergreen"
+  },
+  "reel_check": {
+   "source read and first report noted": "yes: Steam page (evergreen guide)",
+   "not already posted (ledger find)": "yes: no guide before",
+   "angle before lines": "yes",
+   "footage first, official": "yes: official gameplay trailer from Steam",
+   "credit on every clip": "yes",
+   "sound": "our bed",
+   "release verbs and house rules": "yes: no em dash",
+   "names match names-ar": "yes",
+   "picture matches the lines": "yes",
+   "no graphic content in any shot": "yes: frames viewed"
+  },
+  "texts": {
+   "instagram": "جديد: لعبة Starry Sky: Spring Memories قادمة بالإنجليزية على PC\n\nتظهر صفحة اللعبة على Steam أنها ستصدر خلال 2027، بنصوص إنجليزية وأصوات يابانية. تتابعون فيها طالبة تدرس الفلك في مدرسة داخلية وعلاقتها العاطفية بأصدقاء طفولتها. ويقول موقع Siliconera إنها أول ترجمة إنجليزية رسمية للعبة.\n\nالمصدر: متجر Steam وموقع Siliconera\n\n#ألعاب #أخبار_الألعاب #StarrySky #أوتومي",
+   "x": "جديد: لعبة Starry Sky: Spring Memories قادمة بالإنجليزية على PC عبر Steam خلال 2027، بأصوات يابانية.",
+   "threads": "جديد: لعبة Starry Sky: Spring Memories قادمة بالإنجليزية على PC عبر Steam خلال 2027، بأصوات يابانية.\n\nالمصدر: متجر Steam",
+   "reel_x": "جديد: قصة أوتومي يابانية تفتح أبوابها للإنجليزية. لعبة Starry Sky: Spring Memories ستصدر على PC عبر Steam خلال 2027، وأصواتها باليابانية.",
+   "reel_threads": "جديد: قصة أوتومي يابانية تفتح أبوابها للإنجليزية. لعبة Starry Sky: Spring Memories ستصدر على PC عبر Steam خلال 2027، وأصواتها باليابانية.\n\nالمصدر: متجر Steam"
+  },
+  "text_fit": {
+   "fitted": true,
+   "result": "fixed"
+  },
+  "stations": {
+   "text_fit": {
+    "result": "fixed",
+    "at": "2026-12-28T23:38:26Z",
+    "what": "lines 1-1: re-broken at whole clauses; lines 1-1: reading time: two whole clauses share one line; lines 1-1: reading time: a line is still short of its shots; the render lengthens the shot under it"
+   },
+   "sound": {
+    "result": "pass",
+    "at": "2026-12-28T20:40:19Z"
+   },
+   "assets": {
+    "result": "pass",
+    "at": "2026-12-28T20:40:19Z"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "fixed",
+    "at": "2026-12-28T20:40:17Z",
+    "what": "lines 1-2: reading time: two whole clauses share one line; lines 1-2: reading time: a line is still short of its shots; the render lengthens the shot under it",
+    "station": "text_fit"
+   },
+   {
+    "result": "pass",
+    "at": "2026-12-28T20:40:19Z",
+    "station": "sound"
+   },
+   {
+    "result": "pass",
+    "at": "2026-12-28T20:40:19Z",
+    "station": "assets"
+   },
+   {
+    "result": "fixed",
+    "at": "2026-12-28T23:38:26Z",
+    "what": "lines 1-1: re-broken at whole clauses; lines 1-1: reading time: two whole clauses share one line; lines 1-1: reading time: a line is still short of its shots; the render lengthens the shot under it",
+    "station": "text_fit"
+   }
+  ],
+  "jingle": "rec_launch",
+  "sound": "rec_launch",
+  "sound_station": [
+   {
+    "result": "pass",
+    "what": ""
+   }
+  ],
+  "distinct_pictures": 0,
+  "freshness": {
+   "assets": [
+    {
+     "file": "ss-clip.mp4",
+     "kind": "video",
+     "date": null,
+     "how": "unknown"
+    },
+    {
+     "file": "ss-cover.jpg",
+     "kind": "keyart",
+     "date": null,
+     "how": "unknown"
+    }
+   ],
+   "latest_release": null,
+   "actions": [],
+   "secs": 0.4
+  },
+  "shots": [
+   [
+    "fl-clip.mp4",
+    0.0,
+    2.4,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "fl-clip.mp4",
+    2.4,
+    2.4,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "fl-clip.mp4",
+    4.8,
+    2.2,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "fl-clip.mp4",
+    7.0,
+    2.0,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "fl-clip.mp4",
+    9.0,
+    2.8,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "fl-clip.mp4",
+    11.8,
+    2.8,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ]
+  ],
+  "lines": [
+   [
+    0,
+    3,
+    [
+     [
+      "تتابعون جيمس بوند مجندًا شابًا في برنامج تدريب\nجهاز MI6، في قصة عن بدايات الجاسوس الشهير.\nصدرت اللعبة يوم 26 مايو 2026،",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ],
+   [
+    4,
+    5,
+    [
+     [
+      "وتطورها وتنشرها IO Interactive.\nولا تذكر صفحتها على Steam دعم اللغة العربية.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ]
+  ]
+ }
+}
