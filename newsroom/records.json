@@ -18302,8 +18302,20 @@
  },
  "2026-12-28-japan-eshop-2026-revenue-ranking": {
   "commission": "quick",
-  "since": "2026-12-28T10:10:47Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-28T15:12:00+04:00",
+    "state": "scheduled"
+   },
+   "story": {
+    "slot": "2026-12-28T11:12:00Z",
+    "state": "scheduled"
+   }
+  },
+  "note": "story scheduled for 2026-12-28T11:12:00Z",
+  "since": "2026-12-28T10:43:24Z",
+  "slot": "2026-12-28T11:12:00Z",
+  "state": "scheduled"
  },
  "2026-12-28-persona-4-revival-kenny-omega-video": {
   "commission": "reel",
@@ -18421,17 +18433,34 @@
   "forms": {
    "quick": {
     "slot": "2026-12-28T14:28:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": "2026-12-28T10:28:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "story scheduled for 2026-12-28T10:28:00Z",
-  "since": "2026-12-28T10:16:30Z",
+  "note": "quick live 2026-12-28T10:28:01Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-28T10:28:01Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2026-12-28T10:28:08Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-28T10:28:01Z",
+  "quick_at": "2026-12-28T10:28:01Z",
+  "since": "2026-12-28T10:28:01Z",
   "slot": "2026-12-28T10:28:00Z",
-  "state": "scheduled"
+  "state": "quick_out",
+  "story_at": "2026-12-28T10:28:08Z"
  },
  "2026-12-28-torchlight-infinite-assassins-creed-collab-jan-15": {
   "commission": "reel",
