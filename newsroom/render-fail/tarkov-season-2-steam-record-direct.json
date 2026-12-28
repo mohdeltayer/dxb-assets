@@ -1,14 +1,18 @@
 {
  "job": "tarkov-season-2-steam-record-direct",
- "at": "2026-12-28T10:27:10Z",
- "run": "52274890953",
+ "at": "2026-12-28T11:27:21Z",
+ "run": "52284408395",
  "verdict": "fail",
  "findings": [
+  {
+   "check": "render",
+   "detail": "shotgate: subject detector unavailable (FileNotFoundError: [Errno 2] No such file or directory: '/tmp/shotgate-eprkbyfu/4-2.png'); drift not checked"
+  },
   {
    "check": "render",
    "detail": "KeyError: 'out'"
   }
  ],
  "quick_only": false,
- "reason": "KeyError: 'out'"
+ "reason": "shotgate: subject detector unavailable (FileNotFoundError: [Errno 2] No such file or directory: '/tmp/shotgate-eprkbyfu/4-2.png'); drift not checked; KeyError: 'out'"
 }
