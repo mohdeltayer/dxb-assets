@@ -1,6 +1,6 @@
 {
  "story": "2026-12-28-pokemon-winds-waves-pokopia-development-ohmori-r2",
- "state": "sent_back",
+ "state": "approved",
  "rounds": [
   {
    "at": "2026-12-28T14:21:35Z",
@@ -34,6 +34,142 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-28T14:35:25Z",
+   "by": "final-viewer-3",
+   "file": "cards/2026-12/pokemon-winds-waves-development-ohmori-direct-r2-reel.mp4",
+   "sha": "d28d02e6c0911233c43fbfa6be1b82dabe310c2e03c8228544efd7e12ce096b1",
+   "cap_hash": "a009572a48ffb38e7aeeabb75f26ab5e4fa650674921adf100241daf0f76a618",
+   "believes": [
+    "Game Freak director Shigeru Ohmori says work on Pokémon Winds and Waves is continuing steadily.",
+    "Work on an expansion for Pokémon Pokopia is also continuing.",
+    "Winds and Waves are set in a tropical region of islands and are due in 2027 on Switch 2.",
+    "This is an outlet report (Eurogamer), with footage from the official site."
+   ],
+   "faults": [
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "cover",
+     "text": "لعبتا Winds و Waves في 2027",
+     "why": "The grey subtitle has low contrast over the legs and sand transition. It can still be read.",
+     "owner": "text_fit"
+    },
+    {
+     "kind": "renders",
+     "where": "job",
+     "text": "3 renders of pokemon-winds-waves-development-ohmori-direct-r2-reel.mp4",
+     "why": "more than two renders of the same version: an inbox card saying what keeps failing (finalview.py renders-carded <job> <card id>) before any station passes it (not cleared by the viewer)",
+     "owner": "route"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 8.0s-13.0s",
+     "text": "وكذلك العمل على توسعة لعبة Pokémon Pokopia.",
+     "why": "The pictures under this line are Winds and Waves scenes, not Pokopia. The headline stays on Winds and Waves and the line names Pokopia, so a viewer could at most briefly take the scenery for the expansion."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-28T14:36:13Z",
+   "by": "final-viewer-4",
+   "file": "cards/2026-12/pokemon-winds-waves-development-ohmori-direct-r2-reel.mp4",
+   "sha": "d28d02e6c0911233c43fbfa6be1b82dabe310c2e03c8228544efd7e12ce096b1",
+   "cap_hash": "a009572a48ffb38e7aeeabb75f26ab5e4fa650674921adf100241daf0f76a618",
+   "believes": [
+    "Development on the new Pokémon Winds and Waves is going steadily, according to director Shigeru Ohmori, as reported by Eurogamer.",
+    "Work on an expansion for Pokémon Pokopia is also going steadily.",
+    "Both games are set in a tropical region of islands and are due in 2027 on Switch 2.",
+    "The footage shown comes from the official website of the games."
+   ],
+   "faults": [
+    {
+     "kind": "renders",
+     "where": "job",
+     "text": "3 renders of pokemon-winds-waves-development-ohmori-direct-r2-reel.mp4",
+     "why": "more than two renders of the same version: an inbox card saying what keeps failing (finalview.py renders-carded <job> <card id>) before any station passes it (not cleared by the viewer)",
+     "owner": "route"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 8.0s-13.0s",
+     "text": "وكذلك العمل على توسعة لعبة Pokémon Pokopia.",
+     "why": "The line about the Pokopia expansion runs over Winds and Waves scenery, so a viewer could briefly take these shots to be Pokopia. The persistent Winds and Waves headline limits the confusion."
+    },
+    {
+     "kind": "attribution",
+     "severity": "minor",
+     "where": "frame 3.0s-5.5s",
+     "text": "أكد المخرج شيغيرو أوموري أن العمل مستمر بثبات.",
+     "why": "The screen does not say he is at Game Freak or that the remark was made to Famitsu. The source supports the statement, and the captions name Game Freak."
+    },
+    {
+     "kind": "caption",
+     "severity": "minor",
+     "where": "x",
+     "text": "هل اخترتم رفيقكم الأول؟",
+     "why": "The Reel never mentions the starter Pokémon, and the games are not out yet. It reads as an engagement question and the same caption gives 2027. The Threads caption is identical."
+    }
+   ],
+   "result": "held"
+  },
+  {
+   "at": "2026-12-28T14:36:47Z",
+   "by": "final-viewer-4",
+   "file": "cards/2026-12/pokemon-winds-waves-development-ohmori-direct-r2-reel.mp4",
+   "sha": "d28d02e6c0911233c43fbfa6be1b82dabe310c2e03c8228544efd7e12ce096b1",
+   "cap_hash": "a009572a48ffb38e7aeeabb75f26ab5e4fa650674921adf100241daf0f76a618",
+   "believes": [
+    "Development on the new Pokémon Winds and Waves is going steadily, according to director Shigeru Ohmori, as reported by Eurogamer.",
+    "Work on an expansion for Pokémon Pokopia is also going steadily.",
+    "Both games are set in a tropical region of islands and are due in 2027 on Switch 2.",
+    "The footage shown comes from the official website of the games."
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 8.0s-13.0s",
+     "text": "وكذلك العمل على توسعة لعبة Pokémon Pokopia.",
+     "why": "The line about the Pokopia expansion runs over Winds and Waves scenery, so a viewer could briefly take these shots to be Pokopia. The persistent Winds and Waves headline limits the confusion."
+    },
+    {
+     "kind": "attribution",
+     "severity": "minor",
+     "where": "frame 3.0s-5.5s",
+     "text": "أكد المخرج شيغيرو أوموري أن العمل مستمر بثبات.",
+     "why": "The screen does not say he is at Game Freak or that the remark was made to Famitsu. The source supports the statement, and the captions name Game Freak."
+    },
+    {
+     "kind": "caption",
+     "severity": "minor",
+     "where": "x",
+     "text": "هل اخترتم رفيقكم الأول؟",
+     "why": "The Reel never mentions the starter Pokémon, and the games are not out yet. It reads as an engagement question and the same caption gives 2027. The Threads caption is identical."
+    }
+   ],
+   "result": "approved"
   }
- ]
+ ],
+ "held": {
+  "at": "2026-12-28T14:36:13Z",
+  "reason": "renders (route): 3 renders of pokemon-winds-waves-development-ohmori-direct-r2-reel.mp4"
+ },
+ "approval": {
+  "id": "fv-d28d02e6c0-a00957",
+  "sha": "d28d02e6c0911233c43fbfa6be1b82dabe310c2e03c8228544efd7e12ce096b1",
+  "cap_hash": "a009572a48ffb38e7aeeabb75f26ab5e4fa650674921adf100241daf0f76a618",
+  "file": "cards/2026-12/pokemon-winds-waves-development-ohmori-direct-r2-reel.mp4",
+  "at": "2026-12-28T14:36:47Z",
+  "by": "final-viewer-4"
+ }
 }
