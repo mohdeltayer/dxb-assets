@@ -443439,5 +443439,234 @@
   "sound": "bed:launch (a date story over earlier-season footage: our bed)",
   "footage": true,
   "upload_secs": 4.0
+ },
+ {
+  "name": "finish-the-kabsa-date-direct-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-28T12:30Z",
+  "stages": {
+   "checks": 4.5,
+   "montage": 17.3,
+   "text": 41.4,
+   "audio": 0.7,
+   "outro": 21.9
+  },
+  "total": 85.9,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-28T12:29Z",
+  "finished_at": "2026-12-28T12:30Z",
+  "render_min": 1.43,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "kabsa-gameplay.mp4",
+    "start": 0,
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "mbps": 4.74,
+    "rows": 720,
+    "zoom": 0.84,
+    "zoom_fill": 2.67,
+    "lowbit": false
+   },
+   {
+    "shot": 1,
+    "file": "kabsa-gameplay.mp4",
+    "start": 2.7,
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "mbps": 4.74,
+    "rows": 720,
+    "zoom": 0.84,
+    "zoom_fill": 2.67,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "kabsa-gameplay.mp4",
+    "start": 5.3,
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "mbps": 4.74,
+    "rows": 720,
+    "zoom": 0.84,
+    "zoom_fill": 2.67,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "kabsa-gameplay.mp4",
+    "start": 8.3,
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "mbps": 4.74,
+    "rows": 720,
+    "zoom": 0.84,
+    "zoom_fill": 2.67,
+    "lowbit": false
+   },
+   {
+    "shot": 4,
+    "file": "kabsa-gameplay.mp4",
+    "start": 11.5,
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "mbps": 4.74,
+    "rows": 720,
+    "zoom": 0.84,
+    "zoom_fill": 2.67,
+    "lowbit": false
+   },
+   {
+    "shot": 5,
+    "file": "kabsa-cover.jpg",
+    "still": true,
+    "zoom": 2.13
+   },
+   {
+    "shot": 6,
+    "file": "kabsa-cover.jpg",
+    "still": true,
+    "zoom": 2.13
+   },
+   {
+    "shot": 7,
+    "file": "kabsa-cover.jpg",
+    "still": true,
+    "zoom": 2.13
+   }
+  ],
+  "source_summary": {
+   "min_height": 720,
+   "max_zoom": 2.13,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 2.67,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "hook-first (key art (Steam hero): art-05b1ef489e3f.jpg)",
+  "cover_rung": "hook-first: official art",
+  "cover_art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5623480/d1220d837933299e62e944d630e6e3d33bdf7262/library_hero_2x.jpg?t=1798299006",
+  "cover_rule4": "hook-first checks: perhaps a face",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -20.34,
+   "input_tp": -10.82,
+   "gain_db": 6.34,
+   "target": -14.0,
+   "card_untouched_from": 24.888,
+   "result": "fixed",
+   "what": "body -20.3 LUFS, -10.8 dBTP: one gain of +6.34 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 43.3,
+   "still_share": 0.423,
+   "longest_still": 4.5,
+   "cuts_per_10s": 1.61,
+   "held_under_text": 0.012,
+   "secs": 24.8,
+   "storybook": false,
+   "mode": "report-only",
+   "over": true
+  },
+  "pipeline": {
+   "fetch": 1.2,
+   "shots": 12.1,
+   "checks": 77.1,
+   "render": 288.0,
+   "after": 31.1
+  },
+  "softgate": {
+   "warnings": 14,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 0,
+     "step": "frames",
+     "why": "kept: source text: January January [text]"
+    },
+    {
+     "kind": "picture",
+     "slot": 2,
+     "step": "frames",
+     "why": "kept: source text: TRS Sage [text] [text]; source text: tho Start ourhand thy"
+    },
+    {
+     "kind": "picture",
+     "slot": 3,
+     "step": "frames",
+     "why": "kept: source text: [text] [text]; source text: thousand bell Fillyo ARS"
+    },
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "frames",
+     "why": "kept: source text: Burnitoff Burnitoff [text] [text]; source text: [text]"
+    },
+    {
+     "kind": "picture",
+     "slot": 5,
+     "step": "frames",
+     "why": "kept: source text: milli Saynomore milli Saynomore; source text: million million riyals [text]; source text: million riyals million riyals"
+    },
+    {
+     "kind": "picture",
+     "slot": 6,
+     "step": "frames",
+     "why": "kept: source text: [text] [text] [text]"
+    },
+    {
+     "kind": "picture",
+     "slot": 7,
+     "step": "frames",
+     "why": "kept: source text: billion billion [text] [text]"
+    },
+    {
+     "kind": "picture",
+     "slot": 5,
+     "step": "c",
+     "why": "blocked (end slate): the official still kabsa-cover.jpg with slow motion"
+    },
+    {
+     "kind": "picture",
+     "slot": 6,
+     "step": "c",
+     "why": "blocked (end slate): the official still kabsa-cover.jpg with slow motion"
+    },
+    {
+     "kind": "picture",
+     "slot": 7,
+     "step": "c",
+     "why": "blocked (end slate): the official still kabsa-cover.jpg with slow motion"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 411,
+  "queue_wait_secs": 2,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 876,
+  "peak_mem_mb": 2036,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 61571,
+  "peak_disk_mb": 62861,
+  "min_disk_free_mb": 183245,
+  "setup_min": 0.12,
+  "story": "finish-the-kabsa-date-direct",
+  "job_sha": "1a3c6dead1d92e6bc43f16636e1880f7d340e1e4",
+  "dispatches": 1,
+  "sound": "bed:launch (a date story over gameplay: our bed)",
+  "footage": true
  }
 ]
