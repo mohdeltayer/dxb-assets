@@ -1,6 +1,6 @@
 {
  "story": "2026-12-28-torchlight-infinite-assassins-creed-collab-jan-15",
- "state": "sent_back",
+ "state": "approved",
  "rounds": [
   {
    "at": "2026-12-28T11:06:28Z",
@@ -41,6 +41,71 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-28T11:54:00Z",
+   "by": "a3e4a25cb2fb46f07",
+   "file": "cards/2026-12/torchlight-assassins-creed-collab-direct-reel-v3.mp4",
+   "sha": "31d76103adf749d97c00eecdfad2d1aa8f7724e99e2fa2b39ade6eb9cea84d0d",
+   "cap_hash": "35b8b23104d9ba3ee017458c9be67110dbd414a711e24ecdf55a58b4da881b46",
+   "believes": [
+    "An Assassin's Creed collaboration is coming to Torchlight: Infinite with the new season SS15 on 15 January 2027 at 6 a.m. Dubai time.",
+    "A broadcast on 8 January at 9 p.m. Dubai time will show the season details.",
+    "The game is free on PC, iOS and Android.",
+    "The company (XD Games) announced this, and the footage shown is from an earlier season of the game, not the collaboration."
+   ],
+   "faults": [
+    {
+     "kind": "cover_not_full",
+     "where": "body",
+     "text": "plain ground above and below the trailer at 11.0 s (29%), 15.4 s (28%)",
+     "why": "the body must show the blurred clip behind the trailer, never the plain ground (body_backdrop blur, Mohammad 15 Dec 2026); the viewer cannot clear this (not cleared by the viewer)",
+     "owner": "cover"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 11.0s / 15.4s (code flag)",
+     "text": "Dark, near-flat areas above and below the trailer band",
+     "why": "The sampled frames (10.5s, 13.0s, 15.5s) show a heavily dimmed, blurred backdrop that reads as almost plain navy, mainly at the top. Nothing looks broken or empty to a viewer and no belief changes, but the code flag on the body backdrop rule is left standing."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-28T12:04:30Z",
+   "by": "a430e0644859d1ddf",
+   "file": "cards/2026-12/torchlight-assassins-creed-collab-direct-reel-v4.mp4",
+   "sha": "7134c80cc29d990ac497d12f4ad44a1e44d5970bae6e9aa9ec4d701492b5b677",
+   "cap_hash": "35b8b23104d9ba3ee017458c9be67110dbd414a711e24ecdf55a58b4da881b46",
+   "believes": [
+    "An Assassin's Creed collaboration is coming to Torchlight: Infinite with the new season SS15.",
+    "It starts on 15 January 2027 at 6 a.m. Dubai time.",
+    "A broadcast on 8 January at 9 p.m. Dubai time will show the season details.",
+    "The game is free on PC, iOS and Android.",
+    "The company behind the game, XD Games, announced this itself."
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "frame 18.0s-20.5s",
+     "text": "واللعبة مجانية على PC و iOS و Android.",
+     "why": "The first text line sits tight against the bottom edge of the taller footage panel. It is still fully readable."
+    }
+   ],
+   "result": "approved"
   }
- ]
+ ],
+ "approval": {
+  "id": "fv-7134c80cc2-35b8b2",
+  "sha": "7134c80cc29d990ac497d12f4ad44a1e44d5970bae6e9aa9ec4d701492b5b677",
+  "cap_hash": "35b8b23104d9ba3ee017458c9be67110dbd414a711e24ecdf55a58b4da881b46",
+  "file": "cards/2026-12/torchlight-assassins-creed-collab-direct-reel-v4.mp4",
+  "at": "2026-12-28T12:04:30Z",
+  "by": "a430e0644859d1ddf"
+ }
 }
