@@ -95,6 +95,23 @@ def fact_rows(d, text):
     return None, []
 
 
+# The line for who made the game (samples, card adv-20261229-to-p1-bundle-card-developer-line-samples): the picture's height,
+# the name, news and description rows below it, the maker's row, and its sizes. No maker, or one that fits no size: today's card.
+MAKER = {'A': (PIC, (114, 210), (276,), None, 330, (44, 42, 40)),              # last row, the picture untouched, rows closer
+         'B': (PIC - 56, (114, 218), (306,), (284, 338), (372, 394), (48, 46, 44)),   # last row, larger, the picture 56 px shorter
+         'C': (PIC, (114, 258), (322,), None, 172, (44, 42, 40))}              # right under the game's name
+
+
+def maker_row(d, c, facts):
+    """(style, size, text) for «من تطوير <name>», or None: unknown, too long for one row, or no room beside a two-row fact."""
+    name, st = ' '.join(str(c.get('maker') or '').split()), MAKER.get(c.get('maker_style') or '')
+    if not name or not st or (facts == 2 and not st[3]):
+        return None
+    t = 'من تطوير ' + name + ('\u200e' if re.search(r'[.!?)]$', name) else '')
+    s = next((s for s in st[5] if width(d, t, 'Medium', s) <= COL), None)
+    return (st, s, t) if s else None
+
+
 def cover(im, w, h, fx=0.5, fy=0.5, zoom=1):
     """Fill w x h, cropped around the focus point; nothing is stretched."""
     s = max(w / im.width, h / im.height) * max(1, zoom)
@@ -155,7 +172,9 @@ def build(c, out):
     for r in [r for _, r in hrows] + frows:
         if not SC.ARABIC_START.match(r):
             bad.append(f'row opens on Latin: {r}')
-    ph = PIC
+    mk = maker_row(d, c, len(frows))
+    ph = mk[0][0] if mk else PIC
+    heads, one, two = (mk[0][1], mk[0][2], mk[0][3]) if mk else ((114, 218), (306,), (284, 338))
     fx, fy = c.get('focus') or (0.5, 0.5)
     whole = no_bars(QM.fetch(c['image']).convert('RGB'))
     pic, scale = cover(whole, W, ph, fx, fy, c.get('zoom') or 1)
@@ -170,10 +189,14 @@ def build(c, out):
     x1, y1 = W - M, ph - 26
     d.rounded_rectangle((x1 - cw, y1 - ch, x1, y1), 16, fill=CT.COLOUR[c['certainty']])
     d.text((x1 - cw / 2, y1 - ch / 2), c['label'], font=f, anchor='mm', fill=QM.GROUND, **AR)
-    for (hs, r), base in zip(hrows, (ph + 114, ph + 218)):
+    for (hs, r), base in zip(hrows, (ph + y for y in heads)):
         flush(d, base, r, QM.font('Bold', hs), ink)
-    for r, base in zip(frows, (ph + 306,) if len(frows) == 1 else (ph + 284, ph + 338)):
+    for r, base in zip(frows, (ph + y for y in (one if len(frows) == 1 else two))):
         flush(d, base, r, QM.font('Medium', fs), soft)
+    if mk:
+        at = mk[0][4]
+        flush(d, ph + (at if isinstance(at, int) else at[len(frows) - 1]), mk[2], QM.font('Medium', mk[1]), soft)
+        info.update(maker=mk[2], maker_px=mk[1])
     top = H - FOOT
     if blur:
         line = Image.new('RGB', (W - 2 * M, 2), (255, 255, 255))

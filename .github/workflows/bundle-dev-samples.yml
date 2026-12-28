@@ -1,0 +1,40 @@
+# Branch only, samples only (card adv-20261229-to-p1-bundle-card-developer-line-samples): draws the bundle card samples with the
+# house font and keeps them as an artifact for 3 days. Posts nothing, commits nothing.
+name: bundle-dev-samples
+on:
+  push:
+    branches: ['claude/dxb-assets-flex-update-9la968']
+    paths: ['samples/bundle-dev/**']
+permissions:
+  contents: read
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout: |
+            templates
+            samples/bundle-dev
+            ops
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Cards
+        env:
+          FONTS_TOKEN: ${{ secrets.FONTS_TOKEN }}
+        run: |
+          repo="$RUNNER_TEMP/dxb-fonts"; f="$RUNNER_TEMP/dubai-fonts"; mkdir -p "$f"
+          git clone -q --depth 1 "https://x-access-token:${FONTS_TOKEN}@github.com/mohdeltayer/dxb-fonts.git" "$repo"
+          unzip -q -C -j -o "$repo/dubai.zip" '*.ttf' -d "$f"; rm -rf "$repo"
+          python -m pip install -q --only-binary :all: pillow==11.0.0 numpy scipy soundfile pedalboard
+          DUBAI_FONTS="$f" python samples/bundle-dev/draw.py "$RUNNER_TEMP/out"
+          (cd templates && DUBAI_FONTS="$f" python test_bundlecard.py)
+      - uses: actions/upload-artifact@v4
+        with:
+          name: bundle-dev
+          path: ${{ runner.temp }}/out
+          retention-days: 3
