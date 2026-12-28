@@ -1036,7 +1036,7 @@ def _show_mask(bw, bh):
 
 
 def _bg_dim(f, s):
-    return SHOW_BG_DIMS.get((f, round(float(s), 2)), SHOW_BG_DIM)
+    return SHOW_BG_DIMS.get((f, round(float(s or 0), 2)), SHOW_BG_DIM)      # a still has no start (None)
 
 
 def _show_pad(bars, pre, post, fo=None, d=None, dim=None):

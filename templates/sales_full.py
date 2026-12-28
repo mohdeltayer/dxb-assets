@@ -360,7 +360,6 @@ def reel(rows, week_label, date, out, hardware=(), hook='من تصدّر مبي�
             done = os.path.splitext(out)[0] + '-draft.mp4'
             shutil.move(body, done)
             return done, starts, end
-        import themebeds as TB                          # NUMBERS on recorded instruments while that switch is on
-        return outro.append(body, out, TB.style_for({'label': 'أرقام'}, 'stats'), accent=accent), starts, end
+        return outro.append(body, out, 'stats', accent=accent), starts, end
     finally:
         shutil.rmtree(tmp, ignore_errors=True)

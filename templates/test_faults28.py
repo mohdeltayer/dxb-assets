@@ -141,6 +141,22 @@ class Backdrop(unittest.TestCase):
         self.assertEqual([k[0] for k in lifted], ['1.png'])
         self.assertTrue(job['backdrop_dim']['dim'] < lifted[('1.png', 0.0)] <= RJ.BACKDROP_LIFT)
 
+    def test_a_still_without_a_start_is_drawn_with_its_dim(self):   # the replay of 28 Dec: float(None) stopped 7 of 10
+        Image.new('RGB', (640, 360), (50, 44, 80)).save(self.d + 's.png')
+        RJ.backdrop_dim({}, [['s.png', None, 1.0, 0.5]])
+        dim = reel._bg_dim('s.png', None)
+        self.assertGreater(dim, 0.5)
+        with M.patch.object(reel, 'SHOWCASE', (0, 629, 1080, 606)), M.patch.object(reel, 'SHOW_BG', 'blur'), \
+                M.patch.object(reel.C, 'U', self.d):
+            out = self.d + 'o.mkv'
+            reel.montage([('s.png', None, 1.0, 0.5)] * 2, out, 'test picture', fast=True)
+            fr = self.d + 'o.png'
+            import subprocess
+            subprocess.run(['ffmpeg', '-y', '-v', 'error', '-ss', '0.5', '-i', out, '-frames:v', '1', fr], check=True)
+        got = np.asarray(Image.open(fr).convert('RGB'), float)[1400:1800].mean(axis=(0, 1))
+        want = np.array([50 * dim, 44 * dim, 80 * (dim + 0.06)])
+        self.assertLess(float(np.abs(got - want).max()), 6)
+
     def test_too_dark_to_be_seen_stops(self):
         job, _ = self.plan(*[Image.new('RGB', (640, 360), (20, 19, 44))] * 3)
         self.assertIn('plain ground', job['backdrop_dim']['plain'])
