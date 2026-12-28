@@ -18093,17 +18093,34 @@
   "forms": {
    "quick": {
     "slot": "2026-12-28T16:40:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": null,
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-28T16:40:00+04:00",
-  "since": "2026-12-28T12:14:39Z",
+  "note": "quick live 2026-12-28T12:40:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-28T12:40:00Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2026-12-28T12:40:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-28T12:40:00Z",
+  "quick_at": "2026-12-28T12:40:00Z",
+  "since": "2026-12-28T12:40:00Z",
   "slot": "2026-12-28T16:40:00+04:00",
-  "state": "scheduled"
+  "state": "published",
+  "story_at": "2026-12-28T12:40:00Z"
  },
  "2026-12-28-draw-a-lie-release-jan-14": {
   "commission": "quick",
@@ -18366,8 +18383,20 @@
  },
  "2026-12-28-gundam-battle-operation-2-online-end-2027": {
   "commission": "quick",
-  "since": "2026-12-28T12:10:35Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-28T17:15:00+04:00",
+    "state": "scheduled"
+   },
+   "story": {
+    "slot": null,
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-28T17:15:00+04:00",
+  "since": "2026-12-28T12:45:33Z",
+  "slot": "2026-12-28T17:15:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-28-hades-2-silksong-switch-us-eshop-price-cut": {
   "commission": "quick",
