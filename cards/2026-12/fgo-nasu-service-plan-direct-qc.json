@@ -1,0 +1,370 @@
+{
+ "name": "fgo-nasu-service-plan-direct",
+ "out": "cards/2026-12/fgo-nasu-service-plan-direct-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "frames",
+   "detail": "shot 2: fgo-boc.mp4 at 28.0 s: mostly empty (100%); soft or blurred (2.8); soft or blurred (3.6); washed out; no clean moment among 4 candidates, kept"
+  },
+  {
+   "stage": "look",
+   "detail": "theme spectacle would be the third in a row (persona-4-revival-kenny-omega-video-direct, persona-4-revival-kenny-omega-video-direct-r2); pick the next nearest to the game's palette from cold, stylized, playful, emerald, gold (no three in a row, 9 Nov 2026); rendering with theme stylized, the one rested longest"
+  },
+  {
+   "stage": "pace",
+   "detail": "pace: nothing changes for 4.3 s at 0.0 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
+  },
+  {
+   "stage": "smear",
+   "detail": "ValueError: /home/runner/actions-runner/_work/dxb-assets/dxb-assets/cards/2026-12/fgo-nasu-service-plan-direct-reel-v1.mp4: blocky smear at 15.63 to 16.07 s (peak 60.0); look at the frames, then re-fetch the source or pass block_ok=[[t0, t1, reason]]"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 0,
+   "step": "frames",
+   "why": "moved to fgo-boc.mp4 at 10.45 s (soft or blurred (3.3))"
+  },
+  {
+   "kind": "picture",
+   "slot": 2,
+   "step": "frames",
+   "why": "kept: mostly empty (100%); soft or blurred (2.8); soft or blurred (3.6); washed out"
+  },
+  {
+   "kind": "picture",
+   "slot": 4,
+   "step": "a",
+   "why": "blocked (end slate): moved to fgo-boc.mp4 at 42.73 s (evenly spaced)"
+  },
+  {
+   "kind": "text",
+   "slot": "reel",
+   "step": "a",
+   "why": "soft shade under line group(s) [0, 1]: bright footage behind them"
+  }
+ ],
+ "job_to_pass_min": 4.5,
+ "at": "2026-12-28T04:26:27Z",
+ "findings": [],
+ "notes": [
+  "length 16.1 s before the end card (target 12 to 20 s)",
+  "pace: nothing changes for 4.3 s at 0.0 (change every 4 s)",
+  "source quality: fgo-boc.mp4: low bitrate 2.0 Mbps (floor 2.2 Mbps for 1200x674 at 24 fps) (lowbit)",
+  "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
+  "render_job: lifeless: {\"score\": 2.5, \"still_share\": 0.011, \"longest_still\": 0.1, \"cuts_per_10s\": 11.89, \"held_under_text\": 0.108, \"secs\": 18.5, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+ ],
+ "autofixed": [
+  {
+   "where": "headline",
+   "rule": "text",
+   "what": "a Latin-only line joined to the line before",
+   "before": "كان مقررًا أن تنتهي خدمة\nFate/Grand Order",
+   "after": "كان مقررًا أن تنتهي خدمة Fate/Grand Order"
+  }
+ ],
+ "job_sha": "54acaceec3137b7ee448022b233f67fe820d5aa8",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 674,
+  "max_zoom": 0.9,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": 2.85,
+  "lowbit_shots": 5
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/fgo-nasu-service-plan-direct-look-1.jpg",
+  "cards/2026-12/fgo-nasu-service-plan-direct-look-2.jpg",
+  "cards/2026-12/fgo-nasu-service-plan-direct-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:neon (a creator interview over footage; our bed)",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "pass",
+   "what": ""
+  }
+ },
+ "job_path": "jobs/done/fgo-nasu-service-plan-direct.json",
+ "stage_minutes": {
+  "queue": 0.02,
+  "setup": 0.12,
+  "fetch": 0.09,
+  "shots": 0.11,
+  "checks": 0.88,
+  "render": 1.75,
+  "after": 0.36,
+  "job": 3.18
+ },
+ "job_after_autofix": {
+  "story_class": "news",
+  "built_by": "production-2",
+  "render_lane": "server",
+  "theme": "spectacle",
+  "style": "lines",
+  "template": "trailer",
+  "skin": "house",
+  "cut": false,
+  "track": "bed",
+  "jingle": "neon_c",
+  "sound": "neon_c",
+  "layout": "showcase",
+  "showcase_bg": "blur",
+  "showcase_fit": "full",
+  "showcase_rows": 3,
+  "head_size": 76,
+  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+  "max_zoom": 2.0,
+  "kind_news": "interview",
+  "name": "fgo-nasu-service-plan-direct",
+  "story": "2026-12-28-fgo-nasu-service-end-plan",
+  "out": "cards/2026-12/fgo-nasu-service-plan-direct-reel-v1.mp4",
+  "footage": [
+   {
+    "file": "fgo-boc.mp4",
+    "url": "https://www.fate-go.jp/update/boc/video/boc.mp4",
+    "seconds": 57,
+    "start": 0,
+    "note": "official video on the game's own site fate-go.jp",
+    "own_trailer": true
+   },
+   {
+    "file": "fgo-artoria.jpg",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/27/48/c7/2748c7c0-9d99-4612-f5bd-abe58a5a1a17/070509_2208x1242_240530102031.jpg/2208x1242bb.jpg",
+    "kind": "keyart",
+    "subject": true,
+    "note": "publisher's App Store page (Aniplex), Artoria with the game logo"
+   }
+  ],
+  "shots": [
+   [
+    "fgo-boc.mp4",
+    0.3,
+    3.2,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "fgo-boc.mp4",
+    4.2,
+    3.2,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "fgo-boc.mp4",
+    28.0,
+    3.2,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "fgo-boc.mp4",
+    36.0,
+    3.2,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "fgo-boc.mp4",
+    48.0,
+    3.4,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ]
+  ],
+  "lines": [
+   [
+    0,
+    2,
+    [
+     [
+      "يقول كاتب قصة اللعبة كينوكو ناسو إن الخطة\nقبل 8 سنوات كانت أن يُغلقها\nالفريق مع نهاية الفصل الأخير.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ],
+   [
+    3,
+    4,
+    [
+     [
+      "لكن حماس اللاعبين ومرافقتهم الطويلة\nللعبة جعلا إنهاءها صعبًا.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    4,
+    "المصدر: Famitsu · اللقطات: Aniplex",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ],
+  "spoken": "يقول كاتب قصة اللعبة كينوكو ناسو إن الخطة قبل 8 سنوات كانت أن يُغلقها الفريق مع نهاية الفصل الأخير. لكن حماس اللاعبين ومرافقتهم الطويلة للعبة جعلا إنهاءها صعبًا.",
+  "headline": "كان مقررًا أن تنتهي خدمة Fate/Grand Order",
+  "label": "حوار",
+  "chip": "حوار",
+  "game": "Fate/Grand Order",
+  "game_short": "Fate/Grand Order",
+  "game_key": "fate grand order",
+  "genre": [
+   "rpg",
+   "mobile"
+  ],
+  "hook": "كان سينتهي\nFate/Grand Order",
+  "hook_first": {
+   "block": "كانت ستنتهي",
+   "line": "لعبة Fate/Grand Order"
+  },
+  "texts": {
+   "instagram": "كان مقررًا أن تنتهي خدمة Fate/Grand Order\n\nحوار: يقول كينوكو ناسو (Kinoko Nasu)، كاتب قصة Fate/Grand Order، إن الخطة قبل 8 سنوات كانت إنهاء الخدمة مع انتهاء الفصل الأخير. لكن حماس اللاعبين ومرافقتهم الطويلة للعبة جعلا إنهاءها صعبًا.\n\nجاء ذلك في حوار مع فاميتسو (Famitsu) أُجري في يونيو 2026.\n\nالمصدر: Famitsu\n\n#ألعاب #أخبار_الألعاب #FateGrandOrder #FGO",
+   "x": "حوار: هل تلعبون Fate/Grand Order؟ يقول كاتب قصتها كينوكو ناسو (Kinoko Nasu) إن الخطة قبل 8 سنوات كانت إنهاء الخدمة مع انتهاء الفصل الأخير، لكن حماس اللاعبين ومرافقتهم الطويلة للعبة جعلا إنهاءها صعبًا. جاء ذلك في حوار مع فاميتسو (Famitsu).",
+   "threads": "حوار: هل تلعبون Fate/Grand Order؟ يقول كاتب قصتها كينوكو ناسو (Kinoko Nasu) إن الخطة قبل 8 سنوات كانت إنهاء الخدمة مع انتهاء الفصل الأخير، لكن حماس اللاعبين ومرافقتهم الطويلة للعبة جعلا إنهاءها صعبًا.\n\nالمصدر: حوار فاميتسو (Famitsu)",
+   "reel_x": "حوار: لماذا لم تُغلق Fate/Grand Order مع نهاية قصتها؟ يقول كاتبها كينوكو ناسو (Kinoko Nasu) إن ذلك كان المقرر قبل 8 سنوات، لكن حماس اللاعبين غيّر الأمر. من حوار مع فاميتسو (Famitsu).",
+   "reel_threads": "حوار: لماذا لم تُغلق Fate/Grand Order مع نهاية قصتها؟ يقول كاتبها كينوكو ناسو (Kinoko Nasu) إن ذلك كان المقرر قبل 8 سنوات، لكن حماس اللاعبين غيّر الأمر. من حوار مع فاميتسو (Famitsu).\n\nالمصدر: Famitsu\nhttps://www.famitsu.com/article/202612/97545"
+  },
+  "source": "المصدر: Famitsu",
+  "date": "2026-12-28",
+  "opener": {
+   "cover_at": [
+    [
+     "fgo-artoria.jpg",
+     0
+    ]
+   ],
+   "cover_fixed": true
+  },
+  "certainty": "confirmed",
+  "bed_reason": "a creator interview over footage; our bed",
+  "decision_log": {
+   "new": "the writer says the service was planned to end with the last chapter",
+   "cover": "(c) Artoria with the game logo, publisher's App Store page",
+   "beats": "planned to end 8 years ago, players made it hard"
+  },
+  "hook_short": "كان سينتهي\nFate/Grand Order",
+  "cover_at": [
+   [
+    "fgo-artoria.jpg",
+    0
+   ]
+  ],
+  "cut_ok": [
+   [
+    "fgo-boc.mp4",
+    0.3,
+    "one stretch of the official video"
+   ],
+   [
+    "fgo-boc.mp4",
+    4.2,
+    "one stretch of the official video"
+   ],
+   [
+    "fgo-boc.mp4",
+    28.0,
+    "one stretch of the official video"
+   ],
+   [
+    "fgo-boc.mp4",
+    36.0,
+    "one stretch of the official video"
+   ],
+   [
+    "fgo-boc.mp4",
+    48.0,
+    "one stretch of the official video"
+   ]
+  ],
+  "frame_ok": [
+   [
+    "fgo-boc.mp4",
+    0.3,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "fgo-boc.mp4",
+    4.2,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "fgo-boc.mp4",
+    28.0,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "fgo-boc.mp4",
+    36.0,
+    "showcase layout shows the whole frame"
+   ],
+   [
+    "fgo-boc.mp4",
+    48.0,
+    "showcase layout shows the whole frame"
+   ]
+  ],
+  "reel_check": {
+   "source read and first report noted": "yes: Famitsu interview, 28 Dec 12:00 JST",
+   "not already posted (ledger find)": "yes: no post in Buffer or the story files",
+   "angle before lines": "yes",
+   "footage first, official": "yes: fate-go.jp video, App Store art",
+   "credit on every clip": "yes",
+   "sound": "bed",
+   "picture matches the lines": "yes",
+   "no graphic content in any shot": "yes: frame sheet viewed"
+  },
+  "text_fit": {
+   "fitted": true,
+   "result": "pass"
+  },
+  "stations": {
+   "text_fit": {
+    "result": "pass",
+    "at": "2026-12-28T04:23:07Z",
+    "what": "cover hook: no form fits two lines by the estimate; the cover's own font check decides"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "pass",
+    "at": "2026-12-28T04:23:07Z",
+    "what": "cover hook: no form fits two lines by the estimate; the cover's own font check decides",
+    "station": "text_fit"
+   }
+  ]
+ }
+}

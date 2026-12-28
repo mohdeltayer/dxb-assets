@@ -440424,5 +440424,180 @@
   "sound": "trailer",
   "footage": true,
   "upload_secs": 3.0
+ },
+ {
+  "name": "fgo-nasu-service-plan-direct-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-28T04:25Z",
+  "stages": {
+   "checks": 3.4,
+   "montage": 11.4,
+   "text": 19.6,
+   "audio": 0.4,
+   "outro": 10.4
+  },
+  "total": 45.3,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-28T04:24Z",
+  "finished_at": "2026-12-28T04:25Z",
+  "render_min": 0.76,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "fgo-boc.mp4",
+    "start": 10.45,
+    "width": 1200,
+    "height": 674,
+    "fps": 23.98,
+    "mbps": 2.0,
+    "rows": 674,
+    "zoom": 0.9,
+    "zoom_fill": 2.85,
+    "lowbit": true
+   },
+   {
+    "shot": 1,
+    "file": "fgo-boc.mp4",
+    "start": 4.2,
+    "width": 1200,
+    "height": 674,
+    "fps": 23.98,
+    "mbps": 2.0,
+    "rows": 674,
+    "zoom": 0.9,
+    "zoom_fill": 2.85,
+    "lowbit": true
+   },
+   {
+    "shot": 2,
+    "file": "fgo-boc.mp4",
+    "start": 28.0,
+    "width": 1200,
+    "height": 674,
+    "fps": 23.98,
+    "mbps": 2.0,
+    "rows": 674,
+    "zoom": 0.9,
+    "zoom_fill": 2.85,
+    "lowbit": true
+   },
+   {
+    "shot": 3,
+    "file": "fgo-boc.mp4",
+    "start": 36.0,
+    "width": 1200,
+    "height": 674,
+    "fps": 23.98,
+    "mbps": 2.0,
+    "rows": 674,
+    "zoom": 0.9,
+    "zoom_fill": 2.85,
+    "lowbit": true
+   },
+   {
+    "shot": 4,
+    "file": "fgo-boc.mp4",
+    "start": 42.73,
+    "width": 1200,
+    "height": 674,
+    "fps": 23.98,
+    "mbps": 2.0,
+    "rows": 674,
+    "zoom": 0.9,
+    "zoom_fill": 2.85,
+    "lowbit": true
+   }
+  ],
+  "source_summary": {
+   "min_height": 674,
+   "max_zoom": 0.9,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 2.85,
+   "lowbit_shots": 5
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "hook-first (key art (press kit): fgo-artoria.jpg)",
+  "cover_rung": "hook-first: official art",
+  "cover_art": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/27/48/c7/2748c7c0-9d99-4612-f5bd-abe58a5a1a17/070509_2208x1242_240530102031.jpg/2208x1242bb.jpg",
+  "cover_rule4": "hook-first checks: no subject read",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -18.79,
+   "input_tp": -5.84,
+   "gain_db": 4.79,
+   "target": -14.0,
+   "card_untouched_from": 18.633,
+   "result": "fixed",
+   "what": "body -18.8 LUFS, -5.8 dBTP: one gain of +4.79 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 2.5,
+   "still_share": 0.011,
+   "longest_still": 0.1,
+   "cuts_per_10s": 11.89,
+   "held_under_text": 0.108,
+   "secs": 18.5,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 5.2,
+   "shots": 6.6,
+   "checks": 49.1,
+   "render": 108.7,
+   "after": 21.3
+  },
+  "softgate": {
+   "warnings": 4,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 0,
+     "step": "frames",
+     "why": "moved to fgo-boc.mp4 at 10.45 s (soft or blurred (3.3))"
+    },
+    {
+     "kind": "picture",
+     "slot": 2,
+     "step": "frames",
+     "why": "kept: mostly empty (100%); soft or blurred (2.8); soft or blurred (3.6); washed out"
+    },
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "a",
+     "why": "blocked (end slate): moved to fgo-boc.mp4 at 42.73 s (evenly spaced)"
+    },
+    {
+     "kind": "text",
+     "slot": "reel",
+     "step": "a",
+     "why": "soft shade under line group(s) [0, 1]: bright footage behind them"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 191,
+  "queue_wait_secs": 1,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1299,
+  "peak_mem_mb": 2236,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 114751,
+  "peak_disk_mb": 115597,
+  "min_disk_free_mb": 130509,
+  "setup_min": 0.12,
+  "story": "fgo-nasu-service-plan-direct",
+  "job_sha": "54acaceec3137b7ee448022b233f67fe820d5aa8",
+  "dispatches": 1,
+  "sound": "bed:neon (a creator interview over footage; our bed)",
+  "footage": true
  }
 ]
