@@ -440194,5 +440194,116 @@
   "sound": "trailer",
   "footage": true,
   "upload_secs": 3.0
+ },
+ {
+  "name": "persona-4-revival-kenny-omega-video-direct-reel-v2.mp4",
+  "profile": "standard",
+  "at": "2026-12-28T03:41Z",
+  "stages": {
+   "checks": 0.9,
+   "montage": 18.6,
+   "text": 40.1,
+   "audio": 0.8,
+   "outro": 23.9
+  },
+  "total": 84.2,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-28T03:39Z",
+  "finished_at": "2026-12-28T03:41Z",
+  "render_min": 1.4,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "p4r-omega-video.mp4",
+    "start": 0.0,
+    "width": 1080,
+    "height": 1920,
+    "fps": 29.97,
+    "mbps": 4.16,
+    "rows": 1920,
+    "zoom": 0.32,
+    "zoom_fill": 1.0,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 1920,
+   "max_zoom": 0.32,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 1.0,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "job sets audio_split false"
+  },
+  "cover_source": "hook-first (screenshot (Steam, official): art-0ecda87ad8ba.jpg)",
+  "cover_rung": "hook-first: official art",
+  "cover_art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2963950/1a2103393ff9f370ba9c95affa6713a8436f9f29/ss_1a2103393ff9f370ba9c95affa6713a8436f9f29.1920x1080.jpg?t=1797468185",
+  "cover_rule4": "hook-first checks: whole face",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -16.67,
+   "input_tp": 0.15,
+   "gain_db": -1.15,
+   "target": -14.0,
+   "card_untouched_from": 44.767,
+   "result": "fixed",
+   "what": "body -16.7 LUFS, 0.1 dBTP: one gain of -1.15 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 14.5,
+   "still_share": 0.154,
+   "longest_still": 1.8,
+   "cuts_per_10s": 5.82,
+   "held_under_text": 0.007,
+   "secs": 44.7,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 3.2,
+   "shots": 7.3,
+   "checks": 83.9,
+   "render": 168.4,
+   "after": 42.9
+  },
+  "softgate": {
+   "warnings": 5,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": "reel",
+     "step": "b",
+     "why": "showcase layout, 16:9 fallback: stylised art: the person, vehicle and animal detector cannot frame its characters (crop fix, 26 Nov 2026)"
+    },
+    {
+     "kind": "picture",
+     "slot": 0,
+     "step": "frames",
+     "why": "kept: a publisher slate or title card; source text: ATLUS SEGA ATLUS SEGA; source text: IVA PREORDER NOW Coming; source text: welcomelto welcomelto"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 307,
+  "queue_wait_secs": 2,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1182,
+  "peak_mem_mb": 2270,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 114680,
+  "peak_disk_mb": 116209,
+  "min_disk_free_mb": 129897,
+  "setup_min": 0.12,
+  "story": "persona-4-revival-kenny-omega-video-direct",
+  "job_sha": "ed1e707f2b788a51cc9f7f91f23308ca3edafbed",
+  "dispatches": 2,
+  "sound": "trailer",
+  "footage": true
  }
 ]

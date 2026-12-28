@@ -1,6 +1,6 @@
 {
  "name": "persona-4-revival-kenny-omega-video-direct",
- "out": "cards/2026-12/persona-4-revival-kenny-omega-video-direct-reel-v1.mp4",
+ "out": "cards/2026-12/persona-4-revival-kenny-omega-video-direct-reel-v2.mp4",
  "verdict": "pass",
  "warnings": [
   {
@@ -13,7 +13,7 @@
   },
   {
    "stage": "frames",
-   "detail": "shot 0: p4r-omega-video.mp4 at 0.0 s: a publisher slate or title card; source text: Omega ATLUS SEGA Omega; source text: PREORDER NOW Coming February; source text: SEGA ESRB SEGA; no clean moment among 0 candidates, kept"
+   "detail": "shot 0: p4r-omega-video.mp4 at 0.0 s: a publisher slate or title card; source text: ATLUS SEGA ATLUS SEGA; source text: IVA PREORDER NOW Coming; source text: welcomelto welcomelto; no clean moment among 0 candidates, kept"
   },
   {
    "stage": "pace",
@@ -27,19 +27,25 @@
  "ladder": [
   {
    "kind": "picture",
+   "slot": "reel",
+   "step": "b",
+   "why": "showcase layout, 16:9 fallback: stylised art: the person, vehicle and animal detector cannot frame its characters (crop fix, 26 Nov 2026)"
+  },
+  {
+   "kind": "picture",
    "slot": 0,
    "step": "frames",
-   "why": "kept: a publisher slate or title card; source text: Omega ATLUS SEGA Omega; source text: PREORDER NOW Coming February; source text: SEGA ESRB SEGA"
+   "why": "kept: a publisher slate or title card; source text: ATLUS SEGA ATLUS SEGA; source text: IVA PREORDER NOW Coming; source text: welcomelto welcomelto"
   }
  ],
- "job_to_pass_min": 6.1,
- "at": "2026-12-28T03:33:44Z",
+ "job_to_pass_min": 6.3,
+ "at": "2026-12-28T03:43:22Z",
  "findings": [],
  "notes": [
   "length 42.2 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
   "pace: nothing changes for 42.2 s at 0.0 (change every 4 s)",
   "render_job: audio split: not applied, audio as rendered; reason job sets audio_split false",
-  "render_job: lifeless: {\"score\": 19.8, \"still_share\": 0.179, \"longest_still\": 2.8, \"cuts_per_10s\": 6.04, \"held_under_text\": 0.007, \"secs\": 44.7, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+  "render_job: lifeless: {\"score\": 14.5, \"still_share\": 0.154, \"longest_still\": 1.8, \"cuts_per_10s\": 5.82, \"held_under_text\": 0.007, \"secs\": 44.7, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
  ],
  "autofixed": [
   {
@@ -48,13 +54,13 @@
    "what": "fallback: fallback: the fit left a line empty; the lines kept as written"
   }
  ],
- "job_sha": "3f9ff46028d182e60ec4179ec514eb39adfeb308",
- "dispatches": 2,
+ "job_sha": "ed1e707f2b788a51cc9f7f91f23308ca3edafbed",
+ "dispatches": 3,
  "source_summary": {
-  "min_height": 1080,
-  "max_zoom": 0.56,
+  "min_height": 1920,
+  "max_zoom": 0.32,
   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
-  "max_fill_zoom": 1.78,
+  "max_fill_zoom": 1.0,
   "lowbit_shots": 0
  },
  "quality": "base",
@@ -77,13 +83,12 @@
  "stage_minutes": {
   "queue": 0.03,
   "setup": 0.12,
-  "fetch": 0.17,
-  "shots": 0.08,
-  "checks": 1.22,
-  "render": 2.78,
+  "fetch": 0.05,
+  "shots": 0.12,
+  "checks": 1.41,
+  "render": 2.79,
   "after": 0.71,
-  "upload": 0.05,
-  "job": 4.97
+  "job": 5.12
  },
  "job_after_autofix": {
   "render_lane": "server",
@@ -92,10 +97,6 @@
   "theme": "spectacle",
   "style": "lines",
   "cut": false,
-  "layout": "showcase",
-  "showcase_bg": "blur",
-  "showcase_fit": "full",
-  "showcase_rows": 3,
   "head_size": 76,
   "max_zoom": 2.0,
   "audio_split": false,
@@ -141,12 +142,12 @@
     "shows": "Kenny Omega"
    },
    {
-    "file": "p4r-omega-cover.jpg",
-    "repo": "live/2026-12-28/p4r-omega-cover.jpg",
-    "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/f46b0b66173f3ce86744fa479a9bf0a97d0b1bc2/live/2026-12-28/p4r-omega-cover.jpg",
+    "file": "p4r-omega-cover-full.jpg",
+    "repo": "live/2026-12-28/p4r-omega-cover-full.jpg",
+    "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/4d4885cffc5e1520333cff679140afa6935dd8b6/live/2026-12-28/p4r-omega-cover-full.jpg",
     "kind": "keyart",
     "subject": true,
-    "note": "Kenny Omega with the chair, a frame of the official video, above its caption line",
+    "note": "Kenny Omega with the chair, a full frame of the official video",
     "game": "Persona 4 Revival",
     "exact_game_ok": true
    }
@@ -197,14 +198,14 @@
    "cover_fixed": true,
    "cover_at": [
     [
-     "p4r-omega-cover.jpg",
+     "p4r-omega-cover-full.jpg",
      0
     ]
    ]
   },
   "cover_at": [
    [
-    "p4r-omega-cover.jpg",
+    "p4r-omega-cover-full.jpg",
     0
    ]
   ],
@@ -216,7 +217,6 @@
    "line": "فيديو جديد من سيغا"
   },
   "lowres_ok": "the official 1080x1920 video, looked at; the cover is a 1080x1215 frame of it",
-  "showcase_reason": "trailer hand-over: the publisher's vertical cut, one uncut stretch (step 5B)",
   "story_class_why": "trailer hand-over: the video itself, one uncut stretch, its own sound",
   "cut_ok": [
    [
@@ -276,7 +276,7 @@
   "stations": {
    "text_fit": {
     "result": "fallback",
-    "at": "2026-12-28T03:28:36Z",
+    "at": "2026-12-28T03:38:05Z",
     "what": "fallback: the fit left a line empty; the lines kept as written"
    }
   },
@@ -292,8 +292,20 @@
     "at": "2026-12-28T03:28:36Z",
     "what": "fallback: the fit left a line empty; the lines kept as written",
     "station": "text_fit"
+   },
+   {
+    "result": "fallback",
+    "at": "2026-12-28T03:38:05Z",
+    "what": "fallback: the fit left a line empty; the lines kept as written",
+    "station": "text_fit"
    }
   ],
-  "out": "cards/2026-12/persona-4-revival-kenny-omega-video-direct-reel-v1.mp4"
+  "out": "cards/2026-12/persona-4-revival-kenny-omega-video-direct-reel-v2.mp4",
+  "full_crop": true,
+  "full_crop_reason": "the publisher's own vertical cut, full screen as it is, nothing cropped",
+  "rerender": {
+   "reason": "layout",
+   "note": "v1 showed the vertical video tiny inside a 16:9 window and hook-first replaced the named cover with another character"
+  }
  }
 }

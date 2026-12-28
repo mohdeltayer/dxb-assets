@@ -5,10 +5,6 @@
  "theme": "spectacle",
  "style": "lines",
  "cut": false,
- "layout": "showcase",
- "showcase_bg": "blur",
- "showcase_fit": "full",
- "showcase_rows": 3,
  "head_size": 76,
  "max_zoom": 2.0,
  "audio_split": false,
@@ -54,12 +50,12 @@
    "shows": "Kenny Omega"
   },
   {
-   "file": "p4r-omega-cover.jpg",
-   "repo": "live/2026-12-28/p4r-omega-cover.jpg",
-   "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/f46b0b66173f3ce86744fa479a9bf0a97d0b1bc2/live/2026-12-28/p4r-omega-cover.jpg",
+   "file": "p4r-omega-cover-full.jpg",
+   "repo": "live/2026-12-28/p4r-omega-cover-full.jpg",
+   "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/4d4885cffc5e1520333cff679140afa6935dd8b6/live/2026-12-28/p4r-omega-cover-full.jpg",
    "kind": "keyart",
    "subject": true,
-   "note": "Kenny Omega with the chair, a frame of the official video, above its caption line",
+   "note": "Kenny Omega with the chair, a full frame of the official video",
    "game": "Persona 4 Revival",
    "exact_game_ok": true
   }
@@ -110,14 +106,14 @@
   "cover_fixed": true,
   "cover_at": [
    [
-    "p4r-omega-cover.jpg",
+    "p4r-omega-cover-full.jpg",
     0
    ]
   ]
  },
  "cover_at": [
   [
-   "p4r-omega-cover.jpg",
+   "p4r-omega-cover-full.jpg",
    0
   ]
  ],
@@ -129,7 +125,6 @@
   "line": "فيديو جديد من سيغا"
  },
  "lowres_ok": "the official 1080x1920 video, looked at; the cover is a 1080x1215 frame of it",
- "showcase_reason": "trailer hand-over: the publisher's vertical cut, one uncut stretch (step 5B)",
  "story_class_why": "trailer hand-over: the video itself, one uncut stretch, its own sound",
  "cut_ok": [
   [
@@ -189,7 +184,7 @@
  "stations": {
   "text_fit": {
    "result": "fallback",
-   "at": "2026-12-28T03:28:36Z",
+   "at": "2026-12-28T03:38:05Z",
    "what": "fallback: the fit left a line empty; the lines kept as written"
   }
  },
@@ -205,7 +200,19 @@
    "at": "2026-12-28T03:28:36Z",
    "what": "fallback: the fit left a line empty; the lines kept as written",
    "station": "text_fit"
+  },
+  {
+   "result": "fallback",
+   "at": "2026-12-28T03:38:05Z",
+   "what": "fallback: the fit left a line empty; the lines kept as written",
+   "station": "text_fit"
   }
  ],
- "out": "cards/2026-12/persona-4-revival-kenny-omega-video-direct-reel-v1.mp4"
+ "out": "cards/2026-12/persona-4-revival-kenny-omega-video-direct-reel-v2.mp4",
+ "full_crop": true,
+ "full_crop_reason": "the publisher's own vertical cut, full screen as it is, nothing cropped",
+ "rerender": {
+  "reason": "layout",
+  "note": "v1 showed the vertical video tiny inside a 16:9 window and hook-first replaced the named cover with another character"
+ }
 }

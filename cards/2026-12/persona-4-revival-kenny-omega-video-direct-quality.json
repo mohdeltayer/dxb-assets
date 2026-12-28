@@ -2,7 +2,6 @@
  "label": "qc:check",
  "flags": [
   "cover picture enlarged 2.22x (accepted up to 1.5x)",
-  "body footage enlarged past 1.5x: p4r-omega-video.mp4 1.78x",
   "cover looks soft (detail 0.76, minimum 1.2)"
  ],
  "numbers": {
@@ -10,7 +9,7 @@
   "body_scales": [
    [
     "p4r-omega-video.mp4",
-    1.78
+    1.0
    ]
   ],
   "cover_detail": 0.76,
@@ -22,5 +21,5 @@
   "lines_per_card": 1
  },
  "look": "not configured (no ANTHROPIC_API_KEY on this runner)",
- "secs": 1.5
+ "secs": 1.3
 }
