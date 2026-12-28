@@ -56,6 +56,38 @@ class Card(unittest.TestCase):
         full = Image.new('RGB', (1920, 1080), (90, 140, 60))
         self.assertEqual(B.no_bars(full).size, full.size)
 
+    def test_the_blurred_panel_takes_the_pictures_colour_and_holds_white_text(self):
+        for rgb in ((255, 255, 255), (255, 210, 60), (90, 140, 60), (8, 8, 12)):
+            Image.new('RGB', (1920, 1080), rgb).save(self.pic)
+            info, bad = self.go(panel='blur')
+            self.assertEqual(bad, [])
+            r, g, b = Image.open(self.out).convert('RGB').getpixel((20, 1200))
+            self.assertLess(0.299 * r + 0.587 * g + 0.114 * b, 100, rgb)
+        Image.new('RGB', (1920, 1080), (200, 40, 40)).save(self.pic)
+        self.go(panel='blur')
+        r, g, b = Image.open(self.out).convert('RGB').getpixel((20, 1200))
+        self.assertGreater(r, 2 * b)
+        self.go(panel='plain')
+        self.assertLess(max(abs(x - y) for x, y in zip(Image.open(self.out).convert('RGB').getpixel((20, 1200)), B.QM.GROUND)), 6)
+
+    def test_every_card_has_the_same_lines_and_one_right_edge(self):
+        edges = set()
+        for k in ({}, {'headline': LONG + '\nمتوفرة على Steam'}, {'fact': 'لعبة تعاونية عن الحفر والبناء حتى أربعة لاعبين معًا على الشبكة'}):
+            info, bad = self.go(panel='plain', **k)
+            self.assertEqual(bad, [])
+            self.assertEqual(info['picture'], [1080, B.PIC])
+            im = Image.open(self.out).convert('L').point(lambda v: 255 if v > 120 else 0)
+            for y0, y1 in ((B.PIC + 40, B.PIC + 135), (B.PIC + 145, B.PIC + 245), (B.PIC + 250, 1250)):
+                edges.add(im.crop((0, y0, 1080, y1)).getbbox()[2])
+        self.assertLessEqual(max(edges) - min(edges), 4, edges)
+        self.assertLessEqual(abs(max(edges) - (B.W - B.M)), 3, edges)
+
+    def test_the_panel_setting(self):
+        os.makedirs(os.path.join(self.d, 'ops'))
+        for v, want in (('blur', 'blur'), ('plain', 'plain'), (None, 'plain')):
+            json.dump({} if v is None else {'bundle_panel': v}, open(os.path.join(self.d, 'ops', 'cadence.json'), 'w'))
+            self.assertEqual(B.panel(self.d), want)
+
     def test_the_switch(self):
         os.makedirs(os.path.join(self.d, 'ops'))
         for v, want in ((True, True), (False, False), (None, False)):
