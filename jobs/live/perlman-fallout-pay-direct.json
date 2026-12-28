@@ -20,8 +20,8 @@
  "name": "perlman-fallout-pay-direct",
  "story": "2026-12-28-fallout-ron-perlman-narrator-pay",
  "out": "cards/2026-12/perlman-fallout-pay-direct-reel.mp4",
- "spoken": "صوت الممثل رون بيرلمان (Ron Perlman) يروي عالم Fallout منذ اللعبة الأولى. ويقول إن المطوّرين حرصوا على ألا يزيدوا أجره أبدًا.",
- "headline": "راوي Fallout: أعطوني أول مرة\n40 دولارًا وشطيرة",
+ "spoken": "صوت الممثل Ron Perlman يروي عالم Fallout منذ اللعبة الأولى. ويقول إن المطوّرين حرصوا على ألا يزيدوا أجره أبدًا.",
+ "headline": "راوي Fallout: أعطوني أول مرة 40\nدولارًا وشطيرة",
  "label": "حوار",
  "chip": "حوار",
  "certainty": "reported",
@@ -113,22 +113,10 @@
  "lines": [
   [
    0,
-   1,
-   [
-    [
-     "صوت الممثل رون بيرلمان (Ron Perlman)\nيروي عالم Fallout منذ اللعبة الأولى.",
-     {
-      "size": 40
-     }
-    ]
-   ]
-  ],
-  [
-   2,
    3,
    [
     [
-     "ويقول إن المطوّرين حرصوا\nعلى ألا يزيدوا أجره أبدًا.",
+     "صوت الممثل Ron Perlman\nيروي عالم Fallout منذ اللعبة الأولى.\nويقول إن المطوّرين حرصوا على ألا يزيدوا أجره أبدًا.",
      {
       "size": 40
      }
@@ -185,5 +173,27 @@
    11.6,
    "one official trailer, one stretch"
   ]
+ ],
+ "text_fit": {
+  "fitted": true,
+  "result": "fixed"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fixed",
+   "at": "2026-12-28T17:27:01Z",
+   "what": "lines 1-2: reading time: two whole clauses share one line"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fixed",
+   "at": "2026-12-28T17:27:01Z",
+   "what": "lines 1-2: reading time: two whole clauses share one line",
+   "station": "text_fit"
+  }
+ ],
+ "names_to_review": [
+  "Ron Perlman"
  ]
 }
