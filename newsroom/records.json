@@ -18257,6 +18257,10 @@
     "state": "published",
     "via": "buffer"
    },
+   "reel": {
+    "slot": "2026-12-28T13:30:00Z",
+    "state": "scheduled"
+   },
    "story": {
     "state": "published",
     "via": "buffer"
@@ -18568,7 +18572,8 @@
    },
    "reel": {
     "slot": "2026-12-28T12:30:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": "2026-12-28T10:28:00Z",
@@ -18576,7 +18581,7 @@
     "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-28T12:30:00Z (was: quick_out)",
+  "note": "reel live 2026-12-28T12:30:56Z (was: scheduled)",
   "published": [
    {
     "kind": "quick",
@@ -18587,13 +18592,18 @@
     "kind": "story",
     "published_at": "2026-12-28T10:28:10Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-28T12:45:15Z"
    }
   ],
   "published_at": "2026-12-28T10:28:05Z",
   "quick_at": "2026-12-28T10:28:05Z",
-  "since": "2026-12-28T11:47:52Z",
+  "reel_at": "2026-12-28T12:45:15Z",
+  "since": "2026-12-28T12:30:56Z",
   "slot": "2026-12-28T12:30:00Z",
-  "state": "scheduled",
+  "state": "published",
   "story_at": "2026-12-28T10:28:10Z"
  },
  "2026-12-28-the-end-of-history-full-release-jan-11": {
