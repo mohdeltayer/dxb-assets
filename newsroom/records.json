@@ -18085,7 +18085,8 @@
   "forms": {
    "quick": {
     "slot": "2026-12-28T09:10:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "reel": {
     "slot": "2026-12-28T09:35:00+04:00",
@@ -18093,20 +18094,37 @@
    },
    "story": {
     "slot": "2026-12-28T09:10:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-28T09:35:00+04:00",
-  "since": "2026-12-28T04:45:38Z",
+  "note": "quick live 2026-12-28T05:10:02Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-28T05:10:02Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2026-12-28T05:10:02Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-28T05:10:02Z",
+  "quick_at": "2026-12-28T05:10:02Z",
+  "since": "2026-12-28T05:10:02Z",
   "slot": "2026-12-28T09:35:00+04:00",
-  "state": "scheduled"
+  "state": "quick_out",
+  "story_at": "2026-12-28T05:10:02Z"
  },
  "2026-12-28-free-fire-10th-anniversary-evo-gun": {
   "commission": "reel",
   "forms": {
    "quick": {
     "slot": "2026-12-28T08:35:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "reel": {
     "slot": "2026-12-28T09:05:00+04:00",
@@ -18114,13 +18132,29 @@
    },
    "story": {
     "slot": "2026-12-28T08:35:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-28T09:05:00+04:00",
-  "since": "2026-12-28T04:45:38Z",
+  "note": "quick live 2026-12-28T04:35:09Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-28T04:35:09Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2026-12-28T04:35:09Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-28T04:35:09Z",
+  "quick_at": "2026-12-28T04:35:09Z",
+  "since": "2026-12-28T04:35:09Z",
   "slot": "2026-12-28T09:05:00+04:00",
-  "state": "scheduled"
+  "state": "quick_out",
+  "story_at": "2026-12-28T04:35:09Z"
  },
  "2026-12-28-gta-vi-cal-hampton-actor-selfie-takedown": {
   "commission": "reel",
