@@ -75,25 +75,25 @@
   [
    "launch.mp4",
    8.0,
-   4.0,
+   5.71,
    0.0
   ],
   [
    "launch.mp4",
    15.5,
-   3.5,
+   1.79,
    0.0
   ],
   [
    "launch.mp4",
    23.5,
-   3.5,
+   3.24,
    0.0
   ],
   [
    "launch.mp4",
    36.0,
-   3.0,
+   3.26,
    0.0
   ],
   [
@@ -105,13 +105,13 @@
   [
    "launch.mp4",
    55.5,
-   3.0,
+   1.56,
    0.0
   ],
   [
    "launch.mp4",
    61.5,
-   3.0,
+   4.44,
    0.0
   ],
   [
@@ -185,5 +185,46 @@
  },
  "theme": "emerald",
  "certainty": "ours",
- "footage_source": "https://store.steampowered.com/app/2185060/"
+ "footage_source": "https://store.steampowered.com/app/2185060/",
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "stations": {
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-28T07:33:46Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-28T07:33:46Z"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "pass",
+   "at": "2026-12-28T07:33:46Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-28T07:33:46Z",
+   "station": "assets"
+  }
+ ],
+ "freshness": {
+  "assets": [
+   {
+    "file": "launch.mp4",
+    "kind": "video",
+    "date": "2025-06-24",
+    "how": "dated url"
+   }
+  ],
+  "latest_release": null,
+  "actions": [],
+  "secs": 0.0
+ }
 }
