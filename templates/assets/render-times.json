@@ -440306,5 +440306,122 @@
   "sound": "trailer",
   "footage": true,
   "upload_secs": 3.0
+ },
+ {
+  "name": "persona-4-revival-kenny-omega-video-direct-r2-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-28T03:51Z",
+  "stages": {
+   "checks": 0.9,
+   "montage": 20.9,
+   "text": 33.7,
+   "audio": 0.7,
+   "outro": 24.5
+  },
+  "total": 80.6,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-28T03:49Z",
+  "finished_at": "2026-12-28T03:51Z",
+  "render_min": 1.34,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "p4r-omega-video.mp4",
+    "start": 0.0,
+    "width": 1080,
+    "height": 1920,
+    "fps": 29.97,
+    "mbps": 4.16,
+    "rows": 1920,
+    "zoom": 0.32,
+    "zoom_fill": 1.0,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 1920,
+   "max_zoom": 0.32,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 1.0,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "job sets audio_split false"
+  },
+  "cover_source": "hook-first (named by the job: p4r-omega-cover-clean.jpg)",
+  "cover_rung": "hook-first: named picture",
+  "cover_art": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/bf2ddba944052ea425ade38c71df035fb17797b2/live/2026-12-28/p4r-omega-cover-clean.jpg",
+  "cover_rule4": "hook-first checks: whole face, the head is cut at the top",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -16.67,
+   "input_tp": 0.15,
+   "gain_db": -1.15,
+   "target": -14.0,
+   "card_untouched_from": 44.767,
+   "result": "fixed",
+   "what": "body -16.7 LUFS, 0.1 dBTP: one gain of -1.15 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 14.4,
+   "still_share": 0.152,
+   "longest_still": 1.8,
+   "cuts_per_10s": 6.04,
+   "held_under_text": 0.004,
+   "secs": 44.7,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 3.3,
+   "shots": 7.1,
+   "checks": 87.9,
+   "render": 164.7,
+   "after": 46.2
+  },
+  "softgate": {
+   "warnings": 6,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 0,
+     "step": "frames",
+     "why": "kept: a publisher slate or title card; face under our text; figure under our text; source text: ATLUS SEGA ATLUS SEGA; source text: IVA PREORDER NOW Coming; source text: welcomelto welcomelto"
+    },
+    {
+     "kind": "hook",
+     "slot": 0,
+     "step": "c",
+     "why": "no official still or key art with motion listed for this game; next step"
+    },
+    {
+     "kind": "hook",
+     "slot": 0,
+     "step": "d",
+     "why": "different layout: the 16:9 boxed showcase (opener 0.0 s was used by persona-4-revival-kenny-omega-video-direct at 0.0 s within 14 days)"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 310,
+  "queue_wait_secs": 2,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1262,
+  "peak_mem_mb": 2270,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 114717,
+  "peak_disk_mb": 116147,
+  "min_disk_free_mb": 129959,
+  "setup_min": 0.1,
+  "story": "persona-4-revival-kenny-omega-video-direct-r2",
+  "job_sha": "0e5447892f9d64cb0820e72a1f538173a2e7752b",
+  "dispatches": 1,
+  "sound": "trailer",
+  "footage": true
  }
 ]

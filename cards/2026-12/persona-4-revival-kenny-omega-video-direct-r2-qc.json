@@ -1,0 +1,306 @@
+{
+ "name": "persona-4-revival-kenny-omega-video-direct-r2",
+ "out": "cards/2026-12/persona-4-revival-kenny-omega-video-direct-r2-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "spoken: write \"spoken\": the story as one paragraph of 2 to 3 Arabic sentences told to a friend, then cut the lines from it in order (Mohammad, 15 Nov 2026)"
+  },
+  {
+   "stage": "assets station",
+   "detail": "1 kept key art of another game skipped"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 0: p4r-omega-video.mp4 at 0.0 s: a publisher slate or title card; face under our text; figure under our text; source text: ATLUS SEGA ATLUS SEGA; source text: IVA PREORDER NOW Coming; source text: welcomelto welcomelto; no clean moment among 0 candidates, kept"
+  },
+  {
+   "stage": "showcase",
+   "detail": "showcase needs its reason (showcase_reason, five words or more) naming one of the two cases: the trailer itself is the news (\"the news is the trailer: Rockstar's Trailer 3\"), or the source fails the quality gate enlarged and no better copy exists (\"720p only: IGN, publisher site, Steam checked\"); never a bare true; the server named the reason itself: the source fails the quality gate in a full-frame crop (picture ladder step b, set by the server)"
+  },
+  {
+   "stage": "pace",
+   "detail": "pace: nothing changes for 42.2 s at 0.0 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
+  },
+  {
+   "stage": "credit",
+   "detail": "credit ladder step 2 (Latin names only): «المصدر: سيغا (SEGA) وأتلس (Atlus)‏  ·  ‏28 ديسمبر 2026» -> «المصدر: SEGA, أتلس (Atlus)‏ · ‏28 ديسمبر 2026» at 40 px"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 0,
+   "step": "frames",
+   "why": "kept: a publisher slate or title card; face under our text; figure under our text; source text: ATLUS SEGA ATLUS SEGA; source text: IVA PREORDER NOW Coming; source text: welcomelto welcomelto"
+  },
+  {
+   "kind": "hook",
+   "slot": 0,
+   "step": "c",
+   "why": "no official still or key art with motion listed for this game; next step"
+  },
+  {
+   "kind": "hook",
+   "slot": 0,
+   "step": "d",
+   "why": "different layout: the 16:9 boxed showcase (opener 0.0 s was used by persona-4-revival-kenny-omega-video-direct at 0.0 s within 14 days)"
+  }
+ ],
+ "job_to_pass_min": 6.6,
+ "at": "2026-12-28T03:53:30Z",
+ "findings": [],
+ "notes": [
+  "length 42.2 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "pace: nothing changes for 42.2 s at 0.0 (change every 4 s)",
+  "render_job: audio split: not applied, audio as rendered; reason job sets audio_split false",
+  "render_job: lifeless: {\"score\": 14.4, \"still_share\": 0.152, \"longest_still\": 1.8, \"cuts_per_10s\": 6.04, \"held_under_text\": 0.004, \"secs\": 44.7, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+ ],
+ "autofixed": [
+  {
+   "where": "text fit",
+   "rule": "text_fit",
+   "what": "fallback: fallback: the fit left a line empty; the lines kept as written"
+  }
+ ],
+ "job_sha": "0e5447892f9d64cb0820e72a1f538173a2e7752b",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 1920,
+  "max_zoom": 0.32,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": 1.0,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/persona-4-revival-kenny-omega-video-direct-r2-look-1.jpg",
+  "cards/2026-12/persona-4-revival-kenny-omega-video-direct-r2-look-2.jpg",
+  "cards/2026-12/persona-4-revival-kenny-omega-video-direct-r2-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "trailer",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "fixed",
+   "what": "1 kept key art of another game skipped"
+  }
+ },
+ "job_path": "jobs/done/persona-4-revival-kenny-omega-video-direct-r2.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.1,
+  "fetch": 0.06,
+  "shots": 0.12,
+  "checks": 1.48,
+  "render": 2.73,
+  "after": 0.77,
+  "job": 5.17
+ },
+ "job_after_autofix": {
+  "render_lane": "server",
+  "skin": "house",
+  "template": "trailer",
+  "theme": "spectacle",
+  "style": "lines",
+  "cut": false,
+  "head_size": 76,
+  "max_zoom": 2.0,
+  "audio_split": false,
+  "speech_keep": false,
+  "sfx_ok": "one uncut stretch, picture and sound from the same seconds",
+  "track_from_first_shot": true,
+  "story_class": "trailer",
+  "built_by": "production-2",
+  "subject_person": null,
+  "game_footage": true,
+  "story_blocks": false,
+  "name": "persona-4-revival-kenny-omega-video-direct-r2",
+  "story": "2026-12-28-persona-4-revival-kenny-omega-video",
+  "game": "Persona 4 Revival",
+  "game_short": "Persona",
+  "game_key": "persona 4 revival",
+  "game_aliases": [
+   "Persona 4 Revival",
+   "Persona 4",
+   "Persona"
+  ],
+  "genre": [
+   "rpg"
+  ],
+  "label": "جديد",
+  "chip": "جديد",
+  "certainty": "confirmed",
+  "kind_news": "trailer",
+  "headline": "كيني أوميغا يجرب Persona 4 Revival",
+  "source": "المصدر: سيغا (SEGA) وأتلس (Atlus)",
+  "date": "2026-12-28",
+  "jingle": "launch",
+  "sound": "launch",
+  "footage": [
+   {
+    "file": "p4r-omega-video.mp4",
+    "repo": "live/2026-12-28/p4r-omega-video.mp4",
+    "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/f46b0b66173f3ce86744fa479a9bf0a97d0b1bc2/live/2026-12-28/p4r-omega-video.mp4",
+    "own_trailer": true,
+    "published": "2026-12-27",
+    "game": "Persona 4 Revival",
+    "exact_game_ok": true,
+    "shows": "Kenny Omega"
+   },
+   {
+    "file": "p4r-omega-cover-clean.jpg",
+    "repo": "live/2026-12-28/p4r-omega-cover-clean.jpg",
+    "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/bf2ddba944052ea425ade38c71df035fb17797b2/live/2026-12-28/p4r-omega-cover-clean.jpg",
+    "kind": "keyart",
+    "subject": true,
+    "note": "Kenny Omega with the chair, a full frame of the official video, the burnt-in caption word removed",
+    "game": "Persona 4 Revival",
+    "exact_game_ok": true
+   }
+  ],
+  "footage_source": "official SEGA / ATLUS vertical video (©ATLUS ©SEGA) as posted by Kenny Omega on X, 27 Dec",
+  "shots": [
+   [
+    "p4r-omega-video.mp4",
+    0.0,
+    42.2,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ]
+  ],
+  "track": [
+   "p4r-omega-video.mp4",
+   0.0
+  ],
+  "lines": [
+   [
+    0,
+    0,
+    [
+     [
+      " ",
+      {}
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    0,
+    "المصدر: سيغا (SEGA) وأتلس (Atlus)",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ],
+  "opener": {
+   "auto": true,
+   "cover_fixed": true,
+   "cover_at": [
+    [
+     "p4r-omega-cover-clean.jpg",
+     0
+    ]
+   ]
+  },
+  "cover_at": [
+   [
+    "p4r-omega-cover-clean.jpg",
+    0
+   ]
+  ],
+  "hook": "كيني أوميغا\nمع Persona 4 Revival",
+  "opener_hook": "كيني أوميغا\nمع Persona 4 Revival",
+  "hook_short": "كيني أوميغا\nمع Persona 4 Revival",
+  "hook_first": {
+   "block": "كيني أوميغا",
+   "line": "يجرب Persona 4 Revival"
+  },
+  "lowres_ok": "the official 1080x1920 video, looked at; the cover is a 1080x1215 frame of it",
+  "story_class_why": "trailer hand-over: the video itself, one uncut stretch, its own sound",
+  "cut_ok": [
+   [
+    "p4r-omega-video.mp4",
+    0.0,
+    "the whole 42 second official vertical video runs as one uncut stretch; its own cuts and end cards are part of it"
+   ]
+  ],
+  "drift_ok": [
+   [
+    "p4r-omega-video.mp4",
+    0.0,
+    "the whole 42 second official vertical video runs as one uncut stretch; its own cuts and end cards are part of it"
+   ]
+  ],
+  "letterbox_ok": [
+   [
+    "p4r-omega-video.mp4",
+    0.0,
+    "the whole 42 second official vertical video runs as one uncut stretch; its own cuts and end cards are part of it"
+   ]
+  ],
+  "frame_ok": [
+   [
+    "p4r-omega-video.mp4",
+    0.0,
+    "the whole 42 second official vertical video runs as one uncut stretch; its own cuts and end cards are part of it"
+   ]
+  ],
+  "decision_log": {
+   "new": "Kenny Omega in a new SEGA and Atlus West video for Persona 4 Revival",
+   "cover": "b: a frame of the new video, Kenny Omega with the chair overhead",
+   "stretch": "the whole 42.2 s; the file carries 10 s of black padding after it so the end cards are not taken for an end slate"
+  },
+  "texts": {
+   "instagram": "جديد: المصارع كيني أوميغا (Kenny Omega) يجرب Persona 4 Revival\n\nيظهر كيني أوميغا في فيديو من سيغا (SEGA) وأتلس (Atlus)، يزور فيه مكتب سيغا في أمريكا ليجرب اللعبة، ويسأل عن الشخصية Kanji Tatsumi، ثم ينتهي اللقاء بمشهد تمثيلي بالكرسي.\n\nستصدر Persona 4 Revival يوم 18 فبراير 2027 على PS5 وXbox Series X|S وPC. ويشير الفيديو أيضًا إلى يوم 4 يناير، موعد نزال أوميغا على لقب IWGP للوزن الثقيل في عرض Wrestle Kingdom 21.\n\nالمصدر: سيغا (SEGA) وأتلس (Atlus) · موقع 411mania\n\n#ألعاب #أخبار_الألعاب #Persona4Revival #KennyOmega",
+   "x": "جديد: يظهر المصارع كيني أوميغا (Kenny Omega) في فيديو من سيغا (SEGA) وأتلس (Atlus) للعبة Persona 4 Revival، التي ستصدر يوم 18 فبراير 2027.",
+   "threads": "جديد: يظهر المصارع كيني أوميغا (Kenny Omega) في فيديو من سيغا (SEGA) وأتلس (Atlus) للعبة Persona 4 Revival، التي ستصدر يوم 18 فبراير 2027.\n\nالمصدر: سيغا (SEGA) وأتلس (Atlus)",
+   "reel_x": "في هذا الفيديو: يزور المصارع كيني أوميغا (Kenny Omega) مكتب سيغا (SEGA) في أمريكا ليجرب Persona 4 Revival، ثم ينتهي اللقاء بمشهد تمثيلي بالكرسي.",
+   "reel_threads": "في هذا الفيديو: يزور المصارع كيني أوميغا (Kenny Omega) مكتب سيغا (SEGA) في أمريكا ليجرب Persona 4 Revival، ثم ينتهي اللقاء بمشهد تمثيلي بالكرسي.\n\nالمصدر: سيغا (SEGA) وأتلس (Atlus)"
+  },
+  "reel_check": {
+   "source read and first report noted": "yes: the official video viewed frame by frame and the 411mania report read",
+   "not already posted (ledger find)": "yes: trailer hand-over, not posted anywhere",
+   "angle before lines": "yes: the video itself",
+   "footage first, official": "yes: the SEGA/ATLUS video, one uncut stretch",
+   "credit on every clip": "yes: source line on screen",
+   "sound": "yes: the video's own sound, to be read from qc",
+   "release verbs and house rules": "yes: no em dash, Western digits",
+   "names match names-ar": "yes: companies with Latin in brackets",
+   "picture matches the lines": "yes: no story lines"
+  },
+  "out": "cards/2026-12/persona-4-revival-kenny-omega-video-direct-r2-reel-v1.mp4",
+  "full_crop": true,
+  "full_crop_reason": "the publisher's own vertical cut, full screen as it is, nothing cropped",
+  "showcase_fallback": false,
+  "text_fit": {
+   "fitted": true,
+   "result": "fallback"
+  },
+  "stations": {
+   "text_fit": {
+    "result": "fallback",
+    "at": "2026-12-28T03:48:09Z",
+    "what": "fallback: the fit left a line empty; the lines kept as written"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "fallback",
+    "at": "2026-12-28T03:48:09Z",
+    "what": "fallback: the fit left a line empty; the lines kept as written",
+    "station": "text_fit"
+   }
+  ]
+ }
+}
