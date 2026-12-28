@@ -525,6 +525,30 @@ def mix(G, R, S_g, S_r, drive, lead, S_l):
     return finish(y + amp(render(lead, secs, S_l), drive - 4) * 0.26, wet=0.10)
 
 
+def rock_jingle():
+    """The four notes as the band plays them: lead guitar in two octaves through the amp, then one open power chord (no
+    third: through an amp a full chord turns to mud) with clean bass, kick and cymbal, dying away like a real one."""
+    dur, step = 3.6, 0.15
+    ts = [0.1 + i * step for i in range(4)]
+    hit = ts[-1] + step
+    G, R, L = [], [], []
+    for i, n in enumerate(MOTIF):
+        up = 1 if i == 3 else 0
+        for o, v in ((5, 116), (4, 100)):
+            L.append((ts[i], step * 0.95 if i < 3 else 1.5, 3, k(n, o + up), v))
+        R.append((ts[i], step * 0.9, 2, k('D', 1), 96))
+        R.append((ts[i], 0.08, 9, SNARE, 70 + 12 * i))
+    for ch in (0, 1):
+        power(G, hit, 2.4, k('D', 2), ch, 116)
+    R += [(hit, 2.4, 2, k('D', 1), 108), (hit, 0.2, 9, KICK, 116), (hit, 1.8, 9, CRASH, 100)]
+    g = amp(render(G, dur, {0: (0, 30, 20), 1: (0, 29, 108)}), 10.0) * 0.34
+    lead = amp(render(L, dur, {3: (0, 29, 64)}), 6.0) * 0.40
+    r = render(R, dur, {2: (0, 34, 64), 9: (128, 0, 64)}) * 0.85
+    t = np.arange(g.shape[1]) / SR
+    ring = np.exp(-np.maximum(0, t - hit - 0.15) / 0.75)     # the amp holds a chord flat; a struck one dies away
+    return _fade(finish(g * ring + lead * np.exp(-np.maximum(0, t - hit) / 0.6) + r, wet=0.22), dur - 1.1, dur)
+
+
 ROCK_END = {0: (0, 30, 64), 9: (128, 0, 64)}, (0, 4, 1)      # the closing four notes on the distorted guitar
 
 
@@ -642,7 +666,7 @@ def _play(name, secs):
         if isinstance(got, tuple):
             bed, setup, (lead, o, kind) = got
             if name in ROCK:
-                return bed, lambda: amp(jingle_notes(setup, lead, o, kind), 12.0) * 0.6
+                return bed, rock_jingle
             return bed, lambda: jingle_notes(setup, lead, o, kind)
         return got, lambda: _guitar_jingle(name == 'rumba')
     finally:
