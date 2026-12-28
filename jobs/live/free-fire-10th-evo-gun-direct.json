@@ -83,10 +83,10 @@
  "lines": [
   [
    0,
-   2,
+   1,
    [
     [
-     "تبدأ الاحتفالات يوم 1 يناير، ومعها\nسلاح Evo Bizon مجاني لجميع اللاعبين\nيمكنهم تطويره على مدار العام.",
+     "تبدأ الاحتفالات يوم 1 يناير،\nومعها سلاح Evo Bizon مجاني.",
      {
       "size": 40
      }
@@ -94,11 +94,23 @@
    ]
   ],
   [
+   2,
    3,
+   [
+    [
+     "يحصل عليه كل لاعب،\nويطوره على مدار العام.",
+     {
+      "size": 40
+     }
+    ]
+   ]
+  ],
+  [
+   4,
    4,
    [
     [
-     "ويصل Daybreak، أول أنمي أصلي\nللعبة، في أبريل.",
+     "وأنمي Daybreak يصل في أبريل.",
      {
       "size": 40
      }
@@ -117,7 +129,7 @@
    }
   ]
  ],
- "spoken": "تبدأ الاحتفالات يوم 1 يناير، ومعها سلاح Evo Bizon مجاني لجميع اللاعبين يمكنهم تطويره على مدار العام. ويصل Daybreak، أول أنمي أصلي للعبة، في أبريل.",
+ "spoken": "تبدأ الاحتفالات يوم 1 يناير، ومعها سلاح Evo Bizon مجاني. يحصل عليه كل لاعب، ويطوره على مدار العام. وأنمي Daybreak يصل في أبريل.",
  "headline": "سلاح Evo مجاني\nفي عيد Free Fire العاشر",
  "label": "فعالية",
  "chip": "فعالية",
@@ -174,5 +186,24 @@
   "sound": "bed",
   "picture matches the lines": "yes",
   "no graphic content in any shot": "yes: stills viewed"
- }
+ },
+ "text_fit": {
+  "fitted": true,
+  "result": "pass"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "pass",
+   "at": "2026-12-28T04:23:07Z",
+   "what": "cover hook: no form fits two lines by the estimate; the cover's own font check decides"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "pass",
+   "at": "2026-12-28T04:23:07Z",
+   "what": "cover hook: no form fits two lines by the estimate; the cover's own font check decides",
+   "station": "text_fit"
+  }
+ ]
 }
