@@ -50,12 +50,12 @@
    "exact_game_ok": true
   },
   {
-   "file": "tarkov-s2-cover.jpg",
-   "repo": "live/2026-12-28/tarkov-s2-cover.jpg",
-   "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/aec32845db2a88ab1fff70d353a7a383f9dfe09f/live/2026-12-28/tarkov-s2-cover.jpg",
+   "file": "tarkov-s2-cover2.jpg",
+   "repo": "live/2026-12-28/tarkov-s2-cover2.jpg",
+   "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/3cb881a263b6405926643dede4cdc08cd2517a4c/live/2026-12-28/tarkov-s2-cover2.jpg",
    "kind": "keyart",
    "subject": true,
-   "note": "frame 44.2 s of the official season 2 trailer: the UN officer",
+   "note": "frame 16.8 s of the official season 2 trailer, brightened",
    "game": "Escape from Tarkov",
    "exact_game_ok": true
   },
@@ -112,7 +112,7 @@
   ],
   [
    "tarkov-untar-control.mp4",
-   62.0,
+   58.25,
    3.99,
    [
     [
@@ -176,14 +176,14 @@
   "cover_fixed": true,
   "cover_at": [
    [
-    "tarkov-s2-cover.jpg",
+    "tarkov-s2-cover2.jpg",
     0
    ]
   ]
  },
  "cover_at": [
   [
-   "tarkov-s2-cover.jpg",
+   "tarkov-s2-cover2.jpg",
    0
   ]
  ],
@@ -238,7 +238,7 @@
   },
   "assets": {
    "result": "pass",
-   "at": "2026-12-28T10:23:01Z"
+   "at": "2026-12-28T10:41:30Z"
   }
  },
  "stations_log": [
@@ -257,6 +257,11 @@
   {
    "result": "pass",
    "at": "2026-12-28T10:23:01Z",
+   "station": "assets"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-28T10:41:30Z",
    "station": "assets"
   }
  ],
@@ -277,7 +282,7 @@
     "how": "dated url"
    },
    {
-    "file": "tarkov-s2-cover.jpg",
+    "file": "tarkov-s2-cover2.jpg",
     "kind": "keyart",
     "date": null,
     "how": "unknown"
@@ -291,7 +296,43 @@
   ],
   "latest_release": null,
   "actions": [],
-  "secs": 0.5
+  "secs": 0.8
  },
- "out": "cards/2026-12/tarkov-season-2-steam-record-direct-reel-v1.mp4"
+ "out": "cards/2026-12/tarkov-season-2-steam-record-direct-reel-v2.mp4",
+ "blocked_add": [
+  [
+   "tarkov-untar-control.mp4",
+   44.6,
+   53.6,
+   "blood or bodies"
+  ],
+  [
+   "tarkov-untar-control.mp4",
+   63.0,
+   66.0,
+   "blood or bodies"
+  ],
+  [
+   "tarkov-untar-control.mp4",
+   74.0,
+   78.0,
+   "blood or bodies"
+  ],
+  [
+   "tarkov-untar-control.mp4",
+   94.0,
+   98.0,
+   "blood or bodies"
+  ],
+  [
+   "tarkov-untar-control.mp4",
+   105.5,
+   110.0,
+   "blood or bodies"
+  ]
+ ],
+ "rerender": {
+  "reason": "graphic cover",
+  "note": "the server picked a frame with blood and a body for the cover; stretches blocked, new named still"
+ }
 }
