@@ -1,10 +1,32 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-28T17:52:16Z",
- "seq": 2290,
+ "generated_at": "2026-12-28T18:15:26Z",
+ "seq": 2291,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 58856,
+   "source": "Marvel Entertainment (YouTube)",
+   "source_kind": "youtube",
+   "title": "Franklin Richards Revives Sue Storm | The Fantastic Four: First Steps | Official Clip",
+   "url": "https://www.youtube.com/watch?v=W59Uvbm11fc",
+   "published": "2026-12-28T18:00Z",
+   "first_seen": "2026-12-28T18:15:11Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i4.ytimg.com/vi/W59Uvbm11fc/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=W59Uvbm11fc"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 2291
+  }
+ ],
  "recent": [
   {
    "id": 58665,
@@ -108,9 +130,9 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-28T17:52:13Z",
+  "last_poll_at": "2026-12-28T18:15:11Z",
   "sources_enabled": 112,
-  "sources_ok": 111,
+  "sources_ok": 112,
   "sources_failing": 0,
   "failed": []
  }
