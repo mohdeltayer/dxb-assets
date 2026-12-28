@@ -49,6 +49,13 @@ class Card(unittest.TestCase):
         Image.new('RGB', (300, 170)).save(self.pic)
         self.assertTrue(any('enlarged' in b for b in self.go()[1]))
 
+    def test_black_bars_are_trimmed_and_a_dark_picture_is_not(self):
+        im = Image.new('RGB', (1920, 1080), (0, 0, 0))
+        im.paste((90, 140, 60), (0, 60, 1920, 1020))
+        self.assertEqual(B.no_bars(im).size, (1920, 956))
+        full = Image.new('RGB', (1920, 1080), (90, 140, 60))
+        self.assertEqual(B.no_bars(full).size, full.size)
+
     def test_the_switch(self):
         os.makedirs(os.path.join(self.d, 'ops'))
         for v, want in ((True, True), (False, False), (None, False)):
