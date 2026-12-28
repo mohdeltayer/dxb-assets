@@ -240,9 +240,17 @@
  },
  "stations": {
   "text_fit": {
-   "result": "fixed",
-   "at": "2026-12-28T15:17:38Z",
-   "what": "lines 1-5: re-broken at whole clauses; lines 1-5: a long clause re-broken at a phrase boundary; lines 1-5: reading time: two whole clauses share one line; lines 1-5: reading time: source «موقع Nintendo Everything» moved to the credit line; "
+   "result": "pass",
+   "at": "2026-12-28T15:17:55Z",
+   "what": "cover hook: no form fits two lines by the estimate; the cover's own font check decides"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-28T15:17:55Z"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-28T15:17:55Z"
   }
  },
  "stations_log": [
@@ -251,6 +259,38 @@
    "at": "2026-12-28T15:17:38Z",
    "what": "lines 1-5: re-broken at whole clauses; lines 1-5: a long clause re-broken at a phrase boundary; lines 1-5: reading time: two whole clauses share one line; lines 1-5: reading time: source «موقع Nintendo Everything» moved to the credit line; ",
    "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-28T15:17:55Z",
+   "station": "assets"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-28T15:17:55Z",
+   "what": "cover hook: no form fits two lines by the estimate; the cover's own font check decides",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-28T15:17:55Z",
+   "station": "sound"
+  }
+ ],
+ "max_zoom": 2.0,
+ "line": {
+  "hash": "55ca02941515fe7d",
+  "done": [
+   "assets",
+   "sound",
+   "text_fit"
+  ],
+  "at": "2026-12-28T15:17:55Z"
+ },
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
   }
  ]
 }
