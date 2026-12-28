@@ -19,14 +19,57 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-28T01:22:23Z",
+   "by": "abb13db8c5baf129b",
+   "hash_read": "fbc03369f6fc85403a7dce65306cff3a5aa5ebc8bbe75f4799a39c59c2bf38ff",
+   "claims": 11,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "hook_first_line",
+     "text": "مجاني الآن للعبة Fallout 2",
+     "why": "«مجاني الآن» تعني أن المود صار مجانيًا بعد أن لم يكن كذلك، والمصدر لا يذكر أي تغيّر في السعر: المود مجاني أصلًا، والجديد هو صدوره («a free... mod» و«mod released»)."
+    },
+    {
+     "kind": "meaning",
+     "field": "opener_hook",
+     "text": "مجاني الآن",
+     "why": "«مجاني الآن» تعني أن المود صار مجانيًا بعد أن لم يكن كذلك، والمصدر لا يذكر أي تغيّر في السعر: المود مجاني أصلًا، والجديد هو صدوره («a free... mod» و«mod released»)."
+    },
+    {
+     "kind": "meaning",
+     "field": "hook",
+     "text": "مجاني الآن",
+     "why": "«مجاني الآن» تعني أن المود صار مجانيًا بعد أن لم يكن كذلك، والمصدر لا يذكر أي تغيّر في السعر: المود مجاني أصلًا، والجديد هو صدوره («a free... mod» و«mod released»)."
+    },
+    {
+     "kind": "meaning",
+     "field": "hook_short",
+     "text": "مجاني الآن",
+     "why": "«مجاني الآن» تعني أن المود صار مجانيًا بعد أن لم يكن كذلك، والمصدر لا يذكر أي تغيّر في السعر: المود مجاني أصلًا، والجديد هو صدوره («a free... mod» و«mod released»)."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-28T01:22:50Z",
+   "by": "afe6575182f3b1168",
+   "hash_read": "3a2f7fdc67356bdb7ec133b0f8e2c9ec5634192919fe18e0466dbd1444934e96",
+   "claims": 12,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
+ "event": "other",
  "approval": {
-  "id": "ce-35b53400594b",
-  "hash": "35b53400594b7b04d01fcfdc248cb21f579c9b78e941799abf90f438b6f5d3c6",
-  "at": "2026-12-28T01:14:50Z",
-  "by": "copy-helper-0115b",
-  "round": 2
- },
- "event": "other"
+  "id": "ce-3a2f7fdc6735",
+  "hash": "3a2f7fdc67356bdb7ec133b0f8e2c9ec5634192919fe18e0466dbd1444934e96",
+  "at": "2026-12-28T01:22:50Z",
+  "by": "afe6575182f3b1168",
+  "round": 4
+ }
 }
