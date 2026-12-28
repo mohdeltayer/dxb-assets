@@ -1,0 +1,22 @@
+{
+ "name": "re-silent-hill-rumour-direct-cover",
+ "old_rung": "picture",
+ "new_rung": "picture",
+ "kept": false,
+ "record": {
+  "cover_source": "hook-first (named by the job: re-sh-cover-tall.jpg)",
+  "cover_rung": "hook-first: named picture",
+  "cover_art": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/7728be4fa4e58c0e59805666b41f794819710225/live/2026-12-28/re-sh-cover-tall.jpg",
+  "cover_rule4": "hook-first checks: a face cut by the edge, a character (37% in the tile)"
+ },
+ "stations": {
+  "picture": {
+   "result": "pass",
+   "what": "cover only: old picture, new picture; hook-first: named picture https://raw.githubusercontent.com/mohdeltayer/dxb-assets/7728be4fa4e58c0e59805666b41f794819710225/live/2026-12-28/re-sh-cover-tall.jpg; "
+  },
+  "final": {
+   "result": "pass",
+   "what": "decode clean; 27.73 s (was 27.73 s, old cover 2.53 s)"
+  }
+ }
+}
