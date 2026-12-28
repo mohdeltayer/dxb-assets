@@ -128,8 +128,8 @@
  "stations": {
   "text_fit": {
    "result": "fixed",
-   "at": "2026-12-28T20:40:17Z",
-   "what": "lines 1-2: reading time: two whole clauses share one line; lines 1-2: reading time: a line is still short of its shots; the render lengthens the shot under it"
+   "at": "2026-12-28T23:24:22Z",
+   "what": "lines 1-1: re-broken at whole clauses; cover hook: no form fits two lines by the estimate; the cover's own font check decides"
   },
   "sound": {
    "result": "pass",
@@ -137,7 +137,7 @@
   },
   "assets": {
    "result": "pass",
-   "at": "2026-12-28T20:40:19Z"
+   "at": "2026-12-28T23:24:24Z"
   }
  },
  "stations_log": [
@@ -156,10 +156,21 @@
    "result": "pass",
    "at": "2026-12-28T20:40:19Z",
    "station": "assets"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-28T23:24:22Z",
+   "what": "lines 1-1: re-broken at whole clauses; cover hook: no form fits two lines by the estimate; the cover's own font check decides",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-28T23:24:24Z",
+   "station": "assets"
   }
  ],
- "jingle": "rec_launch",
- "sound": "rec_launch",
+ "jingle": "rec_calm",
+ "sound": "rec_calm",
  "sound_station": [
   {
    "result": "pass",
@@ -170,13 +181,13 @@
  "freshness": {
   "assets": [
    {
-    "file": "ss-clip.mp4",
+    "file": "rl-clip.mp4",
     "kind": "video",
     "date": null,
     "how": "unknown"
    },
    {
-    "file": "ss-cover.jpg",
+    "file": "rl-cover.jpg",
     "kind": "keyart",
     "date": null,
     "how": "unknown"
@@ -184,13 +195,13 @@
   ],
   "latest_release": null,
   "actions": [],
-  "secs": 0.4
+  "secs": 1.0
  },
  "shots": [
   [
    "rl-clip.mp4",
    0.0,
-   2.4,
+   1.23,
    [
     [
      0.0,
@@ -201,7 +212,7 @@
   [
    "rl-clip.mp4",
    2.4,
-   2.2,
+   3.37,
    [
     [
      0.0,
@@ -212,7 +223,7 @@
   [
    "rl-clip.mp4",
    4.6,
-   2.4,
+   3.6,
    [
     [
      0.0,
@@ -223,7 +234,7 @@
   [
    "rl-clip.mp4",
    7.0,
-   2.2,
+   1.0,
    [
     [
      0.0,
@@ -257,10 +268,22 @@
  "lines": [
   [
    0,
+   1,
+   [
+    [
+     "تمنح تحديات الحدث مكافآت مجانية،",
+     {
+      "size": 40
+     }
+    ]
+   ]
+  ],
+  [
+   2,
    5,
    [
     [
-     "تمنح تحديات الحدث مكافآت مجانية، منها معزز The Balrog Boost.\nويستمر الحدث حتى الساعة 4 فجرًا بتوقيت دبي يوم 21 يناير.",
+     "منها معزز The Balrog Boost. ويستمر الحدث\nحتى الساعة 4 فجرًا بتوقيت دبي يوم 21 يناير.",
      {
       "size": 40
      }
