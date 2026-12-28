@@ -1,6 +1,6 @@
 {
  "story": "2026-12-28-japan-eshop-2026-revenue-ranking",
- "state": "approved",
+ "state": "sent_back",
  "rounds": [
   {
    "at": "2026-12-28T10:12:49Z",
@@ -10,14 +10,111 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-28T14:24:08Z",
+   "by": "copy-reader-1",
+   "hash_read": "26d428aeb81cb69c2d361798310dcca977b400d3e1fd8aca8a28e473cd446652",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "repeat",
+     "field": "spoken",
+     "text": "تصدرت Pokémon Pokopia قائمة Switch 2 على متجر نينتيندو الرقمي في اليابان.",
+     "why": "the first line repeats the headline (Pokopia Switch يابان): it gives the next fact (who said it, what changes, what is not confirmed)"
+    },
+    {
+     "kind": "meaning",
+     "field": "headline",
+     "text": "تتصدر Pokopia متجر\nنينتيندو في اليابان",
+     "why": "Pokopia tops only the Switch 2 chart. Without 'Switch 2' the headline says it leads Nintendo's whole Japanese store, but the Switch chart is led by Rhythm Heaven Groove and there is no combined chart. Name Switch 2."
+    },
+    {
+     "kind": "meaning",
+     "field": "opener_hook",
+     "text": "لعبة Pokopia الأولى\nفي اليابان 2026",
+     "why": "Reads as the number one game in all of Japan in 2026. The source only ranks it first by revenue on the Switch 2 chart of Nintendo's digital store."
+    },
+    {
+     "kind": "meaning",
+     "field": "hook",
+     "text": "لعبة Pokopia الأولى\nفي اليابان 2026",
+     "why": "Same overclaim: the Nintendo digital store, Switch 2 and revenue limits are all missing."
+    },
+    {
+     "kind": "meaning",
+     "field": "hook_short",
+     "text": "لعبة Pokopia الأولى\nفي اليابان 2026",
+     "why": "Same overclaim: the Nintendo digital store, Switch 2 and revenue limits are all missing."
+    },
+    {
+     "kind": "meaning",
+     "field": "hook_first_block",
+     "text": "لعبة Pokopia\nالأولى دخلًا",
+     "why": "Read with hook_first_line ('في متجر اليابان لعام 2026'), it says Pokopia earned the most on the whole Japanese store. It is first only among Switch 2 games. The pair needs 'Switch 2'."
+    },
+    {
+     "kind": "meaning",
+     "field": "post_instagram",
+     "text": "تتصدر Pokémon Pokopia متجر نينتيندو الرقمي في اليابان",
+     "why": "The post's title line drops Switch 2 and says it leads the whole digital store. The body is correct; the title needs the same limit."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-28T14:25:10Z",
+   "by": "copy-reader-2",
+   "hash_read": "26d428aeb81cb69c2d361798310dcca977b400d3e1fd8aca8a28e473cd446652",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "repeat",
+     "field": "spoken",
+     "text": "تصدرت Pokémon Pokopia قائمة Switch 2 على متجر نينتيندو الرقمي في اليابان.",
+     "why": "the first line repeats the headline (Pokopia Switch يابان): it gives the next fact (who said it, what changes, what is not confirmed)"
+    },
+    {
+     "kind": "meaning",
+     "field": "headline",
+     "text": "تتصدر Pokopia دخل\nألعاب Switch 2 باليابان",
+     "why": "The source ranks only paid digital downloads (eShop and My Nintendo Store, plus Switch 2 bundle copies). Without the digital-store qualifier a reader believes Pokopia leads all Switch 2 game revenue in Japan, retail included."
+    },
+    {
+     "kind": "meaning",
+     "field": "hook_first_block",
+     "text": "لعبة Pokopia\nالأولى دخلًا",
+     "why": "Read with hook_first_line («على Switch 2 في اليابان 2026»), it claims first place in revenue across the whole Japanese market. Neither text limits it to the Nintendo digital store."
+    },
+    {
+     "kind": "meaning",
+     "field": "opener_hook",
+     "text": "لعبة Pokopia الأولى\nعلى Switch 2",
+     "why": "Reads as 'Pokopia is the first game on Switch 2' (first released, or the series' first). It gives no revenue, digital store, Japan or 2026, so the source does not support it."
+    },
+    {
+     "kind": "meaning",
+     "field": "hook",
+     "text": "لعبة Pokopia الأولى\nعلى Switch 2",
+     "why": "Same fault as opener_hook: 'first' with no basis, store, country or year."
+    },
+    {
+     "kind": "meaning",
+     "field": "hook_short",
+     "text": "لعبة Pokopia الأولى\nعلى Switch 2",
+     "why": "Same fault as opener_hook: 'first' with no basis, store, country or year."
+    },
+    {
+     "kind": "meaning",
+     "field": "line3",
+     "text": "المرتبة أيضًا بالدخل",
+     "why": "«أيضًا» points back to a revenue ranking that line1, line2 and spoken never mention, so the listener does not learn that the Switch 2 list is by revenue. The writer should state the revenue basis where the Switch 2 list is introduced. The same wording is in spoken."
+    }
+   ],
+   "result": "sent_back"
   }
  ],
- "approval": {
-  "id": "ce-5b20adfcfa03",
-  "hash": "5b20adfcfa03236ed6840baee4374e752d6c6d8601076fd7b097de5d86f7cfe2",
-  "at": "2026-12-28T10:12:49Z",
-  "by": "a8314b65e5dedb0e0",
-  "round": 1
- },
  "event": "other"
 }

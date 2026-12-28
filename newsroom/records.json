@@ -18281,7 +18281,8 @@
    },
    "reel": {
     "slot": "2026-12-28T13:30:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "state": "published",
@@ -18299,10 +18300,15 @@
     "kind": "story",
     "published_at": "2026-12-28T11:20:08Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-28T14:37:39Z"
    }
   ],
   "published_at": "2026-12-28T11:20:02Z",
   "quick_at": "2026-12-28T11:20:02Z",
+  "reel_at": "2026-12-28T14:37:39Z",
   "since": "2026-12-28T11:20:02Z",
   "slot": "2026-12-28T15:20:00+04:00",
   "state": "published",
@@ -18463,7 +18469,7 @@
   "story_at": "2026-12-28T03:05:15Z"
  },
  "2026-12-28-japan-eshop-2026-revenue-ranking": {
-  "commission": "quick",
+  "commission": "reel",
   "forms": {
    "quick": {
     "slot": "2026-12-28T15:12:00+04:00",
@@ -18563,8 +18569,16 @@
  },
  "2026-12-28-pokemon-winds-waves-pokopia-development-ohmori-r2": {
   "commission": "reel",
-  "since": "2026-12-28T13:53:03Z",
-  "state": "building"
+  "forms": {
+   "reel": {
+    "slot": "2026-12-28T15:00:00Z",
+    "state": "scheduled"
+   }
+  },
+  "note": "reel scheduled for 2026-12-28T15:00:00Z (was: building)",
+  "since": "2026-12-28T14:37:21Z",
+  "slot": "2026-12-28T15:00:00Z",
+  "state": "scheduled"
  },
  "2026-12-28-pokopia-delibird-new-year-fireworks": {
   "commission": "reel",

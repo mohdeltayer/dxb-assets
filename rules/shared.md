@@ -98,3 +98,20 @@ LABEL says the kind of news, the most specific that fits: متوفر الآن، 
 - Never take footage from YouTube, never use a downloader, never sign in anywhere for footage.
 
 END OF FILE
+
+## Music: our bed and jingle by kind of news [28 Dec, card prod-20261226-theme-recorded-live]
+
+The server chooses; the desk writes the right label and `kind_news`.
+
+| Mood | Labels and kinds |
+|---|---|
+| BREAKING | «عاجل» |
+| LOW | «تأجيل»، «شائعة»، «تسريب», anything unverified, closures, layoffs, cancellations, apologies |
+| NUMBERS | «أرقام»، «التقييمات», sales, charts, Famitsu |
+| CALM | «حوار»، «دليل»، «رأي»، «تقرير», business |
+| LIGHT | «السعر»، «تحديث», offers and free games |
+| LAUNCH | «متوفر الآن» |
+| Sound of before | «نظرة أولى»، «موعد الإصدار»، «جديد»، «فعالية»، «رسمي» (no version chosen yet); retro; Hijaz |
+
+- The kind of news wins over the label. A report that is not confirmed never takes LAUNCH: it takes CALM.
+- The bed plays only where the Reel does not use the footage's own sound.

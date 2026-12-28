@@ -87,6 +87,21 @@ def cover(im, w, h, fx=0.5, fy=0.5, zoom=1):
     return im.crop((x, y, x + w, y + h)), s
 
 
+def no_bars(im):
+    """The picture without the black bars a video still carries at its edges (at most a fifth of each side)."""
+    g = im.convert('L').point(lambda v: 255 if v > 18 else 0)
+
+    def edge(size, strip):
+        n = 0
+        while n < size // 5 and sum(strip(n).histogram()[128:]) == 0:
+            n += 1
+        return n + 2 if n >= 4 else 0
+    w, h = g.size
+    t, b = edge(h, lambda i: g.crop((0, i, w, i + 1))), edge(h, lambda i: g.crop((0, h - 1 - i, w, h - i)))
+    x, r = edge(w, lambda i: g.crop((i, 0, i + 1, h))), edge(w, lambda i: g.crop((w - 1 - i, 0, w - i, h)))
+    return im.crop((x, t, w - r, h - b))
+
+
 def build(c, out):
     """(info, problems) for {"headline", "fact", "label", "certainty", "image", "source"}; written only with no problem."""
     card = Image.new('RGB', (W, H), QM.GROUND)
@@ -114,9 +129,9 @@ def build(c, out):
     if ph < PIC_MIN:
         bad.append(f'picture {ph} px tall, under half the card')
     fx, fy = c.get('focus') or (0.5, 0.5)
-    pic, scale = cover(QM.fetch(c['image']).convert('RGB'), W, ph, fx, fy, c.get('zoom') or 1)
+    pic, scale = cover(no_bars(QM.fetch(c['image']).convert('RGB')), W, ph, fx, fy, c.get('zoom') or 1)
     if scale > MAX_ENLARGE:
-        bad.append(f'picture enlarged {scale:.1f}x: use a larger official picture')
+        bad.append(f'picture enlarged {scale:.1f}x: use a larger official picture (a Steam screenshot, not header.jpg)')
     card.paste(pic, (0, 0))
     f = QM.font('Bold', 46)                                # the chip sits on the picture, ringed in our ground
     cw, ch = round(d.textlength(c['label'], font=f, **AR)) + 60, 80
@@ -173,7 +188,8 @@ def main():
     a = ap.parse_args()
     c = from_story(a.story)
     c.update({k: v for k, v in (('image', a.image), ('source', a.source)) if v})
-    info, bad = build(c, a.out) if c.get('image') else ({}, ['picture: no official picture on the story'])
+    c['source'] = re.sub(r'^\s*المصدر\s*:\s*', '', str(c.get('source') or '')).strip()     # the footer writes the word itself
+    info, bad = build(c, a.out) if c.get('image') else ({}, ['picture: none on the story, pass its https link in the image input'])
     if a.json:
         with open(a.json, 'w', encoding='utf-8') as f:
             json.dump(dict(info, problems=bad), f, ensure_ascii=False, indent=1)
