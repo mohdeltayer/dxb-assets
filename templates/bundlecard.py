@@ -22,7 +22,7 @@ import os
 import re
 import sys
 
-from PIL import Image, ImageDraw
+from PIL import Image, ImageDraw, ImageEnhance, ImageFilter
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import certainty as CT                                     # noqa: E402
@@ -37,6 +37,7 @@ FACT = (54, 52, 50, 48)
 PIC_MIN = H // 2                                           # the picture is never less than the top half
 FOOT = 96
 MAX_ENLARGE = 2.5                                          # past this the picture is mush at full width
+SPOT = 90                                               # the blurred panel's brightest spot under white text (0 to 255)
 AR = QM.AR
 
 
@@ -87,6 +88,19 @@ def cover(im, w, h, fx=0.5, fy=0.5, zoom=1):
     return im.crop((x, y, x + w, y + h)), s
 
 
+def backdrop(im, ph, fx, fy):
+    """(card-sized picture, dim): the Reels' backdrop on a still. The same picture fills the card, blurred and dimmed with
+    reel.py's own numbers (SHOW_BG_BLUR 40, SHOW_BG_DIM 0.50, a little less colour, a touch more blue). A bright picture is
+    dimmed further, until its brightest spot under the text holds white letters."""
+    w, h = W // 8, round(H / 8)
+    a, _ = cover(im, w, h, fx, fy)
+    a = ImageEnhance.Color(a.filter(ImageFilter.GaussianBlur(5))).enhance(0.85)
+    top = max(a.convert('L').crop((0, ph // 8, w, h)).getdata())
+    dim = max(0.25, min(0.50, SPOT / max(1, top)))
+    a = Image.merge('RGB', [b.point(lambda v, k=k: round(v * k)) for b, k in zip(a.split(), (dim, dim, dim + 0.06))])
+    return a.resize((W, H), Image.BICUBIC), round(dim, 2)
+
+
 def no_bars(im):
     """The picture without the black bars a video still carries at its edges (at most a fifth of each side)."""
     g = im.convert('L').point(lambda v: 255 if v > 18 else 0)
@@ -104,10 +118,9 @@ def no_bars(im):
 
 def build(c, out):
     """(info, problems) for {"headline", "fact", "label", "certainty", "image", "source"}; written only with no problem."""
-    tint = c.get('panel') == 'certainty' and c.get('certainty') in CT.COLOUR      # SAMPLE: the text on the colour of the news
-    ground = CT.COLOUR[c['certainty']] if tint else QM.GROUND
-    ink, soft = (QM.GROUND, QM.GROUND) if tint else (QM.INK, QM.BODY)
-    card = Image.new('RGB', (W, H), ground)
+    blur = c.get('panel') == 'blur'                        # SAMPLE: the picture's own blurred copy behind the text
+    ink, soft = (QM.INK, (0xE6, 0xE6, 0xF2)) if blur else (QM.INK, QM.BODY)
+    card = Image.new('RGB', (W, H), QM.GROUND)
     d = ImageDraw.Draw(card)
     info = {'out': out, 'kind': 'bundle', 'size': [W, H], 'label': c.get('label'), 'certainty': c.get('certainty')}
     hrows = head_rows(d, c.get('headline'))
@@ -132,9 +145,13 @@ def build(c, out):
     if ph < PIC_MIN:
         bad.append(f'picture {ph} px tall, under half the card')
     fx, fy = c.get('focus') or (0.5, 0.5)
-    pic, scale = cover(no_bars(QM.fetch(c['image']).convert('RGB')), W, ph, fx, fy, c.get('zoom') or 1)
+    whole = no_bars(QM.fetch(c['image']).convert('RGB'))
+    pic, scale = cover(whole, W, ph, fx, fy, c.get('zoom') or 1)
     if scale > MAX_ENLARGE:
         bad.append(f'picture enlarged {scale:.1f}x: use a larger official picture (a Steam screenshot, not header.jpg)')
+    if blur:
+        back, info['dim'] = backdrop(whole, ph, fx, fy)
+        card.paste(back, (0, 0))
     card.paste(pic, (0, 0))
     f = QM.font('Bold', 46)                                # the chip sits on the picture, ringed in our ground
     cw, ch = round(d.textlength(c['label'], font=f, **AR)) + 60, 80
@@ -152,7 +169,11 @@ def build(c, out):
         d.text((W - M, y + fl / 2), r, font=QM.font('Medium', fs), fill=soft, anchor='rm', **AR)
         y += fl
     top = H - FOOT
-    d.rectangle((M, top, W - M, top + 2), fill=QM.GROUND if tint else (0x2B, 0x2A, 0x5C))
+    if blur:
+        line = Image.new('RGB', (W - 2 * M, 2), (255, 255, 255))
+        card.paste(line, (M, top), Image.new('L', line.size, 70))
+    else:
+        d.rectangle((M, top, W - M, top + 2), fill=(0x2B, 0x2A, 0x5C))
     cy = top + FOOT / 2
     mark, mask = QM.round_mark(52)
     card.paste(mark, (W - M - 52, round(cy - 26)), mask)
