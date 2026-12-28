@@ -1,10 +1,48 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-28T15:52:04Z",
- "seq": 2285,
+ "generated_at": "2026-12-28T16:05:20Z",
+ "seq": 2286,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 58605,
+   "source": "PlayStation Blog",
+   "source_kind": "official",
+   "title": "How modern indie games are channeling the original PlayStation era",
+   "url": "https://blog.playstation.com/2026/12/28/how-modern-indie-games-are-channeling-the-original-playstation-era/",
+   "published": "2026-12-28T16:00Z",
+   "first_seen": "2026-12-28T16:05:11Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://live.staticflickr.com/65535/55698801208_ee1dec724e_4k.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://blog.playstation.com/tachyon/2026/12/d48e2ad94cefa82e44285ffc1a47ac1981881802d9582b34.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://live.staticflickr.com/65535/55699095180_6b085881f6_4k.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://blog.playstation.com/tachyon/2026/12/7b73a68cce941a44f5d045f7467deab69b97c99bc4bb23e1.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://live.staticflickr.com/65535/55698689626_d04f4d7e05_k.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://blog.playstation.com/tachyon/2026/12/1fcea97cca8f86318f9975941d7ec50db2dad41ab4c79de9.jpg"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 2286
+  }
+ ],
  "recent": [
   {
    "id": 58027,
@@ -21,9 +59,9 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-28T15:50:11Z",
+  "last_poll_at": "2026-12-28T16:05:11Z",
   "sources_enabled": 112,
-  "sources_ok": 111,
+  "sources_ok": 112,
   "sources_failing": 0,
   "failed": []
  }
