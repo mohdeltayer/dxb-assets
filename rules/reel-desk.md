@@ -36,6 +36,9 @@ fresh stories, held ones, then two ahead.
 - The grid tile is the first frame: the picture and the block only, no label chip and no line. Look at it before
   scheduling. In Buffer leave the thumbnail offset empty or 0, never a later moment. If the first frame is poor, rebuild
   the opening. [Mohammad, 25 Dec]
+- Before booking any Reel, banked ones too: no `hook_first` or no certainty in its job file, or rendered before 25 Dec 17:28
+  Dubai (or before a later change of look): rebuild it once, then book the new file. The label names the kind of piece, not
+  a catch-all «رسمي». Published Reels stay. [27 Dec, card adv-20261227-to-p2-reel-always-current-cover]
 - If the server still refuses the hook, build it the way the server allows and report "hook refused: <Reel>, <reason>".
 
 ## 3. The body
