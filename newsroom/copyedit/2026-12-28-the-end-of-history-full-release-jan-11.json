@@ -1,0 +1,81 @@
+{
+ "story": "2026-12-28-the-end-of-history-full-release-jan-11",
+ "state": "sent_back",
+ "rounds": [
+  {
+   "at": "2026-12-28T17:13:59Z",
+   "by": "copy-rel",
+   "hash_read": "8d40d2c2e954144eb27be3cb920e283491049951e598a40c26f19ec28e218002",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "unsupported",
+     "field": "post_x",
+     "text": "وتصدر معه على PS5 وXbox Series X|S",
+     "why": "The source gives only the full-version release date (正式版の発売日が2027年1月11日に決定). It never mentions PS5 or Xbox Series X|S, and the sentence credits this to 4Gamer."
+    },
+    {
+     "kind": "unsupported",
+     "field": "post_threads",
+     "text": "وتصدر معه على PS5 وXbox Series X|S",
+     "why": "The source gives only the full-version release date (正式版の発売日が2027年1月11日に決定). It never mentions PS5 or Xbox Series X|S, and the sentence credits this to 4Gamer."
+    },
+    {
+     "kind": "unsupported",
+     "field": "post_quick_x",
+     "text": "وتصدر معه على PS5 وXbox Series X|S",
+     "why": "The source gives only the full-version release date (正式版の発売日が2027年1月11日に決定). It never mentions PS5 or Xbox Series X|S, and the sentence credits this to 4Gamer."
+    },
+    {
+     "kind": "unsupported",
+     "field": "post_quick_threads",
+     "text": "وتصدر معه على PS5 وXbox Series X|S",
+     "why": "The source gives only the full-version release date (正式版の発売日が2027年1月11日に決定). It never mentions PS5 or Xbox Series X|S, and the sentence credits this to 4Gamer."
+    },
+    {
+     "kind": "unsupported",
+     "field": "story_support",
+     "text": "على PC وPS5 وXbox Series X|S",
+     "why": "PS5 and Xbox Series X|S are not in the source. PC is not stated for the game either (it appears only in the site menu)."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-28T17:14:42Z",
+   "by": "copy-rel2",
+   "hash_read": "8d40d2c2e954144eb27be3cb920e283491049951e598a40c26f19ec28e218002",
+   "claims": 5,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "number",
+     "field": "post_threads",
+     "text": "4",
+     "why": "not found in the source text (not cleared by the reader)"
+    },
+    {
+     "kind": "number",
+     "field": "post_threads",
+     "text": "4",
+     "why": "not found in the source text (not cleared by the reader)"
+    },
+    {
+     "kind": "number",
+     "field": "post_quick_threads",
+     "text": "4",
+     "why": "not found in the source text (not cleared by the reader)"
+    },
+    {
+     "kind": "number",
+     "field": "post_quick_threads",
+     "text": "4",
+     "why": "not found in the source text (not cleared by the reader)"
+    }
+   ],
+   "result": "sent_back"
+  }
+ ],
+ "event": "other"
+}
