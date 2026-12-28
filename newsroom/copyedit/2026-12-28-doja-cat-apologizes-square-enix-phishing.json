@@ -1,0 +1,60 @@
+{
+ "story": "2026-12-28-doja-cat-apologizes-square-enix-phishing",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-28T12:11:43Z",
+   "by": "doja-reader",
+   "hash_read": "68476f102c35bdafc1012a21a87e788744a395507f532523ee12138afe536a5f",
+   "claims": 9,
+   "mechanical_fixed": [
+    {
+     "field": "post_x",
+     "from": "انتبهوا من الروابط المزيّفة",
+     "to": "احذروا الروابط المزيّفة"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "grammar",
+     "field": "post_threads",
+     "text": "انتبهوا من الروابط المزيّفة",
+     "why": "الفعل «انتبه» يتعدّى بـ«إلى» أو «لـ» لا بـ«من» («انتبه من نومه» أي استيقظ)؛ والمقصود التحذير. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "احذروا الروابط المزيّفة"
+    },
+    {
+     "kind": "grammar",
+     "field": "post_quick_x",
+     "text": "انتبهوا من الروابط المزيّفة",
+     "why": "الفعل «انتبه» يتعدّى بـ«إلى» أو «لـ» لا بـ«من» («انتبه من نومه» أي استيقظ)؛ والمقصود التحذير. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "احذروا الروابط المزيّفة"
+    },
+    {
+     "kind": "grammar",
+     "field": "post_quick_threads",
+     "text": "انتبهوا من الروابط المزيّفة",
+     "why": "الفعل «انتبه» يتعدّى بـ«إلى» أو «لـ» لا بـ«من» («انتبه من نومه» أي استيقظ)؛ والمقصود التحذير. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "احذروا الروابط المزيّفة"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-28T12:12:19Z",
+   "by": "doja-reader-2",
+   "hash_read": "68476f102c35bdafc1012a21a87e788744a395507f532523ee12138afe536a5f",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-68476f102c35",
+  "hash": "68476f102c35bdafc1012a21a87e788744a395507f532523ee12138afe536a5f",
+  "at": "2026-12-28T12:12:19Z",
+  "by": "doja-reader-2",
+  "round": 2
+ }
+}
