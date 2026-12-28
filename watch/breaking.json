@@ -1,10 +1,44 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-28T16:52:04Z",
- "seq": 2288,
+ "generated_at": "2026-12-28T17:00:16Z",
+ "seq": 2289,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 58665,
+   "source": "Xbox Wire",
+   "source_kind": "official",
+   "title": "The Elder Scrolls: A Legacy of Innovation",
+   "url": "https://news.xbox.com/en-us/2026/12/28/the-elder-scrolls-a-legacy-of-innovation/",
+   "published": "2026-12-28T17:00Z",
+   "first_seen": "2026-12-28T17:00:11Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/TES-Arena_Screens_1280x720_05B-85e547f7cbe39c430bd3.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Daggerfall_screen_06B-b8e96aee7096402fe6e0.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Siltstrider-97bf74a183ee5758922a.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/0000009066-58cb549e47fd73deaf75.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/FallForestCamp-7853f0c271fa3564728c.jpg"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 2289
+  }
+ ],
  "recent": [
   {
    "id": 58618,
@@ -75,7 +109,7 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-28T16:50:21Z",
+  "last_poll_at": "2026-12-28T17:00:11Z",
   "sources_enabled": 112,
   "sources_ok": 111,
   "sources_failing": 0,
