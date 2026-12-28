@@ -29,11 +29,11 @@ on:
         required: false
         default: 'false'
       bundle:
-        description: 'true = the 4:5 card for an X and Threads bundle (templates/bundlecard.py) in place of the tall Story card'
+        description: 'true = the 4:5 card for an X and Threads bundle (templates/bundlecard.py) in place of the tall Story card; first = the first card of an Instagram carousel (templates/firstcard.py)'
         required: false
         default: 'false'
       bundle_card:
-        description: 'Bundle only, optional JSON {"headline": "name row\nnews row", "fact": "...", "focus": [0.5, 0.5]}; empty = "bundle_card" in the story file'
+        description: 'Bundle only, optional JSON {"headline": "name row\nnews row", "fact": "...", "focus": [0.5, 0.5]}; empty = "bundle_card" in the story file. With bundle=first, required: {"block", "line", "label", "certainty", "focus", "inside": [pictures of the cards behind it]}'
         required: false
         default: ''
 
@@ -69,7 +69,7 @@ jobs:
           fetch-depth: 1
           filter: blob:none
           sparse-checkout: |
-            templates/storycard.py
+            ${{ inputs.bundle == 'first' && '/templates/' || 'templates/storycard.py' }}
             templates/bundlecard.py
             templates/certainty.py
             templates/quickmark.py
@@ -95,7 +95,7 @@ jobs:
           repo="$RUNNER_TEMP/dxb-fonts"; f="$RUNNER_TEMP/dubai-fonts"
           ( git clone -q --depth 1 "https://x-access-token:${FONTS_TOKEN}@github.com/mohdeltayer/dxb-fonts.git" "$repo" \
             && mkdir -p "$f" && unzip -q -C -j -o "$repo/dubai.zip" '*.ttf' -d "$f" && rm -rf "$repo" ) & fonts=$!
-          timeout 90 python -m pip install -q --timeout 30 --only-binary :all: pillow==11.0.0 & tools=$!
+          timeout 90 python -m pip install -q --timeout 30 --only-binary :all: pillow==11.0.0 $([ "$BUNDLE" = first ] && echo numpy scipy soundfile pedalboard) & tools=$!
           wait $fonts && wait $tools
           python -c "from PIL import features; assert features.check('raqm'), 'no raqm: Arabic would not shape'"
           ls "$f"/Dubai-Bold.ttf >/dev/null
@@ -107,6 +107,9 @@ jobs:
           if [ "$BUNDLE" = true ]; then              # switch ops/cadence.json "bundle_card": off = today's Story card
             b=$(python3 -c "import sys; sys.path.insert(0, 'templates'); import bundlecard as B; print('yes' if B.on() else 'no')")
             nm="${OUT_NAME:-$STORY-bundle}"
+          elif [ "$BUNDLE" = first ]; then           # switch "carousel": off = samples only
+            python3 -c "import json,sys; sys.exit(json.load(open('ops/cadence.json')).get('carousel') is not True)" || [ "$SAMPLE" = true ] || { echo "carousel is off: samples only"; exit 1; }
+            nm="${OUT_NAME:-$STORY-first}"
           else
             nm="${OUT_NAME:-$STORY}"
           fi
@@ -117,6 +120,10 @@ jobs:
           [ -z "$IMG_URL" ] || args+=(--image "$IMG_URL")
           [ -z "$IMG_SOURCE" ] || args+=(--source "$IMG_SOURCE")
           tool=storycard; [ "$b" = no ] || tool=bundlecard
+          if [ "$BUNDLE" = first ]; then
+            tool=firstcard; printf '%s' "$BUNDLE_CARD" > "$RUNNER_TEMP/card.json"
+            args=(--card "$RUNNER_TEMP/card.json" --image "$IMG_URL" --out "$RUNNER_TEMP/out/$out" --json "$RUNNER_TEMP/out/${out%.jpg}.json")
+          fi
           echo "card: $tool"; echo "TOOL=$tool" >> "$GITHUB_ENV"
           timeout 120 python templates/$tool.py "${args[@]}" || { cat "$RUNNER_TEMP/out/${out%.jpg}.json" 2>/dev/null; exit 1; }
           echo "OUT=$out" >> "$GITHUB_ENV"
@@ -130,7 +137,7 @@ jobs:
           r = json.load(open(p))
           r.update({'story': os.environ['STORY'], 'sample': os.environ.get('SAMPLE') == 'true',
                     'image': 'https://raw.githubusercontent.com/mohdeltayer/dxb-assets/main/' + os.environ['OUT'],
-                    'from': os.environ.get('IMG_URL') or None, 'labels': ['lane:bundle' if os.environ.get('TOOL') == 'bundlecard' else 'lane:story'],
+                    'from': os.environ.get('IMG_URL') or None, 'labels': [{'bundlecard': 'lane:bundle', 'firstcard': 'lane:carousel'}.get(os.environ.get('TOOL'), 'lane:story')],
                     'run_secs': int(time.time()) - int(os.environ['T0']),
                     'at': dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')})
           r['out'] = os.environ['OUT']
@@ -142,7 +149,7 @@ jobs:
             mkdir -p "$(dirname "$OUT")"
             cp "$RUNNER_TEMP/out/$OUT" "$RUNNER_TEMP/out/${OUT%.jpg}.json" "$(dirname "$OUT")/"
             git add --sparse -f "$OUT" "${OUT%.jpg}.json"
-            git commit -q -m "$([ "$TOOL" = bundlecard ] && echo Bundle || echo Story) card: $STORY ($(( $(date +%s) - T0 ))s)" || exit 0
+            git commit -q -m "$(case "$TOOL" in bundlecard) echo Bundle;; firstcard) echo Carousel first;; *) echo Story;; esac) card: $STORY ($(( $(date +%s) - T0 ))s)" || exit 0
             git push -q origin HEAD:main && { pushed=yes; break; }
             sleep $((i * 2))
           done

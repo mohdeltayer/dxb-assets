@@ -32,6 +32,8 @@ jobs:
           unzip -q -C -j -o "$repo/dubai.zip" '*.ttf' -d "$f"; rm -rf "$repo"
           python -m pip install -q --only-binary :all: pillow==11.0.0 numpy scipy soundfile pedalboard
           DUBAI_FONTS="$f" python samples/carousel/firstcard.py samples/carousel/first.json "$RUNNER_TEMP/out"
+          for x in releases-1 sale-1; do DUBAI_FONTS="$f" python templates/firstcard.py --card samples/carousel/$x.json --out "$RUNNER_TEMP/out/live-$x.jpg"; done
+          (cd templates && DUBAI_FONTS="$f" python test_firstcard.py)
       - uses: actions/upload-artifact@v4
         with:
           name: carousel
