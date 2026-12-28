@@ -1098,7 +1098,84 @@ def backdrop_dim(job, shot_list):
         reel.SHOW_BG_DIM = dim
     job['backdrop_dim'] = {'brightest': round(worst, 1), 'dim': dim}
     print(f'render_job: backdrop: blurred clip behind the trailer, brightest band luma {worst:.0f}, dim {dim}', flush=True)
+    dark_backdrop(job, shot_list, dim)
     return dim
+
+
+BACKDROP_GROUND = 0.25  # emptyground.ground_fault's own share: more ground-coloured rows than this and the shot is too dark
+BACKDROP_LIFT = 0.8     # never brighter than this share of the clip's own light: the backdrop stays dimmed
+OPENING_SECS = 2.5      # the hook-first opening is joined ahead of the body
+
+
+def _shot_frame(f, t, d, tmp):
+    """A PIL picture of `f` at `t`, its bars cut as reel._show_pad cuts them; None when it cannot be read."""
+    from PIL import Image
+    src = C.U + str(f)
+    if str(f).lower().endswith(('.jpg', '.jpeg', '.png', '.webp')):
+        return Image.open(src).convert('RGB')
+    try:
+        bars = reel._bars(src, max(0.0, t - d / 2), d)[0]
+    except Exception:                           # noqa: BLE001
+        bars = ''
+    p = os.path.join(tmp, f'd{len(os.listdir(tmp))}.png')
+    subprocess.run(['ffmpeg', '-nostdin', '-y', '-v', 'error', '-ss', f'{t:.2f}', '-i', src, '-frames:v', '1',
+                    '-vf', f'{bars}scale=640:-2', p], timeout=60)
+    return Image.open(p).convert('RGB') if os.path.exists(p) else None
+
+
+def dark_backdrop(job, shot_list, dim):
+    """Dark footage behind our bands (28 Dec 2026, card adv-20261228-to-p1-server-faults-from-reel-desk): the backdrop of a
+    dark clip, dimmed to half under the header's band, read as plain ground (Torchlight, 11.0 and 15.4 s). Each shot is
+    drawn as it will look; one that reads as our ground gets a brighter backdrop, up to BACKDROP_LIFT and never past
+    BACKDROP_LUMA. All others keep the approved dim. Then the three body frames the final check reads are drawn and
+    judged by that check; its fault goes to job['backdrop_dim']['plain'], where backdrop_stop() stops the job."""
+    import tempfile
+    import numpy as np
+    import emptyground as EG
+    reel.SHOW_BG_DIMS = {}
+    rows = [(str(s[0]), float(s[1] or 0), float(s[2] or 0)) for s in shot_list or [] if isinstance(s, (list, tuple)) and len(s) > 2]
+    usable = lambda f: os.path.exists(C.U + f) and '-gfx-' not in f
+    reads = lambda im, k: float(EG.ground_rows(EG.compose(im, k)).mean())
+    tmp = tempfile.mkdtemp(prefix='bgdark-')
+    try:
+        for f, s, d in rows:
+            im = _shot_frame(f, s + d / 2, d, tmp) if usable(f) else None
+            if im is None or reads(im, dim) <= BACKDROP_GROUND:
+                continue
+            a = np.asarray(im.convert('L').resize((90, 160)), dtype=float)
+            top = min(BACKDROP_LIFT, BACKDROP_LUMA / max(1.0, float(a[:48].mean()), float(a[-56:].mean())))
+            best = dim
+            for k in [round(dim + 0.1 * n, 2) for n in range(1, 8)] + [top]:
+                if dim < k <= top:
+                    best = round(k, 2)
+                    if reads(im, k) <= BACKDROP_GROUND:
+                        break
+            if best > dim:
+                reel.SHOW_BG_DIMS[(f, round(s, 2))] = best
+                print(f'render_job: backdrop: {f} at {s:.1f} s is dark: backdrop {best} instead of {dim}', flush=True)
+        total, frames_ = sum(d for _, _, d in rows), []
+        for q in (0.3, 0.5, 0.7):
+            t = at = min(max(0.0, (total + OPENING_SECS) * q - OPENING_SECS), max(0.0, total - 0.05))
+            for f, s, d in rows:
+                if t < d:
+                    break
+                t -= d
+            else:
+                continue
+            im = _shot_frame(f, s + t, d, tmp) if usable(f) else None
+            if im is not None:
+                frames_.append((at + OPENING_SECS, EG.compose(im, reel._bg_dim(f, s))))
+        job['backdrop_dim'].update(lifted=len(reel.SHOW_BG_DIMS), plain=EG.ground_fault(frames_))
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
+
+
+def backdrop_stop(job):
+    """The check: a body that would show plain ground stops before the render, not in the final check after it."""
+    bad = (job.get('backdrop_dim') or {}).get('plain')
+    if bad:
+        raise SystemExit(f'render_job: backdrop: {bad}, even with the backdrop brightened; these shots are too dark or '
+                         'too flat to show behind the text. Choose brighter shots or footage')
 
 
 def default_layout(job):
@@ -1748,6 +1825,38 @@ def still_past_cap(job):
     return False
 
 
+def games_declared(job):
+    """The titles whose footage this job may show: its game and aliases, "games" (a list, for a story about several games)
+    and any title the desk wrote on a footage item. A name that only appears in the text is not one of them (card
+    adv-20261228-to-p1-server-faults-from-reel-desk: the location «End of the Line» fetched that game's trailer)."""
+    import exactgame as EG_
+    g = job.get('games') or []
+    out = [job.get('game'), job.get('game_short')] + EG_.job_aliases(job) + ([g] if isinstance(g, str) else list(g))
+    out += [f.get('game') for f in job.get('footage') or [] if isinstance(f, dict) and not _auto_added(f)]
+    return [str(x) for x in out if x]
+
+
+def _auto_added(item):
+    """A footage item game_footage put in (marked since 28 Dec 2026; before that by its fixed 90 seconds)."""
+    return bool(item.get('auto_game') or (item.get('steam') and item.get('game') and item.get('seconds') == GAME_FOOT_SECS))
+
+
+def foreign_footage(job):
+    """[(file, title)] of footage the server added for a title the job does not declare."""
+    ok = games_declared(job)
+    return [(f.get('file'), f.get('game')) for f in job.get('footage') or [] if isinstance(f, dict) and _auto_added(f)
+            and not any(_same_game(f.get('game'), g) for g in ok)]
+
+
+def foreign_footage_stop(job):
+    """The check: another title's footage stops the job before anything is fetched or rendered."""
+    bad = foreign_footage(job)
+    if bad:
+        raise SystemExit('render_job: footage of another game: ' + '; '.join(f'{f} is «{g}»' for f, g in bad) +
+                         f'. This job is about «{job.get("game")}». Take the item out, or add the title to "games" when '
+                         'the story really is about it too')
+
+
 def game_footage(job):
     """A story about several games shows each game named (Mohammad, 4 Dec 2026 evening, point 4). For every game the
     spoken paragraph names that the job's footage does not cover, the game's own Steam trailer is added (official
@@ -1760,8 +1869,13 @@ def game_footage(job):
     foot = [f for f in job.get('footage') or [] if os.path.splitext(f.get('file', ''))[1].lower() not in reel.STILL]
     have = [_foot_game(job, f) for f in foot]
     added, missing = 0, []
+    declared = games_declared(job)
     for n in names:
         if any(_same_game(n, h) for h in have):
+            continue
+        if not any(_same_game(n, g) for g in declared):    # 28 Dec 2026: a place, a mode or a season is not a game
+            print(f'render_job: game footage: «{n}» is not this job\'s game, an alias or in "games": nothing fetched',
+                  flush=True)
             continue
         if added >= GAME_FOOT_MAX:
             missing.append(n)
@@ -1779,7 +1893,7 @@ def game_footage(job):
         if not vids:
             missing.append(n)
             continue
-        item = dict(vids[0]['job'], seconds=GAME_FOOT_SECS, game=n)
+        item = dict(vids[0]['job'], seconds=GAME_FOOT_SECS, game=n, auto_game=True)
         job.setdefault('footage', []).append(item)
         have.append(n)
         added += 1
@@ -3932,6 +4046,7 @@ def run(job, draft=False):
         print('render_job: voice master: shots, captions and the fact row are placed as written; nothing moves them', flush=True)
     if SG_.soft(job) and job.get('kind') not in ('breaking', 'famitsu') and not VM:
         SG_.guarded('game footage', game_footage, job)   # each game named gets its own footage (4 Dec 2026, point 4)
+    foreign_footage_stop(job)                   # never another title's (28 Dec 2026, the Tarkov Reel)
     station_b(job)                              # assets station B1 to B8 (Weekend rollout Block 1; off: nothing)
     if job.get('kind') not in ('breaking', 'famitsu') and not VM:
         assets_station(job)                     # the exact game, stand-in notes (11 Dec 2026); quick only stops here
@@ -3943,6 +4058,9 @@ def run(job, draft=False):
             SG_.warn('freshness', f'{type(e).__name__}: {e}')
     for item in job.get('footage', []):
         fetch(item)
+    if not draft:
+        import hookpick as HPK_
+        HPK_.named_stop(job, C.U)               # a cover the desk fixed is there and usable, or nothing is rendered
     if job.get('layout') != 'showcase' and job.get('kind') not in ('breaking', 'famitsu') and not VM \
             and not vertical_source(job) and not designed(job):
         try:                                    # rule 10 (Mohammad, 10 Dec 2026): a footage shot that would be enlarged
@@ -4046,6 +4164,8 @@ def run(job, draft=False):
             SG_.guarded('person in the window', person_window, job, shot_list, draft)
     if job.get('layout') == 'showcase' and job.get('showcase_bg', 'blur') == 'blur':
         SG_.guarded('backdrop dim', backdrop_dim, job, shot_list)   # white text holds on the blurred backdrop (15 Dec)
+        if not draft:
+            backdrop_stop(job)                  # and the clip is seen behind it, or nothing is rendered (28 Dec)
     try:
       done = reel.reel(shot_list, job['headline'], job['label'], place(job), job['source'], job['date'], out,
                      theme=job['theme'], style=style, sound=snd, sound_fixed=bool(job.get('jingle')), country=job.get('country'),
