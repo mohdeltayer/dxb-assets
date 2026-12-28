@@ -65,7 +65,7 @@
   [
    "ss-clip.mp4",
    0.0,
-   2.0,
+   1.83,
    [
     [
      0.0,
@@ -132,22 +132,10 @@
  "lines": [
   [
    0,
-   2,
-   [
-    [
-     "تتابعون طالبة تدرس الفلك في مدرسة داخلية،\nوهي الطالبة الوحيدة فيها.",
-     {
-      "size": 40
-     }
-    ]
-   ]
-  ],
-  [
-   3,
    5,
    [
     [
-     "تدور القصة حول علاقتها العاطفية بأصدقاء طفولتها،\nوتبقى الأصوات في اللعبة باليابانية.",
+     "تتابعون طالبة تدرس الفلك في مدرسة داخلية، وهي\nالطالبة الوحيدة فيها. تدور القصة حول علاقتها العاطفية\nبأصدقاء طفولتها، وتبقى الأصوات في اللعبة باليابانية.",
      {
       "size": 40
      }
@@ -216,5 +204,70 @@
   "threads": "جديد: لعبة Starry Sky: Spring Memories قادمة بالإنجليزية على PC عبر Steam خلال 2027، بأصوات يابانية.\n\nالمصدر: متجر Steam",
   "reel_x": "جديد: قصة أوتومي يابانية تفتح أبوابها للإنجليزية. لعبة Starry Sky: Spring Memories ستصدر على PC عبر Steam خلال 2027، وأصواتها باليابانية.",
   "reel_threads": "جديد: قصة أوتومي يابانية تفتح أبوابها للإنجليزية. لعبة Starry Sky: Spring Memories ستصدر على PC عبر Steam خلال 2027، وأصواتها باليابانية.\n\nالمصدر: متجر Steam"
+ },
+ "text_fit": {
+  "fitted": true,
+  "result": "fixed"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fixed",
+   "at": "2026-12-28T20:40:17Z",
+   "what": "lines 1-2: reading time: two whole clauses share one line; lines 1-2: reading time: a line is still short of its shots; the render lengthens the shot under it"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-28T20:40:19Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-28T20:40:19Z"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fixed",
+   "at": "2026-12-28T20:40:17Z",
+   "what": "lines 1-2: reading time: two whole clauses share one line; lines 1-2: reading time: a line is still short of its shots; the render lengthens the shot under it",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-28T20:40:19Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-28T20:40:19Z",
+   "station": "assets"
+  }
+ ],
+ "jingle": "rec_launch",
+ "sound": "rec_launch",
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "distinct_pictures": 0,
+ "freshness": {
+  "assets": [
+   {
+    "file": "ss-clip.mp4",
+    "kind": "video",
+    "date": null,
+    "how": "unknown"
+   },
+   {
+    "file": "ss-cover.jpg",
+    "kind": "keyart",
+    "date": null,
+    "how": "unknown"
+   }
+  ],
+  "latest_release": null,
+  "actions": [],
+  "secs": 0.4
  }
 }
