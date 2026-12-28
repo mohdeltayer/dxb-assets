@@ -1107,16 +1107,22 @@ BACKDROP_LIFT = 0.8     # never brighter than this share of the clip's own light
 OPENING_SECS = 2.5      # the hook-first opening is joined ahead of the body
 
 
-def _shot_frame(f, t, d, tmp):
-    """A PIL picture of `f` at `t`, its bars cut as reel._show_pad cuts them; None when it cannot be read."""
+def _shot_bars(f, s, d):
+    """The crop reel.py gives this shot (its letterbox), '' for a still."""
+    if str(f).lower().endswith(('.jpg', '.jpeg', '.png', '.webp')):
+        return ''
+    try:
+        return reel._bars(C.U + str(f), s, d)[0]
+    except Exception:                           # noqa: BLE001
+        return ''
+
+
+def _shot_frame(f, t, bars, tmp):
+    """A PIL picture of `f` at `t`, `bars` cut as reel._show_pad cuts them; None when it cannot be read."""
     from PIL import Image
     src = C.U + str(f)
     if str(f).lower().endswith(('.jpg', '.jpeg', '.png', '.webp')):
         return Image.open(src).convert('RGB')
-    try:
-        bars = reel._bars(src, max(0.0, t - d / 2), d)[0]
-    except Exception:                           # noqa: BLE001
-        bars = ''
     p = os.path.join(tmp, f'd{len(os.listdir(tmp))}.png')
     subprocess.run(['ffmpeg', '-nostdin', '-y', '-v', 'error', '-ss', f'{t:.2f}', '-i', src, '-frames:v', '1',
                     '-vf', f'{bars}scale=640:-2', p], timeout=60)
@@ -1139,16 +1145,20 @@ def dark_backdrop(job, shot_list, dim):
     tmp = tempfile.mkdtemp(prefix='bgdark-')
     try:
         for f, s, d in rows:
-            im = _shot_frame(f, s + d / 2, d, tmp) if usable(f) else None
-            if im is None or reads(im, dim) <= BACKDROP_GROUND:
+            n = 1 if str(f).lower().endswith(('.jpg', '.jpeg', '.png', '.webp')) else min(9, max(3, round(d / 1.5)))
+            bars = _shot_bars(f, s, d) if usable(f) else ''
+            ims = [_shot_frame(f, s + 0.1 + max(0.0, d - 0.3) * i / max(1, n - 1), bars, tmp) for i in range(n)] if usable(f) else []
+            ims = [im for im in ims if im is not None]     # the whole shot: one that turns bright keeps its dim
+            dark = [im for im in ims if reads(im, dim) > BACKDROP_GROUND]
+            if not dark:
                 continue
-            a = np.asarray(im.convert('L').resize((90, 160)), dtype=float)
-            top = min(BACKDROP_LIFT, BACKDROP_LUMA / max(1.0, float(a[:48].mean()), float(a[-56:].mean())))
+            bands = [np.asarray(im.convert('L').resize((90, 160)), dtype=float) for im in ims]
+            top = min(BACKDROP_LIFT, BACKDROP_LUMA / max([1.0] + [float(x.mean()) for a in bands for x in (a[:48], a[-56:])]))
             best = dim
             for k in [round(dim + 0.1 * n, 2) for n in range(1, 8)] + [top]:
                 if dim < k <= top:
                     best = round(k, 2)
-                    if reads(im, k) <= BACKDROP_GROUND:
+                    if all(reads(im, k) <= BACKDROP_GROUND for im in dark):
                         break
             if best > dim:
                 reel.SHOW_BG_DIMS[(f, round(s, 2))] = best
@@ -1162,7 +1172,7 @@ def dark_backdrop(job, shot_list, dim):
                 t -= d
             else:
                 continue
-            im = _shot_frame(f, s + t, d, tmp) if usable(f) else None
+            im = _shot_frame(f, s + t, _shot_bars(f, s, d), tmp) if usable(f) else None
             if im is not None:
                 frames_.append((at + OPENING_SECS, EG.compose(im, reel._bg_dim(f, s))))
         job['backdrop_dim'].update(lifted=len(reel.SHOW_BG_DIMS), plain=EG.ground_fault(frames_))

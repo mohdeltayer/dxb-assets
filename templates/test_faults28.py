@@ -157,6 +157,18 @@ class Backdrop(unittest.TestCase):
         want = np.array([50 * dim, 44 * dim, 80 * (dim + 0.06)])
         self.assertLess(float(np.abs(got - want).max()), 6)
 
+    def test_a_shot_that_turns_bright_keeps_its_dim(self):     # the Kafka clip in the replay of 28 Dec
+        import subprocess
+        for i, im in enumerate((Image.new('RGB', (640, 360), (50, 44, 80)), scene(140, 2, DAY))):
+            im.save(f'{self.d}{i}.png')
+        subprocess.run(['ffmpeg', '-y', '-v', 'error', '-loop', '1', '-t', '3', '-i', self.d + '0.png', '-loop', '1', '-t', '3',
+                        '-i', self.d + '1.png', '-filter_complex', '[0][1]concat=n=2', '-r', '30', '-pix_fmt', 'yuv420p',
+                        self.d + 'v.mp4'], check=True)
+        RJ.backdrop_dim({}, [['v.mp4', 0.0, 2.5, 0.5]])
+        self.assertGreater(reel._bg_dim('v.mp4', 0.0), 0.5)     # dark all through: lifted
+        RJ.backdrop_dim({}, [['v.mp4', 0.0, 6.0, 0.5]])
+        self.assertLessEqual(reel._bg_dim('v.mp4', 0.0) * 140, 75)
+
     def test_too_dark_to_be_seen_stops(self):
         job, _ = self.plan(*[Image.new('RGB', (640, 360), (20, 19, 44))] * 3)
         self.assertIn('plain ground', job['backdrop_dim']['plain'])
