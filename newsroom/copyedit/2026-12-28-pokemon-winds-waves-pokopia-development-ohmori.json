@@ -1,6 +1,6 @@
 {
  "story": "2026-12-28-pokemon-winds-waves-pokopia-development-ohmori",
- "state": "sent_back",
+ "state": "approved",
  "rounds": [
   {
    "at": "2026-12-28T13:14:22Z",
@@ -17,7 +17,23 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-28T13:15:04Z",
+   "by": "a83792d8d8eb14ec7",
+   "hash_read": "c79cf174db07b2cf65d87ae333ae89c2969420d8d8806877c35bc6b3058b49ae",
+   "claims": 5,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
- "event": "other"
+ "event": "other",
+ "approval": {
+  "id": "ce-c79cf174db07",
+  "hash": "c79cf174db07b2cf65d87ae333ae89c2969420d8d8806877c35bc6b3058b49ae",
+  "at": "2026-12-28T13:15:04Z",
+  "by": "a83792d8d8eb14ec7",
+  "round": 2
+ }
 }
