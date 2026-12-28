@@ -58,15 +58,6 @@
    "note": "frame 16.8 s of the official season 2 trailer, brightened",
    "game": "Escape from Tarkov",
    "exact_game_ok": true
-  },
-  {
-   "file": "end-of-the-line-end-of-the-line-teaser-trailer.mp4",
-   "steam": 1879810,
-   "trailer": "End of the Line - Teaser Trailer",
-   "start": 0,
-   "seconds": 90,
-   "trailer_id": "1879810",
-   "game": "End of the Line"
   }
  ],
  "footage_source": "https://store.steampowered.com/app/3932890/",
@@ -163,7 +154,7 @@
   [
    0,
    6,
-   "المصدر: Automaton · SteamCharts · ولقطات من End of the Line",
+   "المصدر: Automaton · SteamCharts",
    {
     "size": 40,
     "band": true
@@ -192,7 +183,7 @@
  "hook_short": "رقم Tarkov\nبلغ 60 ألفًا",
  "person_photo": "none",
  "subject_person": false,
- "game_footage": true,
+ "game_footage": false,
  "decision_log": {
   "new": "the 60,000 concurrent-player record on Steam with season 2",
   "cover": "(b) a frame of the official season 2 trailer: the UN officer, with the number in the hook"
@@ -221,9 +212,10 @@
   "block": "رقم Tarkov\nبلغ 60 ألفًا",
   "line": "على Steam مع الموسم الثاني"
  },
+ "out": "cards/2026-12/tarkov-season-2-steam-record-direct-reel-v4.mp4",
  "rerender": {
-  "reason": "render fault",
-  "note": "graphic cover in v1 and v2, rebuilt on the clean cut; the first dispatch had no out field and a shot past the end"
+  "reason": "wrong game",
+  "note": "v3 showed the End of the Line game's trailer: the location name was read as a game; game_footage off"
  },
  "sound_station": [
   {
@@ -235,29 +227,24 @@
  "stations": {
   "sound": {
    "result": "pass",
-   "at": "2026-12-28T11:22:37Z",
+   "at": "2026-12-28T11:38:42Z",
    "what": "F1 numbers Reel on our bed"
   },
   "assets": {
    "result": "pass",
-   "at": "2026-12-28T11:29:12Z"
+   "at": "2026-12-28T11:38:42Z"
   }
  },
  "stations_log": [
   {
    "result": "pass",
-   "at": "2026-12-28T11:22:37Z",
+   "at": "2026-12-28T11:38:42Z",
    "what": "F1 numbers Reel on our bed",
    "station": "sound"
   },
   {
    "result": "pass",
-   "at": "2026-12-28T11:22:39Z",
-   "station": "assets"
-  },
-  {
-   "result": "pass",
-   "at": "2026-12-28T11:29:12Z",
+   "at": "2026-12-28T11:38:42Z",
    "station": "assets"
   }
  ],
@@ -275,17 +262,10 @@
     "kind": "keyart",
     "date": null,
     "how": "unknown"
-   },
-   {
-    "file": "end-of-the-line-end-of-the-line-teaser-trailer.mp4",
-    "kind": "video",
-    "date": "2025-06-27",
-    "how": "steam upload stamp"
    }
   ],
   "latest_release": null,
   "actions": [],
-  "secs": 0.7
- },
- "out": "cards/2026-12/tarkov-season-2-steam-record-direct-reel-v3.mp4"
+  "secs": 0.2
+ }
 }
