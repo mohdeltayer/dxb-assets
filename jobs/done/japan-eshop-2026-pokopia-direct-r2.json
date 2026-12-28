@@ -33,8 +33,8 @@
  "chip": "أرقام",
  "certainty": "reported",
  "kind_news": "numbers",
- "jingle": "neon",
- "sound": "bed",
+ "jingle": "neon_c",
+ "sound": "neon_c",
  "headline": "تتصدر Pokopia رقميًا\nعلى Switch 2 في اليابان",
  "source": "المصدر: Perfectly Nintendo",
  "date": "2026-12-28",
@@ -65,7 +65,7 @@
   [
    "pokopia-eshop-clip.mp4",
    0.05,
-   1.75,
+   1.23,
    [
     [
      0.0,
@@ -87,7 +87,7 @@
   [
    "pokopia-eshop-clip.mp4",
    3.65,
-   1.75,
+   1.56,
    [
     [
      0.0,
@@ -108,7 +108,7 @@
   ],
   [
    "pokopia-eshop-clip.mp4",
-   7.25,
+   5.5,
    1.75,
    [
     [
@@ -120,7 +120,7 @@
   [
    "pokopia-eshop-clip.mp4",
    9.05,
-   1.75,
+   1.0,
    [
     [
      0.0,
@@ -130,7 +130,7 @@
   ],
   [
    "pokopia-eshop-clip.mp4",
-   10.85,
+   12.35,
    1.75,
    [
     [
@@ -154,10 +154,10 @@
  "lines": [
   [
    0,
-   2,
+   1,
    [
     [
-     "أصدرت نينتيندو قوائم 2026 لمتجرها الرقمي في اليابان،\nوالترتيب فيها بحسب دخل كل لعبة.",
+     "أصدرت نينتيندو قوائم 2026 لمتجرها\nالرقمي في اليابان،",
      {
       "size": 40
      }
@@ -165,11 +165,11 @@
    ]
   ],
   [
-   3,
+   2,
    5,
    [
     [
-     "وحلّت في قائمة Switch 2 لعبة Splatoon Raiders ثانية،\nثم The Legend of Zelda: Ocarina of Time ثالثة.",
+     "والترتيب فيها بحسب دخل كل لعبة. وحلّت\nفي قائمة Switch 2 لعبة Splatoon Raiders ثانية،\nثم The Legend of Zelda: Ocarina of Time ثالثة.",
      {
       "size": 40
      }
@@ -253,5 +253,71 @@
  "angle": {
   "why_now": "نشرت نينتيندو قوائمها السنوية لمبيعات متجرها الرقمي، ونقلها موقع Perfectly Nintendo في 28 ديسمبر.",
   "what_it_means_here": "القائمة تخص اليابان وحدها وتقيس الدخل من المشتريات المدفوعة، فلا تعني أرقام نسخ ولا ترتيبًا عالميًا."
+ },
+ "text_fit": {
+  "fitted": true,
+  "result": "fixed"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fixed",
+   "at": "2026-12-28T14:28:38Z",
+   "what": "lines 1-3: re-broken at whole clauses; lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-28T14:29:22Z",
+   "what": "F1 numbers Reel on our bed"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-28T14:29:23Z"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fixed",
+   "at": "2026-12-28T14:28:38Z",
+   "what": "lines 1-3: re-broken at whole clauses; lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-28T14:29:22Z",
+   "what": "F1 numbers Reel on our bed",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-28T14:29:23Z",
+   "station": "assets"
+  }
+ ],
+ "sound_station": [
+  {
+   "rule": "F1",
+   "result": "pass",
+   "what": "numbers Reel on our bed"
+  }
+ ],
+ "distinct_pictures": 0,
+ "freshness": {
+  "assets": [
+   {
+    "file": "pokopia-eshop-clip.mp4",
+    "kind": "video",
+    "date": null,
+    "how": "unknown"
+   },
+   {
+    "file": "pokopia-eshop-cover.jpg",
+    "kind": "keyart",
+    "date": null,
+    "how": "unknown"
+   }
+  ],
+  "latest_release": null,
+  "actions": [],
+  "secs": 0.2
  }
 }

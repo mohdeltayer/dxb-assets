@@ -444786,5 +444786,220 @@
   "sound": "bed:neon_c (a development note over official clips: our bed)",
   "footage": true,
   "upload_secs": 3.0
+ },
+ {
+  "name": "japan-eshop-2026-pokopia-direct-r2-reel.mp4",
+  "profile": "standard",
+  "at": "2026-12-28T14:35Z",
+  "stages": {
+   "checks": 8.2,
+   "montage": 31.7,
+   "text": 55.8,
+   "audio": 0.7,
+   "outro": 49.0
+  },
+  "total": 145.5,
+  "lane": "runner",
+  "queued_at": "2026-12-28T14:32Z",
+  "finished_at": "2026-12-28T14:35Z",
+  "render_min": 2.42,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "pokopia-eshop-clip.mp4",
+    "start": 0.05,
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "mbps": 4.62,
+    "rows": 720,
+    "zoom": 0.84,
+    "zoom_fill": 2.67,
+    "lowbit": false
+   },
+   {
+    "shot": 1,
+    "file": "pokopia-eshop-clip.mp4",
+    "start": 1.85,
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "mbps": 4.62,
+    "rows": 720,
+    "zoom": 0.84,
+    "zoom_fill": 2.67,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "pokopia-eshop-clip.mp4",
+    "start": 3.65,
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "mbps": 4.62,
+    "rows": 720,
+    "zoom": 0.84,
+    "zoom_fill": 2.67,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "pokopia-eshop-clip.mp4",
+    "start": 5.45,
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "mbps": 4.62,
+    "rows": 720,
+    "zoom": 0.84,
+    "zoom_fill": 2.67,
+    "lowbit": false
+   },
+   {
+    "shot": 4,
+    "file": "pokopia-eshop-clip.mp4",
+    "start": 10.2,
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "mbps": 4.62,
+    "rows": 720,
+    "zoom": 0.84,
+    "zoom_fill": 2.67,
+    "lowbit": false
+   },
+   {
+    "shot": 5,
+    "file": "pokopia-eshop-clip.mp4",
+    "start": 7.57,
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "mbps": 4.62,
+    "rows": 720,
+    "zoom": 0.84,
+    "zoom_fill": 2.67,
+    "lowbit": false
+   },
+   {
+    "shot": 6,
+    "file": "pokopia-eshop-clip.mp4",
+    "start": 12.35,
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "mbps": 4.62,
+    "rows": 720,
+    "zoom": 0.84,
+    "zoom_fill": 2.67,
+    "lowbit": false
+   },
+   {
+    "shot": 7,
+    "file": "pokopia-eshop-clip.mp4",
+    "start": 10.98,
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "mbps": 4.62,
+    "rows": 720,
+    "zoom": 0.84,
+    "zoom_fill": 2.67,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 720,
+   "max_zoom": 0.84,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 2.67,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "hook-first (named by the job: pokopia-eshop-cover.jpg)",
+  "cover_rung": "hook-first: named picture",
+  "cover_art": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/9c820ed1ad5b6061c44fe9e3b397edb611f7393b/live/2026-12-28/pokopia-eshop-cover.jpg",
+  "cover_rule4": "hook-first checks: no subject read",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -19.05,
+   "input_tp": -6.21,
+   "gain_db": 5.05,
+   "target": -14.0,
+   "card_untouched_from": 28.8,
+   "result": "fixed",
+   "what": "body -19.1 LUFS, -6.2 dBTP: one gain of +5.05 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 16.8,
+   "still_share": 0.195,
+   "longest_still": 1.9,
+   "cuts_per_10s": 6.27,
+   "held_under_text": 0.007,
+   "secs": 28.7,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 2.6,
+   "shots": 66.6,
+   "checks": 112.5,
+   "render": 271.3,
+   "after": 53.9
+  },
+  "softgate": {
+   "warnings": 4,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "a",
+     "why": "pokopia-eshop-clip.mp4 at 10.2 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "text",
+     "slot": "reel",
+     "step": "a",
+     "why": "soft shade under line group(s) [2]: bright footage behind them"
+    },
+    {
+     "kind": "text",
+     "slot": "line 1",
+     "step": "a",
+     "why": "2.2 s of 4.2 s: shot 1 lengthened by 2.13 s"
+    },
+    {
+     "kind": "text",
+     "slot": "line 2",
+     "step": "a",
+     "why": "4.2 s of 9.9 s: shot 5 lengthened by 5.75 s"
+    },
+    {
+     "kind": "text",
+     "slot": "line 3",
+     "step": "a",
+     "why": "2.8 s of 4.3 s: shot 7 lengthened by 1.54 s"
+    }
+   ]
+  },
+  "runner": "actions",
+  "cores": 4,
+  "job_secs": 507,
+  "mem_total_mb": 15982,
+  "mem_start_mb": 1530,
+  "peak_mem_mb": 3256,
+  "disk_total_mb": 147813,
+  "disk_start_mb": 62125,
+  "peak_disk_mb": 63950,
+  "min_disk_free_mb": 83847,
+  "setup_min": 0.97,
+  "story": "japan-eshop-2026-pokopia-direct-r2"
  }
 ]
