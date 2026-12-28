@@ -1,0 +1,44 @@
+{
+ "story": "2026-12-28-torchlight-infinite-assassins-creed-collab-jan-15.quick",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-28T10:14:11Z",
+   "by": "a8d53905249be7986",
+   "file": "cards/quick/2026-12/2026-12-28-torchlight-infinite-assassins-creed-collab-jan-15.jpg",
+   "sha": "2a3bb9cd2e07ae36cee509fb5c8bab860335572ea512250d79d7099a44c10a2e",
+   "cap_hash": "35b8b23104d9ba3ee017458c9be67110dbd414a711e24ecdf55a58b4da881b46",
+   "believes": [
+    "Assassin's Creed's collaboration with Torchlight: Infinite arrives with season SS15 on 15 January 2027 at 6 AM Dubai time (matches the source: 14 January 2:00 am GMT line, i.e. 15 January in Dubai).",
+    "Torchlight: Infinite is free on PC, iOS and Android.",
+    "The picture is Torchlight: Infinite art; from the footer alone a viewer may think Steam is the source of the news."
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "attribution",
+     "severity": "minor",
+     "where": "frame 0s",
+     "text": "المصدر: ستيم (Steam)",
+     "why": "The artwork is from Steam (app 1974050 library hero), but the date comes from the Games Press release. The footer reads as the news source and disagrees with the Threads caption and the Story card, which say Games Press. The X caption names no source, so there Steam is the only one seen."
+    },
+    {
+     "kind": "name",
+     "severity": "minor",
+     "where": "story",
+     "text": "يصل Assassin's Creed إلى Torchlight",
+     "why": "The game is Torchlight: Infinite; 'Infinite' is missing from the whole Story card. Plain 'Torchlight' is also the name of the older separate series, so a viewer could think the collaboration is in those games. Recommended fix: write 'Torchlight: Infinite'."
+    }
+   ],
+   "result": "approved"
+  }
+ ],
+ "approval": {
+  "id": "fv-2a3bb9cd2e-35b8b2",
+  "sha": "2a3bb9cd2e07ae36cee509fb5c8bab860335572ea512250d79d7099a44c10a2e",
+  "cap_hash": "35b8b23104d9ba3ee017458c9be67110dbd414a711e24ecdf55a58b4da881b46",
+  "file": "cards/quick/2026-12/2026-12-28-torchlight-infinite-assassins-creed-collab-jan-15.jpg",
+  "at": "2026-12-28T10:14:11Z",
+  "by": "a8d53905249be7986"
+ }
+}
