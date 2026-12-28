@@ -10,14 +10,241 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-28T18:23:26Z",
+   "by": "abf94786965c39772",
+   "hash_read": "0f011bfc5fc81e6079a3c16afce5f6ef2849efb88717c64c4389ca286305a7f8",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "unsupported",
+     "field": "headline",
+     "text": "11 فبراير",
+     "why": "The source text gives no release date at all: no day, month or year for the Definitive Edition (only 2006 for the original). The same date appears in opener_hook, hook, hook_short, hook_first_block and story_headline."
+    },
+    {
+     "kind": "unsupported",
+     "field": "hook_first_block",
+     "text": "يوم 11 فبراير",
+     "why": "The date is not in the source. The same applies to opener_hook, hook and hook_short."
+    },
+    {
+     "kind": "unsupported",
+     "field": "story_headline",
+     "text": "يوم 11 فبراير",
+     "why": "The date is not in the source."
+    },
+    {
+     "kind": "unsupported",
+     "field": "post_instagram",
+     "text": "يوم 11 فبراير 2027",
+     "why": "The source gives neither the day and month nor the year 2027."
+    },
+    {
+     "kind": "unsupported",
+     "field": "post_reel_x",
+     "text": "يوم 11 فبراير 2027",
+     "why": "The source gives neither the day and month nor the year 2027."
+    },
+    {
+     "kind": "unsupported",
+     "field": "post_reel_threads",
+     "text": "يوم 11 فبراير 2027",
+     "why": "The source gives neither the day and month nor the year 2027."
+    },
+    {
+     "kind": "certainty",
+     "field": "certainty",
+     "text": "confirmed",
+     "why": "The story's main news is the release date, and the supplied source does not confirm any date. 'confirmed' is surer than the source."
+    },
+    {
+     "kind": "number",
+     "field": "headline",
+     "text": "11",
+     "why": "not found in the source text (not cleared by the reader)"
+    },
+    {
+     "kind": "number",
+     "field": "opener_hook",
+     "text": "11",
+     "why": "not found in the source text (not cleared by the reader)"
+    },
+    {
+     "kind": "number",
+     "field": "hook",
+     "text": "11",
+     "why": "not found in the source text (not cleared by the reader)"
+    },
+    {
+     "kind": "number",
+     "field": "hook_short",
+     "text": "11",
+     "why": "not found in the source text (not cleared by the reader)"
+    },
+    {
+     "kind": "number",
+     "field": "hook_first_block",
+     "text": "11",
+     "why": "not found in the source text (not cleared by the reader)"
+    },
+    {
+     "kind": "number",
+     "field": "post_instagram",
+     "text": "11",
+     "why": "not found in the source text (not cleared by the reader)"
+    },
+    {
+     "kind": "number",
+     "field": "post_instagram",
+     "text": "2027",
+     "why": "not found in the source text (not cleared by the reader)"
+    },
+    {
+     "kind": "number",
+     "field": "post_reel_x",
+     "text": "11",
+     "why": "not found in the source text (not cleared by the reader)"
+    },
+    {
+     "kind": "number",
+     "field": "post_reel_x",
+     "text": "2027",
+     "why": "not found in the source text (not cleared by the reader)"
+    },
+    {
+     "kind": "number",
+     "field": "post_reel_threads",
+     "text": "11",
+     "why": "not found in the source text (not cleared by the reader)"
+    },
+    {
+     "kind": "number",
+     "field": "post_reel_threads",
+     "text": "2027",
+     "why": "not found in the source text (not cleared by the reader)"
+    },
+    {
+     "kind": "number",
+     "field": "story_headline",
+     "text": "11",
+     "why": "not found in the source text (not cleared by the reader)"
+    },
+    {
+     "kind": "date",
+     "field": "headline",
+     "text": "11 فبراير",
+     "why": "this day and month are not in the source text (not cleared by the reader)"
+    },
+    {
+     "kind": "date",
+     "field": "opener_hook",
+     "text": "11 فبراير",
+     "why": "this day and month are not in the source text (not cleared by the reader)"
+    },
+    {
+     "kind": "date",
+     "field": "hook",
+     "text": "11 فبراير",
+     "why": "this day and month are not in the source text (not cleared by the reader)"
+    },
+    {
+     "kind": "date",
+     "field": "hook_short",
+     "text": "11 فبراير",
+     "why": "this day and month are not in the source text (not cleared by the reader)"
+    },
+    {
+     "kind": "date",
+     "field": "hook_first_block",
+     "text": "11 فبراير",
+     "why": "this day and month are not in the source text (not cleared by the reader)"
+    },
+    {
+     "kind": "date",
+     "field": "post_instagram",
+     "text": "11 فبراير",
+     "why": "this day and month are not in the source text (not cleared by the reader)"
+    },
+    {
+     "kind": "date",
+     "field": "post_reel_x",
+     "text": "11 فبراير",
+     "why": "this day and month are not in the source text (not cleared by the reader)"
+    },
+    {
+     "kind": "date",
+     "field": "post_reel_threads",
+     "text": "11 فبراير",
+     "why": "this day and month are not in the source text (not cleared by the reader)"
+    },
+    {
+     "kind": "date",
+     "field": "story_headline",
+     "text": "11 فبراير",
+     "why": "this day and month are not in the source text (not cleared by the reader)"
+    },
+    {
+     "kind": "name",
+     "field": "certainty",
+     "text": "confirmed",
+     "why": "this name is not in the source text (not cleared by the reader)"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-28T18:24:17Z",
+   "by": "afd35a7722d65a4dd",
+   "hash_read": "0f011bfc5fc81e6079a3c16afce5f6ef2849efb88717c64c4389ca286305a7f8",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "hook_first_line",
+     "text": "لعبة Company of Heroes",
+     "why": "The text announces Company of Heroes itself for 11 February and never says it is the enhanced (Definitive) edition. The source dates the Definitive Edition only; the original game came out in 2006, so a viewer would believe the game itself is only now being released."
+    },
+    {
+     "kind": "meaning",
+     "field": "opener_hook",
+     "text": "لعبة Company of Heroes\nيوم 11 فبراير",
+     "why": "The text announces Company of Heroes itself for 11 February and never says it is the enhanced (Definitive) edition. The source dates the Definitive Edition only; the original game came out in 2006, so a viewer would believe the game itself is only now being released."
+    },
+    {
+     "kind": "meaning",
+     "field": "hook",
+     "text": "لعبة Company of Heroes\nيوم 11 فبراير",
+     "why": "The text announces Company of Heroes itself for 11 February and never says it is the enhanced (Definitive) edition. The source dates the Definitive Edition only; the original game came out in 2006, so a viewer would believe the game itself is only now being released."
+    },
+    {
+     "kind": "meaning",
+     "field": "hook_short",
+     "text": "لعبة Company of Heroes\nيوم 11 فبراير",
+     "why": "The text announces Company of Heroes itself for 11 February and never says it is the enhanced (Definitive) edition. The source dates the Definitive Edition only; the original game came out in 2006, so a viewer would believe the game itself is only now being released."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-28T18:25:04Z",
+   "by": "a27c6acd3eeb51f67",
+   "hash_read": "4f0a59c47c9a67b995c14b7b0aae76a02af86ccc70801e56a1711fc07eab5589",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
+ "event": "other",
  "approval": {
-  "id": "ce-c42ac3d60a1a",
-  "hash": "c42ac3d60a1a61315457c22db68a48f18f71b1d58483e7cb09a3e1a55ea8ddec",
-  "at": "2026-12-28T17:13:59Z",
-  "by": "copy-rel",
-  "round": 1
- },
- "event": "other"
+  "id": "ce-4f0a59c47c9a",
+  "hash": "4f0a59c47c9a67b995c14b7b0aae76a02af86ccc70801e56a1711fc07eab5589",
+  "at": "2026-12-28T18:25:04Z",
+  "by": "a27c6acd3eeb51f67",
+  "round": 4
+ }
 }
