@@ -1,6 +1,6 @@
 {
  "story": "2026-12-29-monster-hunter-rise-netflix-last-day",
- "state": "approved",
+ "state": "sent_back",
  "rounds": [
   {
    "at": "2026-12-29T14:12:19Z",
@@ -10,14 +10,39 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-29T18:22:10Z",
+   "by": "a30e13b6c5b3daf96",
+   "hash_read": "ad26a785eab9ae0057b92177657ac88e60f5851888ac1eebc11a0fc1c099ea5d",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "hook_first_block",
+     "text": "لـRise",
+     "why": "The block and line together name only «Rise», never «Monster Hunter». These are read before anything else, and an ordinary viewer could not tell which game is meant."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-29T18:22:43Z",
+   "by": "a44f97e65bde3f2a0",
+   "hash_read": "3351213f61250de4b56648d340440c0fddf04fe88d360b9fffb40579ff87dddc",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "hook_first",
+     "field": "hook_first_block",
+     "text": "Monster Hunter",
+     "why": "every row must open on an Arabic word"
+    }
+   ],
+   "result": "sent_back"
   }
  ],
- "approval": {
-  "id": "ce-0c15c0dc4e14",
-  "hash": "0c15c0dc4e14f20737c79bc9dcbb2146afaed8ac97b2a04ec4f636bb6b76a3e6",
-  "at": "2026-12-29T14:12:19Z",
-  "by": "copy-reader-mh",
-  "round": 1
- },
- "event": "other"
+ "event": "death"
 }
