@@ -449471,5 +449471,210 @@
   "sound": "bed:rec_hard_rock (a spotlight over stills and gameplay cut into pieces; our music)",
   "footage": true,
   "upload_secs": 4.0
+ },
+ {
+  "name": "fate-extra-record-jan-28-direct-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-29T05:47Z",
+  "stages": {
+   "checks": 2.8,
+   "montage": 12.8,
+   "text": 16.0,
+   "audio": 0.4,
+   "outro": 9.0
+  },
+  "total": 41.0,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-29T05:47Z",
+  "finished_at": "2026-12-29T05:47Z",
+  "render_min": 0.68,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "fate-clip.mp4",
+    "start": 2.75,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 10.42,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 1,
+    "file": "fate-clip.mp4",
+    "start": 11.16,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 10.42,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "fate-clip.mp4",
+    "start": 3.05,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 10.42,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "fate-clip.mp4",
+    "start": 0.3,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 10.42,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 4,
+    "file": "fate-clip.mp4",
+    "start": 5.75,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 10.42,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 0.56,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 1.78,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "hook-first (named by the job: fate-hero.jpg)",
+  "cover_rung": "hook-first: named picture",
+  "cover_art": "named by the job: fate-hero.jpg",
+  "cover_rule4": "hook-first checks: a character (15% in the tile)",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -19.02,
+   "input_tp": -5.88,
+   "gain_db": 4.88,
+   "target": -14.0,
+   "card_untouched_from": 15.6,
+   "result": "fixed",
+   "what": "body -19.0 LUFS, -5.9 dBTP: one gain of +4.88 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 14.7,
+   "still_share": 0.155,
+   "longest_still": 1.8,
+   "cuts_per_10s": 16.13,
+   "held_under_text": 0.013,
+   "secs": 15.5,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 5.2,
+   "shots": 80.2,
+   "checks": 118.5,
+   "render": 137.7,
+   "after": 27.1
+  },
+  "softgate": {
+   "warnings": 6,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 1,
+     "step": "a",
+     "why": "fate-clip.mp4 at 11.53 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "a",
+     "why": "fate-clip.mp4 at 5.75 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "picture",
+     "slot": 0,
+     "step": "frames",
+     "why": "kept: source text: Gladii Sonus Plausorum Saber; source text: [text] [text]"
+    },
+    {
+     "kind": "picture",
+     "slot": 1,
+     "step": "frames",
+     "why": "kept: face cut by the edge; soft or blurred (3.6); soft or blurred (3.7); source text: [text]; source text: cant use life for; source text: seek fulfill matter what; too dark"
+    },
+    {
+     "kind": "picture",
+     "slot": 2,
+     "step": "frames",
+     "why": "kept: source text: Gladii Saber SKILL bound; source text: Ril Saber SKILL Quick; source text: Saber ISKILL Slash our"
+    },
+    {
+     "kind": "picture",
+     "slot": 3,
+     "step": "frames",
+     "why": "moved to fate-clip.mp4 at 0.3 s (source text: EndT ATTACK ATTACK SKILL; source text: how Vital Stil ear; source text: this this encounter [text])"
+    },
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "frames",
+     "why": "kept: source text: SKILL Skil Quick Kick; source text: this encounter this encounter"
+    },
+    {
+     "kind": "text",
+     "slot": "reel",
+     "step": "a",
+     "why": "soft shade under line group(s) [0, 1]: bright footage behind them"
+    },
+    {
+     "kind": "text",
+     "slot": "line 1",
+     "step": "a",
+     "why": "5.0 s of 5.6 s: shot 1 lengthened by 0.67 s"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 369,
+  "queue_wait_secs": 2,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 919,
+  "peak_mem_mb": 2133,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 63292,
+  "peak_disk_mb": 64241,
+  "min_disk_free_mb": 181865,
+  "setup_min": 0.12,
+  "story": "fate-extra-record-jan-28-direct",
+  "job_sha": "65feb964ffc6df0b92ab1a0d31047f1ac51083a1",
+  "dispatches": 1,
+  "sound": "bed:rec_launch (gameplay cut into pieces for a release date; our music)",
+  "footage": true
  }
 ]

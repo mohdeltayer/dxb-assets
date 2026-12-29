@@ -11,7 +11,7 @@
  "showcase_fit": "full",
  "showcase_rows": 3,
  "head_size": 76,
- "story_blocks": false,
+ "story_blocks": true,
  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
  "max_zoom": 2.0,
  "built_by": "production-2",
@@ -109,7 +109,7 @@
  "shots": [
   [
    "fate-clip.mp4",
-   0.0,
+   2.75,
    3.0,
    [
     [
@@ -131,7 +131,7 @@
   ],
   [
    "fate-clip.mp4",
-   5.8,
+   3.05,
    3.0,
    [
     [
@@ -143,7 +143,7 @@
   [
    "fate-clip.mp4",
    8.8,
-   3.0,
+   2.33,
    [
     [
      0.0,
@@ -153,7 +153,7 @@
   ],
   [
    "fate-clip.mp4",
-   11.8,
+   8.8,
    2.4,
    [
     [
@@ -201,5 +201,54 @@
   "reel_threads": "في هذا الفيديو: لقطات من Fate/EXTRA Record التي تصدر يوم 28 يناير 2027، وتجربتها المجانية متاحة على Steam.\n\nالمصدر: صفحة اللعبة على Steam"
  },
  "hook_short": "لعبة Fate/EXTRA Record\nيوم 28 يناير",
- "out": "cards/2026-12/fate-extra-record-jan-28-direct-reel-v1.mp4"
+ "out": "cards/2026-12/fate-extra-record-jan-28-direct-reel-v1.mp4",
+ "sound": "rec_launch",
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "stations": {
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-29T05:43:26Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-29T05:43:26Z"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "pass",
+   "at": "2026-12-29T05:43:26Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-29T05:43:26Z",
+   "station": "assets"
+  }
+ ],
+ "distinct_pictures": 0,
+ "freshness": {
+  "assets": [
+   {
+    "file": "fate-clip.mp4",
+    "kind": "video",
+    "date": "2026-12-09",
+    "how": "published"
+   },
+   {
+    "file": "fate-hero.jpg",
+    "kind": "keyart",
+    "date": null,
+    "how": "unknown"
+   }
+  ],
+  "latest_release": null,
+  "actions": [],
+  "secs": 0.0
+ }
 }
