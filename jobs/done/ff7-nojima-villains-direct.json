@@ -25,7 +25,7 @@
  "subject_person": null,
  "name": "ff7-nojima-villains-direct",
  "story": "2026-12-29-ff7-nojima-villains-real-world",
- "out": "cards/2026-12/ff7-nojima-villains-direct-reel-v1.mp4",
+ "out": "cards/2026-12/ff7-nojima-villains-direct-reel-v2.mp4",
  "footage": [
   {
    "file": "ff7r-clip.mp4",
@@ -39,12 +39,12 @@
    "exact_game_ok": true
   },
   {
-   "file": "ff7-seph-cover.jpg",
-   "repo": "live/2026-12-27/ff7-seph-cover.jpg",
-   "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/eff69358e5408ebbbfcd46370928043babfed1b7/live/2026-12-27/ff7-seph-cover.jpg",
+   "file": "ff7-seph-fire.jpg",
+   "repo": "live/2026-12-29/ff7-seph-fire.jpg",
+   "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/c34684683519543a81d647cc2b057fbbd54a5649/live/2026-12-29/ff7-seph-fire.jpg",
    "kind": "keyart",
    "subject": true,
-   "note": "Sephiroth, a frame of the official Steam trailer",
+   "note": "Sephiroth, official Steam screenshot of the original FINAL FANTASY VII",
    "game": "FINAL FANTASY VII",
    "exact_game_ok": true
   }
@@ -148,17 +148,17 @@
  "date": "2026-12-29",
  "bed_reason": "a writer's remark in an interview over official trailer shots; our bed",
  "opener": {
+  "cover_fixed": true,
   "cover_at": [
    [
-    "ff7-seph-cover.jpg",
+    "ff7-seph-fire.jpg",
     0
    ]
-  ],
-  "cover_fixed": true
+  ]
  },
  "cover_at": [
   [
-   "ff7-seph-cover.jpg",
+   "ff7-seph-fire.jpg",
    0
   ]
  ],
@@ -171,7 +171,7 @@
  },
  "decision_log": {
   "new": "Nojima says the original game's cartoonish villains seem to be appearing in the real world",
-  "cover": "(b) a frame of the official Steam trailer: Sephiroth, the series villain, face whole and clearly lit",
+  "cover": "(c) the official Steam screenshot of the original game: Sephiroth, face clearly lit",
   "beats": "they were young, a little fear, the villains"
  },
  "searched": [
@@ -226,5 +226,9 @@
    "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it",
    "station": "text_fit"
   }
- ]
+ ],
+ "cover_only": {
+  "from": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/f0ec122899363360cd657e6391198e6bc331ea44/cards/2026-12/ff7-nojima-villains-direct-reel-v1.mp4",
+  "out": "cards/2026-12/ff7-nojima-villains-direct-reel-v2.mp4"
+ }
 }
