@@ -143,12 +143,7 @@
    "ffx-clip.mp4",
    0.0,
    3.0,
-   [
-    [
-     0.0,
-     0.5
-    ]
-   ]
+   0.76
   ],
   [
    "ffx-cid.jpg",
@@ -159,13 +154,13 @@
   [
    "ffx-world.jpg",
    0,
-   3.0,
+   4.8,
    0.5
   ],
   [
    "ffx-clip.mp4",
    3.6,
-   3.0,
+   1.2,
    [
     [
      0.0,
@@ -186,7 +181,7 @@
   ],
   [
    "ffx-clip.mp4",
-   11.0,
+   7.5,
    3.2,
    [
     [
@@ -199,34 +194,10 @@
  "lines": [
   [
    0,
-   0,
-   [
-    [
-     "ينضم Vincent Valentine إلى الفريق القابل للعب.",
-     {
-      "size": 40
-     }
-    ]
-   ]
-  ],
-  [
-   1,
-   1,
-   [
-    [
-     "وكذلك Cid Highwind قابل للعب.",
-     {
-      "size": 40
-     }
-    ]
-   ]
-  ],
-  [
-   2,
    2,
    [
     [
-     "تحلّقون بسفينة Highwind فوق عالم واسع.",
+     "ينضم Vincent Valentine إلى الفريق القابل للعب.\nوكذلك Cid Highwind قابل للعب.\nتحلّقون بسفينة Highwind فوق عالم واسع.",
      {
       "size": 40
      }
@@ -235,34 +206,10 @@
   ],
   [
    3,
-   3,
-   [
-    [
-     "وتقفزون منها إلى المناطق التي تختارونها.",
-     {
-      "size": 40
-     }
-    ]
-   ]
-  ],
-  [
-   4,
-   4,
-   [
-    [
-     "تصدر اللعبة يوم 8 أبريل 2027.",
-     {
-      "size": 40
-     }
-    ]
-   ]
-  ],
-  [
-   5,
    5,
    [
     [
-     "وتتوفر على PS5 و Xbox Series و Switch 2 والحاسوب.",
+     "وتقفزون منها إلى المناطق التي تختارونها.\nتصدر اللعبة يوم 8 أبريل 2027. وتتوفر\nعلى PS5 و Xbox Series و Switch 2 والحاسوب.",
      {
       "size": 40
      }
@@ -276,5 +223,82 @@
  "rerender": {
   "reason": "server split two sentences across screens",
   "note": "one whole sentence per shot; the ship still replaced by a world still"
+ },
+ "text_fit": {
+  "fitted": true,
+  "result": "fixed"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fixed",
+   "at": "2026-12-29T04:39:38Z",
+   "what": "lines 1-6: reading time: two whole clauses share one line; lines 1-6: reading time: a line is still short of its shots; the render lengthens the shot under it"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-29T04:39:41Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-29T04:39:42Z"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fixed",
+   "at": "2026-12-29T04:39:38Z",
+   "what": "lines 1-6: reading time: two whole clauses share one line; lines 1-6: reading time: a line is still short of its shots; the render lengthens the shot under it",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-29T04:39:41Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-29T04:39:42Z",
+   "station": "assets"
+  }
+ ],
+ "jingle": "rec_hard_rock",
+ "sound": "rec_hard_rock",
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "distinct_pictures": 2,
+ "freshness": {
+  "assets": [
+   {
+    "file": "ffx-clip.mp4",
+    "kind": "video",
+    "date": null,
+    "how": "unknown"
+   },
+   {
+    "file": "ffx-cover.jpg",
+    "kind": "keyart",
+    "date": null,
+    "how": "unknown"
+   },
+   {
+    "file": "ffx-cid.jpg",
+    "kind": "image",
+    "date": null,
+    "how": "unknown"
+   },
+   {
+    "file": "ffx-world.jpg",
+    "kind": "image",
+    "date": null,
+    "how": "unknown"
+   }
+  ],
+  "latest_release": null,
+  "actions": [],
+  "secs": 0.2
  }
 }
