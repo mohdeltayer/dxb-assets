@@ -1,0 +1,29 @@
+{
+ "job": "gta-vi-uk-christmas-chart-direct",
+ "at": "2026-12-29T14:23:33Z",
+ "run": "52540378829",
+ "verdict": "fail",
+ "findings": [
+  {
+   "check": "render",
+   "detail": "text check: 2 problems"
+  },
+  {
+   "where": "line 3",
+   "rule": "latin_first",
+   "text": "Resort ثالثةً،",
+   "fix": "open the line on an Arabic word («تصدر Warhammer...», not «Warhammer تصدر...»), or rebreak",
+   "check": "text"
+  },
+  {
+   "where": "line 3",
+   "rule": "font_check",
+   "text": "",
+   "fix": "",
+   "detail": "story line opens on 'Resort ثالثة', not an Arabic word; rebreak or reword: Resort ثالثةً،",
+   "check": "text"
+  }
+ ],
+ "quick_only": false,
+ "reason": "text check: 2 problems; latin_first; story line opens on 'Resort ثالثة', not an Arabic word; rebreak or reword: Resort ثالثةً،"
+}
