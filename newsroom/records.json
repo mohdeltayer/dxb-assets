@@ -19620,8 +19620,20 @@
  },
  "2026-12-29-clair-obscur-switch-2-leak-natethehate": {
   "commission": "quick",
-  "since": "2026-12-29T12:10:04Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-29T16:50:00+04:00",
+    "state": "scheduled"
+   },
+   "story": {
+    "slot": "2026-12-29T12:50:00Z",
+    "state": "scheduled"
+   }
+  },
+  "note": "story scheduled for 2026-12-29T12:50:00Z",
+  "since": "2026-12-29T12:41:32Z",
+  "slot": "2026-12-29T12:50:00Z",
+  "state": "scheduled"
  },
  "2026-12-29-digimon-time-stranger-steam-half-price": {
   "commission": "quick",
@@ -19857,13 +19869,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-29T16:20:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-29T16:20:00+04:00 (was: building)",
-  "since": "2026-12-29T12:12:08Z",
+  "note": "quick live 2026-12-29T12:20:02Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-29T12:20:02Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-29T12:20:02Z",
+  "quick_at": "2026-12-29T12:20:02Z",
+  "since": "2026-12-29T12:20:02Z",
   "slot": "2026-12-29T16:20:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-29-phoenix-wright-street-fighter-6-precure-story": {
   "commission": "reel",
