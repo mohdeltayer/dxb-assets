@@ -1,6 +1,6 @@
 {
  "story": "2026-12-29-arknights-endfield-anniversary-2-0-preview-stream",
- "state": "approved",
+ "state": "sent_back",
  "rounds": [
   {
    "at": "2026-12-29T08:11:10Z",
@@ -19,14 +19,67 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-29T08:33:36Z",
+   "by": "sonnet-helper-ce-ak2",
+   "hash_read": "d047ed8f21a1da3f13cfd15d90c09d62259807945def96b9f208c1649a17fe5d",
+   "claims": 6,
+   "mechanical_fixed": [
+    {
+     "field": "opener_hook",
+     "from": "لعبة Endfield اليوم",
+     "to": "للعبة Endfield اليوم"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "grammar",
+     "field": "hook",
+     "text": "لعبة Endfield اليوم",
+     "why": "ينقص حرف الجر «لـ». (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "للعبة Endfield اليوم"
+    },
+    {
+     "kind": "grammar",
+     "field": "hook_short",
+     "text": "لعبة Endfield اليوم",
+     "why": "ينقص حرف الجر «لـ». (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "للعبة Endfield اليوم"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-29T08:34:05Z",
+   "by": "sonnet-helper-ce-ak3",
+   "hash_read": "d047ed8f21a1da3f13cfd15d90c09d62259807945def96b9f208c1649a17fe5d",
+   "claims": 7,
+   "mechanical_fixed": [
+    {
+     "field": "opener_hook",
+     "from": "لللعبة",
+     "to": "للعبة"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "spelling",
+     "field": "hook",
+     "text": "لللعبة",
+     "why": "Three lams. The preposition ل before اللعبة is written with two lams: للعبة. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "للعبة"
+    },
+    {
+     "kind": "spelling",
+     "field": "hook_short",
+     "text": "لللعبة",
+     "why": "Three lams. The preposition ل before اللعبة is written with two lams: للعبة. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "للعبة"
+    }
+   ],
+   "result": "sent_back"
   }
  ],
- "approval": {
-  "id": "ce-4bfc245c25c4",
-  "hash": "4bfc245c25c4d2a54f2d8d5918d2a0bea2fc2d1d17ed16325fa4ad9dabfaa874",
-  "at": "2026-12-29T08:22:28Z",
-  "by": "sonnet-helper-ce-ak",
-  "round": 2
- },
  "event": "other"
 }
