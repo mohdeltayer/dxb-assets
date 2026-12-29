@@ -173,22 +173,10 @@
  "lines": [
   [
    0,
-   1,
-   [
-    [
-     "يقول المخرج كازوتويو مايهيرو\nإن 2027 عام الكشف عن محتوى جهّزه.",
-     {
-      "size": 40
-     }
-    ]
-   ]
-  ],
-  [
-   2,
    4,
    [
     [
-     "ويقول إنه بذل كل جهده ليستمتع به الجمهور،\nلكنه لم يحدد ما هو هذا المحتوى.",
+     "يقول المخرج كازوتويو مايهيرو إن 2027 عام الكشف\nعن محتوى جهّزه. ويقول إنه بذل كل جهده ليستمتع\nبه الجمهور، لكنه لم يحدد ما هو هذا المحتوى.",
      {
       "size": 40
      }
@@ -230,5 +218,24 @@
   "actions": [],
   "secs": 0.5
  },
- "game_short": "Ivalice Chronicles"
+ "game_short": "Ivalice Chronicles",
+ "text_fit": {
+  "fitted": true,
+  "result": "fixed"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fixed",
+   "at": "2026-12-29T03:47:04Z",
+   "what": "lines 1-2: reading time: two whole clauses share one line; cover hook: no form fits two lines by the estimate; the cover's own font check decides"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fixed",
+   "at": "2026-12-29T03:47:04Z",
+   "what": "lines 1-2: reading time: two whole clauses share one line; cover hook: no form fits two lines by the estimate; the cover's own font check decides",
+   "station": "text_fit"
+  }
+ ]
 }

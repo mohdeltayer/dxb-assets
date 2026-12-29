@@ -1,0 +1,377 @@
+{
+ "name": "ivalice-chronicles-maehiro-2027-direct",
+ "out": "cards/2026-12/ivalice-chronicles-maehiro-2027-direct-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "no ledger search recorded: python3 newsroom/ledger.py find <words> --record 2026-12-29-ivalice-chronicles-maehiro-2027-content"
+  },
+  {
+   "stage": "build gate",
+   "detail": "story file: \"source_type\" must be primary or secondary"
+  },
+  {
+   "stage": "build gate",
+   "detail": "report brief: angle \"why_now\" has 0 words (at least 8): say what the sighting usually means, the precedent and what is not confirmed, or it is not a Reel"
+  },
+  {
+   "stage": "build gate",
+   "detail": "report brief: angle \"what_it_means_here\" has 0 words (at least 8): say what the sighting usually means, the precedent and what is not confirmed, or it is not a Reel"
+  },
+  {
+   "stage": "build gate",
+   "detail": "story file: \"subject_person\" is null or {\"name\", \"role\", \"photo_source\"} with all three filled"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 0: ivalice-clip.mp4 at 1.04 s: source text: Concore [text]; source text: Flagstone floor stones Geomancy; source text: Nicolaa Bravery Faith Next; no clean moment among 0 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 2: ivalice-clip.mp4 at 6.5 s: source text: Estrild Estrild [text] [text]; no clean moment among 0 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 3: ivalice-clip.mp4 at 9.0 s: source text: Estrild Estrild [text] [text]; source text: [text] [text] [text]; source text: archer archer [text] [text]; no clean moment among 0 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 4: ivalice-clip.mp4 at 11.5 s: source text: Agi Reset Move Abilities; no clean moment among 0 candidates, kept"
+  },
+  {
+   "stage": "inside the file",
+   "detail": "shot 4: 11.5 -> 10.92 s (file 14.45 s)"
+  },
+  {
+   "stage": "look",
+   "detail": "theme spectacle would be the third in a row (pull-all-the-roots-jan-11-direct, gta-vi-boobie-ike-lawsuit-direct); pick the next nearest to the game's palette from cold, stylized, playful, emerald, gold (no three in a row, 9 Nov 2026); rendering with theme emerald, the one rested longest"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 0,
+   "step": "frames",
+   "why": "kept: source text: Concore [text]; source text: Flagstone floor stones Geomancy; source text: Nicolaa Bravery Faith Next"
+  },
+  {
+   "kind": "picture",
+   "slot": 1,
+   "step": "frames",
+   "why": "moved to ivalice-clip.mp4 at 4.59 s (source text: Nicolaa Brevery Feith Nicolaa; source text: Nicolaa Edmund Squire Next; source text: Nicolaa Feith Squire Nicolaa)"
+  },
+  {
+   "kind": "picture",
+   "slot": 2,
+   "step": "frames",
+   "why": "kept: source text: Estrild Estrild [text] [text]"
+  },
+  {
+   "kind": "picture",
+   "slot": 3,
+   "step": "frames",
+   "why": "kept: source text: Estrild Estrild [text] [text]; source text: [text] [text] [text]; source text: archer archer [text] [text]"
+  },
+  {
+   "kind": "picture",
+   "slot": 4,
+   "step": "frames",
+   "why": "kept: source text: Agi Reset Move Abilities"
+  }
+ ],
+ "job_to_pass_min": 4.8,
+ "at": "2026-12-29T03:50:55Z",
+ "findings": [],
+ "notes": [
+  "length 12.5 s before the end card (target 12 to 20 s)",
+  "source quality: ivalice-clip.mp4: low bitrate 4.7 Mbps (floor 5.0 Mbps for 1920x1080 at 60 fps) (lowbit)",
+  "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
+  "render_job: lifeless: {\"score\": 30.7, \"still_share\": 0.46, \"longest_still\": 1.2, \"cuts_per_10s\": 2.0, \"held_under_text\": 0.133, \"secs\": 15.0, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}",
+  "estimate: headline: 23 characters on one line with a Latin name: about 22 fit; cut or rebreak (estimate; the server font check is final)"
+ ],
+ "autofixed": [
+  {
+   "where": "text fit",
+   "rule": "text_fit",
+   "what": "fixed: lines 1-2: reading time: two whole clauses share one line; cover hook: no form fits two lines by the estimate; the cover's own font check decides"
+  }
+ ],
+ "job_sha": "1cc9f96fd019a2e8ff2283a12afe6e74ff2507a2",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 0.56,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": 1.78,
+  "lowbit_shots": 5
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/ivalice-chronicles-maehiro-2027-direct-look-1.jpg",
+  "cards/2026-12/ivalice-chronicles-maehiro-2027-direct-look-2.jpg",
+  "cards/2026-12/ivalice-chronicles-maehiro-2027-direct-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:rec_calm (a director's year-end comment over gameplay pieces; our music)",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "pass",
+   "what": ""
+  }
+ },
+ "job_path": "jobs/done/ivalice-chronicles-maehiro-2027-direct.json",
+ "stage_minutes": {
+  "queue": 0.02,
+  "setup": 0.12,
+  "fetch": 0.04,
+  "shots": 0.2,
+  "checks": 0.95,
+  "render": 2.0,
+  "after": 0.52,
+  "job": 3.73
+ },
+ "job_after_autofix": {
+  "render_lane": "server",
+  "theme": "spectacle",
+  "style": "lines",
+  "template": "trailer",
+  "skin": "house",
+  "cut": false,
+  "track": "bed",
+  "layout": "showcase",
+  "showcase_bg": "blur",
+  "showcase_fit": "full",
+  "showcase_rows": 3,
+  "head_size": 76,
+  "story_blocks": true,
+  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+  "max_zoom": 2.0,
+  "built_by": "production-2",
+  "story_class": "news",
+  "subject_person": false,
+  "person_photo": "none",
+  "name": "ivalice-chronicles-maehiro-2027-direct",
+  "story": "2026-12-29-ivalice-chronicles-maehiro-2027-content",
+  "game": "Ivalice Chronicles",
+  "game_aliases": [
+   "FINAL FANTASY TACTICS: The Ivalice Chronicles",
+   "Final Fantasy Tactics",
+   "Ivalice Chronicles"
+  ],
+  "genre": [
+   "strategy"
+  ],
+  "label": "تقرير",
+  "chip": "تقرير",
+  "certainty": "reported",
+  "kind_news": "news",
+  "headline": "مخرج Ivalice Chronicles\nيلمّح لعام 2027",
+  "source": "المصدر: 4Gamer",
+  "date": "2026-12-29",
+  "footage": [
+   {
+    "file": "ivalice-clip.mp4",
+    "repo": "live/2026-12-29/ivalice-clip.mp4",
+    "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/0c401be2ee40c28b3095fe82549e353cd9271fc6/live/2026-12-29/ivalice-clip.mp4",
+    "seconds": 14.4,
+    "start": 0,
+    "note": "gameplay stretches of the official gameplay trailer on the Steam page",
+    "game": "FINAL FANTASY TACTICS: The Ivalice Chronicles",
+    "own_trailer": true,
+    "exact_game_ok": true
+   },
+   {
+    "file": "ramza-cover.jpg",
+    "repo": "live/2026-12-29/ivalice-ramza-cover.jpg",
+    "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/0c401be2ee40c28b3095fe82549e353cd9271fc6/live/2026-12-29/ivalice-ramza-cover.jpg",
+    "kind": "keyart",
+    "subject": true,
+    "note": "Ramza from the official Steam library hero art, no title",
+    "game": "FINAL FANTASY TACTICS: The Ivalice Chronicles",
+    "exact_game_ok": true
+   }
+  ],
+  "footage_source": "https://store.steampowered.com/app/1004640/",
+  "spoken": "في تعليقه لنهاية العام، يقول المخرج كازوتويو مايهيرو إن 2027 عام الكشف عن محتوى جهّزه. ولم يحدد ما هو هذا المحتوى.",
+  "credits": [
+   [
+    0,
+    4,
+    "المصدر: 4Gamer · اللقطات من العرض الرسمي",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ],
+  "opener": {
+   "auto": true,
+   "cover_fixed": true,
+   "cover_at": [
+    [
+     "ramza-cover.jpg",
+     0
+    ]
+   ]
+  },
+  "cover_at": [
+   [
+    "ramza-cover.jpg",
+    0
+   ]
+  ],
+  "hook": "مخرج Ivalice Chronicles\nكشف في 2027",
+  "opener_hook": "مخرج Ivalice Chronicles\nكشف في 2027",
+  "hook_first": {
+   "block": "كشف في 2027",
+   "line": "مخرج Ivalice Chronicles يلمّح"
+  },
+  "bed_reason": "a director's year-end comment over gameplay pieces; our music",
+  "game_footage": false,
+  "decision_log": {
+   "new": "the director says 2027 is the year to reveal the content he has been preparing",
+   "cover": "(d) the game's official Steam library hero art, Ramza, no title",
+   "job": "direct job"
+  },
+  "reel_check": {
+   "source read and first report noted": "yes: 4Gamer year-end comments",
+   "not already posted (ledger find)": "yes: quick post only",
+   "angle before lines": "yes",
+   "footage first, official": "yes: official gameplay trailer from Steam",
+   "credit on every clip": "yes",
+   "sound": "our bed",
+   "release verbs and house rules": "yes: no em dash",
+   "names match names-ar": "yes",
+   "picture matches the lines": "yes",
+   "no graphic content in any shot": "yes: frames viewed"
+  },
+  "shots": [
+   [
+    "ivalice-clip.mp4",
+    1.04,
+    1.96,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "ivalice-clip.mp4",
+    3.0,
+    1.46,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "ivalice-clip.mp4",
+    6.5,
+    3.0,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "ivalice-clip.mp4",
+    9.0,
+    1.97,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "ivalice-clip.mp4",
+    11.5,
+    3.43,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ]
+  ],
+  "lines": [
+   [
+    0,
+    4,
+    [
+     [
+      "يقول المخرج كازوتويو مايهيرو إن 2027 عام الكشف\nعن محتوى جهّزه. ويقول إنه بذل كل جهده ليستمتع\nبه الجمهور، لكنه لم يحدد ما هو هذا المحتوى.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ]
+  ],
+  "out": "cards/2026-12/ivalice-chronicles-maehiro-2027-direct-reel-v1.mp4",
+  "source_type": "outlet",
+  "hook_short": "مخرج Ivalice Chronicles\nكشف في 2027",
+  "names_to_review": [
+   "Kazutoyo Maehiro"
+  ],
+  "jingle": "rec_calm",
+  "sound": "rec_calm",
+  "sound_station": [
+   {
+    "result": "pass",
+    "what": ""
+   }
+  ],
+  "distinct_pictures": 0,
+  "freshness": {
+   "assets": [
+    {
+     "file": "ivalice-clip.mp4",
+     "kind": "video",
+     "date": null,
+     "how": "unknown"
+    },
+    {
+     "file": "ramza-cover.jpg",
+     "kind": "keyart",
+     "date": null,
+     "how": "unknown"
+    }
+   ],
+   "latest_release": null,
+   "actions": [],
+   "secs": 0.5
+  },
+  "game_short": "Ivalice Chronicles",
+  "text_fit": {
+   "fitted": true,
+   "result": "fixed"
+  },
+  "stations": {
+   "text_fit": {
+    "result": "fixed",
+    "at": "2026-12-29T03:47:04Z",
+    "what": "lines 1-2: reading time: two whole clauses share one line; cover hook: no form fits two lines by the estimate; the cover's own font check decides"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "fixed",
+    "at": "2026-12-29T03:47:04Z",
+    "what": "lines 1-2: reading time: two whole clauses share one line; cover hook: no form fits two lines by the estimate; the cover's own font check decides",
+    "station": "text_fit"
+   }
+  ]
+ }
+}
