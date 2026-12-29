@@ -10,14 +10,39 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-29T14:29:22Z",
+   "by": "copy-helper-gta6",
+   "hash_read": "fe96aac30d10838024fdb53ffcadbb5b8605141e265846b72bc947f120b20324",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "hook_first_block",
+     "text": "صدارة بريطانيا",
+     "why": "Read with hook_first_line (\"صدارة بريطانيا بنسخ GTA VI المطبوعة\"), it says Britain holds the lead in GTA VI printed copies, as if ahead of other countries. The source says GTA VI tops the physical chart in the UK. The pair needs rewriting so that GTA VI is what leads and Britain is where."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-29T14:29:44Z",
+   "by": "copy-helper-gta7",
+   "hash_read": "99dd4e96ed00999246d33cdbf3460d0d3c4b080f5a912ff9cb43afe8ea8317cb",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
+ "event": "other",
  "approval": {
-  "id": "ce-b02a07a16f11",
-  "hash": "b02a07a16f110dc88db802a4c9563ce42b0aa8d927396477a4373fb8cbde9e45",
-  "at": "2026-12-29T14:26:55Z",
-  "by": "copy-helper-gta5",
-  "round": 1
- },
- "event": "other"
+  "id": "ce-99dd4e96ed00",
+  "hash": "99dd4e96ed00999246d33cdbf3460d0d3c4b080f5a912ff9cb43afe8ea8317cb",
+  "at": "2026-12-29T14:29:44Z",
+  "by": "copy-helper-gta7",
+  "round": 3
+ }
 }

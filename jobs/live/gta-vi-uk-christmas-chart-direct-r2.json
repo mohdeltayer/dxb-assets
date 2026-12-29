@@ -28,7 +28,7 @@
  ],
  "game_footage": false,
  "source_type": "outlet",
- "showcase_reason": "new default layout (Mohammad, 1 Dec 2026)",
+ "showcase_reason": "720p and portrait art only: full frame fails the quality gate enlarged",
  "name": "gta-vi-uk-christmas-chart-direct-r2",
  "story": "2026-12-29-uk-christmas-week-physical-chart-gta-vi-r2",
  "label": "أرقام",
@@ -108,8 +108,8 @@
  "opener_hook": "تتصدر GTA VI\nمبيعات النسخ المطبوعة",
  "hook_short": "تتصدر GTA VI\nمبيعات النسخ المطبوعة",
  "hook_first": {
-  "block": "صدارة بريطانيا",
-  "line": "مبيعات GTA VI المطبوعة هي الأعلى"
+  "block": "النسخ المطبوعة",
+  "line": "تتصدرها GTA VI في بريطانيا"
  },
  "bed_reason": "a sales chart, trailer pieces; our music",
  "decision_log": {
@@ -218,5 +218,9 @@
    "what": "lines 1-4: reading time: two whole clauses share one line; lines 1-4: reading time: a line is still short of its shots; the render lengthens the shot under it",
    "station": "text_fit"
   }
- ]
+ ],
+ "rerender": {
+  "reason": "hook line too long for one line",
+  "note": "shortened hook_first line"
+ }
 }
