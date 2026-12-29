@@ -1,6 +1,6 @@
 {
  "story": "2026-12-28-the-awakener-battle-tendency-ps5",
- "state": "sent_back",
+ "state": "approved",
  "rounds": [
   {
    "at": "2026-12-29T07:52:30Z",
@@ -27,6 +27,71 @@
    ],
    "notes": [],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-29T07:53:20Z",
+   "by": "afa780acc59436ab2",
+   "file": "cards/2026-12/the-awakener-battle-tendency-ps5-direct-reel-v1.mp4",
+   "sha": "b626936a6c6654d133db89f54e17bc2440129403e2972004cbbf108d5e909a02",
+   "cap_hash": "17ed29eb520ecf7bd3dab371fc078840ce031c141a2a61f97d7c9071a90f8639",
+   "believes": [
+    "The Awakener: Battle Tendency is now available on PS5 through the PlayStation Store.",
+    "It is an action RPG from Taner Games that combines loot collecting with fighting monster hordes.",
+    "It was already released on PC via Steam on 5 May.",
+    "The news is reported by Gematsu, and the gameplay shots come from Taner Games."
+   ],
+   "faults": [
+    {
+     "kind": "cover",
+     "severity": "minor",
+     "where": "cover",
+     "text": "BATTLE TENDEN",
+     "why": "The game's logo in the cover art is cut off at the right edge, so the subtitle reads 'Tenden' instead of 'Tendency'. The full logo appears on the following frames and the title 'The Awakener' is readable, so nothing false is conveyed.",
+     "owner": "picture"
+    }
+   ],
+   "notes": [],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-29T07:58:25Z",
+   "by": "af293405b882dc665",
+   "file": "cards/2026-12/the-awakener-battle-tendency-ps5-direct-reel-v3.mp4",
+   "sha": "0fcbb5934738b26d971e75f54c7df16937786b7e69bdf3855afc2c7c5a4d5c17",
+   "cap_hash": "17ed29eb520ecf7bd3dab371fc078840ce031c141a2a61f97d7c9071a90f8639",
+   "believes": [
+    "The Awakener: Battle Tendency is now available on PS5.",
+    "Studio Taner Games released it on the PlayStation Store.",
+    "It is an action RPG combining loot collecting with fighting monster hordes.",
+    "It came out on PC via Steam on 5 May.",
+    "The news comes from Gematsu."
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "cover",
+     "text": "لعبة The Awakener",
+     "why": "The cover and on-screen headline shorten the title and drop 'Battle Tendency'. The captions give the full name, and the key art shows the logo on later frames."
+    },
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "frame 13s",
+     "text": "وصدرت على PC عبر Steam يوم 5 مايو.",
+     "why": "The body text is dimmed, apparently mid fade-in. It is still readable and is fully bright on the next frames."
+    }
+   ],
+   "result": "approved"
   }
- ]
+ ],
+ "approval": {
+  "id": "fv-0fcbb59347-17ed29",
+  "sha": "0fcbb5934738b26d971e75f54c7df16937786b7e69bdf3855afc2c7c5a4d5c17",
+  "cap_hash": "17ed29eb520ecf7bd3dab371fc078840ce031c141a2a61f97d7c9071a90f8639",
+  "file": "cards/2026-12/the-awakener-battle-tendency-ps5-direct-reel-v3.mp4",
+  "at": "2026-12-29T07:58:25Z",
+  "by": "af293405b882dc665"
+ }
 }
