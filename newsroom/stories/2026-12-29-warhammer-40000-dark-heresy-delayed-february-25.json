@@ -50,13 +50,21 @@
  "stations": {
   "text_fit": {
    "result": "fixed",
-   "at": "2026-12-29T16:21:08Z",
-   "what": "lines 1-5: re-broken at whole clauses; lines 1-5: a long clause re-broken at a phrase boundary; lines 1-5: smaller text block: 48 px; cover hook: no form fits two lines by the estimate; the cover's own font check decides"
+   "at": "2026-12-29T16:21:33Z",
+   "what": "lines 1-5: rewrapped; cover hook: no form fits two lines by the estimate; the cover's own font check decides"
   },
   "date": {
    "result": "pass",
    "at": "2026-12-29T16:20:39Z",
    "what": "deadline 30 Dec 14:55Z (24 h from the first report, 22 h 34 min left)"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-29T16:21:33Z"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-29T16:21:33Z"
   }
  },
  "stations_log": [
@@ -71,6 +79,22 @@
    "at": "2026-12-29T16:20:39Z",
    "what": "deadline 30 Dec 14:55Z (24 h from the first report, 22 h 34 min left)",
    "station": "date"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-29T16:21:33Z",
+   "what": "lines 1-5: rewrapped; cover hook: no form fits two lines by the estimate; the cover's own font check decides",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-29T16:21:33Z",
+   "station": "assets"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-29T16:21:33Z",
+   "station": "sound"
   }
  ],
  "first_report_at": "2026-12-29T14:55:00Z",
