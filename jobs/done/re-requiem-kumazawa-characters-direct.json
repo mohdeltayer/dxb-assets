@@ -21,14 +21,14 @@
  "name": "re-requiem-kumazawa-characters-direct",
  "story": "2026-12-29-re-requiem-kumazawa-new-characters",
  "footage_source": "steam:3764200",
- "out": "cards/2026-12/re-requiem-kumazawa-characters-direct-reel.mp4",
+ "out": "cards/2026-12/re-requiem-kumazawa-characters-direct-reel-v2.mp4",
  "footage": [
   {
-   "file": "re-leon-cover.jpg",
-   "repo": "live/2026-12-30/re-requiem-leon-interview-cover.jpg",
+   "file": "re-grace-cover.jpg",
+   "repo": "live/2026-12-30/re-requiem-grace-cover.jpg",
    "kind": "keyart",
    "subject": true,
-   "note": "(c) official Steam screenshot of Leon, Resident Evil Requiem, cut upright",
+   "note": "(c) official Steam library art of Grace, Resident Evil Requiem, set upright by the desk with the background carried up and down",
    "game": "Resident Evil Requiem",
    "exact_game_ok": true
   },
@@ -61,7 +61,7 @@
   [
    "re-leon-launch.mp4",
    24.75,
-   1.6,
+   1.8,
    [
     [
      0.0,
@@ -72,7 +72,7 @@
   [
    "re-leon-pv3.mp4",
    151.0,
-   2.6,
+   3.0,
    [
     [
      0.0,
@@ -83,18 +83,7 @@
   [
    "re-leon-pv1.mp4",
    73.6,
-   2.6,
-   [
-    [
-     0.0,
-     0.5
-    ]
-   ]
-  ],
-  [
-   "re-leon-pv1.mp4",
-   50.8,
-   1.8,
+   3.0,
    [
     [
      0.0,
@@ -105,7 +94,7 @@
   [
    "re-leon-pv1.mp4",
    30.2,
-   2.4,
+   3.0,
    [
     [
      0.0,
@@ -116,7 +105,7 @@
   [
    "re-leon-pv3.mp4",
    191.7,
-   2.0,
+   2.6,
    [
     [
      0.0,
@@ -140,7 +129,7 @@
   ],
   [
    2,
-   5,
+   4,
    [
     [
      "ويرى أن Grace مثال على ذلك،\nمع تركيز على نموها خلال القصة.\nويود رواية قصص شخصيات أخرى غير Grace و Leon.",
@@ -154,7 +143,7 @@
  "credits": [
   [
    0,
-   5,
+   4,
    "المصدر: Polygon عبر GoNintendo · اللقطات: كابكوم (Capcom)",
    {
     "size": 36,
@@ -192,7 +181,7 @@
   "cover_fixed": true,
   "cover_at": [
    [
-    "re-leon-cover.jpg",
+    "re-grace-cover.jpg",
     0
    ]
   ]
@@ -204,7 +193,7 @@
  },
  "decision_log": {
   "new": "the producer wants to tell the stories of many more characters",
-  "cover": "(c) official Steam screenshot of Leon, the best-known character",
+  "cover": "(c) official Steam library art of Grace, whole and well lit; the Leon screenshot was cut across the face",
   "job": "direct job"
  },
  "reel_check": {
@@ -315,6 +304,18 @@
  ],
  "hook_short": "قصص شخصيات أخرى\nفي Resident Evil",
  "certainty": "reported",
+ "blocked_add": [
+  [
+   "re-leon-pv1.mp4",
+   50.8,
+   54.0,
+   "black stretch"
+  ]
+ ],
+ "rerender": {
+  "reason": "two seconds of black body and a cover that cut the face",
+  "note": "black shot dropped, new cover picture"
+ },
  "text_fit": {
   "fitted": true,
   "result": "fixed"
@@ -322,14 +323,14 @@
  "stations": {
   "text_fit": {
    "result": "fixed",
-   "at": "2026-12-29T21:50:28Z",
+   "at": "2026-12-29T22:00:30Z",
    "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it"
   }
  },
  "stations_log": [
   {
    "result": "fixed",
-   "at": "2026-12-29T21:50:28Z",
+   "at": "2026-12-29T22:00:30Z",
    "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it",
    "station": "text_fit"
   }
