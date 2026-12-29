@@ -1,0 +1,26 @@
+{
+ "job": "ivalice-chronicles-maehiro-2027-direct",
+ "at": "2026-12-29T03:44:29Z",
+ "run": "52442519516",
+ "verdict": "fail",
+ "findings": [
+  {
+   "check": "render",
+   "detail": "shotgate: subject detector unavailable (FileNotFoundError: [Errno 2] No such file or directory: '/tmp/shotgate-j7b323my/0-2.png'); drift not checked"
+  },
+  {
+   "check": "render",
+   "detail": "shotgate: subject detector unavailable (FileNotFoundError: [Errno 2] No such file or directory: '/tmp/shotgate-hdlb_vhd/4-2.png'); drift not checked"
+  },
+  {
+   "check": "render",
+   "detail": "raise ValueError(f'headline fits neither {HEAD_LINES} nor {HEAD_LINES + 1} lines at {HEAD_FLOOR} px; '"
+  },
+  {
+   "check": "render",
+   "detail": "ValueError: headline fits neither 2 nor 3 lines at 60 px; cut it to a few words: جديد FINAL FANTASY TACTICS: The Ivalice Chronicles"
+  }
+ ],
+ "quick_only": false,
+ "reason": "shotgate: subject detector unavailable (FileNotFoundError: [Errno 2] No such file or directory: '/tmp/shotgate-j7b323my/0-2.png'); drift not checked; shotgate: subject detector unavailable (FileNotFoundError: [Errno 2] No such file or directory: '/tmp/shotgate-hdlb_vhd/4-2.png'); drift not checked; raise ValueError(f'headline fits neither {HEAD_LINES} nor {HEAD_LINES + 1} lines at {HEAD_FLOOR} px;"
+}
