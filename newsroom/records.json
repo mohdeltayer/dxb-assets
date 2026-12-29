@@ -19659,13 +19659,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-29T12:10:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-29T12:10:00Z (was: building)",
-  "since": "2026-12-29T11:47:10Z",
+  "note": "quick live 2026-12-29T12:10:00Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-29T12:10:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-29T12:10:00Z",
+  "quick_at": "2026-12-29T12:10:00Z",
+  "since": "2026-12-29T12:10:00Z",
   "slot": "2026-12-29T12:10:00Z",
-  "state": "scheduled"
+  "state": "quick_out"
  },
  "2026-12-29-ff7-nojima-villains-real-world": {
   "commission": "reel",
@@ -19685,25 +19695,25 @@
     "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-29T12:30:00Z (was: quick_out)",
+  "note": "quick live 2026-12-29T11:28:00Z; Reel owed (was: scheduled)",
   "published": [
    {
     "kind": "quick",
-    "published_at": "2026-12-29T11:28:02Z",
+    "published_at": "2026-12-29T11:28:00Z",
     "via": "buffer"
    },
    {
     "kind": "story",
-    "published_at": "2026-12-29T11:28:08Z",
+    "published_at": "2026-12-29T11:28:00Z",
     "via": "buffer"
    }
   ],
-  "published_at": "2026-12-29T11:28:02Z",
-  "quick_at": "2026-12-29T11:28:02Z",
-  "since": "2026-12-29T11:58:14Z",
+  "published_at": "2026-12-29T11:28:00Z",
+  "quick_at": "2026-12-29T11:28:00Z",
+  "since": "2026-12-29T11:28:00Z",
   "slot": "2026-12-29T12:30:00Z",
-  "state": "scheduled",
-  "story_at": "2026-12-29T11:28:08Z"
+  "state": "quick_out",
+  "story_at": "2026-12-29T11:28:00Z"
  },
  "2026-12-29-ff7-revelation-explainer": {
   "forms": {
@@ -19844,8 +19854,16 @@
  },
  "2026-12-29-paypal-global-beat-gaming-uae": {
   "commission": "quick",
-  "since": "2026-12-29T12:10:06Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-29T16:20:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-29T16:20:00+04:00 (was: building)",
+  "since": "2026-12-29T12:12:08Z",
+  "slot": "2026-12-29T16:20:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-29-phoenix-wright-street-fighter-6-precure-story": {
   "commission": "reel",
@@ -19947,12 +19965,12 @@
   "published": [
    {
     "kind": "quick",
-    "published_at": "2026-12-29T11:40:02Z",
+    "published_at": "2026-12-29T11:40:00Z",
     "via": "buffer"
    }
   ],
-  "published_at": "2026-12-29T11:40:02Z",
-  "quick_at": "2026-12-29T11:40:02Z",
+  "published_at": "2026-12-29T11:40:00Z",
+  "quick_at": "2026-12-29T11:40:00Z",
   "since": "2026-12-29T11:40:02Z",
   "slot": "2026-12-29T11:40:00Z",
   "state": "published"
