@@ -19623,17 +19623,34 @@
   "forms": {
    "quick": {
     "slot": "2026-12-29T16:50:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": "2026-12-29T12:50:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "story scheduled for 2026-12-29T12:50:00Z",
-  "since": "2026-12-29T12:41:32Z",
+  "note": "quick live 2026-12-29T12:50:05Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-29T12:50:05Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2026-12-29T12:50:11Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-29T12:50:05Z",
+  "quick_at": "2026-12-29T12:50:05Z",
+  "since": "2026-12-29T12:50:05Z",
   "slot": "2026-12-29T12:50:00Z",
-  "state": "scheduled"
+  "state": "published",
+  "story_at": "2026-12-29T12:50:11Z"
  },
  "2026-12-29-digimon-time-stranger-steam-half-price": {
   "commission": "quick",
