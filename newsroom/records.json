@@ -19664,12 +19664,12 @@
   "published": [
    {
     "kind": "quick",
-    "published_at": "2026-12-29T18:24:03Z",
+    "published_at": "2026-12-29T22:24:00+04:00",
     "via": "buffer"
    }
   ],
-  "published_at": "2026-12-29T18:24:03Z",
-  "quick_at": "2026-12-29T18:24:03Z",
+  "published_at": "2026-12-29T22:24:00+04:00",
+  "quick_at": "2026-12-29T22:24:00+04:00",
   "since": "2026-12-29T18:24:03Z",
   "slot": "2026-12-29T22:24:00+04:00",
   "state": "published"
@@ -19802,12 +19802,12 @@
   "published": [
    {
     "kind": "quick",
-    "published_at": "2026-12-29T18:24:03Z",
+    "published_at": "2026-12-29T22:24:00+04:00",
     "via": "buffer"
    }
   ],
-  "published_at": "2026-12-29T18:24:03Z",
-  "quick_at": "2026-12-29T18:24:03Z",
+  "published_at": "2026-12-29T22:24:00+04:00",
+  "quick_at": "2026-12-29T22:24:00+04:00",
   "since": "2026-12-29T18:24:03Z",
   "slot": "2026-12-29T22:24:00+04:00",
   "state": "published"
@@ -20238,12 +20238,12 @@
   "published": [
    {
     "kind": "quick",
-    "published_at": "2026-12-29T18:40:03Z",
+    "published_at": "2026-12-29T22:40:00+04:00",
     "via": "buffer"
    }
   ],
-  "published_at": "2026-12-29T18:40:03Z",
-  "quick_at": "2026-12-29T18:40:03Z",
+  "published_at": "2026-12-29T22:40:00+04:00",
+  "quick_at": "2026-12-29T22:40:00+04:00",
   "since": "2026-12-29T18:40:03Z",
   "slot": "2026-12-29T22:40:00+04:00",
   "state": "published"
@@ -20403,8 +20403,16 @@
  },
  "2026-12-29-street-fighter-40th-anniversary-2027": {
   "commission": "quick",
-  "since": "2026-12-29T19:11:21Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-29T23:45:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-29T23:45:00+04:00 (was: building)",
+  "since": "2026-12-29T19:14:26Z",
+  "slot": "2026-12-29T23:45:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-29-subnautica-2-explainer": {
   "forms": {
@@ -20517,12 +20525,12 @@
   "published": [
    {
     "kind": "quick",
-    "published_at": "2026-12-29T18:24:03Z",
+    "published_at": "2026-12-29T22:24:00+04:00",
     "via": "buffer"
    }
   ],
-  "published_at": "2026-12-29T18:24:03Z",
-  "quick_at": "2026-12-29T18:24:03Z",
+  "published_at": "2026-12-29T22:24:00+04:00",
+  "quick_at": "2026-12-29T22:24:00+04:00",
   "since": "2026-12-29T18:24:03Z",
   "slot": "2026-12-29T22:24:00+04:00",
   "state": "published"
@@ -20619,13 +20627,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-29T22:50:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-29T22:50:00+04:00 (was: building)",
-  "since": "2026-12-29T18:42:46Z",
+  "note": "quick live 2026-12-29T22:50:00+04:00 (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-29T22:50:00+04:00",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-29T22:50:00+04:00",
+  "quick_at": "2026-12-29T22:50:00+04:00",
+  "since": "2026-12-29T22:50:00+04:00",
   "slot": "2026-12-29T22:50:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "vampire-party": {
   "forms": {
