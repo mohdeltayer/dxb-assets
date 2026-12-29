@@ -19969,21 +19969,27 @@
    },
    "reel": {
     "slot": "2026-12-29T19:30:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-29T19:30:00Z (was: quick_out)",
+  "note": "reel live 2026-12-29T19:30:00Z (was: scheduled)",
   "published": [
    {
     "kind": "quick",
     "published_at": "2026-12-29T17:17:12Z"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-29T19:43:03Z"
    }
   ],
   "published_at": "2026-12-29T17:17:12Z",
   "quick_at": "2026-12-29T17:17:12Z",
-  "since": "2026-12-29T18:33:27Z",
+  "reel_at": "2026-12-29T19:43:03Z",
+  "since": "2026-12-29T19:30:00Z",
   "slot": "2026-12-29T19:30:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-29-halo-mcc-pc-multiplayer-rce-report": {
   "commission": "quick",
@@ -20028,7 +20034,8 @@
    },
    "reel": {
     "slot": "2026-12-29T19:00:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "state": "published",
@@ -20046,10 +20053,15 @@
     "kind": "quick",
     "published_at": "2026-12-29T15:56:11Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-29T19:43:03Z"
    }
   ],
   "published_at": "2026-12-29T15:56:00Z",
   "quick_at": "2026-12-29T15:56:11Z",
+  "reel_at": "2026-12-29T19:43:03Z",
   "since": "2026-12-29T15:56:11Z",
   "slot": "2026-12-29T19:56:00+04:00",
   "state": "published",
@@ -20273,12 +20285,12 @@
    },
    {
     "kind": "reel",
-    "published_at": "2026-12-29T18:59:40Z"
+    "published_at": "2026-12-29T19:43:03Z"
    }
   ],
   "published_at": "2026-12-29T15:10:47Z",
   "quick_at": "2026-12-29T15:10:47Z",
-  "reel_at": "2026-12-29T18:59:40Z",
+  "reel_at": "2026-12-29T19:43:03Z",
   "since": "2026-12-29T15:10:47Z",
   "slot": "2026-12-29T19:05:00+04:00",
   "state": "published"
@@ -20334,6 +20346,10 @@
     "slot": "2026-12-29T17:30:00+04:00",
     "state": "published",
     "via": "buffer"
+   },
+   "reel": {
+    "slot": "2026-12-29T22:30:00Z",
+    "state": "scheduled"
    }
   },
   "note": "quick live 2026-12-29T13:30:16Z (was: scheduled)",
