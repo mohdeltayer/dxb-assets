@@ -20118,6 +20118,10 @@
     "state": "published",
     "via": "buffer"
    },
+   "reel": {
+    "slot": "2026-12-29T20:30:00Z",
+    "state": "scheduled"
+   },
    "story": {
     "state": "published",
     "via": "buffer"
@@ -20249,7 +20253,8 @@
    },
    "reel": {
     "slot": "2026-12-29T18:30:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
   "note": "quick live 2026-12-29T15:10:47Z (was: scheduled)",
@@ -20258,10 +20263,15 @@
     "kind": "quick",
     "published_at": "2026-12-29T15:10:47Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-29T18:59:40Z"
    }
   ],
   "published_at": "2026-12-29T15:10:47Z",
   "quick_at": "2026-12-29T15:10:47Z",
+  "reel_at": "2026-12-29T18:59:40Z",
   "since": "2026-12-29T15:10:47Z",
   "slot": "2026-12-29T19:05:00+04:00",
   "state": "published"
@@ -20424,7 +20434,8 @@
    },
    "reel": {
     "slot": "2026-12-29T17:30:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "state": "published",
@@ -20442,10 +20453,15 @@
     "kind": "quick",
     "published_at": "2026-12-29T14:25:10Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-29T18:59:40Z"
    }
   ],
   "published_at": "2026-12-29T14:25:00Z",
   "quick_at": "2026-12-29T14:25:10Z",
+  "reel_at": "2026-12-29T18:59:40Z",
   "since": "2026-12-29T14:25:10Z",
   "slot": "2026-12-29T18:25:00+04:00",
   "state": "published",
@@ -20538,13 +20554,22 @@
   "forms": {
    "reel": {
     "slot": "2026-12-29T16:05:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "over 2 h past its slot 2026-12-29T16:05:00Z with no proof of publish (was: scheduled)",
-  "since": "2026-12-29T18:22:31Z",
+  "note": "reel live 2026-12-29T16:17:00Z (was: overdue)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-29T18:59:40Z"
+   }
+  ],
+  "published_at": "2026-12-29T18:59:40Z",
+  "reel_at": "2026-12-29T18:59:40Z",
+  "since": "2026-12-29T16:17:00Z",
   "slot": "2026-12-29T16:05:00Z",
-  "state": "overdue"
+  "state": "published"
  },
  "2026-12-29-warhammer-40000-dark-heresy-delayed-february-25": {
   "commission": "reel",
@@ -20556,22 +20581,28 @@
    },
    "reel": {
     "slot": "2026-12-29T18:00:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-29T18:00:00Z (was: quick_out)",
+  "note": "reel live 2026-12-29T18:01:00Z (was: scheduled)",
   "published": [
    {
     "kind": "quick",
     "published_at": "2026-12-29T16:22:04Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-29T18:59:40Z"
    }
   ],
   "published_at": "2026-12-29T16:22:04Z",
   "quick_at": "2026-12-29T16:22:04Z",
-  "since": "2026-12-29T17:02:36Z",
+  "reel_at": "2026-12-29T18:59:40Z",
+  "since": "2026-12-29T18:01:00Z",
   "slot": "2026-12-29T18:00:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-29-xbox-lunar-new-year-controller": {
   "commission": "quick",
