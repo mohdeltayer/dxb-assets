@@ -1,0 +1,22 @@
+{
+ "name": "lego-batman-dark-knight-explainer-direct-cover-r4",
+ "old_rung": "picture",
+ "new_rung": "picture",
+ "kept": false,
+ "record": {
+  "cover_source": "hook-first (named by the job: lb-cover4.jpg)",
+  "cover_rung": "hook-first: named picture",
+  "cover_art": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/428de21ffe16c266d96937e3c431aba7c4613b27/live/2026-12-29/lb-cover4.jpg",
+  "cover_rule4": "hook-first checks: perhaps a face, dim (32)"
+ },
+ "stations": {
+  "picture": {
+   "result": "pass",
+   "what": "cover only: old picture, new picture; hook-first: named picture https://raw.githubusercontent.com/mohdeltayer/dxb-assets/428de21ffe16c266d96937e3c431aba7c4613b27/live/2026-12-29/lb-cover4.jpg; "
+  },
+  "final": {
+   "result": "pass",
+   "what": "decode clean; 22.87 s (was 22.87 s, old cover 2.53 s)"
+  }
+ }
+}
