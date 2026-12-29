@@ -451456,5 +451456,157 @@
   "sound": "bed:rec_numbers (a sales number over older launch trailer footage; our bed)",
   "footage": true,
   "upload_secs": 4.0
+ },
+ {
+  "name": "dragonsword-500k-direct-reel.mp4",
+  "profile": "standard",
+  "at": "2026-12-29T12:40Z",
+  "stages": {
+   "checks": 2.6,
+   "montage": 20.9,
+   "text": 25.1,
+   "audio": 0.6,
+   "outro": 15.2
+  },
+  "total": 64.4,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-29T12:39Z",
+  "finished_at": "2026-12-29T12:40Z",
+  "render_min": 1.07,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "dragonsword-clip.mp4",
+    "start": 0.4,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 9.01,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 1,
+    "file": "dragonsword-clip.mp4",
+    "start": 4.9,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 9.01,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "dragonsword-clip.mp4",
+    "start": 9.8,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 9.01,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "dragonsword-clip2.mp4",
+    "start": 0.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 11.77,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 0.56,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 1.78,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "hook-first (named by the job: dragonsword-500k.jpg)",
+  "cover_rung": "hook-first: named picture",
+  "cover_art": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/08a848a9be1be4de1a5f81fec02c08ef3338e02e/live/2026-12-29/dragonsword-500k.jpg",
+  "cover_rule4": "hook-first checks: perhaps a face, printed text (14.0% of the tile)",
+  "cover_fallback": "hook-first, best available",
+  "cover_reason": "perhaps a face, printed text (14.0% of the tile)",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -19.72,
+   "input_tp": -5.96,
+   "gain_db": 4.96,
+   "target": -14.0,
+   "card_untouched_from": 22.667,
+   "result": "fixed",
+   "what": "body -19.7 LUFS, -6.0 dBTP: one gain of +4.96 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 11.2,
+   "still_share": 0.08,
+   "longest_still": 1.8,
+   "cuts_per_10s": 3.54,
+   "held_under_text": 0.004,
+   "secs": 22.6,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 3.8,
+   "shots": 48.2,
+   "checks": 77.5,
+   "render": 154.3,
+   "after": 28.0
+  },
+  "softgate": {
+   "warnings": 8,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 0,
+     "step": "frames",
+     "why": "kept: black; no clear subject (97% empty); soft or blurred (0.2); source text: [text]"
+    },
+    {
+     "kind": "text",
+     "slot": "line 2",
+     "step": "a",
+     "why": "4.3 s of 4.7 s: shot 1 lengthened by 0.46 s"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 313,
+  "queue_wait_secs": 2,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 898,
+  "peak_mem_mb": 1992,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 66417,
+  "peak_disk_mb": 67898,
+  "min_disk_free_mb": 178208,
+  "setup_min": 0.12,
+  "story": "dragonsword-500k-direct",
+  "job_sha": "adbb3a985cdad784abfc97cbd14b3462158bb90b",
+  "dispatches": 2,
+  "sound": "bed:rec_numbers (a sales number over older launch trailer footage; our bed)",
+  "footage": true
  }
 ]
