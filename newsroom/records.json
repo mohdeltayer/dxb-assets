@@ -19703,7 +19703,8 @@
    },
    "reel": {
     "slot": "2026-12-29T12:30:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": "2026-12-29T11:28:00Z",
@@ -19711,7 +19712,7 @@
     "via": "buffer"
    }
   },
-  "note": "quick live 2026-12-29T11:28:00Z; Reel owed (was: scheduled)",
+  "note": "reel live 2026-12-29T12:30:36Z (was: quick_out)",
   "published": [
    {
     "kind": "quick",
@@ -19722,13 +19723,18 @@
     "kind": "story",
     "published_at": "2026-12-29T11:28:00Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-29T12:50:03Z"
    }
   ],
   "published_at": "2026-12-29T11:28:00Z",
   "quick_at": "2026-12-29T11:28:00Z",
-  "since": "2026-12-29T11:28:00Z",
+  "reel_at": "2026-12-29T12:50:03Z",
+  "since": "2026-12-29T12:30:36Z",
   "slot": "2026-12-29T12:30:00Z",
-  "state": "quick_out",
+  "state": "published",
   "story_at": "2026-12-29T11:28:00Z"
  },
  "2026-12-29-ff7-revelation-explainer": {
@@ -19770,13 +19776,22 @@
   "forms": {
    "reel": {
     "slot": "2026-12-29T12:00:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-29T12:00:00Z (was: building)",
-  "since": "2026-12-29T11:41:11Z",
+  "note": "reel live 2026-12-29T12:00:35Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-29T12:50:03Z"
+   }
+  ],
+  "published_at": "2026-12-29T12:50:03Z",
+  "reel_at": "2026-12-29T12:50:03Z",
+  "since": "2026-12-29T12:00:35Z",
   "slot": "2026-12-29T12:00:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-29-gta-2-5-miami-vermeij": {
   "commission": "quick",
