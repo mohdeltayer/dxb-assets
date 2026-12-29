@@ -8,7 +8,7 @@
    1,
    [
     [
-     "تذكر صفحة اللعبة على Netflix أن آخر\nيوم للعبها هو 30 ديسمبر، أو 29 بحسب\nمنطقتكم الزمنية.",
+     "تذكر صفحة اللعبة على Netflix\nأن آخر يوم للعبها هو 30 ديسمبر، أو 29.",
      {
       "size": 40
      }
@@ -20,7 +20,7 @@
    3,
    [
     [
-     "ووصلت نسخة الهواتف إلى الخدمة في\nنوفمبر، ولم تعلن Netflix ولا كابكوم\n(Capcom) عن رحيلها بعد.",
+     "ووصلت نسخة الهواتف إلى الخدمة في نوفمبر، ولم\nتعلن Netflix ولا كابكوم عن رحيلها بعد.",
      {
       "size": 40
      }
@@ -148,12 +148,7 @@
    "mh-rise-netflix-clip.mp4",
    17.2,
    1.8,
-   [
-    [
-     0.0,
-     0.5
-    ]
-   ]
+   0.22
   ],
   [
    "mh-rise-netflix-clip.mp4",
@@ -167,12 +162,12 @@
    ]
   ]
  ],
- "spoken": "تذكر صفحة اللعبة على Netflix أن آخر يوم للعبها هو 30 ديسمبر، أو 29 بحسب منطقتكم الزمنية. ووصلت نسخة الهواتف إلى الخدمة في نوفمبر، ولم تعلن Netflix ولا كابكوم (Capcom) عن رحيلها بعد. أما اللعبة نفسها فتبقى متاحة على الحاسب الشخصي وأجهزة المنزل.",
+ "spoken": "تذكر صفحة اللعبة على Netflix أن آخر يوم للعبها هو 30 ديسمبر، أو 29 بحسب منطقتكم الزمنية. ووصلت نسخة الهواتف إلى الخدمة في نوفمبر، ولم تعلن Netflix ولا كابكوم عن رحيلها بعد. أما اللعبة نفسها فتبقى متاحة على الحاسب الشخصي وأجهزة المنزل.",
  "credits": [
   [
    0,
    5,
-   "المصدر: RPG Site · اللقطات من عرض كابكوم",
+   "المصدر: RPG Site · اللقطات من عرض كابكوم، منطقتكم الزمنية",
    {
     "size": 40,
     "band": true
@@ -231,5 +226,70 @@
  "angle": {
   "why_now": "آخر يوم للعب نسخة Netflix هو 30 ديسمبر بحسب صفحة اللعبة.",
   "what_it_means_here": "من يلعب نسخة الهاتف أمامه يوم واحد تقريبًا."
+ },
+ "text_fit": {
+  "fitted": true,
+  "result": "fixed"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fixed",
+   "at": "2026-12-29T18:25:27Z",
+   "what": "lines 1-3: reading time: source «منطقتكم الزمنية» moved to the credit line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it; lines 1-3: source «منطقتكم الزمنية»: added to the credit"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-29T18:25:43Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-29T18:25:46Z"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fixed",
+   "at": "2026-12-29T18:25:27Z",
+   "what": "lines 1-3: reading time: source «منطقتكم الزمنية» moved to the credit line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it; lines 1-3: source «منطقتكم الزمنية»: added to the credit",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-29T18:25:43Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-29T18:25:46Z",
+   "station": "assets"
+  }
+ ],
+ "jingle": "rec_calm",
+ "sound": "rec_calm",
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "distinct_pictures": 0,
+ "freshness": {
+  "assets": [
+   {
+    "file": "mh-rise-netflix-clip.mp4",
+    "kind": "video",
+    "date": null,
+    "how": "unknown"
+   },
+   {
+    "file": "mh-rise-netflix-cover.jpg",
+    "kind": "keyart",
+    "date": null,
+    "how": "unknown"
+   }
+  ],
+  "latest_release": null,
+  "actions": [],
+  "secs": 1.6
  }
 }
