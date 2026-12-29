@@ -455832,5 +455832,175 @@
   "sound": "bed:rec_calm (an interview over trailer pieces; our music)",
   "footage": true,
   "upload_secs": 4.0
+ },
+ {
+  "name": "gta-vi-egypt-committee-direct-reel.mp4",
+  "profile": "standard",
+  "at": "2026-12-29T22:38Z",
+  "stages": {
+   "checks": 6.2,
+   "montage": 18.5,
+   "text": 23.8,
+   "audio": 0.5,
+   "outro": 11.2
+  },
+  "total": 60.2,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-29T22:37Z",
+  "finished_at": "2026-12-29T22:38Z",
+  "render_min": 1.0,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "gta6-launch-master.mp4",
+    "start": 47.3,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 7.32,
+    "rows": 960,
+    "zoom": 0.56,
+    "zoom_fill": 2.0,
+    "lowbit": false
+   },
+   {
+    "shot": 1,
+    "file": "gta6-launch-master.mp4",
+    "start": 7.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 7.32,
+    "rows": 960,
+    "zoom": 0.56,
+    "zoom_fill": 2.0,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "gtavi-trailer-2.mp4",
+    "start": 14.2,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 8.84,
+    "rows": 864,
+    "zoom": 0.56,
+    "zoom_fill": 2.22,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "gtavi-trailer-2.mp4",
+    "start": 19.2,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 8.84,
+    "rows": 864,
+    "zoom": 0.56,
+    "zoom_fill": 2.22,
+    "lowbit": false
+   },
+   {
+    "shot": 4,
+    "file": "gtavi-trailer-2.mp4",
+    "start": 24.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 8.84,
+    "rows": 864,
+    "zoom": 0.56,
+    "zoom_fill": 2.22,
+    "lowbit": false
+   },
+   {
+    "shot": 5,
+    "file": "gtavi-trailer-2.mp4",
+    "start": 28.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 8.84,
+    "rows": 864,
+    "zoom": 0.56,
+    "zoom_fill": 2.22,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 0.56,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 2.22,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "hook-first (named by the job: gta6-pc-2.jpg)",
+  "cover_rung": "hook-first: named picture",
+  "cover_art": "named by the job: gta6-pc-2.jpg",
+  "cover_rule4": "hook-first checks: whole face",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -19.04,
+   "input_tp": -5.84,
+   "gain_db": 4.84,
+   "target": -14.0,
+   "card_untouched_from": 20.067,
+   "result": "fixed",
+   "what": "body -19.0 LUFS, -5.8 dBTP: one gain of +4.84 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 11.1,
+   "still_share": 0.085,
+   "longest_still": 1.7,
+   "cuts_per_10s": 3.0,
+   "held_under_text": 0.01,
+   "secs": 20.0,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 143.0,
+   "shots": 302.7,
+   "checks": 31.2,
+   "render": 189.5,
+   "after": 33.2
+  },
+  "softgate": {
+   "warnings": 3,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 0,
+     "step": "a",
+     "why": "blocked (title card: Rockstar logo): moved to gta6-launch-master.mp4 at 47.3 s (matching shot)"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 700,
+  "queue_wait_secs": 2,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 965,
+  "peak_mem_mb": 2165,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 67249,
+  "peak_disk_mb": 70008,
+  "min_disk_free_mb": 176098,
+  "setup_min": 0.13,
+  "story": "gta-vi-egypt-committee-direct",
+  "job_sha": "6d45a964cdeb33fc1267f3a0eefe2c995748fe7d",
+  "dispatches": 1,
+  "sound": "bed:rec_calm (a policy story over trailer pieces; our music)",
+  "footage": true
  }
 ]
