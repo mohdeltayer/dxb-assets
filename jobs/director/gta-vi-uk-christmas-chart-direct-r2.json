@@ -1,0 +1,15 @@
+{
+ "story": "2026-12-29-uk-christmas-week-physical-chart-gta-vi-r2",
+ "out": "cards/2026-12/gta-vi-uk-christmas-chart-direct-r2-reel-v1.mp4",
+ "verdict": "fix",
+ "reason": "The Reel never says which week the chart covers. The source is the Christmas week chart, but the cover, headline and lines give no period, so 'الأسبوع السابق' refers to a week the reader was never told about.",
+ "fix": "Name Christmas week on screen, for example headline 'لعبة GTA VI تتصدر مبيعات النسخ المطبوعة\\nفي بريطانيا خلال أسبوع عيد الميلاد' (rebalance to fit), or open the first line with 'في أسبوع عيد الميلاد، لم يتغير صاحبا المركزين الأولين عن الأسبوع السابق.' Then re-render.",
+ "reasons": [
+  "Fix: no time period anywhere in the cover, headline or lines, although the source is specifically about the Christmas week chart.",
+  "Facts that are stated match the source: GTA VI first and EA Sports FC 27 second, both unchanged from last week; Nintendo Switch Sports Resort third; Ocarina of Time fourth; physical chart compiled by GfK; credited to Nintendo Life.",
+  "Arabic is otherwise clear, and the sampled frames show nothing graphic.",
+  "Not a duplicate: a weekly UK sales chart is a different story from the Cal Hampton selfie takedown (28 Dec) and the Boobie Ike lawsuit (29 Dec). Sharing the game alone should not hold it once the fix is made."
+ ],
+ "at": "2026-12-29T15:23:51Z",
+ "by": "director-p2"
+}
