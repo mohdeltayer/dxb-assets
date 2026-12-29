@@ -1,0 +1,289 @@
+{
+ "name": "genshin-false-horned-steed-direct",
+ "out": "cards/2026-12/genshin-false-horned-steed-direct-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "no ledger search recorded: python3 newsroom/ledger.py find <words> --record 2026-12-29-genshin-impact-false-horned-steed-cutscene"
+  },
+  {
+   "stage": "build gate",
+   "detail": "spoken: write \"spoken\": the story as one paragraph of 2 to 3 Arabic sentences told to a friend, then cut the lines from it in order (Mohammad, 15 Nov 2026)"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 0: gi-horned-steed.mp4 at 0.0 s: black; no clear subject (97% empty); soft or blurred (0.6); soft or blurred (2.7); source text: [text]; source text: [text] [text]; no clean moment among 0 candidates, kept"
+  },
+  {
+   "stage": "headline",
+   "detail": "headline over three lines at the fixed 76 px; it steps down (write it shorter): مشهد The False Horned Steed\nمن Genshin Impact"
+  },
+  {
+   "stage": "headline",
+   "detail": "headline too long for 2 lines at 72 px; set at 64 px on 2 lines (cut it to a few words next time): مشهد The False Horned Steed\nمن Genshin Impact"
+  },
+  {
+   "stage": "headline",
+   "detail": "headline over three lines at the fixed 76 px; it steps down (write it shorter): مشهد The False Horned Steed\nمن Genshin Impact"
+  },
+  {
+   "stage": "headline",
+   "detail": "headline too long for 2 lines at 72 px; set at 64 px on 2 lines (cut it to a few words next time): مشهد The False Horned Steed\nمن Genshin Impact"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 0,
+   "step": "frames",
+   "why": "kept: black; no clear subject (97% empty); soft or blurred (0.6); soft or blurred (2.7); source text: [text]; source text: [text] [text]"
+  }
+ ],
+ "job_to_pass_min": 8.7,
+ "at": "2026-12-29T11:35:18Z",
+ "findings": [],
+ "notes": [
+  "length 98.0 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "pace: nothing changes for 98.0 s at 0.0 (change every 4 s)",
+  "source quality: gi-horned-steed.mp4: low bitrate 3.0 Mbps (floor 5.0 Mbps for 1920x1080 at 30 fps) (lowbit)",
+  "render_job: audio split: not applied, audio as rendered; reason job sets audio_split false",
+  "render_job: lifeless: {\"score\": 8.9, \"still_share\": 0.039, \"longest_still\": 1.7, \"cuts_per_10s\": 8.66, \"held_under_text\": 0.003, \"secs\": 100.5, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}",
+  "estimate: headline: 27 characters on one line with a Latin name: about 22 fit; cut or rebreak (estimate; the server font check is final)"
+ ],
+ "autofixed": [
+  {
+   "where": "text fit",
+   "rule": "text_fit",
+   "what": "fallback: fallback: the fit left a line empty; the lines kept as written"
+  }
+ ],
+ "job_sha": "014b437831299f40b2280cc1060c228ca8fb2b84",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 0.56,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": 1.78,
+  "lowbit_shots": 1
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/genshin-false-horned-steed-direct-look-1.jpg",
+  "cards/2026-12/genshin-false-horned-steed-direct-look-2.jpg",
+  "cards/2026-12/genshin-false-horned-steed-direct-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "trailer",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "pass",
+   "what": ""
+  }
+ },
+ "job_path": "jobs/done/genshin-false-horned-steed-direct.json",
+ "stage_minutes": {
+  "queue": 0.02,
+  "setup": 0.1,
+  "fetch": 0.07,
+  "shots": 0.08,
+  "checks": 1.03,
+  "render": 5.1,
+  "after": 0.7,
+  "job": 6.98
+ },
+ "job_after_autofix": {
+  "name": "genshin-false-horned-steed-direct",
+  "story": "2026-12-29-genshin-impact-false-horned-steed-cutscene",
+  "game": "Genshin Impact",
+  "game_short": "Genshin Impact",
+  "game_key": "genshin impact",
+  "game_aliases": [
+   "Genshin Impact",
+   "The False Horned Steed",
+   "Horned Steed"
+  ],
+  "genre": [
+   "action",
+   "adventure",
+   "rpg"
+  ],
+  "label": "رسمي",
+  "chip": "رسمي",
+  "certainty": "confirmed",
+  "kind_news": "trailer",
+  "render_lane": "server",
+  "skin": "house",
+  "theme": "spectacle",
+  "style": "lines",
+  "template": "trailer",
+  "headline": "مشهد The False Horned Steed\nمن Genshin Impact",
+  "pace_ok": true,
+  "pace_reason": "the video itself runs as one uncut stretch with no lines under it",
+  "source": "المصدر: هويوفيرس (HoYoverse)",
+  "date": "2026-12-29",
+  "texts": {
+   "instagram": "رسمي: مشهد سينمائي من Genshin Impact بعنوان The False Horned Steed\n\nنشرت هويوفيرس (HoYoverse) المشهد يوم 29 ديسمبر. بعد هزيمة Horned Steed، تبدأ شقوق الوحوش (Beastly Rifts) في ساحة المعركة بالانغلاق واحدًا تلو الآخر.\n\nالنسخة التي تشاهدونها هنا بالأداء الصوتي الصيني.\n\nالمصدر: هويوفيرس (HoYoverse)\n\n#ألعاب #أخبار_الألعاب #GenshinImpact",
+   "x": "رسمي: مشهد سينمائي من Genshin Impact بعنوان The False Horned Steed. بعد هزيمة Horned Steed، تبدأ شقوق الوحوش في ساحة المعركة بالانغلاق.",
+   "threads": "رسمي: مشهد سينمائي من Genshin Impact بعنوان The False Horned Steed. بعد هزيمة Horned Steed، تبدأ شقوق الوحوش في ساحة المعركة بالانغلاق.\n\nالمصدر: هويوفيرس (HoYoverse)",
+   "reel_x": "رسمي: مشهد سينمائي من Genshin Impact بعنوان The False Horned Steed. بعد هزيمة Horned Steed، تبدأ شقوق الوحوش في ساحة المعركة بالانغلاق.",
+   "reel_threads": "رسمي: مشهد سينمائي من Genshin Impact بعنوان The False Horned Steed. بعد هزيمة Horned Steed، تبدأ شقوق الوحوش في ساحة المعركة بالانغلاق.\n\nالمصدر: هويوفيرس (HoYoverse)"
+  },
+  "footage": [
+   {
+    "file": "gi-horned-steed.mp4",
+    "repo": "live/2026-12-29/gi-horned-steed.mp4",
+    "own_trailer": true,
+    "published": "2026-12-29",
+    "seconds": 107
+   },
+   {
+    "file": "gi-horned-steed-key.jpg",
+    "repo": "live/2026-12-29/gi-horned-steed-key.jpg",
+    "kind": "keyart",
+    "subject": true,
+    "published": "2026-12-29"
+   }
+  ],
+  "footage_source": "https://www.miyoushe.com/ys/article/80598671",
+  "story_class": "trailer",
+  "story_class_why": "trailer hand-over: the video itself, one uncut stretch, its own sound",
+  "built_by": "production-2",
+  "cut": false,
+  "shots": [
+   [
+    "gi-horned-steed.mp4",
+    0.0,
+    98.0,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ]
+  ],
+  "lines": [
+   [
+    0,
+    0,
+    [
+     [
+      " ",
+      {}
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    0,
+    "المصدر: هويوفيرس (HoYoverse)",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ],
+  "track": [
+   "gi-horned-steed.mp4",
+   0.0
+  ],
+  "track_from_first_shot": true,
+  "audio_split": false,
+  "speech_keep": false,
+  "sfx_ok": "one uncut stretch, picture and sound from the same seconds",
+  "layout": "showcase",
+  "showcase_reason": "trailer hand-over: the video at its own width, uncut and uncropped (Mohammad, 22 Dec 2026)",
+  "showcase_bg": "blur",
+  "showcase_fit": "full",
+  "showcase_rows": 3,
+  "head_size": 76,
+  "max_zoom": 2.0,
+  "opener": {
+   "cover_fixed": true,
+   "cover_at": [
+    [
+     "gi-horned-steed-key.jpg",
+     0
+    ]
+   ]
+  },
+  "cover_at": [
+   [
+    "gi-horned-steed-key.jpg",
+    0
+   ]
+  ],
+  "opener_hook": "مشهد Horned Steed\nمن Genshin Impact",
+  "hook": "مشهد Horned Steed\nمن Genshin Impact",
+  "hook_short": "مشهد Horned Steed\nمن Genshin Impact",
+  "hook_first": {
+   "block": "مشهد Horned Steed",
+   "line": "من Genshin Impact"
+  },
+  "person_photo": "none",
+  "subject_person": false,
+  "decision_log": {
+   "new": "the cutscene animation The False Horned Steed",
+   "cover": "(a) the announcement art: HoYoverse official post cover, 1920x1080 (Miyoushe)",
+   "cut": "one uncut stretch from 0 to 98 s: ends before the last 9 s the server blocks as an end slate, and before the logo slates"
+  },
+  "reel_check": {
+   "source read and first report noted": "yes: HoYoLAB official post 29 Dec",
+   "not already posted (ledger find)": "yes: trailer hand-over, nothing posted",
+   "angle before lines": "yes: the video itself",
+   "footage first, official": "yes: HoYoverse official post video (Miyoushe)",
+   "credit on every clip": "yes",
+   "sound": "yes: the video's own sound",
+   "release verbs and house rules": "yes",
+   "names match names-ar": "yes: Latin names as printed",
+   "picture matches the lines": "yes: no story lines"
+  },
+  "cut_ok": [
+   [
+    "gi-horned-steed.mp4",
+    0.0,
+    "the official video runs as one uncut stretch; its own scene cuts and fades are part of it"
+   ]
+  ],
+  "drift_ok": [
+   [
+    "gi-horned-steed.mp4",
+    0.0,
+    "the official video runs as one uncut stretch; its own scene cuts and fades are part of it"
+   ]
+  ],
+  "letterbox_ok": [
+   [
+    "gi-horned-steed.mp4",
+    0.0,
+    "the official video runs as one uncut stretch; its own scene cuts and fades are part of it"
+   ]
+  ],
+  "out": "cards/2026-12/genshin-false-horned-steed-direct-reel-v1.mp4",
+  "note": "Trailer hand-over from the quick desk, 29 Dec 11:10Z. Chinese voice version: the English post embeds YouTube only.",
+  "text_fit": {
+   "fitted": true,
+   "result": "fallback"
+  },
+  "stations": {
+   "text_fit": {
+    "result": "fallback",
+    "at": "2026-12-29T11:28:00Z",
+    "what": "fallback: the fit left a line empty; the lines kept as written"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "fallback",
+    "at": "2026-12-29T11:28:00Z",
+    "what": "fallback: the fit left a line empty; the lines kept as written",
+    "station": "text_fit"
+   }
+  ]
+ }
+}
