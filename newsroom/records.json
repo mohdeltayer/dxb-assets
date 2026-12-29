@@ -19332,7 +19332,8 @@
    },
    "reel": {
     "slot": "2026-12-29T09:00:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
   "note": "quick live 2026-12-28T22:10:06Z (was: scheduled)",
@@ -19341,10 +19342,15 @@
     "kind": "quick",
     "published_at": "2026-12-28T22:10:06Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-29T09:48:16Z"
    }
   ],
   "published_at": "2026-12-28T22:10:06Z",
   "quick_at": "2026-12-28T22:10:06Z",
+  "reel_at": "2026-12-29T09:48:16Z",
   "since": "2026-12-28T22:10:06Z",
   "slot": "2026-12-28T22:10:00Z",
   "state": "published"
@@ -19719,14 +19725,15 @@
    },
    "reel": {
     "slot": "2026-12-29T08:30:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "state": "published",
     "via": "buffer"
    }
   },
-  "note": "quick live 2026-12-29T07:35:05Z; Reel owed (was: scheduled)",
+  "note": "reel live 2026-12-29T08:30:00Z (was: quick_out)",
   "published": [
    {
     "kind": "quick",
@@ -19737,13 +19744,18 @@
     "kind": "story",
     "published_at": "2026-12-29T07:35:12Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-29T09:48:16Z"
    }
   ],
   "published_at": "2026-12-29T07:35:05Z",
   "quick_at": "2026-12-29T07:35:05Z",
-  "since": "2026-12-29T07:35:05Z",
+  "reel_at": "2026-12-29T09:48:16Z",
+  "since": "2026-12-29T08:30:00Z",
   "slot": "2026-12-29T08:30:00Z",
-  "state": "quick_out",
+  "state": "published",
   "story_at": "2026-12-29T07:35:12Z"
  },
  "2026-12-29-rockstar-lawsuit-boobie-ike-likeness": {
@@ -19805,8 +19817,10 @@
  },
  "2026-12-29-shenmue-japan-release-1999-on-this-day": {
   "commission": "reel",
-  "since": "2026-12-29T09:23:16Z",
-  "state": "building"
+  "note": "held: risk card p2reel-20261229-shenmue-risk open (exceptional on a plot word in the source); finished v3 passed final viewing; post only on 29 Dec Dubai (was: building)",
+  "reason": "risk card p2reel-20261229-shenmue-risk open (exceptional on a plot word in the source); finished v3 passed final viewing; post only on 29 Dec Dubai",
+  "since": "2026-12-29T09:53:13Z",
+  "state": "held"
  },
  "2026-12-29-subnautica-2-explainer": {
   "forms": {
