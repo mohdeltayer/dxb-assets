@@ -35,19 +35,20 @@
  "chip": "تحديث",
  "certainty": "reported",
  "kind_news": "update",
- "headline": "لعبة PSO2 New Genesis\nفئة قتالية جديدة\nفي PSO2 منتصف 2027",
+ "headline": "لعبة PSO2 New Genesis\nبفئة جديدة صيف 2027",
  "source": "المصدر: 4Gamer",
  "date": "2026-12-29",
  "game_footage": false,
- "out": "cards/2026-12/pso2-ngs-new-class-2027-direct-reel.mp4",
+ "out": "cards/2026-12/pso2-ngs-new-class-2027-direct-reel-v2.mp4",
  "text_fit": {
   "fitted": true,
   "result": "fixed"
  },
  "stations": {
   "text_fit": {
-   "result": "pass",
-   "at": "2026-12-29T16:40:11Z"
+   "result": "fixed",
+   "at": "2026-12-29T17:02:22Z",
+   "what": "«تصل» -> «ستصدر» (glossary: Release verbs); lines 1-3: reading time: two whole clauses share one line"
   },
   "sound": {
    "result": "pass",
@@ -89,6 +90,12 @@
    "result": "pass",
    "at": "2026-12-29T16:40:13Z",
    "station": "assets"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-29T17:02:22Z",
+   "what": "«تصل» -> «ستصدر» (glossary: Release verbs); lines 1-3: reading time: two whole clauses share one line",
+   "station": "text_fit"
   }
  ],
  "sound_station": [
@@ -133,9 +140,9 @@
    "exact_game_ok": true
   },
   {
-   "file": "ps-cover.jpg",
-   "repo": "live/2026-12-29/ps-cover.jpg",
-   "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/47854b93ae495ec4bbe343646939ebf963130b13/live/2026-12-29/ps-cover.jpg",
+   "file": "ps-cover916.jpg",
+   "repo": "live/2026-12-29/ps-cover916.jpg",
+   "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/b514985bfcad9eee17c67875cadf49ff38d70ccc/live/2026-12-29/ps-cover916.jpg",
    "kind": "keyart",
    "subject": true,
    "note": "(d) a frame of SEGA's own trailer: a character, face in frame; the new class has no art yet",
@@ -225,7 +232,7 @@
  "lines": [
   [
    0,
-   3,
+   2,
    [
     [
      "تصل الفئة الجديدة بين يونيو ويوليو 2027،\nوفق خارطة طريق اللعبة.",
@@ -236,11 +243,11 @@
    ]
   ],
   [
-   4,
+   3,
    6,
    [
     [
-     "وهي أول فئة قتالية جديدة\nمنذ أربع سنوات.",
+     "وهي أول فئة قتالية جديدة منذ أربع سنوات.\nوقبلها ستصدر محتويات جديدة خلال يناير 2027.",
      {
       "size": 40
      }
@@ -248,7 +255,7 @@
    ]
   ]
  ],
- "spoken": "تصل الفئة الجديدة بين يونيو ويوليو 2027، وفق خارطة طريق اللعبة. وهي أول فئة قتالية جديدة منذ أربع سنوات.",
+ "spoken": "تصل الفئة الجديدة بين يونيو ويوليو 2027، وفق خارطة طريق اللعبة. وهي أول فئة قتالية جديدة منذ أربع سنوات. وقبلها ستصدر محتويات جديدة خلال يناير 2027.",
  "credits": [
   [
    0,
@@ -265,14 +272,14 @@
   "cover_fixed": true,
   "cover_at": [
    [
-    "ps-cover.jpg",
+    "ps-cover916.jpg",
     0
    ]
   ]
  },
  "cover_at": [
   [
-   "ps-cover.jpg",
+   "ps-cover916.jpg",
    0
   ]
  ],
