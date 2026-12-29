@@ -19950,13 +19950,33 @@
   "forms": {
    "quick": {
     "slot": "2026-12-29T19:56:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
+   },
+   "story": {
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-29T19:56:00+04:00 (was: building)",
-  "since": "2026-12-29T15:45:43Z",
+  "note": "quick live 2026-12-29T15:56:11Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "story",
+    "published_at": "2026-12-29T15:56:00Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "quick",
+    "published_at": "2026-12-29T15:56:11Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-29T15:56:00Z",
+  "quick_at": "2026-12-29T15:56:11Z",
+  "since": "2026-12-29T15:56:11Z",
   "slot": "2026-12-29T19:56:00+04:00",
-  "state": "scheduled"
+  "state": "published",
+  "story_at": "2026-12-29T15:56:00Z"
  },
  "2026-12-29-ivalice-chronicles-maehiro-2027-content": {
   "commission": "quick",
@@ -20334,8 +20354,16 @@
  },
  "2026-12-29-the-survivalists-free-epic-dec-30": {
   "commission": "quick",
-  "since": "2026-12-29T16:11:10Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-29T20:40:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-29T20:40:00+04:00 (was: building)",
+  "since": "2026-12-29T16:14:01Z",
+  "slot": "2026-12-29T20:40:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-29-those-left-inside-release-date": {
   "commission": "quick",
@@ -20389,8 +20417,16 @@
  },
  "2026-12-29-warhammer-40000-dark-heresy-delayed-february-25": {
   "commission": "reel",
-  "since": "2026-12-29T16:11:10Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-29T20:22:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-29T20:22:00+04:00 (was: building)",
+  "since": "2026-12-29T16:14:01Z",
+  "slot": "2026-12-29T20:22:00+04:00",
+  "state": "scheduled"
  },
  "vampire-party": {
   "forms": {
