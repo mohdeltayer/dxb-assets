@@ -455032,5 +455032,244 @@
   "sound": "bed:rec_hard_rock (an anniversary date over an older character trailer; our bed)",
   "footage": true,
   "upload_secs": 5.0
+ },
+ {
+  "name": "digimon-time-stranger-expansion-half-game-direct-r2-reel.mp4",
+  "profile": "standard",
+  "at": "2026-12-29T20:48Z",
+  "stages": {
+   "checks": 4.6,
+   "montage": 31.6,
+   "text": 36.3,
+   "audio": 0.6,
+   "outro": 15.4
+  },
+  "total": 88.7,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-29T20:46Z",
+  "finished_at": "2026-12-29T20:48Z",
+  "render_min": 1.48,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "dsts-story.mp4",
+    "start": 23.39,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.63,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 1,
+    "file": "dsts-story.mp4",
+    "start": 18.2,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.63,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "dsts-story.mp4",
+    "start": 36.5,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.63,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "dsts-story.mp4",
+    "start": 45.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.63,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 4,
+    "file": "dsts-story.mp4",
+    "start": 48.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.63,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 5,
+    "file": "dsts-story.mp4",
+    "start": 51.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.63,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 6,
+    "file": "dsts-story.mp4",
+    "start": 75.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.63,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 7,
+    "file": "dsts-story.mp4",
+    "start": 81.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.63,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 8,
+    "file": "dsts-story.mp4",
+    "start": 97.26,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.63,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 0.56,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 1.78,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "hook-first (named by the job: digimon-ahel-cover.jpg)",
+  "cover_rung": "hook-first: named picture",
+  "cover_art": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/2bf9496df2ac3ec4b4d0d024d0bc4b598007f09a/live/2026-12-30/digimon-ahel-cover.jpg",
+  "cover_rule4": "hook-first checks: a character (15% in the tile), enlarged 4.4x",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -19.2,
+   "input_tp": -5.84,
+   "gain_db": 4.84,
+   "target": -14.0,
+   "card_untouched_from": 24.867,
+   "result": "fixed",
+   "what": "body -19.2 LUFS, -5.8 dBTP: one gain of +4.84 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 7.8,
+   "still_share": 0.065,
+   "longest_still": 0.9,
+   "cuts_per_10s": 8.06,
+   "held_under_text": 0.077,
+   "secs": 24.8,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 27.4,
+   "shots": 182.7,
+   "checks": 73.4,
+   "render": 184.7,
+   "after": 44.1
+  },
+  "softgate": {
+   "warnings": 13,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 0,
+     "step": "frames",
+     "why": "moved to dsts-story.mp4 at 23.39 s (soft or blurred (3.0); soft or blurred (3.4); source text: [text])"
+    },
+    {
+     "kind": "picture",
+     "slot": 2,
+     "step": "frames",
+     "why": "kept: soft or blurred (3.6)"
+    },
+    {
+     "kind": "picture",
+     "slot": 8,
+     "step": "a",
+     "why": "blocked (classifier: nsfw 0.97): moved to dsts-story.mp4 at 97.26 s (evenly spaced)"
+    },
+    {
+     "kind": "text",
+     "slot": "reel",
+     "step": "a",
+     "why": "soft shade under line group(s) [1, 2]: bright footage behind them"
+    },
+    {
+     "kind": "text",
+     "slot": "line 1",
+     "step": "a",
+     "why": "5.4 s of 6.4 s: shot 2 lengthened by 1.13 s"
+    },
+    {
+     "kind": "text",
+     "slot": "line 2",
+     "step": "a",
+     "why": "5.2 s of 6.3 s: shot 5 lengthened by 1.24 s"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 512,
+  "queue_wait_secs": 2,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 990,
+  "peak_mem_mb": 2535,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 67157,
+  "peak_disk_mb": 68806,
+  "min_disk_free_mb": 177300,
+  "setup_min": 0.12,
+  "story": "digimon-time-stranger-expansion-half-game-direct-r2",
+  "job_sha": "f766565779e883e0a9a388b6eb01cf347b949637",
+  "dispatches": 1,
+  "sound": "bed:rec_calm (an interview about an expansion over the base game trailer; our bed)",
+  "footage": true
  }
 ]
