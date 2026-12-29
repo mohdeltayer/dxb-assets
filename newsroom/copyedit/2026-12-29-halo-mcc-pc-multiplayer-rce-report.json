@@ -10,14 +10,40 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-29T23:21:55Z",
+   "by": "ce-halo-2",
+   "hash_read": "eda85c3e7ee4babe9f35e1fe19ef729894300117afd30ca7b59e476df9281c7a",
+   "claims": 11,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "grammar",
+     "field": "story_headline",
+     "text": "لعبة Halo: The Master Chief Collection لاعب",
+     "why": "The game name and «لاعب يحذّر» are run together with no preposition or punctuation, so the single-line sentence is broken. The fix follows the headline's construction. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "في Halo: The Master Chief Collection، لاعب"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-29T23:22:37Z",
+   "by": "ce-halo-3",
+   "hash_read": "13c5ece95d81c872f1474161d4fba12039c749a3d42bfdebb3ca05a9bde2a166",
+   "claims": 10,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
+ "event": "other",
  "approval": {
-  "id": "ce-1e90b94aee30",
-  "hash": "1e90b94aee30799514ce9d4ef655eb5a51e2d9593bbe296764c81f219a50edf7",
-  "at": "2026-12-29T13:13:33Z",
-  "by": "ad83683a68430cf8f",
-  "round": 1
- },
- "event": "other"
+  "id": "ce-13c5ece95d81",
+  "hash": "13c5ece95d81c872f1474161d4fba12039c749a3d42bfdebb3ca05a9bde2a166",
+  "at": "2026-12-29T23:22:37Z",
+  "by": "ce-halo-3",
+  "round": 3
+ }
 }
