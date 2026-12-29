@@ -19508,18 +19508,40 @@
   "forms": {
    "quick": {
     "slot": "2026-12-29T07:20:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-29T07:20:00+04:00 (was: building)",
-  "since": "2026-12-29T03:12:59Z",
+  "note": "quick live 2026-12-29T03:20:02Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-29T03:20:02Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-29T03:20:02Z",
+  "quick_at": "2026-12-29T03:20:02Z",
+  "since": "2026-12-29T03:20:02Z",
   "slot": "2026-12-29T07:20:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-29-rockstar-lawsuit-boobie-ike-likeness": {
   "commission": "quick",
-  "since": "2026-12-29T03:09:51Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-29T07:50:00+04:00",
+    "state": "scheduled"
+   },
+   "story": {
+    "slot": "2026-12-29T07:50:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "story scheduled for 2026-12-29T07:50:00+04:00",
+  "since": "2026-12-29T03:43:13Z",
+  "slot": "2026-12-29T07:50:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-29-subnautica-2-explainer": {
   "forms": {
