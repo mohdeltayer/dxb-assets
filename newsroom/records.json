@@ -20012,8 +20012,16 @@
  },
  "2026-12-29-gta-vi-65-million-alinea-estimate": {
   "commission": "reel",
-  "since": "2026-12-29T20:10:41Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-30T01:00:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-30T01:00:00+04:00 (was: building)",
+  "since": "2026-12-29T20:45:00Z",
+  "slot": "2026-12-30T01:00:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-29-gunvolt-luminous-avenger-ix3-second-half-2027": {
   "commission": "quick",
@@ -20337,13 +20345,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-30T00:40:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-30T00:40:00+04:00 (was: building)",
-  "since": "2026-12-29T20:15:00Z",
+  "note": "quick live 2026-12-29T20:40:10Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-29T20:40:10Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-29T20:40:10Z",
+  "quick_at": "2026-12-29T20:40:10Z",
+  "since": "2026-12-29T20:40:10Z",
   "slot": "2026-12-30T00:40:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-29-rockstar-lawsuit-boobie-ike-likeness": {
   "commission": "quick",
