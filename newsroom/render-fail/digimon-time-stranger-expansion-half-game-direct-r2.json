@@ -1,0 +1,36 @@
+{
+ "job": "digimon-time-stranger-expansion-half-game-direct-r2",
+ "at": "2026-12-29T20:34:38Z",
+ "run": "52607914520",
+ "verdict": "fail",
+ "findings": [
+  {
+   "check": "render",
+   "detail": "text check: 3 problems"
+  },
+  {
+   "where": "line 5",
+   "rule": "glued",
+   "text": "على PS5 وXbox Series X|S وSwitch",
+   "fix": "'وX' flips on screen: put a space after the prefix or a word between («و PS5», «ولجهاز PS5», «لجهاز Switch 2»)",
+   "check": "text"
+  },
+  {
+   "where": "line 5",
+   "rule": "glued",
+   "text": "وSwitch 2 والحاسوب.",
+   "fix": "'وS' flips on screen: put a space after the prefix or a word between («و PS5», «ولجهاز PS5», «لجهاز Switch 2»)",
+   "check": "text"
+  },
+  {
+   "where": "line 5",
+   "rule": "font_check",
+   "text": "",
+   "fix": "",
+   "detail": "story line glues an Arabic prefix to a Latin word ('وX'), which flips on screen; reword with a space («لجهاز Switch 2», «و Zelda» or «وسلسلة Zelda»): على PS5 وXbox Series X|S وSwitch",
+   "check": "text"
+  }
+ ],
+ "quick_only": false,
+ "reason": "text check: 3 problems; glued; story line glues an Arabic prefix to a Latin word ('وX'), which flips on screen; reword with a space («لجهاز Switch 2», «و Zelda» or «وسلسلة Zelda»): على PS5 وXbox Series X|S وSwitch"
+}
