@@ -1,0 +1,383 @@
+{
+ "name": "the-awakener-battle-tendency-ps5-direct",
+ "out": "cards/2026-12/the-awakener-battle-tendency-ps5-direct-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "inside the file",
+   "detail": "shot 4: 8.0 -> 7.9 s (file 12.60 s)"
+  },
+  {
+   "stage": "look",
+   "detail": "theme spectacle would be the third in a row (schedule-i-v049-visuals-direct-reel.mp4, phoenix-wright-street-fighter-6-direct); pick the next nearest to the game's palette from cold, stylized, playful, emerald, gold (no three in a row, 9 Nov 2026); rendering with theme stylized, the one rested longest"
+  },
+  {
+   "stage": "pace",
+   "detail": "pace: nothing changes for 5.6 s at 0.0, 4.6 s at 12.4 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
+  },
+  {
+   "stage": "lifeless",
+   "detail": "lifeless score 49.8 (still_share 0.289, longest still 5.6 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
+  }
+ ],
+ "ladder": [],
+ "job_to_pass_min": 5.3,
+ "at": "2026-12-29T07:37:11Z",
+ "findings": [],
+ "notes": [
+  "length 17.0 s before the end card (target 12 to 20 s)",
+  "pace: nothing changes for 5.6 s at 0.0, 4.6 s at 12.4 (change every 4 s)",
+  "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
+  "render_job: lifeless: {\"score\": 49.8, \"still_share\": 0.289, \"longest_still\": 5.6, \"cuts_per_10s\": 0.52, \"held_under_text\": 0.103, \"secs\": 19.4, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}"
+ ],
+ "autofixed": [
+  {
+   "where": "shot 2",
+   "rule": "shot_timing",
+   "what": "trimmed to 2.39 s, the clean part before the scene cut at 5.03 s",
+   "before": [
+    "awakener-clip2.mp4",
+    2.6,
+    2.6,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   "after": [
+    "awakener-clip2.mp4",
+    2.6,
+    2.39,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ]
+  },
+  {
+   "where": "shot 1",
+   "rule": "fill",
+   "what": "lengthened 2.60 to 2.81 s to keep the time shot 2 gave up",
+   "before": 2.6,
+   "after": 2.81
+  }
+ ],
+ "job_sha": "6388ae1017b2b28e7810324dd03aee0b69eb3b45",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 2.13,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": 1.78,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/the-awakener-battle-tendency-ps5-direct-look-1.jpg",
+  "cards/2026-12/the-awakener-battle-tendency-ps5-direct-look-2.jpg",
+  "cards/2026-12/the-awakener-battle-tendency-ps5-direct-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:rec_calm (cut gameplay stretches from the Steam trailer; our bed)",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "pass",
+   "what": ""
+  }
+ },
+ "job_path": "jobs/done/the-awakener-battle-tendency-ps5-direct.json",
+ "stage_minutes": {
+  "queue": 0.02,
+  "setup": 0.12,
+  "fetch": 0.05,
+  "shots": 0.39,
+  "checks": 0.8,
+  "render": 2.37,
+  "after": 0.4,
+  "job": 4.02
+ },
+ "job_after_autofix": {
+  "story_class": "news",
+  "built_by": "production-2",
+  "render_lane": "server",
+  "theme": "spectacle",
+  "style": "lines",
+  "template": "trailer",
+  "skin": "house",
+  "cut": false,
+  "track": "bed",
+  "layout": "showcase",
+  "showcase_bg": "blur",
+  "showcase_fit": "full",
+  "showcase_rows": 3,
+  "head_size": 76,
+  "story_blocks": true,
+  "kind_news": "release",
+  "name": "the-awakener-battle-tendency-ps5-direct",
+  "story": "2026-12-28-the-awakener-battle-tendency-ps5",
+  "out": "cards/2026-12/the-awakener-battle-tendency-ps5-direct-reel-v1.mp4",
+  "spoken": "تجمع لعبة الأكشن وتقمّص الأدوار بين جمع الغنائم وقتال حشود الوحوش. وقد طرحها استوديو Taner Games على متجر PlayStation. وصدرت على PC عبر Steam يوم 5 مايو.",
+  "headline": "لعبة The Awakener\nتصل إلى PS5",
+  "label": "متوفر الآن",
+  "chip": "متوفر الآن",
+  "certainty": "reported",
+  "game": "The Awakener: Battle Tendency",
+  "game_short": "The Awakener",
+  "genre": [
+   "action",
+   "rpg"
+  ],
+  "texts": {
+   "instagram": "متوفر الآن: لعبة The Awakener: Battle Tendency على PS5\n\nطرح استوديو Taner Games لعبة الأكشن وتقمّص الأدوار على متجر PlayStation، بحسب Gematsu. وتجمع بين قتال الحشود وجمع الغنائم، وصدرت على PC عبر Steam يوم 5 مايو. اللقطات من عرض اللعبة على Steam.\n\nالمصدر: موقع Gematsu\n\n#ألعاب #أخبار_الألعاب #TheAwakener #PS5",
+   "x": "متوفر الآن: هل تحبون قتال الحشود وجمع الغنائم؟ لعبة The Awakener: Battle Tendency تصل إلى PS5، بحسب Gematsu.",
+   "threads": "متوفر الآن: هل تحبون قتال الحشود وجمع الغنائم؟ لعبة The Awakener: Battle Tendency تصل إلى PS5، بحسب Gematsu.\n\nالمصدر: موقع Gematsu",
+   "reel_x": "متوفر الآن: هل تحبون قتال الحشود وجمع الغنائم؟ لعبة The Awakener: Battle Tendency تصل إلى PS5، بحسب Gematsu.",
+   "reel_threads": "متوفر الآن: هل تحبون قتال الحشود وجمع الغنائم؟ لعبة The Awakener: Battle Tendency تصل إلى PS5، بحسب Gematsu.\n\nالمصدر: موقع Gematsu"
+  },
+  "source": "المصدر: موقع Gematsu",
+  "date": "2026-12-29",
+  "game_footage": false,
+  "bed_reason": "cut gameplay stretches from the Steam trailer; our bed",
+  "hook": "متاحة على PS5\nلعبة The Awakener",
+  "hook_short": "متاحة على PS5\nلعبة The Awakener",
+  "opener_hook": "متاحة على PS5\nلعبة The Awakener",
+  "hook_first": {
+   "block": "الآن على PS5",
+   "line": "لعبة The Awakener"
+  },
+  "opener": {
+   "auto": true,
+   "cover_fixed": true,
+   "cover_at": [
+    [
+     "awakener-cover.jpg",
+     0
+    ]
+   ]
+  },
+  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+  "footage": [
+   {
+    "file": "awakener-clip2.mp4",
+    "repo": "live/2026-12-29/awakener-clip2.mp4",
+    "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/f4fdbe1b4bb70fdd5eff06f11dc9e40f4417c741/live/2026-12-29/awakener-clip2.mp4",
+    "seconds": 12.6,
+    "start": 0,
+    "own_trailer": true,
+    "exact_game_ok": true,
+    "game": "The Awakener: Battle Tendency",
+    "note": "gameplay stretches from the official Steam 2.0 trailer, no text or blood stretches"
+   },
+   {
+    "file": "awakener-cover.jpg",
+    "repo": "live/2026-12-29/awakener-cover.jpg",
+    "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/a7f9e0b7ea090bb51b403d9fc579f6e17c5c2a23/live/2026-12-29/awakener-cover.jpg",
+    "kind": "keyart",
+    "subject": true,
+    "exact_game_ok": true,
+    "game": "The Awakener: Battle Tendency",
+    "note": "the developer's own Steam library capsule"
+   }
+  ],
+  "shots": [
+   [
+    "awakener-cover.jpg",
+    0,
+    3.0,
+    0.5
+   ],
+   [
+    "awakener-clip2.mp4",
+    0.0,
+    2.81,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "awakener-clip2.mp4",
+    2.6,
+    2.39,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "awakener-clip2.mp4",
+    5.2,
+    2.8,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "awakener-clip2.mp4",
+    8.0,
+    4.6,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ]
+  ],
+  "lines": [
+   [
+    0,
+    3,
+    [
+     [
+      "تجمع لعبة الأكشن وتقمّص الأدوار بين جمع\nالغنائم وقتال حشود الوحوش. وقد طرحها\nاستوديو Taner Games على متجر PlayStation.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ],
+   [
+    4,
+    4,
+    [
+     [
+      "وصدرت على PC عبر Steam يوم 5 مايو.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    0,
+    "المصدر: موقع Gematsu",
+    {
+     "size": 40,
+     "band": true
+    }
+   ],
+   [
+    1,
+    4,
+    "المصدر: موقع Gematsu · اللقطات من Taner Games",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ],
+  "reel_check": {
+   "source read and first report noted": "yes: Gematsu 28 Dec, developer announcement",
+   "not already posted (ledger find)": "yes: quick post only, no Reel in Buffer",
+   "angle before lines": "a PC hack-and-slash is now on PS5",
+   "story type items (out now)": "platform PS5, no UAE price read, one line on what it is",
+   "footage official": "yes: developer's Steam trailer and capsule",
+   "subject named before any pronoun": "yes",
+   "hook": "the PS5 release, with the game's own art",
+   "within 24 hours of first report": "yes: 28 Dec 14:27 UTC",
+   "text on screen": "full sentences"
+  },
+  "decision_log": [
+   {
+    "new": "the PS5 release"
+   },
+   {
+    "beat": "cover",
+    "shot": "the developer's library capsule, whole",
+    "why": "face fully lit, names the game"
+   },
+   {
+    "beat": "body",
+    "shot": "combat stretches from the Steam trailer",
+    "why": "shows what the game is; blood stretches left out"
+   }
+  ],
+  "subject_person": null,
+  "angle": {
+   "why_now": "Taner Games announced the PlayStation 5 release on 28 December, months after PC",
+   "what_it_means_here": "Players with a PS5 can now get this hack and slash from the PlayStation Store"
+  },
+  "text_fit": {
+   "fitted": true,
+   "result": "fixed"
+  },
+  "stations": {
+   "text_fit": {
+    "result": "fixed",
+    "at": "2026-12-29T07:33:01Z",
+    "what": "lines 1-3: reading time: two whole clauses share one line"
+   },
+   "sound": {
+    "result": "pass",
+    "at": "2026-12-29T07:33:03Z"
+   },
+   "assets": {
+    "result": "pass",
+    "at": "2026-12-29T07:33:03Z"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "fixed",
+    "at": "2026-12-29T07:33:01Z",
+    "what": "lines 1-3: reading time: two whole clauses share one line",
+    "station": "text_fit"
+   },
+   {
+    "result": "pass",
+    "at": "2026-12-29T07:33:03Z",
+    "station": "sound"
+   },
+   {
+    "result": "pass",
+    "at": "2026-12-29T07:33:03Z",
+    "station": "assets"
+   }
+  ],
+  "jingle": "rec_calm",
+  "sound": "rec_calm",
+  "sound_station": [
+   {
+    "result": "pass",
+    "what": ""
+   }
+  ],
+  "max_zoom": 2.0,
+  "freshness": {
+   "assets": [
+    {
+     "file": "awakener-clip2.mp4",
+     "kind": "video",
+     "date": null,
+     "how": "unknown"
+    },
+    {
+     "file": "awakener-cover.jpg",
+     "kind": "keyart",
+     "date": null,
+     "how": "unknown"
+    }
+   ],
+   "latest_release": null,
+   "actions": [],
+   "secs": 0.8
+  }
+ }
+}

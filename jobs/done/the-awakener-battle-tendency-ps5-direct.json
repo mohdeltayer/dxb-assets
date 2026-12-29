@@ -91,7 +91,7 @@
   [
    "awakener-clip2.mp4",
    0.0,
-   2.6,
+   2.81,
    [
     [
      0.0,
@@ -102,7 +102,7 @@
   [
    "awakener-clip2.mp4",
    2.6,
-   2.6,
+   2.39,
    [
     [
      0.0,
@@ -136,30 +136,18 @@
  "lines": [
   [
    0,
-   1,
-   [
-    [
-     "تجمع لعبة الأكشن وتقمّص الأدوار\nبين جمع الغنائم وقتال حشود الوحوش.",
-     {
-      "size": 40
-     }
-    ]
-   ]
-  ],
-  [
-   2,
-   2,
-   [
-    [
-     "وقد طرحها استوديو Taner Games\nعلى متجر PlayStation.",
-     {
-      "size": 40
-     }
-    ]
-   ]
-  ],
-  [
    3,
+   [
+    [
+     "تجمع لعبة الأكشن وتقمّص الأدوار بين جمع\nالغنائم وقتال حشود الوحوش. وقد طرحها\nاستوديو Taner Games على متجر PlayStation.",
+     {
+      "size": 40
+     }
+    ]
+   ]
+  ],
+  [
+   4,
    4,
    [
     [
@@ -221,5 +209,70 @@
  "angle": {
   "why_now": "Taner Games announced the PlayStation 5 release on 28 December, months after PC",
   "what_it_means_here": "Players with a PS5 can now get this hack and slash from the PlayStation Store"
+ },
+ "text_fit": {
+  "fitted": true,
+  "result": "fixed"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fixed",
+   "at": "2026-12-29T07:33:01Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-29T07:33:03Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-29T07:33:03Z"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fixed",
+   "at": "2026-12-29T07:33:01Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-29T07:33:03Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-29T07:33:03Z",
+   "station": "assets"
+  }
+ ],
+ "jingle": "rec_calm",
+ "sound": "rec_calm",
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "max_zoom": 2.0,
+ "freshness": {
+  "assets": [
+   {
+    "file": "awakener-clip2.mp4",
+    "kind": "video",
+    "date": null,
+    "how": "unknown"
+   },
+   {
+    "file": "awakener-cover.jpg",
+    "kind": "keyart",
+    "date": null,
+    "how": "unknown"
+   }
+  ],
+  "latest_release": null,
+  "actions": [],
+  "secs": 0.8
  }
 }
