@@ -1,0 +1,40 @@
+{
+ "story": "2026-12-29-send-more-squires-demo",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-29T09:11:25Z",
+   "by": "p2q-copy-0907a",
+   "hash_read": "18957c85ccac404fb12709f3b852b89cfc2a5913fe97903f38e61b1fd6a17f4b",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "grammar",
+     "field": "story_headline",
+     "text": "لعبة Send More Squires ديمو على Steam",
+     "why": "Nothing links «لعبة …» to «ديمو», so it reads as \"the game is a demo on Steam\" or as a broken sentence. It needs an idafa. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "ديمو لعبة Send More Squires على Steam"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-29T09:11:25Z",
+   "by": "p2q-copy-0907b",
+   "hash_read": "18957c85ccac404fb12709f3b852b89cfc2a5913fe97903f38e61b1fd6a17f4b",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-18957c85ccac",
+  "hash": "18957c85ccac404fb12709f3b852b89cfc2a5913fe97903f38e61b1fd6a17f4b",
+  "at": "2026-12-29T09:11:25Z",
+  "by": "p2q-copy-0907b",
+  "round": 2
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "story": "2026-12-29-americana-dead-years-demo",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-29T09:11:25Z",
+   "by": "p2q-copy-0907a",
+   "hash_read": "9c70615c0fbca841a4a6ecf0b1018cc0472c2d5650ebec580d74d4c331e6404a",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "grammar",
+     "field": "story_headline",
+     "text": "لعبة Americana: The Dead Years ديمو على Steam",
+     "why": "Nothing links «لعبة …» to «ديمو», so it reads as \"the game is a demo on Steam\" or as a broken sentence. It needs an idafa. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "ديمو لعبة Americana: The Dead Years على Steam"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-29T09:11:25Z",
+   "by": "p2q-copy-0907b",
+   "hash_read": "9c70615c0fbca841a4a6ecf0b1018cc0472c2d5650ebec580d74d4c331e6404a",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "interview",
+ "approval": {
+  "id": "ce-9c70615c0fbc",
+  "hash": "9c70615c0fbca841a4a6ecf0b1018cc0472c2d5650ebec580d74d4c331e6404a",
+  "at": "2026-12-29T09:11:25Z",
+  "by": "p2q-copy-0907b",
+  "round": 2
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "story": "2026-12-29-jiaohun-steam-demo",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-29T09:11:25Z",
+   "by": "p2q-copy-0907a",
+   "hash_read": "553e9877bb717b274dc0ba7c785e71e82b5a025d6a888340db455b495e059404",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "grammar",
+     "field": "post_x",
+     "text": "وتحقّقون فيه بأسرار",
+     "why": "«حقّق» meaning \"to investigate\" takes «في», not «بـ». (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "وفيه تحقّقون في أسرار"
+    },
+    {
+     "kind": "grammar",
+     "field": "post_threads",
+     "text": "وتحقّقون فيه بأسرار",
+     "why": "«حقّق» meaning \"to investigate\" takes «في», not «بـ». (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "وفيه تحقّقون في أسرار"
+    },
+    {
+     "kind": "grammar",
+     "field": "post_quick_x",
+     "text": "وتحقّقون فيه بأسرار",
+     "why": "«حقّق» meaning \"to investigate\" takes «في», not «بـ». (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "وفيه تحقّقون في أسرار"
+    },
+    {
+     "kind": "grammar",
+     "field": "post_quick_threads",
+     "text": "وتحقّقون فيه بأسرار",
+     "why": "«حقّق» meaning \"to investigate\" takes «في», not «بـ». (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "وفيه تحقّقون في أسرار"
+    },
+    {
+     "kind": "grammar",
+     "field": "story_headline",
+     "text": "لعبة JIAOHUN ديمو على Steam",
+     "why": "Nothing links «لعبة …» to «ديمو», so it reads as \"the game is a demo on Steam\" or as a broken sentence. It needs an idafa. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "ديمو لعبة JIAOHUN على Steam"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-29T09:11:25Z",
+   "by": "p2q-copy-0907b",
+   "hash_read": "553e9877bb717b274dc0ba7c785e71e82b5a025d6a888340db455b495e059404",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-553e9877bb71",
+  "hash": "553e9877bb717b274dc0ba7c785e71e82b5a025d6a888340db455b495e059404",
+  "at": "2026-12-29T09:11:25Z",
+  "by": "p2q-copy-0907b",
+  "round": 2
+ }
+}
