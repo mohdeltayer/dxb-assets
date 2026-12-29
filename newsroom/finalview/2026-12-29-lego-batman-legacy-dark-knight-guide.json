@@ -1,0 +1,38 @@
+{
+ "story": "2026-12-29-lego-batman-legacy-dark-knight-guide",
+ "state": "sent_back",
+ "rounds": [
+  {
+   "at": "2026-12-29T13:37:00Z",
+   "by": "ad768e751506d1c28",
+   "file": "cards/2026-12/lego-batman-dark-knight-explainer-direct-reel-v4.mp4",
+   "sha": "8ef224911ee5ef24f6ce2dcc2a26284d27459d2f927cf5962e38f0accd6bb581",
+   "cap_hash": "b1e415e89ce2f2b7e28dedd1fe9481fcf143d82f4706b3df37f461d2aef23630",
+   "believes": [
+    "This is a guide (compiled piece) about the game LEGO Batman: Legacy of the Dark Knight.",
+    "The game has Arabic text (interface and subtitles) but no Arabic voices.",
+    "The story starts with Bruce Wayne's beginnings and training with the League of Shadows, then he becomes Gotham City's hero.",
+    "The game was released on 22 May 2026 and was developed by TT Games."
+   ],
+   "faults": [
+    {
+     "kind": "cover_not_full",
+     "where": "cover",
+     "text": "headline crosses the picture edge at 0.9 s",
+     "why": "the cover must be one picture full screen (cover_one_pattern): the cover station rebuilds it; the viewer cannot clear this (not cleared by the viewer)",
+     "owner": "cover"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "attribution",
+     "severity": "minor",
+     "where": "frame 3.0s-20.5s",
+     "text": "المصدر: Steam · اللقطات من عرض الإطلاق",
+     "why": "The source text does not state that the footage comes from the launch trailer. The footage itself shows the right game."
+    }
+   ],
+   "result": "sent_back"
+  }
+ ]
+}
