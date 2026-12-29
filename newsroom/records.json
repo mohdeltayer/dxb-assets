@@ -19623,13 +19623,33 @@
   "forms": {
    "quick": {
     "slot": "2026-12-29T19:28:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
+   },
+   "story": {
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-29T19:28:00+04:00 (was: building)",
-  "since": "2026-12-29T15:17:58Z",
+  "note": "quick live 2026-12-29T15:28:03Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-29T15:28:03Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2026-12-29T15:29:08Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-29T15:28:03Z",
+  "quick_at": "2026-12-29T15:28:03Z",
+  "since": "2026-12-29T15:28:03Z",
   "slot": "2026-12-29T19:28:00+04:00",
-  "state": "scheduled"
+  "state": "published",
+  "story_at": "2026-12-29T15:29:08Z"
  },
  "2026-12-29-clair-obscur-switch-2-leak-natethehate": {
   "commission": "reel",
@@ -19746,13 +19766,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-29T19:42:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-29T19:42:00+04:00 (was: building)",
-  "since": "2026-12-29T15:17:59Z",
+  "note": "quick live 2026-12-29T15:42:04Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-29T15:42:04Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-29T15:42:04Z",
+  "quick_at": "2026-12-29T15:42:04Z",
+  "since": "2026-12-29T15:42:04Z",
   "slot": "2026-12-29T19:42:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-29-ff7-nojima-villains-real-world": {
   "commission": "reel",
@@ -19912,8 +19942,16 @@
  },
  "2026-12-29-impossible-race-uae-studio-march-2027": {
   "commission": "quick",
-  "since": "2026-12-29T15:13:39Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-29T19:56:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-29T19:56:00+04:00 (was: building)",
+  "since": "2026-12-29T15:45:43Z",
+  "slot": "2026-12-29T19:56:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-29-ivalice-chronicles-maehiro-2027-content": {
   "commission": "quick",
