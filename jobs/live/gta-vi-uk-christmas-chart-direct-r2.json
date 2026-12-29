@@ -164,34 +164,10 @@
  "lines": [
   [
    0,
-   1,
-   [
-    [
-     "لم يتغير صاحبا المركزين الأولين\nعن الأسبوع السابق.",
-     {
-      "size": 40
-     }
-    ]
-   ]
-  ],
-  [
-   2,
-   2,
-   [
-    [
-     "وتأتي بعد GTA VI مباشرةً\nلعبة EA Sports FC 27.",
-     {
-      "size": 40
-     }
-    ]
-   ]
-  ],
-  [
    3,
-   4,
    [
     [
-     "وحلّت ثالثةً لعبة Switch Sports Resort،",
+     "لم يتغير صاحبا المركزين الأولين عن الأسبوع السابق.\nوتأتي بعد GTA VI مباشرةً لعبة EA Sports FC 27.",
      {
       "size": 40
      }
@@ -199,11 +175,11 @@
    ]
   ],
   [
-   5,
+   4,
    6,
    [
     [
-     "وجاءت لعبة Ocarina of Time\nفي المركز الرابع.",
+     "وحلّت ثالثةً لعبة Switch Sports Resort،\nوجاءت لعبة Ocarina of Time في المركز الرابع.",
      {
       "size": 40
      }
@@ -223,5 +199,24 @@
   "names match names-ar": "yes",
   "picture matches the lines": "yes",
   "no graphic content in any shot": "yes: same trailer stretches passed in an earlier Reel"
- }
+ },
+ "text_fit": {
+  "fitted": true,
+  "result": "fixed"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fixed",
+   "at": "2026-12-29T14:28:02Z",
+   "what": "lines 1-4: reading time: two whole clauses share one line; lines 1-4: reading time: a line is still short of its shots; the render lengthens the shot under it"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fixed",
+   "at": "2026-12-29T14:28:02Z",
+   "what": "lines 1-4: reading time: two whole clauses share one line; lines 1-4: reading time: a line is still short of its shots; the render lengthens the shot under it",
+   "station": "text_fit"
+  }
+ ]
 }
