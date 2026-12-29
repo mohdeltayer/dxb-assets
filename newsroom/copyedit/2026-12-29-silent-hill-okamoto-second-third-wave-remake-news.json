@@ -10,14 +10,74 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-29T23:26:39Z",
+   "by": "ce-sh-1",
+   "hash_read": "b23423b4a69e5d3295047e4bbd9f2617a9895916f2215f93f7f32412f7f89f8a",
+   "claims": 7,
+   "mechanical_fixed": [
+    {
+     "field": "opener_hook",
+     "from": "إعادة Silent Hill",
+     "to": "إعادة صنع Silent Hill"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "attribution",
+     "field": "line2",
+     "text": "وتريد الشركة",
+     "why": "«الشركة» comes right after the sentence about استوديو Bloober Team, so a reader or listener can take it that Bloober Team wants the second and third waves. In the source it is Konami. Name Konami here.",
+     "fix": ""
+    },
+    {
+     "kind": "attribution",
+     "field": "spoken",
+     "text": "وتريد الشركة",
+     "why": "«الشركة» comes right after the sentence about استوديو Bloober Team, so a reader or listener can take it that Bloober Team wants the second and third waves. In the source it is Konami. Name Konami here.",
+     "fix": ""
+    },
+    {
+     "kind": "grammar",
+     "field": "hook",
+     "text": "إعادة Silent Hill",
+     "why": "«إعادة» alone does not mean a remake (it reads as repeating or bringing back the game). The house wording used elsewhere in this story is «إعادة صنع». (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "إعادة صنع Silent Hill"
+    },
+    {
+     "kind": "grammar",
+     "field": "hook_short",
+     "text": "إعادة Silent Hill",
+     "why": "«إعادة» alone does not mean a remake (it reads as repeating or bringing back the game). The house wording used elsewhere in this story is «إعادة صنع». (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "إعادة صنع Silent Hill"
+    },
+    {
+     "kind": "grammar",
+     "field": "hook_first_block",
+     "text": "إعادة Silent Hill",
+     "why": "«إعادة» alone does not mean a remake (it reads as repeating or bringing back the game). The house wording used elsewhere in this story is «إعادة صنع». (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "إعادة صنع Silent Hill"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-29T23:27:25Z",
+   "by": "ce-sh-2",
+   "hash_read": "c86a44b1c63a1b9b806e77b39089566bf992b101774143065c0aec63657a37dc",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
+ "event": "other",
  "approval": {
-  "id": "ce-6a97fc6d0723",
-  "hash": "6a97fc6d0723505825d38f6a4cd5a1b3ed1e763efd624b7a1950fa1017575384",
-  "at": "2026-12-29T21:12:37Z",
-  "by": "sonnet-reader-silent",
-  "round": 1
- },
- "event": "other"
+  "id": "ce-c86a44b1c63a",
+  "hash": "c86a44b1c63a1b9b806e77b39089566bf992b101774143065c0aec63657a37dc",
+  "at": "2026-12-29T23:27:25Z",
+  "by": "ce-sh-2",
+  "round": 3
+ }
 }
