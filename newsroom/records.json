@@ -19633,7 +19633,8 @@
    },
    "reel": {
     "slot": "2026-12-29T14:10:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": "2026-12-29T12:50:00Z",
@@ -19652,10 +19653,16 @@
     "kind": "story",
     "published_at": "2026-12-29T12:50:11Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-29T14:10:00Z",
+    "via": "buffer"
    }
   ],
   "published_at": "2026-12-29T12:50:05Z",
   "quick_at": "2026-12-29T12:50:05Z",
+  "reel_at": "2026-12-29T14:10:00Z",
   "since": "2026-12-29T12:50:05Z",
   "slot": "2026-12-29T12:50:00Z",
   "state": "published",
@@ -19702,22 +19709,29 @@
    },
    "reel": {
     "slot": "2026-12-29T13:05:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-29T13:05:00Z (was: quick_out)",
+  "note": "reel live 2026-12-29T13:05:00Z (was: scheduled)",
   "published": [
    {
     "kind": "quick",
     "published_at": "2026-12-29T12:10:00Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-29T13:05:00Z",
+    "via": "buffer"
    }
   ],
   "published_at": "2026-12-29T12:10:00Z",
   "quick_at": "2026-12-29T12:10:00Z",
-  "since": "2026-12-29T12:45:55Z",
+  "reel_at": "2026-12-29T13:05:00Z",
+  "since": "2026-12-29T13:05:00Z",
   "slot": "2026-12-29T13:05:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-29-ff7-nojima-villains-real-world": {
   "commission": "reel",
