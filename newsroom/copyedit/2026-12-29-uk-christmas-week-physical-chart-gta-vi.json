@@ -1,6 +1,6 @@
 {
  "story": "2026-12-29-uk-christmas-week-physical-chart-gta-vi",
- "state": "approved",
+ "state": "held",
  "rounds": [
   {
    "at": "2026-12-29T13:13:33Z",
@@ -53,14 +53,79 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-29T14:25:51Z",
+   "by": "copy-helper-gta3",
+   "hash_read": "6b4a5e28f1df0280a81b120eeae0c6484e20e39b80588a081a89d445707b19a5",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "repeat",
+     "field": "spoken",
+     "text": "بقيت لعبة GTA VI أولى النسخ المطبوعة، وتليها لعبة EA Sports FC 27.",
+     "why": "the first line repeats the headline (لعبة GTA نسخ): it gives the next fact (who said it, what changes, what is not confirmed)"
+    },
+    {
+     "kind": "meaning",
+     "field": "hook_first_line",
+     "text": "لعبة GTA VI أولى النسخ المطبوعة",
+     "why": "Reads as 'GTA VI is the first of the printed copies', not first place in the physical sales chart. With the block it names neither sales, a chart nor Britain."
+    },
+    {
+     "kind": "meaning",
+     "field": "line1",
+     "text": "بقيت لعبة GTA VI أولى النسخ المطبوعة",
+     "why": "Says GTA VI 'remained the first of the printed copies'. The source says it stayed number one in the physical sales chart; the words for sales/chart are missing."
+    },
+    {
+     "kind": "meaning",
+     "field": "spoken",
+     "text": "بقيت لعبة GTA VI أولى النسخ المطبوعة",
+     "why": "Same fault as line1."
+    },
+    {
+     "kind": "unsupported",
+     "field": "opener_hook",
+     "text": "تتصدر GTA VI\nمبيعات بريطانيا",
+     "why": "Claims GTA VI tops UK sales overall. The source covers physical sales only."
+    },
+    {
+     "kind": "unsupported",
+     "field": "hook",
+     "text": "تتصدر GTA VI\nمبيعات بريطانيا",
+     "why": "Claims GTA VI tops UK sales overall. The source covers physical sales only."
+    },
+    {
+     "kind": "unsupported",
+     "field": "hook_short",
+     "text": "تتصدر GTA VI\nمبيعات بريطانيا",
+     "why": "Claims GTA VI tops UK sales overall. The source covers physical sales only."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-29T14:26:14Z",
+   "by": "copy-helper-gta4",
+   "hash_read": "ce471a535fdd973e6833c02aa2970e1039f4ccbb665cabe18dfda772d42ee87e",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "repeat",
+     "field": "spoken",
+     "text": "بقيت لعبة GTA VI الأولى في مبيعات النسخ المطبوعة، وتليها لعبة EA Sports FC 27.",
+     "why": "the first line repeats the headline (لعبة GTA مبيعات نسخ): it gives the next fact (who said it, what changes, what is not confirmed)"
+    }
+   ],
+   "result": "held"
   }
  ],
  "event": "other",
- "approval": {
-  "id": "ce-0cc37109aa6b",
-  "hash": "0cc37109aa6bbb998c669e0a051d963072efa9caf5ef58dcc3ca8a843b1f9d25",
-  "at": "2026-12-29T14:22:17Z",
-  "by": "copy-helper-gta",
-  "round": 3
+ "held": {
+  "at": "2026-12-29T14:26:14Z",
+  "reason": "repeat: بقيت لعبة GTA VI الأولى في مبيعات النسخ المطبوعة، وتليها لعبة EA Sports FC 27. (the first line repeats the headline (لعبة GTA مبيعات نسخ): it gives the next fact (who said it, what changes, what is not confirmed))"
  }
 }
