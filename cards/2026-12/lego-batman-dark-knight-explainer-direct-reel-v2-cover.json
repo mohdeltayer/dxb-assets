@@ -1,0 +1,23 @@
+{
+ "name": "lego-batman-dark-knight-explainer-direct-cover",
+ "old_rung": "picture",
+ "new_rung": "picture",
+ "kept": false,
+ "record": {
+  "cover_source": "hook-first (named by the job: lb-cover2.jpg)",
+  "cover_rung": "hook-first: named picture",
+  "cover_art": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/5c58434a4d99f3d2d196a5c3a6a670ed74523c5d/live/2026-12-29/lb-cover2.jpg",
+  "cover_rule4": "hook-first checks: printed text (17.8% of the tile), the text covers printed text",
+  "cover_fallback": "hook-first, best available"
+ },
+ "stations": {
+  "picture": {
+   "result": "fallback",
+   "what": "cover only: old picture, new picture; hook-first: named picture https://raw.githubusercontent.com/mohdeltayer/dxb-assets/5c58434a4d99f3d2d196a5c3a6a670ed74523c5d/live/2026-12-29/lb-cover2.jpg; printed text (17.8% of the tile), the text covers printed text"
+  },
+  "final": {
+   "result": "pass",
+   "what": "decode clean; 22.87 s (was 22.87 s, old cover 2.53 s)"
+  }
+ }
+}

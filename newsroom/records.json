@@ -19601,13 +19601,22 @@
   "forms": {
    "reel": {
     "slot": "2026-12-29T09:30:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-29T09:30:00Z (was: building)",
-  "since": "2026-12-29T08:49:58Z",
+  "note": "reel live 2026-12-29T10:40:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-29T10:46:10Z"
+   }
+  ],
+  "published_at": "2026-12-29T10:46:10Z",
+  "reel_at": "2026-12-29T10:46:10Z",
+  "since": "2026-12-29T10:40:00Z",
   "slot": "2026-12-29T09:30:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-29-digimon-time-stranger-steam-half-price": {
   "commission": "quick",
@@ -19734,6 +19743,12 @@
   "since": "2026-12-29T09:55:29Z",
   "slot": "2026-12-29T13:55:00+04:00",
   "state": "published"
+ },
+ "2026-12-29-lego-batman-legacy-dark-knight-guide": {
+  "note": "held: p2-reel 29 Dec: rendered, not scheduled: finalview code flag 'headline crosses the picture edge' is false on navy night art; needs a warm or bright cover (cover-only), owned slot Fri 1 Jan 21:00",
+  "reason": "p2-reel 29 Dec: rendered, not scheduled: finalview code flag 'headline crosses the picture edge' is false on navy night art; needs a warm or bright cover (cover-only), owned slot Fri 1 Jan 21:00",
+  "since": "2026-12-29T10:46:02Z",
+  "state": "held"
  },
  "2026-12-29-osaisen-battle-release-date": {
   "commission": "quick",
