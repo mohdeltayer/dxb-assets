@@ -96,7 +96,7 @@
   [
    "sf6-tifa.mp4",
    57.6,
-   2.2,
+   2.68,
    [
     [
      0.0,
@@ -107,7 +107,7 @@
   [
    "sf6-tifa.mp4",
    61.6,
-   2.2,
+   1.72,
    [
     [
      0.0,
@@ -117,8 +117,8 @@
   ],
   [
    "sf6-tifa.mp4",
-   65.0,
-   2.2,
+   65.64,
+   1.57,
    [
     [
      0.0,
@@ -129,7 +129,7 @@
   [
    "sf6-tifa.mp4",
    31.6,
-   2.2,
+   1.89,
    [
     [
      0.0,
@@ -140,7 +140,7 @@
   [
    "sf6-tifa.mp4",
    42.0,
-   2.2,
+   2.51,
    [
     [
      0.0,
@@ -260,6 +260,14 @@
    "result": "pass",
    "at": "2026-12-29T19:29:40Z",
    "what": "cover hook: no form fits two lines by the estimate; the cover's own font check decides"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-29T20:20:59Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-29T20:20:59Z"
   }
  },
  "stations_log": [
@@ -268,7 +276,46 @@
    "at": "2026-12-29T19:29:40Z",
    "what": "cover hook: no form fits two lines by the estimate; the cover's own font check decides",
    "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-29T20:20:59Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-29T20:20:59Z",
+   "station": "assets"
   }
  ],
- "subject_person": false
+ "subject_person": false,
+ "jingle": "rec_hard_rock",
+ "sound": "rec_hard_rock",
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "distinct_pictures": 0,
+ "max_zoom": 2.0,
+ "freshness": {
+  "assets": [
+   {
+    "file": "sf6-tifa.mp4",
+    "kind": "video",
+    "date": "2026-12-11",
+    "how": "dated url"
+   },
+   {
+    "file": "sf6-40th-cover.jpg",
+    "kind": "keyart",
+    "date": null,
+    "how": "unknown"
+   }
+  ],
+  "latest_release": null,
+  "actions": [],
+  "secs": 0.2
+ }
 }
