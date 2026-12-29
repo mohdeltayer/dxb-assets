@@ -1,6 +1,6 @@
 {
  "story": "2026-12-29-dragonsword-awakening-500k-sales.story",
- "state": "sent_back",
+ "state": "approved",
  "rounds": [
   {
    "at": "2026-12-29T11:19:42Z",
@@ -33,6 +33,37 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-29T11:24:37Z",
+   "by": "p2q-view-sds3",
+   "file": "cards/story/2026-12/2026-12-29-dragonsword-awakening-500k-sales.jpg",
+   "sha": "97a596ae291a62e93645c73750ee704f5a11ff9a9fde79f5ba627274c714b326",
+   "cap_hash": "4a3ffc1d7caeaa6f40f8c4d32a51eece631bc43bb57c062326d5dd206418efd9",
+   "believes": [
+    "The game DragonSword: Awakening has reached 500,000 copies (read as copies sold)",
+    "PS5 and Switch 2 versions are in preparation and not yet out",
+    "The information comes from the studio HOUND13 itself, so it is confirmed"
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "frame 0s",
+     "text": "تبلغ 500 ألف نسخة (same wording in the story caption)",
+     "why": "The source says 500,000 copies SOLD; the card and caption never say مباعة or مبيعات. The أرقام chip makes sales the natural reading, but 'تبلغ مبيعات ... 500 ألف نسخة' would be explicit."
+    }
+   ],
+   "result": "approved"
   }
- ]
+ ],
+ "approval": {
+  "id": "fv-97a596ae29-4a3ffc",
+  "sha": "97a596ae291a62e93645c73750ee704f5a11ff9a9fde79f5ba627274c714b326",
+  "cap_hash": "4a3ffc1d7caeaa6f40f8c4d32a51eece631bc43bb57c062326d5dd206418efd9",
+  "file": "cards/story/2026-12/2026-12-29-dragonsword-awakening-500k-sales.jpg",
+  "at": "2026-12-29T11:24:37Z",
+  "by": "p2q-view-sds3"
+ }
 }
