@@ -450839,5 +450839,198 @@
   "sound": "bed:retro (on this day piece on a 1999 game: our retro bed)",
   "footage": true,
   "upload_secs": 3.0
+ },
+ {
+  "name": "lego-batman-dark-knight-explainer-direct-reel.mp4",
+  "profile": "standard",
+  "at": "2026-12-29T10:35Z",
+  "stages": {
+   "checks": 2.8,
+   "montage": 17.8,
+   "text": 24.0,
+   "audio": 0.6,
+   "outro": 14.1
+  },
+  "total": 59.4,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-29T10:34Z",
+  "finished_at": "2026-12-29T10:35Z",
+  "render_min": 0.99,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "lb-clip.mp4",
+    "start": 0.8,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 12.15,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 1,
+    "file": "lb-clip.mp4",
+    "start": 3.2,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 12.15,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "lb-clip.mp4",
+    "start": 5.95,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 12.15,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "lb-clip.mp4",
+    "start": 7.95,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 12.15,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 4,
+    "file": "lb-clip.mp4",
+    "start": 8.21,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 12.15,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 0.56,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 1.78,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "hook-first (named by the job: lb-cover.jpg)",
+  "cover_rung": "hook-first: named picture",
+  "cover_art": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/b83e3d9325291fdfc53f7d19af45a37f1449d91e/live/2026-12-29/lb-cover.jpg",
+  "cover_rule4": "hook-first checks: whole face, dim (33), the head is cut at the top",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -19.38,
+   "input_tp": -5.25,
+   "gain_db": 4.25,
+   "target": -14.0,
+   "card_untouched_from": 20.867,
+   "result": "fixed",
+   "what": "body -19.4 LUFS, -5.2 dBTP: one gain of +4.25 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 13.3,
+   "still_share": 0.125,
+   "longest_still": 1.8,
+   "cuts_per_10s": 8.17,
+   "held_under_text": 0.014,
+   "secs": 20.8,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 2.1,
+   "shots": 149.1,
+   "checks": 44.9,
+   "render": 157.6,
+   "after": 30.6
+  },
+  "softgate": {
+   "warnings": 10,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 0,
+     "step": "frames",
+     "why": "kept: soft or blurred (3.7); too dark"
+    },
+    {
+     "kind": "picture",
+     "slot": 1,
+     "step": "frames",
+     "why": "kept: too dark"
+    },
+    {
+     "kind": "picture",
+     "slot": 2,
+     "step": "frames",
+     "why": "kept: too dark"
+    },
+    {
+     "kind": "picture",
+     "slot": 3,
+     "step": "frames",
+     "why": "kept: source text: [text] [text]; too dark"
+    },
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "frames",
+     "why": "kept: source text: [text] [text]"
+    },
+    {
+     "kind": "text",
+     "slot": "line 1",
+     "step": "a",
+     "why": "5.2 s of 6.1 s: shot 1 lengthened by 1.02 s"
+    },
+    {
+     "kind": "text",
+     "slot": "line 2",
+     "step": "a",
+     "why": "6.4 s of 8.1 s: shot 4 lengthened by 1.84 s"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 385,
+  "queue_wait_secs": 2,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 930,
+  "peak_mem_mb": 1946,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 63593,
+  "peak_disk_mb": 64939,
+  "min_disk_free_mb": 181167,
+  "setup_min": 0.12,
+  "story": "lego-batman-dark-knight-explainer-direct",
+  "job_sha": "7fda3f4be69b7c0559e84bba586ed01391b12b73",
+  "dispatches": 1,
+  "sound": "bed:rec_rock_anthem (an explainer over gameplay cut into pieces; our music)",
+  "footage": true
  }
 ]
