@@ -192,7 +192,7 @@
    1,
    [
     [
-     "يقول الممثل جورج أنتوني ريتشاردسون إن ملامحه\nوأداءه استُخدمت في Boobie Ike، بحسب TMZ.",
+     "يقول الممثل جورج أنتوني ريتشاردسون\nإن ملامحه وأداءه استُخدمت في Boobie Ike.",
      {
       "size": 40
      }
@@ -201,7 +201,7 @@
   ],
   [
    2,
-   3,
+   4,
    [
     [
      "ويرى أن ذلك يتجاوز الاتفاق الذي وقّعه\nمع استوديو Rockstar Games.",
@@ -212,11 +212,11 @@
    ]
   ],
   [
-   4,
+   5,
    7,
    [
     [
-     "وتنسب قائمة العاملين الرسمية الدور\nإلى الممثل مايك فوربس (Mike Forbs).",
+     "وتنسب قائمة العاملين الرسمية الدور\nإلى الممثل Mike Forbs.",
      {
       "size": 40
      }
@@ -230,8 +230,8 @@
  "stations": {
   "text_fit": {
    "result": "fixed",
-   "at": "2026-12-29T03:22:06Z",
-   "what": "lines 1-4: reading time: two whole clauses share one line; lines 1-4: reading time: source «TMZ» moved to the credit line; lines 1-4: reading time: a line is still short of its shots; the render lengthens the shot under it; lines 1-4: sourc"
+   "at": "2026-12-29T03:24:17Z",
+   "what": "lines 1-3: reading time: source «TMZ» moved to the credit line; lines 1-3: source «TMZ»: already in the credit"
   }
  },
  "stations_log": [
@@ -240,10 +240,20 @@
    "at": "2026-12-29T03:22:06Z",
    "what": "lines 1-4: reading time: two whole clauses share one line; lines 1-4: reading time: source «TMZ» moved to the credit line; lines 1-4: reading time: a line is still short of its shots; the render lengthens the shot under it; lines 1-4: sourc",
    "station": "text_fit"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-29T03:24:17Z",
+   "what": "lines 1-3: reading time: source «TMZ» moved to the credit line; lines 1-3: source «TMZ»: already in the credit",
+   "station": "text_fit"
   }
  ],
  "names_to_review": [
   "Mike Forbs"
  ],
- "hook_short": "دعوى على Rockstar\nبسبب GTA VI"
+ "hook_short": "دعوى على Rockstar\nبسبب GTA VI",
+ "text_fit": {
+  "fitted": true,
+  "result": "fixed"
+ }
 }
