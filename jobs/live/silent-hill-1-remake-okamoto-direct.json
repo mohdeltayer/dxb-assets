@@ -46,7 +46,7 @@
    }
   ]
  ],
- "spoken": "يقول منتج السلسلة موتوي أوكاموتو إن كونامي تعمل على أخبار عن إعادة الصنع دون تحديد موعد. ويتولى استوديو Bloober Team تطوير إعادة صنع الجزء الأول. وتريد كونامي موجة ثانية وثالثة من ألعاب Silent Hill.",
+ "spoken": "يقول المنتج أوكاموتو إن كونامي تعمل على أخبار عن إعادة الصنع. وتريد كونامي موجة ثانية وثالثة من ألعاب Silent Hill.",
  "opener": {
   "auto": true,
   "cover_fixed": true,
@@ -136,7 +136,7 @@
    2,
    [
     [
-     "يقول منتج السلسلة موتوي أوكاموتو\nإن كونامي تعمل على أخبار\nعن إعادة الصنع دون تحديد موعد.",
+     "يقول المنتج أوكاموتو إن كونامي\nتعمل على أخبار عن إعادة الصنع.",
      {
       "size": 40
      }
@@ -148,7 +148,7 @@
    5,
    [
     [
-     "ويتولى استوديو Bloober Team تطوير\nإعادة صنع الجزء الأول. وتريد كونامي موجة\nثانية وثالثة من ألعاب Silent Hill.",
+     "وتريد كونامي موجة ثانية وثالثة\nمن ألعاب Silent Hill.",
      {
       "size": 40
      }
@@ -157,8 +157,8 @@
   ]
  ],
  "hook_first": {
-  "block": "لعبة Silent Hill",
-  "line": "إعادة صنع الأولى"
+  "block": "إعادة صنع Silent Hill",
+  "line": "أخبار دون موعد"
  },
  "decision_log": {
   "new": "the producer's word that Konami is working towards more news on the Silent Hill 1 remake",
@@ -187,20 +187,18 @@
  "out": "cards/2026-12/silent-hill-1-remake-okamoto-direct-reel.mp4",
  "text_fit": {
   "fitted": true,
-  "result": "fixed"
+  "result": "pass"
  },
  "stations": {
   "text_fit": {
-   "result": "fixed",
-   "at": "2026-12-29T23:26:39Z",
-   "what": "lines 1-3: re-broken at whole clauses; lines 1-3: a long clause re-broken at a phrase boundary; lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the"
+   "result": "pass",
+   "at": "2026-12-29T23:41:25Z"
   }
  },
  "stations_log": [
   {
-   "result": "fixed",
-   "at": "2026-12-29T23:26:39Z",
-   "what": "lines 1-3: re-broken at whole clauses; lines 1-3: a long clause re-broken at a phrase boundary; lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the",
+   "result": "pass",
+   "at": "2026-12-29T23:41:25Z",
    "station": "text_fit"
   }
  ]
