@@ -1,0 +1,93 @@
+{
+ "name": "subnautica-2-explainer-direct",
+ "out": "cards/2026-12/subnautica-2-explainer-direct-reel.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "shot scan",
+   "detail": "footage scan stopped at its cap (180 s); shots as written, automatic slots from the footage library or evenly spaced"
+  },
+  {
+   "stage": "pace",
+   "detail": "pace: nothing changes for 5.5 s at 0.0 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
+  },
+  {
+   "stage": "line count",
+   "detail": "3 lines; keep a sentence to 2 over the strip: تغوصون في عالم محيطي غريب،\nوتبنون قواعدكم وتصنعون أدواتكم\nلتنجوا."
+  },
+  {
+   "stage": "line count",
+   "detail": "3 lines; keep a sentence to 2 over the strip: تغوصون في عالم محيطي غريب،\nوتبنون قواعدكم وتصنعون أدواتكم\nلتنجوا."
+  },
+  {
+   "stage": "lifeless",
+   "detail": "lifeless score 57.4 (still_share 0.505, longest still 6.3 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 2,
+   "step": "c",
+   "why": "blocked (end slate): the official still sn2-cover.jpg with slow motion"
+  },
+  {
+   "kind": "picture",
+   "slot": 3,
+   "step": "c",
+   "why": "blocked (end slate): the official still sn2-cover.jpg with slow motion"
+  },
+  {
+   "kind": "picture",
+   "slot": 4,
+   "step": "c",
+   "why": "blocked (end slate): the official still sn2-cover.jpg with slow motion"
+  }
+ ],
+ "job_to_pass_min": 7.5,
+ "at": "2026-12-29T01:32:56Z",
+ "findings": [],
+ "notes": [
+  "length 19.1 s before the end card (target 12 to 20 s)",
+  "pace: nothing changes for 5.5 s at 0.0 (change every 4 s)",
+  "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
+  "render_job: lifeless: {\"score\": 57.4, \"still_share\": 0.505, \"longest_still\": 6.3, \"cuts_per_10s\": 0.93, \"held_under_text\": 0.014, \"secs\": 21.6, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}"
+ ],
+ "autofixed": [],
+ "job_sha": "929f873efe4c2f96f814c2478fe7b7f8188c6b98",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 1.55,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": 1.78,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/subnautica-2-explainer-direct-reel-look-1.jpg",
+  "cards/2026-12/subnautica-2-explainer-direct-reel-look-2.jpg",
+  "cards/2026-12/subnautica-2-explainer-direct-reel-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:rec_calm (an explainer over gameplay cut into pieces; our music)",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "pass",
+   "what": ""
+  }
+ },
+ "job_path": "jobs/done/subnautica-2-explainer-direct.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.13,
+  "fetch": 0.06,
+  "shots": 2.59,
+  "checks": 0.62,
+  "render": 2.13,
+  "after": 0.31,
+  "job": 5.72
+ }
+}
