@@ -19,14 +19,39 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-29T05:27:18Z",
+   "by": "sonnet-reader-3",
+   "hash_read": "6d0b60922ca7ae273e88100c255e05a56f41edb62ef7f6960d4f8411843dfc1d",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "hook_short",
+     "text": "لعبة Fate/EXTRA\nيوم 28 يناير",
+     "why": "The word 'Record' is missing from the title. Fate/EXTRA is the original game, which the source distinguishes from Fate/EXTRA Record, so a viewer would believe the original Fate/EXTRA is the release on 28 January. The writer should name Fate/EXTRA Record in full."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-29T05:27:40Z",
+   "by": "sonnet-reader-4",
+   "hash_read": "fff883b82eb069d2b60a9af61682816ebede68758fa3f58a40cad0dbe3ec421e",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
+ "event": "other",
  "approval": {
-  "id": "ce-d45279cc285d",
-  "hash": "d45279cc285da9e16128e824b92f6a6d7a341e89dbea01a31e934189d633589b",
-  "at": "2026-12-28T16:13:05Z",
-  "by": "a11e573ab317a207c",
-  "round": 2
- },
- "event": "other"
+  "id": "ce-fff883b82eb0",
+  "hash": "fff883b82eb069d2b60a9af61682816ebede68758fa3f58a40cad0dbe3ec421e",
+  "at": "2026-12-29T05:27:40Z",
+  "by": "sonnet-reader-4",
+  "round": 4
+ }
 }
