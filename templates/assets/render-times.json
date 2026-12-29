@@ -450440,5 +450440,138 @@
   "sound": "bed:rec_rock_anthem (cut stretches from an earlier official Steam trailer; our bed)",
   "footage": true,
   "upload_secs": 3.0
+ },
+ {
+  "name": "arknights-endfield-2-0-preview-stream-direct-r2-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-29T08:44Z",
+  "stages": {
+   "checks": 5.0,
+   "montage": 13.9,
+   "text": 15.1,
+   "audio": 0.4,
+   "outro": 10.3
+  },
+  "total": 44.8,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-29T08:43Z",
+  "finished_at": "2026-12-29T08:44Z",
+  "render_min": 0.75,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "endfield-clip2.mp4",
+    "start": 0.4,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 8.01,
+    "rows": 884,
+    "zoom": 0.56,
+    "zoom_fill": 2.17,
+    "lowbit": false
+   },
+   {
+    "shot": 1,
+    "file": "endfield-clip2.mp4",
+    "start": 6.6,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 8.01,
+    "rows": 884,
+    "zoom": 0.56,
+    "zoom_fill": 2.17,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "endfield-clip2.mp4",
+    "start": 13.6,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 8.01,
+    "rows": 884,
+    "zoom": 0.56,
+    "zoom_fill": 2.17,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 0.56,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 2.17,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "hook-first (named by the job: endfield-cover.jpg)",
+  "cover_rung": "hook-first: named picture",
+  "cover_art": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/6697383f4099d90b7a07f1a6faad27768a749283/live/2026-12-29/endfield-cover.jpg",
+  "cover_rule4": "hook-first checks: printed text (14.5% of the tile)",
+  "cover_fallback": "hook-first, best available",
+  "cover_reason": "printed text (14.5% of the tile)",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -19.15,
+   "input_tp": -5.25,
+   "gain_db": 4.25,
+   "target": -14.0,
+   "card_untouched_from": 17.733,
+   "result": "fixed",
+   "what": "body -19.1 LUFS, -5.2 dBTP: one gain of +4.25 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 2.6,
+   "still_share": 0.023,
+   "longest_still": 0.1,
+   "cuts_per_10s": 5.11,
+   "held_under_text": 0.08,
+   "secs": 17.6,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 3.2,
+   "shots": 185.2,
+   "checks": 27.0,
+   "render": 130.3,
+   "after": 20.9
+  },
+  "softgate": {
+   "warnings": 5,
+   "ladder": [
+    {
+     "kind": "text",
+     "slot": "reel",
+     "step": "a",
+     "why": "soft shade under line group(s) [1]: bright footage behind them"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 367,
+  "queue_wait_secs": 2,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 989,
+  "peak_mem_mb": 1986,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 63491,
+  "peak_disk_mb": 64423,
+  "min_disk_free_mb": 181683,
+  "setup_min": 0.1,
+  "story": "arknights-endfield-2-0-preview-stream-direct-r2",
+  "job_sha": "fed01d6929072e38b84d4b41d5b9bc9d63dbba11",
+  "dispatches": 1,
+  "sound": "bed:rec_hard_rock (cut stretches from an earlier official Steam trailer; our bed)",
+  "footage": true
  }
 ]
