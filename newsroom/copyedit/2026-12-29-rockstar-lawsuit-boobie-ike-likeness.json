@@ -10,14 +10,39 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-29T03:20:43Z",
+   "by": "sonnet-copy-1",
+   "hash_read": "b770fb02b6f54dc05de3fe6b858dd5d46b21c8acab828ea5a2031b5ec6837f6b",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "repeat",
+     "field": "spoken",
+     "text": "رفع الممثل جورج أنتوني ريتشاردسون دعوى على استوديو Rockstar Games بسبب شخصية Boobie Ike.",
+     "why": "the first line repeats the headline (دعوى على Rockstar بسبب Boobie Ike): it gives the next fact (who said it, what changes, what is not confirmed)"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-29T03:21:08Z",
+   "by": "sonnet-copy-2",
+   "hash_read": "ed89688822baf8fe3be47aec00b6bf65e3c03728d35b9049be745454de5afa57",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
+ "event": "other",
  "approval": {
-  "id": "ce-8a3a259a5953",
-  "hash": "8a3a259a5953c904be296f45648e736682236cbee05c23e630b4f5a93314d1b0",
-  "at": "2026-12-29T03:11:02Z",
-  "by": "copy-reader-1",
-  "round": 1
- },
- "event": "other"
+  "id": "ce-ed89688822ba",
+  "hash": "ed89688822baf8fe3be47aec00b6bf65e3c03728d35b9049be745454de5afa57",
+  "at": "2026-12-29T03:21:08Z",
+  "by": "sonnet-copy-2",
+  "round": 3
+ }
 }
