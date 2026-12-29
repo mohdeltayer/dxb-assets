@@ -10,14 +10,58 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-29T07:27:18Z",
+   "by": "a3e34a77d44813813",
+   "hash_read": "eaa9655aa3965f667581d81fc38f3604873cfb840640fc65fb995f86b5d397d4",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "unsupported",
+     "field": "line2",
+     "text": "على متجر PlayStation للجهاز",
+     "why": "The source says only that the game is now available for PS5. It never mentions the PlayStation Store."
+    },
+    {
+     "kind": "unsupported",
+     "field": "spoken",
+     "text": "على متجر PlayStation للجهاز",
+     "why": "Same as line2: the source does not mention the PlayStation Store."
+    },
+    {
+     "kind": "unsupported",
+     "field": "post_instagram",
+     "text": "على متجر PlayStation",
+     "why": "The source does not mention the PlayStation Store. The sentence also attributes this to Gematsu, whose text here is only 'now available for PS5'."
+    },
+    {
+     "kind": "grammar",
+     "field": "post_instagram",
+     "text": "وتجمع بين قتال الحشود وجمع الغنائم، وكانت قد صدرت",
+     "why": "The sentence before already says the game combines combat with loot collecting, so this repeats the same statement. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "وكانت قد صدرت"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-29T07:27:45Z",
+   "by": "ab1d2c79385a7ad9e",
+   "hash_read": "ca4190292c23107d75b09f5a0f6543ab4ea1ad8191ef96ee20f7a0b3221017c2",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
+ "event": "other",
  "approval": {
-  "id": "ce-1ba8f9ce611b",
-  "hash": "1ba8f9ce611b11985792449b517287e56678c1406f13208ff60b18a78240b4fd",
-  "at": "2026-12-28T21:13:23Z",
-  "by": "copy-reader-2113-the-awak",
-  "round": 1
- },
- "event": "other"
+  "id": "ce-ca4190292c23",
+  "hash": "ca4190292c23107d75b09f5a0f6543ab4ea1ad8191ef96ee20f7a0b3221017c2",
+  "at": "2026-12-29T07:27:45Z",
+  "by": "ab1d2c79385a7ad9e",
+  "round": 3
+ }
 }
