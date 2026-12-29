@@ -21,7 +21,7 @@
  "kind_news": "anniversary",
  "name": "shenmue-27-years-dec-29-direct",
  "story": "2026-12-29-shenmue-japan-release-1999-on-this-day",
- "out": "cards/2026-12/shenmue-27-years-dec-29-direct-reel-v1.mp4",
+ "out": "cards/2026-12/shenmue-27-years-dec-29-direct-reel-v2.mp4",
  "spoken": "طُرحت أول مرة على جهاز Dreamcast يوم 29 ديسمبر 1999. طوّرها فريق AM2 في سيغا بقيادة Yu Suzuki. وعادت عام 2018 مع جزئها الثاني في حزمة محسّنة.",
  "headline": "لعبة Shenmue تُتم 27\nعامًا اليوم",
  "label": "في مثل هذا اليوم",
@@ -55,7 +55,7 @@
   "cover_fixed": true,
   "cover_at": [
    [
-    "shenmue-cover.jpg",
+    "shenmue-cover-2.jpg",
     0
    ]
   ]
@@ -85,20 +85,42 @@
  },
  "footage": [
   {
-   "file": "shenmue-clip.mp4",
-   "repo": "live/2026-12-29/shenmue-clip.mp4",
-   "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/87b501faf3113f388b78c9d5bdfd8221ccbf9c56/live/2026-12-29/shenmue-clip.mp4",
-   "seconds": 26.1,
+   "file": "shenmue-a.mp4",
+   "repo": "live/2026-12-29/shenmue-a.mp4",
+   "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/eb7c57e836a3b4ea24138b81262567b660ae7983/live/2026-12-29/shenmue-a.mp4",
+   "seconds": 8.9,
    "start": 0,
    "own_trailer": true,
    "exact_game_ok": true,
    "game": "Shenmue",
-   "note": "stretches of the official Steam trailers of Shenmue I & II"
+   "note": "stretch of the official Steam trailers of Shenmue I & II"
   },
   {
-   "file": "shenmue-cover.jpg",
-   "repo": "live/2026-12-29/shenmue-cover.jpg",
-   "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/87b501faf3113f388b78c9d5bdfd8221ccbf9c56/live/2026-12-29/shenmue-cover.jpg",
+   "file": "shenmue-b.mp4",
+   "repo": "live/2026-12-29/shenmue-b.mp4",
+   "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/eb7c57e836a3b4ea24138b81262567b660ae7983/live/2026-12-29/shenmue-b.mp4",
+   "seconds": 7.4,
+   "start": 0,
+   "own_trailer": true,
+   "exact_game_ok": true,
+   "game": "Shenmue",
+   "note": "stretch of the official Steam trailers of Shenmue I & II"
+  },
+  {
+   "file": "shenmue-c.mp4",
+   "repo": "live/2026-12-29/shenmue-c.mp4",
+   "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/eb7c57e836a3b4ea24138b81262567b660ae7983/live/2026-12-29/shenmue-c.mp4",
+   "seconds": 9.8,
+   "start": 0,
+   "own_trailer": true,
+   "exact_game_ok": true,
+   "game": "Shenmue",
+   "note": "stretch of the official Steam trailers of Shenmue I & II"
+  },
+  {
+   "file": "shenmue-cover-2.jpg",
+   "repo": "live/2026-12-29/shenmue-cover-2.jpg",
+   "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/eb7c57e836a3b4ea24138b81262567b660ae7983/live/2026-12-29/shenmue-cover-2.jpg",
    "kind": "keyart",
    "subject": true,
    "exact_game_ok": true,
@@ -108,7 +130,7 @@
  ],
  "shots": [
   [
-   "shenmue-clip.mp4",
+   "shenmue-a.mp4",
    0.0,
    8.8,
    [
@@ -119,9 +141,9 @@
    ]
   ],
   [
-   "shenmue-clip.mp4",
-   8.9,
-   7.4,
+   "shenmue-b.mp4",
+   0.0,
+   7.3,
    [
     [
      0.0,
@@ -130,9 +152,9 @@
    ]
   ],
   [
-   "shenmue-clip.mp4",
-   16.3,
-   9.6,
+   "shenmue-c.mp4",
+   0.0,
+   9.7,
    [
     [
      0.0,
@@ -206,5 +228,10 @@
    "at": "2026-12-29T09:28:03Z",
    "station": "text_fit"
   }
- ]
+ ],
+ "cover_repeat_ok": true,
+ "rerender": {
+  "reason": "cover and body",
+  "note": "v1: hook block over Ryo's face, and the last 9 s of the single clip read as an end slate and replaced by the cover still"
+ }
 }
