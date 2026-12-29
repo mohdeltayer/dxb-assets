@@ -1,22 +1,9 @@
 {
  "job": "street-fighter-40th-anniversary-direct",
- "at": "2026-12-29T19:27:04Z",
- "run": "52596186702",
+ "at": "2026-12-29T19:29:51Z",
+ "run": "52596654959",
  "verdict": "fail",
- "findings": [
-  {
-   "check": "render",
-   "detail": "text check: 1 problem"
-  },
-  {
-   "where": "cover hook",
-   "rule": "hook_names_subject",
-   "text": "",
-   "fix": "",
-   "detail": "cover hook: names no subject; every cover hook carries the game's or the person's name (Street Fighter 6); rewrite headline «عامًا 40 على Street Fighter\nوالاحتفال يبدأ 1 يناير»",
-   "check": "text"
-  }
- ],
+ "findings": [],
  "quick_only": false,
- "reason": "text check: 1 problem; cover hook: names no subject; every cover hook carries the game's or the person's name (Street Fighter 6); rewrite headline «عامًا 40 على Street Fighter\nوالاحتفال يبدأ 1 يناير»"
+ "reason": "render failed: softgate: warning: {\"stage\": \"build gate\", \"detail\": \"no ledger search recorded: python3 newsroom/ledger.py find <words> --record 2026-12-29-street-fighter-40th-anniversary-2027\"} | softgate: warning: {\"stage\": \"build gate\", \"detail\": \"story file: \\\"source_type\\\" missing\"} | render_job: a person story (the text names an age or a person): set \"subject_person\": {\"name\", \"role\", \"photo"
 }
