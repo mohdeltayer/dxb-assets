@@ -1,0 +1,22 @@
+{
+ "job": "gta-vi-boobie-ike-lawsuit-direct",
+ "at": "2026-12-29T03:22:14Z",
+ "run": "52440244577",
+ "verdict": "fail",
+ "findings": [
+  {
+   "check": "render",
+   "detail": "text check: 1 problem"
+  },
+  {
+   "where": "cover hook",
+   "rule": "hook_names_subject",
+   "text": "",
+   "fix": "",
+   "detail": "cover hook: names no subject; every cover hook carries the game's or the person's name (GTA VI, GTA VI, GTA 6); rewrite opener_hook «دعوى على Rockstar\nبسبب Boobie Ike»",
+   "check": "text"
+  }
+ ],
+ "quick_only": false,
+ "reason": "text check: 1 problem; cover hook: names no subject; every cover hook carries the game's or the person's name (GTA VI, GTA VI, GTA 6); rewrite opener_hook «دعوى على Rockstar\nبسبب Boobie Ike»"
+}
