@@ -1,10 +1,29 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-29T16:00:17Z",
- "seq": 2316,
+ "generated_at": "2026-12-29T16:15:07Z",
+ "seq": 2317,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 59570,
+   "source": "PlayStation (YouTube)",
+   "source_kind": "youtube",
+   "title": "2027 is shaping up nicely 📅 #PS5",
+   "url": "https://www.youtube.com/shorts/G6dtvnz-VK4",
+   "published": "2026-12-29T16:00Z",
+   "first_seen": "2026-12-29T16:15:01Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i4.ytimg.com/vi/G6dtvnz-VK4/hqdefault.jpg"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 2317
+  }
+ ],
+ "recent": [
   {
    "id": 59553,
    "source": "Xbox Wire",
@@ -41,9 +60,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 2316
-  }
- ],
- "recent": [
+  },
   {
    "id": 59521,
    "source": "Marvel Entertainment (YouTube)",
@@ -152,48 +169,11 @@
    ],
    "breaking_source": true,
    "breaking_seq": 2287
-  },
-  {
-   "id": 58605,
-   "source": "PlayStation Blog",
-   "source_kind": "official",
-   "title": "How modern indie games are channeling the original PlayStation era",
-   "url": "https://blog.playstation.com/2026/12/28/how-modern-indie-games-are-channeling-the-original-playstation-era/",
-   "published": "2026-12-28T16:00Z",
-   "first_seen": "2026-12-28T16:05:11Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://live.staticflickr.com/65535/55698801208_ee1dec724e_4k.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://blog.playstation.com/tachyon/2026/12/d48e2ad94cefa82e44285ffc1a47ac1981881802d9582b34.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://live.staticflickr.com/65535/55699095180_6b085881f6_4k.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://blog.playstation.com/tachyon/2026/12/7b73a68cce941a44f5d045f7467deab69b97c99bc4bb23e1.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://live.staticflickr.com/65535/55698689626_d04f4d7e05_k.jpg"
-    },
-    {
-     "type": "image",
-     "url": "https://blog.playstation.com/tachyon/2026/12/1fcea97cca8f86318f9975941d7ec50db2dad41ab4c79de9.jpg"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 2286
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-29T16:00:11Z",
+  "last_poll_at": "2026-12-29T16:15:01Z",
   "sources_enabled": 112,
   "sources_ok": 110,
   "sources_failing": 0,
