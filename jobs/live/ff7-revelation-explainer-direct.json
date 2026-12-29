@@ -73,17 +73,17 @@
    "note": "official Steam screenshot: Cid Highwind in combat"
   },
   {
-   "file": "ffx-ship.jpg",
-   "repo": "live/2026-12-29/ffx-ship.jpg",
-   "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/16071894a2dceea37d6cb172020d3d1b8d14a20d/live/2026-12-29/ffx-ship.jpg",
+   "file": "ffx-world.jpg",
+   "repo": "live/2026-12-29/ffx-world.jpg",
+   "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/55c4b28ecb615e8c6a2e9167c15618925d4874ee/live/2026-12-29/ffx-world.jpg",
    "game": "FINAL FANTASY VII Revelation",
    "exact_game_ok": true,
    "kind": "still",
    "subject": true,
-   "note": "official Steam screenshot: the airship over the sea"
+   "note": "official Steam screenshot: Red XIII looking over a wide jungle"
   }
  ],
- "spoken": "ينضم Cid Highwind ومعه Vincent Valentine إلى الشخصيات القابلة للعب. وتحلّقون بسفينة Highwind الطائرة فوق عالم واسع مترابط. وتصدر اللعبة يوم 8 أبريل 2027 على PS5 و Switch 2 وأجهزة Xbox Series X|S والحاسوب.",
+ "spoken": "ينضم Vincent Valentine إلى الفريق القابل للعب. وكذلك Cid Highwind قابل للعب. تحلّقون بسفينة Highwind فوق عالم واسع. وتقفزون منها إلى المناطق التي تختارونها. تصدر اللعبة يوم 8 أبريل 2027. وتتوفر على PS5 و Xbox Series و Switch 2 والحاسوب.",
  "credits": [
   [
    0,
@@ -115,8 +115,8 @@
  "hook_short": "دليلك إلى\nFF7 Revelation",
  "opener_hook": "دليلك إلى\nFF7 Revelation",
  "hook_first": {
-  "block": "شخصية Vincent",
-  "line": "تلعبون بها في FF7 Revelation",
+  "block": "انضمام Vincent",
+  "line": "تلعبون به في FF7 Revelation",
   "line_at": "below"
  },
  "bed_reason": "a spotlight over stills and gameplay cut into pieces; our music",
@@ -142,7 +142,7 @@
   [
    "ffx-clip.mp4",
    0.0,
-   3.2,
+   3.0,
    [
     [
      0.0,
@@ -153,41 +153,41 @@
   [
    "ffx-cid.jpg",
    0,
-   3.2,
+   3.0,
    0.4
   ],
   [
-   "ffx-ship.jpg",
+   "ffx-world.jpg",
    0,
-   3.2,
-   0.4
+   3.0,
+   0.5
   ],
   [
    "ffx-clip.mp4",
    3.6,
+   3.0,
+   [
+    [
+     0.0,
+     0.5
+    ]
+   ]
+  ],
+  [
+   "ffx-clip.mp4",
+   7.4,
+   3.0,
+   [
+    [
+     0.0,
+     0.5
+    ]
+   ]
+  ],
+  [
+   "ffx-clip.mp4",
+   11.0,
    3.2,
-   [
-    [
-     0.0,
-     0.5
-    ]
-   ]
-  ],
-  [
-   "ffx-clip.mp4",
-   7.0,
-   3.4,
-   [
-    [
-     0.0,
-     0.5
-    ]
-   ]
-  ],
-  [
-   "ffx-clip.mp4",
-   10.6,
-   3.4,
    [
     [
      0.0,
@@ -199,10 +199,22 @@
  "lines": [
   [
    0,
+   0,
+   [
+    [
+     "ينضم Vincent Valentine إلى الفريق القابل للعب.",
+     {
+      "size": 40
+     }
+    ]
+   ]
+  ],
+  [
+   1,
    1,
    [
     [
-     "ينضم Cid Highwind ومعه Vincent Valentine\nإلى الشخصيات القابلة للعب.",
+     "وكذلك Cid Highwind قابل للعب.",
      {
       "size": 40
      }
@@ -211,10 +223,46 @@
   ],
   [
    2,
+   2,
+   [
+    [
+     "تحلّقون بسفينة Highwind فوق عالم واسع.",
+     {
+      "size": 40
+     }
+    ]
+   ]
+  ],
+  [
+   3,
+   3,
+   [
+    [
+     "وتقفزون منها إلى المناطق التي تختارونها.",
+     {
+      "size": 40
+     }
+    ]
+   ]
+  ],
+  [
+   4,
+   4,
+   [
+    [
+     "تصدر اللعبة يوم 8 أبريل 2027.",
+     {
+      "size": 40
+     }
+    ]
+   ]
+  ],
+  [
+   5,
    5,
    [
     [
-     "وتحلّقون بسفينة Highwind الطائرة فوق عالم واسع\nمترابط. وتصدر اللعبة يوم 8 أبريل 2027 على PS5\nو Switch 2 وأجهزة Xbox Series X|S والحاسوب.",
+     "وتتوفر على PS5 و Xbox Series و Switch 2 والحاسوب.",
      {
       "size": 40
      }
@@ -225,23 +273,8 @@
  "footage_source": "https://store.steampowered.com/app/4354570/",
  "out": "cards/2026-12/ff7-revelation-explainer-direct-reel.mp4",
  "source_type": "primary",
- "text_fit": {
-  "fitted": true,
-  "result": "fixed"
- },
- "stations": {
-  "text_fit": {
-   "result": "fixed",
-   "at": "2026-12-29T04:27:56Z",
-   "what": "lines 1-3: reading time: two whole clauses share one line"
-  }
- },
- "stations_log": [
-  {
-   "result": "fixed",
-   "at": "2026-12-29T04:27:56Z",
-   "what": "lines 1-3: reading time: two whole clauses share one line",
-   "station": "text_fit"
-  }
- ]
+ "rerender": {
+  "reason": "server split two sentences across screens",
+  "note": "one whole sentence per shot; the ship still replaced by a world still"
+ }
 }
