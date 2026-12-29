@@ -19731,15 +19731,25 @@
   "forms": {
    "quick": {
     "slot": "2026-12-30T01:20:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "dropped: quick post done, Reel not made: the one fresh job was held by the copy edit (grammar), 29 Dec (was: done)",
+  "note": "quick live 2026-12-29T21:20:10Z; Reel owed (was: dropped)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-29T21:20:10Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-29T21:20:10Z",
+  "quick_at": "2026-12-29T21:20:10Z",
   "reason": "quick post done, Reel not made: the one fresh job was held by the copy edit (grammar), 29 Dec",
   "replaced_by": "2026-12-29-digimon-time-stranger-dlc-half-new-game-hara-r2",
-  "since": "2026-12-29T21:20:06Z",
+  "since": "2026-12-29T21:20:10Z",
   "slot": "2026-12-30T01:20:00+04:00",
-  "state": "dropped"
+  "state": "quick_out"
  },
  "2026-12-29-digimon-time-stranger-dlc-half-new-game-hara-r2": {
   "commission": "reel",
@@ -20058,13 +20068,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-30T01:40:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-30T01:40:00+04:00 (was: building)",
-  "since": "2026-12-29T20:15:01Z",
+  "note": "quick live 2026-12-29T21:40:09Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-29T21:40:09Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-29T21:40:09Z",
+  "quick_at": "2026-12-29T21:40:09Z",
+  "since": "2026-12-29T21:40:09Z",
   "slot": "2026-12-30T01:40:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-29-halo-mcc-pc-multiplayer-rce-report": {
   "commission": "quick",
@@ -20647,19 +20667,19 @@
     "state": "scheduled"
    }
   },
-  "note": "quick live 2026-12-29T16:40:07Z (was: scheduled)",
+  "note": "quick live 2026-12-29T21:30:18Z; Reel owed (was: published)",
   "published": [
    {
     "kind": "quick",
-    "published_at": "2026-12-29T16:40:07Z",
+    "published_at": "2026-12-29T21:30:18Z",
     "via": "buffer"
    }
   ],
-  "published_at": "2026-12-29T16:40:07Z",
-  "quick_at": "2026-12-29T16:40:07Z",
-  "since": "2026-12-29T16:40:07Z",
+  "published_at": "2026-12-29T21:30:18Z",
+  "quick_at": "2026-12-29T21:30:18Z",
+  "since": "2026-12-29T21:30:18Z",
   "slot": "2026-12-29T20:40:00+04:00",
-  "state": "published"
+  "state": "quick_out"
  },
  "2026-12-29-those-left-inside-release-date": {
   "commission": "quick",
