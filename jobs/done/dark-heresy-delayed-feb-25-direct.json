@@ -36,15 +36,16 @@
  "source": "المصدر: Owlcat Games",
  "date": "2026-12-29",
  "game_footage": false,
- "out": "cards/2026-12/dark-heresy-delayed-feb-25-direct-reel.mp4",
+ "out": "cards/2026-12/dark-heresy-delayed-feb-25-direct-reel-v2.mp4",
  "text_fit": {
   "fitted": true,
   "result": "fixed"
  },
  "stations": {
   "text_fit": {
-   "result": "pass",
-   "at": "2026-12-29T16:25:03Z"
+   "result": "fixed",
+   "at": "2026-12-29T16:50:57Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line"
   },
   "sound": {
    "result": "pass",
@@ -81,6 +82,12 @@
    "result": "pass",
    "at": "2026-12-29T16:28:33Z",
    "station": "assets"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-29T16:50:57Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line",
+   "station": "text_fit"
   }
  ],
  "sound_station": [
@@ -125,9 +132,9 @@
    "exact_game_ok": true
   },
   {
-   "file": "dh-cover.jpg",
-   "repo": "live/2026-12-29/dh-cover.jpg",
-   "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/2abb9777ca61d0f8b12ffc96fe3e92b4a765569f/live/2026-12-29/dh-cover.jpg",
+   "file": "dh-cover916.jpg",
+   "repo": "live/2026-12-29/dh-cover916.jpg",
+   "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/baba509bc1024a04bdae0e4e1b7c1fe93d2ceb20/live/2026-12-29/dh-cover916.jpg",
    "kind": "keyart",
    "subject": true,
    "note": "(a) the portrait from Owlcat's Release Date Update announcement art on Steam",
@@ -262,30 +269,30 @@
  "lines": [
   [
    0,
-   4,
+   6,
    [
     [
-     "كان موعدها 28 يناير، ويقول استوديو Owlcat Games\nإنه يحتاج وقتًا أكثر لتحسينها.",
+     "كان موعدها 28 يناير. يقول\nاستوديو Owlcat Games إنه يريد وقتًا لتحسينها.",
      {
-      "size": 40
+      "size": 44
      }
     ]
    ]
   ],
   [
-   5,
+   7,
    11,
    [
     [
-     "وتصدر على PS5 وأيضًا Xbox Series X|S والحاسوب،\nثم تصل إلى Switch 2 لاحقًا.",
+     "وتصل إلى Switch 2 لاحقًا.",
      {
-      "size": 40
+      "size": 44
      }
     ]
    ]
   ]
  ],
- "spoken": "كان موعدها 28 يناير، ويقول استوديو Owlcat Games إنه يحتاج وقتًا أكثر لتحسينها. وتصدر على PS5 وأيضًا Xbox Series X|S والحاسوب، ثم تصل إلى Switch 2 لاحقًا.",
+ "spoken": "كان موعدها 28 يناير. يقول استوديو Owlcat Games إنه يريد وقتًا لتحسينها. وتصل إلى Switch 2 لاحقًا.",
  "credits": [
   [
    0,
@@ -302,14 +309,14 @@
   "cover_fixed": true,
   "cover_at": [
    [
-    "dh-cover.jpg",
+    "dh-cover916.jpg",
     0
    ]
   ]
  },
  "cover_at": [
   [
-   "dh-cover.jpg",
+   "dh-cover916.jpg",
    0
   ]
  ],
