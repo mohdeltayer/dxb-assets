@@ -165,12 +165,7 @@
    "ffpr.mp4",
    84.5,
    2.2,
-   [
-    [
-     0.0,
-     0.5
-    ]
-   ]
+   0.85
   ]
  ],
  "lines": [
@@ -258,7 +253,7 @@
   ]
  ],
  "subject_person": {
-  "name": "Hironobu Sakaguchi",
+  "name": "هيرونوبو ساكاغوتشي (Hironobu Sakaguchi)",
   "role": "مبتكر Final Fantasy",
   "photo_source": "Official GDC, CC BY 2.0, Wikimedia Commons"
  },
@@ -268,5 +263,74 @@
  "hook_names": [
   "ساكاغوتشي",
   "Final Fantasy"
- ]
+ ],
+ "person_fix": [
+  "kept: the plate names a person the story names; plate = photo + name + role"
+ ],
+ "text_fit": {
+  "fitted": true,
+  "result": "pass"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "pass",
+   "at": "2026-12-29T19:31:54Z",
+   "what": "cover hook: no form fits two lines by the estimate; the cover's own font check decides"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-29T19:31:55Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-29T19:31:56Z"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "pass",
+   "at": "2026-12-29T19:31:54Z",
+   "what": "cover hook: no form fits two lines by the estimate; the cover's own font check decides",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-29T19:31:55Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-29T19:31:56Z",
+   "station": "assets"
+  }
+ ],
+ "jingle": "rec_launch",
+ "sound": "rec_launch",
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "distinct_pictures": 0,
+ "max_zoom": 2.0,
+ "freshness": {
+  "assets": [
+   {
+    "file": "ffpr.mp4",
+    "kind": "video",
+    "date": "2025-06-22",
+    "how": "dated url"
+   },
+   {
+    "file": "sakaguchi-gdc-2015.jpg",
+    "kind": "keyart",
+    "date": null,
+    "how": "unknown"
+   }
+  ],
+  "latest_release": null,
+  "actions": [],
+  "secs": 0.0
+ }
 }
