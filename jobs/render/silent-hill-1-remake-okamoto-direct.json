@@ -1,5 +1,5 @@
 {
- "render_lane": "server",
+ "render_lane": "hosted",
  "theme": "spectacle",
  "style": "lines",
  "template": "trailer",
@@ -201,5 +201,10 @@
    "at": "2026-12-29T23:41:25Z",
    "station": "text_fit"
   }
- ]
+ ],
+ "lane_reason": "the self-hosted runner fails at checkout on a leftover git lock",
+ "rerender": {
+  "reason": "server runner fault",
+  "note": "checkout failed on the self-hosted runner; hosted lane"
+ }
 }
