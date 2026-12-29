@@ -8,7 +8,7 @@
    1,
    [
     [
-     "تذكر صفحة اللعبة على Netflix\nأن آخر يوم للعبها هو 30 ديسمبر، أو 29.",
+     "تذكر صفحة اللعبة على Netflix\nأن آخر يوم للعبها هو 30 ديسمبر،\nوقد يكون 29 إن كنتم في منطقة زمنية أخرى.",
      {
       "size": 40
      }
@@ -17,7 +17,7 @@
   ],
   [
    2,
-   3,
+   4,
    [
     [
      "ووصلت نسخة الهواتف إلى الخدمة في نوفمبر، ولم\nتعلن Netflix ولا كابكوم عن رحيلها بعد.",
@@ -28,7 +28,7 @@
    ]
   ],
   [
-   4,
+   5,
    5,
    [
     [
@@ -162,12 +162,12 @@
    ]
   ]
  ],
- "spoken": "تذكر صفحة اللعبة على Netflix أن آخر يوم للعبها هو 30 ديسمبر، أو 29 بحسب منطقتكم الزمنية. ووصلت نسخة الهواتف إلى الخدمة في نوفمبر، ولم تعلن Netflix ولا كابكوم عن رحيلها بعد. أما اللعبة نفسها فتبقى متاحة على الحاسب الشخصي وأجهزة المنزل.",
+ "spoken": "تذكر صفحة اللعبة على Netflix أن آخر يوم للعبها هو 30 ديسمبر، وقد يكون 29 إن كنتم في منطقة زمنية أخرى. ووصلت نسخة الهواتف إلى الخدمة في نوفمبر، ولم تعلن Netflix ولا كابكوم عن رحيلها بعد. أما اللعبة نفسها فتبقى متاحة على الحاسب الشخصي وأجهزة المنزل.",
  "credits": [
   [
    0,
    5,
-   "المصدر: RPG Site · اللقطات من عرض كابكوم، منطقتكم الزمنية",
+   "المصدر: RPG Site · اللقطات من عرض كابكوم",
    {
     "size": 40,
     "band": true
@@ -227,25 +227,6 @@
   "why_now": "آخر يوم للعب نسخة Netflix هو 30 ديسمبر بحسب صفحة اللعبة.",
   "what_it_means_here": "من يلعب نسخة الهاتف أمامه يوم واحد تقريبًا."
  },
- "text_fit": {
-  "fitted": true,
-  "result": "fixed"
- },
- "stations": {
-  "text_fit": {
-   "result": "fixed",
-   "at": "2026-12-29T18:25:27Z",
-   "what": "lines 1-3: reading time: source «منطقتكم الزمنية» moved to the credit line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it; lines 1-3: source «منطقتكم الزمنية»: added to the credit"
-  },
-  "sound": {
-   "result": "pass",
-   "at": "2026-12-29T18:25:43Z"
-  },
-  "assets": {
-   "result": "pass",
-   "at": "2026-12-29T18:25:46Z"
-  }
- },
  "stations_log": [
   {
    "result": "fixed",
@@ -262,6 +243,12 @@
    "result": "pass",
    "at": "2026-12-29T18:25:46Z",
    "station": "assets"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-29T18:35:53Z",
+   "what": "lines 1-3: re-broken at whole clauses; lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it",
+   "station": "text_fit"
   }
  ],
  "jingle": "rec_calm",
@@ -291,5 +278,16 @@
   "latest_release": null,
   "actions": [],
   "secs": 1.6
+ },
+ "text_fit": {
+  "fitted": true,
+  "result": "fixed"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fixed",
+   "at": "2026-12-29T18:35:53Z",
+   "what": "lines 1-3: re-broken at whole clauses; lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it"
+  }
  }
 }
