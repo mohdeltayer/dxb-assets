@@ -19651,25 +19651,50 @@
  },
  "2026-12-29-dragonsword-awakening-500k-sales": {
   "commission": "reel",
-  "since": "2026-12-29T11:11:41Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-29T12:10:00Z",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-29T12:10:00Z (was: building)",
+  "since": "2026-12-29T11:47:10Z",
+  "slot": "2026-12-29T12:10:00Z",
+  "state": "scheduled"
  },
  "2026-12-29-ff7-nojima-villains-real-world": {
   "commission": "reel",
   "forms": {
    "quick": {
     "slot": "2026-12-29T11:28:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": "2026-12-29T11:28:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "story scheduled for 2026-12-29T11:28:00Z",
-  "since": "2026-12-29T11:21:10Z",
+  "note": "quick live 2026-12-29T11:28:02Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-29T11:28:02Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2026-12-29T11:28:08Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-29T11:28:02Z",
+  "quick_at": "2026-12-29T11:28:02Z",
+  "since": "2026-12-29T11:28:02Z",
   "slot": "2026-12-29T11:28:00Z",
-  "state": "scheduled"
+  "state": "quick_out",
+  "story_at": "2026-12-29T11:28:08Z"
  },
  "2026-12-29-ff7-revelation-explainer": {
   "forms": {
@@ -19900,13 +19925,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-29T11:40:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-29T11:40:00Z (was: building)",
-  "since": "2026-12-29T11:21:09Z",
+  "note": "quick live 2026-12-29T11:40:02Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-29T11:40:02Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-29T11:40:02Z",
+  "quick_at": "2026-12-29T11:40:02Z",
+  "since": "2026-12-29T11:40:02Z",
   "slot": "2026-12-29T11:40:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-29-send-more-squires-demo": {
   "commission": "quick",
