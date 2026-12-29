@@ -87,9 +87,8 @@
    0
   ]
  ],
- "hook": "يوم 11 يناير\nديمو مجاني الآن",
- "hook_short": "يوم 11 يناير\nديمو مجاني الآن",
- "opener_hook": "يوم 11 يناير\nديمو مجاني الآن",
+ "hook": "لعبة Pull All the Roots\nتصدر يوم 11 يناير",
+ "opener_hook": "لعبة Pull All the Roots\nتصدر يوم 11 يناير",
  "hook_first": {
   "block": "يوم 11 يناير",
   "line": "موعد Pull All the Roots"
@@ -139,7 +138,7 @@
   [
    "roots-clip.mp4",
    6.0,
-   2.0,
+   1.34,
    [
     [
      0.0,
@@ -151,12 +150,7 @@
    "roots-clip.mp4",
    8.0,
    1.8,
-   [
-    [
-     0.0,
-     0.5
-    ]
-   ]
+   0.87
   ],
   [
    "roots-clip.mp4",
@@ -185,22 +179,10 @@
   ],
   [
    2,
-   3,
-   [
-    [
-     "ويساعدكم أقزام من الطين\nفي العمل بالحقول.",
-     {
-      "size": 40
-     }
-    ]
-   ]
-  ],
-  [
-   4,
    4,
    [
     [
-     "وتتوفر الآن تجربة مجانية\nعلى Steam.",
+     "ويساعدكم أقزام من الطين في العمل بالحقول.\nوتتوفر الآن تجربة مجانية على Steam.",
      {
       "size": 40
      }
@@ -208,5 +190,70 @@
    ]
   ]
  ],
- "out": "cards/2026-12/pull-all-the-roots-jan-11-direct-reel-v1.mp4"
+ "out": "cards/2026-12/pull-all-the-roots-jan-11-direct-reel-v1.mp4",
+ "text_fit": {
+  "fitted": true,
+  "result": "fixed"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fixed",
+   "at": "2026-12-29T02:25:11Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line; cover hook: no complete short form; the plain headline is the hook"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-29T02:25:13Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-29T02:25:13Z"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fixed",
+   "at": "2026-12-29T02:25:11Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line; cover hook: no complete short form; the plain headline is the hook",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-29T02:25:13Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-29T02:25:13Z",
+   "station": "assets"
+  }
+ ],
+ "jingle": "rec_launch",
+ "sound": "rec_launch",
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "distinct_pictures": 0,
+ "freshness": {
+  "assets": [
+   {
+    "file": "roots-clip.mp4",
+    "kind": "video",
+    "date": null,
+    "how": "unknown"
+   },
+   {
+    "file": "roots-key.jpg",
+    "kind": "keyart",
+    "date": null,
+    "how": "unknown"
+   }
+  ],
+  "latest_release": null,
+  "actions": [],
+  "secs": 1.0
+ }
 }
