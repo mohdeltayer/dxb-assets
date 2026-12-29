@@ -19110,6 +19110,10 @@
     "state": "published",
     "via": "buffer"
    },
+   "reel": {
+    "slot": "2026-12-29T08:00:00Z",
+    "state": "scheduled"
+   },
    "story": {
     "slot": "2026-12-28T17:27:00+04:00",
     "state": "published",
@@ -19541,13 +19545,22 @@
   "forms": {
    "reel": {
     "slot": "2026-12-29T06:30:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-29T06:30:00Z (was: building)",
-  "since": "2026-12-29T06:03:09Z",
+  "note": "reel live 2026-12-29T06:30:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-29T06:46:00Z"
+   }
+  ],
+  "published_at": "2026-12-29T06:46:00Z",
+  "reel_at": "2026-12-29T06:46:00Z",
+  "since": "2026-12-29T06:30:00Z",
   "slot": "2026-12-29T06:30:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-29-ivalice-chronicles-maehiro-2027-content": {
   "commission": "quick",
@@ -19591,7 +19604,8 @@
    },
    "reel": {
     "slot": "2026-12-29T04:45:00Z",
-    "state": "published"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": "2026-12-29T07:50:00+04:00",
@@ -19613,12 +19627,12 @@
    },
    {
     "kind": "reel",
-    "published_at": "2026-12-29T04:48:25Z"
+    "published_at": "2026-12-29T06:46:00Z"
    }
   ],
   "published_at": "2026-12-29T03:50:08Z",
   "quick_at": "2026-12-29T03:50:10Z",
-  "reel_at": "2026-12-29T04:48:25Z",
+  "reel_at": "2026-12-29T06:46:00Z",
   "since": "2026-12-29T03:50:10Z",
   "slot": "2026-12-29T07:50:00+04:00",
   "state": "published",
