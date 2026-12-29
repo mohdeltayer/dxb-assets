@@ -1,6 +1,6 @@
 {
  "story": "2026-12-29-phoenix-wright-street-fighter-6-precure-story",
- "state": "approved",
+ "state": "sent_back",
  "rounds": [
   {
    "at": "2026-12-29T07:13:29Z",
@@ -10,14 +10,23 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-29T07:21:55Z",
+   "by": "a69bed48453414247",
+   "hash_read": "f31a81f0574630f507f580e25f8ebb2287d8e4d1b8f8bf27bd0bb9b64de0a21a",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "hook_first",
+     "field": "hook_first_block",
+     "text": "Phoenix Wright",
+     "why": "every row must open on an Arabic word"
+    }
+   ],
+   "result": "sent_back"
   }
  ],
- "approval": {
-  "id": "ce-c1a09525f61e",
-  "hash": "c1a09525f61e8c26df93274f697815cbd1a7ef91d18e93a6e2500e38311fcdf6",
-  "at": "2026-12-29T07:13:29Z",
-  "by": "copy-reader-b",
-  "round": 1
- },
  "event": "other"
 }
