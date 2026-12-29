@@ -1,0 +1,45 @@
+{
+ "story": "2026-12-29-halo-mcc-pc-multiplayer-rce-report",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-29T23:49:51Z",
+   "by": "fv-halo",
+   "file": "cards/2026-12/halo-mcc-rce-report-direct-r2-reel.mp4",
+   "sha": "9cbc301e891265bc619c668e6e6825eb043fc8357b86eb4f39b45ca77e6e8f38",
+   "cap_hash": "dd6c3389366333b7513cdfec398373536f435764e7adf2c4c39535651adb5fd9",
+   "believes": [
+    "This is an unconfirmed rumour: a player on Reddit warns against playing Halo: The Master Chief Collection multiplayer on PC.",
+    "The player says an opponent attacked their computer during a match.",
+    "There is no technical evidence of a security flaw, and Microsoft has not commented.",
+    "TalkEsport advises avoiding multiplayer until Halo Studios comments, or at least turning off voice chat."
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "frame 18.0s-23.0s",
+     "text": "وتنصح TalkEsport بتجنب اللعب الجماعي حتى يصدر تعليق من Halo Studios، أو بإيقاف الدردشة الصوتية على الأقل.",
+     "why": "The advice matches the source, but it leaves out that turning voice chat off is only a precaution and not a proven fix, and that the voice chat link is an unverified theory. A viewer could think turning it off is enough protection."
+    },
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 18.0s",
+     "text": "Heavily motion-blurred explosion shot; no subject can be made out.",
+     "why": "The sampled frame looks like a transition or fast camera move. It is not empty or broken, and the text stays readable."
+    }
+   ],
+   "result": "approved"
+  }
+ ],
+ "approval": {
+  "id": "fv-9cbc301e89-dd6c33",
+  "sha": "9cbc301e891265bc619c668e6e6825eb043fc8357b86eb4f39b45ca77e6e8f38",
+  "cap_hash": "dd6c3389366333b7513cdfec398373536f435764e7adf2c4c39535651adb5fd9",
+  "file": "cards/2026-12/halo-mcc-rce-report-direct-r2-reel.mp4",
+  "at": "2026-12-29T23:49:51Z",
+  "by": "fv-halo"
+ }
+}
