@@ -44,14 +44,46 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-30T19:26:09Z",
+   "by": "a5dc6ab0ae05f5ea1",
+   "hash_read": "5a8254f0f500ff270cbb5749796e2b142fb923935ba7623d0fb9a1b01829933d",
+   "claims": 8,
+   "mechanical_fixed": [
+    {
+     "field": "line2",
+     "from": "وكذلك الكورية والصينية بنوعيها",
+     "to": "وكذلك بالكورية والصينية بنوعيها"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "grammar",
+     "field": "spoken",
+     "text": "وكذلك الكورية والصينية بنوعيها",
+     "why": "الخطأ نفسه في line2: المعطوف على «بالإنجليزية» ينقصه حرف الجر. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "وكذلك بالكورية والصينية بنوعيها"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-30T19:26:42Z",
+   "by": "a45ab60d86742ce17",
+   "hash_read": "5a8254f0f500ff270cbb5749796e2b142fb923935ba7623d0fb9a1b01829933d",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
  "event": "interview",
  "approval": {
-  "id": "ce-862e82d17fb0",
-  "hash": "862e82d17fb08668f30bb78737a11e9748e20f1ae35514b01bb6916bf69b137c",
-  "at": "2026-12-30T18:16:02Z",
-  "by": "sonnet-reader-1816",
-  "round": 2
+  "id": "ce-5a8254f0f500",
+  "hash": "5a8254f0f500ff270cbb5749796e2b142fb923935ba7623d0fb9a1b01829933d",
+  "at": "2026-12-30T19:26:42Z",
+  "by": "a45ab60d86742ce17",
+  "round": 4
  }
 }
