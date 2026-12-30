@@ -47,13 +47,12 @@
    }
   ]
  ],
- "spoken": "ترك Daniel Vavra استوديو Warhorse مطلع 2026 للعمل على فيلم من السلسلة. وبحسب TheGamer، شارك لقطات أولى من بيئات لعبة RPG يصنعها وحده. ولقيت خطوته انتقادات من معجبين، ودعمًا من آخرين.",
- "hook": "مخرج Kingdom Come\nلعبته بالذكاء الاصطناعي",
- "opener_hook": "مخرج Kingdom Come\nلعبته بالذكاء الاصطناعي",
- "hook_short": "مخرج Kingdom Come\nلعبته بالذكاء الاصطناعي",
+ "spoken": "غادر Daniel Vavra استوديو Warhorse في 2026. وشارك لقطات أولى من لعبة يصنعها وحده. ولقيت خطوته انتقادات ودعمًا من اللاعبين.",
+ "hook": "مخرج Kingdom Come السابق\nيصنع لعبة وحده بالذكاء الاصطناعي",
+ "opener_hook": "مخرج Kingdom Come السابق\nيصنع لعبة وحده بالذكاء الاصطناعي",
  "hook_first": {
-  "block": "مخرج Kingdom Come",
-  "line": "لعبته بالذكاء الاصطناعي"
+  "block": "لعبته بالذكاء الاصطناعي",
+  "line": "مخرج KCD السابق"
  },
  "opener": {
   "auto": true,
@@ -102,36 +101,36 @@
   [
    "kcd2-story.mp4",
    22.2,
-   3.0,
+   3.8,
    0.5
   ],
   [
    "kcd2-story.mp4",
    26.5,
-   2.3,
+   2.2,
    0.5
   ],
   [
    "kcd2-story.mp4",
    29.0,
-   1.9,
+   1.8,
    0.5
   ],
   [
    "kcd2-story.mp4",
-   32.6,
-   2.1,
+   46.0,
+   2.4,
    0.5
   ],
   [
    "kcd2-story.mp4",
-   72.0,
+   48.4,
    2.0,
    0.5
   ],
   [
    "kcd2-story.mp4",
-   34.9,
+   50.4,
    1.6,
    0.5
   ]
@@ -142,7 +141,7 @@
    1,
    [
     [
-     "ترك Daniel Vavra استوديو Warhorse\nمطلع 2026 للعمل على فيلم من السلسلة.",
+     "غادر Daniel Vavra\nاستوديو Warhorse في 2026.",
      {
       "size": 40
      }
@@ -154,7 +153,7 @@
    5,
    [
     [
-     "وبحسب TheGamer، شارك لقطات أولى من بيئات\nلعبة RPG يصنعها وحده. ولقيت خطوته\nانتقادات من معجبين، ودعمًا من آخرين.",
+     "وشارك لقطات أولى من لعبة يصنعها وحده.\nولقيت خطوته انتقادات ودعمًا من اللاعبين.",
      {
       "size": 40
      }
@@ -186,6 +185,8 @@
   "reel_x": "تقرير: يقول دانييل فافرا (Daniel Vavra)، المخرج السابق في Kingdom Come، إن الذكاء الاصطناعي التوليدي يسرّع عمله على لعبة يصنعها وحده.",
   "reel_threads": "تقرير: يقول دانييل فافرا (Daniel Vavra)، المخرج السابق في Kingdom Come، إن الذكاء الاصطناعي التوليدي يسرّع عمله على لعبة يصنعها وحده.\n\nالمصدر: TheGamer"
  },
+ "out": "cards/2026-12/vavra-solo-rpg-ai-direct-reel-v2.mp4",
+ "lane_reason": "the self-hosted runner fails at checkout on a leftover git lock",
  "text_fit": {
   "fitted": true,
   "result": "fixed"
@@ -193,18 +194,16 @@
  "stations": {
   "text_fit": {
    "result": "fixed",
-   "at": "2026-12-30T01:21:00Z",
-   "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it"
+   "at": "2026-12-30T01:44:49Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line; cover hook: no complete short form; the plain headline is the hook"
   }
  },
  "stations_log": [
   {
    "result": "fixed",
-   "at": "2026-12-30T01:21:00Z",
-   "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it",
+   "at": "2026-12-30T01:44:49Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line; cover hook: no complete short form; the plain headline is the hook",
    "station": "text_fit"
   }
- ],
- "lane_reason": "the self-hosted runner fails at checkout on a leftover git lock",
- "out": "cards/2026-12/vavra-solo-rpg-ai-direct-reel.mp4"
+ ]
 }
