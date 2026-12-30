@@ -60,7 +60,7 @@
   [
    "gi-dawn.mp4",
    0.0,
-   180.5,
+   45.9,
    [
     [
      0.0,
@@ -133,7 +133,7 @@
  "decision_log": {
   "new": "the cutscene animation To a Dawn Unstained",
   "cover": "(a) the announcement art: the poster of HoYoverse's official post, 1920x1080 (ys.mihoyo.com 168562)",
-  "cut": "one uncut stretch 0 to 180.5 s: the whole cutscene, ends before the logo slates and the server's end-slate seconds"
+  "cut": "one uncut stretch 0 to 45.9 s of the official video: ends before the burned-in Chinese subtitles start at 46 s; the whole 192 s rendered to 152 MB, over GitHub's 100 MB file limit"
  },
  "reel_check": {
   "source read and first report noted": "yes: HoYoLAB official post 47991534 and ys.mihoyo.com 168562",
@@ -167,9 +167,13 @@
    "the official video runs as one uncut stretch; its own scene cuts and fades are part of it"
   ]
  ],
- "out": "cards/2026-12/genshin-to-a-dawn-unstained-direct-reel-v1.mp4",
+ "out": "cards/2026-12/genshin-to-a-dawn-unstained-direct-reel-v2.mp4",
  "note": "Trailer hand-over from the quick desk, 30 Dec 11:09Z. Chinese voice version: the English post embeds YouTube only.",
  "hook": "مشهد سينمائي جديد\nمن Genshin Impact",
  "render_lane": "hosted",
- "lane_reason": "the render server fails at checkout on a leftover lock file"
+ "lane_reason": "the render server fails at checkout on a leftover lock file",
+ "rerender": {
+  "reason": "broken_video",
+  "note": "v1 was 152 MB, over the 100 MB file limit, and could not be saved; the stretch is shortened to the first 45.9 s"
+ }
 }
