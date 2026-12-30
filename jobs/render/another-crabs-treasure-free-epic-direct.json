@@ -38,15 +38,26 @@
  "headline": "لعبة Another Crab's Treasure\nمجانية على Epic",
  "source": "المصدر: Epic Games Store",
  "date": "2026-12-30",
- "out": "cards/2026-12/another-crabs-treasure-free-epic-direct-reel.mp4",
+ "out": "cards/2026-12/another-crabs-treasure-free-epic-direct-reel-v2.mp4",
  "footage": [
   {
-   "file": "acrab-clip.mp4",
-   "repo": "live/2026-12-30/acrab-clip.mp4",
-   "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/a6dd46629a635a2d37a775b8d8844ef01adc511b/live/2026-12-30/acrab-clip.mp4",
+   "file": "acrab-a.mp4",
+   "repo": "live/2026-12-30/acrab-a.mp4",
+   "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/71d30522b63efccd9409d7d4bcd185c862767705/live/2026-12-30/acrab-a.mp4",
    "game": "Another Crab's Treasure",
    "exact_game_ok": true,
-   "seconds": 23.8,
+   "seconds": 12.6,
+   "start": 0,
+   "own_trailer": true,
+   "note": "stretches of the official Aggro Crab Steam launch trailer, letterbox cropped, text cards cut out"
+  },
+  {
+   "file": "acrab-b.mp4",
+   "repo": "live/2026-12-30/acrab-b.mp4",
+   "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/71d30522b63efccd9409d7d4bcd185c862767705/live/2026-12-30/acrab-b.mp4",
+   "game": "Another Crab's Treasure",
+   "exact_game_ok": true,
+   "seconds": 11.2,
    "start": 0,
    "own_trailer": true,
    "note": "stretches of the official Aggro Crab Steam launch trailer, letterbox cropped, text cards cut out"
@@ -64,7 +75,7 @@
  ],
  "shots": [
   [
-   "acrab-clip.mp4",
+   "acrab-a.mp4",
    0.05,
    4.7,
    [
@@ -75,7 +86,7 @@
    ]
   ],
   [
-   "acrab-clip.mp4",
+   "acrab-a.mp4",
    4.85,
    2.3,
    [
@@ -86,9 +97,9 @@
    ]
   ],
   [
-   "acrab-clip.mp4",
+   "acrab-a.mp4",
    7.25,
-   5.3,
+   5.23,
    [
     [
      0.0,
@@ -97,8 +108,8 @@
    ]
   ],
   [
-   "acrab-clip.mp4",
-   12.65,
+   "acrab-b.mp4",
+   0.05,
    3.6,
    [
     [
@@ -108,8 +119,8 @@
    ]
   ],
   [
-   "acrab-clip.mp4",
-   16.35,
+   "acrab-b.mp4",
+   3.75,
    5.6,
    [
     [
@@ -119,8 +130,8 @@
    ]
   ],
   [
-   "acrab-clip.mp4",
-   22.05,
+   "acrab-b.mp4",
+   9.45,
    1.7,
    [
     [
@@ -231,5 +242,9 @@
  "angle": {
   "why_now": "العرض ينتهي مساء الخميس 31 ديسمبر بتوقيت دبي.",
   "what_it_means_here": "يمكن إضافة اللعبة دون دفع خلال يوم واحد."
+ },
+ "rerender": {
+  "reason": "broken_video",
+  "note": "v1: end-slate rule replaced the second half of the body with a still of the cover"
  }
 }
