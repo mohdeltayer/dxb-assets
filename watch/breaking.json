@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-30T08:52:10Z",
- "seq": 2338,
+ "generated_at": "2026-12-30T09:52:10Z",
+ "seq": 2339,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [],
  "recent": [
@@ -177,13 +177,10 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-30T08:50:11Z",
+  "last_poll_at": "2026-12-30T09:50:21Z",
   "sources_enabled": 112,
-  "sources_ok": 109,
-  "sources_failing": 2,
-  "failed": [
-   "Bungie (YouTube) (HTTP 503, 4x)",
-   "Square Enix (YouTube) (HTTP 503, 4x)"
-  ]
+  "sources_ok": 111,
+  "sources_failing": 0,
+  "failed": []
  }
 }
