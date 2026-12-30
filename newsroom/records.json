@@ -21262,11 +21262,15 @@
    "quick": {
     "slot": "2026-12-30T19:15:00+04:00",
     "state": "scheduled"
+   },
+   "reel": {
+    "slot": "2026-12-30T15:35:00Z",
+    "state": "scheduled"
    }
   },
-  "note": "quick scheduled for 2026-12-30T19:15:00+04:00 (was: building)",
-  "since": "2026-12-30T14:14:33Z",
-  "slot": "2026-12-30T19:15:00+04:00",
+  "note": "reel scheduled for 2026-12-30T15:35:00Z",
+  "since": "2026-12-30T14:50:19Z",
+  "slot": "2026-12-30T15:35:00Z",
   "state": "scheduled"
  },
  "2026-12-30-palm-sugar-switch-january-11": {
@@ -21570,13 +21574,31 @@
   "forms": {
    "reel": {
     "slot": "2026-12-30T14:35:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
+   },
+   "story": {
+    "state": "published"
    }
   },
-  "note": "reel scheduled for 2026-12-30T14:35:00Z (was: building)",
-  "since": "2026-12-30T14:17:41Z",
+  "note": "reel live 2026-12-30T18:35:00+04:00 (was: scheduled)",
+  "published": [
+   {
+    "kind": "story",
+    "published_at": "2026-12-30T14:50:31Z"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-30T18:35:00+04:00",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-30T14:50:31Z",
+  "reel_at": "2026-12-30T18:35:00+04:00",
+  "since": "2026-12-30T18:35:00+04:00",
   "slot": "2026-12-30T14:35:00Z",
-  "state": "scheduled"
+  "state": "published",
+  "story_at": "2026-12-30T14:50:31Z"
  },
  "vampire-party": {
   "forms": {
