@@ -19658,7 +19658,7 @@
   "story_at": "2026-12-29T15:29:08Z"
  },
  "2026-12-29-bocage-release-march-2": {
-  "commission": "quick",
+  "commission": "reel",
   "forms": {
    "quick": {
     "slot": "2026-12-29T22:24:00+04:00",
@@ -19860,22 +19860,28 @@
    },
    "reel": {
     "slot": "2026-12-30T02:30:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-30T02:30:00Z (was: quick_out)",
+  "note": "reel live 2026-12-30T02:30:00Z (was: scheduled)",
   "published": [
    {
     "kind": "quick",
     "published_at": "2026-12-29T22:00:39Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-30T02:38:50Z"
    }
   ],
   "published_at": "2026-12-29T22:00:39Z",
   "quick_at": "2026-12-29T22:00:39Z",
-  "since": "2026-12-29T22:59:58Z",
+  "reel_at": "2026-12-30T02:38:50Z",
+  "since": "2026-12-30T02:30:00Z",
   "slot": "2026-12-30T02:30:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-29-ff14-soundtrack-youtube-stream": {
   "commission": "quick",
