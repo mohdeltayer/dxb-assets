@@ -458537,5 +458537,111 @@
   "setup_min": 0.58,
   "story": "russia-4a-games-metro-2039-direct",
   "upload_secs": 7.0
+ },
+ {
+  "name": "genshin-snow-falls-special-ep-direct-reel-v2.mp4",
+  "profile": "standard",
+  "at": "2026-12-30T05:54Z",
+  "stages": {
+   "checks": 9.6,
+   "montage": 76.5,
+   "text": 146.4,
+   "audio": 1.9,
+   "outro": 147.1
+  },
+  "total": 381.5,
+  "lane": "runner",
+  "queued_at": "2026-12-30T05:45:25Z",
+  "finished_at": "2026-12-30T05:54Z",
+  "render_min": 6.36,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "gi-snowfalls-ep.mp4",
+    "start": 2.8,
+    "width": 1280,
+    "height": 720,
+    "fps": 25.0,
+    "mbps": 1.68,
+    "rows": 720,
+    "zoom": 0.84,
+    "zoom_fill": 2.67,
+    "lowbit": true
+   }
+  ],
+  "source_summary": {
+   "min_height": 720,
+   "max_zoom": 0.84,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 2.67,
+   "lowbit_shots": 1
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "job sets audio_split false"
+  },
+  "cover_source": "hook-first (named by the job: gi-snowfalls-cover.jpg)",
+  "cover_rung": "hook-first: named picture",
+  "cover_art": "named by the job: gi-snowfalls-cover.jpg",
+  "cover_rule4": "hook-first checks: whole face, the head is cut at the top, a face in the shade of the text",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -9.15,
+   "input_tp": 0.36,
+   "gain_db": -4.85,
+   "target": -14.0,
+   "card_untouched_from": 131.767,
+   "result": "fixed",
+   "what": "body -9.2 LUFS, 0.4 dBTP: one gain of -4.85 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 26.6,
+   "still_share": 0.247,
+   "longest_still": 3.7,
+   "cuts_per_10s": 2.96,
+   "held_under_text": 0.002,
+   "secs": 131.7,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 15.4,
+   "shots": 5.0,
+   "checks": 19.9,
+   "render": 587.2,
+   "after": 64.3
+  },
+  "softgate": {
+   "warnings": 4,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 0,
+     "step": "frames",
+     "why": "kept: face cut by the edge; soft or blurred (3.6); source text: [text] [text]"
+    },
+    {
+     "kind": "picture",
+     "slot": 0,
+     "step": "a",
+     "why": "blocked (end slate): moved to gi-snowfalls-ep.mp4 at 2.8 s (evenly spaced)"
+    }
+   ]
+  },
+  "runner": "actions",
+  "cores": 4,
+  "job_secs": 692,
+  "mem_total_mb": 15983,
+  "mem_start_mb": 1624,
+  "peak_mem_mb": 3154,
+  "disk_total_mb": 147813,
+  "disk_start_mb": 62144,
+  "peak_disk_mb": 68981,
+  "min_disk_free_mb": 78815,
+  "setup_min": 0.58,
+  "story": "genshin-snow-falls-special-ep-direct"
  }
 ]
