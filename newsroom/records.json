@@ -20064,22 +20064,28 @@
    },
    "reel": {
     "slot": "2026-12-30T00:30:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-30T00:30:00Z (was: quick_out)",
+  "note": "reel live 2026-12-30T00:31:34Z (was: scheduled)",
   "published": [
    {
     "kind": "quick",
     "published_at": "2026-12-29T21:00:41Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-30T00:35:37Z"
    }
   ],
   "published_at": "2026-12-29T21:00:41Z",
   "quick_at": "2026-12-29T21:00:41Z",
-  "since": "2026-12-29T23:27:37Z",
+  "reel_at": "2026-12-30T00:35:37Z",
+  "since": "2026-12-30T00:31:34Z",
   "slot": "2026-12-30T00:30:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-29-gunvolt-luminous-avenger-ix3-second-half-2027": {
   "commission": "quick",
@@ -20088,6 +20094,10 @@
     "slot": "2026-12-30T01:40:00+04:00",
     "state": "published",
     "via": "buffer"
+   },
+   "reel": {
+    "slot": "2026-12-30T08:30:00+04:00",
+    "state": "scheduled"
    }
   },
   "note": "quick live 2026-12-29T21:40:09Z (was: scheduled)",
@@ -20103,6 +20113,18 @@
   "since": "2026-12-29T21:40:09Z",
   "slot": "2026-12-30T01:40:00+04:00",
   "state": "published"
+ },
+ "2026-12-29-gunvolt-luminous-avenger-ix3-second-half-2027-r2": {
+  "forms": {
+   "reel": {
+    "slot": "2026-12-30T04:30:00Z",
+    "state": "scheduled"
+   }
+  },
+  "note": "reel scheduled for 2026-12-30T04:30:00Z",
+  "since": "2026-12-30T00:35:25Z",
+  "slot": "2026-12-30T04:30:00Z",
+  "state": "scheduled"
  },
  "2026-12-29-halo-mcc-pc-multiplayer-rce-report": {
   "commission": "reel",
@@ -20620,12 +20642,13 @@
    },
    {
     "kind": "reel",
-    "published_at": "2026-12-29T23:42:26Z"
+    "published_at": "2026-12-29T23:30:35Z",
+    "via": "buffer"
    }
   ],
   "published_at": "2026-12-29T19:45:14Z",
   "quick_at": "2026-12-29T19:45:14Z",
-  "reel_at": "2026-12-29T23:42:26Z",
+  "reel_at": "2026-12-29T23:30:35Z",
   "since": "2026-12-29T19:45:14Z",
   "slot": "2026-12-29T23:45:00+04:00",
   "state": "published"
