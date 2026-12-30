@@ -107,7 +107,7 @@
    "metro-2039-tga-cut.mp4",
    8.43,
    2.5,
-   0.5
+   0.0
   ],
   [
    "metro-2039-tga-cut.mp4",
@@ -204,6 +204,14 @@
   "text_fit": {
    "result": "pass",
    "at": "2026-12-30T04:36:15Z"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-30T04:37:57Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-30T04:37:57Z"
   }
  },
  "stations_log": [
@@ -211,6 +219,42 @@
    "result": "pass",
    "at": "2026-12-30T04:36:15Z",
    "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-30T04:37:57Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-30T04:37:57Z",
+   "station": "assets"
   }
- ]
+ ],
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "distinct_pictures": 0,
+ "freshness": {
+  "assets": [
+   {
+    "file": "metro-2039-tga-cut.mp4",
+    "kind": "video",
+    "date": "2026-12-10",
+    "how": "published"
+   },
+   {
+    "file": "metro-2039-hero-cover.jpg",
+    "kind": "keyart",
+    "date": null,
+    "how": "unknown"
+   }
+  ],
+  "latest_release": null,
+  "actions": [],
+  "secs": 0.0
+ }
 }
