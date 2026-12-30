@@ -20999,13 +20999,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-30T10:10:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-30T10:10:00+04:00",
-  "since": "2026-12-30T06:02:11Z",
+  "note": "quick live 2026-12-30T06:10:12Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-30T06:10:12Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-30T06:10:12Z",
+  "quick_at": "2026-12-30T06:10:12Z",
+  "since": "2026-12-30T06:10:12Z",
   "slot": "2026-12-30T10:10:00+04:00",
-  "state": "scheduled"
+  "state": "quick_out"
  },
  "2026-12-30-palm-sugar-switch-january-11": {
   "commission": "quick",
