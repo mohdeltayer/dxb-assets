@@ -20132,13 +20132,22 @@
   "forms": {
    "reel": {
     "slot": "2026-12-30T04:30:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-30T04:30:00Z",
-  "since": "2026-12-30T00:35:25Z",
+  "note": "reel live 2026-12-30T04:30:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-30T05:30:55Z"
+   }
+  ],
+  "published_at": "2026-12-30T05:30:55Z",
+  "reel_at": "2026-12-30T05:30:55Z",
+  "since": "2026-12-30T04:30:00Z",
   "slot": "2026-12-30T04:30:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-29-halo-mcc-pc-multiplayer-rce-report": {
   "commission": "reel",
@@ -20926,7 +20935,8 @@
    },
    "reel": {
     "slot": "2026-12-30T05:00:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
   "note": "quick live 2026-12-30T01:10:07Z (was: scheduled)",
@@ -20935,10 +20945,15 @@
     "kind": "quick",
     "published_at": "2026-12-30T01:10:07Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-30T05:30:55Z"
    }
   ],
   "published_at": "2026-12-30T01:10:07Z",
   "quick_at": "2026-12-30T01:10:07Z",
+  "reel_at": "2026-12-30T05:30:55Z",
   "since": "2026-12-30T01:10:07Z",
   "slot": "2026-12-30T05:10:00+04:00",
   "state": "published"
