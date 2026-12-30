@@ -81,14 +81,39 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-30T20:37:36Z",
+   "by": "p2-reel-copyedit-helper-a055",
+   "hash_read": "ab864440dde3def19be64a6cbc308aff3dcf35bc3e9992e001fed9d8a3230ac3",
+   "claims": 10,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "hook_first_block",
+     "text": "أزياء FITS\nفي FF7",
+     "why": "The block with its line under it never says Revelation. FF7 alone also means the original game (and the Remake series has other entries), so a viewer of the first screen or profile grid cannot tell which game this is about and may think FITS is in the original FF7. The source says FITS is new to Final Fantasy VII Revelation."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-30T20:38:02Z",
+   "by": "p2-reel-copyedit-helper-ab65",
+   "hash_read": "7e1aa0072596552009c19f77580c7e03eade979c8776067d1ef183aec202d2be",
+   "claims": 10,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
  "event": "interview",
  "approval": {
-  "id": "ce-c28146c96e80",
-  "hash": "c28146c96e80549ec3dcdc83c51a8b06e536e3311a03e678c895326a68e219d9",
-  "at": "2026-12-30T20:30:58Z",
-  "by": "p2-reel-copyedit-helper-a427",
-  "round": 5
+  "id": "ce-7e1aa0072596",
+  "hash": "7e1aa0072596552009c19f77580c7e03eade979c8776067d1ef183aec202d2be",
+  "at": "2026-12-30T20:38:02Z",
+  "by": "p2-reel-copyedit-helper-ab65",
+  "round": 7
  }
 }

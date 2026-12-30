@@ -10,7 +10,7 @@
  "showcase_fit": "full",
  "showcase_rows": 3,
  "head_size": 62,
- "story_blocks": true,
+ "story_blocks": false,
  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
  "max_zoom": 2.0,
  "built_by": "production-2",
@@ -99,25 +99,25 @@
   [
    "ff7fits-blackmage.jpg",
    null,
-   3.8,
+   4.0,
    0.55
   ],
   [
    "ff7fits-warrior.jpg",
    null,
-   3.8,
+   4.0,
    0.6
   ],
   [
    "ff7fits-knight.jpg",
    null,
-   3.8,
+   4.0,
    0.4
   ],
   [
    "ff7fits-summoner.jpg",
    null,
-   3.8,
+   4.0,
    0.5
   ],
   [
@@ -130,10 +130,34 @@
  "lines": [
   [
    0,
+   0,
+   [
+    [
+     "الساحر الأسود: متخصص في\nالسحر العنصري القوي.",
+     {
+      "size": 40
+     }
+    ]
+   ]
+  ],
+  [
+   1,
+   1,
+   [
+    [
+     "المحارب: متخصص في\nقدرات هجومية متنوعة.",
+     {
+      "size": 40
+     }
+    ]
+   ]
+  ],
+  [
+   2,
    2,
    [
     [
-     "الساحر الأسود: متخصص في السحر العنصري القوي.\nالمحارب: متخصص في قدرات هجومية متنوعة.\nالفارس: متخصص في الدفاع ودعم الفريق كله.",
+     "الفارس: متخصص في الدفاع\nودعم الفريق كله.",
      {
       "size": 40
      }
@@ -142,10 +166,22 @@
   ],
   [
    3,
+   3,
+   [
+    [
+     "المستدعي: متخصص في الهجمات\nالمنسقة مع الكائنات المستدعاة.",
+     {
+      "size": 40
+     }
+    ]
+   ]
+  ],
+  [
+   4,
    4,
    [
     [
-     "المستدعي: متخصص في الهجمات المنسقة\nمع الكائنات المستدعاة. ويقول فريق التطوير\nإنه أراد نظامًا يبدو جيدًا ويلفت الانتباه.",
+     "ويقول فريق التطوير إنه أراد\nنظامًا يبدو جيدًا ويلفت الانتباه.",
      {
       "size": 40
      }
@@ -184,8 +220,8 @@
  "hook_short": "أزياء FITS\nفي FF7 Revelation",
  "opener_hook": "أزياء FITS\nفي FF7 Revelation",
  "hook_first": {
-  "block": "أزياء FITS",
-  "line": "أربعة أنواع في FF7 Revelation"
+  "block": "أزياء FITS\nفي Revelation",
+  "line": "أربعة أنواع في لعبة FF7"
  },
  "bed_reason": "interview news over official stills: no footage sound, our bed",
  "stills_reason": {
@@ -220,24 +256,9 @@
   "reel_x": "حوار: أربعة أزياء قتالية في FINAL FANTASY VII Revelation، لكل منها قدراته ومظهره: الساحر الأسود والمحارب والفارس والمستدعي.",
   "reel_threads": "حوار: أربعة أزياء قتالية في FINAL FANTASY VII Revelation، لكل منها قدراته ومظهره: الساحر الأسود والمحارب والفارس والمستدعي.\n\nالمصدر: Game Informer وسكوير إنكس"
  },
- "out": "cards/2026-12/ff7-revelation-fits-direct-reel-v1.mp4",
- "text_fit": {
-  "fitted": true,
-  "result": "fixed"
+ "rerender": {
+  "reason": "split sentence and cover without the game",
+  "note": "story blocks off so each line is whole on its own screen; cover block names FF7"
  },
- "stations": {
-  "text_fit": {
-   "result": "fixed",
-   "at": "2026-12-30T20:31:49Z",
-   "what": "lines 1-5: reading time: two whole clauses share one line; lines 1-5: reading time: a line is still short of its shots; the render lengthens the shot under it"
-  }
- },
- "stations_log": [
-  {
-   "result": "fixed",
-   "at": "2026-12-30T20:31:49Z",
-   "what": "lines 1-5: reading time: two whole clauses share one line; lines 1-5: reading time: a line is still short of its shots; the render lengthens the shot under it",
-   "station": "text_fit"
-  }
- ]
+ "out": "cards/2026-12/ff7-revelation-fits-direct-reel-v2.mp4"
 }
