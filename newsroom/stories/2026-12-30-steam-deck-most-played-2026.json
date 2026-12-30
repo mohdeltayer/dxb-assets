@@ -57,13 +57,22 @@
  "stations": {
   "text_fit": {
    "result": "pass",
-   "at": "2026-12-30T12:23:01Z",
+   "at": "2026-12-30T12:23:24Z",
    "what": "cover hook: no form fits two lines by the estimate; the cover's own font check decides"
   },
   "date": {
    "result": "pass",
    "at": "2026-12-30T12:22:32Z",
    "what": "deadline 31 Dec 11:37Z (24 h from the first report, 23 h 14 min left)"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-30T12:23:24Z"
+  },
+  "sound": {
+   "result": "fixed",
+   "at": "2026-12-30T12:23:24Z",
+   "what": "numbers Reel: our bed, the trailer track slay-the-spire-2-ai-80-percent-win-rate-automaton-slay-the-spire-2-gameplay-trailer.mp4 ignored"
   }
  },
  "stations_log": [
@@ -78,6 +87,23 @@
    "at": "2026-12-30T12:22:32Z",
    "what": "deadline 31 Dec 11:37Z (24 h from the first report, 23 h 14 min left)",
    "station": "date"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-30T12:23:24Z",
+   "what": "cover hook: no form fits two lines by the estimate; the cover's own font check decides",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-30T12:23:24Z",
+   "station": "assets"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-30T12:23:24Z",
+   "what": "numbers Reel: our bed, the trailer track slay-the-spire-2-ai-80-percent-win-rate-automaton-slay-the-spire-2-gameplay-trailer.mp4 ignored",
+   "station": "sound"
   }
  ],
  "deadline": "2026-12-31T11:37:00Z",

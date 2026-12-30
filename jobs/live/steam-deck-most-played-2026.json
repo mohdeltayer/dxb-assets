@@ -181,11 +181,7 @@
  "template": "trailer",
  "skin": "house",
  "cut": false,
- "track": [
-  "slay-the-spire-2-ai-80-percent-win-rate-automaton-slay-the-spire-2-gameplay-trailer.mp4",
-  0.0
- ],
- "track_from_first_shot": true,
+ "track": "bed",
  "angle": {
   "why_now": "نشرت القائمة اليوم مع نهاية العام",
   "what_it_means_here": "ترتيب يبين ما لعبه أصحاب Steam Deck أكثر خلال 2026"
@@ -219,8 +215,17 @@
  "stations": {
   "text_fit": {
    "result": "pass",
-   "at": "2026-12-30T12:23:01Z",
+   "at": "2026-12-30T12:23:24Z",
    "what": "cover hook: no form fits two lines by the estimate; the cover's own font check decides"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-30T12:23:24Z"
+  },
+  "sound": {
+   "result": "fixed",
+   "at": "2026-12-30T12:23:24Z",
+   "what": "F1 numbers Reel: our bed, the trailer track slay-the-spire-2-ai-80-percent-win-rate-automaton-slay-the-spire-2-gameplay-trailer.mp4 ignored"
   }
  },
  "stations_log": [
@@ -229,6 +234,45 @@
    "at": "2026-12-30T12:23:01Z",
    "what": "cover hook: no form fits two lines by the estimate; the cover's own font check decides",
    "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-30T12:23:24Z",
+   "station": "assets"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-30T12:23:24Z",
+   "what": "cover hook: no form fits two lines by the estimate; the cover's own font check decides",
+   "station": "text_fit"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-30T12:23:24Z",
+   "what": "F1 numbers Reel: our bed, the trailer track slay-the-spire-2-ai-80-percent-win-rate-automaton-slay-the-spire-2-gameplay-trailer.mp4 ignored",
+   "station": "sound"
+  }
+ ],
+ "max_zoom": 2.0,
+ "line": {
+  "hash": "8d1ec5b8a81c36b4",
+  "done": [
+   "assets",
+   "sound",
+   "text_fit"
+  ],
+  "at": "2026-12-30T12:23:24Z"
+ },
+ "track_ignored": [
+  "slay-the-spire-2-ai-80-percent-win-rate-automaton-slay-the-spire-2-gameplay-trailer.mp4",
+  0.0
+ ],
+ "bed_reason": "numbers Reel: our bed, the trailer track ignored (station F1)",
+ "sound_station": [
+  {
+   "rule": "F1",
+   "result": "fixed",
+   "what": "numbers Reel: our bed, the trailer track slay-the-spire-2-ai-80-percent-win-rate-automaton-slay-the-spire-2-gameplay-trailer.mp4 ignored"
   }
  ]
 }

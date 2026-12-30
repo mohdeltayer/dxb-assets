@@ -102,7 +102,7 @@
    }
   ]
  },
- "job": null,
+ "job": "jobs/live/steam-deck-most-played-2026.json",
  "done": {
   "date": {
    "result": "pass",
@@ -115,18 +115,42 @@
    "note": "publer gate (build, server: repository logs and snapshot, 70 posts): 2026-12-30-steam-deck-most-played-2026: no scheduled or recent post of this story, game and topic",
    "at": "2026-12-30T12:21:49Z",
    "secs": 0.41
-  }
- },
- "inflight": {
+  },
   "template": {
-   "token": "2026-12-30T12:22:04Z",
-   "since": "2026-12-30T12:22:04Z"
+   "result": "pass",
+   "note": "story file and job built (slip.yml, 48 s)",
+   "at": "2026-12-30T12:23:24Z",
+   "secs": 80.36
+  },
+  "text_fit": {
+   "result": "pass",
+   "note": "cover hook: no form fits two lines by the estimate; the cover's own font check decides",
+   "at": "2026-12-30T12:23:24Z",
+   "secs": 0.05
+  },
+  "assets": {
+   "result": "pass",
+   "note": "",
+   "at": "2026-12-30T12:23:24Z",
+   "secs": 0.11
+  },
+  "sound": {
+   "result": "fixed",
+   "note": "numbers Reel: our bed, the trailer track slay-the-spire-2-ai-80-percent-win-rate-automaton-slay-the-spire-2-gameplay-trailer.mp4 ignored",
+   "at": "2026-12-30T12:23:24Z",
+   "secs": 0.03
   }
  },
+ "inflight": {},
  "work": {},
  "stopped": null,
  "finished_at": null,
  "first_report_at": "2026-12-30T11:37:36Z",
  "deadline": "2026-12-31T11:37:00Z",
- "big": false
+ "big": false,
+ "waiting": {
+  "station": "build",
+  "why": "the approval is void: a word changed after it was given (read again)",
+  "since": "2026-12-30T12:23:24Z"
+ }
 }
