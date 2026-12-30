@@ -34,7 +34,7 @@
  "chip": "تحديث",
  "certainty": "unverified",
  "kind_news": "update",
- "headline": "منقّب: تحديث في GTA VI\nيصعّب علاقة Jason وLucia",
+ "headline": "منقّب: تحديث في GTA VI\nيصعّب علاقة Jason و Lucia",
  "source": "المصدر: ديكسرتو (Dexerto)",
  "date": "2026-12-30",
  "footage": [
@@ -158,22 +158,10 @@
   ],
   [
    2,
-   3,
-   [
-    [
-     "وقلّص أيضًا مهلة بدء تراجعها\nمن 6 ساعات إلى 3 بتوقيت اللعبة.",
-     {
-      "size": 40
-     }
-    ]
-   ]
-  ],
-  [
-   4,
    5,
    [
     [
-     "ولم تؤكد روكستار، مطورة لعبة الأكشن هذه،\nالتغيير بعد.",
+     "وقلّص أيضًا مهلة بدء تراجعها من 6 ساعات\nإلى 3 بتوقيت اللعبة. ولم تؤكد روكستار،\nمطورة لعبة الأكشن هذه، التغيير بعد.",
      {
       "size": 40
      }
@@ -203,5 +191,24 @@
  },
  "render_lane": "hosted",
  "lane_reason": "the render server fails at checkout on a leftover lock file",
- "note": "Story marked quick only; fits WHAT IS A REEL (a report about the game, official footage only)."
+ "note": "Story marked quick only; fits WHAT IS A REEL (a report about the game, official footage only).",
+ "text_fit": {
+  "fitted": true,
+  "result": "fixed"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fixed",
+   "at": "2026-12-30T13:48:15Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fixed",
+   "at": "2026-12-30T13:48:15Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it",
+   "station": "text_fit"
+  }
+ ]
 }

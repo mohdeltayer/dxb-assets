@@ -460661,5 +460661,182 @@
   "setup_min": 0.53,
   "story": "zzz-35-in-our-times-teaser-direct",
   "upload_secs": 6.0
+ },
+ {
+  "name": "gta-vi-relationship-tex2-direct-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-30T14:02Z",
+  "stages": {
+   "checks": 10.6,
+   "montage": 26.9,
+   "text": 48.0,
+   "audio": 0.5,
+   "outro": 40.3
+  },
+  "total": 126.3,
+  "lane": "runner",
+  "queued_at": "2026-12-30T13:47:33Z",
+  "finished_at": "2026-12-30T14:02Z",
+  "render_min": 2.1,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "gtavi-trailer-2.mp4",
+    "start": 60.9,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 8.79,
+    "rows": 864,
+    "zoom": 0.56,
+    "zoom_fill": 2.22,
+    "lowbit": false
+   },
+   {
+    "shot": 1,
+    "file": "gtavi-trailer-2.mp4",
+    "start": 7.01,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 8.79,
+    "rows": 864,
+    "zoom": 0.56,
+    "zoom_fill": 2.22,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "gtavi-trailer-2.mp4",
+    "start": 14.2,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 8.79,
+    "rows": 864,
+    "zoom": 0.56,
+    "zoom_fill": 2.22,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "gtavi-trailer-2.mp4",
+    "start": 19.2,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 8.79,
+    "rows": 864,
+    "zoom": 0.56,
+    "zoom_fill": 2.22,
+    "lowbit": false
+   },
+   {
+    "shot": 4,
+    "file": "gtavi-trailer-2.mp4",
+    "start": 24.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 8.79,
+    "rows": 864,
+    "zoom": 0.56,
+    "zoom_fill": 2.22,
+    "lowbit": false
+   },
+   {
+    "shot": 5,
+    "file": "gtavi-trailer-2.mp4",
+    "start": 28.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 8.79,
+    "rows": 864,
+    "zoom": 0.56,
+    "zoom_fill": 2.22,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 0.56,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 2.22,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "hook-first (named by the job: gta6-lucia-keyart.png)",
+  "cover_rung": "hook-first: named picture",
+  "cover_art": "named by the job: gta6-lucia-keyart.png",
+  "cover_rule4": "hook-first checks: perhaps a face, a face cut by the edge",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -18.97,
+   "input_tp": -5.84,
+   "gain_db": 4.84,
+   "target": -14.0,
+   "card_untouched_from": 21.867,
+   "result": "fixed",
+   "what": "body -19.0 LUFS, -5.8 dBTP: one gain of +4.84 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 15.7,
+   "still_share": 0.179,
+   "longest_still": 1.8,
+   "cuts_per_10s": 3.21,
+   "held_under_text": 0.009,
+   "secs": 21.8,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 274.5,
+   "shots": 302.6,
+   "checks": 65.6,
+   "render": 297.5,
+   "after": 49.7
+  },
+  "softgate": {
+   "warnings": 3,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 1,
+     "step": "frames",
+     "why": "moved to gtavi-trailer-2.mp4 at 7.01 s (soft or blurred (3.1))"
+    },
+    {
+     "kind": "hook",
+     "slot": 0,
+     "step": "story",
+     "why": "Lucia and Jason face to face (by eye) (gtavi-trailer-2 at 60.9 s), matches the story (score 6)"
+    },
+    {
+     "kind": "text",
+     "slot": "line 1",
+     "step": "a",
+     "why": "5.2 s of 5.9 s: shot 1 lengthened by 0.76 s"
+    }
+   ]
+  },
+  "runner": "actions",
+  "cores": 4,
+  "job_secs": 991,
+  "mem_total_mb": 15983,
+  "mem_start_mb": 1950,
+  "peak_mem_mb": 3009,
+  "disk_total_mb": 147813,
+  "disk_start_mb": 62128,
+  "peak_disk_mb": 65117,
+  "min_disk_free_mb": 82679,
+  "setup_min": 0.43,
+  "story": "gta-vi-relationship-tex2-direct"
  }
 ]
