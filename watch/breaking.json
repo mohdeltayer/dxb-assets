@@ -1,10 +1,29 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-30T17:00:33Z",
- "seq": 2349,
+ "generated_at": "2026-12-30T17:10:17Z",
+ "seq": 2350,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 60361,
+   "source": "Marvel Entertainment (YouTube)",
+   "source_kind": "youtube",
+   "title": "Cyclops and Magneto VS Madelyne Pryor 💥",
+   "url": "https://www.youtube.com/shorts/gHQgzrmnm9c",
+   "published": "2026-12-30T17:00Z",
+   "first_seen": "2026-12-30T17:10:12Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i4.ytimg.com/vi/gHQgzrmnm9c/hqdefault.jpg"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 2350
+  }
+ ],
+ "recent": [
   {
    "id": 60342,
    "source": "Xbox Wire",
@@ -21,9 +40,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 2349
-  }
- ],
- "recent": [
+  },
   {
    "id": 60329,
    "source": "PlayStation Blog",
@@ -153,28 +170,11 @@
    ],
    "breaking_source": true,
    "breaking_seq": 2320
-  },
-  {
-   "id": 59591,
-   "source": "Xbox Wire",
-   "source_kind": "official",
-   "title": "Introducing the Lunar New Year Special Edition Controller",
-   "url": "https://news.xbox.com/en-us/2026/12/29/xbox-lunar-new-year-special-edition-controller/",
-   "published": "2026-12-29T17:05Z",
-   "first_seen": "2026-12-29T17:05:11Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Breaker-Series-Image-b7333c61ca19ab4c9dc5.jpg"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 2319
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-30T17:00:11Z",
+  "last_poll_at": "2026-12-30T17:10:12Z",
   "sources_enabled": 112,
   "sources_ok": 112,
   "sources_failing": 0,
