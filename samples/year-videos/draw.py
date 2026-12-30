@@ -45,13 +45,17 @@ def big(year,rows,last=False):
     else:
         t=v['ask']; d.text((c,78),t,font=fit(t,'Bold',range(76,50,-2),PW-60,**AR),fill=GOLD,anchor='mm',**AR)
         d.text((c,158),'اللقطات من العروض الرسمية',font=F('Bold',38),fill=INK,anchor='mm',**AR)
-        names=list(dict.fromkeys(g[4] for g in v['games'])); f=F('Medium',30); L=[]; cur=''
-        for n in names:
-            q=(cur+' · '+n) if cur else n
-            if f.getlength(q)>PW-70: L.append(cur); cur=n
-            else: cur=q
-        L.append(cur); assert len(L)<=4,L
-        for i,l in enumerate(L): d.text((c,(206 if len(L)<4 else 202)+i*37),l,font=f,fill=(0xC9,0xC8,0xE6),anchor='mm')
+        names=list(dict.fromkeys(g[4] for g in v['games']))
+        for z in range(36,27,-1):                       # the publishers, as large as four rows allow
+            f=F('Medium',z); L=[]; cur=''
+            for n in names:
+                q=(cur+' · '+n) if cur else n
+                if f.getlength(q)>PW-44: L.append(cur); cur=n
+                else: cur=q
+            L.append(cur)
+            if len(L)<=4: break
+        assert len(L)<=4,L
+        for i,l in enumerate(L): d.text((c,(208 if len(L)<4 else 201)+i*38),l,font=f,fill=(0xDC,0xDB,0xF2),anchor='mm')
     return rgba(im)
 
 if __name__=='__main__':
