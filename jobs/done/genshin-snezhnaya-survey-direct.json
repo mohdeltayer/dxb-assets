@@ -86,20 +86,20 @@
  "shots": [
   [
    "gi-horned-steed.mp4",
-   6.8,
-   2.2,
+   7.84,
+   1.16,
    0.5
   ],
   [
    "gi-horned-steed.mp4",
    54.6,
-   2.6,
+   4.15,
    0.5
   ],
   [
    "gi-horned-steed.mp4",
    75.4,
-   2.4,
+   1.89,
    0.5
   ],
   [
@@ -185,6 +185,14 @@
    "result": "fixed",
    "at": "2026-12-30T03:20:53Z",
    "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-30T03:29:41Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-30T03:29:41Z"
   }
  },
  "stations_log": [
@@ -193,7 +201,46 @@
    "at": "2026-12-30T03:20:53Z",
    "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it",
    "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-30T03:29:41Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-30T03:29:41Z",
+   "station": "assets"
   }
  ],
- "out": "cards/2026-12/genshin-snezhnaya-survey-direct-reel.mp4"
+ "out": "cards/2026-12/genshin-snezhnaya-survey-direct-reel.mp4",
+ "story_blocks": true,
+ "jingle": "rec_calm",
+ "sound": "rec_calm",
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "distinct_pictures": 0,
+ "freshness": {
+  "assets": [
+   {
+    "file": "gi-horned-steed.mp4",
+    "kind": "video",
+    "date": "2026-12-29",
+    "how": "published"
+   },
+   {
+    "file": "gi-survey-traveler-cover.jpg",
+    "kind": "keyart",
+    "date": null,
+    "how": "unknown"
+   }
+  ],
+  "latest_release": null,
+  "actions": [],
+  "secs": 0.0
+ }
 }
