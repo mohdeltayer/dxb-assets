@@ -14,7 +14,7 @@
  "max_zoom": 2.0,
  "built_by": "production-2",
  "story_class": "news",
- "render_lane": "server",
+ "render_lane": "hosted",
  "name": "gunvolt-ix3-second-half-2027-direct-r2",
  "story": "2026-12-29-gunvolt-luminous-avenger-ix3-second-half-2027-r2",
  "game": "Gunvolt Chronicles: Luminous Avenger iX 3",
@@ -190,5 +190,6 @@
  "text_fit": {
   "fitted": true,
   "result": "pass"
- }
+ },
+ "lane_reason": "the self-hosted runner fails at checkout on a leftover git lock"
 }
