@@ -33,13 +33,13 @@
  "headline": "روسيا تصنّف مطور Metro\nمنظمة غير مرغوب فيها",
  "source": "المصدر: Novaya Gazeta Europe",
  "date": "2026-12-30",
- "spoken": "يعرّض القرار من يشارك في عمل استوديو 4A Games أو يموله للملاحقة القضائية. ولم يُعرف بعد سبب تصنيف الاستوديو. ويُنتظر صدور Metro 2039 يوم 4 فبراير 2027.",
- "hook": "روسيا تحظر\nمطور Metro 2039",
- "hook_short": "روسيا تحظر\nمطور Metro 2039",
- "opener_hook": "روسيا تحظر\nمطور Metro 2039",
+ "spoken": "يعرّض القرار العاملين معه ومموليه للملاحقة القضائية. ولم يُعرف بعد سبب تصنيف الاستوديو. ويُنتظر صدور لعبته يوم 4 فبراير 2027.",
+ "hook": "حظر مطور Metro\nفي روسيا",
+ "hook_short": "حظر مطور Metro\nفي روسيا",
+ "opener_hook": "حظر مطور Metro\nفي روسيا",
  "hook_first": {
-  "block": "روسيا تحظر",
-  "line": "مطور Metro 2039"
+  "block": "حظر مطور Metro",
+  "line": "في روسيا"
  },
  "opener": {
   "auto": true,
@@ -107,7 +107,7 @@
    "metro-2039-tga-cut.mp4",
    8.43,
    2.5,
-   0.0
+   0.5
   ],
   [
    "metro-2039-tga-cut.mp4",
@@ -130,10 +130,10 @@
  "lines": [
   [
    0,
-   2,
+   1,
    [
     [
-     "يعرّض القرار من يشارك\nفي عمل استوديو 4A Games\nأو يموله للملاحقة القضائية.",
+     "يعرّض القرار العاملين معه ومموليه\nللملاحقة القضائية.",
      {
       "size": 40
      }
@@ -141,11 +141,23 @@
    ]
   ],
   [
+   2,
    3,
+   [
+    [
+     "ولم يُعرف بعد\nسبب تصنيف الاستوديو.",
+     {
+      "size": 40
+     }
+    ]
+   ]
+  ],
+  [
+   4,
    4,
    [
     [
-     "ولم يُعرف بعد سبب تصنيف الاستوديو.\nويُنتظر صدور Metro 2039 يوم 4 فبراير 2027.",
+     "ويُنتظر صدور لعبته\nيوم 4 فبراير 2027.",
      {
       "size": 40
      }
@@ -177,70 +189,28 @@
   "reel_x": "في الفيديو: لقطات من Metro 2039، التي صنّفت روسيا مطورها «منظمة غير مرغوب فيها».",
   "reel_threads": "في الفيديو: لقطات من Metro 2039، التي صنّفت روسيا مطورها «منظمة غير مرغوب فيها».\n\nالمصدر: Novaya Gazeta Europe"
  },
+ "out": "cards/2026-12/russia-4a-games-metro-2039-direct-reel-v2.mp4",
+ "jingle": "rec_calm",
+ "sound": "rec_calm",
+ "rerender": {
+  "reason": "unclear_text",
+  "note": "a sentence ran across two screens and the cover block did not name Metro"
+ },
  "text_fit": {
   "fitted": true,
-  "result": "fixed"
+  "result": "pass"
  },
  "stations": {
   "text_fit": {
-   "result": "fixed",
-   "at": "2026-12-30T04:23:03Z",
-   "what": "lines 1-3: re-broken at whole clauses; lines 1-3: a long clause re-broken at a phrase boundary; lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the"
-  },
-  "sound": {
    "result": "pass",
-   "at": "2026-12-30T04:29:29Z"
-  },
-  "assets": {
-   "result": "pass",
-   "at": "2026-12-30T04:29:29Z"
+   "at": "2026-12-30T04:36:15Z"
   }
  },
  "stations_log": [
   {
-   "result": "fixed",
-   "at": "2026-12-30T04:23:03Z",
-   "what": "lines 1-3: re-broken at whole clauses; lines 1-3: a long clause re-broken at a phrase boundary; lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the",
+   "result": "pass",
+   "at": "2026-12-30T04:36:15Z",
    "station": "text_fit"
-  },
-  {
-   "result": "pass",
-   "at": "2026-12-30T04:29:29Z",
-   "station": "sound"
-  },
-  {
-   "result": "pass",
-   "at": "2026-12-30T04:29:29Z",
-   "station": "assets"
   }
- ],
- "out": "cards/2026-12/russia-4a-games-metro-2039-direct-reel.mp4",
- "jingle": "rec_calm",
- "sound": "rec_calm",
- "sound_station": [
-  {
-   "result": "pass",
-   "what": ""
-  }
- ],
- "distinct_pictures": 0,
- "freshness": {
-  "assets": [
-   {
-    "file": "metro-2039-tga-cut.mp4",
-    "kind": "video",
-    "date": "2026-12-10",
-    "how": "published"
-   },
-   {
-    "file": "metro-2039-hero-cover.jpg",
-    "kind": "keyart",
-    "date": null,
-    "how": "unknown"
-   }
-  ],
-  "latest_release": null,
-  "actions": [],
-  "secs": 0.0
- }
+ ]
 }
