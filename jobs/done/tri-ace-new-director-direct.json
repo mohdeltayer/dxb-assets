@@ -29,7 +29,7 @@
  "chip": "رسمي",
  "certainty": "confirmed",
  "kind_news": "business",
- "headline": "قيادة جديدة لمطور\nStar Ocean",
+ "headline": "قيادة جديدة لمطور Star Ocean",
  "source": "المصدر: تراي إيس (tri-Ace)",
  "date": "2026-12-30",
  "credits": [
@@ -133,7 +133,7 @@
    "star-ocean-df-clip.mp4",
    0.0,
    5.0,
-   0.5
+   0.86
   ],
   [
    "star-ocean-df-clip.mp4",
@@ -151,22 +151,10 @@
  "lines": [
   [
    0,
-   0,
-   [
-    [
-     "وأصبح يوشيكي سوغياما الممثل القانوني\nلاستوديو تراي إيس منذ 10 ديسمبر.",
-     {
-      "size": 40
-     }
-    ]
-   ]
-  ],
-  [
-   1,
    1,
    [
     [
-     "وانتقل أحد مؤسسيه، يوشيهارو غوتاندا،\nإلى عضوية مجلس الإدارة.",
+     "وأصبح يوشيكي سوغياما الممثل القانوني لاستوديو\nتراي إيس منذ 10 ديسمبر. وانتقل أحد مؤسسيه،\nيوشيهارو غوتاندا، إلى عضوية مجلس الإدارة.",
      {
       "size": 40
      }
@@ -202,5 +190,71 @@
    10.0,
    "three back-to-back shots of one uncut stretch of the trailer; its own cuts are part of it"
   ]
- ]
+ ],
+ "text_fit": {
+  "fitted": true,
+  "result": "fixed"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fixed",
+   "at": "2026-12-30T08:36:50Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-30T08:37:11Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-30T08:37:11Z"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fixed",
+   "at": "2026-12-30T08:36:50Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-30T08:37:11Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-30T08:37:11Z",
+   "station": "assets"
+  }
+ ],
+ "story_blocks": true,
+ "jingle": "rec_calm",
+ "sound": "rec_calm",
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "distinct_pictures": 0,
+ "freshness": {
+  "assets": [
+   {
+    "file": "star-ocean-df-clip.mp4",
+    "kind": "video",
+    "date": null,
+    "how": "unknown"
+   },
+   {
+    "file": "star-ocean-df-cover.jpg",
+    "kind": "keyart",
+    "date": null,
+    "how": "unknown"
+   }
+  ],
+  "latest_release": null,
+  "actions": [],
+  "secs": 0.5
+ }
 }
