@@ -460839,5 +460839,209 @@
   "setup_min": 0.43,
   "story": "gta-vi-relationship-tex2-direct",
   "upload_secs": 5.0
+ },
+ {
+  "name": "nier-automata-10th-anniversary-direct-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-30T14:31Z",
+  "stages": {
+   "checks": 4.5,
+   "montage": 34.1,
+   "text": 44.6,
+   "audio": 0.5,
+   "outro": 36.3
+  },
+  "total": 120.1,
+  "lane": "runner",
+  "queued_at": "2026-12-30T14:26:08Z",
+  "finished_at": "2026-12-30T14:31Z",
+  "render_min": 2.0,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "nier-attract.mp4",
+    "start": 26.92,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.81,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 1,
+    "file": "nier-attract.mp4",
+    "start": 18.6,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.81,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "nier-attract.mp4",
+    "start": 30.2,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.81,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "nier-attract.mp4",
+    "start": 38.2,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.81,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 4,
+    "file": "nier-attract.mp4",
+    "start": 75.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.81,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 5,
+    "file": "nier-attract.mp4",
+    "start": 56.8,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.81,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 6,
+    "file": "nier-attract.mp4",
+    "start": 60.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.81,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 0.56,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 1.78,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "hook-first (named by the job: nier-10th-cover.jpg)",
+  "cover_rung": "hook-first: named picture",
+  "cover_art": "named by the job: nier-10th-cover.jpg",
+  "cover_rule4": "hook-first checks: whole face, printed text (15.6% of the tile), printed text cut by the edge",
+  "cover_fallback": "hook-first, best available",
+  "cover_reason": "whole face, printed text (15.6% of the tile), printed text cut by the edge",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -19.22,
+   "input_tp": -5.84,
+   "gain_db": 4.84,
+   "target": -14.0,
+   "card_untouched_from": 24.2,
+   "result": "fixed",
+   "what": "body -19.2 LUFS, -5.8 dBTP: one gain of +4.84 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 11.9,
+   "still_share": 0.079,
+   "longest_still": 0.5,
+   "cuts_per_10s": 1.66,
+   "held_under_text": 0.083,
+   "secs": 24.1,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 18.7,
+   "shots": 11.1,
+   "checks": 78.8,
+   "render": 241.9,
+   "after": 45.5
+  },
+  "softgate": {
+   "warnings": 9,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 0,
+     "step": "frames",
+     "why": "moved to nier-attract.mp4 at 26.92 s (black; no clear subject (100% empty); soft or blurred (0.0))"
+    },
+    {
+     "kind": "picture",
+     "slot": 1,
+     "step": "frames",
+     "why": "kept: soft or blurred (2.9)"
+    },
+    {
+     "kind": "picture",
+     "slot": 5,
+     "step": "frames",
+     "why": "kept: soft or blurred (3.5)"
+    },
+    {
+     "kind": "text",
+     "slot": "line 1",
+     "step": "a",
+     "why": "8.8 s of 10.4 s: shot 3 lengthened by 1.73 s"
+    },
+    {
+     "kind": "text",
+     "slot": "line 2",
+     "step": "a",
+     "why": "5.1 s of 5.8 s: shot 6 lengthened by 0.74 s"
+    }
+   ]
+  },
+  "runner": "actions",
+  "cores": 4,
+  "job_secs": 396,
+  "mem_total_mb": 15983,
+  "mem_start_mb": 1707,
+  "peak_mem_mb": 3387,
+  "disk_total_mb": 147813,
+  "disk_start_mb": 62129,
+  "peak_disk_mb": 63658,
+  "min_disk_free_mb": 84139,
+  "setup_min": 0.53,
+  "story": "nier-automata-10th-anniversary-direct"
  }
 ]
