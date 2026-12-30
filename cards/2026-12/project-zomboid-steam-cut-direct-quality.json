@@ -1,0 +1,36 @@
+{
+ "label": "qc:check",
+ "flags": [
+  "cover picture enlarged 2.22x (accepted up to 1.5x)"
+ ],
+ "numbers": {
+  "cover_scale": 2.22,
+  "body_scales": [
+   [
+    "pz-a.mp4",
+    0.56
+   ],
+   [
+    "pz-b.mp4",
+    0.56
+   ],
+   [
+    "pz-c.mp4",
+    0.56
+   ],
+   [
+    "pz-d.mp4",
+    0.56
+   ]
+  ],
+  "cover_detail": 1.42,
+  "text_px": {
+   "hook": 84,
+   "header": 76,
+   "lines": 56
+  },
+  "lines_per_card": 2
+ },
+ "look": "not configured (no ANTHROPIC_API_KEY on this runner)",
+ "secs": 2.4
+}
