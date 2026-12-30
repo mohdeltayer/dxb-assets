@@ -21305,22 +21305,28 @@
    },
    "reel": {
     "slot": "2026-12-30T15:35:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick live 2026-12-30T15:15:31Z; Reel owed (was: scheduled)",
+  "note": "reel live 2026-12-30T15:36:01Z (was: quick_out)",
   "published": [
    {
     "kind": "quick",
     "published_at": "2026-12-30T15:15:31Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-30T15:46:31Z"
    }
   ],
   "published_at": "2026-12-30T15:15:31Z",
   "quick_at": "2026-12-30T15:15:31Z",
-  "since": "2026-12-30T15:15:31Z",
+  "reel_at": "2026-12-30T15:46:31Z",
+  "since": "2026-12-30T15:36:01Z",
   "slot": "2026-12-30T15:35:00Z",
-  "state": "quick_out"
+  "state": "published"
  },
  "2026-12-30-palm-sugar-switch-january-11": {
   "commission": "quick",
