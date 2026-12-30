@@ -460560,5 +460560,105 @@
   "setup_min": 0.85,
   "story": "arknights-endfield-2-0-date-direct",
   "upload_secs": 6.0
+ },
+ {
+  "name": "zzz-35-in-our-times-teaser-direct-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-30T13:32Z",
+  "stages": {
+   "checks": 16.3,
+   "montage": 57.8,
+   "text": 55.0,
+   "audio": 1.2,
+   "outro": 102.0
+  },
+  "total": 232.4,
+  "lane": "runner",
+  "queued_at": "2026-12-30T13:26:04Z",
+  "finished_at": "2026-12-30T13:32Z",
+  "render_min": 3.87,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "zzz-35-teaser.mp4",
+    "start": 0.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 8.71,
+    "rows": 808,
+    "zoom": 0.56,
+    "zoom_fill": 2.38,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 0.56,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 2.38,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "job sets audio_split false"
+  },
+  "cover_source": "hook-first (named by the job: zzz-35-cover.jpg)",
+  "cover_rung": "hook-first: named picture",
+  "cover_art": "named by the job: zzz-35-cover.jpg",
+  "cover_rule4": "hook-first checks: perhaps a face",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -9.79,
+   "input_tp": 0.96,
+   "gain_db": -4.21,
+   "target": -14.0,
+   "card_untouched_from": 54.567,
+   "result": "fixed",
+   "what": "body -9.8 LUFS, 1.0 dBTP: one gain of -4.21 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 9.3,
+   "still_share": 0.039,
+   "longest_still": 1.8,
+   "cuts_per_10s": 9.54,
+   "held_under_text": 0.006,
+   "secs": 54.5,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 11.7,
+   "shots": 9.0,
+   "checks": 31.2,
+   "render": 414.1,
+   "after": 44.8
+  },
+  "softgate": {
+   "warnings": 6,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 0,
+     "step": "frames",
+     "why": "kept: no clear subject (76% empty)"
+    }
+   ]
+  },
+  "runner": "actions",
+  "cores": 4,
+  "job_secs": 511,
+  "mem_total_mb": 15982,
+  "mem_start_mb": 1797,
+  "peak_mem_mb": 3072,
+  "disk_total_mb": 147813,
+  "disk_start_mb": 62134,
+  "peak_disk_mb": 65329,
+  "min_disk_free_mb": 82468,
+  "setup_min": 0.53,
+  "story": "zzz-35-in-our-times-teaser-direct"
  }
 ]

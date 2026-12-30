@@ -171,5 +171,24 @@
  "hook": "الإصدار 3.5 من Zenless\nيوم 13 يناير",
  "render_lane": "hosted",
  "focus": 0.28,
- "lane_reason": "the render server fails at checkout on a leftover lock file"
+ "lane_reason": "the render server fails at checkout on a leftover lock file",
+ "text_fit": {
+  "fitted": true,
+  "result": "fallback"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fallback",
+   "at": "2026-12-30T13:26:55Z",
+   "what": "fallback: the fit left a line empty; the lines kept as written"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fallback",
+   "at": "2026-12-30T13:26:55Z",
+   "what": "fallback: the fit left a line empty; the lines kept as written",
+   "station": "text_fit"
+  }
+ ]
 }
