@@ -175,12 +175,12 @@
    "the official video runs as one uncut stretch; its own scene cuts and fades are part of it"
   ]
  ],
- "out": "cards/2026-12/genshin-snow-falls-special-ep-clean-direct-reel.mp4",
+ "out": "cards/2026-12/genshin-snow-falls-special-ep-clean-direct-reel-v1.mp4",
  "note": "Trailer hand-over from the quick desk, 30 Dec 05:12Z.",
  "render_lane": "hosted",
  "rerender": {
-  "reason": "burned-in lyric subtitles",
-  "note": "one uncut stretch 93.0 to 145.6 s of the official video, which has no lyrics on screen"
+  "reason": "versioned file name",
+  "note": "same approved job; the server post step reads only -reel-vN files, so the director verdict was not picked up"
  },
  "lane_reason": "the render server fails at checkout on a leftover lock file",
  "text_fit": {
@@ -190,7 +190,7 @@
  "stations": {
   "text_fit": {
    "result": "fallback",
-   "at": "2026-12-30T06:53:57Z",
+   "at": "2026-12-30T07:10:54Z",
    "what": "fallback: the fit left a line empty; the lines kept as written"
   }
  },
@@ -198,6 +198,12 @@
   {
    "result": "fallback",
    "at": "2026-12-30T06:53:57Z",
+   "what": "fallback: the fit left a line empty; the lines kept as written",
+   "station": "text_fit"
+  },
+  {
+   "result": "fallback",
+   "at": "2026-12-30T07:10:54Z",
    "what": "fallback: the fit left a line empty; the lines kept as written",
    "station": "text_fit"
   }
