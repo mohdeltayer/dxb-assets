@@ -1,10 +1,28 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-30T17:52:04Z",
- "seq": 2351,
+ "generated_at": "2026-12-30T18:10:15Z",
+ "seq": 2352,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 60395,
+   "source": "Marvel Entertainment (YouTube)",
+   "source_kind": "youtube",
+   "title": "Doomsday is here.",
+   "url": "https://www.youtube.com/shorts/vOE8cddjx3Q",
+   "published": "2026-12-30T18:00Z",
+   "first_seen": "2026-12-30T18:10:11Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i3.ytimg.com/vi/vOE8cddjx3Q/hqdefault.jpg"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 2352
+  }
+ ],
  "recent": [
   {
    "id": 60361,
@@ -135,7 +153,7 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-30T17:50:01Z",
+  "last_poll_at": "2026-12-30T18:10:11Z",
   "sources_enabled": 112,
   "sources_ok": 110,
   "sources_failing": 0,
