@@ -462954,5 +462954,131 @@
   "setup_min": 0.48,
   "story": "ff7-aerith-nomura-direct",
   "upload_secs": 5.0
+ },
+ {
+  "name": "project-zomboid-steam-cut-direct-reel-v4.mp4",
+  "profile": "standard",
+  "at": "2026-12-30T18:48Z",
+  "stages": {
+   "checks": 1.8,
+   "montage": 15.9,
+   "text": 21.9,
+   "audio": 0.3,
+   "outro": 18.0
+  },
+  "total": 58.0,
+  "lane": "runner",
+  "queued_at": "2026-12-30T18:45:37Z",
+  "finished_at": "2026-12-30T18:48Z",
+  "render_min": 0.97,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "pz-a.mp4",
+    "start": 0.05,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 6.66,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 1,
+    "file": "pz-b.mp4",
+    "start": 0.05,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 8.74,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "pz-c2.mp4",
+    "start": 0.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 4.8,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": true
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 0.56,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 1.78,
+   "lowbit_shots": 1
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "hook-first (named by the job: pz-cover2.jpg)",
+  "cover_rung": "hook-first: named picture",
+  "cover_art": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/0d2f030a8dc9627bec7e4b630cf2c911fda03222/live/2026-12-30/pz-cover2.jpg",
+  "cover_rule4": "hook-first checks: a character (100% in the tile)",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -18.9,
+   "input_tp": -5.84,
+   "gain_db": 4.84,
+   "target": -14.0,
+   "card_untouched_from": 19.2,
+   "result": "fixed",
+   "what": "body -18.9 LUFS, -5.8 dBTP: one gain of +4.84 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 26.6,
+   "still_share": 0.356,
+   "longest_still": 1.6,
+   "cuts_per_10s": 2.09,
+   "held_under_text": 0.099,
+   "secs": 19.1,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 4.8,
+   "shots": 40.7,
+   "checks": 21.5,
+   "render": 125.4,
+   "after": 22.1
+  },
+  "softgate": {
+   "warnings": 4,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 2,
+     "step": "frames",
+     "why": "kept: source text: Alf Ally"
+    }
+   ]
+  },
+  "runner": "actions",
+  "cores": 4,
+  "job_secs": 215,
+  "mem_total_mb": 15983,
+  "mem_start_mb": 1810,
+  "peak_mem_mb": 3240,
+  "disk_total_mb": 147813,
+  "disk_start_mb": 62129,
+  "peak_disk_mb": 63288,
+  "min_disk_free_mb": 84508,
+  "setup_min": 0.45,
+  "story": "project-zomboid-steam-cut-direct"
  }
 ]
