@@ -21088,6 +21088,10 @@
     "slot": "2026-12-30T22:20:00+04:00",
     "state": "published",
     "via": "buffer"
+   },
+   "reel": {
+    "slot": "2026-12-31T00:45:00Z",
+    "state": "scheduled"
    }
   },
   "note": "quick live 2026-12-30T18:20:16Z (was: scheduled)",
@@ -21314,13 +21318,22 @@
   "forms": {
    "reel": {
     "slot": "2026-12-30T22:45:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-30T22:45:00Z",
-  "since": "2026-12-30T22:18:24Z",
+  "note": "reel live 2026-12-30T22:45:52Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-30T22:55:51Z"
+   }
+  ],
+  "published_at": "2026-12-30T22:55:51Z",
+  "reel_at": "2026-12-30T22:55:51Z",
+  "since": "2026-12-30T22:45:52Z",
   "slot": "2026-12-30T22:45:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-30-genshin-impact-and-the-snow-falls-special-ep": {
   "commission": "reel",
