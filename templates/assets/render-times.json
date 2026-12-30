@@ -463447,5 +463447,122 @@
   "setup_min": 0.87,
   "story": "suikoden-star-leap-languages-direct",
   "upload_secs": 6.0
+ },
+ {
+  "name": "ff7-revelation-fits-direct-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-30T20:33Z",
+  "stages": {
+   "checks": 1.4,
+   "montage": 14.0,
+   "text": 51.2,
+   "audio": 0.5,
+   "outro": 23.7
+  },
+  "total": 90.6,
+  "lane": "runner",
+  "queued_at": "2026-12-30T20:30:59Z",
+  "finished_at": "2026-12-30T20:33Z",
+  "render_min": 1.51,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "ff7fits-blackmage.jpg",
+    "still": true,
+    "zoom": 2.07
+   },
+   {
+    "shot": 1,
+    "file": "ff7fits-warrior.jpg",
+    "still": true,
+    "zoom": 2.07
+   },
+   {
+    "shot": 2,
+    "file": "ff7fits-knight.jpg",
+    "still": true,
+    "zoom": 2.07
+   },
+   {
+    "shot": 3,
+    "file": "ff7fits-summoner.jpg",
+    "still": true,
+    "zoom": 2.07
+   },
+   {
+    "shot": 4,
+    "file": "ff7fits-party.jpg",
+    "still": true,
+    "zoom": 1.78
+   }
+  ],
+  "source_summary": {
+   "min_height": null,
+   "max_zoom": 2.07,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": null,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "hook-first (named by the job: ff7fits-cover.jpg)",
+  "cover_rung": "hook-first: named picture",
+  "cover_art": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/28f85422ce71e27f0f8d5f2fcc057d9c13897e76/live/2026-12-30/ff7fits-cover.jpg",
+  "cover_rule4": "hook-first checks: whole face",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -19.3,
+   "input_tp": -5.84,
+   "gain_db": 4.84,
+   "target": -14.0,
+   "card_untouched_from": 27.4,
+   "result": "fixed",
+   "what": "body -19.3 LUFS, -5.8 dBTP: one gain of +4.84 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 71.9,
+   "still_share": 0.824,
+   "longest_still": 5.1,
+   "cuts_per_10s": 0.37,
+   "held_under_text": 0.048,
+   "secs": 27.3,
+   "storybook": false,
+   "mode": "report-only",
+   "over": true
+  },
+  "pipeline": {
+   "fetch": 3.5,
+   "shots": 0.3,
+   "checks": 3.1,
+   "render": 156.6,
+   "after": 12.3
+  },
+  "softgate": {
+   "warnings": 3,
+   "ladder": [
+    {
+     "kind": "text",
+     "slot": "line 2",
+     "step": "a",
+     "why": "8.6 s of 9.0 s: shot 4 lengthened by 0.45 s"
+    }
+   ]
+  },
+  "runner": "actions",
+  "cores": 4,
+  "job_secs": 176,
+  "mem_total_mb": 15700,
+  "mem_start_mb": 1470,
+  "peak_mem_mb": 3698,
+  "disk_total_mb": 147813,
+  "disk_start_mb": 58529,
+  "peak_disk_mb": 59549,
+  "min_disk_free_mb": 88248,
+  "setup_min": 0.7,
+  "story": "ff7-revelation-fits-direct"
  }
 ]

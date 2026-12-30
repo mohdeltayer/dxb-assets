@@ -130,34 +130,10 @@
  "lines": [
   [
    0,
-   0,
-   [
-    [
-     "الساحر الأسود: متخصص في\nالسحر العنصري القوي.",
-     {
-      "size": 40
-     }
-    ]
-   ]
-  ],
-  [
-   1,
-   1,
-   [
-    [
-     "المحارب: متخصص في\nقدرات هجومية متنوعة.",
-     {
-      "size": 40
-     }
-    ]
-   ]
-  ],
-  [
-   2,
    2,
    [
     [
-     "الفارس: متخصص في الدفاع\nودعم الفريق كله.",
+     "الساحر الأسود: متخصص في السحر العنصري القوي.\nالمحارب: متخصص في قدرات هجومية متنوعة.\nالفارس: متخصص في الدفاع ودعم الفريق كله.",
      {
       "size": 40
      }
@@ -166,22 +142,10 @@
   ],
   [
    3,
-   3,
-   [
-    [
-     "المستدعي: متخصص في الهجمات\nالمنسقة مع الكائنات المستدعاة.",
-     {
-      "size": 40
-     }
-    ]
-   ]
-  ],
-  [
-   4,
    4,
    [
     [
-     "ويقول فريق التطوير إنه أراد\nنظامًا يبدو جيدًا ويلفت الانتباه.",
+     "المستدعي: متخصص في الهجمات المنسقة\nمع الكائنات المستدعاة. ويقول فريق التطوير\nإنه أراد نظامًا يبدو جيدًا ويلفت الانتباه.",
      {
       "size": 40
      }
@@ -256,5 +220,24 @@
   "reel_x": "حوار: أربعة أزياء قتالية في FINAL FANTASY VII Revelation، لكل منها قدراته ومظهره: الساحر الأسود والمحارب والفارس والمستدعي.",
   "reel_threads": "حوار: أربعة أزياء قتالية في FINAL FANTASY VII Revelation، لكل منها قدراته ومظهره: الساحر الأسود والمحارب والفارس والمستدعي.\n\nالمصدر: Game Informer وسكوير إنكس"
  },
- "out": "cards/2026-12/ff7-revelation-fits-direct-reel-v1.mp4"
+ "out": "cards/2026-12/ff7-revelation-fits-direct-reel-v1.mp4",
+ "text_fit": {
+  "fitted": true,
+  "result": "fixed"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fixed",
+   "at": "2026-12-30T20:31:49Z",
+   "what": "lines 1-5: reading time: two whole clauses share one line; lines 1-5: reading time: a line is still short of its shots; the render lengthens the shot under it"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fixed",
+   "at": "2026-12-30T20:31:49Z",
+   "what": "lines 1-5: reading time: two whole clauses share one line; lines 1-5: reading time: a line is still short of its shots; the render lengthens the shot under it",
+   "station": "text_fit"
+  }
+ ]
 }
