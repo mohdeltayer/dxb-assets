@@ -1,0 +1,22 @@
+{
+ "name": "silent-hill-1-remake-okamoto-direct-cover",
+ "old_rung": "picture",
+ "new_rung": "picture",
+ "kept": false,
+ "record": {
+  "cover_source": "hook-first (named by the job: sh2-james-cover-tall.jpg)",
+  "cover_rung": "hook-first: named picture",
+  "cover_art": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/524eea84842f79da543f2992603f193d0c751b80/live/2026-12-30/sh2-james-cover-tall.jpg",
+  "cover_rule4": "hook-first checks: whole face, a face in the shade of the text"
+ },
+ "stations": {
+  "picture": {
+   "result": "pass",
+   "what": "cover only: old picture, new picture; hook-first: named picture https://raw.githubusercontent.com/mohdeltayer/dxb-assets/524eea84842f79da543f2992603f193d0c751b80/live/2026-12-30/sh2-james-cover-tall.jpg; "
+  },
+  "final": {
+   "result": "pass",
+   "what": "decode clean; 16.50 s (was 16.53 s, old cover 2.57 s)"
+  }
+ }
+}
