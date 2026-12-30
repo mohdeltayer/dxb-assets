@@ -1,6 +1,6 @@
 {
  "story": "2026-12-30-steam-new-releases-ai-disclosures-48h",
- "state": "sent_back",
+ "state": "approved",
  "rounds": [
   {
    "at": "2026-12-30T18:14:31Z",
@@ -32,7 +32,23 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-30T18:16:43Z",
+   "by": "sonnet-reader-1817",
+   "hash_read": "300cbe5af2366c61db998b396dd350b5cde676894c4ed5ad5569f159f77d60ad",
+   "claims": 5,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
- "event": "other"
+ "event": "other",
+ "approval": {
+  "id": "ce-300cbe5af236",
+  "hash": "300cbe5af2366c61db998b396dd350b5cde676894c4ed5ad5569f159f77d60ad",
+  "at": "2026-12-30T18:16:43Z",
+  "by": "sonnet-reader-1817",
+  "round": 3
+ }
 }
