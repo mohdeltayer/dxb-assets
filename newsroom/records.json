@@ -20985,22 +20985,28 @@
    },
    "reel": {
     "slot": "2026-12-30T09:30:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-30T09:30:00Z (was: quick_out)",
+  "note": "reel live 2026-12-30T09:31:00Z (was: scheduled)",
   "published": [
    {
     "kind": "quick",
     "published_at": "2026-12-30T07:20:10Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-30T10:03:09Z"
    }
   ],
   "published_at": "2026-12-30T07:20:10Z",
   "quick_at": "2026-12-30T07:20:10Z",
-  "since": "2026-12-30T09:22:14Z",
+  "reel_at": "2026-12-30T10:03:09Z",
+  "since": "2026-12-30T09:31:00Z",
   "slot": "2026-12-30T09:30:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-30-genshin-impact-and-the-snow-falls-special-ep": {
   "commission": "reel",
@@ -21100,11 +21106,15 @@
    "quick": {
     "slot": "2026-12-30T13:50:00+04:00",
     "state": "scheduled"
+   },
+   "reel": {
+    "slot": "2026-12-30T10:30:00Z",
+    "state": "scheduled"
    }
   },
-  "note": "quick scheduled for 2026-12-30T13:50:00+04:00 (was: building)",
-  "since": "2026-12-30T09:42:32Z",
-  "slot": "2026-12-30T13:50:00+04:00",
+  "note": "reel scheduled for 2026-12-30T10:30:00Z",
+  "since": "2026-12-30T10:03:09Z",
+  "slot": "2026-12-30T10:30:00Z",
   "state": "scheduled"
  },
  "2026-12-30-palm-sugar-switch-january-11": {
@@ -21311,7 +21321,8 @@
    },
    "reel": {
     "slot": "2026-12-30T10:00:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
   "note": "quick live 2026-12-30T07:45:14Z (was: scheduled)",
@@ -21320,10 +21331,15 @@
     "kind": "quick",
     "published_at": "2026-12-30T07:45:14Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-30T10:03:09Z"
    }
   ],
   "published_at": "2026-12-30T07:45:14Z",
   "quick_at": "2026-12-30T07:45:14Z",
+  "reel_at": "2026-12-30T10:03:09Z",
   "since": "2026-12-30T07:45:14Z",
   "slot": "2026-12-30T11:45:00+04:00",
   "state": "published"
