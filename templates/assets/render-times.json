@@ -463801,5 +463801,150 @@
   "setup_min": 0.57,
   "story": "ff7-revelation-fits-direct-r2",
   "upload_secs": 5.0
+ },
+ {
+  "name": "undertale-asgore-early-animation-direct-r2-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-30T21:40Z",
+  "stages": {
+   "checks": 5.3,
+   "montage": 22.5,
+   "text": 48.3,
+   "audio": 0.4,
+   "outro": 32.4
+  },
+  "total": 109.0,
+  "lane": "runner",
+  "queued_at": "2026-12-30T21:34:15Z",
+  "finished_at": "2026-12-30T21:40Z",
+  "render_min": 1.82,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "ut-a.mp4",
+    "start": 0.0,
+    "width": 1272,
+    "height": 948,
+    "fps": 30.0,
+    "mbps": 2.27,
+    "rows": 452,
+    "zoom": 0.85,
+    "zoom_fill": 4.25,
+    "lowbit": true
+   },
+   {
+    "shot": 1,
+    "file": "ut-a.mp4",
+    "start": 4.8,
+    "width": 1272,
+    "height": 948,
+    "fps": 30.0,
+    "mbps": 2.27,
+    "rows": 456,
+    "zoom": 0.85,
+    "zoom_fill": 4.21,
+    "lowbit": true
+   },
+   {
+    "shot": 2,
+    "file": "ut-b.mp4",
+    "start": 0.0,
+    "width": 1244,
+    "height": 916,
+    "fps": 30.0,
+    "mbps": 2.07,
+    "rows": 900,
+    "zoom": 0.67,
+    "zoom_fill": 2.13,
+    "lowbit": true
+   },
+   {
+    "shot": 3,
+    "file": "ut-b.mp4",
+    "start": 5.5,
+    "width": 1244,
+    "height": 916,
+    "fps": 30.0,
+    "mbps": 2.07,
+    "rows": 916,
+    "zoom": 0.66,
+    "zoom_fill": 2.1,
+    "lowbit": true
+   }
+  ],
+  "source_summary": {
+   "min_height": 916,
+   "max_zoom": 0.85,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 4.25,
+   "lowbit_shots": 4
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "hook-first (named by the job: ut-cover.jpg)",
+  "cover_rung": "hook-first: named picture",
+  "cover_art": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/f359f9e06c0734fca92f7bfc4e1633b202fcd0af/live/2026-12-31/ut-cover.jpg",
+  "cover_rule4": "hook-first checks: dark (13)",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -19.25,
+   "input_tp": -5.8,
+   "gain_db": 4.8,
+   "target": -14.0,
+   "card_untouched_from": 22.467,
+   "result": "fixed",
+   "what": "body -19.2 LUFS, -5.8 dBTP: one gain of +4.80 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 12.5,
+   "still_share": 0.098,
+   "longest_still": 1.9,
+   "cuts_per_10s": 3.57,
+   "held_under_text": 0.013,
+   "secs": 22.4,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 3.6,
+   "shots": 81.7,
+   "checks": 104.1,
+   "render": 197.5,
+   "after": 24.5
+  },
+  "softgate": {
+   "warnings": 6,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 1,
+     "step": "frames",
+     "why": "kept: black; no clear subject (66% empty); no clear subject (69% empty)"
+    },
+    {
+     "kind": "picture",
+     "slot": 2,
+     "step": "frames",
+     "why": "kept: black; no clear subject (67% empty); no clear subject (68% empty)"
+    }
+   ]
+  },
+  "runner": "actions",
+  "cores": 4,
+  "job_secs": 412,
+  "mem_total_mb": 15982,
+  "mem_start_mb": 1712,
+  "peak_mem_mb": 2915,
+  "disk_total_mb": 147813,
+  "disk_start_mb": 62129,
+  "peak_disk_mb": 63126,
+  "min_disk_free_mb": 84670,
+  "setup_min": 0.52,
+  "story": "undertale-asgore-early-animation-direct-r2"
  }
 ]
