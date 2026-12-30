@@ -79,13 +79,13 @@
  "shots": [
   [
    "sts2-gameplay.mp4",
-   0.2,
+   2.7,
    3.0,
    0.45
   ],
   [
    "sts2-gameplay.mp4",
-   18.2,
+   19.2,
    2.6,
    0.5
   ],
@@ -98,13 +98,13 @@
   [
    "sts2-gameplay.mp4",
    36.1,
-   2.6,
+   2.42,
    0.5
   ],
   [
    "sts2-gameplay.mp4",
    52.2,
-   3.2,
+   3.38,
    0.5
   ],
   [
@@ -133,7 +133,7 @@
    5,
    [
     [
-     "وضمت الخمسة الأولى أيضًا\nPalworld ثم لعبة Cyberpunk 2077.",
+     "وضمت الخمسة الأولى أيضًا Palworld\nثم لعبة Cyberpunk 2077.",
      {
       "size": 40
      }
@@ -184,5 +184,73 @@
   "threads": "أرقام: تتصدر Slay the Spire 2 قائمة Steam Deck للألعاب الأكثر لعبًا في 2026، بحسب موقع GamingOnLinux. وتظهر في الفيديو لقطات من عرضها الرسمي.\n\nالمصدر: GamingOnLinux\nhttps://www.gamingonlinux.com/2026/12/heres-the-most-played-games-on-steam-deck-for-2026/",
   "reel_threads": "أرقام: تتصدر Slay the Spire 2 قائمة Steam Deck للألعاب الأكثر لعبًا في 2026، بحسب موقع GamingOnLinux. وتظهر في الفيديو لقطات من عرضها الرسمي.\n\nالمصدر: GamingOnLinux\nhttps://www.gamingonlinux.com/2026/12/heres-the-most-played-games-on-steam-deck-for-2026/"
  },
- "bed_reason": "numbers Reel on our bed: the gameplay trailer is cut into six short stretches around its text cards, so its own sound would not hold"
+ "bed_reason": "numbers Reel on our bed: the gameplay trailer is cut into six short stretches around its text cards, so its own sound would not hold",
+ "text_fit": {
+  "fitted": true,
+  "result": "fixed"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fixed",
+   "at": "2026-12-30T12:27:42Z",
+   "what": "lines 1-2: rewrapped; cover hook: no form fits two lines by the estimate; the cover's own font check decides"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-30T12:27:59Z",
+   "what": "F1 numbers Reel on our bed"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-30T12:28:00Z"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fixed",
+   "at": "2026-12-30T12:27:42Z",
+   "what": "lines 1-2: rewrapped; cover hook: no form fits two lines by the estimate; the cover's own font check decides",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-30T12:27:59Z",
+   "what": "F1 numbers Reel on our bed",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-30T12:28:00Z",
+   "station": "assets"
+  }
+ ],
+ "jingle": "rec_numbers",
+ "sound": "rec_numbers",
+ "sound_station": [
+  {
+   "rule": "F1",
+   "result": "pass",
+   "what": "numbers Reel on our bed"
+  }
+ ],
+ "distinct_pictures": 0,
+ "freshness": {
+  "assets": [
+   {
+    "file": "sts2-gameplay.mp4",
+    "kind": "video",
+    "date": "2026-02-04",
+    "how": "dated url"
+   },
+   {
+    "file": "sts2-cover.jpg",
+    "kind": "keyart",
+    "date": null,
+    "how": "unknown"
+   }
+  ],
+  "latest_release": null,
+  "actions": [],
+  "secs": 0.0
+ }
 }
