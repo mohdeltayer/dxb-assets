@@ -1,0 +1,60 @@
+{
+ "story": "2026-12-30-gta-vi-circana-fifth-week-most-played",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-30T05:13:14Z",
+   "by": "af8d804f9c7b1a56c",
+   "hash_read": "82609c219afd3f818a61cbdf4488e7ebe3cc384fa8d47cd3d6ceca01c9f6452d",
+   "claims": 4,
+   "mechanical_fixed": [
+    {
+     "field": "post_x",
+     "from": "عدد اللاعبين النشطين",
+     "to": "الألعاب بعدد اللاعبين النشطين"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "grammar",
+     "field": "post_threads",
+     "text": "عدد اللاعبين النشطين",
+     "why": "«تتصدر GTA VI ... عدد اللاعبين» says the game tops the number itself; a game tops the games by number of players. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "الألعاب بعدد اللاعبين النشطين"
+    },
+    {
+     "kind": "grammar",
+     "field": "post_quick_x",
+     "text": "عدد اللاعبين النشطين",
+     "why": "«تتصدر GTA VI ... عدد اللاعبين» says the game tops the number itself; a game tops the games by number of players. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "الألعاب بعدد اللاعبين النشطين"
+    },
+    {
+     "kind": "grammar",
+     "field": "post_quick_threads",
+     "text": "عدد اللاعبين النشطين",
+     "why": "«تتصدر GTA VI ... عدد اللاعبين» says the game tops the number itself; a game tops the games by number of players. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "الألعاب بعدد اللاعبين النشطين"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-30T05:13:37Z",
+   "by": "a9a9da60efdb533fb",
+   "hash_read": "b09bbce05a9fa4d47eeee2eb781135703676be0ee9c325c7c9df8668b1b37236",
+   "claims": 5,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-b09bbce05a9f",
+  "hash": "b09bbce05a9fa4d47eeee2eb781135703676be0ee9c325c7c9df8668b1b37236",
+  "at": "2026-12-30T05:13:37Z",
+  "by": "a9a9da60efdb533fb",
+  "round": 2
+ }
+}
