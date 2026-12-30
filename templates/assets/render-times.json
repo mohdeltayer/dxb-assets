@@ -463081,5 +463081,231 @@
   "setup_min": 0.45,
   "story": "project-zomboid-steam-cut-direct",
   "upload_secs": 4.0
+ },
+ {
+  "name": "control-resonant-rpg-franchise-direct-reel-v4.mp4",
+  "profile": "standard",
+  "at": "2026-12-30T18:55Z",
+  "stages": {
+   "checks": 3.2,
+   "montage": 18.9,
+   "text": 31.0,
+   "audio": 0.4,
+   "outro": 31.4
+  },
+  "total": 84.8,
+  "lane": "runner",
+  "queued_at": "2026-12-30T18:51:21Z",
+  "finished_at": "2026-12-30T18:55Z",
+  "render_min": 1.41,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "ctlr-a.mp4",
+    "start": 1.9,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 6.55,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 1,
+    "file": "ctlr-cover3.jpg",
+    "still": true,
+    "zoom": 1.0
+   },
+   {
+    "shot": 2,
+    "file": "ctlr-a.mp4",
+    "start": 7.8,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 6.55,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "ctlr-cover3.jpg",
+    "still": true,
+    "zoom": 1.0
+   },
+   {
+    "shot": 4,
+    "file": "ctlr-b.mp4",
+    "start": 0.71,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 7.81,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 5,
+    "file": "ctlr-b.mp4",
+    "start": 2.1,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 7.81,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 6,
+    "file": "ctlr-cover3.jpg",
+    "still": true,
+    "zoom": 1.0
+   },
+   {
+    "shot": 7,
+    "file": "ctlr-b.mp4",
+    "start": 7.1,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 7.81,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 1.0,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 1.78,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "hook-first (named by the job: ctlr-cover3.jpg)",
+  "cover_rung": "hook-first: named picture",
+  "cover_art": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/ef8fb3c341fddb85b82601bbe0e52e444a2ad358/live/2026-12-30/ctlr-cover3.jpg",
+  "cover_rule4": "hook-first checks: whole face, dim (52), the head is cut at the top, the text covers a face",
+  "cover_fallback": "hook-first, best available",
+  "cover_reason": "whole face, dim (52), the head is cut at the top, the text covers a face",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -18.96,
+   "input_tp": -5.84,
+   "gain_db": 4.84,
+   "target": -14.0,
+   "card_untouched_from": 19.6,
+   "result": "fixed",
+   "what": "body -19.0 LUFS, -5.8 dBTP: one gain of +4.84 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 26.4,
+   "still_share": 0.385,
+   "longest_still": 2.1,
+   "cuts_per_10s": 4.62,
+   "held_under_text": 0.021,
+   "secs": 19.5,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 5.2,
+   "shots": 12.4,
+   "checks": 83.0,
+   "render": 195.4,
+   "after": 30.6
+  },
+  "softgate": {
+   "warnings": 6,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 3,
+     "step": "a",
+     "why": "ctlr-a.mp4 at 3.49 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "picture",
+     "slot": 6,
+     "step": "a",
+     "why": "ctlr-a.mp4 at 4.75 s: moved off a repeated moment (respread)"
+    },
+    {
+     "kind": "picture",
+     "slot": 0,
+     "step": "frames",
+     "why": "moved to ctlr-a.mp4 at 1.9 s (face cut by the edge)"
+    },
+    {
+     "kind": "picture",
+     "slot": 2,
+     "step": "frames",
+     "why": "kept: no clear subject (67% empty); no clear subject (69% empty); soft or blurred (2.3); soft or blurred (3.1)"
+    },
+    {
+     "kind": "picture",
+     "slot": 3,
+     "step": "frames",
+     "why": "kept: soft or blurred (3.8)"
+    },
+    {
+     "kind": "picture",
+     "slot": 5,
+     "step": "frames",
+     "why": "kept: soft or blurred (1.9); soft or blurred (3.0)"
+    },
+    {
+     "kind": "picture",
+     "slot": 1,
+     "step": "c",
+     "why": "blocked (final viewing: possible gore, red shape breaking apart in an explosion): the official still ctlr-cover3.jpg with slow motion"
+    },
+    {
+     "kind": "picture",
+     "slot": 3,
+     "step": "c",
+     "why": "blocked (final viewing: possible gore, red shape breaking apart in an explosion): the official still ctlr-cover3.jpg with slow motion"
+    },
+    {
+     "kind": "picture",
+     "slot": 6,
+     "step": "c",
+     "why": "blocked (final viewing: possible gore, red shape breaking apart in an explosion): the official still ctlr-cover3.jpg with slow motion"
+    },
+    {
+     "kind": "text",
+     "slot": "line 1",
+     "step": "a",
+     "why": "3.7 s of 6.1 s: shot 4 lengthened by 2.48 s"
+    }
+   ]
+  },
+  "runner": "actions",
+  "cores": 4,
+  "job_secs": 327,
+  "mem_total_mb": 15982,
+  "mem_start_mb": 1856,
+  "peak_mem_mb": 3430,
+  "disk_total_mb": 147813,
+  "disk_start_mb": 62134,
+  "peak_disk_mb": 62963,
+  "min_disk_free_mb": 84833,
+  "setup_min": 0.5,
+  "story": "control-resonant-rpg-franchise-direct"
  }
 ]

@@ -39,7 +39,7 @@
  "headline": "تمثّل Control سلسلة تقمص\nالأدوار لدى Remedy",
  "source": "المصدر: RPG Site",
  "date": "2026-12-30",
- "out": "cards/2026-12/control-resonant-rpg-franchise-direct-reel.mp4",
+ "out": "cards/2026-12/control-resonant-rpg-franchise-direct-reel-v4.mp4",
  "footage": [
   {
    "file": "ctlr-a.mp4",
@@ -64,9 +64,9 @@
    "note": "stretches of the official Remedy Steam launch trailer; the in-trailer disclaimer and subtitles cut or cropped out"
   },
   {
-   "file": "ctlr-cover.jpg",
-   "repo": "live/2026-12-30/ctlr-cover.jpg",
-   "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/a6dd46629a635a2d37a775b8d8844ef01adc511b/live/2026-12-30/ctlr-cover.jpg",
+   "file": "ctlr-cover3.jpg",
+   "repo": "live/2026-12-30/ctlr-cover3.jpg",
+   "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/ef8fb3c341fddb85b82601bbe0e52e444a2ad358/live/2026-12-30/ctlr-cover3.jpg",
    "game": "Control Resonant",
    "exact_game_ok": true,
    "kind": "keyart",
@@ -88,8 +88,8 @@
   ],
   [
    "ctlr-a.mp4",
-   3.8,
-   1.46,
+   6.8,
+   1.0,
    [
     [
      0.0,
@@ -167,7 +167,7 @@
  "lines": [
   [
    0,
-   1,
+   4,
    [
     [
      "قال المخرج Mikael Kasurinen إن التجريب\nداخل السلسلة يجب أن يخدمها ويخدم قصتها.",
@@ -178,11 +178,11 @@
    ]
   ],
   [
-   2,
+   5,
    7,
    [
     [
-     "وأكد أن الاستوديو لا يغيّر الأمور لمجرد المتعة،\nبل بشكل مقصود. ويتوقع أن تواصل كل لعبة مفاجأة\nالجمهور بزوايا ومقاربات مختلفة.",
+     "وأكد أن التغيير مقصود لا لمجرد المتعة.\nويتوقع أن تفاجئ كل لعبة الجمهور.",
      {
       "size": 40
      }
@@ -190,7 +190,7 @@
    ]
   ]
  ],
- "spoken": "قال المخرج Mikael Kasurinen إن التجريب داخل السلسلة يجب أن يخدمها ويخدم قصتها. وأكد أن الاستوديو لا يغيّر الأمور لمجرد المتعة، بل بشكل مقصود. ويتوقع أن تواصل كل لعبة مفاجأة الجمهور بزوايا ومقاربات مختلفة.",
+ "spoken": "قال المخرج Mikael Kasurinen إن التجريب داخل السلسلة يجب أن يخدمها ويخدم قصتها. وأكد أن التغيير مقصود لا لمجرد المتعة. ويتوقع أن تفاجئ كل لعبة الجمهور.",
  "credits": [
   [
    0,
@@ -207,14 +207,14 @@
   "cover_fixed": true,
   "cover_at": [
    [
-    "ctlr-cover.jpg",
+    "ctlr-cover3.jpg",
     0
    ]
   ]
  },
  "cover_at": [
   [
-   "ctlr-cover.jpg",
+   "ctlr-cover3.jpg",
    0
   ]
  ],
@@ -270,8 +270,8 @@
   "photo_source": "none found"
  },
  "rerender": {
-  "reason": "text_check",
-  "note": "the director makes it a person story; person_photo none recorded with the places searched"
+  "reason": "graphic",
+  "note": "explosion stretch 3.75 to 6.75 s of ctlr-a cut; new cover; second and third lines shortened so no sentence runs on"
  },
  "text_fit": {
   "fitted": true,
@@ -280,7 +280,7 @@
  "stations": {
   "text_fit": {
    "result": "fixed",
-   "at": "2026-12-30T16:58:09Z",
+   "at": "2026-12-30T18:52:06Z",
    "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it"
   },
   "sound": {
@@ -308,6 +308,12 @@
    "result": "pass",
    "at": "2026-12-30T16:58:29Z",
    "station": "assets"
+  },
+  {
+   "result": "fixed",
+   "at": "2026-12-30T18:52:06Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it",
+   "station": "text_fit"
   }
  ],
  "jingle": "rec_calm",
@@ -334,7 +340,7 @@
     "how": "unknown"
    },
    {
-    "file": "ctlr-cover.jpg",
+    "file": "ctlr-cover3.jpg",
     "kind": "keyart",
     "date": null,
     "how": "unknown"
