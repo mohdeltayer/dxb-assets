@@ -79,14 +79,45 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-30T07:26:05Z",
+   "by": "a7f7264b7c9f0f37f",
+   "hash_read": "804b6a48d0798baadae0e78de5ceff8866d5446ba95b2ab8e317867627a861f7",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "repeat",
+     "field": "spoken",
+     "text": "تعمل كونامي على مشاركة أخبار جديدة عن إعادة صنع Silent Hill الأولى.",
+     "why": "the first line repeats the headline (أخبار Silent Hill أولى): it gives the next fact (who said it, what changes, what is not confirmed)"
+    },
+    {
+     "kind": "attribution",
+     "field": "post_instagram",
+     "text": "إن السلسلة تأمل في موجة ثانية وثالثة من الألعاب",
+     "why": "The source says Konami hopes for second and third waves; this makes the series itself the one hoping. line1 has it correctly as كونامي."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-30T07:26:55Z",
+   "by": "a914b6caac6776eb7",
+   "hash_read": "a6bca3387916c502e4bf7e0ae1d46749ef91fa069fcdafb0563ff0da6ae662bd",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
  "event": "other",
  "approval": {
-  "id": "ce-0dbceebbeb95",
-  "hash": "0dbceebbeb95df27ef251d55184947308c92dd24c99d461c810e0117cdb6bc30",
-  "at": "2026-12-29T23:42:15Z",
-  "by": "ce-sh-3",
-  "round": 4
+  "id": "ce-a6bca3387916",
+  "hash": "a6bca3387916c502e4bf7e0ae1d46749ef91fa069fcdafb0563ff0da6ae662bd",
+  "at": "2026-12-30T07:26:55Z",
+  "by": "a914b6caac6776eb7",
+  "round": 6
  }
 }
