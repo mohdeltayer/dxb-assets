@@ -1,0 +1,22 @@
+{
+ "name": "suikoden-star-leap-languages-direct-cover",
+ "old_rung": "picture",
+ "new_rung": "picture",
+ "kept": false,
+ "record": {
+  "cover_source": "hook-first (key art (Steam hero): art-0f98ef137ce9.jpg)",
+  "cover_rung": "hook-first: official art",
+  "cover_art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3668850/bd1ff1bbfc3a37344cb6f4fcb9420009face3a00/library_hero_2x.jpg?t=1782231017",
+  "cover_rule4": "hook-first checks: perhaps a face"
+ },
+ "stations": {
+  "picture": {
+   "result": "pass",
+   "what": "cover only: old picture, new picture; hook-first: official art https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3668850/bd1ff1bbfc3a37344cb6f4fcb9420009face3a00/library_hero_2x.jpg?t=1782231017; "
+  },
+  "final": {
+   "result": "pass",
+   "what": "decode clean; 25.50 s (was 25.53 s, old cover 2.57 s)"
+  }
+ }
+}
