@@ -78,14 +78,14 @@
  "shots": [
   [
    "meccha-trailer.mp4",
-   4.6,
+   4.85,
    1.4,
    0.6
   ],
   [
    "meccha-trailer.mp4",
    6.0,
-   2.8,
+   2.14,
    0.5
   ],
   [
@@ -97,19 +97,19 @@
   [
    "meccha-trailer.mp4",
    12.5,
-   1.9,
+   1.17,
    0.5
   ],
   [
    "meccha-trailer.mp4",
-   14.5,
-   1.9,
+   15.19,
+   1.21,
    0.5
   ],
   [
    "meccha-trailer.mp4",
-   19.0,
-   2.4,
+   20.15,
+   1.25,
    0.5
   ]
  ],
@@ -117,10 +117,22 @@
  "lines": [
   [
    0,
+   2,
+   [
+    [
+     "أعلن مطورها LEMORION الرقم،\nويعمل على لعبة تنافسية جديدة.",
+     {
+      "size": 40
+     }
+    ]
+   ]
+  ],
+  [
+   3,
    9,
    [
     [
-     "أعلن مطورها LEMORION الرقم، ويعمل على\nلعبة تنافسية جديدة. ويعد بمنصات جديدة\nوفعاليات في 2027. وتدعم اللعبة العربية\nبحسب صفحتها على Steam.",
+     "ويعد بمنصات جديدة وفعاليات في 2027.\nوتدعم اللعبة العربية.",
      {
       "size": 40
      }
@@ -133,7 +145,7 @@
   [
    0,
    9,
-   "المصدر: 4Gamer.net · اللقطات: LEMORION",
+   "المصدر: 4Gamer.net · اللقطات: LEMORION، صفحتها على Steam",
    {
     "size": 40,
     "band": true
@@ -175,5 +187,73 @@
  "rerender": {
   "reason": "broken_video",
   "note": "v1: the body was one still picture (the only shot was moved off the colour picker screen) and the cover crop lost the character; shots now skip the picker screens, cover is a portrait crop on the figure"
+ },
+ "text_fit": {
+  "fitted": true,
+  "result": "fixed"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fixed",
+   "at": "2026-12-30T09:30:27Z",
+   "what": "lines 1-1: re-broken at whole clauses; lines 1-1: reading time: source «صفحتها على Steam» moved to the credit line; lines 1-1: reading time: a line is still short of its shots; the render lengthens the shot under it; lines 1-1: source «صفحت"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-30T09:30:50Z",
+   "what": "F1 numbers Reel on our bed"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-30T09:30:50Z"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fixed",
+   "at": "2026-12-30T09:30:27Z",
+   "what": "lines 1-1: re-broken at whole clauses; lines 1-1: reading time: source «صفحتها على Steam» moved to the credit line; lines 1-1: reading time: a line is still short of its shots; the render lengthens the shot under it; lines 1-1: source «صفحت",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-30T09:30:50Z",
+   "what": "F1 numbers Reel on our bed",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-30T09:30:50Z",
+   "station": "assets"
+  }
+ ],
+ "jingle": "rec_numbers",
+ "sound": "rec_numbers",
+ "sound_station": [
+  {
+   "rule": "F1",
+   "result": "pass",
+   "what": "numbers Reel on our bed"
+  }
+ ],
+ "distinct_pictures": 0,
+ "freshness": {
+  "assets": [
+   {
+    "file": "meccha-trailer.mp4",
+    "kind": "video",
+    "date": "2026-06-09",
+    "how": "dated url"
+   },
+   {
+    "file": "meccha-cover.jpg",
+    "kind": "keyart",
+    "date": null,
+    "how": "unknown"
+   }
+  ],
+  "latest_release": null,
+  "actions": [],
+  "secs": 0.1
  }
 }
