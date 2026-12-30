@@ -456962,5 +456962,200 @@
   "setup_min": 0.52,
   "story": "vavra-solo-rpg-ai-direct",
   "upload_secs": 5.0
+ },
+ {
+  "name": "vavra-solo-rpg-ai-direct-reel.mp4",
+  "profile": "standard",
+  "at": "2026-12-30T01:50Z",
+  "stages": {
+   "checks": 7.2,
+   "montage": 17.0,
+   "text": 34.7,
+   "audio": 0.3,
+   "outro": 21.2
+  },
+  "total": 80.3,
+  "lane": "runner",
+  "queued_at": "2026-12-30T01:33:10Z",
+  "finished_at": "2026-12-30T01:50Z",
+  "render_min": 1.34,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "kcd2-story.mp4",
+    "start": 22.6,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 5.16,
+    "rows": 810,
+    "zoom": 0.56,
+    "zoom_fill": 2.37,
+    "lowbit": false
+   },
+   {
+    "shot": 1,
+    "file": "kcd2-story.mp4",
+    "start": 26.5,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 5.16,
+    "rows": 810,
+    "zoom": 0.56,
+    "zoom_fill": 2.37,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "kcd2-story.mp4",
+    "start": 29.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 5.16,
+    "rows": 810,
+    "zoom": 0.56,
+    "zoom_fill": 2.37,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "kcd2-story.mp4",
+    "start": 46.24,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 5.16,
+    "rows": 810,
+    "zoom": 0.56,
+    "zoom_fill": 2.37,
+    "lowbit": false
+   },
+   {
+    "shot": 4,
+    "file": "kcd2-story.mp4",
+    "start": 72.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 5.16,
+    "rows": 810,
+    "zoom": 0.56,
+    "zoom_fill": 2.37,
+    "lowbit": false
+   },
+   {
+    "shot": 5,
+    "file": "kcd2-story.mp4",
+    "start": 34.9,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 5.16,
+    "rows": 810,
+    "zoom": 0.56,
+    "zoom_fill": 2.37,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 0.56,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 2.37,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "hook-first (named by the job: kcd2-henry-cover.jpg)",
+  "cover_rung": "hook-first: named picture",
+  "cover_art": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/ffa21473cce0e99bf55741775c07df346c36f9ec/live/2026-12-30/kcd2-henry-cover.jpg",
+  "cover_rule4": "hook-first checks: whole face",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -19.0,
+   "input_tp": -5.84,
+   "gain_db": 4.84,
+   "target": -14.0,
+   "card_untouched_from": 21.667,
+   "result": "fixed",
+   "what": "body -19.0 LUFS, -5.8 dBTP: one gain of +4.84 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 25.2,
+   "still_share": 0.343,
+   "longest_still": 2.3,
+   "cuts_per_10s": 3.7,
+   "held_under_text": 0.014,
+   "secs": 21.6,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 12.4,
+   "shots": 182.4,
+   "checks": 54.6,
+   "render": 167.0,
+   "after": 30.5
+  },
+  "softgate": {
+   "warnings": 8,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 2,
+     "step": "frames",
+     "why": "kept: soft or blurred (3.4)"
+    },
+    {
+     "kind": "picture",
+     "slot": 3,
+     "step": "frames",
+     "why": "moved to kcd2-story.mp4 at 46.24 s (soft or blurred (3.1))"
+    },
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "frames",
+     "why": "kept: mostly empty (82%); soft or blurred (1.7)"
+    },
+    {
+     "kind": "picture",
+     "slot": 5,
+     "step": "frames",
+     "why": "kept: black; no clear subject (100% empty); soft or blurred (0.0)"
+    },
+    {
+     "kind": "text",
+     "slot": "line 1",
+     "step": "a",
+     "why": "4.5 s of 5.5 s: shot 1 lengthened by 1.1 s"
+    },
+    {
+     "kind": "text",
+     "slot": "line 2",
+     "step": "a",
+     "why": "6.1 s of 8.4 s: shot 5 lengthened by 2.38 s"
+    }
+   ]
+  },
+  "runner": "actions",
+  "cores": 4,
+  "job_secs": 447,
+  "mem_total_mb": 15983,
+  "mem_start_mb": 1833,
+  "peak_mem_mb": 3317,
+  "disk_total_mb": 147813,
+  "disk_start_mb": 62144,
+  "peak_disk_mb": 63229,
+  "min_disk_free_mb": 84567,
+  "setup_min": 0.53,
+  "story": "vavra-solo-rpg-ai-direct"
  }
 ]
