@@ -65,17 +65,12 @@
    "ff7r-trailer3.mp4",
    28.8,
    3.1,
-   [
-    [
-     0.0,
-     0.5
-    ]
-   ]
+   0.64
   ],
   [
    "ff7r-trailer3.mp4",
    26.6,
-   2.1,
+   1.75,
    [
     [
      0.0,
@@ -87,23 +82,13 @@
    "ff7r-trailer3.mp4",
    24.0,
    2.5,
-   [
-    [
-     0.0,
-     0.5
-    ]
-   ]
+   0.92
   ],
   [
    "ff7r-trailer3.mp4",
    29.0,
    2.8,
-   [
-    [
-     0.0,
-     0.5
-    ]
-   ]
+   0.7
   ]
  ],
  "render_lane": "hosted",
@@ -178,5 +163,55 @@
  "game_aliases": [
   "FINAL FANTASY VII Revelation",
   "FF7 Revelation"
- ]
+ ],
+ "jingle": "rec_calm",
+ "sound": "rec_calm",
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "stations": {
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-30T07:29:23Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-30T07:29:23Z"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "pass",
+   "at": "2026-12-30T07:29:23Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-30T07:29:23Z",
+   "station": "assets"
+  }
+ ],
+ "distinct_pictures": 0,
+ "freshness": {
+  "assets": [
+   {
+    "file": "ff7r-trailer3.mp4",
+    "kind": "video",
+    "date": "2026-10-05",
+    "how": "dated url"
+   },
+   {
+    "file": "ff7-cid-spear.jpg",
+    "kind": "keyart",
+    "date": null,
+    "how": "unknown"
+   }
+  ],
+  "latest_release": null,
+  "actions": [],
+  "secs": 0.1
+ }
 }
