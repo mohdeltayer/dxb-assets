@@ -175,5 +175,24 @@
  "rerender": {
   "reason": "broken_video",
   "note": "v1 was 152 MB, over the 100 MB file limit, and could not be saved; the stretch is shortened to the first 45.9 s"
- }
+ },
+ "text_fit": {
+  "fitted": true,
+  "result": "fallback"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fallback",
+   "at": "2026-12-30T12:04:25Z",
+   "what": "fallback: the fit left a line empty; the lines kept as written"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fallback",
+   "at": "2026-12-30T12:04:25Z",
+   "what": "fallback: the fit left a line empty; the lines kept as written",
+   "station": "text_fit"
+  }
+ ]
 }
