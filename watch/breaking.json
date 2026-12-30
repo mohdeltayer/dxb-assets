@@ -1,10 +1,29 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-30T18:10:15Z",
- "seq": 2352,
+ "generated_at": "2026-12-30T18:30:18Z",
+ "seq": 2353,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [
+  {
+   "id": 60412,
+   "source": "PlayStation (YouTube)",
+   "source_kind": "youtube",
+   "title": "Astro's putting the holiday time to good use #PS5",
+   "url": "https://www.youtube.com/shorts/RDB4Yf4KHkE",
+   "published": "2026-12-30T18:15Z",
+   "first_seen": "2026-12-30T18:30:12Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i3.ytimg.com/vi/RDB4Yf4KHkE/hqdefault.jpg"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 2353
+  }
+ ],
+ "recent": [
   {
    "id": 60395,
    "source": "Marvel Entertainment (YouTube)",
@@ -21,9 +40,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 2352
-  }
- ],
- "recent": [
+  },
   {
    "id": 60361,
    "source": "Marvel Entertainment (YouTube)",
@@ -153,7 +170,7 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-30T18:10:11Z",
+  "last_poll_at": "2026-12-30T18:30:12Z",
   "sources_enabled": 112,
   "sources_ok": 110,
   "sources_failing": 0,
