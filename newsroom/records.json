@@ -21095,13 +21095,23 @@
   "forms": {
    "reel": {
     "slot": "2026-12-30T12:50:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-30T12:50:00Z (was: building)",
-  "since": "2026-12-30T12:14:15Z",
+  "note": "reel live 2026-12-30T16:50:00+04:00 (was: scheduled)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-30T16:50:00+04:00",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-30T16:50:00+04:00",
+  "reel_at": "2026-12-30T16:50:00+04:00",
+  "since": "2026-12-30T16:50:00+04:00",
   "slot": "2026-12-30T12:50:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-30-gta-vi-circana-fifth-week-most-played": {
   "commission": "reel",
@@ -21352,7 +21362,7 @@
     "state": "scheduled"
    }
   },
-  "note": "quick live 2026-12-30T12:35:27Z; Reel owed (was: scheduled)",
+  "note": "reel scheduled for 2026-12-30T13:20:00Z (was: quick_out)",
   "published": [
    {
     "kind": "quick",
@@ -21362,9 +21372,9 @@
   ],
   "published_at": "2026-12-30T12:35:27Z",
   "quick_at": "2026-12-30T12:35:27Z",
-  "since": "2026-12-30T12:35:27Z",
+  "since": "2026-12-30T13:18:25Z",
   "slot": "2026-12-30T13:20:00Z",
-  "state": "quick_out"
+  "state": "scheduled"
  },
  "2026-12-30-stranger-than-heaven-early-copies-germany": {
   "commission": "reel",
