@@ -154,22 +154,10 @@
   ],
   [
    2,
-   2,
-   [
-    [
-     "الفارس: متخصص في الدفاع\nودعم الفريق كله.",
-     {
-      "size": 40
-     }
-    ]
-   ]
-  ],
-  [
-   3,
    3,
    [
     [
-     "المستدعي: متخصص في الهجمات\nالمنسقة مع الكائنات المستدعاة.",
+     "الفارس: متخصص في الدفاع ودعم الفريق كله.\nالمستدعي: متخصص في الهجمات\nالمنسقة مع الكائنات المستدعاة.",
      {
       "size": 40
      }
@@ -255,5 +243,24 @@
   "reel_x": "حوار: أربعة أزياء قتالية في FINAL FANTASY VII Revelation، لكل منها قدراته ومظهره: الساحر الأسود والمحارب والفارس والمستدعي.",
   "reel_threads": "حوار: أربعة أزياء قتالية في FINAL FANTASY VII Revelation، لكل منها قدراته ومظهره: الساحر الأسود والمحارب والفارس والمستدعي.\n\nالمصدر: Game Informer وسكوير إنكس"
  },
- "out": "cards/2026-12/ff7-revelation-fits-direct-r2-reel-v1.mp4"
+ "out": "cards/2026-12/ff7-revelation-fits-direct-r2-reel-v1.mp4",
+ "text_fit": {
+  "fitted": true,
+  "result": "fixed"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fixed",
+   "at": "2026-12-30T21:19:33Z",
+   "what": "lines 1-5: reading time: two whole clauses share one line; lines 1-5: reading time: a line is still short of its shots; the render lengthens the shot under it"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fixed",
+   "at": "2026-12-30T21:19:33Z",
+   "what": "lines 1-5: reading time: two whole clauses share one line; lines 1-5: reading time: a line is still short of its shots; the render lengthens the shot under it",
+   "station": "text_fit"
+  }
+ ]
 }
