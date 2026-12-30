@@ -461524,5 +461524,146 @@
   "setup_min": 0.83,
   "story": "steam-best-of-2026-new-releases-direct",
   "upload_secs": 6.0
+ },
+ {
+  "name": "steam-best-of-2026-new-releases-direct-r2-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-30T15:55Z",
+  "stages": {
+   "checks": 2.2,
+   "montage": 23.6,
+   "text": 154.4,
+   "audio": 0.6,
+   "outro": 40.2
+  },
+  "total": 221.1,
+  "lane": "runner",
+  "queued_at": "2026-12-30T15:51:03Z",
+  "finished_at": "2026-12-30T15:55Z",
+  "render_min": 3.68,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "sb-cover-st.jpg",
+    "still": true,
+    "zoom": 1.55
+   },
+   {
+    "shot": 1,
+    "file": "sb-fz.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 2,
+    "file": "sb-st.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 3,
+    "file": "sb-re.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 4,
+    "file": "sb-fc.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 5,
+    "file": "sb-sn.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 6,
+    "file": "sb-mc.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 7,
+    "file": "sb-sn2.jpg",
+    "still": true,
+    "zoom": 1.78
+   }
+  ],
+  "source_summary": {
+   "min_height": null,
+   "max_zoom": 1.78,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": null,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "hook-first (named by the job: sb-cover-st.jpg)",
+  "cover_rung": "hook-first: named picture",
+  "cover_art": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/28accedd4ae69738f550414f4179878e77bb0d21/live/2026-12-30/steam-best-2026-cover-st.jpg",
+  "cover_rule4": "hook-first checks: no subject read",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -19.79,
+   "input_tp": -6.1,
+   "gain_db": 5.1,
+   "target": -14.0,
+   "card_untouched_from": 42.333,
+   "result": "fixed",
+   "what": "body -19.8 LUFS, -6.1 dBTP: one gain of +5.10 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 67.5,
+   "still_share": 0.865,
+   "longest_still": 5.4,
+   "cuts_per_10s": 1.66,
+   "held_under_text": 0.069,
+   "secs": 42.2,
+   "storybook": false,
+   "mode": "report-only",
+   "over": true
+  },
+  "pipeline": {
+   "fetch": 3.1,
+   "shots": 0.3,
+   "checks": 3.7,
+   "render": 300.8,
+   "after": 19.4
+  },
+  "softgate": {
+   "warnings": 3,
+   "ladder": [
+    {
+     "kind": "text",
+     "slot": "line 5",
+     "step": "a",
+     "why": "4.3 s of 5.1 s: shot 5 lengthened by 0.93 s"
+    },
+    {
+     "kind": "text",
+     "slot": "line 7",
+     "step": "a",
+     "why": "2.8 s of 3.6 s: shot 7 lengthened by 0.92 s"
+    }
+   ]
+  },
+  "runner": "actions",
+  "cores": 4,
+  "job_secs": 327,
+  "mem_total_mb": 15983,
+  "mem_start_mb": 1740,
+  "peak_mem_mb": 4057,
+  "disk_total_mb": 147813,
+  "disk_start_mb": 62129,
+  "peak_disk_mb": 63611,
+  "min_disk_free_mb": 84185,
+  "setup_min": 0.43,
+  "story": "steam-best-of-2026-new-releases-direct-r2"
  }
 ]
