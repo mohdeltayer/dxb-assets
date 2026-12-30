@@ -461247,5 +461247,147 @@
   "setup_min": 0.57,
   "story": "nier-automata-10th-anniversary-direct",
   "upload_secs": 5.0
+ },
+ {
+  "name": "steam-best-of-2026-new-releases-direct-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-30T15:32Z",
+  "stages": {
+   "checks": 2.4,
+   "montage": 25.1,
+   "text": 160.5,
+   "audio": 0.7,
+   "outro": 42.0
+  },
+  "total": 230.7,
+  "lane": "runner",
+  "queued_at": "2026-12-30T15:27:37Z",
+  "finished_at": "2026-12-30T15:32Z",
+  "render_min": 3.84,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "sb-cover.jpg",
+    "still": true,
+    "zoom": 1.55
+   },
+   {
+    "shot": 1,
+    "file": "sb-sn2.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 2,
+    "file": "sb-fz.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 3,
+    "file": "sb-re.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 4,
+    "file": "sb-fc.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 5,
+    "file": "sb-sn.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 6,
+    "file": "sb-st.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 7,
+    "file": "sb-mc.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 8,
+    "file": "sb-fz2.jpg",
+    "still": true,
+    "zoom": 1.78
+   }
+  ],
+  "source_summary": {
+   "min_height": null,
+   "max_zoom": 1.78,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": null,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "hook-first (named by the job: sb-cover.jpg)",
+  "cover_rung": "hook-first: named picture",
+  "cover_art": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/72d073007d9bf9800896506792bea3f4e19bee95/live/2026-12-30/steam-best-2026-cover.jpg",
+  "cover_rule4": "hook-first checks: a face cut by the edge, a character (48% in the tile)",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -19.78,
+   "input_tp": -6.1,
+   "gain_db": 5.1,
+   "target": -14.0,
+   "card_untouched_from": 41.667,
+   "result": "fixed",
+   "what": "body -19.8 LUFS, -6.1 dBTP: one gain of +5.10 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 66.5,
+   "still_share": 0.882,
+   "longest_still": 5.4,
+   "cuts_per_10s": 1.92,
+   "held_under_text": 0.053,
+   "secs": 41.6,
+   "storybook": false,
+   "mode": "report-only",
+   "over": true
+  },
+  "pipeline": {
+   "fetch": 2.9,
+   "shots": 0.3,
+   "checks": 3.9,
+   "render": 319.0,
+   "after": 20.7
+  },
+  "softgate": {
+   "warnings": 2,
+   "ladder": [
+    {
+     "kind": "text",
+     "slot": "line 1",
+     "step": "a",
+     "why": "4.3 s of 4.4 s: shot 1 lengthened by 0.22 s"
+    }
+   ]
+  },
+  "runner": "actions",
+  "cores": 4,
+  "job_secs": 347,
+  "mem_total_mb": 15983,
+  "mem_start_mb": 1710,
+  "peak_mem_mb": 3990,
+  "disk_total_mb": 147813,
+  "disk_start_mb": 62129,
+  "peak_disk_mb": 63572,
+  "min_disk_free_mb": 84224,
+  "setup_min": 0.48,
+  "story": "steam-best-of-2026-new-releases-direct",
+  "upload_secs": 4.0
  }
 ]
