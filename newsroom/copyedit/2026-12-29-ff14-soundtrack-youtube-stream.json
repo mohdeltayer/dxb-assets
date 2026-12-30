@@ -10,14 +10,63 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-30T10:22:05Z",
+   "by": "sonnet-reader-1",
+   "hash_read": "b32656544bd988171f7f9fbd1a112c7e49c7366cb7033f6863669f28209f689c",
+   "claims": 11,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "certainty",
+     "field": "headline",
+     "text": "بدأ بث",
+     "why": "The source, dated 29 Dec, only says the stream is scheduled to start on 30 Dec (配信予定). It does not confirm that it has started."
+    },
+    {
+     "kind": "certainty",
+     "field": "post_instagram",
+     "text": "بدأت سكوير إنكس (Square Enix) بث",
+     "why": "Same: a scheduled start is presented as having happened."
+    },
+    {
+     "kind": "certainty",
+     "field": "post_instagram",
+     "text": "بدأ البث اليوم 30 ديسمبر",
+     "why": "Same: the source gives only the planned start time."
+    },
+    {
+     "kind": "certainty",
+     "field": "post_reel_x",
+     "text": "بدأت سكوير إنكس (Square Enix) بث",
+     "why": "Same: a scheduled start is presented as having happened."
+    },
+    {
+     "kind": "certainty",
+     "field": "post_reel_threads",
+     "text": "بدأت سكوير إنكس (Square Enix) بث",
+     "why": "Same: a scheduled start is presented as having happened."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-30T10:22:47Z",
+   "by": "sonnet-reader-2",
+   "hash_read": "f16de3e1da144b9d81f4aeac95d045f1aae59a8ad018ddc26ed7f1f9ba3ec572",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
+ "event": "other",
  "approval": {
-  "id": "ce-7a463bcf1ca6",
-  "hash": "7a463bcf1ca64ef9fa24305d64cb20ecccd8afdf45d00eabb22918077bad1a44",
-  "at": "2026-12-29T15:15:04Z",
-  "by": "a6efb44132b4f5958",
-  "round": 1
- },
- "event": "other"
+  "id": "ce-f16de3e1da14",
+  "hash": "f16de3e1da144b9d81f4aeac95d045f1aae59a8ad018ddc26ed7f1f9ba3ec572",
+  "at": "2026-12-30T10:22:47Z",
+  "by": "sonnet-reader-2",
+  "round": 3
+ }
 }
