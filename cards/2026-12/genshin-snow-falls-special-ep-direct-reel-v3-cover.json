@@ -1,0 +1,22 @@
+{
+ "name": "genshin-snow-falls-special-ep-direct-cover",
+ "old_rung": "picture",
+ "new_rung": "picture",
+ "kept": false,
+ "record": {
+  "cover_source": "hook-first (named by the job: gi-snowfalls-cover.jpg)",
+  "cover_rung": "hook-first: named picture",
+  "cover_art": "named by the job: gi-snowfalls-cover.jpg",
+  "cover_rule4": "hook-first checks: whole face, the head is cut at the top"
+ },
+ "stations": {
+  "picture": {
+   "result": "pass",
+   "what": "cover only: old picture, new picture; hook-first: named picture named by the job: gi-snowfalls-cover.jpg; "
+  },
+  "final": {
+   "result": "pass",
+   "what": "decode clean; 133.73 s (was 133.77 s, old cover 2.57 s)"
+  }
+ }
+}
