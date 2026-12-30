@@ -9,7 +9,7 @@
  "showcase_bg": "blur",
  "showcase_fit": "full",
  "showcase_rows": 3,
- "head_size": 76,
+ "head_size": 62,
  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
  "max_zoom": 2.0,
  "built_by": "production-2",
@@ -216,10 +216,10 @@
  "lines": [
   [
    0,
-   2,
+   1,
    [
     [
-     "يكرر المخرج وعده في مقابلة جديدة.\nوستنتقل معها بعض الاختيارات.",
+     "يكرر المخرج وعده\nفي مقابلة جديدة.",
      {
       "size": 40
      }
@@ -227,8 +227,20 @@
    ]
   ],
   [
+   2,
    3,
+   [
+    [
+     "وستنتقل معها\nبعض الاختيارات.",
+     {
+      "size": 40
+     }
+    ]
+   ]
+  ],
+  [
    4,
+   5,
    [
     [
      "وسيكون الفارق الزمني\nبين الأجزاء كبيرًا.",
@@ -239,7 +251,7 @@
    ]
   ],
   [
-   5,
+   6,
    7,
    [
     [
@@ -328,113 +340,6 @@
   "name": "Konrad Tomaszkiewicz",
   "role": "director of The Blood of Dawnwalker",
   "photo_source": "none found"
- },
- "text_fit": {
-  "fitted": true,
-  "result": "fixed"
- },
- "stations": {
-  "text_fit": {
-   "result": "fixed",
-   "at": "2026-12-30T23:44:16Z",
-   "what": "lines 1-4: reading time: two whole clauses share one line"
-  },
-  "sound": {
-   "result": "pass",
-   "at": "2026-12-30T23:44:49Z"
-  },
-  "assets": {
-   "result": "pass",
-   "at": "2026-12-30T23:44:50Z"
-  }
- },
- "stations_log": [
-  {
-   "result": "fixed",
-   "at": "2026-12-30T23:44:16Z",
-   "what": "lines 1-4: reading time: two whole clauses share one line",
-   "station": "text_fit"
-  },
-  {
-   "result": "pass",
-   "at": "2026-12-30T23:44:49Z",
-   "station": "sound"
-  },
-  {
-   "result": "pass",
-   "at": "2026-12-30T23:44:50Z",
-   "station": "assets"
-  }
- ],
- "jingle": "rec_calm",
- "sound": "rec_calm",
- "sound_station": [
-  {
-   "result": "pass",
-   "what": ""
-  }
- ],
- "distinct_pictures": 0,
- "freshness": {
-  "assets": [
-   {
-    "file": "dw-1.mp4",
-    "kind": "video",
-    "date": null,
-    "how": "unknown"
-   },
-   {
-    "file": "dw-2.mp4",
-    "kind": "video",
-    "date": null,
-    "how": "unknown"
-   },
-   {
-    "file": "dw-3.mp4",
-    "kind": "video",
-    "date": null,
-    "how": "unknown"
-   },
-   {
-    "file": "dw-4.mp4",
-    "kind": "video",
-    "date": null,
-    "how": "unknown"
-   },
-   {
-    "file": "dw-5.mp4",
-    "kind": "video",
-    "date": null,
-    "how": "unknown"
-   },
-   {
-    "file": "dw-6.mp4",
-    "kind": "video",
-    "date": null,
-    "how": "unknown"
-   },
-   {
-    "file": "dw-7.mp4",
-    "kind": "video",
-    "date": null,
-    "how": "unknown"
-   },
-   {
-    "file": "dw-8.mp4",
-    "kind": "video",
-    "date": null,
-    "how": "unknown"
-   },
-   {
-    "file": "dw-cover.jpg",
-    "kind": "keyart",
-    "date": null,
-    "how": "unknown"
-   }
-  ],
-  "latest_release": null,
-  "actions": [],
-  "secs": 0.5
  },
  "rerender": {
   "reason": "graphic",
