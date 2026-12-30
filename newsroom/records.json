@@ -20995,6 +20995,18 @@
   "since": "2026-12-30T05:12:33Z",
   "state": "building"
  },
+ "2026-12-30-gta-vi-circana-fifth-week-most-played-r2": {
+  "forms": {
+   "quick": {
+    "slot": "2026-12-30T10:10:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-30T10:10:00+04:00",
+  "since": "2026-12-30T06:02:11Z",
+  "slot": "2026-12-30T10:10:00+04:00",
+  "state": "scheduled"
+ },
  "2026-12-30-palm-sugar-switch-january-11": {
   "commission": "quick",
   "since": "2026-12-29T22:11:43Z",
@@ -21124,13 +21136,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-30T09:55:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-30T09:55:00+04:00 (was: building)",
-  "since": "2026-12-30T05:47:03Z",
+  "note": "quick live 2026-12-30T09:55:00+04:00 (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-30T09:55:00+04:00",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-30T09:55:00+04:00",
+  "quick_at": "2026-12-30T09:55:00+04:00",
+  "since": "2026-12-30T09:55:00+04:00",
   "slot": "2026-12-30T09:55:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-30-tarkov-2027-roadmap-new-location-new-ai-seasons": {
   "commission": "quick",
