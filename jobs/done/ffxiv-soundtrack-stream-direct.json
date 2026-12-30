@@ -34,7 +34,7 @@
  "chip": "فعالية",
  "certainty": "reported",
  "kind_news": "news",
- "headline": "سكوير إنكس تبث موسيقى\nFINAL FANTASY XIV",
+ "headline": "سكوير إنكس تبث موسيقى FINAL FANTASY XIV",
  "source": "المصدر: Denfaminico Gamer",
  "date": "2026-12-30",
  "out": "cards/2026-12/ffxiv-soundtrack-stream-direct-reel-v1.mp4",
@@ -81,43 +81,43 @@
   [
    "ffxiv-trailer.mp4",
    2.75,
-   1.85,
+   1.2,
    0.5
   ],
   [
    "ffxiv-trailer.mp4",
    4.7,
-   2.7,
+   2.08,
    0.5
   ],
   [
    "ffxiv-trailer.mp4",
-   12.0,
+   11.5,
    1.5,
    0.5
   ],
   [
    "ffxiv-trailer.mp4",
-   13.6,
+   13.1,
    2.9,
    0.5
   ],
   [
    "ffxiv-trailer.mp4",
    22.85,
-   2.2,
+   1.55,
    0.5
   ],
   [
    "ffxiv-trailer.mp4",
    26.15,
-   1.9,
+   1.25,
    0.5
   ],
   [
    "ffxiv-trailer.mp4",
    53.6,
-   4.2,
+   4.85,
    0.5
   ]
  ],
@@ -126,7 +126,7 @@
  "lines": [
   [
    0,
-   1,
+   2,
    [
     [
      "يضم البث 11 ألبومًا من اللعبة،\nوهي لعبة تقمص أدوار جماعية.",
@@ -137,23 +137,11 @@
    ]
   ],
   [
-   2,
    3,
-   [
-    [
-     "وتمتد الألبومات من A Realm Reborn\nإلى موسيقى Dawntrail.",
-     {
-      "size": 40
-     }
-    ]
-   ]
-  ],
-  [
-   4,
    6,
    [
     [
-     "ويستمر البث حتى 6 يناير\nنحو الساعة 3 عصرًا بتوقيت دبي.",
+     "وتمتد الألبومات من A Realm Reborn\nإلى موسيقى Dawntrail. ويستمر البث\nحتى 6 يناير نحو الساعة 3 عصرًا بتوقيت دبي.",
      {
       "size": 40
      }
@@ -203,5 +191,70 @@
   "threads": "فعالية: تبث سكوير إنكس (Square Enix) موسيقى 11 ألبومًا من FINAL FANTASY XIV على YouTube، من 30 ديسمبر حتى 6 يناير نحو الساعة 3 عصرًا بتوقيت دبي.\n\nالمصدر: Denfaminico Gamer\nhttps://news.denfaminicogamer.jp/news/261229y",
   "reel_x": "فعالية: تبث سكوير إنكس (Square Enix) موسيقى 11 ألبومًا من FINAL FANTASY XIV على YouTube، من 30 ديسمبر حتى 6 يناير نحو الساعة 3 عصرًا بتوقيت دبي.",
   "reel_threads": "فعالية: تبث سكوير إنكس (Square Enix) موسيقى 11 ألبومًا من FINAL FANTASY XIV على YouTube، من 30 ديسمبر حتى 6 يناير نحو الساعة 3 عصرًا بتوقيت دبي.\n\nالمصدر: Denfaminico Gamer\nhttps://news.denfaminicogamer.jp/news/261229y"
+ },
+ "text_fit": {
+  "fitted": true,
+  "result": "fixed"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fixed",
+   "at": "2026-12-30T10:23:33Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-30T10:23:53Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-30T10:23:54Z"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fixed",
+   "at": "2026-12-30T10:23:33Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-30T10:23:53Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-30T10:23:54Z",
+   "station": "assets"
+  }
+ ],
+ "jingle": "rec_calm",
+ "sound": "rec_calm",
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "distinct_pictures": 0,
+ "freshness": {
+  "assets": [
+   {
+    "file": "ffxiv-trailer.mp4",
+    "kind": "video",
+    "date": "2025-06-21",
+    "how": "dated url"
+   },
+   {
+    "file": "ffxiv-soundtrack-cover.jpg",
+    "kind": "keyart",
+    "date": null,
+    "how": "unknown"
+   }
+  ],
+  "latest_release": null,
+  "actions": [],
+  "secs": 0.2
  }
 }

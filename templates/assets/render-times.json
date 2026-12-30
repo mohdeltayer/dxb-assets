@@ -459886,5 +459886,201 @@
   "setup_min": 0.55,
   "story": "meccha-chameleon-22-million-direct",
   "upload_secs": 5.0
+ },
+ {
+  "name": "ffxiv-soundtrack-stream-direct-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-30T10:28Z",
+  "stages": {
+   "checks": 3.2,
+   "montage": 21.0,
+   "text": 29.4,
+   "audio": 0.4,
+   "outro": 28.5
+  },
+  "total": 82.6,
+  "lane": "runner",
+  "queued_at": "2026-12-30T10:22:48Z",
+  "finished_at": "2026-12-30T10:28Z",
+  "render_min": 1.38,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "ffxiv-trailer.mp4",
+    "start": 13.96,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97,
+    "mbps": 5.65,
+    "rows": 1056,
+    "zoom": 0.56,
+    "zoom_fill": 1.82,
+    "lowbit": false
+   },
+   {
+    "shot": 1,
+    "file": "ffxiv-trailer.mp4",
+    "start": 4.7,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97,
+    "mbps": 5.65,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "ffxiv-trailer.mp4",
+    "start": 11.5,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97,
+    "mbps": 5.65,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "ffxiv-trailer.mp4",
+    "start": 7.1,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97,
+    "mbps": 5.65,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 4,
+    "file": "ffxiv-trailer.mp4",
+    "start": 22.85,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97,
+    "mbps": 5.65,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 5,
+    "file": "ffxiv-trailer.mp4",
+    "start": 26.15,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97,
+    "mbps": 5.65,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 6,
+    "file": "ffxiv-trailer.mp4",
+    "start": 43.91,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97,
+    "mbps": 5.65,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 0.56,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 1.82,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "hook-first (named by the job: ffxiv-soundtrack-cover.jpg)",
+  "cover_rung": "hook-first: named picture",
+  "cover_art": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/1fd626590b9b0fdb701a3d9a0758168615fae02a/live/2026-12-30/ffxiv-soundtrack-cover.jpg",
+  "cover_rule4": "hook-first checks: whole face, the head is cut at the top",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -18.99,
+   "input_tp": -5.84,
+   "gain_db": 4.84,
+   "target": -14.0,
+   "card_untouched_from": 18.8,
+   "result": "fixed",
+   "what": "body -19.0 LUFS, -5.8 dBTP: one gain of +4.84 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 18.8,
+   "still_share": 0.246,
+   "longest_still": 1.8,
+   "cuts_per_10s": 4.81,
+   "held_under_text": 0.016,
+   "secs": 18.7,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 8.7,
+   "shots": 64.6,
+   "checks": 126.3,
+   "render": 188.2,
+   "after": 37.8
+  },
+  "softgate": {
+   "warnings": 7,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 3,
+     "step": "frames",
+     "why": "moved to ffxiv-trailer.mp4 at 7.1 s (source text: CUSTOMIZE CUSTOMIZE [text])"
+    },
+    {
+     "kind": "picture",
+     "slot": 6,
+     "step": "frames",
+     "why": "moved to ffxiv-trailer.mp4 at 43.91 s (source text: NAL Requires persistent connection)"
+    },
+    {
+     "kind": "picture",
+     "slot": 0,
+     "step": "a",
+     "why": "blocked (rating card): moved to ffxiv-trailer.mp4 at 13.96 s (evenly spaced)"
+    },
+    {
+     "kind": "text",
+     "slot": "line 1",
+     "step": "a",
+     "why": "3.6 s of 4.6 s: shot 2 lengthened by 1.16 s"
+    }
+   ]
+  },
+  "runner": "actions",
+  "cores": 4,
+  "job_secs": 426,
+  "mem_total_mb": 15983,
+  "mem_start_mb": 1603,
+  "peak_mem_mb": 3027,
+  "disk_total_mb": 147813,
+  "disk_start_mb": 62128,
+  "peak_disk_mb": 63350,
+  "min_disk_free_mb": 84447,
+  "setup_min": 0.53,
+  "story": "ffxiv-soundtrack-stream-direct"
  }
 ]
