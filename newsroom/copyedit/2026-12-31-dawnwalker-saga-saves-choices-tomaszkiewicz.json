@@ -1,6 +1,6 @@
 {
  "story": "2026-12-31-dawnwalker-saga-saves-choices-tomaszkiewicz",
- "state": "approved",
+ "state": "sent_back",
  "rounds": [
   {
    "at": "2026-12-30T23:12:17Z",
@@ -10,14 +10,23 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-30T23:23:05Z",
+   "by": "a414da3ecab19ea96",
+   "hash_read": "8bf05957a0f930d84d91ff722b664145da1f4bc6acb7e3ef7c6f03df75a8cf58",
+   "claims": 6,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "repeat",
+     "field": "line1",
+     "text": "يقول المخرج إن ملفات الحفظ\nستنتقل إلى الأجزاء القادمة.",
+     "why": "the first line repeats the headline (ملفات حفظ إلى أجزاء قادمة): it gives the next fact (who said it, what changes, what is not confirmed)"
+    }
+   ],
+   "result": "sent_back"
   }
  ],
- "approval": {
-  "id": "ce-a3a0b20f852d",
-  "hash": "a3a0b20f852d851e00da65a0c42a1a7fc4090e89057b02e04ed40161990bb175",
-  "at": "2026-12-30T23:12:17Z",
-  "by": "a0dbfac8ce2e6acea",
-  "round": 1
- },
  "event": "interview"
 }
