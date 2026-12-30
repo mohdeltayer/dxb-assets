@@ -21283,8 +21283,16 @@
  },
  "2026-12-30-ff7-revelation-fits-system-hamaguchi": {
   "commission": "reel",
-  "since": "2026-12-30T20:10:56Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-31T01:15:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-31T01:15:00+04:00 (was: building)",
+  "since": "2026-12-30T20:15:55Z",
+  "slot": "2026-12-31T01:15:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-30-genshin-impact-and-the-snow-falls-special-ep": {
   "commission": "reel",
@@ -21850,13 +21858,29 @@
   "forms": {
    "quick": {
     "slot": "2026-12-31T00:05:00+04:00",
-    "state": "scheduled"
+    "state": "published"
+   },
+   "story": {
+    "state": "published"
    }
   },
-  "note": "quick scheduled for 2026-12-31T00:05:00+04:00 (was: building)",
-  "since": "2026-12-30T18:19:02Z",
+  "note": "quick live 2026-12-30T20:08:12Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-30T20:08:12Z"
+   },
+   {
+    "kind": "story",
+    "published_at": "2026-12-30T20:10:22Z"
+   }
+  ],
+  "published_at": "2026-12-30T20:08:12Z",
+  "quick_at": "2026-12-30T20:08:12Z",
+  "since": "2026-12-30T20:08:12Z",
   "slot": "2026-12-31T00:05:00+04:00",
-  "state": "scheduled"
+  "state": "published",
+  "story_at": "2026-12-30T20:10:22Z"
  },
  "2026-12-30-stranger-than-heaven-early-copies-germany": {
   "commission": "reel",
@@ -21896,17 +21920,25 @@
   "forms": {
    "quick": {
     "slot": "2026-12-30T23:35:00+04:00",
-    "state": "scheduled"
+    "state": "published"
    },
    "reel": {
     "slot": "2026-12-30T21:45:00Z",
     "state": "scheduled"
    }
   },
-  "note": "reel scheduled for 2026-12-30T21:45:00Z",
-  "since": "2026-12-30T19:45:53Z",
+  "note": "quick live 2026-12-30T19:35:13Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-30T19:35:13Z"
+   }
+  ],
+  "published_at": "2026-12-30T19:35:13Z",
+  "quick_at": "2026-12-30T19:35:13Z",
+  "since": "2026-12-30T19:35:13Z",
   "slot": "2026-12-30T21:45:00Z",
-  "state": "scheduled"
+  "state": "quick_out"
  },
  "2026-12-30-tarkov-2027-roadmap-new-location-new-ai-seasons": {
   "commission": "quick",
