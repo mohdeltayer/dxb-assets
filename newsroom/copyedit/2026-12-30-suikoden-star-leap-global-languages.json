@@ -1,6 +1,6 @@
 {
  "story": "2026-12-30-suikoden-star-leap-global-languages",
- "state": "sent_back",
+ "state": "approved",
  "rounds": [
   {
    "at": "2026-12-30T18:14:31Z",
@@ -35,7 +35,23 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-30T18:16:02Z",
+   "by": "sonnet-reader-1816",
+   "hash_read": "862e82d17fb08668f30bb78737a11e9748e20f1ae35514b01bb6916bf69b137c",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
- "event": "interview"
+ "event": "interview",
+ "approval": {
+  "id": "ce-862e82d17fb0",
+  "hash": "862e82d17fb08668f30bb78737a11e9748e20f1ae35514b01bb6916bf69b137c",
+  "at": "2026-12-30T18:16:02Z",
+  "by": "sonnet-reader-1816",
+  "round": 2
+ }
 }
