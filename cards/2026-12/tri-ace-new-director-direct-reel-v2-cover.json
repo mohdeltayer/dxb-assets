@@ -1,0 +1,23 @@
+{
+ "name": "tri-ace-new-director-direct",
+ "old_rung": "picture",
+ "new_rung": "picture",
+ "kept": false,
+ "record": {
+  "cover_source": "hook-first (named by the job: star-ocean-df-cover2.jpg)",
+  "cover_rung": "hook-first: named picture",
+  "cover_art": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/f3d4ff5121351a0ca20c1b20c76495ca9f03000f/live/2026-12-30/star-ocean-df-cover2.jpg",
+  "cover_rule4": "hook-first checks: whole face, the head is cut at the top, the text covers a face",
+  "cover_fallback": "hook-first, best available"
+ },
+ "stations": {
+  "picture": {
+   "result": "fallback",
+   "what": "cover only: old picture, new picture; hook-first: named picture https://raw.githubusercontent.com/mohdeltayer/dxb-assets/f3d4ff5121351a0ca20c1b20c76495ca9f03000f/live/2026-12-30/star-ocean-df-cover2.jpg; whole face, the head is cut at the top, the text covers a face"
+  },
+  "final": {
+   "result": "pass",
+   "what": "decode clean; 31.77 s (was 31.80 s, old cover 2.57 s)"
+  }
+ }
+}
