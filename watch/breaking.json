@@ -1,10 +1,28 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-30T16:52:11Z",
- "seq": 2348,
+ "generated_at": "2026-12-30T17:00:33Z",
+ "seq": 2349,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 60342,
+   "source": "Xbox Wire",
+   "source_kind": "official",
+   "title": "Does This Man Have the Strangest Job at an XBOX Studio?",
+   "url": "https://news.xbox.com/en-us/2026/12/30/blizzard-historian-interview-xbox/",
+   "published": "2026-12-30T17:00Z",
+   "first_seen": "2026-12-30T17:00:11Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/WoW_Camelot_Announce_Zones_Dalaran_021-1-67c41707f0b3c169f6bb.jpg"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 2349
+  }
+ ],
  "recent": [
   {
    "id": 60329,
@@ -156,7 +174,7 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-30T16:50:11Z",
+  "last_poll_at": "2026-12-30T17:00:11Z",
   "sources_enabled": 112,
   "sources_ok": 112,
   "sources_failing": 0,
