@@ -19634,7 +19634,8 @@
    },
    "reel": {
     "slot": "2026-12-30T13:50:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "state": "published",
@@ -19652,10 +19653,16 @@
     "kind": "story",
     "published_at": "2026-12-29T15:29:08Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-30T17:50:00+04:00",
+    "via": "buffer"
    }
   ],
   "published_at": "2026-12-29T15:28:03Z",
   "quick_at": "2026-12-29T15:28:03Z",
+  "reel_at": "2026-12-30T17:50:00+04:00",
   "since": "2026-12-29T15:28:03Z",
   "slot": "2026-12-29T19:28:00+04:00",
   "state": "published",
@@ -20956,6 +20963,24 @@
   "since": "2026-12-30T08:09:56Z",
   "state": "building"
  },
+ "2026-12-30-arknights-steamdeck": {
+  "forms": {
+   "reel": {
+    "state": "published"
+   }
+  },
+  "note": "reel live 2026-12-30T14:17:49Z",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-30T14:17:49Z"
+   }
+  ],
+  "published_at": "2026-12-30T14:17:49Z",
+  "reel_at": "2026-12-30T14:17:49Z",
+  "since": "2026-12-30T14:17:49Z",
+  "state": "published"
+ },
  "2026-12-30-daniel-vavra-solo-open-world-rpg-generative-ai": {
   "commission": "reel",
   "forms": {
@@ -21156,6 +21181,10 @@
    "quick": {
     "slot": "2026-12-30T15:55:00+04:00",
     "state": "published"
+   },
+   "reel": {
+    "slot": "2026-12-30T15:05:00Z",
+    "state": "scheduled"
    }
   },
   "note": "quick live 2026-12-30T11:55:00Z (was: scheduled)",
@@ -21359,22 +21388,29 @@
    },
    "reel": {
     "slot": "2026-12-30T13:20:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-30T13:20:00Z (was: quick_out)",
+  "note": "reel live 2026-12-30T17:20:00+04:00 (was: scheduled)",
   "published": [
    {
     "kind": "quick",
     "published_at": "2026-12-30T12:35:27Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-30T17:20:00+04:00",
+    "via": "buffer"
    }
   ],
   "published_at": "2026-12-30T12:35:27Z",
   "quick_at": "2026-12-30T12:35:27Z",
-  "since": "2026-12-30T13:18:25Z",
+  "reel_at": "2026-12-30T17:20:00+04:00",
+  "since": "2026-12-30T17:20:00+04:00",
   "slot": "2026-12-30T13:20:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-30-stranger-than-heaven-early-copies-germany": {
   "commission": "reel",
@@ -21475,8 +21511,16 @@
  },
  "2026-12-30-zenless-zone-zero-version-3-5-in-our-times-teaser": {
   "commission": "reel",
-  "since": "2026-12-30T13:09:16Z",
-  "state": "building"
+  "forms": {
+   "reel": {
+    "slot": "2026-12-30T14:35:00Z",
+    "state": "scheduled"
+   }
+  },
+  "note": "reel scheduled for 2026-12-30T14:35:00Z (was: building)",
+  "since": "2026-12-30T14:17:41Z",
+  "slot": "2026-12-30T14:35:00Z",
+  "state": "scheduled"
  },
  "vampire-party": {
   "forms": {
