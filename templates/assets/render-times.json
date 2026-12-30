@@ -456588,5 +456588,182 @@
   "setup_min": 0.43,
   "story": "silent-hill-1-remake-okamoto-direct",
   "upload_secs": 5.0
+ },
+ {
+  "name": "gunvolt-ix3-second-half-2027-direct-r2-reel.mp4",
+  "profile": "standard",
+  "at": "2026-12-30T00:31Z",
+  "stages": {
+   "checks": 2.3,
+   "montage": 15.9,
+   "text": 8.7,
+   "audio": 0.2,
+   "outro": 16.1
+  },
+  "total": 43.2,
+  "lane": "runner",
+  "queued_at": "2026-12-30T00:25:26Z",
+  "finished_at": "2026-12-30T00:31Z",
+  "render_min": 0.72,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "ix3-pv.mp4",
+    "start": 26.28,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.65,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 1,
+    "file": "ix3-pv.mp4",
+    "start": 6.8,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.65,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "ix3-pv.mp4",
+    "start": 9.6,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.65,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "ix3-pv.mp4",
+    "start": 12.4,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.65,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 4,
+    "file": "ix3-pv.mp4",
+    "start": 16.4,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.65,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 5,
+    "file": "ix3-pv.mp4",
+    "start": 19.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.65,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 0.56,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 1.78,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "hook-first (named by the job: ix3-copen-cover.jpg)",
+  "cover_rung": "hook-first: named picture",
+  "cover_art": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/7872d8c9a91fb0f9c3b18068888f2e5e68a123f0/live/2026-12-30/ix3-copen-cover.jpg",
+  "cover_rule4": "hook-first checks: no subject read",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -18.85,
+   "input_tp": -5.82,
+   "gain_db": 4.82,
+   "target": -14.0,
+   "card_untouched_from": 14.867,
+   "result": "fixed",
+   "what": "body -18.9 LUFS, -5.8 dBTP: one gain of +4.82 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 6.8,
+   "still_share": 0.068,
+   "longest_still": 0.2,
+   "cuts_per_10s": 2.03,
+   "held_under_text": 0.007,
+   "secs": 14.8,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 19.2,
+   "shots": 6.9,
+   "checks": 48.3,
+   "render": 104.2,
+   "after": 22.6
+  },
+  "softgate": {
+   "warnings": 6,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 0,
+     "step": "frames",
+     "why": "moved to ix3-pv.mp4 at 26.28 s (source text: [text] [text])"
+    },
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "frames",
+     "why": "kept: source text: [text] [text]"
+    },
+    {
+     "kind": "picture",
+     "slot": 5,
+     "step": "frames",
+     "why": "kept: source text: [text]; source text: [text] [text]"
+    }
+   ]
+  },
+  "runner": "actions",
+  "cores": 4,
+  "job_secs": 201,
+  "mem_total_mb": 15983,
+  "mem_start_mb": 1685,
+  "peak_mem_mb": 2104,
+  "disk_total_mb": 147813,
+  "disk_start_mb": 63038,
+  "peak_disk_mb": 63968,
+  "min_disk_free_mb": 83828,
+  "setup_min": 3.45,
+  "story": "gunvolt-ix3-second-half-2027-direct-r2"
  }
 ]
