@@ -462240,5 +462240,158 @@
   "setup_min": 0.57,
   "story": "control-resonant-rpg-franchise-direct",
   "upload_secs": 6.0
+ },
+ {
+  "name": "ps-plus-january-2027-games-direct-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-30T17:41Z",
+  "stages": {
+   "checks": 3.0,
+   "montage": 20.9,
+   "text": 42.5,
+   "audio": 0.4,
+   "outro": 29.6
+  },
+  "total": 96.5,
+  "lane": "runner",
+  "queued_at": "2026-12-30T17:36:49Z",
+  "finished_at": "2026-12-30T17:41Z",
+  "render_min": 1.61,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "psp-yotei.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 1,
+    "file": "psp-kena2.mp4",
+    "start": 0.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97,
+    "mbps": 3.73,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": true
+   },
+   {
+    "shot": 2,
+    "file": "psp-kena2.mp4",
+    "start": 0.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97,
+    "mbps": 3.73,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": true
+   },
+   {
+    "shot": 3,
+    "file": "psp-party.mp4",
+    "start": 0.7440000000000002,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 4.3,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": true
+   },
+   {
+    "shot": 4,
+    "file": "psp-tails-b.mp4",
+    "start": 0.05,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 5.41,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 5,
+    "file": "psp-party.mp4",
+    "start": 2.84,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 4.3,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": true
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 1.78,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 1.78,
+   "lowbit_shots": 4
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "hook-first (named by the job: psp-cover.jpg)",
+  "cover_rung": "hook-first: named picture",
+  "cover_art": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/c9d217540db139b78fbb6ed808211f38a67478a4/live/2026-12-30/psp-cover.jpg",
+  "cover_rule4": "hook-first checks: whole face, the head is cut at the top, printed text (9.2% of the tile), printed text cut by the edge",
+  "cover_fallback": "hook-first, best available",
+  "cover_reason": "whole face, the head is cut at the top, printed text (9.2% of the tile), printed text cut by the edge",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -19.33,
+   "input_tp": -5.8,
+   "gain_db": 4.8,
+   "target": -14.0,
+   "card_untouched_from": 22.1,
+   "result": "fixed",
+   "what": "body -19.3 LUFS, -5.8 dBTP: one gain of +4.80 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 25.3,
+   "still_share": 0.245,
+   "longest_still": 3.1,
+   "cuts_per_10s": 2.73,
+   "held_under_text": 0.086,
+   "secs": 22.0,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 5.6,
+   "shots": 57.6,
+   "checks": 24.9,
+   "render": 179.9,
+   "after": 32.7
+  },
+  "softgate": {
+   "warnings": 7,
+   "ladder": []
+  },
+  "runner": "actions",
+  "cores": 4,
+  "job_secs": 301,
+  "mem_total_mb": 15983,
+  "mem_start_mb": 1478,
+  "peak_mem_mb": 3136,
+  "disk_total_mb": 147813,
+  "disk_start_mb": 62129,
+  "peak_disk_mb": 63320,
+  "min_disk_free_mb": 84477,
+  "setup_min": 0.83,
+  "story": "ps-plus-january-2027-games-direct"
  }
 ]
