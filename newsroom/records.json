@@ -21225,22 +21225,28 @@
    },
    "reel": {
     "slot": "2026-12-30T19:15:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick live 2026-12-30T18:45:33Z; Reel owed (was: scheduled)",
+  "note": "reel live 2026-12-30T19:15:00Z (was: quick_out)",
   "published": [
    {
     "kind": "quick",
     "published_at": "2026-12-30T18:45:33Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-30T19:28:33Z"
    }
   ],
   "published_at": "2026-12-30T18:45:33Z",
   "quick_at": "2026-12-30T18:45:33Z",
-  "since": "2026-12-30T18:45:33Z",
+  "reel_at": "2026-12-30T19:28:33Z",
+  "since": "2026-12-30T19:15:00Z",
   "slot": "2026-12-30T19:15:00Z",
-  "state": "quick_out"
+  "state": "published"
  },
  "2026-12-30-ff7-revelation-cid-spear-endo-interview": {
   "commission": "reel",
@@ -21664,12 +21670,12 @@
    },
    {
     "kind": "reel",
-    "published_at": "2026-12-30T18:52:49Z"
+    "published_at": "2026-12-30T19:28:33Z"
    }
   ],
   "published_at": "2026-12-30T17:25:16Z",
   "quick_at": "2026-12-30T17:25:16Z",
-  "reel_at": "2026-12-30T18:52:49Z",
+  "reel_at": "2026-12-30T19:28:33Z",
   "since": "2026-12-30T18:45:00Z",
   "slot": "2026-12-30T18:45:00Z",
   "state": "published"
@@ -21886,11 +21892,15 @@
    "quick": {
     "slot": "2026-12-30T23:35:00+04:00",
     "state": "scheduled"
+   },
+   "reel": {
+    "slot": "2026-12-30T21:45:00Z",
+    "state": "scheduled"
    }
   },
-  "note": "quick scheduled for 2026-12-30T23:35:00+04:00 (was: building)",
-  "since": "2026-12-30T18:19:02Z",
-  "slot": "2026-12-30T23:35:00+04:00",
+  "note": "reel scheduled for 2026-12-30T21:45:00Z",
+  "since": "2026-12-30T19:45:53Z",
+  "slot": "2026-12-30T21:45:00Z",
   "state": "scheduled"
  },
  "2026-12-30-tarkov-2027-roadmap-new-location-new-ai-seasons": {
