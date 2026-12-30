@@ -1,6 +1,6 @@
 {
  "story": "2026-12-30-ff7-revelation-fits-system-hamaguchi",
- "state": "approved",
+ "state": "held",
  "rounds": [
   {
    "at": "2026-12-30T20:12:00Z",
@@ -106,14 +106,27 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-30T20:46:33Z",
+   "by": "p2-reel-copyedit-helper-a222",
+   "hash_read": "84782a762551a8b72ddd897c7dbd8ebd7dfffd72a7ed4c39ba3aba62f5a43b1c",
+   "claims": 10,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "hook_first_block",
+     "text": "أزياء FITS\nفي Revelation",
+     "why": "This block is alone on screen first and in the profile grid, with no hook_first_line under it. 'Revelation' alone does not tell a viewer the game is Final Fantasy VII Revelation; the FF7 marker that the headline and other hooks carry is missing."
+    }
+   ],
+   "result": "held"
   }
  ],
  "event": "interview",
- "approval": {
-  "id": "ce-7e1aa0072596",
-  "hash": "7e1aa0072596552009c19f77580c7e03eade979c8776067d1ef183aec202d2be",
-  "at": "2026-12-30T20:38:02Z",
-  "by": "p2-reel-copyedit-helper-ab65",
-  "round": 7
+ "held": {
+  "at": "2026-12-30T20:46:33Z",
+  "reason": "meaning: أزياء FITS\nفي Revelation (This block is alone on screen first and in the profile grid, with no hook_first_line under it. 'Revelation' alone does not tell a viewer the game is Final Fantasy VII Revelation; the FF7 marker that the headline and other hooks carry is missing.)"
  }
 }
