@@ -1,0 +1,210 @@
+{
+ "theme": "spectacle",
+ "style": "lines",
+ "template": "trailer",
+ "skin": "house",
+ "cut": false,
+ "layout": "showcase",
+ "showcase_bg": "blur",
+ "showcase_fit": "full",
+ "showcase_rows": 3,
+ "head_size": 76,
+ "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+ "max_zoom": 2.0,
+ "built_by": "production-2",
+ "story_class": "news",
+ "render_lane": "hosted",
+ "lane_reason": "the self-hosted runner fails at checkout on a leftover git lock",
+ "name": "eater-of-worlds-jan-8-direct",
+ "story": "2026-12-29-eater-of-worlds-release-jan-8",
+ "game": "Eater of Worlds",
+ "game_aliases": [
+  "Eater of Worlds"
+ ],
+ "genre": [
+  "indie",
+  "simulation"
+ ],
+ "label": "موعد الإصدار",
+ "chip": "موعد الإصدار",
+ "certainty": "confirmed",
+ "kind_news": "release_date",
+ "headline": "لعبة Eater of Worlds\nتصدر يوم 8 يناير",
+ "source": "المصدر: متجر Steam",
+ "date": "2026-12-30",
+ "credits": [
+  [
+   0,
+   2,
+   "المصدر: متجر Steam · اللقطات من العرض الرسمي",
+   {
+    "size": 40,
+    "band": true
+   }
+  ]
+ ],
+ "spoken": "هدفكم فيها التهام عالم كامل من 100 مليار فوكسل. تبدؤون بمجرفة وحقيبة ظهر، ثم تصلون إلى القنابل والآلات العملاقة والمصانع. ويلعبها حتى ثمانية لاعبين تعاونيًا من المنظور الأول.",
+ "hook": "لعبة Eater of Worlds\nتصدر يوم 8 يناير",
+ "opener_hook": "لعبة Eater of Worlds\nتصدر يوم 8 يناير",
+ "hook_short": "يوم 8 يناير\nلعبة Eater of Worlds",
+ "hook_first": {
+  "block": "يوم 8 يناير",
+  "line": "موعد Eater of Worlds"
+ },
+ "opener": {
+  "auto": true,
+  "cover_fixed": true,
+  "cover_at": [
+   [
+    "eow-cover.jpg",
+    0
+   ]
+  ]
+ },
+ "cover_at": [
+  [
+   "eow-cover.jpg",
+   0
+  ]
+ ],
+ "person_photo": "none",
+ "subject_person": false,
+ "game_footage": false,
+ "footage": [
+  {
+   "file": "eow-trailer.mp4",
+   "url": "https://video.akamai.steamstatic.com/store_trailers/5557960/599293114/6495cba260a5343228ef0ec778945c36609b6fb3/1797166906/hls_264_master.m3u8?t=1797451578",
+   "stream": true,
+   "seconds": 43,
+   "start": 0,
+   "note": "Sambosa's announcement trailer on the game's Steam page",
+   "game": "Eater of Worlds",
+   "own_trailer": true,
+   "exact_game_ok": true
+  },
+  {
+   "file": "eow-cover.jpg",
+   "repo": "live/2026-12-30/eow-cover.jpg",
+   "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/5d46da5de88d8c090a52d443cee950d8e3856161/live/2026-12-30/eow-cover.jpg",
+   "kind": "keyart",
+   "subject": true,
+   "note": "official Steam library hero art, cut around the giant digging machine, no title",
+   "game": "Eater of Worlds",
+   "exact_game_ok": true
+  }
+ ],
+ "footage_source": "https://store.steampowered.com/app/5557960/",
+ "shots": [
+  [
+   "eow-trailer.mp4",
+   6.0,
+   6.5,
+   0.5
+  ],
+  [
+   "eow-trailer.mp4",
+   12.5,
+   6.5,
+   0.5
+  ],
+  [
+   "eow-trailer.mp4",
+   19.0,
+   6.0,
+   0.5
+  ]
+ ],
+ "lines": [
+  [
+   0,
+   0,
+   [
+    [
+     "هدفكم فيها التهام عالم كامل\nمن 100 مليار فوكسل.",
+     {
+      "size": 40
+     }
+    ]
+   ]
+  ],
+  [
+   1,
+   1,
+   [
+    [
+     "تبدؤون بمجرفة وحقيبة ظهر، ثم تصلون\nإلى القنابل والآلات العملاقة والمصانع.",
+     {
+      "size": 40
+     }
+    ]
+   ]
+  ],
+  [
+   2,
+   2,
+   [
+    [
+     "ويلعبها حتى ثمانية لاعبين تعاونيًا\nمن المنظور الأول.",
+     {
+      "size": 40
+     }
+    ]
+   ]
+  ]
+ ],
+ "track": [
+  "eow-trailer.mp4",
+  6.0
+ ],
+ "track_from_first_shot": true,
+ "audio_split": false,
+ "speech_keep": false,
+ "sfx_ok": "one uncut stretch, picture and sound from the same seconds",
+ "cut_ok": [
+  [
+   "eow-trailer.mp4",
+   6.0,
+   "three back-to-back shots of one uncut stretch of the trailer; its own cuts are part of it"
+  ],
+  [
+   "eow-trailer.mp4",
+   12.5,
+   "three back-to-back shots of one uncut stretch of the trailer; its own cuts are part of it"
+  ],
+  [
+   "eow-trailer.mp4",
+   19.0,
+   "three back-to-back shots of one uncut stretch of the trailer; its own cuts are part of it"
+  ]
+ ],
+ "decision_log": {
+  "new": "the 8 January release date on Steam",
+  "cover": "(d) official Steam library hero art, the giant digging machine",
+  "job": "direct job",
+  "sound": "the trailer's own sound, one uncut stretch 6 to 25 s"
+ },
+ "reel_check": {
+  "source read and first report noted": "yes: Steam store page",
+  "not already posted (ledger find)": "yes: quick post only",
+  "angle before lines": "yes: the date",
+  "footage first, official": "yes: announcement trailer on Steam",
+  "credit on every clip": "yes",
+  "sound": "yes: the trailer's own sound",
+  "release verbs and house rules": "yes: no em dash",
+  "names match names-ar": "yes",
+  "picture matches the lines": "yes",
+  "no graphic content in any shot": "yes: frames viewed, no blood"
+ },
+ "texts": {
+  "instagram": "موعد الإصدار: تصدر Eater of Worlds على Steam يوم 8 يناير\n\nلعبة من تطوير Sambosa، هدفكم فيها التهام عالم كامل من 100 مليار فوكسل. تبدؤون بمجرفة وحقيبة ظهر، ثم تصلون إلى القنابل والآلات العملاقة والروبوتات والمصانع، ويلعبها حتى ثمانية لاعبين تعاونيًا من المنظور الأول.\n\nالمصدر: Steam\n\n#ألعاب #أخبار_الألعاب #EaterOfWorlds #Steam",
+  "x": "موعد الإصدار: تصدر Eater of Worlds على Steam يوم 8 يناير.",
+  "threads": "موعد الإصدار: تصدر Eater of Worlds على Steam يوم 8 يناير.\n\nالمصدر: Steam",
+  "reel_x": "تلتهمون في Eater of Worlds عالمًا من 100 مليار فوكسل، تعاونيًا حتى ثمانية لاعبين. تصدر على Steam يوم 8 يناير.",
+  "reel_threads": "تلتهمون في Eater of Worlds عالمًا من 100 مليار فوكسل، تعاونيًا حتى ثمانية لاعبين. تصدر على Steam يوم 8 يناير.\n\nالمصدر: Steam"
+ },
+ "out": "cards/2026-12/eater-of-worlds-jan-8-direct-reel-v3.mp4",
+ "rerender": {
+  "reason": "factual_error",
+  "note": "v1 and v2 moved the first shot to another part of the trailer, so the sound did not match the picture; the blocked ranges are now in the ledger before the shots are judged"
+ }
+}
