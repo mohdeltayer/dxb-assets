@@ -459570,5 +459570,116 @@
   "setup_min": 0.57,
   "story": "tri-ace-new-director-direct",
   "upload_secs": 6.0
+ },
+ {
+  "name": "meccha-chameleon-22-million-direct-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-30T09:25Z",
+  "stages": {
+   "checks": 0.9,
+   "montage": 24.4,
+   "text": 102.7,
+   "audio": 0.6,
+   "outro": 34.3
+  },
+  "total": 163.0,
+  "lane": "runner",
+  "queued_at": "2026-12-30T09:23Z",
+  "finished_at": "2026-12-30T09:25Z",
+  "render_min": 2.72,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "meccha-hider.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 1,
+    "file": "meccha-hider.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 2,
+    "file": "meccha-hider.jpg",
+    "still": true,
+    "zoom": 1.78
+   }
+  ],
+  "source_summary": {
+   "min_height": null,
+   "max_zoom": 1.78,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": null,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "hook-first (named by the job: meccha-hider.jpg)",
+  "cover_rung": "hook-first: named picture",
+  "cover_art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4704690/c0c3ab9f5f2b41e86606a1c790fef432fe2d65cf/ss_c0c3ab9f5f2b41e86606a1c790fef432fe2d65cf.1920x1080.jpg",
+  "cover_rule4": "hook-first checks: a character (100% in the tile), printed text (1.1% of the tile)",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -19.91,
+   "input_tp": -5.95,
+   "gain_db": 4.95,
+   "target": -14.0,
+   "card_untouched_from": 45.533,
+   "result": "fixed",
+   "what": "body -19.9 LUFS, -6.0 dBTP: one gain of +4.95 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 80.9,
+   "still_share": 0.923,
+   "longest_still": 14.2,
+   "cuts_per_10s": 0.22,
+   "held_under_text": 0.044,
+   "secs": 45.4,
+   "storybook": false,
+   "mode": "report-only",
+   "over": true
+  },
+  "pipeline": {
+   "fetch": 7.0,
+   "shots": 1.6,
+   "checks": 10.7,
+   "render": 254.6,
+   "after": 17.7
+  },
+  "softgate": {
+   "warnings": 6,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 0,
+     "step": "frames",
+     "why": "kept: source text: [text]; source text: sample ence colorpicker sample"
+    },
+    {
+     "kind": "picture",
+     "slot": 0,
+     "step": "c",
+     "why": "blocked (rating card): the official still meccha-hider.jpg with slow motion"
+    }
+   ]
+  },
+  "runner": "actions",
+  "cores": 4,
+  "job_secs": 292,
+  "mem_total_mb": 15983,
+  "mem_start_mb": 1618,
+  "peak_mem_mb": 3388,
+  "disk_total_mb": 147813,
+  "disk_start_mb": 62128,
+  "peak_disk_mb": 63770,
+  "min_disk_free_mb": 84026,
+  "setup_min": 0.6,
+  "story": "meccha-chameleon-22-million-direct"
  }
 ]
