@@ -20985,8 +20985,16 @@
  },
  "2026-12-30-genshin-impact-and-the-snow-falls-special-ep": {
   "commission": "reel",
-  "since": "2026-12-30T05:11:58Z",
-  "state": "building"
+  "forms": {
+   "reel": {
+    "slot": "2026-12-30T08:00:00Z",
+    "state": "scheduled"
+   }
+  },
+  "note": "reel scheduled for 2026-12-30T08:00:00Z (was: building)",
+  "since": "2026-12-30T07:22:21Z",
+  "slot": "2026-12-30T08:00:00Z",
+  "state": "scheduled"
  },
  "2026-12-30-genshin-impact-snezhnaya-finale-player-survey": {
   "commission": "reel",
@@ -21090,22 +21098,28 @@
    },
    "reel": {
     "slot": "2026-12-30T07:00:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick live 2026-12-30T08:17:00+04:00; Reel owed (was: scheduled)",
+  "note": "reel live 2026-12-30T07:00:00Z (was: quick_out)",
   "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-30T07:22:28Z"
+   },
    {
     "kind": "quick",
     "published_at": "2026-12-30T08:17:00+04:00",
     "via": "buffer"
    }
   ],
-  "published_at": "2026-12-30T08:17:00+04:00",
+  "published_at": "2026-12-30T07:22:28Z",
   "quick_at": "2026-12-30T08:17:00+04:00",
-  "since": "2026-12-30T08:17:00+04:00",
+  "reel_at": "2026-12-30T07:22:28Z",
+  "since": "2026-12-30T07:00:00Z",
   "slot": "2026-12-30T07:00:00Z",
-  "state": "quick_out"
+  "state": "published"
  },
  "2026-12-30-slime-rancher-2-date-correction": {
   "commission": "quick",
