@@ -21086,13 +21086,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-30T22:20:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-30T22:20:00+04:00 (was: building)",
-  "since": "2026-12-30T18:10:50Z",
+  "note": "quick live 2026-12-30T18:20:16Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-30T18:20:16Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-30T18:20:16Z",
+  "quick_at": "2026-12-30T18:20:16Z",
+  "since": "2026-12-30T18:20:16Z",
   "slot": "2026-12-30T22:20:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-30-control-resonant-kasurinen-rpg-franchise": {
   "commission": "reel",
@@ -21210,17 +21220,27 @@
   "forms": {
    "quick": {
     "slot": "2026-12-30T22:45:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "reel": {
     "slot": "2026-12-30T19:15:00Z",
     "state": "scheduled"
    }
   },
-  "note": "reel scheduled for 2026-12-30T19:15:00Z",
-  "since": "2026-12-30T18:46:57Z",
+  "note": "quick live 2026-12-30T18:45:33Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-30T18:45:33Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-30T18:45:33Z",
+  "quick_at": "2026-12-30T18:45:33Z",
+  "since": "2026-12-30T18:45:33Z",
   "slot": "2026-12-30T19:15:00Z",
-  "state": "scheduled"
+  "state": "quick_out"
  },
  "2026-12-30-ff7-revelation-cid-spear-endo-interview": {
   "commission": "reel",
@@ -21424,18 +21444,33 @@
   "slot": "2026-12-30T19:50:00+04:00",
   "state": "published"
  },
+ "2026-12-30-kumite-launch-release-march-31": {
+  "commission": "quick",
+  "since": "2026-12-30T19:12:19Z",
+  "state": "building"
+ },
  "2026-12-30-layden-console-wars-theater": {
   "commission": "quick",
   "forms": {
    "quick": {
     "slot": "2026-12-30T23:05:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-30T23:05:00+04:00 (was: building)",
-  "since": "2026-12-30T18:19:02Z",
+  "note": "quick live 2026-12-30T19:09:33Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-30T19:09:33Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-30T19:09:33Z",
+  "quick_at": "2026-12-30T19:09:33Z",
+  "since": "2026-12-30T19:09:33Z",
   "slot": "2026-12-30T23:05:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-30-meccha-chameleon-22-million": {
   "commission": "reel",
