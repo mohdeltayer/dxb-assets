@@ -1,6 +1,6 @@
 {
  "story": "2026-12-31-dawnwalker-saga-saves-choices-tomaszkiewicz",
- "state": "sent_back",
+ "state": "approved",
  "rounds": [
   {
    "at": "2026-12-30T23:12:17Z",
@@ -26,7 +26,23 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-30T23:23:54Z",
+   "by": "a91c6f13137319137",
+   "hash_read": "941e151f71a43e2f2d291296dbb8140a518b5cc9c2dc8e15fc3855a63d271a4b",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
- "event": "interview"
+ "event": "interview",
+ "approval": {
+  "id": "ce-941e151f71a4",
+  "hash": "941e151f71a43e2f2d291296dbb8140a518b5cc9c2dc8e15fc3855a63d271a4b",
+  "at": "2026-12-30T23:23:54Z",
+  "by": "a91c6f13137319137",
+  "round": 3
+ }
 }
