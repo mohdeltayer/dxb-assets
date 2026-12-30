@@ -36,10 +36,10 @@
  "chip": "حوار",
  "certainty": "reported",
  "kind_news": "interview",
- "headline": "عام 2027 يشهد الذكرى\nالعاشرة للعبة NieR:Automata",
+ "headline": "ذكرى NieR:Automata\nالعاشرة في 2027",
  "source": "المصدر: Famitsu عبر Gematsu",
  "date": "2026-12-30",
- "out": "cards/2026-12/nier-automata-10th-anniversary-direct-reel-v1.mp4",
+ "out": "cards/2026-12/nier-automata-10th-anniversary-direct-reel-v2.mp4",
  "footage": [
   {
    "file": "nier-attract.mp4",
@@ -53,11 +53,11 @@
    "game": "NieR:Automata"
   },
   {
-   "file": "nier-10th-cover.jpg",
-   "repo": "live/2026-12-30/nier-10th-cover.jpg",
+   "file": "nier-10th-cover-full.jpg",
+   "repo": "live/2026-12-30/nier-10th-cover-full.jpg",
    "kind": "keyart",
    "subject": true,
-   "note": "official Steam library art, whole",
+   "note": "official Steam library art, whole, set inside 9:16 over its own blur",
    "exact_game_ok": true,
    "game": "NieR:Automata"
   }
@@ -67,14 +67,14 @@
   "cover_fixed": true,
   "cover_at": [
    [
-    "nier-10th-cover.jpg",
+    "nier-10th-cover-full.jpg",
     0
    ]
   ]
  },
  "cover_at": [
   [
-   "nier-10th-cover.jpg",
+   "nier-10th-cover-full.jpg",
    0
   ]
  ],
@@ -195,27 +195,8 @@
  },
  "rerender": {
   "reason": "broken_video",
-  "note": "v1 never rendered: text check refused «وSquare Enix» (glued prefix); line reworded"
+  "note": "v1: the header lost the game name and the cover crop clipped the logo"
  },
- "text_fit": {
-  "fitted": true,
-  "result": "fixed"
- },
- "stations": {
-  "text_fit": {
-   "result": "fixed",
-   "at": "2026-12-30T14:26:54Z",
-   "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it"
-  }
- },
- "stations_log": [
-  {
-   "result": "fixed",
-   "at": "2026-12-30T14:26:54Z",
-   "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it",
-   "station": "text_fit"
-  }
- ],
  "names_to_review": [
   "Yosuke Saito"
  ]
