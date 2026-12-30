@@ -1,12 +1,12 @@
 P5,XS,PC,S2='PS5','Xbox Series','PC','Switch 2'
 ALL4=[P5,XS,S2,PC]; ALL3=[P5,XS,PC]
 V={
-'2026':dict(title=('أكبر ألعاب','2026'),hook='من Resident Evil إلى GTA VI',ask='ما لعبة العام عندكم؟',star='gta',fill=('ocarina','wolverine','rer'),games=[
+'2026':dict(title=('أكبر ألعاب','2026'),hook='من Resident Evil إلى GTA VI',ask='ما لعبة العام عندكم؟',star='gta',fill=('pragmata','wolverine','rer'),games=[
  ('rer','Resident Evil Requiem','فبراير','لعبة العام في Golden Joystick','CAPCOM'),
  ('crimson','Crimson Desert','مارس','أكثر من 7 ملايين نسخة','Pearl Abyss'),
  ('pragmata','PRAGMATA','أبريل','أكثر من 3 ملايين نسخة','CAPCOM'),
  ('subnautica','Subnautica 2','مايو','من أعلى الألعاب الجديدة إيرادًا على Steam','Unknown Worlds'),
- ('forza','Forza Horizon 6','مايو','الأولى في إيرادات جديد Steam بحسب تقديرات','Xbox'),
+ ('forza','Forza Horizon 6','مايو','الأولى إيرادًا بين جديد Steam بحسب تقديرات','Xbox'),
  ('bond','007 First Light','مايو','أكثر من 5 ملايين نسخة','IO Interactive'),
  ('onimusha','Onimusha: Way of the Sword','سبتمبر','أكثر من مليوني نسخة','CAPCOM'),
  ('wolverine',"Marvel's Wolverine",'سبتمبر','الأعلى مبيعًا في أمريكا في سبتمبر','PlayStation'),
