@@ -20991,8 +20991,16 @@
  },
  "2026-12-30-elden-ring-movie-spaeny-garland-plays-for-cast": {
   "commission": "quick",
-  "since": "2026-12-30T13:10:46Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-30T18:05:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-30T18:05:00+04:00 (was: building)",
+  "since": "2026-12-30T13:13:54Z",
+  "slot": "2026-12-30T18:05:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-30-ff7-revelation-cid-spear-endo-interview": {
   "commission": "reel",
@@ -21218,8 +21226,16 @@
  },
  "2026-12-30-postal-iii-delisted-steam-akella": {
   "commission": "quick",
-  "since": "2026-12-30T13:10:45Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-30T17:25:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-30T17:25:00+04:00 (was: building)",
+  "since": "2026-12-30T13:13:54Z",
+  "slot": "2026-12-30T17:25:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-30-russia-4a-games-undesirable-metro-2039": {
   "commission": "reel",
@@ -21328,17 +21344,27 @@
   "forms": {
    "quick": {
     "slot": "2026-12-30T16:35:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "reel": {
     "slot": "2026-12-30T13:20:00Z",
     "state": "scheduled"
    }
   },
-  "note": "reel scheduled for 2026-12-30T13:20:00Z",
-  "since": "2026-12-30T12:42:40Z",
+  "note": "quick live 2026-12-30T12:35:27Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-30T12:35:27Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-30T12:35:27Z",
+  "quick_at": "2026-12-30T12:35:27Z",
+  "since": "2026-12-30T12:35:27Z",
   "slot": "2026-12-30T13:20:00Z",
-  "state": "scheduled"
+  "state": "quick_out"
  },
  "2026-12-30-stranger-than-heaven-early-copies-germany": {
   "commission": "reel",
