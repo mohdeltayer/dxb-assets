@@ -461389,5 +461389,139 @@
   "setup_min": 0.48,
   "story": "steam-best-of-2026-new-releases-direct",
   "upload_secs": 4.0
+ },
+ {
+  "name": "steam-best-of-2026-new-releases-direct-reel-v2.mp4",
+  "profile": "standard",
+  "at": "2026-12-30T15:42Z",
+  "stages": {
+   "checks": 1.8,
+   "montage": 23.2,
+   "text": 151.5,
+   "audio": 0.6,
+   "outro": 36.6
+  },
+  "total": 213.8,
+  "lane": "runner",
+  "queued_at": "2026-12-30T15:37:31Z",
+  "finished_at": "2026-12-30T15:42Z",
+  "render_min": 3.56,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "sb-cover.jpg",
+    "still": true,
+    "zoom": 1.55
+   },
+   {
+    "shot": 1,
+    "file": "sb-fz.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 2,
+    "file": "sb-re.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 3,
+    "file": "sb-fz2.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 4,
+    "file": "sb-fc.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 5,
+    "file": "sb-sn.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 6,
+    "file": "sb-st.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 7,
+    "file": "sb-mc.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 8,
+    "file": "sb-sn2.jpg",
+    "still": true,
+    "zoom": 1.78
+   }
+  ],
+  "source_summary": {
+   "min_height": null,
+   "max_zoom": 1.78,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": null,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "hook-first (named by the job: sb-cover.jpg)",
+  "cover_rung": "hook-first: named picture",
+  "cover_art": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/72d073007d9bf9800896506792bea3f4e19bee95/live/2026-12-30/steam-best-2026-cover.jpg",
+  "cover_rule4": "hook-first checks: a face cut by the edge, a character (48% in the tile)",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -19.49,
+   "input_tp": -5.93,
+   "gain_db": 4.93,
+   "target": -14.0,
+   "card_untouched_from": 46.8,
+   "result": "fixed",
+   "what": "body -19.5 LUFS, -5.9 dBTP: one gain of +4.93 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 67.5,
+   "still_share": 0.889,
+   "longest_still": 5.3,
+   "cuts_per_10s": 1.71,
+   "held_under_text": 0.049,
+   "secs": 46.7,
+   "storybook": false,
+   "mode": "report-only",
+   "over": true
+  },
+  "pipeline": {
+   "fetch": 3.4,
+   "shots": 0.3,
+   "checks": 3.9,
+   "render": 287.5,
+   "after": 18.7
+  },
+  "softgate": {
+   "warnings": 3,
+   "ladder": []
+  },
+  "runner": "actions",
+  "cores": 4,
+  "job_secs": 314,
+  "mem_total_mb": 15983,
+  "mem_start_mb": 1559,
+  "peak_mem_mb": 4043,
+  "disk_total_mb": 147813,
+  "disk_start_mb": 62145,
+  "peak_disk_mb": 63789,
+  "min_disk_free_mb": 84007,
+  "setup_min": 0.83,
+  "story": "steam-best-of-2026-new-releases-direct"
  }
 ]
