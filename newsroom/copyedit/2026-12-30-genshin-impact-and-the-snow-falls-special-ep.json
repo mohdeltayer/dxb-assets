@@ -35,14 +35,39 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-30T05:43:40Z",
+   "by": "aabb12d5bb4a31e34",
+   "hash_read": "32a3a56b7e8314c3e1349890853e0dcd21d71af09f886e9734b90a33d67eac4b",
+   "claims": 10,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "unsupported",
+     "field": "post_instagram",
+     "text": "ويظهر هنا جزء مدته دقيقتان تقريبًا من المقطع.",
+     "why": "The source gives no length, and this Reel was described to the editor as a trailer shown whole, which contradicts saying only a part is shown. Remove or rewrite the sentence, unless the attached video has been checked and really is an excerpt of about two minutes; in that case this fault does not apply."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-30T05:44:11Z",
+   "by": "ab9125f97d09b4732",
+   "hash_read": "ed300d328c07097a3ab654ce60f19467c0b63d03c5f17d63be154290a90e2fec",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
  "event": "other",
  "approval": {
-  "id": "ce-471d80f7d904",
-  "hash": "471d80f7d9045d4b27a514adc99b22c57979534afa1e2a2cc7a2123a3945d418",
-  "at": "2026-12-30T05:27:41Z",
-  "by": "a0cfc8a3ac9cfc245",
-  "round": 3
+  "id": "ce-ed300d328c07",
+  "hash": "ed300d328c07097a3ab654ce60f19467c0b63d03c5f17d63be154290a90e2fec",
+  "at": "2026-12-30T05:44:11Z",
+  "by": "ab9125f97d09b4732",
+  "round": 5
  }
 }
