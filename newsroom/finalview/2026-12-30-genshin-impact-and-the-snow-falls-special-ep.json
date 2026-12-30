@@ -1,0 +1,38 @@
+{
+ "story": "2026-12-30-genshin-impact-and-the-snow-falls-special-ep",
+ "state": "sent_back",
+ "rounds": [
+  {
+   "at": "2026-12-30T06:16:37Z",
+   "by": "a9a92e4d34b69a436",
+   "file": "cards/2026-12/genshin-snow-falls-special-ep-direct-reel-v3.mp4",
+   "sha": "f8d1fadd8c12fb96aa12b3e78890119096668cf1a83cbf9e628745f9445bd1bc",
+   "cap_hash": "a25a612990d067383b93326cf190a99657482a0709eea8d655d780e5e4a10e36",
+   "believes": [
+    "HoYoverse officially released a special live-action music video for Genshin Impact called And the Snow Falls",
+    "Actress Marina Alexandrova performs in it",
+    "From the captions: polnalyubvi sings, HOYO-MiX produced it, and code TSARITSA expires 30 January 2027 at 8:00 pm Dubai time"
+   ],
+   "faults": [
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "frame 18s-100s",
+     "text": "Russian and Chinese lyric subtitles burned into the official footage",
+     "why": "They are very small at phone size and have no Arabic translation. They are part of the source video and carry none of the news.",
+     "owner": "text_fit"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "frame 3s-129s",
+     "text": "مارينا ألكساندروفا في Genshin Impact",
+     "why": "Alone, the running headline could read as the actress joining the game (a character or voice role). The source says she performs in a special EP/MV. The cover (مقطع ... بأداء) and all captions make this clear."
+    }
+   ],
+   "result": "sent_back"
+  }
+ ]
+}
