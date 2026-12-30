@@ -20943,6 +20943,11 @@
   "slot": "2026-12-30T05:10:00+04:00",
   "state": "published"
  },
+ "2026-12-30-genshin-impact-and-the-snow-falls-special-ep": {
+  "commission": "reel",
+  "since": "2026-12-30T05:11:58Z",
+  "state": "building"
+ },
  "2026-12-30-genshin-impact-snezhnaya-finale-player-survey": {
   "commission": "reel",
   "forms": {
@@ -20980,30 +20985,50 @@
   "forms": {
    "quick": {
     "slot": "2026-12-30T08:40:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-30T08:40:00+04:00 (was: building)",
-  "since": "2026-12-30T03:12:29Z",
+  "note": "quick live 2026-12-30T08:40:00+04:00 (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-30T08:40:00+04:00",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-30T08:40:00+04:00",
+  "quick_at": "2026-12-30T08:40:00+04:00",
+  "since": "2026-12-30T08:40:00+04:00",
   "slot": "2026-12-30T08:40:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-30-russia-4a-games-undesirable-metro-2039": {
   "commission": "reel",
   "forms": {
    "quick": {
     "slot": "2026-12-30T08:17:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "reel": {
     "slot": "2026-12-30T07:00:00Z",
     "state": "scheduled"
    }
   },
-  "note": "reel scheduled for 2026-12-30T07:00:00Z",
-  "since": "2026-12-30T04:54:39Z",
+  "note": "quick live 2026-12-30T08:17:00+04:00; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-30T08:17:00+04:00",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-30T08:17:00+04:00",
+  "quick_at": "2026-12-30T08:17:00+04:00",
+  "since": "2026-12-30T08:17:00+04:00",
   "slot": "2026-12-30T07:00:00Z",
-  "state": "scheduled"
+  "state": "quick_out"
  },
  "2026-12-30-slime-rancher-2-date-correction": {
   "commission": "quick",
@@ -21056,13 +21081,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-30T08:32:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-30T08:32:00+04:00 (was: building)",
-  "since": "2026-12-30T04:09:45Z",
+  "note": "quick live 2026-12-30T08:32:00+04:00 (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-30T08:32:00+04:00",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-30T08:32:00+04:00",
+  "quick_at": "2026-12-30T08:32:00+04:00",
+  "since": "2026-12-30T08:32:00+04:00",
   "slot": "2026-12-30T08:32:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-30-tarkov-2027-roadmap-new-location-new-ai-seasons": {
   "commission": "quick",
