@@ -182,5 +182,24 @@
   "reason": "burned-in lyric subtitles",
   "note": "one uncut stretch 93.0 to 145.6 s of the official video, which has no lyrics on screen"
  },
- "lane_reason": "the render server fails at checkout on a leftover lock file"
+ "lane_reason": "the render server fails at checkout on a leftover lock file",
+ "text_fit": {
+  "fitted": true,
+  "result": "fallback"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fallback",
+   "at": "2026-12-30T06:53:57Z",
+   "what": "fallback: the fit left a line empty; the lines kept as written"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fallback",
+   "at": "2026-12-30T06:53:57Z",
+   "what": "fallback: the fit left a line empty; the lines kept as written",
+   "station": "text_fit"
+  }
+ ]
 }

@@ -459013,5 +459013,105 @@
   "setup_min": 0.53,
   "story": "gta-vi-circana-fifth-week-direct-r2",
   "upload_secs": 5.0
+ },
+ {
+  "name": "genshin-snow-falls-special-ep-clean-direct-reel.mp4",
+  "profile": "standard",
+  "at": "2026-12-30T06:58Z",
+  "stages": {
+   "checks": 7.0,
+   "montage": 43.4,
+   "text": 71.3,
+   "audio": 1.1,
+   "outro": 94.7
+  },
+  "total": 217.4,
+  "lane": "runner",
+  "queued_at": "2026-12-30T06:53:10Z",
+  "finished_at": "2026-12-30T06:58Z",
+  "render_min": 3.62,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "gi-snowfalls-clean.mp4",
+    "start": 3.0,
+    "width": 1280,
+    "height": 720,
+    "fps": 25.0,
+    "mbps": 1.85,
+    "rows": 720,
+    "zoom": 0.84,
+    "zoom_fill": 2.67,
+    "lowbit": true
+   }
+  ],
+  "source_summary": {
+   "min_height": 720,
+   "max_zoom": 0.84,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 2.67,
+   "lowbit_shots": 1
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "job sets audio_split false"
+  },
+  "cover_source": "hook-first (named by the job: gi-snowfalls-cover.jpg)",
+  "cover_rung": "hook-first: named picture",
+  "cover_art": "named by the job: gi-snowfalls-cover.jpg",
+  "cover_rule4": "hook-first checks: whole face, the head is cut at the top",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -7.33,
+   "input_tp": 0.31,
+   "gain_db": -6.67,
+   "target": -14.0,
+   "card_untouched_from": 55.167,
+   "result": "fixed",
+   "what": "body -7.3 LUFS, 0.3 dBTP: one gain of -6.67 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 15.1,
+   "still_share": 0.158,
+   "longest_still": 1.9,
+   "cuts_per_10s": 4.54,
+   "held_under_text": 0.005,
+   "secs": 55.1,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 5.0,
+   "shots": 5.3,
+   "checks": 18.0,
+   "render": 358.4,
+   "after": 42.0
+  },
+  "softgate": {
+   "warnings": 3,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 0,
+     "step": "frames",
+     "why": "kept: soft or blurred (3.1)"
+    }
+   ]
+  },
+  "runner": "actions",
+  "cores": 4,
+  "job_secs": 429,
+  "mem_total_mb": 15982,
+  "mem_start_mb": 1751,
+  "peak_mem_mb": 2597,
+  "disk_total_mb": 147813,
+  "disk_start_mb": 62128,
+  "peak_disk_mb": 65031,
+  "min_disk_free_mb": 82766,
+  "setup_min": 0.45,
+  "story": "genshin-snow-falls-special-ep-clean-direct"
  }
 ]
