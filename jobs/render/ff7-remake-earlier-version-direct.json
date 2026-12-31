@@ -406,8 +406,10 @@
  },
  "person_photo": "none",
  "searched": [
-  "Wikimedia Commons (API search for Tetsuya Nomura): refused as too many requests, no file returned",
-  "GamesRadar article: no official portrait of Nomura on the page"
+  "press.na.square-enix.com front page: no mention of Nomura, no portrait",
+  "square-enix-games.com search for Nomura: only copyright lines naming him, no portrait",
+  "GamesRadar article on the statement: no official portrait",
+  "Wikimedia Commons API search: refused as too many requests, no file returned"
  ],
  "subject_person": {
   "name": "Tetsuya Nomura",
@@ -437,5 +439,9 @@
   "names match names-ar": "yes",
   "picture matches the lines": "yes: the game's own footage",
   "no graphic content in any shot": "yes: frames viewed"
+ },
+ "rerender": {
+  "reason": "unreadable_text",
+  "note": "line overflow fixed with longer shots; the searched list for the person photo completed"
  }
 }
