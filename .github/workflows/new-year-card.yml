@@ -31,7 +31,7 @@ jobs:
           git clone -q --depth 1 "https://x-access-token:${FONTS_TOKEN}@github.com/mohdeltayer/dxb-fonts.git" "$repo"
           unzip -q -C -j -o "$repo/dubai.zip" '*.ttf' -d "$f"; rm -rf "$repo"
           python -m pip install -q --only-binary :all: pillow==11.0.0
-          DUBAI_FONTS="$f" python samples/new-year/newyear.py --out "$RUNNER_TEMP/out"
+          DUBAI_FONTS="$f" python samples/new-year/text.py "$RUNNER_TEMP/out"
       - uses: actions/upload-artifact@v4
         with:
           name: new-year
