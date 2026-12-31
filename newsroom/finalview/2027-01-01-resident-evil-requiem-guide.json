@@ -1,6 +1,6 @@
 {
  "story": "2027-01-01-resident-evil-requiem-guide",
- "state": "sent_back",
+ "state": "approved",
  "rounds": [
   {
    "at": "2026-12-31T21:42:00Z",
@@ -36,6 +36,46 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-31T21:47:39Z",
+   "by": "re-guide-viewer-2",
+   "file": "cards/2027-01/resident-evil-requiem-guide-direct-reel-v2.mp4",
+   "sha": "d25e923d428bc17ea093d6f0d7a5ee405e2bf1c2738d1bdb81b36902ea809522",
+   "cap_hash": "4d82c8a28bf21fe824064c83b9a2edf6dd4794adc4ee6369138ebbd94f68ff73",
+   "believes": [
+    "هذا دليل تعريفي من إعداد المنصة عن Resident Evil Requiem، وليس خبرًا جديدًا",
+    "اللعبة رعب وبقاء من كابكوم صدرت في فبراير 2026",
+    "تلعب فيها بشخصيتين: Grace Ashcroft، محللة في مكتب التحقيقات الفيدرالي، وLeon S. Kennedy في أجزاء يغلب عليها القتال",
+    "يمكن التبديل بين المنظور الأول والثالث",
+    "تدعم اللعبة العربية من دون دبلجة"
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "frame 28.0s",
+     "text": "المصدر: Steam · 1 يناير 2027",
+     "why": "A bare date with no label appears only on the last frame. It is not in the source text, and a viewer could be unsure whether it is the publish date or something about the game. The release date of February 2026 is stated clearly earlier, so it is unlikely to mislead."
+    },
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 20.5s-28.0s",
+     "text": "Grace typing at an office desk under the lines about switching first/third person and Arabic support",
+     "why": "The footage is from the right game but is a cinematic-looking scene that does not illustrate the perspective switch, and the same shot holds to the end."
+    }
+   ],
+   "result": "approved"
   }
- ]
+ ],
+ "approval": {
+  "id": "fv-d25e923d42-4d82c8",
+  "sha": "d25e923d428bc17ea093d6f0d7a5ee405e2bf1c2738d1bdb81b36902ea809522",
+  "cap_hash": "4d82c8a28bf21fe824064c83b9a2edf6dd4794adc4ee6369138ebbd94f68ff73",
+  "file": "cards/2027-01/resident-evil-requiem-guide-direct-reel-v2.mp4",
+  "at": "2026-12-31T21:47:39Z",
+  "by": "re-guide-viewer-2"
+ }
 }
