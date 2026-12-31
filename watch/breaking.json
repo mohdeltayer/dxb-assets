@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-31T08:52:04Z",
- "seq": 2369,
+ "generated_at": "2026-12-31T09:52:20Z",
+ "seq": 2370,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [],
  "recent": [
@@ -148,13 +148,10 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-31T08:50:21Z",
+  "last_poll_at": "2026-12-31T09:52:13Z",
   "sources_enabled": 112,
-  "sources_ok": 107,
-  "sources_failing": 2,
-  "failed": [
-   "Activision (YouTube) (HTTP 503, 3x)",
-   "Fortnite (YouTube) (HTTP 503, 4x)"
-  ]
+  "sources_ok": 110,
+  "sources_failing": 0,
+  "failed": []
  }
 }
