@@ -1,0 +1,28 @@
+{
+ "job": "bg3-116k-week-sales-direct-r2",
+ "at": "2026-12-31T22:27:38Z",
+ "run": "53048325185",
+ "verdict": "fail",
+ "findings": [
+  {
+   "check": "render",
+   "detail": "text check: 2 problems"
+  },
+  {
+   "where": "line 2",
+   "rule": "glued",
+   "text": "بين 22 و28 ديسمبر.",
+   "fix": "'و2' flips on screen: put a space after the prefix or a word between («و PS5», «ولجهاز PS5», «لجهاز Switch 2»)",
+   "check": "text"
+  },
+  {
+   "where": "line 4",
+   "rule": "sign",
+   "text": "وكانت اللعبة بخصم 35% منذ 18",
+   "fix": "the '%' flips to the far side in right-to-left text: spell it out («10 بالمئة», «New Game Plus») or drop it",
+   "check": "text"
+  }
+ ],
+ "quick_only": false,
+ "reason": "text check: 2 problems; glued; sign"
+}
