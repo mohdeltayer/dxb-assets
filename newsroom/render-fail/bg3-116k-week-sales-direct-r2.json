@@ -1,28 +1,22 @@
 {
  "job": "bg3-116k-week-sales-direct-r2",
- "at": "2026-12-31T22:27:38Z",
- "run": "53048325185",
+ "at": "2026-12-31T22:32:22Z",
+ "run": "53048637674",
  "verdict": "fail",
  "findings": [
   {
    "check": "render",
-   "detail": "text check: 2 problems"
+   "detail": "shotgate: subject detector unavailable (FileNotFoundError: [Errno 2] No such file or directory: '/tmp/shotgate-lbi9jjme/0-2.png'); drift not checked"
   },
   {
-   "where": "line 2",
-   "rule": "glued",
-   "text": "بين 22 و28 ديسمبر.",
-   "fix": "'و2' flips on screen: put a space after the prefix or a word between («و PS5», «ولجهاز PS5», «لجهاز Switch 2»)",
-   "check": "text"
+   "check": "render",
+   "detail": "scanproxy: scan error: FileNotFoundError: [Errno 2] No such file or directory: '/tmp/framecheck-n8jyef88/0-2.png'"
   },
   {
-   "where": "line 4",
-   "rule": "sign",
-   "text": "وكانت اللعبة بخصم 35% منذ 18",
-   "fix": "the '%' flips to the far side in right-to-left text: spell it out («10 بالمئة», «New Game Plus») or drop it",
-   "check": "text"
+   "check": "render",
+   "detail": "KeyError: 'out'"
   }
  ],
  "quick_only": false,
- "reason": "text check: 2 problems; glued; sign"
+ "reason": "shotgate: subject detector unavailable (FileNotFoundError: [Errno 2] No such file or directory: '/tmp/shotgate-lbi9jjme/0-2.png'); drift not checked; scanproxy: scan error: FileNotFoundError: [Errno 2] No such file or directory: '/tmp/framecheck-n8jyef88/0-2.png'; KeyError: 'out'"
 }
