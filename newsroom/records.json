@@ -22322,13 +22322,23 @@
   "forms": {
    "quick": {
     "slot": "2027-01-01T01:50:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2027-01-01T01:50:00+04:00 (was: building)",
-  "since": "2026-12-31T21:42:32Z",
+  "note": "quick live 2026-12-31T21:50:13.491Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-31T21:50:13.491Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-31T21:50:13.491Z",
+  "quick_at": "2026-12-31T21:50:13.491Z",
+  "since": "2026-12-31T21:50:13.491Z",
   "slot": "2027-01-01T01:50:00+04:00",
-  "state": "scheduled"
+  "state": "quick_out"
  },
  "2026-12-31-dave-the-diver-godzilla-ichiban-packs-last-day": {
   "commission": "quick",
@@ -23106,8 +23116,16 @@
  },
  "2027-01-01-ace-combat-8-kono-three-basic-concepts": {
   "commission": "reel",
-  "since": "2026-12-31T22:12:28Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-31T23:00:00Z",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-31T23:00:00Z (was: building)",
+  "since": "2026-12-31T22:16:30Z",
+  "slot": "2026-12-31T23:00:00Z",
+  "state": "scheduled"
  },
  "2027-01-01-haunted-building-switch-jan-7": {
   "commission": "quick",
@@ -23128,8 +23146,16 @@
  },
  "2027-01-01-sonic-mania-3d-pitch-whitehead-interview": {
   "commission": "reel",
-  "since": "2026-12-31T22:12:27Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-31T22:25:00Z",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2026-12-31T22:25:00Z (was: building)",
+  "since": "2026-12-31T22:16:30Z",
+  "slot": "2026-12-31T22:25:00Z",
+  "state": "scheduled"
  },
  "vampire-party": {
   "forms": {
