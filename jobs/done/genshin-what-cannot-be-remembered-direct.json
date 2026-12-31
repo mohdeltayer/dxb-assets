@@ -181,5 +181,24 @@
  "rerender": {
   "reason": "broken_video",
   "note": "v1 trimmed to 4 s; second try refused: the long English title did not fit the headline, now a short Arabic one"
- }
+ },
+ "text_fit": {
+  "fitted": true,
+  "result": "fallback"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fallback",
+   "at": "2026-12-31T11:47:43Z",
+   "what": "fallback: the fit left a line empty; the lines kept as written"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fallback",
+   "at": "2026-12-31T11:47:43Z",
+   "what": "fallback: the fit left a line empty; the lines kept as written",
+   "station": "text_fit"
+  }
+ ]
 }
