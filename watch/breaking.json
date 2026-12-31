@@ -1,10 +1,32 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-31T14:52:04Z",
- "seq": 2375,
+ "generated_at": "2026-12-31T15:10:19Z",
+ "seq": 2376,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 60982,
+   "source": "Marvel Entertainment (YouTube)",
+   "source_kind": "youtube",
+   "title": "Marvel Super Hero Plans Gone Sideways | Compilation",
+   "url": "https://www.youtube.com/watch?v=waTmUk_D-2k",
+   "published": "2026-12-31T15:00Z",
+   "first_seen": "2026-12-31T15:10:11Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://i4.ytimg.com/vi/waTmUk_D-2k/hqdefault.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://www.youtube.com/watch?v=waTmUk_D-2k"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 2376
+  }
+ ],
  "recent": [
   {
    "id": 60489,
@@ -148,7 +170,7 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-31T14:50:02Z",
+  "last_poll_at": "2026-12-31T15:10:11Z",
   "sources_enabled": 112,
   "sources_ok": 110,
   "sources_failing": 0,
