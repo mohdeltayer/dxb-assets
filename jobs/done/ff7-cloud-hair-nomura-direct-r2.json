@@ -135,7 +135,7 @@
   ],
   [
    "ff7c2-3.mp4",
-   0.6,
+   1.85,
    3.0,
    [
     [
@@ -157,7 +157,7 @@
   ],
   [
    "ff7c2-5.mp4",
-   2.0,
+   1.25,
    4.0,
    [
     [
@@ -288,5 +288,86 @@
   "reason": "broken render: shots stretched past the clip lengths, body cut to 4 s",
   "note": "fresh job with longer clips; old job left as is"
  },
- "pace_ok": true
+ "pace_ok": true,
+ "story_blocks": true,
+ "jingle": "rec_calm",
+ "sound": "rec_calm",
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "stations": {
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-31T20:19:26Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-31T20:19:26Z"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "pass",
+   "at": "2026-12-31T20:19:26Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-31T20:19:26Z",
+   "station": "assets"
+  }
+ ],
+ "distinct_pictures": 0,
+ "freshness": {
+  "assets": [
+   {
+    "file": "ff7c2-1.mp4",
+    "kind": "video",
+    "date": null,
+    "how": "unknown"
+   },
+   {
+    "file": "ff7c2-2.mp4",
+    "kind": "video",
+    "date": null,
+    "how": "unknown"
+   },
+   {
+    "file": "ff7c2-3.mp4",
+    "kind": "video",
+    "date": null,
+    "how": "unknown"
+   },
+   {
+    "file": "ff7c2-4.mp4",
+    "kind": "video",
+    "date": null,
+    "how": "unknown"
+   },
+   {
+    "file": "ff7c2-5.mp4",
+    "kind": "video",
+    "date": null,
+    "how": "unknown"
+   },
+   {
+    "file": "ff7c2-6.mp4",
+    "kind": "video",
+    "date": null,
+    "how": "unknown"
+   },
+   {
+    "file": "ff7c-cover.jpg",
+    "kind": "keyart",
+    "date": null,
+    "how": "unknown"
+   }
+  ],
+  "latest_release": null,
+  "actions": [],
+  "secs": 1.2
+ }
 }
