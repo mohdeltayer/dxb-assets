@@ -46,14 +46,39 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-31T07:26:42Z",
+   "by": "ad961eb5ccf1e8705",
+   "hash_read": "a3ff04123fb8408806b3c281e61984f09cc5813d9e5668a9cccf32154a5a9c74",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "hook_first_line",
+     "text": "يقول مسؤول في Pocketpair",
+     "why": "Read after the block (وسم لألعاب AI يتوقعه مسؤول Palworld), the line gives no fact: it is a dangling 'says an official at Pocketpair' with nothing said. It repeats the attribution and can read as a second person. The line must give the block's one fact (for example the timing or Steam, both in the source) or be left empty."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-31T07:27:10Z",
+   "by": "a2adc731c8e9c55ea",
+   "hash_read": "a3ff04123fb8408806b3c281e61984f09cc5813d9e5668a9cccf32154a5a9c74",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
+ "event": "interview",
  "approval": {
-  "id": "ce-10d9b9308f9e",
-  "hash": "10d9b9308f9e7e2f514bfc5eaf58334aaf40cb9137dbd1b020c03e438d3848e7",
-  "at": "2026-12-31T07:22:09Z",
-  "by": "adf945eb2456cb832",
-  "round": 5
- },
- "event": "interview"
+  "id": "ce-a3ff04123fb8",
+  "hash": "a3ff04123fb8408806b3c281e61984f09cc5813d9e5668a9cccf32154a5a9c74",
+  "at": "2026-12-31T07:27:10Z",
+  "by": "a2adc731c8e9c55ea",
+  "round": 7
+ }
 }
