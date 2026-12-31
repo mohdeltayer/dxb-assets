@@ -22570,13 +22570,22 @@
    },
    "reel": {
     "slot": "2026-12-31T18:30:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-31T18:30:00Z",
-  "since": "2026-12-31T17:52:22Z",
+  "note": "reel live 2026-12-31T18:30:47Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-31T18:34:14Z"
+   }
+  ],
+  "published_at": "2026-12-31T18:34:14Z",
+  "reel_at": "2026-12-31T18:34:14Z",
+  "since": "2026-12-31T18:30:47Z",
   "slot": "2026-12-31T18:30:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-31-gta-vi-hidden-reduce-vignetting-option": {
   "commission": "quick",
