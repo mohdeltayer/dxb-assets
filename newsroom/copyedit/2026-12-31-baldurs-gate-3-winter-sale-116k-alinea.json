@@ -19,14 +19,78 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-31T22:24:57Z",
+   "by": "copyedit-helper-1",
+   "hash_read": "1d1b80295fb7c6d3cd65deab0b3c632da59c885196dd8ddc7db58431ab72ab78",
+   "claims": 7,
+   "mechanical_fixed": [
+    {
+     "field": "hook_first_line",
+     "from": "بتقدير",
+     "to": "تقديريًا"
+    },
+    {
+     "field": "line2",
+     "from": "ويقارب إجمالي هذه المبيعات\nنحو",
+     "to": "ويبلغ إجمالي هذه المبيعات\nنحو"
+    },
+    {
+     "field": "spoken",
+     "from": "ويقارب إجمالي هذه المبيعات نحو",
+     "to": "ويبلغ إجمالي هذه المبيعات نحو"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "hook_first_line",
+     "text": "نسخة في أسبوع، بتقدير",
+     "why": "The block and line together never say the figure is for Steam only. The game is also sold on other platforms, so a viewer (and the profile grid) would take 116K as its total sales for the week. The opening must carry Steam. The same omission is in hook and hook_short."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-31T22:25:38Z",
+   "by": "copyedit-helper-2",
+   "hash_read": "afe749b283cdf7139cc522fccd90677d74e8a6180fc9a0ee315e3d52ca115482",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "hook_first",
+     "field": "hook_first_line",
+     "text": "من Baldur's Gate 3 في أسبوع، تقديريًا",
+     "why": "too long for one line (about 40, limit 36): use a shorter fact, or leave the line out"
+    },
+    {
+     "kind": "meaning",
+     "field": "hook_first_block",
+     "text": "نحو 116 ألف\nعلى Steam",
+     "why": "The unit (copies sold) is missing. The block alone (profile grid) reads as a bare number on Steam, and with the line «من Baldur's Gate 3 في أسبوع، تقديريًا» neither text mentions copies or sales. A number on Steam is easily read as a player count, which the source does not say. The opening must say these are copies sold. The same text is in hook and hook_short. If the line is dropped, the block must still identify the game.",
+     "fix": ""
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-31T22:26:30Z",
+   "by": "copyedit-helper-3",
+   "hash_read": "f5f7296a2255e7b0fb865cf7f45a2b31e56ff24b711039c7227e833b4222cb65",
+   "claims": 5,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
+ "event": "other",
  "approval": {
-  "id": "ce-2e3f15eccfc7",
-  "hash": "2e3f15eccfc72e4f9655ec03cbeb3ff1168d0fdd054ab77eab4675b9d8def377",
-  "at": "2026-12-31T21:42:56Z",
-  "by": "sonnet-helper-slip",
-  "round": 2
- },
- "event": "other"
+  "id": "ce-f5f7296a2255",
+  "hash": "f5f7296a2255e7b0fb865cf7f45a2b31e56ff24b711039c7227e833b4222cb65",
+  "at": "2026-12-31T22:26:30Z",
+  "by": "copyedit-helper-3",
+  "round": 5
+ }
 }
