@@ -473196,5 +473196,259 @@
   "sound": "bed:rec_numbers (the trailer is cut into short pieces and carries interview speech: our bed)",
   "footage": true,
   "upload_secs": 3.0
+ },
+ {
+  "name": "sonic-mania-3d-pitch-direct-r2-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-31T23:35Z",
+  "stages": {
+   "checks": 5.4,
+   "montage": 17.6,
+   "text": 22.8,
+   "audio": 0.5,
+   "outro": 13.1
+  },
+  "total": 59.4,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-31T23:34Z",
+  "finished_at": "2026-12-31T23:35Z",
+  "render_min": 0.99,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "sm-1.mp4",
+    "start": 0.0,
+    "width": 1280,
+    "height": 720,
+    "fps": 23.98,
+    "mbps": 4.01,
+    "rows": 720,
+    "zoom": 0.84,
+    "zoom_fill": 2.67,
+    "lowbit": false
+   },
+   {
+    "shot": 1,
+    "file": "sm-2.mp4",
+    "start": 0.0,
+    "width": 1280,
+    "height": 720,
+    "fps": 23.98,
+    "mbps": 8.53,
+    "rows": 720,
+    "zoom": 0.84,
+    "zoom_fill": 2.67,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "sm-3.mp4",
+    "start": 0.0,
+    "width": 1280,
+    "height": 720,
+    "fps": 23.98,
+    "mbps": 6.47,
+    "rows": 720,
+    "zoom": 0.84,
+    "zoom_fill": 2.67,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "sm-4.mp4",
+    "start": 0.0,
+    "width": 1280,
+    "height": 720,
+    "fps": 23.98,
+    "mbps": 2.92,
+    "rows": 720,
+    "zoom": 0.84,
+    "zoom_fill": 2.67,
+    "lowbit": false
+   },
+   {
+    "shot": 4,
+    "file": "sm-5.mp4",
+    "start": 0.0,
+    "width": 1280,
+    "height": 720,
+    "fps": 23.98,
+    "mbps": 2.21,
+    "rows": 720,
+    "zoom": 0.84,
+    "zoom_fill": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 5,
+    "file": "sm-6.mp4",
+    "start": 0.0,
+    "width": 1280,
+    "height": 720,
+    "fps": 23.98,
+    "mbps": 9.05,
+    "rows": 720,
+    "zoom": 0.84,
+    "zoom_fill": 2.67,
+    "lowbit": false
+   },
+   {
+    "shot": 6,
+    "file": "sm-7.mp4",
+    "start": 0.0,
+    "width": 1280,
+    "height": 720,
+    "fps": 23.98,
+    "mbps": 3.22,
+    "rows": 720,
+    "zoom": 0.84,
+    "zoom_fill": 2.67,
+    "lowbit": false
+   },
+   {
+    "shot": 7,
+    "file": "sm-8.mp4",
+    "start": 0.0,
+    "width": 1280,
+    "height": 720,
+    "fps": 23.98,
+    "mbps": 3.14,
+    "rows": 720,
+    "zoom": 0.84,
+    "zoom_fill": 2.67,
+    "lowbit": false
+   },
+   {
+    "shot": 8,
+    "file": "sm-9.mp4",
+    "start": 0.0,
+    "width": 1280,
+    "height": 720,
+    "fps": 23.98,
+    "mbps": 6.51,
+    "rows": 720,
+    "zoom": 0.84,
+    "zoom_fill": 2.67,
+    "lowbit": false
+   },
+   {
+    "shot": 9,
+    "file": "sm-10.mp4",
+    "start": 0.0,
+    "width": 1280,
+    "height": 720,
+    "fps": 23.98,
+    "mbps": 2.48,
+    "rows": 720,
+    "zoom": 0.84,
+    "zoom_fill": 2.67,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 720,
+   "max_zoom": 0.84,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 2.67,
+   "lowbit_shots": 1
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "hook-first (named by the job: sm-cover.jpg)",
+  "cover_rung": "hook-first: named picture",
+  "cover_art": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/ddaf2665be500249a4e27493daa7980ab58db048/live/2027-01-01/sm-cover.jpg",
+  "cover_rule4": "hook-first checks: printed text (17.4% of the tile), printed text cut by the edge",
+  "cover_fallback": "hook-first, best available",
+  "cover_reason": "printed text (17.4% of the tile), printed text cut by the edge",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -19.07,
+   "input_tp": -5.84,
+   "gain_db": 4.84,
+   "target": -14.0,
+   "card_untouched_from": 21.033,
+   "result": "fixed",
+   "what": "body -19.1 LUFS, -5.8 dBTP: one gain of +4.84 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 2.3,
+   "still_share": 0.01,
+   "longest_still": 0.1,
+   "cuts_per_10s": 7.18,
+   "held_under_text": 0.096,
+   "secs": 20.9,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 4.5,
+   "shots": 58.6,
+   "checks": 87.7,
+   "render": 144.2,
+   "after": 38.0
+  },
+  "softgate": {
+   "warnings": 9,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 1,
+     "step": "frames",
+     "why": "kept: source text: RINGS RINGS axes [text]; source text: [text] [text] [text] [text]"
+    },
+    {
+     "kind": "picture",
+     "slot": 2,
+     "step": "frames",
+     "why": "kept: source text: TIME TIME FARES [text]; source text: [text] [text]"
+    },
+    {
+     "kind": "picture",
+     "slot": 5,
+     "step": "frames",
+     "why": "kept: source text: TIME RINGS Score TIME; source text: [text] [text] [text]; source text: [text] [text] [text] [text]"
+    },
+    {
+     "kind": "picture",
+     "slot": 8,
+     "step": "frames",
+     "why": "kept: source text: RINGS SCORE TIME RINGS; source text: [text]"
+    },
+    {
+     "kind": "text",
+     "slot": "reel",
+     "step": "a",
+     "why": "soft shade under line group(s) [0, 1, 2]: bright footage behind them"
+    },
+    {
+     "kind": "text",
+     "slot": "line 2",
+     "step": "a",
+     "why": "4.0 s of 4.9 s: shot 5 lengthened by 1.0 s"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 333,
+  "queue_wait_secs": 1,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1043,
+  "peak_mem_mb": 2881,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 67776,
+  "peak_disk_mb": 68901,
+  "min_disk_free_mb": 177205,
+  "setup_min": 0.1,
+  "story": "sonic-mania-3d-pitch-direct-r2",
+  "job_sha": "af6e6b21f20803e1875b40e912f3e90e69829878",
+  "dispatches": 1,
+  "sound": "bed:rec_calm (the trailer is cut into short pieces: our bed)",
+  "footage": true
  }
 ]
