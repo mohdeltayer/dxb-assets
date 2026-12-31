@@ -22715,13 +22715,22 @@
   "forms": {
    "reel": {
     "slot": "2026-12-31T20:15:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-31T20:15:00Z",
-  "since": "2026-12-31T14:37:07Z",
+  "note": "reel live 2027-01-01T00:15:00+04:00 (was: scheduled)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-31T20:27:37Z"
+   }
+  ],
+  "published_at": "2026-12-31T20:27:37Z",
+  "reel_at": "2026-12-31T20:27:37Z",
+  "since": "2027-01-01T00:15:00+04:00",
   "slot": "2026-12-31T20:15:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-31-music-of-mother-concert-livestream-feb-27": {
   "commission": "quick",
@@ -22960,11 +22969,15 @@
    "quick": {
     "slot": "2027-01-01T00:45:00+04:00",
     "state": "scheduled"
+   },
+   "reel": {
+    "slot": "2026-12-31T22:15:00Z",
+    "state": "scheduled"
    }
   },
-  "note": "quick scheduled for 2027-01-01T00:45:00+04:00 (was: building)",
-  "since": "2026-12-31T20:13:11Z",
-  "slot": "2027-01-01T00:45:00+04:00",
+  "note": "reel scheduled for 2026-12-31T22:15:00Z",
+  "since": "2026-12-31T20:46:20Z",
+  "slot": "2026-12-31T22:15:00Z",
   "state": "scheduled"
  },
  "2026-12-31-type-moon-new-years-eve-special-2026": {
