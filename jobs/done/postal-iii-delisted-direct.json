@@ -16,8 +16,8 @@
  "story_class": "news",
  "game_footage": false,
  "render_lane": "hosted",
- "jingle": "rec_calm",
- "sound": "rec_calm",
+ "jingle": "rec_rock_anthem",
+ "sound": "rec_rock_anthem",
  "lane_reason": "hosted runner: the server lane failed (sparse-checkout.lock)",
  "name": "postal-iii-delisted-direct",
  "story": "2026-12-30-postal-iii-delisted-steam-akella",
@@ -47,34 +47,56 @@
    "own_trailer": true
   },
   {
-   "file": "po-2.mp4",
-   "repo": "live/2026-12-31/po-2.mp4",
-   "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/dcbff3dee76766f1b2d8ba212d2f6eb694f813ea/live/2026-12-31/po-2.mp4",
-   "game": "POSTAL III",
-   "exact_game_ok": true,
-   "note": "official trailer on the Steam store page, app 10220",
-   "seconds": 3.4,
-   "start": 0,
-   "own_trailer": true
-  },
-  {
-   "file": "po-3.mp4",
-   "repo": "live/2026-12-31/po-3.mp4",
-   "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/dcbff3dee76766f1b2d8ba212d2f6eb694f813ea/live/2026-12-31/po-3.mp4",
-   "game": "POSTAL III",
-   "exact_game_ok": true,
-   "note": "official trailer on the Steam store page, app 10220",
-   "seconds": 4.7,
-   "start": 0,
-   "own_trailer": true
-  },
-  {
    "file": "po-cover.jpg",
    "repo": "live/2026-12-31/po-cover.jpg",
    "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/dcbff3dee76766f1b2d8ba212d2f6eb694f813ea/live/2026-12-31/po-cover.jpg",
    "game": "POSTAL III",
    "exact_game_ok": true,
    "note": "Steam library hero art, app 10220, cropped to the Postal Dude"
+  },
+  {
+   "file": "po-b.mp4",
+   "repo": "live/2026-12-31/po-b.mp4",
+   "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/67cf77d3a3a1e0419188cefdd7175db47a39f6c9/live/2026-12-31/po-b.mp4",
+   "game": "POSTAL III",
+   "exact_game_ok": true,
+   "note": "official trailer on the Steam store page, app 10220",
+   "seconds": 1.75,
+   "start": 0,
+   "own_trailer": true
+  },
+  {
+   "file": "po-c.mp4",
+   "repo": "live/2026-12-31/po-c.mp4",
+   "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/67cf77d3a3a1e0419188cefdd7175db47a39f6c9/live/2026-12-31/po-c.mp4",
+   "game": "POSTAL III",
+   "exact_game_ok": true,
+   "note": "official trailer on the Steam store page, app 10220",
+   "seconds": 1.7,
+   "start": 0,
+   "own_trailer": true
+  },
+  {
+   "file": "po-d.mp4",
+   "repo": "live/2026-12-31/po-d.mp4",
+   "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/67cf77d3a3a1e0419188cefdd7175db47a39f6c9/live/2026-12-31/po-d.mp4",
+   "game": "POSTAL III",
+   "exact_game_ok": true,
+   "note": "official trailer on the Steam store page, app 10220",
+   "seconds": 1.2,
+   "start": 0,
+   "own_trailer": true
+  },
+  {
+   "file": "po-e.mp4",
+   "repo": "live/2026-12-31/po-e.mp4",
+   "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/67cf77d3a3a1e0419188cefdd7175db47a39f6c9/live/2026-12-31/po-e.mp4",
+   "game": "POSTAL III",
+   "exact_game_ok": true,
+   "note": "official trailer on the Steam store page, app 10220",
+   "seconds": 1.35,
+   "start": 0,
+   "own_trailer": true
   }
  ],
  "shots": [
@@ -90,9 +112,9 @@
    ]
   ],
   [
-   "po-2.mp4",
+   "po-b.mp4",
    0.0,
-   3.4,
+   1.75,
    [
     [
      0.0,
@@ -101,9 +123,31 @@
    ]
   ],
   [
-   "po-3.mp4",
+   "po-c.mp4",
    0.0,
-   4.7,
+   1.7,
+   [
+    [
+     0.0,
+     0.5
+    ]
+   ]
+  ],
+  [
+   "po-d.mp4",
+   0.0,
+   1.2,
+   [
+    [
+     0.0,
+     0.5
+    ]
+   ]
+  ],
+  [
+   "po-e.mp4",
+   0.0,
+   1.35,
    [
     [
      0.0,
@@ -118,7 +162,7 @@
    1,
    [
     [
-     "وغابت معها عن المتجر عشر\nألعاب أخرى من نشر Akella.\nومنها ألعاب Sea Dogs، بحسب Outsider Gaming.",
+     "وغابت معها عن المتجر عشر ألعاب أخرى\nمن نشر Akella. ومنها ألعاب Sea Dogs.",
      {
       "size": 40
      }
@@ -127,7 +171,7 @@
   ],
   [
    2,
-   2,
+   4,
    [
     [
      "ويقول Running With Scissors\nإن المسألة تخص Akella.",
@@ -141,7 +185,7 @@
  "credits": [
   [
    0,
-   2,
+   4,
    "المصدر: Steam و Outsider Gaming · اللقطات: Akella",
    {
     "size": 36,
@@ -199,7 +243,7 @@
  ],
  "person_photo": "none",
  "subject_person": null,
- "out": "cards/2026-12/postal-iii-delisted-direct-reel-v1.mp4",
+ "out": "cards/2026-12/postal-iii-delisted-direct-reel-v2.mp4",
  "texts": {
   "instagram": "تحديث: لم تعد لعبة POSTAL III متاحة للبيع على Steam، ومعها عشر ألعاب أخرى من نشر الشركة الروسية Akella، منها ألعاب Sea Dogs، بحسب موقع Outsider Gaming. وقال استوديو Running With Scissors، مالك سلسلة Postal، إن المسألة تخص Akella، دون تفاصيل.\n\nومن يملك اللعبة ما زال يستطيع تحميلها وتشغيلها، بحسب ما نقله Outsider Gaming عن موقع DTF.\n\nالمصدر: Steam وOutsider Gaming\n\n#ألعاب #أخبار_الألعاب #POSTAL3 #Steam",
   "x": "تحديث: لم تعد لعبة POSTAL III متاحة للبيع على Steam، ومعها عشر ألعاب أخرى من نشر الشركة الروسية Akella، منها ألعاب Sea Dogs، بحسب موقع Outsider Gaming. وقال استوديو Running With Scissors، مالك سلسلة Postal، إن المسألة تخص Akella، دون تفاصيل.",
@@ -208,6 +252,10 @@
   "reel_threads": "تحديث: هل POSTAL III في مكتبتكم على Steam؟ اللعبة لم تعد متاحة للبيع هناك، ومن يملكها ما زال يستطيع تحميلها وتشغيلها، بحسب ما نقله Outsider Gaming عن موقع DTF.\n\nالمصدر: Steam وOutsider Gaming"
  },
  "spoken": "وغابت معها عن المتجر عشر ألعاب أخرى من نشر Akella. ومنها ألعاب Sea Dogs، بحسب Outsider Gaming. ويقول Running With Scissors إن المسألة تخص Akella.",
+ "rerender": {
+  "reason": "graphic",
+  "note": "square shot blocked (viewer: possible old blood); third line restored with single-scene clips"
+ },
  "text_fit": {
   "fitted": true,
   "result": "fixed"
@@ -215,15 +263,15 @@
  "stations": {
   "text_fit": {
    "result": "fixed",
-   "at": "2026-12-31T00:32:23Z",
-   "what": "lines 1-3: reading time: two whole clauses share one line"
+   "at": "2026-12-31T00:39:07Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: source «Outsider Gaming» moved to the credit line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it; line"
   }
  },
  "stations_log": [
   {
    "result": "fixed",
-   "at": "2026-12-31T00:32:23Z",
-   "what": "lines 1-3: reading time: two whole clauses share one line",
+   "at": "2026-12-31T00:39:07Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: source «Outsider Gaming» moved to the credit line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it; line",
    "station": "text_fit"
   }
  ]

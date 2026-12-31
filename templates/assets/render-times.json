@@ -464702,5 +464702,175 @@
   "setup_min": 0.55,
   "story": "postal-iii-delisted-direct",
   "upload_secs": 5.0
+ },
+ {
+  "name": "postal-iii-delisted-direct-reel-v2.mp4",
+  "profile": "standard",
+  "at": "2026-12-31T00:41Z",
+  "stages": {
+   "checks": 2.4,
+   "montage": 9.4,
+   "text": 13.0,
+   "audio": 0.3,
+   "outro": 18.3
+  },
+  "total": 43.2,
+  "lane": "runner",
+  "queued_at": "2026-12-31T00:38:05Z",
+  "finished_at": "2026-12-31T00:41Z",
+  "render_min": 0.72,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "po-1.mp4",
+    "start": 0.0,
+    "width": 940,
+    "height": 528,
+    "fps": 29.97,
+    "mbps": 3.12,
+    "rows": 528,
+    "zoom": 1.15,
+    "zoom_fill": 3.64,
+    "lowbit": false
+   },
+   {
+    "shot": 1,
+    "file": "po-b.mp4",
+    "start": 0.0,
+    "width": 940,
+    "height": 528,
+    "fps": 29.97,
+    "mbps": 3.48,
+    "rows": 528,
+    "zoom": 1.15,
+    "zoom_fill": 3.64,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "po-c.mp4",
+    "start": 0.0,
+    "width": 940,
+    "height": 528,
+    "fps": 29.97,
+    "mbps": 2.39,
+    "rows": 528,
+    "zoom": 1.15,
+    "zoom_fill": 3.64,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "po-d.mp4",
+    "start": 0.0,
+    "width": 940,
+    "height": 528,
+    "fps": 29.97,
+    "mbps": 2.97,
+    "rows": 528,
+    "zoom": 1.15,
+    "zoom_fill": 3.64,
+    "lowbit": false
+   },
+   {
+    "shot": 4,
+    "file": "po-e.mp4",
+    "start": 0.0,
+    "width": 940,
+    "height": 528,
+    "fps": 29.97,
+    "mbps": 2.66,
+    "rows": 528,
+    "zoom": 1.15,
+    "zoom_fill": 3.64,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 528,
+   "max_zoom": 1.15,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 3.64,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "hook-first (named by the job: po-cover.jpg)",
+  "cover_rung": "hook-first: named picture",
+  "cover_art": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/dcbff3dee76766f1b2d8ba212d2f6eb694f813ea/live/2026-12-31/po-cover.jpg",
+  "cover_rule4": "hook-first checks: perhaps a face",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -18.79,
+   "input_tp": -5.68,
+   "gain_db": 4.68,
+   "target": -14.0,
+   "card_untouched_from": 11.567,
+   "result": "fixed",
+   "what": "body -18.8 LUFS, -5.7 dBTP: one gain of +4.68 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 21.0,
+   "still_share": 0.183,
+   "longest_still": 1.9,
+   "cuts_per_10s": 1.74,
+   "held_under_text": 0.017,
+   "secs": 11.5,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 4.4,
+   "shots": 9.7,
+   "checks": 26.4,
+   "render": 93.1,
+   "after": 20.7
+  },
+  "softgate": {
+   "warnings": 8,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 0,
+     "step": "frames",
+     "why": "kept: source text: RUNNING TRASHMASTERS RUNNING WitTH"
+    },
+    {
+     "kind": "picture",
+     "slot": 1,
+     "step": "frames",
+     "why": "kept: a publisher slate or title card; source text: COPYRIGHT ALL RIGHTS RESERVED; source text: FOST COPYRIGHT AKELLA ALL"
+    },
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "frames",
+     "why": "kept: source text: POST POST LITE [text]"
+    },
+    {
+     "kind": "text",
+     "slot": "line 2",
+     "step": "a",
+     "why": "3.2 s of 4.1 s: shot 4 lengthened by 0.97 s"
+    }
+   ]
+  },
+  "runner": "actions",
+  "cores": 4,
+  "job_secs": 155,
+  "mem_total_mb": 15700,
+  "mem_start_mb": 1482,
+  "peak_mem_mb": 3191,
+  "disk_total_mb": 147813,
+  "disk_start_mb": 58529,
+  "peak_disk_mb": 59164,
+  "min_disk_free_mb": 88632,
+  "setup_min": 0.8,
+  "story": "postal-iii-delisted-direct"
  }
 ]
