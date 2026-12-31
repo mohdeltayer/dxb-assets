@@ -22392,13 +22392,31 @@
   "forms": {
    "reel": {
     "slot": "2026-12-31T12:20:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
+   },
+   "story": {
+    "state": "published"
    }
   },
-  "note": "reel scheduled for 2026-12-31T12:20:00Z (was: building)",
-  "since": "2026-12-31T11:59:14Z",
+  "note": "reel live 2026-12-31T12:21:12Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-31T12:21:12Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2026-12-31T12:35:21Z"
+   }
+  ],
+  "published_at": "2026-12-31T12:21:12Z",
+  "reel_at": "2026-12-31T12:21:12Z",
+  "since": "2026-12-31T12:21:12Z",
   "slot": "2026-12-31T12:20:00Z",
-  "state": "scheduled"
+  "state": "published",
+  "story_at": "2026-12-31T12:35:21Z"
  },
  "2026-12-31-grainlock-new-rift-release-feb-14": {
   "commission": "quick",
