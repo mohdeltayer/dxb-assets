@@ -1,22 +1,22 @@
 {
  "job": "ff7-cloud-hair-nomura-direct",
- "at": "2026-12-31T19:25:22Z",
- "run": "53024642937",
+ "at": "2026-12-31T19:34:17Z",
+ "run": "53025843029",
  "verdict": "fail",
  "findings": [
   {
    "check": "render",
-   "detail": "text check: 1 problem"
+   "detail": "shotgate: subject detector unavailable (FileNotFoundError: [Errno 2] No such file or directory: '/tmp/shotgate-9s6oaau5/2-2.png'); drift not checked"
   },
   {
-   "where": "cover hook",
-   "rule": "hook_names_subject",
-   "text": "",
-   "fix": "",
-   "detail": "cover hook: names no subject; every cover hook carries the game's or the person's name (FINAL FANTASY VII, FINAL FANTASY VII, FINAL FANTASY VII); rewrite hook «لماذا صار شعر Cloud أشقر\nفي FINAL FANTASY VII؟»",
-   "check": "text"
+   "check": "render",
+   "detail": "shotgate: subject detector unavailable (FileNotFoundError: [Errno 2] No such file or directory: '/tmp/shotgate-7p73ijoe/2-2.png'); drift not checked"
+  },
+  {
+   "check": "render",
+   "detail": "KeyError: 'out'"
   }
  ],
  "quick_only": false,
- "reason": "text check: 1 problem; cover hook: names no subject; every cover hook carries the game's or the person's name (FINAL FANTASY VII, FINAL FANTASY VII, FINAL FANTASY VII); rewrite hook «لماذا صار شعر Cloud أشقر\nفي FINAL FANTASY VII؟»"
+ "reason": "shotgate: subject detector unavailable (FileNotFoundError: [Errno 2] No such file or directory: '/tmp/shotgate-9s6oaau5/2-2.png'); drift not checked; shotgate: subject detector unavailable (FileNotFoundError: [Errno 2] No such file or directory: '/tmp/shotgate-7p73ijoe/2-2.png'); drift not checked; KeyError: 'out'"
 }
