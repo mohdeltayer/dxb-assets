@@ -1,7 +1,7 @@
 {
  "name": "games-turn-ten-2027-direct",
  "story": "2026-12-31-games-turning-ten-in-2027",
- "out": "cards/2026-12/games-turn-ten-2027-direct-reel.mp4",
+ "out": "cards/2026-12/games-turn-ten-2027-direct-reel-v2.mp4",
  "kind_news": "list",
  "template": "list",
  "skin": "house",
@@ -30,7 +30,7 @@
   "cover_footage": true,
   "cover_at": [
    [
-    "gt-cover.jpg",
+    "gt-cover2.jpg",
     0.0
    ]
   ]
@@ -41,18 +41,18 @@
  },
  "footage": [
   {
-   "file": "gt-cover.jpg",
-   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/367520/library_600x900_2x.jpg",
+   "file": "gt-cover2.jpg",
+   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/268910/library_600x900_2x.jpg",
    "credit": "صورة رسمية من صفحة اللعبة على Steam",
-   "shows": "Hollow Knight, the Knight whole",
-   "game": "Hollow Knight",
+   "shows": "Cuphead and Mugman, whole",
+   "game": "Cuphead",
    "exact_game_ok": true,
    "kind": "keyart",
    "subject": true
   },
   {
-   "file": "gt-418370-h.jpg",
-   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/418370/header.jpg?t=1778464947",
+   "file": "gt-418370-s1.jpg",
+   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/418370/ss_93663d90ead22ac9481b7c75eaea57509cdf41cb.1920x1080.jpg?t=1778464947",
    "credit": "صورة رسمية من صفحة اللعبة على Steam",
    "shows": "Resident Evil 7",
    "game": "Resident Evil 7",
@@ -67,8 +67,8 @@
    "exact_game_ok": true
   },
   {
-   "file": "gt-367520-h.jpg",
-   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/367520/3c3489495136b26b34f8a9543c7f5645b99d388c/header.jpg?t=1776125684",
+   "file": "gt-367520-s6.jpg",
+   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/367520/ss_47f3523dbea462aff2ca4bc9f605faaf80a792b2.1920x1080.jpg?t=1776125684",
    "credit": "صورة رسمية من صفحة اللعبة على Steam",
    "shows": "Hollow Knight",
    "game": "Hollow Knight",
@@ -83,8 +83,8 @@
    "exact_game_ok": true
   },
   {
-   "file": "gt-268910-h.jpg",
-   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/268910/header.jpg?t=1709068852",
+   "file": "gt-268910-s2.jpg",
+   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/268910/ss_483fb089be0093beeef03525276803a9ca4f66a1.1920x1080.jpg?t=1709068852",
    "credit": "صورة رسمية من صفحة اللعبة على Steam",
    "shows": "Cuphead",
    "game": "Cuphead",
@@ -117,7 +117,7 @@
  ],
  "shots": [
   [
-   "gt-418370-h.jpg",
+   "gt-418370-s1.jpg",
    null,
    2.8,
    null
@@ -129,7 +129,7 @@
    null
   ],
   [
-   "gt-367520-h.jpg",
+   "gt-367520-s6.jpg",
    null,
    2.8,
    null
@@ -141,7 +141,7 @@
    null
   ],
   [
-   "gt-268910-h.jpg",
+   "gt-268910-s2.jpg",
    null,
    2.8,
    null
@@ -241,7 +241,7 @@
   "2027"
  ],
  "story_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/367520/3c3489495136b26b34f8a9543c7f5645b99d388c/header.jpg?t=1776125684",
- "ground_still": "gt-cover.jpg",
+ "ground_still": "gt-cover2.jpg",
  "lowres_ok": "stills Reel: official Steam store pictures, two per game",
  "texts": {
   "instagram": "أربع ألعاب صدرت في 2017، وتُكمل عامها العاشر في 2027:\n\nResident Evil 7: يناير.\nHollow Knight: فبراير.\nCuphead: سبتمبر.\nAssassin's Creed Origins: أكتوبر.\n\nأيها لعبتم أولًا؟\n\nالمصدر: صفحات الألعاب على متجر Steam.\n\n#ألعاب #أخبار_الألعاب #HollowKnight #Cuphead",
@@ -252,7 +252,7 @@
  },
  "decision_log": {
   "new": "2027 is the tenth year of four 2017 games",
-  "cover": "(d) official Steam library art of Hollow Knight, the Knight whole",
+  "cover": "(d) official Steam library art of Cuphead, both characters whole",
   "music": "our bed",
   "items": "by release month",
   "slot": "Fri 1 Jan 10:00 Dubai"
@@ -266,5 +266,9 @@
   "sound": "our bed",
   "picture matches the lines": "yes",
   "no graphic content in any shot": "yes: each picture viewed"
+ },
+ "rerender": {
+  "reason": "soft small header pictures",
+  "note": "header art 460x215 came out soft and the cover crop cut the logo; full-size screenshots and Cuphead library art"
  }
 }
