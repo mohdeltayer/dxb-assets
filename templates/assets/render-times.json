@@ -469380,5 +469380,140 @@
   "sound": "bed:rec_low (a delay report over cut anime footage: our bed)",
   "footage": true,
   "upload_secs": 3.0
+ },
+ {
+  "name": "games-turn-ten-2027-direct-reel.mp4",
+  "profile": "standard",
+  "at": "2026-12-31T10:23Z",
+  "stages": {
+   "checks": 1.0,
+   "montage": 12.3,
+   "text": 30.2,
+   "audio": 0.4,
+   "outro": 15.8
+  },
+  "total": 59.7,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-31T10:22Z",
+  "finished_at": "2026-12-31T10:23Z",
+  "render_min": 1.0,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "gt-418370-h.jpg",
+    "still": true,
+    "zoom": 8.93
+   },
+   {
+    "shot": 1,
+    "file": "gt-418370-s2.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 2,
+    "file": "gt-367520-h.jpg",
+    "still": true,
+    "zoom": 8.93
+   },
+   {
+    "shot": 3,
+    "file": "gt-367520-s1.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 4,
+    "file": "gt-268910-h.jpg",
+    "still": true,
+    "zoom": 8.93
+   },
+   {
+    "shot": 5,
+    "file": "gt-268910-s8.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 6,
+    "file": "gt-582160-s5.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 7,
+    "file": "gt-582160-s4.jpg",
+    "still": true,
+    "zoom": 1.78
+   }
+  ],
+  "source_summary": {
+   "min_height": null,
+   "max_zoom": 8.93,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": null,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "hook-first (named by the job: gt-cover.jpg)",
+  "cover_rung": "hook-first: named picture",
+  "cover_art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/367520/library_600x900_2x.jpg",
+  "cover_rule4": "hook-first checks: printed text (32.2% of the tile), printed text cut by the edge",
+  "cover_fallback": "hook-first, best available",
+  "cover_reason": "printed text (32.2% of the tile), printed text cut by the edge",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -19.47,
+   "input_tp": -5.25,
+   "gain_db": 4.25,
+   "target": -14.0,
+   "card_untouched_from": 24.667,
+   "result": "fixed",
+   "what": "body -19.5 LUFS, -5.2 dBTP: one gain of +4.25 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 49.2,
+   "still_share": 0.809,
+   "longest_still": 2.7,
+   "cuts_per_10s": 3.66,
+   "held_under_text": 0.102,
+   "secs": 24.6,
+   "storybook": false,
+   "mode": "report-only",
+   "over": true
+  },
+  "pipeline": {
+   "fetch": 2.8,
+   "shots": 0.3,
+   "checks": 0.3,
+   "render": 115.1,
+   "after": 9.2
+  },
+  "softgate": {
+   "warnings": 3,
+   "ladder": []
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 128,
+  "queue_wait_secs": 2,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 945,
+  "peak_mem_mb": 2126,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 67079,
+  "peak_disk_mb": 67829,
+  "min_disk_free_mb": 178278,
+  "setup_min": 0.12,
+  "story": "games-turn-ten-2027-direct",
+  "job_sha": "9c0adfb5620b7936434f9584f77ac65c2836b3db",
+  "dispatches": 1,
+  "sound": "bed:rec_rock_anthem (four games on official stills, no trailer sound (list of games, our bed))",
+  "footage": false
  }
 ]
