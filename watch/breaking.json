@@ -1,10 +1,11 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2026-12-31T15:10:19Z",
- "seq": 2376,
+ "generated_at": "2026-12-31T15:52:04Z",
+ "seq": 2377,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [
+ "items": [],
+ "recent": [
   {
    "id": 60982,
    "source": "Marvel Entertainment (YouTube)",
@@ -25,9 +26,7 @@
    ],
    "breaking_source": true,
    "breaking_seq": 2376
-  }
- ],
- "recent": [
+  },
   {
    "id": 60489,
    "source": "PlayStation (YouTube)",
@@ -149,30 +148,13 @@
    ],
    "breaking_source": true,
    "breaking_seq": 2347
-  },
-  {
-   "id": 60281,
-   "source": "Marvel Entertainment (YouTube)",
-   "source_kind": "youtube",
-   "title": "Sam and Bucky ⚔️ John Walker",
-   "url": "https://www.youtube.com/shorts/LXxqnyajQhM",
-   "published": "2026-12-30T15:00Z",
-   "first_seen": "2026-12-30T15:20:11Z",
-   "media": [
-    {
-     "type": "image",
-     "url": "https://i1.ytimg.com/vi/LXxqnyajQhM/hqdefault.jpg"
-    }
-   ],
-   "breaking_source": true,
-   "breaking_seq": 2345
   }
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2026-12-31T15:10:11Z",
+  "last_poll_at": "2026-12-31T15:50:11Z",
   "sources_enabled": 112,
-  "sources_ok": 110,
+  "sources_ok": 111,
   "sources_failing": 0,
   "failed": []
  }
