@@ -23131,9 +23131,13 @@
     "slot": "2026-12-31T23:00:00Z",
     "state": "published",
     "via": "buffer"
+   },
+   "reel": {
+    "slot": "2027-01-01T02:15:00Z",
+    "state": "scheduled"
    }
   },
-  "note": "quick live 2026-12-31T23:00:00Z; Reel owed (was: scheduled)",
+  "note": "reel scheduled for 2027-01-01T02:15:00Z (was: quick_out)",
   "published": [
    {
     "kind": "quick",
@@ -23143,9 +23147,9 @@
   ],
   "published_at": "2026-12-31T23:00:00Z",
   "quick_at": "2026-12-31T23:00:00Z",
-  "since": "2026-12-31T23:00:00Z",
-  "slot": "2026-12-31T23:00:00Z",
-  "state": "quick_out"
+  "since": "2026-12-31T23:48:06Z",
+  "slot": "2027-01-01T02:15:00Z",
+  "state": "scheduled"
  },
  "2027-01-01-haunted-building-switch-jan-7": {
   "commission": "quick",
@@ -23156,13 +23160,22 @@
   "forms": {
    "reel": {
     "slot": "2026-12-31T23:15:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-31T23:15:00Z",
-  "since": "2026-12-31T21:48:17Z",
+  "note": "reel live 2026-12-31T23:15:10Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-31T23:48:06Z"
+   }
+  ],
+  "published_at": "2026-12-31T23:48:06Z",
+  "reel_at": "2026-12-31T23:48:06Z",
+  "since": "2026-12-31T23:15:10Z",
   "slot": "2026-12-31T23:15:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2027-01-01-sonic-mania-3d-pitch-whitehead-interview": {
   "commission": "reel",
@@ -23171,9 +23184,13 @@
     "slot": "2026-12-31T22:25:00Z",
     "state": "published",
     "via": "buffer"
+   },
+   "reel": {
+    "slot": "2027-01-01T01:15:00Z",
+    "state": "scheduled"
    }
   },
-  "note": "quick live 2026-12-31T22:25:00Z; Reel owed (was: scheduled)",
+  "note": "reel scheduled for 2027-01-01T01:15:00Z (was: quick_out)",
   "published": [
    {
     "kind": "quick",
@@ -23183,9 +23200,21 @@
   ],
   "published_at": "2026-12-31T22:25:00Z",
   "quick_at": "2026-12-31T22:25:00Z",
-  "since": "2026-12-31T22:25:00Z",
-  "slot": "2026-12-31T22:25:00Z",
-  "state": "quick_out"
+  "since": "2026-12-31T23:40:44Z",
+  "slot": "2027-01-01T01:15:00Z",
+  "state": "scheduled"
+ },
+ "2027-01-01-sonic-mania-3d-pitch-whitehead-interview-r2": {
+  "forms": {
+   "reel": {
+    "slot": "2027-01-01T01:15:00Z",
+    "state": "scheduled"
+   }
+  },
+  "note": "reel scheduled for 2027-01-01T01:15:00Z",
+  "since": "2026-12-31T23:40:44Z",
+  "slot": "2027-01-01T01:15:00Z",
+  "state": "scheduled"
  },
  "vampire-party": {
   "forms": {
