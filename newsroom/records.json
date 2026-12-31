@@ -22490,13 +22490,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-31T23:40:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-31T23:40:00+04:00 (was: building)",
-  "since": "2026-12-31T19:15:17Z",
+  "note": "quick live 2026-12-31T19:40:00Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-31T19:40:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-31T19:40:00Z",
+  "quick_at": "2026-12-31T19:40:00Z",
+  "since": "2026-12-31T19:40:00Z",
   "slot": "2026-12-31T23:40:00+04:00",
-  "state": "scheduled"
+  "state": "quick_out"
  },
  "2026-12-31-ff7-remake-earlier-version-nomura-interview": {
   "commission": "reel",
@@ -22946,8 +22956,16 @@
  },
  "2026-12-31-thick-as-thieves-open-source": {
   "commission": "quick",
-  "since": "2026-12-31T20:11:08Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2027-01-01T00:45:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2027-01-01T00:45:00+04:00 (was: building)",
+  "since": "2026-12-31T20:13:11Z",
+  "slot": "2027-01-01T00:45:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-31-type-moon-new-years-eve-special-2026": {
   "commission": "quick",
