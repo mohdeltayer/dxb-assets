@@ -22425,8 +22425,16 @@
  },
  "2026-12-31-dragon-quest-vii-reimagined-guide": {
   "commission": "reel",
-  "since": "2026-12-31T18:24:26Z",
-  "state": "building"
+  "forms": {
+   "reel": {
+    "slot": "2026-12-31T19:40:00Z",
+    "state": "scheduled"
+   }
+  },
+  "note": "reel scheduled for 2026-12-31T19:40:00Z (was: building)",
+  "since": "2026-12-31T19:16:19Z",
+  "slot": "2026-12-31T19:40:00Z",
+  "state": "scheduled"
  },
  "2026-12-31-egypt-ntra-gta-vi-no-action-yet": {
   "commission": "reel",
@@ -22632,13 +22640,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-31T23:20:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-31T23:20:00+04:00 (was: building)",
-  "since": "2026-12-31T18:50:09Z",
+  "note": "quick live 2026-12-31T19:20:21Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-31T19:20:21Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-31T19:20:21Z",
+  "quick_at": "2026-12-31T19:20:21Z",
+  "since": "2026-12-31T19:20:21Z",
   "slot": "2026-12-31T23:20:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-31-melty-blood-twi-lumina-satsuki-battle-trailer": {
   "commission": "quick",
