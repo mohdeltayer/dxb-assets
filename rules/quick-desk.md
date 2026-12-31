@@ -45,6 +45,10 @@ notice). They wait in the tray and go out grouped by theme, one picture card per
 - A bundle uses the 4:5 bundle card, one per game: `story-card.yml` with `bundle=true`, the lines in `bundle_card`, and an
   official picture at least 1000 px wide in `image`. The server blurs that picture behind the text. A refused card: that whole bundle uses the Story card. [28 Dec, card
   prod-20261226-bundle-card-live]
+- Every bundle card names who made the game: `"maker": "<name>"` in `bundle_card`. The server writes «من تطوير» itself.
+  Take the name from the store page or the studio's own page, never from memory. Unknown: leave it out. Do not repeat
+  it in `fact`, and keep `fact` to one row (about 40 letters), or the line is left out. [31 Dec, card
+  prod-20261229-bundle-card-developer-samples]
 - Four themes: «عروض ومجانيات»، «جرّبها الآن»، «مواعيد الإصدارات»، «تحديثات وإضافات». The first three are in the
   task text; the rulebook card adds the fourth.
 - **OPEN:** an item in the tray for more than 12 hours. The plan of 22 Dec sends it alone or drops it with its reason. The
