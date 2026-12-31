@@ -21,7 +21,7 @@
  "theme": "spectacle",
  "style": "lines",
  "template": "trailer",
- "headline": "عرض تشويقي للقصة\nWhat Cannot Be Remembered",
+ "headline": "لعبة Genshin Impact\nعرض تشويقي للقصة What Cannot Be Remembered",
  "pace_ok": true,
  "pace_reason": "the video itself runs as one uncut stretch with no lines under it",
  "source": "المصدر: هويوفيرس (HoYoverse)",
@@ -58,7 +58,7 @@
   [
    "gi-remember.mp4",
    0.0,
-   41.3,
+   4.0,
    [
     [
      0.0,
@@ -168,5 +168,70 @@
  "out": "cards/2026-12/genshin-what-cannot-be-remembered-direct-reel-v1.mp4",
  "hook": "عرض قصة جديد\nمن Genshin Impact",
  "note": "Trailer hand-over from the quick desk, 31 Dec 11:11Z. Video from HoYoverse's official X post 2138578661959782692 (English); the HoYoLAB post embeds YouTube only.",
- "render_lane": "server"
+ "render_lane": "server",
+ "text_fit": {
+  "fitted": true,
+  "result": "fallback"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fallback",
+   "at": "2026-12-31T11:34:05Z",
+   "what": "fallback: the fit left a line empty; the lines kept as written"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-31T11:34:06Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-31T11:34:06Z"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fallback",
+   "at": "2026-12-31T11:34:05Z",
+   "what": "fallback: the fit left a line empty; the lines kept as written",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-31T11:34:06Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-31T11:34:06Z",
+   "station": "assets"
+  }
+ ],
+ "jingle": "launch",
+ "sound": "launch",
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "distinct_pictures": 0,
+ "freshness": {
+  "assets": [
+   {
+    "file": "gi-remember.mp4",
+    "kind": "video",
+    "date": "2026-12-31",
+    "how": "published"
+   },
+   {
+    "file": "gi-remember-cover.jpg",
+    "kind": "keyart",
+    "date": "2026-12-31",
+    "how": "published"
+   }
+  ],
+  "latest_release": null,
+  "actions": [],
+  "secs": 0.0
+ }
 }
