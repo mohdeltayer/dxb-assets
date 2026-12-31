@@ -142,22 +142,10 @@
   ],
   [
    2,
-   2,
-   [
-    [
-     "وحين طلبت تقليد San Andreas، لعبها\nخمسة من الفريق عشر ثوانٍ تقريبًا وضحكوا.",
-     {
-      "size": 40
-     }
-    ]
-   ]
-  ],
-  [
-   3,
    3,
    [
     [
-     "ويقول فيرماي إن\nالقيادة هناك بدت لهم بلاستيكية تمامًا.",
+     "وحين طلبت تقليد San Andreas، لعبها خمسة\nمن الفريق عشر ثوانٍ تقريبًا وضحكوا. ويقول\nفيرماي إن القيادة هناك بدت لهم بلاستيكية تمامًا.",
      {
       "size": 40
      }
@@ -252,5 +240,24 @@
  "rerender": {
   "reason": "graphic",
   "note": "the bike still had small cut marks on the face; shot removed"
- }
+ },
+ "text_fit": {
+  "fitted": true,
+  "result": "fixed"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fixed",
+   "at": "2026-12-31T17:45:43Z",
+   "what": "lines 1-4: reading time: two whole clauses share one line; lines 1-4: reading time: a line is still short of its shots; the render lengthens the shot under it"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fixed",
+   "at": "2026-12-31T17:45:43Z",
+   "what": "lines 1-4: reading time: two whole clauses share one line; lines 1-4: reading time: a line is still short of its shots; the render lengthens the shot under it",
+   "station": "text_fit"
+  }
+ ]
 }
