@@ -1,6 +1,6 @@
 {
  "story": "2026-12-31-gta-iv-driving-vermeij-san-andreas",
- "state": "sent_back",
+ "state": "approved",
  "rounds": [
   {
    "at": "2026-12-31T17:12:57Z",
@@ -54,7 +54,23 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-31T17:25:13Z",
+   "by": "a7c3a0a3de460299f",
+   "hash_read": "65401e7d935598467685ceedbcf0fb10a088e29e80351182f8cbb8a13b2bf4a4",
+   "claims": 10,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
- "event": "interview"
+ "event": "interview",
+ "approval": {
+  "id": "ce-65401e7d9355",
+  "hash": "65401e7d935598467685ceedbcf0fb10a088e29e80351182f8cbb8a13b2bf4a4",
+  "at": "2026-12-31T17:25:13Z",
+  "by": "a7c3a0a3de460299f",
+  "round": 4
+ }
 }
