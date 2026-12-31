@@ -1,0 +1,58 @@
+{
+ "story": "2027-01-01-sonic-mania-3d-pitch-whitehead-interview-r2",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-31T23:25:40Z",
+   "by": "ab43f196aedefa3ee",
+   "hash_read": "cf1b1e6ce239abc3db7ab8cf4bc08bdc1b8b90ad210b78be300bd8d906a56071",
+   "claims": 9,
+   "mechanical_fixed": [
+    {
+     "field": "line2",
+     "from": "أنه سيكرر",
+     "to": "أنها ستكرر"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "post_reel_x",
+     "text": "كان من الممكن أن تأخذ Sonic Mania اتجاهًا آخر",
+     "why": "The sentence says Sonic Mania itself could have gone another way, and nowhere in this post says the 3D pitch came after the game's release, as an idea for what to do next. With the ending 'before turning to 2D experiments', a reader would take it that the released 2D Sonic Mania was first pitched in 3D. The source puts the pitch after Sonic Mania Plus: the writer must say so."
+    },
+    {
+     "kind": "meaning",
+     "field": "post_reel_threads",
+     "text": "كان من الممكن أن تأخذ Sonic Mania اتجاهًا آخر",
+     "why": "The sentence says Sonic Mania itself could have gone another way, and nowhere in this post says the 3D pitch came after the game's release, as an idea for what to do next. With the ending 'before turning to 2D experiments', a reader would take it that the released 2D Sonic Mania was first pitched in 3D. The source puts the pitch after Sonic Mania Plus: the writer must say so."
+    },
+    {
+     "kind": "grammar",
+     "field": "spoken",
+     "text": "أنه سيكرر",
+     "why": "Same agreement error as line2. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "أنها ستكرر"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-31T23:26:46Z",
+   "by": "a1a7d5f40cc7ab054",
+   "hash_read": "1ba175a59f160f54ef0f070b9eb57c63d387b730738eb75a083dfd2ef84059cf",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "interview",
+ "approval": {
+  "id": "ce-1ba175a59f16",
+  "hash": "1ba175a59f160f54ef0f070b9eb57c63d387b730738eb75a083dfd2ef84059cf",
+  "at": "2026-12-31T23:26:46Z",
+  "by": "a1a7d5f40cc7ab054",
+  "round": 2
+ }
+}

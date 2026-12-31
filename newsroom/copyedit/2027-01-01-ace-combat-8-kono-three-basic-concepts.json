@@ -26,14 +26,39 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-31T23:24:15Z",
+   "by": "a5317a3ca659c3d28",
+   "hash_read": "4ea9e74070f993e34c3dc68e48ab58e60667ff38d62e03e10810f6725d6fc580",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "repeat",
+     "field": "spoken",
+     "text": "يقول مخرجها كازوتوكي كونو إن السلسلة تقوم على ثلاثة أسس.",
+     "why": "the first line repeats the headline (ثلاثة أسس تقوم سلسلة): it gives the next fact (who said it, what changes, what is not confirmed)"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-31T23:25:40Z",
+   "by": "ac1e4bb225ff0109b",
+   "hash_read": "642b232c30ffd84f12c2a7e690011d69d81cc8f06aec1012d0abbf519463250e",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
  "event": "interview",
  "approval": {
-  "id": "ce-765ab127780c",
-  "hash": "765ab127780ccb57ce734a5e24f02d5d6e8cf2ec0b018e158fb768449bf5df83",
-  "at": "2026-12-31T22:14:33Z",
-  "by": "sonnet-helper-ace-2",
-  "round": 2
+  "id": "ce-642b232c30ff",
+  "hash": "642b232c30ffd84f12c2a7e690011d69d81cc8f06aec1012d0abbf519463250e",
+  "at": "2026-12-31T23:25:40Z",
+  "by": "ac1e4bb225ff0109b",
+  "round": 4
  }
 }

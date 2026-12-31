@@ -1,6 +1,6 @@
 {
  "story": "2027-01-01-sonic-mania-3d-pitch-whitehead-interview",
- "state": "approved",
+ "state": "held",
  "rounds": [
   {
    "at": "2026-12-31T22:13:41Z",
@@ -78,14 +78,50 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-31T23:24:15Z",
+   "by": "aa3453ce75e4499d9",
+   "hash_read": "46f89ab6de311ace6261b4628189813dfb196c93e700ff68e342a905ed4496e4",
+   "claims": 8,
+   "mechanical_fixed": [
+    {
+     "field": "line2",
+     "from": "أنها\nستكرر",
+     "to": "أنه\nسيكرر"
+    },
+    {
+     "field": "spoken",
+     "from": "أنها ستكرر",
+     "to": "أنه سيكرر"
+    },
+    {
+     "field": "post_reel_x",
+     "from": "أن يأخذ Sonic Mania",
+     "to": "أن تأخذ Sonic Mania"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "repeat",
+     "field": "spoken",
+     "text": "بعد Sonic Mania Plus اقترح الفريق عالم Mania ثلاثي الأبعاد.",
+     "why": "the first line repeats the headline (Sonic Mania ثلاثي أبعاد): it gives the next fact (who said it, what changes, what is not confirmed)"
+    },
+    {
+     "kind": "grammar",
+     "field": "post_reel_threads",
+     "text": "أن يأخذ Sonic Mania",
+     "why": "Gender clash: Sonic Mania is masculine in «يأخذ» and feminine in «مخرجها» right after. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "أن تأخذ Sonic Mania"
+    }
+   ],
+   "result": "held"
   }
  ],
  "event": "interview",
- "approval": {
-  "id": "ce-f566af9737ac",
-  "hash": "f566af9737ac0f7b962a4292049435ff4bd37fb79b7de00be29386a626bbac01",
-  "at": "2026-12-31T22:15:07Z",
-  "by": "sonnet-helper-sonic-3",
-  "round": 3
+ "held": {
+  "at": "2026-12-31T23:24:15Z",
+  "reason": "repeat: بعد Sonic Mania Plus اقترح الفريق عالم Mania ثلاثي الأبعاد. (the first line repeats the headline (Sonic Mania ثلاثي أبعاد): it gives the next fact (who said it, what changes, what is not confirmed)); grammar: أن يأخذ Sonic Mania (Gender clash: Sonic Mania is masculine in «يأخذ» and feminine in «مخرجها» right after. (the fix could not be placed on the exact words: the writer fixes it))"
  }
 }
