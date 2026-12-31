@@ -464569,5 +464569,137 @@
   "setup_min": 1.48,
   "story": "dawnwalker-saves-carry-over-direct",
   "upload_secs": 5.0
+ },
+ {
+  "name": "postal-iii-delisted-direct-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-31T00:34Z",
+  "stages": {
+   "checks": 2.2,
+   "montage": 11.0,
+   "text": 17.8,
+   "audio": 0.3,
+   "outro": 19.1
+  },
+  "total": 50.5,
+  "lane": "runner",
+  "queued_at": "2026-12-31T00:31:36Z",
+  "finished_at": "2026-12-31T00:34Z",
+  "render_min": 0.84,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "po-1.mp4",
+    "start": 0.0,
+    "width": 940,
+    "height": 528,
+    "fps": 29.97,
+    "mbps": 3.12,
+    "rows": 528,
+    "zoom": 1.15,
+    "zoom_fill": 3.64,
+    "lowbit": false
+   },
+   {
+    "shot": 1,
+    "file": "po-2.mp4",
+    "start": 0.0,
+    "width": 940,
+    "height": 528,
+    "fps": 29.97,
+    "mbps": 3.11,
+    "rows": 528,
+    "zoom": 1.15,
+    "zoom_fill": 3.64,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "po-3.mp4",
+    "start": 0.0,
+    "width": 940,
+    "height": 528,
+    "fps": 29.97,
+    "mbps": 2.42,
+    "rows": 528,
+    "zoom": 1.15,
+    "zoom_fill": 3.64,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 528,
+   "max_zoom": 1.15,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 3.64,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "hook-first (named by the job: po-cover.jpg)",
+  "cover_rung": "hook-first: named picture",
+  "cover_art": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/dcbff3dee76766f1b2d8ba212d2f6eb694f813ea/live/2026-12-31/po-cover.jpg",
+  "cover_rule4": "hook-first checks: perhaps a face",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -18.95,
+   "input_tp": -5.68,
+   "gain_db": 4.68,
+   "target": -14.0,
+   "card_untouched_from": 11.9,
+   "result": "fixed",
+   "what": "body -18.9 LUFS, -5.7 dBTP: one gain of +4.68 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 22.2,
+   "still_share": 0.203,
+   "longest_still": 1.9,
+   "cuts_per_10s": 1.69,
+   "held_under_text": 0.017,
+   "secs": 11.8,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 3.0,
+   "shots": 21.0,
+   "checks": 20.2,
+   "render": 101.2,
+   "after": 17.5
+  },
+  "softgate": {
+   "warnings": 8,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 0,
+     "step": "frames",
+     "why": "kept: source text: RUNNING TRASHMASTERS RUNNING WitTH"
+    },
+    {
+     "kind": "picture",
+     "slot": 1,
+     "step": "frames",
+     "why": "kept: a publisher slate or title card; source text: COPYRIGHT AKELLA ALL RIGHTS"
+    }
+   ]
+  },
+  "runner": "actions",
+  "cores": 4,
+  "job_secs": 163,
+  "mem_total_mb": 15983,
+  "mem_start_mb": 1788,
+  "peak_mem_mb": 3154,
+  "disk_total_mb": 147813,
+  "disk_start_mb": 62146,
+  "peak_disk_mb": 62824,
+  "min_disk_free_mb": 84973,
+  "setup_min": 0.55,
+  "story": "postal-iii-delisted-direct"
  }
 ]
