@@ -1,6 +1,6 @@
 {
  "story": "2026-12-31-thick-as-thieves-open-source",
- "state": "sent_back",
+ "state": "approved",
  "rounds": [
   {
    "at": "2026-12-31T20:11:47Z",
@@ -32,7 +32,23 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-31T20:23:22Z",
+   "by": "a7bc9d8d6c801f9aa",
+   "hash_read": "5aa9b132b83cb7912486cf9509bfece1335d9003c21938406afbc6954cad44d1",
+   "claims": 10,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
- "event": "other"
+ "event": "other",
+ "approval": {
+  "id": "ce-5aa9b132b83c",
+  "hash": "5aa9b132b83cb7912486cf9509bfece1335d9003c21938406afbc6954cad44d1",
+  "at": "2026-12-31T20:23:22Z",
+  "by": "a7bc9d8d6c801f9aa",
+  "round": 3
+ }
 }
