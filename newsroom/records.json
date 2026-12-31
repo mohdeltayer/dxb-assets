@@ -22355,13 +22355,33 @@
   "forms": {
    "quick": {
     "slot": "2026-12-31T18:50:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
+   },
+   "story": {
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-31T18:50:00+04:00",
-  "since": "2026-12-31T14:44:46Z",
+  "note": "quick live 2026-12-31T14:50:10Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "story",
+    "published_at": "2026-12-31T14:50:08Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "quick",
+    "published_at": "2026-12-31T14:50:10Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-31T14:50:08Z",
+  "quick_at": "2026-12-31T14:50:10Z",
+  "since": "2026-12-31T14:50:10Z",
   "slot": "2026-12-31T18:50:00+04:00",
-  "state": "scheduled"
+  "state": "quick_out",
+  "story_at": "2026-12-31T14:50:08Z"
  },
  "2026-12-31-egypt-ntra-gta-vi-no-action-yet": {
   "commission": "reel",
@@ -22485,6 +22505,11 @@
  "2026-12-31-grainlock-new-rift-release-feb-14": {
   "commission": "quick",
   "since": "2026-12-31T05:12:39Z",
+  "state": "building"
+ },
+ "2026-12-31-melty-blood-twi-lumina-satsuki-battle-trailer": {
+  "commission": "reel",
+  "since": "2026-12-31T15:10:00Z",
   "state": "building"
  },
  "2026-12-31-metroid-ravenous-direct-jan-7-guide": {
