@@ -90,12 +90,7 @@
    "palw-buck-a.mp4",
    3.05,
    3.0,
-   [
-    [
-     0.0,
-     0.5
-    ]
-   ]
+   0.25
   ],
   [
    "palw-buck-a.mp4",
@@ -148,7 +143,7 @@
    1,
    [
     [
-     "يرى مسؤول النشر في Pocketpair أن\nSteam يجب ألا يمنع ألعاب AI.",
+     "يرى مسؤول النشر في Pocketpair\nأن Steam يجب ألا يمنع ألعاب AI.",
      {
       "size": 40
      }
@@ -262,5 +257,76 @@
  "rerender": {
   "reason": "text",
   "note": "server headline scrambled and first sentence split across screens in v1; headline carries Palworld, first line carries no Latin name split"
+ },
+ "text_fit": {
+  "fitted": true,
+  "result": "fixed"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fixed",
+   "at": "2026-12-31T08:20:36Z",
+   "what": "lines 1-3: rewrapped"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-31T08:20:37Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-31T08:20:38Z"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fixed",
+   "at": "2026-12-31T08:20:36Z",
+   "what": "lines 1-3: rewrapped",
+   "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-31T08:20:37Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-31T08:20:38Z",
+   "station": "assets"
+  }
+ ],
+ "jingle": "rec_calm",
+ "sound": "rec_calm",
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "distinct_pictures": 0,
+ "freshness": {
+  "assets": [
+   {
+    "file": "palw-buck-a.mp4",
+    "kind": "video",
+    "date": null,
+    "how": "unknown"
+   },
+   {
+    "file": "palw-buck-b.mp4",
+    "kind": "video",
+    "date": null,
+    "how": "unknown"
+   },
+   {
+    "file": "palw-buck-cover.jpg",
+    "kind": "keyart",
+    "date": null,
+    "how": "unknown"
+   }
+  ],
+  "latest_release": null,
+  "actions": [],
+  "secs": 1.3
  }
 }
