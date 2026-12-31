@@ -22591,22 +22591,28 @@
    },
    "reel": {
     "slot": "2026-12-31T18:30:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick live 2026-12-31T18:00:00Z; Reel owed (was: scheduled)",
+  "note": "reel live 2026-12-31T18:30:47Z (was: scheduled)",
   "published": [
    {
     "kind": "quick",
     "published_at": "2026-12-31T18:00:00Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-31T18:34:14Z"
    }
   ],
   "published_at": "2026-12-31T18:00:00Z",
-  "quick_at": "2026-12-31T18:00:00Z",
-  "since": "2026-12-31T18:00:00Z",
+  "reel_at": "2026-12-31T18:34:14Z",
+  "since": "2026-12-31T18:30:47Z",
   "slot": "2026-12-31T18:30:00Z",
-  "state": "quick_out"
+  "state": "published",
+  "quick_at": "2026-12-31T18:00:00Z"
  },
  "2026-12-31-gta-vi-hidden-reduce-vignetting-option": {
   "commission": "quick",
