@@ -23129,13 +23129,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-31T23:00:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-31T23:00:00Z (was: building)",
-  "since": "2026-12-31T22:16:30Z",
+  "note": "quick live 2026-12-31T23:00:00Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-31T23:00:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-31T23:00:00Z",
+  "quick_at": "2026-12-31T23:00:00Z",
+  "since": "2026-12-31T23:00:00Z",
   "slot": "2026-12-31T23:00:00Z",
-  "state": "scheduled"
+  "state": "quick_out"
  },
  "2027-01-01-haunted-building-switch-jan-7": {
   "commission": "quick",
@@ -23159,13 +23169,23 @@
   "forms": {
    "quick": {
     "slot": "2026-12-31T22:25:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-31T22:25:00Z (was: building)",
-  "since": "2026-12-31T22:16:30Z",
+  "note": "quick live 2026-12-31T22:25:00Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-31T22:25:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-31T22:25:00Z",
+  "quick_at": "2026-12-31T22:25:00Z",
+  "since": "2026-12-31T22:25:00Z",
   "slot": "2026-12-31T22:25:00Z",
-  "state": "scheduled"
+  "state": "quick_out"
  },
  "vampire-party": {
   "forms": {
