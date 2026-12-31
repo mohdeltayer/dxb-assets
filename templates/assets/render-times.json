@@ -471937,5 +471937,207 @@
   "sound": "bed:rec_calm (an explainer over trailer clips; our bed)",
   "footage": true,
   "upload_secs": 4.0
+ },
+ {
+  "name": "ff7-cloud-hair-nomura-direct-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-31T19:38Z",
+  "stages": {
+   "checks": 3.2,
+   "montage": 14.5,
+   "text": 8.1,
+   "audio": 0.2,
+   "outro": 3.1
+  },
+  "total": 29.1,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-31T19:37Z",
+  "finished_at": "2026-12-31T19:38Z",
+  "render_min": 0.48,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "ff7c-1.mp4",
+    "start": 0.0,
+    "width": 1440,
+    "height": 1080,
+    "fps": 29.97,
+    "mbps": 3.34,
+    "rows": 1008,
+    "zoom": 0.6,
+    "zoom_fill": 1.9,
+    "lowbit": true
+   },
+   {
+    "shot": 1,
+    "file": "ff7c-2.mp4",
+    "start": 0.0,
+    "width": 1440,
+    "height": 1080,
+    "fps": 29.97,
+    "mbps": 3.68,
+    "rows": 1016,
+    "zoom": 0.6,
+    "zoom_fill": 1.89,
+    "lowbit": true
+   },
+   {
+    "shot": 2,
+    "file": "ff7c-3.mp4",
+    "start": 0.0,
+    "width": 1440,
+    "height": 1080,
+    "fps": 29.97,
+    "mbps": 3.1,
+    "rows": 1016,
+    "zoom": 0.6,
+    "zoom_fill": 1.89,
+    "lowbit": true
+   },
+   {
+    "shot": 3,
+    "file": "ff7c-4.mp4",
+    "start": 0.0,
+    "width": 1440,
+    "height": 1080,
+    "fps": 29.97,
+    "mbps": 3.88,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 4,
+    "file": "ff7c-5.mp4",
+    "start": 0.0,
+    "width": 1440,
+    "height": 1080,
+    "fps": 29.97,
+    "mbps": 5.66,
+    "rows": 1010,
+    "zoom": 0.6,
+    "zoom_fill": 1.9,
+    "lowbit": false
+   },
+   {
+    "shot": 5,
+    "file": "ff7c-6.mp4",
+    "start": 0.0,
+    "width": 1440,
+    "height": 1080,
+    "fps": 29.97,
+    "mbps": 3.22,
+    "rows": 1044,
+    "zoom": 0.58,
+    "zoom_fill": 1.84,
+    "lowbit": true
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 0.6,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 1.9,
+   "lowbit_shots": 4
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "hook-first (named by the job: ff7c-cover.jpg)",
+  "cover_rung": "hook-first: named picture",
+  "cover_art": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/9d501b997c4b5fe2ffdead87a647730839a3a47e/live/2026-12-31/ff7c-cover.jpg",
+  "cover_rule4": "hook-first checks: whole face, printed text (9.7% of the tile)",
+  "cover_fallback": "hook-first, best available",
+  "cover_reason": "whole face, printed text (9.7% of the tile)",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -18.11,
+   "input_tp": -5.84,
+   "gain_db": 4.11,
+   "target": -14.0,
+   "card_untouched_from": 6.867,
+   "result": "fixed",
+   "what": "body -18.1 LUFS, -5.8 dBTP: one gain of +4.11 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 40.6,
+   "still_share": 0.588,
+   "longest_still": 1.8,
+   "cuts_per_10s": 1.47,
+   "held_under_text": 0.029,
+   "secs": 6.8,
+   "storybook": false,
+   "mode": "report-only",
+   "over": true
+  },
+  "pipeline": {
+   "fetch": 2.9,
+   "shots": 27.7,
+   "checks": 55.8,
+   "render": 97.8,
+   "after": 30.9
+  },
+  "softgate": {
+   "warnings": 8,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 1,
+     "step": "frames",
+     "why": "kept: source text: Barret Item Barret Item; source text: Cloud Attack Barret Item; source text: NAME Cloud Item NAME"
+    },
+    {
+     "kind": "picture",
+     "slot": 2,
+     "step": "frames",
+     "why": "kept: source text: NAME Cloud TIME Barret; source text: OME NAME Cloud Barret"
+    },
+    {
+     "kind": "picture",
+     "slot": 3,
+     "step": "frames",
+     "why": "kept: source text: [text] [text] [text]; source text: [text] [text] [text] [text]"
+    },
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "frames",
+     "why": "kept: source text: [text]; too dark"
+    },
+    {
+     "kind": "picture",
+     "slot": 5,
+     "step": "frames",
+     "why": "kept: source text: Barret Magic Item Barret; source text: Cloud Barret Magic Item; source text: here comes Heads here; too dark"
+    },
+    {
+     "kind": "text",
+     "slot": "line 2",
+     "step": "a",
+     "why": "5.7 s of 6.6 s: shot 3 lengthened by 0.99 s"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 215,
+  "queue_wait_secs": 1,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1022,
+  "peak_mem_mb": 2056,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 67592,
+  "peak_disk_mb": 68005,
+  "min_disk_free_mb": 178101,
+  "setup_min": 0.12,
+  "story": "ff7-cloud-hair-nomura-direct",
+  "job_sha": "2da1f30c7e9c3f352e3c0dde9c32c4fb9de8ab5e",
+  "dispatches": 1,
+  "sound": "bed:rec_calm (the trailer is cut into short pieces: our bed)",
+  "footage": true
  }
 ]
