@@ -22600,13 +22600,22 @@
   "forms": {
    "reel": {
     "slot": "2026-12-31T14:05:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-31T14:05:00Z",
-  "since": "2026-12-31T13:19:34Z",
+  "note": "reel live 2026-12-31T14:11:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-31T14:24:01Z"
+   }
+  ],
+  "published_at": "2026-12-31T14:24:01Z",
+  "reel_at": "2026-12-31T14:24:01Z",
+  "since": "2026-12-31T14:11:00Z",
   "slot": "2026-12-31T14:05:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-31-type-moon-new-years-eve-special-2026": {
   "commission": "quick",
