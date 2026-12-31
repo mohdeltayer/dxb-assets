@@ -1,0 +1,51 @@
+{
+ "story": "2026-12-31-dragon-quest-vii-reimagined-guide",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-31T18:25:25Z",
+   "by": "sonnet-reader-1",
+   "hash_read": "5952e1c8e3eaf27a8e7eaf0f8319a34757bd4e9d310a32baaea4febc6656f19b",
+   "claims": 10,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "repeat",
+     "field": "spoken",
+     "text": "لعبة DRAGON QUEST VII Reimagined بتصاميم أكيرا تورياما، صدرت يوم 5 فبراير 2026.",
+     "why": "the first line repeats the headline (Reimagined DRAGON QUEST VII): it gives the next fact (who said it, what changes, what is not confirmed)"
+    },
+    {
+     "kind": "meaning",
+     "field": "line1",
+     "text": "لعبة تقمص أدوار من سكوير إنكس،\nبتصاميم أكيرا تورياما،\nصدرت يوم 5 فبراير 2026.",
+     "why": "Nothing on screen or in the voice says this is Reimagined or a new version of an older game. With the hooks naming only DRAGON QUEST VII, a viewer would believe DRAGON QUEST VII itself first came out on 5 February 2026. The source gives that date for DRAGON QUEST VII Reimagined, a new take on a 'timeless classic'. The same applies to 'spoken'."
+    },
+    {
+     "kind": "meaning",
+     "field": "hook_first_block",
+     "text": "دليل DRAGON QUEST VII",
+     "why": "Names the original game, not the one the story is about (DRAGON QUEST VII Reimagined). The block and its line ('بتصاميم أكيرا تورياما') do not show which version is meant. The same applies to 'headline', 'opener_hook', 'hook' and 'hook_short'."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-31T18:26:14Z",
+   "by": "sonnet-reader-2",
+   "hash_read": "7ce13aaef0d8d91d863adde43942a727e7919845ca78210a37813374369d2bdf",
+   "claims": 11,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-7ce13aaef0d8",
+  "hash": "7ce13aaef0d8d91d863adde43942a727e7919845ca78210a37813374369d2bdf",
+  "at": "2026-12-31T18:26:14Z",
+  "by": "sonnet-reader-2",
+  "round": 2
+ }
+}
