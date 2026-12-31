@@ -22358,13 +22358,22 @@
   "forms": {
    "reel": {
     "slot": "2026-12-31T08:00:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-31T08:00:00Z",
-  "since": "2026-12-31T07:01:03Z",
+  "note": "reel live 2026-12-31T08:00:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-31T08:21:47Z"
+   }
+  ],
+  "published_at": "2026-12-31T08:21:47Z",
+  "reel_at": "2026-12-31T08:21:47Z",
+  "since": "2026-12-31T08:00:00Z",
   "slot": "2026-12-31T08:00:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-31-slitterhead-switch-2-taiwan-rating": {
   "commission": "reel",
