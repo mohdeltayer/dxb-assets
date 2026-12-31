@@ -1,0 +1,115 @@
+{
+ "name": "pocketpair-buckley-steam-ai-tag-direct",
+ "out": "cards/2026-12/pocketpair-buckley-steam-ai-tag-direct-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "person: a person is the subject (John Buckley (head of communications and publishing at Pocketpair)): the job carries \"person\": [[photo, name, role, 0, t1, {...}]], the photo box and name plate opening on frame 0 (people rule, 23 Oct; face on the cover, 24 Oct)"
+  },
+  {
+   "stage": "headline",
+   "detail": "headline cut to two lines at the fixed 76 px: «لعبة Palworld\nيعارض مسؤول في Pocketpair\nمنع ألعاب AI على Steam» -> «لعبة Palworld يعارض مسؤول في Pocketpair منع»"
+  },
+  {
+   "stage": "headline",
+   "detail": "headline cut to two lines at the fixed 76 px: «لعبة Palworld\nيعارض مسؤول في Pocketpair\nمنع ألعاب AI على Steam» -> «لعبة Palworld يعارض مسؤول في Pocketpair منع»"
+  },
+  {
+   "stage": "credit",
+   "detail": "credit ladder step 2 (Latin names only): «المصدر: GamesRadar · اللقطات من عرض Pocketpair» -> «المصدر: GamesRadar · اللقطات: عرض Pocketpair» at 40 px"
+  },
+  {
+   "stage": "lifeless",
+   "detail": "lifeless score 46.3 (still_share 0.33, longest still 4.3 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
+  },
+  {
+   "stage": "person",
+   "detail": "a person is the subject and no photo box opens on frame 0"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 4,
+   "step": "c",
+   "why": "blocked (end slate): the official still palw-buck-cover.jpg with slow motion"
+  },
+  {
+   "kind": "picture",
+   "slot": 5,
+   "step": "c",
+   "why": "blocked (end slate): the official still palw-buck-cover.jpg with slow motion"
+  },
+  {
+   "kind": "picture",
+   "slot": 6,
+   "step": "c",
+   "why": "blocked (end slate): the official still palw-buck-cover.jpg with slow motion"
+  },
+  {
+   "kind": "text",
+   "slot": "reel",
+   "step": "a",
+   "why": "soft shade under line group(s) [0]: bright footage behind them"
+  },
+  {
+   "kind": "text",
+   "slot": "line 1",
+   "step": "a",
+   "why": "5.9 s of 6.2 s: shot 2 lengthened by 0.41 s"
+  },
+  {
+   "kind": "text",
+   "slot": "line 2",
+   "step": "a",
+   "why": "8.2 s of 8.6 s: shot 6 lengthened by 0.54 s"
+  }
+ ],
+ "job_to_pass_min": 5.7,
+ "at": "2026-12-31T07:32:52Z",
+ "findings": [],
+ "notes": [
+  "length 17.2 s before the end card (target 12 to 20 s)",
+  "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
+  "render_job: lifeless: {\"score\": 46.3, \"still_share\": 0.33, \"longest_still\": 4.3, \"cuts_per_10s\": 0.51, \"held_under_text\": 0.107, \"secs\": 19.7, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}",
+  "estimate: headline: 3 lines: the live path sets three lines at 60 px (estimate)"
+ ],
+ "autofixed": [],
+ "job_sha": "cd0a0f321163ffd7f2e34250305822d3ae6738ed",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 2.13,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": 1.78,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2026-12/pocketpair-buckley-steam-ai-tag-direct-look-1.jpg",
+  "cards/2026-12/pocketpair-buckley-steam-ai-tag-direct-look-2.jpg",
+  "cards/2026-12/pocketpair-buckley-steam-ai-tag-direct-look-3.jpg"
+ ],
+ "person_shown": false,
+ "sound": "bed:rec_calm (an interview Reel over gameplay: our bed)",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "pass",
+   "what": ""
+  }
+ },
+ "job_path": "jobs/done/pocketpair-buckley-steam-ai-tag-direct.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.12,
+  "fetch": 0.08,
+  "shots": 0.32,
+  "checks": 1.12,
+  "render": 2.61,
+  "after": 0.51,
+  "job": 4.63
+ }
+}
