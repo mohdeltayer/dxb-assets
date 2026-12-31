@@ -65,5 +65,31 @@
    "2026-12-22-ai-limit-character-vote"
   ]
  },
- "subject_person": null
+ "subject_person": null,
+ "stations": {
+  "date": {
+   "result": "pass",
+   "at": "2026-12-31T05:25:26Z",
+   "what": "deadline 01 Jan 04:30Z (24 h from the first report, 23 h 04 min left)"
+  },
+  "duplicate": {
+   "result": "pass",
+   "at": "2026-12-31T05:25:26Z",
+   "what": "publer gate (build, server: repository logs and snapshot, 66 posts): 2026-12-31-ai-limit-second-story-dlc-ce-asia: no scheduled or recent post of this story, game and topic"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "pass",
+   "at": "2026-12-31T05:25:26Z",
+   "what": "deadline 01 Jan 04:30Z (24 h from the first report, 23 h 04 min left)",
+   "station": "date"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-31T05:25:26Z",
+   "what": "publer gate (build, server: repository logs and snapshot, 66 posts): 2026-12-31-ai-limit-second-story-dlc-ce-asia: no scheduled or recent post of this story, game and topic",
+   "station": "duplicate"
+  }
+ ]
 }
