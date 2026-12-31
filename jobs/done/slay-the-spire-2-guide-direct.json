@@ -6,8 +6,8 @@
  "skin": "house",
  "cut": false,
  "track": "bed",
- "jingle": "neon",
- "sound": "neon",
+ "jingle": "rec_calm",
+ "sound": "rec_calm",
  "layout": "showcase",
  "showcase_bg": "blur",
  "showcase_fit": "full",
@@ -74,32 +74,32 @@
  "shots": [
   [
    "gp.mp4",
-   8.0,
-   3.0,
+   9.47,
+   1.53,
    0.0
   ],
   [
    "gp.mp4",
    18.0,
-   3.0,
+   4.47,
    0.0
   ],
   [
    "gp.mp4",
    25.5,
    3.5,
-   0.0
+   0.19
   ],
   [
    "gp.mp4",
    33.0,
-   3.0,
+   1.86,
    0.0
   ],
   [
    "gp.mp4",
    36.0,
-   1.5,
+   2.64,
    0.0
   ],
   [
@@ -186,5 +186,46 @@
  "theme": "emerald",
  "certainty": "ours",
  "footage_source": "https://store.steampowered.com/app/2868840/",
- "lane_reason": "server lane fails on sparse-checkout.lock"
+ "lane_reason": "server lane fails on sparse-checkout.lock",
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "stations": {
+  "sound": {
+   "result": "pass",
+   "at": "2026-12-31T04:21:40Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2026-12-31T04:21:40Z"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "pass",
+   "at": "2026-12-31T04:21:40Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2026-12-31T04:21:40Z",
+   "station": "assets"
+  }
+ ],
+ "freshness": {
+  "assets": [
+   {
+    "file": "gp.mp4",
+    "kind": "video",
+    "date": "2026-02-04",
+    "how": "dated url"
+   }
+  ],
+  "latest_release": null,
+  "actions": [],
+  "secs": 0.0
+ }
 }
