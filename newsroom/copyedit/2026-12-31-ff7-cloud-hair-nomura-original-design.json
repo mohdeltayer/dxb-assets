@@ -28,14 +28,51 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-31T19:43:57Z",
+   "by": "ff7-cloud-reader-3",
+   "hash_read": "02ec21fb9dee96a005a2ab6f9c850e91ceb7e68bba87fc1e4415e758a5e2196d",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "line2",
+     "text": "حين تبتعد الكاميرا",
+     "why": "The source says the difficulty was greatest in scenes where Cloud's model is far from the player. The Arabic says the camera moves away, which the source does not say and which suggests a moving camera over pre-rendered backgrounds. It should say that the character appears far away."
+    },
+    {
+     "kind": "meaning",
+     "field": "spoken",
+     "text": "حين تبتعد الكاميرا",
+     "why": "Same as line2: the source speaks of Cloud's model being far from the player, not of the camera moving away."
+    },
+    {
+     "kind": "meaning",
+     "field": "post_instagram",
+     "text": "حين تبتعد عنه الكاميرا",
+     "why": "Same as line2: the source speaks of Cloud's model being far from the player, not of the camera moving away."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-31T19:44:26Z",
+   "by": "ff7-cloud-reader-4",
+   "hash_read": "02ec21fb9dee96a005a2ab6f9c850e91ceb7e68bba87fc1e4415e758a5e2196d",
+   "claims": 10,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
+ "event": "interview",
  "approval": {
-  "id": "ce-ffef7efc51fb",
-  "hash": "ffef7efc51fb27d28351aca0c07f3da0202f98d79c4e09f7d5fdcabc9eaabb97",
-  "at": "2026-12-31T19:31:25Z",
-  "by": "ff7-cloud-reader-2",
-  "round": 3
- },
- "event": "interview"
+  "id": "ce-02ec21fb9dee",
+  "hash": "02ec21fb9dee96a005a2ab6f9c850e91ceb7e68bba87fc1e4415e758a5e2196d",
+  "at": "2026-12-31T19:44:26Z",
+  "by": "ff7-cloud-reader-4",
+  "round": 5
+ }
 }
