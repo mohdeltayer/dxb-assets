@@ -162,22 +162,10 @@
  "lines": [
   [
    0,
-   0,
-   [
-    [
-     "هذه لعبة رعب وبقاء من كابكوم،\nصدرت في فبراير 2026.",
-     {
-      "size": 40
-     }
-    ]
-   ]
-  ],
-  [
-   1,
    1,
    [
     [
-     "تلعب فيها بشخصية Grace Ashcroft،\nوهي محللة في مكتب التحقيقات الفيدرالي.",
+     "هذه لعبة رعب وبقاء من كابكوم، صدرت\nفي فبراير 2026. تلعب فيها بشخصية Grace Ashcroft،\nوهي محللة في مكتب التحقيقات الفيدرالي.",
      {
       "size": 40
      }
@@ -186,22 +174,10 @@
   ],
   [
    2,
-   3,
-   [
-    [
-     "وتلعب كذلك بشخصية Leon S. Kennedy\nفي أجزاء يغلب عليها القتال.",
-     {
-      "size": 40
-     }
-    ]
-   ]
-  ],
-  [
-   4,
    5,
    [
     [
-     "ويمكنك التبديل بين المنظور الأول والثالث.\nوتدعم اللعبة العربية من دون دبلجة.",
+     "وتلعب كذلك بشخصية Leon S. Kennedy في أجزاء\nيغلب عليها القتال. ويمكنك التبديل بين المنظور\nالأول والثالث. وتدعم اللعبة العربية من دون دبلجة.",
      {
       "size": 40
      }
@@ -352,5 +328,24 @@
  "angle": {
   "why_now": "دليل للعبة كبيرة صدرت في 2026",
   "what_it_means_here": "تدعم العربية من دون دبلجة"
- }
+ },
+ "text_fit": {
+  "fitted": true,
+  "result": "fixed"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fixed",
+   "at": "2026-12-31T21:32:17Z",
+   "what": "lines 1-4: reading time: two whole clauses share one line; lines 1-4: reading time: a line is still short of its shots; the render lengthens the shot under it"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fixed",
+   "at": "2026-12-31T21:32:17Z",
+   "what": "lines 1-4: reading time: two whole clauses share one line; lines 1-4: reading time: a line is still short of its shots; the render lengthens the shot under it",
+   "station": "text_fit"
+  }
+ ]
 }
