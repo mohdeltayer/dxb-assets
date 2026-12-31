@@ -1,0 +1,22 @@
+{
+ "job": "ff7-cloud-hair-nomura-direct",
+ "at": "2026-12-31T19:25:22Z",
+ "run": "53024642937",
+ "verdict": "fail",
+ "findings": [
+  {
+   "check": "render",
+   "detail": "text check: 1 problem"
+  },
+  {
+   "where": "cover hook",
+   "rule": "hook_names_subject",
+   "text": "",
+   "fix": "",
+   "detail": "cover hook: names no subject; every cover hook carries the game's or the person's name (FINAL FANTASY VII, FINAL FANTASY VII, FINAL FANTASY VII); rewrite hook «لماذا صار شعر Cloud أشقر\nفي FINAL FANTASY VII؟»",
+   "check": "text"
+  }
+ ],
+ "quick_only": false,
+ "reason": "text check: 1 problem; cover hook: names no subject; every cover hook carries the game's or the person's name (FINAL FANTASY VII, FINAL FANTASY VII, FINAL FANTASY VII); rewrite hook «لماذا صار شعر Cloud أشقر\nفي FINAL FANTASY VII؟»"
+}
