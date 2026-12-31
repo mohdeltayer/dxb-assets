@@ -146,6 +146,17 @@ jobs:
           [ "${{ github.event_name }}" = "workflow_dispatch" ] || { echo "event not allowed"; exit 1; }
           printf '%s' "$JOB_INPUT" | grep -Eq '^(jobs/live/)?[A-Za-z0-9][A-Za-z0-9._-]*$' || { echo "job must be a name or jobs/live/<name>.json"; exit 1; }
 
+      # A run cancelled during its checkout leaves this lock behind, and every later render then stops at the checkout
+      # (30 to 31 Dec 2026). A runner takes one job at a time in its own folder, so a lock found here is always a leftover.
+      - name: Clear a leftover git lock
+        run: |
+          lock="$GITHUB_WORKSPACE/.git/info/sparse-checkout.lock"
+          if [ -f "$lock" ]; then
+            echo "leftover lock from $(date -u -r "$lock" +%FT%TZ): removed"; rm -f -- "$lock"
+          else
+            echo "no leftover lock"
+          fi
+
       - uses: actions/checkout@v5
         with:
           fetch-depth: 1
