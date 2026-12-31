@@ -22532,8 +22532,20 @@
  },
  "2026-12-31-melty-blood-twi-lumina-satsuki-battle-trailer": {
   "commission": "quick",
-  "since": "2026-12-31T15:10:00Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-31T21:00:00+04:00",
+    "state": "scheduled"
+   },
+   "story": {
+    "slot": "2026-12-31T21:00:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "story scheduled for 2026-12-31T21:00:00+04:00",
+  "since": "2026-12-31T16:45:48Z",
+  "slot": "2026-12-31T21:00:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-31-metroid-ravenous-direct-jan-7-guide": {
   "forms": {
@@ -22559,7 +22571,8 @@
   "forms": {
    "quick": {
     "slot": "2026-12-31T20:25:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "reel": {
     "slot": "2026-12-31T17:30:00Z",
@@ -22567,13 +22580,29 @@
    },
    "story": {
     "slot": "2026-12-31T20:25:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-31T17:30:00Z",
-  "since": "2026-12-31T16:38:21Z",
+  "note": "quick live 2026-12-31T16:25:12Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "story",
+    "published_at": "2026-12-31T16:25:09Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "quick",
+    "published_at": "2026-12-31T16:25:12Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-31T16:25:09Z",
+  "quick_at": "2026-12-31T16:25:12Z",
+  "since": "2026-12-31T16:25:12Z",
   "slot": "2026-12-31T17:30:00Z",
-  "state": "scheduled"
+  "state": "quick_out",
+  "story_at": "2026-12-31T16:25:09Z"
  },
  "2026-12-31-pocketpair-buckley-steam-ai-games-gatekeeping": {
   "commission": "reel",
@@ -22689,8 +22718,20 @@
  },
  "2026-12-31-sony-lawsuit-us-government-tariff-refund": {
   "commission": "quick",
-  "since": "2026-12-31T16:10:17Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2026-12-31T21:25:00+04:00",
+    "state": "scheduled"
+   },
+   "story": {
+    "slot": "2026-12-31T21:25:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "story scheduled for 2026-12-31T21:25:00+04:00",
+  "since": "2026-12-31T16:45:48Z",
+  "slot": "2026-12-31T21:25:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-31-terminull-brigade-shutdown-march-2027": {
   "forms": {
