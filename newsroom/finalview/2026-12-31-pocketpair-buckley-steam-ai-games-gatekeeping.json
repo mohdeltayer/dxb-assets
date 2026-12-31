@@ -1,0 +1,38 @@
+{
+ "story": "2026-12-31-pocketpair-buckley-steam-ai-games-gatekeeping",
+ "state": "sent_back",
+ "rounds": [
+  {
+   "at": "2026-12-31T07:37:53Z",
+   "by": "aedafaae59bbb015b",
+   "file": "../dl/pocketpair-buckley-steam-ai-tag-direct-reel-v1.mp4",
+   "sha": "160a9f01e264e974490655859018b0fdda2d12e2760e973d004b28e289cc5636",
+   "cap_hash": "259f10d487bc37fda00c1cedfa2ee72339f931aa9a4f94f31354379133a5dad7",
+   "believes": [
+    "جون باكلي، مسؤول في Pocketpair مطور Palworld، قال في حوار مع GamesRadar إن Steam لا ينبغي أن يمنع ألعاب الذكاء الاصطناعي.",
+    "يتوقع باكلي وصول وسم للذكاء الاصطناعي إلى Steam خلال أسابيع يتيح للاعب تجاهل هذه الألعاب، وهو توقع منه لا إعلان.",
+    "العنوان العلوي نفسه غير مفهوم: يبدو أن «لعبة Palworld» تعارض مسؤولاً، وينتهي بكلمة «منع» دون ما يُمنع."
+   ],
+   "faults": [
+    {
+     "kind": "broken",
+     "severity": "blocking",
+     "where": "frame 3.0s-18.0s",
+     "text": "لعبة Palworld يعارض / مسؤول في Pocketpair منع",
+     "why": "The persistent headline is scrambled and cut off: it reads as 'Palworld game opposes an official at Pocketpair ban' and ends on «منع» with no object. It stays on screen through every frame after the cover. It should read something like «مسؤول في Pocketpair مطور لعبة Palworld يعارض منع ألعاب الذكاء الاصطناعي», shown complete.",
+     "owner": "final"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "cover",
+     "severity": "minor",
+     "where": "cover",
+     "text": "ويرفض أن يمنعها Steam",
+     "why": "The second cover line is faint grey over busy art in the 0.4s frame and harder to read (may be a fade-in)."
+    }
+   ],
+   "result": "sent_back"
+  }
+ ]
+}
