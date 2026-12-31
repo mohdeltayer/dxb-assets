@@ -1,0 +1,67 @@
+{
+ "story": "2026-12-31-baldurs-gate-3-winter-sale-116k-alinea.quick",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-31T21:12:12Z",
+   "by": "viewer-1",
+   "file": "cards/quick/2026-12/2026-12-31-baldurs-gate-3-winter-sale-116k-alinea.jpg",
+   "sha": "5037c8406b5e09d7f6e3f6ca9fb83190c545af72dd42c20b1e997e38cd35f62d",
+   "cap_hash": "8efe98e3531fb35eeb804d3d0965b8bd36342f4d3f577cb97b202a9cbd63822c",
+   "believes": [
+    "لعبة Baldur's Gate 3 باعت نحو 116 ألف نسخة على Steam بين 22 و28 ديسمبر بإجمالي يقارب 3.6 مليون دولار، وهي تقديرات من Alinea Analytics",
+    "اللعبة بخصم 35% منذ 18 ديسمبر",
+    "من الصورة وحدها: أن مصدر الخبر هو Larian Studios"
+   ],
+   "faults": [
+    {
+     "kind": "attribution",
+     "severity": "blocking",
+     "where": "cover",
+     "text": "المصدر: لاريان ستوديوز (Larian Studios)",
+     "why": "The figures come from Alinea Analytics and the source never mentions Larian. The footer says 'source', not 'image credit', so a viewer may take these as Larian's own numbers, against the post's 'estimates, not official'. It should name Alinea Analytics, or mark Larian as the image credit only.",
+     "owner": "copy_edit"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "x",
+     "text": "وكانت اللعبة بخصم 35% منذ 18 ديسمبر",
+     "why": "A player cannot tell whether the discount is still available; the source gives no end date."
+    },
+    {
+     "kind": "cover",
+     "severity": "minor",
+     "where": "cover",
+     "text": "صورة بلا اسم اللعبة أو عنوان",
+     "why": "The picture alone does not say which game or what the news is; a stranger needs the post text."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-31T21:13:29Z",
+   "by": "viewer-2",
+   "file": "cards/quick/2026-12/2026-12-31-baldurs-gate-3-winter-sale-116k-alinea.jpg",
+   "sha": "e22c881c42a27caf62294969d569297444632b1ea5df6da1287166febb41500c",
+   "cap_hash": "8efe98e3531fb35eeb804d3d0965b8bd36342f4d3f577cb97b202a9cbd63822c",
+   "believes": [
+    "According to Alinea Analytics estimates (not official figures), Baldur's Gate 3 sold about 116K copies on Steam from 22 to 28 December, grossing about $3.6M.",
+    "The game had been discounted 35% since 18 December."
+   ],
+   "faults": [],
+   "notes": [],
+   "result": "approved"
+  }
+ ],
+ "approval": {
+  "id": "fv-e22c881c42-8efe98",
+  "sha": "e22c881c42a27caf62294969d569297444632b1ea5df6da1287166febb41500c",
+  "cap_hash": "8efe98e3531fb35eeb804d3d0965b8bd36342f4d3f577cb97b202a9cbd63822c",
+  "file": "cards/quick/2026-12/2026-12-31-baldurs-gate-3-winter-sale-116k-alinea.jpg",
+  "at": "2026-12-31T21:13:29Z",
+  "by": "viewer-2"
+ }
+}
