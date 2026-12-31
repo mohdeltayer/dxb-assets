@@ -135,7 +135,7 @@
   ],
   [
    "ff7c2-3.mp4",
-   1.85,
+   2.0,
    3.0,
    [
     [
@@ -146,7 +146,7 @@
   ],
   [
    "ff7c2-4.mp4",
-   3.0,
+   3.2,
    3.8,
    [
     [
@@ -282,15 +282,16 @@
   "Final Fantasy VII",
   "FF7"
  ],
- "out": "cards/2026-12/ff7-cloud-hair-nomura-direct-r2-reel-v3.mp4",
+ "out": "cards/2026-12/ff7-cloud-hair-nomura-direct-r2-reel-v4.mp4",
  "rerender": {
-  "reason": "broken render: shots stretched past the clip lengths, body cut to 4 s",
-  "note": "fresh job with longer clips; old job left as is"
+  "reason": "black frames in the body: shot 3 ran into the clip fade, shot 4 opened before the bright stretch",
+  "note": "shot 3 now 0.75 to 3.75 s, shot 4 now 3.2 to 7.0 s; text unchanged"
  },
  "pace_ok": true,
  "story_blocks": true,
  "jingle": "rec_calm",
  "sound": "rec_calm",
+ "distinct_pictures": 0,
  "sound_station": [
   {
    "result": "pass",
@@ -300,26 +301,25 @@
  "stations": {
   "sound": {
    "result": "pass",
-   "at": "2026-12-31T20:19:26Z"
+   "at": "2026-12-31T21:21:18Z"
   },
   "assets": {
    "result": "pass",
-   "at": "2026-12-31T20:19:26Z"
+   "at": "2026-12-31T21:21:18Z"
   }
  },
  "stations_log": [
   {
    "result": "pass",
-   "at": "2026-12-31T20:19:26Z",
+   "at": "2026-12-31T21:21:18Z",
    "station": "sound"
   },
   {
    "result": "pass",
-   "at": "2026-12-31T20:19:26Z",
+   "at": "2026-12-31T21:21:18Z",
    "station": "assets"
   }
  ],
- "distinct_pictures": 0,
  "freshness": {
   "assets": [
    {
@@ -367,6 +367,6 @@
   ],
   "latest_release": null,
   "actions": [],
-  "secs": 1.2
+  "secs": 0.5
  }
 }
