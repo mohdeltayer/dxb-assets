@@ -22319,8 +22319,16 @@
  },
  "2026-12-31-baldurs-gate-3-winter-sale-116k-alinea": {
   "commission": "reel",
-  "since": "2026-12-31T21:10:17Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2027-01-01T01:50:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2027-01-01T01:50:00+04:00 (was: building)",
+  "since": "2026-12-31T21:42:32Z",
+  "slot": "2027-01-01T01:50:00+04:00",
+  "state": "scheduled"
  },
  "2026-12-31-dave-the-diver-godzilla-ichiban-packs-last-day": {
   "commission": "quick",
@@ -22743,13 +22751,23 @@
   "forms": {
    "quick": {
     "slot": "2027-01-01T00:25:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2027-01-01T00:25:00+04:00 (was: building)",
-  "since": "2026-12-31T19:15:18Z",
+  "note": "quick live 2026-12-31T20:25:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-31T20:25:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-31T20:25:00Z",
+  "quick_at": "2026-12-31T20:25:00Z",
+  "since": "2026-12-31T20:25:00Z",
   "slot": "2027-01-01T00:25:00+04:00",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-31-palworld-buckley-steam-ai-games-gatekeeping": {
   "commission": "quick",
@@ -22974,17 +22992,27 @@
   "forms": {
    "quick": {
     "slot": "2027-01-01T00:45:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "reel": {
     "slot": "2026-12-31T22:15:00Z",
     "state": "scheduled"
    }
   },
-  "note": "reel scheduled for 2026-12-31T22:15:00Z",
-  "since": "2026-12-31T20:46:20Z",
+  "note": "quick live 2026-12-31T20:45:00Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-31T20:45:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-31T20:45:00Z",
+  "quick_at": "2026-12-31T20:45:00Z",
+  "since": "2026-12-31T20:45:00Z",
   "slot": "2026-12-31T22:15:00Z",
-  "state": "scheduled"
+  "state": "quick_out"
  },
  "2026-12-31-type-moon-new-years-eve-special-2026": {
   "commission": "quick",
