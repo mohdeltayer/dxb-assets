@@ -22367,14 +22367,15 @@
    },
    "reel": {
     "slot": "2026-12-31T16:30:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "state": "published",
     "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-31T16:30:00Z (was: quick_out)",
+  "note": "reel live 2026-12-31T16:31:00Z (was: scheduled)",
   "published": [
    {
     "kind": "story",
@@ -22385,13 +22386,18 @@
     "kind": "quick",
     "published_at": "2026-12-31T14:50:10Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-31T16:38:44Z"
    }
   ],
   "published_at": "2026-12-31T14:50:08Z",
   "quick_at": "2026-12-31T14:50:10Z",
-  "since": "2026-12-31T16:00:05Z",
+  "reel_at": "2026-12-31T16:38:44Z",
+  "since": "2026-12-31T16:31:00Z",
   "slot": "2026-12-31T16:30:00Z",
-  "state": "scheduled",
+  "state": "published",
   "story_at": "2026-12-31T14:50:08Z"
  },
  "2026-12-31-egypt-ntra-gta-vi-no-action-yet": {
@@ -22417,12 +22423,12 @@
    },
    {
     "kind": "reel",
-    "published_at": "2026-12-31T16:00:05Z"
+    "published_at": "2026-12-31T16:38:44Z"
    }
   ],
   "published_at": "2026-12-31T14:09:31Z",
   "quick_at": "2026-12-31T14:09:31Z",
-  "reel_at": "2026-12-31T16:00:05Z",
+  "reel_at": "2026-12-31T16:38:44Z",
   "since": "2026-12-31T15:25:00Z",
   "slot": "2026-12-31T15:05:00Z",
   "state": "published"
