@@ -1,6 +1,6 @@
 {
  "story": "2026-12-31-slitterhead-switch-2-taiwan-rating",
- "state": "sent_back",
+ "state": "approved",
  "rounds": [
   {
    "at": "2026-12-31T03:11:16Z",
@@ -41,7 +41,23 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-31T03:12:16Z",
+   "by": "helper-a2",
+   "hash_read": "0759a5a45324bb690bf7a2aa84731d433aa4d2788204db393095c01e049d278c",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
- "event": "other"
+ "event": "other",
+ "approval": {
+  "id": "ce-0759a5a45324",
+  "hash": "0759a5a45324bb690bf7a2aa84731d433aa4d2788204db393095c01e049d278c",
+  "at": "2026-12-31T03:12:16Z",
+  "by": "helper-a2",
+  "round": 2
+ }
 }
