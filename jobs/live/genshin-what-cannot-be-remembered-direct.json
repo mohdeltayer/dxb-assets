@@ -181,5 +181,24 @@
  "rerender": {
   "reason": "broken_video",
   "note": "v1 was trimmed to 4 s by the long-shot crop rule and cut the headline; frame_ok waives the trim for the uncut trailer"
- }
+ },
+ "text_fit": {
+  "fitted": true,
+  "result": "fallback"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fallback",
+   "at": "2026-12-31T11:41:18Z",
+   "what": "fallback: the fit left a line empty; the lines kept as written"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fallback",
+   "at": "2026-12-31T11:41:18Z",
+   "what": "fallback: the fit left a line empty; the lines kept as written",
+   "station": "text_fit"
+  }
+ ]
 }
