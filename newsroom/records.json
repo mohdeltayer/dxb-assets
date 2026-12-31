@@ -22428,13 +22428,22 @@
   "forms": {
    "reel": {
     "slot": "2026-12-31T19:40:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-31T19:40:00Z (was: building)",
-  "since": "2026-12-31T19:16:19Z",
+  "note": "reel live 2026-12-31T19:41:03Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2026-12-31T19:45:07Z"
+   }
+  ],
+  "published_at": "2026-12-31T19:45:07Z",
+  "reel_at": "2026-12-31T19:45:07Z",
+  "since": "2026-12-31T19:41:03Z",
   "slot": "2026-12-31T19:40:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2026-12-31-egypt-ntra-gta-vi-no-action-yet": {
   "commission": "reel",
