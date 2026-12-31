@@ -1,0 +1,39 @@
+{
+ "story": "2027-01-01-ace-combat-8-kono-three-basic-concepts",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2026-12-31T22:13:42Z",
+   "by": "sonnet-helper-ace",
+   "hash_read": "42f05263d1e2aab57d1780247b20a4bcb6e5db559be2bbe2a9e2980403354a00",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "repeat",
+     "field": "spoken",
+     "text": "يقول كازوتوكي كونو، مخرج ACE COMBAT 8، إن السلسلة تقوم على متعة التحليق وهزيمة طياري العدو البارعين وتجربة البطولة.",
+     "why": "the first line repeats the headline (تقوم سلسلة ACE COMBAT): it gives the next fact (who said it, what changes, what is not confirmed)"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-31T22:14:33Z",
+   "by": "sonnet-helper-ace-2",
+   "hash_read": "765ab127780ccb57ce734a5e24f02d5d6e8cf2ec0b018e158fb768449bf5df83",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "interview",
+ "approval": {
+  "id": "ce-765ab127780c",
+  "hash": "765ab127780ccb57ce734a5e24f02d5d6e8cf2ec0b018e158fb768449bf5df83",
+  "at": "2026-12-31T22:14:33Z",
+  "by": "sonnet-helper-ace-2",
+  "round": 2
+ }
+}
