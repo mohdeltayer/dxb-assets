@@ -171,22 +171,10 @@
   ],
   [
    2,
-   3,
-   [
-    [
-     "وكان تمييزه صعبًا على الشاشة،\nولا سيما حين تبتعد الكاميرا\nأمام الخلفيات المعدة مسبقًا.",
-     {
-      "size": 40
-     }
-    ]
-   ]
-  ],
-  [
-   4,
    4,
    [
     [
-     "ولذلك أعطاه نومورا شعرًا\nأشقر لامعًا ومدببًا.",
+     "وكان تمييزه صعبًا على الشاشة، ولا سيما حين\nتبتعد الكاميرا أمام الخلفيات المعدة مسبقًا.\nولذلك أعطاه نومورا شعرًا أشقر لامعًا ومدببًا.",
      {
       "size": 40
      }
@@ -221,8 +209,7 @@
    0
   ]
  ],
- "hook": "كان شعر Cloud\nأسود في البداية",
- "hook_short": "كان شعر Cloud\nأسود في البداية",
+ "hook": "لماذا صار شعر Cloud أشقر\nفي FINAL FANTASY VII؟",
  "hook_first": {
   "block": "كان شعر Cloud\nأسود في البداية",
   "line": "يروي Nomura سبب تغييره"
@@ -260,5 +247,24 @@
  "game_aliases": [
   "FINAL FANTASY VII",
   "Final Fantasy VII"
+ ],
+ "text_fit": {
+  "fitted": true,
+  "result": "fixed"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fixed",
+   "at": "2026-12-31T19:23:51Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it; cover hook: no complete short form; the plain headline is the hook"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fixed",
+   "at": "2026-12-31T19:23:51Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it; cover hook: no complete short form; the plain headline is the hook",
+   "station": "text_fit"
+  }
  ]
 }
