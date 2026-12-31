@@ -1,6 +1,6 @@
 {
  "story": "2026-12-31-ff7-cloud-hair-nomura-original-design",
- "state": "sent_back",
+ "state": "held",
  "rounds": [
   {
    "at": "2026-12-31T20:43:09Z",
@@ -57,6 +57,49 @@
    ],
    "notes": [],
    "result": "sent_back"
+  },
+  {
+   "at": "2026-12-31T21:36:35Z",
+   "by": "ff7-viewer-v5",
+   "file": "cards/2026-12/ff7-cloud-hair-nomura-direct-r2-reel-v5.mp4",
+   "sha": "b182c2142ead28fdd32cdbfdd1d74037ed31f915c61353543bad6e402a8523dd",
+   "cap_hash": "da53f2e3fcac884632712d009c7dc443f3f3ab211ba4dc827170c929336ea11d",
+   "believes": [
+    "Tetsuya Nomura said in an interview that Cloud's first design for the original FINAL FANTASY VII had slicked-back black hair.",
+    "Cloud was hard to pick out on screen against the pre-rendered backgrounds, especially when far away, so Nomura gave him bright blond spiky hair.",
+    "The report comes from Game Informer, and the footage is from Square Enix's original game."
+   ],
+   "faults": [
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 15.5s",
+     "text": "The video window is almost black, apparently caught during a fade.",
+     "why": "The picture is barely visible at this moment. The headline and subtitle stay readable.",
+     "owner": "assets"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 10.5s",
+     "text": "Braver attack shot: Cloud is an all-dark silhouette under the line about the first design.",
+     "why": "A quick viewer might take the dark head for the black-haired version. The whole body is in shadow and blond Cloud appears in the surrounding shots, so it does not really mislead."
+    },
+    {
+     "kind": "caption",
+     "severity": "minor",
+     "where": "x",
+     "text": "حين تبتعد عنه الكاميرا (Threads uses the same wording)",
+     "why": "The Reel says «بعيدًا عن اللاعب» and the captions say the camera moves away. The meaning is the same: the model is seen from far off."
+    }
+   ],
+   "result": "held"
   }
- ]
+ ],
+ "held": {
+  "at": "2026-12-31T21:36:35Z",
+  "reason": "footage (assets): The video window is almost black, apparently caught during a fade."
+ }
 }
