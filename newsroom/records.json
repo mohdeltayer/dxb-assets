@@ -21091,7 +21091,8 @@
    },
    "reel": {
     "slot": "2026-12-31T00:45:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
   "note": "quick live 2026-12-30T18:20:16Z (was: scheduled)",
@@ -21100,10 +21101,15 @@
     "kind": "quick",
     "published_at": "2026-12-30T18:20:16Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-31T00:46:01Z"
    }
   ],
   "published_at": "2026-12-30T18:20:16Z",
   "quick_at": "2026-12-30T18:20:16Z",
+  "reel_at": "2026-12-31T00:46:01Z",
   "since": "2026-12-30T18:20:16Z",
   "slot": "2026-12-30T22:20:00+04:00",
   "state": "published"
@@ -21661,12 +21667,16 @@
   "state": "published"
  },
  "2026-12-30-postal-iii-delisted-steam-akella": {
-  "commission": "quick",
+  "commission": "reel",
   "forms": {
    "quick": {
     "slot": "2026-12-30T17:25:00+04:00",
     "state": "published",
     "via": "buffer"
+   },
+   "reel": {
+    "slot": "2026-12-31T02:45:00Z",
+    "state": "scheduled"
    }
   },
   "note": "quick live 2026-12-30T13:25:13Z (was: scheduled)",
@@ -22185,7 +22195,7 @@
     "state": "scheduled"
    }
   },
-  "note": "quick live 2026-12-30T23:30:00Z; Reel owed (was: scheduled)",
+  "note": "reel scheduled for 2026-12-31T01:45:00Z (was: quick_out)",
   "published": [
    {
     "kind": "quick",
@@ -22195,9 +22205,9 @@
   ],
   "published_at": "2026-12-30T23:30:00Z",
   "quick_at": "2026-12-30T23:30:00Z",
-  "since": "2026-12-30T23:30:00Z",
+  "since": "2026-12-31T00:44:31Z",
   "slot": "2026-12-31T01:45:00Z",
-  "state": "quick_out"
+  "state": "scheduled"
  },
  "2026-12-31-undertale-toby-fox-asgore-early-animation": {
   "commission": "reel",
