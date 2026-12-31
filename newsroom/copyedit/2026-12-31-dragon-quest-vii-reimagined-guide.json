@@ -47,14 +47,51 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-31T19:02:05Z",
+   "by": "sonnet-reader-4",
+   "hash_read": "bfc7616f680d9e9f5f8b295941006dc15173414541c08127d370d0ca7bf9efab",
+   "claims": 10,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "unsupported",
+     "field": "line3",
+     "text": "ويمكن لكل شخصية\nأن تجمع بين مهنتين",
+     "why": "المصدر يصف آلية Moonlighting وأن تعيين مهنتين معًا يمنح قدرات الاثنتين، ولا يقول إن كل شخصية تستطيع ذلك."
+    },
+    {
+     "kind": "unsupported",
+     "field": "spoken",
+     "text": "ويمكن لكل شخصية أن تجمع بين مهنتين",
+     "why": "التعميم على كل الشخصيات غير وارد في المصدر."
+    },
+    {
+     "kind": "unsupported",
+     "field": "post_instagram",
+     "text": "ويمكن لكل شخصية أن تجمع بين مهنتين",
+     "why": "التعميم على كل الشخصيات غير وارد في المصدر."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-31T19:02:47Z",
+   "by": "sonnet-reader-5",
+   "hash_read": "d0bb05e99bbb96ac9030d0934e0a8c1dd48e8af51312baad2245053df1e692eb",
+   "claims": 10,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
  "event": "other",
  "approval": {
-  "id": "ce-59cce20ca59e",
-  "hash": "59cce20ca59ed9eab41187a1e085b4191a3848c4d36af6042d82253498d76336",
-  "at": "2026-12-31T18:48:34Z",
-  "by": "sonnet-reader-3",
-  "round": 3
+  "id": "ce-d0bb05e99bbb",
+  "hash": "d0bb05e99bbb96ac9030d0934e0a8c1dd48e8af51312baad2245053df1e692eb",
+  "at": "2026-12-31T19:02:47Z",
+  "by": "sonnet-reader-5",
+  "round": 5
  }
 }
