@@ -1,6 +1,6 @@
 {
  "story": "2026-12-31-slay-the-spire-2-guide",
- "state": "approved",
+ "state": "sent_back",
  "rounds": [
   {
    "at": "2026-12-31T05:30:06Z",
@@ -26,14 +26,31 @@
     }
    ],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-31T06:33:38Z",
+   "by": "a202e10d203044f8d",
+   "file": "cards/2026-12/slay-the-spire-2-guide-direct-reel-v6.mp4",
+   "sha": "6faf3bb6a3a0c7cac80404d8b3ae40006ce1423b0cc22c9e2a9c325f287ec15a",
+   "cap_hash": "33e0ff2325058ea4492d69c98b611316f131c3eea2b36cc8b04f778b89a38896",
+   "believes": [
+    "Slay the Spire 2 is a deck-building card game from Mega Crit, released in early access on 5 March 2026",
+    "Players climb the Spire as one of five characters, build a deck, and no two runs are the same",
+    "It can be played solo or in co-op with up to 4 players",
+    "This is the outlet's own guide, sourced from Steam, using footage from the game's official trailer"
+   ],
+   "faults": [
+    {
+     "kind": "graphic",
+     "severity": "blocking",
+     "where": "frame 15.5s",
+     "text": "Large red blood-like splatter with droplets at the lower left of the 'TAKE EVERY CARD' trailer shot",
+     "why": "It reads as a blood splatter and is clearly visible; any blood or red splatter must be marked. Cut or replace this shot.",
+     "owner": "assets"
+    }
+   ],
+   "notes": [],
+   "result": "sent_back"
   }
- ],
- "approval": {
-  "id": "fv-8764d39b48-33e0ff",
-  "sha": "8764d39b48348247ea5ebc1d5ed0251f5719d78324370a474969b665ebf72a3e",
-  "cap_hash": "33e0ff2325058ea4492d69c98b611316f131c3eea2b36cc8b04f778b89a38896",
-  "file": "/tmp/claude-0/-home-user-dxb-queue/d3412d38-2c3e-52f8-9cd1-9e514390c747/scratchpad/v4.mp4",
-  "at": "2026-12-31T05:30:06Z",
-  "by": "a6e62cb73db7e8696"
- }
+ ]
 }

@@ -22207,7 +22207,8 @@
    },
    "reel": {
     "slot": "2026-12-31T06:15:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": "2026-12-31T09:30:00+04:00",
@@ -22215,7 +22216,7 @@
     "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2026-12-31T06:15:00Z",
+  "note": "reel live 2026-12-31T06:15:00Z (was: quick_out)",
   "published": [
    {
     "kind": "quick",
@@ -22226,13 +22227,18 @@
     "kind": "story",
     "published_at": "2026-12-31T05:30:21Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-31T06:22:26Z"
    }
   ],
   "published_at": "2026-12-31T05:30:00Z",
   "quick_at": "2026-12-31T05:30:00Z",
-  "since": "2026-12-31T06:19:20Z",
+  "reel_at": "2026-12-31T06:22:26Z",
+  "since": "2026-12-31T06:15:00Z",
   "slot": "2026-12-31T06:15:00Z",
-  "state": "quick_out",
+  "state": "published",
   "story_at": "2026-12-31T05:30:21Z"
  },
  "2026-12-31-dawnwalker-saga-saves-choices-tomaszkiewicz": {
