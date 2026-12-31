@@ -472353,5 +472353,217 @@
   "sound": "bed:rec_calm (the trailer is cut into short pieces: our bed)",
   "footage": true,
   "upload_secs": 3.0
+ },
+ {
+  "name": "thick-as-thieves-open-source-direct-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2026-12-31T20:34Z",
+  "stages": {
+   "checks": 5.9,
+   "montage": 23.2,
+   "text": 37.2,
+   "audio": 0.6,
+   "outro": 20.5
+  },
+  "total": 87.4,
+  "lane": "selfhosted",
+  "queued_at": "2026-12-31T20:32Z",
+  "finished_at": "2026-12-31T20:34Z",
+  "render_min": 1.46,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "tat-1.mp4",
+    "start": 5.8,
+    "width": 1280,
+    "height": 720,
+    "fps": 60.0,
+    "mbps": 2.24,
+    "rows": 720,
+    "zoom": 0.84,
+    "zoom_fill": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 1,
+    "file": "tat-1.mp4",
+    "start": 0.57,
+    "width": 1280,
+    "height": 720,
+    "fps": 60.0,
+    "mbps": 2.24,
+    "rows": 720,
+    "zoom": 0.84,
+    "zoom_fill": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 2,
+    "file": "tat-2.mp4",
+    "start": 4.58,
+    "width": 1280,
+    "height": 720,
+    "fps": 60.0,
+    "mbps": 2.95,
+    "rows": 720,
+    "zoom": 0.84,
+    "zoom_fill": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 3,
+    "file": "tat-3.mp4",
+    "start": 0.1,
+    "width": 1280,
+    "height": 720,
+    "fps": 60.0,
+    "mbps": 2.36,
+    "rows": 720,
+    "zoom": 0.84,
+    "zoom_fill": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 4,
+    "file": "tat-4.mp4",
+    "start": 0.2,
+    "width": 1280,
+    "height": 720,
+    "fps": 60.0,
+    "mbps": 2.98,
+    "rows": 720,
+    "zoom": 0.84,
+    "zoom_fill": 2.67,
+    "lowbit": true
+   },
+   {
+    "shot": 5,
+    "file": "tat-5.mp4",
+    "start": 3.0,
+    "width": 1280,
+    "height": 720,
+    "fps": 60.0,
+    "mbps": 3.05,
+    "rows": 720,
+    "zoom": 0.84,
+    "zoom_fill": 2.67,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 720,
+   "max_zoom": 0.84,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 2.67,
+   "lowbit_shots": 5
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "hook-first (key art (Steam hero): art-83dcc8962146.jpg)",
+  "cover_rung": "hook-first: official art",
+  "cover_art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3341000/6e057eeb9716d9b6c58bac80b79b5ead4e5a016a/library_hero_2x.jpg?t=1797417527",
+  "cover_rule4": "hook-first checks: whole face",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -19.58,
+   "input_tp": -5.25,
+   "gain_db": 4.25,
+   "target": -14.0,
+   "card_untouched_from": 26.733,
+   "result": "fixed",
+   "what": "body -19.6 LUFS, -5.2 dBTP: one gain of +4.25 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 21.3,
+   "still_share": 0.169,
+   "longest_still": 1.8,
+   "cuts_per_10s": 1.5,
+   "held_under_text": 0.011,
+   "secs": 26.6,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 4.2,
+   "shots": 40.2,
+   "checks": 107.5,
+   "render": 170.6,
+   "after": 29.4
+  },
+  "softgate": {
+   "warnings": 8,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 0,
+     "step": "frames",
+     "why": "kept: soft or blurred (3.1); too dark"
+    },
+    {
+     "kind": "picture",
+     "slot": 1,
+     "step": "frames",
+     "why": "moved to tat-1.mp4 at 0.57 s (too dark)"
+    },
+    {
+     "kind": "picture",
+     "slot": 2,
+     "step": "frames",
+     "why": "kept: soft or blurred (1.9); too dark"
+    },
+    {
+     "kind": "picture",
+     "slot": 3,
+     "step": "frames",
+     "why": "kept: too dark"
+    },
+    {
+     "kind": "picture",
+     "slot": 4,
+     "step": "frames",
+     "why": "kept: too dark"
+    },
+    {
+     "kind": "picture",
+     "slot": 5,
+     "step": "frames",
+     "why": "kept: too dark"
+    },
+    {
+     "kind": "hook",
+     "slot": 0,
+     "step": "c",
+     "why": "no official still or key art with motion listed for this game; next step"
+    },
+    {
+     "kind": "hook",
+     "slot": 0,
+     "step": "none",
+     "why": "no step passed (cover at 5.8 s is 9 bits from dead-island-2-switch-2-rating-direct's cover (under 12)); the hook stays"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 352,
+  "queue_wait_secs": 2,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1007,
+  "peak_mem_mb": 2199,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 67635,
+  "peak_disk_mb": 69124,
+  "min_disk_free_mb": 176982,
+  "setup_min": 0.12,
+  "story": "thick-as-thieves-open-source-direct",
+  "job_sha": "134f44e856ed7674d6e64cb507d17c171fb67788",
+  "dispatches": 1,
+  "sound": "bed:rec_hard_rock (the trailer is cut into short pieces: our bed)",
+  "footage": true
  }
 ]

@@ -1,0 +1,566 @@
+{
+ "name": "thick-as-thieves-open-source-direct",
+ "out": "cards/2027-01/thick-as-thieves-open-source-direct-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "frames",
+   "detail": "shot 0: tat-1.mp4 at 5.8 s: soft or blurred (3.1); too dark; no clean moment among 4 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 2: tat-2.mp4 at 4.58 s: soft or blurred (1.9); too dark; no clean moment among 2 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 3: tat-3.mp4 at 0.1 s: too dark; no clean moment among 2 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 4: tat-4.mp4 at 0.2 s: too dark; no clean moment among 2 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 5: tat-5.mp4 at 3.0 s: too dark; no clean moment among 2 candidates, kept"
+  },
+  {
+   "stage": "look",
+   "detail": "theme spectacle would be the third in a row (ff7-cloud-hair-nomura-direct, ff7-cloud-hair-nomura-direct-r2); pick the next nearest to the game's palette from cold, stylized, playful, emerald, gold (no three in a row, 9 Nov 2026); rendering with theme cold, the one rested longest"
+  },
+  {
+   "stage": "headline",
+   "detail": "headline cut to two lines at the fixed 76 px: «لعبة التسلل Thick as Thieves\nصارت مفتوحة المصدر» -> «لعبة التسلل Thick as Thieves»"
+  },
+  {
+   "stage": "headline",
+   "detail": "headline cut to two lines at the fixed 76 px: «لعبة التسلل Thick as Thieves\nصارت مفتوحة المصدر» -> «لعبة التسلل Thick as Thieves»"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 0,
+   "step": "frames",
+   "why": "kept: soft or blurred (3.1); too dark"
+  },
+  {
+   "kind": "picture",
+   "slot": 1,
+   "step": "frames",
+   "why": "moved to tat-1.mp4 at 0.57 s (too dark)"
+  },
+  {
+   "kind": "picture",
+   "slot": 2,
+   "step": "frames",
+   "why": "kept: soft or blurred (1.9); too dark"
+  },
+  {
+   "kind": "picture",
+   "slot": 3,
+   "step": "frames",
+   "why": "kept: too dark"
+  },
+  {
+   "kind": "picture",
+   "slot": 4,
+   "step": "frames",
+   "why": "kept: too dark"
+  },
+  {
+   "kind": "picture",
+   "slot": 5,
+   "step": "frames",
+   "why": "kept: too dark"
+  },
+  {
+   "kind": "hook",
+   "slot": 0,
+   "step": "c",
+   "why": "no official still or key art with motion listed for this game; next step"
+  },
+  {
+   "kind": "hook",
+   "slot": 0,
+   "step": "none",
+   "why": "no step passed (cover at 5.8 s is 9 bits from dead-island-2-switch-2-rating-direct's cover (under 12)); the hook stays"
+  }
+ ],
+ "job_to_pass_min": 8.3,
+ "at": "2026-12-31T20:35:52Z",
+ "findings": [],
+ "notes": [
+  "length 24.2 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "pace: nothing changes for 4.2 s at 0.0, 4.4 s at 4.4, 4.2 s at 20.0 (change every 4 s)",
+  "source quality: tat-1.mp4: low bitrate 2.2 Mbps (floor 3.0 Mbps for 1280x720 at 60 fps) (lowbit)",
+  "source quality: tat-2.mp4: low bitrate 3.0 Mbps (floor 3.0 Mbps for 1280x720 at 60 fps) (lowbit)",
+  "source quality: tat-3.mp4: low bitrate 2.4 Mbps (floor 3.0 Mbps for 1280x720 at 60 fps) (lowbit)",
+  "source quality: tat-4.mp4: low bitrate 3.0 Mbps (floor 3.0 Mbps for 1280x720 at 60 fps) (lowbit)",
+  "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
+  "render_job: lifeless: {\"score\": 21.3, \"still_share\": 0.169, \"longest_still\": 1.8, \"cuts_per_10s\": 1.5, \"held_under_text\": 0.011, \"secs\": 26.6, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}",
+  "estimate: headline: 28 characters on one line with a Latin name: about 22 fit; cut or rebreak (estimate; the server font check is final)"
+ ],
+ "autofixed": [
+  {
+   "where": "shot 2",
+   "rule": "shot_timing",
+   "what": "moved from 5.00 to 4.58 s, the nearest clean start of the same 4.00 s",
+   "before": [
+    "tat-2.mp4",
+    5.0,
+    4.0,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   "after": [
+    "tat-2.mp4",
+    4.58,
+    4.0,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ]
+  },
+  {
+   "where": "shot 5",
+   "rule": "subject_drift",
+   "what": "trimmed to 4.20 s, its longest safe length before the subject leaves the 9:16 window",
+   "before": [
+    "tat-5.mp4",
+    3.0,
+    4.4,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   "after": [
+    "tat-5.mp4",
+    3.0,
+    4.2,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ]
+  },
+  {
+   "where": "shot 4",
+   "rule": "fill",
+   "what": "lengthened 4.40 to 4.60 s to keep the time shot 5 gave up",
+   "before": 4.4,
+   "after": 4.6
+  }
+ ],
+ "job_sha": "134f44e856ed7674d6e64cb507d17c171fb67788",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 720,
+  "max_zoom": 0.84,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": 2.67,
+  "lowbit_shots": 5
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2027-01/thick-as-thieves-open-source-direct-look-1.jpg",
+  "cards/2027-01/thick-as-thieves-open-source-direct-look-2.jpg",
+  "cards/2027-01/thick-as-thieves-open-source-direct-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:rec_hard_rock (the trailer is cut into short pieces: our bed)",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "pass",
+   "what": ""
+  }
+ },
+ "job_path": "jobs/done/thick-as-thieves-open-source-direct.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.12,
+  "fetch": 0.07,
+  "shots": 0.67,
+  "checks": 1.89,
+  "render": 2.74,
+  "after": 0.49,
+  "job": 5.87
+ },
+ "job_after_autofix": {
+  "theme": "spectacle",
+  "style": "lines",
+  "template": "trailer",
+  "skin": "house",
+  "cut": false,
+  "track": "bed",
+  "layout": "showcase",
+  "showcase_bg": "blur",
+  "showcase_fit": "full",
+  "showcase_rows": 3,
+  "head_size": 76,
+  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+  "max_zoom": 2.0,
+  "built_by": "production-2",
+  "story_class": "news",
+  "game_footage": false,
+  "render_lane": "server",
+  "name": "thick-as-thieves-open-source-direct",
+  "story": "2026-12-31-thick-as-thieves-open-source",
+  "game": "Thick as Thieves",
+  "game_key": "thick as thieves",
+  "genre": [
+   "action",
+   "adventure"
+  ],
+  "label": "جديد",
+  "chip": "جديد",
+  "certainty": "confirmed",
+  "kind_news": "news",
+  "headline": "لعبة التسلل Thick as Thieves\nصارت مفتوحة المصدر",
+  "source": "المصدر: OtherSide Entertainment",
+  "date": "2027-01-01",
+  "footage": [
+   {
+    "file": "tat-1.mp4",
+    "repo": "live/2027-01-01/tat-1.mp4",
+    "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/a502d2f069566248f63e52c6253c77ee0af0453c/live/2027-01-01/tat-1.mp4",
+    "game": "Thick as Thieves",
+    "exact_game_ok": true,
+    "note": "official accolade trailer on the game's Steam page (app 3341000), a gameplay stretch without text cards",
+    "seconds": 11.6,
+    "start": 0,
+    "own_trailer": true
+   },
+   {
+    "file": "tat-2.mp4",
+    "repo": "live/2027-01-01/tat-2.mp4",
+    "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/a502d2f069566248f63e52c6253c77ee0af0453c/live/2027-01-01/tat-2.mp4",
+    "game": "Thick as Thieves",
+    "exact_game_ok": true,
+    "note": "official accolade trailer on the game's Steam page (app 3341000), a gameplay stretch without text cards",
+    "seconds": 10.8,
+    "start": 0,
+    "own_trailer": true
+   },
+   {
+    "file": "tat-3.mp4",
+    "repo": "live/2027-01-01/tat-3.mp4",
+    "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/a502d2f069566248f63e52c6253c77ee0af0453c/live/2027-01-01/tat-3.mp4",
+    "game": "Thick as Thieves",
+    "exact_game_ok": true,
+    "note": "official accolade trailer on the game's Steam page (app 3341000), a gameplay stretch without text cards",
+    "seconds": 4.1,
+    "start": 0,
+    "own_trailer": true
+   },
+   {
+    "file": "tat-4.mp4",
+    "repo": "live/2027-01-01/tat-4.mp4",
+    "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/a502d2f069566248f63e52c6253c77ee0af0453c/live/2027-01-01/tat-4.mp4",
+    "game": "Thick as Thieves",
+    "exact_game_ok": true,
+    "note": "official accolade trailer on the game's Steam page (app 3341000), a gameplay stretch without text cards",
+    "seconds": 9.0,
+    "start": 0,
+    "own_trailer": true
+   },
+   {
+    "file": "tat-5.mp4",
+    "repo": "live/2027-01-01/tat-5.mp4",
+    "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/a502d2f069566248f63e52c6253c77ee0af0453c/live/2027-01-01/tat-5.mp4",
+    "game": "Thick as Thieves",
+    "exact_game_ok": true,
+    "note": "official accolade trailer on the game's Steam page (app 3341000), a gameplay stretch without text cards",
+    "seconds": 8.1,
+    "start": 0,
+    "own_trailer": true
+   },
+   {
+    "file": "tat-cover.jpg",
+    "repo": "live/2027-01-01/tat-cover.jpg",
+    "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/a502d2f069566248f63e52c6253c77ee0af0453c/live/2027-01-01/tat-cover.jpg",
+    "game": "Thick as Thieves",
+    "exact_game_ok": true,
+    "note": "the game's official Steam library art, whole, with its logo",
+    "kind": "keyart",
+    "subject": true
+   }
+  ],
+  "shots": [
+   [
+    "tat-1.mp4",
+    5.8,
+    4.6,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "tat-2.mp4",
+    0.4,
+    3.6,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "tat-2.mp4",
+    4.58,
+    4.0,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "tat-3.mp4",
+    0.1,
+    3.8,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "tat-4.mp4",
+    0.2,
+    4.6,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "tat-5.mp4",
+    3.0,
+    4.2,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ]
+  ],
+  "lines": [
+   [
+    0,
+    1,
+    [
+     [
+      "أنهى استوديو OtherSide Entertainment\nتطوير اللعبة، لكنه لا يريد\nأن تنتهي التجربة للاعبين.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ],
+   [
+    2,
+    3,
+    [
+     [
+      "ولذلك صارت شيفرتها متاحة\nعلى GitHub، ويمكن تجربتها\nوالبناء عليها.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ],
+   [
+    4,
+    5,
+    [
+     [
+      "وتبقى نسخة Steam كما هي،\nلكن من دون تحديثات\nأو محتوى جديد.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    5,
+    "المصدر: OtherSide Entertainment · متجر Steam",
+    {
+     "size": 36,
+     "band": true
+    }
+   ]
+  ],
+  "opener": {
+   "auto": true,
+   "cover_at": [
+    [
+     "tat-cover.jpg",
+     0
+    ]
+   ]
+  },
+  "cover_at": [
+   [
+    "tat-cover.jpg",
+    0
+   ]
+  ],
+  "hook": "لعبة التسلل Thick as Thieves\nصارت مفتوحة المصدر",
+  "hook_first": {
+   "block": "صارت شيفرتها\nمتاحة للجميع",
+   "line": "لعبة Thick as Thieves"
+  },
+  "spoken": "أنهى استوديو OtherSide Entertainment تطوير اللعبة، لكنه لا يريد أن تنتهي التجربة للاعبين. ولذلك صارت شيفرتها متاحة على GitHub، ويمكن تجربتها والبناء عليها. وتبقى نسخة Steam كما هي، لكن من دون تحديثات أو محتوى جديد.",
+  "bed_reason": "the trailer is cut into short pieces: our bed",
+  "decision_log": {
+   "new": "the game's source code is now open to everyone on GitHub",
+   "cover": "(d) the game's official Steam library art with its logo, whole",
+   "music": "our bed, news on a trailer cut into pieces"
+  },
+  "reel_check": {
+   "source read and first report noted": "yes",
+   "not already posted (ledger find)": "yes",
+   "angle before lines": "yes",
+   "footage first, official": "yes",
+   "credit on every clip": "yes",
+   "sound": "yes: our bed",
+   "release verbs and house rules": "yes",
+   "names match names-ar": "yes",
+   "picture matches the lines": "yes",
+   "no graphic content in any shot": "yes: trailer viewed at 1 fps, knocked-out bodies left out"
+  },
+  "angle": {
+   "why_now": "نشر الاستوديو الشيفرة بعد إنهاء التطوير",
+   "what_it_means_here": "يمكن لمالكي اللعبة الاستمرار بلعبها، وللمطورين دراسة شيفرتها"
+  },
+  "game_aliases": [
+   "Thick as Thieves",
+   "Thick As Thieves"
+  ],
+  "out": "cards/2027-01/thick-as-thieves-open-source-direct-reel-v1.mp4",
+  "pace_ok": true,
+  "texts": {
+   "instagram": "رسمي: صارت لعبة التسلل Thick as Thieves مفتوحة المصدر، بعدما أنهى استوديو OtherSide Entertainment تطويرها. وشيفرتها متاحة على GitHub للاعبين والمطورين لتجربتها والبناء عليها.\n\nولا تتغير نسخة Steam: يبقى اللعب ممكنًا منفردًا أو تعاونيًا عبر الإنترنت باتصال مباشر بين اللاعبين، لكن دون تحديثات أو محتوى جديد.\n\nالمصدر: OtherSide Entertainment على Steam\n\n#ألعاب #أخبار_الألعاب #ThickAsThieves #Steam",
+   "x": "رسمي: صارت شيفرة لعبة التسلل Thick as Thieves متاحة للجميع على GitHub، بعدما أنهى استوديو OtherSide Entertainment تطويرها. وشارك في صنعها فريق يضم وارن سبيكتور (Warren Spector) المعروف بلعبة Deus Ex.\n\nولم تتغير نسخة Steam: ما زال اللعب ممكنًا منفردًا أو تعاونيًا عبر الإنترنت باتصال مباشر بين اللاعبين، لكن دون دعم رسمي أو محتوى جديد.",
+   "threads": "رسمي: صارت شيفرة لعبة التسلل Thick as Thieves متاحة للجميع على GitHub، بعدما أنهى استوديو OtherSide Entertainment تطويرها. وشارك في صنعها فريق يضم وارن سبيكتور (Warren Spector) المعروف بلعبة Deus Ex.\n\nولم تتغير نسخة Steam: ما زال اللعب ممكنًا منفردًا أو تعاونيًا عبر الإنترنت باتصال مباشر بين اللاعبين، لكن دون دعم رسمي أو محتوى جديد.\n\nالمصدر: إعلان OtherSide Entertainment على Steam، وEurogamer",
+   "reel_x": "رسمي: لعبة التسلل Thick as Thieves، التي شارك في صنعها وارن سبيكتور (Warren Spector)، صارت مفتوحة المصدر. شيفرتها الآن على GitHub لمن يريد تجربتها والبناء عليها. المصدر: OtherSide Entertainment على Steam",
+   "reel_threads": "رسمي: هل تحبون ألعاب التسلل؟ شيفرة Thick as Thieves صارت متاحة للجميع على GitHub، بعدما أنهى استوديو OtherSide Entertainment تطويرها.\n\nوتبقى نسخة Steam كما هي.\n\nالمصدر: OtherSide Entertainment على Steam"
+  },
+  "text_fit": {
+   "fitted": true,
+   "result": "fixed"
+  },
+  "stations": {
+   "text_fit": {
+    "result": "fixed",
+    "at": "2026-12-31T20:29:49Z",
+    "what": "cover hook: no complete short form; the plain headline is the hook"
+   },
+   "sound": {
+    "result": "pass",
+    "at": "2026-12-31T20:29:51Z"
+   },
+   "assets": {
+    "result": "pass",
+    "at": "2026-12-31T20:29:52Z"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "fixed",
+    "at": "2026-12-31T20:29:49Z",
+    "what": "cover hook: no complete short form; the plain headline is the hook",
+    "station": "text_fit"
+   },
+   {
+    "result": "pass",
+    "at": "2026-12-31T20:29:51Z",
+    "station": "sound"
+   },
+   {
+    "result": "pass",
+    "at": "2026-12-31T20:29:52Z",
+    "station": "assets"
+   }
+  ],
+  "story_blocks": true,
+  "jingle": "rec_hard_rock",
+  "sound": "rec_hard_rock",
+  "sound_station": [
+   {
+    "result": "pass",
+    "what": ""
+   }
+  ],
+  "distinct_pictures": 0,
+  "freshness": {
+   "assets": [
+    {
+     "file": "tat-1.mp4",
+     "kind": "video",
+     "date": null,
+     "how": "unknown"
+    },
+    {
+     "file": "tat-2.mp4",
+     "kind": "video",
+     "date": null,
+     "how": "unknown"
+    },
+    {
+     "file": "tat-3.mp4",
+     "kind": "video",
+     "date": null,
+     "how": "unknown"
+    },
+    {
+     "file": "tat-4.mp4",
+     "kind": "video",
+     "date": null,
+     "how": "unknown"
+    },
+    {
+     "file": "tat-5.mp4",
+     "kind": "video",
+     "date": null,
+     "how": "unknown"
+    },
+    {
+     "file": "tat-cover.jpg",
+     "kind": "keyart",
+     "date": null,
+     "how": "unknown"
+    }
+   ],
+   "latest_release": null,
+   "actions": [],
+   "secs": 0.7
+  }
+ }
+}
