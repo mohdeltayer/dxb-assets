@@ -22115,8 +22115,10 @@
  },
  "2026-12-30-two-skateboards-free-epic-jan-10": {
   "commission": "quick",
-  "since": "2026-12-30T18:19:02Z",
-  "state": "building"
+  "note": "dropped: bundle item expired after 12 hours in the tray; not posted late (was: building)",
+  "reason": "bundle item expired after 12 hours in the tray; not posted late",
+  "since": "2026-12-31T06:19:31Z",
+  "state": "dropped"
  },
  "2026-12-30-wizard-simulator-release-jan-21": {
   "commission": "quick",
@@ -22200,7 +22202,8 @@
   "forms": {
    "quick": {
     "slot": "2026-12-31T09:30:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "reel": {
     "slot": "2026-12-31T06:15:00Z",
@@ -22208,13 +22211,29 @@
    },
    "story": {
     "slot": "2026-12-31T09:30:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
   "note": "reel scheduled for 2026-12-31T06:15:00Z",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2026-12-31T05:30:00Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2026-12-31T05:30:21Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-31T05:30:00Z",
+  "quick_at": "2026-12-31T05:30:00Z",
   "since": "2026-12-31T06:19:20Z",
   "slot": "2026-12-31T06:15:00Z",
-  "state": "scheduled"
+  "state": "quick_out",
+  "story_at": "2026-12-31T05:30:21Z"
  },
  "2026-12-31-dawnwalker-saga-saves-choices-tomaszkiewicz": {
   "commission": "reel",
