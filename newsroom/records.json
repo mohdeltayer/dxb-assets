@@ -22324,13 +22324,33 @@
   "forms": {
    "quick": {
     "slot": "2026-12-31T11:20:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
+   },
+   "story": {
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick scheduled for 2026-12-31T11:20:00+04:00 (was: building)",
-  "since": "2026-12-31T07:11:55Z",
+  "note": "quick live 2026-12-31T11:20:10+04:00 (was: scheduled)",
+  "published": [
+   {
+    "kind": "story",
+    "published_at": "2026-12-31T11:20:07+04:00",
+    "via": "buffer"
+   },
+   {
+    "kind": "quick",
+    "published_at": "2026-12-31T11:20:10+04:00",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2026-12-31T11:20:07+04:00",
+  "quick_at": "2026-12-31T11:20:10+04:00",
+  "since": "2026-12-31T11:20:10+04:00",
   "slot": "2026-12-31T11:20:00+04:00",
-  "state": "scheduled"
+  "state": "published",
+  "story_at": "2026-12-31T11:20:07+04:00"
  },
  "2026-12-31-slay-the-spire-2-guide": {
   "forms": {
