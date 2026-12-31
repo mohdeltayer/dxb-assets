@@ -1,6 +1,6 @@
 {
  "story": "2026-12-31-thick-as-thieves-open-source",
- "state": "approved",
+ "state": "sent_back",
  "rounds": [
   {
    "at": "2026-12-31T20:11:47Z",
@@ -10,14 +10,29 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-31T20:22:47Z",
+   "by": "a57a749e0453e3095",
+   "hash_read": "4033e890b0118b0ff7343fd49c858b51822de7273b1f6d0a3807353527f5bc83",
+   "claims": 10,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "repeat",
+     "field": "spoken",
+     "text": "أعلن استوديو OtherSide Entertainment أن لعبة Thick as Thieves صارت مفتوحة المصدر.",
+     "why": "the first line repeats the headline (لعبة Thick Thieves صارت مفتوحة مصدر): it gives the next fact (who said it, what changes, what is not confirmed)"
+    },
+    {
+     "kind": "hook_first",
+     "field": "hook_first_line",
+     "text": "لعبة Thick as Thieves على GitHub",
+     "why": "too long for one line (about 38, limit 36): use a shorter fact, or leave the line out"
+    }
+   ],
+   "result": "sent_back"
   }
  ],
- "approval": {
-  "id": "ce-d8899091d9f9",
-  "hash": "d8899091d9f9e9ea7007176833a3439d7e658f951318d7341c2a74c529225aed",
-  "at": "2026-12-31T20:11:47Z",
-  "by": "a1dc55d7f0dccc352",
-  "round": 1
- },
  "event": "other"
 }
