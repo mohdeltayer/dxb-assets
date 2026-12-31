@@ -21683,7 +21683,8 @@
    },
    "reel": {
     "slot": "2026-12-31T02:45:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
   "note": "quick live 2026-12-30T13:25:13Z (was: scheduled)",
@@ -21692,10 +21693,15 @@
     "kind": "quick",
     "published_at": "2026-12-30T13:25:13Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-31T03:30:11Z"
    }
   ],
   "published_at": "2026-12-30T13:25:13Z",
   "quick_at": "2026-12-30T13:25:13Z",
+  "reel_at": "2026-12-31T03:30:11Z",
   "since": "2026-12-30T13:25:13Z",
   "slot": "2026-12-30T17:25:00+04:00",
   "state": "published"
@@ -22255,11 +22261,15 @@
    "quick": {
     "slot": "2026-12-31T08:00:00+04:00",
     "state": "scheduled"
+   },
+   "reel": {
+    "slot": "2026-12-31T04:30:00Z",
+    "state": "scheduled"
    }
   },
-  "note": "quick scheduled for 2026-12-31T08:00:00+04:00 (was: building)",
-  "since": "2026-12-31T03:15:42Z",
-  "slot": "2026-12-31T08:00:00+04:00",
+  "note": "reel scheduled for 2026-12-31T04:30:00Z",
+  "since": "2026-12-31T03:42:18Z",
+  "slot": "2026-12-31T04:30:00Z",
   "state": "scheduled"
  },
  "2026-12-31-undertale-toby-fox-asgore-early-animation": {
