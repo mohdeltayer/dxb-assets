@@ -22172,7 +22172,8 @@
    },
    "reel": {
     "slot": "2026-12-31T14:35:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
   "note": "quick live 2026-12-30T15:50:00Z (was: scheduled)",
@@ -22181,10 +22182,16 @@
     "kind": "quick",
     "published_at": "2026-12-30T15:50:00Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-31T14:38:35Z",
+    "via": "buffer"
    }
   ],
   "published_at": "2026-12-30T15:50:00Z",
   "quick_at": "2026-12-30T15:50:00Z",
+  "reel_at": "2026-12-31T14:38:35Z",
   "since": "2026-12-30T15:50:00Z",
   "slot": "2026-12-30T19:50:00+04:00",
   "state": "published"
@@ -22358,12 +22365,16 @@
     "state": "published",
     "via": "buffer"
    },
+   "reel": {
+    "slot": "2026-12-31T16:30:00Z",
+    "state": "scheduled"
+   },
    "story": {
     "state": "published",
     "via": "buffer"
    }
   },
-  "note": "quick live 2026-12-31T14:50:10Z; Reel owed (was: scheduled)",
+  "note": "reel scheduled for 2026-12-31T16:30:00Z (was: quick_out)",
   "published": [
    {
     "kind": "story",
@@ -22378,9 +22389,9 @@
   ],
   "published_at": "2026-12-31T14:50:08Z",
   "quick_at": "2026-12-31T14:50:10Z",
-  "since": "2026-12-31T14:50:10Z",
-  "slot": "2026-12-31T18:50:00+04:00",
-  "state": "quick_out",
+  "since": "2026-12-31T16:00:05Z",
+  "slot": "2026-12-31T16:30:00Z",
+  "state": "scheduled",
   "story_at": "2026-12-31T14:50:08Z"
  },
  "2026-12-31-egypt-ntra-gta-vi-no-action-yet": {
@@ -22393,22 +22404,28 @@
    },
    "reel": {
     "slot": "2026-12-31T15:05:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "quick live 2026-12-31T14:09:31Z; Reel owed (was: scheduled)",
+  "note": "reel live 2026-12-31T15:25:00Z (was: quick_out)",
   "published": [
    {
     "kind": "quick",
     "published_at": "2026-12-31T14:09:31Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2026-12-31T16:00:05Z"
    }
   ],
   "published_at": "2026-12-31T14:09:31Z",
   "quick_at": "2026-12-31T14:09:31Z",
-  "since": "2026-12-31T14:09:31Z",
+  "reel_at": "2026-12-31T16:00:05Z",
+  "since": "2026-12-31T15:25:00Z",
   "slot": "2026-12-31T15:05:00Z",
-  "state": "quick_out"
+  "state": "published"
  },
  "2026-12-31-fate-extra-record-opening-movie": {
   "commission": "quick",
@@ -22655,11 +22672,12 @@
   "published": [
    {
     "kind": "reel",
-    "published_at": "2026-12-31T14:24:01Z"
+    "published_at": "2026-12-31T14:19:26Z",
+    "via": "buffer"
    }
   ],
-  "published_at": "2026-12-31T14:24:01Z",
-  "reel_at": "2026-12-31T14:24:01Z",
+  "published_at": "2026-12-31T14:19:26Z",
+  "reel_at": "2026-12-31T14:19:26Z",
   "since": "2026-12-31T14:11:00Z",
   "slot": "2026-12-31T14:05:00Z",
   "state": "published"
