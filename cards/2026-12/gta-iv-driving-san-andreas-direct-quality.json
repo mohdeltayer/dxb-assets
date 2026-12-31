@@ -1,0 +1,45 @@
+{
+ "label": "qc:check",
+ "flags": [
+  "cover picture enlarged 3.0x (accepted up to 1.5x)",
+  "cover looks soft (detail 0.88, minimum 1.2)"
+ ],
+ "numbers": {
+  "cover_scale": 3.0,
+  "body_scales": [
+   [
+    "g4-police.jpg",
+    1.05
+   ],
+   [
+    "g4-sunset.jpg",
+    1.05
+   ],
+   [
+    "g4-truck.jpg",
+    1.05
+   ],
+   [
+    "g4-shrug.jpg",
+    1.05
+   ],
+   [
+    "g4-bluecar.jpg",
+    1.05
+   ],
+   [
+    "g4-bike.jpg",
+    1.05
+   ]
+  ],
+  "cover_detail": 0.88,
+  "text_px": {
+   "hook": 84,
+   "header": 76,
+   "lines": 56
+  },
+  "lines_per_card": 2
+ },
+ "look": "not configured (no ANTHROPIC_API_KEY on this runner)",
+ "secs": 1.2
+}
