@@ -32,7 +32,7 @@
    }
   ],
   "first_report": "Epic Games Store 31 Dec 2026 16:00Z",
-  "first_report_at": "2026-12-31T16:00:00Z",
+  "first_report_at": "2026-01-07T16:00:00Z",
   "kind_news": "news",
   "kind": "offer",
   "first_report_search": [
@@ -85,13 +85,45 @@
    },
    "texts_sha": "81043ab848122be8",
    "note": "model review not run: no ANTHROPIC_API_KEY on the server; the mechanical house pass only (Latin-first lines, digits, dashes, hashtags)"
-  }
+  },
+  "big": false,
+  "deadline": "2026-01-08T16:00:00Z",
+  "stations": {
+   "date": {
+    "result": "fallback",
+    "at": "2026-12-31T16:22:01Z",
+    "what": "old at the door: first report 07 Jan 16:00Z, 8592 h before; deadline 08 Jan 16:00Z passed"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "fallback",
+    "at": "2026-12-31T16:22:01Z",
+    "what": "old at the door: first report 07 Jan 16:00Z, 8592 h before; deadline 08 Jan 16:00Z passed",
+    "station": "date"
+   }
+  ]
  },
  "job": null,
- "done": {},
+ "done": {
+  "date": {
+   "result": "fallback",
+   "note": "not picked up: first seen 2026-12-31T16:19:41Z, 8592.3 h after the first report (a story first seen after its 24 hours is not taken, unchanged)",
+   "at": "2026-12-31T16:22:01Z",
+   "secs": 0.0
+  }
+ },
  "inflight": {},
  "work": {},
- "stopped": null,
+ "stopped": {
+  "station": "date",
+  "reason": "old",
+  "note": "not picked up: first seen 2026-12-31T16:19:41Z, 8592.3 h after the first report (a story first seen after its 24 hours is not taken, unchanged)",
+  "at": "2026-12-31T16:22:01Z"
+ },
  "finished_at": null,
- "first_report_at": "2026-12-31T16:00:00Z"
+ "first_report_at": "2026-01-07T16:00:00Z",
+ "deadline": "2026-01-08T16:00:00Z",
+ "big": false,
+ "outcome": "stopped: old"
 }
