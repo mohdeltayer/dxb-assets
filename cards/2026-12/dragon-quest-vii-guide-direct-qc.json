@@ -1,6 +1,6 @@
 {
  "name": "dragon-quest-vii-guide-direct",
- "out": "cards/2026-12/dragon-quest-vii-guide-direct-reel-v2.mp4",
+ "out": "cards/2026-12/dragon-quest-vii-guide-direct-reel-v3.mp4",
  "verdict": "pass",
  "warnings": [
   {
@@ -24,16 +24,8 @@
    "detail": "shot 2: announce.mp4 at 34.0 s: soft or blurred (3.9); source text: Tokyo Metropolitan Symphony Orchestra; source text: TokyoMetropdlitan Symphony Orchestra TokyoMetropdlitan; source text: olitan Symphony Orchestra olitan; no clean moment among 4 candidates, kept"
   },
   {
-   "stage": "headline",
-   "detail": "headline cut to two lines at the fixed 76 px: «لعبة DRAGON QUEST VII\nدليلك إلى Dragon Quest VII» -> «لعبة DRAGON QUEST VII دليلك»"
-  },
-  {
-   "stage": "headline",
-   "detail": "headline cut to two lines at the fixed 76 px: «لعبة DRAGON QUEST VII\nدليلك إلى Dragon Quest VII» -> «لعبة DRAGON QUEST VII دليلك»"
-  },
-  {
    "stage": "smear",
-   "detail": "ValueError: /home/runner/actions-runner/_work/dxb-assets/dxb-assets/cards/2026-12/dragon-quest-vii-guide-direct-reel-v2.mp4: blocky smear at 2.53 to 3.33 s (peak 14.0); look at the frames, then re-fetch the source or pass block_ok=[[t0, t1, reason]]"
+   "detail": "ValueError: /home/runner/actions-runner/_work/dxb-assets/dxb-assets/cards/2026-12/dragon-quest-vii-guide-direct-reel-v3.mp4: blocky smear at 2.53 to 3.33 s (peak 14.1); look at the frames, then re-fetch the source or pass block_ok=[[t0, t1, reason]]"
   }
  ],
  "ladder": [
@@ -62,33 +54,25 @@
    "why": "5.4 s of 6.1 s: shot 1 lengthened by 0.77 s"
   }
  ],
- "job_to_pass_min": 9.7,
- "at": "2026-12-31T18:58:14Z",
+ "job_to_pass_min": 9.6,
+ "at": "2026-12-31T19:12:24Z",
  "findings": [],
  "notes": [
   "length 22.2 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
   "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
-  "render_job: lifeless: {\"score\": 3.1, \"still_share\": 0.016, \"longest_still\": 0.3, \"cuts_per_10s\": 7.32, \"held_under_text\": 0.077, \"secs\": 24.6, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}",
-  "estimate: headline: 26 characters on one line with a Latin name: about 22 fit; cut or rebreak (estimate; the server font check is final)"
+  "render_job: lifeless: {\"score\": 3.1, \"still_share\": 0.016, \"longest_still\": 0.3, \"cuts_per_10s\": 7.32, \"held_under_text\": 0.077, \"secs\": 24.6, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
  ],
  "autofixed": [
   {
    "where": "headline",
    "rule": "text",
-   "what": "game name put in the headline",
-   "before": "دليلك إلى\nDragon Quest VII",
-   "after": "لعبة DRAGON QUEST VII\nدليلك إلى\nDragon Quest VII"
-  },
-  {
-   "where": "headline",
-   "rule": "text",
    "what": "a Latin-only line joined to the line before",
-   "before": "لعبة DRAGON QUEST VII\nدليلك إلى\nDragon Quest VII",
-   "after": "لعبة DRAGON QUEST VII\nدليلك إلى Dragon Quest VII"
+   "before": "دليلك إلى\nDRAGON QUEST VII",
+   "after": "دليلك إلى DRAGON QUEST VII"
   }
  ],
- "job_sha": "4947a1df2ca7da763e2934a83aec3505dde892c4",
- "dispatches": 3,
+ "job_sha": "9da06a843c31eec0687ddcb8b44def703cfb9eaf",
+ "dispatches": 4,
  "source_summary": {
   "min_height": 1080,
   "max_zoom": 0.56,
@@ -116,13 +100,12 @@
  "stage_minutes": {
   "queue": 0.03,
   "setup": 0.12,
-  "fetch": 0.21,
+  "fetch": 0.23,
   "shots": 3.04,
-  "checks": 1.22,
-  "render": 3.23,
-  "after": 0.76,
-  "upload": 0.07,
-  "job": 8.47
+  "checks": 1.21,
+  "render": 3.15,
+  "after": 0.74,
+  "job": 8.4
  },
  "job_after_autofix": {
   "built_by": "production-2",
@@ -196,7 +179,7 @@
     7,
     [
      [
-      "ويمكن لكل شخصية\nأن تجمع بين مهنتين\nفي وقت واحد.",
+      "وبنظام Moonlighting الجديد\nيمكنكم اختيار\nمهنتين في وقت واحد.",
       {
        "size": 40
       }
@@ -265,8 +248,8 @@
     }
    ]
   ],
-  "spoken": "هي نسخة جديدة من لعبة كلاسيكية، بتصاميم أكيرا تورياما، صدرت يوم 5 فبراير 2026. تبدأون من جزيرة وحيدة في العالم، وتسافرون إلى الماضي لتعيدوا الأراضي المفقودة. ويمكن لكل شخصية أن تجمع بين مهنتين في وقت واحد.",
-  "headline": "لعبة DRAGON QUEST VII\nدليلك إلى Dragon Quest VII",
+  "spoken": "هي نسخة جديدة من لعبة كلاسيكية، بتصاميم أكيرا تورياما، صدرت يوم 5 فبراير 2026. تبدأون من جزيرة وحيدة في العالم، وتسافرون إلى الماضي لتعيدوا الأراضي المفقودة. وبنظام Moonlighting الجديد يمكنكم اختيار مهنتين في وقت واحد.",
+  "headline": "دليلك إلى DRAGON QUEST VII",
   "label": "دليل",
   "chip": "دليل",
   "game": "DRAGON QUEST VII Reimagined",
@@ -307,11 +290,11 @@
    "cover": "(d) official Steam library hero art, portrait crop: the hero and party whole, block on the ship rail"
   },
   "texts": {
-   "instagram": "دليلك إلى DRAGON QUEST VII Reimagined\n\nدليل: لعبة تقمص أدوار من سكوير إنكس (Square Enix) وHEXADRIVE، بتصاميم شخصيات أكيرا تورياما (Akira Toriyama)، صدرت يوم 5 فبراير 2026. تبدأ من جزيرة وحيدة في العالم، وتسافرون فيها إلى الماضي لتعيدوا الأراضي المفقودة. ويمكن لكل شخصية أن تجمع بين مهنتين في وقت واحد. ولا تذكر صفحتها على Steam دعم اللغة العربية.\n\nالمصدر: Steam\n\n#ألعاب #أخبار_الألعاب #DragonQuest",
-   "x": "دليل: من جزيرة وحيدة إلى أراضٍ مفقودة. في DRAGON QUEST VII Reimagined تسافرون إلى الماضي لتعيدوا الأراضي، وتجمعون بين مهنتين للشخصية الواحدة.",
-   "reel_x": "دليل: من جزيرة وحيدة إلى أراضٍ مفقودة. في DRAGON QUEST VII Reimagined تسافرون إلى الماضي لتعيدوا الأراضي، وتجمعون بين مهنتين للشخصية الواحدة.",
-   "threads": "دليل: من جزيرة وحيدة إلى أراضٍ مفقودة. في DRAGON QUEST VII Reimagined تسافرون إلى الماضي لتعيدوا الأراضي، وتجمعون بين مهنتين للشخصية الواحدة.\n\nالمصدر: Steam\nhttps://store.steampowered.com/app/2499860/",
-   "reel_threads": "دليل: من جزيرة وحيدة إلى أراضٍ مفقودة. في DRAGON QUEST VII Reimagined تسافرون إلى الماضي لتعيدوا الأراضي، وتجمعون بين مهنتين للشخصية الواحدة.\n\nالمصدر: Steam\nhttps://store.steampowered.com/app/2499860/"
+   "instagram": "دليلك إلى DRAGON QUEST VII Reimagined\n\nدليل: لعبة تقمص أدوار من سكوير إنكس (Square Enix) وHEXADRIVE، بتصاميم شخصيات أكيرا تورياما (Akira Toriyama)، صدرت يوم 5 فبراير 2026. تبدأ من جزيرة وحيدة في العالم، وتسافرون فيها إلى الماضي لتعيدوا الأراضي المفقودة. وبنظام Moonlighting الجديد يمكنكم اختيار مهنتين في وقت واحد. ولا تذكر صفحتها على Steam دعم اللغة العربية.\n\nالمصدر: Steam\n\n#ألعاب #أخبار_الألعاب #DragonQuest",
+   "x": "دليل: من جزيرة وحيدة إلى أراضٍ مفقودة. في DRAGON QUEST VII Reimagined تسافرون إلى الماضي لتعيدوا الأراضي، ويمكنكم اختيار مهنتين في وقت واحد.",
+   "reel_x": "دليل: من جزيرة وحيدة إلى أراضٍ مفقودة. في DRAGON QUEST VII Reimagined تسافرون إلى الماضي لتعيدوا الأراضي، ويمكنكم اختيار مهنتين في وقت واحد.",
+   "threads": "دليل: من جزيرة وحيدة إلى أراضٍ مفقودة. في DRAGON QUEST VII Reimagined تسافرون إلى الماضي لتعيدوا الأراضي، ويمكنكم اختيار مهنتين في وقت واحد.\n\nالمصدر: Steam\nhttps://store.steampowered.com/app/2499860/",
+   "reel_threads": "دليل: من جزيرة وحيدة إلى أراضٍ مفقودة. في DRAGON QUEST VII Reimagined تسافرون إلى الماضي لتعيدوا الأراضي، ويمكنكم اختيار مهنتين في وقت واحد.\n\nالمصدر: Steam\nhttps://store.steampowered.com/app/2499860/"
   },
   "hook_first": {
    "block": "دليلك إلى\nلعبة Dragon Quest VII",
@@ -319,11 +302,11 @@
    "line_at": "below"
   },
   "certainty": "ours",
-  "out": "cards/2026-12/dragon-quest-vii-guide-direct-reel-v2.mp4",
+  "out": "cards/2026-12/dragon-quest-vii-guide-direct-reel-v3.mp4",
   "theme": "emerald",
   "rerender": {
    "reason": "unreadable_text",
-   "note": "v1 headline lost the game name and the cover block sat over the hero's face"
+   "note": "v2 headline was prefixed and cut by the server (game name in another letter case); name now in the server's own form"
   },
   "text_fit": {
    "fitted": true,
@@ -332,13 +315,13 @@
   "stations": {
    "text_fit": {
     "result": "pass",
-    "at": "2026-12-31T18:49:36Z"
+    "at": "2026-12-31T19:03:49Z"
    }
   },
   "stations_log": [
    {
     "result": "pass",
-    "at": "2026-12-31T18:49:36Z",
+    "at": "2026-12-31T19:03:49Z",
     "station": "text_fit"
    }
   ]
