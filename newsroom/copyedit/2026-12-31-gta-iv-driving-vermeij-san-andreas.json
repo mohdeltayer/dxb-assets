@@ -1,6 +1,6 @@
 {
  "story": "2026-12-31-gta-iv-driving-vermeij-san-andreas",
- "state": "approved",
+ "state": "sent_back",
  "rounds": [
   {
    "at": "2026-12-31T17:12:57Z",
@@ -10,14 +10,51 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2026-12-31T17:23:51Z",
+   "by": "a11f1da18b9141d54",
+   "hash_read": "d97f3dc9d14985c65c5a703600d957e1d36db19c53aef3686ecf6c799e93503b",
+   "claims": 10,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "repeat",
+     "field": "spoken",
+     "text": "وصل الطلب من نيويورك بأن تكون القيادة أقرب إلى San Andreas.",
+     "why": "the first line repeats the headline (قيادة قيادة San Andreas): it gives the next fact (who said it, what changes, what is not confirmed)"
+    },
+    {
+     "kind": "meaning",
+     "field": "spoken",
+     "text": "ويقول فيرماي إنها بدت لهم بلاستيكية",
+     "why": "The only feminine antecedent before «إنها» is «لعبة San Andreas», so the listener hears that the game itself seemed plastic. The source says this of the car driving/handling only. The sentence must name the driving."
+    },
+    {
+     "kind": "meaning",
+     "field": "line3",
+     "text": "إنها بدت لهم بلاستيكية",
+     "why": "Same problem on screen: «إنها» follows «لعبة San Andreas» in line2 and reads as the game. The source's judgement is about the driving, so the line must name the driving."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2026-12-31T17:24:23Z",
+   "by": "a3cfcb333374e9b26",
+   "hash_read": "f364f9f842e67a536daacc1b5470b259fe4cd1941c25b89b615723e8c02613a6",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "repeat",
+     "field": "spoken",
+     "text": "وصل الطلب من نيويورك بأن تكون القيادة أقرب إلى San Andreas.",
+     "why": "the first line repeats the headline (قيادة قيادة San Andreas): it gives the next fact (who said it, what changes, what is not confirmed)"
+    }
+   ],
+   "result": "sent_back"
   }
  ],
- "approval": {
-  "id": "ce-ca9cc587508a",
-  "hash": "ca9cc587508a0d76722314d8281e0a8b24355164944d5e8d292d5c2bab7a344a",
-  "at": "2026-12-31T17:12:57Z",
-  "by": "copy-edit-helper-gta",
-  "round": 1
- },
  "event": "interview"
 }
