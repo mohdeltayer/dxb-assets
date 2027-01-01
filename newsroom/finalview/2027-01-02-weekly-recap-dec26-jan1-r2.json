@@ -1,0 +1,62 @@
+{
+ "story": "2027-01-02-weekly-recap-dec26-jan1-r2",
+ "state": "sent_back",
+ "rounds": [
+  {
+   "at": "2027-01-01T09:35:28Z",
+   "by": "ac4815c2154a9ea55",
+   "file": "cards/2027-01/weekly-recap-dec26-jan1-direct-r2-reel.mp4",
+   "sha": "6b74b731f415a55bb81f6177b9169a7238e3327ca5bd6630aff14fee4e9c0676",
+   "cap_hash": "b95fd3d35d661c2ab9716e1929dd67a34b63d9215fb01743c5d16d065f1bf7ae",
+   "believes": [
+    "Stranger Than Heaven passed 1.5 million wishlists",
+    "MECCHA CHAMELEON passed 22 million copies sold, and the gun-in-a-corridor footage at 13s is part of that game",
+    "PAYDAY 3 is free on Epic until 7 January",
+    "The Skyblivion team set 20 March as the release date, and the PAYDAY 3 street and corridor shots at 18s and 20.5s are Skyblivion"
+   ],
+   "faults": [
+    {
+     "kind": "wrong_game",
+     "severity": "blocking",
+     "where": "frame 13.0s",
+     "text": "First-person pistol in an indoor corridor (PAYDAY 3 footage) under «وتجاوزت MECCHA CHAMELEON حاجز 22 مليون نسخة مبيعة»",
+     "why": "MECCHA CHAMELEON is a paint-and-hide game. A viewer would think this shooter footage is that game.",
+     "owner": "assets"
+    },
+    {
+     "kind": "wrong_game",
+     "severity": "blocking",
+     "where": "frame 18.0s",
+     "text": "PAYDAY 3 heist footage (city street, gloved hand with a bag) under «وحدّد فريق Skyblivion يوم 20 مارس موعدًا للإصدار»",
+     "why": "Another game's pictures shown as Skyblivion, an Elder Scrolls remake mod.",
+     "owner": "assets"
+    },
+    {
+     "kind": "wrong_game",
+     "severity": "blocking",
+     "where": "frame 20.5s",
+     "text": "PAYDAY 3 first-person pistol corridor under the Skyblivion release date line",
+     "why": "A viewer would believe Skyblivion is a modern-day shooter. The Skyblivion pictures only appear from about 23s.",
+     "owner": "assets"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "frame 18.0s-28.0s",
+     "text": "«فريق Skyblivion ... موعدًا للإصدار»",
+     "why": "The screen never says Skyblivion is a free fan-made mod that requires owning other games. The Instagram, X and Threads captions do call it a mod."
+    },
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "cover",
+     "text": "«أربعة أخبار» in thin grey over the character",
+     "why": "Low contrast, though still legible."
+    }
+   ],
+   "result": "sent_back"
+  }
+ ]
+}
