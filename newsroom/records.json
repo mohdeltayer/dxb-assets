@@ -23312,14 +23312,15 @@
    },
    "reel": {
     "slot": "2027-01-01T14:15:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "state": "published",
     "via": "buffer"
    }
   },
-  "note": "quick live 2027-01-01T13:45:00Z; Reel owed (was: scheduled)",
+  "note": "reel live 2027-01-01T14:18:28Z (was: quick_out)",
   "published": [
    {
     "kind": "quick",
@@ -23330,13 +23331,18 @@
     "kind": "story",
     "published_at": "2027-01-01T13:45:00Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2027-01-01T14:23:30Z"
    }
   ],
   "published_at": "2027-01-01T13:45:00Z",
   "quick_at": "2027-01-01T13:45:00Z",
-  "since": "2027-01-01T13:45:00Z",
+  "reel_at": "2027-01-01T14:23:30Z",
+  "since": "2027-01-01T14:18:28Z",
   "slot": "2027-01-01T14:15:00Z",
-  "state": "quick_out",
+  "state": "published",
   "story_at": "2027-01-01T13:45:00Z"
  },
  "2027-01-01-haunted-building-switch-jan-7": {
@@ -23548,12 +23554,12 @@
    },
    {
     "kind": "reel",
-    "published_at": "2027-01-01T13:22:53Z"
+    "published_at": "2027-01-01T14:23:30Z"
    }
   ],
   "published_at": "2027-01-01T08:55:00Z",
   "quick_at": "2027-01-01T08:55:00Z",
-  "reel_at": "2027-01-01T13:22:53Z",
+  "reel_at": "2027-01-01T14:23:30Z",
   "since": "2027-01-01T08:55:00Z",
   "slot": "2027-01-01T12:55:00+04:00",
   "state": "published"
@@ -23645,6 +23651,18 @@
   "commission": "quick",
   "since": "2027-01-01T14:10:50Z",
   "state": "building"
+ },
+ "2027-01-01-witchbrook-guide": {
+  "forms": {
+   "reel": {
+    "slot": "2027-01-06T17:00:00Z",
+    "state": "scheduled"
+   }
+  },
+  "note": "reel scheduled for 2027-01-06T17:00:00Z",
+  "since": "2027-01-01T14:43:31Z",
+  "slot": "2027-01-06T17:00:00Z",
+  "state": "scheduled"
  },
  "2027-01-02-weekly-recap-dec26-jan1-r2": {
   "commission": "reel",
