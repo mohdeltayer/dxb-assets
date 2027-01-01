@@ -23426,8 +23426,20 @@
  },
  "2027-01-01-kojima-od-assembly-on-hardware-2027": {
   "commission": "quick",
-  "since": "2027-01-01T17:11:06Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2027-01-01T21:30:00+04:00",
+    "state": "scheduled"
+   },
+   "story": {
+    "slot": "2027-01-01T21:30:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "story scheduled for 2027-01-01T21:30:00+04:00",
+  "since": "2027-01-01T17:18:22Z",
+  "slot": "2027-01-01T21:30:00+04:00",
+  "state": "scheduled"
  },
  "2027-01-01-marvel-tokon-fighting-souls-guide": {
   "commission": "reel",
@@ -23526,17 +23538,34 @@
   "forms": {
    "quick": {
     "slot": "2027-01-01T20:30:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": "2027-01-01T20:30:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "story scheduled for 2027-01-01T20:30:00+04:00",
-  "since": "2027-01-01T16:18:34Z",
+  "note": "quick live 2027-01-01T16:30:30Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2027-01-01T16:30:30Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2027-01-01T16:30:30Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2027-01-01T16:30:30Z",
+  "quick_at": "2027-01-01T16:30:30Z",
+  "since": "2027-01-01T16:30:30Z",
   "slot": "2027-01-01T20:30:00+04:00",
-  "state": "scheduled"
+  "state": "published",
+  "story_at": "2027-01-01T16:30:30Z"
  },
  "2027-01-01-skyblivion-release-date-march-20-2027": {
   "commission": "quick",
@@ -23667,8 +23696,20 @@
  },
  "2027-01-01-spyro-realm-beyond-esrb-in-game-purchases": {
   "commission": "reel",
-  "since": "2027-01-01T17:11:08Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2027-01-01T22:00:00+04:00",
+    "state": "scheduled"
+   },
+   "story": {
+    "slot": "2027-01-01T22:00:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "story scheduled for 2027-01-01T22:00:00+04:00",
+  "since": "2027-01-01T17:18:23Z",
+  "slot": "2027-01-01T22:00:00+04:00",
+  "state": "scheduled"
  },
  "2027-01-01-star-wars-galactic-racer-guide": {
   "forms": {
