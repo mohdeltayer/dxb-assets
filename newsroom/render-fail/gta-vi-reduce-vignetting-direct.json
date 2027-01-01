@@ -1,9 +1,18 @@
 {
  "job": "gta-vi-reduce-vignetting-direct",
- "at": "2027-01-01T01:23:27Z",
- "run": "53068461516",
+ "at": "2027-01-01T01:36:21Z",
+ "run": "53068990036",
  "verdict": "fail",
- "findings": [],
+ "findings": [
+  {
+   "check": "render",
+   "detail": "raise ValueError(f'{what} line glues an Arabic prefix to a Latin word ({m.group(0)!r}), which flips on '"
+  },
+  {
+   "check": "render",
+   "detail": "ValueError: credit line glues an Arabic prefix to a Latin word ('وP'), which flips on screen; reword with a space («لجهاز Switch 2», «و Zelda» or «وسلسلة Zelda»): المصدر: Insider Gaming وPure Xbox‏  ·  ‏1 يناير 2027"
+  }
+ ],
  "quick_only": false,
- "reason": "render failed: gta-vi-reduce-vignetting-direct text ok | TEXTCHECK_JSON: {\"job\": \"gta-vi-reduce-vignetting-direct\", \"ok\": true, \"problems\": []} | render_job: hook_first_line: «يخفّف تعتيم أطراف الشاشة، بحسب منقّب»: hook first: «يخفّف تعتيم أطراف الشاشة، بحسب منقّب» does not fit one line at 60 px; shorten the line"
+ "reason": "raise ValueError(f'{what} line glues an Arabic prefix to a Latin word ({m.group(0)!r}), which flips on '; ValueError: credit line glues an Arabic prefix to a Latin word ('وP'), which flips on screen; reword with a space («لجهاز Switch 2», «و Zelda» or «وسلسلة Zelda»): المصدر: Insider Gaming وPure Xbox‏  ·  ‏1 يناير 2027"
 }
