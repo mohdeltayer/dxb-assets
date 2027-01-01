@@ -28,14 +28,40 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2027-01-01T21:21:35Z",
+   "by": "reader-1",
+   "hash_read": "183a5d39015ec0a1b04fdf56f7ce3550d6e2687c353e662308c2c9eac2139be2",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "grammar",
+     "field": "story_headline",
+     "text": "مجموعة The Walking Dead تصنيف أسترالي لنسخة «معدّلة»",
+     "why": "A colon is missing after the topic; without it the two noun phrases run together and the sentence does not parse. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "مجموعة The Walking Dead: تصنيف أسترالي لنسخة «معدّلة»"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2027-01-01T21:22:03Z",
+   "by": "reader-2",
+   "hash_read": "1cdd9a4cf403840c05a4a7b32a7aa3fdf74b87c8ef85ec6377da257e604c7edd",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
+ "event": "layoffs",
  "approval": {
-  "id": "ce-2a47c20c9f74",
-  "hash": "2a47c20c9f74ead974aa7606a4475d4576ee25b8a55ba11d47d0d704f24619a6",
-  "at": "2027-01-01T21:16:28Z",
-  "by": "fresh-sonnet-3",
-  "round": 3
- },
- "event": "layoffs"
+  "id": "ce-1cdd9a4cf403",
+  "hash": "1cdd9a4cf403840c05a4a7b32a7aa3fdf74b87c8ef85ec6377da257e604c7edd",
+  "at": "2027-01-01T21:22:03Z",
+  "by": "reader-2",
+  "round": 5
+ }
 }
