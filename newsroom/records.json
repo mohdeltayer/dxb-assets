@@ -23190,17 +23190,41 @@
   "forms": {
    "quick": {
     "slot": "2027-01-01T10:55:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "reel": {
     "slot": "2027-01-01T07:45:00Z",
     "state": "scheduled"
    }
   },
-  "note": "reel scheduled for 2027-01-01T07:45:00Z",
-  "since": "2027-01-01T06:49:26Z",
+  "note": "quick live 2027-01-01T06:55:00Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2027-01-01T06:55:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2027-01-01T06:55:00Z",
+  "quick_at": "2027-01-01T06:55:00Z",
+  "since": "2027-01-01T06:55:00Z",
   "slot": "2027-01-01T07:45:00Z",
-  "state": "scheduled"
+  "state": "quick_out"
+ },
+ "2027-01-01-ffxiv-taiwan-name-ban-lawsuit-dismissed": {
+  "commission": "quick",
+  "note": "dropped: sexual-pun character name, sensitive for the audience and small; risk classifier says exceptional; not posted (was: building)",
+  "reason": "sexual-pun character name, sensitive for the audience and small; risk classifier says exceptional; not posted",
+  "since": "2027-01-01T07:12:28Z",
+  "state": "dropped"
+ },
+ "2027-01-01-fgo-three-goddesses-chapter-early-february": {
+  "commission": "quick",
+  "note": "held: copy edit: third read still faulted (Past Chaldea is a story section, not one mission); held, not posted (was: building)",
+  "reason": "copy edit: third read still faulted (Past Chaldea is a story section, not one mission); held, not posted",
+  "since": "2027-01-01T07:14:07Z",
+  "state": "held"
  },
  "2027-01-01-games-turning-twenty-in-2027": {
   "forms": {
@@ -23290,17 +23314,34 @@
   "forms": {
    "quick": {
     "slot": "2027-01-01T10:25:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": "2027-01-01T10:25:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "story scheduled for 2027-01-01T10:25:00+04:00",
-  "since": "2027-01-01T06:15:17Z",
+  "note": "quick live 2027-01-01T06:25:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2027-01-01T06:25:00Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2027-01-01T06:25:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2027-01-01T06:25:00Z",
+  "quick_at": "2027-01-01T06:25:00Z",
+  "since": "2027-01-01T06:25:00Z",
   "slot": "2027-01-01T10:25:00+04:00",
-  "state": "scheduled"
+  "state": "published",
+  "story_at": "2027-01-01T06:25:00Z"
  },
  "2027-01-01-resident-evil-requiem-guide": {
   "forms": {
@@ -23412,6 +23453,11 @@
   "since": "2027-01-01T03:22:27Z",
   "slot": "2027-01-01T01:15:00Z",
   "state": "overdue"
+ },
+ "2027-01-01-stranger-than-heaven-japan-tv-commercials": {
+  "commission": "reel",
+  "since": "2027-01-01T07:10:59Z",
+  "state": "building"
  },
  "vampire-party": {
   "forms": {
