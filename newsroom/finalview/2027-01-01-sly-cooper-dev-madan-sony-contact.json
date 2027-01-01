@@ -91,14 +91,44 @@
     }
    ],
    "result": "approved"
+  },
+  {
+   "at": "2027-01-01T12:49:16Z",
+   "by": "ac7ad535f4da75924",
+   "file": "/tmp/claude-0/-home-user-dxb-queue/3cb5ab7d-5a45-543d-b5ff-2dfe8f8c20a9/scratchpad/s3/sly-cooper-sony-madan-direct-reel-v3.mp4",
+   "sha": "f0d6f4ece45ed3eb6c52fca2af247d5ef25d88d7c28c6d7c0915b59d9442d290",
+   "cap_hash": "3863ff8f07eda07a9bf589e0499ca299edf9f794103da677b979eba88b580872",
+   "believes": [
+    "A report says Sony recently contacted one of the Sly Cooper creators, Dev Madan.",
+    "Sony told him Sly Cooper is the series players most ask to have back.",
+    "Dev Madan did not want to say more, and the report mentions no new game."
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "attribution",
+     "severity": "minor",
+     "where": "frame 3.0s-10.5s",
+     "text": "سوني تتواصل مع أحد صانعي Sly Cooper / وقالت له إن Sly Cooper أكثر ما يطلب اللاعبون عودته.",
+     "why": "On screen this is stated directly; that it is Dev Madan's own account from an interview is said only in the captions. The تقرير chip and the True Gaming source line limit the effect."
+    },
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "cover",
+     "text": "سوني تتواصل بشأن Sly Cooper",
+     "why": "The present tense suggests contact still going on, while the source says Sony contacted him recently. The cover also does not say whom Sony contacted."
+    }
+   ],
+   "result": "approved"
   }
  ],
  "approval": {
-  "id": "fv-ad7715b57b-3863ff",
-  "sha": "ad7715b57bbc898b8e62f946c5dbd37ffbc761c124a240c0fa78414409ed7868",
+  "id": "fv-f0d6f4ece4-3863ff",
+  "sha": "f0d6f4ece45ed3eb6c52fca2af247d5ef25d88d7c28c6d7c0915b59d9442d290",
   "cap_hash": "3863ff8f07eda07a9bf589e0499ca299edf9f794103da677b979eba88b580872",
-  "file": "/tmp/claude-0/-home-user-dxb-queue/3cb5ab7d-5a45-543d-b5ff-2dfe8f8c20a9/scratchpad/sly2-reel-v2.mp4",
-  "at": "2027-01-01T12:43:28Z",
-  "by": "ab5527545b5cc6e5a"
+  "file": "/tmp/claude-0/-home-user-dxb-queue/3cb5ab7d-5a45-543d-b5ff-2dfe8f8c20a9/scratchpad/s3/sly-cooper-sony-madan-direct-reel-v3.mp4",
+  "at": "2027-01-01T12:49:16Z",
+  "by": "ac7ad535f4da75924"
  }
 }
