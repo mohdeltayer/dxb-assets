@@ -1,6 +1,6 @@
 {
  "story": "2027-01-01-games-turning-twenty-in-2027",
- "state": "sent_back",
+ "state": "approved",
  "rounds": [
   {
    "at": "2027-01-01T00:37:40Z",
@@ -33,6 +33,44 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2027-01-01T00:47:30Z",
+   "by": "a1388f5b18a8a8ee9",
+   "file": "../fin/r3.mp4",
+   "sha": "90bb7a8de6ba862dc878a6fbd2fd153b46c8671de26b7dcff54af823e7aa6561",
+   "cap_hash": "026f31eb917d1fbd37fbaa45336b584659287a77afcbddb216e2dbe5cf3c5ba7",
+   "believes": [
+    "Four games released in 2007 turn twenty in 2027: STALKER, BioShock, Portal and Call of Duty 4.",
+    "STALKER came out in March 2007, BioShock in August, Portal in October and Call of Duty 4 in November.",
+    "The dates come from the games' Steam store pages, and the pictures are from those games."
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "label",
+     "severity": "minor",
+     "where": "cover",
+     "text": "رسمي (green chip, on the cover and on every frame)",
+     "why": "This is the outlet's own compiled anniversary list. The release dates are confirmed on the publishers' Steam pages, but no company announced an anniversary, so «رسمي» could suggest an announcement. The green colour is correct."
+    },
+    {
+     "kind": "cover",
+     "severity": "minor",
+     "where": "cover",
+     "text": "Call of Duty 4 art with «عشرون عامًا في 2027 / أربع ألعاب»",
+     "why": "The cover shows only one of the four games and names none, so a viewer may not know which games are meant until later. The art is from a game in the list and nothing on it is false."
+    }
+   ],
+   "result": "approved"
   }
- ]
+ ],
+ "approval": {
+  "id": "fv-90bb7a8de6-026f31",
+  "sha": "90bb7a8de6ba862dc878a6fbd2fd153b46c8671de26b7dcff54af823e7aa6561",
+  "cap_hash": "026f31eb917d1fbd37fbaa45336b584659287a77afcbddb216e2dbe5cf3c5ba7",
+  "file": "../fin/r3.mp4",
+  "at": "2027-01-01T00:47:30Z",
+  "by": "a1388f5b18a8a8ee9"
+ }
 }
