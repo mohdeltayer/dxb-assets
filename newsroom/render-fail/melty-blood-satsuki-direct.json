@@ -1,36 +1,18 @@
 {
  "job": "melty-blood-satsuki-direct",
- "at": "2027-01-01T15:26:06Z",
- "run": "53158399840",
+ "at": "2027-01-01T15:34:14Z",
+ "run": "53158796858",
  "verdict": "fail",
  "findings": [
   {
    "check": "render",
-   "detail": "text check: 3 problems"
+   "detail": "raise ValueError(f'{what} line glues an Arabic prefix to a Latin word ({m.group(0)!r}), which flips on '"
   },
   {
-   "where": "line 3",
-   "rule": "glued",
-   "text": "على PS5 وSwitch 2 وPS4",
-   "fix": "'وS' flips on screen: put a space after the prefix or a word between («و PS5», «ولجهاز PS5», «لجهاز Switch 2»)",
-   "check": "text"
-  },
-  {
-   "where": "line 3",
-   "rule": "glued",
-   "text": "وXbox One وعلى Switch وPC.",
-   "fix": "'وX' flips on screen: put a space after the prefix or a word between («و PS5», «ولجهاز PS5», «لجهاز Switch 2»)",
-   "check": "text"
-  },
-  {
-   "where": "line 3",
-   "rule": "font_check",
-   "text": "",
-   "fix": "",
-   "detail": "story line glues an Arabic prefix to a Latin word ('وS'), which flips on screen; reword with a space («لجهاز Switch 2», «و Zelda» or «وسلسلة Zelda»): على PS5 وSwitch 2 وPS4",
-   "check": "text"
+   "check": "render",
+   "detail": "ValueError: credit line glues an Arabic prefix to a Latin word ('وS'), which flips on screen; reword with a space («لجهاز Switch 2», «و Zelda» or «وسلسلة Zelda»): المصدر: TYPE-MOON وSteam‏  ·  ‏1 يناير 2027"
   }
  ],
  "quick_only": false,
- "reason": "text check: 3 problems; glued; story line glues an Arabic prefix to a Latin word ('وS'), which flips on screen; reword with a space («لجهاز Switch 2», «و Zelda» or «وسلسلة Zelda»): على PS5 وSwitch 2 وPS4"
+ "reason": "raise ValueError(f'{what} line glues an Arabic prefix to a Latin word ({m.group(0)!r}), which flips on '; ValueError: credit line glues an Arabic prefix to a Latin word ('وS'), which flips on screen; reword with a space («لجهاز Switch 2», «و Zelda» or «وسلسلة Zelda»): المصدر: TYPE-MOON وSteam‏  ·  ‏1 يناير 2027"
 }
