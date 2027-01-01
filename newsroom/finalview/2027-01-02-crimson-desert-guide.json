@@ -1,6 +1,6 @@
 {
  "story": "2027-01-02-crimson-desert-guide",
- "state": "sent_back",
+ "state": "held",
  "rounds": [
   {
    "at": "2027-01-01T22:53:49Z",
@@ -53,6 +53,44 @@
    ],
    "notes": [],
    "result": "sent_back"
+  },
+  {
+   "at": "2027-01-01T23:20:54Z",
+   "by": "ad533f3af5664042d",
+   "file": "cards/2027-01/crimson-desert-guide-direct-reel-v2.mp4",
+   "sha": "7ab7cae3457123393e2e47ff25bb672e83e2e8002fa2aa4363bee3790e5c6c34",
+   "cap_hash": "28e97eb77a7f291e1d6a7bf93f342092ced8b01fbe2bbf5858da152c99a7f623",
+   "believes": [
+    "This is a guide to Crimson Desert, an open-world game, not a breaking news item.",
+    "The story takes place on the continent of Pywel, where Kliff seeks to reunite his companions.",
+    "Players can travel the open world on horses and even on a dragon.",
+    "The Steam version has Arabic subtitles and interface, with no claim of Arabic voice-over.",
+    "The footage comes from the trailer for the Enhanced version, with Steam as the source."
+   ],
+   "faults": [
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "frame 5.5s",
+     "text": "EXPANDED VOICE-OVER & LANGUAGE SUPPORT",
+     "why": "The English trailer card could lead a viewer to think Arabic voice-over was added. The on-screen Arabic text later says subtitles and interface only, and the Instagram caption says there are no Arabic voices.",
+     "owner": "copy_edit"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "unreadable",
+     "severity": "minor",
+     "where": "cover",
+     "text": "عالم مفتوح",
+     "why": "The secondary line is faint grey over the artwork in the 0.4s frame, possibly mid-animation. It can still be read, and the main title is clear."
+    }
+   ],
+   "result": "held"
   }
- ]
+ ],
+ "held": {
+  "at": "2027-01-01T23:20:54Z",
+  "reason": "meaning (copy_edit): EXPANDED VOICE-OVER & LANGUAGE SUPPORT"
+ }
 }

@@ -1,6 +1,6 @@
 {
  "story": "2027-01-02-spt-tushonka-sites-close-january-14-bsg-notice",
- "state": "approved",
+ "state": "sent_back",
  "rounds": [
   {
    "at": "2027-01-01T22:10:29Z",
@@ -28,14 +28,67 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2027-01-01T23:22:17Z",
+   "by": "a18f3435e08272afd",
+   "hash_read": "cef235487c5cb01cee6544d9eafcfbbdaa0d4dc9266cae6d5b6b99984cf251b0",
+   "claims": 10,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "attribution",
+     "field": "line3",
+     "text": "بحسب الموقع",
+     "why": "No outlet is named in line1 to line3, so 'الموقع' has nothing to refer to. The story is about the mod's websites closing, so a viewer could take the claim as coming from SPT's own site. It is Insider Gaming's statement; name the outlet."
+    },
+    {
+     "kind": "attribution",
+     "field": "spoken",
+     "text": "بحسب الموقع",
+     "why": "Same as line3: the voice-over never names Insider Gaming, so a listener cannot tell which site is meant and may think it is the mod's closing website."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2027-01-01T23:22:54Z",
+   "by": "af8e99e6239a89347",
+   "hash_read": "983aa46ca651186e42fb5724cd2544e5dbfed6c0dcc034b6cc8efb8392e805fe",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "hook_first_block",
+     "text": "إغلاق تعديل Tarkov",
+     "why": "Read with hook_first_line, this says the mod itself closes on 14 January. The source gives that date only for the sp-mod and sp-tushonka websites, and says people who already have SPT can still run it. It also conflicts with line3 and with the headline, which correctly says the websites.",
+     "fix": ""
+    },
+    {
+     "kind": "meaning",
+     "field": "opener_hook",
+     "text": "إغلاق تعديل Tarkov\nيوم 14 يناير",
+     "why": "Same fault: 14 January is the date the two websites close, not the date the mod closes or stops working.",
+     "fix": ""
+    },
+    {
+     "kind": "meaning",
+     "field": "hook",
+     "text": "إغلاق تعديل Tarkov\nيوم 14 يناير",
+     "why": "Same fault: 14 January is the date the two websites close, not the date the mod closes or stops working.",
+     "fix": ""
+    },
+    {
+     "kind": "meaning",
+     "field": "hook_short",
+     "text": "إغلاق تعديل Tarkov\nيوم 14 يناير",
+     "why": "Same fault: 14 January is the date the two websites close, not the date the mod closes or stops working.",
+     "fix": ""
+    }
+   ],
+   "result": "sent_back"
   }
  ],
- "approval": {
-  "id": "ce-d592ef353172",
-  "hash": "d592ef3531727f2df45f5d90489cba4492b4c38c25248b06ced12f5b1da9cc44",
-  "at": "2027-01-01T22:19:11Z",
-  "by": "adbc6b1d4bfc5ea39",
-  "round": 3
- },
  "event": "closure"
 }
