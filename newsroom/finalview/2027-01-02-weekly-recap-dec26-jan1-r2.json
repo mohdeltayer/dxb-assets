@@ -1,6 +1,6 @@
 {
  "story": "2027-01-02-weekly-recap-dec26-jan1-r2",
- "state": "sent_back",
+ "state": "approved",
  "rounds": [
   {
    "at": "2027-01-01T09:35:28Z",
@@ -121,6 +121,53 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2027-01-01T10:40:21Z",
+   "by": "a4463ece80d220678",
+   "file": "/tmp/claude-0/-home-user-dxb-queue/0686c6f1-6c3a-5f00-b06d-837874c3a6a1/scratchpad/recap/weekly-recap-dec26-jan1-direct-r2-reel-v4.mp4",
+   "sha": "806e821ed6970b0c122c0d244ef3a274fe2e15b1381d0799a8731578fb94dfe1",
+   "cap_hash": "b95fd3d35d661c2ab9716e1929dd67a34b63d9215fb01743c5d16d065f1bf7ae",
+   "believes": [
+    "هذا حصاد أسبوعي لأربعة أخبار ألعاب، معلنة رسميًا",
+    "Stranger Than Heaven تجاوزت 1.5 مليون قائمة أمنيات",
+    "MECCHA CHAMELEON باعت أكثر من 22 مليون نسخة",
+    "PAYDAY 3 مجانية على Epic حتى 7 يناير",
+    "فريق Skyblivion حدد يوم 20 مارس موعدًا للإصدار"
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "frame 18.0s-20.5s",
+     "text": "وحدّد فريق Skyblivion يوم 20 مارس موعدًا للإصدار.",
+     "why": "The screen does not say Skyblivion is a free fan-made mod that needs Skyrim SE and Oblivion; with the «رسمي» chip and the 'The Elder Scrolls' logo in the footage, a viewer could take it for an official release. «فريق» hints at a team, and the Instagram caption states it is a mod, but X and Threads say only «تعديل» without saying it is fan-made."
+    },
+    {
+     "kind": "label",
+     "severity": "minor",
+     "where": "cover and all frames",
+     "text": "رسمي (green chip)",
+     "why": "Green fits a compiled recap and each item traces to its maker's own announcement, but two of them are cited through outlets (4Gamer, GameSpark), so «رسمي» is a loose word for a roundup."
+    },
+    {
+     "kind": "attribution",
+     "severity": "minor",
+     "where": "frames 3.0s-20.5s",
+     "text": "المصدر: حساب اللعبة · 4Gamer · Epic · GameSpark",
+     "why": "The same combined line sits under every item, so «حساب اللعبة» does not say which game's account it is (it is Stranger Than Heaven's)."
+    }
+   ],
+   "result": "approved"
   }
- ]
+ ],
+ "approval": {
+  "id": "fv-806e821ed6-b95fd3",
+  "sha": "806e821ed6970b0c122c0d244ef3a274fe2e15b1381d0799a8731578fb94dfe1",
+  "cap_hash": "b95fd3d35d661c2ab9716e1929dd67a34b63d9215fb01743c5d16d065f1bf7ae",
+  "file": "/tmp/claude-0/-home-user-dxb-queue/0686c6f1-6c3a-5f00-b06d-837874c3a6a1/scratchpad/recap/weekly-recap-dec26-jan1-direct-r2-reel-v4.mp4",
+  "at": "2027-01-01T10:40:21Z",
+  "by": "a4463ece80d220678"
+ }
 }
