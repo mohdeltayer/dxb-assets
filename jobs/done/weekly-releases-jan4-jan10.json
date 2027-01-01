@@ -7,7 +7,7 @@
  "label": "رسمي",
  "theme": "gold",
  "style": null,
- "cut": true,
+ "cut": false,
  "track": "bed",
  "beat": "release",
  "subject_person": false,
@@ -32,7 +32,7 @@
    "exact_game_ok": true,
    "note": "PlayStation Blog official art of Ghost of Yōtei Legends, whole",
    "kind": "keyart",
-   "subject": true
+   "subject": false
   },
   {
    "file": "psp-kena2.mp4",
@@ -77,6 +77,15 @@
    "note": "official Steam store trailer: Emberville Release Date Trailer",
    "seconds": 102,
    "start": 0
+  },
+  {
+   "file": "psp-cover2.jpg",
+   "repo": "live/2026-12-30/psp-cover2.jpg",
+   "game": "Kena: Bridge of Spirits",
+   "exact_game_ok": true,
+   "note": "official Kena art, whole",
+   "kind": "keyart",
+   "subject": true
   }
  ],
  "opener": {
@@ -84,7 +93,7 @@
   "cover_fixed": true,
   "cover_at": [
    [
-    "psp-yotei.jpg",
+    "psp-cover2.jpg",
     0
    ]
   ]
@@ -188,7 +197,7 @@
    1,
    [
     [
-     "وتبدأ يوم 5 يناير ألعاب PS Plus الشهرية،\nومنها Ghost of Yōtei Legends و Kena.",
+     "وتبدأ يوم 5 يناير ألعاب PS Plus الشهرية\nومنها Ghost of Yōtei Legends و Kena.",
      {
       "size": 40
      }
@@ -200,7 +209,7 @@
    3,
    [
     [
-     "ويوم 6 يناير تصل لعبة الرعب MiSide\nإلى iOS وأندرويد، بحسب Denfaminicogamer.",
+     "ويوم 6 يناير تصل لعبة الرعب MiSide إلى الهواتف\nبحسب موقع Denfaminicogamer.",
      {
       "size": 40
      }
@@ -243,8 +252,8 @@
    }
   ]
  ],
- "headline": "أبرز إصدارات الأسبوع\nمن 4 إلى 10 يناير",
- "spoken": "وتبدأ يوم 5 يناير ألعاب PS Plus الشهرية، ومنها Ghost of Yōtei Legends ولعبة Kena. ويوم 6 يناير تصل لعبة الرعب MiSide إلى iOS وأندرويد، بحسب Denfaminicogamer. ويوم 7 يناير تصدر لعبة التصويب Armatus على Steam. وفي اليوم نفسه يبدأ الوصول المبكر للعبة Emberville على Steam.",
+ "headline": "إصدارات الأسبوع المقبل",
+ "spoken": "وتبدأ يوم 5 يناير ألعاب PS Plus الشهرية ومنها Ghost of Yōtei Legends و Kena. ويوم 6 يناير تصل لعبة الرعب MiSide إلى الهواتف بحسب موقع Denfaminicogamer. ويوم 7 يناير تصدر لعبة التصويب Armatus على Steam. وفي اليوم نفسه يبدأ الوصول المبكر للعبة Emberville على Steam.",
  "opener_hook": "إصدارات الأسبوع\nمن 4 إلى 10 يناير",
  "hook_short": "إصدارات الأسبوع\nمن 4 إلى 10 يناير",
  "game": "إصدارات الأسبوع",
@@ -276,7 +285,7 @@
  },
  "decision_log": {
   "new": "the releases of 4 to 10 January with their dates",
-  "cover": "(a) PlayStation Blog official art of Ghost of Yōtei Legends",
+  "cover": "(c) official art of Kena, one of the month's PS Plus games, whole",
   "music": "our bed"
  },
  "reel_check": {
@@ -289,7 +298,7 @@
   "picture matches the lines": "yes: two shots per item",
   "no graphic content in any shot": "yes"
  },
- "out": "cards/2027-01/weekly-releases-jan4-jan10-reel-v1.mp4",
+ "out": "cards/2027-01/weekly-releases-jan4-jan10-reel-v2.mp4",
  "layout": "showcase",
  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
  "showcase_bg": "blur",
@@ -297,25 +306,14 @@
  "showcase_fit": "full",
  "story_blocks": true,
  "head_size": 70,
- "text_fit": {
-  "fitted": true,
-  "result": "pass"
- },
- "stations": {
-  "text_fit": {
-   "result": "pass",
-   "at": "2027-01-01T10:29:59Z"
-  }
- },
- "stations_log": [
-  {
-   "result": "pass",
-   "at": "2027-01-01T10:29:59Z",
-   "station": "text_fit"
-  }
- ],
  "rerender": {
-  "reason": "render stopped before starting",
-  "note": "added the length and start of the two streamed trailers"
- }
+  "reason": "sentences split so pictures ran under other items and the cover had no character",
+  "note": "one-row headline, one sentence per item with no comma, Kena cover, cut off"
+ },
+ "cover_at": [
+  [
+   "psp-cover2.jpg",
+   0
+  ]
+ ]
 }
