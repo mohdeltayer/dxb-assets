@@ -141,22 +141,10 @@
  "lines": [
   [
    0,
-   0,
-   [
-    [
-     "كان موعدها السابق يوم 8 يناير،\nفزاد الانتظار أكثر من شهر.",
-     {
-      "size": 40
-     }
-    ]
-   ]
-  ],
-  [
-   1,
    2,
    [
     [
-     "يقول الاستوديو إن متجر Steam مزدحم\nحاليًا، وإنه يحتاج إلى وقت أكثر.",
+     "كان موعدها السابق يوم 8 يناير، فزاد الانتظار\nأكثر من شهر. يقول الاستوديو إن متجر Steam\nمزدحم حاليًا، وإنه يحتاج إلى وقت أكثر.",
      {
       "size": 40
      }
@@ -243,5 +231,24 @@
   "threads": "تأجيل: تنتقل لعبة Midgardr من 8 يناير إلى 15 فبراير 2027 على Steam.\n\nالمصدر: متجر Steam",
   "reel_x": "تأجيل: تنتظر رقعة Midgardr اللوحية حتى 15 فبراير 2027 بدلًا من 8 يناير، بسبب ازدحام متجر Steam بحسب استوديو Holy Radish.",
   "reel_threads": "تأجيل: تنتظر رقعة Midgardr اللوحية حتى 15 فبراير 2027 بدلًا من 8 يناير، بسبب ازدحام متجر Steam بحسب استوديو Holy Radish.\n\nالمصدر: متجر Steam"
- }
+ },
+ "text_fit": {
+  "fitted": true,
+  "result": "fixed"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fixed",
+   "at": "2027-01-01T03:28:45Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fixed",
+   "at": "2027-01-01T03:28:45Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it",
+   "station": "text_fit"
+  }
+ ]
 }
