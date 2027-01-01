@@ -1,0 +1,299 @@
+{
+ "name": "the-house-wants-more-teaser-direct",
+ "out": "cards/2027-01/the-house-wants-more-teaser-direct-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "render_lane missing: set \"render_lane\": \"server\" (default; jobs/live/ and render-live.yml) or \"hosted\" with \"lane_reason\""
+  },
+  {
+   "stage": "build gate",
+   "detail": "no ledger search recorded: python3 newsroom/ledger.py find <words> --record 2027-01-01-the-house-wants-more-saudi-coop-horror"
+  },
+  {
+   "stage": "build gate",
+   "detail": "layout: showcase needs its reason (showcase_reason, five words or more) naming one of the two cases: the trailer itself is the news (\"the news is the trailer: Rockstar's Trailer 3\"), or the source fails the quality gate enlarged and no better copy exists (\"720p only: IGN, publisher site, Steam checked\"); never a bare true"
+  },
+  {
+   "stage": "build gate",
+   "detail": "spoken: write \"spoken\": the story as one paragraph of 2 to 3 Arabic sentences told to a friend, then cut the lines from it in order (Mohammad, 15 Nov 2026)"
+  },
+  {
+   "stage": "source smear",
+   "detail": "blocky smear in the source: thwm-teaser.mp4 72.35 to 72.52 s (peak 28.4)"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 0: thwm-teaser.mp4 at 1.2 s: black; no clear subject (87% empty); no clear subject (93% empty); no clear subject (94% empty); soft or blurred (0.9); soft or blurred (1.1); soft or blurred (2.0); source text: [text]; no clean moment among 0 candidates, kept"
+  },
+  {
+   "stage": "headline",
+   "detail": "headline over three lines at the fixed 76 px; it steps down (write it shorter): لعبة The House Wants More\nرعب بدبلجة عربية في 2027"
+  },
+  {
+   "stage": "headline",
+   "detail": "headline too long for 2 lines at 72 px; set at 68 px on 2 lines (cut it to a few words next time): لعبة The House Wants More\nرعب بدبلجة عربية في 2027"
+  },
+  {
+   "stage": "headline",
+   "detail": "headline over three lines at the fixed 76 px; it steps down (write it shorter): لعبة The House Wants More\nرعب بدبلجة عربية في 2027"
+  },
+  {
+   "stage": "headline",
+   "detail": "headline too long for 2 lines at 72 px; set at 68 px on 2 lines (cut it to a few words next time): لعبة The House Wants More\nرعب بدبلجة عربية في 2027"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 0,
+   "step": "frames",
+   "why": "kept: black; no clear subject (87% empty); no clear subject (93% empty); no clear subject (94% empty); soft or blurred (0.9); soft or blurred (1.1); soft or blurred (2.0); source text: [text]"
+  }
+ ],
+ "job_to_pass_min": 7.5,
+ "at": "2027-01-01T18:38:58Z",
+ "findings": [],
+ "notes": [
+  "length 90.8 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "pace: nothing changes for 90.8 s at 0.0 (change every 4 s)",
+  "render_job: audio split: not applied, audio as rendered; reason job sets audio_split false",
+  "render_job: lifeless: {\"score\": 25.5, \"still_share\": 0.178, \"longest_still\": 2.2, \"cuts_per_10s\": 1.18, \"held_under_text\": 0.026, \"secs\": 93.3, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}",
+  "estimate: headline: 25 characters on one line with a Latin name: about 22 fit; cut or rebreak (estimate; the server font check is final)",
+  "estimate: headline: 24 characters on one line with a Latin name: about 22 fit; cut or rebreak (estimate; the server font check is final)"
+ ],
+ "autofixed": [
+  {
+   "where": "text fit",
+   "rule": "text_fit",
+   "what": "fallback: fallback: the fit left a line empty; the lines kept as written"
+  }
+ ],
+ "job_sha": "326c00e206b6cbd704f672c69ad65b9a2c7277d7",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 0.56,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": 1.78,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2027-01/the-house-wants-more-teaser-direct-look-1.jpg",
+  "cards/2027-01/the-house-wants-more-teaser-direct-look-2.jpg",
+  "cards/2027-01/the-house-wants-more-teaser-direct-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "trailer",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "pass",
+   "what": ""
+  }
+ },
+ "job_path": "jobs/done/the-house-wants-more-teaser-direct.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.1,
+  "fetch": 0.12,
+  "shots": 0.1,
+  "checks": 0.49,
+  "render": 4.91,
+  "after": 0.64,
+  "job": 6.25
+ },
+ "job_after_autofix": {
+  "skin": "house",
+  "theme": "spectacle",
+  "style": "lines",
+  "template": "trailer",
+  "pace_ok": true,
+  "layout": "showcase",
+  "showcase_bg": "blur",
+  "showcase_fit": "full",
+  "showcase_rows": 3,
+  "head_size": 76,
+  "max_zoom": 2.0,
+  "built_by": "production-2",
+  "audio_split": false,
+  "speech_keep": false,
+  "sfx_ok": "one uncut stretch, picture and sound from the same seconds",
+  "person_photo": "none",
+  "subject_person": false,
+  "lines": [
+   [
+    0,
+    0,
+    [
+     [
+      " ",
+      {}
+     ]
+    ]
+   ]
+  ],
+  "name": "the-house-wants-more-teaser-direct",
+  "story": "2027-01-01-the-house-wants-more-saudi-coop-horror",
+  "game": "The House Wants More",
+  "game_short": "The House Wants More",
+  "game_key": "the house wants more",
+  "game_aliases": [
+   "The House Wants More"
+  ],
+  "genre": [
+   "horror"
+  ],
+  "label": "جديد",
+  "chip": "جديد",
+  "certainty": "confirmed",
+  "kind_news": "trailer",
+  "headline": "لعبة The House Wants More\nرعب بدبلجة عربية في 2027",
+  "pace_reason": "the teaser itself runs as one uncut stretch with no lines under it",
+  "source": "المصدر: Madebysoshi (متجر Steam)",
+  "date": "2027-01-01",
+  "texts": {
+   "instagram": "جديد: لعبة الرعب التعاونية The House Wants More بدبلجة صوتية عربية\n\nكشف المطوّر Madebysoshi عن اللعبة بعرض تشويقي، وهو مطوّر سعودي بحسب موقع tbreak. يتحكم من 1 إلى 6 لاعبين بدمى خشبية صغيرة، ويجمعون كنوزًا مسحورة من بيت يتغيّر كل ليلة. وتصل إلى Steam بالوصول المبكر خلال 2027، ولم يُعلن سعرها ولا يوم إصدارها.\n\nالمصدر: Steam وموقع tbreak\n\n#ألعاب #أخبار_الألعاب #TheHouseWantsMore",
+   "x": "جديد: عرض تشويقي للعبة الرعب التعاونية The House Wants More. تصل إلى Steam بالوصول المبكر خلال 2027 بدبلجة صوتية عربية.",
+   "reel_x": "جديد: عرض تشويقي للعبة الرعب التعاونية The House Wants More. تصل إلى Steam بالوصول المبكر خلال 2027 بدبلجة صوتية عربية.",
+   "threads": "جديد: عرض تشويقي للعبة الرعب التعاونية The House Wants More من تطوير Madebysoshi. يلعبها من 1 إلى 6 لاعبين، وتصل إلى Steam بالوصول المبكر خلال 2027 بدبلجة صوتية عربية.\n\nالمصدر: Steam",
+   "reel_threads": "جديد: عرض تشويقي للعبة الرعب التعاونية The House Wants More من تطوير Madebysoshi. يلعبها من 1 إلى 6 لاعبين، وتصل إلى Steam بالوصول المبكر خلال 2027 بدبلجة صوتية عربية.\n\nالمصدر: Steam"
+  },
+  "footage": [
+   {
+    "file": "thwm-teaser.mp4",
+    "repo": "live/2027-01-01/thwm-teaser.mp4",
+    "own_trailer": true,
+    "published": "2027-01-01",
+    "seconds": 106
+   },
+   {
+    "file": "thwm-cover.jpg",
+    "repo": "live/2027-01-01/thwm-cover.jpg",
+    "kind": "keyart",
+    "subject": true,
+    "published": "2027-01-01"
+   }
+  ],
+  "footage_source": "https://store.steampowered.com/app/5265940",
+  "story_class": "trailer",
+  "story_class_why": "the news is the game's announcement teaser: one uncut stretch, its own sound",
+  "shots": [
+   [
+    "thwm-teaser.mp4",
+    1.2,
+    90.8,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    0,
+    "المصدر: Madebysoshi (متجر Steam)",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ],
+  "track": [
+   "thwm-teaser.mp4",
+   1.2
+  ],
+  "opener": {
+   "cover_fixed": true,
+   "cover_at": [
+    [
+     "thwm-cover.jpg",
+     0
+    ]
+   ]
+  },
+  "cover_at": [
+   [
+    "thwm-cover.jpg",
+    0
+   ]
+  ],
+  "opener_hook": "رعب بدبلجة عربية\nلعبة The House Wants More",
+  "hook_short": "رعب بدبلجة عربية\nلعبة The House Wants More",
+  "hook": "رعب بدبلجة عربية\nلعبة The House Wants More",
+  "hook_first": {
+   "block": "رعب بدبلجة عربية",
+   "line": "في The House Wants More"
+  },
+  "decision_log": {
+   "new": "the announcement of a new co-op horror game with Arabic voice",
+   "cover": "(a) the developer's key art with logo, Steam library capsule",
+   "cut": "one uncut stretch 1.2 to 92.0 s of the Steam announcement teaser, ending on its own blackout; the last seconds (end card) left out"
+  },
+  "reel_check": {
+   "source read and first report noted": "yes: Steam page, tbreak 1 Jan 16:00Z",
+   "not already posted (ledger find)": "yes: no Reel in Buffer",
+   "angle before lines": "yes: the teaser itself, Arabic voice",
+   "footage first, official": "yes: the Steam page teaser",
+   "credit on every clip": "yes: source on screen",
+   "sound": "yes: the teaser's own sound",
+   "release verbs and house rules": "yes: no em dash, Western digits, no command verbs",
+   "names match names-ar": "yes: Latin names as printed",
+   "picture matches the lines": "yes: no story lines"
+  },
+  "out": "cards/2027-01/the-house-wants-more-teaser-direct-reel-v1.mp4",
+  "cut_ok": [
+   [
+    "thwm-teaser.mp4",
+    1.2,
+    "the official teaser runs as one uncut stretch; its own scene cuts, black beats and fades are part of it"
+   ]
+  ],
+  "drift_ok": [
+   [
+    "thwm-teaser.mp4",
+    1.2,
+    "the official teaser runs as one uncut stretch; its own scene cuts, black beats and fades are part of it"
+   ]
+  ],
+  "letterbox_ok": [
+   [
+    "thwm-teaser.mp4",
+    1.2,
+    "the official teaser runs as one uncut stretch; its own scene cuts, black beats and fades are part of it"
+   ]
+  ],
+  "frame_ok": [
+   [
+    "thwm-teaser.mp4",
+    1.2,
+    "the official teaser runs as one uncut stretch; its own scene cuts, black beats and fades are part of it"
+   ]
+  ],
+  "text_fit": {
+   "fitted": true,
+   "result": "fallback"
+  },
+  "stations": {
+   "text_fit": {
+    "result": "fallback",
+    "at": "2027-01-01T18:32:26Z",
+    "what": "fallback: the fit left a line empty; the lines kept as written"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "fallback",
+    "at": "2027-01-01T18:32:26Z",
+    "what": "fallback: the fit left a line empty; the lines kept as written",
+    "station": "text_fit"
+   }
+  ]
+ }
+}
