@@ -23259,7 +23259,8 @@
   "forms": {
    "quick": {
     "slot": "2027-01-01T08:30:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "reel": {
     "slot": "2027-01-01T05:15:00Z",
@@ -23267,13 +23268,29 @@
    },
    "story": {
     "slot": "2027-01-01T08:30:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2027-01-01T05:15:00Z",
-  "since": "2027-01-01T04:38:26Z",
+  "note": "quick live 2027-01-01T04:30:05Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2027-01-01T04:30:05Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2027-01-01T04:30:20Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2027-01-01T04:30:05Z",
+  "quick_at": "2027-01-01T04:30:05Z",
+  "since": "2027-01-01T04:30:05Z",
   "slot": "2027-01-01T05:15:00Z",
-  "state": "scheduled"
+  "state": "published",
+  "story_at": "2027-01-01T04:30:20Z"
  },
  "2027-01-01-sonic-mania-3d-pitch-whitehead-interview": {
   "commission": "reel",
