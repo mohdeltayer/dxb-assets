@@ -1,0 +1,38 @@
+{
+ "story": "2027-01-01-games-turning-twenty-in-2027",
+ "state": "sent_back",
+ "rounds": [
+  {
+   "at": "2027-01-01T00:37:40Z",
+   "by": "ad32b87d5eb7cbf37",
+   "file": "../fin/r2.mp4",
+   "sha": "02fcb828097fd5b1886db559ff89d0f110d8591a476b86f44794f4a9cf9903a4",
+   "cap_hash": "026f31eb917d1fbd37fbaa45336b584659287a77afcbddb216e2dbe5cf3c5ba7",
+   "believes": [
+    "Four games released in 2007 (STALKER: Shadow of Chernobyl in March, BioShock in August, Portal in October, Call of Duty 4 in November) turn twenty in 2027.",
+    "The release dates are confirmed and come from the Steam store pages.",
+    "A viewer may take the cube and portal shot for BioShock, and the Call of Duty shots for the part of the line about Portal."
+   ],
+   "faults": [
+    {
+     "kind": "footage",
+     "severity": "blocking",
+     "where": "frame 20.5s",
+     "text": "Portal gameplay (companion cube, portal gun, orange portal) under «وصدرت BioShock في أغسطس من العام نفسه.»",
+     "why": "Another game's picture is shown, sharp and full, under the BioShock line, so a first-time viewer could believe it is BioShock. The footage changes to Portal before the text does; the sampled frames under the Portal line (23.0s and the frame before it on the sheet order) show Call of Duty 4.",
+     "owner": "assets"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "label",
+     "severity": "minor",
+     "where": "cover",
+     "text": "Blue «رسمي» chip on an anniversary roundup",
+     "why": "This is the outlet's own compiled piece (green by the colour rule). The release dates are on the official store pages, but no company announced the anniversary."
+    }
+   ],
+   "result": "sent_back"
+  }
+ ]
+}
