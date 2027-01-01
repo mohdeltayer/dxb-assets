@@ -23203,22 +23203,27 @@
    },
    "reel": {
     "slot": "2027-01-01T07:45:00Z",
-    "state": "scheduled"
+    "state": "published"
    }
   },
-  "note": "quick live 2027-01-01T06:55:00Z; Reel owed (was: scheduled)",
+  "note": "reel live 2027-01-01T07:46:06Z (was: quick_out)",
   "published": [
    {
     "kind": "quick",
     "published_at": "2027-01-01T06:55:00Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2027-01-01T07:46:06Z"
    }
   ],
   "published_at": "2027-01-01T06:55:00Z",
   "quick_at": "2027-01-01T06:55:00Z",
-  "since": "2027-01-01T06:55:00Z",
+  "reel_at": "2027-01-01T07:46:06Z",
+  "since": "2027-01-01T07:46:06Z",
   "slot": "2027-01-01T07:45:00Z",
-  "state": "quick_out"
+  "state": "published"
  },
  "2027-01-01-ffxiv-taiwan-name-ban-lawsuit-dismissed": {
   "commission": "quick",
