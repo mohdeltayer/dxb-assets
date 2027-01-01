@@ -23652,14 +23652,18 @@
     "slot": "2027-01-02T00:35:00+04:00",
     "state": "scheduled"
    },
+   "reel": {
+    "slot": "2027-01-01T21:30:00Z",
+    "state": "scheduled"
+   },
    "story": {
     "slot": "2027-01-02T00:35:00+04:00",
     "state": "scheduled"
    }
   },
-  "note": "story scheduled for 2027-01-02T00:35:00+04:00",
-  "since": "2027-01-01T20:13:15Z",
-  "slot": "2027-01-02T00:35:00+04:00",
+  "note": "reel scheduled for 2027-01-01T21:30:00Z",
+  "since": "2027-01-01T20:41:30Z",
+  "slot": "2027-01-01T21:30:00Z",
   "state": "scheduled"
  },
  "2027-01-01-skyblivion-release-date-march-20-2027": {
@@ -23889,7 +23893,8 @@
    },
    "reel": {
     "slot": "2027-01-01T20:30:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": "2027-01-01T23:45:00+04:00",
@@ -23897,7 +23902,7 @@
     "via": "buffer"
    }
   },
-  "note": "quick live 2027-01-01T19:45:44Z; Reel owed (was: scheduled)",
+  "note": "reel live 2027-01-01T20:32:00Z (was: quick_out)",
   "published": [
    {
     "kind": "quick",
@@ -23908,13 +23913,18 @@
     "kind": "story",
     "published_at": "2027-01-01T19:45:44Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2027-01-01T20:41:30Z"
    }
   ],
   "published_at": "2027-01-01T19:45:44Z",
   "quick_at": "2027-01-01T19:45:44Z",
-  "since": "2027-01-01T19:45:44Z",
+  "reel_at": "2027-01-01T20:41:30Z",
+  "since": "2027-01-01T20:32:00Z",
   "slot": "2027-01-01T20:30:00Z",
-  "state": "quick_out",
+  "state": "published",
   "story_at": "2027-01-01T19:45:44Z"
  },
  "2027-01-01-the-evil-in-our-bed-out-now": {
