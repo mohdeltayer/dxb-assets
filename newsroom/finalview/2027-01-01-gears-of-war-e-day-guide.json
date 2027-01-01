@@ -41,6 +41,39 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2027-01-01T08:19:35Z",
+   "by": "a0abc59856e65f0ab",
+   "file": "cards/2027-01/gears-of-war-e-day-guide-direct-reel-v3.mp4",
+   "sha": "47e9e34634854424ebf442090e9c94b447e1f5227939d7bb00336dc73b6d6aa4",
+   "cap_hash": "04fe62d0e968b1bca56db77321e6616fa1c2c267ac7ce465bd0ee4f7abfc5dcd",
+   "believes": [
+    "هذا دليل من Digital Lounge للعبة Gears of War: E-Day، وليس خبرًا عاجلًا أو تسريبًا",
+    "اللعبة صدرت يوم 6 أكتوبر 2026 من تطوير The Coalition",
+    "قصتها تقع قبل أول أجزاء السلسلة بـ14 عامًا، حين خرجت وحوش Locust من تحت الأرض",
+    "اللعبة تدعم العربية من دون أصوات عربية",
+    "اللقطات من عرض القصة الخاص باللعبة"
+   ],
+   "faults": [
+    {
+     "kind": "cover_not_full",
+     "where": "cover",
+     "text": "headline crosses the picture edge at 0.9 s",
+     "why": "the cover must be one picture full screen (cover_one_pattern): the cover station rebuilds it; the viewer cannot clear this (not cleared by the viewer)",
+     "owner": "cover"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "cover",
+     "text": "أول يوم في Gears of War",
+     "why": "قد تُفهم للحظة على أنها «يومك الأول في اللعبة» لا «أول يوم في الحرب»؛ السطر «لعبة Gears of War: E-Day» وعنوان «بداية الحرب» يوضحان المقصود"
+    }
+   ],
+   "result": "sent_back"
   }
  ]
 }
