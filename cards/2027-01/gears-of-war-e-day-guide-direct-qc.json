@@ -1,6 +1,6 @@
 {
  "name": "gears-of-war-e-day-guide-direct",
- "out": "cards/2027-01/gears-of-war-e-day-guide-direct-reel-v1.mp4",
+ "out": "cards/2027-01/gears-of-war-e-day-guide-direct-reel-v3.mp4",
  "verdict": "pass",
  "warnings": [
   {
@@ -29,23 +29,11 @@
   },
   {
    "stage": "look",
-   "detail": "theme spectacle would be the third in a row (genshin-continuation-of-fate-direct, ffxi-2027-plans-direct); pick the next nearest to the game's palette from cold, stylized, playful, emerald, gold (no three in a row, 9 Nov 2026); rendering with theme emerald, the one rested longest"
+   "detail": "theme spectacle would be the third in a row (genshin-continuation-of-fate-direct, ffxi-2027-plans-direct); pick the next nearest to the game's palette from cold, stylized, playful, emerald, gold (no three in a row, 9 Nov 2026); rendering with theme playful, the one rested longest"
   },
   {
-   "stage": "line count",
-   "detail": "3 lines; keep a sentence to 2 over the strip: تعود القصة إلى 14 عامًا قبل أول أجزاء\nالسلسلة، حين خرجت وحوش Locust\nمن تحت الأرض."
-  },
-  {
-   "stage": "line count",
-   "detail": "3 lines; keep a sentence to 2 over the strip: صدرت يوم 6 أكتوبر 2026 من\nتطوير The Coalition، وتدعم العربية\nمن دون أصوات عربية."
-  },
-  {
-   "stage": "line count",
-   "detail": "3 lines; keep a sentence to 2 over the strip: تعود القصة إلى 14 عامًا قبل أول أجزاء\nالسلسلة، حين خرجت وحوش Locust\nمن تحت الأرض."
-  },
-  {
-   "stage": "line count",
-   "detail": "3 lines; keep a sentence to 2 over the strip: صدرت يوم 6 أكتوبر 2026 من\nتطوير The Coalition، وتدعم العربية\nمن دون أصوات عربية."
+   "stage": "pace",
+   "detail": "pace: nothing changes for 4.2 s at 0.0 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
   }
  ],
  "ladder": [
@@ -74,17 +62,19 @@
    "why": "3.8 s of 6.3 s: shot 1 lengthened by 2.59 s"
   }
  ],
- "job_to_pass_min": 5.5,
- "at": "2027-01-01T07:32:17Z",
+ "job_to_pass_min": 5.6,
+ "at": "2027-01-01T07:46:51Z",
  "findings": [],
  "notes": [
-  "length 14.9 s before the end card (target 12 to 20 s)",
+  "length 17.4 s before the end card (target 12 to 20 s)",
+  "pace: nothing changes for 4.2 s at 0.0 (change every 4 s)",
   "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
-  "render_job: lifeless: {\"score\": 16.4, \"still_share\": 0.098, \"longest_still\": 1.7, \"cuts_per_10s\": 1.73, \"held_under_text\": 0.023, \"secs\": 17.3, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+  "render_job: lifeless: {\"score\": 17.7, \"still_share\": 0.091, \"longest_still\": 1.8, \"cuts_per_10s\": 1.52, \"held_under_text\": 0.015, \"secs\": 19.8, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}",
+  "estimate: headline: 23 characters on one line with a Latin name: about 22 fit; cut or rebreak (estimate; the server font check is final)"
  ],
  "autofixed": [],
- "job_sha": "0fa90ba07725c80213f87cc95eed9c62151e5646",
- "dispatches": 2,
+ "job_sha": "fb0b739e2c392c45a078f1fde6fefe7d497943ef",
+ "dispatches": 3,
  "source_summary": {
   "min_height": 1080,
   "max_zoom": 0.56,
@@ -110,14 +100,13 @@
  },
  "job_path": "jobs/done/gears-of-war-e-day-guide-direct.json",
  "stage_minutes": {
-  "queue": 0.03,
-  "setup": 0.08,
-  "fetch": 0.09,
-  "shots": 0.95,
-  "checks": 0.61,
-  "render": 2.3,
+  "queue": 0.02,
+  "setup": 0.12,
+  "fetch": 0.06,
+  "shots": 0.94,
+  "checks": 0.62,
+  "render": 2.56,
   "after": 0.45,
-  "upload": 0.07,
-  "job": 4.42
+  "job": 4.65
  }
 }

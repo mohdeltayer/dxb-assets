@@ -37,7 +37,7 @@
  "chip": "دليل",
  "certainty": "ours",
  "kind_news": "news",
- "headline": "دليلك إلى Gears of War",
+ "headline": "بداية الحرب: دليلك\nإلى Gears of War: E-Day",
  "source": "المصدر: Steam",
  "date": "2027-01-01",
  "footage": [
@@ -52,11 +52,11 @@
    "exact_game_ok": true
   },
   {
-   "file": "gw-cover.jpg",
-   "repo": "live/2027-01-01/gw-cover.jpg",
+   "file": "gw-cover2.jpg",
+   "repo": "live/2027-01-01/gw-cover2.jpg",
    "kind": "keyart",
    "subject": true,
-   "note": "frame of Marcus Fenix from the official Story Trailer, cropped to 9:16, no printed title",
+   "note": "official Steam store screenshot of the squad, cropped to 9:16 on Marcus Fenix; no blood, no printed title",
    "game": "Gears of War: E-Day",
    "exact_game_ok": true
   }
@@ -68,14 +68,14 @@
   "cover_fixed": true,
   "cover_at": [
    [
-    "gw-cover.jpg",
+    "gw-cover2.jpg",
     0
    ]
   ]
  },
  "cover_at": [
   [
-   "gw-cover.jpg",
+   "gw-cover2.jpg",
    0
   ]
  ],
@@ -83,7 +83,7 @@
  "hook_short": "دليلك إلى\nGears of War",
  "opener_hook": "دليلك إلى\nGears of War",
  "hook_first": {
-  "block": "أول يوم للغزو",
+  "block": "أول يوم\nفي Gears of War",
   "line": "لعبة Gears of War: E-Day",
   "line_at": "below"
  },
@@ -182,7 +182,7 @@
    ]
   ]
  ],
- "out": "cards/2027-01/gears-of-war-e-day-guide-direct-reel-v1.mp4",
+ "out": "cards/2027-01/gears-of-war-e-day-guide-direct-reel-v3.mp4",
  "texts": {
   "instagram": "دليلك إلى Gears of War: E-Day\n\nدليل: لعبة تصويب من تطوير The Coalition ونشر Xbox Game Studios، صدرت يوم 6 أكتوبر 2026. تعود قصتها إلى 14 عامًا قبل أول أجزاء السلسلة، ويعيش فيها اللاعب مع Marcus Fenix ورفيقه Dominic Santiago أول خروج لوحوش Locust من تحت الأرض. ويمكن لعب القصة منفردًا، أو ضمن فريق لا يتجاوز 4 لاعبين عبر الإنترنت. وتدرج صفحتها على Steam العربية بين لغاتها، من دون أصوات عربية.\n\nالمصدر: متجر Steam\n\n#ألعاب #أخبار_الألعاب #GearsOfWar #GearsEDay",
   "x": "دليل: كيف بدأت حرب Gears of War؟ لعبة E-Day تعود إلى 14 عامًا قبل الجزء الأول، وتدعم العربية على Steam من دون أصوات عربية.",
@@ -192,7 +192,7 @@
  },
  "decision_log": {
   "new": "the E-Day origin story: the first day of the Locust invasion",
-  "cover": "(b) a frame of Marcus Fenix from the official Story Trailer on Steam",
+  "cover": "(c) the game's official Steam store screenshot, cropped on Marcus Fenix; the trailer frame was dropped for a bleeding cut on the lip",
   "job": "direct job, evergreen guide, next free owned slot",
   "crop": "whole 16:9 frame in the showcase layout"
  },
@@ -207,5 +207,9 @@
   "names match names-ar": "yes",
   "picture matches the lines": "yes",
   "no graphic content in any shot": "yes: frames viewed at 3 a second"
+ },
+ "rerender": {
+  "reason": "final viewing: a bleeding cut on the cover face, and the header promised a series guide",
+  "note": "new official cover picture and header naming E-Day"
  }
 }
