@@ -23443,7 +23443,8 @@
    },
    "reel": {
     "slot": "2027-01-01T18:30:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": "2027-01-01T21:30:00+04:00",
@@ -23451,7 +23452,7 @@
     "via": "buffer"
    }
   },
-  "note": "quick live 2027-01-01T17:30:30Z; Reel owed (was: scheduled)",
+  "note": "reel live 2027-01-01T19:02:04Z (was: quick_out)",
   "published": [
    {
     "kind": "quick",
@@ -23462,13 +23463,19 @@
     "kind": "story",
     "published_at": "2027-01-01T17:30:30Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2027-01-01T18:31:00Z",
+    "via": "buffer"
    }
   ],
   "published_at": "2027-01-01T17:30:30Z",
   "quick_at": "2027-01-01T17:30:30Z",
-  "since": "2027-01-01T17:30:30Z",
+  "reel_at": "2027-01-01T18:31:00Z",
+  "since": "2027-01-01T19:02:04Z",
   "slot": "2027-01-01T18:30:00Z",
-  "state": "quick_out",
+  "state": "published",
   "story_at": "2027-01-01T17:30:30Z"
  },
  "2027-01-01-marvel-tokon-fighting-souls-guide": {
@@ -23734,7 +23741,8 @@
    },
    "reel": {
     "slot": "2027-01-01T17:55:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": "2027-01-01T22:00:00+04:00",
@@ -23742,8 +23750,13 @@
     "via": "buffer"
    }
   },
-  "note": "quick live 2027-01-01T18:00:30Z; Reel owed (was: scheduled)",
+  "note": "reel live 2027-01-01T19:02:04Z (was: quick_out)",
   "published": [
+   {
+    "kind": "reel",
+    "published_at": "2027-01-01T17:56:00Z",
+    "via": "buffer"
+   },
    {
     "kind": "quick",
     "published_at": "2027-01-01T18:00:30Z",
@@ -23755,11 +23768,12 @@
     "via": "buffer"
    }
   ],
-  "published_at": "2027-01-01T18:00:30Z",
+  "published_at": "2027-01-01T17:56:00Z",
   "quick_at": "2027-01-01T18:00:30Z",
-  "since": "2027-01-01T18:00:30Z",
+  "reel_at": "2027-01-01T17:56:00Z",
+  "since": "2027-01-01T19:02:04Z",
   "slot": "2027-01-01T17:55:00Z",
-  "state": "quick_out",
+  "state": "published",
   "story_at": "2027-01-01T18:00:30Z"
  },
  "2027-01-01-star-wars-galactic-racer-guide": {
@@ -23818,11 +23832,15 @@
    "quick": {
     "slot": "2027-01-01T22:23:00+04:00",
     "state": "scheduled"
+   },
+   "reel": {
+    "slot": "2027-01-01T19:25:00Z",
+    "state": "scheduled"
    }
   },
-  "note": "quick scheduled for 2027-01-01T22:23:00+04:00 (was: building)",
-  "since": "2027-01-01T18:13:23Z",
-  "slot": "2027-01-01T22:23:00+04:00",
+  "note": "reel scheduled for 2027-01-01T19:25:00Z",
+  "since": "2027-01-01T19:02:04Z",
+  "slot": "2027-01-01T19:25:00Z",
   "state": "scheduled"
  },
  "2027-01-01-uae-child-digital-safety-law-deadline": {
