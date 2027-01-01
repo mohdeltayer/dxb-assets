@@ -1,0 +1,210 @@
+{
+ "theme": "spectacle",
+ "style": "lines",
+ "template": "trailer",
+ "skin": "house",
+ "cut": false,
+ "track": [
+  "sim-announce.mp4",
+  6.0
+ ],
+ "layout": "showcase",
+ "showcase_bg": "blur",
+ "showcase_fit": "full",
+ "showcase_rows": 3,
+ "head_size": 76,
+ "story_blocks": true,
+ "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+ "max_zoom": 2.0,
+ "built_by": "production-2",
+ "render_lane": "server",
+ "footage": [
+  {
+   "file": "sim-announce.mp4",
+   "url": "https://video.akamai.steamstatic.com/store_trailers/4231510/1795056094/50d7b29567005575f4bc13f8f471eed0ad040f98/1796148676/hls_264_master.m3u8?t=1796961702",
+   "stream": true,
+   "seconds": 34,
+   "start": 0,
+   "own_trailer": false,
+   "note": "official Steam store trailer (Announce)",
+   "exact_game_ok": true,
+   "game": "The Simpsons: Hit & Run"
+  },
+  {
+   "file": "simpsons-hr-capsule.jpg",
+   "repo": "live/2027-01-01/simpsons-hr-capsule.jpg",
+   "kind": "keyart",
+   "subject": true,
+   "note": "official Steam library capsule of the remaster: Homer and the announcement logo",
+   "exact_game_ok": true,
+   "game": "The Simpsons: Hit & Run"
+  }
+ ],
+ "blocked_add": [
+  [
+   "sim-announce.mp4",
+   29.5,
+   34,
+   "Steam slate"
+  ]
+ ],
+ "game_footage": false,
+ "game_aliases": [
+  "The Simpsons: Hit & Run",
+  "Simpsons: Hit & Run",
+  "Hit & Run"
+ ],
+ "footage_source": "steam:4231510",
+ "game": "The Simpsons: Hit & Run",
+ "game_short": "Simpsons: Hit & Run",
+ "game_key": "the simpsons hit run",
+ "genre": [
+  "racing",
+  "action"
+ ],
+ "opener": {
+  "auto": true,
+  "cover_fixed": true,
+  "cover_at": [
+   [
+    "simpsons-hr-capsule.jpg",
+    0
+   ]
+  ]
+ },
+ "cover_at": [
+  [
+   "simpsons-hr-capsule.jpg",
+   0
+  ]
+ ],
+ "shots": [
+  [
+   "sim-announce.mp4",
+   6.0,
+   5.4,
+   [
+    [
+     0.0,
+     0.5
+    ]
+   ]
+  ],
+  [
+   "sim-announce.mp4",
+   11.4,
+   7.2,
+   [
+    [
+     0.0,
+     0.5
+    ]
+   ]
+  ],
+  [
+   "sim-announce.mp4",
+   18.6,
+   6.2,
+   [
+    [
+     0.0,
+     0.5
+    ]
+   ]
+  ]
+ ],
+ "name": "simpsons-hit-and-run-esrb-teen-direct-cover",
+ "story": "2027-01-01-simpsons-hit-and-run-remaster-esrb-teen-rating",
+ "label": "رسمي",
+ "chip": "رسمي",
+ "certainty": "confirmed",
+ "kind_news": "news",
+ "story_class": "news",
+ "headline": "إعادة صنع Simpsons: Hit & Run\nتصنيفها للمراهقين",
+ "source": "المصدر: ESRB، Steam",
+ "date": "2027-01-01",
+ "lines": [
+  [
+   0,
+   0,
+   [
+    [
+     "منحت هيئة ESRB إعادة الصنع\nتصنيف المراهقين (T).",
+     {
+      "size": 40
+     }
+    ]
+   ]
+  ],
+  [
+   1,
+   1,
+   [
+    [
+     "وتذكر صفحة التصنيف فكاهة فجّة،\nوعنفًا خياليًا ودماءً وألفاظًا خفيفة.",
+     {
+      "size": 40
+     }
+    ]
+   ]
+  ],
+  [
+   2,
+   2,
+   [
+    [
+     "وتصدر اللعبة في صيف 2027،\nولم يُعلن يوم إصدارها.",
+     {
+      "size": 40
+     }
+    ]
+   ]
+  ]
+ ],
+ "spoken": "منحت هيئة ESRB إعادة الصنع تصنيف المراهقين (T). وتذكر صفحة التصنيف فكاهة فجّة، وعنفًا خياليًا ودماءً وألفاظًا خفيفة. وتصدر اللعبة في صيف 2027، ولم يُعلن يوم إصدارها.",
+ "credits": [
+  [
+   0,
+   2,
+   "المصدر: ESRB، Steam · اللقطات من عرض الإعلان الرسمي",
+   {
+    "size": 36,
+    "band": true
+   }
+  ]
+ ],
+ "hook": "إعادة صنع Simpsons: Hit & Run\nتصنيفها للمراهقين",
+ "opener_hook": "إعادة صنع Simpsons: Hit & Run\nتصنيفها للمراهقين",
+ "hook_first": {
+  "block": "تصنيف Hit & Run\nللمراهقين",
+  "line": "الإصدار صيف 2027"
+ },
+ "decision_log": {
+  "new": "ESRB Teen rating for the Hit & Run remaster, due summer 2027",
+  "cover": "(a) the remaster's own Steam library capsule: Homer whole with the announcement logo",
+  "footage": "the official Announce trailer on Steam"
+ },
+ "reel_check": {
+  "source read and first report noted": "yes: ESRB listing and Steam page",
+  "not already posted (ledger find)": "yes: quick post only",
+  "angle before lines": "yes: the rating and the platforms",
+  "footage first, official": "yes: official Steam trailer",
+  "credit on every clip": "yes",
+  "sound": "yes: the announcement trailer's own sound, one stretch from second 6, picture and sound from the same seconds",
+  "release verbs and house rules": "yes",
+  "names match names-ar": "yes",
+  "picture matches the lines": "yes: the remaster's own announcement trailer"
+ },
+ "texts": {
+  "instagram": "رسمي: إعادة صنع The Simpsons: Hit & Run تحصل على تصنيف المراهقين\n\nمنحت هيئة ESRB اللعبة تصنيف المراهقين (T) على PC وPS5 وSwitch 2 وXbox Series. وتذكر صفحة التصنيف فكاهة فجّة وعنفًا خياليًا ودماء خفيفة وألفاظًا خفيفة. وتنشر Activision اللعبة، ويطورها استوديو Beenox. وتصدر في صيف 2027، ولم يُعلن يوم إصدارها.\n\nالمصدر: ESRB وSteam\n\n#ألعاب #أخبار_الألعاب #TheSimpsonsHitAndRun #Activision",
+  "x": "رسمي: صنّفت هيئة ESRB إعادة صنع The Simpsons: Hit & Run للمراهقين (T)، وموعدها صيف 2027 من دون يوم محدد.",
+  "threads": "رسمي: صنّفت هيئة ESRB إعادة صنع The Simpsons: Hit & Run للمراهقين (T).\n\nهذه اللقطات من عرض الإعلان الرسمي، واللعبة من تطوير Beenox ونشر Activision، وتصدر في صيف 2027.\n\nالمصدر: ESRB وSteam",
+  "reel_x": "رسمي: صنّفت هيئة ESRB إعادة صنع The Simpsons: Hit & Run للمراهقين (T)، وموعدها صيف 2027 من دون يوم محدد.",
+  "reel_threads": "رسمي: صنّفت هيئة ESRB إعادة صنع The Simpsons: Hit & Run للمراهقين (T).\n\nهذه اللقطات من عرض الإعلان الرسمي، واللعبة من تطوير Beenox ونشر Activision، وتصدر في صيف 2027.\n\nالمصدر: ESRB وSteam"
+ },
+ "out": "cards/2027-01/simpsons-hit-and-run-esrb-teen-direct-reel-v2.mp4",
+ "cover_only": {
+  "from": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/ffd5180836bf037f71ab07cc297b85b8f65a676b/cards/2027-01/simpsons-hit-and-run-esrb-teen-direct-reel-v1.mp4",
+  "out": "cards/2027-01/simpsons-hit-and-run-esrb-teen-direct-reel-v2.mp4"
+ }
+}
