@@ -19,14 +19,39 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2027-01-01T13:21:18Z",
+   "by": "a12fdeda0246a2b4d",
+   "hash_read": "5139403a70fe93edd867c9a36cbadf081919fe2e088bbecc470e1a2e438ca43c",
+   "claims": 11,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "hook_short",
+     "text": "جوائز GTA VI\nبلغت 436 جائزة",
+     "why": "It drops «لعبة العام», so it says all of GTA VI's awards total 436. The source gives 436 for Game of the Year awards only."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2027-01-01T13:21:45Z",
+   "by": "a66f1499b0a481ae1",
+   "hash_read": "a2a52e9b7937287cd57be9d92ebea0381977578c3fabb7020f00fdd9e9202d83",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
+ "event": "other",
  "approval": {
-  "id": "ce-81e35b4796b1",
-  "hash": "81e35b4796b11a593948e4253967c461d9d099e528e287b823fdfd12b5256ce2",
-  "at": "2027-01-01T13:15:01Z",
-  "by": "a2e24b6eea87f5841",
-  "round": 2
- },
- "event": "other"
+  "id": "ce-a2a52e9b7937",
+  "hash": "a2a52e9b7937287cd57be9d92ebea0381977578c3fabb7020f00fdd9e9202d83",
+  "at": "2027-01-01T13:21:45Z",
+  "by": "a66f1499b0a481ae1",
+  "round": 4
+ }
 }
