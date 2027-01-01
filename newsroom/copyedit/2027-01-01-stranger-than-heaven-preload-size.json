@@ -10,14 +10,81 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2027-01-01T19:20:43Z",
+   "by": "a1dc2fd715396c798",
+   "hash_read": "62cdfea98945be8b013698bab8860fd26238a8b7e7d0837d9063b444f05e8f14",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "headline",
+     "text": "تحميلها المسبق 13 يناير",
+     "why": "The source gives 13 January only for the PS5 version. The game is also on Xbox Series X|S and PC, so without PS5 a viewer would take the date to apply to every platform."
+    },
+    {
+     "kind": "meaning",
+     "field": "opener_hook",
+     "text": "تحميلها المسبق 13 يناير",
+     "why": "Same: the PS5 limit on the pre-load date is missing."
+    },
+    {
+     "kind": "meaning",
+     "field": "hook",
+     "text": "تحميلها المسبق 13 يناير",
+     "why": "Same: the PS5 limit on the pre-load date is missing."
+    },
+    {
+     "kind": "meaning",
+     "field": "hook_short",
+     "text": "التحميل المسبق\nيوم 13 يناير",
+     "why": "Same: the PS5 limit on the pre-load date is missing."
+    },
+    {
+     "kind": "meaning",
+     "field": "hook_first_block",
+     "text": "التحميل المسبق\nيوم 13 يناير",
+     "why": "Read with hook_first_line, it says the game's pre-load is on 13 January on all platforms. The source says this only for PS5."
+    },
+    {
+     "kind": "unsupported",
+     "field": "post_instagram",
+     "text": "ولم تؤكد SEGA موعد التحميل المسبق بعد",
+     "why": "Neither source says that SEGA has not confirmed the date. The attribution to PlayStation Game Size is supported, but this statement about SEGA is not."
+    },
+    {
+     "kind": "unsupported",
+     "field": "post_reel_x",
+     "text": "ولم تؤكد SEGA الموعد بعد",
+     "why": "Neither source says that SEGA has not confirmed the date."
+    },
+    {
+     "kind": "unsupported",
+     "field": "post_reel_threads",
+     "text": "ولم تؤكد SEGA موعد التحميل المسبق بعد",
+     "why": "Neither source says that SEGA has not confirmed the date."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2027-01-01T19:21:13Z",
+   "by": "a979951a1ce3f7057",
+   "hash_read": "9375786ded29376e6e3f7d49405ac1d16840f6f2af292380b2b345ce12f75c94",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
+ "event": "other",
  "approval": {
-  "id": "ce-1e15cde5cdfc",
-  "hash": "1e15cde5cdfc48d9630828bd2dba9577143baf9d55ada8645a65023c06d2bc2e",
-  "at": "2027-01-01T19:11:52Z",
-  "by": "fresh-sonnet-reader-sth",
-  "round": 1
- },
- "event": "other"
+  "id": "ce-9375786ded29",
+  "hash": "9375786ded29376e6e3f7d49405ac1d16840f6f2af292380b2b345ce12f75c94",
+  "at": "2027-01-01T19:21:13Z",
+  "by": "a979951a1ce3f7057",
+  "round": 3
+ }
 }
