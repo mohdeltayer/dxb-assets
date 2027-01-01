@@ -1,10 +1,28 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2027-01-01T15:52:13Z",
- "seq": 2406,
+ "generated_at": "2027-01-01T16:05:17Z",
+ "seq": 2407,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
- "items": [],
+ "items": [
+  {
+   "id": 61541,
+   "source": "PlayStation Blog",
+   "source_kind": "official",
+   "title": "14 most-wanted PS5 games of early 2027",
+   "url": "https://blog.playstation.com/2027/01/01/14-most-wanted-ps5-games-of-early-2027/",
+   "published": "2027-01-01T16:00Z",
+   "first_seen": "2027-01-01T16:05:11Z",
+   "media": [
+    {
+     "type": "image",
+     "url": "https://blog.playstation.com/content/themes/playstation-2018/images/placeholder.svg"
+    }
+   ],
+   "breaking_source": true,
+   "breaking_seq": 2407
+  }
+ ],
  "recent": [
   {
    "id": 61540,
@@ -106,9 +124,9 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2027-01-01T15:50:21Z",
+  "last_poll_at": "2027-01-01T16:05:11Z",
   "sources_enabled": 112,
-  "sources_ok": 110,
+  "sources_ok": 112,
   "sources_failing": 0,
   "failed": []
  }
