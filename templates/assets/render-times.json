@@ -479303,5 +479303,116 @@
   "sound": "bed:rec_launch (news Reel over seven cut stretches of the Chunky trailer (Reveal trailer also checked): the cuts would break either trailer's own sound at every shot, so our bed)",
   "footage": true,
   "upload_secs": 4.0
+ },
+ {
+  "name": "kojima-od-assembly-direct-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2027-01-01T17:41Z",
+  "stages": {
+   "checks": 1.2,
+   "montage": 10.9,
+   "text": 31.3,
+   "audio": 0.4,
+   "outro": 8.2
+  },
+  "total": 52.0,
+  "lane": "selfhosted",
+  "queued_at": "2027-01-01T17:41Z",
+  "finished_at": "2027-01-01T17:41Z",
+  "render_min": 0.87,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "od-hall.jpg",
+    "still": true,
+    "zoom": 1.33
+   },
+   {
+    "shot": 1,
+    "file": "od-door.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 2,
+    "file": "od-poster.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 3,
+    "file": "od-poster.jpg",
+    "still": true,
+    "zoom": 1.78
+   }
+  ],
+  "source_summary": {
+   "min_height": null,
+   "max_zoom": 1.78,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": null,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "hook-first (named by the job: od-cover.jpg)",
+  "cover_rung": "hook-first: named picture",
+  "cover_art": "named by the job: od-cover.jpg",
+  "cover_rule4": "hook-first checks: a face cut by the edge, a character (76% in the tile), printed text (33.1% of the tile), the text covers printed text",
+  "cover_fallback": "hook-first, best available",
+  "cover_reason": "a face cut by the edge, a character (76% in the tile), printed text (33.1% of the tile), the text covers printed text",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -19.39,
+   "input_tp": -5.25,
+   "gain_db": 4.25,
+   "target": -14.0,
+   "card_untouched_from": 22.1,
+   "result": "fixed",
+   "what": "body -19.4 LUFS, -5.2 dBTP: one gain of +4.25 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 77.9,
+   "still_share": 0.895,
+   "longest_still": 6.0,
+   "cuts_per_10s": 0.45,
+   "held_under_text": 0.023,
+   "secs": 22.0,
+   "storybook": false,
+   "mode": "report-only",
+   "over": true
+  },
+  "pipeline": {
+   "fetch": 6.9,
+   "shots": 0.3,
+   "checks": 4.2,
+   "render": 96.8,
+   "after": 9.0
+  },
+  "softgate": {
+   "warnings": 3,
+   "ladder": []
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 117,
+  "queue_wait_secs": 1,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 967,
+  "peak_mem_mb": 2115,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 71446,
+  "peak_disk_mb": 72052,
+  "min_disk_free_mb": 174054,
+  "setup_min": 0.12,
+  "story": "kojima-od-assembly-direct",
+  "job_sha": "202601bbcda6fc6bc3c6531b78e204684a5a9ccd",
+  "dispatches": 1,
+  "sound": "bed:rec_hard_rock",
+  "footage": false
  }
 ]
