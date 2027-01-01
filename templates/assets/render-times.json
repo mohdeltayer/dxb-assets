@@ -479523,5 +479523,110 @@
   "sound": "trailer",
   "footage": true,
   "upload_secs": 4.0
+ },
+ {
+  "name": "the-house-wants-more-teaser-direct-reel-v3.mp4",
+  "profile": "standard",
+  "at": "2027-01-01T18:55Z",
+  "stages": {
+   "checks": 3.9,
+   "montage": 9.8,
+   "text": 10.5,
+   "audio": 0.4,
+   "outro": 7.0
+  },
+  "total": 31.6,
+  "lane": "selfhosted",
+  "queued_at": "2027-01-01T18:54Z",
+  "finished_at": "2027-01-01T18:55Z",
+  "render_min": 0.53,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "thwm-teaser.mp4",
+    "start": 70.3,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "mbps": 5.47,
+    "rows": 930,
+    "zoom": 0.56,
+    "zoom_fill": 2.06,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 0.56,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 2.06,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "job sets audio_split false"
+  },
+  "cover_source": "hook-first (named by the job: thwm-cover2.jpg)",
+  "cover_rung": "hook-first: named picture",
+  "cover_art": "named by the job: thwm-cover2.jpg",
+  "cover_rule4": "hook-first checks: no subject read",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -20.01,
+   "input_tp": -5.66,
+   "gain_db": 4.66,
+   "target": -14.0,
+   "card_untouched_from": 14.067,
+   "result": "fixed",
+   "what": "body -20.0 LUFS, -5.7 dBTP: one gain of +4.66 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 11.4,
+   "still_share": 0.129,
+   "longest_still": 0.8,
+   "cuts_per_10s": 3.57,
+   "held_under_text": 0.15,
+   "secs": 14.0,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 9.3,
+   "shots": 4.1,
+   "checks": 35.5,
+   "render": 102.6,
+   "after": 11.6
+  },
+  "softgate": {
+   "warnings": 9,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 0,
+     "step": "frames",
+     "why": "kept: black; no clear subject (76% empty); soft or blurred (3.2); soft or blurred (3.8); too dark"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 163,
+  "queue_wait_secs": 2,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1051,
+  "peak_mem_mb": 1938,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 72629,
+  "peak_disk_mb": 73304,
+  "min_disk_free_mb": 172802,
+  "setup_min": 0.1,
+  "story": "the-house-wants-more-teaser-direct",
+  "job_sha": "5b9c41a7e046ef94f5f2669b6572161cfd567321",
+  "dispatches": 2,
+  "sound": "trailer",
+  "footage": true
  }
 ]
