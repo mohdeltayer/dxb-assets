@@ -1,6 +1,6 @@
 {
  "story": "2026-12-31-gta-vi-hidden-reduce-vignetting-option",
- "state": "approved",
+ "state": "held",
  "rounds": [
   {
    "at": "2026-12-31T18:18:34Z",
@@ -69,14 +69,33 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2027-01-01T02:19:13Z",
+   "by": "a56ab8d1cb1f4e70a",
+   "hash_read": "74e6130dd425ead4a9c8241bf16d96d03573943491009524b8d0379e272badb2",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "hook_first_block",
+     "text": "تعتيم أخف",
+     "why": "Read with the line ('lighter darkening for the screen edges in GTA VI'), it tells the viewer the game's edge darkening is now lighter. In the source it is only a hidden option that is not enabled and that players cannot use. Nothing in the block or line says it is hidden, unavailable or only a dataminer's finding."
+    },
+    {
+     "kind": "meaning",
+     "field": "headline",
+     "text": "خيار مخفي\nلتعتيم الحواف",
+     "why": "This reads as 'a hidden option to darken the edges', the opposite of the source. The option is 'Reduce Vignetting', which softens the darkening. The headline needs to say it reduces it."
+    }
+   ],
+   "result": "held"
   }
  ],
  "event": "other",
- "approval": {
-  "id": "ce-b748b1cc6503",
-  "hash": "b748b1cc65039bceae573d7a0c106d39da612f88b392e185285296a0338ff13f",
-  "at": "2027-01-01T01:37:41Z",
-  "by": "sonnet-a7ec",
-  "round": 6
+ "held": {
+  "at": "2027-01-01T02:19:13Z",
+  "reason": "meaning: تعتيم أخف (Read with the line ('lighter darkening for the screen edges in GTA VI'), it tells the viewer the game's edge darkening is now lighter. In the source it is only a hidden option that is not enabled and that players cannot use. Nothing in the block or line says it is hidden, unavailable or only a dataminer's finding.); meaning: خيار مخفي\nلتعتيم الحواف (This reads as 'a hidden option to darken the edges', the opposite of the source. The option is 'Reduce Vignetting', which softens the darkening. The headline needs to say it reduces it.)"
  }
 }
