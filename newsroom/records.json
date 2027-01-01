@@ -23655,7 +23655,7 @@
    },
    "reel": {
     "slot": "2027-01-01T21:30:00Z",
-    "state": "scheduled"
+    "state": "published"
    },
    "story": {
     "slot": "2027-01-02T00:35:00+04:00",
@@ -23663,7 +23663,7 @@
     "via": "buffer"
    }
   },
-  "note": "quick live 2027-01-01T20:35:09Z; Reel owed (was: scheduled)",
+  "note": "reel live 2027-01-01T21:30:49Z (was: quick_out)",
   "published": [
    {
     "kind": "story",
@@ -23674,13 +23674,18 @@
     "kind": "quick",
     "published_at": "2027-01-01T20:35:09Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2027-01-01T21:50:30Z"
    }
   ],
   "published_at": "2027-01-01T20:35:00Z",
   "quick_at": "2027-01-01T20:35:09Z",
-  "since": "2027-01-01T20:35:09Z",
+  "reel_at": "2027-01-01T21:50:30Z",
+  "since": "2027-01-01T21:30:49Z",
   "slot": "2027-01-01T21:30:00Z",
-  "state": "quick_out",
+  "state": "published",
   "story_at": "2027-01-01T20:35:00Z"
  },
  "2027-01-01-skyblivion-release-date-march-20-2027": {
@@ -24037,13 +24042,22 @@
   "forms": {
    "quick": {
     "slot": "2027-01-02T01:45:00+04:00",
-    "state": "scheduled"
+    "state": "published"
    }
   },
-  "note": "quick scheduled for 2027-01-02T01:45:00+04:00 (was: building)",
-  "since": "2027-01-01T21:17:50Z",
+  "note": "held: quick post done, Reel not made: three renders, the last viewing noted gore-like detail on a zombie (hard stop rule); first report over 24 h old (was: quick_out)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2027-01-01T21:45:14Z"
+   }
+  ],
+  "published_at": "2027-01-01T21:45:14Z",
+  "quick_at": "2027-01-01T21:45:14Z",
+  "reason": "quick post done, Reel not made: three renders, the last viewing noted gore-like detail on a zombie (hard stop rule); first report over 24 h old",
+  "since": "2027-01-01T21:50:30Z",
   "slot": "2027-01-02T01:45:00+04:00",
-  "state": "scheduled"
+  "state": "held"
  },
  "2027-01-02-weekly-recap-dec26-jan1-r2": {
   "commission": "reel",
