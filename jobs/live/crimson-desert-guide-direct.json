@@ -83,8 +83,8 @@
  "hook_short": "ترجمة عربية\nفي Crimson Desert",
  "opener_hook": "ترجمة عربية\nفي Crimson Desert",
  "hook_first": {
-  "block": "عالم مفتوح\nبترجمة عربية",
-  "line": "لعبة Crimson Desert",
+  "block": "لعبة Crimson Desert\nبترجمة عربية",
+  "line": "عالم مفتوح",
   "line_at": "below"
  },
  "bed_reason": "an explainer over short stretches of the trailer; our music",
@@ -180,17 +180,41 @@
   [
    "crimson-desert-hero-kliff.jpg",
    0,
-   2.6,
+   3.2,
    0.65
   ]
  ],
  "lines": [
   [
    0,
+   2,
+   [
+    [
+     "في قارة Pywel، يسعى Kliff\nإلى جمع رفاقه من جديد.",
+     {
+      "size": 40
+     }
+    ]
+   ]
+  ],
+  [
+   3,
+   5,
+   [
+    [
+     "تتنقل في عالم مفتوح على\nالخيل، وحتى على ظهر تنين.",
+     {
+      "size": 40
+     }
+    ]
+   ]
+  ],
+  [
+   6,
    7,
    [
     [
-     "في قارة Pywel، يسعى Kliff إلى جمع رفاقه من جديد.\nتتنقل في عالم مفتوح على الخيل، وحتى على ظهر تنين.\nوتدعم نسخة Steam العربية في الترجمة والواجهة.",
+     "وتدعم نسخة Steam العربية\nفي الترجمة والواجهة.",
      {
       "size": 40
      }
@@ -198,7 +222,7 @@
    ]
   ]
  ],
- "out": "cards/2027-01/crimson-desert-guide-direct-reel-v1.mp4",
+ "out": "cards/2027-01/crimson-desert-guide-direct-reel-v2.mp4",
  "texts": {
   "instagram": "دليلك إلى Crimson Desert\n\nدليل: لعبة أكشن ومغامرة في عالم مفتوح من تطوير Pearl Abyss، صدرت يوم 19 مارس 2026. تدور في قارة Pywel، وتلعبون فيها بشخصية Kliff الساعي إلى جمع رفاقه وإعادة بناء فصيلهم Greymane. وتنضم إلى الرحلة شخصيتان أخريان يمكن اللعب بهما، هما Oongka وDamiane. وتدعم اللعبة على Steam اللغة العربية في الترجمة والواجهة، من دون أصوات عربية.\n\nالمصدر: متجر Steam\n\n#ألعاب #أخبار_الألعاب #CrimsonDesert #PearlAbyss",
   "x": "دليل: Crimson Desert مغامرة في عالم مفتوح من تطوير Pearl Abyss، وتدعم العربية على Steam في الترجمة والواجهة.",
@@ -223,26 +247,45 @@
   "no graphic content in any shot": "yes: frame strips viewed for every stretch used"
  },
  "rerender": {
-  "reason": "render error fix",
-  "note": "still shot focus given as a number; lines shortened so the server does not re-flow them"
+  "reason": "burned-in trailer text and cover",
+  "note": "v1 showed the trailer's English title card and its cover did not name the game"
  },
- "text_fit": {
-  "fitted": true,
-  "result": "fixed"
- },
- "stations": {
-  "text_fit": {
-   "result": "fixed",
-   "at": "2027-01-01T22:31:55Z",
-   "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it"
-  }
- },
- "stations_log": [
-  {
-   "result": "fixed",
-   "at": "2027-01-01T22:31:55Z",
-   "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it",
-   "station": "text_fit"
-  }
+ "blocked_add": [
+  [
+   "cd-trailer.mp4",
+   11.5,
+   13.9,
+   "on-screen English title text"
+  ],
+  [
+   "cd-trailer.mp4",
+   14.5,
+   16.9,
+   "on-screen English title text"
+  ],
+  [
+   "cd-trailer.mp4",
+   20.0,
+   22.6,
+   "on-screen English title text"
+  ],
+  [
+   "cd-trailer.mp4",
+   27.8,
+   31.2,
+   "on-screen English title text"
+  ],
+  [
+   "cd-trailer.mp4",
+   34.9,
+   37.9,
+   "on-screen English title text"
+  ],
+  [
+   "cd-trailer.mp4",
+   49.2,
+   64.0,
+   "on-screen English title text"
+  ]
  ]
 }
