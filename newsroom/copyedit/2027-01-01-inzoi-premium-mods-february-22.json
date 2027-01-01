@@ -10,14 +10,46 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2027-01-01T15:15:05Z",
+   "by": "ab06eac3d00262976",
+   "hash_read": "273a6dba8bd9540ca5c7e3e4314c5c413c23031c819edb2c74cd752380622428",
+   "claims": 7,
+   "mechanical_fixed": [
+    {
+     "field": "post_instagram",
+     "from": "وتنطلق يوم 22 فبراير 2027، ولا يأخذ",
+     "to": "ولا يأخذ"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "grammar",
+     "field": "post_threads",
+     "text": "وتنطلق يوم 22 فبراير 2027، ولا يأخذ",
+     "why": "التكرار نفسه: موعد الوصول مذكور مرتين متتاليتين. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "ولا يأخذ"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2027-01-01T15:15:34Z",
+   "by": "af2db69a3d3fb200a",
+   "hash_read": "5be090a22baef423f352007862d7cb0101abada679d6006cfda73ff78916e712",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
+ "event": "other",
  "approval": {
-  "id": "ce-7f45650328c0",
-  "hash": "7f45650328c0e87966d702e21652cb38d2e13b2cb4b77634c8a7d64f56ae4b87",
-  "at": "2027-01-01T15:11:05Z",
-  "by": "abf889dbd7853e710",
-  "round": 1
- },
- "event": "other"
+  "id": "ce-5be090a22bae",
+  "hash": "5be090a22baef423f352007862d7cb0101abada679d6006cfda73ff78916e712",
+  "at": "2027-01-01T15:15:34Z",
+  "by": "af2db69a3d3fb200a",
+  "round": 3
+ }
 }
