@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "file": "breaking",
- "generated_at": "2027-01-01T08:52:13Z",
- "seq": 2397,
+ "generated_at": "2027-01-01T09:52:12Z",
+ "seq": 2398,
  "note": "items: first handed over in this push (breaking_seq == seq). recent: handed over in the last 24 h. An item from a breaking source is a lead from a first-party source, not a verdict: the Verifier grades it.",
  "items": [],
  "recent": [
@@ -85,20 +85,12 @@
  ],
  "watcher": {
   "host": "dxb-render-1",
-  "last_poll_at": "2027-01-01T08:50:11Z",
+  "last_poll_at": "2027-01-01T09:50:11Z",
   "sources_enabled": 112,
-  "sources_ok": 100,
-  "sources_failing": 9,
+  "sources_ok": 110,
+  "sources_failing": 1,
   "failed": [
-   "Activision (YouTube) (HTTP 503, 3x)",
-   "Bungie (YouTube) (HTTP 503, 4x)",
-   "Capcom USA (YouTube) (HTTP 503, 4x)",
-   "EA SPORTS FC (YouTube) (HTTP 503, 4x)",
-   "Fortnite (YouTube) (HTTP 503, 4x)",
-   "Konami (YouTube) (HTTP 503, 4x)",
-   "PlayStation Middle East (YouTube) (HTTP 503, 4x)",
-   "Pokemon (YouTube) (HTTP 503, 4x)",
-   "Ubisoft (YouTube) (HTTP 503, 4x)"
+   "Activision (YouTube) (HTTP 503, 3x)"
   ]
  }
 }
