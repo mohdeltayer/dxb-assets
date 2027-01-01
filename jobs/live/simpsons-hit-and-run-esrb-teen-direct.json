@@ -126,22 +126,10 @@
  "lines": [
   [
    0,
-   0,
-   [
-    [
-     "منحت هيئة ESRB إعادة الصنع\nتصنيف المراهقين (T).",
-     {
-      "size": 40
-     }
-    ]
-   ]
-  ],
-  [
-   1,
    1,
    [
     [
-     "وتذكر صفحة التصنيف فكاهة فجّة،\nوعنفًا خياليًا ودماءً وألفاظًا خفيفة.",
+     "منحت هيئة ESRB إعادة الصنع تصنيف المراهقين (T).\nوتذكر صفحة التصنيف فكاهة فجّة،\nوعنفًا خياليًا ودماءً وألفاظًا خفيفة.",
      {
       "size": 40
      }
@@ -202,5 +190,24 @@
   "reel_x": "رسمي: صنّفت هيئة ESRB إعادة صنع The Simpsons: Hit & Run للمراهقين (T)، وموعدها صيف 2027 من دون يوم محدد.",
   "reel_threads": "رسمي: صنّفت هيئة ESRB إعادة صنع The Simpsons: Hit & Run للمراهقين (T).\n\nهذه اللقطات من عرض الإعلان الرسمي، واللعبة من تطوير Beenox ونشر Activision، وتصدر في صيف 2027.\n\nالمصدر: ESRB وSteam"
  },
- "out": "cards/2027-01/simpsons-hit-and-run-esrb-teen-direct-reel-v1.mp4"
+ "out": "cards/2027-01/simpsons-hit-and-run-esrb-teen-direct-reel-v1.mp4",
+ "text_fit": {
+  "fitted": true,
+  "result": "fixed"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fixed",
+   "at": "2027-01-01T20:23:20Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it; cover hook: no form fits two lines by the estimate; the cover's own font check d"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fixed",
+   "at": "2027-01-01T20:23:20Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it; cover hook: no form fits two lines by the estimate; the cover's own font check d",
+   "station": "text_fit"
+  }
+ ]
 }
