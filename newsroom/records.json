@@ -23307,17 +23307,37 @@
   "forms": {
    "quick": {
     "slot": "2027-01-01T17:45:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "reel": {
     "slot": "2027-01-01T14:15:00Z",
     "state": "scheduled"
+   },
+   "story": {
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2027-01-01T14:15:00Z",
-  "since": "2027-01-01T13:46:10Z",
+  "note": "quick live 2027-01-01T13:45:00Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2027-01-01T13:45:00Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2027-01-01T13:45:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2027-01-01T13:45:00Z",
+  "quick_at": "2027-01-01T13:45:00Z",
+  "since": "2027-01-01T13:45:00Z",
   "slot": "2027-01-01T14:15:00Z",
-  "state": "scheduled"
+  "state": "quick_out",
+  "story_at": "2027-01-01T13:45:00Z"
  },
  "2027-01-01-haunted-building-switch-jan-7": {
   "commission": "quick",
@@ -23538,6 +23558,11 @@
   "slot": "2027-01-01T12:55:00+04:00",
   "state": "published"
  },
+ "2027-01-01-snake-up-steam-january-5": {
+  "commission": "quick",
+  "since": "2027-01-01T14:10:50Z",
+  "state": "building"
+ },
  "2027-01-01-sonic-mania-3d-pitch-whitehead-interview": {
   "commission": "reel",
   "forms": {
@@ -23615,6 +23640,11 @@
   "since": "2027-01-01T08:25:00Z",
   "slot": "2027-01-01T09:00:00Z",
   "state": "published"
+ },
+ "2027-01-01-the-evil-in-our-bed-out-now": {
+  "commission": "quick",
+  "since": "2027-01-01T14:10:50Z",
+  "state": "building"
  },
  "2027-01-02-weekly-recap-dec26-jan1-r2": {
   "commission": "reel",
