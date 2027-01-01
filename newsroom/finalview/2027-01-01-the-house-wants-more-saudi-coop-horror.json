@@ -1,6 +1,6 @@
 {
  "story": "2027-01-01-the-house-wants-more-saudi-coop-horror",
- "state": "sent_back",
+ "state": "approved",
  "rounds": [
   {
    "at": "2027-01-01T18:50:18Z",
@@ -89,6 +89,51 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2027-01-01T19:01:07Z",
+   "by": "a2b822d10955b3eb6",
+   "file": "cards/2027-01/the-house-wants-more-teaser-direct-reel-v3.mp4",
+   "sha": "27d1b789b8c2df573f2cbc50295fe170d37ab4a7876dc0c780a7d528ba7495f0",
+   "cap_hash": "b295d5730d3b76e7582a05fbfe3b663311b6f72324e3975916388421ec8dcb12",
+   "believes": [
+    "لعبة رعب جديدة اسمها The House Wants More ستصدر خلال 2027 بدبلجة صوتية عربية.",
+    "مصدر الخبر مطوّر اللعبة Madebysoshi عبر صفحتها في متجر Steam.",
+    "من الكابشن: اللعبة تعاونية من 1 إلى 6 لاعبين وتصل بالوصول المبكر، ومطوّرها سعودي بحسب tbreak، ولم يُعلن سعرها ولا يوم إصدارها."
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "broken",
+     "severity": "minor",
+     "where": "frame 10.5s",
+     "text": "Video window almost fully black; only chip, headline and source line are visible.",
+     "why": "It looks like a fade between trailer shots, since the footage returns at 13.0s. If the black holds for long it reads as a dead frame."
+    },
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 3.0s-13.0s",
+     "text": "Dark side-view forest shots with a small red-hooded character.",
+     "why": "These appear to come from the teaser's story section (the source mentions a forest). They do not show the house, the co-op puppets or a haul, so a viewer may take the game for a solo 2D side-scroller. Nothing on screen states that."
+    },
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "frame 3.0s-13.0s",
+     "text": "رعب بدبلجة عربية في 2027",
+     "why": "The on-screen headline leaves out that the 2027 release is Early Access. Both captions say it, and the store's 2027 date supports the headline."
+    }
+   ],
+   "result": "approved"
   }
- ]
+ ],
+ "approval": {
+  "id": "fv-27d1b789b8-b295d5",
+  "sha": "27d1b789b8c2df573f2cbc50295fe170d37ab4a7876dc0c780a7d528ba7495f0",
+  "cap_hash": "b295d5730d3b76e7582a05fbfe3b663311b6f72324e3975916388421ec8dcb12",
+  "file": "cards/2027-01/the-house-wants-more-teaser-direct-reel-v3.mp4",
+  "at": "2027-01-01T19:01:07Z",
+  "by": "a2b822d10955b3eb6"
+ }
 }
