@@ -12,7 +12,7 @@
  "date": "1 Jan 2027",
  "theme": "gold",
  "style": "lines",
- "cut": true,
+ "cut": false,
  "track": "bed",
  "bed_reason": "weekly recap of four games, no single trailer sound",
  "genre": [
@@ -129,14 +129,14 @@
   ],
   [
    "meccha-trailer.mp4",
-   4.85,
-   2.0,
+   6.0,
+   1.6,
    0.6
   ],
   [
    "meccha-trailer.mp4",
-   7.75,
-   2.1,
+   9.1,
+   1.8,
    0.5
   ],
   [
@@ -220,6 +220,12 @@
    177.0,
    197.0,
    "blood and smoking"
+  ],
+  [
+   "meccha-trailer.mp4",
+   7.9,
+   8.9,
+   "red paint splatter that reads as blood"
   ]
  ],
  "credits": [
@@ -277,7 +283,7 @@
   "picture matches the lines": "yes",
   "no graphic content in any shot": "yes: stretches used in this week's viewed Reels"
  },
- "out": "cards/2027-01/weekly-recap-dec26-jan1-direct-r2-reel-v3.mp4",
+ "out": "cards/2027-01/weekly-recap-dec26-jan1-direct-r2-reel-v4.mp4",
  "layout": "showcase",
  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
  "showcase_bg": "blur",
@@ -342,37 +348,7 @@
   "secs": 0.2
  },
  "rerender": {
-  "reason": "final viewing: pictures under another item's line",
-  "note": "the server splits shots evenly over the four text blocks, so each item now has exactly two shots"
- },
- "sound_station": [
-  {
-   "result": "pass",
-   "what": ""
-  }
- ],
- "stations": {
-  "sound": {
-   "result": "pass",
-   "at": "2027-01-01T10:21:30Z"
-  },
-  "assets": {
-   "result": "fixed",
-   "at": "2027-01-01T10:21:31Z",
-   "what": "1 kept key art of another game skipped"
-  }
- },
- "stations_log": [
-  {
-   "result": "pass",
-   "at": "2027-01-01T10:21:30Z",
-   "station": "sound"
-  },
-  {
-   "result": "fixed",
-   "at": "2027-01-01T10:21:31Z",
-   "what": "1 kept key art of another game skipped",
-   "station": "assets"
-  }
- ]
+  "reason": "final viewing sent v3 back",
+  "note": "dissolves instead of hard cuts so the picture changes with the line; the MECCHA stretch with the red splatter is blocked"
+ }
 }
