@@ -1,0 +1,45 @@
+{
+ "story": "2027-01-01-kojima-od-assembly-on-hardware-2027",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2027-01-01T17:11:59Z",
+   "by": "helper-k1",
+   "hash_read": "11a542db8a0c2acd70c7016aa1cabe9a0f3b39c96896fd85a9047f1c6eb25fd0",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "unsupported",
+     "field": "post_threads",
+     "text": "على X",
+     "why": "The source says only that the statement was 'shared on social media'; it never names X as the platform."
+    },
+    {
+     "kind": "unsupported",
+     "field": "post_quick_threads",
+     "text": "على X",
+     "why": "The source says only that the statement was 'shared on social media'; it never names X as the platform."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2027-01-01T17:13:09Z",
+   "by": "helper-k2",
+   "hash_read": "11a542db8a0c2acd70c7016aa1cabe9a0f3b39c96896fd85a9047f1c6eb25fd0",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-11a542db8a0c",
+  "hash": "11a542db8a0c2acd70c7016aa1cabe9a0f3b39c96896fd85a9047f1c6eb25fd0",
+  "at": "2027-01-01T17:13:09Z",
+  "by": "helper-k2",
+  "round": 2
+ }
+}
