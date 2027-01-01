@@ -480065,5 +480065,154 @@
   "sound": "bed:rec_calm",
   "footage": true,
   "upload_secs": 4.0
+ },
+ {
+  "name": "simpsons-hit-and-run-esrb-teen-direct-reel-v1.mp4",
+  "profile": "standard",
+  "at": "2027-01-01T20:31Z",
+  "stages": {
+   "checks": 5.3,
+   "montage": 17.6,
+   "text": 22.7,
+   "audio": 0.5,
+   "outro": 16.6
+  },
+  "total": 62.6,
+  "lane": "selfhosted",
+  "queued_at": "2027-01-01T20:30Z",
+  "finished_at": "2027-01-01T20:31Z",
+  "render_min": 1.04,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "sim-announce.mp4",
+    "start": 6.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.9,
+    "rows": 828,
+    "zoom": 0.56,
+    "zoom_fill": 2.32,
+    "lowbit": false
+   },
+   {
+    "shot": 1,
+    "file": "sim-announce.mp4",
+    "start": 11.4,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.9,
+    "rows": 826,
+    "zoom": 0.56,
+    "zoom_fill": 2.32,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "sim-announce.mp4",
+    "start": 18.6,
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94,
+    "mbps": 5.9,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   }
+  ],
+  "source_summary": {
+   "min_height": 1080,
+   "max_zoom": 0.56,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 2.32,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": true,
+   "tool": "cocktail-fork",
+   "clean": true,
+   "separate_secs": 3.9,
+   "audio_secs": 20.8,
+   "music_pct": 47.8,
+   "leak_pct": 0.3,
+   "thresholds": {
+    "leak_max_pct": 5.0,
+    "music_min_pct": 40.0
+   },
+   "cache": {
+    "hit": 0,
+    "miss": 2
+   },
+   "effects_shots": 3,
+   "mix_secs": 3.7,
+   "secs": 8.3
+  },
+  "cover_source": "hook-first (named by the job: simpsons-hr-capsule.jpg)",
+  "cover_rung": "hook-first: named picture",
+  "cover_art": "named by the job: simpsons-hr-capsule.jpg",
+  "cover_rule4": "hook-first checks: whole face, printed text (57.7% of the tile), the text covers printed text",
+  "cover_fallback": "hook-first, best available",
+  "cover_reason": "whole face, printed text (57.7% of the tile), the text covers printed text",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -17.25,
+   "input_tp": -4.13,
+   "gain_db": 3.13,
+   "target": -14.0,
+   "card_untouched_from": 20.567,
+   "result": "fixed",
+   "what": "body -17.2 LUFS, -4.1 dBTP: one gain of +3.13 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 29.0,
+   "still_share": 0.283,
+   "longest_still": 1.7,
+   "cuts_per_10s": 0.98,
+   "held_under_text": 0.005,
+   "secs": 20.5,
+   "storybook": false,
+   "mode": "report-only",
+   "over": false
+  },
+  "pipeline": {
+   "fetch": 8.9,
+   "shots": 182.4,
+   "checks": 63.7,
+   "render": 148.5,
+   "after": 20.9
+  },
+  "softgate": {
+   "warnings": 6,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 2,
+     "step": "frames",
+     "why": "kept: no clear subject (100% empty); soft or blurred (2.2); source text: COMING SUMMER COMING SUMMER; washed out"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 425,
+  "queue_wait_secs": 2,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 1191,
+  "peak_mem_mb": 2078,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 72708,
+  "peak_disk_mb": 73721,
+  "min_disk_free_mb": 172385,
+  "setup_min": 0.17,
+  "story": "simpsons-hit-and-run-esrb-teen-direct",
+  "job_sha": "69832fcaaf33e9ce33f87b4fe97ef7a31ffc97f7",
+  "dispatches": 1,
+  "sound": "trailer",
+  "footage": true
  }
 ]
