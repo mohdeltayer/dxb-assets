@@ -23374,7 +23374,7 @@
    },
    "reel": {
     "slot": "2027-01-01T12:40:00Z",
-    "state": "scheduled"
+    "state": "published"
    },
    "story": {
     "slot": "2027-01-01T15:25:00+04:00",
@@ -23382,7 +23382,7 @@
     "via": "buffer"
    }
   },
-  "note": "quick live 2027-01-01T11:25:00Z; Reel owed (was: scheduled)",
+  "note": "reel live 2027-01-01T15:25:32Z (was: quick_out)",
   "published": [
    {
     "kind": "quick",
@@ -23393,13 +23393,18 @@
     "kind": "story",
     "published_at": "2027-01-01T11:25:00Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2027-01-01T15:25:32Z"
    }
   ],
   "published_at": "2027-01-01T11:25:00Z",
   "quick_at": "2027-01-01T11:25:00Z",
-  "since": "2027-01-01T11:25:00Z",
+  "reel_at": "2027-01-01T15:25:32Z",
+  "since": "2027-01-01T15:25:32Z",
   "slot": "2027-01-01T12:40:00Z",
-  "state": "quick_out",
+  "state": "published",
   "story_at": "2027-01-01T11:25:00Z"
  },
  "2027-01-01-inzoi-premium-mods-february-22": {
@@ -23561,12 +23566,12 @@
    },
    {
     "kind": "reel",
-    "published_at": "2027-01-01T14:23:30Z"
+    "published_at": "2027-01-01T15:25:32Z"
    }
   ],
   "published_at": "2027-01-01T08:55:00Z",
   "quick_at": "2027-01-01T08:55:00Z",
-  "reel_at": "2027-01-01T14:23:30Z",
+  "reel_at": "2027-01-01T15:25:32Z",
   "since": "2027-01-01T08:55:00Z",
   "slot": "2027-01-01T12:55:00+04:00",
   "state": "published"
