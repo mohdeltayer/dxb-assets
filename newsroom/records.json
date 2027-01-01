@@ -23311,7 +23311,8 @@
   "forms": {
    "quick": {
     "slot": "2027-01-01T15:25:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "reel": {
     "slot": "2027-01-01T12:40:00Z",
@@ -23319,13 +23320,29 @@
    },
    "story": {
     "slot": "2027-01-01T15:25:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2027-01-01T12:40:00Z",
-  "since": "2027-01-01T12:01:29Z",
+  "note": "quick live 2027-01-01T11:25:00Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2027-01-01T11:25:00Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2027-01-01T11:25:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2027-01-01T11:25:00Z",
+  "quick_at": "2027-01-01T11:25:00Z",
+  "since": "2027-01-01T11:25:00Z",
   "slot": "2027-01-01T12:40:00Z",
-  "state": "scheduled"
+  "state": "quick_out",
+  "story_at": "2027-01-01T11:25:00Z"
  },
  "2027-01-01-marvel-tokon-fighting-souls-guide": {
   "commission": "reel",
@@ -23349,6 +23366,13 @@
   "since": "2027-01-01T04:58:17Z",
   "slot": "2027-01-01T04:15:00Z",
   "state": "published"
+ },
+ "2027-01-01-pubg-two-mobile-games-rumour": {
+  "commission": "quick",
+  "note": "dropped: not posted: thin rumour, two unnamed mobile games, one outlet relaying a leaker whose post was not read; carried once, no second outlet (was: building)",
+  "reason": "not posted: thin rumour, two unnamed mobile games, one outlet relaying a leaker whose post was not read; carried once, no second outlet",
+  "since": "2027-01-01T12:10:55Z",
+  "state": "dropped"
  },
  "2027-01-01-quintuplets-quintet-memorial-announced": {
   "commission": "quick",
