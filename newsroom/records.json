@@ -23438,7 +23438,8 @@
   "forms": {
    "quick": {
     "slot": "2027-01-01T21:30:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "reel": {
     "slot": "2027-01-01T18:30:00Z",
@@ -23446,13 +23447,29 @@
    },
    "story": {
     "slot": "2027-01-01T21:30:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2027-01-01T18:30:00Z",
-  "since": "2027-01-01T17:48:37Z",
+  "note": "quick live 2027-01-01T17:30:30Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2027-01-01T17:30:30Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2027-01-01T17:30:30Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2027-01-01T17:30:30Z",
+  "quick_at": "2027-01-01T17:30:30Z",
+  "since": "2027-01-01T17:30:30Z",
   "slot": "2027-01-01T18:30:00Z",
-  "state": "scheduled"
+  "state": "quick_out",
+  "story_at": "2027-01-01T17:30:30Z"
  },
  "2027-01-01-marvel-tokon-fighting-souls-guide": {
   "commission": "reel",
@@ -23712,7 +23729,8 @@
   "forms": {
    "quick": {
     "slot": "2027-01-01T22:00:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "reel": {
     "slot": "2027-01-01T17:55:00Z",
@@ -23720,13 +23738,29 @@
    },
    "story": {
     "slot": "2027-01-01T22:00:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2027-01-01T17:55:00Z",
-  "since": "2027-01-01T17:36:51Z",
+  "note": "quick live 2027-01-01T18:00:30Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2027-01-01T18:00:30Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2027-01-01T18:00:30Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2027-01-01T18:00:30Z",
+  "quick_at": "2027-01-01T18:00:30Z",
+  "since": "2027-01-01T18:00:30Z",
   "slot": "2027-01-01T17:55:00Z",
-  "state": "scheduled"
+  "state": "quick_out",
+  "story_at": "2027-01-01T18:00:30Z"
  },
  "2027-01-01-star-wars-galactic-racer-guide": {
   "forms": {
@@ -23780,8 +23814,16 @@
  },
  "2027-01-01-the-house-wants-more-saudi-coop-horror": {
   "commission": "reel",
-  "since": "2027-01-01T18:09:12Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2027-01-01T22:23:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2027-01-01T22:23:00+04:00 (was: building)",
+  "since": "2027-01-01T18:13:23Z",
+  "slot": "2027-01-01T22:23:00+04:00",
+  "state": "scheduled"
  },
  "2027-01-01-uae-child-digital-safety-law-deadline": {
   "commission": "quick",
