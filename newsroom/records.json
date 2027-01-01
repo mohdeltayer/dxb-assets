@@ -22734,13 +22734,21 @@
   "forms": {
    "reel": {
     "slot": "2027-01-01T07:15:00Z",
-    "state": "scheduled"
+    "state": "published"
    }
   },
-  "note": "over 2 h past its slot 2027-01-01T07:15:00Z with no proof of publish (was: scheduled)",
-  "since": "2027-01-01T09:22:28Z",
+  "note": "reel live 2027-01-01T07:15:56Z (was: overdue)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2027-01-01T07:15:56Z"
+   }
+  ],
+  "published_at": "2027-01-01T07:15:56Z",
+  "reel_at": "2027-01-01T07:15:56Z",
+  "since": "2027-01-01T07:15:56Z",
   "slot": "2027-01-01T07:15:00Z",
-  "state": "overdue"
+  "state": "published"
  },
  "2026-12-31-melty-blood-twi-lumina-satsuki-battle-trailer": {
   "commission": "reel",
@@ -23483,13 +23491,12 @@
    },
    {
     "kind": "reel",
-    "published_at": "2027-01-01T18:31:00Z",
-    "via": "buffer"
+    "published_at": "2027-01-01T19:43:16Z"
    }
   ],
   "published_at": "2027-01-01T17:30:30Z",
   "quick_at": "2027-01-01T17:30:30Z",
-  "reel_at": "2027-01-01T18:31:00Z",
+  "reel_at": "2027-01-01T19:43:16Z",
   "since": "2027-01-01T19:02:04Z",
   "slot": "2027-01-01T18:30:00Z",
   "state": "published",
@@ -23845,14 +23852,18 @@
     "slot": "2027-01-01T23:45:00+04:00",
     "state": "scheduled"
    },
+   "reel": {
+    "slot": "2027-01-01T20:30:00Z",
+    "state": "scheduled"
+   },
    "story": {
     "slot": "2027-01-01T23:45:00+04:00",
     "state": "scheduled"
    }
   },
-  "note": "story scheduled for 2027-01-01T23:45:00+04:00",
-  "since": "2027-01-01T19:17:53Z",
-  "slot": "2027-01-01T23:45:00+04:00",
+  "note": "reel scheduled for 2027-01-01T20:30:00Z",
+  "since": "2027-01-01T19:43:05Z",
+  "slot": "2027-01-01T20:30:00Z",
   "state": "scheduled"
  },
  "2027-01-01-the-evil-in-our-bed-out-now": {
@@ -23870,14 +23881,14 @@
    },
    "reel": {
     "slot": "2027-01-01T19:25:00Z",
-    "state": "scheduled"
+    "state": "published"
    },
    "story": {
     "state": "published",
     "via": "buffer"
    }
   },
-  "note": "quick live 2027-01-01T18:23:00Z; Reel owed (was: scheduled)",
+  "note": "reel live 2027-01-01T19:26:03Z (was: quick_out)",
   "published": [
    {
     "kind": "quick",
@@ -23888,13 +23899,18 @@
     "kind": "story",
     "published_at": "2027-01-01T18:23:00Z",
     "via": "buffer"
+   },
+   {
+    "kind": "reel",
+    "published_at": "2027-01-01T19:43:05Z"
    }
   ],
   "published_at": "2027-01-01T18:23:00Z",
   "quick_at": "2027-01-01T18:23:00Z",
-  "since": "2027-01-01T18:23:00Z",
+  "reel_at": "2027-01-01T19:43:05Z",
+  "since": "2027-01-01T19:26:03Z",
   "slot": "2027-01-01T19:25:00Z",
-  "state": "quick_out",
+  "state": "published",
   "story_at": "2027-01-01T18:23:00Z"
  },
  "2027-01-01-uae-child-digital-safety-law-deadline": {
