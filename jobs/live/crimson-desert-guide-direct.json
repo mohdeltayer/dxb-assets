@@ -62,7 +62,7 @@
   }
  ],
  "footage_source": "https://store.steampowered.com/app/3321460/",
- "spoken": "في قارة Pywel، يسعى Kliff إلى جمع رفاقه وإعادة بناء فصيلهم Greymane. تستكشف عالمًا مفتوحًا على صهوة الخيل، وقد يصل بك التنقل إلى ركوب تنين أو آلة قتالية. صدرت يوم 19 مارس 2026، وتدعم العربية على Steam في الترجمة والواجهة، من دون أصوات عربية.",
+ "spoken": "في قارة Pywel، يسعى Kliff إلى جمع رفاقه من جديد. تتنقل في عالم مفتوح على الخيل، وحتى على ظهر تنين. وتدعم نسخة Steam العربية في الترجمة والواجهة.",
  "opener": {
   "auto": true,
   "cover_fixed": true,
@@ -181,12 +181,7 @@
    "crimson-desert-hero-kliff.jpg",
    0,
    2.6,
-   [
-    [
-     0.0,
-     0.65
-    ]
-   ]
+   0.65
   ]
  ],
  "lines": [
@@ -195,7 +190,7 @@
    2,
    [
     [
-     "في قارة Pywel، يسعى Kliff إلى جمع رفاقه\nوإعادة بناء فصيلهم Greymane.",
+     "في قارة Pywel، يسعى Kliff\nإلى جمع رفاقه من جديد.",
      {
       "size": 40
      }
@@ -207,7 +202,7 @@
    5,
    [
     [
-     "تستكشف عالمًا مفتوحًا على صهوة الخيل،\nوقد يصل بك التنقل إلى ركوب تنين أو آلة قتالية.\nصدرت يوم 19 مارس 2026،",
+     "تتنقل في عالم مفتوح على\nالخيل، وحتى على ظهر تنين.",
      {
       "size": 40
      }
@@ -219,7 +214,7 @@
    7,
    [
     [
-     "وتدعم العربية على Steam في الترجمة\nوالواجهة، من دون أصوات عربية.",
+     "وتدعم نسخة Steam العربية\nفي الترجمة والواجهة.",
      {
       "size": 40
      }
@@ -251,23 +246,8 @@
   "picture matches the lines": "yes",
   "no graphic content in any shot": "yes: frame strips viewed for every stretch used"
  },
- "text_fit": {
-  "fitted": true,
-  "result": "fixed"
- },
- "stations": {
-  "text_fit": {
-   "result": "fixed",
-   "at": "2027-01-01T22:24:20Z",
-   "what": "lines 1-3: re-broken at whole clauses; lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it"
-  }
- },
- "stations_log": [
-  {
-   "result": "fixed",
-   "at": "2027-01-01T22:24:20Z",
-   "what": "lines 1-3: re-broken at whole clauses; lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it",
-   "station": "text_fit"
-  }
- ]
+ "rerender": {
+  "reason": "render error fix",
+  "note": "still shot focus given as a number; lines shortened so the server does not re-flow them"
+ }
 }
