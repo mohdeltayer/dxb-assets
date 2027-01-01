@@ -23186,16 +23186,20 @@
   "state": "published"
  },
  "2027-01-01-ffxi-2027-new-year-plans": {
-  "commission": "quick",
+  "commission": "reel",
   "forms": {
    "quick": {
     "slot": "2027-01-01T10:55:00+04:00",
     "state": "scheduled"
+   },
+   "reel": {
+    "slot": "2027-01-01T07:45:00Z",
+    "state": "scheduled"
    }
   },
-  "note": "quick scheduled for 2027-01-01T10:55:00+04:00 (was: building)",
-  "since": "2027-01-01T06:15:17Z",
-  "slot": "2027-01-01T10:55:00+04:00",
+  "note": "reel scheduled for 2027-01-01T07:45:00Z",
+  "since": "2027-01-01T06:49:26Z",
+  "slot": "2027-01-01T07:45:00Z",
   "state": "scheduled"
  },
  "2027-01-01-games-turning-twenty-in-2027": {
@@ -23224,13 +23228,22 @@
   "forms": {
    "reel": {
     "slot": "2027-01-01T06:45:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2027-01-01T06:45:00Z (was: building)",
-  "since": "2027-01-01T06:26:38Z",
+  "note": "reel live 2027-01-01T06:46:07Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2027-01-01T06:49:26Z"
+   }
+  ],
+  "published_at": "2027-01-01T06:49:26Z",
+  "reel_at": "2027-01-01T06:49:26Z",
+  "since": "2027-01-01T06:46:07Z",
   "slot": "2027-01-01T06:45:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2027-01-01-haunted-building-switch-jan-7": {
   "commission": "quick",
