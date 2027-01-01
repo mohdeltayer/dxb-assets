@@ -1,0 +1,67 @@
+{
+ "story": "2027-01-02-pokemon-champions-new-year-ampharos-gift.story",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2027-01-01T23:17:18Z",
+   "by": "fresh-viewer",
+   "file": "cards/story/2027-01/2027-01-02-pokemon-champions-new-year-ampharos-gift.jpg",
+   "sha": "91492e93d9c5e6198a0060e56e02e1646a4a5dcca634409e1f9be88f214bb15b",
+   "cap_hash": "b7513d7b41da23875c440ee42dcaa0d8f54f502cfd902aca5c475a2f442fb387",
+   "believes": [
+    "Pokémon Champions has a New Year gift that includes Ampharos, for logging in before 5:59 am Dubai time on Thursday 14 January 2027.",
+    "It is claimed from the in-game mailbox on Switch or mobile.",
+    "Nintendo is the source (card footer)."
+   ],
+   "faults": [
+    {
+     "kind": "attribution",
+     "severity": "blocking",
+     "where": "frame 0s",
+     "text": "المصدر: نينتيندو (Nintendo)",
+     "why": "No Nintendo statement or page is in the SOURCE TEXT; the facts come from Serebii and GoNintendo (a fan news site, not Nintendo). A viewer would believe Nintendo is the source of this news, and it clashes with the amber (outlet-reported) chip.",
+     "owner": "copy_edit"
+    }
+   ],
+   "notes": [],
+   "result": "sent_back"
+  },
+  {
+   "at": "2027-01-01T23:19:28Z",
+   "by": "fresh-viewer2",
+   "file": "cards/story/2027-01/2027-01-02-pokemon-champions-new-year-ampharos-gift.jpg",
+   "sha": "46d6f44c51e36f31cc7f8078da87093deb0b3dbefa88f71401833c8bb5c29db5",
+   "cap_hash": "b7513d7b41da23875c440ee42dcaa0d8f54f502cfd902aca5c475a2f442fb387",
+   "believes": [
+    "Pokémon Champions has a New Year gift available now that includes Ampharos",
+    "Players must log in before 5:59 am Dubai time on Thursday 14 January 2027, then claim it from the in-game mailbox on Switch or phone"
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "frame 0.0s",
+     "text": "منها Ampharos قبل 14 يناير",
+     "why": "Awkward headline: it reads as if Ampharos is part of the gift only before 14 January, with no verb for logging in. The body text makes the meaning clear."
+    },
+    {
+     "kind": "attribution",
+     "severity": "minor",
+     "where": "frame 0.0s",
+     "text": "المصدر: Serebii",
+     "why": "The mailbox and Switch or phone details come from GoNintendo, which the card does not name."
+    }
+   ],
+   "result": "approved"
+  }
+ ],
+ "approval": {
+  "id": "fv-46d6f44c51-b7513d",
+  "sha": "46d6f44c51e36f31cc7f8078da87093deb0b3dbefa88f71401833c8bb5c29db5",
+  "cap_hash": "b7513d7b41da23875c440ee42dcaa0d8f54f502cfd902aca5c475a2f442fb387",
+  "file": "cards/story/2027-01/2027-01-02-pokemon-champions-new-year-ampharos-gift.jpg",
+  "at": "2027-01-01T23:19:28Z",
+  "by": "fresh-viewer2"
+ }
+}
