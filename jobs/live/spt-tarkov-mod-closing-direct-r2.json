@@ -1,0 +1,234 @@
+{
+ "render_lane": "server",
+ "theme": "spectacle",
+ "style": "lines",
+ "template": "trailer",
+ "skin": "house",
+ "cut": false,
+ "track": "bed",
+ "layout": "showcase",
+ "showcase_bg": "blur",
+ "showcase_fit": "full",
+ "showcase_rows": 3,
+ "head_size": 76,
+ "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+ "max_zoom": 2.0,
+ "built_by": "production-2",
+ "story_class": "news",
+ "name": "spt-tarkov-mod-closing-direct-r2",
+ "story": "2027-01-02-spt-tushonka-sites-close-january-14-bsg-notice-r2",
+ "game": "Escape from Tarkov",
+ "game_short": "Tarkov",
+ "game_key": "escape from tarkov",
+ "game_aliases": [
+  "Escape from Tarkov",
+  "Tarkov"
+ ],
+ "genre": [
+  "shooter"
+ ],
+ "label": "تقرير",
+ "chip": "تقرير",
+ "certainty": "reported",
+ "kind_news": "news",
+ "headline": "تعديل SPT للعبة Tarkov:\nموقعاه يغلقان 14 يناير",
+ "source": "المصدر: Insider Gaming",
+ "date": "2027-01-01",
+ "footage": [
+  {
+   "file": "tarkov-s2-short.mp4",
+   "repo": "live/2027-01-02/tarkov-s2-short.mp4",
+   "seconds": 14.8,
+   "start": 0,
+   "own_trailer": true,
+   "note": "clean cut of the official season 2 trailer on Steam, under 15 s",
+   "game": "Escape from Tarkov",
+   "exact_game_ok": true
+  },
+  {
+   "file": "tarkov-usec-cover.jpg",
+   "repo": "live/2027-01-02/tarkov-usec-cover.jpg",
+   "kind": "keyart",
+   "subject": true,
+   "note": "crop of the official Steam library hero, app 3932890",
+   "game": "Escape from Tarkov",
+   "exact_game_ok": true
+  }
+ ],
+ "shots": [
+  [
+   "tarkov-s2-short.mp4",
+   0.6,
+   1.8,
+   [
+    [
+     0.0,
+     0.5
+    ]
+   ]
+  ],
+  [
+   "tarkov-s2-short.mp4",
+   2.55,
+   1.35,
+   [
+    [
+     0.0,
+     0.5
+    ]
+   ]
+  ],
+  [
+   "tarkov-s2-short.mp4",
+   4.6,
+   2.6,
+   [
+    [
+     0.0,
+     0.5
+    ]
+   ]
+  ],
+  [
+   "tarkov-s2-short.mp4",
+   7.6,
+   2.2,
+   [
+    [
+     0.0,
+     0.5
+    ]
+   ]
+  ],
+  [
+   "tarkov-s2-short.mp4",
+   10.1,
+   2.4,
+   [
+    [
+     0.0,
+     0.5
+    ]
+   ]
+  ],
+  [
+   "tarkov-s2-short.mp4",
+   13.1,
+   1.6,
+   [
+    [
+     0.0,
+     0.5
+    ]
+   ]
+  ]
+ ],
+ "lines": [
+  [
+   0,
+   1,
+   [
+    [
+     "يتيح تعديل المعجبين SPT\nلعب Tarkov دون اتصال.",
+     {
+      "size": 40
+     }
+    ]
+   ]
+  ],
+  [
+   2,
+   3,
+   [
+    [
+     "ويأتي الإغلاق بعد إنذار\nقانوني من Battlestate Games.",
+     {
+      "size": 40
+     }
+    ]
+   ]
+  ],
+  [
+   4,
+   5,
+   [
+    [
+     "ومن لديه التعديل يمكنه تشغيله،\nبحسب Insider Gaming.",
+     {
+      "size": 40
+     }
+    ]
+   ]
+  ]
+ ],
+ "credits": [
+  [
+   0,
+   5,
+   "المصدر: Insider Gaming · لقطات Escape from Tarkov، لا من التعديل",
+   {
+    "size": 40,
+    "band": true
+   }
+  ]
+ ],
+ "spoken": "يتيح تعديل المعجبين SPT لعب Tarkov دون اتصال. ويأتي الإغلاق بعد إنذار قانوني من Battlestate Games. ومن لديه التعديل يمكنه تشغيله، بحسب Insider Gaming.",
+ "opener": {
+  "auto": true,
+  "cover_fixed": true,
+  "cover_at": [
+   [
+    "tarkov-usec-cover.jpg",
+    0
+   ]
+  ]
+ },
+ "cover_at": [
+  [
+   "tarkov-usec-cover.jpg",
+   0
+  ]
+ ],
+ "hook": "موقعا تعديل Tarkov\nيغلقان 14 يناير",
+ "opener_hook": "موقعا تعديل Tarkov\nيغلقان 14 يناير",
+ "hook_short": "موقعا تعديل Tarkov\nيغلقان 14 يناير",
+ "person_photo": "none",
+ "subject_person": false,
+ "game_footage": false,
+ "decision_log": {
+  "new": "the SPT fan mod's sites close on 14 January",
+  "cover": "(d) the game's own Steam library hero (USEC operator, whole); a closure notice has no art of its own",
+  "job": "direct job",
+  "footage": "official season 2 trailer from Steam, labelled as the game and not the mod"
+ },
+ "bed_reason": "a report about a fan mod over game footage: our bed",
+ "hook_first": {
+  "block": "موقعا تعديل Tarkov",
+  "line": "يغلقان 14 يناير"
+ },
+ "story_blocks": true,
+ "reel_check": {
+  "source read and first report noted": "yes: Insider Gaming 1 Jan, quoting the team's Discord post",
+  "not already posted (ledger find)": "yes: quick post only, no Reel in Buffer",
+  "angle before lines": "yes: the mod's sites close",
+  "footage first, official": "yes: official trailer on Steam",
+  "credit on every clip": "yes",
+  "sound": "yes: our bed",
+  "release verbs and house rules": "yes",
+  "names match names-ar": "yes: Latin names",
+  "picture matches the lines": "yes: the game's footage, labelled not the mod",
+  "no graphic content in any shot": "yes: stretches used before without blood, frames viewed after render"
+ },
+ "texts": {
+  "instagram": "تعديل Escape from Tarkov غير الرسمي يغلق موقعيه\n\nتقرير: يغلق فريق SPT، صاحب تعديل المعجبين غير الرسمي للعب Escape from Tarkov دون اتصال، موقعيه sp-mod وsp-tushonka يوم 14 يناير 2027 بعد إنذار قانوني من Battlestate Games، بحسب Insider Gaming. ويقول الفريق إن كلفة الرد على ما يصفه بالادعاءات الكاذبة مرتفعة جدًا. ومن لديه التعديل يمكنه تشغيله، لكن تحديثات هذا الفريق تتوقف، بحسب Insider Gaming.\n\nالمصدر: Insider Gaming\n\n#ألعاب #أخبار_الألعاب #EscapeFromTarkov",
+  "x": "تقرير: يغلق فريق SPT، صاحب تعديل المعجبين غير الرسمي للعب Escape from Tarkov دون اتصال، موقعيه يوم 14 يناير بعد إنذار قانوني من Battlestate Games، بحسب Insider Gaming.",
+  "threads": "تقرير: يغلق فريق SPT، صاحب تعديل المعجبين غير الرسمي للعب Escape from Tarkov دون اتصال، موقعيه يوم 14 يناير بعد إنذار قانوني من Battlestate Games، بحسب Insider Gaming.\n\nالمصدر: Insider Gaming",
+  "reel_x": "تقرير: يغلق فريق SPT، صاحب تعديل المعجبين غير الرسمي للعب Escape from Tarkov دون اتصال، موقعيه يوم 14 يناير بعد إنذار قانوني من Battlestate Games، بحسب Insider Gaming.",
+  "reel_threads": "تقرير: هل لعبتم Escape from Tarkov عبر SPT؟ يغلق فريق تعديل المعجبين موقعيه يوم 14 يناير بعد إنذار قانوني من Battlestate Games، بحسب Insider Gaming.\n\nالمصدر: Insider Gaming"
+ },
+ "out": "cards/2027-01/spt-tarkov-mod-closing-direct-r2-reel-v2.mp4",
+ "rerender": {
+  "reason": "headline cut and still picture",
+  "note": "v1 lost the date from the headline and showed the key art for half the Reel"
+ }
+}
