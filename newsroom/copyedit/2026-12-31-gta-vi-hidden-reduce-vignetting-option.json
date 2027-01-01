@@ -10,14 +10,39 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2027-01-01T01:20:27Z",
+   "by": "sonnet-a877",
+   "hash_read": "b31f581c59f9ac878ef5776e9369bfc8130889b02bcab21decb7338640c295e5",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "hook_first_line",
+     "text": "يخفّف تعتيم GTA VI",
+     "why": "Read with the block, this says a hidden option reduces the darkness of GTA VI as a whole. The source says it only softens the vignette, the dark edges of the screen. The line must say that it is the screen edges."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2027-01-01T01:21:06Z",
+   "by": "sonnet-a43b",
+   "hash_read": "4b5afda6e6e525c01864b0393d6a4881f8273b5ab51b680f1adbcc427ccf66b2",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
+ "event": "other",
  "approval": {
-  "id": "ce-6d6572fc73bd",
-  "hash": "6d6572fc73bd7983a09c08c8bcdbe12ab652cd2bb855699d5600132daa8f906e",
-  "at": "2026-12-31T18:18:34Z",
-  "by": "a2b20691642b10208",
-  "round": 1
- },
- "event": "other"
+  "id": "ce-4b5afda6e6e5",
+  "hash": "4b5afda6e6e525c01864b0393d6a4881f8273b5ab51b680f1adbcc427ccf66b2",
+  "at": "2027-01-01T01:21:06Z",
+  "by": "sonnet-a43b",
+  "round": 3
+ }
 }
