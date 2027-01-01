@@ -476102,5 +476102,208 @@
   "sound": "bed:rec_calm (Steam Cast & Story Reveal trailer (app 4260840) checked: a spoken cast presentation; our short cuts would chop its speech mid-sentence, so our bed)",
   "footage": true,
   "upload_secs": 3.0
+ },
+ {
+  "name": "weekly-recap-dec26-jan1-direct-r2-reel.mp4",
+  "profile": "standard",
+  "at": "2027-01-01T09:30Z",
+  "stages": {
+   "checks": 4.6,
+   "montage": 20.5,
+   "text": 37.5,
+   "audio": 0.7,
+   "outro": 14.6
+  },
+  "total": 77.9,
+  "lane": "selfhosted",
+  "queued_at": "2027-01-01T09:29Z",
+  "finished_at": "2027-01-01T09:30Z",
+  "render_min": 1.3,
+  "sources": [
+   {
+    "shot": 0,
+    "file": "sth-cast-story.mp4",
+    "start": 261.5,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97,
+    "mbps": 5.57,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 1,
+    "file": "sth-cast-story.mp4",
+    "start": 114.9,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97,
+    "mbps": 5.57,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 2,
+    "file": "meccha-trailer.mp4",
+    "start": 6.65,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 5.64,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 3,
+    "file": "meccha-trailer.mp4",
+    "start": 15.11,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "mbps": 5.64,
+    "rows": 1080,
+    "zoom": 0.56,
+    "zoom_fill": 1.78,
+    "lowbit": false
+   },
+   {
+    "shot": 4,
+    "file": "pd3-a.mp4",
+    "start": 3.08,
+    "width": 1280,
+    "height": 720,
+    "fps": 60.0,
+    "mbps": 4.47,
+    "rows": 720,
+    "zoom": 0.84,
+    "zoom_fill": 2.67,
+    "lowbit": false
+   },
+   {
+    "shot": 5,
+    "file": "pd3-a.mp4",
+    "start": 7.0,
+    "width": 1280,
+    "height": 720,
+    "fps": 60.0,
+    "mbps": 4.47,
+    "rows": 720,
+    "zoom": 0.84,
+    "zoom_fill": 2.67,
+    "lowbit": false
+   },
+   {
+    "shot": 6,
+    "file": "pd3-a.mp4",
+    "start": 0.05,
+    "width": 1280,
+    "height": 720,
+    "fps": 60.0,
+    "mbps": 4.47,
+    "rows": 720,
+    "zoom": 0.84,
+    "zoom_fill": 2.67,
+    "lowbit": false
+   },
+   {
+    "shot": 7,
+    "file": "sky-sewer.jpg",
+    "still": true,
+    "zoom": 1.78
+   },
+   {
+    "shot": 8,
+    "file": "sky-hall.jpg",
+    "still": true,
+    "zoom": 1.78
+   }
+  ],
+  "source_summary": {
+   "min_height": 720,
+   "max_zoom": 1.78,
+   "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+   "max_fill_zoom": 2.67,
+   "lowbit_shots": 0
+  },
+  "final_enc": "-preset medium -crf 18",
+  "quality": "base",
+  "audio_split": {
+   "applied": false,
+   "reason": "no trailer track (our bed or each shot's own sound)"
+  },
+  "cover_source": "hook-first (named by the job: meccha-cover.jpg)",
+  "cover_rung": "hook-first: named picture",
+  "cover_art": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/1dab541f611f35891182e25f9026bdf0034c6a09/live/2026-12-30/meccha-cover.jpg",
+  "cover_rule4": "hook-first checks: a character (79% in the tile), printed text (21.4% of the tile)",
+  "cover_fallback": "hook-first, best available",
+  "cover_reason": "a character (79% in the tile), printed text (21.4% of the tile)",
+  "loudness": {
+   "rule": "F3",
+   "input_i": -19.24,
+   "input_tp": -5.92,
+   "gain_db": 4.92,
+   "target": -14.0,
+   "card_untouched_from": 30.467,
+   "result": "fixed",
+   "what": "body -19.2 LUFS, -5.9 dBTP: one gain of +4.92 dB toward -14.0 LUFS (end card untouched)"
+  },
+  "lifeless": {
+   "score": 45.8,
+   "still_share": 0.441,
+   "longest_still": 6.5,
+   "cuts_per_10s": 5.92,
+   "held_under_text": 0.066,
+   "secs": 30.4,
+   "storybook": false,
+   "mode": "report-only",
+   "over": true
+  },
+  "pipeline": {
+   "fetch": 25.6,
+   "shots": 52.0,
+   "checks": 96.1,
+   "render": 164.2,
+   "after": 35.2
+  },
+  "softgate": {
+   "warnings": 6,
+   "ladder": [
+    {
+     "kind": "picture",
+     "slot": 2,
+     "step": "frames",
+     "why": "kept: source text: [text]; source text: [text] [text] [text] [text]"
+    },
+    {
+     "kind": "text",
+     "slot": "line 3",
+     "step": "a",
+     "why": "1.0 s of 3.6 s: shot 6 lengthened by 2.72 s"
+    }
+   ]
+  },
+  "runner": "selfhosted",
+  "cores": 8,
+  "job_secs": 374,
+  "queue_wait_secs": 1,
+  "mem_total_mb": 15986,
+  "mem_start_mb": 975,
+  "peak_mem_mb": 2043,
+  "disk_total_mb": 256646,
+  "disk_start_mb": 70432,
+  "peak_disk_mb": 72210,
+  "min_disk_free_mb": 173896,
+  "setup_min": 0.1,
+  "story": "weekly-recap-dec26-jan1-direct-r2",
+  "job_sha": "bc74701ab8490e21d4992b6ad02ae504a628e729",
+  "dispatches": 1,
+  "sound": "bed:rec_light (weekly recap of four games, no single trailer sound)",
+  "footage": true
  }
 ]
