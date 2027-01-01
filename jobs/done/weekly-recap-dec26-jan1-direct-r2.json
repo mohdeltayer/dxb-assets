@@ -70,17 +70,6 @@
    "game": "MECCHA CHAMELEON"
   },
   {
-   "file": "pd3-a.mp4",
-   "repo": "live/2026-12-31/pd3-a.mp4",
-   "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/50121fb41f113b97af228aa31ac14e030e7a6e99/live/2026-12-31/pd3-a.mp4",
-   "game": "PAYDAY 3",
-   "exact_game_ok": true,
-   "seconds": 11.2,
-   "start": 0,
-   "own_trailer": true,
-   "note": "stretches of the official Starbreeze launch trailer on the game's Steam page; end slate and rating card cut out"
-  },
-  {
    "file": "sky-sewer.jpg",
    "repo": "live/2027-01-01/sky-sewer.jpg",
    "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/3895c801aed22be498759b471e3ecd19fd70fe25/live/2027-01-01/sky-sewer.jpg",
@@ -95,6 +84,16 @@
    "game": "Skyblivion",
    "exact_game_ok": true,
    "note": "official Skyblivion screenshot, the mod team's gallery, skyblivion.com"
+  },
+  {
+   "file": "pd3-cover.jpg",
+   "repo": "live/2026-12-31/pd3-cover.jpg",
+   "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/50121fb41f113b97af228aa31ac14e030e7a6e99/live/2026-12-31/pd3-cover.jpg",
+   "game": "PAYDAY 3",
+   "exact_game_ok": true,
+   "kind": "keyart",
+   "subject": true,
+   "note": "official Epic Games Store portrait art for this offer, whole"
   }
  ],
  "shots": [
@@ -145,25 +144,20 @@
   ],
   [
    "meccha-trailer.mp4",
-   9.0,
-   1.4,
+   8.5,
+   1.3,
    0.5
   ],
   [
-   "pd3-a.mp4",
-   0.05,
-   1.24,
-   [
-    [
-     0.0,
-     0.5
-    ]
-   ]
+   "pd3-cover.jpg",
+   null,
+   4.4,
+   0.5
   ],
   [
    "sky-sewer.jpg",
    null,
-   6.66,
+   2.7,
    0.5
   ],
   [
@@ -286,7 +280,7 @@
   "picture matches the lines": "yes",
   "no graphic content in any shot": "yes: stretches used in this week's viewed Reels"
  },
- "out": "cards/2027-01/weekly-recap-dec26-jan1-direct-r2-reel.mp4",
+ "out": "cards/2027-01/weekly-recap-dec26-jan1-direct-r2-reel-v2.mp4",
  "layout": "showcase",
  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
  "showcase_bg": "blur",
@@ -373,5 +367,9 @@
   "latest_release": null,
   "actions": [],
   "secs": 0.0
+ },
+ "rerender": {
+  "reason": "final viewing: pictures under another item's line",
+  "note": "PAYDAY clip was trimmed at a scene cut and the next stills slid; PAYDAY now one still, MECCHA third shot starts at 8.5 s"
  }
 }
