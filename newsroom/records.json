@@ -24055,22 +24055,34 @@
   "forms": {
    "quick": {
     "slot": "2027-01-02T01:45:00+04:00",
-    "state": "published"
+    "state": "published",
+    "via": "buffer"
+   },
+   "story": {
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "held: quick post done, Reel not made: three renders, the last viewing noted gore-like detail on a zombie (hard stop rule); first report over 24 h old (was: quick_out)",
+  "note": "quick live 2027-01-01T21:45:04Z; Reel owed (was: held)",
   "published": [
    {
     "kind": "quick",
-    "published_at": "2027-01-01T21:45:14Z"
+    "published_at": "2027-01-01T21:45:04Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2027-01-01T21:45:30Z",
+    "via": "buffer"
    }
   ],
-  "published_at": "2027-01-01T21:45:14Z",
-  "quick_at": "2027-01-01T21:45:14Z",
+  "published_at": "2027-01-01T21:45:04Z",
+  "quick_at": "2027-01-01T21:45:04Z",
   "reason": "quick post done, Reel not made: three renders, the last viewing noted gore-like detail on a zombie (hard stop rule); first report over 24 h old",
-  "since": "2027-01-01T21:50:30Z",
+  "since": "2027-01-01T21:45:04Z",
   "slot": "2027-01-02T01:45:00+04:00",
-  "state": "held"
+  "state": "quick_out",
+  "story_at": "2027-01-01T21:45:30Z"
  },
  "2027-01-02-weekly-recap-dec26-jan1-r2": {
   "commission": "reel",
