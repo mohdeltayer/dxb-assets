@@ -1,0 +1,67 @@
+{
+ "story": "2027-01-02-weekly-recap-dec26-jan1",
+ "state": "approved",
+ "rounds": [
+  {
+   "at": "2027-01-01T09:20:39Z",
+   "by": "a1f90b3a010274083",
+   "hash_read": "7e4debce3da4122440b8a62d118f1ecd3fe29d8902bfe5a274134cc1d2bddb64",
+   "claims": 10,
+   "mechanical_fixed": [
+    {
+     "field": "post_reel_x",
+     "from": "لألعاب",
+     "to": "للعبتي"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "grammar",
+     "field": "post_reel_threads",
+     "text": "لألعاب",
+     "why": "The word refers to two games only (Stranger Than Heaven and MECCHA CHAMELEON), so it needs the dual, not the plural. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "للعبتي"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2027-01-01T09:21:29Z",
+   "by": "aa13638ff90b612cf",
+   "hash_read": "fedbf8ce909aaa51341fc7fc26d9141b8eb7dc1db74c411cc82615d8a670831e",
+   "claims": 13,
+   "mechanical_fixed": [
+    {
+     "field": "headline",
+     "from": "أخبار اللعبتي",
+     "to": "أخبار الألعاب"
+    },
+    {
+     "field": "source",
+     "from": "أصحاب اللعبتي",
+     "to": "أصحاب الألعاب"
+    },
+    {
+     "field": "post_instagram",
+     "from": "من عالم اللعبتي",
+     "to": "من عالم الألعاب"
+    },
+    {
+     "field": "post_instagram",
+     "from": "#أخبار_اللعبتي",
+     "to": "#أخبار_الألعاب"
+    }
+   ],
+   "faults": [],
+   "result": "approved"
+  }
+ ],
+ "event": "other",
+ "approval": {
+  "id": "ce-fedbf8ce909a",
+  "hash": "fedbf8ce909aaa51341fc7fc26d9141b8eb7dc1db74c411cc82615d8a670831e",
+  "at": "2027-01-01T09:21:29Z",
+  "by": "aa13638ff90b612cf",
+  "round": 2
+ }
+}
