@@ -21636,6 +21636,10 @@
     "slot": "2026-12-30T22:10:00+04:00",
     "state": "published",
     "via": "buffer"
+   },
+   "reel": {
+    "slot": "2027-01-01T04:45:00Z",
+    "state": "scheduled"
    }
   },
   "note": "quick live 2026-12-30T18:13:55Z (was: scheduled)",
@@ -23167,13 +23171,22 @@
   "forms": {
    "reel": {
     "slot": "2027-01-01T03:15:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2027-01-01T03:15:00Z",
-  "since": "2027-01-01T00:48:12Z",
+  "note": "reel live 2027-01-01T03:15:27Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2027-01-01T03:27:57Z"
+   }
+  ],
+  "published_at": "2027-01-01T03:27:57Z",
+  "reel_at": "2027-01-01T03:27:57Z",
+  "since": "2027-01-01T03:15:27Z",
   "slot": "2027-01-01T03:15:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2027-01-01-haunted-building-switch-jan-7": {
   "commission": "quick",
