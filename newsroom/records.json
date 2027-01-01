@@ -23366,13 +23366,22 @@
   "forms": {
    "reel": {
     "slot": "2027-01-01T17:00:00Z",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2027-01-01T17:00:00Z",
-  "since": "2027-01-01T04:58:17Z",
+  "note": "reel live 2027-01-01T17:00:00Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "reel",
+    "published_at": "2027-01-01T17:48:37Z"
+   }
+  ],
+  "published_at": "2027-01-01T17:48:37Z",
+  "reel_at": "2027-01-01T17:48:37Z",
+  "since": "2027-01-01T17:00:00Z",
   "slot": "2027-01-01T17:00:00Z",
-  "state": "scheduled"
+  "state": "published"
  },
  "2027-01-01-intergalactic-new-year-image-7202": {
   "commission": "reel",
@@ -23431,14 +23440,18 @@
     "slot": "2027-01-01T21:30:00+04:00",
     "state": "scheduled"
    },
+   "reel": {
+    "slot": "2027-01-01T18:30:00Z",
+    "state": "scheduled"
+   },
    "story": {
     "slot": "2027-01-01T21:30:00+04:00",
     "state": "scheduled"
    }
   },
-  "note": "story scheduled for 2027-01-01T21:30:00+04:00",
-  "since": "2027-01-01T17:18:22Z",
-  "slot": "2027-01-01T21:30:00+04:00",
+  "note": "reel scheduled for 2027-01-01T18:30:00Z",
+  "since": "2027-01-01T17:48:37Z",
+  "slot": "2027-01-01T18:30:00Z",
   "state": "scheduled"
  },
  "2027-01-01-marvel-tokon-fighting-souls-guide": {
