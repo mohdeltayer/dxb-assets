@@ -69,7 +69,7 @@
   [
    0,
    5,
-   "المصدر: Insider Gaming وPure Xbox · صور ولقطات Rockstar Games",
+   "المصدر: Insider Gaming و Pure Xbox · صور ولقطات Rockstar Games",
    {
     "size": 40,
     "band": true
@@ -158,22 +158,10 @@
   ],
   [
    2,
-   3,
-   [
-    [
-     "ووصفه أنه يخفّف تعتيم أطراف الشاشة\nالذي تضيفه الكاميرا.",
-     {
-      "size": 40
-     }
-    ]
-   ]
-  ],
-  [
-   4,
    5,
    [
     [
-     "وما زال الخيار مخفيًا من قائمة الإعدادات،\nولم تعلن روكستار عنه أو عن موعد إتاحته.",
+     "ووصفه أنه يخفّف تعتيم أطراف الشاشة الذي تضيفه\nالكاميرا. وما زال الخيار مخفيًا من قائمة الإعدادات،\nولم تعلن روكستار عنه أو عن موعد إتاحته.",
      {
       "size": 40
      }
@@ -203,5 +191,24 @@
   "reel_threads": "في الفيديو: ما يُقال عن خيار Reduce Vignetting المخفي في GTA VI. ويقول المنقّب Tex2 إن روكستار تستطيع تفعيله من خوادمها، ولم تعلن الشركة ذلك.\n\nالمصدر: Insider Gaming وPure Xbox"
  },
  "note": "Story marked quick only; fits WHAT IS A REEL (a report about the game, official footage only).",
- "render_lane": "server"
+ "render_lane": "server",
+ "text_fit": {
+  "fitted": true,
+  "result": "fixed"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fixed",
+   "at": "2027-01-01T01:22:27Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fixed",
+   "at": "2027-01-01T01:22:27Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it",
+   "station": "text_fit"
+  }
+ ]
 }
