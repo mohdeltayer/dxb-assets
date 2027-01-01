@@ -57,6 +57,70 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2027-01-01T10:30:29Z",
+   "by": "a7ce3a9e0d0342136",
+   "file": "/tmp/claude-0/-home-user-dxb-queue/0686c6f1-6c3a-5f00-b06d-837874c3a6a1/scratchpad/recap/weekly-recap-dec26-jan1-direct-r2-reel-v3.mp4",
+   "sha": "3e7b2b93a41d3aab73c822a2c87ab9e55597342c3b0d74018e7828faceef4fd3",
+   "cap_hash": "b95fd3d35d661c2ab9716e1929dd67a34b63d9215fb01743c5d16d065f1bf7ae",
+   "believes": [
+    "This is an official-labelled weekly roundup of four games news items.",
+    "Stranger Than Heaven passed 1.5 million wishlists.",
+    "MECCHA CHAMELEON passed 22 million copies sold.",
+    "PAYDAY 3 is free on Epic until 7 January.",
+    "The Skyblivion team set 20 March as the release date (the screen does not say it is a free fan mod).",
+    "Where picture and text disagree (13.0s, 18.0s), a viewer may take the PAYDAY art for MECCHA CHAMELEON and the Skyblivion landscape for PAYDAY 3."
+   ],
+   "faults": [
+    {
+     "kind": "wrong_game",
+     "severity": "blocking",
+     "where": "frame 13.0s",
+     "text": "PAYDAY 3 key art above «وتجاوزت MECCHA CHAMELEON حاجز 22 مليون نسخة مبيعة.»",
+     "why": "The picture changes before the text does, so another game's art is shown under the MECCHA CHAMELEON sales claim. A first-time viewer would link the masked gunmen to that game.",
+     "owner": "assets"
+    },
+    {
+     "kind": "wrong_game",
+     "severity": "blocking",
+     "where": "frame 18.0s",
+     "text": "Skyblivion landscape above «وصارت PAYDAY 3 مجانية على Epic حتى 7 يناير،»",
+     "why": "Same picture/text lag: Skyblivion footage is presented as the free PAYDAY 3.",
+     "owner": "assets"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "graphic",
+     "severity": "minor",
+     "where": "frame 10.5s",
+     "text": "Red splatter mixed with white on the cardboard boxes in the MECCHA CHAMELEON footage",
+     "why": "It can read as a small blood splatter. It is most likely the game's stylised paint/hit effect, and no body or wound is visible."
+    },
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "frame 20.5s",
+     "text": "«وحدّد فريق Skyblivion يوم 20 مارس موعدًا للإصدار.»",
+     "why": "The screen omits that Skyblivion is a free fan mod needing Skyrim SE and Oblivion, and omits the year 2027. The Instagram caption states both; X and Threads say it is a mod."
+    },
+    {
+     "kind": "label",
+     "severity": "minor",
+     "where": "cover",
+     "text": "Green «رسمي» chip on a compiled weekly roundup",
+     "why": "Each item traces to the owner's own announcement (some through 4Gamer or GameSpark), but «رسمي» on our own compilation may read as an official publication."
+    },
+    {
+     "kind": "attribution",
+     "severity": "minor",
+     "where": "frame 3.0s to 20.5s",
+     "text": "«المصدر: حساب اللعبة · 4Gamer · Epic · GameSpark»",
+     "why": "«حساب اللعبة» does not say which game; it means Stranger Than Heaven's account, and it stays on screen under all four items."
+    }
+   ],
+   "result": "sent_back"
   }
  ]
 }
