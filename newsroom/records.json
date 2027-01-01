@@ -23216,17 +23216,34 @@
   "forms": {
    "quick": {
     "slot": "2027-01-02T00:10:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "story": {
     "slot": "2027-01-02T00:10:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "story scheduled for 2027-01-02T00:10:00+04:00",
-  "since": "2027-01-01T19:17:53Z",
+  "note": "quick live 2027-01-01T20:11:34Z (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2027-01-01T20:11:34Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2027-01-01T20:11:34Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2027-01-01T20:11:34Z",
+  "quick_at": "2027-01-01T20:11:34Z",
+  "since": "2027-01-01T20:11:34Z",
   "slot": "2027-01-02T00:10:00+04:00",
-  "state": "scheduled"
+  "state": "published",
+  "story_at": "2027-01-01T20:11:34Z"
  },
  "2027-01-01-ffxi-2027-new-year-plans": {
   "commission": "reel",
@@ -23630,8 +23647,20 @@
  },
  "2027-01-01-simpsons-hit-and-run-remaster-esrb-teen-rating": {
   "commission": "reel",
-  "since": "2027-01-01T20:09:47Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2027-01-02T00:35:00+04:00",
+    "state": "scheduled"
+   },
+   "story": {
+    "slot": "2027-01-02T00:35:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "story scheduled for 2027-01-02T00:35:00+04:00",
+  "since": "2027-01-01T20:13:15Z",
+  "slot": "2027-01-02T00:35:00+04:00",
+  "state": "scheduled"
  },
  "2027-01-01-skyblivion-release-date-march-20-2027": {
   "commission": "quick",
@@ -23855,7 +23884,8 @@
   "forms": {
    "quick": {
     "slot": "2027-01-01T23:45:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "reel": {
     "slot": "2027-01-01T20:30:00Z",
@@ -23863,13 +23893,29 @@
    },
    "story": {
     "slot": "2027-01-01T23:45:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2027-01-01T20:30:00Z",
-  "since": "2027-01-01T19:43:05Z",
+  "note": "quick live 2027-01-01T19:45:44Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2027-01-01T19:45:44Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2027-01-01T19:45:44Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2027-01-01T19:45:44Z",
+  "quick_at": "2027-01-01T19:45:44Z",
+  "since": "2027-01-01T19:45:44Z",
   "slot": "2027-01-01T20:30:00Z",
-  "state": "scheduled"
+  "state": "quick_out",
+  "story_at": "2027-01-01T19:45:44Z"
  },
  "2027-01-01-the-evil-in-our-bed-out-now": {
   "commission": "quick",
