@@ -23650,7 +23650,8 @@
   "forms": {
    "quick": {
     "slot": "2027-01-02T00:35:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "reel": {
     "slot": "2027-01-01T21:30:00Z",
@@ -23658,13 +23659,29 @@
    },
    "story": {
     "slot": "2027-01-02T00:35:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2027-01-01T21:30:00Z",
-  "since": "2027-01-01T20:41:30Z",
+  "note": "quick live 2027-01-01T20:35:09Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "story",
+    "published_at": "2027-01-01T20:35:00Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "quick",
+    "published_at": "2027-01-01T20:35:09Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2027-01-01T20:35:00Z",
+  "quick_at": "2027-01-01T20:35:09Z",
+  "since": "2027-01-01T20:35:09Z",
   "slot": "2027-01-01T21:30:00Z",
-  "state": "scheduled"
+  "state": "quick_out",
+  "story_at": "2027-01-01T20:35:00Z"
  },
  "2027-01-01-skyblivion-release-date-march-20-2027": {
   "commission": "quick",
@@ -24017,8 +24034,16 @@
  },
  "2027-01-02-walking-dead-definitive-series-australia-modified-rating": {
   "commission": "reel",
-  "since": "2027-01-01T21:11:42Z",
-  "state": "building"
+  "forms": {
+   "quick": {
+    "slot": "2027-01-02T01:45:00+04:00",
+    "state": "scheduled"
+   }
+  },
+  "note": "quick scheduled for 2027-01-02T01:45:00+04:00 (was: building)",
+  "since": "2027-01-01T21:17:50Z",
+  "slot": "2027-01-02T01:45:00+04:00",
+  "state": "scheduled"
  },
  "2027-01-02-weekly-recap-dec26-jan1-r2": {
   "commission": "reel",
