@@ -1,0 +1,122 @@
+{
+ "name": "gears-of-war-e-day-guide-direct",
+ "out": "cards/2027-01/gears-of-war-e-day-guide-direct-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "story file missing: newsroom/stories/2027-01-01-gears-of-war-e-day-guide.json"
+  },
+  {
+   "stage": "shot scan",
+   "detail": "footage scan stopped at its cap (180 s); shots as written, automatic slots from the footage library or evenly spaced"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 0: gw-clip.mp4 at 0.0 s: face cut by the edge; too dark; no clean moment among 0 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 1: gw-clip.mp4 at 3.2 s: face cut by the edge; too dark; no clean moment among 0 candidates, kept"
+  },
+  {
+   "stage": "frames",
+   "detail": "shot 4: gw-clip.mp4 at 10.3 s: soft or blurred (3.7); no clean moment among 0 candidates, kept"
+  },
+  {
+   "stage": "inside the file",
+   "detail": "shot 4: 10.3 -> 10.22 s (file 13.92 s)"
+  },
+  {
+   "stage": "look",
+   "detail": "theme spectacle would be the third in a row (genshin-continuation-of-fate-direct, ffxi-2027-plans-direct); pick the next nearest to the game's palette from cold, stylized, playful, emerald, gold (no three in a row, 9 Nov 2026); rendering with theme emerald, the one rested longest"
+  },
+  {
+   "stage": "line count",
+   "detail": "3 lines; keep a sentence to 2 over the strip: تعود القصة إلى 14 عامًا قبل أول أجزاء\nالسلسلة، حين خرجت وحوش Locust\nمن تحت الأرض."
+  },
+  {
+   "stage": "line count",
+   "detail": "3 lines; keep a sentence to 2 over the strip: صدرت يوم 6 أكتوبر 2026 من\nتطوير The Coalition، وتدعم العربية\nمن دون أصوات عربية."
+  },
+  {
+   "stage": "line count",
+   "detail": "3 lines; keep a sentence to 2 over the strip: تعود القصة إلى 14 عامًا قبل أول أجزاء\nالسلسلة، حين خرجت وحوش Locust\nمن تحت الأرض."
+  },
+  {
+   "stage": "line count",
+   "detail": "3 lines; keep a sentence to 2 over the strip: صدرت يوم 6 أكتوبر 2026 من\nتطوير The Coalition، وتدعم العربية\nمن دون أصوات عربية."
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 0,
+   "step": "frames",
+   "why": "kept: face cut by the edge; too dark"
+  },
+  {
+   "kind": "picture",
+   "slot": 1,
+   "step": "frames",
+   "why": "kept: face cut by the edge; too dark"
+  },
+  {
+   "kind": "picture",
+   "slot": 4,
+   "step": "frames",
+   "why": "kept: soft or blurred (3.7)"
+  },
+  {
+   "kind": "text",
+   "slot": "line 1",
+   "step": "a",
+   "why": "3.8 s of 6.3 s: shot 1 lengthened by 2.59 s"
+  }
+ ],
+ "job_to_pass_min": 5.5,
+ "at": "2027-01-01T07:32:17Z",
+ "findings": [],
+ "notes": [
+  "length 14.9 s before the end card (target 12 to 20 s)",
+  "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
+  "render_job: lifeless: {\"score\": 16.4, \"still_share\": 0.098, \"longest_still\": 1.7, \"cuts_per_10s\": 1.73, \"held_under_text\": 0.023, \"secs\": 17.3, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+ ],
+ "autofixed": [],
+ "job_sha": "0fa90ba07725c80213f87cc95eed9c62151e5646",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 0.56,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": 1.78,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2027-01/gears-of-war-e-day-guide-direct-look-1.jpg",
+  "cards/2027-01/gears-of-war-e-day-guide-direct-look-2.jpg",
+  "cards/2027-01/gears-of-war-e-day-guide-direct-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:rec_rock_anthem (an explainer over gameplay and cinematic stretches cut into pieces; our music)",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "pass",
+   "what": ""
+  }
+ },
+ "job_path": "jobs/done/gears-of-war-e-day-guide-direct.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.08,
+  "fetch": 0.09,
+  "shots": 0.95,
+  "checks": 0.61,
+  "render": 2.3,
+  "after": 0.45,
+  "job": 4.42
+ }
+}
