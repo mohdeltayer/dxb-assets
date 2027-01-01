@@ -97,22 +97,10 @@
  "lines": [
   [
    0,
-   0,
-   [
-    [
-     "كان موعدها السابق يوم 8 يناير،\nفزاد الانتظار أكثر من شهر.",
-     {
-      "size": 40
-     }
-    ]
-   ]
-  ],
-  [
-   1,
    1,
    [
     [
-     "يقول الاستوديو إن متجر Steam مزدحم\nحاليًا، وإنه يحتاج إلى وقت أكثر.",
+     "كان موعدها السابق يوم 8 يناير، فزاد الانتظار\nأكثر من شهر. يقول الاستوديو إن متجر Steam\nمزدحم حاليًا، وإنه يحتاج إلى وقت أكثر.",
      {
       "size": 40
      }
@@ -207,7 +195,7 @@
  "stations": {
   "text_fit": {
    "result": "fixed",
-   "at": "2027-01-01T03:28:45Z",
+   "at": "2027-01-01T03:36:41Z",
    "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it"
   }
  },
@@ -215,6 +203,12 @@
   {
    "result": "fixed",
    "at": "2027-01-01T03:28:45Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it",
+   "station": "text_fit"
+  },
+  {
+   "result": "fixed",
+   "at": "2027-01-01T03:36:41Z",
    "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it",
    "station": "text_fit"
   }
