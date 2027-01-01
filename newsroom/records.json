@@ -23203,6 +23203,11 @@
   "slot": "2027-01-01T02:15:00Z",
   "state": "published"
  },
+ "2027-01-01-daggerfall-horizons-of-nirn-alpha-january-11": {
+  "commission": "quick",
+  "since": "2027-01-01T19:11:13Z",
+  "state": "building"
+ },
  "2027-01-01-ffxi-2027-new-year-plans": {
   "commission": "reel",
   "forms": {
@@ -23821,6 +23826,11 @@
   "slot": "2027-01-01T09:00:00Z",
   "state": "published"
  },
+ "2027-01-01-stranger-than-heaven-preload-size": {
+  "commission": "quick",
+  "since": "2027-01-01T19:11:12Z",
+  "state": "building"
+ },
  "2027-01-01-the-evil-in-our-bed-out-now": {
   "commission": "quick",
   "since": "2027-01-01T14:10:50Z",
@@ -23831,17 +23841,37 @@
   "forms": {
    "quick": {
     "slot": "2027-01-01T22:23:00+04:00",
-    "state": "scheduled"
+    "state": "published",
+    "via": "buffer"
    },
    "reel": {
     "slot": "2027-01-01T19:25:00Z",
     "state": "scheduled"
+   },
+   "story": {
+    "state": "published",
+    "via": "buffer"
    }
   },
-  "note": "reel scheduled for 2027-01-01T19:25:00Z",
-  "since": "2027-01-01T19:02:04Z",
+  "note": "quick live 2027-01-01T18:23:00Z; Reel owed (was: scheduled)",
+  "published": [
+   {
+    "kind": "quick",
+    "published_at": "2027-01-01T18:23:00Z",
+    "via": "buffer"
+   },
+   {
+    "kind": "story",
+    "published_at": "2027-01-01T18:23:00Z",
+    "via": "buffer"
+   }
+  ],
+  "published_at": "2027-01-01T18:23:00Z",
+  "quick_at": "2027-01-01T18:23:00Z",
+  "since": "2027-01-01T18:23:00Z",
   "slot": "2027-01-01T19:25:00Z",
-  "state": "scheduled"
+  "state": "quick_out",
+  "story_at": "2027-01-01T18:23:00Z"
  },
  "2027-01-01-uae-child-digital-safety-law-deadline": {
   "commission": "quick",
