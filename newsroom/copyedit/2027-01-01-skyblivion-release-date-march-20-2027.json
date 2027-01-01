@@ -10,14 +10,46 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2027-01-01T04:21:32Z",
+   "by": "a2477d53c44d7667f",
+   "hash_read": "e266a2ad1610c0e0db6cee49f210703c5e3b13fc2fca77e8f55db21f3d089e52",
+   "claims": 10,
+   "mechanical_fixed": [
+    {
+     "field": "line3",
+     "from": "الذكرى 21",
+     "to": "الذكرى الـ21"
+    }
+   ],
+   "faults": [
+    {
+     "kind": "grammar",
+     "field": "spoken",
+     "text": "الذكرى 21",
+     "why": "Same error as line3; the voice-over needs the ordinal. (the fix could not be placed on the exact words: the writer fixes it)",
+     "fix": "الذكرى الـ21"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2027-01-01T04:22:02Z",
+   "by": "a3287e55105555006",
+   "hash_read": "e266a2ad1610c0e0db6cee49f210703c5e3b13fc2fca77e8f55db21f3d089e52",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
+ "event": "other",
  "approval": {
-  "id": "ce-4fd3cfb34d88",
-  "hash": "4fd3cfb34d88f58fe2695b3aa45d42dc063f4ad1ffac35c1d3360a198d1af6c2",
-  "at": "2027-01-01T04:11:32Z",
-  "by": "a5175b067a03f1aaf",
-  "round": 1
- },
- "event": "other"
+  "id": "ce-e266a2ad1610",
+  "hash": "e266a2ad1610c0e0db6cee49f210703c5e3b13fc2fca77e8f55db21f3d089e52",
+  "at": "2027-01-01T04:22:02Z",
+  "by": "a3287e55105555006",
+  "round": 3
+ }
 }
