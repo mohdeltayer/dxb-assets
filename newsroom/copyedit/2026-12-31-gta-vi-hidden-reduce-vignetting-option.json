@@ -35,14 +35,39 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2027-01-01T01:25:16Z",
+   "by": "sonnet-abfe",
+   "hash_read": "15270abd9ecca0064d3b210a28d9fc422ca0d1649462ccc8f0c50fc73e3377a1",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "meaning",
+     "field": "hook_first_block",
+     "text": "خيار مخفي",
+     "why": "Read together, the opening block «خيار مخفي» and its line «تعتيم أخف لحواف الشاشة» never name the game. A viewer, including one seeing the profile grid, cannot tell which game this is about. The block or the line needs to name GTA VI."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2027-01-01T01:25:49Z",
+   "by": "sonnet-a1c9",
+   "hash_read": "cff86e872ea5567e6f37113381ada3cf662ced94c0b71cd661167413bbb5e526",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
  "event": "other",
  "approval": {
-  "id": "ce-4b5afda6e6e5",
-  "hash": "4b5afda6e6e525c01864b0393d6a4881f8273b5ab51b680f1adbcc427ccf66b2",
-  "at": "2027-01-01T01:21:06Z",
-  "by": "sonnet-a43b",
-  "round": 3
+  "id": "ce-cff86e872ea5",
+  "hash": "cff86e872ea5567e6f37113381ada3cf662ced94c0b71cd661167413bbb5e526",
+  "at": "2027-01-01T01:25:49Z",
+  "by": "sonnet-a1c9",
+  "round": 5
  }
 }

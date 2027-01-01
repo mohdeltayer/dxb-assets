@@ -97,7 +97,7 @@
  "hook_short": "خيار مخفي\nفي GTA VI",
  "hook_first": {
   "block": "خيار مخفي",
-  "line": "يخفّف تعتيم أطراف الشاشة، بحسب منقّب"
+  "line": "تعتيم أخف لحواف GTA VI"
  },
  "bed_reason": "report over trailer pieces; our music",
  "decision_log": {
@@ -210,5 +210,9 @@
    "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it",
    "station": "text_fit"
   }
- ]
+ ],
+ "rerender": {
+  "reason": "cover line did not fit",
+  "note": "hook first line shortened"
+ }
 }
