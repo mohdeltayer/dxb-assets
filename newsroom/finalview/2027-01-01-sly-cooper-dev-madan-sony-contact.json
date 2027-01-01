@@ -1,0 +1,66 @@
+{
+ "story": "2027-01-01-sly-cooper-dev-madan-sony-contact",
+ "state": "sent_back",
+ "rounds": [
+  {
+   "at": "2027-01-01T12:36:22Z",
+   "by": "a4f277aa486f4c4b3",
+   "file": "/tmp/claude-0/-home-user-dxb-queue/3cb5ab7d-5a45-543d-b5ff-2dfe8f8c20a9/scratchpad/sly-reel-v1.mp4",
+   "sha": "46aef6ef2856dcc512fb0045e602a7aad154b0c1496d99f5432825e75f98e28d",
+   "cap_hash": "3863ff8f07eda07a9bf589e0499ca299edf9f794103da677b979eba88b580872",
+   "believes": [
+    "Dev Madan, one of the people behind Sly Cooper, says Sony contacted him recently about the series",
+    "He says Sony told him Sly Cooper is the title players most ask to see return",
+    "This is an outlet report (True Gaming), and no new game has been announced"
+   ],
+   "faults": [
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 20.5s",
+     "text": "Logo 'SLY COOPER and the Thievius Raccoonus'",
+     "why": "The top of the large 'SLY COOPER' lettering is cut off by the picture window. The subtitle is whole and the headline spells the name, so nothing is misread.",
+     "owner": "assets"
+    },
+    {
+     "kind": "cover_not_full",
+     "where": "cover",
+     "text": "empty ground 50% at 0.1 s (more than 40%)",
+     "why": "the cover must be one picture full screen (cover_one_pattern): the cover station rebuilds it; the viewer cannot clear this (not cleared by the viewer)",
+     "owner": "cover"
+    },
+    {
+     "kind": "cover_not_full",
+     "where": "cover",
+     "text": "empty ground 50% at 0.9 s (more than 40%)",
+     "why": "the cover must be one picture full screen (cover_one_pattern): the cover station rebuilds it; the viewer cannot clear this (not cleared by the viewer)",
+     "owner": "cover"
+    },
+    {
+     "kind": "cover_not_full",
+     "where": "cover",
+     "text": "headline crosses the picture edge at 0.9 s",
+     "why": "the cover must be one picture full screen (cover_one_pattern): the cover station rebuilds it; the viewer cannot clear this (not cleared by the viewer)",
+     "owner": "cover"
+    }
+   ],
+   "notes": [
+    {
+     "kind": "certainty",
+     "severity": "minor",
+     "where": "cover",
+     "text": "سوني تتواصل بشأن Sly Cooper / سوني تتواصل مع مبتكر Sly Cooper",
+     "why": "The headline states the contact as fact, in the present tense, while the source reports Madan saying it happened recently. The amber تقرير chip and the body text's 'يقول' carry the attribution."
+    },
+    {
+     "kind": "cover",
+     "severity": "minor",
+     "where": "cover",
+     "text": "Cover art sits in a middle band with large dark areas above and below",
+     "why": "Headline, chip and character are clear and readable, but the picture is not full screen, and the character's lower body is darkened behind the headline."
+    }
+   ],
+   "result": "sent_back"
+  }
+ ]
+}

@@ -19,14 +19,39 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2027-01-01T12:37:17Z",
+   "by": "a965e5a3574eed73f",
+   "hash_read": "a0d5e01844fa2ab164050de71054b92f08cf14e95b72fd6bc8b645d07685da19",
+   "claims": 8,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "repeat",
+     "field": "spoken",
+     "text": "يقول Dev Madan، أحد صانعي Sly Cooper، إن سوني تواصلت معه مؤخرًا.",
+     "why": "the first line repeats the headline (سوني أحد صانعي Sly): it gives the next fact (who said it, what changes, what is not confirmed)"
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2027-01-01T12:37:40Z",
+   "by": "ac48bca71012f03ae",
+   "hash_read": "23ad1d26ec0ff1feacfc28f1dd4f8021107d11bbe5d108c79c8e58174af4c7b8",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
+ "event": "interview",
  "approval": {
-  "id": "ce-7b1cd227990e",
-  "hash": "7b1cd227990e4458fe5e0b7cfd3b968d0e92ea6d68ea906052d45f4892593d78",
-  "at": "2027-01-01T12:21:34Z",
-  "by": "a2acbbb5197245115",
-  "round": 2
- },
- "event": "interview"
+  "id": "ce-23ad1d26ec0f",
+  "hash": "23ad1d26ec0ff1feacfc28f1dd4f8021107d11bbe5d108c79c8e58174af4c7b8",
+  "at": "2027-01-01T12:37:40Z",
+  "by": "ac48bca71012f03ae",
+  "round": 4
+ }
 }
