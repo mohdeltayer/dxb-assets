@@ -1,0 +1,23 @@
+{
+ "name": "simpsons-hit-and-run-esrb-teen-direct-cover",
+ "old_rung": "picture",
+ "new_rung": "picture",
+ "kept": false,
+ "record": {
+  "cover_source": "hook-first (named by the job: simpsons-hr-capsule.jpg)",
+  "cover_rung": "hook-first: named picture",
+  "cover_art": "named by the job: simpsons-hr-capsule.jpg",
+  "cover_rule4": "hook-first checks: whole face, printed text (57.7% of the tile), the text covers printed text",
+  "cover_fallback": "hook-first, best available"
+ },
+ "stations": {
+  "picture": {
+   "result": "fallback",
+   "what": "cover only: old picture, new picture; hook-first: named picture named by the job: simpsons-hr-capsule.jpg; whole face, printed text (57.7% of the tile), the text covers printed text"
+  },
+  "final": {
+   "result": "pass",
+   "what": "decode clean; 22.57 s (was 22.57 s, old cover 2.53 s)"
+  }
+ }
+}
