@@ -1,6 +1,6 @@
 {
  "story": "2027-01-01-sly-cooper-dev-madan-sony-contact",
- "state": "sent_back",
+ "state": "approved",
  "rounds": [
   {
    "at": "2027-01-01T12:36:22Z",
@@ -61,6 +61,44 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2027-01-01T12:43:28Z",
+   "by": "ab5527545b5cc6e5a",
+   "file": "/tmp/claude-0/-home-user-dxb-queue/3cb5ab7d-5a45-543d-b5ff-2dfe8f8c20a9/scratchpad/sly2-reel-v2.mp4",
+   "sha": "ad7715b57bbc898b8e62f946c5dbd37ffbc761c124a240c0fa78414409ed7868",
+   "cap_hash": "3863ff8f07eda07a9bf589e0499ca299edf9f794103da677b979eba88b580872",
+   "believes": [
+    "True Gaming reports that Sony recently contacted Dev Madan, one of the makers of Sly Cooper",
+    "According to Madan, Sony told him Sly Cooper is the series players most want back, and he would not say more",
+    "The report mentions no announcement of a new game"
+   ],
+   "faults": [],
+   "notes": [
+    {
+     "kind": "meaning",
+     "severity": "minor",
+     "where": "frame 10.5s-13.0s",
+     "text": "ورفض أن يقول المزيد عن الأمر.",
+     "why": "The source says he does not want to talk about it further; «رفض» (refused) is slightly stronger. The Instagram caption's «لم يرد قول المزيد» is closer."
+    },
+    {
+     "kind": "footage",
+     "severity": "minor",
+     "where": "frame 15.5s",
+     "text": "Portrait Sly shot shown as a small narrow inset",
+     "why": "Much smaller than the other footage, though the subject is still recognisable."
+    }
+   ],
+   "result": "approved"
   }
- ]
+ ],
+ "approval": {
+  "id": "fv-ad7715b57b-3863ff",
+  "sha": "ad7715b57bbc898b8e62f946c5dbd37ffbc761c124a240c0fa78414409ed7868",
+  "cap_hash": "3863ff8f07eda07a9bf589e0499ca299edf9f794103da677b979eba88b580872",
+  "file": "/tmp/claude-0/-home-user-dxb-queue/3cb5ab7d-5a45-543d-b5ff-2dfe8f8c20a9/scratchpad/sly2-reel-v2.mp4",
+  "at": "2027-01-01T12:43:28Z",
+  "by": "ab5527545b5cc6e5a"
+ }
 }
