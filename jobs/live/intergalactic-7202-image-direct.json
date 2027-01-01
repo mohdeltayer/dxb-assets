@@ -92,7 +92,7 @@
  "lines": [
   [
    0,
-   2,
+   1,
    [
     [
      "نشر Neil Druckmann مع تهنئة العام الجديد\nصورة لمشغّل موسيقى داخل مركبة.",
@@ -104,22 +104,10 @@
   ],
   [
    2,
-   4,
-   [
-    [
-     "وعلى شاشته الرقم 7202\nويقرأه المعجبون معكوسًا على أنه 2027.",
-     {
-      "size": 40
-     }
-    ]
-   ]
-  ],
-  [
-   4,
    5,
    [
     [
-     "ولم تعلن سوني موعدًا رسميًا للإصدار.",
+     "وعلى شاشته الرقم 7202 ويقرأه المعجبون معكوسًا\nعلى أنه 2027. ولم تعلن سوني موعدًا رسميًا للإصدار.",
      {
       "size": 40
      }
@@ -139,7 +127,7 @@
   ]
  ],
  "spoken": "نشر Neil Druckmann مع تهنئة العام الجديد صورة لمشغّل موسيقى داخل مركبة. وعلى شاشته الرقم 7202 ويقرأه المعجبون معكوسًا على أنه 2027. ولم تعلن سوني موعدًا رسميًا للإصدار.",
- "headline": "صورة جديدة من\nIntergalactic",
+ "headline": "صورة جديدة من Intergalactic",
  "label": "تقرير",
  "chip": "تقرير",
  "game": "Intergalactic: The Heretic Prophet",
@@ -206,5 +194,24 @@
    "PlayStation page stills: official key art and screenshots used"
   ]
  },
- "game_footage": false
+ "game_footage": false,
+ "text_fit": {
+  "fitted": true,
+  "result": "fixed"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fixed",
+   "at": "2027-01-01T11:36:42Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fixed",
+   "at": "2027-01-01T11:36:42Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it",
+   "station": "text_fit"
+  }
+ ]
 }
