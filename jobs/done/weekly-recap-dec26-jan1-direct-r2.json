@@ -94,6 +94,14 @@
    "kind": "keyart",
    "subject": true,
    "note": "official Epic Games Store portrait art for this offer, whole"
+  },
+  {
+   "file": "pd3-lasers.jpg",
+   "repo": "live/2027-01-01/pd3-lasers.jpg",
+   "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/720a333f99d1b5996183f81cd989caac8e5450a8/live/2027-01-01/pd3-lasers.jpg",
+   "game": "PAYDAY 3",
+   "exact_game_ok": true,
+   "note": "official Steam store screenshot of PAYDAY 3, no gore"
   }
  ],
  "shots": [
@@ -101,17 +109,6 @@
    "sth-cast-story.mp4",
    261.5,
    1.57,
-   [
-    [
-     0.0,
-     0.5
-    ]
-   ]
-  ],
-  [
-   "sth-cast-story.mp4",
-   114.9,
-   1.5,
    [
     [
      0.0,
@@ -133,25 +130,25 @@
   [
    "meccha-trailer.mp4",
    4.85,
-   1.4,
+   2.0,
    0.6
   ],
   [
    "meccha-trailer.mp4",
-   6.0,
-   2.14,
-   0.5
-  ],
-  [
-   "meccha-trailer.mp4",
-   8.5,
-   1.3,
+   7.75,
+   2.1,
    0.5
   ],
   [
    "pd3-cover.jpg",
    null,
-   4.4,
+   2.6,
+   0.5
+  ],
+  [
+   "pd3-lasers.jpg",
+   null,
+   2.4,
    0.5
   ],
   [
@@ -170,7 +167,7 @@
  "lines": [
   [
    0,
-   2,
+   1,
    [
     [
      "تجاوزت لعبة Stranger Than Heaven\nحاجز 1.5 مليون قائمة أمنيات.",
@@ -181,8 +178,8 @@
    ]
   ],
   [
+   2,
    3,
-   5,
    [
     [
      "وتجاوزت MECCHA CHAMELEON\nحاجز 22 مليون نسخة مبيعة.",
@@ -193,8 +190,8 @@
    ]
   ],
   [
-   6,
-   6,
+   4,
+   5,
    [
     [
      "وصارت PAYDAY 3 مجانية على Epic\nحتى 7 يناير.",
@@ -205,8 +202,8 @@
    ]
   ],
   [
+   6,
    7,
-   8,
    [
     [
      "وحدّد فريق Skyblivion\nيوم 20 مارس موعدًا للإصدار.",
@@ -228,7 +225,7 @@
  "credits": [
   [
    0,
-   9,
+   7,
    "المصدر: حساب اللعبة · 4Gamer · Epic · GameSpark",
    {
     "size": 36,
@@ -280,7 +277,7 @@
   "picture matches the lines": "yes",
   "no graphic content in any shot": "yes: stretches used in this week's viewed Reels"
  },
- "out": "cards/2027-01/weekly-recap-dec26-jan1-direct-r2-reel-v2.mp4",
+ "out": "cards/2027-01/weekly-recap-dec26-jan1-direct-r2-reel-v3.mp4",
  "layout": "showcase",
  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
  "showcase_bg": "blur",
@@ -290,40 +287,10 @@
  "head_size": 76,
  "jingle": "rec_light",
  "sound": "rec_light",
- "sound_station": [
-  {
-   "result": "pass",
-   "what": ""
-  }
- ],
- "stations": {
-  "sound": {
-   "result": "pass",
-   "at": "2027-01-01T09:25:59Z"
-  },
-  "assets": {
-   "result": "fixed",
-   "at": "2027-01-01T09:25:59Z",
-   "what": "1 kept key art of another game skipped"
-  }
- },
- "stations_log": [
-  {
-   "result": "pass",
-   "at": "2027-01-01T09:25:59Z",
-   "station": "sound"
-  },
-  {
-   "result": "fixed",
-   "at": "2027-01-01T09:25:59Z",
-   "what": "1 kept key art of another game skipped",
-   "station": "assets"
-  }
- ],
  "art_skip": [
   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2590240/da29947e3dfd89871abb0524022eafc7850cce4f/ss_da29947e3dfd89871abb0524022eafc7850cce4f.1920x1080.jpg?t=1796980775"
  ],
- "distinct_pictures": 2,
+ "distinct_pictures": 4,
  "max_zoom": 2.0,
  "freshness": {
   "assets": [
@@ -346,12 +313,6 @@
     "how": "dated url"
    },
    {
-    "file": "pd3-a.mp4",
-    "kind": "video",
-    "date": null,
-    "how": "unknown"
-   },
-   {
     "file": "sky-sewer.jpg",
     "kind": "image",
     "date": null,
@@ -362,14 +323,56 @@
     "kind": "image",
     "date": null,
     "how": "unknown"
+   },
+   {
+    "file": "pd3-cover.jpg",
+    "kind": "keyart",
+    "date": null,
+    "how": "unknown"
+   },
+   {
+    "file": "pd3-lasers.jpg",
+    "kind": "image",
+    "date": null,
+    "how": "unknown"
    }
   ],
   "latest_release": null,
   "actions": [],
-  "secs": 0.0
+  "secs": 0.2
  },
  "rerender": {
   "reason": "final viewing: pictures under another item's line",
-  "note": "PAYDAY clip was trimmed at a scene cut and the next stills slid; PAYDAY now one still, MECCHA third shot starts at 8.5 s"
- }
+  "note": "the server splits shots evenly over the four text blocks, so each item now has exactly two shots"
+ },
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "stations": {
+  "sound": {
+   "result": "pass",
+   "at": "2027-01-01T10:21:30Z"
+  },
+  "assets": {
+   "result": "fixed",
+   "at": "2027-01-01T10:21:31Z",
+   "what": "1 kept key art of another game skipped"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "pass",
+   "at": "2027-01-01T10:21:30Z",
+   "station": "sound"
+  },
+  {
+   "result": "fixed",
+   "at": "2027-01-01T10:21:31Z",
+   "what": "1 kept key art of another game skipped",
+   "station": "assets"
+  }
+ ]
 }

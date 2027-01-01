@@ -1,6 +1,6 @@
 {
  "name": "weekly-recap-dec26-jan1-direct-r2",
- "out": "cards/2027-01/weekly-recap-dec26-jan1-direct-r2-reel-v2.mp4",
+ "out": "cards/2027-01/weekly-recap-dec26-jan1-direct-r2-reel-v3.mp4",
  "verdict": "pass",
  "warnings": [
   {
@@ -21,23 +21,11 @@
   },
   {
    "stage": "frames",
-   "detail": "shot 2: meccha-trailer.mp4 at 6.65 s: source text: [text]; source text: [text] [text] [text] [text]; no clean moment among 6 candidates, kept"
+   "detail": "shot 2: meccha-trailer.mp4 at 4.85 s: source text: [text]; no clean moment among 6 candidates, kept"
   },
   {
    "stage": "frames",
-   "detail": "shot 4: meccha-trailer.mp4 at 6.0 s: source text: [text]; no clean moment among 6 candidates, kept"
-  },
-  {
-   "stage": "frames",
-   "detail": "shot 5: meccha-trailer.mp4 at 8.5 s: source text: [text]; source text: [text] [text] [text] [text]; source text: ill ustomMapLoac [text] [text]; no clean moment among 6 candidates, kept"
-  },
-  {
-   "stage": "pace",
-   "detail": "pace: nothing changes for 4.1 s at 14.9 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
-  },
-  {
-   "stage": "lifeless",
-   "detail": "lifeless score 39.6 (still_share 0.504, longest still 3.8 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
+   "detail": "shot 3: meccha-trailer.mp4 at 7.75 s: source text: [text]; source text: [text] [text] [text] [text]; no clean moment among 6 candidates, kept"
   }
  ],
  "ladder": [
@@ -45,33 +33,88 @@
    "kind": "picture",
    "slot": 2,
    "step": "frames",
-   "why": "kept: source text: [text]; source text: [text] [text] [text] [text]"
-  },
-  {
-   "kind": "picture",
-   "slot": 4,
-   "step": "frames",
    "why": "kept: source text: [text]"
   },
   {
    "kind": "picture",
-   "slot": 5,
+   "slot": 3,
    "step": "frames",
-   "why": "kept: source text: [text]; source text: [text] [text] [text] [text]; source text: ill ustomMapLoac [text] [text]"
+   "why": "kept: source text: [text]; source text: [text] [text] [text] [text]"
+  },
+  {
+   "kind": "text",
+   "slot": "line 1",
+   "step": "a",
+   "why": "3.8 s of 4.9 s: shot 1 lengthened by 1.17 s"
+  },
+  {
+   "kind": "text",
+   "slot": "line 2",
+   "step": "a",
+   "why": "3.8 s of 4.1 s: shot 3 lengthened by 0.4 s"
   }
  ],
- "job_to_pass_min": 6.2,
- "at": "2027-01-01T09:41:55Z",
+ "job_to_pass_min": 6.1,
+ "at": "2027-01-01T10:26:39Z",
  "findings": [],
  "notes": [
-  "length 24.4 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
-  "pace: nothing changes for 4.1 s at 14.9 (change every 4 s)",
+  "length 20.7 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
   "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
-  "render_job: lifeless: {\"score\": 39.6, \"still_share\": 0.504, \"longest_still\": 3.8, \"cuts_per_10s\": 5.97, \"held_under_text\": 0.075, \"secs\": 26.8, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}"
+  "render_job: lifeless: {\"score\": 30.2, \"still_share\": 0.429, \"longest_still\": 2.3, \"cuts_per_10s\": 7.79, \"held_under_text\": 0.091, \"secs\": 23.1, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
  ],
- "autofixed": [],
- "job_sha": "743792cfb960bfc744d9ff4ddbde19ecd40470ef",
- "dispatches": 3,
+ "autofixed": [
+  {
+   "where": "shot 0",
+   "rule": "shot_timing",
+   "what": "trimmed to 1.57 s, the clean part before the scene cut at 263.11 s",
+   "before": [
+    "sth-cast-story.mp4",
+    261.5,
+    2.0,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   "after": [
+    "sth-cast-story.mp4",
+    261.5,
+    1.57,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ]
+  },
+  {
+   "where": "shot 0",
+   "rule": "fill",
+   "what": "0.43 s shorter in all: no neighbouring shot stays clean with the time"
+  },
+  {
+   "where": "shot 3",
+   "rule": "shot_timing",
+   "what": "moved from 8.50 to 7.75 s, the nearest clean start of the same 2.10 s",
+   "before": [
+    "meccha-trailer.mp4",
+    8.5,
+    2.1,
+    0.5
+   ],
+   "after": [
+    "meccha-trailer.mp4",
+    7.75,
+    2.1,
+    0.5
+   ]
+  }
+ ],
+ "job_sha": "1ec4967f239f28d2334d976d464bc4caad4f0f62",
+ "dispatches": 4,
  "source_summary": {
   "min_height": 1080,
   "max_zoom": 1.78,
@@ -97,14 +140,391 @@
  },
  "job_path": "jobs/done/weekly-recap-dec26-jan1-direct-r2.json",
  "stage_minutes": {
-  "queue": 0.02,
+  "queue": 0.03,
   "setup": 0.1,
-  "fetch": 0.43,
-  "shots": 0.13,
-  "checks": 1.19,
-  "render": 2.52,
-  "after": 0.53,
-  "upload": 0.05,
-  "job": 4.82
+  "fetch": 0.42,
+  "shots": 0.55,
+  "checks": 1.36,
+  "render": 2.27,
+  "after": 0.44,
+  "job": 5.05
+ },
+ "job_after_autofix": {
+  "name": "weekly-recap-dec26-jan1-direct-r2",
+  "story": "2027-01-02-weekly-recap-dec26-jan1-r2",
+  "kind_news": "list",
+  "template": "list",
+  "skin": "house",
+  "built_by": "production-2",
+  "render_lane": "server",
+  "label": "رسمي",
+  "certainty": "ours",
+  "source": "أصحاب الألعاب ومتجر Epic",
+  "date": "1 Jan 2027",
+  "theme": "gold",
+  "style": "lines",
+  "cut": true,
+  "track": "bed",
+  "bed_reason": "weekly recap of four games, no single trailer sound",
+  "genre": [
+   "multi"
+  ],
+  "beat": "recap",
+  "subject_person": false,
+  "sensitive": "none: official trailer stretches and stills already viewed this week",
+  "game_footage": false,
+  "opener": {
+   "auto": true,
+   "cover_fixed": true,
+   "cover_at": [
+    [
+     "meccha-cover.jpg",
+     0
+    ]
+   ]
+  },
+  "hook_first": {
+   "block": "حصاد الأسبوع",
+   "line": "أربعة أخبار"
+  },
+  "footage": [
+   {
+    "file": "meccha-cover.jpg",
+    "repo": "live/2026-12-30/meccha-cover.jpg",
+    "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/1dab541f611f35891182e25f9026bdf0034c6a09/live/2026-12-30/meccha-cover.jpg",
+    "kind": "keyart",
+    "subject": true,
+    "note": "official Steam screenshot, cropped portrait on the white hider figure, whole face",
+    "exact_game_ok": true,
+    "game": "MECCHA CHAMELEON"
+   },
+   {
+    "file": "sth-cast-story.mp4",
+    "url": "https://video.akamai.steamstatic.com/store_trailers/4260840/856039096/49b54c9b61e6d6f1ed834fb60a9cbcd86bc4d27e/1784791368/hls_264_master.m3u8?t=1784823062",
+    "stream": true,
+    "seconds": 293,
+    "start": 0,
+    "own_trailer": false,
+    "note": "official Steam store trailer (Cast & Story Reveal)",
+    "exact_game_ok": true,
+    "game": "Stranger Than Heaven"
+   },
+   {
+    "file": "meccha-trailer.mp4",
+    "url": "https://video.akamai.steamstatic.com/store_trailers/4704690/438048352/68ce99874351195c215dd093f02a8de3fed9ef66/1781024020/hls_264_master.m3u8?t=1781024570",
+    "stream": true,
+    "seconds": 24.8,
+    "start": 0,
+    "own_trailer": false,
+    "note": "official Steam store trailer",
+    "exact_game_ok": true,
+    "game": "MECCHA CHAMELEON"
+   },
+   {
+    "file": "sky-sewer.jpg",
+    "repo": "live/2027-01-01/sky-sewer.jpg",
+    "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/3895c801aed22be498759b471e3ecd19fd70fe25/live/2027-01-01/sky-sewer.jpg",
+    "game": "Skyblivion",
+    "exact_game_ok": true,
+    "note": "official Skyblivion screenshot, the mod team's gallery, skyblivion.com"
+   },
+   {
+    "file": "sky-hall.jpg",
+    "repo": "live/2027-01-01/sky-hall.jpg",
+    "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/3895c801aed22be498759b471e3ecd19fd70fe25/live/2027-01-01/sky-hall.jpg",
+    "game": "Skyblivion",
+    "exact_game_ok": true,
+    "note": "official Skyblivion screenshot, the mod team's gallery, skyblivion.com"
+   },
+   {
+    "file": "pd3-cover.jpg",
+    "repo": "live/2026-12-31/pd3-cover.jpg",
+    "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/50121fb41f113b97af228aa31ac14e030e7a6e99/live/2026-12-31/pd3-cover.jpg",
+    "game": "PAYDAY 3",
+    "exact_game_ok": true,
+    "kind": "keyart",
+    "subject": true,
+    "note": "official Epic Games Store portrait art for this offer, whole"
+   },
+   {
+    "file": "pd3-lasers.jpg",
+    "repo": "live/2027-01-01/pd3-lasers.jpg",
+    "url": "https://raw.githubusercontent.com/mohdeltayer/dxb-assets/720a333f99d1b5996183f81cd989caac8e5450a8/live/2027-01-01/pd3-lasers.jpg",
+    "game": "PAYDAY 3",
+    "exact_game_ok": true,
+    "note": "official Steam store screenshot of PAYDAY 3, no gore"
+   }
+  ],
+  "shots": [
+   [
+    "sth-cast-story.mp4",
+    261.5,
+    1.57,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "sth-cast-story.mp4",
+    213.56,
+    2.3,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "meccha-trailer.mp4",
+    4.85,
+    2.0,
+    0.6
+   ],
+   [
+    "meccha-trailer.mp4",
+    7.75,
+    2.1,
+    0.5
+   ],
+   [
+    "pd3-cover.jpg",
+    null,
+    2.6,
+    0.5
+   ],
+   [
+    "pd3-lasers.jpg",
+    null,
+    2.4,
+    0.5
+   ],
+   [
+    "sky-sewer.jpg",
+    null,
+    2.7,
+    0.5
+   ],
+   [
+    "sky-hall.jpg",
+    null,
+    2.7,
+    0.5
+   ]
+  ],
+  "lines": [
+   [
+    0,
+    1,
+    [
+     [
+      "تجاوزت لعبة Stranger Than Heaven\nحاجز 1.5 مليون قائمة أمنيات.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ],
+   [
+    2,
+    3,
+    [
+     [
+      "وتجاوزت MECCHA CHAMELEON\nحاجز 22 مليون نسخة مبيعة.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ],
+   [
+    4,
+    5,
+    [
+     [
+      "وصارت PAYDAY 3 مجانية على Epic\nحتى 7 يناير.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ],
+   [
+    6,
+    7,
+    [
+     [
+      "وحدّد فريق Skyblivion\nيوم 20 مارس موعدًا للإصدار.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ]
+  ],
+  "blocked_add": [
+   [
+    "sth-cast-story.mp4",
+    177.0,
+    197.0,
+    "blood and smoking"
+   ]
+  ],
+  "credits": [
+   [
+    0,
+    7,
+    "المصدر: حساب اللعبة · 4Gamer · Epic · GameSpark",
+    {
+     "size": 36,
+     "band": true
+    }
+   ]
+  ],
+  "headline": "أبرز أخبار الألعاب\nهذا الأسبوع",
+  "spoken": "تجاوزت لعبة Stranger Than Heaven حاجز 1.5 مليون قائمة أمنيات، وتجاوزت MECCHA CHAMELEON حاجز 22 مليون نسخة مبيعة. وصارت PAYDAY 3 مجانية على Epic حتى 7 يناير، وحدّد فريق Skyblivion يوم 20 مارس موعدًا للإصدار.",
+  "opener_hook": "حصاد الأسبوع\nأربعة أخبار",
+  "hook_short": "حصاد الأسبوع\nأربعة أخبار",
+  "game": "حصاد الأسبوع",
+  "game_aliases": [
+   "حصاد الأسبوع",
+   "أبرز أخبار الألعاب",
+   "Stranger Than Heaven",
+   "MECCHA CHAMELEON",
+   "PAYDAY 3",
+   "Skyblivion"
+  ],
+  "hook_names": [
+   "الأسبوع"
+  ],
+  "games": [
+   "Stranger Than Heaven",
+   "MECCHA CHAMELEON",
+   "PAYDAY 3",
+   "Skyblivion"
+  ],
+  "texts": {
+   "instagram": "حصاد الأسبوع: أربعة أخبار من عالم الألعاب\n\nStranger Than Heaven: تجاوزت 1.5 مليون قائمة أمنيات، بحسب حساب اللعبة.\nMECCHA CHAMELEON: تجاوزت 22 مليون نسخة مبيعة، بحسب ما أعلنه مطورها.\nPAYDAY 3: مجانية على Epic Games Store حتى 7 يناير، الساعة 8:00 مساءً بتوقيت دبي.\nSkyblivion: تعديل مجاني يصدر يوم 20 مارس 2027 على PC، بحسب GameSpark، ويتطلب امتلاك Skyrim Special Edition وOblivion Game of the Year Edition Deluxe.\n\nأي خبر فاتكم؟\n\nالمصدر: حساب Stranger Than Heaven الرسمي، و4Gamer.net، ومتجر Epic Games Store، وGameSpark.\n\n#ألعاب #أخبار_الألعاب #PAYDAY3 #Skyblivion",
+   "x": "حصاد الأسبوع: أرقام جديدة للعبتي Stranger Than Heaven وMECCHA CHAMELEON، ولعبة PAYDAY 3 مجانية على Epic، وموعد لتعديل Skyblivion.",
+   "threads": "حصاد الأسبوع: أرقام جديدة للعبتي Stranger Than Heaven وMECCHA CHAMELEON، ولعبة PAYDAY 3 مجانية على Epic، وموعد لتعديل Skyblivion.\n\nالمصدر: حساب Stranger Than Heaven الرسمي، و4Gamer.net، ومتجر Epic Games Store، وGameSpark.",
+   "reel_x": "حصاد الأسبوع: أرقام جديدة للعبتي Stranger Than Heaven وMECCHA CHAMELEON، ولعبة PAYDAY 3 مجانية على Epic، وموعد لتعديل Skyblivion.",
+   "reel_threads": "حصاد الأسبوع: أرقام جديدة للعبتي Stranger Than Heaven وMECCHA CHAMELEON، ولعبة PAYDAY 3 مجانية على Epic، وموعد لتعديل Skyblivion.\n\nالمصدر: حساب Stranger Than Heaven الرسمي، و4Gamer.net، ومتجر Epic Games Store، وGameSpark."
+  },
+  "decision_log": {
+   "new": "four news items of the week of 26 Dec to 1 Jan, each with its number or date",
+   "cover": "(c) Steam store screenshot of the MECCHA CHAMELEON white hider figure, whole and lit",
+   "music": "our bed, chosen by the server"
+  },
+  "reel_check": {
+   "source read and first report noted": "yes: four stories published this week",
+   "not already posted (ledger find)": "yes: first recap of this week",
+   "angle before lines": "yes: four numbers and dates of the week",
+   "footage first, official": "yes: official Steam and studio material",
+   "credit on every clip": "yes",
+   "sound": "our bed",
+   "picture matches the lines": "yes",
+   "no graphic content in any shot": "yes: stretches used in this week's viewed Reels"
+  },
+  "out": "cards/2027-01/weekly-recap-dec26-jan1-direct-r2-reel-v3.mp4",
+  "layout": "showcase",
+  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+  "showcase_bg": "blur",
+  "showcase_rows": 3,
+  "showcase_fit": "full",
+  "story_blocks": true,
+  "head_size": 76,
+  "jingle": "rec_light",
+  "sound": "rec_light",
+  "art_skip": [
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2590240/da29947e3dfd89871abb0524022eafc7850cce4f/ss_da29947e3dfd89871abb0524022eafc7850cce4f.1920x1080.jpg?t=1796980775"
+  ],
+  "distinct_pictures": 4,
+  "max_zoom": 2.0,
+  "freshness": {
+   "assets": [
+    {
+     "file": "meccha-cover.jpg",
+     "kind": "keyart",
+     "date": null,
+     "how": "unknown"
+    },
+    {
+     "file": "sth-cast-story.mp4",
+     "kind": "video",
+     "date": "2026-07-23",
+     "how": "dated url"
+    },
+    {
+     "file": "meccha-trailer.mp4",
+     "kind": "video",
+     "date": "2026-06-09",
+     "how": "dated url"
+    },
+    {
+     "file": "sky-sewer.jpg",
+     "kind": "image",
+     "date": null,
+     "how": "unknown"
+    },
+    {
+     "file": "sky-hall.jpg",
+     "kind": "image",
+     "date": null,
+     "how": "unknown"
+    },
+    {
+     "file": "pd3-cover.jpg",
+     "kind": "keyart",
+     "date": null,
+     "how": "unknown"
+    },
+    {
+     "file": "pd3-lasers.jpg",
+     "kind": "image",
+     "date": null,
+     "how": "unknown"
+    }
+   ],
+   "latest_release": null,
+   "actions": [],
+   "secs": 0.2
+  },
+  "rerender": {
+   "reason": "final viewing: pictures under another item's line",
+   "note": "the server splits shots evenly over the four text blocks, so each item now has exactly two shots"
+  },
+  "sound_station": [
+   {
+    "result": "pass",
+    "what": ""
+   }
+  ],
+  "stations": {
+   "sound": {
+    "result": "pass",
+    "at": "2027-01-01T10:21:30Z"
+   },
+   "assets": {
+    "result": "fixed",
+    "at": "2027-01-01T10:21:31Z",
+    "what": "1 kept key art of another game skipped"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "pass",
+    "at": "2027-01-01T10:21:30Z",
+    "station": "sound"
+   },
+   {
+    "result": "fixed",
+    "at": "2027-01-01T10:21:31Z",
+    "what": "1 kept key art of another game skipped",
+    "station": "assets"
+   }
+  ]
  }
 }
