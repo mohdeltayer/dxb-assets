@@ -169,7 +169,7 @@
    0,
    [
     [
-     "وتبدأ يوم 5 يناير ألعاب PS Plus الشهرية\nومنها Ghost of Yōtei Legends و Kena.",
+     "وتبدأ ألعاب PS Plus الشهرية\nيوم 5 يناير.",
      {
       "size": 40
      }
@@ -225,7 +225,7 @@
   ]
  ],
  "headline": "إصدارات الأسبوع المقبل",
- "spoken": "وتبدأ يوم 5 يناير ألعاب PS Plus الشهرية ومنها Ghost of Yōtei Legends و Kena. ويوم 6 يناير تصل لعبة الرعب MiSide إلى الهواتف بحسب موقع Denfaminicogamer. ويوم 7 يناير تصدر لعبة التصويب Armatus على Steam. وفي اليوم نفسه يبدأ الوصول المبكر للعبة Emberville على Steam.",
+ "spoken": "وتبدأ ألعاب PS Plus الشهرية يوم 5 يناير. ويوم 6 يناير تصل لعبة الرعب MiSide إلى الهواتف بحسب موقع Denfaminicogamer. ويوم 7 يناير تصدر لعبة التصويب Armatus على Steam. وفي اليوم نفسه يبدأ الوصول المبكر للعبة Emberville على Steam.",
  "opener_hook": "إصدارات الأسبوع\nمن 4 إلى 10 يناير",
  "hook_short": "إصدارات الأسبوع\nمن 4 إلى 10 يناير",
  "game": "إصدارات الأسبوع",
@@ -270,7 +270,7 @@
   "picture matches the lines": "yes: two shots per item",
   "no graphic content in any shot": "yes"
  },
- "out": "cards/2027-01/weekly-releases-jan4-jan10-reel-v3.mp4",
+ "out": "cards/2027-01/weekly-releases-jan4-jan10-reel-v4.mp4",
  "layout": "showcase",
  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
  "showcase_bg": "blur",
@@ -279,8 +279,8 @@
  "story_blocks": true,
  "head_size": 76,
  "rerender": {
-  "reason": "the server swapped the first picture for MiSide footage",
-  "note": "repo picture links removed so the Yotei art stays; Kena clip dropped (cover is Kena)"
+  "reason": "the first block ran into a second block under another picture",
+  "note": "first sentence shortened so it stays one block"
  },
  "cover_at": [
   [
@@ -288,78 +288,6 @@
    0
   ]
  ],
- "jingle": "rec_launch",
- "sound": "rec_launch",
- "sound_station": [
-  {
-   "result": "pass",
-   "what": ""
-  }
- ],
- "stations": {
-  "sound": {
-   "result": "pass",
-   "at": "2027-01-01T11:57:55Z"
-  },
-  "assets": {
-   "result": "fixed",
-   "at": "2027-01-01T11:57:56Z",
-   "what": "1 kept key art of another game skipped"
-  }
- },
- "stations_log": [
-  {
-   "result": "pass",
-   "at": "2027-01-01T11:57:55Z",
-   "station": "sound"
-  },
-  {
-   "result": "fixed",
-   "at": "2027-01-01T11:57:56Z",
-   "what": "1 kept key art of another game skipped",
-   "station": "assets"
-  }
- ],
- "art_skip": [
-  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2590240/da29947e3dfd89871abb0524022eafc7850cce4f/ss_da29947e3dfd89871abb0524022eafc7850cce4f.1920x1080.jpg?t=1796980775"
- ],
  "distinct_pictures": 1,
- "max_zoom": 2.0,
- "freshness": {
-  "assets": [
-   {
-    "file": "psp-yotei.jpg",
-    "kind": "keyart",
-    "date": null,
-    "how": "unknown"
-   },
-   {
-    "file": "miside-mobile-jan-6-direct-trailer.mp4",
-    "kind": "video",
-    "date": "2025-06-25",
-    "how": "dated url"
-   },
-   {
-    "file": "arm-launch.mp4",
-    "kind": "video",
-    "date": "2026-12-11",
-    "how": "dated url"
-   },
-   {
-    "file": "emb-date.mp4",
-    "kind": "video",
-    "date": "2026-11-25",
-    "how": "dated url"
-   },
-   {
-    "file": "psp-cover2.jpg",
-    "kind": "keyart",
-    "date": null,
-    "how": "unknown"
-   }
-  ],
-  "latest_release": null,
-  "actions": [],
-  "secs": 0.0
- }
+ "max_zoom": 2.0
 }
