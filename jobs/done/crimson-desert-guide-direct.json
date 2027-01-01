@@ -187,34 +187,10 @@
  "lines": [
   [
    0,
-   2,
-   [
-    [
-     "في قارة Pywel، يسعى Kliff\nإلى جمع رفاقه من جديد.",
-     {
-      "size": 40
-     }
-    ]
-   ]
-  ],
-  [
-   3,
-   5,
-   [
-    [
-     "تتنقل في عالم مفتوح على\nالخيل، وحتى على ظهر تنين.",
-     {
-      "size": 40
-     }
-    ]
-   ]
-  ],
-  [
-   6,
    7,
    [
     [
-     "وتدعم نسخة Steam العربية\nفي الترجمة والواجهة.",
+     "في قارة Pywel، يسعى Kliff إلى جمع رفاقه من جديد.\nتتنقل في عالم مفتوح على الخيل، وحتى على ظهر تنين.\nوتدعم نسخة Steam العربية في الترجمة والواجهة.",
      {
       "size": 40
      }
@@ -287,5 +263,24 @@
    64.0,
    "on-screen English title text"
   ]
+ ],
+ "text_fit": {
+  "fitted": true,
+  "result": "fixed"
+ },
+ "stations": {
+  "text_fit": {
+   "result": "fixed",
+   "at": "2027-01-01T22:44:07Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it"
+  }
+ },
+ "stations_log": [
+  {
+   "result": "fixed",
+   "at": "2027-01-01T22:44:07Z",
+   "what": "lines 1-3: reading time: two whole clauses share one line; lines 1-3: reading time: a line is still short of its shots; the render lengthens the shot under it",
+   "station": "text_fit"
+  }
  ]
 }
