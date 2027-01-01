@@ -1,0 +1,85 @@
+{
+ "name": "skyblivion-date-march-20-direct",
+ "out": "cards/2027-01/skyblivion-date-march-20-direct-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "build gate",
+   "detail": "no ledger search recorded: python3 newsroom/ledger.py find <words> --record 2027-01-01-skyblivion-release-date-march-20-2027"
+  },
+  {
+   "stage": "build gate",
+   "detail": "layout: showcase needs its reason (showcase_reason, five words or more) naming one of the two cases: the trailer itself is the news (\"the news is the trailer: Rockstar's Trailer 3\"), or the source fails the quality gate enlarged and no better copy exists (\"720p only: IGN, publisher site, Steam checked\"); never a bare true"
+  },
+  {
+   "stage": "build gate",
+   "detail": "reel_check missing: fill newsroom/reel-check.md into the job as \"reel_check\""
+  },
+  {
+   "stage": "showcase",
+   "detail": "showcase needs its reason (showcase_reason, five words or more) naming one of the two cases: the trailer itself is the news (\"the news is the trailer: Rockstar's Trailer 3\"), or the source fails the quality gate enlarged and no better copy exists (\"720p only: IGN, publisher site, Steam checked\"); never a bare true; the server named the reason itself: the source fails the quality gate in a full-frame crop (picture ladder step b, set by the server)"
+  },
+  {
+   "stage": "pace",
+   "detail": "pace: nothing changes for 5.1 s at 0.0, 4.2 s at 12.3 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
+  },
+  {
+   "stage": "lifeless",
+   "detail": "lifeless score 72.9 (still_share 0.863, longest still 5.1 s): too much of the Reel holds still; footage behind the cards, the count-up and row reveal, more cuts"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "text",
+   "slot": "line 1",
+   "step": "a",
+   "why": "6.8 s of 6.9 s: shot 1 lengthened by 0.16 s"
+  }
+ ],
+ "job_to_pass_min": 3.0,
+ "at": "2027-01-01T04:28:06Z",
+ "findings": [],
+ "notes": [
+  "length 23.7 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "pace: nothing changes for 5.1 s at 0.0, 4.2 s at 12.3 (change every 4 s)",
+  "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
+  "render_job: lifeless: {\"score\": 72.9, \"still_share\": 0.863, \"longest_still\": 5.1, \"cuts_per_10s\": 0.38, \"held_under_text\": 0.011, \"secs\": 26.2, \"storybook\": false, \"mode\": \"report-only\", \"over\": true}"
+ ],
+ "autofixed": [],
+ "job_sha": "523654bc2a8a43b894c6f42ab203a9023ec33a1c",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": null,
+  "max_zoom": 1.78,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": null,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2027-01/skyblivion-date-march-20-direct-look-1.jpg",
+  "cards/2027-01/skyblivion-date-march-20-direct-look-2.jpg",
+  "cards/2027-01/skyblivion-date-march-20-direct-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:rec_calm (stills only: the mod team publishes its video on YouTube only)",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "pass",
+   "what": ""
+  }
+ },
+ "job_path": "jobs/done/skyblivion-date-march-20-direct.json",
+ "stage_minutes": {
+  "queue": 0.02,
+  "setup": 0.1,
+  "fetch": 0.05,
+  "shots": 0.01,
+  "checks": 0.07,
+  "render": 1.67,
+  "after": 0.17,
+  "job": 1.98
+ }
+}
