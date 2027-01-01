@@ -1,0 +1,21 @@
+{
+ "job": "skyblivion-date-march-20-direct",
+ "at": "2027-01-01T04:23:32Z",
+ "run": "53087879127",
+ "verdict": "fail",
+ "findings": [
+  {
+   "check": "render",
+   "detail": "text check: 1 problem"
+  },
+  {
+   "where": "line 4",
+   "rule": "glued",
+   "text": "ويوافق 20 مارس الذكرى الـ21 لصدور",
+   "fix": "'ـ2' flips on screen: put a space after the prefix or a word between («و PS5», «ولجهاز PS5», «لجهاز Switch 2»)",
+   "check": "text"
+  }
+ ],
+ "quick_only": false,
+ "reason": "text check: 1 problem; glued"
+}
