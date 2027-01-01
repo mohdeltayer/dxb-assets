@@ -14,7 +14,6 @@
  "audio_split": false,
  "speech_keep": false,
  "sfx_ok": "one uncut stretch, picture and sound from the same seconds",
- "track_from_first_shot": true,
  "person_photo": "none",
  "subject_person": false,
  "lines": [
@@ -44,7 +43,7 @@
  "chip": "جديد",
  "certainty": "confirmed",
  "kind_news": "trailer",
- "headline": "لعبة The House Wants More:\nرعب بدبلجة عربية على Steam في 2027",
+ "headline": "لعبة The House Wants More\nرعب بدبلجة عربية في 2027",
  "pace_reason": "the teaser itself runs as one uncut stretch with no lines under it",
  "source": "المصدر: Madebysoshi (متجر Steam)",
  "date": "2027-01-01",
@@ -77,8 +76,8 @@
  "shots": [
   [
    "thwm-teaser.mp4",
-   0.0,
-   106.4,
+   1.2,
+   90.8,
    [
     [
      0.0,
@@ -100,7 +99,7 @@
  ],
  "track": [
   "thwm-teaser.mp4",
-  0.0
+  1.2
  ],
  "opener": {
   "cover_fixed": true,
@@ -127,7 +126,7 @@
  "decision_log": {
   "new": "the announcement of a new co-op horror game with Arabic voice",
   "cover": "(a) the developer's key art with logo, Steam library capsule",
-  "cut": "one uncut stretch 0 to 106.4 s of the Steam announcement teaser"
+  "cut": "one uncut stretch 1.2 to 92.0 s of the Steam announcement teaser, ending on its own blackout; the last seconds (end card) left out"
  },
  "reel_check": {
   "source read and first report noted": "yes: Steam page, tbreak 1 Jan 16:00Z",
@@ -144,48 +143,29 @@
  "cut_ok": [
   [
    "thwm-teaser.mp4",
-   0.0,
+   1.2,
    "the official teaser runs as one uncut stretch; its own scene cuts, black beats and fades are part of it"
   ]
  ],
  "drift_ok": [
   [
    "thwm-teaser.mp4",
-   0.0,
+   1.2,
    "the official teaser runs as one uncut stretch; its own scene cuts, black beats and fades are part of it"
   ]
  ],
  "letterbox_ok": [
   [
    "thwm-teaser.mp4",
-   0.0,
+   1.2,
    "the official teaser runs as one uncut stretch; its own scene cuts, black beats and fades are part of it"
   ]
  ],
  "frame_ok": [
   [
    "thwm-teaser.mp4",
-   0.0,
+   1.2,
    "the official teaser runs as one uncut stretch; its own scene cuts, black beats and fades are part of it"
   ]
- ],
- "text_fit": {
-  "fitted": true,
-  "result": "fallback"
- },
- "stations": {
-  "text_fit": {
-   "result": "fallback",
-   "at": "2027-01-01T18:26:53Z",
-   "what": "fallback: the fit left a line empty; the lines kept as written"
-  }
- },
- "stations_log": [
-  {
-   "result": "fallback",
-   "at": "2027-01-01T18:26:53Z",
-   "what": "fallback: the fit left a line empty; the lines kept as written",
-   "station": "text_fit"
-  }
  ]
 }
