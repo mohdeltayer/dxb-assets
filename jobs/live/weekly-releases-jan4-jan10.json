@@ -63,7 +63,9 @@
    "game": "Armatus",
    "exact_game_ok": true,
    "own_trailer": false,
-   "note": "official Steam store trailer: Armatus | Launch Trailer"
+   "note": "official Steam store trailer: Armatus | Launch Trailer",
+   "seconds": 66,
+   "start": 0
   },
   {
    "file": "emb-date.mp4",
@@ -72,7 +74,9 @@
    "game": "Emberville",
    "exact_game_ok": true,
    "own_trailer": false,
-   "note": "official Steam store trailer: Emberville Release Date Trailer"
+   "note": "official Steam store trailer: Emberville Release Date Trailer",
+   "seconds": 102,
+   "start": 0
   }
  ],
  "opener": {
@@ -309,5 +313,9 @@
    "at": "2027-01-01T10:29:59Z",
    "station": "text_fit"
   }
- ]
+ ],
+ "rerender": {
+  "reason": "render stopped before starting",
+  "note": "added the length and start of the two streamed trailers"
+ }
 }
