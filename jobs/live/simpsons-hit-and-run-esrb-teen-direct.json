@@ -4,7 +4,10 @@
  "template": "trailer",
  "skin": "house",
  "cut": false,
- "track": "bed",
+ "track": [
+  "sim-announce.mp4",
+  6.0
+ ],
  "layout": "showcase",
  "showcase_bg": "blur",
  "showcase_fit": "full",
@@ -78,19 +81,8 @@
  "shots": [
   [
    "sim-announce.mp4",
-   17.8,
-   3.7,
-   [
-    [
-     0.0,
-     0.5
-    ]
-   ]
-  ],
-  [
-   "sim-announce.mp4",
    6.0,
-   4.6,
+   5.0,
    [
     [
      0.0,
@@ -100,8 +92,8 @@
   ],
   [
    "sim-announce.mp4",
-   12.8,
-   4.8,
+   11.0,
+   5.5,
    [
     [
      0.0,
@@ -111,8 +103,8 @@
   ],
   [
    "sim-announce.mp4",
-   1.8,
-   3.4,
+   16.5,
+   5.9,
    [
     [
      0.0,
@@ -158,7 +150,7 @@
   ],
   [
    2,
-   3,
+   2,
    [
     [
      "وتصدر اللعبة صيف 2027 على الأجهزة\nالتالية: PC، PS5، Switch 2، Xbox Series.",
@@ -173,7 +165,7 @@
  "credits": [
   [
    0,
-   3,
+   2,
    "المصدر: ESRB، Steam · اللقطات من عرض الإعلان الرسمي",
    {
     "size": 36,
@@ -198,7 +190,7 @@
   "angle before lines": "yes: the rating and the platforms",
   "footage first, official": "yes: official Steam trailer",
   "credit on every clip": "yes",
-  "sound": "yes: our bed",
+  "sound": "yes: the announcement trailer's own sound, one stretch from second 6, picture and sound from the same seconds",
   "release verbs and house rules": "yes",
   "names match names-ar": "yes",
   "picture matches the lines": "yes: the remaster's own announcement trailer"
