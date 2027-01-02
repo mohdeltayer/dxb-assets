@@ -1,6 +1,6 @@
 {
  "story": "2027-01-02-final-fantasy-vii-toriyama-worried-original-sales",
- "state": "sent_back",
+ "state": "approved",
  "rounds": [
   {
    "at": "2027-01-02T02:11:55Z",
@@ -81,7 +81,23 @@
     }
    ],
    "result": "sent_back"
+  },
+  {
+   "at": "2027-01-02T02:26:43Z",
+   "by": "adb4b2b11c575d9a9",
+   "hash_read": "24763ef33c30b1277e856204e52aa93980b50d0411292782a1496b1b348aed4b",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
- "event": "interview"
+ "event": "interview",
+ "approval": {
+  "id": "ce-24763ef33c30",
+  "hash": "24763ef33c30b1277e856204e52aa93980b50d0411292782a1496b1b348aed4b",
+  "at": "2027-01-02T02:26:43Z",
+  "by": "adb4b2b11c575d9a9",
+  "round": 5
+ }
 }
