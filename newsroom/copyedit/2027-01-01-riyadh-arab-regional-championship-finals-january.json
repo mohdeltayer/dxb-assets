@@ -1,6 +1,6 @@
 {
  "story": "2027-01-01-riyadh-arab-regional-championship-finals-january",
- "state": "approved",
+ "state": "sent_back",
  "rounds": [
   {
    "at": "2027-01-01T16:13:04Z",
@@ -44,14 +44,29 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2027-01-02T03:22:28Z",
+   "by": "a10063287a2a59113",
+   "hash_read": "dbf58856cf61ae52df070c238443cc087c6a086606be1b46eee0c801470fb7ed",
+   "claims": 11,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "label",
+     "field": "label",
+     "text": "فعالية",
+     "why": "a death story takes تقرير or رسمي or عاجل"
+    },
+    {
+     "kind": "repeat",
+     "field": "spoken",
+     "text": "تستضيف الرياض نهائيات البطولة العربية الإقليمية 2026 من 14 إلى 17 يناير 2027، بحسب الشرق الأوسط.",
+     "why": "the first line repeats the headline (رياض تستضيف نهائيات بطولة عربية): it gives the next fact (who said it, what changes, what is not confirmed)"
+    }
+   ],
+   "result": "sent_back"
   }
  ],
- "event": "death",
- "approval": {
-  "id": "ce-3ba7fdec66e8",
-  "hash": "3ba7fdec66e85f38fa90cbd71bf20c77b0bb5ace82d0854171da87e04f488def",
-  "at": "2027-01-01T16:13:33Z",
-  "by": "aaa8712be8e7476b1",
-  "round": 2
- }
+ "event": "death"
 }
