@@ -1,0 +1,608 @@
+{
+ "name": "ananta-launch-showcase-jan-9-direct",
+ "out": "cards/2027-01/ananta-launch-showcase-jan-9-direct-reel-v1.mp4",
+ "verdict": "pass",
+ "warnings": [
+  {
+   "stage": "source smear",
+   "detail": "blocky smear in the source: ananta-launch.mp4 113.80 to 114.18 s (peak 21.2)"
+  },
+  {
+   "stage": "pace",
+   "detail": "pace: nothing changes for 4.6 s at 0.0, 5.3 s at 19.8 (change every 4 s); cut to a second angle, add a line or a strip, or pass pace_ok=True with the reason in the brief"
+  }
+ ],
+ "ladder": [
+  {
+   "kind": "picture",
+   "slot": 1,
+   "step": "frames",
+   "why": "moved to ananta-launch.mp4 at 51.36 s (source text: PRESS ANS PRESS)"
+  },
+  {
+   "kind": "picture",
+   "slot": 2,
+   "step": "frames",
+   "why": "moved to ananta-launch.mp4 at 36.87 s (source text: [text])"
+  },
+  {
+   "kind": "picture",
+   "slot": 4,
+   "step": "a",
+   "why": "blocked (classifier: nsfw 0.97): moved to ananta-launch.mp4 at 109.26 s (evenly spaced)"
+  },
+  {
+   "kind": "picture",
+   "slot": 6,
+   "step": "a",
+   "why": "blocked (bonus cards and logo slate): moved to ananta-launch.mp4 at 144.8 s (evenly spaced)"
+  },
+  {
+   "kind": "text",
+   "slot": "line 2",
+   "step": "a",
+   "why": "5.0 s of 5.1 s: shot 4 lengthened by 0.26 s"
+  },
+  {
+   "kind": "text",
+   "slot": "line 3",
+   "step": "a",
+   "why": "5.9 s of 6.9 s: shot 6 lengthened by 1.18 s"
+  }
+ ],
+ "job_to_pass_min": 9.6,
+ "at": "2027-01-02T13:35:29Z",
+ "findings": [],
+ "notes": [
+  "length 25.1 s before the end card (target 12 to 20 s): outside the target; four lines is the normal case, six only when the story needs them",
+  "pace: nothing changes for 4.6 s at 0.0, 5.3 s at 19.8 (change every 4 s)",
+  "render_job: audio split: not applied, audio as rendered; reason no trailer track (our bed or each shot's own sound)",
+  "render_job: lifeless: {\"score\": 13.5, \"still_share\": 0.13, \"longest_still\": 1.8, \"cuts_per_10s\": 3.99, \"held_under_text\": 0.007, \"secs\": 27.6, \"storybook\": false, \"mode\": \"report-only\", \"over\": false}"
+ ],
+ "autofixed": [
+  {
+   "where": "shot 0",
+   "rule": "shot_timing",
+   "what": "trimmed to 3.36 s, the clean part before the scene cut at 64.40 s",
+   "before": [
+    "ananta-launch.mp4",
+    61.0,
+    3.6,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   "after": [
+    "ananta-launch.mp4",
+    61.0,
+    3.36,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ]
+  },
+  {
+   "where": "shot 0",
+   "rule": "fill",
+   "what": "0.24 s shorter in all: no neighbouring shot stays clean with the time"
+  },
+  {
+   "where": "shot 1",
+   "rule": "shot_timing",
+   "what": "trimmed to 2.56 s, the clean part before the scene cut at 69.20 s",
+   "before": [
+    "ananta-launch.mp4",
+    66.6,
+    2.9,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   "after": [
+    "ananta-launch.mp4",
+    66.6,
+    2.56,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ]
+  },
+  {
+   "where": "shot 1",
+   "rule": "fill",
+   "what": "0.34 s shorter in all: no neighbouring shot stays clean with the time"
+  },
+  {
+   "where": "shot 2",
+   "rule": "shot_timing",
+   "what": "trimmed to 2.09 s, the clean part before the scene cut at 24.88 s",
+   "before": [
+    "ananta-launch.mp4",
+    22.75,
+    2.4,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   "after": [
+    "ananta-launch.mp4",
+    22.75,
+    2.09,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ]
+  },
+  {
+   "where": "shot 2",
+   "rule": "fill",
+   "what": "0.31 s shorter in all: no neighbouring shot stays clean with the time"
+  },
+  {
+   "where": "shot 3",
+   "rule": "shot_timing",
+   "what": "trimmed to 2.77 s, the clean part before the scene cut at 103.16 s",
+   "before": [
+    "ananta-launch.mp4",
+    100.35,
+    3.1,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   "after": [
+    "ananta-launch.mp4",
+    100.35,
+    2.77,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ]
+  },
+  {
+   "where": "shot 3",
+   "rule": "fill",
+   "what": "0.33 s shorter in all: no neighbouring shot stays clean with the time"
+  },
+  {
+   "where": "shot 4",
+   "rule": "shot_timing",
+   "what": "trimmed to 3.26 s, the clean part before the scene cut at 113.80 s",
+   "before": [
+    "ananta-launch.mp4",
+    110.5,
+    3.5,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   "after": [
+    "ananta-launch.mp4",
+    110.5,
+    3.26,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ]
+  },
+  {
+   "where": "shot 4",
+   "rule": "fill",
+   "what": "0.24 s shorter in all: no neighbouring shot stays clean with the time"
+  },
+  {
+   "where": "shot 5",
+   "rule": "shot_timing",
+   "what": "trimmed to 2.34 s, the clean part before the scene cut at 60.38 s",
+   "before": [
+    "ananta-launch.mp4",
+    58.0,
+    2.6,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   "after": [
+    "ananta-launch.mp4",
+    58.0,
+    2.34,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ]
+  },
+  {
+   "where": "shot 6",
+   "rule": "fill",
+   "what": "lengthened 3.90 to 4.16 s to keep the time shot 5 gave up",
+   "before": 3.9,
+   "after": 4.16
+  }
+ ],
+ "job_sha": "e71b51702e7d5f31f91570f3fb07217dff7e9757",
+ "dispatches": 2,
+ "source_summary": {
+  "min_height": 1080,
+  "max_zoom": 0.56,
+  "max_zoom_basis": "shipped (band box, capped) since 12 Dec 2026",
+  "max_fill_zoom": 1.78,
+  "lowbit_shots": 0
+ },
+ "quality": "base",
+ "final_enc": "-preset medium -crf 18",
+ "look_frames": [
+  "cards/2027-01/ananta-launch-showcase-jan-9-direct-look-1.jpg",
+  "cards/2027-01/ananta-launch-showcase-jan-9-direct-look-2.jpg",
+  "cards/2027-01/ananta-launch-showcase-jan-9-direct-look-3.jpg"
+ ],
+ "person_shown": "n/a",
+ "sound": "bed:rec_calm (the trailer is cut into pieces)",
+ "shot_read": null,
+ "stations": {
+  "assets": {
+   "result": "pass",
+   "what": ""
+  }
+ },
+ "job_path": "jobs/done/ananta-launch-showcase-jan-9-direct.json",
+ "stage_minutes": {
+  "queue": 0.03,
+  "setup": 0.12,
+  "fetch": 0.47,
+  "shots": 1.21,
+  "checks": 2.26,
+  "render": 3.47,
+  "after": 0.65,
+  "job": 8.05
+ },
+ "job_after_autofix": {
+  "theme": "spectacle",
+  "style": "lines",
+  "template": "trailer",
+  "skin": "house",
+  "cut": false,
+  "track": "bed",
+  "layout": "showcase",
+  "showcase_bg": "blur",
+  "showcase_fit": "full",
+  "showcase_rows": 3,
+  "head_size": 76,
+  "story_blocks": true,
+  "showcase_reason": "new default layout: opening card, then the trailer at 16:9 with the text in the bands (Mohammad, 1 Dec 2026)",
+  "max_zoom": 2.0,
+  "built_by": "production-2",
+  "footage": [
+   {
+    "file": "ananta-launch.mp4",
+    "url": "https://video.akamai.steamstatic.com/store_trailers/4814120/1843987309/e39710bccbe8725c28e86b2081877f8ac66368a5/1787688709/hls_264_master.m3u8?t=1787691848",
+    "stream": true,
+    "seconds": 180,
+    "start": 0,
+    "own_trailer": false,
+    "note": "official Steam store trailer (Launch Date Trailer)",
+    "exact_game_ok": true,
+    "game": "ANANTA"
+   },
+   {
+    "file": "ananta-show-cover.jpg",
+    "repo": "live/2027-01-02/ananta-show-cover.jpg",
+    "kind": "keyart",
+    "subject": true,
+    "game": "ANANTA",
+    "exact_game_ok": true,
+    "note": "frame of the official launch date trailer (63.8 s): a character before festival fireworks, face whole and lit"
+   }
+  ],
+  "game_footage": false,
+  "game_aliases": [
+   "ANANTA",
+   "Ananta"
+  ],
+  "footage_source": "steam:4814120",
+  "game": "ANANTA",
+  "game_short": "ANANTA",
+  "game_key": "ananta",
+  "genre": [
+   "rpg",
+   "open world"
+  ],
+  "opener": {
+   "auto": true,
+   "cover_fixed": true,
+   "cover_at": [
+    [
+     "ananta-show-cover.jpg",
+     0
+    ]
+   ]
+  },
+  "cover_at": [
+   [
+    "ananta-show-cover.jpg",
+    0
+   ]
+  ],
+  "shots": [
+   [
+    "ananta-launch.mp4",
+    61.0,
+    3.36,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "ananta-launch.mp4",
+    66.6,
+    2.56,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "ananta-launch.mp4",
+    22.75,
+    2.09,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "ananta-launch.mp4",
+    100.35,
+    2.77,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "ananta-launch.mp4",
+    110.5,
+    3.26,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "ananta-launch.mp4",
+    58.0,
+    2.34,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ],
+   [
+    "ananta-launch.mp4",
+    135.75,
+    4.16,
+    [
+     [
+      0.0,
+      0.5
+     ]
+    ]
+   ]
+  ],
+  "render_lane": "server",
+  "name": "ananta-launch-showcase-jan-9-direct",
+  "story": "2027-01-02-ananta-launch-showcase-january-9",
+  "label": "فعالية",
+  "chip": "فعالية",
+  "certainty": "reported",
+  "kind_news": "event",
+  "story_class": "news",
+  "headline": "عرض إطلاق لعبة ANANTA\nيوم 9 يناير",
+  "source": "المصدر: MMOHuts",
+  "date": "2027-01-02",
+  "lines": [
+   [
+    0,
+    2,
+    [
+     [
+      "يبدأ العرض الساعة 4:00 عصر السبت 9 يناير\nبتوقيت دبي، بحسب موقع MMOHuts.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ],
+   [
+    3,
+    4,
+    [
+     [
+      "وأكد استوديو Naked Rain وجود اللعب الجماعي،\nولم يشرح تفاصيله بعد.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ],
+   [
+    5,
+    6,
+    [
+     [
+      "وهي لعبة تقمّص أدوار مجانية في مدينة مفتوحة،\nوتصدر يوم 15 يناير على PS5 والحاسوب والهواتف.",
+      {
+       "size": 40
+      }
+     ]
+    ]
+   ]
+  ],
+  "spoken": "يبدأ العرض الساعة 4:00 عصر السبت 9 يناير بتوقيت دبي، بحسب موقع MMOHuts. وأكد استوديو Naked Rain وجود اللعب الجماعي، ولم يشرح تفاصيله بعد. وهي لعبة تقمّص أدوار مجانية في مدينة مفتوحة، وتصدر يوم 15 يناير على PS5 والحاسوب والهواتف.",
+  "credits": [
+   [
+    0,
+    6,
+    "المصدر: MMOHuts · اللقطات من عرض سابق",
+    {
+     "size": 40,
+     "band": true
+    }
+   ]
+  ],
+  "hook": "عرض إطلاق ANANTA\nيوم 9 يناير",
+  "opener_hook": "عرض إطلاق ANANTA\nيوم 9 يناير",
+  "hook_first": {
+   "block": "عرض إطلاق ANANTA",
+   "line": "يوم 9 يناير"
+  },
+  "decision_log": {
+   "new": "a launch showcase on 9 January, multiplayer confirmed",
+   "cover": "(b) a frame of the official launch date trailer on Steam (Naked Rain); no art of the showcase itself found",
+   "footage": "older official Steam trailer, labelled on screen as an earlier trailer",
+   "music": "bed: the trailer is cut into pieces"
+  },
+  "reel_check": {
+   "source read and first report noted": "yes: MMOHuts of 1 Jan",
+   "not already posted (ledger find)": "yes: Buffer read this run, only today's quick post on the showcase",
+   "angle before lines": "yes: the 9 January showcase",
+   "footage first, official": "yes: the developer's Steam trailer",
+   "credit on every clip": "yes",
+   "sound": "bed: the trailer is cut into pieces",
+   "release verbs and house rules": "yes",
+   "names match names-ar": "yes",
+   "picture matches the lines": "yes: the game's own footage, labelled as an earlier trailer"
+  },
+  "texts": {
+   "instagram": "تقرير: يبث استوديو Naked Rain عرض إطلاق لعبة ANANTA الساعة 4:00 عصر السبت 9 يناير بتوقيت دبي، بحسب موقع MMOHuts. وأكد الاستوديو وجود اللعب الجماعي، ولم يشرح تفاصيله بعد.\n\nواللعبة تقمّص أدوار في عالم مفتوح داخل مدينة، ومجانية اللعب، وتصدر يوم 15 يناير 2027 على PS5 وPC والهواتف.\n\nالمصدر: MMOHuts\n\n#ألعاب #أخبار_الألعاب",
+   "x": "تقرير: يبث استوديو Naked Rain عرض إطلاق لعبة ANANTA الساعة 4:00 عصر السبت 9 يناير بتوقيت دبي، بحسب موقع MMOHuts.",
+   "threads": "تقرير: يبث استوديو Naked Rain عرض إطلاق لعبة ANANTA الساعة 4:00 عصر السبت 9 يناير بتوقيت دبي، بحسب موقع MMOHuts. وأكد الاستوديو وجود اللعب الجماعي، ولم يشرح تفاصيله بعد.\n\nواللعبة تقمّص أدوار في عالم مفتوح داخل مدينة، ومجانية اللعب، وتصدر يوم 15 يناير 2027 على PS5 وPC والهواتف.\n\nالمصدر: MMOHuts",
+   "reel_x": "تقرير: يبث استوديو Naked Rain عرض إطلاق لعبة ANANTA الساعة 4:00 عصر السبت 9 يناير بتوقيت دبي، بحسب موقع MMOHuts.",
+   "reel_threads": "تقرير: يبث استوديو Naked Rain عرض إطلاق لعبة ANANTA الساعة 4:00 عصر السبت 9 يناير بتوقيت دبي، بحسب موقع MMOHuts. وأكد الاستوديو وجود اللعب الجماعي، ولم يشرح تفاصيله بعد.\n\nواللعبة تقمّص أدوار في عالم مفتوح داخل مدينة، ومجانية اللعب، وتصدر يوم 15 يناير 2027 على PS5 وPC والهواتف.\n\nالمصدر: MMOHuts"
+  },
+  "hook_short": "عرض إطلاق ANANTA\nيوم 9 يناير",
+  "person_photo": "none",
+  "searched": [
+   "MMOHuts article: game logo only",
+   "official ANANTA site: launch key art only, 1200x630",
+   "Steam store page: screenshots and trailers"
+  ],
+  "bed_reason": "the trailer is cut into pieces",
+  "out": "cards/2027-01/ananta-launch-showcase-jan-9-direct-reel-v1.mp4",
+  "text_fit": {
+   "fitted": true,
+   "result": "pass"
+  },
+  "stations": {
+   "text_fit": {
+    "result": "pass",
+    "at": "2027-01-02T13:24:09Z"
+   },
+   "sound": {
+    "result": "pass",
+    "at": "2027-01-02T13:27:18Z"
+   },
+   "assets": {
+    "result": "pass",
+    "at": "2027-01-02T13:27:18Z"
+   }
+  },
+  "stations_log": [
+   {
+    "result": "pass",
+    "at": "2027-01-02T13:24:09Z",
+    "station": "text_fit"
+   },
+   {
+    "result": "pass",
+    "at": "2027-01-02T13:27:18Z",
+    "station": "sound"
+   },
+   {
+    "result": "pass",
+    "at": "2027-01-02T13:27:18Z",
+    "station": "assets"
+   }
+  ],
+  "rerender": {
+   "reason": "text check: a glued prefix on a Latin word",
+   "note": "PC written as الحاسوب"
+  },
+  "jingle": "rec_calm",
+  "sound": "rec_calm",
+  "sound_station": [
+   {
+    "result": "pass",
+    "what": ""
+   }
+  ],
+  "distinct_pictures": 0,
+  "freshness": {
+   "assets": [
+    {
+     "file": "ananta-launch.mp4",
+     "kind": "video",
+     "date": "2028-06-07",
+     "how": "dated url"
+    },
+    {
+     "file": "ananta-show-cover.jpg",
+     "kind": "keyart",
+     "date": null,
+     "how": "unknown"
+    }
+   ],
+   "latest_release": "2027-01-14",
+   "actions": [],
+   "secs": 0.2
+  }
+ }
+}

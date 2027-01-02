@@ -69,7 +69,7 @@
   [
    "ananta-launch.mp4",
    61.0,
-   3.6,
+   3.36,
    [
     [
      0.0,
@@ -80,7 +80,7 @@
   [
    "ananta-launch.mp4",
    66.6,
-   2.9,
+   2.56,
    [
     [
      0.0,
@@ -91,7 +91,7 @@
   [
    "ananta-launch.mp4",
    22.75,
-   2.4,
+   2.09,
    [
     [
      0.0,
@@ -102,7 +102,7 @@
   [
    "ananta-launch.mp4",
    100.35,
-   3.1,
+   2.77,
    [
     [
      0.0,
@@ -113,7 +113,7 @@
   [
    "ananta-launch.mp4",
    110.5,
-   3.5,
+   3.26,
    [
     [
      0.0,
@@ -124,7 +124,7 @@
   [
    "ananta-launch.mp4",
    58.0,
-   2.6,
+   2.34,
    [
     [
      0.0,
@@ -135,7 +135,7 @@
   [
    "ananta-launch.mp4",
    135.75,
-   3.9,
+   4.16,
    [
     [
      0.0,
@@ -252,6 +252,14 @@
   "text_fit": {
    "result": "pass",
    "at": "2027-01-02T13:24:09Z"
+  },
+  "sound": {
+   "result": "pass",
+   "at": "2027-01-02T13:27:18Z"
+  },
+  "assets": {
+   "result": "pass",
+   "at": "2027-01-02T13:27:18Z"
   }
  },
  "stations_log": [
@@ -259,10 +267,48 @@
    "result": "pass",
    "at": "2027-01-02T13:24:09Z",
    "station": "text_fit"
+  },
+  {
+   "result": "pass",
+   "at": "2027-01-02T13:27:18Z",
+   "station": "sound"
+  },
+  {
+   "result": "pass",
+   "at": "2027-01-02T13:27:18Z",
+   "station": "assets"
   }
  ],
  "rerender": {
   "reason": "text check: a glued prefix on a Latin word",
   "note": "PC written as الحاسوب"
+ },
+ "jingle": "rec_calm",
+ "sound": "rec_calm",
+ "sound_station": [
+  {
+   "result": "pass",
+   "what": ""
+  }
+ ],
+ "distinct_pictures": 0,
+ "freshness": {
+  "assets": [
+   {
+    "file": "ananta-launch.mp4",
+    "kind": "video",
+    "date": "2028-06-07",
+    "how": "dated url"
+   },
+   {
+    "file": "ananta-show-cover.jpg",
+    "kind": "keyart",
+    "date": null,
+    "how": "unknown"
+   }
+  ],
+  "latest_release": "2027-01-14",
+  "actions": [],
+  "secs": 0.2
  }
 }
