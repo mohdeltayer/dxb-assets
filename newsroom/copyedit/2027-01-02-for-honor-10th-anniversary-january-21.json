@@ -19,14 +19,60 @@
    "mechanical_fixed": [],
    "faults": [],
    "result": "approved"
+  },
+  {
+   "at": "2027-01-02T13:51:55Z",
+   "by": "sonnet-copy-forhonor-2",
+   "hash_read": "adfd65da25fe9aea5ccedf970078434fada75f2519bb27fa7ed7cf1e6bb1da86",
+   "claims": 9,
+   "mechanical_fixed": [],
+   "faults": [
+    {
+     "kind": "unsupported",
+     "field": "line2",
+     "text": "ويعود مهرجان Throwback Festival",
+     "why": "المصدر لا يقول إن مهرجان Throwback Festival نفسه عائد أو أنه أقيم من قبل. العائد بحسب المصدر هو الفعاليات المحبوبة لدى اللاعبين (returning fan-favorite events). صياغة المنشور «ويقام ... مهرجان Throwback Festival، وتعود فيه أحداث سابقة» مطابقة للمصدر."
+    },
+    {
+     "kind": "unsupported",
+     "field": "spoken",
+     "text": "ويعود مهرجان Throwback Festival",
+     "why": "الادعاء نفسه في line2: المصدر لا يقول إن المهرجان نفسه عائد."
+    }
+   ],
+   "result": "sent_back"
+  },
+  {
+   "at": "2027-01-02T13:52:24Z",
+   "by": "sonnet-copy-forhonor-3",
+   "hash_read": "c2dcd34f16afd1cd7657e0960803c913fe09d6551b38681922fd046814bc0669",
+   "claims": 9,
+   "mechanical_fixed": [
+    {
+     "field": "hook_first_block",
+     "from": "عشر سنوات For Honor",
+     "to": "عشر سنوات من For Honor"
+    }
+   ],
+   "faults": [],
+   "result": "approved"
+  },
+  {
+   "at": "2027-01-02T13:53:03Z",
+   "by": "sonnet-copy-forhonor-4",
+   "hash_read": "0831e998ba6d41986905c61a127d0984a594823439b74fc3e9999fe2344a9217",
+   "claims": 7,
+   "mechanical_fixed": [],
+   "faults": [],
+   "result": "approved"
   }
  ],
+ "event": "other",
  "approval": {
-  "id": "ce-f10a7f1190b2",
-  "hash": "f10a7f1190b2f08f562f0bcb05d9e253c6bd9be3f3b3c46b32838168583737a1",
-  "at": "2027-01-02T13:25:24Z",
-  "by": "sonnet-copy-forhonor",
-  "round": 2
- },
- "event": "other"
+  "id": "ce-0831e998ba6d",
+  "hash": "0831e998ba6d41986905c61a127d0984a594823439b74fc3e9999fe2344a9217",
+  "at": "2027-01-02T13:53:03Z",
+  "by": "sonnet-copy-forhonor-4",
+  "round": 5
+ }
 }
